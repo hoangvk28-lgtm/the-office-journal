@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RlHxqCMZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79",
     "description": "MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge is the top pick in this comparison. The set is composed of PC retractable keychain and PC badge holder, heavy-duty original design, durable and stylish! 5 inches, and the door can be opened quickly and easily without pulling out the key.\n\nAgainst Teskyer 5 Pack Badge Reels Retractable with Carabiner Clip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Original design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iPCMQw27L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KL4JMJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KL4JMJX",
     "description": "Teskyer 5 Pack Badge Reels Retractable with Carabiner Clip is a strong alternative worth comparing directly against the top pick. Package including 5 pcs heavy-duty reinforced construction badge reels with belt clip and keyring. Use the carabiner hook or back clip reel to easily clip on your collar, belts, pockets, purse straps, backpacks or anywhere you like.\n\nSet next to MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "What you get",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tcBsgn5pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNX6D3MN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNX6D3MN",
     "description": "2 Pack Vertical ID Badge Holder with Retractable Badge Reel is a strong alternative worth comparing directly against the top pick. 54 Inches, fit for id card, credit card, office id name tags, bus card and etc.. Id badge holder reel built-in drawstring for free retraction and quick spring back, extend up to 24 inches so you can swipe card or unlock quickly without removing the badge holder or keys.\n\nSet next to MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "2.36×3.54 Inches, fit for id card, credit card, office id name tags",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510DMbOQ6XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Z3L4MMB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Z3L4MMB",
     "description": "Diateklity 20 Pack Badge Reels Retractable with Carabiner Reel Clip Holder is the premium option here, positioned above the rest on price. Each id card clip holder includes a spring clasp carabiner, metal belt clip, easy-open snap secures badge, stainless steel key ring to ensure the utmost security for your badge. The badge clips are made of chromed metal and durable plastic cover, high quality polyester retractable cord, compact and durable.\n\nWeighing this against MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge, 20 Pcs black id card holder with carabiner reel clip key ring ends up being the detail that matters most for most buyers.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Badge clips are made of chromed metal and durable plastic cover",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51reR9FD5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0779714V6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0779714V6",
     "description": "Selizo 10pcs Retractable Badge Holders Retractable ID Badge Clips Badge Reels is a strong alternative worth comparing directly against the top pick. Retractable carabiner-style design badge reels wrapped individually, securely to keep your badge readily available. Chromed metal housing with black plastic covers, elegant and generous, compact and lightweight, yet very strong.\n\n2 1/8 Inches x 1 3/8 inches, which is the main thing that distinguishes this pick from MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Chromed metal housing with black plastic covers",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415+s5MKxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BPXKWMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BPXKWMW",
     "description": "Retractable Badge Reel with Claw Clasp and Clip for Id Card Holders (2Pack) is the most affordable pick here that still clears the capability floor for this category. These retractable badge reels are especially useful for active work or sporting environments.\n\nHeld up against MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge, both cover the basics equally well, what actually separates them is 2×Black retractable reel carabiner.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Size and weight",

@@ -134,7 +134,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WeIYbUp-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCG845TV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCG845TV",
     "description": "This mobile stand fits interactive whiteboards from 55 to 100 inches, with height adjustment for optimal viewing and 4 heavy-duty rolling wheels for moving between classrooms or meeting spaces without disassembling the mount.\n\nThe load capacity reaches 260 pounds, and lockable wheels let you park and secure the stand in place once positioned. Installation is described as quick with all necessary tools included in the box.",
     "specs": [
       "Fits 55-100in boards, 260lb capacity",
@@ -161,7 +161,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31l-B9lQcdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS58BPGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS58BPGS",
     "description": "JYXCN's stand handles boards from 60 to 100 inches with an exceptionally high 400-pound (roughly 180kg) load capacity using an all-steel frame and cold-rolled steel base, among the sturdiest options in this comparison.\n\n360-degree lockable casters glide silently over carpet and hard floors, and multi-position height adjustment suits meetings, classrooms, or streaming setups. Tool-free setup avoids drilling into walls entirely.",
     "specs": [
       "Fits 60-100in boards, 400lb capacity",
@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zv4eKFgNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS9GMXT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS9GMXT2",
     "description": "This stand is purpose-sized for 55 to 75-inch boards specifically, with a stylish, simple design that fits office and home aesthetics better than heavier-duty industrial stands built primarily for classroom durability.\n\nConvenient wheels let users slide the whiteboard between rooms for flexible space arrangements, and the straightforward installation process is designed for users without technical backgrounds to set up quickly.",
     "specs": [
       "Fits 55-75in boards",
@@ -215,7 +215,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fs-6WS-lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRS2GJYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRS2GJYY",
     "description": "Glidesync's stand supports 55 to 100-inch boards and smart TVs across a wide VESA range (200x200 to 900x600), with a 265-pound capacity using heavy-duty steel construction and 4 premium 360-degree swivel casters.\n\nA built-in wooden storage shelf holds laptops, AV equipment, and remotes, keeping the workspace organized, and 3 ergonomic height settings accommodate standing presenters, seated students, or mixed-height audiences. Setup takes about 20 minutes.",
     "specs": [
       "Fits 55-100in, 265lb capacity",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JDxV4yPHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9Y7QBDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9Y7QBDL",
     "description": "This stand targets smaller-to-midsize boards specifically, 42 to 75 inches with a 176-pound capacity, and includes an important caveat: 75-inch screens with protruding power adapters or thick rear panels may not fit even within the stated size range.\n\n4 industrial-grade 360-degree wheels with one-touch brakes allow smooth repositioning, and 44-pound-capacity shelves store markers, laptops, and AV equipment, with a reinforced steel frame built for daily high-traffic educational use.",
     "specs": [
       "Fits 42-75in, 176lb capacity",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JElj6D14L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT6PSH74?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT6PSH74",
     "description": "The 75-inch sibling to NEWORK's 65E carries identical Google EDLA certification, Android 14 with 8GB RAM and 64GB storage, and the same 50-point multi-touch supporting 10 simultaneous writers, just scaled to a larger classroom or conference room.\n\nThe 178-degree viewing angle and 85% NTSC color gamut keep the larger screen legible from wider seating angles, and wireless casting for up to 16 devices carries over unchanged from the smaller model.",
     "specs": [
       "75in 4K, EDLA-certified Android 14",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JwAk52DvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL",
     "description": "COOLHOOD's 65-inch board runs an octa-core (4 A73 + 4 A53) processor with Android 13 and 128GB storage, backed by 20-point multi-touch with a 6ms response time and plus-or-minus 1mm precision for smooth annotation and sketching.\n\nAn open app ecosystem with enterprise-grade security lets IT admins install whatever apps a specific deployment needs, and QR-code file sharing speeds up distributing notes without cables. The stand ships separately from the wall mount due to its size, worth planning for before installation day.",
     "specs": [
       "65in 4K, Android 13, 20-point touch",

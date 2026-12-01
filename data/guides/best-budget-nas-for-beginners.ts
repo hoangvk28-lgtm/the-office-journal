@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ACKzpdVoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNWHSPXF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNWHSPXF",
     "description": "The UGREEN DH2300 is a diskless 2-bay NAS built around UGREEN's own beginner-friendly UGOS software, which trades some of the deeper app ecosystem of established NAS brands for a simpler, more approachable setup flow. Supporting up to 64TB across its two bays gives a first-time buyer real room to grow into RAID mirroring later. Because it ships without drives, budget beforehand for two NAS-grade drives on top of the enclosure price. That combined cost is the real total investment, not just the sticker on the enclosure itself. Room to grow with 64TB max capacity.",
     "specs": [
       "2-bay desktop enclosure, diskless",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21VvdqtKHoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRNBVTJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRNBVTJK",
     "description": "Synology's DSM software is the most beginner-tested interface in NAS, with wizard-driven setup, automatic backup scheduling, and centralized file access that walks a first-time user through configuration step by step. The DS223 pairs that software with a straightforward 2-bay diskless enclosure.\n\nIt costs more upfront than the UGREEN pick, but the tradeoff is a considerably shorter learning curve and a much larger library of community guides and official documentation if something goes wrong during setup.",
     "specs": [
       "2-bay desktop enclosure, diskless",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31gLzyv-GtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JKM0A36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JKM0A36",
     "description": "The LinkStation 210 is a single-bay NAS with the hard drive already installed, which removes the drive-shopping and compatibility research step entirely. For a buyer who just wants automatic backup and simple network storage without touching RAID configuration, this is the most beginner-friendly path onto a NAS.\n\nSimplicity comes at the cost of the safety net a 2-bay mirrored setup provides.\n\nFastest true beginner setup in this list.",
     "specs": [
       "1-bay NAS, 2TB drive included",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31gLzyv-GtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DZHL5V5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DZHL5V5",
     "description": "This is the same drives-included LinkStation 210 platform as the 2TB pick, scaled up to 6TB for a beginner who already knows they'll need more room for photos, videos, or multiple computers' backups. It keeps the identical zero-shopping, zero-compatibility-research setup experience. It lands close to the diskless 2-bay enclosures once you'd add drives to those, making it a competitive total-cost option for anyone who doesn't need RAID redundancy on day one.",
     "specs": [
       "1-bay NAS, 6TB drive included",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/310l7keevAS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K4RC7X9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K4RC7X9",
     "description": "It's worth flagging clearly for a beginner: the TR-004 is direct attached storage (DAS) connected over USB-C to a single computer, not a network-attached NAS that multiple devices can reach independently. It gives 4 bays of hardware RAID at a lower price than most true network NAS units with the same bay count.\n\nIf your actual goal is centralized storage reachable from your phone, laptop, and a media server all at once, this isn't the right category. It's the right pick specifically for expanding one computer's storage with RAID protection.\n\nSimple USB-C connection, no network configuration.",
     "specs": [
       "4-bay DAS enclosure, diskless",
@@ -360,7 +360,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/319qh9SJhIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTFSGBB1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTFSGBB1",
     "description": "5GbE networking with 2-bay expandability at the same price point as the UGREEN pick, giving a beginner faster network transfer speeds without paying more upfront. Asustor's ADM software sits in a middle ground of approachability between UGREEN and Synology. As a diskless unit it carries the same buy-drives-separately consideration as most 2-bay picks in this list, so factor two NAS-grade drives into the real total cost before comparing it against the drives-included LinkStation options.",
     "specs": [
       "2-bay desktop enclosure, diskless",
@@ -391,7 +391,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ejB5cFDGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHVZ53RN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHVZ53RN",
     "description": "5GbE networking for faster transfers. That extra headroom means it won't feel underpowered as quickly if you start running more apps on it later.\n\nThe more capable hardware pushes the price to the top of this list's 2-bay diskless units, so it's the pick for a beginner who's fairly confident they'll grow into heavier use rather than someone who just wants basic backup running.\n\n5GbE networking for faster transfers.",
     "specs": [
       "2-bay desktop enclosure, diskless",
@@ -422,7 +422,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41GmtgzH11L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHR83DX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHR83DX5",
     "description": "2 storage that also happens to include 2 hard drive bays, so it can run as a full desktop-capable computer and a NAS at the same time. That flexibility comes with real setup complexity beyond a purpose-built NAS appliance.\n\nThis isn't the pick for someone who wants the fastest path to automatic backup. It's the pick for a beginner who's curious about running their own server software, file server, and private cloud on one box and is willing to spend more time and money to get there.",
     "specs": [
       "Intel N95 CPU, 12GB LPDDR5 RAM",

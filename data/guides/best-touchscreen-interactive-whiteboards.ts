@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JwAk52DvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL",
     "description": "COOLHOOD's 65-inch board runs an octa-core (4 A73 + 4 A53) processor with Android 13 and 128GB storage, backed by 20-point multi-touch with a 6ms response time and plus-or-minus 1mm precision for smooth annotation and sketching.\n\nAn open app ecosystem with enterprise-grade security lets IT admins install whatever apps a specific deployment needs, and QR-code file sharing speeds up distributing notes without cables. The stand ships separately from the wall mount due to its size, worth planning for before installation day.",
     "specs": [
       "65in 4K, Android 13, 20-point touch",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H6jjOB3ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75",
     "description": "The NewBoard 65E is Google EDLA-certified, meaning full Google Play Store, Workspace, and Education Suite access with enterprise-grade privacy protection and regular OTA updates, not just an Android skin with app-sideloading.\n\nAndroid 14 with 8GB RAM and 64GB storage keeps multitasking smooth, and 50-point multi-touch lets up to 10 users write simultaneously, a high concurrent-user ceiling for classroom or brainstorming use. Wireless casting supports up to 16 devices at once.",
     "specs": [
       "65in 4K, EDLA-certified Android 14",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L8G06liXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4",
     "description": "7 billion colors and a 1200:1 contrast ratio, running Android 14 on an A16 processor with 8GB RAM and a generous 256GB of storage, more than most rivals in this comparison.\n\n8mm and 8mm pen tip recognition, and an OPS expansion slot lets buyers add a Windows module later without replacing the whole unit. A built-in 48MP AI camera and microphone round out the collaboration hardware.",
     "specs": [
       "55in 4K, 256GB storage, 60-point touch",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5198SyrefwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5Y8W3MD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5Y8W3MD",
     "description": "JASZDOT's 55-inch board runs Android 14 with 8GB RAM and 128GB storage, a genuine 4K UHD panel at over 400 nits brightness with flicker-free eye-care technology, and 20-point infrared touch at plus-or-minus 1mm precision and 6ms response.\n\nConnectivity is unusually thorough: front ports include 2 USB, HDMI, and touch input for quick device swaps, while the rear adds a second HDMI, RS232, and a TF card slot, and the bottom panel adds LAN, VGA, and DisplayPort for a complete multimedia setup.",
     "specs": [
       "55in 4K, Android 14, 400+ nits",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cH5nX6yuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ28CG28?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ28CG28",
     "description": "QIXZOCV integrates a full computer (8GB RAM, 128GB ROM), 4K display, professional conferencing tools, and interactive software into one unit, eliminating the need for separate projectors, PCs, and conferencing gear that other setups require piecemeal.\n\nA 13MP auto-focus camera, 8-array microphone, and dual 20W speakers handle video conferencing, while wired and wireless screen sharing supports up to 4 simultaneous sources with split-screen comparison, useful for evaluating multiple student submissions or data sets side by side.",
     "specs": [
       "55in 4K, 8GB RAM, 128GB ROM",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J5XPWpoxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3XG2WHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3XG2WHG",
     "description": "HORION's 55-inch board shares its 65-inch sibling's 4K anti-glare 40-point touchscreen under 30ms latency, direct touchback control for operating a connected laptop, and 4-way split-screen BYOM conferencing support.\n\n2 keep the system stable, and the same 18-month warranty and dual 20W speakers carry over from the larger model, just in a size suited to smaller rooms.",
     "specs": [
       "55in 4K, 40-point touch, under 30ms latency",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415xqaw04BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQP2BZFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQP2BZFS",
     "description": "This compact 43-inch board runs the newest Android 16 OS with 6 TOPS of computing power and 128GB ROM, current-generation software for a smaller huddle-room or desk-adjacent size class.\n\nA 100% NTSC color gamut and 500 nits brightness on the 4K panel make it notably vivid for its size, and the manufacturer's 20 years of large touch screen manufacturing experience backs 24/7 after-sales support.",
     "specs": [
       "43in 4K, Android 16, 100% NTSC gamut",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Qtw--23kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTFW13J4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTFW13J4",
     "description": "The 55-inch NewBoard 55E shares its larger siblings' genuine Google EDLA certification and Android 14 OS, but with 40-point touch supporting up to 5 simultaneous writers rather than the 50-point/10-writer ceiling of the 65E and 75E.\n\nThe 81% NTSC color gamut is slightly lower than the larger NewBoard models' 85%, and wireless casting for up to 16 devices carries over unchanged, appropriate for smaller classrooms or huddle rooms.",
     "specs": [
       "55in 4K, EDLA-certified Android 14",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s6pIRivTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QCQ4D4H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QCQ4D4H",
     "description": "Brampton Golf Grip Tape Roll is the strongest all-around choice here. The brampton golf grip tape roll, a useful golf accessory, is well suited to regripping and repairing all types of golf clubs, enhancing your game performance. Made in the usa, our double-sided crepe paper golf grip tape roll is durable, reliable, and designed to last, providing a secure grip for your golf clubs.\n\nSolid Iron Desktop Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Golf essential",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419MhmfZ+QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C84DZF2N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C84DZF2N",
     "description": "Solid Iron Desktop Tape Dispenser is the priciest pick in this lineup. 3 Mounting options (suction cups, screws, double-sided tape) for convenient installation wherever needed.\n\nBrampton Golf Grip Tape Roll covers similar ground, though extremely durable heavy-duty iron construction built to withstand intensive industrial use is what tips the choice one way or the other.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Accommodates 3-inch cores and dispenses tapes",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A4NZburSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084ZYH5LH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084ZYH5LH",
     "description": "LDS Industry 2 inches Desktop Table Top/Wall Mounted Tape and Label Dispenser is a strong alternative worth comparing directly against the top pick. Stationary type tape dispenser for any tape under 2 inches width. Very sharp and durable stainless steel blade, easy to replace tape rolls.\n\nBrampton Golf Grip Tape Roll covers similar ground, though special design for keeping the tape always stay on the dispenser and never fall during working is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Stationary type tape dispenser for any tape under 2 inches width",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KLdk9H+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A27YEI0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A27YEI0",
     "description": "Excell ET-12271 Extra Wide Multi-Track Multi-Rolls Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. The excell ex-17 steel desktop tape dispenser is an industrial grade steel desk tape dispenser. Includes a safety guard over the serrated blade which can easily be pushed back when you’re ready to cut your tape.\n\nThis dispenser is made for 3-inch diameter core tape, which is the main thing that distinguishes this pick from Brampton Golf Grip Tape Roll.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Excell ex-17 steel desktop tape dispenser is an industrial grade steel desk tape dispenser",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OL5GeNWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPMYJ132?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPMYJ132",
     "description": "By Excell Twin Premium Wide Metal Multi-Roll Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. Multi-track tape dispenser with extra wide, anti-rust blade to reduce working time from aligning the tape end with cutting edge. Steel desktop tape dispenser that comes with suction cup feet to secure the dispenser to a work surface for a no slipping guaranteed stability.\n\nBrampton Golf Grip Tape Roll is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Multi-track tape dispenser with extra wide",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gTa0uK36L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01D1SLEVQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01D1SLEVQ",
     "description": "GGR Supplies ET-12270 Blue/Grey Premium Steel Desk Top Dispenser: 2 in. Wide is a strong alternative worth comparing directly against the top pick. The desktop tape dispenser is made from industrial-grade steel and accommodates two single rolls of 1-inch tape up to 3 inches wide, with a 3-inch diameter core or one 2” roll. The dispenser is equipped with a sturdy, weighted rubber-lined base that can be removed for mounting directly to a surface or left on for added stability and surface protection.\n\nBrampton Golf Grip Tape Roll is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Desktop tape dispenser is made from industrial-grade steel",

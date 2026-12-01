@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aRuFszugL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0757LTZJJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0757LTZJJ",
     "description": "Sound Addicted - Studio Monitor Isolation Pads for 5 Inch Monitors is the top pick in this comparison. Smpad 5 is made out of the highest quality acoustical foam (50kg/m^3 density). 6'' inch (w x d x h).\n\nHeld up against 2 Pack Studio Monitor Isolation Pads for Speakers 3-5 Inches Sound Insulation, both cover the basics equally well, what actually separates them is every pack comes complete with two pads, one for each of your left and right speakers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "Smpad 5 is made",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Mqqb0SrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6G23D4F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6G23D4F",
     "description": "2 Pack Studio Monitor Isolation Pads for Speakers 3-5 Inches Sound Insulation is a strong alternative worth comparing directly against the top pick. Saiqiang speaker isolation pads can reduce vibrations and resonance, providing cleaner, more accurate sound from your studio monitors. Designed to fit most studio monitors, we have three size of studio monitor isolation pads that support a variety of sizes and brands for versatile use in any studio setup.\n\nHeld up against Sound Addicted - Studio Monitor Isolation Pads for 5 Inch Monitors, both cover the basics equally well, what actually separates them is the angle of speaker foams can be adjusted for precise monitor placement, ensuring the best listening position for your mixing and mastering.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "Enhanced sound clarity",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51TcgLSz15L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRF5X5QV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRF5X5QV",
     "description": "Ekkogo Studio Monitor Isolation Pads Premium Acoustic Foam Elevates Audio Ideal is a strong alternative worth comparing directly against the top pick. Experience the acoustic excellence of vibredux HD foam with ekkogo's studio monitor isolation pads. Tailored for audio perfection, our pads feature a two-component system allowing for 5 distinct angle settings.\n\n6\"] speaker isolation pads and speaker pads providing effective speaker isolation and can hold up to 24 lb.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "Advanced vibredux HD foam",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Mqqb0SrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6FM45SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6FM45SV",
     "description": "2 Pack Studio Monitor Isolation Pads for Large Speakers Sound Insulation Studio is a strong alternative worth comparing directly against the top pick. Saiqiang speaker isolation pads can reduce vibrations and resonance, providing cleaner, more accurate sound from your studio monitors. Designed to fit most studio monitors, we have three size of studio monitor isolation pads that support a variety of sizes and brands for versatile use in any studio setup.\n\nSound Addicted - Studio Monitor Isolation Pads for 5 Inch Monitors covers similar ground, though the angle of speaker foams can be adjusted for precise monitor placement, ensuring the best listening position for your mixing and mastering is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "Enhanced sound clarity",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ke-p36QtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CVXHK4JL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CVXHK4JL",
     "description": "Liquid Stands Studio Monitor Sound Isolation Pads for Speakers 6\"-8\" is the priciest pick in this lineup. Elevate your studio monitors to the ideal listening height, ensuring accurate audio representation using this isolation pad for an angled speaker stand. Made from high-quality light black foam with a density of 50kg/m³, this speaker wedge provides stability and support for your valuable studio equipment.\n\nSound Addicted - Studio Monitor Isolation Pads for 5 Inch Monitors lands in a similar spot overall, but the deciding factor between the two is features a non-slip surface with 5 adjustable angles(0°，-5°，10°，-10°，5°) to keep your monitors securely in place, reducing the risk of accidental displacement.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "Improve listening position",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AUqLgkJIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYNVC5ZZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYNVC5ZZ",
     "description": "JBER 2 Pack Acoustic Isolation Pads is the most affordable pick here that still clears the capability floor for this category. 4 inches (w x d x h) with a density of 50kg/m^3 acoustic foam. Using polyurethane material, with the advantages of fireproof, high density, cuttable and echo-friendly, the speaker isolation pads can be used indoor with confidence.\n\n5 inches studio monitors, which is the main thing that distinguishes this pick from Sound Addicted - Studio Monitor Isolation Pads for 5 Inch Monitors.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "8*6.3*1.4 inches (w x d x h)",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Mqqb0SrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CF8HZ7LD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CF8HZ7LD",
     "description": "2 Pack Studio Monitor Isolation Pads for 5-6 Inches Speakers Sound Insulation is a strong alternative worth comparing directly against the top pick. Saiqiang speaker isolation pads can reduce vibrations and resonance, providing cleaner, more accurate sound from your studio monitors. Designed to fit most studio monitors, we have three size of studio monitor isolation pads that support a variety of sizes and brands for versatile use in any studio setup.\n\nThe angle of speaker foams can be adjusted for precise monitor placement, ensuring the best listening position for your mixing and mastering, a detail worth checking closely before choosing between this and Sound Addicted - Studio Monitor Isolation Pads for 5 Inch Monitors.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "Enhanced sound clarity",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317oA0+e-vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H335B9YP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H335B9YP",
     "description": "2 Pack Acoustic Isolation Pads is a strong alternative worth comparing directly against the top pick. Experience the acoustic excellence of vibredux HD foam with jvjvj's studio monitor isolation pads. Tailored for audio perfection, our pads feature a two-component system allowing ，features a non-slip surface with 5 adjustable angles(0°，-5°，10°，-10°，5°).\n\n6\"] speaker isolation pads and speaker pads providing effective speaker isolation and can hold up to 24 lb, a detail worth checking closely before choosing between this and Sound Addicted - Studio Monitor Isolation Pads for 5 Inch Monitors.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "Advanced vibredux HD foam",

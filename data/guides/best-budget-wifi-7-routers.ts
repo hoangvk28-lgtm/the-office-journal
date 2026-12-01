@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,401 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41u8VJ6j2gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8",
     "description": "As with most budget-tier Wi-Fi 7 routers, this skips the 6GHz radio entirely, meaning the real-world upgrade over Wi-Fi 6 is modest, mainly improved modulation efficiency rather than the standard's headline capabilities.",
     "specs": [
       "Dual-band, no 6GHz radio",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,373 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21--ly92xtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW27FNG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW27FNG3",
     "description": "A similarly priced NETGEAR alternative appropriate for buyers preferring the Nighthawk app and firmware ecosystem over TP-Link at the same budget tier.\n\nBudget pricing here also means no 6GHz radio, worth honestly comparing against a quality discounted Wi-Fi 6 router if the Wi-Fi 7 label itself isn't a hard requirement for your household.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Dual-band, no 6GHz radio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "164 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31UOe1N82FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D48GS6KB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D48GS6KB",
     "description": "A slightly higher budget-tier price buys explicit VPN compatibility and mesh compatibility, appropriate for buyers wanting a bit more feature depth than the very lowest-price picks in this guide.\n\nStill dual-band without a 6GHz radio at this price point, worth weighing the added VPN and mesh compatibility against that tradeoff versus the cheaper picks above.",
     "specs": [
       "Dual-band, 6.5 Gbps rated",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EClf31jxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQP4DNNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQP4DNNJ",
     "description": "An affordable 3-pack mesh kit appropriate for budget-conscious buyers with larger homes who'd otherwise need to combine a budget single router with a separate extender purchase.\n\nWired backhaul support avoids the wireless bandwidth tradeoff entirely, a real advantage at this price point, though as with the single-router picks above, this is dual-band without a 6GHz radio.\n\nWired backhaul option avoids wireless bandwidth tradeoffs. That said, highest price in this guide, though still budget-tier for a 3-pack mesh kit.",
     "specs": [
       "Dual-band mesh, 3-pack",

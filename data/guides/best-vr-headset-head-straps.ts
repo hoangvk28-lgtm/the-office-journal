@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Fqdkh2I4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3TGPT5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3TGPT5F",
     "description": "KIWI design K4 Head Strap for Quest 3/3S is the top pick in this comparison. Compatible with meta quest 3/3s: the kiwi design k4 is a low-cost head strap for meta quest 3/3s, well suited to beginners or casual gamers. Memory foam cushioning and soft PU leather minimize facial pressure, ensuring fatigue-free vr marathons for gaming, movies, or workouts.\n\nSet next to WOUNMTT Adjustable Head Strap for Meta Quest 3S/3, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Compatible with meta quest 3/3s",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31En9vCddbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ211MRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ211MRV",
     "description": "WOUNMTT Adjustable Head Strap for Meta Quest 3S/3 is a strong alternative worth comparing directly against the top pick. The head strap for oculus quest 3 is equipped with a rotating gear that can accurately adjust the size to a size suitable for both adults and children to easily wear. This head strap for meta quest 3s effectively reduces facial pressure and immerses you in the virtual gaming world.\n\nKIWI design K4 Head Strap for Quest 3/3S is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "One click telescopic adjustment",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Ne4HZhvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B098JTDPQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B098JTDPQC",
     "description": "KIWI design K2 Comfort Head Strap Accessories for Oculus/Meta Quest 2 is a strong alternative worth comparing directly against the top pick. Our quest 2 head strap boasts side straps made of upgraded polymer material, which is eco-friendly and incredibly strong. The 52° adjustable hinge allows you to easily flip up the vr headset and check your surroundings without taking off the head strap.\n\nKIWI design K4 Head Strap for Quest 3/3S covers similar ground, though our head strap is designed to fit in the official carrying case and most other cases on the market is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved side straps",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ryReoKJeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKBC31N8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKBC31N8",
     "description": "VR Head Strap - Detachable Slot is a low-cost pick that doesn't skip the essentials. Innovative detachable card-slot design lets you insert and assemble the head strap in one smooth step; remove it quickly for storage, travel, or switching setups. Designed to fit meta quest 3s, meta quest 3, and oculus quest 2, this vr headset strap provides a comfortable, secure replacement option for your compatible headset.\n\nAgainst KIWI design K4 Head Strap for Quest 3/3S, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "One-click detachable slot",

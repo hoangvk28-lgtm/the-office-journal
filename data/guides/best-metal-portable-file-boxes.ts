@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,705",
     "imageUrl": "https://m.media-amazon.com/images/I/41vOA84B1YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I",
     "description": "This is a genuine metal-bodied box from a brand established in locking storage products, carrying the strongest combined rating and review volume of any metal pick in this comparison, real evidence of durable construction over time.\n\nMost proven metal construction by review volume. On price, it's actually priced above File Organizer Storage Box, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Letter size only.",
     "specs": [
       "Metal body construction",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "81",
     "imageUrl": "https://m.media-amazon.com/images/I/41VTQqtPRTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2TTGLDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2TTGLDX",
     "description": "This metal-construction box pairs its durable body with a combination lock, avoiding lost-key risk while still benefiting from metal's dent resistance over a plastic equivalent at a more moderate price than the top pick.\n\nOn the other side, Forgotten combination requires a reset process.",
     "specs": [
       "Metal construction",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,935",
     "imageUrl": "https://m.media-amazon.com/images/I/31tgxXrxOrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000K3GBGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000K3GBGY",
     "description": "This is the most heavy-duty metal construction in this comparison, with a reinforced dual-lock body resistant to prying, at the tradeoff of being the heaviest and most expensive pick here, a real consideration given this category's portable promise.\n\nOn the other side, Overkill for light document storage.",
     "specs": [
       "Heavy-duty metal construction",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "2,531",
     "imageUrl": "https://m.media-amazon.com/images/I/513nA08nU6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082B29YKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082B29YKM",
     "description": "Honesty note: this mesh wire construction is a lighter metal alternative to a solid-walled steel box, reducing the weight tradeoff this category faces while still offering metal's dent resistance, sold as a 2-pack for good per-unit value.\n\nThe real tradeoff against that pick: No lid or lock.\n\nOn the other side, Open design less secure than a solid box.",
     "specs": [
       "Mesh wire metal construction",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,820",
     "imageUrl": "https://m.media-amazon.com/images/I/41U02LvHAEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TQ6HY4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TQ6HY4J",
     "description": "Honesty note: this Pendaflex pick is plastic, not metal, included here as an intentional comparison point for buyers deciding between the two materials, since its lighter weight and lower price directly illustrate the metal-vs-plastic tradeoff this guide addresses.\n\nOn the other side, Letter size only.",
     "specs": [
       "Plastic, not metal, included for comparison",

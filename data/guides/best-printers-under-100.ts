@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF",
     "description": "The DeskJet 4355 covers print, scan, and copy in one compact unit, with a 3-month Instant Ink trial included to soften the early cartridge cost that hits every budget inkjet eventually. Wireless setup connects it to a home network without extra cabling. At this price, expect a single combined color cartridge design common to entry printers, meaning printing any single color still draws down the whole cartridge. It's a solid fit for light home printing but plan for standard cartridge pricing once the trial ends. Instant Ink trial offsets early ink cost.",
     "specs": [
       "Color inkjet all-in-one: print, scan, copy",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21igSrZPOwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C",
     "description": "The PIXMA TS4320 is the cheapest printer in this list that still includes automatic duplex printing, a feature many budget-tier printers cut entirely to hit their price point. That alone cuts paper use roughly in half for anyone regularly printing multi-page documents. Scan and copy round out the feature set in a compact design built for easy home setup. Expect the typical entry-tier lifespan of 2 to 3 years of steady use rather than the 5-plus years a mid-tier model can offer, a fair tradeoff at this price.",
     "specs": [
       "Color inkjet all-in-one: print, scan, copy",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415PuxvZ1wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9",
     "description": "The PIXMA TR4720 is the rare budget-tier printer that keeps an automatic document feeder and built-in fax, two features most budget printers cut first. That makes it useful for anyone who still needs to scan or fax multi-page documents without paying for a mid-tier multifunction unit. Mobile printing rounds out a feature set that punches above its price, though as with any entry-tier printer, expect the tradeoffs common at this cost: a combined color cartridge and a shorter realistic lifespan than its price-plus model. Full document workflow support for home offices.",
     "specs": [
       "Color inkjet all-in-one: print, scan, copy, fax",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41GFXE7NdOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00K5UZO0Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00K5UZO0Q",
     "description": "This is the only laser printer in this list, and it changes the true first-year cost math significantly since toner costs less per page than inkjet cartridges over time. It prints monochrome only, at up to 19 pages per minute, making it the fastest text printer here. It skips scan and copy entirely, print only, which is the tradeoff for staying with laser toner economics. For anyone printing mostly text documents rather than color images, the higher upfront price relative to the inkjets here can still work out cheaper by the end of year one. Fastest print speed here for text documents.",
     "specs": [
       "Monochrome laser engine, up to 19 PPM",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21U5jLy1DeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBTJLX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBTJLX6",
     "description": "42-inch OLED display and a more intuitive control panel than the other inkjets in this list, useful for anyone who finds tiny budget-printer screens frustrating to navigate. Duplex printing is included alongside scan and copy in a compact design. This is a well-rounded pick for home use that balances usability against the usual budget-tier tradeoffs, a combined color cartridge and a shorter expected lifespan than mid-tier models, but the clearer display improves day-to-day use.",
     "specs": [
       "Color inkjet all-in-one: print, scan, copy",

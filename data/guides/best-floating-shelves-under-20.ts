@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413RLu5+CPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQHV84H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQHV84H6",
     "description": "7in is our overall pick in this lineup. The hidden bracket design gives a clean, floating look that works beautifully as home decor wall shelves in modern, farmhouse, rustic, or industrial decor styles. Built with enhanced steel brackets, these floating shelves provide rock-solid support for everyday items.\n\n5in isn't in the essentials, it shows up in a detailed instruction guide and a free level tool are included for quick setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Modern & versatile style",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mq1zpzkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ",
     "description": "5in is a strong alternative worth comparing directly against the top pick. Modern & minimalist style - featuring clean lines and a rustic brown finish, these wall-mounted shelves bring warm farmhouse charm and modern style to any space. 1\"t, these long floating shelves provide ample wide display space for organizing or showcasing items without crowding your wall.\n\n7in covers similar ground, though material and color notice - not solid wood is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Modern & minimalist style - featuring clean lines and a rustic brown finish",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PollgYKhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088ZYNX1J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088ZYNX1J",
     "description": "7\" Floating Shelves for Wall Decor & Storage is a strong alternative worth comparing directly against the top pick. Our white floating shelves for wall are made of mdf laminate. 2\"h and offers more space to store more items.\n\n7in, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Well-designed floating shelves",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51urwA-NrmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T66W5D1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T66W5D1",
     "description": "7\") is a strong alternative worth comparing directly against the top pick. 5° upward angle keeps items steady and sag-free.\n\n7in, both cover the basics equally well, what actually separates them is farmhouse vibe fill in empty wall space above a desk, fireplace, entryway, vanity, between windows.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Medium density fiberboard",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Lp9zRqkbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094FPRBQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094FPRBQ6",
     "description": "7\") is a low-cost pick that doesn't skip the essentials. Bring farmhouse charm to unused wall areas above toilet, desks, fireplaces, or vanities.\n\n7in is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Medium density fiberboard (mdf)",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xrfw+tYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8HQ328D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8HQ328D",
     "description": "7in is the top-tier pick in this comparison. Modern & minimalist style - featuring clean lines and a warm walnut-like finish, these small floating shelves bring mid-century modern and natural wood charm to any space. 1\"h, these mini wall shelves are ideal for smaller walls, small bathroom wall shelf setups, and tight spaces where you want organization without bulk.\n\n7in, material and color notice - not solid wood ends up being the detail that matters most for most buyers.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Modern & minimalist style - featuring clean lines and a warm walnut-like finish",

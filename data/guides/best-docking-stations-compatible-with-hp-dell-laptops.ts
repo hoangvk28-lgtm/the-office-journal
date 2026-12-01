@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31RkQ3P6p3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TQPTPCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TQPTPCK",
     "description": "The HP USB-C Dock G5 is the sensible default for HP business laptops: an 11-in-1 USB-C dock that HP designs for EliteBook, ZBook and ProBook models, with multiple display outputs, for about $98 new at the time of writing.\n\nThe listing does not state its charging wattage; check it against your laptop's charger. The renewed version costs about $36 less.",
     "specs": [
       "Ports: 11-in-1",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31hvjotuUPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGTQ2KDQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGTQ2KDQ",
     "description": "The HP G6 is HP's current business dock with 100W power delivery, for HP laptops that need more charging power, designed for EliteBook, ZBook and ProBook lines.\n\nIt costs about $195 at the time of writing, twice the G5.",
     "specs": [
       "Power delivery: 100W",
@@ -92,7 +92,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41+CN2EIkwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D437YLL5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D437YLL5",
     "description": "This is a renewed HP G5 bundled with a charging accessory, for about $135 at the time of writing.\n\nThat is more than a new G5 costs at the time of writing, so it only makes sense if you need the included charger.",
     "specs": [
       "HP G5 dock, renewed",
@@ -118,7 +118,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21WpIpdzFCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08669458L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08669458L",
     "description": "The renewed HP G5 is the cheapest dock here at about $62 at the time of writing, the same 11-port business dock in refurbished condition.\n\nCheck the renewed warranty terms before buying.",
     "specs": [
       "HP G5 dock, renewed",
@@ -143,7 +143,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21ZtzxphnAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BL8MXCQ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BL8MXCQ8",
     "description": "The G5 Essential is HP's streamlined business dock with a smaller port set than the full G5, for about $106 at the time of writing.\n\nAt that price it costs more than the full G5 at the time of writing, so check what each is selling for.",
     "specs": [
       "HP G5 Essential",
@@ -169,7 +169,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31HeDuEyhoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B13Y2QVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B13Y2QVW",
     "description": "The Dell WD22TB4 is Dell's Thunderbolt 4 dock; this version supplies 130W, enough for many Dell business laptops, for about $185 at the time of writing.\n\nIt works best with Thunderbolt-equipped Dell laptops.",
     "specs": [
       "Dell WD22TB4",
@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41LLHUKQeSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSRNYYMH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSRNYYMH",
     "description": "The 180W WD22TB4 is the version for higher-power Dell laptops, such as Precision workstations, that need more charging than 130W, sold new, for about $255 at the time of writing.",
     "specs": [
       "Dell WD22TB4",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41XAK-LIfpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CK7L7M6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CK7L7M6S",
     "description": "This WD22TB4 listing highlights full 40Gbps Thunderbolt 4 bandwidth, network boot (PXE) support for IT deployment, and inclusion on Dell's approved hardware list, for about $245 at the time of writing.\n\nThe listing does not state which wattage version it is; confirm 130W or 180W before ordering.",
     "specs": [
       "Dell WD22TB4",

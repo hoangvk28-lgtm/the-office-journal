@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BfkGDfQ1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQNMHM64?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQNMHM64",
     "description": "This extender's listing specifically states it provides PoE power to up to three separate devices from one input, with VLAN isolation on its three output ports to prevent data leakage between connected devices, a useful network security feature at this price point. Its IP66-rated unibody housing is specifically designed to withstand harsh outdoor environments.\n\nCompared to the Tliffpaco and LINOVISION picks below, this one's 3-level cascade support, reaching up to 1312ft total PoE and data transmission, gives it the longest documented total extension distance in this comparison at the lowest price.\n\nBest for buyers who want to power three separate outdoor devices from one extender with VLAN isolation at the lowest price.",
     "specs": [
       "1 in 3 out, IP66 waterproof, VLAN isolation",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e9EQsIf5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLM62ZR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLM62ZR3",
     "description": "3af/at ports found on most competing extenders. Its industrial-grade ABS polymer housing is specifically described as waterproof, dust-proof, and snow-proof for outdoor and indoor use.\n\nCompared to the YuanLey pick above, this one's dedicated 60W output port specifically targets higher-power devices like PTZ cameras or larger access points that a standard 30W port can't adequately power.\n\nBest for buyers who need to power at least one higher-wattage device like a PTZ camera alongside standard PoE devices.",
     "specs": [
       "1 in 4 out, one 60W port + three 30W ports",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21JNvbL-ifL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJJ8852M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJJ8852M",
     "description": "This extender's listing specifically states a 1-year warranty backed by lifetime 24/7 US local and global technical support, a level of ongoing support commitment not matched by the other picks in this comparison. Its IP67 waterproof rating and wide -10C to 50C operating range are built for harsh outdoor environments.\n\nCompared to the YuanLey and Tliffpaco picks above, this one specifically discloses that bandwidth lowers to 10Mbps over 850ft in its 2-level cascade configuration, an honest disclosure of the real speed-versus-distance tradeoff at its documented 1300ft maximum cascade distance.\n\nBest for buyers who value long-term technical support alongside honest distance-versus-bandwidth documentation.",
     "specs": [
       "IP67 waterproof, -10C to 50C operating range",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51SuzSXgIUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085S1R5NX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085S1R5NX",
     "description": "This extender's listing specifically states built-in surge protection alongside its IP67 protection rating, an explicit electrical safeguard not commonly disclosed on the other picks in this comparison at this price point. Its waterproof connectors at both input and output ends, plus an operating temperature range of -25C to 55C, are specifically built to withstand adverse weather conditions.\n\nCompared to the YuanLey, Tliffpaco, and LINOVISION picks above, this one's daisy chain support connects up to 3 extenders for a total 1312ft extension, matching the YuanLey's maximum documented distance while adding explicit surge protection the cheaper picks don't disclose.\n\nBest for buyers who want explicit surge protection alongside waterproof connectors for an adverse outdoor environment.",
     "specs": [
       "IP67 waterproof, built-in surge protection",

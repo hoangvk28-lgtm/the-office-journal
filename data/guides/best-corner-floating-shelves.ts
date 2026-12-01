@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MJcM3Jw6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9QHK4HS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9QHK4HS",
     "description": "ROMGUAR CRAFT Corner Floating Shelves Wall Mounted Set of 4 is our overall pick in this lineup. Corner shelves for wall fit into the corner and increase storage space. Floating corner shelves are made of 100% paulownia wood.\n\nCombination of floating shelf and corner shelf, a detail worth checking closely before choosing between this and Homode Corner Floating Shelves.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Storage & decoration solution",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Jg2waT8LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D22RBZYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D22RBZYP",
     "description": "Homode Corner Floating Shelves is a strong alternative worth comparing directly against the top pick. Enhance your home decor with our set of 2 black floating corner shelves, featuring a sleek and unique curved design that adds sophistication to any room. Crafted from high-quality particleboard wood and strong widened metal frame, with large capacity, these corner wall shelves are built to last, providing a sturdy and durable solution for displaying your favorite items.\n\nSet next to ROMGUAR CRAFT Corner Floating Shelves Wall Mounted Set of 4, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Modern elegance",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-uVgdaNFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2NBYRGH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2NBYRGH",
     "description": "Homode Corner Shelf Wall Mount is a strong alternative worth comparing directly against the top pick. Crafted from premium particleboard, the set of 4 corner wall shelves create a rustic and clean look, match with any of your decor and well suited to organizing everything, enhance vintage aesthetic for your space. Instructions and screws included, the mounting brackets are also pre-holed, just place wall stoarge shelf in the level and fix with screws, you can have these corner hanging shelves up and ready to use in minutes.\n\nDisplay your favorite decor, plants, books, photos or essentials with ease, which is the main thing that distinguishes this pick from ROMGUAR CRAFT Corner Floating Shelves Wall Mounted Set of 4.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Stylish & elegant",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JYb-vVOwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN8ZF84H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN8ZF84H",
     "description": "VASAGLE Floating Corner Shelves is a low-cost pick that doesn't skip the essentials. Turn empty corners into useful storage with this set of 2 fan-shaped floating shelves, well suited to organizing daily essentials and keeping your room tidy without taking up floor space. 5 inch rustic brown shelf securely holds up to 6 kg, providing a stable and reliable platform for your favorite display items.\n\nAgainst ROMGUAR CRAFT Corner Floating Shelves Wall Mounted Set of 4, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "2-Piece corner wall shelves",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xyAugX9WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4NL1PT1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4NL1PT1",
     "description": "Forbena White Corner Floating Shelves for Wall Set of 4 is a strong alternative worth comparing directly against the top pick. Our stylish floating corner shelves look classic yet modern are a great addition if you need extra wall storage for tight spaces or if you want to add green decor touch, small indoor plants, succulents, flowers. The traditional design of round corner wall shelves featuring a white wood pattern finish, become an accent decor for whatever is placed on them.\n\nHeld up against ROMGUAR CRAFT Corner Floating Shelves Wall Mounted Set of 4, both cover the basics equally well, what actually separates them is this wood corner floating shelves set constructs of natural paulownia wood.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "well suited solution for your walls",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316+2yB0eGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ32LWTP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ32LWTP",
     "description": "Furnulem 6 Tier Corner Shelf with LED Light is the top-tier pick in this comparison. This corner shelf has been specially equipped with LED light strips, with multiple colors available for adjustment. This standing shelf is suitable for corners in any room.\n\nROMGUAR CRAFT Corner Floating Shelves Wall Mounted Set of 4 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "LED light strip",

@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 192 Amazon ratings",
     "reviews": "192 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31p0qXVlx6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ5YLR29?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ5YLR29",
     "description": "This is the one USB-C-wired mouse in this guide, a real wired cable terminating in a USB-C connector rather than USB-A, meaning 'USB-C' here refers to a wired connection method rather than a charging port or dongle.\n\n9-foot cable length is a useful spec most wired accessories don't publish, worth checking against your specific desk setup distance before assuming any standard cable length will comfortably reach your USB-C port.\n\n9-foot cable length for real desk-distance planning.",
     "specs": [
       "wired USB-C connection",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 14,970 Amazon ratings",
     "reviews": "14,970 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Ig2YzI5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT",
     "description": "Here 'USB-C' refers to the charging port rather than a wired connection, this wireless mouse charges via USB-C but connects to your computer wirelessly, cross-referencing directly with this guide's own rechargeable vertical mouse research.\n\nThe reversible USB-C connector, no wrong-way-up insertion, is a real if minor usability benefit over older connector types, consistent with similar observations made in portable storage device research.",
     "specs": [
       "USB-C charging port (wireless connection)",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 7,261 Amazon ratings",
     "reviews": "7,261 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316GOiA3kCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1YD86Z6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1YD86Z6",
     "description": "USB-C-only laptop compatibility is a genuine convenience benefit here, since the same cable you use to charge your laptop can charge this mouse, avoiding the need for a separate USB-An adapter or cable in your bag.\n\nUSB-C charging shares cables with modern USB-C-only laptops.",
     "specs": [
       "USB-C charging port (Bluetooth wireless connection)",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,670 Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pLezomU4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCBW3B3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCBW3B3T",
     "description": "The reversible connector convenience applies here too, a minor but real usability benefit of USB-C over older connector types when plugging in without needing to check orientation first.\n\nBalancing that out, not a wired USB-C mouse, this refers to the charging port only.",
     "specs": [
       "USB-C charging port (wireless connection)",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,572 Amazon ratings",
     "reviews": "1,572 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/317OUYp22fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM8KRK37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM8KRK37",
     "description": "The highest average rating among the USB-C-charging picks in this guide at the lowest price, a distinct volume knob feature adds practical value beyond the core USB-C charging functionality.\n\nLowest price in this guide.",
     "specs": [
       "USB-C charging port (Bluetooth wireless connection)",

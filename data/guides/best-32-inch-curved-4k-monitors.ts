@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515O2ZQVwBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQM1RSX2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQM1RSX2",
     "description": "Gawfolk 4K Curved Monitor 32 Inch is our overall pick in this lineup. This 4K curved monitor features a 32-inch 16:9 va curved screen with 1500r deep curvature, bringing natural panoramic visual wrapping without edge distortion. & 1Ms ultra-fast response: this 4K 120hz monitor delivers crisp 3840*2160 4K ultra-high definition image detail, paired with 1ms rapid response time to wipe out motion blur and ghosting in fast action scenes.\n\nAgainst CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4K curved monitor features a 32-inch 16:9 va curved screen with 1500r deep curvature",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eppiVRT-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB",
     "description": "CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 4K curved monitor: this 32inch 4K uhd curved monitor with 3840×2160 resolution and 1500r curvature delivers sharp detail and a wider, more immersive field of view. Enjoy fluid visuals with a 160hz refresh rate that helps reduce blur and input lag during fast movement.\n\nAgainst Gawfolk 4K Curved Monitor 32 Inch, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K curved monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sXobHHK+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLCNZ9TC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLCNZ9TC",
     "description": "ZZA 32 Inch 4K UHD Curved Monitor (3840x2160) is a strong alternative worth comparing directly against the top pick. Featuring an elegant three-sided ultra-thin bezel and a 178° wide viewing angle, this monitor maximizes screen real estate and delivers consistent colors from virtually any position.\n\nAgainst Gawfolk 4K Curved Monitor 32 Inch, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32 Inch 4K va monitor with vivid color",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51joCWrjgYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2FSYS5J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2FSYS5J",
     "description": "LG 32GS60QC-B Ultragear 32-inch Curved Gaming Monitor QHD (2560x1440) 180Hz 1ms is a strong alternative worth comparing directly against the top pick. Ascend your game with the speed of ultragear - experience next-level qhd gaming performance. 180Hz refresh rate & 1ms gtg - gear up for smooth gameplay at up to 180hz refresh rate and 1ms gtg.\n\nThe gap between this and Gawfolk 4K Curved Monitor 32 Inch isn't in the essentials, it shows up in amd freesync equips gamers with a fluid, virtually tear-free gaming experience.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ascend your game with the speed of ultragear - experience next-level qhd gaming performance",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WUdBOJfhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKGHMCQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKGHMCQS",
     "description": "Gawfolk 32 Inch 4K Curved Monitor 60Hz is a strong alternative worth comparing directly against the top pick. Ultra-clear 4K uhd visuals: experience sharp and detailed images with 3840*2160 resolution. Smooth 60hz with freesync: enjoy tear-free gameplay with onboard freesync technology for casual gaming.\n\n4 ports ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultra-clear 4K uhd visuals: experience sharp and detailed images with 3840*2160 resolution",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VsKcYK+cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFBC2J25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFBC2J25",
     "description": "Samsung 32\" S3 (S39GD) Series FHD 100Hz Curved Monitor is a low-cost pick that doesn't skip the essentials. A truly immersive viewing experience. 1 the 100hz refresh rate reduces lag and motion blur so you don’t miss a thing in fast-paced moments.\n\nGawfolk 4K Curved Monitor 32 Inch is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Curved for enriched engagement",

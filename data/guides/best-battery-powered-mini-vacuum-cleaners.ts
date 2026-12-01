@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mrnCLIfgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG1NGT9N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG1NGT9N",
     "description": "Cordless Handheld Car Vacuum Cleaner: 7-in-1 & 16000Pa Strong Suction is the strongest all-around choice here. The handheld vacuum engineered with premium brushless motor technology generates powerful 16000pa suction to deep clean every inch of your vehicle. Pro 7-in-1 cleaning kits: experience professional cleaning with our advanced car vacuum that includes seven dedicated accessories: brush, blower, and nozzle supporting multiple modes.\n\nAgainst FAOGO Car Vacuum Portable Cordless, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Handheld vacuum engineered with premium brushless motor technology generates",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DgqiwzP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDP6YKSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDP6YKSS",
     "description": "FAOGO Car Vacuum Portable Cordless is a strong alternative worth comparing directly against the top pick. 35,000Pa ultra-strong suction & brushless motor: clean effortlessly with 35,000pa powerful suction, removing dust, pet hair, crumbs, and debris from cars, homes, and tight spaces. This handheld car vacuum provides six functions in one compact device with 11 accessories.\n\nWeighing this against Cordless Handheld Car Vacuum Cleaner: 7-in-1 & 16000Pa Strong Suction, this cordless handheld vacuum is designed for hassle-free cleaning ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "35,000Pa ultra-strong suction & brushless motor: clean effortlessly with 35,000pa powerful suction",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xfKQkvBiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YXZ4L8T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YXZ4L8T",
     "description": "DEWALT 20V Handheld Vacuum Cordless is the top-tier pick in this comparison. 46 CFM provides powerful performance for picking up common construction debris, from drywall dust to screws and nails, making it an ideal cordless vacuum cleaner for demanding tasks. The convenient belt clip frees your hands for more efficient work and can be custom-mounted on either side, great for a small shop vac setup.\n\nCordless Handheld Car Vacuum Cleaner: 7-in-1 & 16000Pa Strong Suction is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "46 CFM provides powerful performance for picking up common construction debris",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511HgHkigvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP8TKCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP8TKCK",
     "description": "Melising Handheld Vacuum Cleaner Cordless is a strong alternative worth comparing directly against the top pick. Handheld vacuum cleaner is equipped with a high-performance brushless motor and upgraded cyclone technology delivering 23000pa suction power, ensuring deep cleaning for carpets, delicate surfaces, and pet hair. Our cordless vacuum cleaner is a multifunctional device with vacuuming, blowing, inflating and suction functions.\n\nCordless Handheld Car Vacuum Cleaner: 7-in-1 & 16000Pa Strong Suction covers similar ground, though elevate your cleaning experience with luxury handheld cordless car vacuum cleaner is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Handheld vacuum cleaner is equipped with a high-performance brushless",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n2DxNKAhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DAI5CF6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DAI5CF6",
     "description": "BLACK+DECKER dustbuster Handheld Vacuum is a strong alternative worth comparing directly against the top pick. Target dirt in tight spaces with a slim nozzle and crevice tool. Maintain strong suction power with cyclonic action that spins dust and debris away from the filter.\n\nCordless Handheld Car Vacuum Cleaner: 7-in-1 & 16000Pa Strong Suction lands in a similar spot overall, but the deciding factor between the two is quickly see dirt levels in the translucent, bagless dirt bowl.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Target dirt in tight spaces with a slim nozzle and crevice tool",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hwji9pb7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67",
     "description": "KMM Handheld Car Vacuum Cleaner is the most affordable pick here that still clears the capability floor for this category. The electric vacuum cleaner features a built-in 4000mAh battery with a fast-charging port. With just one-click disassembly, you can easily empty the dust cup and clean the vacuum.\n\nAgainst Cordless Handheld Car Vacuum Cleaner: 7-in-1 & 16000Pa Strong Suction, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Rechargeable battery & fast charging",

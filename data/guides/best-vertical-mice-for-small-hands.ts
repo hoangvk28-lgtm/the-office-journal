@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "57 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31ttLEqu0hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GNMPGM7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GNMPGM7G",
     "description": "Explicitly marketed and sized for small to medium hands, which is a genuine differentiator in a category where most products are built around an average to large hand.\n\n7-star rating against the limited sample size and check current buyer feedback specifically on scroll wheel reach before buying.",
     "specs": [
       "Explicit small/medium hand sizing",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "13,635 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nb5ALnDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S",
     "description": "The scroll wheel position on this compact body has generally positive buyer feedback for reach, though we recommend checking current reviews for your specific hand size before assuming it's a well suited fit.",
     "specs": [
       "Compact body",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PGrLfkUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS",
     "description": "Check current listing photos and buyer feedback for actual dimensions and scroll wheel reach before assuming a comfortable fit for your hand size.\n\nThe standout detail is that rechargeable battery. Balancing that out, not explicitly marketed as small-hand-specific.",
     "specs": [
       "Compact wireless body",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "15,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31rCoH07kzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC",
     "description": "This isn't marketed toward small hands specifically, so treat the mid-size fit as a reasonable middle ground rather than a guaranteed fit if your hands are notably smaller than average.",
     "specs": [
       "Mid-size body",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "181 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41VQ8m4r1iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4JNS3PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4JNS3PX",
     "description": "The lowest price in this guide, with a compact wired body and adjustable DPI, a genuine option for buyers with smaller hands who want to try a vertical grip without much financial commitment.\n\n1-star rating is more moderate than the other picks here, so weigh the very low price against a smaller review sample and less established brand track record.\n\nCompact body suits smaller hands. 1-star rating than other picks. Both are worth keeping in mind before deciding.",
     "specs": [
       "Wired USB connection",
@@ -334,7 +334,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,039 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41h3oxMYtPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FPAVUHC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FPAVUHC",
     "description": "This isn't marketed toward small hands specifically, so treat it as a reasonable mid-size option rather than a guaranteed fit if your hands are notably smaller than average.",
     "specs": [
       "Wired USB connection",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "3,694 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31vAjZuq+pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB",
     "description": "A low-cost wired pick with adjustable DPI and a strong review rating, offering a reasonably compact footprint for buyers who want to try a vertical grip without paying a premium.\n\nCheck current listing photos and buyer feedback for actual dimensions and scroll wheel reach before assuming a comfortable fit for smaller hands specifically.\n\nThat said, not explicitly marketed as small-hand-specific.",
     "specs": [
       "Wired USB connection",

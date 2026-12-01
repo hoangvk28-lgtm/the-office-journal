@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31a8jB3B5DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BT37S2J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BT37S2J8",
     "description": "Durable Heavy Portable Large Warmer Safe Plate for Candle Jar & Mug Warmer is our overall pick in this lineup. Large electric candle warmer brings you joy with the fragrances of your favorite candles & no need to lit them up! Our model is the well suited fit to be used as a mug warmer.\n\nThe gap between this and Home-X Mug Warmer isn't in the essentials, it shows up in the m heater plate is 4” width & includes a switch with light signal.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Long lasting scent and safe",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oriSCkd1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FL5V5N0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FL5V5N0",
     "description": "Home-X Mug Warmer is a strong alternative worth comparing directly against the top pick. Heated plate keeps mugs and beverages warm. Keep the morning coffee hot at your desk while you work, or keep a cup of hot tea steamy while you relax on the couch.\n\nWeighing this against Durable Heavy Portable Large Warmer Safe Plate for Candle Jar & Mug Warmer, home-x is a registered trademark of simply home solutions ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Heated plate keeps mugs and beverages warm",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-WwbkIEaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRQBSP5W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRQBSP5W",
     "description": "Coffee Mug Warmer with Auto Shut-Off, Compact 17W Cup Warmer for Desk is a strong alternative worth comparing directly against the top pick. Enjoy coffee, tea, or cocoa at a steady sipping temperature. Gravity switch activates when a mug is placed and powers down when removed.\n\nDurable Heavy Portable Large Warmer Safe Plate for Candle Jar & Mug Warmer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Enjoy coffee, tea, or cocoa at a steady sipping temperature",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CF37Ht34L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7RL95F3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7RL95F3",
     "description": "Gaiatop Mug Warmer is a strong alternative worth comparing directly against the top pick. The tea warmer equipped with LED digital display, intuitively show the temperature and working status; waterproof glass heating panel, easy to clean, just wipe to clean it, enjoy hot beverages at home.\n\nSet next to Durable Heavy Portable Large Warmer Safe Plate for Candle Jar & Mug Warmer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "3 Temperature settings",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41blmNvb4FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1SXS18W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1SXS18W",
     "description": "Coffee Mug Warmer for Desk-Smart Candle Warmer Digital Display is a strong alternative worth comparing directly against the top pick. The low, medium, high-temperature modes cater to your various drinking preferences. Our compact mug warmer is a product that you can take anywhere.\n\nSet next to Durable Heavy Portable Large Warmer Safe Plate for Candle Jar & Mug Warmer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Coffee warmer with 3 temperature settings",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TE5MEFVFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PG5PGG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PG5PGG2",
     "description": "Candle Warmer Plate Safely Releases Scents Without a Flame- Used as Candle Jar is the priciest pick in this lineup. This electric jar warmer allows you to safely enjoy the beautiful smells of your favorite candles without ever having to see or worry about a flame. This reliable desk and kitchen top warmer will ensure your favorite coffee/tea and soups will be maintained at well suited temperature.\n\nWeighing this against Durable Heavy Portable Large Warmer Safe Plate for Candle Jar & Mug Warmer, you can place the warmer on almost any flat surface ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Safely release candle scent",

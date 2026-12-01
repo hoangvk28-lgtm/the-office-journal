@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31rSOobJGTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DNL4C9J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DNL4C9J",
     "description": "The ThinkPad Universal USB-C Dock is Lenovo's current official USB-C dock, designed for ThinkPads and, according to Lenovo, managed alongside its power and firmware features. It provides multiple display outputs over one USB-C connection.\n\nThe listing summary doesn't give exact ports or charging wattage; check Lenovo's compatibility list and specifications for your model.",
     "specs": [
       "Type: official Lenovo USB-C dock (40AY0090)",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21kWViXaTGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07R68XHZ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07R68XHZ9",
     "description": "The ThinkPad USB-C Dock Gen 2 is an earlier official generation, slightly cheaper than the Universal Dock at the time of writing, with multiple display and data ports.\n\nAs an older model, check that your ThinkPad is on its compatibility list.",
     "specs": [
       "Type: official Lenovo USB-C Dock Gen 2 (40AS0090US)",
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31-ovEq45xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JH1RWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JH1RWR",
     "description": "Lenovo's travel dock is compact and light, supports two displays and was the cheapest new official Lenovo dock here at the time of writing.\n\nIt has fewer ports than a desk dock.",
     "specs": [
       "Type: official Lenovo travel dock",
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/414z1GkuogL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDVVC7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDVVC7Q",
     "description": "This is a renewed version of Lenovo's Universal USB-C Dock with dual monitor support. At the time of writing, however, it was listed above the new dock's price, so it only makes sense if the new unit is unavailable or its price rises.\n\nCheck the seller's warranty terms for renewed products.",
     "specs": [
       "Type: official Lenovo Universal Dock, renewed",
@@ -157,7 +157,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime gives a Lenovo laptop more ports than any Lenovo dock here, 14, with 160W of total output, dual 4K displays and 10Gbps data.\n\nCharging to the laptop itself is limited to 100W under standard USB-C, with the rest shared among devices.",
     "specs": [
       "Ports: 14",
@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "For ThinkPads with a Thunderbolt 4 or USB4 port, the Plugable TBT-UDM offers certified Thunderbolt 4, dual 4K over HDMI or a single 6K display, 100W charging and driverless setup.\n\nOn a plain USB-C port it won't deliver its full capability.",
     "specs": [
       "Connection: certified Thunderbolt 4",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41e9eAIvbjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ",
     "description": "The UGREEN Revodok Pro is by far the cheapest option here, under $30 at the time of writing, with dual 4K at 60Hz over HDMI, 10Gbps data and 100W passthrough charging in a compact hub.\n\nIt has fewer ports and no Ethernet, and dual display depends on your laptop.",
     "specs": [
       "Type: 7-in-1 USB-C hub",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/310OoVrsP4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM",
     "description": "The Anker Nano supports three displays, has a 10Gbps USB-C port and 100W charging, and includes a detachable 6-in-1 hub for travel.\n\nIt was priced close to the official Lenovo docks at the time of writing, and three-display support depends on your laptop.",
     "specs": [
       "Displays: 3",

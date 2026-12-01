@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416ojTtXYiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V",
     "description": "Osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher is the top pick in this comparison. The osee gostream deck video switcher comes with 4 HDMI inputs and 2 HDMI outputs, allowing you to connect four different media sources and two displays for multiview and monitoring. The osee gostream deck video switcher features various audio control buttons and adjustable knobs.\n\nThis live streaming video switcher can simultaneously stream to 3 platforms like youtube, facebook, zoom, or any RTMP server via the ethernet port, a detail worth checking closely before choosing between this and RGBlink Mini V3 Video Switcher with Customizable Features via TAO Cloud, 4K.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Rich connection ports",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ROm1iNP2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKG4MWZM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKG4MWZM",
     "description": "RGBlink Mini V3 Video Switcher with Customizable Features via TAO Cloud, 4K is a strong alternative worth comparing directly against the top pick. Flexible tao cloud activation, unlock premium functions via monthly or lifetime plans (not exceeding $100 total lifetime cost). Step for activation, upgrade your mini v3 to the lastest frimware before use.\n\n1\" touch screen, and professional t-bar control, making it the ideal video switcher for live streaming and multi-cam productions.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Flexible tao cloud activation, unlock premium functions",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+toEHVmmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LD65DC7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LD65DC7",
     "description": "RGBlink Mini Video Mixer Switcher with 4 x HDMI Inputs 2K Input/Output Real is a strong alternative worth comparing directly against the top pick. Elevate your live production - the rgblink mini is more than just a video switcher. Solo streaming simplified - designed with simplicity in mind, the mini packs a punch for solo streamers.\n\n0 output of rgblink mini connects to any computer and is identified as a webcam, so it can work for all streaming software of social media platforms! Is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Elevate your live production - the rgblink",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aXpEMzY6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTJ14DMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTJ14DMR",
     "description": "Video Switcher for Live Streaming is a strong alternative worth comparing directly against the top pick. Dual 4k60 input & 1080p output: the vixlw capture card is equipped with two 4k60 HDMI input ports, enabling you to connect two different signal sources simultaneously, such as cameras or gaming devices. 5mm microphone as well as audio input/output ports.\n\n0, which is the main thing that distinguishes this pick from osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Dual 4k60 input & 1080p output",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kgMfxbQGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G29ZHNG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G29ZHNG5",
     "description": "VIKINYEE Video Switcher Controller is a strong alternative worth comparing directly against the top pick. Master your live stream with this 8-channel pgm/pvw console. Switch between MIDI mode for live production software (vmix, obs) and standard keyboard mode for custom hotkeys in any app.\n\nOsee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher lands in a similar spot overall, but the deciding factor between the two is fine-tune audio with 4 precision knobs, ideal for a 4-way mixer setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Pro video switcher controller",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417oNGbLD1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBP925KT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBP925KT",
     "description": "Osee GoStream Deck Pro 4-Ch HDMI Live Streaming Video Mixer Switcher is the priciest pick in this lineup. Record high-bitrate mp4 video directly to a sd card while outputting via USB to streaming software such as obs, zoom, or teams. Built-in hardware encoder allows live streaming via ethernet to up to 3 platforms simultaneously without requiring an external computer.\n\nOsee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher lands in a similar spot overall, but the deciding factor between the two is connect up to 4 HDMI sources plus an extra USB camera input to seamlessly mix cameras, laptops, and webcams.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Sd card recording & USB streaming",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SfAjYjdsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8MSP967?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8MSP967",
     "description": "0 Switch 2 Computers Sharing USB C & A Devices is a strong alternative worth comparing directly against the top pick. 2 pcs share multiple devices: ugreen 2-in 4-out USB switcher supports 2 computers sharing 4 USB devices like keyboards, mouses, printers, headphones, and USB cameras. 0 switch provides 1 USB c port and 3 USB a ports to support connecting various USB devices, extending more ports for two computers.\n\nYou can hide the USB switch to tidy up the desktop and save space, and then use the controller to switch devices ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "2 pcs share multiple devices",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ll9M3dnWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H",
     "description": "0 HDMI KVM Switch for 2 Computers 1 Monitor is the most affordable pick here that still clears the capability floor for this category. This HDMI kvm switch with two HDMI ports allows control of two computers, enabling them to share a single monitor along with keyboard and mouse. 0 ports with ultra-fast data transfer speeds up to 5gbps, including 3 USB-a ports and 1 USB-C port for broader device compatibility.\n\nOsee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher covers similar ground, though switch supports stunning 4K resolution at 60hz, ensuring crystal-clear and highly detailed visuals for your monitors is what tips the choice one way or the other.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Kvm switch 1 monitors 2 computers",

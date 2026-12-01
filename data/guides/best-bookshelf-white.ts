@@ -49,7 +49,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "1,049",
     imageUrl: "https://m.media-amazon.com/images/I/5145tO05s8L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CKRJS67K?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CKRJS67K",
     description:
       "7 inches deep, it slots into corners most full-size bookshelves can't touch.\n\nFour adjustable feet and an anti-tilt wall mount kit round out a build that stays stable despite its slim profile, making it an easy top pick for renters or anyone who might rearrange furniture down the line.",
     specs: [
@@ -81,7 +81,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "1,757",
     imageUrl: "https://m.media-amazon.com/images/I/41Jl8corSNL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0B9XZZH1W?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0B9XZZH1W",
     description:
       "3 inches, so it hugs the wall without eating into floor space. A built-in anti-collapse stability device backs up the open shelving, and each tier is rated to hold 22 lbs.\n\n6 inches wide, it has room for a serious book collection while still fitting cleanly against a wall in a living room, bedroom, or office.\n\nAnti-collapse stability device built in.",
     specs: [
@@ -112,7 +112,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "2,846",
     imageUrl: "https://m.media-amazon.com/images/I/41czXLWqp3L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0D3T2R4L4?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0D3T2R4L4",
     description:
       "The SUNMORY takes a tree-shaped silhouette that's arguably the most visually interesting design in this list, staggering 6 tiers around 2 joinable open storage cabinets at the base.\n\nSUNMORY backs it with a 2-year warranty plus lifetime support, longer coverage than most competitors offer, and includes an anti-tip kit for safe wall anchoring.\n\n2-year warranty with lifetime support.",
     specs: [
@@ -144,7 +144,7 @@ export const products: GuideProduct[] = [
     rating: "4.3",
     reviews: "1,546",
     imageUrl: "https://m.media-amazon.com/images/I/31zaJI1xQdL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BNJ2SCR9?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BNJ2SCR9",
     description:
       "The VASAGLE CUSTOS carries the highest total capacity among open-shelving white bookcases in this list at 154 lbs, spread across 4 fully adjustable shelves that can be set to 3 different height positions. A footless H-shaped frame gives it a modern look that skips the usual four-leg base.\n\nA slot-in back panel adds rigidity without extra tools, and at 22 lbs per shelf it comfortably handles a mixed load of books, binders, and decor in a Cloud White finish.",
     specs: [
@@ -176,7 +176,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "766",
     imageUrl: "https://m.media-amazon.com/images/I/51v0HhipEKL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0C5RK4NBT?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0C5RK4NBT",
     description:
       "This FOTOSOK pairs 3 open display shelves with 3 smooth-gliding drawers finished with aluminum handles, giving you roughly 100 gallons of combined storage for both displayed and hidden items. An anti-collapse iron plate reinforces the frame, addressing a common weak point on tall bookshelves. 6 inches wide, it's the best-looking white pick in this list for anyone who wants concealed storage without giving up open shelf display space.",
     specs: [
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "536",
     imageUrl: "https://m.media-amazon.com/images/I/51-W1x24xYL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BRPKSG14?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BRPKSG14",
     description:
       "The OSCHF carries the highest total weight capacity in this entire list at 400 lbs, or 80 lbs per shelf, thanks to P2 MDF shelving paired with genuine solid beech wood legs rather than the metal or composite legs found on most competitors. Three side panels on each shelf keep smaller items from sliding off the edges.\n\n5 inches wide it holds a serious book collection without towering over the room.",
     specs: [
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "499",
     imageUrl: "https://m.media-amazon.com/images/I/41aYIIYxIDL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0C4HK9PTC?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0C4HK9PTC",
     description:
       "The Bevfint is both the widest pick in this list at 33 inches and the highest per-shelf capacity among 5-tier white bookshelves at 60 lbs per shelf, a combination that makes it well suited to encyclopedias, binders, and other oversized items most bookshelves can't accommodate. FSC-certified MDF construction backs a sustainable sourcing claim most competitors skip. 8 inches of clearance on each shelf gives even tall hardcovers room to stand upright without leaning. Widest pick in this list at 33\".",
     specs: [

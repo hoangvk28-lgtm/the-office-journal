@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "2541",
     "imageUrl": "https://m.media-amazon.com/images/I/317kzwqRXbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004LAMJVI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004LAMJVI",
     "description": "6\" interior), this is the smallest confirmed footprint in this entire comparison, pocket-adjacent in scale. A resettable three-digit mechanical combination needs no batteries, and a tethering cable secures it to a fixed object rather than requiring bulky mounting hardware.\n\nAt this size, the manufacturer positions it specifically for compact items like keys, cash, credit cards, and USB drives, not a passport or larger documents, an honest scope match for the smallest safe here.\n\nNo-battery mechanical reliability at the smallest scale. That said, interior too small for a passport or larger documents.",
     "specs": [
       "2.6×5.9×8.0 in exterior, 2.4×5.3×6.6 in interior, smallest here",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "187",
     "imageUrl": "https://m.media-amazon.com/images/I/41BeFzmCRBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F98ZD7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F98ZD7P4",
     "description": "23 cubic feet, this is the smallest digital-keypad pick in this comparison, with a customizable 3-8 digit password despite the compact size. Reinforced solid steel wall structure with double solid door bolts backs the security even at this scale.\n\nFour pre-drilled mounting holes plus two expansion bolts make this mountable despite being one of the smallest picks here, and a magnetic lock auto-locks for convenience, with two emergency keys included as backup.",
     "specs": [
       "0.23 cu ft, smallest confirmed keypad option here",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "12\" interior), this is compact while still fitting a passport flat, a real capability check smaller picks in this comparison can't match. A magnetic auto-locking door closes and secures itself immediately.\n\nReinforced solid steel construction with dual door locking bolts backs the physical security, and pre-drilled mounting holes with included bolts let you anchor it despite the small footprint.\n\nCompact footprint that still fits a passport flat.",
     "specs": [
       "9.05×6.69×6.69 in exterior, 6.29×8.9×5.12 in interior",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "71-inch steel reinforcement bolts and hidden hinges back the mounting, and pre-drilled installation holes let you fix it under a closet, drawer, or table despite the compact footprint.\n\nThe standout detail is that USB-C backup power at a compact footprint. Balancing that out, no confirmed usage history for this specific listing yet.",
     "specs": [
       "9.06×6.69×6.69 in exterior, compact scale",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "17441",
     "imageUrl": "https://m.media-amazon.com/images/I/41rUL1UQtbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DDFQHVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DDFQHVP",
     "description": "A compact portable lockbox with a 2-layer design: a removable 5-compartment coin tray on top for sorting small items, with the bottom space for larger flat items. A built-in handle makes it easy to carry despite the small size.\n\nThis is portable rather than mountable, and 2 keys are included for backup, at the lowest price in this comparison. Note this is a basic privacy lockbox rather than a mountable security safe, worth weighing against your actual security needs at this size.\n\nCompartmentalized tray helps organize small items.",
     "specs": [
       "Compact portable lockbox, 2-layer design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2807",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZBhxLuCQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34",
     "description": "We're direct about the tradeoff here: this is larger than the pure security boxes in this comparison, but it's the smallest fire-rated pick available, UL Classified to endure 1/2 hour at 1550°F with a separate ETL verification for digital media. Miniaturization for pure security boxes often sacrifices fire protection entirely, which this pick doesn't.\n\nBolt-down hardware ships included, and a built-in carrying handle supports travel or home use, with 2 keys included for the flat key lock.\n\nSmallest available fire-rated pick, a genuine construction tradeoff over pure security boxes. Both are worth keeping in mind before deciding.",
     "specs": [
       "Smallest confirmed fire-rated option in this comparison",
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "18027",
     "imageUrl": "https://m.media-amazon.com/images/I/41oN5m8A2mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ",
     "description": "A tether cable secures this compact safe to a fixed object rather than needing mounting hardware, useful at this size where a very small safe is also very easy to simply pocket and walk away with if unsecured. A set-your-own four-digit combination avoids carrying a key.\n\nA dedicated ear bud or charging cable access port lets you charge a phone while it stays locked and tethered, and shock-absorbing foam construction is designed to be water-resistant, a genuine consideration at a size prone to more handling and travel wear.",
     "specs": [
       "Compact, tether cable for anti-removal at small scale",

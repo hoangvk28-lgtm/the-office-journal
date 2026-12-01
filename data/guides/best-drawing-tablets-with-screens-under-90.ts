@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y3uxz374L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK",
     "description": "The VEIKK VK1200 V2 is the only tablet here with a screen, and it is the one to look at if drawing directly on the image matters more than staying under $90. At about $143 at the time of writing, it is over the budget.\n\nVEIKK lists an 11.6-inch fully laminated screen with anti-glare glass, a battery-free pen with 16,384 pressure levels and tilt support. Lamination reduces the gap between the pen tip and the image.\n\nA pen display also needs a computer and cable connection; check the included cables and your computer's ports before ordering.",
     "specs": [
       "Screen: 11.6\", fully laminated, anti-glare glass",
@@ -64,7 +64,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XyiBg5lAS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092QL5HFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092QL5HFK",
     "description": "The Huion H420X is the lowest-cost way to try digital drawing: a screenless tablet with a battery-free pen offering 8,192 pressure levels.\n\nHuion lists a 7mm thickness and 167g weight, making it easy to carry, and compatibility with Windows 7 or later, macOS 10.12 or later and Android 6.0 or later.\n\nIts small size means a small drawing area, which suits sketching, signatures and photo touch-ups more than broad strokes. Larger tablets here cost only a little more.",
     "specs": [
       "Type: screenless pen tablet",
@@ -94,7 +94,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QUDvbQX0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF",
     "description": "The Wacom Intuos Small is the pick for buyers who want the established brand in pen tablets: a screenless tablet with Wacom's battery-free EMR pen, which Wacom says works with any software.\n\nWacom describes it as suited to drawing, painting, photo and video editing and marking up documents.\n\nAs the name says, it is small, and it costs more than similarly sized tablets from Huion. The listing does not give an active area or pressure level figure.",
     "specs": [
       "Type: screenless pen tablet",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ksr0Ee8BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P82FSFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P82FSFW",
     "description": "The UGEE M708 is the choice if drawing room matters: UGEE lists a large active area and a battery-free pen with 16,384 pressure levels.\n\nIt is designed for left- or right-handed use and comes with a pen holder and extra pen tips. It costs a few dollars less than the Wacom Intuos Small at the time of writing.\n\nA larger tablet takes more desk space. Compatibility varies by model version, so check the listing against your operating system.",
     "specs": [
       "Type: screenless pen tablet",
@@ -153,7 +153,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iZmynD2WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XYN3HDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XYN3HDX",
     "description": "This UGEE listing appears to be closely related to the M708: its specifications reference the M708 pen and list compatibility with Windows 7, 8, 10 and 11 among other systems.\n\nThe listing gives fewer details than the M708 entry above, including no active area or pressure figure.\n\nCompare both UGEE listings side by side before ordering; if they are the same tablet, choose whichever is cheaper at the time you buy.",
     "specs": [
       "Type: screenless pen tablet",
@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VNZjRAQ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX",
     "description": "The Huion H640P is the compact pick for people who want shortcut keys: six customizable buttons for commands such as undo, zoom or brush switching, so you can keep your hand on the tablet.\n\nIt has a 6 x 4-inch area and a battery-free PW100 pen with 8,192 pressure levels, and Huion lists support for Mac, Windows, Linux and Android 6.0 or later.\n\nThe drawing area is modest, though larger than the H420X's, for only a few dollars more.",
     "specs": [
       "Type: screenless pen tablet",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UNYNGpeHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TC1N6JS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TC1N6JS",
     "description": "The XOPPOX tablet suits anyone who wants to annotate documents and presentations as well as draw: XOPPOX lists compatibility with Microsoft Word, Excel and PowerPoint.\n\nIt has shortcut keys and a battery-free pen with 8,192 pressure levels. XOPPOX lists support for Windows XP through 11, Android 4.4 and later and macOS 11 or later, but not iPhone, iPad or Chromebook.\n\nThe listing does not give an active area.",
     "specs": [
       "Type: screenless pen tablet",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UGaWTwb5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06WLGJDX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06WLGJDX5",
     "description": "This graphics tablet is the most complete kit here: a 10 x 6-inch active area, a tilt-supporting pen with 8,192 pressure levels, a paper-like textured surface, and a bundle including a pen stand, eight spare nibs, a drawing glove and cleaning supplies.\n\nThe listing claims compatibility with Windows, macOS, ChromeOS 88 or later and Linux, which makes it the broadest here.\n\nIt is the most expensive screenless tablet in this guide at about $50 at the time of writing. The listing text refers to the UGEE M708, so it may be a UGEE product sold under a generic name; check the brand before ordering.",
     "specs": [
       "Type: screenless pen tablet",

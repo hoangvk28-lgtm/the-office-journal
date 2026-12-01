@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BjIxJO-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBBXDB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBBXDB9",
     "description": "Dig into the spec sheet and ComMarker B6 30W Fiber Engraver holds up. Commarker b6 laser engraving machine uses 30w jpt m7 laser source with engraving speed 15,000mm/s. Commarker b6 30w fiber laser engraving machine with touch screen for auto focus, compact size only 13kg.\n\nIt doesn't stop there either. Fiber laser marking engraver supports lightburn and ezcad2 (we provide). This fiber laser engraving machine can engrave stainless steel (best results), aluminum, gold, silver and alloys, and mark most painted products and non-transparent plastics. That combination alone makes it worth a second look.",
     "specs": [
       "Commarker b6 laser engraving machine uses 30w jpt m7 laser source",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FqJRS8cZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX8JNXNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX8JNXNC",
     "description": "Carve S4-30W Fiber Laser Marking Machine earns its spot here for one clear reason: S4 comes with two replaceable lenses, 110mm and 200mm, to accommodate diverse engraving needs.\n\nAdd to that It employs dual red laser alignment. S4 incorporates multiple safety features. Not a bad tradeoff for what you're paying.",
     "specs": [
       "S4 comes with two replaceable lenses, 110mm and 200mm, to accommodate",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VG51E28pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4VHBDHZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4VHBDHZ",
     "description": "What sold us on WTTTOOLS Fiber Laser Engraver 30W PRO Laser Marking Machine Battery/AC Handheld is simple. Wtttools 30w pro handheld laser engraver features an od4+ protective cover, built-in fan, and optional distance-sensing or electromagnetic models for safer, high-precision marking. The upgraded handheld laser engraver features a strong magnetic base that firmly to metal surfaces for stable, low-vibration marking.\n\nAdd to that The pro protective cover of the laser marking machine provides od4+ laser protection to shield your eyes. The handheld laser marker features an 8-inch touchscreen that allows easy editing and quick parameter adjustment, making operation more intuitive and efficient. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Wtttools 30w pro handheld laser engraver features an od4+ protective cover,",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CsDfbUjxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH8DSJD8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH8DSJD8",
     "description": "39mW) Fiber Laser Marking Machine MAX is the pick that surprised us most in this lineup. Wtttools handheld laser engraver, with high quality max laser source and smart design which is convenient for marking. This laser engraver is embed with a 216wh removable battery which can be used cordless and engrave from various angles.\n\n05m³, and there is a host handle at the machine which is easy to carry and do not limit by the space. The handheld laser marker machine engrave many materials, including metal and non-metal materials, such as gold, silver, copper steel, paper, plastic, leather, etc. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Wtttools handheld laser engraver, with high quality max laser source",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wllKO415L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH8KHPKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH8KHPKW",
     "description": "Fiber Laser Engraver Handheld Laser Marking Machine 30W Portable Laser Marker is the pick that surprised us most in this lineup. 8 inch touch screen with built-in ezcad, multi-language support and standalone operation.\n\nIntelligent autofocus and red light preview, marking accurately every time. After-sales support - sfx has been manufacturing laser products since 2004. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Portable fiber laser engraving machine weighs only 14 lbs/6.35 kg",

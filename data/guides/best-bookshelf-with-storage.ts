@@ -49,7 +49,7 @@ export const products: GuideProduct[] = [
     rating: "4.4",
     reviews: "10,020",
     imageUrl: "https://m.media-amazon.com/images/I/41bLosk4A6L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B08HHKFPMD?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B08HHKFPMD",
     description:
       "Each cube measures roughly 30x30x30cm (about 27 liters) and holds up to 15 lbs, and the PP plastic, ABS resin, and metal-frame construction assembles without tools. Because the cubes are fully modular, you can reconfigure the layout to fit a corner, a long wall run, or a narrow gap, and it's compatible with standard 11-inch fabric storage bins if you want to hide contents entirely. For sheer value and flexibility, this is the easiest pick to recommend. Cheapest option in this list.",
     specs: [
@@ -82,7 +82,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "2,846",
     imageUrl: "https://m.media-amazon.com/images/I/41Ed-X-hfmL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0C88XTSMM?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0C88XTSMM",
     description:
       "The SUNMORY combines a tree-shaped, 6-tier open shelf design with 2 storage cabinets at the base that can be joined together into one larger enclosed unit. It's backed by a 2-year warranty with lifetime support, more comprehensive coverage than most bookshelves in this price range.\n\nThe vintage faux-wood finish suits tight corners well given its narrow footprint, and an anti-tip kit is included for wall anchoring.",
     specs: [
@@ -115,7 +115,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "2,298",
     imageUrl: "https://m.media-amazon.com/images/I/51P0hhxgYxL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0H5VH3H97?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H5VH3H97",
     description:
       "8 lbs, split across 2 open tiers up top and a 2-door cabinet with 3 adjustable shelves below, offering 5 different height configurations to fit taller or shorter items. The two-tone cloud white and warm brown finish gives it a farmhouse look that suits a wider range of decor than the metal-frame picks here.\n\n5-inch base clearance lets automated vacuums pass underneath without getting stuck, a small but useful detail. The 2-door cabinet fully hides clutter, unlike the open cabinets on several other picks in this list.\n\nFully enclosed 2-door cabinet hides clutter.",
     specs: [
@@ -148,7 +148,7 @@ export const products: GuideProduct[] = [
     rating: "4.0",
     reviews: "415",
     imageUrl: "https://m.media-amazon.com/images/I/31cCEYTHIgL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BWMY3MJH?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BWMY3MJH",
     description:
       "The Furinno LUDER is built from CARB and FSC-certified composite wood, meaning it meets stricter formaldehyde-emission and sustainable-sourcing standards than most budget bookshelves. It combines 4 open tiers with a single bottom door cabinet for enclosed storage, all within an extremely compact 12-inch-wide footprint.\n\nTotal capacity runs 75 to 95 lbs depending on shelf, modest compared to other picks here, but the tiny footprint makes it one of the few options that fits in a dorm room or narrow apartment hallway.",
     specs: [
@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "1,257",
     imageUrl: "https://m.media-amazon.com/images/I/31nW-tOFxPL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BXL3PZKR?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BXL3PZKR",
     description:
       "3 inches wide, the FOTOSOK Media Tower is the slimmest pick in this list, built from particleboard with 8 adjustable cubby tiers stacked vertically. Four of the shelves adjust in height, which makes it especially good for organizing CDs, DVDs, or a paperback collection where item sizes vary.\n\nIt also comes with an included iron mounting sheet for wall-mounting, useful if floor space is limited or you want to keep it clear of a baseboard heater or vent. The slim profile means it holds less per shelf than wider picks, but it fits where nothing else will.\n\n8 adjustable tiers for varied item sizes.",
     specs: [
@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "3,069",
     imageUrl: "https://m.media-amazon.com/images/I/31-8gNCYRGL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B09DX34YB6?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B09DX34YB6",
     description:
       "8 inches on every side, built from ABS connectors and PP panels over a metal frame. The DIY layout is both expandable and stackable, so you can start smaller and add more cubes later as storage needs grow.\n\nHigh-foot connectors lift the frame slightly off the floor, which helps resist moisture buildup underneath, and it's compatible with any standard fabric bin if you want a mix of open and hidden cubes. At 11 lbs per cube, it handles books, folded clothes, or bins with room to spare.\n\nExpandable and stackable over time.",
     specs: [
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "766",
     imageUrl: "https://m.media-amazon.com/images/I/51v0HhipEKL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0C5RK4NBT?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0C5RK4NBT",
     description:
       "7 stars, combining 3 open baffled shelves with 3 smooth-glide drawers finished in brushed aluminum handles.\n\nTotal storage works out to roughly 100 gallons combined between the open shelves and drawers, rated for 95 lbs overall. It's a strong pick for anyone who wants a tall storage tower with a mix of open display and enclosed drawer space.",
     specs: [
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "187",
     imageUrl: "https://m.media-amazon.com/images/I/31yQT5-GJBL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0D2KNG8SR?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0D2KNG8SR",
     description:
       "The DICTAC is the most versatile pick in this list, functioning equally well as a pantry cabinet, bathroom storage unit, office shelf, or living room bookcase thanks to its 6 distinct storage zones: 3 slide-out drawers, 3 tiers of open shelving, and a dedicated top storage area. The particle board construction is waterproof and scratch-resistant, which matters if it ends up in a kitchen or bathroom rather than a living room.\n\n23 inches tall, it's the tallest pick here, and an anti-tip kit is included given the height. 7 stars despite a smaller review sample.\n\n6 distinct storage zones in one unit.",
     specs: [

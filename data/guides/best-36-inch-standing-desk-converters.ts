@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41lRsmegvML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4T8DJW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4T8DJW7",
     "description": "On price, it comes in below FITUEYES Height Adjustable Standing Desk 36 Inch Wide Sit to Stand Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, None significant at this price and review level.",
     "specs": [
       "36 inch platform"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,550",
     "imageUrl": "https://m.media-amazon.com/images/I/51sPBSqTYXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCT6VS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCT6VS",
     "description": "A well-reviewed 36 inch alternative to the VIVO top pick at a similar price, worth comparing directly.",
     "specs": [
       "36 inch platform"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,550",
     "imageUrl": "https://m.media-amazon.com/images/I/51s11gEjB2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TBDMJPK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TBDMJPK",
     "description": "The same 36 inch FITUEYES design and review pool as the alternative pick, listed separately.\n\nOn the other side, Duplicate of the other FITUEYES listing, check stock.",
     "specs": [
       "36 inch platform"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "97",
     "imageUrl": "https://m.media-amazon.com/images/I/41-wbYmFoXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRDQQML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRDQQML",
     "description": "The lowest price for a confirmed 36 inch converter in this comparison, marketed specifically for its effortless lift mechanism.",
     "specs": [
       "36 inch platform, effortless lift mechanism"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "73",
     "imageUrl": "https://m.media-amazon.com/images/I/41AqM0yRs2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVCDDCYG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVCDDCYG",
     "description": "A low-cost 36 inch platform from FlexiSpot, a well-established standing-desk brand, at a similarly low price to the SANODESK alternative.",
     "specs": [
       "36 inch platform"

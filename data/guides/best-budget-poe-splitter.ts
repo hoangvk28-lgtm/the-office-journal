@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hMbbRKWkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MOIDXZ0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MOIDXZ0",
     "description": "This splitter's listing specifically states 3 years of TRENDnet Manufacturer Protection alongside NDAA compliance, a meaningfully longer warranty and institutional compliance than typical budget splitters offer at this price. 5mm jumper cable for broader device connector compatibility.\n\nCompared to the ANVISION pick below, this one's single-unit price with a 3-year warranty and NDAA compliance delivers genuine long-term value and institutional trust at a lower cost.\n\nBest for buyers who want the longest warranty and voltage flexibility from a trusted brand at a reasonable price.",
     "specs": [
       "Adjustable 5V/9V/12V via DIP switch",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Us67oHdDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01JCLJVMU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01JCLJVMU",
     "description": "This adapter's listing specifically states multi-size tips for adjustable 5V/9V/12V DC output up to 18-24 watts, delivered as a 2-pack with a 2-year warranty, the longest stated warranty period among the picks in this comparison. 3af compliance delivers power up to 328 feet.\n\nCompared to the TRENDnet pick above, this one's 2-pack format and multi-size tip system provide both quantity value and connector flexibility, useful for converting two different non-PoE devices with different connector needs.\n\nBest for buyers converting two devices with different connector needs who want a longer warranty.",
     "specs": [
       "2-pack, adjustable 5V/9V/12V, multi-size tips",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41z093mhMgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQZ8DTMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQZ8DTMD",
     "description": "3af/at PoE source and is not suitable for 9V/12V devices or 24V passive PoE. This honest disclosure prevents a buyer from assuming broader compatibility than the splitter actually provides.\n\nCompared to the TRENDnet and ANVISION picks above, this one's USB-C connector specifically matches modern devices like Raspberry Pi and smart home gadgets that use USB-C rather than a DC barrel jack, at the lowest per-unit price in this comparison.\n\nBest for buyers converting two USB-C 5V devices like Raspberry Pi setups at the lowest per-unit price.",
     "specs": [
       "2-pack, fixed 5V/2.4A (12W max) USB-C",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Bc62TI82L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZH5V89T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZH5V89T",
     "description": "4A (12W max) output, the lowest single-unit price in this comparison. 1mm DC plug fits household IP cameras and similar 5V devices, with an explicit warning that it does not suit 12V-powered equipment.\n\nCompared to the multi-pack picks above, this one's single-unit format suits buyers who only need to convert one 5V device without paying for additional units they won't use.\n\nBest for buyers who only need to convert a single 5V device at the lowest single-unit price.",
     "specs": [
       "5V/2.4A (12W max), 5.5x2.1mm DC plug",

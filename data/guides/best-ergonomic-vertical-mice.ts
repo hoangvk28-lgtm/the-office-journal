@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "14,970 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Ig2YzI5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT",
     "description": "Backs its ergonomic claim with a steep, disclosed tilt angle and a thumb rest shaped to reduce reach for side buttons, which is more measurable than a generic 'ergonomic' label with no design specifics.\n\nThe higher price is at least partly justified by build materials and dual connectivity, though buyers should still weigh whether the price premium over simpler picks matches their actual needs.\n\nDual connectivity for multiple devices.",
     "specs": [
       "Steep, disclosed tilt angle",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "13,635 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nb5ALnDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S",
     "description": "A gentler, still disclosed tilt angle paired with a more compact body, which is a genuine ergonomic differentiator for buyers whose hands are smaller than the average this category is usually designed around.\n\nThe brand offers this alongside a steeper full-size model, giving buyers an actual choice of angle rather than one fixed design labeled ergonomic for everyone.\n\nThe standout detail is that gentler angle may shorten the adjustment period. Balancing that out, less pronounced angle means a smaller ergonomic benefit for severe cases.",
     "specs": [
       "Gentler, disclosed tilt angle",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "15,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31rCoH07kzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC",
     "description": "It lacks the disclosed precision specs of the premium picks, so treat it as a solid general ergonomic option rather than one engineered around a specific measurable angle.",
     "specs": [
       "Mid-range tilt angle",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "53,313 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31z5JT0yL+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC",
     "description": "It does not offer the size options or precision-shaped thumb rest of premium picks, so treat this as a starting point to confirm you like the vertical grip before spending more on a more feature-rich ergonomic design.\n\nLow price for testing the ergonomic grip. Both are worth keeping in mind before deciding.",
     "specs": [
       "Moderate tilt angle",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "2,295 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31o5C5jFQAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00427TAIK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00427TAIK",
     "description": "One of the longest-running ergonomic designs in the category, with a fixed, well-documented tilt angle that has years of buyer feedback behind it rather than a newer, unproven claim.\n\nGoing wired eliminates battery weight entirely, a genuine ergonomic upside some buyers find meaningfully changes the feel of an already unusual grip angle, though it means giving up wireless freedom.",
     "specs": [
       "Fixed, well-documented tilt angle",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PGrLfkUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS",
     "description": "A compact ergonomic body at a budget-to-mid price, with a rechargeable battery that avoids the weight and bulk of AA cells found in some entry-level ergonomic picks.\n\nIt lacks the precisely disclosed angle specs of the premium picks in this guide, so treat it as a solid general ergonomic option rather than one engineered around a specific measurable tilt.\n\nCompact body suits average to smaller hands. That said, less precisely disclosed angle specs than premium picks.",
     "specs": [
       "Compact ergonomic body",
@@ -364,7 +364,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,039 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41h3oxMYtPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FPAVUHC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FPAVUHC",
     "description": "It lacks the size options or dual connectivity of the premium picks, so treat this as a straightforward ergonomic mouse rather than one built around configurability.",
     "specs": [
       "Wired USB connection",
@@ -393,7 +393,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "3,694 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31vAjZuq+pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB",
     "description": "The lowest price in this guide for an ergonomic mouse, with an adjustable DPI sensor and a strong review rating despite the budget positioning, no battery weight since it's wired.\n\nIt lacks the disclosed precision angle specs of the premium picks, so treat it as a solid entry-level ergonomic option rather than one engineered around a specific measurable tilt.",
     "specs": [
       "Wired USB connection",

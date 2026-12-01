@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KUo4hWzQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2V28NHS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2V28NHS",
     "description": "BOXONLY 70mm Dia 113mm Flat Width EVA Heat Shrink Tubing Insulation is the strongest all-around choice here. 70 Mm; flat width: 113 mm; total length: 1 metres; shrinkage multiplier: 2:1; operating temperature: -55~+105°c (-67°f ~221°f; rated voltage: 1000v;. Made of new polymerised adhesive material with excellent insulating properties, it can effectively prevent leakage of electricity and safeguard the safety of wires.\n\nAgainst VTYFQMZAJGWP 3pcs Cord Boot Protector Power Cable Protective Sleeve 20x70mm, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "70 Mm; flat width: 113 mm; total length: 1 metres",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317YtGwvoaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HJVYYZXY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HJVYYZXY",
     "description": "VTYFQMZAJGWP 3pcs Cord Boot Protector Power Cable Protective Sleeve 20x70mm is the premium option here, positioned above the rest on price. Rubber, good elasticity, high heat resistance, durable.\n\nSide by side with BOXONLY 70mm Dia 113mm Flat Width EVA Heat Shrink Tubing Insulation, the real difference worth noting is angle grinder, cutting machine, electric tool, electric drill, cable protection, etc.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Rubber, good elasticity, high heat resistance, durable",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Np1FJooJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919ZXWLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919ZXWLY",
     "description": "Uxcell Black PVC Tube Wire Harness Tubing is a strong alternative worth comparing directly against the top pick. 3/16\" Inner dia, 1/4\" outer dia black PVC tubing for wire sheathing. 10Ft length wire harness tubing for electrical wire protection.\n\nHeld up against BOXONLY 70mm Dia 113mm Flat Width EVA Heat Shrink Tubing Insulation, both cover the basics equally well, what actually separates them is 221 Degrees fahrenheit (105 degrees celsius).\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "3/16\" Inner dia",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31S5BfafgQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GJXHZ4R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GJXHZ4R",
     "description": "Uxcell Heat Shrink Tubing is a strong alternative worth comparing directly against the top pick. 55~+105°C (-67°f~221°f) ; voltage rating: 1000v.\n\nWeighing this against BOXONLY 70mm Dia 113mm Flat Width EVA Heat Shrink Tubing Insulation, 1Pcs x heat shrink tubing ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Before shrink dia",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419vmbl0NRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3W578VF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3W578VF",
     "description": "Sunnates 9 PCS Cable Sheath Protector Electric Drill Cable Sleeve Rubber Power is a strong alternative worth comparing directly against the top pick. The cable sheath protector is made of soft rubber, good toughness, strong anti-aging ability, strong structure, not easy to deform, smooth surface, can provide a comfortable grip. 6 Pieces of electric drill cable sleeve, 70mm, 75mm, 78mm each 3 pieces, 3 sizes enough to meet your daily use and replacement needs.\n\nWeighing this against BOXONLY 70mm Dia 113mm Flat Width EVA Heat Shrink Tubing Insulation, the power cord strain relief is used to protect the cable from bending ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "High quality",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GXE4gUy+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GBX1ZCTC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GBX1ZCTC",
     "description": "Dsjnf 12 Pcs Black Strain Relief Rubber Sleeves is the best-value option in this roundup, priced lowest without a real capability gap. The power cord stress relief device is used to protect the cable from bending. The steel cable sheath is made of soft rubber, which has good toughness, strong anti-aging ability, a solid structure, is not easy to deform, and has a smooth surface, providing a comfortable grip.\n\nSet next to BOXONLY 70mm Dia 113mm Flat Width EVA Heat Shrink Tubing Insulation, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Power cord stress relief device is used to protect the cable from bending",

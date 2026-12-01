@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZsJTGgPML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H25CM23G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H25CM23G",
     "description": "Bluetooth Thermal Shipping Label Printer with Built-in Label Bin is the strongest all-around choice here. This shipping label printer includes an integrated label holder that supports roll label installation within the printer structure. Supports printing via bluetooth from iphone, ipad, android devices, and windows computers.\n\nAgainst Rongta Bluetooth Thermal Shipping Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Shipping label printer includes an integrated label holder",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LMt6p3uJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPF9ZNF6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPF9ZNF6",
     "description": "Rongta Bluetooth Thermal Shipping Label Printer is the most affordable pick here that still clears the capability floor for this category. Iphone, ipad, android phone, android tablet, laptop (mac/windows). Only supports bluetooth connections with phones and tablets, laptops cannot connect via bluetooth (only via USB cable).\n\nThe gap between this and Bluetooth Thermal Shipping Label Printer with Built-in Label Bin isn't in the essentials, it shows up in printing speed of 150 mm/s, up to 72 sheets 4x6 labels/min.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Step 1: download app \"rongta\" in google play or ios app store",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nSet next to Bluetooth Thermal Shipping Label Printer with Built-in Label Bin, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a0XQmTG6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H97NVZ8X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H97NVZ8X",
     "description": "IDPRT ID880 4x6 Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Print a standard 4×6 shipping label in about 1 second at speeds up to 6 inches per second (152 mm/s).\n\nBluetooth Thermal Shipping Label Printer with Built-in Label Bin is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print a standard 4×6 shipping label in about",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tRCBIQ7LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7WSGCSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7WSGCSH",
     "description": "KNAON Shipping Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Knaon bluetooth shipping label printer enables wireless printing. This printer ensures seamless USB connectivity with macos, windows (7 and above), chromeos, and linux.\n\nSet next to Bluetooth Thermal Shipping Label Printer with Built-in Label Bin, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Bluetooth wireless connection",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PNNXQvW0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3PVP6VM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3PVP6VM",
     "description": "MUNBYN Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. With munbyn thermal label printer, access 3,500+ elements, 2,000+ templates, and 80+ fonts.\n\nBluetooth Thermal Shipping Label Printer with Built-in Label Bin is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Compatible with munbyn label series including shipping (4\"x6\")",

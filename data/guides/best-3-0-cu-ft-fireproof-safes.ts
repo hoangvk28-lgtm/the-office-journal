@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WYas9EHPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3F9R7HS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3F9R7HS",
     "description": "2\" diameter) for more forced-entry resistance at the bigger capacity, still bundled with a separate fireproof/waterproof document bag.\n\nThe same dual 70-decibel alarm system, 2 removable shelves with hooks, LED sensor light, and custom carpet interior lining carry over from the smaller D-45, scaled to fit more storage.",
     "specs": [
       "3.0 cu ft, 6x 1.2in live-locking bolts",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YJAozjIvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLF7Q1DW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLF7Q1DW",
     "description": "Three solid 20mm anti-pry locking bolts back the security, and three flexible access methods (electronic keypad, emergency override keys, external battery pack) prevent lockout, with a silent mode function disabling keypad beeps for discreet access.",
     "specs": [
       "3.6 cu ft, 35-min fire rating",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v+2qgCkGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1LWZ1X6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1LWZ1X6",
     "description": "4 cu ft capacity, sized specifically for documents, passports, cash, jewelry, and digital media together.\n\nThree ways to unlock (programmable keypad, 2 emergency keys, or external battery box) prevent lockout scenarios, and an alarm system with silent mode plus wall/floor anchoring holes round out the security features.",
     "specs": [
       "3.4 cu ft, 53mm reinforced door",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VId-zRUDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQRV82F3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQRV82F3",
     "description": "3 cu ft with a removable shelf, this safe is explicitly positioned for firearms, ammunition, and documents together, backed by 2 enhanced live steel locking bolts and seamless forming construction with pry-resistant concealed hinges.\n\nThree ways to open (personal code, emergency keys, or external battery box) prevent lockout, and the manufacturer backs it with a notably long 5-year return/exchange warranty plus lifetime technical support and free replacement parts.",
     "specs": [
       "3.3 cu ft, 34.17 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kf83JfLCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1M87HB3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1M87HB3",
     "description": "A 50mm extra-thick explosion-proof steel door with three 20mm high-strength locking bolts gives this genuine structural robustness, and it bundles a separate A4-size fireproof document bag rated to endure 30 minutes at 1700°F for extra small-item protection.\n\nA tiered alarm lockout (20 seconds after 3 wrong attempts, 5 minutes after 6) adds graduated security response, and each lock cylinder carries a unique serial number specifically for easier key replacement if lost.",
     "specs": [
       "3.2 cu ft, 50mm steel door, 27.5 lbs",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Mr0GrruXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSKF7P7F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSKF7P7F",
     "description": "0 cu ft safe real structural robustness, and it bundles a separate A4-size fireproof document bag rated for 30 minutes at 1700°F.\n\nThree removable steel shelves organize a large interior fitting a 14-inch laptop alongside documents and firearms, with a tiered alarm lockout and unique lock-cylinder serial numbers for traceable key replacement.",
     "specs": [
       "5.0 cu ft, 50mm steel door, 38.8 lbs",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GbjH3CE0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F45C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F45C",
     "description": "This model is explicitly built and tested to Underwriters Laboratories standards with SGS-certified materials, withstanding 1700°F for 35 minutes, a documented independent testing claim rather than a vague marketing figure.\n\n98\" locking bolts with concealed anti-pry hinges back the 45 lb steel construction. A dual fire-and-theft design includes pre-drilled anchoring holes with included fireproof plugs to seal unused openings and preserve fire resistance.",
     "specs": [
       "23.4\"H, UL standard, SGS-certified, 35min at 1700°F",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41U7ziyVB1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSDMDX4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSDMDX4M",
     "description": "A useful double-door design lets each door open and operate independently, and a dedicated front deposit slot lets you drop cash or coins in without opening the main door at all, a real convenience for frequent small deposits.\n\nReinforced low-carbon alloy steel with a thickened pry-resistant door and 4 solid living bolts back the security, and a dual alarm system with backlit keypad and mute function round out a feature-complete large safe.",
     "specs": [
       "5.0 cu ft, double-door independent design",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513K8M38uxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML",
     "description": "DREO Space Heater is the top pick in this comparison. Dreo goes beyond the unexpected to deliver peace of mind with every room heater. This portable heater handle makes it easier to carry and is equipped with multiple heating levels and modes to heat as you like (power heat, eco, fan only).\n\nSet next to Space Heater, WINHL Portable Electric Heaters for Indoor Use, 70°Oscillation, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Dreo space heaters for indoor combines hyperamics 1500w",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ARnx-F3RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F192PKMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F192PKMF",
     "description": "Space Heater, WINHL Portable Electric Heaters for Indoor Use, 70°Oscillation is a strong alternative worth comparing directly against the top pick. The indoor small-space heater features advanced ptc ceramic heating technology, providing rapid heat-up in seconds and delivering continuous warmth to small spaces. This portable heater supports wide-angle automatic oscillation, ensuring even heat distribution and expanding the heating coverage area, so every corner of the room stays warm.\n\nDREO Space Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Efficient and fast heating",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kcwsiE0zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7",
     "description": "GiveBest Space Heater is a strong alternative worth comparing directly against the top pick. 2 In 1 heater fan: this ceramic heater offers dual heating modes (1500w/750w) plus a cool air fan, making it ideal for both winter and summer. These heaters are made of v0 flame retardant material avoiding any fire hazard.\n\nWeighing this against DREO Space Heater, upgrade ABS material applied, which is more flame resident ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "2 In 1 heater fan",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41taQWlOKgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V6M4MSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V6M4MSN",
     "description": "Amazon Basics Ceramic Space Heater is a strong alternative worth comparing directly against the top pick. Choose from three settings to suit your needs - high (1500w), low (900w), or fan only for air circulation without heat. 5“h, this space heater is easy to move and well suited to your home, office.\n\nHeld up against DREO Space Heater, both cover the basics equally well, what actually separates them is built-in tip-over protection, overheat protection, and a power indicator light for safe operation.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Customizable heating options",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PAvBMbz7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K1HHS7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K1HHS7V",
     "description": "BLACK+DECKER Personal Ceramic Heater is a low-cost pick that doesn't skip the essentials. Our heaters for indoor use help keep your personal space at home or in the office toasty warm and cozy so you can stay focused on work and not being cold. Enjoy 3 settings on your new office heater including fan only, low (750 watts), & high (1500 watts).\n\nAgainst DREO Space Heater, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Personal heater",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P7raTXyrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFBD1MDM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFBD1MDM",
     "description": "JIBUFI Portable Space Heater for Indoor Use with 70° Oscillation and Remote is a strong alternative worth comparing directly against the top pick. This space heater delivers 1500w power for quick and warmth. Etl certified with features like tip-over and protection, along with an enhanced safety plug.\n\nDREO Space Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Rapid heating",

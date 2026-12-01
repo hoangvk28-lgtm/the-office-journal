@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "834",
     "imageUrl": "https://m.media-amazon.com/images/I/41J3CS4nopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPJHDZ2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPJHDZ2X",
     "description": "3 seconds, fast enough to feel instant rather than fumbling with a scanner. Until a fingerprint is registered, the safe cannot be opened by fingerprint at all, a real security boundary rather than a default-open state.\n\n7 million possible combinations, with two emergency override keys for when both the scanner and PIN aren't viable. An illuminated keypad and silent mode support nighttime access without disturbing anyone, and a built-in LED light brightens the interior.\n\nThree-layer access: fingerprint, PIN, and physical key backup.",
     "specs": [
       "Stores up to 30 fingerprints, 0.3-second recognition",
@@ -207,7 +207,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "412",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ze3nZUyLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LDLRLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LDLRLW",
     "description": "3-second recognition), traditional numeric keypad, emergency key, and Type-C external power, the most access-method redundancy among the true biometric picks. Two 20mm solid locking bolts and a 42mm thick door with a 3mm steel panel back the physical security.\n\nA silent mode turns on the keypad light for quiet nighttime access using fingerprint or password, with a bright interior LED for visibility, at a lower price than the Grimtron pick above.\n\nLower price than the Grimtron pick with a comparable fingerprint spec. Both are worth keeping in mind before deciding.",
     "specs": [
       "Stores up to 30 fingerprints, 0.3-second recognition",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "178",
     "imageUrl": "https://m.media-amazon.com/images/I/31TYK+4VFNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6Z7TX7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6Z7TX7T",
     "description": "This is built for jewelry, not general valuables: a three-tier interior dedicates space to rings, earrings, bracelets, watches, and necklaces, with 8 hidden necklace hooks and protective pockets specifically preventing tangling. Fingerprint access pairs with a backup smart password pad, though its connection cable is intentionally short for close-range use only.\n\nA built-in mirror inside the lid and a separate travel jewelry case with a removable storage tray add genuine jewelry-specific utility no other pick here offers. Requires AA batteries, not included.",
     "specs": [
       "3-tier jewelry organization, 8 hidden necklace hooks",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "92",
     "imageUrl": "https://m.media-amazon.com/images/I/31YIDRq965L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRCY8K2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRCY8K2",
     "description": "Explicitly designed as both a jewelry safe and a gun safe for pistols, with triple-access entry: biometric fingerprint scanning, a digital keypad storing up to 30 codes, and backup keys. A smart drawer system with removable dividers pops open at the press of a button for the selected drawer level.\n\nAfter 5 incorrect access attempts, it auto-locks for 60 seconds, a real deterrent. USB rechargeable via a built-in charging port with an external battery compartment secured by a screw-on cover ensures uninterrupted power, though the 18650 lithium-ion battery isn't included.\n\nUSB rechargeable power, avoiding a dead-battery lockout. That said, highest price in this comparison.",
     "specs": [
       "Fingerprint + 30-code keypad + backup keys (triple access)",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "We're disclosing this honestly: this listing does not offer fingerprint access at all, it's a digital keypad safe, included here for buyers who searched biometric but might accept keypad access at a lower price. A removable shelf and felt-lined bottom organize and protect valuables at the largest capacity in this comparison.\n\nThree access methods, personal code, emergency key, or Type-C emergency power, cover recovery scenarios, though none involve a fingerprint scanner.",
     "specs": [
       "No fingerprint scanner, digital keypad only",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "Also no fingerprint access, a digital keypad box included honestly for comparison. 71-inch steel reinforcement bolts back the mounting.\n\n61 inches of usable interior.\n\nUSB-C emergency power backup, a genuine dead-battery solution.",
     "specs": [
       "No fingerprint scanner, digital keypad only",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "No fingerprint scanner here either, a genuine keypad-only budget alternative included for comparison. A magnetic auto-locking door closes and secures itself immediately, and reinforced solid steel construction with dual door locking bolts backs the physical security.\n\nTwo emergency keys back up the keypad, and pre-drilled mounting holes with included bolts let you anchor it, at the lowest price in this entire comparison.\n\nThe standout detail is that lowest price in this entire comparison. Balancing that out, no fingerprint access at all, despite appearing in biometric search results.",
     "specs": [
       "No fingerprint scanner, digital keypad only",

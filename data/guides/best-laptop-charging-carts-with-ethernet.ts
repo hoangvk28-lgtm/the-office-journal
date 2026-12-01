@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "1",
     "imageUrl": "https://m.media-amazon.com/images/I/31jrRbuMCfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P2BBY72?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P2BBY72",
     "description": "The closest thing to genuine network infrastructure in this whole search: an in-cabinet RJ45 jack is confirmed on this listing, letting you connect a router or hotspot stored alongside the 42 charging devices. That's not the same as an internal Ethernet switch distributing wired connections to every device individually, this listing doesn't document that, but it's the only pick here with any wired networking hardware confirmed at all.\n\nSmart timed charging zones with LED status indicators manage the 1,440W total load across 42 outlets, and a 2-year warranty with dedicated Chicago-based tech support means you can actually ask them directly whether their broader product line includes true per-device Ethernet provisioning.",
     "specs": [
       "42 outlets, 1,440W total, in-cabinet RJ45 jack",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "78",
     "imageUrl": "https://m.media-amazon.com/images/I/41gKt63zFUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B57QJ8QC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B57QJ8QC",
     "description": "It ships 95% assembled with independently locking front and back doors, built on a ventilated American-style steel frame specifically for heat management across 20 simultaneous devices.\n\nIf your actual requirement turns out to be reliable charging capacity rather than Ethernet specifically, once you've confirmed no cart in this price range offers per-device wired networking, this is the strongest fallback by track record.\n\n95% pre-assembled with minimal setup labor. That said, no Ethernet or network feature documented.",
     "specs": [
       "20-device capacity, 95% pre-assembled",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "78",
     "imageUrl": "https://m.media-amazon.com/images/I/41e3qY1K4jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8QRFCGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8QRFCGV",
     "description": "Independent front and back locks include surge and ground protection.\n\nIncluded here for comparison if your fleet is closer to 18 devices than 20, with the same caveat: no network provisioning feature, just proven charging capacity.",
     "specs": [
       "18-device capacity, single outlet draw",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "11",
     "imageUrl": "https://m.media-amazon.com/images/I/41H0UWGgsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZ7K2PVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZ7K2PVL",
     "description": "The open-back design here allows superior airflow across 30 simultaneously charging devices and prevents bulky cables from blocking the rear door, though it's charging-only with no confirmed Ethernet path. A built-in circuit breaker plus grounding protection covers unsupervised charging, and it ships flat-packed with two locking casters.\n\nWorth considering if 30-device capacity actually matters more to your deployment than the network feature you originally searched for.\n\nOpen-back design specifically avoids cable-blocking and overheating issues.",
     "specs": [
       "30-device capacity, open-back cooling design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "9",
     "imageUrl": "https://m.media-amazon.com/images/I/41eKX9IVyVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCYJL44Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCYJL44Z",
     "description": "Rated for a mixed Chromebook, iPad, and 14-inch laptop fleet, this is the lowest-priced 30-device cart in our research, though also charging-only with no documented Ethernet capability. Front and rear locks each include 2 keys, and numbered bays speed up daily device identification.\n\nA reasonable general alternative once you've confirmed network provisioning isn't actually essential for your deployment.\n\nThe standout detail is that numbered bays and dual-key locks for daily management. Balancing that out, no Ethernet or network feature documented.",
     "specs": [
       "30-device capacity, mixed-fleet rated",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "8",
     "imageUrl": "https://m.media-amazon.com/images/I/41nDc3IGijL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT8CPJCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT8CPJCX",
     "description": "6-inch screen support here is the largest confirmed in our broader research, relevant if your fleet includes larger business laptops rather than compact Chromebooks, though it's also charging-only with no documented Ethernet path. Built-in surge protection and a ventilated panel manage 20 devices charging simultaneously.\n\nWorth considering if screen size and charging capacity matter more than the network feature you originally searched for.\n\nBuilt-in surge protection for larger, pricier business laptops.",
     "specs": [
       "20-device capacity, up to 15.6\" screens",
@@ -346,7 +346,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "7",
     "imageUrl": "https://m.media-amazon.com/images/I/41SZ+jjaMCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5Z2FNPN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5Z2FNPN",
     "description": "3 inches, using a power-line management bar to organize cords and a lock-and-key front and back door for security while charging or moving. Two fixed and two swivel wheels keep it quiet and manageable even fully loaded.\n\nHighest capacity and screen-size support in this comparison. Both are worth keeping in mind before deciding.",
     "specs": [
       "36-device capacity, up to 16.3\" screens",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31ZL16lhGFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1RWF2FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1RWF2FW",
     "description": "The 30+2 bay split gives a slight buffer above the 30-device target, with front and rear locking doors and two lockable casters keeping the cart secure and stationary during use or transit. Integrated cable management and anti-rust all-steel construction round out the build, but no documented network feature and no confirmed rating yet make this our lowest-confidence pick, included mainly for capacity comparison.",
     "specs": [
       "30+2 bay capacity, all-steel anti-rust construction",

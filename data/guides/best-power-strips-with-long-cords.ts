@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,431 Amazon ratings",
     "reviews": "6,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J0Gowt80L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM",
     "description": "The longest disclosed cord in this guide at 15ft, with a braided design that helps resist wear from repeated coiling. 8 outlets and 4 USB ports for real capacity at the far end of the cord.\n\nLongest cord in this guide. On price, it comes in below Mifaso 2 Pack Power Strip, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Higher price than shorter-cord picks.",
     "specs": [
       "15ft braided cord",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 10,417 Amazon ratings",
     "reviews": "10,417 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41DQteekppL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NP57YRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NP57YRG",
     "description": "A 2-pack of 12ft cord strips with 1080 joules of genuine surge protection, useful if you need long-reach protection in two separate locations.\n\nOn the other side, Higher combined price for two units.",
     "specs": [
       "12ft cord, 2-pack",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,583 Amazon ratings",
     "reviews": "6,583 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LXOWiw2vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ254SSR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ254SSR",
     "description": "A 10ft cord, a genuine middle ground between standard 5-6ft cords and the longest 15ft options, with a flat plug for wall clearance. Strong rating base at an affordable price.\n\nOn the other side, Shorter than the 12-15ft picks.",
     "specs": [
       "10ft cord, flat plug",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 8,377 Amazon ratings",
     "reviews": "8,377 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31owpdc4AGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPFF7JN8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPFF7JN8",
     "description": "10ft cord with 6 outlets and 3 USB ports, more capacity at the far end than a basic single-outlet extension.\n\nThe real tradeoff against that pick: Cord gauge not explicitly disclosed.\n\nOn the other side, Verify amperage rating for high-draw equipment.",
     "specs": [
       "10ft cord, 6 outlets, 3 USB ports",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 2,666 Amazon ratings",
     "reviews": "2,666 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eRaMa6u1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F",
     "description": "10ft cord with 12 outlets, 2 USB-C ports, and a high 4800 joule rating, real headroom for demanding equipment at the far end of a long cord run.\n\nOn the other side, Larger footprint for the outlet count.",
     "specs": [
       "10ft cord, 12 outlets, 2 USB-C, 2 USB-A",

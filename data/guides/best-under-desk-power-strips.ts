@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "12 outlets and 2700 joules of genuine surge protection, real headroom for a full under-desk setup with a PC and peripherals tucked out of sight.\n\nExplicit surge protection at 2700 joules. On price, it's actually priced above HANYCONY Surge Protector Power Strip, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No audible failure alert.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 67,972 Amazon ratings",
     "reviews": "67,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41w1NL7yU4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR",
     "description": "Braided cord adds durability against incidental foot or leg contact under a desk.\n\nOn the other side, Fewer outlets than the top pick.",
     "specs": [
       "1080 joules surge protection",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 30,119 Amazon ratings",
     "reviews": "30,119 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419wfBM0uWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MTBCXWX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MTBCXWX",
     "description": "6 outlets and 3 USB ports at 1680 joules, a solid capacity for a typical under-desk PC and peripheral setup.\n\nOn the other side, No USB-C port.",
     "specs": [
       "6 outlets, 3 USB ports",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 44,144 Amazon ratings",
     "reviews": "44,144 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J41Z-k38L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47",
     "description": "Flat plug design helps if your under-desk wall outlet is close to the floor or behind furniture, letting the cord exit flush. 2700 joules and 4 USB ports for a well-equipped under-desk setup.\n\nThe real tradeoff against that pick: Enclosed placement traps heat and dust.\n\nOn the other side, No USB-C PD fast charging.",
     "specs": [
       "8 outlets, 4 USB ports, flat plug",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 46,274 Amazon ratings",
     "reviews": "46,274 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31xyKXex5jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00TP1C1UC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00TP1C1UC",
     "description": "An affordable 6-outlet surge protector with an LED protection indicator, appropriate for a modest under-desk setup.\n\nOn the other side, No USB ports.",
     "specs": [
       "6 outlets, 790 joules",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 535 Amazon ratings",
     "reviews": "535 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3148JhvbR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP",
     "description": "4000 joules, the highest disclosed rating in this guide, real headroom for a demanding under-desk setup. 8ft cord gives more routing flexibility from an under-desk mount to the wall outlet.\n\nOn the other side, No USB ports.",
     "specs": [
       "12 outlets, 4000 joules",

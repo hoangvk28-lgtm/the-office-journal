@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a9+UIqYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS5YNRSB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS5YNRSB",
     "description": "DOXLMP Fireproof Document Box with Lock is the strongest all-around choice here. Made with premium materials, this fireproof document box is designed to help protect your important documents and valuables from heat, flames, and unexpected emergencies. Designed with 16 expandable pockets and multiple compartments, this waterproof fireproof document box keeps your important paperwork neatly classified and easy to access.\n\nSet next to DocSafe 5200°F Fireproof Document Organizer Box with Lock, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Fireproof document box with heat-resistant protection",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xzFNOAeLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK",
     "description": "DocSafe 5200°F Fireproof Document Organizer Box with Lock is a strong alternative worth comparing directly against the top pick. 5200°F fireproof & water-resistant safe: the upgraded important document organizer is made of thickened silicone-coated fireproof cotton material and aluminum foil (double safe protection). 1\"), compared with other bags, our fireproof file organizer adopts a multi-layer design that can meet all your storage needs.\n\nAgainst DOXLMP Fireproof Document Box with Lock, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "5200°F fireproof & water-resistant safe: the upgraded important document",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51S9BqXSxiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ4GFDZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ4GFDZB",
     "description": "BALEINE Fireproof Document Box with Lock is a strong alternative worth comparing directly against the top pick.\n\nDOXLMP Fireproof Document Box with Lock is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Tested under fire",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fpoHCAVAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSKZCWHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSKZCWHM",
     "description": "DocSafe Fireproof Document Bag (5200°F) with Fireproof Organizer Travel is a strong alternative worth comparing directly against the top pick. 5\" main bag with two zippered compartments and a bonus 8\" x 5\" travel pouch. When you're traveling, the risk of a power bank exploding while charging cannot be overlooked.\n\nAgainst DOXLMP Fireproof Document Box with Lock, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "5200°F fireproof resistant insulation protection: docsafe 5200°f fireproof document bags are made of 10mm premium fire-retardant",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xicz23nML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT76937Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT76937Q",
     "description": "Fireproof Document Organizer with Lock is a strong alternative worth comparing directly against the top pick. Ultimate fireproof & waterproof document protection safeguard your most critical valuables with our ziaoeape hard-shell fireproof file organizer. Upgraded hard-shell fireproof box for durability our upgraded hard-shell fireproof box delivers superior structural strength and long-lasting durability compared to ordinary soft cases.\n\nDOXLMP Fireproof Document Box with Lock is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Ultimate fireproof & waterproof document protection safeguard",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oWO97qbqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3HZD8LV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3HZD8LV",
     "description": "DocSafe Fireproof File Organizer with Lock is a strong alternative worth comparing directly against the top pick. Keep your valuables safe with our docsafe hard-shell fireproof file organizer. Our fireproof document box combines hard-shell construction with fireproof materials, offering unmatched protection and durability.\n\n5\" x 3\"(thickness can be expanded up to 4\") ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Keep your valuables safe with our docsafe hard-shell fireproof file organizer",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416euQVZ2XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JKNG4NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JKNG4NV",
     "description": "TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer is the top pick in this comparison. Motorized faders let you control mic, game, music, chat, and more for the well suited broadcast mix. Make your XLR mic sound great with 48v phantom power, equalizer, compressor, limiter, de-esser, and gate.\n\nWeighing this against TC Helicon GoXLR MINI Online Broadcast Mixer with USB/Audio Interface and Midas, record samples on-the-fly or load your own audio files to engage and entertain your community ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Multi-channel mixer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BKeybzhiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XH41DLN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XH41DLN",
     "description": "TC Helicon GoXLR MINI Online Broadcast Mixer with USB/Audio Interface and Midas is a strong alternative worth comparing directly against the top pick. “go live” desktop rig for online broadcasters gives you instant control over your audio. Flexible and intuitive USB-based mixing for all of your audio - simple, easy-to-use controls get you up and running quickly.\n\nStudio quality midas preamp with eq, compression, and gating to help your voice sound its best, a detail worth checking closely before choosing between this and TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "“go live” desktop rig for online broadcasters",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gY6Fwc8ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6X11HH4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6X11HH4",
     "description": "TC Helicon GoXLR-WH Revolutionary Online Broadcaster Platform with 4-Channel is a strong alternative worth comparing directly against the top pick. All-in-one killer desktop rig for online broadcasters. 4-channel mixer for super-fast USB audio mixing for all your audio sources.\n\nCustomizable motorized faders with lcd scribble strips give you ultimate control, which is the main thing that distinguishes this pick from TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "All-in-one killer desktop rig for online broadcasters",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51d8QP-91yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5",
     "description": "FIFINE Gaming Audio Mixer is the most affordable pick here that still clears the capability floor for this category. One XLR microphone input interface is set on the gaming audio mixer, which is great to up your audio quality with your XLR setup. Gaming audio mixer for one mic recording with smooth volume slider fader take your streaming recording to a whole new level with full pleasure.\n\nTC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer lands in a similar spot overall, but the deciding factor between the two is the front mute and monitor buttons but not at the back, make it easier to get the audio interface use.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "XLR mic input",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AJUDWehqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6WY2HR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6WY2HR3",
     "description": "TC HELICON GoXLR MINI-WH Online Broadcast Mixer with USB/Audio Interface and is a strong alternative worth comparing directly against the top pick. “go live” desktop rig for online broadcasters gives you instant control over your audio. Flexible and intuitive USB based mixing for all of your audio sources.\n\nAward-winning, ultra-low noise midas mic preamp for professional broadcast quality, which is the main thing that distinguishes this pick from TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "“go live” desktop rig for online broadcasters",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yuUOBFa3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQLJYSBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQLJYSBX",
     "description": "RØDE RØDECaster Duo Compact Audio Production Studio is a strong alternative worth comparing directly against the top pick. All-in-one production studio that features everything you need to record podcasts, make music, stream and create content with audio. 5dbv ein, 76db gain) for pristine audio.\n\nThe gap between this and TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer isn't in the essentials, it shows up in four broadcast-quality faders, a high-resolution touchscreen with haptic feedback and six smart pads with bank switching.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "All-in-one production studio that features everything",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yYJUrJRVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B17V8NGX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B17V8NGX",
     "description": "RØDE RØDECaster Pro II All-in-One Audio Production Studio is the priciest pick in this lineup. Headphone output power : 250mw. It offers studio-quality audio and revolutionary features for creators and professionals while being incredibly easy to use to minimise fuss and maximise creativity.\n\nWeighing this against TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer, eight fully customisable smart pads for triggering sounds, on-the-fly voice effects, MIDI commands and mixer actions, with eight banks available for a total of 64 user-actions available at the touch of a button ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Rødecaster pro ii is the world's",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51g27oMsnpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1DJP9KW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1DJP9KW",
     "description": "MAONO AME2 Audio Interface Mixer is a strong alternative worth comparing directly against the top pick. Ame2 built-in quality preamps support phantom power for optimal performance of XLR microphones. Ame2 10-channel podcast mixer allows for 11 customizable sound pads.\n\nTC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer lands in a similar spot overall, but the deciding factor between the two is ame2 is a good fit if you are looking for an audio interface to record guitar or bass.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Excellent performance with superior preamp",

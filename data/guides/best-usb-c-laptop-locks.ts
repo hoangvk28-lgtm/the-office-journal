@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/21wCDozr2jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GPFGVYXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GPFGVYXJ",
     "description": "The only genuine physical anti-theft lock in this comparison, designed exclusively for laptops with a specialized USB-C security slot, including the current Dell XPS 14 and 16 (2026+) and MacBook M1 through M4 generations. A 5mm keying system standardized across Kensington's newest locks includes Register and Retrieve for lost-key replacement, and the slim low-profile head keeps the laptop lying flat.\n\nOnly genuine physical anti-theft lock in this comparison. On price, it's actually priced above Kensington Computer Lock Adapter Kit, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No confirmed review count yet, reflecting how new this lock and slot standard are.",
     "specs": [
       "USB-C security slot (Dell XPS 14/16 2026+, MacBook M1-M4)",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "10",
     "imageUrl": "https://m.media-amazon.com/images/I/31gR7UW3SIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3W9WKH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3W9WKH",
     "description": "Also a genuine physical anti-theft option, but via adhesive-plate attachment rather than a USB-C security slot, useful if your laptop has a standard USB-C port rather than the specialized security-slot USB-C variant the PortLock above requires. This includes a NanoSaver cable lock, so nothing else needs to be purchased separately.",
     "specs": [
       "Adhesive anchor plate, not USB-C port based",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41mP2GJ3eWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM1RXZJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM1RXZJT",
     "description": "This is not a physical anti-theft lock, and we're stating that directly rather than blending it into the ranking as an equivalent product: it physically seals USB-C ports to stop unauthorized charging or data transfer, a data-security tool, not a theft deterrent. Built from SUS304 stainless steel with nickel plating for corrosion resistance.\n\nOn the other side, No confirmed review count for this listing.",
     "specs": [
       "Physically seals USB-C ports against unauthorized charging or data access",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41gRSIJ5uNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1R49MXY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1R49MXY",
     "description": "The bulk version of the same data-only port blocker, again not a physical anti-theft device, sized for securing 25 computers across a school, office, or computer lab with one consistent key and a spare. Same SUS304 stainless steel construction with nickel plating for corrosion and heat resistance.\n\nThe real tradeoff against that pick: Not a physical anti-theft device.\n\nOn the other side, No confirmed review count for this listing.",
     "specs": [
       "25-pack, 2 keys, institutional-scale data-port sealing",

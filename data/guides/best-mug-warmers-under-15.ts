@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31a8jB3B5DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BT37S2J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BT37S2J8",
     "description": "Durable Heavy Portable Large Warmer Safe Plate for Candle Jar & Mug Warmer is our overall pick in this lineup. Large electric candle warmer brings you joy with the fragrances of your favorite candles & no need to lit them up! Our model is the well suited fit to be used as a mug warmer.\n\nThe gap between this and Coffee Mug Warmer with Auto Shut-Off, Compact 17W Cup Warmer for Desk isn't in the essentials, it shows up in the m heater plate is 4” width & includes a switch with light signal.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Long lasting scent and safe",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-WwbkIEaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRQBSP5W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRQBSP5W",
     "description": "Coffee Mug Warmer with Auto Shut-Off, Compact 17W Cup Warmer for Desk is a strong alternative worth comparing directly against the top pick. Enjoy coffee, tea, or cocoa at a steady sipping temperature. Gravity switch activates when a mug is placed and powers down when removed.\n\nSet next to Durable Heavy Portable Large Warmer Safe Plate for Candle Jar & Mug Warmer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Enjoy coffee, tea, or cocoa at a steady sipping temperature",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514kPYHZbaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FL1S7XVB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FL1S7XVB",
     "description": "Coffee Mug Warmer for Desk Auto Shut Off 3 Temps &1-12H Timer is a strong alternative worth comparing directly against the top pick. Beverage your favorite drink stays at the well suited temperature without any hassle. The coffee warmer has 3 adjustable temperature 113°f/131°f/149°f, keep your beverage at a constant temperature.\n\nDurable Heavy Portable Large Warmer Safe Plate for Candle Jar & Mug Warmer covers similar ground, though the coffee mug warmer recommends using a thin-bottomed mug for better effections is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Coffee mug warmer",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41egkxAeXvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCJWL5P1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCJWL5P1",
     "description": "Tomotato Coffee Mug Warmer is a strong alternative worth comparing directly against the top pick. The smart cup warmer keeps your coffee, tea and beverages at a constant temperature of 131°f (55°c) all day long, ready for you to enjoy. The cup warmer is USB powered and can be easily connected to your computer, mobile power or other adapters for easy and reliable use.\n\nAgainst Durable Heavy Portable Large Warmer Safe Plate for Candle Jar & Mug Warmer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Smart cup warmer keeps your coffee, tea and beverages",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jyE83InjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC3GHCSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC3GHCSH",
     "description": "Coffee Mug Warmer for Desk with 1-12 Hours Timer Auto Shutoff & 3 Temp. Is a strong alternative worth comparing directly against the top pick. Enjoy every sip with this smart coffee mug warmer featuring 3 temperature settings to keep coffee, tea, hot chocolate, milk, or water at the well suited drinking temperature. Choose from low, medium, or high heat to match your beverage preference.\n\nAgainst Durable Heavy Portable Large Warmer Safe Plate for Candle Jar & Mug Warmer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Enjoy every sip with this smart coffee mug warmer featuring 3 temperature",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HGd+qH2uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBPXSG9D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBPXSG9D",
     "description": "Gaiatop Coffee Mug Warmer for Desk is the priciest pick in this lineup.\n\nDurable Heavy Portable Large Warmer Safe Plate for Candle Jar & Mug Warmer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "3 Temperature settings",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DL6kGhczL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002W87P9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002W87P9C",
     "description": "Whynter Portable Air Conditioner & Heater 14,000 BTU Dual Hose is the top pick in this comparison. Awarded good housekeeping's 2024 \"best overall portable air conditioner, \" this powerful yet quiet portable air conditioner provides powerful cooling over large areas up to 500 sq. The ideal ac unit for bedrooms, this 14,000 BTU indoor air conditioner operates at 51 dba at low speed and helps you stay cool while limiting consumption; made with the planet in mind, it runs off cfc-free fluid.\n\nSide by side with Whynter Portable Air Conditioner 14,000 BTU Dual Hose 500 Sq Ft ARC-14S, the real difference worth noting is this dual-hose portable air conditioner features a patented auto drain function that automatically exhausts all condensate in most environments; 71 pint/day dehumidifying capacity; 430m3/h / 253cfm airflow.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Award-winning portable ac unit",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DL6kGhczL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0028AYQDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0028AYQDC",
     "description": "Whynter Portable Air Conditioner 14,000 BTU Dual Hose 500 Sq Ft ARC-14S is a strong alternative worth comparing directly against the top pick. Awarded good housekeeping's 2025 \"best overall portable air conditioner, \" this powerful yet quiet portable air conditioner provides powerful cooling over large areas up to 500 sq. 3 operational modes: this stand-up air conditioner features 3 settings: cool, dehumidify, and fan (3 speeds), plus full thermostatic control (61°f, 89°f); max.\n\nAgainst Whynter Portable Air Conditioner & Heater 14,000 BTU Dual Hose, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Award-winning portable ac unit",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eumEe-E0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076PSPGDH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076PSPGDH",
     "description": "Whynter Portable Air Conditioner is the most affordable pick here that still clears the capability floor for this category. The ideal ac unit for bedrooms, this 10,000 BTU indoor air conditioner operates at 51 dba in low speed and helps you stay cool while your limiting energy consumption. This dual-hose portable air conditioner features a patented auto drain function that automatically exhausts all condensate in most environments; 68 pint/day dehumidifying capacity.\n\nWeighing this against Whynter Portable Air Conditioner & Heater 14,000 BTU Dual Hose, 3 operational modes: this stand-up air conditioner features 3 settings: cool, dehumidify, and fan, plus full thermostatic control (62°f, 86°f); max ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Ideal ac unit for bedrooms, this 10,000 BTU indoor",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bx1zRfTdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ8QRZCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ8QRZCT",
     "description": "Whynter Portable Air Conditioner 13000 BTU Dual Hose Smart Wi-Fi ARC-1280WX is a strong alternative worth comparing directly against the top pick. Delivers 13,000 BTU (ASHRAE) / 10,000 BTU (SACC) of cooling power, covering spaces up to 500 sq. 9) and whisper-quiet operation at noise levels as low as 50 dba.\n\nThe gap between this and Whynter Portable Air Conditioner & Heater 14,000 BTU Dual Hose isn't in the essentials, it shows up in control from anywhere via the nethome plus app, and enjoy seamless voice control with amazon alexa, google home, and apple siri.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Delivers 13,000 BTU (ASHRAE) / 10,000 BTU (SACC)",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iyKu6T7NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TKT4PRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TKT4PRT",
     "description": "Whynter Portable Air Conditioner Inverter 12000 BTU Smart Wi-Fi ARC-1030WN is a strong alternative worth comparing directly against the top pick. 5 dba and features convenient wi-fi and voice-enabled smart controls. The nethome plus app allows you to control your ac unit via WiFi from anywhere, plus it's compatible with alexa and google home voice assistant.\n\nWeighing this against Whynter Portable Air Conditioner & Heater 14,000 BTU Dual Hose, 3 operational modes: this stand-up air conditioner features 3 settings: cool, dehumidify, and fan (2 speeds), plus full thermostatic control control (60°f, 86°f); max ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "12,000 BTU portable ac unit operates under 42.5 dba",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EcraxpLDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01AA8WOAK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01AA8WOAK",
     "description": "Whynter Portable Air Conditioner 12,000 BTU Dual Hose 400 Sq Ft ARC-122DS is a strong alternative worth comparing directly against the top pick. Rated best overall portable air conditioner of 2024 by usa today reviewed, this powerful yet quiet portable air conditioner provides powerful cooling over large areas up to 400 sq. The ideal ac unit for bedrooms, this 12,000 BTU indoor air conditioner operates at 47 dba in low speed and helps you stay cool while limiting consumption; made with the planet in mind, it runs off cfc-free fluid.\n\nThis dual-hose portable air conditioner cools up to a 400 sq, a detail worth checking closely before choosing between this and Whynter Portable Air Conditioner & Heater 14,000 BTU Dual Hose.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Award-winning portable ac unit",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+rcFkbmDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6J626YN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6J626YN",
     "description": "Whynter Portable Air Conditioner 12,000 BTU Smart Wi-Fi 450 SqFt ARC-0850XP is a strong alternative worth comparing directly against the top pick. This 12,000 BTU portable ac unit operates under 48 dba and features convenient wi-fi and voice-enabled smart controls. This portable air conditioner features a patented auto drain function that automatically exhausts all condensate in most environments; 91 pint/day dehumidifying capacity; 442m3/h / 260cfm airflow.\n\nWeighing this against Whynter Portable Air Conditioner & Heater 14,000 BTU Dual Hose, 4 operational modes: this stand-up air conditioner features 4 settings: auto, cool, dry, and fan, plus full thermostatic control control (60°f, 86°f); max ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "12,000 BTU portable ac unit operates under 48 dba",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZCwIgLOeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4WT9P67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4WT9P67",
     "description": "Whynter Portable Air Conditioner & Heater Inverter 14,000 BTU ARC-1230WNH is the priciest pick in this lineup. Forbes vetted's 2024 \"best portable air conditioner overall\", this powerful yet quiet portable air conditioner provides powerful cooling and heating over large areas up to 600 square feet. 4 operational modes: this stand-up air conditioner features 4 settings: cool, heat, dehumidify, fan (3 speeds) and full thermostatic control: 60°f, 86°f (with ambient conditions above 45° f in heating mode).\n\n5\"h indoor ac unit, an extendable (up to 47\") dual exhaust and intake \"hose-in-hose”, a window installation kit (82\" max.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Award-winning portable ac unit",

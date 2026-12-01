@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IiceO3RLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJJXLR53?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJJXLR53",
     "description": "5 pounds, this is documented light enough to bring anywhere, providing 3 full laptop charges or 14 cellphone charges from its 250W capacity. A tiltable lid holds a phone for hands-free video calls while wirelessly charging it, and a 360-degree ring light offers multiple brightness settings for working in low light.\n\nA dedicated cord storage compartment holds cables and earbuds specifically to reduce desk clutter. 5 hours via the charging dock or 3 hours plugging directly into an outlet with a USB-C cord.",
     "specs": [
       "250W, 4.5 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MupFK60LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC7RGCH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC7RGCH6",
     "description": "5 pounds, this fits into a backpack side pocket, more portable than the larger M250 hub, while still providing almost a full laptop charge, 3 phone charges, or about 20 earbud charges. The tiltable lid holds a phone for hands-free video calls, with a second wireless charging platform underneath specifically for earbuds.\n\nThe listing confirms FAA compliance for carry-on bags, making this a genuine travel-ready option for reliable in-flight charging. Recharging takes about 3 hours whether using the charging dock or plugging directly into a wall outlet via USB-C cord, and a 5-light indicator tracks charging progress at a glance.",
     "specs": [
       "92W, 1.5 lbs, FAA carry-on compliant",

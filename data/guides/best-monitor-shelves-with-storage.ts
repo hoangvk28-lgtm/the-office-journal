@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "3,294 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51925teREsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KK6RXS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KK6RXS2",
     "description": "For buyers wanting a mix of enclosed and open storage types on one shelf Built with a metal platform rated to 33 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn price, it's actually priced above Canyora Monitor Stand Riser for Desk, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "33 lbs rated capacity (evenly distributed)",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "143 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41NU679r93L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDTXTCWV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDTXTCWV",
     "description": "For buyers wanting a dedicated open phone slot rather than an enclosed drawer Built with a metal platform rated to 33 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "33 lbs rated capacity (evenly distributed)",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "330 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51y3uAmYlhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9882DJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9882DJK",
     "description": "For buyers wanting extensive open-cubby and hook storage rather than enclosed drawers Built with a wood platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "1,009 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XbNEZaVzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097DB15ZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097DB15ZH",
     "description": "For buyers wanting the storage compartment height to adjust along with the platform Built with a metal platform rated to 33 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nThe real tradeoff against that pick: Rated capacity assumes evenly distributed weight, not a single point load.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "33 lbs rated capacity (evenly distributed)",

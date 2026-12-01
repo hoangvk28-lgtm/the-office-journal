@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EdYoYTZrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y5ZWBCY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y5ZWBCY",
     "description": "The TI-E50 is a 5-port Fast Ethernet industrial switch in an IP50-rated hardened housing built to withstand vibration and shock across a -40°C to 75°C range, backed by TRENDnet's Lifetime Manufacturer Protection and NDAA/TAA compliance.\n\nRedundant power inputs and an output alarm relay signal input power failure events, while a 4-pin removable terminal block simplifies field wiring compared to a standard power brick.",
     "specs": [
       "5 Fast Ethernet ports, IP50 rated",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vs9JGHGzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WY79QBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WY79QBM",
     "description": "This smaller sibling to Steloproad's 8-port industrial switch offers 5 total Gigabit ports (4 plus uplink) in the same rugged aluminum housing rated for -40°C to 75°C, with 12-48V DC input and redundant power support.\n\n18-inch size and DIN-rail/wall-mount flexibility of Steloproad's other industrial models, appropriate for smaller control cabinet deployments that don't need 8 ports.",
     "specs": [
       "4+1 Gigabit ports, industrial",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qlZLTMDLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFMSNJVH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFMSNJVH",
     "description": "36 x 1 inches, the TI-PGLC50 packs 4 Gigabit PoE+ ports and 1 Gigabit uplink into an industrial-hardened housing rated for -40°C to 75°C operation.\n\nIt carries TRENDnet's 2-year Manufacturer Protection and NDAA/TAA compliance, with IEC 61000 EMS certifications for ESD, EFT, and surge protection that matter in electrically noisy industrial settings.",
     "specs": [
       "4x Gigabit PoE+ + 1 uplink, industrial",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313hNbuRWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F2QMMTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F2QMMTL",
     "description": "The EDS-205 is Moxa's entry-level industrial switch, offering 5 x 10/100BTX ports in a basic plastic housing, a no-frills option for buyers who need Moxa's industrial reliability reputation without paying for a metal or aluminum enclosure.\n\nThe power supply is sold separately from this listing, a detail worth budgeting for before purchase since it's not a typical bundled accessory the way it is with most consumer switches.",
     "specs": [
       "5x 10/100BTX ports",
@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Z7No0r3LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079C6NM48?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079C6NM48",
     "description": "The EDS-208A extends Moxa's aluminum-housed industrial line to 8 ports, keeping the IP30 rating and redundant dual 12/24/48VDC power input of the smaller EDS-205A while adding port count for larger industrial deployments.\n\nIt's rated for the same Class 1 Div. 2/ATEX Zone 2 hazardous locations and maritime environments, giving buyers standardized industrial certification across Moxa's product range as they scale port count.",
     "specs": [
       "8 ports, IP30 aluminum housing",

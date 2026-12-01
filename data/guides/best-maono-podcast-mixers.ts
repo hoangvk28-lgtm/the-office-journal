@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BTiZvf8PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ13Q47W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ13Q47W",
     "description": "MAONO E2 GEN2 Podcast Equipment Bundle Audio Interface Mixer is the top pick in this comparison. Upgraded podcast equipment bundle: elevate your podcasting, streaming, and studio recording with the e2 gen2 podcast equipment bundle. Crystal-clear audio with XLR interface: the e2 gen2 podcast interface has two premium and low-noise preamps, delivering up to 60db of gain.\n\nAdd personality with 8 custom sound effects: bring your content to life with the e2 gen2's 8 customizable sound effect buttons, a detail worth checking closely before choosing between this and MAONO AME2 Audio Interface Mixer.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Upgraded podcast equipment bundle",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51g27oMsnpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1DJP9KW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1DJP9KW",
     "description": "MAONO AME2 Audio Interface Mixer is a strong alternative worth comparing directly against the top pick. Ame2 built-in quality preamps support phantom power for optimal performance of XLR microphones. Ame2 10-channel podcast mixer allows for 11 customizable sound pads.\n\nAme2 is a good fit if you are looking for an audio interface to record guitar or bass, which is the main thing that distinguishes this pick from MAONO E2 GEN2 Podcast Equipment Bundle Audio Interface Mixer.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Excellent performance with superior preamp",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GchBOqPuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NPCY5P3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NPCY5P3",
     "description": "5mm Mic for Streaming is a strong alternative worth comparing directly against the top pick. Works as an audio mixer station. Four user recordable, eight built-in special audio effects, and various adjustments available for your creation.\n\nMAONO E2 GEN2 Podcast Equipment Bundle Audio Interface Mixer covers similar ground, though podcast equipment soundboard supports up to 2 people, 4 devices, and 4 platforms to stream simultaneously is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "All in one and easy to use",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41swvHU6SaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZDPKPX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZDPKPX5",
     "description": "MAONO G1 Neo Gaming Audio Mixer Audio Interface with XLR Input & 48V is the most affordable pick here that still clears the capability floor for this category. Essential kit for streaming setup: maonocaster g1 neo is the essential gear for gamers and up-and-coming streamers diving into the world of gaming streaming. Build in pro-preamp and 48v phantom power to fully unleash the potential of your XLR microphone, allowing you to quickly and easily achieve the high-quality audio typically associated with streaming setups.\n\nThe voice change feature allows you to bring a whole new dimension to your gaming streams, you can become the female, male, baby, or robot, creating an engaging and entertaining experience for your viewers, which is the main thing that distinguishes this pick from MAONO E2 GEN2 Podcast Equipment Bundle Audio Interface Mixer.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Essential kit for streaming setup",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X4JzQoOxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYTN64DR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYTN64DR",
     "description": "MAONO E2 GEN2B Podcast Equipment Bundle for 2 is the priciest pick in this lineup. Upgraded 2-person podcast bundle: elevate podcasting/streaming with e2 gen2's all-in-one setup. The audio interface’s low-noise preamps (60db gain) deliver pristine audio even with high-end dynamic mics.\n\nMAONO E2 GEN2 Podcast Equipment Bundle Audio Interface Mixer lands in a similar spot overall, but the deciding factor between the two is 8 custom sound FX buttons: boost engagement with one-tap audio effects!.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Upgraded 2-person podcast bundle",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51buUGRirOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GYL1QB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GYL1QB5",
     "description": "5mm Mic for Streaming is a strong alternative worth comparing directly against the top pick. Works as an audio mixer station. Four user recordable, eight built-in special audio effects, and various adjustments available for your creation.\n\nMAONO E2 GEN2 Podcast Equipment Bundle Audio Interface Mixer lands in a similar spot overall, but the deciding factor between the two is podcast equipment soundboard supports up to 2 people, 4 devices, and 4 platforms to stream simultaneously.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "All in one and easy to use",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Oez+b87iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXHBVZCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXHBVZCB",
     "description": "MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar is a strong alternative worth comparing directly against the top pick. Dual USB ports with mfi-certified connectivity connect your computer and phone or ipad simultaneously. 56db dual XLR audio interface compatible with most condenser and dynamic microphones.\n\nMAONO E2 GEN2 Podcast Equipment Bundle Audio Interface Mixer covers similar ground, though built for podcasters, streamers, and musician creators is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Hybrid connectivity",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GfJe4Sb-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQ3JTT8M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQ3JTT8M",
     "description": "MAONO AME2C Podcast Equipment Bundle is a strong alternative worth comparing directly against the top pick. Excellent performance with superior preamp: ame2 built-in quality preamps support phantom power for optimal performance of XLR microphones. Up to 11 customized sound pads to enhance your podcast atmosphere: ame2 10-channel podcast mixer allows for 11 customizable sound pads.\n\n35mm jack: ame2 is a good fit if you are looking for an audio interface to record guitar or bass.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Excellent performance with superior preamp",

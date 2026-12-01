@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QcO76IyWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B006KAP4EG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B006KAP4EG",
     "description": "Tenda's TEG1016D offers 16 auto-negotiating Gigabit ports with a 2M buffer, 32Gbps switching capacity, and 10K jumbo frame support for speeding up large file transfers, in a full-steel housing with three-face plating for improved heat dissipation.\n\n6KV lightning protection on all ports and the power module adds real surge resilience, and the fanless design keeps it quiet for SOHO and home office deployments.",
     "specs": [
       "16 Gigabit ports, 10K jumbo frames",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lC+ejtY7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08QDVSWX4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08QDVSWX4",
     "description": "The GS324 scales NETGEAR's unmanaged design up to 24 Gigabit ports while staying fanless, supporting desktop, wall-mount, or full rack-mount placement, a genuine step up in flexibility from NETGEAR's smaller 5- and 8-port models.\n\nLike the rest of the GS-series, it's true zero-configuration: no software, no app, no web login. The tradeoff for that simplicity is no VLANs or port monitoring at all, appropriate for a straightforward port-count expansion, not network segmentation.",
     "specs": [
       "24 Gigabit ports, fanless",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41os9hHiVZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0779R9LJ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0779R9LJ3",
     "description": "7 inches to fit a 1U rackmount slot, while its all-metal casing improves heat dissipation and EMI protection over cheaper plastic-cased switches.\n\nIt remains a fully unmanaged, fanless design despite the port count, so it's whisper-quiet even in an enclosed rack. TP-Link backs it with the same 3-year warranty and free technical support as its smaller SG-series models.",
     "specs": [
       "24 Gigabit ports, 1U rackmount",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yHx8lpA5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004UBUJZG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004UBUJZG",
     "description": "The TL-SG1048 packs 48 Gigabit ports into a rackmount unmanaged switch with a 96Gbps non-blocking switching capacity and an 8K MAC address table, scalability that matters for large networks rather than desk-scale deployments.\n\nIt stays fanless despite the port count, and TP-Link backs it with the same 3-year warranty as its smaller SG-series switches.",
     "specs": [
       "48 Gigabit ports, rackmount",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dzYTHcfdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4CKXNTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4CKXNTQ",
     "description": "UGREEN's 24-port switch includes rackmount ears for standard 19-inch racks and 4 working modes: standard, port isolation (VLAN), link aggregation up to 2Gbps, and flow control, switchable without any software configuration.\n\nAluminum heatsinks and thermal pads paired with a solid metal housing with side ventilation holes give it genuine cooling engineering for a fanless design, backed by 6KV surge protection against lightning and power spikes.",
     "specs": [
       "24 Gigabit ports, rackmount",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314H79Tus0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4CLYSYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4CLYSYQ",
     "description": "UGREEN's 16-port sibling shares the same rackmount design, 4 working modes, and 6KV surge protection as the 24-port model, just scaled down for smaller rack deployments that don't need the full 24-port count.\n\nThe same aluminum heatsink and thermal pad cooling engineering keeps it fanless and quiet, appropriate for office or server room installs where noise matters.",
     "specs": [
       "16 Gigabit ports, rackmount",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Y8GW4ubPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092CK2366?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092CK2366",
     "description": "The TL-SG3452P delivers 48 PoE+ ports with a substantial 384W total budget, 4 SFP slots, and full L2+ management including static routing, integrating with TP-Link's Omada SDN platform for centralized network control.\n\n1X RADIUS authentication, an enterprise-grade feature set backed by a 5-year warranty.",
     "specs": [
       "48x PoE+ @384W, L2+ managed",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lHCOc4OrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7M592CC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7M592CC",
     "description": "The SG2452LP is a fully managed 48-port switch integrating with TP-Link's Omada SDN platform for centralized remote configuration, AI-assisted features, and Zero Touch Provisioning across a whole network, not just this one switch.\n\nIt stays fanless despite full management capability and carries a 5-year warranty, longer than TP-Link's usual 3-year term, alongside a formal signatory commitment to CISA's Secure-by-Design cybersecurity pledge.",
     "specs": [
       "48-port Omada SDN managed",

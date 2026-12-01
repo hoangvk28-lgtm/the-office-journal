@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51PnCXd8jfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XGZKFKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XGZKFKJ",
     "description": "This is the least expensive pad in this guide, built around two fans and a precision metal mesh surface rather than a single small fan. The listing states five height settings and a rolling wheel speed controller, which is more adjustability than the price alone would suggest.\n\nLowest price in this guide. On price, it comes in below LIENS Laptop Cooling Pad with Adjustable Height, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Only 2 fans, less airflow than the 5-fan picks below.",
     "specs": [
       "2 fans with metal mesh surface",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41bJENsXGEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SW4RWWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SW4RWWQ",
     "description": "1 inch fans with a stated speed range of 800 to 2000 RPM, which is a specific figure rather than a vague quiet claim.\n\nOn the other side, Height range tops out lower than some other picks.",
     "specs": [
       "2 fans, 5.1 inch each",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51Vorw+d7TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5QT3197?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5QT3197",
     "description": "This pad uses two fans with a metal mesh surface for airflow and adds a hideable phone stand on the side, a feature not every budget pad in this guide includes. Five height settings and two anti-slip baffles round out the stated feature set.\n\nOn the other side, Only 2 fans, less airflow than the 5-fan picks below.",
     "specs": [
       "2 fans with metal mesh",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51uaAp0-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV",
     "description": "This pad jumps to five fans, one small central fan flanked by four larger fans, based on the listing's stated configuration, which is meaningfully more airflow hardware than the two-fan picks above at a similar price. A honeycomb metal mesh and five adjustable stand heights round out the design.\n\nThe real tradeoff against that pick: No specific fan RPM figure stated.",
     "specs": [
       "5 fans (1 small + 4 large)",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jbtM+PovL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK",
     "description": "This pad uses two 110mm fans with an internal channel design the listing says directs airflow toward the center of the laptop where the CPU tends to run hottest, plus a side switch for adjustable fan speed from zero to maximum. USB-C and USB-A ports are both included, covering MacBooks and most other laptops without an adapter.\n\nOn the other side, Slightly higher price than the 2-fan picks above it.",
     "specs": [
       "2 fans, 110mm each",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "76 inch fans, with two switches that let you run one fan, four fans, or all five together. That staged control is a genuine feature difference from the fixed two-fan pads earlier in this guide, not just a marketing claim.\n\nOn the other side, Higher price than the 2-fan picks in this guide.",
     "specs": [
       "5 fans (1 large + 4 small)",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "This pad states three fans running at 1200 RPM, a specific figure rather than a vague airflow claim, pulling air from the bottom to help prevent overheating during extended use. It is USB powered directly from the laptop, with no external adapter required.\n\nThe real tradeoff against that pick: Only 2 height settings, fewer than several cheaper picks here.\n\nOn the other side, Higher price than most other picks in this guide.",
     "specs": [
       "3 fans, 1200 RPM stated",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "This pad states three ultra-quiet fans and a metal mesh surface for a stable laptop carrying surface, with two adjustable height settings for ergonomic use. An extra USB port with a dedicated power switch is included for connecting additional devices.\n\nOn the other side, Only 2 height settings.",
     "specs": [
       "3 quiet fans",

@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "933",
     "imageUrl": "https://m.media-amazon.com/images/I/51qCZHhqU3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BS9R6WN2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BS9R6WN2",
     "description": "This pick carries the strongest combined rating and review count in this decorative-styling comparison, real evidence that its aesthetic finish doesn't come at the cost of genuine functional quality for actual document storage.\n\nStrong rating and review count. On price, it's priced at an unlisted price you'll need to confirm on Amazon, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current listing details before ordering. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Decorative styling with clear accents",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,436",
     "imageUrl": "https://m.media-amazon.com/images/I/41ni8CvEKQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D62TW71V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D62TW71V",
     "description": "This linen fabric-covered set leans toward the discreet, non-descript end of the decorative spectrum, blending into a home office aesthetic rather than visually announcing itself as document storage, sold as a set of 2 for good value.\n\nOn the other side, Fabric may show wear over time.",
     "specs": [
       "Linen fabric covering",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "13",
     "imageUrl": "https://m.media-amazon.com/images/I/51RGJmCSNML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX12QFSV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX12QFSV",
     "description": "This wood-finished box offers a distinctly different decorative aesthetic than the linen or clear-accent picks, appropriate for a home office with wood furniture, though its small review count means less proven long-term reliability.\n\nOn the other side, Verify durability given the limited review history.",
     "specs": [
       "Genuine wood finish",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "229",
     "imageUrl": "https://m.media-amazon.com/images/I/51KmDhar90L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDFHM4PR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDFHM4PR",
     "description": "This pick carries the highest rating in this entire decorative comparison, with a collapsible design that stores flat when not in use, useful if you don't need the box permanently assembled.\n\nThe real tradeoff against that pick: Smaller review count than the linen set.\n\nOn the other side, Verify fabric/material durability over long-term use.",
     "specs": [
       "Collapsible decorative design",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "278",
     "imageUrl": "https://m.media-amazon.com/images/I/31xT22Ii6RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FVM5RNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FVM5RNL",
     "description": "8) is the lowest in this decorative comparison, so weigh its pearl aesthetic finish and weather-protective construction against that comparatively weaker rating before choosing it over the higher-rated alternatives.\n\nOn the other side, Moderate review count.",
     "specs": [
       "Pearl decorative finish",

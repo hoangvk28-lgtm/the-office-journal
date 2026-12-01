@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wvoFWL5NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K2NZX8L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K2NZX8L",
     "description": "HDMI Switch 4k@60hz Splitter is the top pick in this comparison. ( note: only one of the display would work at a time! Support 4K@60hz and backward compatible with 2k/1080p.\n\nAgainst Fosmon 4-Way RCA Splitter AV Switcher 4 in 1 Out Audio Video Selector Box, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: HDMI splitter switcher compatible for most standard HDMI port devices.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This HDMI switch offer 3 HDMI ports",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CS-QuElgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00HNCPR92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00HNCPR92",
     "description": "Fosmon 4-Way RCA Splitter AV Switcher 4 in 1 Out Audio Video Selector Box is a strong alternative worth comparing directly against the top pick. Connect up to 4 rca av devices like vcrs, dvd players, camcorder, or gaming consoles to one display. No separate power cable or drivers needed.\n\nIt sits close to HDMI Switch 4k@60hz Splitter on paper, so the real decision comes down to a specific detail rather than a big capability gap: mechanical switch buttons make it easy to switch between inputs.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Connect up to 4 rca av devices like vcrs, dvd players, camcorder",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41f91Q90CtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP24FGM4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP24FGM4",
     "description": "1 Switch 4 in 1 Out 8K 60Hz 4K 120Hz for PS5 Xbox Apple TV is a strong alternative worth comparing directly against the top pick. This HDMI switcher can simultaneously connect up to 4 devices to 1 display, allowing for smooth switching between the 4 devices with a single push. Supports ultra high resolution video formats such as hdr and 3d at 8k@60hz/4K@120hz/2k@240hz, with backward compatibility (480p, 576p, 720p, 1080p, 4K@24/30hz, 4K@50/60/120hz).\n\nCompared with HDMI Switch 4k@60hz Splitter, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: not only image quality but also sound quality is crucial.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This HDMI switcher can simultaneously connect up to 4 devices to",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eYeWA0knL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07MYRX22F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07MYRX22F",
     "description": "FERRISA 4x2 HDMI Matrix Switch is a strong alternative worth comparing directly against the top pick. Supports 8/10/12 bit deep color. 1 channel/dobly digital(does't support dobly dd / dd+ / vision).\n\nAgainst HDMI Switch 4k@60hz Splitter, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: suitable for various HDMI source devices like blu-ray/ dvd/ HD player, cable/satellite box, amazon fire tv, tv, ps3/4, ps5, xbox, PC/laptop, HD camera, HD dvr etc.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Supports a multitude of video resolutions, including 4K x 2k",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L3plBZG2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZKGLSPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZKGLSPM",
     "description": "0 with Remote for PS5 Xbox TV is a strong alternative worth comparing directly against the top pick. Expand 1 HDMI output to 5 inputs, easily connect game consoles, laptops, blu-ray players, and tv sticks to a single display. Ideal for home theaters (connect tv, blu-ray player, and streaming stick), gaming setups (ps5/xbox/switch multi-console switching), and office conference rooms (laptop, projector, and video source integration).\n\n3, compatible with hdr, 3d, and 18gbps high-bandwidth lossless transmission.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Expand 1 HDMI output to 5 inputs, easily connect game consoles",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GHIGvtw1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYV9B5ZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYV9B5ZD",
     "description": "Live Streaming Video Mixer is the priciest pick in this lineup. The rijer HDMI video mixer not only supports common HDMI. In addition to video signal processing, the digital audio mixer also needs to manage audio.\n\nSet it next to HDMI Switch 4k@60hz Splitter and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: it supports direct seamless switching and gradual display, effortlessly meeting the requirements of different scenarios.\n\nThis one is the right call if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The rijer HDMI video mixer not only supports common HDMI",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a9AzMEh1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4QFS2GQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4QFS2GQ",
     "description": "Scstartx Portable Car Vacuum Cordless Mini Handheld Vacuums Cleaner is the top pick in this comparison. The portable car vacuum adopts advanced motors, with a maximum speed of up to 50000rpm. 92 pounds, is lightweight, easy to carry and store.\n\nSet next to BLACK+DECKER dustbuster Cordless Handheld Vacuum, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Portable car vacuum adopts advanced motors, with a maximum speed of up to 50000rpm",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e9V04eq6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ",
     "description": "BLACK+DECKER dustbuster Cordless Handheld Vacuum is a strong alternative worth comparing directly against the top pick. #1 Brand in hand vacuums* - tackle messes big and small with convenient solutions that make cleaning easy by design. High performance - banish dirt and debris with high-powered suction that helps optimize performance.\n\nSet next to Scstartx Portable Car Vacuum Cordless Mini Handheld Vacuums Cleaner, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "#1 Brand in hand vacuums* - tackle messes big",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kFr1WWgsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1N2Y3NR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1N2Y3NR",
     "description": "Handheld Vacuum Cleaner, 22000PA Powerful Suction Car Mini Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. An integrated digital screen shows the selected operating mode live, enabling straightforward adjustment to suit immediate cleaning requirements. This design offers improved longevity over standard filters while trapping fine particles.\n\nSet next to Scstartx Portable Car Vacuum Cordless Mini Handheld Vacuums Cleaner, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "High-performance suction",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FatK-ZwfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWQMPP4C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWQMPP4C",
     "description": "KMM Handheld Car Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. The handheld car vacuum has a suction of 10,000pa and a high speed of 84,000rpm. The cordless hand held vacuum has both suction and blowing capabilities, not only to remove dust and debris, but also to inflate items.\n\nSet next to Scstartx Portable Car Vacuum Cordless Mini Handheld Vacuums Cleaner, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Handheld car vacuum has a suction",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517EaiWcEeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDNZWJRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDNZWJRV",
     "description": "FAOGO Car Vacuum Portable Cordless is the premium option here, positioned above the rest on price. 50,000Pa ultra-strong suction & brushless motor: experience professional-grade cleaning with 50,000pa of powerful suction, effortlessly removing dust, pet hair, and debris from car interiors, homes, and tight spaces. This versatile car vacuum portable cordless combines vacuuming, blowing, inflating, and more into one compact device.\n\n9 pounds, this handheld vacuum cordless is designed for on-the-go cleaning.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "50,000Pa ultra-strong suction & brushless motor: experience professional-grade cleaning with 50,000pa of powerful suction",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51O8Y9a7AsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06ZY896ZM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06ZY896ZM",
     "description": "ThisWorx Handheld Car Vacuum is a low-cost pick that doesn't skip the essentials. 4 lbs), and easy to use. Made for on-the-go use and to solve out-of-reach problems.\n\n, which is the main thing that distinguishes this pick from Scstartx Portable Car Vacuum Cordless Mini Handheld Vacuums Cleaner.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Mini vacuum for car or truck that is compact",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ynE7Ki92L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQTVLB56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQTVLB56",
     "description": "MONOZEL Car Vacuum Portable Cordless is a strong alternative worth comparing directly against the top pick. This cordless hand vacuum features an upgraded 130w high-speed brushless motor, providing powerful performance. Equipped with an upgraded brushless motor, this car vacuum cleaner high power can reach a speed of 115000rpm.\n\nScstartx Portable Car Vacuum Cordless Mini Handheld Vacuums Cleaner covers similar ground, though not just a vacuum, but also an air duster is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Cordless hand vacuum features an upgraded 130w high-speed brushless motor",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511HgHkigvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP8TKCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP8TKCK",
     "description": "Melising Handheld Vacuum Cleaner Cordless is a strong alternative worth comparing directly against the top pick. Handheld vacuum cleaner is equipped with a high-performance brushless motor and upgraded cyclone technology delivering 23000pa suction power, ensuring deep cleaning for carpets, delicate surfaces, and pet hair. Our cordless vacuum cleaner is a multifunctional device with vacuuming, blowing, inflating and suction functions.\n\nHeld up against Scstartx Portable Car Vacuum Cordless Mini Handheld Vacuums Cleaner, both cover the basics equally well, what actually separates them is elevate your cleaning experience with luxury handheld cordless car vacuum cleaner.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Handheld vacuum cleaner is equipped with a high-performance brushless",

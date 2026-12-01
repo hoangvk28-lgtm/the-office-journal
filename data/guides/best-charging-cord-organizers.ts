@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CJLSbGPzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMJ11PMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMJ11PMX",
     "description": "Tatuo Cord Organizer Box with Lid is our overall pick in this lineup. Includes 2 clear cable storage boxes with lids and 20 silicone wire ties to help organize charging cables, USB cords, earphones, adapters, power cords, and other small accessories. Made of high-quality plastic material, the charging cable storage box is transparent.\n\nAgainst FYY Electronic Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "2-Pack cable organizer set",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bkqVa-vPS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0924H4XB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0924H4XB9",
     "description": "FYY Electronic Organizer is a strong alternative worth comparing directly against the top pick. This electronic organizer travel case made of high quality durable waterproof oxford and soft sponge inside to secure your gadgets in place and deliver a quick access whenever you want. Comes with a comfortable hand strap for easy carrying; you may carry it in your hand when heading out.\n\nTatuo Cord Organizer Box with Lid is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "7.5\" X 4.3\" x 2.2\"",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ILtjZSHaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PTP17LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PTP17LK",
     "description": "MATEIN Electronics Organizer Travel Case is a strong alternative worth comparing directly against the top pick. 5 inches (similar to a 10-inch tablet, or smaller than letter size), this cord organizer will be a well suited helper while you are on travel or business trip. Gadget storage case has 3 removable padded dividers, so you can design the layout as you wish to keep all your electronic travel accessories in well suited order.\n\nWaterproof & protected - the cable case is made of waterproof and shockproof material, which is the main thing that distinguishes this pick from Tatuo Cord Organizer Box with Lid.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Compact & portable - size",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k966wKO6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ",
     "description": "Lamicall 6 Pack Rotatable Cord Organizer is a strong alternative worth comparing directly against the top pick. Tired of cables getting stuck or popping out with traditional clips? Our cord holder clips are equipped with a spring open-close mechanism that combines a 60° rotation shaft and a thoughtfully angled opening.\n\nSide by side with Tatuo Cord Organizer Box with Lid, the real difference worth noting is tired of sticky mess and damaged surface from ordinary adhesive?.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Tired of cables getting stuck or popping out with traditional clips",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOzWw76ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61",
     "description": "Nettbe 60 PCS 6 Inches Reusable Cable Ties is a strong alternative worth comparing directly against the top pick. Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times. This cable organizer can be use in wrap all of loose cords.\n\nTatuo Cord Organizer Box with Lid covers similar ground, though easily used and removed or adjust the cable ties when you need is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51omCdJ-stL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T72KRVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T72KRVX",
     "description": "SOULWIT 3 Pcs Silicone USB Cable Holder Clips is a strong alternative worth comparing directly against the top pick. The package comes with 3 cable holders, good enough to keep all your messy cables organized and accessible in the positions you require. The cable clips are made of soft material, which is non-magnetic, anti-static, and flexible.\n\nTatuo Cord Organizer Box with Lid is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Package comes with 3 cable holders",

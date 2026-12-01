@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "11",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZTQuX5bIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ4KYS5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ4KYS5B",
     "description": "The only pick in this comparison with a confirmed chain hook for anchoring the cart itself in public spaces, beyond the standard front-and-rear locking doors.\n\nA genuine security differentiator for classrooms or shared spaces where the cart itself, not just the devices, could be at risk of removal.",
     "specs": [
       "20-device capacity, locking doors + chain hook anchor point"
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "78",
     "imageUrl": "https://m.media-amazon.com/images/I/41gKt63zFUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B57QJ8QC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B57QJ8QC",
     "description": "A proven, well-documented locking design without the extra chain-hook anchor feature of the POCHAR pick above.",
     "specs": [
       "20-device capacity, front and back door locks"
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/41dtuWkM1hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXLZXVCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXLZXVCT",
     "description": "Combines a confirmed lockable design with built-in surge protection, a dual-purpose safety feature not explicitly documented on most other picks here.\n\nThe standout detail is that confirmed surge protection alongside locking design.",
     "specs": [
       "16-device capacity, lockable + surge-protected"
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "5",
     "imageUrl": "https://m.media-amazon.com/images/I/314jhVh7PBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8JF364Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8JF364Z",
     "description": "Explicitly marketed as a lockable security cabinet suitable for classroom, library, and office environments, with a confirmed locking mechanism and included keys.\n\nExplicitly marketed as a security cabinet for multiple environment types.",
     "specs": [
       "16-device capacity, security cabinet design"
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "60",
     "imageUrl": "https://m.media-amazon.com/images/I/413fo+9kWvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073GSXHLJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073GSXHLJ",
     "description": "Confirms the most layered security approach in this comparison: padded bays, a key locking system on front and back doors, and 2 locking caster wheels to keep the cart itself from rolling away.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "20-device capacity, door locks + 2 locking caster wheels"
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "9",
     "imageUrl": "https://m.media-amazon.com/images/I/41eKX9IVyVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCYJL44Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCYJL44Z",
     "description": "Confirmed front and rear key locks with 2 keys included per lock, at the lowest price among the 30-device locking options here.\n\nA strong value for confirmed dual-door locking at 30-device capacity.",
     "specs": [
       "30-device capacity, front and rear key locks (2 keys each)"
@@ -327,7 +327,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "10",
     "imageUrl": "https://m.media-amazon.com/images/I/418aSHA0QpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMFTKZGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMFTKZGY",
     "description": "The highest rating among 30-device locking carts here, with confirmed secure, space-saving lockable storage for up to 30 devices.\n\nThe highest price in this comparison, reflecting its higher capacity and rating.\n\nHighest rating among 30-device locking carts here. That said, highest price in this comparison.",
     "specs": [
       "30-device capacity, secure lockable storage"
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "114",
     "imageUrl": "https://m.media-amazon.com/images/I/31J2ipry4SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RLX1SGX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RLX1SGX",
     "description": "A smaller 12-device capacity, but the strongest overall track record here.",
     "specs": [
       "12-device capacity, one-point lock + cable grommet holes"

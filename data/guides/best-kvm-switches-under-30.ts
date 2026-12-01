@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ",
     "description": "0 connections common on cheaper picks in this comparison, meaning connected flash drives, external hard drives, and scanners transfer data noticeably faster alongside your keyboard and mouse.\n\nIts adaptive EDID technology automatically negotiates display settings between your monitor and both computers, reducing the flicker or resolution mismatch issues that can plague simpler KVM switches, and it supports both wired remote and physical button switching for flexible placement.\n\n0 speed and adaptive EDID stability at the top of this price range.",
     "specs": [
       "2-port HDMI KVM, 4K@60Hz support",
@@ -235,7 +235,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aorZe7k+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SCSKV1R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SCSKV1R",
     "description": "At under $19, this switch includes both USB cables and both HDMI cables in the box, a genuine cost savings over picks that require you to source your own cables separately, and it works with a wide range of source devices beyond just PCs, including game consoles and streaming boxes.\n\nA color-coded LED indicator (green or blue) shows which computer is currently active, and the listing backs the purchase with lifetime technical support, a specific commitment worth noting at this price point.\n\nBest for buyers who want a complete kit, cables included, at the lowest price in this comparison.",
     "specs": [
       "2-port HDMI KVM, 4K@60Hz support",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-dxMA6WJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5BKH7NN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5BKH7NN",
     "description": "This is the lowest price in this comparison, and it's upfront about a real limitation, the listing specifically warns that using HDMI conversion cables or adapters may cause unstable or flickering transmission, meaning it's built for a direct HDMI-to-HDMI setup rather than adapted connections.\n\nIts included desktop controller lets you hide the switch box itself while keeping quick access to switching, and the listing offers a 24-month replacement warranty if you run into compatibility issues, a longer stated commitment than some pricier competitors.",
     "specs": [
       "2-port HDMI KVM, 4K@60Hz support",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EdJsfqo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R",
     "description": "0 for older peripherals you might still be using.\n\nIts dual switch modes (push-button and wired desktop controller) and clear LED indicators match the flexibility of the pricier pick above, and it's backed by a stated 24-month after-sales service period.\n\n0 ports in this comparison for connecting several peripherals at once.",
     "specs": [
       "2-port HDMI KVM, 4K@60Hz support",

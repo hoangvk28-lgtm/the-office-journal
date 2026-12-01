@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wM3LKpVAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L9SM2DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L9SM2DK",
     "description": "This projector's genuine 4K UHD resolution at 3840x2160 physical pixels is a true native display panel, a meaningfully different technology from the 1080P-with-4K-decoding projectors covered in every lower tier of this comparison series. 2ms input lag delivers competitive gaming responsiveness that budget projectors simply can't match.\n\nCompared to the XGIMI pick below, this one supports curved screen projection for advanced theater configurations alongside standard auto-keystone and four-corner adjustment, giving you more setup flexibility for non-standard installations. Dual HDMI inputs and a powered USB-A port support streaming dongles and high-performance gaming consoles simultaneously.\n\nBest for buyers who want genuine native 4K resolution with the highest refresh rate for gaming.",
     "specs": [
       "True native 4K UHD (3840x2160), 3200 ANSI lumens",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31c6SvNoaOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYP5F5VL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYP5F5VL",
     "description": "This projector's High-Performance RGB Triple Laser light source delivers SGS-certified color accuracy with a delta-E under 1, a professional-grade color precision standard the DLP-based picks in this comparison don't specifically claim. Its book-sized portable design brings genuine 4K UHD clarity to backyard movie nights or indoor sessions without the bulk of a fixed home theater projector.\n\n3:1 optical zoom rather than digital zoom, preserving image quality when adjusting screen size instead of pixelating it. Dual Harman Kardon speakers and built-in Google TV provide an all-in-one entertainment hub with 1ms latency for PS5, Xbox, and PC gaming support.\n\nBest for buyers who want portable genuine 4K with professional-grade color accuracy.",
     "specs": [
       "True native 4K UHD, RGB Triple Laser, 1600 ISO lumens",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ABD-Wa+xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C33XXPMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C33XXPMQ",
     "description": "This projector's native Xbox compatibility specifically supports 1440p at 120Hz alongside its 240Hz refresh rate, a console-specific optimization the other picks in this comparison don't explicitly target. Its 4000 ANSI lumens is the highest stated brightness in this tier, providing bright and clear visuals even in environments with moderate ambient lighting.\n\n3x optical zoom, suited for large theater rooms rather than standard living rooms. Its proprietary SuperColor technology paired with HDR and HLG support delivers rich color accuracy ideal for immersive simulation environments and cinematic storytelling.\n\nBest for buyers who specifically want native Xbox optimization with the highest brightness in this tier.",
     "specs": [
       "True native 4K UHD, 4000 ANSI lumens",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yHS9+RRIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CJGQ9MJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CJGQ9MJ",
     "description": "2ms input lag matching the competitive gaming responsiveness of the ViewSonic picks in this comparison. 2 feet away, suited to typical living room dimensions.\n\n5 feet, useful if your room layout doesn't accommodate the standard throw distance. Both variants deliver the same stated 4K HDR image accuracy and clarity.\n\nBest for buyers who want an established BenQ brand with flexible throw-distance options.",
     "specs": [
       "True native 4K UHD, HDR support",

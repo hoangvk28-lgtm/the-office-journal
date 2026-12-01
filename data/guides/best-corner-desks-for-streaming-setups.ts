@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jAHaVcRbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX6PLLFM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX6PLLFM",
     "description": "ODK 53\" L Shaped Gaming Desk with Shelves is the strongest all-around choice here. This l-shaped computer desk features integrated storage solutions: dual shelves, a cpu stand, an accessory hook, and a tool bag. Equipped with 3 ac outlets and 2 USB ports, providing centralized power access for desktop equipment and mobile devices.\n\nMatching installation tools and pre-labeled assembly parts to help you get it together quickly, a detail worth checking closely before choosing between this and AODK L Shaped Desk Gaming Desk with LED Light & Power Outlet.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "L-shaped computer desk features integrated storage solutions: dual shelves",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VN9V+4ijL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXPKSPZ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXPKSPZ4",
     "description": "AODK L Shaped Desk Gaming Desk with LED Light & Power Outlet is a strong alternative worth comparing directly against the top pick. This l shaped gaming desk comes with storage shelves, power outlet, light strip, cpu stand, headphone hook and storage bag. Aodk computer desk is equipped with 3 power outlets & 2 USB charging ports for your electronic device.\n\nSet next to ODK 53\" L Shaped Gaming Desk with Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Aodk reversible l shape desk",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Posxo8nNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH4M1DBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH4M1DBX",
     "description": "ODK 53 Inch L Shaped Gaming Desk with Hutch & Headphone Hook is a strong alternative worth comparing directly against the top pick. This l shaped desk provides enough space for your computers, laptops, keyboard, books, cpu stand and daily equipments. There are two installation method of this 2-tier upper storage rack.\n\nSet next to ODK 53\" L Shaped Gaming Desk with Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Full of space",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51A2HZ1SwAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG9G9VGK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG9G9VGK",
     "description": "ODK 48 Inch L Shaped Gaming Desk with LED Lights is a strong alternative worth comparing directly against the top pick. This gaming table features LED strip that contains 10 static colors, 6 brightness grades, 10 dynamic modes and memory function with switching controls. 7\" d x 30\" h, this home office desk provides a spacious workstation for writing, studying, gaming and other home office activities, which is easy to hold 3 monitors and laptops.\n\nAgainst ODK 53\" L Shaped Gaming Desk with Shelves, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "USB charging ports & power outlets",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qYXqA0n9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3X8STW3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3X8STW3",
     "description": "Korfile 40 Inch Gaming Desk with LED & Power Outlet is a low-cost pick that doesn't skip the essentials. Korfile l-shaped game table comes with 3 ac power outlets and 2 USB charging ports conveniently located underneath the display stand. Made from mdf with a carbon fibre textured surface, this l shaped gaming table looks great when illuminated by the light strip and will enhance your room visual and gaming experience.\n\nThis reversible gaming table is equipped with a switchable cup holder and headphone holder, a detail worth checking closely before choosing between this and ODK 53\" L Shaped Gaming Desk with Shelves.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Gaming desk with power outlets",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417kcpev1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQYCCKH1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQYCCKH1",
     "description": "Korfile 66'' L Shaped Gaming Desk with Storage Drawers is a strong alternative worth comparing directly against the top pick. Want an l-shaped desk with plenty of storage room? Need a computer desk with convenient built-in power outlets?\n\nThe gap between this and ODK 53\" L Shaped Gaming Desk with Shelves isn't in the essentials, it shows up in need an l-shaped desk with adjustable vibrant LED accent lighting?.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Want an l-shaped desk with plenty of storage room",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51m+qsLwPEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY29ZZ3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY29ZZ3V",
     "description": "SEDETA L Shaped Gaming Corner Desk with Drawers is the top-tier pick in this comparison. Reversible 62 inch corner desk or 87 inch long office desk. L shaped gaming desk comes with display cabinet and pegboard, provides ample space to display your decorations, photo albums, toys, and so on.\n\nAgainst ODK 53\" L Shaped Gaming Desk with Shelves, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Reversible desk",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pu9yc0cgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7CMT384?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7CMT384",
     "description": "Aheaplus L Shaped Gaming Desk with Power Outlets & LED Lights is a strong alternative worth comparing directly against the top pick. Our computer desk is equipped with 3 power outlets & 2 USB charging ports to provide power for up to 5 devices simultaneously. This gamer desk features LED strip that create the well suited ambiance for gaming or working.\n\nSet next to ODK 53\" L Shaped Gaming Desk with Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "With power outlets & large storage space",

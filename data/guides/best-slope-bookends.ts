@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31taezMl6OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF",
     "description": "4 Pcs Acrylic Bookends is the top pick in this comparison. Bookends---unlike other iron bookends on the market, these bookends are made of high-quality acrylic. Design---this heavy-duty bookend features a special curved corner design with smooth, flat edges to protect your fingers and books from scratches.\n\nAgainst WSYDKNS Book Ends for Shelves, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Bookends---unlike other iron bookends on the market",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lrCnkYSfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G35HBRHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G35HBRHG",
     "description": "WSYDKNS Book Ends for Shelves is the most affordable pick here that still clears the capability floor for this category. Crafted from premium steel with advanced stamping, these book ends firmly hold books upright without bending. Features anti-slip foam pads to prevent sliding and protect furniture from scratches.\n\n2 inches, space-saving for small books, cds, vinyl records, and notebooks ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Sturdy metal build",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DaVH6yv4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4S5MGZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4S5MGZH",
     "description": "5” 1 Pair is a strong alternative worth comparing directly against the top pick. With 4 anti-slip foam pads on the bottom of each bookend to keep the bookends from sliding, they allow you to move your bookends but won’t scratching your desk.\n\nWeighing this against 4 Pcs Acrylic Bookends, the bookend adopts the unique design of the tree shadow ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Sturdy and durable",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KcyzudLKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9WZ6T4D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9WZ6T4D",
     "description": "Geelin Cat Bookends Set of 2 is a strong alternative worth comparing directly against the top pick. Crafted from quality metal, these bookends are designed to last!\n\n4 Pcs Acrylic Bookends is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Peekaboo kitty style",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AKMp1jBhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WCX8RKP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WCX8RKP",
     "description": "HappyHapi 3 Pair Book Ends is the premium option here, positioned above the rest on price. 3 Types of tree design bookends with different features. 5 inches bottom keeps books, notebooks, and folders upright effectively.\n\nWeighing this against 4 Pcs Acrylic Bookends, 4 Non-slip pads at the bottom prevent book holders from slipe, and will not scratch the bookshelf ends up being the detail that matters most for most buyers.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Value pack",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EiCn1cMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS",
     "description": "Acrylic Bookends 4 Pcs is a strong alternative worth comparing directly against the top pick. Bookends---this bookends is made of high quality transparent acrylic material, which is strong and durable, has a long service life. Pads---each bookend is equipped with 4 anti-slip pads, stick them on the bottom of the bookend, it can increase the stability and not easy to slide, and it can also protect the desktop/bookshelf from scratches.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends---this bookends is made of high quality transparent acrylic material",

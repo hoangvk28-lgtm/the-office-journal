@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n31uMv+8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089K5ZVVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089K5ZVVR",
     "description": "Luxton Home Ergonomic Kneeling Chair with Extra Padding is the top pick in this comparison. Struggling with back pain and poor posture? Boasting a durable build, this knee chair can be used for working, studying, gaming or reading for many years to come.\n\nHeld up against Luxton Memory Foam Ergonomic Kneeling Chair, both cover the basics equally well, what actually separates them is love the soothing effect of rocking chairs?.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Struggling with back pain and poor posture",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eQjprpaYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CJ2Z1BY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CJ2Z1BY",
     "description": "Luxton Memory Foam Ergonomic Kneeling Chair is a strong alternative worth comparing directly against the top pick. Struggling with back pain and poor posture? Boasting a durable build, this knee chair can be used for working, studying, gaming or reading for many years to come.\n\n, which is the main thing that distinguishes this pick from Luxton Home Ergonomic Kneeling Chair with Extra Padding.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Struggling with back pain and poor posture",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AxbTnXbuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TR668V5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TR668V5",
     "description": "NYPOT Ergonomic Kneeling Chair with Adjustable Seats is a strong alternative worth comparing directly against the top pick. The ergonomic cushioned seat adjusts smoothly to support different user heights, helping you find a comfortable sitting position. This ergonomic kneeling chair encourages a more upright sitting position by helping you distribute weight between your hips and legs.\n\nSide by side with Luxton Home Ergonomic Kneeling Chair with Extra Padding, the real difference worth noting is this kneeling office chair features a gentle rocking motion that helps shift pressure points and reduces stiffness from long sitting sessions.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Adjustable height",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cNkS0WQtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B34LSDVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B34LSDVY",
     "description": "NYPOT Ergonomic Kneeling Chair with Adjustable Seats is the priciest pick in this lineup. The ergonomic cushioned seat adjusts smoothly to fit a wide range of user heights and helps you maintain a comfortable sitting posture. Built for long-term use, this posture chair features a sturdy wood frame that supports up to 250 lb.\n\nLuxton Home Ergonomic Kneeling Chair with Extra Padding covers similar ground, though adjustable seat pads allow you to find a customized sitting position that supports your posture and reduces pressure during work is what tips the choice one way or the other.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Built for long-term use, this posture chair",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GP7tnI1JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09S5Q783F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09S5Q783F",
     "description": "GIANTEX Kneeling Chair is a strong alternative worth comparing directly against the top pick. This kneeling chair is specially designed to keep you in a correct and upright sitting position. Thanks to solid birch and poplar wood, the rocker posture stool is firmly connected to sustain the test of time.\n\nSide by side with Luxton Home Ergonomic Kneeling Chair with Extra Padding, the real difference worth noting is this rocking kneeling chair features a curve structure with exquisite workmanship, enabling to swing back and forth like a tumbler.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Correct your sitting posture",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZahdRw4-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089DQ1YKC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089DQ1YKC",
     "description": "DRAGONN by VIVO Ergonomic Kneeling Chair with Back Support is a strong alternative worth comparing directly against the top pick. Heavy duty - this ergonomic kneeling stool is designed with a strong metal base and is constructed to last, your new rolling kneeling chair supports up to 250 lbs. Your new kneeling stool is ideal fit for your home, office, classroom, or anywhere you need a little extra support.\n\nSet next to Luxton Home Ergonomic Kneeling Chair with Extra Padding, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Better posture while tilted - there is no reason",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pS9zwCWBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DDHRH2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DDHRH2C",
     "description": "VIVO Wooden Rocking Kneeling Chair is a strong alternative worth comparing directly against the top pick. Conquer back pain with an ergonomic kneeling chair! This sturdy chair combines the posture benefits of standing and the relief of sitting.\n\nLuxton Home Ergonomic Kneeling Chair with Extra Padding covers similar ground, though supporting up to 250 lbs in weight, this kneeling stool is constructed of durable beach wood material and leather fabric for strength and long-lasting support is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Relieves stress",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vaIyf03XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMTG799S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMTG799S",
     "description": "VEVOR Ergonomic Kneeling Chair is the most affordable pick here that still clears the capability floor for this category. Adjust our kneeling desk chair with side screws to fit different heights and desk setups, rocking base helps reduce stiff sitting so you can read, think, or work with more ease. Solid wood frame with 265 lbs/120 kg load capacity, bottom strips add grip to help limit sliding or tipping and help avoid floor scratches.\n\nUse this kneeling chair as a posture chair, meditation chair, office chair, or study chair, great for a home office or study area, supports active sitting for working, reading, or relaxing with better focus, which is the main thing that distinguishes this pick from Luxton Home Ergonomic Kneeling Chair with Extra Padding.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Adjustable design",

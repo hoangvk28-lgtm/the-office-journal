@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DjS4xHHAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6G8763V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6G8763V",
     "description": "1 ports deliver up to 8K@60Hz or 4K@144Hz on Thunderbolt 5 hosts, dropping to dual 4K@120Hz specifically on Thunderbolt 4 hosts using the same hardware, an honest generational distinction rather than a single blended claim. Its 16-in-1 design adds 6 USB-C ports, including two front-facing 30W charging ports for quick access.\n\n1 ports mean you can drive two HDMI monitors directly with no adapter needed at all, a cleaner setup than a dock offering only a single HDMI port alongside DisplayPort or USB-C outputs.\n\n1 ports without needing any adapters.",
     "specs": [
       "Dual native HDMI 2.1 ports, 8K@60Hz (TB5) or 4K@120Hz (TB4)",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31UQfIgM7DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZFPC9TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZFPC9TL",
     "description": "1 as part of its comprehensive port mix, capable of driving up to three 8K@60Hz displays or four monitors in mixed configurations across its HDMI, DisplayPort, and Thunderbolt 5 outputs combined. 1 charges a demanding laptop while running that display load.\n\nCompared to the Plugable pick above, this one's Lenovo Accessories Fleet Manager, a cloud-based tool powered by AWS, lets IT managers remotely configure, update, and diagnose fleets of docks with HDMI-equipped desks across an organization from anywhere.\n\nBest for enterprise IT deployments that need HDMI-equipped docks with remote fleet management.",
     "specs": [
       "HDMI 2.1, DisplayPort 2.1, up to 3x 8K@60Hz combined",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lwtc0cgPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2FL9RJ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2FL9RJ9",
     "description": "This dock's listing specifically states the bundle includes a premium HDMI cable alongside a USB-C data/video cable and a DisplayPort cable, meaning you get a complete HDMI connectivity kit out of the box rather than needing to source your own cable separately. 1 outputs are aimed specifically at creators, business users, trading setups, and video editing workflows.\n\nBest for buyers who want a complete HDMI cable kit included rather than sourcing one separately.",
     "specs": [
       "HDMI 2.1 and DisplayPort 2.1 outputs, HDMI cable included",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JwD4xkT4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ984TX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ984TX6",
     "description": "This dock's listing specifically names 2 x HDMI ports as part of its 13-in-1 design, supporting up to three 4K monitors at 144Hz or two 8K displays at 60/30Hz on Windows laptops through those two HDMI ports plus one Thunderbolt 5 port. For MacBook models, it supports 2 x 4K@60Hz via the two HDMI ports, with the option to switch one display to 6K through the Thunderbolt 5 port.\n\nCompared to the Plugable, Lenovo, and Dell picks above, this one is the lowest price in this comparison while still delivering two native HDMI ports and a 3-year warranty, the longest warranty of any pick here.\n\nBest for buyers who want two native HDMI ports with the longest warranty at the lowest price in this comparison.",
     "specs": [
       "2x native HDMI ports, 3x 4K@144Hz or 2x 8K (Windows)",

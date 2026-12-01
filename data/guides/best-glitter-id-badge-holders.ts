@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VWr6hSrOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP52MN8D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP52MN8D",
     "description": "3 Pcs Silver Glitter ID Badge Holder with Clear Window is our overall pick in this lineup.\n\nAgainst 3 Pcs Pink Glitter ID Badge Holder with Clear Window, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Durable material",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51soQyHAcmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP5C8PSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP5C8PSC",
     "description": "3 Pcs Pink Glitter ID Badge Holder with Clear Window is a strong alternative worth comparing directly against the top pick.\n\nAgainst 3 Pcs Silver Glitter ID Badge Holder with Clear Window, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Durable material",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DqAJPxyGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094XCWCQK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094XCWCQK",
     "description": "2 Pieces Glitter ID Badge Holder Vertical Badge Clip Key Chain Holder Silicone is a strong alternative worth comparing directly against the top pick. You will get 2 pieces of id badge holders, which are made of quality material, waterproof and durable, with key ring, bring you nice using experience., convenient for you to show your cards when you take the bus or subway; approx.\n\n3 Pcs Silver Glitter ID Badge Holder with Clear Window is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Quality material",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F7kqxpy1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ8MXMJC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ8MXMJC",
     "description": "VIQWYIC Retractable ID Badge Holder with Bling Neck Strap Lanyard is a strong alternative worth comparing directly against the top pick. Bling lanyard with badge holder. Our badge reel can hold about 6 keys plus your id badge and not slide down.\n\nAgainst 3 Pcs Silver Glitter ID Badge Holder with Clear Window, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Bling lanyard with badge holder",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ixP6gruFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1VLFVPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1VLFVPV",
     "description": "Badge Reels Retractable with Carabiner Reel Clip is a strong alternative worth comparing directly against the top pick. Enjoy a cute and unique pattern. Made from durable materials, the badge holder features a hard plastic case with a thick plastic window, easy to clean.\n\nSet next to 3 Pcs Silver Glitter ID Badge Holder with Clear Window, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Versatile design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-WRVmQZsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FG645NQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FG645NQ",
     "description": "Gersoniel 4 Pcs Bling Crystal ID Badge Holder is a strong alternative worth comparing directly against the top pick. You will get 4 pieces of bling id badge holders, which are available in 4 colors of pink, purple, gold, and silver for your choice; the sufficient quantity and rich colors can meet your daily uses and replacement needs. This rhinestone id badge small reel adopts resin and diamond, which is reliable, waterproof, not easy to deform or break and has a hard texture; so it can be applied for a long time and won't harm your skin.\n\nSet next to 3 Pcs Silver Glitter ID Badge Holder with Clear Window, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "The package",

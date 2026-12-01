@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4127YmkiQvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000BC7QMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000BC7QMM",
     "description": "The DGS-105 mirrors the DGS-108's feature set at 5 ports: auto-negotiating Gigabit with QoS traffic classes and IGMP snooping, silent fanless metal housing, and D-Link's Limited Lifetime Product Coverage.\n\nThe same ±4kV surge protection and jumbo frame support carry over from the 8-port model, just in a smaller footprint appropriate for simpler network expansions.",
     "specs": [
       "5 Gigabit ports, QoS + IGMP snooping",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JsndUneqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000BCC0LO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000BCC0LO",
     "description": "1p QoS traffic classes, IGMP Snooping for clean 4K/8K multicast streaming, and jumbo frame support up to 9KB for large NAS transfers.\n\nBuilt-in surge and ESD protection rated to ±4kV guards against everyday power spikes, and D-Link backs it with Limited Lifetime Protection, meaning they'll repair or replace it for as long as you own it.",
     "specs": [
       "8 Gigabit ports, QoS + IGMP snooping",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416kCw63hZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5S1C35Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5S1C35Z",
     "description": "5Gbps with 25Gbps switching capacity, auto-negotiating across 3 speed tiers, positioned explicitly for Wi-Fi 6 network upgrades where the wireless side already outpaces standard Gigabit.\n\nMetal housing and fanless design carry over D-Link's build quality standards, and the company notes 35+ years of networking product development backed by IEC-62443-4-1 secure product lifecycle standards.",
     "specs": [
       "5x 2.5G ports, 25Gbps capacity",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A0j+64NKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5S3FSGQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5S3FSGQ",
     "description": "5G line to 8 ports with 40Gbps switching capacity, explicitly marketed for gaming setups alongside the usual Wi-Fi 6, NAS, and 8K video use cases, backward compatible with Cat5e and Cat6 cabling.\n\nQoS classification across 8 priority levels plus Flow Control minimize dropped packets, a real benefit for latency-sensitive gaming traffic sharing the switch with other multi-gig devices.",
     "specs": [
       "8x 2.5G ports, 40Gbps capacity",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cRtRMx3hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0007SQGV2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0007SQGV2",
     "description": "The DGS-1016D brings Gigabit to all 16 ports with Flow Control, Storm Control, and Port Isolation to reduce packet loss and mitigate rogue software threats, a meaningful security layer for an otherwise unmanaged switch.\n\nD-Link backs it with Limited Lifetime Product Coverage and highlights over 40 years of networking reliability, with automatic link-status power-down on unused ports for genuine energy savings.",
     "specs": [
       "16 Gigabit ports, storm/port isolation",

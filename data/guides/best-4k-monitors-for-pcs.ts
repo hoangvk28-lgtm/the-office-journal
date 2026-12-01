@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51s2F0AdM1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS8T9C4S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS8T9C4S",
     "description": "Gawfolk 32 Inch 4K UHD (3840 x 2160) Monitor is the top pick in this comparison. 4K resolution and 60hz refresh rate: experience stunning visuals with a 3840x2160 resolution and a smooth 60hz refresh rate, well suited to designers and multi-tasking professionals. 32 Inch va panel: the 32-inch va panel offers deep blacks and vibrant colors, making it ideal for both work and entertainment.\n\nAgainst LG 27US500-W Ultrafine Monitor 27-Inch 4K UHD (3840x2160) HDR10 IPS Borderless, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4K resolution and 60hz refresh rate",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DBZ3VX5sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9R7Q449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9R7Q449",
     "description": "LG 27US500-W Ultrafine Monitor 27-Inch 4K UHD (3840x2160) HDR10 IPS Borderless is a strong alternative worth comparing directly against the top pick. This ultrafine display with a 1000:1 contrast ratio displays deeper blacks and vivid colors in uhd clarity. Explore hdr10 content the way it was meant to be seen with up to 90% dci-p3 color gamut expression, an elevated color spectrum that brings brilliant color to life.\n\nGawfolk 32 Inch 4K UHD (3840 x 2160) Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ultrafine display with a 1000:1 contrast ratio displays deeper blacks and vivid colors in uhd clarity",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eoozxwGFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ61BN6Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ61BN6Z",
     "description": "Samsung 27\" ViewFinity S7 (S70H) High-Resolution Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 27\" viewfinity s7 (s70h) high-resolution monitor: delivers exceptional productivity. Reveals greater levels of detail.\n\nGawfolk 32 Inch 4K UHD (3840 x 2160) Monitor covers similar ground, though with HDMI and dp ports for a convenient interface is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 27\" viewfinity s7 (s70h) high-resolution monitor",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Morac88L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN",
     "description": "Dell 32 Monitor S3225QS is the priciest pick in this lineup. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nImmerse yourself in 4K visuals with a va panel, which is the main thing that distinguishes this pick from Gawfolk 32 Inch 4K UHD (3840 x 2160) Monitor.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Immerse yourself in breathtaking 4K visuals with in-plane switching technology. Designed with a sleek, modern aesthetic and an ash white finish, this display features ultra-thin bezels for a refined, minimalist design.\n\nGawfolk 32 Inch 4K UHD (3840 x 2160) Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51evCDq1x5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5FJXKRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5FJXKRG",
     "description": "Sceptre Curved 27-inch Prime Gaming Monitor DisplayPort x2 180Hz HDMI x2 is a strong alternative worth comparing directly against the top pick. Experience vibrant and true-to-life colors with 100% srgb color gamut performance, ensuring accurate and stunning visuals for all your creative and multimedia tasks. Protect your eyes and enhance your comfort with blue-light shift technology.\n\nSet next to Gawfolk 32 Inch 4K UHD (3840 x 2160) Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "True to life colors",

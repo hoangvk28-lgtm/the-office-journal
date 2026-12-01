@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "199",
     "imageUrl": "https://m.media-amazon.com/images/I/51Z7iBgMAJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0856Y4YZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0856Y4YZD",
     "description": "This is the clearest genuine match for this exact search, a freestanding desktop organizer with an internal hanging-file compartment plus three additional storage compartments for mixed office supplies. Its wide base relative to height provides solid tip-over resistance even when loaded.",
     "specs": [
       "Freestanding desktop design",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "491",
     "imageUrl": "https://m.media-amazon.com/images/I/51NHUcgYmoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8MK52TC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8MK52TC",
     "description": "Honesty note: this is wall-mounted, not a desktop-sitting design, included here for buyers who search 'desktop hanging file organizer' but would actually be better served by a wall-mounted alternative if desk surface space is at a premium.",
     "specs": [
       "Wall-mounted, not desktop-sitting",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "405",
     "imageUrl": "https://m.media-amazon.com/images/I/51Cr5PIjCqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DPWLUU8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DPWLUU8",
     "description": "Despite the 'desktop' in its product name, this hangs from a desk edge rather than sitting on the surface, an important distinction we verified directly against the listing. It preserves desk surface footprint similarly to a wall mount but without any drilling.",
     "specs": [
       "Desk-edge hanging despite 'desktop' naming",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "366",
     "imageUrl": "https://m.media-amazon.com/images/I/51jmG3xLXjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX",
     "description": "Also wall-mounted rather than desktop-sitting, included as the most affordable alternative for buyers who decide a wall mount better serves their desk-space needs than a true freestanding desktop design.",
     "specs": [
       "Wall-mounted, not desktop-sitting",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "280",
     "imageUrl": "https://m.media-amazon.com/images/I/51XpqFad+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXCS7YBL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXCS7YBL",
     "description": "The highest-capacity wall-mounted alternative in this comparison, with 7 tiers providing far more document separation than the single 4-compartment true desktop pick above, worth considering if your document volume exceeds what a compact freestanding organizer can hold.",
     "specs": [
       "Wall-mounted mesh design",

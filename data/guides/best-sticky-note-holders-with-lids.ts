@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u5JhP-3zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXP1TS1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXP1TS1Q",
     "description": "2 Pack Clear Acrylic Organizer with Lid for Paper Clips, Sticky Note, Qtip, Cotton is the top pick in this comparison. Nice hinge cover design to keep everything inside clean, easy to open and close. Store all of your desk and home office small items in this clear acrylic box, it's a must for home, bathroom, office desk accessories, it can be placed not only on the desk but also in the drawer.\n\n3x3 Inch Acrylic Sticky Note Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Hinged lid design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dj0Ic3mzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1G554SL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1G554SL",
     "description": "3x3 Inch Acrylic Sticky Note Holder is a strong alternative worth comparing directly against the top pick. Flexible dual-opening design - our sticky note holder features a versatile dual-opening structure that allows retrieval from both side and front access points. Broad 3x3\" compatibility - designed to accommodate most standard 3x3 inch sticky notes, memo pads, and mini notepads, this holder can comfortably store multiple packs.\n\nSet next to 2 Pack Clear Acrylic Organizer with Lid for Paper Clips, Sticky Note, Qtip, Cotton, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Flexible dual-opening design - our sticky note holder",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J9jXkWrLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ9YCLPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ9YCLPC",
     "description": "3x3 Inch Sticky Note Holder Post It Note Holder No Slip Base and Shatterproof is the most affordable pick here that still clears the capability floor for this category. Crafted from high-quality acrylic, this sticky note holder offers lasting transparency that won't yellow or cloud over time. Despite its lightweight acrylic build, this post it note holder features a non-slip bottom pad that keeps it securely anchored to your desk, fridge, or countertop.\n\n2 Pack Clear Acrylic Organizer with Lid for Paper Clips, Sticky Note, Qtip, Cotton is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Crafted from high-quality acrylic",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eX+AkkemL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8B93S6P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8B93S6P",
     "description": "Yncotte Acrylic Sticky Note Holder is a strong alternative worth comparing directly against the top pick. Tailored for 4x6in sticky notes, this post it note holder also accommodates memo cards or index cards, well suited to diverse office or study tasks. This sticky note dispenser features a unique triple-opening structure, offering multiple angles for easy access from the front or sides.\n\nSet next to 2 Pack Clear Acrylic Organizer with Lid for Paper Clips, Sticky Note, Qtip, Cotton, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Fit 4x6in sticky notes",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aS1cc8CIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNJCZST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNJCZST",
     "description": "3x3 Inch Scalloped Acrylic Sticky Note Holder is a strong alternative worth comparing directly against the top pick. The contour of the post-it note box features a rounded corner design, ensuring that your hands and other items won't get scratched. 7 inches, which can accommodate all standard-sized 3x3 inch sticky notes, notebooks, and mini self-adhesive sticky notes.\n\n2 Pack Clear Acrylic Organizer with Lid for Paper Clips, Sticky Note, Qtip, Cotton is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Scratch-resistant rounded corner design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k0k90ZmjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H7NJQC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H7NJQC2",
     "description": "Pen Pop Up Sticky Note Dispenser is a strong alternative worth comparing directly against the top pick. This pop-up sticky note dispenser is made of quality acrylic material, polished with smooth surfaces and without pointed corners and edges. When you need to jot down important information and ideas, the sticky note holder will make your life much easier by popping up note pads for quick access.\n\nSet next to 2 Pack Clear Acrylic Organizer with Lid for Paper Clips, Sticky Note, Qtip, Cotton, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Pop-up sticky note dispenser is made of quality acrylic material",

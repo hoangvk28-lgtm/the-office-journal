@@ -174,7 +174,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zzzW2SW3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCV2Q8TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCV2Q8TB",
     "description": "8A for CCTV gear, all under a 24W total ceiling. It's one of only three products here with PoE output alongside standard DC rails.\n\nThe LCD status screen is a real differentiator versus the LED-indicator competitors, it shows real-time status rather than just a rough charge level. Yuuki also designs the battery to be user-replaceable and ships an assortment of DC barrel adapters plus a 12V/3A charger in the box.\n\nPassive PoE output alongside full DC rail lineup. Both are worth keeping in mind before deciding.",
     "specs": [
       "10,400mAh / 38Wh battery",
@@ -202,7 +202,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31v-kzYIP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1YRSBMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1YRSBMN",
     "description": "Runs on a 10,000mAh/37Wh built-in cell inside an aluminum-alloy shell, with four simultaneous output rails: 5V USB at 2A, 5V DC at 2A, 9V DC at 2A, and 12V DC at 2A, for a combined 60W ceiling. That's enough rails to run a router and a separate 9V or 12V device off the same unit without an adapter.\n\nAmazon doesn't list a nominal wattage badge, and the seller is explicit that no standalone lithium batteries ship separately from the unit, so factor shipping restrictions into timing if you're ordering close to an outage. The five-layer protection stack (short circuit, voltage fluctuation, overcharge, over-discharge, temperature) is standard for this category rather than a differentiator.",
     "specs": [
       "10,000mAh / 37Wh built-in",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Visb--KDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLVSQY5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLVSQY5S",
     "description": "10,400mAh/18Wh with dual DC inputs at 9V and 12V plus a USB 5V/2A output, aimed at routers, modems, security cameras, and fingerprint recorders. Luqeeg's listing is unusually specific about behavior during a blackout: the unit switches to battery mode automatically and keeps network gear live long enough for in-progress transfers to finish before shutting down.\n\nIts compact housing is designed to sit unobtrusively on a shelf or in a network cabinet rather than compete on raw capacity, at 18Wh it sits in the same energy tier as the other 10,400mAh-labeled units here, reinforcing that this capacity class tops out around 5-6 hours of light-router runtime rather than a full workday of backup.\n\nCompact housing for discreet desk or cabinet placement. That said, 18Wh capacity limits runtime to short-to-moderate outages.",
     "specs": [
       "10,400mAh / 18Wh battery",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WA0ITbrVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGVZBCKH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGVZBCKH",
     "description": "A 10,400mAh/18Wh pack with the same dual-input design as its sibling in this lineup, 9V/12V DC (faster charging) or 5V/2A USB (slower), plus USB 5V/2A, DC 9V/2A, and DC 12V/2A outputs, each rated up to 2A.\n\nThe 18Wh figure is lower than the 38Wh some 10,400mAh-labeled competitors claim, illustrating exactly why raw mAh numbers can't be compared directly across products without knowing the pack voltage, two units with the same headline capacity can differ in real energy by more than 2x depending on cell configuration.",
     "specs": [
       "10,400mAh / 18Wh battery",
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WA0ITbrVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGHGVG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGHGVG3L",
     "description": "10,400mAh with two charging input paths, 9V/12V DC via adapter, or 5V/2A via USB, and three output rails: USB 5V/2A, DC 9V/2A, DC 12V/2A. The dual-input design means you can recharge it with whichever adapter you already have on hand rather than being locked to one charger type.\n\nAll outputs are capped at 2A, which the listing states explicitly rather than leaving buyers to infer from a total-wattage figure. That makes per-port headroom easy to check against a router's power label, though the unit doesn't publish a combined simultaneous-output ceiling.\n\nClear per-port 2A current rating.",
     "specs": [
       "10,400mAh, dual charging input",

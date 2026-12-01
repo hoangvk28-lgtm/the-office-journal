@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "14963",
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "This is one of only two picks in our research confirming both a UL fire classification (up to 30 minutes at high temperature) and separate ETL verification for water exposure, two independent tests rather than one claim inferring the other. The spacious interior specifically fits hanging file folders, useful for passports, insurance records, and legal paperwork.\n\nA durable key lock with 2 included keys prevents unauthorized access and keeps the lid securely closed during a fire event, and the compact footprint fits a closet or under a desk while remaining portable enough to relocate quickly.",
     "specs": [
       "UL Classified fire rating + ETL Verified water protection",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3197",
     "imageUrl": "https://m.media-amazon.com/images/I/41WUsrhDxML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM",
     "description": "The second and only other pick here with a documented dual rating: a flush-mounted lid engineered specifically for both waterproofing and fire resistance, classified to protect valuables, documents, and digital media (CDs, DVDs, hard drives, memory sticks) together. A privacy key lock keeps documents away from prying eyes.\n\nConvenient to pick up and transport when needed, at the highest price in this comparison, reflecting the flush-mount waterproof engineering that most fire-only competitors don't attempt.\n\nRated for the broadest mix of digital media formats here.",
     "specs": [
       "Flush-mounted lid, fire + water resistant",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "22264",
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "This listing does not document a separate water-resistance claim, so we're including it honestly as a fire-only pick rather than implying water protection it doesn't confirm. It is UL classified for fire endurance at 1550°F for documents and separately ETL verified for digital media at the same conditions, plus a lifetime after-fire replacement guarantee.\n\nA privacy key lock (2 keys included) prevents the lid from opening during a fire event, and built-in carrying grips assist portability during an evacuation.\n\nLifetime after-fire replacement guarantee, unique in this comparison.",
     "specs": [
       "UL classified: fire endurance at 1550°F (documents)",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2807",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZBhxLuCQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34",
     "description": "Also fire-only in our confirmed data: UL Classified to endure 1/2 hour at 1550°F and separately ETL Verified for CDs, DVDs, and USBs, but no documented water-resistance test. A flat key lock prevents the lid from opening during a fire, with 2 keys included.\n\nBolt-down hardware ships included rather than sold separately, a genuine anti-removal feature, alongside a built-in carrying handle explicitly for travel or home portability.",
     "specs": [
       "UL Classified: 1/2 hr at 1550°F",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "5439",
     "imageUrl": "https://m.media-amazon.com/images/I/31f4yBhxMmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBNQ8LYX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBNQ8LYX",
     "description": "Double steel wall construction sandwiches fire-resistant insulation between two layers of steel, a genuine structural approach, but this listing does not separately confirm water resistance. A dual locking system combines a secure key lock with 2 entry keys included.\n\nA reinforced hinge specifically resists tampering, and a foam-padded floor prevents scratches, positioned for documents, passports, or a cell phone at an accessible price given the fire-only scope.\n\nDouble steel wall construction at an accessible price.",
     "specs": [
       "Double steel wall + fire-resistant insulation",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "2535",
     "imageUrl": "https://m.media-amazon.com/images/I/41sdhXik28L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTMU8VY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTMU8VY",
     "description": "Double steel wall construction backs the fire-resistance claim, but no water-resistance test is separately documented in this listing. A personalized digital entry code offers keypad access rather than key-only, with 2 backup keys included if the code is forgotten.\n\nA concealed hinge specifically helps prevent tampering, engineered for discreet placement where the safe itself isn't the first thing an intruder finds, at the highest price among the fire-only picks here.",
     "specs": [
       "Double steel wall + fire-resistant construction",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "114",
     "imageUrl": "https://m.media-amazon.com/images/I/41DIhJjyfIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4CX2W7J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4CX2W7J",
     "description": "3 cubic feet, with three round 20mm locking bolts and a 45mm reinforced door backing genuine physical security. No separate water-resistance test is documented in this listing, so treat it as fire-focused rather than dual-rated.\n\nThree access methods, personal code, 2 spare keys, or external battery case, cover daily use, forgotten passwords, and dead batteries, with a dual alarm system and silent mode for discreet operation.\n\nThree independent access methods with a dead-battery fallback.",
     "specs": [
       "1.3 cu ft, 45mm door, 3× 20mm locking bolts",

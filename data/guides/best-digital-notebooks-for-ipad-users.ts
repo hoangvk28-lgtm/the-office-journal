@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "The reMarkable 2 is a standalone device, not an iPad accessory, appropriate for buyers who want to move note-taking off their iPad entirely to reduce distraction. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nDistraction-free compared to note-taking on a full iPad. On price, it comes in below reMarkable Paper Pro with Marker Plus, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Black and white display only.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/412wtt+9l5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG9ZXWMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG9ZXWMK",
     "description": "The reMarkable Paper Pro is a standalone premium device that some iPad owners choose as a dedicated writing companion, keeping note-taking separate from their iPad's general apps and browsing. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, Verify current cloud subscription requirements.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "The Kindle Scribe Colorsoft is a standalone device some iPad owners add specifically for reading books alongside note-taking, functions they may prefer separate from their iPad. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, Best value if you're already in the Kindle ecosystem.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-39oI5gtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK",
     "description": "The Rocketbook Core is the cheapest standalone alternative in this guide, a completely different approach from an iPad since it's genuine paper with no screen at all. This is a reusable paper notebook (write with a pen, then scan the pages with a phone app to digitize them before wiping the pages clean and reusing the notebook).\n\nThe real tradeoff against that pick: Sync happens after scanning, not live.\n\nOn the other side, No on-device digital storage.",
     "specs": [
       "Reusable paper notebook, Type 1",

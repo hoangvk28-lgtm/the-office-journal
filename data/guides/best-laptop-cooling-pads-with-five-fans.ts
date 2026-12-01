@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "76 inch small fans, all with blue LEDs. Two on/off switches give you a staged fan mode: run just the one big fan, run the four small fans together, or run all five at once, which lets you scale airflow to the workload rather than an all-or-nothing switch.\n\nListing explicitly confirms 5 fans with a staged on/off control scheme. On price, it's actually priced above AIMIUZI Laptop Cooling Pad Laptop Cooler Stand, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Included cable is USB-to-USB, Type-C laptops need a separate adapter.",
     "specs": [
       "5 fans: one 4.72\" big fan, four 2.76\" small fans",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51uaAp0-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV",
     "description": "A switch wheel at the back turns fans on and off, and the honeycomb-style metal mesh top is designed to maximize airflow while still supporting the laptop's weight.\n\n6 inch laptop compatibility, does not fit 17-inch laptops.\n\nOn the other side, Single switch wheel rather than staged fan-count control.",
     "specs": [
       "5 fans: 1 small center fan, 4 big side fans",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317Kx5quaNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DQK7H15?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DQK7H15",
     "description": "A distinct touch pad with four customizable touch keys and a gesture pad sets this apart from standard button-only layouts, aimed at younger artists wanting a modern, intuitive control scheme. The battery-free stylus delivers 8192 pressure levels for smooth, natural strokes.\n\nThe 10x6 inch active area is spacious for detailed work, and the reversible Type-C port ensures a stable connection either way it's plugged in. VEIKK backs it with a 1-year hardware warranty, lifetime free driver updates, and includes 8 replacement nibs, an OTG connector, artist glove, and pen pocket.",
     "specs": [
       "10x6in area, touch pad + 4 touch keys",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y3uxz374L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK",
     "description": "The IPS panel runs 1920x1080 at 72% NTSC color gamut.\n\nTwo battery-free pens ship in the box, both delivering 16,384 pressure levels and 60-degree tilt recognition, a genuine two-pen value most single-pen tablets don't match. Single-cable USB-C setup covers modern hosts, with HDMI and USB-A-to-C cables included for older machines. The all-metal body includes 28 replacement nibs, a pen holder, glove, and cleaning cloth.",
     "specs": [
       "11.6in full-laminated screen, 16,384 pressure",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v-W5h6PHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TVR3BHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TVR3BHG",
     "description": "Two quick dials switch between four functions each, paired with 8 customizable shortcut keys.\n\nTwo P05 battery-free pens ship in the box alongside 28 extra nibs, delivering 16384 pressure levels, 60-degree tilt, and a 290 PPS report rate. At just 17mm thick with dual USB-C to C ports for plug-and-play connectivity, the adjustable stand tilts from 15 to 85 degrees for a wide comfort range.",
     "specs": [
       "21.5in full-laminated, 16384 pressure",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LkwvviOUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHKJRW6M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHKJRW6M",
     "description": "6-inch full-laminated anti-glare screen delivers vivid, accurate colors for graphic design and photo editing. The anti-fingerprint coating cuts down on cleaning interruptions during long sessions.\n\nTwo pens ship in the box, one slim and one thicker, specifically sized for different hand grips, both delivering 16384 pressure levels and 60-degree tilt recognition. Five shortcut keys plus one Quick Dial cover common controls, and the S100 stand offers three height settings to reduce neck and shoulder strain during extended work.",
     "specs": [
       "15.6in full-laminated, 125% SRGB",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Y6t3fM34L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4Q88FJF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4Q88FJF",
     "description": "6-inch VK1200 line, up from the V2's spec, with two battery-free pens supporting 60-degree tilt for natural shading. Full-lamination eliminates parallax on the anti-glare 1920x1080 IPS screen at 72% NTSC.\n\nA single full-featured USB-C cable transmits power, data, and display signal together, with HDMI and USB-A-to-C cables included as backup. Six fully customizable shortcut keys tailor to your workflow, and the almost-frameless infinity display with all-metal anti-slip body keeps things travel-friendly.",
     "specs": [
       "11.6in full-laminated, 16384 pressure (V3)",

@@ -115,7 +115,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m3lB8222L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN",
     "description": "The TL-SG116 brings TP-Link's Gigabit unmanaged line to 16 ports in the same sturdy fanless metal case, rated for a 0 to 40 degree Celsius operating range that's wider than most desktop switches bother to publish.\n\n1p/DSCP QoS and IGMP Snooping carry over from the smaller models, giving basic multicast and voice/video prioritization without a management interface. Backed by the same 3-year warranty as the rest of the TP-Link SG line.",
     "specs": [
       "16 Gigabit ports, QoS + IGMP snooping",
@@ -142,7 +142,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318XcXaqlRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GG2DC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GG2DC8",
     "description": "3az energy efficiency as the smaller GS-series models.\n\nIt's a straightforward port-count expansion with no VLAN or monitoring capability, ideal for buyers who've outgrown an 8-port switch but still want true plug-and-play simplicity.",
     "specs": [
       "16 Gigabit ports, fanless",
@@ -169,7 +169,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vGwHFB85S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0823HN12D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0823HN12D",
     "description": "The GS316P pairs 16 PoE+ ports with a 115W total power budget and dynamic PoE allocation that redistributes unused wattage to power-hungry devices automatically, all in NETGEAR's familiar fanless metal housing.\n\nIt stays true unmanaged with zero configuration required, appropriate for buyers who want PoE port count without touching a web interface.",
     "specs": [
       "16x PoE+ ports @115W total",
@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EcxHyuxZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0824HNVRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0824HNVRY",
     "description": "The GS316PP is NETGEAR's higher-power variant of the GS316P, delivering up to 30W per port from a shared 183W budget, enough headroom to run 16 higher-draw PoE+ devices like PTZ cameras without hitting the ceiling.\n\nIt carries over the same dynamic PoE allocation, fanless design, and true zero-configuration setup as its 115W sibling, just with substantially more power headroom.",
     "specs": [
       "16x PoE+ ports @183W total, up to 30W/port",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BVaYGssHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0721V1TGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0721V1TGV",
     "description": "The TL-SG1016PE pairs 8 PoE+ ports (150W budget) with 8 non-PoE Gigabit ports and Easy Smart web-based management, adding overload protection that disables lower-priority ports automatically if total draw hits the 150W ceiling.\n\nVLAN segmentation and PoE Auto Recovery round out a feature set that bridges unmanaged simplicity with real network security, backed by TP-Link's 3-year warranty and free expert support.",
     "specs": [
       "8x PoE+ @150W + 8 non-PoE ports",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tvvnhtgvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQBD23H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQBD23H",
     "description": "ACMER S1 Laser Engraver Machine earns its spot here for one clear reason: The engraver is fully optimized for acmerstudio, our self-developed engraving software, which is free to use and ready right out of the box. Acmer s1 laser engraver machine with 2500mw diode laser power, 24w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nOn top of that, Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. A strong contender once you look past the headline spec.",
     "specs": [
       "Engraver is fully optimized for acmerstudio, our self-developed engraving software, which",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518gyUs8q8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQCWBPH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQCWBPH",
     "description": "What sold us on ACMER S1 Laser Engraver Machine is simple. Hate complicated software, confusing settings, or messy workflows? Acmer s1 laser engraver machine with 3500mw diode laser power, 36w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nOn top of that, Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. A strong contender once you look past the headline spec.",
     "specs": [
       "Hate complicated software, confusing settings, or messy workflows",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RRzcmVerL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF",
     "description": "ACMER S1 Laser Engraver Machine doesn't just check boxes. Hate complicated software, confusing settings, or messy workflows? Acmer s1 laser engraver machine with 6000mw diode laser power, 48w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nOn top of that, Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. A strong contender once you look past the headline spec.",
     "specs": [
       "Hate complicated software, confusing settings, or messy workflows",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O8TZdXWQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G47K2ZGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G47K2ZGZ",
     "description": "ACMER K1 12000mW Laser Engraver Machine earns its spot here for one clear reason: Hate complicated software, confusing settings, or messy workflows? A class 1 enclosed body keeps engraving activity safely inside the chamber.\n\n5w, 7w & 12w output options, the k1 lets you match engraving or cutting power to the material. 01mm repeat positioning accuracy, helping deliver fine engraving lines and sharp detail. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Hate complicated software, confusing settings, or messy workflows",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wkgsUe5XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9893QMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9893QMP",
     "description": "ACMER S2 Laser Engraver earns its spot here for one clear reason: Hate complicated software, confusing settings, or messy workflows?\n\nOn top of that, Equipped with a true 12w laser head and 72w total system power, the s2 can engrave over 100 different materials. With an advanced 32-bit chip, engraving speed reaches up to 10,000 mm/min. A strong contender once you look past the headline spec.",
     "specs": [
       "Hate complicated software, confusing settings, or messy workflows",

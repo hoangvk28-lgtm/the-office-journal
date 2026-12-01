@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vi9bbmLBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5NZCF1J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5NZCF1J",
     "description": "Dig into the spec sheet and LONGER Laser Engraver Ray5 10W holds up. The longer ray5 10000mw laser engraver is equipped with a 10w output laser module and the latest 240mhz esp32 chipset. With cutting-edge dual-beam technology, the longer ray5 achieves a remarkable maximum engraving speed of 10,000mm/min.\n\nIt doesn't stop there either. The longer ray5 10000mw laser engraving machine offers a spacious 400x400mm working area, accommodating various sizes for your engraving projects. Connect to the longer ray5 10000mw laser engraving and cutting machine your way! That combination alone makes it worth a second look.",
     "specs": [
       "Longer ray5 10000mw laser engraver is equipped with a 10w output",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FmCtnlh1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9464MM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9464MM",
     "description": "LONGER Laser Engraver Ray5 5W Higher Accuracy DIY Laser Engraving Machine doesn't just check boxes. Equipped with a cutting-edge 240mhz esp32 chipset, the longer ray5 5000mw laser engraver achieves impressive speeds of up to 10,000mm/min.\n\nIt doesn't stop there either. With its spacious 400*400mm working area, the longer ray5 5w laser engraving and cutting machine accommodates projects of different sizes, ensuring versatility in engraving tasks. The longer ray5 5000mw laser engravers supports USB, TF card, WiFi, and app connections for offline use. That combination alone makes it worth a second look.",
     "specs": [
       "Cutting-edge 240mhz esp32 chipset, the longer ray5 5000mw laser engraver achieves",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mfoxuHiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD",
     "description": "Dig into the spec sheet and Longer RAY5 20W Laser Engraver holds up. Longer ray5 20w laser engraver enables faster and more efficient engraving and cutting tasks, saving customers time and costs. 1mm compressed beam laser head and precise rails.\n\n5-inch color touch screen, allowing customers to conveniently monitor engraving progress, adjust engraving speed, and execute other operations. The laser engraving machine is suitable for a wide range of materials such as cutting 25mm wood and 35mm acrylic, cutting 0. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Longer ray5 20w laser engraver enables faster and more efficient engraving",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412+Li--ufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G136DCDJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G136DCDJ",
     "description": "Dig into the spec sheet and LONGER Ray5 Laser Engraver and Cutter Machine holds up. Longer ray5 5000mw laser engraver is equipped with a 240mhz esp32 chipset and can reach speeds of up to 24,000mm/min. Longer ray5 5000mw features a spacious 400×400mm work area, easily handling projects of various sizes.\n\nAdd to that Longer ray5 5000mw supports USB, TF card, WiFi, and app connections for offline use. Equipped with emergency stop, motion protection, and overheat detection features, along with protective covers and safety goggles, the longer ray5 5000mw ensures multiple layers of safety during operation. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Longer ray5 5000mw laser engraver is equipped with a 240mhz esp32",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51y1AOY87PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5NY84KM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5NY84KM",
     "description": "Dig into the spec sheet and LONGER RAY5 20000mW Laser Engraver 130W CNC Cutter holds up.\n\nAdd to that Longer ray5 20000mw laser engraving and cutting machine is configured with a 400*400mm working area and features an upgraded 240mhz esp32 chipset. 5-inch touchscreen allows for quick and convenient monitoring of engraving progress, adjustment of engraving speed, and other operations. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Longer ray5 20000mw laser engraving machine is equipped with a robust",

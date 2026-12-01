@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bTM3sEpRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ886B8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ886B8N",
     "description": "Qingping Air Quality Monitor Gen 2 is our overall pick in this lineup. 5, pm10, etvoc and noise level. The replaceable pm sensor design makes future maintenance easy.\n\nSet next to Air Quality Monitor Indoor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Multifunction air quality detector",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5z53eYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF",
     "description": "Air Quality Monitor Indoor is a low-cost pick that doesn't skip the essentials. This co2 detector features a high-definition color screen that displays data in real time, ensuring clear readings. This compact and portable indoor air quality monitor can measure air quality in bedrooms, living rooms, kitchens, offices, cars, schools, hotels, basements, restaurants, campsites, and other environments.\n\nSet next to Qingping Air Quality Monitor Gen 2, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Professional 10-in-1 air quality monitor",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ioNdi11xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YY7BH2W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YY7BH2W",
     "description": "Aranet4 Indoor Air Quality Monitor is a strong alternative worth comparing directly against the top pick. Aranet4 co2 meter measures co2 levels, temperature, relative humidity, and atmospheric pressure in real-time, empowering you to make informed decisions for healthy ventilation. The power-efficient e-ink display guarantees an extended battery life of up to 4 years for this wireless air quality monitor, ensuring worry-free monitoring without the hassle of cables and cords.\n\nAgainst Qingping Air Quality Monitor Gen 2, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Breathe easily",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ciDTiO2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB",
     "description": "BREATHE Airmonitor Plus Indoor Air Quality Monitor w/CO2 is a strong alternative worth comparing directly against the top pick. & 6-Hour battery: the latest breathe airmonitor plus gen 2 features upgraded battery performance with up to 6 hours of portable use, plus 90-day app data history and data export. 5, pm10, tvoc, formaldehyde (hcho), temperature and humidity in real time.\n\nSet next to Qingping Air Quality Monitor Gen 2, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "& 6-Hour battery: the latest breathe airmonitor plus gen",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dI+wiWynL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6XWMRZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6XWMRZ6",
     "description": "Qingping CO2 Monitor Thermometer Hygrometer is a strong alternative worth comparing directly against the top pick. Equipped with a swiss-made sensirion co2 sensor that utilizes ndir technology to provide precise and sensitive measurements. High-accuracy temperature and humidity sensor.\n\nQingping Air Quality Monitor Gen 2 covers similar ground, though remotely access data via the \"qingping iot\" app or website, as the product supports wi-fi is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Monitor indoor co2 levels",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qfZxwlglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3",
     "description": "Amazon Smart Air Quality Monitor is a strong alternative worth comparing directly against the top pick. An alexa air quality monitor that makes it easy to understand what’s in your indoor air. 5), volatile organic compounds (vocs), carbon monoxide (co), humidity, and temperature.\n\nQingping Air Quality Monitor Gen 2 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Alexa air quality monitor that makes it easy to understand what’s in your indoor air",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JRgqbFodL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097YW5Q72?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097YW5Q72",
     "description": "Airthings 2960 View Plus is the top-tier pick in this comparison. Radon is the number one cause of lung cancer among non-smokers and kills more than 6x the number of people than home fires and carbon monoxide poisoning combined. With 15 years of experience in indoor radon and air quality monitoring, airthings has established trust among over 1,000,000 users who rely on its smart monitors for understanding and controlling their air health.\n\nQingping Air Quality Monitor Gen 2 covers similar ground, though check your live data anytime and receive timely air quality notifications wherever you are is what tips the choice one way or the other.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Always-on air quality sensors",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418a2yGb-LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3VMW944?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3VMW944",
     "description": "SONOFF AirGuard SAWF-08P is a strong alternative worth comparing directly against the top pick. As an air quality meter that supports the matter ecosystem, it can seamlessly integrate with various smart home platforms (including apple home, amazon alexa, google home, smartthings, and home assistant). With a built-in ndir sensor, this carbon dioxide meter delivers ±(50ppm + 5%) accuracy across a range of 400-5000ppm.\n\nThe gap between this and Qingping Air Quality Monitor Gen 2 isn't in the essentials, it shows up in carbon dioxide, temperature, and humidity, all displayed together on one screen.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Matter compatibility",

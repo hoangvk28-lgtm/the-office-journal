@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rveKpDq9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001603YQU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001603YQU",
     "description": "Rubbermaid Regeneration Letter Tray is the top pick in this comparison. The newest wave in plastic! Holds a4 size documents and folders.\n\nAgainst 4 Pack Stackable Paper Trays for Letter Documents, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Newest wave in plastic",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NmQmqbziL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S",
     "description": "4 Pack Stackable Paper Trays for Letter Documents is a strong alternative worth comparing directly against the top pick. These trays are stackable, allowing you to maximize vertical space on your desk or workspace, keeping your documents organized without taking up too much room. Made from high-quality materials, these trays are designed to withstand daily use while maintaining their shape and functionality, ensuring long-lasting organization.\n\nRubbermaid Regeneration Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Space-saving design",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CO7cct0IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGLBLKMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGLBLKMR",
     "description": "Wenqik Black Letter Trays Stackable is the top-tier pick in this comparison.\n\nAgainst Rubbermaid Regeneration Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Enough for needs",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fxHlhhtSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4",
     "description": "FANXIYQ 4-Tier Acrylic Paper Tray Organizer is a strong alternative worth comparing directly against the top pick. 4 Spacious tiers let users organize homework, lesson plans, art supplies, office documents, and stationary. Made from 5mm industrial-grade acrylic, these trays resist warping and support heavy stacks of textbooks, documents, and craft materials.\n\nSide by side with Rubbermaid Regeneration Letter Tray, the real difference worth noting is simply stack the trays and start organizing instantly.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "4 Spacious tiers let users organize homework",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PayqQ1v-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3M2TJRB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3M2TJRB",
     "description": "Poppin Stackable Letter Tray is a strong alternative worth comparing directly against the top pick. Both the letter tray and the landscape letter tray each hold up to 300 sheets, making them the well suited paper holder and mail catch for offices and schools. The medium and small accessory trays are designed to stack on top of either the large accessory tray or the letter tray.\n\nSide by side with Rubbermaid Regeneration Letter Tray, the real difference worth noting is available in white, blush pink, dark gray, slate blue, aqua and sage.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "High capacity letter trays",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41giX6TbFBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF6768TF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF6768TF",
     "description": "Simple Trending 5-Tier Paper Tray Organizer is a strong alternative worth comparing directly against the top pick. 13\"L x 9\"w x 13\"h spacious design holds letter-size documents, files, books and office supplies, keeping your workspace tidy and essentials within easy reach. Built-in rubber feet prevent sliding and secure the organizer in place, while also protecting your desktop from scratches and scuffs during daily use.\n\nAgainst Rubbermaid Regeneration Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5-Tier large capacity storage",

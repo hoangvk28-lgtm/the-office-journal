@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "116 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XVdqDE3aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9PDRYZK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9PDRYZK",
     "description": "One of the few vertical mice explicitly designed and marketed for gaming, with a 2400 DPI sensor and a 5D rocker button for extra in-game controls beyond a standard vertical mouse's layout.\n\nIts 2400 DPI ceiling is modest next to dedicated gaming mice that often exceed 16000 DPI, so buyers doing fast-flick FPS play should temper expectations, while slower-paced genres are less demanding on raw sensor ceiling.",
     "specs": [
       "2400 DPI sensor",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "53,313 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31z5JT0yL+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC",
     "description": "Its sensor and button count are built for office use, not fast lateral FPS movement, so treat this as a general-use mouse that happens to work for casual gaming rather than a genuine gaming product.\n\nThat said, not designed or marketed for gaming, sensor quality is unverified for fast play.",
     "specs": [
       "Office-grade sensor",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "14,970 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Ig2YzI5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT",
     "description": "Also not marketed as a gaming mouse, but its programmable buttons and companion software can be remapped for game shortcuts, which suits slower-paced MMO or strategy genres more than fast FPS play.\n\nCheck buyer feedback specifically for gaming use before relying on this for competitive play, since Logitech's gaming-specific mouse lines are a separate product family with different sensors.",
     "specs": [
       "Programmable buttons via companion software",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "3,694 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31vAjZuq+pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB",
     "description": "A 6400 DPI sensor is a higher ceiling than most vertical mice in this guide, and the wired connection avoids any wireless input latency, both relevant for gaming even though this isn't marketed as a gaming product.\n\nIt lacks gaming-specific extras like RGB or macro software, so it suits buyers who prioritize sensor responsiveness over dedicated gaming features.\n\nWired connection avoids wireless latency concerns.",
     "specs": [
       "6400 DPI sensor",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "247 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31fim6uc3BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894QX7SK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894QX7SK",
     "description": "A gaming-oriented design with a 10000 DPI sensor, the highest ceiling in this guide, plus a built-in joystick and 11 programmable buttons that suit MMO or strategy genres needing many shortcuts.\n\nIts vertical tilt is less pronounced than the dedicated ergonomic picks in this guide, so it leans more toward a gaming mouse with vertical-leaning shape than a full ergonomic design.\n\nThe standout detail is that joystick control is a unique input for gaming. Balancing that out, less pronounced vertical tilt than dedicated ergonomic picks.",
     "specs": [
       "10000 DPI sensor",
@@ -337,7 +337,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "461 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41DVlxxe4WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVD5RTZ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVD5RTZ5",
     "description": "From an established gaming brand, this pairs a 6-button ergonomic vertical body with wireless connectivity, useful for gaming-adjacent buyers who want brand-name software support for remapping.\n\n0-star rating are worth weighing against the premium price, and its sensor is not positioned as a top-tier competitive gaming sensor despite the brand name.\n\n6 programmable buttons for remapping.",
     "specs": [
       "Wireless connectivity",

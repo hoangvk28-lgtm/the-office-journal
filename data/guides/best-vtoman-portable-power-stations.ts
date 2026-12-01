@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jdbfzr4fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8T2C8DB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8T2C8DB",
     "description": "A large 1500W AC input port delivers a full 0-100% recharge within 1 hour, and combining 400W solar plus 200W DC input drops that to just 45 minutes. SuperSafe LIFEBMS protection covers up to 10 kinds of safety monitoring, from over-charge to short-circuit protection, backed by a 3000+ cycle LiFePO4 battery.\n\nV-Beyond Technology boosts the AC inverter's capability, letting the station output a constant 1500W even when powering appliances rated above that, rather than shutting off, useful for water heaters or ovens in a pinch. Twelve output ports support pass-through charging throughout, and the capacity expands to 3096Wh with an optional extra battery, with a flat-top stackable design keeping cables organized in a built-in storage box.",
     "specs": [
       "1548Wh (expandable to 3096Wh), 3000W peak",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AxKBSyAiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPWMYSYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPWMYSYC",
     "description": "SuperSafe LifeBMS covers up to 10 kinds of protection, backing a LiFePO4 battery rated for over 3000 cycles, 6x the lifespan of standard cells.\n\n0, dual 100W USB-C, a DC port, a car socket, and an extra battery link port. 2kg with an integrated top storage box keeps cables organized, expanding to 2047Wh total with an optional FlashSpeed 1500 extra battery.",
     "specs": [
       "499Wh, 600W (1200W via V-Beyond)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cNGHbilqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPJWNPMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPJWNPMG",
     "description": "Twelve output ports charge up to 12 devices simultaneously including 3 AC outlets, dual DC5521, a car port, four USB-A, and dual 100W USB-C, comprehensive for this capacity. All three DC output ports run at regulated 12V voltage, specifically suited for car refrigerators, CPAP machines, and tire inflators that need stable DC power.\n\nSuperSafe LIFEBMS battery management provides up to 10 charging protections, and the 1548Wh LiFePO4 battery expands to 3096Wh with an optional extra battery.",
     "specs": [
       "1548Wh (expandable to 3096Wh), 1800W constant",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XRGe6hDfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCJX9D71?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCJX9D71",
     "description": "A genuine 100W PD USB-C input recharges this to 80% in about 2 hours, and the same port doubles as both input and output for MacBooks, Dell XPS laptops, or high-end drones. 4 lbs, an advanced LiFePO4 battery engineered for over 3000 cycles delivers a documented lifespan 6 times longer than conventional batteries.\n\nSeven output ports charge 7 devices simultaneously including 2 AC outputs, the 100W USB-C, 3 USB-A, and a DC port, covering smartphones, speakers, cameras, camping lights, drones, and CPAP machines all at once. 5 hours, solar panel, car outlet compatible with 12V/24V vehicles, or the 100W USB-C input) give genuine flexibility, with a built-in 3-mode LED light adding steady, strobe, and SOS illumination.",
     "specs": [
       "230Wh, 300W, 7.4 lbs",

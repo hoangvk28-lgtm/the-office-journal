@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hRboIX8pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQV6LMVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQV6LMVX",
     "description": "X-Stream technology delivers a genuine 0-80% charge in just over an hour, and X-Boost Mode pushes continuous output to 3400W, enough to run fridges, microwaves, and power tools without overload according to EcoFlow. Under-10ms transfer time protects sensitive electronics like servers and medical devices during outages.\n\nThe LiFePO4 battery is engineered for 10+ years of daily use with EV-grade CTC design, and an extended 5-year service plan ships standard, longer than many rivals' base warranty. The EcoFlow app adds Storm Alert and Self-Powered Mode for scheduled charging and cost management.",
     "specs": [
       "2048Wh, 2400W (3400W X-Boost)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-aYRSzjEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFG2WDQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFG2WDQH",
     "description": "5 lbs, this is documented as 41% lighter and 34% smaller than typical 2kWh LiFePO4 stations, using EV-grade CTB technology for a more compact, secure structure. Three AC ports total 2200W output, and USB-C PD 100W enables fast device charging without a separate adapter.\n\nAC Fast Charging hits 0-80% in 66 minutes, or 102 minutes to full via Emergency Super Charging in the app, while Silent Charging Mode completes a full charge in 5 hours at under 30dB for uninterrupted sleep. UL1778-certified 20ms UPS switching keeps essentials running through storms, and the LFP battery is rated for a genuine 10-year lifespan.",
     "specs": [
       "2042Wh, 2200W AC, 39.5 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8",
     "description": "A documented 6W idle power draw combined with 10% higher efficiency delivers a real 35-hour fridge backup, 20% longer than other 2kWh systems per Anker's own comparison. The 314Ah LFP cells are rated for 10,000 charge cycles, a genuine 15-year lifespan claim.\n\n7 lbs, this is documented 30% smaller and 25% lighter than the industry average for 2kWh stations. Six recharge methods include up to 400W solar input, and 8 outlets split front and rear specifically to separate everyday devices from always-on appliances for a cleaner setup.",
     "specs": [
       "2010Wh, 3000W peak, 35.7 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jpH1mooIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCJV9LTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCJV9LTB",
     "description": "HyperWatt tech delivers a genuine 2600W continuous output with an industry-leading 3900W in power lifting mode, running high-demand appliances like hair dryers and coffee makers across 9 devices at once. Standby consumption is documented at just 10W, three times lower than similar stations, translating to real longer runtimes under identical loads.\n\nThe CNAS-certified automotive-grade LiFePO4 battery passed 33 testing standards for a documented 17-year lifespan, over 6000 cycles. Three smart charging modes (Turbo/Standard/Silent) via the app let you trade speed for noise, with Turbo hitting 0-80% in 1 hour and Silent running at just 16-30dB.",
     "specs": [
       "2073.6Wh, 2600W (3900W power lifting)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MKjmDYAXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM8653F1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM8653F1",
     "description": "Dual voltage (120V and 240V in parallel) delivers 3600W output, doubling to 7200W when paired, enough to run pumps, heaters, and dryers. High-temp resistant ceramic membrane cells tested at 302°F specifically prevent thermal runaway, backed by 6000 rated cycles and a 10-year lifespan claim documented down to -4°F operation.\n\nExpandable from 3584Wh to 21kWh per unit (43kWh with multiple units), Jackery states this can power a 3-person household for over 2 weeks. The plug-and-play design paired with MTS needs no complex installation, and the luggage-style design with wheels and a telescopic handle makes rolling it between rooms practical despite the scale.",
     "specs": [
       "3584Wh (expandable to 21kWh), 3600W",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pVhqDjojL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1Z4GLKS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1Z4GLKS",
     "description": "A 3600Wh LFP battery expands to 25kWh with Extra Batteries or Smart Generators, genuine flexibility for scaling from camping to whole-home backup.\n\n8 hours with four 400W solar panels at up to 23% conversion efficiency. Fifteen output methods across USB-A, USB-C, AC, DC, car, and Anderson ports cover essentially every device type, with the EcoFlow app tracking charge level and temperature remotely.",
     "specs": [
       "3600Wh (expandable to 25kWh), 3600W",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415Ex6a1IZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKRTX336?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKRTX336",
     "description": "Verified by Frost & Sullivan as the world's smallest 3kWh portable power station, this packs 3014Wh into a design documented nearly 59% smaller than traditional large stations. A TT-30 RV port and high-current 12V/30A DC output are specifically built for RV appliances like 12V fridges and diesel heaters.\n\nWith 2400W output and a 4800W surge, it keeps refrigerators, routers, and CPAP machines running through outages, backed by a 10ms UPS switch. Charging from 0-80% takes as fast as 78 minutes, and the BLUETTI app handles power monitoring and flexible recharging via AC, solar, or car charger.",
     "specs": [
       "3014.4Wh, 2400W (4800W surge)",

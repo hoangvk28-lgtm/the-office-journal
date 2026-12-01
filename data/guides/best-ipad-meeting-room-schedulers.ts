@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Im7+MwsTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4PYQNR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4PYQNR3",
     "description": "IPort Surface Mount System iPad Wall Mount, Slim & Secure Enclosure for iPad is our overall pick in this lineup. Features a low-profile, precision-machined aluminum frame that blends seamlessly into residential or commercial environments. Keeps your ipad powered at all times using the included power over ethernet plus (poe+) adapter and USB-C cable, reducing downtime and eliminating visible cords.\n\nIPad Kiosk Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Features a low-profile",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WSiuBfElL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCXPW3TC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCXPW3TC",
     "description": "IPad Kiosk Stand is a strong alternative worth comparing directly against the top pick. Built for retail managers, hospitality staff, and it teams.\n\nSet next to iPort Surface Mount System iPad Wall Mount, Slim & Secure Enclosure for iPad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Anti-theft tablet kiosk for public spaces",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410nE8RW61L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSZ6FWVF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSZ6FWVF",
     "description": "SH ipad Mount for Desk is the best-value option in this roundup, priced lowest without a real capability gap. This ipad desk mount features an advanced u-type clamp structure that adapts to various placement scenarios. 360° Multi-angle adjustable: this under cabinet tablet mount features a joint arm with knob controls and dual 360° rotating ball heads.\n\nSet next to iPort Surface Mount System iPad Wall Mount, Slim & Secure Enclosure for iPad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Ipad under cabinet mount constructed with high-quality aluminum alloy",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EwcmtzqJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KCLGB5D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KCLGB5D",
     "description": "PoE Texas Ethernet to Lightning Adapter is a strong alternative worth comparing directly against the top pick. This adapter delivers both 12 watt power and fast ethernet data (100 mbps) through a single cable to your ipad or iphone - no separate power supplies or wi-fi needed. How much power does an ipad need?\n\nIPort Surface Mount System iPad Wall Mount, Slim & Secure Enclosure for iPad covers similar ground, though this poe adapter is designed for continuous operation in conference rooms, pos stations, and kiosks is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Adapter delivers both 12 watt power and fast ethernet data",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A3GsTRfPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4PXD94J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4PXD94J",
     "description": "IPort 70756 Surface Mount System iPad Wall Mount, Slim & Secure Enclosure is a strong alternative worth comparing directly against the top pick. Features a low-profile, precision-machined aluminum frame that blends seamlessly into residential or commercial environments. Keeps your ipad powered at all times using the included power over ethernet plus (poe+) adapter and USB-C cable, reducing downtime and eliminating visible cords.\n\nAgainst iPort Surface Mount System iPad Wall Mount, Slim & Secure Enclosure for iPad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Minimalist design for a modern look",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hs8h8+8NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F59N4HSJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F59N4HSJ",
     "description": "PoE Texas 10th Gen iPad Wall Mount with LED Status Indicator Black Aluminum is a strong alternative worth comparing directly against the top pick. See room availability instantly with the smart LED indicator - connects to dash app via bluetooth for real-time scheduling updates. Custom-fit wall mount for ipad 10th gen: designed specifically for the ipad 10th generation, this mount transforms your device into a sleek and functional tool for professional spaces and conference rooms.\n\nSet next to iPort Surface Mount System iPad Wall Mount, Slim & Secure Enclosure for iPad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Integrated LED light for instant room status",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31n9MjaIx9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGVGN33G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGVGN33G",
     "description": "Room Scheduler Mount for iPad mini 6th and 7th Generation is a strong alternative worth comparing directly against the top pick.\n\nAgainst iPort Surface Mount System iPad Wall Mount, Slim & Secure Enclosure for iPad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Mount position",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O7erkrvnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX1WG8N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX1WG8N7",
     "description": "PoE Texas 8\" Conference Room Scheduler with Color Changing LED Status is a strong alternative worth comparing directly against the top pick. This 8-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance. The pre-installed dash app syncs with all major business calendar platforms including zoom rooms, microsoft teams, outlook 365, google workspace, robin, skedda, and yarooms.\n\nIPort Surface Mount System iPad Wall Mount, Slim & Secure Enclosure for iPad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "8-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance",

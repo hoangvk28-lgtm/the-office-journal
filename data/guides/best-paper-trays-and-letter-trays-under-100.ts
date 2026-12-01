@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hNtUXhoTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2MBV4ZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2MBV4ZL",
     "description": "Comix 3-Tier Paper Organizer Letter Tray is the top pick in this comparison. 5\"), 2 removable drawers, 2 side pegboards, and accessories. Featuring double-sided pegboards with 2 hanging boxes, 1 pen holder, and 2 hooks, this desk paper organizer lets you freely customize the layout for keys, pens, scissors, stationery, and small accessories.\n\nAgainst Welaxy 2pc Desk Drawer Organizer Letter Trays Felt Document File Papers Box, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Multifunctional all-in-one desk organizer tray",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DS3bnxGYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1V211TM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1V211TM",
     "description": "Welaxy 2pc Desk Drawer Organizer Letter Trays Felt Document File Papers Box is a strong alternative worth comparing directly against the top pick. 2-Piece stackable desk drawer organizer trays for papers, document files, natural oatmeal colors storage bins. 8\" to flex and fit drawer or put on desktop.\n\nRecycled felt with a comfortable touch, which is the main thing that distinguishes this pick from Comix 3-Tier Paper Organizer Letter Tray.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Package content",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41awYhp7CyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0012G85HG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0012G85HG",
     "description": "DACASSO Leather Desktop Letter Tray is the top-tier pick in this comparison. Our expertly crafted letter holder features a top-grain leather accent to add professional style to your work space. The bottom of each of our desk accessories and workplace organizers is lined with a protective velveteen backing to ensure the surface of your desk stays scratch and scuff free.\n\n125, a detail worth checking closely before choosing between this and Comix 3-Tier Paper Organizer Letter Tray.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Luxury addition to the office settings",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21FS7Gx3ylL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074M2MN64?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074M2MN64",
     "description": "Poppin Stackable Medium Accessory Tray is a low-cost pick that doesn't skip the essentials. The medium and small accessory trays are designed to stack on top of either the large accessory tray or the letter tray, or can be used on their own for desktop organization. The medium accessory tray pairs perfectly with the this & that tray or the softie grip grass to provide storage for smaller items such as paperclips, pens and more.\n\nSide by side with Comix 3-Tier Paper Organizer Letter Tray, the real difference worth noting is available in white, blush pink, dark gray, slate blue, aqua and sage.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Stackable design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FPr-TFr+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081VQ1C87?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081VQ1C87",
     "description": "Staples TRU RED Mesh Letter Wall File is a strong alternative worth comparing directly against the top pick. Single mesh pocket organizes incoming mail, documents, and frequently used forms. Durable steel mesh construction provides long-lasting strength and visibility of contents.\n\nComix 3-Tier Paper Organizer Letter Tray covers similar ground, though letter-size capacity accommodates standard documents and folders is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Single mesh pocket organizes incoming mail",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MPrCfNUrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH7LT32P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH7LT32P",
     "description": "Mind Reader Gold Geometric Paper Tray is a strong alternative worth comparing directly against the top pick. Open-ended geometric structure adds modern sophistication to any office, desk, or workspace decor. Neatly stores papers, folders, bills, and notebooks within easy reach to keep your workspace clutter-free.\n\nHeld up against Comix 3-Tier Paper Organizer Letter Tray, both cover the basics equally well, what actually separates them is pairs seamlessly with other mind reader geometric styles for a unified and stylish desk setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Contemporary design",

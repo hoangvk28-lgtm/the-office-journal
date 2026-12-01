@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21vN+dMVb6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BZFJTRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BZFJTRV",
     "description": "This Aruba Instant On 1930 packs 24 Gigabit PoE ports (195W budget, Class 4) plus 4 combo 1G/10G SFP+ uplinks into a smart-managed Layer 2+ switch, controllable entirely through the Instant On mobile app with no recurring subscription cost.\n\nTwo-Factor Authentication is built in for account security, and an alternative full local web interface handles advanced configuration like static routing and ACLs for buyers who outgrow the mobile app's guided setup.",
     "specs": [
       "24 Gigabit PoE ports, 195W budget",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313TIqDSo3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CC8S1RM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CC8S1RM",
     "description": "Aruba's 48-port 1930 switch delivers smart-managed Layer 2+ Gigabit switching at real enterprise density, with 4 x 1G/10G SFP+ uplinks and built-in security that mitigates DDoS attacks and blocks unauthorized network access.\n\nIt runs fanless for silent operation even at 48 ports, an unusual feat at this port count, and management flows through the same no-subscription Instant On app or local web interface as Aruba's smaller switches.",
     "specs": [
       "48 Gigabit ports, fanless",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+o5FCfNZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NLCNGC7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NLCNGC7",
     "description": "The Instant On 1830 8-port is a compact, fanless Layer 2 smart switch designed for acoustically sensitive environments, non-PoE itself but able to be powered by an upstream PoE switch when no line power is available at its install location.\n\nIt shares the mobile app and web GUI management of the wider 1830/1930 family, giving small businesses a quiet, low-cost entry into Aruba's managed switch ecosystem.",
     "specs": [
       "8 Gigabit ports, fanless",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31udJ9owKML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CC7WNYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CC7WNYQ",
     "description": "This 8-port 1930 switch adds 124W of Class 4 PoE across all 8 ports plus 2 SFP uplink slots, in a small-form-factor case built for desktop, wall, or surface mounting rather than a full rack.\n\nLike the rest of the 1930 line it includes built-in DDoS mitigation and unauthorized-access protection, with the same fanless, app-managed design as Aruba's larger switches scaled down to fit smaller deployments.",
     "specs": [
       "8 Gigabit PoE ports, 124W budget",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21p2hEbKDTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NN4ZNR7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NN4ZNR7",
     "description": "The Instant On 1830 24-port brings smart-managed Layer 2 switching to a 24-port fanless design with flexible mounting: table-top, wall, or under-table with ports facing either direction depending on install constraints.\n\nManagement runs through the Instant On mobile app or web browser with no recurring cost, using a quick-start wizard that simplifies initial setup for buyers without networking experience.",
     "specs": [
       "24 Gigabit ports, fanless",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21w0-lv6PKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFG73H7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFG73H7G",
     "description": "The B-model variant of Aruba's 1930 24-port switch bumps PoE budget to 370W of Class 4 power, enough to run access points, cameras, and IP phones simultaneously without careful power budgeting, while adding improved acoustic performance over the original A-model.\n\nIt shares the same app-based or local web management, static routing, and ACL support as the standard 1930 series, with an industry-leading limited lifetime warranty backing the hardware.",
     "specs": [
       "24 Gigabit PoE ports, 370W budget (Class 4)",

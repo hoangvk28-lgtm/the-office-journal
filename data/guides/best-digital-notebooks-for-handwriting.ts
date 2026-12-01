@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P",
     "description": "Handwriting-to-text conversion included without a separate subscription against the reMarkable lineup.\n\nHandwriting conversion included in the purchase price. On price, it comes in below reMarkable 2 with Marker Plus, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current firmware for exact handwriting-recognition accuracy.",
     "specs": [
       "16GB storage",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "On the other side, Full handwriting conversion features require reMarkable Connect subscription.",
     "specs": [
       "Marker Plus stylus included",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "329",
     "imageUrl": "https://m.media-amazon.com/images/I/41StVO0JWOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP",
     "description": "Handwriting recognition included at the lowest price in this comparison, with 16384 pressure levels for a smoother writing feel across varying pen pressure.",
     "specs": [
       "16384 pressure levels",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "18",
     "imageUrl": "https://m.media-amazon.com/images/I/31KAykcDD+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVKBLJK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVKBLJK2",
     "description": "Same handwriting conversion capability as the reMarkable 2 in a distraction-free, newer device with a smaller review base.\n\nRanked just behind XPPen 3 in 1 Color Digital Notebook 10.95\", it costs more than XPPen 3 in 1 Color Digital Notebook 10.95\". The real tradeoff against that pick: Much smaller review base than the reMarkable 2. In exchange, it offers this instead: Distraction-free design, no app-store clutter. That's the swap that decides whether this pick or the one above it is the better fit for your note-taking needs.\n\nWorth knowing before you decide: Distraction-free design, no app-store clutter. On the other side, Much smaller review base than the reMarkable 2. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "Marker stylus included",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "310",
     "imageUrl": "https://m.media-amazon.com/images/I/41BunSeRP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4KXMKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4KXMKF",
     "description": "Runs Android, so it supports third-party handwriting-recognition apps beyond the built-in tools, and offers a genuine color display for reviewing notes.\n\nOn the other side, More expensive than the base Kindle Scribe or XPPen options.",
     "specs": [
       "Color E Ink display",

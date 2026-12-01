@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319cRp-xxlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVWYJ54W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVWYJ54W",
     "description": "This dock's Intel EVO certification is a genuine third-party validation process covering real-world performance, battery efficiency, and connectivity testing, distinct from a manufacturer's own uncertified performance claims and a genuine differentiator among alternatives to the pricier flagship docks. 99, it undercuts flagship 15-plus-port docks substantially while still delivering 120Gbps Thunderbolt 5 speeds and 140W Power Delivery.\n\nAs an alternative specifically for buyers who want independently verified reliability without paying flagship prices, this dock's 8K display support and Intel certification give real assurance that a cheaper uncertified dock from a lesser-known brand can't match.\n\nBest for buyers who want independently certified reliability as a lower-cost alternative to flagship docks.",
     "specs": [
       "Intel EVO certified, 120Gbps Thunderbolt 5",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JwD4xkT4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ984TX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ984TX6",
     "description": "This dock's free Kensington DockWorks software is specifically built for Windows users to manage connection, performance, and security settings, a business-IT-friendly feature that consumer-focused flagship docks generally don't offer. Its zero-footprint mounting option, using a separately sold bracket, and cable lock slots address physical desk management and security concerns common in corporate deployments.\n\nAs an alternative specifically for Windows-centric business environments, this dock's 3-year limited warranty and 100% post-consumer recycled aluminum casing in FSC-certified packaging also support corporate sustainability reporting requirements that a purely consumer-oriented dock's marketing doesn't address.\n\nBest for Windows business deployments that need device management software and physical security options.",
     "specs": [
       "Free Kensington DockWorks management software",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416K69+SXxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBRD2NLC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBRD2NLC",
     "description": "This dock's listing specifically breaks down Apple Silicon display support by exact chip, from dual 6K on MacBook Pro/Max models to quad 4K displays via daisy-chaining on M5 Max chips, a level of per-chip detail most flagship docks don't disclose as granularly. Its driverless plug-and-play design works consistently across macOS and Windows, reducing setup friction in mixed-device households.\n\nAs an alternative specifically for Mac-centric buyers who want confidence in exactly what their chip generation supports, this dock's testing across more than 100 monitors and major laptop brands in StarTech's Innovation Lab backs its cross-platform reliability claims more concretely than a generic compatibility statement.\n\nBest for Mac users who want the most granular per-chip display documentation as an alternative to a generic flagship claim.",
     "specs": [
       "Per-chip Apple Silicon display documentation",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m9ybhUp+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCNZNCFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCNZNCFH",
     "description": "This dock's listing specifically discloses its 140W is dynamically allocated between laptop charging and powering other connected devices, an honest disclosure of shared power that helps set realistic expectations compared to a flagship dock's sustained power claims. Its included 180W GaN adapter is specifically stated as 33% smaller than traditional power adapters, a real space-saving benefit.\n\nAs a budget-conscious alternative to pricier flagship docks, this one's dual-layer aluminum cooling with thermal silicone and dual-sided rubber pads for vertical or horizontal placement deliver genuine desk flexibility without the premium price tag of a full flagship-tier dock.\n\nBest for budget-conscious buyers who still want strong core Thunderbolt 5 performance without flagship pricing.",
     "specs": [
       "140W dynamic charging, compact 180W GaN adapter",

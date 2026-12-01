@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41d9ePK-7vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V",
     "description": "Despite being called a bracket, this ships as a complete mounting kit, with hardware for wall, under-desk, and monitor-arm installation all included in one box. 8 inches and supports up to 12 pounds on metal construction, with a built-in cable management channel and small pen holder as practical extras.\n\nComplete kit despite the 'bracket' name. On price, it comes in below HumanCentric Thin Client Mount Bracket, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No stated combined weight rating for VESA piggyback use.",
     "specs": [
       "Complete kit, not a bare bracket",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nWvL8pqlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG",
     "description": "This bracket ships with hardware for all three of its supported mounting locations, wall, under-desk, and pole, along with silicone scratch strips and a visual step-by-step instruction manual. 55 inches deep and is rated for 11 pounds device-only or 18 pounds combined with a monitor on the same VESA point.\n\nOn the other side, Side power button requirement excludes some NUC models.",
     "specs": [
       "Full hardware kit for wall, under-desk, and pole mounting",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/419hWbxp-bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q",
     "description": "This bracket is built from solid steel with a powder coated, rust-resistant finish, and the listing backs it with a 3-year manufacturer warranty, a strong signal of confidence in the bracket's material and long-term load-bearing strength. 1 centimeters of width and is rated for up to 5 kilograms, about 11 pounds.\n\nOn the other side, Universal fit is less rigid than a model-specific bracket.",
     "specs": [
       "Solid steel, powder coated finish",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31kNvSkfybL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2PTMHDD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2PTMHDD",
     "description": "7 inches of width and is built from solid steel with a rust-proof coating, rated to support up to 11 pounds. The open-frame bracket design is specifically called out in the listing as reducing thermal throttling by letting air pass around the mounted device rather than pressing it flat against a solid backing plate.\n\nThe real tradeoff against that pick: Same 11 lb ceiling as several picks here.\n\nOn the other side, Strap-based retention needs periodic tightness checks.",
     "specs": [
       "Solid steel, rust-proof coating",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4122QnwgXPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXDVS61F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXDVS61F",
     "description": "8 inches and names a wide range of compatible brands, including HP, Dell, Lenovo, NUC, and several newer mini gaming PC models. It supports up to 12 pounds on metal, open-frame construction, with hardware included for wall, under-desk, behind-monitor, and pole mounting.\n\nOn the other side, No combined weight rating for VESA piggyback setups.",
     "specs": [
       "Metal, open-frame construction",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41PIBhYD0hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB2CPVRC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB2CPVRC",
     "description": "This bracket is model-specific rather than universally sized, built for a named list of Lenovo ThinkCentre Tiny desktop models and explicitly excluding unlisted ones. Because it matches one exact chassis rather than adjusting to fit a range, it holds more rigidly for load-bearing purposes than a strap-based universal bracket would.\n\nOn the other side, Not a universal-fit option if you switch Mini PC models later.",
     "specs": [
       "Purpose-built for named Lenovo ThinkCentre Tiny models",
@@ -376,7 +376,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41X2PrniDzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9SVTQHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9SVTQHG",
     "description": "This is a second model-specific bracket in this guide, matched to a long, named list of Dell OptiPlex Micro Form Factor computers and explicitly excluding tower, small form factor, and Wyse models. It ships as a complete kit with hardware for wall, VESA, and under-desk mounting, plus Velcro straps to secure the OptiPlex's power adapter.\n\nThe real tradeoff against that pick: Only fits listed OptiPlex Micro models.\n\nOn the other side, Not adaptable to a different Mini PC model later.",
     "specs": [
       "Purpose-built for named Dell OptiPlex Micro models",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41hkBlNF4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJH53M9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJH53M9G",
     "description": "This bracket uses adjustable straps rated for devices up to a 17 inch perimeter rather than a fixed-size cutout, and it names a wide list of compatible Dell, Lenovo, and HP mini PC models. Wall and behind-monitor or TV hardware is included, making it a complete kit rather than requiring separate attachment purchases.\n\nOn the other side, Included anchors are generic, not matched to a specific wall material.",
     "specs": [
       "Strap-based universal bracket, complete kit",

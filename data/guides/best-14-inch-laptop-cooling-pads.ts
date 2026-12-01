@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "This pad's 12-17 inch range comfortably covers 14-inch laptops near the middle of its span, and its 5-fan spread with selectable 1, 4, or 5-fan modes offers real flexibility to match cooling to your specific workload. Six height settings add ergonomic range.\n\n6\"-17\" Laptop Cooler for one main reason. 14-inch sits comfortably within the stated range. 6\"-17\" Laptop Cooler, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Compatible up to 17 inches means the pad is larger than strictly needed for 14-inch.",
     "specs": [
       "12-17 inch range",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "6 inches, above a 14-inch laptop, so it's included here with an honest caveat: your laptop will physically fit but the fan placement is optimized for a wider chassis than 14-inch laptops typically have.\n\nOn the other side, Bulkier to carry than size-matched picks.",
     "specs": [
       "Stated 15.6-17 inch, larger than 14-inch needs",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Also spanning 12 to 17 inches, this pad's 3-fan design keeps the overall footprint more compact than the 5-fan Kootek pick while still covering a 14-inch laptop comfortably. USB-only power means no external adapter is needed.\n\nOn the other side, Fewer fans than higher-airflow alternatives.",
     "specs": [
       "12-17 inch range",
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51uaAp0-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV",
     "description": "6 inches, this pad places a 14-inch laptop comfortably within its range without extending unnecessarily far past it. Five fans (1 small, 4 large) in a honeycomb metal mesh provide solid coverage.\n\nThe real tradeoff against that pick: 5-fan design adds more bulk than 2-3 fan pads.\n\n6 inches, not for larger future upgrades.",
     "specs": [
       "12-15.6 inch range",
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51m8DcjqrzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QXJN1RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QXJN1RK",
     "description": "This pad's stated range tops out right at 14 inches, meaning a 14-inch laptop sits at the upper edge of what it's designed for rather than comfortably in the middle. Confirm your laptop's exact base dimensions before relying on this pick if your model runs slightly larger than typical for its class.\n\nOn the other side, USB-An only.",
     "specs": [
       "11-14 inch range, upper edge for 14-inch",
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51cdB-ugjML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2",
     "description": "This pad's 12-17 inch range covers a 14-inch laptop with room on both sides, and its standout 7 height settings offer the widest ergonomic adjustment in this guide. Six fans with independently controllable groups add flexibility for balancing noise and airflow.\n\nOn the other side, Larger overall footprint than a 14-inch laptop strictly needs.",
     "specs": [
       "12-17 inch range",

@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11z29s4uvKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC",
     "description": "SteelSeries QcK Gaming Mouse Pad is our overall pick in this lineup. With over 10 million sold, the SteelSeries QcK is the does-it-all surface, empowering gamers around the world and champions on the biggest esports stages to play their best. Encompass your battlestation with a surface you can trust; empower yourself to tackle any challenge with QcK XXL coverage for your keyboard, mouse, and monitor for a clean, sleek gaming setup.\n\nKTRIO Large Gaming Mouse Pad Desk Mat for Gamer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Over 10 million sold",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fbr5QGnDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL",
     "description": "KTRIO Large Gaming Mouse Pad Desk Mat for Gamer is the best-value option in this roundup, priced lowest without a real capability gap. 8 inch extended size for keyboard and mouse: this x-large mouse pad provides ample space for a gaming mouse, full-size mechanical keyboard, and desk accessories, creating a clean and organized setup. Highly durable design with anti-fray stitched edges: reinforced stitching along the edges prevents fraying and peeling over time.\n\nSpill-resistant coating causes liquids to bead up for easy cleanup with a damp cloth, which is the main thing that distinguishes this pick from SteelSeries QcK Gaming Mouse Pad.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "31.5 X 11.8 inch extended size for keyboard",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IzMHyYlDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G717LM2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G717LM2Q",
     "description": "Large Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. We areylo gaming mouse pad features a soft and smooth cloth surface that allows the mouse to glide smoothly. Reinforced stitching along the edges prevents fraying and peeling over time.\n\nAgainst SteelSeries QcK Gaming Mouse Pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Smooth surface and anti-slip base",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5199yPVAV5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3ZYQPZY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3ZYQPZY",
     "description": "DIGSOM Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. 8 in (80 cm x 30 cm), offering a wide area for keyboards and mouse to move around. This mouse pad is made of 3 mm thick soft fabric and a fine spill-proof coating, which can effectively prevent from scratches, stains and scuffs.\n\nSteelSeries QcK Gaming Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large size",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11nBA7jDfGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JH8C5T5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JH8C5T5",
     "description": "Corsair MM350 PRO Spill-Proof Cloth Gaming Mouse Pad, Extended XL, Black is a strong alternative worth comparing directly against the top pick. Liquids slide right off the surface so your mouse pad is easy to wipe clean even after an accident. Creates a dense surface for a faster and smoother glide for your mouse.\n\nSide by side with SteelSeries QcK Gaming Mouse Pad, the real difference worth noting is 360° Of stitching guards against surface peeling.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Spill-proof, stain-resistant coating",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mENyzyFFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4XVVP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4XVVP7",
     "description": "Japanese Mouse Pad is a strong alternative worth comparing directly against the top pick. This large mouse pad adopts superfine lycra cloth on cover, which will make your mice glide on its surface smoothly. 8 inches, big enough to accommodate your computer, laptop, keyboard, and other desk items, and still leave plenty of space for your mouse to move all around.\n\nSet next to SteelSeries QcK Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large mouse pad adopts superfine lycra cloth on cover",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31py1mLxTOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FBRRP8G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FBRRP8G",
     "description": "ARTISAN Zero Gaming mouse pad is the priciest pick in this lineup. 490(W) x 420(l) x 4(h) mm.\n\nThe gap between this and SteelSeries QcK Gaming Mouse Pad isn't in the essentials, it shows up in 4Mm single foamed foam of special structure.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "490(W) x 420(l) x 4(h) mm",
@@ -411,7 +411,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414Y+Q2dTfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01G5ATZAE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01G5ATZAE",
     "description": "ASUS ROG Sheath Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. 3'') has room for your gaming gear including a laptop & full sized keyboard. The mat's intricately woven surface ensures an ultra smooth glide factor & pixel precise tracking of your mouse no matter what your preferred gaming settings are.\n\nHeld up against SteelSeries QcK Gaming Mouse Pad, both cover the basics equally well, what actually separates them is solid build with an all round raised edge that is reinforced by seamless anti fray stitching.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Sheath (35.4'' x 17.3'') has room for your gaming",

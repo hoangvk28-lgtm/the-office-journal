@@ -135,7 +135,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a55TE8WML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8",
     "description": "2 Gen 2 with a thermal pad pressed directly against the SSD for better heat transfer than slide-in enclosure designs.\n\n2 SATA SSDs, supporting 2230 through 2280 sizes up to at least 8TB, bus-powered with no external adapter or drivers needed, aimed at creators, gamers, and portable tech work like cloning or troubleshooting.",
     "specs": [
       "M.2 NVMe enclosure, up to 10Gbps",
@@ -162,7 +162,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XU4Tlu8WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM",
     "description": "2 Gen2 cable), supporting M/B&M-key NVMe SSDs in 2230/2242/2260/2280 sizes up to 8TB, explicitly not SATA NGFF or MSATA SSDs.\n\nA buckle-based tool-free design and RTL9210 controller chip add short-circuit and over-current protection plus UASP/TRIM support for sustained SSD performance and longevity. The ultra-slim aluminum body ships with a silicone case for travel durability.",
     "specs": [
       "M.2 NVMe enclosure, up to 8TB, 10Gbps",
@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ErAAidH4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y",
     "description": "2 Type-C with data copy speeds up to 1,000MB/s, tool-free for quick SSD swaps.\n\n2 drive type rather than buying separate NVMe-only and SATA-only cases.",
     "specs": [
       "M.2 NVMe + SATA enclosure, up to 10Gbps",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JHbCBZxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3",
     "description": "0 hosts at correspondingly lower speeds.\n\nA double-sided fin design plus a three-dimensional cooling system delivers several times the heat dissipation of a standard enclosure without needing a fan, keeping operation silent. It supports 2230/2242/2260/2280 NVMe SSDs up to 8TB, explicitly excluding SATA NGFF or MSATA drives.",
     "specs": [
       "M.2 NVMe enclosure, up to 3,600MB/s",
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NrjkgBHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS",
     "description": "It's optimized for PCIe Gen4 x4 SSDs like Sabrent's own Rocket 4 Plus, with an integrated active cooling fan built into the aluminum-and-ABS body to sustain speed during large file transfers, plug-and-play on both Windows and macOS with no drivers needed.",
     "specs": [
       "USB4 NVMe enclosure, up to 3,900MB/s",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LWoUFub-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWC16GK6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWC16GK6",
     "description": "MOKiN's enclosure uses an Intel JHL9480+RTL9210B chipset to hit up to 80Gbps over Thunderbolt 5 (included cable), fast enough to transfer 100GB in about 15 seconds, 6-7x faster than a typical 10Gbps SSD reader, supporting PCIe Gen5 SSDs up to 8TB.\n\nA built-in LCD screen shows real-time temperature status (Normal/Medium/High) and fan speed with clear overheating alerts, backed by an active 3-speed fan that starts at 40°C to prevent thermal throttling during intensive transfers.",
     "specs": [
       "M.2 NVMe enclosure, up to 80Gbps (TB5)",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21YIBlIqgtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BFGXK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BFGXK9",
     "description": "2 NVMe 2280 slots (8TB each).\n\nTerraMaster is explicit that there's no built-in hardware RAID, just four individual disks with optional third-party soft-RAID support. At just 19dB(A) in standby with temperature-controlled fans and four internal sensors, it's whisper-quiet, and the included TDAS mobile app and TPC Backupper software add wireless phone backup and scheduled Windows backup.",
     "specs": [
       "4-bay NVMe, up to 3,224MB/s (4 SSDs)",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FP472MV6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP85BQKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP85BQKV",
     "description": "It's USB-powered with no external adapter needed and supports TRIM to avoid SSD write-amplification slowdowns over time, but is specifically limited to 2230-size NVMe SSDs only, not the more common 2242/2260/2280 sizes other enclosures support.",
     "specs": [
       "M.2 2230 NVMe enclosure only, 10Gbps",

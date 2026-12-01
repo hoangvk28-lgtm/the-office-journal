@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZBhxLuCQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34",
     "description": "18 cu ft, 13 lbs, purpose-built for money and documents in a compact footprint.\n\nA flat key lock (2 keys included) prevents the lid opening during a fire, and included bolt-down hardware plus a built-in carrying handle give both stationary security and portability options.",
     "specs": [
       "0.18 cu ft, 13 lbs, UL 1/2hr at 1550°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "This is UL classified for 1/2 hour at 1550°F, not just a marketing claim, with a separate ETL water-verification for digital media like CDs and USB drives. A lifetime after-fire replacement guarantee backs the fire rating directly.\n\n197 cu ft usable interior it suits documents and small valuables, not bulk storage.",
     "specs": [
       "UL 1/2hr at 1550°F, ETL digital media verified",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vfVzMAhrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6KGXYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6KGXYJ",
     "description": "2 Cubic Feet Small Fire Safe Box for Home, Fireproof Lock Box, Security Money Safe with and is built around personal small safe for home, positioning it for 0 18 cu ft buyers specifically.\n\nANTI-THEFT ALARM & ANCHORING DESIGN is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 0 18 cu ft, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "PERSONAL SMALL SAFE FOR HOME",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "Reinforced alloy steel with two enhanced steel bolts and pry-resistant concealed hinges gives this genuine physical protection against forced entry, paired with a bundled waterproof and fireproof document bag for double protection of small valuables.\n\nA sensor light automatically illuminates the interior on keypad entry, and a security lockout triggers a 5-minute freeze after three wrong password attempts, a specific anti-tampering behavior worth knowing versus an instant-alarm design.",
     "specs": [
       "9\"x6.6\"x6.5\", 0.23 cu ft interior",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414LF-aE4zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88",
     "description": "The manufacturer is explicit that this is light-duty, not a heavy-duty safe, sized for personal items rather than binders or multiple books. Two 20mm locking bolts and a 42mm door give it real substance for its compact class, and it bundles a separate small fireproof bag for double protection.\n\nA 3-way access system (keypad, physical key, external battery port) and a smart alarm that locks out after three failed attempts round out the security features, with pre-drilled mounting holes for hiding it in a closet or cabinet.",
     "specs": [
       "10.63\"x6.69\"x6.69\", 0.3 cu ft",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WUsrhDxML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM",
     "description": "A flush-mounted lid design distinguishes this from SentrySafe's other small chests, sealing tighter against both fire and water intrusion. It's classified to protect documents, valuables, and digital media like CDs, DVDs, hard drives, and memory sticks together.\n\nThe privacy key lock and carrying handle keep this in the same portable-chest category as SentrySafe's other small units, and the dark gray finish is a genuine color alternative to the brand's more common black.",
     "specs": [
       "0.28 cu ft, flush-mounted lid design",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wNgBRvxlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGTW5YPX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGTW5YPX",
     "description": "This box's genuine dual-lock system lets you choose key or combination access, with the combination defaulted to 000 and user-settable to your own 3-digit code, real flexibility over a single-lock design.\n\n58\" exterior, and the manufacturer specifically advises leaving the key outside the box to avoid combination-related lockout confusion.",
     "specs": [
       "12.6\"x8.3\"x3.58\", dual lock: key + combination",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xzFNOAeLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK",
     "description": "This organizer's headline claim is a high 5200°F temperature tolerance across 8 fireproof layers including an aluminum foil lining that resists melting at high heat, a notably aggressive spec for a soft-sided product.\n\n1\" interior uses a multi-layer design with 8 passport mesh bags, 16 card slots, 4 USB pockets, and 7 folder layers, and a combination lock secures the waterproof-zippered exterior without requiring keys.",
     "specs": [
       "15\"x11\"x4.1\", 8 fireproof layers",

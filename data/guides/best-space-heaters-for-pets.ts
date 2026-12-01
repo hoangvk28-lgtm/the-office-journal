@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31a29wPN63L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPR5KL3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPR5KL3S",
     "description": "HomeRunPet Pet-Safe Space Heater with Heated Cat Bed is the strongest all-around choice here. Don't heat the empty house. Designed for peace of mind.\n\nBreathe easier while staying warm, a detail worth checking closely before choosing between this and DREO Space Heater.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Don't heat the empty house",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z4LdvtMwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097RG67QB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097RG67QB",
     "description": "DREO Space Heater is a strong alternative worth comparing directly against the top pick. Shield360° protection: Dreo room heater heat up your day and night without worries. Eco mode adjusts the heat level automatically to reach your desired temperature while saving more on energy bills.\n\nSet next to HomeRunPet Pet-Safe Space Heater with Heated Cat Bed, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Shield360° protection: Dreo room heater heat up your day and night without worries",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WZB-QvgQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V6M3PDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V6M3PDX",
     "description": "Amazon Basics Ceramic Space Heater is a low-cost pick that doesn't skip the essentials. Choose from three settings to suit your needs - high (1500w), low (900w), or fan only for air circulation without heat. 5“h, this space heater is easy to move and well suited to your home, office.\n\nHomeRunPet Pet-Safe Space Heater with Heated Cat Bed lands in a similar spot overall, but the deciding factor between the two is built-in tip-over protection, overheat protection, and a power indicator light for safe operation.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Customizable heating options",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5nIlULzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095PP1GZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095PP1GZR",
     "description": "DREO Space Heaters for Indoor Use with Thermostat is a strong alternative worth comparing directly against the top pick. 34Db - almost as quiet as a library. Experience enhanced comfort in large rooms with the exclusive trackball system, engineered for smooth and whisper-quiet oscillation.\n\nThe gap between this and HomeRunPet Pet-Safe Space Heater with Heated Cat Bed isn't in the essentials, it shows up in save on energy bills and live more sustainably.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Etl-certified safety",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kcwsiE0zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7",
     "description": "GiveBest Space Heater is a strong alternative worth comparing directly against the top pick. 2 In 1 heater fan: this ceramic heater offers dual heating modes (1500w/750w) plus a cool air fan, making it ideal for both winter and summer. These heaters are made of v0 flame retardant material avoiding any fire hazard.\n\nHomeRunPet Pet-Safe Space Heater with Heated Cat Bed lands in a similar spot overall, but the deciding factor between the two is upgrade ABS material applied, which is more flame resident.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "2 In 1 heater fan",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517iqynnpQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8TX47J6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8TX47J6",
     "description": "DREO Quiet Space Heater is a strong alternative worth comparing directly against the top pick. This Dreo heater 319 space heater for indoor use utilizes a hyperamics 1500w advanced ptc system, efficiently heating up any space quickly and improving the circulation of warm air. Dreo's heater for bedroom provides whisper-quiet operation, thanks to its brushless dc motor and winglet fan design that minimizes turbulence.\n\nSet next to HomeRunPet Pet-Safe Space Heater with Heated Cat Bed, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Dreo heater 319 space heater for indoor use utilizes a hyperamics 1500w advanced ptc system",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310-v6uzXQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F99876ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F99876ZR",
     "description": "AUBKN X-Large 1500W Electric Space Heaters for Indoor Use is a strong alternative worth comparing directly against the top pick. 1500W ceramic fast heating: this electric space heater features advanced ptc ceramic heating technology for instant warmth, heats up in just 3 seconds to quickly bring comfort to bedrooms, studies, or offices. 1-12 Hour smart timer: equipped with a 1-12 hour programmable timer, this heater allows you to set the operating time freely.\n\nHomeRunPet Pet-Safe Space Heater with Heated Cat Bed is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "1500W ceramic fast heating: this electric space heater",

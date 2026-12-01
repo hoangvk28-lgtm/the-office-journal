@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZcHT4vyfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Y69D5J7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Y69D5J7",
     "description": "VELCRO Brand Mountable Cable Sleeve is the strongest all-around choice here. Make it easy to hide cables and wires anywhere inside your home or office! Organize untidy cables behind the entertainment center or desk, easy to change out components while still keeping the cables concealed.\n\nSet next to Wrap-It Storage Hook and Loop Cable Sleeve, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Velcro brand mountable cable sleeves",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WuVcW+-ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DMVHYB7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DMVHYB7",
     "description": "Wrap-It Storage Hook and Loop Cable Sleeve is the premium option here, positioned above the rest on price. Trim the sleeve with scissors to match the run you are covering, so one wrap suits a short monitor cable or a long stretch behind a tv with no slack left over. Lay the cords in, press the wrap shut, and it holds; open it again at any point along the sleeve to drop in another cable or take one out.\n\nSet next to VELCRO Brand Mountable Cable Sleeve, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Cut it to the length you need",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IiQJ9pcQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1D2XQ97?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1D2XQ97",
     "description": "6Ft Hook and Loop Cable Sleeve is a strong alternative worth comparing directly against the top pick. Use either side outward; abrasion-resistant woven side helps guard against rubbing and scratching; water-resistant inner layer helps shield against splashes; designed for operating environments from 5°f to 302°f.\n\nVELCRO Brand Mountable Cable Sleeve is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Helps deter pet chewing",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the best-value option in this roundup, priced lowest without a real capability gap. Our cord protector keeps cat from chewing cables.\n\nSet next to VELCRO Brand Mountable Cable Sleeve, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/2\"",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TAKdnW-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZYTRGS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZYTRGS4",
     "description": "120\" Neoprene Cable Management Organizer is a strong alternative worth comparing directly against the top pick. 6\" in diameter when wrapped up. Reversible two color black/ white colors for 2 ways of installations.\n\nSide by side with VELCRO Brand Mountable Cable Sleeve, the real difference worth noting is eliminate the cable messes and tangles, no need to worry about stumble or pets chewing.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Appropriated size",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410JGTNkjqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M",
     "description": "JOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black is a strong alternative worth comparing directly against the top pick. 2\" diameter when zipped up. Form-fitting neoprene stretchy material allows for multiple cables and flexibility (each sleeve can hold up to 8-10 cables).\n\nIdeal for keeping cords organized behind the tv entertainment system, computer monitor, etc, a detail worth checking closely before choosing between this and VELCRO Brand Mountable Cable Sleeve.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Set",

@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41Yl3UVTsiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01EZ3C7L2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01EZ3C7L2",
     "description": "Atomic radio sync means the displayed time self-corrects continuously without manual adjustment, the most accurate time-keeping method of any pick in this comparison.\n\nThe backlit display adds visibility in low light, though verify current radio signal reliability in your specific area, since atomic sync depends on regional signal strength.",
     "specs": [
       "Atomic radio-controlled sync",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ojv38DwyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C2LL3XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C2LL3XF",
     "description": "5-level auto-dimming automatically adjusts screen brightness through the day, more control than a fixed-brightness display offers.\n\nA 7 inch screen keeps digits large enough to read from across a bedroom or office, with 12 alarm options as a secondary feature.",
     "specs": [
       "7 inch screen, 5-level auto dimming"
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41pMYakghzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJW6NP4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJW6NP4M",
     "description": "A 7 inch display at the lowest price among the large-screen options here, straightforward without extensive extra configuration to manage.\n\nA simpler feature set than the auto-dimming SSYA pick, but a lower price for buyers who mainly need large, readable digits.",
     "specs": [
       "7 inch large display"
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41JQmUaahzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DL9LYJJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DL9LYJJT",
     "description": "5 color display options let you choose the text color that's easiest for you to read against the black background, a useful feature for users with specific color-contrast needs.\n\n15 alarm slots make this the most configurable option here, originally designed for memory care but useful for anyone managing a busy daily schedule.",
     "specs": [
       "5 display color options, 15 alarms"
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41pMYakghzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJW6NP4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJW6NP4M",
     "description": "Clock with Day and Date for Elderly,7\" Large Display Digital Calendar Clock and is built around hd display & larg font, positioning it for a general-purpose desk accessory buyers specifically.\n\n20 Normal Alarms & 20 Custom Reminders is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for a general-purpose desk accessory, though as with any purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "HD Display & Larg Font",

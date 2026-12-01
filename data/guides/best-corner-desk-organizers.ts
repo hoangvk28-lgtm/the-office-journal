@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A3q0YLcML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ8SSP2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ8SSP2Q",
     "description": "Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves is the strongest all-around choice here. The computer desk includes a built-in power strip with 3 power outlets & 2 USB charging ports for your computer, monitor, gaming gear, pad, phone and other electronic devices. A detailed instruction manual and tool are provided, no other tools required, quick and easy to assemble, about 20 minutes.\n\nAgainst Rolodex Mesh Collection Corner Desktop Shelf Black (62630), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Safety multifunctional power strip",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/610leOsvvEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IANB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IANB",
     "description": "Rolodex Mesh Collection Corner Desktop Shelf Black (62630) is a strong alternative worth comparing directly against the top pick. Turn an unused corner into useful storage. Mesh collection desk accessories have a simple and elegant industrial look and sturdy metal construction.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Turn an unused corner into useful storage",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gkOR98iVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9Q542SF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9Q542SF",
     "description": "Huuger L Shaped Office Desk with Power Outlets & 3 Drawers is a strong alternative worth comparing directly against the top pick. Our home office desk comes with 4 ac outlets, 1 USB ports, and 1 type-c port, so you can easily charge your devices, plug in your laptop, or connect your lamp without the hassle of finding an available socket. Say goodbye to clutter with 3 spacious fabric drawers.\n\nSide by side with Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves, the real difference worth noting is the l-shaped design of this corner computer desk is well suited to optimizing your workspace.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "L desk with power outlets",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oqK6cAw5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVDVVXNF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVDVVXNF",
     "description": "Fenge Dual Monitor Stand is a strong alternative worth comparing directly against the top pick. Fenge corner monitor stand modular system offers 6 flexible layouts. Offers exceptional storage capacity with 2 drawers, 2 slide-out trays and compartments.\n\n8 inch extra large dual monitor stand designed for peak productivity, which is the main thing that distinguishes this pick from Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Limitless diy configurations",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LwPZ6eN8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXXWPZRD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXXWPZRD",
     "description": "PRAISUN 55 Inch L Shaped Office Desk with Power Outlets and Type-C Port is a strong alternative worth comparing directly against the top pick. Stay fully charged with 4 ac outlets, 1 USB port, and 1 type-c port, well suited to your laptop, phone, speakers, gaming console, or desk lamp. 3 Fabric drawers of the computer desk with drawers give you hidden space for notebooks, controllers, pens, and office or gaming accessories, keeping your desktop clean and focused.\n\nSet next to Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Power up easily with built-in charging station",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4111+MUR7ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGLTBK73?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGLTBK73",
     "description": "MOFAIN Corner Shelf Stand for Desk is a strong alternative worth comparing directly against the top pick. 8\" 5-sided 90° corner design, this corner desk shelves fits neatly into office desk corners without taking over your keyboard and mouse area. Designed for compact work setups, this corner desk shelf organizer fits neatly in back desk corners, wall-side corners, beside or behind a monitor, l-shaped desk corners, and cubicle desks.\n\nLufeiya White L Shaped Computer Desk with Drawers & Storage Shelves is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Maximize unused desk corners",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ER7DwysZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY39DJT7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY39DJT7",
     "description": "DurayLoly 63\"Triangular Corner Desk with Hutch, Ample Storage for Small Room is a strong alternative worth comparing directly against the top pick. Measuring width 36 * height 63. Features multi-tier shelves for printers and books, practical drawers for supplies, a headphone hook, and three storage drawers.\n\nSide by side with Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves, the real difference worth noting is we understand the importance of convenience and efficiency.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Measuring width 36 * height",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51r0ZY5ODtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCMCNS7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCMCNS7D",
     "description": "Wood Desk Organizers and Accessories with File Sorters & Catalog Racks is the most affordable pick here that still clears the capability floor for this category. The compact design of this wood desk organizer maximizes vertical space while keeping all office supplies within reach, making your workspace more organized. This workspace organizer is made of high-quality wood and solid steel and high-quality plastic for better stability and durability.\n\nSet next to Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Space saving",

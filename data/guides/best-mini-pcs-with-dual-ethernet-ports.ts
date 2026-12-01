@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from Amazon ratings",
     "reviews": "3 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51F4SpyR+4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1V7B63Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1V7B63Z",
     "description": "5GbE chipsets explicitly named, giving real confidence in matched, well-supported port speeds rather than a vague 'dual LAN' claim.\n\nExplicit Intel I226-V chipset naming gives genuine confidence in matched port speeds. On price, it comes in below BOSGAME P4 Ultra Mini PC Gaming, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 256GB storage is modest if you need extensive local logging.",
     "specs": [
       "Dual Intel I226-V 2.5GbE LAN",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "199 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51I+6dQFNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW",
     "description": "A well-reviewed general-purpose build appropriate for buyers wanting reliable dual-NIC networking capability alongside broader everyday use.\n\nOn the other side, Not explicitly marketed as a networking appliance.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "435 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41y2SJA4I2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796",
     "description": "On the other side, 256GB storage is modest for extensive network logging.",
     "specs": [
       "AMD Ryzen Embedded R2514",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9 stars from Amazon ratings",
     "reviews": "8 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-3LskCbOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4WXKZRB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4WXKZRB",
     "description": "5GbE ports for demanding network segmentation needs.\n\n9-star rating, verify current reviews for reliability reports.\n\nOn the other side, Overkill for buyers not building a genuine multi-port firewall.",
     "specs": [
       "2x 10GbE SFP+ (Intel 82599ES)",

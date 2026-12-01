@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416LyT7hOUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9876S22?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9876S22",
     "description": "0 Label Maker is the top pick in this comparison. Zm04 is a label printer with receipt printing functionality. Zm04 printer does not work with other ios applications, it is fully compatible with our dedicated \"emlabel\" app.\n\nHeld up against LONELY BINARY 58mm Thermal Label Printer Module Kit, both cover the basics equally well, what actually separates them is note that selecting the wrong command will not print.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Zm04 is a label printer with receipt printing functionality",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VrIV-KPML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYS3YQSV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYS3YQSV",
     "description": "LONELY BINARY 58mm Thermal Label Printer Module Kit is a strong alternative worth comparing directly against the top pick. Smart base board negotiates with USB-C pd adapters to deliver 9v to the printer while powering your mcu, so one type-c cable replaces multiple supplies and messy wiring.\n\n0 Label Maker, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Complete ready-to-use kit",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\n0 Label Maker, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qEDGZDQUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095GZMJ6M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095GZMJ6M",
     "description": "Yunir Bluetooth Thermal Label Printer 58mm Portable Receipt Printer for Android is a low-cost pick that doesn't skip the essentials. 0 for seamless printing from android and ios devices. 9mm/s with crisp, clear output.\n\n0 Label Maker, both cover the basics equally well, what actually separates them is simple to connect via bluetooth with included self-test page for quick troubleshooting.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Wireless bluetooth connectivity",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TqI+nXU7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09C3JD225?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09C3JD225",
     "description": "Maikrt 58MM Thermal Printer SCM/PLC Serial Port Thermal Sticker Label Printer is a strong alternative worth comparing directly against the top pick. Thermal label printing, support text, bar code, picture, two-dimensional code and other content printing, provide esc/pos printing instruction set and development materials. The characteristics are clear at a glance, the appearance is beautiful and compact, and it is practical and convenient.\n\n0 Label Maker is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "58mm thermal label printer module has excellent connectivity and is widely used in shopping malls",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Gt7n+xXdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G571JD2J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G571JD2J",
     "description": "(12 Rolls) 2 1/4\" x 170' Sticky Linerless Label 58mm is the top-tier pick in this comparison. This is not a traditional sticker roll with a backing liner. Linerless thermal labels represent an innovation in traditional structure.\n\n0 Label Maker is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Is not a traditional sticker roll with a backing liner",

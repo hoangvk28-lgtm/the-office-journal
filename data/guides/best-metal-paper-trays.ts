@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LrpBEmGcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0968JFXXT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0968JFXXT",
     "description": "DALTACK 3 Tier Letter Tray Paper Organizer with Sliding Mesh Trays Black is our overall pick in this lineup. Keep paperwork organized without crowding your desk. Designed for letter and a4 paper, folders, mail, bills, and notebooks, this paper organizer for desk keeps everyday documents visible and easy to reach.\n\nAgainst A4 Letter Magazine Desk File Storage Tray Organizer Bin (3 Pack), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Space-saving design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qdjCnVsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G64M1FJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G64M1FJ8",
     "description": "A4 Letter Magazine Desk File Storage Tray Organizer Bin (3 Pack) is a strong alternative worth comparing directly against the top pick. The paper tray features smooth rounded edges paired with rubber pads. This paper basket is highly versatile and suitable for diverse scenarios.\n\nAgainst DALTACK 3 Tier Letter Tray Paper Organizer with Sliding Mesh Trays Black, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Rounded-edge design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411j-jP9JYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0986K3R13?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0986K3R13",
     "description": "EsOfficce Desk Drawer Organizer is a strong alternative worth comparing directly against the top pick. Large enough to satisfy multuple usage needs for different size items. Organized & efficient office organizer- our desk organizer tray can make your desk looks well organized and neat, space saving, you can find your items at a glance, orderly manner to make your work more efficient.\n\nSet next to DALTACK 3 Tier Letter Tray Paper Organizer with Sliding Mesh Trays Black, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Black desk organizer are simple designed as you can see",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kYNV4efHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0741V4Z41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0741V4Z41",
     "description": "Mind Reader 4-Tier Paper Tray is a strong alternative worth comparing directly against the top pick. Opt for vertical storage with four roomy slide-out trays, well suited to files, mail, documents, folders, bills, and letters, decluttering your desk or counter. Equipped with rubber feet for secure placement, easily slide trays out without the organizer shifting, while also protecting surfaces from scratches.\n\nDALTACK 3 Tier Letter Tray Paper Organizer with Sliding Mesh Trays Black is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Space-saving multi-tiered design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512jUqmnwQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN3JR6PP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN3JR6PP",
     "description": "RHONZHAO Metal Mesh Desk Organizer is the priciest pick in this lineup. Well suited to school & home office - this versatile metal mesh tray efficiently handles student assignments in classrooms while serving as a well suited paper organizer for home offices. Durable multi-environment design - crafted from high-quality corrosion-resistant metal mesh with a smooth black powder coating, this organizer resists scratches and rust in various environments.\n\nAgainst DALTACK 3 Tier Letter Tray Paper Organizer with Sliding Mesh Trays Black, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "well suited to school & home office - this versatile",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416WF8pTwPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO",
     "description": "Fellowes Workstation 3\" Letter Desk Tray Organizer is the best-value option in this roundup, priced lowest without a real capability gap. Get organized-get organized with this 3\" desk bin.\n\nDALTACK 3 Tier Letter Tray Paper Organizer with Sliding Mesh Trays Black lands in a similar spot overall, but the deciding factor between the two is ideal for any space you need to organize such as desk, pantry, closet, laundry room.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Get organized-get organized with this 3\" desk bin",

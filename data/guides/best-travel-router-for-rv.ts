@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DVdxbtzDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT4CGXLV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT4CGXLV",
     "description": "This kit's listing specifically states a high-gain, waterproof outdoor 2x2 MIMO antenna capturing up to 150 Mbps 4G, feeding a high-power indoor router that creates a 300 Mbps local network extending up to 150 feet away, a powerful setup at the lowest price in this comparison. Its unlocked design lets you choose your own carrier's SIM card rather than committing to a bundled data plan.\n\nCompared to the TravlFi picks below, this one requires you to source your own SIM and data plan separately, but its lower upfront price and 4 built-in LAN ports for hardwiring devices offer real value for a budget-conscious RV setup.\n\nBest for buyers who want carrier flexibility and a powerful outdoor antenna setup at the lowest price in this comparison.",
     "specs": [
       "Unlocked, works with AT&T/T-Mobile SIM (sold separately)",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cof82bKAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQ4WG36H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQ4WG36H",
     "description": "This router's listing specifically states no SIM card needed, using ESIM technology with data plans ranging from as little as 2GB up to unlimited, letting you prepay for exactly the data you need based on your specific travel schedule. Without sacrificing destination choice for network reliability.\n\nCompared to the KUMA pick above, this one removes the separate SIM-sourcing step entirely with its bundled ESIM data plan system, a real convenience for buyers who don't want to research carrier compatibility themselves.\n\nBest for buyers who want a bundled no-SIM-needed data plan system with flexible monthly data tiers based on their travel schedule.",
     "specs": [
       "ESIM-based, no physical SIM needed",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e8PGS6rvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BFRTCG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BFRTCG9",
     "description": "4/5GHz performance for streaming and work. Its guided activation and management dashboard specifically simplify setup for RV owners less comfortable with technical configuration.\n\nCompared to the two TravlFi picks above, this one's permanent rooftop-mounted design and dual WiFi-plus-cellular capability suit a more permanent RV installation rather than a portable unit you move between vehicles.\n\nBest for buyers who want a permanently mounted, weatherproof rooftop system combining both campground WiFi and cellular connectivity.",
     "specs": [
       "Rooftop-mounted, sealed weatherproof design",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MqhBeoyfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYWXW9H4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYWXW9H4",
     "description": "This router's listing specifically states 5G connectivity with the same bundled no-SIM ESIM data plan system as the JourneyXTR, but with a stronger emphasis on multiple networks and unlimited data plan access for buyers who need the most robust possible connection. Its private personal network specifically avoids relying on public campground or marina WiFi.\n\nCompared to the JourneyXTR below its price tier, this one adds 5G capability and multiple network access, a faster and more resilient connection for full-time RV living or remote work requirements.\n\nBest for buyers who need the most robust 5G connectivity and multiple network access for full-time RV living or remote work.",
     "specs": [
       "5G capable, ESIM-based, no physical SIM",

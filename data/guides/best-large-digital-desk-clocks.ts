@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41p9+8vk2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4LZVF5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4LZVF5B",
     "description": "\"Large\" is in the product name itself, and the listing backs it up with high-contrast digits designed for senior-friendly readability, plus date and day of week display. A USB charging port on the unit adds a small extra convenience.\n\nLargest, clearest digits explicitly marketed in this pool. On price, it's actually priced above Digital Wall Clock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Large, high-contrast digital display",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41LfoqpRSML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV",
     "description": "Also explicitly marketed as a large display clock, this corded model bundles in temperature, humidity, date, week, auto DST, and a countdown timer, all adjustable via the included remote, based on the listing. It requires a nearby outlet since it's mains powered.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Large LED display",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DeMvzCZ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL",
     "description": "\"Large Display\" appears directly in the product name here too, paired with a clean black case and an automatic brightness dimmer that adjusts the display for day or night viewing without manual input, based on the listing. It's corded, so an outlet needs to be nearby.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Large LED display",

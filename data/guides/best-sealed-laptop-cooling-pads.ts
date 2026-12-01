@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "Razer describes this explicitly as an airtight pressure chamber, with included foam seals meant to stop cool air from leaking out the sides before it reaches the laptop's intake. A 140mm brushless fan spinning up to 3000 RPM works with three magnetic frames sized for different laptop widths, so the seal fits your specific chassis rather than a generic gap.\n\nMost explicitly engineered pressure-seal design in this category. On price, it's actually priced above llano V12 Gaming Laptop Cooling Pad Laptop Cooler, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Seal is for airflow pressure, not water or dust protection of the unit itself.",
     "specs": [
       "Airtight pressure chamber with foam seals",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "5-inch turbo booster fan with combined sealed foam, and the package explicitly includes a separate memory foam seal insert. The listing states a 44 degree Celsius reduction across CPU and GPU in 90 seconds, backed by the sealing design working alongside 360-degree airflow.\n\nOn the other side, Seal targets airflow pressure, not water or dust ingress into the unit.",
     "specs": [
       "Combined sealed foam plus separate memory foam seal insert",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mZs4mzS3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X",
     "description": "5-inch turbo fan, targeting the same 44 degree Celsius reduction claim in 90 seconds. The package explicitly lists both a dust filter and a memory foam seal as separate included components, distinguishing sealing from dust protection as two different functions rather than conflating them.\n\nOn the other side, Premium price relative to unsealed pads.",
     "specs": [
       "Memory foam seal plus separate dust filter",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41UxWt+tefL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Z71ZSM6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Z71ZSM6",
     "description": "KLIM's listing states the detachable foam acts as a seal to create high pressure and maximize cooling effectiveness, working with two turbo fans rated at 4300 RPM. Because the foam is detachable, you can remove it for cleaning or replace it if it wears out, which is a practical advantage over a fixed, non-removable seal.\n\nThe real tradeoff against that pick: Not compatible with laptops lacking underside ventilation grids, per the listing.\n\nOn the other side, Smaller fans than the largest turbo picks in this guide.",
     "specs": [
       "Detachable foam pressure seal",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51aN6hnmwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLD8YSJ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLD8YSJ3",
     "description": "This is the only pad in this guide that names its seal directly, a flexible sealing ring, combined with a concentrator nozzle and combined sealed foam for what the listing calls three cooling cores working together. A replaceable air filter, meant to be swapped every 2 to 6 months, sits at the intake to keep dust out of the sealed airflow path.\n\nOn the other side, Sealing improves airflow pressure only, not device water resistance.",
     "specs": [
       "Flexible sealing ring plus combined sealed foam",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD",
     "description": "The GT500's listing describes a combined sealed foam design paired with an industrial-grade turbofan reaching 4200 RPM, aimed specifically at solving heat backflow on rear-exhaust gaming laptops. The bottom air intake design works with the seal to pull air in one direction rather than letting it circulate randomly around the laptop's underside.\n\nOn the other side, Seal fit is general-purpose, not frame-specific like the Razer pick.",
     "specs": [
       "Combined sealed foam",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS",
     "description": "This is the higher-RPM sibling of the GT500 above, rated to 5000 RPM, using the same combined sealed foam and bottom air intake design for rear-exhaust laptops. It adds a 3-port USB hub that can run independently on its own data line, separate from the fan's own power draw.\n\nThe real tradeoff against that pick: Loudest pad in this guide at up to 65dB.\n\nOn the other side, Seal improves pressure only, not water or dust resistance.",
     "specs": [
       "Combined sealed foam",

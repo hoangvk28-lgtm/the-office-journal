@@ -153,7 +153,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-P9I-xIRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7BKZ883?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7BKZ883",
     "description": "This is a fanless metal riser, no fan mentioned anywhere in its feature list, that elevates a laptop while its top surface uses multiple ventilation holes to promote passive airflow underneath.\n\nCompletely silent, no fan.\n\n6 inches, not larger laptops.",
     "specs": [
       "Metal riser, no fan",

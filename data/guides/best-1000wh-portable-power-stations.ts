@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+D1tNXreL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F",
     "description": "8 lbs with a foldable handle it stays liftable for camping trips.\n\nThe LFP battery retains over 70% capacity after 4000 cycles, a documented decade-plus lifespan. Three pure sine wave AC ports, two USB-C, one USB-A, and a DC car port cover most devices at once, and the app's 30dB quiet overnight mode is a genuine option for light sleepers.",
     "specs": [
       "1070Wh, 1500W AC, 3000W surge",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316qDSmExmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD9Z5F3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD9Z5F3S",
     "description": "A stated 99% appliance compatibility runs kettles, cookers, projectors, and drills, and this recharges to 80% in a fast 37 minutes. Sub-nano coating and flame-retardant housing ensure safety in harsh environments with a documented 10-year lifespan, and 26dB operation is quiet enough for undisturbed RV or camper van sleep.\n\nDual 140W USB-C ports (280W total) are documented 40% more than typical dual 100W setups, useful for content creators charging multiple devices at speed. SDC Super Fast Charging supports select DJI drone batteries, enabling takeoff in 30 minutes, and a 10ms UPS switch, twice as fast as the original Power 1000, comes backed by a 5-year warranty. Note MPPT and car charging modules require a separately purchased adapter.",
     "specs": [
       "1024Wh, 37-min 80% charge",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TnNxERD0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR9WYXN1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR9WYXN1",
     "description": "This shares the same 1024Wh capacity, 37-minute 80% charge, and dual 140W USB-C ports as the standard DJI Power 1000 V2, but bundles a genuine protective storage bag, real added value for travel, camping, or outdoor use without a separate purchase. The same sub-nano coating and flame-retardant housing back a documented 10-year lifespan.\n\nThe warranty here starts at 3 years but extends to 5 years with quick registration, worth completing promptly after purchase. SDC Super Fast Charging for compatible DJI drone batteries and the same 10ms UPS switch, twice as fast as the original Power 1000, carry over from the base model, with the same MPPT/car charging adapter caveat applying.",
     "specs": [
       "1024Wh, includes protective storage bag",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LPWKTY8CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L",
     "description": "HyperFlash tech delivers a genuine 49-minute full recharge at 1600W once enabled in the Anker app, and 2000W output across 10 ports covers most home and RV backup scenarios. At 14% smaller and 11% lighter than similar models, it's a real improvement in portability for the capacity class.\n\nThe battery retains at least 80% capacity after 4000 cycles for a documented 10-year lifespan. Under-10ms UPS switchover keeps CPAP machines and laptops running through outages, and TOU mode via the app helps avoid peak utility charges for remote work setups.",
     "specs": [
       "1024Wh, 2000W output, 10 ports",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VnwUic6qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ5RYBWW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ5RYBWW",
     "description": "This original Power 1000 delivers a genuine 2200W max continuous output, handling high-watt appliances like outdoor camping equipment and power tools for DIY projects. 35 hours even in remote outdoor locations.\n\nAn LFP battery offers up to 4000 cycles and roughly a 10-year service life, with DJI's BMS preventing over-current, over-voltage, and over-discharge, backed by 26 SGS product test certifications. Operation stays as low as 23dB during recharging, quieter than most household refrigerators, having passed five separate SGS noise-level tests, and a 5-year warranty ships standard by default rather than requiring registration.",
     "specs": [
       "1024Wh, 2200W max continuous",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31T3wk5LBoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS8GMQ7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS8GMQ7Q",
     "description": "Segway's Cube Series delivers a genuine 2200W AC power output, expandable to 4400W with the R-drive function, robust for various high-demand applications. An IP56-rated design combined with a 4000+ cycle LiFePO4 battery guarantees durability in demanding environments most competitors don't rate for.\n\n2 hours, supporting 1250W AC and 800W solar charging at a documented 97% efficiency rate. Cordless expandability lets you stack up to four BTX-1000 expansion batteries for a real 5kWh capacity (sold separately), and a Mecha design with a Magnesium alloy AM60B skeleton shell delivers genuine toughness, backed by a 5-year warranty.",
     "specs": [
       "1024Wh (expandable to 5kWh), 2200W (4400W)",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W9wae+RPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W",
     "description": "1000W pure sine wave output (2000W surge) supports up to ten simultaneous devices across AC, USB QC, USB-C PD, DC, and wireless charging ports. The battery management system stops charging automatically when full and applies the same overcurrent protection to solar input, guarding against fried circuits on both ends.\n\nBuilt-in MPPT specifically extracts maximum power from variable solar input, and dual silent cooling fans keep the unit from overheating during extended use. Three recharge paths (AC, solar, car) give genuine flexibility, and GRECELL includes a cable storage bag alongside all three charging cable types in the box.",
     "specs": [
       "999Wh, 1000W (2000W surge)",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qTAzcOjJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLMFTY1B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLMFTY1B",
     "description": "1000W continuous output with 999Wh capacity is documented to run floodlights for 212 hours or keep a TV on for 56 hours, genuine runway for both camping and home backup use. Pass-through charging lets you charge the unit while simultaneously powering devices, a real convenience most budget stations skip.\n\nA 10W wireless charging pad joins the AC outlet, dual 12V DC ports, a 12V/10A car outlet, and 60W PD USB-C for a complete port set. Hibernation mode kicks in after 8 hours of low load specifically to preserve battery life, and the LCD screen auto-sleeps after 20 seconds to save energy.",
     "specs": [
       "999Wh, 1000W output",

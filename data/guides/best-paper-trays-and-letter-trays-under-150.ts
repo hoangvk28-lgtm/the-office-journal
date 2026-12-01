@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MEQueNKqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G51VZSF4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G51VZSF4",
     "description": "Luvtree Tapered Large Wire Desk Basket (2 Pack), Black Metal File Organizer is the strongest all-around choice here. Glossy black baked enamel finish.\n\nJMHUD 5-Tier Wall File Organizer and Mail Organizer with 5 Hooks lands in a similar spot overall, but the deciding factor between the two is 2 Pack tapered large wire desk basket.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Product capabilities",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jmG3xLXjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX",
     "description": "JMHUD 5-Tier Wall File Organizer and Mail Organizer with 5 Hooks is a strong alternative worth comparing directly against the top pick. Five separate slots help organize incoming mail, bills, folders, and work papers by person, project, or priority, turning scattered paperwork into a clear system for faster daily handling at home or work. Five hooks keep keys, lanyards, and lightweight accessories within reach, while the bottom tray holds notes, wallets, and small office items to create one organized drop zone beside your mail.\n\nLuvtree Tapered Large Wire Desk Basket (2 Pack), Black Metal File Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5-Tier mail and file sorting",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NJTe99OoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRFCMY5Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRFCMY5Y",
     "description": "Gianotter 4-Tier Paper Organizer With Magazine Holder is a strong alternative worth comparing directly against the top pick. This desktop organizer features multiple storage compartments and a separate magazine holder, offering a variety of storage options to expand your desktop space. The paper tray organizer for desk is designed with an ergonomic layout, allowing you to easily locate and access files on your desk, making item retrieval more efficient.\n\nLuvtree Tapered Large Wire Desk Basket (2 Pack), Black Metal File Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Versatile storage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-dIZjjDZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1RZTGNY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1RZTGNY",
     "description": "OPNICE Desk Organizer is a strong alternative worth comparing directly against the top pick. This desk organizer offers multiple compartments, giving you flexible storage for files, books, a4 papers, and office supplies. Designed with an ergonomic layout, this desktop organizer allows you to quickly find and grab what you need.\n\nLuvtree Tapered Large Wire Desk Basket (2 Pack), Black Metal File Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Versatile storage solution",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-lyBAM93L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VJSH9F9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VJSH9F9",
     "description": "Citylife 3PC Storage Bins with Lids is a strong alternative worth comparing directly against the top pick. This paper organizer box is just what you need to keep your projects organized. Accommodates a4 paper, photos, and scrapbooking paper, scissors, adhesives, cards, etc.\n\nSet next to luvtree Tapered Large Wire Desk Basket (2 Pack), Black Metal File Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Ideal solutions for citylife project case",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LmzrSOo5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQH96MW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQH96MW",
     "description": "Welaxy 2pc Office desk drawer organizer tray letter-size file Forest Green is a strong alternative worth comparing directly against the top pick. 2 Piece set desk drawer organizer trays for papers documental files, quiet luxury forest green color drawer organizer bins, more economical and affordable for home office dorm storage and organization. 8\", to flex and fit the drawer or put on the desktop, maximizing and organizing the wfh space.\n\nThe gap between this and luvtree Tapered Large Wire Desk Basket (2 Pack), Black Metal File Organizer isn't in the essentials, it shows up in recycled felt with a comfortable touch.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Package content",

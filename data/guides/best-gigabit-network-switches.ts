@@ -104,7 +104,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EjVOSYMLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A128S24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A128S24",
     "description": "1p/DSCP QoS and IGMP Snooping baked in even though the switch itself is otherwise unmanaged, useful for prioritizing video or voice traffic without a management interface.\n\nIt ships with a 3-year warranty and free technical support, and its metal casing supports both desktop and wall-mount placement. 3X flow control keeps data transfer reliable even on a saturated small network.",
     "specs": [
       "5 Gigabit ports, QoS + IGMP snooping",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kV5XNYXoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PFYM5MZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PFYM5MZ",
     "description": "The GS308 packs 8 auto-negotiating Gigabit ports into a fanless metal case that supports desktop or wall mounting. Auto-MDI/MDIX detection means any standard Cat5e or Cat6 cable works without crossover cables.\n\n3az Energy Efficient Ethernet cuts idle-port power draw without touching throughput. There is no web interface at all here, this is a true plug-and-play unmanaged switch with zero configuration options.",
     "specs": [
       "8 Gigabit ports, fanless metal housing",
@@ -158,7 +158,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JsndUneqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000BCC0LO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000BCC0LO",
     "description": "1p QoS traffic classes, IGMP Snooping for clean 4K/8K multicast streaming, and jumbo frame support up to 9KB for large NAS transfers.\n\nBuilt-in surge and ESD protection rated to ±4kV guards against everyday power spikes, and D-Link backs it with Limited Lifetime Protection, meaning they'll repair or replace it for as long as you own it.",
     "specs": [
       "8 Gigabit ports, QoS + IGMP snooping",
@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lC+ejtY7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08QDVSWX4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08QDVSWX4",
     "description": "The GS324 scales NETGEAR's unmanaged design up to 24 Gigabit ports while staying fanless, supporting desktop, wall-mount, or full rack-mount placement, a genuine step up in flexibility from NETGEAR's smaller 5- and 8-port models.\n\nLike the rest of the GS-series, it's true zero-configuration: no software, no app, no web login. The tradeoff for that simplicity is no VLANs or port monitoring at all, appropriate for a straightforward port-count expansion, not network segmentation.",
     "specs": [
       "24 Gigabit ports, fanless",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m3lB8222L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN",
     "description": "The TL-SG116 brings TP-Link's Gigabit unmanaged line to 16 ports in the same sturdy fanless metal case, rated for a 0 to 40 degree Celsius operating range that's wider than most desktop switches bother to publish.\n\n1p/DSCP QoS and IGMP Snooping carry over from the smaller models, giving basic multicast and voice/video prioritization without a management interface. Backed by the same 3-year warranty as the rest of the TP-Link SG line.",
     "specs": [
       "16 Gigabit ports, QoS + IGMP snooping",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41os9hHiVZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0779R9LJ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0779R9LJ3",
     "description": "7 inches to fit a 1U rackmount slot, while its all-metal casing improves heat dissipation and EMI protection over cheaper plastic-cased switches.\n\nIt remains a fully unmanaged, fanless design despite the port count, so it's whisper-quiet even in an enclosed rack. TP-Link backs it with the same 3-year warranty and free technical support as its smaller SG-series models.",
     "specs": [
       "24 Gigabit ports, 1U rackmount",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kx+YQoVLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F",
     "description": "TP-Link's TL-SG1005P delivers 4 PoE+ ports at up to 30W each with a 65W total budget alongside 1 non-PoE Gigabit port, plus Port-based QoS and IGMP Snooping for prioritizing camera or VoIP traffic.\n\nThe metal shielded-port case is built for the same desktop or wall-mount flexibility as TP-Link's non-PoE models, and it carries the identical 3-year warranty and free technical support.",
     "specs": [
       "4x PoE+ ports @65W total, 1 uplink",

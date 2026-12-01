@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412t4YtSK7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HSZ2KLL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HSZ2KLL",
     "description": "StangH Flexible Office Cable Management kit 39 Inches is our overall pick in this lineup. The cable sleeves are designed with zippers, easy to install and remove, easy to clean and reuse, and simple to replace. Our cables organizer is crafted with durable blackout fabric which can block out the light and heat to prevent wire aging.\n\nStangH Cable Management kit Sleeve Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Cable sleeves are designed with zippers",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Qrv4xCOuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HSYGKW3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HSYGKW3",
     "description": "StangH Cable Management kit Sleeve Organizer is a strong alternative worth comparing directly against the top pick. The cable sleeves are designed with zippers, easy to install and remove, easy to clean and reuse, and simple to replace. Our cables organizer is crafted with durable blackout fabric which can block out the light and heat to prevent wire aging.\n\nSet next to StangH Flexible Office Cable Management kit 39 Inches, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Cable sleeves are designed with zippers",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vhnGffB8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01ER1ASXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01ER1ASXG",
     "description": "JOTO 4 Pack Cable Management Sleeve is the top-tier pick in this comparison. Set of 4, each 19 - 20\" long. Form-fitting neoprene stretchy material allows for multiple cables and flexibility (each sleeve can hold up to 8-10 cables).\n\nHeld up against StangH Flexible Office Cable Management kit 39 Inches, both cover the basics equally well, what actually separates them is ideal for keeping cords organized behind the tv entertainment system, computer monitor, etc.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Set of 4, each 19 - 20\" long",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SXtJb5GVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXVS8XBW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXVS8XBW",
     "description": "Secbolt Cord Protectors from Pets No Chew is a strong alternative worth comparing directly against the top pick. Easy to install - split design, easy to wrap around cords without any hassle and the cord protector can be easily cut to any desired length. Keep cords & pets protected - ultra-durable and bite-resistant pet material, plus 50% edge overlap, effectively prevents your pets from chewing cords.\n\nSet next to StangH Flexible Office Cable Management kit 39 Inches, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Easy to install - split design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4144B7Q8rSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS1FRNSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS1FRNSG",
     "description": "CrocSee Cable Management Sleeve is the best-value option in this roundup, priced lowest without a real capability gap. 10 Feet; inner diameter: 1/2 inch; can hold 3 to 4 cables at a time. Easy to wrap around wires and the cable sleeves can be cut to any desired length.\n\nAgainst StangH Flexible Office Cable Management kit 39 Inches, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "10 Feet; inner diameter: 1/2 inch; can hold 3 to 4 cables",

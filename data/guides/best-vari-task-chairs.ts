@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jsdUdkxIS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085LNCBYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085LNCBYH",
     "description": "Vari Task Chair- Varidesk Comfortable Ergonomic Office Chair with Mesh is the strongest all-around choice here. This office chair back support was designed by physical therapists. Create your well suited customized fit with an adjustable chair back, seat, armrests, and seat back tilt and tensions.\n\nSet next to Vari Essential Task Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Enhanced comfort",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vwCM-i8FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3QTX2GG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3QTX2GG",
     "description": "Vari Essential Task Chair is a strong alternative worth comparing directly against the top pick. Comfort all day - experience all-day comfort with our ergonomic office desk chair, featuring a 4\" thick seat cushion and a breathable mesh back for healthy posture. Essential collection highlight - discover the quality you expect from Vari with our essential collection.\n\nVari Task Chair- Varidesk Comfortable Ergonomic Office Chair with Mesh covers similar ground, though trusted brand - with Vari, you get quality, convenience, and a risk-free purchase is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Comfort all day - experience all-day comfort",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31B7DsNN1SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPPNPBXH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPPNPBXH",
     "description": "Vari Ascent Ergonomic Desk Chair, Black/Black is a strong alternative worth comparing directly against the top pick. Cooling mesh design promotes airflow to keep you comfortable and supported during long work sessions, while the modern two-tone finish adds a sleek, professional look to any office or home workspace. Customizable lumbar pillow can be positioned for personalized comfort, supporting the natural curve of your lower back to reduce strain and improve posture throughout your workday.\n\nAgainst Vari Task Chair- Varidesk Comfortable Ergonomic Office Chair with Mesh, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Breathable mesh",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rLBLRhg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXJMLD85?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXJMLD85",
     "description": "Vari Foundation Chair, Black is a strong alternative worth comparing directly against the top pick. Curved mesh backrest with built-in lumbar support promotes healthy posture and reduces lower-back strain during long work hours. Five-point caster base provides strong stability with 360° swivel and smooth gliding across carpet or hard floors, allowing effortless movement between tasks without sacrificing posture or balance.\n\nAgainst Vari Task Chair- Varidesk Comfortable Ergonomic Office Chair with Mesh, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic support with precise fit",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3166moBrVEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHT7X74H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHT7X74H",
     "description": "Vari ComfortFlex Office Chair (Gen 2) is the top-tier pick in this comparison. Dynamic lumbar support - enjoy customized lower back support with adjustable lumbar and backrest features that automatically contour to your body, promoting healthy posture and reducing strain during long work sessions.\n\nAgainst Vari Task Chair- Varidesk Comfortable Ergonomic Office Chair with Mesh, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Dynamic lumbar support - enjoy customized lower back support"
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21R5UJOZzQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GP2Z13NF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GP2Z13NF",
     "description": "Vari Balance Stool, Ergonomic Desk Chair, Black/Cool Grey is a low-cost pick that doesn't skip the essentials. The rounded base encourages gentle rocking, tilting, and pivoting to engage your core, promote circulation, and help reduce fatigue caused by static sitting at traditional office chairs. 5 inch seat, the slim footprint slides easily under desks when not in use, blending seamlessly into home offices, corporate spaces, and collaborative environments.\n\nVari Task Chair- Varidesk Comfortable Ergonomic Office Chair with Mesh is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Active seating to support movement",

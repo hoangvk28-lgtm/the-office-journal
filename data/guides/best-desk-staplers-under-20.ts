@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JZUZdd7HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H998N2DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H998N2DK",
     "description": "YUEYOUMI Funny Teeth Shaped Mini Desktop Office Stapler Novelty Gift is the strongest all-around choice here. Works with standard 24/6 staples; no specialty staples required, you can refill common staple packs from local stationery stores effortlessly. Crafted as a realistic open-mouth denture model; stapling mimics teeth biting down, delivering comedic visual effect every time you staple papers.\n\nSet next to COMFYROOM Desk Accessories with Pen Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Works with standard 24/6 staples; no specialty staples required",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aojZAjJ5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F32KZ3DQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F32KZ3DQ",
     "description": "COMFYROOM Desk Accessories with Pen Holder is a strong alternative worth comparing directly against the top pick. This desk organizer and accessories is well suited to home office, business, school, college dormitory, or anywhere you need to keep supplies organized and readily accessible, it's the best choice for your own use or gift.\n\nAgainst YUEYOUMI Funny Teeth Shaped Mini Desktop Office Stapler Novelty Gift, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Complete set",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31F66OWH6WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3FNFKCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3FNFKCR",
     "description": "Poppin Stapler - The Original Modern Desk Stapler is the premium option here, positioned above the rest on price. This stapler put the poppin brand on the map. The shiny lacquer-like finish is available in multiple colors: white stapler, aqua stapler, dark gray stapler, blush pink stapler, and slate blue stapler.\n\nSet next to YUEYOUMI Funny Teeth Shaped Mini Desktop Office Stapler Novelty Gift, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "The original well-designed stapler",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ly+cOCxuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8NC7822?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8NC7822",
     "description": "Metal Stapler with 830 Staples, Black Stapler, Staplers for Desk is the most affordable pick here that still clears the capability floor for this category. Metal heavy-duty stapler - forged from premium steel for extreme durability, package includes: 1x metal black stapler + 1x830 staples. High-capacity stapling & effortless operation - punches through 30 sheets effortlessly.\n\nWeighing this against YUEYOUMI Funny Teeth Shaped Mini Desktop Office Stapler Novelty Gift, ergonomic grip & anti-slip base - contoured non-slip rubber handle + weighted steel bottom ends up being the detail that matters most for most buyers.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Metal heavy-duty stapler - forged from premium steel for extreme durability",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31f1tNLxRxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2B3ZG1S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2B3ZG1S",
     "description": "Swingline Stapler is a strong alternative worth comparing directly against the top pick. Crafted with a modern look and feel, this easy-to-use stapler consistently delivers high quality stapling. Ideal for use on a desk or any flat surface.\n\nF, a detail worth checking closely before choosing between this and YUEYOUMI Funny Teeth Shaped Mini Desktop Office Stapler Novelty Gift.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Crafted with a modern look and feel",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416fxk4zZMS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0983VYRBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0983VYRBD",
     "description": "Kcgani Wooden Animal Stapler is a strong alternative worth comparing directly against the top pick. The wooden animal stapler is compact, easy to carry and fun, suitable for school, home or office. Handmade wooden mini stapler, not only a good decoration on your desk but also a good present.\n\n4 inches (lxwxh), suitable for 24/6 staples (6 mm high, 12 mm wide), a detail worth checking closely before choosing between this and YUEYOUMI Funny Teeth Shaped Mini Desktop Office Stapler Novelty Gift.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Wooden animal stapler is compact",

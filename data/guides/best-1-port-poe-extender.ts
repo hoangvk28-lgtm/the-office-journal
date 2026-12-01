@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lkTOajMBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8254RZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8254RZ2",
     "description": "3af/at power output, delivered through an IP66-rated waterproof and dustproof housing rated from -20C to 60C for harsh outdoor placement. Its multi-level cascade support reaches a maximum of 1640ft for outdoor IP cameras and high-bandwidth devices.\n\nCompared to the Revotech and Intellinet picks below, this one's specifically stated 2KV lightning and surge protection, combined with broad compatibility claims covering Reolink, Hikvision, Dahua, and UniFi camera brands, gives it a comprehensive feature set at the lowest price in this comparison.\n\nBest for buyers who want full Gigabit speed with 30W power and IP66 outdoor durability at the lowest price in this comparison.",
     "specs": [
       "Gigabit 1000Mbps, 30W IEEE 802.3af/at output",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419F0J-bDwS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XK6YFKC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XK6YFKC",
     "description": "This extender's listing specifically states support for up to 6-piece cascading to reach 700m total distance, a long multi-unit chain for a single-port extender at this price point. Its automatic detection and protection feature safeguards connected PoE equipment from damage due to incorrect installation.\n\n4W at 10/100Mbps speeds rather than Gigabit, a real tradeoff that keeps its price the lowest in this comparison for buyers whose single device doesn't need Gigabit throughput.\n\nBest for buyers who want the lowest price and don't need Gigabit speed for their single connected device.",
     "specs": [
       "1 port, up to 15.4W IEEE 802.3af power",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wOP-jtA-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082M7HTL8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082M7HTL8",
     "description": "This extender's listing specifically states a DIP switch lets you choose between 100m at Gigabit speed or 250m at 10Mbps, and daisy-chaining three units reaches 300m total at Gigabit or 750m total in the reduced-speed Long-Range mode. Its IEC Level 3 ESD protection (6kV contact, 8kV air) plus 2kV surge protection is a detailed electrical safety specification.\n\n4g is specifically designed for reliable indoor deployment without added cooling, operating from 0C to 40C.\n\nBest for buyers who want a switchable speed-versus-distance mode with detailed ESD and surge protection specifications.",
     "specs": [
       "Switchable 100m Gigabit or 250m at 10Mbps via DIP switch",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410hz-ngYXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076CCPRXL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076CCPRXL",
     "description": "This extender's listing specifically states shielded RJ45 connectors that help reduce electromagnetic interference in electrically noisy installations, a build detail not commonly disclosed on competing single-port extenders. Its IP65-rated metal housing, rather than plastic, operates from -40F to 167F and supports daisy-chaining up to four additional units to reach 1640ft.\n\nCompared to the other picks in this comparison, this one's fanless metal construction and shielded connector design target electrically demanding industrial or commercial installations where interference and long-term durability matter more than upfront price.\n\nBest for buyers who want a metal housing with shielded connectors for electrically noisy or demanding installations.",
     "specs": [
       "IP65 metal housing, shielded RJ45 connectors",

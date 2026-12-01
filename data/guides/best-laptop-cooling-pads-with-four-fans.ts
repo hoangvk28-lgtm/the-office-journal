@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51uaAp0-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV",
     "description": "To be transparent upfront, this pad's listing states five total fans, one small center fan flanked by four larger fans on the sides. It is not a genuine four-fan product, but the four large fans do the majority of the cooling work, with the small center fan functioning more as a support unit than an equal fifth fan.\n\nFour large fans provide the primary airflow, closest available match to a four-fan design. On price, it comes in below TECKNET Laptop Cooling Pad, which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "5 fans total: 4 large + 1 small center fan",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "This pad's own listing explicitly confirms three powerful 110mm fans running at a stated 1200 RPM, one fan short of a true four-fan design. We include it here as the closest option below the four-fan mark for buyers who would rather step down than up.\n\nOn the other side, Less total airflow than the 5-fan pick above.",
     "specs": [
       "3 fans, 110mm, 1200 RPM stated",

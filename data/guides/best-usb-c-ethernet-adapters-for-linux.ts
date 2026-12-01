@@ -118,7 +118,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qWnFxWYaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CK9X9Z8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CK9X9Z8",
     "description": "A 1Gbps USB-C to Ethernet adapter with a sleek aluminum exterior and braided nylon cable, at just over half an inch thick and roughly the weight of an AA battery.\n\nBacked by Anker's 18-month warranty and customer service. 0 devices, a straightforward pick when you want a name-brand adapter without extra features.",
     "specs": [
       "1Gbps, USB-C 3.0",
@@ -146,7 +146,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414juUaWOEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077KXY71Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077KXY71Q",
     "description": "A driver-free 1Gbps adapter with a non-slip design for easier plugging, braided nylon cable, and premium aluminum casing for heat dissipation, explicitly designed not to block adjacent USB-C ports.\n\nLists extensive device compatibility including iPhone 15/16 Pro/Max and multiple MacBook generations, but is explicit it does NOT work with Nintendo Switch. Comes with an 18-month warranty and 24/7 customer service.",
     "specs": [
       "1Gbps, driver-free on most OSes",
@@ -174,7 +174,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dlards86L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082K62S48?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082K62S48",
     "description": "1/8, macOS, Chrome OS, Android need no driver; Windows XP/7/Vista and Linux need one) with an aluminum alloy case for heat dissipation and an LED status indicator.\n\nUGREEN explicitly lists compatibility with Nintendo Switch and Steam Deck alongside standard laptops and phones, a notable differentiator since several competitors in this cluster exclude Switch support.",
     "specs": [
       "1Gbps, driver-free on most OSes",
@@ -202,7 +202,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411fuyCdRqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3FM7Z4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3FM7Z4L",
     "description": "2 Gen 2 (10Gbps) port or higher to achieve the full 5Gbps.\n\nSupports USB-C, USB4, Thunderbolt 5, Thunderbolt 4, and Thunderbolt 3 devices, though explicitly does not support Android. Recommends the Realtek RTL8157 driver on older Windows or certain Linux kernels.",
     "specs": [
       "5000Mbps Ethernet, requires USB 3.2 Gen 2+",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WgeE6v2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHXLGC92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHXLGC92",
     "description": "5Gbps adapter with aluminum housing and braided pigtail cable for durability, working out of the box with plug-and-play installation on most systems.\n\n5G Ethernet Controller driver on older operating systems or certain Linux kernels for best speed, and notes it does not support Android devices.",
     "specs": [
       "2.5Gbps Ethernet",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21mcicfhKHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HQBC678?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HQBC678",
     "description": "1/8/7, macOS, Chrome OS, and Linux (Ubuntu), backed by TP-Link's status as a signatory of CISA's Secure-by-Design pledge.\n\nExplicitly lists compatibility with Dell XPS 13/15, Surface Laptop 3, Google Pixelbook, Lenovo ThinkPad X1 Carbon and Yoga models. The foldable design is a genuine space-saver for a laptop bag compared to rigid competitors.",
     "specs": [
       "1Gbps, driver-free including Linux",

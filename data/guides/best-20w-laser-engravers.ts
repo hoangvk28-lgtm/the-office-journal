@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RuPX4PQcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL",
     "description": "Dig into the spec sheet and ATOMSTACK 20W Laser Engraver holds up. Powerful & precise」the atomstack a20 pro v2 laser engraver features an advanced, independently developed motherboard for enhanced power, intelligence, and stability. Easy assembly & safety」the atomstack a20 pro v2 features an integrated linear guide motion structure for quick assembly and high precision, extending the machine's lifespan.\n\nOn top of that, Easy to use」support for multifunctional human-computer interaction via type-c or USB stick enhances versatility. Exceptional service」with a lifespan of up to 10000 hours and low maintenance costs, the atomstack a20 pro v2 is backed by 24/7 customer service and lifetime technical support. A strong contender once you look past the headline spec.",
     "specs": [
       "Powerful & precise」the atomstack a20 pro v2 laser engraver features",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mfoxuHiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD",
     "description": "Longer RAY5 20W Laser Engraver doesn't just check boxes. Longer ray5 20w laser engraver enables faster and more efficient engraving and cutting tasks, saving customers time and costs. 1mm compressed beam laser head and precise rails.\n\n5-inch color touch screen, allowing customers to conveniently monitor engraving progress, adjust engraving speed, and execute other operations. The laser engraving machine is suitable for a wide range of materials such as cutting 25mm wood and 35mm acrylic, cutting 0. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Longer ray5 20w laser engraver enables faster and more efficient engraving",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51y1AOY87PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5NY84KM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5NY84KM",
     "description": "What sold us on LONGER RAY5 20000mW Laser Engraver 130W CNC Cutter is simple.\n\nIt doesn't stop there either. Longer ray5 20000mw laser engraving and cutting machine is configured with a 400*400mm working area and features an upgraded 240mhz esp32 chipset. 5-inch touchscreen allows for quick and convenient monitoring of engraving progress, adjustment of engraving speed, and other operations. That combination alone makes it worth a second look.",
     "specs": [
       "Longer ray5 20000mw laser engraving machine is equipped with a robust",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51f5Pw3VaML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9XTWMZK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9XTWMZK",
     "description": "Woxcker 20W Laser Engraver Enclosure Safety Laser Cutter Class 1 20000 MW doesn't just check boxes. A 20w laser module delivers significant performance upgrades over 10w and 5w models. Smart monitoring: auto-shutdown on 15° tilt detection + emergency stop button.\n\nIt doesn't stop there either. The cover on the laser engrave machine offers several key benefits. 01mm square focus for high-precision engrave. That combination alone makes it worth a second look.",
     "specs": [
       "20w laser module delivers significant performance upgrades over 10w and 5w models",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xym1Xl1kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDWFXKG8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDWFXKG8",
     "description": "Creality Falcon A1 Pro 20W Laser Engraver doesn't just check boxes. Smart touch screen & app control- the creality falcon a1 pro 20w laser engraver machine boasts a sleek, smartphone-style touchscreen for effortless, cable-free operation. 3× faster speed & 8 safety shields- creality a1 pro 20w laser engraver outpaces its peers with speeds up to 600 mm/s, three times faster, delivering batch efficiency to meet most needs.\n\nHD camera & leading autofocus- falcon a1 pro laser engraver machine high-definition camera previews the entire workspace, enabling precise object positioning for flawless cuts and engravings. Pre-assembly & falcon design- the falcon a1 pro 20w laser engraver arrives 80% pre-assembled, requiring only minimal setup to begin creating, ideal for seasoned designers and small businesses alike. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Smart touch screen & app control- the creality falcon a1 pro",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TrSLJvUNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6LNZR5P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6LNZR5P",
     "description": "Dig into the spec sheet and Twotrees TTS-20 Max 20000mW Laser Engraver and Cutter Machine holds up. 5w optical power, forming uniform rectangular tiny spot to deliver clear carving texture. As a practical offline laser engraver, this wood engraving machine supports 3 flexible operation ways, wi-fi wireless transmission, USB wired connection and 4gb TF card offline carving.",
     "specs": [
       "Twotrees tts-20 max desktop laser engraver adopts 450±5nm blue diode laser",
@@ -362,7 +362,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ca8dfQbTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX13G61Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX13G61Z",
     "description": "LASER TREE 20W Laser Engraver & Cutter earns its spot here for one clear reason: 400x800mm large working area for mass productio - adopting an expanded 400x800mm ultra-large working space, this laser engraver outperforms ordinary small engraving machines in processing range. 10000mm/min ultra-high engraving speed - engineered for efficiency, this cnc laser machine reaches a maximum engraving speed of 10000mm/min, significantly reducing processing time.\n\nIt doesn't stop there either. Wide compatibility & user-friendly for beginners - this laser engraving machine is fully compatible with mainstream lightburn and lasergrbl software, supporting windows and mac systems. Multi-material versatile application for daily & commercial use - this all-in-one laser cutter supports engraving and cutting on wood, acrylic, leather, fabric, and cardboard. That combination alone makes it worth a second look.",
     "specs": [
       "400x800mm large working area for mass productio - adopting an expanded",

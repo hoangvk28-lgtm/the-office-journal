@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JHbCBZxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3",
     "description": "Built around the ASM2464PD chip for up to 3600MB/s over USB4/Thunderbolt 3/4 (Thunderbolt 4 cable and device required to hit the full speed), with a double-sided fin design plus a three-dimensional cooling system that UGREEN says delivers several times the heat dissipation of standard enclosures, entirely fanless.\n\nSupports 2230/2242/2260/2280 NVMe SSDs up to 8TB, but not SSDs with a pre-installed heatsink or SATA NGFF/MSATA drives. UGREEN notes some thicker SSDs may need a thinner thermal pad swapped in to fit properly.\n\nFanless double-sided fin design avoids fan noise entirely. On price, it comes in below ACASIS TBU405 Pro 40Gbps NVMe Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Some thicker SSDs need a thinner thermal pad swap to fit.",
     "specs": [
       "40Gbps via ASM2464PD, USB4/TB3/TB4",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yCHYDUiqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7",
     "description": "Built around the Intel JHL7440 certified chip for true USB4/Thunderbolt 4/3 compatibility with a dual-chip design, plus an integrated cooling fan and precision heat-dissipation holes to prevent thermal throttling under sustained load.\n\nACASIS tested read/write speeds up to 2,805/2,734 MB/s using a Samsung 980 Pro on a MacBook, and it supports 2230/2242/2260/2280 sizes for M1/M2/M3 Mac and PC hosts. Its compact, travel-friendly form factor targets pro users needing a genuine Thunderbolt-certified enclosure, not just a compatible one.\n\nOn the other side, Fan adds some operating noise.",
     "specs": [
       "40Gbps via Intel JHL7440, USB4/TB3/TB4",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NrjkgBHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS",
     "description": "Rated up to 3,900MB/s over USB4 or 2,700MB/s over Thunderbolt 3/4, with backward compatibility down to USB-C 20/10/5Gbps ports.\n\nUnlike Sabrent's fanless 10Gbps model, this one adds an integrated active cooling fan to sustain performance during large transfers. Optimized for PCIe Gen4 x4 SSDs like Sabrent's own Rocket 4 Plus line, works on both Windows and macOS with no drivers.\n\nOn the other side, Fan adds some operating noise versus fanless competitors.",
     "specs": [
       "Up to 3,900MB/s USB4 / 2,700MB/s TB3-4",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4163oKenw5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLV3D3H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLV3D3H6",
     "description": "Adds UGREEN's PWM turbo high-speed fan on top of the same triple heat-dissipation approach (aluminum casing, silicone thermal pad) used in its fanless model, automatically adjusting fan speed to maintain temperature while staying relatively quiet.\n\nThe real tradeoff against that pick: 4TB capacity ceiling versus 8TB competitors.",
     "specs": [
       "40Gbps via ASM2464PD, active PWM fan",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XjivlyqZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQD5ZSD3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQD5ZSD3",
     "description": "Rated up to 3,800MB/s over Thunderbolt 4, built with an aircraft-grade aluminum body, heat dissipation groove, and thermal pads for sustained cooling.\n\nLexar backs it with a 2-year limited warranty and says all Lexar products undergo extensive testing in the Lexar Quality Labs. Tool-free installation gets you running quickly, aimed at MacBook and Mac mini expansion.\n\nOn the other side, Higher price than several comparable 40Gbps competitors.",
     "specs": [
       "Up to 3,800MB/s, Thunderbolt 4 compatible",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3181Im0e4IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FV1PNJ5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FV1PNJ5B",
     "description": "2 NVMe SSDs in 2230-2280 sizes, rated up to 3,187MB/s over the 40Gbps interface. The built-in fan and vent design support up to 4 hours of sustained full-speed operation.\n\nFeatures a transparent back plate showing internal components, and the compact RNE-01 form factor is built to fit in a pocket or bag for mobile professionals. Works across macOS and Windows, supports drives up to 8TB.\n\nOn the other side, Speed varies notably by host system and SSD per Rosewill's own disclaimer.",
     "specs": [
       "Up to 3,187MB/s via ASM2464PD",

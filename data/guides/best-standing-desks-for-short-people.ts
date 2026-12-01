@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 19 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-standing-desks-for-short-people/ergear-low-height-kids.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDDH14P5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDDH14P5",
     "description": "ErGear designed this desk with a lower starting height than standard adult standing desks, which makes it the best fit in this guide for shorter adults or anyone under about 5'2\" who finds typical desks bottom out too high even at their lowest setting. The 35x20 inch top is compact, suited to a laptop or a single small monitor.\n\nThe review count here is still small since this is a newer listing, so weigh the low-height advantage against a shorter track record than the more established picks below. It's electric with height memory, not a manual crank.",
     "specs": [
       "35x20 in top",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,226 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-standing-desks-for-short-people/huanuo-32-small-electric.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9X3FDYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9X3FDYY",
     "description": "HUANUO's 32-inch desk combines a compact top with 4 memory height presets, which matters if you share the desk with a taller household member since you can save your ideal low setting and switch back to it instantly. The price is low relative to its feature set.\n\nAt 32 inches wide it fits tight bedrooms or dorm corners without dominating the room, though it limits you to a laptop and maybe one small monitor. Strong review volume backs up its reliability at this price.",
     "specs": [
       "32 in wide",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 4,345 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-standing-desks-for-short-people/topsky-dual-motor-frame.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08C2LC3H2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08C2LC3H2",
     "description": "5 inches, and dual motors keep the lift even at low heights where single-motor desks can feel less stable. Since you supply the desktop, you can choose a thinner top to shave a bit more off the effective minimum sitting height.\n\nBuying frame-only means an extra purchase and assembly step for the desktop, and you'll want to measure the frame's minimum height with your chosen desktop thickness added on top before assuming it reaches low enough for you.",
     "specs": [
       "Frame only",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 311 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-standing-desks-for-short-people/flexispot-e6-standard.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVQMQMY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVQMQMY2",
     "description": "FLEXISPOT's E6 uses a 3-stage dual-motor frame, which typically reaches a lower minimum height than 2-stage frames because the extra telescoping stage lets the columns nest more compactly. This matters directly for short users, since a lower minimum height means less risk of the desk bottoming out above a comfortable sitting position.\n\nAt 55x28 inches it fits a dual-monitor setup comfortably, larger than the compact picks above. It holds up to 220 lbs and includes memory presets, useful if the desk is shared.",
     "specs": [
       "55x28 in top",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 763 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-standing-desks-for-short-people/flexispot-e6-bamboo.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DYF1SRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DYF1SRQ",
     "description": "This is the bamboo-top version of the E6 above, with the same 3-stage dual-motor frame that reaches a lower minimum height than standard 2-stage desks. Solid bamboo adds a warmer look and slightly more rigidity than the laminate desktop on the standard E6.\n\nThe bamboo desktop is a bit thicker than laminate, which can add a small amount to the effective sitting height compared to a thin desktop on a frame-only build. It carries the same 220 lb capacity and memory presets as the standard E6.",
     "specs": [
       "55x28 in bamboo top",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,899 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-standing-desks-for-short-people/qzmdsm-rolling-desk.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVR3RKLZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVR3RKLZ",
     "description": "This manually adjustable rolling desk is the lowest-cost option here and rolls on wheels for easy repositioning, useful in a small shared space. Manual height adjustment means no motor to reach a minimum height, and the range on compact manual desks like this often sits lower than electric competitors.\n\nBecause adjustment is manual rather than push-button, switching height between users takes more effort than an electric desk with memory presets. It includes storage shelves, adding function beyond just a work surface.",
     "specs": [
       "32 in top",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from 61 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-standing-desks-for-short-people/aconcept-desk-converter.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C9LBN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C9LBN5",
     "description": "Rather than replacing your desk, this converter sits on top of an existing low desk and lifts a monitor or laptop for standing use, which sidesteps the minimum-height problem entirely since your existing desk sets the base height. It's manually adjustable and extra-slim to fit a compact desk surface.\n\nBecause it sits on top of your current desk, the combined resting height when lowered depends on your desk's own height, so this only works well if your existing desk is already at a comfortable seated height for you.\n\nSidesteps the minimum-height frame problem.",
     "specs": [
       "24x14 in platform",
@@ -399,7 +399,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 7,239 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-standing-desks-for-short-people/techni-mobili-laptop-cart.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003M96GY0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003M96GY0",
     "description": "This rolling cart is the lowest-priced pick here and a strong option for laptop-only setups, with adjustable height and casters for moving it between rooms. Its compact 22x16 inch top isn't meant for a full multi-monitor setup, but for a short user who just needs a laptop station that adjusts low enough, it's an easy budget entry point.\n\nWith the highest review count in this guide, it's a well-proven choice, though the narrow top and lack of memory presets mean it's best suited to single-device use rather than a full workstation.",
     "specs": [
       "22x16 in top",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ItHiucHrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6",
     "description": "INCHOR Cord Organizer for Desk is the top pick in this comparison. Our cord organizer are super useful for organizing cables. This phone cord holder for desk comes with a strong 3m adhesive pad that can adhere to any smooth and clean surfaces at home or office, such as glass, plastic, metal or wood tables, desks and walls.\n\n26 inch (6mm) ends up being the detail that matters most for most buyers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Cable holder for car",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413weznVvWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BB4YXHW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BB4YXHW",
     "description": "Smartish Magnetic Cord Holder is the premium option here, positioned above the rest on price. A premium desktop cable and cord organizer that keeps up to 5 cables parked, visible, and exactly where you left them. A powerful internal magnet locks onto cables instantly, while the weighted core and non-slip rubber base keep the cable wrangler firmly planted.\n\nSkip the glue, tape, and residue, which is the main thing that distinguishes this pick from INCHOR Cord Organizer for Desk.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Premium desktop cable and cord organizer that keeps up to 5 cables",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mIA-ea8ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BF3522NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BF3522NV",
     "description": "Desktop Cable Organizer is a strong alternative worth comparing directly against the top pick. Say goodbye to frustration from searching for cables under your desk or behind your nightstand! The envisioned cable organizer is one-of-a-kind, holding a patent for its special design.\n\nINCHOR Cord Organizer for Desk lands in a similar spot overall, but the deciding factor between the two is our cable organizer is manufactured using high-quality, non-toxic fda grade silicone!.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Envisioned cable organizer",

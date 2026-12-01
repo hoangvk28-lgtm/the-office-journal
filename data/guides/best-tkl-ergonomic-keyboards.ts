@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 7,992 Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "On price, it's actually priced above Perixx PERIBOARD-512B Wired Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Larger footprint than the most compact TKL alternatives due to the split design.",
     "specs": [
       "TKL with full navigation cluster retained",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 9,553 Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "On the other side, Not as premium a build as the top pick's ecosystem support.",
     "specs": [
       "TKL split design with navigation cluster",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,585 Amazon ratings",
     "reviews": "2,585 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tJtjMmKCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FTNMT84?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FTNMT84",
     "description": "The highest average rating in this guide, explicitly marketed as a TKL compact form factor for gaming, verify this retains a functional navigation cluster since gaming-focused TKL designs sometimes prioritize compactness in ways that compress or remove dedicated navigation keys.\n\nOn the other side, No numeric entry at all.",
     "specs": [
       "TKL compact form factor, gaming-focused",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,047 Amazon ratings",
     "reviews": "1,047 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31hUfgJWI9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z7J4KV3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z7J4KV3",
     "description": "A mechanical TKL design tied with the top rating in this guide, appropriate for a buyer wanting real mechanical switch feedback in a tenkeyless footprint without the compromise of a membrane-based compact keyboard.\n\nThe real tradeoff against that pick: No split or tenting ergonomic features.\n\nOn the other side, Gaming-oriented styling may not suit every office aesthetic.",
     "specs": [
       "Genuine mechanical switches, TKL layout",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 677 Amazon ratings",
     "reviews": "677 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31JeP36QFCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N9CPX34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N9CPX34",
     "description": "The lowest price in this guide from an established keyboard brand, explicitly marketed as 'without number pad, compact TKL,' a straightforward, honestly labeled option for a buyer wanting the simplest, most affordable TKL entry point.\n\nOn the other side, No numeric entry at all, unsuitable for heavy data entry work.",
     "specs": [
       "Explicitly labeled TKL, no number pad",

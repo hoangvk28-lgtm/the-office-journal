@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gTrjiY-bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HCLL7FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HCLL7FY",
     "description": "Santa Fe Compact70 Dehumidifier is the top pick in this comparison. Auto restart allows the dehumidifier to automatically restart after a power outage.\n\nSanta Fe Compact70 Complete Crawl Space Kit covers similar ground, though engineered for low temperature operation and the air flow issues that crawl spaces present is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Auto restart allows the dehumidifier to automatically restart after",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d-ftB7VML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014FV14UO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014FV14UO",
     "description": "Santa Fe Compact70 Complete Crawl Space Kit is a strong alternative worth comparing directly against the top pick. Two-stage air filtration - merv 13.\n\nHeld up against Santa Fe Compact70 Dehumidifier, both cover the basics equally well, what actually separates them is low operating oemperature down to 49 degrees f.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Simple dial humidity control",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KvHLj8UZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS2VPWL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS2VPWL3",
     "description": "Santa Fe UltraMD33 Dehumidifier is a strong alternative worth comparing directly against the top pick. The ultra series md33 is the first true in-wall dehumidifier designed to drain directly into a hub-drain or plumbing line making it truly a hands-off dehumidification system. Energy efficient and runs independent of the HVAC system, removing up to 33 pints of water a day.\n\nWeighing this against Santa Fe Compact70 Dehumidifier, sized for up to 1,200 square feet, the ultramd33 is the well suited solution to control moisture in multi-family applications and features a digital RH control behind a tamper-proof cover ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Ultra series md33 is the first true in-wall dehumidifier",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413jPXPMe9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV4N7HQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV4N7HQL",
     "description": "Ventilating Dehumidifier by Santa Fe is the priciest pick in this lineup. Eliminates up to 100 pints of moisture daily in AHAM conditions (80°f, 60% RH) to safeguard your home from mold, rot, and moisture damage. An 8-inch port mixes indoor pollutants with outdoor air, aiding compliance with ASHRAE ventilation standards without additional equipment.\n\nWeighing this against Santa Fe Compact70 Dehumidifier, equipped with merv-13 filtration ends up being the detail that matters most for most buyers.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "High moisture removal",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3143biKmzqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRWFC4BN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRWFC4BN",
     "description": "Santa Fe Ultra70 Dehumidifier is a strong alternative worth comparing directly against the top pick. The santa fe ultra70 is the first compact, high-efficiency, whole house ventilating dehumidifier designed to fit in tight, low-clearance applications. The unit removes up to 70 pints per day, is exceeds department of energy standards and provides effective air filtration (merv-13).\n\nThe santa fe ultra70 it ideal for a small home, condo, or apartment - basements, crawl spaces, garages, home theatres, workshos, exercise rooms, commercial, which is the main thing that distinguishes this pick from Santa Fe Compact70 Dehumidifier.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Santa fe ultra70 is the first compact, high-efficiency, whole",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h2rgbsCOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGYBZN35?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGYBZN35",
     "description": "Airzentti 155 Pint Commercial Dehumidifier with Pump and Drain is a strong alternative worth comparing directly against the top pick. 5m) power cord, 6-inch (150mm) air duct collar diamater. This energy efficient dehumidifier is energy star certified and tuv compliant.\n\nSet next to Santa Fe Compact70 Dehumidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Commercial grade dehumidifier",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fifa7ocZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKNNXJWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKNNXJWL",
     "description": "Santa Fe Advance DRY110 Dehumidifier is a strong alternative worth comparing directly against the top pick. Ducting options - auto restart -dew point cut-out - patented efficiency capacity coil optimization - molded base.\n\nSet next to Santa Fe Compact70 Dehumidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Ducting options - auto restart -dew point cut-out"
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PVrmTchaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF",
     "description": "Ft Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D is the most affordable pick here that still clears the capability floor for this category. Don't fall for competitors' word games. 80 pint/day in the humid mid-summer (95°f, 95%RH); 56 pint/day in the warm, damp basement (86°f, 80%RH)!\n\nSanta Fe Compact70 Dehumidifier covers similar ground, though breaking industry barriers, one of the first brands to achieve energy star most efficient 2025 is what tips the choice one way or the other.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Don't fall for competitors' word games",

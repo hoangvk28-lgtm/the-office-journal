@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 16,380 Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S",
     "description": "On price, it comes in below Samsung T7 Shield Portable SSD 2TB, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Higher price than the standard non-Shield T7 variant.",
     "specs": [
       "Rated IP65 protection (disclosed, not vague 'waterproof')",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 16,380 Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLHR4JC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLHR4JC",
     "description": "The same proven Shield design and rated IP65 protection as the 1TB variant, doubled to 2TB for buyers needing more capacity in the field.\n\nOn the other side, Salt water exposure may still affect the external connector over time.",
     "specs": [
       "Rated IP65 protection",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 91,365 Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "On the other side, No rated submersion depth/duration for actual dunking scenarios.",
     "specs": [
       "Rated IP65 water and dust resistance",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 91,365 Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLK38TR9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLK38TR9",
     "description": "The real tradeoff against that pick: Highest price in this guide by a significant margin.\n\nOn the other side, Overkill capacity for most casual buyers.",
     "specs": [
       "Rated IP65 water and dust resistance",

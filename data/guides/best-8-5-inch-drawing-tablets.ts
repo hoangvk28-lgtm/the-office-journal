@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QUDvbQX0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF",
     "description": "Wacom's EMR battery-free pen technology is the industry benchmark other brands still get measured against, and the wired Intuos Small delivers that pen-on-paper feel without needing to charge a stylus. Every purchase includes real creative software and access to Wacom's online training, a genuine value-add most budget tablets skip entirely.\n\nAs a screenless pen tablet, it maps to your existing monitor rather than adding a second display, keeping the setup simple and the price low. Wacom backs it with over 40 years in the category, which shows up in driver maturity and long-term software compatibility.",
     "specs": [
       "Wired USB, EMR battery-free pen",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aC6dHK-oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079J2FSQ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079J2FSQ7",
     "description": "This shares the Small Intuos's EMR battery-free pen technology with the wired version, but adds genuine Bluetooth wireless connectivity alongside the USB-A cable option. That means drawing at a desk, on a sofa, or in a classroom without a tether.\n\nSoftware and training are included with every registered purchase, matching Wacom's standard Intuos value proposition. Wacom's four-decade track record in the category shows up in driver stability that newer brands still work to match.",
     "specs": [
       "Bluetooth or wired USB-A connection",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cr5QigdUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078YR2MTF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078YR2MTF",
     "description": "At just 2mm thick, the StarG640 is one of the slimmest entry tablets available, built for portability over a large working area. The battery-free PN01 stylus needs no charging, and Chromebook support specifically covers Google Jamboard, Google Keep, and Google Canvas workflows.\n\nThis is a mouse-replacement tablet more than a professional illustration device, aimed at e-signatures, remote work, and light sketching rather than detailed digital art. It works across Word, PowerPoint, OneNote, and Zoom for annotation and note-taking use cases.",
     "specs": [
       "6x4in area, 2mm thick",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sMcj4bvoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BA6XQI0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BA6XQI0",
     "description": "This ultra-thin 4x3 inch tablet is purpose-built for OSU gameplay specifically, requiring no driver install for that use case, while still handling drawing, signatures, and sketching. At just 2mm thick, the PN01 battery-free stylus delivers 8192 pressure levels at a 266 RPS report rate.\n\nBoth right- and left-hand modes are supported through easy driver access, and Mac compatibility works via the micro USB-to-USB-An interface (an OTG adapter may be needed for Mac systems without USB-A). The box includes ten replacement nibs and a pen clipper alongside the stylus.",
     "specs": [
       "4x3in area, 2mm thick",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ftda2RbBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCRQ6QJ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCRQ6QJ2",
     "description": "A distinct mode-selection knob switches between Mobile, Tablet, Chromebook, and Custom presets, working out of the box in mobile phone mode with no setup required when connecting to a computer. The S01 battery-free pen uses short-stroke hard pen technology for precision without wobble.\n\nSide buttons instantly toggle between drawing and erasing modes, and 8192 pressure levels with plus-or-minus 60 degrees of tilt deliver a genuine pen-on-paper feel across Windows, Mac, Android, and Chrome OS.",
     "specs": [
       "7.2x4.5in area, 8192 pressure",

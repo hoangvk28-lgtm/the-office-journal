@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4162XjhRcVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DMZ17VB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DMZ17VB",
     "description": "This injector's listing specifically states power is on all the time with no autonegotiation, the defining trait of true passive PoE, and names direct compatibility with Ubiquiti, UniFi, Mikrotik, Tranzeo, and Aircam equipment. Its 24V 24W 1 Amp power supply delivers over 328 feet of Cat5/5e/6/7 cable.\n\nCompared to the cheaper basic pick below, this one's explicit multi-brand compatibility list gives more confidence when replacing an original manufacturer adapter for a specific access point or radio.\n\nBest for buyers replacing an original Ubiquiti, Mikrotik, or Tranzeo passive PoE adapter with a confirmed-compatible third-party unit.",
     "specs": [
       "24V 24W 1A, always-on passive PoE",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312OLJQuubL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRVT4M45?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRVT4M45",
     "description": "This injector's listing specifically states it accepts a 12-60V DC input, including from a solar or battery source, and regulates that down to a stable 24V passive PoE output, a different design purpose from a standard AC-powered injector. Its Gigabit data rate and diode isolation between the RJ45 power input and DC power input protect connected equipment.\n\nCompared to the two basic passive picks above and below, this one specifically serves remote infrastructure applications like point-to-point radios, solar CCTV, and RV solar setups where AC power isn't available at all.\n\nBest for buyers powering remote point-to-point radios or solar-powered installations with a variable 12-60V DC source rather than standard AC power.",
     "specs": [
       "24V passive PoE from 12-60V DC input",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31thd82e3RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBR1ML12?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBR1ML12",
     "description": "This injector's listing specifically states Gigabit input and output ports supporting 10/100/1000Mbps, the only standard AC-powered 24V passive injector in this comparison offering Gigabit rather than 100Mbps speed. Its stated protections include over voltage, over current, and short circuit protection.\n\nCompared to the two basic 100Mbps picks above, this one's Gigabit speed suits a higher-bandwidth 24V device, while its 15W power budget is lower than the 24W or 30W the other picks offer.\n\nBest for buyers with a Gigabit-capable 24V passive PoE device that doesn't need more than 15W of power.",
     "specs": [
       "24V 15W, Gigabit input/output",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Etju6FL-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NRGR7DC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NRGR7DC",
     "description": "This injector's listing specifically states it's a direct replacement for the Ubiquiti POE-25-5W, POE-24-12W, and POE-24-24W passive adapters at the lowest price in this comparison. 3af/at PoE devices helps prevent a real compatibility mismatch before purchase.\n\nCompared to the pricier picks above, this one delivers the same core 24V 24W passive PoE function for a basic single Ubiquiti or compatible device at the lowest cost in this comparison.\n\nBest for buyers who need a low-cost direct replacement for an original Ubiquiti 24V passive PoE adapter.",
     "specs": [
       "24V 24W, 100Mbps passive PoE",

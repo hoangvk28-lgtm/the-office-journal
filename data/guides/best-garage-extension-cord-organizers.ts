@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4164flstjsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLM7XH8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLM7XH8",
     "description": "VELCRO Brand Easy Hang Extension Cord Organizer Holder is the top pick in this comparison. Designed specifically for large extension cords, these heavy duty straps are the well suited garage wall organizer, replaces power cord reel 100 ft. Holds 100 pounds of weight and easily wraps a 100ft extension cord; well suited substitute for extension cord reel 100 ft.\n\nWowangce 6 Pack Adjustable Extension Cord Holder Straps, Black is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Extension cord holder organizer",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T3VJgM6gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQRK59K3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQRK59K3",
     "description": "Wowangce 6 Pack Adjustable Extension Cord Holder Straps, Black is the most affordable pick here that still clears the capability floor for this category. Made out of nylon and plastic, the storage strap heavy duty is designed to withstand heavy duty and prolonged use; the added strength ensures that your items remain secure. Each extension cord organizer features a triangular clip that fastens tightly and securely; this feature further extends the longevity of the straps, keeping your storage area neat and tidy.\n\nAgainst VELCRO Brand Easy Hang Extension Cord Organizer Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Substantial quantity for multiple uses",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513-9bvzgGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LZMSCVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LZMSCVR",
     "description": "8 Pack Heavy Duty Large 13-inch Extension Cord Storage Extendable Cable Ties is a strong alternative worth comparing directly against the top pick. A convenient and simple solution with our cable storage strap for organizing extension cable, hoses, rope, and more in the garage, shed storage, workstation, warehouse, home, camper, vehicle, RV, or boat. Made with industrial-grade polypropylene and nylon.\n\nEach unit measure at 5 1/2 inches in length, 2 inches in width, and 1/4 inches in height, which is the main thing that distinguishes this pick from VELCRO Brand Easy Hang Extension Cord Organizer Holder.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Convenient and simple solution with our cable storage strap for organizing extension cable",

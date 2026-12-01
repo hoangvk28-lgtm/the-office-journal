@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lIYtF6OHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCXFP9L8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCXFP9L8",
     "description": "Spiral Cable Wrap Sleeve 3/8\"(10mm) x 24 Ft Cord Organizer for Computer Wires is our overall pick in this lineup. Made from high-quality, flexible polyethylene (pe), this sleeve is built to last. Tame your cable chaos in seconds!\n\nThe gap between this and 100ft - 1/2 inch PET Expandable Braided Sleeving, BlackRed, Alex Tech Braided isn't in the essentials, it shows up in just secure one end, spiral clockwise, and relax!.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Made from high-quality",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MbdQib6HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074GP12FX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074GP12FX",
     "description": "100ft - 1/2 inch PET Expandable Braided Sleeving, BlackRed, Alex Tech Braided is the top-tier pick in this comparison. Our cable sleeving protects and prolongs the life of wires.\n\nAgainst Spiral Cable Wrap Sleeve 3/8\"(10mm) x 24 Ft Cord Organizer for Computer Wires, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/2\"",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hw2WxuaJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8Q6PHFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8Q6PHFS",
     "description": "25ft PET Expandable Braided Cable Sleeve 3/8inch(10mm) Pet Braided Cable Sleeve is a strong alternative worth comparing directly against the top pick. The pet braided sleeve mesh is made of pet material, which is easy to bend and can be loosened or tightened, with good elasticity and wear resist. The pet braided sleeve has good stretchability, elasticity, and is easy to bend.\n\nThe gap between this and Spiral Cable Wrap Sleeve 3/8\"(10mm) x 24 Ft Cord Organizer for Computer Wires isn't in the essentials, it shows up in you will receive a 25ft long size 3/8 inch \"(10mm) pet expandable braided cable sleeve.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Pet material",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qukdpQ+3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QMCKW8Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QMCKW8Y",
     "description": "33ft PET Expandable Braid Cable Sleeving 10mm Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. With our top quality cable organizer, you can easily keep the cords organizerd, it will no more messy cables at home and office; and it can also protect your wires from a chewing-like pet.\n\nSet next to Spiral Cable Wrap Sleeve 3/8\"(10mm) x 24 Ft Cord Organizer for Computer Wires, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Length ( approx.): 10m/32.8ft ; flat width: 10mm/0.39\"",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables. Our cable organizer keeps the cords organized with no more messy cables in your home and office.\n\nSpiral Cable Wrap Sleeve 3/8\"(10mm) x 24 Ft Cord Organizer for Computer Wires is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Cord protector keeps cat from chewing cables",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51b-AJ2uQ2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QMBLPRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QMBLPRY",
     "description": "33ft PET Expandable Braid Cable Sleeving 10mm Cable Cord Management Sleeve is a strong alternative worth comparing directly against the top pick. With our top quality cable organizer, you can easily keep the cords organizerd, it will no more messy cables at home and office; and it can also protect your wires from a chewing-like pet.\n\nSpiral Cable Wrap Sleeve 3/8\"(10mm) x 24 Ft Cord Organizer for Computer Wires is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Length ( approx.): 10m/32.8ft ; flat width: 10mm/0.39\"",

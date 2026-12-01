@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413vrLzk5eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZC5W7BK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZC5W7BK",
     "description": "JOY worker Standing Desk Converter is the top pick in this comparison. 7\" top tier, providing ample room for up to dual monitors set up. The riser comes with almost everything assembled.\n\n4lbs on the lower tier.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Wide 31.5\" x 15.7\" top tier",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Z4mzo+NKS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B",
     "description": "FITUEYES Height Adjustable Standing Desk 32” Wide Sit to Stand Converter is a strong alternative worth comparing directly against the top pick. 7” providing plenty of space for single monitor, dual monitor, and laptop + computer monitor setups. Go from sitting to standing in one easy smooth motion with dual gas spring force.\n\nAgainst JOY worker Standing Desk Converter, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: adjustable workstation allows you to find that needed healthy balance between sitting and standing up throughout the day.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The top surface measures 31.5” x 15.7” providing plenty of space",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KtJwtMsYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8JS4L73?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8JS4L73",
     "description": "6 Inch Black is the most affordable pick here that still clears the capability floor for this price tier. Non-slip base paired with a heavy-duty scissor-lift mechanism ensures stability and longevity, providing reliable support for your laptop, keyboard, and mouse.\n\nIt sits close to JOY worker Standing Desk Converter on paper, so the real decision comes down to a specific detail rather than a big capability gap: manual lift rod design operates exceptionally smoothly, effortlessly switching between seated (fits standard desk height) and standing(ergonomic comfort height) positions.\n\nChoose this if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "13.3 x 23.6-inch desktop dimensions",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41azPSHnDnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4FN3SNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4FN3SNT",
     "description": "6 Inch Black is a strong alternative worth comparing directly against the top pick. 3” desktop provides plenty of space for your monitor, laptop, keyboard and other office essentials. This standing desk converter can easily adjust the height.\n\nAgainst JOY worker Standing Desk Converter, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: this is a manually operated elevated standing desk converter.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The 23.6“ x 13.3” desktop provides plenty of space for your",

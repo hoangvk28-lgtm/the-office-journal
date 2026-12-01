@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ntQSLkfRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N",
     "description": "Alienware 34 240Hz QD-OLED Curved Gaming Monitor is the top pick in this comparison. Our expansive 34\" qd-oled monitor delivers seamless speed, and super smooth motion with intuitive function and connectivity. Evolve your field of view with wqhd and an 1800r curve, combined with qd-oled's color range and clarity that easily immerses you in any world.\n\nSet next to Samsung 57\" Odyssey Neo G9 (G95NC) Dual 4K UHD 1000R Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultrawide immersion for elite gameplay",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uFdbyaFkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDQM55C9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDQM55C9",
     "description": "Samsung 57\" Odyssey Neo G9 (G95NC) Dual 4K UHD 1000R Curved Gaming Monitor is the priciest pick in this lineup. 57\" Duhd resolution brings you a display as wide as 2 uhd monitors with incredibly detailed, pin-sharp images and a wide field of view; see more of the action and play with conviction, knowing you won't miss a thing. Experience the next level of heart-pounding gaming with even more intensity as the vivid scenes wrap around you.\n\nAgainst Alienware 34 240Hz QD-OLED Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "World's 1st dual uhd monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FKreRsUeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXZY18SB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXZY18SB",
     "description": "INNOCN 49\" Curved Monitor Ultrawide Gaming 5K2K 120Hz 32:9 QHD 5120 x 1440P is a strong alternative worth comparing directly against the top pick. 1800R curvature results in less eye fatigue; the curved screen allows content to be viewed at a glance while proven to limit eye strain compared to flat monitors. Equipped pip / pbp split screen technology which allowing you to configure your monitor to show content from two separate input sources.\n\nAlienware 34 240Hz QD-OLED Curved Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "49 Inch gaming monitor curved ultrawide",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414ZncCtM8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQSX3QDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQSX3QDL",
     "description": "ZZA 34 Inch Ultrawide Curved Monitor Built in Speakers 4K Gaming Computer is a low-cost pick that doesn't skip the essentials. 34-Inch ultra-wide curved monitor with 3800r curvature and wqhd 3440x1440 resolution delivers stunning visuals and an expansive viewing experience for gaming and productivity. 100Hz refresh rate ensures fluid motion and reduced screen tearing, providing a competitive edge in fast-paced gaming scenarios.\n\nAgainst Alienware 34 240Hz QD-OLED Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive curved display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41um0FZCuPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZL719V1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZL719V1",
     "description": "Alienware 34 Curved Gaming Monitor, AW3425DWM is a strong alternative worth comparing directly against the top pick. Bring virtual worlds to life with wqhd quality: explore your games' vast, detailed landscapes with wqhd resolution and fluid, responsive visuals in an iconically designed ultrawide gaming monitor. Whether you’re exploring open worlds or completing challenges, you’ll never miss a detail thanks to wqhd resolution and a 34” ultrawide panel with a 1500r curve.\n\nSet next to Alienware 34 240Hz QD-OLED Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Bring virtual worlds to life with wqhd quality",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oTaXgx2fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN",
     "description": "Dell 34 Monitor S3425DW is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nSet next to Alienware 34 240Hz QD-OLED Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",

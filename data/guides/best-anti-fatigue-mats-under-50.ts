@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517mM+eEdTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X2RP4DG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X2RP4DG",
     "description": "FEATOL Anti Fatigue Mat for Standing Desk & Kitchen Floor is our overall pick in this lineup. This anti fatigue mat standing desk office is effective in reducing stress and pressure on feet, knees and lower back over long standing periods. Unique 9/10\" cushion thickness of the standing mat for exceptional comfort and relief from fatigue.\n\nAgainst Kitchen Mat Cushioned Anti Fatigue Rug Standing and Comfort Floor Mats, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Anti fatigue standing desk mat",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pd+BV0uDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CYDRFWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CYDRFWQ",
     "description": "Kitchen Mat Cushioned Anti Fatigue Rug Standing and Comfort Floor Mats is the best-value option in this roundup, priced lowest without a real capability gap. The diamond-shaped design on the bottom of anti fatigue mats keeps the mat in place and prevents slippage; the bevel edge reduces the risk of tripping on the mat. The surface material of the kitchen mats is made to deter dust and debris and the water resistant material is easy to clean; simply wipe with a wet cloth, vacuum or sweep to keep clean.\n\nSet next to FEATOL Anti Fatigue Mat for Standing Desk & Kitchen Floor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Comfort and quality",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417Pv96VCvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0797Q5HL7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0797Q5HL7",
     "description": "ComfiLife Anti Fatigue Floor Mat, 3/4 Inch Thick Kitchen Mats for Floor is a strong alternative worth comparing directly against the top pick. Comfilife kitchen mats for floor enhance comfort while standing. The comfilife cushioned mat core is made of 3/4 thick, high-density memory foam that reduce discomfort on feet, knees, legs, and back while standing for an extended period.\n\nAgainst FEATOL Anti Fatigue Mat for Standing Desk & Kitchen Floor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Exceptional comfort anti fatigue mat",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YKHOASGrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08721VQK3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08721VQK3",
     "description": "Ergohead Anti Fatigue Kitchen Floor Mat Comfort Standing Mat is a strong alternative worth comparing directly against the top pick. The massage points are designed to help you promote blood circulation and muscle movement, allowing you to work more comfortably while standing. The ergohead standing desk mat has an ergonomically designed handle that fits perfectly in your fingers, making it easy to carry and easy to store.\n\nFEATOL Anti Fatigue Mat for Standing Desk & Kitchen Floor covers similar ground, though our standing desk mat is designed with comfort in mind is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Massage points",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ImXq0jpXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00V3TO9EK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00V3TO9EK",
     "description": "The Standing Desk Mat is the premium option here, positioned above the rest on price. If you have a standing desk, you need a standing desk mat. Topo is the first ever mat designed specifically for standing desks.\n\nSide by side with FEATOL Anti Fatigue Mat for Standing Desk & Kitchen Floor, the real difference worth noting is with topo, you’ll move more while you stand, without even thinking about it.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "If you have a standing desk",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IXRHLuOgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N8YE3VI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N8YE3VI",
     "description": "Standing Desk Mat is a strong alternative worth comparing directly against the top pick. Just put your topo mat on the floor in front of your desk and step on. You can reposition topo with just one foot, unlike flat anti-fatigue mats designed for kitchens.\n\nWeighing this against FEATOL Anti Fatigue Mat for Standing Desk & Kitchen Floor, over half a million units sold and the reviews don’t lie ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Just put your topo mat on the floor in front of your desk and step",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419Yl-oEBWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZS4PRJH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZS4PRJH",
     "description": "4/5 Inch Thick Kitchen Mat is a strong alternative worth comparing directly against the top pick. The surface of our kitchen mat is waterproof and stain resistant; if liquid is accidentally dripped on the mat, just wipe it clean with a damp cloth and use any common household cleaner to wipe away the dirt.\n\nAgainst FEATOL Anti Fatigue Mat for Standing Desk & Kitchen Floor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Comfort support",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DwEDE4miL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B872VF1C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B872VF1C",
     "description": "4/5 Inch Thick Kitchen Mats for Floor is a strong alternative worth comparing directly against the top pick. The steprite kitchen mat is made of 4/5 inch thick memory foam for better support and comfort when standing. Comfort floor mat provides comfort when standing.\n\nWeighing this against FEATOL Anti Fatigue Mat for Standing Desk & Kitchen Floor, the surface is made of premium PVC material, which is water & stain resistant ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Thicker mat",

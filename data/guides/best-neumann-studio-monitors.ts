@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DwUxk73-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2S9DZCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2S9DZCK",
     "description": "Neumann KH 120 II DSP Powered Studio Monitor is the top pick in this comparison. 25\" woofer + 1\" tweeter.\n\nSet next to Neumann KH 80 DSP 4 Inches Powered Studio Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Reference-class performance",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412aqtfuYQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06VTFL9Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06VTFL9Q6",
     "description": "Neumann KH 80 DSP 4 Inches Powered Studio Monitor is a strong alternative worth comparing directly against the top pick. Mathematically modeled dispersion waveguide (each) - gray. Active 4\" nearfield studio monitors with DSP control.\n\nNeumann KH 120 II DSP Powered Studio Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Mathematically modeled dispersion waveguide (each) - gray",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419+HbO+WkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T9FRG51?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T9FRG51",
     "description": "Neumann KH 80 DSP 4\" Active 2-Way Studio Monitor (Gray is a strong alternative worth comparing directly against the top pick.\n\nNeumann KH 120 II DSP Powered Studio Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "LF 120w, HF 70w"
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ji91p+vuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CJKGZSK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CJKGZSK",
     "description": "25 Inches 3-Way Powered Studio Monitor is the priciest pick in this lineup.\n\nWeighing this against Neumann KH 120 II DSP Powered Studio Monitor, LF/mf/HF acoustical controls ends up being the detail that matters most for most buyers.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Powered 3-way studio monitor with 8.25\" LF",
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dtQrE8w6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T8B7CZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T8B7CZX",
     "description": "Neumann KH 80 DSP 4\" Active 2-Way Studio Monitor (Gray is the most affordable pick here that still clears the capability floor for this category.\n\nSet next to Neumann KH 120 II DSP Powered Studio Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "LF 120w, HF 70w"
@@ -343,7 +343,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UDplXMizL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2S3WBND?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2S3WBND",
     "description": "Neumann KH 120 II DSP Powered Studio Monitor is a strong alternative worth comparing directly against the top pick.\n\nThe other picks in this comparison is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "245w active studio monit with 5.25\" woofer",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51k-P1cgIxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07664Q5RW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07664Q5RW",
     "description": "Neumann KH 80 DSP is a strong alternative worth comparing directly against the top pick.\n\nAgainst Neumann KH 120 II DSP Powered Studio Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "LF 120w, HF 70w"
@@ -394,7 +394,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41D5sCOt4lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Q75CYHV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Q75CYHV",
     "description": "Neumann KH 80 DSP 4\" Active 2-Way Studio Monitor (Gray is a strong alternative worth comparing directly against the top pick. This allows the loudspeaker to be used in diverse acoustical conditions, with any source equipment and in a wide variety of physical locations. The kh 80 active DSP is designed for use as a near-field monitor, as a front loudspeaker in small multi-channel systems, or as a rear loudspeaker in a compact multi-channel systems.\n\nAgainst Neumann KH 120 II DSP Powered Studio Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Latest modeling techniques used to minimize non-linear",

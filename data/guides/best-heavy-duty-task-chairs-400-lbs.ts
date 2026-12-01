@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tetnrTgxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF9TKQTW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF9TKQTW",
     "description": "500lbs Big and Tall Office Chair Adjustable Lumbar Support for Back Pain is our overall pick in this lineup. No need to worry about back pain due to long hours of sitting. Would you like to be held warmly by a chair?\n\nWeighing this against Indulgear Large Heavy Duty Office Chair with 5D Flip Arms, Comfy Big and Tall, it is a unique feeling, a good chair, he is the one who will always give you hugs like a friend ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Inflatable lumbar support for back pain relief",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dBSnJaCZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK1RH376?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK1RH376",
     "description": "Indulgear Large Heavy Duty Office Chair with 5D Flip Arms, Comfy Big and Tall is the top-tier pick in this comparison. Do you want to sink into a chair that feels like a warm hug? Need a stylish large home office chair for your work-from-home or shared office setup?\n\nSide by side with 500lbs Big and Tall Office Chair Adjustable Lumbar Support for Back Pain, the real difference worth noting is tired of swivel chairs that scratch your floors?.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Do you want to sink into a chair",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410OGbYNUfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3V5RQG7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3V5RQG7",
     "description": "Heavy Duty Office Chair is a strong alternative worth comparing directly against the top pick. This heavy-duty office chair, made of high-quality materials, features a sturdy metal base and smooth-rolling nylon casters that can support up to 400lbs.\n\nWeighing this against 500lbs Big and Tall Office Chair Adjustable Lumbar Support for Back Pain, stay cool and comfortable with the breathable mesh back of this office chair ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Heavy-duty office chair",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-LA5sUQZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7QNJP67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7QNJP67",
     "description": "HYLONE 400lbs Heavy Duty Office Chair is a strong alternative worth comparing directly against the top pick. This office chair is versatile and can be used for desks and standing tables, and is suitable for various occasions such as kitchen bars, counters, offices, design studios, laboratories, homes, and more. Our ergonomic office chair, designed to provide comprehensive assistance for your head, back, hips, and arms.\n\nHeld up against 500lbs Big and Tall Office Chair Adjustable Lumbar Support for Back Pain, both cover the basics equally well, what actually separates them is the breathable nylon mesh back and 5\" thick streamlined seat cushion are soft and elastic.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic design chair",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418932zO4hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRY78N5V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRY78N5V",
     "description": "Luckyear Office Chair Ergonomic Desk Chair-400lbs Big and Tall Heavy Duty is a strong alternative worth comparing directly against the top pick. 400Lbs heavy duty office chair & easy to install -the office chair, featuring a heavy-duty and durable base, can support up to 400 pounds for adults. 2-inch thick sponge cushion that is both widened and molded for added comfort.\n\nSet next to 500lbs Big and Tall Office Chair Adjustable Lumbar Support for Back Pain, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "400Lbs heavy duty office chair & easy to install",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dkXQJuk-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQR95472?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQR95472",
     "description": "700lbs Big and Tall Office Chair is a strong alternative worth comparing directly against the top pick. Engineered specifically for big and tall users, this heavy-duty executive chair features a reinforced industrial-grade metal base and an extra-wide frame. Say goodbye to generic back support.\n\nMove with grace and silence, which is the main thing that distinguishes this pick from 500lbs Big and Tall Office Chair Adjustable Lumbar Support for Back Pain.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Engineered specifically for big and tall users",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SgwK9h-ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD3D8TS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD3D8TS5",
     "description": "750lbs Big and Tall Office Chair with Wide Thick Seat Cushion for Heavy People is a strong alternative worth comparing directly against the top pick. Thick padding complements the breathable mesh back, offering full-body support while effectively distributing pressure. Fully adjustable 4D armrests: say goodbye to bulky, fixed armrests and hello to ultra-versatile 4D adjustability.\n\nAgainst 500lbs Big and Tall Office Chair Adjustable Lumbar Support for Back Pain, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Invest in office chair comfort everyone deserves",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b4JMojCoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ",
     "description": "Furmax Office Executive Chair High Back Adjustable Managerial Home Desk Chair is the best-value option in this roundup, priced lowest without a real capability gap. Engineered for all-day comfort and rock-solid support, our executive office chair features a reinforced frame and a heavy-duty, 4-level gas lift. Smooth 360° swivel & adjustable tilt: work, relax, or refocus, all without leaving your seat.\n\n500lbs Big and Tall Office Chair Adjustable Lumbar Support for Back Pain is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic office chair",

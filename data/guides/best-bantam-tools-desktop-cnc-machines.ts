@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fZipzDhAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LJ66BW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LJ66BW",
     "description": "1 in work area, with automatic tool changing that swaps bits in about 10 seconds instead of stopping the job to swap manually. Auto probing and surface leveling calibrate the workpiece before each cut, which matters more than raw spindle speed on uneven stock.\n\n0002 in are real, documented figures rather than a vague accuracy claim. Makera's own CAM software runs on Mac and Windows, and the controller also works across IOS, Android, and Linux, with Fusion 360 and VCarve Pro support for anyone who outgrows the bundled app.",
     "specs": [
       "11.8 x 7.9 x 5.1 in work area, enclosed",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O57KT7Z8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC144Y7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC144Y7Q",
     "description": "9 in rotary work area for true simultaneous 4-axis machining, not just an indexed add-on. The same quick tool changer and auto probing carry over from the base Carvera Air.\n\n01mm, and the included PCB fabrication pack means it's ready for circuit board milling out of the box rather than needing a separate accessory order later.",
     "specs": [
       "4th axis: 3.6in dia x 7.9in rotary work area",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pCr4H7f0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLXMJF32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLXMJF32",
     "description": "This ships pre-assembled rather than as a kit, aimed specifically at getting a first-time buyer from unboxing to a first cut faster than a traditional CNC build. The enclosure pauses operation automatically when opened, a real safety interlock rather than just a dust cover.\n\nAuto Z-probing reads material thickness and sets tool height automatically, and a separate surface-mapping feature measures multiple points across the bed to compensate for height variation, useful specifically for PCB trace milling. 1mm, and control runs through the Genmitsu App, WiFi, PC software, or fully offline.",
     "specs": [
       "Pre-assembled, enclosed, ±0.1mm accuracy",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K0w8BPrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F18TC7QL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F18TC7QL",
     "description": "5mm deep into aluminum in a single pass, a specific capability figure rather than a vague metal-cutting claim. All-metal construction includes dual linear rails on X and 10mm/12mm polished rods on Z and Y.\n\nThe enclosed mold materials and reinforced X-axis backplate are built specifically for stability under that cutting load. A Φ65mm spindle holder plus Φ52mm adapter cover spindle and laser swaps, and it's also compatible with Φ69mm brackets for further upgrades.",
     "specs": [
       "710W spindle, 6500-30000 RPM, 7.3 Nm torque",

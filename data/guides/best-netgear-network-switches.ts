@@ -128,7 +128,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JUxKEND6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S98YLHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S98YLHM",
     "description": "3az energy efficiency as the rest of the GS line, just scaled down to the smallest practical port count.\n\nIt's true zero-configuration hardware with no software or web interface, aimed at buyers who just need to split one Ethernet drop into several without any setup step at all.",
     "specs": [
       "5 Gigabit ports, fanless",
@@ -155,7 +155,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kV5XNYXoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PFYM5MZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PFYM5MZ",
     "description": "The GS308 packs 8 auto-negotiating Gigabit ports into a fanless metal case that supports desktop or wall mounting. Auto-MDI/MDIX detection means any standard Cat5e or Cat6 cable works without crossover cables.\n\n3az Energy Efficient Ethernet cuts idle-port power draw without touching throughput. There is no web interface at all here, this is a true plug-and-play unmanaged switch with zero configuration options.",
     "specs": [
       "8 Gigabit ports, fanless metal housing",
@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lC+ejtY7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08QDVSWX4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08QDVSWX4",
     "description": "The GS324 scales NETGEAR's unmanaged design up to 24 Gigabit ports while staying fanless, supporting desktop, wall-mount, or full rack-mount placement, a genuine step up in flexibility from NETGEAR's smaller 5- and 8-port models.\n\nLike the rest of the GS-series, it's true zero-configuration: no software, no app, no web login. The tradeoff for that simplicity is no VLANs or port monitoring at all, appropriate for a straightforward port-count expansion, not network segmentation.",
     "specs": [
       "24 Gigabit ports, fanless",
@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318XcXaqlRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GG2DC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GG2DC8",
     "description": "3az energy efficiency as the smaller GS-series models.\n\nIt's a straightforward port-count expansion with no VLAN or monitoring capability, ideal for buyers who've outgrown an 8-port switch but still want true plug-and-play simplicity.",
     "specs": [
       "16 Gigabit ports, fanless",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318TUdcwkML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTK552K2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTK552K2",
     "description": "The GS305P packs 4 PoE+ ports into a 5-port Gigabit switch with a 63W total power budget and dynamic PoE allocation that redistributes unused wattage to whichever connected device needs it most, useful when running a mix of cameras and access points with different draw.\n\nIt stays fully unmanaged and fanless despite adding power delivery, keeping setup at true plug-and-play. The compact metal housing supports desktop or wall placement for tight installs near cameras or APs.",
     "specs": [
       "5 ports, 4x PoE+ at 63W total",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nyBGJ-Y0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC",
     "description": "The GS308EP steps up from purely unmanaged with an Easy Smart web interface offering VLANs, QoS, port monitoring, and per-port PoE controls across 8 PoE+ ports with a 62W total budget, plus uninterrupted PoE that keeps power flowing during a switch reboot.\n\nIt targets small businesses that need basic network segmentation without a full managed-switch learning curve. The fanless metal design and desktop/wall-mount flexibility carry over from NETGEAR's unmanaged line.",
     "specs": [
       "8x PoE+ ports @62W, Easy Smart managed",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WBkBB448L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PJ7XZ7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PJ7XZ7X",
     "description": "The GS305E adds NETGEAR's Easy Smart Managed layer to the standard 5-port Gigabit form factor, offering VLAN configuration, QoS traffic prioritization, port monitoring, and basic network security tools through an intuitive software interface.\n\nIt keeps the same fanless metal housing and desktop/wall-mount flexibility as NETGEAR's unmanaged models while adding just enough management for a small business network without a steep learning curve.",
     "specs": [
       "5 ports, Easy Smart managed",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MZRiYMZjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD",
     "description": "The GS308E scales NETGEAR's Easy Smart management to 8 ports, with a cross-platform web GUI on Windows, Mac, or Linux rather than a Windows-only utility some competing managed switches require.\n\nUp to 64 VLANs, QoS, IGMP snooping, and port mirroring keep traffic organized, while auto DoS prevention, loop detection, and broadcast storm control add real stability protections, all in a rugged fanless housing running at 0 DBA.",
     "specs": [
       "8 ports, up to 64 VLANs",

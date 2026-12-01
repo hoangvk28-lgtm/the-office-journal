@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GpKCgcyML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFPPP3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFPPP3S",
     "description": "HAUTOCO Monitor Mount Document Clip is our overall pick in this lineup. Monitor paper holder ideal for live streaming as a teleprompter cue card holder, kitchen countertop recipe display, desktop file viewer, or student note stand. Adjustable 180° swing arm: flexible rotation lets you angle your documents or tablet exactly where you need them, ideal for reading scripts, following instructions, or typing hands-free.\n\nTreochtFUN Adjustable Paper Holder Copy Holder, Flexible Rotating Clips is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Versatile use across any space",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O03Za2zWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5M7VYCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5M7VYCW",
     "description": "TreochtFUN Adjustable Paper Holder Copy Holder, Flexible Rotating Clips is a strong alternative worth comparing directly against the top pick. Ergonomic document holder for typing - professional ABS plastic construction provides durability and stability. 360° Rotatable paper copy holder - features innovative three-joint, four-segment design (superior to standard two-joint clips) allowing adjustable positioning at multiple angles.\n\nHAUTOCO Monitor Mount Document Clip is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Ergonomic document holder for typing - professional ABS plastic construction provides durability and stability",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eCiUJ5oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV",
     "description": "TONOS Paper Stand Document Holder is a strong alternative worth comparing directly against the top pick. This tonos document holder for desk offers 7 adjustable viewing positions for typing, reading, studying, proofreading, and transcription. Use this versatile desktop stand as a book holder, book page holder, sheet holder, clipboard stand, recipe holder, or recipe book stand.\n\nAgainst HAUTOCO Monitor Mount Document Clip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Ergonomic 7-position viewing",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YlcLOB3aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076HGDDHV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076HGDDHV",
     "description": "Adjustable Copy Holder Clip, Flexiable Docments Holder is a strong alternative worth comparing directly against the top pick. Our handy artist supplies holder is crafted with professional grade ABS material. Our bidirectional copy holder clip is not just designed for your art pursuits like drawing or painting, but it also serves as an efficient assistant for office work, ensuring multitasking capability.\n\nSet next to HAUTOCO Monitor Mount Document Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Superior quality",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ymri+EolL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3QQ7QSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3QQ7QSG",
     "description": "YooNotee 2 Pcs Paper Holder for Typing is a strong alternative worth comparing directly against the top pick. The package includes 2 pcs of mini clip on paper holder for typing, which can meet your daily office needs and make copying documents easier. The mini paper clip holder features foam padding to securely hold papers without damaging your computer screen.\n\nSet next to HAUTOCO Monitor Mount Document Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "What you will receive",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AIqLBw6pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1DJCQL5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1DJCQL5",
     "description": "4 Pack Flexible Documents Holder Foldable Copy Paper Holder Clip is a strong alternative worth comparing directly against the top pick. Adopting a double head design, this document holder for typing is not only functional for drawing or painting, but also a practical and handy helper for office work, bringing a lot of convenience to your life. This monitor paper holder is designed with multiple hinges on the arm, which is adjustable to various degrees to view your reference material comfortably, securely holds documents in portrait or landscape position.\n\nAgainst HAUTOCO Monitor Mount Document Clip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Reliable material selection",

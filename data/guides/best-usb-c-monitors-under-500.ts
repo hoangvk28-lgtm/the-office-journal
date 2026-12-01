@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xEkLuh75L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BS4R8YDJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BS4R8YDJ",
     "description": "This BenQ panel includes a genuine built-in KVM switch, letting you control two separate PC systems with one keyboard and mouse directly through the monitor, a real workflow feature that would otherwise require a separate KVM device costing extra money and desk space.\n\n709 with Delta E under 3 accuracy, verified through Pantone and Pantone SkinTone Validation plus Calman verification, a thorough calibration approach for accurate skin tones and color work. The included HotKey Puck provides physical, tactile control over color modes and settings without digging through on-screen menus.\n\nBest for buyers who want built-in KVM switching for a genuine two-computer workflow, alongside thorough, multi-standard color calibration.",
     "specs": [
       "27\" 4K UHD IPS, 95% P3, 99% SRGB, Delta E <= 3",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41db3t46sWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMCJZ7T2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMCJZ7T2",
     "description": "Dell's Pro Plus line specifically markets this as a USB-C hub monitor, with a 100Hz refresh rate that's faster than the BenQ pick above and a 1500:1 static contrast ratio for solid image depth, positioned as an all-in-one desk connectivity solution rather than a color-calibration-first display.\n\nIts straightforward HDMI, DisplayPort, and USB-C connectivity keeps the setup simple for buyers who mainly want reliable 4K resolution and hub functionality without needing the BenQ's KVM switch or the ViewSonic ColorPro pick's Pantone validation below.\n\nBest for buyers who want a straightforward 4K USB-C hub monitor with a slightly faster refresh rate than the BenQ pick, without needing built-in KVM switching.",
     "specs": [
       "27\" 4K UHD IPS, 100Hz, 5ms response time",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nZpJ46TjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHK8L6RG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHK8L6RG",
     "description": "At the same price as the Dell hub pick above, this LG panel offers 90W USB-C Power Delivery, enough to fully charge demanding MacBook Pro and creator laptops, plus 90% DCI-P3 color coverage and HDR10 support that neither the BenQ nor Dell picks in this comparison explicitly state.\n\nLG's Switch feature lets you toggle between multiple connected devices using one keyboard and mouse, a software-based alternative to the BenQ's hardware KVM switch, useful for hybrid work setups without needing dedicated KVM circuitry.\n\nBest for buyers who want the highest stated USB-C power delivery in this comparison alongside genuine DCI-P3 color coverage and HDR10 support.",
     "specs": [
       "27\" 4K UHD IPS, DCI-P3 90%, HDR10",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sSaUx0eyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6CF6M2M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6CF6M2M",
     "description": "Rounding out this comparison at the lowest price, this 34 inch curved ultrawide trades standard 4K resolution for a 3440x1440 panoramic format that effectively replaces a dual-monitor setup with one continuous screen, while still delivering 96W USB-C docking, the highest wattage in this entire guide.\n\nIts built-in RJ45 Ethernet and USB hub let it function as a genuine docking station, and the 1500R curvature keeps the wide screen within a comfortable field of view, a meaningfully different form factor than the standard 16:9 panels in the rest of this comparison.\n\nBest for buyers who want to replace a dual-monitor setup with one wide curved screen while saving over $40-50 versus the standard 4K picks in this guide.",
     "specs": [
       "34\" WQHD curved (3440x1440), 1500R curvature, 100Hz",

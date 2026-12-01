@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6,039",
     "imageUrl": "https://m.media-amazon.com/images/I/41zup4v0gaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYST53T6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYST53T6",
     "description": "On price, it comes in below mooas Flip Desk Clock (Black) on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Wooden body, verify black colorway on current listing.",
     "specs": [
       "Digital display, large numbers"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "822",
     "imageUrl": "https://m.media-amazon.com/images/I/41c1kZ9IKNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN",
     "description": "On the other side, Highest price in this comparison.",
     "specs": [
       "Auto-flip mechanism, black"
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "274",
     "imageUrl": "https://m.media-amazon.com/images/I/41RTGQppK1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCYBV2WX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCYBV2WX",
     "description": "A traditional analog dial with a silent, non-ticking movement, useful for buyers who want a classic clock face rather than digital numbers.",
     "specs": [
       "4 inch analog dial",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "68",
     "imageUrl": "https://m.media-amazon.com/images/I/41D7sGB-aQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCFGS5QJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCFGS5QJ",
     "description": "5 inches this is the smallest black clock in this comparison, battery-powered, at the lowest price alongside the AMIR pick below.",
     "specs": [
       "3.5 inch, battery-powered"
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "11,246",
     "imageUrl": "https://m.media-amazon.com/images/I/31lCkRe812L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093FJ45JJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093FJ45JJ",
     "description": "8) than the other picks, worth reading current reviews carefully for common complaints before buying at this scale of adoption.\n\n5 Inch Small Desk Battery Clock.\n\nOn the other side, Noticeably lower rating than the other picks, check current reviews for common complaints.",
     "specs": [
       "LED digital display",

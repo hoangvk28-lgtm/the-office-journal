@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h7dVfs0qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYC4P6RY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYC4P6RY",
     "description": "Beemorita Pink Work Retractable Card Badge Holder Reel Cute Aesthetic Reel Clip is the strongest all-around choice here. You will get 1 retractable badge reel clip and 1 cute or cool vertiacl card holder for lanyard, id card badge, name tag or work card. Heavy duty retractable reel with id badge holder: the retractable reel can extend to 29 in so just stretch the reel without removing the card or keys when you need to open the door or scan the card.\n\nSide by side with Uniclife Floral Sliding Badge Holder White Flower Plastic Case with Retractable, the real difference worth noting is the reel clip is made of quality that is stronger and more durable.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Durable plastic hard case",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51e4-32xUKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BY7XHF7Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BY7XHF7Z",
     "description": "Uniclife Floral Sliding Badge Holder White Flower Plastic Case with Retractable is a strong alternative worth comparing directly against the top pick. Extremely stylish white flower patterns with a beige background eliminate the previous dullness, bringing visual brightness to get rid of monotony.\n\nEasy to open the case by sliding the back cover up and close the case by sliding it down, which is the main thing that distinguishes this pick from Beemorita Pink Work Retractable Card Badge Holder Reel Cute Aesthetic Reel Clip.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Hold 2 badges: inner size: 3.4\" l x 2.2\" w",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZogRMHSpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7G12YMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7G12YMQ",
     "description": "Retractable ID Badge Holder with Breakaway Lanyard, Heavy Duty Badge is the priciest pick in this lineup. Includs lanyard, carabiner badge reels and hard badge covers. 3\"h, just press the back and slide it lightly up to open it easily;it holds one or two credit cards together;it works for scanning, you can see identification clearly from it.\n\nSet next to Beemorita Pink Work Retractable Card Badge Holder Reel Cute Aesthetic Reel Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Includs lanyard, carabiner badge reels and hard badge covers",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sj43gJV0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1Z2S6J6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1Z2S6J6",
     "description": "3 Pack Marble Retractable Badge Holder Set with Vertical ID Holder is a strong alternative worth comparing directly against the top pick. You will get 3 sets of retractable badge reels and holders with stylish and beautiful marbling to choose from.\n\nSet next to Beemorita Pink Work Retractable Card Badge Holder Reel Cute Aesthetic Reel Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Vertical id holder",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZRWb8esjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJGR3J58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJGR3J58",
     "description": "3 Set Heavy Duty Badge Holder with Retractable Reel, ID Badge Holder Key Card is a strong alternative worth comparing directly against the top pick. The retractable badge reel is made of ultra-high molecular weight polyethylene fiber thread, 5 times stronger than ordinary badge reel nylon thread, you can extend it up to 30 inches (75 cm).\n\nSet next to Beemorita Pink Work Retractable Card Badge Holder Reel Cute Aesthetic Reel Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Beautifully designed badge holder",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410wjegE5PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ1XNTV2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ1XNTV2",
     "description": "Funny Turtle Nurse Badge Reel is a low-cost pick that doesn't skip the essentials. Introducing our delightful turtle badge reel, the purr-fect accessory to brighten up your workday! The badge reel is made of strong acrylic material overall with sturdy metal alligator clips.\n\nAgainst Beemorita Pink Work Retractable Card Badge Holder Reel Cute Aesthetic Reel Clip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Introducing our delightful turtle badge reel",

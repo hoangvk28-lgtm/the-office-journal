@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eu4kiynCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKSJJS34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKSJJS34",
     "description": "A reinforced hybrid spoilboard with a center aluminum support bar is the specific fix here for bed sag, a common failure point on cheaper 4040-class machines that lets cutting depth drift across a larger project. Dual 16mm steel tubes per axis plus lead-screw drives back that up with a rigid motion system.\n\nThe 435 x 400 x 80mm work area gives real room for signs and reliefs, and pre-assembled modules get it built in about 15 minutes. The Z-axis carriage supports both 65mm and 69mm spindle mounts, so upgrading later doesn't mean replacing the carriage.",
     "specs": [
       "435 x 400 x 80mm work area",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C+HNGur7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6RC2RFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6RC2RFF",
     "description": "2 Nm of torque, reaching rapid moves up to 10,000mm/min, both specific and checkable figures. Built-in support for a 4th-axis rotary module (sold separately) unlocks 360-degree engraving on cylindrical items like mugs and chess pieces.\n\n74 in work area expands further with a separate X-axis extension kit.",
     "specs": [
       "NEMA23 closed-loop steppers, 2.2 Nm torque",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GKkLa3pqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZTYGGTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZTYGGTJ",
     "description": "An all-aluminum frame with a linear rail Z-axis is a meaningful step up in rigidity from the plain rod-and-bearing Z-axis common on entry routers at this price. The dust-resistant controller box keeps the emergency stop and home buttons accessible without extra debris exposure.\n\nTwo spindle clamps (52mm and 65mm) cover the stock 60W and optional 300W spindle, and pre-wired, pre-assembled main parts get it running in 10 to 15 minutes. 36 in work area is expandable with an optional Y-axis extension kit.",
     "specs": [
       "15.75 x 15.75 x 2.36in work area",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xwcf8fMTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9KCQ6C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9KCQ6C",
     "description": "4 times stronger than the earlier 300W generation, with a real-time digital display removing the guesswork around overheating or underpowering. All-metal chassis construction paired with high-torque stepper motors targets wobble and vibration specifically.\n\n03mm precision is backed by HG15 dual linear rails and 1204 ball screws on every axis, with dust protection on the X/Y axes and hidden cabling. The Genmitsu App handles remote control and troubleshooting, and it ships as two pre-assembled modules that cut assembly effort by roughly 80%, with setup claimed at around 10 minutes.",
     "specs": [
       "710W spindle, ±0.03mm precision",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K0w8BPrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F18TC7QL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F18TC7QL",
     "description": "5mm deep into aluminum in a single pass, a specific capability figure rather than a vague metal-cutting claim. All-metal construction includes dual linear rails on X and 10mm/12mm polished rods on Z and Y.\n\nThe enclosed mold materials and reinforced X-axis backplate are built specifically for stability under that cutting load. A Φ65mm spindle holder plus Φ52mm adapter cover spindle and laser swaps, and it's also compatible with Φ69mm brackets for further upgrades.",
     "specs": [
       "710W spindle, 6500-30000 RPM, 7.3 Nm torque",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eT9mTJYPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJCDX58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJCDX58",
     "description": "1mm are both documented, checkable figures backed by a high-strength linear motion structure that avoids step loss and vibration. 0 uses industrial-grade isolation chips built for 24/7 continuous operation.\n\nMGH12 linear guide rails with T8/T12 dual-nut lead screws support engraving speeds up to 2000mm/min, fast enough to engrave a brass seal in about 15 minutes. A 12,000 RPM spindle handles plastic, aluminum, brass, wood, PVC, POM, and PCB, and one-click switching converts the machine between CNC and laser modes instantly.",
     "specs": [
       "0.01mm repeat positioning, ±0.1mm machining precision",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SN4wI+-aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT8MWK2G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT8MWK2G",
     "description": "A 2GT belt plus V-wheel setup on X/Y axes paired with a round linear guide and TR8-2T screw on Z is a hybrid motion system, not full linear rails throughout, worth knowing before comparing it to ball-screw machines in this cluster. The 500W spindle with 52mm/65mm clamps allows an easy upgrade path.\n\nThe full accessory kit here is complete: clamps, Z-probe, test wood board, brush, wrenches, hex keys, and both USB and power cables, so nothing extra needs ordering to start cutting. GRBL plus Candle over USB gives 3D preview, origin setting, and real-time display.",
     "specs": [
       "15.7 x 15.7 x 2.9in working area",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pCr4H7f0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLXMJF32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLXMJF32",
     "description": "This ships pre-assembled rather than as a kit, aimed specifically at getting a first-time buyer from unboxing to a first cut faster than a traditional CNC build. The enclosure pauses operation automatically when opened, a real safety interlock rather than just a dust cover.\n\nAuto Z-probing reads material thickness and sets tool height automatically, and a separate surface-mapping feature measures multiple points across the bed to compensate for height variation, useful specifically for PCB trace milling. 1mm, and control runs through the Genmitsu App, WiFi, PC software, or fully offline.",
     "specs": [
       "Pre-assembled, enclosed, ±0.1mm accuracy",

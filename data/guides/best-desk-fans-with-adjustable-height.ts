@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KYk0ymfKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7YJ191J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7YJ191J",
     "description": "Portable Foldable Rechargeable Oscillating Fan is the strongest all-around choice here. 6 inch in diameter, adjustable height - 4\" when folded and 40\" full stretched, easily meet your different needs for height. 70° Smooth oscillating fan, the remote with switch, timer, oscillation, speed levels, you can easily control your personal fan as you like, enjoy a convenient life.\n\nDREO Fan for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "8.6\" Portable folding fan: unique foldable design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TCfGHXLAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW9L8ZGK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW9L8ZGK",
     "description": "DREO Fan for Bedroom is the priciest pick in this lineup. With a 120° vertical manual tilt and 90 ° horizontal oscillation, provides multiple angles to meet your blowing needs; pair it with your space heater/humidifier for energy savings. This table fan uses aerodynamic technology for a smoother airflow with minimal noise (25db); sleep undisturbed with the digital numbers turning off after 1 minute.\n\nAgainst Portable Foldable Rechargeable Oscillating Fan, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Using Dreo's wingboost technology, this air circulator fan",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eAKrf8XKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1CJ79HP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1CJ79HP",
     "description": "Belife X8 Portable Oscillating Camping Fan for Travel is a strong alternative worth comparing directly against the top pick. 5 to 38 inches, can be used as a personal table fan, a pedestal fan or a standing fan to meet your different needs. With 90° oscillation and 180° rotation to keep you cool from different directions, the remote control allows you to adjust and operate its functions from a distance.\n\n4 Speeds & high-efficient motor: this portable fan offers 4 cooling fan speeds to choose from, which is the main thing that distinguishes this pick from Portable Foldable Rechargeable Oscillating Fan.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Foldaway telescopic fan",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xseWo0MrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09S34GJ55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09S34GJ55",
     "description": "6 Inch Desk Fan for Bedroom is a strong alternative worth comparing directly against the top pick. 9 inches to give you more choice for air circulation.\n\nSide by side with Portable Foldable Rechargeable Oscillating Fan, the real difference worth noting is the desktop fan is made of 4 parts for easy storing and carrying.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "4-Speed adjustable strong wind with 6 inch frame",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51neltdSP6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3Z876FF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3Z876FF",
     "description": "HRTISNW Portable Foldable Oscillating Fan is the most affordable pick here that still clears the capability floor for this category. Equipped with a powerful 6400mah rechargeable battery, this portable fan provides up to 30 hours of cooling on a single charge, depending on the speed setting. 3 inches, while the portable desk fan head tilts up to 180°.\n\nPortable Foldable Rechargeable Oscillating Fan covers similar ground, though choose from 3 wind modes and multiple speed settings to match your cooling needs is what tips the choice one way or the other.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Powerful 6400mah rechargeable battery, this portable fan provides up to 30 hours",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+f9vfpTRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H7JVPB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H7JVPB",
     "description": "PELONIS 7-Inch Air Circulator Fan for Bedroom is a strong alternative worth comparing directly against the top pick. The pelonis air circulator fan combines a high-quality motor and a precision-engineered 5-blade design to deliver powerful airflow, reaching up to 60ft. With its flexible height adjustment, this fan can be used as both a tabletop fan and a floor-standing fan, adapting seamlessly to your needs in bedrooms, offices, living rooms, or any space.\n\nPortable Foldable Rechargeable Oscillating Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Superior airflow efficiency",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KnE-wpqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00YU1O15U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00YU1O15U",
     "description": "Honeywell QuietSet Personal Table Fan is a strong alternative worth comparing directly against the top pick. Help improve cooling and energy savings* throughout the indoors from living room to bedroom with a Honeywell tower fan; choose from tower fans to personal portable fans and whole room fans that are all a great choice. The #1 selling tower fan* is not just a personal fan.\n\nSet next to Portable Foldable Rechargeable Oscillating Fan, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Honeywell quality",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41w32LH9LVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFXV8D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFXV8D",
     "description": "Essentials Telescopic Folding USB Desk Fan is a strong alternative worth comparing directly against the top pick. 25\", making it well suited to travel and storage. Works with USB outlets, power banks, laptops, and wall chargers, providing flexible power options.\n\nPortable Foldable Rechargeable Oscillating Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Telescopic fan extends from 11.5\" to 14\" high",

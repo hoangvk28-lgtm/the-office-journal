@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 977 Amazon ratings",
     "reviews": "977 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31aDV5B5NkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB8X43KJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB8X43KJ",
     "description": "5G ports gives genuine flexibility to designate multiple ports as LAN for internal high-speed transfers.\n\n5G ports rather than one distinct WAN port, port role assignment is flexible here, verify current firmware documentation for how WAN/LAN roles are configured on this model.\n\nFive ports allow flexible WAN/LAN role assignment. That said, no 10GbE for buyers who specifically need it.",
     "specs": [
       "2.5GbE across 5 ports (decoded)",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,325 Amazon ratings",
     "reviews": "1,325 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kg9-1bsvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y",
     "description": "5G ports are useful for internal transfers even if your internet plan doesn't need that speed yet.\n\n5GbE, not 5GbE or 10GbE.",
     "specs": [
       "2.5Gbps across 2 ports (decoded)",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 647 Amazon ratings",
     "reviews": "647 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21jixzpoeiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK7Q5SCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK7Q5SCN",
     "description": "5 Gigabit internet (WAN) port, clearly labeled for fast internet plans specifically, an established Nighthawk brand backing genuine sustained throughput at this port speed.\n\nReal achieved multi-gig throughput depends on router CPU capability, not just port presence, this router's established processing capability supports the sustained speed its port spec implies.\n\nEstablished brand backing genuine sustained CPU-supported throughput.",
     "specs": [
       "2.5 Gigabit WAN port (decoded, internet-specific)",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 472 Amazon ratings",
     "reviews": "472 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415NxCTrJpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8",
     "description": "5G LAN ports, distinct speed tiers clearly worth understanding individually rather than one blanket 'multi-gig' claim.\n\n5G LAN ports serve internal transfers, verify the current documentation for exactly which port serves which purpose on your specific setup.\n\nThe standout detail is that full 320MHz 6GHz channel width.",
     "specs": [
       "10G port plus 2.5G port and 3×2.5G LAN (decoded, mixed tiers)",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21U5jLy1DeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBTJLX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBTJLX6",
     "description": "42-inch OLED display that makes it simple for a parent to check status or clear an issue without pulling out a phone app mid-lesson. Duplex printing and built-in copy and scan cover the core homeschool workflow of printing worksheets and scanning completed work.\n\nAs a cartridge-based inkjet, cost per page will run higher than the ink-tank picks below once volume climbs into the hundreds of pages a month, so this fits a homeschool with lighter or more occasional printing needs best, or a household layering it with a shared printer for high-volume days.",
     "specs": [
       "Color inkjet, duplex printing",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31TonwUym9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BM9BFLMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BM9BFLMX",
     "description": "The EcoTank ET-2400 swaps disposable cartridges for refillable ink tanks, which is exactly the change that makes sense once a homeschool is printing several hundred pages a month across worksheets, coloring pages, and reading material. Bottle refills cost a fraction of what the equivalent cartridge volume would cost over the same stretch.\n\nWith 1 to 3 kids realistically generating 500 to 1,000 color pages a month plus a couple hundred more in black and white, the higher upfront price of an ink-tank printer typically pays itself back well within a homeschool year compared to sticking with cartridges at that volume.\n\nHandles hundreds of worksheet pages a month without cartridge swaps.",
     "specs": [
       "Cartridge-free EcoTank refillable ink system",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF",
     "description": "The DeskJet 4355 keeps things simple with print, scan, and copy in a low-cost package, plus a 3-month Instant Ink trial that softens the early cartridge cost for a new homeschool setup still figuring out its actual print volume. It is one of the most affordable full all-in-ones in this list.\n\nOnce the Instant Ink trial ends, standard cartridge economics apply, so families printing more than light-to-moderate volume should plan to reassess after the trial period or budget for more frequent cartridge purchases.",
     "specs": [
       "Color inkjet all-in-one: print, scan, copy",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31nVDhGd67L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CDXC13T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CDXC13T",
     "description": "The PIXMA TR4720 stands out among the budget picks in this list for including an automatic document feeder, useful for a homeschool parent scanning a stack of completed worksheets or grading records in one pass instead of feeding pages one at a time. Built-in fax is a legacy feature most households won't use, but it doesn't add meaningful cost.\n\nMobile printing lets a parent send a worksheet from a phone or tablet without walking to a desktop computer, a small convenience that matters during a busy lesson block.\n\nLow price for the included feature set.",
     "specs": [
       "Color inkjet all-in-one with auto document feeder",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31H9Yu3i01L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BDD46HFV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BDD46HFV",
     "description": "The Workforce WF-2930 packs an automatic document feeder, fax, duplex printing, and a small color display into a low-cost all-in-one, a fuller feature set than most printers at this price. Duplex printing helps cut paper use on longer reading assignments or multi-page lesson packets.\n\nLike the other cartridge-based picks in this list, cost per page will run higher than an ink-tank printer once volume climbs, making this best suited to a homeschool with moderate rather than heavy daily printing needs.\n\nDuplex printing saves paper on long assignments.",
     "specs": [
       "Color inkjet all-in-one: print, scan, copy, fax",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31BXOlNqjZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B010A7TZ76?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B010A7TZ76",
     "description": "The PIXMA MG3620 emphasizes mobile and tablet printing, a useful trait for homeschool curricula delivered as PDFs or apps on an iPad, letting a parent send a worksheet straight from the tablet a kid is already using for lessons. Wireless setup covers the basics for a shared home network.\n\nIt is a print, scan, copy all-in-one without an automatic document feeder or fax, which keeps the design simple but limits it for anyone needing to scan multi-page stacks regularly.",
     "specs": [
       "Color inkjet all-in-one: print, scan, copy",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Pb1fcUXbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV",
     "description": "For a homeschool leaning heavily on black-and-white daily worksheets, math drills, spelling lists, reading comprehension pages, a monochrome laser like the DCP-L2640DW brings cost per page down further than even an ink-tank inkjet can manage for pure text. Duplex printing, copy, and scan are all built in.\n\nThe trade-off is no color output at all, so pair it with a color-capable printer if art or science visuals are a regular part of your curriculum.\n\nToner survives summer break without drying out.",
     "specs": [
       "Monochrome laser engine",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41xOh51IRUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BL466Y41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BL466Y41",
     "description": "The Smart Tank 5101 brings ink-tank economics to a lower price than the EcoTank ET-2400, with 2 years of ink included, a meaningful head start for a homeschool budgeting print costs over an entire school year or more. Print, scan, and copy cover the essentials without extra bulk.\n\n4GHz guest band enabled for this printer to join.\n\n4GHz-only wireless can complicate setup on some routers.",
     "specs": [
       "Refillable ink tank system with 2 years of ink included",

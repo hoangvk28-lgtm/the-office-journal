@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BNMGXNOEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4T34L9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4T34L9Y",
     "description": "BONTEC Wooden Monitor Stand Riser for Desk is the top pick in this comparison. The upper shelf supports a monitor, laptop or small printer, while the lower space keeps your keyboard, mouse, notebook and daily items within reach, helping create a cleaner, more organized workspace on small desks. Built from sturdy mdf wood with a smooth white finish, this computer monitor stand gives stable support for screens, laptops, small printers and office devices while matching modern desk decor.\n\nROCDEER Bamboo Dual Monitor Stand Riser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Raises your screen to a more comfortable viewing height to help reduce neck",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xUCJUo+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG5MBPVM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG5MBPVM",
     "description": "ROCDEER Bamboo Dual Monitor Stand Riser is the priciest pick in this lineup. Designed for remote workers and content creators who want an ergonomic desktop setup with a clean, modern look. The 2-tier design organizes files, books, and small items, while the removable shelf lets you adjust storage as needed.\n\nAgainst BONTEC Wooden Monitor Stand Riser for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Professional setup",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MyIIIO4eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4SZ286V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4SZ286V",
     "description": "BONTEC Dual Monitor Stand Riser is a strong alternative worth comparing directly against the top pick. 5\" to fit smaller or larger desks. Raise two monitors to a more comfortable eye level with this monitor riser, helping reduce neck, back and shoulder strain during long work, study or gaming sessions.\n\nSide by side with BONTEC Wooden Monitor Stand Riser for Desk, the real difference worth noting is assemble this wooden monitor riser in about 2 minutes with included screws.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Dual monitor stand riser adjusts from 31.5\" to 42.5\" to fit smaller or larger desks",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/219rlz5MBHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBN1QRYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBN1QRYR",
     "description": "Pixio 12 inch White Monitor Storage Top Shelf is a strong alternative worth comparing directly against the top pick. Expand your desk space - create additional workspace with this versatile monitor top shelf. Universal compatibility - designed to fit a wide range of monitors of all panel sizes, including flat, curved, and tv screens, offering maximum flexibility.\n\nAgainst BONTEC Wooden Monitor Stand Riser for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Expand your desk space - create additional workspace with this versatile monitor top shelf",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51925teREsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KK6RXS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KK6RXS2",
     "description": "Monitor Stand Riser is a strong alternative worth comparing directly against the top pick. Klearlook computer monitor stand for desk raises your monitor to a comfortable eye level, reducing strain on your back and neck during long work hours. 5\") easily matching any workstation.\n\nHeld up against BONTEC Wooden Monitor Stand Riser for Desk, both cover the basics equally well, what actually separates them is this monitor riser is equipped with a hidden built-in tablet/phone holder and a storage drawer.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Ergonomic monitor riser for desk",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BsB3CX3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0991SJRPT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0991SJRPT",
     "description": "TETVIK TV Screen Top Shelf Monitor Shelf Adjustable Computer Screen for Office is a low-cost pick that doesn't skip the essentials. Our screen top shelf is made of ABS resin. Tv top storage bracket has 2-leg support and adjustable elastic design to meet with your various requirement.\n\nBONTEC Wooden Monitor Stand Riser for Desk lands in a similar spot overall, but the deciding factor between the two is set the monitor top shelf at any time easily, no need other tools.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Sturdy material-tv top shelf",

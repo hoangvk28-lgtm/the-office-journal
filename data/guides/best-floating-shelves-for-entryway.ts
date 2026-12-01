@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+TNJIPEgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS6X5WH5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS6X5WH5",
     "description": "TuckTect Floating Solid Wood Console Table is our overall pick in this lineup. Smooth round edge is much safer than sharp square corners. The hall console table is suitable for putting something decorative like a vase, photo frame, books.\n\nSet next to Homode Wall Hooks with Shelf, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Sturdy & durable",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wZyWHT3QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N3QWBLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N3QWBLK",
     "description": "Homode Wall Hooks with Shelf is a strong alternative worth comparing directly against the top pick. Sturdy metal for the frame and durable chipboard wood for shelving, this wall hook rack is quite solid, which is strong enough to hold coats, heavy jackets, backpacks, bags, hats, purses, coffee mugs for long time use. Come with durable screws, anchors and easy-to-understand instruction, pre- drilled holes for mounting brackets, the coat hook shelf can be easily assembled and firmly put in the wall.\n\nSet next to TuckTect Floating Solid Wood Console Table, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Matche the aesthetic",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ddzN8IBlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BD3LCLQB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BD3LCLQB",
     "description": "Rebee Vision Key Holder Wall Mount with 5 Hooks for Entryway is a low-cost pick that doesn't skip the essentials. Rebee vision key and mail holder with wall shelf helps you keep keys and important materials at your fingertips, helps get your family out the door quickly to work and school. 14 Inches wide floating shelves and 5 firm hooks give you more storage space to organize small items such as keys, mail, masks, glasses, umbrellas, pet leashes, framed photos, travel souvenirs, figurines.\n\nTuckTect Floating Solid Wood Console Table lands in a similar spot overall, but the deciding factor between the two is this eye-catching key hangers for wall made of high-quality solid wood.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Keep keys within reach",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51urwA-NrmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T66W5D1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T66W5D1",
     "description": "7\") is a strong alternative worth comparing directly against the top pick. 5° upward angle keeps items steady and sag-free.\n\nHeld up against TuckTect Floating Solid Wood Console Table, both cover the basics equally well, what actually separates them is farmhouse vibe fill in empty wall space above a desk, fireplace, entryway, vanity, between windows.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Medium density fiberboard",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pgB4GLaqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKZRRLZ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKZRRLZ4",
     "description": "MTZ Solid Wood Wall Mounted Coat Rack with Shelf & 5 Hidden Hooks (Walnut) is a strong alternative worth comparing directly against the top pick. Modern wooden coat rack wall mount. Floating shelf with hooks for daily essentials.\n\nWeighing this against TuckTect Floating Solid Wood Console Table, premium solid wood construction ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Modern wooden coat rack wall mount",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hUva-9w7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCRYBHC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCRYBHC",
     "description": "VASMIA Coat Rack Wall Mount with Shelf, Bamboo Wall Shelf with Hooks, Coat is a strong alternative worth comparing directly against the top pick. Made of 100% polished solid bamboo wood with a protective coating of eco-friendly lacquer, very smooth surface, the hollow design and 5 heavy-duty streamlined hooks combine perfectly with your home décor.\n\nSet next to TuckTect Floating Solid Wood Console Table, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Versatile integrated design,maximizes space utilization",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mq1zpzkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ",
     "description": "5in is a strong alternative worth comparing directly against the top pick. Modern & minimalist style - featuring clean lines and a rustic brown finish, these wall-mounted shelves bring warm farmhouse charm and modern style to any space. 1\"t, these long floating shelves provide ample wide display space for organizing or showcasing items without crowding your wall.\n\nMaterial and color notice - not solid wood, which is the main thing that distinguishes this pick from TuckTect Floating Solid Wood Console Table.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Modern & minimalist style - featuring clean lines and a rustic brown finish",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318IsyAsPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC",
     "description": "Adjustable Computer Tower Stand is the strongest all-around choice here. Hovadova computer tower stand elevates your PC off the floor, protecting your PC from dust, spills, carpet fibers and moisture. This PC stand features four 360° smooth-rolling casters for effortless movement of your computer tower!\n\nAgainst Hovadova Computer Tower Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Safe & practical design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A13obhQPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6G47BW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6G47BW7",
     "description": "Hovadova Computer Tower Stand is a strong alternative worth comparing directly against the top pick. 9 inches, which can support most computer towers on the market. The hovadova under desk computer stand is designed with protective rails on both sides to prevent the computer case from falling.\n\nAgainst Adjustable Computer Tower Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Easy to move",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sf7YBwzFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D53MPF7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D53MPF7X",
     "description": "AGPTEK Adjustable CPU Stand is a strong alternative worth comparing directly against the top pick. 7inch to 20inch, making it suitable for most computer towers on the market. Equipped with 4pcs 360° rotating caster wheels, this stand allows you to move your computer tower to any desired location effortlessly, facilitating easy floor cleaning.\n\nSet next to Adjustable Computer Tower Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Adjustable width and length",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cy7YTmQ9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFWCN59M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFWCN59M",
     "description": "YBING Computer Tower Stand is the priciest pick in this lineup. 360 ° Mobile PC tower stand: never lift a heavy computer tower again. Each layer of the cpu holder cart with shelf can bear 40 pounds.\n\nAdjustable Computer Tower Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "360 ° Mobile PC tower stand: never lift a heavy computer tower again",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DOiz9vjAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRDCFQ3K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRDCFQ3K",
     "description": "VIVO Large Computer Tower Desktop ATX-Case is a strong alternative worth comparing directly against the top pick. This cart features four caster wheels for smooth motion and convenient placement. High grade steel material makes the cart durable and keeps your computer secure.\n\nSet next to Adjustable Computer Tower Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Sturdy construction",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hxCzq3j0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9",
     "description": "Liitrton Mobile CPU Stand Adjustable Computer Tower Stand Fits Most PC is a strong alternative worth comparing directly against the top pick. The PC stand has four casters that can rotate 360 ​​degrees.\n\nAgainst Adjustable Computer Tower Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Mobile cpu stand",

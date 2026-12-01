@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JwAk52DvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL",
     "description": "COOLHOOD's 65-inch board runs an octa-core (4 A73 + 4 A53) processor with Android 13 and 128GB storage, backed by 20-point multi-touch with a 6ms response time and plus-or-minus 1mm precision for smooth annotation and sketching.\n\nAn open app ecosystem with enterprise-grade security lets IT admins install whatever apps a specific deployment needs, and QR-code file sharing speeds up distributing notes without cables. The stand ships separately from the wall mount due to its size, worth planning for before installation day.",
     "specs": [
       "65in 4K, Android 13, 20-point touch",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H6jjOB3ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75",
     "description": "The NewBoard 65E is Google EDLA-certified, meaning full Google Play Store, Workspace, and Education Suite access with enterprise-grade privacy protection and regular OTA updates, not just an Android skin with app-sideloading.\n\nAndroid 14 with 8GB RAM and 64GB storage keeps multitasking smooth, and 50-point multi-touch lets up to 10 users write simultaneously, a high concurrent-user ceiling for classroom or brainstorming use. Wireless casting supports up to 16 devices at once.",
     "specs": [
       "65in 4K, EDLA-certified Android 14",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IMwS-nZ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYLDWZ2G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYLDWZ2G",
     "description": "YCKJNB's board combines a 13MP built-in camera, 8-array microphones, and dual 20W speakers specifically tuned for video conferencing, alongside a 4K UHD touchscreen with stable infrared 20-point multi-touch for sensitive, precise annotation.\n\nThe open app ecosystem lets buyers install whatever software fits their use case, including using the board as a children's whiteboard or home movie display outside work hours. Wireless screen projection supports up to 4 simultaneous users with reverse touch control available.",
     "specs": [
       "65in 4K, 13MP camera, 8-mic array",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RV-geuEDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8B7H78L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8B7H78L",
     "description": "The 65-inch JAV Pro shares its 55-inch sibling's 48MP AI camera, 100W soundbar, and 8-array microphone with 180-degree pickup, adding facial recognition, speaker tracking, and sound source localization for enhanced remote discussion quality.\n\n20-point touch supports two simultaneous writers with palm-erase and multi-finger zoom, and E-Share Professional Edition software handles screen sharing across phones, tablets, computers, projectors, and TVs for flexible meeting workflows.",
     "specs": [
       "65in 4K, 48MP AI camera, 100W soundbar",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tREqASFRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQZMFVPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQZMFVPV",
     "description": "This 65-inch board runs Android 13 with 8GB RAM and 128GB ROM, a straightforward 4K UHD panel with 20-point infrared touch for accurate writing, dragging, and zooming without the premium AI camera hardware of pricier rivals.\n\nA built-in HD camera and sensitive microphone array cover video conferencing needs without extra devices, and wireless screen mirroring works across Windows, Mac, IOS, and Android with one-click projection for straightforward content sharing.",
     "specs": [
       "65in 4K, Android 13, 20-point touch",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yWMEcVfML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFQCBFR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFQCBFR",
     "description": "HORION's board uses a 4K anti-glare 40-point touchscreen rated under 30ms latency, with 4-way split-screen collaboration, BYOM conferencing, and direct touchback control that lets you operate a connected laptop right from the big display.\n\n2 keep the system stable, and dual 20W built-in speakers support external cameras and mics for buyers who want to use existing conferencing gear. The 18-month warranty is longer than several rivals' standard terms.",
     "specs": [
       "65in 4K, 40-point touch, under 30ms latency",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jeAlfwg8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH73V125?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH73V125",
     "description": "NORQIN's board pairs a 48MP camera with an 8-array microphone and dual 15W speakers, plus 20-point ultra-responsive touch at just 6ms latency, fully supporting Zoom, Microsoft Teams, and Webex for serious video conferencing use.\n\nSplit screen, QR file sharing, smart voting, and screen capture round out a customizable collaboration hub, and Android 14 with 8GB RAM and 128GB storage on an octa-core processor ensures fast boot and stable multitasking performance.",
     "specs": [
       "65in 4K, 48MP camera, 8-mic array",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZApZqEJiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5PLPHVV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5PLPHVV",
     "description": "The IFP6562 is a bezel-less 4K PCAP touch display with 20-point capacitive touch, letting multiple users write with fingers or active styluses on accurate PCAP touch technology rather than infrared.\n\nA single USB-C cable handles connected devices, and a built-in microphone array with echo cancellation and noise reduction supports video calls without external hardware. An optional slot-in PC adds computing power and speed when the built-in system isn't enough.",
     "specs": [
       "65in 4K, bezel-less PCAP touch",

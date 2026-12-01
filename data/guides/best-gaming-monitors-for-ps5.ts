@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qY+4ZLC9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KXSR99Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KXSR99Y",
     "description": "Sceptre Curved 24-inch Gaming Monitor 1080p R1500 98% SRGB HDMI x2 VGA Build-in is the top pick in this comparison. 1800R curve monitor the curved display delivers a revolutionary visual experience with a leading 1800r screen curvature as the images appear to wrap around you for an in depth, immersive experience. HDMI, vga & PC audio in ports.\n\nBrightness (cd/m2):250 cd/m2 ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "1800R curve monitor the curved display delivers a revolutionary",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510-5I+b24L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP95S9XK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP95S9XK",
     "description": "Amzfast 27 inch 240Hz Curved Monitor is a strong alternative worth comparing directly against the top pick. 27'' 240Hz fhd 1080p gaming monitor for gameplay. Built-in two upgraded 2w speakers, compared with the speakers on the market, the sound quality has been upgraded and the sound experience is better.\n\n7 Million colors (8-bit), 130% srgb, HDR 10,300 nits brightness and 4000:1 contrast ratio, a detail worth checking closely before choosing between this and Sceptre Curved 24-inch Gaming Monitor 1080p R1500 98% SRGB HDMI x2 VGA Build-in.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27'' 240Hz fhd 1080p gaming monitor for gameplay",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41curYKjAHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JM3NQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JM3NQG",
     "description": "Sceptre Curved 27-inch Prime Gaming Monitor 1500R 100Hz HDMI X2 DisplayPort 1ms is a strong alternative worth comparing directly against the top pick. Elevate your gaming prowess with a lightning-fast 1ms br (blur reduction) and a silky-smooth 100hz refresh rate. Protect your eyes and enhance your comfort with blue-light shift technology.\n\nAgainst Sceptre Curved 24-inch Gaming Monitor 1080p R1500 98% SRGB HDMI x2 VGA Build-in, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Enhanced gaming experience",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EkMWbwMtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLV9PML4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLV9PML4",
     "description": "Samsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor is a strong alternative worth comparing directly against the top pick. 7 times the pixel density of full HD for incredibly detailed pinsharp images. Hdr10 provides brighter highlights and nuanced shadow for added depth - making every scene feel more vivid and realistic.\n\nSceptre Curved 24-inch Gaming Monitor 1080p R1500 98% SRGB HDMI x2 VGA Build-in covers similar ground, though the 180hz refresh rate minimizes lag for gameplay with ultra-smooth action is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Qhd resolution (2560 x 1440) has 1.7 times",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LnKZhJNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH",
     "description": "SANSUI 32 Inch Curved 240Hz Gaming Monitor High Refresh Rate is the priciest pick in this lineup. 32 Inch curved 1500r gaming monitor, 240hz high refresh rate for gameplay. 240Hz refresh rate, full HD 1920*1080p resolution, 1ms mprt response time, built-in freesync technology, anti-flicker, low blue light.\n\n4 up to 240hz, earphone jack, no speakers built-in.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32 Inch curved 1500r gaming monitor",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q0yfVIZgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6",
     "description": "Sceptre New 22-Inch Gaming Monitor is the best-value option in this roundup, priced lowest without a real capability gap. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free. Our sleek minimal bezel design ensures undivided attention.\n\nAgainst Sceptre Curved 24-inch Gaming Monitor 1080p R1500 98% SRGB HDMI x2 VGA Build-in, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Integrated speakers",

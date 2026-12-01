@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411OChI54-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWYJWPG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWYJWPG9",
     "description": "ELEGOO Upgraded 8K Standard 3D Printer Resin Space Grey 1000g is our overall pick in this lineup. Elegoo photopolymer resin is specially designed for reducing volume shrinkage during the photocuring process, which ensures the high precision of the print model with smooth finish. Low shrinkage and good stability reduce volume shrinkage during the curing process.\n\nAgainst ELEGOO Saturn 4 Ultra 16K Resin 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Low shrinkage and high precision",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IzquLl2KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT8PV51T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT8PV51T",
     "description": "ELEGOO Saturn 4 Ultra 16K Resin 3D Printer is the top-tier pick in this comparison. Elegoo saturn 4 ultra 16k 3D resin printer features an intelligent tank heating system that continues heating the resin to keep it at a well suited 30 °c, ensuring better fluidity and layer adhesion. The ai camera offers real-time monitoring and instant alerts for empty build plates and warped models, enabling you to address them without delay.\n\nHeld up against ELEGOO Upgraded 8K Standard 3D Printer Resin Space Grey 1000g, both cover the basics equally well, what actually separates them is achieve effortless precision with just a click.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "16K magic, precision redefined",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AX3crpRbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7BN1XQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7BN1XQY",
     "description": "0 3D Printer Resin Space Grey 2000g is a strong alternative worth comparing directly against the top pick. 0 is engineered for high strength, impact resistance, and toughness. 0 ensures high precision in your 3D prints, resulting in intricate model details and smooth surface finishes with minimal distortion and accurate dimensional stability.\n\n0 is formulated with low viscosity to provide good fluidity for faster curing.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High strength and toughness",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CtfFhaVxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3TSB2GW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3TSB2GW",
     "description": "ELEGOO Mars 5 Resin 3D Printer is a strong alternative worth comparing directly against the top pick. Effortless precision is just a click away. With a smart mechanical sensor, elegoo mars 5 resin printer supports residue detection to prevent damage to the lcd screen.\n\nSide by side with ELEGOO Upgraded 8K Standard 3D Printer Resin Space Grey 1000g, the real difference worth noting is tired of setup hassles and unexpected errors ruining your printing projects?.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Effortless magic with one-click automatic leveling",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X6jSgRsOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BV5ZVK7S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BV5ZVK7S",
     "description": "ANYCUBIC Upgraded 8K 3D Printer Resin is a low-cost pick that doesn't skip the essentials. Anycubic standard 3D printer resin is known for producing high-quality prints with sharp details and smooth surfaces. Anycubic standard photopolymer resin is a cost-effective choice for 3D printing enthusiasts who are looking for a high-quality resin.\n\nELEGOO Upgraded 8K Standard 3D Printer Resin Space Grey 1000g is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "HD gray, high-definition details",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G7wzK3VcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6Y6JV42?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6Y6JV42",
     "description": "0 Resin is a strong alternative worth comparing directly against the top pick. 0 8k resin offers enhanced toughness and ductility, making it less prone to deformation and more stable in performance. The 3D resin possesses superior impact resistance, effectively withstanding accidental bumps or drops.\n\nThe gap between this and ELEGOO Upgraded 8K Standard 3D Printer Resin Space Grey 1000g isn't in the essentials, it shows up in with low viscosity and high fluidity, this resin improves the success rate of model printing.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High toughness and ductility",

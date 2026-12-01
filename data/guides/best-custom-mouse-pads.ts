@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k6a81DvmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0846BPYXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0846BPYXG",
     "description": "Mouse Pad Custom Personalized Photo Picture & Text Neoprene Office Supplies is the top pick in this comparison. Ideal for graphic designers, gamers or anybody using a mouth for long session. Our gaming mousepad features a steady, thick, and rubberized base that keeps it in place when you move your mouse, giving you complete free range of movement.\n\nThe gap between this and Personalized Mouse Pad isn't in the essentials, it shows up in we put a lot of thought and time in the design of our desk accessories for women office.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Ideal for graphic designers",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61DuEW00f6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07D44LCML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07D44LCML",
     "description": "Personalized Mouse Pad is a strong alternative worth comparing directly against the top pick. Bulk offers for 10, 20, 50, or 100 custom mouse pads. Usually printed in less than 1 business day.\n\nFull color image reproduction with vibrant permanent colors that will not fade, a detail worth checking closely before choosing between this and Mouse Pad Custom Personalized Photo Picture & Text Neoprene Office Supplies.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Bulk",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ge2qu5pkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3RZ4RWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3RZ4RWD",
     "description": "Custom Mouse Pad is a strong alternative worth comparing directly against the top pick. Ideal for graphic designers, gamers, or anybody using a mouse for long sessions. You can enrich the design with your favorite picture or photograph other than built-in 20 fonts and 11 font colors for your texts.\n\nThis mouse pad is also a great gift option for nearly everyone in our social circle, a detail worth checking closely before choosing between this and Mouse Pad Custom Personalized Photo Picture & Text Neoprene Office Supplies.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Rich customization",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411+ofcty5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TTMYYFV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TTMYYFV",
     "description": "Style In Print Mouse Pad Custom Personalized Photo Picture & Text Neoprene is the premium option here, positioned above the rest on price. Ideal for graphic designers, gamers or anybody using a mouth for long session. Our gaming mousepad features a steady, thick, and rubberized base that keeps it in place when you move your mouse, giving you complete free range of movement.\n\nWeighing this against Mouse Pad Custom Personalized Photo Picture & Text Neoprene Office Supplies, we put a lot of thought and time in the design of our desk accessories for women office ends up being the detail that matters most for most buyers.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Ideal for graphic designers",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d2OSzyz9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXY72SQX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXY72SQX",
     "description": "Custom Mouse Pad with Wrist Rest is a strong alternative worth comparing directly against the top pick. Click \"customize now\" to personalize your mouse pad. Designed with an elevated ergonomic wrist rest, this mouse pad naturally conforms to your wrist movements and helps maintain proper blood circulation.\n\nSet next to Mouse Pad Custom Personalized Photo Picture & Text Neoprene Office Supplies, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Custom photo mouse pad",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kztpycstL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2D7C8NM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2D7C8NM",
     "description": "OHORTEB Custom Mouse Pad with Photo is a strong alternative worth comparing directly against the top pick. Frayed edges and low-quality materials are problems many gamers are familiar with. The ohorteb mouse pad features a smooth, comfortable cloth surface with a fine weave for effortless, silent gliding on any surface whether in the office or at home.\n\nThe soft and dense non-skid nature rubber base keeps this desk pad firmly in place, a detail worth checking closely before choosing between this and Mouse Pad Custom Personalized Photo Picture & Text Neoprene Office Supplies.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Frayed edges and low-quality materials are problems many gamers",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gvR-sc83L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6PGQPWZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6PGQPWZ",
     "description": "WIRESTER Custom Mouse Pad is a strong alternative worth comparing directly against the top pick. Click “customize now” to upload your photo to create a personalized mouse pad. Add a personal touch to your home office, workspace, gaming setup, or computer desk with a custom mouse pad.\n\nMouse Pad Custom Personalized Photo Picture & Text Neoprene Office Supplies is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Click “customize now” to upload your photo",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xnIiKCjDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLP82QHD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLP82QHD",
     "description": "Custom Mouse Pad with Photo Text Personalized Non-Slip Mouse Pad for Desk is a low-cost pick that doesn't skip the essentials. Personalized just for you upload your favorite photo, name, logo, or quote to create a truly unique mouse pad. Solid build & durable design crafted with high-density cloth and stitched anti-fray edges, this mouse pad is built for daily use.\n\nThe gap between this and Mouse Pad Custom Personalized Photo Picture & Text Neoprene Office Supplies isn't in the essentials, it shows up in water-resistant & easy to clean the coated surface protects against coffee, water, and ink spills.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Personalized just for you upload your favorite photo",

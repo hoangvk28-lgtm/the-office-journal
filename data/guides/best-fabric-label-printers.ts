@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GccavF4EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001AQPTVS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001AQPTVS",
     "description": "June Tailor JT-403 Quilt Label Fabric Sheets is the strongest all-around choice here. The june tailor website and print from you inkjet printer. Press you custom label onto your completed quilt.\n\nAgainst Phomemo Label Maker Machine with Tape, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "June tailor website and print from you inkjet printer",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YP4dVkSqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYSPM255?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYSPM255",
     "description": "Phomemo Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. Label maker machine with tape supports thermal labels and thermal transfer labels.\n\nJune Tailor JT-403 Quilt Label Fabric Sheets is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Bluetooth label maker",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V529-HKoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6WS53SJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6WS53SJ",
     "description": "Avery No-Iron Fabric Labels is the best-value option in this roundup, priced lowest without a real capability gap. Enjoy long-lasting organization with waterproof, durable labels designed to withstand multiple washing machine and dryer cycles. Label stickers are backed with a permanent adhesive that can be applied to a wide range of smooth surfaces, including fabric, water bottles, luggage, school supplies, and more with no iron required.\n\nAgainst June Tailor JT-403 Quilt Label Fabric Sheets, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easily organize and keep track of items with no-iron",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YYoDgW0nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000C0CJZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000C0CJZ",
     "description": "Avery Printable Fabric Sheets is a strong alternative worth comparing directly against the top pick. 5\" x 11\" printable fabric transfer sheets. Transfer text, images and pictures easily at home with a standard iron or using a professional heat press; full instructions for fabric paper are included in every pack.\n\nAgainst June Tailor JT-403 Quilt Label Fabric Sheets, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Easily personalize tote bags",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51S+fXPuHrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000MTO39S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000MTO39S",
     "description": "EQ Printables Inkjet Fabric Sheets, 1 Pack is the priciest pick in this lineup. You become a fabric designer as you scan in photos, flowers, love letters, or whatever.\n\nSide by side with June Tailor JT-403 Quilt Label Fabric Sheets, the real difference worth noting is eq printables (6 sheets) 8 1/2\" x 11\" inkjet fabric sheets.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print sharp, photo-quality images from your computer onto these soft (never rubbery!) fabric sheets",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419a1HUN1NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKBS7YQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKBS7YQ2",
     "description": "3X Fabric Tape Replace for Dymo Letratag Iron-On Fabric Labels for Clothing is a strong alternative worth comparing directly against the top pick. 5 feet (12mm) fabric iron-on label maker refills 18771, compatible with dymo letratag refills, black on white fabric label tape for clothing.\n\nSet next to June Tailor JT-403 Quilt Label Fabric Sheets, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "3-Pack of 1/2 inch x 6.5 feet (12mm) fabric iron-on label maker refills",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VPKCNdHxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB8GGC3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB8GGC3L",
     "description": "HOOBRO Floating TV Stand with LED Light Power Outlet for TVs up to 65” is the top pick in this comparison. The floating tv shelf features 3 ac outlets and 2 USB ports for easy charging of your tv, gaming console, wi-fi router, dvd and more. 4”w x 8”h, the floating entertainment center fits tvs up to 65\".\n\nSide by side with Snughome 55\" Floating TV Stand for TVs up to 65\", the real difference worth noting is with its rounded edges, the wall-mounted floating shelf is both stylish and safe.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Multi-port charging station & ambient lighting",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DB8Pk3E4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHYJ4TDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHYJ4TDC",
     "description": "Snughome 55\" Floating TV Stand for TVs up to 65\" is the top-tier pick in this comparison. This floating tv stand features stylish fluted tambour sliding doors, rounded edges, and a warm walnut wood-grain finish for a refined modern look. This fluted tv stand features two side cabinets with sliding tambour doors and a central open shelf, offering a well suited balance of concealed storage and display space.\n\nAgainst HOOBRO Floating TV Stand with LED Light Power Outlet for TVs up to 65”, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Elegant fluted design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412pWd+g60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UB062ZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UB062ZQ",
     "description": "WALI 2 Tier Glass Floating TV Wall Shelf for Projector is a strong alternative worth comparing directly against the top pick. 6lbs) per shelf, ensuring the safety and stability of your equipment. 2 Tiers height adjustable: elegant floating shelf for under tv shelf (with adjustable height) to free up floor space and enhance the look of your entertainment system.\n\nAgainst HOOBRO Floating TV Stand with LED Light Power Outlet for TVs up to 65”, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Sturdy glass floating shelves",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yBVGzJSjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDXRTSLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDXRTSLD",
     "description": "Mordchil HF Floating TV Stand is a strong alternative worth comparing directly against the top pick. This 55\"(l) tv shelf works with 32\" to 65\" tvs. This wall-mounted design frees up valuable floor space.\n\nHOOBRO Floating TV Stand with LED Light Power Outlet for TVs up to 65” covers similar ground, though you can assemble it in about 15 minutes by following the instructions is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Fits most tv sizes",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RVkxH5SHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBRJTMXV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBRJTMXV",
     "description": "7\" TV Stand with LED & Power Outlets for Under tv Shelf is a strong alternative worth comparing directly against the top pick. The floating tv cabinet equipped with 2 standard outlets and 2 USB ports, ideal for connecting your tv and other devices. Ambient lighting design enhance the levitation effect, creating a striking visual impact.\n\nWeighing this against HOOBRO Floating TV Stand with LED Light Power Outlet for TVs up to 65”, the open shelf design is convenient for tv media ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Floating tv cabinet equipped with 2 standard outlets and 2 USB",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418+WuqP-EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKFLDPLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKFLDPLW",
     "description": "7” Floating TV Stand with Power Outlet is a strong alternative worth comparing directly against the top pick. 9-foot power cord, our floating entertainment center ensures a reliable power supply for your tv, game consoles, cd players, and more. With clearly labeled parts and precision-drilled holes, our floating tv stand wall mounted is designed for easy installation.\n\nAgainst HOOBRO Floating TV Stand with LED Light Power Outlet for TVs up to 65”, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "43.7\"L x 11.0\"w x 8.9\"h",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412TG-dCbwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL658LST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL658LST",
     "description": "WALI 2 Tier Floating TV Wall Shelf for Projector is a low-cost pick that doesn't skip the essentials. 59 inches thick), supports max weight of up to 10kg (22 lbs). Walnut brown floating media shelf is equipped with two wire holes on both sides, facilitating organized placement and management of equipment wires.\n\nAgainst HOOBRO Floating TV Stand with LED Light Power Outlet for TVs up to 65”, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Each sturdy walnut brown shelf boasts generous dimensions",

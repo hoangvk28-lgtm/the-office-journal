@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "7,808",
     "imageUrl": "https://m.media-amazon.com/images/I/419pjtp0ZDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005T7XNDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005T7XNDK",
     "description": "5 x 12 inch dimensions, large enough for legal-size hanging folders while also accommodating letter-size documents in the same box.\n\nOn price, it comes in below ENGPOW File Box with Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No lock.",
     "specs": [
       "Dual letter/legal compatible",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6,117",
     "imageUrl": "https://m.media-amazon.com/images/I/51nPPyA9QPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08D6JLTXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08D6JLTXJ",
     "description": "Verify legal-size compatibility against the current listing's specific dimensions before ordering; this fireproof-marketed box with zipper pockets is sized generously enough for many legal-size use cases, combined with a lock for document security.\n\nOn the other side, Zipper is an added wear point.",
     "specs": [
       "Fireproof-marketed, generous sizing",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,864",
     "imageUrl": "https://m.media-amazon.com/images/I/51Ywia8nvNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09W5B4B8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09W5B4B8V",
     "description": "This box's mesh interior pockets add organizational structure for sub-documents alongside its main capacity, verify the specific listing's legal-size dimension support before ordering if legal-size compatibility is essential.\n\nOn the other side, Smaller than the dedicated dual-size Storex pick.",
     "specs": [
       "Mesh interior pockets",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,526",
     "imageUrl": "https://m.media-amazon.com/images/I/51c1uDWDoaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5STNV6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5STNV6J",
     "description": "Legal-size documents plus a 2-layer design add up to real weight, and this pick's wheels help offset the proportionally greater bulk that legal-size capacity requires compared to a letter-only box.\n\nThe real tradeoff against that pick: Heaviest pick in this comparison.\n\nOn the other side, Bulkier footprint given the wheeled base.",
     "specs": [
       "2-layer design with wheels",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,705",
     "imageUrl": "https://m.media-amazon.com/images/I/41vOA84B1YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I",
     "description": "Honesty note: check the current listing carefully, as this Vaultz product's title specifies letter size; if you need legal-size compatibility with genuine locking security, verify this specific dimension before ordering or consider the Vaultz dual-lock legal-compatible variant instead.\n\nOn the other side, Heavier than plastic alternatives.",
     "specs": [
       "Letter size confirmed, verify legal compatibility separately",

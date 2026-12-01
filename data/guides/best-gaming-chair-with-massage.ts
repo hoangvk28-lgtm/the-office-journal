@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "77,842 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eBv4NHyWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MRZ02TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MRZ02TL",
     "description": "The Homall Classic is the sensible default: a racing-style chair with a USB-powered massage lumbar pillow, a headrest pillow, recline from 90 to 155 degrees and a rocking function, rated for 300 lb on a 1.8mm steel frame.\n\nIt is by far the most widely reviewed chair here, which gives more buyer feedback to go on than any other pick, and it costs about $81 at the time of writing.\n\nThe massage is a basic vibrating pad, and there is no footrest; the Yaheetech adds one for slightly less.",
     "specs": [
       "Massage: USB vibrating lumbar pillow",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "2,278 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Sr+W5wr3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFGH7R5J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFGH7R5J",
     "description": "The Yaheetech is the lowest-priced chair here, and it includes a pull-out footrest along with a USB-powered massage lumbar pad.\n\nVentilated panels are designed to reduce heat buildup, the casters are SGS-certified, and it is rated for 300 lb. Buyer feedback is strong for the price.\n\nIt reclines only to 135 degrees, less than the Homall Classic, and it has no heat.",
     "specs": [
       "Massage: USB electric lumbar",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "1,337 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Drl7XdJlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2VXW8L9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2VXW8L9",
     "description": "This Homall model is the choice if third-party certification matters: its base is listed as BIFMA-certified, meaning it has been tested to an industry furniture standard.\n\nIt adds an on/off massage lumbar, a pull-out footrest, thick PU leather padding, 360-degree swivel and recline from 90 to 135 degrees.\n\nIts 270 lb rating is the lowest here, and it costs about $50 more than the Homall Classic at the time of writing.",
     "specs": [
       "Massage: on/off lumbar",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "24 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4137moEaXIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G91N3YR9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G91N3YR9",
     "description": "The Homall tech-fabric model is the pick if you want to place the massage where your back needs it: its 4D massage lumbar adjusts for height and depth, where most chairs here use a strap-on pillow.\n\nIt uses breathable tech fabric and pocket springs instead of PU leather, with linkage armrests, a footrest and recline to 135 degrees, rated for 300 lb.\n\nIt had very few buyer reviews at the time of writing.",
     "specs": [
       "Massage lumbar: 4D, height and depth adjustable",
@@ -164,7 +164,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "132 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Yy7RDnrqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWQXSNLX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWQXSNLX",
     "description": "The Dowinx Shiatsu is the only chair here with massage at the neck: a heated shiatsu unit at the headrest with three speeds, plus a separate dual-node lumbar pulse massage with three intensity levels.\n\nIt has a 4.8-inch pocket-spring cushion, a footrest and recline to 145 degrees, rated for 300 lb.\n\nIt costs more than the lumbar-only chairs, and buyer feedback is a little less positive than for several picks.",
     "specs": [
       "Neck massage: heated shiatsu, 3 speeds",
@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "304 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41l-IfescFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK5PQH4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK5PQH4J",
     "description": "The Dowinx heated model combines back heating with what Dowinx calls finger-simulation massage, a kneading-style motion rather than simple vibration.\n\nCooling breathable fabric and pocket springs are meant to offset the heat, and it reclines to 155 degrees, with a 350 lb rating, the highest here, and a one-year warranty.\n\nIt is the most expensive chair here at the time of writing.",
     "specs": [
       "Back heating",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "403 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tBVXQskJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRFNFGF3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRFNFGF3",
     "description": "The Meilocar Big and Tall suits taller users: its 17.9- to 22-inch seat range goes higher than most chairs here, and it reclines from 90 to 160 degrees, the widest range here.\n\nIt has a USB massage lumbar, a metal frame, cushioned rubber casters and a 330 lb rating, for about $90 at the time of writing.\n\nThe massage is a basic vibrating pad, and the larger frame takes more space.",
     "specs": [
       "Seat height: 17.9–22\"",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "769 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41in1T98NVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRD8344V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRD8344V",
     "description": "The Dowinx gel-pad chair is the one to choose if you run warm: it pairs pocket springs with a cooling gel pad, on breathable tech fabric.\n\nThe massage lumbar and headrest both adjust, and it has a footrest, recline to 135 degrees and a one-year warranty. Buyer feedback is solid.\n\nIt has no heat and reclines less than the Dowinx heated model.",
     "specs": [
       "Cushion: pocket springs with cooling gel pad",

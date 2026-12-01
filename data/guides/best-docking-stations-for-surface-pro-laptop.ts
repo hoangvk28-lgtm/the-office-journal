@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime is the full desk dock for a USB-C Surface: 14 ports, up to 160W total output, dual 4K display support and 10Gbps data, listed for USB-C Windows laptops.\n\nIt stays on the desk and charges the Surface through one cable. It costs about $170 at the time of writing.",
     "specs": [
       "Ports: 14",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41vRhWPsvhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQJWKBMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQJWKBMF",
     "description": "The Plugable 16-in-1 is the most complete dock for a Surface with Thunderbolt 4: certified, driverless, 16 ports, dual 4K display support and 100W charging.\n\nIt is the most expensive dock here at about $270 at the time of writing. On a Surface without Thunderbolt, a USB-C dock is the better value.",
     "specs": [
       "Thunderbolt 4 certified",
@@ -95,7 +95,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41e9eAIvbjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ",
     "description": "The UGREEN Revodok Pro 7-in-1 is the low-cost choice: two HDMI outputs listed for 4K 60Hz, 10Gbps data and 100W pass-through in a compact body, for about $27 at the time of writing.\n\nIt has no Ethernet or card reader.",
     "specs": [
       "Outputs: 2 x HDMI 4K 60Hz",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is the smaller, cheaper Thunderbolt 4 option: certified and driverless, with dual 4K HDMI or single 6K display support and 100W charging, in a compact desktop footprint.\n\nIt costs about $70 less than the Plugable 16-in-1 at the time of writing.",
     "specs": [
       "Thunderbolt 4 certified",
@@ -152,7 +152,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4",
     "description": "The Anker 8-in-1 adds gigabit Ethernet to two HDMI outputs and 85W pass-through in a compact size, for about $54 at the time of writing.\n\nIts small size suits Surface owners who undock often.",
     "specs": [
       "Outputs: 2 x HDMI",
@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Zt6JO09EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW85W3FV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW85W3FV",
     "description": "The Acer 9-in-1 offers two HDMI outputs in a compact dock for about $35 at the time of writing, but the listing gives few other details.",
     "specs": [
       "Ports: 9-in-1",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415StnCe4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWH4ZZ7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWH4ZZ7T",
     "description": "The Anker Nano 8-in-1 is the most portable option here, with 4K 60Hz HDMI, 10Gbps USB-C, two USB-A ports, an SD/TF reader and 85W pass-through, for about $30 at the time of writing.",
     "specs": [
       "HDMI 4K 60Hz",
@@ -233,7 +233,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/310OoVrsP4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM",
     "description": "The Anker Nano 13-in-1 supports up to three displays, with 10Gbps USB-C, up to 100W power delivery and a detachable 6-in-1 module that can travel with the Surface.\n\nThree displays depend on your Surface model's support.",
     "specs": [
       "Displays: up to 3",

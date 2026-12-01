@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 13,000+ Amazon ratings",
     "reviews": "13,000+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "On price, it comes in below KEFEYA Laptop Screen Extender, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No explicit video-call/webcam-interaction testing disclosed.",
     "specs": [
       "15.6-inch 1080P panel",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,800+ Amazon ratings",
     "reviews": "4,800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "6\" 1080P Computer Monitor Screen Extender w/Cover.\n\nOn the other side, Verify power draw against your specific work laptop's output.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 3,200+ Amazon ratings",
     "reviews": "3,200+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41fk87-k9oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V465K93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V465K93",
     "description": "On the other side, USB-A connection supplies less power than USB-C.",
     "specs": [
       "13.3-inch panel",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 300+ Amazon ratings",
     "reviews": "300+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51CxCTdyRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBLP5K9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBLP5K9G",
     "description": "The highest average rating among triple-screen picks, appropriate for a demanding work role needing maximum simultaneous screen real estate for spreadsheets, references, and communication tools open at once.\n\nThe real tradeoff against that pick: Highest price in this guide.\n\nOn the other side, Verify work laptop's USB-C power delivery supports this heavier load.",
     "specs": [
       "15.6-inch, adds two panels for triple setup",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 2,100+ Amazon ratings",
     "reviews": "2,100+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK",
     "description": "An integrated kickstand gives genuine positioning flexibility across a workday, letting you adjust the screen angle for video calls versus focused document work without needing a separate stand accessory.\n\nOn the other side, Verify kickstand stability under a full workday of adjustment.",
     "specs": [
       "15.6-inch ultra-slim IPS panel",

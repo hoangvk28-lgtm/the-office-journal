@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "64GB of storage for a large PDF library, color display for reviewing marked-up documents, and PDF annotation tools built into Amazon's reading ecosystem.\n\nLargest storage capacity of any device in this comparison. On price, it's actually priced above Amazon Kindle Scribe, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "64GB storage",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P",
     "description": "Same PDF annotation toolset as the Colorsoft without color or the larger storage tier, at a significantly lower price for buyers with a smaller document library.\n\nOn the other side, 16GB fills up faster than the Colorsoft's 64GB with a large PDF library.",
     "specs": [
       "16GB storage",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "On the other side, Full cloud document organization requires reMarkable Connect subscription.",
     "specs": [
       "Marker Plus stylus included",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "329",
     "imageUrl": "https://m.media-amazon.com/images/I/41StVO0JWOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP",
     "description": "95 inch display, though verify current PDF app support before buying if that's your primary use case.",
     "specs": [
       "10.95 inch color display",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "310",
     "imageUrl": "https://m.media-amazon.com/images/I/41BunSeRP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4KXMKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4KXMKF",
     "description": "Running Android means you can install dedicated third-party PDF readers with advanced organization tools beyond the built-in options on closed ecosystems.\n\nOn the other side, More expensive than the base Kindle Scribe or XPPen options.",
     "specs": [
       "Color E Ink display",

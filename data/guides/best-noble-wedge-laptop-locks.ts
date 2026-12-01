@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "110",
     "imageUrl": "https://m.media-amazon.com/images/I/31D1wwjTXYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00KUD3HBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00KUD3HBG",
     "description": "Sold directly under the Noble Locks brand that engineered the Wedge security slot design, tested to exceed 150 pounds of force in a 5-way pull test, a specific verified figure rather than vague marketing. The patented peripheral trap secures USB Type-C, USB, and HDMI cable accessories through the same lock, a useful detail not every Wedge lock in this comparison offers.\n\nSold directly by Noble Locks, the brand that designed the Wedge slot. On price, it's actually priced above Kensington N17 Dell Laptop Lock, which is worth weighing if cost is your deciding factor between the two.\n\n0 rating is solid but not the highest in this comparison.",
     "specs": [
       "Tested to exceed 150 lbs force in a 5-way pull test",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "350",
     "imageUrl": "https://m.media-amazon.com/images/I/31PZYIgSKKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N2AMAVA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N2AMAVA",
     "description": "6 stars, with a 5mm keying system and hidden-pin anti-pick technology. TAA compliance on this specific SKU matters for institutional or government procurement.\n\nOn the other side, Keyed only, no combination fallback.",
     "specs": [
       "Dell/Alienware Wedge slot, keyed with 5mm anti-pick pin system",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6",
     "imageUrl": "https://m.media-amazon.com/images/I/41iWHt-D9YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5N51895?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5N51895",
     "description": "A third brand entirely, StarTech names its compatibility with the Noble Wedge system explicitly, giving buyers a genuine second alternative to both Noble's own lock and Kensington's Wedge-compatible line. A ball-joint enables 360-degree rotation plus 90-degree pivot specifically to reduce strain on the lock slot over repeated use.\n\nOn the other side, Keyed only, no combination version.",
     "specs": [
       "Noble Wedge slot, keyed, TAA compliant",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "5",
     "imageUrl": "https://m.media-amazon.com/images/I/31uLMgX8JjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBM39BYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBM39BYR",
     "description": "62-inch head diameter for ultra-slim notebooks. An EVA foam spacer near the lock tip prevents scuffing the device.",
     "specs": [
       "Noble Wedge slot, ultra-slim 0.62 in head diameter",

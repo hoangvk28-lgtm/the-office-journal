@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ETIpufrvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWQMZPJC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWQMZPJC",
     "description": "SANSUI 34-Inch Curved Gaming Monitor UWQHD 3440 x 1440P 200Hz Ultrawide is our overall pick in this lineup. 34 Inch curved 1500r uwqhd (3440 x 1440) @ 200hz fast va ultrawide gaming monitor with ai built-in. 5°~15°(+/-2°) / Yes丨vesa compatible (100 x 100mm).\n\nSceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "34 Inch curved 1500r uwqhd (3440 x 1440) @",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413An7mLv8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY",
     "description": "Sceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R is a strong alternative worth comparing directly against the top pick. Seamlessly link your devices to our two HDMI ports and two displayport providing up to 240hz refresh rate, ensuring not only versatile connectivity but also a buttery-smooth visual experience for both work and play. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free.\n\nThe gap between this and SANSUI 34-Inch Curved Gaming Monitor UWQHD 3440 x 1440P 200Hz Ultrawide isn't in the essentials, it shows up in protect your eyes and enhance your comfort with blue-light shift technology.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Seamless connectivity & performance",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414ZncCtM8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQSX3QDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQSX3QDL",
     "description": "ZZA 34 Inch Ultrawide Curved Monitor Built in Speakers 4K Gaming Computer is a strong alternative worth comparing directly against the top pick. 34-Inch ultra-wide curved monitor with 3800r curvature and wqhd 3440x1440 resolution delivers stunning visuals and an expansive viewing experience for gaming and productivity. 100Hz refresh rate ensures fluid motion and reduced screen tearing, providing a competitive edge in fast-paced gaming scenarios.\n\nSANSUI 34-Inch Curved Gaming Monitor UWQHD 3440 x 1440P 200Hz Ultrawide is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive curved display",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Morac88L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN",
     "description": "Dell 32 Monitor S3225QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nImmerse yourself in 4K visuals with a va panel, which is the main thing that distinguishes this pick from SANSUI 34-Inch Curved Gaming Monitor UWQHD 3440 x 1440P 200Hz Ultrawide.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41332WBf4dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTK1C533?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTK1C533",
     "description": "Sceptre 34-Inch Curved Ultrawide WQHD Monitor (3440 × 1440) is a strong alternative worth comparing directly against the top pick. 1Ms mprt: colors fade and illuminate instantly with a 1ms response time, eliminating ghosting and piecing together precise imagery during action-packed scenes and gaming. A colorful LED light illuminates the back cover of the monitor, delivering a uniquely modern design.\n\nWeighing this against SANSUI 34-Inch Curved Gaming Monitor UWQHD 3440 x 1440P 200Hz Ultrawide, 21:9 Ultrawide: see more and do more with an ultrawide monitor ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "1Ms mprt",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41um0FZCuPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZL719V1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZL719V1",
     "description": "Alienware 34 Curved Gaming Monitor, AW3425DWM is a strong alternative worth comparing directly against the top pick. Bring virtual worlds to life with wqhd quality: explore your games' vast, detailed landscapes with wqhd resolution and fluid, responsive visuals in an iconically designed ultrawide gaming monitor. Whether you’re exploring open worlds or completing challenges, you’ll never miss a detail thanks to wqhd resolution and a 34” ultrawide panel with a 1500r curve.\n\nSANSUI 34-Inch Curved Gaming Monitor UWQHD 3440 x 1440P 200Hz Ultrawide is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Bring virtual worlds to life with wqhd quality",

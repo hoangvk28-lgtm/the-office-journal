@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e-T-f1TGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HUQZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HUQZ6",
     "description": "Swingline Stapler is the top pick in this comparison. Bold rio red stapler with all-metal construction is designed for durability. The 747 stapler is intended for desktop use.\n\nThe gap between this and Bostitch Office Stapler Heavy Duty isn't in the essentials, it shows up in unlatch the stapler and you're ready.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Bold rio red stapler with all-metal construction is designed for durability",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51cD6yhXdcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMJL71CL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMJL71CL",
     "description": "Bostitch Office Stapler Heavy Duty is a strong alternative worth comparing directly against the top pick. Includes black stapler and 1,250 staples. No-jam technology eliminates frustrating staple jams.\n\nFlat clinch design for flatter and neater paper stacks, a detail worth checking closely before choosing between this and Swingline Stapler.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Black stapler and 1,250 staples",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-VIRC-XnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Y2X8GS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Y2X8GS6",
     "description": "Famassi Dream Color Acrylic Stapler and Tape Dispenser Set is a strong alternative worth comparing directly against the top pick. This office supplies set includes several of the most commonly used work and study tools, suitable for many occasions, such as schools, offices, meeting rooms, etc. Office desk accessories are not only elegant and stylish, but also practical.\n\nSet next to Swingline Stapler, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Packing listing",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VYUGS83AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZJQJQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZJQJQH",
     "description": "Black Desk Organizer Set is the premium option here, positioned above the rest on price. This black office supplies contains 1x desk drawer organizer, 1x stapler, 1x staple remover, 1000x staples, 1x tape dispenser, 1x tape, 1x office scissor, 20x binder clips, 200x paper clips, 100x sticky note. The black office supplies is great for office clerks, students, teachers, designers, officers and civil servants who always have to relate to the paperwork.\n\nSwingline Stapler is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Black office supplies contains 1x desk drawer organizer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E4xAQ9q3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ74RB6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ74RB6F",
     "description": "Mini Stapler with Staple Remover is a low-cost pick that doesn't skip the essentials. 10 staples, ensuring secure and reliable stapling for documents, receipts, and notes. Features a convenient staple remover at the tail end, allowing for quick and easy staple removal without damaging papers.\n\nSwingline Stapler is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Compatible with no.10 staples",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nDkSePhnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWXCL59W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWXCL59W",
     "description": "Topwey 360 Rotating Pencil/Pen Holder for Desk in Black is a strong alternative worth comparing directly against the top pick. This cute desk accessories can rotate 360 degrees, making it more flexible to access. This office supplies has 7 compartments of different heights can storgage pencils, markers, scissors, sticky notes, notebooks, paper clips.\n\nSwingline Stapler covers similar ground, though this desk organizer is also an ideal gift choice is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Unique design",

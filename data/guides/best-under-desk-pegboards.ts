@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.9 stars from Amazon ratings",
     "reviews": "66 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31h2QOu6ArL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJ21TD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJ21TD4",
     "description": "2 inches, it's a moderate size that should sit clear of most seating positions, though it's still worth measuring your knee clearance before installing given how close the mounting position sits to where your legs go.\n\nThe standout detail is that no-drill clamp avoids permanent desk modification. Balancing that out, narrower focus on cables rather than general accessory storage.",
     "specs": [
       "30.2 inch tray length",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "428 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tGKIBolqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTQND9BL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTQND9BL",
     "description": "A desk-side clamp organizer that sits at the edge rather than deep underneath, which meaningfully reduces the knee-clearance concern of a fully under-desk placement while still keeping small accessories off the desk surface.",
     "specs": [
       "Fits flat edge 0.4 to 2.2 inches",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "744 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XfsAb0YwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK13ZHNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK13ZHNJ",
     "description": "The extra length means more of the tray sits within potential knee clearance depending on exactly where you position it, worth test-fitting mounting position before finalizing placement.\n\n36 inch length covers wider desks in one tray. Both are worth keeping in mind before deciding.",
     "specs": [
       "36 inch tray length",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "54 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41oUaLqsLtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4R17HMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4R17HMV",
     "description": "A clamp-on metal shelf with a small pegboard section, positioned at the desk edge rather than deep underneath, which keeps it clear of most seating positions while still adding hanging and shelf storage.\n\nThe compact design means this trades some capacity for reduced knee-clearance impact compared to a full-length under-desk tray, appropriate for buyers prioritizing legroom over maximum storage.",
     "specs": [
       "Metal clamp-on shelf",

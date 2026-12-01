@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H27zmeiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8HMDRYZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8HMDRYZ",
     "description": "A 110V AC inverter supports most household AC needs excluding heating appliances over 270W, and pass-through charging is documented as supported.\n\nTwo LED flashlights, one on top with two brightness levels and one on the side with three modes including SOS, add genuine emergency utility. Three recharge methods (wall outlet in 7 hours, car adapter in 9 hours, or an optional solar panel) give real flexibility for a station this compact.",
     "specs": [
       "148Wh, 200W (270W max), 3.3 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41poUu4jdBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQQKSQ3H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQQKSQ3H",
     "description": "This 280Wh station delivers 300W max output (AC outlet) through multiple charging ports: dual AC outlets, a DC port, three 5V/3A USB ports, and a QC USB port, with an LED flashlight offering reading and SOS modes. At about 5 lbs with a handle, it's easy to fit in a car for indoor or outdoor use.\n\nThree charging methods (home AC outlet, DC5521 13V-23V solar panels sold separately, or 12V car charging cable) work with a built-in MPPT controller, and the listing specifically warns that devices over 300W, especially heat-prone appliances, can damage the unit. Built-in BMS covers short-circuit, over-current, over-voltage, and overload protection, with a 12-month customer support commitment and a specific recommendation to recharge at least every half-month if idle.",
     "specs": [
       "280Wh, 300W max, ~5 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lUtZAkajL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CXN4TZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CXN4TZR",
     "description": "This 256Wh LiFePO4 station delivers 300W continuous power with a 600W peak surge through pure sine wave output, safe for laptops, mini fridges, CPAP machines, and drones. Six output ports include an AC outlet, dual DC5521 ports, a car cigarette lighter port, an 18W USB-A, and a 60W USB-C PD.\n\n3000 charge-discharge cycles document nearly a decade of regular use, backed by 6-layer BMS protection and pass-through charging that lets you charge the station and devices simultaneously. 5 hours, with a built-in MPPT controller optimizing solar efficiency and a 3-level LED light with SOS mode for emergencies.",
     "specs": [
       "256Wh, 300W (600W surge), 6.4 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Ey75o-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6",
     "description": "5 lbs, this is documented 17% lighter than the industry average for its class, with an integrated handle built for long hikes. Six devices connect at once across 2 AC outlets, a 100W USB-C PD port, 2 USB-A ports, and a 120W car port, with 300W rated output and 600W peak surge.\n\nPremium LiFePO4 chemistry delivers over 4000 charge cycles before dropping to 70% capacity, a documented 11-plus year service life. 5 hours, flexible for different outdoor setups.",
     "specs": [
       "292Wh, 300W (600W surge), 7.5 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51EYmeAgokL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPL49B23?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPL49B23",
     "description": "This 111Wh (30,000mAh) station documents specific real-world runtimes: 6+ phone charges, 3+ tablet charges, about 2 hours running a 40W CPAP, and about 10+ hours for a small fan, concrete numbers rather than vague claims. The included 21W foldable panel reaches full charge outdoors in 6-7 hours with a genuine 23% conversion efficiency and 10 different DC connector sizes for wide compatibility.\n\n92 lbs) are backpack-portable. A 3-level LED flashlight and a separate 2-level light panel both include SOS mode, and an AC charger reaches full charge in about 6 hours, positioning this specifically for hiking, off-grid, and power-outage emergency kits.",
     "specs": [
       "111Wh, includes 21W solar panel (23% eff.)",

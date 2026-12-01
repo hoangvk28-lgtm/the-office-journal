@@ -184,7 +184,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-TkueeUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D",
     "description": "This is a wood-built clock, the listing confirms real wood construction rather than a printed wood-look finish, at a compact 4-3/8 inch diameter. The light brown tone shows real wood grain in a way plastic alternatives cannot replicate.\n\nConfirmed real wood material, not a printed finish. On price, it's priced at an unlisted price you'll need to confirm on Amazon, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "4-3/8 inch diameter",
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41yZW1xjgmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4",
     "description": "Unlike the fully wood-built pick above, this flip clock pairs a walnut wood base with a black flip display and electronic movement, so the wood construction covers the base rather than the entire housing. It still gives real wood material presence on a desk, just combined with a different display style.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Walnut wood base",

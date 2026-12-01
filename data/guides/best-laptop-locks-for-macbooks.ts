@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "1",
     "imageUrl": "https://m.media-amazon.com/images/I/310zWAukINL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXK64SS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXK64SS4",
     "description": "Cradles the whole MacBook chassis in adjustable arms sized for 11 to 16-inch laptops with explicit MacBook Pro 16-inch compatibility, so nothing attaches to a vent, port, or adhesive surface at all. Scratch-resistant bumpers protect the finish during repeated insertion and removal, and side port access is preserved once seated.\n\nOnly pick here that fits across MacBook Air and Pro sizes without generation-specific validation. On price, it's actually priced above AboveTEK Laptop Locking Cable for MacBook Pro 14/16, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not travel-friendly compared to a cable-based lock.",
     "specs": [
       "Adjustable arms fit 11-16 inch laptops, works across MacBook Air and Pro sizes",
@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "40",
     "imageUrl": "https://m.media-amazon.com/images/I/51Zj2IkuZ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F388FSN3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F388FSN3",
     "description": "56 feet and a rotatable housing that avoids blocking speakers or airflow. A soft silicone contact point protects the aluminum finish at the vent.\n\nOn the other side, Keyed only.",
     "specs": [
       "6.56 ft cut-resistant steel cable, longest in this comparison",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/31LttUDlWsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG37WWDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG37WWDC",
     "description": "A corner-mounted adapter validated for M2 through M5 13-inch MacBook Air generations, described as the smallest MacBook lock-slot adapter available, keeping the tapered chassis edge and port clearance intact. Once installed it accepts any Standard T-Bar cable lock.\n\nOn the other side, Limited review history at time of research.",
     "specs": [
       "Corner-mount adapter validated for M2-M5 13-inch MacBook Air",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "1",
     "imageUrl": "https://m.media-amazon.com/images/I/41W5M6dGKDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFBLWPSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFBLWPSS",
     "description": "The keyed version of the Compulocks corner adapter above, sharing the same M2-M5 MacBook Air validation at nearly a bit less than the combination version. This is the smallest MacBook lock-slot adapter Compulocks sells, chosen specifically to avoid interfering with the Air's tapered chassis edge. The real tradeoff against that pick: No combination code fallback if a key is lost. On the other side, Very limited review history at time of research.",
     "specs": [
       "Corner-mount adapter validated for M2-M5 13-inch MacBook Air",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "22",
     "imageUrl": "https://m.media-amazon.com/images/I/416zKXHc4nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDGNR813?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDGNR813",
     "description": "The keyless combination mechanism offers thousands of possible codes with tool-free installation.\n\nOn the other side, Attachment method less precisely documented than a purpose-built adapter.",
     "specs": [
       "Universal fit across iPad, tablet, laptop, and MacBook",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "47",
     "imageUrl": "https://m.media-amazon.com/images/I/31dMK5dSvRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GPPTVVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GPPTVVW",
     "description": "5mm audio port and turns a screw to seat, adding a 7mm x 3mm slot that accepts any Standard T-Bar cable lock sold separately. This works across older MacBook models with a headphone jack rather than being chassis-generation specific like the Compulocks adapters.\n\nOn the other side, Occupies the audio port while installed.",
     "specs": [
       "Audio-port mount, no adhesive, 7mm x 3mm slot output",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "1",
     "imageUrl": "https://m.media-amazon.com/images/I/31wwk7lTRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F54QP2MP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F54QP2MP",
     "description": "Attaches through the MacBook Pro's air vent for 14 and 16-inch Apple Silicon models, tool-free with no adhesive or screws, while explicitly preserving full port access unlike locks that occupy or block a nearby port. 5-foot galvanized steel cable ships with two keys.\n\nThe real tradeoff against that pick: Highest price among the MacBook Pro vent locks in this comparison.\n\nOn the other side, Essentially no review history.",
     "specs": [
       "6.5 ft galvanized steel cable, tool-free vent attachment",
@@ -366,7 +366,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "33",
     "imageUrl": "https://m.media-amazon.com/images/I/31a18CQh4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P",
     "description": "7-meter cut-resistant cable and a resettable 4-digit combination lock, so there's nothing else to buy separately. It works across MacBook, Surface, Dell, and other audio-port-equipped devices, not just MacBook.\n\nOn the other side, Doesn't fit current MacBooks without an audio port.",
     "specs": [
       "Audio-port anchor with included 1.7m cut-resistant cable",

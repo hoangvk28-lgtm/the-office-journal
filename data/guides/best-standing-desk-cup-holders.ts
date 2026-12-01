@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "762",
     "imageUrl": "https://m.media-amazon.com/images/I/41C-eWZ9gfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYZG2YBY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYZG2YBY",
     "description": "This clamp attaches directly to the desktop edge rather than a frame leg, meaning it travels naturally with your standing desk at any height. \\n\\nIts wide clamp opening also accommodates the thicker desktop edges common on many standing desk models.\n\nIt leads this comparison on the strength of its combination of rating, review volume, and build quality, worth weighing directly against the Universal Large Desk Cup Holder Clamp.\n\nOn the other side, Bulkier than compact clip designs.",
     "specs": [
       "Desktop-edge clamp, moves with height adjustment",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "171",
     "imageUrl": "https://m.media-amazon.com/images/I/314m46JYkhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH231Z93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH231Z93",
     "description": "This clamp's universal fit and reinforced plastic construction handle the thicker desktop edges common on standing desks, since many height-adjustable desktops use a laminated multi-layer construction thicker than a standard desk.\n\nSet against the OOKUU Upgraded Large Desk Cup Holder Clamp, the tradeoff here comes down to price versus material and cavity depth, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Plastic may wear faster than metal under frequent height-adjustment vibration.",
     "specs": [
       "Universal clamp fit for thick edges",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "107",
     "imageUrl": "https://m.media-amazon.com/images/I/41O6g1jvklL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8M2JYP1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8M2JYP1",
     "description": "The rotating base lets you reposition the cup as your reach angle changes between sitting and standing height, a genuine standing-desk-specific usability benefit over a fixed-angle holder.\n\nRelative to the Universal Large Desk Cup Holder Clamp, this pick leans toward a different priority, whether that's a lower price, extra depth, or a hybrid feature the sibling pick skips.\n\nOn the other side, Smaller review count than top picks.",
     "specs": [
       "360° rotating clamp base",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "324",
     "imageUrl": "https://m.media-amazon.com/images/I/31kr6fpVxgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG16LSPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG16LSPG",
     "description": "The deeper cavity on this variant provides extra insurance against spilling during the desk's raising and lowering motion, especially relevant if your desk motor moves at a faster or jarring speed. A tall tumbler stays more securely contained here than in a shallow-ring alternative.\n\nCompared with the 360° Rotating Desk Cup Holder above, this pick trades some of that pick's proven track record for a different balance of price and feature set, worth weighing against your own priorities.\n\nOn the other side, Higher price than the standard-depth version.",
     "specs": [
       "Deeper cup cavity",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/61tWyW9bgvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRMMZ3RG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRMMZ3RG",
     "description": "This budget clip still mounts to the desktop edge and travels with height adjustments, using a covered cavity for genuine spill resistance during transitions despite its lower price point.\n\nSet against the OOKUU Deeper Desk Cup Holder, the tradeoff here comes down to price versus material and cavity depth, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Small review count.",
     "specs": [
       "Desktop-edge clip mount",

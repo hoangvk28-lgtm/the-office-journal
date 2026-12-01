@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mkvmmoaVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSK5XNNM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSK5XNNM",
     "description": "3af/at/bt standards with up to 90W PoE++ power output per port, a dramatically higher per-port wattage than the budget alternatives in this comparison that typically average 8-24W per port. Its IP67-rated waterproof housing with sealed cable glands is built for reliable outdoor operation.\n\nCompared to the YuLinca, YuanLey, and budget picks below, this one's per-port LED indicators for power and network connection status give installers real-time troubleshooting visibility across all four ports simultaneously.\n\nBest for buyers who need to power high-wattage devices like PTZ cameras with heaters from an outdoor 4-port unit.",
     "specs": [
       "Up to 90W PoE++ per port, IEEE 802.3af/at/bt",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21W3VKtd1EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBVHYFYK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBVHYFYK",
     "description": "This extender's listing specifically states industrial-grade waterproof shell protection suitable for outdoor use as well as complex indoor environments like warehouses and garages, at the lowest price in this comparison. Its 3-level cascading support extends coverage to 250 meters at a reduced 10Mbps speed when needed.\n\nCompared to the 90W PoE++ pick above, this one's more modest 30W max input with 24W max output per port covers standard PoE devices like IP cameras and access points without the premium price of high-wattage support most installations don't actually need.\n\nBest for buyers who want a low-cost outdoor 4-port extender for standard-wattage devices.",
     "specs": [
       "1 in 3 out, 30W max input, 24W max output per port",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31AcxcguAyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQKT1N7F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQKT1N7F",
     "description": "This extender's listing specifically states that a single output port can reach 250m at a reduced 10Mbps when extend mode is enabled, for a total combined distance of 350m across the unit, the longest single-unit distance option in this comparison. Its IP66-rated unibody housing with a seamless design is specifically built to withstand harsh outdoor environments.\n\nCompared to the YuLinca pick above, this one's VLAN isolation on all three output ports prevents data leakage between connected devices, a genuine network security feature at a similarly low price point.\n\nBest for buyers who need to reach one device at extended distance while still powering two others at standard range.",
     "specs": [
       "IP66 waterproof, 250m extend mode (350m total)",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OFylVCRGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYJH75CM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYJH75CM",
     "description": "This extender's listing specifically states VLAN isolation that effectively isolates broadcast storms to stabilize the whole network, alongside 10/100Mbps auto-negotiation designed to guarantee fluent HD video playback for surveillance cameras specifically. Its IP66 dustproof and rainproof housing runs stably between -10C and 55C for open-air installations like gardens and parking lots.\n\nCompared to the YuanLey pick above, this one's specific framing around HD video surveillance stability, combined with 3-level cascade support for solving long-distance CCTV wiring issues, targets camera-focused installations directly.\n\nBest for buyers specifically installing a multi-camera CCTV system in an open-air outdoor location.",
     "specs": [
       "IP66 waterproof, -10C to 55C operating range",

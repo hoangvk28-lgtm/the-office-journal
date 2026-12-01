@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OssqYJ3mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMXLYNLC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMXLYNLC",
     "description": "Four industrial casters give this genuine mobility, rated to a maximum load of 350 lbs even while rolling, a notably high figure for a cabinet with wheels. Two of the four casters include a closing device specifically for stability once the unit is positioned where it needs to be.\n\nBoth file drawers accept three sizes, legal, letter, and A4, with a single lock securing the drawer that holds sensitive papers. Six storage shelves plus four hooks round out the interior, giving space for briefcases, mugs, or umbrellas beyond just document storage, and the desktop is wide enough to run two machines simultaneously.",
     "specs": [
       "4 industrial casters, 350 lb rated load",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aNzos3g0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTTYNWH9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTTYNWH9",
     "description": "A two-tier layout splits storage between a top shelf and an opening middle shelf, giving distinct zones for different item types rather than one uniform space. Two drawers handle the rest, one smaller drawer for odds and ends and a second sized specifically for letter documents, though notably not legal or A4.\n\nA locking cabinet door secures confidential files and personal items separately from the open shelving above. Four rolling casters on the base let it move freely around a home office, and the particle board plus sturdy metal frame construction is built specifically to hold that mobile design together over repeated use.",
     "specs": [
       "2-tier open shelving + 2 drawers",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517wOTF7u+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPR261PC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPR261PC",
     "description": "Four concealed cupboards, each with its own easy-glide drawer, are built into a 60 inch wide, extra tall space-saving structure, giving more individual storage zones than a simpler two-door cabinet design. Inset paneling paired with exquisite handle detailing is a deliberate style choice aimed at blending country and coastal aesthetics rather than a plain modern look.\n\nHigh-grade MDF wood is specifically tested for liquid and stain resistance rather than just claimed to be durable, and a thickened, bevelled base is engineered specifically for stability. The documented 450 lb weight capacity is a high figure, worth noting for anyone planning to load it with heavier items.",
     "specs": [
       "60in W x 15.75in D x 36.02in H",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aS+kXP8LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H711XHF3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H711XHF3",
     "description": "Three adjustable drawer spaces let the file-hanging bar reconfigure for legal, letter, or A4 size, so switching document formats later does not require replacing hardware. A sliding barn door specifically prevents dust buildup while adding visual interest, and open storage shelves alongside it allow items inside to stay visible for quick identification.\n\n2 inch desktop comfortably runs three machines simultaneously. An integrated LED light strip provides basic illumination for the shelf area, a detail most plain file cabinets in this cluster do not include.",
     "specs": [
       "47.2in desktop, 2 drawers, 3-way adjustable rails",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WLQdYGjPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT8B1DT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT8B1DT5",
     "description": "Both drawers use an updated hanging-rail system built specifically for legal, letter, and A4 folders, and both include a built-in lock and key, unlike some similarly sized cabinets that secure only one drawer. The fully extendable bottom drawer reaches items at the very back without the slide binding, a detail that trips up cheaper full-extension designs.\n\nFour open shelves above the drawers, double the shelf count of similarly sized competitors, keep frequently used supplies and equipment visible and within reach. 5 inch desktop supports two devices running side by side, and anti-tip hardware ships standard with the MDF and metal-frame construction.",
     "specs": [
       "43.5in desktop, 2 lockable drawers",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ypQtAMMJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS8ZZPDJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS8ZZPDJ",
     "description": "This ships as two freestanding pieces, a 63 inch desk and a separate 32 inch lateral filing cabinet, that can be arranged together as an L-shaped setup or placed apart for a different layout, more configuration flexibility than a fixed one-piece credenza offers. The cabinet includes a smaller drawer for general supplies plus a larger drawer built for hanging letter-size folders, along with a lockable compartment specifically meant for important items.\n\n2 inch thick compressed board is built for durability, and a wide storage shelf beneath the desktop adds space for books or supplies beyond the drawers. The vintage color combination with black accents is a deliberate style choice that will read differently depending on the rest of the room's palette.",
     "specs": [
       "63in desk + 32in filing cabinet, 2-piece set",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hTrhg8NbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT875YG7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT875YG7",
     "description": "Both file drawers use an adjustable hanging-rail system that slides to fit Legal, Letter, or A4 folders interchangeably, so switching document sizes later does not require new hardware. 3 inch desktop is wide enough to run two pieces of equipment side by side, whether that is a printer and a scanner or a laptop and a desk lamp.\n\nA built-in outlet with two AC sockets and two USB ports can power up to four devices at once, and two open shelves above the drawers keep frequently used supplies within reach rather than buried in a drawer. The MDF and metal-frame construction includes anti-tip hardware standard, which matters more in households with kids or pets than in a closed office.",
     "specs": [
       "43.3in wide desktop, 2 file drawers",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S4N750yjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H36FM377?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H36FM377",
     "description": "Each drawer here rolls on smooth wheels at the bottom for easier access, an uncommon detail among lateral file cabinets, and is individually rated to hold up to 55 lbs while fitting letter or A4 size file boxes. Five open storage cubes above the drawers include two adjustable shelves, giving a mix of visible and enclosed storage in one unit.\n\nThe finish uses eco-friendly, water-based paint certified to meet 16 CFR Part 1303 formaldehyde and lead safety standards, worth noting for anyone sensitive to off-gassing from new furniture. Gold handles against a sleek minimalist body are meant to double as either a filing cabinet or a decorative credenza depending on where it is placed.",
     "specs": [
       "2 drawers, rolling-wheel access, 55 lbs each",

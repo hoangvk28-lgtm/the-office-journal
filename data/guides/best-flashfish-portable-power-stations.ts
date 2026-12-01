@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jaOhajS1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T48L6CF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T48L6CF",
     "description": "0 USB, and one auto-sensing USB port. 07 lbs with a soft handle, it's easy to store in a backpack or car.\n\nA user-friendly LCD display with separate AC/DC control buttons simplifies operation, clearly showing remaining power and charge status even in low-light camping conditions. 5 hours, car charger in 5 hours, or Flashfish's compatible 60W solar panel sold separately in 5-6 hours) give genuine flexibility, backed by a BMS with voltage control and short-circuit protection plus a 12-month warranty.",
     "specs": [
       "151Wh, 200W, 4.07 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XDplmDjwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H44ZCK24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H44ZCK24",
     "description": "This 400Wh (109,200mAh) station steps up from Flashfish's smaller models with a genuine 400W AC output (800W surge) across 9 total ports including an AC outlet, 3 USB ports, a USB-C port, 3 DC ports, and a car port. It's documented as an ideal solution to power electric grills, coffee makers, and similar appliances that smaller stations can't handle.\n\n0 inches, this stays light enough to carry with one hand despite the capacity increase, with an integrated carry handle for moving between rooms during outages. Three charging methods (AC wall, Flashfish's 100W solar panel sold separately, or car outlet) reach a full charge in 9-10 hours, and a built-in BMS protects against overcurrent, overvoltage, and over-temperature for clean, quiet, fumeless outdoor power.",
     "specs": [
       "400Wh, 400W (800W surge), 8.44 lbs",

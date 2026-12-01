@@ -187,7 +187,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,060 Amazon ratings",
     "reviews": "3,060 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31iBWghoXML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKBZ28T4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKBZ28T4",
     "description": "Explicitly marketed as cruise approved, meaning it's designed without the surge-protection circuitry most cruise lines prohibit for boarding compliance. Strong rating base as evidence buyers have successfully used this on cruises.\n\nExplicitly designed for cruise-line compliance. On price, it's actually priced above Cruise Essentials, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not usable internationally on 230V circuits.",
     "specs": [
       "Cruise-approved design, 4ft cord",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 7,912 Amazon ratings",
     "reviews": "7,912 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31NwD9wXW2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWY8FBFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWY8FBFP",
     "description": "Explicitly no surge protector by design for cruise compliance, at the most affordable price in this guide, with 6 outlets for more cabin capacity. ETL listed for basic electrical safety.\n\nOn the other side, Ultra flat design may feel less sturdy.",
     "specs": [
       "6 outlets, no surge protector, ETL listed",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 10,415 Amazon ratings",
     "reviews": "10,415 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/318aKVnZqgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMF7PJ4X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMF7PJ4X",
     "description": "On the other side, Risk of conservative confiscation at boarding if it resembles a prohibited surge protector.",
     "specs": [
       "Travel-focused, 22.5W USB",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,879 Amazon ratings",
     "reviews": "3,879 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31mZFgA530L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ1G18T3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ1G18T3",
     "description": "A ultra-thin, compact design that packs easily for a cruise cabin, with a strong rating base for general travel reliability. Not explicitly marketed as cruise approved.\n\nThe real tradeoff against that pick: Not explicitly marketed as cruise approved.\n\nOn the other side, Risk of confiscation if resembling a prohibited surge protector.",
     "specs": [
       "Ultra-thin, small design",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 28,893 Amazon ratings",
     "reviews": "28,893 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41KswK3B2OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V32PJ59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V32PJ59",
     "description": "On the other side, Verify current cruise line policy before travel.",
     "specs": [
       "3 outlets, 4 USB ports (22.5W)",

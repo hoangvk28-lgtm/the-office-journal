@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-39oI5gtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK",
     "description": "The Rocketbook Core is a strong value pick for students, letting you take notes on real paper all semester and scan them into cloud folders organized by class. This is a reusable paper notebook (write with a pen, then scan the pages with a phone app to digitize them before wiping the pages clean and reusing the notebook).\n\nOn price, it's actually priced above Rocketbook Flip Reusable Smart Notepad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No on-device digital storage.",
     "specs": [
       "Reusable paper notebook, Type 1",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41dnaLOfVqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JPMDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JPMDC",
     "description": "This executive-size Rocketbook Flip is compact enough to carry easily between classes without adding much bulk to a backpack. This is a reusable paper notebook (write with a pen, then scan the pages with a phone app to digitize them before wiping the pages clean and reusing the notebook).\n\nOn the other side, No on-device digital storage.",
     "specs": [
       "Reusable paper notebook, Type 1",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41oSOgieC8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087QN42VM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087QN42VM",
     "description": "This Rocketbook Flip bundle includes the compatible pen and cleaning cloth, removing the guesswork of buying a separate erasable pen as a student on a budget. This is a reusable paper notebook (write with a pen, then scan the pages with a phone app to digitize them before wiping the pages clean and reusing the notebook).\n\nOn the other side, No on-device digital storage.",
     "specs": [
       "Reusable paper notebook, Type 1",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41vRcKAD-ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LDXHC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LDXHC2",
     "description": "This Smart Sync set combines a reusable notebook with real-time digital writing capture at a student-friendly price point. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nThe real tradeoff against that pick: Smaller brand, verify current reviews.\n\nOn the other side, OCR and text conversion accuracy should be verified.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4114LI7TXAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR2PZ5LC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR2PZ5LC",
     "description": "The Yuan set gives students a compact, affordable way to get real-time synced notes during lectures, with the pen and notebook included together. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Pen requires periodic charging.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM5RJPa2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C",
     "description": "SyncPen's OCR feature can help make handwritten class notes searchable text, useful when studying for exams and searching for a specific topic across a semester of notes. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Smaller ecosystem than larger brands.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "The reMarkable 2 is a bigger investment than any paper-based option in this guide, worth considering only if you know you'll use it daily across a full course load. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nThe real tradeoff against that pick: Significantly more expensive than paper-based student options.\n\nOn the other side, Verify current cloud subscription requirements.",
     "specs": [
       "E-ink digital notebook device, Type 2",

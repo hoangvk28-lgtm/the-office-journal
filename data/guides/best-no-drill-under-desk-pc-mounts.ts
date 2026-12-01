@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "3.7 stars from Amazon ratings",
     "reviews": "6 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41WbZodJeTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H24RR3F2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H24RR3F2",
     "description": "It leads this comparison on the strength of its balance between price and disclosed capacity, and it's worth weighing directly against the VIVO Adjustable Clamp before deciding.",
     "specs": [
       "Fully wrapped clamp design",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "396 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31eCcCtZEoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHF5W87B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHF5W87B",
     "description": "\\n\\nAs with any no-drill mount, this clamp-based approach trades some maximum weight capacity for reversible, damage-free installation, verify your case's actual weight fits comfortably within its rated range.\n\nSet against the Under Desk PC Mount & CPU Holder, the tradeoff here comes down to price versus disclosed weight capacity, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Lower weight capacity than a drilled mount, verify against your case weight.",
     "specs": [
       "Leg-clamp, no-drill mechanism",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "54 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416Qk72eERL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCY4Q147?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCY4Q147",
     "description": "\\n\\nThe moderate review count is worth weighing against the strong rating, and as a renter-friendly option, genuine damage-free removal deserves verification through current reviews before assuming any no-drill claim guarantees it.\n\nRelative to the VIVO Adjustable Clamp, this pick leans toward a different priority, whether that's a higher capacity rating, a lower price, or a mounting method suited to a different install situation.\n\nOn the other side, Moderate review count relative to the largest-volume pick.",
     "specs": [
       "No-drill leg-clamp",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "28 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41n5BLsmv7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLYK9NPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLYK9NPM",
     "description": "\\n\\nAs with the other clamp-based no-drill picks here, this is the same underlying mechanism family as our without-screws guide, verify current reviews specifically address long-term holding without loosening over months.\n\nCompared with the JOY worker Under Desk PC Mount for Standing Desk above, this pick trades some of that pick's proven track record for a different balance of price and capacity, worth weighing against your own priorities.",
     "specs": [
       "No-drill compact clamp",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QJrtDu-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161",
     "description": "FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is the strongest all-around choice here. Powered by an all-metal corexy frame and 20,000mm/s2 acceleration, adventurer 5m pro reaches speeds up to 600mm/s.\n\nCreality K2 Plus Combo 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Powered by an all-metal corexy frame",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rj5NxsH6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY119F9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY119F9G",
     "description": "Creality K2 Plus Combo 3D Printer is the priciest pick in this lineup. K2 plus combo multi-color flagship printing, exciting for you to combine. 600Mm/s high speed printing: creality 3D printer k2 plus combo adopting industry-grade foc step-servo motors for the xyz axis and extrusion, step-servo motor system 30000mm/s2 accelaration, 40mm3/s high-flow and quiet.\n\nFLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Multi color printing with all-new cfs",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qpKUZLCvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYP89RTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYP89RTN",
     "description": "Snapmaker U1 3D Printer, 4-Toolhead with 5s Toolchanger, Multi-Color Printing is a strong alternative worth comparing directly against the top pick. Unlike traditional filament-changing systems, snapmaker u1 3D printer swaps toolheads instead of repeatedly loading, unloading, and purging filaments. Snapmaker u1 3D printer combines rigid and flexible materials, water-soluble supports, and engineering materials in a single print.\n\nSet next to FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Powered by the snapswap system, snapmaker u1 multi-color 3D",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xbPAz2wFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V",
     "description": "Creality K2 Combo (A) 3D Printer is a strong alternative worth comparing directly against the top pick. Multicolor 3D printing: 4 × cfs for up to 16 colors. Silent mode for a quieter printing experience.\n\nWeighing this against FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System, pre-assembled for plug and play ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Multicolor 3D printing",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NfqOxbqAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT818HCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT818HCH",
     "description": "Bambu Lab P2S Combo is a strong alternative worth comparing directly against the top pick. The bambu lab p2s 3D printer prints up to 600 mm/s while maintaining exceptional accuracy. Ready to print in 15 minutes: set up your p2s fdm 3D printer and start printing in just 15 minutes.\n\nFLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System covers similar ground, though the ams 2 pro enables seamless multi-color/multi-material 3D printing is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-speed precision",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hCi0WWGNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHDS1DMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHDS1DMC",
     "description": "Bambu Lab P1S Combo is a strong alternative worth comparing directly against the top pick. Up to 16 colors: bring your designs to life with vibrant multi-color/multi-material printing capabilities, well suited to showcasing your creativity. 500Mm/s and 20000 mm/s2 acceleration true high speed: don't wait around for your masterpieces.\n\nFLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System covers similar ground, though set up in 15 minutes: spend more time printing and less time setting up is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Up to 16 colors",

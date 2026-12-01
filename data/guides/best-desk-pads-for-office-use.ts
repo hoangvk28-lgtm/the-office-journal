@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CF62OPpgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X",
     "description": "The YSAGi is a straightforward PU leather desk protector that wipes clean and doubles as a large mouse pad, for about $10 at the time of writing.\n\nThe listing does not state dimensions; YSAGi sells several sizes and colors, so choose the size for your desk.",
     "specs": [
       "Surface: PU leather",
@@ -63,7 +63,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "The Aothia is a 23.6 x 13.7-inch waterproof PU pad with a non-slip back, for about $10 at the time of writing.\n\nIt fits a laptop and mouse or a compact keyboard.",
     "specs": [
       "Size: 23.6 x 13.7\"",
@@ -90,7 +90,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+8BA7OsUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D98Q9HXK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D98Q9HXK",
     "description": "The AFIING is effectively the same size as the Aothia, 23.6 x 13.7 inches, in waterproof PU with a non-slip back, for slightly less at about $9 at the time of writing.\n\nChoose between them on price and color.",
     "specs": [
       "Size: 23.6 x 13.7\"",
@@ -117,7 +117,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31g8oYEiMtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5H71DWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5H71DWY",
     "description": "This YSAGi listing has the same description as the first, at the same price, likely a different size or color. Check the variant before ordering.",
     "specs": [
       "Surface: PU leather",
@@ -143,7 +143,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fo7BZCr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFLJ1H8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFLJ1H8J",
     "description": "The iCasso is the decorative choice: a 35.4 x 15.7-inch pink floral mat with a lycra surface, large enough for keyboard, mouse and laptop.\n\nA fabric surface is softer but less spill-resistant than PU, and the design may be too playful for some offices. It is the most expensive pad here at about $19 at the time of writing.",
     "specs": [
       "Size: 35.4 x 15.7\"",
@@ -170,7 +170,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ckd3mm-yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCVVZ6CT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCVVZ6CT",
     "description": "The MOSISO set is not a desk pad: it is a 17.32 x 3.15-inch keyboard wrist rest, a 9.65 x 8.66-inch curved mouse pad with rest and a coaster, in neoprene cloth with a non-slip base.\n\nIt suits an office desk that already has a pad and needs wrist rests.",
     "specs": [
       "Keyboard rest: 17.32 x 3.15\"",
@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m3XVKjAfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTTHZ9TD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTTHZ9TD",
     "description": "The Niniubye is the cheapest pad here at about $8 at the time of writing: 23.6 x 13.8 inches of PU leather with a non-slip base.\n\nIt matches the Aothia and AFIING in size.",
     "specs": [
       "Size: 23.6 x 13.8\"",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4165b4PimxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JLW4KWN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JLW4KWN",
     "description": "The QiyI is the pick for a full workstation: 31.5 x 15.7 inches (80 x 40 cm) of water-resistant PU leather, large enough for keyboard, mouse, laptop and accessories, with a non-slip underside, for about $13 at the time of writing.\n\nThis listing is rose gold, but other colors may be available.",
     "specs": [
       "Size: 31.5 x 15.7\" (80 x 40 cm)",

@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qxESorodL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQLPNNH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQLPNNH",
     "description": "LG 32GX850A-B 32\" UltraGear 4K UHD (3840 x 2160) Glossy OLED Gaming Monitor is the top pick in this comparison. Experience ultra-sharp visuals and lifelike color on a stunning 32-inch 4K uhd (3840 x 2160) glossy oled display. This ultragear features micro lens array+ technology.\n\nAgainst msi MAG 272UP QD-OLED X24 27-Inch 4K UHD Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience ultra-sharp visuals and lifelike color on a stunning 32-inch 4K uhd",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+EOfwbD1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTZVBX84?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTZVBX84",
     "description": "Msi MAG 272UP QD-OLED X24 27-Inch 4K UHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. 03 ms (gtg) response time for a vesa clearmr 13000 rating; an elite graphene heatsink (fanless) enhances panel durability. 0 helps prevent burn-in, ai supported software (smart crosshair), console modes & game assistance (optix scope); pip/pbb compatible; features a 4-way adjustable stand (vesa 100mm).\n\nSet next to LG 32GX850A-B 32\" UltraGear 4K UHD (3840 x 2160) Glossy OLED Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Msi mag 272up qd-oled x24 gaming monitor combines 10-bit",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Uvkpvhc2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2",
     "description": "LG 27GX704A-B 27-inch Ultragear QHD (2650x1440) OLED Gaming Monitor 240Hz is a strong alternative worth comparing directly against the top pick. 03ms response time on a glossy, bright 27” qhd oled display. The brilliant oled display brings every scene to life with jaw-dropping color and intensity.\n\nAgainst LG 32GX850A-B 32\" UltraGear 4K UHD (3840 x 2160) Glossy OLED Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience ultra-smooth, tear-free gameplay with up to 240hz refresh",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KzAgj1tTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F732KMQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F732KMQQ",
     "description": "ASUS ROG XG32UCWMG 32 Inch 4K 240Hz Glossy OLED G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 32-Inch 4K (3840 x 2160) trueblack glossy woled gaming monitor with versatile dual mode (4K@240hz, fhd@480hz). Exclusive new trueblack glossy panel provides a zero-haze surface and exceptionally sharp imagery.\n\nAgainst LG 32GX850A-B 32\" UltraGear 4K UHD (3840 x 2160) Glossy OLED Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "32-Inch 4K (3840 x 2160) trueblack glossy woled gaming monitor with versatile dual mode",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4172aUcZvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2",
     "description": "ASUS TUF Gaming VG27UQ1A 27 Inch 4K 160Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. Features 3840 x 2160 resolution gaming monitor with ultra-fast 160hz refresh rate designed for professional gamers and immersive gameplay. Elmb sync technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nSet next to LG 32GX850A-B 32\" UltraGear 4K UHD (3840 x 2160) Glossy OLED Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Features 3840 x 2160 resolution gaming monitor with ultra-fast",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JdlXAUIqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS3FHR7L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS3FHR7L",
     "description": "Acer Nitro 27in 4K 3840x2160 IPS 72Hz DFR 144Hz Gaming Monitor VG270K L1 is the best-value option in this roundup, priced lowest without a real capability gap. The vg270k 27\" ips monitor with 3840 x 2160 uhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Quality visuals",

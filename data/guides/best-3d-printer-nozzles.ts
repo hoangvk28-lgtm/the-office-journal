@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IzOKzHsvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHBQKLV8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHBQKLV8",
     "description": "4mm A1 Mini/A1/A2L Hotend Kit Hardened Steel Nozzle for Bambu Lab is the strongest all-around choice here. Engineered with a precision-machined nozzle, this a1 mini hot end ensures ultra-smooth and stable filament extrusion. Made from premium hardened steel, this a2l nozzle is built to withstand the most abrasive filaments.\n\nWeighing this against 3D Printer Nozzle Kit, the a1 mini hotend operates reliably at high extrusion temperatures (up to 350°c) ends up being the detail that matters most for most buyers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Precision & consistency",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eUfltG2XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF1G7QJL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF1G7QJL",
     "description": "3D Printer Nozzle Kit is a strong alternative worth comparing directly against the top pick. Compatible with most ender-3 & cr-10 series: designed as direct replacements for standard mk8 hotends. 0mm for rapid prototyping or large models.\n\n4mm A1 Mini/A1/A2L Hotend Kit Hardened Steel Nozzle for Bambu Lab, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "All-in-one mk8 nozzle kit with tools & case: this complete set includes 16 brass",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BC+B-rURL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0969LK4ZT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0969LK4ZT",
     "description": "XIFOWE MK8 Nozzles 24 pcs Assorted Sizes 3D Printer Extruders Brass Nozzles is a strong alternative worth comparing directly against the top pick. 00Mm; output diameter: size; out thread: m6; thread length: 5mm; the outer surface is marked with a size. Compatible with cr-10, cr-10mini, cr-6, cr-10s, mk8 i3, creality ender 2, ender 3 (pro), ender 3 v2, ender 3 max, ender 5, ender 5 pro, ender 3 s1, ender 3 s1 pro, ender 3 neo and ender 6.\n\n4mm A1 Mini/A1/A2L Hotend Kit Hardened Steel Nozzle for Bambu Lab.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Premium brass",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FgkhnLKwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9LYZSKC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9LYZSKC",
     "description": "4MM is a strong alternative worth comparing directly against the top pick. It is convenient for you to replace them in time to achieve high-quality printing. 4 mm brass nozzles*25, nozzle cleaning needles*10, hexagon wrench*1, stainless steel tweezers*1, and a storage box.\n\n4mm A1 Mini/A1/A2L Hotend Kit Hardened Steel Nozzle for Bambu Lab is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "solid build - 25 pcs high-quality brass nozzles, good abrasion resistance",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51z5rEwVAAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDG2RJLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDG2RJLH",
     "description": "26Pcs Ender 3 Nozzles kit is a strong alternative worth comparing directly against the top pick. 26Pcs 3D printer nozzles mk8 nozzles kit.\n\n4mm A1 Mini/A1/A2L Hotend Kit Hardened Steel Nozzle for Bambu Lab is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "26Pcs 3D printer nozzles mk8 nozzles kit",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wZPIcuplL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPSWQKZT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPSWQKZT",
     "description": "FLASHFORGE Adventurer 5M Series 3D Printer Nozzle Assembly is the top-tier pick in this comparison. 3S quick-detachable nozzle - swiftly switch nozzles without hassle for efficient printing adjustments. Max 280°c high temperature - print with precision at elevated temperatures for versatile material compatibility.\n\n4mm A1 Mini/A1/A2L Hotend Kit Hardened Steel Nozzle for Bambu Lab, high flow 32mm3/s nozzle - experience faster printing speeds with a high-flow nozzle design ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "3S quick-detachable nozzle - swiftly switch nozzles without hassle for efficient printing adjustments",

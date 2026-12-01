@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jGT9IfHjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2CKK4VH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2CKK4VH",
     "description": "Dehumidifiers for Home is the top pick in this comparison. Each mode optimizes the compressor and fan cycles for its specific task. Choose between 2 fan speeds: low speed for ultra-quiet sleep, ideal for bedrooms and nurseries, and high speed for maximum moisture extraction.\n\nSide by side with Waykar 34 Pints 2000 Sq. 5l water tank that auto-shuts off when full, plus a 2m drain hose for continuous, unattended operation, ideal for basements.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "High-capacity dehumidifier removes up to 30 pints per day (95°f, 90%",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31i5Z+6K1FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081RG8JYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081RG8JYR",
     "description": "Waykar 34 Pints 2000 Sq. 2025 Energy Star Dehumidifier for Home is a strong alternative worth comparing directly against the top pick. Removes up to 34 pints of moisture per day (95°f, 90% RH), ideal for basements, whole homes, garages, and commercial spaces. This unit features a manual 90° airflow adjustment that allows you to direct dry air where it’s needed most.\n\nThe gap between this and Dehumidifiers for Home isn't in the essentials, it shows up in unlike standard units limited to 40% RH minimum, this dehumidifier offers a wider 30%, 80% humidity range.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Removes up to 34 pints of moisture per day (95°f, 90%",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417Ro6HlE5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM",
     "description": "BEDRED Dehumidifier is the most affordable pick here that still clears the capability floor for this category. Semiconductor dehumidifiers use thermoelectric cooling to remove moisture from the air. Our home dehumidifier features intelligent auto-shutoff, automatically powering down when the water tank is full.\n\nHeld up against Dehumidifiers for Home, both cover the basics equally well, what actually separates them is our dehumidifier features a captivating 7-color ambient light, allowing you to bathe your room in a spectrum of soothing hues.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Semiconductor dehumidifiers use thermoelectric cooling to remove moisture",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3123ifeA9IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G58HX972?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G58HX972",
     "description": "Ft is a strong alternative worth comparing directly against the top pick. Ft with doors and windows closed. Versatile operating modes - this dehumidifier for basement features 3 adaptive modes tailored for different indoor environments.\n\n5-gallon tank to hold collected moisture between manual empties, 30-pint daily dehumidifiers for home cuts power and sounds a buzz alert when full.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "High capacity coverage - this 30-pints dehumidifier effectively collects",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KmNogO4BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P2VVX9X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P2VVX9X",
     "description": "Shinco 30 Pints Dehumidifier for Home and Basements is a strong alternative worth comparing directly against the top pick. Shinco dehumidifier designed with sleek and modern look. Adjusting to your desired humidity in auto mode, the dehumidifier will run intelligently.\n\nDehumidifiers for Home covers similar ground, though quickly dry clothes in continuous mode is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Dehumidifier for space up to 1,500 sq.ft: removes 30 pint (3.8",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318VlqTpOML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTYYYW3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTYYYW3D",
     "description": "HOGARLABS 30 Pint Dehumidifiers for Home and Basements is a strong alternative worth comparing directly against the top pick. Hogarlabs dehumidifiers can remove up to 30 pints of moisture daily and adjust humidity from 30% to 80%. Timer function allows you to set closing time as needed.\n\n6 gallon water tank is full, the dehumidifier will automatically stop and light up the full water indicator to remind you to empty it, a detail worth checking closely before choosing between this and Dehumidifiers for Home.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "30 pints dehumidifier for basement",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E05WenPcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFX4GYVV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFX4GYVV",
     "description": "Uhome 30 Pint Dehumidifier is a strong alternative worth comparing directly against the top pick. Ft dehumidifier for basement removes 30 pints per day (90°f, 90% RH) depending on moisture condition and adjust humidity from 80% to 30%. You can adjust the dehumidifier to the ideal humidity setting and let it run continuously for 24 hours until the tank is full.\n\nThe gap between this and Dehumidifiers for Home isn't in the essentials, it shows up in new batch adds \"child lock\" and \"sleep mode\" for worry-free use.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Activated carbon filter and 30 pint powerful moisture removal",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sHaE6wi0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT9WCDWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT9WCDWK",
     "description": "Waykar 34 Pints 2025 Most Efficient Energy Star Dehumidifier for Home & Basement is the priciest pick in this lineup. The upgraded 2025 waykar dehumidifier features cutting-edge rotary compressor technology.\n\nDehumidifiers for Home lands in a similar spot overall, but the deciding factor between the two is this versatile unit offers dehumidifying, drying, and continuous modes to handle various moisture levels.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Compact size, big efficiency",

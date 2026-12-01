@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dmF+OlxTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1SGVD7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1SGVD7V",
     "description": "Monitor Memo Board with Removable Wooden Base Acrylic Portable Sticky Note is our overall pick in this lineup. No screen damage from traditional adhesive/clip-ons.\n\nPost-it Note Dispenser covers similar ground, though dedicated areas stop messy sticky notes is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "well suited size",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BBc4rQIKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0776KVRHR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0776KVRHR",
     "description": "Post-it Note Dispenser is a strong alternative worth comparing directly against the top pick. This post-it sticky note dispenser comes with one pad 3 in x 3 in 45 sheets of post-it notes. Refilling your dispenser is a breeze with post-it pop-up notes, designed to pop up one at a time for quick and easy access.\n\nAgainst Monitor Memo Board with Removable Wooden Base Acrylic Portable Sticky Note, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Pop-up sticky note dispenser",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E9W2CEyvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5XPL63J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5XPL63J",
     "description": "SMART& COOL Magnetic Pop-Up Note Dispenser for 3 x 3 in Accordion-Style is the premium option here, positioned above the rest on price. The dispenser is specifically designed for 3 x 3 inches pop-up/accordion-style sticky notes and does not work with regular sticky notes. Easily attaches to magnet-attractable metal surface such as refrigerators, whiteboards, file cabinets.\n\nMonitor Memo Board with Removable Wooden Base Acrylic Portable Sticky Note is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Dispenser is specifically designed for 3 x 3 inches",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dj0Ic3mzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1G554SL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1G554SL",
     "description": "3x3 Inch Acrylic Sticky Note Holder is a strong alternative worth comparing directly against the top pick. Flexible dual-opening design - our sticky note holder features a versatile dual-opening structure that allows retrieval from both side and front access points. Broad 3x3\" compatibility - designed to accommodate most standard 3x3 inch sticky notes, memo pads, and mini notepads, this holder can comfortably store multiple packs.\n\nMonitor Memo Board with Removable Wooden Base Acrylic Portable Sticky Note is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Flexible dual-opening design - our sticky note holder",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k0k90ZmjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H7NJQC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H7NJQC2",
     "description": "Pen Pop Up Sticky Note Dispenser is a strong alternative worth comparing directly against the top pick. This pop-up sticky note dispenser is made of quality acrylic material, polished with smooth surfaces and without pointed corners and edges. When you need to jot down important information and ideas, the sticky note holder will make your life much easier by popping up note pads for quick access.\n\nSet next to Monitor Memo Board with Removable Wooden Base Acrylic Portable Sticky Note, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Pop-up sticky note dispenser is made of quality acrylic material",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415sncS6zVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBQ943WC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBQ943WC",
     "description": "WERJOURU 3x3 Inches Pop Up Sticky Note Dispenser is a strong alternative worth comparing directly against the top pick. 5 inches, designed specifically for 3x3 inch pop-up sticky notes and not suitable for regular sticky notes. This sticky note holder is suitable for various occasions, such as home, kitchen, office, library, and meetings, and is very suitable for recording appointments, to-do lists, etc.\n\nWeighing this against Monitor Memo Board with Removable Wooden Base Acrylic Portable Sticky Note, simply remove the lid of the sticky note holder and put the sticky note inside ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Suitable size",

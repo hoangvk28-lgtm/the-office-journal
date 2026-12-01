@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,418",
     "imageUrl": "https://m.media-amazon.com/images/I/41oOz8w2OYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8",
     "description": "On price, it's actually priced above Vari VariDesk Pro Plus 36, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "48 inch platform, wide monitor-base support"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "3,153",
     "imageUrl": "https://m.media-amazon.com/images/I/41I06ihR+sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK",
     "description": "On the other side, Tighter fit for two monitors than the 48 inch option.",
     "specs": [
       "36 inch platform, 11 height settings"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "480",
     "imageUrl": "https://m.media-amazon.com/images/I/41rhOnTY0jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0728H2YP5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0728H2YP5",
     "description": "The only pick in this comparison with two dedicated monitor mounts included rather than open platform space, a different approach that eliminates the need for separate monitor stands.\n\nOn the other side, Requires VESA-compatible monitors.",
     "specs": [
       "Integrated dual monitor mounts included"
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,872",
     "imageUrl": "https://m.media-amazon.com/images/I/41cvTPf-cXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RHKKX6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RHKKX6K",
     "description": "Standing Desk Converter Dual Monitor, it's priced lower than Mount-It! Standing Desk Converter Dual Monitor. The real tradeoff against that pick: Rated monitor size range caps at 30 inches.\n\nOn the other side, Rated monitor size range caps at 30 inches.",
     "specs": [
       "32 inch platform, integrated dual 13-30 inch monitor stand"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "10,111",
     "imageUrl": "https://m.media-amazon.com/images/I/41i7KiJ9rwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X",
     "description": "On the other side, Requires your own monitor stands, not an integrated mount.",
     "specs": [
       "42 inch open platform"
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41M1ekKczDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S",
     "description": "An electric 36 inch open platform, wide enough for two monitor bases, with push-button adjustment for effortless height changes even with a heavier dual-monitor load.\n\nOn the other side, Requires power outlet access, price premium.",
     "specs": [
       "36 inch platform, electric push-button lift"
@@ -338,7 +338,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,550",
     "imageUrl": "https://m.media-amazon.com/images/I/51sPBSqTYXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCT6VS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCT6VS",
     "description": "The real tradeoff against that pick: Open platform requires your own monitor stands.\n\nOn the other side, Open platform requires your own monitor stands.",
     "specs": [
       "36 inch open platform"

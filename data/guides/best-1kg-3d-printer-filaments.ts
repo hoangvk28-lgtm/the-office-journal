@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51M3Pp9X34L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJCR7HM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJCR7HM1",
     "description": "03mm is the top pick in this comparison. Showcases a brilliant silk finish with smooth, shimmering metallic effects, no post-processing needed. Offers rich, saturated color and sharp detail resolution.\n\nAgainst SUNLU 3D Printer Filament Bundle, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Luxurious metallic shine",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fOSaMI5vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBGQ2BDZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBGQ2BDZ",
     "description": "SUNLU 3D Printer Filament Bundle is a strong alternative worth comparing directly against the top pick., bambu lab x1 series), delivering clog-free, low stringing prints at speeds up to 600mm/s. Designed for seamless compatibility with bambu filament, our spool features a removable inner core for easy refill handling.\n\n03mm covers similar ground, though sunlu filament each spool is vacuum-sealed with a desiccant pack to prevent moisture absorption is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Upgraded pla+2.0 filament",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Umi3TNkfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGX998KX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGX998KX",
     "description": "0 3D Printer Filament is a strong alternative worth comparing directly against the top pick. 0 is more resistant to brittleness and cracking, making your prints stronger and more durable. The improved pla+ filament melts quickly and flows smoothly, enabling printing speeds of up to 300mm/s.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Upgrade pla+ filament",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Ncoqdoy4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XG3RM58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XG3RM58",
     "description": "SUNLU PLA 3D Printer Filament is the most affordable pick here that still clears the capability floor for this category. Pla material is the well suited choice for 3D printing enthusiasts! Sunlu's self-developed neat winding device ensures that the filament is easy to use, with a 100% neat rate that reduces the risk of tangles and jams, and provides a smoother and more efficient 3D printing experience.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Sunlu pla 3D printer filament",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lHZHXhfDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX5GV6CJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX5GV6CJ",
     "description": "UJOY3D 10kg Hyper PLA+ 3D Printer Filament Bundle is a strong alternative worth comparing directly against the top pick. Upgraded modified pla with optimized formula.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Hyper pla+ filament",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51EC0R8+UoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6BJRSBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6BJRSBX",
     "description": "ABCWavePrint PLA 3D Printer Filament Bundle is a strong alternative worth comparing directly against the top pick. Abcwaveprint premium pla filaments offer exceptional print quality, ease of use, and superior layer adhesion, meeting the demands for projects requiring higher durability. Abcwaveprint pla filament is thoroughly dried for 24 hours, ensuring a smooth printing experience without jams or bubbles.\n\n03mm isn't in the essentials, it shows up in as a customer-focused company, abcwaveprint is dedicated to providing excellent service.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Enhanced durability pla filaments",

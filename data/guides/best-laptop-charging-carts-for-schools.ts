@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "1",
     "imageUrl": "https://m.media-amazon.com/images/I/31jrRbuMCfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P2BBY72?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P2BBY72",
     "description": "For a district standardizing hardware across several buildings, this is built with that scale in mind: 42 NEMA 5-15R outlets on smart timed charging zones, with LED indicators showing which zone is active, so IT staff can diagnose a dead outlet at a glance instead of testing all 42 individually. The in-cabinet RJ45 jack lets you run networking equipment (a router or hotspot) stored alongside the devices, useful for a district piloting device provisioning at the cart level.\n\nA 2-year limited warranty backed by Chicago-based tech support is the real differentiator for a district-scale purchase: when you're deploying multiples of the same cart across buildings, having an actual support line beats hoping a no-name seller responds to a warranty claim.\n\nTimed charging zones simplify IT troubleshooting across 42 outlets. Both are worth keeping in mind before deciding.",
     "specs": [
       "42 outlets, 1,440W, timed charging zones with LED status",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "10",
     "imageUrl": "https://m.media-amazon.com/images/I/418aSHA0QpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMFTKZGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMFTKZGY",
     "description": "This actually charges more than it stores: 30 padded bays plus 2 bonus outlets mean 32 devices can be plugged in simultaneously while 30 stay securely locked, which matters for a department managing slightly more devices than bays. 5W inches for screens up to 13 inches, with dedicated charger baskets and cable slots in the dividers to keep 30 cords from turning into a knot.\n\nFull assembly is required, a real labor cost if a department is standardizing on several units at once, but front and back doors both open completely for full access to both devices and the cabling behind them, which speeds up troubleshooting during a busy department rollout.",
     "specs": [
       "30 bays + 2 bonus outlets (32 charged, 30 stored/locked)",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "78",
     "imageUrl": "https://m.media-amazon.com/images/I/41gKt63zFUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B57QJ8QC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B57QJ8QC",
     "description": "Standardizing across several classrooms means the setup labor multiplies with every cart, and this ships 95% assembled, attach the wheels, cord wrap, and handle, so a school deploying five or ten of these isn't losing a day to assembly. Both front and back doors lock independently, and the American-style ventilated steel frame is built specifically to avoid heat buildup when all 20 slots are charging at once.\n\nThat said, lower capacity than the 30-device options.",
     "specs": [
       "95% pre-assembled, minimal per-unit setup labor",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "78",
     "imageUrl": "https://m.media-amazon.com/images/I/41e3qY1K4jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8QRFCGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8QRFCGV",
     "description": "Buildings rarely have uniform class sizes, and this sibling to the 20-device Meteteel cart runs on the exact same assembly promise (attach handle, cord organizer, wheels) while fitting rosters closer to 18 students, drawing power from a single wall outlet despite the 18-device load.\n\nSecurity and cooling match the 20-device version exactly: key locks with surge and ground protection on both doors, plus zig-zag cable dividers and a star-pattern ventilated panel for heat dissipation. Standardizing on both the 18- and 20-device sizes from the same manufacturer keeps parts and service identical across rooms with different rosters.",
     "specs": [
       "18-device capacity, single wall outlet draw",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "11",
     "imageUrl": "https://m.media-amazon.com/images/I/41H0UWGgsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZ7K2PVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZ7K2PVL",
     "description": "The open-back design is a deliberate K-12 engineering choice: rather than a sealed rear panel, it allows superior airflow that prevents power adapters from overheating across 30 simultaneous devices, and it also stops bulky charging cables from blocking the rear door, a common complaint with fully enclosed carts. That same open design also speeds up initial setup and any future maintenance.\n\nA built-in circuit breaker plus grounding protection covers unsupervised overnight charging, a real requirement for K-12 device carts left plugged in after hours, and it ships flat-packed for compact storage before assembly. Two of four casters lock to keep it stationary during charging or device checkout between periods.\n\nCircuit breaker protection rated for unsupervised overnight use.",
     "specs": [
       "30-device capacity, 14\" screens, open-back cooling design",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "9",
     "imageUrl": "https://m.media-amazon.com/images/I/41eKX9IVyVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCYJL44Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCYJL44Z",
     "description": "5 inches thick, this is built for a school where different grade levels or departments run different device types under one roof. Front and rear locks each ship with 2 keys, 4 total, useful when a school wants both a teacher-level key and an IT admin key for the same cart rather than sharing one.\n\nBoth doors are fully removable rather than just openable, for complete access during wiring changes, and a detachable zig-zag cable frame plus dedicated wire holder tackle the tangle problem across 30 cords. Numbers printed on the front of each bay make daily device return meaningfully faster for a teacher managing an entire class transition.\n\nThe standout detail is that numbered bays speed up daily class-period device return. Balancing that out, mixed-load slot behavior not independently confirmed.",
     "specs": [
       "30-device capacity, up to 14\", 1.5\" thick, mixed-fleet rated",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "12",
     "imageUrl": "https://m.media-amazon.com/images/I/41TgPDM2lGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PSJ5K6M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PSJ5K6M",
     "description": "This actually charges 32 devices across two padded inside shelves, with a separate top shelf specifically for cables and adapters rather than mixing them in with the devices themselves, a layout choice that keeps the charging bays free of clutter. UL-approved power strips inside the cabinet cover the safety-certification requirement many schools specifically look for during procurement.\n\nRubber-coated dividers and soft shelf padding protect devices from scratches, and non-marring 4-inch casters plus a comfortable side handle make it movable between rooms. 5\" for laptops up to 14 inches, with the full cart at roughly 21\" wide by 39\" tall.\n\nSeparate top shelf keeps cables/adapters out of the charging bays.",
     "specs": [
       "32-device capacity across 2 shelves + separate cable shelf",
@@ -372,7 +372,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41xwCoGaZ0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBX6FTT8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBX6FTT8",
     "description": "Built-in UL-listed power strips satisfy the same safety-certification checkbox as the pricier ALT Technology cart, at a fraction of the price, though at 16 bays this fits a small pilot classroom set rather than a full building rollout. The open design is specifically built for quick access during task-switching, with 3-inch non-marring casters and a side handle for effortless movement.\n\nRemovable plastic dividers reposition to fit larger devices, and padded shelves protect against scratches and impact damage. Built-in plastic cable clips at the rear of each shelf keep cords organized during charging, a small detail that keeps a 16-device open cart from becoming a wire tangle despite its budget price.\n\nLowest price in this comparison, with UL-listed power strips despite the low cost. Both are worth keeping in mind before deciding.",
     "specs": [
       "16-device capacity, UL-listed power strips",

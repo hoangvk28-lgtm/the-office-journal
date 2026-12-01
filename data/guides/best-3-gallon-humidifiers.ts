@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+-maf5rkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FL8ZC6BD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FL8ZC6BD",
     "description": "Vornado MISTIC 8 Whole Room Ultrasonic Humidifier is our overall pick in this lineup. Refresh your space and your senses with the included scent pads, just add your favorite essential oils for a soothing aromatherapy experience that complements whole room comfort. The 8-liter simpletank holds enough water to deliver up to 3 gallons of humidity per day, providing long-lasting relief for rooms up to 700 sq.\n\nSide by side with Vornado MISTIC 6 Whole Room Ultrasonic Humidifier, the real difference worth noting is our standards are high, and so are your expectations.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Refresh your space and your senses with the included scent pads",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31n2UB8vhdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FL942W9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FL942W9B",
     "description": "Vornado MISTIC 6 Whole Room Ultrasonic Humidifier is a strong alternative worth comparing directly against the top pick. The 6-liter simpletank holds enough water to deliver up to 3 gallons of humidity per day, providing long-lasting relief for rooms up to 700 sq. Our standards are high, and so are your expectations.\n\nVornado MISTIC 8 Whole Room Ultrasonic Humidifier is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "6-liter simpletank holds enough water to deliver up to 3 gallons",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HG5+4DY0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW",
     "description": "Levoit Top Fill Humidifiers for Bedroom is a strong alternative worth comparing directly against the top pick. Levoit listened to feedback from humidifier customers and upgraded to an easy top-fill design.\n\nVornado MISTIC 8 Whole Room Ultrasonic Humidifier covers similar ground, though easily clean the inside of the tank through its big opening is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Fast humidification all night",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Y15-VEFyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4LSXBMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4LSXBMS",
     "description": "Humidifiers for Bedroom Large Room is a strong alternative worth comparing directly against the top pick. 1 gallon water tank and a powerful ultrasonic mist system. Designed to enhance your home atmosphere, this humidifier includes a dedicated essential oil tray for aromatherapy benefits.\n\nAgainst Vornado MISTIC 8 Whole Room Ultrasonic Humidifier, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "High-performance cool mist humidifier delivers long-lasting moisture for large rooms",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314uGg6ZiML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DF6NRKP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DF6NRKP7",
     "description": "DREO 11L Smart Humidifier Large Room 700 ft2 is a strong alternative worth comparing directly against the top pick. Our Dreo humidifier efficiently covers up to 700 ft2 large room, delivering over 6 ft.\n\nVornado MISTIC 8 Whole Room Ultrasonic Humidifier is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "100-Hour runtime, lasting comfort: enjoy uninterrupted comfort",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-4QxRI6YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GNFN9QJB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GNFN9QJB",
     "description": "Ft is a strong alternative worth comparing directly against the top pick. This whole house humidifier for bedroom lets you manually set your ideal humidity between 40% and 90% for complete personalized comfort. Ultra-quiet sleep mode & 12h timer: featuring sleep mode and operates below 35db, this quiet humidifier for indoor use ensures undisturbed rest.\n\nSet next to Vornado MISTIC 8 Whole Room Ultrasonic Humidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Whole house humidifier for bedroom lets you manually set",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WCJjLtifL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GC2X6922?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GC2X6922",
     "description": "2 Gal/16L Humidifier Large Room is the premium option here, positioned above the rest on price. This humidifier emits a comforting 113°f mist to quickly soothe dry air discomfort. Equipped with a sensitive sensor (±5% accuracy) and adjustable 40-90% range, this humidifier lets you fine-tune your room.\n\nLarge 16l tank for whole-room comfort: one fill lasts up to 75 hours, no frequent refills, a detail worth checking closely before choosing between this and Vornado MISTIC 8 Whole Room Ultrasonic Humidifier.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Gentle warm mist relief",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/215zacidalL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJRPJFNM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJRPJFNM",
     "description": "Cool Mist Humidifier is a low-cost pick that doesn't skip the essentials. Combat the effects of dry air with this ultrasonic humidifier, designed to improve air quality in your home, office, or bedroom. The air humidifier ideal for bedrooms, baby nurseries, and offices, this quiet cool mist humidifier operates at ultra-low noise levels, making it well suited to those who need a restful night’s sleep without disturbance.\n\nThe gap between this and Vornado MISTIC 8 Whole Room Ultrasonic Humidifier isn't in the essentials, it shows up in conveniently refill and clean with the removable water tank.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Combat the effects of dry air with this ultrasonic humidifier",

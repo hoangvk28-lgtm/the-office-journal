@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51A4i4wwJCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09478CKG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09478CKG2",
     "description": "Cord Management Organizer Kit 4 Cable Sleeve split 192PCS Cable Management is our overall pick in this lineup. Made of highly sturdy and quality materials the components included in this kit are built to las, ensuring clutter free organization of your cords and cables for years to come. Our wire loom is split and easy to load wires.\n\nIncluding10pcs and 2 roll self adhesive ties, a detail worth checking closely before choosing between this and Under Desk Cable Management Tray White.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Cable management organizer kit",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514hrhDbu4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPLRX32S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPLRX32S",
     "description": "Under Desk Cable Management Tray White is a strong alternative worth comparing directly against the top pick. No need to drilling holes - instead of damaging to your desk, our under desk cable management tray can be hanged directly to desk frames and change its position easily as you like, unlike others screw installation. Unique-designed management - comes with anti-scratch mats, effectively avoid the clip to scratch the desktop which compared with other wire organizer.\n\nCord Management Organizer Kit 4 Cable Sleeve split 192PCS Cable Management covers similar ground, though save storage space - no more mess is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "No need to drilling holes - instead of damaging to your desk",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51x+R3BblHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GBZGVLLV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GBZGVLLV",
     "description": "NoetixCo Cable Management Under Desk is a strong alternative worth comparing directly against the top pick. Say goodbye to holes in your expensive desk. 3-inch wire management basket provides ample space for your power strip and bulky adapters.\n\nConstructed from high-quality metal, this desk cable organizer is built to last, which is the main thing that distinguishes this pick from Cord Management Organizer Kit 4 Cable Sleeve split 192PCS Cable Management.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "No drill & instant clamp installation",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DvsTeExRS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DG2LY5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DG2LY5B",
     "description": "EVEO Cable Management Under Desk Kit (6 Units) is a strong alternative worth comparing directly against the top pick. Transform your workspace with eveo cable management: sleek cable raceway ensures well suited under desk cable management, creating a clutter-free, professional wire management environment. Strong adhesive allows hassle-free cable management under desk installation without tools for convenient cord management under desk and wire organizers for cords.\n\nSet next to Cord Management Organizer Kit 4 Cable Sleeve split 192PCS Cable Management, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Transform your workspace with eveo cable management",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eMNoAYAhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q8QN5CB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q8QN5CB",
     "description": "YECAYE Cable Management is a strong alternative worth comparing directly against the top pick. Unlike traditional cord organizer for desk, our j channel cord management feature a unique outward-facing opening design.\n\nCord Management Organizer Kit 4 Cable Sleeve split 192PCS Cable Management is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Spacious practical cable management solution",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-Au7AtOFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYQ82PW3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYQ82PW3",
     "description": "Silcpall Cable Management Under Desk is a strong alternative worth comparing directly against the top pick. Keep messy cords organized with 20 pairs of adhesive cable management straps. Each cable strap opens and closes easily, so you can add, remove or adjust cables anytime.\n\nClean the surface, peel off the backing, press firmly, and wait before loading cables, which is the main thing that distinguishes this pick from Cord Management Organizer Kit 4 Cable Sleeve split 192PCS Cable Management.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Under desk cable management",

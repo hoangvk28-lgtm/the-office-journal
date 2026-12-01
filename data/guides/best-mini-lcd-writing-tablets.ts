@@ -149,7 +149,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41sZmZ8Lh2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMD367HJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMD367HJ",
     "description": "5 inch screen, small enough to carry to a meeting or slip into a bag without feeling bulky.\n\nOnly mini-branded option under 7 inches.\n\nOn the other side, Very small niche means limited alternative choices.",
     "specs": [
       "6.5 inch mini screen",

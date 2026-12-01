@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GL8+Rm3LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDP95J7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDP95J7T",
     "description": "ArcticPro 22 Inch Gaming Monitor 144Hz is our overall pick in this lineup. Enjoy the crystal-clear image quality of arcticpro fhd computer monitor with a sharp 1920x1080p full HD resolution, providing more vivid colors and sharper details. The monitor features a maximum refresh rate of 144hz and a rapid response time, designed for both daily work and gaming.\n\nSceptre New 22-Inch Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Full HD resolution",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q0yfVIZgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6",
     "description": "Sceptre New 22-Inch Gaming Monitor is the most affordable pick here that still clears the capability floor for this category. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free. Protect your eyes and enhance your comfort with blue-light shift technology.\n\nArcticPro 22 Inch Gaming Monitor 144Hz is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Integrated speakers",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bJWmY458L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL",
     "description": "SANSUI 24 Inch Curved 160Hz Gaming Monitor, 1500R Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer. Up to 160hz refresh rate, mprt 1ms response time, freesync compatibility.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41curYKjAHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JM3NQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JM3NQG",
     "description": "Sceptre Curved 27-inch Prime Gaming Monitor 1500R 100Hz HDMI X2 DisplayPort 1ms is a strong alternative worth comparing directly against the top pick. Elevate your gaming prowess with a lightning-fast 1ms br (blur reduction) and a silky-smooth 100hz refresh rate. Experience vibrant and true-to-life colors with a 100% srgb color gamut performance, ensuring accurate and stunning visuals for all your creative and multimedia tasks.\n\nSet next to ArcticPro 22 Inch Gaming Monitor 144Hz, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Enhanced gaming experience",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G4MW-AEML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2T7QWQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2T7QWQN",
     "description": "SANSUI 27 Inch Curved 240Hz Gaming Monitor FHD 1080P is a strong alternative worth comparing directly against the top pick. 27” 240Hz 1500r curved fhd 1080p gaming monitor for game play. Up to 240hz high refresh rate, more immersive 1500r curvature, freesync, mprt 1ms response time, black level adjustment (shadow booster), game modes preset, crosshair.\n\nArcticPro 22 Inch Gaming Monitor 144Hz is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27” 240Hz 1500r curved fhd 1080p gaming monitor for game play",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b7IGf2CkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494",
     "description": "Dell 27 240Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5ms response time provide crisp visuals and fluid movement with less input lag. Freesync premium and HDMI vrr eliminate tearing for smooth, responsive PC and console gameplay.\n\n5ms response with excellent color accuracy across wide ips viewing angles ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Smooth motion",

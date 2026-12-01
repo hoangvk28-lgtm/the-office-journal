@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "281",
     "imageUrl": "https://m.media-amazon.com/images/I/41uG7qo+QwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW9JZ1MF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW9JZ1MF",
     "description": "5 inches, this is the only product in the entire pocket-adjacent search results that fits a standard jacket breast pocket without a folio. It's thin enough that it doesn't print a visible bulge, which the Executive-size options below can't claim.\n\nFits a coat pocket, not just \"smaller\". On price, it's actually priced above Rocketbook Smart Reusable Notebook, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not a screen-based device, it's a scan-and-erase paper system.",
     "specs": [
       "3.5 x 5.5 in",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "11,065",
     "imageUrl": "https://m.media-amazon.com/images/I/41E9SFRPDeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CZF628C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CZF628C",
     "description": "Same mini footprint as the pick above but spiral-bound, which fits a bag pocket or backpack front pocket more comfortably than a coat pocket because the spiral adds a little rigidity and width.\n\nOn the other side, Better suited to a bag pocket than a coat pocket.",
     "specs": [
       "Mini spiral-bound size",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "226",
     "imageUrl": "https://m.media-amazon.com/images/I/41BvyAlSv+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3HLY4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3HLY4J",
     "description": "8 inches, but it fits comfortably in most bag pockets and gives meaningfully more writing area than the Mini sizes. Include this only if your actual use case is a backpack or tote pocket, not a jacket.\n\nOn the other side, Still needs a specific FriXion pen to erase.",
     "specs": [
       "6 x 8.8 in executive size",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "23,751",
     "imageUrl": "https://m.media-amazon.com/images/I/41VG6OVaZCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHYZ32M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHYZ32M",
     "description": "This is a bag-pocket size, not a coat-pocket size.\n\nThe real tradeoff against that pick: Not coat-pocket size.\n\nOn the other side, Costs more than the plain Core notebook at the same size.",
     "specs": [
       "6 x 8.8 in, planner templates built in",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "100",
     "imageUrl": "https://m.media-amazon.com/images/I/41RhAqe3azL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JMP14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JMP14",
     "description": "Full letter size fails both the coat-pocket and most bag-pocket tests, it needs a full compartment or tote, not a pocket. We're including it so buyers can see exactly how much writing area they give up by going down to Mini or Executive size.\n\nOn the other side, Not a real \"pocket\" candidate; included for size contrast only.",
     "specs": [
       "8.5 x 11 in, standard letter size",

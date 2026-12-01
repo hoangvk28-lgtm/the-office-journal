@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is the strongest all-around choice here. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nLiene PixCut S1 Inspire Kit is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k590ck2aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR9XDQRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR9XDQRJ",
     "description": "Liene PixCut S1 Inspire Kit is the premium option here, positioned above the rest on price. All-in-one convenience - print and cut in one step. Ai image extraction & precision cutting - unleash your creativity with the ai image extraction feature that automatically recognizes and extracts subjects from your photos.\n\nJADENS Bluetooth Thermal Shipping Label Printer covers similar ground, though high-resolution prints - vivid and true-to-life colors is what tips the choice one way or the other.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "All-in-one convenience - print and cut in one step",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516JTpeV2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7",
     "description": "Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business is a strong alternative worth comparing directly against the top pick. The nulltonex shipping label printer uses direct thermal technology, eliminating the need for ink or toner and reducing maintenance and replacement costs. Connect seamlessly to your phone, laptop or PC via bluetooth or USB.\n\nJADENS Bluetooth Thermal Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High‐quality, energy‐efficient thermal printing",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412GOWawq7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2",
     "description": "KNAON Shipping Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Knaon y41bt bluetooth shipping label printer enables wireless printing. This printer ensures seamless USB connectivity with macos, windows (7 and above), chromeos, and linux.\n\nAgainst JADENS Bluetooth Thermal Shipping Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Bluetooth wireless connection",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A3P6ir1gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4LTWHD1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4LTWHD1",
     "description": "DETONGER DT5150P 300DPI Industrial Thermal Transfer Label Printer is a strong alternative worth comparing directly against the top pick. Shockproof, wear-resistant, and dustproof reinforced build withstands construction site collisions and heavy dust. Using thermal transfer technology with better light resistance, labels stay sharp and fade-free under direct sun/lighting.\n\nScratch-proof, waterproof, and fade-resistant prints endure harsh job site wear and tear, which is the main thing that distinguishes this pick from JADENS Bluetooth Thermal Shipping Label Printer.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Shockproof, wear-resistant, and dustproof reinforced build withstands construction site collisions and heavy dust",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418T-SRI08L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75",
     "description": "SUPVAN E11 Keyboard & Bluetooth Label Maker Machine with 4 Tapes is the best-value option in this roundup, priced lowest without a real capability gap. 3\"), ideal for on-the-go labeling. 2\" margin, just 1/5 the size of others; saves material while improving label efficiency.\n\nAgainst JADENS Bluetooth Thermal Shipping Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print directly via the keyboard for quick frequent labeling",

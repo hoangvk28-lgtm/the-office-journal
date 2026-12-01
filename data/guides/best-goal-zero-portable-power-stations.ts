@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ANAjfl3eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMKKGQCY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMKKGQCY",
     "description": "A 2000-watt inverter with 3600-watt surge delivers genuine home-outlet-equivalent power anywhere, running multiple power-hungry devices without issue. Ultra-fast recharging is documented 10x faster than previous Yeti models, hitting 0-80% from the wall in under an hour.\n\nRugged aluminum casing, rubber bumpers, and an IPX4 weatherproof rating with port shields make this prepared for off-grid and rough-road use, backed by vibration testing. A 4000-cycle battery translates to 10+ years of daily use, and connectivity spans 4 AC outlets, 6 USB outlets including a 140W USB-C port, an HPP output for custom installs, and 2 6mm outlets for Goal Zero accessories.",
     "specs": [
       "1505Wh, 2000W (3600W surge)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DZxrtctzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRCVKNHR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRCVKNHR",
     "description": "Documented enough to run power tools, portable fridges, and pellet grills, this delivers 600W AC power with 1000W surge capability from a 677Wh capacity. Upgraded LiFePO4 battery technology backs 4000+ rated cycles for over 10 years of daily use.\n\nHigh-speed charging mode gets a forgotten-to-charge Yeti ready in about 2 hours, convenient before a last-minute trip. This compact station passes both particulate testing and UL2743 requirements with an IPX4 water-resistance rating handling extreme temperatures, and a dedicated solar charging port turns it into a genuine off-grid renewable energy source.",
     "specs": [
       "677Wh, 600W (1000W surge)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416llgz-4eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRD8CVD8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRD8CVD8",
     "description": "This compact entry point in the Yeti line runs air pumps, recharges phones and laptops, and powers the Goal Zero Skylight accessory at 350W AC output with 600W surge capability. The same upgraded LiFePO4 chemistry backs 4000+ rated cycles for over 10 years of daily use even at this smaller capacity.\n\nHigh-speed charging mode completes a full 0-100% charge in about 50 minutes, fast for last-minute trip prep. This unit passes the same particulate and UL2743 testing as larger Yeti models with an IPX4 water-resistance rating, and the dedicated solar charging port turns it into a real off-grid renewable power source at a smaller, more portable scale.",
     "specs": [
       "297Wh, 350W (600W surge)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B+kn5fihL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRB1BRP8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRB1BRP8",
     "description": "This bundles the same 2000W inverter, 3600W surge, 1505Wh Yeti 1500 station with a genuine Nomad 200 solar panel included, real bundled value versus buying separately. The same rugged aluminum casing, rubber bumpers, and IPX4 weatherproof rating apply, backed by vibration testing for rough-road durability.\n\nWith the included Nomad 200 panel specifically, a full 0-100% solar recharge takes 9-18 hours depending on sun conditions, and adding more panels speeds this up further. The same 4 AC outlets, 6 USB outlets including the 140W USB-C port, HPP output, and Goal Zero accessory outlets carry over from the base Yeti 1500 model.",
     "specs": [
       "1505Wh, includes Nomad 200 solar panel",

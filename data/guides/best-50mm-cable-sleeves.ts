@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/2159PwSMZZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVJ8Y5NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVJ8Y5NS",
     "description": "MECCANIXITY Wire Split Braided Wire Loom 7ft(2 m) is the strongest all-around choice here. This product is a self-wrapping cable sleeve for efficient wire management and protection. 50 Mm x 2 m / 2\" x 7 ft (id*l); working temperature range: -50°c - +150°c; flame retardant rating: ul94-v2; package content: 1 x cable management sleeve.\n\n10 FT 2 inch 2:1 Heat Shrinkable Braided Sleeving Heat Shrink Sleeve Abrasion is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Product is a self-wrapping cable sleeve for efficient wire management and protection",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mLN6WG5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWFHGQ6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWFHGQ6R",
     "description": "10 FT 2 inch 2:1 Heat Shrinkable Braided Sleeving Heat Shrink Sleeve Abrasion is a strong alternative worth comparing directly against the top pick. The heat shrinkable braided sleeving is made of pet fiber and pe filaments. It features an outstanding noise reduction, flexibility, and heat resistance.\n\nSide by side with MECCANIXITY Wire Split Braided Wire Loom 7ft(2 m), the real difference worth noting is the heat shrink braided sleeving is very easy to use to do the job.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Heat shrinkable braided sleeving is made of pet fiber and pe filaments",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM",
     "description": "50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech is a strong alternative worth comparing directly against the top pick. Our cable sleeving protects and prolongs the life of wires.\n\nAgainst MECCANIXITY Wire Split Braided Wire Loom 7ft(2 m), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Black",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW388KV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW388KV",
     "description": "Alex Tech 10ft - 1 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables. Our cable organizer keeps the cords organized with no more messy cables in your home and office.\n\nMECCANIXITY Wire Split Braided Wire Loom 7ft(2 m) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Cord protector keeps cat from chewing cables",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410JGTNkjqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M",
     "description": "JOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black is the best-value option in this roundup, priced lowest without a real capability gap. 2\" diameter when zipped up. Form-fitting neoprene stretchy material allows for multiple cables and flexibility (each sleeve can hold up to 8-10 cables).\n\nWeighing this against MECCANIXITY Wire Split Braided Wire Loom 7ft(2 m), ideal for keeping cords organized behind the tv entertainment system, computer monitor, etc ends up being the detail that matters most for most buyers.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Set",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wVJM1foNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BYC7Q8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BYC7Q8N",
     "description": "6ft Braided Cable Sleeve Expandable Wire Sheathing(Black) is a strong alternative worth comparing directly against the top pick. 6 ft in total, comes with 120 pieces of heat shrink tubings, sufficient quantity and different sizes can meet your different demands. These braided wire loom are flexible, convenient and practical, can protect and prolong the life of wires, easy to install.\n\nSet next to MECCANIXITY Wire Split Braided Wire Loom 7ft(2 m), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "What you will get",

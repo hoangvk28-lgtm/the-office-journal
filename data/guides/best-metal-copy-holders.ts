@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-NrkpEsmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00004Z5QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00004Z5QZ",
     "description": "Fellowes Letter Sized Non-Magnetic Copyholder is the top pick in this comparison. Includes a removable line guide for highlighting text. Non-magnetic; made of sturdy, impact-resistant plastic.\n\nAbankey KLOUD CityBlack Metal Desktop Document Book Holder covers similar ground, though easel back extends for height and angle adjustment is what tips the choice one way or the other.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Removable line guide for highlighting text",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312KOgn392L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00C0Q0UDE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00C0Q0UDE",
     "description": "Abankey KLOUD CityBlack Metal Desktop Document Book Holder is a strong alternative worth comparing directly against the top pick. High quality metal parts and plastic parts. 7 Grooves offer 7 different viewing angles.\n\nWeighing this against Fellowes Letter Sized Non-Magnetic Copyholder, an adjustable document clip can be placed on the side edges ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "High quality metal parts and plastic parts",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZItGUJZZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001PME5ZI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001PME5ZI",
     "description": "Business Source Easel Copy Holder is a strong alternative worth comparing directly against the top pick. Easel document holder features an adjustable document clip and highlighting line guide. Use to hold multiple sheets of letter-size paper for easy viewing.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Easel document holder features an adjustable document clip and highlighting line guide",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31grDZSbafL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7SQPRT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7SQPRT5",
     "description": "Rodarola Desktop Document Holder for Typing Clipboard is a low-cost pick that doesn't skip the essentials. Fast typing & comfortable viewing-this paper stand for desk when typing clipboard can be closed into a regular clipboard or opened into a standing clipboard. Has many uses-in addition to being used as a regular clipboard, this clipboard can also hold files for easy reading during video conferencing, recipes while cooking, sheet music while playing, files while typing, etc.\n\nAgainst Fellowes Letter Sized Non-Magnetic Copyholder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Ergonomic standing clipboard-the back of this clipboard opens freely",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J2GbcbbqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QNPCJBH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QNPCJBH",
     "description": "Lawei 2 Pack Desktop Document Holder with Adjustable Clip and Line Guide is a strong alternative worth comparing directly against the top pick. 2 h inches when set up and folds flat for easy storage and carry. The metal backplate, easily supports your documents.\n\nFellowes Letter Sized Non-Magnetic Copyholder lands in a similar spot overall, but the deciding factor between the two is the size of this paper holder is well suited to hold legal, letter, and a4 documents.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Value pack",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-x50rGMkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002XCPW24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002XCPW24",
     "description": "Aidata CH012A Metal Arm Copy Holder is the top-tier pick in this comparison. Easily view copy material with the adjustable viewing angles. Adjustable clip for different paper sizes.\n\nWeighing this against Fellowes Letter Sized Non-Magnetic Copyholder, removable and see through line guide ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Easily view copy material with the adjustable viewing angles",

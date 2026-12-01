@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51yLgwOOaTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RJ22HDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RJ22HDN",
     "description": "8 inch filter we found, specifically sized for this exact dimension rather than rounded to standard 24 inch.\n\n8 Inch Privacy Screen for Monitor for one main reason. 8 inch filter we found. 8 Inch Privacy Screen for Monitor, which is worth weighing if cost is your deciding factor between the two.\n\n8 inch filter we found. On the other side, Higher price than the RedANGEL budget option.",
     "specs": [
       "23.8 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "26",
     "imageUrl": "https://m.media-amazon.com/images/I/41vA7ER-a4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXDVLVZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXDVLVZW",
     "description": "8 Inch 16:9 Computer Privacy Screen Filter for Monitor.",
     "specs": [
       "23.8 inch, 16:9 aspect ratio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,564",
     "imageUrl": "https://m.media-amazon.com/images/I/41FUI1zQ5IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR5HRY6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR5HRY6",
     "description": "A substantial review history for a matched 2-pack, explicitly marketed with an anti-scratch protector film alongside the privacy function.\n\n8 Inch Privacy Screen for Monitor.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "23.8 inch, 16:9 aspect ratio",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "938",
     "imageUrl": "https://m.media-amazon.com/images/I/31lS0FwCceL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDKKTFRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDKKTFRG",
     "description": "8 Inch Computer Privacy Screen.",
     "specs": [
       "23.8 inch, 16:9 aspect ratio",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "193",
     "imageUrl": "https://m.media-amazon.com/images/I/41XGW9ND9ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C8NFDD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C8NFDD",
     "description": "8 Inch Computer Monitor Privacy Screen.\n\nOn the other side, Lower rating than the higher-priced alternatives.",
     "specs": [
       "23.8 inch, 16:9 aspect ratio",

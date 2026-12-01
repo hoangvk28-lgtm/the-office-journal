@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "On price, it comes in below FITUEYES Height Adjustable Standing Desk 32 Inch Wide Sit to Stand Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not an IKEA product.",
     "specs": [
       "32 inch platform, dual-monitor support"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,412",
     "imageUrl": "https://m.media-amazon.com/images/I/51Z4mzo+NKS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B",
     "description": "A well-reviewed alternative at a similar price point and platform size to the top pick, worth comparing directly.\n\nOn the other side, Not an IKEA product.",
     "specs": [
       "32 inch platform",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "109",
     "imageUrl": "https://m.media-amazon.com/images/I/41azPSHnDnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4FN3SNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4FN3SNT",
     "description": "A simple, budget-priced keyboard riser closer in spirit to IKEA's minimal furniture aesthetic and pricing, though not an actual IKEA product.\n\nOn the other side, Not an IKEA product.",
     "specs": [
       "Adjustable height keyboard riser"

@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 824 Amazon ratings",
     "reviews": "824 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/410r1XqHbOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9Y9SV3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9Y9SV3",
     "description": "3-inch panel, not a smaller size marketed for 17-inch laptop compatibility, real extra workspace matching your 17-inch laptop's own large screen proportionally.\n\n6\" 1080P Computer Monitor Screen Extender w/Cover for one main reason. 3-inch panel, not a smaller size marketed misleadingly. 6\" 1080P Computer Monitor Screen Extender w/Cover, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Higher price than smaller-panel alternatives.",
     "specs": [
       "Genuine 17.3-inch panel",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,093 Amazon ratings",
     "reviews": "13,093 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "6-inch panel rather than a full 17-inch extender screen, appropriate for buyers whose priority is compatibility fit alongside a 17-inch laptop rather than a proportionally matched panel size.\n\nOn the other side, Screen size mismatch versus a large 17-inch laptop.",
     "specs": [
       "15.6-inch panel, fits alongside 17-inch laptops",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 11,988 Amazon ratings",
     "reviews": "11,988 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/5130Dsp2DML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "6-inch panel appropriate for 17-inch laptop owners prioritizing budget and dual connectivity over maximum screen size matching.\n\n6\" 1080P Computer Monitor Screen Extender w/Cover.\n\nOn the other side, Screen size mismatch versus a large 17-inch laptop.",
     "specs": [
       "15.6-inch panel with HDR",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,827 Amazon ratings",
     "reviews": "4,827 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "6\" FHD 60Hz Portable Monitor USB-C HDMI IPS HDR Gaming Laptop. The real tradeoff against that pick: Not a genuine 17-inch panel, meaningfully smaller than proportional match.\n\nOn the other side, Mid-range price relative to the budget alternatives.",
     "specs": [
       "14-inch panel, explicitly fits 13-17 inch laptops",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,130 Amazon ratings",
     "reviews": "5,130 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Y8l6bTK5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKXKG135?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKXKG135",
     "description": "On the other side, Higher power draw requires confirming your 17-inch laptop's USB-C wattage.",
     "specs": [
       "15.6-inch panels, multi-screen configuration",

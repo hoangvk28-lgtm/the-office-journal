@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "892",
     "imageUrl": "https://m.media-amazon.com/images/I/31p0Yglw5jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7SCRXMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7SCRXMX",
     "description": "On price, it's actually priced above Amazer 22 inch Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Modest price premium over the standard black finish.",
     "specs": [
       "32 inch platform, confirmed real bamboo construction"
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "318",
     "imageUrl": "https://m.media-amazon.com/images/I/418xya2Mz8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT336DT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT336DT2",
     "description": "A compact 22 inch bamboo riser with a genuine dual-purpose lap desk function, at a much lower price than the standard-size VIVO bamboo option.\n\nOn the other side, Small platform, suited to a single laptop or small monitor.",
     "specs": [
       "22 inch platform, confirmed bamboo, lap desk function"
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "318",
     "imageUrl": "https://m.media-amazon.com/images/I/41eSj5kZ-BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VR922C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VR922C",
     "description": "The same compact bamboo design as the pick above, listed separately at a nearly identical price, worth checking both for current stock.\n\nOn the other side, Nearly identical to the other Amazer listing, check stock.",
     "specs": [
       "22 inch platform, confirmed bamboo, lap desk function"

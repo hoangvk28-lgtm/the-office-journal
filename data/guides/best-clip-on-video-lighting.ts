@@ -173,7 +173,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 13,957 Amazon ratings",
     "reviews": "13,957 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41bsrlr6hiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LZKSMRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LZKSMRH",
     "description": "\\n\\NCRI rating isn't explicitly disclosed on this listing, a common gap at this price point, if accurate color rendering is your top priority, compare against picks that do list a CRI number.\n\nIt leads this comparison mainly on review volume and clip-fit reliability across different monitor types, worth weighing directly against the Video Conference Lighting Kit.",
     "specs": [
       "Ring light, clip-on monitor mount",
@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 6,958 Amazon ratings",
     "reviews": "6,958 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41A4zdsn9bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV",
     "description": "\\n\\nStill doesn't disclose a specific CRI number, a common gap even among the more feature-rich clip-on lights at this price point.\n\nSet against the Cyezcor Video Conference Lighting Kit, the tradeoff here comes down to CRI rating and adjustability versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Ring light, clip-on",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 6,170 Amazon ratings",
     "reviews": "6,170 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41DFP3dJ-xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9QT91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9QT91",
     "description": "The only pick in this guide with an explicit CRI 97+ rating disclosed, the top choice if accurate skin tone rendering on camera is your priority over just brightness or color options. \\n\\nHighest rating of any pick in this guide, real evidence this combination of high CRI and portability performs well in practice.\n\nRelative to the Video Conference Lighting Kit, this pick leans toward a different priority, whether that's a lower price, a wider color temperature range, or a different power source.\n\nHighest rating in this guide.",
     "specs": [
       "CRI 97+, explicitly disclosed",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,469 Amazon ratings",
     "reviews": "1,469 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51taeRRFx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648",
     "description": "A compact 5-inch ring light with both clip and stand mounting options, flexible if you want to switch between clipping to a monitor and standing it separately on the desk. \\n\\NCRI not explicitly disclosed, weigh the mounting flexibility against the ALTSON pick's disclosed high-CRI spec if color accuracy is the priority.\n\nCompared with the ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip & Camera Tripod Adapter Rechargeable 2200mAh CRI 97+ above, this pick trades some of that pick's proven track record for a different balance of price and features, worth weighing against your own video call setup.\n\nCompact 5-inch size fits tight desk spaces.",
     "specs": [
       "5-inch ring light",
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 375 Amazon ratings",
     "reviews": "375 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414SjSteZVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6TYSX29?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6TYSX29",
     "description": "Set against the Evershop Ring Light for Laptop Desk Clip On, the tradeoff here comes down to CRI rating and adjustability versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Ring light, on-camera monitor mount",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 152 Amazon ratings",
     "reviews": "152 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41P6ZIeAUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLPR9ZBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLPR9ZBK",
     "description": "The most affordable pick in this guide, 360° adjustability lets you angle the light precisely for your specific setup.\n\nRelative to the InnoGear Ring Light for Computer On, this pick leans toward a different priority, whether that's a lower price, a wider color temperature range, or a different power source.\n\n360° adjustability for precise angling.",
     "specs": [
       "Ring light, 360° adjustable",

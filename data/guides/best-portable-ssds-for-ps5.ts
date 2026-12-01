@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "30,738 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316Its027kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BJYXMDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BJYXMDW",
     "description": "Seagate's Storage Expansion Card is an internal NVMe expansion card built to fit the PS5's internal expansion slot and meet Sony's official certification requirements, meaning PS5-native games installed on it can be played directly, unlike any external USB drive.\n\nThe only pick here that runs PS5-native games directly. On price, it comes in below Western Digital 1TB P40 Game Drive SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Cannot be used externally like a USB storage drive.",
     "specs": [
       "2TB capacity",
@@ -233,7 +233,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "1,598 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31szhVvwXYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZRD38D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZRD38D8",
     "description": "Western Digital's P40 Game Drive SSD is explicitly compatible with PlayStation, Xbox, PC, and Mac, and works well as external USB storage for a PS5, storing PS4 backward-compatible games that can be played directly, and PS5-native games that must be copied back to internal storage first before playing.\n\nOn the other side, RGB lighting is cosmetic, not a functional benefit.",
     "specs": [
       "1TB capacity",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "20,657 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31+UCQHBazL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Y1Q2KSZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Y1Q2KSZ",
     "description": "Seagate's 2TB Game Drive for Xbox works equally well as generic external USB storage for a PS5 despite the Xbox branding, suitable for backing up PS5-native game installs and directly playing PS4 backward-compatible titles.\n\n0 caps speed below newer external drives.",
     "specs": [
       "2TB capacity",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "2 Gen 2 speed and the same PS4 direct-play, PS5 copy-back limitation as any external USB drive on this console.\n\nThe real tradeoff against that pick: Cannot run PS5-native games directly, they must be copied to internal storage first.\n\nOn the other side, No official IP rating.",
     "specs": [
       "1TB capacity",

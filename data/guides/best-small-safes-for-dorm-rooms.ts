@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "18027",
     "imageUrl": "https://m.media-amazon.com/images/I/41oN5m8A2mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ",
     "description": "A tether cable secures this to a bed frame, desk leg, or radiator, exactly the kind of anti-removal method that works within typical dorm no-drilling policies. A set-your-own four-digit combination avoids carrying a key a roommate could borrow and forget to return.\n\nA dedicated ear bud or charging cable access port lets you charge a phone while it stays locked and tethered, and shock-absorbing foam construction is designed to be water-resistant, useful for the general wear of dorm life.\n\nNo physical key that a roommate could borrow. That said, tether-only anti-removal, lighter than a mounted steel box.",
     "specs": [
       "Tether cable, works within no-drilling dorm rules",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "2541",
     "imageUrl": "https://m.media-amazon.com/images/I/317kzwqRXbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004LAMJVI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004LAMJVI",
     "description": "Explicitly marketed by SentrySafe for dorm use, a resettable three-digit mechanical combination needs no batteries, one less thing to manage during a busy semester. A tethering cable secures it to a fixed object rather than requiring drilling.\n\n0\" D exterior, sized for compact items like keys, cash, credit cards, and a USB drive, the realistic scope of what a student actually needs to secure.",
     "specs": [
       "Explicitly dorm-marketed, tethering cable",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "9964",
     "imageUrl": "https://m.media-amazon.com/images/I/31iXiZaJiIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077K1YH8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077K1YH8Z",
     "description": "Anti-pry steel construction with a foam-padded interior is explicitly rated for cash, jewelry, documents, and firearms together, a broad scope for a student's actual belongings. A zinc alloy combination lock avoids managing a physical key across a semester's worth of moves in and out of the dorm.\n\nSmall enough to store discreetly and portable, this packs easily into a moving box or car at the end of the semester without needing to be unmounted first, unlike a bolted-down alternative.\n\nBroad item coverage for typical student belongings.",
     "specs": [
       "Portable, no unmounting needed at move-out",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "298",
     "imageUrl": "https://m.media-amazon.com/images/I/41L5x2i66HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX2969Y8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX2969Y8",
     "description": "The manufacturer directly frames this as a deterrent against roommates, guests, and landlord access, exactly the threat model a dorm safe actually faces. A wrong password entered 3 times triggers a 60-second alarm with mute mode available for discreet use when you don't want to announce you're accessing valuables.\n\nThree unlocking ways, keypad, key, and external battery case, mean no risk of a roommate borrowing your key and forgetting to return it. Reserved anchor holes offer optional concealed mounting if your dorm allows it.\n\nThe standout detail is that alarm mute mode avoids announcing valuables in a shared room. Balancing that out, safe body itself is explicitly not fireproof.",
     "specs": [
       "10.63×6.69×6.69 in, roommate-privacy framed by manufacturer",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "A magnetic auto-locking door means a student rushing to class doesn't need to remember to manually lock up, it secures itself the instant the door closes. Reinforced solid steel construction with dual door locking bolts backs the physical security.\n\nMountable if dorm policy allows, or usable as a portable cash box otherwise, with two emergency keys backing up the keypad, at the lowest price in this comparison for a student budget.\n\nLowest price in this comparison.",
     "specs": [
       "0.2 cu ft, self-locking door",
@@ -326,7 +326,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "Two separate access codes work simultaneously, useful if you and a trusted roommate want to share a safe without sharing one code.\n\nHidden pry-resistant hinges reinforce privacy, and two mounting pegs let you conceal it on a shelf or wall if your dorm allows light attachment, at a compact footprint suited to shared dorm space.\n\nTwo independent codes support shared roommate access. Both are worth keeping in mind before deciding.",
     "specs": [
       "4.6L, SPCC steel, peg-mounting for concealment",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "A USB-C interface supporting an external power bank is particularly useful for a dorm room, where a student might not have spare AA batteries on hand but almost certainly has a phone charger or power bank. 71-inch steel reinforcement bolts and hidden hinges back the mounting.\n\n61 inches of usable interior.",
     "specs": [
       "0.23 cu ft, mountable if dorm allows",

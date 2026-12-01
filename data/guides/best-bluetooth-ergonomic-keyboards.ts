@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "A split, negative-tilt keyboard supporting Bluetooth pairing with a dedicated switch key for moving between paired devices.\n\nOn price, it's actually priced above Logitech Wave Keys Wireless Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Split adjustment period for new users.",
     "specs": [
       "Bluetooth multi-device pairing with switch key",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "A one-piece wave keyboard with Bluetooth pairing and a lower price point than a true split option. Its single-battery design simplifies the connectivity picture, since there's no second half to independently pair or lose sync with.\n\nOn the other side, Cannot be positioned shoulder-width apart.",
     "specs": [
       "Bluetooth wireless connectivity",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "343 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ogsiz47VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNZSXLG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNZSXLG",
     "description": "A Mac-layout variant of the Wave Keys design, pairing over Bluetooth with macOS-labeled modifier keys rather than requiring manual remapping. This matters for buyers coming from Apple's own keyboard ecosystem who want native-feeling Command and Option key placement.\n\nOn the other side, Less ergonomic benefit than a true split design.",
     "specs": [
       "Bluetooth wireless connectivity",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "1,033 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/515R435nUaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MFCTRZM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MFCTRZM",
     "description": "A curved, one-piece ergonomic keyboard pairing over Bluetooth, positioned point relative to the other picks here. Its build quality and cushioned palm rest reflect that pricing, appropriate for buyers prioritizing a specific brand ecosystem over budget.\n\nThe real tradeoff against that pick: Highest price in this guide.\n\nOn the other side, Verify current pairing slot count before buying.",
     "specs": [
       "Bluetooth wireless connectivity",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "1,488 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Z1xwT6cFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ6SJF2V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ6SJF2V",
     "description": "A curved Bluetooth keyboard with backlit keys, useful for occasional low-light glancing rather than pure touch typing. Backlighting draws more power over Bluetooth than a non-backlit model, so expect somewhat shorter time between charges as a real tradeoff for the illumination.\n\nOn the other side, Limited value for pure touch typists.",
     "specs": [
       "Bluetooth wireless connectivity",
@@ -342,7 +342,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "1,488 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41q4ds4LGsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCVVBT3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCVVBT3C",
     "description": "The full-size sibling of the white silver EK01 Plus in this guide, keeping the number pad for spreadsheet-heavy work while pairing the same way over Bluetooth. Buyers who need dedicated numeric entry alongside Bluetooth switching should look here rather than a compact layout.\n\nOn the other side, Verify current pairing slot count on listing.",
     "specs": [
       "Bluetooth wireless connectivity",
@@ -372,7 +372,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "1,488 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41b1vrBnYfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ4T5M8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ4T5M8C",
     "description": "A gray colorway of the full-size EK01 Plus at a slightly lower price than its black counterpart, keeping the same number pad and Bluetooth pairing behavior. For buyers deciding purely on price among the full-size backlit Bluetooth options here, this is the cheaper of the two.\n\nThe real tradeoff against that pick: Wider footprint than compact Bluetooth keyboards.\n\nOn the other side, Verify current pairing slot count on listing.",
     "specs": [
       "Bluetooth wireless connectivity",
@@ -402,7 +402,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "45 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41JiJNItp9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCZNDB69?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCZNDB69",
     "description": "A folding, split Bluetooth keyboard built for portability rather than all-day desktop use, useful for buyers who want an ergonomic split layout they can pack alongside a laptop or tablet. Its low price and Bluetooth pairing make it a reasonable travel companion rather than a primary desk keyboard.\n\nOn the other side, Verify current pairing slot count on listing.",
     "specs": [
       "Bluetooth wireless connectivity",

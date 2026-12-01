@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "199 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51I+6dQFNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW",
     "description": "A well-reviewed build with capable Ryzen 7 integrated graphics, appropriate for buyers wanting reliable dual-monitor output for general productivity work.\n\nOn price, it comes in below GMKtec Gaming Mini PC Ryzen 7640HS, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Confirm output combination (HDMI plus DisplayPort) matches your monitors.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ydc8fgeIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC",
     "description": "A genuine HS-class Ryzen 7640HS with stronger integrated graphics, appropriate for buyers wanting higher refresh rate support across two demanding displays.\n\nOn the other side, HS-class chip draws more idle power.",
     "specs": [
       "AMD Ryzen 7640HS (HS-class)",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "435 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41y2SJA4I2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796",
     "description": "On the other side, 256GB storage is modest for large local files.",
     "specs": [
       "AMD Ryzen Embedded R2514",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "608 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41vyA6W1KWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBYB71GJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBYB71GJ",
     "description": "0-star rating, verify current reviews for reliability reports.\n\nOn the other side, Confirm output combination matches your specific monitors.",
     "specs": [
       "AMD Ryzen 7 7730U",

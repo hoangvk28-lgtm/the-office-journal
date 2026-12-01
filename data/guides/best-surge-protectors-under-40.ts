@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eEbDEOeoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014JWEELK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014JWEELK",
     "description": "This strip's space-saving flat plug allows furniture and equipment to move flush against the wall, a genuine space-saving detail a standard bulky plug can't replicate, and 3 wide-spaced outlets among its 8 total fit bulky transformers without blocking neighbors. Its 1440 joule rating is backed by both UL Certification and UL Listing, two distinct forms of documented verification.\n\nIts sliding safety covers block accidental contact with unused outlets, and an 8-foot power extension cord with keyhole slots on the bottom panel supports flexible wall or desk mounting. A 15A circuit breaker and diagnostic LEDs confirm proper grounding and protection, all backed by a Lifetime Limited Manufacturer's Warranty and a substantial $75,000 Ultimate Connected Equipment insurance.\n\nBest for buyers who want a flat plug design with wide outlet spacing and the highest documented warranty in this comparison.",
     "specs": [
       "8 outlets, 1440J surge protection, flat plug",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ifGw1gOlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HHDS2DR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HHDS2DR",
     "description": "This strip's 3420 joule surge protection rating remains the highest raw protection capacity in this comparison, packed into a slim, easily concealable design suited to a TV, office, or gaming setup. Fire-proof MOVs absorb excess voltage while filtering harmful signals from the power supply to help connected gear run better and longer.\n\nIts built-in safety covers block unused outlets from accidental contact, and extra spacing between 3 of its 8 outlets accommodates oversized plugs without blocking neighbors. UL certification is backed by a 5-year, $25,000 connected equipment warranty.\n\nBest for buyers who prioritize maximum joule protection over flat plug space efficiency.",
     "specs": [
       "8 outlets, 3420J surge protection, slim design",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31P+A4gXk5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1383K5K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1383K5K",
     "description": "Its dust covers keep unused outlets clean, and transformer-spaced outlets accommodate bulky AV power adapters without crowding.\n\nIts integrated circuit breaker automatically powers off during overload conditions, and MOV surge-defense technology pairs with LED status indicators for clear confirmation. Keyhole mounting slots support wall or under-desk placement, backed by a Connected Equipment Guarantee and Limited Lifetime Warranty.\n\nBest for buyers who specifically want noise filtering tuned for home theater and AV equipment at the lowest price in this comparison.",
     "specs": [
       "Home theater surge protector, EMI/RFI noise filter",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3148JhvbR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP",
     "description": "At under $20, this remains the highest raw joule rating in this entire comparison at 4000 joules, paired with 12 total outlets and an 8-foot extension cord for reaching devices spread across a room. Its 15 amp circuit breaker and PC flame-retardant material add safety margin beyond basic surge suppression.\n\nSafety shutters help prevent incorrect outlet use, a genuine consideration for households with children, and the back keyhole wall mount adds installation flexibility. Compared to the flat-plug or AV-specific picks above, it trades specialized features for the single highest joule number at the lowest price in this comparison.\n\nBest for buyers who want the highest raw joule rating without paying for flat plug design or AV-specific noise filtering.",
     "specs": [
       "12 outlets, 4000J surge protection, 8 ft cord",

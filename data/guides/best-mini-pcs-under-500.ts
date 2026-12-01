@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "199 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51I+6dQFNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW",
     "description": "The BOSGAME P4 Ultra is the sensible pick for everyday office work: its Ryzen 7 7730U is an efficient U-series chip, and this configuration pairs it with 16GB of RAM and a 1TB SSD.\n\nThat is generous storage for the price and enough memory for browsers, office apps and video calls running together. U-series chips are designed for lower power draw, which suits a machine left on most of the day.\n\nThe gaming branding says little about what it is good at, and configurations vary by listing, so confirm the RAM and storage on the page you buy from.",
     "specs": [
       "CPU: AMD Ryzen 7 7730U",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ydc8fgeIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC",
     "description": "The GMKtec's distinguishing feature is networking: it has two network ports, useful if you want the machine to double as a small home server or firewall, and it uses a higher-power HS-series Ryzen 7640HS with 16GB of DDR5.\n\nHS-series chips can sustain heavier workloads than U-series chips, at the cost of more power draw and fan noise. Storage is 512GB, half the BOSGAME's.\n\nIt is the most expensive mini PC here at the time of writing, and the AOOSTAR offers a higher-tier HS chip for less, so the dual network ports are the main reason to choose it.",
     "specs": [
       "CPU: AMD Ryzen 7640HS (HS-series)",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "608 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41vyA6W1KWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBYB71GJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBYB71GJ",
     "description": "This is another listing for the BOSGAME P4 Ultra with the same Ryzen 7 7730U, 16GB of DDR4 and a 1TB SSD. Its main difference is a larger base of buyer reviews, which gives you more feedback to read, though its average rating is lower than the other BOSGAME listing's.\n\nIn practice, buy whichever BOSGAME listing is cheaper and matches the configuration you want at the time you shop.",
     "specs": [
       "CPU: AMD Ryzen 7 7730U",
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31Y4EihkDZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6JJL7HZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6JJL7HZ",
     "description": "The AOOSTAR MACO has the most capable processor in this guide on paper: a Ryzen 9 8945HS with 8 cores, 16 threads and a boost clock of up to 5.2GHz, at the lowest price here at the time of writing.\n\nThat makes it the better fit for heavier multitasking, such as photo and video work or many applications at once. As an HS-series chip, it draws more power and is likely to be louder under load than the U-series BOSGAME.\n\nIt is a newer listing with less buyer feedback, and the listing summary doesn't state RAM or storage, so confirm the configuration before buying.",
     "specs": [
       "CPU: AMD Ryzen 9 8945HS (8 cores / 16 threads)",

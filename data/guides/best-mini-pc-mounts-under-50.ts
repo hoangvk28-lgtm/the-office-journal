@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mlouH9-1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01M4P7EXU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01M4P7EXU",
     "description": "This bracket's full 360-degree swivel is a genuine functional upgrade over the fixed or partial-rotation mounts at lower price tiers, letting you spin the entire mounted unit to access rear cables and ports without unmounting anything. 5 to 8 inches wide, a considerably larger range than the thin-client-focused brackets built purely for compact mini PCs.\n\nBuilt from high-strength steel rated to hold up to 22 lbs, it clamps tightly on both the top and bottom of the mounted unit, and sticky EVA pads protect both the device and the mount itself from scratches during that clamping process.\n\nBest for buyers who want full swivel access to rear ports and cables without unmounting the device.",
     "specs": [
       "360-degree swivel, fits 11.8-21 in height, 3.5-8 in width",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iGsw8VeRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H14JN289?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H14JN289",
     "description": "At under $38 for two complete mounting brackets, this remains the strongest per-unit value in this comparison for anyone needing more than one mount, working out to roughly $19 each. 7 inches in width, supports up to 11 lbs, and offers three mounting options: monitor pole clip, VESA, or under desk.\n\nIts rust-proof coating and rubber-padded shoulder straps protect mounted devices long-term, and 24/7 technical support backs the purchase despite its lower per-unit cost compared to the premium swivel pick above.\n\nBest for buyers outfitting two separate mini PC workstations who don't need full swivel or the largest size range.",
     "specs": [
       "2 complete brackets, 0.6-2.7 in width each",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GmNtILiJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MEDE9WO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MEDE9WO",
     "description": "This mount offers a smooth 135-degree swivel, less than the Mount-It! Pick's full 360 degrees but still enough for easy backside port and cable access without the largest possible price tag. 5 inches in height, fitting most PC cases on the market including many mini and small form factor towers.\n\nIt requires your desktop to have an overhang, the distance from desk frame supports to the outer edge, greater than or equal to your PC's width, a specific installation requirement worth checking against your actual desk before buying. Rated to support up to 22 lbs, it matches the heavier-duty weight capacity of the pricier swivel pick.\n\nBest for buyers who want solid swivel access and heavy-duty weight capacity at a lower price than the full 360-degree pick.",
     "specs": [
       "135-degree swivel, fits 3.5-7.8 in width, 11.5-20.5 in height",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3112Px8MwxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TDM5G88?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TDM5G88",
     "description": "For buyers with a tiny Dell OptiPlex Micro form factor mini PC rather than a larger PC case, this mount remains the most precisely matched option in this comparison, listing extensive specific model numbers and cross-referenced Dell part numbers for confident procurement or personal purchase decisions. It supports VESA behind a monitor, wall mounting, or under-desk installation using one consistent hardware kit.\n\n2 inch dimensions rather than a full-size PC tower.\n\nBest for buyers with a tiny Dell OptiPlex Micro who don't need swivel or heavy-duty capacity built for larger cases.",
     "specs": [
       "Fits Dell OptiPlex Micro MFF form factor specifically",

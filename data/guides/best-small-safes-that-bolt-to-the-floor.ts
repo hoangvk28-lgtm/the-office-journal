@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3891",
     "imageUrl": "https://m.media-amazon.com/images/I/31NRp-xRm+S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U",
     "description": "This listing explicitly confirms bolt down hardware included, genuine factory-supported floor anchoring rather than implied mounting capability. 78 cubic feet, this is substantial enough to benefit meaningfully from floor bolting, a lighter safe gains less from anchoring since it's easier to pry loose regardless.\n\nA carpeted floor protects contents, and concealed hinges resist tampering. Digital keypad access with 2 override keys covers recovery, though this is explicitly stated as not a fireproof safe, security-focused rather than disaster protection.\n\nThe standout detail is that explicitly confirmed floor bolt-down hardware, not just implied mounting. Balancing that out, explicitly not fireproof, largest footprint among these picks.",
     "specs": [
       "Confirmed bolt down hardware, 17 lbs, 0.78 cu ft",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "8214",
     "imageUrl": "https://m.media-amazon.com/images/I/41RK6qkncSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q",
     "description": "This listing explicitly confirms mounting to wall, floor, or shelf with four included expansion bolts, genuine floor bolt-down support alongside other placement options. An adjustable, removable interior shelf lets you reconfigure the layout for what you're actually storing.\n\nThree operation indicator lights confirm keypad status, and a carpeted floor protects items from scratches. Two emergency override keys back up the keypad, requiring 4 AA batteries not included.\n\nExplicitly confirmed floor mounting option alongside wall/shelf flexibility.",
     "specs": [
       "Confirmed floor, wall, or shelf mounting, 4 expansion bolts",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "This listing explicitly states wall or floor mounting with pre-drilled holes and included bolts, confirmed floor bolt-down support at the lowest price in this comparison. A magnetic auto-locking door closes and secures itself the instant you shut it.\n\nReinforced solid steel construction with dual door locking bolts backs the physical security, and the corrosion-resistant finish holds up wherever the safe is floor-mounted, including a garage or basement.\n\nExplicitly confirmed floor mounting at the lowest price in this comparison. Both are worth keeping in mind before deciding.",
     "specs": [
       "Confirmed wall OR floor mounting explicitly stated",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "We're disclosing this honestly: this listing confirms mounting inside a wall cabinet with pre-drilled holes and expansion screws, but doesn't specifically state floor installation the way several other picks here do. A removable shelf splits contents at the largest capacity in this comparison.\n\nThree access methods, personal code, emergency override key, or Type-C emergency power, mean multiple recovery paths, though verify floor mounting compatibility directly with the manufacturer if that's specifically what you need.",
     "specs": [
       "Confirmed cabinet/wall mounting, floor NOT explicitly confirmed",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "This listing confirms a peg-mounting system for shelf, wall, or cabinet placement, useful for concealment, but doesn't explicitly confirm floor bolt-down installation.\n\nTwo separate access codes support shared access, and hidden pry-resistant hinges reinforce the concealment approach, worth confirming floor compatibility directly if that's specifically required.\n\nPeg-mounting system offers genuine concealment even without confirmed floor bolting. That said, floor bolt-down not explicitly confirmed, verify directly if required.",
     "specs": [
       "Confirmed peg-mounting for shelf/wall/cabinet, floor NOT explicitly confirmed",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3167",
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "We're disclosing this directly: this listing's features don't explicitly confirm mounting hardware, floor or otherwise, despite the strong security construction. An automatic interior light and low-battery warning support daily use, and a three-wrong-entries lockout deters code guessing.\n\nReinforced alloy steel with pry-resistant concealed hinges backs the security, but if floor anchoring is your specific requirement, verify mounting hardware inclusion directly with the seller before ordering.",
     "specs": [
       "Mounting hardware NOT explicitly confirmed in this listing",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "This listing confirms pre-drilled installation holes for mounting under a closet, drawer, or table, but doesn't explicitly state floor bolt-down as several other picks here do directly. A USB-C interface supporting an external power bank avoids a dead-battery lockout.\n\n61 inches of usable interior, worth confirming floor-specific compatibility if that's your exact requirement.\n\nUSB-C emergency power backup, a genuine dead-battery solution.",
     "specs": [
       "Confirmed installation holes (under furniture), floor NOT explicitly confirmed",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "22264",
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "We're disclosing this honestly: this listing emphasizes carrying grips for portability rather than confirming any mounting hardware, floor or otherwise. UL classified for fire endurance at 1550°F remains strong, and a lifetime after-fire replacement guarantee backs the safe directly.\n\nIncluded here for its fire protection credentials, but if floor anchoring specifically matters, this is not the pick, choose one of the confirmed-mountable options above instead.\n\nThe standout detail is that strongest documented fire protection in this comparison. Balancing that out, no confirmed mounting hardware at all, portable design instead.",
     "specs": [
       "No confirmed mounting hardware, carrying grips instead",

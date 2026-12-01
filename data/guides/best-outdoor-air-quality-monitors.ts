@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31A08dfjnBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DNJ8L55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DNJ8L55",
     "description": "5 PM10 Particle Counter is the top pick in this comparison. 5, pm10, hcho, vocs, humidity, temperature, and aqi in one device. 5 and hcho fluctuations to identify pollution sources like cooking, incense, or renovation fumes.\n\nAirVisual Outdoor, Outdoor Air Quality Monitor lands in a similar spot overall, but the deciding factor between the two is log all 7 parameters continuously via USB and export to excel spreadsheets.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Track pm2.5, pm10, hcho, vocs, humidity, temperature, and aqi in one device",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21jMfCCJMfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H3RXDTZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H3RXDTZ",
     "description": "AirVisual Outdoor, Outdoor Air Quality Monitor is a strong alternative worth comparing directly against the top pick. 5, pm10, co2 (optional sensor module required), aqi, temperature, humidity, and atmospheric pressure. Each of our weatherproof outdoor air quality testers contains 2 professional-grade laser sensors for added accuracy and reliability.\n\n5 PM10 Particle Counter, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Real-time outdoor air quality monitoring",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iCZ2H+oVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0787Z5DK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0787Z5DK9",
     "description": "5 Monitor is a strong alternative worth comparing directly against the top pick. Advanced industrial-grade sensor offers more than 20,000 hours lifespan. Large storage capacity to store and display the data of the past 12 hours, check the air status via the histogram and track the trend of air quality for the specific time period.\n\n5 PM10 Particle Counter, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Upgraded sensor",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qfZxwlglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3",
     "description": "Amazon Smart Air Quality Monitor is a strong alternative worth comparing directly against the top pick. An alexa air quality monitor that makes it easy to understand what’s in your indoor air. 5), volatile organic compounds (vocs), carbon monoxide (co), humidity, and temperature.\n\n5 PM10 Particle Counter, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Alexa air quality monitor that makes it easy to understand what’s in your indoor air",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5z53eYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF",
     "description": "Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. This co2 detector features a high-definition color screen that displays data in real time, ensuring clear readings. This compact and portable indoor air quality monitor can measure air quality in bedrooms, living rooms, kitchens, offices, cars, schools, hotels, basements, restaurants, campsites, and other environments.\n\n5 PM10 Particle Counter, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Professional 10-in-1 air quality monitor",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B6Ryb7ihL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX9YY576?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX9YY576",
     "description": "Atmotube PRO 2 Battery Powered Portable Outdoor and Indoor Professional Air is a strong alternative worth comparing directly against the top pick. 5, pm10, including dust, soot, and smoke particles, and total volatile organic compounds (tvoc) and nox. The atmotube app shows real-time air quality and your personalized air balance score, helping you make smarter choices for better sleep, faster recovery, and sharper focus.\n\n5 PM10 Particle Counter is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Real-time air quality tracker",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uii92QZRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4Y3X182?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4Y3X182",
     "description": "16-in-1 Indoor Air Quality Monitor is a strong alternative worth comparing directly against the top pick. 5, pm10, co2, tvoc, hcho, temperature and humidity, covering 7 core ambient indicators. One button controls power on/off and °c/°f unit switching; double tap to turn off the built-in audio prompt.\n\n5 PM10 Particle Counter, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "16-In-1 comprehensive air quality tracking",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410rAjFocjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL6F53DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL6F53DM",
     "description": "CF-60PP SMART Air Quality Monitor Detector with CSV Report for Home is a strong alternative worth comparing directly against the top pick. 16‐In‐1 real‐time data‐tracking sensor suite - the carefor cf‐60 pp smart air quality monitor connects via wi‐fi to the smart app. Specialized pollen & mold tracking - beyond standard pollutants, this device functions as a sensitive co2 meter featuring a unique pollen metric (0 to 500 μg/m3), essential for managing family allergies during spring.\n\n5 PM10 Particle Counter covers similar ground, though real‐time app sync & cloud data - never miss a critical spike is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "16‐In‐1 real‐time data‐tracking sensor suite - the carefor cf‐60",

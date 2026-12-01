@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Tds1nJI5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4WS6PQ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4WS6PQ8",
     "description": "Msi MAG 322UP QD-OLED E16 32-Inch QD-OLED Monitor is our overall pick in this lineup. With stunning image quality and fast response time. 03ms gtg response time and 165hz refresh rate.\n\nVesa displayhdr true black 400, which is the main thing that distinguishes this pick from Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning image quality and fast response time",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519yG3CUXUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW",
     "description": "Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant visuals for exhilarating gameplay that’s more immersive than ever before. Qhd resolution (2560 x 1440) boasts incredibly detailed, pin-sharp images.\n\nSet next to msi MAG 322UP QD-OLED E16 32-Inch QD-OLED Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KzAgj1tTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F732KMQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F732KMQQ",
     "description": "ASUS ROG XG32UCWMG 32 Inch 4K 240Hz Glossy OLED G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 32-Inch 4K (3840 x 2160) trueblack glossy woled gaming monitor with versatile dual mode (4K@240hz, fhd@480hz). Exclusive new trueblack glossy panel provides a zero-haze surface and exceptionally sharp imagery.\n\nMsi MAG 322UP QD-OLED E16 32-Inch QD-OLED Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32-Inch 4K (3840 x 2160) trueblack glossy woled gaming monitor with versatile dual mode",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZxyEMItqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY62Y41K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY62Y41K",
     "description": "Samsung 32\" Odyssey OLED G7 (G73SH) Series Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32\" odyssey g7 g73sh: delivers next-level gameplay. Provides sharp 4K visuals (3840 x 2160), featuring a glossy oled screen for scenes that unfold in vivid clarity.\n\nMsi MAG 322UP QD-OLED E16 32-Inch QD-OLED Monitor covers similar ground, though displays true black levels, enhancing contrast and adding unparalleled depth to the background is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 32\" odyssey g7 g73sh",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51joCWrjgYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2FSYS5J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2FSYS5J",
     "description": "LG 32GS60QC-B Ultragear 32-inch Curved Gaming Monitor QHD (2560x1440) 180Hz 1ms is the best-value option in this roundup, priced lowest without a real capability gap. Ascend your game with the speed of ultragear - experience next-level qhd gaming performance. 180Hz refresh rate & 1ms gtg - gear up for smooth gameplay at up to 180hz refresh rate and 1ms gtg.\n\nSide by side with msi MAG 322UP QD-OLED E16 32-Inch QD-OLED Monitor, the real difference worth noting is amd freesync equips gamers with a fluid, virtually tear-free gaming experience.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ascend your game with the speed of ultragear - experience next-level qhd gaming performance",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bvldgIvYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXZP328?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXZP328",
     "description": "Msi MAG 321CUP QD-OLED is a strong alternative worth comparing directly against the top pick. 03 ms (gtg) response time for a supreme vesa clearmr 9000 motion clarity rating; an elite graphene heatsink (fanless) enhances panel durability. 0 to help prevent burn-in, ai supported software (smart crosshair), console modes & game assistance; pip/pbb compatible; features a 3-way adjustable stand (vesa 100mm).\n\nAgainst msi MAG 322UP QD-OLED E16 32-Inch QD-OLED Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Msi mag 321cup qd-oled curved gaming monitor combines 10-bit",

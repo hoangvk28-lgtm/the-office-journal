@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4149-qACFUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F71PYVTZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F71PYVTZ",
     "description": "At 27 inches this is the largest display in this guide by a wide margin, built as a genuine family command center rather than a compact desk accessory. \\n\\nThe charcoal finish and premium price place it firmly in command-center territory rather than a casual desk pick, and it also ships in a classic white finish for buyers who prefer a lighter look. It needs meaningfully more wall space than any other pick here, so confirm clearance before buying.\n\nIt leads this comparison on the strength of its display size, sync reliability, and household-organization features, worth weighing directly against the Skylight Calendar 2, 15\" Touchscreen Digital Calendar.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "27 inch touchscreen display",
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41OqZfNHJtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5ZX9WSW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5ZX9WSW",
     "description": "The newer Skylight Calendar 2 keeps the 15 inch touchscreen and personal calendar account sync of the original but adds a shadowbox-style silver frame with a more finished, gallery-like look on a wall or desk. \\n\\nFunctionally it targets the same chore chart and family scheduling use case as the rest of the Skylight lineup, so choose this over the original mainly for the updated look rather than a dramatically different feature set. Confirm current software parity with the original model before paying the premium.\n\nSet against the Skylight Calendar Max, 27\" Digital Calendar & Chore Chart, the tradeoff here comes down to display size versus wall space and price, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Higher price than the original 15 inch Skylight.",
     "specs": [
       "15 inch touchscreen display",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41NUEI-nAdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9V811L6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9V811L6",
     "description": "Skylight is an established name in this category, and this 15 inch touchscreen display is built specifically around family scheduling, with a chore chart and rewards system alongside genuine sync to personal calendar accounts. 6 inch alternatives, and buyers should confirm whether any premium features require an ongoing subscription before purchase. It is a strong fit for households that actively use shared chore and meal-planning tools rather than a simple date display.\n\nRelative to the Skylight Calendar 2, 15\" Touchscreen Digital Calendar, this pick leans toward a different priority, whether that's a more compact footprint, a different sync method, or a simpler feature set.",
     "specs": [
       "15 inch touchscreen display",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51RBTmIEkTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2QWV91F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2QWV91F",
     "description": "6 inch touchscreen display auto syncs with personal calendar accounts and needs no ongoing subscription, a real cost advantage over calendar hubs that charge a monthly fee for basic sync. \\n\\nIt mounts to a wall or sits on a desk, giving some flexibility in placement that a fixed picture-frame style calendar cannot match.\n\nCompared with the Skylight Calendar, 15\" Touchscreen Digital Calendar & Chore Chart above, this pick trades some of that pick's screen size or feature depth for a different balance of price and simplicity, worth weighing against your household's actual needs.\n\nOn the other side, Larger footprint than a paper or phone calendar.",
     "specs": [
       "15.6 inch touchscreen display",

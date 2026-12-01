@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "3337",
     "imageUrl": "https://m.media-amazon.com/images/I/31ol4e40VQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT2NQ7WG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT2NQ7WG",
     "description": "When two USB-C ports are used simultaneously, each independently delivers up to 100W, Anker specifically claims two 14-inch MacBook Pros reach 50% charge in just 28 minutes on this station, a genuine multi-laptop benchmark most competitors don't provide. A proprietary protection system continuously monitors temperature across all 6 ports during sustained use.\n\n24 lbs, roughly the width of an iPhone 17, it stays compact on a desk (not designed for travel), backed by a 24-month warranty and a 5 ft AC cord included.\n\nDocumented 2-MacBook simultaneous charging benchmark (50% in 28 min).",
     "specs": [
       "200W total, 6-port GaN, up to 100W per USB-C port simultaneously",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "334",
     "imageUrl": "https://m.media-amazon.com/images/I/51OJonlIz3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2M1ZJ1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2M1ZJ1L",
     "description": "5 USB-C plus 5 USB-A rather than the common all-A layout, with each of the 5 USB-C ports independently rated at up to 120W, real MacBook Pro/Air and iPad Pro charging speed, not a shared or throttled pool. The 5 USB-A ports run 30W each for phones, earbuds, and other daily gear.\n\nA one-piece flame-retardant ABS build (not removable dividers that can wobble) includes two wide center bays specifically sized for a laptop or thick-cased tablet, and it ships with a full 10-cable kit including a 100W USB-C to C cable. The highest confirmed total wattage in this comparison, tied for the highest rating.",
     "specs": [
       "5× USB-C @ 120W each, 5× USB-A @ 30W each, 750W total",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "797",
     "imageUrl": "https://m.media-amazon.com/images/I/41IkY+MakyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB94HQV3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB94HQV3",
     "description": "A dedicated 65W PD port is specifically built for laptop charging and, according to the manufacturer, keeps that full 65W even when other ports are actively in use, unlike some competing chargers that throttle the first port once the load increases. Aerospace-grade aluminum construction (the same material used in MacBook casings) dissipates heat 40% faster than plastic.\n\nGaN III technology with IceShield protection runs over 3 million temperature checks daily, guarding against overcharging, overheating, short circuits, and overcurrent. At 12 total ports (8 USB-C + 4 USB-A) and 380W, it's the most ports of any pick here at the lowest price in this comparison.\n\nDedicated 65W laptop port doesn't throttle under simultaneous multi-device load.",
     "specs": [
       "380W total, 12-port (8 USB-C + 4 USB-A)",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1648",
     "imageUrl": "https://m.media-amazon.com/images/I/511nXOiqvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZD8724H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZD8724H",
     "description": "Confirms dual 100W ports specifically, relevant since 100W is generally enough for most laptop USB-C PD charging, unlike lower-wattage ports that may only trickle-charge a laptop.",
     "specs": [
       "380W total, dual 100W ports confirmed"
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "185",
     "imageUrl": "https://m.media-amazon.com/images/I/51vnVR4eOdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQ4ZN9FZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQ4ZN9FZ",
     "description": "A lower-wattage alternative to the Zobirez 750W pick at a meaningfully lower price, still spanning 10 USB-C ports.\n\nA reasonable middle ground if 750W is more capacity than your device mix actually needs.\n\nLower price than the 750W option at the same port count.",
     "specs": [
       "510W total, 10-port USB-C"
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "26",
     "imageUrl": "https://m.media-amazon.com/images/I/41SfLDTX6zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRD9KVN1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRD9KVN1",
     "description": "The only pick here mixing 6 AC outlets with 4 USB ports rather than an all-USB-C design, explicitly rated for laptops and tablets together.\n\nUseful if some of your devices use AC power bricks rather than USB-C, avoiding the need for separate adapters.\n\nOnly mixed AC/USB option, avoids needing separate adapters for AC-powered laptops.",
     "specs": [
       "10-device capacity, 6 AC + 4 USB"
@@ -334,7 +334,7 @@ export const products: GuideProduct[] = [
     "rating": "3.6",
     "reviews": "9",
     "imageUrl": "https://m.media-amazon.com/images/I/41Di0QullmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRFJ4D58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRFJ4D58",
     "description": "A wheeled mobile cart rather than a compact desktop USB-C station, included for buyers who want mobility alongside multi-laptop charging.",
     "specs": [
       "12-device capacity, wheeled mobile cart"

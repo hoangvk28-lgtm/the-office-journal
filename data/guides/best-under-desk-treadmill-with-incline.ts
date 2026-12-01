@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/418DkpSnI1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1LC8ZXD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1LC8ZXD",
     "description": "5HP walking mat with a separate incline pad, a simple way to add elevation to a flat walking base without paying for a built-in motorized incline mechanism. It's the entry point into this category, and the lowest price of any pick in this guide.\n\nBecause the incline comes from a physical pad rather than an integrated mechanism, adjusting it means stepping off and repositioning the pad rather than tapping a remote. That tradeoff is worth knowing before buying if you plan to change incline mid-walk during a call.\n\n5HP motor is capable for walking-pace use.",
     "specs": [
       "2.5HP motor",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Xt01EeT7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1HZ416Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1HZ416Y",
     "description": "Superun builds in a fixed 6% incline along with a 3-in-1 portable design, so the pad folds down for storage while still offering more elevation than a flat walking mat. 5HP quiet motor keeps operating noise low enough for a shared home office during calls.\n\nRemote control lets you adjust speed without bending down mid-walk, and the 300 lb capacity gives it more headroom than several pricier picks in this guide. It's a solid all-around choice for buyers who want incline without stepping up to the auto-incline tier.",
     "specs": [
       "6% fixed incline",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41P2pjn+-NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1VZT8RN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1VZT8RN",
     "description": "Gkyet offers an adjustable 5-8% incline range rather than the fixed setting on the Superun, giving buyers a small amount of flexibility to dial in elevation without moving up to a full auto-incline unit. 5HP quiet motor and portable slim design keep it appropriately sized for apartment-scale home offices.\n\nAt 265 lbs, its capacity sits slightly below the Superun's, and incline changes still require manual adjustment rather than a remote-controlled motor. Remote control does cover speed, matching most picks at this price point.\n\nSlim portable design built for apartment-size spaces.",
     "specs": [
       "5%-8% adjustable incline",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41HOnI215TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGLS9NQV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGLS9NQV",
     "description": "This is the only pick in this guide with a handlebar, a meaningful addition for anyone who wants extra balance support while walking on an incline. 5HP quiet, anti-slip design suited to everyday under-desk use.\n\n8 mph, a narrower top end than several other picks here, positioning this unit more toward steady low-speed walking than brisk-paced sessions. The handlebar makes it a sensible pick for anyone newer to treadmill desks or concerned about stability.\n\n8 mph top speed is lower than several other picks in this guide.",
     "specs": [
       "Handlebar for support",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41TfoOtgrXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DL2LM8F9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DL2LM8F9",
     "description": "5HP motor, a 265 lb capacity, and an LED display that shows speed, time, distance, and calories at a glance without checking a phone app. The portable under-desk design keeps the footprint reasonable for smaller offices.\n\nRemote control covers speed adjustment, and the incline feature adds elevation over a flat pad without stepping up to the pricier auto-incline models later in this guide. It's a straightforward, no-frills option for buyers who mainly want incline plus a clear on-unit display.",
     "specs": [
       "2.5HP motor",
@@ -342,7 +342,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41WsUpHzJ4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G91J48G6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G91J48G6",
     "description": "Brushless motors run meaningfully quieter than older motor designs, a real benefit if your desk sits in a shared space during calls.\n\nTwelve built-in HIIT programs, the most workout programs of any pick here, give structure to interval sessions rather than requiring manual speed changes throughout a workout. A 350 lb capacity and remote control round out a feature-dense mid-to-upper tier pick.",
     "specs": [
       "10% incline",
@@ -374,7 +374,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/4114kd7VAkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6BFMNN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6BFMNN5",
     "description": "TRAILVIBER moves to true auto-incline, 9 automatically adjustable levels across a 12% range, meaning incline changes via remote or app rather than stepping off to adjust a mechanical lever. That's a meaningful convenience upgrade during a work call, when reaching down to a lever isn't practical.\n\nA 450 lb capacity is the highest of any pick in this guide, and an RGB LED screen plus built-in Bluetooth speaker add extras beyond core walking function. It's a strong upper-tier pick for buyers who specifically want motorized incline control.\n\nTrue auto-incline changes levels without stepping off.",
     "specs": [
       "12% incline across 9 automatic levels",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41NdAh5oYwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3KC3RST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3KC3RST",
     "description": "TOPUTURE tops this guide with the steepest incline range available, up to 15% across 15 automatically adjustable levels, controlled by remote or app without ever stepping off the belt. Incline increases calorie burn substantially over flat walking, and having that many auto-adjusted levels means dialing in exactly the right elevation for a given session.\n\n0HP quiet brushless motor is the most powerful of any pick in this guide, and it carries over the RGB LED screen and built-in Bluetooth speaker from the TRAILVIBER while adding app control on top of the remote. This is the most premium and most feature-complete pick in this guide.",
     "specs": [
       "15% incline across 15 automatic levels",

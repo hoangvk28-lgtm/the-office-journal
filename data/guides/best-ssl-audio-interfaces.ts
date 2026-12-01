@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YXDxuGqNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJCK64XX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJCK64XX",
     "description": "Solid State Logic SSL 2 MKII is the top pick in this comparison. Producers, podcasters, bus powered, mac/windows. 2 XLR mic preamps, 2 1/4\" line / hi-z in : 2 headphone out, 2 1/4\" line out.\n\nSolid State Logic SSL1 2X2 Channel USB Interface lands in a similar spot overall, but the deciding factor between the two is 32-bit / 192 kHz ad/da converters : legacy 4K analog enhancement.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Producers, podcasters, musicians",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Gfr4U+uaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXC6P1JQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXC6P1JQ",
     "description": "Solid State Logic SSL1 2X2 Channel USB Interface is a strong alternative worth comparing directly against the top pick. Features a high-performance, ssl-designed microphone preamp that supports dynamic and condenser microphones. Class-compliant and works seamlessly with ios devices, as well as laptops and desktop computers.\n\nSolid State Logic SSL 2 MKII lands in a similar spot overall, but the deciding factor between the two is features next-generation 32-bit converters and exceptional low-noise design, delivering stunning clarity, depth and dynamic range.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Features a high-performance, ssl-designed microphone preamp",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mGuxCVVZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BP3SYWVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BP3SYWVG",
     "description": "Solid State Logic SSL 12 12-In and 8-Out USB Audio Interface is a strong alternative worth comparing directly against the top pick. 192khz/32bit converters with >120db of dynamic range and a maximum operating level of +24db.\n\nHeld up against Solid State Logic SSL 2 MKII, both cover the basics equally well, what actually separates them is up to 4 independent, near-zero latency foldback (headphone) mixes from the software mixer.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "192khz/32bit converters with >120db of dynamic range",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41530fLc+LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJRC6SCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJRC6SCC",
     "description": "Solid State Logic 2 MKII Plus USB-C Audio Interface 2x4 is a strong alternative worth comparing directly against the top pick. Producer/podcaster/live-studio musician : bus powered, mac/windows. 2 XLR mic preamps, 2 1/4\" line/hi-z ins : 2 discrete headphone, 4 1/4\" line out.\n\n32-bit / 192 kHz ad/da converters : legacy 4K analog enhancement,, which is the main thing that distinguishes this pick from Solid State Logic SSL 2 MKII.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Producer/podcaster/live-studio musician",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21K7p09m2IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVM9GXLT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVM9GXLT",
     "description": "Solid State Logic USB Audio Interface 18 26x28 32bit 192khz is the priciest pick in this lineup. The ssl 18 features eight high-performance ssl-designed mic pre's, with switchable mic and line configuration. Experience 125 DB dynamic range on the monitor and line outputs to hear your music with uncompromised fidelity.\n\nHeld up against Solid State Logic SSL 2 MKII, both cover the basics equally well, what actually separates them is the ssl 18 comes equipped with 10 balanced line-level outputs located on the rear of the unit.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Next-generation 32-bit and 192 kHz converters",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hgYordQqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJSSKT9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJSSKT9C",
     "description": "Solid State Logic USB-C Audio Interface 12 12x4 is a strong alternative worth comparing directly against the top pick. 4 x ssl-designed microphone preamps with unrivalled ein performance and huge gain range for a USB-powered device. Per-channel legacy 4K switches - analogue color enhancement for any input source, inspired by the 4000-series console.\n\nSide by side with Solid State Logic SSL 2 MKII, the real difference worth noting is 2 hi-z instrument inputs for guitars, bass or vintage instruments.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "4 x ssl-designed microphone preamps with unrivalled",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21gVPbaunLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JRTS3Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JRTS3Y",
     "description": "Focusrite Scarlett 2i2 4th Gen USB-C Audio Interface is a strong alternative worth comparing directly against the top pick. The new generation of the artist's interface: connect your mic to scarlett's 4th gen mic pres. With a huge 120db dynamic range, the newest generation of scarlett uses the same converters as focusrite’s flagship interfaces, found in the world's biggest studios.\n\nWeighing this against Solid State Logic SSL 2 MKII, never lose a great take: scarlett 4th gen's auto gain sets the well suited level for your mic or guitar, and clip safe prevents clipping, so you can focus on the music ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "The new generation of the artist's interface",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ty6bmUmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB",
     "description": "Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface is the most affordable pick here that still clears the capability floor for this category. Pro performance with great pre-amps - achieve a brighter recording thanks to the high performing mic pre-amps of the scarlett 3rd gen. Get the well suited guitar and vocal take with - with two high-headroom instrument inputs to plug in your guitar or bass so that they shine through.\n\nStudio quality recording for your music & podcasts - achieve pro sounding recordings with scarlett 3rd gen’s high-performance converters enabling you to record and mix at up to 24-bit/192khz, which is the main thing that distinguishes this pick from Solid State Logic SSL 2 MKII.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Pro performance with great pre-amps",

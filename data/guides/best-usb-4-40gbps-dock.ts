@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fUQfMB2lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCDQT25Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCDQT25Q",
     "description": "This dock's listing specifically calls out that most standard Type-C docking stations only offer 10Gbps upstream bandwidth, positioning its full 40Gbps total bandwidth as 4 times faster, a concrete comparative claim that clarifies exactly what the 40Gbps figure covers. Its 8K@60Hz, 4K@144Hz, or 2K@360Hz display support gives flexible resolution and refresh rate combinations.\n\n5W simultaneously without lag across multiple connected devices. Its listing transparently discloses that the dock itself consumes approximately 20W of its own 100W PD input, delivering up to 80W to the host laptop.\n\nBest for buyers who want a clear explanation of where the 40Gbps bandwidth actually applies, paired with flexible display options.",
     "specs": [
       "40Gbps total bandwidth, upstream and downstream",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QogcTmVEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DTFQMXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DTFQMXC",
     "description": "This hub is Thunderbolt certified and built on the Intel Goshen Ridge chipset, a formal certification that verifies interoperability standards beyond a generic USB4 branding claim, with each of its 3 downstream Thunderbolt ports specifically supporting the full 40Gbps data transfer rate. Its listing includes an unusually detailed Mac-specific compatibility breakdown by exact chip generation, from base M1/M2 single-display support up to M4/M5 or Pro/Max dual-display support.\n\nCompared to the Hagibis pick above, this one supports daisy-chaining up to 6 additional Thunderbolt peripherals from its 3 downstream ports, letting you build a content creation setup with multiple high-performance SSDs connected simultaneously. Its 2-year warranty and lifetime support from Plugable's North American team back the certified build quality.\n\nBest for buyers who want Thunderbolt-certified reliability with daisy-chain expansion for multiple SSDs.",
     "specs": [
       "Thunderbolt certified, Intel Goshen Ridge chipset",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41I3wldx50L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKNDBC4G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKNDBC4G",
     "description": "This dock's 11-in-1 design specifically expands to 2x 40Gbps ports plus a dedicated 8K 60Hz DisplayPort, delivering genuine dual high-bandwidth connections at the lowest price in this comparison. Its listing explicitly states the Apple M1 chip does not support dual monitors, a transparent disclosure of a real Apple platform limitation rather than glossing over it.\n\nCompared to the pricier Plugable picks above, this one includes a notably smaller, more portable power adapter, appealing specifically to road warriors who also travel with a portable USB-C monitor. Its ability to simultaneously power both the host laptop and a non-self-powered portable dual monitor setup is a distinct capability among these picks.\n\nBest for buyers who want dual 40Gbps ports at the lowest price with a portable power adapter for travel.",
     "specs": [
       "2x 40Gbps ports + dedicated 8K 60Hz DisplayPort",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410cMr2Q76L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NQPVZF3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NQPVZF3",
     "description": "This hub is specifically certified as Engineered for EVO by Intel, the only device of its kind with that certification according to the listing, built on the same Intel Goshen Ridge chipset as the pricier 3-port Plugable pick above. Its 3 Thunderbolt 4 ports flexibly function as Thunderbolt 4/3, USB4, or standard USB-C depending on what's connected, giving genuine adaptability to mixed peripheral setups.\n\nCompared to the 3-port Plugable pick above, this one is a more compact 5-in-1 design at a lower price, trading some downstream port count for a smaller footprint while still delivering the full 40Gbps data bandwidth and a bundled USB-C to HDMI adapter. Its 2-year coverage with lifetime support matches the pricier Plugable pick's warranty terms.\n\nBest for buyers who want Intel EVO-certified reliability in a more compact, lower-priced form factor.",
     "specs": [
       "Engineered for EVO by Intel certified",

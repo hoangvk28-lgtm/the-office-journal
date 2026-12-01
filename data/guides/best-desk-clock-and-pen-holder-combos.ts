@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51C9d8utpcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CSYNVCD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CSYNVCD",
     "description": "This is the most feature-complete combo in our pool: a genuine wireless charging pad alongside the clock, thermometer, and hygrometer display, based on the listing, not just a pen holder with a clock bolted on. The higher price reflects that expanded feature set.\n\nOnly genuine wireless charging pad in this comparison. On price, it's actually priced above Desk Pen Holder with Clock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Built-in wireless charging pad",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41shluLVEDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMTQXHQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMTQXHQL",
     "description": "The lowest price in this comparison, and the only pick here whose listing explicitly names a timer function alongside the calendar and temperature display. It's a straightforward LCD pen organizer for anyone who wants function without paying for wireless charging they may not need.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "LCD alarm clock with calendar and temperature",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41yGMh7wNJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092977DS8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092977DS8",
     "description": "This combo adds a sound-activated night light on top of the LED clock and temperature display, a distinct feature among these six picks, based on the listing. A quiet alarm with snooze rounds out the clock functions.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "LED display with temperature sensor",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41TvrNmtc1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2YSN8L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2YSN8L",
     "description": "A perpetual calendar display is the standout feature here, based on the listing, meaning the date function is built to stay accurate long-term without needing yearly resets. Temperature display and stationery storage round out a practical, similarly priced option to the AUNMAS pick.\n\nThe real tradeoff against that pick: No wireless charging or timer function.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "LCD digital alarm clock",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41POh1ca2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B686DBJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B686DBJK",
     "description": "Closely related to the perpetual calendar pick above, this version displays temperature, time, and date in the same LCD format, based on the listing, with a pen holder built around the base. It's marketed with bedside clock language too, but works equally well as a desk organizer.\n\nOn the other side, Verify current review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "LCD electronic clock",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41et8GwVYSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCY1XVGL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCY1XVGL",
     "description": "This pick stands out for multicolor lighting built into the organizer, based on the listing, a more decorative option than the plain LCD displays on the other picks here. It still includes the perpetual calendar function shared with a couple of other combos in this list.\n\nOn the other side, Verify current review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Multicolor LED lighting",

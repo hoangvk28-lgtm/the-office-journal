@@ -49,7 +49,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "16,433",
     imageUrl: "https://m.media-amazon.com/images/I/31MxmRl745L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B07KFDS3PT?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B07KFDS3PT",
     description:
       "The PERLESMITH Universal Swivel TV Stand fits TVs from 24 to 60 inches and holds up to 99 pounds, with a max VESA pattern of 400x400mm. It offers 12 total height positions through four pillar heights combined with two bracket heights, more adjustment range than any other pick in this list. The base swivels 50 degrees to each side, and an 8mm tempered glass platform anchors the whole unit.\n\n7 stars, it is both the most reviewed and the highest rated stand here. Two included cable clips keep cords tidy, and PERLESMITH backs the stand with a lifetime warranty. For most tabletop setups covering common TV sizes, this is the safest starting point.",
     specs: [
@@ -82,7 +82,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "18,262",
     imageUrl: "https://m.media-amazon.com/images/I/41J3pnn8IWL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B078MBL6KM?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B078MBL6KM",
     description:
       "The PERLESMITH Universal TV Stand Mount is rated for TVs from 20 to 75 inches and up to 110 pounds, the highest capacity of any tabletop stand in this list. Its max VESA support reaches 800x600mm, the widest mount pattern here, which is what lets it accommodate such large screens. 5 inches round out the build.\n\n5 stars, and it carries a 10-year warranty, the longest coverage among the tabletop options in this roundup. There is open space underneath the screen for a soundbar or cable box. If your TV is on the larger end and you need a tabletop rather than a floor stand, this is the pick built for that job.",
     specs: [
@@ -115,7 +115,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "11,265",
     imageUrl: "https://m.media-amazon.com/images/I/31YTTVNF+9L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BVDT8MY9?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BVDT8MY9",
     description:
       "The Perlegear Universal Swivel TV Stand Base fits TVs from 32 to 70 inches and holds up to 88 pounds. It offers 9 total height levels through three column positions combined with three bracket angles, plus an 8 degree tilt that helps prevent tipping. The base swivels 60 degrees, more than the PERLESMITH picks above, and rests on a tempered glass platform.\n\nPerlegear advertises a 10-minute, no-drill setup, and the stand carries a 5-year warranty. For anyone who wants the widest swivel angle and a tilt feature for glare control, this is the strongest option in the list.\n\n8 degree tilt helps reduce glare and prevent tipping.",
     specs: [
@@ -148,7 +148,7 @@ export const products: GuideProduct[] = [
     rating: "4.4",
     reviews: "6,029",
     imageUrl: "https://m.media-amazon.com/images/I/31fQjC0XqAL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B08PP3TBHN?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B08PP3TBHN",
     description:
       "The Suptek Universal TV Stand Metal Legs fit TVs from 20 to 65 inches and hold up to 110 pounds (50kg), matching the capacity of the pricier PERLESMITH tabletop mount. VESA support spans 75x75mm up to 800x500mm, the widest range in this list, which lets it cover both compact and large screens. It offers 2 height levels for basic adjustment.\n\n16 kg it is the lightest stand in this roundup, and 3mm soft pads on the feet protect table and floor surfaces. It is also the cheapest option here, making it a strong pick for buyers prioritizing budget and VESA flexibility over height adjustment range.\n\nMatches the 110 lb capacity of the pricier PERLESMITH mount.",
     specs: [
@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "2,930",
     imageUrl: "https://m.media-amazon.com/images/I/31ncHJo8z0L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BHW2V9MB?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BHW2V9MB",
     description:
       "The Greenstell Universal Floor TV Stand is a tall, floor-standing design for TVs from 32 to 75 inches, holding up to 110 pounds. It includes 6 height levels and swivels 60 degrees, and it stands apart from the tabletop stands in this list with a built-in power strip offering 3 AC outlets and 2 USB ports on the frame itself.\n\nA 4-position adjustable AV shelf holds a media box or gaming console with a 22 lb capacity, and 4 cable clips help route wiring. The base is wood rather than glass or steel-only. For anyone who wants a freestanding stand with power built in rather than a tabletop mount, this is the strongest option here.",
     specs: [
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "7,353",
     imageUrl: "https://m.media-amazon.com/images/I/4194GAytP+L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B09CT7P4FC?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B09CT7P4FC",
     description:
       "The Rfiver Mobile TV Stand on Wheels fits TVs from 23 to 65 inches and holds up to 88 pounds, with VESA support from 100x100mm to 400x400mm. What sets it apart is a set of locking casters, letting the stand roll between rooms and then lock in place. An adjustable AV shelf and a 5 degree tilt round out the feature set.\n\nThe all-metal X-shaped base is built for stability despite the wheels, and a 5-year warranty backs the stand. It suits living rooms, offices, and dorms where the TV needs to move between spaces rather than stay fixed in one location.\n\nAdjustable AV shelf for a media box.",
     specs: [

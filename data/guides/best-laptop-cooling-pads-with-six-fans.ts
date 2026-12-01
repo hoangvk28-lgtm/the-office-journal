@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MNLZRfO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1",
     "description": "This pad's listing explicitly states six transparent cooling fans with vents on both the top and bottom of the case, aimed at all-round dynamic cooling rather than airflow through one surface only. An LCD screen displays current fan speed directly, and touch buttons control both fan speed and seven RGB lighting modes without needing a separate app.\n\nListing explicitly confirms 6 fans with dual top-and-bottom vent placement. On price, it's actually priced above LIANGSTAR Laptop Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, RGB and LCD extras add complexity versus a simpler fan-only pad.",
     "specs": [
       "6 transparent cooling fans, top and bottom vents",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51cdB-ugjML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2",
     "description": "This pad's listing confirms six ultra quiet fans that can run together as a group of six, or as two separate groups of three fans each, with two switches controlling speed from 0 to maximum independently. That grouped control is a genuine feature difference from pads that only offer a single all-on switch for every fan.\n\nOn the other side, Metal mesh surface trades some rigidity versus a full aluminum body.",
     "specs": [
       "6 fans, groupable as 2 sets of 3",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51XqhRCQeEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4HZNFV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4HZNFV",
     "description": "This pad's listing confirms six fans built to move air across the underside of the laptop, at the lowest price of the three confirmed six-fan pads in this guide. A breathable metal mesh surface is stated to distribute airflow across a wider area while still providing stable support for the laptop itself.\n\nOn the other side, No stated DBA noise figure.",
     "specs": [
       "6 fans, breathable metal mesh",

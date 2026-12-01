@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/218ugZvMiSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8BDLQ8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8BDLQ8H",
     "description": "Explicitly confirmed white in the product listing, sharing VIVO's large K Series review pool at a 42 inch platform.\n\nOn price, it comes in below VIVO White 48 in Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current color-specific pricing on the listing.",
     "specs": [
       "42 inch platform, confirmed white finish"
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "387",
     "imageUrl": "https://m.media-amazon.com/images/I/41iLOFraj3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMG121PC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMG121PC",
     "description": "On the other side, Higher price.",
     "specs": [
       "48 inch platform, confirmed white finish"
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "412",
     "imageUrl": "https://m.media-amazon.com/images/I/519TulaiIFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8V8WCNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8V8WCNV",
     "description": "This specific listing confirms black in our research, included here since it shares the same base model as the white 48 inch pick and may offer a white variant on the current product page; verify color options directly before ordering.\n\nOn the other side, Confirmed in black in our research, check current color options on the listing.",
     "specs": [
       "48 inch platform",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "64",
     "imageUrl": "https://m.media-amazon.com/images/I/41r8Q+lVJdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1CGBX89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1CGBX89",
     "description": "Explicitly confirmed white, a compact 24 by 14 inch design at the lowest price in this comparison, manual lift.\n\nThe real tradeoff against that pick: Small platform suited only to a single laptop or small monitor.\n\nOn the other side, Small platform suited only to a single laptop or small monitor.",
     "specs": [
       "24 x 14 inch platform, confirmed white finish"
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "40",
     "imageUrl": "https://m.media-amazon.com/images/I/41zpkkoPYML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4MD3T4B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4MD3T4B",
     "description": "Explicitly confirmed white, the only corner-desk-specific option in this comparison at a 32 inch platform.",
     "specs": [
       "32 inch corner platform, confirmed white finish"

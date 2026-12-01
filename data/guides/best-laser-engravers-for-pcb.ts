@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518gyUs8q8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQCWBPH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQCWBPH",
     "description": "ACMER S1 Laser Engraver Machine earns its spot here for one clear reason: Hate complicated software, confusing settings, or messy workflows? Acmer s1 laser engraver machine with 3500mw diode laser power, 36w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nOn top of that, Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. A strong contender once you look past the headline spec.",
     "specs": [
       "Hate complicated software, confusing settings, or messy workflows",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RRzcmVerL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF",
     "description": "What sold us on ACMER S1 Laser Engraver Machine is simple. Hate complicated software, confusing settings, or messy workflows? Acmer s1 laser engraver machine with 6000mw diode laser power, 48w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nOn top of that, Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. A strong contender once you look past the headline spec.",
     "specs": [
       "Hate complicated software, confusing settings, or messy workflows",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KyZzIEruL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP",
     "description": "Dig into the spec sheet and Carverall K15 Pro Laser Engraver 10W-Laser Engraving Machine holds up. Truly beginner-friendly, free software, AI & offline control - hate complicated software and messy wiring? 500,000+ users, lifetime support & creative community - nervous about setup or getting stuck mid-project?\n\nTrue 10w power, 300+ materials & stays cool - worried about inflated power and overheating ruining long jobs? Compact a4 workspace, no project limits - worried a laser engraver will hog your desk or limit your projects? Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Truly beginner-friendly, free software, AI & offline control - hate complicated",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Y8mRgssL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG6HZ26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG6HZ26",
     "description": "ATOMSTACK 10W Laser Engraver is the pick that surprised us most in this lineup. High precision & reliable operation the atomstack a10 pro v2 laser cutting machine is an upgraded model, which is more powerful, intelligent and stable than others. A10 pro v2 laser engraving machine has a built-in screw rod and a long focal length.\n\nBottom line: Laser cutter and engraving machine are easy and quick to assemble. & extensive accessories the metal laser engraver can be connected via type-c and USB cable. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "High precision & reliable operation the atomstack a10 pro v2 laser",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Xz-SgweL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8",
     "description": "Creality Falcon 10W Laser Engraver Machine earns its spot here for one clear reason: The creality falcon 10w laser engraver and cutter machine delivers an effective power of 72w, effortlessly cutting through 12mm wood boards and 5mm black acrylic in one pass. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.\n\nThis cutter and engraver machine has an anti-uv filter acrylic on the end of the laser module, which can reduce 97% of ultraviolet rays, effectively preventing it from harming you and your eyes. The laser engraving machine compatible with lightburn (win 7 / win 8/ win 10/win xp system) and lasergrbl (window /mac /linux system). Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Creality falcon 10w laser engraver and cutter machine delivers an effective",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vi9bbmLBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5NZCF1J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5NZCF1J",
     "description": "What sold us on LONGER Laser Engraver Ray5 10W is simple. The longer ray5 10000mw laser engraver is equipped with a 10w output laser module and the latest 240mhz esp32 chipset. With cutting-edge dual-beam technology, the longer ray5 achieves a remarkable maximum engraving speed of 10,000mm/min.\n\nAdd to that The longer ray5 10000mw laser engraving machine offers a spacious 400x400mm working area, accommodating various sizes for your engraving projects. Connect to the longer ray5 10000mw laser engraving and cutting machine your way! Not a bad tradeoff for what you're paying.",
     "specs": [
       "Longer ray5 10000mw laser engraver is equipped with a 10w output",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fTlA9RgaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBWW7YDZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBWW7YDZ",
     "description": "What sold us on ATOMSTACK Swift 12W Laser Engraver and Cutter is simple. The atomstack swift 12w features upgraded dual-compression spot technology, delivering a true 12w laser output for superior cutting capability. Engineered with an integrated screw rod and long focal length, the swift 12w achieves professional engraving speeds up to 400mm/s (24,000mm/min).\n\nBottom line: This laser easy and quick to assemble, cutter offers a focused 300 x 300 mm engraving area, well suited to detailed craftwork. Connect seamlessly via type-c or USB. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Atomstack swift 12w features upgraded dual-compression spot technology, delivering a true",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RuPX4PQcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL",
     "description": "Dig into the spec sheet and ATOMSTACK 20W Laser Engraver holds up. Powerful & precise」the atomstack a20 pro v2 laser engraver features an advanced, independently developed motherboard for enhanced power, intelligence, and stability. Easy assembly & safety」the atomstack a20 pro v2 features an integrated linear guide motion structure for quick assembly and high precision, extending the machine's lifespan.\n\nIt doesn't stop there either. Easy to use」support for multifunctional human-computer interaction via type-c or USB stick enhances versatility. Exceptional service」with a lifespan of up to 10000 hours and low maintenance costs, the atomstack a20 pro v2 is backed by 24/7 customer service and lifetime technical support. That combination alone makes it worth a second look.",
     "specs": [
       "Powerful & precise」the atomstack a20 pro v2 laser engraver features",

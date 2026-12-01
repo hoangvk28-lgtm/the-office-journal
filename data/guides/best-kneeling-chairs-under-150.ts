@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n31uMv+8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089K5ZVVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089K5ZVVR",
     "description": "Luxton Home Ergonomic Kneeling Chair with Extra Padding is the top pick in this comparison. Struggling with back pain and poor posture? Boasting a durable build, this knee chair can be used for working, studying, gaming or reading for many years to come.\n\nSet it next to Predawn Adjustable Ergonomic Kneeling Chair, Custom Height Rocking Posture and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: love the soothing effect of rocking chairs?\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Struggling with back pain and poor posture",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4175y7iMtCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XY6M923?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XY6M923",
     "description": "Predawn Adjustable Ergonomic Kneeling Chair, Custom Height Rocking Posture is a strong alternative worth comparing directly against the top pick. Encourages better posture all day, say goodbye to slouching. Thick cushions for all-day comfort, high-density foam seat and knee pads provide lasting support, while breathable linen fabric keeps you cool and comfortable.\n\nSet it next to Luxton Home Ergonomic Kneeling Chair with Extra Padding and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: easily adjustable to fit your needs, customize the seat height to fit your body and workspace.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Encourages better posture all day, say goodbye to slouching",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X+W5t-qpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVFCXKBB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVFCXKBB",
     "description": "TinyHaven Ergonomic Kneeling Chair with Wooden Frame is a strong alternative worth comparing directly against the top pick. Multiple angle adjustment：this kneeling chair with 24 adjustable angle combinations, which can be customized to individual height, offering personalized comfort and support. The ergonomic kneeling chair’s obtuse seat angle promotes a natural, open posture.\n\nAgainst Luxton Home Ergonomic Kneeling Chair with Extra Padding, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: built for durability and comfort, this ergonomic office chair features a sturdy solid wood frame, supports up to 250 lbs, and is easy to assemble.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Multiple angle adjustment：this kneeling chair with 24 adjustable",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-4NtbMlBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H144FYYS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H144FYYS",
     "description": "PU Leather Ergonomic Kneeling Chair is the priciest pick in this lineup. The kneeling stool is cleverly designed to correctly align the back, shoulders and neck. The knee chair explosion-proof lifting bar of our kneeling stool is sgs certified, which is not only safe to use, but also has a long life.\n\nCompared with Luxton Home Ergonomic Kneeling Chair with Extra Padding, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: kneeling chair ergonomic for office cushion and kneeling cushion made of environmentally friendly pu leather, not only comfortable and breathable, but also wear-resistant and easy to maintain.\n\nChoose this if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The kneeling stool is cleverly designed to correctly align the",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419zbh932ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB5KKX53?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB5KKX53",
     "description": "Adjustable Kneeling Chair is a strong alternative worth comparing directly against the top pick. The customizable seat cushion ensures it fits any sitting angle. Rather than the standard chair's 90° trunk/thigh angle, the kneeling chair provides a 120° trunk/thigh angle.\n\nSet it next to Luxton Home Ergonomic Kneeling Chair with Extra Padding and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: the unique modern design and riding style can replace any traditional seat.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The customizable seat cushion ensures it fits any sitting angle",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41T3GA74jVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDPJQVWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDPJQVWS",
     "description": "Kneeling Chair with Backrest Ergonomic Adjustable Office Kneel Chair and is built around ergonomic design for healthy sitting, positioning it for under 150 buyers specifically.\n\nAdjustable Height & Dual Upholstery Options: Comes is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 150, though as with any ergonomic furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Ergonomic Design for Healthy Sitting",

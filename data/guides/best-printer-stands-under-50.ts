@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pdM195idL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNVSHF3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNVSHF3",
     "description": "This stand's rear-positioned power outlet keeps cables neatly arranged, specifically avoiding the messy side wiring the listing notes as a problem on other similar products. Its 2 power outlets and 2 USB ports with a 5 ft cord efficiently power multiple devices, while each shelf supports up to 150 lbs for 450 lbs total, the highest capacity in this comparison.\n\nCompared to the MAHANCRIS pick below, this one specifically addresses cable routing as a design priority, positioning the outlet where it won't create visible tangles. Its industrial-grade steel frame and thick particle board construction back up the substantial stated weight capacity.\n\nBest for buyers who want the highest weight capacity with thoughtfully routed power outlets.",
     "specs": [
       "450 lb total capacity, 150 lb per shelf",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412Y-c5n9HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C49XGVDJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C49XGVDJ",
     "description": "This stand's anti-tip device specifically doubles the security of its 3-tier structure, a stated safety feature the VECELO pick above doesn't explicitly mention. 9-foot cord, and each mesh shelf plus the top bears up to 44 lbs.\n\nCompared to the VECELO pick, this one trades some raw weight capacity for the explicit anti-tip safety feature, worth prioritizing if the stand will be in a household with children or pets. Four 360-degree rotating wheels with two lockable provide mobility and stability across rooms.\n\nBest for buyers who specifically want an anti-tip safety device alongside built-in power.",
     "specs": [
       "44 lb per shelf and top, anti-tip device",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4170NDsxKdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BRF6SZG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BRF6SZG",
     "description": "This stand's upper shelf bears up to 88 lbs, the highest single-shelf figure in this comparison among the picks that don't include power outlets, backed by a well-made iron frame and P2 chipboard panels. Under-shelf support rods add reinforcement, and thick black metal legs provide additional stability.\n\nCompared to the power-outlet-equipped picks above, this one skips built-in charging entirely, focusing purely on structural capacity and stability instead. Its 2 lockable wheels let you move it without lifting while still securing it in place when needed, and its height specifically matches standard desk height for easy access.\n\nBest for buyers who prioritize raw shelf weight capacity over built-in power features.",
     "specs": [
       "88 lb upper shelf, 33 lb bottom two shelves",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tnILjLZEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVHYLM57?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVHYLM57",
     "description": "This stand's 4 USB ports plus a standard outlet provide more USB charging points than the other power-equipped picks in this comparison, useful if you're charging multiple small devices alongside your printer. Its 2 included hooks add hanging storage for items like headphones or cables, a detail unique to this pick.\n\nCompared to the VECELO and MAHANCRIS picks, this one costs meaningfully less while still delivering genuine built-in charging, though its top plate capacity of 44 lbs is lower than the heavier-duty options. Four casters plus 4 adjustable feet give you the choice between rolling mobility or a stable fixed setup.\n\nBest for buyers who want the most USB ports and built-in power at the lowest price in this tier.",
     "specs": [
       "44 lb top, 17 lb per mesh shelf",

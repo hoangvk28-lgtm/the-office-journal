@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51j8jzDF+kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXZTQL5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXZTQL5Q",
     "description": "CRUA 32\" 4K UHD 240Hz Curved Gaming Monitor is our overall pick in this lineup. Gain the decisive edge in fast-paced fps titles and high-speed racing simulators with a blistering 240hz refresh rate, that‘s four times faster than standard 60hz displays. Immerse yourself in stunningly realistic visuals.\n\nMsi MAG 272UP QD-OLED X24 27-Inch 4K UHD Gaming Monitor lands in a similar spot overall, but the deciding factor between the two is streamline your workflow without the clutter of a second monitor.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Gain the decisive edge in fast-paced fps titles",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+EOfwbD1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTZVBX84?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTZVBX84",
     "description": "Msi MAG 272UP QD-OLED X24 27-Inch 4K UHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. 03 ms (gtg) response time for a vesa clearmr 13000 rating; an elite graphene heatsink (fanless) enhances panel durability. 0 helps prevent burn-in, ai supported software (smart crosshair), console modes & game assistance (optix scope); pip/pbb compatible; features a 4-way adjustable stand (vesa 100mm).\n\nSet next to CRUA 32\" 4K UHD 240Hz Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Msi mag 272up qd-oled x24 gaming monitor combines 10-bit",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KzAgj1tTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F732KMQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F732KMQQ",
     "description": "ASUS ROG XG32UCWMG 32 Inch 4K 240Hz Glossy OLED G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 32-Inch 4K (3840 x 2160) trueblack glossy woled gaming monitor with versatile dual mode (4K@240hz, fhd@480hz). Exclusive new trueblack glossy panel provides a zero-haze surface and exceptionally sharp imagery.\n\nCRUA 32\" 4K UHD 240Hz Curved Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32-Inch 4K (3840 x 2160) trueblack glossy woled gaming monitor with versatile dual mode",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51A3vteoYkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2TB1KNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2TB1KNV",
     "description": "SANSUI 34 Inch Curved Monitor 240Hz UWQHD 3440×1440 Gaming Monitor is a strong alternative worth comparing directly against the top pick. 34 Inch curved 240hz uwqhd (3440*1440) fast va ultrawide 21:9 hdr400 gaming monitor with ai crosshair and ai bluelight. 1*2 (up to 2k 240hz).\n\nCRUA 32\" 4K UHD 240Hz Curved Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "34 Inch curved 240hz uwqhd (3440*1440) fast va ultrawide",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Uvkpvhc2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2",
     "description": "LG 27GX704A-B 27-inch Ultragear QHD (2650x1440) OLED Gaming Monitor 240Hz is a strong alternative worth comparing directly against the top pick. 03ms response time on a glossy, bright 27” qhd oled display. The brilliant oled display brings every scene to life with jaw-dropping color and intensity.\n\nCRUA 32\" 4K UHD 240Hz Curved Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience ultra-smooth, tear-free gameplay with up to 240hz refresh",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZWmO8hxjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXZNPZ4N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXZNPZ4N",
     "description": "Gawfolk 32 Inch 4K 240Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 7 million rich color gradients, matched with 85% ntsc wide color gamut and 300cd/m2 peak brightness. This versatile 4K curved monitor comes with standard 75*75mm vesa mounting holes, allowing you to attach it to monitor arms, wall brackets or multi-screen stands freely to save desktop space.\n\nCRUA 32\" 4K UHD 240Hz Curved Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 32 inch curved 4K screen",

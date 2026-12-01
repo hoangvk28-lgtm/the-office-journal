@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sV-yH2XsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM4ZN4QX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM4ZN4QX",
     "description": "6 Inch Under Desk Drawer Slide Out is the strongest all-around choice here. Built to last - built with high-grade q235 carbon steel, our drawers under desk is built to last. The space - don’t settle for an attachable drawer under desk that can’t be pulled out all the way making it hard to reach items in the back.\n\n6 Inch White Under Desk Drawer Slide Out is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Built to last - built with high-grade q235 carbon steel",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Mwvn3O9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS2CW1H1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS2CW1H1",
     "description": "6 Inch White Under Desk Drawer Slide Out is a strong alternative worth comparing directly against the top pick. Built to last - built with high-grade q235 carbon steel, our undermount desk drawer is built to last. The space - don’t settle for a pencil drawer that can’t be pulled out all the way making it hard to reach items in the back.\n\n6 Inch Under Desk Drawer Slide Out is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Space - don’t settle for a pencil drawer",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZIoZwdlcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC6Y2L4K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC6Y2L4K",
     "description": "VIVO Black 16 in Slide Out Dual Tier Desk Drawer is a strong alternative worth comparing directly against the top pick. This sturdy steel 2-drawer organizer mounts to the underside of your desk (at least 3/4” thick) and provides extra storage space for decluttering your area in style. 5” with side brackets) x 9” x 8” pull-out drawer set keeps your workspace looking organized and professional.\n\n6 Inch Under Desk Drawer Slide Out is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Dual level under desk storage",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WbYnBGbvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTGHHLY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTGHHLY5",
     "description": "FLEXISPOT Under Desk Drawer is a strong alternative worth comparing directly against the top pick. This drawer can be easily installed under the desk and opens/closes smoothly with bearing slides, making your workspace clean and tidy to improve work efficiency and eliminate stress. The under desk drawer easily adds storage space to your standing desk.\n\n6 Inch Under Desk Drawer Slide Out.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Space-saving solution",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21q25lOzyJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJSB4GXL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJSB4GXL",
     "description": "4\" is the most affordable pick here that still clears the capability floor for this category. This sliding pull-out drawer fits mounts under your desk, providing easy access to store items while keeping your workspace clutter-free.\n\n6 Inch Under Desk Drawer Slide Out, both cover the basics equally well, what actually separates them is after removing from box, you only need to attach the side brackets onto the drawer.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Under desk storage",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4163o4N3X0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLT6VR3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLT6VR3C",
     "description": "1 inch Carbon Steel Slide-Out Under Table is a strong alternative worth comparing directly against the top pick. Stop letting clutter occupy your premium desk real estate. Reliable support for your items.\n\n6 Inch Under Desk Drawer Slide Out, both cover the basics equally well, what actually separates them is & Organization, we care about every detail.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Stop letting clutter occupy your premium desk real estate",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21wN4S7kYoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T9GPL99?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T9GPL99",
     "description": "Slim Under Desk Storage Drawer (Black) by UPLIFT Desk is the premium option here, positioned above the rest on price. Inner storage space of 16\" x 13\" holds pens, wallets, cell phones, tablets, even laptops up to 15\". Inner storage space of 16\" x 13\" holds pens, wallets, cell phones, tablets, even laptops up to 15\".\n\n6 Inch Under Desk Drawer Slide Out, steel drawer locks to protect your valuables ends up being the detail that matters most for most buyers.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Inner storage space of 16\" x 13\" holds pens",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ffcRHGVgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWB34W51?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWB34W51",
     "description": "Under Desk Drawer with 4 Compartments is a strong alternative worth comparing directly against the top pick. Securely mounts beneath your tabletop to expand storage for everyday office supplies while keeping items within easy reach. Built-in sections keep small items like pens and sticky notes separated from larger desk accessories so everything stays visible and in place.\n\n6 Inch Under Desk Drawer Slide Out is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Securely mounts beneath your tabletop to expand storage",

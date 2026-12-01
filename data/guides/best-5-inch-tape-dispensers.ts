@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413XdrZZvxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01D1SLDFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01D1SLDFS",
     "description": "GGR Supplies ET-1170 Steel Desktop Tape Dispenser is the strongest all-around choice here. Industrial-grade steel body provides the strength and durability needed for frequent tape dispensing in offices, packing stations, retail stores, workshops, and warehouses. Holds one 1-inch tape roll: designed for one tape roll up to 1 inch wide with a 3-inch core and a maximum outside roll diameter of 5 inches.\n\nBy Excell Triple Premium Extra Wide Metal Multi-Roll Desktop Tape Dispenser lands in a similar spot overall, but the deciding factor between the two is durable, rust-resistant serrated blade cuts tape up to 3 mils thick.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Heavy-duty steel construction",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sx6RrRzyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP9RZPKY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP9RZPKY",
     "description": "By Excell Triple Premium Extra Wide Metal Multi-Roll Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. High-quality multi-track tape dispenser with extra wide, anti-rust blade to reduce working time from aligning the tape end with cutting edge. Steel desktop tape dispenser that comes with suction cup feet to secure the dispenser to a work surface for a no slipping guaranteed stability.\n\nGGR Supplies ET-1170 Steel Desktop Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "High-quality multi-track tape dispenser with extra wide",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nrby+v3JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB1XX5CJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB1XX5CJ",
     "description": "Excell ET-227 Blue/Grey Premium Twin-Roll Steel Desk Top Dispenser: 2 in. Wide is a strong alternative worth comparing directly against the top pick. Features suction cup feet to secure the dispenser to a work surface for guaranteed stability and no slipping during use. Comes with two 1-inch wide rollers so you can use the dispenser for one 2-inch wide roll or two individual 1-inch wide tape rolls.\n\nSet next to GGR Supplies ET-1170 Steel Desktop Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Secure steel desktop construction",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OL5GeNWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPMYJ132?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPMYJ132",
     "description": "By Excell Twin Premium Wide Metal Multi-Roll Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. Multi-track tape dispenser with extra wide, anti-rust blade to reduce working time from aligning the tape end with cutting edge. Safe the dispenser’s blade has a safety guard that can manually be pushed up to cover the blade or to uncover it.\n\nSet next to GGR Supplies ET-1170 Steel Desktop Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Multi-track tape dispenser with extra wide",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YsuU5SmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C",
     "description": "Officemate 2-in-1 Heavy Duty Tape Dispenser is a strong alternative worth comparing directly against the top pick. Accommodates standard 2-inch packing tape and 3/4-inch tape rolls. 5 lb base firmly grips the desk, allowing smooth one-hand dispensing without shifting during use.\n\nAgainst GGR Supplies ET-1170 Steel Desktop Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Fits multiple tape sizes",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31inNOvlE1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYGC21V3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYGC21V3",
     "description": "WOD TTD4SD Tabletop Multi-Roll Steel Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. Holds a single roll up to 4 inch wide. Wod excell desktop tape dispenser is a handy item that can be place anywhere.\n\nIt is able to cut through tape up to 3-mils thick, which is the main thing that distinguishes this pick from GGR Supplies ET-1170 Steel Desktop Tape Dispenser.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Holds a single roll up to 4 inch wide",

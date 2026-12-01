@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MBWdo4noL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8LFHH4D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8LFHH4D",
     "description": "5in Curved 4K 3840x2160 QD-OLED 240Hz Gaming Monitor X32 X is our overall pick in this lineup. With a display of these mammoth-like proportions, everything must look good. Boasting a dci-p3 99% color gamut and vesa displayhdr true black 400 (min.\n\nCRUA 32\" 4K UHD 240Hz Curved Gaming Monitor lands in a similar spot overall, but the deciding factor between the two is for blazing-fast gameplay that defies expectations, look no further.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Oled makes all the difference",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51j8jzDF+kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXZTQL5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXZTQL5Q",
     "description": "CRUA 32\" 4K UHD 240Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Gain the decisive edge in fast-paced fps titles and high-speed racing simulators with a blistering 240hz refresh rate, that‘s four times faster than standard 60hz displays. Immerse yourself in stunningly realistic visuals.\n\n5in Curved 4K 3840x2160 QD-OLED 240Hz Gaming Monitor X32 X, both cover the basics equally well, what actually separates them is streamline your workflow without the clutter of a second monitor.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Gain the decisive edge in fast-paced fps titles",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5103QdDfRuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q",
     "description": "Msi MPG 321CURX QD-OLED is the priciest pick in this lineup. With stunning image quality and fast response time. 03ms gtg response time and 240hz refresh rate.\n\n5in Curved 4K 3840x2160 QD-OLED 240Hz Gaming Monitor X32 X, both cover the basics equally well, what actually separates them is vesa displayhdr true black 400.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning image quality and fast response time",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51A3vteoYkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2TB1KNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2TB1KNV",
     "description": "SANSUI 34 Inch Curved Monitor 240Hz UWQHD 3440×1440 Gaming Monitor is a strong alternative worth comparing directly against the top pick. 34 Inch curved 240hz uwqhd (3440*1440) fast va ultrawide 21:9 hdr400 gaming monitor with ai crosshair and ai bluelight. 1*2 (up to 2k 240hz).\n\n5in Curved 4K 3840x2160 QD-OLED 240Hz Gaming Monitor X32 X is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "34 Inch curved 240hz uwqhd (3440*1440) fast va ultrawide",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ntQSLkfRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N",
     "description": "Alienware 34 240Hz QD-OLED Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Our expansive 34\" qd-oled monitor delivers seamless speed, and super smooth motion with intuitive function and connectivity. Evolve your field of view with wqhd and an 1800r curve, combined with qd-oled's color range and clarity that easily immerses you in any world.\n\n5in Curved 4K 3840x2160 QD-OLED 240Hz Gaming Monitor X32 X is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultrawide immersion for elite gameplay",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VsDLWN2-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP16J5CV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP16J5CV",
     "description": "ASUS TUF Gaming VG32VQM5AZ 32 Inch 1080p 240Hz Curved Gaming Monitor is the best-value option in this roundup, priced lowest without a real capability gap. 5-Inch full HD 1500r curved gaming monitor with overclock to 240hz refresh rate designed for professional gamers and immersive gameplay. ) response time for smooth gameplay, and asus extreme low motion blur (elmb ) sync technology to further reduce ghosting and motion blur.\n\n5in Curved 4K 3840x2160 QD-OLED 240Hz Gaming Monitor X32 X, both cover the basics equally well, what actually separates them is displaywidget center enables easy monitor settings adjustments with a mouse.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "31.5-Inch full HD 1500r curved gaming monitor with overclock",

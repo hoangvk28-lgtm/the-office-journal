@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "11,049 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418XL3oa87L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6JN5TK4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6JN5TK4",
     "description": "The RESPAWN 110 Pro is the most adjustable chair here: 4D armrests, a recline to 155 degrees and a sturdy pull-out footrest, with the longest warranty in this guide at five years.\n\nIt uses two layers of thick foam under gray fabric upholstery, is rated for 275 lb and has an extensive base of buyer feedback.\n\nIt was the most expensive chair here at the time of writing, about twice the price of the budget picks, and its 275 lb rating is the lowest among the desk chairs.",
     "specs": [
       "Footrest: pull-out",
@@ -69,7 +69,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "3,278 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rfEKecDtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZHHL9LP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZHHL9LP",
     "description": "The GTPLAYER Big & Tall pairs a 400 lb rating, tied for the highest here, with a pocket-spring cushion instead of standard foam, a saddle-shaped seat and integrated spring lumbar support.\n\nIt reclines from 90 to 150 degrees with a pull-out footrest, and it was under $100 at the time of writing.\n\nIts armrests are not 4D, and the big-and-tall frame is bulkier than a standard chair.",
     "specs": [
       "Capacity: 400 lb",
@@ -102,7 +102,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "10,743 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41C1HWbEZDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X5WDP2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X5WDP2L",
     "description": "The LEMBERI combines a 400 lb rating with a USB massage lumbar pillow and a detachable footrest, under $100 at the time of writing.\n\nIt reclines to 155 degrees, has casters LEMBERI rates for 1,000 miles, and has an extensive base of buyer feedback.\n\nIt uses PU leather, which can feel warmer than fabric, and a detachable footrest is less convenient than a pull-out one if you use it often.",
     "specs": [
       "Capacity: 400 lb",
@@ -134,7 +134,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "2,629 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41VyP4utKyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDCK8JPB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDCK8JPB",
     "description": "The Dowinx is the pick for a softer, cooler seat: breathable mesh fabric over a pocket-spring cushion, with a USB massage lumbar pillow and pull-out footrest.\n\nIt is rated for 300 lb.\n\nIts recline stops at 135 degrees, shallower than the RESPAWN, GTPLAYER or LEMBERI, which limits how far you can lie back with the footrest out.",
     "specs": [
       "Upholstery: mesh fabric",
@@ -167,7 +167,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "17,438 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Sr+W5wr3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFGH7R5J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFGH7R5J",
     "description": "The Yaheetech is the least expensive way to get a footrest chair: it was the lowest-priced chair here at the time of writing, and it has the largest base of buyer feedback in this guide.\n\nIt has a pull-out footrest, USB massage lumbar, a reinforced steel frame and a 90- to 135-degree recline, rated for 300 lb.\n\nIts armrests are 2D only, and 135 degrees is a moderate recline.",
     "specs": [
       "Footrest: pull-out",
@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "3,107 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XTooEFbuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9H3PDSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9H3PDSY",
     "description": "The RESPAWN 900 is for console gaming in front of a TV, not desk work: it is a full-body recliner with an integrated footrest on a pedestal base with 360-degree swivel.\n\nIt reclines to 135 degrees and is rated for 275 lb.\n\nIt won't work at a desk, and it costs about as much as the RESPAWN 110 Pro at the time of writing.",
     "specs": [
       "Type: pedestal recliner",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pJvHl+8ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BD4Q46SK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BD4Q46SK",
     "description": "Heavy Duty Stapler Manual is our overall pick in this lineup. Our heavy duty stapler combines flat stitch and saddle stitch mode 2 in 1, anti-jam (no jams), accurate flat stitch 60 sheets of 80 gsm (20 lb) paper, saddle stitch up to 30 sheets of 80 gsm (20 lb) paper at a time. Ours riding stapler uses a flat/saddle single to switch quickly, which only takes two seconds.\n\nLeven Effortless Desktop Stapler lands in a similar spot overall, but the deciding factor between the two is ours manual stapler base is made of alloy die-casting, which is durable and accurate in size.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Heavy duty stapler combines flat stitch and saddle stitch mode",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414pREt40NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B",
     "description": ", Easy one finger stapling with lever action, free of effort.\n\nThe gap between this and Heavy Duty Stapler Manual isn't in the essentials, it shows up in, 2X more than standard staplers, well suited to desktop use at work office, home, or in the classroom.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Jam resistant",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yp8CCh0cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCZYQM33?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCZYQM33",
     "description": "Deli Stapler, Desktop Staplers with 640 Staples, 25 Sheet Capacity, Purple is the best-value option in this roundup, priced lowest without a real capability gap. Holds up to 120 staples; 25 sheet stapling capacity. 640 Staples included in the package.\n\nHeavy Duty Stapler Manual covers similar ground, though great for schools, offices, and home for everyday stapling is what tips the choice one way or the other.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Holds up to 120 staples; 25 sheet stapling capacity",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wr6NWHKAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKMFC4RS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKMFC4RS",
     "description": "Marsrock Heavy Duty Stapler for Desk with 40-50 Sheet is a strong alternative worth comparing directly against the top pick. 80% Less effort: this heavy duty stapler features a dual-lever design that lets you staple up to 40 to 50 sheets with just 1 finger, twice the capacity of standard staplers, while reducing effort by up to 80%. Say goodbye to paper jams with this cute stapler, an all-metal and heavy-duty stapler design built for durability and long-lasting performance.\n\nSleek and professional design, seamlessly fitting into any modern office environment, which is the main thing that distinguishes this pick from Heavy Duty Stapler Manual.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "80% Less effort",

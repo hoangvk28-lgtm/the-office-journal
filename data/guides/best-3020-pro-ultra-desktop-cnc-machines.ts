@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ApDnqgPNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZFD6SKP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZFD6SKP",
     "description": "Pre-assembled main parts, specifically the gantry frame and one-piece aluminum spoilboard, cut real setup time versus a full kit build, with SainSmart claiming under an hour from box to first cut. The accessory ecosystem is wide here, covering extension kits, a more powerful spindle, and offline control add-ons.\n\nIt engraves wood, plastic, acrylic, PVC, PCB, carbon fiber, and density board, plus soft metals like copper and aluminum, with the right bits. SainSmart's own Resource Center and support team back it if setup or software questions come up.",
     "specs": [
       "Pre-assembled gantry + spoilboard, sub-1hr setup",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xA1CF20FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMTJ6CZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMTJ6CZC",
     "description": "Semi-preinstalled construction with a one-piece machined aluminum spoilboard gets this running in about 35 minutes, a specific and checkable setup time. Upgraded Toshiba TB6S109 drivers with 32-bit chips replace earlier louder driver hardware for quieter operation.\n\nIt's compatible with Carveco, Fusion 360, and Easel out of the box, and the redesigned Z-axis carriage specifically targets engraving accuracy over the prior generation. SainSmart's comprehensive accessory range lets the machine grow as skills and project needs increase.",
     "specs": [
       "~35 minute setup time",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Ca+6xXkYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09X9X33Z5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09X9X33Z5",
     "description": "This uses a mixed-material build, orange bakelite resin side panels for the Y-axis, a resin external frame, an aluminum alloy work table, and a stainless steel screw rod, aimed at keeping the machine light while staying durable. An added emergency stop button plus X/Y/Z limit switches are genuine safety additions over the base 3018.\n\nThe GRBL control board pairs with those limit switches and supports up to a 20000RPM spindle, tool setting via probe, and a silent cooling fan. It handles wood, plastic, acrylic, PVC, PCB, carbon fiber, and soft metals like copper and aluminum, but explicitly does not support jewelry, jade, stainless steel, stone, or ceramics.",
     "specs": [
       "Mixed resin/aluminum/steel construction",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SN4wI+-aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT8MWK2G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT8MWK2G",
     "description": "A 2GT belt plus V-wheel setup on X/Y axes paired with a round linear guide and TR8-2T screw on Z is a hybrid motion system, not full linear rails throughout, worth knowing before comparing it to ball-screw machines in this cluster. The 500W spindle with 52mm/65mm clamps allows an easy upgrade path.\n\nThe full accessory kit here is complete: clamps, Z-probe, test wood board, brush, wrenches, hex keys, and both USB and power cables, so nothing extra needs ordering to start cutting. GRBL plus Candle over USB gives 3D preview, origin setting, and real-time display.",
     "specs": [
       "15.7 x 15.7 x 2.9in working area",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51THjuQNEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHM481NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHM481NS",
     "description": "An 80mm Z-axis height paired with the 500W spindle and upgraded HGH15 linear guide on the X-axis specifically targets metal engraving on brass, copper, and 6061 aluminum, an upgrade from the base 3018 Pro Max's Z-axis stability issues. 2040 X-axis and 4040 Y-axis profiles back that up structurally.\n\nA one-piece machined aluminum platform with an integrated measurement scale helps with material positioning, and two T-track mini hold-down clamps are included standard. An integrated switching power supply design cuts wiring time during setup versus a separate power box.",
     "specs": [
       "80mm Z-axis height, 500W spindle",

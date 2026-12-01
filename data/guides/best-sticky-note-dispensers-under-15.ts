@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KujINTB0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWTSVYPS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWTSVYPS",
     "description": "(16 Pack) Pop Up Sticky Notes 3x3 in Accordion Stickies, Vintage Colors is the top pick in this comparison. Strong adhesive, make sure self-stick notes don't fall off, reliable stickiness for vertical surfaces, and removes cleanly from paper without damage or leaving any residue behind. 8 Vintage colors, 2 pads per color, total 16 pads, providing an ample supply for your office, work area, or classroom.\n\nThe gap between this and SKYDUE Small Desk Organizer with Sticky Notes Holder, Pen Holder for Desk isn't in the essentials, it shows up in stickies constructed of robust 80gsm paper will not shred, curl, or leak ink.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "3 In x",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CGK86VdQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1B7LPQ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1B7LPQ7",
     "description": "SKYDUE Small Desk Organizer with Sticky Notes Holder, Pen Holder for Desk is a strong alternative worth comparing directly against the top pick. 3 Compartments with built-in sticky notes holder: keep your pens, pencils, scissors, paper clips, and sticky notes neatly organized. Crafted from thick, high-quality plastic with smooth matte finish.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "3 Compartments with built-in sticky notes holder",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vr79y+CbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01M706Y9R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01M706Y9R",
     "description": "Post-It(R) Pop-Up Note Fashion Dispenser is a strong alternative worth comparing directly against the top pick. Holds 3\" x 3\" post-it notes. Unique design to personalize your work space.\n\nSet next to (16 Pack) Pop Up Sticky Notes 3x3 in Accordion Stickies, Vintage Colors, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Holds 3\" x 3\" post-it notes",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HWY6rcm2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXFCBZ63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXFCBZ63",
     "description": "5\"Sticky Note Holder for Desktop Office is the top-tier pick in this comparison. This memo board maximizes your monitor's bottom area to expand desktop space, eliminating sticky note clutter on your screen. Our computer monitor memo board comes with screw brackets and anti-slip silicone strips.\n\n(16 Pack) Pop Up Sticky Notes 3x3 in Accordion Stickies, Vintage Colors is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Sticky note holder is precision-cut from high-transparency acrylic",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Bm4VsloRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G44GQTQ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G44GQTQ8",
     "description": "Clear Sticky Note Holder for Desk is a low-cost pick that doesn't skip the essentials. Designed specifically for standard 3x3-inch sticky notes and notepads, this practical sticky note organizer for desk can neatly store multiple pads, keeping your notes perfectly organized. Crafted from durable acrylic, this clear sticky note holder offers a crystal-clear, glass-like appearance.\n\n(16 Pack) Pop Up Sticky Notes 3x3 in Accordion Stickies, Vintage Colors lands in a similar spot overall, but the deciding factor between the two is just place your pad inside for smooth top-down dispensing.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Compatible with 3x3-inch size",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+j6B+cOmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQB8M47T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQB8M47T",
     "description": "Monitor Memo Board with Wooden Base Everything is Figureoutable is a strong alternative worth comparing directly against the top pick. No glue/clip damage to monitors/laptops/devices.\n\n(16 Pack) Pop Up Sticky Notes 3x3 in Accordion Stickies, Vintage Colors covers similar ground, though dedicated note display area eliminates messy scattered sticky notes is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "well suited size & dual sticky note set",

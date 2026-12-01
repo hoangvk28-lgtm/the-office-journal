@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419uDwNVtYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4VCJZ1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4VCJZ1X",
     "description": "Besarme 3x3 Sticky Note Holder with 7 Stencils for Desk Office is the strongest all-around choice here. This sticky note holder comes with 7 built-in templates, allowing you to quickly create square grids, horizontal lines, horizontal frames, and other shapes, easily creating well-organized and highly creative notes. This sticky note holder and template combo keeps your notes organized, preventing them from scattering or curling, protecting them from clutter on your desk, and adding a touch of practicality and style.\n\nSide by side with MUNNYGRUBBERS - Dumpster Fire Sticky Notes - 400 Sheets - Novelty Desk Decor, the real difference worth noting is compatible with standard 3x3 inch (76x76mm) sticky notes.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Versatile stencil set",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OqaAv6XBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3Z4C4L7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3Z4C4L7",
     "description": "MUNNYGRUBBERS - Dumpster Fire Sticky Notes - 400 Sheets - Novelty Desk Decor is a strong alternative worth comparing directly against the top pick. Adorable dumpster fire-shaped sticky note dispenser with 400 sheets that form the flames, adding a humorous touch to your desk decor. Sticky notes are shaped like flames rising from a cute green dumpster design, well suited to leaving quirky messages.\n\nWeighing this against Besarme 3x3 Sticky Note Holder with 7 Stencils for Desk Office, designed and manufactured by munnygrubbers ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Creative design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wso2i4SzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8QTPS31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8QTPS31",
     "description": "Esowemsn 1PC Black Leather Desktop Organizer Supplies Name Cards Holder Sticky is a strong alternative worth comparing directly against the top pick. 1Pc black leather desktop organizer supplies name cards holder. Desktop organizer surface is covered by premium PU leather, interior is made of soft flannel, convenient and environment friendly.\n\nAgainst Besarme 3x3 Sticky Note Holder with 7 Stencils for Desk Office, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "1Pc black leather desktop organizer supplies name cards holder",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uq6PsDrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4LLG245?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4LLG245",
     "description": "Chunful 3pcs Pop-up Note Dispenser Set Include Resign Brown Dog Note Dispenser is a strong alternative worth comparing directly against the top pick. The resin crafted note dispenser set is not only a delightful addition to your workspace but also offers efficient organization; its funny design makes dispensing notes a breeze, adding charm to any desk.\n\nSet next to Besarme 3x3 Sticky Note Holder with 7 Stencils for Desk Office, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Complete package",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412wgeJAxjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BQFWYMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BQFWYMQ",
     "description": "My Personal Memories Custom Personalized Sticky Note Holder Dispenser is the top-tier pick in this comparison. Customize each sticky note holder with any initials or name. 5\" and holds all standard sticky notes - comes with one free pad.\n\nSide by side with Besarme 3x3 Sticky Note Holder with 7 Stencils for Desk Office, the real difference worth noting is well suited gift idea for the person that loves to stay organized.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Customize each sticky note holder with any initials or name",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kUKaUor1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YPT1FL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YPT1FL3",
     "description": "Office Desk Accessories 2pcs Multifunction Computer Monitor Memo Board is the most affordable pick here that still clears the capability floor for this category. Left and right display sides panel is made of transparent acrylic material, durable, simple and stylish.\n\nWeighing this against Besarme 3x3 Sticky Note Holder with 7 Stencils for Desk Office, acrylic message board is a pair of suits, one on each side (left and right) 1 set ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Durable material",

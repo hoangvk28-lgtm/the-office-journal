@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zntOixwpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GW3TFNVQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GW3TFNVQ",
     "description": "This is the only pick in this comparison with a genuine built-in charging station, equipped with 4 sockets and 2 USB ports to power up to 6 devices simultaneously directly from the cabinet. Its 2 large file drawers use flexible hanging rods accommodating multiple size combinations, from legal plus letter to A4 plus A4, while 2 small drawers hold office supplies and small gadgets.\n\nIts 33 inch desktop is large enough to run 2 machines at the same time, whether an espresso machine, printer, scanner, or laptop, all getting dedicated outlets. The charming farmhouse-style vertical stripes and industrial-grade MDF construction blend rustic elegance with practical durability, and drawers are made of FSC-certified wood.\n\nBest for buyers who want built-in charging for multiple devices alongside flexible drawer sizing.",
     "specs": [
       "4 drawers, 4 outlets + 2 USB ports (6 devices)",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QwjEx4+ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZQPQQSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZQPQQSH",
     "description": "This cabinet's built-in interlock system specifically secures all drawers to prevent tipping, ensuring only one drawer opens at a time to maintain a stable center of gravity, a genuine mechanical safety feature the wood-construction picks in this comparison don't offer. Its folding key lock is convenient to carry, and ball-bearing full suspension drawers open and close easily and quietly.\n\nIts deep, spacious 40 by 36 by 16 inch drawers with adjustable hanging bars accommodate A4, letter, or legal-size hanging file folders, and thick, high-strength cold-rolled all-steel material with powder-coated construction resists corrosion and rust for long-term use.\n\nBest for buyers who specifically want a mechanical interlock safety system in an all-steel construction.",
     "specs": [
       "3 drawers, 40x36x16 in, interlock safety system",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GBQR5LH2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLXG5TPR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLXG5TPR",
     "description": "This cabinet's 3 drawers hold A4, letter, and legal file sizes, accommodating two sizes simultaneously with four total storage configuration options, versatile for mixed document types. 7 inch tabletop provides plenty of room for a printer and decorative items.\n\nIts farmhouse-style vertical stripes deliver a rustic, elegant look with clean lines and a textured finish blending seamlessly with traditional to modern farmhouse decor. Crafted from high-quality engineered wood, it's built to last while remaining highly versatile for use in living rooms, bedrooms, or entryways beyond pure office use.\n\nBest for buyers who want farmhouse styling and drawer flexibility without paying for a charging station.",
     "specs": [
       "3 drawers, holds A4/Letter/Legal, 4 storage configurations",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vzgnkbcjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0989HLF81?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0989HLF81",
     "description": "This cabinet remains the budget anchor in this comparison, offering 3 organizer drawers with 2 top drawers for office supplies and a bottom drawer with adjustable rails for A4 or letter files. Its open shelf and spacious top surface provide additional space for a printer or other devices, and smooth full-extension slides ensure quiet, easy file access.\n\nIts eco-friendly wood board construction supports up to 150 lbs and resists scratches and stains, wipeable clean with just a wet towel. Its 5 rolling casters include 2 lockable front braking wheels plus a central caster specifically designed to prevent tipping when all drawers open simultaneously.\n\nBest for buyers who want mobile, tip-resistant storage at the lowest price in this comparison.",
     "specs": [
       "3 drawers, 150 lb capacity, 5 casters",

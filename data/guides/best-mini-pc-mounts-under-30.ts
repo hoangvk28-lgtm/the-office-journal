@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X2PrniDzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9SVTQHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9SVTQHG",
     "description": "This mount lists an unusually long and specific range of compatible Dell OptiPlex Micro model numbers, from the 3000 series through the 9020 MFF, along with Dell Pro micro variants, giving genuine confidence it will fit your exact unit rather than a loosely compatible family of devices. Its two Velcro straps specifically secure the OptiPlex power adapter to the top of the bracket, keeping that separate component from hanging loose regardless of mounting location.\n\nIt supports wall, VESA behind a monitor, or under-desk installation, and the listing explicitly warns that mounting via VESA uses those same holes a monitor arm or stand would otherwise use, a real tradeoff worth understanding before choosing that specific method.\n\nBest for buyers with a specifically listed Dell OptiPlex Micro model who want confirmed compatibility and integrated power adapter management.",
     "specs": [
       "Fits Dell OptiPlex Micro MFF 3000 through 9020 series",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yEZ7bQp4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD9XCYM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD9XCYM7",
     "description": "3 inches, giving genuine control over vertical positioning for airflow and accessibility that a fixed-height mount can't match. Its width-adjustable side brackets flex to fit Mac Mini, Xbox, Mac Mini plus dock combinations, and Intel NUC devices, covering a wider range of specific device combos than most single-purpose mounts.\n\nIts reinforced steel frame is built specifically to avoid sagging over time, a real durability concern with lighter-gauge mounts holding a device for months or years under a desk, and it ships with a full installation kit including a positioning template for precise drilling.\n\nBest for buyers who want fine control over mounting height and a frame built to resist long-term sagging.",
     "specs": [
       "5-level height adjustment, 1.8-3.3 in range",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316Sf9Mu6EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5PJWPNR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5PJWPNR",
     "description": "2cm thick rather than a loosely universal adjustable design. Its high-strength steel construction with a rust-resistant coating is built to resist deformation over years of use, a genuine durability claim beyond simple steel material.\n\nIt supports mounting behind a monitor, on walls, or under desks, and its included cable ties specifically bundle the mini PC's power cord, a small but real convenience for keeping a compact gaming or work setup tidy.\n\nBest for buyers with a specific GMKtec mini PC model who want hardware matched exactly to that device's dimensions.",
     "specs": [
       "Purpose-built for GMKtec G3 Plus, G1, M3 Plus, M2",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-SGi72XcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08X4Y7GM6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08X4Y7GM6",
     "description": "6 inches, or on a wall, more installation flexibility than the brand-specific picks in this comparison. Its stability strap and rubber padding keep the mounted device secure and scratch-free regardless of which method you choose.\n\nBacked by a lifetime warranty and USA-based technical support, it represents a longer-term commitment than most picks in this price range, and its open-frame cooling design maintains full port access alongside proper ventilation.\n\nBest for buyers who want maximum universal mounting flexibility backed by a lifetime warranty.",
     "specs": [
       "Adjustable 0.67-2.8 in width, supports up to 11 lbs",

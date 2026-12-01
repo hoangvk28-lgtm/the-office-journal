@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "3.7",
     "reviews": "922",
     "imageUrl": "https://m.media-amazon.com/images/I/61Tqz6OiuCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009LEIQXY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B009LEIQXY",
     "description": "The ES Robbins Extra High Pile mat is the one to start with if your carpet is genuinely deep: it is rated for extra-high pile over 1 inch including padding, and its AnchorBar cleats are designed to reach through to the backing.\n\nIt is 0.2-inch vinyl in a standard 36 x 48-inch size with a lip, and adds a beveled edge. ES Robbins lists GREENGUARD Gold certification, US manufacturing and a lifetime warranty.\n\nThe standard size may feel tight at a large desk; the Everlife version is larger at a higher price.",
     "specs": [
       "Size: 36 x 48\" plus lip",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "123",
     "imageUrl": "https://m.media-amazon.com/images/I/61oh0YQV+uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004DRB4OC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004DRB4OC",
     "description": "The ES Robbins Everlife extra-high pile mat carries the same over-1-inch rating as the standard version in a larger 45 x 53-inch size with a 25 x 12-inch lip.\n\nOn deep pile, a larger mat gives the chair more room before a caster drops off the edge. ES Robbins describes it as built for multi-shift use and backs it with a lifetime \"No Crack\" warranty. It uses the same AnchorBar cleats and beveled edge.\n\nIt costs about $25 more than the standard size at the time of writing and has fewer buyer reviews.",
     "specs": [
       "Size: 45 x 53\" plus 25 x 12\" lip",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "1,234",
     "imageUrl": "https://m.media-amazon.com/images/I/514JrwWuWeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00620W1U4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00620W1U4",
     "description": "The ES Robbins EverLife medium-pile mat is for large work areas rather than deep carpet: at 60 x 72 inches it is the biggest mat here, but it is rated for carpet only up to 3/4 inch.\n\nThat suits a shared desk, an L-shaped desk or a chair that moves between two work surfaces. It has AnchorBar cleats, GREENGUARD certification, US manufacturing and a lifetime \"No Crack\" warranty.\n\nIt is the most expensive mat here at the time of writing and needs a lot of floor. Measure your carpet: if it is deeper than 3/4 inch, choose one of the extra-high-pile mats.",
     "specs": [
       "Size: 60 x 72\"",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "19,765",
     "imageUrl": "https://m.media-amazon.com/images/I/51umupvRX3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP",
     "description": "The MuArts is the lowest-cost option here: a 5mm rigid panel that relies on stiffness rather than cleats to avoid sinking, with a listed 1,400 lb capacity.\n\nIt works on carpet or hard floors, which helps if you move rooms. The listing does not give a pile rating, and without cleats it is better suited to medium or moderately thick carpet than to very deep pile.\n\nIts 54 x 32-inch shape is wide but shallow, so check how far your chair rolls back from the desk.",
     "specs": [
       "Size: 54 x 32\"",
@@ -164,7 +164,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,956",
     "imageUrl": "https://m.media-amazon.com/images/I/51TD21JdBYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNPBMMKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNPBMMKN",
     "description": "The Gorilla Grip polycarbonate mat suits carpet at the top of the medium range: a 36 x 48-inch mat with hundreds of underside spikes, rated for low and medium pile up to 3/4 inch.\n\nIt ships flat rather than rolled, so there is no waiting for it to settle, and the semi-transparent finish shows the carpet through.\n\nIt is not rated for pile deeper than 3/4 inch, and at 0.087 inches it is thinner than the Marvelux.",
     "specs": [
       "Size: 36 x 48\"",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "201",
     "imageUrl": "https://m.media-amazon.com/images/I/51UDuDStG2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D96LWLZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D96LWLZ7",
     "description": "The Marvelux is the larger, thicker polycarbonate option: 48 x 60 inches at 0.11 inches, with a studded underside and a lightly textured top, rated for carpet up to 3/4 inch.\n\nPolycarbonate's stiffness helps on thick carpet, and the larger size gives more room to roll. Marvelux states it is made using 50 percent renewable energy and is recyclable.\n\nLike the Gorilla Grip, it is not rated beyond 3/4 inch, and it has fewer buyer reviews than the vinyl mats.",
     "specs": [
       "Size: 48 x 60\"",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,085",
     "imageUrl": "https://m.media-amazon.com/images/I/41UO1C7z6QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXSFBQLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXSFBQLH",
     "description": "The Koonmi is the glass option for a large area: 46 x 55 inches of 5mm tempered glass, rated for over 1,000 lb, with a detachable anti-slip pad and rounded corners.\n\nGlass is stiff enough to bridge carpet without flexing and works on hard floors too. On very deep or uneven pile, though, a heavy rigid panel may be harder to keep level than a cleated mat, and the listing gives no pile rating.\n\nIt is one of the more expensive mats here at the time of writing.",
     "specs": [
       "Size: 46 x 55\"",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,486",
     "imageUrl": "https://m.media-amazon.com/images/I/51Dfg8DnF5S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PD3ZHJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PD3ZHJT",
     "description": "The GLSLAND is the lower-cost glass mat: 36 x 46 inches of 5mm tempered glass rated for 1,200 lb, with four anti-slip pads.\n\nIt works on carpet or hard floors and is listed as BPA- and phthalate-free. It costs about the same as the MuArts at the time of writing.\n\nLike the Koonmi, it gives no pile rating and relies on stiffness, so it is better suited to medium carpet than to the deepest pile.",
     "specs": [
       "Size: 36 x 46\"",

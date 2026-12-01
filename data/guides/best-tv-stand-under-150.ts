@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qmRF0UuKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYZH8M5K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYZH8M5K",
     "description": "This stand's frosted acrylic doors are a genuine material upgrade over the solid or glass panels common on competitors, hiding cable clutter and gaming gear while still letting a hint of light through, keeping the space feeling open rather than boxed in.\n\nIts 150 lb top-shelf capacity and reinforced 3-inch-thick base support even a heavy 65 inch TV steadily, and at 27 inches tall, it sits closer to credenza height than the low-profile stands at cheaper tiers, giving it a more substantial, furniture-grade presence in a living room.\n\nBest for buyers who want a genuine furniture-grade stand with a unique frosted acrylic door design and strong weight capacity.",
     "specs": [
       "Fits TVs up to 65\", 150 lb top-shelf capacity",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ntioa1yFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4Z8Q1GK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4Z8Q1GK",
     "description": "VASAGLE's sliding barn doors add genuine farmhouse character with a wood-look finish and sleek metal knobs, letting you either hide clutter behind closed doors or slide them open to display curated items, a design flexibility the fixed-cabinet WLIVE pick above doesn't offer in quite the same way.\n\nIts 4 total compartments provide organized storage for DVDs, game consoles, and daily items, and the 170 lb tabletop capacity, slightly higher than the WLIVE pick's 150 lbs, gives a bit more headroom for a heavier TV and soundbar combination.\n\nBest for buyers who want classic sliding barn door styling with slightly higher tabletop weight capacity than the acrylic-door pick above.",
     "specs": [
       "Fits TVs up to 65\", 170 lb tabletop capacity",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GxiO7g3pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SHDW2KT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SHDW2KT",
     "description": "This pick specifically calls out its quality steel bar sliding mechanism, stating the barn doors move smoothly and without noise, a detail addressing a common complaint about cheaper sliding-door furniture that can squeak or stick over time.\n\nIts 2 cabinets plus 2 open spaces with 3 levels of adjustable and removable shelves give genuine layout flexibility for organizing CDs, DVDs, game boxes, and decorative items, and the tabletop specifically supports the full range of common TV sizes from 40 to 65 inches.\n\nBest for buyers who want a smooth, quiet sliding door mechanism and flexible adjustable shelving.",
     "specs": [
       "Fits TVs up to 65\" (40/43/50/55/60/65\" specifically listed)",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515o-kBBPOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2R4RPBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2R4RPBS",
     "description": "At the lowest price in this comparison, this YESHOMY pick still delivers the same core sliding barn door design and 65 inch TV compatibility as the pricier picks above, with a circular drilling design specifically for neat power supply cable routing.\n\nIts availability in three different styles lets you match your existing living room decor more precisely than a single-finish competitor, and the large storage space behind the sliding doors accommodates both electronic devices and everyday items you want easy access to.\n\nBest for buyers who want the core sliding barn door experience at the lowest price in this comparison.",
     "specs": [
       "Fits TVs up to 65\", 27.6\" H x 15.5\" D x 58\" L",

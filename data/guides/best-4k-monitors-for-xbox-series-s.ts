@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HfUp0PDUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9CH7MVN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9CH7MVN",
     "description": "G-STORY 14‘’ Portable Monitor for Xbox Series X 4K Portable Gaming Monitor IPS is our overall pick in this lineup. The portable monitor is specially designed for xbox series x, it’s totally integrated with xbox series x, which makes the monitor super portable and you can carry it everywhere together with your xbox series x. Portable monitor has uhd 4K (3840*2160) native resolution.\n\n6\" Portable Monitor for Xbox Series S, 144Hz 2K QHD IPS Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Totally integrated with xbox series x",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51an2YVryvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRN6GM5Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRN6GM5Z",
     "description": "6\" Portable Monitor for Xbox Series S, 144Hz 2K QHD IPS Gaming Monitor is a strong alternative worth comparing directly against the top pick. 6\" monitor features a 2k qhd ips screen with HDR and 300cd/m2 brightness for vivid, sharp, and clear visuals. 97 inches), this portable gaming monitor is ideal for traveling gamers.\n\nControl the xbox portable monitor with intuitive buttons or a remote, a detail worth checking closely before choosing between this and G-STORY 14‘’ Portable Monitor for Xbox Series X 4K Portable Gaming Monitor IPS.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-quality portable gaming monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qTPC7SgxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Y1VLF3J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Y1VLF3J",
     "description": "5\" Portable Gaming Monitor for Xbox Series S (not Included) is a strong alternative worth comparing directly against the top pick. Dual HDMI ports and body-wrapping design integrate perfectly with xbox s. Say goodbye to stuttering and tearing.\n\nHeld up against G-STORY 14‘’ Portable Monitor for Xbox Series X 4K Portable Gaming Monitor IPS, both cover the basics equally well, what actually separates them is 2 Ways for easy control: control your xbox gaming monitor via intuitive buttons or remote.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Designed for xbox series s",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nWeighing this against G-STORY 14‘’ Portable Monitor for Xbox Series X 4K Portable Gaming Monitor IPS, immerse yourself in breathtaking 4K visuals with in-plane switching technology ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EgYs9jTyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJYNKQ5T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJYNKQ5T",
     "description": "Samsung 37” Odyssey G7 (G75F) Series 4K UHD Curved Gaming Monitor is the top-tier pick in this comparison. Samsung’s 37” 4K uhd odyssey g7 curved gaming monitor provides spectacular realism. 37” 1000R curved display with 4K uhd resolution wraps around the field of vision for next-level gaming.\n\n165Hz refresh rate and near-instant 1ms response time (gtg) minimizes lag for ultra-smooth gameplay, which is the main thing that distinguishes this pick from G-STORY 14‘’ Portable Monitor for Xbox Series X 4K Portable Gaming Monitor IPS.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 37” 4K uhd odyssey g7 curved gaming monitor provides spectacular realism",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Kh9yAxrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3CGMSSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3CGMSSS",
     "description": "DEPGI 14\" Portable Monitor for Xbox Series S (Not Included) is a strong alternative worth comparing directly against the top pick. 14\" 1080P 60hz portable gaming monitor: experience immersive gaming with depgi 14\" portable monitor for xbox series s.\n\nG-STORY 14‘’ Portable Monitor for Xbox Series X 4K Portable Gaming Monitor IPS lands in a similar spot overall, but the deciding factor between the two is control the monitor with intuitive buttons or remote control.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "14\" 1080P 60hz portable gaming monitor: experience immersive gaming with depgi 14\" portable",

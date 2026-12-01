@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AtX8zCIGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRYHB5JN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRYHB5JN",
     "description": "What sold us on Ortur Laser Master 2 Pro S2 10000mW Laser Engraver is simple. Ortur laser master 2 pro s2 equipped with true 10000mw laser module. Ortur laser master 2 pro s2 lu2-10a laser engraving machine is upgraded with a 10000mw laser module with 390*410mm engraving area.\n\nOn top of that, Industrial grade full metal structure and modular design makes ortur laser master 2 pro s2 laser engraver more reliable and convenient for users to assemble, repair, and replace and update machine parts. Ortur laser master 2 pro s2 laser cutter and engraver has 4 safety features 1. A strong contender once you look past the headline spec.",
     "specs": [
       "Ortur laser master 2 pro s2 equipped with true 10000mw laser module",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FZ7+NySAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP1YL6W1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP1YL6W1",
     "description": "Ortur Laser Master 3 10000mW Laser Engraver punches above its price tier. The ortur laser master 3 laser engraver delivers 10,000mw of output power, capable of cutting 12mm plywood and 10mm black acrylic in a single pass, and even up to 30mm thick black acrylic with ease. 1mm laser focus for cleaner, finer engraving and cutting results.\n\nOn top of that, Get started in just 20 minutes, ortur laser master 3 10000mw lazer engraver supports TF card, USB, wi-fi, and app control. The ortur laser master 3 10000mw laser cutter works seamlessly with web ui and popular engraving software including lasergrbl and lightburn. A strong contender once you look past the headline spec.",
     "specs": [
       "Ortur laser master 3 laser engraver delivers 10,000mw of output power,",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lWaBzgL6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1BH83YY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1BH83YY",
     "description": "01 mm accuracy, ideal for fine-detail engraving. 7\") work area, ideal for intricate patterns, text, artwork, and professional crafting.\n\nOperate your laser the way you want. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Ortur laser master 3 le is a precision laser engraving machine",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5153fMtk4SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP1Y7MJ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP1Y7MJ6",
     "description": "Ortur Laser Master 3 20000mW earns its spot here for one clear reason: The ortur laser master 3 20000mw laser engraving machine features a built-in air tube paired with a 50l air assist pump to greatly enhance cutting quality. Designed for both speed and accuracy, the ortur laser master 3 20000mw lazer engraving machine supports engraving speeds of up to 20,000 mm/min.\n\nAdd to that With its powerful 20w laser, the ortur laser master 3 laser engraver can engrave over 380 vibrant colors on stainless steel. The ortur laser master 3 20000mw laser cutter works seamlessly with web ui and popular engraving software including lasergrbl and lightburn. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Ortur laser master 3 20000mw laser engraving machine features a built-in",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ab-xKUxvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP1Z16NX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP1Z16NX",
     "description": "Ortur Laser Master 2 Pro S2 Laser Engraving Machine earns its spot here for one clear reason: The ortur laser master 2 pro s2 laser engraver features a genuine 10,000mw laser module with dual-fan cooling for stable performance and efficient heat dissipation. The ortur laser master 2 pro s2 10000mw laser engraving machine features a 10,000mw laser module and a 390×410mm working area.\n\nBottom line: The ortur laser master 2 pro s2 10000mw lazer engraver is built with a durable all-metal frame and modular structure, making setup, maintenance, and upgrades simple. The ortur laser master 2 pro s2 10000mw laser engraving and cutting machine is designed with 4 key safety protections: 1. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Ortur laser master 2 pro s2 laser engraver features a genuine",

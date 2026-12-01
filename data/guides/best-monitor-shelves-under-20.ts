@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tWuVEuo0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8HYFZSW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8HYFZSW",
     "description": "This stand combines premium wood with high-strength solid steel, delivering a stated 44 lb weight capacity without wobbling, meaningfully higher confidence than a bare plastic riser at this price, plus two tiers of storage for files and notes alongside its drawer and pen holders.\n\nIts adjustable-height feet ensure stability on uneven desk surfaces, and the industrial wood-and-metal aesthetic gives it a more finished look than the utilitarian plastic pick below, setting up in a stated 3 minutes with no complex assembly.\n\nBest for buyers who want the sturdiest build and the most integrated storage at this price point.",
     "specs": [
       "Up to 44 lb weight capacity",
@@ -235,7 +235,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-DqZBGPOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2RTY746?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2RTY746",
     "description": "1 inches) for a customized viewing angle, plus a stated 44 lb weight capacity matching the pricier gianotter pick above despite the much lower price.\n\n3 inch vented platform prevents device overheating during extended use, and rubber pads protect your desk surface from slipping or scratching, covering the core ergonomic function without any of the storage extras.\n\nBest for buyers who want the lowest price while still getting an adjustable, well-ventilated riser.",
     "specs": [
       "Up to 44 lb weight capacity",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51s4NAoL3xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NFQML72?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NFQML72",
     "description": "This pick's 2-tier design specifically accommodates large gaming keyboards, Xbox consoles, and cable TV boxes underneath, a more spacious storage solution than the pen-holder-focused gianotter pick above, with a built-in drawer for smaller accessories.\n\nIts anti-slip suction cups at the base provide stability during use, and the flat bottom tray with a metal drawer organizer can also function independently if you don't need the full raised stand configuration.\n\nBest for buyers who specifically want to store larger items like a gaming console or cable box underneath their monitor.",
     "specs": [
       "16\"W x 10\"D x 6.25\"H",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51iOtKHzvCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB8F7GDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB8F7GDN",
     "description": "OPNICE backs this pick with a stated 100-day unconditional return policy, a notably longer commitment than most competitors at this price, alongside four height-adjustable non-slip pads that protect your desk surface from scratches.\n\nIts modern minimalist design blends into most office decor styles, and the drawer plus two hanging pen holders keep small office supplies organized and within reach, similar in function to the gianotter pick above at a marginally lower price.\n\nBest for buyers who want a modern minimalist design backed by an unusually generous 100-day return policy.",
     "specs": [
       "Metal construction, drawer, 2 hanging pen holders",

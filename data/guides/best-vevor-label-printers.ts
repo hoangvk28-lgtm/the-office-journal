@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+ONy0DNTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5",
     "description": "Rollo USB Shipping Label Printer is our overall pick in this lineup. Our complimentary shipping app provides a streamlined and cost saving way to mail packages; connect any ecommerce platform and gain access to exclusive shipping rates without needing another shipping platform.\n\nSet next to ETIKEZ Bluetooth Thermal Shipping Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Rollo printer",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518oX94dEAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2TFY381?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2TFY381",
     "description": "ETIKEZ Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. 72 Labels/min, 203dpi, no ink this label printer delivers 72 labels per minute at 203dpi for crisp, scannable barcodes and qr codes. This thermal label printer offers dual USB and bluetooth connections.\n\nRollo USB Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "72 Labels/min, 203dpi, no ink this label printer delivers 72 labels",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FPHmqZLIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888",
     "description": "Nelko Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Download the \"nelko\"app to print via bluetooth on your nelko bluetooth thermal label printer for ios and android. For windows (7 and later), mac os, chrome os, you can connect the desktop label printer via USB cable.\n\nRollo USB Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Go wireless by bluetooth",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DkiPUCVPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S8NLFQJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S8NLFQJ",
     "description": "VEVOR Vinyl Cutter Machine 53\" Semi-Automatic Vinyl Printer Cutter Machine is the premium option here, positioned above the rest on price. 0004\") and paper feed precision of 3m (118\"). Vinyl plotter with arm motherboard and 4m high-speed cache memory.\n\nRollo USB Shipping Label Printer covers similar ground, though cutting pressure with 20-500g adjustable, cutting speed with 20-800mm per second adjustable is what tips the choice one way or the other.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Cutting capacity",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tRCBIQ7LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7WSGCSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7WSGCSH",
     "description": "KNAON Shipping Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Knaon bluetooth shipping label printer enables wireless printing. This printer ensures seamless USB connectivity with macos, windows (7 and above), chromeos, and linux.\n\nSet next to Rollo USB Shipping Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Bluetooth wireless connection",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WSRxbOkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is the best-value option in this roundup, priced lowest without a real capability gap. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nRollo USB Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For home and small business",

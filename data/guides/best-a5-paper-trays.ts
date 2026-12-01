@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zl8mFpynL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PXYXKBJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PXYXKBJ",
     "description": "A5 Blank Paper, 160 GSM, 6-Hole Punched, 160 Sheets/320 Pages, White, 148mm x is the top pick in this comparison. This paper comes pre-punched and ready to fit inside of your a5 binder. 27 inches), white, 160 gsm, blank.\n\nThe gap between this and Stockroom Plus Rectangular Letter Trays isn't in the essentials, it shows up in this is our thickest offering at 160 gsm.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Thickest",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415Zbzcy9nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CHLN3C3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CHLN3C3",
     "description": "Stockroom Plus Rectangular Letter Trays is a low-cost pick that doesn't skip the essentials. Stockroom plus offers these elegant white stackable letter trays, designed to enhance your workspace. Our modern stackable paper organizer maximizes your desk space by allowing you to easily build upward.\n\nA5 Blank Paper, 160 GSM, 6-Hole Punched, 160 Sheets/320 Pages, White, 148mm x is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Efficient organization tools",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FW2sz8zRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP3VX8J4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP3VX8J4",
     "description": "DEMIGO Desk Organizer Letter Tray Set of 2 is the premium option here, positioned above the rest on price. This letter tray desk organizer set will help you control and manage your documents effectively with the aid of a paper tray. 4 inches which is ideal for storing copy print paper size, keeping your documents organized separately from other types.\n\nAgainst A5 Blank Paper, 160 GSM, 6-Hole Punched, 160 Sheets/320 Pages, White, 148mm x, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Keep your documents organized",

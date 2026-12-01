@@ -49,7 +49,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "1,370",
     imageUrl: "https://m.media-amazon.com/images/I/41cNvygz-uL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B08M31S9NL?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B08M31S9NL",
     description:
       "The WLIVE Industrial TV Stand fits TVs up to 55 inches and holds up to 150 pounds, built around a thick steel frame finished in charcoal black. 5 inches tall, it is the tallest and sturdiest stand in this list, with 2 mesh cabinet doors and 5-position adjustable shelving giving flexible storage configurations.\n\n6 stars, it is also the most reviewed stand in this list, giving buyers a solid track record to rely on. Cable management holes route wiring cleanly, and the industrial steel-and-mesh look suits modern or loft-style living rooms. For most buyers with a TV up to 55 inches wanting a proven, sturdy option, this is the top pick.",
     specs: [
@@ -82,7 +82,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "1,226",
     imageUrl: "https://m.media-amazon.com/images/I/412MhZkbR4L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BBVQS3RY?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BBVQS3RY",
     description:
       "The HOOBRO Industrial TV Stand fits TVs up to 75 inches and holds up to 132 pounds, built on an iron frame paired with particleboard shelving in a rustic brown finish. What sets it apart from the other picks in this list is 4 built-in power outlets mounted directly on the frame, letting you plug in devices without running an extension cord across the room.\n\n6 stars, matching the top pick's rating. Three open shelf tiers give ample display and storage space across the 63 inch width. For anyone who wants the convenience of outlets built into the stand itself, this is the most practical heavy duty option here.",
     specs: [
@@ -115,7 +115,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "212",
     imageUrl: "https://m.media-amazon.com/images/I/51B5gUl1QDL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CJNGSM4N?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CJNGSM4N",
     description:
       "The Aquzee 85 inch Industrial TV Stand fits TVs up to 85 inches, the largest fit among the open-shelf designs in this list, and holds up to 350 pounds. 2 inches wide across 3 shelf tiers.\n\nThe center shelf is removable and reconfigurable to suit different equipment layouts, and adjustable feet compensate for uneven flooring. Assembly is rated for a single person in about 30 minutes. For anyone with an 85 inch TV who wants an open, industrial-style stand rather than an enclosed cabinet, this is the strongest fit.\n\nFits the largest TV among open-shelf designs (85 inches).",
     specs: [
@@ -148,7 +148,7 @@ export const products: GuideProduct[] = [
     rating: "4.4",
     reviews: "18",
     imageUrl: "https://m.media-amazon.com/images/I/51dm-1kg5rL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0GZZCFQKL?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GZZCFQKL",
     description:
       "The IRONCK Farmhouse TV Stand fits TVs up to 75 inches and holds up to 360 pounds, the highest capacity among the cabinet-door designs in this list. It is built from engineered wood on a reinforced frame, available in a Light Oak & Walnut finish, and features 2 glass grid-pattern doors that conceal storage while still showing a hint of what's inside.\n\nSeven total shelves spread across the 70 inch width, and a reinforced curved base is designed to resist sagging under heavy loads. For buyers who want enclosed cabinet storage without giving up capacity, this is the strongest option in that category.",
     specs: [
@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     rating: "4.8",
     reviews: "5",
     imageUrl: "https://m.media-amazon.com/images/I/51qWF0Y1QbL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0GT92PDPK?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GT92PDPK",
     description:
       "The TRIBEWOOD 63 inch TV Stand fits TVs up to 75 inches and is built from 100 percent solid fir wood rather than engineered wood or particleboard, a distinction from most other picks in this list. The natural wood grain is unique piece to piece, and a thick, reinforced tabletop along with solid side legs is rated as heavy duty.\n\nTwo-tier open shelving is ventilated, allowing better airflow around electronics stored underneath the TV. For anyone who specifically wants genuine solid wood construction rather than engineered materials, this is the only pick in this list that offers it.\n\n100% genuine solid fir wood, not engineered wood.",
     specs: [
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     rating: "4.4",
     reviews: "149",
     imageUrl: "https://m.media-amazon.com/images/I/5148GSEHdHL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CHML4J66?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CHML4J66",
     description:
       "The Bestier 80 inch LED Gaming TV Stand fits TVs up to 90 inches, the largest fit of any stand in this list, and holds up to 266 pounds. Built from P2-grade particleboard in a black marble finish, it includes remote-controlled LED lighting with 7 colors and 22 lighting modes built into the frame.\n\nStorage combines 2 adjustable glass shelves with a center cabinet, and an anti-tip kit is included for securing the stand to the wall. Two cable management holes keep wiring routed. For gaming setups or home theaters with a very large TV, this is the pick built for that scale.",
     specs: [
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "34",
     imageUrl: "https://m.media-amazon.com/images/I/51AOWFhW+8L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FKSYCC2W?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FKSYCC2W",
     description:
       "The Aquzee 98 inch Extra Large TV Stand fits TVs up to 110 inches and holds up to 450 pounds, the highest capacity among the open-shelf designs in this list. Built from FSC-certified wood spanning a full 98 inches wide, it gives enough frame length for the largest home theater TVs on the market.\n\nThe 3-tier shelving is reconfigurable to fit different equipment arrangements, and assembly is designed for a single person in about 30 minutes with included video instructions. For dedicated home theater rooms with an extra-large TV, this is the widest, highest-capacity open stand in this list.",
     specs: [
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     rating: "5.0",
     reviews: "2",
     imageUrl: "https://m.media-amazon.com/images/I/512C2f6QFLL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0H1M2Q7ZH?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H1M2Q7ZH",
     description:
       "6 inches tall, closer to a full wall unit than a standard TV stand. It is rated for over 2,000 pounds of combined capacity, by far the highest of any pick in this list, spread across 4 independently purchasable modules that can be combined or arranged to fit different wall widths.\n\nBetween the 4 modules, there are 8 doors and 30 total shelves, along with reinforced vertical supports and an anti-tip kit for wall securing. For buyers who want a full wall-to-wall media and storage system rather than a standalone stand, this is the highest-capacity option evaluated here.\n\n4 independently purchasable and combinable modules.",
     specs: [

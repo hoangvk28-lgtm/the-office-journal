@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d2vOL+ThL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPSGSK7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPSGSK7Q",
     "description": "At 60W, this is by far the most powerful pick in this comparison, roughly triple the output of the 20W entry-level machines, delivering meaningfully deeper and faster engraving on metal without sacrificing the same 100,000-hour rated laser lifespan as Monport's lower-wattage models. 9 inch working area gives more room than the compact 20W units while staying LightBurn compatible with a red dot pointer for alignment.\n\nAt just under $2000, it represents the highest power-per-dollar value in this comparison, undercutting the similarly-powered Cloudray 60W option by a wide margin.\n\nBest for buyers who specifically need serious deep engraving power without stepping up to a $2500+ machine.",
     "specs": [
       "60W fiber laser, 100,000-hour lifespan",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Rud4NwcSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8N2KZRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8N2KZRS",
     "description": "This model steps up from the base G2's 20W to 30W specifically to unlock genuine 3D and deep engraving capability, a real functional difference from surface marking alone, letting it carve noticeably more pronounced depth and texture into metal. It inherits the G2 line's fast galvanometer system and dual red light positioning for accurate alignment before each job.\n\nAt $1,599, it sits as a middle step between the entry 20W machines and the much more powerful 60W Monport above, offering a genuine capability upgrade without the largest price jump in this comparison.\n\nBest for buyers who specifically want 3D and deep engraving effects without paying for a full 60W machine.",
     "specs": [
       "30W fiber laser, 3D and deep engraving capable",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416MUlW7KtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5X5HR3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5X5HR3R",
     "description": "001mm accuracy with three selectable resolution options.\n\nIts dual red light positioning and detachable structure keep it flexible for varied workspace setups, and its WIFI and USB connectivity with LightBurn compatibility match the higher-wattage picks' software support.\n\nBest for buyers who want fast, precise surface marking without paying for deep-engraving power they won't use.",
     "specs": [
       "20W fiber laser, up to 15000mm/s",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WN1mM1JbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW8HWRBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW8HWRBX",
     "description": "This remains the only pick in this comparison that works as both a desktop and handheld fiber laser marker, with two interchangeable lenses covering 110x110mm and a much larger 200x200mm working area, more flexible than the fixed-lens designs above. Its bundle includes a foot switch, positioner, safety goggles, and sample test materials right out of the box.\n\nCompared to the higher-wattage 30W and 60W picks, it trades peak engraving depth for the unique ability to mark large or awkwardly shaped items a fixed desktop unit simply can't reach.\n\nBest for buyers who need the flexibility to mark oversized or oddly shaped items alongside standard desktop precision work.",
     "specs": [
       "20W fiber laser, 0-15000mm/s",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "4,460",
     "imageUrl": "https://m.media-amazon.com/images/I/51M6nLrVD8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWQMZPJC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWQMZPJC",
     "description": "The SANSUI is the low-cost way into a 34-inch ultrawide for work, and it is the most widely reviewed monitor here: a 3440 x 1440 curved VA panel with picture-in-picture and picture-by-picture for two sources at once.\n\nSANSUI lists 97 percent DCI-P3 color and a 200Hz refresh rate, more speed than office work needs. Connections are two HDMI 2.1 ports and DisplayPort 1.4.\n\nThere is no USB-C, power delivery or KVM, so a laptop needs its own charger. If single-cable laptop charging matters, the LG 34WR55QK-B adds 65W USB-C for about $95 more at the time of writing.",
     "specs": [
       "Panel: 34\" VA, curved, 3440 x 1440",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "210",
     "imageUrl": "https://m.media-amazon.com/images/I/41x4uwmvQpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQF8LRGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQF8LRGZ",
     "description": "The LG 34WR55QK-B is the sensible choice for most laptop users: 65W USB-C power delivery charges a typical work laptop over the same cable as the display, and the stand adjusts for height and tilt.\n\nLG includes a Reader Mode, designed to reduce blue light for long reading and writing sessions, plus OnScreen Control software for arranging windows and PbP. It runs at 100Hz, which is plenty for office work.\n\nThere is no KVM, Thunderbolt or Ethernet, and 65W may charge higher-power laptops slowly under heavy load.",
     "specs": [
       "Panel: 34\" VA, curved, 3440 x 1440",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "467",
     "imageUrl": "https://m.media-amazon.com/images/I/41oTaXgx2fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN",
     "description": "The Dell S3425DW is the step up if color accuracy matters: Dell lists 99 percent sRGB and 95 percent DCI-P3, alongside 65W USB-C and a 120Hz refresh rate.\n\nComfortView Plus is Dell's low-blue-light mode, and the Dell Premium Panel warranty covers the display. Its 0.03ms response time is the fastest here, though that matters more for games than work.\n\nLike the LG, it has no KVM or Ethernet, and it costs about $80 more at the time of writing.",
     "specs": [
       "Panel: 34\" VA, curved, 3440 x 1440",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "101",
     "imageUrl": "https://m.media-amazon.com/images/I/31nmpKDSrtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D63Y6WYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D63Y6WYJ",
     "description": "The Dell UltraSharp U3425WE is the choice if you want the monitor to replace a docking station: it is the only Thunderbolt 4 monitor here, with 10 USB 3.2 Gen 2 ports and Ethernet built in.\n\nThe 3440 x 1440 IPS panel runs at 120Hz, and an ambient light sensor adjusts brightness through the day. PbP and a three-year warranty round it out.\n\nIt costs about $725 at the time of writing, far more than the other 34-inch monitors. If your laptop does not use Thunderbolt peripherals, the extra bandwidth may be more than you need.",
     "specs": [
       "Panel: 34\" IPS, 3440 x 1440",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "225",
     "imageUrl": "https://m.media-amazon.com/images/I/31jJEMNYH7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRGJF7WL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRGJF7WL",
     "description": "The Samsung S95UA is the lower-cost route to a 49-inch work screen: 5120 x 1440 on a 1000R curve, with a built-in KVM switch, 90W USB-C power delivery and Ethernet.\n\nThe KVM lets one keyboard and mouse control two computers, and 90W charges higher-power laptops more comfortably than 65W. It runs at 120Hz with DisplayHDR 400 and a three-year business warranty.\n\nA 49-inch screen needs a wide, deep desk, and using its edges involves more head movement. It costs several hundred dollars less than the Dell U4924DW at the time of writing.",
     "specs": [
       "Panel: 49\" VA, 1000R, 5120 x 1440",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "90",
     "imageUrl": "https://m.media-amazon.com/images/I/41A7PYEypCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6QRTBHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6QRTBHM",
     "description": "The Dell UltraSharp U4924DW is the most complete work hub here: a 49-inch 5120 x 1440 IPS Black panel with an automatic KVM switch, 90W USB-C, 2.5GbE Ethernet and 11 USB ports.\n\nDell lists 100 percent sRGB and dual 9W speakers. The IPS Black panel suits color-sensitive work better than the Samsung's VA panel.\n\nIt is the most expensive monitor here by a wide margin at the time of writing and has fewer buyer reviews than the others. It runs at 60Hz.",
     "specs": [
       "Panel: 49\" IPS Black, 5120 x 1440",

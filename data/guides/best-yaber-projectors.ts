@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51EsnK43fnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW39Y3GC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW39Y3GC",
     "description": "Projector 4K with Google TV is the top pick in this comparison. This home theater projector features dual 10w jbl stereo speakers, paired with dolby audio support, delivering dynamic, immersive sound that takes movie nights, gaming, and presentations to the next level. K2s WiFi bluetooth projector with 7000+ apps gives you access to over 400,000+ movies and tv episodes.\n\nPair with your alexa and go control your k2s projector, switching signal, opening netflix, adjusting volume, enhance your entertainment experience, which is the main thing that distinguishes this pick from Yaber Projector with WiFi and Bluetooth.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Exceptional audio experience, dolby & jbl sound",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GI1UEqR7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPKTX27K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPKTX27K",
     "description": "Yaber Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. Tired of connecting external speakers? Crisp, vivid 1080p image quality with bright output and true color performance.\n\nProjector 4K with Google TV lands in a similar spot overall, but the deciding factor between the two is enjoy instant clarity with seamless 1-second auto vertical focus.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Jbl sound & ultra-low noise",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E11XRnyzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM7XNVV6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM7XNVV6",
     "description": "Yaber T1 Pro2 Mini Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. Watch all your favourites on the big screen. Forget the hassle of manual setup.\n\nProjector 4K with Google TV lands in a similar spot overall, but the deciding factor between the two is stream faster and smoother with the latest WiFi 6, and enjoy stable, lag-free connections.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Built in netflix app & more",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414zF8u0G1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D69M55YM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D69M55YM",
     "description": "Yaber T2 Outdoor Projector with WiFi 6 and Bluetooth is a strong alternative worth comparing directly against the top pick. 5 hours of video playback or 18 hours of audio. The yaber t2 outdoor movie projector overcomes the three major issues of non-fully sealed optical machines: light leakage, dust accumulation, and high noise.\n\nProjector 4K with Google TV lands in a similar spot overall, but the deciding factor between the two is the t2 projector sets new standards with its unparalleled audio and dolby sound.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "New independently developed yaber t2 outdoor projector",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZVB19ID1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8C1VWTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8C1VWTV",
     "description": "Yaber K3 Pro Projector with Subwoofer set Smart Projector with Google TV is the priciest pick in this lineup. Welcome to the cinematic wonderland of the yaber k3 pro movie projector!\n\n, which is the main thing that distinguishes this pick from Projector 4K with Google TV.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "For the best experience, we recommend updating",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uZzRRz-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB",
     "description": "Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. A roku account and internet connection are required for activation (creating an account is free). A simple and fast home screen: enjoy a simple projector interface with intuitive navigation, quick search, and personalized recommendations.\n\n1080p full HD resolution: enjoy your favorite movies and tv shows in stunning high-definition picture quality for enhanced clarity and detail, which is the main thing that distinguishes this pick from Projector 4K with Google TV.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Roku account and internet connection are required",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31z4fjyK+eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBLBW268?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBLBW268",
     "description": "Yaber PROJECTOR K3 Smart Projector with GTV is a strong alternative worth comparing directly against the top pick. 84] for an improved visual experience. Welcome to the cinematic wonderland of the yaber k3 movie projector!\n\n, a detail worth checking closely before choosing between this and Projector 4K with Google TV.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "We recommend upgrading to version [v1.0.84]",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6",
     "description": "YGSKK Mini Projector with Wifi and Bluetooth is the most affordable pick here that still clears the capability floor for this category. This is a projector for iphone. Ygskk projector for bedroom is equipped with three interfaces: HDMI, USB and audio (with an HDMI cable included).\n\nThe gap between this and Projector 4K with Google TV isn't in the essentials, it shows up in this is a model featuring electric focusing function portable projector, its operation is more convenient than other manual focusing functions on the market.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Projector with wi-fi and bluetooth is equipped",

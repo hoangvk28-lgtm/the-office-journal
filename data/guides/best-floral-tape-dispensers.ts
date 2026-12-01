@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-geFYeMSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1Q8HSB1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1Q8HSB1",
     "description": "BOMEI PACK Desktop Tape Dispenser (Fits 1\" & 3\" Core) with Transparent Tape is our overall pick in this lineup. It can be used to cut most tape and heat resistant tape. 10 Rolls of 3\" core transparent tape refill roll included are more cost-effective.\n\nSet next to Eaasty Floral Stapler and Tape Dispenser Set for Women, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Desktop tape dispenser size",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nnP+icv2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5BGLSLR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5BGLSLR",
     "description": "Eaasty Floral Stapler and Tape Dispenser Set for Women is the priciest pick in this lineup.\n\nSet next to BOMEI PACK Desktop Tape Dispenser (Fits 1\" & 3\" Core) with Transparent Tape, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Complete desk supplies set",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IpdtSZ6UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YLCM7PD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YLCM7PD",
     "description": "Desktop Tape Dispenser Heavy Duty Desk Accessories Floral Office Tape Dispensers is a strong alternative worth comparing directly against the top pick. Heavy duty (180g): they are usually designed with intuitive one-handed operation mechanism, users can easily complete the tape cutting action, without complex operation steps, improve work efficiency. The comfortable design makes the user less likely to feel tired during frequent cutting operations, while saving the trouble of finding break points and pulling the tape.\n\nAgainst BOMEI PACK Desktop Tape Dispenser (Fits 1\" & 3\" Core) with Transparent Tape, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Heavy duty (180g): they are usually designed with intuitive one-handed operation mechanism",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/2174u6P7NCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2ZS1W32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2ZS1W32",
     "description": "Scotch Tape Dispenser is a strong alternative worth comparing directly against the top pick. Ideal choice for easy, one-handed dispensing when you need it. A reliable, classic design from scotch brand for your home, office or school.\n\nSet next to BOMEI PACK Desktop Tape Dispenser (Fits 1\" & 3\" Core) with Transparent Tape, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Ideal choice for easy",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is the most affordable pick here that still clears the capability floor for this category. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nHeld up against BOMEI PACK Desktop Tape Dispenser (Fits 1\" & 3\" Core) with Transparent Tape, both cover the basics equally well, what actually separates them is replaceable core hub holds up to 1 in.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Classic tape dispenser",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LP+3ckPAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z7NRTXV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z7NRTXV",
     "description": "IHOMECOOKER Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) is a strong alternative worth comparing directly against the top pick. It can be used to cut most tape andheat resistant tape. The tape can be cut quickly and cleanly.\n\nAgainst BOMEI PACK Desktop Tape Dispenser (Fits 1\" & 3\" Core) with Transparent Tape, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Non-skid pad& enough weight",

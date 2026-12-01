@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kYaBB0wQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TBZ6CY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TBZ6CY4",
     "description": "Frifreego Automatic Tape Dispenser is our overall pick in this lineup. 5mm, and width is within 6-60mm. For ribbon cutting--- please note that since the ribbon is not sticky, it may cause the machine to be insensitive during use.\n\nAgainst Ribbon Cutting Machine, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Automatic tape dispenser is suitable for cutting tapes",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ACD81ToqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSKTNTXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSKTNTXC",
     "description": "Ribbon Cutting Machine is a strong alternative worth comparing directly against the top pick. This machine holds two rolls of tape simultaneously, allowing multiple users to work at the same time. Save up to six different length presets with the smart memory function for quick and accurate cutting during repetitive tasks.\n\nSet next to Frifreego Automatic Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Efficient operation",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4161+6iWBBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KXM5STN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KXM5STN",
     "description": "Frifreego Automatic Tape Dispenser Electric Tape Cutter is a strong alternative worth comparing directly against the top pick. The electric tape dispenser is suitable for various tapes with no protective film: scotch tape, kraft paper tape, fiber tape, warning tape and etc. This tape dispenser is designed to cut tapes, but there are more and more customers use it to help cut thin ribbons.\n\nAgainst Frifreego Automatic Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Electric tape dispenser is suitable for various tapes with no protective film: scotch tape",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LLQYI5PmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F295DGK3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F295DGK3",
     "description": "Automatic Ribbon Cutting Machine is a strong alternative worth comparing directly against the top pick. Designed to cut two different types of tape simultaneously, it supports widths from 6mm to 60mm and lengths from 5mm to 999mm, making it versatile for multiple applications. 85 pounds, this automatic tape dispenser is easy to carry and ideal for diverse packaging needs.\n\nActivate lcon mode for continuous cutting with the press of a button, a detail worth checking closely before choosing between this and Frifreego Automatic Tape Dispenser.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Dual tape capability",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nUFod+kRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFC8XFMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFC8XFMS",
     "description": "VEVOR Electric Tape Dispenser is a strong alternative worth comparing directly against the top pick. This electric tape dispenser cuts two tapes or ribbons at the same time, doubling your output in one pass. 3 in) using the intuitive +/- buttons.\n\nFrifreego Automatic Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "2X output, dual-tape simultaneous cutting",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mlwqmZzgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWF31RBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWF31RBD",
     "description": "BriSunshine Automatic Tape Dispenser Cutter is the top-tier pick in this comparison. Once the length of tape is set, there is no need to set it again after power off and restart. You can select automatic or manual mode by on/off setting at the tape cutting exit before operation according to your needs (on is for automatic mode), fits for personal use or large demands on packaging industry.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Intelligent electrical tape dispenser",

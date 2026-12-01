@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pGoqzlnHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014EKQ5AA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014EKQ5AA",
     "description": "This listing includes two complete 6-outlet power strips rather than one, a genuine value proposition for anyone outfitting two separate work areas or wanting a spare unit, at roughly $7 per strip when split across the pair. Each strip offers 200 joules of 3-line surge protection with a red LED indicator confirming active protection, plus a 15 amp circuit breaker for added safety.\n\nIts 15 amp, 125 volt, 1875 watt rating covers typical household electronics, and the back keyhole wall-mount option keeps cords tidy in a fixed location, though the short 2-foot cord limits placement flexibility compared to longer-corded alternatives.\n\nBest for buyers who want two complete surge-protected strips for less than the price of buying two single units elsewhere.",
     "specs": [
       "6 outlets, 200J surge protection, 2-pack",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419wfBM0uWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MTBCXWX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MTBCXWX",
     "description": "This strip's 1680 joule surge protection rating is meaningfully higher than the 200 joule rating on the Amazon Basics 2-pack, with a response speed under 1 nanosecond that the listing specifically states outperforms a single MOV surge protector circuit. 4A each and the USB-C port delivers up to 3A, enough to fast-charge most phones and tablets.\n\nIts 6-foot flat plug cord includes reusable cable ties to keep unused cord organized, and the mounting hole on the back allows secure wall, floor, or under-counter installation, backed by a 30-day return and 12-month warranty.\n\nBest for buyers who want meaningfully higher joule protection than the most basic strips in this comparison.",
     "specs": [
       "6 outlets, 1680J surge protection",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21HCB-DymBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ1SWDNB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ1SWDNB",
     "description": "This strip's 3-side design makes it only about a third the size and mass of a traditional linear power strip, a genuine space-saving advantage for travel or a cramped dorm desk. 27 inch flat plug fits flush against the wall and hides behind furniture, and the 9-in-1 layout provides 6 outlets plus 2 USB-An and 1 USB-C port for charging up to 9 devices simultaneously.\n\nIts built-in circuit breaker cuts power when the rated load is exceeded, preventing overcurrent and overheating, and two mounting holes on the back let you install it on a wall if a fixed location is preferred.\n\nBest for buyers who want the most compact, travel-friendly design without sacrificing outlet and USB count.",
     "specs": [
       "6 outlets, 2 USB-A, 1 USB-C, 3-side compact design",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fQ7Cc85sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PDLBFKY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PDLBFKY",
     "description": "At under $10, this strip offers the most total outlets in this comparison at 8 AC outlets plus 4 USB ports, powering up to 12 devices simultaneously, and its 3-side design keeps plugs from covering adjacent outlets. 5-inch spacing found on many competitors, easing use with bulky adapters.\n\nIts ETL certification confirms independent safety testing covering overload, short-circuit, over-current, over-voltage, and overheating protection, with a minimum 900 joule energy-absorbing capacity, and the 45-degree flat plug design fits tight spaces behind furniture.\n\nBest for buyers who want the most total outlets and widest spacing at the lowest price in this comparison.",
     "specs": [
       "8 outlets, 4 USB ports, 900J surge protection",

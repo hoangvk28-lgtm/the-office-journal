@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ugbZJdfzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTKJFRDV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTKJFRDV",
     "description": "5-inch Prime Gaming Monitor up to 240Hz 1080p R1500 1ms is our overall pick in this lineup. Specific uses for product - gaming. 1Ms response time: colors fade and illuminate instantly with a 1ms response time, eliminating ghosting and piecing together precise imagery during action-packed scenes and gaming.\n\nSet next to SANSUI 24 Inch 180Hz Gaming Computer Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "240Hz refresh rate: stay above the pack with 240hz",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GU2Aif7aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9TK1RFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9TK1RFC",
     "description": "SANSUI 24 Inch 180Hz Gaming Computer Monitor is a strong alternative worth comparing directly against the top pick. Sansui 24 inch 180hz refresh rate fhd 1080p gaming monitor. Smooth gaming - 180hz & 1ms mprt response time, freesync technology; crosshair /timer /rts /fps /racing game assistants.\n\n5-inch Prime Gaming Monitor up to 240Hz 1080p R1500 1ms, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Sansui 24 inch 180hz refresh rate fhd 1080p gaming monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tsQYH96HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCPGQ8BY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCPGQ8BY",
     "description": "Sceptre Curved 24-inch Gaming Monitor 1ms 100Hz 1500R DisplayPort HDMI X2 is a strong alternative worth comparing directly against the top pick. Seamlessly link your devices to our two HDMI ports and one displayport providing up to 100hz refresh rate, ensuring not only versatile connectivity but also a buttery-smooth visual experience for both work and play. Elevate your gaming prowess with a lightning-fast 1ms br (blur reduction) and a silky-smooth 100hz refresh rate.\n\n5-inch Prime Gaming Monitor up to 240Hz 1080p R1500 1ms.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Seamless connectivity & performance",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q0yfVIZgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6",
     "description": "Sceptre New 22-Inch Gaming Monitor is a low-cost pick that doesn't skip the essentials. Protect your eyes and enhance your comfort with blue-light shift technology. Our sleek minimal bezel design ensures undivided attention.\n\n5-inch Prime Gaming Monitor up to 240Hz 1080p R1500 1ms, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Integrated speakers",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41curYKjAHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JM3NQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JM3NQG",
     "description": "Sceptre Curved 27-inch Prime Gaming Monitor 1500R 100Hz HDMI X2 DisplayPort 1ms is a strong alternative worth comparing directly against the top pick. With a vesa wall mount pattern, you have the flexibility to choose the well suited viewing angle for your monitor, tidy up cable clutter, and reclaim precious desk space in both your gaming and work setups. Experience enriched gaming with sceptre's custom display settings tailored for gamers.\n\n5-inch Prime Gaming Monitor up to 240Hz 1080p R1500 1ms is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Enhanced gaming experience",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qY+4ZLC9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KXSR99Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KXSR99Y",
     "description": "Sceptre Curved 24-inch Gaming Monitor 1080p R1500 98% SRGB HDMI x2 VGA Build-in is a strong alternative worth comparing directly against the top pick. 1800R curve monitor the curved display delivers a revolutionary visual experience with a leading 1800r screen curvature as the images appear to wrap around you for an in depth, immersive experience. HDMI, vga & PC audio in ports.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "1800R curve monitor the curved display delivers a revolutionary",

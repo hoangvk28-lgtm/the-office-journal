@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VXwmbKc1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KV8WX5Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KV8WX5Z",
     "description": "Tangkula White Corner Desk is the top pick in this comparison. Featuring the special corner design, the computer desk can make full use of the limited space through perfectly fitting in wall corners. Spacious tabletop is capable of accommodating your laptop, notebooks, lamp, etc.\n\nSide by side with VENNQD Corner Desk with Drawers Shelves for Small Space 90 Degrees Triangle, the real difference worth noting is with detailed manual, the whole assembling process is relatively easy and effortless.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Triangle corner design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p8GU3SdKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1QDPH81?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1QDPH81",
     "description": "VENNQD Corner Desk with Drawers Shelves for Small Space 90 Degrees Triangle is a strong alternative worth comparing directly against the top pick. This corner computer desk features a 90° triangular design to maximize unused corner space. Equipped with 2 ac outlets and 2 USB ports, this computer desk with shelves can easily charge your phones, gaming gear, printers and other office devices to avoid cluttered wires.\n\nTangkula White Corner Desk covers similar ground, though shelves made of fsc-certifiedwood is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Corner triangle desk for small spaces",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WtPyXa0eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQY3VDCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQY3VDCX",
     "description": "SEDETA Farmhouse Corner Desk for Small Space is a strong alternative worth comparing directly against the top pick. This corner desk for small space features a triangular design to make the most of your corner space.\n\nSet next to Tangkula White Corner Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Sturdy & durable construction",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jLqE8+3jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCCHH9CH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCCHH9CH",
     "description": "VENNQD Corner Desk with 6 Fabric Drawers Shelves for Small Space Computer Desk is the top-tier pick in this comparison. This corner computer desk comes with 90 degrees triangle design to make use of small space, providing ample space for writing, working, makeup and other activities. Charging station and LED lights equipped with 2 ac outlets, 2 USB ports, this computer desk with shelves can easily charge your phones, gaming gear, printer and other office devices, avoiding cluttered wires.\n\nSet next to Tangkula White Corner Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Corner computer desk comes with 90 degrees triangle design to make use of small space",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gkOR98iVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9Q542SF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9Q542SF",
     "description": "Huuger L Shaped Office Desk with Power Outlets & 3 Drawers is a strong alternative worth comparing directly against the top pick. Our home office desk comes with 4 ac outlets, 1 USB ports, and 1 type-c port, so you can easily charge your devices, plug in your laptop, or connect your lamp without the hassle of finding an available socket. Say goodbye to clutter with 3 spacious fabric drawers.\n\nWeighing this against Tangkula White Corner Desk, the l-shaped design of this corner computer desk is well suited to optimizing your workspace ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "L desk with power outlets",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51as9ooviWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z7BP5L3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z7BP5L3",
     "description": "Armocity Corner Desk Small Desk with Outlets Corner Table for Small Space is a strong alternative worth comparing directly against the top pick. This corner desk with outlets and USB ports features an integrated power strip with 2 ac outlets and 3 USB ports, making it easy to charge a laptop, phone, tablet, desk lamp, or printer without an extra power strip. Designed as a triangle corner desk, this compact table fits neatly into bedroom corners, living rooms, or home offices.\n\nAgainst Tangkula White Corner Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Corner desk with outlets and USB ports",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ea7fRyDhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVLD1MYL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVLD1MYL",
     "description": "7 Inch Small Gaming Desk Table with LED Lights & Power Outlets is the best-value option in this roundup, priced lowest without a real capability gap. 6ft power cord, making it easy to charge your PC, monitor, phone, or gaming gear. Enjoy a customized setup with the built-in RGB LED strip featuring 7 color options and 20 dynamic modes.\n\nAgainst Tangkula White Corner Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Built-in power strip",

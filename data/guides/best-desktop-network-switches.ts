@@ -105,7 +105,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EjVOSYMLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A128S24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A128S24",
     "description": "1p/DSCP QoS and IGMP Snooping baked in even though the switch itself is otherwise unmanaged, useful for prioritizing video or voice traffic without a management interface.\n\nIt ships with a 3-year warranty and free technical support, and its metal casing supports both desktop and wall-mount placement. 3X flow control keeps data transfer reliable even on a saturated small network.",
     "specs": [
       "5 Gigabit ports, QoS + IGMP snooping",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JUxKEND6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S98YLHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S98YLHM",
     "description": "3az energy efficiency as the rest of the GS line, just scaled down to the smallest practical port count.\n\nIt's true zero-configuration hardware with no software or web interface, aimed at buyers who just need to split one Ethernet drop into several without any setup step at all.",
     "specs": [
       "5 Gigabit ports, fanless",
@@ -159,7 +159,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vqMB5haFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A121WN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A121WN6",
     "description": "TP-Link's TL-SG108 is an 8-port fanless Gigabit switch in a sturdy shielded-port metal case, backed by TP-Link's live 24x7 technical support line, a differentiator most budget unmanaged switches skip entirely.\n\nIt is a pure Layer 1 unmanaged switch with no software or app to configure. The metal housing and shielded ports are built for the kind of daily plug/unplug abuse a desk or closet switch takes over years of use.",
     "specs": [
       "8 Gigabit ports, shielded metal housing",
@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21-Yq6W1ekL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0863M7C1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0863M7C1L",
     "description": "8-ounce switch built purely to split one Ethernet drop into four output ports plus an uplink, with none of the QoS extras of the SG-series.\n\nIt's the cheapest way into TP-Link's Gigabit lineup and small enough to tuck completely out of sight behind a desk or monitor, trading features for size and price.",
     "specs": [
       "5 ports (1 uplink + 4 output)",
@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3170T4eTHNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMXXPTVH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMXXPTVH",
     "description": "5G switch mirrors the TL-SG108S-M2's Cat5e-compatible multi-gig upgrade path in a smaller form factor, delivering 25Gbps of switching capacity across 5 ports.",
     "specs": [
       "5x 2.5G ports, 25Gbps capacity",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311mv6y46wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y",
     "description": "5G speeds so it drops right into a mixed-speed network without configuration.\n\n5G upgrade works over existing Cat5e cabling, no need to rewire to Cat6 first, which meaningfully lowers the real cost of a multi-gig upgrade for LAN parties, home offices, or small studios.",
     "specs": [
       "8x 2.5G ports, 40Gbps capacity",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kV5XNYXoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PFYM5MZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PFYM5MZ",
     "description": "The GS308 packs 8 auto-negotiating Gigabit ports into a fanless metal case that supports desktop or wall mounting. Auto-MDI/MDIX detection means any standard Cat5e or Cat6 cable works without crossover cables.\n\n3az Energy Efficient Ethernet cuts idle-port power draw without touching throughput. There is no web interface at all here, this is a true plug-and-play unmanaged switch with zero configuration options.",
     "specs": [
       "8 Gigabit ports, fanless metal housing",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kx+YQoVLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F",
     "description": "TP-Link's TL-SG1005P delivers 4 PoE+ ports at up to 30W each with a 65W total budget alongside 1 non-PoE Gigabit port, plus Port-based QoS and IGMP Snooping for prioritizing camera or VoIP traffic.\n\nThe metal shielded-port case is built for the same desktop or wall-mount flexibility as TP-Link's non-PoE models, and it carries the identical 3-year warranty and free technical support.",
     "specs": [
       "4x PoE+ ports @65W total, 1 uplink",

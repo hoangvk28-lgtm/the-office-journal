@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ssl0PqqLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073ZJ1K8G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073ZJ1K8G",
     "description": "6\" IPS 4K 60Hz Portable Gaming Monitor for PS5 is our overall pick in this lineup. Seamlessly matching p5's shape and aesthetic, could be closed like a laptop when not in use.\n\n5mm audio jacks, a detail worth checking closely before choosing between this and ASUS TUF Gaming VG27UQ1A 27 Inch 4K 160Hz G-SYNC Gaming Monitor.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "HDR and 4K",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4172aUcZvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2",
     "description": "ASUS TUF Gaming VG27UQ1A 27 Inch 4K 160Hz G-SYNC Gaming Monitor is the premium option here, positioned above the rest on price. Features 3840 x 2160 resolution gaming monitor with ultra-fast 160hz refresh rate designed for professional gamers and immersive gameplay. Elmb sync technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\n6\" IPS 4K 60Hz Portable Gaming Monitor for PS5 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Features 3840 x 2160 resolution gaming monitor with ultra-fast",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eppiVRT-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB",
     "description": "CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 4K curved monitor: this 32inch 4K uhd curved monitor with 3840×2160 resolution and 1500r curvature delivers sharp detail and a wider, more immersive field of view. Enjoy fluid visuals with a 160hz refresh rate that helps reduce blur and input lag during fast movement.\n\n6\" IPS 4K 60Hz Portable Gaming Monitor for PS5, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4K curved monitor",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51W-Il5dVAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNMYLGR2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNMYLGR2",
     "description": "Z-Edge 27-inch 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Ultimately clear 4K uhd gaming monitor: with its breathtaking 3840*2160 resolution, this 27-inch monitor delivers astonishingly sharp and lifelike images, allowing you to enjoy flawless details in every frame. 120Hz refresh rate: paired with a blazing-fast 120hz refresh rate and ultra-responsive 1ms response time, it ensures fluid motion and lightning-quick reactions.\n\n6\" IPS 4K 60Hz Portable Gaming Monitor for PS5, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ultimately clear 4K uhd gaming monitor",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\n6\" IPS 4K 60Hz Portable Gaming Monitor for PS5.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XipXi0csL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXYGQD64?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXYGQD64",
     "description": "Amzfast 32\" 4K 120Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Amzfast 32 inch 4K 120hz curved monitor with 3840x2160p resolution is perfectly tailored for ps5 and xbox, an ideal pick for console gaming. Adaptive sync to eliminate lag and motion blur.\n\n6\" IPS 4K 60Hz Portable Gaming Monitor for PS5, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Amzfast 32 inch 4K 120hz curved monitor with 3840x2160p",

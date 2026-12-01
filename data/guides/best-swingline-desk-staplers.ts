@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e-T-f1TGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HUQZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HUQZ6",
     "description": "Swingline Stapler is the top pick in this comparison. Bold rio red stapler with all-metal construction is designed for durability. The 747 stapler is intended for desktop use.\n\nThe gap between this and Swingline Stapler Value Pack isn't in the essentials, it shows up in unlatch the stapler and you're ready.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Bold rio red stapler with all-metal construction is designed for durability",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nj1G-zcaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IFKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IFKW",
     "description": "Swingline Stapler Value Pack is the best-value option in this roundup, priced lowest without a real capability gap. Crafted with a modern look and feel, this easy-to-use stapler consistently delivers high quality stapling. Convenient package covers all of your stapling essentials.\n\nF, which is the main thing that distinguishes this pick from Swingline Stapler.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Crafted with a modern look and feel",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VIyxYoouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IFKT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IFKT",
     "description": "Swingline Commercial Stapler is a strong alternative worth comparing directly against the top pick. Sturdy stapler with all-metal construction is designed for durability. The stapler is designed for desktop use.\n\nSwingline Stapler is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Sturdy stapler with all-metal construction is designed for durability",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315CTpdMxnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HUQ9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HUQ9M",
     "description": "Swingline 747 Classic Stapler is the top-tier pick in this comparison. A performance driven stapling mechanism and inner rail always delivers jam-resistant, accurate stapling. This all-metal stapler is made for even your biggest jobs.\n\nF, which is the main thing that distinguishes this pick from Swingline Stapler.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Performance driven stapling mechanism and inner rail always delivers jam-resistant",

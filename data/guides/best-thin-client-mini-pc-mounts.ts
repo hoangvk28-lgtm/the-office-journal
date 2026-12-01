@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nWvL8pqlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG",
     "description": "55 inch adjustable depth matches the compact chassis common to enterprise thin-client hardware. It supports up to 11 lbs on its own, well above what most thin clients weigh.\n\nExplicitly branded for thin-client use. On price, it's actually priced above VIVO Adjustable Thin Client Mini PC Mount Bracket, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Each unit requires separate purchase for a multi-desk deployment.",
     "specs": [
       "0.65\" to 2.55\" adjustable depth",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/419hWbxp-bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q",
     "description": "Also branded with \"thin client\" in its title, this VIVO bracket lists a documented 3-year manufacturer warranty, valuable for a bulk deployment where individual units will fail over years of service and IT staff want a predictable replacement policy. 1 cm of adjustable width.\n\nOn the other side, Open frame trades some device concealment for airflow.",
     "specs": [
       "1.8cm to 7.1cm adjustable width",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31kNvSkfybL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2PTMHDD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2PTMHDD",
     "description": "Also explicitly thin-client branded, this bracket's open-frame design specifically calls out reduced thermal throttling risk, relevant for thin clients running continuously through an office workday. 7 inch width range covers the compact chassis most thin clients use.\n\nOn the other side, No wall anchor hardware included.",
     "specs": [
       "0.6\" to 2.7\" adjustable width",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41PIBhYD0hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB2CPVRC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB2CPVRC",
     "description": "Lenovo ThinkCentre Tiny desktops are a common thin-client-adjacent enterprise device, and this mount is purpose-built for that exact chassis with specific model numbers named in its listing (M700, M710Q, M715q, M720Q, M900, M910Q, and more). This is the pick to standardize on if your fleet is Lenovo ThinkCentre.\n\nThe real tradeoff against that pick: Only fits the named ThinkCentre models, not other brands.\n\nOn the other side, No documented load rating in the listing.",
     "specs": [
       "Purpose-built for Lenovo ThinkCentre Tiny models",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41X2PrniDzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9SVTQHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9SVTQHG",
     "description": "2 inch chassis size, with a long list of named-compatible OptiPlex model numbers in its listing. If your fleet is Dell OptiPlex Micro specifically, this is a more precise fit than a generic bracket.\n\nOn the other side, No documented load rating in the listing.",
     "specs": [
       "Purpose-built for Dell OptiPlex Micro 1.4\"x7\"x7.2\" chassis",

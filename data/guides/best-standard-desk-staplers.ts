@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JDDoSZQiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC5GJKM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC5GJKM1",
     "description": "Metal Stapler Heavy Duty 50 Sheet Capacity with 1750 Staples and Staple Remover is our overall pick in this lineup. Our stapler heavy duty with metal structure ensures high quality no-jam stapling and long term use. Package includs a metal stapler, a staple remover, a box of 1,250 standard 1/4\" staples and a box of 500 5/16\" staples.\n\nOur stapler can hold a full strip of 210 standard staples, which is the main thing that distinguishes this pick from Marsrock Heavy Duty Stapler for Desk with 40-50 Sheet.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Durable metal stapler",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wr6NWHKAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKMFC4RS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKMFC4RS",
     "description": "Marsrock Heavy Duty Stapler for Desk with 40-50 Sheet is a strong alternative worth comparing directly against the top pick. 80% Less effort: this heavy duty stapler features a dual-lever design that lets you staple up to 40 to 50 sheets with just 1 finger, twice the capacity of standard staplers, while reducing effort by up to 80%. Say goodbye to paper jams with this cute stapler, an all-metal and heavy-duty stapler design built for durability and long-lasting performance.\n\nMetal Stapler Heavy Duty 50 Sheet Capacity with 1750 Staples and Staple Remover lands in a similar spot overall, but the deciding factor between the two is sleek and professional design, seamlessly fitting into any modern office environment.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "80% Less effort",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316Vv15egcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2B5D5T1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2B5D5T1",
     "description": "Swingline Stapler is a strong alternative worth comparing directly against the top pick. Crafted with a modern look and feel, this easy-to-use stapler consistently delivers high quality stapling. Ideal for use on a desk or any flat surface.\n\nF is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Crafted with a modern look and feel",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414pREt40NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B",
     "description": ", Easy one finger stapling with lever action, free of effort.\n\nMetal Stapler Heavy Duty 50 Sheet Capacity with 1750 Staples and Staple Remover covers similar ground, though, 2X more than standard staplers, well suited to desktop use at work office, home, or in the classroom is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Jam resistant",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zFTU9QpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1",
     "description": "Bostitch Office Stapler is the most affordable pick here that still clears the capability floor for this category. Staple together papers with the bostitch office no-jam premium desktop stapler. No-jam technology for smooth stapling.\n\nThe gap between this and Metal Stapler Heavy Duty 50 Sheet Capacity with 1750 Staples and Staple Remover isn't in the essentials, it shows up in opens for bulletin board tacking.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Staple together papers with the bostitch office no-jam premium desktop stapler",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nj1G-zcaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IFKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IFKW",
     "description": "Swingline Stapler Value Pack is a strong alternative worth comparing directly against the top pick. Convenient package covers all of your stapling essentials. With built-in antimicrobial protection, this bacteria-resistant stapler is ideal for shared work spaces.\n\nWeighing this against Metal Stapler Heavy Duty 50 Sheet Capacity with 1750 Staples and Staple Remover, swingline stands behind this high-quality stapler and staple remover with a limited 1-year warranty ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Convenient package covers all of your stapling essentials",

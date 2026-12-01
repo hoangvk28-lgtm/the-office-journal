@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519NBoOVxPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ8HZ7N5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ8HZ7N5",
     "description": "Mini Projector for iPhone is the top pick in this comparison. This mini projector for iphone features a semi-enclosed optical engine for stable performance, efficient cooling, and dust resistance. Easily works with popular tv sticks such as fire tv stick and chromecast (not included), giving you access to massive streaming libraries.\n\n3 lb, making it easy to carry anywhere is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Premium image quality & high performance",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XITkJM-BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ",
     "description": "4 is a strong alternative worth comparing directly against the top pick. 2ft distance for a 80\" screen. Enhanced clarity and brightness: with 200 ANSI and an 2000:1 contrast ratio, this projector provides sufficient brightness for casual movie watching, kids' shows, or gaming.\n\nWeighing this against Mini Projector for iPhone, this mini proyector offers flexibility with ceiling mounting, table placement, tripod installation, or 180-degree rotation ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "For the best viewing experience, we recommend",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W4dks6O+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGQRGQLX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGQRGQLX",
     "description": "ELEPHAS Smart 4K Projector with WiFi and Bluetooth for Indoor Outdoor is a strong alternative worth comparing directly against the top pick. 2m+ content built-in ditch the stick and complex wiring. 0, we've stripped away the lag for a truly fluid experience.\n\nMini Projector for iPhone lands in a similar spot overall, but the deciding factor between the two is cinema-grade visuals, high brightness meets 98% ntsc color don't let daylight stop the show.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Smarter all-in-one system, live tv & 1.2m+",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6",
     "description": "YGSKK Mini Projector with Wifi and Bluetooth is a strong alternative worth comparing directly against the top pick. This is a projector for iphone. Ygskk projector for bedroom is equipped with three interfaces: HDMI, USB and audio (with an HDMI cable included).\n\nThis is a model featuring electric focusing function portable projector, its operation is more convenient than other manual focusing functions on the market, a detail worth checking closely before choosing between this and Mini Projector for iPhone.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Projector with wi-fi and bluetooth is equipped",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Bs02APtbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFQRFRJL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFQRFRJL",
     "description": "4K Projector with WiFi and Bluetooth for Home Cinema is the priciest pick in this lineup. Experience peak visual quality with elephas’ latest advanced WiFi projector. Elephas projector has a built-in \"app store\", allowing you to easily download your favorite applications.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Experience peak visual quality with elephas’ latest",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hrM08agnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGH9DJ9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGH9DJ9Q",
     "description": "Mini Projector, Portable Projector with Wifi and Bluetooth, Built in Apps is a strong alternative worth comparing directly against the top pick. 4g + 5g ensures fast and stable wireless streaming. Supports 4K video playback via USB drive for smooth viewing.\n\nWeighing this against Mini Projector for iPhone, activate the dynamic starry sky mode with one-touch control on the remote ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Built-in WiFi & bluetooth projector with apps",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HgmjFmx2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G48SGLRZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G48SGLRZ",
     "description": "Mini Projector with Wifi and Bluetooth is the most affordable pick here that still clears the capability floor for this category. It starts with the powerful allwinner h726 chip and pure android 14 for wireless freedom and direct access to hulu, youtube and more with no extra sticks. 9:1 ultra-short throw mini projector is made for bedrooms and small living rooms.\n\nMini Projector for iPhone covers similar ground, though sharp enough for streaming is what tips the choice one way or the other.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Your plug-and-play smart cinema",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51I8uy-U8bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFTSPTG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFTSPTG",
     "description": "White Smart Mini Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. 69 inches) and easily fits into a handbag. One touch is right, own your view - the smart projector with ai autofocus, 3 seconds to capture the best focus, clear picture without waiting, free placement without entanglement.\n\n2 high-speed bluetooth, the xuanpad projector with bluetooth and WiFi delivers zero-lag, high-fidelity audio sync.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Exciting moments begin - the xuanpad mini",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xEl50tE2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYJC3695?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYJC3695",
     "description": "Sticky Note Organizer with 2 Pads is the strongest all-around choice here. Holds up to 100 sheets of 3x3\" sticky notes to prevent messy stacks. Secure design keeps even the final note firmly in place, ensuring no wasted paper and easy access to every sheet, save long-term usage costs.\n\nWeighing this against Note Toad - Desk Organizer & Note Holder, slide open the top, replace pads in seconds, and snap shut ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Keep desks tidy & efficient",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ti+8Zs8kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGFM7ZPN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGFM7ZPN",
     "description": "Note Toad - Desk Organizer & Note Holder is a strong alternative worth comparing directly against the top pick. Load a standard square sticky note block into the toad’s wide grin so blank sheets stay easy to reach for quick reminders, phone messages, appointments and daily priorities. Rest a pen securely across the top instead of letting it roll away, then use the separate upper slot to display one important note, appointment reminder, business card or favorite photo.\n\nSticky Note Organizer with 2 Pads is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Notes right in the mouth",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51C+sI0thTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B007JE45IS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B007JE45IS",
     "description": "Kikkerland Thought Cloud Sticky Notes (ST20) is a low-cost pick that doesn't skip the essentials. Great for leaving small notes or marking pages.\n\nSide by side with Sticky Note Organizer with 2 Pads, the real difference worth noting is each cloud is a unique shape and size.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Cloud shaped sticky notes",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415sncS6zVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBQ943WC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBQ943WC",
     "description": "WERJOURU 3x3 Inches Pop Up Sticky Note Dispenser is a strong alternative worth comparing directly against the top pick. 5 inches, designed specifically for 3x3 inch pop-up sticky notes and not suitable for regular sticky notes. This sticky note holder is suitable for various occasions, such as home, kitchen, office, library, and meetings, and is very suitable for recording appointments, to-do lists, etc.\n\nSide by side with Sticky Note Organizer with 2 Pads, the real difference worth noting is simply remove the lid of the sticky note holder and put the sticky note inside.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Suitable size",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317K6TXDxUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00I4HV3TS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00I4HV3TS",
     "description": "Post-it Note Dispenser is a strong alternative worth comparing directly against the top pick. This post-it note dispenser for pop-up post-it notes with a cat design comes with one pad 3 in x 3 in 45 sheets of post-it super sticky notes. Refilling your dispenser is a breeze with post-it pop-up notes, designed to pop up one at a time for quick and easy access.\n\nAgainst Sticky Note Organizer with 2 Pads, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Cute cat pop up sticky note dispenser",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zyo0igAcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1C8VTF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1C8VTF5",
     "description": "Pop up Sticky Note Dispenser, Rhinestone Self Sticky Note Holder, 3×3inches, Post is a strong alternative worth comparing directly against the top pick. 46 inches/ 105 x 103 x 37 mm, not too big or small, compatible with pop-up 3\"×3\" sticky note, post it note holder for desk. The base of our sticky note holder is white, which looks better than the previous black one and is very suitable for purple desktop decoration.\n\nThis post it note dispenser is suitable for purple desk decor and purple office supplies, which is the main thing that distinguishes this pick from Sticky Note Organizer with 2 Pads.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Size details",

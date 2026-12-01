@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41DYTURTAyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8HFLYTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8HFLYTN",
     "description": "The WAVLINK 12-in-1 is the value pick: DisplayLink output for three monitors at up to 4K 60Hz each, with 100W charging, HDMI and DisplayPort outputs, gigabit Ethernet and 5Gbps USB, listed for Dell, HP, Lenovo and MacBook laptops.\n\nIt costs about $117 at the time of writing, the least here. A DisplayLink driver is required on first setup.",
     "specs": [
       "Displays: 3 x 4K 60Hz (DisplayLink)",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31hyr0S1C9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7",
     "description": "The Anker Prime DL7400 is the premium DisplayLink option: triple 4K 60Hz output, up to 140W output, 14 ports and a built-in cooling fan for sustained use.\n\nAnker lists it for Windows laptops and requires the latest DisplayLink driver. It is the most expensive dock here at about $228 at the time of writing.",
     "specs": [
       "Displays: 3 x 4K 60Hz (DisplayLink)",
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41UFXtYm5ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FKTZLBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FKTZLBS",
     "description": "The Plugable UD-ULTCDL is the pick for a MacBook that needs three monitors: triple HDMI output using the DisplayLink driver on macOS, 100W charging, a 20W secondary USB-C port, gigabit Ethernet, an SD reader and four more USB ports.\n\nIt costs about $195 at the time of writing. The macOS DisplayLink app must be installed and allowed screen-recording permission, per DisplayLink's setup process.",
     "specs": [
       "Displays: 3 x HDMI (DisplayLink on Mac)",
@@ -125,7 +125,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31VkRux4RUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW",
     "description": "This Plugable dock drives three displays through USB-based video: one 4K at 30Hz and two at 1080p 60Hz, with 100W charging and six 5Gbps USB ports, listed for Windows, macOS and ChromeOS.\n\nThe 4K output runs at 30Hz, which feels less smooth for scrolling, and it costs about $160 at the time of writing.",
     "specs": [
       "Displays: 1 x 4K 30Hz + 2 x 1080p 60Hz",
@@ -154,7 +154,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is not a DisplayLink dock: it is a certified Thunderbolt 4 dock that uses the laptop's own graphics, so there is no driver and no DisplayLink compression. It supports dual 4K HDMI or a single 6K display, 100W charging, six USB ports, SD and Ethernet.\n\nIt can only drive as many displays as your laptop supports natively.",
     "specs": [
       "Thunderbolt 4 certified, native output",
@@ -183,7 +183,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21-k4dyJK1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7SFQM2Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7SFQM2Y",
     "description": "The Dell Pro Thunderbolt 4 Smart Dock (SD25TB4) is Dell's native alternative: certified Thunderbolt 4, up to four displays via two DisplayPort 1.4 and HDMI 2.1, 130W charging, 2.5GbE Ethernet and built-in Wi-Fi, validated for Dell Pro laptops.\n\nIt costs about $225 at the time of writing. Display count depends on the laptop.",
     "specs": [
       "Thunderbolt 4 certified, native output",
@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime 14-port is a middle ground: native dual 4K output without a DisplayLink driver, up to 160W total output, 10Gbps data, Ethernet and audio, for about $170 at the time of writing.\n\nLike any native dock, it relies on your laptop's display support.",
     "specs": [
       "Native dual 4K",

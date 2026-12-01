@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fZipzDhAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LJ66BW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LJ66BW",
     "description": "1 in work area, with automatic tool changing that swaps bits in about 10 seconds instead of stopping the job to swap manually. Auto probing and surface leveling calibrate the workpiece before each cut, which matters more than raw spindle speed on uneven stock.\n\n0002 in are real, documented figures rather than a vague accuracy claim. Makera's own CAM software runs on Mac and Windows, and the controller also works across IOS, Android, and Linux, with Fusion 360 and VCarve Pro support for anyone who outgrows the bundled app.",
     "specs": [
       "11.8 x 7.9 x 5.1 in work area, enclosed",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O57KT7Z8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC144Y7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC144Y7Q",
     "description": "9 in rotary work area for true simultaneous 4-axis machining, not just an indexed add-on. The same quick tool changer and auto probing carry over from the base Carvera Air.\n\n01mm, and the included PCB fabrication pack means it's ready for circuit board milling out of the box rather than needing a separate accessory order later.",
     "specs": [
       "4th axis: 3.6in dia x 7.9in rotary work area",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eu4kiynCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKSJJS34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKSJJS34",
     "description": "A reinforced hybrid spoilboard with a center aluminum support bar is the specific fix here for bed sag, a common failure point on cheaper 4040-class machines that lets cutting depth drift across a larger project. Dual 16mm steel tubes per axis plus lead-screw drives back that up with a rigid motion system.\n\nThe 435 x 400 x 80mm work area gives real room for signs and reliefs, and pre-assembled modules get it built in about 15 minutes. The Z-axis carriage supports both 65mm and 69mm spindle mounts, so upgrading later doesn't mean replacing the carriage.",
     "specs": [
       "435 x 400 x 80mm work area",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K0w8BPrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F18TC7QL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F18TC7QL",
     "description": "5mm deep into aluminum in a single pass, a specific capability figure rather than a vague metal-cutting claim. All-metal construction includes dual linear rails on X and 10mm/12mm polished rods on Z and Y.\n\nThe enclosed mold materials and reinforced X-axis backplate are built specifically for stability under that cutting load. A Φ65mm spindle holder plus Φ52mm adapter cover spindle and laser swaps, and it's also compatible with Φ69mm brackets for further upgrades.",
     "specs": [
       "710W spindle, 6500-30000 RPM, 7.3 Nm torque",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GKkLa3pqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZTYGGTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZTYGGTJ",
     "description": "An all-aluminum frame with a linear rail Z-axis is a meaningful step up in rigidity from the plain rod-and-bearing Z-axis common on entry routers at this price. The dust-resistant controller box keeps the emergency stop and home buttons accessible without extra debris exposure.\n\nTwo spindle clamps (52mm and 65mm) cover the stock 60W and optional 300W spindle, and pre-wired, pre-assembled main parts get it running in 10 to 15 minutes. 36 in work area is expandable with an optional Y-axis extension kit.",
     "specs": [
       "15.75 x 15.75 x 2.36in work area",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pCr4H7f0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLXMJF32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLXMJF32",
     "description": "This ships pre-assembled rather than as a kit, aimed specifically at getting a first-time buyer from unboxing to a first cut faster than a traditional CNC build. The enclosure pauses operation automatically when opened, a real safety interlock rather than just a dust cover.\n\nAuto Z-probing reads material thickness and sets tool height automatically, and a separate surface-mapping feature measures multiple points across the bed to compensate for height variation, useful specifically for PCB trace milling. 1mm, and control runs through the Genmitsu App, WiFi, PC software, or fully offline.",
     "specs": [
       "Pre-assembled, enclosed, ±0.1mm accuracy",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ApDnqgPNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZFD6SKP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZFD6SKP",
     "description": "Pre-assembled main parts, specifically the gantry frame and one-piece aluminum spoilboard, cut real setup time versus a full kit build, with SainSmart claiming under an hour from box to first cut. The accessory ecosystem is wide here, covering extension kits, a more powerful spindle, and offline control add-ons.\n\nIt engraves wood, plastic, acrylic, PVC, PCB, carbon fiber, and density board, plus soft metals like copper and aluminum, with the right bits. SainSmart's own Resource Center and support team back it if setup or software questions come up.",
     "specs": [
       "Pre-assembled gantry + spoilboard, sub-1hr setup",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DrHm4D5FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P6K9BL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P6K9BL3",
     "description": "A raised base is the specific fix here for the wobble common on flat-base 3018-class machines, paired with an upgraded assembly process that reduces setup complexity versus the original 3018. GRBL control keeps it open-source and community-supported, with Candle handling movement and G-code.\n\nThe 300 x 180 x 45mm working area is modest but useful for signs, small parts, and PCB prototypes. An included offline controller runs basic functions and compatible G-code files without a connected computer, useful for a workshop that doesn't want a laptop tied up.",
     "specs": [
       "300 x 180 x 45mm working area",

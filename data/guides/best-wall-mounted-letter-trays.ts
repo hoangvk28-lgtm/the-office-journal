@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5194cCwE2UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01NGYMZ6A?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01NGYMZ6A",
     "description": "EasyPAG Wall File Organizer is our overall pick in this lineup. Are you tired of adhesive organizers that constantly drop? How can you maximize your vertical space?\n\nHeld up against Marbrasse Wall File Holder 2-Tier Hanging Wall File Organizer, both cover the basics equally well, what actually separates them is worried about flimsy plastic or rusting metal?.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Secure mounting & no falling off",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lXFrrpWVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZTG5MVB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZTG5MVB",
     "description": "Marbrasse Wall File Holder 2-Tier Hanging Wall File Organizer is a strong alternative worth comparing directly against the top pick. The tray of this wall mail organizer is designed with grooves to make it easy for you to take and place items. This wall mounted file organizer comes with mounting screws, you only need to drill 2 holes to mount it to the wall.\n\nAgainst EasyPAG Wall File Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Humanized design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sloSSebeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008KGRI60?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008KGRI60",
     "description": "Officemate Letter-Size Wall File is a strong alternative worth comparing directly against the top pick. A wall-mounted file pocket moves paperwork off busy desktops and onto a nearby wall or partition, helping keep workspaces organized and clutter-free. Add more wall file pockets as storage needs grow, creating a customizable vertical filing system that expands without using extra desk or floor space.\n\nSet next to EasyPAG Wall File Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Keep mail and documents off the desk",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51g37Wkw2CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y67ZCJS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y67ZCJS",
     "description": "EASEPRES 5 Tier Mesh Wall File Organizer is a strong alternative worth comparing directly against the top pick. Elegant mesh metal construction with powder coat finish file pocket that take full advantage of your vertical space and keep your desk clean. 5 Pockets: the wall file organizer comes with mounting screws that can be easily mounted on the wall.\n\nEasyPAG Wall File Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Stable structure",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yG+edh2oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081PYZCFD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081PYZCFD",
     "description": "EasyPAG 5 Tier Wall File Holder is a strong alternative worth comparing directly against the top pick. 5 Vertically arranged pockets for letter-sized files, easy storage and organization files, a4 folders, and documents. Powder-coated metal mesh file organizer, anti-oxidation and anti-rust, providing a long-lasting solution for your office and home organization needs.\n\nHeld up against EasyPAG Wall File Organizer, both cover the basics equally well, what actually separates them is the office organizer can be mounted on the wall or standing on desk.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Wall file holder with bottom tray",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NkVGAeh+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPHW5L4R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPHW5L4R",
     "description": "5-Tier Wall File Organizer with 4 Pen Holders and R-Shaped Tray is a strong alternative worth comparing directly against the top pick. Supeasy wall-mounted file organizer features a sturdy r-shaped bottom tray for stability, wall mail organizer also suitable for tabletop use. Supeasy wall file organizer constructed from high-quality metal, this office wall organizer ensures long-lasting durability.\n\nEasyPAG Wall File Organizer covers similar ground, though effortlessly set up your wall office organizer with our user-friendly installation process is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Stable r-shaped base",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Ey75o-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6",
     "description": "Jackery Explorer 300 Portable Power Station, 292Wh is our overall pick in this lineup. 5 lbs, the explorer 300 delivers a robust 292wh capacity while remaining 17% lighter than the industry average. Versatile power for 6 devices: equipped with 2 ac outlets, a 100w USB-C pd port, 2 USB-a ports, and a 120w car port.\n\nSet next to BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "At only 7.5 lbs",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FO3FenTyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FDXDB3W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FDXDB3W",
     "description": "BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones is a strong alternative worth comparing directly against the top pick. With over 10 years of experience in solar power banks, blavor has already gained the favor and trust of millions of global users. Leading USB c input output tech and wireless: the latest upgrade includes a USB-C output with 20w fast charging capability, which can charge your iphone 15 to 65% in just 30 minutes, and zero damage to your devices.\n\nJackery Explorer 300 Portable Power Station, 292Wh covers similar ground, though the outer case is made of flame-retardant ABS and PC materials is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Brand-oriented and outdoor charger pro",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nkmLzgnOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQZKGGQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQZKGGQH",
     "description": "Portable Charger 56800mAh is a strong alternative worth comparing directly against the top pick. Built for extended use, this high-capacity power bank keeps your devices charged for days. This portable charger battery pack features 2 USB-an outputs and one two-way USB-C port, so you can charge up to 3 devices at once without waiting.\n\nJackery Explorer 300 Portable Power Station, 292Wh is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Built for extended use",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RqhJSR3sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR",
     "description": "6Wh LiFePO4 Battery 100W(200W Peak) Solar Power is a strong alternative worth comparing directly against the top pick.\n\nSide by side with Jackery Explorer 300 Portable Power Station, 292Wh, the real difference worth noting is 3500+ Life cycles (far exceeding standard batteries).\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Slim & pocketable",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hoLl4n1RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRSRFFZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRSRFFZR",
     "description": "ZZI Portable Charger Power Bank 60000mAh is a strong alternative worth comparing directly against the top pick. Huge capacity 60000mAh power bank: zzi portable charger features a new high-density polymer battery that provides 10 charges for iphone 15, freeing you from battery anxiety. 5W super fast charging & battery protection: the battery charger can charge your iphone 15 to 60% in just 30 minutes, 3 times faster than a standard portable phone charger.\n\nSet next to Jackery Explorer 300 Portable Power Station, 292Wh, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Huge capacity 60000mAh power bank: zzi portable charger",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gapbcAKVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJD7LCY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJD7LCY4",
     "description": "EnginStar Portable Power Station 300W 296Wh Solar Generator is a strong alternative worth comparing directly against the top pick. 3 Charging ways power supply: 1) the solar power generator can be charged with any compatible 12-25v solar panel (panel not included), built-in controller speeds up the battery recharge rate.\n\nAgainst Jackery Explorer 300 Portable Power Station, 292Wh, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Enginstar portable power station with ETL certification",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8",
     "description": "Anker SOLIX S2000 Portable Power Station is the priciest pick in this lineup. Up to 35-hour fridge backup: with 6w idle power draw and 10% higher efficiency, this power station runs 20% longer than other 2kwh systems, keeping your fridge powered for 35 hours. 10,000-Cycle lfp battery: powered by 314ah lfp cells, s2000 has a 15-year lifespan, equivalent to 10,000 charge cycles.\n\nAgainst Jackery Explorer 300 Portable Power Station, 292Wh, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Up to 35-hour fridge backup",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-cH+IrGmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4Z7VJ43?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4Z7VJ43",
     "description": "BLAVOR Solar Power Bank 20000mAh is a strong alternative worth comparing directly against the top pick. Simultaneously charge 6 devices: the blavor solar charger is your ultimate charging solution! Say goodbye to low battery anxiety!\n\nYour device's safety is our top priority, a detail worth checking closely before choosing between this and Jackery Explorer 300 Portable Power Station, 292Wh.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Simultaneously charge 6 devices",

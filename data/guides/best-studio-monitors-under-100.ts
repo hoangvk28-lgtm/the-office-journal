@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O1fry8OcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KXVYGSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KXVYGSF",
     "description": "5\" Wired Studio Monitors Pair is the top pick in this comparison. Latency free wired connection - engineered for zero-latency audio monitoring, these wired desktop speakers provide a pure, uninterrupted signal well suited to live streaming, gaming, podcasting, and studio work. Studio-grade sound - upgrade your built-in computer speakers with crystal-clear, bi-amplified power that delivers professional studio monitor quality directly to your desktop.\n\n5-inch kevlar woofers - designed for ultimate acoustic performance, the black kevlar low-frequency drivers provide a smooth, punchy bass response tailored for music production and recording.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Latency free wired connection - engineered for zero-latency audio",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fY2ymSB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C88ZB3D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C88ZB3D9",
     "description": "5 Powered Studio Monitors is a strong alternative worth comparing directly against the top pick. True studio sound for music production, gaming, movies, streaming, and everyday audio. 50 watts of built-in amplification drives clear, dynamic sound at any volume, powerful enough to fill the room, clean enough to hear every detail.\n\n5” woven-composite woofers deliver deeper, tighter bass while 1” silk-dome tweeters smooth out harshness for clear, balanced highs across the full range (80 hz, 20 khz).\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "True studio sound for music production, gaming, movies, streaming",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-+U7x65uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2F4T9RJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2F4T9RJ",
     "description": "5 Powered Studio Monitors (True studio sound for music) is a strong alternative worth comparing directly against the top pick. True studio sound for music production, gaming, movies, streaming, and everyday audio. 50 watts of built-in amplification drives clear, dynamic sound at any volume, powerful enough to fill the room, clean enough to hear every detail.\n\n5” woven-composite woofers deliver deeper, tighter bass while 1” silk-dome tweeters smooth out harshness for clear, balanced highs across the full range (80 hz, 20 khz).\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "True studio sound for music production, gaming, movies, streaming",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3180Q36LZLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZZ5ZZY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZZ5ZZY",
     "description": "5\" Creative Reference Powered Studio Monitors with Tone Knob and is the priciest pick in this lineup. 5 the best studio monitors, gaming speakers and party speakers, all wrapped into one. 5 to just about anything.\n\n5\" Wired Studio Monitors Pair, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: use the tone knob to shape the sound, starting with the transparent response you expect from studio monitors.\n\nGo with this pick if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Mackie cr3.5 creative reference powered studio monitors combine",

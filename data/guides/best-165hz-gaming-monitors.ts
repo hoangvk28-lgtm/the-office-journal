@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41x+SaEG-RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP7SV7XV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP7SV7XV",
     "description": "Amazon Basics 27 inch Gaming Monitor is our overall pick in this lineup. Remove protective film (with date code) from panel surface before use. 27-Inch ips digital monitor for gaming and entertainment.\n\nThe gap between this and Samsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor isn't in the essentials, it shows up in crystal clear 1080p high definition picture and graphics relay.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Remove protective film (with date code) from panel surface before use",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EkMWbwMtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLV9PML4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLV9PML4",
     "description": "Samsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor is the priciest pick in this lineup. 7 times the pixel density of full HD for incredibly detailed pinsharp images. Hdr10 provides brighter highlights and nuanced shadow for added depth - making every scene feel more vivid and realistic.\n\nThe gap between this and Amazon Basics 27 inch Gaming Monitor isn't in the essentials, it shows up in the 180hz refresh rate minimizes lag for gameplay with ultra-smooth action.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Qhd resolution (2560 x 1440) has 1.7 times",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QFLPlgKGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BCDD4KTK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BCDD4KTK",
     "description": "KOORUI 24 Inch Gaming Monitor is a strong alternative worth comparing directly against the top pick. The 180hz refresh rate and adaptive sync help reduce motion blur, tearing and stuttering during fps, racing and multiplayer games. The va panel delivers deeper blacks and stronger shadow detail with a 3000:1 contrast ratio.\n\nAgainst Amazon Basics 27 inch Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "180hz refresh rate and adaptive sync help reduce motion blur",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bJWmY458L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL",
     "description": "SANSUI 24 Inch Curved 160Hz Gaming Monitor, 1500R Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer. Up to 160hz refresh rate, mprt 1ms response time, freesync compatibility.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514LIlxwa5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5FQ6J4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5FQ6J4J",
     "description": "Sceptre 24-inch Prime Gaming Monitor DisplayPort x2 165Hz HDMI x2 165Hz is a strong alternative worth comparing directly against the top pick. Experience vibrant and true-to-life colors with 94% srgb color gamut performance, ensuring accurate and stunning visuals for all your creative and multimedia tasks. Seamlessly link your devices to our two HDMI ports and two displayport providing up to 165hz refresh rate, ensuring not only versatile connectivity but also a buttery-smooth visual experience for both work and play.\n\nAmazon Basics 27 inch Gaming Monitor covers similar ground, though protect your eyes and enhance your comfort with blue-light shift technology is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "True to life colors",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GU2Aif7aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9TK1RFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9TK1RFC",
     "description": "SANSUI 24 Inch 180Hz Gaming Computer Monitor is a strong alternative worth comparing directly against the top pick. Sansui 24 inch 180hz refresh rate fhd 1080p gaming monitor. Smooth gaming - 180hz & 1ms mprt response time, freesync technology; crosshair /timer /rts /fps /racing game assistants.\n\nSet next to Amazon Basics 27 inch Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Sansui 24 inch 180hz refresh rate fhd 1080p gaming monitor",

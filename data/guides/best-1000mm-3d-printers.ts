@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qiJCkf7GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF87BKPD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF87BKPD",
     "description": "QIDI MAX4 Combo 3D Printer is the top pick in this comparison. The max4 series does not come with the polar cooler.\n\nSet next to IXGNIJ 10pcs 1000mm T Slot 2020 Aluminum Extrusion European Standard Anodized, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Qidi max4 combo has a 390×390×340mm printing area",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41N0aQ92zOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PQPK379?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PQPK379",
     "description": "IXGNIJ 10pcs 1000mm T Slot 2020 Aluminum Extrusion European Standard Anodized is the most affordable pick here that still clears the capability floor for this category. High-strength european standard aluminum profile, the surface is anodized, making the surface smoother and cleaner. Automation equipment, professional 3D printers, workbenches, lasers, stands, furniture, etc.\n\nThe gap between this and QIDI MAX4 Combo 3D Printer isn't in the essentials, it shows up in 10Pcs per package, 20mm * 20mm *1000mm.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-strength european standard aluminum profile",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4180LQZaf1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGN9J44?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGN9J44",
     "description": "ANYCUBIC Kobra X Fast 3D Printer is a strong alternative worth comparing directly against the top pick. The kobra x arrives pre-assembled with a user-friendly modular design, allowing families to go from unboxing to the first print in 15 minutes. Native 4-color printing makes it easy to create colorful toys and holiday gifts.\n\nWeighing this against QIDI MAX4 Combo 3D Printer, technology minimizes filament waste and speeds up printing ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "15-Min setup & joy from the start",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gogMSnXRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGSQNF8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGSQNF8",
     "description": "Anycubic Kobra X Multicolor 3D Printer is a strong alternative worth comparing directly against the top pick. Why settle for one color when you can have multicolor? Stop wasting hours and filament on purging!\n\nAgainst QIDI MAX4 Combo 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Newest level - 19-color with 4 ace 2 pro",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NuOeL0pnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD7F2BH9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD7F2BH9",
     "description": "Creality Ender 3 V3 SE Beginner-Friendly 3D Printer with Auto Leveling is a strong alternative worth comparing directly against the top pick. 250Mm/s high-speed printing: print at speeds of up to 250mm/s with 2500mm/s2 acceleration, helping you complete prototypes, functional parts, and everyday projects more efficiently. Designed for a fast and straightforward setup, the ender 3 v3 se can be assembled in just a few simple steps.\n\nQIDI MAX4 Combo 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "250Mm/s high-speed printing: print at speeds of up to 250mm/s with 2500mm/s2 acceleration",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uQAqCvMNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMQW64Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMQW64Y",
     "description": "7in Large Printing Size FDM 3D Printer is a strong alternative worth comparing directly against the top pick. Enhance print quality with our silicon carbide lattice glass platform, ensuring uniform temperature for strong adhesion and preventing distortion.\n\nSide by side with QIDI MAX4 Combo 3D Printer, the real difference worth noting is the lk5 pro 3D printer, with its upgraded 32-bit mainboard, ensures improved print quality.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Stable triangular structure & higher precision",

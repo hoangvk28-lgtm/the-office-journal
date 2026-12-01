@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310OoVrsP4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM",
     "description": "This dock's detachable 2-in-1 design specifically lets a 6-in-1 portable hub snap off the 13-in-1 desktop docking station for on-the-go use, effectively replacing two separate devices for home office and mobile work without buying both. Its triple-display support connects up to 3 monitors via 2 HDMI ports and 1 DisplayPort, with resolution scaling from 4K@60Hz single display down to triple 1080p@60Hz.\n\nCompared to the HP and Lenovo picks below, this one's listing specifically confirms wide compatibility across Dell XPS, Lenovo ThinkPad, HP Spectre, and most Windows laptops with USB-C, directly addressing mixed-fleet compatibility concerns. Its 100W charging plus 10Gbps USB C data port and included 140W power adapter round out a complete, ready-to-use package.\n\nBest for buyers who want a detachable dock-plus-portable-hub combo with confirmed cross-brand laptop compatibility.",
     "specs": [
       "Detachable 13-in-1 dock + 6-in-1 portable hub",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rSOobJGTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DNL4C9J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DNL4C9J",
     "description": "This dock's listing specifically describes it as an IT manager's dream, with automatic critical firmware updates and support for traditional IT deployment tools including PXE boot, Wake-on-LAN, and MAC Address Pass Through. Its universal one-cable design supports both office-based and remote working scenarios with minimal setup friction for end users.\n\nCompared to the Anker pick above, this one's remote management capability lets IT administrators securely gather key information about the dock and its attached devices with minimal interruption to the user's actual workflow, an enterprise-focused feature set. Its blazing-fast data transfers and rapid USB-C notebook charging round out the core dock functionality.\n\nBest for buyers who specifically need enterprise IT fleet management features like automatic firmware updates and remote device information gathering.",
     "specs": [
       "PXE boot, Wake-on-LAN, MAC Address Pass Through support",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/215Ios+hXPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YYF6BH9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YYF6BH9",
     "description": "This dock's compact design is specifically built to fit into your workspace without adding unnecessary clutter, while still supporting both USB Type-C and USB Type-A host connections, giving genuine flexibility for connecting to either newer or slightly older laptop port types. Its dual-display capability through HDMI and DisplayPort simultaneously powers two external monitors from a single dock.\n\nCompared to the Anker and Lenovo picks above, this one's single-cable connect/disconnect design prioritizes quick, convenient docking for buyers who move their laptop frequently between a docked and undocked state throughout the day. Its Ethernet, HDMI, DisplayPort, USB-C, and four USB ports cover essential connectivity without excessive port count bloat.\n\nBest for buyers who want a compact, dual-interface (USB-C and USB-A) universal dock for quick daily docking and undocking.",
     "specs": [
       "USB-C and USB-A host compatibility",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-ovEq45xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JH1RWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JH1RWR",
     "description": "This dock's chassis specifically uses 66% Post-Consumer Recycled Content, described by Lenovo as the greenest dock in their current portfolio, a disclosed sustainability figure rather than vague eco-marketing language. Its always-on USB port delivers continuous power for charging mobile devices even when your laptop itself is disconnected from the dock.\n\nCompared to the pricier picks above, this one is the lowest price in this comparison by a significant margin while still supporting dual 4K displays and up to 100W Power Delivery, with an optional 135W charger available for even higher power needs. Its engineered universal compatibility specifically targets seamless operation across all USB-C laptops regardless of brand.\n\nBest for buyers who want dual 4K display support with a disclosed sustainability figure at the lowest price in this comparison.",
     "specs": [
       "Dual 4K displays via DP + HDMI",

@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "A one-piece wave keyboard that sidesteps the split-gap minimum-width question entirely since it's a single fixed frame, worth considering if a fully split keyboard's minimum gap has felt too wide for your shoulder width in the past.\n\nNo split-gap minimum width to worry about. On price, it comes in below Logitech Wave Keys Wireless Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Less ergonomic benefit than a true split for shoulder-width flexibility.",
     "specs": [
       "One-piece wave frame, no split-gap concern",
@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418t+cQnsOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNZWYT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNZWYT5",
     "description": "The identical Wave Keys hardware as the Graphite pick above in a Rose colorway, same reach and spacing considerations apply since it's the same physical design. A reasonable alternative if color matters but the ergonomic considerations for smaller hands are your priority.\n\nOn the other side, Less ergonomic benefit than a true split for shoulder-width flexibility.",
     "specs": [
       "One-piece wave frame, no split-gap concern",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "A split keyboard with a fixed gap between the halves, worth verifying the current listing's exact minimum gap width before assuming it suits a narrower shoulder width. If you specifically want split ergonomic benefit despite smaller hand or shoulder dimensions, this is worth checking carefully against your own measurements.\n\nOn the other side, Fixed split angle, not tenting-adjustable.",
     "specs": [
       "Split, angled layout with a fixed gap between halves",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "541 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41M-dFoGk+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT",
     "description": "Another split keyboard with a cushioned wrist rest, offered at a lower price point than the Arteck pick above. As with any split keyboard, verify the current listing's minimum gap width against your shoulder width before assuming it will feel comfortable.\n\nThe real tradeoff against that pick: Verify current listing's exact gap measurement before buying.\n\nOn the other side, Fixed split angle, not tenting-adjustable.",
     "specs": [
       "Split layout with a fixed gap between halves",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "69 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ersIiDGuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPR2GR6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPR2GR6F",
     "description": "A curved, not fully split, keyboard with a cushioned palm rest and multi-device pairing support, sidestepping the split-gap minimum-width question entirely since it's a single fixed frame. This makes it a reasonable option for smaller hands who want to switch between devices without worrying about shoulder-width gap measurements.\n\nOn the other side, Not a true split layout.",
     "specs": [
       "Curved layout, no split-gap concern",
@@ -327,7 +327,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3120zwwhcDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMQMKVKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMQMKVKF",
     "description": "A compact 2-in-1 keyboard design with the highest rating among picks in this guide, its smaller overall footprint may suit smaller hands reaching across the board even though it isn't purpose-built specifically for hand size. As it's not a fully split design, the split-gap minimum-width question doesn't apply here.\n\nOn the other side, Verify modifier key reach comfort in buyer feedback.",
     "specs": [
       "Compact 2-in-1 design, no split-gap concern",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "489 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Qw9A3JiYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3HG7XZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3HG7XZL",
     "description": "It is not purpose-built for small hand dimensions specifically, so verify current buyer feedback on modifier key reach before assuming it solves the reach concerns this guide focuses on.\n\nThe real tradeoff against that pick: Not purpose-built specifically for small hands.\n\nOn the other side, Genuine niche category with limited dedicated options overall.",
     "specs": [
       "Foldable design for iPad, iPhone, tablet, and laptop",

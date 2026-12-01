@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41e9eAIvbjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ",
     "description": "The UGREEN Revodok Pro 7-in-1 is the sensible starting point if you need one external monitor and a few extra ports: a compact aluminum hub for about $27 at the time of writing.\n\nAluminum should shed heat better than a plastic shell. It connects over a single USB-C cable and is powered from the laptop, so treat it as a port expander rather than a charging solution; check the listing for power pass-through details.\n\nIt supports one external display only. If you run two monitors, the Anker Nano or UGREEN 10-in-1 is the step up.",
     "specs": [
       "Ports: 7-in-1",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415StnCe4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWH4ZZ7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWH4ZZ7T",
     "description": "The Anker Nano is the pick for people who carry their dock between desk and bag: an 8-in-1 hub small enough to pocket, with dual monitor support and a card reader, for about $30 at the time of writing.\n\nIts small shell has less surface to shed heat, so it may suit shorter sessions better than an all-day docked setup. It is bus-powered.\n\nDual-display support depends on your laptop, so check that it can drive two external screens over USB-C.",
     "specs": [
       "Ports: 8-in-1",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41HZ73O5J4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD",
     "description": "The UGREEN 10-in-1 is the budget choice for two 4K monitors: UGREEN lists both HDMI ports at 4K 60Hz, where many budget docks drop to 30Hz when running two displays.\n\nIt adds USB-A ports and an SD/TF card reader. Your laptop still has to support two external displays at that resolution over USB-C for the full specification to apply.\n\nIt is bus-powered, has no Ethernet port, and the plastic housing may run warm under sustained dual-4K use.",
     "specs": [
       "Ports: 10-in-1",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/5190VfU0ZEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2BW24HM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2BW24HM",
     "description": "This 14-in-1 dock is the pick if port count is the priority: it has the most ports under $50 here, with dual HDMI output, and it is marketed as compatible with Dell, Lenovo and HP laptops.\n\nIt is bus-powered, so it does not add charging capacity, and with many ports in use it may run warm.\n\nIt is sold under a generic name, with less established support than Anker, UGREEN or HP.",
     "specs": [
       "Ports: 14-in-1",
@@ -162,7 +162,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4",
     "description": "The full-size Anker 8-in-1 is the hub to choose if it will stay on your desk all day: Anker describes a sturdier housing designed to handle heat better than smaller hubs, with dual monitor output.\n\nIt costs more than the 14-in-1 while offering fewer ports, so you are paying for the build and the brand.\n\nIt is still bus-powered, like every dock here except the HP.",
     "specs": [
       "Ports: 8-in-1",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41iZIRUZlQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKP61LKH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKP61LKH",
     "description": "The Selore is the only dock here built around three external 4K displays, for about $70 at the time of writing.\n\nWhether it can drive three screens depends on your laptop. Many laptops cannot output three external displays over USB-C, and some docks use DisplayLink software to work around that; the listing should say which method it uses. Check both before buying.\n\nIt is bus-powered, and running three displays increases heat and bandwidth demands.",
     "specs": [
       "Display: triple 4K (listed)",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31RkQ3P6p3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TQPTPCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TQPTPCK",
     "description": "The HP USB-C Dock G5 is the one self-powered dock here: it ships with its own power adapter, so it can charge the laptop and run peripherals without drawing everything from the laptop.\n\nThat makes it the best fit for a dock that stays on the desk permanently and replaces the laptop's charger. HP builds it for business use, and its 11-in-1 configuration covers displays and peripherals.\n\nIt costs about $98 at the time of writing, near the $100 ceiling, and is bulkier than the hubs.",
     "specs": [
       "Ports: 11-in-1",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS",
     "description": "This pad's industrial-grade 5000 RPM turbofan combined with sealed foam is engineered for rear-exhaust gaming laptops like several MSI models, specifically eliminating the heat backflow problem those chassis designs can create. 3 inch range covers MSI's Titan, Raider, and Stealth lines.\n\nSpecifically engineered for rear-exhaust gaming laptop chassis. On price, it's actually priced above IETS GT500 Powerful Turbo-Fan, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not ideal for quieter office environments.",
     "specs": [
       "13-17.3 inch range",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD",
     "description": "A slightly lower RPM variant of the GT500 line at a lower price, this pad still delivers strong industrial-grade turbofan cooling with sealed foam and the same bottom-intake design that addresses rear-exhaust heat backflow common on MSI gaming chassis. 3 inch range matches MSI's laptop sizes well.\n\nOn the other side, Higher price than simpler general-purpose pads.",
     "specs": [
       "13-17.3 inch range",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "This pad states a documented 44 degree Celsius temperature drop in 90 seconds, among the strongest cooling claims across our entire research pool, relevant for MSI's high-heat-output gaming chassis.\n\nOn the other side, Large, heavy design.",
     "specs": [
       "15.6-19 inch range",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MNLZRfO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1",
     "description": "3 inches, matching MSI's typical laptop sizes, while still offering genuine RGB gaming aesthetics that suit an MSI setup. An LCD display shows current fan speed.\n\nThe real tradeoff against that pick: Less cooling capacity than the turbo-fan picks for the most demanding workloads.\n\nOn the other side, Whisper-quiet claim not independently verified.",
     "specs": [
       "15-17.3 inch range",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41famjBML2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449",
     "description": "3 inch range that comfortably covers MSI's laptop lines.\n\nOn the other side, No specific DB or CFM figures stated.",
     "specs": [
       "15.6-19.3 inch range",

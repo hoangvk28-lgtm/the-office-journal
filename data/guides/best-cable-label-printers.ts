@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51E9nRcuk9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002M1HKLC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002M1HKLC",
     "description": "DYMO Industrial Label Maker & Carry-Case RhinoPRO 5200 Label Maker is the strongest all-around choice here. Print code 39 and code 128 bar codes on 3/4\" (19mm) wide labels. Meet key ANSI and tia/eia-606-an industry labeling standards.\n\nMakeid P31S Portable Industrial Label Maker with Tape lands in a similar spot overall, but the deciding factor between the two is labels up to 77% faster than the competition* *based on independent testing of rhino 5200 vs.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Great for asset management",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GK+IsIN+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2HY4RLN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2HY4RLN",
     "description": "Makeid P31S Portable Industrial Label Maker with Tape is a strong alternative worth comparing directly against the top pick. 30+ Label sizes: supports vinyl, self-laminating wraps, pet, nylon cloth, and heat shrink tubing for wire, cable, and equipment labeling. Produces 10-year weather-resistant, oil-proof, waterproof labels that withstand harsh temperatures and environments.\n\nHeld up against DYMO Industrial Label Maker & Carry-Case RhinoPRO 5200 Label Maker, both cover the basics equally well, what actually separates them is 2600 mAh rechargeable battery: up to 90 days of standby use for extended jobsite projects.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "30+ Label sizes",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419qiLNcUeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2ZPL35M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2ZPL35M",
     "description": "Brother PT-E510 Industrial Label Printer USB-C Dual Cutter is a strong alternative worth comparing directly against the top pick. Print a strip of half-cut labels with the dual auto-cutter to make peel-and-apply easy.\n\nDYMO Industrial Label Maker & Carry-Case RhinoPRO 5200 Label Maker is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Label large industrial projects with laminated labels & heat shrink tubes from 3.5mm to 24mm",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YvSy1QeUS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G1YLR3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G1YLR3C",
     "description": "Brother Genuine P-touch PTH111 P-Touch Pro Label Maker is a strong alternative worth comparing directly against the top pick. A total workspace labeling solution. Cable wrap, cable flag, faceplate and serialize one-touch keys simplify electrical cable labeling needs.\n\nLines and preview your labels before printing, which is the main thing that distinguishes this pick from DYMO Industrial Label Maker & Carry-Case RhinoPRO 5200 Label Maker.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Total workspace labeling solution",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CHEidewBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRVJ5DF6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRVJ5DF6",
     "description": "SUPVAN G15M Mini Portable Label Maker Machine with Heat Shrink Tube is a strong alternative worth comparing directly against the top pick. Supports heat-shrink tubes, continuous labels, fixed-size labels, and cable labels; ideal for home, garage, and office organization. 7\"); ideal for on-the-go labeling.\n\nSet next to DYMO Industrial Label Maker & Carry-Case RhinoPRO 5200 Label Maker, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Multi-type label compatibility",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31R7U7s+XiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074B4112Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074B4112Q",
     "description": "Brother PTE110 Industrial Handheld Label Printer Kit is a strong alternative worth comparing directly against the top pick. Increase efficiency with 3 quick application keys on this brother label maker p-touch for cable wrap, cable flag and faceplate labels.\n\nDYMO Industrial Label Maker & Carry-Case RhinoPRO 5200 Label Maker covers similar ground, though print strips of serialized labels and hand cut label tape is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Label small jobs easily and stay organized with this",

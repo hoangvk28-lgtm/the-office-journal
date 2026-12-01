@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "7,547",
     "imageUrl": "https://m.media-amazon.com/images/I/416nixYaeVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PNFY7Q1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PNFY7Q1",
     "description": "The VASAGLE CUSTOS is the straightforward choice: a five-tier open bookcase VASAGLE markets specifically as a room divider, with the largest base of buyer feedback here.\n\nIt measures 27.6 x 9.4 x 62.6 inches, each particleboard shelf is rated for 33 lb (165 lb total), and it includes an anti-tip kit and screw caps. The open frame lets light through.\n\nAt 27.6 inches wide it won't divide a large room on its own, and its back isn't finished differently from the front.",
     "specs": [
       "Size: 27.6\"W x 9.4\"D x 62.6\"H",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "709",
     "imageUrl": "https://m.media-amazon.com/images/I/41tIPFRL6WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CR2Y9BYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CR2Y9BYR",
     "description": "The Furologee's S-shaped frame works upright as a divider, and Furologee says it can also be placed horizontally as a wine rack or TV stand, useful if your layout may change.\n\nIt measures 14.96 x 9.45 x 57.48 inches in P2 MDF with metal, is rated 30 lb per shelf (180 lb total), and is described as waterproof, with an anti-tip kit included.\n\nAt just under 15 inches wide, it's more of a visual accent than a full divider.",
     "specs": [
       "Size: 14.96\"W x 9.45\"D x 57.48\"H",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,431",
     "imageUrl": "https://m.media-amazon.com/images/I/41jJ8ERvqQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXXG3HVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXXG3HVR",
     "description": "The Gadroad brings the S-shaped design to a white finish with a higher shelf rating: 44 lb per shelf, matching the SILKYDRY for the most among the S-shaped picks.\n\nIt measures 27.56 x 11.8 x 62 inches in engineered wood and metal, with a one-year warranty, and buyer feedback is positive.\n\nIt is deeper than the other S-shaped picks and costs more than the Furologee; white shows scuffs.",
     "specs": [
       "Size: 27.56\"W x 11.8\"D x 62\"H",
@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "53",
     "imageUrl": "https://m.media-amazon.com/images/I/512GcnTIgpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZNVB9M5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZNVB9M5",
     "description": "The SILKYDRY stretches the S-shaped design to 75 inches, the tallest of its type here, with a 264 lb total rating and 44 lb per shelf.\n\nIt uses E0-grade particle board, a low-formaldehyde grade, with PVC, measures 31.5 x 9 x 75 inches, and includes two anti-tip kits.\n\nIt is the most expensive S-shaped option and has little buyer feedback so far.",
     "specs": [
       "Size: 31.5\"L x 9\"W x 75\"H",
@@ -160,7 +160,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "690",
     "imageUrl": "https://m.media-amazon.com/images/I/51Y38skThjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHYC7DJ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHYC7DJ1",
     "description": "The JOSTYLE is the only true folding screen here: six double-hinged bamboo panels span 96 inches unfolded and can bend into an L, Z or straight line, with a built-in shelf board.\n\nIt is 67 inches tall, weighs 31.9 lb, needs no assembly and folds away when you don't need it.\n\nIts shelf holds far less than a bookcase, and a folding screen is less steady than a fixed unit.",
     "specs": [
       "Size: 67\"H x 96\"W unfolded (6 panels)",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "26",
     "imageUrl": "https://m.media-amazon.com/images/I/41qbQhDCFqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7QRR3GS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7QRR3GS",
     "description": "The Tangkula has the most individual openings here, 11 in a staggered layout, useful for sorting books, bins and decor, and the staggered design looks lighter than a solid grid.\n\nIt measures 27 x 9 x 64 inches in engineered wood with a waterproof surface, and includes two anti-toppling devices. Tangkula markets it as a room divider.\n\nIt has very little buyer feedback, and what exists is less positive than for most here. Openings vary in size.",
     "specs": [
       "Size: 27\"L x 9\"W x 64\"H",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "99",
     "imageUrl": "https://m.media-amazon.com/images/I/5184VaeWD5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7NM7J6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7NM7J6",
     "description": "The FACBOTALL is built for high ceilings and big rooms: 83.7 inches tall and 47.2 inches wide, with 14 open shelves rated 55 lb each for 770 lb total, the most here by far.\n\nIt uses 15mm particleboard and MDF, the thickest boards listed here, and includes three anti-tip systems.\n\nIt was the most expensive divider here at the time of writing, and in a standard-height room it may feel like a wall.",
     "specs": [
       "Size: 47.2\"L x 11.7\"W x 83.7\"H",

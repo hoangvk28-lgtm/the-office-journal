@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uaexUgyzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1CRBH9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1CRBH9K",
     "description": "Kidde Smart CO Detector + Indoor Air Quality is the top pick in this comparison. 4 ghz wi-fi; sounds a loud 85-DB alarm when co is detected.\n\nAgainst Amazon Smart Air Quality Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Real-time notifications",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qfZxwlglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3",
     "description": "Amazon Smart Air Quality Monitor is a strong alternative worth comparing directly against the top pick. An alexa air quality monitor that makes it easy to understand what’s in your indoor air. 5), volatile organic compounds (vocs), carbon monoxide (co), humidity, and temperature.\n\nSet next to Kidde Smart CO Detector + Indoor Air Quality, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Alexa air quality monitor that makes it easy to understand what’s in your indoor air",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5z53eYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF",
     "description": "Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. This co2 detector features a high-definition color screen that displays data in real time, ensuring clear readings. This compact and portable indoor air quality monitor can measure air quality in bedrooms, living rooms, kitchens, offices, cars, schools, hotels, basements, restaurants, campsites, and other environments.\n\nKidde Smart CO Detector + Indoor Air Quality is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Professional 10-in-1 air quality monitor",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ufVWEcG9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZQFGG64?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZQFGG64",
     "description": "Kidde Smart Carbon Monoxide Detector & Indoor Air Quality Monitor is a strong alternative worth comparing directly against the top pick. 2-In-1 detection - carbon monoxide detector & indoor air quality monitor combo alerts you to both co & indoor air quality hazards, in a single device. Voice alarm announces the hazard type when detected: “warning carbon monoxide” = co gas, or \"replace alarm\" when the unit has come to its end of life span.\n\nDownload the kidde app, scan the qr code on the back of the co alarm, & plug into a standard outlet, a detail worth checking closely before choosing between this and Kidde Smart CO Detector + Indoor Air Quality.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Industry first",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ioNdi11xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YY7BH2W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YY7BH2W",
     "description": "Aranet4 Indoor Air Quality Monitor is the priciest pick in this lineup. Aranet4 co2 meter measures co2 levels, temperature, relative humidity, and atmospheric pressure in real-time, empowering you to make informed decisions for healthy ventilation. The power-efficient e-ink display guarantees an extended battery life of up to 4 years for this wireless air quality monitor, ensuring worry-free monitoring without the hassle of cables and cords.\n\nKidde Smart CO Detector + Indoor Air Quality is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Breathe easily",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41erY5R6MwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDY9DF3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDY9DF3T",
     "description": "8-in-1 CO2 Carbon Dioxide Detector is the most affordable pick here that still clears the capability floor for this category. Monitor multiple indoor air indicators including co2, aqi, temperature, humidity, hcho (formaldehyde), and tvoc in real time. Equipped with advanced sensors, this indoor air quality tester delivers fast and reliable readings every second.\n\nIndoor air quality can directly affect comfort and daily living, which is the main thing that distinguishes this pick from Kidde Smart CO Detector + Indoor Air Quality.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "8-In-1 comprehensive air quality monitoring",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ciDTiO2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB",
     "description": "BREATHE Airmonitor Plus Indoor Air Quality Monitor w/CO2 is a strong alternative worth comparing directly against the top pick. & 6-Hour battery: the latest breathe airmonitor plus gen 2 features upgraded battery performance with up to 6 hours of portable use, plus 90-day app data history and data export. 5, pm10, tvoc, formaldehyde (hcho), temperature and humidity in real time.\n\nAgainst Kidde Smart CO Detector + Indoor Air Quality, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "& 6-Hour battery: the latest breathe airmonitor plus gen",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11vnhz7TLiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPGSCBT8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPGSCBT8",
     "description": "Ring Sensors: Air Quality Monitor, Instant Notifications is a strong alternative worth comparing directly against the top pick. 5) so you can act fast. Receive prompts when you may want to open a window, run a purifier, or service appliances.\n\nSide by side with Kidde Smart CO Detector + Indoor Air Quality, the real difference worth noting is this device is an air quality monitor capable of registering carbon monoxide (co) levels.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Tracks temperature, co, humidity, particulate matter (pm 2.5) so you can act fast",

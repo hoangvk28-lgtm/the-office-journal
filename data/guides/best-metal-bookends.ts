@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KRKJ2VNxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRXMF39K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRXMF39K",
     "description": "30 Pcs Metal Book Ends for Shelves is our overall pick in this lineup. Heavy duty metal bookends, made with sturdy metal with advanced technology, strong and heavy enough to keep all your books, magazines, video games, and anything else you want to stand up.\n\nBlack bookends will be easier to match than any colored book, which is the main thing that distinguishes this pick from Book Ends, Heavy Duty Bookends to Hold Books, Metal Bookends.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Quantity and size",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xh8BkgfzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1M8R2HZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1M8R2HZ",
     "description": "Book Ends, Heavy Duty Bookends to Hold Books, Metal Bookends is a strong alternative worth comparing directly against the top pick. Heavy-duty metal bookends, made with sturdy metal with advanced technology, strong and heavy enough to keep all your books, magazines, video games, and anything else you want to stand up. T shaped design and the foam at the bookends bottom, helped hold the books in place and will not scratch your furniture.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Sturdy metal construction",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411myQg+JWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085G47VY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085G47VY4",
     "description": "5” 2 Pair is a strong alternative worth comparing directly against the top pick. With 4 anti-slip foam pads on the bottom of each bookend to keep the bookends from sliding, they allow you to move your bookends but won’t scratching your desk.\n\nThe book storage adopts the unique design of the tree shadow, a detail worth checking closely before choosing between this and 30 Pcs Metal Book Ends for Shelves.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Sturdy and durable",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AKMp1jBhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WCX8RKP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WCX8RKP",
     "description": "HappyHapi 3 Pair Book Ends is a strong alternative worth comparing directly against the top pick. 3 Types of tree design bookends with different features. 5 inches bottom keeps books, notebooks, and folders upright effectively.\n\n30 Pcs Metal Book Ends for Shelves covers similar ground, though 4 Non-slip pads at the bottom prevent book holders from slipe, and will not scratch the bookshelf is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Value pack",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LQfa6T3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS",
     "description": "VFINE Bookends 1 Pair is a strong alternative worth comparing directly against the top pick. Made of heavy gauge steel with advanced stamping processing, strong and heavy enough to keep all your books neat and upright. Our metal book end with black flat paint surface electrostatic spray prolong service life of these bookends.\n\nThese 8 inch metal bookend is sturdy enough to hold multiple size of books, which is the main thing that distinguishes this pick from 30 Pcs Metal Book Ends for Shelves.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Made of heavy gauge steel with advanced stamping processing",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X-rCLbHnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JGLT7FT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JGLT7FT",
     "description": "HappyHapi 7 Pairs Book Ends is a strong alternative worth comparing directly against the top pick. T-shaped design and steel material enhance the stability and robustness of bookends. 3 Foam anti-skid pads at the bottom of the bookends, which prevent the book holder from sliding and won't scratch the shelves when you move the book stopper.\n\nSet next to 30 Pcs Metal Book Ends for Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Sturdy metal bookends",

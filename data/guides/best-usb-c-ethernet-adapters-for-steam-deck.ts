@@ -112,7 +112,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HZb8S6DNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7HVZNMB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7HVZNMB",
     "description": "0 ports, and Gigabit Ethernet, now supporting ROG Ally X and Legion Go S alongside Steam Deck.\n\nJSAUX is explicit this does NOT work with ROG Xbox Ally or Xbox Ally X. The 100W charging fully supports ROG Ally's 30W Turbo Mode, though a 100W charger is recommended for best results.",
     "specs": [
       "4K@120Hz HDMI 2.1, Gigabit Ethernet, 100W PD, 3x USB-A",
@@ -140,7 +140,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zbjHOvkQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F249TYWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F249TYWY",
     "description": "0 charging with built-in TVS, ESD, and over-current circuit protection.\n\nUGREEN's foldable aluminum alloy and PC+ABS stand design is portable, but explicitly notes it is NOT compatible with Nintendo Switch 2 despite broad handheld support otherwise.",
     "specs": [
       "4K@120Hz HDMI 2.1 with VRR/FreeSync/G-Sync",
@@ -168,7 +168,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fS0ZzJhQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B28PCDM2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B28PCDM2",
     "description": "1 output, 100W PD charging, and reliable wired Ethernet.\n\nSame handheld compatibility as the 6-in-1 (Steam Deck, ROG Ally/Ally X, Legion Go/Go S), excluding ROG Xbox Ally, at a notably lower price point.",
     "specs": [
       "4K@120Hz HDMI 2.1, Gigabit Ethernet, 100W PD, 2x USB-A 2.0",
@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31d9Ntso2PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS6BWL4Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS6BWL4Q",
     "description": "A dedicated Steam Deck dock with 100W PD-IN charging, 4K@60Hz HDMI, 1Gbps Ethernet, and 2 USB-A ports plus 1 USB-C port at 5Gbps each.\n\nAnker notes the USB-C data port does not support screen mirroring (only the HDMI port does), and includes a built-in 220mm USB-C cable in the box, backed by an 18-month warranty.",
     "specs": [
       "4K@60Hz HDMI, 1Gbps Ethernet, 100W PD-IN, 3x 5Gbps USB",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dlards86L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082K62S48?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082K62S48",
     "description": "1/8, macOS, Chrome OS, Android need no driver; Windows XP/7/Vista and Linux need one) with an aluminum alloy case for heat dissipation and an LED status indicator.\n\nUGREEN explicitly lists compatibility with Nintendo Switch and Steam Deck alongside standard laptops and phones, a notable differentiator since several competitors in this cluster exclude Switch support.",
     "specs": [
       "1Gbps, driver-free on most OSes",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WgtcXJZYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW2TLQ8S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW2TLQ8S",
     "description": "0 ports at up to 5Gbps.\n\nUGREEN notes 15W of the 100W input is reserved for hub operation, and the USB-C port itself only supports charging, not data or video. A multi-function hub rather than a single-purpose dongle.",
     "specs": [
       "6-in-1: 4K@30Hz HDMI, Gigabit Ethernet, 100W PD, 3x USB-A",

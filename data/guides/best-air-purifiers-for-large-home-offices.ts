@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Rated up to 1875 sq ft with smart app control, genuine headroom for a large home office where furniture and shelving obstruct airflow beyond what an open-room rating assumes.\n\nA large office with obstructions needs meaningfully more capacity than raw square footage suggests, this unit's rating provides real margin for that furniture-heavy reality.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 616 Amazon ratings",
     "reviews": "616 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31CulL9tCOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K3R8QPF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K3R8QPF",
     "description": "A 5-stage design built for maximum coverage and CFM, appropriate for a very large open-plan home office or one with significant furniture and room dividers.\n\nAchieving 4-5 air changes per hour requires proportionally more CFM in a large room, this unit's higher-capacity design is built for that math rather than a standard-size room.\n\nSmart app control for monitoring.",
     "specs": [
       "5-stage filtration",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 31,954 Amazon ratings",
     "reviews": "31,954 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wb8TGSnPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L",
     "description": "Size this against your actual room dimensions and furniture density, a heavily obstructed large office may still need to supplement with a second unit.\n\nThe standout detail is that plasmaWave addresses odor alongside particulate. Balancing that out, not the largest rated coverage in this guide.",
     "specs": [
       "PlasmaWave odor-neutralizing technology",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "Rated for a substantial open-room coverage with an air quality monitor and filter indicator, useful in a large office where higher airflow accelerates filter loading.\n\nThe air quality monitor gives real-time feedback on whether the unit is actually keeping up with the room's real size and obstruction level.\n\nAir quality monitor confirms real-time performance.",
     "specs": [
       "Up to 1748 sq ft rated (open room)",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,559 Amazon ratings",
     "reviews": "3,559 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31K9NLoXncL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN2MGV5H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN2MGV5H",
     "description": "HEPASilent technology moves more air than a standard design, meaningful for a large office needing to hit 4-5 air changes per hour across more cubic footage.\n\nHigher CFM at a quieter operating level matters for a large office used for calls throughout the day, this unit balances that airflow-versus-noise tradeoff well.\n\nAir quality sensor for real-time monitoring. Both are worth keeping in mind before deciding.",
     "specs": [
       "HEPASilent high-airflow technology",

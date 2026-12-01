@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eovSFSdFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZNXV97R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZNXV97R",
     "description": "This cabinet's distinctive X-shaped barn-door accents deliver a genuine modern-farmhouse aesthetic, a real styling upgrade over the plainer designs at lower price tiers. Its two roomy drawers with adjustable hanging rails hold both A4 and letter-size folders, each storing approximately 90 to 130 files.\n\nIts robust, stable frame supports up to 110 lbs total, with each drawer bearing a maximum of 33 lbs, and premium smooth drawer slides enable quiet, gliding operation with minimal effort. 5 inch footprint tucks neatly next to desks.\n\nBest for buyers who want a stylish modern-farmhouse aesthetic combined with genuine per-file storage capacity documentation.",
     "specs": [
       "2 drawers, 110 lb total capacity, 33 lb per drawer",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Aix6uWuJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94",
     "description": "This cabinet's 24 inch wide top surface is specifically designed to accommodate large office printers or dual monitor arms, wider than the 15 inch tops on many competitors, and it supports up to 120 lbs for a rock-solid workstation. Its deep bottom drawer holds A4 and letter-sized folders while an open shelf provides quick access, and a side storage bag adds space for stationery and tablets.\n\nIts dual-support design lets you switch between 360-degree rolling casters and rock-steady leveling feet in about 30 seconds, adapting to carpet, tile, or hardwood floors without wobbling. Its steel frame with a wood grain finish extends beyond office use into living room or bedroom settings.\n\nBest for buyers who specifically need a wide printer stand surface with a dual caster-and-leveling-foot system.",
     "specs": [
       "24 in wide top, 120 lb capacity",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/215hyG9Zb8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G58NK21H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G58NK21H",
     "description": "9mm thick cold-rolled steel construction offers genuine durability, and each drawer accommodates up to 200 files, the highest stated per-drawer capacity in this comparison. Its heavy-duty lock system with a dual-key mechanism provides top-tier security for sensitive files or valuables.\n\nIts high-density powder coating resists rust, scratches, and everyday wear while maintaining a sleek, professional appearance, and precision-engineered silent drawer slides ensure ultra-smooth, noise-free operation even during frequent use in shared workspaces.\n\nBest for buyers who want the highest per-drawer file capacity combined with genuine lock security.",
     "specs": [
       "2 drawers, 200 files per drawer capacity, 0.9mm steel",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VM3xK++PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9XYD75W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9XYD75W",
     "description": "This cabinet's steel ball bearing full extension drawer slides operate noiselessly, keeping a quiet environment during use, and an extra-long drawer handle design makes opening drawers more convenient. Its two same-sized drawers accommodate A4, letters, file boxes, and legal documents, with room to spare for office supplies.\n\nIts single-lock design secures both drawers simultaneously with 2 included keys, and business card holders on the drawers let you label contents by category. Despite its lightweight construction, it remains sturdy, with a smooth, waterproof coating that's easy to clean.\n\nBest for buyers who want a single-lock system securing both drawers with a quiet drawer mechanism.",
     "specs": [
       "2 drawers, single lock secures both, 2 keys included",

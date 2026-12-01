@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dKlWOHmuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5YCD65Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5YCD65Y",
     "description": "The 86-inch JASZDOT shares its 55-inch sibling's Android 14 OS with 8GB RAM and 128GB storage, true 4K UHD touchscreen at over 400 nits brightness, and 20-point infrared touch at plus-or-minus 1mm precision and 6ms response, scaled to a large-room size.\n\nThe same thorough front, rear, and bottom port layout carries over unchanged, including front USB/HDMI/touch, rear TOUCH/USB/TF/RS232, and bottom LAN/VGA/DisplayPort, giving IT departments a consistent connectivity experience across JASZDOT's size range.",
     "specs": [
       "86in 4K, Android 14, 400+ nits",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O9OscQVSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWLCT2GT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWLCT2GT",
     "description": "The 86-inch JAV board shares its 55-inch sibling's EDLA certification, screen lock and USB password protection, and Android 14 with 8GB RAM and 128GB storage, scaled to a large-room size.\n\nThe 4mm anti-glare tempered glass touchscreen and built-in camera for remote collaboration carry over unchanged, and the same open app ecosystem lets IT departments customize the deployment for education or business use.",
     "specs": [
       "86in 4K, EDLA-certified Android 14",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Xm9xUrUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBDN4X4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBDN4X4",
     "description": "The 85-inch KEINONE board shares its 55-inch sibling's multifunctional TV/projector/monitor positioning, Google EDLA-certified Android 14, and 20-point touch at 6ms latency, scaled to a large-room size.\n\nThe same built-in text recognition, custom brush tools, and AirPlay/WiFi/Type-C/HDMI connectivity carry over unchanged, giving IT departments a consistent experience across KEINONE's size range for multi-room deployments.",
     "specs": [
       "85in 4K, EDLA-certified Android 14",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CMy-jYBoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQZJNDFM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQZJNDFM",
     "description": "This 85-inch board mirrors its 65-inch sibling's straightforward feature set: Android 13 with 8GB RAM and 128GB ROM, 20-point infrared touch, and a built-in HD camera and microphone array covering conferencing without extra devices.\n\nWireless screen mirroring works broadly across Windows, Mac, IOS, and Android with one-click projection, positioned as an all-in-one option for large classrooms, offices, or conference rooms without premium AI camera hardware.",
     "specs": [
       "85in 4K, Android 13, 20-point touch",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511ZCYZ7R9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTP2PRZ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTP2PRZ8",
     "description": "JYXOIHUB pairs an Android 11 system (3GB RAM, 32GB ROM) with a genuine Windows OPS computer (6th-gen i5-6300U, 4GB RAM, 128GB SSD, Windows 10), letting buyers switch between simple Android use and full Windows software compatibility.\n\nContent exports directly to Google Drive, OneDrive, Dropbox, or Box, and 20-point multi-touch supports multi-person editing in real time. The listing notes Windows doesn't come pre-activated, worth budgeting for a license separately.",
     "specs": [
       "86in 4K, dual Android + Windows OPS",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414EhrzdsdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS5VGR6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS5VGR6B",
     "description": "Dornium's board is EDLA-certified with NFC-based multi-user management for enterprise-grade privacy protection even in public spaces, running Android 14 on quad-core A73/A53 processors with 8GB RAM and 128GB storage.\n\nA 48-megapixel camera handles video conferencing, and an 8-mic array captures sound clearly from up to 8 meters with acoustic echo cancellation and automatic gain control. 5mm anti-glare tempered glass keeps the 178-degree viewing angle legible from any seat.",
     "specs": [
       "86in 4K, EDLA-certified Android 14",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GFRZhBw4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCWBYVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCWBYVD",
     "description": "The 86-inch JAV Pro shares its 75-inch sibling's NeoVision AI optics, 30FPS gesture tracking, Arm DynamIQ architecture, and 48MP AI camera with 100W soundbar, scaled to the largest size in JAV's Pro lineup.\n\nGoogle Drive integration, OCR text extraction, and AI-driven auto-framing with speaker tracking carry over, and E-Share Professional Edition software handles multi-device screen sharing across phones, tablets, computers, projectors, and TVs.",
     "specs": [
       "86in 4K, 48MP AI camera, 100W soundbar",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PmtqUwdzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FV8F222Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FV8F222Y",
     "description": "LINGHUFOX pairs genuine Windows 11 Pro (Intel 13th Gen i5-13450HX, 10 cores, 16 threads, 16GB RAM, 256GB SSD) with Android 13 (8GB RAM, 128GB ROM), a substantially more powerful Windows configuration than most dual-OS rivals in this comparison.\n\nThe dual-system design supports professional applications like AutoCAD, Photoshop, Figma, and Illustrator directly, not just basic office apps, and an AI auto-framing camera with 8-array microphone handles conferencing across Zoom, Teams, Meet, and Webex.",
     "specs": [
       "86in 4K, Windows 11 Pro i5-13450HX + Android 13",

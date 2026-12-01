@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41biwFco7ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MTYE0X6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MTYE0X6",
     "description": "Brother QL-820NWB Professional is our overall pick in this lineup. Also offers a USB host interface for use with a peripheral such as a scanner.\n\nSide by side with MUNBYN Bluetooth Thermal Label Printer, the real difference worth noting is ultra fast, up to 110 standard address labels per minute with black text at 300dpi.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Flexible connectivity the ql 820nwb network label printer features bluetooth wireless technology",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419715Lq0uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB",
     "description": "MUNBYN Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Designed as a thermal printer, it lasts up to 970,000 labels, six times more than ordinary devices. 8% of label misalignment and delivers precision for flawless packaging and shipping labels.\n\nBrother QL-820NWB Professional is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Versatile label sizes for more uses",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zsmO4VVBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VF4Z2WQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VF4Z2WQ",
     "description": "Rollo Wireless Shipping Label Printer is the top-tier pick in this comparison. Our thermal printer heads have a printing life of about 650,000 shipping labels (327,360 feet) which is 4x more than others; easy to set up with a wide range of computer compatibility.\n\nBrother QL-820NWB Professional is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Wireless WiFi shipping",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419CWIk4HpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9V8R5X9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9V8R5X9",
     "description": "Omezizy Bluetooth Shipping Label Printer with Built-in Label Bin is a strong alternative worth comparing directly against the top pick. The d450bt bluetooth shipping label printer boasts reliable bluetooth, pairing instantly with android/ios, windows/macos/linux, and chromeos. 6 inch widths, well suited to shipping, mailing, barcode labels and more.\n\nBrother QL-820NWB Professional is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "compact thermal printer",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tRCBIQ7LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7WSGCSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7WSGCSH",
     "description": "KNAON Shipping Thermal Label Printer is the most affordable pick here that still clears the capability floor for this category. Knaon bluetooth shipping label printer enables wireless printing. This printer ensures seamless USB connectivity with macos, windows (7 and above), chromeos, and linux.\n\nSet next to Brother QL-820NWB Professional, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Bluetooth wireless connection",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p5K6MV+EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3",
     "description": "HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is a strong alternative worth comparing directly against the top pick. N40 thermal label printer features automatic calibration, smart paper ejection to prevent jams and waste. This shipping label printer ensures seamless USB connectivity with windows (7 and above), macos, linux.\n\nThe gap between this and Brother QL-820NWB Professional isn't in the essentials, it shows up in this thermal printer is designed for both commercial and home use.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Wireless bluetooth connectivity",

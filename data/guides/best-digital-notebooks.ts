@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-39oI5gtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK",
     "description": "The Rocketbook Core is the most recognizable entry point into the reusable paper notebook category, letter sized with dotted pages that scan cleanly into the companion app. This is a reusable paper notebook (write with a pen, then scan the pages with a phone app to digitize them before wiping the pages clean and reusing the notebook).\n\nReusable, wipes clean for repeated use. On price, it comes in below reMarkable 2 with Marker Plus, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not a screen-based device despite being called digital.",
     "specs": [
       "Reusable paper notebook, Type 1",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "The reMarkable 2 is a standalone hardware device with an e-paper screen, meaning you write directly on the glass with the included Marker Plus rather than on physical paper. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, Black and white display only, not color.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41yKUd9lhbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGBDR2PM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGBDR2PM",
     "description": "The reMarkable Paper Pro is the color, larger-screen step up in the same standalone e-ink hardware category, bundled with a folio case and the Marker Plus stylus. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, Overkill for buyers who only need basic note capture.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+UCf2-LrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM4K63P3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM4K63P3",
     "description": "The Noteorius set pairs a sensor pen with special notebook paper, capturing your handwriting in real time as you write rather than requiring a scan afterward like a Rocketbook-style notebook. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nThe real tradeoff against that pick: Requires the specific paired pen to function, not a universal pen.\n\nOn the other side, Smaller company than Rocketbook or reMarkable, verify current support.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM5RJPa2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C",
     "description": "SyncPen is a lower-priced entry into the smart pen category, syncing handwriting from paper to the companion app in real time and including OCR and audio recording features. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Smaller ecosystem than Rocketbook or reMarkable.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "The Kindle Scribe Colorsoft is a standalone e-ink hardware device that combines note-taking with Amazon's e-reader ecosystem, useful if you also want to read and annotate books and documents on the same screen. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, Verify current handwriting conversion accuracy through recent reviews.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31PNIC3U3AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B33BQL8X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B33BQL8X",
     "description": "The Rocketbook Flip is a compact, spiral-bound reusable notepad offering both lined and dot grid pages, a flexible pick within the reusable paper category. This is a reusable paper notebook (write with a pen, then scan the pages with a phone app to digitize them before wiping the pages clean and reusing the notebook).\n\nThe real tradeoff against that pick: Requires a specific erasable pen to work correctly.\n\nOn the other side, Smaller writing area than a full letter-size notebook.",
     "specs": [
       "Reusable paper notebook, Type 1",

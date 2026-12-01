@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41if+4s4upL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8VTDLSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8VTDLSP",
     "description": "8% SRGB, 96% Adobe RGB, and 98% Display P3. That triple-gamut coverage suits web design, print photography, and film color grading in one device.\n\nDual styluses, the X3 Pro Roller and lightweight X3 Pro Slim, both deliver 16,384 pressure levels with a 3g initial activation force. 0, and dual reversible USB-C connections plus HDMI support let it switch cleanly between MacBooks and Windows laptops.",
     "specs": [
       "18.4in 4K UHD, Calman-verified ΔE<1.5",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41saRRhjNTS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G8LYT4Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G8LYT4Z",
     "description": "6-inch 4K UHD screen delivers sharp detail, and Quantum Dot technology pushes color to 145% SRGB with a 1200:1 contrast ratio for deeper blacks and brighter whites than standard LCD panels. Full lamination and IPS technology keep the 178-degree viewing angle consistent across the frame.\n\n0 with a lowered magnetic core for a more stable nib, delivering 8192 pressure levels with tilt recognition. Dual USB-C ports offer flexible connection to PCs, Macs, and Android devices, and the etched glass screen provides a pen-on-paper feel throughout use.",
     "specs": [
       "15.6in 4K UHD, 145% SRGB, Quantum Dot",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41N0lmr-4WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB8H324C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB8H324C",
     "description": "Calman verification confirms Delta-E under 1, covering 99% Adobe RGB, 99% SRGB, and 98% P3.\n\nDual X3 Pro styluses, a Slim and a Smart Chip version, both deliver 16,384 pressure levels, with the Smart Chip pen adding a felt nib for genuine pen-on-paper texture. XPPen ColorMaster software powered by Calman's Aurora Color Engine keeps color consistent across Windows and macOS, and the ACK05 wireless keydial adds 40 customizable keys with a physical dial.",
     "specs": [
       "23.8in 4K UHD, Calman ΔE<1",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Dchs-BVBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVXDN6F1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVXDN6F1",
     "description": "07 billion colors with strong color-space coverage across common standards, reducing the need for display calibration. Super AG Etching technology cuts screen reflections without the sparkle effect some anti-glare coatings introduce.\n\nThe seamless, button-free display keeps wrist movement natural in either landscape or portrait orientation, and a fanless metal backing dissipates heat silently. 67 pounds, single USB-C cable connectivity keeps setup simple, with an included protective case for the display and accessories.",
     "specs": [
       "16in 4K OLED, 1.07 billion colors",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nI+Ynpk9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3FX6KR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3FX6KR8",
     "description": "07 billion colors, and 5 color-gamut coverage as the standalone Pen Display 16 Lite, but bundles in the Quick Keys accessory for deeper shortcut control. The tuned pressure curve ranges from 3g to 500g, adapting to different drawing styles and hand pressures.\n\nQuick Keys adds an OLED screen with 8 buttons across 5 sets for 40 shortcuts per application, plus a 4-mode dial for zoom, rotation, and brush size. Two pens, the 3 Button Pen v2 and Thin Pen v2, ship with built-in erasers, and the whole kit packs into an included protective carrying case for travel.",
     "specs": [
       "16in 4K OLED + Quick Keys bundle",

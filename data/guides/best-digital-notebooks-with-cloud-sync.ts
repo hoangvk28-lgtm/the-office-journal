@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-39oI5gtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK",
     "description": "The Rocketbook Core's app scans each page directly into folders in services like Google Drive, Dropbox, or Evernote, a straightforward cloud-sync workflow at a low price. This is a reusable paper notebook (write with a pen, then scan the pages with a phone app to digitize them before wiping the pages clean and reusing the notebook).\n\nScans directly into major cloud services. On price, it comes in below Rocketbook Flip Smart Notepad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No on-device digital storage.",
     "specs": [
       "Reusable paper notebook, Type 1",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31PNIC3U3AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B33BQL8X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B33BQL8X",
     "description": "This compact Rocketbook Flip shares the same cloud-scanning workflow as the Core in a smaller, more portable notepad format. This is a reusable paper notebook (write with a pen, then scan the pages with a phone app to digitize them before wiping the pages clean and reusing the notebook).\n\nOn the other side, Requires a compatible erasable pen.",
     "specs": [
       "Reusable paper notebook, Type 1",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "The reMarkable 2 syncs digital files to the cloud automatically in the background, no scanning step required since notes are natively digital. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, Black and white display only.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/412wtt+9l5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG9ZXWMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG9ZXWMK",
     "description": "The reMarkable Paper Pro carries the same background cloud sync as the standard model, with an added color display for richer notes. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nThe real tradeoff against that pick: Premium price point.\n\nOn the other side, Less app flexibility than an Android e-ink tablet.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+UCf2-LrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM4K63P3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM4K63P3",
     "description": "The Noteorius set delivers the most immediate cloud sync in this guide, uploading your handwriting to the app the instant you write it. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Smaller ecosystem than Rocketbook or reMarkable.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM5RJPa2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C",
     "description": "SyncPen offers real-time cloud sync at the lowest price point among the smart pen sets here, with OCR making the synced text searchable. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Smaller ecosystem than larger brands.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41GKOIDaTmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2M2T6VN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2M2T6VN",
     "description": "This smart pen tablet states real-time electronic sync with confirmed Android and IOS compatibility, useful for teams or households with mixed devices needing reliable cloud access. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nThe real tradeoff against that pick: Higher price than most smart pen sets.\n\nOn the other side, Requires the specific paired pen.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",

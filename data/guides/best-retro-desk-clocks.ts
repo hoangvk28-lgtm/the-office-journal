@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41yZW1xjgmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4",
     "description": "This flip clock pairs a walnut wood base with a black flip display and a silent electronic movement, giving it a more furniture-grade retro presence than a plain plastic flip clock. The wood base specifically nods to the mid-century desk accessory look this style is going for.\n\nWood base adds genuine mid-century desk presence. On price, it's actually priced above KENJIEY Flip Clock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Walnut wood base",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41k3GTPieAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y",
     "description": "This is the most classically mechanical of the retro picks here, using a genuine internal gear system to physically flip each number card, the same fundamental action that defined the original flip-clock era. The white finish is a lighter, more airport-departure-board-adjacent look than the darker options nearby.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Auto internal gear flip mechanism",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41c1kZ9IKNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN",
     "description": "The black finish and auto-flip action deliver the throwback look without the larger footprint of the KENJIEY pick above.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Auto flip mechanism",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41w5s9hs3NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVHVDSQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVHVDSQM",
     "description": "This flip clock delivers the same core retro flip-card mechanism as the higher-ranked picks at a more accessible price point, a reasonable entry point if you want to try the look before investing in a wood-base or larger centerpiece model. It is explicitly marketed with retro and vintage language, matching this guide's style focus directly.\n\nThe real tradeoff against that pick: Audible click on each flip.\n\nOn the other side, Verify current price and review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Auto flip mechanism",

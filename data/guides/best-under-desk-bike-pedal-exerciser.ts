@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "16,185",
     "imageUrl": "https://m.media-amazon.com/images/I/41vbdc4txHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XLP3WZK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XLP3WZK",
     "description": "The Vaunn is the no-frills option: a 5.4 lb alloy steel pedal exerciser with five levels of friction resistance, an LCD showing count and calories, and quick-release folding for storage.\n\nIt works for arms on a tabletop as well as legs, and non-skid rubber feet help it stay put. It is widely reviewed.\n\nFriction resistance tends to be louder than magnetic, which matters on calls, and five levels is the narrowest range here.",
     "specs": [
       "Resistance: friction, 5 levels",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "18,313",
     "imageUrl": "https://m.media-amazon.com/images/I/41+7zbVyflL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JFTQ2MS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JFTQ2MS",
     "description": "The himaly Mini is the lowest-cost magnetic option here, and magnetic belt-drive resistance should be quieter than the friction models at a similar price.\n\nIt offers eight levels and an LCD showing time, count, calories and distance. At about 4kg it is easy to move, and it works for arms or legs. It is widely reviewed among the magnetic picks.\n\nIt has no app connection, and a light base may shift more than heavier units such as the DeskCycle V2.",
     "specs": [
       "Resistance: magnetic belt drive, 8 levels",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "9,859",
     "imageUrl": "https://m.media-amazon.com/images/I/41cUJFooYIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01E3CPAK0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01E3CPAK0",
     "description": "The Wakeman is the lowest-priced model here and the one to choose if you want no setup at all: it arrives fully assembled.\n\nIt uses friction resistance set by a dial, and its LCD shows time, revolutions, RPM, calories and a scan mode. It folds, weighs 5.82 lb and works for arms or legs.\n\nA dial gives less repeatable settings than numbered levels, and friction resistance tends to be louder than magnetic.",
     "specs": [
       "Resistance: friction, adjustable dial",
@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "8,023",
     "imageUrl": "https://m.media-amazon.com/images/I/41EfhD7GoGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C15YQW98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C15YQW98",
     "description": "The Sunny SF-B023005 is the budget pick for app-guided workouts: Bluetooth connects it to the SunnyFit app, which Sunny says offers more than 1,000 workouts and 10,000 virtual routes.\n\nIt uses stepless friction resistance across 16 levels with a mesh belt drive, which Sunny describes as quieter than standard friction designs. At 11.7 lb it is heavier and steadier than the entry-level models.\n\nIt costs about twice as much as the basic models, and it is still friction resistance rather than magnetic.",
     "specs": [
       "Resistance: stepless friction, 16 levels",
@@ -160,7 +160,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "5,061",
     "imageUrl": "https://m.media-amazon.com/images/I/51rsj24ng8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D85WGTCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D85WGTCQ",
     "description": "The Sunny SF-B020026SMART suits anyone who wants more than pedaling: it combines eight-level magnetic resistance with included 20 lb resistance bands for upper-body exercises, plus the SunnyFit app.\n\nSunny describes it as whisper-quiet, and a floor stabilizer adds steadiness. It weighs 20.5 lb and is cordless.\n\nThe 200 lb maximum user weight is lower than several models here, and it costs more than the YOSUDA Pro, which also has bands.",
     "specs": [
       "Resistance: magnetic, 8 levels",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "5,983",
     "imageUrl": "https://m.media-amazon.com/images/I/317D79BdGEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BDRFMZK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BDRFMZK",
     "description": "The DeskCycle V2 is the most desk-focused model here: DeskCycle lists a height adjustable from 9 to 10 inches and fit under desks as low as 27 inches, and it has the strongest resistance here, up to 39 lb across eight magnetic levels.\n\nA high-inertia flywheel is designed for a smoother pedal stroke, strap-in pedals keep feet in place, and the LCD detaches so you can keep it on the desk. It is rated for 270 lb.\n\nAt 24.7 lb it is heavy to move, and it costs more than most models here.",
     "specs": [
       "Resistance: magnetic, 8 levels, up to 39 lb",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3,559",
     "imageUrl": "https://m.media-amazon.com/images/I/51HpgYlwtaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJNPBTJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJNPBTJ4",
     "description": "The YOSUDA Pro is the pick if noise is the main concern: YOSUDA rates it under 10dB, the lowest claim here, with 16 levels of magnetic resistance.\n\nBluetooth connects it to Kinomap and Zwift, and the 3-in-1 design adds resistance bands. Dual anti-slip feet and a non-slip mat help it stay put, and YOSUDA says it ships 95 percent assembled.\n\nThe 220 lb user limit is lower than the DeskCycle V2's, and it has fewer buyer reviews than the budget models.",
     "specs": [
       "Resistance: magnetic, 16 levels",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "976",
     "imageUrl": "https://m.media-amazon.com/images/I/41-ppoSRPiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085DBBQM9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085DBBQM9",
     "description": "The Exerpeutic 2000M is different from everything else here: an electric motor moves the pedals, so it provides passive movement rather than a workout you power yourself.\n\nA remote on a 6-foot cord adjusts speed without bending down, and an automatic 15-minute timer ends each session. Foldable pedals with straps work for arms or legs, a floor mat is included, and it is rated for 286 lb.\n\nIt is the most expensive model here at the time of writing. If you are considering it for rehabilitation, ask a clinician whether passive movement suits you.",
     "specs": [
       "Drive: electric motor",

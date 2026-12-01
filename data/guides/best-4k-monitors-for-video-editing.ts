@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Morac88L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN",
     "description": "Dell 32 Monitor S3225QS is the top pick in this comparison. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nImmerse yourself in 4K visuals with a va panel, a detail worth checking closely before choosing between this and BenQ PV3200U 32” 4K UHD Monitor for Video Editing.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514BkIrMPiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWTCDHPK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWTCDHPK",
     "description": "BenQ PV3200U 32” 4K UHD Monitor for Video Editing is a strong alternative worth comparing directly against the top pick. 709, 100% srgb and 95% p3, color spaces ensure precise color from edit to upload. Preview how your video looks on iphones/ipads, and iccsync auto-matches color profiles between macbook and monitor to ensure accuracy.\n\nDell 32 Monitor S3225QS covers similar ground, though single-cable solution for display, power (65w), and data is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "True color accuracy for video creators",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OE81re+LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6CKL4HV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6CKL4HV",
     "description": "Samsung 32\" Flat Computer Monitor is a strong alternative worth comparing directly against the top pick. The three-sided borderless display brings a clean and modern aesthetic to any working environment; in a multi-monitor setup, the displays line up seamlessly for a virtually gapless view without distractions. Freesync keeps your monitor and graphics card refresh rate in sync to reduce image tearing; watch movies and play games without any interruptions; even fast scenes look seamless and smooth.\n\nDell 32 Monitor S3225QS is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "All-expansive view",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Immerse yourself in breathtaking 4K visuals with in-plane switching technology. Designed with a sleek, modern aesthetic and an ash white finish, this display features ultra-thin bezels for a refined, minimalist design.\n\nSet next to Dell 32 Monitor S3225QS, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yS5RxYAfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8YSL9RD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8YSL9RD",
     "description": "ASUS ProArt PA329CRV 32 Inch 4K DCI-P3 USB-C Professional Monitor for Mac is the premium option here, positioned above the rest on price. 5-inch 4K (3840 x 2160) LED backlight HDR display with 178 wide-view ips panel. 98% Dci-p3 coverage for vibrant and accurate color reproduction.\n\nDell 32 Monitor S3225QS covers similar ground, though calman verified with factory calibration for excellent delta e < 2 color accuracy is what tips the choice one way or the other.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Large 4K HDR display",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519BukggPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQFF7FBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQFF7FBS",
     "description": "LG 27UP850K-W 27-inch Ultrafine 4K UHD IPS DisplayHDR 400 Computer Monitor is a strong alternative worth comparing directly against the top pick. Stunning image quality in 4K display - the 27-inch uhd 4K (3840 x 2160) display reproduces clear images and vibrant colors with up to 95% dci-p3 color gamut expression. Color your world - explore HDR content the way it was meant to be seen with up to 95% dci-p3 color gamut expression, an elevated color spectrum that brings brilliant color to life.\n\nHeld up against Dell 32 Monitor S3225QS, both cover the basics equally well, what actually separates them is never in the dark - light up your gameplay with enhanced vision.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Stunning image quality in 4K display - the 27-inch uhd 4K",

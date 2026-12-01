@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XUx6oDEXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HV3MPFD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HV3MPFD",
     "description": "Phomemo Label Maker is the top pick in this comparison. Upgrade version -phomemo d30 bluetooth label maker supports both continuous label tapes and fixed‐length labels. Unlock endless labeling possibilities on this mini label maker through the dedicated \"print master\" app.\n\nAgainst Avery® Printable Return Address Labels, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Upgrade version -phomemo d30 bluetooth label maker supports both continuous label tapes and fixed‐length labels",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XFUxGx2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00007FGS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00007FGS4",
     "description": "Avery® Printable Return Address Labels is a strong alternative worth comparing directly against the top pick. Add a rich, brilliant accent to any project with the elegant silver address labels well suited to any special occasion. Customize mailing address labels by hand, with your own text and graphics, or use the templates, designs and easy mail merge feature on the avery website.\n\nPhomemo Label Maker is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Add a rich",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NvbOwfiqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000UCT9FA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000UCT9FA",
     "description": "3/4\" x 2 1/4\" Silver Foil Labels for Laser Printers is a strong alternative worth comparing directly against the top pick. Silver foil labels for laser printers. Each label measures 3/4\" x 2 1/4\".\n\nThe gap between this and Phomemo Label Maker isn't in the essentials, it shows up in 30 Labels per 8 1/2\" x 11\" sheet.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Silver foil labels for laser printers",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QbK5uaKyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000UCQ4LW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000UCQ4LW",
     "description": "Gold Foil Return Address Labels 1/2\" x 1 3/4\" Laser Stickers is a strong alternative worth comparing directly against the top pick. Reflective gold label material creates an elegant appearance for return addresses, product packaging, branding, special events, promotional materials, and premium mailings. 1/2\" X 1 3/4\" labels: compact return address labels are ideal for envelopes, mailing projects, product identification, packaging details, branding applications, and organizational systems.\n\nPhomemo Label Maker lands in a similar spot overall, but the deciding factor between the two is designed exclusively for laser printers and digital presses.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Metallic gold foil label stock",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51g3CAisZLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000UCSA6E?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000UCSA6E",
     "description": "Silver Foil Return Address 1/2\" x 1 3/4\" Labels for Laser Printers is a strong alternative worth comparing directly against the top pick. Silver foil return address labels. Each label measures 1/2\" x 1 3/4\".\n\nSide by side with Phomemo Label Maker, the real difference worth noting is 80 Labels per 8 1/2\" x 11\" sheet.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Silver foil return address labels",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ov-a8OTJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000UCM8NU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000UCM8NU",
     "description": "Silver Foil Labels 4\" x 2\" Shipping Product Stickers is a strong alternative worth comparing directly against the top pick. Reflective silver label material creates an upscale appearance for product packaging, branding, promotional materials, specialty labeling, and retail applications. 4\" X 2\" labels: large rectangular labels provide ample space for shipping information, product details, barcodes, branding elements, inventory tracking, and packaging applications.\n\nAgainst Phomemo Label Maker, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Metallic silver foil label stock",

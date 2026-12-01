@@ -34,7 +34,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71cMYhSQ8+L._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQDM23S4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQDM23S4",
     "description": "The BestOffice is the lowest-cost way here to get a seat that drops to 15.7 inches, with a compact 17.3-inch-wide seat and a mesh back.\n\nThat low minimum is the key feature for shorter users, and the stated 250 lb capacity and adjustable armrests cover the basics. Lumbar support comes from a cushion, which you can at least reposition by hand.\n\nAdjustment is limited beyond height, and the build is basic. For seat-depth adjustment, the SIHOO B100 is the step up.",
     "specs": [
       "Seat height: 15.7–19.3\"",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71YwSR6jIoL._AC_SL1250_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXGB6L96?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXGB6L96",
     "description": "The NEO CHAIR goes slightly lower than the BestOffice, to 15.5 inches, and lists BIFMA certification, an industry standard for office furniture that few chairs at this price mention.\n\nIt has a mesh back, lumbar support, adjustable armrests and tilt. Its 18.9-inch maximum is low, which suits shorter users but limits who else can share it.\n\nPadding is minimal and lumbar adjustment is limited.",
     "specs": [
       "Seat height: 15.5–18.9\"",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/81LG+VImyTL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4C4GPKB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4C4GPKB",
     "description": "The HeroSet suits shorter people who want a leather-style executive look: it combines PU leather and a high backrest with a 14.6-inch minimum seat height, one of the two lowest here.\n\nIt adds adjustable lumbar, 2D armrests and a stated 250 lb capacity at a moderate price. Adjustable lumbar matters for shorter torsos, since fixed lumbar is positioned for an average back.\n\nPU leather holds more heat than mesh, and the listing doesn't mention seat-depth adjustment.",
     "specs": [
       "Seat height: 14.6–18.5\"",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/81R1fahxU2L._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3KYSY3F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3KYSY3F",
     "description": "The Brick Attic is built around the seat-depth problem: its listing describes a compact seat depth intended to keep the front edge from pressing behind shorter users' knees.\n\nIt pairs that with a 15-inch minimum seat height, adjustable lumbar, a headrest and a mesh back at a moderate price, which makes it a well-rounded option if you can't adjust seat depth on your current chair.\n\nThe arms are 2D flip-up, so they fold away but offer limited adjustment. The listing gives no depth measurement, so compare its dimensions with your thigh length if you can.",
     "specs": [
       "Seat height: 15–19\"",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71oIVTS7MrL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5GRYWTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5GRYWTJ",
     "description": "The GTPLAYER is for shorter people who prefer a gaming-style chair: it reaches 15.5 inches, reclines, and comes with lumbar and headrest pillows.\n\nIt also carries a stated 300 lb capacity, higher than most chairs here, and adjustable armrests. The pillows can be repositioned by hand, which helps when a fixed lumbar sits too high for a shorter back.\n\nThe PU leather gaming look won't suit every room, and it holds more heat than mesh. Seat depth isn't listed.",
     "specs": [
       "Seat height: 15.5–19.5\"",
@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/717Tlu+mQKL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8W9CS1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8W9CS1",
     "description": "The COMHOMA's distinguishing feature is a swing mode that lets the chair rock gently, which COMHOMA presents as a way to move while you work.\n\nFor shorter users, it also reaches 15.4 inches, has a mesh back, a lumbar cushion and adjustable armrests, and lists a 250 lb capacity at a low price.\n\nWhether you want a chair that rocks is personal, and it may not suit a shared or quiet space. Lumbar support is a cushion rather than adjustable.",
     "specs": [
       "Seat height: 15.4–18.9\"",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71TkxS-LUHL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5WQ65P2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5WQ65P2",
     "description": "The SIHOO B100 addresses the seat-depth problem directly: its seat depth adjusts, so you can shorten it until the front edge clears the back of your knees with your back against the lumbar.\n\nIt adds adjustable lumbar, a headrest, a mesh back and a stated three-year warranty at a mid-range price, which makes it the most complete ergonomic option here short of the TopJob Mochi.\n\nIts 16.5-inch minimum is the highest in this guide. For the shortest users, or at a desk above standard height, that may still be too high without a footrest.",
     "specs": [
       "Seat height: 16.5–20.5\"",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71rKDjDjbBL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9W7C2H5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9W7C2H5",
     "description": "The TopJob Mochi is the only chair here designed specifically for petite users rather than adapted from a standard size: TopJob sizes the seat depth, seat width and backrest height for smaller frames.\n\nIt also has the lowest minimum seat height in this guide, 14.5 inches, plus adjustable lumbar, 3D armrests and a five-year warranty, the longest here.\n\nIt is the most expensive chair in the guide, and its smaller dimensions are unlikely to suit a household where people of different sizes share one chair.",
     "specs": [
       "Seat height: 14.5–18.5\"",

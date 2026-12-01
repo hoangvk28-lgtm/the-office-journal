@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,090 Amazon ratings",
     "reviews": "13,090 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "7 lb including its magnetic smart cover (not a bare panel weight quoted separately from the case), this is among the most honestly-weighed picks in this guide, the cover is part of the stated figure, not an add-on you discover later. No internal battery means no airline lithium restriction either.\n\nWeight figure includes the case, not a bare-panel number. On price, it comes in below KYY Portable Monitor for Laptop, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Basic 1080p color accuracy.",
     "specs": [
       "15.6-inch 1080P, 1.7 lb including cover",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 82 Amazon ratings",
     "reviews": "82 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414VyKmpPFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXX3416Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXX3416Q",
     "description": "This newer KYY model builds the stand directly into the monitor itself, eliminating a separate case or folio you'd otherwise need to pack, reducing total kit weight versus a monitor-plus-separate-stand combination. 23 inches thick, it's slim enough to slide into most laptop sleeve pockets designed for a 13-14 inch laptop.\n\n6\" 1080P Computer Monitor Screen Extender w/Cover.\n\nOn the other side, Slightly pricier than the base KYY model.",
     "specs": [
       "15.6-inch, built-in stand (no separate case needed)",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 96 Amazon ratings",
     "reviews": "96 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Gi8axYgqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9R8P9LL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9R8P9LL",
     "description": "85 lb this is a well-engineered travel monitor, Editor's Choice recognition from ZDNET, WIRED, and MacWorld reflects real build quality, and its included folding travel cover/stand is factored into the total kit from the start, not an add-on surprise. Dual 10Gbps USB-C hub ports let it double as a peripheral hub for business travel, one less device to pack.\n\nOn the other side, 1080p, not the sharpest resolution here.",
     "specs": [
       "15.6-inch FHD, 1.85 lb with case",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31y1n0H2EtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW",
     "description": "4 lb with it attached), this listing is unusually transparent about the weight difference the case itself makes, a real example of the case-adds-real-weight gap this guide flags. Traveling without the cover saves real weight if you're comfortable with less screen protection in transit.\n\n6\" USB-C Portable Monitor with 100W Pass-Through Charging. 9 lb, a real 60% weight increase over the bare panel. Cover weight, a rare transparency.\n\nOn the other side, Choosing to skip the cover reduces screen protection in transit.",
     "specs": [
       "15.6-inch 1080P, 1.5 lb bare / 2.4 lb with cover",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 11,984 Amazon ratings",
     "reviews": "11,984 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/5130Dsp2DML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "The cheapest pick in this guide, with a slim, ultra-slim profile description, though exact weight with cover isn't as precisely disclosed as the cocopar pick above. No battery here either, so no airline restriction applies.\n\n6 Inch 1080P FHD 60Hz 85% SRGB. Cover weight not as precisely disclosed.\n\nOn the other side, 60Hz only.",
     "specs": [
       "15.6-inch FHD, ultra-slim profile",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3",
     "description": "5K metal-bodied panel, worth the modest weight tradeoff over the cheapest 1080p picks if resolution matters to your travel workflow. Full-size HDMI plus a sleeve case round out the kit.\n\n6\" FHD 60Hz Portable Monitor USB-C HDMI IPS HDR. 5K resolution at a light weight.\n\nOn the other side, 144Hz needs USB-C for full rate.",
     "specs": [
       "16-inch 2.5K QHD, 1.5 lb",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,126 Amazon ratings",
     "reviews": "5,126 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51zvuRNUGoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088TLQR3K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088TLQR3K",
     "description": "7 lb, similar weight to the base KYY pick, but this one ships with a mini-HDMI-to-HDMI cable and a screen protector in the box, saving you from packing or buying those separately for console use on the road. That's a genuine reduction in total kit items to track, even if the base monitor weight is the same.\n\n5K QHD 110% SRGB 144Hz USB-C. The real tradeoff against that pick: Same mini-HDMI limitation as the base model.\n\nOn the other side, Basic 1080p color accuracy.",
     "specs": [
       "15.6-inch 1080P, 1.7 lb",
@@ -398,7 +398,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,044 Amazon ratings",
     "reviews": "2,044 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Vtb2coigL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMC4BYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMC4BYJ",
     "description": "Included as the honest heavyweight in this guide, its full metal chassis and 4K panel add real weight over the lighter picks here, a genuine tradeoff for color-sensitive work while traveling. If lightweight is your only priority, this isn't your pick.\n\n6'' FHD 1080P USB C HDMI Gaming Monitor.\n\nOn the other side, Overkill if lightweight is your only priority.",
     "specs": [
       "15.6-inch 4K UHD, 145% SRGB claimed",

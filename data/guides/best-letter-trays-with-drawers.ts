@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51piRzlyzJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY734LC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY734LC4",
     "description": "Simple Trending 4-Tier Desk File Organizer is the strongest all-around choice here. The structure of the organizer is simple and comes with easy-to-understand installation instructions, you can easily complete the assembly within 5 minutes.\n\nAgainst Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "4 tier organizer size:15.2\" d x 10.75\" w x 11.8\" h",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is a strong alternative worth comparing directly against the top pick. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nAgainst Simple Trending 4-Tier Desk File Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5 tier letter tray with handle pull out trays",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419U84C9+PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLVWCHYG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLVWCHYG",
     "description": "STORi STAX Plastic Stackable Organizer Drawers (Set of 2) Clear is a strong alternative worth comparing directly against the top pick. American made with high-quality, durable bpa-free plastic. Multipurpose storage bins will help maximize space around the home, allowing you to keep every room tidy.\n\nSet next to Simple Trending 4-Tier Desk File Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "American made with high-quality, durable bpa-free plastic",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nFDaPFVpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0784T2714?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0784T2714",
     "description": "EXERZ Paper Sorter 3 Tier Drawers A4 / Multifunctional Desk Organiser/Letter is the priciest pick in this lineup. Exerz mesh metal desk organiser with 3 pulling-out drawers which are large enough to hold a4 papers;.\n\nSet next to Simple Trending 4-Tier Desk File Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Exerz mesh metal desk organiser with 3 pulling-out drawers",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UeKMvAmEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Q2MF2VM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Q2MF2VM",
     "description": "SETTFRFE 4-Tier Metal Desk Organizer-Paper Letter Tray with Drawer, Black is a strong alternative worth comparing directly against the top pick. Made from steel with a black powder coated finish, this letter tray resists rust and holds its shape. This paper tray organizer uses upright stacking to save desk space while keeping documents visible.\n\nSide by side with Simple Trending 4-Tier Desk File Organizer, the real difference worth noting is the built-in drawer holds pens, sticky notes, paper clips, and other small office tools.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Metal mesh construction",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kzOarW2LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN1TZZ9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN1TZZ9W",
     "description": "WALI Desk File Organizer is a strong alternative worth comparing directly against the top pick. Wali desktop file organizer is crafted from thickened steel metal wire mesh, featuring dense small mesh to hold desk supplies steadily. Documents are organized by the vertical file folder organizer.\n\nNo complicated tools or tedious steps, which is the main thing that distinguishes this pick from Simple Trending 4-Tier Desk File Organizer.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "All-in-one desk organizer",

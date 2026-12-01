@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/41akKVWuazL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGWYZHTS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGWYZHTS",
     "description": "On price, it's actually priced above Mamol 34 Inch Curved Computer Privacy Screen Filter for 21:9 Aspect Ratio, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "34 inch, 21:9 aspect ratio, curved-compatible",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "681",
     "imageUrl": "https://m.media-amazon.com/images/I/41gkOv8rF0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5LHLQK8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5LHLQK8",
     "description": "On the other side, Single unit only.",
     "specs": [
       "34 inch, 21:9 aspect ratio, curved-compatible",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "352",
     "imageUrl": "https://m.media-amazon.com/images/I/412Hu2re4lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42GNG5Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42GNG5Z",
     "description": "On the other side, No blue-light filtering, unlike some other 34 inch picks.",
     "specs": [
       "34 inch, 21:9 aspect ratio",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "187",
     "imageUrl": "https://m.media-amazon.com/images/I/41lO-lCK1HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8QGHFQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8QGHFQ3",
     "description": "The real tradeoff against that pick: Lower rating than the 34 inch options.\n\nOn the other side, Lower rating than the 34 inch options.",
     "specs": [
       "30 inch, 21:9, curved-compatible, gaming-oriented",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "55",
     "imageUrl": "https://m.media-amazon.com/images/I/411NsnC-QvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCS8XFM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCS8XFM8",
     "description": "At the same price as the APeiSi alternative, this bundles the most features among 30 inch options: anti-glare, blue-light filtering, UV protection, and an anti-scratch surface.",
     "specs": [
       "30 inch, 21:9, curved-compatible",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "43",
     "imageUrl": "https://m.media-amazon.com/images/I/41Gv0o8Ex9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQDV77D5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQDV77D5",
     "description": "A lower-priced 34 inch option bundling anti-glare and blue-light filtering, though the lowest rating among the 34 inch picks in this comparison.\n\nOn the other side, Lowest rating among the 34 inch options in this comparison.",
     "specs": [
       "34 inch, 21:9 aspect ratio",
@@ -338,7 +338,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "102",
     "imageUrl": "https://m.media-amazon.com/images/I/41SFiqVpbYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092TL5SJC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092TL5SJC",
     "description": "Lists exact active dimensions of 31 1/4 by 13 3/8 inches for buyers who want to verify fit precisely rather than relying on diagonal size alone.",
     "specs": [
       "34 inch diagonal, curved-compatible, 31 1/4 x 13 3/8 inch active area"

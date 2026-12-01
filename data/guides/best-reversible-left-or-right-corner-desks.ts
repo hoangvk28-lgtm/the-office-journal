@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hcrt5qu9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZWPVRWT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZWPVRWT",
     "description": "95 Inch Thicker Desktop is the top pick in this comparison. No more crawling under your desk for outlets! This reversible l desk can be tucked neatly into a corner or reversed to fit your setup with large legroom.\n\nSide by side with Acrolix L Shaped Electric Standing Desk, 59x40 Reversible, Oak, the real difference worth noting is nobody likes a complicated assembly process.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Built-in power outlets",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FRtIV7nIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6VTWXRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6VTWXRR",
     "description": "Acrolix L Shaped Electric Standing Desk, 59x40 Reversible, Oak is a strong alternative worth comparing directly against the top pick. The large l-shaped desktop installs with the long side on the left or right, giving flexible space for dual or triple monitors, laptop and accessories in home offices or gaming setups. Stable 176 lb capacity with quiet lift: reinforced steel frame and dual-crossbar system support heavy multi-monitor setups with minimal wobble at full height.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Reversible l-shape fits any corner layout",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519DYV95cVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGQW3W83?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGQW3W83",
     "description": "Tribesigns 83-Inch Large L Shaped Desk is a strong alternative worth comparing directly against the top pick. The thoughtful l-shaped design fits seamlessly into room corners, turning previously unused areas into a practical home office or gaming station. With dimensions of 83\"(l) x 63\" (w) x 24\"(d) x 30\" (h), the l shaped standing desk effortlessly accommodates home office work, gaming marathons, or productive writing sessions.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Space utilization masterpiece",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LwPZ6eN8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXXWPZRD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXXWPZRD",
     "description": "PRAISUN 55 Inch L Shaped Office Desk with Power Outlets and Type-C Port is a strong alternative worth comparing directly against the top pick. Stay fully charged with 4 ac outlets, 1 USB port, and 1 type-c port, well suited to your laptop, phone, speakers, gaming console, or desk lamp. 3 Fabric drawers of the computer desk with drawers give you hidden space for notebooks, controllers, pens, and office or gaming accessories, keeping your desktop clean and focused.\n\n95 Inch Thicker Desktop, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Power up easily with built-in charging station",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4171N1gTjZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPFVBDX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPFVBDX6",
     "description": "OffiGo 71 Inch Reversible L Shaped Electric Standing Desk is the premium option here, positioned above the rest on price. The sit stand up desk features of spacious workspace, suitable for home offices and gaming.\n\n95 Inch Thicker Desktop is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Adjustable height standing desk",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IqOZIlVaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2XT47K3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2XT47K3",
     "description": "Tribesigns L Shaped Computer Desk with Storage Drawers is a strong alternative worth comparing directly against the top pick. Come with 2 spacious desktops that help this corner desk keep multiple computers, laptops and scatter things around. Our industrial desk has two different design of boards, you can install the storage drawers on the left or right according to your needs.\n\n95 Inch Thicker Desktop, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Spacious working area",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jAHaVcRbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX6PLLFM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX6PLLFM",
     "description": "ODK 53\" L Shaped Gaming Desk with Shelves is a strong alternative worth comparing directly against the top pick. This l-shaped computer desk features integrated storage solutions: dual shelves, a cpu stand, an accessory hook, and a tool bag. Equipped with 3 ac outlets and 2 USB ports, providing centralized power access for desktop equipment and mobile devices.\n\n95 Inch Thicker Desktop covers similar ground, though matching installation tools and pre-labeled assembly parts to help you get it together quickly is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "L-shaped computer desk features integrated storage solutions: dual shelves",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hszLYNVaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSZ7KFWV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSZ7KFWV",
     "description": "Sagenest L Shaped Desk is a low-cost pick that doesn't skip the essentials. This 50 inch l shaped computer desk is fully reversible, letting you assemble the short side on the left or right to fit your corner space. This l-shaped computer desk is built with a reinforced steel frame and x-shaped crossbars, supporting up to 176 lbs without wobbling.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Reversible l shaped desk for any room",

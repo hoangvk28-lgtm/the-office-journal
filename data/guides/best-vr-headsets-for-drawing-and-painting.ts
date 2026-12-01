@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319PFtNQZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP",
     "description": "TECKNET VR Headset for Phone with Bluetooth Controller is the top pick in this comparison. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Comes with a responsive bluetooth controller for precise operation.\n\n3D VR Headset for Kids + Android Remote is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wlAmLbVPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH5G4KRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH5G4KRT",
     "description": "3D VR Headset for Kids + Android Remote is a strong alternative worth comparing directly against the top pick. 0 fits more phone models than any other vr model. Free vr content - our vr headsets come with vr apps & videos for iphones and android for beginners.\n\nAgainst TECKNET VR Headset for Phone with Bluetooth Controller, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Compatibility - feebz vr headset for iphone & android model 2.0 fits",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mpAtZwE6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YRLKC6V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YRLKC6V",
     "description": "VR Headset 3D VR Glasses Universal Virtual Reality Goggles Support 360°Panorama is a strong alternative worth comparing directly against the top pick. Gaming and watching movies with virtual reality headsets work best when your eyes properly align with the screen box. 7-7 inch mobile phones, compatible with more types of large-screen mobile phones.\n\nThis premium vr headset is the well suited present for father's day, halloween, easter, or christmas, which is the main thing that distinguishes this pick from TECKNET VR Headset for Phone with Bluetooth Controller.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Support for myopia users",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I2k3NGEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN",
     "description": "TECKNET VR Headset for Phone is a strong alternative worth comparing directly against the top pick. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes.\n\nSet next to TECKNET VR Headset for Phone with Bluetooth Controller, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 3D experience",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lMTS6hA2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5PRPW1R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5PRPW1R",
     "description": "COCERKET Smartphone VR Headset with Built‐in Headphones is a strong alternative worth comparing directly against the top pick. This vr headset is the latest version, offering significantly improved comfort and focus accuracy. Compared to vr goggles on the market, it is the best feature of having high quality headphones.\n\nTECKNET VR Headset for Phone with Bluetooth Controller covers similar ground, though vr glasses do not require a bluetooth controller is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vr headset is the latest version",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yucfUXqNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK8BK66S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK8BK66S",
     "description": "3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen is a strong alternative worth comparing directly against the top pick. Gaming and watching movies with virtual reality headsets work best when your eyes properly align with the screen box. 5-7inch mobile phones, compatible with more types of large-screen mobile phones.\n\nThis premium vr headset is the well suited present for father's day, halloween, easter, or christmas, a detail worth checking closely before choosing between this and TECKNET VR Headset for Phone with Bluetooth Controller.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Support for myopia users",

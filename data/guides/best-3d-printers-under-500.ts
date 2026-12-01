@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LohHrfLiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H94B2NCD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H94B2NCD",
     "description": "AOSEED AI 3D Printer for Kids is the top pick in this comparison. Pla comes in multiple colors, but this printer supports single-color printing only. A home toy factory with endless diy fun: this mini 3D printer brings a toy factory home, helping families make new toys without extra store trips.\n\nSide by side with Entina TINA2C 3D Printer for Kids & Beginners, the real difference worth noting is designed as a 3D printer for kids, it makes every project simple.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Pla comes in multiple colors",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eiIgTaoqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R",
     "description": "Entina TINA2C 3D Printer for Kids & Beginners is the best-value option in this roundup, priced lowest without a real capability gap. Tina2c mini 3D printer is designed for first-time users and kids, with guided setup through the poloprint cloud app. Powered by the poloprint cloud app, users can access ai-powered search, photo-to-print features, and 20+ creative modules.\n\nSet next to AOSEED AI 3D Printer for Kids, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Easy start, beginner friendly 3D printer",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CPkZdKzaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQMJ8QQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQMJ8QQT",
     "description": "Bambu Lab A1 mini 3D Printer + LED Lamp Kit is a strong alternative worth comparing directly against the top pick. A1 mini + LED lamp kit for creative light projects: bring your ideas to life with the included LED lamp kit. Access makerworld’s huge library of ready-to-print models, manage prints through the bambu handy app, and enjoy a connected ecosystem designed to make 3D printing easier, smarter, and more enjoyable.\n\nSet next to AOSEED AI 3D Printer for Kids, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "A1 mini + LED lamp kit for creative light",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QJrtDu-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161",
     "description": "FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is a strong alternative worth comparing directly against the top pick. Powered by an all-metal corexy frame and 20,000mm/s2 acceleration, adventurer 5m pro reaches speeds up to 600mm/s.\n\nSet next to AOSEED AI 3D Printer for Kids, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Powered by an all-metal corexy frame",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hCi0WWGNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHDS1DMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHDS1DMC",
     "description": "Bambu Lab P1S Combo is the top-tier pick in this comparison. Up to 16 colors: bring your designs to life with vibrant multi-color/multi-material printing capabilities, well suited to showcasing your creativity. 500Mm/s and 20000 mm/s2 acceleration true high speed: don't wait around for your masterpieces.\n\nSide by side with AOSEED AI 3D Printer for Kids, the real difference worth noting is set up in 15 minutes: spend more time printing and less time setting up.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Up to 16 colors",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a strong alternative worth comparing directly against the top pick. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nCombines a 280°c direct drive extruder with dual-fan cooling and vibration compensation, which is the main thing that distinguishes this pick from AOSEED AI 3D Printer for Kids.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "One-click automatic printing",

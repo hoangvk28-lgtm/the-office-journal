@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k966wKO6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ",
     "description": "Lamicall 6 Pack Rotatable Cord Organizer is the strongest all-around choice here. Tired of cables getting stuck or popping out with traditional clips? Our cord holder clips are equipped with a spring open-close mechanism that combines a 60° rotation shaft and a thoughtfully angled opening.\n\nHeld up against Cable Organizer - Give Every Cord a Home So It's Easy to Find and Grab, both cover the basics equally well, what actually separates them is tired of sticky mess and damaged surface from ordinary adhesive?.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Tired of cables getting stuck or popping out with traditional clips",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417tPOwqNcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDTDPDT4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDTDPDT4",
     "description": "Cable Organizer - Give Every Cord a Home So It's Easy to Find and Grab is a strong alternative worth comparing directly against the top pick. Strong self-adhesive hooks stick securely to smooth surfaces like desks, walls, tiles, glass, and cabinets. Made from soft, durable silicone, these cable ties are flexible, washable, and reusable.\n\nSide by side with Lamicall 6 Pack Rotatable Cord Organizer, the real difference worth noting is ideal for phone chargers, USB cables, laptop cords, kitchen appliances, and thicker power cables.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "No-drill adhesive hook organizer",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4115T8apcCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F86B57ZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F86B57ZP",
     "description": "Command Plastic Cord Bundlers is the priciest pick in this lineup. 12 White bundlers, 24 medium strips. Wall cord hider works without leaving holes, marks or sticky residue on a variety of surfaces and removes cleanly when you want to reorganize your electrical cables and lightning cables without tools.\n\nAgainst Lamicall 6 Pack Rotatable Cord Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "12 White bundlers, 24 medium strips",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PJvGRwpcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ8NQCWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ8NQCWG",
     "description": "Under Desk Cable Management Tray is a strong alternative worth comparing directly against the top pick. Achieve seamless cable management under desk without drilling or damaging your workspace. The unique side-opening design allows you to easily hide a large number of cables inside the cable management under the desk, while also allowing you to move wires without removing the cable management tray.\n\nSet next to Lamicall 6 Pack Rotatable Cord Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "No-drill installation & universal compatibility",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513-9bvzgGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LZMSCVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LZMSCVR",
     "description": "8 Pack Heavy Duty Large 13-inch Extension Cord Storage Extendable Cable Ties is a strong alternative worth comparing directly against the top pick. A convenient and simple solution with our cable storage strap for organizing extension cable, hoses, rope, and more in the garage, shed storage, workstation, warehouse, home, camper, vehicle, RV, or boat. Made with industrial-grade polypropylene and nylon.\n\nSide by side with Lamicall 6 Pack Rotatable Cord Organizer, the real difference worth noting is each unit measure at 5 1/2 inches in length, 2 inches in width, and 1/4 inches in height.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Convenient and simple solution with our cable storage strap for organizing extension cable",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514hrhDbu4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPLRX32S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPLRX32S",
     "description": "Under Desk Cable Management Tray White is a strong alternative worth comparing directly against the top pick. No need to drilling holes - instead of damaging to your desk, our under desk cable management tray can be hanged directly to desk frames and change its position easily as you like, unlike others screw installation. Unique-designed management - comes with anti-scratch mats, effectively avoid the clip to scratch the desktop which compared with other wire organizer.\n\nHeld up against Lamicall 6 Pack Rotatable Cord Organizer, both cover the basics equally well, what actually separates them is save storage space - no more mess.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "No need to drilling holes - instead of damaging to your desk",

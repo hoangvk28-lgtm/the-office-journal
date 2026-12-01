@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41brvuY+FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG7HG8L1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG7HG8L1",
     "description": "On price, it comes in below Vari VariDesk Pro Plus 48, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires a large desk to accommodate the full footprint.",
     "specs": [
       "48 inch platform"
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,418",
     "imageUrl": "https://m.media-amazon.com/images/I/41oOz8w2OYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8",
     "description": "On the other side, Highest price in this comparison.",
     "specs": [
       "48 inch platform, 11 height settings"
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "412",
     "imageUrl": "https://m.media-amazon.com/images/I/519TulaiIFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8V8WCNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8V8WCNV",
     "description": "A separate 48 inch VIVO listing at a higher price than the K Series equivalent, worth comparing directly since the platform size is identical.",
     "specs": [
       "48 inch platform"
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "387",
     "imageUrl": "https://m.media-amazon.com/images/I/41iLOFraj3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMG121PC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMG121PC",
     "description": "The white finish version of VIVO's 48 inch converter, confirmed explicitly in the listing, useful if a white desk aesthetic matters to your setup.",
     "specs": [
       "48 inch platform, confirmed white finish"
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "743",
     "imageUrl": "https://m.media-amazon.com/images/I/41ljwbh0mjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XKLMMNM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XKLMMNM",
     "description": "On the other side, Higher price than the VIVO K Series 48 inch alternative.",
     "specs": [
       "48 inch platform, extra large desk riser"

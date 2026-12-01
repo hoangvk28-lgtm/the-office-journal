@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51VmsHegsZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A9ZJ84K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A9ZJ84K",
     "description": "A plain black case and a simple dial with no extra buttons or readouts make this the cleanest looking pick in our verified pool, based on the listing photos. Its quiet sweep movement is a bonus for a minimalist setup where you don't want visual or audible clutter.\n\nOn price, it's priced at an unlisted price you'll need to confirm on Amazon, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Plain analog dial, no extra readouts",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DeMvzCZ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL",
     "description": "This is described as a modern desk accessory in the listing, and the black finish with a simple digit layout backs that up, cleaner looking than clocks with a cluster of visible buttons. It's corded, so plan for a nearby outlet.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Black modern LED display",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41LfoqpRSML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV",
     "description": "The included remote means you don't need physical buttons on the unit itself for everyday adjustments, which keeps the visible face cleaner than clocks you operate by hand, based on the listing. It's corded, so an outlet needs to be nearby.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Blue LED display",

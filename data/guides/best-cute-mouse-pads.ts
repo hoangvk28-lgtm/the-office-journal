@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41erhE3l4XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4J24PK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4J24PK",
     "description": "Scalloped Desk Mat is the strongest all-around choice here. 7\" dimensions provide ample space for your keyboard, mouse, and other desk essentials. Premium PU leather construction - made with high-quality PU leather featuring a classic checkered pattern, offering both style and durability.\n\nSet next to TIRANVERA Desk Cover Mat, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "well suited size for your desk - large 31.5\" x",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51h+3uLKEcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWRHRMP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWRHRMP3",
     "description": "TIRANVERA Desk Cover Mat is a strong alternative worth comparing directly against the top pick. 7 in, offering a wide area for keyboards and mouse to move around. Surfacewith comfortable surface and breathable material to the pads.\n\nScalloped Desk Mat is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large mouse pad",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yKPBklJaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXKJ33R9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXKJ33R9",
     "description": "Aesthetic Desk Mat is a low-cost pick that doesn't skip the essentials. 8\") for desk provides generous space for your keyboard, mouse, and other office supplies. Crafted from high-quality rubber with a dense foam structure, this mouse pad is soft, elastic, and odor-free.\n\nScalloped Desk Mat is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Large extended size",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515kp2qEtdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1YFNYFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1YFNYFC",
     "description": "Cute Frog Mouse Pad Desk Pad Kawaii Green Decor Mat is a strong alternative worth comparing directly against the top pick. Handpicked pattern are more attractive. Thick cloth padding at top of the mousepad gaming mouse pad allows for optimum speed and accurate control while gaming.\n\nScalloped Desk Mat is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Original design mouse mat",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WwErjlYLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCNG57LT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCNG57LT",
     "description": "Cute Gaming Mouse Pad Desk Pad Kawaii Pink Purple Gold Clouds Mousepad XL Large is a strong alternative worth comparing directly against the top pick. We choose beautiful and trendy patterns and use superior printing technology to ensure vibrant colors. Offers a smooth tracking surface for your mouse, accurate and controllable.\n\nSet next to Scalloped Desk Mat, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Cute gaming mouse pad",
@@ -355,7 +355,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412THJn5L4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D78NQHXW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D78NQHXW",
     "description": "LIMKRIAN Cat Mouse Pad is a strong alternative worth comparing directly against the top pick. Features a pastel pink japanese cake shop with cherry blossoms in full bloom, plus four adorable white cats lounging outdoors. 8 inches, this large mouse pad for desk provides ample space for your keyboard, mouse, and other desktop accessories.\n\nWeighing this against Scalloped Desk Mat, reinforced with precision‐stitched edges to resist fraying, curling, and deformation over time ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Kawaii anime dessert house design",
@@ -383,7 +383,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412K37diugL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4YRP96G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4YRP96G",
     "description": "JIKIOU Ergonomic Keyboard Wrist Rest & Large Mouse Pad& Mouse Wrist & Cup Pad is the priciest pick in this lineup. JIKIOU rainbow color draws its unique design inspiration from rainbow in the sky, symbolizing good luck. The comfortable memory foam-filled cushion and ergonomic structure conform to your wrist for maximum comfort and support, it reduces wrist irritation and wrist pain, helps treat and prevent carpal tunnel syndrome.\n\nWeighing this against Scalloped Desk Mat, cute cloud mouse pad doubles as a computer desk mat to protect your desk from scratches and wear ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Rainbow color",
@@ -411,7 +411,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tQhLOcvPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F313HQZF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F313HQZF",
     "description": "8 inch is a strong alternative worth comparing directly against the top pick. 8 inch, which is big enough to fit your full-sized keyboard, mouse, laptop, or other item on the desk, providing more space for professional gaming or office work. This extended mouse pad is easy to be cleaned by wet rag or washed, no deformation and much durable than other ones.\n\nThe gap between this and Scalloped Desk Mat isn't in the essentials, it shows up in the water resistant coating effectively prevent the damage from spilled water or drinks.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large and extended size",

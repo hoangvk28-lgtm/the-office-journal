@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415hNNR005L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTYK375G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTYK375G",
     "description": "This is the only pick in this comparison built specifically around Samsung and Android wireless charging standards rather than Apple's ecosystem, giving Android users a dedicated 3-in-1 stand rather than an Apple-focused station that may not fully support their phone and watch.\n\nAgainst the Apple-focused 3-in-1 pick below, the core function is the same, simultaneous wireless charging for a phone, watch, and earbuds, just built around the opposite ecosystem's specific wireless charging standards.\n\nBest for Android and Samsung device owners who want a dedicated wireless charging stand built for their ecosystem rather than an Apple-focused alternative.",
     "specs": [
       "3-in-1 wireless charging stand",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gbCRNwyHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3BWY3Y6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3BWY3Y6",
     "description": "This bamboo organizer works with any device via standard charging cables rather than being locked to one wireless charging ecosystem, meaning it charges phones, tablets, and earbuds from any brand as long as you supply the cables and a power source.\n\nThe listing explicitly notes the power adapter is not included, an important detail to factor into your real total cost, since you'll need your own USB wall adapter or powered hub to actually power the devices sitting in the organizer.\n\nBest for buyers with a mix of device brands who want a universal cable-based organizer and already own a compatible USB power adapter.",
     "specs": [
       "Natural bamboo desk organizer",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ofaLpULOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6RCKDM4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6RCKDM4",
     "description": "This station is built specifically around Apple's wireless charging standards for iPhone, Apple Watch, and AirPods simultaneously, giving Apple device owners a dedicated wireless option rather than the Android-focused pick above.\n\nAgainst the bamboo cable organizer, this skips cables entirely for supported Apple devices, at the cost of only working with Apple's specific wireless charging standards rather than any device brand.\n\nBest for Apple device owners specifically who want simultaneous wireless charging for their iPhone, Apple Watch, and AirPods without cables.",
     "specs": [
       "3-in-1 wireless charging for Apple devices",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41w2cwyItLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ZXWGN4C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ZXWGN4C",
     "description": "This Pezin & Hulin stand includes two dedicated holders specifically shaped for a watch and earbuds case, cable-based rather than wireless, giving physical organization for these smaller accessories that the base bamboo organizer above doesn't specifically shape for.\n\nAgainst the plain bamboo organizer, this adds those dedicated small-accessory holders at a few dollars more, still requiring your own cables and power adapter since none is stated as included.\n\nBest for buyers who specifically want dedicated, shaped holders for a smartwatch and earbuds case alongside general phone charging organization.",
     "specs": [
       "Dedicated watch and earbuds case holders",

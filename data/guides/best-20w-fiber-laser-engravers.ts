@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BjIxJO-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBD9YP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBD9YP3",
     "description": "ComMarker B6 20W Fiber Laser Engraver punches above its price tier. Commarker b6 laser engraving machine uses 20w jpt m7 laser source with engraving speed 15,000mm/s. Commarker b6 20w fiber laser engraving machine with touch screen for auto focus, compact size only 13kg.\n\nAdd to that Fiber laser marking engraver supports lightburn and ezcad2 (we provide). This fiber laser engraving machine can engrave stainless steel (best results), aluminum, gold, silver and alloys, and mark most painted products and non-transparent plastics. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Commarker b6 laser engraving machine uses 20w jpt m7 laser source",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CW6VcS-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK1HVN69?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK1HVN69",
     "description": "Dig into the spec sheet and LaserPecker LP5 20W Fiber & Diode Dual Laser Engraver holds up. Start engraving during customer wait times, well suited to mall kiosks. 02kg): half the weight of similar engravers.\n\nLds system creates depth-controlled coins/relief art, turn scrap into $50+ jewelry; 80% less test runs with material test array. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Start engraving during customer wait times, well suited to mall kiosks",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CsDfbUjxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH8FC7CR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH8FC7CR",
     "description": "39mW) MAX Handheld Laser Engraving Machine punches above its price tier. Introduction-wtttools handheld laser engraver, with high quality max laser source and smart design which is convenient for marking. 05m³, and there is a host handle at the machine which is easy to carry and do not limit by the space.\n\nAdd to that High performance-there is a 8” touch screen on the fiber marking machine which is embed linux system that adopts 8 core processor and shows stable engraving performance. Wide applications-the handheld laser marker machine engrave many materials, including metal and non-metal materials, such as gold, silver, copper steel, paper, plastic, leather, etc. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Introduction-wtttools handheld laser engraver, with high quality max laser source",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PjF1hHeRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQTGDJDJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQTGDJDJ",
     "description": "01mm Ultra-precision Laser Cutter and Engraver Machine and is built around ultra-precision engraving, positioning it for 20w fiber buyers specifically.\n\nVersatile 2-in-1 Laser Cutter & Engraver is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 20w fiber, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Ultra-Precision Engraving",

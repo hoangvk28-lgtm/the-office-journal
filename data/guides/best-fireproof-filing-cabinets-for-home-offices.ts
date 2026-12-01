@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,174 Amazon ratings",
     "reviews": "5,174 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31VGu0v5vDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3MB5F56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3MB5F56",
     "description": "Honesty check: this listing does not state any UL or ETL fireproof certification, so despite its 71-inch steel body and lockable doors, it should be treated as a heavy-duty storage cabinet rather than a fire-rated safe.\n\nIf your main goal is a fireproof unit, this cabinet is not it, regardless of how solid its steel construction feels. It is included here as the sturdiest standard cabinet in this search category, a reasonable choice for general lockable storage and document security against casual access, but not against fire.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "2 doors, 5 adjustable shelves",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,373 Amazon ratings",
     "reviews": "1,373 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31jEnVOg-UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CR18R9YM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CR18R9YM",
     "description": "Honesty check: no fireproof or fire-resistant claim appears anywhere in this listing, so treat it strictly as a locking metal cabinet, not a fire-safety product. It ships fully assembled and fits letter, legal, and A4 hanging files, with rolling casters for under-desk placement.\n\nThe lock adds protection against casual access to sensitive documents, which is a real and useful feature, but it is a completely separate function from fire protection and should not be confused with one.",
     "specs": [
       "2 drawers, fully assembled",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,373 Amazon ratings",
     "reviews": "1,373 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Nz-Myx-1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7",
     "description": "Honesty check: this three-drawer cabinet's listing makes no fireproof or fire-resistant claim, so it is a standard metal filing cabinet included as a low-cost alternative, not a fire-rated unit. It ships fully assembled and fits letter, legal, and A4 hanging files across its three drawers.\n\nIf document security against casual access is your goal, the lock on the top drawer serves that purpose reasonably well, but it offers no meaningful protection in an actual fire.\n\nThat said, no fireproof or fire-resistant claim in the listing.",
     "specs": [
       "3 drawers, fully assembled",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,671 Amazon ratings",
     "reviews": "1,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31ukHwAN+yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTNJY2HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTNJY2HB",
     "description": "Honesty check: this lateral cabinet's listing does not mention fireproofing, fire resistance, or any UL/ETL certification, so it should be evaluated purely as a standard metal filing cabinet. Its wider lateral drawer body fits letter, legal, and A4 hanging files and needs more side clearance than a vertical cabinet.\n\n2 stars, feedback is solid. If you came to this category specifically for fire protection, this cabinet does not deliver it, though it remains a reasonable lateral filing option for general document storage and lockable access security.",
     "specs": [
       "2 drawers, lateral orientation",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,425 Amazon ratings",
     "reviews": "1,425 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Aix6uWuJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94",
     "description": "Honesty check: no fireproof, fire-resistant, or certification claim appears in this listing. Its fabric drawer fronts and extended 24-inch desktop surface make it a low-cost general filing and small workspace option, not a fire-safety product of any kind. Fabric drawers are also less heat and flame resistant than steel, so of all the picks here, this is the least suited to even a loose analogy of fire resistance, and buyers seeking genuine fireproofing should look elsewhere entirely. Most affordable pick in this list.",
     "specs": [
       "2 drawers, fabric drawer fronts",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 616 Amazon ratings",
     "reviews": "616 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31cXnfFFSML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQL795FX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQL795FX",
     "description": "Honesty check: like every other pick in this guide, this listing makes no fireproof or fire-resistant claim, so it is a standard narrow steel cabinet, not a fire-safety product. It fits letter, A4, and legal files and is the lowest-priced pick here, with a compact footprint that suits tight home offices.\n\nIf space and budget are your priorities and you are storing non-critical documents, this is a reasonable standard cabinet, but treat any resemblance to fire resistance as coincidental rather than certified.\n\nThe standout detail is that compact footprint suits tight home offices. Balancing that out, no fireproof or fire-resistant claim in the listing.",
     "specs": [
       "2 drawers, narrow vertical design",

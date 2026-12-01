@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jsh07Uo1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJ2QJX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJ2QJX3",
     "description": "32\" 4K UHD IPS Monitor is the top pick in this comparison. Designed for native 4K@60hz gameplay on ps5 and xbox series x.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32-Inch 4K canvas for productivity",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519yG3CUXUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW",
     "description": "Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant visuals for exhilarating gameplay that’s more immersive than ever before. Qhd resolution (2560 x 1440) boasts incredibly detailed, pin-sharp images.\n\nSet next to 32\" 4K UHD IPS Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41esrZWvyiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7G6F8BY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7G6F8BY",
     "description": "ASUS VP327Q 32 Inch 4K UHD Computer Monitor is a strong alternative worth comparing directly against the top pick. 5-Inch 4K uhd display: maximize productivity and enjoy breathtaking movie marathons with 4x the pixel density. Protect your vision during long work shifts or late-night gaming.\n\n32\" 4K UHD IPS Monitor covers similar ground, though achieve silky-smooth visual performance without screen tearing or frustrating lag is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "31.5-Inch 4K uhd display: maximize productivity and enjoy breathtaking movie marathons with 4x the pixel density",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tRcxHryQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H46VR54K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H46VR54K",
     "description": "ASUS VA32UQSB 32 Inch IPS 4K Monitor is the top-tier pick in this comparison. 5-Inch, 4K uhd (3840 x 2160) resolution display with ips 178° wide viewing angle for sharp and immersive visuals. Extensive connectivity including dual HDMI, displayport and USB hub.\n\n32\" 4K UHD IPS Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "31.5-Inch, 4K uhd (3840 x 2160) resolution display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4149j80u+9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H85TLJML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H85TLJML",
     "description": "Samsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32\" viewfinity s7 (s71h) 4K uhd monitors provide exceptional clarity for professionals across all industries. More screen space enables the creation of intricate designs, complex diagrams, and dynamic video content.\n\n32\" 4K UHD IPS Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 32\" viewfinity s7 (s71h) 4K uhd monitors provide exceptional clarity for professionals across all industries",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d1mHLvDbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQXKKBDF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQXKKBDF",
     "description": "LG 32UP83AK-W 32-inch Ultrafine 4K UHD (3840 x 2160) IPS Computer Monitor is a strong alternative worth comparing directly against the top pick. Details mastered - experience the brilliance of ultra HD with 4K uhd resolution (3840x2160), delivering over 8 million pixels for image detail and clarity. Hdr10 elevates picture quality for a more dynamic visual immersion experience and enhanced color of HDR content.\n\nNever in the dark - light up your gameplay with enhanced vision, a detail worth checking closely before choosing between this and 32\" 4K UHD IPS Monitor.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Details mastered - experience the brilliance of ultra HD with 4K uhd resolution (3840x2160)",

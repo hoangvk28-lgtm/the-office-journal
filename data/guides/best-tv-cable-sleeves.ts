@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hrgP5OpVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTT4JYRK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTT4JYRK",
     "description": "Yecaye TV Cord Hider is our overall pick in this lineup. Good for length for tv walls! Easy to use in tight spaces!\n\nSide by side with AGPTEK Cable Management Sleeve, the real difference worth noting is large capacity for 3-4 wires!.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Bye bye messy tv wires",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PDIocIxCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3RDGML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3RDGML",
     "description": "AGPTEK Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nYecaye TV Cord Hider covers similar ground, though the self-closing cable sleeve is made of flame-retardant material is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Wire cover for many cables +easy to cut",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V6HMsUsJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSFVRLMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSFVRLMC",
     "description": "Delamu TV Cord Hider is a strong alternative worth comparing directly against the top pick. Use the delamu tv cord hider, a cord covers for wires on wall that will make your house look neat, to hide and organize conspicuous wires in your home and office. 4 Pcs -white tv cord hiders wall: delamu cable management includes 4 pcs cable cover raceways.\n\nWeighing this against Yecaye TV Cord Hider, delamu tv cord hider, wire hider is super easy to set up ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Passing the ul94 v-0 rating test",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TfSAjlzmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GPFDL1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GPFDL1K",
     "description": "Delamu Cord Hider is the top-tier pick in this comparison. Delamu tv cord hider is super easy to set up. Use the delamu wall cord hider for home office essentials, a cord covers for 2-4 wires on wall that will make your house look neat, to hide and organize conspicuous cords in your home and office.\n\nHeld up against Yecaye TV Cord Hider, both cover the basics equally well, what actually separates them is delamu tv cord hiders are not just empty words.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Delamu tv cord hiders are not just empty words",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nYecaye TV Cord Hider is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yEf78-F9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6",
     "description": "AGPTEK White Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nYecaye TV Cord Hider lands in a similar spot overall, but the deciding factor between the two is the self-closing cable sleeve is made of flame-retardant material.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Wire cover for many cables +easy to cut",

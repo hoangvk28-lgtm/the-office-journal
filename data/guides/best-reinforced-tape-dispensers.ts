@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qVs-rDN5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001NBR7BU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001NBR7BU",
     "description": "Scotch Reinforced Strength Strapping Tape is our overall pick in this lineup. 88 inches wide and 360 inches long. This heavy duty packing tape can withstand up to 100 pounds of pressure per inch, offering exceptional holding power that resists tearing, even through rough handling conditions.\n\nSet next to Manual Water Activated Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Fiberglass reinforced packing tape",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sXUM954NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0766HDRDP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0766HDRDP",
     "description": "Manual Water Activated Tape Dispenser is the top-tier pick in this comparison. Features an advanced wetting brush system that quickly and evenly activates the tape adhesive. Built with a specially treated stainless steel cutting blade that slices through both standard kraft paper and reinforced fiber tape with a single pull.\n\nWeighing this against Scotch Reinforced Strength Strapping Tape, no electricity or batteries required, allowing you to start packing anywhere, anytime ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Professional grade sealing",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ufWf04EkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1M3C3QY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1M3C3QY",
     "description": "Water-Activated Tape Dispenser is a strong alternative worth comparing directly against the top pick. 4-Steps to install, simple and convenient, you could quickly use this water activated tape dispenser to pack your case. 15\" and tape roll diameters smaller than 7\".\n\nSide by side with Scotch Reinforced Strength Strapping Tape, the real difference worth noting is if you are not satisfied with the tape cutter you get, you could ask us for help.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Easy to use",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ejIoMrm8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093KB8X2B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093KB8X2B",
     "description": "IPG Curby Mini Taper is a strong alternative worth comparing directly against the top pick. Manual water activated tape dispenser with curb-side appeal. Dispenses 10-inches of tape with each push of the button.\n\nHeld up against Scotch Reinforced Strength Strapping Tape, both cover the basics equally well, what actually separates them is desk-top size is well suited to small spaces, weighs just 6-lbs.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Manual water activated tape dispenser with curb-side appeal",

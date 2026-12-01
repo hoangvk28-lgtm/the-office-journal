@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vUFNP4KOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0868JQR7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0868JQR7V",
     "description": "100W Fiber Laser Marking Machine is the pick that surprised us most in this lineup. Mopa jpt m7+; repetition rate frequency : 1-4000khz; pulse duration: 2-500ns program : ezcad stable performance and high reliability.\n\nColor marking on stainless steel. Fiber laser marking machine can work on all metals such as aluminum,stainless steel, brass, copper etc. A strong contender once you look past the headline spec.",
     "specs": [
       "100w, class 1 laser output power 0.39mw, laser marking area: 300×300mm.maximum",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+ffTbkYJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBMF4ZQZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBMF4ZQZ",
     "description": "Dig into the spec sheet and Auto Focus 100W JPT MOPA M7 Fiber Laser Engraver Galvo Fiber Laser Marker holds up. Jpt mopa m7; repetition rate frequency: 1-4000khz; pulse duration: 2-500ns; max.\n\nIt doesn't stop there either. Auto-focus galvanometer with built-in infrared distance sensor to make focusing quick and easy. Output power adjustment range 10%-100%; high-rate of electrical-optical conversion: up to 70%; imported laser scanning system makes the marking speed up to 7m/s. That combination alone makes it worth a second look.",
     "specs": [
       "175×175mm+auto focus galvanometer+motorized z axis+ezcad2.0; class 1 laser output power 0.39mw",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jtj3qWghL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G479BMTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G479BMTL",
     "description": "ZAC Portable Laser Marking Machine PRO Fiber Engraver Handheld Marker punches above its price tier. This fiber laser engraver is compact and convenient, easy to carry.\n\nBottom line: Equipped with red light-assisted positioning. This laser engraver is compatible with a wide variety of materials, including metals such as gold, silver, copper, and stainless steel, and non-metals like paper, plastic, leather... Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Zac portable handheld laser marking machine weights 7.0 to 9.8kg,",

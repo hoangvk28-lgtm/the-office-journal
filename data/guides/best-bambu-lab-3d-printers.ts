@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P2LXn2wdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQMN8VLS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQMN8VLS",
     "description": "Bambu Lab A1 Combo + LED Lamp Kit is our overall pick in this lineup. A1 combo + LED lamp kit for functional light projects: bambu lab a1 combo + LED lamp kit lets you create illuminated models. Experience unparalleled speed and precision with the bambu lab a1 3D printer.\n\nWeighing this against Bambu Lab P2S 3D Printer, achieve consistently smooth prints with active flow rate compensation ends up being the detail that matters most for most buyers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "A1 combo + LED lamp kit for functional light",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nI1Hd0kkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT7ZLSSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT7ZLSSC",
     "description": "Bambu Lab P2S 3D Printer is a strong alternative worth comparing directly against the top pick. The bambu lab p2s 3D printer prints up to 600 mm/s while maintaining exceptional accuracy. Ready to print in 15 minutes: set up your p2s fdm 3D printer and start printing in just 15 minutes.\n\nThe gap between this and Bambu Lab A1 Combo + LED Lamp Kit isn't in the essentials, it shows up in the ams 2 pro enables seamless multi-color/multi-material 3D printing.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ready to print in 15 minutes",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CPkZdKzaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQMJ8QQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQMJ8QQT",
     "description": "Bambu Lab A1 mini 3D Printer + LED Lamp Kit is a strong alternative worth comparing directly against the top pick. A1 mini + LED lamp kit for creative light projects: bring your ideas to life with the included LED lamp kit. Access makerworld’s huge library of ready-to-print models, manage prints through the bambu handy app, and enjoy a connected ecosystem designed to make 3D printing easier, smarter, and more enjoyable.\n\nSet next to Bambu Lab A1 Combo + LED Lamp Kit, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "A1 mini + LED lamp kit for creative light",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+x8lgBmfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRYZWJLG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRYZWJLG",
     "description": "Bambu Lab A1 Mini Combo is a strong alternative worth comparing directly against the top pick. Experience unparalleled speed and precision with the bambu lab a1 mini 3D printer. Achieve consistently smooth prints with active flow rate compensation.\n\nAgainst Bambu Lab A1 Combo + LED Lamp Kit, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-speed precision",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a low-cost pick that doesn't skip the essentials. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nHeld up against Bambu Lab A1 Combo + LED Lamp Kit, both cover the basics equally well, what actually separates them is combines a 280°c direct drive extruder with dual-fan cooling and vibration compensation.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One-click automatic printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-I7mYKWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B",
     "description": "FLASHFORGE AD5X Multi-Color 3D Printer is a strong alternative worth comparing directly against the top pick. Bring your creations to life with vibrant, multi-color prints. Enjoy smooth, uninterrupted prints with the advanced 1-click auto leveling feature that automatically calibrates your print bed for optimal results every time.\n\nAgainst Bambu Lab A1 Combo + LED Lamp Kit, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Vivid multi-color printing",

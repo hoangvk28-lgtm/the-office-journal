@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4190MewxhiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G31RL8YN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G31RL8YN",
     "description": "ASUS ROG XG27UCGR-W 27 Inch 4K 162Hz White USB-C G-SYNC Gaming Monitor is our overall pick in this lineup. 27-Inch 4K (3840 x 2160) gaming monitor with versatile dual mode (4K @ 162 Hz or fhd @ 485 Hz). ) for sharp gaming visuals with high frame rates.\n\nSet next to LG 27UP850K-W 27-inch Ultrafine 4K UHD IPS DisplayHDR 400 Computer Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27-Inch 4K (3840 x 2160) gaming monitor with versatile",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519BukggPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQFF7FBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQFF7FBS",
     "description": "LG 27UP850K-W 27-inch Ultrafine 4K UHD IPS DisplayHDR 400 Computer Monitor is a strong alternative worth comparing directly against the top pick. Stunning image quality in 4K display - the 27-inch uhd 4K (3840 x 2160) display reproduces clear images and vibrant colors with up to 95% dci-p3 color gamut expression. Color your world - explore HDR content the way it was meant to be seen with up to 95% dci-p3 color gamut expression, an elevated color spectrum that brings brilliant color to life.\n\nASUS ROG XG27UCGR-W 27 Inch 4K 162Hz White USB-C G-SYNC Gaming Monitor covers similar ground, though never in the dark - light up your gameplay with enhanced vision is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Stunning image quality in 4K display - the 27-inch uhd 4K",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-+SmTCYfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZ8M3TWB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZ8M3TWB",
     "description": "KTC 27 Inch Gaming Monitor 4K is a strong alternative worth comparing directly against the top pick. 4K gaming monitor dual mode: immerse yourself in stunning 4K @160hz or switch to lightning-fast 1080p @ 320hz for the competitive edge on the ktc 27 inch gaming monitor 4K. Monitor with pd 90w type c: the integrated pd 90w type-c port allows you to connect to your laptop, charge it at full speed, and transmit stunning video and audio, all through a single cable.\n\nThe gap between this and ASUS ROG XG27UCGR-W 27 Inch 4K 162Hz White USB-C G-SYNC Gaming Monitor isn't in the essentials, it shows up in capture life-like nuances with your monitor calibrated with delta e<2 color accuracy.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4K gaming monitor dual mode",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4149j80u+9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H85TLJML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H85TLJML",
     "description": "Samsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32\" viewfinity s7 (s71h) 4K uhd monitors provide exceptional clarity for professionals across all industries. More screen space enables the creation of intricate designs, complex diagrams, and dynamic video content.\n\nSet next to ASUS ROG XG27UCGR-W 27 Inch 4K 162Hz White USB-C G-SYNC Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 32\" viewfinity s7 (s71h) 4K uhd monitors provide exceptional clarity for professionals across all industries",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Tk-F0OccL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXX8Z6SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXX8Z6SW",
     "description": "SANSUI 27\" 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Sanui 27\" dual mode (4K 160hz/144hz or fhd 1080p 320hz/240hz) PC monitor for gaming & office. Mprt 1ms response time丨freesync premium丨ai crosshair丨sniper scope丨night vision丨racing/rts game mode.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Sanui 27\" dual mode (4K 160hz/144hz or fhd 1080p 320hz/240hz) PC monitor for gaming & office",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515O2ZQVwBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQM1RSX2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQM1RSX2",
     "description": "Gawfolk 4K Curved Monitor 32 Inch is a strong alternative worth comparing directly against the top pick. This 4K curved monitor features a 32-inch 16:9 va curved screen with 1500r deep curvature, bringing natural panoramic visual wrapping without edge distortion. & 1Ms ultra-fast response: this 4K 120hz monitor delivers crisp 3840*2160 4K ultra-high definition image detail, paired with 1ms rapid response time to wipe out motion blur and ghosting in fast action scenes.\n\nSet next to ASUS ROG XG27UCGR-W 27 Inch 4K 162Hz White USB-C G-SYNC Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K curved monitor features a 32-inch 16:9 va curved screen with 1500r deep curvature",

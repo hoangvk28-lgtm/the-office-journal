@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pbQx5tCAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQV9WDKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQV9WDKL",
     "description": "OSPNIEEK 2 Pack Desktop Document Holder Stand with 7 Adjustable Position is the top pick in this comparison. Package includes 2 pcs document stands. Design with highlighting line guide makes you're easier to see where you left off and keep your track while typing, reading or transcribing.\n\n3M Desktop Document Holder for Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Value pack & foldable",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31685mw+XnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q",
     "description": "3M Desktop Document Holder for Monitor is the premium option here, positioned above the rest on price. Keep your documents upright in front of you for easy viewing. Height-adjustable clip secures documents in portrait or landscape view.\n\nOSPNIEEK 2 Pack Desktop Document Holder Stand with 7 Adjustable Position covers similar ground, though holds letter or legal-sized documents and folds flat for easy storage is what tips the choice one way or the other.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Keep your documents upright in front of you for easy viewing",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XEt4tbjxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BZF3D9S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BZF3D9S",
     "description": "Adjustable Copy Holder Clip, Flexiable Docments Holder is a strong alternative worth comparing directly against the top pick. Handy art clip is made of professional ABS material, which is strong and durable, joint action is smooth, quality construction. Bidirectional copy holder clip is not only functional for drawing or painting, buy also a great handy helper for office work.\n\nAgainst OSPNIEEK 2 Pack Desktop Document Holder Stand with 7 Adjustable Position, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "High quality",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yVcyrlxVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZN5TD7L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZN5TD7L",
     "description": "Saunders Free Standing Clipboard and Tablet Stand is a strong alternative worth comparing directly against the top pick. Black clipboard stand displays documents, tablets, and mobile devices at an ergonomic viewing angle saving you time so you get more work done; well suited teacher clipboard & nurse clipboard. 5 x 11 paper; well suited nursing clipboard for medical professionals to take notes, reference documents, or use as typing stand.\n\nSet next to OSPNIEEK 2 Pack Desktop Document Holder Stand with 7 Adjustable Position, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Black clipboard stand displays documents",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AIqLBw6pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1DJCQL5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1DJCQL5",
     "description": "4 Pack Flexible Documents Holder Foldable Copy Paper Holder Clip is a strong alternative worth comparing directly against the top pick. Adopting a double head design, this document holder for typing is not only functional for drawing or painting, but also a practical and handy helper for office work, bringing a lot of convenience to your life. This monitor paper holder is designed with multiple hinges on the arm, which is adjustable to various degrees to view your reference material comfortably, securely holds documents in portrait or landscape position.\n\nOSPNIEEK 2 Pack Desktop Document Holder Stand with 7 Adjustable Position is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Reliable material selection",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31grDZSbafL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7SQPRT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7SQPRT5",
     "description": "Rodarola Desktop Document Holder for Typing Clipboard is a strong alternative worth comparing directly against the top pick. Fast typing & comfortable viewing-this paper stand for desk when typing clipboard can be closed into a regular clipboard or opened into a standing clipboard. Has many uses-in addition to being used as a regular clipboard, this clipboard can also hold files for easy reading during video conferencing, recipes while cooking, sheet music while playing, files while typing, etc.\n\nSet next to OSPNIEEK 2 Pack Desktop Document Holder Stand with 7 Adjustable Position, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Ergonomic standing clipboard-the back of this clipboard opens freely",

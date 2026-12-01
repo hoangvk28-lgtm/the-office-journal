@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mZs4mzS3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X",
     "description": "5 inch turbo fan rated for a 44 degree Celsius drop in 90 seconds under combined CPU and GPU load. A reinforced chassis fits laptops from 15 to 19 inches, matching Legion's larger gaming footprint.\n\nExplicitly lists Lenovo Legion compatibility. On price, it comes in below llano V12 Gaming Laptop Cooling Pad Laptop Cooler Fan Stand, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify your Legion model's weight against the stand's rating.",
     "specs": [
       "5.5\" turbo fan, LED display",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "5 inch turbo booster fan and sealed foam design deliver a stated 44 degree Celsius reduction in 90 seconds under combined CPU and GPU load, relevant to Legion's sustained gaming heat output during long sessions.\n\nOn the other side, Weight and size may be excessive for a smaller 15-inch Legion model.",
     "specs": [
       "5.5\" turbo booster fan",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51mkliRqDZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8SVB4F9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8SVB4F9",
     "description": "This is the most directly Legion-oriented listing in this guide, with the product title itself naming specific Legion model numbers, from the 9i and 7i down to the 5i and 5a variants. Retractable side panels prevent slipping while foldable footrests extend compatibility to laptops from 12 to 18 inches.\n\nOn the other side, Noise can reach 30-60 DB per the listing depending on fan speed.",
     "specs": [
       "Named fit for Legion 9i, 7i, 5i, 5, 7a, 5a Pro",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "This pad automatically adjusts fan speed based on system temperature rather than a manual switch, using an airtight, foam-sealed pressure chamber alongside a 140mm brushless fan spinning up to 3000 RPM. Three magnetic frames adapt to different laptop sizes from a 14 inch chassis up to 18 inches, covering Legion's typical range.\n\nThe real tradeoff against that pick: Highest price of any pick in this guide.\n\nOn the other side, Premium price may not be justified for casual Legion gamers.",
     "specs": [
       "Automatic smart fan speed control",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MNLZRfO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1",
     "description": "Six transparent fans with vents on the top and bottom of the case give this pad real multi-fan airflow at a fraction of the cost of the turbo-fan and purpose-built picks above, a reasonable entry point for lighter Legion gaming sessions. An LCD readout shows current fan speed.\n\nOn the other side, Confirm size and weight capacity against your Legion model.",
     "specs": [
       "6 fans, top and bottom vents",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS",
     "description": "This pad combines an industrial-grade turbofan spinning up to 5000 RPM with sealed foam for 360 degree airflow, and the bottom air intake design is aimed at rear-exhaust gaming laptops, a layout many Legion models share. Infinitely variable speed from 0 to 5000 RPM lets you scale cooling to the session.\n\nOn the other side, Higher price than the budget multi-fan picks.",
     "specs": [
       "Turbofan up to 5000 RPM",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41j-FtJD3ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMP5LX5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMP5LX5G",
     "description": "Unlike the fan-only pads in this guide, this pick uses thermoelectric cooling technology combined with two quiet fans, and a detachable cooling panel with spring dampers presses directly against the laptop base for closer contact than a mesh surface. 6 inches and 20 lbs, worth checking closely against a larger Legion model's actual weight.\n\nThe real tradeoff against that pick: Maximum cooling power needs a separately sold 20W adapter.\n\nOn the other side, Thermoelectric panel may develop surface mist in high humidity.",
     "specs": [
       "Thermoelectric (Peltier) cooling panel",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/517QNNwJNqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6LG31LV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6LG31LV",
     "description": "5 inch turbo fan reaching 2800 RPM with software-based AI temperature control that automatically adjusts between low, medium, and high cooling modes based on workload, a genuine fit for Legion's variable gaming and creative use. 6 to 19 inch gaming laptops.\n\nOn the other side, 22°C reduction figure is lower than the non-AI llano picks' 44°C claim.",
     "specs": [
       "5.5\" turbo fan, up to 2800 RPM",

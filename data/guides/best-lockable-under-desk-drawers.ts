@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UBYWSNzRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN7GNT3Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN7GNT3Y",
     "description": "3\" with Lock & Keys is our overall pick in this lineup. 3\", makes your workspace look organized and professional. Mountable drawer can be securely installed under your desk, freeing up a lot of needed space for your desktop and providing ample storage for work supplies.\n\nPOPMOON 14 in Deep Under Desk Drawer Lockable is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Reasonable dimension",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31S05upxKeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB8G3PJM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB8G3PJM",
     "description": "POPMOON 14 in Deep Under Desk Drawer Lockable is a strong alternative worth comparing directly against the top pick. 95\"h), this under desk drawer helps keep your workspace neat and professional.\n\n3\" with Lock & Keys.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Table thickness- minimum 0.75” (18mm) ; standard model-without crossbar",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sZVbTGj3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3PPCTX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3PPCTX5",
     "description": "Under Desk Drawer with Lock is a strong alternative worth comparing directly against the top pick. Keep your valuables private with this lockable under desk drawer, designed for standing desks and shared workspaces. Access your items effortlessly with full-extension ball-bearing slides that allow the drawer to pull out completely.\n\n2mm carbon steel, this metal undermount drawer resists warping, dents, and daily wear.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Keep your valuables private with this lockable under desk drawer",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SK35qb6TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3PJXSXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3PJXSXG",
     "description": "ERGO COLLECT Under Desk Drawer Slide Out is a strong alternative worth comparing directly against the top pick. Installs securely beneath most desktops using just a few screws. This under-table pull-out drawer adds secure storage without reducing legroom.\n\n3\" with Lock & Keys is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Keep your valuables private with this lockable under desk drawer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zCfB+TnCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR741GVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR741GVL",
     "description": "Under Desk Drawer Slide-Out, Lockable Metal Storage Drawer with Cable is a strong alternative worth comparing directly against the top pick. Made from durable carbon steel with a matte black powder coating, these undermount desk drawers are built to last and seamlessly blend into any modern workspace while keeping essentials organized. Features built-in cable holes and cable clips to keep cords neatly routed and hidden, ensuring a tidy and organized workspace.\n\n3\" with Lock & Keys, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Made from durable carbon steel with a matte black powder coating",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fQ9U3wArL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJV6MGPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJV6MGPM",
     "description": "8 inch Under Desk Pull-Out Drawer with Lock is the top-tier pick in this comparison. Smooth-gliding drawer slides, push and pull smoothly without noise.\n\n3\" with Lock & Keys, the real difference worth noting is the sliding drawer contains a metal box that slides up and down.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "18.8\"L x 9.75\" w x 1.55\" h",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PwJoCBhdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTYQLXGQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTYQLXGQ",
     "description": "VEVOR Under Desk Lockable Slide Out Drawer is the best-value option in this roundup, priced lowest without a real capability gap. This under desk mounted sliding pull-out drawer is equipped with a lock, offering a more private storage option under your desk. 36\" h) can be installed under your desk, expanding hidden storage space.\n\n3\" with Lock & Keys lands in a similar spot overall, but the deciding factor between the two is pull the hidden handle and enjoy the smooth glide of this under desk pull-out drawer.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Lockable for security",

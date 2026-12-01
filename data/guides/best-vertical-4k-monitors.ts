@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rtHIzKKEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGPRWDFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGPRWDFW",
     "description": "KTC 27 Inch 4K Gaming Monitor is the top pick in this comparison. Adaptive-sync eliminates screen tearing and stuttering for a responsive gaming experience. Factory-calibrated with δe<2 for 97% dci-p3 and 99% srgb coverage, ensuring color accuracy for lifelike visuals.\n\nSet next to SANSUI Gaming Monitor 27\" 1440P 200Hz 180Hz WQHD 2560×1440-AMD FreeSync 1ms, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ktc dual-mode monitor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mHIauhAOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWKZHW45?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWKZHW45",
     "description": "SANSUI Gaming Monitor 27\" 1440P 200Hz 180Hz WQHD 2560×1440-AMD FreeSync 1ms is a strong alternative worth comparing directly against the top pick. 27-Inch wqhd (2560 x 1440) @ 200hz fast ips rotating gaming monitor. Od 1ms response time丨mprt low motion blur technology丨noise reduction丨 adaptive sync丨400nits brightness丨crosshair/rts/fps game assistant.\n\nSide by side with KTC 27 Inch 4K Gaming Monitor, the real difference worth noting is srgb 130%丨10bits 丨dci-p3 95%丨HDR丨178°v/h viewing angle.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27-Inch wqhd (2560 x 1440) @ 200hz fast ips rotating gaming monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DBZ3VX5sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9R7Q449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9R7Q449",
     "description": "LG 27US500-W Ultrafine Monitor 27-Inch 4K UHD (3840x2160) HDR10 IPS Borderless is a strong alternative worth comparing directly against the top pick. This ultrafine display with a 1000:1 contrast ratio displays deeper blacks and vivid colors in uhd clarity. Explore hdr10 content the way it was meant to be seen with up to 90% dci-p3 color gamut expression, an elevated color spectrum that brings brilliant color to life.\n\nAgainst KTC 27 Inch 4K Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultrafine display with a 1000:1 contrast ratio displays deeper blacks and vivid colors in uhd clarity",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JdlXAUIqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS3FHR7L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS3FHR7L",
     "description": "Acer Nitro 27in 4K 3840x2160 IPS 72Hz DFR 144Hz Gaming Monitor VG270K L1 is a low-cost pick that doesn't skip the essentials. The vg270k 27\" ips monitor with 3840 x 2160 uhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Quality visuals",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hkV7SzX7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HJ8BDMM2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HJ8BDMM2",
     "description": "Thinlerain 27 Inch 4K Monitor with Webcam is a strong alternative worth comparing directly against the top pick. Experience breathtaking 4K uhd (3840×2160) resolution with 4× the detail of full HD, paired with a blazing-fast 160hz refresh rate and 1ms gtg response time for ultra-smooth motion. Thinlerain 27 inch computer monitor built-in 3mp webcam with microphone, pops up when you need it and tucks away when you don't.\n\nKTC 27 Inch 4K Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience breathtaking 4K uhd (3840×2160) resolution with 4× the detail of full HD",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Morac88L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN",
     "description": "Dell 32 Monitor S3225QS is the top-tier pick in this comparison. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nSide by side with KTC 27 Inch 4K Gaming Monitor, the real difference worth noting is immerse yourself in 4K visuals with a va panel.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",

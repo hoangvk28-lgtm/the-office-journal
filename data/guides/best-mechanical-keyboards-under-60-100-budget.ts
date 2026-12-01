@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41gvYA4qsmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14N2QZF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14N2QZF",
     "description": "The AULA F75 Pro sits in the this comparison's price range tier and adds features that are rare at this price, hot-swappable sockets, pre-lubed switches from the factory, and a rotary knob for volume control. Pre-lubing at this price point is a real differentiator since budget hot-swap sockets can otherwise develop loose contact or bent pins after a few switch swaps. 0, giving it more flexibility than most budget boards that only offer one connection type. The 75% layout keeps arrow keys and a few navigation keys while trimming the numpad, a smaller learning curve than a 60% board if you're used to a full-size layout. 3 connection modes in one board.",
     "specs": [
       "75% layout, hot-swappable sockets",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31rtIUUw7bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z6X4NK3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z6X4NK3",
     "description": "The Logitech G413 SE is the cheaper of these 2 picks and the only one under the line, a solid full-size mechanical board from an established brand with a track record for firmware and driver support that smaller budget brands often can't match. That established support matters more than it sounds, community and proprietary software from lesser-known brands is frequently abandoned after a couple of years, while Logitech's software footprint has stayed maintained for years. It is wired only and does not offer hot-swap sockets, so the switches are fixed for the life of the board, a tradeoff worth knowing if you want to experiment with switch feel later. In exchange, you get a full numpad and dedicated arrow keys with zero learning curve if you're moving from any standard full-size keyboard.",
     "specs": [
       "Full-size layout with numpad",

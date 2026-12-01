@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EiCn1cMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS",
     "description": "Acrylic Bookends 4 Pcs is our overall pick in this lineup. Bookends---this bookends is made of high quality transparent acrylic material, which is strong and durable, has a long service life. Pads---each bookend is equipped with 4 anti-slip pads, stick them on the bottom of the bookend, it can increase the stability and not easy to slide, and it can also protect the desktop/bookshelf from scratches.\n\n3 inch ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Bookends---this bookends is made of high quality transparent acrylic material",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31taezMl6OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF",
     "description": "4 Pcs Acrylic Bookends is the best-value option in this roundup, priced lowest without a real capability gap. Bookends---unlike other iron bookends on the market, these bookends are made of high-quality acrylic. Design---this heavy-duty bookend features a special curved corner design with smooth, flat edges to protect your fingers and books from scratches.\n\nSet next to Acrylic Bookends 4 Pcs, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends---unlike other iron bookends on the market",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vdnKFxxsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9M2YZ4G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9M2YZ4G",
     "description": "Acrylic Bookends 6 Pcs is a strong alternative worth comparing directly against the top pick. Bookends---this bookends is made of high quality transparent acrylic material, which is strong and durable, has a long service life. Pads---each bookend is equipped with 4 anti-slip pads, stick them on the bottom of the bookend, it can increase the stability and not easy to slide, and it can also protect the desktop/bookshelf from scratches.\n\n3 inch ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Bookends---this bookends is made of high quality transparent acrylic material",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WMdTeIvqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH84TDB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH84TDB9",
     "description": "HappyHapi 6 Pair Acrylic Book Ends is a strong alternative worth comparing directly against the top pick. 16 inch acrylic material are transparent and strong. 3 inch, which is larger than the traditional iron bookend.\n\nSet next to Acrylic Bookends 4 Pcs, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends made of 0.16 inch acrylic material are transparent and strong",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RFQIx824L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HT9R44P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HT9R44P",
     "description": "CY craft 4 Pieces Bookends, Clear Acrylic Bookends for Shelves, Heavy Duty Book is a strong alternative worth comparing directly against the top pick. Say goodbye to messy desktops and keep your books, notebooks, files, magazines, documents, cookbooks, movies, dvds, video games or anything else you want to stand up tidy. Made from high quality acrylic which as clear as crystal and will not deform and rust, well suited match all kinds of furniture and can decorative your bookshelf, it's a well suited stationery gift.\n\nAgainst Acrylic Bookends 4 Pcs, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Say goodbye to messy desktops and keep your books",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jRrLcTO+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSFT858Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSFT858Q",
     "description": "VFINE Acrylic Bookends 6 Pieces is a strong alternative worth comparing directly against the top pick. Vfine clear acrylic bookends come in a value pack of 6 pieces, serving as reliable book holders for shelves, book dividers for shelves, and sturdy book ends for shelves. These clear book ends feature a sleek, transparent look that seamlessly matches any bookcase, desk, or shelves, keeping your focus on your book collection while adding a subtle, elegant touch to your space.\n\nSet next to Acrylic Bookends 4 Pcs, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Vfine clear acrylic bookends come in a value pack of 6 pieces",

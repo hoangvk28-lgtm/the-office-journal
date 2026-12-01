@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uYhQ+-HGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z",
     "description": "Buying two identical units of this monitor gives a matched dual-monitor setup with consistent resolution, height, and refresh rate across both screens.\n\nThe pass-through connectivity common on this monitor class can simplify connecting a second unit without needing two dedicated laptop ports.\n\n144Hz refresh rate for smoother motion across both monitors.",
     "specs": [
       "27-inch QHD (2560x1440) panel",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DSJsc4qKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BXXWT6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BXXWT6K",
     "description": "A more low-cost QHD option, buying two matched units keeps a dual-monitor setup visually consistent while managing total cost.\n\nBuilt-in speakers on both units mean you can choose either monitor's audio output for video calls without extra equipment.\n\nBuilt-in speakers on both units for flexible audio setup. Both are worth keeping in mind before deciding.",
     "specs": [
       "27-inch WQHD (2560x1440) panel",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+NCPHB1gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K2NT2G7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K2NT2G7",
     "description": "ProArt's professional calibration matters more across a dual-monitor setup used for color-sensitive work, since consistent color across both screens avoids a jarring mismatch.\n\nA 24-inch 1080p panel also keeps a matched pair's combined footprint more compact than two larger monitors.",
     "specs": [
       "24-inch 1080p IPS panel",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ye7a0oJkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHZVYNQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHZVYNQ2",
     "description": "A low-cost 24-inch panel, buying two matched units keeps total dual-monitor cost low while still avoiding visual mismatch between screens.\n\nA surprisingly high 120Hz refresh rate on both units gives smooth motion across the full dual-monitor workspace.\n\nSurprisingly high 120Hz refresh rate at this price point. That said, fewer professional features than the ProArt alternative.",
     "specs": [
       "24-inch 1080p IPS panel",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "A true 4K panel for buyers wanting the sharpest dual-monitor setup, aware that driving two 4K panels simultaneously puts real demand on your laptop's GPU and ports.\n\n99% SRGB coverage on both matched units ensures consistent color accuracy across the full dual-monitor workspace.",
     "specs": [
       "27-inch true 4K UHD IPS panel",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31UUpFQsyuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMTP3GH8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMTP3GH8",
     "description": "TABYIK 35 OZ Dehumidifier for Bedroom RV is the top pick in this comparison. High-efficiency dehumidifier for home: still annoyed about the muggy weather? When the water tank is 700~800ml full, dehumidifiers will auto shut off work, and the light will flash red to inform you.\n\n1 inch and a built-in handle on the back, it is very convenient to be placed everywhere.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "High-efficiency dehumidifier for home: still annoyed about the",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Lz3PLVm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TSZTMZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TSZTMZ2",
     "description": "TABYIK 35 OZ Dehumidifier for Bedroom RV (High efficient dehumidifiers) is the priciest pick in this lineup. High efficient dehumidifiers for home: still annoyed about the muggy weather? When the water tank is 700~800ml full, dehumidifiers will auto shut off work, and the light will flash red to inform you.\n\n1 inch and a built-in handle on the back, it is very convenient to be placed everywhere.\n\nChoose this if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "High efficient dehumidifiers for home: still annoyed about the",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MvMpwJ2oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5BG4LQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5BG4LQ3",
     "description": "NeedDuck Dehumidifier for Home Small Quiet Dehumidifiers for 44OZ Water Tank is the most affordable pick here that still clears the capability floor for this price tier. Unlike high-power dehumidifiers that focus on rapid moisture reduction, this unit features a gradual dehumidification approach. This compact and portable home dehumidifier is designed for use in a variety of small indoor spaces.\n\nCompared with TABYIK 35 OZ Dehumidifier for Bedroom RV, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: enjoy worry-free operation with built-in safety and convenience features.\n\nGo with this pick if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Unlike high-power dehumidifiers that focus on rapid moisture",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410jkR5USUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR26KDBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR26KDBG",
     "description": "Dehumidifier 1657ML 58OZ Small Dehumidifier for Home 230 Ft² Safety is a strong alternative worth comparing directly against the top pick. 1657ml larger capacity: the water tank of this dehumidifier can hold of water at most 1657ml(58 oz), you don’t need to pour water frequently and don’t worry about the water overflow or water leaking. Defrosting and safety protection: our dehumidifier is equipped with a defrost technology.\n\nIt sits close to TABYIK 35 OZ Dehumidifier for Bedroom RV on paper, so the real decision comes down to a specific detail rather than a big capability gap: 3 setting modes with quiet operation: there are three setting mode of this dehumidifier: sleep mode, normal mode and performance mode.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "1657ml larger capacity: the water tank of this dehumidifier can",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qQyRNwbNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4PD3FY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4PD3FY4",
     "description": "UBBO 95oz Dehumidifiers for Home is a strong alternative worth comparing directly against the top pick. 2l/day boosted by dual semiconductor condensers, the ubbo dehumidifier delivers nearly twice the efficiency of conventional models. Designed for bedrooms and quiet spaces, this dehumidifier operates at a whisper-quiet 35 db in sleep mode, so silent, you’ll barely notice it’s on.\n\nSet it next to TABYIK 35 OZ Dehumidifier for Bedroom RV and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: auto shut-off & overflow protection: the ubbo dehumidifier automatically stops operation once the water tank is full, preventing any overflow.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Dual semiconductor conderser dehumidifier: up to 1.2l/day boosted",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419stVZmTiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWKNV85N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWKNV85N",
     "description": "Small Dehumidifier for Home 44OZ Quiet with Auto Off & Defrost 5 Timers 3 modes is a strong alternative worth comparing directly against the top pick. Advanced small dehumidifier for home: designed for lasting home use, our bathroom dehumidifier works gently and steadily to maintain a balanced humidity level. Auto shut-off and auto-defrost: our small room dehumidifier automatically stops and alerts you with a flashing red light when the tank is full, giving you peace of mind when you're not home.\n\nSet it next to TABYIK 35 OZ Dehumidifier for Bedroom RV and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: 5 timer settings and 3 working modes: choose from 24h/48h/72h/96h automatic shut-off timers or continuous operation.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Advanced small dehumidifier for home: designed for lasting home",

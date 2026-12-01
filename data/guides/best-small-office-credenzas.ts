@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414pk-OMVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6YK1KDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6YK1KDK",
     "description": "Two curved sliding doors flank the file drawers here, a distinct design choice from the flat cabinet doors most competitors use, and they open without needing swing clearance, useful in a tighter office layout. The two file drawers accommodate three document sizes, A4, letter, and legal, without needing separate hardware for each.\n\n7 inch desktop is on the smaller side of this cluster but still fits a printer or several smaller items comfortably. Vacuum-formed wood grain paired with metal handles and tapered legs is described as a transitional style, aiming to bridge mid-century and modern rather than committing fully to either.",
     "specs": [
       "39.4in x 15.7in desktop, 2 file drawers",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S4N750yjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H36FM377?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H36FM377",
     "description": "Each drawer here rolls on smooth wheels at the bottom for easier access, an uncommon detail among lateral file cabinets, and is individually rated to hold up to 55 lbs while fitting letter or A4 size file boxes. Five open storage cubes above the drawers include two adjustable shelves, giving a mix of visible and enclosed storage in one unit.\n\nThe finish uses eco-friendly, water-based paint certified to meet 16 CFR Part 1303 formaldehyde and lead safety standards, worth noting for anyone sensitive to off-gassing from new furniture. Gold handles against a sleek minimalist body are meant to double as either a filing cabinet or a decorative credenza depending on where it is placed.",
     "specs": [
       "2 drawers, rolling-wheel access, 55 lbs each",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512EPlEhyZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQKDJVBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQKDJVBK",
     "description": "The line-groove door design is a distinct manufacturing detail, described as a special production process rather than a simple surface pattern, paired with a walnut wood finish and gold handles that lean mid-century. Internal dividers adjust across three different heights, giving real flexibility for taller or shorter items rather than one fixed shelf position.\n\nThick, high-quality MDF construction is built to be scratch and water resistant, and the manufacturer notes it has passed multiple load-bearing and material tests rather than just claiming general durability. Two units can be purchased and combined for additional total storage if one alone is not enough.",
     "specs": [
       "Line-groove door design, walnut finish",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OM-iMvd5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5CNQH1C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5CNQH1C",
     "description": "Built from 15mm MDF, this is rated strong enough to support a microwave, mixer, or coffee machine directly on top, a higher load claim than typical decorative cabinets make. 3 inches, it is one of the more compact pieces in this cluster, better suited to a tight corner than a full-width credenza role.\n\nMetal soft-close hinges and polished gold handles are called out specifically for scratch and wear resistance rather than just style. Two internal shelves carry a documented weight split, 45 lbs on the middle shelf and 45 lbs on the bottom, with a combined top capacity of 100 lbs, giving real numbers rather than a vague strength claim.",
     "specs": [
       "30.3\"L x 14.6\"D x 31.3\"H, 15mm MDF",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414wIge7+sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SLKFYJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SLKFYJW",
     "description": "Five 360-degree swivel wheels, two of them equipped with brakes, give this genuine mobility around an office rather than the fixed placement most file cabinets require, useful if the space doubles as a shared workroom. The dual-door cabinet with adjustable shelves is rated to hold up to 150 lbs total, a real figure worth noting since not every listing in this category documents weight capacity.\n\nFSC-Certified wood construction is also TSCA and Carb certified, addressing indoor air quality standards specifically rather than just general eco-marketing language. The minimalist wood-pattern design is built to blend into a home office, living room, or bedroom without dominating the space.",
     "specs": [
       "5 swivel wheels (2 with brakes)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hTrhg8NbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT875YG7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT875YG7",
     "description": "Both file drawers use an adjustable hanging-rail system that slides to fit Legal, Letter, or A4 folders interchangeably, so switching document sizes later does not require new hardware. 3 inch desktop is wide enough to run two pieces of equipment side by side, whether that is a printer and a scanner or a laptop and a desk lamp.\n\nA built-in outlet with two AC sockets and two USB ports can power up to four devices at once, and two open shelves above the drawers keep frequently used supplies within reach rather than buried in a drawer. The MDF and metal-frame construction includes anti-tip hardware standard, which matters more in households with kids or pets than in a closed office.",
     "specs": [
       "43.3in wide desktop, 2 file drawers",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JJR5hDrKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGZ2Z1R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGZ2Z1R",
     "description": "A pull-out shelf built specifically for a printer or similar device sits above the two lower file drawers, which handle letter and A4 documents, while a smaller top drawer holds day-to-day office essentials. The vertical slat, fluted door design is a distinct aesthetic choice aimed at contemporary or Scandinavian-style interiors rather than a neutral fit everywhere.\n\nThe charging station covers more device types than most competitors, with two power outlets, one USB-A port, and one USB-C port on the same panel. Packaging includes reinforced foam padding and wooden protectors specifically to reduce transit damage, a detail called out separately from the standard assembly instructions.",
     "specs": [
       "3 drawers, dedicated pull-out printer shelf",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gKov6K5IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMF6ZJMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMF6ZJMF",
     "description": "4 inch desktop is wide enough for up to three machines running side by side. Both drawers use adjustable layouts rather than fixed dividers, so they can hold A4, letter-sized paper, or FC folders interchangeably.\n\nA sliding barn door and sleek iron accents give this a rustic-industrial look rather than a plain laminate finish, and it is backed by a 1-year manufacturer warranty, worth noting since not every cabinet in this price range includes one. Beyond file storage it is built sturdy enough to double as a TV stand, pantry cabinet, or entryway table if repurposed later.",
     "specs": [
       "46.4in desktop, 2 adjustable-layout drawers",

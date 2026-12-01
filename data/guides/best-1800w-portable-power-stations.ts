@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RMFsLYB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG",
     "description": "1800W rated output (2700W with Power Lifting) covers 90% of everyday appliances across 11 ports, and 1200W TurboBoost AC charging or up to 1000W solar input delivers a documented 70-minute full recharge, the fastest solar charge rate BLUETTI states for this capacity class.\n\nSilent mode runs at just 30dB, 50% quieter than typical 1kWh stations, suited to overnight camping or indoor use. At only 25 lbs in a compact 17L design with a hidden one-handed handle, it's built for effortless portability, and the LiFePO4 cells offer over 4000 cycles to 80% for a documented 10-year lifespan.",
     "specs": [
       "1024Wh, 1800W (2700W Power Lifting)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31F8BqUk3HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5",
     "description": "X-Boost technology pushes rated 1800W output to a documented 3600W surge, expandable to 2600W continuous with X-Boost for heavier loads like refrigerators and microwaves. X-Stream AC charging hits 0-80% in a genuine 45 minutes.\n\nUnder-10ms UPS switchover protects PCs and medical devices from data loss during outages, and LiFePO4 cells rated for 10+ years pair with EV-grade CTC design for durability. 5 hours, and the EcoFlow app adds Storm Alert and Self-Powered Mode for proactive outage prep.",
     "specs": [
       "1024Wh, 1800W (3600W X-Boost surge)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416pSbbA4wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY8WKC8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY8WKC8C",
     "description": "1800W continuous pure sine wave output with a 2600W peak surge reliably powers refrigerators, ovens, coffee makers, and CPAP machines from a 1382Wh capacity, positioned as a genuine zero-emission alternative to gas generators.\n\nMulti-port design spans 3 AC outlets, a 100W USB-C fast charge port, USB-A ports, a car cigarette lighter socket, DC5521 outputs, a wireless charging pad, and a 3-mode LED flashlight. Under-15ms UPS keeps desktop computers, WiFi routers, and CPAP machines running uninterrupted during outages, and automotive-grade LiFePO4 cells document 3500+ cycles with a genuine 3-year comprehensive warranty and 24/7 support.",
     "specs": [
       "1382Wh, 1800W (2600W surge)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zgZpiHD4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY8SM98F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY8SM98F",
     "description": "Advanced rapid charging technology gets this to 80% in an impressive 43 minutes, full charge in 68 minutes, while intelligent automated power adjustment maximizes long-term battery health rather than just chasing raw speed. 1800W pure sine wave output with a 2400W constant mode reliably runs refrigerators, microwaves, and essential tools during outages.\n\n2 140W USB-C ports for fast laptop charging. Under-10ms UPS auto-switches to prevent data loss on PCs or CPAP interruptions, and a 4000-cycle LiFePO4 battery with UL 94 fire-retardant materials and a 7-layer safety control system includes a 3W ultra-low standby mode to prevent idle battery drain.",
     "specs": [
       "1024Wh, 1800W (2400W constant)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UO-rypUVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY6H1YC3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY6H1YC3",
     "description": "01-second UPS switching protecting devices from sudden power loss. The documented 4000+ cycle LiFePO4 battery outlasts typical lithium-ion cells (rated around 500 cycles) by roughly 3x, working across an extreme -4°F to 140°F range.\n\nFourteen ports lead the class with 5 AC outlets, more than the 2-3 typical of competitors, plus dual 100W USB-C PD. UL/FCC certification with triple protection (overload, short-circuit, overheating) backs a documented zero fire risk versus lithium-ion designs. 5 hours, and under-25dB silent cooling suits bedroom CPAP use directly.",
     "specs": [
       "1200W (1800W surge), UL2743 certified",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cNGHbilqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPJWNPMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPJWNPMG",
     "description": "Twelve output ports charge up to 12 devices simultaneously including 3 AC outlets, dual DC5521, a car port, four USB-A, and dual 100W USB-C, comprehensive for this capacity. All three DC output ports run at regulated 12V voltage, specifically suited for car refrigerators, CPAP machines, and tire inflators that need stable DC power.\n\nSuperSafe LIFEBMS battery management provides up to 10 charging protections, and the 1548Wh LiFePO4 battery expands to 3096Wh with an optional extra battery.",
     "specs": [
       "1548Wh (expandable to 3096Wh), 1800W constant",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QV+on-oxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV",
     "description": "A 2400W inverter (4800W surge) exclusively uses pure sine wave for both input and output, delivering power identical to standard wall outlet quality for genuine sensitive-electronics safety. A server-level under-10ms UPS response instantaneously activates battery backup during outages.\n\nSixteen ports support up to 16 simultaneous devices, including six 20Ah AC outlets, dual USB, four USB-C (20W and 100W), dual DC5521, a car port, and an XT60 port. Silent operation stays under 30dB at full load and just 16dB at normal load, quiet enough not to disturb sleep, and the AFERIY app manages energy consumption remotely. 5 lbs, 20% lighter than typical for this capacity.",
     "specs": [
       "2048Wh, 2400W (4800W surge), 48.5 lbs",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+D1tNXreL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F",
     "description": "8 lbs with a foldable handle it stays liftable for camping trips.\n\nThe LFP battery retains over 70% capacity after 4000 cycles, a documented decade-plus lifespan. Three pure sine wave AC ports, two USB-C, one USB-A, and a DC car port cover most devices at once, and the app's 30dB quiet overnight mode is a genuine option for light sleepers.",
     "specs": [
       "1070Wh, 1500W AC, 3000W surge",

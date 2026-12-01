@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FTBzO5TxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMY2GT1G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMY2GT1G",
     "description": "This Arista switch delivers 32 ports of 40GB QSFP+ connectivity plus 4 x 10GB SFP+ ports, a data-center-class unit with back-to-front airflow designed for hot-aisle/cold-aisle rack environments rather than office use.\n\nRenewed Arista hardware at this scale is aimed squarely at homelab enthusiasts running serious 40G workloads or small businesses repurposing decommissioned data center gear, not typical SMB network buyers.",
     "specs": [
       "32x 40GB QSFP+ + 4x 10GB SFP+, renewed",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rFU5TjfXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC9XGQVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC9XGQVX",
     "description": "This renewed Arista 7280 series switch delivers 48 ports of 10G SFP+ connectivity, data-center-class hardware suited to serious homelab 10G backbone builds or small businesses repurposing enterprise gear at a fraction of new pricing.\n\nLike other renewed enterprise switches in this category, buyers should confirm software licensing and support availability before assuming full feature access out of the box.",
     "specs": [
       "48x 10G SFP+ ports, renewed",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h4SxqCsaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9Y7C2BQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9Y7C2BQ",
     "description": "The DCS-7050S-52-R packs 52 ports of 10GbE SFP+ connectivity with full Layer 3 routing capability, dual power supplies for redundancy, and back-to-front airflow designed for standard data center hot-aisle/cold-aisle layouts.\n\nPositioned for scalable enterprise networks, this renewed unit suits homelab operators or small data centers wanting genuine Layer 3 Arista hardware without new-unit pricing.",
     "specs": [
       "52x 10GbE SFP+, Layer 3, renewed",

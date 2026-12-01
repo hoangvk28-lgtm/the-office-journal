@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is our overall pick in this lineup. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nThe gap between this and Dell 27 Monitor S2725QC isn't in the essentials, it shows up in immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "Dell 27 Monitor S2725QC is the premium option here, positioned above the rest on price. The improved comfortview plus reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. Keep your desk organized and clutter-free with a single USB-C cable (up to 65w power delivery).\n\nDell 27 Monitor S2725QS is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Low blue light",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41z8UT+hj-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDJBXNGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDJBXNGW",
     "description": "Acer 27in 4K 3840x2160 IPS 60Hz Office Monitor CB272K bmiprux is a strong alternative worth comparing directly against the top pick. The cb272k 27\" monitor with 3840 x 2160 uhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\nA color gamut is a subset of colors, such as those in a specific color space, which is the main thing that distinguishes this pick from Dell 27 Monitor S2725QS.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "images",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41URcXrndAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B098HQ8YRX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B098HQ8YRX",
     "description": "Sceptre 4K IPS 27\" 3840 x 2160 UHD Monitor up to 70Hz DisplayPort HDMI 99% SRGB is a strong alternative worth comparing directly against the top pick.\n\nAgainst Dell 27 Monitor S2725QS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Superior 4K picture",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Morac88L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN",
     "description": "Dell 32 Monitor S3225QS is a strong alternative worth comparing directly against the top pick. Immerse yourself in 4K visuals with a va panel. Designed with a sleek, modern aesthetic and an ash white finish, this display features ultra-thin bezels for a refined, minimalist design.\n\nDell 27 Monitor S2725QS is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41esrZWvyiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7G6F8BY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7G6F8BY",
     "description": "ASUS VP327Q 32 Inch 4K UHD Computer Monitor is a strong alternative worth comparing directly against the top pick. 5-Inch 4K uhd display: maximize productivity and enjoy breathtaking movie marathons with 4x the pixel density. Protect your vision during long work shifts or late-night gaming.\n\nDell 27 Monitor S2725QS lands in a similar spot overall, but the deciding factor between the two is achieve silky-smooth visual performance without screen tearing or frustrating lag.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "31.5-Inch 4K uhd display: maximize productivity and enjoy breathtaking movie marathons with 4x the pixel density",

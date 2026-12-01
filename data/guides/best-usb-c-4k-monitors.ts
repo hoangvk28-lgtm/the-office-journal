@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "Dell 27 Monitor S2725QC is the top pick in this comparison. The improved comfortview plus reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nThe gap between this and Philips 27\" Computer Monitor 4K UHD IPS USB-C Charging HDR400 isn't in the essentials, it shows up in immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Low blue light",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k2xoa0c1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D892Q9B3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D892Q9B3",
     "description": "Philips 27\" Computer Monitor 4K UHD IPS USB-C Charging HDR400 is a strong alternative worth comparing directly against the top pick. 27\" Ultraclear 4K uhd display enjoy exceptional detail with a 27-inch ips panel and 3840x2160 ultra HD resolution, delivering sharp visuals and accurate colors for work, entertainment, and content creation. Connect and charge compatible laptops with USB-C power delivery up to 65w, while transferring video and data through a single cable for a cleaner workspace.\n\nAgainst Dell 27 Monitor S2725QC, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27\" Ultraclear 4K uhd display enjoy exceptional detail",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. Designed with a sleek, modern aesthetic and an ash white finish, this display features ultra-thin bezels for a refined, minimalist design.\n\nAgainst Dell 27 Monitor S2725QC, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519BukggPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQFF7FBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQFF7FBS",
     "description": "LG 27UP850K-W 27-inch Ultrafine 4K UHD IPS DisplayHDR 400 Computer Monitor is a strong alternative worth comparing directly against the top pick. Stunning image quality in 4K display - the 27-inch uhd 4K (3840 x 2160) display reproduces clear images and vibrant colors with up to 95% dci-p3 color gamut expression. Color your world - explore HDR content the way it was meant to be seen with up to 95% dci-p3 color gamut expression, an elevated color spectrum that brings brilliant color to life.\n\nNever in the dark - light up your gameplay with enhanced vision, a detail worth checking closely before choosing between this and Dell 27 Monitor S2725QC.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Stunning image quality in 4K display - the 27-inch uhd 4K",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41z8UT+hj-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDJBXNGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDJBXNGW",
     "description": "Acer 27in 4K 3840x2160 IPS 60Hz Office Monitor CB272K bmiprux is a strong alternative worth comparing directly against the top pick. The cb272k 27\" monitor with 3840 x 2160 uhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\nSide by side with Dell 27 Monitor S2725QC, the real difference worth noting is a color gamut is a subset of colors, such as those in a specific color space.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "images",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XFplE0tSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ5W4L85?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ5W4L85",
     "description": "Samsung 32\" ViewFinity S8 (S80UH) High-Resolution Monitor is the top-tier pick in this comparison. Samsung’s 32\" viewfinity s8 (s80uh) high-resolution monitor: delivers exceptional clarity, power and speed for excellent productivity. Allows simultaneous 90w charging and data transfer and built-in lan port offers seamless ethernet connectivity; built-in kvm switch, picture-in-picture and picture-by-picture.\n\nSet next to Dell 27 Monitor S2725QC, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 32\" viewfinity s8 (s80uh) high-resolution monitor",

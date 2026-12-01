@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nmgg2nxVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT8WWQ58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT8WWQ58",
     "description": "10,000 BTU Portable Air Conditioner is the top pick in this comparison. With an airflow of up to 240 cfm/min, this 10,000 BTU portable air conditioners delivers powerful cooling to a 450 sq. This portable ac unit can be used as an air conditioner, dehumidifier, and fan all in one.\n\nLong press the lock button for about 3 seconds to activate the child lock function to protect children from accidental injury, a detail worth checking closely before choosing between this and 14,000 BTU Portable Air Conditioner.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Fast cooling",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GDG31afML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV",
     "description": "14,000 BTU Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Summer electric bills shouldn't make you sweat twice. Most portable air conditioners sound like a constant conversation in your room.\n\nSide by side with 10,000 BTU Portable Air Conditioner, the real difference worth noting is start cooling before you walk through the door.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Cool the heat, not your bills",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RBo4JlWDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VSP8PJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VSP8PJ",
     "description": "BLACK+DECKER Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 8,500 BTU (5,100 BTU SACC) portable air conditioner combines an air conditioner, dehumidifier and fan for all your cooling & ventilation needs in rooms up to 350 sq. Our room air conditioners provide fast, effective cooling for up to 350 sq.\n\n10,000 BTU Portable Air Conditioner covers similar ground, though featuring a top-mounted control panel with LED display, this ac unit for bedroom allows you to easily manage your indoor air conditioner settings for personalized comfort is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Three-in-one ac unit",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NTecSYRgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQW6R81R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQW6R81R",
     "description": "Midea 8,500 BTU ASHRAE Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Midea 8,500 BTU ASHRAE (5,000 BTU SACC) portable air conditioner delivers fast, effective cooling for spaces up to 150 sq. Control your portable ac from anywhere using the smarthome app for ios and android.\n\nSide by side with 10,000 BTU Portable Air Conditioner, the real difference worth noting is enjoy the simplicity and comfort of digital controls.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Midea 8,500 BTU ASHRAE (5,000 BTU SACC) portable air",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bIDxoPUFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NWKLW8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NWKLW8N",
     "description": "Frigidaire 8,000 BTU Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Effortlessly cool any space with this compact and lightweight air conditioner, featuring caster wheels that allow you to easily move the unit room-to-room whenever you need it. Enjoy more cooling flexibility with custom temperature settings and two different fan speeds, ideal for spaces up to 350 sq.\n\nSide by side with 10,000 BTU Portable Air Conditioner, the real difference worth noting is sleep mode gradually adjusts the temperature overnight for enhanced comfort, quiet operation, and energy savings, while dry mode removes excess moisture from the air to create a more peaceful environment.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Portable design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uf2eaiD6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ",
     "description": "BLACK+DECKER Smart Portable Air Conditioner is the priciest pick in this lineup. Our 14,000 BTU ASHRAE (10,200 BTU SACC) air conditioner also functions as a dehumidifier & fan. 09) in rooms up to 700 sq.\n\nHeld up against 10,000 BTU Portable Air Conditioner, both cover the basics equally well, what actually separates them is this smart air conditioner allows wi-fi connectivity and can be controlled using our mobile app available on ios and google play stores, and voice controlled by amazon alexa or google assistant.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Three-in-one unit",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m-z7iHpEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWL2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWL2",
     "description": "BLACK+DECKER Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 9000 BTU (5,300 BTU SACC) air conditioner also functions as a dehumidifier & fan. 8”) in rooms up to 400 sq.\n\nHeld up against 10,000 BTU Portable Air Conditioner, both cover the basics equally well, what actually separates them is thanks to casters on the bottom and side handles on both sides of the small air conditioner, this air cooler can be moved from room to room without any hassle.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Three-in-one unit",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410S7PP2JkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H42LPRZF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H42LPRZF",
     "description": "Portable Air Conditioners is the most affordable pick here that still clears the capability floor for this category. 〖multiple modes for versatility〗this portable air conditioner features 4 multi-purpose operating modes: cooling, fan, dehumidification and sleep modes. 〖powerful cooling capacity〗with a powerful 8,000 BTU(ASHRAE) / 5,000 BTU(SACC) cooling capacity, this portable ac unit swiftly cools small to medium-sized rooms up to 350 sq.\n\n〖silent air conditioner with 24-hour timer〗with a noise level as low as 50 DB, this smart ac unit operates quietly, ensuring you can enjoy a peaceful, undisturbed environment, a detail worth checking closely before choosing between this and 10,000 BTU Portable Air Conditioner.\n\nChoose this if you want a capable pick without paying for headroom you won't use. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "〖multiple modes for versatility〗this portable air conditioner",

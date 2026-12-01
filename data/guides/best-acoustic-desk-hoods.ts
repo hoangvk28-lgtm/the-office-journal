@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31pH3EPb-mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG52KXT9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG52KXT9",
     "description": "This is a flat freestanding panel, not a hood, despite 'HOODANCOS' appearing in the brand name. It sets up beside your desk on its own support feet rather than arching over your workstation.\n\nThe realistic benefit here is reducing echo reaching your own microphone during calls, not blocking outside noise from reaching you the way an enclosed hood structure would.\n\nNo clamping needed, works on any flat desk.",
     "specs": [
       "Flat freestanding panel, not a canopy",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51xJuQn513L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00P1AJ9N8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00P1AJ9N8",
     "description": "A flat, desk-mounted aluminum panel, again not a hood or canopy structure. It attaches to your desk edge and stands upright rather than arching over the workstation.\n\nCheck the mounting hardware against your desk edge thickness before ordering, and treat the acoustic benefit as absorbing some reflected sound near your desk rather than genuine enclosure.",
     "specs": [
       "12\" x 24\" flat panel",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DhuAp0e8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F7BHWC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F7BHWC1",
     "description": "6 inches, clamped to your desk edge. It still does not enclose the desk the way a hood would, it is a wide upright divider, not a canopy.\n\nFor buyers wanting genuine enclosure or isolation rather than a partial-coverage panel, an office pod is the more appropriate category, see our related office pod guides.",
     "specs": [
       "47.25\" x 23.6\" flat panel",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HGd+qH2uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBPXSG9D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBPXSG9D",
     "description": "Gaiatop Coffee Mug Warmer for Desk is our overall pick in this lineup.\n\nSet next to KitchekShop Coffee Mug Warmer-Fastest Heating & Highest Temperature, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "3 Temperature settings",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VCzvLZYAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC8DS2S5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC8DS2S5",
     "description": "KitchekShop Coffee Mug Warmer-Fastest Heating & Highest Temperature is a strong alternative worth comparing directly against the top pick. Enjoy the fastest heating and highest temperature with our coffee warmer. Easily customize your drink’s warmth with four temperature settings: 131°f, 145°f, 167°f, and 185°f.\n\nSet next to Gaiatop Coffee Mug Warmer for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Unparalleled heating speed",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312MJGsvhCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1HSV9M8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1HSV9M8",
     "description": "Coffee Mug Warmer with Touch Control is a strong alternative worth comparing directly against the top pick. Plug-and-play USB-C powered makes this mug warmer convenient for home, office, or travel use. Sensitive touchscreen allows precise temperature adjustment across 3 heat settings, preserving the natural flavor of your coffee, tea, or cocoa.\n\nAgainst Gaiatop Coffee Mug Warmer for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Electric mug warmer",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41o33HFMUKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9",
     "description": "House Gem Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. 3 Temperature settings & fast heating: choose 130°f, 150°f, or 176°f to quickly heat coffee, tea, milk, or cocoa and keep it at your preferred temperature. The large high-temperature-resistant glass surface fits most flat-bottom ceramic, glass, and stainless-steel mugs.\n\nGaiatop Coffee Mug Warmer for Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "3 Temperature settings & fast heating",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416bZwDx6KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC32ZNMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC32ZNMR",
     "description": "Mug Warmer, Portable Charger, Wireless Coffee Cup Warmer for Desk, 3 Temp is a strong alternative worth comparing directly against the top pick. Enjoy warm drinks anytime, anywhere. Customize your warmth with 3 heat levels (113°f (45°c) / 131°f (55°c)/ 149°f (65°c)).\n\nIt’s also a portable power source, a detail worth checking closely before choosing between this and Gaiatop Coffee Mug Warmer for Desk.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Portable design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vQGjaNKmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9N8Y3WL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9N8Y3WL",
     "description": "HouseGem Large Candle Warmer Plate is the best-value option in this roundup, priced lowest without a real capability gap. Cup coffee warmer uses v0 flame-retardant material, LED light prevent accidental touches. Just plug it in and press the button, our electric coffee cup warmer warms drinks like milk, coffee, and tea safely, allowing you to enjoy candle scents without fire worries.\n\nWeighing this against Gaiatop Coffee Mug Warmer for Desk, mug warmer better for flat-bottomed ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Safety material usage",

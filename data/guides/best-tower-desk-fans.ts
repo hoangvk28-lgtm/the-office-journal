@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KnE-wpqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00YU1O15U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00YU1O15U",
     "description": "Honeywell QuietSet Personal Table Fan is the strongest all-around choice here. Help improve cooling and energy savings* throughout the indoors from living room to bedroom with a Honeywell tower fan; choose from tower fans to personal portable fans and whole room fans that are all a great choice. The #1 selling tower fan* is not just a personal fan.\n\nLevoit Tower Fan for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Honeywell quality",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DDI+JvQoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GH7X9FGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GH7X9FGS",
     "description": "Levoit Tower Fan for Bedroom is a strong alternative worth comparing directly against the top pick. With an efficient dc motor and vortexair technology, this fan produces high-performance airflow and a strong, focused breeze for consistent comfort. Our upgraded dc motor maintains low noise output, from 20 to 43db across all speed levels, with optional sound and display-off functions, creating a peaceful environment for work, rest, or distraction-free sleep.\n\nHeld up against Honeywell QuietSet Personal Table Fan, both cover the basics equally well, what actually separates them is with 5 fan speeds and an additional turbo speed, this fan delivers personalized comfort.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Comfort without compromise",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dQVxpqGqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SH3Z8P9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SH3Z8P9",
     "description": "Prepare Tower Fan Oscillating Fan is a strong alternative worth comparing directly against the top pick. Features dual fans to maximize air movement and deliver strong airflow throughout the stuffy space in high summer. A simple press on the “swing” button allows the tower fan to oscillate horizontally for 110 degrees, sweeping more areas in the room with smooth breeze for effective personal cooling.\n\nSet next to Honeywell QuietSet Personal Table Fan, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Feel the coolness",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cWBCZiz+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVB8SHMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVB8SHMR",
     "description": "Personal Tower Cooling Fans that Blow Cold Air, 25dB Quiet Fan with 24ft/s is a strong alternative worth comparing directly against the top pick. Stay cool and comfortable with the tower fan, designed to deliver rapid airflow up to 24ft/s for instant relief from heat. 60° For focused airflow and 110° for full-room circulation, this stand up fan adapts to different cooling needs.\n\nAgainst Honeywell QuietSet Personal Table Fan, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Stay cool and comfortable with the tower fan",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+d8wNWVHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1YC72FQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1YC72FQ",
     "description": "PREPARE Tower Fan for Bedroom is a strong alternative worth comparing directly against the top pick. Efficient dc motor delivers powerful cool winds to your living space. Engineered for ultra-quiet cooling and high wind speeds.\n\nThe upper control panel and smart remote controller make this table fan easy to use, which is the main thing that distinguishes this pick from Honeywell QuietSet Personal Table Fan.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Efficient dc motor delivers powerful cool winds to your living space",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319vOesdLvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZBF6J8T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZBF6J8T",
     "description": "Winado 2-in-1 Mini Tower Fan is the most affordable pick here that still clears the capability floor for this category. This 16\" mini tower fan is designed with a slim, space-saving profile that fits seamlessly into any room. Equipped with an intuitive LED touch control panel for easy operation at a glance.\n\nHoneywell QuietSet Personal Table Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Compact mini tower fan",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EMub8ByvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GH1B2YD2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GH1B2YD2",
     "description": "Levoit Windi Mini Tower Fan for Bedroom is the top-tier pick in this comparison. Our upgraded dc motor maintains low noise output, from 20db across all speed levels, with optional sound and display-off functions, creating a peaceful environment for work, rest, or distraction-free sleep. 5 watts, this fan delivers consistent airflow with low power use, making it suitable for extended daily operation.\n\nWith 5 fan speeds and an additional turbo speed, this fan delivers personalized comfort, which is the main thing that distinguishes this pick from Honeywell QuietSet Personal Table Fan.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Comfort without compromise",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DfhEaXkzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3KVX2GB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3KVX2GB",
     "description": "PNTCK 13\" Tower Fan for Bedroom is a strong alternative worth comparing directly against the top pick. Keep cool no matter where you are with this pntck bladeless tower fan. Experience peaceful, uninterrupted cooling with this fan for bedroom, operating at an impressively quiet 24db.\n\nSet next to Honeywell QuietSet Personal Table Fan, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Cool comfort instantly",

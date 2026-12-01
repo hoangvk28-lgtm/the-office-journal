@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RBEXTRI7S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WZM2GHH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WZM2GHH",
     "description": "YiePhiot Mini Ceiling Wall Projector Mount Stand 175mm is the top pick in this comparison. J, dbpower, anker, vankyo, aaxa, jinhoo, pvo, tmy, auking and most other mini projector.\n\nSet next to WALI Universal Projector Ceiling Wall Mount with Hidden Cable Management, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Projector holder compatible with qkk, dr.j, dbpower"
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rH9GsX7ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLLL6FXH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLLL6FXH",
     "description": "WALI Universal Projector Ceiling Wall Mount with Hidden Cable Management is a strong alternative worth comparing directly against the top pick. 6'') with standard mounting interfaces. Enables multi-dimensional adjustment of height and angle based on usage scenarios.\n\nYiePhiot Mini Ceiling Wall Projector Mount Stand 175mm covers similar ground, though includes a detailed step-by-step manual and full set of installation hardware for beginners to finish assembly and installation quickly is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "Universal compatibility",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TjsQhltKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01013QA86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01013QA86",
     "description": "VIVO Universal Adjustable Ceiling Projector is a strong alternative worth comparing directly against the top pick. Fits most projectors on the market, including mini projectors.\n\nYiePhiot Mini Ceiling Wall Projector Mount Stand 175mm covers similar ground, though features +15° to -15° tilt, +15° to -15° swivel, and 360° rotation is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Universal projector mount",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Q--hSVi8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F8RQ6VN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F8RQ6VN",
     "description": "DYNAVISTA Full Motion Universal Ceiling Projector Mount Bracket with Adjustable is the priciest pick in this lineup. Crafted from solid build and heavy duty steel to provide a reliable projector mount with maximum strength and support.\n\nYiePhiot Mini Ceiling Wall Projector Mount Stand 175mm covers similar ground, though our projector ceiling mount can tilt 25 degrees up and down, swivels 90 degree from left to right and 360 degrees rotation, hitting all possible viewing angles is what tips the choice one way or the other.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "Universally compatible",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nXhYi8F5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HCJRBY9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HCJRBY9",
     "description": "Tonalee Projector Mount Wall or Ceiling Projection Mount Bracket with is a strong alternative worth comparing directly against the top pick. The projector mount used in this projector mount should have the following conditions: 1. Newly designed 3-in-1 retractable projector mounts from ceiling, including flush ceiling installation; telescoping arm ceiling installation; wall installation.\n\nThe gap between this and YiePhiot Mini Ceiling Wall Projector Mount Stand 175mm isn't in the essentials, it shows up in this wall mount projector bracket, with solid construction made entirely of high grade steel, supporting projectors up to 40 lbs, wall-hanging 20 lbs.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Projector mount used in this projector mount",
@@ -342,7 +342,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wF3TIUgaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LLXMDQ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LLXMDQ4",
     "description": "WALI Universal 3-in-1 Projector Ceiling Wall Mount for LCD/DLP Projectors is a strong alternative worth comparing directly against the top pick. Universal projector mount bracket for both ceiling and wall installation. Made of high-grade steel, support up to 44lbs.\n\nSide by side with YiePhiot Mini Ceiling Wall Projector Mount Stand 175mm, the real difference worth noting is tilt +/- 15 degrees and swivel +/- 8 degrees.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "Universal projector mount bracket for both ceiling",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uP41tsSGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BSL9BPDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BSL9BPDK",
     "description": "Suptek Extended Mini Projector Ceiling Mount Adjustable Wall Mount with Thread is a strong alternative worth comparing directly against the top pick. 3-in-1 projector ceiling mount bracket - ceiling installation, sloped ceiling installation, and wall installation.\n\nResistant to rust - ceiling part and projector mounting part are made of cold rolled steel, extendable pole is made of aluminium alloy, which is the main thing that distinguishes this pick from YiePhiot Mini Ceiling Wall Projector Mount Stand 175mm.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Fits projectors with 1/4 inch thread (or",
@@ -398,7 +398,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GGCXk3YEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01014WET4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01014WET4",
     "description": "VIVO Universal Extending Ceiling Projector Mount is a strong alternative worth comparing directly against the top pick. This mount is not compatible with the following projector models: epson ls1100, 3010, 3200, 3700, 3800, 8350, 8500ub, 4010, mitsubishi xl25u, or lg hu915qe. Fully adjustable with 15° tilt, 15° swivel, and 360° rotation, hitting all the right viewing angles.\n\nSide by side with YiePhiot Mini Ceiling Wall Projector Mount Stand 175mm, the real difference worth noting is made entirely of high grade steel and supporting projectors up to 30 lbs, this mount also features telescoping height adjustment that extends your projector 15” to 23” from the ceiling surface.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "Universal extending ceiling projector mount",

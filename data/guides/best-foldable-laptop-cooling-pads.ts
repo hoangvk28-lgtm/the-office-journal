@@ -153,7 +153,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-P9I-xIRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7BKZ883?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7BKZ883",
     "description": "This product's own listing explicitly describes a \"foldable design\" that allows it to slip into a backpack, the clearest genuine folding claim in our research pool. It has no fan, cooling comes from elevation and open ventilation holes in the metal surface, not active airflow.\n\nExplicitly and foldable per its own listing.\n\nOn the other side, Cooling benefit is more modest than an active fan pad.",
     "specs": [
       "Explicitly foldable design",

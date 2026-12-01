@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31gjXvcGopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VHZ41L8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VHZ41L8",
     "description": "1 inch HD screen with a motorized base that physically rotates to follow you around a room, a distinctive feature none of the other displays in this guide offer. Premium front-firing speakers make it a strong pick for background music or video calls at a desk, not just glanceable information.\n\nThe motion tracking uses a camera, so buyers with privacy concerns should check the physical camera shutter and motion settings in the Alexa app before relying on it near a desk. It is also the largest 10 inch class display here, taking noticeably more desk space than the Echo Show 5 or Nest Hub.\n\nPremium sound quality for a smart display. That said, larger desk footprint than compact models.",
     "specs": [
       "10.1 inch HD display",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51deDxcx+uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG71KGLS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG71KGLS",
     "description": "MyGift Rustic Burnt Wood Cook and Books Decorative Bookends is the strongest all-around choice here. These decorative bookends feature a beautifully crafted burnt wood finish that adds a warm, rustic charm to your kitchen or living space, making them a well suited complement to farmhouse, vintage, or country-style decor. The unique \"cook\" and \"books\" lettering on each bookend adds a playful and thematic touch, making them ideal for organizing and displaying your favorite cookbooks in the kitchen or recipe collections on a bookshelf.\n\nAgainst Jetec Kitchen Bookends Wooden Cookbook Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "These decorative bookends feature a beautifully crafted burnt wood finish that adds a warm",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sMsZYjr+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN2YKZ6G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN2YKZ6G",
     "description": "Jetec Kitchen Bookends Wooden Cookbook Holder is a strong alternative worth comparing directly against the top pick. Made of solid beech wood, this thick and sturdy l-shape bookend holds any size of reading collection securely; books won't slip as they are supported by their own weight on the base. The design inspiration comes from the kitchen cutting board not only strong and durable, but also full of fun, can be also a nice decoration kitchen.\n\nMyGift Rustic Burnt Wood Cook and Books Decorative Bookends is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Made of solid beech wood",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FgNDz8KHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJ3FC2G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJ3FC2G",
     "description": "ENCIMART Metal Book Ends for Shelves is a strong alternative worth comparing directly against the top pick. Embrace the love for reading with our novelty bookends.\n\nAgainst MyGift Rustic Burnt Wood Cook and Books Decorative Bookends, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Charming bookshelf decor",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EGJDaaQEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097RKWTRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097RKWTRH",
     "description": "Zonon Cookbook Bookends Cute Spoon Decorative Bookends for Kitchen is a strong alternative worth comparing directly against the top pick. We will provide you 1 pair of spoon decorative kitchen metal book ends (2 pieces), amounts can meet your daily usage. 9 inch, proper size for you to hold many books, also can help you to draw people's eyes from a distance.\n\nAgainst MyGift Rustic Burnt Wood Cook and Books Decorative Bookends, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "What's included",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51W46b+00sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094JPG43Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094JPG43Y",
     "description": "Hotop Kitchen Cookbook Bookends Metal Book Supports for Shelves is a strong alternative worth comparing directly against the top pick. 5 mm each, and you will receive a pair that is two pieces of our product in black.\n\nSet next to MyGift Rustic Burnt Wood Cook and Books Decorative Bookends, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Product description",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411+cVtBzuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHC8Y59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHC8Y59",
     "description": "ENCIMART People Bookends Decorative Cute Metal Book Ends for Shelves is a strong alternative worth comparing directly against the top pick. The fun book ends features a t-shaped support structure for stable weight-bearing, securely holding heavy books on bookshelves, desks, or tabletops.\n\nAgainst MyGift Rustic Burnt Wood Cook and Books Decorative Bookends, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Charming character decor",

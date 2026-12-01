@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "On price, it comes in below FITUEYES Height Adjustable Standing Desk 32 Inch Wide Sit to Stand Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify your desk's lowest-height fit before ordering.",
     "specs": [
       "32 inch platform, dual-monitor support"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,412",
     "imageUrl": "https://m.media-amazon.com/images/I/51Z4mzo+NKS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B",
     "description": "A well-reviewed alternative to the VIVO top pick at a similar price and platform size.",
     "specs": [
       "32 inch platform"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,347",
     "imageUrl": "https://m.media-amazon.com/images/I/415w+aB6IqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VZ4CQG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VZ4CQG9",
     "description": "Marketed specifically for quick height transitions, useful for a home office where you might switch positions frequently between calls and focused work.",
     "specs": [
       "32 inch platform, quick sit-to-stand design"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "987",
     "imageUrl": "https://m.media-amazon.com/images/I/415w+aB6IqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC5LS9F2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC5LS9F2",
     "description": "A larger platform option for a home office needing more surface area for dual monitors or a monitor-plus-laptop setup.\n\nThe real tradeoff against that pick: Current price not confirmed, verify on listing.\n\nOn the other side, Current price not confirmed, verify on listing.",
     "specs": [
       "Larger platform, verify exact size on listing"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,693",
     "imageUrl": "https://m.media-amazon.com/images/I/41sW5lDV5eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS",
     "description": "For a dedicated home office room with a large desk, this platform accommodates a serious multi-monitor productivity setup.\n\nOn the other side, Requires a large desk, not suited to a small home office corner.",
     "specs": [
       "46 inch platform, triple-monitor mount"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41M1ekKczDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S",
     "description": "Push-button electric adjustment is useful for a home office worker with frequent video calls, letting you quietly reposition between meetings without a lever pull that might be visible or audible on camera.\n\nOn the other side, Requires power outlet access, price premium.",
     "specs": [
       "36 inch platform, electric push-button lift"

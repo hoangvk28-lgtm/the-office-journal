@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ifGw1gOlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HHDS2DR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HHDS2DR",
     "description": "This strip's 3420 joule surge protection rating is the highest in this comparison, packed into a slim design that's easily concealable behind or under furniture, a real space-saving advantage for a TV, office, or gaming setup. Its fire-proof MOVs absorb excess voltage while filtering harmful signals from the power supply to keep connected gear running better and longer.\n\nIts built-in safety covers block unused outlets from accidental contact, a thoughtful detail for households with curious kids, and extra spacing between 3 of its 8 outlets accommodates monster-sized plugs without blocking neighbors. UL certification is backed by a 5-year, $25,000 connected equipment warranty.\n\nBest for buyers who want the highest joule rating in this comparison in a slim, concealable design.",
     "specs": [
       "8 outlets, 3420J surge protection, slim design",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31P+A4gXk5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1383K5K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1383K5K",
     "description": "This strip's built-in EMI/RFI noise filter specifically reduces interference for improved audio and video quality in home theater setups, a genuine differentiator over a general-purpose surge protector not designed with AV equipment in mind. Its dust covers keep unused outlets clean and protected, and transformer-spaced outlets accommodate bulky AV power adapters.\n\nIts integrated circuit breaker automatically powers off during overload conditions, and MOV surge-defense technology combines with LED status indicators for clear at-a-glance confirmation. Keyhole mounting slots support wall or under-desk placement, and it's backed by a Connected Equipment Guarantee and Limited Lifetime Warranty.\n\nBest for buyers who specifically want noise filtering optimized for home theater and AV equipment.",
     "specs": [
       "Home theater surge protector, EMI/RFI noise filter",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LPJLxN4PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00007FHDO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00007FHDO",
     "description": "This is the only pick in this comparison including RJ-11 telephone line suppression jacks alongside its 790 joule AC surge protection, specifically protecting dialup and DSL modem lines, fax machines, and cordless phones from surges traveling through phone lines rather than just electrical outlets. Its 6 NEMA 5-15R outlets handle standard AC devices while conforming to UL 1449 3rd Edition safety standards.\n\nIts automatic shutoff cuts power if the protection circuit is compromised, and a built-in LED confirms active protection status. One designated transformer plug outlet accommodates a bulky adapter, and Eaton backs the purchase with a Lifetime Limited Warranty and $20,000 Ultimate Lifetime Insurance.\n\nBest for buyers who specifically need to protect a landline, fax machine, or DSL modem alongside standard AC devices.",
     "specs": [
       "6 outlets, 790J surge protection, RJ-11 phone line jacks",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KbttUM8CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000UD3NTC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000UD3NTC",
     "description": "This wall tap's 6 outlets each pivot independently, letting you rotate individual outlets for easier plug connection and removal rather than fighting with a fixed outlet orientation, a unique mechanical feature in this comparison. Its 1500 joule surge protection is the highest among the wall-tap-style picks in this comparison, and it plugs directly into a standard outlet with no cord needed.\n\nIts automatic shutoff cuts power if the protection circuit is compromised, and 2 diagnostic LEDs alert you to both protection and grounding status separately, a more detailed status readout than a single indicator light provides. Eaton backs it with a Lifetime Limited Warranty and $20,000 Ultimate Lifetime Insurance.\n\nBest for buyers who specifically want rotating outlets for easier plug management in a cordless wall tap design.",
     "specs": [
       "6 rotating outlets, 1500J surge protection, no cord",

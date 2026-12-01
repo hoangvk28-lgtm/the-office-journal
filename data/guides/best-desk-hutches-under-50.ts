@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sjcCzR9rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5GQNHRN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5GQNHRN",
     "description": "This hutch's 5 open shelves and soft edges pair with a wide center clearance sized for a 24 inch monitor, giving you real vertical storage without blocking your screen. 7 inch wide monitor cutout.\n\nCompared to the smaller Giantex and Nova Microdermabrasion picks below, this one supports a heavier total load at 50 lbs across the unit with each shelf rated for 10 lbs, and it adds anti-toppling hardware plus anti-slip pads that neither budget pick includes. The FSC-certified particle board and L-shape frame keep the structure steady even with the top shelves loaded.\n\nBest for buyers who want the highest weight capacity and the most stability hardware in this tier.",
     "specs": [
       "5 shelves, 37in W x 9.4in D x 29in H",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4185uifaxdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ8MD6P5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ8MD6P5",
     "description": "This hutch's 4-tier shelf design adds 3 open compartments plus a fabric drawer at the bottom, a genuine dual storage approach the open-shelf-only picks in this comparison don't offer. Its open-back compartment fits monitors up to 28 inches, the largest stated clearance in this tier.\n\nCompared to the Furinno pick above, this one trades the highest weight rating for a hidden storage drawer, useful if you want smaller items like chargers or notebooks out of sight rather than displayed on an open shelf. The thickened MDF and steel double-layer support structure with adjustable feet keeps it stable on uneven desk surfaces.\n\nBest for buyers who specifically want a hidden fabric drawer alongside open shelf storage.",
     "specs": [
       "4 tiers, 40in L x 9.5in W x 29.5in H",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fH76SqIAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDQF9YVV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDQF9YVV",
     "description": "3 inch spacing lets you customize clearance for different item sizes, a flexibility the fixed-shelf Nova Microdermabrasion pick below doesn't provide. Its 36 inch wide by 18 inch high clearance fits monitors up to 32 inches, matching the largest screens in this tier.\n\nCompared to the Marbrasse pick above, this one costs about $10 less while adding double anti-tip straps and non-slip foot pads for stability, though it skips the hidden drawer entirely in favor of pure open-shelf storage. The minimalist silhouette with screw cover caps gives it a cleaner finished look than typical budget hutches.\n\nBest for buyers who want adjustable shelf height at a lower price point.",
     "specs": [
       "3 upper shelves, height-adjustable middle shelf",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NlquFppwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9Y73GRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9Y73GRH",
     "description": "This hutch's 6-tier layout mixes wide and narrow shelves in an open design, giving you room for a small printer or monitor riser on the top tier alongside books and stationery below. The high-density MDF board with white veneer is built scratch-resistant and waterproof, a durability angle the other picks in this comparison don't specifically call out.\n\nCompared to the Giantex pick above, this one is the cheapest in this tier by about $5, trading adjustable shelving and stated monitor clearance for a fixed 6-tier layout that still works fine for most compact desk setups. Tool-free assembly with pre-drilled holes makes it the fastest to set up of the four picks here.\n\nBest for buyers on the tightest budget who still want multi-tier open storage.",
     "specs": [
       "6-tier open layout, wide and narrow shelves",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tr-lF1toL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN",
     "description": "BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays is the strongest all-around choice here. Designed as functional stackable file trays, this set of two keeps letters, paperwork, and documents neatly sorted while maximizing vertical space on desks, tables, or shelves. Crafted from sturdy metal mesh, these trays provide long-lasting support for daily document handling while maintaining airflow and visibility for efficient desk organization.\n\nSet next to Wood Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Designed as functional stackable file trays",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bM5s1AmhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK",
     "description": "Wood Letter Tray is a strong alternative worth comparing directly against the top pick. The letter tray is made of acacia wood, natural material, beautiful color, good sense of touch, it can add modern and texture feeling for your home. 6 inch, please confirm in advance whether the internal dimension of the tray is what you need.\n\nAgainst BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Letter tray is made of acacia wood",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Fvt3zKkAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM9FGL6V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM9FGL6V",
     "description": "PINXIURY Water Hyacinth Letter Tray for A4 File Desk Mail Letter-Size Paper is a strong alternative worth comparing directly against the top pick. Made from 100% hand-woven water hyacinth with a sturdy metal frame, this desk basket is designed to be durable and resilient. 8\" (l x w x h), this multifunctional desk tray easily holds letter/a4-sized paper, folders, binders, stationery, and notebooks.\n\nBLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays covers similar ground, though each basket is a one-of-a-kind piece with slight natural variations, adding character and charm is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Natural material & durable build",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TdXRuM6zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQMF3GVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQMF3GVR",
     "description": "Seagrass Letter Tray is a strong alternative worth comparing directly against the top pick. The wicker letter tray is made of natural seagrass, beautiful color, good sense of touch, it can add warm and texture feeling for your home. 5 x 2 inch, please confirm in advance whether the internal dimension of the tray is what you need.\n\nBLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Wicker letter tray is made of natural seagrass",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S2SvZ31RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H288V5B3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H288V5B3",
     "description": "AZFUNN Metal Paper Tray is the best-value option in this roundup, priced lowest without a real capability gap. Stand out from basic mesh organizers with our decorative metal desk tray. Unlike flimsy plastic paper trays, our black metal desk tray is crafted from thick, rust-resistant metal.\n\n, a detail worth checking closely before choosing between this and BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Stylish cutout design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cgJskgm6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083P3NHQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083P3NHQY",
     "description": "KIRIGEN Wooden Letter Tray is a strong alternative worth comparing directly against the top pick. Made from lightweight paulownia wood with visible grain and an oil finish, this single-tier letter tray adds a warm wood look to desks, counters, printer stands, reception areas, and home office spaces.\n\nSet next to BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Wooden design",

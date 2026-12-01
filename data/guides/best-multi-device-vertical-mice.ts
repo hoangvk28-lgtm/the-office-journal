@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 14,970 Amazon ratings",
     "reviews": "14,970 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Ig2YzI5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT",
     "description": "Battery life implications of maintaining multiple simultaneous device connections were considered here, this premium design's battery management is built to handle multi-pairing without the meaningfully shortened battery life some cheaper multi-device mice experience from maintaining several connection states at once.\n\nGenuine cross-platform Mac/Windows software support.",
     "specs": [
       "Multi-device pairing via Logitech ecosystem",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,639 Amazon ratings",
     "reviews": "1,639 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31STveHQ3NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR1K3DM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR1K3DM1",
     "description": "4G receiver counting as two distinct pairing slots, appropriate for a buyer wanting to switch between exactly two devices without paying a premium for more.\n\nSwitching mechanism reliability matters most at this price point, verify current reviews specifically address how smoothly this dual-mode switch operates in practice, since a clunky switching process undermines the core value proposition regardless of price.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Dual-mode Bluetooth and 2.4G connectivity",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,670 Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PGrLfkUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS",
     "description": "Battery life implications of maintaining multiple simultaneous device connections deserve real consideration, since power consumption can differ from single-pairing designs, this rechargeable format at least avoids the recurring cost of the disposable batteries a heavier multi-device drain might otherwise require.",
     "specs": [
       "Multi-device pairing, rechargeable battery",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,670 Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pLezomU4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCBW3B3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCBW3B3T",
     "description": "Whether all paired devices receive equal feature support, macro keys, media controls, matters for a fair multi-device experience, verify current documentation confirms consistent functionality across every device you plan to pair rather than assuming the primary device gets preferential treatment.\n\nRechargeable battery for multi-connection convenience. That said, very similar to a sibling ProtoArc product, compare specific listings carefully.",
     "specs": [
       "Multi-device pairing, rechargeable battery",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 580 Amazon ratings",
     "reviews": "580 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414syQ3zYiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWQN4VL1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWQN4VL1",
     "description": "Explicitly marketed and disclosed for 3-device pairing directly in the product name, the clearest disclosed pairing slot count of any pick in this guide, addressing the specification-transparency gap most competitors leave ambiguous.",
     "specs": [
       "Explicitly disclosed 3-device pairing",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "45,172",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "On price, it's actually priced above Kootek Laptop Cooling Pad Cooler Stand with 5 Quiet Fans for 12\"-17\" Laptop, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current noise-level feedback if desk-quiet is your top priority.",
     "specs": [
       "Slim, portable design, 3 fans"
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "14,981",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "6\"-17\" Laptop Cooler Cooling Pad.\n\nOn the other side, Slightly more bulk than the slim/portable options.",
     "specs": [
       "5 quiet fans",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "10,756",
     "imageUrl": "https://m.media-amazon.com/images/I/41aQ9tiORbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N9L5934?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N9L5934",
     "description": "Explicitly named for home office use, the highest rating in this comparison, a lap-desk-style product for buyers who work from a couch or non-desk seating at home.\n\nOn the other side, Verify whether this includes active fan cooling or relies on passive airflow.",
     "specs": [
       "Lap desk, explicitly \"Home Office\" branded"
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Slim and portable across a wide laptop size range, suited to a home-office desk with limited space.\n\nThe real tradeoff against that pick: No review history available yet on this specific listing.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Explicitly slim, portable design",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41HgpVRGRnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C",
     "description": "A soft neoprene lap mat from an established laptop-accessory brand, useful for home-office workers who move between a desk chair and a couch or bed.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "Soft neoprene mat",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IqVajHeDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZXWWBN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZXWWBN5",
     "description": "Ionizing Air Blower Fan Ion Anti-Static Elimination Discharge ESD Blower Fan is our overall pick in this lineup. The esd air ionizer is used to clean air of static charge and particulate matter. This anti static electricity remover ionizing fan is very heavy, metal construction, very well built and robust.\n\nHeld up against YUCHENGTECH Ionizing Air Blower Static Eliminator Fan Desktop Ionizer Air, both cover the basics equally well, what actually separates them is this esd air blower fan’ noise output max is about 59db.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Esd air ionizer work",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iCNXP5iXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01IAV3GHO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01IAV3GHO",
     "description": "YUCHENGTECH Ionizing Air Blower Static Eliminator Fan Desktop Ionizer Air is the premium option here, positioned above the rest on price. Compared with other materials, the ionizing air blower adopt pure copper material, 3s discharge, fast neutralization of static electricity, and it is sturdy and durable. The ion fan can rotate 180 degrees, and the angle can be adjusted at will.\n\nAgainst Ionizing Air Blower Fan Ion Anti-Static Elimination Discharge ESD Blower Fan, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "What does it do",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xkPFkQlbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082MY2MX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082MY2MX3",
     "description": "Amazon Basics Air Circulator Desk Fan for Bedroom is a strong alternative worth comparing directly against the top pick. 9 inches (lxwxh) with three 7-inch blades, this fan occupies minimal space on floors or tables, well suited to various room types such as bedrooms, living rooms, home offices, and kitchens. Enjoy personalized airflow with a 90-degree variable tilt feature, allowing you to direct the airflow precisely where you need it.\n\nIonizing Air Blower Fan Ion Anti-Static Elimination Discharge ESD Blower Fan lands in a similar spot overall, but the deciding factor between the two is save energy without sacrificing performance.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Compact design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lT-5dMvLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001R1RXUG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001R1RXUG",
     "description": "Honeywell TurboForce Air Circulator is a strong alternative worth comparing directly against the top pick. ** it’s sized to be a table or desk fan or wall-mounted, and provides cooling in small to medium-sized rooms. Honeywell turboforce fans have an aerodynamic turbo design to maximize air movement and power for intense cooling or energy-saving air circulation.\n\nThe gap between this and Ionizing Air Blower Fan Ion Anti-Static Elimination Discharge ESD Blower Fan isn't in the essentials, it shows up in with 3 speeds and a 90° pivoting adjustable head, you’ll always be comfortable and cool!.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Small floor or tabletop fan",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51phq9sZfvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3LXXH1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3LXXH1K",
     "description": "TriPole USB Desk Fan Small Portable is a strong alternative worth comparing directly against the top pick. With the three speed wind modes, you have the flexibility to choose the airflow intensity that suits your needs. 5 inch, this mini fan is space-saving on desktop or nightstand and portable enough to carry for trip.\n\nIonizing Air Blower Fan Ion Anti-Static Elimination Discharge ESD Blower Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Personalized cooling",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KApgMbWBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LQN6815?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LQN6815",
     "description": "Gaiatop USB Desk Fan is the most affordable pick here that still clears the capability floor for this category. Classic design and more compact, less than 8 ounces, take up small space; it's very suitable for home, car, office, outside or traveling. The fan is very strong and the noise is less than 50db even when a strong wind is provided; at work and rest, this is a good friend who is quiet and comfortable for you.\n\nAgainst Ionizing Air Blower Fan Ion Anti-Static Elimination Discharge ESD Blower Fan, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a capable pick without paying for headroom you won't use. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Classic design & small size",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KnE-wpqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00YU1O15U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00YU1O15U",
     "description": "Honeywell QuietSet Personal Table Fan is a strong alternative worth comparing directly against the top pick. Help improve cooling and energy savings* throughout the indoors from living room to bedroom with a Honeywell tower fan; choose from tower fans to personal portable fans and whole room fans that are all a great choice. The #1 selling tower fan* is not just a personal fan.\n\nSet next to Ionizing Air Blower Fan Ion Anti-Static Elimination Discharge ESD Blower Fan, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Honeywell quality",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QWaETkRZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWMYGNHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWMYGNHQ",
     "description": "KONSIDEN Desk Fan Bladeless is a strong alternative worth comparing directly against the top pick. Compared to traditional fan, this small desk fan adopts turbine technology, which is a well suited combination of functionality and design. This table fan is small and light, its compact design doesn't take much space, you could easily take it to anywhere you like.\n\nIonizing Air Blower Fan Ion Anti-Static Elimination Discharge ESD Blower Fan covers similar ground, though this bladeless desk fan adopts intelligent touch control, fashionable and convenient is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Futuristic bladeless design",

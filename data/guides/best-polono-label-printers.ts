@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61LDFk+IezL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H36DX8MF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H36DX8MF",
     "description": "POLONO PM220S Label Maker Machine with Tape is the top pick in this comparison. The pm220s bluetooth label maker works seamlessly with ios, android and PC devices. Easily check battery power and bluetooth connection status at a glance.\n\nWeighing this against NIIMBOT D110 Mini Label Maker Machine with Tape for Home School, adopting bpa-free direct thermal technology, this polono label maker requires no ink or toner ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easy to use",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31A78iOrCIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ6WCHGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ6WCHGF",
     "description": "NIIMBOT D110 Mini Label Maker Machine with Tape for Home School is the most affordable pick here that still clears the capability floor for this category. Niimbot d110 upgraded version mini bluetooth labeler measuring just 149g. Upgraded the automatic paper rewind positioning function, and the position of the first label is automatically calibrated when the label maker is turned on.\n\nSet next to POLONO PM220S Label Maker Machine with Tape, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "New upgrade",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is the premium option here, positioned above the rest on price. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nSet next to POLONO PM220S Label Maker Machine with Tape, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ig0qj9baL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H74M9K2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H74M9K2T",
     "description": "POLONO Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Polono bluetooth thermal printer offers faster and clearer printing. Polono pl80e thermal printer supports bluetooth printing via the app.\n\nPOLONO PM220S Label Maker Machine with Tape covers similar ground, though for computer, you can connect the shipping label printer using a USB cable is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "New version",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qo4UKuaLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1G62C2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1G62C2P",
     "description": "POLONO Label Maker Tape is a strong alternative worth comparing directly against the top pick. Genuine label maker tape for polono p31s label maker. Label maker tape on the side of the roll contains a printing sensor chip, which for rfid identification of the labeler of polono p31s label maker.\n\nThe gap between this and POLONO PM220S Label Maker Machine with Tape isn't in the essentials, it shows up in this label maker tape can be used in multiple usage.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Genuine label maker tape",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ldSEUC3+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TC7TRRW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TC7TRRW",
     "description": "POLONO 4x6 Thermal Labels Fanfold is a strong alternative worth comparing directly against the top pick. Compatible with polono pl80e, pl70e, and pl60 thermal label printers. Made from bpa‐free materials, polono thermal labels are built tough, resistant to scratches, water, dirt, dust, and grease.\n\nSet next to POLONO PM220S Label Maker Machine with Tape, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Polono genuine",

@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21cLhVGwO9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082NRZFSD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082NRZFSD",
     "description": "The USW-Pro-24-PoE is a full Layer 3 managed switch with 24 Gigabit PoE ports and a substantial PoE budget, built to integrate with Ubiquiti's UniFi controller ecosystem for centralized management across an entire network.\n\nAs a Layer 3 switch it supports inter-VLAN routing and advanced traffic management well beyond what unmanaged or even basic smart-managed switches offer, positioning it for homelab and small-business deployments running a full UniFi stack.",
     "specs": [
       "24-port Layer 3 managed",
@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21a0+0k7KUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08222RLCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08222RLCG",
     "description": "Ubiquiti's 48-port Layer 3 PoE switch scales the Pro series up for larger deployments, in a rack-mount chassis weighing in at over 17 pounds, a genuine enterprise-density unit rather than a desktop switch stretched to 48 ports.\n\nLike its 24-port sibling, it integrates with the UniFi controller for centralized VLAN, routing, and PoE management across a full site, making it a natural fit for growing offices or ambitious homelabs already on the UniFi platform.",
     "specs": [
       "48-port Layer 3 managed, PoE",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21vN+dMVb6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BZFJTRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BZFJTRV",
     "description": "This Aruba Instant On 1930 packs 24 Gigabit PoE ports (195W budget, Class 4) plus 4 combo 1G/10G SFP+ uplinks into a smart-managed Layer 2+ switch, controllable entirely through the Instant On mobile app with no recurring subscription cost.\n\nTwo-Factor Authentication is built in for account security, and an alternative full local web interface handles advanced configuration like static routing and ACLs for buyers who outgrow the mobile app's guided setup.",
     "specs": [
       "24 Gigabit PoE ports, 195W budget",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21w0-lv6PKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFG73H7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFG73H7G",
     "description": "The B-model variant of Aruba's 1930 24-port switch bumps PoE budget to 370W of Class 4 power, enough to run access points, cameras, and IP phones simultaneously without careful power budgeting, while adding improved acoustic performance over the original A-model.\n\nIt shares the same app-based or local web management, static routing, and ACL support as the standard 1930 series, with an industry-leading limited lifetime warranty backing the hardware.",
     "specs": [
       "24 Gigabit PoE ports, 370W budget (Class 4)",

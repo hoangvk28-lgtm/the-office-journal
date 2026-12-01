@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51LJJ4eL26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW",
     "description": "On price, it comes in below 2 Pack 24 Inch Magnetic Computer Privacy Screen for Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Higher price than a single unit if you only need one.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "23",
     "imageUrl": "https://m.media-amazon.com/images/I/41PL86m8b8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYJ96RQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYJ96RQ6",
     "description": "The highest rating among all 24 inch filters we found, using a magnetic mount for faster removal than an adhesive strip.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "On the other side, Single unit only, buy two separately for a dual-monitor desk.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "245",
     "imageUrl": "https://m.media-amazon.com/images/I/41bBVV2-y7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXL2YK6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXL2YK6R",
     "description": "Explicitly lists compatibility across HP, Dell, Asus, Acer and Samsung monitors, useful reassurance for buyers unsure whether their specific brand is covered.\n\nThe real tradeoff against that pick: Compatibility is general sizing, not certified fit for a specific model.\n\nOn the other side, Compatibility is general sizing, not certified fit for a specific model.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "21",
     "imageUrl": "https://m.media-amazon.com/images/I/418D3Lr-PvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SB2BTVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SB2BTVP",
     "description": "The highest-rated genuine 3M filter in our research at this size, priced at a premium over the non-3M alternatives here.\n\nOne spot below IPROKKO [2-Pack] 24 Inch Computer Privacy Screen Filter for 16:9 Widescreen Monitor in this ranking, it costs more than IPROKKO [2-Pack] 24 Inch Computer Privacy Screen Filter for 16:9 Widescreen Monitor. The compromise here is straightforward: Small review base, premium price over non-3M alternatives. What you gain in return: From an established brand with decades of privacy-filter manufacturing history. Whether that trade is worth it depends on which side matters more for your setup.\n\nWorth knowing before you decide: From an established brand with decades of privacy-filter manufacturing history. On the other side, Small review base, premium price over non-3M alternatives. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "189",
     "imageUrl": "https://m.media-amazon.com/images/I/41JfBJ04jjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJBHHGPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJBHHGPG",
     "description": "A competitively priced 24 inch 16:9 2-pack, worth comparing directly against the IPROKKO pick since both are similarly priced.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "7",
     "imageUrl": "https://m.media-amazon.com/images/I/41C-IA3SGoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8QT2B1D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8QT2B1D",
     "description": "3M's magnetic-attach system, branded 3M Comply, at a confirmed 24 inch, full-screen fit, the most expensive pick in this comparison.\n\nThe real tradeoff against that pick: Very small review count, treat the rating cautiously.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "24 inch, 16:9 aspect ratio, full screen",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "370",
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW",
     "description": "On the other side, Single unit only.",
     "specs": [
       "24 inch, 16:9 aspect ratio",

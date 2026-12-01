@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": ",",
     "reviews": ",",
     "imageUrl": "https://m.media-amazon.com/images/I/31y+4lc3d3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0971FNVBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0971FNVBX",
     "description": "Roughly a third of the price of the three 2-way privacy filters in this comparison, built specifically for the Dell U4919DW, though it's a matte screen protector rather than a true side-angle privacy filter.\n\nLowest price among 49 inch curved options. On price, it comes in below Photodon 2-Way Privacy Filter to fit the Dell U4919DW 49\" Curved Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No review history available yet.",
     "specs": [
       "Fits Dell U4919DW 49 inch curved monitor specifically",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": ",",
     "reviews": ",",
     "imageUrl": "https://m.media-amazon.com/images/I/31m71EdvlKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095PZBZKQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095PZBZKQ",
     "description": "From Photodon, a brand specializing in model-specific optical filters, built as a genuine 2-way (left and right) privacy filter specifically for the Dell U4919DW.\n\nOn the other side, No review history available yet.",
     "specs": [
       "Fits Dell U4919DW 49 inch curved monitor specifically",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": ",",
     "reviews": ",",
     "imageUrl": "https://m.media-amazon.com/images/I/31jnMMrx8hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9B1MWJ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9B1MWJ5",
     "description": "The same 2-way privacy technology as the Dell-specific Photodon filter, but cut for the Samsung CHG90 QLED's specific curve and dimensions.\n\nOn the other side, No review history available yet, verify gaming performance impact.",
     "specs": [
       "Fits Samsung CHG90 QLED 49 inch curved gaming monitor specifically",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": ",",
     "reviews": ",",
     "imageUrl": "https://m.media-amazon.com/images/I/31MZypZa+AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY3N8BSR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY3N8BSR",
     "description": "Cut specifically for the newer Samsung Odyssey G95C, a different exact curvature than the older CHG90 model, at the same price point as the other 2-way filters here.\n\nThe real tradeoff against that pick: Significant price reflecting low-volume custom manufacturing.\n\nOn the other side, No review history available yet, verify gaming performance impact.",
     "specs": [
       "Fits Samsung Odyssey G95C 49 inch curved gaming monitor specifically",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZogRMHSpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7G12YMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7G12YMQ",
     "description": "Retractable ID Badge Holder with Breakaway Lanyard, Heavy Duty Badge is our overall pick in this lineup. Includs lanyard, carabiner badge reels and hard badge covers. 3\"h, just press the back and slide it lightly up to open it easily;it holds one or two credit cards together;it works for scanning, you can see identification clearly from it.\n\nWrist Coil ID Badge Holder with Multitool Aluminum Carabiner Clip, Stretchable is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Includs lanyard, carabiner badge reels and hard badge covers",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RKzKJbbuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1NKGT4H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1NKGT4H",
     "description": "Wrist Coil ID Badge Holder with Multitool Aluminum Carabiner Clip, Stretchable is a strong alternative worth comparing directly against the top pick. Holds 2 cards securely, well suited to your most-used credit cards, id badges, or access cards. Waterproof sweatproof wrist and rustproof grade aluminum hook gives you 2 wearing options.\n\nSet next to Retractable ID Badge Holder with Breakaway Lanyard, Heavy Duty Badge, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Instant one-touch access",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PdmRPZLkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CKF4LD9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CKF4LD9",
     "description": "KTRIO ID Badge Holder with Retractable Reel is a strong alternative worth comparing directly against the top pick. Reinforced construction with thickened snap hooks and reinforced back clip reels, allowing the badge holder to stay securely attached to collars, belts, or pockets. 5 oz or 7 keys safely.\n\nAgainst Retractable ID Badge Holder with Breakaway Lanyard, Heavy Duty Badge, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Upgraded design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Ej1rLTe0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071KJJTYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071KJJTYJ",
     "description": "Boshiho Vertical Style Leather ID Card Badge Holder with Keychain Key Ring is the premium option here, positioned above the rest on price. Front id window with clear cover features visibility and protection. Back two card slots for easy management and access, holds 2 to 4 cards.\n\nWeighing this against Retractable ID Badge Holder with Breakaway Lanyard, Heavy Duty Badge, lightweight, can be used as a card purse wallet with keychain ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Front id window with clear cover features visibility and protection",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RlHxqCMZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79",
     "description": "MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge is a strong alternative worth comparing directly against the top pick. The set is composed of PC retractable keychain and PC badge holder, heavy-duty original design, durable and stylish! 5 inches, and the door can be opened quickly and easily without pulling out the key.\n\nAgainst Retractable ID Badge Holder with Breakaway Lanyard, Heavy Duty Badge, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Original design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415+s5MKxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BPXKWMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BPXKWMW",
     "description": "Retractable Badge Reel with Claw Clasp and Clip for Id Card Holders (2Pack) is the most affordable pick here that still clears the capability floor for this category. These retractable badge reels are especially useful for active work or sporting environments.\n\nHeld up against Retractable ID Badge Holder with Breakaway Lanyard, Heavy Duty Badge, both cover the basics equally well, what actually separates them is 2×Black retractable reel carabiner.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Size and weight",

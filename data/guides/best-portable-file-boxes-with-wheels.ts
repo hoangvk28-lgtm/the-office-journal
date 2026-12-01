@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,526",
     "imageUrl": "https://m.media-amazon.com/images/I/51c1uDWDoaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5STNV6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5STNV6J",
     "description": "This wheeled box combines fireproof-marketed construction with a 2-layer design and lock, useful wheels given the box's own substantial weight before documents are even added, making the caster addition a real mobility benefit rather than unnecessary bulk.\n\nWheels useful given the box's own weight. On price, it comes in below Storex Portable File Box on Wheels, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify fireproof rating documentation before relying on it for irreplaceable documents.",
     "specs": [
       "Wheeled base",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "3.5",
     "reviews": "586",
     "imageUrl": "https://m.media-amazon.com/images/I/41a1aVHqNOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009JY00YE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B009JY00YE",
     "description": "5) is meaningfully lower than other picks in this comparison, so weigh that against its established Storex brand name and larger dimensions before choosing it over a higher-rated alternative.\n\nOn the other side, Bulkier than compact alternatives.",
     "specs": [
       "Wheeled base",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "401",
     "imageUrl": "https://m.media-amazon.com/images/I/51psKIGXypL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3JSCMTS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3JSCMTS",
     "description": "This collapsible design folds flat when not in use, a genuine storage-space advantage over a rigid wheeled box, combined with fireproof marketing and a lock, at a more moderate price than the DocSafe pick above.\n\nOn the other side, Smaller review count than the top pick.",
     "specs": [
       "Wheeled base, collapsible",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "15,883",
     "imageUrl": "https://m.media-amazon.com/images/I/31TrnNtNTmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074T8WDJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074T8WDJV",
     "description": "Honesty note: this is a general rolling crate rather than a dedicated file box, though it accommodates hanging files loosely and carries the highest review count of any pick in this comparison by a wide margin, real evidence of broad, proven reliability.\n\nThe real tradeoff against that pick: Not a dedicated file box with rails.\n\nOn the other side, Open crate design, less contained than a lidded box.",
     "specs": [
       "Rolling crate, general-purpose",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "189",
     "imageUrl": "https://m.media-amazon.com/images/I/41KwjjYZ6-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP51HKWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP51HKWS",
     "description": "Honesty note: this is a rolling filing cabinet with 3 drawers, a different, larger product than a single portable file box, included for buyers whose actual need is closer to a mobile filing cabinet than a compact box. Its wheels are explicitly lockable.\n\nOn the other side, Higher price for the added capacity.",
     "specs": [
       "3-drawer rolling cabinet, not a single box",

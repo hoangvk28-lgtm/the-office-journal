@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51joCWrjgYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2FSYS5J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2FSYS5J",
     "description": "LG 32GS60QC-B Ultragear 32-inch Curved Gaming Monitor QHD (2560x1440) 180Hz 1ms is the top pick in this comparison. Ascend your game with the speed of ultragear - experience next-level qhd gaming performance. 180Hz refresh rate & 1ms gtg - gear up for smooth gameplay at up to 180hz refresh rate and 1ms gtg.\n\nCRUA 32\" 4K UHD 160Hz Curved Gaming Monitor lands in a similar spot overall, but the deciding factor between the two is amd freesync equips gamers with a fluid, virtually tear-free gaming experience.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ascend your game with the speed of ultragear - experience next-level qhd gaming performance",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51R1j3FSINL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT11T36K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT11T36K",
     "description": "CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 32Inch 4K curved display: enjoy breathtaking clarity and depth with the crua 32-inch 4K uhd curved monitor (3840x2160). 160Hz refresh rate + amd freesync: dominate every match with up to 160hz refresh rate and amd freesync support.\n\nAgainst LG 32GS60QC-B Ultragear 32-inch Curved Gaming Monitor QHD (2560x1440) 180Hz 1ms, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "32Inch 4K curved display",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Morac88L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN",
     "description": "Dell 32 Monitor S3225QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nHeld up against LG 32GS60QC-B Ultragear 32-inch Curved Gaming Monitor QHD (2560x1440) 180Hz 1ms, both cover the basics equally well, what actually separates them is immerse yourself in 4K visuals with a va panel.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XipXi0csL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXYGQD64?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXYGQD64",
     "description": "Amzfast 32\" 4K 120Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Amzfast 32 inch 4K 120hz curved monitor with 3840x2160p resolution is perfectly tailored for ps5 and xbox, an ideal pick for console gaming. Adaptive sync to eliminate lag and motion blur.\n\nSet next to LG 32GS60QC-B Ultragear 32-inch Curved Gaming Monitor QHD (2560x1440) 180Hz 1ms, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Amzfast 32 inch 4K 120hz curved monitor with 3840x2160p",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51W-Il5dVAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNMYLGR2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNMYLGR2",
     "description": "Z-Edge 27-inch 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Ultimately clear 4K uhd gaming monitor: with its breathtaking 3840*2160 resolution, this 27-inch monitor delivers astonishingly sharp and lifelike images, allowing you to enjoy flawless details in every frame. 120Hz refresh rate: paired with a blazing-fast 120hz refresh rate and ultra-responsive 1ms response time, it ensures fluid motion and lightning-quick reactions.\n\nSet next to LG 32GS60QC-B Ultragear 32-inch Curved Gaming Monitor QHD (2560x1440) 180Hz 1ms, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultimately clear 4K uhd gaming monitor",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4172aUcZvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2",
     "description": "ASUS TUF Gaming VG27UQ1A 27 Inch 4K 160Hz G-SYNC Gaming Monitor is the top-tier pick in this comparison. Features 3840 x 2160 resolution gaming monitor with ultra-fast 160hz refresh rate designed for professional gamers and immersive gameplay. Elmb sync technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nLG 32GS60QC-B Ultragear 32-inch Curved Gaming Monitor QHD (2560x1440) 180Hz 1ms is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Features 3840 x 2160 resolution gaming monitor with ultra-fast",

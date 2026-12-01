@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31EkRVyVyBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00E8CIGCA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00E8CIGCA",
     "description": "The only product in this list that syncs handwritten notes to an app over Bluetooth before you erase the screen, solving the core limitation of every other LCD writing tablet.\n\n5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday for one main reason. Saves notes before erasing, unlike the rest of this category. 5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current price and app compatibility.",
     "specs": [
       "Bluetooth sync for note saving",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41t9uG0evoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6",
     "description": "5 inch screen gives real room for detailed temporary notes during a call or brainstorm, though like most models here it does not save anything once erased.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "11.5 inch full-screen display",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41sZmZ8Lh2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMD367HJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMD367HJ",
     "description": "5 inch pad appropriate for quick phone numbers, reminders, or a note during a walk, understanding it cannot save anything once erased.\n\n5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "6.5 inch mini screen",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41O05nK72nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNKJ4SL8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNKJ4SL8",
     "description": "5 inch scratchpad, offering more room than the mini pads without the premium price of the largest screens, still with no save capability.\n\n5 Inch Full Screen Mini Digital Notepad Reusable Small Writing Pad with Hall Switch and Cover Case Portable Use for Office Study Teaching. The real tradeoff against that pick: Does not save notes once erased, this is a scratchpad only.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "9.5 inch LCD screen",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nX4myeBUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O",
     "description": "A kickstand lets this stand upright on a desk during a call, making it convenient to jot notes hands-free while talking, though it still lacks any save function.\n\nOn the other side, Pink color may not suit all settings.",
     "specs": [
       "8.5 inch LCD screen",
@@ -343,7 +343,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41PP1beSBsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ",
     "description": "A 12 inch bezel-free screen with room for detailed temporary notes or diagrams, rechargeable over USB Type-C but still without any save function.\n\nOn the other side, Larger size less pocketable.",
     "specs": [
       "12 inch bezel-free screen",

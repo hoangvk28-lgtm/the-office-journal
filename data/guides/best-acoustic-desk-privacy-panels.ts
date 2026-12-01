@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31pH3EPb-mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG52KXT9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG52KXT9",
     "description": "A freestanding, no-clamp panel pair that sets up with its own support feet, a low-cost entry point for buyers curious whether desk-level panels help before committing to a larger clamp-on setup.\n\nThe 'soundproof' language in the title is marketing shorthand, treat it as modest absorption of reflected sound near your own desk rather than a verified blocking spec.",
     "specs": [
       "Freestanding, 2-pack",
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/21S6a6AhTTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S8DRKHC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S8DRKHC",
     "description": "A 23 by 18 inch shield explicitly labeled sound absorbing, part of the same broader product family covered in more depth in our sound-absorbing desk privacy panel guide, worth checking there for additional size and color options.\n\nAt 18 inches tall, verify this against your own seated eye level before assuming it fully covers your sightline, the same caveat that applies across this entire panel category.\n\nThat said, 18 inch height may not cover a taller seated eye level.",
     "specs": [
       "23\" W x 18\" H",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31ssVs0VXYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4JZCR89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4JZCR89",
     "description": "7 inches, better suited as an accent panel softening one sightline than a full privacy solution across a desk.\n\nPair this with a larger panel if genuine coverage is the goal, on its own it addresses only a small portion of your immediate desk area.",
     "specs": [
       "15.6\" x 11.7\" panel",

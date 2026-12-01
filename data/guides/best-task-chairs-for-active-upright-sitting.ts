@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Ljclij-cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX9MM9HP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX9MM9HP",
     "description": "Desktronic Ergonomic Office Chair, Adjustable Desk Chair with Lumbar Support is the strongest all-around choice here. Active sitting for healthier workdays. Ergonomic comfort seat supports posture.\n\nSUPERJARE Drafting Chair with Backrest covers similar ground, though 360° Wobble and swivel base is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Active sitting for healthier workdays",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uA1B1K8HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YCY8JWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YCY8JWY",
     "description": "SUPERJARE Drafting Chair with Backrest is a strong alternative worth comparing directly against the top pick. 6\" height stroke and a 360-degree rotating seat. Comes with a detachable backrest and an adjustable circular metal footrest.\n\nHeld up against Desktronic Ergonomic Office Chair, Adjustable Desk Chair with Lumbar Support, both cover the basics equally well, what actually separates them is &300 Lbs weight capacity: built with a reinforced chrome metal base and industrial-grade casters.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "360° Swivel & adjustable height for counters: equipped",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21qwQGnMbxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLR5Z7HN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLR5Z7HN",
     "description": "Yonsaeik Standing Stool is a strong alternative worth comparing directly against the top pick. Our 360° swivel, swivel and tilt ergonomic standing stool seamlessly adapts to your body while reducing lower body strain and promoting good posture. Wide seat inserts are padded with high-density reflective foam for your comfort.\n\nAdjust the height of this versatile stool to your comfort level with the push of a button, which is the main thing that distinguishes this pick from Desktronic Ergonomic Office Chair, Adjustable Desk Chair with Lumbar Support.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "360° swivel, swivel and tilt ergonomic standing stool seamlessly",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WH3kGUDcS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B098Q9LL98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B098Q9LL98",
     "description": "Armless Drafting Chair Tall Office Chair Adjustable Height High Back Ergonomic is a strong alternative worth comparing directly against the top pick. The ergonomic designed back of the tall office chair can fit your body curve well to provides full back support. Armless mesh drafting chair allows your body closer to the desk while in use, while not in use you can easily slip the high desk chair under the desk for space saving.\n\nDesktronic Ergonomic Office Chair, Adjustable Desk Chair with Lumbar Support lands in a similar spot overall, but the deciding factor between the two is the seat board made of fsc-certified wood.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Multi functions",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511Yuqg4LrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHXVNPMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHXVNPMD",
     "description": "Drafting Chair, Executive Tall Office Chair Flip-up Armrests for Counter Height is a strong alternative worth comparing directly against the top pick. The drafting chair that gets you! Posture perfection with a poof of air!\n\nWeighing this against Desktronic Ergonomic Office Chair, Adjustable Desk Chair with Lumbar Support, stretch your legs on the spin-to-win foot ring working at height? Ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Meet your new work buddy",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FcfOAMPhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5B3Q83L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5B3Q83L",
     "description": "Lorell Millenia Series Adjustable Task Stool with Back is a strong alternative worth comparing directly against the top pick. Adjustable height (22 to 32\") fits multiple work surfaces. Contoured backrest offers ergonomic support.\n\nThe gap between this and Desktronic Ergonomic Office Chair, Adjustable Desk Chair with Lumbar Support isn't in the essentials, it shows up in durable vinyl seat resists wear and cleans easily.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Adjustable height (22 to 32\") fits multiple work surfaces",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41g4u+LqoLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BD7Z94ZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BD7Z94ZQ",
     "description": "COLAMY High Back Executive Office Chair is a strong alternative worth comparing directly against the top pick. Unlike standard chairs with fixed padding that barely touches your back, this ergonomic office chair features a built-in inflatable airbag system. Stop worrying about your chair not fitting under your desk.\n\nDesktronic Ergonomic Office Chair, Adjustable Desk Chair with Lumbar Support covers similar ground, though don't settle for cheap PU leather that peels within months is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Customizable inflatable lumbar support",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NElNtvUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8KX7LB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8KX7LB6",
     "description": "Brick Attic Drafting Chair with Backrest, Adjustable Foot Rest Rolling Stool is the most affordable pick here that still clears the capability floor for this category. 6-inch five-star casters drafting chair, less prone to tipping over and more stable. 75 inches, making it suitable for users of varying heights.\n\nThe gap between this and Desktronic Ergonomic Office Chair, Adjustable Desk Chair with Lumbar Support isn't in the essentials, it shows up in the PU leather backrest of this standing chair can be removed as needed.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Humanization design",

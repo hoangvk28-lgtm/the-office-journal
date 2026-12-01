@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Ncoqdoy4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XG3RM58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XG3RM58",
     "description": "SUNLU PLA 3D Printer Filament is the top pick in this comparison. Pla material is the well suited choice for 3D printing enthusiasts! Sunlu's self-developed neat winding device ensures that the filament is easy to use, with a 100% neat rate that reduces the risk of tangles and jams, and provides a smoother and more efficient 3D printing experience.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Sunlu pla 3D printer filament",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51f5zvSnC1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWK3YSVV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWK3YSVV",
     "description": "75mm is a strong alternative worth comparing directly against the top pick. Multiple compact 250g mini spools provide practical amounts of different colors for small prints, multicolor models, accent parts, and test prints. Built for smooth printing with standard pla profiles, low warping, and dependable layer adhesion.\n\nSet next to SUNLU PLA 3D Printer Filament, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "More colors for more projects",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fMRNy3mvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0931YN8L1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0931YN8L1",
     "description": "AMOLEN Silk PLA 3D Printer Filament Bundle is a strong alternative worth comparing directly against the top pick. Colorful variety 4 pack: each color weighs 200 g, providing a total of 800 g. Experiment with multiple hues without the commitment of larger spools.\n\nAgainst SUNLU PLA 3D Printer Filament, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Colorful variety 4 pack",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tzmD8kJqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TR9FXBL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TR9FXBL",
     "description": "75mm is a strong alternative worth comparing directly against the top pick. The well suited filament size for small prints, multicolor models, accent parts, and test runs. Search for 250g spool adapter on printing platforms makerworld to print out the adapter.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "More colors, less waste",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51C4Efpcl1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWQSSKGQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWQSSKGQ",
     "description": "Dynta 10 Colors 250g PLA 3D Printer Filament for Beginners is a strong alternative worth comparing directly against the top pick. Idea for 3D printing beginners! 02mm tolerance for consistent feed.\n\n75mm diameter design fits mainstream fdm 3D printers on the market is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "10 Vibrant colors pla filament for beginners",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oQ62nfdsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX517VYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX517VYY",
     "description": "UJOY3D 8 Color Bundle Hyper PLA+ 3D Printer Filament is a strong alternative worth comparing directly against the top pick. Upgraded modified pla with optimized formula.\n\nSUNLU PLA 3D Printer Filament covers similar ground, though choose hyper pla+ over regular pla for better printing experience is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Hyper pla+ filament",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JREd7r6fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBD751H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBD751H",
     "description": "WKWKER File Organizer with 3 Adjustable Shelves Bamboo Document Letter Tray is the strongest all-around choice here. 3 Shelves with 4 slots can be adjusted freely in high for your needs, helping you to sort and collect what things on your desk.\n\nHeld up against ZAVOOS 4 Tier Wood Paper Organizer for Desk, both cover the basics equally well, what actually separates them is each adjustment shelf with a curved handle which more convenient and safer.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Bamboo file organizer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41upwDGs06L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXPC8LF4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXPC8LF4",
     "description": "ZAVOOS 4 Tier Wood Paper Organizer for Desk is a strong alternative worth comparing directly against the top pick. Including a 4-tier wooden desk organizer, which needs assembling. Crafted from premium bamboo, zavoos paper letter tray for desk is robust, stable and built to last.\n\nWKWKER File Organizer with 3 Adjustable Shelves Bamboo Document Letter Tray covers similar ground, though ideal desktop organizer for reading room, library, workplace and more is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Package content",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kpYGD4sTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZQ6YQF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZQ6YQF9",
     "description": "Mind Reader Paper Tray is the best-value option in this roundup, priced lowest without a real capability gap. The open-ended structure adds modern glamour to your office decor and desk setup. Neatly organize papers, folders, bills, and notebooks within easy reach.\n\nPair with other mind reader rayon from bamboo items for a sophisticated, unified workspace, a detail worth checking closely before choosing between this and WKWKER File Organizer with 3 Adjustable Shelves Bamboo Document Letter Tray.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Contemporary design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513HSIEL1qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGZSDWFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGZSDWFW",
     "description": "Okllen 3 Pack Stackable Paper Trays is a strong alternative worth comparing directly against the top pick. Okllen set of 3 stackable bamboo paper trays are a great addition to any workspace. These letter tray are constructed using high-quality bamboo, a sustainable and renewable resource, organizational solution for your workspace, while also providing durability and strength.\n\nWKWKER File Organizer with 3 Adjustable Shelves Bamboo Document Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Okllen set of 3 stackable bamboo paper trays are a great addition to any workspace",

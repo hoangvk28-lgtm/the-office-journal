@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YpYvY4LwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ",
     "description": "Homeify Under Desk Drawer Organizer Clamp-On is the strongest all-around choice here. Installs in minutes with no drilling required. Clear the clutter from your home and office desk with the modern hidden under desk drawer organizer.\n\nHeld up against SVNNELP Under Desk Table Drawer Storage Organizer, 3 Pack Large & Medium & Small, both cover the basics equally well, what actually separates them is the 2 pull out drawers were designed to fit all your office supplies in one tidy spot.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Installs in minutes with no drilling required",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5167hvRn-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX9GS4BC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX9GS4BC",
     "description": "SVNNELP Under Desk Table Drawer Storage Organizer, 3 Pack Large & Medium & Small is a strong alternative worth comparing directly against the top pick. This under desk storage drawers is suitable for dormitory/office/home/kitchen. 5 inchs, which is enough to keep your small items in order.\n\nSet next to Homeify Under Desk Drawer Organizer Clamp-On, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Add storage space",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DlHl6bvbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPT4213X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPT4213X",
     "description": "SRJZMLY Under Desk Drawer Organizer No Drill Metal Under Desk Storage Drawer is a strong alternative worth comparing directly against the top pick. Stop worrying about drills ruining your desk or sticky residues that won't come off.\n\nSimply tighten the padded clamps onto the edge of your desk for a rock-solid fit, which is the main thing that distinguishes this pick from Homeify Under Desk Drawer Organizer Clamp-On.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Stop worrying about drills ruining your desk or sticky residues that won't come off",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VirGn6CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TVVCGRX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TVVCGRX",
     "description": "Under Desk Drawer Storage Organizer is a strong alternative worth comparing directly against the top pick. The large drawer contains frequently used areas and infrequently used areas. Screw installation or double sided adhesive installation.\n\nSet next to Homeify Under Desk Drawer Organizer Clamp-On, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Storage and organizer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XnhUX2ZnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKP6B26G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKP6B26G",
     "description": "SWTYMIKI Rolling File Cart with Drawers is a strong alternative worth comparing directly against the top pick.\n\nHomeify Under Desk Drawer Organizer Clamp-On is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Stable heavy duty structure",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bOrkyWZDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRMF31RD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRMF31RD",
     "description": "Rolling File Cart with 3 Storage Drawers is the priciest pick in this lineup. Our filing cabinets keep files, documents, books and other office supplies organized. Our rolling carts with wheel is made of strong and durable metal frames, comes with 3 drawers.\n\nAgainst Homeify Under Desk Drawer Organizer Clamp-On, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Letter size or a4 storage",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31J00kf1lVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZKYQMVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZKYQMVD",
     "description": "Vtopmart 4 Pack Small Clear Stackable Storage Drawers is a strong alternative worth comparing directly against the top pick. Small storage drawers help you to organize everywhere in your home. Our acrylic organizer bins help you to organize your home with style.\n\nHomeify Under Desk Drawer Organizer Clamp-On is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Multi-purpose organizers",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VA8xkBLFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KXKVT4K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KXKVT4K",
     "description": "Vtopmart 25 PCS Clear Plastic Drawer Organizers Set is a low-cost pick that doesn't skip the essentials. These clear versatile drawer dividers trays are well suited to any place in your home. Combination of 4 different sizes: one set includes 25pcs storage bins in 4 different sizes, which help you customize combinations to store items and organize drawer in shelf/ closet/ cabinet/ dresser.\n\nHomeify Under Desk Drawer Organizer Clamp-On is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "These clear versatile drawer dividers trays are well suited to any place in your home",

@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "5,531",
     "imageUrl": "https://m.media-amazon.com/images/I/51Zlw5uLX6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7MC9QZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7MC9QZD",
     "description": "6 Inch 16:9 Laptop Privacy Screen Filter for one main reason. 6 Inch 16:9 Laptop Privacy Screen Filter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify bezel compatibility since magnetic mounts need a metal frame or included strip.",
     "specs": [
       "14 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51T1tj+wG5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCXPSHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCXPSHM",
     "description": "6 inch, 16:9, using a standard removable tab mount rather than magnetic attachment.\n\nOn the other side, Verify tab placement doesn't block a webcam or sensor near the top bezel.",
     "specs": [
       "15.6 inch, 16:9 aspect ratio",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51XTLkXxFPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VQ71SVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VQ71SVX",
     "description": "Many current 14 inch business and ultrabook laptops use a taller 16:10 aspect ratio rather than 16:9, and this pick is specifically sized for that ratio.\n\n6 Inch 16:9 Laptop Privacy Screen Filter.\n\nOn the other side, Only fits 16:10 laptops, confirm your exact aspect ratio first.",
     "specs": [
       "14 inch, 16:10 aspect ratio",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "476",
     "imageUrl": "https://m.media-amazon.com/images/I/41HRF-ty5fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1JW99NQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1JW99NQ",
     "description": "9 inch active size rather than diagonal alone.\n\nThe real tradeoff against that pick: Brand list reflects general sizing, not manufacturer certification.\n\nOn the other side, Brand list reflects general sizing, not manufacturer certification.",
     "specs": [
       "14 inch, 16:9 aspect ratio, 12.2 x 6.9 inch active area",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "340",
     "imageUrl": "https://m.media-amazon.com/images/I/41V1i8Cf7eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJXRMS5M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJXRMS5M",
     "description": "6 inch laptop filter in this comparison, specifically matched to 1920x1080 resolution rather than screen size alone.\n\nOn the other side, Standard adhesive tab mount, not magnetic.",
     "specs": [
       "15.6 inch, 16:9, matched to 1920x1080 resolution"
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "This is a desktop filter, not a laptop-sized one, included here for laptop users who dock to an external 24 inch monitor at a desk and need privacy on that second screen too.\n\n6 Inch Privacy Screen Filter for 16:9 Monitor.\n\nOn the other side, Does not fit a laptop's built-in screen, desktop-monitor size only.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/41k059xiB9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8",
     "description": "Also a desktop-sized filter, for laptop users docking to a smaller 22 inch 16:10 external display rather than a 24 inch screen.\n\nThe real tradeoff against that pick: Does not fit a laptop's built-in screen, desktop-monitor size only.\n\nOn the other side, Does not fit a laptop's built-in screen, desktop-monitor size only.",
     "specs": [
       "22 inch, 16:10 aspect ratio",

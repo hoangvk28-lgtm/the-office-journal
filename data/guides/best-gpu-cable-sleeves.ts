@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418owjFmKIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS9VNVFJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS9VNVFJ",
     "description": "Osprey ARGB PSU Cable Cover is our overall pick in this lineup. High-density LED arrangement delivers vivid and evenly distributed RGB lighting across triple gpu power cables, creating a bold lighting centerpiece for high-performance gaming pcs. Built to fit triple 8-pin gpu power cables, commonly used in high-end graphics cards and enthusiast PC builds, helping organize and enhance cable appearance.\n\nAsiaHorse 16AWG PSU Cable Extension Sleeved Custom Mod GPU PC Audio Video Power is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "High-density LED arrangement delivers vivid and evenly distributed RGB lighting across triple gpu power cables",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DbuWYJ5xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVQVYVGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVQVYVGW",
     "description": "AsiaHorse 16AWG PSU Cable Extension Sleeved Custom Mod GPU PC Audio Video Power is a strong alternative worth comparing directly against the top pick. 8mm diameter wire body, this white PC cable extensions is stronger energizing and heat resistance, no need to worry about high temperature odor problem. Unlike hard and difficult to use cables on the market, asiahorse cable extension cords are made with exclusive nylon braid technology for greater softness.\n\nSet next to Osprey ARGB PSU Cable Cover, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Stable performance",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rUwZB--QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKJWGH42?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKJWGH42",
     "description": "AsiaHorse ARGB PSU Cables Cover Kit is a strong alternative worth comparing directly against the top pick. Argb offering smoother lighting effects. The RGB light strip seamlessly integrates with extension or psu cables, featuring separate wiring and strip designs.\n\nAgainst Osprey ARGB PSU Cable Cover, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Argb sync",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e6EgOH7OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G453F3JQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G453F3JQ",
     "description": "Corsair Elite Premium Type 4 Individually Sleeved 2X 8-Pin to PCIe 12V-2x6 600W is a strong alternative worth comparing directly against the top pick. Each 12v-2x6 cable is made with flexible paracord sleeves, offering a distinct look that makes any build stand out. Each individual cable stays neat and tidy with adjustable cable combs, which clamp around each strand to prevent them from getting twisted and looking messy.\n\nAgainst Osprey ARGB PSU Cable Cover, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Each 12v-2x6 cable is made with flexible paracord sleeves",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410JGTNkjqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M",
     "description": "JOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black is the best-value option in this roundup, priced lowest without a real capability gap. 2\" diameter when zipped up. Form-fitting neoprene stretchy material allows for multiple cables and flexibility (each sleeve can hold up to 8-10 cables).\n\nWeighing this against Osprey ARGB PSU Cable Cover, ideal for keeping cords organized behind the tv entertainment system, computer monitor, etc ends up being the detail that matters most for most buyers.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Set",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51z0kgxzBrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFLQ8D3N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFLQ8D3N",
     "description": "Asiahorse Aurora Pro RGB Cable Cover with 108 Addressable LEDs is a strong alternative worth comparing directly against the top pick. **108 Argb leds**: experience seamless lighting coordination with our argb technology, which allows individual control of each LED of 108. Our product features 108 patent leds that deliver vibrant, true-color rendering, ensuring each color is displayed accurately and consistent with software's color gradation.\n\nOsprey ARGB PSU Cable Cover covers similar ground, though the unique soft silicone design of our RGB light strip makes it adaptable to most power cables is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "**108 Argb leds**: experience seamless lighting coordination with our argb technology",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K3qLEtL2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLJDHNN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLJDHNN",
     "description": "NYPOT Ergonomic Kneeling Chair with Adjustable Seats is the top pick in this comparison. The ergonomic cushioned seat adjusts smoothly to fit a wide range of user heights and helps you maintain a comfortable sitting posture. This ergonomic kneeling chair encourages a more upright sitting position by helping you distribute weight between your hips and legs.\n\nThis kneeling office chair features a gentle rocking motion that helps shift pressure points and reduces stiffness from long sitting sessions, which is the main thing that distinguishes this pick from Easyego Kneeling Chair Ergonomic Posture Chair.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Ergonomic cushioned seat adjusts smoothly to fit a wide",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XrKY3QGdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSYPT8NR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSYPT8NR",
     "description": "Easyego Kneeling Chair Ergonomic Posture Chair is the most affordable pick here that still clears the capability floor for this category. It can be tailored to individual height is indeed beneficial for providing personalized comfort and support. The obtuse angle of the seat on kneeling chair ergonomic for office encourages a more natural and open posture.\n\nWeighing this against NYPOT Ergonomic Kneeling Chair with Adjustable Seats, it engagement of the core muscles helps to relieve pressure, also promotes better stability ends up being the detail that matters most for most buyers.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Angle adjustment",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gC-JHM0BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZNTNS8P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZNTNS8P",
     "description": "Adjustable Kneeling Chair is a strong alternative worth comparing directly against the top pick. The customizable seat cushion ensures it fits any sitting angle. Rather than the standard chair's 90° trunk/thigh angle, the kneeling chair provides a 120° trunk/thigh angle.\n\nThe gap between this and NYPOT Ergonomic Kneeling Chair with Adjustable Seats isn't in the essentials, it shows up in the unique modern design and riding style can replace any traditional seat.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Customizable kneeling chair",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AxbTnXbuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TR668V5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TR668V5",
     "description": "NYPOT Ergonomic Kneeling Chair with Adjustable Seats is a strong alternative worth comparing directly against the top pick. The ergonomic cushioned seat adjusts smoothly to support different user heights, helping you find a comfortable sitting position. Built for long-term use, this posture chair features a sturdy wood frame that supports up to 250 lb.\n\nThe other picks in this comparison covers similar ground, though adjustable seat pads allow you to find a customized sitting position that supports your posture and reduces pressure during work is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Adjustable height",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X+W5t-qpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVFCXKBB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVFCXKBB",
     "description": "TinyHaven Ergonomic Kneeling Chair with Wooden Frame is a strong alternative worth comparing directly against the top pick. This kneeling chair with 24 adjustable angle combinations, which can be customized to individual height, offering personalized comfort and support. The ergonomic kneeling chair’s obtuse seat angle promotes a natural, open posture.\n\nWeighing this against NYPOT Ergonomic Kneeling Chair with Adjustable Seats, built for durability and comfort, this ergonomic office chair features a sturdy solid wood frame, supports up to 250 lbs, and is easy to assemble ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Multiple angle adjustment",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cNkS0WQtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B34LSDVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B34LSDVY",
     "description": "NYPOT Ergonomic Kneeling Chair with Adjustable Seats is the top-tier pick in this comparison. The ergonomic cushioned seat adjusts smoothly to fit a wide range of user heights and helps you maintain a comfortable sitting posture. This ergonomic kneeling chair encourages a more upright sitting position by helping you distribute weight between your hips and legs.\n\nThis kneeling office chair features a gentle rocking motion that helps shift pressure points and reduces stiffness from long sitting sessions, a detail worth checking closely before choosing between this and the other picks in this comparison.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Adjustable height",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SnB+9Ti1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVFGCDF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVFGCDF5",
     "description": "Kneeling Chair with Backrest Adjustable PU Leather Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. This ergonomic kneeling chair perfectly fits home office and various work scenarios, ideal for office workers, students, hair salon staff, r&d staff and sedentary people. 5 inch adjustable seat height with fast hydraulic lifting for effortless tuning.\n\nSide by side with NYPOT Ergonomic Kneeling Chair with Adjustable Seats, the real difference worth noting is equipped with upgraded smooth silent rolling casters for effortless overall movement.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Ergonomic design",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4175y7iMtCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XY6M923?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XY6M923",
     "description": "Predawn Ergonomic Kneeling Chair is a strong alternative worth comparing directly against the top pick. Designed for lasting comfort and dependable support, the sturdy frame supports up to 265 lbs. Customize the seat height to fit your body and workspace.\n\nWhether you're working at your desk, studying, or meditating, the smooth rocking motion allows you to shift your sitting position naturally and stay comfortable, a detail worth checking closely before choosing between this and NYPOT Ergonomic Kneeling Chair with Adjustable Seats.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Say goodbye to slouching",

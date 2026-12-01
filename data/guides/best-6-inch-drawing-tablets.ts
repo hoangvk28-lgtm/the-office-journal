@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VNZjRAQ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX",
     "description": "41 pounds, the H640P is built specifically to travel between home, work, and class without weighing down a bag. The battery-free PW100 stylus delivers 8192 pressure levels with side buttons that switch between pen and eraser instantly.\n\nLeft-handed support is built in, making this a flexible first tablet for signing documents, note-taking, or entry-level digital art.",
     "specs": [
       "6x4in active area, 8192 pressure levels",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cr5QigdUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078YR2MTF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078YR2MTF",
     "description": "At just 2mm thick, the StarG640 is one of the slimmest entry tablets available, built for portability over a large working area. The battery-free PN01 stylus needs no charging, and Chromebook support specifically covers Google Jamboard, Google Keep, and Google Canvas workflows.\n\nThis is a mouse-replacement tablet more than a professional illustration device, aimed at e-signatures, remote work, and light sketching rather than detailed digital art. It works across Word, PowerPoint, OneNote, and Zoom for annotation and note-taking use cases.",
     "specs": [
       "6x4in area, 2mm thick",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31olssxzQRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00DTPYWBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00DTPYWBG",
     "description": "This is an affordable entry tablet aimed specifically at kids and beginning artists learning to draw, sketch, and edit photos for the first time. At just 7mm thick and 165g, it's built for limited desktop space and easy travel.\n\nNo driver install is required for plug-and-play operation, and it doubles as a mouse and keyboard replacement, working with OSU gameplay, document signing, note-taking, and remote conferencing tools like Zoom and Microsoft Teams. 12+ (not IOS or Android).",
     "specs": [
       "4x2.23in active area",

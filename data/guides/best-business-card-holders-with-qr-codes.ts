@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4101vUhzzXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN3BW6B3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN3BW6B3",
     "description": "Kevenal QR Code Signs is our overall pick in this lineup. The clear display stand vendor booth display items allows your signs to shine, grabbing customers' attention. Easy to load in paper signs and stay sturdy.\n\nHIIMIEI Acrylic QR Code Stand: Foldable Slant Back Sign Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Classic size",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oSpt80WrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D44DQ8F5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D44DQ8F5",
     "description": "HIIMIEI Acrylic QR Code Stand: Foldable Slant Back Sign Holder is a strong alternative worth comparing directly against the top pick. The clear acrylic and black matte base look sleek and professional, making a lasting impression. Unlike typical acrylic signs, this folds so that packing it away isn’t about finding a niche space to avoid cracks, chipping, and fractures.\n\nThe qr code stand is crafted from eco-friendly acrylic, it offers a transparent and clear view, a detail worth checking closely before choosing between this and Kevenal QR Code Signs.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Professional image",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WeqioIdEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPDFMLT8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPDFMLT8",
     "description": "REVLIXI Google Review Stand -Boost Reviews w/Reusable Google Review Tap Card is the premium option here, positioned above the rest on price. Powered by revlixi technology, this reusable google review card stand includes free unlimited taps and scans, no subscriptions, ever!\n\nDrive more customers to your business with a tool designed to improve seo and credibility, which is the main thing that distinguishes this pick from Kevenal QR Code Signs.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Powered by revlixi technology, this reusable google review card stand includes free unlimited taps and scans",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21t65E98kmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2Z5JDNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2Z5JDNL",
     "description": "Operitacx Clear Acrylic Qr Code Holder L-Shape Stand for Payment Display is a strong alternative worth comparing directly against the top pick. This qr code payment card holder features a transparent acrylic design that ensures your qr code is clearly displayed and easily scannable, facilitating smooth and efficient payment transactions in any business setting. 97 inches, this small table sign display fits conveniently into tight spaces while maintaining a professional appearance, suitable for various business environments.\n\nAgainst Kevenal QR Code Signs, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Core visibility and functionality",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dNAtBE1+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSYLQ2FD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSYLQ2FD",
     "description": "2 Pack Silver Metal Business Card Holder is the best-value option in this roundup, priced lowest without a real capability gap. Featuring a sleek, open wire frame structure, this card holder adds a sense of modern simplicity to any space. Ideally sized to hold standard business cards, name tags, place cards, and even qr code prints.\n\nThe gap between this and Kevenal QR Code Signs isn't in the essentials, it shows up in great value 2-pack: get more for less with this affordable 2-piece set.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Minimalist wire design",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21VAvb1LBxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T6ZLT5R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T6ZLT5R",
     "description": "NUOBESTY 2pcs QR Code Desk Signs is a strong alternative worth comparing directly against the top pick. This l-shape price tag stands holder is made for qr code payment cards, price labels, and name cards, helping customers view and scan information quickly in retail stores, restaurants, offices, and trade show setups. 57 in, this l shape display stand uses a slanted back design and compact base to stay upright on flat surfaces, making it suitable for counters, desks, and display boards.\n\nAgainst Kevenal QR Code Signs, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Qr display holder",

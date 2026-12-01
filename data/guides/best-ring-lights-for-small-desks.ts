@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mYDWWDniL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDG723S8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDG723S8",
     "description": "NEEWER Basics 5\"/13cm Desk Ring Light with Stand is the top pick in this comparison. Simple and practical, Neewer basics is an economical product line that focuses on essential functions and designs, without unnecessary extras and materials. 5m, 3000k-6000k for warm light, mixed warm light, mixed light, mixed cool, and cool white lighting modes.\n\nEvershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Introducing Neewer basics",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51taeRRFx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648",
     "description": "Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference is a strong alternative worth comparing directly against the top pick. 2025New upgraded ring light, using a new design concept. The evershop small ring light features a USB-powered design, excluding batteries, and can be used with PC/laptop/mobile power/charging plug, making it plug and play.\n\nAgainst NEEWER Basics 5\"/13cm Desk Ring Light with Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "New adjustable multifunctional stand",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41r5nA1roKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095741MZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095741MZS",
     "description": "Desk Ring Light with Stand for Computer is a strong alternative worth comparing directly against the top pick. 5\" lamp head with 120 pieces LED, and its impressively curved design sets it apart from other flat lamp shades. This halo light with stand features a dimmable function with 3 color temperatures and 10 brightness levels (3000k-6500k), allowing you to customize the lighting to your specific needs.\n\nNEEWER Basics 5\"/13cm Desk Ring Light with Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Brighter and softer",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419qsmuWFCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LK1GRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LK1GRQ",
     "description": "InnoGear Ring Light with Stand for Desk Computer 60 LED Streaming Lighting is a low-cost pick that doesn't skip the essentials. For optimal and consistent performance, power this USB selfie ring light with a 5v/2a+ adapter or power bank - not a laptop USB port (typically 5v/1a). Unlike rigid ring lights, this on-camera light offers unmatched flexibility with 170° tilt and 360° rotation.\n\nNEEWER Basics 5\"/13cm Desk Ring Light with Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "For optimal and consistent performance",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31L3-vQN40L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1BTCVL5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1BTCVL5",
     "description": "Desk Ring Light with Telescopic Stand is a strong alternative worth comparing directly against the top pick. The 5 inch ring light is dimmable which has 3 color modes, each modes has 10 brightness levels, it is soft and bright enough to need your lighting need.\n\nNEEWER Basics 5\"/13cm Desk Ring Light with Stand lands in a similar spot overall, but the deciding factor between the two is the connector to ring light on stand is rotatable, then you can adjust the ring light angle easily.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Dimmable light",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41otloNJCyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCSHSSFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCSHSSFF",
     "description": "NEEWER Basic 5\" Ring Light for Video Conference Lighting is a strong alternative worth comparing directly against the top pick. These products offer basic functions and designs that meet the essential needs of most customers, while avoiding the high costs associated with over-design and the use of premium materials. 5m, 3000k-6000k color temperature, cri>97.\n\nThe LED ring light with the clip (not recommended used on smartphones) offers 170° tilt, which is the main thing that distinguishes this pick from NEEWER Basics 5\"/13cm Desk Ring Light with Stand.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Neewer basics series",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Gvf-8IhNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXPJZ93B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXPJZ93B",
     "description": "Upgrade Ring Light Overhead Camera Phone Mount for Desk is the priciest pick in this lineup. Ultra-flexible overhead ring light with stand -this ring light delivers soft, even lighting that flatters your subject and eliminates harsh shadows. Versatile lighting for photos & videos -this overhead camera mount desk ring light features 3 color modes (warm, natural, cool) and 10 brightness levels for each, giving you 30 total options to match any setting.\n\nNEEWER Basics 5\"/13cm Desk Ring Light with Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Ultra-flexible overhead ring light with stand -this ring light delivers soft",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qallq9iJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2PZZ7Z2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2PZZ7Z2",
     "description": "COOPER ChatStand Halo Sturdy Phone Stand for Recording with Light for Desk is a strong alternative worth comparing directly against the top pick. Cell phone stand for desk with light for video calls; eliminates poor light with small, detachable battery-powered LED ring light on a gooseneck; desk phone stand with light that makes you look good. Compact LED ring light for desk with phone holder; desk quality video lighting & video recording with a small footprint; well suited iphone stand for video recording & phone holder with light for facetime, podcast.\n\nNEEWER Basics 5\"/13cm Desk Ring Light with Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Look professional on every call",

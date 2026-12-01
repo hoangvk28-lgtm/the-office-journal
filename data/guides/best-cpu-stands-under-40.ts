@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O90iJpE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7",
     "description": "The YOSE is the cheapest stand here, but its listing gives almost no specifications: no size range, capacity or caster details.\n\nIt is a reasonable gamble for a standard tower if you can confirm fit from the photos; otherwise the Hovadova or suptek list more.",
     "specs": [
       "Specifications: not listed"
@@ -60,7 +60,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318IsyAsPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC",
     "description": "This Hovadova stand is the budget pick with locking casters, which keep the PC in place once positioned, and tool-free setup, for about $17 at the time of writing.\n\nThe listing does not state a size range or capacity.",
     "specs": [
       "Casters: 4 x 360°, locking",
@@ -86,7 +86,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318uOjWV-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM2VFKV5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM2VFKV5",
     "description": "The suptek is the stand with a stated load rating: 110 lb, with a hollow design for airflow and casters, for about $25 at the time of writing.\n\nThe listing gives conflicting width figures (7.8 to 14 inches in one place, 5.5 to 9.8 inches in another), so confirm the range for your case.",
     "specs": [
       "Load rating: 110 lb",
@@ -114,7 +114,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dVJ17mlHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHZTNS8Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHZTNS8Y",
     "description": "The fulkun is the choice if the stand will be seen: wood pieces with PVC in a walnut look, with a perforated top for ventilation and casters.\n\nIt costs about $29 at the time of writing. The listing does not state size range or capacity.",
     "specs": [
       "Material: wood and PVC, walnut look",
@@ -141,7 +141,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UxqPRdt3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZTB52WV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZTB52WV",
     "description": "The fan-equipped Hovadova adds two fans under the tower to move air beneath it, and adjusts from 9.05 to 12.59 inches wide, which suits wider cases.\n\nIt costs about $33 at the time of writing. Fans help most with cases that draw air from the bottom, and they need power.",
     "specs": [
       "Built-in fans: 2",
@@ -169,7 +169,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Cb5I502SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH8S496M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH8S496M",
     "description": "The ZIIWIND is a two-tier stand, 16.9 x 11.4 inches with height adjustable from 19.7 to 31.5 inches, that holds the tower and adds a charging station for other devices.\n\nIt can sit under or beside the desk and costs about $40 at the time of writing.\n\nThe listing does not state capacity or the charging station's outputs.",
     "specs": [
       "Footprint: 16.9 x 11.4\"",

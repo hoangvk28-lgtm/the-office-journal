@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nztYAn9iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2GC7SXP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2GC7SXP",
     "description": "This splitter's listing specifically states built-in overcurrent, short-circuit, overvoltage, and overpower protection through a premium chip, a comprehensive safety feature set at the lowest price in this comparison. Its full Gigabit 1000Mbps speed eliminates lag for smooth 4K surveillance video while converting 48V PoE to a stable 12V 2A output.\n\nCompared to the IPCamPower and PoE Texas picks below, this one's specifically stated input voltage range from 44V to 57V with built-in overvoltage protection gives it real flexibility across slightly varying PoE source voltages.\n\nBest for buyers who want comprehensive electrical protection and full Gigabit speed at the lowest price in this comparison.",
     "specs": [
       "48V to 12V 2A (24W), IEEE 802.3af/at",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31StpcWa5EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5KPMMGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5KPMMGT",
     "description": "This splitter's listing specifically describes a dual-function design that converts incoming PoE to a 12V DC output while also passing through a separate PoE output, letting you power both an IP camera and an additional 12V DC device like an IR illuminator or siren from a single cable run. Its PoE output also functions as a network extender, reaching an additional 328ft to a downstream PoE device.\n\nCompared to the SICSOLINK pick above, this one's unique dual-output design accepts up to 30W of active PoE input and can share up to 27W between its PoE output and 12V DC output, a more versatile power-sharing architecture.\n\nBest for buyers who need to power both a PoE camera and a separate 12V DC accessory from one cable.",
     "specs": [
       "Dual output: 12V DC + PoE pass-through",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SJsQ68-dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B017J8WJ5E?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B017J8WJ5E",
     "description": "This splitter's listing specifically states compatibility with a named list of non-PoE devices including Arduino, Foscam, Wansview, Airsight, EasyN, Escam, Q-See, and Apexis cameras, a specific compatibility disclosure the other picks in this comparison don't provide. 3af PoE switch or 48V PoE injector to deliver 12 continuous watts.\n\nCompared to the SICSOLINK and IPCamPower picks above, this one's direct phone support line (512 479 0317) alongside a 30-day no-questions-asked return policy gives buyers an accessible support channel beyond email or online tickets.\n\nBest for buyers who want a specifically named compatible device list and direct phone support.",
     "specs": [
       "12W continuous 12V output, Mode A/B",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21GMh9B3v9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BQZ5ZX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BQZ5ZX3",
     "description": "This splitter's listing specifically states a full metal design supporting both DIN-rail and wall-mount installation, a more industrial build than the plastic-housed picks in this comparison. Its selectable DC12V or DC24V output covers a broader range of non-PoE devices, and an optional passive PoE output mode specifically supports wireless APs and bridges.\n\nCompared to the SICSOLINK, IPCamPower, and PoE Texas picks above, this one's 30W power delivery and dual voltage selection target industrial control cabinet and wireless bridge deployments needing more power and installation flexibility than a basic camera splitter.\n\nBest for buyers who want an industrial metal build with selectable 12V/24V output and DIN-rail mounting.",
     "specs": [
       "Selectable DC12V or DC24V output, 30W",

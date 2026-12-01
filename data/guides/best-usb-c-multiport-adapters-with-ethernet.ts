@@ -184,7 +184,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WgtcXJZYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW2TLQ8S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW2TLQ8S",
     "description": "0 ports at up to 5Gbps.\n\nUGREEN notes 15W of the 100W input is reserved for hub operation, and the USB-C port itself only supports charging, not data or video. A multi-function hub rather than a single-purpose dongle.\n\n85W passthrough charging keeps the laptop powered.",
     "specs": [
       "6-in-1: 4K@30Hz HDMI, Gigabit Ethernet, 100W PD, 3x USB-A",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419VZ9XuE-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G81K4C12?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G81K4C12",
     "description": "1 Gen1 data port, all usable simultaneously.\n\n0+, and the Gigabit port needs CAT6+ cable for full 1000Mbps. Data ports support transfer only, not charging.",
     "specs": [
       "6-in-1: 4K@60Hz HDMI, Gigabit Ethernet, 100W PD, 2x USB-A, USB-C",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ve-yPCNZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08C9HZ5YT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08C9HZ5YT",
     "description": "Combines a PD charging input, HDMI (up to 4K@30Hz), Ethernet port, a USB-C data port, and 2 USB-A ports in one hub, letting a 65W wall charger pass through power to the connected laptop.\n\nA genuine multiport solution rather than a single-purpose dongle, useful when you need display output and extra USB ports alongside wired networking from one device.\n\nPass-through charging keeps the laptop powered while docked.",
     "specs": [
       "6-in-1: PD, HDMI 4K@30Hz, Ethernet, USB-C, 2x USB-A",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+5wXptrkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H2ZS1B5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H2ZS1B5",
     "description": "0 ports at up to 5Gbps, and 100W PD charging, with advanced heat dissipation for stable connections.\n\nUtechSmart explicitly lists Steam Deck compatibility for charging alongside standard Windows/Mac/ChromeOS support, backed by an 18-month warranty and 24/7 customer service.\n\nLower price point than several comparable 6-in-1 hubs.",
     "specs": [
       "6-in-1: 1000M Ethernet, 4K HDMI, 3x USB 3.0, 100W PD",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uWDhint2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN9F245H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN9F245H",
     "description": "0 ports, and SD/TF card slots in one compact hub.\n\nA low-cost full-featured hub at a notably low price.",
     "specs": [
       "8-in-1: 4K@60Hz HDMI, Gigabit Ethernet, 100W PD, 3x USB-A, SD/TF",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WE1jD7c4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWF16X1N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWF16X1N",
     "description": "An 8-port hub adding 4K HDMI (up to 30Hz), a 100Mbps RJ45 Ethernet port, 100W PD charging, 2x USB-A, and a TF/SD card reader, notably the only hub in this cluster with an Ethernet port capped at 100Mbps rather than Gigabit.\n\nThe listing explicitly notes USB-C devices need DP Alt mode for video transfer, and the PD port doesn't support data transfer. The lowest price hub in this comparison.\n\nAluminum housing for durability and heat dissipation.",
     "specs": [
       "8-in-1: 4K@30Hz HDMI, 100Mbps Ethernet, 100W PD, 2x USB-A, TF/SD",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EFdrkO3BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCMGDV5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCMGDV5L",
     "description": "0 ports at a shared 5Gbps bandwidth, all usable simultaneously.\n\n0 chip, and provides an installation manual for manual driver download if needed.",
     "specs": [
       "Gigabit Ethernet + 3x USB-A 3.0 (shared 5Gbps)",

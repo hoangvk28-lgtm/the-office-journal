@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "76 inch corner fans, with two switches that let you run one fan, four fans, or all five together instead of forcing an all-or-nothing airflow decision. That staged control is the closest thing in this lineup to matching fan output to the actual heat your laptop is producing at a given moment.\n\nStaged fan control matches airflow to actual need. On price, it comes in below TECKNET Laptop Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Broad 12\"-17\" compatibility means fan position won't align perfectly with every chassis.",
     "specs": [
       "5 fans, staged 1/4/5-fan control",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Three 110mm fans run at 1200 RPM, pulling air in from the bottom of the pad, which is the layout most bottom-vented Windows laptops actually need. It draws power directly from a single USB port with no external adapter, and a second pass-through port keeps a mouse or keyboard connected without losing that port to the fan.\n\nOn the other side, 1200 RPM is fixed, no speed dial.",
     "specs": [
       "3 fans, 1200 RPM",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "The listing specifically markets its three fans as ultra-quiet, aimed at a distraction-free environment rather than maximum raw airflow. A metal mesh surface gives the laptop a stable carrying platform, and two adjustable height settings let it double as an ergonomic stand rather than a flat pass-through mat.\n\n6 to 17 inch laptops, not smaller ultrabooks.\n\nOn the other side, 3 fans provide less total airflow than higher fan-count competitors.",
     "specs": [
       "3 ultra-quiet fans",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "This is the only pad in this guide with a documented sustained-load figure rather than a vague claim, the listing states a 44 degree Celsius reduction across CPU and GPU within 90 seconds, tested during 4K rendering and heavy gaming workloads. 5 inch turbo fan combined with sealed foam and a removable dust filter is built around that sustained-heat use case, not just casual browsing.\n\n6\"-17\" Laptop Cooler Cooling Pad. The real tradeoff against that pick: Noticeably more expensive than the rest of this lineup.\n\nOn the other side, Needs its own power adapter, one more cable on the desk.",
     "specs": [
       "5.5\" turbo fan with sealed foam",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "Rather than a single fixed speed, this pad changes fan speed automatically based on measured system temperature, which directly addresses the fan speed versus noise tradeoff other pads leave entirely up to you. Foam seals form an airtight pressure chamber around a 140mm brushless fan rated up to 3000 RPM, and three magnetic frames let it adapt its footprint from a 14 inch ultra-portable up to an 18 inch laptop.\n\nOn the other side, Overkill for light, non-sustained workloads.",
     "specs": [
       "Auto fan-speed adjustment by temperature",

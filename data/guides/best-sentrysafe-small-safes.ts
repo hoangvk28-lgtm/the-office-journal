@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "22264",
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "UL classified for fire endurance at 1/2 hour at 1550°F for documents, with a separate ETL verification for digital media like CDs, DVDs, and memory sticks, two distinct certifications SentrySafe documents independently. A lifetime after-fire replacement guarantee backs the claim directly, a genuine brand-specific assurance.\n\nA privacy key lock (2 keys included) specifically prevents the lid from opening during a fire event, and built-in carrying grips make it portable during an evacuation.\n\nLifetime after-fire replacement guarantee, a genuine brand assurance.",
     "specs": [
       "UL classified: 1/2 hr at 1550°F (documents)",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "14963",
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "The only SentrySafe model in this comparison specifically organized for hanging file folders, a genuine organizational advantage. UL Classified to withstand high temperatures for up to 30 minutes and separately ETL Verified to protect contents during water exposure, both hazards independently documented.\n\nA durable key lock (2 keys included) prevents unauthorized access, and the compact footprint fits a closet or under a desk while remaining portable enough to relocate during an emergency.\n\nThe standout detail is that independently documented fire AND water protection. Balancing that out, higher price than the basic chest options.",
     "specs": [
       "Hanging file folder capacity, key lock",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2807",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZBhxLuCQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34",
     "description": "UL Classified to endure 1/2 hour at 1550°F and separately ETL Verified for CDs, DVDs, and USBs, with a flat key lock design preventing the lid from opening during a fire. Bolt-down hardware ships included, letting you anchor it at home rather than leaving it portable only.\n\nA built-in carrying handle explicitly supports travel or home portability, useful for a SentrySafe model that needs to move between locations while keeping the same key-lock access.\n\nCarrying handle for genuine travel portability.",
     "specs": [
       "UL Classified: 1/2 hr at 1550°F",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3891",
     "imageUrl": "https://m.media-amazon.com/images/I/31NRp-xRm+S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U",
     "description": "The only SentrySafe model in this comparison with a digital keypad rather than a key lock, plus a confirmed interior light, useful for dim closet or shelf placement. This is directly stated as not a fireproof or waterproof safe, a basic security safe with two live-locking bolts and bolt-down hardware.\n\n9\"), it fits laptops alongside cash and small valuables, and it's California DOJ certified as a gun safe, a distinct credential from the fire-rated chest safes above.\n\nWidest interior, fits a laptop alongside documents. Both are worth keeping in mind before deciding.",
     "specs": [
       "Digital keypad, confirmed interior light",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "2541",
     "imageUrl": "https://m.media-amazon.com/images/I/317kzwqRXbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004LAMJVI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004LAMJVI",
     "description": "A resettable three-digit mechanical combination offers keyless, no-battery convenience, and a tethering cable secures it to a fixed object, explicitly marketed by SentrySafe for campus, coffee shop, or office use rather than permanent installation. Solid steel construction backs the physical protection.\n\n6\" interior), this is SentrySafe's most portable small model, sized for compact items like keys, cash, credit cards, and USB drives.",
     "specs": [
       "Resettable 3-digit mechanical combination, no batteries",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "We're disclosing this honestly: this is a Bonsaii product, not SentrySafe, included here since it surfaced in our research alongside genuine SentrySafe candidates. 6 cu ft) than any genuine SentrySafe model here, with a removable shelf and three access methods including USB-C emergency power.\n\nIf you specifically want the SentrySafe brand, choose from the five genuine picks above instead; this is a reasonable alternative if brand isn't the deciding factor.\n\nLarger capacity than any genuine SentrySafe model here. That said, not actually a SentrySafe product despite appearing in this research.",
     "specs": [
       "Not a SentrySafe product, Bonsaii brand",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "Also disclosed honestly: this is a Yuanshikj product, not SentrySafe. A magnetic auto-locking door and reinforced solid steel construction back the security, at the lowest price in this entire comparison.\n\nIf brand specifically matters, the SentrySafe Small Safe with Combination Lock above is the closest genuine SentrySafe alternative at a similar price point.",
     "specs": [
       "Not a SentrySafe product, Yuanshikj brand",
@@ -371,7 +371,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "Also not SentrySafe, a compact Bonsaii model with the same USB-C emergency power backup as its larger sibling above. 71-inch steel reinforcement bolts and hidden hinges back the mounting.\n\nWe're including it here purely for honest comparison against the SentrySafe SentrySafe Small Safe with Combination Lock, which occupies a similar compact-and-affordable niche within the genuine SentrySafe lineup.\n\nUSB-C emergency power backup, a feature no genuine SentrySafe pick here confirms.",
     "specs": [
       "Not a SentrySafe product, Bonsaii brand",

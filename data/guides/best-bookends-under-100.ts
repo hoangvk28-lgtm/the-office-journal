@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nQT5qcQmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZNH4HQ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZNH4HQ1",
     "description": "CRAFTSMAN ROAD Cast Iron Brick Arch Bookends Set is the top pick in this comparison. Each bookend is a sculptural piece inspired by ancient and modern architecture. Made from solid cast iron metal & given an antique bronze statue finish, our brick arch bookends have a vintage old-world charm to them.\n\nVFINE Bookends 1 Pair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "2) Decorative book ends",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LQfa6T3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS",
     "description": "VFINE Bookends 1 Pair is a low-cost pick that doesn't skip the essentials. Made of heavy gauge steel with advanced stamping processing, strong and heavy enough to keep all your books neat and upright. Our metal book end with black flat paint surface electrostatic spray prolong service life of these bookends.\n\nThese 8 inch metal bookend is sturdy enough to hold multiple size of books, a detail worth checking closely before choosing between this and CRAFTSMAN ROAD Cast Iron Brick Arch Bookends Set.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Made of heavy gauge steel with advanced stamping processing",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51TjQOm4LcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS5PSYCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS5PSYCW",
     "description": "Geelin Metal Owl Bookends Set of 2 is a strong alternative worth comparing directly against the top pick. Crafted from quality metal, these bookends are designed to last! Our package includes 2 pieces owl bookends, thereby giving you a pair to hold your books together, ready to enhance your space with an elegant finesse, such as bedroom, study, living room, office, store, cafe and more.\n\nCRAFTSMAN ROAD Cast Iron Brick Arch Bookends Set is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Owls style",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YEmexgUVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWWZCP4X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWWZCP4X",
     "description": "9\" Metal Bookends is a strong alternative worth comparing directly against the top pick. 9\": our peacoblue bookends are crafted from high-quality sturdy cast iron with rust-resistant coating for long-lasting robustness. Our book ends for shelves desk office are design with anti-slip mat and round corner, it enhanced stability and increases safety, preventing any risk of cuts during use.\n\nAgainst CRAFTSMAN ROAD Cast Iron Brick Arch Bookends Set, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Heavy duty with size 5.3\"x4.3\"x7.9\": our peacoblue bookends",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XCSprt9nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CTPXWJ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CTPXWJ9",
     "description": "Officemate Heavy Weighted Metal Bookends Set of 2 is a strong alternative worth comparing directly against the top pick. These 10-inch heavy-duty metal bookends help keep books, binders, and reference materials upright on shelves and desks, supporting structured book organization in office and home environments. The padded base helps reduce sliding while supporting secure placement of bookends for shelves, also helping protect desks, shelves, and furniture surfaces from scratches.\n\nSet next to CRAFTSMAN ROAD Cast Iron Brick Arch Bookends Set, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Organize books and heavy materials",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vlrgyagHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MQNNKHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MQNNKHT",
     "description": "Decorably Pastel Rainbow Bookends for Kids is a strong alternative worth comparing directly against the top pick. Brighten up your kid's room with these bookends for girls! The 6x6x4in kids bookends for shelves & rainbow book ends kids room are safe to use.\n\nSide by side with CRAFTSMAN ROAD Cast Iron Brick Arch Bookends Set, the real difference worth noting is organize & put your nursery book ends to hold books into life with book ends nursery!.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Brighten up your kid's room with these bookends for girls",

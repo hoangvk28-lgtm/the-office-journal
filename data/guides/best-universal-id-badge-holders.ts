@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417mS07AVrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HCCLWGL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HCCLWGL",
     "description": "Extra Thick Horizontal ID Card Name Tag Badge Holder with Waterproof Type is the top pick in this comparison. Excellent resealable design ensures your cards stay dry and will not be damaged.\n\n6 Pack ID Badge Holders is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Inside of holder is 2.36.\" (height) x 3.74.\" (length)",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZmmNnAa1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVM8WKWZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVM8WKWZ",
     "description": "6 Pack ID Badge Holders is a strong alternative worth comparing directly against the top pick. Zonkltd plastic name tag id holder is made of quality PVC material, which is durable, not easy to wear, long-lasting. The high transparency of zonkltd id card badge holder ensures that the contents are visualized, easy to read quickly, and scan, even if multiple badge holders overlap.\n\nExtra Thick Horizontal ID Card Name Tag Badge Holder with Waterproof Type covers similar ground, though multiple usages - zonkltd id badge holders are ideal for wherever need to display a badge is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Waterproof & dust-proof",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wxrkcqJ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GPJKPC3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GPJKPC3",
     "description": "Wisdompro Cowhide Leather Police Badge Holder Belt Clip with Chain is a strong alternative worth comparing directly against the top pick. 7cm), sturdy and easy to put badge on and off, good enough for government work. Selected of high quality cowhide leather, heavy duty mn-steel clasp, durable hook and loop material, well constructed, stitching and looks very professional.\n\nExtra Thick Horizontal ID Card Name Tag Badge Holder with Waterproof Type is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Universal size that fit for most police badge 3 7/8\" x 3\"",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51sJNCuYtaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLHX4YGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLHX4YGT",
     "description": "Koorito 3 Pack Clear ID Badge Holder with Lanyard is the most affordable pick here that still clears the capability floor for this category. 54 inches, fit for id card, credit card, office id name tags, bus card and etc. Name tag badge holder is easy to use and can be easily opened and closed with an excellent resealable zipper closure.\n\nExtra Thick Horizontal ID Card Name Tag Badge Holder with Waterproof Type is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "17.3 Inches, inner size of clear id badge holder: 2.36×3.54 inches",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Foo+B2Z7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0888QJYKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0888QJYKM",
     "description": "KINGSUM Vertical ID Badge Holders Sealable Waterproof Clear Plastic Holder is a strong alternative worth comparing directly against the top pick.\n\nSet next to Extra Thick Horizontal ID Card Name Tag Badge Holder with Waterproof Type, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Waterproof, durable, reusable",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517aGRkRcgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF1R3WC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF1R3WC2",
     "description": "Police Badge Holder Belt Clip is a strong alternative worth comparing directly against the top pick. 1 inches, suiting a wider range of badge shapes than standard round security badge holders. This police badge holder features two elongated slots on the front for easy installation and positioning, making it compatible with badges of various sizes and shapes.\n\nThe gap between this and Extra Thick Horizontal ID Card Name Tag Badge Holder with Waterproof Type isn't in the essentials, it shows up in this sheriff badge holder is highly versatile and of excellent quality.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Size and practicality",

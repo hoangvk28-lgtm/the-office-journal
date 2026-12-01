@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41qFs-R9Q1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01G2RL026?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01G2RL026",
     "description": "This is the most fully-featured genuine match, with a detachable mouse tray that slides to either the left or right side, a real USB cooling fan built in as a heat shield, and 5 tilt settings for ergonomic adjustment.\n\nGenuine detachable, reversible mouse tray. On price, it's actually priced above SAIJI Laptop Desk for Bed with Cooling Fan, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Heavier and bulkier than a simple lap desk.",
     "specs": [
       "Detachable mouse tray, left or right",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WX0LRwktL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFY69GFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFY69GFS",
     "description": "8 inch surface, large enough for a 17-inch laptop plus writing space, though CRITICAL HONESTY NOTE: it does not include a dedicated retractable mouse tray like the MAX SMART pick, just the flat writing surface itself.\n\nOn the other side, Wood construction adds weight versus a plastic lap desk.",
     "specs": [
       "20.3in x 11.8in wood desktop",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Hk-fkvyYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074473Z6T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074473Z6T",
     "description": "CRITICAL HONESTY NOTE: this lap desk includes a genuine retractable mouse pad tray extending to either side, but no active cooling fan, its heat protection comes from a passive heat shield material rather than powered airflow. 6 inches thick, it's the lightest and most portable pick in this guide.\n\nOn the other side, Less cooling benefit than the fan-equipped picks above.",
     "specs": [
       "Retractable mouse tray, both directions",

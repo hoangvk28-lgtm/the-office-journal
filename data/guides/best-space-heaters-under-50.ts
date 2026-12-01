@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bM3qRD-lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VH3TKQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VH3TKQ",
     "description": "WINHL Space Heaters for Indoor Use with Thermostat is the strongest all-around choice here. This ceramic heater uses advanced ptc ceramic heating technology. Designed for indoor use, this heater offers three adjustable power levels, 700w, 1000w, and 1500w, to accommodate different room temperatures and personal preferences.\n\nSet next to DREO Space Heater, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Fast heating",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513K8M38uxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML",
     "description": "DREO Space Heater is a strong alternative worth comparing directly against the top pick. Dreo goes beyond the unexpected to deliver peace of mind with every room heater. This portable heater handle makes it easier to carry and is equipped with multiple heating levels and modes to heat as you like (power heat, eco, fan only).\n\nSet next to WINHL Space Heaters for Indoor Use with Thermostat, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Dreo space heaters for indoor combines hyperamics 1500w",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kcwsiE0zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7",
     "description": "GiveBest Space Heater is a strong alternative worth comparing directly against the top pick. 2 In 1 heater fan: this ceramic heater offers dual heating modes (1500w/750w) plus a cool air fan, making it ideal for both winter and summer. These heaters are made of v0 flame retardant material avoiding any fire hazard.\n\nWeighing this against WINHL Space Heaters for Indoor Use with Thermostat, upgrade ABS material applied, which is more flame resident ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "2 In 1 heater fan",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41taQWlOKgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V6M4MSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V6M4MSN",
     "description": "Amazon Basics Ceramic Space Heater is a strong alternative worth comparing directly against the top pick. Choose from three settings to suit your needs - high (1500w), low (900w), or fan only for air circulation without heat. 5“h, this space heater is easy to move and well suited to your home, office.\n\nHeld up against WINHL Space Heaters for Indoor Use with Thermostat, both cover the basics equally well, what actually separates them is built-in tip-over protection, overheat protection, and a power indicator light for safe operation.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Customizable heating options",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TOPx7TGFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F139544V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F139544V",
     "description": "AUBKN Space Heater is a strong alternative worth comparing directly against the top pick. This heaters for indoor use comes with a built-in thermostat that automatically maintains the desired temperature. This space heater for bedroom has a sleek, compact design that makes it easy to carry and store.\n\nAgainst WINHL Space Heaters for Indoor Use with Thermostat, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Adjustable heating settings",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P7raTXyrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFBD1MDM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFBD1MDM",
     "description": "JIBUFI Portable Space Heater for Indoor Use with 70° Oscillation and Remote is a strong alternative worth comparing directly against the top pick. This space heater delivers 1500w power for quick and warmth. Etl certified with features like tip-over and protection, along with an enhanced safety plug.\n\nWINHL Space Heaters for Indoor Use with Thermostat is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Rapid heating",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CGUODKPnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0895QVCYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0895QVCYC",
     "description": "Space Heater, 1500W Electric Heaters Indoor Portable with Thermostat is a strong alternative worth comparing directly against the top pick. The advanced ptc ceraming heating technology combined with the ultra-efficient fan will heat up any space faster and distribute the heat more evenly. Equipped with an adjustable thermostat, our space heater will keep you comfortable at all times.\n\nWINHL Space Heaters for Indoor Use with Thermostat is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Get nice & toasty faster",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uB1lD1WJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCTTBLGK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCTTBLGK",
     "description": "Gaiatop Mini Space Heater is the best-value option in this roundup, priced lowest without a real capability gap. Our space heater features a compact and sleek design that takes up minimal space. With our mini heater you can enjoy fast and efficient heating in any room.\n\nYour safety is our top priority, which is the main thing that distinguishes this pick from WINHL Space Heaters for Indoor Use with Thermostat.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Compact and space-saving design",

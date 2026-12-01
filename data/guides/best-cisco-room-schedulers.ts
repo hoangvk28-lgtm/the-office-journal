@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Hy+4SNM9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J91N8K8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J91N8K8",
     "description": "Samsung Business QMR-A 65-inch 4K UHD 3840x2160 24/7 Commercial Signage LED is our overall pick in this lineup. Empower your customers to experience pure visual innovation with lifelike images in sharper picture quality than ever before. Qmr-a’s uhd upscaling feature is made possible by samsung’s crystal processor 4K.\n\nHeld up against CN-SM Surface Wall Mount, both cover the basics equally well, what actually separates them is immerse your customers in every picture with a wider range of color.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "4K picture quality",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Q-s-TyJzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G88DR72Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G88DR72Y",
     "description": "CN-SM Surface Wall Mount is a strong alternative worth comparing directly against the top pick. Designed for cisco room navigator.\n\nSamsung Business QMR-A 65-inch 4K UHD 3840x2160 24/7 Commercial Signage LED is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Designed for cisco room navigator",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Hy+4SNM9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J8ZS46Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J8ZS46Z",
     "description": "Samsung QMR-A 75-inch 4K UHD 3840x2160 24/7 Commercial Signage LED Display is a strong alternative worth comparing directly against the top pick. Empower your customers to experience pure visual innovation with lifelike images in sharper picture quality than ever before. Qmr-a’s uhd upscaling feature is made possible by samsung’s crystal processor 4K.\n\nWeighing this against Samsung Business QMR-A 65-inch 4K UHD 3840x2160 24/7 Commercial Signage LED, immerse your customers in every picture with a wider range of color ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "4K picture quality",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416-OSe+nIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL4RXKHY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL4RXKHY",
     "description": "T4G Tech Screen Protector for Cisco Room Navigator (TCC5-15) is the most affordable pick here that still clears the capability floor for this category. Matte anti-glare surface reduces reflections and improves visibility under bright lighting. Smooth touch response preserves natural screen feel without added drag.\n\nScratch-resistant protects against daily wear, scuffs, and handling damage, a detail worth checking closely before choosing between this and Samsung Business QMR-A 65-inch 4K UHD 3840x2160 24/7 Commercial Signage LED.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Matte anti-glare surface reduces reflections and improves visibility under bright lighting",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21dtgNDuLDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGXH53KD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGXH53KD",
     "description": "Cisco Webex Room Bar (First Light Color) with Table-stand Room Navigator is the premium option here, positioned above the rest on price.\n\nAgainst Samsung Business QMR-A 65-inch 4K UHD 3840x2160 24/7 Commercial Signage LED, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Itu-t recommendation",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BYnXKSzLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08V8N9T1P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08V8N9T1P",
     "description": "MaxGear Acrylic Letter Tray is the strongest all-around choice here. Crafted from thick, crystal-clear acrylic, this letter tray offers superior durability and a sleek, modern look. 1 inches, this tray offers ample space for a4/letter-size documents, folders, and magazines.\n\nAgainst BTSKY 1 Pack Golden Glass Desk Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Crafted from thick",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jQo93LBkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY1K8S3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY1K8S3L",
     "description": "BTSKY 1 Pack Golden Glass Desk Tray is the priciest pick in this lineup. 2\"(l x w x h), this multi-purpose desk tray offers ample space to hold a large number of documents, desk supplies and cosmetics. Crafted with high-quality glass for the tray body and premium metal for the golden border, this document holder is sturdy for daily use.\n\nWeighing this against MaxGear Acrylic Letter Tray, say farewell to cluttered desks and messy spaces with this elegant metal glass tray ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Spacious & stackable",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xaIoRL6KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSYDQM8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSYDQM8V",
     "description": "NUOGIC 4-Tier Paper Organizer Desk Organizer Acrylic Paper Tray is a strong alternative worth comparing directly against the top pick. Durability and clarity you can trust, no flimsy plastic here. Transparent design lets you spot what you need in seconds.\n\nWeighing this against MaxGear Acrylic Letter Tray, just set the trays on top of each other, no screws, no instructions ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Build to last",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OYuiCz4NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJSRTN9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJSRTN9L",
     "description": "Geetery Turn in Trays Classroom is a strong alternative worth comparing directly against the top pick.\n\nAgainst MaxGear Acrylic Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "You will receive 6 stackable paper trays in clear colors",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "4,805",
     "imageUrl": "https://m.media-amazon.com/images/I/51xVErogV9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00YFQ3F52?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00YFQ3F52",
     "description": "The Legacy Decor shoji is the classic choice: a solid wood grid with translucent panels that let daylight through while marking a clear boundary, and a large, positive base of buyer feedback.\n\nIt is 105 inches wide and 71 inches tall across six panels, uses two-way hinges, arrives assembled and weighs 22 lb.\n\nTranslucent panels offer less privacy than opaque fabric, and it was the most expensive screen here at the time of writing.",
     "specs": [
       "Size: 105\"W x 71\"H (6 panels)",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,024",
     "imageUrl": "https://m.media-amazon.com/images/I/518FUSm-OqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QQ25W3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QQ25W3P",
     "description": "The RHF brings a handmade, bohemian look at a low price: RHF says its 5-medallion diamond weave is handmade, in woven fabric over a rattan-style frame.\n\nIt is 63 inches wide and 72 inches tall, uses two-way hinges and needs no assembly.\n\nIt is the narrowest multi-panel screen here, and woven fabric is less hard-wearing than wood or heavy polyester in a busy spot.",
     "specs": [
       "Size: 63\"W x 72\"H (4 panels)",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,590",
     "imageUrl": "https://m.media-amazon.com/images/I/414lHGwu+qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTBSB7R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTBSB7R",
     "description": "The RANTILA takes a different approach: one 71-inch-wide panel on a steel frame with four stiffeners, rather than hinged panels, so there's no zigzag to set.\n\nAt 8.8 lb it is the lightest divider here and the lowest priced at the time of writing. Its HDPE fabric is listed as UV-protected and waterproof, which suits a spot near a window or patio door.\n\nIt's more utilitarian than the wood and woven screens, and buyer feedback is less positive than for the top picks.",
     "specs": [
       "Size: 71\"W x 69.5\"H (single panel)",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "1,715",
     "imageUrl": "https://m.media-amazon.com/images/I/31IhKdy8YFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQMR29TC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQMR29TC",
     "description": "The HOMSCREENER covers the most width of the fixed 4-panel screens, 88 inches, with heavier 240g polyester than many fabric screens and wrinkle-resistant treatment.\n\nIts triple-buckle hinges and extra-wide 17.7-inch feet are designed for stability, on a steel frame 71.3 inches tall.\n\nWide feet need floor clearance, and buyer feedback is the least positive here.",
     "specs": [
       "Size: 88\"W x 71.3\"H (4 panels)",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,063",
     "imageUrl": "https://m.media-amazon.com/images/I/31WhDsMWr+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B42BP1HF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B42BP1HF",
     "description": "The MAYOLIAH is the widest divider here at 120 inches, and its panels can be separated to use 2 to 6 at a time, so it adapts to different openings.\n\nIt uses 180g polyester on a powder-coated iron frame, is 72 inches tall, has wider feet and a one-year warranty.\n\nThe full span needs a big room, and it's a larger package to set up.",
     "specs": [
       "Size: 120\"W x 72\"H (6 panels, 2–6 configurable)",
@@ -194,7 +194,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "7,623",
     "imageUrl": "https://m.media-amazon.com/images/I/51eN5STzThL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0135AV5XC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0135AV5XC",
     "description": "The FDW offers a wood look for a moderate price: hand-woven mesh panels in a wood frame, with the largest base of buyer feedback in this guide.\n\nIt is 70.5 inches wide and 71 inches tall, uses metal hinges and weighs 15.4 lb, so it folds compactly.\n\nThe mesh weave lets some light and view through, and it's narrower than the widest screens.",
     "specs": [
       "Size: 70.5\"W x 71\"H (4 panels)",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "554",
     "imageUrl": "https://m.media-amazon.com/images/I/412nDJFwHPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMDTGYK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMDTGYK2",
     "description": "The SUNALLY is the only divider here on lockable wheels, so it rolls to a new spot and locks, useful for a home office that becomes a guest area at weekends.\n\nIt has 240g polyester on a powder-coated steel frame, 88 inches wide and 72 inches tall, with extended feet.\n\nWheels add bulk to the base, and it has less buyer feedback than the most popular screens.",
     "specs": [
       "Size: 88\"W x 72\"H (4 panels)",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "371",
     "imageUrl": "https://m.media-amazon.com/images/I/51gHMv9twBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1V2K8XC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1V2K8XC",
     "description": "The HOMCOM swaps paper-fiber weave for polypropylene panels, which should resist tearing and moisture better, on a paulownia wood frame with an arched top.\n\nIt spans 106.3 inches across six panels, is 70.9 inches tall, needs no assembly and has a 90-day warranty.\n\nIt costs more than most screens here at the time of writing, and polypropylene looks more synthetic than natural weave.",
     "specs": [
       "Size: 106.3\"W x 70.9\"H (6 panels)",

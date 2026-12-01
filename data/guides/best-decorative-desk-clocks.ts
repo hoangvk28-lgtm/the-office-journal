@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,700",
     "imageUrl": "https://m.media-amazon.com/images/I/51Ee1NBJrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WMVHP2J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WMVHP2J",
     "description": "On price, it comes in below HZDHCLH Vintage Table Clock Battery Operated on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current listing for exact finish.",
     "specs": [
       "Metal body, gold-toned vintage design"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "62",
     "imageUrl": "https://m.media-amazon.com/images/I/51vOzTtxG9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFDWS9R8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFDWS9R8",
     "description": "A more substantial mantel-style vintage piece for a stronger decorative presence, at a higher price with a smaller review base.\n\nOne spot below Maxspace Metal Golden Table Clock in this ranking, it costs more than Maxspace Metal Golden Table Clock. The compromise here is straightforward: Much smaller review base than the top pick. What you gain in return: More substantial decorative presence than basic table clocks. Whether that trade is worth it depends on which side matters more to you.\n\nWorth knowing before you decide: More substantial decorative presence than basic table clocks. On the other side, Much smaller review base than the top pick. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "Mantel-style, vintage design",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,643",
     "imageUrl": "https://m.media-amazon.com/images/I/41HXEjNzdTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DJ5TYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DJ5TYP",
     "description": "On the other side, Modern mirror aesthetic rather than vintage styling, if that's specifically what you want.",
     "specs": [
       "Slim mirror-surface design"
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "342",
     "imageUrl": "https://m.media-amazon.com/images/I/41bV8TgkNlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092D5PZ23?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092D5PZ23",
     "description": "A distinctly ornamental crystal-accented mirrored design, the most decorative-forward option in this comparison, with a silent movement.",
     "specs": [
       "8x8x2 in, mirrored with crystal accents",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,514",
     "imageUrl": "https://m.media-amazon.com/images/I/51nkvcknNtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXCKLRCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXCKLRCQ",
     "description": "A large, well-reviewed mirror-surface digital clock with dimming, tied for the highest rating in this comparison.\n\nOn the other side, Same modern mirror aesthetic as the Peakeep pick, less traditional decor style.",
     "specs": [
       "Mirror-surface LED display",

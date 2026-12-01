@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aIr4rQtXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD95HZWN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD95HZWN",
     "description": "Veemoon 2Pcs Natural Round Cork Pads Lightweight Wood Mouse Pad Non-Slip Table is our overall pick in this lineup. Special design and it is in fine craftsmanship it is the best replacement for your old, broken one, ergonomic mouse pad. The mouse pad is suitable for home, office, school, dormitory, and etc, mouse pad for gaming.\n\nWeighing this against Muka Cork Mouse Pads with Gel Wrist Rest, our mouse pad own the, tear, deform and break resistance ability, mouse mats ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Gaming mouse pad",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416-koY5eXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLDDK31M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLDDK31M",
     "description": "Muka Cork Mouse Pads with Gel Wrist Rest is a strong alternative worth comparing directly against the top pick. Gently wipe the surface of the mouse pad with a damp cloth.\n\nAgainst Veemoon 2Pcs Natural Round Cork Pads Lightweight Wood Mouse Pad Non-Slip Table, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Care instructions"
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zgZeuy+ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZJB5SRX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZJB5SRX",
     "description": "Cork Mouse Pad 2Pcs Wear Resistant Eco-Friendly Pad for Mouse is a strong alternative worth comparing directly against the top pick. Delicate design, it matches with the many kinds of desks or table decor styles, gaming mouse pads. Suitable for your most types of mouse and multiple scenes, like home, office, coffee shop and so on, cork pad.\n\nThe gap between this and Veemoon 2Pcs Natural Round Cork Pads Lightweight Wood Mouse Pad Non-Slip Table isn't in the essentials, it shows up in our mouse pad own the, tear, deform and break resistance ability, circle mouse pad.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Mouse pad",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FjyeO7o4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097RP97JD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097RP97JD",
     "description": "EAGZFFI Double-Sided PU Leather & Cork Mouse Pad with Coaster, Reversible is a strong alternative worth comparing directly against the top pick. A smooth leather side for effortless gliding and a soft, breathable natural cork side for comfortable control. Each pad comes with a coordinated coaster to keep drinks nearby and protect your desk.\n\nVeemoon 2Pcs Natural Round Cork Pads Lightweight Wood Mouse Pad Non-Slip Table is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Smooth leather side for effortless gliding and a soft",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZgeA5yhUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWGWKNJY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWGWKNJY",
     "description": "YSAGi Double-Sided Desk Pad is the priciest pick in this lineup. The desk mat is made from eco-friendly high-grade cork & PU leather material, which is sweat-absorbing, durable and non-tearable. The leather mouse mat surface is soft and skin-friendly, ultra-thin hand-free design which will make your hands feels comfortable.\n\nWeighing this against Veemoon 2Pcs Natural Round Cork Pads Lightweight Wood Mouse Pad Non-Slip Table, the well suited desk pad protector ends up being the detail that matters most for most buyers.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Dual side design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YFw302YZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2P173SL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2P173SL",
     "description": "Aothia Double-Sided Desk Pad is a strong alternative worth comparing directly against the top pick. The back of our desk mats is crafted from premium cork material, sourced from responsibly managed forests and certified by the forest stewardship council (fsc). Dual-sided desk mat, one side is made of natural cork, while the other features PU leather.\n\nWeighing this against Veemoon 2Pcs Natural Round Cork Pads Lightweight Wood Mouse Pad Non-Slip Table, the aothia faux_leather desk pad eliminates the need for an extra mouse pad ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Made from fsc-certified cork material",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iIXsIjblL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYJ9JZVS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYJ9JZVS",
     "description": "BEAMARKER Brown Mouse Pad Leather Waterproof Mousepad Rectangular Non-Slip Cork is the best-value option in this roundup, priced lowest without a real capability gap. 2cm), adapting to both small desks and large desks. Made of leather and cork, brown mouse pad is soft and smooth, allowing the mouse to move across very easily and providing a sensitive mouse use experience.\n\nSet next to Veemoon 2Pcs Natural Round Cork Pads Lightweight Wood Mouse Pad Non-Slip Table, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Brown mouse pad",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uK+K76tML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZYW94HM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZYW94HM",
     "description": "Fosmihao Leather Mouse Pad is a strong alternative worth comparing directly against the top pick. The leather mousepad is made of natural cork and high-quality PU leather. The PU leather surface is waterproof and easy to clean.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Double-sided material",

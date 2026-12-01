@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sgDDDSimL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5892893?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5892893",
     "description": "HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D is the top pick in this comparison. 60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views, maintain personal space while hide cables. Features strong self-adhesive backing for tool-free installation.\n\nWeighing this against HolyMaji 48\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D, specially designed to conceal messy cables under your desk ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VVtbXzBGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G58BFSX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G58BFSX3",
     "description": "HolyMaji 48\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D is a strong alternative worth comparing directly against the top pick. 48-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views, maintain personal space while hide cables. Suitable for offices, home studio or shared workstations.\n\nAgainst HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "48-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Zm-DQqOUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7R7GKQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7R7GKQS",
     "description": "2 Pack Desk Dividers for Students, 3-Fold Privacy Screens, Testing Dividers is a low-cost pick that doesn't skip the essentials. With a trifold design, these table folders can sit easily and steadily on tables; for storage, you can fold them following the ceases completely flat without taking up much space. Crafted from high-quality waterproof plastic, these dividers can withstand daily wear and tear, ensuring they remain in excellent condition with simple cleaning.\n\nAgainst HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Trifold design, these table folders can sit easily and steadily on tables",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cHokcCpPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHYBTK9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHYBTK9Y",
     "description": "Tegeme 48'' Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt White is a strong alternative worth comparing directly against the top pick.\n\nHolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "All-in-one privacy cable organization",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MR81LnNXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVN3GCFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVN3GCFQ",
     "description": "U0U 60\" Under Desk Privacy Panel with Fringed Design, Self Adhesive Desk Skirt is a strong alternative worth comparing directly against the top pick. Our hidden privacy panel under the desktop has dual functions - it can both protect your work area and organize the cables. The upgraded stylish tassel edge decoration makes this 60-inch desktop privacy panel even more elegant than the ordinary model.\n\nHolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "White under desk privacy panel",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419G9WrONAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGJC9XFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGJC9XFW",
     "description": "Icegrey 72\" Under Desk Privacy Panel with Cable Net is a strong alternative worth comparing directly against the top pick. Self-adhesive modesty panel uses high-quality waterproof and sunscreen oxford cloth, which is lightweight and has better shading effect, and can seamlessly integrate into any professional office environment. This under table cable manager features a self-adhesive design.\n\nHolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Self-adhesive modesty panel uses high-quality waterproof and sunscreen oxford cloth",

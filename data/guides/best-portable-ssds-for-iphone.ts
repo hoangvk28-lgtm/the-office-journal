@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "382 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21F-0rmbcOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86",
     "description": "Corsair's EX400U 2TB offers genuine MagSafe magnetic compatibility for hands-free attachment to a MagSafe-equipped iPhone, alongside USB4 and Thunderbolt 4 compatible speed up to 4000MB/s.\n\nGenuine MagSafe magnetic compatibility for iPhone. On price, it's actually priced above Transcend ESD310 1TB External SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires USB-C, not compatible with older Lightning iPhones without an adapter.",
     "specs": [
       "2TB capacity",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "2,340 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31HBU-HAxoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M",
     "description": "Transcend's ESD310 includes both USB-C and USB-A connectors in one drive, useful for buyers who move files between an iPhone, a USB-C laptop, and an older USB-An accessory.",
     "specs": [
       "1TB capacity",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "SanDisk's Extreme pairs IP65 water and dust resistance with 1050MB/s USB-C speed, a sensible choice for iPhone photographers backing up shoots in the field.\n\nOn the other side, Older model, verify current firmware.",
     "specs": [
       "2TB capacity",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "Samsung's T7 offers a slim, lightweight USB-C drive rated up to 1050MB/s, a straightforward everyday backup companion for an iPhone's photo and video library.\n\nThe real tradeoff against that pick: Requires USB-C, older Lightning iPhones need an adapter.\n\nOn the other side, No official IP rating.",
     "specs": [
       "1TB capacity",

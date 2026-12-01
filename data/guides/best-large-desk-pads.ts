@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tFFRThURL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB217D82?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB217D82",
     "description": "AFIING Large Desk Mat 55\" x 24\" is the top pick in this comparison. Made from premium PU leather, this desk mat protects your desktop from scratches, spills, stains, heat, and daily wear. The soft suede backing increases friction resistance and helps keep the desk mat firmly in place during typing, gaming, writing, and everyday office work.\n\nSide by side with Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse, the real difference worth noting is the waterproof surface protects against accidental spills, coffee stains, dust, and scratches.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Protect your desk in style",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse is a strong alternative worth comparing directly against the top pick. Made of durable PU leather material, which protects your desk from scratches, stains, spills, heat and scuffs. 7 inch size is large enough to accommodate your laptop, mouse and keyboard.\n\nWe are dedicated to providing our customers with high quality products and superior service, which is the main thing that distinguishes this pick from AFIING Large Desk Mat 55\" x 24\".\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Protect your desk",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fbr5QGnDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL",
     "description": "KTRIO Large Gaming Mouse Pad Desk Mat for Gamer is a strong alternative worth comparing directly against the top pick. 8 inch extended size for keyboard and mouse: this x-large mouse pad provides ample space for a gaming mouse, full-size mechanical keyboard, and desk accessories, creating a clean and organized setup. Highly durable design with anti-fray stitched edges: reinforced stitching along the edges prevents fraying and peeling over time.\n\nThe gap between this and AFIING Large Desk Mat 55\" x 24\" isn't in the essentials, it shows up in spill-resistant coating causes liquids to bead up for easy cleanup with a damp cloth.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "31.5 X 11.8 inch extended size for keyboard",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oQvh4OHlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B",
     "description": "YSAGi Leather Desk Protector is a strong alternative worth comparing directly against the top pick. Durable PU leather material adapted, which can protect your desk from scratches, stains, spills, heat and scuffs. With our large desk pad, say goodbye to small extra mouse pad.\n\nAFIING Large Desk Mat 55\" x 24\" lands in a similar spot overall, but the deciding factor between the two is waterproof leather desk pad.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Desk protector",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CF62OPpgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X",
     "description": "YSAGi Leather Office Desk Pad Protector is the best-value option in this roundup, priced lowest without a real capability gap. Durable PU leather material adapted, which can protect your desk from scratches, stains, spills, heat and scuffs. With our large desk pad, say goodbye to small extra mouse pad.\n\nWeighing this against AFIING Large Desk Mat 55\" x 24\", waterproof leather desk pad ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Desk protector",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11z29s4uvKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC",
     "description": "SteelSeries QcK Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. With over 10 million sold, the SteelSeries QcK is the does-it-all surface, empowering gamers around the world and champions on the biggest esports stages to play their best. Encompass your battlestation with a surface you can trust; empower yourself to tackle any challenge with QcK XXL coverage for your keyboard, mouse, and monitor for a clean, sleek gaming setup.\n\nAgainst AFIING Large Desk Mat 55\" x 24\", neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Over 10 million sold",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fo7BZCr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFLJ1H8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFLJ1H8J",
     "description": "7in, Pink Floral is a strong alternative worth comparing directly against the top pick. More than just a mouse pad, this pink floral desk accessory helps create a coordinated and stylish workspace. The mouse pads for desk with comfortable lycra surface and material to the pads.\n\nThe desk protector mat is flexible enough to be rolled up for easy transport, a detail worth checking closely before choosing between this and AFIING Large Desk Mat 55\" x 24\".\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Aesthetic floral desk decor",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21vQwbaH9vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FDDSLR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FDDSLR3",
     "description": "6” is the premium option here, positioned above the rest on price. High-quality soft mouse pads cloth for smooth gliding. 12”, this mouse pad large covers the area for a monitor, keyboard, mouse, and headphones, providing plenty of room for professional gaming or office work.\n\nAgainst AFIING Large Desk Mat 55\" x 24\", neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Smooth surface",

@@ -142,7 +142,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31C0c9qFaML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GG9PS1F6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GG9PS1F6",
     "description": "A dual-chip design combining the Intel JHL9480 Thunderbolt controller with a JMicron JMS583 bridge controller, rated up to 7,000MB/s, moving a 6GB file in about one second. Dual-sided aluminum alloy biomimetic fins increase heat dissipation by a claimed 91% versus standard designs.\n\nSupports 2230/2242/2260/2280 SSDs up to 8TB, but not SATA/MSATA drives or SSDs with a pre-installed heatsink. UGREEN notes some thicker SSDs may need a thinner thermal pad substituted in to fit.",
     "specs": [
       "Up to 7,000MB/s, dual-chip JHL9480 + JMS583",
@@ -170,7 +170,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415akCu3nZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF5SV2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF5SV2L",
     "description": "4-or-higher SSD is needed to exceed 3,000MB/s). The smart cooling fan auto-starts at 55°C and stops at 40°C, with a manual override via a 1-second button hold.\n\n0, but ACASIS explicitly states it is NOT compatible with Thunderbolt 3 devices. Ships with the 80Gbps cable, silicone stoppers, an SSD size adapter, and thermal pads.",
     "specs": [
       "Up to 6,000MB/s via JHL9480, USB4 V2.0/80Gbps",
@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WJG9IpSOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS1P13VY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS1P13VY",
     "description": "0, and explicitly not compatible with Thunderbolt 3 devices. Ships with the same accessory kit: 80Gbps cable, silicone stoppers, SSD size adapter, and thermal pads.",
     "specs": [
       "Up to 6,000MB/s via JHL9480, USB4 V2.0/80Gbps",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LWoUFub-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWC16GK6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWC16GK6",
     "description": "Combines the Intel JHL9480 and RTL9210B chipset for PCIe Gen5 SSD support at up to 80Gbps, transferring 100GB in about 15 seconds, which MOKiN says is 6-7x faster than a 10Gbps reader. A unique LCD screen shows real-time temperature status (Normal/Medium/High) and fan speed.\n\nThe active fan starts at 40°C across three speed levels (Low/Medium/High) to prevent thermal throttling. 0, though 80Gbps specifically requires a Thunderbolt 5 port and cable.",
     "specs": [
       "Up to 80Gbps via JHL9480+RTL9210B, PCIe Gen5",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4143Mf+HItL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDKHN1VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDKHN1VZ",
     "description": "4+ SSD is needed to exceed 3,000MB/s). The silent turbo fan auto-starts at 55°C and turns off below 40°C, with a manual override.\n\nANYOYO explicitly warns that Thunderbolt 3 hosts may not be fully compatible with this 80Gbps enclosure and could default to USB speeds capped at 10Gbps, recommending a dedicated Thunderbolt 3/4 enclosure instead for TB3 users. Also notes phone compatibility is limited: tablets need a direct Thunderbolt cable, and only iPads recognize up to 8TB.",
     "specs": [
       "Up to 80Gbps via JHL9480, tested 6,000MB/s",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21UIVxpkJeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWKN9BGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWKN9BGT",
     "description": "Delivers up to 80Gbps over USB4 V2, described by Satechi as comparable to next-generation Thunderbolt-class performance for 8K video and professional workflows, with active thermal cooling to prevent throttling during long transfers.\n\nThe precision-milled aluminum housing is built desk-first rather than pocket-first, supporting 2280 NVMe SSDs up to 8TB. Ships with a Thunderbolt 5 cable, screwdriver and 4 screws, and a thermal pad, backed by Satechi's 2-year limited warranty.",
     "specs": [
       "Up to 80Gbps USB4 V2",

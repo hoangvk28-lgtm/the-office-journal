@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 19,608 Amazon ratings",
     "reviews": "19,608 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eIUhRPqpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SG2Q23M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SG2Q23M",
     "description": "12 outlets and 2100 joules from an established brand, enough capacity for a standing desk's full equipment load. Solid build quality helps withstand the repeated flex a desktop-mounted strip experiences through height changes.\n\nEstablished brand build quality for repeated flex tolerance. On price, it's actually priced above Power Strip, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No dedicated cable-chain compatibility feature.",
     "specs": [
       "12 AC outlets, 2100 joules",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "12 outlets, 4 USB ports, and 2700 joules, real capacity for a standing desk with a PC, monitors, and charging devices all moving with the desktop.\n\nOn the other side, No individual outlet switches.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 67,972 Amazon ratings",
     "reviews": "67,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41w1NL7yU4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR",
     "description": "A lightweight, compact option that adds minimal dynamic load if mounted to the moving desktop of a lower-capacity standing desk motor.\n\nOn the other side, Still requires cord slack planning for desktop mounting.",
     "specs": [
       "1080 joules surge protection",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 30,119 Amazon ratings",
     "reviews": "30,119 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419wfBM0uWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MTBCXWX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MTBCXWX",
     "description": "6 outlets and 3 USB ports at 1680 joules, a solid middle-capacity option for a standing desk with a PC, monitor, and USB-charged devices.\n\nThe real tradeoff against that pick: Fewer outlets than the 12-outlet picks.\n\nOn the other side, Standard cord length may need slack planning.",
     "specs": [
       "6 outlets, 3 USB ports",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 46,274 Amazon ratings",
     "reviews": "46,274 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31xyKXex5jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00TP1C1UC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00TP1C1UC",
     "description": "An affordable 6-outlet surge protector with an LED indicator, appropriate for a standard standing desk setup on a budget.\n\nOn the other side, 6 outlets may be tight for a full standing desk setup.",
     "specs": [
       "6 outlets, 790 joules",

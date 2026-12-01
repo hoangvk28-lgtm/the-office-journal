@@ -105,7 +105,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kLco5OtWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXD1BGH5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXD1BGH5",
     "description": "90 inches and can be powered via USB-C from a wall charger, power bank, or laptop USB port, making it uniquely portable for travel or temporary setups without a standard power outlet.\n\nAn aluminum alloy case with built-in TVS protection guards against circuit damage from power surges, while still delivering full 5-port Gigabit speed with a 20G capacity cache.",
     "specs": [
       "5 Gigabit ports, USB-C powered",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31H1ptrWezL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001QUA6R0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001QUA6R0",
     "description": "9 inches, the TEG-S50g is one of the smallest Gigabit switches available, with embedded GREENnet technology reducing power consumption automatically with zero management requirement out of the box.\n\nTRENDnet backs it with Lifetime Manufacturer Protection and NDAA/TAA compliance, and the 10Gbps switching capacity across 5 ports keeps data flowing smoothly despite the pocket-sized housing.",
     "specs": [
       "5 Gigabit ports, pocket-sized",
@@ -159,7 +159,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lGbvu1FGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9JBTBZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9JBTBZB",
     "description": "This basic UGREEN switch offers 5 Gigabit ports with wide OS support across Windows, macOS, Linux, Android, and IOS, positioned for schools, homes, and small offices that just need to split one Ethernet drop into several without PoE.\n\n3/u/x/ab-compliant design keeps operation silent.",
     "specs": [
       "5 Gigabit ports, no PoE",
@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21r4gGij+pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MLN7BKZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MLN7BKZ",
     "description": "3af/at PoE or a standard USB Type-C connection, giving genuine flexibility for desk setups where a PoE source is already present or a simple USB power bank is more convenient.\n\nThe energy-efficient design and compact desktop footprint make it a natural fit for a UniFi-based homelab wanting one more small unmanaged switch without adding another power brick to the desk.",
     "specs": [
       "5 Gigabit ports",
@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EjVOSYMLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A128S24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A128S24",
     "description": "1p/DSCP QoS and IGMP Snooping baked in even though the switch itself is otherwise unmanaged, useful for prioritizing video or voice traffic without a management interface.\n\nIt ships with a 3-year warranty and free technical support, and its metal casing supports both desktop and wall-mount placement. 3X flow control keeps data transfer reliable even on a saturated small network.",
     "specs": [
       "5 Gigabit ports, QoS + IGMP snooping",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JUxKEND6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S98YLHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S98YLHM",
     "description": "3az energy efficiency as the rest of the GS line, just scaled down to the smallest practical port count.\n\nIt's true zero-configuration hardware with no software or web interface, aimed at buyers who just need to split one Ethernet drop into several without any setup step at all.",
     "specs": [
       "5 Gigabit ports, fanless",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311mv6y46wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y",
     "description": "5G speeds so it drops right into a mixed-speed network without configuration.\n\n5G upgrade works over existing Cat5e cabling, no need to rewire to Cat6 first, which meaningfully lowers the real cost of a multi-gig upgrade for LAN parties, home offices, or small studios.",
     "specs": [
       "8x 2.5G ports, 40Gbps capacity",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41r7v9-NIqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FJLYLLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FJLYLLY",
     "description": "18-inch aluminum housing rated -40°C to 167°F, complying with CE EN 55022 Class A standards and including surge protection for electrically noisy industrial environments.\n\nBoth DIN-rail and wall-mount hardware ship in the box, giving installers flexibility for control cabinets or direct wall placement without buying separate mounting accessories.",
     "specs": [
       "5 Gigabit ports, industrial",

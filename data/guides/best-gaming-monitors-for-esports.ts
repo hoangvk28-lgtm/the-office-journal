@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ht9xuFS7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCXZVYGN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCXZVYGN",
     "description": "Amzfast 25 Inch White Gaming Monitor 320Hz/300Hz/240Hz is the top pick in this comparison. The newly upgraded metal base and stand will gradually replace the original ones. Optimized with fps/rts/rpg game modes, ai crosshair assist, sreen size adjustment and night vision for enhanced visibility, adaptive-sync for seamless performance.\n\nZ-Edge 27 inch Curved Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Base& stand gradually upgraded",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51H3XCT4JOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFQ8V151?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFQ8V151",
     "description": "Z-Edge 27 inch Curved Gaming Monitor is a low-cost pick that doesn't skip the essentials. 300Hz gaming monitor: leave lag behind with a groundbreaking 300hz refresh rate, this monitor delivers smooth, tear-free gameplay, making it ideal for competitive e-sports and fast-paced action games. 1Ms response time : say goodbye to motion blur and ghosting, ensuring your actions are reflected on screen with razor-sharp precision.\n\nSet next to Amzfast 25 Inch White Gaming Monitor 320Hz/300Hz/240Hz, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "300Hz gaming monitor: leave lag behind with a groundbreaking 300hz refresh rate",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519yG3CUXUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW",
     "description": "Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant visuals for exhilarating gameplay that’s more immersive than ever before. Qhd resolution (2560 x 1440) boasts incredibly detailed, pin-sharp images.\n\nAmzfast 25 Inch White Gaming Monitor 320Hz/300Hz/240Hz is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EkMWbwMtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLV9PML4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLV9PML4",
     "description": "Samsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor is a strong alternative worth comparing directly against the top pick. 7 times the pixel density of full HD for incredibly detailed pinsharp images. Hdr10 provides brighter highlights and nuanced shadow for added depth - making every scene feel more vivid and realistic.\n\nAmzfast 25 Inch White Gaming Monitor 320Hz/300Hz/240Hz covers similar ground, though the 180hz refresh rate minimizes lag for gameplay with ultra-smooth action is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Qhd resolution (2560 x 1440) has 1.7 times",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rUNKD4leL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP19ZP37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP19ZP37",
     "description": "ASUS ROG XG248QSG 24 Inch 1080p 610Hz Esports Gaming Monitor is the premium option here, positioned above the rest on price. 1-Inch fhd (1920 x 1080) super tn panel with 610hz (oc) refresh rate, designed specifically for professional esports gamers. 1ms response time for supersmooth gameplay.\n\nHeld up against Amzfast 25 Inch White Gaming Monitor 320Hz/300Hz/240Hz, both cover the basics equally well, what actually separates them is new design with a smaller footprint frees up more space for a keyboard and mouse.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-performance display",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RniRKLpEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKZPJ1X6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKZPJ1X6",
     "description": "1 DyAc 2 280Hz Fast TN Gaming Monitor for Esports is a strong alternative worth comparing directly against the top pick. Compared to any other panel types, a fast tn panel with dyac technology provide clearer and sharper images.\n\nSet next to Amzfast 25 Inch White Gaming Monitor 320Hz/300Hz/240Hz, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Compared to any other panel types",

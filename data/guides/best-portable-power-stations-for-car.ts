@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51N0Qi-dPkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHFM3V8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHFM3V8Q",
     "description": "5% conversion efficiency, better than polycrystalline panels in low light. Two 300W AC outlets plus a DC port, three USB ports, and a quick-charge USB port cover most camping devices, with a built-in flashlight offering reading and SOS modes.\n\nThe listing is direct that devices over 300W, especially heat-producing ones like coffee makers or hair dryers, can damage the unit. Built-in BMS covers short-circuit, over-current, over-voltage, and overload protection, with an automatic cooling fan. The listing specifically recommends keeping the battery between 60-80% rather than running it down fully.",
     "specs": [
       "Includes 60W solar panel, 20.5% efficiency",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41poUu4jdBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQQKSQ3H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQQKSQ3H",
     "description": "This 280Wh station delivers 300W max output (AC outlet) through multiple charging ports: dual AC outlets, a DC port, three 5V/3A USB ports, and a QC USB port, with an LED flashlight offering reading and SOS modes. At about 5 lbs with a handle, it's easy to fit in a car for indoor or outdoor use.\n\nThree charging methods (home AC outlet, DC5521 13V-23V solar panels sold separately, or 12V car charging cable) work with a built-in MPPT controller, and the listing specifically warns that devices over 300W, especially heat-prone appliances, can damage the unit. Built-in BMS covers short-circuit, over-current, over-voltage, and overload protection, with a 12-month customer support commitment and a specific recommendation to recharge at least every half-month if idle.",
     "specs": [
       "280Wh, 300W max, ~5 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OSwyfZg2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8J39B45?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8J39B45",
     "description": "This kit bundles two separate stations: a 280Wh/300W main unit with an included 40W foldable solar panel, plus a smaller 100W portable power pack, real value for buyers needing both indoor and portable outdoor options. The 300W unit's dual AC outlets, DC port, and multiple USB ports cover most camping devices, with SOS flashlight built in.\n\nThe 100W companion pack adds its own AC outlets, DC port, and USB-C for lighter-duty charging needs separately from the main unit. The listing specifically warns that devices needing an air compressor, like some coffee makers or hair dryers, may exceed the safe operating range for either unit, and both include SOS-mode flashlights.",
     "specs": [
       "300W station + 100W power pack, 280Wh",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FFAqINolL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRDDWB7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRDDWB7D",
     "description": "This 100W camping-focused kit bundles a genuine 40W foldable solar panel with the lithium-ion battery pack, positioned as an outdoor AC power bank for hurricanes and home emergency outages. AC pass-through charging lets you charge the unit while simultaneously powering connected devices under 100W.\n\n8% conversion efficiency, with a smart chip that identifies connected devices to maximize charging speed. Ten DC connector types make the panel compatible with most portable solar generators on the market, not just this specific unit, and built-in BMS covers short-circuit, over-current, over-voltage, and overheating protection.",
     "specs": [
       "100W, includes 40W solar panel (22.8% eff.)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TQRbhEFxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLVHPGDZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLVHPGDZ",
     "description": "6Wh (26,400mAh) battery, this is built for backpack portability over raw capacity, fitting into outdoor or indoor emergency use cases where light weight matters more than runtime. Dual 120W AC outlets, a DC port, standard USB-A, QC USB-A, and USB-C cover basic device charging needs.\n\nA screen display shows real-time remaining power plus AC and DC output status, and three recharge paths (optional solar panel, USB-C wall adapter, car USB port) give genuine flexibility. The listing specifically notes long-pressing the DC button is required to enable the unit, a detail worth knowing before first use, with built-in BMS covering short-circuit and overload protection.",
     "specs": [
       "97.6Wh, 120W, 2.2 lbs",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Ey75o-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6",
     "description": "5 lbs, this is documented 17% lighter than the industry average for its class, with an integrated handle built for long hikes. Six devices connect at once across 2 AC outlets, a 100W USB-C PD port, 2 USB-A ports, and a 120W car port, with 300W rated output and 600W peak surge.\n\nPremium LiFePO4 chemistry delivers over 4000 charge cycles before dropping to 70% capacity, a documented 11-plus year service life. 5 hours, flexible for different outdoor setups.",
     "specs": [
       "292Wh, 300W (600W surge), 7.5 lbs",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+D1tNXreL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F",
     "description": "8 lbs with a foldable handle it stays liftable for camping trips.\n\nThe LFP battery retains over 70% capacity after 4000 cycles, a documented decade-plus lifespan. Three pure sine wave AC ports, two USB-C, one USB-A, and a DC car port cover most devices at once, and the app's 30dB quiet overnight mode is a genuine option for light sleepers.",
     "specs": [
       "1070Wh, 1500W AC, 3000W surge",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e-RCp3goL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX3RQJPR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX3RQJPR",
     "description": "300W pure sine wave AC output (600W surge) from a 256Wh LiFePO4 battery covers laptops, CPAP machines, mini refrigerators, and drones without noise, fumes, or fuel. A genuine 2-hour 0-100% AC fast charge pairs with up to 110W MPPT solar charging and car charging support for flexible recharging on the road.\n\nFive devices connect at once across a pure sine wave AC outlet, 100W USB-C PD, dual USB-A fast charging, and a 12V car socket. 87 lb frame backed by a genuine 6-year warranty.",
     "specs": [
       "256Wh, 300W (600W surge), 7.87 lbs",

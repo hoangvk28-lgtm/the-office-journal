@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Dchs-BVBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVXDN6F1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVXDN6F1",
     "description": "07 billion colors with strong color-space coverage across common standards, reducing the need for display calibration. Super AG Etching technology cuts screen reflections without the sparkle effect some anti-glare coatings introduce.\n\nThe seamless, button-free display keeps wrist movement natural in either landscape or portrait orientation, and a fanless metal backing dissipates heat silently. 67 pounds, single USB-C cable connectivity keeps setup simple, with an included protective case for the display and accessories.",
     "specs": [
       "16in 4K OLED, 1.07 billion colors",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nI+Ynpk9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3FX6KR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3FX6KR8",
     "description": "07 billion colors, and 5 color-gamut coverage as the standalone Pen Display 16 Lite, but bundles in the Quick Keys accessory for deeper shortcut control. The tuned pressure curve ranges from 3g to 500g, adapting to different drawing styles and hand pressures.\n\nQuick Keys adds an OLED screen with 8 buttons across 5 sets for 40 shortcuts per application, plus a 4-mode dial for zoom, rotation, and brush size. Two pens, the 3 Button Pen v2 and Thin Pen v2, ship with built-in erasers, and the whole kit packs into an included protective carrying case for travel.",
     "specs": [
       "16in 4K OLED + Quick Keys bundle",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hcrJxL+iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM9Y74XH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM9Y74XH",
     "description": "5K WQHD resolution (2560x1440) gives expansive canvas space for pro-level, detail-heavy projects. Pro Pen 3 delivers 8192 pressure levels with plus-or-minus 60-degree tilt support and three shortcut keys, mountable to either side of the display.\n\n100% SRGB coverage at 8-bit color depth ensures artwork displays consistently across digital platforms without color shifts between devices. A fully adjustable stand ships included, or the 75x75 VESA mount supports flex-arm setups, with USB-C cables and a power adapter covering DisplayPort Alt Mode or Thunderbolt 3/4 hosts.",
     "specs": [
       "23.8in QHD (2560x1440), Pro Pen 3",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A0Z6s6BUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMBVZH5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMBVZH5Q",
     "description": "5K WQHD (2560x1440) IPS display with the standard Cintiq 24, but adds genuine 10-finger multi-touch for natural gesture control, rotating, zooming, and panning artwork directly with your hands. Pro Pen 3 still delivers 8192 pressure levels with tilt support and three shortcut keys.\n\nThe fully adjustable stand ships included for optimal positioning, or the 75x75 VESA mount supports flex-arm mounting instead. USB-C cables and a power adapter connect to Windows/Mac computers with DisplayPort Alt Mode or Thunderbolt 3/4 input, matching the non-touch Cintiq 24's connection requirements.",
     "specs": [
       "23.8in QHD (2560x1440) touchscreen",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ysUzNp4uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZJLXDZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZJLXDZP",
     "description": "Two red dial wheels plus 20 customizable shortcut keys on both sides map to standard Photoshop shortcuts by default but adapt to other software, useful for designers switching tools frequently. The PA2 stylus delivers 8192 pressure levels at 220 RPS with a stable nib for consistent, lag-free performance.\n\n7 million colors, and the anti-glare film improves visibility by up to 95% in bright rooms. A 16 to 90-degree adjustable stand and standard VESA mount (100x100mm) give real mounting flexibility, and the full-featured Type-C connection skips the need for an adapter on most modern Macs and PCs.",
     "specs": [
       "21.5in FHD, 120% SRGB, 8192 pressure",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-X0foJOzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BZ729QJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BZ729QJ",
     "description": "7 million colors with a 1000:1 contrast ratio for immersive visual output. The 178-degree wide viewing angle combined with 1920x1080 resolution keeps detail crisp from multiple positions.\n\nThe PW517 battery-free stylus with a lowered magnetic core delivers a more stable pen nib, backed by 8192 pressure levels and lag-free tracking. Two USB-C ports allow connection to computer, Android phone, or tablet, plus a separate USB-A port for peripherals like a keyboard, and the grey metallic stand adjusts from 20 to 80 degrees.",
     "specs": [
       "21.5in, 120% SRGB, 1000:1 contrast",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gwEMz94-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMC5DR5Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMC5DR5Z",
     "description": "A borderless 16:9 screen ratio with no buttons or slits gives a boundless, immersive canvas feel at 1920x1080 resolution. The all-new X3 Pro Smart Chip stylus delivers industry-first 16K pressure levels, double the still-common 8192 standard.\n\nColor coverage hits a wide 130% SRGB with 8-bit depth and three interchangeable color spaces (SRGB, Adobe RGB, DCI-P3), meeting demanding display needs across different scenarios. Beyond drawing, the 22-inch screen doubles as an extended display for games, videos, or remote meetings, working across Windows, macOS, Chrome OS, Android, and Linux.",
     "specs": [
       "22in borderless, 130% SRGB, 16K pressure",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41N0lmr-4WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB8H324C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB8H324C",
     "description": "Calman verification confirms Delta-E under 1, covering 99% Adobe RGB, 99% SRGB, and 98% P3.\n\nDual X3 Pro styluses, a Slim and a Smart Chip version, both deliver 16,384 pressure levels, with the Smart Chip pen adding a felt nib for genuine pen-on-paper texture. XPPen ColorMaster software powered by Calman's Aurora Color Engine keeps color consistent across Windows and macOS, and the ACK05 wireless keydial adds 40 customizable keys with a physical dial.",
     "specs": [
       "23.8in 4K UHD, Calman ΔE<1",

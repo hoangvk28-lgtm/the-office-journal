@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qK6sMGZNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZHDY4DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZHDY4DK",
     "description": "This injector's listing specifically states Gigabit Ethernet input and output ports at an 18W power budget from a widely recognized networking brand, a meaningfully higher power ceiling than the 15W picks below at a comparable price. Its always-on passive PoE delivery reaches up to 100 meters (328 feet).\n\nCompared to the PoE Texas picks below, this one comes from a larger, more widely available networking brand while matching or beating their price, with a slightly higher wattage ceiling.\n\nBest for buyers who want a recognized brand name and Gigabit speed at a budget price with a slightly higher power ceiling.",
     "specs": [
       "48V, 18W passive PoE",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317DWptCH9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MXX79ZI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MXX79ZI",
     "description": "This injector's listing specifically states UL, CE, and FCC certification, the only pick in this comparison naming all three independent safety and compliance marks. Its slim, compact profile is specifically designed to fit into the space of a single electrical outlet, wall socket, power strip, or surge protector without extra bulk.\n\nCompared to the TP-Link pick above, this one trades a few watts of power ceiling for documented independent certification, worth the tradeoff if certification matters for your specific installation.\n\nBest for buyers who specifically want documented UL, CE, and FCC certification in a compact single-outlet form factor.",
     "specs": [
       "48V, 15W passive PoE",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31tVGXfn4sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086DWNV9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086DWNV9G",
     "description": "This injector's listing specifically states Mode B pin negotiation delivering 48V 15W passive PoE, an integrated unit design meant for direct wall installation rather than requiring a separate power brick dangling nearby. Its 328-foot transmission range and Gigabit data speed match the other picks in this comparison.\n\nCompared to the Mode A pick above, this one differs primarily in pin negotiation mode, worth checking against your specific connected device's stated compatible mode before choosing between the two.\n\nBest for buyers whose specific device requires Mode B pin negotiation rather than Mode A.",
     "specs": [
       "48V, 15W passive PoE, Mode B negotiation",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Xpsl-05yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C77P61LT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C77P61LT",
     "description": "This injector's listing specifically states multiple stated protections including overvoltage, overcurrent, temperature, overload, and short circuit protection, a notably detailed safety list at the lowest price in this comparison. Its ABS shell is specifically described as wear resistant and fire retardant.\n\nCompared to the three pricier picks above, this one delivers a lower 15V voltage output at 100Mbps rather than Gigabit, a real tradeoff for its roughly half-price cost compared to the other budget picks.\n\nBest for buyers on the tightest budget with a low-voltage 15V device that doesn't need Gigabit speed.",
     "specs": [
       "15V 1A output, 100Mbps only",

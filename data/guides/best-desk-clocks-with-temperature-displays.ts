@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ato69SCVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD",
     "description": "This clock displays both temperature and humidity alongside the time, based on the listing, and adds auto DST adjustment and multiple time zone support on top. It runs on batteries, so placement isn't limited by outlet access.\n\nBoth temperature and humidity displayed together. On price, it's actually priced above JALL Digital Clock with Date Day for Seniors, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Temperature and humidity readout",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tIxhZQouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH",
     "description": "Temperature is displayed alongside date, day, and time, based on the listing, and the JALL clock adds a dimmer plus dual USB charging ports for practical desk convenience. Battery backup keeps time and settings correct through a power interruption.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Temperature readout alongside date and day",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41LfoqpRSML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV",
     "description": "This corded clock displays temperature and humidity alongside date, week, and a countdown timer, based on the listing, all adjustable via the included remote without reaching the unit itself. It requires a nearby outlet, since it's mains powered rather than battery or USB powered.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Temperature and humidity readout",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DeMvzCZ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL",
     "description": "Temperature and date share the display in a clean black case, based on the listing, with an automatic brightness dimmer adjusting for day or night viewing without manual input. It's corded, so plan for an outlet nearby.\n\nThe real tradeoff against that pick: Requires a nearby outlet.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Temperature and date readout",

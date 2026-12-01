@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41djBx030uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C93VPP6W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C93VPP6W",
     "description": "1 spec, tri-mode NVMe only) for up to 64Gbps per SSD, a fundamentally different, direct-PCIe class of product from USB/Thunderbolt enclosures. Cooled by two 40mm fans plus thermal pads to manage eight drives' heat output simultaneously. Backed by a 5-year warranty, this is squarely aimed at workstation and server builders with a host that has genuine OCuLink support, not a typical desk setup. 3 Enclosure for one main reason. 64Gbps per-SSD bandwidth via direct OCuLink PCIe connection, far beyond USB/Thunderbolt enclosures. 3 Enclosure, which is worth weighing if cost is your deciding factor between the two. On the other side, Premium price reflects its workstation/server positioning.",
     "specs": [
       "8-bay, 64Gbps per SSD via OCuLink",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412FaSUfR+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGQJ7CZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGQJ7CZH",
     "description": "2 form factor, connecting via 4x OCuLink (SFF-8612) for up to 64Gb/s per drive bay, with tri-mode controller support (Broadcom, Areca, and more).\n\nRuggedized full-metal enclosure with removable drive trays for easy maintenance, dual 40x20mm cooling fans with three speed settings (High/Low/Off).\n\nOn the other side, Requires a host with genuine tri-mode OCuLink controller support.",
     "specs": [
       "4-bay, 64Gb/s per drive via OCuLink",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hlL6H9lkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ5TWXYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ5TWXYQ",
     "description": "0 at full 64Gbps NVMe bandwidth, compatible with 2230/2242/2260/2280 sizes across both bays.\n\n5\" or floppy bay, full metal chassis for durability. Aimed at desktop builders adding hot-swappable NVMe storage to an existing case.\n\nOn the other side, Requires a host with genuine OCuLink support.",
     "specs": [
       "Dual bay, 64Gbps via OCuLink, PCIe 3.0/4.0",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sTzNnQz3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFM52586?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFM52586",
     "description": "2 NGFF M-Key slot for a single NVMe PCIe SSD in 2280/2260/2242/2230 sizes, installed inside the system chassis rather than as an external enclosure.\n\nCablecc is explicit this only works for PCIe SSDs, not SAS or Slimline SAS drives, and cannot convert NVMe to SATA or NGFF/SATA to OCuLink. Ships with just the enclosure, one OCuLink cable, and one DC power cable, a bare-bones internal component for builders who already have OCuLink motherboard headers.\n\nThe real tradeoff against that pick: Cannot convert NVMe to SATA or NGFF/SATA to OCuLink, PCIe SSDs only.\n\nOn the other side, Requires existing OCuLink motherboard support, not a plug-and-play external product.",
     "specs": [
       "Internal OCuLink-to-M.2 adapter, single NVMe slot",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21X+KhkM1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDY4HZBH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDY4HZBH",
     "description": "2 2280 NVMe slot alongside dual-link USB4 V2 (Thunderbolt 5 compatible) and OCuLink interfaces supporting up to 80Gbps (TB5) or 64Gbps (OCuLink).\n\nA hardware switch instantly toggles between all-in-one docking mode and pure GPU performance mode, with a built-in re-drive signal booster to stabilize PCIe data transfer during high-bandwidth tasks like AI inference or 8K rendering. Supports universal ATX/SFX power supplies and various desktop graphics cards for a modular workstation setup.\n\nOn the other side, Significant price and complexity if you only need NVMe storage, not GPU docking.",
     "specs": [
       "USB4 V2/TB5 (80Gbps) or OCuLink (64Gbps)",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cPYkQ0V2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3ZVYQ5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3ZVYQ5X",
     "description": "This is the cheapest wheel-free gaming chair in this comparison, a floor-level rocking design with an angle limiter to control how far it tips back, built compact and lightweight compared to the recliner-style picks further down this list.\n\nAgainst the pricier GTPLAYER floor chairs below, this rocking design skips full 360-degree swivel in favor of a simpler, lighter rocking motion at a much lower price point.\n\nBest for buyers on a tight budget who want a wheel-free, compact seat for a smaller room or bedroom setup, without needing swivel functionality.",
     "specs": [
       "Floor-level rocking design",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fJ0DkqzFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HF7N5Y32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HF7N5Y32",
     "description": "HOPERAN adds full 360-degree swivel and 6 distinct recline positions, both real functional upgrades over the base GTPLAYER rocking chair above, letting you adjust from upright gaming to a more reclined relaxed position without leaving the floor-level seat design.\n\nAgainst the pricier GTPLAYER foldable models below, HOPERAN stays foldable but doesn't add their multipurpose bedroom styling, focusing specifically on the swivel and recline mechanism instead.\n\nBest for buyers who want genuine swivel and multiple recline positions in a floor chair without paying for the pricier foldable GTPLAYER models' additional styling features.",
     "specs": [
       "360° swivel base",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UEk8sPc6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXFCPDC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXFCPDC9",
     "description": "GTPLAYER positions this model specifically for kids and teen bedroom use, combining 360-degree swivel with multipurpose styling meant for a game room or bedroom rather than a dedicated home office gaming setup.\n\nAgainst the HOPERAN pick, this costs roughly $19 more for GTPLAYER's specific bedroom-oriented design language and color options, while offering similar core swivel and folding functionality.\n\nBest for parents or teens specifically outfitting a bedroom or shared game room where a low floor chair fits the space and aesthetic better than a standard office-style gaming chair.",
     "specs": [
       "360° swivel, foldable design",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gvSy+J-7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDTBB8TR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDTBB8TR",
     "description": "This is essentially the same GTPLAYER foldable swivel floor chair as the pick above, in a distinct black and red trim color scheme, at roughly $11 more, likely reflecting a different color variant listing rather than a functional difference.\n\nAgainst the standard color version, buyers specifically wanting red accent styling to match a gaming setup's color scheme get that option here without a meaningfully different feature set.\n\nBest for buyers who specifically want red accent trim to match their gaming setup's color scheme, with the same core functionality as the standard color version.",
     "specs": [
       "360° swivel, foldable design",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-364WU9eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRQ388W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRQ388W",
     "description": "This is a different product from the floor chairs above: a full-size recliner-style gaming chair with a built-in footrest and a stated lumbar massage function, explicitly built on fixed legs rather than a rolling base.\n\nAgainst the RESPAWN pick below, Dowinx adds the lumbar massage feature specifically, while costing about $18 less, a real tradeoff between that massage function and RESPAWN's own distinct feature set.\n\nBest for buyers who want a full-size, raised gaming chair with a footrest and specifically want a lumbar massage function built in.",
     "specs": [
       "Fixed legs, no rolling base",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XTooEFbuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9H3PDSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9H3PDSY",
     "description": "RESPAWN is a recognized gaming furniture brand, and this recliner adds a built-in cup holder alongside the footrest and swivel base, distinct additions the Dowinx pick doesn't list, at the top of this price comparison.\n\nAgainst Dowinx, RESPAWN trades the massage function for that cup holder and swivel capability on its fixed-leg base, a genuine feature tradeoff rather than one being simply better than the other.\n\nBest for buyers who want a recognized gaming furniture brand's recliner with a built-in cup holder and swivel base, and don't need a massage function.",
     "specs": [
       "Footrest, cup holder, swivel base",

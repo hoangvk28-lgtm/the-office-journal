@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eppiVRT-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB",
     "description": "CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor is the top pick in this comparison. 4K curved monitor: this 32inch 4K uhd curved monitor with 3840×2160 resolution and 1500r curvature delivers sharp detail and a wider, more immersive field of view. Enjoy fluid visuals with a 160hz refresh rate that helps reduce blur and input lag during fast movement.\n\nAOC 27 Inch Computer Monitor 4K UHD IPS HDR Built-in Speakers is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4K curved monitor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hmonioc6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D51L1475?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D51L1475",
     "description": "AOC 27 Inch Computer Monitor 4K UHD IPS HDR Built-in Speakers is a strong alternative worth comparing directly against the top pick. Specific uses for product - multimedia. Ips panel with wide viewing angles and produces over 1 billion colors for rich details.\n\nCRUA 32\" 4K UHD 160Hz Curved Gaming Monitor lands in a similar spot overall, but the deciding factor between the two is 3-Sided frameless design, ideal for seamless setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Aoc 27” 4K uhd 3840 x 2160 uhd LED monitor.specific uses for product - multimedia",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519BukggPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQFF7FBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQFF7FBS",
     "description": "LG 27UP850K-W 27-inch Ultrafine 4K UHD IPS DisplayHDR 400 Computer Monitor is a strong alternative worth comparing directly against the top pick. Stunning image quality in 4K display - the 27-inch uhd 4K (3840 x 2160) display reproduces clear images and vibrant colors with up to 95% dci-p3 color gamut expression. Color your world - explore HDR content the way it was meant to be seen with up to 95% dci-p3 color gamut expression, an elevated color spectrum that brings brilliant color to life.\n\nWeighing this against CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor, never in the dark - light up your gameplay with enhanced vision ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning image quality in 4K display - the 27-inch uhd 4K",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51evCDq1x5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5FJXKRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5FJXKRG",
     "description": "Sceptre Curved 27-inch Prime Gaming Monitor DisplayPort x2 180Hz HDMI x2 is the best-value option in this roundup, priced lowest without a real capability gap. Experience vibrant and true-to-life colors with 100% srgb color gamut performance, ensuring accurate and stunning visuals for all your creative and multimedia tasks. Protect your eyes and enhance your comfort with blue-light shift technology.\n\nCRUA 32\" 4K UHD 160Hz Curved Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "True to life colors",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414ZncCtM8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQSX3QDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQSX3QDL",
     "description": "ZZA 34 Inch Ultrawide Curved Monitor Built in Speakers 4K Gaming Computer is a strong alternative worth comparing directly against the top pick. 34-Inch ultra-wide curved monitor with 3800r curvature and wqhd 3440x1440 resolution delivers stunning visuals and an expansive viewing experience for gaming and productivity. 100Hz refresh rate ensures fluid motion and reduced screen tearing, providing a competitive edge in fast-paced gaming scenarios.\n\nSet next to CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive curved display",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51O1jM31hkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3NZ5994?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3NZ5994",
     "description": "FYHXele 27 Inch White 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Designed for long gaming sessions, the flicker-free backlight and low blue light filter reduce eye strain and fatigue after hours of gameplay.\n\nSet next to CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Flicker-free low blue light eye protection"

@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,401 Amazon ratings",
     "reviews": "1,401 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41u8VJ6j2gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8",
     "description": "5G ports and a quad-core processor that outperform a comparable Wi-Fi 6 router at this price.\n\n4GHz) plus 2882Mbps (5GHz) per TP-Link's own spec sheet, no single device reaches that combined number, treat it as a theoretical ceiling, not an achievable real-world speed.\n\n5G ports for multi-gig wired devices.",
     "specs": [
       "Dual-band only, no 6GHz radio",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,373 Amazon ratings",
     "reviews": "1,373 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21--ly92xtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW27FNG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW27FNG3",
     "description": "Like the other BE3600 picks here, this is dual-band only with no 6GHz radio, verify this before buying if you assumed 'BE' branding guaranteed tri-band capability.\n\nGenuine disclosed coverage rating for this tier. Both are worth keeping in mind before deciding.",
     "specs": [
       "Dual-band only, no 6GHz radio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 290 Amazon ratings",
     "reviews": "290 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31vfCX-04BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHZGXZH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHZGXZH7",
     "description": "A portable form factor bringing BE3600 branding to a travel router category, appropriate for a buyer wanting a compact secondary router rather than primary home coverage.\n\nThis inherits the same dual-band-only limitation as other BE3600 products, confirmed no 6GHz radio, don't expect tri-band performance from the portable form factor either.\n\n5G port for faster wired connections while traveling.",
     "specs": [
       "Dual-band only, no 6GHz radio",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 671 Amazon ratings",
     "reviews": "671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EClf31jxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQP4DNNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQP4DNNJ",
     "description": "A 3-pack mesh system rated for 6,500 sq ft, appropriate for a larger home needing multiple access points rather than a single-router setup.\n\nWired backhaul option avoids wireless mesh overhead. That said, highest price in this guide, though it includes 3 units.",
     "specs": [
       "Dual-band only, no 6GHz radio",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 356 Amazon ratings",
     "reviews": "356 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21NuupEXJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F114274T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F114274T",
     "description": "Technically a BE5000 rather than BE3600, included here as the honest next step up for a buyer whose device count or square footage exceeds what the BE3600 tier comfortably covers.\n\nStill dual-band only despite the higher combined number, the same tier-honesty gap applies, verify actual radio configuration rather than assuming a bigger number means tri-band.",
     "specs": [
       "Dual-band only, no 6GHz radio",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Jm6IF8lTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00HU7F59C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00HU7F59C",
     "description": "Tannoy Reveal 402 4-inch Powered Studio Monitor is the top pick in this comparison. Active 2-way studio reference monitors with 4\" woofer. 1/4\" TRS aux input (each).\n\nSet next to Tannoy Reveal 802 8-inch Powered Studio Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Active 2-way studio reference monitors with 4\"",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GGLPHQNBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00HU7F6QY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00HU7F6QY",
     "description": "Tannoy Reveal 802 8-inch Powered Studio Monitor is the priciest pick in this lineup. Active 2-way studio reference monitor with 8\" woofer. 1/8\" TRS aux input (each).\n\nSet next to Tannoy Reveal 402 4-inch Powered Studio Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Active 2-way studio reference monitor with 8\"",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UJbm7qylL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095P2FJ3X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095P2FJ3X",
     "description": "Tannoy VMS 1-WH 5-inch Versatile 2-Way Compact Install Monitors is a strong alternative worth comparing directly against the top pick. 100w passive install speaker with 5\" woofer 1\" tweeter - white (1-pair).\n\nTannoy Reveal 402 4-inch Powered Studio Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "100w passive install speaker with 5\" woofer"
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vk2IqOJ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084Z8X1TK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084Z8X1TK",
     "description": "PreSonus Eris E7 XT 2-Way Active Studio Monitor with EBM Waveguide (Pack of 1) is a strong alternative worth comparing directly against the top pick. 55-inch woven composite low-frequency transducer gives deep lows. 25-inch (32 mm), ultra-low-mass, silk-dome, high-frequency transducer provides smooth highs.\n\nTannoy Reveal 402 4-inch Powered Studio Monitor lands in a similar spot overall, but the deciding factor between the two is now comes included with studio one prime and studio magic plug-in suite, over $1000 usd worth of music production software.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "6.55-inch woven composite low-frequency transducer gives deep",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413HdG+pxqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GP56OYA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GP56OYA",
     "description": "5\" Near Field Studio Monitor (Pair) is a strong alternative worth comparing directly against the top pick. The natural high-frequency response of the 1-inch low-mass, silk-dome transducers (tweeters) provide superior stereo imaging from nearly any listening angle. ¼-inch TRS balanced inputs on the back panel for professional audio devices, unbalanced RCA inputs for consumer electronics, plus a convenient front-panel ⅛-inch TRS stereo aux input for your phone.\n\nTannoy Reveal 402 4-inch Powered Studio Monitor covers similar ground, though high- and low-frequency tuning controls allow you to customize your audio output for your ears, room size, and speaker orientation is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Honest",
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O1fry8OcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KXVYGSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KXVYGSF",
     "description": "5\" Wired Studio Monitors Pair is the most affordable pick here that still clears the capability floor for this category. Latency free wired connection - engineered for zero-latency audio monitoring, these wired desktop speakers provide a pure, uninterrupted signal well suited to live streaming, gaming, podcasting, and studio work. Studio-grade sound - upgrade your built-in computer speakers with crystal-clear, bi-amplified power that delivers professional studio monitor quality directly to your desktop.\n\n5-inch kevlar woofers - designed for ultimate acoustic performance, the black kevlar low-frequency drivers provide a smooth, punchy bass response tailored for music production and recording.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Latency free wired connection - engineered",
@@ -376,7 +376,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cRyGmJrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CP4IJH0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CP4IJH0",
     "description": "25\" Near Field Studio Monitor is a strong alternative worth comparing directly against the top pick. An outstanding way to upgrade your monitoring so that your mixes translate. Now comes included with studio one prime and studio magic plug-in suite, over $1000 usd worth of music production software.\n\n25-inch woven composite woofer delivers solid low-end sound with minimal bass distortion ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Outstanding way to upgrade your monitoring",
@@ -404,7 +404,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wd+ZY605L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KXTJX16?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KXTJX16",
     "description": "5\" Wired Studio Monitors Pair is a strong alternative worth comparing directly against the top pick. Latency free wired connection - engineered for zero-latency audio monitoring, these wired desktop speakers provide a pure, uninterrupted signal well suited to live streaming, gaming, podcasting, and studio work. Studio-grade sound - upgrade your built-in computer speakers with crystal-clear, bi-amplified power that delivers professional studio monitor quality directly to your desktop.\n\n5-inch kevlar woofers - designed for ultimate acoustic performance, the black kevlar low-frequency drivers provide a smooth, punchy bass response tailored for music production and recording.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Latency free wired connection - engineered",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u-SRwk20L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM3QYF5W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM3QYF5W",
     "description": "The Urmust offers the most adjustment and a stated load rating: 2.42 lb, for devices from 4.7 to 15.6 inches, with adjustable joints tightened by an included wrench and clips to route the charging cable.\n\nIt was slightly above $30 at the time of writing. Urmust describes a base designed for stability with heavier devices.",
     "specs": [
       "Device size: 4.7–15.6\"",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WK12ieOqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09P87NBYS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09P87NBYS",
     "description": "The UGREEN uses two support rods rather than one, a design intended to reduce wobble, with silicone padding to protect the device and rubber feet to stop sliding. It fits 4- to 13-inch devices and folds for storage.\n\nIt doesn't state a load rating, and 13 inches is its upper limit.",
     "specs": [
       "Device size: 4–13\"",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jEUEKrCYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14FMS59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14FMS59",
     "description": "The Bimo covers the largest devices here, up to 16 inches, with a stated 1kg (2.2 lb) load rating, which makes it suitable for many portable monitors as well as tablets. It rotates 360 degrees.\n\nA full-coverage non-slip foam base helps it stay put, and it folds as one piece. Check your monitor's weight against the rating.",
     "specs": [
       "Device size: 4–16\"",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HylQmnnbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZXLZX8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZXLZX8V",
     "description": "This slim stand uses 8 fixed tilt slots rather than a continuous hinge, so each angle locks in place, and it supports portrait or landscape orientation. It fits 7- to 13-inch devices, has silicone grips and folds flat.\n\nIt was the lowest-priced stand here at the time of writing, and it doesn't state a load rating.",
     "specs": [
       "Device size: 7–13\"",

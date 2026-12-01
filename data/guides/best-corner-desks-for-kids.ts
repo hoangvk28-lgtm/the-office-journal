@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A3q0YLcML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ8SSP2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ8SSP2Q",
     "description": "Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves is the strongest all-around choice here. The computer desk includes a built-in power strip with 3 power outlets & 2 USB charging ports for your computer, monitor, gaming gear, pad, phone and other electronic devices. A detailed instruction manual and tool are provided, no other tools required, quick and easy to assemble, about 20 minutes.\n\nAgainst UTEX Wooden Kids Corner Desk and Chair Set with Hutch for Ages 3-8, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Safety multifunctional power strip",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41csAMildEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092D6XVDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092D6XVDN",
     "description": "UTEX Wooden Kids Corner Desk and Chair Set with Hutch for Ages 3-8 is the premium option here, positioned above the rest on price. Utex kids study desk is made of safe and high quality engineered wood for sturdiness and stability. The kids corner desk set comes with a multi-functional storage cabinet, which can place books, stationery, toys and other items, providing ample space for children's study.\n\nLufeiya White L Shaped Computer Desk with Drawers & Storage Shelves is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Quality children's desks and chairs",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VXwmbKc1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KV8WX5Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KV8WX5Z",
     "description": "Tangkula White Corner Desk is a strong alternative worth comparing directly against the top pick. Featuring the special corner design, the computer desk can make full use of the limited space through perfectly fitting in wall corners. Spacious tabletop is capable of accommodating your laptop, notebooks, lamp, etc.\n\nWeighing this against Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves, with detailed manual, the whole assembling process is relatively easy and effortless ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Triangle corner design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51g0Zt6YRCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVF6ZXQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVF6ZXQQ",
     "description": "GarveeHome Kids Desk and Chair Set with Bookshelf is a strong alternative worth comparing directly against the top pick. Our desk set features generous storage options, including storage shelf, a cork board and pen holder.\n\nHeld up against Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves, both cover the basics equally well, what actually separates them is our study table and chair set is an excellent birthday or learning gift for young children.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "well suited size and weight capacity",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tccm3OfiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9FCHGGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9FCHGGW",
     "description": "DLisiting Pink L Shaped Desk with Drawers and Shelves is a strong alternative worth comparing directly against the top pick. The computer desk includes a built-in power strip with 3 power outlets and 2 USB charging ports for your computer, monitor, gaming gear, pad, phone and other electronic devices. Equipped with reinforced steel brackets and adjustable leg pads for enhanced stability and a level desktop.\n\nSet next to Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Sturdy construction",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31tEzJgEoeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFMMGHC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFMMGHC1",
     "description": "VENNQD Corner Desk with Drawers Shelves for Small Space 90 Degrees Triangle is a strong alternative worth comparing directly against the top pick. This corner computer desk features a 90° triangular design to maximize unused corner space. Equipped with 2 ac outlets and 2 USB ports, this computer desk with shelves can easily charge your phones, gaming gear, printers and other office devices to avoid cluttered wires.\n\nHeld up against Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves, both cover the basics equally well, what actually separates them is the wood used for the desktop and drawers is fsc certified.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Corner triangle desk for small spaces",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ea7fRyDhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVLD1MYL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVLD1MYL",
     "description": "7 Inch Small Gaming Desk Table with LED Lights & Power Outlets is the best-value option in this roundup, priced lowest without a real capability gap. 6ft power cord, making it easy to charge your PC, monitor, phone, or gaming gear. Enjoy a customized setup with the built-in RGB LED strip featuring 7 color options and 20 dynamic modes.\n\nAgainst Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Built-in power strip",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ANSnxTVBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCM6LBT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCM6LBT5",
     "description": "Garvee Kids Corner Desk is a strong alternative worth comparing directly against the top pick. This l-shaped kids study desk & chair set fits ages 3-10. The corner children's desk & chair includes a shelf, cork board, and pen holders.\n\nThis kids study table & chair set is a well suited birthday or school gift, which is the main thing that distinguishes this pick from Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "well suited size & strong",

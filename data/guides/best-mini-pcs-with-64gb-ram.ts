@@ -149,7 +149,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/312DTHCV2TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWSLBS9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWSLBS9B",
     "description": "A genuine 64GB DDR5 RAM configuration paired with an 8-core, 16-thread Ryzen 7 H255 processor, appropriate for buyers running virtualization, multiple VMs, or heavy professional multitasking.\n\nGenuine 64GB DDR5 RAM for demanding virtualization and multitasking.\n\nOn the other side, Verify sustained-load thermal performance for continuous demanding workloads.",
     "specs": [
       "AMD Ryzen 7 H255, 8C/16T",

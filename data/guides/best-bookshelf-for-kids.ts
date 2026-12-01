@@ -49,7 +49,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "37,871",
     imageUrl: "https://m.media-amazon.com/images/I/41aYmEEowHL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B07Q55HRS1?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B07Q55HRS1",
     description:
       "Four deep nylon fabric pockets hold books front-facing rather than spine-out, so young kids can spot the cover art and pick titles on their own well before they're reading independently. 6 lbs total make it easy to place freestanding in a nursery or playroom without tipping risk, and the low price makes it an easy first bookshelf.",
     specs: [
@@ -81,7 +81,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "1,287",
     imageUrl: "https://m.media-amazon.com/images/I/41+YDH8eH2L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B09Y2C6H9J?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B09Y2C6H9J",
     description:
       "This larger Humble Crew scales the same front-facing formula up to 6 tiers, offering 25% more storage than the standard 4-tier size for families with a growing book collection. The same deep fabric pockets and rounded corners carry over, so it's still built with young kids specifically in mind.\n\nAt 30 inches tall, it's noticeably taller than the standard size while remaining stable and freestanding, making it a solid step-up pick once a child outgrows the smaller unit's capacity.\n\n25% more storage than the standard Humble Crew size.",
     specs: [
@@ -113,7 +113,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "1,406",
     imageUrl: "https://m.media-amazon.com/images/I/41diOWdL1NL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CTMQ4D79?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CTMQ4D79",
     description:
       "The 3 Sprouts stands out as the most eco-friendly pick in this list, with fabric pockets made from roughly 8 recycled plastic bottles per unit, a genuine sustainability claim rather than a marketing footnote. It holds up to 35 books across 4 tiers in a soft Nordic-inspired Gingham Beige finish that suits a modern nursery.\n\n5 lbs total, it's a sturdier, heavier build than the lightest picks in this list, giving it a more substantial, furniture-like feel while still being sized specifically for young kids.",
     specs: [
@@ -145,7 +145,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "1,903",
     imageUrl: "https://m.media-amazon.com/images/I/41rGUFkFEvL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B08341B631?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B08341B631",
     description:
       "The UTEX is built from FSC-certified engineered wood, a sustainable sourcing standard, and pairs it with soft cotton sling pockets across 4 tiers for front-facing book display. 65 lbs, it's the lightest freestanding pick in this list, easy for a parent to reposition without much effort.\n\nRounded corners keep it safe around active kids, and its compact 12-inch depth makes it an easy fit in smaller bedrooms or playrooms where floor space is limited.",
     specs: [
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "210",
     imageUrl: "https://m.media-amazon.com/images/I/41CYNPWIqZL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0D2D1CW6W?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0D2D1CW6W",
     description:
       "The EXPERLAM is the only pick in this list built from solid pine wood rather than MDF or melamine, finished with a paint-free process that avoids the formaldehyde concerns some parents have with painted or laminated furniture. Two cotton canvas drawers add hidden storage for smaller items alongside the open front-facing tiers.\n\nEvery corner is hand-polished and rounded for safety, and the natural wood grain gives it a more organic, furniture-grade look than the fabric-and-engineered-wood picks elsewhere in this list.",
     specs: [
@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "319",
     imageUrl: "https://m.media-amazon.com/images/I/516kh10CA7L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0F62FD79Y?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0F62FD79Y",
     description:
       "The SpaceAid follows genuine Montessori principles with a scalloped shelf design and deliberately low overall height, letting a toddler see and reach every book on their own without needing an adult to lift them up. Solid wood construction gives it a sturdy, natural feel that suits a playroom or classroom setting.\n\n6 inches tall, it's low enough for independent use by young toddlers while still holding a meaningful book collection across 3 tiers of front-facing display.",
     specs: [
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "1,121",
     imageUrl: "https://m.media-amazon.com/images/I/512d7V1js5L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DZXL2QTQ?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DZXL2QTQ",
     description:
       "This SpaceAid combines book storage with 12 bins, 4 large and 8 small, giving it the most total storage capacity in this list for combined books and toys in one unit. Solid pine wood construction backs a front-extended base specifically designed to help prevent tipping, a meaningful safety feature on a piece this wide.\n\n3 inches wide it's the widest pick here, functioning as a full playroom organizer rather than a bookshelf alone.\n\n12 bins total for organized sorting. 3\", needs more wall space.",
     specs: [
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     rating: "4.4",
     reviews: "228",
     imageUrl: "https://m.media-amazon.com/images/I/416Ts2QVKNL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0G6LC4C9T?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0G6LC4C9T",
     description:
       "The COZPAW's standout feature is a movable drawer on 360-degree wheels, letting a child roll toy or book storage exactly where they're playing rather than walking back and forth to a fixed shelf. It combines 3 tiers of open display with 5 sling pockets, mixing three different storage styles into one oak-finished unit.\n\nBuilt from MDF and rated for 65 lbs total, with rounded edges throughout, it's a versatile pick for a playroom where flexibility matters as much as raw capacity.",
     specs: [

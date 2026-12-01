@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 503 Amazon ratings",
     "reviews": "503 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41TvmvIlxoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFW9D66S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFW9D66S",
     "description": "The OffiGo is the full-desk pick for buyers who want a wraparound surface: a 55-inch U-shaped electric standing desk with a keyboard tray confirmed in the listing.\n\nThe U shape keeps monitors, documents and accessories within reach around you, and the tray sits below the main desktop for a lower typing position. It is well rated for its category.\n\nThe listing does not specify the tray's tilt or weight rating, and the U shape needs more floor space than a rectangular desk.",
     "specs": [
       "Type: electric standing desk",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 10,101 Amazon ratings",
     "reviews": "10,101 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Nha7Yua3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0784HWPN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0784HWPN6",
     "description": "The VIVO V Series is a 36-inch tabletop converter designed around dual monitors and a laptop, and its listing does not confirm a keyboard tray. It is included as a reference point because it is widely reviewed, not as a tray recommendation.\n\nIt uses a quick sit-to-stand mechanism and sits on an existing desk.\n\nIf you need a tray, the VIVO K Series costs less and confirms a wide tray in its listing.",
     "specs": [
       "Type: tabletop converter",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 15,560 Amazon ratings",
     "reviews": "15,560 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "The VIVO K Series is the converter we would start with: a 32-inch tabletop unit with a wide keyboard tray confirmed in its listing, for about $140 at the time of writing.\n\nThe upper deck takes dual monitors or a laptop, the tray sits below for typing, and it is the most widely reviewed product here.\n\nThe tilt angle is not stated, the tray layout is designed around a right-hand mouse, and a converter's tray reduces the depth available on top.",
     "specs": [
       "Type: tabletop converter",
@@ -128,7 +128,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 598 Amazon ratings",
     "reviews": "598 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41daFWT9JPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNH9SQT7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNH9SQT7",
     "description": "This 42-inch VIVO converter's model number includes \"KB\", but its title and description describe a dual monitor stand and desk riser without stating a keyboard tray. We treat the tray as unconfirmed until verified with the seller or current photos.\n\nIts documented strength is the dual monitor stand, listed for screens from 13 to 30 inches, on a converter that sits on an existing desk.\n\nIt is the most expensive converter here at the time of writing. If you need a confirmed tray, the VIVO K Series or SANODESK are clearer choices.",
     "specs": [
       "Type: tabletop converter",
@@ -157,7 +157,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 280 Amazon ratings",
     "reviews": "280 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Vqj+7wfmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBQFGY9S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBQFGY9S",
     "description": "The ErGear is the lower-cost full desk: a 44 x 24-inch electric standing desk with a keyboard tray confirmed in its listing.\n\nBecause the tray is part of a dedicated desk, the whole setup rises and falls together, rather than a converter stacked on another desk.\n\nA 24-inch depth is moderate, and a tray reduces the legroom and usable depth further, so check the space you need for monitors. Tilt is not stated.",
     "specs": [
       "Type: electric standing desk",
@@ -187,7 +187,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 737 Amazon ratings",
     "reviews": "737 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41pe4BGTQxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CR1CM8JK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CR1CM8JK",
     "description": "The AODK is the pick if you want storage built in: a 55-inch standing desk with drawers and a keyboard tray, both confirmed in the listing.\n\nThe wider top suits a dedicated home office, and the rustic brown finish may suit a room where a plain white or black desk would look out of place.\n\nCheck that the drawers and the tray do not get in each other's way, or in the way of your knees, at your sitting position. Tilt is not stated.",
     "specs": [
       "Type: standing desk",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 54 Amazon ratings",
     "reviews": "54 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41IHCTuRt6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H4X11C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H4X11C",
     "description": "The SANODESK is the converter to choose for more tray room: its listing confirms a large keyboard tray, which should leave space for a keyboard and a mouse.\n\nIt is a 42-inch electric converter with room for dual monitors or a laptop on the upper deck.\n\nIt has fewer buyer reviews than the VIVO converters, and the tilt angle is not stated.",
     "specs": [
       "Type: electric tabletop converter",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,078 Amazon ratings",
     "reviews": "1,078 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/411n64r8kAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCFZV2GP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCFZV2GP",
     "description": "The AX WABER is not a desk or converter but a clamp-on keyboard tray, and it is the low-cost choice if your standing desk already works and only lacks a tray.\n\nIt has a 27.3-inch slide-out platform, about 32.5 inches wide including the clamps, and an adjustable C-clamp mount described as extra sturdy.\n\nIt needs a desk edge the clamps can grip, and the listing does not give a weight rating, so avoid leaning heavily on the front edge until you know how it holds up.",
     "specs": [
       "Type: clamp-on keyboard tray",

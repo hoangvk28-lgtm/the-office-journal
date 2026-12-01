@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sj43gJV0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1Z2S6J6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1Z2S6J6",
     "description": "3 Pack Marble Retractable Badge Holder Set with Vertical ID Holder is our overall pick in this lineup. You will get 3 sets of retractable badge reels and holders with stylish and beautiful marbling to choose from.\n\nSet next to 2 Pack Badge Holders Retractable Badge Reel with Clear Acrylic ID Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Vertical id holder",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q7lP6SHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1JQX3RH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1JQX3RH",
     "description": "2 Pack Badge Holders Retractable Badge Reel with Clear Acrylic ID Holder is a strong alternative worth comparing directly against the top pick. You will receive 2 pcs retractable badge reels and 2 pcs hard plastic vertical id badge holder, which is reasonable combination of products for work. This id badge holder is made of high quality acrylic, that is a clear, sturdy material that protects the cards well from distortion and folding.\n\nSet next to 3 Pack Marble Retractable Badge Holder Set with Vertical ID Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "You will receive 2 pcs retractable badge reels and 2 pcs",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BCIi0etvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNZ64J4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNZ64J4T",
     "description": "8 Pack Retractable Nurse Badge Reels ID Badge Holders is a strong alternative worth comparing directly against the top pick. 8 Pack of cute retractable badge holders featuring cute badge reels retractable, well suited to nurse badge holder and medical assistant badge, enough quantity to meet your daily needs. Our nurse badge scroll is carefully crafted from acrylic and metal to ensure durability and longevity; the material is waterproof and does not tarnish over time.\n\nSet next to 3 Pack Marble Retractable Badge Holder Set with Vertical ID Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "What you will get",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410wjegE5PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ1XNTV2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ1XNTV2",
     "description": "Funny Turtle Nurse Badge Reel is a strong alternative worth comparing directly against the top pick. Introducing our delightful turtle badge reel, the purr-fect accessory to brighten up your workday! The badge reel is made of strong acrylic material overall with sturdy metal alligator clips.\n\n3 Pack Marble Retractable Badge Holder Set with Vertical ID Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Introducing our delightful turtle badge reel",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313+J3ftbcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D22SQHJ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D22SQHJ7",
     "description": "2 Pack Clear Plastic Horizontal Name Tag Badge ID Card Holders Clear ID Card is a low-cost pick that doesn't skip the essentials. You will receive 2 retractable badge holders and 2 retractable badge reels, which can meet your daily use. The badge holder adopts a retractable design, and the length can be easily adjusted to fit most id card sizes.\n\n3 Pack Marble Retractable Badge Holder Set with Vertical ID Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Packing list",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mJ3FXlmuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09P8GL2KZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09P8GL2KZ",
     "description": "Zonon 8 Pcs Nurse Badge Reel Retractable Felt Clip is the premium option here, positioned above the rest on price. The package comes with 8 pieces of badge reels, enough quantity to meet your daily use and replacement needs in life and work, and you can also share some with your family, friends and other people around you. These retractable badge reels are designed into 8 different shapes and patterns, including heart, brain, recording paper, pill and so on, which will be cute and charming.\n\n3 Pack Marble Retractable Badge Holder Set with Vertical ID Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Package quantity",

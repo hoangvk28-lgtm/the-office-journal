@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mUaqdWrhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H",
     "description": "Meta Quest 3S 128GB is the top pick in this comparison. Get our best gorilla tag bundle yet with this amazon exclusive deal. Enjoy lightning-fast load times and next-gen graphics for smooth gaming powered by the snapdragon xr2 gen 2 processor.\n\nThe gap between this and Meta Quest 3 512GB isn't in the essentials, it shows up in charge less, play longer and stay in the action with an improved battery that keeps up.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is a strong alternative worth comparing directly against the top pick. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display. Blend virtual objects with your physical space and experience two worlds at once in your vr headset.\n\nSide by side with Meta Quest 3S 128GB, the real difference worth noting is upgrade your vr game system with 8gb of ram.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kGuOz+jCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDRLX7V4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDRLX7V4",
     "description": "HTC Vive Focus Vision, Mixed Reality and PC VR Headset + Controllers is a strong alternative worth comparing directly against the top pick. The vive focus series offers standalone and PC vr experiences. Immerse yourself in low-latency viveport and steamvr gameplay.\n\nConnect in vrchat like never before, which is the main thing that distinguishes this pick from Meta Quest 3S 128GB.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "All-in-one vr solution",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pVrzPmbYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RQMTSPF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RQMTSPF",
     "description": "HTC Vive Pro Eye Virtual Reality System is a strong alternative worth comparing directly against the top pick. Consistent, accurate eye movement tracking and analysis for creative and commercial purposes. Uncover actionable insights about your users experience in vr using heatmapping, gaze tracking, and other interactions.\n\nWeighing this against Meta Quest 3S 128GB, optimize graphic fidelity in the user's line of sight reducing rendering workloads on gpus ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Consistent, accurate eye movement tracking and analysis for creative and commercial purposes",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vp1nAOTGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1SLN8PV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1SLN8PV",
     "description": "Pimax Crystal Super VR Headset is the priciest pick in this lineup. Unmatched visual acuity with 50 ppd: aspherical lenses deliver 50 pixels per degree, eliminating the screen-door effect for true edge-to-edge sharpness. 3840X3840 per eye with local dimming.\n\nAgainst Meta Quest 3S 128GB, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Unmatched visual acuity with 50 ppd",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/216WKbDsFSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Z7KGTVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Z7KGTVW",
     "description": "Meta Quest Pro is a strong alternative worth comparing directly against the top pick. Meta quest pro unlocks new perspectives in work, creativity, and collaboration. Multitask with ease with multiple resizable screens so you can organize tasks, work on new ideas or message with your friends.\n\nShare your true emotions and reactions with real time natural avatar expressions, a detail worth checking closely before choosing between this and Meta Quest 3S 128GB.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Meta quest pro unlocks new perspectives in work",

@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "445",
     "imageUrl": "https://m.media-amazon.com/images/I/51hNSrABnLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07558BB7B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07558BB7B",
     "description": "61 inches so you can verify against your specific desktop monitor.\n\n3 inch, avoiding a common mix-up. On price, it comes in below TomDetm 17 Inch Monitor Privacy Screen, which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "17 inch desktop, 13.31 x 10.61 inch active area",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "121",
     "imageUrl": "https://m.media-amazon.com/images/I/31754VJzSvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1BN9QN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1BN9QN6",
     "description": "The highest rating among confirmed 17 inch desktop options, bundling anti-glare and blue-light filtering alongside privacy.\n\nOn the other side, Notably higher price than the other 17 inch desktop option.",
     "specs": [
       "17 inch desktop",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51YBSixEyCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SNNT8JD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SNNT8JD",
     "description": "On the other side, Does not fit a 17 inch desktop monitor, laptop-only sizing.",
     "specs": [
       "17.3 inch laptop, 16:9 aspect ratio",

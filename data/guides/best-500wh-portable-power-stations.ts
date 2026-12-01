@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hnRsSVogL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9H8W8HP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9H8W8HP",
     "description": "48Wh (140,400mAh) station delivers 500W pure sine wave output to phones, laptops, tablets, MacBooks, TVs, projectors, small blenders, car refrigerators, drones, and CPAP machines rated under 500W, silent and fume-free. 0, a 60W USB-C PD, dual DC ports, a car port, and a wireless charger.\n\n5x faster than a universal USB-C charger. A built-in BMS protects against temperature, overvoltage, overcurrent, and short circuits, with the pure sine wave AC inverter better protecting sensitive devices. Three recharge methods (100W/200W solar panel not included in 6-9 hours, car charger in 7-8 hours, or wall outlet in 6-7 hours) give real flexibility, with a specific note to recharge at least every three months when idle.",
     "specs": [
       "519.48Wh, 500W, 10 simultaneous devices",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n6Q7kLTcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGGR925V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGGR925V",
     "description": "A distinct retro oil-can silhouette sets this apart visually, inspired by classic gas cans, while delivering a real 500W continuous power (1000W surge) pure sine wave inverter that safely charges laptops and CPAP machines. The 512Wh Grade-A LiFePO4 battery documents a 10-year lifespan with over 3500 charge cycles.\n\nA fast 1-hour 0-80% recharge via 500W AC wall outlet beats many rivals at this capacity, and a 200W solar panel option reaches full charge in 8-9 hours.",
     "specs": [
       "512Wh, 500W (1000W surge), 13.2 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413JL-PoS+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBVJFZBW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBVJFZBW",
     "description": "This shares the identical 512Wh Grade-A LiFePO4 battery, 500W continuous power (1000W surge), and distinctive retro oil-can silhouette as ANTPO's other 500W listing, safely charging laptops and CPAP machines through a pure sine wave inverter. The battery documents a 10-year lifespan with over 3500 charge cycles and built-in BMS temperature, short-circuit, and over-voltage protection.\n\nA fast 1-hour 0-80% recharge via 500W AC wall outlet, or 8-9 hours via a 200W solar panel, keeps the unit trip-ready.",
     "specs": [
       "512Wh, 500W (1000W surge), 13.2 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YTEqBbTsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC",
     "description": "4 lbs, this is built for grab-and-go storm prep, delivering a full 600W continuous output, twice the typical output for entry-level stations this size, with Power Lifting Mode pushing to 1500W for serious loads.\n\nEight charging modes include 380W fast wall charging (0-80% in 45 minutes, full in 70 minutes battery-safe), plus solar and car charging options. The 10ms ultra-fast UPS switch protects CPAP machines, laptops, and routers specifically during winter storms and blackouts.",
     "specs": [
       "288Wh, 600W (1500W Power Lifting)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Ey75o-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6",
     "description": "5 lbs, this is documented 17% lighter than the industry average for its class, with an integrated handle built for long hikes. Six devices connect at once across 2 AC outlets, a 100W USB-C PD port, 2 USB-A ports, and a 120W car port, with 300W rated output and 600W peak surge.\n\nPremium LiFePO4 chemistry delivers over 4000 charge cycles before dropping to 70% capacity, a documented 11-plus year service life. 5 hours, flexible for different outdoor setups.",
     "specs": [
       "292Wh, 300W (600W surge), 7.5 lbs",

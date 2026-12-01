@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+D1tNXreL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F",
     "description": "8 lbs with a foldable handle it stays liftable for camping trips.\n\nThe LFP battery retains over 70% capacity after 4000 cycles, a documented decade-plus lifespan. Three pure sine wave AC ports, two USB-C, one USB-A, and a DC car port cover most devices at once, and the app's 30dB quiet overnight mode is a genuine option for light sleepers.",
     "specs": [
       "1070Wh, 1500W AC, 3000W surge",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LPWKTY8CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L",
     "description": "HyperFlash tech delivers a genuine 49-minute full recharge at 1600W once enabled in the Anker app, and 2000W output across 10 ports covers most home and RV backup scenarios. At 14% smaller and 11% lighter than similar models, it's a real improvement in portability for the capacity class.\n\nThe battery retains at least 80% capacity after 4000 cycles for a documented 10-year lifespan. Under-10ms UPS switchover keeps CPAP machines and laptops running through outages, and TOU mode via the app helps avoid peak utility charges for remote work setups.",
     "specs": [
       "1024Wh, 2000W output, 10 ports",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RMFsLYB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG",
     "description": "1800W rated output (2700W with Power Lifting) covers 90% of everyday appliances across 11 ports, and 1200W TurboBoost AC charging or up to 1000W solar input delivers a documented 70-minute full recharge, the fastest solar charge rate BLUETTI states for this capacity class.\n\nSilent mode runs at just 30dB, 50% quieter than typical 1kWh stations, suited to overnight camping or indoor use. At only 25 lbs in a compact 17L design with a hidden one-handed handle, it's built for effortless portability, and the LiFePO4 cells offer over 4000 cycles to 80% for a documented 10-year lifespan.",
     "specs": [
       "1024Wh, 1800W (2700W Power Lifting)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Mdcn81faL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5C89QKZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5C89QKZ",
     "description": "UltraFast recharging hits 80% in a documented 43 minutes and full charge in under an hour, useful for last-minute outage prep. SurgePad technology delivers a real 2400W output through 11 ports, covering a stated 99% of appliances for RV and outdoor camping use.\n\nAt 15% smaller than comparable 1kWh units, real-time power tracking through the Anker app lets you customize charging speeds on the fly.",
     "specs": [
       "1056Wh, 1800W (2400W SurgePad)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31F8BqUk3HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5",
     "description": "X-Boost technology pushes rated 1800W output to a documented 3600W surge, expandable to 2600W continuous with X-Boost for heavier loads like refrigerators and microwaves. X-Stream AC charging hits 0-80% in a genuine 45 minutes.\n\nUnder-10ms UPS switchover protects PCs and medical devices from data loss during outages, and LiFePO4 cells rated for 10+ years pair with EV-grade CTC design for durability. 5 hours, and the EcoFlow app adds Storm Alert and Self-Powered Mode for proactive outage prep.",
     "specs": [
       "1024Wh, 1800W (3600W X-Boost surge)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jpH1mooIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCJV9LTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCJV9LTB",
     "description": "HyperWatt tech delivers a genuine 2600W continuous output with an industry-leading 3900W in power lifting mode, running high-demand appliances like hair dryers and coffee makers across 9 devices at once. Standby consumption is documented at just 10W, three times lower than similar stations, translating to real longer runtimes under identical loads.\n\nThe CNAS-certified automotive-grade LiFePO4 battery passed 33 testing standards for a documented 17-year lifespan, over 6000 cycles. Three smart charging modes (Turbo/Standard/Silent) via the app let you trade speed for noise, with Turbo hitting 0-80% in 1 hour and Silent running at just 16-30dB.",
     "specs": [
       "2073.6Wh, 2600W (3900W power lifting)",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-aYRSzjEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFG2WDQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFG2WDQH",
     "description": "5 lbs, this is documented as 41% lighter and 34% smaller than typical 2kWh LiFePO4 stations, using EV-grade CTB technology for a more compact, secure structure. Three AC ports total 2200W output, and USB-C PD 100W enables fast device charging without a separate adapter.\n\nAC Fast Charging hits 0-80% in 66 minutes, or 102 minutes to full via Emergency Super Charging in the app, while Silent Charging Mode completes a full charge in 5 hours at under 30dB for uninterrupted sleep. UL1778-certified 20ms UPS switching keeps essentials running through storms, and the LFP battery is rated for a genuine 10-year lifespan.",
     "specs": [
       "2042Wh, 2200W AC, 39.5 lbs",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Ey75o-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6",
     "description": "5 lbs, this is documented 17% lighter than the industry average for its class, with an integrated handle built for long hikes. Six devices connect at once across 2 AC outlets, a 100W USB-C PD port, 2 USB-A ports, and a 120W car port, with 300W rated output and 600W peak surge.\n\nPremium LiFePO4 chemistry delivers over 4000 charge cycles before dropping to 70% capacity, a documented 11-plus year service life. 5 hours, flexible for different outdoor setups.",
     "specs": [
       "292Wh, 300W (600W surge), 7.5 lbs",

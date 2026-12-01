@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412GOWawq7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2",
     "description": "KNAON Shipping Thermal Label Printer is the strongest all-around choice here. Knaon y41bt bluetooth shipping label printer enables wireless printing. This printer ensures seamless USB connectivity with macos, windows (7 and above), chromeos, and linux.\n\nSet next to Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Bluetooth wireless connection",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516JTpeV2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7",
     "description": "Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business is a strong alternative worth comparing directly against the top pick. The nulltonex shipping label printer uses direct thermal technology, eliminating the need for ink or toner and reducing maintenance and replacement costs. Connect seamlessly to your phone, laptop or PC via bluetooth or USB.\n\nKNAON Shipping Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High‐quality, energy‐efficient thermal printing",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nSet next to KNAON Shipping Thermal Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+ONy0DNTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5",
     "description": "Rollo USB Shipping Label Printer is the premium option here, positioned above the rest on price. Our complimentary shipping app provides a streamlined and cost saving way to mail packages; connect any ecommerce platform and gain access to exclusive shipping rates without needing another shipping platform.\n\nAgainst KNAON Shipping Thermal Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Rollo printer",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FPHmqZLIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888",
     "description": "Nelko Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Download the \"nelko\"app to print via bluetooth on your nelko bluetooth thermal label printer for ios and android. For windows (7 and later), mac os, chrome os, you can connect the desktop label printer via USB cable.\n\nAgainst KNAON Shipping Thermal Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Go wireless by bluetooth",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZuCzq4JxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTYD7H28?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTYD7H28",
     "description": "Phomemo Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Phomemo bluetooth shipping label printer supports wireless printing through bluetooth connection. For PC, windows, mac os, chrome os, and linux systems.\n\nPhone and tablet start print - step 1: download the app 'labelife', a detail worth checking closely before choosing between this and KNAON Shipping Thermal Label Printer.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print via USB cable",

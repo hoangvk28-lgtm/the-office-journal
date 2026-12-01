@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419+0GDCpnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6H8LBSK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6H8LBSK",
     "description": "2 Pack- Stackable Paper Letter Tray is the strongest all-around choice here. Contains 2pcs 1 tier tray, stake any layer together in a second, great for holding letter/a4 size paper, folders, stationary, desk accessories tray. Crystal-like transparent material, high-end atmosphere, showing corporate style, transparent tray allows you to quickly find stored items, very delicate and beautiful.\n\nBLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Acrylic countertop organizers tray",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tr-lF1toL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN",
     "description": "BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays is a strong alternative worth comparing directly against the top pick. Designed as functional stackable file trays, this set of two keeps letters, paperwork, and documents neatly sorted while maximizing vertical space on desks, tables, or shelves. Crafted from sturdy metal mesh, these trays provide long-lasting support for daily document handling while maintaining airflow and visibility for efficient desk organization.\n\n2 Pack- Stackable Paper Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Designed as functional stackable file trays",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MPrCfNUrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH7LT32P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH7LT32P",
     "description": "Mind Reader Gold Geometric Paper Tray is a strong alternative worth comparing directly against the top pick. Open-ended geometric structure adds modern sophistication to any office, desk, or workspace decor. Neatly stores papers, folders, bills, and notebooks within easy reach to keep your workspace clutter-free.\n\nWeighing this against 2 Pack- Stackable Paper Letter Tray, pairs seamlessly with other mind reader geometric styles for a unified and stylish desk setup ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Contemporary design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cgJskgm6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083P3NHQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083P3NHQY",
     "description": "KIRIGEN Wooden Letter Tray is a strong alternative worth comparing directly against the top pick. Made from lightweight paulownia wood with visible grain and an oil finish, this single-tier letter tray adds a warm wood look to desks, counters, printer stands, reception areas, and home office spaces.\n\nAgainst 2 Pack- Stackable Paper Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Wooden design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OKpY1NQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG85FZMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG85FZMK",
     "description": "RHCSZ PU Leather Letter Tray is a strong alternative worth comparing directly against the top pick. The document tray is made of high-quality artificial faux leather and lined with high-quality flannel, internal structure is mdf, sturdy and anti-slip, easy to care.\n\n2 Pack- Stackable Paper Letter Tray lands in a similar spot overall, but the deciding factor between the two is focus on solid leather office furniture and home organizer for 20 years.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Suitable size",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41f3SCdOzdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQJ8JJB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQJ8JJB9",
     "description": "Mind Reader Metal Letter Size Paper Tray is a strong alternative worth comparing directly against the top pick. 5\" x 11\" documents, folders, notebooks, and mail for everyday organization. Ideal for keeping paperwork, planners, sticky notes, and office essentials neatly contained.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Letter size paper tray",

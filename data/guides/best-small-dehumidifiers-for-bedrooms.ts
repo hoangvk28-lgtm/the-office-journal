@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417Ro6HlE5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM",
     "description": "BEDRED Dehumidifier is the top pick in this comparison. Semiconductor dehumidifiers use thermoelectric cooling to remove moisture from the air. Our home dehumidifier features intelligent auto-shutoff, automatically powering down when the water tank is full.\n\nOur dehumidifier features a captivating 7-color ambient light, allowing you to bathe your room in a spectrum of soothing hues, a detail worth checking closely before choosing between this and TABYIK 35 OZ Dehumidifier for Bedroom RV.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Semiconductor dehumidifiers use thermoelectric cooling to remove moisture",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Lz3PLVm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TSZTMZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TSZTMZ2",
     "description": "TABYIK 35 OZ Dehumidifier for Bedroom RV is a strong alternative worth comparing directly against the top pick. Still annoyed about the muggy weather? There is a separate light button, which can emit 7-color romantic atmosphere lights for you, and the ultra-quiet operation (28db) creates a comfortable and peaceful environment for your bedroom and office.\n\nBEDRED Dehumidifier lands in a similar spot overall, but the deciding factor between the two is when the water tank is 700~800ml full, dehumidifiers will auto shut off work, and the light will flash red to inform you.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "High efficient dehumidifiers for home",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412SvBqPdfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJQKQYWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJQKQYWS",
     "description": "ToLife Dehumidifier is a strong alternative worth comparing directly against the top pick. Dehumidifier utilize semi conductor condensation technology, ensuring quiet operation while effectively extracting moisture from the air. The dehumidifiers for home offers a powerful mode that efficiently reduces humidity, allowing for quick and effective moisture elimination.\n\nBEDRED Dehumidifier lands in a similar spot overall, but the deciding factor between the two is this dehumidifier comes in 7 different colors that are constantly changing.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Upgrade high efficient dehumidification",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41diTLc5Z2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62JT6S6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62JT6S6",
     "description": "3L) Small Dehumidifier for Home Auto-Off Quiet Portable is a strong alternative worth comparing directly against the top pick. 8oz (349ml) of water in 24 hours. 3 dehumidification modes: this dehumidifier has 3 working modesmeet to meet all your needs (sleep mode, normal mode, and performance mode).\n\nBEDRED Dehumidifier lands in a similar spot overall, but the deciding factor between the two is when the water tank is 44oz (1300ml) full, the dehumidifier will automatically stop working and flash red light to remind you, ensuring safe and worry-free use even when you're away.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "3 dehumidification modes",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nmh1gasmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2D6YRJ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2D6YRJ5",
     "description": "NineSky Dehumidifiers for Home is the priciest pick in this lineup. Adopting next-generation semiconductor cooling technology, efficient moisture removal while maintaining ultra-low noise operation. Our dehumidifiers for home is equipped with an intelligent auto-shutoff feature, immediately cutting off power when the water tank is full or not properly installed.\n\nRemove humidity, say goodbye to dampness: this dehumidifier for basement quickly removes moisture, absorbing up to 34 oz per day (tested at 86°f, 80% RH) and effectively effectively improving air quality, a detail worth checking closely before choosing between this and BEDRED Dehumidifier.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Quiet & high-efficiency dehumidifier",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cuV9TSN2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H93PBXNB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H93PBXNB",
     "description": "Ft) Quiet is a strong alternative worth comparing directly against the top pick. Psos dehumidifier utilize dual semiconductor condensation technology, ensuring quiet operation while effectively extracting moisture from the air. Our dehumidifier features intelligent auto-shutoff, automatically powering down when the water tank is full.\n\n, making it ideal for living room, bedroom, bathroom, basement, and rv, a detail worth checking closely before choosing between this and BEDRED Dehumidifier.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Upgrade high efficient home dehumidifier",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419stVZmTiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWKNV85N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWKNV85N",
     "description": "Small Dehumidifier for Home 44OZ Quiet with Auto Off & Defrost 5 Timers 3 modes is a strong alternative worth comparing directly against the top pick. Designed for lasting home use, our bathroom dehumidifier works gently and steadily to maintain a balanced humidity level. Our small room dehumidifier automatically stops and alerts you with a flashing red light when the tank is full, giving you peace of mind when you're not home.\n\n5 timer settings and 3 working modes: choose from 24h/48h/72h/96h automatic shut-off timers or continuous operation, which is the main thing that distinguishes this pick from BEDRED Dehumidifier.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Designed for lasting home use, our bathroom dehumidifier works",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TYXMu0duL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSJFFW67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSJFFW67",
     "description": "50OZ Dehumidifier is the most affordable pick here that still clears the capability floor for this category. Features a separate light button that emits 7-color romantic atmosphere lights, and ultra-quiet operation at 30db creates a comfortable and peaceful environment for your bedroom and office. Equipped with 1500ml (50oz) large transparent tank that allows you to see the water collection volume in real-time, and features a groove design at the bottom for easy removal, water pouring and cleaning.\n\nSide by side with BEDRED Dehumidifier, the real difference worth noting is when the water tank reaches 1300ml-1500ml capacity, the dehumidifier automatically shuts off and the light flashes red to inform you, providing safe and convenient operation even when you are not at home.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "High efficient dehumidification for home",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Pb1fcUXbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV",
     "description": "A monochrome laser brings the lowest cost per page of any technology for high-volume black-and-white output, and the DCP-L2640DW pairs that with automatic duplex printing, copy, and scan in a compact footprint. Toner doesn't dry out between print runs the way inkjet ink can, a real advantage for sustained daily use.\n\nAs volume climbs, expect routine maintenance beyond toner, the paper path and pickup rollers wear over tens of thousands of pages and eventually need replacement, a real cost to budget for alongside toner on a high-volume machine.",
     "specs": [
       "Monochrome laser engine",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/311SOXNvLIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFCYYZLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFCYYZLM",
     "description": "The HL-L3220CDW prints a rated 19 pages per minute with duplex support and a 250-sheet paper tray, sized for sustained office output rather than light home use. Wireless and mobile printing round out a straightforward feature set.\n\nColor laser toner costs more per page than mono laser, four toners instead of one, so this fits best when regular color documents, not just occasional color pages, are part of your actual volume rather than every print job.\n\nLarge 250-sheet tray reduces refill frequency.",
     "specs": [
       "Color laser engine",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41MuruhvCqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GPFHCYK7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GPFHCYK7",
     "description": "Worth flagging upfront, this is a standard cartridge-based inkjet, not a laser or ink-tank printer, so it doesn't match the duty cycle or cost-per-page profile of the other picks in this high-volume list. It does include an automatic document feeder and duplex printing, and HP markets it as best-for-home-office use with a 3-month Instant Ink trial.\n\nIt earns a spot here as the budget entry point for a household stepping up from occasional to moderate-high volume, but anyone printing consistently in the hundreds of pages a month should expect cartridge costs to add up faster than the laser or EcoTank picks in this list, and should plan to reassess after the Instant Ink trial ends.\n\nAutomatic document feeder and duplex printing included.",
     "specs": [
       "Cartridge-based color inkjet all-in-one",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41wQemMt6wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTN9ZGRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTN9ZGRS",
     "description": "Brother's INKvestment cartridges hold significantly more ink than standard cartridges, which narrows the cost-per-page gap with laser and ink-tank printers while keeping inkjet color quality. 7-inch color touchscreen, support a busier daily workflow.\n\nIt still doesn't match a mono laser or EcoTank on cost per page at true high volume, but it's a reasonable middle ground for an office that wants better color output than laser can provide alongside high-capacity ink.",
     "specs": [
       "High-capacity INKvestment cartridges",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31d5wmSRcAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP3LJ74G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP3LJ74G",
     "description": "Rated at 35 pages per minute with a 3-year limited warranty, the MF753Cdw II is built for a high-volume office rather than home use, with an automatic document feeder, fax, copier, and scanner all included. This is the fastest and most office-grade printer in this list.\n\nAt this price and duty cycle, treat it like the workhorse it is, printing consistently near its rated maximum accelerates wear on the fuser and drum, so following the recommended monthly volume range rather than the maximum duty cycle figure extends its working life.\n\nFull office feature set: fax, ADF, copy, scan.",
     "specs": [
       "Color laser engine, 35 ppm rated speed",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31JMZ0fsKTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC5KYF71?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC5KYF71",
     "description": "This is the strongest ink-tank pick in this list for genuine office volume.\n\nUnlike a laser printer, there's no toner or drum to think about, but the printhead is integrated into the printer body, so a nozzle check periodically, even during high-volume months, keeps print quality consistent.",
     "specs": [
       "Cartridge-free EcoTank refillable ink system",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31G4p897b8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09P45LR5T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09P45LR5T",
     "description": "The ET-4800 brings automatic document feeding, fax, and Ethernet to EcoTank's ink economics at a notably lower price than the ET-4950, a strong value pick for an office scaling up from occasional or moderate volume. Ethernet gives a more stable connection than wifi in busier office environments with more network interference.\n\nAt this price point it undercuts every other ink-tank or laser pick here, making it the best entry point into high-volume-friendly ink-tank printing before stepping up to a faster laser or the ET-4950.\n\nAutomatic document feeder and Ethernet included.",
     "specs": [
       "Cartridge-free EcoTank refillable ink system",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41xOh51IRUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BL466Y41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BL466Y41",
     "description": "The Smart Tank 5101 brings ink-tank economics to a smaller footprint and lower price than the Epson EcoTank picks in this list, with 2 years of ink included, a real cost cushion for an office scaling up its print volume. Print, scan, and copy cover the essentials.\n\n4GHz-only wireless is worth checking against your office router setup before buying.\n\n2 years of included ink supports sustained volume.",
     "specs": [
       "Refillable ink tank system with 2 years of ink included",

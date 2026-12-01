@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "12,138",
     "imageUrl": "https://m.media-amazon.com/images/I/41R0aNdrj4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CBRY92M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CBRY92M",
     "description": "The SHAREWIN is the sensible starting point for an everyday hardwood or engineered floor: a 36 x 47-inch clear PVC mat at the lowest price in this guide.\n\nThe frosted top is designed for grip under the chair and the smooth underside sits flat against the wood. SHAREWIN lists it as BPA-free. At 1.5mm it is thin, so it will flex more than the thicker mats further down.\n\nLike the other plain PVC mats, it is a practical budget choice rather than the most cautious one for a floor you want to protect long-term.",
     "specs": [
       "Size: 36 x 47\"",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "2,920",
     "imageUrl": "https://m.media-amazon.com/images/I/414FROmaZML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FCDNGYB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FCDNGYB",
     "description": "The Yecaye is a small step up from the SHAREWIN: at 1.7mm it is slightly thicker, and its rounded corners make it easier to roll on and off without catching an edge.\n\nYecaye states that the mat will not curl, bend or crack. Those are manufacturer claims; the extra thickness over the SHAREWIN is the concrete difference. It measures 36 x 48 inches.\n\nIts underside is plain PVC, so the same caution applies as with the other budget clear mats on a floor you are careful about.",
     "specs": [
       "Size: 36 x 48\"",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "3,457",
     "imageUrl": "https://m.media-amazon.com/images/I/517k2eNhAvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SBVXQ7B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SBVXQ7B",
     "description": "The Azadx is the budget pick for a smaller desk area: at 30 x 48 inches it is narrower than the 36-inch mats, and it is reversible, with a smooth side and a textured matte side.\n\nThe intended setup is smooth side down against the wood and matte side up for chair grip. At 0.06 inches (about 1.5mm) it is among the thinnest mats here.\n\nIf your chair rolls widely, the narrower size may leave the casters on bare floor; the SHAREWIN costs slightly less and is 36 inches wide.",
     "specs": [
       "Size: 30 x 48\"",
@@ -128,7 +128,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,313",
     "imageUrl": "https://m.media-amazon.com/images/I/41XIeKF3CtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ87K7RL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ87K7RL",
     "description": "The Blvornl is for anyone who would rather have a visible, decorative mat than a clear one: its top has a rattan-like woven pattern, and its base is a rubber non-slip layer that grips without adhesive.\n\nBlvornl lists it as flame-retardant, waterproof, oil-resistant and heat-resistant. At 0.08 inches it sits between the thin clear PVC mats and the rigid options.\n\nThe pattern hides the floor rather than showing it off, which may or may not suit the room, and it costs more than the plain clear mats.",
     "specs": [
       "Size: 36 x 48\"",
@@ -159,7 +159,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "849",
     "imageUrl": "https://m.media-amazon.com/images/I/41PScNXF1QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCBDMRSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCBDMRSS",
     "description": "The BARoyal is the rubber-backed option for buyers who want more grip than a plain PVC underside offers, in a 36 x 48-inch espresso color rather than clear.\n\nBARoyal states the mat has been tested through more than 10,000 durability cycles and describes curl-free edges, water resistance and a quiet glide. Those are manufacturer claims, but the rubber backing is a clear functional difference from the budget clear mats.\n\nThe espresso color will not suit anyone who wants the mat to disappear, and it costs more than the plain PVC options.",
     "specs": [
       "Size: 36 x 48\"",
@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "19,765",
     "imageUrl": "https://m.media-amazon.com/images/I/51umupvRX3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP",
     "description": "The MuArts is the mid-priced rigid option: at 5mm it is far thicker than the PVC sheets, and it is designed to work on either hardwood or carpet, which suits anyone who may move it between rooms.\n\nA rigid mat flexes less under the chair, which generally makes rolling smoother. MuArts lists a 1,400 lb capacity and a 12-month warranty. Its 54 x 32-inch shape is wider and shallower than the 36 x 48-inch mats, so check it against your desk layout.\n\nIt costs more than any of the PVC mats and is heavier to reposition.",
     "specs": [
       "Size: 54 x 32\"",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "134",
     "imageUrl": "https://m.media-amazon.com/images/I/511Loe1T1PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2DV524X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2DV524X",
     "description": "The MESAILUP is the most cautious and most expensive choice: a rigid 0.25-inch polycarbonate and ceramic composite that MESAILUP rates at 4H hardness, with a beveled edge and six residue-free anti-slip pads.\n\nThe practical advantages are rigidity and a hard surface that should resist scratching better than soft PVC. Because it rests on small pads rather than a full plastic sheet, less of the mat touches the floor. MESAILUP lists a 1,500 lb capacity and 92 to 95 percent transparency.\n\nAt about $140 at the time of writing it costs several times more than the PVC mats, and its thickness means a slightly larger step for the casters, which the beveled edge is designed to ease.",
     "specs": [
       "Size: 36 x 48\"",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "24",
     "imageUrl": "https://m.media-amazon.com/images/I/417+4zxitgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY2PP1K6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY2PP1K6",
     "description": "The Gorilla Grip is the pick for anyone who prefers not to use PVC: it is made from PET, a different plastic, in a 0.087-inch double-layer construction with a slip-resistant backing.\n\nIt ships flat rather than rolled, which avoids waiting for curled edges to settle. Gorilla Grip states it will not bend, curl, crack or leave divots.\n\nIt is semi-transparent rather than fully clear, and at 29 x 47 inches it is smaller than most mats here. It has fewer buyer reviews than the established budget picks.",
     "specs": [
       "Size: 29 x 47\"",

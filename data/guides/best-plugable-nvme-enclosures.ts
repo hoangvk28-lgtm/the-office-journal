@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xZ-inqQML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N48N5GR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N48N5GR",
     "description": "1 Gen 2, USB-C, USB4, Thunderbolt 3, and Thunderbolt 4 hosts at up to 10Gbps, with read/write over 900MB/s on compatible NVMe SSDs. Removable cable design plus an aluminum case with low-profile heatsink fins for heat management.\n\n2 NVMe SSDs 2230-2280 with PCIe Gen 3 and 4 drives (not SATA/AHCI/non-NVMe PCIe), works across Windows, macOS, Linux, and ChromeOS with no drivers. Backed by Plugable's 2-year coverage plus lifetime North America-based support.\n\n2-year warranty plus lifetime North America-based support. On price, it comes in below Plugable ES-CNVMEB Slide-Out Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 10Gbps ceiling versus Plugable-adjacent 40Gbps options elsewhere in this cluster.",
     "specs": [
       "10Gbps across USB-C/USB4/TB3/TB4 hosts",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31x47MeusgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYW5RNCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYW5RNCS",
     "description": "2 Gen 2, with an intelligent temperature-controlled fan that auto-activates during read/write and shuts off in sleep mode, paired with full aluminum passive dissipation for whisper-quiet operation under 28dB.\n\n2 SSDs across Windows, Mac, and Linux, ideal for laptop upgrades or console storage. Backed by Plugable's 2-year coverage and lifetime support, ships with both USB-C and USB-A cables.\n\nOn the other side, Slide-out design has more moving parts than a simple flip-open case.",
     "specs": [
       "10Gbps USB 3.2 Gen 2, dual cooling (active fan + passive aluminum)",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qOZAJ2BgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYX1WQCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYX1WQCK",
     "description": "Uses the RTL9210 chip paired with aluminum construction to maintain stable transfer speeds close to 10Gbps even on large files over 100GB, with the same intelligent auto-fan plus passive cooling design as Plugable's Black slide-out model.\n\nSupports M-Key and B+M Key NVMe PCIe SSDs in 2242/2260/2280 sizes (no 2230), fully compatible with Windows, macOS, Linux, and Android. Same 2-year warranty and lifetime support as the rest of Plugable's lineup.\n\nOn the other side, 10Gbps ceiling versus 40Gbps alternatives.",
     "specs": [
       "10Gbps USB 3.2 Gen 2, RTL9210 chip",

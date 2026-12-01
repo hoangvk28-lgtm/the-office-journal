@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VlfIIUXkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58",
     "description": "77-inch door and four 1-inch live-locking bolts.\n\nAn external hinge design keeps hinge hardware outside the storage chamber while a recessed inner hinge-side structure keeps the door secured even if the outer hinge is attacked, a specific dual-layer hinge security approach. TIGERKING backs it with a 1-year warranty and fire-damage replacement support.",
     "specs": [
       "3.47 cu ft, 81.9 lbs, UL 72 standard tested",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4173hb+L2DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0918M5G28?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0918M5G28",
     "description": "Six live-locking bolts on highly thick steel give this genuine physical forced-entry resistance, and a distinctive secondary master-key lock adds a real double-protection layer: even if someone learns the code or finds the emergency key, the secondary lock keeps the door shut.\n\nA dual alarm activates on either violent vibration or three incorrect code entries, and full soft inner layers protect valuables from scratches, with TIGERKING's established manufacturing history since 2000 backing the purchase.",
     "specs": [
       "2.05 cu ft, 6 live-locking bolts",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wQEy2AE9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BX2Z1TTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BX2Z1TTT",
     "description": "This TIGERKING model documents UL 72 Standard testing at 1700°F for 30 minutes, with a fast fingerprint system storing up to 29 fingerprints for daily use, plus digital PIN and emergency key backup for flexibility.\n\n47 cu ft model, this is essentially the biometric-upgraded version of that safe, with the same dual-layer external/recessed hinge security.",
     "specs": [
       "3.47 cu ft, 81.9 lbs, UL 72 standard tested",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419FVy2KtQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BP1DZDK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BP1DZDK9",
     "description": "Laboratory certified to withstand 1200°F for 30 minutes, this TIGERKING safe uses a double fireproof design with two external hinges specifically preventing heat from spreading inward, plus fireproof plaster acting as a flame-insulating layer.\n\nAt 53 lbs with four solid 1-inch live-lock bolts, the recessed inner hinge side maintains door sealing even if the outer hinge is compromised, and a removable shelf organizes documents, a laptop, or a pistol inside.",
     "specs": [
       "53 lbs, 30 min at 1200°F",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WCzZjvECL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6LBKKCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6LBKKCW",
     "description": "An adjustable removable divider lets you reconfigure the drawer's internal layout, and the same double external-hinge fireproof design and four 1-inch livelock bolts carry over from TIGERKING's non-drawer models.",
     "specs": [
       "3.47 cu ft, 86.5 lbs (with drawer)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VlfIIUXkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58",
     "description": "47 Cu Ft Fireproof Safe for Home Office and is built around built for the things you d hate to lose, positioning it for tigerking buyers specifically.\n\nHeavier Steel Body, More Reassuring Safe Feel is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for tigerking, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Built for the Things You d Hate to Lose",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wQEy2AE9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BX2Z1TTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BX2Z1TTT",
     "description": "TIGERKING Biometric Fingerprint Fireproof Safe for Home Office and is built around 30-min fire protection for what you can t replace, positioning it for tigerking buyers specifically.\n\nControl Who Gets Access to Your Valuables is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for tigerking, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "30-Min Fire Protection for What You Can t Replace",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41unPEmtC5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H2PBRXN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H2PBRXN",
     "description": "UL classified for 1 hour at 1700°F and ETL verified for a 15-foot fire-drop test, this SentrySafe model adds genuine biometric fingerprint access storing up to 10 fingerprints, with learning sensor technology that improves recognition accuracy over repeated use.\n\nETL verified for 24 hours in up to 8 inches of water, and a physical key plus digital keypad back up the fingerprint reader, giving three total access methods for a flexible, well-documented safe.",
     "specs": [
       "1.23 cu ft, UL 1hr at 1700°F",

@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21a64+mgO+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNV3NJQX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNV3NJQX",
     "description": "5GbE port on the front, give it more network connectivity than any single-10GbE-port dock in this comparison, ideal for setups needing simultaneous connections to two separate high-speed networks. Its 3 Thunderbolt 5 ports each support up to 80Gb/s bi-directional data and 120Gb/s display bandwidth.\n\nCompared to the Sonnet picks below, this one's display support scales up to three 8K@60Hz displays with DSC, or two 8K@120Hz, flexible high-resolution combinations. Its 2-year OWC limited warranty and detailed OS compatibility requirements (specific macOS and Windows version minimums by host chip) reflect a thoroughly documented enterprise-grade product.\n\nBest for buyers who want dual 10GbE ports for connecting to two separate high-speed networks simultaneously.",
     "specs": [
       "2x 10GbE + 1x 2.5GbE ports",
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417B5Pe7ZJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GW1KFHQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GW1KFHQP",
     "description": "2 NVMe SSD slot supporting up to 8TB is a distinct feature versus the OWC pick above, letting you add fast internal-feeling storage directly to the dock alongside its 10Gb Ethernet networking. Its 21 total interfaces include 3 Thunderbolt 5 ports, 9 USB ports at 10Gbps, HDMI, DisplayPort, SD and microSD readers, and audio I/O.\n\nCompared to the OWC pick above, this one trades a second 10GbE port for integrated SSD expansion, a different feature tradeoff depending on whether networking or storage matters more to your workflow. Its 140W Power Delivery covers demanding laptops while the single Thunderbolt cable handles data, video, storage, and charging simultaneously.\n\nBest for buyers who want built-in NVMe storage expansion combined with genuine 10GbE networking.",
     "specs": [
       "Built-in M.2 NVMe slot, up to 8TB",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bd+8pkPjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVPWKX3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVPWKX3C",
     "description": "This dock specifically states its 10GbE networking is designed for ultra-fast connections to NAS systems using standard Cat6 or Cat6A cabling, a practical detail for buyers planning a network-attached storage workflow. Its 20 total interfaces closely mirror the pricier Echo 21's connectivity without the built-in NVMe slot, delivering the lowest price among the premium 10GbE docks in this comparison.\n\nCompared to the Echo 21 pick above, this one is $50 less while retaining the same 3 Thunderbolt 5 ports, 9 USB ports at 10Gbps, HDMI, DisplayPort, and 10Gb Ethernet, making it the better value if you don't need integrated SSD storage. Its 140W Power Delivery matches the Echo 21's laptop charging capability.\n\nBest for buyers who want the same core 10GbE and display capability as the Echo 21 without paying for a storage slot they may not use.",
     "specs": [
       "10Gb Ethernet with standard Cat6/Cat6A support",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313keTkZ3sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GBVMHJ3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GBVMHJ3L",
     "description": "This dock is specifically engineered exclusively for the Mac ecosystem, described as the world's first docking station utilizing dual 80/120Gbps silicon architecture, delivering display support up to two 8K@60Hz or four 6K@60Hz monitors simultaneously on MacBook Pro M-Series Max systems. Its triple-layer thermal system combines an NTC-controlled fan, internal copper heat sinks, and a floating chassis design creating a chimney effect for sustained cooling during 24/7 operation.\n\nCompared to the OWC and Sonnet picks above, this one's 4 dedicated 80/120Gbps downstream ports are specifically designed for connecting multiple high-speed RAID arrays simultaneously while maintaining 140W PD passthrough. Its 26-in-1 interface count includes an Optical Audio Toslink port for lossless sound and an independent 45W PD USB-C port specifically for fast-charging an iPad or iPhone without extra adapters.\n\nBest for buyers who specifically own a MacBook Pro M-Series Max and want maximum display and RAID array connectivity.",
     "specs": [
       "Dual 80/120Gbps silicon, Mac-exclusive",

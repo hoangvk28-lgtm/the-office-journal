@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "199 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51wdKUl+ERL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPC1J2L3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPC1J2L3",
     "description": "A powerful Ryzen 9 6900HX with strong integrated graphics, appropriate for buyers wanting solid emulation performance across a broad range of console generations.\n\nPowerful chip for broad emulation console coverage. On price, it's actually priced above BOSGAME P4 Ultra Mini PC Gaming, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Higher price than the most budget-focused picks.",
     "specs": [
       "AMD Ryzen 9 6900HX",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "199 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51I+6dQFNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW",
     "description": "A well-reviewed Ryzen 7 7730U appropriate for buyers wanting solid emulation performance for earlier and mid-generation consoles at a more accessible price.\n\nOn the other side, Less powerful integrated graphics than the Ryzen 9 top pick.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "632 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41HfTCupHML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2C2CDR4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2C2CDR4",
     "description": "A powerful Ryzen 9 7940HS with strong integrated graphics, appropriate for buyers wanting the strongest realistic emulation performance for demanding modern console generations.\n\nOn the other side, Overkill if your emulation needs are limited to earlier console generations.",
     "specs": [
       "AMD Ryzen 9 7940HS",
@@ -284,7 +284,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "79 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41k62NKwthL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX9J93RM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX9J93RM",
     "description": "An 8-core, 16-thread Ryzen 7 7735HS with Radeon 680M graphics, explicitly gaming-branded and appropriate for buyers wanting solid emulation performance alongside general gaming use.\n\n7-star rating for confidence in performance.\n\nOn the other side, Verify stutter reports for your specific target console generation.",
     "specs": [
       "AMD Ryzen 7 7735HS, 8C/16T",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from Amazon ratings",
     "reviews": "2 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41t1kmAHQJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ4SHYNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ4SHYNT",
     "description": "A Ryzen 7 H 255 with Radeon 780M graphics and Windows 11 Pro included, explicitly gaming-branded and appropriate for buyers wanting a complete package for emulation and general gaming.\n\nOn the other side, Verify stutter reports for your specific target console generation.",
     "specs": [
       "AMD Ryzen 7 H 255",

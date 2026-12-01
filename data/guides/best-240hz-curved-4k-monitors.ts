@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51A3vteoYkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2TB1KNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2TB1KNV",
     "description": "SANSUI 34 Inch Curved Monitor 240Hz UWQHD 3440×1440 Gaming Monitor is the strongest all-around choice here. 34 Inch curved 240hz uwqhd (3440*1440) fast va ultrawide 21:9 hdr400 gaming monitor with ai crosshair and ai bluelight. 1*2 (up to 2k 240hz).\n\nAgainst KTC 32 inch 240Hz Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "34 Inch curved 240hz uwqhd (3440*1440) fast va ultrawide",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Q5dzmTpbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5QFL6ZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5QFL6ZL",
     "description": "KTC 32 inch 240Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. More immersive 1000r curved screen: the 1000r curved gaming monitor is a cutting-edge display designed to enhance your gaming experience by featuring a curvature radius of 1000 millimeters.\n\nAgainst SANSUI 34 Inch Curved Monitor 240Hz UWQHD 3440×1440 Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ultra-smooth 240hz refresh rate: see every detail in stunning clarity with 240hz gaming monitor (via dp1.4)",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ntQSLkfRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N",
     "description": "Alienware 34 240Hz QD-OLED Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Our expansive 34\" qd-oled monitor delivers seamless speed, and super smooth motion with intuitive function and connectivity. Evolve your field of view with wqhd and an 1800r curve, combined with qd-oled's color range and clarity that easily immerses you in any world.\n\nAgainst SANSUI 34 Inch Curved Monitor 240Hz UWQHD 3440×1440 Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultrawide immersion for elite gameplay",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zLZvzTF3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZH3WM47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZH3WM47",
     "description": "Samsung 32\" Odyssey Neo G8 (G85NB) 4K UHD 240Hz 1ms G-Sync 1000R Curved Gaming is a strong alternative worth comparing directly against the top pick. Mirroring the arc of the human eye, the 1000r curvature brings gaming worlds to reality, surrounding players for deeper immersion and more satisfying gameplay. One misstep can be the difference between victory and defeat; top the leaderboard with the world’s first 4K gaming monitor with a 240hz refresh rate, along with 1ms (gtg) response time and amd freesync.\n\nSet next to SANSUI 34 Inch Curved Monitor 240Hz UWQHD 3440×1440 Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Reality-bending immersion",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417lcWdbsNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRP9VST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRP9VST",
     "description": "KTC 32 Inch 280Hz 240Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5 inch curved gaming monitor features a native 240hz refresh rate and up to 280hz. Curved monitor enhance immersion during gaming and video streaming.\n\nSet next to SANSUI 34 Inch Curved Monitor 240Hz UWQHD 3440×1440 Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ktc 31.5 inch curved gaming monitor features a native 240hz refresh rate and up to 280hz",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G4MW-AEML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2T7QWQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2T7QWQN",
     "description": "SANSUI 27 Inch Curved 240Hz Gaming Monitor FHD 1080P is a low-cost pick that doesn't skip the essentials. 27” 240Hz 1500r curved fhd 1080p gaming monitor for game play. Up to 240hz high refresh rate, more immersive 1500r curvature, freesync, mprt 1ms response time, black level adjustment (shadow booster), game modes preset, crosshair.\n\nSANSUI 34 Inch Curved Monitor 240Hz UWQHD 3440×1440 Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27” 240Hz 1500r curved fhd 1080p gaming monitor for game play",

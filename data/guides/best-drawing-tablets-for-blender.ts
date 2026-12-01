@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FbOAc2veL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7",
     "description": "The stylus here runs a genuine 16,384 pressure levels, double the 8192 still common at this price point, with 60 degrees of tilt and no battery or charging required. Eight customizable shortcut keys sit on both sides for right- and left-handed layouts.\n\n0 and above through the XPPen Tools app, which adapts to different phone aspect ratios automatically. At just 8mm thin, it packs into a bag easily, and the box includes a stand, glove, and both USB-C and USB-A cables for broad host compatibility.",
     "specs": [
       "16,384 pressure levels, 60° tilt",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dtlYXBOIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LM73Q4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LM73Q4J",
     "description": "0 wireless pairs with a spacious 10x6 inch active area, larger than most wireless competitors in this class. The X3-Smart-Chip stylus delivers 8192 pressure levels with 60-degree tilt for subtle line and shading control.\n\nBoth USB wireless receiver and wired connection options are included for reliability, and the well-balanced surface texture provides smooth, consistent drag control. 0+, and Chrome OS, working with Photoshop, SAI, Painter, Krita, and Blender 3D among others.",
     "specs": [
       "10x6in area, wireless Bluetooth 5.0",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bXstrX4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD",
     "description": "Full-laminated construction combines the glass and screen directly, targeting virtually no parallax, and the FHD display covers 88% NTSC (Adobe RGB ≥91%, SRGB ≥123%) across a 178-degree viewing angle. Sixty degrees of tilt support means shading adjustments happen by tilting the pen, not fighting software settings.\n\nA single red dial handles zoom, brush size, and canvas flip in one control, positioned for natural drawing posture, backed by eight customizable shortcut keys. The battery-free stylus runs 16,384 pressure levels at a low initial activation force and 220 RPS report rate, with a multifunctional case doubling as a stand and holding eight replacement nibs.",
     "specs": [
       "13.3in full-laminated, 16,384 pressure",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tK6ge5U3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J",
     "description": "This is a pen display, not a standalone device, requiring a Windows or Mac host to function. 6-inch IPS screen combines 72% NTSC (100% SRGB) color gamut with a pre-installed matte film that reduces glare while mimicking paper texture.\n\nThe battery-free AP50 stylus delivers 8192 pressure levels with tilt support, and eight press keys plus two pen buttons cover most shortcut needs. The box includes a pen holder, eight replacement nibs, a drawing glove, and both USB and AC adapter cables, with a 1-year warranty backing the hardware.",
     "specs": [
       "11.6in FHD IPS, 72% NTSC gamut",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IiG1s0SSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31",
     "description": "0 brings genuine 16,384 pressure sensitivity with 2g initial activation force, and the thin nib with tilt auto-alignment specifically targets reduced parallax versus older Huion generations. 0 with nano-etching cuts glare and image noise while keeping the paper-textured surface intact.\n\n709 and 90% Adobe RGB. 7mm profile, it's portable despite the screen.",
     "specs": [
       "16,384 pressure levels, ΔE<1.5 factory calibrated",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FTicq4AUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GNK18VJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GNK18VJ",
     "description": "6-inch IPS display runs 1920x1080 at 72% NTSC (100% SRGB) gamut with a pre-installed anti-reflective screen protector already applied. A slim touch bar handles zoom and scroll, with six side shortcut keys customizable per software.\n\nThe P06 battery-free stylus uses a hexagonal grip design with a digital eraser built into the tail end, plus eight replacement nibs included in the multi-function pen holder. XP-PEN backs it with a 1-year warranty and lifetime technical support, and registering the device unlocks discounted access to ArtRage 5 and other bundled software.",
     "specs": [
       "11.6in FHD, 72% NTSC (100% SRGB)",

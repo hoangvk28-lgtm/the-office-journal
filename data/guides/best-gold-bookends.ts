@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HCV1mul0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4W239PY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4W239PY",
     "description": "Chunful 12 Pcs Gold Metal BookEnds Shelves is our overall pick in this lineup. Equipped with anti-slip rubber pads on the bottom, these bookends grip the shelf surface securelyno sliding, no shifting, even when you pull out a heavy book; protects your shelves from scratches at the same time. Crafted from heavy-duty steel with a smooth matte-black finish, these bookends resist bending and warping under daily use; strong enough to support an entire shelf of books, year after year.\n\nSet next to Chunful 6 Pcs Gold Metal BookEnds Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Minimalist design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BZSsiyE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4Y4YNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4Y4YNZ",
     "description": "Chunful 6 Pcs Gold Metal BookEnds Shelves is a strong alternative worth comparing directly against the top pick. Equipped with anti-slip rubber pads on the bottom, these bookends grip the shelf surface securelyno sliding, no shifting, even when you pull out a heavy book; protects your shelves from scratches at the same time. Crafted from heavy-duty steel with a smooth matte-black finish, these bookends resist bending and warping under daily use; strong enough to support an entire shelf of books, year after year.\n\nSet next to Chunful 12 Pcs Gold Metal BookEnds Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Minimalist design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319k9OdaxZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09526PYC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09526PYC9",
     "description": "Ondeam Runway Gold Bookends for Books, 1 Pair Metal Book Holders for Office is the best-value option in this roundup, priced lowest without a real capability gap. Duty bookends design for strength and durability. The simple and unique bookends is not only used for traditional bookends, but also has the flavor of literature and art.\n\nSet next to Chunful 12 Pcs Gold Metal BookEnds Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Bookends are made of duty steel and powder coated",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fO63AM9jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRSK5KLG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRSK5KLG",
     "description": "ZioWio Gold Cheetah Book Ends is the top-tier pick in this comparison. Handcrafted cheetah bookends feature exquisitely detailed fur patterns that appear lifelike. The cheetah resin bookends come in black and gold, complementing your decor style perfectly.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Cheetah design",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31979j5iXkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F7YQ3G9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F7YQ3G9",
     "description": "MINSA Fashion Multifunction Utility Acrylic Transparent Computer Monitors Side is our overall pick in this lineup. Paste it on both sides of the computer and attach notes to it as a reminder or to record important things. You will receive two computer monitor memo boards, one on the left and one on the right, which can be pasted in the places you need, such as laptops, cabinets, refrigerators, desks, etc.\n\n5\"Sticky Note Holder for Desktop Office is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Paste it on both sides of the computer",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HWY6rcm2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXFCBZ63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXFCBZ63",
     "description": "5\"Sticky Note Holder for Desktop Office is a strong alternative worth comparing directly against the top pick. This memo board maximizes your monitor's bottom area to expand desktop space, eliminating sticky note clutter on your screen. Our computer monitor memo board comes with screw brackets and anti-slip silicone strips.\n\nAgainst MINSA Fashion Multifunction Utility Acrylic Transparent Computer Monitors Side, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Sticky note holder is precision-cut from high-transparency acrylic",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qpaf4SkIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRQKG7NZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRQKG7NZ",
     "description": "Crpich Magnetic Acrylic Monitor Memo Board is the most affordable pick here that still clears the capability floor for this category. Slim vertical format fits laptops and narrow-bezel monitors, giving you a visible reminder area without blocking your display. Attach and remove anytime using magnetic mounting, flexible and reusable.\n\nWeighing this against MINSA Fashion Multifunction Utility Acrylic Transparent Computer Monitors Side, no drilling, no tools required ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Compact magnetic organizer",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZSq232RaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWBMZXYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWBMZXYC",
     "description": "1\" Transparent Acrylic Monitor Memo Board is a strong alternative worth comparing directly against the top pick. 1 inch, well suited to organizing your workspace white add a sleek touch to your office. Crafted from high-quality transparent acrylic, these acrylic display memo boards are durable, simple, stylish, lightweight, and waterproof, ensuring longevity and resistance to damage or detachment over time.\n\nMINSA Fashion Multifunction Utility Acrylic Transparent Computer Monitors Side is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "useful office accessories",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dzO-kHwtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1SJ9VT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1SJ9VT5",
     "description": "Monitor Memo Board with Removable Wooden Base Acrylic Portable Sticky Note is a strong alternative worth comparing directly against the top pick. No screen damage from traditional adhesive/clip-ons.\n\nHeld up against MINSA Fashion Multifunction Utility Acrylic Transparent Computer Monitors Side, both cover the basics equally well, what actually separates them is dedicated areas stop messy sticky notes.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "well suited size",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414b5az7lPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9X3N6CV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9X3N6CV",
     "description": "DELUOLUO Premium Acrylic Monitor Memo Board 14x5 is a strong alternative worth comparing directly against the top pick. Say goodbye to sticky tape residue on your expensive screens. 1\" proportion for notes: no more size guessing!\n\nSide by side with MINSA Fashion Multifunction Utility Acrylic Transparent Computer Monitors Side, the real difference worth noting is we solved the industry's \"used look\" problem.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Adhesive-free & monitor safe",

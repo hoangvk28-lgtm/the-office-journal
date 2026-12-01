@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31791VxvkJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5MFTB1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5MFTB1L",
     "description": "Round Mouse Pad, Non-Slip Rubber Base Mousepad with Stitched Edge, Gaming Round is the top pick in this comparison. 12 inch, esay to use the mouse pad when your working, playing or studying. Water resistant coating can effectively prevent accidental damage from spilled liquid, it is waterproof, dust-proof and sweat-proof.\n\nJIKIOU Mouse Pad with Stitched Edge covers similar ground, though round mouse pad is made of anti-slip natural rubber material and the products surface soft to touch is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Round shape and multi color",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31boRsMwLtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L92MJSZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L92MJSZ",
     "description": "JIKIOU Mouse Pad with Stitched Edge is a strong alternative worth comparing directly against the top pick. 12inch, not too large or small, standard size is well suited to macbook bags, designed for placing it in your bag without worrying about it warping. Made of premium-textured and smooth cloth surface that the mouse glides over nicely, it is optimized for fast movement while maintaining excellent speed and control, great for daily work or gaming.\n\nRound Mouse Pad, Non-Slip Rubber Base Mousepad with Stitched Edge, Gaming Round is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "It's time to get your money's worth!",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i1KlQULYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GH1Y9QBP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GH1Y9QBP",
     "description": "2 Pack Mouse Pad with Stitched Edge is a strong alternative worth comparing directly against the top pick. This computer mouse pads are made from waterproof fabric that ensures smooth mouse gliding while resisting liquid damage. This mouse pad features a high-density natural rubber base with a wave-patterned surface, ensuring a secure grip on your desk during mouse operations.\n\nAgainst Round Mouse Pad, Non-Slip Rubber Base Mousepad with Stitched Edge, Gaming Round, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "50% Thicker & 25% larger",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bqr1s7ToL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B7LBPNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B7LBPNZ",
     "description": "MROCO Essential Office & Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. 5” x 11” letter-size mouse pad fits almost any workspace. Performance-tuned surface ensures precise and consistent tracking.\n\nRound Mouse Pad, Non-Slip Rubber Base Mousepad with Stitched Edge, Gaming Round is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Classic black, standard size",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Eojf7glwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C3XZMC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C3XZMC6",
     "description": "JIKIOU 3 Pack Mouse Pad with Stitched Edge is a strong alternative worth comparing directly against the top pick. The mouse pad is made of natural rubber to avoid the trouble of choosing poor product quality and material, designed to provide you a great product that cares about your living. Machine washable, pure black mouse pad which has great locking-color effect.\n\nAgainst Round Mouse Pad, Non-Slip Rubber Base Mousepad with Stitched Edge, Gaming Round, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Durable mouse pad",
@@ -355,7 +355,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31q8pG+ZY0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTSFDWFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTSFDWFQ",
     "description": "5-Pack Round Mouse Pads with Stitched Edge is a strong alternative worth comparing directly against the top pick. Contains 5 high-quality round mouse pads, well suited to multiple workstations or users. Reinforced edges on each pad prevent wear and ensure longevity.\n\nSide by side with Round Mouse Pad, Non-Slip Rubber Base Mousepad with Stitched Edge, Gaming Round, the real difference worth noting is premium-textured cloth on all pads for smooth mouse control and accuracy.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Multi-pack value",
@@ -383,7 +383,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31AcA4qeVfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SFT1PMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SFT1PMF",
     "description": "Zhithink 11 Pack Mouse Pad is the premium option here, positioned above the rest on price. Tightly overlock stitching prevents fraying and ensures long-lasting for daily intensive use. Textured non-slip underside with natural rubber grips firmly to desks, even during intense gaming sessions.\n\nSide by side with Round Mouse Pad, Non-Slip Rubber Base Mousepad with Stitched Edge, Gaming Round, the real difference worth noting is surface fabric is smooth and tracking accuracy.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Grip rubber base",
@@ -411,7 +411,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319LvDSmspL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097BZG8TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097BZG8TB",
     "description": "Dapesuom Small Mouse Pad is a strong alternative worth comparing directly against the top pick. Measure 8 x 6 inches, small size but plenty big enough for the mouse to move over the surface. The compact mouse pad has a smooth-gliding cloth surface made from natural, non-toxic material with high pressure-treated at 230of to enhanced precision and smooth tracking.\n\nSide by side with Round Mouse Pad, Non-Slip Rubber Base Mousepad with Stitched Edge, Gaming Round, the real difference worth noting is easy-cleaning surface is wipe off any dirt or debris.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Small mouse pad",

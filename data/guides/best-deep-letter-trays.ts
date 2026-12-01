@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21JM83JlwLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RWK355K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RWK355K",
     "description": "Amazon Basics Rectangular Plastic Desk Organizer with Storage Trays is the strongest all-around choice here. Accessory tray helps keep desktop accessories (like a stapler, tape dispenser, and pen holder) neatly contained. Made of durable hard plastic for long-lasting reliable strength; available in black or white (each sold separately).\n\nAgainst Fellowes Workstation 3\" Letter Desk Tray Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Accessory tray helps keep desktop accessories",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416WF8pTwPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO",
     "description": "Fellowes Workstation 3\" Letter Desk Tray Organizer is a strong alternative worth comparing directly against the top pick. Get organized-get organized with this 3\" desk bin.\n\nSide by side with Amazon Basics Rectangular Plastic Desk Organizer with Storage Trays, the real difference worth noting is ideal for any space you need to organize such as desk, pantry, closet, laundry room.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Get organized-get organized with this 3\" desk bin",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411j-jP9JYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0986K3R13?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0986K3R13",
     "description": "EsOfficce Desk Drawer Organizer is a strong alternative worth comparing directly against the top pick. Large enough to satisfy multuple usage needs for different size items. Organized & efficient office organizer- our desk organizer tray can make your desk looks well organized and neat, space saving, you can find your items at a glance, orderly manner to make your work more efficient.\n\nSet next to Amazon Basics Rectangular Plastic Desk Organizer with Storage Trays, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Black desk organizer are simple designed as you can see",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qdjCnVsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G64M1FJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G64M1FJ8",
     "description": "A4 Letter Magazine Desk File Storage Tray Organizer Bin (3 Pack) is the top-tier pick in this comparison. The paper tray features smooth rounded edges paired with rubber pads. This paper basket is highly versatile and suitable for diverse scenarios.\n\nSet next to Amazon Basics Rectangular Plastic Desk Organizer with Storage Trays, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Rounded-edge design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fxHlhhtSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4",
     "description": "FANXIYQ 4-Tier Acrylic Paper Tray Organizer is a strong alternative worth comparing directly against the top pick. 4 Spacious tiers let users organize homework, lesson plans, art supplies, office documents, and stationary. Made from 5mm industrial-grade acrylic, these trays resist warping and support heavy stacks of textbooks, documents, and craft materials.\n\nAmazon Basics Rectangular Plastic Desk Organizer with Storage Trays covers similar ground, though simply stack the trays and start organizing instantly is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "4 Spacious tiers let users organize homework",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51S4xSPgfiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSK67F8X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSK67F8X",
     "description": "DALTACK 3 Tier Paper Organizer for Desk is a strong alternative worth comparing directly against the top pick. The built-in top handle makes this paper organizer for desk easy to lift and reposition from one area to another. Designed to hold a4 paper, folders, mail, bills, notebooks, and more, this letter tray helps keep frequently used documents neatly arranged.\n\nAmazon Basics Rectangular Plastic Desk Organizer with Storage Trays is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Easy to carry",

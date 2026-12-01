@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nMB7DJSWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08F8HL7T7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08F8HL7T7",
     "description": "Zoom PodTrak P4 Podcast Recorder with 4 XLR Mic Inputs is the top pick in this comparison. 4 high quality microphone inputs with phantom power. 4 headphone outputs with individual volume control.\n\nWeighing this against Zoom LiveTrak L6 Mixer/Recorder for Musicians & Podcasters, 4 programable sound pads + multi-track recording for all inputs and sound pads ends up being the detail that matters most for most buyers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "4 high quality microphone inputs with phantom",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4146yLUFHCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DH2TPSHS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DH2TPSHS",
     "description": "Zoom LiveTrak L6 Mixer/Recorder for Musicians & Podcasters is a strong alternative worth comparing directly against the top pick. Records 10 discrete tracks plus a full stereo mix to sd cards up to 1tb, giving bands, streamers, and solo performers a complete recording solution in a compact package. Delivers clip-free audio every time without the need to set gain, ensuring well suited recordings whether you're capturing whisper-quiet acoustic instruments or loud live performances.\n\nHeld up against Zoom PodTrak P4 Podcast Recorder with 4 XLR Mic Inputs, both cover the basics equally well, what actually separates them is functions as a 32-bit float audio interface for mac, PC, ios, and android while simultaneously recording to sd card, and doubles as a DAW control surface for seamless studio integration.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Records 10 discrete tracks plus a full",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zQ2Ii4aiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YYQ93BT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YYQ93BT",
     "description": "Zoom LiveTrak L-8 Battery Powered Mixer/Recorder for Musicians & Podcasters is a strong alternative worth comparing directly against the top pick. Captures 12 tracks simultaneously at 24-bit/96khz directly to sd card, delivering professional-quality audio for podcasts, live performances, and studio sessions. Features a -121dbu noise floor with up to +54db of gain, 3-band eq, and onboard effects on every channel for clean, versatile signal handling across your entire mix.\n\nProvides four headphone outputs with three independent monitor mixes, giving every performer their own personalized mix for rehearsals and live shows, which is the main thing that distinguishes this pick from Zoom PodTrak P4 Podcast Recorder with 4 XLR Mic Inputs.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Captures 12 tracks simultaneously at 24-bit/96khz directly",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xL5m0HbiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSLDLKZJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSLDLKZJ",
     "description": "Zoom H4 Essential Handheld Recorder for Musicians is a strong alternative worth comparing directly against the top pick. Record music, interviews, podcasts, video audio, and live performances with a 4-track recorder that helps you capture more of the moment without worrying about distorted takes. Use the built-in stereo microphones, connect external mics or instruments, or plug into a mixer or soundboard with two XLR/TRS inputs.\n\nZoom PodTrak P4 Podcast Recorder with 4 XLR Mic Inputs covers similar ground, though capture detailed audio for songs, videos, podcasts, interviews, and field recordings, whether you’re recording quiet dialogue, loud performances, or anything in between is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Record music, interviews, podcasts, video audio",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MyJ3VnNRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZBMLWYV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZBMLWYV",
     "description": "Zoom PodTrak P2 Podcast Recorder with 2 USB Mic Inputs & AI Noise Reduction is the most affordable pick here that still clears the capability floor for this category. Plug in two USB mics and get started instantly, making the p2 the simplest way to record a two-person podcast anywhere without complicated setup. A remote guest without the echo, connect your phone or computer to bring in a call-in guest, with built-in mix-minus automatically eliminating echo and feedback for a professional interview experience.\n\nHeld up against Zoom PodTrak P4 Podcast Recorder with 4 XLR Mic Inputs, both cover the basics equally well, what actually separates them is noise reduction, tone shaping, compressor, and de-esser keep your voice front and center without any post-production work.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Plug in two USB mics and get",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lMUw63VIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074G25D6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074G25D6Y",
     "description": "Zoom LiveTrak L-12 Mixer/Recorder for Musicians & Podcasters is the priciest pick in this lineup. Records up to 14 tracks simultaneously at 24-bit/96khz directly to sd card, delivering studio-quality audio for live performances, rehearsals, and podcasts. Provides five individual monitor mixes with dedicated headphone outputs, giving every performer on stage their own personalized mix for a better performance experience.\n\nZoom PodTrak P4 Podcast Recorder with 4 XLR Mic Inputs covers similar ground, though onboard effects, features -128dbu ein preamps with up to +60db of gain and 16 onboard effects, ensuring clean, powerful signal handling for even the most demanding microphones is what tips the choice one way or the other.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Records up to 14 tracks simultaneously",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+vsxHGKxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9HSBCPQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9HSBCPQ",
     "description": "Zoom PodTrak P4 Portable Multitrack Podcast Recorder is a strong alternative worth comparing directly against the top pick. The zoom p4 podtrak features four mic inputs with XLR connectors, providing professional-grade audio capture for podcasting and recording sessions. Each of the four headphone outputs has individual volume control, allowing personalized monitoring for each participant.\n\nZoom PodTrak P4 Podcast Recorder with 4 XLR Mic Inputs covers similar ground, though the zoom p4 comes with gain control knobs and mute buttons for each input, along with phantom power for all XLR inputs is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Comprehensive set, this zoom p4 podcast recorder",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kM6HpLkDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSL4PXDV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSL4PXDV",
     "description": "Zoom H1 Essential Recorder for Musicians is a strong alternative worth comparing directly against the top pick. Capture clear stereo audio for videos, reels, tutorials, voiceovers, behind-the-scenes clips, and other content that needs more polished sound than your camera or phone alone. Record songwriting sessions, rehearsals, acoustic performances, lessons, jam sessions, and live music with detailed sound that is easy to capture in the moment.\n\nZoom PodTrak P4 Podcast Recorder with 4 XLR Mic Inputs lands in a similar spot overall, but the deciding factor between the two is record conversations, podcast episodes, lectures, meetings, notes, and interviews with natural stereo sound that helps voices come through clearly.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Capture clear stereo audio for videos, reels",

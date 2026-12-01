@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515JbLAXy8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT6Q8LFJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT6Q8LFJ",
     "description": "This kit's high-quality ABS/HIPS panels support up to 20 lbs per panel, a strong weight capacity for a budget pegboard, letting you hang heavier items without worrying about them falling. Its 4 panels each measure 11 by 11 inches and support flexible modular combinations to suit different room layouts.\n\nIts multiple installation options include both nail-mounted and adhesive mounting, with an included guide making setup hassle-free regardless of which method you choose, and it works equally well in a bedroom, kitchen, craft room, or office setting.\n\nBest for buyers who want the highest per-panel weight capacity at this price with flexible installation options.",
     "specs": [
       "4 panels, 11x11 in each, 20 lbs capacity per panel",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21NA1aGtClL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS4TZWTR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS4TZWTR",
     "description": "This is the only pick in this comparison designed as a freestanding desktop organizer rather than a wall-mounted panel, sitting directly on a desk surface without any drilling or adhesive at all. Its 4 wooden pegs and 2 platforms provide compact storage for stationery, keys, an alarm clock, or other small desk items.\n\n7 inches, it's portable, taking less than 5 minutes to set up or pack down, making it easy to move between a desk and an outdoor setting if needed.\n\nBest for buyers who want a portable desktop organizer that requires no wall mounting whatsoever.",
     "specs": [
       "Freestanding, 13.8x11x6.7 in",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NoSBweQiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B38WXDD8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B38WXDD8",
     "description": "This kit's self-adhesive installation requires no wall drilling at all, making it renter-friendly for anyone who can't or doesn't want to put holes in a wall. 8 inches and can be freely combined in different arrangements to meet varying space needs.\n\n63 inches thick, it's built for storing tools, craft supplies, office items, or DIY project materials, and its compact modular design makes efficient use of available wall space.\n\nBest for buyers who specifically want a no-drill, renter-friendly pegboard kit at this price.",
     "specs": [
       "4 panels, 9.8x9.8 in each, PP material",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hhOswC7wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HH511XK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HH511XK",
     "description": "This kit remains the budget anchor of this comparison, offering 2 panels at 10 by 10 inches made of high-standard ABS plastic with hardness close to metal, waterproof and rust-resistant construction. It offers two distinct installation methods: a non-damaging self-adhesive mount rated for about 3kg, or a drilled screw mount rated for about 6kg.\n\nIts compact, space-efficient design stores a large number of items in a small footprint, and it's specifically noted as popular among DIY enthusiasts for its durability and easy-clean surface.\n\nBest for buyers who want the lowest price with a genuine choice between adhesive and drilled mounting methods.",
     "specs": [
       "2 panels, 10x10 in each, ABS plastic",

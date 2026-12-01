@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31N8xNXrVbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2G13WNP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2G13WNP",
     "description": "VidaMount Black Enclosure and Fixed VESA Slim Wall Mount Compatible is our overall pick in this lineup. Includes enclosure with compatible vesa 100 fixed wall mount - covered home button also covers front camera - exposed rear camera also exposes front camera / home button.\n\nJoan 6 Pro Black: Wireless Meeting Room Scheduler: 6 Inch Tablet E Ink Carta lands in a similar spot overall, but the deciding factor between the two is block power button access by default.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Enclosure with compatible vesa 100 fixed wall mount",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rAjinFZNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WXVWHZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WXVWHZ3",
     "description": "Joan 6 Pro Black: Wireless Meeting Room Scheduler: 6 Inch Tablet E Ink Carta is a strong alternative worth comparing directly against the top pick. Pro, an e-paper conference room booking display, seamlessly syncs with your company calendar (workspace, exchange, office 365, and icalendar). No need for complicated installations!\n\nVidaMount Black Enclosure and Fixed VESA Slim Wall Mount Compatible is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Seamless meeting room management",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TUyxHASFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D19V1GJ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D19V1GJ9",
     "description": "VidaMount White Enclosure and Fixed VESA Slim Wall Mount Compatible is a strong alternative worth comparing directly against the top pick. Includes enclosure with compatible vesa 100 fixed wall mount - covered home button also covers front camera - exposed rear camera also exposes front camera / home button.\n\nVidaMount Black Enclosure and Fixed VESA Slim Wall Mount Compatible lands in a similar spot overall, but the deciding factor between the two is block power button access by default.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Enclosure with compatible vesa 100 fixed wall mount",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21ouMuVflzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXN6M15V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXN6M15V",
     "description": "7H-952000085 Meeting Room Touch Controller with PoE Connectivity is the top-tier pick in this comparison. Professional meeting room touch controller with intuitive interface for seamless meeting management and room control. Features power over ethernet (poe) capability allowing single-cable installation for both power and network connection.\n\nSleek graphite finish complements modern meeting spaces while maintaining a professional appearance, which is the main thing that distinguishes this pick from VidaMount Black Enclosure and Fixed VESA Slim Wall Mount Compatible.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Touch controller",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vOIMTuX2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYLR4PW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYLR4PW7",
     "description": "VidaMount Black Open Enclosure and Fixed VESA Slim Wall Mount Compatible is a low-cost pick that doesn't skip the essentials.\n\nVidaMount Black Enclosure and Fixed VESA Slim Wall Mount Compatible is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "See full specifications on the product listing"
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hJswFo8dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4HKG36L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4HKG36L",
     "description": "1 Inch Android 14 PoE Tablet is a strong alternative worth comparing directly against the top pick. No built-in battery, designed for 24/7 use: this raypodo android panel PC is built without an internal battery and is designed for stable fixed commercial operation.\n\nAgainst VidaMount Black Enclosure and Fixed VESA Slim Wall Mount Compatible, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Android 14 poe tablet with rk3576s: raypodo 10.1 inch",
@@ -378,7 +378,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n+eQ5LPNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4PTHXRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4PTHXRV",
     "description": "IPort 70805 Surface Mount System iPad Wall Mount, Slim & Secure for iPad mini is a strong alternative worth comparing directly against the top pick. Elevate your home or office with a premium, ultra-slim aluminum ipad wall mount. Enjoy a hassle-free setup with our simple installation process.\n\nNever worry about battery life again, which is the main thing that distinguishes this pick from VidaMount Black Enclosure and Fixed VESA Slim Wall Mount Compatible.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Elevate your home or office with a premium, ultra-slim aluminum ipad wall mount",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316JUWB+s1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9GMKM82?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9GMKM82",
     "description": "IPad 10th & 11th Generation Room Scheduler Mount by Heckler is a strong alternative worth comparing directly against the top pick.\n\nAgainst VidaMount Black Enclosure and Fixed VESA Slim Wall Mount Compatible, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "See full specifications on the product listing"

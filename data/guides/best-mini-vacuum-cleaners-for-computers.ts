@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OjgIsSJ8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FQCB9XB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FQCB9XB",
     "description": "Meudeen Air Duster is the top pick in this comparison. The accessories of this PC cleaner have at least 6 combinations, which can be used as keyboard cleaner, car interior cleaner. Reliable lithium battery technology & long battery life: it can be easily charged via a car charger, power bank, laptop, or wall outlet.\n\nAgainst Car Vacuum Portable Cordless Handheld Vacuum Cleaner 4-in-1 Mini Cordless, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Multiple accessories for different occasions",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BD6jYezfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8LJD1MR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8LJD1MR",
     "description": "Car Vacuum Portable Cordless Handheld Vacuum Cleaner 4-in-1 Mini Cordless is a strong alternative worth comparing directly against the top pick. This cordless car vacuum cleaner comes equipped with multiple nozzles to meet all your needs. 8kpa suction power, easily picking up fine sand, dust, and small debris.\n\nHeld up against Meudeen Air Duster, both cover the basics equally well, what actually separates them is the main unit weighs only 1 lb (461 g), comparable to a bottle of water.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "4-In-1 multi-functional mini vacuum cleaner",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WUl15fl1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5HY2ZTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5HY2ZTJ",
     "description": "EOUMJE Cordless Handheld Car Vacuum is a strong alternative worth comparing directly against the top pick. Equipped with a high-capacity 6000mAh battery, this car vacuum provides up to 35 minutes of continuous runtime on a single charge. 5 hours, using a car charger, mobile power, a laptop, a rechargeable battery, and other methods.\n\nSet next to Meudeen Air Duster, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "22Kpa high power suction",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Cub50j-TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7Y189CK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7Y189CK",
     "description": "IFTHFOUR Computer Vacuum Cleaner Cordless is the best-value option in this roundup, priced lowest without a real capability gap. This handheld vacuum glides effortlessly for one-handed cleaning anywhere. Tackle dust, crumbs, and pet hair with adjustable suction modes (eco/max) and high-speed compressed air blowing.\n\nHeld up against Meudeen Air Duster, both cover the basics equally well, what actually separates them is not just a computer vacuum, but also an air duster and blower.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Handheld vacuum glides effortlessly for one-handed cleaning anywhere",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ynogLjXPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074SJLGXW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074SJLGXW",
     "description": "Honlibey New Cordless Mini Computer Vacuum is a strong alternative worth comparing directly against the top pick. Portable handheld laptop cleaner cordless mini vacuum keyboard cleaner, mini size and lightweight, convenient carry to anywhere you go. Mini desk vacuum built-in 2000mAh lithium battery, rated output power is 5w, can work about 30 minutes continuous after full charged.\n\nMeudeen Air Duster is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Portable cordless vacuum",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41N6uUSCdlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSKHQKKS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSKHQKKS",
     "description": "Vizeusvac Car Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. The handheld vacuum cordless with 7 accessories supports multiple modes, such as vacuuming, blower, inflation, pump. The car vacuum portable cordless is equipped with a new generation japanese motor for high cleaning efficiency.\n\nMeudeen Air Duster is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "7-In-1 multifunctional cordless car vacuum cleaner",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ALDoWmkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQ7Y5ZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQ7Y5ZC",
     "description": "Vacuum/Air Duster Super Power Mini Car Vacuum Cleaner 4-in-1 air Blower Gun is a strong alternative worth comparing directly against the top pick. Vacuum/air duster with 3 sets of suction tips and 3 sets of spray tips is well suited to cleaning electronics like pcs and keyboards, as well as for home, car, and outdoor use. Vacuum/air duste features cutting-edge brushless motor technology, reaching up to 80,000rpm and delivering 21,000pa of suction power.\n\nThis mini vacuum/air duste is compact and portable, and comfortable to hold, which is the main thing that distinguishes this pick from Meudeen Air Duster.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Vacuum/air duster",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hwji9pb7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67",
     "description": "KMM Handheld Car Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. The electric vacuum cleaner features a built-in 4000mAh battery with a fast-charging port. With just one-click disassembly, you can easily empty the dust cup and clean the vacuum.\n\nSet next to Meudeen Air Duster, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Rechargeable battery & fast charging",

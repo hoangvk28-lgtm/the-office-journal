@@ -134,7 +134,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZpYFNOMTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08413MWDV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08413MWDV",
     "description": "Newline's RS+ series uses superior IR intelligent touch that distinguishes finger, stylus, and palm to automatically react as a marker, pen, or eraser respectively, a useful object-recognition feature many simpler IR panels lack.\n\n0 embedded OS is notably older than the Android 13/14 generation common on newer boards in this comparison.",
     "specs": [
       "75in 4K, IR touch with object recognition",
@@ -161,7 +161,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IIuInJrLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BG5RVXD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BG5RVXD5",
     "description": "The Newline Lyra runs Android 11, an older OS generation than most current-generation boards in this comparison, positioned by Newline specifically for business and college use rather than K-12 classrooms.\n\nBuyers should check current software and app-store support given the Android 11 base, since newer EDLA-certified boards offer more current Google service integration and longer expected support horizons.",
     "specs": [
       "65in, Android 11",
@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Erk3nGb3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBHVWYSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBHVWYSG",
     "description": "This is a passive magnetic whiteboard from Newline's accessory line rather than an electronic interactive display, sized 40 x 210 x 155cm, appropriate for buyers wanting a physical dry-erase surface alongside their digital deployment.\n\nAs a non-electronic product, it offers no touch, connectivity, or software features, simply a durable magnetic writing surface at a lower price point than any electronic board in this comparison.",
     "specs": [
       "Passive magnetic whiteboard, 40x210x155cm",
@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H6jjOB3ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75",
     "description": "The NewBoard 65E is Google EDLA-certified, meaning full Google Play Store, Workspace, and Education Suite access with enterprise-grade privacy protection and regular OTA updates, not just an Android skin with app-sideloading.\n\nAndroid 14 with 8GB RAM and 64GB storage keeps multitasking smooth, and 50-point multi-touch lets up to 10 users write simultaneously, a high concurrent-user ceiling for classroom or brainstorming use. Wireless casting supports up to 16 devices at once.",
     "specs": [
       "65in 4K, EDLA-certified Android 14",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JwAk52DvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL",
     "description": "COOLHOOD's 65-inch board runs an octa-core (4 A73 + 4 A53) processor with Android 13 and 128GB storage, backed by 20-point multi-touch with a 6ms response time and plus-or-minus 1mm precision for smooth annotation and sketching.\n\nAn open app ecosystem with enterprise-grade security lets IT admins install whatever apps a specific deployment needs, and QR-code file sharing speeds up distributing notes without cables. The stand ships separately from the wall mount due to its size, worth planning for before installation day.",
     "specs": [
       "65in 4K, Android 13, 20-point touch",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GFRZhBw4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BC37HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BC37HB",
     "description": "The Pro version steps up JAV's line with a 48MP AI camera, 100W soundbar, and an 8-array microphone with 180-degree pickup plus AI noise suppression, voice enhancement, and echo cancellation, a serious video conferencing hardware set.\n\nAI-powered teaching aids include OCR text recognition, palm-erase technology, multi-finger zoom, and preloaded sports/creative templates for coaching scenarios. Face recognition and speaker tracking let the camera automatically frame whoever is speaking during a meeting.",
     "specs": [
       "55in 4K, 48MP AI camera, 100W soundbar",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O9OscQVSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN",
     "description": "JAV's board carries genuine Google EDLA certification with screen lock and USB password protection for data confidentiality, plus secure wireless file sharing via QR code that doesn't compromise security during collaboration.\n\nAndroid 14 with 8GB RAM and 128GB storage handles heavy workloads, and 4mm anti-glare tempered glass on the 4K touchscreen keeps images bright and sharp with minimal reflections even in brightly lit rooms, with a built-in camera for remote conferencing.",
     "specs": [
       "55in 4K, EDLA-certified Android 14",
@@ -319,7 +319,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IMwS-nZ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYLDWZ2G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYLDWZ2G",
     "description": "YCKJNB's board combines a 13MP built-in camera, 8-array microphones, and dual 20W speakers specifically tuned for video conferencing, alongside a 4K UHD touchscreen with stable infrared 20-point multi-touch for sensitive, precise annotation.\n\nThe open app ecosystem lets buyers install whatever software fits their use case, including using the board as a children's whiteboard or home movie display outside work hours. Wireless screen projection supports up to 4 simultaneous users with reverse touch control available.",
     "specs": [
       "65in 4K, 13MP camera, 8-mic array",

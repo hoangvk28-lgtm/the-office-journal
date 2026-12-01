@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Oyz2tX33L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJVK87Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJVK87Y7",
     "description": "Acer Nitro 27in QHD 2560x1440 Curved 180Hz Gaming Monitor EDA270U Pbmiipx is our overall pick in this lineup. 27\" Wqhd (2560 x 1440) 1500r curved widescreen gaming monitor. Vesa mounting compliant (75 x 75mm).\n\n0 & 1 x audio out (display port and HDMI cable included), which is the main thing that distinguishes this pick from ASUS TUF Gaming VG27UQ1A 27 Inch 4K 160Hz G-SYNC Gaming Monitor.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27\" Wqhd (2560 x 1440) 1500r curved widescreen gaming monitor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4172aUcZvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2",
     "description": "ASUS TUF Gaming VG27UQ1A 27 Inch 4K 160Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. Features 3840 x 2160 resolution gaming monitor with ultra-fast 160hz refresh rate designed for professional gamers and immersive gameplay. Elmb sync technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nAcer Nitro 27in QHD 2560x1440 Curved 180Hz Gaming Monitor EDA270U Pbmiipx is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Features 3840 x 2160 resolution gaming monitor with ultra-fast",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GrDBXESfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLL3L9JG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLL3L9JG",
     "description": "LG 27G810A-B 27-inch Ultragear 4K UHD (3840 x 2160) IPS Gaming Monitor is the premium option here, positioned above the rest on price. Speed meets clarity - ultragear's 27-inch 4K uhd gaming monitor delivers stunning native resolution with clarity. Breathtaking uhd clarity, bold colors, and displayhdr 400 brilliance - stunning 4K uhd on a 27” ips display with up to 95% dci-p3 color coverage.\n\nAcer Nitro 27in QHD 2560x1440 Curved 180Hz Gaming Monitor EDA270U Pbmiipx is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Speed meets clarity - ultragear's 27-inch 4K uhd gaming",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vOE1nApbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1SDSYV6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1SDSYV6",
     "description": "Alienware 27 4K Dual-Resolution Gaming Monitor is a strong alternative worth comparing directly against the top pick. See the rich contrast between darks and brights with dolby vision and vesa displayhdr 600 certification. Experience dynamic, vivid colors with 95% dci-p3 color coverage.\n\nThe gap between this and Acer Nitro 27in QHD 2560x1440 Curved 180Hz Gaming Monitor EDA270U Pbmiipx isn't in the essentials, it shows up in capture life-like nuances with your monitor calibrated with delta e<2 color accuracy.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Dual-resolution ips gaming monitor with native 4K and fhd",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cFFs3E+SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPYWMSMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPYWMSMX",
     "description": "Samsung 27” Odyssey G7 (G70F) Series Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 27\" odyssey g7 4K / fhd gaming monitor delivers stunning visuals and lightning-fast action. Dual mode enables effortless toggling between resolutions and refresh rates with a choice of 180hz in 4K uhd or 360hz in full HD.\n\nThe gap between this and Acer Nitro 27in QHD 2560x1440 Curved 180Hz Gaming Monitor EDA270U Pbmiipx isn't in the essentials, it shows up in near-instant 1ms response time (gtg) minimizes lag, ensuring that moves are captured in real-time.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 27\" odyssey g7 4K / fhd gaming monitor delivers stunning visuals and lightning-fast action",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nAcer Nitro 27in QHD 2560x1440 Curved 180Hz Gaming Monitor EDA270U Pbmiipx lands in a similar spot overall, but the deciding factor between the two is immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",

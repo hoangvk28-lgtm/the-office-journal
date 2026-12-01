@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XsCu4cnjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3W7BH3M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3W7BH3M",
     "description": "What sold us on AlgoLaser 3W Mini Laser Engraver Machine is simple. Professional laser engraver for diy & business turn your ideas into reality with the t150 pro laser engraver machine. Portable & space-saving desktop design unlike bulky engraving machines, the compact and lightweight t150 pro is designed for home creators, classrooms, and workshops.\n\nIt doesn't stop there either. Large workspace, high speed & full compatibility enjoy a 150×150mm engraving area,engrave at up to 8000mm/min with unmatched precision. Quick setup with built-in safety features start creating in minutes with a 90% pre-assembled design, no complicated installation required. That combination alone makes it worth a second look.",
     "specs": [
       "Professional laser engraver for diy & business turn your ideas into",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vSerbd03L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5N9RJVQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5N9RJVQ",
     "description": "04mm Laser Cutter and Engraving made this list. The longer engraving machine offers a 2500mw laser output and a class 4 laser for safe operation. 5\", ideal for most engraving tasks.\n\nOn top of that, The longer laser engraving tool is well suited to beginners, no installation required. The laser engraver machine supports wi-fi and USB connections. A strong contender once you look past the headline spec.",
     "specs": [
       "Longer engraving machine offers a 2500mw laser output and a class",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518gyUs8q8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQCWBPH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQCWBPH",
     "description": "ACMER S1 Laser Engraver Machine doesn't just check boxes. Hate complicated software, confusing settings, or messy workflows? Acmer s1 laser engraver machine with 3500mw diode laser power, 36w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nOn top of that, Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. A strong contender once you look past the headline spec.",
     "specs": [
       "Hate complicated software, confusing settings, or messy workflows",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RRzcmVerL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF",
     "description": "Dig into the spec sheet and ACMER S1 Laser Engraver Machine holds up. Hate complicated software, confusing settings, or messy workflows? Acmer s1 laser engraver machine with 6000mw diode laser power, 48w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nOn top of that, Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. A strong contender once you look past the headline spec.",
     "specs": [
       "Hate complicated software, confusing settings, or messy workflows",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hoWAZfgKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDKXZCTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDKXZCTB",
     "description": "Carverall 6W Laser Engraver punches above its price tier. Join 500,000+ creators who trust carverall. This 2-in-1 laser engraver and cutter delivers reliable performance for everyday use.\n\n9-inch a4 workbed covering 98% of daily projects, wooden signs, custom coasters, leather keychains, and pet tags. Cutlabx is free on computers, tablets, and phones. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Join 500,000+ creators who trust carverall",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518pmJIXJmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7Z9LCXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7Z9LCXG",
     "description": "ATOMSTACK 3W Black Laser Engraver,Engraving Machine punches above its price tier. Skip the tools and calibration; the swift mini laser engraver 3w arrives fully assembled with a premium 20×20mm reinforced aluminum frame. Access the full power of atomstack studio at no additional charge.\n\n4ghz WiFi for home use, direct hotspot mode for smartphones at outdoor markets with no internet required, or rock-solid USB for offline reliability. The 135×145mm workspace handles everything from jewelry tags to custom wooden signs. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Skip the tools and calibration; the swift mini laser engraver 3w",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518TXRC1-mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZVL2WWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZVL2WWK",
     "description": "What sold us on Twotrees TS1 Mini 3000mW Laser Engraver is simple. This laser engraver leave the laptop behind!\n\nThe 3w (adjustable) laser is expertly tuned for detailed engraving and light cutting on a variety of thin materials. With a tiny footprint of 157x157x167mm and weighing only about 1 kg, the ts1 laser cutter fits perfectly on any desk, shelf, or craft table. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Start creating with confidence",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dZiSTfKwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9D64G63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9D64G63",
     "description": "ATOMSTACK Swift Laser Engraver Machine earns its spot here for one clear reason: Unbox and engrave in 5 minutes, zero assembly required, traditional laser cutters demand belt installation, screw tightening, and complex calibration. Intuitive software & complete beginner solution, customer voice revealed software installation complexity as the second major pain point (40% of users).\n\nIt doesn't stop there either. 04mm precision with 300+ materials, professional-grade quality: the 2500mw diode laser delivers industry-leading precision for stunning detail. Upgrade as you grow, flexible expansion for all skill levels, expand your creative capabilities as your skills advance. That combination alone makes it worth a second look.",
     "specs": [
       "Unbox and engrave in 5 minutes, zero assembly required, traditional laser",

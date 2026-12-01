@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QUDvbQX0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF",
     "description": "Wacom's EMR battery-free pen technology is the industry benchmark other brands still get measured against, and the wired Intuos Small delivers that pen-on-paper feel without needing to charge a stylus. Every purchase includes real creative software and access to Wacom's online training, a genuine value-add most budget tablets skip entirely.\n\nAs a screenless pen tablet, it maps to your existing monitor rather than adding a second display, keeping the setup simple and the price low. Wacom backs it with over 40 years in the category, which shows up in driver maturity and long-term software compatibility.",
     "specs": [
       "Wired USB, EMR battery-free pen",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aC6dHK-oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079J2FSQ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079J2FSQ7",
     "description": "This shares the Small Intuos's EMR battery-free pen technology with the wired version, but adds genuine Bluetooth wireless connectivity alongside the USB-A cable option. That means drawing at a desk, on a sofa, or in a classroom without a tether.\n\nSoftware and training are included with every registered purchase, matching Wacom's standard Intuos value proposition. Wacom's four-decade track record in the category shows up in driver stability that newer brands still work to match.",
     "specs": [
       "Bluetooth or wired USB-A connection",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vBlcShbYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079NWPZTG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079NWPZTG",
     "description": "The Medium size steps up the active area over the Small Intuos while keeping the same EMR battery-free pen and genuine Bluetooth wireless option. That extra room matters for users doing more detailed illustration work rather than quick sketches or signatures.\n\nSoftware and online training ship with every registered purchase, and the wireless connection works across a desk, couch, or classroom without a tether. Wacom's decades of EMR pen refinement remain the draw here over newer competing brands.",
     "specs": [
       "Medium active area, Bluetooth or wired",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QtH0-MH3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZ2ZRPQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZ2ZRPQ",
     "description": "Pro Pen 3 is a genuine step up from standard Intuos pens, with 8192 pressure levels, tilt support, and lag-free tracking, plus swappable slim, straight, or flared grips to match hand preference. Ten customizable ExpressKeys and two mechanical dials sit right by the keyboard for fast access.\n\nThe 16:9 format specifically suits modern wide monitors and multi-monitor setups, and at 4mm thin with a magnesium body, it feels professional-grade on a desk. Bluetooth lets it switch between multiple computers with a simple toggle, no re-pairing dance required.",
     "specs": [
       "Pro Pen 3, 8192 pressure levels, tilt",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UVvpKJLPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F76C5BXN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F76C5BXN",
     "description": "This is a genuine all-in-one Android 14 tablet with 8GB RAM and 128GB storage, no computer required, running the slim barrel version of Wacom's Pro Pen 3 with 8192 pressure levels and three buttons. Tapping the pen on screen instantly launches Wacom Canvas, mimicking the instant-access feel of opening a physical sketchbook.\n\nThe matte etched glass surface reduces glare and fingerprints while adding paper-like texture. 3 pounds, it's lighter than most laptops, and it ships with two years of CLIP STUDIO PAINT DEBUT plus trial access to Ibis Paint and other apps, a real software value beyond the hardware.",
     "specs": [
       "Android 14, 8GB RAM, 128GB storage",

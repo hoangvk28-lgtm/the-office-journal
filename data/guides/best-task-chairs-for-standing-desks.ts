@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21qwQGnMbxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLR5Z7HN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLR5Z7HN",
     "description": "Yonsaeik Standing Stool is the strongest all-around choice here. Our 360° swivel, swivel and tilt ergonomic standing stool seamlessly adapts to your body while reducing lower body strain and promoting good posture. Wide seat inserts are padded with high-density reflective foam for your comfort.\n\nDesky Sit Stand Pro Active Stool lands in a similar spot overall, but the deciding factor between the two is adjust the height of this versatile stool to your comfort level with the push of a button.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "360° swivel, swivel and tilt ergonomic standing stool seamlessly",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aIg9RN3tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX2BR919?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX2BR919",
     "description": "Desky Sit Stand Pro Active Stool is a strong alternative worth comparing directly against the top pick. Promotes micro-movements that strengthen your core, improve posture, and reduce fatigue from long sitting or standing sessions.\n\nSet next to Yonsaeik Standing Stool, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Promotes micro-movements that strengthen your core",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aij2aG8PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY5L8NJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY5L8NJX",
     "description": "Tervo Model W - Wobble Stool - Ergonomic Standing Desk Chair - Sit Active is a strong alternative worth comparing directly against the top pick. The tervo model w is a premier wobble chair designed for those who value movement. 1 Minute assembly no tools required: set up your core chair in seconds with our intuitive, tool-free assembly.\n\nAt tervo, comfort is our priority, which is the main thing that distinguishes this pick from Yonsaeik Standing Stool.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Tervo model w is a premier wobble chair designed",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31y6A9-nnZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B41X9SMT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B41X9SMT",
     "description": "Primy Drafting Chair Tall Office Chair with Flip-up Armrests Executive is a low-cost pick that doesn't skip the essentials. This ergonomic chair has a curved backrest, which perfectly fits your body curve. The breathable mesh back of the seat and the 3 inch thick streamlined seat cushion are soft and elastic enough to reduce the discomfort caused by sitting for a long time.\n\nYonsaeik Standing Stool lands in a similar spot overall, but the deciding factor between the two is 360°Rotating chairs can facilitate communication.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Adjustable drafting chair",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Eh63biT2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHWGX52G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHWGX52G",
     "description": "Backerz Standing Desk Stool Chair is a strong alternative worth comparing directly against the top pick. Increase your energy and productivity with the backerz desk stool. Whether you work at a regular office desk or a standing desk, our ergonomic stool chair is the well suited addition.\n\nSet next to Yonsaeik Standing Stool, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Increase your energy and productivity with the backerz desk",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dmopGq83L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C22X5RWC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C22X5RWC",
     "description": "Ergooffile Adjustable Standing Desk Chair is a strong alternative worth comparing directly against the top pick. 8\"), Engineered for electric standing desks and counter-height tables. Features a 10° wobble tilt and 360° swivel mechanism that encourages dynamic movement while you work.\n\nYonsaeik Standing Stool lands in a similar spot overall, but the deciding factor between the two is no extra tools or complex screws required.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "27.8\"), Engineered for electric standing desks and counter-height tables",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gvW2leLEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087C9ZF1F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087C9ZF1F",
     "description": "Ergonomic Sit Stand Stool is a strong alternative worth comparing directly against the top pick. Premium high-density foam cushioning provides a supportive yet soft seat that reduces fatigue during long work sessions, whether you’re sitting, leaning, drawing, or typing. A 360° tilt range encourages micro-movement to improve posture, reduce lower-body strain, and keep you more energized throughout the day when paired with any standing desk setup.\n\nQuickly switch between sitting and leaning with an easy-to-reach button under the seat, which is the main thing that distinguishes this pick from Yonsaeik Standing Stool.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Premium high-density foam cushioning provides a supportive yet soft",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W4mZ95xBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3699JFY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3699JFY",
     "description": "Newtral Standing Desk Chair is the top-tier pick in this comparison. Tired of constantly moving between a regular chair and standing position with your height-adjustable desk? Tired of stiff muscles & back pain?\n\nStand longer, feel better with our all-day comfort anti-fatigue mat, which is the main thing that distinguishes this pick from Yonsaeik Standing Stool.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Tired of constantly moving between a regular chair",

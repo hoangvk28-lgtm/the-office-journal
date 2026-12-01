@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41shluLVEDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMTQXHQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMTQXHQL",
     "description": "This is the clearest match for a genuine timer function: the listing explicitly names \"Timer\" alongside its calendar, temperature, and alarm clock features. It also doubles as a pen organizer, a useful bonus if desk storage matters to you too.\n\nExplicitly named timer function, the clearest match in our pool. On price, it comes in below Digital Wall Clock on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Timer function per listing",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41LfoqpRSML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV",
     "description": "The listing explicitly names \"Countdown\" as a feature alongside a large LED display, date, week, temperature, humidity, and auto DST, based on the listing details. The included remote lets you set the countdown without reaching the unit itself.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Countdown function per listing",

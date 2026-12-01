@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S5znZDoHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBHJH8CC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBHJH8CC",
     "description": "Dual Plate Coffee Warmer is the top pick in this comparison. Two separate warming plates with dedicated on/off rocker switches let you heat one pot or two at the same time. Maintains a steady warming temperature up to 175°f to keep coffee, tea, hot chocolate, and other beverages warm for hours without a burnt taste.\n\nDouble Coffee Warmer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Dual hot plates with independent switches",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31W-cRG8RpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYT15FP6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYT15FP6",
     "description": "Double Coffee Warmer is a strong alternative worth comparing directly against the top pick. This coffee warmer is equipped with a dual heating plate, which can provide stable and efficient heating effect. This commercial coffee warmer is made of stainless steel material, which is and easy to clean.\n\nDual Plate Coffee Warmer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Dual heating plate",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316i3TzCQlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCC3M5QL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCC3M5QL",
     "description": "Commercial Coffee Decanter Warm Plate (Dual Plate) is a strong alternative worth comparing directly against the top pick. Simplized electrical structure with durable components gurantees high warming performance, 100w each plate for warming tempreature stable at 181°f (83°c). Made of stainless steel body and aluminum casted warm plate, makes a simple and elegance appearance to fit any applications for easy and fast clean up and meet your need of excellent strength and food hygiene.\n\nAgainst Dual Plate Coffee Warmer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Classic american warmer is designed for coffee purpose only",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DLrFiDcVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000TYGM22?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000TYGM22",
     "description": "BUNN BUNWX2 Two Station Warmer Plate is the top-tier pick in this comparison. Individual power lights indicate when each warmer is powered on. Independent power switch for each warmer.\n\n6 a, cord with nema 5-15 plug attached.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Individual power lights indicate when each warmer is powered",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A46zB6mIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYPDG2XJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYPDG2XJ",
     "description": "Commercial Double Coffee Warmer is a strong alternative worth comparing directly against the top pick. Utilizing advanced heating technology, this commercial coffee warmer efficiently saves energy while improving usage efficiency. This commercial coffee warmer features a dual burner heating plate that ensures stable and efficient heating.\n\nAgainst Dual Plate Coffee Warmer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Utilizing advanced heating technology, this commercial coffee warmer efficiently saves energy while improving usage efficiency",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e2hHLUKtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLTYBLPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLTYBLPC",
     "description": "Commercial Coffee Warmer Dual Decanter Warmer Plate is a strong alternative worth comparing directly against the top pick. Commercial coffee warmer is equipped with a dual heating plate, this coffee warmer ensures stable and efficient heating for a better tasting experience. Coffee mug warmer is made of stainless steel, this commercial coffee warmer is and easy to.\n\nDual Plate Coffee Warmer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Efficient heating",

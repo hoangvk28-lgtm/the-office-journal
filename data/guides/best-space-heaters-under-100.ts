@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G7OudL-iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F196VYVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F196VYVP",
     "description": "Small Portable Space Heater for Indoor Use is the top pick in this comparison. The ceramic heater offers three heating modes (700w/1000w/1500w), allowing you to adjust the temperature based on your needs, ensuring optimal warmth in different environments. Equipped with a remote control, this space heater allows you to adjust temperature and modes from a distance.\n\nAgainst Space Heater, Portable Small Heater for Indoor Use, Quiet & Compact, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Three heating modes",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jovZNUeAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBDG9GRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBDG9GRV",
     "description": "Space Heater, Portable Small Heater for Indoor Use, Quiet & Compact is a strong alternative worth comparing directly against the top pick. Advanced ptc ceramic heating technology rapidly warms personal spaces up to 200 sq ft. Near-silent 40db operation ensures zero disturbance.\n\nBuilt-in carry handle enhances portability, a detail worth checking closely before choosing between this and Small Portable Space Heater for Indoor Use.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "2S instant space heater for indoor use",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kcwsiE0zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7",
     "description": "GiveBest Space Heater is a strong alternative worth comparing directly against the top pick. 2 In 1 heater fan: this ceramic heater offers dual heating modes (1500w/750w) plus a cool air fan, making it ideal for both winter and summer. These heaters are made of v0 flame retardant material avoiding any fire hazard.\n\nWeighing this against Small Portable Space Heater for Indoor Use, upgrade ABS material applied, which is more flame resident ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "2 In 1 heater fan",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WZB-QvgQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V6M3PDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V6M3PDX",
     "description": "Amazon Basics Ceramic Space Heater is a strong alternative worth comparing directly against the top pick. Choose from three settings to suit your needs - high (1500w), low (900w), or fan only for air circulation without heat. 5“h, this space heater is easy to move and well suited to your home, office.\n\nHeld up against Small Portable Space Heater for Indoor Use, both cover the basics equally well, what actually separates them is built-in tip-over protection, overheat protection, and a power indicator light for safe operation.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Customizable heating options",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513K8M38uxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML",
     "description": "DREO Space Heater is the premium option here, positioned above the rest on price. Dreo goes beyond the unexpected to deliver peace of mind with every room heater. This portable heater handle makes it easier to carry and is equipped with multiple heating levels and modes to heat as you like (power heat, eco, fan only).\n\nSet next to Small Portable Space Heater for Indoor Use, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Dreo space heaters for indoor combines hyperamics 1500w",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317T4cCpG9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005Q1APZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005Q1APZS",
     "description": "Lasko MyHeat Personal Space Heater is a strong alternative worth comparing directly against the top pick. At 200-watts and 682 btus, this low wattage mini space heater is ideal for use under the desk to keep your feet and legs warm. At 6 inches tall with a 4” x 4” footprint, this cute, small electric heater takes up minimal desktop space and is intended to heat up your immediate space at home or the office.\n\nAgainst Small Portable Space Heater for Indoor Use, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Keeps you warm at work",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uB1lD1WJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCTTBLGK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCTTBLGK",
     "description": "Gaiatop Mini Space Heater is the most affordable pick here that still clears the capability floor for this category. Our space heater features a compact and sleek design that takes up minimal space. With our mini heater you can enjoy fast and efficient heating in any room.\n\nHeld up against Small Portable Space Heater for Indoor Use, both cover the basics equally well, what actually separates them is your safety is our top priority.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Compact and space-saving design",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P7raTXyrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFBD1MDM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFBD1MDM",
     "description": "JIBUFI Portable Space Heater for Indoor Use with 70° Oscillation and Remote is a strong alternative worth comparing directly against the top pick. This space heater delivers 1500w power for quick and warmth. Etl certified with features like tip-over and protection, along with an enhanced safety plug.\n\nSet next to Small Portable Space Heater for Indoor Use, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Rapid heating",

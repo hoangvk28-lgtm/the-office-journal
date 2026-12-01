@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E+VUupUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTPZLV7K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTPZLV7K",
     "description": "This chair's dual-backrest X-frame design naturally supports both upper and lower back simultaneously, a distinct structural approach from the single continuous mesh backrests found on the picks in lower price tiers. Its adaptive airflow mesh flexes with body movement rather than remaining rigid, promoting better ventilation during extended sessions.\n\nIts reinforced nylon frame and smooth-rolling casters support up to 242 lbs, and full adjustability across seat height, tilt tension, seat depth, and 3D armrests covers the core ergonomic bases most buyers need. Backed by a named direct-to-consumer ergonomic brand with a 2-year warranty and 30-day return policy, it carries brand accountability the generic-label chairs in this comparison don't offer.\n\nBest for buyers who want a recognized ergonomic brand's specific dual-backrest design with documented warranty backing.",
     "specs": [
       "Dual-backrest X-frame, adaptive airflow mesh",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W4iyrVg+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FL7NTDGC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FL7NTDGC",
     "description": "1 inches for stable leg support, a different capability from the picks in this comparison that lack a footrest entirely, effectively turning the chair into a napping or lounging spot during breaks. Its 135 degree reclining mechanism locks at three positions, 90, 110, or 135 degrees, professionally tested by SGS and BIFMA for durability up to 300 lbs.\n\n6 inches horizontally, and 3-way adjustable armrests move up and down, front and back, and in and out, a thorough adjustment set. 5 inch large-diameter legs maintains stability even while reclining or using the footrest.\n\nBest for buyers who specifically want a lockable recline paired with a genuine extendable footrest for breaks.",
     "specs": [
       "Retractable steel footrest, extends to 18.1 in",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yzPz0cKLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VPSQM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VPSQM7",
     "description": "1 certification and a durable stainless steel base. Its lumbar micro-adjust system offers 2 inches of range across 8 distinct levels, precisely targeting the L1 through L5 spine curve.\n\nIts enlarged Aerovith Mesh cushion and 5-year warranty with complimentary part replacements provide genuine long-term value, and the backrest locks at 90, 110, or 125 degrees, closely matching the GABRYLLY pick's lockable recline positions.\n\nBest for buyers who want the highest weight capacity and longest warranty at the lowest price in this comparison.",
     "specs": [
       "BIFMA X5.1 certified, 400 lb capacity",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51a98NB4vsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQ4LCBY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQ4LCBY5",
     "description": "For buyers who don't need a named ergonomic brand, footrest, or 400 lb capacity, this chair remains the budget anchor in this comparison, offering precise 3D armrest adjustment and SGS-certified lumbar support at a fraction of the price of the picks above. 16 inches up and down, matching the exact precision of the pricier Marsail pick from lower tiers.\n\n14 inch thick high-density foam seat provide solid comfort for extended sitting, and the breathable mesh backrest maintains airflow without the added bulk of a footrest or dual-backrest frame.\n\nBest for buyers who want precise 3D armrest adjustment without paying for the footrest or named-brand features found in the pricier picks.",
     "specs": [
       "SGS certified, 300 lb capacity",

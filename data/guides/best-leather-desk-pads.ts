@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MXmxgXWXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKTZGQ41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKTZGQ41",
     "description": "Elizo Real Leather Desk Mat Set (32x16) Large Desk Cover Desk Blotter Protector is the top pick in this comparison. Our exclusive full grain leather desk mat and stylish desk accessories will protect your desk in style. At an unmatched thickness of 2mm our large desk pad is like no others.\n\nGallaway Leather Desk Mat lands in a similar spot overall, but the deciding factor between the two is desk blotter pad plus a beautiful leather tray and leather coaster set.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Exclusive full grain leather desk mat and stylish desk accessories will protect your desk in style",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OodagX1OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QT81VRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QT81VRS",
     "description": "Gallaway Leather Desk Mat is a strong alternative worth comparing directly against the top pick. Make your work space comfortable with even stitching workmanship. The PU leather top of this keyboard mat keeps things comfortably classy, while the non-slip felt base stops the mouse mat from sliding around your glass or wooden desk.\n\nSet next to Elizo Real Leather Desk Mat Set (32x16) Large Desk Cover Desk Blotter Protector, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Elevate your space",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4167ktE912L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5",
     "description": "Aothia Leather Office Desk Pad Protector is a strong alternative worth comparing directly against the top pick. Made of durable PU leather material, which protects your desk from scratches, stains, spills, heat and scuffs. 7 inch size is large enough to accommodate your laptop, mouse and keyboard.\n\nThe gap between this and Elizo Real Leather Desk Mat Set (32x16) Large Desk Cover Desk Blotter Protector isn't in the essentials, it shows up in we are dedicated to providing our customers with high quality products and superior service.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Protect your desk",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XSshKtErL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3M2YT2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3M2YT2P",
     "description": "YSAGi Genuine Leather Desk Mat is a strong alternative worth comparing directly against the top pick. Our experienced craftsman went through multiple crafts, tried again and again and finally prepared ysagi hand craft premium leather desk mat to yours. Rubber base with anti-slip lines on the bottom, cling to the desk.\n\nElizo Real Leather Desk Mat Set (32x16) Large Desk Cover Desk Blotter Protector covers similar ground, though 4Mm thickness designed, super durable and sturdy, and very soft feeling is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Genuine cow leather",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CF62OPpgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X",
     "description": "YSAGi Leather Office Desk Pad Protector is a strong alternative worth comparing directly against the top pick. Durable PU leather material adapted, which can protect your desk from scratches, stains, spills, heat and scuffs. With our large desk pad, say goodbye to small extra mouse pad.\n\nWeighing this against Elizo Real Leather Desk Mat Set (32x16) Large Desk Cover Desk Blotter Protector, waterproof leather desk pad ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Desk protector",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sQK-rQ1ZS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N5K716Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N5K716Y",
     "description": "Nordik Leather Desk Mat is a strong alternative worth comparing directly against the top pick. Vegan PU leather with a texture, feel and colour. Get the best of both worlds with our unique cable management and stunning design.\n\nElizo Real Leather Desk Mat Set (32x16) Large Desk Cover Desk Blotter Protector lands in a similar spot overall, but the deciding factor between the two is the well suited desk pad protector.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Vegan PU leather with a texture",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse is a low-cost pick that doesn't skip the essentials. 7 inch size is large enough to accommodate your laptop, mouse and keyboard. We are dedicated to providing our customers with high quality products and superior service..\n\nSet next to Elizo Real Leather Desk Mat Set (32x16) Large Desk Cover Desk Blotter Protector, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Protect your desk",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oQvh4OHlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B",
     "description": "YSAGi Leather Desk Protector is a strong alternative worth comparing directly against the top pick. Durable PU leather material adapted, which can protect your desk from scratches, stains, spills, heat and scuffs. With our large desk pad, say goodbye to small extra mouse pad.\n\nSide by side with Elizo Real Leather Desk Mat Set (32x16) Large Desk Cover Desk Blotter Protector, the real difference worth noting is waterproof leather desk pad.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Desk protector",

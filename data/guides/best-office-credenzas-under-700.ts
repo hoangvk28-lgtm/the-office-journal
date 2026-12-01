@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512EPlEhyZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQKDJVBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQKDJVBK",
     "description": "Smuxee Walnut Sideboard Cabinet is the top pick in this comparison. Our sideboards have extra large storage space with spacious table tops and interiors for your everyday storage. This buffet cabinet adopts the design element of line grooves.\n\nSet it next to Smuxee Oak Sideboard Cabinet and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: this storage cabinet has an adjustable design for the internal dividers and is available in 3 heights.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Large storage space",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hAfz7W1xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPQNBYG4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPQNBYG4",
     "description": "Smuxee Oak Sideboard Cabinet is the priciest pick in this lineup. Our sideboards have extra large storage space with spacious table tops and interiors for your everyday storage. This buffet cabinet adopts the design element of line grooves.\n\nCompared with Smuxee Walnut Sideboard Cabinet, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: this storage cabinet has an adjustable design for the internal dividers and is available in 3 heights.\n\nChoose this if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Large storage space",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517PYpc2LzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVCR964L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVCR964L",
     "description": "5\" Walnut is a strong alternative worth comparing directly against the top pick. This side board cabinet showcases vertical fluted panels that create a sophisticated textured look. Large storage space & adjustable shelf: features two spacious compartments with a 3-height adjustable middle shelf.\n\nIt sits close to Smuxee Walnut Sideboard Cabinet on paper, so the real decision comes down to a specific detail rather than a big capability gap: multi-functional for any space: this fluted cabinet effortlessly adapts to any space, use it as a stylish coffee bar in the living room, a functional buffet cabinet in the dining area, or a sleek entry way furniture.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Elegant fluted design",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IHSGRE2ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HHDSP11K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HHDSP11K",
     "description": "ComfyCorner 60\" Buffet Cabinet with Storage, Sideboard Buffet Table Black and is built around ample buffet cabinet with storage, positioning it for under 700 buyers specifically.\n\nVersatile Credenza Storage Cabinet is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 700, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Ample Buffet Cabinet with Storage",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ajYoPd4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR",
     "description": "ModernMate 60\" File Cabinet with Drawers & Door, Built-in Charging Station and is built around versatile storage design, positioning it for under 700 buyers specifically.\n\nBuilt-in Power Strip on Desktop is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 700, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Versatile Storage Design",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51B0gZeLlaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HHDMRY27?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HHDMRY27",
     "description": "ComfyCorner 60\" Buffet Cabinet with Storage, Sideboard Buffet Table Brown and is built around ample buffet cabinet with storage, positioning it for under 700 buyers specifically.\n\nVersatile Credenza Storage Cabinet is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 700, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Ample Buffet Cabinet with Storage",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WBOm-XBmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ23QBV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ23QBV9",
     "description": "ONBRILL 60\" Buffet Cabinet with Storage, 4 Doors & Adjustable Shelves Black and is built around ample storage space, positioning it for under 700 buyers specifically.\n\nMULTIPURPOSE CABINET is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 700, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "AMPLE STORAGE SPACE",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cqkZKhvuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ",
     "description": "ModernMate 63\" Lateral File Cabinet with Lock,2-Drawer Home Office Storage and is built around high-capacity multi-functional storage cabinet - engineered, positioning it for under 700 buyers specifically.\n\nSturdy & Heavy-Duty Construction - Built from is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 700, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "High-Capacity Multi-Functional Storage Cabinet - Engineered",

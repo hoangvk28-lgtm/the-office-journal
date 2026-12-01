@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "574",
     "imageUrl": "https://m.media-amazon.com/images/I/31C0AH1punL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6FGSF7Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6FGSF7Z",
     "description": "Honesty note: this is explicitly marketed as a US letter/legal box, not A4, though its generous 35-quart capacity and larger internal dimensions than a standard letter box give it the best realistic chance of accommodating A4 documents despite the minor size mismatch versus a purpose-built A4 box. Verify dimensions carefully against your specific A4 folder size before ordering. Largest capacity in this comparison, best chance of A4 fit despite size mismatch. On value, which is worth weighing if cost is your deciding factor between the two. On the other side, Verify your specific A4 folder dimensions before ordering.",
     "specs": [
       "US letter/legal sizing, generous capacity",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "546",
     "imageUrl": "https://m.media-amazon.com/images/I/31HnKVfkMlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NH31N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NH31N",
     "description": "Also US letter-sized rather than genuine A4, this more compact IRIS USA design is a reasonable alternative if you don't need the maximum 35-quart capacity of the top pick and are comfortable with the same dimensional caveat.\n\nLetter/Legal File Box with Latching Lid in this ranking, pricing between it and IRIS USA 35 Qt. Letter/Legal File Box with Latching Lid isn't directly comparable here.\n\nOn the other side, Verify A4 folder fit before ordering. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "US letter sizing, compact",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "77",
     "imageUrl": "https://m.media-amazon.com/images/I/410XaitYMWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWRFZPHW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWRFZPHW",
     "description": "A soft-sided tote design, this pick's semi-rigid frame is more forgiving of minor size mismatches than a rigid box's fixed dimensions, worth considering if you're struggling to find an A4-dimensioned rigid alternative.\n\nOn the other side, Small review count.",
     "specs": [
       "Soft-sided, semi-rigid frame",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,128",
     "imageUrl": "https://m.media-amazon.com/images/I/317LJOZfFQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V",
     "description": "This affordable US letter-size box carries the same dimensional caveat as the other picks in this comparison, included as a budget option for international buyers who've decided the size mismatch is acceptable for their specific documents.\n\nThe real tradeoff against that pick: Not A4-dimensioned.\n\nOn the other side, Basic latch closure.",
     "specs": [
       "US letter sizing",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "3,133",
     "imageUrl": "https://m.media-amazon.com/images/I/41GQ8rqDXhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L",
     "description": "This is the most well-reviewed US letter-size box in this comparison, a solid value alternative for A4 documents given the widespread lack of purpose-built A4 file boxes we found available in this research.\n\nOn the other side, US-market focused sizing.",
     "specs": [
       "US letter sizing",

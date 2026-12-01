@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31J4sKMMWHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCMZB1S2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCMZB1S2",
     "description": "Coffee Mug Warmer for Desk is the top pick in this comparison. Crafted with premium materials and a modern aesthetic, this coffee warmer complements any desk setup while ensuring long-lasting performance and easy cleaningcoffee heater for desk coffee mug warmer for desk. Features 3 adjustable heating settings (45 - 65 °c) allowing you to maintain the ideal coffee temperature with ease, ensuring your drink is warm without overheating coffee mug warmer for desk rechargeable mug warmer.\n\nAgainst Coffee Mug Warmer and Phone Charger, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Sleek & build",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rtYoSJBdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ3Q1LBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ3Q1LBG",
     "description": "Coffee Mug Warmer and Phone Charger is a strong alternative worth comparing directly against the top pick. 5w fast wireless charger and a heated cup warmer in one compact device., 55°c/65°c/75°c) to meet different heating needs.\n\nCoffee Mug Warmer for Desk covers similar ground, though sleek, minimalist appearance fits any desk decor is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "2-In-1 design for dual convenience",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fVtIS9AIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLL67SF4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLL67SF4",
     "description": "Coffee Mug Warmer with 15W Wireless Phone Charger & 3A USB Charging Port is a strong alternative worth comparing directly against the top pick. Keep drinks hot up to 149°f: featuring three temperature settings (113°f, 131°f, and 149°f), this coffee cup warmer keeps your coffee, tea, or milk warm for hours. With the high-tech polyimide (pi) film material, the warmer delivers fast, uniform heat without hot spots.\n\nSide by side with Coffee Mug Warmer for Desk, the real difference worth noting is safely melts wax cubes or heat scented candles without an open flame.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Keep drinks hot up to 149°f: featuring three temperature settings",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416bZwDx6KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC32ZNMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC32ZNMR",
     "description": "Mug Warmer, Portable Charger, Wireless Coffee Cup Warmer for Desk, 3 Temp is a strong alternative worth comparing directly against the top pick. Enjoy warm drinks anytime, anywhere. Customize your warmth with 3 heat levels (113°f (45°c) / 131°f (55°c)/ 149°f (65°c)).\n\nWeighing this against Coffee Mug Warmer for Desk, it’s also a portable power source ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Portable design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-1vQjbpBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MQCR8CL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MQCR8CL",
     "description": "USB Coffee Mug Warmer: Candle Wax Warmer Smart Electric Cup Warmer Charge is a strong alternative worth comparing directly against the top pick. This cup warmer has passed certification, us plug, keeps your favorite drinks warm at constant temperature (131°f/55°c). 8lbs/13oz) on thethe base, cup warmer will automatically turn on and warm up, and just remove the cup it will stop heating.\n\nSide by side with Coffee Mug Warmer for Desk, the real difference worth noting is mug warmer very suitable for home and office use, keeping you warm in cold weather.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "USB wired charging function",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313Xw7MV4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLJ11PD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLJ11PD6",
     "description": "House Gem Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. Choose 130°f, 150°f, or 176°f for coffee, tea, milk, or cocoa. The large high-temperature-resistant glass surface fits most flat-bottom ceramic, glass, and stainless-steel mugs.\n\nSet next to Coffee Mug Warmer for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Temperature as you wish",

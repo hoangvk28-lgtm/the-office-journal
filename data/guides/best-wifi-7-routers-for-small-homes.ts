@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,401 Amazon ratings",
     "reviews": "1,401 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41u8VJ6j2gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8",
     "description": "For a single-floor small home, 6GHz's shorter range matters less, this dual-band design avoids paying for range headroom that layout doesn't need in the first place.\n\nThe standout detail is that matched to small-home device counts and budget. Balancing that out, no 6GHz radio, though this matters less for single-floor homes.",
     "specs": [
       "Dual-band, matched to modest small-home device counts",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 124 Amazon ratings",
     "reviews": "124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41+YB6u0MUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR8TJSSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR8TJSSY",
     "description": "A genuine mid-tier step up from budget BE3600, appropriate for a small home wanting slightly more headroom without jumping to flagship BE9300+ capacity this audience doesn't need.\n\nBuilt-in VPN client and server functionality is a genuine bonus for a privacy-conscious small-home buyer, at a price still well matched to modest small-home priorities.\n\nVPN client and server functionality included.",
     "specs": [
       "Dual-band mid-tier",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,325 Amazon ratings",
     "reviews": "1,325 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kg9-1bsvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y",
     "description": "5Gbps ports, useful headroom if your small home has a fast internet plan or a wired NAS, without flagship-tier overspending.\n\nRated for 2,400 sq ft, real headroom beyond most small-home square footage, appropriate future-proofing without needing BE9300+ capacity.\n\n5Gbps ports for fast internet plans or NAS use. Both are worth keeping in mind before deciding.",
     "specs": [
       "Dual-band, dual 2.5Gbps ports",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,373 Amazon ratings",
     "reviews": "1,373 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21--ly92xtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW27FNG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW27FNG3",
     "description": "This pick shares significant needs overlap with our apartment-focused research, since small homes and apartments face similar single-router-sufficiency considerations.",
     "specs": [
       "Dual-band, rated for 2,000 sq ft, 50 devices",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 671 Amazon ratings",
     "reviews": "671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EClf31jxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQP4DNNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQP4DNNJ",
     "description": "For a small home with an unusual layout, multiple floors, or dead zones a single router can't reach, this 3-pack mesh system provides genuine multi-node coverage.\n\nMost small homes don't need this level of coverage, but for a home with real dead-zone problems, this avoids the future-proofing-versus-present-need overspend of jumping straight to a flagship single router instead.\n\nWired backhaul option if homeowner can run Ethernet. That said, overkill for a single-floor small home.",
     "specs": [
       "Dual-band mesh, 3-pack, up to 6,500 sq ft",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GY7RTMHiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPFF8H1C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPFF8H1C",
     "description": "Desktop Tape Dispenser Pink, Weighted Nonskid Base, Includes 6 Rolls of Tape is the top pick in this comparison. Keep your workspace organized and stylish with this desktop tape dispenser featuring a weighted nonskid base for stability. 71 inch x 1000 inches, ensuring long-lasting use for all your adhesive needs.\n\nSet next to 1 Pc White Tape Desk Dispenser Cute Tape Cloud Tape Cutter with Rainbow Novelty, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Keep your workspace organized and stylish with this desktop",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eBqUQXjsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDCMSPS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDCMSPS6",
     "description": "1 Pc White Tape Desk Dispenser Cute Tape Cloud Tape Cutter with Rainbow Novelty is a strong alternative worth comparing directly against the top pick. Cloud-shaped tape dispenser with rainbow accents adds a whimsical touch to any desk while providing practical functionality. Well suited to home, school, and office environments, suitable for various taping needs from gift wrapping to craft projects.\n\nAgainst Desktop Tape Dispenser Pink, Weighted Nonskid Base, Includes 6 Rolls of Tape, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Cloud-shaped tape dispenser with rainbow accents adds a whimsical",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is the best-value option in this roundup, priced lowest without a real capability gap. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nReplaceable core hub holds up to 1 in, a detail worth checking closely before choosing between this and Desktop Tape Dispenser Pink, Weighted Nonskid Base, Includes 6 Rolls of Tape.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Classic tape dispenser",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gh7ZAWRfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G",
     "description": "Scotch Magic Tape with Scotch Desktop Dispenser is a strong alternative worth comparing directly against the top pick. Rolls of scotch magic tape and tape dispenser mends rips and tears acquired during the holidays securely, permanently and invisibly. Clear tape that gives you a strong, secure and permanent seal using trusted 3m adhesive technology.\n\nSet next to Desktop Tape Dispenser Pink, Weighted Nonskid Base, Includes 6 Rolls of Tape, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Invisible tape",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/2174u6P7NCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2ZS1W32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2ZS1W32",
     "description": "Scotch Tape Dispenser is a strong alternative worth comparing directly against the top pick. Ideal choice for easy, one-handed dispensing when you need it. A reliable, classic design from scotch brand for your home, office or school.\n\nDesktop Tape Dispenser Pink, Weighted Nonskid Base, Includes 6 Rolls of Tape is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Ideal choice for easy",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vhPG65jlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YLS9G1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YLS9G1X",
     "description": "Desktop Tape Dispenser Heavy Duty Desk Accessories Floral Office Tape Dispensers is a strong alternative worth comparing directly against the top pick. Mini desktop office tape dispenser is small, easy to carry and store, does not take up too much desktop space, ideal for office, home or travel use. The comfortable design makes the user less likely to feel tired during frequent cutting operations, while saving the trouble of finding break points and pulling the tape.\n\nAgainst Desktop Tape Dispenser Pink, Weighted Nonskid Base, Includes 6 Rolls of Tape, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Roseup desktop tape dispenser is usually designed with intuitive one-handed operation mechanism",

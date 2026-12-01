@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BtULC3EGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G64NDX6G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G64NDX6G",
     "description": "KUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style is the top pick in this comparison. Nostalgic 90s & y2k aesthetic: retro oval small-frame design captures the iconic 90s and y2k vibe, adding a vintage-chic touch to any women’s outfit. Specialized lenses filter harmful blue light from tvs, phones, laptops, and digital screens, safeguarding eyes from long-term damage.\n\nSet next to TIJN Blue Light Blocking Glasses for Women Men Square Frame Nerd Eyeglasses, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Nostalgic 90s & y2k aesthetic",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YcgoFS0HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYNQZMB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYNQZMB6",
     "description": "TIJN Blue Light Blocking Glasses for Women Men Square Frame Nerd Eyeglasses is a strong alternative worth comparing directly against the top pick. Everyday blue light filtering - clear lenses are designed for daily screen use, helping filter blue light from computers, laptops, phones, tablets, and tvs while keeping a natural viewing tone. Classic square frame - a clean full-rim square frame gives these glasses a timeless everyday look for women and men, easy to pair with office, school, home, and casual outfits.\n\nAgainst KUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Everyday blue light filtering - clear lenses are designed for daily screen use",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413tIXgqAkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086C87M6Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086C87M6Z",
     "description": "Gleyemor Blue Light Glasses for Men Women is a strong alternative worth comparing directly against the top pick. Anti harmful blue light, 100%uv protection, reduce visual fatigue and headache from long time of working gaming on computers, without getting that harsh yellow found in other glasses.\n\nKUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Glasses dimension - lens width",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21nTq8nHsyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H282WHV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H282WHV",
     "description": "JM Aviator Blue Light Glasses Woman Men Clear Wire Frame Bluelight Glasses is a strong alternative worth comparing directly against the top pick. Retro metal aviator frame with acetate temple tips is comfortable against the skin, fits both men and women. Protect your eyes from harmful blue light when you watch tv, look at computer, tablet, smartphone or other electronic devices.\n\nSet next to KUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Retro metal aviator frame with acetate temple tips is comfortable against the skin",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yHMtouBWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081Y4C7G9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081Y4C7G9",
     "description": "Orange Blue Light Blocking Glasses for Better Sleep is a strong alternative worth comparing directly against the top pick. Migraine glasses - the path to fewer headaches starts with less eye strain during the day; your blue light blocker glasses help reduce harsh light similar to fl-41 glasses or light sensitivity computer glasses. Gaming glasses for men and women - nighttime gaming glasses made for better sleep so you can game on as late as you want; game hard and sleep well with your new orange blue light blocking gamer glasses.\n\nSet next to KUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Orange blue light blocking glasses for women & men",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51w1GUAgnZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CXTZ3Y8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CXTZ3Y8",
     "description": "5 Blue Light Blocking Reading Glasses for Women & Men is the premium option here, positioned above the rest on price. 50) - the path to fewer headaches starts with less eye strain during the day; your blue light glasses help reduce harsh light similar to fl-41 glasses or light sensitivity glasses.\n\nKUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Orange blue light blocking reading glasses for women",

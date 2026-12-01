@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pXMUsiNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5LZXS3W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5LZXS3W",
     "description": "This board's silver aluminum frame with reinforced corners is built for genuine durability rather than the flimsier plastic edges on some competitors, and it comes as a complete kit with 3 magnets and 3 vibrant markers, ready to use immediately out of the box.\n\nIts three layers of anti-scratch coating protect the writing surface over repeated use, and the double-sided design effectively doubles your usable writing area within the same compact footprint, backed by a stated 12-month replacement service.\n\nBest for buyers who want a complete, durable kit with markers and magnets included rather than a bare board.",
     "specs": [
       "10\" x 10\" double-sided magnetic board",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sEyXE5tML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091Y79CXZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091Y79CXZ",
     "description": "At the lowest price in this comparison, this board's 360-degree adjustable knob lets you switch between a flat writing surface, a standing desktop board, or a wall-mounted message board, more configuration flexibility than the fixed-stand Lumspax pick above.\n\nIts soft light reflection avoids the dazzling glare some cheaper boards produce under direct lighting, and at just the weight of two mobile phones, it's lightweight enough to move between rooms without hassle.\n\nBest for buyers who want the lowest price plus the flexibility to use the board flat, standing, or wall-mounted.",
     "specs": [
       "10\" x 10\" double-sided magnetic board",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FLEFa9xDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS",
     "description": "At 16 by 12 inches, this is nearly triple the writing area of the compact 10x10 picks above, useful for longer to-do lists or more detailed brainstorming rather than quick single notes.\n\nIts non-oxidizing aluminum frame stays clean-looking over time, and the value set includes 8 colored markers, 8 magnetic pieces, a magnetic eraser, and a marker holder, the most comprehensive accessory bundle in this comparison.\n\nBest for buyers who want meaningfully more writing space and the most comprehensive accessory bundle at this price.",
     "specs": [
       "16\" x 12\" double-sided magnetic board",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Ckkux64L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1MSGFZ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1MSGFZ8",
     "description": "This pick's sturdy 360-degree rotating stand specifically emphasizes smooth rotation for easy viewing and writing from either side, a useful detail if you frequently flip between the two writing surfaces during use.\n\nIts complete set includes 10 colorful markers, 4 magnets, and an eraser, and the stand stays securely positioned once adjusted to your preferred angle, keeping the board stable during active writing sessions.\n\nBest for buyers who want a smooth, secure rotating stand for frequently flipping between the board's two sides.",
     "specs": [
       "16\" x 12\" double-sided magnetic board",

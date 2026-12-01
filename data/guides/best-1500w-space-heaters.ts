@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WZB-QvgQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V6M3PDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V6M3PDX",
     "description": "Amazon Basics Ceramic Space Heater is the top pick in this comparison. Choose from three settings to suit your needs - high (1500w), low (900w), or fan only for air circulation without heat. 5“h, this space heater is easy to move and well suited to your home, office.\n\nWeighing this against DREO Space Heater, built-in tip-over protection, overheat protection, and a power indicator light for safe operation ends up being the detail that matters most for most buyers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Customizable heating options",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513K8M38uxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML",
     "description": "DREO Space Heater is a strong alternative worth comparing directly against the top pick. Dreo goes beyond the unexpected to deliver peace of mind with every room heater. This portable heater handle makes it easier to carry and is equipped with multiple heating levels and modes to heat as you like (power heat, eco, fan only).\n\nSet next to Amazon Basics Ceramic Space Heater, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Dreo space heaters for indoor combines hyperamics 1500w",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CGUODKPnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0895QVCYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0895QVCYC",
     "description": "Space Heater, 1500W Electric Heaters Indoor Portable with Thermostat is a strong alternative worth comparing directly against the top pick. The advanced ptc ceraming heating technology combined with the ultra-efficient fan will heat up any space faster and distribute the heat more evenly. Equipped with an adjustable thermostat, our space heater will keep you comfortable at all times.\n\nAmazon Basics Ceramic Space Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Get nice & toasty faster",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PAvBMbz7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K1HHS7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K1HHS7V",
     "description": "BLACK+DECKER Personal Ceramic Heater is the best-value option in this roundup, priced lowest without a real capability gap. Our heaters for indoor use help keep your personal space at home or in the office toasty warm and cozy so you can stay focused on work and not being cold. Enjoy 3 settings on your new office heater including fan only, low (750 watts), & high (1500 watts).\n\nAmazon Basics Ceramic Space Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Personal heater",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41btVkCnKmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002QZ11J6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002QZ11J6",
     "description": "Dr Infrared Heater DR-968 Portable Space Heater is the premium option here, positioned above the rest on price. Can heat up a large room with auto energy saving model with high and low feature. Dual heating systems featuring infrared quartz tube + ptc with 12-hour automatic shut-off timer.\n\nSide by side with Amazon Basics Ceramic Space Heater, the real difference worth noting is ir remote control, high pressure low noise blower with noise level 39 DB super quiet.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Can heat up a large room with auto energy saving model with high and low",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5nIlULzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095PP1GZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095PP1GZR",
     "description": "DREO Space Heaters for Indoor Use with Thermostat is a strong alternative worth comparing directly against the top pick. 34Db - almost as quiet as a library. Experience enhanced comfort in large rooms with the exclusive trackball system, engineered for smooth and whisper-quiet oscillation.\n\nAmazon Basics Ceramic Space Heater covers similar ground, though save on energy bills and live more sustainably is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Etl-certified safety",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kcwsiE0zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7",
     "description": "GiveBest Space Heater is a strong alternative worth comparing directly against the top pick. 2 In 1 heater fan: this ceramic heater offers dual heating modes (1500w/750w) plus a cool air fan, making it ideal for both winter and summer. These heaters are made of v0 flame retardant material avoiding any fire hazard.\n\nUpgrade ABS material applied, which is more flame resident, which is the main thing that distinguishes this pick from Amazon Basics Ceramic Space Heater.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "2 In 1 heater fan",

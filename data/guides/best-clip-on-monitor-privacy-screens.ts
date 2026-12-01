@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "67",
     "imageUrl": "https://m.media-amazon.com/images/I/41myUlG2izL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX3L5WQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX3L5WQ3",
     "description": "On price, it comes in below 2-Pack 24 Inch Hanging Privacy Screen Protector, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not a traditional side-bezel clip design.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "16",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZHkDWhuHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSRLXCYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSRLXCYY",
     "description": "Explicitly rated for frameless 23-24 inch monitors, where a traditional side-clip wouldn't have a bezel to grip, with a claimed 95 percent light blocking and 87 percent blue-light reduction at a 30-plus degree privacy angle.\n\nOn the other side, Cited performance figures are manufacturer claims, not independently verified.",
     "specs": [
       "23-24 inch, frameless-compatible",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "192",
     "imageUrl": "https://m.media-amazon.com/images/I/41IP3Vz5TqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX4W3M89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX4W3M89",
     "description": "On the other side, Higher price than the single-unit magnetic alternative below.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "192",
     "imageUrl": "https://m.media-amazon.com/images/I/41yjxeYbc-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F995XWNM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F995XWNM",
     "description": "The same design and rating as the 2-pack GUDTEKE pick above, sold as a single unit at a lower price for buyers with just one monitor.\n\nThe real tradeoff against that pick: Single unit only.\n\nOn the other side, Single unit only.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,564",
     "imageUrl": "https://m.media-amazon.com/images/I/41SBKw3J4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV",
     "description": "On the other side, Lower average rating than the top two picks.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "104",
     "imageUrl": "https://m.media-amazon.com/images/I/4119Podn3+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP48CZXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP48CZXG",
     "description": "On the other side, Lowest rating in this comparison.",
     "specs": [
       "24 inch (also fits 23.8 inch), 16:9 aspect ratio",
@@ -342,7 +342,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "The real tradeoff against that pick: Not a hanging or magnetic design, if that's specifically what you're looking for.\n\nOn the other side, Not a hanging or magnetic design, if that's specifically what you're looking for.",
     "specs": [
       "24 inch, 16:9 aspect ratio",

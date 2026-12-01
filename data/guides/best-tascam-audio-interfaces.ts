@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nKoAHIQmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N3DYGXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N3DYGXC",
     "description": "Tascam SERIES 102i 10 IN/2 OUT USB Audio Interface with MIDI is the top pick in this comparison. Two transparent, natural-sounding, ultra-low noise tascam ultra-hdda mic preamplifiers. One optical s/mux expansion port that accepts up to 8 channels of audio input (10 total inputs).\n\nHeld up against Tascam US-16x08 Rackmount USB Audio/MIDI Interface for Recording, both cover the basics equally well, what actually separates them is 2 ¼-inch analog outputs and dual headphone outputs for versatile monitoring.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Two transparent, natural-sounding, ultra-low noise tascam ultra-hdda",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h9gXPL-QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MIXF200?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MIXF200",
     "description": "Tascam US-16x08 Rackmount USB Audio/MIDI Interface for Recording is the priciest pick in this lineup. Captures 16 mic and line inputs to your computer with clear sound quality and advanced features to manage big sessions. Eight ultra-hdda microphone preamps deliver the cleanest and quietest operation in their class while delivering up to 56db of gain.\n\nThe gap between this and Tascam SERIES 102i 10 IN/2 OUT USB Audio Interface with MIDI isn't in the essentials, it shows up in an additional eight line inputs are provided, two of them switchable to instrument level for direct guitar or bass recording.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Captures 16 mic and line inputs",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41o85luqpDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08XWBK1RN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08XWBK1RN",
     "description": "Tascam US-42B MiNiSTUDIO Creator USB Audio Interface (US42B) is a strong alternative worth comparing directly against the top pick. Support for high-resolution recording formats up to 96khz/24-bit.\n\nTascam SERIES 102i 10 IN/2 OUT USB Audio Interface with MIDI covers similar ground, though 2 hdda (high definition discrete architecture) mic preamps is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Support for high-resolution recording formats",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ty6bmUmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB",
     "description": "Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface is a strong alternative worth comparing directly against the top pick. Pro performance with great pre-amps - achieve a brighter recording thanks to the high performing mic pre-amps of the scarlett 3rd gen. Get the well suited guitar and vocal take with - with two high-headroom instrument inputs to plug in your guitar or bass so that they shine through.\n\nWeighing this against Tascam SERIES 102i 10 IN/2 OUT USB Audio Interface with MIDI, studio quality recording for your music & podcasts - achieve pro sounding recordings with scarlett 3rd gen’s high-performance converters enabling you to record and mix at up to 24-bit/192khz ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Pro performance with great pre-amps",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fo0QEzlBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Q1V77NR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Q1V77NR",
     "description": "M-AUDIO M-Track Duo USB Audio Interface is a strong alternative worth comparing directly against the top pick. Podcast, record, live stream, this portable audio interface covers it all - USB sound card for mac or PC delivers 48khz audio resolution for pristine recording every time. Record guitar, vocals or line input signals with two combo XLR / line / instrument inputs with phantom power.\n\nTascam SERIES 102i 10 IN/2 OUT USB Audio Interface with MIDI lands in a similar spot overall, but the deciding factor between the two is everything you demand from an audio interface for fuss-free monitoring - 1/4\" headphone output and stereo 1/4\" outputs for total monitoring flexibility; USB/direct switch for zero latency monitoring.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Podcast, record, live stream, this portable audio",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31o0MuDJaPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08D8R6VFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08D8R6VFC",
     "description": "PreSonus AudioBox 96 25th Anniversary USB Audio Interface is a strong alternative worth comparing directly against the top pick. 0 interface for personal and portable recording. 2 high-quality class-a mic preamps make it easy to get a great sound.\n\nWeighing this against Tascam SERIES 102i 10 IN/2 OUT USB Audio Interface with MIDI, 2 high-headroom instrument inputs to record guitar, bass, and your favorite line-level devices, plus MIDI I/o ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Value-packed 2-channel USB 2.0 interface for personal",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TieZFBQtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07664LMPQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07664LMPQ",
     "description": "Mackie Audio Interface is the most affordable pick here that still clears the capability floor for this category. High-resolution 2 in x 2 out 24-bit/192khz recording with the musician collection of 23 plugins and instruments. Boutique-quality onyx mic preamp with class-leading fidelity and dynamic range and 48v phantom power for use with studio condenser mics.\n\nTascam SERIES 102i 10 IN/2 OUT USB Audio Interface with MIDI covers similar ground, though ¼” TRS input with hi-z switch for connecting guitar, bass, and more is what tips the choice one way or the other.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "High-resolution 2 in x 2 out 24-bit/192khz",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YXDxuGqNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJCK64XX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJCK64XX",
     "description": "Solid State Logic SSL 2 MKII is a strong alternative worth comparing directly against the top pick. Producers, podcasters, bus powered, mac/windows. 2 XLR mic preamps, 2 1/4\" line / hi-z in : 2 headphone out, 2 1/4\" line out.\n\n32-bit / 192 kHz ad/da converters : legacy 4K analog enhancement, a detail worth checking closely before choosing between this and Tascam SERIES 102i 10 IN/2 OUT USB Audio Interface with MIDI.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Producers, podcasters, musicians",

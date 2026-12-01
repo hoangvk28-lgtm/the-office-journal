@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F0HctxePL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLL354M2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLL354M2",
     "description": "LG 24G411A-B 24-inch Ultragear Full HD (1920 x 1080) IPS Gaming Monitor is the top pick in this comparison. Vivid color, fast response, total control - the 24\" ultragear fhd gaming monitor delivers vivid hdr10 color, ultra-smooth 120hz speed, and 1ms mbr clarity. Vivid color that puts you in the action - step onto the battlefield with hdr10 visuals and up to 99% srgb color gamut coverage.\n\n3ms, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vivid color, fast response, total control - the 24\"",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v-gwpa15L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4M14B9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4M14B9L",
     "description": "3ms is a low-cost pick that doesn't skip the essentials. This 27′′ aoc gaming monitor delivers crisp full HD visuals. Lightning-fast 200hz refresh rate and rapid 1ms mprt response time lets you target moving opponents with precision.\n\nSide by side with LG 24G411A-B 24-inch Ultragear Full HD (1920 x 1080) IPS Gaming Monitor, the real difference worth noting is this sleek gaming monitor is frameless on three sides, so you get minimal bezel distraction.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Sharp clarity",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mbktHibYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2348Q9Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2348Q9Z",
     "description": "ASUS TUF VG279QM5A 27 Inch 1080p 240Hz Fast IPS G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. Features a 1920 x 1080 resolution fast ips panel with 240hz refresh rate for fast paced gameplay. 3ms (min) response time for sharp gaming visuals with high frame rates.\n\nWeighing this against LG 24G411A-B 24-inch Ultragear Full HD (1920 x 1080) IPS Gaming Monitor, displaywidget center enables easy osd access and monitor settings adjustments with a mouse ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27-Inch full HD fast ips display",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OwPgqeuvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX78512M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX78512M",
     "description": "LG 27G414B-B 27-inch Ultragear IPS 1080p 144Hz 1ms G-Sync Gaming Monitor is a strong alternative worth comparing directly against the top pick. Vivid color, fast response, total control - the 27\" ultragear full HD ips gaming monitor delivers vivid hdr10 color, ultra-smooth 144hz speed, and 1ms mbr clarity. 144Hz refresh rate - enjoy fluid, gameplay with a 144hz native refresh rate.\n\nLG 24G411A-B 24-inch Ultragear Full HD (1920 x 1080) IPS Gaming Monitor lands in a similar spot overall, but the deciding factor between the two is dynamic action sync - don’t miss a beat.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Vivid color, fast response, total control - the 27\"",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412vDKkeuWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWKDR728?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWKDR728",
     "description": "LG 32G620B-B 32-inch Ultragear IPS QHD 200Hz 1ms G-Sync Gaming Monitor is a strong alternative worth comparing directly against the top pick. The large 32\" qhd (2560x1440) display delivers sharp detail and expanded screen space, giving you more room to track movement, manage hud elements, and stay fully locked into the action. With hdr10 support and up to 99% srgb coverage, scenes come alive with bold contrast and vivid color.\n\nLG 24G411A-B 24-inch Ultragear Full HD (1920 x 1080) IPS Gaming Monitor covers similar ground, though push the pace at 200hz - a blazing 200hz refresh rate keeps fast action sharp and controlled is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Large 32\" qhd (2560x1440) display delivers sharp detail and expanded screen space",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51o2SiG7u+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY4BT6RT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY4BT6RT",
     "description": "AOC 27\" Gaming Monitor FHD 260Hz Overclocked NVIDIA G-SYNC Compati. 27G51Z is a strong alternative worth comparing directly against the top pick. 27” Full HD ips display: experience crisp 1920x1080 resolution and vibrant colors on a 27-inch widescreen ips panel with wide 178° viewing angles and a 16:9 aspect ratio. Enjoy tear-free, stutter-free gameplay with adaptive-sync support that keeps visuals fluid and synchronized with your gpu.\n\nAgainst LG 24G411A-B 24-inch Ultragear Full HD (1920 x 1080) IPS Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27” Full HD ips display",

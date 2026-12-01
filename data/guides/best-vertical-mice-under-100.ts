@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ig2YzI5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT",
     "description": "This mouse's natural handshake position reduces muscular activity by a documented 10 percent compared to a standard mouse, a specific measured claim rather than vague ergonomic marketing, while its 57-degree vertical angle reduces wrist pressure with a comfortably positioned thumb rest. It has been designed and tested with criteria set out by leading ergonomists, matching the ergonomic credential rigor of Logitech's own Lift model.\n\nIts 4000 DPI high-precision sensor results in 4 times less hand movement compared to a traditional 1000 DPI mouse, reducing fatigue over long sessions, and a cursor speed switch instantly adjusts DPI with a single button touch. Its comfort-form textured rubber surface fits a variety of hand shapes, and FSC-certified paper packaging reflects a genuine sustainability commitment.\n\nBest for buyers who want documented, measured ergonomic benefits and Logitech's advanced high-precision optical sensor.",
     "specs": [
       "57-degree angle, ergonomist-tested, 4000 DPI sensor",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31o5C5jFQAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00427TAIK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00427TAIK",
     "description": "This mouse comes from Evoluent, the company that designed and introduced the world's first vertical mouse in 2002, a genuine category-defining pedigree no other pick in this comparison can claim. Its ergonomic handshake grip supports a natural hand position, reducing wrist strain and forearm twisting while specifically helping with carpal tunnel discomfort for long-term comfort.\n\nIts 4 pointer speeds with indicator lights and 6 customizable buttons offer precise control, and optional Evoluent Mouse Manager software for Windows provides nearly unlimited customization of button and wheel functions. Thoughtfully sculpted for medium to large hands, it includes a finger support to prevent the pinkie from rubbing the desk, and many global companies have selected it as an approved ergonomic solution for workplace wellness programs.\n\nBest for buyers who specifically want the original vertical mouse brand's design heritage and deep customization software.",
     "specs": [
       "Medium-large hands, 4 pointer speeds, 6 customizable buttons",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yJ414ytfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4TBZBSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4TBZBSP",
     "description": "This is Evoluent's wireless entry, switching instantly between wireless USB and Bluetooth connectivity using a power toggle, no drivers required for either connection method. Its sculpted ergonomic design supports the same natural handshake posture Evoluent pioneered, and 4 pointer speeds with a speed button and light on the bottom offer precise control adjustment.\n\nIts two fixed, non-programmable buttons are preset specifically for Copy and Paste, a convenient built-in shortcut for productivity-focused users who don't need full button customization. Designed for right-hand M-L sizing, it's built for daily use as a reliable anti-carpal tunnel mouse for home, office, or travel.\n\nBest for buyers who want Evoluent's original ergonomic heritage with wireless flexibility and built-in copy/paste shortcuts.",
     "specs": [
       "Right hand M-L, wireless USB/Bluetooth, 4 pointer speeds",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nb5ALnDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S",
     "description": "At the lowest price in this flagship-tier comparison, this mouse still delivers documented ergonomist certification, a 57-degree vertical shape tuned for small to medium hands, and a SmartWheel for smooth scrolling. It connects via Bluetooth Low Energy or Logi Bolt USB across Windows, macOS, iPadOS, Chrome OS, and Linux, the widest OS compatibility across this entire comparison.\n\nIts up to 2-year battery life remains the longest in this comparison, and its plastic parts include up to 70 percent certified post-consumer recycled content in the Graphite color, a genuine sustainability detail.\n\nBest for buyers who want documented ergonomic certification and exceptional battery life at the lowest price among flagship options.",
     "specs": [
       "Ergonomist-certified, 57-degree angle, small-medium hands",

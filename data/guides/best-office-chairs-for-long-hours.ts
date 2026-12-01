@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 14,478 Amazon ratings",
     "reviews": "14,478 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41TqMt5cRYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y8BXBX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y8BXBX8",
     "description": "The GABRYLLY is the most complete chair here for sitting through long days at a desk: a high mesh back, an adjustable headrest, flip-up arms and a 90- to 120-degree tilt lock.\n\nThe headrest and tilt lock make it easy to lean back on calls or between tasks, and the mesh back lets air through. Flip-up arms let it tuck under a desk.\n\nIt is the most expensive chair here at the time of writing. The listing does not detail seat width, weight capacity or whether the lumbar support adjusts.",
     "specs": [
       "High mesh back",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 165 Amazon ratings",
     "reviews": "165 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tetnrTgxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF9TKQTW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF9TKQTW",
     "description": "This big and tall chair is the pick for larger users who also want lumbar support they can position: it lists a 500 lb capacity, an extra-wide seat and height-adjustable lumbar.\n\nThick armrest pads and upgraded wheels are listed as well. Being able to move the lumbar up or down is the practical advantage over a fixed pad.\n\nThe listing does not give seat dimensions or mention seat depth adjustment, and the chair has fewer buyer reviews than most here.",
     "specs": [
       "Weight capacity: 500 lb",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 6,155 Amazon ratings",
     "reviews": "6,155 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51lpZXXyViL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG6V2XGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG6V2XGS",
     "description": "The TRALT 330 lb chair is the one to consider if heat is the problem: it uses mesh for the seat as well as the back, where many chairs use foam under you.\n\nIt lists a 330 lb capacity and costs about $126 at the time of writing.\n\nThe listing does not describe the lumbar support or seat depth adjustment. If adjustable lumbar matters more than a mesh seat, the other TRALT model lists it for less.",
     "specs": [
       "Mesh back and seat",
@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 4,362 Amazon ratings",
     "reviews": "4,362 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/412WYSRjpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQD3K8PJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQD3K8PJ",
     "description": "This TRALT model is the budget way to get adjustable lumbar in a mesh chair, for about $108 at the time of writing.\n\nAdjustable lumbar lets you move support closer to your lower back rather than accepting a fixed pad, which matters more the longer you sit.\n\nThe listing does not state a weight capacity or mention seat depth adjustment, and the seat material is not detailed.",
     "specs": [
       "Lumbar: adjustable",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 546 Amazon ratings",
     "reviews": "546 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41k6biuoUcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG547?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG547",
     "description": "The Fizzin combines a 400 lb capacity with adjustable lumbar and a breathable mesh design for about $110 at the time of writing, well below the 500 lb big and tall chair.\n\nThe thickened seat cushion may suit people who find thin seats uncomfortable, though foam under you tends to hold more heat than a mesh seat.\n\nIt has fewer buyer reviews than the TRALT chairs, and the listing does not give seat width.",
     "specs": [
       "Weight capacity: 400 lb",
@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 34,180 Amazon ratings",
     "reviews": "34,180 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41lDR7qjYlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS",
     "description": "The GTPLAYER is for people who want to put their feet up between tasks: it includes a built-in footrest, along with a 400 lb capacity and a high back.\n\nGTPLAYER lists pocket-spring lumbar support and a 3D saddle-shaped cushion. It is also one of the most widely reviewed chairs here.\n\nThe gaming styling will not suit every office, and the listing does not detail recline tension or seat depth.",
     "specs": [
       "Weight capacity: 400 lb",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 10,760 Amazon ratings",
     "reviews": "10,760 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rkQ70Jb6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09B3FJHHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09B3FJHHT",
     "description": "The LEMBERI is the lower-cost alternative to the GTPLAYER: a 400 lb chair with a reinforced footrest and a thickened steel frame for about $100 at the time of writing.\n\nIts linkage armrests move with the backrest, which LEMBERI presents as more natural when you recline.\n\nThe upholstery is PU leather, which holds more heat than mesh, and the listing does not describe the lumbar as adjustable.",
     "specs": [
       "Weight capacity: 400 lb",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 64,003 Amazon ratings",
     "reviews": "64,003 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41qkMtzBIdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQDM23S4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQDM23S4",
     "description": "The BestOffice is the lowest-cost chair here, at under $40 at the time of writing: a mid-back swivel chair with height adjustment and a breathable back.\n\nIt is the most widely reviewed chair in this guide. As a mid-back design with a fixed lumbar shape and a sponge seat, it offers less support and adjustment for long days than the other chairs.\n\nIf you can spend about $70 more, the TRALT adjustable-lumbar chair adds lumbar you can move.",
     "specs": [
       "Mid-back swivel",

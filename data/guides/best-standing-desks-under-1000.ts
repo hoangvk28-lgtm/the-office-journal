@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 10,101 Amazon ratings",
     "reviews": "10,101 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Nha7Yua3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0784HWPN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0784HWPN6",
     "description": "The VIVO V Series is the converter to consider for a two-monitor setup on a desk you want to keep: a 36-inch dual-monitor riser with a quick sit-to-stand mechanism and extensive, positive buyer feedback.\n\nIt was about $200 at the time of writing.\n\nIt is manual, needs a desk underneath, and costs more than several complete electric desks here.",
     "specs": [
       "Type: tabletop converter",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 15,560 Amazon ratings",
     "reviews": "15,560 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "The VIVO K Series is the lower-cost converter: 32 inches wide with a wide keyboard tray, supporting two monitors or a monitor and laptop, and with one of the largest bases of buyer feedback here.\n\nIt was about $140 at the time of writing.\n\nIt is manual, needs an existing desk, and has a smaller platform than the 36- and 42-inch VIVO models.",
     "specs": [
       "Type: tabletop converter",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,226 Amazon ratings",
     "reviews": "2,226 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ikoMgen5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9X3FDYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9X3FDYY",
     "description": "The HUANUO 32-inch is the cheapest way into an electric standing desk here: a complete desk with top, electric adjustment and 4 memory presets, at about $76 at the time of writing.\n\nIt comes in a light walnut finish.\n\nWhat you give up is surface: 32 inches suits a laptop or one small monitor, and it has no drawers or built-in power.",
     "specs": [
       "Desktop: 32\" wide, included",
@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,747 Amazon ratings",
     "reviews": "1,747 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41k4VBjAQzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWMNPW7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWMNPW7D",
     "description": "The Veken shows what a modest step up buys: a 55-inch surface, enough for two monitors, for about $110 at the time of writing.\n\nIt is a complete electric desk in white, with substantial buyer feedback.\n\nThe listing doesn't state depth, presets or motor warranty, and white shows scuffs.",
     "specs": [
       "Desktop: 55\" wide, included",
@@ -159,7 +159,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 11,572 Amazon ratings",
     "reviews": "11,572 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415He+cLvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B41YH9B6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B41YH9B6",
     "description": "The ErGear is the dependable standard-size option: a complete 48 x 24-inch black electric desk under $100 at the time of writing, with one of the largest and most positive bases of buyer feedback here.\n\nIts footprint suits most home offices.\n\nAt 24 inches deep it is tight for accessories, and the listing doesn't state motor warranty, presets or motor configuration.",
     "specs": [
       "Desktop: 48 x 24\", included",
@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 8,463 Amazon ratings",
     "reviews": "8,463 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418JjdqdnpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8MHPVPH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8MHPVPH",
     "description": "The FEZIBO is the ErGear's size with a different look: a maple-tone splice-board top on a white frame, at $99.99 at the time of writing, with a solid base of buyer feedback.\n\nA splice board is made from joined panels, so there's a visible seam.\n\nThe extra few dollars over the ErGear buy finish, not function. If you plan to clamp a monitor arm, check the top thickness, which the listing summary doesn't give.",
     "specs": [
       "Desktop: 48 x 24\" splice board, included",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 598 Amazon ratings",
     "reviews": "598 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41daFWT9JPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNH9SQT7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNH9SQT7",
     "description": "The VIVO 42-inch is the most expensive option here, at about $220 at the time of writing, and still a fraction of a $1,000 budget. It adds a built-in dual monitor stand for 13- to 30-inch screens to a wider riser.\n\nIt sits on an existing desk and needs no floor assembly.\n\nThe premium buys monitor positioning rather than more work surface, and it has less buyer feedback than the other VIVO converters.",
     "specs": [
       "Type: tabletop converter",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,316 Amazon ratings",
     "reviews": "5,316 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41oErF+y4gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZ7GXM4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZ7GXM4M",
     "description": "The Claiks matches the FEZIBO on size and price, with a rustic brown splice-board top on a black frame instead of maple and white.\n\nIt's a styling choice rather than a functional upgrade, and buyer feedback is slightly less positive than for the similarly priced desks.\n\nThe listing doesn't state motor warranty, and the splice board shows a seam.",
     "specs": [
       "Desktop: 48 x 24\" splice board, included",

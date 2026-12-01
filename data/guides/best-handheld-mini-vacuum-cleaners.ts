@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hwji9pb7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67",
     "description": "KMM Handheld Car Vacuum Cleaner is our overall pick in this lineup. The electric vacuum cleaner features a built-in 4000mAh battery with a fast-charging port. With just one-click disassembly, you can easily empty the dust cup and clean the vacuum.\n\nLYFUHUI Car Handheld Vacuum Cordless 13000 PA Suction Power is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Rechargeable battery & fast charging",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41itp26llGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDNTJFFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDNTJFFB",
     "description": "LYFUHUI Car Handheld Vacuum Cordless 13000 PA Suction Power is a strong alternative worth comparing directly against the top pick. The handheld vacuum is free to move to the car, office and other scenarios, especially suitable for small spaces (such as car seat clearance). Universal type-c interface, support fast charging, compatible with mobile phone chargers/power banks, convenient for outdoor use.\n\nKMM Handheld Car Vacuum Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Cordless and portable design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31346D81uFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7YS4MW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7YS4MW4",
     "description": "Shark Cyclone PET Handheld Vacuum is a strong alternative worth comparing directly against the top pick. Hypervelocity suction delivers deep- cleaning performance in a compact, lightweight design, ideal for tackling pet hair, carpet, upholstery, car interiors, and everyday messes wherever they happen. 6 lbs, this cordless handheld vacuum is effortless to carry, store, and maneuver from room to room, delivering powerful, reliable cleaning performance without the bulk or hassle.\n\nKMM Handheld Car Vacuum Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Hypervelocity suction delivers deep- cleaning performance in a compact",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ALDoWmkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQ7Y5ZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQ7Y5ZC",
     "description": "Vacuum/Air Duster Super Power Mini Car Vacuum Cleaner 4-in-1 air Blower Gun is a strong alternative worth comparing directly against the top pick. Vacuum/air duster with 3 sets of suction tips and 3 sets of spray tips is well suited to cleaning electronics like pcs and keyboards, as well as for home, car, and outdoor use. Vacuum/air duste features cutting-edge brushless motor technology, reaching up to 80,000rpm and delivering 21,000pa of suction power.\n\nThis mini vacuum/air duste is compact and portable, and comfortable to hold, a detail worth checking closely before choosing between this and KMM Handheld Car Vacuum Cleaner.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Vacuum/air duster",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5Bv-NHEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNR8GHWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNR8GHWY",
     "description": "SERVOMASTER Handheld Vacuum Cordless is the most affordable pick here that still clears the capability floor for this category. With the hand held vacuum cordless, you can move around freely and make your cleaning tasks more comfortable. This car vacuum has an ultra-high performance motor and powerful suction.\n\nSet next to KMM Handheld Car Vacuum Cleaner, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Cordless and rechargeable",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31W+SZi1DJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087HQRW2M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087HQRW2M",
     "description": "Bissell AeroSlim Cordless Handheld Vacuum is a strong alternative worth comparing directly against the top pick. Every bissell purchase helps save pets.\n\nKMM Handheld Car Vacuum Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Every bissell purchase helps save pets",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31amafoLpaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT9552BL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT9552BL",
     "description": "Dyson V8 Plus Cordless Vacuum is the premium option here, positioned above the rest on price. Motorbar cleaner head deep cleans all floor types. 3 Attachments to clean up high, down low, and everywhere in between.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Motorbar cleaner head deep cleans all floor types",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DgqiwzP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDP6YKSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDP6YKSS",
     "description": "FAOGO Car Vacuum Portable Cordless is a strong alternative worth comparing directly against the top pick. 35,000Pa ultra-strong suction & brushless motor: clean effortlessly with 35,000pa powerful suction, removing dust, pet hair, crumbs, and debris from cars, homes, and tight spaces. This handheld car vacuum provides six functions in one compact device with 11 accessories.\n\nSide by side with KMM Handheld Car Vacuum Cleaner, the real difference worth noting is this cordless handheld vacuum is designed for hassle-free cleaning.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "35,000Pa ultra-strong suction & brushless motor: clean effortlessly with 35,000pa powerful suction",

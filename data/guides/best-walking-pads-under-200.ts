@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u0-G8pZhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HB4J2MCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HB4J2MCR",
     "description": "0 MPH, plus an 18% incline climbing mode, the most complete mode range in this comparison.\n\n5HP brushless motor runs under 40 DB, quieter than the QuietClimb pad from the lower tier. A magnetic remote snaps onto the handrail so it doesn't get lost.\n\nBest for buyers who want a genuine dual-mode walking-to-running pad with entertainment features.",
     "specs": [
       "0.6-7.0 MPH, 18% incline, foldable handrail",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bbfWHDcXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2ZK7NDB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2ZK7NDB",
     "description": "6-4 mph, give you a genuine speed range split by use case. A magnetic remote back attaches securely to the treadmill when not in use, preventing it from getting lost.\n\nCompared to the Bluetooth speaker pick above, this one focuses on app-based fitness tracking and reporting rather than entertainment features, positioning it for buyers who prioritize data over ambiance. The one-key mute function on the remote lets you quickly quiet the unit during calls.\n\nBest for buyers who want detailed app-based workout reports and data tracking.",
     "specs": [
       "0.6-6.2 mph running, 0.6-4 mph folding walk mode",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VPQ-jf2rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HHCY9KLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HHCY9KLW",
     "description": "This pad's dual display setup gives you two separate screens for tracking stats, a distinct layout from the single-display picks in this comparison. Its 4 adjustable incline levels up to 15% and RGB lighting provide both workout flexibility and visual customization at the same price as the Bluetooth speaker pick above.\n\nCompared to the 18% incline pick, this one tops out slightly lower at 15% incline but adds a dual-display layout for more information at a glance during use. 5HP motor and 350 lb capacity match the higher-end picks in this tier.\n\nBest for buyers who want a dual-display setup with strong incline flexibility at the same price point.",
     "specs": [
       "4 incline levels, up to 15%, dual display",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YYSPCg0IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBV9SF8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBV9SF8V",
     "description": "This pad's height-adjustable handlebar spans 35 to 43 inches, specifically designed to suit users of different heights and whole families, a genuine ergonomic feature none of the other picks in this tier offer. Its 40x16 inch belt is the largest running surface in this comparison, with 8 silicone shock absorbers plus 2 rubber pads and a 7-layer anti-slip belt.\n\nCompared to the UREVO pick, this one provides a physical folding desktop for a phone, pad, or laptop when the display screen is put down, adding genuine workspace functionality. A lifetime customer support commitment backs the 1-year warranty.\n\nBest for buyers who want an adjustable handlebar height and the largest belt surface for family use.",
     "specs": [
       "35-43in adjustable handlebar, 40in x 16in belt",

@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "This pad automatically adjusts fan speed based on system temperature instead of relying on a fixed manual setting, and the listing states its 140mm brushless fan spins up to 3000 RPM inside an airtight foam-sealed chamber. Three magnetic frame sizes let it adapt from a 14 inch ultrabook up to an 18 inch gaming chassis, which covers both ASUS ZenBook and larger ROG bodies.\n\nAutomatic fan speed adjustment based on temperature. On price, it's actually priced above llano V12 Gaming Laptop Cooling Pad Laptop Cooler Laptop Cooling Fan Stand, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Overkill for a light ZenBook or VivoBook that runs cool already.",
     "specs": [
       "140mm brushless fan, up to 3000 RPM",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "5 inch turbo fan combined with sealed foam, and the listing states a 44 degree Celsius reduction in 90 seconds under a combined CPU and GPU load, which is the kind of sustained heat output a ROG or TUF gaming laptop generates under a demanding game or render. 6 to 19 inches, matching most ROG and TUF body sizes.\n\nOn the other side, RGB lighting adds cost without adding cooling.",
     "specs": [
       "5.5 inch turbo booster fan",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MNLZRfO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1",
     "description": "This pad spreads cooling across six smaller fans rather than one large turbo fan, with vents on both the top and bottom of the case for airflow from multiple directions. 3 inch TUF and ROG laptops need for a comfortable typing angle.\n\nOn the other side, Less proven for sustained heavy loads than the pricier picks above.",
     "specs": [
       "6 transparent cooling fans",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41famjBML2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449",
     "description": "3 inches, which covers ASUS ROG's largest desktop-replacement models better than most pads in this guide. An LCD readout controls fan speed and RGB lighting, and eight height settings give a wide range of typing angles for a laptop this size.\n\nThe real tradeoff against that pick: Larger footprint takes up more desk space.\n\nOn the other side, RGB and LCD extras add cost without adding cooling.",
     "specs": [
       "9 cooling fans, top and bottom vent design",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Jqy02xExL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN",
     "description": "The listing states noise stays under 40 DB, which matters for a VivoBook used in shared spaces like a dorm room or open office.\n\nOn the other side, Alloy mesh surface offers less heat conduction than a solid aluminum plate.",
     "specs": [
       "9 fans, up to 2600 RPM",
@@ -360,7 +360,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "72 inch fan with four smaller fans, and two switches let you run just the center fan, all four side fans, or all five together. That flexibility suits a thin ZenBook, since light workloads only need the small central fan while heavier tasks can call on the full array.\n\nOn the other side, Blue LEDs add a cosmetic touch some ultrabook users may not want.",
     "specs": [
       "5 fans (1 large, 4 small), blue LEDs",
@@ -391,7 +391,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "This pad runs three fans at 1200 RPM in a slim profile designed to slip into a laptop bag alongside a thin ZenBook or lighter VivoBook. The low-profile build prioritizes portability over the raw fan count of the gaming-oriented picks in this guide, which fits how most ultrabook owners actually use their laptop, moving between locations rather than sitting stationary for long sessions.\n\nThe real tradeoff against that pick: Fewer fans mean less total airflow than the picks above.\n\nOn the other side, No height adjustment beyond the built-in tilt.",
     "specs": [
       "3 fans, 1200 RPM",
@@ -421,7 +421,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "This pad offers a straightforward three-fan design with two adjustable height settings and a metal mesh surface for stable laptop contact. 6 to 17 inch laptops, which covers larger VivoBook and some lighter ROG or TUF models depending on the exact chassis dimensions.\n\nOn the other side, Better suited to light or moderate loads than sustained gaming.",
     "specs": [
       "3 ultra-quiet fans",

@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "51",
     "imageUrl": "https://m.media-amazon.com/images/I/31XsRKHF0uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHJ4YM1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHJ4YM1X",
     "description": "This is explicitly marketed as 'slim' by IRIS USA, a narrow-footprint design confirmed for letter-size hanging files, though its small review count means less proven long-term reliability than the standard-size IRIS USA alternatives.\n\nOn price, it comes in below STAPLES Slim Portable File Tote, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No lock.",
     "specs": [
       "Explicitly slim, narrow footprint",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "1",
     "imageUrl": "https://m.media-amazon.com/images/I/31XbH3gO1KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTWSYYCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTWSYYCC",
     "description": "Honesty note: this pick's well suited rating comes from an extremely small review count (just 1), so treat it as unproven rather than confidently recommended, though a 2-pack of slim, letter-size totes is a reasonable option for two narrow-footprint boxes.\n\nOn the other side, No lock.",
     "specs": [
       "Slim, narrow footprint",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "867",
     "imageUrl": "https://m.media-amazon.com/images/I/41BoSK8sBwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK3BCNFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK3BCNFQ",
     "description": "Honesty note: this is marketed as compact rather than explicitly 'slim,' but its cardboard footprint is narrower than a standard plastic box, and it carries a far stronger review count than the dedicated slim picks in this comparison.\n\nOn the other side, No lid seal or lock.",
     "specs": [
       "Compact cardboard, narrower than standard boxes",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "3,133",
     "imageUrl": "https://m.media-amazon.com/images/I/41GQ8rqDXhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L",
     "description": "Included as a direct comparison point: this is the standard-width version of the same IRIS USA product line as our top pick, useful for confirming exactly how much width the 'slim' variant saves.\n\nThe real tradeoff against that pick: Not the narrow footprint this guide focuses on.\n\nOn the other side, No lock.",
     "specs": [
       "Standard width, not slim",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,128",
     "imageUrl": "https://m.media-amazon.com/images/I/317LJOZfFQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V",
     "description": "This tote-style Staples box has a naturally narrower profile than a boxy rigid design due to its soft-sided construction, a reasonable budget alternative if a dedicated slim-labeled box's small review counts concern you.\n\nOn the other side, Basic latch closure.",
     "specs": [
       "Tote-style, naturally narrower profile",

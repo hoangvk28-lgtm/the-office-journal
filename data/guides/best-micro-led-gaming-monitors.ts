@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bCUSiVRQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ5KN8HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ5KN8HB",
     "description": "Sceptre Curved 24-inch Gaming Monitor 1ms 100Hz 1500R DisplayPort HDMI X2 Eye is the strongest all-around choice here. Experience vibrant and true-to-life colors with a 100% srgb color gamut performance, ensuring accurate and stunning visuals for all your creative and multimedia tasks. Seamlessly link your devices to our two HDMI ports and one displayport providing up to 100hz refresh rate, ensuring not only versatile connectivity but also a buttery-smooth visual experience for both work and play.\n\nTCL 27G64 27 Inch 1440P QD Mini LED Gaming Monitor covers similar ground, though protect your eyes and enhance your comfort with blue-light shift technology is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "True to life colors",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jhE1NO9nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF4QPPM9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF4QPPM9",
     "description": "TCL 27G64 27 Inch 1440P QD Mini LED Gaming Monitor is a strong alternative worth comparing directly against the top pick. 27\" Gaming monitor with qhd (2560x1440) resolution: crisp and clear visuals with lifelike detail on a spacious 27\" screen for gaming, streaming, or everyday use. Tcl's qd-mini LED delivers stunning brightness and precision for serious gamers seeking a truly immersive session.\n\nSceptre Curved 24-inch Gaming Monitor 1ms 100Hz 1500R DisplayPort HDMI X2 Eye is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27\" Gaming monitor with qhd (2560x1440) resolution: crisp",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UxNk-1ciL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ2H6LK4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ2H6LK4",
     "description": "INNOCN 27\" 2K 1440P 320Hz Mini LED Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5 milliseconds gray to gray (gtg) response time, allowing gamers to enjoy a smooth gaming experience. The fully upgraded picture clarity and smoothness upgrade technology provides the best visual effects for gaming and viewing.\n\nGa27t1m mini LED gaming monitor adopt frame-less and ultra slim design, hassle-free to install, which is the main thing that distinguishes this pick from Sceptre Curved 24-inch Gaming Monitor 1ms 100Hz 1500R DisplayPort HDMI X2 Eye.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "New 27 inch 2k qhd 1440p 320hz mini LED",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vfm9-s-FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF4285QG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF4285QG",
     "description": "TCL 32G64 32 Inch 1440P (QHD) QD Mini LED Gaming Monitor is a strong alternative worth comparing directly against the top pick. 32” Gaming monitor with qhd (2560x1440) resolution: crisp and clear visuals with lifelike detail on a large 32′′ screen, well suited to gaming, streaming, or everyday use. Tcl’s qd-mini LED delivers stunning brightness and precision, just what serious gamers need for a truly immersive session.\n\nSet next to Sceptre Curved 24-inch Gaming Monitor 1ms 100Hz 1500R DisplayPort HDMI X2 Eye, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "32” Gaming monitor with qhd (2560x1440) resolution: crisp",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ymhIoSM4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FL77WBFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FL77WBFN",
     "description": "CRUA 32\" FHD 1080P 240Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 240Hz gaming monitor: experience ultra-smooth gameplay with a 240hz refresh rate and amd freesync, reducing screen tearing, stutter, and motion blur for clearer, more responsive visuals. 32\" Curved monitor: the 32-inch 1800r curved screen creates a more immersive viewing experience, while the va panel, 3500:1 contrast ratio, and 178° wide viewing angles deliver deep blacks and vivid detail.\n\nSet next to Sceptre Curved 24-inch Gaming Monitor 1ms 100Hz 1500R DisplayPort HDMI X2 Eye, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "240Hz gaming monitor: experience ultra-smooth gameplay with a 240hz refresh rate and amd freesync",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RjKxLDPvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP45L1BH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP45L1BH",
     "description": "Msi MAG 274QPF X30MV 27-inch 2560 x 1440 (QHD) Gaming Monitor is a strong alternative worth comparing directly against the top pick. Improves HDR with full-array local dimming and 1,152 zones for deeper blacks and brighter highlights. Ensures the intensity and purity of colors when gaming.\n\nVesa-certified eye-catching details through precise contrast and shadow adjustment, which is the main thing that distinguishes this pick from Sceptre Curved 24-inch Gaming Monitor 1ms 100Hz 1500R DisplayPort HDMI X2 Eye.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improves HDR with full-array local dimming",

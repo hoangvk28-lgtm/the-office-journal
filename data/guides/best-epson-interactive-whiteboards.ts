@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YCRk5F8uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SVVT9QV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SVVT9QV",
     "description": "The BrightLink 725Wi is an ultra-short-throw 3LCD projector at 4000 lumens brightness, using genuine 3LCD technology rather than DLP for uncompromising color accuracy, projecting a widescreen WXGA image in nearly any room setting.\n\nPC-free projection via USB port means presentations can run without a connected laptop, and the HDMI interface handles both video and audio in a single cable, positioning this as projector-interactive hardware rather than an all-in-one flat panel.",
     "specs": [
       "Ultra-short-throw 3LCD, 4000 lumens",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Qg7lLoYPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N6L8QMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N6L8QMG",
     "description": "The BrightLink 695Wi supports up to 6 simultaneous users drawing, sharing, and collaborating with pen- and touch-based interactivity, a multi-user projector system rather than single-presenter hardware.\n\nAt 3500 lumens brightness and an ultra-short-throw design, it produces a 100-inch image from as little as 11 inches away with virtually no shadow interference, and wireless content sharing lets mobile devices join the big screen for individualized learning.",
     "specs": [
       "Ultra-short-throw, 3500 lumens",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lRIesLhHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHSPLRR4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHSPLRR4",
     "description": "The EX3290 reaches up to 300 inches of image size, four times the size of a 75-inch flat panel, at 4000 lumens of both color and white brightness, letting it display clearly even in well-lit rooms rather than requiring a darkened space.\n\n3-Chip 3LCD technology displays 100% of the RGB color signal for every frame without the rainbowing artifacts some single-chip DLP projectors show, and two HDMI ports let you connect a laptop plus a streaming device like Fire TV or Chromecast simultaneously.",
     "specs": [
       "Up to 300in image, 4000 lumens",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21nHlG8DdOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BDQ84L6Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BDQ84L6Z",
     "description": "The CO-W01 is portable, a sleek, lightweight design that fits in a backpack, delivering up to 300-inch images at 3000 lumens of color and white brightness using the same 3-chip 3LCD technology as Epson's larger projectors.\n\nBuilt-in HDMI streaming compatibility with Apple TV, Roku, Amazon Fire TV, or Android TV means this can double as a portable home theater unit outside of presentation use, a genuine dual-purpose positioning most fixed classroom projectors don't offer.",
     "specs": [
       "Portable, backpack-friendly, up to 300in image",

@@ -172,7 +172,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41r-g4mzwpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y",
     "description": "Since a genuine dedicated four-monitor switch isn't reliably available in the current market, this three-monitor switch represents the highest monitor count we could verify with confirmed product data.\n\nHighest verified monitor count switch in this research. On price, it comes in below KVM Switch 3 Monitors 2 Computers 4K@120Hz Displayport and 4K@60Hz HDMI USB C KVM Switch Dock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Cable management gets more complex with three-plus monitors.",
     "specs": [
       "3 monitors, 2 computers",
@@ -202,7 +202,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/414CqbIpl1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX1D9MCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX1D9MCB",
     "description": "A high 4K@120Hz refresh rate via DisplayPort across three monitors, the closest realistic option for buyers wanting maximum switched display count with smooth motion.\n\nOn the other side, A fourth display requires a separate native output or a second switch.",
     "specs": [
       "3 monitors, 2 computers",

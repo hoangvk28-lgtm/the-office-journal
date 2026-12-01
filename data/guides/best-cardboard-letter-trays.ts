@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c8iUWbcAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPLY8DDR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPLY8DDR",
     "description": "Rossesay 3 Pcs Charcuterie Letters ONE 12\" Fillable Tray Food Serving is our overall pick in this lineup.\n\nAgainst Rubbermaid Regeneration Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Package content",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rveKpDq9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001603YQU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001603YQU",
     "description": "Rubbermaid Regeneration Letter Tray is a strong alternative worth comparing directly against the top pick. The newest wave in plastic! Holds a4 size documents and folders.\n\nAgainst Rossesay 3 Pcs Charcuterie Letters ONE 12\" Fillable Tray Food Serving, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Newest wave in plastic",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416WF8pTwPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO",
     "description": "Fellowes Workstation 3\" Letter Desk Tray Organizer is the best-value option in this roundup, priced lowest without a real capability gap. Get organized-get organized with this 3\" desk bin.\n\nRossesay 3 Pcs Charcuterie Letters ONE 12\" Fillable Tray Food Serving covers similar ground, though ideal for any space you need to organize such as desk, pantry, closet, laundry room is what tips the choice one way or the other.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Get organized-get organized with this 3\" desk bin",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eoX-8genL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4JZKYTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4JZKYTB",
     "description": "EXYGLO 30 Pack Stackable Cardboard Desk Organizer Trays is the priciest pick in this lineup. Including 30 packs of 12\"x9\"x3\" stackable cardboard organizer trays, with sufficient quantity for daily use, a worthwhile choice for sorting and organizing items. Keep your space tidy and optimize your management with our stackable cardboard trays.\n\nAgainst Rossesay 3 Pcs Charcuterie Letters ONE 12\" Fillable Tray Food Serving, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Adequate quantity",

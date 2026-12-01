@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lt0+PGqDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZR9TMBJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZR9TMBJ",
     "description": "ASUS TUF Gaming VG27AQ3A 27 Inch 1440p 180Hz G-SYNC Gaming Monitor is the top pick in this comparison. 27-Inch qhd (2560 x 1440) gaming monitor with 180hz refresh rate designed for professional gamers and immersive gameplay. Elmb sync technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nLG 24G411A-B 24-inch Ultragear Full HD (1920 x 1080) IPS Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-resolution qhd gaming display",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F0HctxePL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLL354M2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLL354M2",
     "description": "LG 24G411A-B 24-inch Ultragear Full HD (1920 x 1080) IPS Gaming Monitor is a strong alternative worth comparing directly against the top pick. Vivid color, fast response, total control - the 24\" ultragear fhd gaming monitor delivers vivid hdr10 color, ultra-smooth 120hz speed, and 1ms mbr clarity. Vivid color that puts you in the action - step onto the battlefield with hdr10 visuals and up to 99% srgb color gamut coverage.\n\nASUS TUF Gaming VG27AQ3A 27 Inch 1440p 180Hz G-SYNC Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Vivid color, fast response, total control - the 24\"",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519yG3CUXUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW",
     "description": "Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant visuals for exhilarating gameplay that’s more immersive than ever before. Qhd resolution (2560 x 1440) boasts incredibly detailed, pin-sharp images.\n\nASUS TUF Gaming VG27AQ3A 27 Inch 1440p 180Hz G-SYNC Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51iyj81O+ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1DZ7WN8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1DZ7WN8",
     "description": "Samsung 27” Odyssey G5 (G50F) Series QHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 27” odyssey g5 qhd gaming monitor delivers brilliant visuals for exhilarating gameplay that’s more immersive than ever before. Hdr10 provides brighter highlights and nuanced shadows for added depth.\n\nAgainst ASUS TUF Gaming VG27AQ3A 27 Inch 1440p 180Hz G-SYNC Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 27” odyssey g5 qhd gaming monitor delivers brilliant",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mbktHibYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2348Q9Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2348Q9Z",
     "description": "ASUS TUF VG279QM5A 27 Inch 1080p 240Hz Fast IPS G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. Features a 1920 x 1080 resolution fast ips panel with 240hz refresh rate for fast paced gameplay. 3ms (min) response time for sharp gaming visuals with high frame rates.\n\nASUS TUF Gaming VG27AQ3A 27 Inch 1440p 180Hz G-SYNC Gaming Monitor lands in a similar spot overall, but the deciding factor between the two is displaywidget center enables easy osd access and monitor settings adjustments with a mouse.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27-Inch full HD fast ips display",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ye85h00EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZZHK6X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZZHK6X",
     "description": "LG 27GS75Q-B 27-inch Ultragear QHD (2560x1440) Gaming Monitor is a strong alternative worth comparing directly against the top pick. Ascend your game with the speed of ultragear - experience next-level qhd gaming performance. Gear up for smooth gameplay at up to 200hz refresh rate and 1ms gtg.\n\nSet next to ASUS TUF Gaming VG27AQ3A 27 Inch 1440p 180Hz G-SYNC Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ascend your game with the speed of ultragear - experience next-level qhd gaming performance",

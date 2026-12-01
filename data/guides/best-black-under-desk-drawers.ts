@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VVJNWXoYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7BJ58FC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7BJ58FC",
     "description": "OLIXIS 5 Drawer File Cabinet with Wheels is the top pick in this comparison. Organize effortlessly with our 5-drawer file cabinet, offering large capacity to declutter your space. Enjoy noiseless drawer movement thanks to steel ball-bearing slides, ensuring a quiet environment.\n\nSet next to 5 Drawer File Cabinet with Wheels, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Spacious & versatile storage",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wc3nTJveL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH54GTM3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH54GTM3",
     "description": "5 Drawer File Cabinet with Wheels is a strong alternative worth comparing directly against the top pick. Organize effortlessly with our 7-drawer file cabinet, offering large capacity to declutter your space. Equipped with 4 smooth-rolling casters (2 with brakes), enjoy noiseless drawer movement thanks to steel ball-bearing slides, ensuring a quiet environment.\n\nOLIXIS 5 Drawer File Cabinet with Wheels covers similar ground, though we highly recommend two-person installation for speed and ease is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Spacious & versatile storage",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31N3ejChRtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1579M7W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1579M7W",
     "description": "Yuntop 1 Pcs Under Desk Drawer is a low-cost pick that doesn't skip the essentials. No need to punch holes for installation. 1inch; the large capacity can store items of various sizes, such as pens, erasers, calculators, earphones and remote controls, etc.\n\nOLIXIS 5 Drawer File Cabinet with Wheels is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Under desk drawer",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sJzcnhnEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBGDNFX2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBGDNFX2",
     "description": "Approgreent 3 Drawer File Cabinet for Home Office is a strong alternative worth comparing directly against the top pick. This office file cabinet features three drawers, including a bottom drawer specifically designed to accommodate a4, letter, and legal-size files. The file cabinets for home office is equipped with four wheels, allowing easy mobility within your office space.\n\nAgainst OLIXIS 5 Drawer File Cabinet with Wheels, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Versatile storage",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41U+we1pLtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKB16Y78?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKB16Y78",
     "description": "23\" Under Desk Drawer Storage Organizer is a strong alternative worth comparing directly against the top pick.\n\nOLIXIS 5 Drawer File Cabinet with Wheels is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "See full specifications on the product listing"
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VirGn6CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TVVCGRX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TVVCGRX",
     "description": "Under Desk Drawer Storage Organizer is a strong alternative worth comparing directly against the top pick. The large drawer contains frequently used areas and infrequently used areas. Screw installation or double sided adhesive installation.\n\nAgainst OLIXIS 5 Drawer File Cabinet with Wheels, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Storage and organizer",
@@ -378,7 +378,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xupLm+pbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TT6KS9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TT6KS9L",
     "description": "DEVAISE 5-Drawer Filing Cabinet is the premium option here, positioned above the rest on price. This 5-drawer chest dresser can perfectly match with any color schemes and tones, simple design and practicality is well suited to office, studio, kitchen. Crafted from durable particle board for a long-term use, eco-friendly board is scratch resistant and water resistant.\n\nOLIXIS 5 Drawer File Cabinet with Wheels covers similar ground, though the dresser equipped with 4 casters, 2 front casters with braking function is what tips the choice one way or the other.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Multiple occasions",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41j71FPQVAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHSGBTRX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHSGBTRX",
     "description": "Under Desk Drawer Slide Out Attachment is a strong alternative worth comparing directly against the top pick. Elevate your workspace with our undermount desk drawer, made of premium carbon steel and a matte black finish. Our workbench drawers offer dedicated cable holes and included cable clips as an added feature, well suited to those who appreciate a clean setup.\n\nAgainst OLIXIS 5 Drawer File Cabinet with Wheels, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Elevate your workspace with our undermount desk drawer",

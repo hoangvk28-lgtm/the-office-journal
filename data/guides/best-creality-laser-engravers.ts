@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kc+d-Ss0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9BZS3PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9BZS3PX",
     "description": "Creality Laser Engraver Machine 10W Output Power is the pick that surprised us most in this lineup. Creality class ⅲa laser engraver machine has 72000mw machine power and 10w output power. Creality cutter and engraver machine has the anti-uv filter acrylic on the cutting laser machine module filters 97% of uv rays to protect your eyes and those around you.\n\nCreality laser engraver can be compatible with various mature engraving software, lightburn for experirenced laser user and lasergrbl for new laser user. The creality laser engraver can usually be assembled in 10-20 minutes. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Creality class ⅲa laser engraver machine has 72000mw machine power",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Xz-SgweL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8",
     "description": "Creality Falcon 10W Laser Engraver Machine is the pick that surprised us most in this lineup. The creality falcon 10w laser engraver and cutter machine delivers an effective power of 72w, effortlessly cutting through 12mm wood boards and 5mm black acrylic in one pass. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.\n\nThis cutter and engraver machine has an anti-uv filter acrylic on the end of the laser module, which can reduce 97% of ultraviolet rays, effectively preventing it from harming you and your eyes. The laser engraving machine compatible with lightburn (win 7 / win 8/ win 10/win xp system) and lasergrbl (window /mac /linux system). Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Creality falcon 10w laser engraver and cutter machine delivers an effective",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PpoP+4MVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW8S2D6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW8S2D6Y",
     "description": "CREALITY FALCON 10w Laser Engraver punches above its price tier. The laser engraver provides 10000mw output power and laser class 4, which can cut a 12 mm wood board or 3mm black acrylic in one pass at a speed up to 10000mm/min. The laser engraver machine can be assembled in 10-20 minutes.\n\nIt doesn't stop there either. The creality rotary kit pro offers a range of functions, accommodating objects of various shapes with its adjustable jaws. Compatible with lasergrbl and lightburn, support a variety of systems, including windows and macos. That combination alone makes it worth a second look.",
     "specs": [
       "Laser engraver provides 10000mw output power and laser class 4, which",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xym1Xl1kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDWFXKG8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDWFXKG8",
     "description": "What sold us on Creality Falcon A1 Pro 20W Laser Engraver is simple. Smart touch screen & app control- the creality falcon a1 pro 20w laser engraver machine boasts a sleek, smartphone-style touchscreen for effortless, cable-free operation. 3× faster speed & 8 safety shields- creality a1 pro 20w laser engraver outpaces its peers with speeds up to 600 mm/s, three times faster, delivering batch efficiency to meet most needs.\n\nHD camera & leading autofocus- falcon a1 pro laser engraver machine high-definition camera previews the entire workspace, enabling precise object positioning for flawless cuts and engravings. Pre-assembly & falcon design- the falcon a1 pro 20w laser engraver arrives 80% pre-assembled, requiring only minimal setup to begin creating, ideal for seasoned designers and small businesses alike. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Smart touch screen & app control- the creality falcon a1 pro",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5123zwl-ntL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHHFHSG1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHHFHSG1",
     "description": "There's a real reason Creality Falcon 5W Laser Engraver Machine made this list. The laser engraver machine offers a larger working area of 400x415mm for you to engrave and cut larger materials in one go. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.",
     "specs": [
       "Laser engraver machine offers a larger working area of 400x415mm",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZDYrIoMQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5WQB4KX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5WQB4KX",
     "description": "What sold us on Creality Falcon A1C 5W AI Laser Engraver is simple. Create stunning engravings in just a few clicks with falcon a1c's intelligent AI workflow.\n\n1 mm positioning accuracy, helping reduce setup time and improve engraving precision. Complete more projects in less time with engraving speeds up to 15,000 mm/min. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Create stunning engravings in just a few clicks with falcon a1c's",
@@ -362,7 +362,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41T7z3EU6jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5WTQNYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5WTQNYH",
     "description": "Creality Falcon A1C 10W AI Laser Engraver punches above its price tier. Create stunning engravings in just a few clicks with falcon a1c's intelligent AI workflow.\n\n1 mm positioning accuracy, helping reduce setup time and improve engraving precision. Complete more projects in less time with engraving speeds up to 15,000 mm/min. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Create stunning engravings in just a few clicks with falcon a1c's",
@@ -389,7 +389,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516Rxu2mXEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZBMJ2N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZBMJ2N",
     "description": "Creality Falcon2 Pro 60W Laser Engraver & Cutter is the pick that surprised us most in this lineup. Switch seamlessly between 60w, 40w and 22w laser output to match different materials and applications. 6w laser enables precise positioning and fine engraving.\n\nIt doesn't stop there either. Work confidently with a fully enclosed class 1 design that minimizes laser exposure while improving smoke containment. The built-in HD camera provides accurate material positioning, live preview and batch engraving alignment, reducing setup time while improving production efficiency and engraving consistency. That combination alone makes it worth a second look.",
     "specs": [
       "Switch seamlessly between 60w, 40w and 22w laser output to match",

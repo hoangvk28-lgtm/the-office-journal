@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VfX7hyxyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085XRMSTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085XRMSTT",
     "description": "EooCoo Ergonomic Mouse Pad with Wrist Rest is our overall pick in this lineup. Mouse pad with wrist support made from memory foam to relieve the pressure and fatigue of the wrist. Texture is denser to make the pad track the mouse more accurately during working and gaming.\n\nSet next to BRILA Ergonomic Memory Foam Mouse Wrist Rest Support Pad Cushion for Computer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Wrist rest",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416mx+4pt-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DF83HK7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DF83HK7",
     "description": "BRILA Ergonomic Memory Foam Mouse Wrist Rest Support Pad Cushion for Computer is a strong alternative worth comparing directly against the top pick. Innovative ergonomical wrist-shape groove and massaging holes design, perfectly fits to wrist and palm when put your wrist on the mice wrist support cushion, feel comfortable to rub your wrist and palm against to them. Makes your desk look professional, it is also an excellent gift choice for mother’s day, father’s day, teacher appreciation week, birthday, graduation, promotion gift.\n\nEooCoo Ergonomic Mouse Pad with Wrist Rest is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Product materials",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VxzjXwm3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGRKB1WX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGRKB1WX",
     "description": "MXCOIRTP Wrist Rest for Mouse is a low-cost pick that doesn't skip the essentials. The interior of the wrist pad is made of soft memory foam that bounces back slowly and does not deform easily, providing extra support for your wrist and maximizing your gaming and typing experience. Non-skid rubber base provides a heavy grip preventing sliding or unwanted movement for the mouse wrist pad, keeping the wrist rest in place on desk surfaces.\n\nSet next to EooCoo Ergonomic Mouse Pad with Wrist Rest, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Ergonomic wrist rest",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yJyE0JzPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W9N38PC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W9N38PC",
     "description": "GORILLA GRIP Memory Foam Wrist Rest for Computer Keyboard is a strong alternative worth comparing directly against the top pick. The ultra durable bottom layer of the rests are designed to stay in place on most desk surfaces, so you can worry less about adjustments and focus on your work. Top spandex layer is water resistant and stain resistant to help it last throughout the years; to clean, simply wipe with a damp cloth and let air dry.\n\nEooCoo Ergonomic Mouse Pad with Wrist Rest is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Experience more comfort while you work; thickest memory foam",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ww8wHwLAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPD3WY5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPD3WY5F",
     "description": "Mouse Pad with Wrist Support is a strong alternative worth comparing directly against the top pick. Designed with curved shape wrist rest, filled in memory foam. The rubber base can grip desktop firmly, stay in place all the time, prevent sliding to offer you stable operation of keyboard and mouse.\n\n8 in thick ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Designed with curved shape wrist rest",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4194LJEB0sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0872TX516?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0872TX516",
     "description": "KTRIO Keyboard Wrist Rest & Mouse Pad with Wrist Rest is a strong alternative worth comparing directly against the top pick. Ergonomically designed to keep wrists aligned with the keyboard and mouse, helping reduce wrist pain, fatigue, and strain during long hours of typing, gaming, or office work. Soft, breathable fabric combined with high-density memory foam gently conforms to your wrists, helping maintain a neutral wrist position.\n\nSet next to EooCoo Ergonomic Mouse Pad with Wrist Rest, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Memory foam comfort",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QMECDcG4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RS213FF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RS213FF",
     "description": "Gimars Upgrade Enlarge Gel Memory Foam Set Keyboard Wrist Rest Pad is a strong alternative worth comparing directly against the top pick.\n\nEooCoo Ergonomic Mouse Pad with Wrist Rest is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "More comfortable & supportive",
@@ -411,7 +411,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yQqVSJUzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4R1C8F1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4R1C8F1",
     "description": "PVIPCZ Ergonomic Mouse Pad with Sloped Memory Foam Wrist Rest (Black) is the premium option here, positioned above the rest on price. Designed with an ergonomic sloped wrist rest, this mouse pad helps keep your hand at a natural angle for smoother movement and lasting comfort. Built with premium memory foam that molds to your wrist shape, offering gentle yet stable support as you move your mouse.\n\nEooCoo Ergonomic Mouse Pad with Wrist Rest is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Ergonomic wrist support for all-day comfort",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41e9eAIvbjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ",
     "description": "The UGREEN Revodok Pro 7-in-1 is the lowest-priced dock here at about $27 at the time of writing: two HDMI outputs listed for 4K 60Hz, 10Gbps data ports and 100W pass-through in an aluminum body.\n\nIt has no Ethernet or card reader.",
     "specs": [
       "Outputs: 2 x HDMI 4K 60Hz",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4",
     "description": "The Anker 8-in-1 adds gigabit Ethernet and an SD slot to two HDMI outputs listed for dual 4K, with 85W pass-through, for about $54 at the time of writing.",
     "specs": [
       "Outputs: 2 x HDMI",
@@ -93,7 +93,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Zt6JO09EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW85W3FV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW85W3FV",
     "description": "The Acer 9-in-1 offers two HDMI outputs in a compact hub for about $35 at the time of writing.\n\nThe listing does not detail power delivery, data speed or Ethernet, so check before buying.",
     "specs": [
       "Ports: 9-in-1",
@@ -119,7 +119,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415StnCe4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWH4ZZ7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWH4ZZ7T",
     "description": "The Anker Nano 8-in-1 packs 4K 60Hz HDMI, 10Gbps USB-C, two USB-A ports, an SD/TF reader and 85W pass-through into a small body, for about $30 at the time of writing.",
     "specs": [
       "HDMI 4K 60Hz",
@@ -147,7 +147,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime is the high-power option: 14 ports and up to 160W total output, which suits higher-wattage laptops that 85W hubs may not fully charge, with dual 4K and 10Gbps data.\n\nIt costs about $170 at the time of writing.",
     "specs": [
       "Ports: 14",
@@ -174,7 +174,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/310OoVrsP4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM",
     "description": "The Anker Nano 13-in-1 supports three displays (two HDMI and one DisplayPort), with 10Gbps USB-C and up to 100W power delivery, plus a detachable 6-in-1 module for travel.\n\nThree displays depend on your laptop.",
     "specs": [
       "Displays: up to 3",
@@ -202,7 +202,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31RkQ3P6p3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TQPTPCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TQPTPCK",
     "description": "The HP USB-C Dock G5 is a powered 11-in-1 business dock that works with USB-C laptops beyond HP's own, with firmware update support, for about $98 at the time of writing.\n\nIt sits between the consumer hubs and the Anker Prime in price.",
     "specs": [
       "Ports: 11-in-1",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31hvjotuUPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGTQ2KDQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGTQ2KDQ",
     "description": "The HP G6 is HP's current business dock with 100W power delivery, suited to higher-wattage business laptops, with firmware update support.\n\nIt costs about $195 at the time of writing, about twice the G5. Other port details are not listed here.",
     "specs": [
       "Power delivery: 100W",

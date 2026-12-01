@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OE+tVig0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BCMLLSHL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BCMLLSHL",
     "description": "This 1500VA/900W UPS is the highest-capacity pick in this comparison, using simulated sine wave technology to safeguard workstations, networking devices, and home entertainment equipment. Its 12 NEMA 5-15R outlets split into 6 battery-backup-and-surge-protected outlets and 6 surge-only outlets, alongside USB Type-An and Type-C charge ports for quickly charging mobile devices.\n\nIts multifunction color LCD panel displays immediate, detailed battery and power condition information, with color alerts warning of potential issues before they affect critical equipment. Automatic Voltage Regulation corrects minor fluctuations without draining the battery unnecessarily, and it's backed by a 3-year warranty including the battery and an exceptional $500,000 Connected Equipment Guarantee.\n\nBest for buyers who want the highest capacity, a color LCD panel, and the strongest documented warranty in this comparison.",
     "specs": [
       "1500VA/900W, 12 outlets (6 battery+surge, 6 surge-only)",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VPmugfqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06VY12HW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06VY12HW4",
     "description": "This 1000VA/600W UPS provides over 42 minutes of backup runtime at a 100W load, longer than the smaller units at lower tiers, and its 8 protected outlets, 4 battery-backup and 4 surge-only, are complemented by built-in coaxial and Ethernet surge protection for added peace of mind on data lines. Automatic Voltage Regulation corrects low voltage brownouts and surges without draining the battery, and it's specifically Active PFC compatible for modern gaming PCs.\n\nIts user-replaceable battery uses the APCRBC158 model for zero-downtime swaps, and ENERGY STAR certification confirms 92%+ efficiency, cutting energy costs compared to standard UPS units. An intuitive LCD display shows real-time battery charge, load capacity, and estimated runtime.\n\nBest for buyers who want built-in coax and Ethernet protection plus Energy Star-certified efficiency for a modern gaming PC or networked setup.",
     "specs": [
       "1000VA/600W, 8 outlets (4 battery+surge, 4 surge-only)",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nDi+6Lz+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00429N192?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00429N192",
     "description": "This 1000VA/600W UPS is specifically designed to support both active PFC and conventional power supplies, a genuine compatibility consideration for modern computers, workstations, network devices, and telecom equipment that a simulated sine wave UPS may not handle as cleanly. Its 10 NEMA 5-15R outlets split into 5 battery-backup-and-surge-protected outlets and 5 surge-only outlets, alongside USB Type-An and Type-C charging ports.\n\nIts multifunction color LCD panel tilts up to 22 degrees for easier viewing and displays immediate, detailed battery and power condition information. Automatic Voltage Regulation extends battery life by correcting minor fluctuations without switching to battery power, and it's backed by a 3-year warranty including the battery and a substantial $350,000 Connected Equipment Guarantee.\n\nBest for buyers who specifically need PFC sine wave compatibility for a modern power supply alongside a tilting color LCD panel.",
     "specs": [
       "1000VA/600W, PFC sine wave, 10 outlets (5 battery+surge, 5 surge-only)",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+dXlSCUBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0125HR2ZG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0125HR2ZG",
     "description": "At $60 less than the top pick, this 900VA/480W UPS still delivers 12 total outlets, 6 battery-backup-and-surge-protected and 6 surge-only, alongside data line telephone protection and Automatic Voltage Regulation. Its LCD panel displays battery and power condition information, though without the color display found on the pricier picks above.\n\nCompared to the higher-capacity picks in this comparison, it trades some raw VA capacity and PFC sine wave compatibility for a meaningfully lower price while still covering the core needs of a desktop computer, workstation, or networking setup. Backed by a 3-year warranty including the battery and a $200,000 Connected Equipment Guarantee.\n\nBest for buyers who want solid capacity and telephone line protection without paying for PFC sine wave or coax/Ethernet features.",
     "specs": [
       "900VA/480W, 12 outlets (6 battery+surge, 6 surge-only)",

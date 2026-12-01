@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF",
     "description": "The DeskJet 4355 covers the core all-in-one trio, print, scan, and copy, without piling on features most home buyers skip. Setup is quick over wireless, and the included 3-month Instant Ink trial removes the guesswork around cartridge buying for someone new to the printer.\n\nThis is a 3-in-1, not a 4-in-1, there's no automatic document feeder or fax line, so multi-page scanning means placing one sheet at a time on the flatbed glass. For most home buyers who scan the occasional single document, that's a fair trade for the lower price and simpler unit.",
     "specs": [
       "Print, scan, copy (3-in-1)",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21igSrZPOwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C",
     "description": "The PIXMA TS4320 packs print, scan, and copy plus built-in duplex printing into a single compact tray, a real convenience for two-sided documents without a fax line or ADF adding bulk. Easy setup and a 1-year limited warranty round out a straightforward home printer.\n\nThe flatbed scanner is fine for the occasional single-page scan or photo, but without an ADF, scanning a multi-page document means feeding pages one at a time, worth knowing before buying if you regularly scan longer stacks.",
     "specs": [
       "Print, scan, copy with duplex printing",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21U5jLy1DeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBTJLX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBTJLX6",
     "description": "42-inch OLED display and intuitive control panel that make daily use noticeably easier than a printer relying on indicator lights alone. Copy scaling and basic scan options are easy to find without digging through menus.\n\nLike the TS4320, there's no automatic document feeder, so this is a better fit for occasional single-page scanning than for digitizing stacks of paper regularly.",
     "specs": [
       "Print, scan, copy with duplex printing",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415PuxvZ1wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9",
     "description": "The PIXMA TR4720 is a genuine 4-in-1, print, scan, copy, and a built-in fax line, plus an automatic document feeder that makes scanning a multi-page document far less tedious than feeding sheets one by one on a flatbed. That combination makes it the pick here for anyone who scans multi-page paperwork regularly, tax documents, old records, kids' school forms.\n\nMost home buyers won't touch the fax feature in 2026, but it doesn't complicate daily print, scan, and copy use. Mobile printing setup follows a short guided process for pairing a phone.",
     "specs": [
       "Print, scan, copy, fax (4-in-1)",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/418KMpgzGBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT8ZJ7ZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT8ZJ7ZC",
     "description": "The OfficeJet Pro 8125e steps up to a full print, scan, copy setup with both an automatic document feeder and duplex printing, aimed at home-office use rather than occasional home printing. A 3-month Instant Ink trial softens the entry cost of ongoing ink.\n\nThis is the pick for a household that uses every feature on the box, ADF for scanning receipts and contracts, duplex for reports, and steady wireless printing from multiple devices. It costs more upfront than the simpler 3-in-1 picks in this list, which is worth it only if you'll use the extra capability.\n\nInstant Ink trial reduces early ink cost.",
     "specs": [
       "Print, scan, copy with ADF and duplex printing",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/319DqCyLa3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TRZLPXP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TRZLPXP",
     "description": "The TR8620a is the fullest 4-in-1 in this list, print, copy, scan, fax, plus an automatic document feeder, AirPrint support, and Alexa compatibility for voice-triggered print jobs. It's also the most expensive pick here, so it only makes sense if you'll actually use most of that feature list.\n\nFor a household that wants photo printing quality alongside document handling and doesn't mind paying more for the full set of capabilities, this covers nearly everything a home all-in-one can do. Buyers who only need 2 or 3 of these features are better served by a cheaper pick above.",
     "specs": [
       "Print, copy, scan, fax, ADF",
@@ -376,7 +376,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31C067ZosFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCCWV6T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCCWV6T",
     "description": "8-inch color display and a dedicated manual feed slot, useful for occasionally printing on envelopes or cardstock without disturbing the main paper tray. A Refresh Subscription trial is included for the ink system.\n\nThe listing doesn't specifically confirm an automatic document feeder, so if fast multi-page scanning is a priority, verify that spec on the product page before buying rather than assuming it's included based on the MFC model name alone.\n\nInk-tank system reduces per-page cost over time.",
     "specs": [
       "Print, scan, copy, ink-tank system",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41MuruhvCqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GPFHCYK7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GPFHCYK7",
     "description": "The standard OfficeJet Pro 8125 offers the same ADF and duplex printing combination as the 8125e above, print, scan, copy with automatic document feeder and two-sided printing, at a slightly different price point depending on current promotions. It's built for home-office volume rather than occasional use.\n\nA 3-month Instant Ink trial is included here too, and the AI-capable printing features are optional extras rather than requirements for basic daily printing.",
     "specs": [
       "Print, scan, copy with ADF and duplex printing",

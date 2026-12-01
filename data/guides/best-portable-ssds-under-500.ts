@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21a+pKv8HmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLJ7VBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLJ7VBM",
     "description": "It ships with Samsung Magician software for drive health monitoring, LED status indicators, and firmware updates, a more complete software package than the other picks here mention.\n\nAgainst the Crucial pick below, this trades double the capacity for a similar IP rating and drop resistance figure, at a slightly lower price, making the choice mostly about whether you need 2TB or 4TB of space. Samsung's stated position as the world's top flash memory brand since 2003 reflects genuine manufacturing scale, producing its own DRAM and NAND in-house rather than sourcing components externally.\n\nBest for buyers who want documented, tested ruggedness with comprehensive drive health software at 2TB, particularly for fieldwork or travel use.",
     "specs": [
       "2TB capacity, up to 1050MB/s over USB 3.2 Gen 2",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21CfOWmH5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F334SXSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F334SXSC",
     "description": "8ft drop resistance figure, meaning you aren't sacrificing documented durability for the capacity jump. Rated up to 2100MB/s, it's also the fastest drive in this comparison.\n\nIt includes three months of Mylio Photos plus and Acronis True Image software, aimed at photographers and general backup users respectively, a bundled software combination distinct from Samsung's drive-health-focused Magician tool. Broad device compatibility spans Windows, Mac, iPad Pro, Chromebooks, Android, Linux, and major game consoles via both USB-C and USB-A.\n\nBest for buyers who want the most capacity available at this tier without sacrificing tested durability, especially students, gamers, and creators with large media libraries.",
     "specs": [
       "4TB capacity, up to 2100MB/s",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-T4nAAufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMX4CN7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMX4CN7X",
     "description": "Sandisk's newer Extreme model brings the brand's established name to a 2TB drive rated at up to 2000MB/s, competitive with the Crucial pick's top speed at a similar capacity, though at a higher price than both the Samsung and Crucial picks above. It's positioned as the current, higher-performance replacement in Sandisk's own 2TB Extreme lineup.\n\nAt roughly $25 more than the Samsung T7 Shield for the same 2TB capacity, the tradeoff is nearly double the rated speed in exchange for that price premium, without the explicit IP65 rating Samsung and Crucial both document. For buyers who value Sandisk's brand history and want faster speed than the T7 Shield at 2TB specifically, this fills that gap.\n\nBest for buyers who want Sandisk's established brand name with meaningfully faster speed than the T7 Shield, and don't require a specifically tested IP rating.",
     "specs": [
       "2TB capacity, up to 2000MB/s",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21a+pKv8HmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHFS9K14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHFS9K14",
     "description": "2 Gen 2x2, targeting up to 2000MB/s, roughly double the T7 Shield's speed within the same brand's own 2TB lineup. This positions it as Samsung's speed-focused option against the T7 Shield's durability-focused positioning at a nearly identical price.\n\n8ft drop resistance for rugged use, or the T9's faster Gen 2x2 speed for large file work, since both share Samsung's manufacturing background and general reliability reputation.\n\nBest for buyers who want Samsung's brand reliability but prioritize transfer speed over the T7 Shield's specific ruggedness rating.",
     "specs": [
       "2TB capacity, up to 2000MB/s over USB 3.2 Gen 2x2",

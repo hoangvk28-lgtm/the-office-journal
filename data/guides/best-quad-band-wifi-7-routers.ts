@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "576 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31gp8DwYtwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPQYSXCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPQYSXCW",
     "description": "A quad-band flagship rated up to 30Gbps combined with mesh compatibility, appropriate for large households running 30 or more simultaneous devices who need real device-density headroom.\n\nThe premium price reflects genuine hardware, dual 5GHz radios, high CPU headroom, and gaming-specific tuning, though households below that device-density threshold will see little practical benefit over a well-configured tri-band router.\n\nMesh compatible for whole-home expansion.",
     "specs": [
       "Quad-band, dual 5GHz radios",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "209 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Y2ow7rQiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRD3P4XV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRD3P4XV",
     "description": "A quad-band BE24000-rated router with dual 10 Gbps multi-gig Ethernet, appropriate for buyers wanting quad-band device capacity alongside fast wired ports rather than gaming-specific extras.\n\nSlightly lower price than the ASUS ROG quad-band pick. Both are worth keeping in mind before deciding.",
     "specs": [
       "Quad-band, dual 5GHz radios",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "437 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21SZpiSQfaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD9QCPS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD9QCPS5",
     "description": "A 16-stream quad-band mesh system with 2x10G ports, appropriate for large homes wanting both quad-band device density and genuine whole-home mesh coverage in a single purchase.\n\nCombining quad-band radios with mesh adds real cost, worth honestly comparing against a standalone quad-band router or a tri-band mesh kit depending on whether your priority is device density or square footage.",
     "specs": [
       "Quad-band mesh system",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "437 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31ykFvpQjkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRD7YGR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRD7YGR6",
     "description": "A larger node-count configuration of the same Deco 7 Elite BE95 quad-band mesh platform, appropriate for buyers whose homes exceed 7,800 square feet and need extra nodes for genuine whole-home coverage.\n\nAt this price, honestly assess whether a typical home actually needs quad-band mesh capacity, since a well-configured tri-band mesh system at a meaningfully lower cost handles most households' real device counts and square footage.\n\nSame proven Deco 7 Elite BE95 quad-band platform. That said, highest price in this guide, a real premium over tri-band mesh alternatives.",
     "specs": [
       "Quad-band mesh system",

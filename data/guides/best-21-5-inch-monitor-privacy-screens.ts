@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/519bz3+kW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KZ919F5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KZ919F5",
     "description": "5 inch filter we found, confirmed 16:9, from SightPro, a brand with a full size range across our broader research.\n\n5 Inch Computer Monitor Privacy Screen for one main reason. 5 inch filter we found. 5 Inch Computer Monitor Privacy Screen, which is worth weighing if cost is your deciding factor between the two.\n\n5 inch filter we found.",
     "specs": [
       "21.5 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "938",
     "imageUrl": "https://m.media-amazon.com/images/I/31a34mD-fjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YVWMDH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YVWMDH6",
     "description": "5 Inch 16:9 Computer Privacy Screen Filter for Monitor.",
     "specs": [
       "21.5 inch, 16:9 aspect ratio",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "121",
     "imageUrl": "https://m.media-amazon.com/images/I/31OEJn8ll-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G62CWVC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G62CWVC9",
     "description": "5 Inch Computer Monitor Privacy Screen.",
     "specs": [
       "21.5 inch, 16:9 aspect ratio",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "370",
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3VJ95C5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3VJ95C5",
     "description": "5 Inch Monitor Privacy Screen. The real tradeoff against that pick: Single unit only.\n\nOn the other side, Single unit only.",
     "specs": [
       "21.5 inch, 16:9 aspect ratio",

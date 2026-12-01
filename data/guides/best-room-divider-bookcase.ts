@@ -49,7 +49,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "7,547",
     imageUrl: "https://m.media-amazon.com/images/I/416nixYaeVL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B07PNFY7Q1?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B07PNFY7Q1",
     description:
       "Its open, five-tier frame lets light pass through while still visually breaking up a shared living space.\n\nEach shelf handles 33 lbs for a 165 lb total, built on a particleboard frame with an anti-tip kit included, an important detail on a piece meant to stand in the open rather than against a wall.\n\nExplicitly designed and marketed as a room divider.",
     specs: [
@@ -81,7 +81,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "709",
     imageUrl: "https://m.media-amazon.com/images/I/41tIPFRL6WL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CR2Y9BYR?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CR2Y9BYR",
     description:
       "Furologee's S-shaped frame is the most distinctive design in this list, with a sculptural silhouette that works upright as a room divider, laid horizontally as a wine rack, or repositioned as a TV stand, three placement options in one piece of furniture. That flexibility makes it a smart pick if you're not sure your room layout is permanent.\n\nP2-grade MDF paired with metal supports a 30 lb per-shelf rating for 180 lbs total, and an anti-tip kit is included despite its more artistic, less boxy shape.\n\n96\" width means less shelf surface per section.",
     specs: [
@@ -113,7 +113,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "709",
     imageUrl: "https://m.media-amazon.com/images/I/41Afb0kNbFL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0D3FWVTLL?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0D3FWVTLL",
     description:
       "This is the same sculptural S-shaped room-divider rack as Furologee's rustic brown model, reworked in a modern light black oak tone that suits a more contemporary or minimalist space. Powder-coated metal supports pair with P2 MDF shelving for a 150 lb total capacity across six tiers.\n\nBoth waterproof and anti-scratch coatings, along with non-slip leg pads, make this the more durable-finished version of the two Furologee S-shaped dividers in this list, without sacrificing the flexible upright or horizontal placement options.",
     specs: [
@@ -145,7 +145,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "420",
     imageUrl: "https://m.media-amazon.com/images/I/51OXUOdhrKL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0B3J58T4N?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0B3J58T4N",
     description:
       "9 inches wide, the IRONCK Triple Wide is the widest bookcase in this entire list, built specifically to split a large open-concept living room or loft. It's rated for 220 lbs per shelf and 1,320 lbs total, the highest capacity here by a wide margin, so it can carry a heavy mixed load of books, bins, and decor across its full width.\n\nA back fence stops items from sliding off the rear of each shelf, a detail that matters on a piece viewed from both sides, and two anti-toppling brackets are included given its size.\n\n9 inches, ideal for large rooms.",
     specs: [
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     rating: "4.8",
     reviews: "772",
     imageUrl: "https://m.media-amazon.com/images/I/41bs1PbxlkL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0D3D378LB?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0D3D378LB",
     description:
       "8 stars, built around three vertical columns and 14 open shelves that create visual rhythm when viewed as a room divider. Engineered wood and metal combine for a 70 lb per-shelf rating, the highest among the standard-size dividers here.\n\nAdjustable shelves let you customize the spacing per column, and an X-support bar plus adjustable feet keep the vintage brown frame steady as a freestanding piece.\n\nTriple-column design with 14 open shelves.",
     specs: [
@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "176",
     imageUrl: "https://m.media-amazon.com/images/I/51m8Fdzpc6L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BFDFXJPC?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BFDFXJPC",
     description:
       "24 inches and carries a 450 lb total capacity, the second-highest in this list behind only the IRONCK Triple Wide. Engineered wood and metal combine for a sturdy freestanding frame, and a top edge guard keeps items from sliding off the highest shelf.\n\nAdjustable foot pads let you level it on uneven flooring, and both a waterproof and scratch-resistant finish help it hold up as a piece that gets viewed and touched from two sides rather than tucked against a wall.",
     specs: [
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "525",
     imageUrl: "https://m.media-amazon.com/images/I/413ebmkF3aL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CKNB4VQF?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CKNB4VQF",
     description:
       "The Homykic is the only pick in this list built from 100% bamboo, giving it a lighter, more natural look than the engineered wood and metal options elsewhere here, while still supporting a 528 lb total capacity across 12 shelves. That bamboo construction also makes it noticeably lighter to pick up and reposition than steel-framed alternatives.\n\nA clean white finish and an included anti-tip device round out a piece that's easy to move if you rearrange your room layout, which matters more for a divider than for a wall-mounted bookshelf.\n\n528 lb total capacity despite the lightweight material.",
     specs: [

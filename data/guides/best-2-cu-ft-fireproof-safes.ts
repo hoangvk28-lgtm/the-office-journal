@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XTyTneoXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JQ753YQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JQ753YQ",
     "description": "UL Classified for a full hour at 1700°F, this safe is also ETL verified to survive a 15-foot fall during a fire and remain closed, a specific structural-integrity test beyond just heat resistance. It's separately ETL verified for 24 hours in up to 8 inches of water.\n\n05 cu ft interior organized.",
     "specs": [
       "2.05 cu ft, UL 1hr at 1700°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gfxh9Tn1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLLZ9Q21?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLLZ9Q21",
     "description": "2\" diameter) gives this genuine pry resistance, backed by a separate bundled fireproof/waterproof document bag for double protection of small items.\n\nA dual alarm system triggers a 70-decibel alert after three wrong passcode attempts or a forceful breach, and 2 removable shelves plus built-in hooks organize the interior, with an LED sensor light and custom carpet lining for scratch protection.",
     "specs": [
       "2.0 cu ft, 4x 1.2in live-locking bolts",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MxoVyiVML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0052U3E4W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0052U3E4W",
     "description": "This SentrySafe model is specifically California DOJ certified for firearm storage, a distinct regulatory claim beyond generic security, alongside a programmable digital keypad supporting two custom 5-digit codes plus a factory-set unchangeable backup.\n\n2 cu ft interior, with a key rack and bungee organizational system for smaller items.",
     "specs": [
       "2.2 cu ft, California DOJ certified for firearms",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+ZaOADbhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ83PN3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ83PN3G",
     "description": "This is UL classified for 2 hours at 1850°F, a notably longer duration than the 30-minute chests in this category, and separately ETL verified for 24 hours in up to 5 inches of water. Master Lock backs this with over a century of lock-making credibility.\n\nSix 1-inch door bolts, steel construction, a pry-resistant hinge bar, and bolt-down hardware give this real physical security alongside the fire rating, at a substantial 2 cu ft capacity for a full-size home safe.",
     "specs": [
       "2.0 cu ft, UL 2hr at 1850°F",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yJvo-CDPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBNFTDZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBNFTDZX",
     "description": "The digital keypad and steel construction carry the same design language as Master Lock's larger safes, just scaled down for smaller rooms or closets needing genuine 2-hour protection.",
     "specs": [
       "1.2 cu ft, UL 2hr at 1850°F",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413ZyU3I2ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT6VKTMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT6VKTMN",
     "description": "0 Cub Large Fireproof Safes for Home Use, Digital Security Safe Box Fireproof Waterproof and is built around fire safe box for home, positioning it for 2 cu ft buyers specifically.\n\nALL STEEL STRUCTURE & THICKENED DOOR is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 2 cu ft, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "FIRE SAFE BOX FOR HOME",

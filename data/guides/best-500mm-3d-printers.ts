@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tFDFhE7gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK9NR69S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK9NR69S",
     "description": "Sovol SV08 MAX CoreXY 3D Printer is the strongest all-around choice here. Sovol sv08 max redefines true large-format printing, slashing print times by up to 50%. With compact design, minimal moving mass, and optimized motion path, the corexy system enables sovol sv08max faster acceleration, reduced vibration, and unmatched print precision.\n\nAgainst Creality Ender 5 Max 3D Printer 400×400×400mm Large Build Volume, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Go big without slowing",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lkJQfOIML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F943NR4R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F943NR4R",
     "description": "Creality Ender 5 Max 3D Printer 400×400×400mm Large Build Volume is a strong alternative worth comparing directly against the top pick. Create significantly bigger models or batch-produce multiple parts at once with the expansive large build volume of 400 mm3. Print more in less time with the ultra-fast ender 5 max 3D printer.\n\nHeld up against Sovol SV08 MAX CoreXY 3D Printer, both cover the basics equally well, what actually separates them is start each project with well suited calibration on your creality ender 5 max.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Create significantly bigger models or batch-produce multiple parts",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hCi0WWGNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHDS1DMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHDS1DMC",
     "description": "Bambu Lab P1S Combo is a strong alternative worth comparing directly against the top pick. Up to 16 colors: bring your designs to life with vibrant multi-color/multi-material printing capabilities, well suited to showcasing your creativity. 500Mm/s and 20000 mm/s2 acceleration true high speed: don't wait around for your masterpieces.\n\nSet up in 15 minutes: spend more time printing and less time setting up, which is the main thing that distinguishes this pick from Sovol SV08 MAX CoreXY 3D Printer.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Up to 16 colors",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kaWMZHPEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDQP54X8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDQP54X8",
     "description": "ELEGOO Centauri Carbon 3D Printer is a strong alternative worth comparing directly against the top pick. Elegoo centauri carbon arrives fully assembled and pre-calibrated, ready to go right away. Unlock ultra-fast printing with it’s advanced corexy structure, achieving up to 500 mm/s print speeds and 20000 mm/s2 acceleration.\n\nHeld up against Sovol SV08 MAX CoreXY 3D Printer, both cover the basics equally well, what actually separates them is monitor your prints in real time with the built-in chamber camera and dual LED lighting.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print right out of the box",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gMPlDXFiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZZ7C12J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZZ7C12J",
     "description": "ELEGOO Centauri 2 Combo 3D Printer is a strong alternative worth comparing directly against the top pick. Create vibrant multi-color models effortlessly with canvas 4-color printing. Full auto calibration and smart pre-print checks simplify setup, while 22 intelligent sensors monitor every print in real time.\n\nHeld up against Sovol SV08 MAX CoreXY 3D Printer, both cover the basics equally well, what actually separates them is simplify your entire workflow with the elegoo ecosystem.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4-Color printing with canvas",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p2+HRwhiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1Y299NN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1Y299NN",
     "description": "Bundle Anycubic Kobra 3 Max Combo 3D Printer is a strong alternative worth comparing directly against the top pick. Achieve professional-grade precision even at blazing 600mm/s speeds and 20,000mm/s2 acceleration, powered by g-sensor vibration compensation to eliminate layer shifts on complex models. Print life-size prototypes, furniture components, or multiple parts simultaneously on this extra-large 3D printer, ideal for engineers, makers, and small businesses.\n\nSet next to Sovol SV08 MAX CoreXY 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Achieve professional-grade precision even at blazing 600mm/s speeds",

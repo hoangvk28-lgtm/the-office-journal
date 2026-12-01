@@ -112,7 +112,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rmuqxnscL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y3WDHLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y3WDHLD",
     "description": "5-inch SATA bays gets a stable, independent connection up to 80TB total (4x20TB) over a single 10Gbps USB-C port.\n\nDrives ship empty and mount individually, JBOD-style, not hardware RAID. Tool-free trays, a locking key, a Kensington slot, and a 92mm active-cooling fan round out a build meant for 24/7 desk use, backed by a 1-year warranty extendable to 2 years.",
     "specs": [
       "4x 3.5in bays, 10Gbps USB-C",
@@ -139,7 +139,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OiiopY9QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y4F5SCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y4F5SCK",
     "description": "5-inch bays over a 10Gbps USB-C connection, with a rear USB-C port for daisy-chaining a second dock.\n\nA 120mm PWM temperature-controlled fan only ramps up as drives warm, keeping it quieter during light use while protecting drives during heavy transfers. Like the 4-bay model, it's JBOD-only DAS, not RAID and not a NAS, with a 1-year warranty extendable to 2 years.",
     "specs": [
       "5x 3.5in bays, 10Gbps USB-C",
@@ -166,7 +166,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kD7ZF4zgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0734G79FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0734G79FW",
     "description": "0 Type-B connection at up to 5Gbps.\n\nA 60mm double-ball-bearing fan plus honeycomb rear venting handles cooling, and multi-layer protection (over-voltage, over-current, overheat, short-circuit) guards the drives. ORICO notes that on Linux, multi-bay enclosures like this one can only read one drive at a time, a real platform limitation worth knowing before a Linux-based NAS-replacement plan.",
     "specs": [
       "5-bay, 2.5/3.5in, up to 110TB total",
@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kD7ZF4zgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VMK6ND7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VMK6ND7",
     "description": "1 Gen 1 Type-C interface, still capped at 5Gbps but with the newer connector shape.\n\nThe same 60mm cooling fan, honeycomb venting, and multi-layer electrical protection carry over, and ORICO again notes the same Linux one-drive-at-a-time limitation across its multi-bay enclosure line.",
     "specs": [
       "5-bay, 2.5/3.5in, up to 110TB total",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21z94zz6wGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTTL9R7Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTTL9R7Z",
     "description": "2 Gen 2's 10Gbps link, and supports drives up to 30TB each for 120TB total.\n\nIt's explicitly 4 individual disks with no RAID function, using TerraMaster's tool-free Push-Lock tray design and hot-swap support. An intelligent temperature-controlled fan plus sound-absorbing panels cut noise up to 50% versus the prior generation, dropping under 21dB(A) in standby.",
     "specs": [
       "4-bay, up to 1,016MB/s combined",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KaheudN3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07MD2LNYX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07MD2LNYX",
     "description": "0 connection with UASP support, explicitly stating it does not support RAID or NAS functionality, individual disks only.\n\nA smart fan with a built-in thermal sensor runs in auto or manual mode across 3 speed levels, and independent power switches per drive let you power bays off individually. Steel housing helps dissipate heat efficiently while keeping the fan quiet.",
     "specs": [
       "8-bay, 2.5/3.5in, up to 24TB/drive",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VaMoSo3VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3GSSCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3GSSCX",
     "description": "0 at up to 5Gbps under UASP, with hot-swap and tool-free tray installation.\n\nThe company is upfront that its 2-inch cooling fan runs around 40-50 decibels, a real noise consideration for a desk setup, and this is explicitly a DAS unit with no RAID or NAS function, drives mount individually with a stable DC 12V power adapter.",
     "specs": [
       "4-bay, 2.5/3.5in, up to 80TB total",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uunv0w7TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYCJJQFL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYCJJQFL",
     "description": "2 Type-C port for daisy-chaining, on top of 4 SATA bays supporting up to 128TB total (4x32TB) over a 10Gbps USB-C connection.\n\nDual built-in fans activate automatically at 48°C, and each of the 4 bays has an independent ON/OFF power switch for hot-swapping without powering down the whole unit. WAVLINK includes phone and email support with a 12-month warranty.",
     "specs": [
       "4-bay, up to 128TB, 4K@60Hz HDMI",

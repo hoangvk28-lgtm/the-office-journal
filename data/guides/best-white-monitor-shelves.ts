@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 3,294 Amazon ratings",
     "reviews": "3,294 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51925teREsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KK6RXS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KK6RXS2",
     "description": "On price, it's actually priced above BONTEC Dual Monitor Stand Riser, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Foldable mechanism adds complexity versus a fixed design.",
     "specs": [
       "Adjustable, foldable white design",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 8,024 Amazon ratings",
     "reviews": "8,024 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51MyIIIO4eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4SZ286V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4SZ286V",
     "description": "On the other side, Verify off-white versus pure white shade against your setup.",
     "specs": [
       "Adjustable length and swivel angle",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,039 Amazon ratings",
     "reviews": "1,039 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kGJBcPXkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C131DL82?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C131DL82",
     "description": "A wood-based white finish at 39 inches, the widest pick in this guide, this shelf's underlying wood construction is worth cross-referencing against general wood-shelf material findings.\n\nOn the other side, Larger footprint requires more desk space.",
     "specs": [
       "Wood construction with white finish",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 188 Amazon ratings",
     "reviews": "188 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41b9i2okKBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJM56XHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJM56XHG",
     "description": "A distinct construction combining a white shelf top with clear acrylic legs, worth cross-referencing both the white surface findings and acrylic material properties from separate research rather than treating this as one uniform product.\n\nThe real tradeoff against that pick: Highest price in this guide.\n\nOn the other side, Verify acrylic-specific durability separately from the white surface findings.",
     "specs": [
       "White shelf top with clear acrylic legs",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2 Amazon ratings",
     "reviews": "2 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51dAiPbV7KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTR4HPH9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTR4HPH9",
     "description": "A 3-tier white desk hutch with integrated pegboard, appropriate for a buyer wanting substantial storage capacity in white rather than a simple riser shelf.\n\n5\" Dual Monitor Stand with Clear Acrylic Legs.\n\nOn the other side, Limited real-world evidence of long-term white-finish durability.",
     "specs": [
       "White finish, 3-tier design with pegboard",

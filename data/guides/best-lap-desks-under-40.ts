@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Tq9c64jPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3WDB5XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3WDB5XF",
     "description": "This desk's reinforced aluminum legs and durable ABS joints support up to 55 lbs, the highest stated weight capacity in this comparison, stable even with 2 devices loaded simultaneously. Its 120-degree infinitely adjustable desktop with two movable anti-slip guards provides genuine tilt flexibility beyond the fixed positions found on cheaper designs.\n\n2 inches offer generous leg space for healthier posture. 5 inches thick for storage, with zero assembly required.\n\nBest for buyers who want the highest weight capacity, largest surface, and most adjustment range in this comparison.",
     "specs": [
       "15.7x22 in surface, 55 lb capacity, 120 degrees tilt",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qMm5iXffL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB5SR3DZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB5SR3DZ",
     "description": "This lap desk offers 3 specific ergonomic viewing angles at 23, 30, and 35 degrees, purpose-tuned positions rather than a generic tilt range, designed to reduce neck and wrist strain during extended use. Its PU leather non-slip surface with a non-skid bottom barrier provides stability and device security while remaining scratch-resistant.\n\nIts effective heat shield prevents direct laptop-to-leg contact while the adjustable angles improve airflow for faster cooling, and a retractable right-handed mouse pad adds convenience. 4 inches, it's compact for on-the-go use.\n\nBest for buyers who want purpose-tuned ergonomic viewing angles in a compact, foldable design.",
     "specs": [
       "3 ergonomic angles: 23 degrees, 30 degrees, 35 degrees",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hk-fkvyYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074473Z6T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074473Z6T",
     "description": "This lap desk's retractable mouse pad extends on both the left and right sides, accommodating both left and right-handed users, unlike single-side designs. 6 inches, with a double rubber strip on the bottom ensuring stability on a lap, couch, or bed.\n\n6 inches thick, it's easy to carry in a backpack for travel or storage.\n\nBest for buyers who specifically want a dual-direction retractable mouse pad usable by either left or right-handed users.",
     "specs": [
       "14x9.7 in tray, 7.4x6.1 in mouse pad (extends both directions)",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cdebIJlYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CY1LY89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CY1LY89",
     "description": "This lap desk offers 8 distinct tilt positions at the lowest price in this comparison, letting you choose the most comfortable viewing or typing angle for your specific device. Its integrated plastic lip prevents laptops or tablets from sliding off during use, and 2 cushions conform to your lap for stability.\n\n5 oz with an integrated handle, it's portable for coffee shops, libraries, or the office.\n\nBest for buyers who want the most tilt positions at the lowest price in this comparison.",
     "specs": [
       "8 tilt positions, 14.8x11 in platform",

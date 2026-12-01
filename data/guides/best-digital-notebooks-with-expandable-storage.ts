@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "64GB is the largest fixed capacity in this comparison, not expandable via removable card but the most storage you can buy in a single configuration.\n\nLargest fixed storage tier in this comparison. On price, it's actually priced above BOOX Note Air 5 C, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not truly expandable, capacity is fixed at purchase, no removable card slot.",
     "specs": [
       "64GB fixed storage",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "310",
     "imageUrl": "https://m.media-amazon.com/images/I/41BunSeRP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4KXMKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4KXMKF",
     "description": "64GB fixed storage matched with Android's cloud-storage app flexibility, you can offload files to cloud services more easily than on closed ecosystems, effectively extending usable capacity even without a physical expansion slot.\n\nOn the other side, Still no physical removable card slot.",
     "specs": [
       "64GB fixed storage, 6GB RAM",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "425",
     "imageUrl": "https://m.media-amazon.com/images/I/31vXCSmH+ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4JKM1S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4JKM1S7",
     "description": "Same 64GB fixed capacity as the new Colorsoft above, in Like-New refurbished condition at less than half the price.\n\nOn the other side, Like-New condition means light cosmetic wear is possible.",
     "specs": [
       "64GB fixed storage, Like-New condition"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P",
     "description": "A quarter of the storage of the top picks above at a higher price than the refurbished 64GB option, included so buyers can see this isn't the best value if storage is the priority.\n\nThe real tradeoff against that pick: Least storage of any pick here, at a higher price than the refurbished 64GB option.\n\nOn the other side, Least storage of any pick here, at a higher price than the refurbished 64GB option.",
     "specs": [
       "16GB fixed storage",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "On the other side, No removable storage expansion, same limitation as the rest of the lineup.",
     "specs": [
       "Fixed storage tier, check current spec",

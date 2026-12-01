@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 796 Amazon ratings",
     "reviews": "796 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31xnh5VoQ4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06WP9Q8ZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06WP9Q8ZN",
     "description": "510W real capacity, right at the top of the typical range for this VA class, enough headroom for a basic PC and single monitor combination. AVR included corrects brownouts in-line without draining the battery.\n\nHighest rating among the 850VA-class picks in this guide, a strong track record at this capacity tier.",
     "specs": [
       "850VA/510W",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 4,110 Amazon ratings",
     "reviews": "4,110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pgnLVo0dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005GZRUZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005GZRUZW",
     "description": "Standard replaceable battery keeps long-term ownership cost predictable.\n\nLower price than the BX850M.",
     "specs": [
       "650VA/390W",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,792 Amazon ratings",
     "reviews": "3,792 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/313IpZaRpEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085JJZDFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085JJZDFK",
     "description": "Rated for PC, router, and NAS use, versatile at this capacity.\n\nA lower price than the BX850M top pick, worth considering if you don't need the extra outlet count or AVR feature set.\n\nThe standout detail is that versatile PC/router/NAS rating. Balancing that out, no AVR confirmed.",
     "specs": [
       "850VA/450W",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 896 Amazon ratings",
     "reviews": "896 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/317PvPHMHKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00429N18S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00429N18S",
     "description": "The only pure sine wave option at this capacity tier, worth the small price premium if your PC has an APFC power supply, standard on most desktops built in the last decade. AVR included and LCD display for load/runtime visibility.\n\nLower rating than the top APC picks, but the pure sine wave APFC compatibility is a real differentiator most 850VA-class competitors don't offer.",
     "specs": [
       "850VA, PFC sinewave",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 543 Amazon ratings",
     "reviews": "543 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Y6I8mjmKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000RZPK1W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000RZPK1W",
     "description": "Intelligent LCD gives real-time visibility into load and runtime, useful for understanding whether AVR is actively correcting or the unit has switched to battery. AVR included handles brownouts without draining the battery.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "850VA class, AVR included",

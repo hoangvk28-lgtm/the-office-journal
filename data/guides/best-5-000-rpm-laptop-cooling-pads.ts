@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/419DmulGkeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016RBRLWA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016RBRLWA",
     "description": "The highest independently confirmed fan speed in our entire research pass, at 2,630 RPM across 5 fans, with dual USB pass-through ports, well below 5,000 RPM but the closest verified match to this search.\n\n6\"-17\" Laptop Cooler Cooling Pad for one main reason. Highest confirmed fan speed in our entire cooling pad research. 6\"-17\" Laptop Cooler Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Confirmed 2,630 RPM, well below the 5,000 RPM this search implies.",
     "specs": [
       "5 fans at confirmed 2,630 RPM",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "45,172",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "On the other side, No specific RPM confirmed.",
     "specs": [
       "Fan speed not specified in listing"
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "14,981",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "6\"-17\" Laptop Cooler Cooling Pad.\n\nOn the other side, No specific RPM confirmed.",
     "specs": [
       "5 quiet fans, speed not specified"
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51KmjcikP8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082SSJY2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082SSJY2C",
     "description": "6 fans, the highest fan count in this comparison, with no specific RPM confirmed but the most total moving air potential.\n\nThe real tradeoff against that pick: No specific RPM confirmed.\n\nOn the other side, No review history available yet.",
     "specs": [
       "6 quiet LED fans, speed not specified"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,775",
     "imageUrl": "https://m.media-amazon.com/images/I/513ogekjTDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H5FBRD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H5FBRD4",
     "description": "On the other side, No specific RPM confirmed.",
     "specs": [
       "2 large fans, speed not specified"

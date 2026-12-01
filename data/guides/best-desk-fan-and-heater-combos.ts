@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rri4GIQ0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8NWJ76Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8NWJ76Y",
     "description": "2 in 1 Fan and Heater Fan Combo is the strongest all-around choice here. This 2-in-1 heater fan combo functions as both a cooling fan and a space heater, making it a true all-season companion for your office. Tired of bulky equipment that takes up too much space?\n\nWeighing this against Portable Electric Space Heater Cooling Desk Fan 2 in 1 Heater Fan Combo, 45° Tilt range, this office heater and fan lets you direct airflow exactly where you need it ends up being the detail that matters most for most buyers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Year-round comfort",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wMVyrK0LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCMDH2KG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCMDH2KG",
     "description": "Portable Electric Space Heater Cooling Desk Fan 2 in 1 Heater Fan Combo is a strong alternative worth comparing directly against the top pick. This heater fan combo offers both a cooling table fan and an efficient space heater in one device. Control both heating and cooling effortlessly with just a single knob.\n\nYour safety is a priority, a detail worth checking closely before choosing between this and 2 in 1 Fan and Heater Fan Combo.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "2 In 1 heater fan combo",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EoYwmPmZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CR3WCXFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CR3WCXFS",
     "description": "LifePlus 2 in 1 Heater Fan Combo is a strong alternative worth comparing directly against the top pick. 2 In 1 heater fan: no more sweaty summers or chilly winters! Lifeplus desk heater can tilt up and down at 45 degrees, bringing you a wider option for customized comfort- you can get cool or warm weather seated or standing.\n\n2 in 1 Fan and Heater Fan Combo lands in a similar spot overall, but the deciding factor between the two is say no to cumbersome electric fans!.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "2 In 1 heater fan",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kuRiKRdkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT7LCZ1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT7LCZ1V",
     "description": "Takywep Fan & Heater Combo is a low-cost pick that doesn't skip the essentials. This space heater features 1500w/750w heating modes. The non-rotating blades make it safer for households with children or pets, and it is easy to clean, saving time and effort.\n\nWeighing this against 2 in 1 Fan and Heater Fan Combo, this product complies with us voltage standards ends up being the detail that matters most for most buyers.\n\nChoose this if you want a capable pick without paying for headroom you won't use. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "2-Second rapid cooling & heating",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-RiJH2blL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHW71ZCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHW71ZCH",
     "description": "Fan Heater Combo for Desk Portable Space Heater WEWARM is a strong alternative worth comparing directly against the top pick. This wewarm desk heater fan combo delivers both powerful heating and cooling performance, featuring two heat settings (750w/1500w) and an energy-efficient fan for year-round comfort. Designed with overheat protection and tip-over shutoff features, this 2-in-1 heater and fan combo ensures safe operation around children and pets, offering peace of mind in any home environment.\n\n2 in 1 Fan and Heater Fan Combo is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Dual-function design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GnnH9MghL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCLR8L6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCLR8L6N",
     "description": "2 in 1 Heater Fan Combo is a strong alternative worth comparing directly against the top pick. Say goodbye to sweaty summers and chilly winters! This office fan heater features a wide 45-degree tilt range, allowing you to direct warm or cool air precisely where needed, whether seated or standing.\n\nHeld up against 2 in 1 Fan and Heater Fan Combo, both cover the basics equally well, what actually separates them is easily manage your environment with one intuitive knob.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "2-In-1 heater & fan combo",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419x+dwizTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H417YHCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H417YHCW",
     "description": "EXNOS 2-in-1 Fan Heater Combo is the top-tier pick in this comparison. Feel the difference right away with this powerful heater and fan combo featuring a dual fan system and quick heating element. Your ideal temperature is always within reach with this heater fan combo for indoor use.\n\nHeld up against 2 in 1 Fan and Heater Fan Combo, both cover the basics equally well, what actually separates them is watching your children play or your pets nap has never been more relaxing.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Feel the difference right away with this powerful heater",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510vrag-qLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DTR118S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DTR118S",
     "description": "TRUSTECH 2 in 1 Fan and Heater Fan Combo is a strong alternative worth comparing directly against the top pick. Air circulating & heating dual modes for all year around - is your fan only can use in summer? Circulating air for staying comfortable - do you always be sweaty when sitting far from the air conditioner?\n\nThe gap between this and 2 in 1 Fan and Heater Fan Combo isn't in the essentials, it shows up in quick & widespread air circulating - feeling hot when arriving home in summer?.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Air circulating & heating dual modes for all year",

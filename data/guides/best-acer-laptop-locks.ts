@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1447",
     "imageUrl": "https://m.media-amazon.com/images/I/41uKp7JP60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W",
     "description": "Explicitly names Acer among compatible brands for the Standard T-Bar slot, covering most mainstream Aspire and Swift laptops. A resettable 4-wheel dial gives 10,000 possible codes with independent torque and pull testing behind the claim.\n\nOn price, it comes in below Kensington NanoSaver Combination Laptop Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Standard slot only.",
     "specs": [
       "Resettable 4-wheel dial, 10,000 combinations",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "273",
     "imageUrl": "https://m.media-amazon.com/images/I/31aTmwV+A2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK",
     "description": "Built for select thin laptops using Kensington's Nano slot, with a slim head keeping the chassis flat once locked. Register and Retrieve online code recovery backs up a forgotten combination.\n\nOn the other side, Priced above the equivalent Standard-slot lock.",
     "specs": [
       "Nano slot, select thin laptop compatibility",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "205",
     "imageUrl": "https://m.media-amazon.com/images/I/31GbBqfpwyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H4FPQ6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H4FPQ6F",
     "description": "Purpose-built for thin and light laptops with a slim lock head that won't raise the chassis off its surface, explicitly naming Acer among compatible brands for the Standard slot. This addresses a real fit issue on Acer's thinner Swift-line laptops that the standard-thickness lock doesn't.\n\nOn the other side, Explicitly incompatible with Dell or Alienware laptops.",
     "specs": [
       "Slim lock head designed for thin and light laptops",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "179",
     "imageUrl": "https://m.media-amazon.com/images/I/41UwYgqbkOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XG2B9SB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XG2B9SB",
     "description": "The keyed counterpart to the NanoSaver combination lock, built for the same narrow subset of thin laptops using a Nano slot, with a pivot-and-rotate cable head for one-handed attach. This carries a 2-year warranty and lifetime technical support.\n\nThe real tradeoff against that pick: Narrowest device compatibility in this entire comparison.\n\nOn the other side, No online recovery path if a key is lost, unlike the combination Nano lock.",
     "specs": [
       "Nano slot, select thin Acer models",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "28",
     "imageUrl": "https://m.media-amazon.com/images/I/41i2ZRKplbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLNV7ZHD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLNV7ZHD",
     "description": "6 feet the longest cable in this comparison for a budget price. A zinc alloy lock head and reinforced steel cable are cut-resistant and waterproof.\n\nOn the other side, No documented warranty length in the listing.",
     "specs": [
       "6.6 ft cable, longest in this comparison",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "6",
     "imageUrl": "https://m.media-amazon.com/images/I/413wZU+4TzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLNW4WVV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLNW4WVV",
     "description": "Two full locks for its price, explicitly naming Acer compatibility for the standard 3x7mm T-slot, with a 360-degree pivoting head to avoid winding or twisting the steel cord. Each pack includes 2 locks plus 4 matching keys.",
     "specs": [
       "2 locks + 4 keys included, 6.6 ft each",

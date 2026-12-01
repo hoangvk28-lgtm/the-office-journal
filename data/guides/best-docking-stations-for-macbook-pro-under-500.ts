@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313ZbpJoZ0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM2WKGLC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM2WKGLC",
     "description": "UGREEN explicitly names compatibility with Mac M1 through M4 Pro/Max chips and delivers genuine 40Gbps Thunderbolt 4 bandwidth across 3 TBT4 ports, supporting either dual 4K displays at 60Hz or a single 8K display, at the lowest price of any real Thunderbolt-certified dock in this comparison.\n\n5GbE, but the core Thunderbolt 4 bandwidth and display support match docks costing significantly more.\n\nBest for buyers who want genuine Thunderbolt 4 performance and dual 4K display support at the most accessible price point for a real Mac-certified dock.",
     "specs": [
       "3x TBT4 ports, 40Gbps bandwidth",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "Plugable specifically names current M4 and M5 chip compatibility in this listing, and highlights a driverless setup, meaning macOS recognizes the dock natively without any software install, plus 100W charging and support for either dual 4K or a single 6K display.\n\nAgainst the UGREEN pick above, this is $25 more but adds a documented Ethernet port and SD card slot, useful additions for photographers or videographers who need memory card access without a separate reader.\n\nBest for buyers running a current M4 or M5 MacBook Pro who want a driverless setup and built-in SD card access for photo or video workflows.",
     "specs": [
       "Named M4/M5 chip compatibility, driverless",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mGW0G5I3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSVVJXK5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSVVJXK5",
     "description": "Anker steps up to Thunderbolt 5 here, rated for 120Gbps max transfer, nearly triple the bandwidth of the Thunderbolt 4 picks above, alongside 140W max charging that actually covers a 16-inch MacBook Pro's full charging needs, plus a stated cooling system most competitors don't mention.\n\nAgainst the CalDigit TS4 below, Anker's Thunderbolt 5 bandwidth is theoretically higher, though your MacBook Pro needs a Thunderbolt 5-capable port to actually use that full bandwidth, a detail worth checking against your specific Mac model before assuming you'll see the full benefit.\n\nBest for buyers with a Thunderbolt 5-capable MacBook Pro who want the highest available bandwidth and full 140W charging for a 16-inch model.",
     "specs": [
       "Thunderbolt 5, 120Gbps max transfer",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DKJ3K5cUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GK8LBWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GK8LBWS",
     "description": "5GbE networking (a genuine step up from the Gigabit Ethernet on the cheaper picks here), and support for either 8K@30Hz or dual 6K@60Hz displays.\n\nAgainst the Anker Thunderbolt 5 pick, CalDigit stays at Thunderbolt 4 but compensates with the highest total port count in this comparison and a listing that explicitly names Mac, Windows, and Chrome compatibility together.\n\n5GbE networking from a brand built specifically around professional Mac docking, without needing Thunderbolt 5's extra bandwidth.",
     "specs": [
       "18 total ports, 3x TBT4",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31J58ZzJmlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GQZXVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GQZXVL",
     "description": "This combines CalDigit's professional Mac-docking pedigree with Thunderbolt 5 speeds, 3 TBT5 ports, 10 USB ports at 10Gb/s, dual USB controllers, and a stated 140W dedicated host charging port separate from the general power budget, plus support for two 8K displays at 60Hz.\n\nAgainst the Anker Prime TB5 pick, CalDigit adds 20 total ports and a substantial 330W power supply, meaning it can charge and power far more connected accessories simultaneously without straining the dock's total power budget.\n\nBest for professional Mac workstation setups running multiple high-resolution displays and numerous peripherals simultaneously, where the highest port count and dedicated charging headroom matter.",
     "specs": [
       "3x TBT5 ports, 10x USB 10Gb/s ports",

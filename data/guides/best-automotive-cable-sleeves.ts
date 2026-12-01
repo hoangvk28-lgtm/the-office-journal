@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5135NYYSuEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMQDQP5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMQDQP5G",
     "description": "SUNNAREPOON 2:1 Ratio Automotive Heat Shrink Braided Sleeving 3/8''-15ft is the strongest all-around choice here.\n\nSet next to Alex Tech 10ft - 1 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "High temperature resistance",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW388KV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW388KV",
     "description": "Alex Tech 10ft - 1 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nAgainst SUNNAREPOON 2:1 Ratio Automotive Heat Shrink Braided Sleeving 3/8''-15ft, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Operating temp (degree f.):-103",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SC9p+UBHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TDGMDW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TDGMDW4",
     "description": "Alex Tech 25ft - 1/4 inch Split Wire Loom Tubing - Black is a strong alternative worth comparing directly against the top pick. Our split loom is split and easy to put wires in.\n\nOur wire protector tubing is used to wrap wires, and make cables wires neat and orderly, a detail worth checking closely before choosing between this and SUNNAREPOON 2:1 Ratio Automotive Heat Shrink Braided Sleeving 3/8''-15ft.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/4\"",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM",
     "description": "50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech is a strong alternative worth comparing directly against the top pick. Our cable sleeving protects and prolongs the life of wires. Cut braided sleeving with a hot knife to prevent fraying, if a hot knife is not available, make sure to melt the edges with another heat source (example: close to the flame from a lighter).\n\nSet next to SUNNAREPOON 2:1 Ratio Automotive Heat Shrink Braided Sleeving 3/8''-15ft, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Black",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51px9r3-ZqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLVVJNJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLVVJNJ8",
     "description": "Split Braided Sleeve Cable Management Wire Loom Cord Covers is a strong alternative worth comparing directly against the top pick. If you want a clean professional solution to keep cables tidy, look no further. We will highly recommend you to purchase this wire loom if you have any pets who love wires, stop them from chewing on your cables, braided cable management sleeve help you solve a big trouble, right?\n\nSUNNAREPOON 2:1 Ratio Automotive Heat Shrink Braided Sleeving 3/8''-15ft is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "If you want a clean professional solution to keep cables tidy",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51m+I3a2zXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6YLMR18?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6YLMR18",
     "description": "132 ft Expandable Braided Cable Sleeve Wire Loom PET Wiring Sleeving is a strong alternative worth comparing directly against the top pick. Includes 4 popular sizes in one convenient set (1/4\", 3/8\", 1/2\", 3/4\") to handle everything from small cables to heavy-duty automotive wiring. Our automotive wire loom is made of premium pet material, which offers excellent abrasion resistance and durability.\n\nThe gap between this and SUNNAREPOON 2:1 Ratio Automotive Heat Shrink Braided Sleeving 3/8''-15ft isn't in the essentials, it shows up in for best results, we recommend cutting the split wire loom with a hot knife to prevent fraying.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "4-In-1 multi-size wire loom kit",

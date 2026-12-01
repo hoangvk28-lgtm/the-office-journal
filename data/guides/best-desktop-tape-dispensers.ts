@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31SEgBPMxxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0002LCRMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0002LCRMG",
     "description": "Scotch Desktop Tape Dispenser is the strongest all-around choice here. Deluxe two-tone silver/black desktop tape dispenser with weighted base. Sleek wave design complements any décor.\n\nScotch Magic Tape covers similar ground, though ideal for easy, one-handed dispensing is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Deluxe two-tone silver/black desktop tape dispenser with weighted base",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414lAY+087L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000DH8HQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000DH8HQ",
     "description": "Scotch Magic Tape is a strong alternative worth comparing directly against the top pick. Rolls of scotch magic tape with dispenser mends rips and tears acquired during the holidays securely, permanently and invisibly. Clear tape that gives you a strong, secure and permanent seal using trusted 3m adhesive technology.\n\nAgainst Scotch Desktop Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Invisible tape",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eET+FGCTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0030FG560?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0030FG560",
     "description": "Business Source Standard Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. Designed for standard 1/2\" or 3/4\" tape rolls with 1\" core. Made of sturdy, high-impact plastic with a weighted, nonskid base.\n\n3/4\" W x 108' l with 1\" core, a detail worth checking closely before choosing between this and Scotch Desktop Tape Dispenser.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Designed for standard 1/2\" or 3/4\" tape rolls with 1\" core",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/2174u6P7NCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2ZS1W32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2ZS1W32",
     "description": "Scotch Tape Dispenser is a strong alternative worth comparing directly against the top pick. Ideal choice for easy, one-handed dispensing when you need it. A reliable, classic design from scotch brand for your home, office or school.\n\nSet next to Scotch Desktop Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Ideal choice for easy",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RnVEyngdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BW44HKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BW44HKM",
     "description": "Scotch Desktop Dispenser is a strong alternative worth comparing directly against the top pick. Features a black, simple aesthetic to fit with many finishes. Dispenser includes a non-skid base to hold in place.\n\nTry other quality products from scotch brand for all your needs in the home and office, a detail worth checking closely before choosing between this and Scotch Desktop Tape Dispenser.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Features a black",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YsuU5SmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C",
     "description": "Officemate 2-in-1 Heavy Duty Tape Dispenser is the premium option here, positioned above the rest on price. Accommodates standard 2-inch packing tape and 3/4-inch tape rolls. 5 lb base firmly grips the desk, allowing smooth one-hand dispensing without shifting during use.\n\nSet next to Scotch Desktop Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Fits multiple tape sizes",

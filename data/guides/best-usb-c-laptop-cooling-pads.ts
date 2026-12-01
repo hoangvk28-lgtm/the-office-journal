@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51Tb3323xjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG",
     "description": "This pad explicitly lists dual USB ports, one USB-An and one USB-C, so you can connect a Type-C laptop directly without an adapter while still supporting older USB-A peripherals on the other port. Beyond the connector, it documents up to 3500 RPM from a copper motor and a stated 38 degree Celsius reduction.\n\nGenuine USB-C port included alongside USB-A. On price, it's actually priced above Tilted Nation Gaming Laptop Cooling Pad with USB Hub, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, USB-C port is for peripherals, check power limits before use.",
     "specs": [
       "1x USB-A, 1x USB-C port",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZrDMg95uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMT1ZL5P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMT1ZL5P",
     "description": "0 ports with 2 USB-C ports, the highest USB-C port count in this guide by a clear margin. The listing is explicit that the hub is intended for data, not charging, so don't expect to power devices through it even though the ports are physically Type-C.\n\nOn the other side, Mid-to-high price point.",
     "specs": [
       "2x USB-A 3.0, 2x USB-C ports (data only, not charging)",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jbtM+PovL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK",
     "description": "The listing states this pad has both USB-C and USB-A ports, with the USB-C port specifically designed for MacBooks. Note that the included cable in the box is USB-A to USB-A, so the USB-C port itself is present on the pad, but you may need your own USB-C cable to actually use that specific port depending on your laptop's cable situation.\n\nOn the other side, No RGB or hub extras.",
     "specs": [
       "USB-C port present (MacBook-focused) plus USB-A port",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "0 ports, which the listing does not specify as Type-C. Treat this as USB-C-compatible for connecting to your laptop, not as a pad with USB-C peripheral ports.\n\nThe real tradeoff against that pick: Peripheral hub ports are not specified as USB-C.\n\nOn the other side, Up to 70dB at maximum speed.",
     "specs": [
       "USB-A to USB-C cable included for laptop connection",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "Despite its premium positioning, this pad's hub is explicitly a 3-port USB Type-A hub, with no USB-C mentioned anywhere in the listing. We include it here as an honest comparison point since its adaptive smart cooling and sealed pressure chamber are strong features, just not on the USB-C connectivity axis this guide is about.\n\nOn the other side, Highest price in this guide despite lacking USB-C.",
     "specs": [
       "3-port USB Type-A hub, no USB-C",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "The listing states the packaged cable is a USB-to-USB connection and explicitly notes that Type-C connection devices require a Type-C to USB adapter, making this squarely a USB-A product despite showing up in general cooling pad searches. Its dual USB hub is also standard USB-A.\n\nOn the other side, No RGB or premium extras.",
     "specs": [
       "USB-to-USB (USB-A) cable, Type-C requires separate adapter",
@@ -386,7 +386,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "Like the Kootek pick above, this listing states the packaged cable is USB to USB and explicitly notes Type-C devices need a separate adapter, confirming this is a USB-A product. It remains a slim, portable pad with three quiet fans and an extra USB port for peripherals.\n\nThe real tradeoff against that pick: USB-An only, listing explicitly requires an adapter for Type-C.\n\nOn the other side, Fewer height settings than several competitors.",
     "specs": [
       "USB-to-USB (USB-A) cable, Type-C requires separate adapter",
@@ -416,7 +416,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "This listing explicitly notes the included cable is USB-A to USB-A, and unlike its sibling pick earlier in this guide, does not describe a separate USB-C port anywhere in its own feature copy, making it the clearest USB-A-only case here despite sharing a brand with our budget USB-C pick.\n\n6\"-17\" Laptop Cooler Cooling Pad.\n\nOn the other side, Fewer height settings than higher-end picks.",
     "specs": [
       "USB-A to USB-A cable, no USB-C port stated",

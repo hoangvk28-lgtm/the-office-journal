@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "This is UL classified for 1/2 hour at 1550°F, not just a marketing claim, with a separate ETL water-verification for digital media like CDs and USB drives. A lifetime after-fire replacement guarantee backs the fire rating directly.\n\n197 cu ft usable interior it suits documents and small valuables, not bulk storage.",
     "specs": [
       "UL 1/2hr at 1550°F, ETL digital media verified",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414LF-aE4zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88",
     "description": "The manufacturer is explicit that this is light-duty, not a heavy-duty safe, sized for personal items rather than binders or multiple books. Two 20mm locking bolts and a 42mm door give it real substance for its compact class, and it bundles a separate small fireproof bag for double protection.\n\nA 3-way access system (keypad, physical key, external battery port) and a smart alarm that locks out after three failed attempts round out the security features, with pre-drilled mounting holes for hiding it in a closet or cabinet.",
     "specs": [
       "10.63\"x6.69\"x6.69\", 0.3 cu ft",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "Reinforced alloy steel with two enhanced steel bolts and pry-resistant concealed hinges gives this genuine physical protection against forced entry, paired with a bundled waterproof and fireproof document bag for double protection of small valuables.\n\nA sensor light automatically illuminates the interior on keypad entry, and a security lockout triggers a 5-minute freeze after three wrong password attempts, a specific anti-tampering behavior worth knowing versus an instant-alarm design.",
     "specs": [
       "9\"x6.6\"x6.5\", 0.23 cu ft interior",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sdhXik28L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTMU8VY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTMU8VY",
     "description": "Double steel walls and a concealed hinge design set this apart from Honeywell's simpler chest boxes, aimed at genuine discreet placement rather than portability. A programmable digital code with 2 backup keys handles daily access.\n\nA foam-padded floor mat protects delicate items like watches and jewelry from scratching, a detail most basic fire boxes skip, and the concealed hinge specifically resists tampering for anti-theft rather than just fire protection.",
     "specs": [
       "0.26 cu ft, double steel wall construction",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M7+ORMEuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "1 and is built around fire resistant box, positioning it for for cash buyers specifically.\n\nADVANCED FIRE PROTECTION is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for for cash, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "6.3 x 15.3 x 12.1 dimensions",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PQYUL3JpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K34LMXP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K34LMXP",
     "description": "This is a fireproof bag, not a rigid safe, built from UL-certified fire-resistant heat-insulating material with fully sealed waterproof zippers rated to survive a firefighter's hose spray at full blast, a specific, real-world test claim.\n\nTwo pockets with separate zippers organize legal-size documents, passports, and cash, and a night-reflective strip helps locate the bag quickly during an evacuation, a detail purpose-built for real emergency use rather than everyday storage.",
     "specs": [
       "15\"x11\", 2-pocket design",

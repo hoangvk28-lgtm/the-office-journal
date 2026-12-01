@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-otDgyvAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JFY1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JFY1Q",
     "description": "5 inches, the most compact reusable paper notebook in this guide. This is a reusable paper notebook (write with a pen, then scan the pages with a phone app to digitize them before wiping the pages clean and reusing the notebook).\n\nOn price, it comes in below Rocketbook Mini Reusable Smart Notepad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No on-device digital storage.",
     "specs": [
       "Reusable paper notebook, Type 1",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41TPpwMWTXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JGGJ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JGGJ9",
     "description": "5 inch footprint for on-the-go notes. This is a reusable paper notebook (write with a pen, then scan the pages with a phone app to digitize them before wiping the pages clean and reusing the notebook).\n\nOn the other side, No on-device digital storage.",
     "specs": [
       "Reusable paper notebook, Type 1",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "The reMarkable 2 is noticeably thinner and lighter than the Paper Pro, making it the more portable choice among standalone e-ink tablets when you need an actual screen on the go. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, Black and white display only.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM5RJPa2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C",
     "description": "SyncPen's pen itself is slim and pocket-friendly, and the companion notebook is not much bulkier than a standard paper notepad. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nThe real tradeoff against that pick: Pen requires periodic charging.\n\nOn the other side, OCR accuracy should be verified through current reviews.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/411Fba5TlmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM3WLT2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM3WLT2H",
     "description": "The Ophayapen set pairs a compact pen with a modestly sized notebook, keeping the whole kit reasonably travel-friendly. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Smaller brand, verify current reviews.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-39oI5gtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK",
     "description": "The Rocketbook Core is a full letter-size notebook, but since it's just coated paper with no battery or screen, it still packs flat and light in a bag compared to any electronic tablet. This is a reusable paper notebook (write with a pen, then scan the pages with a phone app to digitize them before wiping the pages clean and reusing the notebook).\n\nOn the other side, No on-device digital storage.",
     "specs": [
       "Reusable paper notebook, Type 1",

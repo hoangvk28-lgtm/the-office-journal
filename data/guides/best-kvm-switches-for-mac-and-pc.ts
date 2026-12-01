@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41K5Wvne7oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26",
     "description": "UGREEN's broad brand reputation across both Mac and PC accessory categories gives reasonable confidence in cross-platform compatibility for this switch.\n\nUGREEN's broad brand reputation across Mac and PC accessory categories. On price, it comes in below UGREEN HDMI KVM Switch 2 Monitors 2 Computers 4K@60Hz, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Check exactly which USB peripherals get switched alongside video.",
     "specs": [
       "1 monitor, 2 computers",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZrB2w7oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR",
     "description": "0 ports give real confidence this switch handles peripherals reliably across both a Mac and PC setup, including external drives.\n\n0 ports for reliable peripheral switching across platforms.\n\nOn the other side, Higher price than a single-monitor switch.",
     "specs": [
       "2 monitors, 2 computers",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41r-g4mzwpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y",
     "description": "Both HDMI and DisplayPort connectivity give real flexibility for buyers whose Mac and PC use different preferred connector types.\n\nOn the other side, More complex setup given the mixed connector types.",
     "specs": [
       "3 monitors, 2 computers",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ",
     "description": "A low-cost switch appropriate for buyers wanting to test whether a KVM switch handles their Mac-and-PC workflow before investing in a pricier model.\n\nThe real tradeoff against that pick: Verify keyboard mapping behavior through Mac-and-PC-specific reviews.\n\n0 ports for reasonable peripheral switching. On the other side, Verify EDID emulation works correctly across both operating systems.",
     "specs": [
       "1 monitor, 2 computers",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ll9M3dnWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H",
     "description": "The absolute lowest price point in this guide, appropriate for buyers with a simple Mac-and-PC setup wanting the most affordable reliable option.\n\n0 KVM Switch 2 Port HDMI.\n\nOn the other side, Build quality less proven than higher-priced alternatives.",
     "specs": [
       "1 monitor, 2 computers",

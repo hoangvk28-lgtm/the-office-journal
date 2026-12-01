@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RuPX4PQcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL",
     "description": "Dig into the spec sheet and ATOMSTACK 20W Laser Engraver holds up. Powerful & precise」the atomstack a20 pro v2 laser engraver features an advanced, independently developed motherboard for enhanced power, intelligence, and stability. Easy assembly & safety」the atomstack a20 pro v2 features an integrated linear guide motion structure for quick assembly and high precision, extending the machine's lifespan.\n\nOn top of that, Easy to use」support for multifunctional human-computer interaction via type-c or USB stick enhances versatility. Exceptional service」with a lifespan of up to 10000 hours and low maintenance costs, the atomstack a20 pro v2 is backed by 24/7 customer service and lifetime technical support. A strong contender once you look past the headline spec.",
     "specs": [
       "Powerful & precise」the atomstack a20 pro v2 laser engraver features",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ca8dfQbTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX13G61Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX13G61Z",
     "description": "LASER TREE 20W Laser Engraver & Cutter doesn't just check boxes. 400x800mm large working area for mass productio - adopting an expanded 400x800mm ultra-large working space, this laser engraver outperforms ordinary small engraving machines in processing range. 10000mm/min ultra-high engraving speed - engineered for efficiency, this cnc laser machine reaches a maximum engraving speed of 10000mm/min, significantly reducing processing time.\n\nOn top of that, Wide compatibility & user-friendly for beginners - this laser engraving machine is fully compatible with mainstream lightburn and lasergrbl software, supporting windows and mac systems. Multi-material versatile application for daily & commercial use - this all-in-one laser cutter supports engraving and cutting on wood, acrylic, leather, fabric, and cardboard. A strong contender once you look past the headline spec.",
     "specs": [
       "400x800mm large working area for mass productio - adopting an expanded",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51W1Pj+YXdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDBFZL12?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDBFZL12",
     "description": "Algolaser 10W Laser Engraver and Cutter punches above its price tier. Powered by a high-performance 10000mw laser module, this laser engraving machine delivers precise engraving and clean cutting on wood, coated metal, leather, acrylic, glass, and more. Includes a rotary roller attachment and riser base for engraving tumblers, mugs, cups, bottles, and other cylindrical objects with improved stability and precision.\n\nOn top of that, Supports WiFi, USB cable, TF card, and app control for more flexible engraving operation and convenient file transfer. Built with class 1 laser safety. A strong contender once you look past the headline spec.",
     "specs": [
       "Powered by a high-performance 10000mw laser module, this laser engraving machine",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5151NDDbY4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVDZXVFG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVDZXVFG",
     "description": "ATOMSTACK 20W A20 PRO V2 Laser Engraver earns its spot here for one clear reason: With a blistering engraving speed of up to 400mm/s (24,000mm/min), this machine slashes processing times by 50% compared to standard models. Featuring an integrated linear guide motion system and an aluminum alloy modular frame, the a20 pro v2 ensures smooth laser movement and extended machine lifespan.\n\n1° precision: this all-in-one system combines roller, chuck, sphere, and ring modules to cover 95% of cylindrical engraving needs, from delicate 12mm rings to massive 200mm tumblers and wine glasses. Engineered to deliver a high-velocity 60l/min airflow, this pump effectively removes smoke and lowers surface temperatures to prevent charring and wood discoloration for smooth, professional edges. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Blistering engraving speed of up to 400mm/s (24,000mm/min), this machine slashes",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mfoxuHiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD",
     "description": "There's a real reason Longer RAY5 20W Laser Engraver made this list. Longer ray5 20w laser engraver enables faster and more efficient engraving and cutting tasks, saving customers time and costs. 1mm compressed beam laser head and precise rails.\n\n5-inch color touch screen, allowing customers to conveniently monitor engraving progress, adjust engraving speed, and execute other operations. The laser engraving machine is suitable for a wide range of materials such as cutting 25mm wood and 35mm acrylic, cutting 0. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Longer ray5 20w laser engraver enables faster and more efficient engraving",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YQUcLn2KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP7RWPMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP7RWPMN",
     "description": "Longer Laser B1 Laser Engraver and Cutter is the pick that surprised us most in this lineup. Our laser engraving machine is equipped with the most advanced diode laser technology, offering a powerful 36000mw output. 1mm ensure that every detail of your work is crafted with excellence.\n\nExperience unprecedented speed - equipped with a 32-bit high-speed motherboard, it achieves an impressive speed of 30,000mm/min, making your creative process smoother. The built-in air assist system can be smartly controlled through the lightburn software, effectively enhancing the quality of engraving and cutting. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Laser engraving machine is equipped with the most advanced diode laser",

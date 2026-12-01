@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RhZg60gLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7P6HH3M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7P6HH3M",
     "description": "1” Touchscreen Tablet is the top pick in this comparison. Find a free meeting room fast and book in seconds. The integrated red/green lightbar is visible down the corridor, so you know if a room’s free without knocking.\n\nAgainst Joan 6 RE Gray: Wireless E Ink Touch 6-Inch Display Meeting Scheduler, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Instant room booking",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21znPEMI8VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWMDP713?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWMDP713",
     "description": "Joan 6 RE Gray: Wireless E Ink Touch 6-Inch Display Meeting Scheduler is a strong alternative worth comparing directly against the top pick. Joan 6 re simplifies the booking of meeting rooms through its e-paper touchscreen display, offering real-time calendar sync (workspace, exchange, office 365, and icalendar), for seamless room availability updates. No need for complicated installations!\n\n1” Touchscreen Tablet, the real difference worth noting is getting started is a breeze.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Effortless meeting management",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21CckbbzDhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WXFDDKQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WXFDDKQ",
     "description": "Joan 6 Pro Gray: Seamless Calendar Integration is a strong alternative worth comparing directly against the top pick. Pro, an e-paper conference room booking display, seamlessly syncs with your company calendar (workspace, exchange, office 365, and icalendar). Experience an impressive battery life of up to 6 months on a single charge with joan 6 pro.\n\n1” Touchscreen Tablet is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Seamless meeting room management",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Az3rlenAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G27SZXJ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G27SZXJ1",
     "description": "Poe Wallmount for Joan 6 Pro is the most affordable pick here that still clears the capability floor for this category.\n\n1” Touchscreen Tablet, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "See full specifications on the product listing"
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hn5ek8BVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D17HTHG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D17HTHG5",
     "description": "RAYPODO Meeting Room Scheduler Tablet is a strong alternative worth comparing directly against the top pick. The 10-inch touchscreen and LED ring light ensure meeting room availability is clearly displayed for effortless scheduling from down the hall or across the office. As a plug and play poe device, the touchscreen meeting room scheduler syncs with your existing business calendar and email with no complex configuration.\n\n1” Touchscreen Tablet is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Bright and visible",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O7erkrvnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX1WG8N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX1WG8N7",
     "description": "PoE Texas 8\" Conference Room Scheduler with Color Changing LED Status is a strong alternative worth comparing directly against the top pick. This 8-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance. The pre-installed dash app syncs with all major business calendar platforms including zoom rooms, microsoft teams, outlook 365, google workspace, robin, skedda, and yarooms.\n\n1” Touchscreen Tablet, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "8-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rAjinFZNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WXVWHZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WXVWHZ3",
     "description": "Joan 6 Pro Black: Wireless Meeting Room Scheduler: 6 Inch Tablet E Ink Carta is a strong alternative worth comparing directly against the top pick. Pro, an e-paper conference room booking display, seamlessly syncs with your company calendar (workspace, exchange, office 365, and icalendar). No need for complicated installations!\n\n1” Touchscreen Tablet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Seamless meeting room management",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xeAVWi0QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWMTWQCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWMTWQCC",
     "description": "Joan 6 RE Black: Wireless E Ink Touch 6-Inch Display Meeting Scheduler is a strong alternative worth comparing directly against the top pick. Joan 6 re simplifies the booking of meeting rooms through its e-paper touchscreen display, offering real-time calendar sync (workspace, exchange, office 365, and icalendar), for seamless room availability updates. No need for complicated installations!\n\n1” Touchscreen Tablet, the real difference worth noting is getting started is a breeze.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Effortless meeting management",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "420 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31AWZq4SytL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3RHCV9R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3RHCV9R",
     "description": "The Secretlab Titan Evo is the most complete chair here, and the one to choose if you sit in it for work as well as play: it pairs built-in 4-way adjustable lumbar with 4D armrests and a magnetic memory foam head pillow.\n\nIt reclines to 165 degrees and carries a five-year warranty. The regular size is rated for 285 lb, so larger adults should look at the Anda Seat Kaiser 3 XL.\n\nIt is the most expensive chair here at the time of writing. If you do not need built-in adjustable lumbar, the mid-range chairs cover the basics for far less.",
     "specs": [
       "Lumbar: built-in, 4-way adjustable",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "850 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31vW0gyD7GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B351YTS8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B351YTS8",
     "description": "The Anda Seat Kaiser 3 XL is the premium choice for larger adults: Anda Seat lists a 395 lb capacity on a steel frame, with a lifetime warranty.\n\nIt matches the Secretlab's main features, including 4-way adjustable magnetic lumbar, magnetic 4D armrests and a memory foam pillow, and reclines from 90 to 160 degrees, for about $150 less at the time of writing.\n\nThe PVC leather will run warmer than fabric, and the XL size takes more floor space than mid-size chairs.",
     "specs": [
       "Weight capacity: 395 lb",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars",
     "reviews": "11 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/312AeAIbr-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BYWH6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BYWH6N",
     "description": "The Anda Seat Novis is the pick for anyone who runs warm in leather-look chairs: it uses breathable linen fabric and still includes 4D armrests, which are uncommon at this price.\n\nIt has a CNC steel frame, integrated lumbar and recline to 155 degrees.\n\nThe listed 198 lb capacity is the lowest here by some margin, which rules it out for many adults; check it against your weight carefully. It has fewer buyer reviews than most picks.",
     "specs": [
       "Upholstery: linen fabric",
@@ -133,7 +133,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "33 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31tKzyPay-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFPWZ82H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFPWZ82H",
     "description": "The Razer Iskur V2 X NewGen is for buyers put off by peeling leatherette: Razer says its CoolTouch Gen-2 EPU leather is 13 times more durable than standard PU leather.\n\nIt adds integrated lumbar, a wide steel base, recline to 152 degrees, a 299 lb capacity and a three-year warranty.\n\nThe armrests are 2D rather than 4D, and the lumbar is built in rather than independently adjustable.",
     "specs": [
       "Upholstery: CoolTouch Gen-2 EPU leather",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "11,049 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418XL3oa87L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6JN5TK4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6JN5TK4",
     "description": "The RESPAWN 110 Pro is the mid-range pick for reclining with your feet up: it has a pull-out footrest, recline to 155 degrees, two-layer foam and a headrest pillow.\n\nThe five-year warranty is long for the price and matches the Secretlab's. It is also one of the most widely reviewed chairs here.\n\nIt is rated for 275 lb, and lumbar support is not described as adjustable. The GTPLAYER F59GT offers a footrest and a higher capacity for about half the price, though its listing does not state a warranty.",
     "specs": [
       "Footrest: pull-out",
@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "3,278 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rfEKecDtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZHHL9LP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZHHL9LP",
     "description": "The GTPLAYER F59GT is the budget pick for larger adults who want a footrest: GTPLAYER lists a 350 lb capacity, a pull-out footrest and high-resilience memory foam latex cushioning for about $100 at the time of writing.\n\nIt reclines to 155 degrees and has adjustable headrest and lumbar pillows on a reinforced metal frame.\n\nPillow lumbar is less precise than a built-in mechanism, and the armrests are basic. The listing does not give a warranty length.",
     "specs": [
       "Weight capacity: 350 lb",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "10,743 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41C1HWbEZDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X5WDP2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X5WDP2L",
     "description": "The LEMBERI has the highest capacity here, 400 lb, at about $100 at the time of writing, which makes it the budget choice for the largest adults.\n\nIt adds a detachable footrest, a massage lumbar pillow, a headrest pillow and recline from 90 to 155 degrees. LEMBERI lists casters rated for 1,000 miles.\n\nThe PU leather is typical of the price, and the massage unit is one more part that can fail. The listing does not give a warranty length.",
     "specs": [
       "Weight capacity: 400 lb",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "2,629 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41VyP4utKyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDCK8JPB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDCK8JPB",
     "description": "The Dowinx is the budget alternative for people who want fabric instead of leatherette: a breathable mesh-fabric chair with a pocket-spring seat that Dowinx describes as sofa-like.\n\nIt includes massage lumbar, a footrest and a 300 lb capacity for about $110 at the time of writing.\n\nIt reclines only to 135 degrees, the least here, and the armrests are not listed as adjustable.",
     "specs": [
       "Upholstery: breathable mesh fabric",

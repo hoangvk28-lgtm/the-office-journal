@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Cu9gAdOtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1W43TTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1W43TTV",
     "description": "Xiaomi Gaming Monitor 27in 165Hz 1ms GTG 1920*1080 Fast IPS HDR10 FreeSync is our overall pick in this lineup. Equipped with a high resolution of 1920 x 1080, the fast ips lcd allows you to instantly respond to any instantaneous event. High refresh rate up to 165hz ensures smooth images even in fast and dynamic competition environments.\n\nStrict color adjustment of all monitors during factory, ensuring color accuracy of δe <2 (average), which is the main thing that distinguishes this pick from XIAOMI 2K Monitor A27QI.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27-Inch fast ips",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ssD-wOskL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS54HLR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS54HLR5",
     "description": "XIAOMI 2K Monitor A27QI is a strong alternative worth comparing directly against the top pick. Immersive 2k qhd clarity & smooth 100hz visuals: experience stunning detail and fluid motion with the 27-inch ips display featuring a 2560x1440 qhd resolution.\n\nHeld up against Xiaomi Gaming Monitor 27in 165Hz 1ms GTG 1920*1080 Fast IPS HDR10 FreeSync, both cover the basics equally well, what actually separates them is focus for longer periods without strain.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 2k qhd clarity & smooth 100hz visuals: experience",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q0yfVIZgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6",
     "description": "Sceptre New 22-Inch Gaming Monitor is the best-value option in this roundup, priced lowest without a real capability gap. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free. Protect your eyes and enhance your comfort with blue-light shift technology.\n\nAgainst Xiaomi Gaming Monitor 27in 165Hz 1ms GTG 1920*1080 Fast IPS HDR10 FreeSync, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Integrated speakers",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DQxpbjjEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F73CV58N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F73CV58N",
     "description": "ASUS TUF Gaming VG259QMRL5A 25 Inch 1080p 310Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5-Inch full HD (1920x1080) fast ips gaming monitor with overclock to 310hz refresh rate designed for professional gamers and immersive gameplay. ) for sharp gaming visuals with high frame rates.\n\nSide by side with Xiaomi Gaming Monitor 27in 165Hz 1ms GTG 1920*1080 Fast IPS HDR10 FreeSync, the real difference worth noting is displaywidget center enables easy osd access and monitor settings adjustments with a mouse.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-performance display",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ttUCOlV1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1W426NX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1W426NX",
     "description": "Xiaomi A24I 24 inch Monitor is a strong alternative worth comparing directly against the top pick. Ips hard screen with 178° viewing angle and 1920 x 1080 resolution ensures high-definition image quality and provides a vibrant viewing experience whether you are viewing tables or documents or watching videos. 7 Million colors, high color depth up to 8 bits and srgb 99% color gamut allows you to display high quality, crisp images and more natural and bright photos and videos.\n\nAgainst Xiaomi Gaming Monitor 27in 165Hz 1ms GTG 1920*1080 Fast IPS HDR10 FreeSync, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Fhd resolution, clear and natural images",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bJWmY458L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL",
     "description": "SANSUI 24 Inch Curved 160Hz Gaming Monitor, 1500R Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer. Up to 160hz refresh rate, mprt 1ms response time, freesync compatibility.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer",

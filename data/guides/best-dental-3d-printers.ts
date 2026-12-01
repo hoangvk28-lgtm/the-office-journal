@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is our overall pick in this lineup. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nPhrozen Sonic Mini 8K S LCD Resin 3D Printer covers similar ground, though combines a 280°c direct drive extruder with dual-fan cooling and vibration compensation is what tips the choice one way or the other.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One-click automatic printing",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G4awBgftL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C42WYCXK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C42WYCXK",
     "description": "Phrozen Sonic Mini 8K S LCD Resin 3D Printer is a strong alternative worth comparing directly against the top pick. Beginner friendly - with an attractive value for money and user-friendly specifications, the phrozen sonic mini 8k is the ideal 3D printer for beginners. Art with precision - immerse yourself in a world of detail with a xy resolution of 22 microns and the 8k mono lcd where every nuance of your works comes to life.\n\nAgainst FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Beginner friendly - with an attractive value for money and user-friendly specifications",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21SRCYhdsaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XS4QMQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XS4QMQQ",
     "description": "Large Format Resin 3D Printer Sonic XL 4K 2022. Build Volume 190 x 120 x 200 mm is a strong alternative worth comparing directly against the top pick. 0 technology provides even light distribution across the print plate. Build even XL projects sized at 190 x 120 x 200 mm.\n\nSide by side with FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, the real difference worth noting is the device prints at the speed of 90 mm per hour without sacrificing quality.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "8.9-inch monochrome 4K lcd curing screen with the proprietary paraled 3.0 technology",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BgRC5IkNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077YK78J1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077YK78J1",
     "description": "G Printer - Affordable Industrial Grade DLP 3D Printer is the premium option here, positioned above the rest on price. Uv DLP (digital light processing).\n\nSet next to FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Uv DLP (digital light processing)",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IzquLl2KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT8PV51T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT8PV51T",
     "description": "ELEGOO Saturn 4 Ultra 16K Resin 3D Printer is a strong alternative worth comparing directly against the top pick. Elegoo saturn 4 ultra 16k 3D resin printer features an intelligent tank heating system that continues heating the resin to keep it at a well suited 30 °c, ensuring better fluidity and layer adhesion. The ai camera offers real-time monitoring and instant alerts for empty build plates and warped models, enabling you to address them without delay.\n\nSide by side with FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, the real difference worth noting is achieve effortless precision with just a click.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "16K magic, precision redefined",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DBfcEkUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB887MCD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB887MCD",
     "description": "ANYCUBIC Photon Mono 4 is a strong alternative worth comparing directly against the top pick. Photon mono 4 boasts an impressive 105% increase in print precision compared to mono 2. 4mm x 87mm x 165mm, you have ample print space to easily tackle your daily tasks and demanding projects.\n\nFLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "7'' 10K high resolution",

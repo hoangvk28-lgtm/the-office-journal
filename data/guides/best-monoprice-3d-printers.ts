@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41clZ05c+ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGXV787Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGXV787Z",
     "description": "3D Printer with Enclosed Chamber and Touch Screen is our overall pick in this lineup. Features a fully enclosed design that maintains stable temperatures for consistent, high-quality 3D prints. Equipped with an intuitive color touchscreen display for easy navigation, print monitoring, and printer control.\n\nAgainst FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Enclosed build chamber",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QJrtDu-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161",
     "description": "FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is a strong alternative worth comparing directly against the top pick. Powered by an all-metal corexy frame and 20,000mm/s2 acceleration, adventurer 5m pro reaches speeds up to 600mm/s.\n\nAgainst 3D Printer with Enclosed Chamber and Touch Screen, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Powered by an all-metal corexy frame",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k1UTEivDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPSZ9PGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPSZ9PGS",
     "description": "FLASHFORGE Adventurer 5M 3D Printer, Support Multi Materials is a strong alternative worth comparing directly against the top pick. With core xy all metal structure, flashforge adventurer 5m can realize max 600mm/s travel speed and 20000mm/s2 acceleration, more than 70% shorter time when printing at least. Effortless to get flawless first layers without any operation or attention.\n\nWeighing this against 3D Printer with Enclosed Chamber and Touch Screen, dual-channel effective cooling fan enhances the cooling effect ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Unparalleled speed",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E-PEJHdZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F37SX4DB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F37SX4DB",
     "description": "FLASHFORGE 3D Printer AD5M is a strong alternative worth comparing directly against the top pick. Ultra-fast 600mm/s corexy printing: achieve next-level speed and efficiency with a corexy structure, 20,000mm/s2 acceleration. The ad5m (adventurer 5m) is equipped with a pressure sensor for automatic bed calibration, ensuring optimal nozzle height across the platform and delivering consistent first-layer adhesion and reliable print success.\n\nMonitor prints remotely via the flash maker app with real-time updates and parameter adjustments, which is the main thing that distinguishes this pick from 3D Printer with Enclosed Chamber and Touch Screen.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ultra-fast 600mm/s corexy printing: achieve next-level speed and efficiency with a corexy structure",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xbPAz2wFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V",
     "description": "Creality K2 Combo (A) 3D Printer is the priciest pick in this lineup. Multicolor 3D printing: 4 × cfs for up to 16 colors. Silent mode for a quieter printing experience.\n\nPre-assembled for plug and play, a detail worth checking closely before choosing between this and 3D Printer with Enclosed Chamber and Touch Screen.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Multicolor 3D printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4180LQZaf1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGN9J44?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGN9J44",
     "description": "ANYCUBIC Kobra X Fast 3D Printer is a strong alternative worth comparing directly against the top pick. The kobra x arrives pre-assembled with a user-friendly modular design, allowing families to go from unboxing to the first print in 15 minutes. Native 4-color printing makes it easy to create colorful toys and holiday gifts.\n\nHeld up against 3D Printer with Enclosed Chamber and Touch Screen, both cover the basics equally well, what actually separates them is technology minimizes filament waste and speeds up printing.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "15-Min setup & joy from the start",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JbkBGb-2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX8V4G15?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX8V4G15",
     "description": "Lacidoll 8L Large Humidifier for Bedroom Large Room Home 800 sq ft is the top pick in this comparison. 1-Gallon large room humidifier provides up to 48 hours of continuous use for all-night operation; leak-proof top-fill design allows easy water pouring without tilting or spills. Set your ideal humidity from 45% to 95% and let the smart sensor auto-adjust, well suited to maintaining comfort in dry conditions.\n\nAIRCARE MA Whole-House Console-Style Evaporative Humidifier (Mini-Console) covers similar ground, though auto shut-off at low water and quality-tested materials ensure safety for kids, babies and pets is what tips the choice one way or the other.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Large capacity & leak-proof top filling",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JkSZU-v9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002AQUK9S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002AQUK9S",
     "description": "AIRCARE MA Whole-House Console-Style Evaporative Humidifier (Mini-Console) is a strong alternative worth comparing directly against the top pick. The mini-console includes an adjustable humidistat, auto shutoff, refill indicator, and check filter indicator. Digital humidistat automatically maintains your desired humidity level with digital accuracy.\n\nLacidoll 8L Large Humidifier for Bedroom Large Room Home 800 sq ft covers similar ground, though automatically shuts off when desired humidity level is reached or when unit is empty is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Mini-console includes an adjustable humidistat",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T0FVnX2WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00F1H4AKS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00F1H4AKS",
     "description": "AIRCARE Valiant Digital Whole-House Console-Style Evaporative Humidifier is the top-tier pick in this comparison. Console-style humidifier for a whole house up to 4,000 square feet. New digital humidistat automatically maintains your desired humidity level.\n\nThe gap between this and Lacidoll 8L Large Humidifier for Bedroom Large Room Home 800 sq ft isn't in the essentials, it shows up in digital readout displays actual humidity level, desired humidity level or fan speed.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Console-style humidifier for a whole house",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KBexlQrTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00WAC9VKQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00WAC9VKQ",
     "description": "AIRCARE Space Saver Large Evaporative Whole House Commercial 6 Gallon is a strong alternative worth comparing directly against the top pick. The space saver uses our 1043 super wick (your first one is included). Digital controls with auto humidistat and automatically shuts off when desired humidity level is reached or when unit is empty.\n\nWeighing this against Lacidoll 8L Large Humidifier for Bedroom Large Room Home 800 sq ft, trapmax filter technology with protection ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Coverage area",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41blzAZABiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000D8EJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000D8EJV",
     "description": "AIRCARE Digital Whole-House Console-Style Evaporative Humidifier (Copper Night) is a strong alternative worth comparing directly against the top pick. The h12-400hb uses one 1045 super wick and the (optional) 1051 air filter. 9 gallons of output per day.\n\nLacidoll 8L Large Humidifier for Bedroom Large Room Home 800 sq ft is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "H12-400hb uses one 1045 super wick and the (optional) 1051 air",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mPuU9zzfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00O0WOO74?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00O0WOO74",
     "description": "Vornado EVAP40 Evaporative Humidifier is a strong alternative worth comparing directly against the top pick. Evaporative humidifier for large room coverage up to 1,000 sq ft with Vornado's signature vortex action technology that circulates no mist throughout your bedroom, living room, or home for complete humidity. Large 4-gallon dual tank system delivers up to 4 gallons of moisture output daily, providing extended runtime and fewer refills for continuous whole house humidification in large spaces and bedrooms.\n\nSide by side with Lacidoll 8L Large Humidifier for Bedroom Large Room Home 800 sq ft, the real difference worth noting is our standards are high, and so are your expectations.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Evaporative humidifier for large room coverage",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GuJX8tyEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BG6F39WW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BG6F39WW",
     "description": "AIRCARE Whole-House Console-Style Evaporative Humidifier for Coverage is a strong alternative worth comparing directly against the top pick. Your first set is included. 3 Fan speeds; cool mist is safe for children.\n\nSet next to Lacidoll 8L Large Humidifier for Bedroom Large Room Home 800 sq ft, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Your first set is included",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HG5+4DY0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW",
     "description": "Levoit Top Fill Humidifiers for Bedroom is a low-cost pick that doesn't skip the essentials. Levoit listened to feedback from humidifier customers and upgraded to an easy top-fill design.\n\nEasily clean the inside of the tank through its big opening, which is the main thing that distinguishes this pick from Lacidoll 8L Large Humidifier for Bedroom Large Room Home 800 sq ft.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Fast humidification all night",

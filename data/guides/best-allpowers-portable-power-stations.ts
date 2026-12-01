@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qvIqkSgSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F313G9PV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F313G9PV",
     "description": "Thirteen simultaneous devices connect across 4 AC outlets, dual 100W USB-C, four USB-A fast charging ports, and DC ports, one more than leading competitors per ALLPOWERS' own comparison. 3-hour full charge is documented 24% faster than other 2kWh-class models, with optional 1000W solar input for off-grid use.\n\n2500W continuous output (4000W surge) runs a microwave, coffee maker, or refrigerator individually, and under-15ms UPS keeps desktop PCs, routers, and CPAP machines running through outages with pure sine wave clean power. Automotive-grade LiFePO4 cells deliver 3500 cycles to 80% capacity, a documented 10 years of daily use, backed by a genuine 6-year warranty.",
     "specs": [
       "1920Wh, 2500W (5000W surge)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n3bp7Z-nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT8R6BPL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT8R6BPL",
     "description": "5x faster than standard panels via highly efficient monocrystalline cells. The panel carries an IP68 waterproof rating, rain-safe unlike many budget panel options.\n\nA 1-hour full AC charge keeps the unit ready for the next outage or trip, and under-15ms UPS switchover protects computers and networking gear during grid failures. Thirteen output ports handle everything from RV mini-fridges to job-site power tools, and the bundle ships with the main unit, AC charging cable, and full documentation backed by a 5-year warranty.",
     "specs": [
       "1920Wh, 2500W, includes 100W solar panel (25% eff.)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e-RCp3goL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX3RQJPR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX3RQJPR",
     "description": "300W pure sine wave AC output (600W surge) from a 256Wh LiFePO4 battery covers laptops, CPAP machines, mini refrigerators, and drones without noise, fumes, or fuel. A genuine 2-hour 0-100% AC fast charge pairs with up to 110W MPPT solar charging and car charging support for flexible recharging on the road.\n\nFive devices connect at once across a pure sine wave AC outlet, 100W USB-C PD, dual USB-A fast charging, and a 12V car socket. 87 lb frame backed by a genuine 6-year warranty.",
     "specs": [
       "256Wh, 300W (600W surge), 7.87 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gmfIjkyOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B098SM84SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B098SM84SD",
     "description": "5x faster via monocrystalline cells than standard panels. The IP68 waterproof rating keeps the panel rain-safe.\n\nA 1-hour full AC charge keeps the unit trip-ready, and under-15ms UPS protects computers and networking gear during grid failures. Thirteen versatile output ports adapt to home battery backup or tailgating alike, and the bundle ships with the main unit, AC charging cable, and manual, backed by a genuine 5-year warranty.",
     "specs": [
       "1920Wh, 2500W, includes 160W solar panel (25% eff.)",

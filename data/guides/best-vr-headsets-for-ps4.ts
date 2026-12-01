@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pMr4jRWsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2WDLQQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2WDLQQP",
     "description": "Sony Playstation VR Marvel's Iron Man Bundle is our overall pick in this lineup. Become iron man with the sony playstation vr marvel's iron man vr bundle. Pop in the included marvel's iron man vr game disc into your playstation 4 console and put on the vr headset to become iron man.\n\nPS VR Starter Pack (PS4) lands in a similar spot overall, but the deciding factor between the two is don the playstation vr headset to suit up as the armored avenger in an original iron man adventure!.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Become iron man with the sony playstation vr marvel's iron man vr bundle",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JQt1zxjjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K45NKBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K45NKBM",
     "description": "PS VR Starter Pack (PS4) is a strong alternative worth comparing directly against the top pick. Discover virtual reality worlds with over 200 games and experiences with playstation vr. Powered by cutting-edge technology, playstation vr transports players from their homes into the heart of immersive virtual reality games and experiences.\n\nWeighing this against Sony Playstation VR Marvel's Iron Man Bundle, jump into over 200 virtual reality games and experiences with playstation vr ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Discover virtual reality worlds with over 200 games and experiences with playstation vr",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hP+SDZT2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01LYPEQE2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01LYPEQE2",
     "description": "RIG Plantronics 4VR is the most affordable pick here that still clears the capability floor for this category. The first headset developed specifically for playstation vr with matched 40 mm drivers to deliver accurate positional audio cues, and low-frequency resonators to ensure bass doesn’t overpower intricate soundscapes. Oval earcups fit comfortably with wearable displays, and are vented to dissipate heat, and let in ambient sound to help you keep your balance and hear others around you.\n\nAgainst Sony Playstation VR Marvel's Iron Man Bundle, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "First headset developed specifically for playstation vr with matched 40 mm",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X6qP43KfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076PW5K56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076PW5K56",
     "description": "PlayStation VR - Skyrim Bundle is a strong alternative worth comparing directly against the top pick. Bundle includes playstation vr headset, playstation camera, two playstation move controllers, and skyrim vr game. A true, full-length open-world game for ps vr, the elder scrolls v: skyrim vr reimagines the complete epic fantasy masterpiece with an unparalleled sense of scale, depth, and immersion.\n\nSony Playstation VR Marvel's Iron Man Bundle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Bundle includes playstation vr headset",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uENtnTWEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01JLPUDBU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01JLPUDBU",
     "description": "Sony PlayStation VR Virtual Reallity Gadget (PS4) is a strong alternative worth comparing directly against the top pick. You'll be at the centre of the action, living every detail of extraordinary new worlds - and you'll feel like you're actually inside the game. Playstation vr headset, processor unit, stereo earbuds, HDMI cable, USB cable, ac adaptor and power cord, ps vr headset connection adaptor.\n\nWeighing this against Sony Playstation VR Marvel's Iron Man Bundle, playstation camera, sold separately, is required for playstation vr ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Don't just play",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V1T3y11ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6",
     "description": "DESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes is a strong alternative worth comparing directly against the top pick. Please check the actual vr headset experience video in the main images or a+ content before purchase to avoid returns due to unmet expectations. Ios limited to youtube app control only, full interactive vr functions require android.\n\nSony Playstation VR Marvel's Iron Man Bundle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Please check the actual vr headset experience video",

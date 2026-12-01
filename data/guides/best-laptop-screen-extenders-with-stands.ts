@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,463 Amazon ratings",
     "reviews": "3,463 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/516aprtQQ4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2",
     "description": "On price, it's actually priced above KYY Portable Monitor for Laptop, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Measure your desk space before buying given the larger footprint.",
     "specs": [
       "16-inch 1200P panel",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,288 Amazon ratings",
     "reviews": "1,288 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414VyKmpPFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWQZ1HT4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWQZ1HT4",
     "description": "Explicitly designed with genuine two-mode stand support, giving real flexibility in viewing angle and setup configuration beyond a single fixed position.\n\nOn the other side, Verify base footprint against your desk depth.",
     "specs": [
       "Two-mode adjustable stand",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,130 Amazon ratings",
     "reviews": "5,130 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Y8l6bTK5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKXKG135?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKXKG135",
     "description": "On the other side, Driver requirement adds setup friction.",
     "specs": [
       "15.6-inch, quad-panel configuration",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,827 Amazon ratings",
     "reviews": "4,827 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "The real tradeoff against that pick: 14-inch panel is modestly sized.\n\nOn the other side, Verify stand angle range meets your specific viewing needs.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 700+ Amazon ratings",
     "reviews": "700+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51v0lF1WQ5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5",
     "description": "A compact stand design, its smaller footprint suits buyers with limited desk depth better than larger multi-panel stand setups.\n\nOn the other side, Verify base footprint fits your specific desk depth.",
     "specs": [
       "Compact stand footprint",

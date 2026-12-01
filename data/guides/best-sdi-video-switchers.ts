@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wjrd9aanL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ98YVY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ98YVY3",
     "description": "Osee GoStream Duet Multiple Camera SDI and HDMI Live Stream Video Mixer Switcher is the top pick in this comparison. Unlimited inputs select from 4*SDI, 4*HDMI and USB-type c, NDI HX source and sd/ssd playback. Control your live event via gostream built-in gui & gostream computer software (both for mac and win) & bitfocus companion.\n\nTenveo 4K60FPS HDMI Video Switcher Mixer covers similar ground, though rich key effects and transitions: multisource, luam key, chroma key, pattern key, pip, dsk is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Enriched inputs selection",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513c1YvwDxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3",
     "description": "Tenveo 4K60FPS HDMI Video Switcher Mixer is a strong alternative worth comparing directly against the top pick. Tenveo pc500 - a professional live streaming video mixer switcher, integrates video encoding, multi-channel switching, ptz/NDI camera control, multi-camera live streaming, real-time monitoring and USB recording. Tenveo pc500 supports 4ch flexible inputs - video input: 4*HDMI inputs(2*HDMI with 4k60fps), 4*SDI inputs, 1*USB input(pgm recording/video playback/file loading/uvc input, NDI.\n\n0 type-c)and ip streaming which are srt, RTMP, rtsp and NDI is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "𝐓𝐞𝐧𝐯𝐞𝐨 𝐌𝐮𝐥𝐭𝐢-𝐅𝐮𝐧𝐜𝐭𝐢𝐨𝐧 𝐕𝐢𝐝𝐞𝐨 𝐌𝐢𝐱𝐞𝐫 𝐒𝐰𝐢𝐭𝐜𝐡𝐞𝐫",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ojzbvXqAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F28ZL6F2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F28ZL6F2",
     "description": "Osee GoStream Duet 8 ISO Live Streaming Video Switcher is a strong alternative worth comparing directly against the top pick. Features 4x 4K-HDMI and 4x SDI physical inputs, allowing you to seamlessly mix various professional cameras and sources without external converters or adapters. Records clean individual feeds from all 8 input channels independently to external ssds or sd cards, providing exceptional workflow flexibility and reliable post-production recovery.\n\nAgainst Osee GoStream Duet Multiple Camera SDI and HDMI Live Stream Video Mixer Switcher, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Features 4x 4K-HDMI and 4x SDI physical",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZRw3J5KAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B012F9YM4I?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B012F9YM4I",
     "description": "Wiistar 4x1 3Gb/s SDI Switcher with ReClock Technology is the most affordable pick here that still clears the capability floor for this category. Bnc SDI×4; SDI output port:bnc SDI×1. Automatically switches between sd, HD and 3g-SDI standards; input / output equalizer function.\n\nOsee GoStream Duet Multiple Camera SDI and HDMI Live Stream Video Mixer Switcher covers similar ground, though memory function recalls last input after restart is what tips the choice one way or the other.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "SDI input port",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41157E0RoFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B778GH27?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B778GH27",
     "description": "Blackmagic Design ATEM SDI Live Production Switcher (SWATEMMXEP) is a strong alternative worth comparing directly against the top pick. Experience pristine broadcast visuals with 4 x 3g-SDI inputs, each supporting 10-bit HD, ensuring seamless switching and professional-grade clarity for your live productions. Benefit from robust ethernet control, enabling effortless software updates, direct panel connections, and network panel integration for uninterrupted, dependable performance.\n\n0 interface for instant webcam output, simplifying setup and ensuring compatibility with various platforms for hassle-free live streaming, a detail worth checking closely before choosing between this and Osee GoStream Duet Multiple Camera SDI and HDMI Live Stream Video Mixer Switcher.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Experience pristine broadcast visuals with 4 x",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eM1FtQdcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RRS4W2D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RRS4W2D",
     "description": "FEELWORLD LIVEPRO L1 V1 4X HDMI 1x SDI Multi Camera Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. With 4 HDMI inputs and 1 HDMI output, all of them support 1080p. The l1 v1 is smaller and simpler product, which is with simple and compact design, rich special effects switching function, the screw hole can be fixed the switcher on the tripod.\n\n, which is the main thing that distinguishes this pick from Osee GoStream Duet Multiple Camera SDI and HDMI Live Stream Video Mixer Switcher.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Multi camera live production",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518LfETB9YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBXSS8GX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBXSS8GX",
     "description": "Blackmagic Design ATEM SDI Extreme ISO Live Stream Switcher Bundle with 8’ is the priciest pick in this lineup. 264 video streams in real time! Multicamera live streaming to the internet or broadcast applications.\n\n1 gen 1 for external drive recording, webcam out, software control and panel connection.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Feature rich",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mwY2Lj+JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B776W3XR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B776W3XR",
     "description": "Blackmagic Design ATEM SDI Pro ISO Live Stream Switcher (SWATEMMXEPBPRISO) is a strong alternative worth comparing directly against the top pick. Experience pristine broadcasts with 4 x 3g-SDI inputs, each featuring frame rate and format converters for seamless integration of diverse HD sources, ensuring professional-grade visuals. Stream directly via ethernet or utilize a shared mobile internet connection through USB-C, supporting RTMP for uninterrupted live broadcasts, ensuring your content reaches your audience flawlessly.\n\nManage your production effortlessly with the built-in control panel or the included atem software control panel, compatible with mac and windows, offering intuitive command over every aspect, which is the main thing that distinguishes this pick from Osee GoStream Duet Multiple Camera SDI and HDMI Live Stream Video Mixer Switcher.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Experience pristine broadcasts with 4 x 3g-SDI",

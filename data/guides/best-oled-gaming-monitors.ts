@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G9hXTsBgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4P697M8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4P697M8",
     "description": "Msi MAG 274QP QD-OLED X24 27-Inch WQHD Gaming Monitor is the top pick in this comparison. 07 billion colors (10-bit, 99% dci-p3) with extreme delta e 2 color accuracy; (1500000:1 native contrast ratio) & up to 400 nits peak brightness. 03ms (gtg) response time for a vesa clearmr 13000 rating; an elite graphene heatsink (fanless) enhances panel durability.\n\n03ms, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Msi mag 274qp qd-oled x24 gaming monitor combines 10-bit",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Uh+JqcfTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D682HF6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D682HF6R",
     "description": "03ms is a strong alternative worth comparing directly against the top pick. 03ms gtg response time, and g-sync unleash unprecedented fluidity to help you dominate the playing field and speed into victory.\n\nMsi MAG 274QP QD-OLED X24 27-Inch WQHD Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "speed",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jkgTbxBdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWHPY1GJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWHPY1GJ",
     "description": "ASUS ROG XG27AQDMGR 27 Inch 1440p 240Hz Glossy OLED HDR Gaming Monitor is a strong alternative worth comparing directly against the top pick. Asus oled care pro functions with neo proximity sensor that precisely detects when the user is away, switching to a black screen to reduce the risk of burn-in.\n\nSet next to msi MAG 274QP QD-OLED X24 27-Inch WQHD Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-performance qhd oled display",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4131MbmXhyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7NXSQ44?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7NXSQ44",
     "description": "ASUS ROG PG27AQDP 27 Inch 1440p 480Hz OLED Gaming Monitor is a strong alternative worth comparing directly against the top pick. World's first 1440p 480hz oled gaming monitor: experience unprecedented gaming performance with the industry's first 1440p resolution oled display running at an 480hz refresh rate. 03ms response time for sharp and ultra-fast gaming visuals without motion blur.\n\nAgainst msi MAG 274QP QD-OLED X24 27-Inch WQHD Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "World's first 1440p 480hz oled gaming monitor: experience unprecedented",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jMIiWPojL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV26XVMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV26XVMD",
     "description": "ASUS ROG PG32UCDM 32 Inch 4K 240Hz OLED Gaming Monitor QD-OLED is the top-tier pick in this comparison. 03 ms (gtg) response time for immersive gaming. Highly efficient custom heatsink, advanced airflow design, and graphene film for better heat management to reduce the risk of burn-in.\n\nMsi MAG 274QP QD-OLED X24 27-Inch WQHD Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 4K qd-oled display",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qxESorodL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQLPNNH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQLPNNH",
     "description": "LG 32GX850A-B 32\" UltraGear 4K UHD (3840 x 2160) Glossy OLED Gaming Monitor is a strong alternative worth comparing directly against the top pick. Experience ultra-sharp visuals and lifelike color on a stunning 32-inch 4K uhd (3840 x 2160) glossy oled display. This ultragear features micro lens array+ technology.\n\nSet next to msi MAG 274QP QD-OLED X24 27-Inch WQHD Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience ultra-sharp visuals and lifelike color on a stunning 32-inch 4K uhd",

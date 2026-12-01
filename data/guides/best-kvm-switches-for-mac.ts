@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41K5Wvne7oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26",
     "description": "A high 8K@60Hz resolution ceiling future-proofs this switch well beyond typical Mac external display needs, backed by UGREEN's reliable aluminum build.\n\nVery high 8K@60Hz resolution ceiling for future-proofing. On price, it comes in below UGREEN 8K@60Hz HDMI Displayport KVM Switch 3 Monitors 2 Computers, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Single monitor only, not suited for a dual-display setup.",
     "specs": [
       "1 monitor, 2 computers",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41r-g4mzwpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y",
     "description": "Supports up to three monitors, appropriate for buyers with a MacBook Pro Max chip variant confirmed to support multiple external displays.\n\nOn the other side, Verify EDID emulation behavior specifically for a Mac three-monitor setup.",
     "specs": [
       "3 monitors, 2 computers",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZrB2w7oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR",
     "description": "0 ports give real confidence this switch handles Mac peripherals reliably, including external drives common in creative Mac workflows.\n\n0 ports for reliable Mac peripheral switching.\n\nOn the other side, Higher price than a single-monitor switch.",
     "specs": [
       "2 monitors, 2 computers",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ",
     "description": "A low-cost switch appropriate for Mac buyers wanting to test whether a KVM switch fits their workflow before investing in a pricier model.\n\nThe real tradeoff against that pick: Verify EDID emulation behavior specifically confirmed on Mac.\n\n0 ports for reasonable peripheral switching. On the other side, Single monitor only, verify your Mac's external display support.",
     "specs": [
       "1 monitor, 2 computers",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ll9M3dnWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H",
     "description": "The absolute lowest price point in this guide, appropriate for Mac buyers with a simple setup wanting the most affordable reliable option.\n\n0 KVM Switch 2 Port HDMI.\n\nOn the other side, Build quality less proven than higher-priced alternatives.",
     "specs": [
       "1 monitor, 2 computers",

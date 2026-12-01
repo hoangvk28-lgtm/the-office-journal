@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tIxhZQouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH",
     "description": "This clock explicitly includes two independent alarms in its listing, useful for a shared bedroom or a desk doing double duty as a wake-up device. It's corded with a battery backup, so your alarm settings survive a power outage without losing the time.\n\nOn price, it comes in below DreamSky Large Digital Clock with Date and Day of Week for Seniors on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Two independent alarms",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41p9+8vk2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4LZVF5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4LZVF5B",
     "description": "This clock pairs a confirmed alarm function with an oversized, easy-to-read date and day-of-week display, useful for anyone who wants both a wake-up alarm and clear routine tracking in one device. The large digits are legible from across a room.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Confirmed alarm function",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ato69SCVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD",
     "description": "We're including this battery powered digital clock for buyers specifically wanting cordless placement alongside alarm-adjacent scheduling features, though we recommend double-checking the listing's exact alarm details before buying since our confirmed feature set centers on its date, temperature, humidity, and auto DST display.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Digital time, date, temperature, humidity display",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41LfoqpRSML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV",
     "description": "This corded LED clock explicitly includes alarm functionality in its listing title, alongside date, week, temperature, humidity, auto DST, and a countdown timer. The included remote control lets you adjust the alarm without reaching the unit directly.\n\nThe real tradeoff against that pick: Corded only, needs a nearby outlet.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Confirmed alarm clock function",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51G6Kk3l8dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073VF186Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073VF186Z",
     "description": "This compact analog clock is explicitly marketed as a travel alarm clock, confirming genuine alarm functionality at the lowest price in this list. Its silent movement and battery power make it equally suited to a desk drawer or a travel bag.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Confirmed travel alarm clock design",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4148wkUCCUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKH8D5CW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKH8D5CW",
     "description": "This clock's listing title explicitly confirms alarm functionality, combined with custom personalization and an included AA battery so it's ready to use immediately. It suits buyers wanting a genuine functional alarm clock that's also a meaningful, engraved gift.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Confirmed alarm function",

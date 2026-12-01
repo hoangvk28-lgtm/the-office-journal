@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "53,313 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31z5JT0yL+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC",
     "description": "4GHz USB dongle rather than Bluetooth, which tends to give a more consistent connection than Bluetooth in a crowded desk environment with other wireless devices nearby.\n\nIt runs on AA batteries rather than a built-in rechargeable cell, which adds some weight to the body. Check the packaging or listing for whether a dongle storage slot is included before assuming one is.\n\nBalancing that out, AA batteries add weight versus a rechargeable design.",
     "specs": [
       "2.4GHz USB dongle",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "14,970 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Ig2YzI5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT",
     "description": "4GHz receiver and Bluetooth, letting you choose the more reliable dongle connection for your primary desk and Bluetooth for switching to a laptop or tablet on the go.\n\nIt uses a rechargeable built-in battery rather than AA cells, avoiding the added bulk, and the dongle has a small storage slot inside the mouse body on this model line, worth confirming in the current listing.\n\nRechargeable battery avoids AA bulk.",
     "specs": [
       "Dual 2.4GHz and Bluetooth connectivity",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "15,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31rCoH07kzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC",
     "description": "It does not include Bluetooth, so it's best suited to a single primary desk setup rather than frequent switching between multiple paired devices.\n\nDongle connection tends to be reliable in busy environments. Both are worth keeping in mind before deciding.",
     "specs": [
       "2.4GHz USB dongle",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "13,635 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nb5ALnDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S",
     "description": "4GHz dongle and Bluetooth in a smaller body suited to average and smaller hands.\n\nThe rechargeable battery avoids AA bulk, and multi-device software lets you remap buttons per paired device, useful if you regularly switch between a desktop and a laptop.",
     "specs": [
       "Dual 2.4GHz and Bluetooth connectivity",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PGrLfkUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS",
     "description": "4GHz dongle-based wireless mouse with a rechargeable battery at a price close to AA-powered budget picks, which is a genuine value combination for buyers who want to avoid battery swaps.\n\nCheck the current listing for dongle storage and specific signal range claims, since real-world range in a cluttered desk setup is usually shorter than an idealized open-space figure.\n\nThat said, no Bluetooth option.",
     "specs": [
       "2.4GHz USB dongle",
@@ -338,7 +338,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "461 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41DVlxxe4WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVD5RTZ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVD5RTZ5",
     "description": "A 6-button wireless layout gives more programmable shortcuts than most picks in this guide, useful for buyers who want productivity remapping across their wireless setup.",
     "specs": [
       "Wireless connectivity",
@@ -367,7 +367,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "57 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31ttLEqu0hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GNMPGM7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GNMPGM7G",
     "description": "A wireless vertical mouse explicitly sized for small to medium hands, with a very strong review rating though on a small sample size worth weighing against the more established picks in this guide.\n\n4GHz dongle, Bluetooth, or both, since this detail matters if you plan to pair it across multiple devices.",
     "specs": [
       "Explicit small/medium hand sizing",
@@ -397,7 +397,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "116 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XVdqDE3aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9PDRYZK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9PDRYZK",
     "description": "A wireless vertical mouse with a 2400 DPI sensor and a 5D rocker button for extra controls, a reasonable crossover pick if you want a single wireless mouse for both office use and casual gaming.\n\nIts review sample is small, so verify current buyer feedback on wireless connection stability before relying on it for daily use.\n\nThe standout detail is that low-cost price for the feature set. Balancing that out, small review sample size, verify current buyer feedback.",
     "specs": [
       "2400 DPI sensor",

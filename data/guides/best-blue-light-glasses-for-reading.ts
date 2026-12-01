@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41w3JBz9pHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2R4NR2F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2R4NR2F",
     "description": "Oilway Blue-Light Blocking Glasses Computer Reading/Gaming/TV/Phones Glasses is our overall pick in this lineup. Anti blue light glasses can effectively help you block harmful blue light from computer/phone/tv screen, filter harmful light waves and reduce glare, protect your eyes from the harmful effects of blue light. Reduces eye strain, headache, blurred vision from prolonged exposure to blue light, allowing you to enjoy a peaceful deep sleep.\n\n75 Professional Reading Glasses for All Day, both cover the basics equally well, what actually separates them is our blue light blocking glasses are ergonomically designed.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Anti-glare blue light glasses",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xngz413fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091KHP18V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091KHP18V",
     "description": "75 Professional Reading Glasses for All Day is a strong alternative worth comparing directly against the top pick. Mens eyeglasses that help people who have difficulty reading small print or seeing objects up close. Readers for men are typically available in a variety of strengths, or diopters, which is the amount of magnification provided by the lenses.\n\nWeighing this against Oilway Blue-Light Blocking Glasses Computer Reading/Gaming/TV/Phones Glasses, upgrade your screen time with this stylish 5-pack of blue light reading glasses men ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Designed for reading",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CVgjnCz-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKQPV78C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKQPV78C",
     "description": "5 Executive Style Reading Glasses Men is a strong alternative worth comparing directly against the top pick. Reading glasses men are often designed with stylish frames and colors that appeal to men's tastes.\n\nSet next to Oilway Blue-Light Blocking Glasses Computer Reading/Gaming/TV/Phones Glasses, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Designed for reading",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518rrnjQqFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TLRM5BV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TLRM5BV",
     "description": "SIGVAN Ladies Reading Glasses Blue Light Blocking Spring Hinge Fashion Pattern is a strong alternative worth comparing directly against the top pick. Block blue light, suitable for people who use mobile phones and computers for a long time. Readers with spring hinge temples ensure a comfortable fit.\n\nPairs computer reading glasses + readers soft pouch + microfiber cleaning cloth, which is the main thing that distinguishes this pick from Oilway Blue-Light Blocking Glasses Computer Reading/Gaming/TV/Phones Glasses.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Anti blue light lens",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51w1GUAgnZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CXTZ3Y8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CXTZ3Y8",
     "description": "5 Blue Light Blocking Reading Glasses for Women & Men is the priciest pick in this lineup. 50) - the path to fewer headaches starts with less eye strain during the day; your blue light glasses help reduce harsh light similar to fl-41 glasses or light sensitivity glasses.\n\nOilway Blue-Light Blocking Glasses Computer Reading/Gaming/TV/Phones Glasses is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Orange blue light blocking reading glasses for women",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KBGGcvAdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2951TLT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2951TLT",
     "description": "BLUEMOKY Blue Light Reading Glasses for Men, Sport Square Frame Readers is a strong alternative worth comparing directly against the top pick. Bluemoky reading glasses men, tr material unbreakable, lens coating, anti-reflection, flexible metal spring hinge, rubber leg, skin friendly. Blue light blocking reading glasses, alleviates visual fatigue and anti 100% harmful blue ray from computer screen.\n\nWeighing this against Oilway Blue-Light Blocking Glasses Computer Reading/Gaming/TV/Phones Glasses, the \"size\" stands for the diopter/magnification ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Bluemoky reading glasses men",

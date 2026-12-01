@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WSRxbOkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is the strongest all-around choice here. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nSet next to SUPVAN E11 Keyboard & Bluetooth Label Maker Machine with 4 Tapes, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "For home and small business",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418T-SRI08L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75",
     "description": "SUPVAN E11 Keyboard & Bluetooth Label Maker Machine with 4 Tapes is a strong alternative worth comparing directly against the top pick. 3\"), ideal for on-the-go labeling. 2\" margin, just 1/5 the size of others; saves material while improving label efficiency.\n\nAgainst SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print directly via the keyboard for quick frequent labeling",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gA4rSzvML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX8P66SM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX8P66SM",
     "description": "ORGBRO Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. Xeasylabel app offers over 15 languages, 95 fonts, and 550 materials, all free to use, for easy label customization; orgbro label maker can print various text, numbers, graphics, symbols, logos, barcodes, qr codes, etc. Orgbro label maker comes with a roll of 12 x 40 mm white pre-cut labels; orgbro labels waterproof, oil-resistant, and abrasion-resistant.\n\nSet next to SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Wide range of applications",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YAK3GyOUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHJQRRVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHJQRRVX",
     "description": "Nelko P21 Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. 2026 New version: compared with traditional label makers, nelko p21 handheld label maker has half the weight and size, making it smaller, smarter, and ultra-portable. The p21 label maker features bpa-free direct thermal technology.\n\nWeighing this against SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape, nelko label printer connects with ios & android phones via bluetooth ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "2026 New version: compared with traditional label makers",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31A78iOrCIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ6WCHGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ6WCHGF",
     "description": "NIIMBOT D110 Mini Label Maker Machine with Tape for Home School is a strong alternative worth comparing directly against the top pick. Niimbot d110 upgraded version mini bluetooth labeler measuring just 149g. Upgraded the automatic paper rewind positioning function, and the position of the first label is automatically calibrated when the label maker is turned on.\n\nAgainst SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "New upgrade",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xozuCeRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YN44WLV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YN44WLV",
     "description": "Phomemo M110 Label Printer is the premium option here, positioned above the rest on price. Powerful app- phomemo-m110 bluetooth label maker machine with multiple label templates and can set up your own templates. Supports one‐click connection and printing.\n\nSet next to SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Easily label printing- phomemo-m110 thermal label printer has over 3000+ templates in the app",

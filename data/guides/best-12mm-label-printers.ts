@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JT3kGfdfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8Q1QQTC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8Q1QQTC",
     "description": "NDYIN N12 Label Maker Machine with 1 Tape Bluetooth Label Printer is the strongest all-around choice here. With bpa-free direct thermal technology, the n12 bluetooth label maker can print without the need for ink, toner, or ribbons. The n12 label printer, equipped with bluetooth wireless technology, allows you to create personalized labels easily via the free “nada print” app.\n\nHeld up against Brother P-Touch PT-N25BT Personal Connected Label Maker, both cover the basics equally well, what actually separates them is this label maker machine is well suited to home, office, and school use.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Save costs",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qiKWqwYAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFFHQPSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFFHQPSC",
     "description": "Brother P-Touch PT-N25BT Personal Connected Label Maker is the priciest pick in this lineup. Plug-in or battery powered for convenient anywhere, anytime use. User-friendly desktop label maker; bluetooth connectivity; access free brother designandprint2 app1 with additional personalization options; exceptionally useful addition to your home, dorm room or leisure life.\n\nSet next to NDYIN N12 Label Maker Machine with 1 Tape Bluetooth Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Convenient and portable power options",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IMxaPlWTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HVMF9QL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HVMF9QL",
     "description": "Phomemo Label Maker is a strong alternative worth comparing directly against the top pick. 2026 Upgrade version & superior printing performance - phomemo d30 portable thermal printer works with both continuous tapes and gap label tapes for full consumable compatibility. Classroom must have and back to school supplies to tidy up messy storage spaces.\n\nNDYIN N12 Label Maker Machine with 1 Tape Bluetooth Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "2026 Upgrade version & superior printing performance - phomemo",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418T-SRI08L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75",
     "description": "SUPVAN E11 Keyboard & Bluetooth Label Maker Machine with 4 Tapes is a strong alternative worth comparing directly against the top pick. 3\"), ideal for on-the-go labeling. 2\" margin, just 1/5 the size of others; saves material while improving label efficiency.\n\nNDYIN N12 Label Maker Machine with 1 Tape Bluetooth Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print directly via the keyboard for quick frequent labeling",

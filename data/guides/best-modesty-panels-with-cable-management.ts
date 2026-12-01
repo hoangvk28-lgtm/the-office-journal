@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cHokcCpPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHYBTK9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHYBTK9Y",
     "description": "Tegeme 48'' Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt White is the top pick in this comparison.\n\nAgainst HolyMaji 60\" Under Desk Privacy Panel Self-Adhesive Modesty Panel with Wire, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "All-in-one privacy cable organization",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GzI5fQmhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ1HWXD8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ1HWXD8",
     "description": "HolyMaji 60\" Under Desk Privacy Panel Self-Adhesive Modesty Panel with Wire is a strong alternative worth comparing directly against the top pick. Our 60-inch under desk privacy panel provides dual functionality - shielding your workspace while organizing cables. Features strong self-adhesive backing for tool-free installation.\n\nThe gap between this and Tegeme 48'' Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt White isn't in the essentials, it shows up in specially designed to conceal and organize messy cables under your desk.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "60-inch under desk privacy panel provides dual functionality - shielding your workspace while organizing cables",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m5h6S64aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNGDRN2N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNGDRN2N",
     "description": "VIVO Black Under Desk 48 in Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. Lightweight 48\" side desk skirt: provides the well suited layer of privacy to make your work area more comfortable throughout the long work day. Keeps your work area clean and organized with two top slots in the screen to keep your computer cords evenly spaced and conveniently hidden.\n\nThis desk skirt only requires two screws for a secure fit, a detail worth checking closely before choosing between this and Tegeme 48'' Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt White.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Lightweight 48\" side desk skirt",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4167xE28jVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC6KZD9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC6KZD9H",
     "description": "2\" Felt Modesty Panel is a strong alternative worth comparing directly against the top pick. This dual-purpose panel provides leg coverage while organizing cords and power strips for a tidy, professional workspace. Features a durable mesh compartment and adjustable hook-and-loop straps to act as a desk cord organizer, securely holding all your adapters and wires in one accessible place.\n\nThe gap between this and Tegeme 48'' Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt White isn't in the essentials, it shows up in achieve effortless cord management under desk with our no drill setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Dual-purpose panel provides leg coverage while organizing cords and power strips for a tidy",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OZhS5uhhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VB2V6VG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VB2V6VG",
     "description": "VIVO Black Clamp-on 60 inch Desk Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. Clamp-on 60\" desk skirt: provides the well suited layer of privacy to make your work area more comfortable throughout the work day. The c-clamps attach to your desk with no drilling required, and underside padding protects your table surface from scuffs and scratches.\n\nAgainst Tegeme 48'' Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt White, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Clamp-on 60\" desk skirt",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HaqKxO8sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01NBZ6FQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01NBZ6FQ3",
     "description": "Stand Up Desk Store Under Desk Cable Management Tray Black Horizontal Computer is a strong alternative worth comparing directly against the top pick. Keeps cords and power supplies organized and hidden from view. Doubles as modesty panel to help block view underneath desk.\n\nHeld up against Tegeme 48'' Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt White, both cover the basics equally well, what actually separates them is durable steel construction with a powder coat finish.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Keeps cords and power supplies organized and hidden from view",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eHAjoSbFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089B6Y7HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089B6Y7HB",
     "description": "Under Desk Modesty Panel for Office Desks and Sit Stand Workstations is a strong alternative worth comparing directly against the top pick. Our desk modesty panel is designed to cover the sides of your desk, giving you optimal privacy and coverage. Our under desk panel features a simple cable and wire system using intuitive pockets that hold your cords in place, keeping them hidden and out of sight.\n\nTegeme 48'' Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt White is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Sleek desk modesty",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a4TAdrTCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM825RKK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM825RKK",
     "description": "UNIFAMILY 2 in 1 No Drill Under Desk Privacy Panel with Cable Management is a low-cost pick that doesn't skip the essentials. Desk skirt equipped with storage compartment. Privacy panel for desk is made from durable 600d oxford fabric resistant to wear and tear.\n\nTegeme 48'' Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt White is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Privacy protection",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fY2ymSB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C88ZB3D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C88ZB3D9",
     "description": "5 Powered Studio Monitors is the top pick in this comparison. True studio sound for music production, gaming, movies, streaming, and everyday audio. Watts of built-in amplification drives clear, dynamic sound at any volume, powerful enough to fill the room, clean enough to hear every detail.\n\n5” woven-composite woofers deliver deeper, tighter bass while 1” silk-dome tweeters smooth out harshness for clear, balanced highs across the full range (80 Hz, 20 kHz).\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Trusted studio-quality sound",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cRyGmJrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CP4IJH0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CP4IJH0",
     "description": "25\" Near Field Studio Monitor is a strong alternative worth comparing directly against the top pick. An outstanding way to upgrade your monitoring so that your mixes translate. Now comes included with studio one prime and studio magic plug-in suite, over $1000 usd worth of music production software.\n\n25-inch woven composite woofer delivers solid low-end sound with minimal bass distortion.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Outstanding way to upgrade your monitoring",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O1fry8OcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KXVYGSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KXVYGSF",
     "description": "5\" Wired Studio Monitors Pair is a strong alternative worth comparing directly against the top pick. Latency free wired connection - engineered for zero-latency audio monitoring, these wired desktop speakers provide a pure, uninterrupted signal well suited to live streaming, gaming, podcasting, and studio work. Studio-grade sound - upgrade your built-in computer speakers with crystal-clear, bi-amplified power that delivers professional studio monitor quality directly to your desktop.\n\n5-inch kevlar woofers - designed for ultimate acoustic performance, the black kevlar low-frequency drivers provide a smooth, punchy bass response tailored for music production and recording is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Latency free wired connection - engineered",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415FhGd+bWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C88YGTSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C88YGTSF",
     "description": "5 Bluetooth Powered Desktop Studio Monitors Pair- 50W Black is a strong alternative worth comparing directly against the top pick. True studio sound for music production, gaming, movies, streaming, and everyday audio. Watts of built-in amplification drives clear, dynamic sound at any volume, powerful enough to fill the room, clean enough to hear every detail.\n\n5” woven-composite woofers deliver deeper, tighter bass while 1” silk-dome tweeters smooth out harshness for clear, balanced highs across the full range (80 Hz, 20 kHz) ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Trusted studio-quality sound",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413HdG+pxqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GP56OYA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GP56OYA",
     "description": "5\" Near Field Studio Monitor (Pair) is a strong alternative worth comparing directly against the top pick. The natural high-frequency response of the 1-inch low-mass, silk-dome transducers (tweeters) provide superior stereo imaging from nearly any listening angle. ¼-inch TRS balanced inputs on the back panel for professional audio devices, unbalanced RCA inputs for consumer electronics, plus a convenient front-panel ⅛-inch TRS stereo aux input for your phone.\n\n5 Powered Studio Monitors covers similar ground, though high- and low-frequency tuning controls allow you to customize your audio output for your ears, room size, and speaker orientation is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Honest",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41btXndNG8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BM4GBHKQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BM4GBHKQ",
     "description": "Sony SAZ1 HI-Res Near Field Powered Speaker System Signature Series (Renewed) is the priciest pick in this lineup. This certified refurbished product is manufacturer refurbished it shows limited or no wear.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Certified refurbished product is manufacturer refurbished",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vk2IqOJ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084Z8X1TK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084Z8X1TK",
     "description": "PreSonus Eris E7 XT 2-Way Active Studio Monitor with EBM Waveguide (Pack of 1) is a strong alternative worth comparing directly against the top pick. 55-inch woven composite low-frequency transducer gives deep lows. 25-inch (32 mm), ultra-low-mass, silk-dome, high-frequency transducer provides smooth highs.\n\n5 Powered Studio Monitors isn't in the essentials, it shows up in now comes included with studio one prime and studio magic plug-in suite, over $1000 usd worth of music production software.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "6.55-inch woven composite low-frequency transducer gives deep",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313VbBfjf+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT43YY5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT43YY5S",
     "description": "StudioMan MS3 2-Way Near Field Active Studio Monitor Speaker for Hi-Fi is the most affordable pick here that still clears the capability floor for this category. 5\" near field studio monitor(palr) is ideal for gaming and home video production. Every monitor-series studio monitor utilizes acustom-woven kevlar low-frequency driver.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Near-field studio monitor",

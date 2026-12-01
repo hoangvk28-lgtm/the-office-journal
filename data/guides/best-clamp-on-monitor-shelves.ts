@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "474 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41YgGiEdSPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S868SFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S868SFX",
     "description": "For buyers with a standard desk edge wanting a large clamp-mounted platform Built with a clamp-mount metal platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn price, it's actually priced above Gaxomo 30-Inch Desktop Clamp-on Shelf & Monitor Riser, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "42 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31azforOz-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD7SNZDD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD7SNZDD",
     "description": "For buyers wanting flexibility in which side of the desk the clamp mounts to Built with a clamp-mount metal platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "42 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41TIYUMrQ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BP2TS5Q5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BP2TS5Q5",
     "description": "For buyers wanting a wide wood-finish clamp shelf for one large screen or two smaller ones Built with a clamp-mount wood platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "42 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31S0U8qAB0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD7X2T74?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD7X2T74",
     "description": "For buyers wanting a small clamp-mounted platform for one lighter item Built with a clamp-mount metal platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nThe real tradeoff against that pick: Rated capacity assumes evenly distributed weight, not a single point load.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",

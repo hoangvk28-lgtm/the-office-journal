@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DleVkg2WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1NHTNN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1NHTNN6",
     "description": "Vondynote Set of 2 Desktop Clamp Speaker Stands Short Studio Monitor Stands is the top pick in this comparison. 5 cm² of surface to clamp on your desktop, saving even more desk space. 3mm eva pad on the clamp is helpful to protect the desktop surface from scratches.\n\nHeld up against Liquid Stands Studio Monitor Stands, both cover the basics equally well, what actually separates them is comes with 9\"x 9\" metal top plate, 2mm eva anti-skid pad is helpful to avoid speaker vibrate.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "Short stand",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zUOzxE5fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMJFRCSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMJFRCSQ",
     "description": "Liquid Stands Studio Monitor Stands is the priciest pick in this lineup. Speaker stands made of heavy duty stainless steel with a 4\" wide base that can hold up to 65lbs. Studio monitor stands have 6mm thick anti-slip isolation padding and need less than 2 inches of space from the wall.\n\nHeld up against Vondynote Set of 2 Desktop Clamp Speaker Stands Short Studio Monitor Stands, both cover the basics equally well, what actually separates them is unlike any stand on the market, you can use your stands horizontally or vertically by adjusting the plates and adding or removing the 4 included lips.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "Sturdy and safe",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IPr7AiIdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09JZFZJ9V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09JZFZJ9V",
     "description": "Vondynote Pair of Studio Monitor Stands Desk Clamp Speaker Stands 12°Tilt is a strong alternative worth comparing directly against the top pick. The top plate can be adjusted from 0 to 12°. Comes with 9\"x 12\" metal top plate, 3mm eva anti-skid pad is helpful to avoid speaker vibrate.\n\nSide by side with Vondynote Set of 2 Desktop Clamp Speaker Stands Short Studio Monitor Stands, the real difference worth noting is locking knob and security pin ensure the height of the studio monitor speakers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "Adjustable tilt angle",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ObgC1CssL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7344B7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7344B7Q",
     "description": "Vondynote Pair of Desktop Clamp Speaker Stands 12°Tilt is a strong alternative worth comparing directly against the top pick. The top plate can be adjusted from 0 to 12°.\n\n3mm eva pad on the clamp is helpful to protect the desktop surface from scratches, a detail worth checking closely before choosing between this and Vondynote Set of 2 Desktop Clamp Speaker Stands Short Studio Monitor Stands.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "More refined appearance",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417tOLftQjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3PPT16R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3PPT16R",
     "description": "Vondynote Studio Monitor Stands Desk Clamp Speaker Stands Against The Wall is a strong alternative worth comparing directly against the top pick. Two types of installations are allowed. 5 cm² of surface to clamp on your desktop, saving even more desk space.\n\nVondynote Set of 2 Desktop Clamp Speaker Stands Short Studio Monitor Stands covers similar ground, though locking cam and security pin ensure the height of the studio monitor speakers is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "Solution to place against the wall",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31He1n7yy9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG2H6C96?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG2H6C96",
     "description": "VIVO Clamp-on Speaker Stand Desk Mount Set is a strong alternative worth comparing directly against the top pick. 8” platforms accommodate most speaker and surround sound setups. 3”) and create crisp, elevated sound.\n\nHeld up against Vondynote Set of 2 Desktop Clamp Speaker Stands Short Studio Monitor Stands, both cover the basics equally well, what actually separates them is adjust the tray to the ideal projection angle with +10° to -10° tilting capability.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "Universal speaker platforms",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y6htFu8ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09JZCB4ZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09JZCB4ZX",
     "description": "Vondynote Studio Monitor Stands Clamp Speaker Stands with Isolation Pads is a strong alternative worth comparing directly against the top pick. Set of 2 desktop speaker stands with a pair of isolation pads. Two types of installations are allowed.\n\n5 cm² of surface to clamp on your desktop, saving even more desk space ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "Set of 2 desktop speaker stands",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-v6rWESNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BQ62Y1T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BQ62Y1T",
     "description": "OUKMIC Clamp On Desktop Studio Monitor Speaker Stands Pair is a strong alternative worth comparing directly against the top pick. 95 sq in surfaces to clamps on your desktop. 2’’, tray tilt angle adjustable from 0-15°, 360° rotating allow to place the sound towards your ears.\n\nSoft eva absorptive sound isolating pad prevents the desk from vibrating and reverberating, while also provide essential gripping for the speakers, a detail worth checking closely before choosing between this and Vondynote Set of 2 Desktop Clamp Speaker Stands Short Studio Monitor Stands.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "Solution to expand desk space",

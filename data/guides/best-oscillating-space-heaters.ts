@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ARnx-F3RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F192PKMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F192PKMF",
     "description": "Space Heater, WINHL Portable Electric Heaters for Indoor Use, 70°Oscillation is our overall pick in this lineup. The indoor small-space heater features advanced ptc ceramic heating technology, providing rapid heat-up in seconds and delivering continuous warmth to small spaces. This portable heater supports wide-angle automatic oscillation, ensuring even heat distribution and expanding the heating coverage area, so every corner of the room stays warm.\n\nJIBUFI Portable Space Heater for Indoor Use with 70° Oscillation and Remote is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Efficient and fast heating",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P7raTXyrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFBD1MDM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFBD1MDM",
     "description": "JIBUFI Portable Space Heater for Indoor Use with 70° Oscillation and Remote is a strong alternative worth comparing directly against the top pick. This space heater delivers 1500w power for quick and warmth. Etl certified with features like tip-over and protection, along with an enhanced safety plug.\n\nSpace Heater, WINHL Portable Electric Heaters for Indoor Use, 70°Oscillation is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Rapid heating",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z4LdvtMwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097RG67QB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097RG67QB",
     "description": "DREO Space Heater is a strong alternative worth comparing directly against the top pick. Shield360° protection: Dreo room heater heat up your day and night without worries. Eco mode adjusts the heat level automatically to reach your desired temperature while saving more on energy bills.\n\nSpace Heater, WINHL Portable Electric Heaters for Indoor Use, 70°Oscillation is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Shield360° protection: Dreo room heater heat up your day and night without worries",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n-y0wWVLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V4FNHCD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V4FNHCD",
     "description": "Amazon Basics Oscillating Ceramic Space Heater is the best-value option in this roundup, priced lowest without a real capability gap. The heater's 45-degree oscillation function ensures even heat distribution across the room, warming a wider area for maximum comfort. Choose from three settings to suit your needs - high (1500w), low (900w), or fan only for air circulation without heat.\n\nWeighing this against Space Heater, WINHL Portable Electric Heaters for Indoor Use, 70°Oscillation, built-in tip-over protection, overheat protection, and a power indicator light for safe operation ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Even heat distribution",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bM3qRD-lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VH3TKQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VH3TKQ",
     "description": "WINHL Space Heaters for Indoor Use with Thermostat is a strong alternative worth comparing directly against the top pick. This ceramic heater uses advanced ptc ceramic heating technology. Designed for indoor use, this heater offers three adjustable power levels, 700w, 1000w, and 1500w, to accommodate different room temperatures and personal preferences.\n\nSet next to Space Heater, WINHL Portable Electric Heaters for Indoor Use, 70°Oscillation, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Fast heating",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5nIlULzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095PP1GZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095PP1GZR",
     "description": "DREO Space Heaters for Indoor Use with Thermostat is a strong alternative worth comparing directly against the top pick. 34Db - almost as quiet as a library. Experience enhanced comfort in large rooms with the exclusive trackball system, engineered for smooth and whisper-quiet oscillation.\n\nSpace Heater, WINHL Portable Electric Heaters for Indoor Use, 70°Oscillation covers similar ground, though save on energy bills and live more sustainably is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Etl-certified safety",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jeXOLyyJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V7QJG8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V7QJG8J",
     "description": "Amazon Basics Oscillating Ceramic Portable Indoor Space Heater is a strong alternative worth comparing directly against the top pick. The heater's 45-degree oscillation function ensures even heat distribution across the room, warming a wider area for maximum comfort. Choose from three settings to suit your needs - high (1500w), low (900w), or fan only for air circulation without heat.\n\nHeld up against Space Heater, WINHL Portable Electric Heaters for Indoor Use, 70°Oscillation, both cover the basics equally well, what actually separates them is built-in tip-over protection, overheat protection, and a power indicator light for safe operation.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Even heat distribution",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310-v6uzXQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F99876ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F99876ZR",
     "description": "AUBKN X-Large 1500W Electric Space Heaters for Indoor Use is a strong alternative worth comparing directly against the top pick. 1500W ceramic fast heating: this electric space heater features advanced ptc ceramic heating technology for instant warmth, heats up in just 3 seconds to quickly bring comfort to bedrooms, studies, or offices. 1-12 Hour smart timer: equipped with a 1-12 hour programmable timer, this heater allows you to set the operating time freely.\n\nAgainst Space Heater, WINHL Portable Electric Heaters for Indoor Use, 70°Oscillation, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "1500W ceramic fast heating: this electric space heater",

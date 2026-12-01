@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QV+on-oxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV",
     "description": "A 2400W inverter (4800W surge) exclusively uses pure sine wave for both input and output, delivering power identical to standard wall outlet quality for genuine sensitive-electronics safety. A server-level under-10ms UPS response instantaneously activates battery backup during outages.\n\nSixteen ports support up to 16 simultaneous devices, including six 20Ah AC outlets, dual USB, four USB-C (20W and 100W), dual DC5521, a car port, and an XT60 port. Silent operation stays under 30dB at full load and just 16dB at normal load, quiet enough not to disturb sleep, and the AFERIY app manages energy consumption remotely. 5 lbs, 20% lighter than typical for this capacity.",
     "specs": [
       "2048Wh, 2400W (4800W surge), 48.5 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FEOGNT1bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWK74W5M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWK74W5M",
     "description": "1800W AC input plus 1200W PV input combine for a genuine 38-minute 0-80% charge, among the fastest documented in this capacity class. 24kWh with extra batteries, and dual PV inputs let you add multi-channel DC solar input without extra MPPT management hardware.\n\nA server-level under-10ms UPS response handles power fluxes instantly, and the inverter uses pure sine wave exclusively for both input and output, matching standard wall outlet power quality. A NEMA TT-30 industrial outlet on the 2800W output specifically supports high-wattage appliances, backed by a documented 4000+ cycle, 10-year LFP battery.",
     "specs": [
       "2048Wh (expandable to 10.24kWh), 2800W",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415pBoECNsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTTVWHBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTTVWHBG",
     "description": "3x longer runtime than comparable 2048Wh stations for extended off-grid use, at just 41 lbs, notably compact and easier to carry than most high-capacity rivals. UL94-V0 flame-retardant housing adds a real, independently rated fire-safety layer.\n\n2200W continuous output with a 3300W surge boost runs heavy-duty devices like refrigerators, heaters, and grills through six AC outlets and a full port set. Recharging to full takes just 1 hour via AC input, fast for this capacity, and 800W MPPT solar plus 12V car charging with hybrid dual-input give real off-grid flexibility, backed by an under-10ms EPS switch and a documented 5-year warranty (3 years standard plus 2-year extended).",
     "specs": [
       "2048Wh semi-solid LFP, 2200W (3300W surge)",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8",
     "description": "A documented 6W idle power draw combined with 10% higher efficiency delivers a real 35-hour fridge backup, 20% longer than other 2kWh systems per Anker's own comparison. The 314Ah LFP cells are rated for 10,000 charge cycles, a genuine 15-year lifespan claim.\n\n7 lbs, this is documented 30% smaller and 25% lighter than the industry average for 2kWh stations. Six recharge methods include up to 400W solar input, and 8 outlets split front and rear specifically to separate everyday devices from always-on appliances for a cleaner setup.",
     "specs": [
       "2010Wh, 3000W peak, 35.7 lbs",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RemlztFkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTHSYSGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTHSYSGT",
     "description": "Residential Clean Energy Credit on qualified solar purchases, worth checking with a tax professional before buying. 5kWh with additional battery packs.\n\nUnder-10ms UPS transfer time helps keep computers, security cameras, and medical freezers running through storms, with documented runtime estimates of about 17 hours for common household essentials or 1-2 days for a refrigerator specifically. 5 hours to full under supported conditions, and fifteen ports plus app control cover AC, USB-A, USB-C, DC5521, XT60, and a 12V car socket, backed by UL Listing and a 7-year support period.",
     "specs": [
       "3840Wh (expandable to 11.5kWh), 3600W",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415i1uvAWBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42JY551?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42JY551",
     "description": "This starts at 2765Wh and expands with B300K or B500K batteries as needs grow, letting you avoid paying for capacity you don't need on day one. Switching between 120V and 240V through the app or onboard controls covers both everyday appliances and heavier home or RV loads in one system.\n\nAdding Hub D1 enables RV 12V DC loads, Charger 1/2 enables fast alternator charging while driving, and SolarX 4K adds high solar input, a modular ecosystem most competitors don't offer. Zero-millisecond UPS keeps essentials running during outages, with app alerts helping you prepare before storms hit, and EV-grade LiFePO4 battery technology backs long-term daily reliability.",
     "specs": [
       "2764.8Wh (expandable via B300K/B500K)",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MKjmDYAXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM8653F1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM8653F1",
     "description": "Dual voltage (120V and 240V in parallel) delivers 3600W output, doubling to 7200W when paired, enough to run pumps, heaters, and dryers. High-temp resistant ceramic membrane cells tested at 302°F specifically prevent thermal runaway, backed by 6000 rated cycles and a 10-year lifespan claim documented down to -4°F operation.\n\nExpandable from 3584Wh to 21kWh per unit (43kWh with multiple units), Jackery states this can power a 3-person household for over 2 weeks. The plug-and-play design paired with MTS needs no complex installation, and the luggage-style design with wheels and a telescopic handle makes rolling it between rooms practical despite the scale.",
     "specs": [
       "3584Wh (expandable to 21kWh), 3600W",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+D1tNXreL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F",
     "description": "8 lbs with a foldable handle it stays liftable for camping trips.\n\nThe LFP battery retains over 70% capacity after 4000 cycles, a documented decade-plus lifespan. Three pure sine wave AC ports, two USB-C, one USB-A, and a DC car port cover most devices at once, and the app's 30dB quiet overnight mode is a genuine option for light sleepers.",
     "specs": [
       "1070Wh, 1500W AC, 3000W surge",

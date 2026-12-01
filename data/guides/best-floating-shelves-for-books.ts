@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416AqEWEiDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVF4M1NB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVF4M1NB",
     "description": "Harwaya Floating Book Shelves for Wall Set of 3 is our overall pick in this lineup. Floating book shelves for wall set of 3 (17 inches long & 8 inch deep) are well suited to creating additional storage without taking up floor space. For a clean and modern look, consider sleek, minimalist deep floating shelves that blend seamlessly into the wall.\n\nHeld up against xympo Floating Invisible Bookshelf Wall Mounted (Set of 4), both cover the basics equally well, what actually separates them is the floating book shelves for wall are no limit to creativity!.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "well suited floating book shelves",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E5y0BKYWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYFFXGXR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYFFXGXR",
     "description": "Xympo Floating Invisible Bookshelf Wall Mounted (Set of 4) is the most affordable pick here that still clears the capability floor for this category. Transform your hardcover books into stunning floating shelves! A space-saving solution with a concealed bracket!\n\nHarwaya Floating Book Shelves for Wall Set of 3 lands in a similar spot overall, but the deciding factor between the two is display more than just books!.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Transform your hardcover books into stunning floating shelves",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OMtKCtuDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKCT32TR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKCT32TR",
     "description": "Bavonira Floating Bookshelves for Wall is a strong alternative worth comparing directly against the top pick. Transform empty walls into a functional library with our floating book shelves for wall.\n\nHarwaya Floating Book Shelves for Wall Set of 3 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Maximize your space"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gt4q1aYJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0146J8XK4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0146J8XK4",
     "description": "STORAGE MANIAC Invisible Floating Bookshelves Wall Mounted White is a strong alternative worth comparing directly against the top pick. Another way to store and display your favorite books. Made of heavy-duty stainless steel with rust-resistant coating, each wall-mounted bookshelf holds up to 20 lbs of books or decor without bending.\n\nHarwaya Floating Book Shelves for Wall Set of 3 lands in a similar spot overall, but the deciding factor between the two is maximize unused wall space while keeping your room organized and clutter-free.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Transform books into wall-mounted art",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fwi2qMwLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVF7LLKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVF7LLKW",
     "description": "Harwaya Wall Mounted Bookshelf is a strong alternative worth comparing directly against the top pick. Floating book shelves for wall set of 3 (17 inches long & 8 inch deep) are well suited to creating additional storage without taking up floor space. For a clean and modern look, consider sleek, minimalist deep floating shelves that blend seamlessly into the wall.\n\n, which is the main thing that distinguishes this pick from Harwaya Floating Book Shelves for Wall Set of 3.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "well suited floating book shelves",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413RLu5+CPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQHV84H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQHV84H6",
     "description": "7in is a strong alternative worth comparing directly against the top pick. The hidden bracket design gives a clean, floating look that works beautifully as home decor wall shelves in modern, farmhouse, rustic, or industrial decor styles. Built with enhanced steel brackets, these floating shelves provide rock-solid support for everyday items.\n\nHarwaya Floating Book Shelves for Wall Set of 3 lands in a similar spot overall, but the deciding factor between the two is a detailed instruction guide and a free level tool are included for quick setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Modern & versatile style",
@@ -378,7 +378,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413odJd8OtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9645D3H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9645D3H",
     "description": "Mefirt Invisible Floating Bookshelves for Wall is the premium option here, positioned above the rest on price. With double-layer design floating book shelves for wall, it makes more full use of your wall space. This invisible book shelf floating can be invisible when you put books on it.\n\nWeighing this against Harwaya Floating Book Shelves for Wall Set of 3, 3-Pack white wall bookshelf ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Living space expanding",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mq1zpzkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ",
     "description": "5in is a strong alternative worth comparing directly against the top pick. Modern & minimalist style - featuring clean lines and a rustic brown finish, these wall-mounted shelves bring warm farmhouse charm and modern style to any space. 1\"t, these long floating shelves provide ample wide display space for organizing or showcasing items without crowding your wall.\n\nThe gap between this and Harwaya Floating Book Shelves for Wall Set of 3 isn't in the essentials, it shows up in material and color notice - not solid wood.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Modern & minimalist style - featuring clean lines and a rustic brown finish",

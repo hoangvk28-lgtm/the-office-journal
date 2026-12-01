@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DG0MhhvdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C88Y9TY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C88Y9TY5",
     "description": "PreSonus Eris Studio 8 8-inch 2-Way Active Studio Monitors with EBM Waveguide is the top pick in this comparison. Professional studio monitors for music and other audio production. 75 mm), ultra-low-mass, silk-dome, high-frequency transducer for crystal-clear, natural high end.\n\nCustom-tuned 120˚(h) x 60˚(v) ebm waveguide provides a wide sweet spot for superior stereo imaging, a detail worth checking closely before choosing between this and (2) JBL 308P MkII 8\" 2-Way Active Powered Studio Reference Monitors Speakers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Professional studio monitors for music",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mVLgcWIML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C54DPBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C54DPBD",
     "description": "(2) JBL 308P MkII 8\" 2-Way Active Powered Studio Reference Monitors Speakers is the priciest pick in this lineup. Mkii series features next-generation jbl transducers, new boundary eq, and a sleek new design. Updated HF and LF transducers: new design improvements result in optimized damping for superior transient response and impressive deep bass with lower harmonic distortion.\n\nThe gap between this and PreSonus Eris Studio 8 8-inch 2-Way Active Studio Monitors with EBM Waveguide isn't in the essentials, it shows up in restores neutral low frequency response when speakers are placed on the work surface and adjacent to walls.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Mkii series features next-generation jbl transducers, new",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KTJO+DEzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZK6NPD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZK6NPD",
     "description": "Mackie CR8BT 8\" Creative Reference Powered Studio Monitors with Bluetooth is a strong alternative worth comparing directly against the top pick. Mackie cr8bt creative reference powered studio monitors combine studio-quality sound with a tone control and bluetooth, making cr8bt the best studio monitors, gaming speakers and party speakers, all wrapped into one. Connect cr8bt to just about anything.\n\nWeighing this against PreSonus Eris Studio 8 8-inch 2-Way Active Studio Monitors with EBM Waveguide, use the tone knob to shape the sound, starting with the transparent response you expect from studio monitors ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Mackie cr8bt creative reference powered studio monitors",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IJKyC1F0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077NHM2K6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077NHM2K6",
     "description": "JBL Professional 308P MkII 8-Inch is a strong alternative worth comparing directly against the top pick. 112w powered 2-way studio reference monitors with 8\" woofer.\n\nSet next to PreSonus Eris Studio 8 8-inch 2-Way Active Studio Monitors with EBM Waveguide, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "112w powered 2-way studio reference monitors",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nGzU+zWyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFWVY9YW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFWVY9YW",
     "description": "Rockville APM8B V2 8\" Black Powered Studio Monitor Speakers Pair is a strong alternative worth comparing directly against the top pick. Delivers a flat frequency response of 40hz, 22khz (-3db); features a 8 inch polypropylene woofer for punchy lows and a 1 inch soft dome tweeter for crisp, detailed highs.\n\nSet next to PreSonus Eris Studio 8 8-inch 2-Way Active Studio Monitors with EBM Waveguide, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "High-output bi-amped performance",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31K4ypmZEnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYM5WBYL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYM5WBYL",
     "description": "KRK RP8G5 ROKIT 8 Generation Five 8\" Powered Studio Monitor Pair is a strong alternative worth comparing directly against the top pick. 25 boundary and tuning eq combinations to help minimize and correct problems in your acoustical environment. 8” woven kevlar aramid fiber woofer for tight and accurate low and low-mid performance.\n\nLow diffraction baffle design for lower distortion and better stereo imaging, which is the main thing that distinguishes this pick from PreSonus Eris Studio 8 8-inch 2-Way Active Studio Monitors with EBM Waveguide.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "25 boundary and tuning eq combinations",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3101RweUoeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00DCYMVB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00DCYMVB2",
     "description": "YAMAHA HS8 Studio Monitor is a strong alternative worth comparing directly against the top pick. 38hz to 30khz frequency response; power consumption: 60 watts.\n\nWeighing this against PreSonus Eris Studio 8 8-inch 2-Way Active Studio Monitors with EBM Waveguide, plus 45w HF bi amp system 120w total; level control ( 4db/center click), eq: high trim switch ( / 2db at HF) / room control switch (0/2/4 DB under 500hz) ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "8 inch cone woofer and 1 inch",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jnYCQHa5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYPD4G5T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYPD4G5T",
     "description": "Rockville APM8D 8\" 500W Active Powered Studio Monitor Speakers (Pair) is the most affordable pick here that still clears the capability floor for this category. The rockville apm8d studio monitors deliver 500w peak power (250w per pair) with a bi-amped class-d amplifier, ensuring crystal-clear highs, deep bass, and detailed mids. Unlike cheap plastic monitors, the apm8d features high-quality mdf wood construction for superior sound reproduction.\n\nPreSonus Eris Studio 8 8-inch 2-Way Active Studio Monitors with EBM Waveguide covers similar ground, though & built-in USB audio interface: connect effortlessly with XLR, ¼” TRS, RCA, and USB inputs for professional studio setups is what tips the choice one way or the other.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Studio-quality sound & powerful performance",

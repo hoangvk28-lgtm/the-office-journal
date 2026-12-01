@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XRGe6hDfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCJX9D71?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCJX9D71",
     "description": "A genuine 100W PD USB-C input recharges this to 80% in about 2 hours, and the same port doubles as both input and output for MacBooks, Dell XPS laptops, or high-end drones. 4 lbs, an advanced LiFePO4 battery engineered for over 3000 cycles delivers a documented lifespan 6 times longer than conventional batteries.\n\nSeven output ports charge 7 devices simultaneously including 2 AC outputs, the 100W USB-C, 3 USB-A, and a DC port, covering smartphones, speakers, cameras, camping lights, drones, and CPAP machines all at once. 5 hours, solar panel, car outlet compatible with 12V/24V vehicles, or the 100W USB-C input) give genuine flexibility, with a built-in 3-mode LED light adding steady, strobe, and SOS illumination.",
     "specs": [
       "230Wh, 300W, 7.4 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AxKBSyAiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPWMYSYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPWMYSYC",
     "description": "SuperSafe LifeBMS covers up to 10 kinds of protection, backing a LiFePO4 battery rated for over 3000 cycles, 6x the lifespan of standard cells.\n\n0, dual 100W USB-C, a DC port, a car socket, and an extra battery link port. 2kg with an integrated top storage box keeps cables organized, expanding to 2047Wh total with an optional FlashSpeed 1500 extra battery.",
     "specs": [
       "499Wh, 600W (1200W via V-Beyond)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jdbfzr4fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8T2C8DB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8T2C8DB",
     "description": "A large 1500W AC input port delivers a full 0-100% recharge within 1 hour, and combining 400W solar plus 200W DC input drops that to just 45 minutes. SuperSafe LIFEBMS protection covers up to 10 kinds of safety monitoring, from over-charge to short-circuit protection, backed by a 3000+ cycle LiFePO4 battery.\n\nV-Beyond Technology boosts the AC inverter's capability, letting the station output a constant 1500W even when powering appliances rated above that, rather than shutting off, useful for water heaters or ovens in a pinch. Twelve output ports support pass-through charging throughout, and the capacity expands to 3096Wh with an optional extra battery, with a flat-top stackable design keeping cables organized in a built-in storage box.",
     "specs": [
       "1548Wh (expandable to 3096Wh), 3000W peak",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dLu9fgzgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ6P84WH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ6P84WH",
     "description": "8 lbs, this packs up for a mountain trip without weighing you down. LiFePO4 batteries rated for 3500+ cycles back a documented near-10-year lifespan, with BLUETTI's AI-BMS preventing overcharging and short circuits.\n\nTurbo Charging Mode via the app enables 580W AC input for a genuine 0-80% charge in 45 minutes, or a full charge in 6 hours via 100W solar. Six outlets include dual 700W AC outlets, a 15W USB-A, dual 65W USB-C, and a 12V/10A car port, handling almost anything needed on a trip.",
     "specs": [
       "448Wh, 700W, 14.8 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MOGpMRJyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSDX8LTM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSDX8LTM",
     "description": "Built-in 10ms UPS automatically switches to battery power during outages, keeping WiFi routers and CPAP machines running without interruption from a 640Wh capacity. Industry-leading PowerRaise technology handles 1200W surge appliance startup loads that a standard 600W rating might otherwise trip.\n\n5-hour full AC charge keeps the unit ready for emergencies, and eight output ports across 4 AC outlets plus USB power up to 8 devices at once. The automotive-grade LiFePO4 battery rates for 4000+ cycles in a durable metal enclosure with better heat dissipation, and pure sine wave delivery protects laptops and medical devices, with a genuine 5-year warranty backing it. Note the unit is UL-labeled for indoor or dry outdoor use only, not rain or wet conditions.",
     "specs": [
       "640Wh, 600W (1200W surge)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kdaoQl9LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR",
     "description": "1000W continuous power (2000W peak) through pure sine wave AC outlets safely powers laptops, CPAP devices, mini-fridges, and rice cookers. Ten devices connect simultaneously across dual AC outlets, USB-C PD 60W, three USB-A QC ports, a wireless pad, a car port, and dual DC outputs, with individual switches controlling each module independently.\n\nTriple MPPT charging technology accepts AC wall power, 800W MPPT solar panels, or a 12V car port, with pass-through charging enabling simultaneous charge and discharge. The automotive-grade battery is rated for over 2000 charge cycles, and at 17 pounds with an ergonomic handle, it's built for one-handed transport with a 24-month warranty backing it.",
     "specs": [
       "999Wh, 1000W (2000W peak), 17 lbs",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W9wae+RPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W",
     "description": "1000W pure sine wave output (2000W surge) supports up to ten simultaneous devices across AC, USB QC, USB-C PD, DC, and wireless charging ports. The battery management system stops charging automatically when full and applies the same overcurrent protection to solar input, guarding against fried circuits on both ends.\n\nBuilt-in MPPT specifically extracts maximum power from variable solar input, and dual silent cooling fans keep the unit from overheating during extended use. Three recharge paths (AC, solar, car) give genuine flexibility, and GRECELL includes a cable storage bag alongside all three charging cable types in the box.",
     "specs": [
       "999Wh, 1000W (2000W surge)",

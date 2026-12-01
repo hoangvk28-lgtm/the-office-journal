@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 96 Amazon ratings",
     "reviews": "96 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Gi8axYgqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9R8P9LL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9R8P9LL",
     "description": "This listing is unusually explicit about the real math: 100W pass-through requires a 100W USB-C charger (sold separately) to deliver up to 85W to your host device, the monitor itself doesn't generate that power, it passes through what your charger provides. That's exactly the ceiling-not-guarantee distinction this guide exists to clarify.\n\n6 Inch 16:10 USB-C OLED Portable Monitor for one main reason. Most transparent, realistic pass-through wattage disclosure in this guide. 6 Inch 16:10 USB-C OLED Portable Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Modest review count.",
     "specs": [
       "15.6-inch FHD, 100W PD pass-through (85W to host)",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5 Amazon ratings",
     "reviews": "5 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZMKpXsEAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G31WC68M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G31WC68M",
     "description": "This is the only OLED panel in this guide, with genuine extreme blacks and a 1ms response time, and it explicitly states it can either be powered by a laptop or deliver pass-through power to one, a true bidirectional design. A 3-year warranty with burn-in coverage is a meaningful reassurance specific to OLED technology's wear characteristics.\n\n6\" USB-C Portable Monitor with 100W Pass-Through Charging.\n\nOn the other side, Mini-HDMI only.",
     "specs": [
       "15.6-inch 16:10 OLED, 95% DCI-P3, 1ms response",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "This listing doesn't specify a headline pass-through wattage the way the Plugable or ASUS picks do, so treat any charging pass-through here as a general USB-C convenience rather than a guaranteed high-wattage spec. Its high rating and bright 470-nit panel are the real draw.\n\n6 Inch 16:10 USB-C OLED Portable Monitor.\n\nOn the other side, 144Hz needs USB-C for full rate.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz, 470 nits",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31y1n0H2EtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW",
     "description": "This listing explicitly mentions \"power pass-through reverse charging\" support, a genuine feature disclosure at a budget price point. As with every pick here, the actual wattage delivered depends on what charger you plug into the other end, this monitor doesn't create power, it routes it.\n\nThe real tradeoff against that pick: No specific wattage ceiling disclosed.\n\nOn the other side, Actual charging speed depends entirely on your charger.",
     "specs": [
       "15.6-inch 1080P, 60Hz, pass-through reverse charging",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OXc4g9NHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9",
     "description": "5 inches, useful if you want a larger workspace and don't need a specific high-wattage pass-through spec. As with every pick here, verify your charger's actual wattage before assuming full-speed charging through this monitor.\n\n6 Inch 1080P FHD 60Hz 85% SRGB.\n\nOn the other side, Higher price than the budget picks.",
     "specs": [
       "18.5-inch 2K QHD, 120Hz, 120% SRGB",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41grMODJbhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR2222FL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR2222FL",
     "description": "A 4K panel with USB-C plug-and-play and pass-through charging convenience, though remember 4K draws considerably more power than 1080p, meaning less of your charger's wattage budget is left over for actually charging your laptop through this monitor versus a lower-resolution pick.\n\n5 Inch 2K QHD 120Hz 120% SRGB.\n\nOn the other side, Pricier than lower-resolution picks.",
     "specs": [
       "15.6-inch 4K UHD, 145% SRGB, matte screen",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 10,892 Amazon ratings",
     "reviews": "10,892 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416rIDWRz3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZT2V5HW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZT2V5HW",
     "description": "This 1,200-nit bright 4K panel pairs USB-C plug-and-play with general pass-through convenience, but running at peak brightness plus 4K resolution draws significant power, leaving very little of your charger's wattage budget available to actually charge your laptop simultaneously. Treat pass-through here as best-effort, not a guarantee at high brightness.\n\n6 Inch 4K UHD 60Hz 145% SRGB. The real tradeoff against that pick: 4K + peak brightness leaves minimal pass-through power budget for charging your laptop.\n\nOn the other side, Best suited for outdoor brightness first, charging second.",
     "specs": [
       "16-inch 4K, 1200 nits, matte anti-glare",
@@ -398,7 +398,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,189 Amazon ratings",
     "reviews": "5,189 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Ba0HFHrkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F99H1KSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F99H1KSL",
     "description": "Included here specifically because its listing is explicit that peak brightness requires being connected to power, a real-world example of the net-power-deficit issue this guide's buying criteria address: at 4K and 1200 nits, this monitor's own power draw is substantial, don't expect it to simultaneously charge your laptop at any meaningful rate while running at peak brightness.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "16-inch 4K, 1200 nits, 145% SRGB",

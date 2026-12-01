@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TAKdnW-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZYTRGS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZYTRGS4",
     "description": "120\" Neoprene Cable Management Organizer is the top pick in this comparison. 6\" in diameter when wrapped up. Reversible two color black/ white colors for 2 ways of installations.\n\nVidifor 2-Layer Cable Organizer Box with 20 Cable Ties lands in a similar spot overall, but the deciding factor between the two is eliminate the cable messes and tangles, no need to worry about stumble or pets chewing.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Appropriated size",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jE6jARA+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV5WBJR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV5WBJR6",
     "description": "Vidifor 2-Layer Cable Organizer Box with 20 Cable Ties is a strong alternative worth comparing directly against the top pick. Ideal for organizing cables, chargers, stationery, cosmetics, jewelry, tools, medicine and other small items.\n\nAgainst 120\" Neoprene Cable Management Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Ideal size & easy cable management",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518i+KjMaqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHGW9PZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHGW9PZW",
     "description": "Cable Management is a strong alternative worth comparing directly against the top pick. This under desk cable management tray requires no tools or drilling, simply clamp it securely to any desk up to 2\" thick. 3” cable organizer offers exceptional strength, supporting up to 15 lbs.\n\nSet next to 120\" Neoprene Cable Management Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Effortless no-drill installation",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gFQBMK5zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9L9WBNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9L9WBNL",
     "description": "HAVICATO 3-in-1 Hair Tool Organzier Wall Mount is the top-tier pick in this comparison. The stainless steel cup can store hot tools safely. The wall mount hair dryer holder can keep your space organized and your hair tools at arm's reach.\n\nThe hair tool organizer is made from premium metal and ABS plastic, a detail worth checking closely before choosing between this and 120\" Neoprene Cable Management Organizer.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Designed for most hair styling tools",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jIuGsADlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GC9KCCT4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GC9KCCT4",
     "description": "GDSZ LAERSI 100Pcs Cable Straps Hook and Loop Cable Ties is a low-cost pick that doesn't skip the essentials. These black cable straps feature a durable adhesive backing that holds firmly on wood, glass, or metal surfaces. The hook and loop closure allows repeated opening and closing.\n\nHeld up against 120\" Neoprene Cable Management Organizer, both cover the basics equally well, what actually separates them is peel and stick each cable holder to a clean surface.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Strong adhesive for desk cable management",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eEMvQJ8GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F83T4Q16?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F83T4Q16",
     "description": "Window Blind Cord Winder is a strong alternative worth comparing directly against the top pick. Baby proof blinds might not top the list of household childproofing, but dangling cords can cause serious harm. These blinds cord safety childproof keep long cords from trailing onto the floor and appear to be an improvement over gluing plastic cord hooks to the wall.\n\nCurtain cord safety holder made of strong and durable clear polycarbonate, not flimsy at all, a detail worth checking closely before choosing between this and 120\" Neoprene Cable Management Organizer.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Safe and simple blind cord management",

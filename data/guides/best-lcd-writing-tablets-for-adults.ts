@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41t9uG0evoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6",
     "description": "5 inch screen, a durable Hall switch erase mechanism, and a plain black case rather than cartoon branding.\n\n5 Inch Full Screen Mini Digital Notepad Reusable Small Writing Pad with Hall Switch and Cover Case Portable Use for Office Study Teaching for one main reason. Adult-oriented styling and size. 5 Inch Full Screen Mini Digital Notepad Reusable Small Writing Pad with Hall Switch and Cover Case Portable Use for Office Study Teaching, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Larger size is less pocketable.",
     "specs": [
       "11.5 inch full-screen display",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41sZmZ8Lh2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMD367HJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMD367HJ",
     "description": "5 inch mini pad is small enough to carry to meetings without feeling like a novelty toy.\n\n5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "6.5 inch mini screen",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41O05nK72nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNKJ4SL8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNKJ4SL8",
     "description": "5 inch screen with no cartoon branding or bright colors, sized as a practical middle ground between the compact mini pads and the largest full-screen options.\n\n5 Inch Full Screen Mini Digital Notepad Reusable Small Writing Pad with Hall Switch and Cover Case Portable Use for Office Study Teaching.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "9.5 inch LCD screen",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nX4myeBUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O",
     "description": "A built-in kickstand lets this stand upright on a desk like a small display, useful for adults who want a visible reminder pad rather than one that lies flat in a drawer.\n\nThe real tradeoff against that pick: Higher price than basic alternatives.\n\nOn the other side, Pink color may not suit all professional settings.",
     "specs": [
       "8.5 inch LCD screen",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/415GOWrUsiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B013XFGFZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B013XFGFZ2",
     "description": "A no-frills option from the same trusted Boogie Board line, offering reliable instant erase without the added kickstand and magnets of the pricier Jot model.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "8.5 inch LCD screen",
@@ -343,7 +343,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41PP1beSBsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ",
     "description": "A 12 inch bezel-free screen appropriate for adults who want ample room for sketching, planning, or extended notes without a childish design.\n\nOn the other side, Larger size less pocketable.",
     "specs": [
       "12 inch bezel-free screen",
@@ -373,7 +373,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31EkRVyVyBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00E8CIGCA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00E8CIGCA",
     "description": "The only model in this list with genuine Bluetooth sync, letting adults save handwritten notes to an app before erasing rather than losing them permanently.\n\nThe real tradeoff against that pick: Higher price reflecting the added sync technology.\n\nOn the other side, Verify current price and app compatibility.",
     "specs": [
       "Bluetooth sync for note saving",

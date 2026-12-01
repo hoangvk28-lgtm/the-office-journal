@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316C4K3DpBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWYJ6HRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWYJ6HRS",
     "description": "VIVO Black Laminate 59 x 12 in Modesty Panel for Office Desk is the strongest all-around choice here. 8” panel attaches to your workstation for privacy below your desk, convenient cable routing, and a complete appearance for your workstation. Route your cables along the back of the panel for a clean and organized workspace that encourages concentration and boasts professionalism.\n\nBestier 63\"x47\" L Shaped Office Computer Desk with Charging Station is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Laminate modesty panel",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vM92J6l1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VRZVQX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VRZVQX",
     "description": "Bestier 63\"x47\" L Shaped Office Computer Desk with Charging Station is a strong alternative worth comparing directly against the top pick. Two sturdy pedestals offer 2 open compartment, a utility drawer, an adjustable-rail file drawer fitting a4/letter/legal, and a dust-resistant fluted cabinet, ideal for stashing taller, bulkier items out of sight. Bestier work desk integrates 3 ac outlets, 1 USB and 1 type-c port directly into the desktop, no extra power strips needed.\n\nVIVO Black Laminate 59 x 12 in Modesty Panel for Office Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Ample storage & file organization",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cCK060ipL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYKWY1D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYKWY1D3",
     "description": "OBEX Table Mounted Modesty Panel Acrylic Desk Privacy Panel & Barrier is a strong alternative worth comparing directly against the top pick. Add some privacy and a barrier beneath your workspace with the obex modesty panel. Made with high-quality 1/4\" thick acrylic and anodized aluminum brackets, the modesty panel is constructed to fit any desk and not only provide privacy but also hide pesky chords and improve productivity.\n\nVIVO Black Laminate 59 x 12 in Modesty Panel for Office Desk lands in a similar spot overall, but the deciding factor between the two is don't worry about a difficult setup with the privacy shields.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Privacy modesty panel",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Nz3sroTML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1RFHL91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1RFHL91",
     "description": "4\" L-Shaped Executive Desk is a strong alternative worth comparing directly against the top pick. This large l-shaped executive desk offers ample room for monitors, a laptop, documents and office essentials. This office desk with power outlet features an embedded sliding power strip, making it easy to charge your laptop, phone and other devices while keeping cables tidy.\n\nVIVO Black Laminate 59 x 12 in Modesty Panel for Office Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Spacious & functional workspace",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Noiu9C9xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075DKKV2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075DKKV2P",
     "description": "NBF L-Shaped Desk Reversible Corner Workstation Computer is the top-tier pick in this comparison. Flexible corner workstation design allows left- or right-handed installation to accommodate changing office layouts and workflows. Integrated panel helps create a more professional appearance while providing additional privacy in office and workspace settings.\n\nAgainst VIVO Black Laminate 59 x 12 in Modesty Panel for Office Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Flexible corner workstation design allows left- or right-handed installation to accommodate changing office layouts and workflows",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jNLEsCT1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR8K2KTS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR8K2KTS",
     "description": "ONNAHOMEStlyle 63” L Shaped Executive Desk with Locking Drawer & Privacy Panel is a strong alternative worth comparing directly against the top pick. This 63” l shaped desk creates a structured command zone, separating active computer work from paperwork and meetings. Unlike segmented panel designs, this executive desk features a full, non-spliced desktop that delivers a clean visual flow and enhanced structural integrity.\n\nThe gap between this and VIVO Black Laminate 59 x 12 in Modesty Panel for Office Desk isn't in the essentials, it shows up in adapt the return to either side to suit your office layout.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "A desk that defines leadership space",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HdrK4J3HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVQN4GS8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVQN4GS8",
     "description": "HolyMaji 60\" Linen Under Desk Privacy Panel with Tassel Border Decorative is a strong alternative worth comparing directly against the top pick. 60-Inch under desk privacy panel with tassel trim provides dual functionality - offers full coverage to block unwanted views, maintain personal space while hide cables. Features strong self-adhesive backing for tool-free installation.\n\nWeighing this against VIVO Black Laminate 59 x 12 in Modesty Panel for Office Desk, specially designed to conceal messy cables under your desk ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "60-Inch under desk privacy panel with tassel trim",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sgDDDSimL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5892893?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5892893",
     "description": "HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D is a strong alternative worth comparing directly against the top pick. 60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views, maintain personal space while hide cables. The classic white fabric panel withstands daily use while complementing modern office aesthetics.\n\nVIVO Black Laminate 59 x 12 in Modesty Panel for Office Desk covers similar ground, though well suited to offices, home studio or shared workstations is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views",

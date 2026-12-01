@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,226 Amazon ratings",
     "reviews": "1,226 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rW4JApydL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P3YVH3X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P3YVH3X",
     "description": "Ultrasonic double-feed detection and dynamic skew correction help with the mixed-size batch scanning invoices often require, better than scanners without this specific feature combination. Auto crop reduces (though doesn't eliminate) cropping issues on mixed-size invoice-plus-attachment batches.\n\nNo barcode/QR invoice-matching or automatic structured data extraction beyond basic OCR confirmed, treat this as a strong raw-scanning pick, not an automated invoice-processing solution.\n\nThe standout detail is that auto crop reduces cropping issues. Balancing that out, no barcode/QR invoice-matching capability.",
     "specs": [
       "Ultrasonic double-feed detection, dynamic skew correction",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 991 Amazon ratings",
     "reviews": "991 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41LZ7HiXsPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWGTB3S3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWGTB3S3",
     "description": "A 100-sheet feeder at up to 45 ppm, well-suited to an accounts-payable-heavy small business processing many vendor invoices regularly. Auto de-skew and detects document size automatically, genuine helps for mixed-format batches, though still no guarantee against skewed scans on wildly variable invoice/attachment sizes.\n\nNo barcode/QR matching or duplicate-invoice detection confirmed, this is a strong scanning workhorse, not an AP automation platform.\n\nAuto document-size detection helps with mixed-format batches.",
     "specs": [
       "100-sheet feeder, up to 45 ppm",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,768 Amazon ratings",
     "reviews": "1,768 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yWYf2uT0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK",
     "description": "Explicitly handles thick items alongside standard documents, with auto de-skew and color optimization for varied invoice content and layouts. Standalone scan-to-cloud lets you file digitized invoices to a cloud accounting destination directly.\n\nSame mixed-size batch limitations apply as any ADF scanner without explicit multi-size batch design, and no automated structured data extraction is confirmed.\n\nStandalone cloud filing for invoice destinations. Both are worth keeping in mind before deciding.",
     "specs": [
       "Auto de-skew, color optimization",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 385 Amazon ratings",
     "reviews": "385 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4143ozv-CML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6NL3HFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6NL3HFX",
     "description": "Single-sided sheetfed design, appropriate for a smaller business's occasional invoice intake rather than high-volume batch processing. HP WorkScan software is included, without specific accounts-payable integration features.\n\nA low-cost option if your invoice volume is modest and you're feeding invoices one at a time rather than in large mixed-size batches anyway.",
     "specs": [
       "Portable 1-sided sheetfed scanning",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 5,857 Amazon ratings",
     "reviews": "5,857 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ty0waBx4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN",
     "description": "Wireless connectivity built in, useful if your AP desk isn't near a direct USB connection point.\n\nSame lack of barcode/QR matching and automated structured extraction applies here, this is a reliable scanning workhorse, not an AP automation platform.\n\nWireless flexibility for AP desk placement. That said, highest price in this guide.",
     "specs": [
       "Wireless + USB desktop scanner",
@@ -337,7 +337,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 2,338 Amazon ratings",
     "reviews": "2,338 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/218Q14ube6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B",
     "description": "Its explicit 500 scans/day suggested daily volume is useful for planning realistic AP invoice-processing capacity, a rare disclosure most invoice-scanning content omits. Real 20-sheet ADF hopper handles a moderate invoice batch reasonably.\n\nPortable enough to move between an AP desk and a satellite office if needed, though not built for high invoice volume.",
     "specs": [
       "20-sheet ADF hopper, duplex",
@@ -367,7 +367,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 6,522 Amazon ratings",
     "reviews": "6,522 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Bx7Z39uKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083R36CY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083R36CY4",
     "description": "Single-sheet feed avoids mixed-size batch skew issues entirely by feeding one page at a time.\n\nNo AP-specific software integration or structured data extraction here, this is a general-purpose scanner that happens to handle invoices fine at low volume.",
     "specs": [
       "Single-sheet feed, compact",

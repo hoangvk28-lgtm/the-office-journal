@@ -172,7 +172,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,224 Amazon ratings",
     "reviews": "2,224 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41by4E3zbML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YYDSGLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YYDSGLK",
     "description": "An explicit IPX6 rating substantiates a stronger weatherproof claim than a generic label, this is a rating for strong water-jet resistance, not full submersion. UL listed with overload protection, wall mountable.\n\nExplicit IPX6 rating substantiates the weatherproof claim. On price, it's actually priced above Iwister Outdoor Power Strip Weatherproof, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, GFCI still required at the source outlet separately.",
     "specs": [
       "IPX6 rated (jet/splash resistance, not submersion)",
@@ -202,7 +202,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 255 Amazon ratings",
     "reviews": "255 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51TaI4FfoCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8GN8PMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8GN8PMS",
     "description": "A more affordable weatherproof option with 3 outlets, appropriate for lighter outdoor decoration needs. Weatherproof housing without an explicit IP rating disclosed on this listing.\n\nOn the other side, Verify cord entry sealing quality independently.",
     "specs": [
       "3 AC outlets, weatherproof housing",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 5,517 Amazon ratings",
     "reviews": "5,517 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/516J9Te+EVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NLW5HMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NLW5HMX",
     "description": "Addresses the cord-entry vulnerability directly, this is a waterproof box specifically designed to seal an existing plug connection point, the exact weak spot that a 'fully sealed' strip housing alone doesn't solve.\n\nOn the other side, Verify it fits your specific plug and cord dimensions.",
     "specs": [
       "Waterproof outdoor electrical box",

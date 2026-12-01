@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VpPGvj1+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00OILMU8M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00OILMU8M",
     "description": "Post-it Pop-up Notes Dispenser is our overall pick in this lineup. Post-it note dispensers, 3 in x 3 in, black base clear top. Post-it note dispensers are always there when you need to capture great ideas.\n\nHeld up against 1 Pcs Pop Up Sticky Note Dispenser Sticky Note Holder Pop Up Note Dispenser, both cover the basics equally well, what actually separates them is notes pop up one at a time.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Post-it note dispensers",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-GcAw6e6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4H2M39B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4H2M39B",
     "description": "1 Pcs Pop Up Sticky Note Dispenser Sticky Note Holder Pop Up Note Dispenser is a strong alternative worth comparing directly against the top pick. 57 inches) and can accommodate 3 x 3 inches of pop-up notes. The base of this laptop stand is black, and the top is transparent.\n\nAgainst Post-it Pop-up Notes Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Suitable size",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zjTavJzwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVQH4BH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVQH4BH6",
     "description": "SMART& COOL Magnetic Pop-Up Note Dispenser for 3 x 3 in Accordion-Style is a strong alternative worth comparing directly against the top pick. One magnetic pop-up note dispenser, plus 50-sheet of 3 x 3 in accordion-style sticky notes. Designed specifically for 3 x 3-inch accordion-style sticky notes, not compatible with regular sticky notes.\n\nPost-it Pop-up Notes Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "What you get",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vr79y+CbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01M706Y9R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01M706Y9R",
     "description": "Post-It(R) Pop-Up Note Fashion Dispenser is a strong alternative worth comparing directly against the top pick. Holds 3\" x 3\" post-it notes. Unique design to personalize your work space.\n\nPost-it Pop-up Notes Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Holds 3\" x 3\" post-it notes",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310xMusaKHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2B9F1DQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2B9F1DQ",
     "description": "Elsteia Magnetic Sticky Note Dispenser Holder is a strong alternative worth comparing directly against the top pick. The stickey notes holder simple structural design, just load 3×3 z-fold sticky notes into the slot. 55mm premium magnet sticker on the back.\n\nThe gap between this and Post-it Pop-up Notes Dispenser isn't in the essentials, it shows up in minimalist slim modern look matches any desk decor.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Easy & smooth operation",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31i744t4E9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT7TVPYN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT7TVPYN",
     "description": "Sticky Note Dispenser is a strong alternative worth comparing directly against the top pick. 15 inches, it’s compatible with most 3*3 inch sticky note pads. Its back is covered with a 2mm-thick magnet, allowing it to be used on refrigerators, bookshelves, desks, and any metal surface.\n\nPost-it Pop-up Notes Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Organize your desk space",

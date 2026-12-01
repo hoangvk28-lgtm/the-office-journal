@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zFTU9QpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1",
     "description": "Bostitch Office Stapler is the strongest all-around choice here. Staple together papers with the bostitch office no-jam premium desktop stapler. No-jam technology for smooth stapling.\n\nOpens for bulletin board tacking, a detail worth checking closely before choosing between this and Bostitch Office Executive 3 in 1 Stapler.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Staple together papers with the bostitch office no-jam premium desktop stapler",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vOJNfIHjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0013CBFE4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0013CBFE4",
     "description": "Bostitch Office Executive 3 in 1 Stapler is the premium option here, positioned above the rest on price. One-finger stapling by paperpro requires 80% less force. No-jam technology for smooth, hassle-free stapling.\n\nHeld up against Bostitch Office Stapler, both cover the basics equally well, what actually separates them is easily staples up to 20 sheets.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "One-finger stapling by paperpro requires 80% less force",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kFYL6YyFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY7CGZ85?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY7CGZ85",
     "description": "Metal Stapler Heavy Duty is a strong alternative worth comparing directly against the top pick. This heavy-duty metal stapler can staple 50 sheets. The core component of this stapler is made of sturdy metal and is coated with a smooth anti-rust layer.\n\nHeld up against Bostitch Office Stapler, both cover the basics equally well, what actually separates them is by reversing the anvil, you can switch between permanent and temporary stapling.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "50 Sheets capacity",

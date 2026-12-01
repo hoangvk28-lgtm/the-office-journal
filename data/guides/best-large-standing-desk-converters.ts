@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,418",
     "imageUrl": "https://m.media-amazon.com/images/I/41oOz8w2OYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8",
     "description": "On price, it's actually priced above VIVO Black 48 in Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "48 inch platform, 11 height settings"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41brvuY+FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG7HG8L1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG7HG8L1",
     "description": "A 48 inch platform sharing VIVO's massive review pool at less than half the price of the VariDesk Pro Plus 48.\n\nOn the other side, Continuous adjustment rather than fixed settings.",
     "specs": [
       "48 inch platform"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,693",
     "imageUrl": "https://m.media-amazon.com/images/I/41sW5lDV5eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS",
     "description": "On the other side, More specialized than a general large open platform.",
     "specs": [
       "46 inch platform, triple-monitor mount"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41jeNZ2uiSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1",
     "description": "A large 40 inch platform with electric push-button adjustment, useful given the heavier combined load a large platform with multiple devices carries.\n\nThe real tradeoff against that pick: Requires power outlet access, price premium.\n\nOn the other side, Requires power outlet access, price premium.",
     "specs": [
       "40 inch platform, electric push-button lift"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "73",
     "imageUrl": "https://m.media-amazon.com/images/I/41jps08I7XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5JSLCSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5JSLCSL",
     "description": "A large 42 inch manual platform at a much lower price than the electric alternatives, from FlexiSpot.",
     "specs": [
       "42 inch platform, manual gas-spring lift"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "412",
     "imageUrl": "https://m.media-amazon.com/images/I/519TulaiIFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8V8WCNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8V8WCNV",
     "description": "A separate 48 inch VIVO listing at a higher price than the K Series equivalent, worth comparing directly since the size is the same.\n\nOn the other side, Higher price than the K Series 48 inch model.",
     "specs": [
       "48 inch platform"

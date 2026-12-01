@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419ObR+jdrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0145GVJ4K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0145GVJ4K",
     "description": "Acrimet Desktop Tape Dispenser Jumbo Size is the top pick in this comparison. Stainless steel blade ensures durability and longevity, offering precise and consistent cutting for hassle-free tape dispensing.\n\nSet next to Officemate 2-in-1 Heavy Duty Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Durable and long-lasting",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YsuU5SmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C",
     "description": "Officemate 2-in-1 Heavy Duty Tape Dispenser is a strong alternative worth comparing directly against the top pick. Accommodates standard 2-inch packing tape and 3/4-inch tape rolls. 5 lb base firmly grips the desk, allowing smooth one-hand dispensing without shifting during use.\n\nSet next to Acrimet Desktop Tape Dispenser Jumbo Size, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Fits multiple tape sizes",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LP+3ckPAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z7NRTXV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z7NRTXV",
     "description": "IHOMECOOKER Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) is a strong alternative worth comparing directly against the top pick. It can be used to cut most tape andheat resistant tape. The tape can be cut quickly and cleanly.\n\nAgainst Acrimet Desktop Tape Dispenser Jumbo Size, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Desktop tape dispenser size",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HV1vlmAvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS",
     "description": "Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted is a strong alternative worth comparing directly against the top pick. 1\" Core and 3\" core fit both small tapes and also big roll tapes, our desktop tape dispenser is a handy item that can be placed anywhere. The desktop tape dispenser has a high quality blade to cut of the required length of tape easily and quickly.\n\nAgainst Acrimet Desktop Tape Dispenser Jumbo Size, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "1\" Core and 3\" core fit both small tapes and also big roll tapes",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z+MMlZ02L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4B15KJ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4B15KJ7",
     "description": "Heavy Duty 2-Inch Desktop Tape Dispenser is the premium option here, positioned above the rest on price. Crafted with thick, heavy duty metal for long-lasting durability, this heavy duty tape dispenser ensures reliable performance. A sharp, sturdy blade cleanly cuts tape strips to the desired length with each pull, preventing frayed or uneven edges.\n\nAcrimet Desktop Tape Dispenser Jumbo Size covers similar ground, though ideal for office, warehouse, home, and painter's applications is what tips the choice one way or the other.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Heavy-duty build",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31x-TBjXtgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08N6VP51J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08N6VP51J",
     "description": "Lichamp Desktop Tape Dispenser Holder with Large 3 inch Core for Masking is a strong alternative worth comparing directly against the top pick. Lichamp tape dispenser is a handy item that can be placed anywhere. The desktop tape dispenser has a high quality blade to cut off the required length of tape easily and quickly.\n\nSet next to Acrimet Desktop Tape Dispenser Jumbo Size, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Multi-purpose uses",

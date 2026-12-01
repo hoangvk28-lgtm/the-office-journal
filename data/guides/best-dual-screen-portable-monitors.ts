@@ -149,7 +149,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51pij3NpRXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNRNK72C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNRNK72C",
     "description": "6-inch 1080P panels, appropriate for buyers wanting a portable two-screen setup independent of their laptop's own display.\n\nGenuine standalone dual-screen unit independent of your laptop's own display.",
     "specs": [
       "Two stacked 15.6-inch 1080P panels",

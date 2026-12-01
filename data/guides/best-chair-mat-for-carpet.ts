@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "54,421",
     "imageUrl": "https://m.media-amazon.com/images/I/310m+F+gY5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N99XMM2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N99XMM2",
     "description": "The HON/OFM Essentials mat is the safe choice for low-pile carpet, and its five-year warranty is the longest stated among the mats with a fixed-term warranty here.\n\nIt is 2.2mm PU vinyl, 36 x 48 inches, with an extended lip and ramped edges so casters roll on and off rather than catching. Molded cleats and anchor bars grip carpet up to 1/4 inch, and the top has an anti-skid texture.\n\nIt is rated for low pile only, and it ships rolled, so allow time for it to lie flat.",
     "specs": [
       "Size: 36 x 48\" with lip",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "19,120",
     "imageUrl": "https://m.media-amazon.com/images/I/312JmZc6DqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BZCYM9X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BZCYM9X",
     "description": "The Dimex is the pick if you want thickness in a PVC mat: at 0.25 inches, it ties the Staples mat as the thickest vinyl here, and it is rated for pile up to 1/4 inch.\n\nIt measures 36 x 48 inches with a 20 x 10-inch front lip for the desk well, has cleated backing and rounded corners, and is made in the USA.\n\nThe thickness makes it heavier to reposition, and at the time of writing it cost the same as the HON/OFM, which has a longer stated warranty.",
     "specs": [
       "Size: 36 x 48\"",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "19,765",
     "imageUrl": "https://m.media-amazon.com/images/I/51umupvRX3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP",
     "description": "The MuArts is the choice for heavy chairs or loads: its rigid 5mm sheet is rated for 1,400 lb, the only mat here with a stated capacity, and it stays flat instead of flexing into the pile.\n\nIt measures 54 x 32 inches, wider but shallower than most here, and works on carpet or hard floor. It has a 12-month warranty.\n\nThe listing doesn't describe underside grip or a pile rating, so check that it suits your carpet. It has no lip, is harder to move or trim than flexible vinyl, and costs more than most mats here at the time of writing.",
     "specs": [
       "Size: 54 x 32\"",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "5,626",
     "imageUrl": "https://m.media-amazon.com/images/I/51aIF9KY80L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC1ZLDL2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC1ZLDL2",
     "description": "The BesWin stands out for its lifetime warranty at a low price: it cost about $30 at the time of writing.\n\nIt is 2.2mm PVC with 3mm spikes on the underside to grip carpet, pleated corners to help it lie flat, and BesWin lists it as BPA-free, phthalate-free and odorless.\n\nAt 30 inches wide, it is narrower than most mats here, and it has no lip. Like any rolled mat, give it time to flatten before judging it.",
     "specs": [
       "Size: 30 x 48\"",
@@ -164,7 +164,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "5,334",
     "imageUrl": "https://m.media-amazon.com/images/I/31IK+GtR-sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C1VP5Z1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C1VP5Z1",
     "description": "The Evolve/Dimex is the least expensive mat here at the time of writing, and it still includes a tapered lip, 24.7 inches wide and 9.2 inches deep, for the space under the desk.\n\nIt is 0.11-inch PVC, 36 x 48 inches, rated for low pile up to 1/4 inch, with rounded corners, made in the USA and covered by a one-year warranty.\n\nThe warranty is short compared with the HON/OFM's five years or the BesWin's lifetime cover, and it is thinner than the 0.25-inch Dimex.",
     "specs": [
       "Size: 36 x 48\"",
@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,956",
     "imageUrl": "https://m.media-amazon.com/images/I/51TD21JdBYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNPBMMKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNPBMMKN",
     "description": "The GORILLA GRIP is the mat to choose for thicker carpet: it is rated for medium to low pile up to 3/4 inch, the widest pile range here.\n\nIt is 0.087-inch polycarbonate, 36 x 48 inches, with hundreds of spikes on the underside. It ships flat rather than rolled, so there is no waiting for it to relax.\n\nIt has no lip, is not rated for high pile, and was the most expensive mat here at the time of writing.",
     "specs": [
       "Size: 36 x 48\"",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "4,591",
     "imageUrl": "https://m.media-amazon.com/images/I/21yIdI78BnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1R227SY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1R227SY",
     "description": "The Staples mat suits very flat carpet, such as commercial loop pile: it is rated for flat pile up to 1/8 inch, and it is the only GREENGUARD-certified mat here.\n\nIt is 0.25-inch clear vinyl, 36 x 48 inches with a 20-inch lip, and uses rounded AnchorBar cleats rather than sharp spikes, which are gentler if bare feet or pets are around.\n\nIts pile rating is the narrowest here, so it is not the pick for anything beyond very flat carpet.",
     "specs": [
       "Size: 36 x 48\"",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "1,397",
     "imageUrl": "https://m.media-amazon.com/images/I/51zlFzzlTaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8M2JCHR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8M2JCHR",
     "description": "The TONOS offers polycarbonate for close to the price of PVC: it cost under $30 at the time of writing, about half the GORILLA GRIP.\n\nIt is 0.1-inch polycarbonate, 47.5 x 35.5 inches with an extended lip, with enhanced cleats and studs underneath and a semi-transparent surface that wipes clean.\n\nIt is rated for low pile only, and a semi-transparent top can show dust.",
     "specs": [
       "Size: 47.5 x 35.5\" with lip",

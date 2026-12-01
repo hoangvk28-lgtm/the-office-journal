@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Z9TKF8HZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM2DCKTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM2DCKTN",
     "description": "RHONZHAO Stackable Letter Tray is the strongest all-around choice here. The paper tray adopts a simple and fashionable shape, without adding any decorative elements, giving a simple and sophisticated aesthetic, well suited to your workplace without being monotonous. Every tray is free-standing and stackable.\n\nA4 Letter Magazine Desk File Storage Tray Organizer Bin (3 Pack) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Superb quality",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qdjCnVsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G64M1FJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G64M1FJ8",
     "description": "A4 Letter Magazine Desk File Storage Tray Organizer Bin (3 Pack) is a strong alternative worth comparing directly against the top pick. The paper tray features smooth rounded edges paired with rubber pads. This paper basket is highly versatile and suitable for diverse scenarios.\n\nAgainst RHONZHAO Stackable Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Rounded-edge design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XrcIyzenL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0915ZTDR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0915ZTDR3",
     "description": "Leather Letter Tray is the top-tier pick in this comparison. Covered by high quality PU leather, interior is exquisite and soft flannel, dustproof, moistureproof and durable. Stackable design promotes space-saving convenience and easy-access, the document holder is more elegant than a wire or plastic item.\n\n4 inches each, a detail worth checking closely before choosing between this and RHONZHAO Stackable Letter Tray.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Covered by high quality PU leather",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41huuaF6UKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KR8B24Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KR8B24Y",
     "description": "Ballucci File Organizer is a strong alternative worth comparing directly against the top pick. This black desk organizer is one of our office must haves. This paper storage is a great addition to your home office, kitchen, or doorway, and even works as a classroom organization for teachers.\n\nSet next to RHONZHAO Stackable Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Functional desktop organizer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312pCZSbQ-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG87NW1W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG87NW1W",
     "description": "RHCSZ PU Leather Letter Tray is a strong alternative worth comparing directly against the top pick. The document tray is made of high-quality artificial faux leather and lined with high-quality flannel, internal structure is mdf, sturdy and anti-slip, easy to care.\n\nRHONZHAO Stackable Letter Tray lands in a similar spot overall, but the deciding factor between the two is focus on solid leather office furniture and home organizer for 20 years.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Suitable size",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is a strong alternative worth comparing directly against the top pick. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nAgainst RHONZHAO Stackable Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5 tier letter tray with handle pull out trays",

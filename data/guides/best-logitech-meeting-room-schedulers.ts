@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fC9q3MoIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7S18FF8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7S18FF8",
     "description": "Logitech Tap Scheduler Angle Mount is the strongest all-around choice here. Logitech tap scheduler angle mount for meeting room displays.\n\nSet next to Logitech Wireless Presenter R500S PowerPoint Clicker with Laser Pointer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Logitech tap scheduler angle mount for meeting room displays",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CGt1usDAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0972FLM2Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0972FLM2Z",
     "description": "Logitech Wireless Presenter R500S PowerPoint Clicker with Laser Pointer is the most affordable pick here that still clears the capability floor for this category. The r500 is optimized to work with windows, mac os, ios, androidtm, and leading presentation software including powerpoint, keynote, pdftm, google slidestm, and prezitm. Move and present freely from as far as 20 meters (65 ft) away.\n\nWeighing this against Logitech Tap Scheduler Angle Mount, connect the r500 to your computer via USB receiver or bluetooth low energy technology ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "R500 is optimized to work with windows",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PxMn63qML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HCSXHV4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HCSXHV4",
     "description": "Logitech Tap Scheduler is a strong alternative worth comparing directly against the top pick. Tap scheduler makes it easy to see meeting details and reserve a room for ad hoc or future meetings. Easily deploy as a purpose-built scheduling panel for leading room scheduling solutions to help workers find and claim the right space.\n\nLogitech Tap Scheduler Angle Mount is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Tap scheduler makes it easy to see meeting details",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/219XqJJHZPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YQGK42P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YQGK42P",
     "description": "Logitech Tap Touch Controller 939-001796 is a strong alternative worth comparing directly against the top pick.\n\nSet next to Logitech Tap Scheduler Angle Mount, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "High quality performance",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bnfG-8SiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HCT5G8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HCT5G8V",
     "description": "Logitech Tap IP in Graphite is a strong alternative worth comparing directly against the top pick. With unmatched performance and clarity, this video conference equipment lets you conduct better video conference meetings. Fast ethernet port is the ideal solution for enhanced conference calling.\n\nWith the 10/100base-tx technology, get up to 100mbps data transfer rate over the twisted pair cable, which is the main thing that distinguishes this pick from Logitech Tap Scheduler Angle Mount.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Unmatched performance and clarity",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21VcU6S7wTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HCTZSY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HCTZSY1",
     "description": "Logitech Tap IP in White is the top-tier pick in this comparison. With unmatched performance and clarity, this video conference equipment lets you conduct better video conference meetings. Fast ethernet port is the ideal solution for enhanced conference calling.\n\nWeighing this against Logitech Tap Scheduler Angle Mount, with the 10/100base-tx technology, get up to 100mbps data transfer rate over the twisted pair cable ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Unmatched performance and clarity",

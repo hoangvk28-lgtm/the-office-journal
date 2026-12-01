@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aoSrfEj3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNX4MTB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNX4MTB9",
     "description": "7\") is the top pick in this comparison. Made of tough and durable PU leather material, this desk pad protector is built to last. Our large desk pad eliminates the need for an extra mouse pad, making your desk look neat and professional.\n\n7\", offering ample space to accommodate your laptop, mouse, and keyboard, a detail worth checking closely before choosing between this and Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Desk protector",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse is a strong alternative worth comparing directly against the top pick. Made of durable PU leather material, which protects your desk from scratches, stains, spills, heat and scuffs. 7 inch size is large enough to accommodate your laptop, mouse and keyboard.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Protect your desk",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CF62OPpgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X",
     "description": "YSAGi Leather Office Desk Pad Protector is a strong alternative worth comparing directly against the top pick. Durable PU leather material adapted, which can protect your desk from scratches, stains, spills, heat and scuffs. With our large desk pad, say goodbye to small extra mouse pad.\n\n7\"), the real difference worth noting is waterproof leather desk pad.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Large mouse pad",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bqr1s7ToL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B7LBPNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B7LBPNZ",
     "description": "MROCO Essential Office & Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. 5” x 11” letter-size mouse pad fits almost any workspace. Performance-tuned surface ensures precise and consistent tracking.\n\n7\") is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Classic black, standard size",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31x8mtQH+qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKMFL9CC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKMFL9CC",
     "description": "7\" Waterproof Fabric Desk Pad Large Mouse Pad Office Game is a strong alternative worth comparing directly against the top pick. 7 inches, providing ample space to hold your keyboard, mouse, phone, coffee mug, and notebook all on one smooth surface. The fabric top is engineered with a smooth yet non-slippery texture, allowing your mouse to glide across with minimal resistance and reducing wrist fatigue during long gaming sessions or workdays.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Full desk coverage, not just a mouse pad",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eHqjcFjoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN8694XV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN8694XV",
     "description": "ZapDesk Large Desk Mat is a strong alternative worth comparing directly against the top pick. 8\", this large mouse pad provides ample room for your keyboard, mouse, and other essentials. Available in a wide range of artistic patterns and vibrant designs, this desk mat adds a touch of style and personality to your workspace.\n\n7\"), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Large extended size",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nF4uz794L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGVT624?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGVT624",
     "description": "8 Inch is a strong alternative worth comparing directly against the top pick. 8 inch, ), all-in-one desk protection this desk pad easily fits your laptop, keyboard, mouse, and other desk essentials, no more worrying about compatibility issues. Precision for work & gamingcrafted with superfine breathable lycra fabric, the surface ensures your mouse glides effortlessly and responds with pinpoint accuracy.\n\n7\") is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Extended large size",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+8BA7OsUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D98Q9HXK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D98Q9HXK",
     "description": "7\" is a strong alternative worth comparing directly against the top pick. Made from durable PU leather material to protect your desktop from scratches, stains, spills, heat, and daily wear while adding a clean and professional look to your workspace. 7\" size provides enough space for your laptop, keyboard, mouse, and office essentials.\n\n7\") covers similar ground, though the water-resistant PU leather surface protects against spills, coffee, dust, and stains is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Special non-slip backing",

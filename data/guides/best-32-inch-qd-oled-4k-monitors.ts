@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Tds1nJI5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4WS6PQ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4WS6PQ8",
     "description": "Msi MAG 322UP QD-OLED E16 32-Inch QD-OLED Monitor is our overall pick in this lineup. With stunning image quality and fast response time. 03ms gtg response time and 165hz refresh rate.\n\nVesa displayhdr true black 400, which is the main thing that distinguishes this pick from msi MPG 321URX QD-OLED.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning image quality and fast response time",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510CBXK1xIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTSC3VS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTSC3VS4",
     "description": "Msi MPG 321URX QD-OLED is a strong alternative worth comparing directly against the top pick. 5\" Uhd (3840 x 2160) qd-oled panel.\n\n07 Billion colours (10-bit) with gamut (dci-p3 99%) & accuracy (δe 2), a detail worth checking closely before choosing between this and msi MAG 322UP QD-OLED E16 32-Inch QD-OLED Monitor.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "31.5\" Uhd (3840 x 2160) qd-oled panel",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5103QdDfRuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q",
     "description": "Msi MPG 321CURX QD-OLED is a strong alternative worth comparing directly against the top pick. 03ms gtg response time and 240hz refresh rate. Create the well suited viewing settings for your games.\n\n0, reduced the risk of oled image sticking / burn-in.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Fastest 0.03ms gtg response time and 240hz refresh rate",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jMIiWPojL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV26XVMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV26XVMD",
     "description": "ASUS ROG PG32UCDM 32 Inch 4K 240Hz OLED Gaming Monitor QD-OLED is the premium option here, positioned above the rest on price. 03 ms (gtg) response time for immersive gaming. Highly efficient custom heatsink, advanced airflow design, and graphene film for better heat management to reduce the risk of burn-in.\n\nSet next to msi MAG 322UP QD-OLED E16 32-Inch QD-OLED Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 4K qd-oled display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YRK4ZarCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY2YQ439?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY2YQ439",
     "description": "Samsung 32” Odyssey QD-OLED G8 (G81SF) is a strong alternative worth comparing directly against the top pick. Small details make a big difference. 1 glare free technology makes your screen 54% less glossy than conventional anti-reflection film, keeping it clear of reflections from external light sources.\n\nHeld up against msi MAG 322UP QD-OLED E16 32-Inch QD-OLED Monitor, both cover the basics equally well, what actually separates them is g-sync compatibility syncs the gpu and panel to reduce choppiness, screen lag and image tearing.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience a brighter, more detailed world",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NpxFkWIdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9HY3JH2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9HY3JH2",
     "description": "Msi MAG 321UP QD-OLED 32-inch QD-OLED 3840 x 2160 (UHD) Computer Monitor is the most affordable pick here that still clears the capability floor for this category. 0, reduced the risk of oled burn-in. 1 (4K@165hz) with a full 48 gbps bandwidth.\n\nMsi MAG 322UP QD-OLED E16 32-Inch QD-OLED Monitor covers similar ground, though easily change the position of the monitor for maximum ergonomics is what tips the choice one way or the other.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Care 2.0, reduced the risk of oled burn-in",

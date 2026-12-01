@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41NUEI-nAdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9V811L6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9V811L6",
     "description": "Skylight is an established name in this category, and this 15 inch touchscreen display is built specifically around family scheduling, with a chore chart and rewards system alongside genuine sync to personal calendar accounts. The white frame keeps it looking like a picture frame rather than a gadget on a kitchen counter or home office wall.\n\n6 inch alternatives, and buyers should confirm whether any premium features require an ongoing subscription before purchase. It is a strong fit for households that actively use shared chore and meal-planning tools rather than a simple date display.",
     "specs": [
       "15 inch touchscreen display",
@@ -215,7 +215,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51RBTmIEkTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2QWV91F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2QWV91F",
     "description": "6 inch touchscreen display auto syncs with personal calendar accounts and needs no ongoing subscription, a real cost advantage over calendar hubs that charge a monthly fee for basic sync. It doubles as a digital photo frame when idle and includes built-in chore chart, meal planner, and task and reward tools aimed at shared family or household scheduling.\n\nIt mounts to a wall or sits on a desk, giving some flexibility in placement that a fixed picture-frame style calendar cannot match.\n\nDoubles as a digital photo frame.",
     "specs": [
       "15.6 inch touchscreen display",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31TEKpDho8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM23Z5HY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM23Z5HY",
     "description": "5 inch erasable writing notepad with a small built-in digital clock, date, and indoor temperature readout, not a full-screen calendar hub with a monthly grid view. It is useful as a compact desk memo pad that also shows the time and date at a glance without a separate battery-powered clock taking up space.\n\nIt suits office desks and home entryways where a quick note plus a date reference is all that is needed. It does not sync to any calendar account and has no month view, so buyers expecting a Skylight-style touchscreen calendar should look elsewhere in this guide.\n\nDigital clock, date, and temperature in one small display.",
     "specs": [
       "9.5 inch rechargeable writing notepad",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41o-gDoZxmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C16TZWCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C16TZWCG",
     "description": "5 inch writing notepad, adding a day-of-week readout alongside the digital clock, date, and indoor temperature display. Like its black counterpart, this is an erasable drawing pad with a small digital readout, not a touchscreen calendar with a scrollable month view.\n\nThe lighter finish suits a bright home office or shared desk better than the black version for some buyers. It shares the same core limitation as the rest of the JSJGETYI line: no calendar account sync and no month-at-a-glance display.",
     "specs": [
       "9.5 inch rechargeable writing notepad",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tylq-FSLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJM4CYWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJM4CYWL",
     "description": "6 inch Full HD 1920x1080 IPS touchscreen at the same size class as the pricier Kinstone and Skylight displays, positioned as a wall or desk electronic calendar with meal planner support. The IPS panel should hold color and brightness well from an angle, useful if it sits somewhere the whole household passes by.\n\nThe listing documents fewer named extras than the Kinstone or Skylight lines, so treat it as a straightforward large-screen option rather than a full feature-matched competitor. Confirm current pricing and specific sync capabilities directly on the listing before buying.\n\n6 inch size class as pricier competitors.",
     "specs": [
       "15.6 inch Full HD 1920x1080 IPS screen",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41OqZfNHJtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5ZX9WSW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5ZX9WSW",
     "description": "The newer Skylight Calendar 2 keeps the 15 inch touchscreen and personal calendar account sync of the original but adds a shadowbox-style silver frame with a more finished, gallery-like look on a wall or desk. It carries a higher price than the original 15 inch Skylight, reflecting the refreshed design and any software improvements over the prior generation.\n\nFunctionally it targets the same chore chart and family scheduling use case as the rest of the Skylight lineup, so choose this over the original mainly for the updated look rather than a dramatically different feature set. Confirm current software parity with the original model before paying the premium.",
     "specs": [
       "15 inch touchscreen display",

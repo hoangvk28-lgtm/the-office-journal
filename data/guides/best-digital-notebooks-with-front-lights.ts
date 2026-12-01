@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "Kindle devices have used front-light technology for years across their e-reader lineup, and the Scribe carries this forward with adjustable brightness for low-light note-taking and reading.\n\nFront light confirmed via Kindle's established e-reader technology lineage. On price, it's actually priced above Amazon Kindle Scribe, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "Adjustable front light",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P",
     "description": "Same established front-light technology as the Colorsoft, without color, at a significantly lower price.\n\nOn the other side, No color display.",
     "specs": [
       "Adjustable front light",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "310",
     "imageUrl": "https://m.media-amazon.com/images/I/41BunSeRP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4KXMKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4KXMKF",
     "description": "BOOX's Note Air lineup includes adjustable front lighting with warm/cool tone control on most models, verify the current listing's exact lighting spec before buying if this is a priority.\n\nOn the other side, Verify exact front-light spec on the current listing before purchase.",
     "specs": [
       "Front light with warm/cool adjustment, verify current spec",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "Being direct here: the reMarkable 2 does not have a front light, and needs external lighting in dim rooms. Included as the honest \"no\" case for buyers assuming every premium E Ink device has one.\n\nThe real tradeoff against that pick: No front light, requires external lighting for low-light use.\n\nOn the other side, No front light, requires external lighting for low-light use.",
     "specs": [
       "No front light",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "329",
     "imageUrl": "https://m.media-amazon.com/images/I/41StVO0JWOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP",
     "description": "As an LCD-based color display rather than E Ink, this uses backlighting technology (like a normal tablet) rather than a front light specifically, verify current specs if front-light-style E Ink lighting is important to your use case.\n\nOn the other side, Different lighting technology than a true E Ink front light, verify this matches your expectations.",
     "specs": [
       "LCD backlight, not E Ink front light",

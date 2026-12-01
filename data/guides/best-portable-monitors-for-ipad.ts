@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,090 Amazon ratings",
     "reviews": "13,090 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "The most reviewed pick here, connecting to an M-series iPad's USB-C port for true Stage Manager extension, or to an A-series iPad for basic mirroring only. Remember: even with Stage Manager working, this monitor's screen is not touch-capable, and iPadOS wouldn't route touch to it anyway.\n\n6\" FHD 60Hz Portable Monitor USB-C HDMI IPS HDR for one main reason. 6\" FHD 60Hz Portable Monitor USB-C HDMI IPS HDR, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Mini-HDMI only.",
     "specs": [
       "15.6-inch 1080P IPS",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 11,984 Amazon ratings",
     "reviews": "11,984 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/5130Dsp2DML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "The cheapest pick here, with a Copy/Extended/Second-Screen mode toggle that's useful since it makes clear you're choosing mirroring versus (on M-series iPads) an extended display rather than assuming one automatically. Same touch limitation as every pick in this guide, your iPad remains the only touch surface.\n\n6\" 1080P Computer Monitor Screen Extender w/Cover.\n\nOn the other side, Basic 1080p color accuracy.",
     "specs": [
       "15.6-inch FHD, 60Hz, HDR mode",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31y1n0H2EtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW",
     "description": "Real VESA mounting holes make this the pick for an iPad user who wants a permanent desk setup rather than a travel-only monitor, useful if your iPad mostly docks at one workstation. Stage Manager extension still depends on your iPad having an M-series chip, this monitor doesn't change that requirement.\n\n6\" FHD 60Hz Portable Monitor USB-C HDMI IPS HDR.\n\nOn the other side, No touch support.",
     "specs": [
       "15.6-inch 1080P, 60Hz, 85% SRGB",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,044 Amazon ratings",
     "reviews": "2,044 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51+nqT75sRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH",
     "description": "5 inches, this gives an M-series iPad's Stage Manager the most workspace of any pick here, useful for side-by-side app windows. On a non-M-chip iPad it's still mirror-mode only, the extra screen size doesn't unlock features Apple's chip tier doesn't support.\n\n6 Inch 1080P FHD 60Hz 85% SRGB. The real tradeoff against that pick: Doesn't unlock Stage Manager on non-M-chip iPads.\n\n5\" looks softer than smaller panels.",
     "specs": [
       "18.5-inch FHD, 100Hz, 125% SRGB",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "5K alternative for M-series iPad owners doing detail-heavy work in Stage Manager, with 470 nits of brightness that holds up well outdoors, a useful trait for iPad's mobile use cases. As with every pick here, no touch pass-through, and no Stage Manager extension on non-M-chip iPads.\n\nOn the other side, No touch support.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz, 470 nits",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,185 Amazon ratings",
     "reviews": "5,185 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41GAXbxIzZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TWGBG3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TWGBG3P",
     "description": "This is the only pick here with an OTG port, useful for iPad users who want to plug in a physical mouse or keyboard alongside the external display for a more desktop-like Stage Manager workflow. Full-size HDMI and 75x75mm VESA round it out for a permanent setup.\n\nOn the other side, Modest color accuracy.",
     "specs": [
       "15.6-inch FHD IPS, eye care backlight",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,365 Amazon ratings",
     "reviews": "1,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51hVTfsBxqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D44QFCPQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D44QFCPQ",
     "description": "The cheapest monitor in this guide, a no-frills 1080p panel with dual USB-C and mini-HDMI. Extended Stage Manager still requires an M-series iPad, this budget panel doesn't change that requirement, and there's no touch support here either.\n\nOn the other side, Basic feature set, no OTG or high refresh.",
     "specs": [
       "15.6-inch FHD 1080p, 60Hz",
@@ -398,7 +398,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 82 Amazon ratings",
     "reviews": "82 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414VyKmpPFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXX3416Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXX3416Q",
     "description": "This newer KYY model's built-in kickstand rotates for landscape or portrait mode without unplugging cables, useful for iPad users reading long documents or code in Stage Manager. As with every pick here, it's an M-series-only feature for true extension, and touch never passes through regardless of chip.\n\n6\" FHD IPS USB-C HDMI Portable Monitor.\n\nOn the other side, Portrait mode still needs an M-series iPad for real Stage Manager benefit.",
     "specs": [
       "15.6-inch, rotating kickstand (65° tilt/90° rotation)",

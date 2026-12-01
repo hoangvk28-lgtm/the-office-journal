@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415niX2SKlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074CGPZ8G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074CGPZ8G",
     "description": "Genelec 8030C 5'' Reference Monitor is the top pick in this comparison. 8030c includes a 50 watt high frequency amplifier for 3/4\" tweeter and a 50 watt low frequency amplifier for 5\" woofer. The bass response is enlarged with a rear-facing reflex port and the genelec 7050b active subwoofer can be used separately to monitor a larger range of frequencies.\n\nGenelec 8010a WM3\" 50W Self-Amplified Studio Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "8030c has smart signal detection (iss) technology",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512sd54gygL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JBXJ1MA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JBXJ1MA",
     "description": "Genelec 8010a WM3\" 50W Self-Amplified Studio Monitor is a strong alternative worth comparing directly against the top pick. The new 8010 monitor is the smallest member of the genelec 8000 series.\n\nAgainst Genelec 8030C 5'' Reference Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "New 8010 monitor is the smallest member"
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LIERDJE4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01C5RZWCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01C5RZWCQ",
     "description": "IK Multimedia iLoud Micro Monitor 50 watt Portable Wireless Bluetooth Studio is a strong alternative worth comparing directly against the top pick. Iloud micro monitors are well suited travel companions delivering recording studio-quality sound that your favorite music artists rely on when they’re at home or on the road. Pair your favorite devices wirelessly via bluetooth with iloud micro monitors so you can easily listen to your favorite music on your computer, phone or tablet.\n\nGenelec 8030C 5'' Reference Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Smallest active studio reference monitoring system",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rvSxRiOnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003BQ9XNK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003BQ9XNK",
     "description": "Genelec 8020B 4\" Biamp Monitor is a strong alternative worth comparing directly against the top pick. Genelec 8020b 4\" biamp monitor.\n\nAgainst Genelec 8030C 5'' Reference Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Genelec 8020b 4\" biamp monitor"
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bZnWi1pKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CT13SP6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CT13SP6",
     "description": "Genelec 8330A Smart Studio Monitor is the priciest pick in this lineup. Smart active monitoring (samtm) and glmtm calibration technology. Directivity control waveguide (dcwtm) technology.\n\nHeld up against Genelec 8030C 5'' Reference Monitor, both cover the basics equally well, what actually separates them is intelligent signal sensing (isstm) technology.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Smart active monitoring (samtm) and glmtm calibration",
@@ -346,7 +346,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413HdG+pxqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GP56OYA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GP56OYA",
     "description": "5\" Near Field Studio Monitor (Pair) is a strong alternative worth comparing directly against the top pick. The natural high-frequency response of the 1-inch low-mass, silk-dome transducers (tweeters) provide superior stereo imaging from nearly any listening angle. ¼-inch TRS balanced inputs on the back panel for professional audio devices, unbalanced RCA inputs for consumer electronics, plus a convenient front-panel ⅛-inch TRS stereo aux input for your phone.\n\nWeighing this against Genelec 8030C 5'' Reference Monitor, high- and low-frequency tuning controls allow you to customize your audio output for your ears, room size, and speaker orientation ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Honest",
@@ -374,7 +374,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vk2IqOJ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084Z8X1TK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084Z8X1TK",
     "description": "PreSonus Eris E7 XT 2-Way Active Studio Monitor with EBM Waveguide (Pack of 1) is a strong alternative worth comparing directly against the top pick. 55-inch woven composite low-frequency transducer gives deep lows. 25-inch (32 mm), ultra-low-mass, silk-dome, high-frequency transducer provides smooth highs.\n\nThe gap between this and Genelec 8030C 5'' Reference Monitor isn't in the essentials, it shows up in now comes included with studio one prime and studio magic plug-in suite, over $1000 usd worth of music production software.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "6.55-inch woven composite low-frequency transducer gives deep",
@@ -402,7 +402,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rrqZAomaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BHZLGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BHZLGR",
     "description": "Metal Speaker Wall Mount for Genelec Speaker Mount is the most affordable pick here that still clears the capability floor for this category. Designed for genelec 8010a, 8020d, 8030c, 8320a, 8330a studio monitor. Experience the flexibility of adjustable angles with this speaker bracket for genelec speaker wall mount.\n\nThe speaker wall bracket for genelec speakers comes with 2 fixing screws, providing a safe and secure solution for displaying your precious speakers, which is the main thing that distinguishes this pick from Genelec 8030C 5'' Reference Monitor.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "For genelec speaker",

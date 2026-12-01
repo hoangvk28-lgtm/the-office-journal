@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jGkitNULL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LCPY1TR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LCPY1TR",
     "description": "This 27 inch QHD panel carries the same Calman-verified Delta E under 2 accuracy and 100% SRGB coverage as the smaller 24 inch ASUS ProArt pick in our under $200 guide, but steps up to a larger screen and sharper 2560x1440 resolution while keeping the same 65W USB-C power delivery.\n\nIts 90 degree pivot lets you rotate the panel to portrait orientation for coding or document review, and DisplayPort daisy-chaining supports connecting up to four displays for a larger workstation, both useful features for a desk-bound professional setup rather than the color-neutral USB-C monitors below.\n\nBest for buyers who want factory-calibrated color accuracy on a larger, sharper panel than our under $200 guide's 24 inch option, without stepping up to 4K resolution.",
     "specs": [
       "27\" QHD IPS, Delta E < 2, 100% SRGB, Calman Verified",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BAHZnTXeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1VHY39M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1VHY39M",
     "description": "At the lowest price in this comparison, this 32 inch panel is also the only genuine 4K option here, packing 3840x2160 resolution into a 138 PPI density with 100% DCI-P3 wide color gamut, a real step up in sharpness and color range over the 1440p ASUS ProArt pick above for less money.\n\nIts 65W USB-C connection charges a laptop and carries 4K video simultaneously over one cable, and the 3-side ultra-thin bezel design suits a multi-monitor arrangement, though the listing doesn't claim the same factory Delta E calibration that backs the ASUS ProArt's accuracy claim.\n\nBest for buyers who want genuine 4K resolution and wide color gamut at the lowest price in this comparison, without needing a factory-verified Delta E figure.",
     "specs": [
       "32\" 4K IPS, 138 PPI, 100% DCI-P3 color gamut",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dzkk3+zvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z",
     "description": "This Dell pick pairs a 144Hz refresh rate, faster than either the ASUS ProArt or CUNPU picks above, with integrated dual 3W speakers described as delivering a wider frequency range, a genuine audio upgrade over monitors that rely entirely on your laptop's own speakers or a separate soundbar.\n\nIts 65W USB-C connection plus a pop-out quick-access USB-C and USB-A port makes charging a phone or connecting a flash drive simpler without reaching behind the monitor, and its 4-star TUV certification specifically targets blue light reduction without sacrificing image quality.\n\nBest for buyers who want a faster 144Hz panel with useful built-in speakers and easy-access front ports.",
     "specs": [
       "27\" QHD IPS, 144Hz, 1500:1 contrast, 1ms MPRT",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s7KU+MQCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS2SL7L1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS2SL7L1",
     "description": "LG's 32 inch panel keeps QHD resolution rather than jumping to 4K like the CUNPU pick above, a deliberate tradeoff that pairs a larger screen with less demanding resolution for older or lower-powered laptops that might struggle driving a full 4K display over USB-C.\n\nHDR10 support and up to 99% SRGB color gamut deliver richer visuals than a standard panel, and LG's Switch app lets you split the screen into up to 6 sections for multitasking, a software feature none of the other picks in this comparison mention. Its USB-C power delivery caps at 15W, the lowest in this guide, suitable for charging a phone or tablet but not a laptop.\n\nBest for buyers who want a large 32\" QHD screen with useful multitasking software, and who don't need the monitor to charge their laptop over USB-C.",
     "specs": [
       "32\" QHD IPS, HDR10, up to 99% SRGB",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JWFdkgknL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9QBQ2SN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9QBQ2SN",
     "description": "Library Lantern Mini Bookshelf Lamp is our overall pick in this lineup. Transform your ordinary book collection into an enchanting display. The LED hanging lantern casts a gentle golden aura across your books and wooden shelves.\n\nAELS Solid Wood Bookshelf Lamp with Bulb covers similar ground, though an elegant addition to any bedroom, office, or study is what tips the choice one way or the other.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Vintage library lantern",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KNxxJgBoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZH2DWDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZH2DWDG",
     "description": "AELS Solid Wood Bookshelf Lamp with Bulb is the top-tier pick in this comparison. 3 lb weighted base, this bookend-style bookshelf lamp keeps books securely in place while providing soft ambient lighting. Crafted from premium solid wood with a linen shade, this cordless USB-C rechargeable lamp requires no outlets, allowing flexible placement anywhere in your home.\n\nSide by side with Library Lantern Mini Bookshelf Lamp, the real difference worth noting is tap to turn on/off and hold to smoothly adjust brightness from 5% to 100%.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookend lamp design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B33WkBoVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HF14GWLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HF14GWLD",
     "description": "YEEUTIUL 3 PCS Library Lantern Mini Bookshelf Lamp is a strong alternative worth comparing directly against the top pick. The bookshelf light's slim design allows it to easily slide between two books without adjustment. The well suited combination of bookend and mini lantern.\n\nLibrary Lantern Mini Bookshelf Lamp is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Small, exquisite, and eye-catching",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ghmapNKiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FYPPFZ73?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FYPPFZ73",
     "description": "FUNTAPHANTA Rechargeable Bookshelf Lamp Gold Vintage Touch Control Dimmable is a strong alternative worth comparing directly against the top pick. Soft warm colored lighting paired with linen lampshades, combining decoration and practicality.\n\nLibrary Lantern Mini Bookshelf Lamp lands in a similar spot overall, but the deciding factor between the two is the book lamp's retro style fits any shelf or cabinet.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Decorative bookshelf lamps",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z7izNoaML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7Q45X68?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7Q45X68",
     "description": "FUNTAPHANTA Rechargeable Bookshelf Lamp Vintage Book Touch Control Dimmable is a strong alternative worth comparing directly against the top pick. Handmade from retro book with a linen shade, this lamp packs a rechargeable punch via USB-C.\n\nWeighing this against Library Lantern Mini Bookshelf Lamp, the book lamp's retro style fits any shelf or cabinet ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Decorative bookshelf lamps",

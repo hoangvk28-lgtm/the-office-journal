@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41otloNJCyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCSHSSFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCSHSSFF",
     "description": "NEEWER Basic 5\" Ring Light for Video Conference Lighting is our overall pick in this lineup. These products offer basic functions and designs that meet the essential needs of most customers, while avoiding the high costs associated with over-design and the use of premium materials. 5m, 3000k-6000k color temperature, cri>97.\n\nFoneso Desk Lamp Clip on Light covers similar ground, though the LED ring light with the clip (not recommended used on smartphones) offers 170° tilt is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Neewer basics series",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cxfAIVEjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RNQVZMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RNQVZMD",
     "description": "Foneso Desk Lamp Clip on Light is a strong alternative worth comparing directly against the top pick. 30 Brightness choices: the LED clip light has 3 colours temperature: warm light (3000k), warm white light (4500k) and cool white light (6500k). Foneso eye-caring kids reading light made of high quality 48 LED lamp beads offer non-ghosting/no flickering/non-dizzy/no shadow light, the ring lamp won't make eyes fatigued even staying in the light for a long time.\n\nSet next to NEEWER Basic 5\" Ring Light for Video Conference Lighting, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "30 Brightness choices: the LED clip light has 3 colours temperature: warm light (3000k)",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P6ZIeAUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLPR9ZBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLPR9ZBK",
     "description": "Anautin Ring Light for Video Conference Lighting, 360°Adjustable, Portable LED is a strong alternative worth comparing directly against the top pick. 98in) thick, well suited to laptops and desktop monitors. The light for video recording easily rotate 360° sideways and tilt 170° up/down to adjust the lighting angle.\n\nSet next to NEEWER Basic 5\" Ring Light for Video Conference Lighting, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Ring light for computer can attach smoothly to screens 2.5cm (0.98in) thick",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51taeRRFx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648",
     "description": "Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference is a strong alternative worth comparing directly against the top pick. 2025New upgraded ring light, using a new design concept. The evershop small ring light features a USB-powered design, excluding batteries, and can be used with PC/laptop/mobile power/charging plug, making it plug and play.\n\nSet next to NEEWER Basic 5\" Ring Light for Video Conference Lighting, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "New adjustable multifunctional stand",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A4zdsn9bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV",
     "description": "Video Conference Lighting Kit is a strong alternative worth comparing directly against the top pick. Acmezing video conference light has 5 color temperature: warm warm, warm white, natural white, daylight, cold white, adjustable range is 3200k to 6500k. The zoom light adopts ring design to produce a soft, pleasing light that helps to smooth shadows and hide skin imperfections.\n\nHeld up against NEEWER Basic 5\" Ring Light for Video Conference Lighting, both cover the basics equally well, what actually separates them is the USB charging cable brings us more power options.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Acmezing video conference light has 5 color temperature: warm warm",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mA3DSv3vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZM9C9HM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZM9C9HM",
     "description": "Ring Light for Computer Video Conference is a strong alternative worth comparing directly against the top pick. More sufficient brightness and more suitable color temperature: our video conferencing lights come in 3 color temperatures (cool/warm/natural), covering 3200k-6800k, with 5 brightness adjustment levels. This circular light features a 6-inch circular design, and its impressive curved design sets it apart from other flat lampshades.\n\nAgainst NEEWER Basic 5\" Ring Light for Video Conference Lighting, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "More sufficient brightness and more suitable color temperature",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tPr8wi2oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLNFNCQ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLNFNCQ5",
     "description": "GARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp is a low-cost pick that doesn't skip the essentials. 2-inch extended LED desk lamp that lights your entire setup. No need to occupy your socket, this small lamp for desk with a long 50-inch USB power cord can be easily powered up from your computer, desktop, laptop, power bank, wall adapter, and more.\n\nSet next to NEEWER Basic 5\" Ring Light for Video Conference Lighting, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Extra-wide illumination for full desk coverage",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hLOYHG5nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JPCSDMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JPCSDMP",
     "description": "Weilisi 10\" Ring Light with Stand 72'' Tall & Phone Holder, 38 Color Modes is a strong alternative worth comparing directly against the top pick. New RGB dynamic modes and 3 normal colors: selfie ring light has warm light, white light, daylight, red, yellow, green, sky blue, blue, purple, RGB light provide 39 dynamic, breathing and illusory color mode. Our light ring features exclusive stepless speed regulation and dimming.\n\nThis tripod for the ring light reaches a maximum height of 62\" and an overall height of up to 72\", which is the main thing that distinguishes this pick from NEEWER Basic 5\" Ring Light for Video Conference Lighting.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "New RGB dynamic modes and 3 normal colors",

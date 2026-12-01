@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MkVghLR1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000J07CXY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000J07CXY",
     "description": "Bostitch Office InPower Spring-Powered Premium Desktop Stapler is the strongest all-around choice here. One-finger stapling by paperpro requires 80% less force. Easily staples up to 28 sheets.\n\nSide by side with PaperPro(R) Prodigy(R) Stapler, the real difference worth noting is no-jam technology for smooth, hassle-free stapling.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "One-finger stapling by paperpro requires 80% less force",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BpG2lcjFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000GGY9LY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000GGY9LY",
     "description": "PaperPro(R) Prodigy(R) Stapler is a strong alternative worth comparing directly against the top pick. Achieve effortless stapling with just one finger, streamlining your tasks. Made from 70% post-consumer recycled plastic, it's a green choice for your workspace.\n\nHeld up against Bostitch Office InPower Spring-Powered Premium Desktop Stapler, both cover the basics equally well, what actually separates them is the long-lasting die-cast metal body not only looks great but also stands the test of time.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Achieve effortless stapling with just one finger",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-zz-q6TFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0009VGD24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0009VGD24",
     "description": "Bostitch Office Executive 3 in 1 Stapler is a strong alternative worth comparing directly against the top pick. The long-lasting body not only looks great but also stands the test of time. Easily staple up to 25 sheets, making your daily tasks a breeze.\n\nBostitch Office InPower Spring-Powered Premium Desktop Stapler is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Achieve effortless stapling with just one finger",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417wZ1quG7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003VNH8OO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003VNH8OO",
     "description": "Business Source Vertical Desktop Stapler is a low-cost pick that doesn't skip the essentials. Ergonomic stand-up design uses less desk space than conventional desktop staplers. Rotating anvil allows stapling and pinning.\n\nHeld up against Bostitch Office InPower Spring-Powered Premium Desktop Stapler, both cover the basics equally well, what actually separates them is loads a full strip of standard staples.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Ergonomic stand-up design uses less desk space than conventional desktop staplers",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3107s5tNLvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTP1S9DY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTP1S9DY",
     "description": "Amazon Basics Electric Automatic Stapler for Desk is a strong alternative worth comparing directly against the top pick. 25-Sheet capacity electric stapler with automatic stapling when paper is detected; jam-free technology ensures reliable desk performance. Operates on 4 aa batteries or ac power adapter (both included) for flexible desk use anywhere.\n\nStapling depth can be adjusted for precise placement to accommodate various project needs, which is the main thing that distinguishes this pick from Bostitch Office InPower Spring-Powered Premium Desktop Stapler.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Automatic stapling",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310fDrPqgJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B017S78BTY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B017S78BTY",
     "description": "Eco Electronix Black Electric Stapler Pro is the premium option here, positioned above the rest on price. Simply enter up to 30 sheets of paper into the stapler. Powered by either ac adapter or 6 aa batteries.\n\n, a detail worth checking closely before choosing between this and Bostitch Office InPower Spring-Powered Premium Desktop Stapler.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "High sheet capacity",

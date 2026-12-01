@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HmFZOSoML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9HRSR11?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9HRSR11",
     "description": "Gaoye Blue Light Blocking Glasses is the strongest all-around choice here. Our blue light glasses for women boast uv400 protection, blocking harmful blue rays from computer screens. Our blue light glasses are engineered to reduce blurry vision or strain caused by prolonged screen time.\n\nLivho High Tech Blue Light Blocking Gaming Glasses is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Blue light blocking glasses",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LExKLET8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9HSRZJ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9HSRZJ1",
     "description": "Livho High Tech Blue Light Blocking Gaming Glasses is a strong alternative worth comparing directly against the top pick. Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses, designed to reduce eye strain and protect against harmful uv rays. Enhance your visual clarity and reduce eye fatigue with these transparent blue-light glasses, featuring a chic women's eyewear frame for added style and functionality.\n\nGaoye Blue Light Blocking Glasses is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MrGYZecbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W781XWF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W781XWF",
     "description": "Livho High Tech Blue Light Glasses is a strong alternative worth comparing directly against the top pick. Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses, designed to reduce eye strain and protect against harmful uv rays. Enhance your visual clarity and reduce eye fatigue with these transparent blue-light glasses, featuring a chic women's eyewear frame for added style and functionality.\n\nSet next to Gaoye Blue Light Blocking Glasses, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZlJSVX4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RGHSMGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RGHSMGF",
     "description": "ANYLUV Blue Light Blocking Glasses Men Computer Gaming Glasses Lightweight is a strong alternative worth comparing directly against the top pick. 45% - Anyluv blue light glasses protects your eyes by filtering out most of harmful high energy blue light rays while letting through the less harmful portion of the blue light spectrum. Low color distortion lens- unlike other bluelight glasses mens on the market with heavily tinted lens.\n\nGaoye Blue Light Blocking Glasses is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Overal blue block rate",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311SupF-McL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077QDGWX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077QDGWX8",
     "description": "Horus X • Blue Light Glasses Men Women is the priciest pick in this lineup. Reduce eye strain & improve sleep with blue light blocking glasses our blue light blocking glasses help reduce harmful blue light emitted by digital screens. Ultra-light comfort engineered as professional-grade blue light glasses, these computer glasses combine anti-reflective lenses, uv400 protection, and an ultra-light 27 g polycarbonate frame.\n\nAgainst Gaoye Blue Light Blocking Glasses, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Reduce eye strain & improve sleep with blue light",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519MDafPq+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9HVWQD3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9HVWQD3",
     "description": "Gaming Glasses • Blue Light Blocking Computer Screen Glasses is a strong alternative worth comparing directly against the top pick. Enjoy long gaming sessions with blue light blocking gamer glasses designed for comfortable screen viewing. Whether you are gaming, working, streaming, or scrolling, these computer glasses are made for everyday screen use.\n\nSet next to Gaoye Blue Light Blocking Glasses, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Enhanced screen comfort",

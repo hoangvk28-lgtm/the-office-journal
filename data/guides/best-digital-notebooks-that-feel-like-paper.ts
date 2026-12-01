@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P",
     "description": "Kindle Scribe combines the textured E Ink display with Amazon's e-reader ecosystem, so it's the pick for anyone who wants to read books and annotate PDFs on the same device they take notes on. It undercuts the comparable reMarkable Paper Pure at the same price point while adding e-book library access reMarkable doesn't have. Doubles as a full Kindle e-reader, not just a notebook. On value, it's actually priced above reMarkable Paper Pure with Marker, which is worth weighing if cost is your deciding factor between the two. On the other side, Verify current pen bundle on the live listing before ordering.",
     "specs": [
       "16GB storage",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "18",
     "imageUrl": "https://m.media-amazon.com/images/I/31KAykcDD+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVKBLJK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVKBLJK2",
     "description": "ReMarkable built its whole product line around the paper-feel promise and doesn't sell e-books or run distracting apps, which keeps the device singularly focused on writing and reading documents. On the other side, Some features require a paid reMarkable Connect subscription.",
     "specs": [
       "Marker stylus included",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "4 rating, which matters when you're evaluating a claim as subjective as \"feels like paper\", this is the model most buyers have actually tested against their expectations.\n\nOn the other side, Some advanced features are behind a subscription.",
     "specs": [
       "Marker Plus stylus included",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "310",
     "imageUrl": "https://m.media-amazon.com/images/I/41BunSeRP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4KXMKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4KXMKF",
     "description": "This is the only color E Ink display in this comparison, the reMarkable and base Kindle Scribe are monochrome. Color E Ink still has visibly lower saturation and contrast than an LCD, which is a real tradeoff to understand before paying the premium, but it's the honest option if color matters for your notes or PDFs.\n\nThe real tradeoff against that pick: Color E Ink has noticeably less vibrant color than an LCD screen.\n\nOn the other side, Android app support adds complexity most single-purpose notebooks don't have.",
     "specs": [
       "6GB RAM / 64GB storage",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "540",
     "imageUrl": "https://m.media-amazon.com/images/I/41yKUd9lhbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGBDR2PM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGBDR2PM",
     "description": ", this is nearly double the price of the base reMarkable 2, bundling color display, the upgraded Marker Plus stylus, and a physical folio. It's the flagship of the lineup, but the price jump is real and buyers should confirm the color and larger screen actually matter to them before paying the premium over the reMarkable 2. On the other side, Rating is slightly lower than the established reMarkable 2, worth weighing against the price premium.",
     "specs": [
       "Color display",

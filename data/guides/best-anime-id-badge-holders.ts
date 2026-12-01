@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DtG8pBSUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8MG9S2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8MG9S2X",
     "description": "Lebrocoli Funny Fun IDK Badge Holder Retractable Reel is the top pick in this comparison.\n\nSet next to BKBKAAK Japanese Art Badge Holder with Lanyard, Heavy Duty Retractable Reel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Unique design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oGEQnV-wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXVY1HD3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXVY1HD3",
     "description": "BKBKAAK Japanese Art Badge Holder with Lanyard, Heavy Duty Retractable Reel is a strong alternative worth comparing directly against the top pick. Stand out with our vibrant japanese - style badge holder, featuring a playful red sun and iconic mount fuji design. 7 inches), 1 pcs lanyard (19 inches), and 1 pcs retractable badge holder, the kit meets all the needs of work and everyday life.\n\nWeighing this against Lebrocoli Funny Fun IDK Badge Holder Retractable Reel, more than just a tool, it’s a mood-boosting gift! Ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Cool & funny design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BiSd-t6tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWCGKXML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWCGKXML",
     "description": "Babymiu Cool Anime JJK Lanyard with ID Badge Holder(2 Pack) is a strong alternative worth comparing directly against the top pick. 2X lanyard, 2x badge holder.\n\nThe cute id holder is made of ABS hard plastic, which is resistant, strong, lightweight, which is the main thing that distinguishes this pick from Lebrocoli Funny Fun IDK Badge Holder Retractable Reel.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "2X lanyard, 2x badge holder",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VM0cZVCkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT44DPXT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT44DPXT",
     "description": "Babymiu Anime Hero Lanyard with ID Holder(2 Pack) for Key String Wallet is a strong alternative worth comparing directly against the top pick. 2X lanyard, 2x badge holder.\n\nWeighing this against Lebrocoli Funny Fun IDK Badge Holder Retractable Reel, the cute id holder is made of ABS hard plastic, which is resistant, strong, lightweight ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "2X lanyard, 2x badge holder",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511tdICSLOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ2WKZKH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ2WKZKH",
     "description": "Gctriki Dumpster on Fire Lanyards for ID Badges is a strong alternative worth comparing directly against the top pick. Wear around your neck for close scans.\n\n2\") extends 24\" for effortless id swiping.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Funny dumpster on fire design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514TllsGFfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZJCDTM5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZJCDTM5",
     "description": "Funny Japanese Cat ID Badge Holder with Lanyard Retractable Badge Reel is a strong alternative worth comparing directly against the top pick. 3inches length)+ 1pcs badge reel (about 28inches length). The lanyard is made of polyester material, which is soft and durable.\n\nLebrocoli Funny Fun IDK Badge Holder Retractable Reel covers similar ground, though the retractable badge reel is made of high-quality ABS and metal is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "1Pcs detachable lanyard (about 22.5inches length)+ 1pcs id holder",

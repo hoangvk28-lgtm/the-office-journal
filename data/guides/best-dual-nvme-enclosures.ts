@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BKB-qF-pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6NDWK32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6NDWK32",
     "description": "2 NVMe bays that can each connect via their own data cable to run as two separate drives, no power adapter required, up to 2x4TB total. Aluminum alloy striped-rib design with two separate heat sinks and thermal pads per bay.\n\n2 Gen2 (10Gbps) with UASP/TRIM. Works beyond PCs too, including smart TVs, PS3/PS4/Xbox, and OTG-capable phones.\n\n2 Docking Station for one main reason. Two independent SSD bays run as separate drives, not RAID-locked. 2 Docking Station, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No RAID mode, independent drives only.",
     "specs": [
       "Dual independent bays, 10Gbps USB 3.2 Gen2",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Z7e4HyVEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4N5PM2F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4N5PM2F",
     "description": "2 NVMe bays, aluminum alloy fin design with two heat sinks and silicone thermal pads, tool-free rubber-plug installation, up to 2x4TB total capacity.\n\nShips with only one cable in the box (noted explicitly by ORICO), so budget for a second cable if you want to use both bays simultaneously with two separate hosts. 2 Gen2 interface and broad device compatibility.\n\nOn the other side, 10Gbps shared interface caps aggregate throughput.",
     "specs": [
       "Dual independent bays, 10Gbps USB 3.2 Gen2",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JaUZxyWLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRRK4NS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRRK4NS5",
     "description": "Military-grade toughness tested to MIL-STD-810H and IP68 water/dust resistance, with a protective silicone-rubber exterior. 2 Gen 2x2 at up to 20Gbps.\n\nThe Q-Latch mechanism enables screw-free SSD swaps, and the aluminum chassis plus thermal pad dissipate heat to prevent performance drops. Backed by a 1-year ASUS warranty, positioned for buyers who need genuine drop and dust resistance, not just a bare enclosure.\n\nOn the other side, 1-year warranty is shorter than OWC's or Satechi's 2-3 year coverage.",
     "specs": [
       "20Gbps USB-C 3.2 Gen 2x2",

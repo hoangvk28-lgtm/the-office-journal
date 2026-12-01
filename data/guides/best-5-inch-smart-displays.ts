@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31qOIWagKNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09B2SBHQK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09B2SBHQK",
     "description": "5 inches this is the smallest and most desk-appropriate Echo Show in this guide, small enough to sit beside a keyboard without blocking a monitor. It carries a basic camera suitable for casual video calls, plus improved bass and clearer sound over earlier Show 5 generations.\n\nIts small screen limits how much information fits at a glance compared to the 10 or 15 inch models, so treat it as a bedside or compact desk clock-and-notifications display rather than a full home organization hub. The low price makes it an easy add-on even for a secondary desk.",
     "specs": [
       "Approximately 5.5 inch display",

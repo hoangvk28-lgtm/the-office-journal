@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZGiX6S8PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5XYNLNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5XYNLNC",
     "description": "Baseus Picogo AM52 MagSafe Power Bank is the strongest all-around choice here. 2 wireless fast charging, but also features a 45w high-power USB-C output port.\n\nSet next to Baseus Laptop Portable Charger 100W 20000mAh, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Powered by official qi2.2 certification",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4134h1XpaKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK8V9LSV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK8V9LSV",
     "description": "Baseus Laptop Portable Charger 100W 20000mAh is a strong alternative worth comparing directly against the top pick. Designed for business travelers, this flat & compact portable charger power bank fits easily in your laptop bag or briefcase without bulk. This laptop power bank charges a macbook pro to 50% in 30 minutes with 100w USB-C pd.\n\nBaseus Picogo AM52 MagSafe Power Bank covers similar ground, though stay powered anywhere with this TSA-approved power bank is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Slim & travel-friendly design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mXQ5MNFkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXZHFNV6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXZHFNV6",
     "description": "Baseus 25000mAh Power Bank is the premium option here, positioned above the rest on price. 0 technology, this power bank delivers a massive 145w total output. 25wh, under the 100wh airline limit).\n\nSet next to Baseus Picogo AM52 MagSafe Power Bank, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "145W ultra-fast laptop charging: harnessing pd 3.1 & qc 3.0",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RMjbjZRqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYJY2MKS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYJY2MKS",
     "description": "Baseus Picogo Power Bank is a strong alternative worth comparing directly against the top pick. 8oz design, lighter than your iphone. With 5000mAh of reliable capacity, our magsafe battery pack can charge your iphone 16 to 55% in just 30 minutes via the 20w USB-C port, provides extra power when you need it most, eliminating the anxiety of low battery.\n\nBaseus Picogo AM52 MagSafe Power Bank lands in a similar spot overall, but the deciding factor between the two is baseus hold 2,100+ global patents and won 170+ industrial design awards.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Baseus magsafe portable charger with a razor-thin 0.3in profile and a feather-light 3.8oz design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ONMo8yLgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFYPVPRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFYPVPRT",
     "description": "Baseus Portable Charger is the best-value option in this roundup, priced lowest without a real capability gap. 5w power delivery fast charging, power your I phone 16 to 57% in just 30min. 7 inches, this compact portable phone charger slips effortlessly into your backpack, clutch purse, or gym bag without bulging.\n\nBaseus Picogo AM52 MagSafe Power Bank lands in a similar spot overall, but the deciding factor between the two is ever been in a group where everyone’s phone is dying?.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Charge fast anywhere",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WYstsSnPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGH5YC94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGH5YC94",
     "description": "Baseus 100W Power Bank 20000mAh is a strong alternative worth comparing directly against the top pick. 1⃣ 100W pd fast charging: the laptop power bank can fast charge your phone and laptop with a speed up to 100w. 2⃣ Built-in dual USB-C cables: forget tangled cords or missing cables!\n\nHeld up against Baseus Picogo AM52 MagSafe Power Bank, both cover the basics equally well, what actually separates them is 3⃣ High capacity multi-port charging: power that lasts, without the bulk.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "1⃣ 100W pd fast charging: the laptop power bank",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WJmQAsVdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GG8VDSR7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GG8VDSR7",
     "description": "Baseus PicoGo AC22 Mini Power Bank is a strong alternative worth comparing directly against the top pick. Featuring advanced stacking technology and high-density battery cells, this mini power bank is as compact as an earbuds case, 45% smaller than standard 10,000mAh portable chargers. Power your new iphone 17 pro to 50% in just 20 minutes, or charge the samsung galaxy s25 ultra in 27 minutes with this 45w mini portable charger.\n\nBaseus Picogo AM52 MagSafe Power Bank is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Advanced stacking technology and high-density battery cells, this mini",

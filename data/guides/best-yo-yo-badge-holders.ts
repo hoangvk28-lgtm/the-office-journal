@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rqog01c0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPM3B3P1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPM3B3P1",
     "description": "LIUGX Retractable Badge Holder with Belt Clip is our overall pick in this lineup. Unique design - our two-piece set consists of retractable keychain and badge holder and the main material is ABS, with the liugx's signature armour frame design, making the product durable and cool. Well suited match - the innovative addition of a carbon fiber texture, combined with the armour frame design, makes the badge set both practical and stylish.\n\nRetractable ID Badge Holder Reel: Clear Card Case with Belt Clip lands in a similar spot overall, but the deciding factor between the two is 4 Card slots - the patented internal metal spring system securely holds 1-4 standard size cards.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Unique design - our two-piece set consists of retractable",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fsmtHrFuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS6FKDLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS6FKDLK",
     "description": "Retractable ID Badge Holder Reel: Clear Card Case with Belt Clip is a strong alternative worth comparing directly against the top pick. Heavy-duty metal reel paired with a uhmwpe fiber cord withstands 100,000+ pulls, delivering 3x the toughness of standard reels. Features a smooth 24\" retractable tether with a stainless steel key ring.\n\nThis sturdy metal clip stays firmly attached to belts, pockets, or backpacks, which is the main thing that distinguishes this pick from LIUGX Retractable Badge Holder with Belt Clip.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Built tough for heavy-duty use",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hRLHHi3CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJGRLG7B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJGRLG7B",
     "description": "3 Set Heavy Duty Badge Holder with Retractable Reel, ID Badge Holder Key Card is a strong alternative worth comparing directly against the top pick. The retractable badge reel is made of ultra-high molecular weight polyethylene fiber thread, 5 times stronger than ordinary badge reel nylon thread, you can extend it up to 30 inches (75 cm).\n\nLIUGX Retractable Badge Holder with Belt Clip is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Beautifully designed badge holder",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zla0-F9hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKZPXHYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKZPXHYR",
     "description": "LIUGX Retractable Badge Holders with Keychain is a strong alternative worth comparing directly against the top pick. Unique design - our two-piece set consists of retractable keychain and badge holder and the main material is ABS, with the liugx's signature armour frame design, making the product durable and cool. Well suited match - the innovative addition of a carbon fiber texture, combined with the armour frame design, makes the badge set both practical and stylish.\n\n4 Card slots - the patented internal metal spring system securely holds 1-4 standard size cards, a detail worth checking closely before choosing between this and LIUGX Retractable Badge Holder with Belt Clip.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Unique design - our two-piece set consists of retractable",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vEpv6wmYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XCN58K8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XCN58K8",
     "description": "QREEL - 2 Pack - Retractable ID Name Badge Holder Reels with Swivel Alligator is a strong alternative worth comparing directly against the top pick. Outfit the whole team with the most versatile extendable badge holders - featuring 360 degree spinning alligator pinch clip on back. Reduces friction when pulled up, down, or to the side - easily clip to a variety of spots, belt, pocket, scrubs neckline, waistline or on your current lanyard.\n\n2cm), middle circle inside 4/5\" (2cm), cord length 24\" (60cm).\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "High quality bulk pack",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PdmRPZLkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CKF4LD9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CKF4LD9",
     "description": "KTRIO ID Badge Holder with Retractable Reel is a strong alternative worth comparing directly against the top pick. Reinforced construction with thickened snap hooks and reinforced back clip reels, allowing the badge holder to stay securely attached to collars, belts, or pockets. 5 oz or 7 keys safely.\n\nLIUGX Retractable Badge Holder with Belt Clip is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Upgraded design",

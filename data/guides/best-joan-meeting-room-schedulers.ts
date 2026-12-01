@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21CckbbzDhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WXFDDKQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WXFDDKQ",
     "description": "Joan 6 Pro Gray: Seamless Calendar Integration is our overall pick in this lineup. Pro, an e-paper conference room booking display, seamlessly syncs with your company calendar (workspace, exchange, office 365, and icalendar). No need for complicated installations!\n\nSet next to Poe Wallmount for Joan 6 Pro, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Seamless meeting room management",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Az3rlenAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G27SZXJ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G27SZXJ1",
     "description": "Poe Wallmount for Joan 6 Pro is the best-value option in this roundup, priced lowest without a real capability gap.\n\nJoan 6 Pro Gray: Seamless Calendar Integration is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "See full specifications on the product listing"
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416cucxqHfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HFLMLY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HFLMLY1",
     "description": "Visionect Joan Premium 13-inch Meeting Room Display is the premium option here, positioned above the rest on price.\n\nJoan 6 Pro Gray: Seamless Calendar Integration is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "13-Inch non-touch screen",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11Qc3JFAbcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HFKR9CT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HFKR9CT",
     "description": "Visionect Joan Secure Wall Mount 13-inch Compatible with Premium is a strong alternative worth comparing directly against the top pick. Compatible with joan premium, joan board and joan classroom. Seamless installation, with a locking bracket that fixes joan into place and prevents unauthorized removal.\n\nSet next to Joan 6 Pro Gray: Seamless Calendar Integration, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Compatible with joan premium, joan board and joan classroom",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21TiGdSyJ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C8MYBK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C8MYBK2",
     "description": "Joan Meeting Room Scheduler Mounts is a strong alternative worth comparing directly against the top pick.\n\nSet next to Joan 6 Pro Gray: Seamless Calendar Integration, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "See full specifications on the product listing"
@@ -346,7 +346,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rAjinFZNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WXVWHZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WXVWHZ3",
     "description": "Joan 6 Pro Black: Wireless Meeting Room Scheduler: 6 Inch Tablet E Ink Carta is a strong alternative worth comparing directly against the top pick. Pro, an e-paper conference room booking display, seamlessly syncs with your company calendar (workspace, exchange, office 365, and icalendar). No need for complicated installations!\n\nJoan 6 Pro Gray: Seamless Calendar Integration is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Seamless meeting room management",
@@ -374,7 +374,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31noVhAe0YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G27LTSYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G27LTSYY",
     "description": "Joan 13 Pro Multifunctional Room Scheduling E-Ink Display (Graphite Black) is a strong alternative worth comparing directly against the top pick.\n\nAgainst Joan 6 Pro Gray: Seamless Calendar Integration, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "See full specifications on the product listing"

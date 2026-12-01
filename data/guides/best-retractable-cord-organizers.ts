@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417v9tlBlUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGV3Z387?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGV3Z387",
     "description": "Copkim 9 Pcs Winder Retractable Charging Cord Winder is the top pick in this comparison. Only need 3 easy steps to complete the operation, firstly clip the wire into the cord winder, then put the lid back on, rotate the middle notch, finally adjust the length you need. 67 inch plastic box, this charger cord organizer is very light, very suitable for home, office and travel use.\n\nSet next to 6 Pieces Retractable Cable Management Charging Organizer Phone Cord Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Wide usage",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aVXlATlGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MZ5WXL7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MZ5WXL7",
     "description": "6 Pieces Retractable Cable Management Charging Organizer Phone Cord Holder is a strong alternative worth comparing directly against the top pick. You just need to insert the middle part of the data cable into the box, then close the lid, rotate the groove in the middle of the product, and send the data cable at both ends to the position.\n\nAgainst Copkim 9 Pcs Winder Retractable Charging Cord Winder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Convenient to carry or store",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iX6VeiC+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL",
     "description": "Oligei 25 Pcs Silicone Cable Ties is a strong alternative worth comparing directly against the top pick. Our silicone cable ties are made of high-quality silicone material with high elasticity, abrasion resistance and reusable properties. 55 inches wide, compact and easy to carry, use them anytime and anywhere.\n\nSet next to Copkim 9 Pcs Winder Retractable Charging Cord Winder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "High elastic silicone",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yrZWiIoYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08596XGMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08596XGMW",
     "description": "Multi USB Charger Cable 4A is a strong alternative worth comparing directly against the top pick. Charge any of your devices with the 4 in 1 retractable charging cable, built-in dual phone connectors, USB-C and micro-USB connectors (note: only ios-connector support for data transfer and apple carplay ). 0a (total, not each end), charge faster than most 4 in 1 cables and work better for tablets and pad charge devices.\n\n2 meters is optimal to use in home, office, car, traveling & more.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "One for all",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOzWw76ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61",
     "description": "Nettbe 60 PCS 6 Inches Reusable Cable Ties is the best-value option in this roundup, priced lowest without a real capability gap. Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times. This cable organizer can be use in wrap all of loose cords.\n\nCopkim 9 Pcs Winder Retractable Charging Cord Winder covers similar ground, though easily used and removed or adjust the cable ties when you need is what tips the choice one way or the other.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411qnShl-aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP4JMT71?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP4JMT71",
     "description": "Lamicall 6 Pack Rotatable Cord Organizer is the priciest pick in this lineup. Tired of cables getting stuck or popping out with traditional clips? Our cord holder clips are equipped with a spring open-close mechanism that combines a 60° rotation shaft and a thoughtfully angled opening.\n\nWeighing this against Copkim 9 Pcs Winder Retractable Charging Cord Winder, tired of sticky mess and damaged surface from ordinary adhesive? Ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Tired of cables getting stuck or popping out with traditional clips",

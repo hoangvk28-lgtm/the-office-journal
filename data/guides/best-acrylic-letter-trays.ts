@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419+0GDCpnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6H8LBSK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6H8LBSK",
     "description": "2 Pack- Stackable Paper Letter Tray is the strongest all-around choice here. Contains 2pcs 1 tier tray, stake any layer together in a second, great for holding letter/a4 size paper, folders, stationary, desk accessories tray. Crystal-like transparent material, high-end atmosphere, showing corporate style, transparent tray allows you to quickly find stored items, very delicate and beautiful.\n\nAZFUNN Acrylic Paper Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Acrylic countertop organizers tray",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311TZC9CNsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBT5CS3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBT5CS3C",
     "description": "AZFUNN Acrylic Paper Tray is a strong alternative worth comparing directly against the top pick. This paper tray organizer features sleek lines and pure color tones, bright and elegant colors, giving a sense of tranquility and sophistication, with smooth edges and no sharp or rough edges. Supports stacking multiple trays together to save space and keep things organized.\n\nSet next to 2 Pack- Stackable Paper Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Durable sturdy strong plastic",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BYnXKSzLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08V8N9T1P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08V8N9T1P",
     "description": "MaxGear Acrylic Letter Tray is a strong alternative worth comparing directly against the top pick. Crafted from thick, crystal-clear acrylic, this letter tray offers superior durability and a sleek, modern look. 1 inches, this tray offers ample space for a4/letter-size documents, folders, and magazines.\n\n2 Pack- Stackable Paper Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Crafted from thick",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51q7ROwGXgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFQX4397?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFQX4397",
     "description": "AfoCrei 4 Tier Stackable Acrylic Paper Organizer Letter Tray for Desk is a strong alternative worth comparing directly against the top pick. Stackable letter tray organizer features four spacious tiers to sort and store papers, files, and documents efficiently. Transparent material allows you to quickly identify and access your documents without removing items from each tray.\n\nAgainst 2 Pack- Stackable Paper Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "4-Tier design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xX4zpFB9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7X3QLC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7X3QLC1",
     "description": "Acrylic Desk Organizer is a strong alternative worth comparing directly against the top pick. The paper file organizer is crafted from one whole thick transparent acrylic board.\n\nThis acrylic desktop tray organizer requires no complicated assembly, a detail worth checking closely before choosing between this and 2 Pack- Stackable Paper Letter Tray.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Product detail",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41meJGf9M5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ436QL9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ436QL9",
     "description": "SANRUI 4 Tier Clear Desk Paper Letter Organizer Trays is a strong alternative worth comparing directly against the top pick. Contains 2pcs 1 tier vertical tray, stake any layer together in a second, great for holding letter/a4 size paper, folders, stationary, desk accessories tray. Crystal-like transparent material, high-end atmosphere, showing corporate style, transparent tray allows you to quickly find stored items, very delicate and beautiful.\n\n2 Pack- Stackable Paper Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Acrylic countertop organizers tray",

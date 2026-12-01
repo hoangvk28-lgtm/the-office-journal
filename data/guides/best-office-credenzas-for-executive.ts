@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cqkZKhvuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ",
     "description": "18 inch thick top rated to 300 lbs is what separates this from a typical laminate file cabinet, since that load figure is enough to safely carry a printer, an aquarium, or a flat-screen TV up to 73 inches. 5 inch deep top gives real working room for printers and media gear rather than just decorative space.\n\nBoth full-extension drawers glide on silent rails and accept Letter, Legal, and A4 files without needing a separate insert, and the bottom drawer locks for anything you want kept private. Two AC outlets and two USB ports built into the case mean you are not routing an extension cord across the room to power what sits on top.",
     "specs": [
       "300 lb top load rating, 1.18in thick top",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ajYoPd4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR",
     "description": "The desktop-integrated power strip is the standout feature here, letting you charge a phone, run a desk lamp, or plug in a laptop without ever bending down to hunt for a wall outlet. Six open compartments up top handle active folders and small supplies, while three differently sized drawers below separate letter and A4 documents from miscellaneous items.\n\nA single door cabinet at one end covers personal items you would rather not display, and the shelf height inside adjusts to fit taller binders or shorter stacks. It ships in two parcels to keep each box manageable, though that also means the two boxes can arrive on different days.",
     "specs": [
       "60in wide, 6 open compartments, 3 drawers",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413VkTgy8TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTYW893W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTYW893W",
     "description": "The bottom drawer is the one worth noting here since it includes built-in hanging file rails sized for standard A4 and Letter folders, so there is no separate hardware to buy or install before it can hold hanging files. The two drawers above it are shallower, roughly 6 inches deep, and are sized more for silverware, remotes, or notebooks than paperwork.\n\nA left-side compartment uses space-saving sliding doors that need zero clearance to open, which matters if the cabinet sits in a tight corner, and its two adjustable shelves move between three height settings. Two heavy-duty anti-tip anchors are included standard rather than sold separately, which is worth checking for on comparable pieces that treat anti-tip hardware as an add-on.",
     "specs": [
       "60.2in wide top, 3 drawers, sliding-door cabinet",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21VOMUbIgrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00272N3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00272N3KS",
     "description": "This is a shell unit, meaning it is designed to be configured with a Return or Bridge component into a larger workstation rather than functioning as a complete standalone system out of the box. Commercial-grade construction on both the worksurface and side panels is built for heavier office use than residential furniture typically sees.\n\nIt can also be used on its own as basic storage without additional components if a full workstation configuration is not needed. Pairing it with a Hutch extends the setup further, either expanding total workspace or adding extra storage capacity beyond what the shell alone provides.",
     "specs": [
       "72in x 24in x 29.5in shell, mahogany finish",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311xERUJMoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WCRDHR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WCRDHR3",
     "description": "At 72 inches wide this is one of the larger single shells in this cluster, designed to pair with a return shell for an L-workstation or with both a bridge and desk shell for a full U-workstation configuration. Desktop grommets are built in specifically to organize power and data cables on the worksurface rather than leaving them loose.\n\nThe metal-to-metal fastening system is designed for a precise fit when connecting to other HON components, aimed at long-term durability rather than a quick assembly shortcut. Durable laminate finish is rated to resist scratches, spills, and stains, addressing three separate daily-use concerns.",
     "specs": [
       "72in wide shell, mahogany finish",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FtiDY3A9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HRHV8XB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HRHV8XB",
     "description": "Five drawers give this more storage than the 2-3 drawer cabinets common elsewhere in this cluster, and a bracket-style foot design is specifically built for enhanced stability rather than a purely decorative base. A clear glass door on the hutch adds a display element, while crown molding detailing gives the whole piece a more architecturally finished look than a plain box cabinet.\n\nA secure lockable file drawer is specifically called out for sensitive documents, distinct from the general storage drawers. USB ports and a power outlet are built into the desk itself, and a dedicated keyboard drawer keeps the desktop clear during actual computer use, a detail purpose-built desks in this cluster do not always include.",
     "specs": [
       "5 drawers, hutch with glass door",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51u2j0f0+UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4KBYWGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4KBYWGW",
     "description": "7 inches, covering both sitting and standing positions, and memory buttons store your preferred heights so switching between them does not require re-measuring each time. A cold-rolled steel frame drives a motor tested for 50,000 lift cycles, a specific durability figure rather than a vague longevity claim, rated to support up to 176 lbs.\n\nThe cabinet portion includes multiple open storage shelves plus a mobile 3-drawer file cabinet, giving both fixed and repositionable storage in the same system. Given its size, it ships in five separate parcels, more than most single-piece credenzas, so expect deliveries to potentially arrive across several days.",
     "specs": [
       "Height adjustable 27.9in to 45.7in, memory buttons",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511CoRjAwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKJN5YZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKJN5YZQ",
     "description": "7 inches with memory buttons for consistent sitting and standing positions, and unlike some standing desks that leave storage as an afterthought, it includes three genuine drawers, one specifically for hanging files. Storage space inside the lifting column itself adds a location for files and supplies that a standard fixed-leg desk simply does not have.\n\nA privacy panel mounted at the front of the desk is a specific detail for anyone working in an open or shared space who wants a visual buffer. The cold-rolled steel frame carries the same 50,000 lift-cycle motor rating and 176 lb support figure as its sibling model, both concrete numbers rather than vague durability claims.",
     "specs": [
       "Height adjustable 27.9in to 45.7in, memory buttons",

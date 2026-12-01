@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hTjZK1DCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY1V6NSD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY1V6NSD",
     "description": "This router's listing specifically states compatibility with Starlink Gen 2, Gen 3, Gen 4, and Mini systems (excluding Gen 1), the broadest stated generation compatibility in this comparison, and supports over 128 connected devices as a mesh expansion node. Its versatile installation includes a wall-mount option, mounting stand, screws, and drywall anchors for flexible placement.\n\nCompared to the Gen 3-specific pick below, this one's broader compatibility list removes any uncertainty if you're not entirely sure which exact Starlink generation you own, or if you plan to upgrade your Starlink hardware later.\n\nBest for buyers who want the broadest Starlink generation compatibility or aren't certain which exact Starlink model they own.",
     "specs": [
       "Compatible with Starlink Gen 2/3/4/Mini",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21IwWDZKUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5MC7GV5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5MC7GV5",
     "description": "This router's listing specifically states designed use for home, office, RV, or travel with an included stand for upright positioning and two Ethernet ports for wired device connections. Its Gen 3-specific compatibility targets the currently common Starlink hardware generation directly.\n\nCompared to the broader mesh pick above, this one costs $60 less while still explicitly naming RV and travel use cases, a better fit if you've confirmed your Starlink system is specifically Gen 3 or Mini.\n\nBest for buyers with a confirmed Starlink Gen 3 or Mini system who specifically want RV or mobile-friendly placement.",
     "specs": [
       "Compatible with Starlink Gen 3, Mini, V4",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LM8Y4mp5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSCW9RTK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSCW9RTK",
     "description": "This router's listing specifically states universal compatibility with both Starlink systems and standard Internet Service Providers, a different flexibility from the Starlink-only picks in this comparison. Its travel-friendly compact design and plug-and-play setup suit buyers who split their time between a standard home ISP and a Starlink-equipped vacation property or RV.\n\nCompared to the two picks above, this one's dual compatibility with both standard ISPs and Starlink hardware makes it a single router that works across both connectivity types rather than being Starlink-exclusive.\n\nBest for buyers who switch between a standard home ISP connection and a Starlink setup at a second property or during travel.",
     "specs": [
       "Works with Starlink V4, Gen 3, Mini, and standard ISPs",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dV06vfKfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWSZXGCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWSZXGCR",
     "description": "Its OEM-compatible design specifically functions as a WiFi extender within a Starlink mesh network setup.\n\nCompared to the three picks above, this one's tightly specified physical dimensions and latching Ethernet ports suggest a design closely matched to Starlink's own hardware form factor and mounting conventions.\n\nBest for buyers who want a compact, closely Starlink-matched mesh extender with secure latching Ethernet connections.",
     "specs": [
       "Latching Ethernet LAN and WAN ports",

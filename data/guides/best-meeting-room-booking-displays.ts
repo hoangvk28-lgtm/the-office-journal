@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DmdLLBgLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1CF86J7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1CF86J7",
     "description": "ISXACFF 6+1 Panel Trade Show Presentation Board is the top pick in this comparison.\n\nSet next to PoE Texas 8\" Conference Room Scheduler with Color Changing LED Status, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Product dimensions",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O7erkrvnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX1WG8N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX1WG8N7",
     "description": "PoE Texas 8\" Conference Room Scheduler with Color Changing LED Status is a strong alternative worth comparing directly against the top pick. This 8-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance. The pre-installed dash app syncs with all major business calendar platforms including zoom rooms, microsoft teams, outlook 365, google workspace, robin, skedda, and yarooms.\n\nSet next to ISXACFF 6+1 Panel Trade Show Presentation Board, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "8-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J2W-Ub6yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN1BV8CB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN1BV8CB",
     "description": "SZQINJI 3 Panel Photo Room Divider Screen is a strong alternative worth comparing directly against the top pick. With a 3-panel configuration and personalized photo frames, this room divider adds a touch of elegance while allowing flexible room separation and privacy. Accommodating both 8x10 picture frames without mat or 5x7 photo frames with mat, this room divider makes it easy to showcase your favorite memories and artwork.\n\n6\"h, this room divider is designed to fit into most spaces.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Elegant and versatile design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zq8vlTaZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLHR4WDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLHR4WDG",
     "description": "Yealink ROOMPANEL E2 8 in. Android Based E2 Version Room Scheduling Panel Black is a strong alternative worth comparing directly against the top pick.\n\nAgainst ISXACFF 6+1 Panel Trade Show Presentation Board, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Maximum video resolution",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DMqTwRTLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000J09EWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000J09EWQ",
     "description": "Quartet Bulletin Board is a strong alternative worth comparing directly against the top pick. Display your work with professional style. Proudly present your message on this lightweight and durable board.\n\nThe gap between this and ISXACFF 6+1 Panel Trade Show Presentation Board isn't in the essentials, it shows up in attach documents to either side of the panels with tape or push pins.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Display your work with professional style",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rAjinFZNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WXVWHZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WXVWHZ3",
     "description": "Joan 6 Pro Black: Wireless Meeting Room Scheduler: 6 Inch Tablet E Ink Carta is a strong alternative worth comparing directly against the top pick. Pro, an e-paper conference room booking display, seamlessly syncs with your company calendar (workspace, exchange, office 365, and icalendar). No need for complicated installations!\n\nISXACFF 6+1 Panel Trade Show Presentation Board is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Seamless meeting room management",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41578JRw9hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1GSD69B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1GSD69B",
     "description": "Giantex 3 Panel Room Divider with 9 Rotating Picture Frames is a low-cost pick that doesn't skip the essentials. Well suited to homes, offices, studios, or apartments, this 3-panel screen separates spaces while providing privacy. Featuring 9 paulownia wood photo frames, this divider lets you display your favorite photos from multiple angles.\n\nQuickly folds to a compact 16\" x 67\" x 2\" for easy storage and portability, which is the main thing that distinguishes this pick from ISXACFF 6+1 Panel Trade Show Presentation Board.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Multi-purpose room divider & privacy screen",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DNjTiPoyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZMNM8MS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZMNM8MS",
     "description": "Yealink Roompanel E2 All-in-One Meeting Room Scheduling Panel, 1303172 is the top-tier pick in this comparison.\n\nISXACFF 6+1 Panel Trade Show Presentation Board is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "See full specifications on the product listing"

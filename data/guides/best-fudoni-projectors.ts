@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FzghKe7-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TJFW6T3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TJFW6T3",
     "description": "FUDONI Projector with 5G WiFi & Bluetooth is the top pick in this comparison. 4g) with a connection speed of 5 seconds. 1920x1080 native resolution + 4K decoding(via HDMI), with 10000:1 contrast ratio and high brightness, deliver sharp, vibrant colour and detailed images for home theater quality viewing.\n\nBuilt-in dual 5w srs surround speakers, provide rich audio for casual use, which is the main thing that distinguishes this pick from FUDONI Projector with WiFi & Bluetooth.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Dual-band 5g+2.4g WiFi ensures lag-free streaming (3x",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MK53gTVVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4SGVY6Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4SGVY6Z",
     "description": "FUDONI Projector with WiFi & Bluetooth is a strong alternative worth comparing directly against the top pick. With a 1920 x 1080 resolution and a true brightness of up to 300 ANSI, this outdoor native 1080p projector can present you with clear and sharp full HD picture quality. Built-in dual hifi speakers for great stereo surround, this home theater projector with speaker is the best choice for indoor and outdoor use.\n\nThe gap between this and FUDONI Projector with 5G WiFi & Bluetooth isn't in the essentials, it shows up in the fudoni projector with WiFi bluetooth supports screen mirroring for ios, android, and windows devices without extra adapters or apps.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Clear and bright image projector",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MM5K1V8XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZQ1MB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZQ1MB9",
     "description": "FUDONI Native 1080P Projector is a strong alternative worth comparing directly against the top pick. 6 feet, offering a theater-like experience in any space. 4g dual-band), the dual-band connectivity allows the video projector to receive WiFi signals from two frequencies simultaneously, ensuring a smoother, more stable streaming experience.\n\nFUDONI Projector with 5G WiFi & Bluetooth is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Upgraded lens → sharper, brighter, more vivid",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51k5t2vWERL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSDPBW2S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSDPBW2S",
     "description": "FUDONI WiFi Bluetooth Projector is a strong alternative worth comparing directly against the top pick. Worried about blurry, dim projector images with missing details during home viewing? Looking for a projector that works perfectly with macbooks?\n\n, a detail worth checking closely before choosing between this and FUDONI Projector with 5G WiFi & Bluetooth.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Image clarity & movie viewing experience",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51H6+ehiyLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKWBZ167?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKWBZ167",
     "description": "FUDONI Projector with WiFi & Bluetooth is a strong alternative worth comparing directly against the top pick. Fudoni projector supports screen mirroring on ios and android devices without additional adapters or apps. With a 1920 x 1080 resolution, the outdoor native 1080p projector can display more explicit images and supports 4K video playback.\n\nWeighing this against FUDONI Projector with 5G WiFi & Bluetooth, built-in hifi stereo speakers, sound quality is high, sound quality is clear, to provide you with an excellent audio experience ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "2.4g/5g dual-band WiFi & bluetooth connection",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mAqel8-JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJLVDNRN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJLVDNRN",
     "description": "Smart Projector with WiFi and Bluetooth is the priciest pick in this lineup. Seamless streaming with 1,000,000+ videos: the fudoni smart projector supports streaming over 1,000,000 videos and popular apps, allowing you to enjoy your favorite movies and shows with ease. Higher brightness & 4K support, vissuel feast: 1080p full HD projector features highlight brighter quality and supports input, ensuring you crystal-clear images with stunning detail.\n\nUnique 360° rotate and foldable stand: projector features a 360° rotate supported and foldable stand for flexible wall or ceiling projection, enjoying comfortable viewing at any angle while maintaining stability, which is the main thing that distinguishes this pick from FUDONI Projector with 5G WiFi & Bluetooth.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Seamless streaming with 1,000,000+ videos: the fudoni",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517ipqQxddL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM5T9F4Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM5T9F4Z",
     "description": "FUDONI Native 1080P WiFi Bluetooth Projector is the most affordable pick here that still clears the capability floor for this category. The 1080p proyector with 1920*1080 resolution provides more explicit, sharper and brighter images. 4+5g dual-band WiFi supports screen mirroring for ios, android, macbook and windows devices without extra adapters or apps, the connection will be smoother and more stable.\n\nFUDONI Projector with 5G WiFi & Bluetooth lands in a similar spot overall, but the deciding factor between the two is fudoni bluetooth projector allows you to easily connect your ideal soundbar, headphone, or other audio equipment to create immersive sound.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "1080p proyector with 1920*1080 resolution provides more",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6",
     "description": "YGSKK Mini Projector with Wifi and Bluetooth is a strong alternative worth comparing directly against the top pick. This is a projector for iphone. Ygskk projector for bedroom is equipped with three interfaces: HDMI, USB and audio (with an HDMI cable included).\n\nThe gap between this and FUDONI Projector with 5G WiFi & Bluetooth isn't in the essentials, it shows up in this is a model featuring electric focusing function portable projector, its operation is more convenient than other manual focusing functions on the market.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Projector with wi-fi and bluetooth is equipped",

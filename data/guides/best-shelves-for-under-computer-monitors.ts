@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ja9BAK1RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5PPDTVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5PPDTVR",
     "description": "OPNICE Desk Organizers and Accessories is the strongest all-around choice here. Easily adjust your monitor or laptop screen height using the ergonomic desk shelf for top of desk.\n\nWeighing this against gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders, raise your monitor height with this monitor riser to free up space underneath ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Clear workspace clutter effortlessly",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t9olm2s2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZ9NYTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZ9NYTL",
     "description": "Gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders is a strong alternative worth comparing directly against the top pick. The dual monitor stand features two magnetic pen holders and a drawer, allowing you to easily organize your desk accessories and office supplies, keeping your workspace clear and tidy for easier access. The gianotter monitor stand for desk can adjust the monitor height to eye level, reducing neck and eye strain, improving posture, and enhancing focus and work efficiency.\n\nAgainst OPNICE Desk Organizers and Accessories, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Ample storage space",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VzBQ+jwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094QTGHNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094QTGHNZ",
     "description": "WALI Computer Monitor Stand for Desk is a strong alternative worth comparing directly against the top pick. 3 inches metal shelf that fits most flat screen displays, laptops, and printers, with a maximum support weight of up to 44 lbs (20kg). The computer stand has a large sturdy platform with vented holes, this stand will prevent overheating and keep the device running cool.\n\nAgainst OPNICE Desk Organizers and Accessories, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Monitor stand for the desk has a large 14.6 x 9.3 inches",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gHwmKHjyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9T9P5C7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9T9P5C7",
     "description": "QIYUNI 2 Pieces TV Top Shelf Screen Monitor Top Storage Bracket Computer Screen is a strong alternative worth comparing directly against the top pick. Using high-quality and durable ABS resin, strong, can be hung on the lcd screen. Anyone can simply install it.\n\nOPNICE Desk Organizers and Accessories is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Part of the shelf plate and bracket on the tv is angle adjustable design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BNMGXNOEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4T34L9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4T34L9Y",
     "description": "BONTEC Wooden Monitor Stand Riser for Desk is a strong alternative worth comparing directly against the top pick. The upper shelf supports a monitor, laptop or small printer, while the lower space keeps your keyboard, mouse, notebook and daily items within reach, helping create a cleaner, more organized workspace on small desks. Built from sturdy mdf wood with a smooth white finish, this computer monitor stand gives stable support for screens, laptops, small printers and office devices while matching modern desk decor.\n\nAgainst OPNICE Desk Organizers and Accessories, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Raises your screen to a more comfortable viewing height to help reduce neck",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gjdWmyp+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4QG6C59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4QG6C59",
     "description": "OPNICE Adjustable Monitor Stand Riser for Desk is a strong alternative worth comparing directly against the top pick. Customize your ideal viewing height with 4 adjustable levels, easily raising your monitor or laptop to a comfortable eye level. Designed with a durable wooden top, this monitor stand brings a natural and modern touch to your workspace.\n\nSet next to OPNICE Desk Organizers and Accessories, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "4-Level ergonomic height adjustment",

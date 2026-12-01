@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BaOYzbY1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084Q8J2KT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084Q8J2KT",
     "description": "CO2 Galvo Laser Engraver Laser Marking Machine Laser Marker 30W doesn't just check boxes. Co2 davi; galvanometer: sinogalvo/zbtk; lens: opex.\n\nBottom line: Wood, glass, acrylic, paper, rubber and other non-metallic materials. Food, medicine, wine, electronic components, ic, electrical appliances, mobile phone communications, building materials, pvc pipe and other industries. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Class 1 laser output power 0.39mw; co2 davi 30w+marking area(lens): 140*140mm+engraving",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BaOYzbY1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084Q461WT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084Q461WT",
     "description": "Dig into the spec sheet and CO2 Galvo Laser Engraver Laser Marking Machine Laser Marker 30W holds up. Co2 davi; galvometer: sinogalvo; lens: opex.\n\nBottom line: Wood, glass, acrylic, paper, rubber and other non-metallic materials. Food, medicine, wine, electronic components, ic, electrical appliances, mobile phone communications, building materials, pvc pipe and other industries. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Class 1 laser output power 0.39mw; davi 30w+marking area(lens): 200*200mm+engraving depth:0.01mm~2mm+d80",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+ffTbkYJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBMF4ZQZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBMF4ZQZ",
     "description": "Auto Focus 100W JPT MOPA M7 Fiber Laser Engraver Galvo Fiber Laser Marker is the pick that surprised us most in this lineup. Jpt mopa m7; repetition rate frequency: 1-4000khz; pulse duration: 2-500ns; max.\n\nIt doesn't stop there either. Auto-focus galvanometer with built-in infrared distance sensor to make focusing quick and easy. Output power adjustment range 10%-100%; high-rate of electrical-optical conversion: up to 70%; imported laser scanning system makes the marking speed up to 7m/s. That combination alone makes it worth a second look.",
     "specs": [
       "175×175mm+auto focus galvanometer+motorized z axis+ezcad2.0; class 1 laser output power 0.39mw",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vUFNP4KOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0868JQR7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0868JQR7V",
     "description": "Mopa jpt m7+; repetition rate frequency : 1-4000khz; pulse duration: 2-500ns program : ezcad stable performance and high reliability.\n\nIt doesn't stop there either. Color marking on stainless steel. Fiber laser marking machine can work on all metals such as aluminum,stainless steel, brass, copper etc. That combination alone makes it worth a second look.",
     "specs": [
       "100w, class 1 laser output power 0.39mw, laser marking area: 300×300mm.maximum",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FlBcJdX7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083XKPLVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083XKPLVP",
     "description": "US Stock 50W JPT Fiber Laser Engraver Machine Fiber Laser Marking Machine is the pick that surprised us most in this lineup. Jpt lp+ series; repetition rate frequency: 1-600khz; pulse duration: 200ns.\n\nAdd to that Fiber laser marking machine can work on all metals such as aluminum,stainless steel, brass, copper etc. 002mm; high-rate of electrical-optical conversion: up to 70%. Not a bad tradeoff for what you're paying.",
     "specs": [
       "50w fiber laser marking machine equipped jpt laser source and dia.80mm",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kCzyc1JAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0852W96RF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0852W96RF",
     "description": "US Stock 60W JPT MOPA M7 Fiber Laser Marking Machine Fiber Laser Engraver Laser doesn't just check boxes. 0mj; repetition rate frequency : 1-4000khz; pulse duration: 2-500ns.\n\nUp to 70%; imported laser scanning system makes the marking speed up to 7m/s. Carbon steel, aluminum, stainless steel, brass, copper,gold, silver, etc. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "≤1.0mm+80mm rotary axis+ezcad2.0(compatible with lightburn) class 1 laser output power 0.39mw",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317bmhyivrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DL56J56C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DL56J56C",
     "description": "ComMarker B6 60W JPT Mopa Fiber Laser Engraver doesn't just check boxes. Commarker b6 laser engraving machine uses 60w jpt m7 laser source with engraving speed 15,000mm/s. Commarker b6 60w mopa fiber laser engraving machine with touch screen for auto focus, compact size only 13kg.\n\nOn top of that, Fiber laser marking engraver supports lightburn and ezcad2 (we provide). This fiber laser engraving machine can engrave stainless steel (best results), aluminum, gold, silver and alloys, and mark most painted products and non-transparent plastics. A strong contender once you look past the headline spec.",
     "specs": [
       "Commarker b6 laser engraving machine uses 60w jpt m7 laser source",

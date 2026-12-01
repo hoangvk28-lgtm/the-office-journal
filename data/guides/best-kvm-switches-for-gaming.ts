@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/316j7WYjfbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYMRCQ7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYMRCQ7X",
     "description": "Explicitly rated at 4K@144Hz, this switch actually supports a genuine gaming monitor's full refresh rate rather than capping it down to 60Hz.\n\nExplicitly rated 4K@144Hz, actually supports a gaming monitor's full refresh rate. On price, it's actually priced above UGREEN HDMI KVM Switch 1 Monitor 2 Computers, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Use a certified cable to actually achieve the full rated 144Hz.",
     "specs": [
       "2 monitors, 2 computers",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41K5Wvne7oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26",
     "description": "An 8K@60Hz rating gives genuine bandwidth headroom, appropriate for gamers prioritizing resolution over the highest refresh rate for their gaming sessions.\n\n0 KVM Switch for 2 Computers Share.\n\nOn the other side, Single monitor only, not suited for a dual-display setup.",
     "specs": [
       "1 monitor, 2 computers",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZrB2w7oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR",
     "description": "0 ports give real confidence for fast, responsive gaming peripheral switching, including specialty gaming mice and keyboards.\n\n0 ports for responsive gaming peripheral switching.\n\nOn the other side, Higher price than a single-monitor switch.",
     "specs": [
       "2 monitors, 2 computers",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ",
     "description": "A low-cost switch appropriate for casual gamers wanting to test whether a KVM switch fits their setup without noticeable performance impact for non-competitive play.\n\nThe real tradeoff against that pick: Not suited for competitive gaming given the standard 60Hz cap and unverified lag.\n\n0 ports for reasonable peripheral switching. On the other side, Lower rating than higher-priced picks, verify current reviews.",
     "specs": [
       "1 monitor, 2 computers",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51JLfbr+MVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6X7Y3WZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6X7Y3WZ",
     "description": "A strong combination of 8K@60Hz and 4K@120Hz support, appropriate for gamers wanting both high resolution and a high refresh rate across a multi-monitor gaming setup.\n\n0 KVM Switch 2 Port HDMI.\n\nOn the other side, Verify total throughput comfortably supports your intended combination of resolution and refresh rate.",
     "specs": [
       "3 monitors, 2 computers",

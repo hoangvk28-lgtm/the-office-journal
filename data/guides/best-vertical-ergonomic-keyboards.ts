@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "To be direct, this is a split, tented keyboard, not a true vertical-tilt design, the two halves angle upward toward the center rather than the whole board tilting onto its side.\n\nOn price, it's actually priced above Perixx PERIBOARD-512B Wired Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "Split, tented layout (not true vertical-tilt)",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "Also a split, angled keyboard rather than a true vertical-tilt design, offered at a lower price point for buyers who want to test whether a split, tented layout helps before considering the rare and pricier vertical-tilt category.\n\nOn the other side, Basic build materials at this price.",
     "specs": [
       "Split, angled layout (not true vertical-tilt)",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "4G wireless, again not a true vertical-tilt design despite sometimes appearing in 'vertical keyboard' search results due to loose terminology across the category. Its built-in cushioned palm rest and mid-range price make it a reasonable middle option in this guide.",
     "specs": [
       "Split, angled layout (not true vertical-tilt)",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,166 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51mIgAEAexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6",
     "description": "To be direct, this is a split, angled keyboard, not a true vertical-tilt design, the same terminology distinction that applies to every pick in this guide. It adds backlit keys to the same split, tented layout as the wireless Arteck pick above, connecting over wired USB instead.\n\nThe real tradeoff against that pick: Not a true vertical-tilt keyboard.\n\nOn the other side, Limited backlighting value for touch typists.",
     "specs": [
       "Split, angled layout (not true vertical-tilt)",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "541 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41M-dFoGk+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT",
     "description": "Again, to be direct, this is a split keyboard with a cushioned wrist rest, not a true vertical-tilt design despite sometimes appearing in loosely labeled 'vertical keyboard' search results. Its dedicated cushioned wrist rest is a genuine feature worth noting alongside the split, tented layout shared by the other picks in this guide.\n\nOn the other side, Adjustment period for new split-layout users.",
     "specs": [
       "Split layout (not true vertical-tilt)",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "To be fully accurate, this is neither split nor tented, it's a one-piece wave-shaped keyboard with a gentle curve across a single frame, included here only because it's a common alternative buyers researching 'vertical' keyboards end up considering once they learn true vertical-tilt options are rare and thinly reviewed. It does not separate into two halves the way every other pick in this guide does.\n\nOn the other side, Less ergonomic benefit than the split picks in this guide.",
     "specs": [
       "One-piece wave-shaped frame (not split, not tented)",

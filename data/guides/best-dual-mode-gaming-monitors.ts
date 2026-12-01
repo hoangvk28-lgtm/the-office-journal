@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OeWF1LSdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR6V2YDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR6V2YDC",
     "description": "ASUS TUF Gaming VG27UQEL5A 27 Inch 4K 80Hz, 1080P is our overall pick in this lineup. Features uhd resolution (3840 x 2160) with versatile dual mode capability allowing switch between 4K at 80hz or fhd at 310hz via hotkey for esports performance. ) response time delivers smooth gameplay, and asus extreme low motion blur (elmb) technology further reduces ghosting and motion blur.\n\nKOORUI 27\" 4K Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27-Inch 4K display with dual mode performance",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JeLOpieVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB9BVH47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB9BVH47",
     "description": "KOORUI 27\" 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Switch between 4K uhd 160hz for immersive aaa games and fhd 320hz for ultra-fast esports & fps gameplay, one monitor built for both worlds. Ultra-fast 320hz performance: designed for competitive gamers, the 320hz refresh rate delivers smoother motion and reduced input lag, ideal for fps titles like fast-paced shooters and esports games.\n\nSet next to ASUS TUF Gaming VG27UQEL5A 27 Inch 4K 80Hz, 1080P, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Dual mode for every game style",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ibXTpttLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H72M95QS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H72M95QS",
     "description": "Msi MAG 321UPD E14 32-inch 3840 x 2160 (UHD) Gaming Monitor is a strong alternative worth comparing directly against the top pick. Easily switch between different resolutions and refresh rates, allowing user to adjust settings based on the game. ) response time, eliminates screen tearing and choppy frame rates.\n\nASUS TUF Gaming VG27UQEL5A 27 Inch 4K 80Hz, 1080P lands in a similar spot overall, but the deciding factor between the two is optimized for seamless compatibility with gaming consoles like ps5 and xbox series x.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easily switch between different resolutions and refresh rates",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KzAgj1tTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F732KMQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F732KMQQ",
     "description": "ASUS ROG XG32UCWMG 32 Inch 4K 240Hz Glossy OLED G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 32-Inch 4K (3840 x 2160) trueblack glossy woled gaming monitor with versatile dual mode (4K@240hz, fhd@480hz). Exclusive new trueblack glossy panel provides a zero-haze surface and exceptionally sharp imagery.\n\nAgainst ASUS TUF Gaming VG27UQEL5A 27 Inch 4K 80Hz, 1080P, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "32-Inch 4K (3840 x 2160) trueblack glossy woled gaming monitor with versatile dual mode",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gcO5obI8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYG9DKX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYG9DKX8",
     "description": "LG 45GX950A-B 45-inch Ultragear 5K2K WUHD (5120 x 2160) OLED Curved Gaming is the premium option here, positioned above the rest on price. Gaming like never before with the world's first 5k2k wuhd (5120 x 2160) resolution on a massive 45” curved oled screen. Designed with an updated subpixel layout, the 5k2k ultragear oled screen reduces color fringing for sharper, clearer text.\n\nSet next to ASUS TUF Gaming VG27UQEL5A 27 Inch 4K 80Hz, 1080P, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Gaming like never before with the world's first 5k2k wuhd",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rtHIzKKEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGPRWDFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGPRWDFW",
     "description": "KTC 27 Inch 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Adaptive-sync eliminates screen tearing and stuttering for a responsive gaming experience. Factory-calibrated with δe<2 for 97% dci-p3 and 99% srgb coverage, ensuring color accuracy for lifelike visuals.\n\nASUS TUF Gaming VG27UQEL5A 27 Inch 4K 80Hz, 1080P is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ktc dual-mode monitor",

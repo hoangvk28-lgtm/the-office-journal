@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "54,421",
     "imageUrl": "https://m.media-amazon.com/images/I/310m+F+gY5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N99XMM2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N99XMM2",
     "description": "The HON mat is the sensible choice for standard low-pile carpet: its anchor bars grip pile up to 1/4 inch, its ramped edges and extended lip let the chair roll on smoothly, and it has a five-year warranty.\n\nIt is 2.2mm PU vinyl, 36 x 48 inches, with an anti-skid top, and it has an extensive base of buyer feedback.\n\nIt is rated for low pile only, and the ES Robbins mats offer lifetime warranties at higher prices.",
     "specs": [
       "Size: 36 x 48\" + lip",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "19,765",
     "imageUrl": "https://m.media-amazon.com/images/I/51umupvRX3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP",
     "description": "The MuArts is the rigid option for heavy chairs: its 5mm sheet is rated for 1,400 lb, the highest here, and stays flat instead of flexing into the pile.\n\nIt measures 54 x 32 inches, works on carpet or hard floor and has a 12-month warranty.\n\nThe listing doesn't give a pile rating, so check it suits your carpet. It has no lip, is only 32 inches deep and is heavier to move than vinyl.",
     "specs": [
       "Size: 54 x 32\"",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,956",
     "imageUrl": "https://m.media-amazon.com/images/I/51TD21JdBYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNPBMMKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNPBMMKN",
     "description": "The GORILLA GRIP is the lower-cost route to medium pile: it is rated for medium or low pile up to 3/4 inch, and ships flat rather than rolled.\n\nIt is 0.087-inch polycarbonate, 36 x 48 inches, with hundreds of spikes on the underside.\n\nIt has no lip and isn't rated for high or extra-high pile.",
     "specs": [
       "Size: 36 x 48\"",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "1,234",
     "imageUrl": "https://m.media-amazon.com/images/I/514JrwWuWeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00620W1U4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00620W1U4",
     "description": "The ES Robbins EverLife covers the largest area here by far: 60 x 72 inches, enough for an L-shaped desk or a lot of rolling. It is rated for medium pile up to 3/4 inch.\n\nIt is 0.13-inch vinyl with rounded AnchorBar cleats rather than sharp spikes, made in the USA, GREENGUARD certified and covered by a lifetime 'No Crack' warranty.\n\nIt was the most expensive mat here with a listed price at the time of writing, and buyer feedback is less positive than for most mats here, which is worth reading before you buy.",
     "specs": [
       "Size: 60 x 72\"",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": "3.7",
     "reviews": "922",
     "imageUrl": "https://m.media-amazon.com/images/I/61Tqz6OiuCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009LEIQXY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B009LEIQXY",
     "description": "The ES Robbins Extra High Pile mat is the one to choose for thick or heavily padded carpet: it is the only mat here rated for pile over 1 inch, including padding.\n\nIt is 0.2-inch vinyl, 36 x 48 inches with a lip, with AnchorBar cleats. It is GREENGUARD Gold certified, listed as phthalate- and cadmium-free, made in the USA and covered by a lifetime warranty.\n\nBuyer feedback is the least positive here, so read recent reviews, and at 36 x 48 inches it covers a standard area only.",
     "specs": [
       "Size: 36 x 48\" + lip",
@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "10,717",
     "imageUrl": "https://m.media-amazon.com/images/I/21V7PYvl22L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K95V7X2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K95V7X2",
     "description": "The Lorell is the glass mat with the strongest buyer feedback here: 6mm tempered glass, 46 x 36 inches, rated for 1,000 lb and, according to Lorell, for any floor type including carpet.\n\nGlass sits rigidly on top of the pile rather than depending on cleats, is scratch-resistant and easy to clean, and has a five-year warranty.\n\nAvailability and price on this listing vary, so check the current price. Glass is heavy to move, and 36 inches of depth is modest.",
     "specs": [
       "Size: 46 x 36\"",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,486",
     "imageUrl": "https://m.media-amazon.com/images/I/51Dfg8DnF5S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PD3ZHJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PD3ZHJT",
     "description": "The GLSLAND is the lower-cost glass option: 5mm tempered glass, 36 x 46 inches, rated for 1,200 lb, with four anti-slip pads and use on carpet or hard floor.\n\nIt is listed as BPA-free, phthalate-free and odorless.\n\nIts pads grip more lightly than cleats, and it's slightly smaller than the Lorell.",
     "specs": [
       "Size: 36 x 46\"",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "902",
     "imageUrl": "https://m.media-amazon.com/images/I/514z0haVzTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09RN8H3QD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09RN8H3QD",
     "description": "The Anji Mountain Rug'd is the mat for a room where a plastic sheet would look out of place: it is jacquard-woven polyester over a PVC core, and looks like a rug.\n\nIt is 0.25 inches thick, 36 x 48 inches, with felt backing and rubberized non-slip dots, and it is water- and stain-resistant. Anji Mountain describes it as hand-crafted.\n\nIt is rated for low pile or hard surfaces only, and a woven surface may not roll as freely as smooth vinyl.",
     "specs": [
       "Size: 36 x 48\"",

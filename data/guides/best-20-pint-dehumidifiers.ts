@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31X4HslPrAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ZMY8BC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ZMY8BC8",
     "description": "Midea Cube 20 Pint Dehumidifier for Basement is the top pick in this comparison. Midea dehumidifier with drain hose is able to collect 20 pint (similar to 30 pt-2012 doe) of water a day and adjust humidity from 35% to 85%, well suited to use for basement, bathroom, bedroom, or crawlspace. Up to 3x larger water tank allows the midea cube dehumidifier to operate up to 3x longer than a conventional dehumidifier.\n\nBEDRED Dehumidifier covers similar ground, though versatile, no-bucket option provides more flexibility to remove moisture is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Midea dehumidifier with drain hose is able to collect 20 pint",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417Ro6HlE5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM",
     "description": "BEDRED Dehumidifier is the most affordable pick here that still clears the capability floor for this category. Semiconductor dehumidifiers use thermoelectric cooling to remove moisture from the air. Our home dehumidifier features intelligent auto-shutoff, automatically powering down when the water tank is full.\n\nMidea Cube 20 Pint Dehumidifier for Basement lands in a similar spot overall, but the deciding factor between the two is our dehumidifier features a captivating 7-color ambient light, allowing you to bathe your room in a spectrum of soothing hues.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Semiconductor dehumidifiers use thermoelectric cooling to remove moisture",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31y5PgGHGjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYQRWCG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYQRWCG2",
     "description": "Ft Compressor Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. Ft high capacity dehumidifier- the goguess basement dehumidifier is equipped with a quiet yet powerful compressor that efficiently extracts up to 21 pints of moisture per day (tested at 95°f and 90% RH). 3 intelligent modes for personalized use- our home dehumidifier offers three smart modes: dehu, turbo, and sleep.\n\nMidea Cube 20 Pint Dehumidifier for Basement lands in a similar spot overall, but the deciding factor between the two is smart control with auto humidity regulation- easily customize your comfort with the intelligent control system.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "1600 sq.ft high capacity dehumidifier- the goguess basement dehumidifier",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YulO0bjVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6KXL9NF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6KXL9NF",
     "description": "21-Pint Dehumidifier is a strong alternative worth comparing directly against the top pick. 3 versatile dehumidification modes, choose the right solution for changing moisture levels. Dual drainage & auto shut-off, enjoy hassle-free moisture control with two drainage options.\n\nSmart control for effortless operation, easily set your ideal humidity, adjust fan speed, schedule a timer, and activate the child lock with the intuitive control panel, a detail worth checking closely before choosing between this and Midea Cube 20 Pint Dehumidifier for Basement.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "1,600 sq",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E-eMzSa2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9R82186?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9R82186",
     "description": "Ft with Drain Hose is a strong alternative worth comparing directly against the top pick. Easy-to-read LED display and 3 modes: monitor real-time humidity on the clear LED screen and set your ideal level (40%-60% RH) with ±3% accuracy. Ft high-efficiency dehumidifier: removes up to 25 pints of moisture daily (tested at 86°f / 80% RH) and maintains ideal indoor humidity at 40%, 60% RH.\n\nWhen the water tank is full or incorrectly fitted, the dehumidifier for basement will shut off, the buzzer will ring for 5 seconds, and the display will flash an \"e4\" error code, which is the main thing that distinguishes this pick from Midea Cube 20 Pint Dehumidifier for Basement.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Easy-to-read LED display and 3 modes",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YVF-SBNZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7RSLRZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7RSLRZD",
     "description": "Dravonic 21 Pint Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. A dehumidifier shouldn't keep you up at night. A soft ring light on the top front changes with your room's air, blue under 50%, green through the comfortable 50-70% range, and yellow once it passes 70%.\n\nMidea Cube 20 Pint Dehumidifier for Basement lands in a similar spot overall, but the deciding factor between the two is + 3 modes for every day: pick the level you like (30-80%) and let the sensor run the show, it stops the unit at your target and starts it again when moisture returns, so the room stays balanced without running nonstop.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Dehumidifier shouldn't keep you up at night",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HgFubarOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7WDQ5TY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7WDQ5TY",
     "description": "Ft Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. Keep your home effortlessly dry! Eliminate the frustration of constantly emptying water buckets.\n\nHeld up against Midea Cube 20 Pint Dehumidifier for Basement, both cover the basics equally well, what actually separates them is take total control of your indoor climate with three targeted modes designed for diverse spaces.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Keep your home effortlessly dry",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Z47hoRk4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NRDBBH5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NRDBBH5",
     "description": "Midea 22 Pint Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. This model has quiet operation as 47 dba. This unit is energy star certified and saves 31% energy when compared to traditional dehumidifiers.\n\nThe gap between this and Midea Cube 20 Pint Dehumidifier for Basement isn't in the essentials, it shows up in this dehumidifier is wi-fi enabled and can be controlled from anywhere through the cloud using the smarthome app on ios or android.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "1,500 sq",

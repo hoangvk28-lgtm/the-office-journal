@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m-2BamWzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YNHMM7R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YNHMM7R",
     "description": "Scotch Desktop Tape Dispenser is the strongest all-around choice here.\n\nHandheld Tape Dispenser and Holder covers similar ground, though 180-Degree vertical rotation is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Clips to surfaces up to 1.25\" thick",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kQqnnXjPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF1CPY5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF1CPY5F",
     "description": "Handheld Tape Dispenser and Holder is a strong alternative worth comparing directly against the top pick. Comes with 1 black and 1 white handheld tape dispenser, providing versatility and convenience. The bottom handle is designed to fit comfortably in one hand, allowing you to easily hold the dispenser while securing wrapping paper and applying tape.\n\nScotch Desktop Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Convenient 2-pack design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vSyot9S5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQDK43PL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQDK43PL",
     "description": "FJYXCHENXM Mini Tape Cutter Portable Tape Dispenser is a strong alternative worth comparing directly against the top pick. Crafted from high-quality plastic using exquisite techniques, our product boasts a sturdy construction, dependability, resilience to wear, and a lifespan designed for extended use. 81 inches x 1 inch), ample to fulfill all your requirements.\n\nAgainst Scotch Desktop Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Crafted from high-quality plastic using exquisite techniques",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XEGyOxX4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09S2B4W17?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09S2B4W17",
     "description": "FavoGift One-Handed Tape Dispenser Gun is a strong alternative worth comparing directly against the top pick. Revolutionize your workflow with this one-handed tape dispenser. Revolutionize your workflow with this one-handed tape dispenser.\n\nThe gap between this and Scotch Desktop Tape Dispenser isn't in the essentials, it shows up in stop struggling with scissors or biting tape.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Effortless one-handed dispensing",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YDEQNjWgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QPB3D1J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QPB3D1J",
     "description": "Sellotape On-Hand Dispenser with Invisible Matt Tape is the premium option here, positioned above the rest on price. Pre-loaded tape roller can be hold between middle and ring finger for hands-free wrapping. Can be refilled with sellotape on-hand refills.\n\n1 X on-hand dispenser by selloptape and 1 x sticky tape roll 18mm x 15m by sellotape, which is the main thing that distinguishes this pick from Scotch Desktop Tape Dispenser.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Maximum comfort & last minute wrapping saviour",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31u57bijfGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJX8K8K7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJX8K8K7",
     "description": "NIIIYTYB 4 Packs Mini Tape Dispenser with Compact Portable Design Small is a strong alternative worth comparing directly against the top pick. This 4-pack of mini tape dispensers comes in bright, cheerful colors, green, blue, pink, and dark pink, paired with matching rolls of writable invisible tape. Each small tape dispenser features precision serrated blades, ensuring effortless and clean cuts, reducing tape waste while enhancing efficiency.\n\nAgainst Scotch Desktop Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Convenient compact set",

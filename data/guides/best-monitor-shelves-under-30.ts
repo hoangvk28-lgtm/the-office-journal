@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21aOYqX2DHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1DSQF63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1DSQF63",
     "description": "2 inches) for fine-tuning your viewing angle, and doubles as a versatile riser for laptops, printers, and computer towers beyond just monitors, a flexible use case for buyers with varied desk equipment.\n\nIts durable wood construction provides real stability for long-term use, and the open space underneath organizes notebooks, keyboards, or other accessories, keeping the desk surface clear without needing a separate organizer.\n\nBest for buyers who want a versatile riser that works equally well for monitors, laptops, or printers.",
     "specs": [
       "2 height settings: 2.1\" and 3.2\"",
@@ -235,7 +235,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51TD2xHWWdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM7Q2TBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM7Q2TBS",
     "description": "98 inches), giving finer control over your exact viewing angle than the 2-level bamboo pick above, plus a stated 66 lb weight capacity meaningfully higher than most competitors at this price.\n\nIts ventilated platform specifically improves airflow for connected electronic devices, and the design allows stacking two stands together to double storage capacity if you need even more organization beneath your monitor.\n\nBest for buyers who want the most height adjustment options and the highest weight capacity in this comparison.",
     "specs": [
       "4 height settings: 3.94\" to 5.98\"",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gO3CCIg1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T",
     "description": "This dual-monitor-width stand is USPTO patented and specifically designed to accommodate a wider setup, with two magnetic pen holders and a drawer keeping desk accessories organized rather than scattered across the surface.\n\nIts high-strength metal materials are engineered for a specific support-to-design ratio according to the listing, and no assembly is required, unbox and place directly on your desk for immediate use.\n\nBest for buyers with a dual-monitor setup who want integrated drawer and pen holder storage without any assembly.",
     "specs": [
       "Sized for dual-monitor setups",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ja9BAK1RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5PPDTVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5PPDTVR",
     "description": "At the same price as the gianotter pick above, OPNICE offers a similar dual-monitor-width design with hanging pen holders and a drawer, backed by a stated 24-hour customer support commitment for any setup questions.\n\nIts premium metal construction ensures stability for heavy daily use, and the sleek design blends aesthetics with functionality, transforming a cluttered desktop into a more organized workspace without requiring installation.\n\nBest for buyers who want the same core dual-monitor drawer storage as the gianotter pick with 24-hour support backing.",
     "specs": [
       "Sized for dual-monitor setups",

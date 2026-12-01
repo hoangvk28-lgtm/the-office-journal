@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eh8j3wCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3",
     "description": "On price, it's actually priced above VIVO Black 29 in Single Top Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Limited surface area for more than a single monitor.",
     "specs": [
       "26 inch platform, compact"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "632",
     "imageUrl": "https://m.media-amazon.com/images/I/41Br1CxfavL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K",
     "description": "A single-top compact design at 29 inches, the lowest price among VIVO's compact options, with a solid review base.\n\nOne spot below VIVO Black 26 in Standing Desk Converter in this ranking, it's priced lower than VIVO Black 26 in Standing Desk Converter. The compromise here is straightforward: Smaller review base than the 26 inch K Series model. What you gain in return: Single-top design has a smaller base footprint. Whether that trade is worth it depends on which side matters more for your setup.\n\nWorth knowing before you decide: Lowest VIVO price in this comparison. On the other side, Smaller review base than the 26 inch K Series model. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "29 inch platform, single-top compact design"
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "987",
     "imageUrl": "https://m.media-amazon.com/images/I/411ZEuCs0FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SD7YH8T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SD7YH8T",
     "description": "On the other side, Similar footprint to the pricier 29 inch model.",
     "specs": [
       "28 inch platform, single-top compact design"
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "381",
     "imageUrl": "https://m.media-amazon.com/images/I/411ZEuCs0FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0765BQ7RN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0765BQ7RN",
     "description": "The real tradeoff against that pick: Current price not confirmed, verify on listing.\n\nOn the other side, Current price not confirmed, verify on listing.",
     "specs": [
       "Compact platform, gas-spring lift"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "224",
     "imageUrl": "https://m.media-amazon.com/images/I/41e-fWH+dQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0747733JH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0747733JH",
     "description": "An ergonomic-focused compact workstation design at a higher price than the VIVO compact options, from Mount-It!.\n\nStanding Desk Converter in this ranking, pricing between it and Mount-It! Standing Desk Converter isn't directly comparable here.\n\nOn the other side, Lower rating than the VIVO compact options, higher price.",
     "specs": [
       "Compact platform, gas-spring lift"
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "282",
     "imageUrl": "https://m.media-amazon.com/images/I/41EwRQZYUsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKGL1M7P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKGL1M7P",
     "description": "A better rating than the other Mount-It! Compact pick, at a lower price, a 30 inch tabletop design.\n\nCompact Standing Desk Riser, it's priced lower than Mount-It!\n\nOn the other side, Larger platform than VIVO's most compact options.",
     "specs": [
       "30 inch platform, gas-spring lift"

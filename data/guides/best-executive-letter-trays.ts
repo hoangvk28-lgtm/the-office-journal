@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41awYhp7CyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0012G85HG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0012G85HG",
     "description": "DACASSO Leather Desktop Letter Tray is the top pick in this comparison. Our expertly crafted letter holder features a top-grain leather accent to add professional style to your work space. The bottom of each of our desk accessories and workplace organizers is lined with a protective velveteen backing to ensure the surface of your desk stays scratch and scuff free.\n\n125 is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Luxury addition to the office settings",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WECKDj57L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004ILOSO6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004ILOSO6",
     "description": "DACASSO Bonded Leather Desktop Letter Tray is a strong alternative worth comparing directly against the top pick. This organizer tray is expertly made with beautiful bonded leather, allowing you the elegance of a leather document holder without breaking the bank.\n\nSet next to DACASSO Leather Desktop Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Luxury without the pricetag",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cgJskgm6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083P3NHQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083P3NHQY",
     "description": "KIRIGEN Wooden Letter Tray is a strong alternative worth comparing directly against the top pick. Made from lightweight paulownia wood with visible grain and an oil finish, this single-tier letter tray adds a warm wood look to desks, counters, printer stands, reception areas, and home office spaces.\n\nDACASSO Leather Desktop Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Wooden design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512Bf1IL3tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089S375N8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089S375N8",
     "description": "Leather Desk Organizer is a strong alternative worth comparing directly against the top pick. Sturdy structure, metal screws fixed support. We provide all the tools for assembly, including screws, screwdrivers and installation drawings, you can complete assembly easily.\n\nDACASSO Leather Desktop Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Sturdy structure, metal screws fixed support",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bM5s1AmhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK",
     "description": "Wood Letter Tray is a low-cost pick that doesn't skip the essentials. The letter tray is made of acacia wood, natural material, beautiful color, good sense of touch, it can add modern and texture feeling for your home. 6 inch, please confirm in advance whether the internal dimension of the tray is what you need.\n\nDACASSO Leather Desktop Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Letter tray is made of acacia wood",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OKpY1NQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG85FZMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG85FZMK",
     "description": "RHCSZ PU Leather Letter Tray is a strong alternative worth comparing directly against the top pick. The document tray is made of high-quality artificial faux leather and lined with high-quality flannel, internal structure is mdf, sturdy and anti-slip, easy to care.\n\nHeld up against DACASSO Leather Desktop Letter Tray, both cover the basics equally well, what actually separates them is focus on solid leather office furniture and home organizer for 20 years.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Suitable size",

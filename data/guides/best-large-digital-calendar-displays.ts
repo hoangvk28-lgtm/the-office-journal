@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41NUEI-nAdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9V811L6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9V811L6",
     "description": "\\n\\nVerify whether Skylight requires an ongoing subscription for full functionality on the current listing, since some family-calendar brands gate features behind a paid plan.\n\n1 inch Smart Digital Calendar.\n\nOn the other side, Verify current subscription requirements on the listing.",
     "specs": [
       "15 inch touchscreen",
@@ -207,7 +207,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51BHkAZaKEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY3FYHGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY3FYHGF",
     "description": "\\n\\NA smaller screen than the premium picks, but confirmed subscription-free operation is a genuine long-term cost advantage over models that gate features behind a paid plan.\n\nSet against the Skylight Calendar, the tradeoff here comes down to display size versus wall space and price, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Smaller screen than the premium options.",
     "specs": [
       "10.1 inch touchscreen",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/418VBQ43fnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXFR4YR2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXFR4YR2",
     "description": "\\n\\nVerify what specific features justify the price difference, since screen size alone doesn't explain the gap between this and the Cotoala pick.\n\n1 inch Smart Digital Calendar, this pick leans toward a different priority, whether that's a more compact footprint, a different sync method, or a simpler feature set.\n\n6 inch model in the same product line. On the other side, Nearly double the price of the Cotoala pick at the same screen size.",
     "specs": [
       "10.1 inch touchscreen",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41AciyKwigL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ7TQVBW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ7TQVBW",
     "description": "\\n\\nVerify current subscription terms on the listing, as this wasn't explicitly confirmed subscription-free in our research unlike the Cotoala and Airzeen picks.\n\n1 inch Digital Wall Calendar above, this pick trades some of that pick's screen size or feature depth for a different balance of price and simplicity, worth weighing against your household's actual needs.\n\nOn the other side, Subscription requirements not explicitly confirmed, verify on listing.",
     "specs": [
       "10.1 inch interactive touchscreen",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/413qIxwyFZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMRM3WT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMRM3WT",
     "description": "\\n\\nAs with the Dragon Touch pick, verify current subscription terms directly since this wasn't explicitly confirmed subscription-free in our research.\n\n1 inch Digital Calendar Chore Chart, the tradeoff here comes down to display size versus wall space and price, not a straightforward upgrade or downgrade either way.\n\nWeigh the disclosed screen size and sync method here against your household's actual wall space and calendar habits before buying.",
     "specs": [
       "10.1 inch touchscreen",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41go8J1bt3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDGG67ZJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDGG67ZJ",
     "description": "\\n\\nThe highest price here reflects the significantly larger screen; this makes sense as a family command-center wall display rather than a countertop unit, given both the size and price.\n\n1 inch Digital Calendar, this pick leans toward a different priority, whether that's a more compact footprint, a different sync method, or a simpler feature set.\n\nOn the other side, Highest price in this comparison, more than 6x the budget pick.",
     "specs": [
       "21.5 inch touchscreen",

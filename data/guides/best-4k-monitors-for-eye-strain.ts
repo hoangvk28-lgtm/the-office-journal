@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4149j80u+9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H85TLJML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H85TLJML",
     "description": "Samsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor is the top pick in this comparison. Samsung’s 32\" viewfinity s7 (s71h) 4K uhd monitors provide exceptional clarity for professionals across all industries. More screen space enables the creation of intricate designs, complex diagrams, and dynamic video content.\n\nDell 32 Monitor S3225QS is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 32\" viewfinity s7 (s71h) 4K uhd monitors provide exceptional clarity for professionals across all industries",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Morac88L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN",
     "description": "Dell 32 Monitor S3225QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nSamsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor lands in a similar spot overall, but the deciding factor between the two is immerse yourself in 4K visuals with a va panel.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "Dell 27 Monitor S2725QC is the top-tier pick in this comparison. The improved comfortview plus reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. Immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nAgainst Samsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Low blue light",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R98Oj6zvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV1V12R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV1V12R7",
     "description": "ASUS VY27UQ 27 Inch 4K UHD IPS Computer Monitor is a strong alternative worth comparing directly against the top pick. High-resolution 4K display: 27-inch uhd (3840 x 2160) resolution display with ips 178 wide viewing angle for sharp and immersive visuals. HDR-10 support: enhances bright and dark areas, delivers lifelike viewing experience with superior contrast and color accuracy.\n\nSamsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-resolution 4K display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41D2rOaCcPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ5TK994?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ5TK994",
     "description": "Samsung 32\" ViewFinity S7 (S70H) High-Resolution Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32\" viewfinity s7 (s70h) high-resolution monitor: delivers exceptional productivity. Reveals greater levels of detail.\n\nSamsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor covers similar ground, though with HDMI and dp ports for a convenient interface is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 32\" viewfinity s7 (s70h) high-resolution monitor",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nT9cSejqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D51H96GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D51H96GD",
     "description": "Philips 27\" Computer Monitor 4K UHD IPS HDR Built-in Speakers is the best-value option in this roundup, priced lowest without a real capability gap. Experience crisp, detailed visuals in 4K uhd (3840 x 2160) resolution, ideal for professional and recreational use. Panel technology provides wide viewing angles and delivers rich colors with excellent accuracy.\n\nSamsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience crisp, detailed visuals in 4K uhd (3840 x 2160)",

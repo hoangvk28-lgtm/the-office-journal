@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51soQyHAcmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP5C8PSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP5C8PSC",
     "description": "3 Pcs Pink Glitter ID Badge Holder with Clear Window is our overall pick in this lineup.\n\n5\" Extra Large Horizontal ID Badge Holders, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Durable material",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vATOkbVrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSKN3YHX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSKN3YHX",
     "description": "5\" Extra Large Horizontal ID Badge Holders is the premium option here, positioned above the rest on price. Made of transparent, flexible, heavy duty vinyl plastic which is durable, waterproof, dust-proof and tear-resistant. 5 inch (w*h, horizontal style).\n\nSet next to 3 Pcs Pink Glitter ID Badge Holder with Clear Window, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Made of transparent",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415+s5MKxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BPXKWMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BPXKWMW",
     "description": "Retractable Badge Reel with Claw Clasp and Clip for Id Card Holders (2Pack) is the most affordable pick here that still clears the capability floor for this category. These retractable badge reels are especially useful for active work or sporting environments.\n\nWeighing this against 3 Pcs Pink Glitter ID Badge Holder with Clear Window, 2×Black retractable reel carabiner ends up being the detail that matters most for most buyers.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Size and weight",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31++3geDlxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005FHWLZA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005FHWLZA",
     "description": "Red EMT Badge Buddy is a strong alternative worth comparing directly against the top pick. Heavy duty, water proof, spill proof and tear resistant laminated teslin badge tags - hospital and emt friendly. Printed in the usa - produced by a team here in the us.\n\nAgainst 3 Pcs Pink Glitter ID Badge Holder with Clear Window, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Heavy duty, water proof, spill proof and tear resistant",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DzdIGHLsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H55VFB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H55VFB6",
     "description": "2Pack Black Lanyards, Retractable Badge Reel with Vertical ID Badge Holder is a strong alternative worth comparing directly against the top pick. 6inch/ 60cm long, so you can easily access to your id badge.\n\nSet next to 3 Pcs Pink Glitter ID Badge Holder with Clear Window, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Retractable badge holder is with polyester retractable cord which extends to 23.6inch/ 60cm long",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QDw8hHRBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3SS3HKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3SS3HKM",
     "description": "HIFOT Unicorn Kids Lanyard with Id Holder is a strong alternative worth comparing directly against the top pick. Detachable neck lanyard measures, wrist key ring lanyard. The strap is made of super soft polyester material that does not rub against the neck and is light enough to carry around at work or any event.\n\nA lanyard and card holder combination lightweight and portable, which is the main thing that distinguishes this pick from 3 Pcs Pink Glitter ID Badge Holder with Clear Window.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Detachable neck lanyard measures, wrist key ring lanyard",

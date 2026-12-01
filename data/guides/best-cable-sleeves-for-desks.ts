@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410JGTNkjqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M",
     "description": "JOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black is the top pick in this comparison. 2\" diameter when zipped up. Form-fitting neoprene stretchy material allows for multiple cables and flexibility (each sleeve can hold up to 8-10 cables).\n\nIdeal for keeping cords organized behind the tv entertainment system, computer monitor, etc, which is the main thing that distinguishes this pick from Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Set",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC",
     "description": "Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nJOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/2\"",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GBQwI3Z6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PFB4HDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PFB4HDT",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nSet next to JOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PDIocIxCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3RDGML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3RDGML",
     "description": "AGPTEK Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nThe self-closing cable sleeve is made of flame-retardant material, a detail worth checking closely before choosing between this and JOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Wire cover for many cables +easy to cut",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41igESYFEiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1YL7C2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1YL7C2T",
     "description": "Cable Management Under Desk is the best-value option in this roundup, priced lowest without a real capability gap. Tired of tangled cables under your desk? The flexible segmented design allows easy adjustments without removing the entire unit, making installation hassle-free.\n\nJOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Under-desk cable management",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yEf78-F9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6",
     "description": "AGPTEK White Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nJOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black lands in a similar spot overall, but the deciding factor between the two is the self-closing cable sleeve is made of flame-retardant material.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Wire cover for many cables +easy to cut",

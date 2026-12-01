@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GDG31afML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV",
     "description": "14,000 BTU Portable Air Conditioner is the top pick in this comparison. Summer electric bills shouldn't make you sweat twice. Most portable air conditioners sound like a constant conversation in your room.\n\nThe gap between this and BLACK+DECKER Smart Portable Air Conditioner isn't in the essentials, it shows up in start cooling before you walk through the door.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Cool the heat, not your bills",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uf2eaiD6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ",
     "description": "BLACK+DECKER Smart Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 14,000 BTU ASHRAE (10,200 BTU SACC) air conditioner also functions as a dehumidifier & fan. 09) in rooms up to 700 sq.\n\n14,000 BTU Portable Air Conditioner covers similar ground, though this smart air conditioner allows wi-fi connectivity and can be controlled using our mobile app available on ios and google play stores, and voice controlled by amazon alexa or google assistant is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Three-in-one unit",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+Io7XUPdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXNF6NYZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXNF6NYZ",
     "description": "Humcalo Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Beat the heat instantly without sky-high electric bills, our humcalo portable air conditioners deliver powerful 14,000 BTU cooling for rooms up to 550 sq. 5 modes in 1 machine, our air conditioner for bedroom switches effortlessly between auto, cooling, dehumidifying, fan, and sleep modes.\n\nSide by side with 14,000 BTU Portable Air Conditioner, the real difference worth noting is breathe fresher air while you chill, our air conditioner portable features a removable, washable mesh filter that traps airborne particles before they recirculate.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Beat the heat instantly without sky-high electric bills",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E2RKFh16L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453",
     "description": "GrowthWing 14,000 BTU Smart WiFi Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Control your ac anytime through the app, voice commands, or the included remote.\n\n14,000 BTU Portable Air Conditioner lands in a similar spot overall, but the deciding factor between the two is the self-evaporating system reduces the need for manual drainage, providing up to 72 hours of drainage-free cooling in most environments.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "12,000 BTU ASHRAE cooling power, an upgraded compressor",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IYlPJTKPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWJ4",
     "description": "BLACK+DECKER Smart Portable Air Conditioner with Heat is a strong alternative worth comparing directly against the top pick. Our 14,000 BTU ASHRAE (10,200 BTU SACC) air conditioner also offers 10,000 BTU heat for cold winter months. When it comes to fans that blow cold air, this indoor ac unit includes an easy-to-install window kit.\n\nSet next to 14,000 BTU Portable Air Conditioner, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Four-in-one unit",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41McC+Xb7nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4GF894P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4GF894P",
     "description": "HOMCOM 14000 BTU Portable Air Conditioner 5-in-1 for Room up to 700 Sq. Ft is the most affordable pick here that still clears the capability floor for this category. Powerful 14000 BTU cooling: cool your space efficiently with this 14,000 BTU (ASHRAE) portable air conditioner, covering up to 700 sq. 5-in-1 versatility: enjoy year-round comfort with cooling, 75 pints/day dehumidifying, fan, sleep, and auto mode.\n\n24h timer & quiet cooling: set the 24-hour timer for auto on/off to fit your routine, a detail worth checking closely before choosing between this and 14,000 BTU Portable Air Conditioner.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Powerful 14000 BTU cooling: cool your space efficiently with this 14,000 BTU",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KcYGzSO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F48NKGTK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F48NKGTK",
     "description": "DREO Portable Air Conditioner 516S is the priciest pick in this lineup. Increase coverage up to 16 ft. Reduces the standing ac compressor and turbulence noise to just 45db, ideal for bedtime or working environments without interruptions.\n\n14,000 BTU Portable Air Conditioner lands in a similar spot overall, but the deciding factor between the two is this self evaporating portable ac equipped with dreo's patented algorithm, sensors and pump evaporate excess water automatically eliminating the need for drainage in environments under 90% humidity.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Increase coverage up to 16 ft",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hTTX7S7rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5VD27JZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5VD27JZ",
     "description": "Garvee 14000 BTU Portable Air Conditioners is a strong alternative worth comparing directly against the top pick. This 14000 BTU portable air conditioner delivers powerful spot cooling to quickly dissipate heat in spaces up to 750 sq. Designed for year-round convenience, this portable ac unit integrates cooling, dehumidifier, 3-speeds fan, and sleep modes in one compact machine.\n\nHeld up against 14,000 BTU Portable Air Conditioner, both cover the basics equally well, what actually separates them is equipped with 360° swivel casters, this portable air conditioner offers effortless mobility.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Rapid & efficient cooling",

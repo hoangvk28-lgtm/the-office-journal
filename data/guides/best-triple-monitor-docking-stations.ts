@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41MOnEquH1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DCLK55V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DCLK55V",
     "description": "The WAVLINK Pro drives two 4K displays at 60Hz through DisplayLink, not three; the route to a third screen is your laptop's own HDMI or USB-C video port, alongside the dock's two.\n\nIt connects over USB-C or USB-A and needs the DisplayLink driver. The listing summary doesn't state charging wattage.",
     "specs": [
       "Displays: dual 4K@60Hz via DisplayLink",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31VkRux4RUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW",
     "description": "The Plugable triple-display dock drives three monitors with 100W charging and six 5Gbps USB ports, and supports Windows, macOS and ChromeOS.\n\nIts display split is one 4K at 30Hz and two 1080p at 60Hz, so it suits three modest monitors better than 4K screens. It isn't Thunderbolt certified.",
     "specs": [
       "Displays: 1x 4K@30Hz + 2x 1080p@60Hz",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41UFXtYm5ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FKTZLBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FKTZLBS",
     "description": "The Plugable UD-ULTCDL uses DisplayLink to drive three HDMI displays, including from Macs that natively support fewer, with 100W charging, a 20W USB-C output, Gigabit Ethernet, an SD reader and four more USB ports.\n\nIt needs the DisplayLink driver on Mac, which adds some processor load and is less suited to video playback of protected content or gaming.",
     "specs": [
       "Displays: triple HDMI via DisplayLink",
@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31hyr0S1C9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7",
     "description": "The Anker Prime DL7400 drives three 4K displays at 60Hz through DisplayLink, which is uncommon, with 140W total output, a built-in cooling fan and a display status indicator.\n\nAnker lists it for Windows laptops with the latest DisplayLink driver installed. It isn't Thunderbolt certified.",
     "specs": [
       "Displays: triple 4K@60Hz via DisplayLink",
@@ -161,7 +161,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41DYTURTAyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8HFLYTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8HFLYTN",
     "description": "The WAVLINK Neo drives three displays at 4K 60Hz through DisplayLink, using a mix of HDMI and DisplayPort outputs, and it was the lowest-priced triple-4K dock here at the time of writing.\n\nIt adds 100W charging, Gigabit Ethernet and 5Gbps USB ports. Like all DisplayLink docks, it needs a driver and adds some processor load.",
     "specs": [
       "Displays: 3x 4K@60Hz via DisplayLink (HDMI + DP)",
@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM drives displays natively over certified Thunderbolt 4, which avoids DisplayLink's driver and processor load, but it supports two 4K displays or one 6K display, not three.\n\nIt's included for Mac users who'd rather run two native displays than three via DisplayLink. It has 100W charging, six USB ports, SD and Ethernet.",
     "specs": [
       "Certification: Thunderbolt 4",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21-k4dyJK1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7SFQM2Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7SFQM2Y",
     "description": "The Dell SD25TB4 supports up to four displays via two DisplayPort 1.4, HDMI 2.1 and two Thunderbolt 4 ports. On a compatible Windows Thunderbolt laptop, it can drive three or more displays natively through MST, without DisplayLink.\n\nIt adds 130W charging, 2.5GbE and Wi-Fi. MST isn't supported the same way on macOS, and results depend on your laptop.",
     "specs": [
       "Certification: Thunderbolt 4",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime 14-port works from a Thunderbolt 4 port but isn't Thunderbolt certified. It offers 14 ports, 160W total output shared across devices, dual 4K, 10Gbps data, Ethernet and audio.\n\nIt costs less than the certified docks at the time of writing. It lacks certified Thunderbolt bandwidth and daisy-chaining.",
     "specs": [
       "Certification: none (USB-C/USB4-class)",

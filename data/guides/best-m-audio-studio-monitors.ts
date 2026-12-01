@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O1fry8OcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KXVYGSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KXVYGSF",
     "description": "5\" Wired Studio Monitors Pair is the top pick in this comparison. Latency free wired connection - engineered for zero-latency audio monitoring, these wired desktop speakers provide a pure, uninterrupted signal well suited to live streaming, gaming, podcasting, and studio work. Studio-grade sound - upgrade your built-in computer speakers with crystal-clear, bi-amplified power that delivers professional studio monitor quality directly to your desktop.\n\n5-inch kevlar woofers - designed for ultimate acoustic performance, the black kevlar low-frequency drivers provide a smooth, punchy bass response tailored for music production and recording.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Latency free wired connection - engineered",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UYu4Y6kmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZLF2S8G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZLF2S8G",
     "description": "M-AUDIO BX5BT 5\" Desktop Studio Monitors Pair is a strong alternative worth comparing directly against the top pick. DSP-tuned precision for any room, built-in DSP crossover ensures accurate, balanced sound in any environment. Sculpt your sound via app control, fine-tune your bx5bts with the m-audio studio control app.\n\n5\" Wired Studio Monitors Pair.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Pro-grade sound in a compact design, experience",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wd+ZY605L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KXTJX16?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KXTJX16",
     "description": "5\" Wired Studio Monitors Pair is a strong alternative worth comparing directly against the top pick. Latency free wired connection - engineered for zero-latency audio monitoring, these wired desktop speakers provide a pure, uninterrupted signal well suited to live streaming, gaming, podcasting, and studio work. Studio-grade sound - upgrade your built-in computer speakers with crystal-clear, bi-amplified power that delivers professional studio monitor quality directly to your desktop.\n\n5-inch kevlar woofers - designed for ultimate acoustic performance, the black kevlar low-frequency drivers provide a smooth, punchy bass response tailored for music production and recording.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Latency free wired connection - engineered",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c1miOuTQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09V1FYVTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09V1FYVTB",
     "description": "5\" Bluetooth Studio Monitors Pair is a strong alternative worth comparing directly against the top pick. Wireless bluetooth connectivity - easily pair your smartphone, tablet, laptop, or any bluetooth-enabled device to seamlessly stream music and podcasts wirelessly. Studio-grade sound - upgrade your built-in computer speakers with crystal-clear, bi-amplified power that delivers professional studio monitor quality directly to your desktop.\n\n5-inch kevlar woofers - designed for ultimate acoustic performance, the black kevlar low-frequency drivers provide a smooth, punchy bass response tailored for music production and recording.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Wireless bluetooth connectivity - easily pair",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c1miOuTQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09V1DNBDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09V1DNBDC",
     "description": "5\" Bluetooth Studio Monitors Pair is a strong alternative worth comparing directly against the top pick. Wireless bluetooth connectivity - easily pair your smartphone, tablet, laptop, or any bluetooth-enabled device to seamlessly stream music and podcasts wirelessly. Studio-grade sound - upgrade your built-in computer speakers with crystal-clear, bi-amplified power that delivers professional studio monitor quality directly to your desktop.\n\n5\" Wired Studio Monitors Pair.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Wireless bluetooth connectivity - easily pair",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HgamWbS3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJLSNFGX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJLSNFGX",
     "description": "5\" Studio Monitor Speaker is a strong alternative worth comparing directly against the top pick. Experience your sound - designed for every beat-maker, producer, dj, mix engineer, and content creator out there, the m-audio forty sixty is the right choice for the new generation of creators. Power your mix - experience full 100w bi-amplified power; the forty sixty powered speaker is designed to be versatile and deliver clear, crisp mixes every time, no matter the genre or space.\n\n5\" kevlar woofer brings extended bass response; professional-grade burr-brown analog-to-digital conversion and DSP processing ensure your beats hit with full impact ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Experience your sound - designed for every",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MwxEOx7CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJNS7TZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJNS7TZ6",
     "description": "M-AUDIO Forty Eighty 8\" Studio Monitor Speaker is the priciest pick in this lineup. Experience your sound - designed for every beat-maker, producer, dj, mix engineer, and content creator out there, the m-audio forty eighty is the right choice for the new generation of creators. Power your mix - experience full 150w bi-amplified power; the forty eighty powered speaker is designed to be versatile and deliver clear, crisp mixes every time, no matter the genre or space.\n\n5\" Wired Studio Monitors Pair, both cover the basics equally well, what actually separates them is precision sound engineering - 8\" kevlar woofer brings extended bass response; professional-grade burr-brown analog-to-digital conversion and DSP processing ensure your beats hit with full impact.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Experience your sound - designed for every",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410-Yw4cFBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKT76DBV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKT76DBV",
     "description": "M-AUDIO BX4 Pair Studio Monitors Bundle with Single XLR Audio Interface and is a strong alternative worth comparing directly against the top pick. Complete personal studio - m-audio bx4 monitors, single XLR interface and headphones for versatile audio. Precise studio monitoring - bx4 speakers provide detailed and accurate sound for mixing.\n\n5\" Wired Studio Monitors Pair, record your vocals or instruments with high clarity ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Complete personal studio - m-audio bx4 monitors",

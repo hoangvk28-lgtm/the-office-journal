@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41N69lSnX+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XTR5RGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XTR5RGZ",
     "description": "Large Bookend Hold Heavy Books-7x4x5in 3 Pack Non-Skid Wood Bookends Walnut is the top pick in this comparison. Fine craft wooden book ends can blends with your bookshelves. Black walnut wood with natural log texture, heavy sturdy metal on the bottom.\n\nSet next to Book Ends 1Pair Wooden Heavy Duty Non Slip Book for Shelf Books & Media, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Heavy duty book ends for heavy books",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vhmkp+ZcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY59VYGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY59VYGM",
     "description": "Book Ends 1Pair Wooden Heavy Duty Non Slip Book for Shelf Books & Media is a strong alternative worth comparing directly against the top pick. Made of premium walnut wood, heavy sturdy metal on the bottom. The non-slip foam pads on the bottom prevent the bookends from sliding.\n\nSolid wood and iron combine to increase natural style, a detail worth checking closely before choosing between this and Large Bookend Hold Heavy Books-7x4x5in 3 Pack Non-Skid Wood Bookends Walnut.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends support",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cG3vFfpLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JKY36WS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JKY36WS",
     "description": "TILISMA Book Ends for Shelves is a strong alternative worth comparing directly against the top pick. Tilisma's beautiful bookends are well suited to displaying your favorite books, vinyl records, cookbooks, dvds, or video games. Our triangular book stoppers are designed to hold large books with ease, while taking up minimal space.\n\nThe gap between this and Large Bookend Hold Heavy Books-7x4x5in 3 Pack Non-Skid Wood Bookends Walnut isn't in the essentials, it shows up in each book holder is unique and crafted to perfection by our skilled artisans.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Tilisma's beautiful bookends are well suited to displaying your favorite books",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oqLnw4KAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8VTC8MC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8VTC8MC",
     "description": "Book Ends, 1 Pair Bookends Wood Book Ends Universal Economy Bookend is a strong alternative worth comparing directly against the top pick. Non-slip foam pads on the bottom are designed to help secure the bookends, keep the bookends from sliding and protect the desktop from wear and tear. Solid wood book ends and iron combine to increase natural style.\n\nBook ends for heavy books, choosing different matches according to your needs, a detail worth checking closely before choosing between this and Large Bookend Hold Heavy Books-7x4x5in 3 Pack Non-Skid Wood Bookends Walnut.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Non-slip base design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IFu-CZF5S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07MNZCWSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07MNZCWSS",
     "description": "Muso wood Walnut Book Ends for Shelves is a strong alternative worth comparing directly against the top pick. Made of premium american walnut wood, heavy sturdy metal on the bottom. The non-slip foam pads on the bottom prevent the bookends from sliding.\n\nLarge Bookend Hold Heavy Books-7x4x5in 3 Pack Non-Skid Wood Bookends Walnut lands in a similar spot overall, but the deciding factor between the two is solid wood and iron combine to increase natural style.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Bookends support",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-2sTEx1vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H67LVN86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H67LVN86",
     "description": "Wood Bookends 2 Pack is a low-cost pick that doesn't skip the essentials. Features 4 anti-slip foam pads at the bottom to firmly secure the bookends, prevent sliding, and protect your desk from scratches and wear. Space-saving & user-friendly design designed with smooth rounded edges to avoid damaging books or shelves during use.\n\nLarge Bookend Hold Heavy Books-7x4x5in 3 Pack Non-Skid Wood Bookends Walnut lands in a similar spot overall, but the deciding factor between the two is combines solid wood and iron for a natural, minimalist aesthetic.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Features 4 anti-slip foam pads at the bottom to firmly secure the bookends",

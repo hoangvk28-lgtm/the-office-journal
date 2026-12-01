@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW5H57B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW5H57B",
     "description": "Alex Tech 10ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the strongest all-around choice here. Our cord protector keeps cat from chewing cables.\n\nLamicall 6 Pack Rotating Magnetic Cable Clips is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "1/4\"",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zPS+X88tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H13MRCH4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H13MRCH4",
     "description": "Lamicall 6 Pack Rotating Magnetic Cable Clips is a strong alternative worth comparing directly against the top pick. This cord organizer uses a premium magnetic flip cover.\n\nAlex Tech 10ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Different from the square cable clips on the market",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ohcivNDbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHNM3CCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHNM3CCX",
     "description": "Stazuvrt 12-Lead Cable Organizer is a strong alternative worth comparing directly against the top pick. This 2-pack set is specifically designed to manage standard 12-lead ecg/ekg monitoring setups. Say goodbye to the frustration of \"spaghetti\" wires.\n\nThe comb-style design holds wires in a parallel, flat formation, a detail worth checking closely before choosing between this and Alex Tech 10ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "For 12-lead configuration",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514hrhDbu4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPLRX32S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPLRX32S",
     "description": "Under Desk Cable Management Tray White is a strong alternative worth comparing directly against the top pick. No need to drilling holes - instead of damaging to your desk, our under desk cable management tray can be hanged directly to desk frames and change its position easily as you like, unlike others screw installation. Unique-designed management - comes with anti-scratch mats, effectively avoid the clip to scratch the desktop which compared with other wire organizer.\n\nSave storage space - no more mess, a detail worth checking closely before choosing between this and Alex Tech 10ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "No need to drilling holes - instead of damaging to your desk",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eMNoAYAhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q8QN5CB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q8QN5CB",
     "description": "YECAYE Cable Management is a strong alternative worth comparing directly against the top pick. Unlike traditional cord organizer for desk, our j channel cord management feature a unique outward-facing opening design.\n\nAlex Tech 10ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Spacious practical cable management solution",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QEkuoUVbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS7KKB1Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS7KKB1Z",
     "description": "Walnut Wood Cord Holder, 5 Slots Cable Organizer with Adhesive Tape is the priciest pick in this lineup. Crafted from black walnut, each cord holder features a unique wood grain and color, making every piece one-of-a-kind. Each slot is 5mm wide, well suited to organizing cables up to 5mm in diameter, including type-c, USB, and HDMI cables for gaming consoles or monitors.\n\nAgainst Alex Tech 10ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Crafted from black walnut",

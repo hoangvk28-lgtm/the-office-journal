@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "This dock's dual 4K 60Hz HDMI display support specifically works on all M4/M5 systems, Pro/Max M-series Macs, and M3 Macs in clamshell mode, with the listing explicitly disclosing that base M1 and M2 MacBooks are limited to a single external display, a level of chip-specific transparency many competing docks don't provide. Its 13-port design includes SD/microSD UHS-II card readers alongside a downstream Thunderbolt 4 port rated at 40Gbps.\n\nCompared to the Plugable 16-in-1 pick below, this one is priced roughly $90 lower while still delivering the core dual-display and 100W charging functionality most MacBook users need, trading down on total port count and headline display resolution for meaningfully lower cost. Its space gray aluminum finish is specifically designed to match Mac hardware aesthetically.\n\nBest for buyers who want dual-display support with clear chip-generation compatibility disclosure at a moderate price.",
     "specs": [
       "Dual 4K 60Hz HDMI, chip-specific compatibility disclosed",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vRhWPsvhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQJWKBMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQJWKBMF",
     "description": "5Gbps Ethernet, SD/microSD slots, and 100W charging in a single unit. Its 100W Power Delivery is specifically third-party lab tested to UL safety standards, a concrete certification most competing docks in this comparison don't disclose.\n\n5Gbps Ethernet (versus standard Gigabit) and a higher total port count, appealing to buyers who want the most complete single-dock solution for a permanent desk setup. Its universal compatibility spans Thunderbolt 5, Thunderbolt 4, USB4, and USB-C laptops running macOS 11+ or Windows 10 or later.\n\nBest for buyers who want the highest port count with UL-tested charging safety certification.",
     "specs": [
       "16 total ports, 2.5Gbps Ethernet",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dl6O0a+oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC9XT4P5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC9XT4P5",
     "description": "2 NVMe PCIe or NGFF SATA SSD storage installed directly into the elevated aluminum stand. 1 output specifically supports HDR for enhanced color depth, aimed at creative work and high-refresh-rate monitors.\n\nCompared to the MacBook-focused Plugable picks above, this one's elevated aluminum design specifically improves airflow around the Mac mini itself while doubling as a passive heat sink for the installed SSD, a dual-purpose thermal design unique to Mac mini docks. Its SD/TF card readers rated up to 104MB/s make it useful for photographers importing high-resolution files directly.\n\nBest for buyers who specifically want Mac mini storage expansion combined with improved cooling at the lowest price in this comparison.",
     "specs": [
       "8TB M.2 NVMe/NGFF SATA SSD expansion",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31R0sb983JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F26341HQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F26341HQ",
     "description": "This dock's 40Gbps USB4 Host port is specifically designed to connect directly to a Mac mini's Thunderbolt 4/5 port, giving it a higher-bandwidth connection standard than the Acer pick's more general port set, which matters directly for large file transfers and high-speed backups. 2 NVMe PCIe SSD enclosure supports the same range of SSD sizes and capacities up to 8TB as the Acer pick, but through a specifically stated 40Gbps interface rather than a slower connection.\n\n0 ports specifically for keyboards, mice, and other low-bandwidth peripherals, keeping its faster ports free for storage and high-speed data devices. Its all-aluminum construction similarly combines aesthetic appeal with heat dissipation for the installed SSD.\n\nBest for buyers who specifically want the highest stated bandwidth figure for a Mac mini storage dock.",
     "specs": [
       "40Gbps USB4 Host interface",

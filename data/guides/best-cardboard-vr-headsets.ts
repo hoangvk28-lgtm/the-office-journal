@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yucfUXqNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK8BK66S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK8BK66S",
     "description": "3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen is the strongest all-around choice here. Gaming and watching movies with virtual reality headsets work best when your eyes properly align with the screen box. 5-7inch mobile phones, compatible with more types of large-screen mobile phones.\n\nThis premium vr headset is the well suited present for father's day, halloween, easter, or christmas, which is the main thing that distinguishes this pick from Smart Theater Virtual Reality Deluxe Cardboard Headset.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Support for myopia users",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519aIOFjgfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XFNFSX7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XFNFSX7",
     "description": "Smart Theater Virtual Reality Deluxe Cardboard Headset is the best-value option in this roundup, priced lowest without a real capability gap.\n\nSet next to 3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "See full specifications on the product listing"
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319PFtNQZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP",
     "description": "TECKNET VR Headset for Phone with Bluetooth Controller is a strong alternative worth comparing directly against the top pick. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Comes with a responsive bluetooth controller for precise operation.\n\nSet next to 3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mpAtZwE6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YRLKC6V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YRLKC6V",
     "description": "VR Headset 3D VR Glasses Universal Virtual Reality Goggles Support 360°Panorama is a strong alternative worth comparing directly against the top pick. Gaming and watching movies with virtual reality headsets work best when your eyes properly align with the screen box. 7-7 inch mobile phones, compatible with more types of large-screen mobile phones.\n\nThe gap between this and 3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen isn't in the essentials, it shows up in this premium vr headset is the well suited present for father's day, halloween, easter, or christmas.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Support for myopia users",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yucfUXqNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5QGFSPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5QGFSPV",
     "description": "VR Headset, Universal 3D Virtual Reality Goggles Support 360°Panorama Large is a strong alternative worth comparing directly against the top pick. Gaming and watching movies with virtual reality headsets work best when your eyes properly align with the screen box. 7-7 inch mobile phones, compatible with more types of large-screen mobile phones.\n\nThe gap between this and 3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen isn't in the essentials, it shows up in this premium vr headset is the well suited present for father's day, halloween, easter, or christmas.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Support for myopia users",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mUaqdWrhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H",
     "description": "Meta Quest 3S 128GB is the top-tier pick in this comparison. Get our best gorilla tag bundle yet with this amazon exclusive deal. Enjoy lightning-fast load times and next-gen graphics for smooth gaming powered by the snapdragon xr2 gen 2 processor.\n\n3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen lands in a similar spot overall, but the deciding factor between the two is charge less, play longer and stay in the action with an improved battery that keeps up.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",

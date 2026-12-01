@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31EkRVyVyBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00E8CIGCA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00E8CIGCA",
     "description": "The only product in this list with genuine Bluetooth connectivity, syncing handwritten notes to an app before you erase the screen, a real functional step beyond a plain erase-only LCD tablet.\n\n5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday for one main reason. Smart, connects and saves via Bluetooth. 5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current price and app compatibility.",
     "specs": [
       "Bluetooth sync for note saving",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41t9uG0evoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6",
     "description": "5 inch screen and a durable Hall switch, included here for buyers who want a well-featured pick even without Bluetooth connectivity.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "11.5 inch full-screen display",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nX4myeBUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O",
     "description": "Confirmed magnetic mounting and a kickstand add real hardware-based versatility, even though this model has no Bluetooth or app connectivity of its own.\n\n5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday.\n\nOn the other side, Higher price than basic alternatives.",
     "specs": [
       "8.5 inch LCD screen",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41sZmZ8Lh2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMD367HJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMD367HJ",
     "description": "A pocketable, low-cost alternative with no connectivity at all, appropriate for buyers who never intended to sync notes anyway and just want a good scratchpad.\n\nThe real tradeoff against that pick: Not smart or connected despite 'digital' branding.\n\nOn the other side, Does not save content once erased.",
     "specs": [
       "6.5 inch mini screen",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41O05nK72nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNKJ4SL8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNKJ4SL8",
     "description": "5 inch option with no connectivity claims at all, included here as a straightforward comparison point against the smart pick.\n\n5 Inch Full Screen Mini Digital Notepad Reusable Small Writing Pad with Hall Switch and Cover Case Portable Use for Office Study Teaching.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "9.5 inch LCD screen",
@@ -343,7 +343,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41PP1beSBsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ",
     "description": "USB Type-C rechargeability can feel 'smart' in a general sense, but this model has no Bluetooth or app connectivity, it is still a plain erase-only screen at a larger 12 inch size.\n\nOn the other side, Requires periodic recharging unlike coin-cell models.",
     "specs": [
       "12 inch bezel-free screen",

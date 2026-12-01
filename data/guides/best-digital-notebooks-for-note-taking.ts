@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "The reMarkable 2 is widely regarded for its paper-like writing texture, a genuine differentiator for note-taking comfort over a slick glass tablet screen. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn price, it's actually priced above Noteorius Smart Notebook with Pen and Folio, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Black and white display only.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+UCf2-LrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM4K63P3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM4K63P3",
     "description": "The Noteorius set captures notes the instant you write them, syncing to the app in real time rather than requiring a scan afterward. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Smaller ecosystem than Rocketbook or reMarkable.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM5RJPa2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C",
     "description": "SyncPen combines real-time sync with OCR and audio recording, useful for note-taking sessions where you want both the written notes and spoken context captured. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Smaller ecosystem than larger brands.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-39oI5gtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK",
     "description": "The Rocketbook Core is a simple, low-cost way to digitize notes, scanning completed pages directly into folders in your preferred cloud service. This is a reusable paper notebook (write with a pen, then scan the pages with a phone app to digitize them before wiping the pages clean and reusing the notebook).\n\nThe real tradeoff against that pick: Sync happens after scanning, not in real time.\n\nOn the other side, Requires a compatible erasable pen.",
     "specs": [
       "Reusable paper notebook, Type 1",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31PNIC3U3AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B33BQL8X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B33BQL8X",
     "description": "The Rocketbook Flip's compact notepad format suits quick, short-form notes better than a full letter-size notebook. This is a reusable paper notebook (write with a pen, then scan the pages with a phone app to digitize them before wiping the pages clean and reusing the notebook).\n\nOn the other side, Requires a compatible erasable pen.",
     "specs": [
       "Reusable paper notebook, Type 1",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4114LI7TXAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR2PZ5LC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR2PZ5LC",
     "description": "The Yuan set is a compact real-time smart pen and notebook combination, purpose-stated for note taking specifically. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Pen requires periodic charging.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/411Fba5TlmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM3WLT2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM3WLT2H",
     "description": "The Ophayapen set syncs notes to your phone in real time, useful for buyers who want to review or share notes from their phone shortly after writing. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nThe real tradeoff against that pick: Pen requires periodic charging.\n\nOn the other side, Bulkier overall than a paper-only notepad.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",

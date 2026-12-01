@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21+ncYri2CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000UEZ36W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000UEZ36W",
     "description": "SteelSeries QcK Medium Gaming Mousepad, Black, Non-Slip Silicone Rubber Base is the strongest all-around choice here. An optimal surface for mouse precision and performance, the proprietary micro-woven cloth makes the SteelSeries QcK trusted by pros around the world, with over 15 million sold. Tested by the top mouse sensor manufacturer, the high thread count and smooth surface optimize mouse tracking accuracy for both optical and laser sensors.\n\nAgainst SteelSeries QcK Gaming Mouse Pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Optimal surface for mouse precision and performance",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21D455bl6oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00WAA2704?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00WAA2704",
     "description": "SteelSeries QcK Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. The top choice of esports pros for nearly 20 years. Exclusive QcK micro woven cloth optimized for low and high dpi tracking movements.\n\nThe gap between this and SteelSeries QcK Medium Gaming Mousepad, Black, Non-Slip Silicone Rubber Base isn't in the essentials, it shows up in extra thick non slip rubber base eliminates unwanted movement.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Top choice of esports pros for nearly 20 years",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21+l+ta0vrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000V7ARAU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000V7ARAU",
     "description": "SteelSeries QcK Heavy is a strong alternative worth comparing directly against the top pick. Exclusive QcK micro-woven cloth optimized for low and high dpi tracking movements. Extra thick non-slip rubber base eliminates unwanted movement.\n\nWeighing this against SteelSeries QcK Medium Gaming Mousepad, Black, Non-Slip Silicone Rubber Base, suitable for lan-events due to heavy thickness ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Exclusive QcK micro-woven cloth optimized for low and high",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21H-FOwGo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004DCLJ6A?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004DCLJ6A",
     "description": "SteelSeries QcK+ Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick.\n\nSet next to SteelSeries QcK Medium Gaming Mousepad, Black, Non-Slip Silicone Rubber Base, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Item package quantity",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21DRMdo1poL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ1QYD97?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ1QYD97",
     "description": "SteelSeries QcK XL Performance Speed Gaming Mousepad, Extra Density is the top-tier pick in this comparison. The first collection of premium mousepads designed to match your playstyle. Crafted for gamers who thrive on fast-paced gaming, with an ultra-smooth surface for quick movements and split-second responsiveness.\n\nSteelSeries QcK Medium Gaming Mousepad, Black, Non-Slip Silicone Rubber Base covers similar ground, though high-grade, premium precision stitching enhances durability for smooth, fray-free edges is what tips the choice one way or the other.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "First collection of premium mousepads designed to match",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21DaHR9O0AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJSBR8K6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJSBR8K6",
     "description": "SteelSeries QcK Mouse Pad (Medium) is the best-value option in this roundup, priced lowest without a real capability gap. Legendary microfibre surface - the specially developed surface provides optimal precision and performance and makes the SteelSeries QcK the worldwide choice of professionals with over 15 million units sold. Pixel accurate tracking - the highly fine fabric and smooth surface have been extensively tested by leading mouse manufacturers.\n\nThe legendary micro fabric of the QcK series has made them the best selling mouse pads in the world, which is the main thing that distinguishes this pick from SteelSeries QcK Medium Gaming Mousepad, Black, Non-Slip Silicone Rubber Base.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Legendary microfibre surface - the specially developed surface",

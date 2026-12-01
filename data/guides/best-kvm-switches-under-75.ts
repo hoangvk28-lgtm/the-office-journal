@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ll9M3dnWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H",
     "description": "0 ports, three USB-An and one USB-C, the broadest port variety in this comparison for the lowest price, letting you connect a mix of modern USB-C peripherals and traditional USB-A devices without an adapter.\n\nIts adaptive EDID technology and two switching methods (button and wired remote) match the flexibility of pricier picks, and the package includes anti-slip rubber pads plus a stated lifetime Protection Plan, a specific commitment beyond the standard warranty terms seen elsewhere in this comparison.\n\nBest for buyers who want the broadest USB port variety and a lifetime protection plan at the lowest price in this comparison.",
     "specs": [
       "2-port HDMI KVM, 4K@60Hz, HDCP 2.2",
@@ -235,7 +235,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QnsJxP8rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2ZSZPY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2ZSZPY2",
     "description": "0, 2x HDMI) built directly into the unit, eliminating separate loose cables that can get lost or tangled.\n\nIts travel-friendly compact design specifically targets IT professionals who need to carry a switch between job sites, and the listing explicitly documents its maximum 1920x1200 resolution ceiling rather than an ambiguous 4K claim, a specific, honest spec worth noting.\n\nBest for buyers who want an established, IT-professional-oriented brand with a compact travel-friendly design.",
     "specs": [
       "2-port HDMI KVM, up to 1920x1200 resolution",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WyjbcyTQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB8C67C9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB8C67C9",
     "description": "This is the first hybrid pick in this comparison, accepting one USB-C input (from a MacBook or Thunderbolt-compatible laptop) and one HDMI input (from a desktop PC) simultaneously, rather than requiring both computers to use the same connection type.\n\n0 ports for a wired keyboard, mouse, or flash drive alongside the primary KVM function.\n\nBest for buyers who specifically need to switch between a USB-C MacBook and an HDMI desktop PC, with laptop charging built in.",
     "specs": [
       "Hybrid USB-C + HDMI inputs, 4K@60Hz HDMI output",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IF+A0UNLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHT32R56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHT32R56",
     "description": "This switch is built exclusively for two USB-C laptops rather than a mixed HDMI-and-USB-C setup, and it's explicitly upfront about its limitations: no laptop charging, no EDID emulation, and MacBooks only get mirrored rather than extended dual displays, details Cable Matters states clearly rather than leaving buyers to discover after purchase.\n\n0 ports and a wireless RF remote for switching, a specific combination none of the other picks in this comparison offer together.\n\nBest for buyers with two Windows or Linux laptops who want dual extended 4K displays and are willing to accept no laptop charging in exchange.",
     "specs": [
       "2x USB-C inputs, dual 4K@60Hz extended displays (Windows/Linux)",

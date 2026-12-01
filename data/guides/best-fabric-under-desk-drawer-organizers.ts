@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RyZolma3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCBCB1XL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCBCB1XL",
     "description": "BOLUO Stackable Storage Drawers Closet Organizers and Storage Fabric White is our overall pick in this lineup. These storage containers are stackable, vertical storage will save a lot of space, just use the rubber pads which coming with the box. With 2 large folding fabric drawers, each drawer support to 13 lbs, top support to 35lbs.\n\n1\"h) drawers super easy to slide in and out, which is the main thing that distinguishes this pick from WLIVE Nightstand.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Stackable storage drawers",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L5Uz6yJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FQ976B5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FQ976B5",
     "description": "WLIVE Nightstand is a strong alternative worth comparing directly against the top pick. This compact nightstand features 2 removable storage drawers that keep your bedtime essentials, books, electronics, or clothes neatly organized and within easy reach. Functions perfectly as a bedside table, small dresser, sofa side table, or storage organizer, seamlessly fitting your bedroom, living room, office, entryway, or kids' room.\n\nSide by side with BOLUO Stackable Storage Drawers Closet Organizers and Storage Fabric White, the real difference worth noting is this night stand built with a rock-solid steel frame that's ready for daily life.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "2 Fabric drawers",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YpYvY4LwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ",
     "description": "Homeify Under Desk Drawer Organizer Clamp-On is a strong alternative worth comparing directly against the top pick. Installs in minutes with no drilling required. Clear the clutter from your home and office desk with the modern hidden under desk drawer organizer.\n\nThe gap between this and BOLUO Stackable Storage Drawers Closet Organizers and Storage Fabric White isn't in the essentials, it shows up in the 2 pull out drawers were designed to fit all your office supplies in one tidy spot.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Installs in minutes with no drilling required",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c1OxwIMSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMXY1P8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMXY1P8H",
     "description": "SWTYMIKI Rolling Makeup Organizer Cart is a strong alternative worth comparing directly against the top pick. This makeup organizer cart is designed with 4 independent sections, meet all your makeup storage needs. This rolling makeup cart comes with four large drawers, offering ample room to store everything from palettes to nail kits and hair tools.\n\nHeld up against BOLUO Stackable Storage Drawers Closet Organizers and Storage Fabric White, both cover the basics equally well, what actually separates them is the minimalist white finish with gold-tone handles elevates your space with a chic touch.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Large capacity",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HciZhwdZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H25WP2WY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H25WP2WY",
     "description": "MAHANCRIS Small File Cabinet is a strong alternative worth comparing directly against the top pick. The small file cabinet has a non-woven fabric drawer to fit a4 or letter-size hanging files. Made of sturdy particleboard for strong weight capacity, this under desk storage also features a flexible fabric side pocket that can be installed on either side.\n\nEquipped with wheels, this rolling file cart can be easily placed beside or under your desk, a detail worth checking closely before choosing between this and BOLUO Stackable Storage Drawers Closet Organizers and Storage Fabric White.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "File cabinet with dividers",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FPCqEI5BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1WYHVLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1WYHVLH",
     "description": "Sbanmao Rolling File Cart is a strong alternative worth comparing directly against the top pick. 2 Non-woven fabric drawers: this rolling file cabinet includes two thick non-woven fabric drawers and matching hanging rods. The upper compartment of this filing cart is equipped with a detachable hanging bar, well-designed as a hanging file organizer for letter-size hanging folders.\n\nSet next to BOLUO Stackable Storage Drawers Closet Organizers and Storage Fabric White, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "2 Non-woven fabric drawers",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51frZ6eM4pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS34Q297?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS34Q297",
     "description": "TooCust 2 Pack Under Desk Storage Drawers Slide Out-Drill-On is a strong alternative worth comparing directly against the top pick. Self-adhesive or drilling assembly under desk drawer slide out - screws included! 2 Pack clear under desk drawers of different sizes.\n\nThe gap between this and BOLUO Stackable Storage Drawers Closet Organizers and Storage Fabric White isn't in the essentials, it shows up in special phone storage space, large enough for all phones from 4\" to 7\".\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Self-adhesive or drilling assembly under desk drawer slide out - screws included",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NpT9ei1mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTHNX3YH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTHNX3YH",
     "description": "DIMJ Drawer Organizers Clothes is the most affordable pick here that still clears the capability floor for this category. Drawers organizer storage can be used in a variety of scenarios, bedroom, living room, office, children's room are good choices. Dimj dresser organizer is made of high quality non-woven material, and the thickened design of the inner cardboard on all four sides of drawer organizer can make storage boxes firm and stable.\n\nBOLUO Stackable Storage Drawers Closet Organizers and Storage Fabric White lands in a similar spot overall, but the deciding factor between the two is drawer bins can be used for drawer storage for different sizes of drawers.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Multi-scene use",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VlfIIUXkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58",
     "description": "47 Cu Ft Fireproof Safe for Home Office is the top pick in this comparison. House fires do not give you time to search every drawer. 9 lb, giving it a more solid, substantial feel than lightweight safes in this size range.\n\n0 Cu ft Extra Large Safe Fireproof Waterproof and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: fire-resistant plaster insulation helps reduce heat transfer inside the safe, giving important papers and valuables added protection during a fire emergency.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "House fires do not give you time to search every drawer",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41U7ziyVB1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSDMDX4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSDMDX4M",
     "description": "0 Cu ft Extra Large Safe Fireproof Waterproof is the most affordable pick here that still clears the capability floor for this price tier. Made of reinforced low carbon alloy steel, pry-resistant thicken door, plus 4 solid living bolts, all make our safes for home tamper-proof and prevents forced entry, thus can better protect your valuables.\n\n47 Cu Ft Fireproof Safe for Home Office, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: with the metal storage box, you can storage ammo box, pistols or some other small items.\n\nChoose this if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The external size is 12.6\"d x 13.8\"w x 19.7\"h",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415rIb4rejL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCHFY321?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCHFY321",
     "description": "DAYI Biometric Fingerprint Safe Box is a strong alternative worth comparing directly against the top pick. Our most advanced biometric locking system allows you to access your valuables is as simple as a swipe of your finger, stores up to 25 users for multiple-user access.\n\n47 Cu Ft Fireproof Safe for Home Office and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: the dayi safe is equipped with a digital touchscreen keypad.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The dayi safe box is crafted with cutting-edge one-piece bending",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CiR1sl+JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ85DLBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ85DLBC",
     "description": "DAYI Biometric Fingerprint Safe Box (Dayi safe sets a new industry) is a strong alternative worth comparing directly against the top pick. Dayi safe sets a new industry benchmark in security with its state-of-the-art design standards. Experience convenience and top-notch security with our second-generation biometric locking system.\n\n47 Cu Ft Fireproof Safe for Home Office and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: unlock your safe with ease using the digital touchscreen keypad.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Dayi safe sets a new industry benchmark in security with its",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41psX-Nxf1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCFK7DB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCFK7DB2",
     "description": "8 Cuft Biometric Depository Drop Safe for Business is a strong alternative worth comparing directly against the top pick. 8 cubic feet large depository safe provides protection for cash, receipts, deposit slips, keys and other valuables against theft. The use semiconductor fingerprint reader which provide rapid and accurate fingerprint recognition and identification so you could quick access to your valuables.\n\n47 Cu Ft Fireproof Safe for Home Office, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: depository safe is designed with a deposit slot, making cash and documents storage a breeze, don't need to open the door, you can store items.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "13.78”(l) x 12.2”(w) x 25.6”(h)",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Uemk50cNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCYF6453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCYF6453",
     "description": "DAYI Fireproof Safe is the priciest pick in this lineup. Our fireproof safe, built from thick alloy steel and featuring a fire-resistant liner, offers superior fire protection. 8-inch diameter), a solid steel build, and pry-resistant hinge bars.\n\n47 Cu Ft Fireproof Safe for Home Office and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: the biometric safe is equipped with cutting-edge fingerprint recognition technology.\n\nThis one is the right call if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Our fireproof safe, built from thick alloy steel and featuring a",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M7+ORMEuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "1 and is built around fire resistant box, positioning it for small under 1000 buyers specifically.\n\nADVANCED FIRE PROTECTION is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for small under 1000, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "6.3 x 15.3 x 12.1 dimensions",

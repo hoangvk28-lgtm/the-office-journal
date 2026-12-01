@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41arN5TDQFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F533KMJ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F533KMJ2",
     "description": "Legal Size Plastic Envelopes with String Tie Closure is our overall pick in this lineup. The folders are 14x10x1 inch (36x26x3cm) in size and are suitable for fixed storage of legal size paper or other things. The see-through transparent design makes it easy to find out the documents you needed without opening it.\n\nFANWU Plastic Legal Size Envelopes with String Tie Closure covers similar ground, though expands to 1-1/4 inch, can easily hold no less than 200 sheets of paper is what tips the choice one way or the other.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Legal size envelopes",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MBscQQQxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088NZQY4R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088NZQY4R",
     "description": "FANWU Plastic Legal Size Envelopes with String Tie Closure is a strong alternative worth comparing directly against the top pick. 6 Packs expanding plastic legal size envelopes clear folders with closure. Expandable gusset design allow our clear plastic legal size envelopes holds 200 sheets paper.\n\nAcid free and PVC free poly material, sturdy and durable, a detail worth checking closely before choosing between this and Legal Size Plastic Envelopes with String Tie Closure.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Side-opening poly envelopes",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n-czRtzfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ZDK2578?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ZDK2578",
     "description": "Legal Size 13 Pocket Accordian File Organizer Expanding File Folder for FC A4 is a strong alternative worth comparing directly against the top pick. 5”, legal size 13 pockets expanding file folder holds more than 400 sheets of both letter and legal size paper. Holds up to 400 sheets capacity.\n\nAgainst Legal Size Plastic Envelopes with String Tie Closure, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Legal size",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VyWSEeZxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000BQYA72?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000BQYA72",
     "description": "Mead Wallet, Legal Size, 10\" x 15\" Reddish Brown (35240) is a low-cost pick that doesn't skip the essentials. Ideal for storing, organizing or transporting legal size papers. Wallet expands up to 2\" for extra storage.\n\nLegal Size Plastic Envelopes with String Tie Closure lands in a similar spot overall, but the deciding factor between the two is 10\" X 15\" overall size is well suited to storing several documents.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Ideal for storing, organizing or transporting legal size papers",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CTy+B5ejL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07MKMY85L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07MKMY85L",
     "description": "ENGPOW Fireproof Expanding File Organizer with 13 Pockets is a strong alternative worth comparing directly against the top pick. Not only can you put your file folder at home, office, car, it's also a good decision to put it in the safe box.\n\nLegal Size Plastic Envelopes with String Tie Closure is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Double layers protection",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+TN1TNltL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FC4BGDR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FC4BGDR",
     "description": "Enyuwlcm PU Leather A4 File Folder Document Holder Waterproof Portfolio is a strong alternative worth comparing directly against the top pick. This leather envelope folder surface made by PU leather which waterproof and easy to take in hand or in your backpack. 78inch expanding width which suitable for a4 paper, letter size file.\n\nLegal Size Plastic Envelopes with String Tie Closure is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Stylish and attractive",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+rNRtyzML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RY5MS76?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RY5MS76",
     "description": "The Folio® Important Document Organizer by Savor is the priciest pick in this lineup. A document organizer designed to protect papers from getting lost. Folders with pockets and a table of contents help track where documents live, while 33 hand-illustrated labels show what to save.\n\nLegal Size Plastic Envelopes with String Tie Closure is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Keep important documents safe",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RIozD5IJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006OM09Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006OM09Y",
     "description": "LION Expand-N-File Poly Expanding Wallet (48150-BK) is a strong alternative worth comparing directly against the top pick. 5 Inch sturdy canvas cloth gusset.\n\nHeld up against Legal Size Plastic Envelopes with String Tie Closure, both cover the basics equally well, what actually separates them is elastic band & button closure.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "2.5 Inch sturdy canvas cloth gusset",

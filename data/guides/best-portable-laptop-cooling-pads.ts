@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/412Uv1YKYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ",
     "description": "35 lbs and explicitly describes itself as suited to store in a laptop bag for travel, genuine portability language rather than an incidental small size. Aluminum alloy construction adds durability without excessive weight.\n\nExplicitly stated as travel-portable in its own listing. On price, it comes in below Coolertek Portable Slim Quiet Laptop Cooling Pad Stand, which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "About 1.35 lb weight",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51m8DcjqrzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QXJN1RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QXJN1RK",
     "description": "\"Slim\" and \"portable\" both appear directly in this product's own name, and its feature list explicitly states it fits in a laptop bag for travel. Two blue LED fans keep the design simple, and a metal mesh surface adds durability.\n\nOn the other side, USB-An only, no USB-C.",
     "specs": [
       "Slim portable design",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/410pXzOXGIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN",
     "description": "\"Slim Portable\" is stated directly in this product's own name despite its unusually high 12-fan count, an interesting combination of strong airflow and a travel-conscious design. Five height settings and dual USB ports with a phone holder round out the feature set.\n\nOn the other side, Higher price than the simplest portable picks.",
     "specs": [
       "12 quiet fans",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "\"Portable Slim Laptop Cooler\" appears directly in this product's name, and its 3-fan design balances real airflow with a travel-conscious build. No external power adapter is needed, powered directly by the laptop's USB port.\n\nThe real tradeoff against that pick: Only 2 height settings.\n\nOn the other side, Compatible up to 17 inches, check fit for larger laptops.",
     "specs": [
       "Portable slim design per listing",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "\"Slim Portable USB Powered\" is stated directly in this product's name, and it's one of the most established pads in this research pool by review volume. Three ultra-quiet fans and a metal mesh surface provide the core cooling function.\n\nOn the other side, No RGB or extra styling if that matters to you.",
     "specs": [
       "Slim portable design per listing",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "This pad doesn't use \"portable\" in its own name, but its 5-fan layout with selectable 1, 4, or 5-fan modes gives genuine flexibility for lighter travel use (run fewer fans, save battery draw) versus full cooling at a desk. Six adjustable height settings add ergonomic range.\n\nOn the other side, Heavier than the lightest picks in this guide.",
     "specs": [
       "5 fans, selectable 1/4/5-fan modes",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51uaAp0-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV",
     "description": "6 inch laptops, this pad's honeycomb metal mesh and 5-fan layout (1 small, 4 large) provide solid airflow in a footprint that stays proportional to smaller, more travel-friendly laptop sizes. A metal bar elevation mechanism with 5 height settings rounds out the ergonomic design.\n\nThe real tradeoff against that pick: Not explicitly branded as a travel product itself.\n\n6 inches, not for larger laptops.",
     "specs": [
       "12-15.6 inch laptop range",

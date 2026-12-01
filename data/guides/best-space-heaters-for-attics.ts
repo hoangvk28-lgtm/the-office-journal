@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S5weDMlcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H3KWR1B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H3KWR1B",
     "description": "Comfort Zone Hard-Wired Ceiling Mount Garage Space Heater with Remote is the strongest all-around choice here. Maximize your available floor space with the space-saving design of this fan-forced heater. Constructed with high-quality heavy gauge steel, the body of this commercial heater is built to withstand the challenging conditions of poorly insulated areas.\n\nSet next to Dura Heat Electric Forced Air Heater, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Optimal space utilization",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41neiHB6KhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00RH6PJ1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00RH6PJ1K",
     "description": "Dura Heat Electric Forced Air Heater is a strong alternative worth comparing directly against the top pick. Adjustable stand allows directional adjustments.\n\nComfort Zone Hard-Wired Ceiling Mount Garage Space Heater with Remote lands in a similar spot overall, but the deciding factor between the two is rugged steel construction.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Built-in thermostat.- overheat shut-off",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zgQS-bMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009F1SWH8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B009F1SWH8",
     "description": "Comfort Zone 5000W Ceiling Mounted Garage Heater, 240V Electric Shop Heater is a strong alternative worth comparing directly against the top pick. With its ceiling-mount design and hard-wired installation, this fan-forced heater is well suited to spaces like warehouses, garages, and storage areas where floor space is limited. Constructed from heavy-gauge steel, the body of this commercial heater exhibits exceptional durability, making it highly resistant to the temperature fluctuations commonly found in poorly insulated areas.\n\nComfort Zone Hard-Wired Ceiling Mount Garage Space Heater with Remote is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Efficient ceiling mount",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4113K2MWxnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZX9K5M3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZX9K5M3",
     "description": "COMFORT ZONE Milkhouse Utility Space Heater with Thermostat is the best-value option in this roundup, priced lowest without a real capability gap. Features a traditional, rugged utility shape suitable for garages, basements, or workshops. Constructed with a sturdy metal exterior built to withstand utility environments.\n\nComfort Zone Hard-Wired Ceiling Mount Garage Space Heater with Remote is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Milkhouse style design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sBlt8nyoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLJTSTDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLJTSTDC",
     "description": "InoKraft 7500W Electric Garage Heater is the premium option here, positioned above the rest on price. Powerful 7,500w heating--immerse yourself in cozy comfort with inokraft max heat powerful 240v 7,500 watt fan-forced wall heater, well suited to heating up large spaces quickly. Precise temperature control & eco mode--precise temperature control, the built-in digital thermostat allows you to easily adjust the temperature from 40°f to 99°f and set a 1-24 hour timer for worry-free operation.\n\nComfort Zone Hard-Wired Ceiling Mount Garage Space Heater with Remote is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Powerful 7,500w heating--immerse yourself in cozy comfort with inokraft",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F9qdUPelL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GDWTHRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GDWTHRQ",
     "description": "Remington LP Forced Air Heater is a strong alternative worth comparing directly against the top pick. With 60,000 btus of forced air heat, this propane heater quickly warms spaces up to 1,500 square feet, making it well suited to construction sites, workshops, garages, and barns. Featuring heavy-duty steel construction, this heater is designed to handle the demands of job sites; weighing just 11 pounds, the heater is easy to take with you wherever you go.\n\nAgainst Comfort Zone Hard-Wired Ceiling Mount Garage Space Heater with Remote, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Heat your space",

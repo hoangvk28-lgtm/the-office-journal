@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413An7mLv8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY",
     "description": "Sceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R is the top pick in this comparison. Seamlessly link your devices to our two HDMI ports and two displayport providing up to 240hz refresh rate, ensuring not only versatile connectivity but also a buttery-smooth visual experience for both work and play. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free.\n\n5 Inch 240Hz Gaming Monitor.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Seamless connectivity & performance",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516mPPUdjDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3P78F36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3P78F36",
     "description": "5 Inch 240Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. With a blazing 240hz refresh rate, motion stays fluid and blur‐free, so you can track enemies faster, react quicker, and stay ahead in every firefight. Whether you're gaming, working, or streaming, enjoy crisp visuals with vivid, true-to-life colors.\n\nSceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Blazing 240hz refresh rate",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mbktHibYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2348Q9Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2348Q9Z",
     "description": "ASUS TUF VG279QM5A 27 Inch 1080p 240Hz Fast IPS G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. Features a 1920 x 1080 resolution fast ips panel with 240hz refresh rate for fast paced gameplay. 3ms (min) response time for sharp gaming visuals with high frame rates.\n\nSceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R, displaywidget center enables easy osd access and monitor settings adjustments with a mouse ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27-Inch full HD fast ips display",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b7IGf2CkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494",
     "description": "Dell 27 240Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5ms response time provide crisp visuals and fluid movement with less input lag. Freesync premium and HDMI vrr eliminate tearing for smooth, responsive PC and console gameplay.\n\nSide by side with New! 5ms response with excellent color accuracy across wide ips viewing angles.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Smooth motion",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Uvkpvhc2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2",
     "description": "LG 27GX704A-B 27-inch Ultragear QHD (2650x1440) OLED Gaming Monitor 240Hz is a strong alternative worth comparing directly against the top pick. 03ms response time on a glossy, bright 27” qhd oled display. The brilliant oled display brings every scene to life with jaw-dropping color and intensity.\n\nSceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience ultra-smooth, tear-free gameplay with up to 240hz refresh",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AbX+5pKZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF5HXGJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF5HXGJK",
     "description": "AOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE is a strong alternative worth comparing directly against the top pick. 27” Qhd ips display: enjoy stunning detail and vibrant color with a 2560x1440 quad HD resolution on a 27-inch ips panel, offering wide viewing angles and precise image quality. 3ms mprt for minimal blur and maximum clarity.\n\nCustomize your setup with -3° to +21° tilt range for ergonomic positioning, a detail worth checking closely before choosing between this and New! Sceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27” Qhd ips display",

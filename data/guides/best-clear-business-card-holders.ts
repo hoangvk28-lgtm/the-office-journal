@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-WR1eRFaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZGVMN8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZGVMN8N",
     "description": "Uniclife 4 Pack Acrylic Business Card Holder for Desk is our overall pick in this lineup. 5 mm thick acrylic, the business card holder for desk combines sleek transparency with exceptional sturdiness. 6\" wide slot, the business card stand accommodates up to 50 standard business cards.\n\nFrom office to home and beyond, this business card organizer instantly elevates any tabletop, a detail worth checking closely before choosing between this and HSYMQ Acrylic Business Card Holder for Desk.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Clear & robust acrylic",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ffnrnxkKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Y1SPGVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Y1SPGVC",
     "description": "HSYMQ Acrylic Business Card Holder for Desk is the most affordable pick here that still clears the capability floor for this category. Each business card holder can fit 40-50 cards, clear business card holder is ideal for creating an organized and professional desktop or countertop. For desk has extensive use.\n\nSide by side with Uniclife 4 Pack Acrylic Business Card Holder for Desk, the real difference worth noting is light weight, simple and elegant design.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Each business card holder can fit 40-50 cards",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41j7U1pihCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081ZYZJ99?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081ZYZJ99",
     "description": "Qizpcer 4 Pack Clear Plastic Business Card Holder, Acrylic Business Card Display is a strong alternative worth comparing directly against the top pick. Package 4 clear acrylic desktop business card holders. Business card holders made of high quality acrylic.\n\nHeld up against Uniclife 4 Pack Acrylic Business Card Holder for Desk, both cover the basics equally well, what actually separates them is compartment holds about 30-50 business cards.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Package 4 clear acrylic desktop business card holders",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3130XUaHkLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Y1WDJ36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Y1WDJ36",
     "description": "HSYMQ 8 Pack Acrylic Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. Each business card holder can fit 40-50 cards, clear business card holder is ideal for creating an organized and professional desktop or countertop. For desk has extensive use.\n\nHeld up against Uniclife 4 Pack Acrylic Business Card Holder for Desk, both cover the basics equally well, what actually separates them is light weight, simple and elegant design.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Each business card holder can fit 40-50 cards",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZpTkfYtkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1GS3XLN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1GS3XLN",
     "description": "WATMTIN 3 Pcs Acrylic Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. The desktop business card stand is made of sturdy and durable acrylic material.\n\nSet next to Uniclife 4 Pack Acrylic Business Card Holder for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "You will receive 3 pcs acrylic business card stand display measuring 3.5 x",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AGM4urvxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08211P47L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08211P47L",
     "description": "Qizpcer 16 Pack Clear Desktop Business Card Holder Display is the priciest pick in this lineup. Package 16 clear acrylic desktop business card holders. Business card holders made of high quality acrylic.\n\nSide by side with Uniclife 4 Pack Acrylic Business Card Holder for Desk, the real difference worth noting is compartment holds about 30-50 business cards.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Package 16 clear acrylic desktop business card holders",

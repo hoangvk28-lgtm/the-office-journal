@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "117",
     "imageUrl": "https://m.media-amazon.com/images/I/41WX5LqZcIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKDY3QMT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKDY3QMT",
     "description": "This pick's own product name includes 'organizer,' 'tote bag,' and 'filing box' terminology all together, directly illustrating the three-way overlap this guide addresses. Its semi-rigid internal frame organizes hanging folders beyond a simple single-pocket design.",
     "specs": [
       "Semi-rigid frame with genuine organization structure",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "29",
     "imageUrl": "https://m.media-amazon.com/images/I/41sV+9i1pGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKDYHRHF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKDYHRHF",
     "description": "This larger variant of the same organizer-tote design accommodates more document categories within its internal structure, at a moderate price increase over the standard size.",
     "specs": [
       "Larger organizational capacity",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "84",
     "imageUrl": "https://m.media-amazon.com/images/I/31SD47V9S6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRFNCHJZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRFNCHJZ",
     "description": "This pick's own name combines 'file folder organizer,' 'hanging file,' and 'tote bag' language, again confirming the overlap this guide addresses, while its lid adds genuine organizational and protective structure beyond an open-top single-pocket tote.",
     "specs": [
       "Lid adds organizational structure",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "2,150",
     "imageUrl": "https://m.media-amazon.com/images/I/41NoJhPJlCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ2FNCTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ2FNCTQ",
     "description": "Honesty note: this isn't specifically a hanging-file organizer tote, but its genuine multiple pockets represent real internal organization structure, the specific spec this guide focuses on, and it carries the highest review count of any pick here.",
     "specs": [
       "Multi-pocket organization",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "77",
     "imageUrl": "https://m.media-amazon.com/images/I/41c0VaamgBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWRNWZKZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWRNWZKZ",
     "description": "Another UNICITII variant combining all three terminology types ('tote bag,' 'organizer box,' 'filing box') in its own name, at a slightly lower rating than the top pick from the same brand family.",
     "specs": [
       "Soft-sided with organizational structure",

@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31pJxaKyuAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3W1S3ST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3W1S3ST",
     "description": "A single-person soundproof pod booth with acoustic panels, sized for one occupant at H92in W43in D40in exterior dimensions. Amazon's listing does not include a star rating or review count, so buyers are working from the manufacturer's own description rather than verified feedback.\n\nSince acoustic-insulating wall thickness eats into interior space, the usable footprint inside will be meaningfully smaller than the 43in by 40in exterior dimensions suggest, plan a physical mockup or ask the seller for interior clearances before ordering. No formal STC or NRC test data is disclosed for the acoustic claim.\n\nAcoustic panel construction for a single-occupant workspace.",
     "specs": [
       "Single-person workspace",
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DQC0oZUHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBLCYZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBLCYZX",
     "description": "A solo, single-occupant pod on wheels and feet, with a built-in table, LED lighting, and USB ports, positioned as the most mobile option in this pool. Its listing is one of the few in this category that mentions ventilation at all, describing it as \"Silent Ventilation,\" though no airflow rate, CFM figure, or independent test data backs that claim.\n\nAmazon's listing does not include a star rating or review count. The wheels make repositioning within a room realistic, but this is still a heavy, large structure that needs freight delivery and real floor-loading consideration, wheels do not substitute for verifying weight limits on an upper-floor apartment or shared office.\n\nBuilt-in table, LED lighting, and USB ports included. Both are worth keeping in mind before deciding.",
     "specs": [
       "Solo (single-occupant) pod",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KSQuhuwNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62Z8CFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62Z8CFF",
     "description": "A one-to-two-person pod at W55in D48in H92in exterior dimensions, one of the few listings in this pool to explicitly state a small occupancy range rather than a single fixed number. Amazon's listing does not include a star rating or review count.\n\nThe wider W55in footprint compared to the strictly solo pods gives a bit more room for a second occupant or a visitor chair, though interior usable space will still run smaller than the exterior dimensions once acoustic wall thickness is accounted for. No STC/NRC data or ventilation specs are disclosed.",
     "specs": [
       "1 to 2 person capacity",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31FLR-RdCvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRNJWS8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRNJWS8Q",
     "description": "The largest and most expensive pod in this research pool, sized for 4 to 6 people at H92in W91in D70in exterior dimensions and shipping with a desk included. Amazon's listing does not include a star rating or review count, so group-size claims and build quality are unverified beyond the manufacturer's own description.\n\nA structure this large means real freight delivery logistics, multi-person assembly, and floor-loading verification are not optional, budget for professional installation and confirm ceiling height and doorway clearance well before delivery. Ventilation for a 4-6 person enclosed space over a multi-hour meeting is not addressed in the listing, worth asking the seller about directly.\n\nShips with a desk included. That said, no star rating or review count available from Amazon.",
     "specs": [
       "4 to 6 person capacity",

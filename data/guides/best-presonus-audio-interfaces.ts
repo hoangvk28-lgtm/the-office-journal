@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31o0MuDJaPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08D8R6VFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08D8R6VFC",
     "description": "PreSonus AudioBox 96 25th Anniversary USB Audio Interface is the top pick in this comparison. 0 interface for personal and portable recording. 2 high-quality class-a mic preamps make it easy to get a great sound.\n\nHeld up against PreSonus AudioBox Go Creator Complete Studio Bundle, both cover the basics equally well, what actually separates them is 2 high-headroom instrument inputs to record guitar, bass, and your favorite line-level devices, plus MIDI I/o.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Value-packed 2-channel USB 2.0 interface for personal",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YCvyrpd-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB3WJDDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB3WJDDG",
     "description": "PreSonus AudioBox Go Creator Complete Studio Bundle is a strong alternative worth comparing directly against the top pick. Presonus audiobox go USB audio interface, surprisingly powerful ultra-compact audio interface for portable music performance and production. Studio one 6 artist edition.\n\nWeighing this against PreSonus AudioBox 96 25th Anniversary USB Audio Interface, presonus m7 microphone, versatile cardioid condenser microphone with mic stand adapter and windscreen ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Presonus audiobox go USB audio interface, surprisingly",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41arA0EcHOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1Q9TD6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1Q9TD6J",
     "description": "Fender AudioBox GO USB Audio Interface is the most affordable pick here that still clears the capability floor for this category. Ultra-compact 2x2 USB-C audio interface with pristine 24-bit/96 kHz converters for music, podcasts, and mobile recording. Unlock the complete fender amp & FX pack in the fender studio app to access a full collection of authentic fender amp models and effects for crafting inspiring guitar and bass tones.\n\nPreSonus AudioBox 96 25th Anniversary USB Audio Interface lands in a similar spot overall, but the deciding factor between the two is XLR mic/line combo input with switchable +48v phantom power for clear, detailed vocal and instrument capture.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Ultra-compact 2x2 USB-C audio interface with pristine",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ScAUDFKAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N557CYK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N557CYK",
     "description": "PreSonus AudioBox GO is a strong alternative worth comparing directly against the top pick. Ultra-compact, versatile USB-C audio interface for home and mobile recording with professional sound quality. Get started right away with studio one prime DAW recording software and studio magic software bundle including music tutorials, tons of sound samples and virtual instruments.\n\nHeld up against PreSonus AudioBox 96 25th Anniversary USB Audio Interface, both cover the basics equally well, what actually separates them is audiobox go is powered by your connected USB-C device so no need for an additional power supply, works great with both apple and android devices.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Ultra-compact, versatile USB-C audio interface for home",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xP3dLMkSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DBGNZT1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DBGNZT1",
     "description": "PreSonus AudioBox USB 96 25th Anniversary Studio Recording Package is a strong alternative worth comparing directly against the top pick. Everything you need to record and produce at home in a single purchase. Rugged audiobox USB 96 audio/MIDI interface for recording vocals and instruments.\n\nThe gap between this and PreSonus AudioBox 96 25th Anniversary USB Audio Interface isn't in the essentials, it shows up in versatile m7 large-diaphragm condenser microphone; ideal for vocals, acoustic instruments, and more.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Everything you need to record",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CRx5njyDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDJHVJ25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDJHVJ25",
     "description": "PreSonus AudioBox 96 25th Anniversary USB Audio MIDI Interface Recording Bundle is the priciest pick in this lineup.\n\nSet next to PreSonus AudioBox 96 25th Anniversary USB Audio Interface, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Features a 24-bit/96 kHz USB 2.0 audio",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51B59rvq46L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W14QJT8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W14QJT8",
     "description": "PreSonus AudioBox USB 96 Recording Bundle with Condenser Microphone Shockmount is a strong alternative worth comparing directly against the top pick. & instruments - studio microphone delivers wide frequency response, high sensitivity and a cardioid pickup pattern for natural, detailed vocal capture and reduced room noise. Professional suspension shockmount isolates the microphone from stand vibrations, desk bumps and rumble.\n\nPreSonus AudioBox 96 25th Anniversary USB Audio Interface is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "To 2×2 studio interface with 24-bit/96 kHz",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lIe0N1UyS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097TXCG85?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097TXCG85",
     "description": "0 Recording Interface and Studio One Artist is a strong alternative worth comparing directly against the top pick. 0 interface for personal and portable recording. Records at up to 24-bit/96khz professional-standard digital resolution.\n\nWeighing this against PreSonus AudioBox 96 25th Anniversary USB Audio Interface, dual preamplifiers with combo inputs let you record microphone- and instrument-level audio ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Value-packed 2-channel USB 2.0 interface for personal",

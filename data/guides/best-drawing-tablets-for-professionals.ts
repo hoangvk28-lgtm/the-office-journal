@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dg0u64kJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZJL6W4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZJL6W4P",
     "description": "A full-glass design with 8 touch keys eliminates the PVC frame on three sides, and the 130% SRGB (92% NTSC) full-laminated screen reduces parallax versus non-laminated displays at this size. An anti-glare film ships pre-applied at the factory to avoid bubbling.\n\nThe battery-free AP32 pen delivers 8192 pressure levels with tilt support, and eight replacement nibs live in the included pen holder. A 1000:1 contrast ratio sharpens image clarity, and the OSD menu (accessed via a 6-second menu button hold) lets you adjust color, hue, and saturation directly on the display.",
     "specs": [
       "21.5in full-laminated, 130% SRGB",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bXstrX4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD",
     "description": "Full-laminated construction combines the glass and screen directly, targeting virtually no parallax, and the FHD display covers 88% NTSC (Adobe RGB ≥91%, SRGB ≥123%) across a 178-degree viewing angle. Sixty degrees of tilt support means shading adjustments happen by tilting the pen, not fighting software settings.\n\nA single red dial handles zoom, brush size, and canvas flip in one control, positioned for natural drawing posture, backed by eight customizable shortcut keys. The battery-free stylus runs 16,384 pressure levels at a low initial activation force and 220 RPS report rate, with a multifunctional case doubling as a stand and holding eight replacement nibs.",
     "specs": [
       "13.3in full-laminated, 16,384 pressure",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wwoS5wWSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6Y18Y5P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6Y18Y5P",
     "description": "A single full-featured USB-C port handles direct connection to Mac, Windows, Chromebook, or Android without extra dongles (legacy HDMI users get a separate 3-in-1 cable). The X3 Pro smart chip stylus delivers 16,384 pressure levels, 2x standard 8192 tablets, with ultra-low initial activation force and a built-in tail eraser.\n\nFull lamination eliminates the air gap between glass and LCD for genuine parallax elimination, backed by a 99% SRGB, 89% Adobe RGB, 95% P3 cinema-grade gamut. A premium metal back panel dissipates heat faster than plastic rivals, and the tablet toggles between Pen Display and Pen Tablet modes to save laptop battery.",
     "specs": [
       "13.3in FHD, 16,384 pressure, 95% P3 gamut",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SNgdgYK9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJDRFFG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJDRFFG",
     "description": "58 pounds with a 33% narrower bezel than prior generations, the Artist 12 3rd maximizes drawing area for its footprint. Dual X-Dial wheels adjust brush size and canvas zoom simultaneously, claimed to save 40% operation time over single-dial designs.\n\nThe X4 chip pen delivers 16,384 pressure levels with 2g initial pressure and a claimed 50% faster response than prior generations, including 10 replacement nibs with magnetic attachment to prevent loss.",
     "specs": [
       "11.9in screen, 16,384 pressure, 1.58 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IiG1s0SSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31",
     "description": "0 brings genuine 16,384 pressure sensitivity with 2g initial activation force, and the thin nib with tilt auto-alignment specifically targets reduced parallax versus older Huion generations. 0 with nano-etching cuts glare and image noise while keeping the paper-textured surface intact.\n\n709 and 90% Adobe RGB. 7mm profile, it's portable despite the screen.",
     "specs": [
       "16,384 pressure levels, ΔE<1.5 factory calibrated",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vBlcShbYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079NWPZTG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079NWPZTG",
     "description": "The Medium size steps up the active area over the Small Intuos while keeping the same EMR battery-free pen and genuine Bluetooth wireless option. That extra room matters for users doing more detailed illustration work rather than quick sketches or signatures.\n\nSoftware and online training ship with every registered purchase, and the wireless connection works across a desk, couch, or classroom without a tether. Wacom's decades of EMR pen refinement remain the draw here over newer competing brands.",
     "specs": [
       "Medium active area, Bluetooth or wired",

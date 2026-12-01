@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "7,808",
     "imageUrl": "https://m.media-amazon.com/images/I/419pjtp0ZDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005T7XNDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005T7XNDK",
     "description": "This box's organizer lid is explicitly named in the product title and confirmed by the highest review count of any pick in this comparison, real evidence this hybrid feature works well for buyers rather than being a token add-on.\n\nConfirmed genuine organizer lid utility. On price, it's actually priced above Staples File Folder Tote, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Organizer compartments are modestly sized.",
     "specs": [
       "Genuine organizer compartments in the lid",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,128",
     "imageUrl": "https://m.media-amazon.com/images/I/317LJOZfFQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V",
     "description": "Honesty note: this box doesn't advertise a dedicated organizer lid, included as a budget comparison point for buyers deciding whether the organizer-lid premium is worth it over a standard closure-only lid.\n\nOn the other side, Included only for comparison purposes.",
     "specs": [
       "Standard closure lid, not organizer-specific",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "574",
     "imageUrl": "https://m.media-amazon.com/images/I/31C0AH1punL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6FGSF7Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6FGSF7Z",
     "description": "This box's lid is a latching closure design rather than an organizer-compartment lid, included as an alternative for buyers who want maximum capacity and a secure latch over the organizer function.\n\nOn the other side, Bulkier than standard-size boxes.",
     "specs": [
       "Latching lid, not organizer-specific",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "137",
     "imageUrl": "https://m.media-amazon.com/images/I/3124zqaZi+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QRWT4ZF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QRWT4ZF",
     "description": "This pick's 'XL Storage Lid' naming suggests the lid itself provides extra storage capacity, potentially organizer-style, verify the current listing's specific lid compartment details before ordering if organizer function is your priority.\n\nLetter/Legal File Box with Latching Lid, it costs more than IRIS USA 35 Qt. Letter/Legal File Box with Latching Lid. The real tradeoff against that pick: Verify exact organizer compartment details on current listing.\n\nOn the other side, Unnecessary if you only need one box.",
     "specs": [
       "XL storage lid, verify compartment details",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "7,808",
     "imageUrl": "https://m.media-amazon.com/images/I/415EMQdiz0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00TT1SX9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00TT1SX9Q",
     "description": "5 x 11 inches) and extra clearance, worth considering if you want a larger lid profile that may accommodate more organizer-style storage than a standard-height lid.\n\nOn the other side, No lock.",
     "specs": [
       "XL lid, disclosed dimensions",

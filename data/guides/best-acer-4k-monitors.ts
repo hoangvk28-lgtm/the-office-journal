@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is our overall pick in this lineup. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nThe gap between this and Acer Nitro 27in QHD 2560x1440 IPS 180Hz Gaming Monitor KG271U N3bmiipx isn't in the essentials, it shows up in immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412urGQRLsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8LH2VSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8LH2VSP",
     "description": "Acer Nitro 27in QHD 2560x1440 IPS 180Hz Gaming Monitor KG271U N3bmiipx is the most affordable pick here that still clears the capability floor for this category. The kg271u 27\" ips monitor with 2560 x 1440 qhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Quality visuals",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51J4jP+m0uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTMDVQ9J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTMDVQ9J",
     "description": "Acer Predator 27\" 4K 3840x2160 IPS 160Hz DFR 320Hz Gaming Monitor XB273K V5 is a strong alternative worth comparing directly against the top pick. This 27” uhd (3840 x 2160) display packs a fierce punch. Up to 320hz refresh rate: with a crisp 4K (3840 x 2160) resolution, a smooth 160hz refresh rate, and support from amd freesync premium technology, the predator xb273k v5 is sure to deliver flawless gameplay.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Resolution matters",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Oyz2tX33L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJVK87Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJVK87Y7",
     "description": "Acer Nitro 27in QHD 2560x1440 Curved 180Hz Gaming Monitor EDA270U Pbmiipx is a strong alternative worth comparing directly against the top pick. 27\" Wqhd (2560 x 1440) 1500r curved widescreen gaming monitor. Vesa mounting compliant (75 x 75mm).\n\n0 & 1 x audio out (display port and HDMI cable included) is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27\" Wqhd (2560 x 1440) 1500r curved widescreen gaming monitor",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41I70AF6k9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9HP796Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9HP796Q",
     "description": "5in QHD 2560x1440 Curved 180Hz Gaming Monitor EDA323QU S3 is a strong alternative worth comparing directly against the top pick. 5\" gaming monitor with 2560 x 1440 wqhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. The 180hz refresh rate speeds up the frames per second to deliver an ultra-smooth 2D motion scene.\n\nThe gap between this and Dell 27 Monitor S2725QS isn't in the essentials, it shows up in fast response time of 1ms enhanced gamers’ in-game experience.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Quick refresh rate",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41z8UT+hj-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDJBXNGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDJBXNGW",
     "description": "Acer 27in 4K 3840x2160 IPS 60Hz Office Monitor CB272K bmiprux is a strong alternative worth comparing directly against the top pick. The cb272k 27\" monitor with 3840 x 2160 uhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. A color gamut is a subset of colors, such as those in a specific color space.\n\nSet next to Dell 27 Monitor S2725QS, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "images",

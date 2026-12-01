@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vL4Y5ybYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3PZDLZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3PZDLZC",
     "description": "MUNBYN Bluetooth Thermal Label Printer is the strongest all-around choice here. Print ultra-clear at 72 pages/min, reducing errors and waste.\n\nWith munbyn thermal label printer, access 3,500+ elements, 2,000+ templates, and 80+ fonts, which is the main thing that distinguishes this pick from Primera® LX500 Color Label Printer 74275 4800 DPI Printer with Built-In Cutter.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Save wisely with munbyn realwriter series",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416qq21mu9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BWBCLIO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BWBCLIO",
     "description": "Primera® LX500 Color Label Printer 74275 4800 DPI Printer with Built-In Cutter is the premium option here, positioned above the rest on price. Prints labels up to 4\" wide x 24\" long. 4800 Dpi full-color photo-quality printing.\n\nSide by side with MUNBYN Bluetooth Thermal Label Printer, the real difference worth noting is thousands of labels options available.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Prints labels up to 4\" wide x 24\" long",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WSRxbOkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is the best-value option in this roundup, priced lowest without a real capability gap. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nMUNBYN Bluetooth Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "For home and small business",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CPhYSYWmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6N4KTXD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6N4KTXD",
     "description": "NIIMBOT Label Maker is a strong alternative worth comparing directly against the top pick. Pro bluetooth label maker newly upgraded printing clarity--300dpi. B21 pro label machine can print in both red and black colors at the same time.\n\nAgainst MUNBYN Bluetooth Thermal Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "New upgrades label machine",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZuCzq4JxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTYD7H28?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTYD7H28",
     "description": "Phomemo Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Phomemo bluetooth shipping label printer supports wireless printing through bluetooth connection. For PC, windows, mac os, chrome os, and linux systems.\n\nWeighing this against MUNBYN Bluetooth Thermal Label Printer, phone and tablet start print - step 1: download the app 'labelife' ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print wirelessly",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k590ck2aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR9XDQRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR9XDQRJ",
     "description": "Liene PixCut S1 Inspire Kit is a strong alternative worth comparing directly against the top pick. All-in-one convenience - print and cut in one step. Ai image extraction & precision cutting - unleash your creativity with the ai image extraction feature that automatically recognizes and extracts subjects from your photos.\n\nHeld up against MUNBYN Bluetooth Thermal Label Printer, both cover the basics equally well, what actually separates them is high-resolution prints - vivid and true-to-life colors.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "All-in-one convenience - print and cut in one step",

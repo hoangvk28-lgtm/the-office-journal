@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51omCdJ-stL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T72KRVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T72KRVX",
     "description": "SOULWIT 3 Pcs Silicone USB Cable Holder Clips is the top pick in this comparison. The package comes with 3 cable holders, good enough to keep all your messy cables organized and accessible in the positions you require. The cable clips are made of soft material, which is non-magnetic, anti-static, and flexible.\n\nSet next to Abnii 50 PCS Hook and Loop Cable Ties, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Package comes with 3 cable holders",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FQJZOv-DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY7TLM9P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY7TLM9P",
     "description": "Abnii 50 PCS Hook and Loop Cable Ties is a strong alternative worth comparing directly against the top pick. If you plan to use the self-adhesive cable ties on a wall, please apply the product first without securing the cables. Equipped with premium double coated tissue tape, providing secure sticking power on tiles, plastic, and painted walls.\n\nSet next to SOULWIT 3 Pcs Silicone USB Cable Holder Clips, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Widely usage",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k966wKO6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ",
     "description": "Lamicall 6 Pack Rotatable Cord Organizer is a strong alternative worth comparing directly against the top pick. Tired of cables getting stuck or popping out with traditional clips? Our cord holder clips are equipped with a spring open-close mechanism that combines a 60° rotation shaft and a thoughtfully angled opening.\n\nThe gap between this and SOULWIT 3 Pcs Silicone USB Cable Holder Clips isn't in the essentials, it shows up in tired of sticky mess and damaged surface from ordinary adhesive?.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Tired of cables getting stuck or popping out with traditional clips",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jnW29OITL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B687J37D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B687J37D",
     "description": "N NOROCME 192 PCS Cable Management Kit 4 Wire Organizer Sleeve is the premium option here, positioned above the rest on price. Made of highly sturdy and quality materials the components included in this kit are built to las, ensuring clutter free organization of your cords and cables for years to come. Our wire loom is split and easy to load wires.\n\n5 inches in width, which is the main thing that distinguishes this pick from SOULWIT 3 Pcs Silicone USB Cable Holder Clips.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Cable management kit",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O2vlYWoLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNSYPZBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNSYPZBQ",
     "description": "Flezoo 12PCS Black Adhesive Cable Clips Cord Organizer for Wire Management is a low-cost pick that doesn't skip the essentials. The product includes a total of 12 packs of black cable clips. Our adhesive cable clips are well-designed and can firmly adhere to various surfaces such as wood, wall, plastic, glass, metal, or rubber.\n\nSimply peel off the protective film from the cable holder and apply it to the desired surface, which is the main thing that distinguishes this pick from SOULWIT 3 Pcs Silicone USB Cable Holder Clips.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Packaging instructions",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dUxv8gQhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7",
     "description": "9 Pack Cord Organizer Magnetic Cable Clips Adhesive Wire Management 1s Lock is a strong alternative worth comparing directly against the top pick. Secure magnetic grasp opening and closing allow easy cord in, and powerful magnetic lock the organizer firmly to hold any charging head without falling off, more convenient to pull the cables out for smoothly using. Please clean the desired surface with rubbing alcohol (not household cleaners) before sticking, keep pressing for 30 seconds to enhance the adhesion of the sticky pad.\n\nSet next to SOULWIT 3 Pcs Silicone USB Cable Holder Clips, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Keeping all cords organized",

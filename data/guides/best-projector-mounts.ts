@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3116E4TnCNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4QXZBPN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4QXZBPN",
     "description": "BAISHUN Projector Mount is the top pick in this comparison. 4 lbs (2 kg), this wall mount delivers strong stability. 360° adjustability: achieve the well suited viewing angle every time with 30° upward tilt, 90° downward tilt, 360° rotation, and 180° arm adjustment.\n\nHeld up against WALI Universal 3-in-1 Projector Ceiling Wall Mount for LCD/DLP Projectors, both cover the basics equally well, what actually separates them is mounts to wall or ceiling with a simple 3-hole setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Stable & durable",
@@ -233,7 +233,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wF3TIUgaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LLXMDQ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LLXMDQ4",
     "description": "WALI Universal 3-in-1 Projector Ceiling Wall Mount for LCD/DLP Projectors is the priciest pick in this lineup. Universal projector mount bracket for both ceiling and wall installation. Made of high-grade steel, support up to 44lbs.\n\nBAISHUN Projector Mount lands in a similar spot overall, but the deciding factor between the two is tilt +/- 15 degrees and swivel +/- 8 degrees.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "Universal projector mount bracket for both ceiling",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315AUgjJeoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN783HGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN783HGB",
     "description": "CroBlissful Foldable Projector Wall Mount is a strong alternative worth comparing directly against the top pick. 6 lbs; its structural integrity helps keep devices securely in position.\n\nAgainst BAISHUN Projector Mount, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Sturdy and durable",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nXhYi8F5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HCJRBY9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HCJRBY9",
     "description": "Tonalee Projector Mount Wall or Ceiling Projection Mount Bracket with is a strong alternative worth comparing directly against the top pick. The projector mount used in this projector mount should have the following conditions: 1. Newly designed 3-in-1 retractable projector mounts from ceiling, including flush ceiling installation; telescoping arm ceiling installation; wall installation.\n\nThis wall mount projector bracket, with solid construction made entirely of high grade steel, supporting projectors up to 40 lbs, wall-hanging 20 lbs, which is the main thing that distinguishes this pick from BAISHUN Projector Mount.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "Projector mount used in this projector mount",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416gYhzjndL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS6KDMDH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS6KDMDH",
     "description": "Haweah 3-in-1 Projector Stand is a strong alternative worth comparing directly against the top pick. High-strength abs construction with reinforced dual-arm structure and solid square base supports up to 3kg. Supports desktop, wall, and ceiling installation to fit any scenario, ideal for home theaters, offices, and bedroom movie nights.\n\nThe gap between this and BAISHUN Projector Mount isn't in the essentials, it shows up in supports 360° rotation and 180° forward/backward tilt adjustment.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Premium abs material & stable support",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FeO6mT0iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQ6DVFY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQ6DVFY",
     "description": "BAISHUN Projector Stand is a strong alternative worth comparing directly against the top pick. 4 lbs (2 kg), this wall mount delivers strong stability. 360° adjustability: achieve the well suited viewing angle every time with 30° upward tilt, 90° downward tilt, 360° rotation, and 180° arm adjustment.\n\nHeld up against BAISHUN Projector Mount, both cover the basics equally well, what actually separates them is mounts to wall or ceiling with a simple 3-hole setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "Stable & durable",
@@ -373,7 +373,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312HiezphJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHKWBTF3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHKWBTF3",
     "description": "WALI Mini Foldable Projector Wall Mount with 360° Rotating Gimbal is a strong alternative worth comparing directly against the top pick. 4lbs, fits most small projectors with screw mounting holes for home, office, or classroom. Fully adjustable projector mount wall: tilt +/- 180 degrees, rotate +/- 180 degrees, 360 degree rotation.\n\nHeld up against BAISHUN Projector Mount, both cover the basics equally well, what actually separates them is transforms between wall mount and ceiling mount setups freely based on usage scenarios, applies to living rooms, bedrooms, home theaters, hospitals, offices, etc.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Projector wall mount",
@@ -401,7 +401,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RBEXTRI7S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WZM2GHH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WZM2GHH",
     "description": "YiePhiot Mini Ceiling Wall Projector Mount Stand 175mm is the most affordable pick here that still clears the capability floor for this category. J, dbpower, anker, vankyo, aaxa, jinhoo, pvo, tmy, auking and most other mini projector.\n\nAgainst BAISHUN Projector Mount, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "Projector holder compatible with qkk, dr.j, dbpower"

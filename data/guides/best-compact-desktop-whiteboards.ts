@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,356",
     "imageUrl": "https://m.media-amazon.com/images/I/41FLEFa9xDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS",
     "description": "The largest writing area in this comparison at a mid-range price, double-sided with a magnetic surface for holding notes, backed by a large review base.",
     "specs": [
       "16 x 12 in, double-sided",
@@ -155,7 +155,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,254",
     "imageUrl": "https://m.media-amazon.com/images/I/31noWsDrPcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K7G5VW8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K7G5VW8",
     "description": "A genuine glass surface at a compact size, avoiding the ghosting risk of cheaper melamine boards, with a large well-established review base.",
     "specs": [
       "Glass writing surface",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,191",
     "imageUrl": "https://m.media-amazon.com/images/I/4180Al3c9zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MZ5ZD4N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MZ5ZD4N",
     "description": "At 8x6 inches this is one of the smallest glass options here, with the highest rating in the comparison, ideal for buyers who need minimal desk footprint.",
     "specs": [
       "8 x 6 in, glass surface"
@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "212",
     "imageUrl": "https://m.media-amazon.com/images/I/31YDQS8Gh1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5LZXS3W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5LZXS3W",
     "description": "at a budget-friendly price, double-sided for effectively doubling usable writing area within a 10x10 inch footprint, with a solid rating though a smaller review base as a newer listing.",
     "specs": [
       "10 x 10 in, double-sided"
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,027",
     "imageUrl": "https://m.media-amazon.com/images/I/41fFLL-HlwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8777YJQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8777YJQ",
     "description": "The smallest and cheapest option in this comparison, a 2-pack of 5x7 memo pads for quick notes rather than an upright whiteboard, at the highest rating tied with the TSJ glass pick.",
     "specs": [
       "5x7 in, notepad format",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BOIrrYkaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DKPT7G4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DKPT7G4",
     "description": "V06 Cordless Handheld Vacuum is our overall pick in this lineup. Auloea designed this cordless mini vacuum cleaner to be portable and lightweight, can be used in home and car;. Mini size and cordless; size fit in carry bag; available anytime for anywhere.\n\nCan reach hard-to-reach corners where larger vacuums are difficult to operate, which is the main thing that distinguishes this pick from Mini Cordless Handheld Vacuum for Car.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Small and portable",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ujJ8WB2hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVSFV8RF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVSFV8RF",
     "description": "Mini Cordless Handheld Vacuum for Car is a strong alternative worth comparing directly against the top pick. Clean up crumbs, dust, hair, and small debris from your desk, sofa, keyboard, drawers, car seats, cup holders, and other tight spaces. Compact, portable, and comfortable to hold, this small cordless vacuum is easy to pick up whenever a mess appears.\n\nHeld up against V06 Cordless Handheld Vacuum, both cover the basics equally well, what actually separates them is the soft mint green color brings a clean, fresh look to modern homes, cars, and workspaces.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "M06 made for everyday small messes",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e9V04eq6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ",
     "description": "BLACK+DECKER dustbuster Cordless Handheld Vacuum is a strong alternative worth comparing directly against the top pick. #1 Brand in hand vacuums* - tackle messes big and small with convenient solutions that make cleaning easy by design. High performance - banish dirt and debris with high-powered suction that helps optimize performance.\n\nV06 Cordless Handheld Vacuum is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "#1 Brand in hand vacuums* - tackle messes big",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ftQzG80qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q128V6W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q128V6W",
     "description": "ODISTAR Mini Desktop Vacuum Cleaner for Table Dust (White AA Battery) is a strong alternative worth comparing directly against the top pick. Switch to battery power with 2 aa batteries (not included), so you can use the mini vacuum anywhere! With 360o rotatable design, our vacuum cleaner is an ergonomic and useful solution for your cleaning needs.\n\nHeld up against V06 Cordless Handheld Vacuum, both cover the basics equally well, what actually separates them is capture nozzle picks up larger debris with ease unlike other manual vacuum cleaner.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Cordless convenience",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZqqYzLYzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00R4IQQ5O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00R4IQQ5O",
     "description": "E ECSEM Cute Portable Cartoon Mini Desktop Vacuum Cleaner Table Dust Crumb is the most affordable pick here that still clears the capability floor for this category. Mini size and cute body, light weight, but strong adsorption, easy to carry, it is convenient for you to use it at home, office or in car; simple operation, easy to use.\n\nAgainst V06 Cordless Handheld Vacuum, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Portable and handheld design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mrnCLIfgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG1NGT9N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG1NGT9N",
     "description": "Cordless Handheld Car Vacuum Cleaner: 7-in-1 & 16000Pa Strong Suction is a strong alternative worth comparing directly against the top pick. The handheld vacuum engineered with premium brushless motor technology generates powerful 16000pa suction to deep clean every inch of your vehicle. Pro 7-in-1 cleaning kits: experience professional cleaning with our advanced car vacuum that includes seven dedicated accessories: brush, blower, and nozzle supporting multiple modes.\n\nSet next to V06 Cordless Handheld Vacuum, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Handheld vacuum engineered with premium brushless motor technology generates",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uiu3p9EzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z9JLPDB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z9JLPDB",
     "description": "Desktop Vacuum Cleaner Mini Desk Vacuum Cleaner Portable Dust Crumb Sweeper is a strong alternative worth comparing directly against the top pick. Small desktop vacuum cleaner built-in 500mAh rechargeable battery and come with a universal USB charging cable, only need to charging 2-3 hours and can continuously work up to 3-4 hours. This is a small desktop dust sweeper, but the suction power is strong enough to such up a lot of accumulation.\n\nSet next to V06 Cordless Handheld Vacuum, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "New design & precise cleaning",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31u1kwMo6sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PWPD9KJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PWPD9KJ",
     "description": "ODISTAR Desktop Vacuum Cleaner, Mini Table dust Sweeper Energy Saving with auto is a strong alternative worth comparing directly against the top pick. The auto power-off function will switch to off when the table vacuum cleaner does not work for 15 minutes, which ensures a high endurance from just one charge. Features a powerful 1600mAh built-in rechargeable battery.\n\nHeld up against V06 Cordless Handheld Vacuum, both cover the basics equally well, what actually separates them is easy to operate, suitable for students and elderly.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Energy saving",

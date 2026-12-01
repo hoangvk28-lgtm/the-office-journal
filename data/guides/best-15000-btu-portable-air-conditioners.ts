@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NY-b8eKWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVDSCZ86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVDSCZ86",
     "description": "TECXERLLON 15,000 BTU Portable Air Conditioner for Large Room up to 800 Sq. Is the top pick in this comparison. Built for large bedrooms, living rooms, apartments, open offices, and home workspaces, this 15,000 BTU portable air conditioner delivers fast, steady cooling for rooms from 500 to 800 sq. More than a room air conditioner, this unit combines cooling, dehumidifying, fan, and sleep functions for everyday comfort.\n\nThe gap between this and Gasbye Dual Hose Portable Air Conditioner isn't in the essentials, it shows up in designed for bedrooms, home offices, and quiet spaces, this portable air conditioner operates as low as 48db, about as quiet as a library.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Built for large bedrooms, living rooms, apartments, open offices",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XNdjXs3GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCLBKVQD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCLBKVQD",
     "description": "Gasbye Dual Hose Portable Air Conditioner is the priciest pick in this lineup. 0 ceer rating verified by doe, representing the pinnacle of energy efficiency in its market. Inverter mode reduces the compressor's frequency to 50% load within 2 mins, lowering noise to about 45db.\n\nSide by side with TECXERLLON 15,000 BTU Portable Air Conditioner for Large Room up to 800 Sq., the real difference worth noting is during the day, when it's hotter, stronger cooling is needed, which consumes more energy.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "12,400 BTU SACC(15000 BTU ASHRAE 128) portable air conditioner",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E2RKFh16L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453",
     "description": "GrowthWing 14,000 BTU Smart WiFi Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Control your ac anytime through the app, voice commands, or the included remote.\n\nThe self-evaporating system reduces the need for manual drainage, providing up to 72 hours of drainage-free cooling in most environments, a detail worth checking closely before choosing between this and TECXERLLON 15,000 BTU Portable Air Conditioner for Large Room up to 800 Sq.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "12,000 BTU ASHRAE cooling power, an upgraded compressor",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gMkHmBAzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGGDKHBH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGGDKHBH",
     "description": "15,000 BTU Inverter Air Conditioner for Rooms up to 850 Sq. Ft is a strong alternative worth comparing directly against the top pick. Stay cool and comfortable all summer with our 15,000 BTU portable air conditioner, designed to cool rooms up to 850 sq. Easily adjust settings with the included remote control and LED digital control panel.\n\nHeld up against TECXERLLON 15,000 BTU Portable Air Conditioner for Large Room up to 800 Sq., both cover the basics equally well, what actually separates them is this cooling portable ac unit offers three modes: cool(61°f ~ 89°f), fan with 3 speeds, dehumidifier, meeting all your indoor climate needs.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Fast cooling efficiency",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31n9envOcPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFM19H4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFM19H4P",
     "description": "AGTANA 14000 BTU Portable Air Conditioner for Large Room up to 700 Sq. Ft is the most affordable pick here that still clears the capability floor for this category. Engineered with a dual-rated 14,000 BTU (ASHRAE) / 10,000 BTU (SACC) capacity, this portable air conditioner is built to master any large room up to 700 sq. Experience true drainage-free cooling with our advanced self-evaporating system.\n\nThe gap between this and TECXERLLON 15,000 BTU Portable Air Conditioner for Large Room up to 800 Sq. Isn't in the essentials, it shows up in designed specifically for the bedroom, this portable ac operates at a whisper-quiet 48db in sleep mode.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Engineered with a dual-rated 14,000 BTU (ASHRAE) / 10,000",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uf2eaiD6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ",
     "description": "BLACK+DECKER Smart Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 14,000 BTU ASHRAE (10,200 BTU SACC) air conditioner also functions as a dehumidifier & fan. 09) in rooms up to 700 sq.\n\nHeld up against TECXERLLON 15,000 BTU Portable Air Conditioner for Large Room up to 800 Sq., both cover the basics equally well, what actually separates them is this smart air conditioner allows wi-fi connectivity and can be controlled using our mobile app available on ios and google play stores, and voice controlled by amazon alexa or google assistant.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Three-in-one unit",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GDG31afML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV",
     "description": "14,000 BTU Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Summer electric bills shouldn't make you sweat twice. Most portable air conditioners sound like a constant conversation in your room.\n\nHeld up against TECXERLLON 15,000 BTU Portable Air Conditioner for Large Room up to 800 Sq., both cover the basics equally well, what actually separates them is start cooling before you walk through the door.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Cool the heat, not your bills",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ctcyxij4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZN9QX9R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZN9QX9R",
     "description": "Garvee 15000 BTU Portable Air Conditioner with Cooling is a strong alternative worth comparing directly against the top pick. Rapid cooling performance, delivers targeted cooling for spaces up to 850 sq. 3 ways to stay comfortable, acts as an air conditioner, dehumidifier, and fan, so you can cool, dry, or circulate air to create your ideal environment anytime.\n\nWeighing this against TECXERLLON 15,000 BTU Portable Air Conditioner for Large Room up to 800 Sq., smart & energy-efficient design, LED controls, 24-hour timer, quiet sleep mode make operation simple ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Rapid cooling performance, delivers targeted cooling for spaces up to 850 sq",

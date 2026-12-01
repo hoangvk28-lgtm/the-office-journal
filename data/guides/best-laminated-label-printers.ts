@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412GOWawq7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2",
     "description": "KNAON Shipping Thermal Label Printer is the strongest all-around choice here. Knaon y41bt bluetooth shipping label printer enables wireless printing. This printer ensures seamless USB connectivity with macos, windows (7 and above), chromeos, and linux.\n\nSet next to SUPVAN T50M Pro Bluetooth Label Maker Machine with 3 Tapes, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Bluetooth wireless connection",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uDEOcRn4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFKNXW1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFKNXW1",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with 3 Tapes is a strong alternative worth comparing directly against the top pick. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nKNAON Shipping Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For home and small business",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415uj3o2htL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QXY689D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QXY689D",
     "description": "Brother PT-M95 P-Touch Monochrome Label Maker Bundle is the priciest pick in this lineup. Brother p-touch pt-m95 label maker this p-touch labeler is lightweight, portable, and easy to use. Get your home and home office organized and personalized add a custom touch to all your items, from files and folders in your home office to school projects and gift bags at home.\n\nHeld up against KNAON Shipping Thermal Label Printer, both cover the basics equally well, what actually separates them is the pt-m95 can print 1 or 2 lines of text and includes 8 deco mode patterns, 9 ty.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Brother p-touch pt-m95 label maker this p-touch labeler is lightweight",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uE5E4kbXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9N8H35N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9N8H35N",
     "description": "VolenGo Label Maker Machine with-Tape is a strong alternative worth comparing directly against the top pick. Volengo d210s inkless label maker creates laminated waterproof labels resistant to scratches, oils, and extreme temps (-40°f to 212°f). Customize effortlessly with 800+ icons, 100+ borders, and 16 fonts.\n\nKNAON Shipping Thermal Label Printer covers similar ground, though volengo label maker’s built-in cutter eliminates scissors! Is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Volengo d210s inkless label maker creates laminated waterproof labels resistant to scratches",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A66EmLsOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1L3BL1G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1L3BL1G",
     "description": "Brother P-Touch PTD220 Home/Office Everyday Label Maker is a strong alternative worth comparing directly against the top pick. Ideal for small office, home office, and home organization: a mobile label maker to keep homes, small offices, and workspaces tidy and organized. Create labels that are approximately 1/2 inch (12mm) wide.\n\nAgainst KNAON Shipping Thermal Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ideal for small office, home office, and home organization",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51J31Y-1VCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXXC415G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXXC415G",
     "description": "Label Maker Machine with 4 Tapes is a strong alternative worth comparing directly against the top pick. Volengo h1100 label maker has a backlit-lcd, even in low-light situations; no more struggling to see what you're doing, our 203 dpi labeler makes it a breeze. Efficient wire label maker with three cable modes; ideal for quick and easy cable management.\n\nAgainst KNAON Shipping Thermal Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Backlight screen",

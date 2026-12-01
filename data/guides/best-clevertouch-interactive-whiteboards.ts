@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11Z3BpGvkOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C141DHLL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C141DHLL",
     "description": "This is a replacement stylus accessory for Clevertouch Plus Touch interactive panels, not a full interactive whiteboard, useful for buyers maintaining an existing Clevertouch deployment rather than purchasing new hardware.\n\nThe listing explicitly notes it does not work with capacitive touch devices like smartphones or tablets and is not magnetic, worth checking against your specific Clevertouch model before ordering.",
     "specs": [
       "Replacement stylus, 2-pack",
@@ -136,7 +136,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JwAk52DvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL",
     "description": "COOLHOOD's 65-inch board runs an octa-core (4 A73 + 4 A53) processor with Android 13 and 128GB storage, backed by 20-point multi-touch with a 6ms response time and plus-or-minus 1mm precision for smooth annotation and sketching.\n\nAn open app ecosystem with enterprise-grade security lets IT admins install whatever apps a specific deployment needs, and QR-code file sharing speeds up distributing notes without cables. The stand ships separately from the wall mount due to its size, worth planning for before installation day.",
     "specs": [
       "65in 4K, Android 13, 20-point touch",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H6jjOB3ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75",
     "description": "The NewBoard 65E is Google EDLA-certified, meaning full Google Play Store, Workspace, and Education Suite access with enterprise-grade privacy protection and regular OTA updates, not just an Android skin with app-sideloading.\n\nAndroid 14 with 8GB RAM and 64GB storage keeps multitasking smooth, and 50-point multi-touch lets up to 10 users write simultaneously, a high concurrent-user ceiling for classroom or brainstorming use. Wireless casting supports up to 16 devices at once.",
     "specs": [
       "65in 4K, EDLA-certified Android 14",
@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L8G06liXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4",
     "description": "7 billion colors and a 1200:1 contrast ratio, running Android 14 on an A16 processor with 8GB RAM and a generous 256GB of storage, more than most rivals in this comparison.\n\n8mm and 8mm pen tip recognition, and an OPS expansion slot lets buyers add a Windows module later without replacing the whole unit. A built-in 48MP AI camera and microphone round out the collaboration hardware.",
     "specs": [
       "55in 4K, 256GB storage, 60-point touch",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5198SyrefwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5Y8W3MD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5Y8W3MD",
     "description": "JASZDOT's 55-inch board runs Android 14 with 8GB RAM and 128GB storage, a genuine 4K UHD panel at over 400 nits brightness with flicker-free eye-care technology, and 20-point infrared touch at plus-or-minus 1mm precision and 6ms response.\n\nConnectivity is unusually thorough: front ports include 2 USB, HDMI, and touch input for quick device swaps, while the rear adds a second HDMI, RS232, and a TF card slot, and the bottom panel adds LAN, VGA, and DisplayPort for a complete multimedia setup.",
     "specs": [
       "55in 4K, Android 14, 400+ nits",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O9OscQVSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN",
     "description": "JAV's board carries genuine Google EDLA certification with screen lock and USB password protection for data confidentiality, plus secure wireless file sharing via QR code that doesn't compromise security during collaboration.\n\nAndroid 14 with 8GB RAM and 128GB storage handles heavy workloads, and 4mm anti-glare tempered glass on the 4K touchscreen keeps images bright and sharp with minimal reflections even in brightly lit rooms, with a built-in camera for remote conferencing.",
     "specs": [
       "55in 4K, EDLA-certified Android 14",

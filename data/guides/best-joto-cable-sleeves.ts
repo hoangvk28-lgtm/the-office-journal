@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM",
     "description": "50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech is our overall pick in this lineup. Our cable sleeving protects and prolongs the life of wires.\n\nSet next to AGPTEK White Cable Management Sleeve, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Black",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yEf78-F9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6",
     "description": "AGPTEK White Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nSide by side with 50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech, the real difference worth noting is the self-closing cable sleeve is made of flame-retardant material.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Wire cover for many cables +easy to cut",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW5H57B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW5H57B",
     "description": "Alex Tech 10ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the best-value option in this roundup, priced lowest without a real capability gap. Our cord protector keeps cat from chewing cables. Our cable organizer keeps the cords organized with no more messy cables in your home and office.\n\nSet next to 50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/4\"",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410JGTNkjqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M",
     "description": "JOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black is a strong alternative worth comparing directly against the top pick. 2\" diameter when zipped up. Form-fitting neoprene stretchy material allows for multiple cables and flexibility (each sleeve can hold up to 8-10 cables).\n\n50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech covers similar ground, though ideal for keeping cords organized behind the tv entertainment system, computer monitor, etc is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Set",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JTbVVhoZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088K4TYP4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088K4TYP4",
     "description": "JOTO 26 Feet Cable Management Sleeve -Black is the priciest pick in this lineup. Flexible 26 feet cable sleeve with split design manages and conceals cables while providing easy access. Insulated wire wrap, safe and reassuring; easy to use, just gather cables together, wrap the sleeve around and cling.\n\nSide by side with 50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech, the real difference worth noting is pack of 1, 26 ft long (1/2\" diameter).\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Flexible 26 feet cable sleeve with split design manages and conceals cables while providing easy access",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vhnGffB8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01ER1ASXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01ER1ASXG",
     "description": "JOTO 4 Pack Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. Set of 4, each 19 - 20\" long.\n\nAgainst 50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Set of 4, each 19 - 20\" long",

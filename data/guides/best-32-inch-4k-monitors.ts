@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OE81re+LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6CKL4HV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6CKL4HV",
     "description": "Samsung 32\" Flat Computer Monitor is the strongest all-around choice here. The three-sided borderless display brings a clean and modern aesthetic to any working environment; in a multi-monitor setup, the displays line up seamlessly for a virtually gapless view without distractions. Freesync keeps your monitor and graphics card refresh rate in sync to reduce image tearing; watch movies and play games without any interruptions; even fast scenes look seamless and smooth.\n\nSet next to LG 32UR550K-B 32-inch Ultrafine 4K UHD (3840 x 2160) Computer Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "All-expansive view",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514Oee2f1YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLLGSJFT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLLGSJFT",
     "description": "LG 32UR550K-B 32-inch Ultrafine 4K UHD (3840 x 2160) Computer Monitor is a strong alternative worth comparing directly against the top pick. Master every pixel - bring every detail to life with lg’s ultrafine 32” 4K uhd HDR display. Stream in stunning detail with the lg ultrafine 4K display.\n\nSide by side with Samsung 32\" Flat Computer Monitor, the real difference worth noting is dynamic action sync - don’t miss a beat.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Master every pixel - bring every detail to life",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Morac88L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN",
     "description": "Dell 32 Monitor S3225QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nHeld up against Samsung 32\" Flat Computer Monitor, both cover the basics equally well, what actually separates them is immerse yourself in 4K visuals with a va panel.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4149j80u+9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H85TLJML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H85TLJML",
     "description": "Samsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32\" viewfinity s7 (s71h) 4K uhd monitors provide exceptional clarity for professionals across all industries. More screen space enables the creation of intricate designs, complex diagrams, and dynamic video content.\n\nSet next to Samsung 32\" Flat Computer Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 32\" viewfinity s7 (s71h) 4K uhd monitors provide exceptional clarity for professionals across all industries",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41D2rOaCcPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ5TK994?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ5TK994",
     "description": "Samsung 32\" ViewFinity S7 (S70H) High-Resolution Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32\" viewfinity s7 (s70h) high-resolution monitor: delivers exceptional productivity. Reveals greater levels of detail.\n\nSamsung 32\" Flat Computer Monitor covers similar ground, though with HDMI and dp ports for a convenient interface is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 32\" viewfinity s7 (s70h) high-resolution monitor",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d1mHLvDbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQXKKBDF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQXKKBDF",
     "description": "LG 32UP83AK-W 32-inch Ultrafine 4K UHD (3840 x 2160) IPS Computer Monitor is the premium option here, positioned above the rest on price. Details mastered - experience the brilliance of ultra HD with 4K uhd resolution (3840x2160), delivering over 8 million pixels for image detail and clarity. Hdr10 elevates picture quality for a more dynamic visual immersion experience and enhanced color of HDR content.\n\nNever in the dark - light up your gameplay with enhanced vision, a detail worth checking closely before choosing between this and Samsung 32\" Flat Computer Monitor.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Details mastered - experience the brilliance of ultra HD with 4K uhd resolution (3840x2160)",

@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419hWbxp-bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q",
     "description": "1cm of width range covering Intel NUC, Chromebox, Mac Mini, and several other small form factor devices. Its open-frame design keeps ventilation unrestricted regardless of which mounting method you choose.\n\nRated to support up to 5kg, it's built from solid steel with a powder-coated rust-resistant finish, and it comes backed by a 3-year manufacturer warranty with tech support, a longer commitment than most picks at this price tier state explicitly.\n\nBest for buyers who want maximum mounting flexibility and a longer warranty than typical budget mounts offer.",
     "specs": [
       "Adjustable 1.8-7.1cm width, supports up to 5kg",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d9ePK-7vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V",
     "description": "This mount adds a unusual feature at this price point, a built-in pen holder, letting it double as a small desk organizer alongside its core mounting job. 8 inches supports up to 12 lbs and fits a notably wide device list including WiFi routers and cable boxes, not just traditional mini PCs.\n\nIts open design specifically avoids covering the ports or vents on mounted devices, and it includes dedicated cable management features to keep wires organized regardless of which of its four mounting locations, wall, under desk, behind monitor, or on a monitor arm, you choose.\n\nBest for buyers who want a mount that also helps organize small desk items and keeps cables tidy.",
     "specs": [
       "Adjustable 0.63-2.8 in width, supports up to 12 lbs",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410ZSPG6xsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4R5YCKT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4R5YCKT",
     "description": "This mount is purpose-built for a specific list of Lenovo ThinkCentre Tiny desktop models, supporting the same 75x75mm or 100x100mm VESA patterns as universal brackets but with hardware specifically matched to ThinkCentre's exact form factor rather than a generic adjustable fit. Its two Velcro straps secure the ThinkCentre's power adapter directly to the bracket, keeping that separate component from dangling loose.\n\nIt supports wall, VESA, and under-desk mounting scenarios, and its included zip ties keep cables organized across all three installation types, matching the cable-management thoughtfulness of pricier universal mounts.\n\nBest for buyers with a listed Lenovo ThinkCentre Tiny model who want hardware specifically matched to that exact form factor.",
     "specs": [
       "Purpose-built for Lenovo ThinkCentre Tiny models",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41clyyUZ2lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZW651J5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZW651J5",
     "description": "3 inches, more granular control over vertical positioning than a fixed-height mount provides, and its sliding side brackets adapt to a range of small computers including Mac Mini M4, Intel NUC, and gaming consoles like the Xbox. Its heavy-duty steel construction is explicitly called out as not plastic, a real durability distinction from lower-cost molded designs.\n\nEverything needed for installation, screws, brackets, and a clear manual, ships in the box, and its under-desk mounting specifically targets hiding cable clutter and improving airflow around the mounted device.\n\nBest for buyers who want fine-grained height adjustment at the lowest price in this comparison.",
     "specs": [
       "6-level height adjustment, 1.8-3.3 in range",

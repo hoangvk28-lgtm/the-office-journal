@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iZmynD2WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XYN3HDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XYN3HDX",
     "description": "This graphics tablet is explicitly a peripheral, not standalone, requiring connection to a computer or Android device to function. 25 inch working area gives real room to work, and the pen carries 8192 levels of pressure sensitivity with a paper-like surface texture.\n\nEight customizable express keys handle shortcuts like eraser, zoom, and undo, and 60-degree tilt brush support adds shading realism. 0+, working with ibis Paint X, FlipaClip, MediBang, and other creative apps, though not with iPhone.",
     "specs": [
       "10x6.25in area, 8192 pressure levels",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ksr0Ee8BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P82FSFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P82FSFW",
     "description": "The V3 revision keeps the 10x6 inch papery-textured active area with 16384-level passive stylus technology, a more affordable pressure system that still scales line weight with pen pressure accurately. Eight customizable express keys handle eraser, zoom, and undo shortcuts.\n\n0+, Chrome OS 88+, and Linux, working with Photoshop, Illustrator, ZBrush, and other major creative software. USB to USB-C connectivity with included adapters keeps setup straightforward for laptops, desktops, Chromebooks, and tablets alike.",
     "specs": [
       "10x6in area, 16384-level passive stylus",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZZ3ivNZXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07R77SNX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07R77SNX9",
     "description": "5x4 inch tablet is built for portability, with a 266 PPS report rate and 5080 LPI resolution packed into a size that fits a laptop bag easily. The battery-free pen delivers 8192 pressure levels with a 10mm pen reading height.\n\nFour rubber feet keep it from slipping during use, and four customizable express keys handle common shortcuts. 12+ support (not iPad or iPhone).",
     "specs": [
       "6.5x4in area, 8192 pressure, 266 PPS",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Q8tTJppTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN95RSQ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN95RSQ5",
     "description": "0 wireless connections, covering a full day of intermittent use. The AP519 battery-free pen supports industry-leading 16,384 pressure levels with tilt detection for subtle line variation.\n\nThe center dial specifically focuses on zoom, brush, and scroll functions with dual operating modes, paired with 8 customizable press keys. 45mm, close to real pen-on-paper resistance, and the drawing area ratio switches between 16:10 and 20:10 by default, adjustable further in the driver.",
     "specs": [
       "8x5in area, 16384 pressure levels",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RIT9l5vjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HQDN7W6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HQDN7W6",
     "description": "25 inch papery-textured active area pairs with the battery-free AP31 stylus at 8192 pressure levels, and two pen-side buttons switch instantly between pen and eraser. Ten press keys cover common shortcuts, customizable per app.\n\nA dedicated touch ring specifically handles canvas zoom, brush adjustment, and page scrolling, a distinct control beyond flat shortcut keys, and it works for left-handed users too. 12+, and specific Android versions (11 through 14), working with Photoshop, Krita, MediBang, and remote-work tools like Zoom and OneNote.",
     "specs": [
       "10x6.25in area, 8192 pressure",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VNZjRAQ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX",
     "description": "41 pounds, the H640P is built specifically to travel between home, work, and class without weighing down a bag. The battery-free PW100 stylus delivers 8192 pressure levels with side buttons that switch between pen and eraser instantly.\n\nLeft-handed support is built in, making this a flexible first tablet for signing documents, note-taking, or entry-level digital art.",
     "specs": [
       "6x4in active area, 8192 pressure levels",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hEzYb5kkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2",
     "description": "25 inch working area gives real room to work in, and the battery-free PW100 stylus supports plus-or-minus 60 degrees of tilt for genuine shading gestures, not just line weight. Twelve programmable press keys plus sixteen soft keys is an unusually deep shortcut set for this price tier.\n\nThe symmetrical design supports left-handed use via a 180-degree driver rotation, and phones connect over OTG (though iPhone/iPad are not supported, and Samsung Galaxy S-series cursor display has a known limitation). Compatible with Windows, macOS, Android, and Linux via Xorg specifically, not Wayland.",
     "specs": [
       "10x6.25in area, 12+16 hot keys",

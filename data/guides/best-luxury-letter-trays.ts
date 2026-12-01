@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317LhcdKX8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHMZRT46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHMZRT46",
     "description": "Dacasso Navy Blue Bonded Leather Luxury Letter Tray Holder & Paper Organizer is the strongest all-around choice here. This organizer tray is expertly made with beautiful bonded leather, allowing you the elegance of a leather document holder without breaking the bank. The bottom of each of our desk accessories and workplace organizers is lined with a protective velveteen backing to ensure the surface of your desk stays scratch and scuff free.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Luxury without the pricetag",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311KAFb9NfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLSC2X4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLSC2X4T",
     "description": "Dacasso Burgundy Bonded Leather Luxury Letter Tray Holder & Paper Organizer is a strong alternative worth comparing directly against the top pick. To care for your leather tray, use a watered down mild liquid dish soap.\n\nSet next to Dacasso Navy Blue Bonded Leather Luxury Letter Tray Holder & Paper Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Luxury without the pricetag",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WECKDj57L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004ILOSO6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004ILOSO6",
     "description": "DACASSO Bonded Leather Desktop Letter Tray is a strong alternative worth comparing directly against the top pick. This organizer tray is expertly made with beautiful bonded leather, allowing you the elegance of a leather document holder without breaking the bank. The bottom of each of our desk accessories and workplace organizers is lined with a protective velveteen backing to ensure the surface of your desk stays scratch and scuff free.\n\n13in is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Luxury without the pricetag",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31miT+vibpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHT34GLV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHT34GLV",
     "description": "Dacasso Dark Brown Bonded Leather Luxury Letter Tray Holder is a strong alternative worth comparing directly against the top pick. This organizer tray is expertly made with beautiful bonded leather, allowing you the elegance of a leather document holder without breaking the bank. The bottom of each of our desk accessories and workplace organizers is lined with a protective velveteen backing to ensure the surface of your desk stays scratch and scuff free.\n\n13in, a detail worth checking closely before choosing between this and Dacasso Navy Blue Bonded Leather Luxury Letter Tray Holder & Paper Organizer.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Luxury without the pricetag",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uXBIGREJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFX5L7Q9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFX5L7Q9",
     "description": "Leather Letter Tray is the best-value option in this roundup, priced lowest without a real capability gap. Drawer- covered by high quality PU leather, interior is exquisite and soft flannel+mdf, very sturdy and with delicate stitching, nice texture, dustproof, moistureproof and durable. Front-loading with curved opening for easy access, the document holder is more elegant than a wire or plastic item and show off your fashions style.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Drawer- covered by high quality PU leather",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41awYhp7CyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0012G85HG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0012G85HG",
     "description": "DACASSO Leather Desktop Letter Tray is the top-tier pick in this comparison. Our expertly crafted letter holder features a top-grain leather accent to add professional style to your work space.\n\nAgainst Dacasso Navy Blue Bonded Leather Luxury Letter Tray Holder & Paper Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Luxury addition to the office settings",

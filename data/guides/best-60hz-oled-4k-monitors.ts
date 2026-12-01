@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Morac88L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN",
     "description": "Dell 32 Monitor S3225QS is the top pick in this comparison. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nImmerse yourself in 4K visuals with a va panel, a detail worth checking closely before choosing between this and ViewSonic VX1655-4K-OLED 16 Inch 4K UHD OLED Portable Monitor for Laptop.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ajrjG2pqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDJF17G5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDJF17G5",
     "description": "ViewSonic VX1655-4K-OLED 16 Inch 4K UHD OLED Portable Monitor for Laptop is a strong alternative worth comparing directly against the top pick. 5 lbs, this ultra-slim monitor provides high-end productivity on the go; its lightweight design slips easily into backpacks and laptop cases for effortless travel. Protect your mobile screen with the included durable cover; the integrated kickstand supports both portrait and landscape modes, offering the stability and flexible viewing angles needed for any work nomad.\n\nSet next to Dell 32 Monitor S3225QS, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ultra-portable 4K oled mobile screen: elevate your mobile workspace with this 15.6 inch",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oy8B7ZVfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH6R7KZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH6R7KZW",
     "description": "3\" 4K OLED Portable Monitor is a strong alternative worth comparing directly against the top pick. 3\" portable display features a stunning 3840x2160 4K uhd resolution. 3 inches and ultra-slim, this USB-C portable monitor is built for mobile productivity.\n\nAgainst Dell 32 Monitor S3225QS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning 4K oled visuals",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Immerse yourself in breathtaking 4K visuals with in-plane switching technology. Designed with a sleek, modern aesthetic and an ash white finish, this display features ultra-thin bezels for a refined, minimalist design.\n\nSet next to Dell 32 Monitor S3225QS, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Uh+JqcfTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D682HF6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D682HF6R",
     "description": "03ms is a strong alternative worth comparing directly against the top pick. 03ms gtg response time, and g-sync unleash unprecedented fluidity to help you dominate the playing field and speed into victory.\n\nDell 32 Monitor S3225QS is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "speed",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Uvkpvhc2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2",
     "description": "LG 27GX704A-B 27-inch Ultragear QHD (2650x1440) OLED Gaming Monitor 240Hz is a strong alternative worth comparing directly against the top pick. 03ms response time on a glossy, bright 27” qhd oled display. The brilliant oled display brings every scene to life with jaw-dropping color and intensity.\n\nAgainst Dell 32 Monitor S3225QS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience ultra-smooth, tear-free gameplay with up to 240hz refresh",

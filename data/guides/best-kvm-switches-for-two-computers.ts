@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EdJsfqo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R",
     "description": "A straightforward, purpose-built two-computer, one-monitor switch at a low-cost price, appropriate for buyers with the most common simple KVM use case.\n\nPurpose-built for the most common simple two-computer use case. On price, it comes in below UGREEN HDMI KVM Switch 1 Monitor 2 Computers, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No multi-monitor support if your needs grow.",
     "specs": [
       "2 computers, 1 monitor",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41K5Wvne7oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26",
     "description": "A high 8K@60Hz resolution ceiling future-proofs this two-computer switch well beyond typical current monitor needs.\n\n0 HDMI KVM Switch 1 Monitors 2 Computers 4K60Hz KVM Switches 2 Ports for 2 PC 1 Monitor.\n\nOn the other side, No multi-monitor support if your needs grow.",
     "specs": [
       "2 computers, 1 monitor",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+oSuyEu7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWNDX4VL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWNDX4VL",
     "description": "Included as an option for buyers currently needing two computers but who might expand to four sources later without buying a new switch.\n\nOn the other side, No multi-monitor support.",
     "specs": [
       "Up to 4 computers, 1 monitor",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ",
     "description": "0 ports for reasonable peripheral switching capability.\n\n0 KVM Switch HDMI 4K@60Hz for 4 Computers Share 1 Monitor. The real tradeoff against that pick: Lower rating than higher-priced picks, verify current reviews.\n\n0 ports for reasonable peripheral switching. On the other side, No multi-monitor support.",
     "specs": [
       "2 computers, 1 monitor",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ll9M3dnWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H",
     "description": "The absolute lowest price point in this guide, appropriate for buyers with a simple two-computer, one-monitor setup wanting the most affordable reliable option.\n\n0 KVM Switch 2 Port HDMI.\n\nOn the other side, Build quality less proven than higher-priced alternatives.",
     "specs": [
       "2 computers, 1 monitor",

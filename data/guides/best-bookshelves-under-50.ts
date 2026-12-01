@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pg2AKaPYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BDZP2PKH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BDZP2PKH",
     "description": "5 inch depth, useful specs for a bookshelf at this price rather than vague marketing language, with two adjustable shelves letting you customize spacing for taller items.\n\nIts FSC-certified composite wood construction and included anti-tip kit address both sustainability and safety directly, and the lowest shelf specifically supports up to 35 lbs, accounting for the reality that people tend to store their heaviest items at the bottom.\n\nBest for buyers who want the most documented weight capacity figures and a slim footprint for tight spaces.",
     "specs": [
       "9.5\"D x 24.5\"W x 71.1\"H, 5 tiers",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21bie8oBNLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX8MY1LC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX8MY1LC",
     "description": "9 inches wide, this is the narrowest bookshelf in this comparison, specifically designed to fit tight corners, entryways, or compact apartments where a standard-width bookshelf simply wouldn't fit.\n\nIts featured back panel adds extra stability and prevents items from falling behind, a detail some open-frame bookshelves skip, and the FSC-certified composite wood construction matches the sustainability credentials of the pricier Jaya pick above.\n\nBest for buyers with a tight corner or narrow space who need the smallest footprint in this comparison.",
     "specs": [
       "9.3\"D x 7.9\"W x 31.5\"H, 3 tiers",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bjYI2I5fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB3B7BZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB3B7BZR",
     "description": "This is the only pick in this comparison with a removable fabric drawer built in, useful for storing smaller items you don't want on open display, like remotes, chargers, or craft supplies, alongside the standard open shelving.\n\nIts metal frame combined with particleboard shelving, 4 adjustable feet, and an anti-tip kit provide real stability, and each shelf supports up to 30 lbs, a reasonable middle-ground capacity between the narrower Fulda pick and the wider Jaya pick above.\n\nBest for buyers who specifically want enclosed drawer storage alongside open shelving in one compact unit.",
     "specs": [
       "15.4\"L x 10.6\"D x 43.3\"H, 4 tiers plus drawer",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Rg9NzBSfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVMCGWD3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVMCGWD3",
     "description": "This bookcase's triangular reinforcements at each back corner, secured with screws, plus a mortise-and-tenon H-shape joining method, reflect a more deliberate structural engineering approach than the simpler bracket-and-screw construction on cheaper picks in this comparison.\n\nIts topmost iron anti-tip bracket requires drilling into the wall for installation, a more involved but more secure anti-tip solution than a simple strap, and the distinctive wood grain surface gives it a more upscale look at the top of this price range.\n\nBest for buyers who want the most reinforced structural engineering and are willing to drill into a wall for maximum anti-tip security.",
     "specs": [
       "9.2\"D x 23.8\"W x 53\"H, 5 tiers, 10.5\" per shelf",

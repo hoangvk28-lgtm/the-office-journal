@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21lAc27se-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN25NS2Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN25NS2Z",
     "description": "XIAOMI Ultra Slim Power Bank 5000mAh 10mm Ultra Slim & 3oz Lightweight Charger is the top pick in this comparison. 5×60×10mm) with ncvm-coated metal finish, slipping seamlessly into pockets or slim bags., charges Xiaomi 14 to 39% in 30 mins*).\n\nXiaomi Mi Ultra Compact 10000mAh Power Bank is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "At only 10mm thick and 3oz weight",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xUDVj13zS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LWWWH5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LWWWH5F",
     "description": "Xiaomi Mi Ultra Compact 10000mAh Power Bank is the most affordable pick here that still clears the capability floor for this category. Xiaomi ultra compact power bank comes with USB-C two-way fast charging. Compatible with smartphones, tablets and the switch.\n\nThe gap between this and XIAOMI Ultra Slim Power Bank 5000mAh 10mm Ultra Slim & 3oz Lightweight Charger isn't in the essentials, it shows up in high-quality ic chips for safer using everyday.\n\nChoose this if you want a capable pick without paying for headroom you won't use. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "22.5W fast charging",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/219aebMoGvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075Q5G3JN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075Q5G3JN",
     "description": "Portable Charger is a strong alternative worth comparing directly against the top pick. 10000mAh mi portable charger can hold up enough power for prolonged periods of use, even vacations and business trips. 0 compatibility, mi power bank pro intelligently adjusts up to 18w and well suited to quick increase in battery life.\n\nPassed ce and eu regulations, a detail worth checking closely before choosing between this and XIAOMI Ultra Slim Power Bank 5000mAh 10mm Ultra Slim & 3oz Lightweight Charger.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "High capacity",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sG2JevYjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMWWY2NH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMWWY2NH",
     "description": "XIAOMI Magnetic Power Bank 5000mAh is the priciest pick in this lineup. Features 10n magnetic force to securely attach to magsafe-compatible iphones (12 series and later). 5w wireless charging and 18w wired fast charging via USB-C.\n\n9g weight fits effortlessly in pockets, which is the main thing that distinguishes this pick from XIAOMI Ultra Slim Power Bank 5000mAh 10mm Ultra Slim & 3oz Lightweight Charger.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Strong magnetic attachment & auto-charging",

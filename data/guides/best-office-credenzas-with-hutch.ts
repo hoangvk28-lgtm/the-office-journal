@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q9diW5vfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0045AHU7W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0045AHU7W",
     "description": "This is a matching hutch add-on built specifically for Sauder's 404944 Computer Credenza rather than a standalone piece, so it only makes sense as a purchase alongside that exact base unit. Two framed, safety-tempered glass doors give visible, protected storage rather than an open shelf that collects dust.\n\nTwo adjustable shelves inside handle books or binders of varying heights, and a small cubbyhole section separates loose supplies from larger items. The classic cherry finish is designed to match the base credenza's existing wood tone rather than offering an independent style choice.",
     "specs": [
       "Hutch attachment for Sauder 404944 credenza only",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vzE2esOOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRJ98122?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRJ98122",
     "description": "At 58 inches wide and 76 inches tall including the hutch, this is built as a full desk-and-storage system rather than a standalone credenza, with the hutch adding vertical storage above the working surface. The scratch-resistant laminate finish is specifically called out as protection for daily wear on the desk surface itself, not just the drawers.\n\nA solid metal frame and board construction is rated to support an all-in-one computer setup, and the design leans on Roman column detailing for a more classic, decorative look than a plain modern desk. It ships in two boxes to keep individual package weight manageable during delivery.",
     "specs": [
       "58in wide desktop, 76in total height with hutch",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51poQ6wbQBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNDQSGV5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNDQSGV5",
     "description": "The file drawer here handles three separate sizes, legal, letter, and A4, without needing separate hardware, while a second box drawer is meant for general home or office items rather than documents. All three drawers use metal runners with safety stops specifically built in, a detail worth checking for on cheaper alternatives that skip stop hardware.\n\nFour AC outlets and two USB charging ports are built into the desk itself, enough for gaming gear, a tablet, a printer, and a phone simultaneously without an extension cord. The bevel-cut design and finished-on-all-sides construction mean it can be placed away from a wall as a room divider, not just pushed flush against one.",
     "specs": [
       "47.2\"L x 21.7\"W desktop, 3 drawers + hutch",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rLVSxo-UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWX33HQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWX33HQF",
     "description": "Four storage drawers, four open shelves, a closed cabinet, and two additional cabinets combine for a wide range of storage types in one L-shaped piece, more variety than a simple credenza offers on its own. One of the four drawers is a dedicated file drawer built to hold three different document sizes.\n\n2 inch desktop is large enough for two desktop computers plus a laptop simultaneously, and the board construction carries a documented 200 lb support rating. A 4-outlet, 2-USB charging station includes an on-off master switch, letting the whole station power down at once rather than unplugging each device individually.",
     "specs": [
       "67in x 47.2in desktop, 200 lb support rating",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DcjSZKe2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTZ535HT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTZ535HT",
     "description": "A dedicated file drawer sized specifically for legal, letter, and A4 documents sits alongside two extra storage drawers, fluted-door closed cabinets, a clear glass display cabinet, and an adjustable-shelf cabinet, an unusually wide storage mix for one L-shaped desk. The 65 inch hutch backboard and glass display cabinet both include RGB LED lighting controllable via app or button, with over 60,000 color options and a music-sync mode.\n\nThe built-in power strip on the desktop runs four AC outlets and two USB ports at 120V/12A and 5V/2A respectively, plus a master power switch and a 5-foot cord, enough capacity for a full desktop setup with monitor and peripherals. An FSC-certified wood frame paired with scratch-resistant, waterproof board construction is built for daily use, and adjustable foot pads correct for uneven flooring.",
     "specs": [
       "67in x 65in L-shaped desktop, file drawer + storage",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314Vk-xjJRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGRN2BNF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGRN2BNF",
     "description": "This is built specifically around commercial-grade construction, with a durable laminate surface described as resistant to scratches and stains for dependable long-term performance in a shared or high-traffic office setting, rather than a residential-grade finish. The large desktop is sized to handle monitors, laptops, paperwork, and general office accessories simultaneously.\n\nOverhead hutch storage adds shelving and compartments specifically for organizing supplies, files, and technology above the working surface. The contemporary executive styling is aimed at professional offices, collaborative spaces, and conference rooms rather than a home-office aesthetic.",
     "specs": [
       "Commercial-grade laminate surface",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GAIjKOPOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMKK82K5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMKK82K5",
     "description": "At 72 inches tall this trades footprint for vertical storage, with six open compartments up top for books and files and two closed cabinets below with adjustable or removable shelves for bulkier items like tall binders or storage bins. The two filing drawers are purpose-built for A4 hanging folders with 13 inches between the rods, and each drawer is rated to hold up to 55 lbs on full-extension metal slides.\n\nA power outlet on the open tabletop, with two AC sockets and two USB ports, runs a printer or small appliance without extra cords crossing the room, and the cords themselves route through the back panel rather than trailing across the floor. An elevated, thickened base and included anti-tip wall anchors are meant specifically for stability when the unit is loaded near capacity.",
     "specs": [
       "72in tall, 6 open compartments, 2 drawers",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ajYoPd4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR",
     "description": "The desktop-integrated power strip is the standout feature here, letting you charge a phone, run a desk lamp, or plug in a laptop without ever bending down to hunt for a wall outlet. Six open compartments up top handle active folders and small supplies, while three differently sized drawers below separate letter and A4 documents from miscellaneous items.\n\nA single door cabinet at one end covers personal items you would rather not display, and the shelf height inside adjusts to fit taller binders or shorter stacks. It ships in two parcels to keep each box manageable, though that also means the two boxes can arrive on different days.",
     "specs": [
       "60in wide, 6 open compartments, 3 drawers",

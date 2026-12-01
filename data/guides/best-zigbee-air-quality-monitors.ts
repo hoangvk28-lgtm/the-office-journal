@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ql7tW8kaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2W4FVQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2W4FVQF",
     "description": "5 is the top pick in this comparison. As an air quality meter that supports the matter ecosystem, it can seamlessly integrate with various smart home platforms (including apple home, amazon alexa, google home, smartthings, and home assistant). 5 accuracy is maintained at ±10μg/m3 (0-100μg/m3) and ±10% (100-500μg/m3), while temperature and humidity accuracies are ±1°f and ±3%RH, respectively.\n\n73-inch screen is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Matter compatibility",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315uXxx+-iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08WXT6166?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08WXT6166",
     "description": "Frient Air Quality Sensor is the priciest pick in this lineup. Track indoor air quality in real time with intelligent voc (volatile organic compound) monitoring designed to help you identify poor ventilation, pollutants, and unhealthy indoor conditions. & Humidity get a complete picture of your indoor environment with accurate readings for air quality, temperature, and humidity in a single compact zigbee sensor.\n\n5, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Track indoor air quality in real time with intelligent",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31D82f2HUoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5Q5C76J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5Q5C76J",
     "description": "SONOFF SNZB-02M AirGuard TH Pressure Zigbee Temperature Humidity Sensor is a strong alternative worth comparing directly against the top pick. Monitor five key environmental metrics with precision: temperature, humidity, air pressure, dew point, and vpd. Customize air pressure, temperature, and humidity thresholds to create your ideal comfort range.\n\n5 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "5-In-1 monitoring",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418a2yGb-LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3VMW944?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3VMW944",
     "description": "SONOFF AirGuard SAWF-08P is a strong alternative worth comparing directly against the top pick. With a built-in ndir sensor, this carbon dioxide meter delivers ±(50ppm + 5%) accuracy across a range of 400-5000ppm. Carbon dioxide, temperature, and humidity, all displayed together on one screen.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Via a sound notification",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312gIQ3AkPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY3ZBWFL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY3ZBWFL",
     "description": "Zigbee Presence Sensor is a strong alternative worth comparing directly against the top pick. Advanced 24ghz mmwave technology: unlike traditional pir sensors, our 24ghz radar technology detects even the slightest breathing or the smallest micro-movements. Ultimate 3 in 1 smart sensor this compact device is more than just a presence sensor.\n\n5, both cover the basics equally well, what actually separates them is fully compatible with home assistant via zigbee.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Advanced 24ghz mmwave technology: unlike traditional pir sensors",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418a2yGb-LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2WDPB29?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2WDPB29",
     "description": "SONOFF AirGuard CO2 SAWF-08P is a strong alternative worth comparing directly against the top pick. With a built-in ndir sensor, this co2 meter delivers ±(50ppm + 5%) accuracy across a range of 400-5000ppm. Co2, temperature, and humidity, all displayed together on one screen.\n\n5, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Matter compatibility",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vaGrGLtOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TP7VMKB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TP7VMKB",
     "description": "Aqara Zigbee Door and Window Sensor 3 Pack is a strong alternative worth comparing directly against the top pick. An aqara hub is required and sold separately. For a sturdy connection, ensure that the aqara door and window sensor is within 400 inches of the aqara zigbee hub, and the hub is within the same range from the wi-fi router.\n\n5 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Aqara hub is required and sold separately",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5z53eYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF",
     "description": "Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. This co2 detector features a high-definition color screen that displays data in real time, ensuring clear readings. This compact and portable indoor air quality monitor can measure air quality in bedrooms, living rooms, kitchens, offices, cars, schools, hotels, basements, restaurants, campsites, and other environments.\n\n5, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Professional 10-in-1 air quality monitor",

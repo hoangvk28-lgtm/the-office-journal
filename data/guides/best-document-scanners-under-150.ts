@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bx7Z39uKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083R36CY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083R36CY4",
     "description": "5 pounds, this mobile scanner fits in a bag or even a large pocket, and it scans color and black-and-white documents at the same speed, up to 16ppm, so switching to color costs nothing in scan time. 0 cable, meaning it works anywhere you have a laptop, with no separate power outlet needed.\n\nIts free iPrint&Scan software supports scanning to PC, network, cloud services, email, or OCR, and works across Windows, Mac, and Linux, broader operating system coverage than the single-platform-focused picks in this comparison.\n\nBest for buyers who travel or work across multiple locations and want fast, portable sheet-fed scanning.",
     "specs": [
       "Sheet-fed, up to 16ppm color and mono",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414BmI2tHyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C35V1CLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C35V1CLK",
     "description": "This flatbed scanner is built specifically around photo quality, with a 4800 dpi optical resolution far exceeding anything else in this comparison and a dedicated Easy Photo Fix technology that restores faded colors in old prints with a single click. Its high-rise, removable lid also accommodates books or bulky items that wouldn't fit under a standard flatbed cover.\n\nEpson ScanSmart software lets it stitch oversized images together and send scans directly to cloud storage, and it scans letter-sized documents in as fast as 10 seconds using its one-touch buttons.\n\nBest for buyers whose primary goal is restoring or archiving old photographs rather than general document scanning.",
     "specs": [
       "Flatbed, 4800 dpi optical resolution",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4143ozv-CML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6NL3HFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6NL3HFX",
     "description": "This sheet-fed scanner pulls each page through automatically at up to 15 pages per minute, one-sided at up to 1200 DPI, making it faster and more hands-off than either the Brother's manual feed or a flatbed's lift-and-place process for scanning multiple separate pages. 5 by 14 inches, a wider size range than a standard letter-only scanner.\n\nIts free HP WorkScan software adds auto-crop, size detection, and background cleanup, streamlining the post-scan process without extra editing software.\n\nBest for buyers who want fully automatic sheet feeding and don't need duplex, two-sided scanning.",
     "specs": [
       "Sheet-fed, 15ppm, up to 1200 DPI",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PFgs9o70S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07G5XZVLQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07G5XZVLQ",
     "description": "This flatbed scanner remains the budget anchor of this comparison, laying documents flat under a lid for a consistent, evenly lit scan at roughly half the price of the mobile and photo-focused picks above. Its Auto Scan Mode automatically detects document type and adjusts settings without manual input.\n\nIt trades the portability and speed of the sheet-fed picks and the photo-restoration features of the Epson for a simple, reliable, desk-based scan at the lowest price in this comparison.\n\nBest for buyers on a tighter budget who mainly scan at a fixed desk location.",
     "specs": [
       "Flatbed scanner, USB connection",

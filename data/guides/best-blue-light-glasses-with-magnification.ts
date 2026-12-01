@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21cuEITGy4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMYBV8BP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMYBV8BP",
     "description": "Jectieey Reading Glasses for Women Men is the strongest all-around choice here. Stylish & versatile design - trendy frames that complement both casual and professional looks, well suited readers for women and men. Blue light blocking - advanced coating helps filter harmful blue light and glare.\n\n0x, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Stylish & versatile design - trendy frames that complement both casual and professional looks",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PseCIpLSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9XYQYQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9XYQYQY",
     "description": "0x is a strong alternative worth comparing directly against the top pick. Superbly crafted blue light blocker readers with exquisite leather bag, a well suited gift for your parents and the elderly. Madison avenue anti blue light reading glasses has accurate strength and better anti-blue light effect.\n\nJectieey Reading Glasses for Women Men is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Exquisite gifted package",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EGFBEwSGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CRH8VZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CRH8VZS",
     "description": "CCVOO Reading Glasses for Women with Blue Light Filter is a strong alternative worth comparing directly against the top pick. 0 that help people who have difficulty reading small print or seeing objects up close. Readers for women are typically available in a variety of strengths, or diopters, which is the amount of magnification provided by the lenses.\n\n0 is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Designed for reading",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xngz413fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085G83F81?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085G83F81",
     "description": "5 Professional Reading Glasses for All Day is a strong alternative worth comparing directly against the top pick. Mens eyeglasses that help people who have difficulty reading small print or seeing objects up close. Readers for men are typically available in a variety of strengths, or diopters, which is the amount of magnification provided by the lenses.\n\nJectieey Reading Glasses for Women Men lands in a similar spot overall, but the deciding factor between the two is upgrade your screen time with this stylish 5-pack of blue light reading glasses men.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Designed for reading",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xngz413fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091KHP18V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091KHP18V",
     "description": "75 Professional Reading Glasses for All Day is a strong alternative worth comparing directly against the top pick. Mens eyeglasses that help people who have difficulty reading small print or seeing objects up close. Readers for men are typically available in a variety of strengths, or diopters, which is the amount of magnification provided by the lenses.\n\nHeld up against Jectieey Reading Glasses for Women Men, both cover the basics equally well, what actually separates them is upgrade your screen time with this stylish 5-pack of blue light reading glasses men.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Designed for reading",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MrGYZecbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W781XWF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W781XWF",
     "description": "Livho High Tech Blue Light Glasses is a strong alternative worth comparing directly against the top pick. Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses, designed to reduce eye strain and protect against harmful uv rays. Enhance your visual clarity and reduce eye fatigue with these transparent blue-light glasses, featuring a chic women's eyewear frame for added style and functionality.\n\nAgainst Jectieey Reading Glasses for Women Men, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses",

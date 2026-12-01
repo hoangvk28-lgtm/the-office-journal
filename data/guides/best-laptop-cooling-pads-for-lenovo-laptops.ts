@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/410pXzOXGIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN",
     "description": "This pad runs twelve fans across a wide metal mesh surface, with a diamond-groove design intended to increase heat dissipation area. Five height settings and dual non-slip baffles with extra padding for thicker laptops give it flexibility across Lenovo's size range, from a slim ThinkPad to a bulkier Legion chassis.\n\nHigh fan count spreads airflow broadly across the chassis. On price, it comes in below TECKNET Laptop Cooling Pad with Phone Stand, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Wider footprint than the slimmer picks in this guide.",
     "specs": [
       "12 fans across a wide mesh surface",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Jqy02xExL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN",
     "description": "The listing states noise stays under 40 DB, which suits an IdeaPad used for everyday browsing, streaming, or schoolwork in a shared space.\n\nOn the other side, Nine smaller fans provide broader but less concentrated airflow.",
     "specs": [
       "9 fans, up to 2600 RPM",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51uaAp0-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV",
     "description": "This pad pairs one small central fan with four larger fans on each side, controlled by a single switch wheel for on and off operation. A honeycomb metal mesh surface and five adjustable heights fit the typical ThinkPad's compact, business-focused footprint well, and the listing directly lists Lenovo and ThinkPad among its compatible brands.\n\nOn the other side, No RGB or display extras, which some buyers may want.",
     "specs": [
       "5 fans (1 small, 4 large)",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jbtM+PovL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK",
     "description": "This pad uses two large 110mm fans with an internal channel design that directs airflow toward the center of the laptop, where the processor typically runs hottest. A side switch adjusts fan speed from off to maximum, and the listing includes both USB-C and USB-A ports, which suits newer ThinkPad ultrabooks that have moved to USB-C as their primary port.\n\nThe real tradeoff against that pick: Fewer total fans than the higher-count picks in this guide.\n\nOn the other side, Limited height adjustment compared to multi-level stands.",
     "specs": [
       "2 large 110mm fans, adjustable speed",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "72 inch fan with four smaller fans, and two switches let you run just the center fan, all four side fans, or all five together. That flexibility suits a budget IdeaPad well, since light browsing only needs the small central fan while heavier multitasking can call on the full array.\n\nOn the other side, Not intended for heavier Legion gaming loads.",
     "specs": [
       "5 fans (1 large, 4 small), blue LEDs",
@@ -360,7 +360,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "This pad runs three fans at 1200 RPM in a slim, portable profile suited to a ThinkPad that travels frequently between meetings or between office and home. The low-profile build prioritizes portability over the raw fan count of the higher-capacity picks in this guide, matching how many ThinkPad owners actually use their laptop.\n\nOn the other side, No height adjustment beyond the built-in tilt.",
     "specs": [
       "3 fans, 1200 RPM",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41HgpVRGRnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C",
     "description": "This is a two-fan design built around a soft neoprene base intended specifically for lap use, which distinguishes it from the desk-focused mesh pads elsewhere in this guide. It is rated for laptops up to 17 inches, which covers larger ThinkPad and Legion models, and the ergonomic tilt is designed to make typing more comfortable during extended lap sessions.\n\nThe real tradeoff against that pick: Only two fans, less total airflow than mesh-based multi-fan pads.\n\nOn the other side, No height adjustment for desk-based typing angles.",
     "specs": [
       "Dual USB-A connected fans",
@@ -421,7 +421,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "This pad offers a straightforward three-fan design with two adjustable height settings and a metal mesh surface for stable laptop contact. 6 to 17 inch laptops, which covers larger ThinkPad, IdeaPad, and some lighter Legion or LOQ models depending on the exact chassis dimensions.\n\nOn the other side, Better suited to light or moderate loads than sustained gaming.",
     "specs": [
       "3 ultra-quiet fans",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y7EW0Tp5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGM85LR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGM85LR",
     "description": "Anycubic Kobra X Multicolor 3D Printer is our overall pick in this lineup. Don't let slow speeds limit your creativity.\n\nStart your first project in as little as 15 minutes, which is the main thing that distinguishes this pick from Flashforge Adventurer 5M 3D Printer for Beginners.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vivid 19-color and versatile materials",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QjhMn2XZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZMYB2X8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZMYB2X8",
     "description": "Flashforge Adventurer 5M 3D Printer for Beginners is a strong alternative worth comparing directly against the top pick. 600Mm/s hyper-speed printing with klipper engine. Industrial-grade corexy frame with anti-vibration.\n\nMulti-material pro configuration, a detail worth checking closely before choosing between this and Anycubic Kobra X Multicolor 3D Printer.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "600Mm/s hyper-speed printing with klipper engine",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NuOeL0pnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD7F2BH9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD7F2BH9",
     "description": "Creality Ender 3 V3 SE Beginner-Friendly 3D Printer with Auto Leveling is a strong alternative worth comparing directly against the top pick. 250Mm/s high-speed printing: print at speeds of up to 250mm/s with 2500mm/s2 acceleration, helping you complete prototypes, functional parts, and everyday projects more efficiently. Designed for a fast and straightforward setup, the ender 3 v3 se can be assembled in just a few simple steps.\n\nSet next to Anycubic Kobra X Multicolor 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "250Mm/s high-speed printing: print at speeds of up to 250mm/s with 2500mm/s2 acceleration",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k1UTEivDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPSZ9PGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPSZ9PGS",
     "description": "FLASHFORGE Adventurer 5M 3D Printer, Support Multi Materials is a strong alternative worth comparing directly against the top pick. With core xy all metal structure, flashforge adventurer 5m can realize max 600mm/s travel speed and 20000mm/s2 acceleration, more than 70% shorter time when printing at least. Effortless to get flawless first layers without any operation or attention.\n\nDual-channel effective cooling fan enhances the cooling effect, a detail worth checking closely before choosing between this and Anycubic Kobra X Multicolor 3D Printer.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Unparalleled speed",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tvn1KxrLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8NDL229?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8NDL229",
     "description": "Hephi3d TINA2 Plus 3D Printer for Beginners is a strong alternative worth comparing directly against the top pick. Auto bed leveling fast 3D printing for beginners, tina2 plus is an entry-level mini 3D printer, fully assembled, no complicated installation and setting as other larger 3D printers, out-of-the-box. Tina2plus beginner 3D printer provides access 3,000+ online models ready to print, 20+ degsin modules for your easy customizing.\n\nSet next to Anycubic Kobra X Multicolor 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Fully assembly",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bRhbM9ooL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014YJXDXI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014YJXDXI",
     "description": "Z603S JGAurora CNC Touch Screen Display Desktop 3D Printer is a strong alternative worth comparing directly against the top pick.\n\nAgainst Anycubic Kobra X Multicolor 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "See full specifications on the product listing"

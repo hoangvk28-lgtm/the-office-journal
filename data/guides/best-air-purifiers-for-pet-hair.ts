@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "Pet hair mats a pre-filter mesh faster than dust alone, plan for weekly pre-filter cleaning in a pet home rather than a monthly cadence.",
     "specs": [
       "Washable pre-filter for hair",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,559 Amazon ratings",
     "reviews": "3,559 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31K9NLoXncL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN2MGV5H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN2MGV5H",
     "description": "HEPASilent technology moves more air than a standard HEPA-only design, and higher airflow matters more for pet hair than odor since hair particles are physically larger and heavier than gas molecules.\n\nMore air movement is needed to actually capture hair before it settles, this unit's higher CFM design addresses that specific physics rather than relying on filtration density alone.\n\nThe standout detail is that air quality sensor for real-time monitoring. Balancing that out, higher price than budget alternatives.",
     "specs": [
       "HEPASilent high-airflow technology",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 63,485 Amazon ratings",
     "reviews": "63,485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316AtkHoSdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY",
     "description": "A single-pet moderate load is a reasonable fit for this unit's standard CFM, a multi-pet or heavy-shedding-breed home likely needs the higher-airflow pick in this guide instead.",
     "specs": [
       "True HEPA filtration",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Rated up to 1875 sq ft with smart app control, genuine headroom for a multi-pet household where the combined hair load saturates a standard-capacity unit faster.\n\nA multi-pet home with heavy shedding benefits from this extra coverage and airflow headroom, since more pets mean proportionally more hair mass moving through the pre-filter.\n\nSmart app control for monitoring filter status. Both are worth keeping in mind before deciding.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 31,954 Amazon ratings",
     "reviews": "31,954 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wb8TGSnPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L",
     "description": "PlasmaWave is an added odor-neutralizing layer, it doesn't replace the mechanical pre-filter cleaning that pet hair still requires on a weekly basis.",
     "specs": [
       "PlasmaWave odor-neutralizing technology",

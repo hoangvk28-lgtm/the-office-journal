@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eZYxMuX5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LM1588Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LM1588Z",
     "description": "Homvana Top-Fill Cool Mist Humidifiers for Bedroom is the top pick in this comparison. Cool mist humidifier+aromatherapy+mood light, purchase for once to satisfy all you expect! The humidifier applies the display-off sleep mode and the exclusive silentspray tech to ensure noise less than 23db.\n\nHeld up against Levoit Humidifiers for Bedroom, both cover the basics equally well, what actually separates them is no need to buy an extra aroma diffuser now!.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "3-In-1 humidifier meets all you expect",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417XutTP+OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09W21XFS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09W21XFS5",
     "description": "Levoit Humidifiers for Bedroom is a strong alternative worth comparing directly against the top pick. Still be bothered by congestion, coughing, or dry mouth when sleeping? With Levoit's upgraded top-fill design, there's no need to turn over the water tank, no spilling water all over the floor.\n\nHomvana Top-Fill Cool Mist Humidifiers for Bedroom lands in a similar spot overall, but the deciding factor between the two is 15 Drops of your favorite essential oils to the base chamber to create a fragrant at-home spa.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Large 3l water tank",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RRrDiRC9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MR4Y0CZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MR4Y0CZ",
     "description": "ASAKUKI Essential Oil Diffuser for Home is a strong alternative worth comparing directly against the top pick. This ultrasonic essential oil diffuser is a multi-functional aromatherapy device unlike any other you've ever used. With the upgraded ultra-quiet fan, the diffuser is quieter than ever.\n\nThe gap between this and Homvana Top-Fill Cool Mist Humidifiers for Bedroom isn't in the essentials, it shows up in the mist and light functions of this aromatherapy diffuser work separately.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "5-In-1 aromatherapy device",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51i7+dJK6RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNN3MRJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNN3MRJP",
     "description": "InnoGear 400ml Aromatherapy Essential Oil Diffuser 10 Oils Gift Set is a strong alternative worth comparing directly against the top pick. Having a high volume of 400ml large water tank, the diffuser frees you to add water frequently, and works well in any large space, easily providing whole night's humidification and oil aromas. 7 Colors LED light ring: innogear oil diffuser also features an independent LED light option to further elevate your mood.\n\nHomvana Top-Fill Cool Mist Humidifiers for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "To ensure proper mist function",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PNMs35w1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHL1C969?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHL1C969",
     "description": "BREEZOME 6L Humidifier for Bedroom Large Room Smart Humidistat Control is a strong alternative worth comparing directly against the top pick. 6 gallon) large tank that works great in large rooms up to 500 sq feet. Diffuser & humidifier 2 in 1: add your favourite essential oils to the built-in aromatherapy tray, the cool mist humidifier can mix your favourite aroma with the moist air and fill your room with relaxing aroma.\n\nEasily clean the water tank under running water with a detachable tank, which is the main thing that distinguishes this pick from Homvana Top-Fill Cool Mist Humidifiers for Bedroom.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Ultrasonic humidifier has a 6l (1.6 gallon) large tank",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JrOU3-NOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MHPD8GP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MHPD8GP",
     "description": "BlueHills 2500 ML Humidifier with Essential Oil Diffuser Combo Aroma Home Décor is the top-tier pick in this comparison. Extra-large essential oil diffuser with decorative metal cover: this essential oil diffuser is an aromatherapy device unlike any other you've ever used. Huge capacity can run for days in one fill: unlike the standard size humidifiers, this has an extra-large capacity and can run all night.\n\nIf you're in the market for a nice and practical gift, you can stop looking, a detail worth checking closely before choosing between this and Homvana Top-Fill Cool Mist Humidifiers for Bedroom.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Extra-large essential oil diffuser with decorative metal cover: this",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Kmx7sP8IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D66B75R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D66B75R7",
     "description": "YOUENKITY 20-Hour Long-Lasting Aromatherapy is a strong alternative worth comparing directly against the top pick. The aromatherapy diffuser is only the size of a man's palm, but it has a 500ml high capacity water tank inside. The diffuser is made of the highest quality pp/PC/ABS material with waterless and overheating automatic power-off function, safe for babies and pets.\n\nYou can set the time, spray and light effortlessly and easily by remote control or button, which is the main thing that distinguishes this pick from Homvana Top-Fill Cool Mist Humidifiers for Bedroom.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Small body high capacity",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31F+3GtxB8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LBQR3QY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LBQR3QY",
     "description": "ASAKUKI Essential Oil Diffuser for Home 300 ml Quiet is the most affordable pick here that still clears the capability floor for this category. Cost-effective essential oil use - uses far less oil than waterless diffusers. Humidification benefits - this 300ml aromatherapy diffuser runs continuously for 8 hours, filling your living room, kitchen, or bathroom with fine mist and a smooth fragrance.\n\nWhisper-quiet operation - this scent diffuser runs at below 20db, quiet as whisper, which is the main thing that distinguishes this pick from Homvana Top-Fill Cool Mist Humidifiers for Bedroom.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Cost-effective essential oil use - uses far less oil than waterless diffusers",

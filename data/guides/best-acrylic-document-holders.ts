@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qVZQ4X0YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YNN93X7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YNN93X7",
     "description": "5x11 Acrylic Sign Holder 3 Pack Vertical Double-Sided Display is the top pick in this comparison. The stand stands vertically, and the content can be displayed on both sides. Each double-sided sign stand has a 9mm thick base, which provides excellent support, so your stand can stand firmly on any flat surface.\n\nThe gap between this and MaxGear Acrylic Sign Holder isn't in the essentials, it shows up in the panel triangular structure fits perfectly with the base triangular groove and stands stably.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Stand stands vertically",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tYvLnN9AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H3QL185?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H3QL185",
     "description": "MaxGear Acrylic Sign Holder is a strong alternative worth comparing directly against the top pick. Our acrylic sign holder is made of premium clear acrylic material to supply long-lasting strength and use. 5 x 11 inch acrylic sign holders.\n\n5x11 Acrylic Sign Holder 3 Pack Vertical Double-Sided Display lands in a similar spot overall, but the deciding factor between the two is our acrylic display stand is designed with slanted base.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Clear and solid acrylic",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41U88TYE19L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7SFJY17?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7SFJY17",
     "description": "5 x 11 Inches is a strong alternative worth comparing directly against the top pick. Stand---our sign holder is made of transparent and high-quality acrylic. Holder---the base of our flyer stand is a widened and thickened upgraded version, which is stable and durable and will not tip over.\n\n5x11 Acrylic Sign Holder 3 Pack Vertical Double-Sided Display.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Stand---our sign holder is made of transparent and high-quality acrylic",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415l033KBIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDK47LFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDK47LFW",
     "description": "5x11 Acrylic Sign Holder, T-Shape Double-Sided Menu Stand, 2 Pack is a low-cost pick that doesn't skip the essentials. 5 x 11 sign holder has protective film on both panels to prevent scratches during shipping. Made from high-transparency plastic material, this clear sign holder provides a professional way to display menus, advertisements, certificates, photos, brochures, and documents.\n\n5x11 Acrylic Sign Holder 3 Pack Vertical Double-Sided Display is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Remove protective film before use",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41otJCW6HlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5DPRYX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5DPRYX5",
     "description": "5\" x 11\" Double Sided Display Stand is a strong alternative worth comparing directly against the top pick. Please remove the protective film on the acrylic panel and base before use to obtain a clearer and more transparent display stand. Each sign holder stands with a thickened separate base, which provides better stability than ordinary sign stand and prevents it from being blown down by the wind.\n\n5x11 Acrylic Sign Holder 3 Pack Vertical Double-Sided Display.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Please remove the protective film on the acrylic panel",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410FbV2yQJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C23137LG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C23137LG",
     "description": "5 x 11 is a strong alternative worth comparing directly against the top pick. 5 x 11 acrylic sign holders with crystal-clear visibility. Use as menu holders, picture holders for tables, or paper stands in offices, weddings, or retail counters.\n\n5x11 Acrylic Sign Holder 3 Pack Vertical Double-Sided Display.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Crystal clear acrylic sign holder",

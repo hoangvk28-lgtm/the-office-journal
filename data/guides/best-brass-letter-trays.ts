@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OKpY1NQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG85FZMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG85FZMK",
     "description": "RHCSZ PU Leather Letter Tray is our overall pick in this lineup. The document tray is made of high-quality artificial faux leather and lined with high-quality flannel, internal structure is mdf, sturdy and anti-slip, easy to care.\n\nSide by side with GAWERK Letter Tray Organizer, the real difference worth noting is focus on solid leather office furniture and home organizer for 20 years.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Suitable size",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Bve+128KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9L2LXBP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9L2LXBP",
     "description": "GAWERK Letter Tray Organizer is a strong alternative worth comparing directly against the top pick. This office desk supplies organizer is easy to install and no additional tools are required. Made of thick rounded metal with a mesh design that can withstand heavy use without wearing out.\n\nWith five compartments, there is enough space to organize your files, documents, bills, and more, a detail worth checking closely before choosing between this and RHCSZ PU Leather Letter Tray.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Easy to assemble",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tr-lF1toL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN",
     "description": "BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays is the premium option here, positioned above the rest on price. Designed as functional stackable file trays, this set of two keeps letters, paperwork, and documents neatly sorted while maximizing vertical space on desks, tables, or shelves. Crafted from sturdy metal mesh, these trays provide long-lasting support for daily document handling while maintaining airflow and visibility for efficient desk organization.\n\nAgainst RHCSZ PU Leather Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Designed as functional stackable file trays",

@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21CYJAPQ9lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW2X356G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW2X356G",
     "description": "This injector's listing specifically states compatibility with Reolink PoE IP cameras, video doorbells, and floodlight cameras as a first-party accessory, removing any compatibility guesswork for buyers already using Reolink's camera ecosystem. 4W to standard PoE devices covers the range Reolink's own camera lineup typically needs.\n\nCompared to the multi-camera combiner below, this one serves a single Reolink camera or device at a time, the standard single-device injector use case most buyers with one or two cameras actually need.\n\nBest for buyers with Reolink PoE cameras, video doorbells, or floodlight cameras who want guaranteed first-party compatibility.",
     "specs": [
       "Up to 30W PoE+ or 15.4W PoE",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Lhp6W+WCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JS45B89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JS45B89",
     "description": "This kit's listing specifically states it lets you run one cable to a switch or NVR for two cameras installed near each other, using a sender combiner unit and a receiver splitter unit with weatherproof RJ45 connectors rated IP68 for full weather exposure. 3af/at switches, NVRs, and cameras is broader than some competing combiners on the market.\n\nCompared to the REOLINK pick above, this one solves a specific installation problem, avoiding a second long cable run when two cameras sit near each other, rather than simply powering one camera.\n\nBest for buyers installing two cameras near each other who want to avoid running two separate long cables back to the switch or NVR.",
     "specs": [
       "Combines 2 cameras onto 1 cable run",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51H1OHxiP-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F82YK6P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F82YK6P",
     "description": "1mm DC connector, supporting any DC voltage up to 60V, making it a cost-effective bulk purchase for an installer setting up multiple cameras at once. Its per-pair cost works out to about $2 each, a fraction of a single standard injector's price.\n\nCompared to the single-unit picks above, this one is built for volume, an installer or homeowner setting up 5 cameras at once, rather than a one-off single-camera purchase.\n\nBest for installers or homeowners setting up multiple cameras at once who want the lowest per-unit cost.",
     "specs": [
       "5 injector/splitter pairs (10 pieces total)",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JKhjDffhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00ENNUWO4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00ENNUWO4",
     "description": "This injector's listing specifically states a compact, mountable design that screws into a wall near an outlet or under a desk, reducing clutter for a single-camera installation. Its full Gigabit data speed (10/100/1000) at this low price point stands out compared to the 10Mbps bulk kit above.\n\nCompared to the REOLINK pick above, this one costs $15 less and delivers full Gigabit speed for a single camera, though it requires you to supply your own 12-56V power adapter separately.\n\nBest for buyers with a single camera who want Gigabit speed at the lowest single-unit price, and already have a compatible power adapter on hand.",
     "specs": [
       "Passive PoE, 12-56V passthrough",

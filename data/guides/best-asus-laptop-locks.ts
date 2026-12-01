@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1447",
     "imageUrl": "https://m.media-amazon.com/images/I/41uKp7JP60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W",
     "description": "Explicitly named ASUS-compatible in Kensington's documentation for the Standard T-Bar slot, covering most mainstream ASUS laptops including ZenBook and VivoBook lines. A resettable 4-wheel dial gives 10,000 possible codes with independent torque and pull testing.\n\nOn price, it comes in below Kensington NanoSaver Combination Laptop Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Standard slot only.",
     "specs": [
       "Resettable 4-wheel dial, 10,000 combinations",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "273",
     "imageUrl": "https://m.media-amazon.com/images/I/31aTmwV+A2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK",
     "description": "Built for select thin ASUS laptops using Kensington's Nano slot, with a slim head sized so the laptop lies flat once locked.\n\nOn the other side, Priced above the equivalent Standard-slot lock.",
     "specs": [
       "Nano slot, select thin ASUS models",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "205",
     "imageUrl": "https://m.media-amazon.com/images/I/31GbBqfpwyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H4FPQ6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H4FPQ6F",
     "description": "Purpose-built for thin and light laptops with a slim lock head that won't raise the chassis off its surface, explicitly naming HP, Lenovo, Acer, and Asus among compatible brands for the Standard slot. This solves a real problem the standard-thickness Kensington T-Bar lock doesn't address on ASUS's thinner ZenBook models.\n\nOn the other side, Explicitly incompatible with Dell or Alienware laptops.",
     "specs": [
       "Slim lock head designed for thin and light laptops",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "28",
     "imageUrl": "https://m.media-amazon.com/images/I/41i2ZRKplbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLNV7ZHD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLNV7ZHD",
     "description": "6 feet the longest cable in this comparison for a budget price. A zinc alloy lock head and reinforced steel cable are cut-resistant and waterproof.\n\nThe real tradeoff against that pick: Uses generic 3x7mm terminology rather than Kensington's standard naming.\n\nOn the other side, No documented warranty length in the listing.",
     "specs": [
       "6.6 ft cable, longest in this comparison",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "6",
     "imageUrl": "https://m.media-amazon.com/images/I/413wZU+4TzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLNW4WVV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLNW4WVV",
     "description": "Two full locks for its price, explicitly naming Asus compatibility for the standard 3x7mm T-slot, with a 360-degree pivoting head to avoid winding or twisting the steel cord on a tight desk. Each pack includes 2 locks plus 4 matching keys, designed for shared office use or corporate bulk deployment.",
     "specs": [
       "2 locks + 4 keys included, 6.6 ft each",

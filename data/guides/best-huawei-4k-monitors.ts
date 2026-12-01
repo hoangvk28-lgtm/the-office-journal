@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41elSoQm1qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD71S6FL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD71S6FL",
     "description": "6\" 4K UHD IPS HDR USB-C HDMI Monitor is the top pick in this comparison. Compared to others, the monitor with wide color gamut - 100% RGB, high brightness - 400 nits, high contrast ratio - 1200:1 and wider viewing angle - 178°, presents you with vivid images, clear motion and details. 5mm headphone interface, widely compatible with most laptops, PC, ps4, ps5, xbox, switch, mac, etc.\n\nAgainst Gawfolk 4K Curved Monitor 32 Inch, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4K ultra HD portable monitor- portable monitor for laptop",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515O2ZQVwBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQM1RSX2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQM1RSX2",
     "description": "Gawfolk 4K Curved Monitor 32 Inch is a strong alternative worth comparing directly against the top pick. This 4K curved monitor features a 32-inch 16:9 va curved screen with 1500r deep curvature, bringing natural panoramic visual wrapping without edge distortion. & 1Ms ultra-fast response: this 4K 120hz monitor delivers crisp 3840*2160 4K ultra-high definition image detail, paired with 1ms rapid response time to wipe out motion blur and ghosting in fast action scenes.\n\n6\" 4K UHD IPS HDR USB-C HDMI Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K curved monitor features a 32-inch 16:9 va curved screen with 1500r deep curvature",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d1mHLvDbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQXKKBDF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQXKKBDF",
     "description": "LG 32UP83AK-W 32-inch Ultrafine 4K UHD (3840 x 2160) IPS Computer Monitor is the premium option here, positioned above the rest on price. Details mastered - experience the brilliance of ultra HD with 4K uhd resolution (3840x2160), delivering over 8 million pixels for image detail and clarity. Hdr10 elevates picture quality for a more dynamic visual immersion experience and enhanced color of HDR content.\n\n6\" 4K UHD IPS HDR USB-C HDMI Monitor, the real difference worth noting is never in the dark - light up your gameplay with enhanced vision.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Details mastered - experience the brilliance of ultra HD with 4K uhd resolution (3840x2160)",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\n6\" 4K UHD IPS HDR USB-C HDMI Monitor, immerse yourself in breathtaking 4K visuals with in-plane switching technology ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Morac88L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN",
     "description": "Dell 32 Monitor S3225QS is a strong alternative worth comparing directly against the top pick. Immerse yourself in 4K visuals with a va panel. Designed with a sleek, modern aesthetic and an ash white finish, this display features ultra-thin bezels for a refined, minimalist design.\n\n6\" 4K UHD IPS HDR USB-C HDMI Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519BukggPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQFF7FBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQFF7FBS",
     "description": "LG 27UP850K-W 27-inch Ultrafine 4K UHD IPS DisplayHDR 400 Computer Monitor is a strong alternative worth comparing directly against the top pick. Stunning image quality in 4K display - the 27-inch uhd 4K (3840 x 2160) display reproduces clear images and vibrant colors with up to 95% dci-p3 color gamut expression. Color your world - explore HDR content the way it was meant to be seen with up to 95% dci-p3 color gamut expression, an elevated color spectrum that brings brilliant color to life.\n\n6\" 4K UHD IPS HDR USB-C HDMI Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Stunning image quality in 4K display - the 27-inch uhd 4K",

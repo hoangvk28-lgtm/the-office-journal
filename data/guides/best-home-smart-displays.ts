@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41go8J1bt3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDGG67ZJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDGG67ZJ",
     "description": "Confirmed calendar sync and chore chart features make this function as a genuine family command center rather than a personal desk tablet; the price reflects the significantly larger screen.\n\nConfirmed calendar sync for shared household scheduling. Both are worth keeping in mind before deciding.",
     "specs": [
       "21.5 inch touchscreen",
@@ -207,7 +207,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41nd6tJY5SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHX7124V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHX7124V",
     "description": "1 inch entry tier without reaching the Apolosign pick's price or size.\n\n1 inch model at a lower price within the same product line, worth comparing if the larger screen isn't necessary for your space.",
     "specs": [
       "15.6 inch touchscreen",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wbv61kbBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPR1L223?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPR1L223",
     "description": "6 inch screen size as the Airzeen pick above, also explicitly subscription-free, but at a notably lower price, worth comparing feature-by-feature against Airzeen at this size tier.\n\nA newer brand than some alternatives in this space, so weigh the price advantage against brand track record for a device meant for daily household use.\n\nThat said, no review history available yet on this specific listing.",
     "specs": [
       "15.6 inch touchscreen",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41NUEI-nAdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9V811L6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9V811L6",
     "description": "The most established brand name in the family-calendar category, at a 15 inch screen size close to the Airzeen and Westsee picks, with a dedicated chore chart feature.\n\nVerify current subscription requirements directly on the listing, since Skylight wasn't confirmed subscription-free in our research the way the Airzeen and Westsee picks were.",
     "specs": [
       "15 inch touchscreen",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51BHkAZaKEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY3FYHGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY3FYHGF",
     "description": "1 inch screen is noticeably smaller than the other picks here.\n\nA reasonable way for a household to try the format in a smaller shared space, like an entryway, before committing to a larger and pricier wall-mounted unit.",
     "specs": [
       "10.1 inch touchscreen",

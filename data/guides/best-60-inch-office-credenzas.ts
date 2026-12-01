@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ajYoPd4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR",
     "description": "The desktop-integrated power strip is the standout feature here, letting you charge a phone, run a desk lamp, or plug in a laptop without ever bending down to hunt for a wall outlet. Six open compartments up top handle active folders and small supplies, while three differently sized drawers below separate letter and A4 documents from miscellaneous items.\n\nA single door cabinet at one end covers personal items you would rather not display, and the shelf height inside adjusts to fit taller binders or shorter stacks. It ships in two parcels to keep each box manageable, though that also means the two boxes can arrive on different days.",
     "specs": [
       "60in wide, 6 open compartments, 3 drawers",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413VkTgy8TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTYW893W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTYW893W",
     "description": "The bottom drawer is the one worth noting here since it includes built-in hanging file rails sized for standard A4 and Letter folders, so there is no separate hardware to buy or install before it can hold hanging files. The two drawers above it are shallower, roughly 6 inches deep, and are sized more for silverware, remotes, or notebooks than paperwork.\n\nA left-side compartment uses space-saving sliding doors that need zero clearance to open, which matters if the cabinet sits in a tight corner, and its two adjustable shelves move between three height settings. Two heavy-duty anti-tip anchors are included standard rather than sold separately, which is worth checking for on comparable pieces that treat anti-tip hardware as an add-on.",
     "specs": [
       "60.2in wide top, 3 drawers, sliding-door cabinet",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KX8DTHyvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBWN6TB4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBWN6TB4",
     "description": "Four glass doors cover a mix of compartment sizes, two side cabinets, one wide center cabinet, and an open upper shelf, each with its own documented dimensions rather than a single vague interior figure. Five shelf positions let the interior adjust for tall bottles, dinnerware, or decorative pieces.\n\n57 inch thick tabletop supports up to 150 lbs, while each adjustable shelf individually supports up to 50 lbs, both concrete figures rather than a general strength claim. Four solid wood legs plus an additional center support leg are specifically included to distribute weight evenly across the full 60 inch cabinet width.",
     "specs": [
       "60in W x 15.75in D x 31.5in H, 4 glass doors",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WBOm-XBmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ23QBV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ23QBV9",
     "description": "Four doors and four shelves split the interior, with two of the middle shelves adjustable so storage can be customized rather than fixed to one layout. 5 inches, this sits at a common credenza width while keeping a shallower depth than some bulkier sideboards in this cluster.\n\nA wall connection fixer ships included specifically for securing the cabinet to a wall, a safety detail not every comparable buffet cabinet includes standard. Premium engineered wood construction is built for long-term daily stability, and the simple, generous door lines are designed to pair with a range of decor styles rather than committing to one specific aesthetic.",
     "specs": [
       "15.7in D x 60in W x 29.5in H",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cqkZKhvuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ",
     "description": "18 inch thick top rated to 300 lbs is what separates this from a typical laminate file cabinet, since that load figure is enough to safely carry a printer, an aquarium, or a flat-screen TV up to 73 inches. 5 inch deep top gives real working room for printers and media gear rather than just decorative space.\n\nBoth full-extension drawers glide on silent rails and accept Letter, Legal, and A4 files without needing a separate insert, and the bottom drawer locks for anything you want kept private. Two AC outlets and two USB ports built into the case mean you are not routing an extension cord across the room to power what sits on top.",
     "specs": [
       "300 lb top load rating, 1.18in thick top",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yayDfWVmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRRTR25P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRRTR25P",
     "description": "Six doors across the full 67 inch width give this more individual storage compartments than most credenzas in this cluster, useful for keeping different categories of supplies separated rather than piled together. The patented vertical fluted door design, covered under USPTO Patent USD1133647, is a distinct enough look that it is worth confirming it fits the room before ordering.\n\nThe spacious top surface is sized for décor, a coffee setup, or media equipment rather than just being leftover space above the doors. Engineered wood construction with a water-resistant surface is built to wipe clean easily and resist everyday spills, a practical detail for a piece doing double duty as a credenza and a buffet.",
     "specs": [
       "67in wide, 6 doors",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X6AN8l+EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVWVPW26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVWVPW26",
     "description": "P2-grade engineered wood with TSCA certification is the construction standard here, a specific regulatory benchmark rather than a vague durability claim, and it is paired with a floor-standing pedestal base built for stability at 63 inches wide. Integrated tipping-prevention kits ship with the unit rather than being sold separately.\n\nFour sliding doors cover six organized compartments spread across three shelves with three height adjustments, giving real flexibility in how the interior is arranged. One notable packaging detail: the box may arrive labeled 'Color: OAK' due to a known printing error even though the actual product inside is walnut, worth knowing in advance so it does not read as a shipping mistake.",
     "specs": [
       "63in wide, TSCA-certified P2-grade wood",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IHSGRE2ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HHDSP11K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HHDSP11K",
     "description": "ComfyCorner 60\" Buffet Cabinet with Storage, Sideboard Buffet Table Black and is built around ample buffet cabinet with storage, positioning it for 60 inch buyers specifically.\n\nVersatile Credenza Storage Cabinet is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 60 inch, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Ample Buffet Cabinet with Storage",

@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 31 Amazon ratings",
     "reviews": "31 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31IjAexycEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVNH9RY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVNH9RY2",
     "description": "The lowest explicitly-disclosed DB rating in this guide at under 58dB, roughly library-quiet by the listing's own comparison. Remember this rating almost certainly reflects idle or light-load conditions, actual shredding of a stapled stack will be louder and more variable than the quoted number.\n\nIts small review count reflects a newer or lower-volume listing, weigh that against the lowest quoted noise spec here.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "8-sheet manual feed, P-4 cross-cut",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 9,126 Amazon ratings",
     "reviews": "9,126 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/413GY12YKjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CX4DZ4Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CX4DZ4Z",
     "description": "Micro-cut mechanisms are inherently louder than basic cutting at the same motor size, so factor that engineering reality against the ultra-quiet marketing.\n\n60-minute continuous run time and CD/credit card destruction round out a strong all-around pick, not just a quiet one.",
     "specs": [
       "12-sheet manual feed, P-4 micro-cut",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 10,748 Amazon ratings",
     "reviews": "10,748 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41FCXr1akDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00IOFD08C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00IOFD08C",
     "description": "This listing explicitly discloses a 62dB noise level, higher than the rank-1 pick's <58dB claim but still low for an 18-sheet, 60-minute continuous-run shredder, a real engineering tradeoff between capacity/run time and pure quiet operation.\n\nIf you need higher capacity and longer run time and are willing to accept slightly more noise than the quietest picks, this is a strong choice.\n\nThat said, higher DB than the rank-1 and rank-4 picks.",
     "specs": [
       "18-sheet manual feed, P-4 cross-cut",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8 stars from 137 Amazon ratings",
     "reviews": "137 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31+FGUUD5bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFD6JYH1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFD6JYH1",
     "description": "The only auto-feed hopper model in this guide with an explicit noise rating (under 63dB), useful if you want hands-free bulk shredding without excessive noise, its own marketing explicitly compares this to library-level quiet, though a full 100-sheet auto-feed run will likely be louder and more sustained than a quick manual batch.\n\nLower rating than the other picks in this guide reflects a newer, smaller-volume listing.",
     "specs": [
       "100-sheet auto-feed hopper, 6-sheet manual",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 8,974 Amazon ratings",
     "reviews": "8,974 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31H0gGU7jHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N991KVT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N991KVT",
     "description": "At this price point, it's a reasonable low-cost option if a specific quiet certification matters less to you than overall value.\n\nOnly a 6-minute continuous run time limits how much sustained noise (or shredding) you'll experience in one session either way.\n\nCompact size fits under a desk.",
     "specs": [
       "12-sheet manual feed, P-4 cross-cut",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 4,657 Amazon ratings",
     "reviews": "4,657 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31RMWoUZy7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FFJPQGD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FFJPQGD",
     "description": "This is explicitly marketed as low-noise, and strip-cut mechanisms are generally quieter than cross-cut or micro-cut at similar motor sizes since they involve less cutting-surface contact per sheet, a genuine mechanical reason to expect lower noise here, at the cost of lower P-2 security versus the P-4 picks elsewhere in this guide.\n\nCheapest pick in this guide, a reasonable choice if security level matters less than noise and price.\n\nThe standout detail is that cheapest pick in this guide. Balancing that out, p-2 security level, lower than the P-4 picks elsewhere in this guide.",
     "specs": [
       "10-sheet manual feed, P-2 strip-cut",
@@ -364,7 +364,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 7,466 Amazon ratings",
     "reviews": "7,466 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31AtA7qsSwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08J2N4CS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08J2N4CS2",
     "description": "Designed to fit under a desk, a useful compact form factor for a quiet home-office setup, though no specific DB rating is disclosed. P-4 security level despite the compact size is a real plus over the strip-cut alternative above.\n\nA reasonable budget pick for buyers who want P-4 security in a small footprint without a certified noise rating.\n\nP-4 security level at a low price.",
     "specs": [
       "8-sheet manual feed, P-4 cross-cut",
@@ -393,7 +393,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,685 Amazon ratings",
     "reviews": "1,685 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/310qS+3q87L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524",
     "description": "No specific DB rating disclosed, but a longer 15-minute continuous run time than the compact picks above, useful if you want to shred more in one sustained session and are comfortable with an unquantified but presumably moderate noise level.\n\nIncluded here as a reasonable middle-ground option, not the quietest by any confirmed spec, but a solid all-around pick.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "12-sheet manual feed, P-4 cross-cut",

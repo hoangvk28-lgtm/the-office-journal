@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bk0FzhVzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWL7ST6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWL7ST6S",
     "description": "This weather station combines WWVB atomic time accuracy with support for up to 3 wireless outdoor sensors, letting you monitor temperature and humidity across multiple locations, like a garage and a backyard, from one central display.\n\nIts 7-day calibration period improves 12-24 hour weather forecast accuracy over time, and the high/low temperature alert function specifically notifies you of significant outdoor temperature changes, useful information a basic indoor clock simply can't provide.\n\nBest for buyers who want genuine multi-location outdoor monitoring plus atomic time accuracy in one weather station.",
     "specs": [
       "5\" x 7.9\" x 1.2\", supports up to 3 outdoor sensors (1 included)",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gFXg0mqgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0836CM7KY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0836CM7KY",
     "description": "This pick's large color LCD display presents indoor and outdoor temperature and humidity, daily high/low records, customizable alerts, and moon phase all in one glanceable color-coded view, easier to parse quickly than a monochrome display.\n\nIts dual alarm function lets two household members set independent wake times, and the same 3-channel sensor support as the DreamSky pick provides equivalent multi-location monitoring capability at the same price point.\n\nBest for buyers who want a color-coded display for faster at-a-glance reading of multiple weather metrics.",
     "specs": [
       "Color LCD display, supports up to 3 remote sensors (1 included)",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413aK8nsTNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDBR17LL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDBR17LL",
     "description": "For buyers exploring this $40-ceiling comparison who don't need outdoor sensor monitoring, this Geevon pick delivers genuine WWVB atomic time accuracy plus indoor temperature and humidity at a meaningful $14 discount versus the full weather stations above.\n\nIts 2 USB charging ports add practical device charging that neither weather station pick includes, and the 6 inch color VA display keeps time, date, and climate information easy to read.\n\nBest for buyers who want atomic accuracy and indoor climate monitoring without paying for outdoor sensor capability.",
     "specs": [
       "6\" color VA display, WWVB atomic sync, 7 time zones",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zGtS5EIxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2SF7BMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2SF7BMW",
     "description": "Rounding out this comparison, this Maxspace analog wood clock remains the only non-digital option here, prioritizing a quiet, non-ticking movement and classic wood aesthetics over the digital weather stations' feature-rich but more technical displays.\n\nIts 8 inch dial with bold black numbers stays clearly readable, and the single-AA-battery power source means far simpler ongoing maintenance than the multi-sensor weather stations, which require managing both the base unit and separate outdoor transmitters.\n\nBest for buyers who want a simple, quiet analog clock without weather station complexity.",
     "specs": [
       "8\" analog dial, real wood construction",

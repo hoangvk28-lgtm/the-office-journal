@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 2,666 Amazon ratings",
     "reviews": "2,666 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eRaMa6u1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F",
     "description": "Explicitly designed with wall-mountable hardware, 12 outlets, and a high 4800 joule rating, real capacity for a permanently mounted setup. 2 USB-C ports for modern charging.\n\nExplicitly designed for wall mounting. On price, it comes in below IPX6 Outdoor Power Strip Weatherproof, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Mounting hardware load capacity not explicitly detailed.",
     "specs": [
       "12 outlets, 4800 joules",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,224 Amazon ratings",
     "reviews": "2,224 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41by4E3zbML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YYDSGLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YYDSGLK",
     "description": "UL listed and wall mountable, with IPX6 weatherproofing if you need a mount that can handle exterior or garage conditions as well as indoor use. 6 wide outlets and 3 USB ports.\n\nOn the other side, Mounting hardware load capacity not explicitly detailed.",
     "specs": [
       "6 wide outlets, 3 USB ports",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "On the other side, 6ft cord may need extra planning for mount location.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 535 Amazon ratings",
     "reviews": "535 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3148JhvbR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP",
     "description": "4000 joules and 12 outlets, real capacity for a permanent wall-mounted installation in a garage or workshop. 8ft cord for placement flexibility.\n\nThe real tradeoff against that pick: Not explicitly designed for wall mounting.\n\nOn the other side, Verify your own mounting hardware compatibility.",
     "specs": [
       "12 outlets, 4000 joules",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,431 Amazon ratings",
     "reviews": "6,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J0Gowt80L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM",
     "description": "A 15ft cord useful for a wall-mounted position far from the nearest outlet, with 8 outlets and 2 USB-C ports.\n\nOn the other side, Verify your own mounting hardware compatibility.",
     "specs": [
       "15ft braided cord",

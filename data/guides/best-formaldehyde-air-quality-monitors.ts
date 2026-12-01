@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412NlC9NwJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085C4KRH4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085C4KRH4",
     "description": "Temtop Professional Air Quality Analyzer & CO2 Monitor Particle Counter is the top pick in this comparison. Adopts senseair ndir carbon dioxide sensor, dart hcho sensor, and temtop professional-grade particle sensor. Know the air at a glance, you can also set the alarm threshold according to your needs.\n\n5, pm10, hcho, particles, temperature, and humidity.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Adopts senseair ndir carbon dioxide sensor",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31A08dfjnBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DNJ8L55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DNJ8L55",
     "description": "5 PM10 Particle Counter is a strong alternative worth comparing directly against the top pick. 5, pm10, hcho, vocs, humidity, temperature, and aqi in one device. 5 and hcho fluctuations to identify pollution sources like cooking, incense, or renovation fumes.\n\nHeld up against Temtop Professional Air Quality Analyzer & CO2 Monitor Particle Counter, both cover the basics equally well, what actually separates them is log all 7 parameters continuously via USB and export to excel spreadsheets.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Track pm2.5, pm10, hcho, vocs, humidity, temperature, and aqi in one device",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ciDTiO2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB",
     "description": "BREATHE Airmonitor Plus Indoor Air Quality Monitor w/CO2 is a strong alternative worth comparing directly against the top pick. & 6-Hour battery: the latest breathe airmonitor plus gen 2 features upgraded battery performance with up to 6 hours of portable use, plus 90-day app data history and data export. 5, pm10, tvoc, formaldehyde (hcho), temperature and humidity in real time.\n\nAgainst Temtop Professional Air Quality Analyzer & CO2 Monitor Particle Counter, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "& 6-Hour battery: the latest breathe airmonitor plus gen",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GJqXia4+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHTLW9H7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHTLW9H7",
     "description": "LifeBasis Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. 5, pm10, particles, hcho, tvoc, temperature and humidity, dual alert system-visual and audible. The color of the icon corresponding to a single gas changes according to the gas concentration, which are good (green), moderate pollution (yellow), poor (orange), abnormal (red) four grades.\n\nThe gap between this and Temtop Professional Air Quality Analyzer & CO2 Monitor Particle Counter isn't in the essentials, it shows up in equipped with a 2500mAh battery and type-c charging port, easy to use and portable.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Multifunction monitoring",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HbZ5Q6QZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCDCWKJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCDCWKJV",
     "description": "16 in 1 Air Quality Monitor Indoor 7\" High-Precision Real-Time CO2 Monitor is a strong alternative worth comparing directly against the top pick. Enjoy a 7-inch LED display for sharp, clear air quality readings. 001 units) by directly sampling the air.\n\nSwitch time format: click the “time button” to toggle between 12/24-hour format, a detail worth checking closely before choosing between this and Temtop Professional Air Quality Analyzer & CO2 Monitor Particle Counter.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "16-In-1 air quality monitor indoor",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rSRun1NGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY5C5CPL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY5C5CPL",
     "description": "AirKnight Premium Indoor Air Quality Monitor Indoor & Air Quality Sensor., Airknight monitoring is a us-based business with strict quality controls and a us-based customer phone support.\n\nAgainst Temtop Professional Air Quality Analyzer & CO2 Monitor Particle Counter, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Protects every breath",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jkQ-HI8qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077S7CXB4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077S7CXB4",
     "description": "Formaldehyde Detector (HCHO) DIY Quality Tester Kit is a low-cost pick that doesn't skip the essentials. Designed to help keep your family safe, our diy kit determines if formaldehyde gas (hcho) is in your home. To test, just follow the 6 steps outlined in the included manual.\n\nTemtop Professional Air Quality Analyzer & CO2 Monitor Particle Counter covers similar ground, though our chemical solution is based on international standards is what tips the choice one way or the other.\n\nChoose this if you want a capable pick without paying for headroom you won't use. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Test air quality",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411DAiclkrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HF3477J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HF3477J8",
     "description": "ZEMEOLLO Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. 5 and pm10 with an error margin of less than ±5%. The monitor is equipped with a high-definition color display screen, which presents real-time detection data in a clear and intuitive layout.\n\nAgainst Temtop Professional Air Quality Analyzer & CO2 Monitor Particle Counter, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Portable intelligent air quality tester delivers ultra-precise multi-gas detection, accurately monitoring co2",

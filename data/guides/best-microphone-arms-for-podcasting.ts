@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CAkB3jY5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01L3LL95O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01L3LL95O",
     "description": "InnoGear Boom Arm Microphone Mic Stand for Blue Yeti Fifine HyperX is the strongest all-around choice here. Unlike other microphone stands that have a knob on the arm shaft getting in the way and causing spring deformation.\n\nThe desk clamp is specifically designed to securely grip squared edges up to 2 inches in thickness; please ensure your desk edge is flat and not slanted or curved for optimal functionality, which is the main thing that distinguishes this pick from FIFINE AmpliGame AM8T XLR/USB Gaming Microphone Set.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Free position mic arm",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rKkw3TT2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C74GYW3J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C74GYW3J",
     "description": "FIFINE AmpliGame AM8T XLR/USB Gaming Microphone Set is a strong alternative worth comparing directly against the top pick. USB/XLR connectivity-am8t comes with a dynamic microphone and a boom arm stand. Vibrant RGB light-the streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience.\n\nEnhanced features-featured -50db sensitivity and cardioid polar pattern, the USB recording mic kit not easily pick up background noise for delivering clear audio, a detail worth checking closely before choosing between this and InnoGear Boom Arm Microphone Mic Stand for Blue Yeti Fifine HyperX.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "USB/XLR connectivity-am8t comes with a dynamic microphone",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FYNR1PLxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCV74CL7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCV74CL7",
     "description": "TONOR Gaming Microphone Set with Boom Arm is a strong alternative worth comparing directly against the top pick. Equipped premium chips and core, coupled with expert tuning, resulting in a pure, clean sound, providing high-fidelity reproduction that ensures a smooth and precise communication for your team. 4 RGB modes to choose from: 6 static color, single-color gradient, breathing, and mix-color gradient.\n\nSide by side with InnoGear Boom Arm Microphone Mic Stand for Blue Yeti Fifine HyperX, the real difference worth noting is adjust the brightness of the RGB lights by long tapping the RGB icon.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Clear sound",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lT7FzH2XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVNGBCT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVNGBCT5",
     "description": "KRISKUL Low Profile Mic Arm for Lightweight Mics is a strong alternative worth comparing directly against the top pick.\n\nInnoGear Boom Arm Microphone Mic Stand for Blue Yeti Fifine HyperX covers similar ground, though a sturdy metal ball head provides smooth positioning and stable locking is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Low profile & smooth adjustment",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cf8DH9d8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9",
     "description": "FIFINE BM88 Low Profile Microphone Boom Arm Stand for Gaming Streaming is a strong alternative worth comparing directly against the top pick. The all metal microphone arm stand provides stability and sturdy protection for your podcast microphone whether you're gaming, podcasting, recording or streaming. The arm stand for gaming can extend from the bottom of your computer screen.\n\nInnoGear Boom Arm Microphone Mic Stand for Blue Yeti Fifine HyperX lands in a similar spot overall, but the deciding factor between the two is the low profile microphone boom stand is equipped with cable managements in hiddenness to organize your microphone cables.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Sturdy metal",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ANpSvHwVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PYS1YKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PYS1YKW",
     "description": "QuadCast Boom Arm is the best-value option in this roundup, priced lowest without a real capability gap. Mic boom arm is dual suspension springs on each boom arm, the knobs are reinforced to keep the mic arm where you want it to be, protects the hyperx quadcast s microphone from shaking, sinking and making noise. Before you receive this mic stand for hyperx quadcast, we pre-install the silver adapter for hyperx quadcast boom arm.\n\n8cm thick, which is the main thing that distinguishes this pick from InnoGear Boom Arm Microphone Mic Stand for Blue Yeti Fifine HyperX.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Boom arm",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WQG5fyf7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D458QDVN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D458QDVN",
     "description": "FIFINE AmpliTank K688CT Podcast Microphone Kit is a strong alternative worth comparing directly against the top pick. Experience natural sound reproduction with the podcast microphone with boom arm to preserve the audio sound without distortion. Equipped with both USB and XLR connections, recording studio microphone kit offers versatility to suit your streaming/gaming needs.\n\nSide by side with InnoGear Boom Arm Microphone Mic Stand for Blue Yeti Fifine HyperX, the real difference worth noting is crafted from durable metal, the boom arm microphone stand ensure secure placement of the XLR/USB dynamic microphone.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Authentic sound integrity",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31axEd0N8SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4YGB5PP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4YGB5PP",
     "description": "Shure by Gator Deluxe Broadcast Desktop Mic Boom Arm (SH-BROADCAST1) is the priciest pick in this lineup. Designed to hold your preferred shure or other-brand vocal mic for a wide variety of applications: broadcasts, podcasts, live streams, & many more.\n\nThreaded extension adapter provides XLR cable clearance & compatibility with shure sm7b, mv7, & similar models ; fits both us & euro mic clips, a detail worth checking closely before choosing between this and InnoGear Boom Arm Microphone Mic Stand for Blue Yeti Fifine HyperX.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Designed to hold your preferred shure or other-brand vocal",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411DAiclkrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HF3477J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HF3477J8",
     "description": "ZEMEOLLO Air Quality Monitor Indoor is our overall pick in this lineup. 5 and pm10 with an error margin of less than ±5%. The monitor is equipped with a high-definition color display screen, which presents real-time detection data in a clear and intuitive layout.\n\nAgainst bonoch 16 in 1 Air Quality Monitor Indoor 7\" HD High-Precision CO2 Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Portable intelligent air quality tester delivers ultra-precise multi-gas detection, accurately monitoring co2",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412vgFCg6CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DS5YPT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DS5YPT",
     "description": "Bonoch 16 in 1 Air Quality Monitor Indoor 7\" HD High-Precision CO2 Monitor is a strong alternative worth comparing directly against the top pick. Ensure healthier indoor air with bonoch’s airsentry 16-in-1 air quality monitor, your ultimate indoor air quality monitor for home.\n\n0/pm10, hcho, tvoc, and aqi.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "16-In-1 air quality monitor indoor",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414sgNmEOiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HCV2WMY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HCV2WMY2",
     "description": "16-in-1 Indoor Air Quality Monitor is the top-tier pick in this comparison. 5, pm10, co2, tvoc, hcho, temperature and humidity, covering 7 core ambient indicators. One button controls power on/off and °c/°f unit switching; double tap to turn off the built-in audio prompt.\n\nAgainst ZEMEOLLO Air Quality Monitor Indoor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "16-In-1 comprehensive air quality tracking",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cz+JAeQKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HB58WC68?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HB58WC68",
     "description": "Air Quality Monitor Indoor, 10 in 1 Portable Smartair Quality for Detection is a strong alternative worth comparing directly against the top pick. This portable intelligent air quality tester delivers ultra-precise multi-gas detection, accurately monitoring with an error margin of less than ±5%. Equipped with a high-definition color display, the monitor intelligently presents real-time detection data in a clear, intuitive layout.\n\nSet next to ZEMEOLLO Air Quality Monitor Indoor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Portable intelligent air quality tester delivers ultra-precise multi-gas detection",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GJqXia4+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHTLW9H7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHTLW9H7",
     "description": "LifeBasis Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. 5, pm10, particles, hcho, tvoc, temperature and humidity, dual alert system-visual and audible. The color of the icon corresponding to a single gas changes according to the gas concentration, which are good (green), moderate pollution (yellow), poor (orange), abnormal (red) four grades.\n\nSide by side with ZEMEOLLO Air Quality Monitor Indoor, the real difference worth noting is equipped with a 2500mAh battery and type-c charging port, easy to use and portable.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Multifunction monitoring",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HbZ5Q6QZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCDCWKJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCDCWKJV",
     "description": "16 in 1 Air Quality Monitor Indoor 7\" High-Precision Real-Time CO2 Monitor is a strong alternative worth comparing directly against the top pick. Enjoy a 7-inch LED display for sharp, clear air quality readings. 001 units) by directly sampling the air.\n\nZEMEOLLO Air Quality Monitor Indoor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Crystal clear 7-inch large display",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41erY5R6MwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDY9DF3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDY9DF3T",
     "description": "8-in-1 CO2 Carbon Dioxide Detector is the best-value option in this roundup, priced lowest without a real capability gap. Monitor multiple indoor air indicators including co2, aqi, temperature, humidity, hcho (formaldehyde), and tvoc in real time. Equipped with advanced sensors, this indoor air quality tester delivers fast and reliable readings every second.\n\nThe gap between this and ZEMEOLLO Air Quality Monitor Indoor isn't in the essentials, it shows up in indoor air quality can directly affect comfort and daily living.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "8-In-1 comprehensive air quality monitoring",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51s5piBCpZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9L7695L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9L7695L",
     "description": "16 in 1 Air Quality Monitor Indoor High-Precision CO2 Monitor & HD Screen is a strong alternative worth comparing directly against the top pick. This portable indoor air quality meter features a 2500mAh battery for up to 10 hours of cordless use, allowing for consistent air quality monitoring throughout your home. Switch between °f and °c units effortlessly by double-pressing the “power button”.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Professional 16-in-1 indoor air quality monitor",

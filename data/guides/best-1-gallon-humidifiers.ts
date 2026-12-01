@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SAQLah3UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DHW9XX7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DHW9XX7",
     "description": "8L) Tank Size is the top pick in this comparison. Feel confident that your child’s room always has the ideal humidity level and help keep their throat and nasal passages hydrated with the safety 1st smart humidifier. 8l) capacity can run uninterrupted for up to 24 hours and humidifies a room up to 500 square feet.\n\nSet next to Vicks Warm Mist Humidifier for Small to Medium Rooms, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Feel confident that your child’s room always",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+sWqQWZbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001FWXKTA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001FWXKTA",
     "description": "Vicks Warm Mist Humidifier for Small to Medium Rooms is a strong alternative worth comparing directly against the top pick. Maintain ideal humidity levels in your home (40-60%) with Vicks warm mist humidifier and keep your throat and nasal passages hydrated, supporting better breathing and all-day comfort, especially during illness. With a top fill, 1 gallon tank providing 24 hours of use in a small or large room up to 600 sq.\n\n8L) Tank Size is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Breathe better, live better",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CouQUIBLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0046A6WJI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0046A6WJI",
     "description": "Crane Ultrasonic Cool Mist Humidifier for Bedroom is a strong alternative worth comparing directly against the top pick. Imagine a humidifier for baby that not only maintains optimal humidity levels but also enhances overall well-being. A room humidifier for bedroom that is easy to maintain, the crane ultrasonic cool mist humidifier comes with a large, easy-to-clean, detachable one-gallon tank.\n\n8L) Tank Size, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Imagine a humidifier for baby that not only maintains",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E0i9dmy3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01M06T0RA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01M06T0RA",
     "description": "Pure Enrichment MistAire XL Ultrasonic Cool Mist Humidifier is a strong alternative worth comparing directly against the top pick. Ultrasonic cool mist technology safely moisturizes the air for 10 to 24 hours of continuous operation (depending on mist control setting) so you can breathe easily and get more restful sleep. 1 Gallon water tank: large tank and powerful steam output provides ideal coverage for large bedrooms, offices, living rooms, nurseries, and more, up to 500 square feet.\n\n8L) Tank Size is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Long-lasting dry air relief",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SMOp2NcOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1YCRPTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1YCRPTB",
     "description": "Feekaa Stainless Steel Humidifier is a strong alternative worth comparing directly against the top pick. Designed with a food-grade dishwasher safe 304 stainless steel water tank, this cool mist humidifier offers a cleaner, more durable alternative to traditional plastic tanks. Built to support rooms up to 500 sq ft, this stainless steel humidifier allows you to automatically maintain a comfortable humidity range from 40% to 90%.\n\n8L) Tank Size, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Food-grade & dishwasher-safe tank",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MQuSWVKiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00OKD7RTU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00OKD7RTU",
     "description": "PureGuardian 1-Gallon Ultrasonic Cool Mist Humidifier with Essential Oil Tray is a strong alternative worth comparing directly against the top pick. The pureguardian h965 ultrasonic cool mist humidifier guards against dry air in the home, well suited to those with colds and dry skin. Silver clean technology helps to keep the humidifier tank cleaner longer.\n\n8L) Tank Size, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Cool mist humidifier",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JNHbmD-qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH4P8YP8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH4P8YP8",
     "description": "TURBRO 4L/1Gal 304 Stainless Steel Steam Humidifier is a strong alternative worth comparing directly against the top pick. Begins mist production in 30-40 minutes of operation; delivers a maximum 500 mll/h output with a 4-liter capacity; covers up to 500 square feet; offers standard, fast, and sleep modes; timer settings from 1 to 12 hours. Filter-free design requires no replacement parts; dishwasher safe components include a removable top cover and a 304 stainless steel tank.\n\n8L) Tank Size, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Pure warm mist",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JGhCWL-uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GBWG42NT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GBWG42NT",
     "description": "4L Reptile Humidifier Fogger for Reptiles Tank is the most affordable pick here that still clears the capability floor for this category. Upgraded top-fill water tank allows quick and convenient refilling without removing the tank. Unlike detachable tanks that easy leak, our reptile humidifier's water tank is built as one solid piece with its base.\n\n8L) Tank Size, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Top-fill design, easy refilling, no mess",

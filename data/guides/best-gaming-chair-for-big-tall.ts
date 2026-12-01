@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "34,164 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41lDR7qjYlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS",
     "description": "The GTRACING Big & Tall is the most established chair here, with by far the largest and a very positive base of buyer feedback. It is rated for 400 lb.\n\nIts 3D saddle cushion is designed to spread weight across the seat, over two layers of high-density foam, with a dual-spring lumbar, a wingback design, adjustable armrests, a footrest and a 90- to 150-degree recline.\n\nIt doesn't reach the 500 lb ratings of the DUMOS, YFO or Cloomey, the listing doesn't give a seat width, and it takes more floor space than a mesh chair.",
     "specs": [
       "Capacity: 400 lb",
@@ -69,7 +69,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "10,783 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Os23u7PwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXZ69S18?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXZ69S18",
     "description": "The GTPLAYER Big & Tall is the lower-cost, fabric-covered option: breathable linen over high-density foam, with linkage armrests that move with the backrest and a pull-out footrest.\n\nIt reclines from 90 to 155 degrees, GTPLAYER lists it for users up to 6 ft 3 in, and it uses FSC-certified wood components. It was the lowest-priced chair here at the time of writing.\n\nIts 350 lb rating is the lowest here.",
     "specs": [
       "Capacity: 350 lb",
@@ -102,7 +102,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "1,107 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/413959p7qkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF3GMW36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF3GMW36",
     "description": "The HOMRELEXA solves the width problem: flipping its armrests up expands the usable seat area from 22.8 to 38.6 inches, the widest range here, which helps if armrests pinch at the hips.\n\nIt has a coil comfort layer under teddy fabric, a footrest, and two recline modes, which HOMRELEXA calls Focus and Chill. It is BIFMA and SGS certified and rated for 400 lb.\n\nIt was the most expensive chair here at the time of writing, and teddy fabric is warmer than mesh.",
     "specs": [
       "Capacity: 400 lb",
@@ -135,7 +135,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "1,342 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yzPz0cKLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VPSQM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VPSQM7",
     "description": "The CAPOT is an ergonomic mesh chair rather than a gaming chair, and it offers the most adjustable lumbar here: 8 levels of micro-adjustment that CAPOT says target the lower spine.\n\nIt uses cooling mesh on a 19.3 x 20-inch seat, with flip-up arms and a 3D headrest. It is BIFMA X5.1 certified, rated for 400 lb and has a five-year warranty, the longest here.\n\nIts seat is narrower than the DUMOS or HOMRELEXA, and buyer feedback is less positive than for most chairs here.",
     "specs": [
       "Capacity: 400 lb",
@@ -168,7 +168,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "35 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41QQZSsx9FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYVSG1JG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYVSG1JG",
     "description": "The DUMOS combines the highest rating here, 500 lb, with the widest fixed seat, 26.8 inches, on 4.33 inches of foam under breathable mesh. Its 4D armrests adjust in height, width, depth and angle.\n\nIt was priced in the lower middle of this guide at the time of writing.\n\nIt is a newer listing with little buyer feedback so far, and it has no recline footrest.",
     "specs": [
       "Capacity: 500 lb",
@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars",
     "reviews": "202 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Si42psSSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM1NLZG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM1NLZG5",
     "description": "The YFO is rated for 500 lb and adds adjustment the DUMOS lacks: a tilt tension knob for recline resistance and height-adjustable lumbar support, with 4D armrests that rotate 360 degrees.\n\nIt has breathable mesh, a wide padded seat and casters YFO describes as quiet.\n\nBuyer feedback is the least positive here, so read recent reviews, and the listing summary doesn't give a seat width.",
     "specs": [
       "Capacity: 500 lb",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "157 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tetnrTgxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF9TKQTW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF9TKQTW",
     "description": "The Cloomey is the executive-style option: thick padded armrests, a wide seat and an air-pump lumbar you inflate to the firmness you want. It is rated for 500 lb.\n\nCloomey says its heavy-duty base has been tested to 100,000 cycles, and it lists upgraded rubber casters and an SGS-rated gas lift, with a one-year warranty. Buyer feedback is positive, from a moderate number of reviews.\n\nIts warranty is short compared with the CAPOT's five years, and it has no recline footrest.",
     "specs": [
       "Capacity: 500 lb",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "52 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Jk0MkDmvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GPQHBS2K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GPQHBS2K",
     "description": "The N-GEN offers a 400 lb rating and a pocket-spring cushion in a gaming chair for less than the GTRACING at the time of writing.\n\nIt has PU leather, lumbar and headrest pillows, a pull-out footrest, linkage armrests, reinforced steel and an SGS Class 3 gas lift, with a 90- to 135-degree recline.\n\nIts recline is shallower than the GTRACING or GTPLAYER, and its buyer feedback is limited so far.",
     "specs": [
       "Capacity: 400 lb",

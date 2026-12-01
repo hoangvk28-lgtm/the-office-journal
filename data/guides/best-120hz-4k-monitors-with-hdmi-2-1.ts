@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413Z+XlDuqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCNLNBTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCNLNBTV",
     "description": "CUNPU 27\" 4K 160Hz Ultimate Gaming Monitor is our overall pick in this lineup. Through advanced interface technology, this monitor simultaneously delivers uncompromised 4K detail and 160hz fluidity, the definitive solution that replaces the need for both a pro-artist and an esports display. Beyond standard high refresh rates, 160hz combined with a fast ips panel delivers exceptionally fluid motion and near-instantaneous pixel response.\n\nSet next to Z-Edge 27-inch 4K Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Unite maximum fidelity with max fluidity",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51W-Il5dVAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNMYLGR2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNMYLGR2",
     "description": "Z-Edge 27-inch 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Ultimately clear 4K uhd gaming monitor: with its breathtaking 3840*2160 resolution, this 27-inch monitor delivers astonishingly sharp and lifelike images, allowing you to enjoy flawless details in every frame. 120Hz refresh rate: paired with a blazing-fast 120hz refresh rate and ultra-responsive 1ms response time, it ensures fluid motion and lightning-quick reactions.\n\nCUNPU 27\" 4K 160Hz Ultimate Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ultimately clear 4K uhd gaming monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eppiVRT-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB",
     "description": "CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 4K curved monitor: this 32inch 4K uhd curved monitor with 3840×2160 resolution and 1500r curvature delivers sharp detail and a wider, more immersive field of view. Enjoy fluid visuals with a 160hz refresh rate that helps reduce blur and input lag during fast movement.\n\nAgainst CUNPU 27\" 4K 160Hz Ultimate Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4K curved monitor",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "Dell 27 Monitor S2725QC is the priciest pick in this lineup. The improved comfortview plus reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nWeighing this against CUNPU 27\" 4K 160Hz Ultimate Gaming Monitor, immerse yourself in breathtaking 4K visuals with in-plane switching technology ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Low blue light",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Tk-F0OccL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXX8Z6SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXX8Z6SW",
     "description": "SANSUI 27\" 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Sanui 27\" dual mode (4K 160hz/144hz or fhd 1080p 320hz/240hz) PC monitor for gaming & office. Mprt 1ms response time丨freesync premium丨ai crosshair丨sniper scope丨night vision丨racing/rts game mode.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Sanui 27\" dual mode (4K 160hz/144hz or fhd 1080p 320hz/240hz) PC monitor for gaming & office",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. Designed with a sleek, modern aesthetic and an ash white finish, this display features ultra-thin bezels for a refined, minimalist design.\n\nAgainst CUNPU 27\" 4K 160Hz Ultimate Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",

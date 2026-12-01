@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BKeybzhiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XH41DLN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XH41DLN",
     "description": "TC Helicon GoXLR MINI Online Broadcast Mixer with USB/Audio Interface and Midas is the top pick in this comparison. Go live” desktop rig for online broadcasters gives you instant control over your audio. Flexible and intuitive USB-based mixing for all of your audio - simple, easy-to-use controls get you up and running quickly.\n\nCompared with TC HELICON GoXLR MINI-WH Online Broadcast Mixer with USB/Audio Interface and, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: studio quality midas preamp with eq, compression, and gating to help your voice sound its best.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Go live” desktop rig for online broadcasters gives you instant",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AJUDWehqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6WY2HR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6WY2HR3",
     "description": "TC HELICON GoXLR MINI-WH Online Broadcast Mixer with USB/Audio Interface and is the priciest pick in this lineup. Go live” desktop rig for online broadcasters gives you instant control over your audio. Flexible and intuitive USB based mixing for all of your audio sources.\n\nIt sits close to TC Helicon GoXLR MINI Online Broadcast Mixer with USB/Audio Interface and Midas on paper, so the real decision comes down to a specific detail rather than a big capability gap: award-winning, ultra-low noise midas mic preamp for professional broadcast quality.\n\nThis fits best if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Go live” desktop rig for online broadcasters gives you instant",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51g27oMsnpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1DJP9KW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1DJP9KW",
     "description": "MAONO AME2 Audio Interface Mixer is the most affordable pick here that still clears the capability floor for this price tier. Ame2 built-in quality preamps support phantom power for optimal performance of xlr microphones. Ame2 10-channel podcast mixer allows for 11 customizable sound pads.\n\nIt sits close to TC Helicon GoXLR MINI Online Broadcast Mixer with USB/Audio Interface and Midas on paper, so the real decision comes down to a specific detail rather than a big capability gap: ame2 is a good fit if you are looking for an audio interface to record guitar or bass.\n\nThis fits best if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Ame2 built-in quality preamps support phantom power for optimal",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BTiZvf8PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ13Q47W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ13Q47W",
     "description": "MAONO E2 Gen2 Podcast Equipment Bundle Audio Interface Mixer is a strong alternative worth comparing directly against the top pick. Upgraded podcast equipment bundle: elevate your podcasting, streaming, and studio recording with the e2 gen2 podcast equipment bundle. Crystal-clear audio with xlr interface: the e2 gen2 podcast interface has two premium and low-noise preamps, delivering up to 60db of gain.\n\nCompared with TC Helicon GoXLR MINI Online Broadcast Mixer with USB/Audio Interface and Midas, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: add personality with 8 custom sound effects: bring your content to life with the e2 gen2's 8 customizable sound effect buttons.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Upgraded podcast equipment bundle: elevate your podcasting",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ty+oT8IcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLD7FK7C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLD7FK7C",
     "description": "TENLAMP G10 Creator Audio Mixer Bundle with Microphone for Streaming is a strong alternative worth comparing directly against the top pick. Capture clean, natural sound with reduced background noise. Well suited to live singing, tiktok streams, and online performances.\n\nSwitch between different voice styles and trigger sound effects like applause or laughter to enhance engagement during streaming or recording sessions.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Enhanced vocal clarity with built-in noise reduction.capture",

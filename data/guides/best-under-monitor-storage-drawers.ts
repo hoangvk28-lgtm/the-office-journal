@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VaGQY7KwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095RLRP2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095RLRP2L",
     "description": "Zimilar Monitor Stand Riser with Metal Mesh Drawer is the top pick in this comparison. Get organized with the metal drawer& foldable phone holder- make full use of the space under the stand riser platform to keep your workstation clean and organized.\n\nOPNICE Desk Organizers and Accessories lands in a similar spot overall, but the deciding factor between the two is this computer riser with drawer is easily assembled without tools required.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "3 Height adjustable - this ergonomic computer monitor riser",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ja9BAK1RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5PPDTVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5PPDTVR",
     "description": "OPNICE Desk Organizers and Accessories is a strong alternative worth comparing directly against the top pick. Easily adjust your monitor or laptop screen height using the ergonomic desk shelf for top of desk.\n\nRaise your monitor height with this monitor riser to free up space underneath, a detail worth checking closely before choosing between this and Zimilar Monitor Stand Riser with Metal Mesh Drawer.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Clear workspace clutter effortlessly",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MyB9XxNwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2P5R8M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2P5R8M",
     "description": "Spacrea Computer Monitor Stand with Drawer and 2 Pen Holders is a strong alternative worth comparing directly against the top pick. This monitor stand makes full use of the open space underneath to maximize storage capacity.\n\nZimilar Monitor Stand Riser with Metal Mesh Drawer lands in a similar spot overall, but the deciding factor between the two is this desktop stand is a practical and versatile addition to your home office.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Space saving",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51i0M8N6feL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHTPNQ19?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHTPNQ19",
     "description": "Gianotter Computer Monitor Stand Riser with Drawer is a strong alternative worth comparing directly against the top pick. The monitor stand raises the monitor to a comfortable viewing height, relieves stress on the neck, shoulders and back, and improves comfort and creativity throughout the day. The desktop organizer comes with a tray space and a sliding drawer.\n\nThe office desk organizer is designed with ventilated panels to prevent equipment from overheating, a detail worth checking closely before choosing between this and Zimilar Monitor Stand Riser with Metal Mesh Drawer.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Reduce fatigue",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51b0bEdZAVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NMZF1PZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NMZF1PZ",
     "description": "Klearlook Computer Monitor Stand for Desk is the top-tier pick in this comparison. Klearlook computer monitor stand for desk raises your monitor to just-right height, reducing strain on your back and neck during working. 5 inch, easily matching various work station.\n\nHeld up against Zimilar Monitor Stand Riser with Metal Mesh Drawer, both cover the basics equally well, what actually separates them is this monitor riser is equipped with hidden built-in tablet/phone holder and a storage drawer.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Ergonomic monitor riser for desk",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tWuVEuo0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8HYFZSW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8HYFZSW",
     "description": "Gianotter Desk Organizers and Accessories is a strong alternative worth comparing directly against the top pick. This ergonomic monitor riser elevates your screen to a comfortable eye level, effectively reducing neck strain by preventing you from hunching over your desk, ultimately enhancing your overall work comfort. This desk monitor stand/organizer features two tiers of storage for files and notes.\n\nAgainst Zimilar Monitor Stand Riser with Metal Mesh Drawer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Enhances work comfort",

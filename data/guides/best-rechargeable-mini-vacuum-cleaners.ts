@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WUl15fl1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5HY2ZTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5HY2ZTJ",
     "description": "EOUMJE Cordless Handheld Car Vacuum is our overall pick in this lineup. Equipped with a high-capacity 6000mAh battery, this car vacuum provides up to 35 minutes of continuous runtime on a single charge. 5 hours, using a car charger, mobile power, a laptop, a rechargeable battery, and other methods.\n\nSERVOMASTER Handheld Vacuum Cordless is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "22Kpa high power suction",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41us+ADBfQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5T7MJBN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5T7MJBN",
     "description": "SERVOMASTER Handheld Vacuum Cordless is a strong alternative worth comparing directly against the top pick. With its great motor, the car vacuum portable cordless can remove many kinds of fine particles and small debris and help you clean thoroughly. The servomaster car vacuum is cordless and therefore very portable.\n\nSide by side with EOUMJE Cordless Handheld Car Vacuum, the real difference worth noting is the integrated HEPA filter is removable and washable.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Great motor, the car vacuum portable cordless can remove",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BOIrrYkaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DKPT7G4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DKPT7G4",
     "description": "V06 Cordless Handheld Vacuum is a strong alternative worth comparing directly against the top pick. Auloea designed this cordless mini vacuum cleaner to be portable and lightweight, can be used in home and car;. Mini size and cordless; size fit in carry bag; available anytime for anywhere.\n\nSide by side with EOUMJE Cordless Handheld Car Vacuum, the real difference worth noting is can reach hard-to-reach corners where larger vacuums are difficult to operate.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Small and portable",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DgqiwzP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDP6YKSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDP6YKSS",
     "description": "FAOGO Car Vacuum Portable Cordless is a strong alternative worth comparing directly against the top pick. 35,000Pa ultra-strong suction & brushless motor: clean effortlessly with 35,000pa powerful suction, removing dust, pet hair, crumbs, and debris from cars, homes, and tight spaces. This handheld car vacuum provides six functions in one compact device with 11 accessories.\n\nEOUMJE Cordless Handheld Car Vacuum lands in a similar spot overall, but the deciding factor between the two is this cordless handheld vacuum is designed for hassle-free cleaning.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "35,000Pa ultra-strong suction & brushless motor: clean effortlessly with 35,000pa powerful suction",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bNha6H6PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7HLHWXM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7HLHWXM",
     "description": "JONYJ Handheld Car Vacuum Cleaner Cordless is a low-cost pick that doesn't skip the essentials. This car vacuum portable cordless utilizes advanced cyclone technology to create a powerful vortex. This handheld vacuum cordless comes with 7 versatile accessories and transforms into a 4-in-1 cleaning tool: vacuuming, blowing, inflating, and vacuum compressing.\n\nSet next to EOUMJE Cordless Handheld Car Vacuum, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Car vacuum portable cordless utilizes advanced cyclone technology to create a powerful vortex",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31346D81uFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7YS4MW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7YS4MW4",
     "description": "Shark Cyclone PET Handheld Vacuum is a strong alternative worth comparing directly against the top pick. Hypervelocity suction delivers deep- cleaning performance in a compact, lightweight design, ideal for tackling pet hair, carpet, upholstery, car interiors, and everyday messes wherever they happen. 6 lbs, this cordless handheld vacuum is effortless to carry, store, and maneuver from room to room, delivering powerful, reliable cleaning performance without the bulk or hassle.\n\nSet next to EOUMJE Cordless Handheld Car Vacuum, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Hypervelocity suction delivers deep- cleaning performance in a compact",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SDrVlZ4CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FYPVXRPF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FYPVXRPF",
     "description": "Handheld Vacuum Cordless is a strong alternative worth comparing directly against the top pick. Compared to other hand held vacuum cordles, it has a stronger suction power! Rechargeable car vacuum is equipped with multiple large capacity batteries and type-c fast charging, supporting 5v/2a adapters for flexible charging at home, in the car, or on the go.\n\nSet next to EOUMJE Cordless Handheld Car Vacuum, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "No hassle, no cost",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41geuWTYxiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5PLBLL4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5PLBLL4",
     "description": "Omofull Car Vacuum Portable Cordless is the premium option here, positioned above the rest on price. Combines vacuuming, blowing, inflating, and deflating in one device for this portable vac. Equipped with various accessories for diverse cleaning scenarios.\n\nEOUMJE Cordless Handheld Car Vacuum is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "4-In-1 versatile cordless vacuum cleaner",

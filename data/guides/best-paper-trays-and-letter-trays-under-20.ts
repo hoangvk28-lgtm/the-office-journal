@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z0xYaqpeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM2SJ2MD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM2SJ2MD",
     "description": "Marbrasse 2 Tier Paper Organizer Letter Tray is the strongest all-around choice here. Unique portable handle design which makes the paper sorter organizer very convenient to move and place where you need it! 2-Tier layered design and large capacity make the paper organizer become an ideal choice for managing all kinds of letter-size letters, paper, books, bills, etc.\n\nAgainst Eldon 62555 Nestable Mesh Stacking Side Load Letter Tray Wire, Black, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "New upgrade design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qnlaAGrpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000E7DEA2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000E7DEA2",
     "description": "Eldon 62555 Nestable Mesh Stacking Side Load Letter Tray Wire, Black is a strong alternative worth comparing directly against the top pick. Holds a4 or letter-size papers.\n\nMarbrasse 2 Tier Paper Organizer Letter Tray lands in a similar spot overall, but the deciding factor between the two is self-stacking tray holds documents and folders.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Wire mesh construction",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CeE29c0tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2D4JBJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2D4JBJ4",
     "description": "Gawerk 5-Section Vertical Desktop Organizer is a strong alternative worth comparing directly against the top pick. You can arrange the clutter on the desktop neatly, save space and keep the desktop clean.\n\nMarbrasse 2 Tier Paper Organizer Letter Tray covers similar ground, though open design, allowing for quick retrieval and hassle-free document distribution is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "9.25\" L x 8.78\" w x 7.28\" h",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41giX6TbFBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF6768TF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF6768TF",
     "description": "Simple Trending 5-Tier Paper Tray Organizer is a strong alternative worth comparing directly against the top pick. 13\"L x 9\"w x 13\"h spacious design holds letter-size documents, files, books and office supplies, keeping your workspace tidy and essentials within easy reach. Built-in rubber feet prevent sliding and secure the organizer in place, while also protecting your desktop from scratches and scuffs during daily use.\n\nSet next to Marbrasse 2 Tier Paper Organizer Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5-Tier large capacity storage",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-MehVEfeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYVWDFP1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYVWDFP1",
     "description": "DALTACK 3 Tier Letter Tray Paper Organizer with Sliding Trays Mint Green is a strong alternative worth comparing directly against the top pick. Keep paperwork organized without crowding your desk. Designed for letter and a4 paper, folders, mail, bills, and notebooks, this paper organizer for desk keeps everyday documents visible and easy to reach.\n\nSet next to Marbrasse 2 Tier Paper Organizer Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Space-saving design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MaW85vJQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFWHP8VJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFWHP8VJ",
     "description": "A5 Paper Tray, Desktop Paper Holder for Notes and Loose Sheets is a strong alternative worth comparing directly against the top pick. Designed for sheets, this paper tray provides a dedicated desktop location for loose paper and note-taking materials. Keep writing paper within easy reach while working, studying, journaling, or organizing daily notes at your desk.\n\nSet next to Marbrasse 2 Tier Paper Organizer Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Designed for sheets",

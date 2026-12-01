@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LQfa6T3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS",
     "description": "VFINE Bookends 1 Pair is our overall pick in this lineup. Made of heavy gauge steel with advanced stamping processing, strong and heavy enough to keep all your books neat and upright. Our metal book end with black flat paint surface electrostatic spray prolong service life of these bookends.\n\nWeighing this against 1 Pair Crystal Bookends with Crystal Ball for Heavy Books, these 8 inch metal bookend is sturdy enough to hold multiple size of books ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Made of heavy gauge steel with advanced stamping processing",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aRjmeRUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZR8PTWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZR8PTWQ",
     "description": "1 Pair Crystal Bookends with Crystal Ball for Heavy Books is the top-tier pick in this comparison. 5*4inch, weight I about 1512g. The unique combination of a fashionable crystal ball and a well suited book creates a stunning and artistic look that will enhance any room's decor.\n\nSet next to VFINE Bookends 1 Pair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Strong and durable",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31taezMl6OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF",
     "description": "4 Pcs Acrylic Bookends is a low-cost pick that doesn't skip the essentials. Bookends---unlike other iron bookends on the market, these bookends are made of high-quality acrylic. Design---this heavy-duty bookend features a special curved corner design with smooth, flat edges to protect your fingers and books from scratches.\n\nSet next to VFINE Bookends 1 Pair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Bookends---unlike other iron bookends on the market",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315zeHj9X5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HKKMVYV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HKKMVYV",
     "description": "Carchistan Decorative Bookends Heavy Duty Hands Book Ends for Shelves is a strong alternative worth comparing directly against the top pick. These decorative bookends feature a unique and eye-catching design of praying hands holding books, adding a touch of creativity to your shelves. Made of high-quality resin material, these bookends are built to last and can hold even the heaviest books securely in place.\n\nAgainst VFINE Bookends 1 Pair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Modern design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414pXbn4jrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVMWCSYW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVMWCSYW",
     "description": "1 Pair Heavy Duty Book Ends for Shelves is a strong alternative worth comparing directly against the top pick. Solid crystal construction securely holds heavy books, files, and binders without tipping. Unique wave ball design adds a calming coastal touch to any home or office décor.\n\n9 inches, well suited to shelves, desks, or display areas.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Heavy-duty support",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EiCn1cMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS",
     "description": "Acrylic Bookends 4 Pcs is a strong alternative worth comparing directly against the top pick. Bookends---this bookends is made of high quality transparent acrylic material, which is strong and durable, has a long service life. Pads---each bookend is equipped with 4 anti-slip pads, stick them on the bottom of the bookend, it can increase the stability and not easy to slide, and it can also protect the desktop/bookshelf from scratches.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends---this bookends is made of high quality transparent acrylic material",

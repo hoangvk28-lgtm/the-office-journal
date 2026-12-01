@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4163qlAYbEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHKZ3CCL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHKZ3CCL",
     "description": "Liene PixCut S1 Color Sticker Printer & Cutting Machine is the strongest all-around choice here. All-in-one convenience - print and cut in one step. Ai image extraction & precision cutting - unleash your creativity with the ai image extraction feature that automatically recognizes and extracts subjects from your photos.\n\nJADENS Bluetooth Thermal Shipping Label Printer covers similar ground, though high-resolution prints - vivid and true-to-life colors is what tips the choice one way or the other.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "All-in-one convenience - print and cut in one step",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nAgainst Liene PixCut S1 Color Sticker Printer & Cutting Machine, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416qq21mu9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BWBCLIO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BWBCLIO",
     "description": "Primera® LX500 Color Label Printer 74275 4800 DPI Printer with Built-In Cutter is a strong alternative worth comparing directly against the top pick. Prints labels up to 4\" wide x 24\" long. 4800 Dpi full-color photo-quality printing.\n\nLiene PixCut S1 Color Sticker Printer & Cutting Machine covers similar ground, though thousands of labels options available is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Prints labels up to 4\" wide x 24\" long",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vL4Y5ybYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3PZDLZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3PZDLZC",
     "description": "MUNBYN Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Print ultra-clear at 72 pages/min, reducing errors and waste.\n\nLiene PixCut S1 Color Sticker Printer & Cutting Machine covers similar ground, though with munbyn thermal label printer, access 3,500+ elements, 2,000+ templates, and 80+ fonts is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Save wisely with munbyn realwriter series",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317NSIhXtqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N49R9KP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N49R9KP",
     "description": "Brother QL-800 High-Speed Professional Printer is a strong alternative worth comparing directly against the top pick. Transform your labeling efficiency with this professional thermal label printer, delivering an impressive 93 labels per minute at crystal-clear 300 dpi resolution - well suited to high-volume shipping and business needs. Elevate your labeling with brother genuine technology that enables both black and red printing capabilities, allowing you to create eye-catching labels that command attention and enhance your professional branding.\n\nAgainst Liene PixCut S1 Color Sticker Printer & Cutting Machine, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Lightning speed",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416tgmJeruL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPQ411NT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPQ411NT",
     "description": "Epson ColorWorks CW-4000 Matte Inkjet Printer with Auto Cutter is the premium option here, positioned above the rest on price. Up to 4-inches per second.\n\nSide by side with Liene PixCut S1 Color Sticker Printer & Cutting Machine, the real difference worth noting is sap, windows, mac os, linux.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ink type",

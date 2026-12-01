@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fZivvRq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C891Q6YH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C891Q6YH",
     "description": "PreSonus Eris Sub 8BT, 8\" Inch Powered Subwoofer is the top pick in this comparison. ¼-inch TRS balanced inputs on the back panel for professional audio devices, unbalanced RCA inputs for consumer electronics, plus a convenient front-panel ⅛-inch TRS stereo aux input for your phone.\n\nWeighing this against Yamaha HS8 Studio Subwoofer, Black, high- and low-frequency tuning controls allow you to customize your audio output for your ears, room size, and speaker orientation ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Honest",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GxAPhXj8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00DHSK8C2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00DHSK8C2",
     "description": "Yamaha HS8 Studio Subwoofer, Black is a strong alternative worth comparing directly against the top pick. 22hz - 150hz frequency response.\n\nSide by side with PreSonus Eris Sub 8BT, 8\" Inch Powered Subwoofer, the real difference worth noting is high-power 150w amplifier.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "8inch bass-reflex powered subwoofer",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31l6VRyi8hS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0939NWYJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0939NWYJR",
     "description": "4 S8 Generation 4 8\" 109 Watt Powered Studio Subwoofer is a strong alternative worth comparing directly against the top pick. 8\" glass aramid composite woofer. Bass extension to 30hz with a max SPL of 112 DB.\n\nWeighing this against PreSonus Eris Sub 8BT, 8\" Inch Powered Subwoofer, footswitch control enables/disables sub and crossover filter (footswitch not included) ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "8\" glass aramid composite woofer",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21t-pBdlvEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FYJ7CDRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FYJ7CDRY",
     "description": "PreSonus Eris Sub 8 BT White 8-inch Front-Firing Studio Subwoofer with is a strong alternative worth comparing directly against the top pick. ¼-inch TRS balanced inputs on the back panel for professional audio devices, unbalanced RCA inputs for consumer electronics, plus a convenient front-panel ⅛-inch TRS stereo aux input for your phone.\n\nSide by side with PreSonus Eris Sub 8BT, 8\" Inch Powered Subwoofer, the real difference worth noting is high- and low-frequency tuning controls allow you to customize your audio output for your ears, room size, and speaker orientation.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Honest",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31idU7CQqbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0939QW7DL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0939QW7DL",
     "description": "4 S10 Generation 4 10\" 160 Watt Powered Studio Subwoofer is a strong alternative worth comparing directly against the top pick. 10\" glass aramid composite woofer. Bass extension to 28hz with a max SPL of 117 DB.\n\nFootswitch control enables/disables sub and crossover filter (footswitch not included), which is the main thing that distinguishes this pick from PreSonus Eris Sub 8BT, 8\" Inch Powered Subwoofer.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "10\" glass aramid composite woofer",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wiwArhoVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZTYJTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZTYJTJ",
     "description": "Mackie CR8SBT 8\" Studio Subwoofer for CR Monitors is the most affordable pick here that still clears the capability floor for this category. Effortlessly pair any bluetooth device for easy streaming. Mackie cr8sbt looks good in any room, with a sleek, understated design that matches perfectly with cr series monitors.\n\nSide by side with PreSonus Eris Sub 8BT, 8\" Inch Powered Subwoofer, the real difference worth noting is feel the bass with an 8” polypropylene woofer, custom-tuned ports for deep bass extension and an all-wood cabinet for natural resonance.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Mackie cr8sbt powered subwoofer with bluetooth combines",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lZzzzZltL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V5XH8X6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V5XH8X6",
     "description": "ADAM Audio T10S Subwoofer is the priciest pick in this lineup. Extend your low end - the t10s is a powerful yet compact active subwoofer, designed to extend the bass response and give a clearer picture into the low frequencies you might miss. Make the most of your t-series monitors, the t10s subwoofer is engineered specifically to complement adam audio’s t5v and t7v speakers.\n\nPreSonus Eris Sub 8BT, 8\" Inch Powered Subwoofer covers similar ground, though adjustable to fit your room and your setup, the downward facing woofer allows for more flexibility when placing the subwoofer in your studio setup is what tips the choice one way or the other.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Extend your low end - the t10s",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IIzGcnCZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0002KVQBA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0002KVQBA",
     "description": "Polk Audio PSW10 10\" Subwoofer is a strong alternative worth comparing directly against the top pick. & punch, 10-inch dynamic balance woofer and configured directed port provide accurate bass depth that brings music and movies alive. Enjoy a thrilling balanced audio experience with rich, deep sound, even at low frequencies, when using the 10 inch subwoofer.\n\nWatts of power with its in-built 50-watt rms amp, a detail worth checking closely before choosing between this and PreSonus Eris Sub 8BT, 8\" Inch Powered Subwoofer.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "& punch, 10-inch dynamic balance woofer",

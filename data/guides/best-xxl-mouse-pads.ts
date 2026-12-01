@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ov79xUaFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DS7FM9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DS7FM9K",
     "description": "Large Gaming Mouse Pad is the strongest all-around choice here. Desk pad is large enough to have a mouse, gaming keyboard and other desk items, while maintaining protecting your desk all the time. With comfortable lycra surface and breathable material to the pads.\n\nASUS ROG Sheath II XXL Gaming Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Tednetgo extended large mouse pad for desk size",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RAVyGflRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTQCQLTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTQCQLTQ",
     "description": "ASUS ROG Sheath II XXL Gaming Mouse Pad is the priciest pick in this lineup. Enhanced heat dissipation and improved cooling efficiency for a more comfortable gaming experience. Optimized to ensure a smooth mouse-glide.\n\nAgainst Large Gaming Mouse Pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Enhanced heat dissipation and improved cooling efficiency",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jtopxVgcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKTX5LFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKTX5LFX",
     "description": "LifeTrim Huge 46”x17” 5mm Gaming Mouse Pad Large Mouse Pad for Desk Gaming is a strong alternative worth comparing directly against the top pick. The black gaming mouse pad large, offers an expansive surface area measuring 46 x 17 inches. 2 inches (5mm), this large mouse pad gaming offers a comfortable and cushioned surface for extended gaming sessions, reducing wrist fatigue.\n\nLarge Gaming Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Large surface area",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bITayGIAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQTYJW32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQTYJW32",
     "description": "HGWALP Large Gaming Mouse Pad Extended XXL Mouse Mat Long Desk Pad is a strong alternative worth comparing directly against the top pick. 7in, 90x40cm, this large mouse pad has enough space to put laptop, mouse, keyboard, no need to move it often like the traditional small mouse mat, can move mouse freely. Our giant mouse pad feature a non-slip PU base that keeps the pad firmly in place on your desk or table.\n\nLarge Gaming Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large gaming mouse pad",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11z29s4uvKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC",
     "description": "SteelSeries QcK Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. With over 10 million sold, the SteelSeries QcK is the does-it-all surface, empowering gamers around the world and champions on the biggest esports stages to play their best. Encompass your battlestation with a surface you can trust; empower yourself to tackle any challenge with QcK XXL coverage for your keyboard, mouse, and monitor for a clean, sleek gaming setup.\n\nLarge Gaming Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Over 10 million sold",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519nPU2aJyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQTX612R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQTX612R",
     "description": "HGWALP Black Topographic Large Gaming Mouse Pad Extended XXL(900 * 400 * 3MM) is a strong alternative worth comparing directly against the top pick. Our giant mouse pad feature a non-slip PU base that keeps the pad firmly in place on your desk or table. A great desk organizer to keep your desktop clean, and also a beautiful desk decoration as a desk protector.\n\nSet next to Large Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large gaming mouse pad",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3124indTSvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLCFYF1Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLCFYF1Z",
     "description": "HGWALP Large Gaming Mouse Pad Extended XXL Mouse Mat Long Desk Pad is a low-cost pick that doesn't skip the essentials. Our giant mouse pad feature a non-slip PU base that keeps the pad firmly in place on your desk or table.\n\nSet next to Large Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Large gaming mouse pad",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51diPcN9sXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNGTPB82?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNGTPB82",
     "description": "3XL Huge Mouse Pads Oversized 48x24-Extra Large Gaming XXXXL Mouse Pad is a strong alternative worth comparing directly against the top pick. Large mouse pad with size 48\" x 24\"(120x60cm). This mouse mat is made with newest tech microfiber fabric, precise tracking makes the surface softer and smoother.\n\nAgainst Large Gaming Mouse Pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large mouse pad with size 48\" x 24\"(120x60cm)",

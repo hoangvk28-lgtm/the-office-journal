@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BRFZN8WPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0787WGCXT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0787WGCXT",
     "description": "ViewSonic VX3276-MHD 32 Inch 1080p Widescreen IPS Monitor is our overall pick in this lineup. Elevate your home viewing with this 32 inch 1080p (1920 x 1080) ips monitor featuring a 75hz refresh rate; the expansive display and ultra-slim bezels provide an immersive experience for movies and daily office tasks. Seamlessly connect your laptops, pcs, and macs with versatile input options; this monitor features HDMI, displayport, and vga inputs, providing the reliable compatibility needed for modern hardware and home devices.\n\nSet next to ViewSonic VP3256-4K 32 Inch 4K UHD ColorPro Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Large screen full HD entertainment",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kDZUtXe6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09RG6PS6D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09RG6PS6D",
     "description": "ViewSonic VP3256-4K 32 Inch 4K UHD ColorPro Monitor is the top-tier pick in this comparison. Achieve precise reproduction with 100% srgb and dicom-sim color spaces; factory calibrated to delta e<2, this display delivers the consistent color and luminance required for high-end professional applications. Achieve the well suited viewing angle and reduce neck strain with a fully adjustable stand; enjoy personalized comfort with precision tilt, swivel, rotate, and height adjustment for a healthier creative workspace.\n\nViewSonic VX3276-MHD 32 Inch 1080p Widescreen IPS Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Stunning 32 inch 4K uhd colorpro display",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RjTXlh27L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08V1225XS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08V1225XS",
     "description": "ViewSonic VP2756-4K 27 Inch 4K UHD ColorPro Monitor is a strong alternative worth comparing directly against the top pick. 709 coverage; factory calibrated to achieve delta e<2 accuracy, this display ensures that the color displayed on screen perfectly matches your final creative output. Achieve the well suited viewing angle and reduce neck strain with a fully adjustable stand; enjoy personalized comfort with precision tilt, swivel, rotate, and height adjustment for a healthier creative workspace.\n\nSet next to ViewSonic VX3276-MHD 32 Inch 1080p Widescreen IPS Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Professional 4K uhd colorpro display",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZTxMyaWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPFDFXN7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPFDFXN7",
     "description": "ViewSonic XG275D-4K 27 Inch 4K UHD Gaming Monitor with Switchable Refresh Rate is a strong alternative worth comparing directly against the top pick. 5 inch esports osd setting. Instantly switch between an ultra-fast 320hz refresh rate at full HD or a stunning 160hz at 4K ultra HD with the press of a button.\n\n5ms response time enables fluid and tear-free gameplay, which is the main thing that distinguishes this pick from ViewSonic VX3276-MHD 32 Inch 1080p Widescreen IPS Monitor.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Inch uhd (3840x2160p) ips gaming monitor with thin bezels and a 24.5 inch",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DHbvptcvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL9RXRVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL9RXRVX",
     "description": "ViewSonic VA2756-4K-MHD 27 Inch 4K UHD Computer Monitor is a strong alternative worth comparing directly against the top pick.\n\nSet next to ViewSonic VX3276-MHD 32 Inch 1080p Widescreen IPS Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 4K ultra HD display: elevate your home office with this 27 inch",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ajrjG2pqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDJF17G5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDJF17G5",
     "description": "ViewSonic VX1655-4K-OLED 16 Inch 4K UHD OLED Portable Monitor for Laptop is a strong alternative worth comparing directly against the top pick. 5 lbs, this ultra-slim monitor provides high-end productivity on the go; its lightweight design slips easily into backpacks and laptop cases for effortless travel. Protect your mobile screen with the included durable cover; the integrated kickstand supports both portrait and landscape modes, offering the stability and flexible viewing angles needed for any work nomad.\n\nSet next to ViewSonic VX3276-MHD 32 Inch 1080p Widescreen IPS Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ultra-portable 4K oled mobile screen: elevate your mobile workspace with this 15.6 inch",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "16,995",
     "imageUrl": "https://m.media-amazon.com/images/I/31DkFSvNqcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074F1S194?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074F1S194",
     "description": "The Cubii JR1 is the pick for someone who wants to pedal under their own power in a compact, cord-free unit: it has 8 levels of magnetic resistance, an 18-inch stride and a simple LCD display, and runs on batteries.\n\nBluetooth syncing to the Cubii app is optional; you can use it entirely from the display. It weighs 25.4 lb.\n\nIt has no remote, so adjusting resistance means reaching the unit, and its 150 lb maximum user weight is the lowest here.",
     "specs": [
       "Resistance: manual magnetic, 8 levels",
@@ -69,7 +69,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "5,751",
     "imageUrl": "https://m.media-amazon.com/images/I/41eMf-mqUQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DF2WS15J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DF2WS15J",
     "description": "The Putnen offers the most capacity for the money among the motorized models: it is rated for 500 lb and was one of the lowest-priced electric units here at the time of writing.\n\nIts motor offers 12 manual speeds and 3 automatic programs, forward and reverse, and Putnen describes it as silent. A remote means no bending down, and it has an alloy steel frame and a two-year warranty.\n\nIt is very similar to the GUGTTR at almost the same price; the Putnen's longer warranty is the main difference on paper.",
     "specs": [
       "Drive: electric motor",
@@ -103,7 +103,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "6,376",
     "imageUrl": "https://m.media-amazon.com/images/I/51rKK7bnSkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBT7YZG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBT7YZG3",
     "description": "The GUGTTR arrives fully assembled, which removes a setup step that can be awkward on the floor. Like the Putnen, it has 12 manual speeds, 3 automatic programs, forward and backward motion, a remote and a 500 lb rating.\n\nIt has a 16-inch stride and a one-year warranty, with a three-month return window and what GUGTTR calls lifetime after-sales support.\n\nIts warranty is shorter than the Putnen's two years.",
     "specs": [
       "Drive: electric motor",
@@ -137,7 +137,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,165",
     "imageUrl": "https://m.media-amazon.com/images/I/51wVaGt8vjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F32YZ2H7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F32YZ2H7",
     "description": "The MERACH MR-E32 is the easiest motorized unit to lift: at 11 lb, it is the lightest here. MERACH rates it at 15dB, the lowest noise figure listed in this guide.\n\nIts 60W motor has 12 manual speeds and 12 automatic programs, and it can be controlled by an LED touchscreen or a remote. It has an alloy steel frame and a one-year warranty.\n\nIts 250 lb user weight rating is half the Putnen's or GUGTTR's, and a light unit may shift more easily on smooth floors, so a mat may help.",
     "specs": [
       "Drive: 60W motor",
@@ -170,7 +170,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,558",
     "imageUrl": "https://m.media-amazon.com/images/I/51aTXaODIIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCFLWLMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCFLWLMW",
     "description": "The Yagud is the least expensive model here at the time of writing, and it is controlled entirely by remote, with 13 speeds from 13 to 105 RPM.\n\nIts LCD shows time, speed, calories and distance, and it weighs 6.5kg (about 14 lb) with a built-in carry handle.\n\nIts 200 lb rating is low for this guide, and the listing describes \"electric/air resistance\", which is less clearly explained than the other motorized models' specifications.",
     "specs": [
       "Drive: electric",
@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "14,492",
     "imageUrl": "https://m.media-amazon.com/images/I/41P-VnY+6lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009N9PW1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B009N9PW1Q",
     "description": "The Stamina InMotion E1000 is the only model here designed for both seated and standing use, and it has non-slip pedals.\n\nIt uses 8 levels of manual magnetic resistance with forward and reverse pedaling, and tracks sessions on an LCD and the müüv app. It is rated for 250 lb.\n\nIt has no motor or remote, so it requires active pedaling and reaching down to adjust resistance. Standing use on any pedal device calls for something stable to hold.",
     "specs": [
       "Resistance: manual magnetic, 8 levels",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "60",
     "imageUrl": "https://m.media-amazon.com/images/I/41vsz0zWT9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMT1XCHJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMT1XCHJ",
     "description": "The LifePro AutoGlide is the only model here with both a motorized mode and a manual mode, each with 10 speeds and forward and reverse direction, so you can switch between passive and active use.\n\nIt also has red and near-red LEDs (630nm and 660nm) in each pedal, which LifePro markets for inflammation and recovery. We can't assess those claims; treat the lights as an extra rather than a reason to buy. It is rated for 500 lb, with remote and LCD controls.\n\nIt was the most expensive model here at the time of writing and has far less buyer feedback than the others.",
     "specs": [
       "Modes: motorized + manual, 10 speeds each",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "976",
     "imageUrl": "https://m.media-amazon.com/images/I/41-ppoSRPiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085DBBQM9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085DBBQM9",
     "description": "The Exerpeutic 2000M moves the pedals with a motor, and its foldable pedals with adjustable straps can be used for arms as well as legs, for example on a table.\n\nIts remote is on a 6-foot cord, so it can't be misplaced, and an automatic 15-minute timer keeps sessions simple. A floor mat is included, and it is rated for 286 lb.\n\nIt is passive only, with no manual resistance mode, and it costs about twice as much as the Putnen or GUGTTR.",
     "specs": [
       "Drive: electric motor (passive)",

@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51miP2b2tjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM1XLG9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM1XLG9H",
     "description": "5 inch tablet includes two distinct ways to clear the screen, the traditional push-button method and a non-touch clearing mode activated by holding the magnetic pen near a circle on the front, giving you flexibility the single-erase-method picks in our under $15 guide don't offer.\n\nA stylus tip specifically produces a blue-green colored line for clearer visibility than the flat gray lines on some cheaper tablets.\n\nBest for buyers who want a compact adult-focused tablet with dual erase methods and genuine screen protection.",
     "specs": [
       "6.5\" LCD screen, 93.5% screen-to-body ratio",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51suoId0cYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKTC498Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKTC498Z",
     "description": "5 inch pick above, this 12 inch color-screen tablet is built specifically for kids, with a battery lasting up to 6 months and pressure-sensitive technology that varies line thickness based on how hard the stylus presses, an interactive detail for younger users learning to write and draw.\n\nA lanyard-attached stylus prevents the classic problem of losing the pen, and at only 150g, it's light enough for a child to carry in a travel bag without noticing the weight, while the case is specifically built to be anti-shock and anti-fall for a child's less careful handling.\n\nBest for parents specifically shopping for a child's drawing tablet with a large color screen and a stylus that won't get lost.",
     "specs": [
       "12\" color LCD screen, pressure-sensitive line thickness",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+Ypani7EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLF9S4QP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLF9S4QP",
     "description": "This pick specifically markets itself against bulky kids' doodle boards, using a fine-tip stylus that renders thin, crisp lines rather than the thick marker-style strokes common on cheaper tablets, making it a genuine writing tool for detailed notes, math problems, and sketches rather than casual doodling.\n\nIts screen only registers the stylus tip and specifically ignores palm contact, avoiding smudges or ghost marks that come from resting your hand naturally while writing, and the included genuine leather case with a hanging pen loop keeps the stylus attached and the screen protected in a bag.\n\nBest for buyers who specifically want crisp, fine-line handwriting for detailed notes rather than thick, casual doodle-style strokes.",
     "specs": [
       "6.5\" LCD screen, fine-tip precision stylus",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ba4+qL6WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6ZZDLRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6ZZDLRV",
     "description": "At the lowest price in this under $20 comparison, this 13 inch tablet delivers by far the largest screen here, combined with a rechargeable battery rated for up to 9 months per charge and magnetic mounting for direct fridge placement, a fundamentally different form factor than the compact pocket tablets above.\n\nUnlike the fine-tip and dual-erase focused picks in this comparison aimed at precise adult writing, this one prioritizes sheer screen size and household convenience, making it better suited to family message boards or grocery lists than detailed note-taking.\n\nBest for buyers who want the largest screen and magnetic fridge mounting rather than precision writing features.",
     "specs": [
       "13\" LCD screen, rechargeable battery, up to 9 months per charge",

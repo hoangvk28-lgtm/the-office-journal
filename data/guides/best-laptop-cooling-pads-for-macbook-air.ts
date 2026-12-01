@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51sHd2DFdML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GK23SC1C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GK23SC1C",
     "description": "This is the only pad in this guide explicitly engineered for MacBook's metal unibody chassis rather than a general laptop platform, combining semiconductor cooling with an integrated scroll fan. The listing frames this as addressing the metal body's tendency to conduct and hold heat, which is a genuine property of MacBook's aluminum design, distinct from the internal fanless architecture of the Air specifically.\n\nPurpose-built for MacBook's metal unibody, not a generic laptop pad. On price, it's actually priced above AIMIUZI Laptop Cooling Pad Laptop Cooler Stand, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No documented before/after temperature figure specific to MacBook Air.",
     "specs": [
       "Semiconductor cooling + integrated roller fan",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51uaAp0-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV",
     "description": "This is a generic bottom-mounted pad, five fans across a honeycomb mesh surface, explicitly listed as compatible with MacBook Air among other brands. Because it pushes air at the bottom panel rather than the rear hinge where the Air actually vents, treat its cooling benefit for a fanless Air as modest at best, elevation and airflow around the chassis, not a fix for internal throttling.\n\nOn the other side, No documented cooling benefit specific to a fanless chassis.",
     "specs": [
       "5 fans, honeycomb mesh surface",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "6 to 17 inch laptops, which fits the larger MacBook Air 15 inch but is oversized for the 13 inch model. As with the other generic pads here, its bottom-mounted airflow is not aligned with the Air's rear-hinge vents, so treat any thermal benefit as secondary to its role as a stable, elevated stand.\n\nOn the other side, No MacBook-specific compatibility notes in the listing.",
     "specs": [
       "3 ultra-quiet fans",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51cdB-ugjML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2",
     "description": "Seven height settings, the widest ergonomic range in this guide, make this a strong pick if your main goal is finding the right typing and viewing angle for a MacBook Air rather than maximum cooling. Six fans across two independently switchable zones cover the 12 to 17 inch size range, listed as explicitly compatible with MacBook models among other brands.\n\n6\"-17\" Laptop Cooler Cooling Pad. The real tradeoff against that pick: Bottom-mounted fans don't align with the Air's rear-hinge vent location.\n\nOn the other side, USB-A ports require an adapter for USB-C-only base Air models.",
     "specs": [
       "6 fans, 2 independent zones",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51m8DcjqrzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QXJN1RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QXJN1RK",
     "description": "6 to 17 inch pads elsewhere in this guide that are built for larger machines. Two blue LED fans and a metal mesh surface keep the design simple, and it's slim and light enough to travel in the same bag as an Air.\n\nOn the other side, Fewer fans than most other picks in this guide.",
     "specs": [
       "2 blue LED fans",

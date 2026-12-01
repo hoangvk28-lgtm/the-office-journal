@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vhnGffB8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01ER1ASXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01ER1ASXG",
     "description": "JOTO 4 Pack Cable Management Sleeve is the top pick in this comparison. Set of 4, each 19 - 20\" long. Form-fitting neoprene stretchy material allows for multiple cables and flexibility (each sleeve can hold up to 8-10 cables).\n\nIdeal for keeping cords organized behind the tv entertainment system, computer monitor, etc, a detail worth checking closely before choosing between this and QWORK Trolling Motor Cable Organizer Sleeve.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Set of 4, each 19 - 20\" long",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jHuCQbuQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D75T1W3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D75T1W3D",
     "description": "QWORK Trolling Motor Cable Organizer Sleeve is a strong alternative worth comparing directly against the top pick. Made from thick, flexible, and waterproof neoprene to ensure long-lasting use and superior cable protection. 5 inches; easily trimmed to meet your specific needs (width is fixed).\n\nWraps around cables effortlessly, secured with hook and loop for quick and hassle-free organization, a detail worth checking closely before choosing between this and JOTO 4 Pack Cable Management Sleeve.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Durable construction",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bnnSEhZtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09781ZY7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09781ZY7X",
     "description": "Tomtoc Electronics Organizer Travel Case is the premium option here, positioned above the rest on price. The light-t12 portable accessory pouch offers an inclusive solution for your daily/travel essentials. Smart compartment design for excellent organization.\n\nAgainst JOTO 4 Pack Cable Management Sleeve, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "One pouch, everything",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TAKdnW-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZYTRGS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZYTRGS4",
     "description": "120\" Neoprene Cable Management Organizer is a strong alternative worth comparing directly against the top pick. 6\" in diameter when wrapped up. Reversible two color black/ white colors for 2 ways of installations.\n\nThe gap between this and JOTO 4 Pack Cable Management Sleeve isn't in the essentials, it shows up in eliminate the cable messes and tangles, no need to worry about stumble or pets chewing.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Appropriated size",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iX6VeiC+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL",
     "description": "Oligei 25 Pcs Silicone Cable Ties is the best-value option in this roundup, priced lowest without a real capability gap. Our silicone cable ties are made of high-quality silicone material with high elasticity, abrasion resistance and reusable properties. 55 inches wide, compact and easy to carry, use them anytime and anywhere.\n\nAgainst JOTO 4 Pack Cable Management Sleeve, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "High elastic silicone",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410JGTNkjqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M",
     "description": "JOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black is a strong alternative worth comparing directly against the top pick. 2\" diameter when zipped up. Neatly hides messy hanging wires and tangles, instantly refreshing the look of your home and office space.\n\nJOTO 4 Pack Cable Management Sleeve is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Set",

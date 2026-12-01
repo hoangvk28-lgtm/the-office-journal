@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41f7dOeOBuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6PCXZ79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6PCXZ79",
     "description": "A true 4K resolution at 27 inches keeps pixel density sharp, avoiding the softness a 1080p panel at this size would show.\n\nA highly competitive price for true 4K makes this the strongest overall value pick at this screen size.",
     "specs": [
       "27-inch true 4K (3840x2160) IPS panel",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uYhQ+-HGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z",
     "description": "QHD resolution avoids the softness 1080p would show at this size, while requiring less GPU power than a full 4K panel.\n\n144Hz refresh rate adds real value for buyers who also want smooth motion for casual gaming alongside productivity work.\n\n144Hz refresh rate for smoother motion.",
     "specs": [
       "27-inch QHD (2560x1440) panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "A high 120Hz refresh rate at true 4K resolution, appropriate for buyers wanting both sharp detail and smooth motion without stepping down to QHD.\n\n99% SRGB coverage gives strong color accuracy for buyers who also do color-sensitive work on this display.\n\nThe standout detail is that 99% SRGB coverage for strong color accuracy. Balancing that out, verify your laptop's port bandwidth supports full 4K at 120Hz, not just 60Hz.",
     "specs": [
       "27-inch true 4K UHD IPS panel",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jGkitNULL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LCPY1TR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LCPY1TR",
     "description": "A QHD ProArt panel combining sharp pixel density at 27 inches with professional color calibration, appropriate for buyers doing color-sensitive design or photo work.\n\nQHD resolution avoids the 1080p softness at this size while requiring less GPU power than 4K.\n\nProArt color accuracy suited to design work.",
     "specs": [
       "27-inch QHD (1440p) IPS panel",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DSJsc4qKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BXXWT6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BXXWT6K",
     "description": "A more low-cost QHD option at 27 inches with built-in speakers, appropriate for buyers wanting sharp resolution without the highest refresh rate.\n\nBuilt-in speakers avoid needing separate desk audio equipment, a genuine convenience for video calls.\n\nBuilt-in speakers avoid separate audio equipment. Both are worth keeping in mind before deciding.",
     "specs": [
       "27-inch WQHD (2560x1440) panel",

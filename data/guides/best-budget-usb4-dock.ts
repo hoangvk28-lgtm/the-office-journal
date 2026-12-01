@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41I2C7hu+pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G38VF3HG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G38VF3HG",
     "description": "This dock's screen lock button is a distinct privacy feature at this price point, letting you short-press to instantly turn off connected screens to protect sensitive information at a moment's notice. Its listing specifically states compatibility requires a laptop with Thunderbolt 3/4 or a full-functional USB-C port, a clear disclosure of the real requirement rather than a vague 'USB-C compatible' claim.\n\nCompared to the pricier picks below, this one's 13-in-1 port design still includes dual 4K@60Hz display support, a 1000Mbps RJ45 Ethernet port, and multiple 5Gbps USB ports, delivering fast connectivity at a budget price. Its 100W PD charging port requires a separately purchased 100W adapter, which the listing transparently discloses is not included.\n\nBest for buyers who want a screen-lock privacy feature with dual 4K display support at a low price.",
     "specs": [
       "13-in-1 design, dual 4K@60Hz HDMI",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5190VfU0ZEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2BW24HM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2BW24HM",
     "description": "This dock's listing includes an unusually specific list of confirmed compatible laptop models, naming Dell Latitude 5420/5430/5520/5530/7530/7420/7480/7400, Dell Inspiron, Vostro, XPS 13/15/17, HP EliteBook Zbook G7/G8, HP ProBook, and Lenovo ThinkPad T14/T490/Yoga, a useful checklist for confirming compatibility before buying. Its triple-display support for Windows scales from 4K@60Hz single-display down to 1080p triple-display combinations.\n\nCompared to the MOKiN pick above, this one supports Thunderbolt 3/4/5, USB-C, and Type-C connections broadly while explicitly stating it does not support using a converter, a specific limitation worth noting. Its dual 10Gbps USB-A ports plus a dedicated SD/TF card reader round out fast, versatile connectivity.\n\nBest for buyers who want to check their exact laptop model against a detailed, named compatibility list before purchasing.",
     "specs": [
       "14-in-1 design, triple display support (Windows)",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4148RJNmW2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1Y8SQ2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1Y8SQ2Q",
     "description": "This hub is the lowest price in this comparison by a wide margin, still delivering an 11-in-1 port set including 4K HDMI, RJ45 Ethernet, 1080p VGA, and an SD/Micro SD card reader supporting cards up to 2TB at 104MB/s. Its listing specifically confirms compatibility with Switch, Steam Deck, ROG Ally, and other gaming consoles, a distinct use case beyond just laptop docking.\n\nCompared to the MOKiN and multiport picks above, this one's VGA port adds legacy display compatibility for older monitors and projectors, though its Ethernet port is limited to 10/100Mbps rather than Gigabit speeds. Its aluminum construction and specifically confirmed MacBook, iMac, and Chromebook compatibility broaden its practical use across different device types.\n\nBest for buyers who want the lowest possible price with confirmed gaming handheld and console compatibility.",
     "specs": [
       "11-in-1 design, 4K HDMI + 1080p VGA",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310OoVrsP4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM",
     "description": "This dock's detachable 2-in-1 design lets a 6-in-1 portable hub snap off the larger 13-in-1 desktop docking station for on-the-go use, a versatile design that replaces two separate devices for home and travel needs. Its triple display support connects up to 3 monitors via 2 HDMI ports and 1 DisplayPort, scaling from 4K@60Hz single display down to triple 1080p configurations.\n\nCompared to the more budget-focused picks above, this one is priced meaningfully higher but includes confirmed cross-brand compatibility across Dell, Lenovo, and HP laptops plus a complete package with the 140W power adapter, cable, and 18-month warranty included. Its 100W laptop charging plus 10Gbps data transfer round out fast, complete connectivity.\n\nBest for buyers who want the flexibility of a detachable dock-plus-hub design and are willing to spend more for a complete package.",
     "specs": [
       "Detachable 13-in-1 dock + 6-in-1 portable hub",

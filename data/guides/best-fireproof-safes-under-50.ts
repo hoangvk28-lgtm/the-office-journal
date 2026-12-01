@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413Pv5zwpNS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0954N54FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0954N54FN",
     "description": "SentrySafe Fire and Water Resistant Portable Bag with Zipper for Money or is the top pick in this comparison. The fireproof document bag is intended to be used as a go-bag, keeping all your valuables in one place to save time in emergency situations. Fire bag is tested to endure brief fire exposure and keep interior temperatures safe for irreplaceable documents, cash, and small valuables.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Security on the go",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZBhxLuCQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34",
     "description": "SentrySafe Fireproof Safe with Key Lock is a strong alternative worth comparing directly against the top pick. Fireproof box is ul classified to endure 1/2 hour at 1550°f to protect irreplaceable documents and valuables from fire. Fire safe box is etl verified to protect cds, dvds, and usbs from fire damage.\n\nCompared with SentrySafe Fire and Water Resistant Portable Bag with Zipper for Money or, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: fireproof lock box features a flat key lock to prevent the lid from opening in the event of a fire; includes 2 keys.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Fireproof box is ul classified to endure",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412WTDPcD9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUI1G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUI1G",
     "description": "SentrySafe Fireproof Money Safe with Key Lock is a strong alternative worth comparing directly against the top pick. Keep your important papers, digital media, and other valuables secure and protected from fire up to 1/2 hour at 1550°f degrees f. The document safe has a black exterior finish.\n\nIt sits close to SentrySafe Fire and Water Resistant Portable Bag with Zipper for Money or on paper, so the real decision comes down to a specific detail rather than a big capability gap: money safe’s flat key lock prevents the lid from opening in fire (safe comes with two keys).\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Fire resistant box",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41D2MXfzyjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88",
     "description": "[UPGRADED] Small Safes for Home is a strong alternative worth comparing directly against the top pick. This is not a heavy duty safe! This money safe has a small and compact design, although there are no shelf inside, there is still enough space to store small personal items.\n\nCompared with SentrySafe Fire and Water Resistant Portable Bag with Zipper for Money or, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: the solid black matte design allows it to be easily hidden in your home.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Light-duty & small safe",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "SentrySafe Fireproof Safe Box with Key Lock is a strong alternative worth comparing directly against the top pick. Fire safe box is ul classified for fire endurance (1/2 hour at 1550ºf) to protect documents and valuables; etl verified (1/2 hour at 1550ºf) to protect cds, dvds, memory sticks and USB drives.\n\nCompared with SentrySafe Fire and Water Resistant Portable Bag with Zipper for Money or, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: fire resistant safe has a privacy key lock to keep unwanted viewers away and prevent the lid from opening in the event of fire; includes two keys.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Fire resistant box",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M7+ORMEuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "1 and is built around fire resistant box, positioning it for under 50 buyers specifically.\n\nADVANCED FIRE PROTECTION is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 50, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "6.3 x 15.3 x 12.1 dimensions",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41D2MXfzyjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88",
     "description": "30 Cuft Mini Safe Box and is built around light-duty & small safe, positioning it for under 50 buyers specifically.\n\nCOMPACT DESIGN & BUILT QUALITY is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 50, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "LIGHT-DUTY & SMALL SAFE",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GqrxdscXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Z8R6RW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Z8R6RW",
     "description": "SentrySafe Black Security Safe with Key Lock for Home is the priciest pick in this lineup. Ideal first safe for a college dorm room or apartment; secure and rotect your valuables with this personal safe, complete with carpeted floor to prevent scratching to personal items. Ensures protection for small valuables like cash, credit cards, photo ids, and passports.\n\nSet it next to SentrySafe Fire and Water Resistant Portable Bag with Zipper for Money or and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: key safe has two live-locking bolts, steel construction, pry-resistant door, and bolt down hardware to help prevent unauthorized entry or removal of your personal safe.\n\nThis one is the right call if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Home safe",

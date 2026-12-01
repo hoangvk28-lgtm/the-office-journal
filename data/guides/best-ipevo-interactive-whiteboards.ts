@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XwL44tfoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MZXDGZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MZXDGZ2",
     "description": "The IPEVO IW2 turns any flat surface into an interactive whiteboard using an included Interactive Pen with no Wi-Fi required, at a fraction of the price of a fixed flat-panel system, portable conversion hardware rather than an all-in-one display.\n\nFree IPEVO Annotator software handles drawing and annotation for remote teaching, and the pen doubles as a mouse-cursor remote for online conferencing, letting you sketch and share ideas through any video conferencing software while collaborating across distance.",
     "specs": [
       "Portable pen-based conversion system",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dOIZ7eXEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14MCG58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14MCG58",
     "description": "This portable system connects to a computer via USB and a projector via HDMI/VGA, turning nearly any wall or projection surface into an interactive whiteboard, compatible across Windows XP through Windows 11 for broad legacy compatibility.\n\nA 360-degree adjustable design plus automatic calibration means setup after moving rooms is fast without manual recalibration steps, and the high-precision smart pen supports multiple simultaneous users writing on surfaces up to 90 inches.",
     "specs": [
       "Portable sensor + pen system, up to 90in surface",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JwAk52DvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL",
     "description": "COOLHOOD's 65-inch board runs an octa-core (4 A73 + 4 A53) processor with Android 13 and 128GB storage, backed by 20-point multi-touch with a 6ms response time and plus-or-minus 1mm precision for smooth annotation and sketching.\n\nAn open app ecosystem with enterprise-grade security lets IT admins install whatever apps a specific deployment needs, and QR-code file sharing speeds up distributing notes without cables. The stand ships separately from the wall mount due to its size, worth planning for before installation day.",
     "specs": [
       "65in 4K, Android 13, 20-point touch",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H6jjOB3ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75",
     "description": "The NewBoard 65E is Google EDLA-certified, meaning full Google Play Store, Workspace, and Education Suite access with enterprise-grade privacy protection and regular OTA updates, not just an Android skin with app-sideloading.\n\nAndroid 14 with 8GB RAM and 64GB storage keeps multitasking smooth, and 50-point multi-touch lets up to 10 users write simultaneously, a high concurrent-user ceiling for classroom or brainstorming use. Wireless casting supports up to 16 devices at once.",
     "specs": [
       "65in 4K, EDLA-certified Android 14",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L8G06liXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4",
     "description": "7 billion colors and a 1200:1 contrast ratio, running Android 14 on an A16 processor with 8GB RAM and a generous 256GB of storage, more than most rivals in this comparison.\n\n8mm and 8mm pen tip recognition, and an OPS expansion slot lets buyers add a Windows module later without replacing the whole unit. A built-in 48MP AI camera and microphone round out the collaboration hardware.",
     "specs": [
       "55in 4K, 256GB storage, 60-point touch",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5198SyrefwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5Y8W3MD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5Y8W3MD",
     "description": "JASZDOT's 55-inch board runs Android 14 with 8GB RAM and 128GB storage, a genuine 4K UHD panel at over 400 nits brightness with flicker-free eye-care technology, and 20-point infrared touch at plus-or-minus 1mm precision and 6ms response.\n\nConnectivity is unusually thorough: front ports include 2 USB, HDMI, and touch input for quick device swaps, while the rear adds a second HDMI, RS232, and a TF card slot, and the bottom panel adds LAN, VGA, and DisplayPort for a complete multimedia setup.",
     "specs": [
       "55in 4K, Android 14, 400+ nits",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Qtw--23kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTFW13J4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTFW13J4",
     "description": "The 55-inch NewBoard 55E shares its larger siblings' genuine Google EDLA certification and Android 14 OS, but with 40-point touch supporting up to 5 simultaneous writers rather than the 50-point/10-writer ceiling of the 65E and 75E.\n\nThe 81% NTSC color gamut is slightly lower than the larger NewBoard models' 85%, and wireless casting for up to 16 devices carries over unchanged, appropriate for smaller classrooms or huddle rooms.",
     "specs": [
       "55in 4K, EDLA-certified Android 14",

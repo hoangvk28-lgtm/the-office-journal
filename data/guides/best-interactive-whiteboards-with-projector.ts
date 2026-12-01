@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dOIZ7eXEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14MCG58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14MCG58",
     "description": "This portable system connects to a computer via USB and a projector via HDMI/VGA, turning nearly any wall or projection surface into an interactive whiteboard, compatible across Windows XP through Windows 11 for broad legacy compatibility.\n\nA 360-degree adjustable design plus automatic calibration means setup after moving rooms is fast without manual recalibration steps, and the high-precision smart pen supports multiple simultaneous users writing on surfaces up to 90 inches.",
     "specs": [
       "Portable sensor + pen system, up to 90in surface",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XwL44tfoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MZXDGZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MZXDGZ2",
     "description": "The IPEVO IW2 turns any flat surface into an interactive whiteboard using an included Interactive Pen with no Wi-Fi required, at a fraction of the price of a fixed flat-panel system, portable conversion hardware rather than an all-in-one display.\n\nFree IPEVO Annotator software handles drawing and annotation for remote teaching, and the pen doubles as a mouse-cursor remote for online conferencing, letting you sketch and share ideas through any video conferencing software while collaborating across distance.",
     "specs": [
       "Portable pen-based conversion system",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YCRk5F8uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SVVT9QV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SVVT9QV",
     "description": "The BrightLink 725Wi is an ultra-short-throw 3LCD projector at 4000 lumens brightness, using genuine 3LCD technology rather than DLP for uncompromising color accuracy, projecting a widescreen WXGA image in nearly any room setting.\n\nPC-free projection via USB port means presentations can run without a connected laptop, and the HDMI interface handles both video and audio in a single cable, positioning this as projector-interactive hardware rather than an all-in-one flat panel.",
     "specs": [
       "Ultra-short-throw 3LCD, 4000 lumens",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Qg7lLoYPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N6L8QMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N6L8QMG",
     "description": "The BrightLink 695Wi supports up to 6 simultaneous users drawing, sharing, and collaborating with pen- and touch-based interactivity, a multi-user projector system rather than single-presenter hardware.\n\nAt 3500 lumens brightness and an ultra-short-throw design, it produces a 100-inch image from as little as 11 inches away with virtually no shadow interference, and wireless content sharing lets mobile devices join the big screen for individualized learning.",
     "specs": [
       "Ultra-short-throw, 3500 lumens",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dHGy29MlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRLYC1Z7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRLYC1Z7",
     "description": "This 75-inch board runs both Android and Windows in a genuine dual-system design, letting buyers switch between platforms to suit education, business, or entertainment needs without separate hardware, backed by 8GB RAM and 128GB storage.\n\nMulti-screen split display supports up to 4 devices simultaneously for comparing lesson materials or team brainstorming, and smart touch recognition supports over 20 languages with scan-to-save and one-click sharing for a streamlined workflow.",
     "specs": [
       "75in 4K, dual Android + Windows OS",

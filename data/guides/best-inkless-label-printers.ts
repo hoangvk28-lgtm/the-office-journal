@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p5K6MV+EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3",
     "description": "HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is the strongest all-around choice here. N40 thermal label printer features automatic calibration, smart paper ejection to prevent jams and waste. This shipping label printer ensures seamless USB connectivity with windows (7 and above), macos, linux.\n\nWeighing this against Nelko P21 Label Maker Machine with Tape, this thermal printer is designed for both commercial and home use ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Wireless bluetooth connectivity",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jXroCi2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3L93F2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3L93F2Q",
     "description": "Nelko P21 Label Maker Machine with Tape is the most affordable pick here that still clears the capability floor for this category. 2026 New version: compared with traditional label makers, nelko p21 handheld label maker has half the weight and size, making it smaller, smarter, and ultra-portable. The p21 label maker features bpa-free direct thermal technology.\n\nSide by side with HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer, the real difference worth noting is nelko label printer connects with ios & android phones via bluetooth.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "2026 New version: compared with traditional label makers",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uDEOcRn4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFKNXW1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFKNXW1",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with 3 Tapes is a strong alternative worth comparing directly against the top pick. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nHKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "For home and small business",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WSRxbOkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nAgainst HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For home and small business",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415le+r9nsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM8129ZJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM8129ZJ",
     "description": "Labeer Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Connect compatible iphone and android devices through bluetooth for convenient printing. Powered by advanced direct thermal printing technology, this printer delivers clear and scannable results without ink, toner or ribbons.\n\n41\" wide, including standard 4x6 labels.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Wireless bluetooth printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516JTpeV2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7",
     "description": "Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business is a strong alternative worth comparing directly against the top pick. The nulltonex shipping label printer uses direct thermal technology, eliminating the need for ink or toner and reducing maintenance and replacement costs. Connect seamlessly to your phone, laptop or PC via bluetooth or USB.\n\nHKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High‐quality, energy‐efficient thermal printing",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fZipzDhAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LJ66BW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LJ66BW",
     "description": "1 in work area, with automatic tool changing that swaps bits in about 10 seconds instead of stopping the job to swap manually. Auto probing and surface leveling calibrate the workpiece before each cut, which matters more than raw spindle speed on uneven stock.\n\n0002 in are real, documented figures rather than a vague accuracy claim. Makera's own CAM software runs on Mac and Windows, and the controller also works across IOS, Android, and Linux, with Fusion 360 and VCarve Pro support for anyone who outgrows the bundled app.",
     "specs": [
       "11.8 x 7.9 x 5.1 in work area, enclosed",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O57KT7Z8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC144Y7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC144Y7Q",
     "description": "9 in rotary work area for true simultaneous 4-axis machining, not just an indexed add-on. The same quick tool changer and auto probing carry over from the base Carvera Air.\n\n01mm, and the included PCB fabrication pack means it's ready for circuit board milling out of the box rather than needing a separate accessory order later.",
     "specs": [
       "4th axis: 3.6in dia x 7.9in rotary work area",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RpbagnLCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3P6QFS7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3P6QFS7",
     "description": "05mm repeatable positioning accuracy, a genuine step up from the earlier PROVerXL 4030 V1/V2's 8-bit controllers. The 130mm Z-height pass is notably taller than most desktop routers, enabling rotary projects and thicker stock.\n\nA 710W spindle replaces the standard hobbyist spindle for stronger cutting force on harder materials like aluminum and acrylic. Speed jumps from 2000 to 5000mm/min (a 150% increase) while staying under 65dB, and the modular pre-assembled design cuts setup time by roughly 30%.",
     "specs": [
       "130mm Z-height pass, 710W spindle",

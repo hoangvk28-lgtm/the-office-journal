@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eh8j3wCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3",
     "description": "On price, it's actually priced above VIVO Black Small Single Top 28 inch Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Limited surface for more than a single monitor.",
     "specs": [
       "26 inch platform"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "987",
     "imageUrl": "https://m.media-amazon.com/images/I/411ZEuCs0FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SD7YH8T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SD7YH8T",
     "description": "Explicitly labeled \"small\" directly in the product name, a 28 inch single-top design at a lower price than the 26 inch top pick.",
     "specs": [
       "28 inch platform, single-top, explicitly labeled small"
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "632",
     "imageUrl": "https://m.media-amazon.com/images/I/41Br1CxfavL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K",
     "description": "On the other side, Higher price than the 28 inch alternative at a similar size.",
     "specs": [
       "29 inch platform, single-top design"
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "381",
     "imageUrl": "https://m.media-amazon.com/images/I/41Br1CxfavL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0765BQ7RN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0765BQ7RN",
     "description": ", an ergonomic-focused brand, though exact platform width wasn't confirmed against our small threshold.\n\nThe real tradeoff against that pick: Exact width not confirmed against our small threshold, verify on listing.\n\nOn the other side, Exact width not confirmed against our small threshold, verify on listing.",
     "specs": [
       "Compact platform, gas-spring lift"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "318",
     "imageUrl": "https://m.media-amazon.com/images/I/41eSj5kZ-BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VR922C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VR922C",
     "description": "The smallest platform in this comparison at 22 inches, with genuine bamboo construction and a dual-purpose lap desk function.\n\nStanding Desk Converter in this ranking, pricing between it and Mount-It! Standing Desk Converter isn't directly comparable here.\n\nOn the other side, Very limited surface area, suited only to a single laptop.",
     "specs": [
       "22 inch platform, bamboo, lap desk function"

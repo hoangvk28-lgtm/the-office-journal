@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41c1kZ9IKNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN",
     "description": "Mooas is a well-known name in the flip clock category, and this black table clock leans directly into the mid-century flip-card look that defines the vintage aesthetic here. The auto-flip mechanism physically turns each numbered card, a different visual than a printed retro-style face on a modern quartz movement.\n\nGenuine flip mechanism, not a printed retro face. On price, it comes in below KENJIEY Flip Clock on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Auto flip mechanism",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41k3GTPieAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y",
     "description": "This flip clock uses an internal gear system to flip each number, the same core mechanism that made flip clocks a genuine mid-century staple before quartz displays took over. The white finish is a lighter alternative to the black flip clocks elsewhere in this cluster, useful if your desk skews lighter in tone.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Auto internal gear flip mechanism",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+mFh63FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD",
     "description": "This gold analog mantel clock takes a different route to the vintage aesthetic than the flip clocks above, using a warm gold finish and traditional analog hands rather than a mechanical flip action. 1 inches it has real shelf or desk presence without being oversized.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.3 x 9.1 inch analog face",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41w5s9hs3NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVHVDSQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVHVDSQM",
     "description": "This flip clock covers the same core auto-flip, internal gear mechanism as the higher-ranked picks above, giving buyers a lower-commitment way to try the vintage flip-clock look. It is marketed directly with vintage and retro language, matching the specific aesthetic this guide is built around.\n\n1in isn't directly comparable here. The real tradeoff against that pick: Audible click on each flip.\n\nOn the other side, Less established brand recognition than mooas or KENJIEY. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Auto flip mechanism",

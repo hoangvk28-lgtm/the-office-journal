@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dzdtgigbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHJR142G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHJR142G",
     "description": "Nelko P21 Label Maker Machine with Tape is the strongest all-around choice here. 2026 New version: compared with traditional label makers, nelko p21 handheld label maker has half the weight and size, making it smaller, smarter, and ultra-portable. The p21 label maker features bpa-free direct thermal technology.\n\nThe gap between this and DYMO LetraTag LT-100H Handheld Aesthetic Label Maker isn't in the essentials, it shows up in nelko label printer connects with ios & android phones via bluetooth.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "2026 New version: compared with traditional label makers",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yN0hcYy2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYLW2PSX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYLW2PSX",
     "description": "DYMO LetraTag LT-100H Handheld Aesthetic Label Maker is a strong alternative worth comparing directly against the top pick. Stay on top of things with a pink design that stands out in all the right ways. This sleek, portable label maker fits easily into any bag or space and allows effortless one-handed use on the go.\n\nSide by side with Nelko P21 Label Maker Machine with Tape, the real difference worth noting is personalize labels with various fonts, symbols, styles, and box options.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Available in a trendy pink color",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+ONy0DNTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5",
     "description": "Rollo USB Shipping Label Printer is the priciest pick in this lineup. Our complimentary shipping app provides a streamlined and cost saving way to mail packages; connect any ecommerce platform and gain access to exclusive shipping rates without needing another shipping platform.\n\nAgainst Nelko P21 Label Maker Machine with Tape, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Rollo printer",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419CWIk4HpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9V8R5X9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9V8R5X9",
     "description": "Omezizy Bluetooth Shipping Label Printer with Built-in Label Bin is a strong alternative worth comparing directly against the top pick. The d450bt bluetooth shipping label printer boasts reliable bluetooth, pairing instantly with android/ios, windows/macos/linux, and chromeos. 6 inch widths, well suited to shipping, mailing, barcode labels and more.\n\nNelko P21 Label Maker Machine with Tape is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "compact thermal printer",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p5K6MV+EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3",
     "description": "HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is a strong alternative worth comparing directly against the top pick. N40 thermal label printer features automatic calibration, smart paper ejection to prevent jams and waste. This shipping label printer ensures seamless USB connectivity with windows (7 and above), macos, linux.\n\nThis thermal printer is designed for both commercial and home use, which is the main thing that distinguishes this pick from Nelko P21 Label Maker Machine with Tape.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Wireless bluetooth connectivity",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WSRxbOkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nNelko P21 Label Maker Machine with Tape is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For home and small business",

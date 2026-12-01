@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DWqOTbyyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYD68GCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYD68GCB",
     "description": "Winado Salon Trolley Cart with 4 Trays is our overall pick in this lineup. Our beauty salon cart has 3 holes for different grooming tools, such as large curling irons, blow dryers and regular curling irons. This salon trolley has 4 drawers, and these tray style drawers will give you plenty of room for a variety of grooming tools and supplies.\n\n3 Tier Rolling Utility Cart with Drawer, REBECAT Utility Cart Made of covers similar ground, though not only is this wheeled salon trolley easy to move, but 2 of the 4 wheels are lockable is what tips the choice one way or the other.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "3 Hair dryer holes",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317ADf-dMxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCV9YQLR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCV9YQLR",
     "description": "3 Tier Rolling Utility Cart with Drawer, REBECAT Utility Cart Made of is a strong alternative worth comparing directly against the top pick. Storage shelves save space and declutter any room with this storage cart with ample shelf space to hold household items or office supplies. Rebecat rolling cart enables easy and flexible movement, utility carts with wheels allowing for convenience and ease of use.\n\nShopping carts for groceries, which made with high-quality materials, which is the main thing that distinguishes this pick from Winado Salon Trolley Cart with 4 Trays.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Grocery cart on wheels extend space",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m+EGGliGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR8DTPC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR8DTPC2",
     "description": "Roixeeds Salon Trolley Cart with Wheels and 5 Drawers is a strong alternative worth comparing directly against the top pick. This hair cart rolls smoothly on upgraded casters that are silent and durable. The salon trolley is made of strong, durable plastic.\n\nWinado Salon Trolley Cart with 4 Trays covers similar ground, though the drawers can be placed on one side of the top of the stylist rolling cart is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Spacious storage with 5 drawers",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vVzbFM2zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D48GWSQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D48GWSQM",
     "description": "Salon Tray on Wheels is a strong alternative worth comparing directly against the top pick. High quality salon tray cart, made of high quality metal, more corrosion resistance, no deformation and anti-oxidation. Salon rolling tray with 5 high-quality casters, it moves steadily, smoothly and quietly.\n\nHair color tray adjustable from 22 to 38 inches, you can set a proper height, a detail worth checking closely before choosing between this and Winado Salon Trolley Cart with 4 Trays.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Salon tray cart",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SGpbVm0ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSR2F7HH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSR2F7HH",
     "description": "TASALON Lockable Salon Trolley is the top-tier pick in this comparison. The detachable drawers can be pulled out and mounted on both sides of the top surface, instantly expanding your workspace. Equipped with dual lockable doors, this salon cart keeps your tools and products protected while maintaining privacy.\n\nThe gap between this and Winado Salon Trolley Cart with 4 Trays isn't in the essentials, it shows up in includes adjustable-height metal holders designed for hot styling tools such as hair dryers, curling irons, and straighteners.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Spacious 6-drawer storage",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Hm2UAL1GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNF65DK1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNF65DK1",
     "description": "Goovilla 3 Tier Rolling Utility Cart Organizer with Removable Drawer is a low-cost pick that doesn't skip the essentials. Our rolling cart is designed with a removable drawer on the top level. Our rolling carts with wheels is set up with safety protection features.\n\nWinado Salon Trolley Cart with 4 Trays covers similar ground, though our 3 tier rolling cart can hold up to 124 lbs for daily use is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Removable drawer",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411KjmI0n-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C887LJZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C887LJZL",
     "description": "TASALON Lockable Salon Trolley Cart with Wheels and 6 Drawers & 2 Bucket is a strong alternative worth comparing directly against the top pick. Save space while offering ample room. Protect your valuables with 2 lockable covers.\n\nSide by side with Winado Salon Trolley Cart with 4 Trays, the real difference worth noting is assembling this salon rolling cart is simple and fast.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Maximize space with large capacity",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310MM61XD8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL8YMSFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL8YMSFW",
     "description": "Salon Trolley Cart with Wheels is a strong alternative worth comparing directly against the top pick. 9’’), providing ample storage for all your styling essentials, such as hair wax, brushes, combs, towels. Designed for stylists, this cart includes three metal holders to safely store curling irons, flat irons, and hair dryers without damaging surfaces.\n\nWinado Salon Trolley Cart with 4 Trays covers similar ground, though equipped with 4 sturdy 360° swivel casters, this beauty trolley glides effortlessly across floors is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Large storage capacity",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "9,980 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419m2EV3K3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDK6N842?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDK6N842",
     "description": "The GTPLAYER GT890MF is the well-rounded choice: dual Bluetooth 5.3 speakers built into the backrest on a chair with 3D armrests, a footrest, recline to 155 degrees and a 330 lb rating.\n\nIt is the most widely reviewed chair here, which gives more buyer feedback to go on than the newer listings, and in brick red it costs about $135 at the time of writing.\n\nThe listing gives no battery life for the speakers, and the PU leather runs warmer than fabric.",
     "specs": [
       "Speakers: dual, Bluetooth 5.3",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "9,980 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41zTCfcx5+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDK9QQDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDK9QQDT",
     "description": "This is the same GTPLAYER GT890MF in a more understated black: dual Bluetooth 5.3 speakers, 3D arms, footrest, 90- to 155-degree recline and a 330 lb rating.\n\nAt the time of writing it costs about $15 more than the brick red version for the same specifications.\n\nChoose it for the color; if you do not mind brick red, that version costs less.",
     "specs": [
       "Speakers: dual, Bluetooth 5.3",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "2,288 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31k0S9RTa7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSPDRHW1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSPDRHW1",
     "description": "The GTPLAYER ACE-PRO in off-white is the pick if you want sound around you rather than from two points: GTPLAYER describes a patented 360-degree surround sound design, with one-touch Bluetooth pairing.\n\nIt adds memory foam, a footrest synchronized with the recline, recline to 150 degrees, and FSC-certified wood in the frame.\n\nThe 300 lb rating is lower than the GT890MF's, and it has fewer buyer reviews. \"Surround\" here describes the speaker design, not a certified surround format.",
     "specs": [
       "Speakers: 360° surround design (manufacturer description)",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "423 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/410heai9GAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6L7YKGD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6L7YKGD",
     "description": "The ACE-PRO in ivory adds app control to the same surround speaker design, so you can adjust audio from your phone.\n\nIt has linkage armrests and a footrest that deploy with the recline, recline to 150 degrees, a spine-sync ergonomic shape and a 330 lb rating, higher than the off-white version.\n\nThe listed warranty is 30 days, far shorter than the HOFFREE chairs' 18 months, and it has relatively few buyer reviews.",
     "specs": [
       "Speakers: 360° surround design",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "569 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41S7VdQtrYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C85FQW52?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C85FQW52",
     "description": "The VANSPACE packs the most extras for the money: dual Bluetooth speakers, remote-controlled RGB lighting and a two-motor massage lumbar, for about $120 at the time of writing.\n\nIts 397 lb rating is among the highest here, and it has a footrest and 360-degree swivel.\n\nIt reclines only to 135 degrees, less than the GTPLAYER chairs, and the listing does not state the Bluetooth version or warranty.",
     "specs": [
       "Speakers: dual Bluetooth",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51vbPiryFmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1SQPY23?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1SQPY23",
     "description": "The HOFFREE is the speaker chair to choose if warranty matters: 18 months, the longest listed here. HOFFREE markets its dual Bluetooth 5.3 speakers around a more stable connection.\n\nIt adds RGB lighting, a two-point massage lumbar, a footrest and a 397 lb rating.\n\nRecline stops at 135 degrees, it has fewer buyer reviews than the GTPLAYER chairs, and it costs about $25 more than the GT890MF at the time of writing.",
     "specs": [
       "Speakers: dual, Bluetooth 5.3",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "168 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51pcl1TSUfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZTBFDNR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZTBFDNR",
     "description": "This HOFFREE model is the alternative to the one above, with linkage armrests that move with the recline and a two-motor massage lumbar in place of the two-point system.\n\nIt shares the dual Bluetooth 5.3 speakers, RGB, footrest, 397 lb rating, 135-degree recline and 18-month warranty.\n\nIt had the fewest buyer reviews here at the time of writing.",
     "specs": [
       "Speakers: dual, Bluetooth 5.3",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars",
     "reviews": "667 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41IR0wIIQlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0899B6FKK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0899B6FKK",
     "description": "The X Rocker Prism 2.1 is a different kind of chair: a pedestal gaming seat rather than a desk chair, with a 2.1 audio system, two speakers plus a subwoofer, which should give more bass than the dual-speaker chairs.\n\nX Rocker lists multi-platform connectivity for PS5, Xbox and Switch and RGB lighting with more than 30 colors, and the chair swivels and reclines. It is the lowest-priced chair here at the time of writing.\n\nThe 250 lb rating is the lowest here, buyer feedback is weaker than for most picks, and it is not designed for sitting at a desk. Check how it connects to your console before buying.",
     "specs": [
       "Audio: 2.1 (2 speakers + subwoofer)",

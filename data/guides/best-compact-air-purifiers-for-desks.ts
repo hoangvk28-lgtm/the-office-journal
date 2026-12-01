@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 44,671 Amazon ratings",
     "reviews": "44,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ODC2Uu41L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GTRVJQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GTRVJQM",
     "description": "Understand this cleans your immediate desk vicinity effectively, it's not achieving genuine whole-room CADR despite the room-size figures sometimes quoted for similar products.",
     "specs": [
       "Compact desk-scale design",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,517 Amazon ratings",
     "reviews": "5,517 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414NIpA+xLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSKPNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSKPNL",
     "description": "Certified True HEPA H13 in a portable, small design with a night light feature at an affordable price.\n\nExhaust airflow direction relative to your monitor and keyboard matters at this close range, verify it doesn't blow dust across your desk surface rather than upward or away.\n\nPortable with a useful night light feature.",
     "specs": [
       "True HEPA H13 filter",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,026 Amazon ratings",
     "reviews": "4,026 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41BE3lVftQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY4S3HP2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY4S3HP2",
     "description": "A desk purifier competes for the same limited surface area as monitors and lamps, weigh this unit's footprint against your specific desk layout.\n\nBalancing that out, whole-room rating doesn't reflect actual desk-proximity performance.",
     "specs": [
       "Up to 1076 sq ft rated",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,997 Amazon ratings",
     "reviews": "2,997 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Apo3YcVHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9SL7894?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9SL7894",
     "description": "A USB-powered desk purifier's power draw can compete with a laptop's own USB port budget, verify this isn't an issue if powering multiple USB devices from the same source.",
     "specs": [
       "Up to 880 sq ft rated",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 44,671 Amazon ratings",
     "reviews": "44,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31e6d46ZnyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R",
     "description": "Compact filter media in desk-sized units means meaningfully shorter replacement intervals than room-sized purifiers, an ongoing cost worth factoring in relative to the low purchase price.\n\nQuiet-focused design appropriate for desk proximity. Both are worth keeping in mind before deciding.",
     "specs": [
       "Small, quiet-focused design",

@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TVMJX2xPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9RTKM1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9RTKM1L",
     "description": "This extender's listing specifically states an IP30-rated metal case that lets it work in -40F to 167F harsh environments like factories and warehouses, delivering up to 30W over Gigabit Ethernet at the lowest price in this comparison. Its automatic device detection before delivering power specifically protects connected PoE equipment from damage.\n\nCompared to the Intellinet and TRENDnet picks below, this one's low price for a wide-temperature-range DIN-rail extender makes it the most accessible entry point into industrial-grade PoE extension.\n\nBest for buyers who want a genuine wide-temperature DIN-rail extender at the lowest price in this comparison.",
     "specs": [
       "IP30-rated metal case, -40F to 167F operating range",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eV+tRlqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWNZGMBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWNZGMBC",
     "description": "3af devices, delivering up to 80W to a connected powered device, a substantially higher power ceiling than the standard 30W picks in this comparison for demanding industrial equipment. Its IP30-rated metal housing operates from -40F to 167F with a DIN-rail mounting bracket for control cabinets and factory floors.\n\nCompared to the base Industrial pick above, this one's specifically stated short-circuit, overload, and high-voltage safeguards plus a grounding point provide more comprehensive electrical protection for industrial network setups.\n\nBest for buyers who need to power high-wattage industrial devices indoors with comprehensive electrical protection.",
     "specs": [
       "Up to 80W, IEEE 802.3bt/at/af support",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jvEX4d4CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWBH15N2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWBH15N2",
     "description": "This extender's listing specifically states an IP67 enclosure rating with an extreme operating range of -40C to 75C (-40F to 167F), a genuine outdoor-grade rating that the IP30-rated indoor industrial picks in this comparison don't offer. Its NDAA and TAA compliance specifically enables use in US and Canada government networking deployments.\n\nCompared to the Intellinet pick above, this one's daisy-chain support for up to two units reaching 300m (984ft) total, backed by auto-sensing technology that delivers correct wattage for either PoE or PoE+ devices, targets outdoor industrial installations.\n\nBest for buyers who need genuine IP67 outdoor durability for an industrial installation, or who require NDAA compliance.",
     "specs": [
       "IP67 outdoor rating, -40F to 167F operating range",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wHkWt0k8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKH66TFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKH66TFN",
     "description": "4W), PoE+ (30W), or PoE++ (60W) devices, combining IP67 outdoor durability with the highest power ceiling in this comparison. Its built-in True Surge 4kV protection is a concrete electrical safeguard for outdoor industrial installations exposed to real surge risk.\n\nCompared to the TI-OE110 pick above, this one's daisy chain support for up to 4 units reaching 500m (1640ft) total, backed by 3 years of TRENDnet Manufacturer Protection, targets the most demanding high-power outdoor industrial deployments.\n\nBest for buyers who need both IP67 outdoor durability and PoE++ high-power support for demanding industrial devices.",
     "specs": [
       "IP67 outdoor, up to PoE++ 60W device output",

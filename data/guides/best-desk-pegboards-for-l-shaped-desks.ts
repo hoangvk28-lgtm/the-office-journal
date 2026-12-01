@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.9 stars from Amazon ratings",
     "reviews": "11 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/512lnyLr+VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6B73JS1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6B73JS1",
     "description": "A genuine 67-inch L-shaped desk with height adjustment, a storage hutch, and a pegboard panel built directly into the design, appropriate for buyers wanting an integrated setup rather than shopping for a separate accessory.\n\nBecause this is a desk-level product, the pegboard's position is fixed relative to the desk's own layout, worth confirming where it sits relative to the main run and corner return before assuming it matches your intended monitor and accessory placement.",
     "specs": [
       "67 inch L-shaped footprint",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "623 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51m+qsLwPEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY29ZZ3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY29ZZ3V",
     "description": "A well-reviewed L-shaped corner desk with drawers, a hutch, and storage shelves, appropriate for buyers wanting a complete integrated desk setup at a lower price point than the standing version above.\n\nComplete integrated desk with drawers, hutch, and shelves. That said, fixed height, no standing desk adjustment.",
     "specs": [
       "L-shaped corner footprint",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9 stars from Amazon ratings",
     "reviews": "42 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Une2rF7sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G41Y1HV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G41Y1HV9",
     "description": "An L-shaped desk with a large bookshelf and three wood drawers, appropriate for buyers prioritizing bookshelf and drawer storage capacity over a dedicated pegboard panel.\n\nThe rating here is more moderate than the other two picks, worth reading current reviews closely before ordering to understand whether reported issues match your specific concerns.\n\n9-star rating than the other two picks, worth reading reviews closely.",
     "specs": [
       "L-shaped footprint",

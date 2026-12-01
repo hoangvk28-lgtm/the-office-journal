@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6,039",
     "imageUrl": "https://m.media-amazon.com/images/I/41zup4v0gaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYST53T6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYST53T6",
     "description": "On price, it's actually priced above Lucktime Minimalist Desk Clock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Has an alarm function, just not required to use it.",
     "specs": [
       "Digital display, large numbers",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "3",
     "imageUrl": "https://m.media-amazon.com/images/I/51Kc4Z1GX0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZMM9SZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZMM9SZ",
     "description": "A genuinely minimalist analog design without alarm functionality complicating the interface, a real no-alarm option, though with a very small review base worth noting.\n\nOne spot below DreamSky Wooden Digital Alarm Clock for Bedroom Living Room in this ranking, it's priced lower than DreamSky Wooden Digital Alarm Clock for Bedroom Living Room. The compromise here is straightforward: Very small review base, worth checking current feedback given limited sample size. What you gain in return: Genuinely minimalist, alarm-free design. Whether that trade is worth it depends on which side matters more to you.\n\nWorth knowing before you decide: Genuinely minimalist, alarm-free design. On the other side, Very small review base, worth checking current feedback given limited sample size. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "Minimalist analog design",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "78",
     "imageUrl": "https://m.media-amazon.com/images/I/410BDyZsOkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4TLDZ1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4TLDZ1H",
     "description": "A vintage-styled analog clock without a digital alarm interface, useful for buyers who want a simple, decorative desk piece.",
     "specs": [
       "Vintage design, analog",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6,145",
     "imageUrl": "https://m.media-amazon.com/images/I/51BRnPQhRcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYSVGS2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYSVGS2Q",
     "description": "A very similar listing to the top pick from the same brand, also with an alarm function you can leave unset, at a nearly identical rating and review count.\n\nThe real tradeoff against that pick: Has an alarm function, same as the top pick, not a true alarm-free design.\n\nOn the other side, Has an alarm function, same as the top pick, not a true alarm-free design.",
     "specs": [
       "Digital display, large numbers",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,643",
     "imageUrl": "https://m.media-amazon.com/images/I/41A45jPnYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DNSBDD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DNSBDD",
     "description": "On the other side, Has an alarm function, same disclosure as the other digital picks.",
     "specs": [
       "Slim mirror-surface design",

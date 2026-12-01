@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515YXZp1t0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PPGK6ZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PPGK6ZH",
     "description": "Padike Professional Business Card Holder PU Leather Business Card Case Name is the strongest all-around choice here. Business card holder is made of high quality PU leather and stainless steel. Lightweight, high quality, elegant design.\n\nProfessional-looking name card holder, which is the main thing that distinguishes this pick from Meyeyaia 64 Pack Business Card Holder for Desk, Desktop Style Business Card.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Business card holder is made of high quality PU leather and stainless steel",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GgmUZAQCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHB3SHQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHB3SHQY",
     "description": "Meyeyaia 64 Pack Business Card Holder for Desk, Desktop Style Business Card is a strong alternative worth comparing directly against the top pick. 76 inches, and a single compartment can hold 30-50 business cards, depending on the thickness of the business card. The acrylic business card holder display is equipped with sturdy support feet, making plastic business card holder more stable and not easy to fall.\n\nPadike Professional Business Card Holder PU Leather Business Card Case Name is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Sufficient quantity",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u9ayBWRAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W68P5CS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W68P5CS",
     "description": "Sooez Leather Professional Business Card Book Holder Organizer for 240 Card is a strong alternative worth comparing directly against the top pick. This book-style business card organizer can hold up to 240 business cards, two cards back-to-back in each pouch. Name card holder is made from high-quality PU leather cover and PVC pocket sheets.\n\nPadike Professional Business Card Holder PU Leather Business Card Case Name is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Large capacity business card storage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yOcW6t6AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KSRSD86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KSRSD86",
     "description": "Clear Acrylic Business Card Holder, 2 Tier Premium Acrylic Clear Business Card is a strong alternative worth comparing directly against the top pick. Convertible design, large storage capacity, each layer can store 100 business cards, easy to take. The business card holder is made of high quality acrylic, thicken the base, sufficient materials, resistant and not easy to break, make the product placement more stable.\n\nPadike Professional Business Card Holder PU Leather Business Card Case Name is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "High capacity",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519c0up8XiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DZ9HJOC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DZ9HJOC",
     "description": "Wisdompro Business Card Holder is a strong alternative worth comparing directly against the top pick. Holder is made of premium and durable PU leather.\n\nPerfectly sized for business cards, id cards, and metro passes, which is the main thing that distinguishes this pick from Padike Professional Business Card Holder PU Leather Business Card Case Name.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "2-Sided business card holder, fits maximum card size",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Z7Le6j2YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1WXT773?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1WXT773",
     "description": "Xiviers Business Card Holder, PU Leather Business Card Case Color Printing is a strong alternative worth comparing directly against the top pick. Stylish and unique printing pattern leather business card case, with a variety of marble, floral, bohemian, ripple pattern options, adding a different color to your office, life. 8 inches, suitable for business cards, credit cards, business cards, id cards, id cards and other cards, depending on the thickness of different cards, can hold about 10-25.\n\nSet next to Padike Professional Business Card Holder PU Leather Business Card Case Name, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "High-quality materials",

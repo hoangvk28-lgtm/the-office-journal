@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bIHU+djcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F234D8G9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F234D8G9",
     "description": "8” viewable) 1080P Monitor (VG249QE5A) is the top pick in this comparison. 8-Inch full HD (1920x1080) gaming monitor with 146hz (oc) refresh rate designed for professional gamers and immersive gameplay. Asus extreme low motion blur sync (elmb sync) technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nHeld up against ASUS TUF Gaming VG32WQ3B 32 Inch 1440p 180Hz HDR Curved Gaming Monitor, both cover the basics equally well, what actually separates them is displaywidget center enables easy monitor settings adjustments with a mouse.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "23.8-Inch full HD (1920x1080) gaming monitor with 146hz (oc)",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L0F6ByOrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ9MMZVV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ9MMZVV",
     "description": "ASUS TUF Gaming VG32WQ3B 32 Inch 1440p 180Hz HDR Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5-Inch qhd 1500r curved gaming monitor: features ultra-fast 180hz refresh rate designed for professional gamers and immersive gameplay with 2560 x 1440 resolution. 5Ms (gtg) response time delivers smooth gameplay, and asus extreme low motion blur (elmb ) technology further reduces ghosting and motion blur.\n\n8” viewable) 1080P Monitor (VG249QE5A), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "31.5-Inch qhd 1500r curved gaming monitor: features ultra-fast 180hz",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZVVD1GhxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F72R4KLC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F72R4KLC",
     "description": "ASUS TUF Gaming VG259QMR5A 25 Inch 1080p 310Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5-Inch full HD (1920x1080) fast ips gaming monitor with overclock to 310hz refresh rate designed for professional gamers and immersive gameplay. ) for sharp gaming visuals with high frame rates.\n\n8” viewable) 1080P Monitor (VG249QE5A), both cover the basics equally well, what actually separates them is displaywidget center enables easy osd access and monitor settings adjustments with a mouse.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-performance display",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IR44ClD-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV24GQ9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV24GQ9W",
     "description": "ASUS ROG XG27ACS 27 Inch 1440p 180Hz USB-C G-SYNC HDR Gaming Monitor is a strong alternative worth comparing directly against the top pick. 27-Inch 2560 x 1440 HDR gaming monitor with ultrafast 180hz refresh rate designed for professional gamers and immersive gameplay. Asus fast ips technology enables a 1ms response time (gtg) for sharp gaming visuals with high frame rates.\n\n8” viewable) 1080P Monitor (VG249QE5A) covers similar ground, though displaywidget center enables easy osd access and monitor settings adjustments with a mouse is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27-Inch 2560 x 1440 HDR gaming monitor with ultrafast",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414szQmVnCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F233D6W1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F233D6W1",
     "description": "ASUS TUF Gaming VG27AQM5A 27 Inch 1440p 300Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 27-Inch qhd (2560x1440) gaming monitor with 300hz refresh rate designed for professional gamers and immersive gameplay. Asus extreme low motion blur sync (elmb sync) technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals.\n\n8” viewable) 1080P Monitor (VG249QE5A), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-resolution qhd gaming display",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oqmfAmN1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV2H4179?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV2H4179",
     "description": "ASUS TUF Gaming VG27VQ3B 27 Inch 1080p 180Hz HDR Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Features ultra-fast 180hz refresh rate designed for professional gamers and immersive gameplay with 1920 x 1080 resolution. 1Ms (gtg) response time for smooth gameplay, and asus extreme low motion blur (elmb ) sync technology to further reduce ghosting and motion blur.\n\n8” viewable) 1080P Monitor (VG249QE5A), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Features ultra-fast 180hz refresh rate designed for professional gamers",

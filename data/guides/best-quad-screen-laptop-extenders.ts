@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,130 Amazon ratings",
     "reviews": "5,130 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Y8l6bTK5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKXKG135?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKXKG135",
     "description": "The listed driver requirement is worth taking seriously, verify your laptop's GPU and available ports can handle all four panels at your intended resolution before buying.\n\nProven combined weight and bandwidth handling.",
     "specs": [
       "15.6-inch, quad-panel configuration",

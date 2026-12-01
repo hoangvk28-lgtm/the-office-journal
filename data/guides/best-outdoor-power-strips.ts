@@ -172,7 +172,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,224 Amazon ratings",
     "reviews": "2,224 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41by4E3zbML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YYDSGLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YYDSGLK",
     "description": "An explicit IPX6 rating, a verifiable water-resistance standard rather than a vague weatherproof claim, alongside UL listing and overload protection. 6 wide outlets and 3 USB ports, wall mountable.\n\nExplicit IPX6 rating, a verifiable standard. On price, it's actually priced above Iwister Outdoor Power Strip Weatherproof, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 6 outlets, not the highest count available.",
     "specs": [
       "IPX6 rated, UL listed",
@@ -202,7 +202,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 255 Amazon ratings",
     "reviews": "255 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51TaI4FfoCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8GN8PMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8GN8PMS",
     "description": "A more affordable, compact outdoor option with 3 AC outlets, appropriate for lighter outdoor decoration or small appliance needs rather than a full outdoor workstation.\n\nOn the other side, No explicit IP rating number disclosed.",
     "specs": [
       "3 AC outlets, weatherproof",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 5,517 Amazon ratings",
     "reviews": "5,517 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/516J9Te+EVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NLW5HMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NLW5HMX",
     "description": "A genuine outdoor electrical box designed to house and waterproof an existing outdoor plug or connection point, a different but complementary product to a standalone outdoor power strip.\n\nOn the other side, Verify it fits your specific existing plug and cord size.",
     "specs": [
       "Waterproof outdoor electrical box",

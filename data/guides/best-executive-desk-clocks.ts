@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-tdoWEyKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V7CQ62G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V7CQ62G",
     "description": "This clock is explicitly branded and sold through Executive Gift Shoppe, based on the listing, with glass construction and silver finish accents plus a custom engraving option, a genuine fit for retirement gifts, promotions, or executive recognition.\n\nGenuine custom engraving option for personalization. On price, it's actually priced above Executive Gift Shoppe | Arched Personalized Mahogany Desktop Alarm Clock with Custom Engraving, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Glass table clock construction",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jQ2lAQT5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086VQSCQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086VQSCQN",
     "description": "Also from Executive Gift Shoppe, this pick uses a mahogany finish and an arched shape for a warmer, more traditional executive look than the glass and silver alternative, based on the listing. Custom engraving is available here too.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Mahogany wood finish",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41i8q0Okr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC",
     "description": "This clock is not branded as a gift-shop product, but its polished marble construction gives it the highest material presence of the three picks here, based on the listing, a genuine fit for an executive desk that wants weight and material quality over personalization.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Polished marble construction",

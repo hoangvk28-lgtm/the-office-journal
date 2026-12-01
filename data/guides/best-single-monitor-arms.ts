@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41FAEzhc2PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T3KCQ94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T3KCQ94",
     "description": "The HUANUO FlowLift is the sensible default for a standard flat monitor: it fits 13- to 32-inch screens weighing 4.4 to 19.8 lb, with full-motion tilt, swivel and rotation, and a base that clamps or mounts through a grommet hole.\n\nThat weight band covers many office monitors. It is widely reviewed and costs about $33 at the time of writing.\n\nIt is not rated for curved or ultrawide monitors. At the time of writing the FlowLift Pro costs slightly less and lists a smoother spring mechanism, so compare both prices before ordering.",
     "specs": [
       "Screen size: 13–32\"",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41--azXaNzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GK7FVTR4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GK7FVTR4",
     "description": "The FlowLift Pro is the pick for anyone who moves the monitor often, such as standing desk users: HUANUO says its MechaSpring mechanism gives smoother, more even resistance through the range of motion.\n\nIt fits 13- to 32-inch monitors up to 19.8 lb, has a tool-free VESA head and mounts by clamp or grommet. At the time of writing it costs slightly less than the standard FlowLift.\n\nIt has the same 19.8 lb ceiling and is not rated for curved or ultrawide monitors.",
     "specs": [
       "Screen size: 13–32\"",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wd1NwAowL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQM6QB48?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQM6QB48",
     "description": "The ErGear is the low-cost choice for a modest setup: it fits 13- to 34-inch monitors up to 19.8 lb on a VESA 100 x 100mm head, with tool-free installation and a built-in cable channel.\n\nIt is a reasonable first monitor arm for a standard flat screen.\n\nThe listing does not mention a tension adjustment, and budget clamp hardware should not be overtightened on a thin or hollow-core desk.",
     "specs": [
       "Screen size: 13–34\"",
@@ -128,7 +128,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41muNp04WgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGPZR6P1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGPZR6P1",
     "description": "The WALI is the budget arm with the most weight headroom: WALI rates it for regular screens up to 32 inches and 26.4 lb, noticeably more than the ErGear or FlowLift at a similar price.\n\nThat margin is useful for a heavier 32-inch monitor that would sit near the limit of a 19.8 lb arm. It uses VESA 75 or 100mm.\n\nCable management is minimal, the listing does not mention a grommet option, and it is not rated for curved or ultrawide panels.",
     "specs": [
       "Screen size: up to 32\" (regular)",
@@ -157,7 +157,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41n18T7NMSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G523STF2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G523STF2",
     "description": "The NB SmooVex is the pick for a small desk: a compact base that takes little surface, with a mechanical spring mount for monitors up to 32 inches on VESA 75 or 100mm.\n\nIt is a straightforward arm without extras.\n\nThe listing does not state a weight rating clearly, so check your monitor's weight against NB's specifications before ordering. It is not rated for curved monitors.",
     "specs": [
       "Screen size: up to 32\"",
@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31-J6rY9HEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q8TJ2KL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q8TJ2KL",
     "description": "The Ergotron LX is the premium choice, and one of only three arms here suited to curved or ultrawide monitors: Ergotron rates it for flat, curved and ultrawide screens up to 34 inches, weighing 7 to 25 lb.\n\nIts gas-spring arm has a tension adjustment at the joint, which lets you rebalance it for a different monitor or if it starts to sag. It supports VESA 75 and 100mm.\n\nIt costs several times as much as the budget arms at the time of writing, and its 7 lb minimum may be too high for very light monitors. Ergotron's warranty covers defects, not normal wear.",
     "specs": [
       "Screen size: up to 34\" (flat, curved, ultrawide)",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/314R591Wn2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSJN4XSX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSJN4XSX",
     "description": "The Ergotron LX Pro is the upgraded LX, with a refined joint design and a white finish. It covers flat, curved and ultrawide monitors up to 34 inches, weighing 4 to 22 lb.\n\nThe lower 4 lb minimum suits lighter monitors that fall below the standard LX's 7 lb floor. It keeps the VESA 75 and 100mm support and tension adjustment.\n\nIt is the most expensive arm here at the time of writing, and its 22 lb ceiling is lower than the LX's 25 lb.",
     "specs": [
       "Screen size: up to 34\" (flat, curved, ultrawide)",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/419F+Cl-4lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ19YC9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ19YC9H",
     "description": "The HUANUO TitanLift is the arm for heavy panels: HUANUO rates it for screens up to 49 inches and 44 lb, far above any other arm here, with aluminum construction and a dual C-clamp base.\n\nIt suits large ultrawides and heavy monitors that exceed the Ergotron arms' ratings, and it costs about half as much as an Ergotron at the time of writing.\n\nIts VESA head tops out at 100 x 100mm, so check your monitor's pattern, and it needs a desk edge the dual clamp can grip.",
     "specs": [
       "Screen size: up to 49\"",

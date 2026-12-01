@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is our overall pick in this lineup. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nThe gap between this and Dell 27 Monitor S2725QC isn't in the essentials, it shows up in immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "Dell 27 Monitor S2725QC is the premium option here, positioned above the rest on price. The improved comfortview plus reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. Keep your desk organized and clutter-free with a single USB-C cable (up to 65w power delivery).\n\nDell 27 Monitor S2725QS is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Low blue light",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gGuza10UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H141VMBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H141VMBK",
     "description": "6\" 4K UHD Portable External Monitor is a strong alternative worth comparing directly against the top pick. 6-inch ips screen boasting native 3840×2400 resolution and 16:10 wide aspect ratio. Professional-grade wide color coverage hits 139% srgb and full 100% ntsc gamut, far exceeding ordinary portable monitors with only 72% ntsc coverage.\n\nSet next to Dell 27 Monitor S2725QS, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Crystal-clear 4K ultra HD display delivers breathtaking picture performance",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41elSoQm1qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD71S6FL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD71S6FL",
     "description": "6\" 4K UHD IPS HDR USB-C HDMI Monitor is the most affordable pick here that still clears the capability floor for this category. Compared to others, the monitor with wide color gamut - 100% RGB, high brightness - 400 nits, high contrast ratio - 1200:1 and wider viewing angle - 178°, presents you with vivid images, clear motion and details. 5mm headphone interface, widely compatible with most laptops, PC, ps4, ps5, xbox, switch, mac, etc.\n\nDell 27 Monitor S2725QS is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K ultra HD portable monitor- portable monitor for laptop",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Ba0HFHrkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F99H1KSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F99H1KSL",
     "description": "UPERFECT Portable Monitor 4K 16\" 1200 Nits is a strong alternative worth comparing directly against the top pick. Our monitors use high-quality aluminum not only for their modern aesthetics and durable strength, but also for their sustainable future. 2000:1 High contrast ratio: white is 2000 times brighter than the darkest black, and this portable screen turns every scene into a dramatic visual masterpiece.\n\nAgainst Dell 27 Monitor S2725QS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "1200 Nits true brightness: this 4K portable monitor is designed specifically for high light environments",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DBZ3VX5sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9R7Q449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9R7Q449",
     "description": "LG 27US500-W Ultrafine Monitor 27-Inch 4K UHD (3840x2160) HDR10 IPS Borderless is a strong alternative worth comparing directly against the top pick. This ultrafine display with a 1000:1 contrast ratio displays deeper blacks and vivid colors in uhd clarity. Explore hdr10 content the way it was meant to be seen with up to 90% dci-p3 color gamut expression, an elevated color spectrum that brings brilliant color to life.\n\nDell 27 Monitor S2725QS is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ultrafine display with a 1000:1 contrast ratio displays deeper blacks and vivid colors in uhd clarity",

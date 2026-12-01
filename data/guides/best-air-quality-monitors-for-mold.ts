@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41boWRX7g5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0013BKDO8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0013BKDO8",
     "description": "AcuRite Wireless Digital Indoor Thermometer and Hygrometer Monitor for Inside is our overall pick in this lineup. Maintain the right room temperature and humidity levels: this wireless indoor thermometer/hygrometer combination is well suited to pair with humidifiers or dehumidifiers. View current temperature and humidity at a glance with this indoor thermometer gauge and humidity sensor.\n\nSet next to AQItech Professional Indoor Air Quality Monitor with 7X AQI Beep Alarms, 16, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Maintain the right room temperature and humidity levels",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DdIODL00L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYFM755Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYFM755Q",
     "description": "AQItech Professional Indoor Air Quality Monitor with 7X AQI Beep Alarms, 16 is the top-tier pick in this comparison. Simple one-touch controls make it easy to power on/off, switch between °c/°f, and silence alarms with just a press or double tap.\n\nSet next to AcuRite Wireless Digital Indoor Thermometer and Hygrometer Monitor for Inside, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Professional 16-in-1 real-time air quality monitor",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411ETOXbJ-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4XLLGZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4XLLGZ7",
     "description": "TempPro TempAir Digital Hygrometer Indoor Thermometer Humidity Monitor is a strong alternative worth comparing directly against the top pick. This humidity meter with humidity level icon indicates air conditions - dry/comfort/wet, allowing this humidity sensor to ensure you’re always aware of changes to your home/household with just a quick glance. This hygrometer digital thermometer displays high/low temperature and humidity levels to allow you to make proper comparisons using your home’s data.\n\nSet next to AcuRite Wireless Digital Indoor Thermometer and Hygrometer Monitor for Inside, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Wellness indicator",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vIofGnBSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7CWD63N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7CWD63N",
     "description": "Mold Test Kit for Home is a strong alternative worth comparing directly against the top pick. Tests indoor air, HVAC systems, cars and home physical surfaces。 it tests for a variety of molds, including common household varieties. You can get mold samples from 12 different places, or you can conduct 2 tests on 6 areas.\n\nHeld up against AcuRite Wireless Digital Indoor Thermometer and Hygrometer Monitor for Inside, both cover the basics equally well, what actually separates them is furniture made of wood is a high-risk area for mold, especially black mold.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Kayenqo mold test kit contains 12 test plates",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qfZxwlglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3",
     "description": "Amazon Smart Air Quality Monitor is a strong alternative worth comparing directly against the top pick. An alexa air quality monitor that makes it easy to understand what’s in your indoor air. 5), volatile organic compounds (vocs), carbon monoxide (co), humidity, and temperature.\n\nSet next to AcuRite Wireless Digital Indoor Thermometer and Hygrometer Monitor for Inside, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Alexa air quality monitor that makes it easy to understand what’s in your indoor air",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ciDTiO2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB",
     "description": "BREATHE Airmonitor Plus Indoor Air Quality Monitor w/CO2 is a strong alternative worth comparing directly against the top pick. & 6-Hour battery: the latest breathe airmonitor plus gen 2 features upgraded battery performance with up to 6 hours of portable use, plus 90-day app data history and data export. 5, pm10, tvoc, formaldehyde (hcho), temperature and humidity in real time.\n\nAcuRite Wireless Digital Indoor Thermometer and Hygrometer Monitor for Inside is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "& 6-Hour battery: the latest breathe airmonitor plus gen",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JnzOPQ37L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S1Y7559?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S1Y7559",
     "description": "Airthings-292 Wave Mini is a strong alternative worth comparing directly against the top pick. Track the changes in voc (airborne chemicals) levels in a room's air to identify the sources and take steps to minimize them - keep your air fresh and clean. Bluetooth connected indoor air quality monitor measuring vocs (airborne such as kitchen gases, fumes and cleaning products), humidity, temperature, and mold risk.\n\nHeld up against AcuRite Wireless Digital Indoor Thermometer and Hygrometer Monitor for Inside, both cover the basics equally well, what actually separates them is understated unit that is battery-powered for cable-free placement.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Fresh air quality sensor",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xFHYFhxLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HCGXTZ6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HCGXTZ6J",
     "description": "16-in-1 Indoor Air Quality Monitor is a strong alternative worth comparing directly against the top pick. 5, pm10, co2, tvoc, hcho, temperature and humidity, covering 7 core ambient indicators. One button controls power on/off and °c/°f unit switching; double tap to turn off the built-in audio prompt.\n\nSet next to AcuRite Wireless Digital Indoor Thermometer and Hygrometer Monitor for Inside, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "16-In-1 comprehensive air quality tracking",

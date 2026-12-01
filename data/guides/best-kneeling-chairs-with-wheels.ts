@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VUb-QzlJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPHSX516?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPHSX516",
     "description": "Ergonomic Kneeling Chair with Backrest & Lumbar Support is the strongest all-around choice here. This kneeling chair boasts a curved seat that encourages upright postures, eases neck and shoulder pressure, and maintains proper spinal alignment.\n\nErgonomic Kneeling Chair lands in a similar spot overall, but the deciding factor between the two is our ergonomic kneeling chair features a robust metal base design, ensuring durability with a maximum weight capacity of up to 250 pounds.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Ergonomic design for healthy postures",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SJt0rTKgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073ZN7B52?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073ZN7B52",
     "description": "Ergonomic Kneeling Chair is a strong alternative worth comparing directly against the top pick. We’ve got your back with this ergonomic kneeling office chair, made with a 3\" vinyl cushion for great support. This posture chair has a smart design that combines the posture benefits of standing and the relief of sitting.\n\nThis ergonomic kneeling stool is made with a strong metal base that's built to last, supporting up to 250 lbs, which is the main thing that distinguishes this pick from Ergonomic Kneeling Chair with Backrest & Lumbar Support.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Ergonomic office chair",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SnB+9Ti1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVFGCDF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVFGCDF5",
     "description": "Kneeling Chair with Backrest Adjustable PU Leather Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. This ergonomic kneeling chair perfectly fits home office and various work scenarios, ideal for office workers, students, hair salon staff, r&d staff and sedentary people. 5 inch adjustable seat height with fast hydraulic lifting for effortless tuning.\n\nErgonomic Kneeling Chair with Backrest & Lumbar Support lands in a similar spot overall, but the deciding factor between the two is equipped with upgraded smooth silent rolling casters for effortless overall movement.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Ergonomic design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41T3GA74jVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDPJQVWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDPJQVWS",
     "description": "Kneeling Chair with Backrest Ergonomic Adjustable Office Kneel Chair is a strong alternative worth comparing directly against the top pick. This ergonomic kneeling chair suits home‐office and multiple working scenarios, great for office workers, students, salon workers, r&d personnel. 5 inch fast hydraulic height adjustment for simple tuning.\n\nSide by side with Ergonomic Kneeling Chair with Backrest & Lumbar Support, the real difference worth noting is upgraded smooth silent‐rolling casters allow easy chair repositioning.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Ergonomic design for healthy sitting",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rqAquo+CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJM9TWC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJM9TWC9",
     "description": "GIANTEX Ergonomic Kneeling Chair for Office is the most affordable pick here that still clears the capability floor for this category. The mobile ergonomic kneeling chair comes with a padded kneeling cushion, which offers substantial knee support and eases the pressure off your lower back. The posture correction chair features a gas rod adjustment mechanism, making it easily customizable to suit various heights and desk configurations.\n\nSide by side with Ergonomic Kneeling Chair with Backrest & Lumbar Support, the real difference worth noting is with 4-inch thick padded cushions made from high-density sponge, the ergonomic kneeling chair promises not only ultimate comfort but a form-fitting support that contours perfectly to your body.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Ergonomic seating option",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gvWcU6-ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GW1JYJNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GW1JYJNZ",
     "description": "Kneeling Chair Linen Ergonomic Home Office Chair Adjustable Height is a strong alternative worth comparing directly against the top pick. This ergonomic kneeling chair perfectly fits home office and various work scenarios, ideal for office workers, students, drafting, hair salon staff, r&d staff and sedentary people.\n\nErgonomic Kneeling Chair with Backrest & Lumbar Support is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Ergonomic design",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rVua+IgNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVVP5RDR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVVP5RDR",
     "description": "LOMILOMI Ergonomic Kneeling Chair with Backrest is the top-tier pick in this comparison. This exclusive ergonomic kneeling chair is expertly crafted to promote correct posture and alleviate back and spine stress during prolonged sitting, making it ideal as a kneeling desk chair for work or study. Features an extra-wide, thickly padded seat and kneeling cushion, with high-density, high-resilience molded foam and a soft memory foam top.\n\nErgonomic Kneeling Chair with Backrest & Lumbar Support lands in a similar spot overall, but the deciding factor between the two is 2-second height adjustment: boasts the easiest height adjustment mechanism of any ergonomic kneeling chair for office use.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Vital comfort cushioning",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZnQO4sWtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC5LWQQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC5LWQQH",
     "description": "Ergonomic Kneeling Chair w/Backrest is a strong alternative worth comparing directly against the top pick. This ergonomic kneeling chair uses a scientific kneeling structure to align your spine, shoulders and neck. This height adjustable kneeling chair has multiple reserved holes to adjust the angle between seat and knee cushion, helping you avoid stiff sitting and enjoy better comfort.\n\nThis ergonomic kneeling chair adopts reinforced q235 carbon steel x-shaped frame, a detail worth checking closely before choosing between this and Ergonomic Kneeling Chair with Backrest & Lumbar Support.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Posture correction",

@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "A genuine mountable steel security box, not just a lockbox, with dual steel door locking bolts and a corrosion-resistant powder coat finish over reinforced solid steel wall construction. Pre-drilled mounting holes with bolts included let you actually anchor it rather than leave it sitting loose.\n\n69 inches exterior with 2 emergency keys included for backup access.\n\nThe standout detail is that magnetic auto-locking door prevents accidental unlocked storage. Balancing that out, compact interior, verify your specific items fit.",
     "specs": [
       "0.2 cu ft, mountable steel security box",
@@ -207,7 +207,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "71-inch steel reinforcement bolts and hidden hinges back a mountable steel design, but the real differentiator is the USB-C interface that supports an external power bank if the internal battery dies, avoiding a full lockout. Personal password or emergency key both work for daily or backup access.\n\n61 inches of usable interior.\n\nUSB-C emergency power backup, unique dead-battery solution among the safe boxes here.",
     "specs": [
       "0.23 cu ft, mountable steel security box",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "6 liters to fit a closet, drawer, or under a table. It accepts two separate access codes for multi-user access, useful if two household members each want an independent code rather than sharing one.\n\nHidden pry-resistant hinges back up the code system with physical resistance, and the package includes an anti-scratch carpet liner to protect the mounting surface plus a full printed manual.\n\nSupports two independent codes for multi-user households. Both are worth keeping in mind before deciding.",
     "specs": [
       "4.6L, SPCC steel, mountable design",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3167",
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "An automatic interior light switches on for 30 seconds when the keypad opens the box, a genuine usability feature if it's tucked into a dim closet or cabinet. The keypad confirms correct entries with an indicator light and warns of a low battery before it actually dies.\n\nReinforced alloy steel construction with pry-resistant concealed hinges backs the physical security, and a three-wrong-entries lockout triggers a 5-minute cooldown as a real deterrent against code guessing.",
     "specs": [
       "0.23 cu ft, mountable steel box",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "6 cubic feet, this is the largest mountable box in this comparison, with a removable shelf for splitting valuables into layers and a felt-lined bottom to prevent scratching. Two 18mm steel locking bolts back the mounting holes and two included expansion screws.\n\nThree access methods, personal code, an emergency override key, or a Type-C cable into the battery box, mean no single point of failure locks you out, useful for a box holding more than the compact budget options here.\n\nThree independent access methods including dead-battery recovery. That said, highest price among the mountable steel box options here.",
     "specs": [
       "0.6 cu ft, removable shelf, mountable design",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "902",
     "imageUrl": "https://m.media-amazon.com/images/I/414LF-aE4zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88",
     "description": "The manufacturer directly states this is a light-duty box, not built for thick binders, positioning it for cash, jewelry, and passports specifically at a 42mm-thick door with two 20mm locking bolts. Two pre-drilled holes make it mountable rather than a loose portable box.\n\nA wrong-entry alarm includes a toggleable silent mode, useful if the box sits somewhere a loud alarm would be disruptive, and a serial-number-based backup key replacement service covers a lost key, a genuine service most competitors don't offer.",
     "specs": [
       "0.3 cu ft, mountable, 42mm door",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "298",
     "imageUrl": "https://m.media-amazon.com/images/I/41iTPTu+ahL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWMHJGHP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWMHJGHP",
     "description": "A mountable design with pre-drilled holes and two expansion screws included, and the listing carries a useful explicit warning: never store the emergency keys inside the box itself. Two solid anti-pry bolts and a corrosion-resistant coating back the physical construction.\n\n7 inches for a drawer, cabinet, or nightstand.\n\nFull accessory bundle at a lower price than comparable picks.",
     "specs": [
       "0.236 cu ft, mountable design",
@@ -355,7 +355,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "17441",
     "imageUrl": "https://m.media-amazon.com/images/I/41rUL1UQtbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DDFQHVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DDFQHVP",
     "description": "This is a portable lockbox, not a mountable security safe, included honestly here since safe box searches often surface this lighter category too. A built-in handle makes it easy to carry, and a 2-layer design includes a removable coin tray with 5 compartments over a bottom space for checks or small valuables.\n\nBasic key-lock privacy suits petty cash, medication, or kids' small treasures rather than genuine theft deterrence, and 2 keys are included for backup. At the lowest price in this entire comparison by a wide margin.\n\nThe standout detail is that removable coin tray adds genuine small-item organization. Balancing that out, not mountable, provides basic privacy rather than genuine theft deterrence.",
     "specs": [
       "Portable lockbox, not mountable",

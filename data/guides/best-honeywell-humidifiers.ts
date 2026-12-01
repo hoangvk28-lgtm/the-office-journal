@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EoziLmkTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FJTVHKO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FJTVHKO",
     "description": "Honeywell Cool Moisture Humidifiers for Bedroom is the strongest all-around choice here. This Honeywell cool air humidifier effectively brings invisible moisture to your home; it utilizes uv technology and a wicking filter to help treat the water and capture minerals for a cleaner mist. For best performance with these cool mist humidifiers, use only a genuine Honeywell replacement wicking filter a; compatible humidifier filter replacements are not guaranteed to offer the same performance or efficiency.\n\nSet next to Honeywell Ultra Comfort Cool Mist Humidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Humidifier for bedroom",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416Mc8K-tPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09G8R3KNY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09G8R3KNY",
     "description": "Honeywell Ultra Comfort Cool Mist Humidifier is a strong alternative worth comparing directly against the top pick. This cool mist humidifier, a baby humidifier for kids bedrooms, has an essential oil tray, ultra-quiet operation, adjustable mist control, no filter to change, and a dual direction mist outlet. Humidifiers for home can be helpful during cold and flu season, when cough and congestion make sleep difficult; it can provide adequate humidity levels by adding necessary moisture to the air for temporary relief.\n\nHoneywell Cool Moisture Humidifiers for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Humidifiers for bedroom",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yEn7AvXiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GRGW4W5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GRGW4W5",
     "description": "Honeywell Designer Series Cool Mist Humidifier is a strong alternative worth comparing directly against the top pick. This ultra-quiet ultrasonic humidifier features improved fan for smoother, quieter operation and consistent mist output. 25 gallon tank with a wide opening that's easy to fill & clean.\n\nHoneywell Cool Moisture Humidifiers for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Cool mist comfort, now quieter",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sd0sJ6pdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077H19VJ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077H19VJ6",
     "description": "Honeywell Top Fill Tower Humidifier is the premium option here, positioned above the rest on price. This top fill humidifier quietly produces invisible cool mist to help improve air comfort; designed as a humidifier for large rooms with a digital humidistat that displays current & set humidity levels; 12 hour timer. This home humidifier features a removable top fill tank that's easy to fill at the sink or with a water pitcher; the slim tower design is optimized for high moisture output & can run for 24 hours with auto shut-off.\n\nSet next to Honeywell Cool Moisture Humidifiers for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Filtered cool moisture",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cRaJTud+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NWA7GOI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NWA7GOI",
     "description": "Honeywell HUL520B Mistmate Cool Mist Humidifier Black With Easy Fill Tank is a strong alternative worth comparing directly against the top pick. This humidifier quietly produces a fine, visible cool mist that helps make you & your home more comfortable. This humidifier features a large tank opening for easy refill & cleaning.\n\nSet next to Honeywell Cool Moisture Humidifiers for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Cool mist humidifier",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417dKqZe4fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09857R793?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09857R793",
     "description": "Honeywell Mini Cool Mist humidifier is the most affordable pick here that still clears the capability floor for this category. Honeywell mini cool mist humidifier (hul52w) helps ensure proper humidity levels in small rooms and personal spaces. This small humidifier produces a big, visible cool mist and the compact size makes it ideal for desktops or nightstands.\n\nThis ultra-quiet cool mist humidifier is a great choice as a kids or baby humidifier, a detail worth checking closely before choosing between this and Honeywell Cool Moisture Humidifiers for Bedroom.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Honeywell mini cool mist humidifier (hul52w) helps ensure proper",

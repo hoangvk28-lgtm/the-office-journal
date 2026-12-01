@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p5J8+CoKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2CVMTL2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2CVMTL2",
     "description": "EcoAvance 14 inch Large Paper Plates is the top pick in this comparison. Large paper plates 14 inch: these are super strong, a well suited platter size. 100% Compostable plates: the paper plates are made with sugarcane fibers and bamboo, all natural plant based, 100% green material, which is very safe and healthy.\n\nSide by side with Shanshanshop 4 Pieces Turn in Trays for Classroom, the real difference worth noting is sturdy and deep enough to hold food with no spillings nor soaking through.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Large paper plates 14 inch",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510k76UJWvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZXD2L8K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZXD2L8K",
     "description": "Shanshanshop 4 Pieces Turn in Trays for Classroom is a strong alternative worth comparing directly against the top pick. The turn in trays classroom set includes 4pcs designed specifically to streamline paper submission and organization in both classroom and office environments. Made from high-quality, sturdy plastic, our turn in trays are built to withstand daily use, ensuring longevity and reliability for all your classroom needs.\n\nAgainst EcoAvance 14 inch Large Paper Plates, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Efficient organization",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416WF8pTwPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO",
     "description": "Fellowes Workstation 3\" Letter Desk Tray Organizer is the best-value option in this roundup, priced lowest without a real capability gap. Get organized-get organized with this 3\" desk bin.\n\nEcoAvance 14 inch Large Paper Plates covers similar ground, though ideal for any space you need to organize such as desk, pantry, closet, laundry room is what tips the choice one way or the other.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Get organized-get organized with this 3\" desk bin",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411j-jP9JYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0986K3R13?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0986K3R13",
     "description": "EsOfficce Desk Drawer Organizer is a strong alternative worth comparing directly against the top pick. Large enough to satisfy multuple usage needs for different size items. Organized & efficient office organizer- our desk organizer tray can make your desk looks well organized and neat, space saving, you can find your items at a glance, orderly manner to make your work more efficient.\n\nSet next to EcoAvance 14 inch Large Paper Plates, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Black desk organizer are simple designed as you can see",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ce-bj+KqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4DHJMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4DHJMF",
     "description": "Turn in Trays Classroom is a strong alternative worth comparing directly against the top pick. 34 \", with a small internal size, it is very suitable for classrooms and offices. Texture of material - pp resin raw material, clean without impurities, thickened material, durable, simple cleaning and strong load-bearing capacity.\n\nDesign - large capacity, anti-skid handle, basket can be stacked, hollowed out and breathable, which is the main thing that distinguishes this pick from EcoAvance 14 inch Large Paper Plates.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Size - 13.58 \"x 10.23\" x 3.34 \"",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qdjCnVsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G64M1FJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G64M1FJ8",
     "description": "A4 Letter Magazine Desk File Storage Tray Organizer Bin (3 Pack) is a strong alternative worth comparing directly against the top pick. The paper tray features smooth rounded edges paired with rubber pads. This paper basket is highly versatile and suitable for diverse scenarios.\n\nAgainst EcoAvance 14 inch Large Paper Plates, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Rounded-edge design",

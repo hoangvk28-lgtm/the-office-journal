@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41M1ekKczDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S",
     "description": "On price, it comes in below VERSADESK PowerPro 40 Inch Electric Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires power outlet access, price premium over manual alternatives.",
     "specs": [
       "36 inch platform, electric push-button lift"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41jeNZ2uiSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1",
     "description": "The 40 inch version of the VERSADESK PowerPro, sharing the same review pool and rating as the 36 inch model, for buyers who need more platform width.\n\nOn the other side, Modest price increase over the smaller platform.",
     "specs": [
       "40 inch platform, electric push-button lift"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "214",
     "imageUrl": "https://m.media-amazon.com/images/I/416Vd3ngfML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H2PZ5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H2PZ5X",
     "description": "A large 42 inch electric platform at a lower price than the VERSADESK options, from FlexiSpot, an established standing-desk brand.",
     "specs": [
       "42 inch platform, electric motorized lift"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "214",
     "imageUrl": "https://m.media-amazon.com/images/I/41Vv9ixEe8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H3HDS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H3HDS2",
     "description": "A separate listing for a 42 inch FlexiSpot electric converter at the same price, sharing a similar review count to the other FlexiSpot 42 inch pick, emphasizing weight capacity specifically.",
     "specs": [
       "42 inch platform, electric lift, emphasized weight capacity"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "214",
     "imageUrl": "https://m.media-amazon.com/images/I/4145NueHmqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H3NH6W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H3NH6W",
     "description": "The lowest price for a FlexiSpot 40+ inch electric converter in this comparison, sharing the same review pool as the 42 inch alternatives.\n\nOn the other side, Slightly smaller platform than the 42 inch FlexiSpot alternatives.",
     "specs": [
       "40 inch platform, electric lift"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "241",
     "imageUrl": "https://m.media-amazon.com/images/I/41XNBWjje9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6R2Z2F8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6R2Z2F8",
     "description": "VIVO's electric converter line, distinct from their much larger manual K Series review pool, a 42 inch platform against FlexiSpot's electric options.",
     "specs": [
       "42 inch platform, electric lift"
@@ -337,7 +337,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "241",
     "imageUrl": "https://m.media-amazon.com/images/I/41VIhJn9AfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9J8FSL9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9J8FSL9",
     "description": "The largest VIVO electric platform we confirmed, at 47 inches, sharing the same review pool as the 42 inch electric model.",
     "specs": [
       "47 inch platform, electric lift"
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "159",
     "imageUrl": "https://m.media-amazon.com/images/I/41Cnso48ORL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LBBZR7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LBBZR7V",
     "description": "The only electric converter in this comparison specifically built for corner desks, with the highest rating among VIVO's electric options.",
     "specs": [
       "43 inch corner platform, electric lift"

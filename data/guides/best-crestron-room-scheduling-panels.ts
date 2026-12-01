@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KscvWQTaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BDCQ7BK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BDCQ7BK",
     "description": "Crestron Electronics is our overall pick in this lineup.\n\nSet next to Crestron 7” Room Scheduling Touch Screen, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Tss-770-t-b-s-lbkit"
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m33yv04QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HP6NXFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HP6NXFQ",
     "description": "Crestron 7” Room Scheduling Touch Screen is a strong alternative worth comparing directly against the top pick.\n\nAgainst Crestron Electronics, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "See full specifications on the product listing"
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314nXtzzxbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09L3K74BY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09L3K74BY",
     "description": "1\" Room Scheduling Touchscreen BK is a strong alternative worth comparing directly against the top pick.\n\nAgainst Crestron Electronics, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "See full specifications on the product listing"
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21yzwmlU89L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HP71NFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HP71NFH",
     "description": "1” Room Scheduling Touch Screen is a strong alternative worth comparing directly against the top pick.\n\nSet next to Crestron Electronics, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "See full specifications on the product listing"
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xzBYJVC4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVC6T3RT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVC6T3RT",
     "description": "BoxWave Screen Protector Compatible with Crestron TSS-1070 Room Scheduling is the best-value option in this roundup, priced lowest without a real capability gap. Boxwave screen protector compatible with crestron tss-1070 room scheduling touch screens (10\"). This award-winning screen protector disperses light so that the glare does not reflect back into your eyes.\n\nWeighing this against Crestron Electronics, specifically designed for your device ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Tough and flexible",

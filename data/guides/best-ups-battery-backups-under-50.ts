@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317XD3klVpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2QWNVCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2QWNVCK",
     "description": "This mini UPS packs a 13500mAh battery, the highest capacity in this comparison, providing longer backup runtime for a router, camera, or modem during an outage than the smaller-capacity picks. Its 5V, 9V, and 12V multi-voltage output ports match different device voltage requirements without needing a separate power supply for each.\n\nIts compact, lightweight body is easy to carry for outdoor use, and a power indicator clearly shows remaining charge so you can plan ahead before the battery depletes. It's compatible with WiFi routers, cameras, network switches, ONU devices, and modems.\n\nBest for buyers who want the longest backup runtime among mini UPS units for networking equipment.",
     "specs": [
       "13500mAh battery, 5V/9V/12V multi-voltage output",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Sk1KwLSlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXFTFBBF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXFTFBBF",
     "description": "This mini UPS's 6000mAh capacity keeps equipment running continuously for up to 5 hours during an outage, and its 5 output ports, 1 USB 5V/2A, 1 DC 5V/2A, 1 DC 9V/2A, and 2 DC 12V/2A, cover more device voltage combinations simultaneously than most competitors. Built-in safety protections include short-circuit, overcharge, over-discharge, and temperature control.\n\n98 inches, it's space-saving, and its plug-and-play design requires no setup beyond connecting your device. It's specifically compatible with routers, modems, security cameras, smartphones, fax machines, and DSL equipment.\n\nBest for buyers who want to power multiple devices at different voltages simultaneously from one mini UPS.",
     "specs": [
       "6000mAh battery, 5 hours runtime, 5 output ports",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rE-rk2WGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLGFP99Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLGFP99Z",
     "description": "1mm inner diameter interface matching this common camera connector size directly. Its 6000mAh battery automatically enters sleep mode once fully charged, extending long-term battery life, and seamlessly switches to battery power during outages without requiring the connected device to restart.\n\nIts battery protection board guards against over-current, over-voltage, over-charge, and over-discharge conditions, and a wide 110V-240V voltage input range makes it broadly compatible across different power grid standards for buyers with imported cameras.\n\nBest for buyers who specifically need a 12V DC backup power source purpose-built for outdoor security cameras.",
     "specs": [
       "6000mAh battery, 12V/2A stabilized output",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GeUB1pufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMFL6K6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMFL6K6",
     "description": "This mini UPS remains the budget anchor of this comparison, with a wide voltage input and stable output for broad device compatibility despite its smaller 2600mAh capacity. Its intelligent power management automatically enters sleep mode once fully charged and activates during outages, maintaining normal device function without requiring a restart.\n\nIts simple setup, plug the adapter into a wall outlet, connect the UPS battery, then plug in your device, makes it approachable even for first-time buyers, and it's compatible with routers, fish tanks, LED strips, CCTV cameras, modems, and other 2A devices.\n\nBest for buyers who want the lowest-cost entry point into mini UPS backup power for smaller devices.",
     "specs": [
       "2600mAh battery, 2A output, wide voltage input",

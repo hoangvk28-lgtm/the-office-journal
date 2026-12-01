@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ebwPVvIjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14D4P98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14D4P98",
     "description": "This mouse's DPI range of 1000, 1600, 3200, and 6400 is dramatically wider than the 800-1600 range typical of other budget vertical mice, giving more sensitivity options for different tasks. Its silent left and right click buttons help minimize noise, though the scroll wheel and back/forward buttons aren't silent.\n\n9-foot USB-A cable allows flexible placement and easy routing above or below the desk, longer than most competitors' cables, and the soft rubber-coated surface provides a secure, comfortable grip for extended use. Backed by a 12-month limited warranty through Perixx's website.\n\nBest for buyers who want the widest DPI range and longest cable in this comparison.",
     "specs": [
       "6 buttons, 1000/1600/3200/6400 DPI",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31z5JT0yL+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC",
     "description": "4GHz wireless connection via USB receiver offers 800/1200/1600 DPI optical tracking, and its power-saving mode automatically disconnects after 8 minutes of inactivity, extending battery life meaningfully compared to a mouse without this feature. A simple button press wakes it instantly.\n\n4 ounces it's lightweight for extended use. Anker backs the purchase with an 18-month hassle-free warranty, longer than most competitors at this price point.\n\nBest for buyers who want a reliable wireless connection with genuine power-saving features and a longer warranty.",
     "specs": [
       "6 buttons, 800/1200/1600 DPI, 2.4GHz wireless",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VQ8m4r1iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4JNS3PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4JNS3PX",
     "description": "8 meter cable requires no driver installation, offering genuine plug-and-play simplicity at the lowest price for a wired option in this comparison. Its 800/1200/1600 DPI adjustable sensitivity covers basic to moderate precision needs.\n\nIts 6 buttons include next and previous buttons for convenient web page browsing, though these are unavailable on Mac OS systems. The vertical design keeps the arm and wrist in a natural, relaxed position throughout use.\n\nBest for buyers who want the simplest, cheapest wired vertical mouse without any wireless connectivity concerns.",
     "specs": [
       "6 buttons, 800/1200/1600 DPI, USB wired",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JqDXOlrnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCX8FS3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCX8FS3S",
     "description": "4GHz USB wireless connection with up to 10 meters of working distance, freeing you from cable management at the lowest price point in this comparison. Its 800/1200/1600 DPI adjustable sensitivity and 6-button layout match the wired version's core specifications.\n\nIts USB receiver stores conveniently in the bottom of the mouse when not in use, reducing the risk of losing it, and the vertical design promotes the same neutral handshake wrist position as pricier competitors.\n\nBest for buyers who want wireless freedom at the same rock-bottom price as a basic wired mouse.",
     "specs": [
       "6 buttons, 800/1200/1600 DPI, 2.4GHz wireless",

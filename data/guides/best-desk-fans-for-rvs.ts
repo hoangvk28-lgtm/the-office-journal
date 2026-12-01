@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tMdmaGPtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWH8Q11X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWH8Q11X",
     "description": "ZOIZ 12V RV Fan, Wall Mounted & Tabletop Portable Fan with USB-C Dual Power is the strongest all-around choice here. Wall mount or desktop use for modern RV interiors ---- maximize your limited space with a versatile RV fan that works as both a wall-mounted and tabletop fan. 12V RV wiring & USB-C charging ---- enjoy flexible power wherever your adventures take you.\n\nWeighing this against CRAFTZONE 12V Portable Fan RV, set it & relax ---- enjoy worry-free cooling with convenient 2h / 5h / 7h timer settings ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "2-In-1 design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wnHmdu4UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCRHKFK8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCRHKFK8",
     "description": "CRAFTZONE 12V Portable Fan RV is a strong alternative worth comparing directly against the top pick. Effective airflow - delivers powerful cooling to instantly lower temperatures in hot vehicles. Durability - built with rugged materials to withstand vibrations, dust, and extreme conditions for years of reliable use.\n\nZOIZ 12V RV Fan, Wall Mounted & Tabletop Portable Fan with USB-C Dual Power lands in a similar spot overall, but the deciding factor between the two is quiet - operates at low noise levels for a peaceful driving experience, even on high-speed settings.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Effective airflow - delivers powerful cooling to instantly lower temperatures in hot vehicles",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T6hhwNPvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097P9GJ9P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097P9GJ9P",
     "description": "Clip on Fan, 65Hours Portable Rechargeable Fan with LED Lights/Remote/Hooks is a low-cost pick that doesn't skip the essentials. Desk fan with LED equipped with hanging hook, clip on/ stand and hang 3 in 1 design means you can place the treadmill fan wherever you want and use the large clip fan whenever and wherever you want. Adopt upgraded brushless motor, frizcol small fan blades make powerful airflow circulate to wherever you want, quietly create low-noise(22 DB minimum), effectively reduce the effects of using fan to your sleep at night.\n\nAgainst ZOIZ 12V RV Fan, Wall Mounted & Tabletop Portable Fan with USB-C Dual Power, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Compared with traditional camping fan",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NUlAQvfML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQMJB935?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQMJB935",
     "description": "OGERY Portable Camping Fan with Adjustable Height Stand is the premium option here, positioned above the rest on price. 0 m/s, designed to improve air circulation in both indoor and outdoor spaces. Fast charging fan with LED lantern & backup power function: featuring fast charging technology, this camping fan fully recharges in about 9 hours and supports use while charging for uninterrupted airflow.\n\nAgainst ZOIZ 12V RV Fan, Wall Mounted & Tabletop Portable Fan with USB-C Dual Power, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Powerful 5.0m/s cooling with smooth stepless control: enjoy fast",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vVZ0ijFfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTV3BPSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTV3BPSH",
     "description": "Camping Fan Rechargeable is a strong alternative worth comparing directly against the top pick. This rechargeable fan with power bank packs a 20000mah battery that runs for days and doubles as a portable power bank just plug your phone into the USB. Strong airflow with low noise (<30 DB).\n\nZOIZ 12V RV Fan, Wall Mounted & Tabletop Portable Fan with USB-C Dual Power covers similar ground, though compact and lightweight for camping is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Portable rechargeable camping fan",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e2DjyXSqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GCH9ZZZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GCH9ZZZ",
     "description": "Beech Lane RV Fridge Fan is a strong alternative worth comparing directly against the top pick. Patented -while competitor versions use around 700 r/m motors, the beech lane fan uses a 3,000 rpm motor giving the most power. We listened and have upgraded and re-engineered the top opening to make sure the most air possible is circulated through this fan, helping to cool your fridge!\n\nSimply click on the fan when you want it in use, or off to save battery life, which is the main thing that distinguishes this pick from ZOIZ 12V RV Fan, Wall Mounted & Tabletop Portable Fan with USB-C Dual Power.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Patented -while competitor versions use around 700 r/m motors",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Uv+H4Z2dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRPZR3CZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRPZR3CZ",
     "description": "Portable Fan Rechargeable is a strong alternative worth comparing directly against the top pick. Strong wind & quiet design for battery powered fans: this portable fan comes with 4 adjustable wind speeds to meet different needs and keep you cool at home or for travel like camping. This portable fan rechargeable with an internal high-capacity battery takes only 3-5 hours to be full charged by using the type-c cable, work time from 10 to 30 hours in different modes, ensuring a cool sleep at night.\n\nSet next to ZOIZ 12V RV Fan, Wall Mounted & Tabletop Portable Fan with USB-C Dual Power, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Strong wind & quiet design for battery powered fans",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BXBYasuqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Y1HDTK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Y1HDTK2",
     "description": "YOUGUOM Car Fans is a strong alternative worth comparing directly against the top pick. 12V portable car fan plugs into cigarette lighter, 2 speeds small fan, safe for babies or pets in your car, it came in very handy on a road trip, keeps your family happy in the car.\n\nAgainst ZOIZ 12V RV Fan, Wall Mounted & Tabletop Portable Fan with USB-C Dual Power, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "12V portable car fan plugs into cigarette lighter",

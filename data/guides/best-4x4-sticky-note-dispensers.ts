@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HVWdzfQYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5L98WLB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5L98WLB",
     "description": "Eersida Rhinestone Sticky Note Dispenser 4x4 Pink Bling Holder is the top pick in this comparison. Each cute note dispenser is destined in approx., and its desgin is suitable for most people to use.\n\nPink Rhinestone Sticky Note Dispenser 4x4 Inches is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Delicate design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417RvyCx47L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVJF2BH1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVJF2BH1",
     "description": "Pink Rhinestone Sticky Note Dispenser 4x4 Inches is a strong alternative worth comparing directly against the top pick. Our rhinestone sticky note dispenser features a sparkling, delicate rhinestone finish that adds a touch of elegance to any desk.\n\nAgainst Eersida Rhinestone Sticky Note Dispenser 4x4 Pink Bling Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Rhinestone sticky note dispenser features a sparkling",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eX+AkkemL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8B93S6P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8B93S6P",
     "description": "Yncotte Acrylic Sticky Note Holder is a low-cost pick that doesn't skip the essentials. Tailored for 4x6in sticky notes, this post it note holder also accommodates memo cards or index cards, well suited to diverse office or study tasks. This sticky note dispenser features a unique triple-opening structure, offering multiple angles for easy access from the front or sides.\n\nAgainst Eersida Rhinestone Sticky Note Dispenser 4x4 Pink Bling Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Fit 4x6in sticky notes",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DBu7M23qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00008IOXK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00008IOXK",
     "description": "Post-it Note Dispenser is a strong alternative worth comparing directly against the top pick. This post-it sticky note dispenser comes with one pad 3 in x 3 in 50 sheets of post-it notes. Refilling your dispenser is a breeze with post-it pop-up notes, designed to pop up one at a time for quick and easy access.\n\nEersida Rhinestone Sticky Note Dispenser 4x4 Pink Bling Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Pop-up sticky note dispenser",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-GcAw6e6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4H2M39B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4H2M39B",
     "description": "1 Pcs Pop Up Sticky Note Dispenser Sticky Note Holder Pop Up Note Dispenser is a strong alternative worth comparing directly against the top pick. 57 inches) and can accommodate 3 x 3 inches of pop-up notes. The base of this laptop stand is black, and the top is transparent.\n\nAgainst Eersida Rhinestone Sticky Note Dispenser 4x4 Pink Bling Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Suitable size",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313Y6TowWGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0176WB04O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0176WB04O",
     "description": "Royal Imports Desk Tape Dispenser (Fits 1\" & 3\" Core) Black is the strongest all-around choice here. An ultimate item for multi-purpose uses. The desktop tape dispenser has a high quality blade to cut of the required length of tape easily and quickly.\n\nBOMEI PACK Desktop Tape Dispenser (Fits 1\" & 3\" Core) with Transparent Tape lands in a similar spot overall, but the deciding factor between the two is classic black desktop tape dispensers by royal imports is an economical and reliable item.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Royal imports desktop tape dispenser",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-geFYeMSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1Q8HSB1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1Q8HSB1",
     "description": "BOMEI PACK Desktop Tape Dispenser (Fits 1\" & 3\" Core) with Transparent Tape is a strong alternative worth comparing directly against the top pick. It can be used to cut most tape and heat resistant tape. 10 Rolls of 3\" core transparent tape refill roll included are more cost-effective.\n\nRoyal Imports Desk Tape Dispenser (Fits 1\" & 3\" Core) Black is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Desktop tape dispenser size",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qCGIi01XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z7CBR2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z7CBR2X",
     "description": "IHOMECOOKER Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) is a strong alternative worth comparing directly against the top pick. It can be used to cut most tape andheat resistant tape. The tape can be cut quickly and cleanly.\n\nAgainst Royal Imports Desk Tape Dispenser (Fits 1\" & 3\" Core) Black, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Non-skid pad& enough weight",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YsuU5SmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C",
     "description": "Officemate 2-in-1 Heavy Duty Tape Dispenser is a strong alternative worth comparing directly against the top pick. Accommodates standard 2-inch packing tape and 3/4-inch tape rolls. 5 lb base firmly grips the desk, allowing smooth one-hand dispensing without shifting during use.\n\nAgainst Royal Imports Desk Tape Dispenser (Fits 1\" & 3\" Core) Black, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Fits multiple tape sizes",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EEWKPPSwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CCT5W77?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CCT5W77",
     "description": "Tape Dispenser, Heat Press Tape Dispenser, Holder Fits 1\" 3\" Core is a strong alternative worth comparing directly against the top pick. With interchangeable 1\" core and 3\" core, use them for small tapes and big tapes at any time. Allowed to do multi-task while dispensing tapes, you can easily use it with one hand while another hand holding the goods or doing other things.\n\nRoyal Imports Desk Tape Dispenser (Fits 1\" & 3\" Core) Black is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Tape dispenser",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41McHExBBoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLBCHPTH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLBCHPTH",
     "description": "Wood Masking Tape Dispenser Fits 1\" and 3\" Core Large Tape Dispenser 3 Inch is the premium option here, positioned above the rest on price. The craft tape dispenser is made of high-quality bamboo wood material. The bottom of the masking tape dispenser is equipped with four anti-slip pads, which can be placed firmly even on a smooth work surface, can firmly grip the surface, and is convenient for one-handed dispensing.\n\nRoyal Imports Desk Tape Dispenser (Fits 1\" & 3\" Core) Black is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Exquisite bamboo wood material",

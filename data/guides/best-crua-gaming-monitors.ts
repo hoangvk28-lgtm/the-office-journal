@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ymhIoSM4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FL77WBFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FL77WBFN",
     "description": "CRUA 32\" FHD 1080P 240Hz Curved Gaming Monitor is the top pick in this comparison. 240Hz gaming monitor: experience ultra-smooth gameplay with a 240hz refresh rate and amd freesync, reducing screen tearing, stutter, and motion blur for clearer, more responsive visuals. 32\" Curved monitor: the 32-inch 1800r curved screen creates a more immersive viewing experience, while the va panel, 3500:1 contrast ratio, and 178° wide viewing angles deliver deep blacks and vivid detail.\n\nSet next to CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "240Hz gaming monitor: experience ultra-smooth gameplay with a 240hz refresh rate and amd freesync",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eppiVRT-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB",
     "description": "CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 4K curved monitor: this 32inch 4K uhd curved monitor with 3840×2160 resolution and 1500r curvature delivers sharp detail and a wider, more immersive field of view. Enjoy fluid visuals with a 160hz refresh rate that helps reduce blur and input lag during fast movement.\n\nAgainst CRUA 32\" FHD 1080P 240Hz Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K curved monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516myzvPR4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYZ2BVPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYZ2BVPG",
     "description": "CRUA 32\" FHD 200Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 32Inch monitor: crua game monitor with a native 200hz refresh rate and lightning-fast 1ms (gtg) response time, this gaming monitor ensures you stay fully immersed in the action. 1800R curvature: 32-inch curved monitor with 1800r curvature and 178° wide viewing angle design lets you see more content without excessive head movement.\n\nAgainst CRUA 32\" FHD 1080P 240Hz Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32Inch monitor",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51b6kcbGH9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPDFNQKZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPDFNQKZ",
     "description": "CRUA 27\" FHD 1080P 200Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 200Hz gaming monitor: enjoy fluid visuals with up to 200hz refresh rate and amd freesync, reducing screen tearing and stutter for smoother gameplay and daily use. The 1800r curved screen creates a more natural field of view for a more immersive and comfortable experience.\n\nSet next to CRUA 32\" FHD 1080P 240Hz Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "200Hz gaming monitor: enjoy fluid visuals with up to 200hz refresh rate and amd freesync",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kBZgCPZyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH6MK11R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH6MK11R",
     "description": "CRUA 27 Inch QHD 260Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 260Hz curved gaming monitor: outpace your opponents with this 27-inch gaming monitor featuring a 260hz high refresh rate, nearly 4× faster than standard 60hz displays. Enjoy ultra-sharp detail with 2560×1440 (2k) resolution, delivering 77% more pixels than 1080p.\n\nSet next to CRUA 32\" FHD 1080P 240Hz Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "260Hz curved gaming monitor: outpace your opponents with this",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YcU+38f-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYP9SFJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYP9SFJK",
     "description": "CRUA 27 Inch FHD 100Hz White Curved Computer Monitor is a strong alternative worth comparing directly against the top pick. 100Hz monitor refresh rate: 27 inch fhd white curved monitor, high resolution and ultra-fast 100hz refresh rate, which dramatically reduces motion blur, picture stuttering, and ghosting. Experience an immersive viewing experience with the crua curved white computer monitors!\n\nSet next to CRUA 32\" FHD 1080P 240Hz Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "100Hz monitor refresh rate: 27 inch fhd white curved monitor",

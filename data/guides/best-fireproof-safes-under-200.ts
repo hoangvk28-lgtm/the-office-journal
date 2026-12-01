@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gfxh9Tn1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLLZ9Q21?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLLZ9Q21",
     "description": "2\" diameter) gives this genuine pry resistance, backed by a separate bundled fireproof/waterproof document bag for double protection of small items.\n\nA dual alarm system triggers a 70-decibel alert after three wrong passcode attempts or a forceful breach, and 2 removable shelves plus built-in hooks organize the interior, with an LED sensor light and custom carpet lining for scratch protection.",
     "specs": [
       "2.0 cu ft, 4x 1.2in live-locking bolts",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jt-xTGAWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT",
     "description": "98\" locking bolts and concealed anti-pry hinges backing a 27 lb steel body.\n\nThree unlock methods (keypad, 2 backup keys, external battery box) prevent lockout, and pre-drilled anchoring holes with included fireproof sealing plugs let you mount it while preserving fire-resistant performance when not anchored.",
     "specs": [
       "2.0 cu ft, UL standard, SGS-certified",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515UO5Qe-DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL1SF4GH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL1SF4GH",
     "description": "This safe's manufacturer specifically highlights a 22 lb build as notably heavier than typical 12 lb safes at this size class, using a 3-layer fireproof design with a gypsum board base that helps absorb heat and slow fire penetration, a more detailed construction claim than most competitors.\n\nThree unlock methods (passcode, spare keys, external battery box) prevent lockout, and the interior is specifically noted as moisture-resistant, protecting electronics and hard drives from humidity damage alongside fire.",
     "specs": [
       "1.3 cu ft, 22 lbs (heavier than typical)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v+2qgCkGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1LWZ1X6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1LWZ1X6",
     "description": "4 cu ft capacity, sized specifically for documents, passports, cash, jewelry, and digital media together.\n\nThree ways to unlock (programmable keypad, 2 emergency keys, or external battery box) prevent lockout scenarios, and an alarm system with silent mode plus wall/floor anchoring holes round out the security features.",
     "specs": [
       "3.4 cu ft, 53mm reinforced door",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kf83JfLCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1M87HB3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1M87HB3",
     "description": "A 50mm extra-thick explosion-proof steel door with three 20mm high-strength locking bolts gives this genuine structural robustness, and it bundles a separate A4-size fireproof document bag rated to endure 30 minutes at 1700°F for extra small-item protection.\n\nA tiered alarm lockout (20 seconds after 3 wrong attempts, 5 minutes after 6) adds graduated security response, and each lock cylinder carries a unique serial number specifically for easier key replacement if lost.",
     "specs": [
       "3.2 cu ft, 50mm steel door, 27.5 lbs",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413ZyU3I2ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT6VKTMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT6VKTMN",
     "description": "2\"x13\" footprint suited to cabinets or bedside placement.\n\nA dual alarm system with silence mode and anchoring expansion screws let you secure the unit to a wall or floor, and a 120-day return/exchange service backs the purchase alongside the standard removable shelf and soft felt-lined flooring.",
     "specs": [
       "2.0 cu ft, 45mm reinforced door",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IWuP0WvRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6HYYLT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6HYYLT",
     "description": "8 cu ft safe genuine forced-entry resistance, specifically designed to fit neatly in drawers, closets, or under the bed.\n\nThe manufacturer's shipping process uses reinforced cardboard with protective corner guards and shock-absorbing foam, and a removable shelf plus FCC certification with a 5-year warranty round out the package.",
     "specs": [
       "1.8 cu ft, 3 live steel lock bolts",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VlfIIUXkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58",
     "description": "77-inch door and four 1-inch live-locking bolts.\n\nAn external hinge design keeps hinge hardware outside the storage chamber while a recessed inner hinge-side structure keeps the door secured even if the outer hinge is attacked, a specific dual-layer hinge security approach. TIGERKING backs it with a 1-year warranty and fire-damage replacement support.",
     "specs": [
       "3.47 cu ft, 81.9 lbs, UL 72 standard tested",

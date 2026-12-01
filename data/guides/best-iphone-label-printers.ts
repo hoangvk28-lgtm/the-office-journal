@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZuCzq4JxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTYD7H28?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTYD7H28",
     "description": "Phomemo Bluetooth Thermal Label Printer is our overall pick in this lineup. Phomemo bluetooth shipping label printer supports wireless printing through bluetooth connection. For PC, windows, mac os, chrome os, and linux systems.\n\nPhone and tablet start print - step 1: download the app 'labelife', which is the main thing that distinguishes this pick from Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print wirelessly",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516JTpeV2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7",
     "description": "Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business is a strong alternative worth comparing directly against the top pick. The nulltonex shipping label printer uses direct thermal technology, eliminating the need for ink or toner and reducing maintenance and replacement costs. Connect seamlessly to your phone, laptop or PC via bluetooth or USB.\n\nPhomemo Bluetooth Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High‐quality, energy‐efficient thermal printing",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XUx6oDEXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HV3MPFD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HV3MPFD",
     "description": "Phomemo Label Maker is a strong alternative worth comparing directly against the top pick. Upgrade version -phomemo d30 bluetooth label maker supports both continuous label tapes and fixed‐length labels. Unlock endless labeling possibilities on this mini label maker through the dedicated \"print master\" app.\n\nPhomemo Bluetooth Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Upgrade version -phomemo d30 bluetooth label maker supports both continuous label tapes and fixed‐length labels",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412GOWawq7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2",
     "description": "KNAON Shipping Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Knaon y41bt bluetooth shipping label printer enables wireless printing. This printer ensures seamless USB connectivity with macos, windows (7 and above), chromeos, and linux.\n\nAgainst Phomemo Bluetooth Thermal Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Bluetooth wireless connection",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418T-SRI08L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75",
     "description": "SUPVAN E11 Keyboard & Bluetooth Label Maker Machine with 4 Tapes is a strong alternative worth comparing directly against the top pick. 3\"), ideal for on-the-go labeling. 2\" margin, just 1/5 the size of others; saves material while improving label efficiency.\n\nPhomemo Bluetooth Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print directly via the keyboard for quick frequent labeling",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jXroCi2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3L93F2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3L93F2Q",
     "description": "Nelko P21 Label Maker Machine with Tape is the best-value option in this roundup, priced lowest without a real capability gap. 2026 New version: compared with traditional label makers, nelko p21 handheld label maker has half the weight and size, making it smaller, smarter, and ultra-portable. The p21 label maker features bpa-free direct thermal technology.\n\nPhomemo Bluetooth Thermal Label Printer lands in a similar spot overall, but the deciding factor between the two is nelko label printer connects with ios & android phones via bluetooth.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "2026 New version: compared with traditional label makers",

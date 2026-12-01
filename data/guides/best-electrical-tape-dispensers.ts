@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XXR0pLm5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00708FBMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00708FBMM",
     "description": "EAR MMM194NA Super 33+ Vinyl Electrical Tape with Dispenser is the strongest all-around choice here.\n\nSet next to Frifreego Automatic Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Mmm194na"
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kYaBB0wQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TBZ6CY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TBZ6CY4",
     "description": "Frifreego Automatic Tape Dispenser is a strong alternative worth comparing directly against the top pick. 5mm, and width is within 6-60mm. For ribbon cutting--- please note that since the ribbon is not sticky, it may cause the machine to be insensitive during use.\n\nSet next to EAR MMM194NA Super 33+ Vinyl Electrical Tape with Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Automatic tape dispenser is suitable for cutting tapes",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YsuU5SmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C",
     "description": "Officemate 2-in-1 Heavy Duty Tape Dispenser is a strong alternative worth comparing directly against the top pick. Accommodates standard 2-inch packing tape and 3/4-inch tape rolls. 5 lb base firmly grips the desk, allowing smooth one-hand dispensing without shifting during use.\n\nEAR MMM194NA Super 33+ Vinyl Electrical Tape with Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Fits multiple tape sizes",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is a low-cost pick that doesn't skip the essentials. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nEAR MMM194NA Super 33+ Vinyl Electrical Tape with Dispenser lands in a similar spot overall, but the deciding factor between the two is replaceable core hub holds up to 1 in.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Classic tape dispenser",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zqAcxabLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT19Y18V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT19Y18V",
     "description": "Yueidung Automatic Tape Dispenser Rotary Disc Tape Cutting Machine is the top-tier pick in this comparison. This electric tape dispenser works seamlessly with a variety of tapes, including scotch tape, fiber tape, acetate tape, double-sided tape, high-temperature tape, and masking tape. Featuring a spacious disc design, this tape dispenser allows multiple users to work simultaneously, saving time and boosting efficiency.\n\nSimply plug in the power, turn on the switch, and press the cutting button to start, a detail worth checking closely before choosing between this and EAR MMM194NA Super 33+ Vinyl Electrical Tape with Dispenser.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Versatile tape compatibility",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HV1vlmAvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS",
     "description": "Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted is a strong alternative worth comparing directly against the top pick. 1\" Core and 3\" core fit both small tapes and also big roll tapes, our desktop tape dispenser is a handy item that can be placed anywhere. The desktop tape dispenser has a high quality blade to cut of the required length of tape easily and quickly.\n\nSet next to EAR MMM194NA Super 33+ Vinyl Electrical Tape with Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "1\" Core and 3\" core fit both small tapes and also big roll tapes",

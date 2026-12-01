@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31caYnrDSLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQWJNJ21?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQWJNJ21",
     "description": "The UGREEN Revodok Max 213 combines Thunderbolt 4 with 2.5 Gigabit Ethernet, the feature this guide is about, plus dual 4K at 60Hz or a single 8K display, 90W charging and a UHS-II-class SD/TF 4.0 reader.\n\nIt was the most expensive dock here at the time of writing, and 90W is below the 100W some laptops use.",
     "specs": [
       "Connection: Thunderbolt 4, 40Gbps",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is a certified Thunderbolt 4 dock with 100W charging, dual 4K or single 6K output, six USB ports, SD and Ethernet, driverless on Mac and Windows.\n\nIn other listings its Ethernet port is described as Gigabit, not 2.5GbE; confirm the speed before buying it for a 2.5GbE network.",
     "specs": [
       "Certification: Thunderbolt 4",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41iCjrE+NKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7CYPZGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7CYPZGW",
     "description": "The TobenONE 16-in-1 confirms 2.5Gbps Ethernet on a USB-C dock and adds three HDMI outputs for triple 4K, seven USB ports and a 150W power supply.\n\nThe listing summary doesn't state how the three displays are driven or their refresh rate; on Macs and some laptops, three displays may require DisplayLink or not be possible.",
     "specs": [
       "Ethernet: 2.5Gbps",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31hyr0S1C9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7",
     "description": "The Anker Prime DL7400 drives three 4K displays at 60Hz through DisplayLink, which is uncommon, with 140W total output, a built-in cooling fan and a display status indicator.\n\nAnker lists it for Windows laptops with the latest DisplayLink driver installed. It isn't Thunderbolt certified.",
     "specs": [
       "Displays: triple 4K@60Hz via DisplayLink",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/416CtEXAO2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9NQGRR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9NQGRR3",
     "description": "The TobenONE 18-in-1 offers the most ports here: eight USB ports up to 10Gbps, triple 4K output across HDMI, DisplayPort and USB-C, and a 150W adapter with a 20W fast-charge port. It lists Windows and ChromeOS compatibility.\n\nThe listing summary doesn't confirm 2.5GbE, so check the Ethernet speed.",
     "specs": [
       "Displays: triple 4K (HDMI/DP/USB-C)",
@@ -194,7 +194,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41CyL83mD6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDBV6BG7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDBV6BG7",
     "description": "The TobenONE 18-in-2 is aimed at MacBooks, connecting over two cables to support dual 4K at 60Hz, with many USB and data ports and a 150W adapter.\n\nThe listing summary doesn't confirm 2.5GbE or give exact port details.",
     "specs": [
       "Connection: 2 cables (18-in-2)",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31FDtj7T0ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F634PRY7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F634PRY7",
     "description": "The Baseus Spacemate is a compact 11-in-1 dock with triple display output over 4K HDMI and DisplayPort, 10Gbps USB-C and USB-A, Ethernet, audio and 100W charging, with a power adapter included.\n\nThe listing summary doesn't confirm 2.5GbE.",
     "specs": [
       "Displays: triple (4K HDMI + DP)",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mUaqdWrhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H",
     "description": "Meta Quest 3S 128GB is the top pick in this comparison. Get our best gorilla tag bundle yet with this amazon exclusive deal. Enjoy lightning-fast load times and next-gen graphics for smooth gaming powered by the snapdragon xr2 gen 2 processor.\n\nThe gap between this and Sony Playstation VR Marvel's Iron Man Bundle isn't in the essentials, it shows up in charge less, play longer and stay in the action with an improved battery that keeps up.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pMr4jRWsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2WDLQQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2WDLQQP",
     "description": "Sony Playstation VR Marvel's Iron Man Bundle is the top-tier pick in this comparison. Become iron man with the sony playstation vr marvel's iron man vr bundle. Pop in the included marvel's iron man vr game disc into your playstation 4 console and put on the vr headset to become iron man.\n\nHeld up against Meta Quest 3S 128GB, both cover the basics equally well, what actually separates them is don the playstation vr headset to suit up as the armored avenger in an original iron man adventure!.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Become iron man with the sony playstation vr marvel's iron man vr bundle",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qvUfo6LwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0747YTV7B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0747YTV7B",
     "description": "Sony Computer Entertainment PSVR Headset Plus Camera Bundle is a strong alternative worth comparing directly against the top pick. Ever expanding library of games - playstation is committed to continuously delivering new worlds of unexpected gaming experiences through playstationvr. Plug and play - getting into playstationvr couldn't be easier.\n\nAgainst Meta Quest 3S 128GB, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ever expanding library of games - playstation is committed",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gXvNpslJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DE9DY8S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DE9DY8S",
     "description": "PlayStation VR is a strong alternative worth comparing directly against the top pick. Playstation vr headset, processor unit, playstation vr headset connection cable, HDMI cable, USB cable, stereo headphones, ac power cord, ac adaptor, playstation vr demo disc. Games come first - with gamers in mind, playstation delivers a new world of unexpected gaming experiences through playstation vr.\n\nMeta Quest 3S 128GB covers similar ground, though just plug and play - getting into playstation vr couldn't be easier is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Playstation vr headset",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hP+SDZT2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01LYPEQE2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01LYPEQE2",
     "description": "RIG Plantronics 4VR is a low-cost pick that doesn't skip the essentials. The first headset developed specifically for playstation vr with matched 40 mm drivers to deliver accurate positional audio cues, and low-frequency resonators to ensure bass doesn’t overpower intricate soundscapes. Oval earcups fit comfortably with wearable displays, and are vented to dissipate heat, and let in ambient sound to help you keep your balance and hear others around you.\n\nMeta Quest 3S 128GB is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "First headset developed specifically for playstation vr with matched 40 mm",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mI2qu78YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMG6F66Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMG6F66Y",
     "description": "PlayStation VR2 Horizon Call of The Mountain Bundle (PSVR2) is a strong alternative worth comparing directly against the top pick.\n\nSet next to Meta Quest 3S 128GB, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "See full specifications on the product listing"

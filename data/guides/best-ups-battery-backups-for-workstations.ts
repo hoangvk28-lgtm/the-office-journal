@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 602 Amazon ratings",
     "reviews": "602 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/319TmSlbEUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077Y62GSJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077Y62GSJ",
     "description": "Genuine line-interactive topology, actively regulating voltage through an autotransformer rather than just switching to battery, a real advantage for the sustained heavy and variable loads a workstation running renders or compiles puts on power delivery. SmartConnect adds remote monitoring, so you can check battery health and runtime status without walking over to an unattended machine.\n\nThe highest price in this guide reflects genuine workstation-grade build quality, not just a bigger battery, this is the pick if remote visibility into an overnight render job's power status matters to you.\n\nThe standout detail is that remote monitoring prevents discovering a dead UPS after an overnight job. Balancing that out, highest price in this guide by a wide margin.",
     "specs": [
       "1500VA/900W, line-interactive topology",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,467 Amazon ratings",
     "reviews": "3,467 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31rIE-toOYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GRY1W93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GRY1W93",
     "description": "900W real capacity and confirmed active-PFC compatibility, important for a multi-GPU or high-wattage workstation power supply where modified sine wave could trigger buzzing or shutdown under heavy load.\n\nStandby topology rather than line-interactive, a real tradeoff versus the top pick, but at roughly half the price with the same real-watt headroom for most single-workstation setups.\n\nAPFC compatibility important for multi-GPU builds.",
     "specs": [
       "1500VA/900W, pure sine wave, standby topology",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 11,256 Amazon ratings",
     "reviews": "11,256 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31DYxDN0bTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00429N19W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00429N19W",
     "description": "12 outlets and 1000W real capacity, useful for a workstation with multiple monitors, external storage, and peripherals all needing battery backup simultaneously.\n\nAVR handles brownouts without draining the battery, useful for a workstation that stays powered on continuously.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "1500VA/1000W, PFC sinewave, AVR included",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 13,112 Amazon ratings",
     "reviews": "13,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31p-5+FvTgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06VY6FXMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06VY6FXMM",
     "description": "Check your workstation's power supply for APFC before relying on this modified sine wave design, if it has one, step up to a pure sine wave pick from this guide instead.",
     "specs": [
       "1500VA/900W",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.9 stars from 20 Amazon ratings",
     "reviews": "20 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51bQ0-kLFqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ5WBM5D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ5WBM5D",
     "description": "1000W real capacity, strong headroom for a demanding workstation load, with lithium battery chemistry that generally handles the sustained heat of an always-on workstation environment better than lead-acid designs over the long term.\n\nLithium battery, better long-term heat and charge-cycle tolerance.",
     "specs": [
       "1500VA/1000W, lithium battery",
@@ -334,7 +334,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,697 Amazon ratings",
     "reviews": "2,697 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31VPmugfqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06VY12HW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06VY12HW4",
     "description": "600W real capacity, appropriate for a lighter workstation load, such as CAD or content work on a single-GPU system, rather than a multi-GPU rendering rig. Don't undersize here, a workstation's sustained load profile is different from a basic desktop's occasional bursts.\n\nAVR included handles brownouts without draining the battery, useful for continuous operation.",
     "specs": [
       "1000VA/600W",

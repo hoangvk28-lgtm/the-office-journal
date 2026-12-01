@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21N2nrrUHUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPLHQB5T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPLHQB5T",
     "description": "Glass Gaming Mouse Pad is our overall pick in this lineup. With double protection of pearl cotton in order to ensure that the product will be delivered to you without any damage to the customer, it will be possible to avoid any collisions in transit. Specially treated to ensure mouse swipes are quieter than typical mats for minimal distractions, this mouse pad provides a seamless gaming experience that keeps you focused and in the zone.\n\nSet next to gogofree Black Glass Mousepad for Gaming, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Accurate mouse control",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21MbpAklSlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN6WTYFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN6WTYFB",
     "description": "Gogofree Black Glass Mousepad for Gaming is a strong alternative worth comparing directly against the top pick. Gogofree gaming mouse pad is crafted from 3 mm tempered glass for exceptional durability, the frosted surface faces up for precise control, while the smooth back uses the included anti-slip stickers to stay put. The glass surface delivers exceptional mouse tracking for ultra-smooth, pinpoint-accurate glides while giving you satisfying audible feedback as you move the mouse.\n\nGlass Gaming Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Accurate mouse control",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411n83C0GfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ6ZB7N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ6ZB7N7",
     "description": "XVX Glass Gaming Mousepad is a strong alternative worth comparing directly against the top pick. The glass mousepad made of impact and scratch-resistant tempered glass with maximum tensile strength and milled with rounded edges. 1 Pack glass mouse pad(410*310mm)+1 set non-slip foot stickers.\n\nGlass Gaming Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Exceptional durability",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/219oR1J7G5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN6W59V4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN6W59V4",
     "description": "Gogofree White Glass Mousepad for Gaming is a strong alternative worth comparing directly against the top pick. Gogofree gaming mouse pad is crafted from 3 mm tempered glass for exceptional durability, the frosted surface faces up for precise control, while the smooth back uses the included anti-slip stickers to stay put. The glass surface delivers exceptional mouse tracking for ultra-smooth, pinpoint-accurate glides while giving you satisfying audible feedback as you move the mouse.\n\nSet next to Glass Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Accurate mouse control",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21nSdagb3tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVQ6YF5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVQ6YF5Q",
     "description": "9mm, Black is the premium option here, positioned above the rest on price. 9 mm profile sits closer to your desk, promoting a more natural hand position for comfort and consistency during long competitive gaming sessions. Premium tempered glass is cnc‐milled with rounded edges and tested to >7h on the mohs hardness scale for durability under high‐pressure competitive use.\n\nAgainst Glass Gaming Mouse Pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Ultra‐thin 1.9 mm profile sits closer to your desk",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11n1OjG-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHMK6B2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHMK6B2X",
     "description": "Logitech G440 Hard Gaming Mouse Pad (340x280x5) is a low-cost pick that doesn't skip the essentials. The hard surface of the mousepad gives the right amount of resistance to the mouse feet for sudden starts, stops, and rapid movement in low-dpi gaming and improved cursor control. Provides optimal imagery for the sensor to translate mouse movement into cursor movement in high speed gaming.\n\nWeighing this against Glass Gaming Mouse Pad, gaming mousepad made to last with a hard tracking surface and strong polymer core ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Low surface friction",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21xYsWVBoiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GM1TVT9J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GM1TVT9J",
     "description": "Lumireve Tempered Glass Gaming Mousepad is a strong alternative worth comparing directly against the top pick. 3 Mm tempered glass, which offers three to five times the impact and bending strength of ordinary glass of the same thickness. The 13×16-inch mouse pad is equipped with 4 large-sized anti-slip base pads.\n\nSet next to Glass Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "3 Mm tempered glass",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11o7bwHMjwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWLZ65D7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWLZ65D7",
     "description": "Razer Atlas Tempered Glass Gaming Mouse Mat is a strong alternative worth comparing directly against the top pick. Cnc-milled with rounded edges and tempered for a maximum tensile strength, the Razer atlas is built to withstand high-pressure situations­, tested with a >7h value on the mohs hardness scale. With ultra-low static and dynamic friction, the glass mat’s hard surface provides the well suited foundation for lightning-fast mouse movements that are just as precise.\n\nSet next to Glass Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Cnc-milled with rounded edges and tempered for a maximum",

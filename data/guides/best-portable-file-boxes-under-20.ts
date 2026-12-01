@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GQ8rqDXhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L",
     "description": "This box's lid features a genuine 4-compartment divider for small office supplies like pens, thumbtacks, and clips, a real organizational upgrade over a plain flat lid, and a hanging file ledge on the rim makes suspending letter folders straightforward. Its durable, secure latching lid guarantees contents stay intact even if the box tips during transport.\n\nA dedicated lock spot equipped on the box lets you add your own padlock for genuine security, a feature specifically aimed at bankers and financial professionals who need to secure sensitive documents, and the robust handle supports confident carrying when fully loaded.\n\nBest for buyers who want a dedicated lock spot and small-item organizer compartments built into the lid.",
     "specs": [
       "4-compartment lid divider, hanging file ledge",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Cq2ksUx+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D893W41T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D893W41T",
     "description": "This box's snap-tight lid seals out moisture and other contaminants during long-term storage, a tighter seal than a simple lift-off lid provides, and its built-in rails securely hold both letter and legal-sized hanging file folders. 7 inches, it offers ample interior room while remaining stackable for a smaller footprint when needed.\n\nIts transparent design stands up to rough handling while still letting you see contents at a glance, and the portable design means you'll always have your files with you when you need them, whether commuting or working between locations.\n\nBest for buyers who specifically want a tight, moisture-sealing lid for longer-term document storage.",
     "specs": [
       "Snap-tight lid, moisture-sealing",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qg0D1YjbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5P9YJ77?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5P9YJ77",
     "description": "This box's spacious in-lid compartment provides easy access to frequently used items or on-the-go office essentials without opening the main compartment, and its durable latch keeps the lid secure while explicitly supporting a small padlock or zip tie for added security. 5 inches, it comfortably fits letter-sized hanging folders.\n\nIts sturdy handle with a comfort grip makes carrying easier over longer distances, and the indexed cover design allows multiple file boxes to be stacked efficiently, maximizing storage space in a closet or under a desk.\n\nBest for buyers who want a latch specifically designed to accept a padlock without needing a dedicated built-in lock mechanism.",
     "specs": [
       "Durable latch, accepts padlock or zip tie",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VVX+PgVwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D92V2XZT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D92V2XZT",
     "description": "This tote's hinged lid stays attached to the box at all times, meaning you'll never misplace a separate lift-off cover the way you could with some competing designs, and its built-in rails ensure seamless compatibility with hanging file folders. Its integrated organizer tray offers dedicated space for small office supplies or miscellaneous items, similar in concept to the IRIS pick's compartmentalized lid.\n\n7 inches it provides a solid balance of capacity and portability for daily use.\n\nBest for buyers who want a permanently attached hinged lid and a built-in organizer tray for small supplies.",
     "specs": [
       "Hinged lid stays attached, built-in organizer tray",

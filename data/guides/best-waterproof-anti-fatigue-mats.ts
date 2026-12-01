@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pd+BV0uDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CYDRFWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CYDRFWQ",
     "description": "Kitchen Mat Cushioned Anti Fatigue Rug Standing and Comfort Floor Mats is the top pick in this comparison. The diamond-shaped design on the bottom of anti fatigue mats keeps the mat in place and prevents slippage; the bevel edge reduces the risk of tripping on the mat. The surface material of the kitchen mats is made to deter dust and debris and the water resistant material is easy to clean; simply wipe with a wet cloth, vacuum or sweep to keep clean.\n\n3\"x28\" Waterproof, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Comfort and quality",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41o7f7Vug5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CYJ551K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CYJ551K",
     "description": "3\"x28\" Waterproof is a strong alternative worth comparing directly against the top pick. The diamond-shaped design on the bottom of anti fatigue mats keeps the mat in place and prevents slippage; the bevel edge reduces the risk of tripping on the mat. The surface material of the kitchen mats is made to deter dust and debris and the waterproof material is easy to clean; simply wipe with a wet cloth, vacuum or sweep to keep clean.\n\nAgainst Kitchen Mat Cushioned Anti Fatigue Rug Standing and Comfort Floor Mats, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Comfort and quality",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lGleag2vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SHSBMRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SHSBMRQ",
     "description": "HappyTrends Kitchen Mats for Floor Cushioned Anti-Fatigue Kitchen Rugs is a low-cost pick that doesn't skip the essentials. The memory foam kitchen floor mats provide extra large areas for standing in laundry room, kitchen, office, farmhouse, in front of sink or any other high-traffic indoor or outdoor space. Nonslip PVC bottom is manufactured so that they do not move around like other mats while a slight texture on the top makes them slip resistant; rug must be placed on dry surface during use.\n\nSet next to Kitchen Mat Cushioned Anti Fatigue Rug Standing and Comfort Floor Mats, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Extra soft",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jqWeIDMUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBXBMJSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBXBMJSC",
     "description": "Ottomanson Heavy Duty Rubber Floor Mat, Non-Slip is a strong alternative worth comparing directly against the top pick. Open surface allows liquids to drain quickly and helps reduce fatigue during long shifts, ideal for industrial kitchens, restaurants, and commercial workstations. Durable rubber construction handles weather, spills, and mess, great for entryways, kitchens, patios, garages, or utility rooms.\n\nKitchen Mat Cushioned Anti Fatigue Rug Standing and Comfort Floor Mats lands in a similar spot overall, but the deciding factor between the two is just hose off and air dry.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Open surface allows liquids to drain quickly and helps reduce fatigue during long shifts",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BfyYVcLdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSK4ZD33?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSK4ZD33",
     "description": "UKISS 9/10\"\" Extra Thick Cushioned Anti Fatigue Kitchen Mat is a strong alternative worth comparing directly against the top pick. X 48\" ergonomic memory foam cushioned anti-fatigue standing desk mat. The ukiss kitchen floor mat is designed with a non-skid bottom and beveled edge to ensure safety, keeping the mat securely in place and preventing tripping, which helps keep your family secure.\n\nAgainst Kitchen Mat Cushioned Anti Fatigue Rug Standing and Comfort Floor Mats, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "9/10\" Extra thick anti-fatigue comfort mat",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wWmyds8iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J89BWL7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J89BWL7",
     "description": "Kitchen Mat 2 PCS Cushioned Anti-Fatigue Floor Mat Standing Mat for Kitchen is a strong alternative worth comparing directly against the top pick. The kitchen mat set contains 2 kitchen mats may be used separately or in combination to meet different needs; the kitchen rugs and mats made of premium PVC and thick foam, are built for long-lasting durability. The standing pad provides extra large surface area for standing in laundry room, kitchen, office, farmhouse, or in front of sink or any other high-traffic indoor or outdoor space.\n\nSet next to Kitchen Mat Cushioned Anti Fatigue Rug Standing and Comfort Floor Mats, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Anti fatigue kitchen mats are ergonomically engineered to provide greater comfort",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51V1BHC9wWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2Y3T5LN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2Y3T5LN",
     "description": "StepRite Kitchen Mats for Floor is a strong alternative worth comparing directly against the top pick. 4 inch thick kitchen mat offers supportive cushioning that eases strain on your feet and joints, allowing you to stand comfortably for longer periods in the kitchen. Our kitchen mats have a stain-resistant texture that makes cleaning simple.\n\nSet next to Kitchen Mat Cushioned Anti Fatigue Rug Standing and Comfort Floor Mats, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Anti-fatigue comfort",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KR8zFYkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMQHRZNP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMQHRZNP",
     "description": "2mm PVC leather surface with a soft-touch texture, paired with a resilient, eco-friendly foam core.\n\nDelivered flat, not rolled, our mat arrives in well suited condition with no unsightly curls or creases, which is the main thing that distinguishes this pick from Kitchen Mat Cushioned Anti Fatigue Rug Standing and Comfort Floor Mats.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Exceptional comfort & support",

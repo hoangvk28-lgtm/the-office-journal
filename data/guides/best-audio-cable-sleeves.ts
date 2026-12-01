@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513hlpTTyTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097R4KG9F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097R4KG9F",
     "description": "Xuniea 96ft Wire Loom Braided Cable 1/2 is our overall pick in this lineup. These cable sleeves are made of pet material, anti stretch and anti friction, fire resistant and flexible, not easy to be affected by cleaning products or others, which can be applied for a long time. The wire sleeving protects and prolongs the life of wires, easy to install and convenient, and the cable protector is insulated, so you can use it with confidence.\n\nAgainst Alex Tech 25ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Quality material",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW86XV6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW86XV6",
     "description": "Alex Tech 25ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nXuniea 96ft Wire Loom Braided Cable 1/2 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/4\"",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the most affordable pick here that still clears the capability floor for this category. Our cord protector keeps cat from chewing cables.\n\nSet next to Xuniea 96ft Wire Loom Braided Cable 1/2, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wVJM1foNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BYC7Q8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BYC7Q8N",
     "description": "6ft Braided Cable Sleeve Expandable Wire Sheathing(Black) is a strong alternative worth comparing directly against the top pick. 6 ft in total, comes with 120 pieces of heat shrink tubings, sufficient quantity and different sizes can meet your different demands. These braided wire loom are flexible, convenient and practical, can protect and prolong the life of wires, easy to install.\n\nAgainst Xuniea 96ft Wire Loom Braided Cable 1/2, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "What you will get",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kTYIOIYBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K1WP871?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K1WP871",
     "description": "Keco 100ft, 1/4 inch PET Braided Expandable Cable Sleeve, Wire Sleeving is a strong alternative worth comparing directly against the top pick. Our braided cable sleeve greatly protects and prolongs the life of wires. Cut wire sleeving with a hot knife to prevent fraying, if a hot knife is not available, make sure to sear the edges with another heat source (for example: use the flame from a lighter).\n\nSet next to Xuniea 96ft Wire Loom Braided Cable 1/2, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/4\"",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM",
     "description": "50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech is a strong alternative worth comparing directly against the top pick. Our cable sleeving protects and prolongs the life of wires. Cut braided sleeving with a hot knife to prevent fraying, if a hot knife is not available, make sure to melt the edges with another heat source (example: close to the flame from a lighter).\n\nXuniea 96ft Wire Loom Braided Cable 1/2 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Black",

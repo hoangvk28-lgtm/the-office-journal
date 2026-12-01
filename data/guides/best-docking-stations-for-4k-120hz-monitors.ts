@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41gtl-pSU5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXVK3G7S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXVK3G7S",
     "description": "The TobenONE DL7400 is the dock for large high-refresh setups: TobenONE lists up to five monitors, including four at 4K 120Hz, through DisplayLink and five HDMI outputs, with a cooling fan.\n\nIt adds 2.5GbE and 45W charging. The 4K 120Hz support is listed for Windows and requires a driver.\n\nIt is the most expensive dock here at the time of writing, 45W charging is modest, and DisplayLink output is less suited to color-critical work and may behave differently on macOS.",
     "specs": [
       "Monitors: up to 5 (DisplayLink)",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41OTlEa81fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD38VQMJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD38VQMJ",
     "description": "This TobenONE runs four 4K monitors at 60Hz, not 120Hz, so it suits productivity over high refresh. It has a 150W power supply, six USB ports, Ethernet and SD readers, and works with Thunderbolt and USB-C laptops across Windows, ChromeOS and macOS.\n\nChoose it if four screens matter more than smooth motion.",
     "specs": [
       "Monitors: 4 x 4K 60Hz (DisplayLink)",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41kwTA+BkXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HLZ4X8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HLZ4X8Q",
     "description": "This unbranded dock is the budget route to high refresh: it lists dual monitors at up to 4K 144Hz over two HDMI and two DisplayPort outputs, with a 150W DC input, Ethernet, 10Gbps USB-C and card readers.\n\nReaching 144Hz on two 4K screens depends heavily on your laptop's USB-C or Thunderbolt bandwidth, so check what your laptop supports.\n\nThe brand is not named in the listing.",
     "specs": [
       "Displays: dual, up to 4K 144Hz (listed)",
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41yf74dFdZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6MTC9LR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6MTC9LR",
     "description": "The AV Access dock solves a different problem: it switches two monitors and your peripherals between two computers, such as a work laptop and a desktop, without replugging. It lists an 8K resolution ceiling, Gigabit Ethernet and EDID emulation to keep displays detected when switching.\n\nThe listing does not state 4K 120Hz support, so check it if refresh rate matters.",
     "specs": [
       "KVM: 2 computers, 2 monitors",
@@ -156,7 +156,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is the native, driverless choice for Macs: Thunderbolt 4 certified, supporting two 4K displays or a single 6K display, with 100W charging, six USB ports, SD and Ethernet.\n\nNative Thunderbolt output avoids DisplayLink's limits on macOS. Whether a given Mac reaches 4K 120Hz depends on the chip; the listing does not state 120Hz.",
     "specs": [
       "Thunderbolt 4 certified, driverless",
@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Gpx+DZnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFS34WRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFS34WRY",
     "description": "The WAVLINK supports two displays at up to 5K or 4K 60Hz, not 120Hz, with two HDMI and two DisplayPort outputs, 130W power delivery, Ethernet, five USB ports and audio.\n\nIt suits high-resolution productivity rather than high refresh.",
     "specs": [
       "Displays: dual 5K/4K 60Hz (DisplayLink)",
@@ -215,7 +215,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime is a well-built 14-port dock with up to 160W output, dual 4K display support, 10Gbps data and a live power display.\n\nThe listing does not state a refresh rate for 4K, so do not assume 120Hz.",
     "specs": [
       "Ports: 14",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41zZDSI+zhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMQVLGX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMQVLGX3",
     "description": "This 13-in-1 KVM dock is the pick for two computers and high refresh: it lists 4K at 60Hz or 120Hz, shares two monitors between two machines, and supplies up to 100W to each connected computer.\n\nIt has an aluminum case, Gigabit Ethernet, and USB-C plus HDMI/DP inputs, for about $160 at the time of writing.\n\nThe brand is not named in the listing, and 120Hz depends on each computer's output.",
     "specs": [
       "KVM: 2 computers, 2 monitors",

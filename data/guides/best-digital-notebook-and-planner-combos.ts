@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "26,593",
     "imageUrl": "https://m.media-amazon.com/images/I/41DUQEUXetL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK",
     "description": "Most proven product in this entire category. On price, it's actually priced above Rocketbook Fusion Hybrid Reusable Planner Notebook, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Full letter size, not compact.",
     "specs": [
       "Letter size",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "23,751",
     "imageUrl": "https://m.media-amazon.com/images/I/41VG6OVaZCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHYZ32M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHYZ32M",
     "description": "Same note-page-plus-planner-template combo in a smaller, bag-friendly footprint, with nearly the same scale of review evidence.\n\nOn the other side, Smaller page reduces room per planning template.",
     "specs": [
       "6 x 8.8 in",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3,200",
     "imageUrl": "https://m.media-amazon.com/images/I/416XcHl7ssL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLPPZZJL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLPPZZJL",
     "description": "An updated combo of note pages and planning templates at the same Executive size, with a smaller review base since it's the newer revision.\n\nSitting just under Rocketbook Fusion Hybrid Reusable Planner Notebook, it costs more than Rocketbook Fusion Hybrid Reusable Planner Notebook. Here's the honest tradeoff: Meaningfully smaller review base than the standard Fusion Hybrid. And here's what it gets you instead: Newest template revision. That's the real difference between the two picks, not just a ranking number.\n\nWorth knowing before you decide: Newest template revision. On the other side, Meaningfully smaller review base than the standard Fusion Hybrid. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "6 x 8.8 in",

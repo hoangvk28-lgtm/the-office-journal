@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311xERUJMoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WCRDHR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WCRDHR3",
     "description": "At 72 inches wide this is one of the larger single shells in this cluster, designed to pair with a return shell for an L-workstation or with both a bridge and desk shell for a full U-workstation configuration. Desktop grommets are built in specifically to organize power and data cables on the worksurface rather than leaving them loose.\n\nThe metal-to-metal fastening system is designed for a precise fit when connecting to other HON components, aimed at long-term durability rather than a quick assembly shortcut. Durable laminate finish is rated to resist scratches, spills, and stains, addressing three separate daily-use concerns.",
     "specs": [
       "72in wide shell, mahogany finish",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316h32X--sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJS6D4WX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJS6D4WX",
     "description": "This belongs to the HON Mod Desk Collection specifically, a distinct line from the Valencia and Shell Series products elsewhere in this cluster, with its own matching aesthetic across desks, returns, and bridges. Desktop grommets are built in to organize power and data cables on the worksurface directly.\n\nIt is designed to expand into a full workstation, adding a return shell for an L-configuration or a bridge and desk shell for a U-configuration, following the same modular logic as HON's other shell products. A durable laminate finish resists scratches, spills, and stains, and the piece is backed by HON's Limited 5-year Warranty, a specific and unusually long warranty term worth noting.",
     "specs": [
       "48in wide HON Mod Collection shell",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TRQ22U7LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09W8TZ5K2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09W8TZ5K2",
     "description": "At 72 inches wide, this shares the same core specifications as its mahogany sibling in the HON shell line, designed to pair with a return shell for an L-workstation or with both a bridge and desk shell for a U-workstation configuration. Desktop grommets are built in specifically to organize power and data cables on the worksurface.\n\nThe metal-to-metal fastening system is designed for a precise fit when connecting to other HON components, aimed at long-term durability. Durable laminate finish, here in a slate teak color rather than mahogany, is rated to resist scratches, spills, and stains, giving a more contemporary color option within the same construction standard.",
     "specs": [
       "72in wide shell, slate teak finish",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3146wogjSTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B006FX3WJM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B006FX3WJM",
     "description": "This is built around knee space specifically, a detail meant for use as a working credenza someone can sit at directly rather than purely a storage piece against the wall. Premium, multi-ply laminate is specifically rated to stand up to scratches, spills, stains, and even boiling liquids, a notably strong claim compared to standard laminate finishes.\n\nOver 90 woodgrain, solid, and patterned surface combinations are available across the line, giving considerably more customization range than most single-finish competitors. This is positioned as a rugged, high-quality option built for organizations seeking maximum performance within its price class rather than a budget filler piece.",
     "specs": [
       "72in x 24in x 29.5in, mahogany finish",

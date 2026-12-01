@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415jQLy+2IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM6SHQTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM6SHQTN",
     "description": "ASUS ROG PG27UCDM 27 Inch 4K 240Hz OLED Gaming Monitor QD-OLED is our overall pick in this lineup. Latest 4th-gen qd-oled technology delivers sharper imagery and crystal-clear text, a longer lifespan over previous-gen oleds.\n\nSet next to ASUS ProArt Display 27\" 4K OLED USB-C Professional Monitor (PA279CDV), QD-OLED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-performance display specifications",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4126vgVujyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3Y8VM5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3Y8VM5Q",
     "description": "ASUS ProArt Display 27\" 4K OLED USB-C Professional Monitor (PA279CDV), QD-OLED is a strong alternative worth comparing directly against the top pick. 1 ms (gtg) response time for smooth rendering. 1000 Nits peak brightness with vesa displayhdr true black 400 for exceptional contrast and color performance.\n\n5, a detail worth checking closely before choosing between this and ASUS ROG PG27UCDM 27 Inch 4K 240Hz OLED Gaming Monitor QD-OLED.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "26.5-Inch 4K uhd (3840 × 2160) qd-oled panel with a 120 Hz",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516efBj3ppL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1K4TH67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1K4TH67",
     "description": "MSI PRO MAX 271UPX12G 27-inch 3840x2160(UHD) QD OLED Monitor, 120Hz, DisplayHDR is a strong alternative worth comparing directly against the top pick. Experience ultra-sharp 3840 x 2160 resolution with advanced qd-oled technology, delivering deeper blacks, vibrant colors, and exceptional contrast for professional-grade productivity and content creation. Smooth 120hz performance with adaptive-sync - enjoy fluid visuals with a 120hz refresh rate and adaptive-sync support, reducing motion blur and screen tearing for a seamless experience across work and entertainment.\n\nSet next to ASUS ROG PG27UCDM 27 Inch 4K 240Hz OLED Gaming Monitor QD-OLED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience ultra-sharp 3840 x 2160 resolution with advanced qd-oled technology",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is the best-value option in this roundup, priced lowest without a real capability gap. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nWeighing this against ASUS ROG PG27UCDM 27 Inch 4K 240Hz OLED Gaming Monitor QD-OLED, immerse yourself in breathtaking 4K visuals with in-plane switching technology ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bRI46Mm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM6RWRQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM6RWRQC",
     "description": "ASUS ROG XG27UCDMG 27 Inch 4K 240Hz Tandem QD-OLED G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 03ms response time for ultra-smooth gameplay. Advanced 4th-generation qd-oled technology: latest qd-oled technology delivers sharper imagery and crystal-clear text, with a longer lifespan over previous-gen oleds.\n\nSet next to ASUS ROG PG27UCDM 27 Inch 4K 240Hz OLED Gaming Monitor QD-OLED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Advanced 4th-generation qd-oled technology: latest qd-oled technology delivers sharper imagery and crystal-clear text",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+EOfwbD1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTZVBX84?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTZVBX84",
     "description": "Msi MAG 272UP QD-OLED X24 27-Inch 4K UHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. 03 ms (gtg) response time for a vesa clearmr 13000 rating; an elite graphene heatsink (fanless) enhances panel durability. 0 helps prevent burn-in, ai supported software (smart crosshair), console modes & game assistance (optix scope); pip/pbb compatible; features a 4-way adjustable stand (vesa 100mm).\n\nSet next to ASUS ROG PG27UCDM 27 Inch 4K 240Hz OLED Gaming Monitor QD-OLED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Msi mag 272up qd-oled x24 gaming monitor combines 10-bit",

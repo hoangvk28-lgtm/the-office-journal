@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GK+AcsDUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS3NHTQK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS3NHTQK",
     "description": "5W per port, a transparent power-sharing disclosure rather than implying each port independently gets the full 30W. Its 2-level cascade support reaches up to 300 meters total distance while maintaining full Gigabit 1000Mbps speed.\n\nCompared to the Davuaz picks below, this one's intelligent power allocation between Port 1 and Port 2 specifically adjusts based on connected device needs, a more sophisticated power management approach at the lowest price in this comparison.\n\nBest for buyers who want intelligent power allocation across two devices at full Gigabit speed and the lowest price.",
     "specs": [
       "30W input, 25.5W max per port, intelligent allocation",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21cVExFNmpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGV1JP7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGV1JP7D",
     "description": "This extender's listing specifically states a switch to enter extension mode, reaching 250 meters at a reduced 10Mbps, versus 100 meters at the standard 100Mbps rate, giving genuine flexibility to trade speed for distance on the same physical unit. Its 1-in-3-out design powers three PoE devices simultaneously from a single 30W input, with IP66 waterproof housing for outdoor use.\n\nCompared to the Tliffpaco pick above, this one's specifically stated 24-hour worry-free guarantee with a hassle-free refund or replacement offers a concrete support commitment at a similarly low price.\n\nBest for buyers who want switchable extended range up to 250m at the same low price as the standard picks.",
     "specs": [
       "30W input, powers 3 devices, switchable extend mode",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Nx7FbyCBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGV2PB4H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGV2PB4H",
     "description": "This extender's listing specifically discloses 30W power input but a total output of up to 24W, an honest 6W gap disclosure rather than implying the full input wattage reaches connected devices, while maintaining full 1000Mbps Gigabit speed across its 1-in-3-out design. Its IP66 waterproof housing extends the network up to 330ft for outdoor installations.\n\nCompared to the 100Mbps Davuaz pick above, this one trades the switchable extended-range mode for full Gigabit speed at all times, a better fit for bandwidth-sensitive devices like modern IP cameras.\n\nBest for buyers who want full Gigabit speed across three devices with honest input-versus-output wattage disclosure.",
     "specs": [
       "30W input, 24W total output (disclosed gap)",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318IrvcWbHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H73SW869?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H73SW869",
     "description": "This extender's listing specifically states a rugged, industrial-grade metal housing where all cable ports are enclosed and protected with waterproof caps, a more robust IP67-rated build than the plastic-housed picks in this comparison. 3af/at output specifically supports high-power devices like wireless access points, base stations, and network cameras.\n\nCompared to the Tliffpaco and Davuaz picks above, this one's daisy-chain support for up to 2 units reaching 600 meters total, combined with metal construction, targets buyers prioritizing build quality and outdoor durability over the lowest possible price.\n\nBest for buyers who want a metal housing with IP67 waterproofing for a single high-power device at extended distance.",
     "specs": [
       "30W IEEE 802.3af/at, metal IP67 housing",

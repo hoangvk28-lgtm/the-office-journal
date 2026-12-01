@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iWrdhcq+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09C8LSYBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09C8LSYBM",
     "description": "Co-designed with input from industry-leading creatives, the active area holds a true 16:9 aspect ratio specifically matching industry-standard displays. Two digital pens with different diameters and button counts ship in the box, both delivering 8192 pressure levels and 5080 LPI resolution.\n\nAt just 8mm thick, this is thinner than many competing tablets, with three nested buttons centrally placed for minimal clutter. 5 hours of charging delivers up to 16 hours of full-time drawing, and the elegant pen-and-accessory case keeps everything organized.",
     "specs": [
       "6.93x3.89in, true 16:9 aspect ratio",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31UuHpmL9VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PRCZX49?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PRCZX49",
     "description": "A 3G initial activation force combined with studio-grade pressure sensitivity delivers a delicate, uniform stroke transition regardless of touch weight. The curved slope design with a 5mm-thin front edge forms a seamless palm rest, reducing tension during long sessions.\n\nTwo battery-free pens ship standard, a 3-Button Pen with eraser and a slimmer Thin Pen, both offering 8192 pressure levels and 5080 LPI resolution. The Quick Keys accessory delivers 40 programmable functions across 5 key sets plus a 4-mode physical dial, with an OLED display showing each key assignment at a glance.",
     "specs": [
       "10.3x5.75in, true 16:9 aspect ratio",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21anMmE2GDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F93ZXXLZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F93ZXXLZ",
     "description": "HP Anyware compatibility is a distinct feature here, letting the tablet map to a remote agent machine for creatives working away from their main workstation. The v2 design adds a sloped palm rest and a sturdy 8mm metal backplate with grooved edges for easy handling.\n\nTwo v2 pens ship included, the 3 Button Pen and Thin Pen, both compatible with Xencelabs pen displays and tablets alike. 0 channel via dedicated dongle delivers a faster, more stable connection than standard Bluetooth, backed by a 3000mAh battery for up to 16 hours of wireless use.",
     "specs": [
       "Medium size, private Bluetooth 5.0 dongle",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Dchs-BVBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVXDN6F1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVXDN6F1",
     "description": "07 billion colors with strong color-space coverage across common standards, reducing the need for display calibration. Super AG Etching technology cuts screen reflections without the sparkle effect some anti-glare coatings introduce.\n\nThe seamless, button-free display keeps wrist movement natural in either landscape or portrait orientation, and a fanless metal backing dissipates heat silently. 67 pounds, single USB-C cable connectivity keeps setup simple, with an included protective case for the display and accessories.",
     "specs": [
       "16in 4K OLED, 1.07 billion colors",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nI+Ynpk9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3FX6KR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3FX6KR8",
     "description": "07 billion colors, and 5 color-gamut coverage as the standalone Pen Display 16 Lite, but bundles in the Quick Keys accessory for deeper shortcut control. The tuned pressure curve ranges from 3g to 500g, adapting to different drawing styles and hand pressures.\n\nQuick Keys adds an OLED screen with 8 buttons across 5 sets for 40 shortcuts per application, plus a 4-mode dial for zoom, rotation, and brush size. Two pens, the 3 Button Pen v2 and Thin Pen v2, ship with built-in erasers, and the whole kit packs into an included protective carrying case for travel.",
     "specs": [
       "16in 4K OLED + Quick Keys bundle",

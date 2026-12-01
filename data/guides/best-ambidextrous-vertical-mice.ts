@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "269 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/310x3mOUwBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00F0Y3IIW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00F0Y3IIW",
     "description": "A specialist ergonomic design from a brand known for adjustable-positioning mice, with a structure that supports use by either hand rather than a fixed curve built for one hand only. Verify current ambidextrous compatibility details directly on the listing before buying, since we can't confirm every configuration detail from the title alone.\n\nAs with any ambidextrous or symmetric design, expect a somewhat less pronounced curve and thumb rest shaping than a true handed-specific mouse offers, since a symmetric shape inherently compromises on optimizing for one hand.\n\n1-star rating than mainstream handed-specific picks.",
     "specs": [
       "Adjustable, symmetric-capable structure",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "3.4 stars from Amazon ratings",
     "reviews": "8 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/310Sf1eVbUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW38N1HQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW38N1HQ",
     "description": "Explicitly labeled as an ambidextrous mouse in its own product title, with a foldable design that also lets you adjust the vertical angle, a distinct approach from the fixed-structure pick above.\n\n4-star average is meaningfully lower than most picks across this site's vertical mouse guides, so weigh the explicit ambidextrous labeling and adjustable angle against that limited, more mixed feedback before buying.\n\nThe standout detail is that foldable design allows angle adjustment.",
     "specs": [
       "Explicitly labeled ambidextrous design",

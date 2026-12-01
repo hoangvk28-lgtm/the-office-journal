@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41dRSelt6aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G19ZF99R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G19ZF99R",
     "description": "A genuine flagship-tier Ryzen 9 8945HS with 32GB DDR5 RAM already included, appropriate for buyers wanting real headroom for demanding 4K multi-track timelines out of the box.\n\n32GB DDR5 RAM already included for demanding multi-track 4K timelines. On price, it's actually priced above GEEKOM IT13 MAX AI Mini PC, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, AMD hardware media engines can lag Intel Quick Sync for some codecs.",
     "specs": [
       "AMD Ryzen 9 8945HS",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41YwrXXqc+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLF4KRYT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLF4KRYT",
     "description": "A genuine flagship-tier Intel Ultra 9 185H with Intel's mature Quick Sync media engine, appropriate for buyers wanting broad hardware codec acceleration across common footage formats.\n\nOn the other side, Verify current reviews as this is a newer listing.",
     "specs": [
       "Intel Ultra 9 185H, 65W envelope",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51U8oEw1c+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G39HV95T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G39HV95T",
     "description": "Explicitly marketed as a workstation-class mini PC, appropriate for buyers wanting purpose-built professional hardware for demanding video editing and color grading work.\n\nOn the other side, Verify current reviews as this is a newer listing.",
     "specs": [
       "Intel Core Ultra processor",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/3126EO7Hc7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHQX488K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHQX488K",
     "description": "A genuine flagship-tier Intel Core i9-14900HX HX-class chip, appropriate for buyers wanting the highest raw core count for CPU-heavy render tasks on a tighter budget.\n\nThe real tradeoff against that pick: HX-class chips draw significantly more power and generate more heat.\n\nOn the other side, Verify RAM configuration meets your specific timeline complexity needs.",
     "specs": [
       "Intel Core i9-14900HX, HX-class",

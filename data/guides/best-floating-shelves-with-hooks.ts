@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wZyWHT3QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N3QWBLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N3QWBLK",
     "description": "Homode Wall Hooks with Shelf is the strongest all-around choice here. Sturdy metal for the frame and durable chipboard wood for shelving, this wall hook rack is quite solid, which is strong enough to hold coats, heavy jackets, backpacks, bags, hats, purses, coffee mugs for long time use. Come with durable screws, anchors and easy-to-understand instruction, pre- drilled holes for mounting brackets, the coat hook shelf can be easily assembled and firmly put in the wall.\n\nAgainst Lwenki Key Holder for Wall, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Matche the aesthetic",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YCAkUQUqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZRT5QPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZRT5QPG",
     "description": "Lwenki Key Holder for Wall is the most affordable pick here that still clears the capability floor for this category. And other items attractively with the lwenki key holder for wall with shelf. Paulownia wood makes the lwenki mail and key holder for wall a warm and inviting focal point of your foyer.\n\nHeld up against Homode Wall Hooks with Shelf, both cover the basics equally well, what actually separates them is for easy 3-step installation.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "And other items attractively with the lwenki key holder for wall with shelf",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dxxrk9zvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077RPN27F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077RPN27F",
     "description": "Ballucci Floating Coat and Hat Wall Shelf Rack is a strong alternative worth comparing directly against the top pick. This wall coat rack with shelf has an integrated shelf for storing personal items and 5 wooden pegs. This color coat hanger wall mount hooks is the well suited size for an entrance, hallway, foyer, closet, mudroom, kitchen, laundry/living room, office and more.\n\n5 Pegs of our wall mounted coat rack are ideal to hang coats, hats or towels as a bathroom shelf, a detail worth checking closely before choosing between this and Homode Wall Hooks with Shelf.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Wall coat rack with shelf has an integrated shelf",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XD2XQxqwS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08XXNV47P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08XXNV47P",
     "description": "9 Inch Length Shelf with Hooks Entryway Coat Rack Wall Mount Wood is the top-tier pick in this comparison. Our ambird wall coat rack is decorated in a stylish retro style, and decorative panels and hooks can decorate your living room, bedroom, etc, making your house look more beautiful and elegant.\n\nAgainst Homode Wall Hooks with Shelf, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Extra space saving shelf for storage solution",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VN3zAJcsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ8ZZPSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ8ZZPSP",
     "description": "Orapoke Two-Tier Wall Shelf with Hooks is a strong alternative worth comparing directly against the top pick. 5 inches deep, along with four hooks on the bottoms, giving you extra space to display and store your belongings. The shelf features a design that combines hooks and shelves.\n\nSet next to Homode Wall Hooks with Shelf, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Extra storage space",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E1v1KN7CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGGHJBQ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGGHJBQ5",
     "description": "Creso hom Floating Shelves for Wall Set of 2 is a strong alternative worth comparing directly against the top pick. 74 \"h, the ledges are 10mm thick high-quality particleboard and metal frame, the structure is stable, ensure stability and durability. This floating shelves well suited to displaying your favorite greenery, trophies, vases, decorations, and photos.\n\nHomode Wall Hooks with Shelf is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "2 Tier floating shelves for wall",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419tDwTzLcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HZM3VHD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HZM3VHD",
     "description": "XAOMLP Entrance Coat Rack, Coat Hooks is a strong alternative worth comparing directly against the top pick. Made of solid wood multi-layer boards, strong and durable, healthy and environmentally friendly, with a smooth surface, it is easy to clean the shelf with a cloth. This decorative retro wooden coat rack is very suitable for organizing any entrance, corridor, hall, bedroom, kitchen, bathroom or closet.\n\n9\" ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "High-quality materials",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ugdOjk2vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNGH47P6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNGH47P6",
     "description": "Xympo Modern Wall-Mounted Coat Rack with Shelf, Heavy-Duty Steel is a strong alternative worth comparing directly against the top pick. This heavy-duty coat rack is made from premium steel and features a powder-coated white finish, offering a sleek, modern minimalist design that seamlessly blends with any entryway or living space. 5 Sturdy hooks for hanging: equipped with 5 metal hooks, this wall-mounted coat rack provides ample space to hang coats, jackets, purses, backpacks, hats, or keys, keeping your home organized and tidy.\n\nSet next to Homode Wall Hooks with Shelf, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Durable steel construction",

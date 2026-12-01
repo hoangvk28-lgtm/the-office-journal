@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515BergNltL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYS81T4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYS81T4",
     "description": "LISEN builds this on a steel body rather than the aluminum alloy most competitors use, with a tension adjustment knob at every joint so you can dial in exactly how much resistance each section holds, rather than one fixed stiffness for the whole arm. A one-touch release clip lets you pull the phone out without wrestling the clamp open.\n\nAgainst the cheaper SAIJI and MAGIPEA picks, the steel body and per-joint tension knobs are the real upgrade here, at the cost of being the priciest pick in this tier by a few dollars.\n\nBest for buyers who want fine-tuned control over exactly how loose or tight each joint holds, rather than a fixed-stiffness arm, and who don't mind paying the top of this budget for it.",
     "specs": [
       "Steel body, bi-directional adjustable base",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+F3sAWSTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P2VK93P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P2VK93P",
     "description": "5mm aluminum alloy tubing, specific dimensions the listing states directly rather than just calling it \"sturdy,\" and backs it with a 12-month replacement policy, longer than the standard return window most budget accessories rely on.\n\n3 inch screen range this listing specifically covers.\n\n3 inch screen size this one is built around.",
     "specs": [
       "8.5mm aluminum alloy arm, 33.46\" reach",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sVYQbspmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079QY6RFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079QY6RFQ",
     "description": "MAGIPEA's base clamp opens to 3 inches, wider than the SAIJI pick's narrower grip range, so it mounts securely on thicker bed frames, headboards, and kitchen counters that a narrower clamp can't reach around. The listing is upfront that the arm is intentionally stiff by design, meant to be bent into shape with both hands rather than flexed one-handed.\n\n3 inch ceiling would exclude.\n\nBest for buyers with a larger phone (up to 7 inches) or a thicker desk or bed frame that needs a wider clamp opening than most competitors offer.",
     "specs": [
       "3-inch wide base clamp opening",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-9l0KA5YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S9JXQP2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S9JXQP2",
     "description": "Lamicall specifically calls out that its arm is designed to prioritize stability over maximum flexibility, an explicit tradeoff most competitors don't name directly, using an aluminum-magnesium alloy core rather than plain aluminum to reduce the sagging that cheaper gooseneck arms develop after a few months of use.\n\n4 inch reach is similar, but the wider 4-7 inch phone compatibility and the aluminum-magnesium alloy core are the two details separating it from the cheaper picks here.\n\nBest for buyers who've had a cheaper gooseneck arm sag over time and specifically want a core material built to resist that failure mode.",
     "specs": [
       "Aluminum-magnesium alloy core, 33.4\" arm",

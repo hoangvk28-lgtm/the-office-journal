@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e7xuQ0nqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D94J56ZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D94J56ZS",
     "description": "This dock's dual 4K 120Hz output specifically uses uncompressed video powered by your laptop's native GPU rather than DisplayLink software compression, delivering higher-fidelity dual-display output than compressed alternatives. Its listing explicitly states it is not compatible with macOS, positioning it specifically for Windows and ChromeOS driverless deployments.\n\n5G Ethernet and support for PXE Boot and Wake-on-LAN are specifically aimed at IT-managed corporate deployments rather than a single home desk setup. Its built-in lock slots and VESA mounting compatibility further support secured, shared workspace environments.\n\nBest for buyers who want uncompressed native 4K 120Hz dual HDMI specifically for Windows or ChromeOS deployments.",
     "specs": [
       "Dual 4K@120Hz native uncompressed video",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VixoVIA+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKJNZRW3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKJNZRW3",
     "description": "This dock's listing is unusually specific about the exact host requirements needed to actually achieve dual 4K 60Hz: your laptop must support USB-C DisplayPort Alt Mode with MST, and dual 4K 60Hz specifically requires a host with higher-end display output capability, transparency that helps avoid a mismatched purchase. Its 10-in-1 port set includes everyday desk essentials like a K-Lock slot for office security.\n\nCompared to the StarTech pick above, this one explicitly recommends against macOS for dual extended displays, stating Mac will be limited to one external monitor regardless of the dock, matching the industry-wide macOS limitation pattern. Its included 110W power adapter, 1m USB-C host cable, and lifetime support from Plugable's North American connectivity team round out a complete package.\n\nBest for buyers who want a complete, well-documented one-cable desk setup for Windows multitasking.",
     "specs": [
       "Dual 4K@60Hz HDMI (host-dependent)",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e9eAIvbjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ",
     "description": "This dock is the lowest-priced dual HDMI option in this comparison by a wide margin, still delivering dual 4K@60Hz HDMI output for Windows systems that support extended dual-screen display. Its listing is specifically explicit that due to macOS limitations, all extended monitors will display the same content rather than extending independently, an important disclosure for Mac buyers.\n\nCompared to the StarTech and Plugable picks above, this one trades IT-management features and premium build for genuine budget accessibility while still covering the core dual-HDMI use case for Windows laptops, ThinkPad, ZenBook, Chromebook, and Surface devices. Its 10Gbps USB An and C ports are specifically noted as data-only, not supporting charging, video, or audio.\n\nBest for buyers who want dual 4K@60Hz HDMI at the lowest price for Windows systems.",
     "specs": [
       "Dual 4K@60Hz HDMI (Windows extended display)",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-6copjx7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFRPBLT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFRPBLT",
     "description": "This dock's listing specifically states MacBook support for dual-display mode through its HDMI and DisplayPort ports, a more Mac-friendly claim than the other three picks in this comparison, which either exclude macOS or limit it to a single or mirrored display. Its innovative upright vertical design with a magnetic base and built-in LCD digital screen showing per-port connection status is a distinct physical form factor among these picks.\n\nCompared to the UGREEN and Plugable picks above, this one's 160W total output charges up to four devices simultaneously through three USB-C ports at 100W max each plus a USB-A port, more total charging capacity than the other dual-HDMI picks. Its screen-lock button is specifically designed to secure sensitive information displayed on the built-in LCD.\n\nBest for buyers who specifically want dual-display support that works with MacBook, not just Windows.",
     "specs": [
       "MacBook dual-display mode via HDMI + DisplayPort",

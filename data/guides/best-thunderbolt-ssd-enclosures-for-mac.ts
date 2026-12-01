@@ -142,7 +142,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31C0c9qFaML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GG9PS1F6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GG9PS1F6",
     "description": "A dual-chip design combining the Intel JHL9480 Thunderbolt controller with a JMicron JMS583 bridge controller, rated up to 7,000MB/s, moving a 6GB file in about one second. Dual-sided aluminum alloy biomimetic fins increase heat dissipation by a claimed 91% versus standard designs.\n\nSupports 2230/2242/2260/2280 SSDs up to 8TB, but not SATA/MSATA drives or SSDs with a pre-installed heatsink. UGREEN notes some thicker SSDs may need a thinner thermal pad substituted in to fit.",
     "specs": [
       "Up to 7,000MB/s, dual-chip JHL9480 + JMS583",
@@ -170,7 +170,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yCHYDUiqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7",
     "description": "Built around the Intel JHL7440 certified chip for true USB4/Thunderbolt 4/3 compatibility with a dual-chip design, plus an integrated cooling fan and precision heat-dissipation holes to prevent thermal throttling under sustained load.\n\nACASIS tested read/write speeds up to 2,805/2,734 MB/s using a Samsung 980 Pro on a MacBook, and it supports 2230/2242/2260/2280 sizes for M1/M2/M3 Mac and PC hosts. Its compact, travel-friendly form factor targets pro users needing a genuine Thunderbolt-certified enclosure, not just a compatible one.",
     "specs": [
       "40Gbps via Intel JHL7440, USB4/TB3/TB4",
@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JHbCBZxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3",
     "description": "Built around the ASM2464PD chip for up to 3600MB/s over USB4/Thunderbolt 3/4 (Thunderbolt 4 cable and device required to hit the full speed), with a double-sided fin design plus a three-dimensional cooling system that UGREEN says delivers several times the heat dissipation of standard enclosures, entirely fanless.\n\nSupports 2230/2242/2260/2280 NVMe SSDs up to 8TB, but not SSDs with a pre-installed heatsink or SATA NGFF/MSATA drives. UGREEN notes some thicker SSDs may need a thinner thermal pad swapped in to fit properly.",
     "specs": [
       "40Gbps via ASM2464PD, USB4/TB3/TB4",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NrjkgBHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS",
     "description": "Rated up to 3,900MB/s over USB4 or 2,700MB/s over Thunderbolt 3/4, with backward compatibility down to USB-C 20/10/5Gbps ports.\n\nUnlike Sabrent's fanless 10Gbps model, this one adds an integrated active cooling fan to sustain performance during large transfers. Optimized for PCIe Gen4 x4 SSDs like Sabrent's own Rocket 4 Plus line, works on both Windows and macOS with no drivers.",
     "specs": [
       "Up to 3,900MB/s USB4 / 2,700MB/s TB3-4",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LWoUFub-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWC16GK6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWC16GK6",
     "description": "Combines the Intel JHL9480 and RTL9210B chipset for PCIe Gen5 SSD support at up to 80Gbps, transferring 100GB in about 15 seconds, which MOKiN says is 6-7x faster than a 10Gbps reader. A unique LCD screen shows real-time temperature status (Normal/Medium/High) and fan speed.\n\nThe active fan starts at 40°C across three speed levels (Low/Medium/High) to prevent thermal throttling. 0, though 80Gbps specifically requires a Thunderbolt 5 port and cable.",
     "specs": [
       "Up to 80Gbps via JHL9480+RTL9210B, PCIe Gen5",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415akCu3nZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF5SV2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF5SV2L",
     "description": "4-or-higher SSD is needed to exceed 3,000MB/s). The smart cooling fan auto-starts at 55°C and stops at 40°C, with a manual override via a 1-second button hold.\n\n0, but ACASIS explicitly states it is NOT compatible with Thunderbolt 3 devices. Ships with the 80Gbps cable, silicone stoppers, an SSD size adapter, and thermal pads.",
     "specs": [
       "Up to 6,000MB/s via JHL9480, USB4 V2.0/80Gbps",

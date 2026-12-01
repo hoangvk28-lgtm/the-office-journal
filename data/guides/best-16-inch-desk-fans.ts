@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YmDBjvYKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000FPANWA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000FPANWA",
     "description": "Comfort Zone Oscillating Table Fan with Adjustable Tilt is our overall pick in this lineup. Experience the well suited airflow with this versatile 3-speed oscillating fan. Experience the refreshing breeze of this quiet table fan that is designed for optimal airflow distribution.\n\nThis small oscillating table fan is engineered with durability and safety in mind, which is the main thing that distinguishes this pick from COMFORT ZONE 16-Inch Oscillating Table Fan, Large 3-Speed Quiet Desk Fan.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Adjustable speed settings",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DlX0xkJsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CST5CXHJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CST5CXHJ",
     "description": "COMFORT ZONE 16-Inch Oscillating Table Fan, Large 3-Speed Quiet Desk Fan is a strong alternative worth comparing directly against the top pick. Designed with a large 16-inch diameter to move significantly more air than standard desk fans. Tailor your cooling with low, medium, and high settings.\n\nThe gap between this and Comfort Zone Oscillating Table Fan with Adjustable Tilt isn't in the essentials, it shows up in direct the airflow exactly where you need it most.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Designed with a large 16-inch diameter to move significantly more air than standard desk fans",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YgM461TML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2B4PQ5T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2B4PQ5T",
     "description": "Shop-Air 16\" Oscillating Table Fan is a strong alternative worth comparing directly against the top pick. 6 m/s airflow at high speed, offering strong, consistent cooling, ideal for large rooms, offices, and dorms. 3 Speed settings for comfort: choose from high (1300 rpm), medium (1200 rpm), or low (1100 rpm) speeds to suit your needs.\n\nOnly 58 DB at low speed and 63 DB at high, which is the main thing that distinguishes this pick from Comfort Zone Oscillating Table Fan with Adjustable Tilt.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "16\" oscillating fan delivers up to 550 CFM and 2.6",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mHhTQP3hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BQDUVMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BQDUVMQ",
     "description": "Lasko Oscillating Table Top Fan is a strong alternative worth comparing directly against the top pick. This small oscillating fan is built with a durable all-metal design, finished with oil-rubbed bronze for a vintage look and feel. Keep your cool where you need it most.\n\nAgainst Comfort Zone Oscillating Table Fan with Adjustable Tilt, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Portable style",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416ytJ5GZAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3N2DKJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3N2DKJT",
     "description": "EZ-CHILL 16\" 3-Speed Oscillating Table Fan for Home is a strong alternative worth comparing directly against the top pick. Designed with a large 16-inch diameter to move more air than standard desk fans. Choose between low, medium, and high airflow settings to effectively customize your ambient environment.\n\nAgainst Comfort Zone Oscillating Table Fan with Adjustable Tilt, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "16-Inch fan head",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BXfLuNRZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYLCD3M3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYLCD3M3",
     "description": "Holmes 12\" Oscillating Table Fan 3-Speed Adjustable 15° Tilt Quiet is a low-cost pick that doesn't skip the essentials. 3 Customized speed settings for your optimal airflow with up to 17ft/sec high-speed velocity and 1,014 CFM. Motorized 75° oscillation offers wide sweeping back and forth movement to cool larger living areas.\n\nComfort Zone Oscillating Table Fan with Adjustable Tilt covers similar ground, though adjustable 15° head tilt to direct airflow where needed most is what tips the choice one way or the other.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "3 Customized speed settings for your optimal airflow",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pOMpeim4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BSHBTV4V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BSHBTV4V",
     "description": "DREO 16 Inch 20dB Quiet Smart Fans for Bedroom is the top-tier pick in this comparison. Packed 9 different speeds and 6 different wind modes (normal, auto, turbo, natural, sleep, custom), Dreo cf714s gives you all the options you need to get cool. Feel the air all around with this oscillating fan.\n\nThe gap between this and Comfort Zone Oscillating Table Fan with Adjustable Tilt isn't in the essentials, it shows up in we are updating this product.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "The fan that does it all",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pEKPxCUhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BSH75KZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BSH75KZ3",
     "description": "DREO Fan for Bedroom is a strong alternative worth comparing directly against the top pick. Dreo's wingboost system combines deep-pitched blades and aerodynamic design to propel air as far as 70 ft, helping your desk fan to circulate strong air throughout your whole room. Pair it with multiple appliances to increase efficiency and reduce your energy bills.\n\nComfort Zone Oscillating Table Fan with Adjustable Tilt is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Dreo's wingboost system combines deep-pitched blades and aerodynamic design",

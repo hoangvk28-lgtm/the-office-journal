@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CJLSbGPzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMJ11PMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMJ11PMX",
     "description": "Tatuo Cord Organizer Box with Lid is our overall pick in this lineup. Includes 2 clear cable storage boxes with lids and 20 silicone wire ties to help organize charging cables, USB cords, earphones, adapters, power cords, and other small accessories. Made of high-quality plastic material, the charging cable storage box is transparent.\n\nAgainst MATEIN Cable Organizer Bag, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "2-Pack cable organizer set",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516QjCyB24L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093GC8LJ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093GC8LJ7",
     "description": "MATEIN Cable Organizer Bag is a strong alternative worth comparing directly against the top pick. With two main separate layers, cable organizer bag keeps electronics accessories well organized. The surface of this electronics organizer travel case is made of advanced & water-resistant PVC material which has a strong waterproof effect providing great protection for your stuff from getting wet.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Double layers & organized",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51L3hGaUIjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMLQNX3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMLQNX3V",
     "description": "Cable Management Box is a strong alternative worth comparing directly against the top pick. Handcrafted with premium synthetic rattan, this cord organizer adds warm texture and visual balance to your space, designed to be left out, not hidden. 1-inch box, while the flat lid doubles as a surface for small decor or essentials.\n\nSet next to Tatuo Cord Organizer Box with Lid, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Original design, u.s",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419ZaUJXNAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQKGZFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQKGZFQ",
     "description": "11 Grid Clear Cable Organizer Box with Switch for Desktop Cord Storage is a strong alternative worth comparing directly against the top pick. Organizer is made of high quality plastic, transparent, strong and dustproof. The cable storage box adopts stackable design, and the storage box has 11 compartments to meet your needs.\n\nAgainst Tatuo Cord Organizer Box with Lid, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Durable cable organizer box",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eWfL9zq5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQTQ6V5J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQTQ6V5J",
     "description": "Keqeeo 7 Case Cable Storage Box with Cable Straps and Label Stickers is the most affordable pick here that still clears the capability floor for this category. Alouxop & keqeeo complete cable organization kit​ includes 7 clear mini cases, 7 reusable cable straps, and 1 label sticker sheet to keep your charging cables, USB wires, and earphones neatly organized and tangle-free. ​ Each cable has its own transparent case, making it easy to find what you need at a glance.\n\nAgainst Tatuo Cord Organizer Box with Lid, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Alouxop & keqeeo complete cable organization kit​ includes 7 clear mini cases",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fShHRUXnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JC55TTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JC55TTL",
     "description": "Naeety 2Pack Cable Management Box, Wooden Style Cord Organizer Cord Hide Box is a strong alternative worth comparing directly against the top pick. Our cord cover floor box set is versatile and suitable for most wires and cables at home or the office. If you’re tired of dealing with cable clutter then our under desk cable management boxes have you covered.\n\nAgainst Tatuo Cord Organizer Box with Lid, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "All in one cable management set",

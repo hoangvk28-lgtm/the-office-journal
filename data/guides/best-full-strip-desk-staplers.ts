@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kFYL6YyFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY7CGZ85?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY7CGZ85",
     "description": "Metal Stapler Heavy Duty is the top pick in this comparison. This heavy-duty metal stapler can staple 50 sheets. The core component of this stapler is made of sturdy metal and is coated with a smooth anti-rust layer.\n\nBy reversing the anvil, you can switch between permanent and temporary stapling, a detail worth checking closely before choosing between this and Metal Stapler Heavy Duty 50 Sheet Capacity with 1750 Staples and Staple Remover.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "50 Sheets capacity",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c-1yiHnCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC5HR7CR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC5HR7CR",
     "description": "Metal Stapler Heavy Duty 50 Sheet Capacity with 1750 Staples and Staple Remover is the top-tier pick in this comparison. Our blue stapler heavy duty with metal structure ensures high quality no-jam stapling and long term use. Package includs a metal stapler, a staple remover, a box of 1,250 standard 1/4\" staples and a box of 500 5/16\" staples.\n\nThe gap between this and Metal Stapler Heavy Duty isn't in the essentials, it shows up in our stapler can hold a full strip of 210 standard staples.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Value package",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zFTU9QpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1",
     "description": "Bostitch Office Stapler is the best-value option in this roundup, priced lowest without a real capability gap. Staple together papers with the bostitch office no-jam premium desktop stapler. No-jam technology for smooth stapling.\n\nHeld up against Metal Stapler Heavy Duty, both cover the basics equally well, what actually separates them is opens for bulletin board tacking.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Staple together papers with the bostitch office no-jam premium desktop stapler",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417wZ1quG7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003VNH8OO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003VNH8OO",
     "description": "Business Source Vertical Desktop Stapler is a strong alternative worth comparing directly against the top pick. Ergonomic stand-up design uses less desk space than conventional desktop staplers. Rotating anvil allows stapling and pinning.\n\nHeld up against Metal Stapler Heavy Duty, both cover the basics equally well, what actually separates them is loads a full strip of standard staples.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Ergonomic stand-up design uses less desk space than conventional desktop staplers",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41f4dxNvlZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX3LM4MS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX3LM4MS",
     "description": "Bostitch Titan Heavy Duty Metal Stapler is a strong alternative worth comparing directly against the top pick. Durable, solid metal contruction stapler for high-quality stapling. Easily staples up to 50 sheets, twice as many pages as standard staples!\n\nAgainst Metal Stapler Heavy Duty, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Heavy-duty performance",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VaBmNUhPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z5NWZZV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z5NWZZV",
     "description": "Bostitch Office Heavy Duty Stapler is a strong alternative worth comparing directly against the top pick. No-jam technology eliminates frustrating staple jams. Opens 180 degrees for tacking or crafting use.\n\nHeld up against Metal Stapler Heavy Duty, both cover the basics equally well, what actually separates them is flat clinch design for flatter and neater paper stacks.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "No-jam technology eliminates frustrating staple jams",

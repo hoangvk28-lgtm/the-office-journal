@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HV1vlmAvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS",
     "description": "Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted is the top pick in this comparison. 1\" Core and 3\" core fit both small tapes and also big roll tapes, our desktop tape dispenser is a handy item that can be placed anywhere. The desktop tape dispenser has a high quality blade to cut of the required length of tape easily and quickly.\n\nAgainst Lichamp Desktop Tape Dispenser Holder with Large 3 inch Core for Masking, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "1\" Core and 3\" core fit both small tapes and also big roll tapes",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31x-TBjXtgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08N6VP51J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08N6VP51J",
     "description": "Lichamp Desktop Tape Dispenser Holder with Large 3 inch Core for Masking is a strong alternative worth comparing directly against the top pick. Lichamp tape dispenser is a handy item that can be placed anywhere. The desktop tape dispenser has a high quality blade to cut off the required length of tape easily and quickly.\n\nSet next to Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Multi-purpose uses",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YsuU5SmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C",
     "description": "Officemate 2-in-1 Heavy Duty Tape Dispenser is the premium option here, positioned above the rest on price. Accommodates standard 2-inch packing tape and 3/4-inch tape rolls. 5 lb base firmly grips the desk, allowing smooth one-hand dispensing without shifting during use.\n\nDesktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Fits multiple tape sizes",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is a low-cost pick that doesn't skip the essentials. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nDesktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted lands in a similar spot overall, but the deciding factor between the two is replaceable core hub holds up to 1 in.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Classic tape dispenser",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gh7ZAWRfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G",
     "description": "Scotch Magic Tape with Scotch Desktop Dispenser is a strong alternative worth comparing directly against the top pick. Rolls of scotch magic tape and tape dispenser mends rips and tears acquired during the holidays securely, permanently and invisibly. Clear tape that gives you a strong, secure and permanent seal using trusted 3m adhesive technology.\n\nDesktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Invisible tape",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eET+FGCTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0030FG560?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0030FG560",
     "description": "Business Source Standard Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. Designed for standard 1/2\" or 3/4\" tape rolls with 1\" core. Made of sturdy, high-impact plastic with a weighted, nonskid base.\n\n3/4\" W x 108' l with 1\" core, which is the main thing that distinguishes this pick from Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Designed for standard 1/2\" or 3/4\" tape rolls with 1\" core",

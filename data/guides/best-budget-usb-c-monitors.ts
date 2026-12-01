@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ye7a0oJkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHZVYNQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHZVYNQ2",
     "description": "A solid IPS panel with a surprisingly high 120Hz refresh rate, proving budget doesn't have to mean a compromised panel type or motion smoothness.\n\nVerify the specific USB-C power delivery wattage still meets your laptop's charging needs before assuming full single-cable operation.\n\nGenuine IPS panel, not a compromised budget panel type.",
     "specs": [
       "24-inch 1080p IPS panel",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tqJnA68CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK46JV64?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK46JV64",
     "description": "A genuine Samsung IPS panel at a compact 22-inch size and accessible price, appropriate for buyers wanting reliable brand quality without a large spend.\n\nA tilt-only stand keeps the design simple and the price low, appropriate for buyers not needing extensive ergonomic adjustability.\n\nThe standout detail is that compact footprint suits smaller desk setups. Balancing that out, tilt-only stand offers less ergonomic adjustability.",
     "specs": [
       "22-inch IPS panel",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/518zREWknqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB8HLNPN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB8HLNPN",
     "description": "A low-cost curved panel with a high 120Hz refresh rate, appropriate for buyers wanting to try a curved format without a premium price commitment.\n\nAt 27 inches, verify the curvature feels meaningful to you and check the power delivery wattage against your laptop's needs.\n\n120Hz refresh rate for smoother motion.",
     "specs": [
       "27-inch curved panel",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jwWmarZtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ3KWC3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ3KWC3P",
     "description": "A gaming-focused budget variant with a fast 1ms response time alongside 120Hz refresh rate, appropriate for buyers wanting responsive gaming performance without a premium price.\n\nThis fast response time reduces motion blur during quick on-screen movement, real value for the price point.\n\n120Hz refresh rate for smooth gaming motion. Both are worth keeping in mind before deciding.",
     "specs": [
       "24-inch 1080p IPS panel",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DSJsc4qKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BXXWT6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BXXWT6K",
     "description": "The most premium pick in this budget guide, still meaningfully more affordable than many QHD alternatives while offering sharper resolution than the 1080p picks above.\n\nBuilt-in speakers add real value at this price point, avoiding the need for separate desk audio equipment.",
     "specs": [
       "27-inch WQHD (2560x1440) panel",

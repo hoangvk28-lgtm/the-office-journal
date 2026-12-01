@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OssqYJ3mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMXLYNLC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMXLYNLC",
     "description": "Four industrial casters give this genuine mobility, rated to a maximum load of 350 lbs even while rolling, a notably high figure for a cabinet with wheels. Two of the four casters include a closing device specifically for stability once the unit is positioned where it needs to be.\n\nBoth file drawers accept three sizes, legal, letter, and A4, with a single lock securing the drawer that holds sensitive papers. Six storage shelves plus four hooks round out the interior, giving space for briefcases, mugs, or umbrellas beyond just document storage, and the desktop is wide enough to run two machines simultaneously.",
     "specs": [
       "4 industrial casters, 350 lb rated load",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aNzos3g0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTTYNWH9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTTYNWH9",
     "description": "A two-tier layout splits storage between a top shelf and an opening middle shelf, giving distinct zones for different item types rather than one uniform space. Two drawers handle the rest, one smaller drawer for odds and ends and a second sized specifically for letter documents, though notably not legal or A4.\n\nA locking cabinet door secures confidential files and personal items separately from the open shelving above. Four rolling casters on the base let it move freely around a home office, and the particle board plus sturdy metal frame construction is built specifically to hold that mobile design together over repeated use.",
     "specs": [
       "2-tier open shelving + 2 drawers",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ticPSaB6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5CQZRMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5CQZRMP",
     "description": "Four industrial casters give this genuine mobility, rated to a maximum load of 350 lbs even while rolling, a notably high figure for a cabinet with wheels. Two of the four casters include a closing device specifically for stability once the unit is positioned where it needs to be.\n\nBoth file drawers accept three sizes, legal, letter, and A4, with a single lock securing the drawer that holds sensitive papers. Six storage shelves plus four hooks round out the interior, giving space for briefcases, mugs, or umbrellas beyond just document storage, and the desktop is wide enough to run two machines simultaneously.",
     "specs": [
       "4 industrial casters, 350 lb rated load",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513mdI-yGzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBLKWH2M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBLKWH2M",
     "description": "A printer- and scanner-ready top pairs with a built-in power strip offering three outlets and two USB ports, enough to charge several devices while equipment sits directly on the desktop. Two-tier open shelves combine with an integrated drawer cabinet below, mixing visible and enclosed storage in one unit.\n\nThe top drawer includes file bars sized specifically for letter-size folders, secured with one lock and two included keys, while the bottom cabinet handles general supplies without a lock. Particleboard and steel construction is built specifically for stability under load, and adjustable footpads correct for uneven flooring while protecting it from scratches.",
     "specs": [
       "2-tier open shelves + drawer cabinet",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lRETxNYRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT8BHGVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT8BHGVP",
     "description": "Both drawers use an updated hanging-rail system built specifically for Legal, Letter, and A4 folders, and unlike some of its siblings in this line, both drawers here include a built-in lock and key rather than securing only one. The fully extendable bottom drawer is worth noting since it reaches items at the very back without the rail binding, a detail that trips up cheaper full-extension designs.\n\nFour open shelves above the drawers, more than the two shelves on similarly sized competitors, keep frequently used supplies and equipment visible and within reach. 5 inch desktop supports two devices running side by side, and anti-tip hardware ships standard with the MDF and metal-frame construction.",
     "specs": [
       "43.5in desktop, 2 lockable drawers",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WLQdYGjPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT8B1DT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT8B1DT5",
     "description": "Both drawers use an updated hanging-rail system built specifically for legal, letter, and A4 folders, and both include a built-in lock and key, unlike some similarly sized cabinets that secure only one drawer. The fully extendable bottom drawer reaches items at the very back without the slide binding, a detail that trips up cheaper full-extension designs.\n\nFour open shelves above the drawers, double the shelf count of similarly sized competitors, keep frequently used supplies and equipment visible and within reach. 5 inch desktop supports two devices running side by side, and anti-tip hardware ships standard with the MDF and metal-frame construction.",
     "specs": [
       "43.5in desktop, 2 lockable drawers",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416ju7+3+6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G12V1S8G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G12V1S8G",
     "description": "Five drawers and a separate storage-shelf door split the interior between concealed drawer storage and open shelf space, giving more organizational range than a plain single-door cabinet. The spacious desktop can hold a printer or scanner directly while the drawers below stay clear for documents.\n\nFour wheels give it mobility around the office, with built-in brakes on the front two casters keeping it steady once positioned. Particle board construction is specifically noted as scratch and water resistant, and the manufacturer states a maximum weight capacity of 100 lbs distributed evenly across the piece.",
     "specs": [
       "5 drawers + storage-shelf door",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414wIge7+sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SLKFYJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SLKFYJW",
     "description": "Five 360-degree swivel wheels, two of them equipped with brakes, give this genuine mobility around an office rather than the fixed placement most file cabinets require, useful if the space doubles as a shared workroom. The dual-door cabinet with adjustable shelves is rated to hold up to 150 lbs total, a real figure worth noting since not every listing in this category documents weight capacity.\n\nFSC-Certified wood construction is also TSCA and Carb certified, addressing indoor air quality standards specifically rather than just general eco-marketing language. The minimalist wood-pattern design is built to blend into a home office, living room, or bedroom without dominating the space.",
     "specs": [
       "5 swivel wheels (2 with brakes)",

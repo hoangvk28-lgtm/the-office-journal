@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41swvHU6SaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZDPKPX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZDPKPX5",
     "description": "MAONO G1 Neo Gaming Audio Mixer Audio Interface with XLR Input & 48V is the top pick in this comparison. Essential kit for streaming setup: maonocaster g1 neo is the essential gear for gamers and up-and-coming streamers diving into the world of gaming streaming. Build in pro-preamp and 48v phantom power to fully unleash the potential of your xlr microphone, allowing you to quickly and easily achieve the high-quality audio typically associated with streaming setups.\n\nIt sits close to Facmogu F998 Live Sound Card Audio Mixer on paper, so the real decision comes down to a specific detail rather than a big capability gap: the voice change feature allows you to bring a whole new dimension to your gaming streams, you can become the female, male, baby, or robot, creating an engaging and entertaining experience for your viewers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Essential kit for streaming setup: maonocaster g1 neo is the",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51W1iilUMgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09JWH7MV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09JWH7MV9",
     "description": "Facmogu F998 Live Sound Card Audio Mixer is a strong alternative worth comparing directly against the top pick. 7 independent volume knob adjustments and 2 fader button adjustments, covering bass, alto, treble, backing track and monitoring, etc, the breathing light can follow the volume to change synchronously. Using digital dsp intelligent processing chip, the audio signal is stable and clear, and intelligent noise reduction has no delay.\n\nSet it next to MAONO G1 Neo Gaming Audio Mixer Audio Interface with XLR Input & 48V and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: integrate audio and sound card mixing equipment into a comprehensive solution.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "7 independent volume knob adjustments and 2 fader button",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rDOJt4ekL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYYWJ45K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYYWJ45K",
     "description": "PUPGSIS Gaming Audio Mixer For Streaming is a strong alternative worth comparing directly against the top pick. This sound card is not compatible with 48v dynamic microphones or USB microphones. All-in-one audio interface for streaming, this mixer works as a complete audio hub for live streaming, podcasting, and gaming.\n\nAgainst MAONO G1 Neo Gaming Audio Mixer Audio Interface with XLR Input & 48V, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: effective noise cancellation, equipped with advanced noise reduction technology, the pupgsis mixer filters out background hum, fan noise, and other unwanted sounds.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This sound card is not compatible with 48v dynamic microphones or",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AwB8pgI2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFPVKNS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFPVKNS2",
     "description": "TAVOSOP DJ Audio Mixer is the most affordable pick here that still clears the capability floor for this price tier. Equipped with an integrated mp3 playing module, supporting a variety of music playing needs and creating an immersive audio experience. Hassle and cable-free audio streaming ability directly to the console unit.\n\nCompared with MAONO G1 Neo Gaming Audio Mixer Audio Interface with XLR Input & 48V, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: universal compatibility： effortlessly connect with a range of devices, including USB, flash reader, and mp3.\n\nThis fits best if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Equipped with an integrated mp3 playing module",

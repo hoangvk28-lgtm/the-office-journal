@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q8pmaKJoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4XP7JMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4XP7JMR",
     "description": "6 Gbps combined with NETGEAR ESIM coverage across 140+ countries purchasable directly through the Nighthawk app with no contracts required. Its support for up to 32 simultaneous devices and up to 10 hours of battery life make it the most capable all-around pick in this comparison.\n\nCompared to the Nighthawk M6 below, this one adds Wi-Fi 7 speed and global ESIM data plan purchasing built directly into the app, a more convenient international travel solution at a higher price.\n\nBest for buyers who travel internationally and want the fastest available speed with app-based ESIM data plan purchasing across 140+ countries.",
     "specs": [
       "Wi-Fi 7, up to 3.6 Gbps, 32 devices",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Ql3fqZ7WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJF7KQ3Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJF7KQ3Q",
     "description": "This router's listing specifically states built-in OpenVPN and WireGuard support compatible with 30+ VPN servers, a feature none of the other cellular-focused picks in this comparison offer. INet's physical ESIM card system simplifies switching between operators and countries.\n\nCompared to the Nighthawk M7 above, this one trades raw speed and device count for VPN customization and OpenWrt-style configuration depth at roughly a third of the price.\n\nBest for buyers who want VPN protection and configuration customization built into their cellular travel router.",
     "specs": [
       "4G LTE, 300Mbps (2.4G) + 433Mbps (5G)",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315cthyj8CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP9SWJRB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP9SWJRB",
     "description": "6Gbps PHY and support for up to 32 devices, matching the M7's device count at a fraction of the price. Its broad carrier compatibility spans AT&T, T-Mobile, and even CDMA carriers like Verizon.\n\nCompared to the Nighthawk M7 above, this one trades Wi-Fi 7 for Wi-Fi 6 and app-based ESIM for a standard Nano SIM slot, at roughly a third of the M7's price while keeping the same 32-device capacity.\n\nBest for buyers who want a touchscreen interface and broad carrier compatibility without paying for Wi-Fi 7 speed.",
     "specs": [
       "Wi-Fi 6, up to 3.6Gbps PHY, 32 devices",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+J-6+p9RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6PM89VT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6PM89VT",
     "description": "This hotspot's listing specifically states 4G LTE Cat 12 with 4-Carrier Aggregation technology delivering 600Mbps theoretical download speeds, a capable spec at the lowest price in this comparison by a wide margin. Its included Speedtalk SIM card and compatibility with Verizon, T-Mobile, AT&T, and several other carriers gets you started without a separate SIM purchase.\n\nCompared to the three pricier picks above, this one supports 16 rather than 32 devices and lacks 5G capability, a real tradeoff for its dramatically lower price for a family or small group's basic connectivity needs.\n\nBest for budget-conscious buyers or families who need reliable 4G connectivity for up to 16 devices without paying for 5G or premium features.",
     "specs": [
       "4G LTE Cat 12, up to 600Mbps",

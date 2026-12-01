@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is our overall pick in this lineup. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nFLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System covers similar ground, though combines a 280°c direct drive extruder with dual-fan cooling and vibration compensation is what tips the choice one way or the other.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One-click automatic printing",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QJrtDu-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161",
     "description": "FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is a strong alternative worth comparing directly against the top pick. Powered by an all-metal corexy frame and 20,000mm/s2 acceleration, adventurer 5m pro reaches speeds up to 600mm/s.\n\nAgainst FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Powered by an all-metal corexy frame",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gMPlDXFiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZZ7C12J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZZ7C12J",
     "description": "ELEGOO Centauri 2 Combo 3D Printer is a strong alternative worth comparing directly against the top pick. Create vibrant multi-color models effortlessly with canvas 4-color printing. Full auto calibration and smart pre-print checks simplify setup, while 22 intelligent sensors monitor every print in real time.\n\nSimplify your entire workflow with the elegoo ecosystem, a detail worth checking closely before choosing between this and FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4-Color printing with canvas",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qiJCkf7GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF87BKPD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF87BKPD",
     "description": "QIDI MAX4 Combo 3D Printer is the priciest pick in this lineup. The max4 series does not come with the polar cooler.\n\nAgainst FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Qidi max4 combo has a 390×390×340mm printing area",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-I7mYKWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B",
     "description": "FLASHFORGE AD5X Multi-Color 3D Printer is a strong alternative worth comparing directly against the top pick. Bring your creations to life with vibrant, multi-color prints. Enjoy smooth, uninterrupted prints with the advanced 1-click auto leveling feature that automatically calibrates your print bed for optimal results every time.\n\nFLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vivid multi-color printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xbPAz2wFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V",
     "description": "Creality K2 Combo (A) 3D Printer is a strong alternative worth comparing directly against the top pick. Multicolor 3D printing: 4 × cfs for up to 16 colors. Silent mode for a quieter printing experience.\n\nFLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling lands in a similar spot overall, but the deciding factor between the two is pre-assembled for plug and play.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Multicolor 3D printing",

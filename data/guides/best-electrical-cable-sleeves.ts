@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW5H57B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW5H57B",
     "description": "Alex Tech 10ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the strongest all-around choice here. Our cord protector keeps cat from chewing cables.\n\nAlex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/4\"",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC",
     "description": "Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nAlex Tech 10ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/2\"",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM",
     "description": "50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech is a strong alternative worth comparing directly against the top pick. Our cable sleeving protects and prolongs the life of wires. Cut braided sleeving with a hot knife to prevent fraying, if a hot knife is not available, make sure to melt the edges with another heat source (example: close to the flame from a lighter).\n\nAgainst Alex Tech 10ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Black",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51muyWNVUfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3NNLKZM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3NNLKZM",
     "description": "Wire Loom 1/4\", 3/8\", 1/2\", 3/4 Inch x 30 FT, Split Wire Loom Tubing Wire is the premium option here, positioned above the rest on price. 1/4\", 3/8\", 1/2\", 3/4 Inch x 30 ft, black. Our wire loom is made of high quality polyethylene.\n\nWeighing this against Alex Tech 10ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, the electrical conduit temperature range -40f to 200f ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/4\", 3/8\", 1/2\", 3/4 Inch x 30 ft, black",

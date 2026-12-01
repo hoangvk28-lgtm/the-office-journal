@@ -172,7 +172,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 16,442 Amazon ratings",
     "reviews": "16,442 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EOcD4mKhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083JKSSR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083JKSSR5",
     "description": "Independent per-outlet control across 3 outlets, not just a whole-strip toggle, a real capability advantage over budget smart strips. Works with Alexa and Google Home without a separate hub required.\n\nIndependent per-outlet control, not whole-strip only. On price, it comes in below Tapo Smart Wi-Fi Power Strip, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No Matter compatibility confirmed.",
     "specs": [
       "3 individually controlled smart outlets, 2 USB ports",
@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 283 Amazon ratings",
     "reviews": "283 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41R2pqpQJxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5LNYTR7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5LNYTR7",
     "description": "Matter compatibility future-proofs this pick across Apple Home, Google Home, Alexa, and more, rather than locking you into a single proprietary app ecosystem. 6 individually controlled outlets plus energy monitoring.\n\nOn the other side, Cloud dependency risk still applies for remote features.",
     "specs": [
       "6 individually controlled outlets, 3 USB ports",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 631 Amazon ratings",
     "reviews": "631 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31XSIHgsrBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C453CLSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C453CLSY",
     "description": "6 individually controlled outlets plus 3 USB ports including a USB-C, independent per-outlet control from an established brand. Works with Alexa specifically, verify this fits your smart home ecosystem before buying.\n\nOn the other side, Higher price relative to its review count.",
     "specs": [
       "6 individually controlled outlets, 3 USB ports (incl. 1 USB-C)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 621 Amazon ratings",
     "reviews": "621 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pcjVZGZoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYGSFFFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYGSFFFW",
     "description": "Works with Apple HomeKit, Alexa, and Google Home simultaneously, broader compatibility than single-ecosystem smart strips. 3 individual smart outlets plus a smart night light feature.\n\nOn the other side, No Matter compatibility explicitly confirmed.",
     "specs": [
       "3 individual smart outlets, 1 USB-C, 2 USB-A",
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,864 Amazon ratings",
     "reviews": "1,864 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41YbTChnPVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5G6MDQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5G6MDQ6",
     "description": "A useful mix of 4 smart-controlled outlets and 4 always-on outlets, appropriate if you want smart control for lamps or accessories while keeping a router or NAS always powered without accidental app-triggered shutoff.\n\nOn the other side, No Matter compatibility confirmed.",
     "specs": [
       "4 smart outlets, 4 always-on outlets",

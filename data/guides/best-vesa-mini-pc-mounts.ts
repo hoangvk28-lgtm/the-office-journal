@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nWvL8pqlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG",
     "description": "55 inches deep, covering most NUC-style and Mac mini form factors. It is rated for 11 pounds of device weight alone, or 18 pounds combined if the same VESA point also carries a monitor.\n\nPublishes both a device-only and a combined weight rating. On price, it's actually priced above VIVO Behind Monitor Mini PC VESA Mount for Dell OptiPlex Micro, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Side power button requirement excludes some NUC models.",
     "specs": [
       "VESA 75x75 and 100x100mm compatible",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eo1z7YlBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKWP592F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKWP592F",
     "description": "Built specifically for Dell OptiPlex Micro form factor computers, this mount installs between a monitor stand's VESA plate (100x100mm) and the screen itself, or to the back of a freestanding monitor using either the 75x75 or 100x100mm pattern. Because it targets one chassis shape exactly, it holds the OptiPlex more rigidly than a generic width-adjustable bracket would.\n\nOn the other side, Behind-monitor mode uses the monitor's own VESA holes, so it competes with a monitor arm for that same point.",
     "specs": [
       "Purpose-built for Dell OptiPlex Micro",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41TsuHcXczL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KB4YWQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KB4YWQS",
     "description": "This is a VESA extension plate for Intel NUC, not a complete standalone mount, and the listing is explicit about that distinction. It supports 75x75mm and 100x100mm VESA patterns and lets you attach your NUC to a monitor arm or wall mount, but only once combined with the mounting bracket that already came in the box with your NUC.\n\nOn the other side, No weight rating published separately from the NUC bracket it pairs with.",
     "specs": [
       "VESA extension plate only, not a full mount kit",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41PIBhYD0hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB2CPVRC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB2CPVRC",
     "description": "This mount is built specifically for Lenovo ThinkCentre Tiny desktops across a long list of named models, and the listing warns explicitly that unlisted models are not supported. VESA mounting uses the standard 75x75 or 100x100mm hole pattern to attach directly to the back of a monitor.\n\nThe real tradeoff against that pick: Only fits listed Lenovo ThinkCentre Tiny models.\n\nOn the other side, No stated weight capacity in the listing.",
     "specs": [
       "Purpose-built for named Lenovo ThinkCentre Tiny models",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41X2PrniDzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9SVTQHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9SVTQHG",
     "description": "This mount targets a long list of named Dell OptiPlex Micro Form Factor models, explicitly excluding OptiPlex tower, small form factor, and Wyse models. It uses the standard 75x75 or 100x100mm VESA pattern to attach behind a monitor, in addition to wall and under-desk mounting options.\n\nOn the other side, No stated weight capacity.",
     "specs": [
       "Purpose-built for named Dell OptiPlex Micro models",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4122QnwgXPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXDVS61F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXDVS61F",
     "description": "8 inches and lists a wide range of compatible Mini PC brands by name, including HP, Dell, Lenovo, NUC, and several newer mini gaming PC models. It supports up to 12 pounds and can mount under the desk, behind the monitor, on a wall, or clamped to a stand pole.\n\nOn the other side, No published combined weight rating for VESA piggyback setups.",
     "specs": [
       "Metal, open-frame construction",
@@ -376,7 +376,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/419hWbxp-bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q",
     "description": "1 centimeters of width and supports both the 75x75 and 100x100mm VESA patterns, rated for up to 5 kilograms, or about 11 pounds. A powder coated, rust-resistant finish and a 3-year manufacturer warranty back the build quality claim.\n\nThe real tradeoff against that pick: 11 lb capacity is average, not class-leading.\n\nOn the other side, No combined weight rating stated for monitor piggyback setups.",
     "specs": [
       "Solid steel, powder coated finish",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41d9ePK-7vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V",
     "description": "8 inches and supports up to 12 pounds, with VESA mounting via a monitor arm alongside wall and under-desk options. A built-in cable management channel and small pen holder are aimed squarely at buyers who want the VESA mount to also tidy up the desk around it.\n\nOn the other side, VESA pattern support not explicitly split out for 75x75 vs 100x100 in the listing.",
     "specs": [
       "Metal construction",

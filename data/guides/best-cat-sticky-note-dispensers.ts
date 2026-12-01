@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31C-BPaAYEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1YHSXW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1YHSXW",
     "description": "3M Post-it Sticky Notes Cat Dispenser is our overall pick in this lineup. (First in japan) heals just by looking at it. With its presence and talking design, it makes a great gift.\n\nThe gap between this and Chapman & Grand Kitty Cat Tape Dispenser (White/Turquoise) isn't in the essentials, it shows up in pop-up type for easy one-handed access you can use it all the way to the last piece.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "(First in japan) heals just by looking",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Z6fn6GlIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08D3668VQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08D3668VQ",
     "description": "Chapman & Grand Kitty Cat Tape Dispenser (White/Turquoise) is the top-tier pick in this comparison. Cute kitty cat shaped tape dispenser for all your taping needs (patented). Fun and adorable addition to your workspace or desk.\n\nThe gap between this and 3M Post-it Sticky Notes Cat Dispenser isn't in the essentials, it shows up in fits 1 inch core tape rolls up to 1,300 inches long (tape not included).\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Cute kitty cat shaped tape dispenser for all your taping needs (patented)",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21znFH88tNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9VYV8KV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9VYV8KV",
     "description": "Post-it Note Dispenser is a strong alternative worth comparing directly against the top pick. This post-it sticky note dispenser with an owl design comes with one pad 3 in x 3 in 45 sheets of post-it super sticky notes. Refilling your dispenser is a breeze with post-it pop-up notes, designed to pop up one at a time for quick and easy access.\n\nSet next to 3M Post-it Sticky Notes Cat Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Cute owl pop up sticky note dispenser",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aS1cc8CIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNJCZST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNJCZST",
     "description": "3x3 Inch Scalloped Acrylic Sticky Note Holder is a strong alternative worth comparing directly against the top pick. The contour of the post-it note box features a rounded corner design, ensuring that your hands and other items won't get scratched. 7 inches, which can accommodate all standard-sized 3x3 inch sticky notes, notebooks, and mini self-adhesive sticky notes.\n\n3M Post-it Sticky Notes Cat Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Scratch-resistant rounded corner design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k0k90ZmjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H7NJQC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H7NJQC2",
     "description": "Pen Pop Up Sticky Note Dispenser is the best-value option in this roundup, priced lowest without a real capability gap. This pop-up sticky note dispenser is made of quality acrylic material, polished with smooth surfaces and without pointed corners and edges. When you need to jot down important information and ideas, the sticky note holder will make your life much easier by popping up note pads for quick access.\n\nSet next to 3M Post-it Sticky Notes Cat Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Pop-up sticky note dispenser is made of quality acrylic material",

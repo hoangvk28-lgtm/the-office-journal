@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-7y0ZsDlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001LNBYUK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001LNBYUK",
     "description": "6\" Metal Label Protection Tape Dispenser is the strongest all-around choice here. Dispenser accommodates standard size rolls of label protection tape or pouch tape.\n\nSet next to Excell Label Protection and Pouch Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Label protection tape dispenser",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HSlbZxUtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C44DQP76?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C44DQP76",
     "description": "Excell Label Protection and Pouch Tape Dispenser is a strong alternative worth comparing directly against the top pick. Dispenses clear label protection tape and packing list pouch tape used in shipping rooms, mailrooms, and warehouses. Accepts tape rolls up to 6 inches wide on a 3-inch (77 mm) diameter core.\n\nMetal body with a weighted base for stability during repeated use, which is the main thing that distinguishes this pick from 6\" Metal Label Protection Tape Dispenser.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Dispenses clear label protection tape and packing list pouch tape used in shipping rooms",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411O+-ms-oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000ZJMNDI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000ZJMNDI",
     "description": "BOX USA 6\" Plastic Label Protection Tape Dispenser is a strong alternative worth comparing directly against the top pick.\n\n6\" Metal Label Protection Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Is made from plastic",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41URppk3y6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B072R6JPV5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B072R6JPV5",
     "description": "Excell ET-600 Excell ET-LPD Table Top Label Protection Tape Dispenser: 6\" wide is a strong alternative worth comparing directly against the top pick. Excell et-lpd table top label protection tape dispensers are used to dispense label protection tape on a 3-inch diameter core, with a maximum roll width of either 4-inches (et-400) or 6-inches (et-600). The excell et-lpd dispensers are designed to work with the weight of the label protection tape roll.\n\n6\" Metal Label Protection Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Excell et-lpd table top label protection tape dispensers",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KvBwpR5OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001DD3HOO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001DD3HOO",
     "description": "3M Mainline Dispenser P56 is a strong alternative worth comparing directly against the top pick. Versatile and able to dispense tape up to sixinches wide and with a 67/8\" maximum diameter. Base ensures a stable dispensing platform.\n\nHeld up against 6\" Metal Label Protection Tape Dispenser, both cover the basics equally well, what actually separates them is constructed from a durable, highimpact plastic for years of heavy duty use.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Versatile and able to dispense tape up to sixinches wide and with a 67/8\" maximum diameter",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wIdQ5FIyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FU9SZTY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FU9SZTY",
     "description": "Uline H-150 2-Inch Hand-Held Industrial Side Loading Tape Dispenser is a strong alternative worth comparing directly against the top pick. The side and is very easy to use.\n\nWeighing this against 6\" Metal Label Protection Tape Dispenser, adjustable brake to control tension ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Product type",

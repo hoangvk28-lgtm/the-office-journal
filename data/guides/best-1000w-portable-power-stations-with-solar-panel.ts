@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Li2jDBgqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2L1G66J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2L1G66J",
     "description": "This pairs the same 1500W AC, 3000W surge Explorer 1000 v2 station with a genuine bundled 200W solar panel, a real value versus buying separately, plus 5 years of coverage instead of the standard warranty. 8 lbs with a foldable handle, it stays liftable for camping trips.\n\nWith the bundled 200W panel specifically, charging to 80% takes about 6 hours, or a full charge via a 600W Alternator Charger (sold separately) takes 3 hours. The LFP battery retains over 70% capacity after 4000 cycles for a documented decade-plus lifespan, and note the station and panel ship separately per the listing.",
     "specs": [
       "1070Wh, 1500W, includes 200W solar panel",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p88ty0hpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5P5MRQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5P5MRQG",
     "description": "This EB1000 bundles a genuine 200W solar panel with the 999Wh, 1000W (2000W surge) station, supporting up to 10 simultaneous devices via dual AC sockets, USB QC, USB-C PD, DC ports, a car lighter port, and wireless charging. The included panel uses an MC-4 to 4-in-1 cable with XT60, Anderson, DC79*09mm, and aviation connectors for wide compatibility with many solar generators, not just this unit.\n\nWith a compatible controller and alligator clips (both sold separately), the panel can also charge 12V batteries including RV, car, boat, LFP, lithium, and AGM types. Three recharge paths (wall outlet 7-8hrs, car charger 9-10hrs, solar 6-8hrs) give real flexibility, and IP65 water resistance with PET-coated, 840D Oxford fabric backing handles genuine outdoor durability. Note the panel and station ship separately.",
     "specs": [
       "999Wh, 1000W, includes 200W solar panel",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VZC9+pmNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCNYQX4K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCNYQX4K",
     "description": "This kit bundles a 100W solar panel with the 512Wh LiFePO4 station, real value for buyers who'd otherwise pay separately for both.\n\nNine devices connect via dual AC outlets (1000W surge), dual USB-C (PD100W/36W), dual DC5521, and a car cigarette outlet. A 10ms UPS delivers backup power when the grid fails, protecting desktop PCs and file servers from data loss, and the LiFePO4 battery documents 3000 cycles over a 10-year lifespan at just 13 lbs for easy transportation.",
     "specs": [
       "512Wh, 500W, includes 100W solar panel",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YqKafRkwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVJKMV8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVJKMV8J",
     "description": "1000W continuous output and 1024Wh capacity documents running lights, routers, and mini fridges for 2-3 days during outages, or charging an iPhone 28 times and running a laptop 8 hours. Two 110V AC outlets, a 60W PD USB-C port (documented to charge a laptop 50% in 30 minutes), and two USB-A ports cover five devices at once.\n\nThe listing specifically notes Starlink compatibility with low-interference stable power, a genuine niche use case most competitors don't call out. 73 lbs with a non-slip handle, it comes in three color options.",
     "specs": [
       "1024Wh, 1000W output, 27.73 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51C0w6nNhIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H74W9YMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H74W9YMD",
     "description": "1000W of power from a 1024Wh capacity documents powering up to 99% of common household and outdoor devices, charging smartphones up to 28 times or drones around 10 times. Pairing with an optional 200W portable solar panel (23% conversion, IP65 waterproof) reaches full charge in 6-8 sunny hours for genuine off-grid use.\n\nA car-grade LiFePO4 battery endures 1000+ charge-discharge cycles while retaining 80% capacity, backed by six-layer comprehensive safety protection rated for -10C to 40C use. Five fast-charging ports include dual AC outlets and a 60W PD USB-C that charges a laptop to 50% in just 30 minutes, and at 18 lbs with a non-slip handle, it comes in three distinct color options matched to different use cases.",
     "specs": [
       "1024Wh, 1000W, 18 lbs",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W9wae+RPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W",
     "description": "1000W pure sine wave output (2000W surge) supports up to ten simultaneous devices across AC, USB QC, USB-C PD, DC, and wireless charging ports. The battery management system stops charging automatically when full and applies the same overcurrent protection to solar input, guarding against fried circuits on both ends.\n\nBuilt-in MPPT specifically extracts maximum power from variable solar input, and dual silent cooling fans keep the unit from overheating during extended use. Three recharge paths (AC, solar, car) give genuine flexibility, and GRECELL includes a cable storage bag alongside all three charging cable types in the box.",
     "specs": [
       "999Wh, 1000W (2000W surge)",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+D1tNXreL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F",
     "description": "8 lbs with a foldable handle it stays liftable for camping trips.\n\nThe LFP battery retains over 70% capacity after 4000 cycles, a documented decade-plus lifespan. Three pure sine wave AC ports, two USB-C, one USB-A, and a DC car port cover most devices at once, and the app's 30dB quiet overnight mode is a genuine option for light sleepers.",
     "specs": [
       "1070Wh, 1500W AC, 3000W surge",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kdaoQl9LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR",
     "description": "1000W continuous power (2000W peak) through pure sine wave AC outlets safely powers laptops, CPAP devices, mini-fridges, and rice cookers. Ten devices connect simultaneously across dual AC outlets, USB-C PD 60W, three USB-A QC ports, a wireless pad, a car port, and dual DC outputs, with individual switches controlling each module independently.\n\nTriple MPPT charging technology accepts AC wall power, 800W MPPT solar panels, or a 12V car port, with pass-through charging enabling simultaneous charge and discharge. The automotive-grade battery is rated for over 2000 charge cycles, and at 17 pounds with an ergonomic handle, it's built for one-handed transport with a 24-month warranty backing it.",
     "specs": [
       "999Wh, 1000W (2000W peak), 17 lbs",

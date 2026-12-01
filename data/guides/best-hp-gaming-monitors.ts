@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MVtZhsPTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPL6GRCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPL6GRCZ",
     "description": "HP 324pf 24\" Class Full HD LCD Monitor is the strongest all-around choice here.\n\nAgainst HP OMEN 27 inch QHD 280Hz Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Number of screens",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kmYgGTtfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8JDNC7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8JDNC7",
     "description": "HP OMEN 27 inch QHD 280Hz Gaming Monitor is the premium option here, positioned above the rest on price. 7 million pixels; 2560 x 1440 qhd resolution transforms all your content for a remarkable entertainment experience on this 27\" diagonal monitor. When every moment counts, a lightning-fast 280hz refresh rate practically removes all artifacting and motion blurring for gameplay that's incredibly crisp and responsive.\n\nAgainst HP 324pf 24\" Class Full HD LCD Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Get lost in the captivating definition and sharp details of 3.7 million",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LZ0wAwGeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB9Q5G3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB9Q5G3R",
     "description": "Samsung 27\" Essential S3 (S36GD) Series FHD 1800R Curved Computer Monitor is a strong alternative worth comparing directly against the top pick. An immersive viewing experience with a curved monitor that wraps more closely around your field of vision; it creates a wider view, enhancing depth perception and minimizing peripheral distraction. Stay in the action when playing games, watching videos, or working on creative projects; the 100hz refresh rate reduces lag and motion blur so you don't miss a thing in fast-paced moments1.\n\nAgainst HP 324pf 24\" Class Full HD LCD Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Curved for enhanced engagement",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411ta9A3X0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2N7WP16?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2N7WP16",
     "description": "HP OMEN 27 inch QHD 180Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. 7 million pixels; 2560 x 1440 quad HD resolution transforms all your content for a remarkable entertainment experience on this 27 inch diagonal monitor. For crisp action and responsive gameplay, this fast refresh rate practically removes all artifacting and motion blurring.\n\nAgainst HP 324pf 24\" Class Full HD LCD Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For crisp action and responsive gameplay",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GaTBegujL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1716NR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1716NR3",
     "description": "8\" FHD 165Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. Made to impress in and out of game, the new omen look blends sophistication and fun to elevate what a gaming setup can look like. This display boasts a fast 165hz refresh rate and 1ms gtg response time with overdrive to cut motion blur, so every pixel keeps up with you.\n\nAgainst HP 324pf 24\" Class Full HD LCD Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Made to impress in and out of game",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41epGzH7RnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKFLQ9SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKFLQ9SW",
     "description": "Dell 24 240Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5ms response time provide crisp visuals and fluid movement with less input lag. Freesync premium and HDMI vrr eliminate tearing for smooth, responsive PC and console gameplay.\n\n5ms response with excellent color accuracy across wide ips viewing angles.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Smooth motion",

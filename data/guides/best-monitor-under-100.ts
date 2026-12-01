@@ -45,7 +45,7 @@ export const products: BudgetMonitor[] = [
     brightnessNits: 250,
     speakers: false,
     imageUrl: `${BASE}/philips-221v8lb-budget-monitor.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B0CVM2GJCN?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CVM2GJCN",
     whyItWorks:
       "5 inches saves real space on a tight desk; LowBlue Mode and flicker-free backlight for multi-hour study sessions; FreeSync compatible.",
     tradeoffs: [
@@ -83,7 +83,7 @@ export const products: BudgetMonitor[] = [
     brightnessNits: 250,
     speakers: false,
     imageUrl: `${BASE}/lg-24mr400-b-budget-monitor.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B0CQ9P5TN2?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CQ9P5TN2",
     whyItWorks:
       "LG IPS panels are the benchmark for color accuracy at every price tier; the 24MR400-B delivers 99% SRGB at under $100, matching what photo editors use for color-accurate work; AMD FreeSync eliminates screen tearing during gaming and works with Intel integrated graphics; Reader Mode shifts color temperature for extended reading sessions; OnScreen Control software lets you adjust brightness and Picture Mode from the desktop without navigating OSD buttons; dual input with HDMI plus D-Sub.",
     tradeoffs: [
@@ -122,7 +122,7 @@ export const products: BudgetMonitor[] = [
     brightnessNits: 300,
     speakers: true,
     imageUrl: `${BASE}/sceptre-c248w-1920rn-budget-monitor.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B07KXSR99Y?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B07KXSR99Y",
     whyItWorks:
       "VA panel delivers 3000:1 contrast ratio vs IPS's 1000:1; at three times the contrast blacks are deep, white backgrounds are bright, and the difference is immediately visible on dark content and movies; 1500R curvature wraps the screen around peripheral vision for single-monitor gaming and video watching; 300 nits is the highest brightness in the guide; two HDMI ports allow connecting two sources without swapping cables; built-in 2x2W speakers handle casual audio without a separate purchase.",
     tradeoffs: [
@@ -161,7 +161,7 @@ export const products: BudgetMonitor[] = [
     brightnessNits: 300,
     speakers: false,
     imageUrl: `${BASE}/sansui-es-g24f4-budget-monitor.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B0CGD9R7PT?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CGD9R7PT",
     whyItWorks:
       "4 supports the full 180Hz signal (some HDMI connections cap at 144Hz, always use DisplayPort for max refresh); HDMI cable included in box; for competitive gaming this spec sheet was $150 to $200 a year ago.",
     tradeoffs: [
@@ -198,7 +198,7 @@ export const products: BudgetMonitor[] = [
     brightnessNits: 300,
     speakers: false,
     imageUrl: `${BASE}/ktc-h24t27-budget-monitor.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B0D4P8XBD3?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0D4P8XBD3",
     whyItWorks:
       "4; verify the current price is at or below $100 before purchasing as it fluctuates.",
     tradeoffs: [
@@ -237,7 +237,7 @@ export const products: BudgetMonitor[] = [
     brightnessNits: 250,
     speakers: false,
     imageUrl: `${BASE}/aoc-24b2xh-budget-monitor.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B07WVN1N8C?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B07WVN1N8C",
     whyItWorks:
       "3-sided ultra-slim frame creates a near-borderless appearance on three sides; placed next to a second monitor or at the edge of a desk it takes up minimal visual space; AOC is one of the most recognized budget monitor brands in the US with build quality and support above no-name alternatives; IPS color accuracy with LowBlue Mode and flicker-free for extended study sessions; VESA 100x100mm; standard HDMI plus VGA connectivity.",
     tradeoffs: [
@@ -276,7 +276,7 @@ export const products: BudgetMonitor[] = [
     brightnessNits: 250,
     speakers: true,
     imageUrl: `${BASE}/sceptre-e248w-19203r-budget-monitor.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B0773ZY26F?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0773ZY26F",
     whyItWorks:
       "Built-in 2x2W speakers eliminate the need for a separate speaker purchase in a dorm room where desk space is limited; most monitors under $100 either have no speakers or speakers too underpowered to be useful; the E248W speakers are functional for YouTube, online classes, and casual listening; two HDMI ports allow connecting laptop and gaming console simultaneously without a KVM switch; 99% SRGB on IPS; clean flat design with matte anti-glare finish.",
     tradeoffs: [

@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GCHrNK7UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFHZCZW8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFHZCZW8",
     "description": "Alienware 27 Gaming Monitor AW2726DL is the strongest all-around choice here. Alienware 27 gaming monitor aw2726dl, wqhd ips panel, 280hz, 1ms.\n\nAgainst Alienware 34 240Hz QD-OLED Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Alienware 27 gaming monitor aw2726dl"
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ntQSLkfRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N",
     "description": "Alienware 34 240Hz QD-OLED Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Our expansive 34\" qd-oled monitor delivers seamless speed, and super smooth motion with intuitive function and connectivity. Evolve your field of view with wqhd and an 1800r curve, combined with qd-oled's color range and clarity that easily immerses you in any world.\n\nAlienware 27 Gaming Monitor AW2726DL is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ultrawide immersion for elite gameplay",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mFvZavemL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP9MBSXW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP9MBSXW",
     "description": "Alienware 24 Gaming Monitor AW2525HM is a low-cost pick that doesn't skip the essentials. Games feel effortlessly smooth with adaptive sync technologies like nvidia g-sync compatible, amd freesync premium and vesa adaptivesync. 5Ms* grey to grey response meets a 320hz refresh rate to make high-speed objects look crisp and clear.\n\nSee game details as intended with 99% srgb color coverage, which is the main thing that distinguishes this pick from Alienware 27 Gaming Monitor AW2726DL.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Legendary performance",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418QDdjRgoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HF1QZ9F8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HF1QZ9F8",
     "description": "Alienware 34 Gaming Monitor AW3426DWM is a strong alternative worth comparing directly against the top pick. Alienware 34 gaming monitor aw3426dwm, wqhd va panel, 240hz, 1ms.\n\nAgainst Alienware 27 Gaming Monitor AW2726DL, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Alienware 34 gaming monitor aw3426dwm"
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Y7My-qOaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZSGWLD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZSGWLD5",
     "description": "Alienware AW2725DF OLED Gaming Monitor is a strong alternative worth comparing directly against the top pick. Qd-oled technology enables stunningly rich color and clarity, while qhd resolution (2560x1440) provides high level of detail. 360Hz refresh rate translates to superb motion clarity, empowering players to see and react to in-game situations at high speed.\n\nAgainst Alienware 27 Gaming Monitor AW2726DL, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Qd-oled technology enables stunningly rich color and clarity, while",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R0Qmwnp7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFHZJ6C2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFHZJ6C2",
     "description": "Alienware 34 Gaming Monitor AW3426DW is the premium option here, positioned above the rest on price.\n\nAgainst Alienware 27 Gaming Monitor AW2726DL, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Alienware 34 gaming monitor aw3426dw"

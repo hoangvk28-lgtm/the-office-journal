@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41poUu4jdBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQQKSQ3H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQQKSQ3H",
     "description": "This 280Wh station delivers 300W max output (AC outlet) through multiple charging ports: dual AC outlets, a DC port, three 5V/3A USB ports, and a QC USB port, with an LED flashlight offering reading and SOS modes. At about 5 lbs with a handle, it's easy to fit in a car for indoor or outdoor use.\n\nThree charging methods (home AC outlet, DC5521 13V-23V solar panels sold separately, or 12V car charging cable) work with a built-in MPPT controller, and the listing specifically warns that devices over 300W, especially heat-prone appliances, can damage the unit. Built-in BMS covers short-circuit, over-current, over-voltage, and overload protection, with a 12-month customer support commitment and a specific recommendation to recharge at least every half-month if idle.",
     "specs": [
       "280Wh, 300W max, ~5 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a3G1cmWbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G23Y7NJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G23Y7NJR",
     "description": "1 inch, 5 lb frame. Real-time energy level updates during recharging and discharging appear on the display alongside AC output status to prevent unexpected power interruptions.\n\nOptional solar panel charging adds flexibility beyond the standard AC wall adapter and car charging methods, giving enhanced options for faster, more convenient recharging. A premium LED light source across the back panel adds bright emergency illumination, and an advanced BMS guarantees voltage control and top-tier safety with silent cooling vents, backed by a 12-month warranty.",
     "specs": [
       "220Wh, 300W (600W peak), 5 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jaOhajS1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T48L6CF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T48L6CF",
     "description": "0 USB, and one auto-sensing USB port. 07 lbs with a soft handle, it's easy to store in a backpack or car.\n\nA user-friendly LCD display with separate AC/DC control buttons simplifies operation, clearly showing remaining power and charge status even in low-light camping conditions. 5 hours, car charger in 5 hours, or Flashfish's compatible 60W solar panel sold separately in 5-6 hours) give genuine flexibility, backed by a BMS with voltage control and short-circuit protection plus a 12-month warranty.",
     "specs": [
       "151Wh, 200W, 4.07 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RqhJSR3sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR",
     "description": "54 lbs, this is pocketable with an ergonomic soft handle. 6Wh LiFePO4 (not NCM) battery include 2 AC sockets (100W), dual USB-C (45W/15W), dual USB-A (18W/15W), and DC5521 ports, with a clear LED display showing status.\n\n5 hours, with AC and DC charging simultaneously supported. Fanless, silent operation with an accidental-touch-proof long-press activation design suits sleeping, working, or camping, backed by a documented 3500+ cycle LiFePO4 battery with 12 layers of BMS safety protection.",
     "specs": [
       "89.6Wh, 100W (200W peak), 2.54 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IS1FdQH+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C85LBCWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C85LBCWP",
     "description": "Dual wireless charging pads let two phones charge cordlessly at the same time, a distinct feature among the eight total ports here spanning AC outlets, USB-A, USB-C, and 12V DC. The 296Wh lithium-ion battery (80,000mAh) powers devices under 600W including mini fridges, cooling fans, drones, and projectors.\n\nPure sine wave 110V AC output at 600W protects sensitive electronics better than modified sine wave designs, and the flexible handle eases carrying to an RV, campsite, or blackout scenario. Three recharge paths include wall socket, car cigarette lighter, and solar panel (13-24V, 100W+ recommended, not included), with a specific tip to recharge every 3 months and keep the battery above 30%.",
     "specs": [
       "296Wh, 600W, dual wireless charging pads",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cFJ7+6p3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F247MPFL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F247MPFL",
     "description": "600W output with 1200W surge runs car refrigerators and CPAP machines, suited to outdoor adventures, RVs, and home use during storms within its rated capacity. Recharging to 80% takes just 2 hours via AC cable, faster still combining solar and AC (car cable and solar panel sold separately).\n\nThe 3500+ cycle LiFePO4 battery pairs with 12 documented safety protections and BMS monitoring, and a digital display shows real-time status alongside an integrated LED light with SOS mode for emergency lighting during hurricanes or outages. Six ports cover 2 AC outlets, a 60W PD USB-C, dual 18W USB-A, and DC input/output, with the AC port auto-shutting off at 10% charge specifically to prevent battery damage.",
     "specs": [
       "288Wh, 600W (1200W surge)",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51N0Qi-dPkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHFM3V8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHFM3V8Q",
     "description": "5% conversion efficiency, better than polycrystalline panels in low light. Two 300W AC outlets plus a DC port, three USB ports, and a quick-charge USB port cover most camping devices, with a built-in flashlight offering reading and SOS modes.\n\nThe listing is direct that devices over 300W, especially heat-producing ones like coffee makers or hair dryers, can damage the unit. Built-in BMS covers short-circuit, over-current, over-voltage, and overload protection, with an automatic cooling fan. The listing specifically recommends keeping the battery between 60-80% rather than running it down fully.",
     "specs": [
       "Includes 60W solar panel, 20.5% efficiency",

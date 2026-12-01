@@ -153,7 +153,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "938",
     "imageUrl": "https://m.media-amazon.com/images/I/31iUmbrKVZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRNBLQZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRNBLQZ7",
     "description": "The only confirmed genuine 20 inch filter we found.\n\nOn the other side, Limited alternative options if this specific listing doesn't fit.",
     "specs": [
       "20 inch, blue-light filtering",

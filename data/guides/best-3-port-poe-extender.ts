@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311lDEFB-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJBXM9LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJBXM9LK",
     "description": "This extender's listing specifically states a 1-year warranty backed by lifetime technical support and an unconditional 30-day return policy, a more comprehensive support commitment than the other picks in this comparison at a similarly accessible price. Its full 1000Mbps Gigabit transmission avoids the lag and latency of a Fast Ethernet-only alternative.\n\nCompared to the BV-Tech and MokerLink picks below, this one's 2-3 unit cascade support extends coverage while maintaining Gigabit speed, and its specific note that only 48V PoE devices are supported is an honest compatibility disclosure.\n\nBest for buyers who want the strongest warranty and support commitment with full Gigabit speed.",
     "specs": [
       "1 in 3 out (2 PoE devices), Gigabit 1000Mbps",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Oej9JQUOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5P5Z9B5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5P5Z9B5",
     "description": "This extender's listing specifically describes a 3-port architecture configured as 1 dedicated uplink port and 2 PoE ports sharing a 30W total power budget, a business-oriented design aimed at small business or workgroup environments. Its full-rate Gigabit throughput is specifically stated to hold across the entire 100-meter extended distance without dropping to a lower speed.\n\nCompared to the NICGIGA pick above, this one's Universal PoE+ compliance and space-saving wall-mountable design are specifically marketed toward deploying IP surveillance cameras, wireless access points, and IP phones in a small business setting.\n\nBest for buyers deploying surveillance cameras or access points in a small business or workgroup environment.",
     "specs": [
       "1 uplink port + 2 PoE ports, 30W shared budget",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vLdQ2Wb0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJK63FDM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJK63FDM",
     "description": "This switch's listing specifically describes a three-in-one design: it functions as a PoE extender, a network extender, or a PoE switch depending entirely on what power source you connect, DC 12V for network extension, DC 37-57V for PoE switch mode, or standard PoE input for extension. Its 12Gbps switching bandwidth and full Gigabit auto-adaptive speed across all ports outpace some competing extenders.\n\nCompared to the NICGIGA and BV-Tech picks above, this one's port isolation dial switch and genuine multi-mode flexibility make it the most adaptable pick in this comparison for changing network needs over time.\n\nBest for buyers who want a single device that can adapt between PoE extension, network extension, and PoE switch roles.",
     "specs": [
       "Three-in-one: PoE extender, network extender, or PoE switch",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ew-MrvwRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H32QFSBZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H32QFSBZ",
     "description": "This extender's listing specifically states a One Key VLAN mode controlled by a dipswitch, letting its two output ports isolate from each other to improve network security when enabled, a useful toggle feature at the lowest price in this comparison. Its LED port status display helps with quick troubleshooting during installation.\n\nCompared to the NICGIGA, BV-Tech, and MokerLink picks above, this one's ABS polymer casing is specifically described as durable and dustproof for desktop indoor use, and its lowest price makes it the most accessible entry point for a basic two-device PoE extension.\n\nBest for buyers who want the lowest price with an optional VLAN isolation toggle for basic network security.",
     "specs": [
       "1 in 2 out, 30W input, 24W max output",

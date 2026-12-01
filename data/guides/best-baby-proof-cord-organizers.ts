@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fShHRUXnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JC55TTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JC55TTL",
     "description": "Naeety 2Pack Cable Management Box, Wooden Style Cord Organizer Cord Hide Box is the top pick in this comparison. Our cord cover floor box set is versatile and suitable for most wires and cables at home or the office. If you’re tired of dealing with cable clutter then our under desk cable management boxes have you covered.\n\nKinderSense® Cable Management Box is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "All in one cable management set",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KLcT-aXcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBD348L1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBD348L1",
     "description": "KinderSense® Cable Management Box is a low-cost pick that doesn't skip the essentials. 100% Safety: keep your family safe with the child-safe design of this power strip box. With its ventilated design, this power strip box helps to prevent overheating of your devices.\n\nThis power strip box is built to last, a detail worth checking closely before choosing between this and Naeety 2Pack Cable Management Box, Wooden Style Cord Organizer Cord Hide Box.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "100% Safety: keep your family safe with the child-safe design of this power strip box",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21XBK3NtXVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00B1EO1Z4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00B1EO1Z4",
     "description": "D-Line Cable Management Box is the priciest pick in this lineup. D-line cable management box contains popular sized power strips and excess cord clutter. D-line cord organizer boxes are made in the uk from high quality electrically safe ABS plastic, so you can use with confidence!\n\nSide by side with Naeety 2Pack Cable Management Box, Wooden Style Cord Organizer Cord Hide Box, the real difference worth noting is curved edges & pin holes blend with surroundings.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "D-line cable management box contains popular sized power strips and excess cord clutter",

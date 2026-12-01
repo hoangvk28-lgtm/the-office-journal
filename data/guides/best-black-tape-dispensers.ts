@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31oUL6l-0XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYDSFMB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYDSFMB5",
     "description": "Aacehlh 1Pcs Desktop Tape Dispenser, Adhesive Roll Holder with Weighted Nonskid is the strongest all-around choice here. Includes 1 pack black tape dispensers. The tape dispenser measures approx.\n\nFashionable appearance, non-slip base, can be used anywhere, a detail worth checking closely before choosing between this and Scotch Desktop Tape Dispenser.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "1 pack black tape dispensers",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31SEgBPMxxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0002LCRMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0002LCRMG",
     "description": "Scotch Desktop Tape Dispenser is the most affordable pick here that still clears the capability floor for this category. Deluxe two-tone silver/black desktop tape dispenser with weighted base. Sleek wave design complements any décor.\n\nWeighing this against Aacehlh 1Pcs Desktop Tape Dispenser, Adhesive Roll Holder with Weighted Nonskid, ideal for easy, one-handed dispensing ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Deluxe two-tone silver/black desktop tape dispenser with weighted base",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eET+FGCTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0030FG560?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0030FG560",
     "description": "Business Source Standard Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. Designed for standard 1/2\" or 3/4\" tape rolls with 1\" core. Made of sturdy, high-impact plastic with a weighted, nonskid base.\n\n3/4\" W x 108' l with 1\" core, a detail worth checking closely before choosing between this and Aacehlh 1Pcs Desktop Tape Dispenser, Adhesive Roll Holder with Weighted Nonskid.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Designed for standard 1/2\" or 3/4\" tape rolls with 1\" core",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RnVEyngdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BW44HKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BW44HKM",
     "description": "Scotch Desktop Dispenser is a strong alternative worth comparing directly against the top pick. Ideal choice for easy, one-handed dispensing when you need it. A reliable, classic design from scotch brand for your home, office or school.\n\nWeighing this against Aacehlh 1Pcs Desktop Tape Dispenser, Adhesive Roll Holder with Weighted Nonskid, try other quality products from scotch brand for all your needs in the home and office ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Ideal choice for easy",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gh7ZAWRfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G",
     "description": "Scotch Magic Tape with Scotch Desktop Dispenser is a strong alternative worth comparing directly against the top pick. Rolls of scotch magic tape and tape dispenser mends rips and tears acquired during the holidays securely, permanently and invisibly. Clear tape that gives you a strong, secure and permanent seal using trusted 3m adhesive technology.\n\nAacehlh 1Pcs Desktop Tape Dispenser, Adhesive Roll Holder with Weighted Nonskid is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Invisible tape",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41w2HDibgKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NN5VT97?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NN5VT97",
     "description": "Echomerx Desk Tape Dispenser is the top-tier pick in this comparison. Works with tape rolls up to 1-1/8 inch wide, including masking tape, painters tape, clear office tape, heat tape, kapton tape, sublimation tape, craft tape, and other standard narrow rolls. Includes interchangeable 1 inch and 3 inch cores, making it useful as a 1 inch tape dispenser desk or 3 inch core tape dispenser.\n\nSet next to Aacehlh 1Pcs Desktop Tape Dispenser, Adhesive Roll Holder with Weighted Nonskid, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Built as a premium tape dispenser for desk with a stable heavy anti-skid base",

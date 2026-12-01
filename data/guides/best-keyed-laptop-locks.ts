@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "338",
     "imageUrl": "https://m.media-amazon.com/images/I/31s5DAKG6ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14",
     "description": "A 10mm pivoting lock head with patented hidden-pin technology resists tubular-lock picking, built for the Standard T-Bar slot most HP, Lenovo, Acer, and Asus laptops use. Kensington backs this specific model with 8-year and lifetime technical support, the longest window in this comparison.\n\nLongest support window in this comparison. On price, it's actually priced above Kensington N17 Dell Laptop Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No combination fallback if both keys are lost.",
     "specs": [
       "10mm pivoting anti-pick tubular lock head",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "350",
     "imageUrl": "https://m.media-amazon.com/images/I/31PZYIgSKKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N2AMAVA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N2AMAVA",
     "description": "TAA compliance on this specific SKU matters for institutional or government procurement.\n\nOn the other side, No combination fallback.",
     "specs": [
       "Dell/Alienware Wedge slot, 5mm anti-pick keying",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "179",
     "imageUrl": "https://m.media-amazon.com/images/I/41UwYgqbkOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XG2B9SB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XG2B9SB",
     "description": "Built for Kensington's Nano slot on select thin HP and Lenovo laptops, with a pivot-and-rotate cable head enabling one-handed attach even with the smaller Nano head geometry. This carries a 2-year warranty and lifetime technical support.\n\nOn the other side, No online recovery path if a key is lost.",
     "specs": [
       "Nano slot, select HP/Lenovo models",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "110",
     "imageUrl": "https://m.media-amazon.com/images/I/41JPvpADwmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00DP5LTXO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00DP5LTXO",
     "description": "A budget keyed lock explicitly stating what it does not fit: Dell laptops, Kensington Nano slots, or Noble Wedge slots. This is direct disclosure worth crediting, since most budget locks leave compatibility exclusions vague. It fits standard Kensington security slots with a 6-foot cable and two included keys.\n\nThe real tradeoff against that pick: Much shorter warranty than the Kensington picks (1 year vs.\n\nOn the other side, Explicitly incompatible with Dell, Nano, or Wedge slots.",
     "specs": [
       "Standard Kensington security slot only",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "28",
     "imageUrl": "https://m.media-amazon.com/images/I/41i2ZRKplbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLNV7ZHD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLNV7ZHD",
     "description": "6 feet the longest keyed cable in this comparison for a budget price. A zinc alloy lock head and reinforced steel cable are cut-resistant, pry-resistant, and waterproof.\n\nOn the other side, No documented warranty length in the listing.",
     "specs": [
       "6.6 ft cable, longest keyed cable in this comparison",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "15",
     "imageUrl": "https://m.media-amazon.com/images/I/41quBqc4UML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0077755UE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0077755UE",
     "description": "A non-Kensington keyed lock for the rectangular T-Bar slot standard on most laptops, built with a sturdy 6-foot galvanized steel cable and two identical backup keys included. Targus positions this as a general deterrent for any laptop, projector, or LCD monitor with a compatible lock slot.\n\nOn the other side, No independent testing documentation like Kensington publishes.",
     "specs": [
       "6 ft galvanized steel cable, T-Bar Standard slot",
@@ -354,7 +354,7 @@ export const products: GuideProduct[] = [
     "rating": "3.4",
     "reviews": "13",
     "imageUrl": "https://m.media-amazon.com/images/I/51b7beFtcBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07427J76M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07427J76M",
     "description": "The lowest price of any keyed lock in this entire comparison, built for the trapezoid mini-slot standard some newer laptops, 2-in-1s, and tablets use instead of the older T-Bar slot. Targus directly tells buyers to check their hardware specification before assuming this is the right lock type.",
     "specs": [
       "Trapezoid mini-slot standard, not T-Bar",

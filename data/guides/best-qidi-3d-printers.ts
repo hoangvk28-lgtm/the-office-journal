@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gmulH5ZIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2S7TNSR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2S7TNSR",
     "description": "QIDI Q2 Combo Multi-Color 3D Printer is our overall pick in this lineup. Unlock multi-colorl, multi-material creations with the qidi q2 combo and its high-performance qidi box. Qidi q2 combo nozzle acts as the leveling sensor for unmatched first-layer accuracy, true plug-and-play operation, and insensitivity to bed surface variances.\n\nQIDI MAX4 Combo 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Unlock multi-colorl, multi-material creations with the qidi q2 combo and its high-performance qidi box",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qiJCkf7GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF87BKPD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF87BKPD",
     "description": "QIDI MAX4 Combo 3D Printer is the premium option here, positioned above the rest on price. The max4 series does not come with the polar cooler.\n\nQIDI Q2 Combo Multi-Color 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Qidi max4 combo has a 390×390×340mm printing area",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kgL8-aydL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5BSHSP6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5BSHSP6",
     "description": "QIDI PLUS5 Combo Multi-Color 3D Printer is a strong alternative worth comparing directly against the top pick. Ready to print out of the box in just 10 minutes; cloud-based slicing lets you prepare models remotely and send print jobs to your printer with one tap; intuitive RGB status light provides clear visual feedback.\n\nSet next to QIDI Q2 Combo Multi-Color 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Massive build volume for large-scale 3D printing",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XFGpDds8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDWK8JD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDWK8JD6",
     "description": "QIDI Q2 3D Printer is a strong alternative worth comparing directly against the top pick. Easy to use yet truly professional. Q2 nozzle acts as the leveling sensor, it delivers unmatched first-layer accuracy, unaffected by bed surface and true plug-and-play.\n\nAgainst QIDI Q2 Combo Multi-Color 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Why choose qidi q2?",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K3t5Cmu1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5BMC2JQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5BMC2JQ",
     "description": "QIDI PLUS5 3D Printer is a strong alternative worth comparing directly against the top pick. Ready to print out of the box in just 10 minutes; cloud-based slicing lets you prepare models remotely and send print jobs to your printer with one tap; intuitive RGB status light provides clear visual feedback.\n\nAgainst QIDI Q2 Combo Multi-Color 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Massive build volume for large-scale 3D printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YFRAtr7XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVLZ8FRD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVLZ8FRD",
     "description": "QIDI Q2C 3D Printer is the most affordable pick here that still clears the capability floor for this category. Experience effortless high-precision printing with the qidi q2c. Engineered for professional performance, the qidi q2c 3D printer features a robust full-metal corexy structure and precision linear rails, ensuring exceptional stability for high-speed printing up to 600mm/s.\n\nGet from unboxing to printing in just 15 minutes, a detail worth checking closely before choosing between this and QIDI Q2 Combo Multi-Color 3D Printer.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High precision & high stability",

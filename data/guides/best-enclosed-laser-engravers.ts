@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513PzqT3HlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRZKR6H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRZKR6H",
     "description": "Carverall K15 Pro 10W Laser Engraver punches above its price tier. Flexible multi-connection & full system compatibility：supports WiFi, USB and TF card triple connection for offline standalone operation, freeing you from fixed equipment and scenarios. 01mm ultra-fine precision and 4K high-clarity output for delicate, flawless engraving and cutting results.\n\n9-inch large workbed, covering 98% of daily engraving projects from custom signs to personalized craft gifts. Expandable accessories & versatile upgrade scenarios：comes with reserved professional expansion ports for camera, honeycomb plate, air pump, roller shaft, and air purifier, supporting diverse functional upgrades. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Flexible multi-connection & full system compatibility：supports WiFi, USB and TF card",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jVS2ozdpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS242VMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS242VMG",
     "description": "There's a real reason Woxcker Laser Engraver 10W 300mm Large Engraving Working Area Class 1 10000mW made this list. It is fully enclosed for eye protection(with machine cover & laser cover), and the machine automatically stops when the lid is opened to prevent accidental laser exposure. The cover on the laser engraving machine offers several key benefits.\n\n01mm square focus for high-precision engraving. The laser engraving machine delivers high efficiency with a speed of 20,000mm/min, significantly reducing engraving time. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Is fully enclosed for eye protection(with machine cover & laser cover),",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xym1Xl1kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDWFXKG8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDWFXKG8",
     "description": "Creality Falcon A1 Pro 20W Laser Engraver earns its spot here for one clear reason: Smart touch screen & app control- the creality falcon a1 pro 20w laser engraver machine boasts a sleek, smartphone-style touchscreen for effortless, cable-free operation. 3× faster speed & 8 safety shields- creality a1 pro 20w laser engraver outpaces its peers with speeds up to 600 mm/s, three times faster, delivering batch efficiency to meet most needs.\n\nHD camera & leading autofocus- falcon a1 pro laser engraver machine high-definition camera previews the entire workspace, enabling precise object positioning for flawless cuts and engravings. Pre-assembly & falcon design- the falcon a1 pro 20w laser engraver arrives 80% pre-assembled, requiring only minimal setup to begin creating, ideal for seasoned designers and small businesses alike. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Smart touch screen & app control- the creality falcon a1 pro",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-9jM3Y4SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS299FDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS299FDK",
     "description": "SCULPFUN iCube Ultra 12000mW Laser Engraver & Cutter punches above its price tier. The icube ultra laser engraving machine is built with an all-new 32-bit high-speed motherboard, boasting a maximum engraving speed of 10000 mm/min.\n\nOn top of that, The icube ultra laser cutter supports both smartphone and computer control. The icube ultra laser cutting machine features a built-in smoke filter and exhaust hose, effectively filtering most engraving/cutting fumes without an extra exhaust enclosure. A strong contender once you look past the headline spec.",
     "specs": [
       "Icube ultra laser engraver is equipped with a 12000mw diode laser,",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41T7z3EU6jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5WTQNYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5WTQNYH",
     "description": "Creality Falcon A1C 10W AI Laser Engraver is the pick that surprised us most in this lineup. Create stunning engravings in just a few clicks with falcon a1c's intelligent AI workflow.\n\n1 mm positioning accuracy, helping reduce setup time and improve engraving precision. Complete more projects in less time with engraving speeds up to 15,000 mm/min. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Create stunning engravings in just a few clicks with falcon a1c's",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518TXRC1-mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZVL2WWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZVL2WWK",
     "description": "Twotrees TS1 Mini 3000mW Laser Engraver earns its spot here for one clear reason: Start creating with confidence! This laser engraver leave the laptop behind!\n\nThe 3w (adjustable) laser is expertly tuned for detailed engraving and light cutting on a variety of thin materials. With a tiny footprint of 157x157x167mm and weighing only about 1 kg, the ts1 laser cutter fits perfectly on any desk, shelf, or craft table. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Start creating with confidence",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51f5Pw3VaML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9XTWMZK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9XTWMZK",
     "description": "There's a real reason Woxcker 20W Laser Engraver Enclosure Safety Laser Cutter Class 1 20000 MW made this list. A 20w laser module delivers significant performance upgrades over 10w and 5w models. Smart monitoring: auto-shutdown on 15° tilt detection + emergency stop button.\n\nAdd to that The cover on the laser engrave machine offers several key benefits. 01mm square focus for high-precision engrave. Not a bad tradeoff for what you're paying.",
     "specs": [
       "20w laser module delivers significant performance upgrades over 10w and 5w models",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418htbyGRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM",
     "description": "ATOMSTACK P1 5W Laser Engraver Dual is the pick that surprised us most in this lineup. 2w infrared laser, laser engraver machine is the world's first entry-level class 1 safety laser engraving machine.\n\nBottom line: 110x110mm area and max processing height 50mm. Supported materials include wood, bamboo, paper, leather, cardboard, cork, rock, felt, fabric, mdf, coated metal, some dark opaque acrylic, etc. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Safe and easy for beginners, fda/class 1 laser safety: atomstack p1",

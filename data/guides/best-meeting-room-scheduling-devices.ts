@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XjZ-yaNZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ZJ6GM59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ZJ6GM59",
     "description": "Do Not Disturb Welcome Please Knock Sign, Privacy Sign for Home Office Hotles is the top pick in this comparison. Do not disturb/welcome please knock sign will inform you whether office or home room is vacant or occupied and avoide interrupting you when you working, meeting, conference. Equipped with double sided adhesive on back and easily installed to any surfaces, like stainless steel, wood, glass, plastic door.\n\nMeeting Room Office Door Sign Do Not Disturb, Versatile In-Use/Available Slider is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Respect yor time and space",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414dGOq1F4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5Y67T1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5Y67T1V",
     "description": "Meeting Room Office Door Sign Do Not Disturb, Versatile In-Use/Available Slider is a strong alternative worth comparing directly against the top pick. Elevate your space with our frosted black door signs, exuding elegance and a premium feel that seamlessly integrates with any modern decor. Includes options for \"conference room, \" \"wellness room, \" \"office room, \" and \"meeting room, \" tailoring privacy to your unique space needs while guiding guests effortlessly.\n\nAgainst Do Not Disturb Welcome Please Knock Sign, Privacy Sign for Home Office Hotles, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Elevate your space with our frosted black door signs",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ffzSPpZHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXZFLMBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXZFLMBQ",
     "description": "Meeting Minutes Note Taking Professional Notebook is a strong alternative worth comparing directly against the top pick. Capture key meeting information such as the topic and meeting objective. Make a note of who did and did not attend.\n\nDo Not Disturb Welcome Please Knock Sign, Privacy Sign for Home Office Hotles lands in a similar spot overall, but the deciding factor between the two is undated so you can record notes whenever you need to.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Capture key meeting information such as the topic and meeting objective",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zq8vlTaZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLHR4WDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLHR4WDG",
     "description": "Yealink ROOMPANEL E2 8 in. Android Based E2 Version Room Scheduling Panel Black is a strong alternative worth comparing directly against the top pick.\n\nAgainst Do Not Disturb Welcome Please Knock Sign, Privacy Sign for Home Office Hotles, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Maximum video resolution",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313YTNKMksL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F59WRPJQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F59WRPJQ",
     "description": "PoE Texas 10th Gen iPad Wall Mount with PoE Adapter is a strong alternative worth comparing directly against the top pick. See room availability instantly with the smart LED indicator - connects to dash app via bluetooth for real-time scheduling updates. 6mm edges, engineered to protect your ipad while maintaining all device functionality.\n\nSide by side with Do Not Disturb Welcome Please Knock Sign, Privacy Sign for Home Office Hotles, the real difference worth noting is install it flush or raised at 90°, with specialized accessories for glass surfaces.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Integrated LED light for instant room status",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RhZg60gLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7P6HH3M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7P6HH3M",
     "description": "1” Touchscreen Tablet is a strong alternative worth comparing directly against the top pick. Find a free meeting room fast and book in seconds. The integrated red/green lightbar is visible down the corridor, so you know if a room’s free without knocking.\n\nSet next to Do Not Disturb Welcome Please Knock Sign, Privacy Sign for Home Office Hotles, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Instant room booking",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+JuX8oCHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F59YX7P5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F59YX7P5",
     "description": "PoE Texas 10th Gen iPad Wall Mount with LED Status Indicator Black Aluminum is a strong alternative worth comparing directly against the top pick. Includes ac-usbc adapter that fits standard us gang boxes and eu wall boxes. Versatile mounting options lets you install flush, angled, or mounted for glass surfaces.\n\nDo Not Disturb Welcome Please Knock Sign, Privacy Sign for Home Office Hotles is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Integrated LED light for instant room status",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pSqq7AYeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7X6F44P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7X6F44P",
     "description": "ROCWARE RT13 Touch Panel for Room Scheduling and Meeting Control is a strong alternative worth comparing directly against the top pick.\n\nSet next to Do Not Disturb Welcome Please Knock Sign, Privacy Sign for Home Office Hotles, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "See full specifications on the product listing"

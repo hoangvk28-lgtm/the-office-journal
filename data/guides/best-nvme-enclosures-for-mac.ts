@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NrjkgBHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS",
     "description": "Rated up to 3,900MB/s over USB4 or 2,700MB/s over Thunderbolt 3/4, with backward compatibility down to USB-C 20/10/5Gbps ports.\n\nUnlike Sabrent's fanless 10Gbps model, this one adds an integrated active cooling fan to sustain performance during large transfers. Optimized for PCIe Gen4 x4 SSDs like Sabrent's own Rocket 4 Plus line, works on both Windows and macOS with no drivers.\n\n2 NVMe Enclosure for one main reason. Highest USB4 throughput (3,900MB/s) among 40Gbps picks in this cluster. 2 NVMe Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Fan adds some operating noise versus fanless competitors.",
     "specs": [
       "Up to 3,900MB/s USB4 / 2,700MB/s TB3-4",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JHbCBZxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3",
     "description": "Built around the ASM2464PD chip for up to 3600MB/s over USB4/Thunderbolt 3/4 (Thunderbolt 4 cable and device required to hit the full speed), with a double-sided fin design plus a three-dimensional cooling system that UGREEN says delivers several times the heat dissipation of standard enclosures, entirely fanless.\n\nSupports 2230/2242/2260/2280 NVMe SSDs up to 8TB, but not SSDs with a pre-installed heatsink or SATA NGFF/MSATA drives. UGREEN notes some thicker SSDs may need a thinner thermal pad swapped in to fit properly.\n\nOn the other side, Some thicker SSDs need a thinner thermal pad swap to fit.",
     "specs": [
       "40Gbps via ASM2464PD, USB4/TB3/TB4",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yCHYDUiqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7",
     "description": "Built around the Intel JHL7440 certified chip for true USB4/Thunderbolt 4/3 compatibility with a dual-chip design, plus an integrated cooling fan and precision heat-dissipation holes to prevent thermal throttling under sustained load.\n\nACASIS tested read/write speeds up to 2,805/2,734 MB/s using a Samsung 980 Pro on a MacBook, and it supports 2230/2242/2260/2280 sizes for M1/M2/M3 Mac and PC hosts. Its compact, travel-friendly form factor targets pro users needing a genuine Thunderbolt-certified enclosure, not just a compatible one.\n\nOn the other side, Fan adds some operating noise.",
     "specs": [
       "40Gbps via Intel JHL7440, USB4/TB3/TB4",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XU4Tlu8WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM",
     "description": "2 Gen 2, with a tool-free buckle design for M/B+M key NVMe SSDs in 2230/2242/2260/2280 sizes up to 8TB. Ships with an extra silicone case for added protection.\n\nBuilt-in short-circuit and over-current protection guards the SSD during transfers. 2 Gen 2 cable, and it does not support SATA NGFF or MSATA drives.\n\n2 Gen 2 cable to hit 10Gbps.",
     "specs": [
       "10Gbps USB 3.2 Gen 2, RTL9210 chip",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GICqD+BAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DV6WJ88D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DV6WJ88D",
     "description": "0, and a UHS-II SD card reader (up to 312MB/s), all in one stand.\n\nHeat-dissipating bottom vents and a recessed top ensure proper airflow without blocking the Mac mini's own fan, in an aluminum build 61% smaller in packaging than Satechi's previous-generation model. Note the USB-A ports don't support CD readers, Apple SuperDrive, or iPad charging, and only one bus-powered device at a time.\n\nOn the other side, USB-A ports have real limitations: no CD readers, no Apple SuperDrive, no iPad charging.",
     "specs": [
       "10Gbps NVMe, up to 4TB, 2230-2280",

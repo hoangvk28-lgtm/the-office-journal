@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41yKUd9lhbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGBDR2PM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGBDR2PM",
     "description": "The reMarkable Paper Pro's color display and larger screen make it the most capable sketching surface in this pool, though it remains a note-taking device rather than a dedicated illustration tablet. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nColor e-paper display for basic sketch coding. On price, it's actually priced above reMarkable Paper Pro with Marker Plus, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Premium price for what is fundamentally a note-taking device.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/412wtt+9l5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG9ZXWMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG9ZXWMK",
     "description": "Same color e-paper sketching surface as the folio bundle at a lower price if you don't need the included case. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, Still a premium price for a note-taking device.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "The reMarkable 2 offers a paper-like feel for rough black-and-white sketches and notes at a lower price than the color models. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, No production-grade design software.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31EchKlKb3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT3Q52PN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT3Q52PN",
     "description": "Running Android, the BOOX Note Air 4C can install some Android sketching or note apps beyond its built-in tools, a modest advantage for designers wanting more software flexibility. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nThe real tradeoff against that pick: E-ink refresh rate and color depth well behind a dedicated graphics tablet.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41BunSeRP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4L5XMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4L5XMV",
     "description": "The BOOX Note Air 5 C is the newer generation of the same Android e-ink line, with the same fundamental limitation for design work: an e-ink screen, not an LCD or OLED illustration display. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, Mid-range price for what remains a note-taking tool.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "The Kindle Scribe Colorsoft's large color display is useful for annotating design references, mood boards, or reading material rather than producing original illustration. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\n3in Note Air 5 C.\n\nOn the other side, Verify current handwriting conversion accuracy.",
     "specs": [
       "E-ink digital notebook device, Type 2",

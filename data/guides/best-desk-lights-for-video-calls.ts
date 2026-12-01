@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,366 Amazon ratings",
     "reviews": "3,366 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21ZCgx+xmkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097QZGRCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097QZGRCQ",
     "description": "The Logitech Litra Glow is the most straightforward choice for calls: it is a compact light designed by Logitech for streaming and video, meant to sit near the monitor and light your face with diffused output.\n\nThe practical advantage over a desk lamp is direction. It faces you, so it addresses the shadowed-face problem directly rather than adding spill light. It costs more than the generic ring lights here but less than the LitONES lamp at the time of writing.\n\nThe listing does not disclose a CRI figure, and the light surface is smaller than the 9-inch RALENO panel. If you want a disclosed CRI, the Zoom Lighting ring light lists one for less.",
     "specs": [
       "Type: streaming and video-call light",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 895 Amazon ratings",
     "reviews": "895 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414WSIzKGyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZMPX2PW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZMPX2PW",
     "description": "The LitONES is the pick if you want one light that serves the desk all day and helps on camera, rather than a dedicated video light.\n\nIts soft edge-lit design should produce less harsh light than a basic single-bulb lamp, and the modern styling suits a visible home-office desk. It is still a desk lamp, though: the beam is aimed at the work surface, so it will light your face less directly than the Litra Glow or a ring light.\n\nIt is also the most expensive light here at the time of writing. If calls are the main job, a dedicated light does more for less.",
     "specs": [
       "Type: LED desk lamp",
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 719 Amazon ratings",
     "reviews": "719 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Phq+HhoVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2XMLRL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2XMLRL3",
     "description": "The Zoom Lighting ring light is the only pick that discloses a CRI figure, listed at 97.8, which makes it the choice if natural-looking skin tones on camera matter to you.\n\nThe listing also describes 30 light modes, giving plenty of control over brightness and color temperature, and it comes with a desk stand. A high CRI describes color rendering only; it does not tell you whether the dimming is flicker-free, which the listing does not state.\n\nAs a stand-mounted ring light it is less useful than a desk lamp once the call ends.",
     "specs": [
       "CRI: 97.8 (listed)",
@@ -126,7 +126,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 3,872 Amazon ratings",
     "reviews": "3,872 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41r5nA1roKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095741MZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095741MZS",
     "description": "This desk ring light is the budget way to get a dedicated, face-forward light for calls, with adjustable color temperature and a stand included.\n\nIt costs a few dollars less than the Zoom Lighting model at the time of writing, but it does not disclose a CRI, a color temperature range or anything about flicker. The saving is small, so the Zoom Lighting light may be the better value if color accuracy matters to you.\n\nIt is still a sensible choice for someone who simply wants to stop looking shadowed on calls.",
     "specs": [
       "Type: desk ring light with stand",
@@ -156,7 +156,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,975 Amazon ratings",
     "reviews": "2,975 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41WMggt9RXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087CZ85GV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087CZ85GV",
     "description": "The RALENO is the pick for a larger, flatter light source: a 9-inch panel on a desk stand with a listed color temperature range of 2500K to 6500K.\n\nA larger surface generally spreads light more softly than a small source at the same distance, and the wide Kelvin range makes it easier to match warm lamps or cool daylight in the room.\n\nIt takes more desk space than a compact light, and the listing does not disclose a CRI figure.",
     "specs": [
       "Panel size: 9\"",
@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 8,121 Amazon ratings",
     "reviews": "8,121 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415a2-2URFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4JTPPYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4JTPPYY",
     "description": "The Airlonv is the lowest-cost option and the most useful as an everyday lamp: a 17-inch clamp-mounted lamp with stepless dimming that frees desk space.\n\nFor calls, it can add fill light if you aim it toward the wall or your face, but its beam is designed for a work surface, so it will not match a dedicated video light. The listing does not mention color temperature adjustment or a CRI figure.\n\nIt makes sense if you need a desk lamp anyway and want a small improvement on camera rather than a dedicated call light.",
     "specs": [
       "Mount: clamp",

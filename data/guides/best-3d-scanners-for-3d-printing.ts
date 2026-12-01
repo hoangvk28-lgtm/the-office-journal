@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GWau3uKtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4LZY823?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4LZY823",
     "description": "Revopoint INSPIRE 2 3D Scanner is our overall pick in this lineup. 0 enables on-the-go, structured light mobile scanning or real-time PC-to-mobile interactive scan streaming for seamless remote operations and more flexibility. Easily capture details on reflective or dark surfaces with 11 infrared laser lines, no scanning spray needed.\n\nAgainst Revopoint MIRACO Plus 3D Scanner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Wireless scanning & interactive streaming",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jjK5j-kfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGG23QTW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGG23QTW",
     "description": "Revopoint MIRACO Plus 3D Scanner is the priciest pick in this lineup. The cost-effective, all-in-one 3D scanner with integrated photogrammetric metrology.\n\nAgainst Revopoint INSPIRE 2 3D Scanner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Photogrammetric metrology",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eZnEm6ZXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPNXFL9S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPNXFL9S",
     "description": "Creality CR-Scan Otter 3D Scanner for 3D Printing is a strong alternative worth comparing directly against the top pick. With both long-focal and short-focal dual lenses, our scanner can capture objects ranging from 10 x 10 x 10mm to 2000 x 2000 x 2000mm in size, from coins to cars. With 8 infrared leds, 2 white leds, 4 stereo depth cameras, and 1 RGB camera, otter features an efficient scanning speed of up to 20 fps.\n\nRevopoint INSPIRE 2 3D Scanner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Capture small & big objects",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ENdQ2R8pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY3DFBRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY3DFBRH",
     "description": "Revopoint POP 4 3D Scanner is a strong alternative worth comparing directly against the top pick. 05 mm x l (m), faithfully reproducing the finest surface details and complex geometries with exceptional consistency. Multi-line laser mode delivers up to 105 fps with nvidia gpu acceleration.\n\nAgainst Revopoint INSPIRE 2 3D Scanner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Industrial-grade accuracy",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419Hgt5wZxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWL7Z5CL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWL7Z5CL",
     "description": "Revopoint MetroY Ultra 3D Scanner is a strong alternative worth comparing directly against the top pick. 04 mm x l (m) volumetric accuracy. Ultra-fast 90 fps scanning speed: get scans done fast at up to 90 fps (nvidia gpu) or 60 fps (cpu).\n\nThe gap between this and Revopoint INSPIRE 2 3D Scanner isn't in the essentials, it shows up in scan black, high-gloss, and metallic industrial components directly without scanning spray.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "5 Versatile scanning modes",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ds4QhTQZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G51W55CD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G51W55CD",
     "description": "Creality 3D Scanner CR-Scan Raptor for 3D Printing is a strong alternative worth comparing directly against the top pick. Dual blue light & nir scanning for all object sizes, the cr-scan raptor combines advanced blue laser and nir infrared technology to capture small, medium, and large objects with exceptional versatility. Blue laser scanning reaches up to 60fps, while nir scanning operates at up to 20fps for fast and efficient workflows.\n\nRevopoint INSPIRE 2 3D Scanner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Dual blue light & nir scanning for all object sizes",

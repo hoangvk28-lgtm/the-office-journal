@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Gwt09iinL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4MPDLT3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4MPDLT3",
     "description": "DREO Smart Fan for Bedroom is the top pick in this comparison. Turbowind tech ensures whole-room circulation, delivers up to 950 CFM airflow and sends air up to 85 ft, cooling room in 1 min, ideal for home or office(turbopolytm table fan 565s). 3D auto oscillation: featuring 90° vertical & horizontal oscillation, this fan circulates air throughout the whole-room, leaving no-heat spots, only cool comfort.\n\nDREO 16 Inch 20dB Quiet Smart Fans for Bedroom covers similar ground, though choose from 6 airflow modes and 9 speed settings to match any season and personalize comfort is what tips the choice one way or the other.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Whole-room airflow power",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pOMpeim4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BSHBTV4V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BSHBTV4V",
     "description": "DREO 16 Inch 20dB Quiet Smart Fans for Bedroom is a strong alternative worth comparing directly against the top pick. Packed 9 different speeds and 6 different wind modes (normal, auto, turbo, natural, sleep, custom), Dreo cf714s gives you all the options you need to get cool. Feel the air all around with this oscillating fan.\n\nWeighing this against DREO Smart Fan for Bedroom, we are updating this product ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "The fan that does it all",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412StMz8aqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2LK5L7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2LK5L7T",
     "description": "Fan for Bedroom, Desk Fans, Air Circulator Fan with Remote is a low-cost pick that doesn't skip the essentials. 2 m/s for an exceptionally strong blowing effect. 100 Adjustable speed levels for diverse needs.\n\nSet next to DREO Smart Fan for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "High-power airflow & omnidirectional oscillation",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418A4PcascL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVPMQ5T9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVPMQ5T9",
     "description": "HZTzone Rechargeable Smart Pedestal Fan is the premium option here, positioned above the rest on price. Covers 400 sq ft with dual-axis airflow and cordless power, 360°+ 90°dual-axis oscillation fan pushes air up to 40 ft in every direction, cooling your living room, patio, or garage without a dead spot. The brushless fan with dc motor makes the standing fan run as low as 20 DB, soft enough for a couple's bedroom, a shared office, or a baby's awake supervised playroom.\n\nDREO Smart Fan for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Covers 400 sq ft with dual-axis airflow and cordless power",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31R1rPE-vpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRKPCJ7P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRKPCJ7P",
     "description": "DREO Smart Tower Fan for Bedroom is a strong alternative worth comparing directly against the top pick. Dreo's aerodynamic airflow system of this smart tower fan delivers refreshing air up to 26ft/s, covering every inch of your living space. With 28db low noise, display auto off, and a mind-soothhing sleep mode, you can rest at your bedroom all night long without any disturbances.\n\nDREO Smart Fan for Bedroom lands in a similar spot overall, but the deciding factor between the two is access and control your oscillating fan anytime, anywhere with the Dreo app.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Dreo's aerodynamic airflow system of this smart tower fan delivers refreshing air up to 26ft/s",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+L1Fg5TFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQQ1PX69?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQQ1PX69",
     "description": "Black Tower Fan for Bedroom is a strong alternative worth comparing directly against the top pick. Easily connect your smart fan to wi-fi for seamless control via alexa, google assistant, or siri. 8 ft away, this oscillating fan is powered by a high-performance ac motor that delivers wind speeds of up to 25 ft/s.\n\nSet next to DREO Smart Fan for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Easily connect your smart fan to wi-fi for seamless control via alexa",

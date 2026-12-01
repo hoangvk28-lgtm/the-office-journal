@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ftda2RbBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCRQ6QJ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCRQ6QJ2",
     "description": "A distinct mode-selection knob switches between Mobile, Tablet, Chromebook, and Custom presets, working out of the box in mobile phone mode with no setup required when connecting to a computer. The S01 battery-free pen uses short-stroke hard pen technology for precision without wobble.\n\nSide buttons instantly toggle between drawing and erasing modes, and 8192 pressure levels with plus-or-minus 60 degrees of tilt deliver a genuine pen-on-paper feel across Windows, Mac, Android, and Chrome OS.",
     "specs": [
       "7.2x4.5in area, 8192 pressure",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410G3huIlTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DGCKZ7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DGCKZ7G",
     "description": "The P08 pen uses advanced passive technology requiring no charging or battery replacement, so it's always ready without the risk of a dead stylus mid-session. A 7x4 inch active area pairs with six customizable press keys and a single dial ring.\n\nThe pen tablet rotates to 90, 180, or 270 degrees to suit personal drawing habits, and the narrow-frame palm area with rounded corners specifically targets reduced hand fatigue during long sessions.",
     "specs": [
       "7x4in area, 8192 pressure, 5080 LPI",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iC8IFlaYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9XVQHG1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9XVQHG1",
     "description": "A 1200mAh battery delivers up to ten hours of continuous wireless work, with both wired and wireless connection options built in. The 16K pressure sensitivity stylus needs no charging of its own, with two built-in shortcut keys defaulting to right-click and brush/eraser toggle.\n\nSwitching to Android mode uses a specific key-combo (K3+K4 for phone, K2+K5 for tablet) to change Bluetooth pairing targets, a slightly technical but functional workflow. Six customizable shortcut keys plus a multi-function dial round out the controls, though the dial only works in computer mode, not on Android.",
     "specs": [
       "7x4in area, 1200mAh battery, 10hr wireless",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m9XAO339L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079QG61P2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079QG61P2",
     "description": "This is purpose-built stand hardware, not a drawing tablet itself, supporting screens from 10 to 16 inches with a tilt range adjustable from 15 to 90 degrees. Rubber-covered contact points specifically prevent slipping during active drawing sessions.\n\nConstructed from alloy and plastic for genuine steadiness, this was Parblo's first dedicated tablet stand, designed specifically around the comfort demands of extended drawing sessions rather than as a generic monitor stand repurposed for tablets.",
     "specs": [
       "Fits 10-16in tablets",

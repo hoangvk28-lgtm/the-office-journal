@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wzawId-qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1KJ114Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1KJ114Z",
     "description": "Mackie DLZ Creator Adaptive Digital Mixer for Podcasting is the top pick in this comparison. Automix manages levels for up to four mics so you and your guests can all be heard, even when everyone speaks at the same time, a huge help when hosting a multi-person podcast or youtube show. Dlz creator is more than a podcast mixer or audio interface.\n\nMackie DLZ Creator XS Adaptive Digital Mixer for Podcasting is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Better",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4107iv9EjqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNRZWKD3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNRZWKD3",
     "description": "Mackie DLZ Creator XS Adaptive Digital Mixer for Podcasting is a strong alternative worth comparing directly against the top pick. Connect via USB-C to PC/mac, XLR for professional mics, or bluetooth for mobile devices. Automix manages levels for up to two mics so you and your guest or co-host can be heard, even when you both speak at the same time, a huge help when hosting a podcast or youtube show.\n\nSide by side with Mackie DLZ Creator Adaptive Digital Mixer for Podcasting, the real difference worth noting is dlz creator xs is more than a podcast mixer or audio interface.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Universal connectivity",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u21eMOHjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00ND1K8T6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00ND1K8T6",
     "description": "Mackie MIX5 5-Channel Compact Mixer is a strong alternative worth comparing directly against the top pick. 5-channel compact mixer with proven high-headroom, low-noise performance. 1 mic/line input with studio-level audio quality, 2-band eq with clean, precise tone shaping, phantom power for studio condenser mics.\n\nMackie DLZ Creator Adaptive Digital Mixer for Podcasting lands in a similar spot overall, but the deciding factor between the two is 2 stereo 1/4\" line inputs.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "5-channel compact mixer with proven high-headroom, low-noise",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51d8QP-91yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5",
     "description": "FIFINE Gaming Audio Mixer is the most affordable pick here that still clears the capability floor for this category. One XLR microphone input interface is set on the gaming audio mixer, which is great to up your audio quality with your XLR setup. Gaming audio mixer for one mic recording with smooth volume slider fader take your streaming recording to a whole new level with full pleasure.\n\nMackie DLZ Creator Adaptive Digital Mixer for Podcasting lands in a similar spot overall, but the deciding factor between the two is the front mute and monitor buttons but not at the back, make it easier to get the audio interface use.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "XLR mic input",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eLzjBmnaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNKXZFWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNKXZFWG",
     "description": "Mackie MobileMix 8-channel Mixer is a strong alternative worth comparing directly against the top pick. 8-channel USB-powerable mixer with 2 mic/instrument combo inputs.\n\nAgainst Mackie DLZ Creator Adaptive Digital Mixer for Podcasting, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "8-channel USB-powerable mixer with 2 mic/instrument combo",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Dq4r5bTPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00ND1KHY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00ND1KHY2",
     "description": "Mackie Mix Series MIX12FX 12-Channel Compact Mixer with Effects is a strong alternative worth comparing directly against the top pick. 12-channel compact effects mixer with proven high-headroom, low-noise performance. 4 mic/line inputs with studio-level audio quality, 3-band eq with clean, precise tone shaping, low cut filter (75 Hz), pan, level and overload indication, phantom power for studio condenser mics.\n\nSide by side with Mackie DLZ Creator Adaptive Digital Mixer for Podcasting, the real difference worth noting is 4 stereo 1/4' line inputs o +4/-10 DB operation, balance, level and overload indication.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "12-channel compact effects mixer with proven high-headroom",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GXabbbpwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP68VPBP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP68VPBP",
     "description": "Mackie ProFX10v3+ 10-Channel Mixer is a strong alternative worth comparing directly against the top pick. Enhance your sound using high-resolution gigfx+ effects, with 12 presets you can edit and save on the fly via the full-size lcd screen. Use the dedicated bluetooth channel to send and receive audio from devices like smartphones and tablets.\n\nWeighing this against Mackie DLZ Creator Adaptive Digital Mixer for Podcasting, profx10v3+ is a compact analog mixer and USB-C audio interface with features from a studio recording console ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Stream",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b6wNa9WJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TYGP1CJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TYGP1CJ",
     "description": "Mackie Onyx Series is the priciest pick in this lineup. High-resolution 96khz / 24-bit multi-track recording to mac/PC via USB plus direct to sd card stereo recording and playback. Award-winning onyx mic preamps provide up to 60db of gain and legendary perkins “british style” eq with sweepable midrange.\n\nSide by side with Mackie DLZ Creator Adaptive Digital Mixer for Podcasting, the real difference worth noting is robust digital effect engine, including user-customizable everbs, delays, and more.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "High-resolution 96khz / 24-bit multi-track recording",

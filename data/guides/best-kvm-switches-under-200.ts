@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xvvUntPnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N13Y0WR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N13Y0WR",
     "description": "ATEN's independent switching feature is unique in this comparison, letting you focus KVM control on one computer while USB peripheral focus stays on a different computer simultaneously, a specific capability useful for transferring files between two active systems without a full switch.\n\nIts Multi-Stream Transport support lets multiple monitors run through a single DisplayPort connector, and DisplayPort Dual-Mode technology (DP++) supports HDMI and DVI signals through an adapter, giving it broader source flexibility than a DisplayPort-only switch.\n\nBest for buyers who specifically want independent KVM and USB switching alongside Multi-Stream Transport for a professional multi-monitor DisplayPort setup.",
     "specs": [
       "2-port DisplayPort KVMP switch, 4K UHD/DCI @ 60Hz",
@@ -235,7 +235,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31thpjjV4lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8DNZKQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8DNZKQ6",
     "description": "0/USB-C data ports, the most comprehensive port list in this comparison.\n\nIts 100W Power Delivery pass-through charging plus a dedicated 65W USB-C port for a phone or tablet means you can power multiple devices simultaneously through the included 120W power adapter, and the listing provides a detailed laptop compatibility list covering HP, Dell, Lenovo, Acer, and ASUS models.\n\nBest for buyers who want a complete 15-in-1 docking station with triple-monitor support and detailed laptop compatibility confirmation.",
     "specs": [
       "USB-C KVM dock, 3 monitors @ 4K@60Hz or 2 @ 4K@120Hz",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IZ-0y4MbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6HS6N1F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6HS6N1F",
     "description": "AV Access specifically targets the hybrid work scenario, a company laptop and a personal desktop sharing one workstation, with a single USB-C cable carrying dual-monitor video, USB data, and 65W charging simultaneously for the laptop side of the connection.\n\n0 ports, and its dual 4K@60Hz support plus high refresh rate modes (1440p@144Hz, 1080p@240Hz) accommodate both productivity and gaming use cases from the desktop side.\n\nBest for buyers specifically switching daily between a work laptop and personal desktop who want a complete docking station in one device.",
     "specs": [
       "USB-C KVM dock, 2 monitors @ 4K@60Hz (up to 1080p@240Hz)",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319Zp1ATBTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5CTN3LV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5CTN3LV",
     "description": "For buyers exploring this $200-ceiling comparison who don't need triple-monitor support or a 15-in-1 docking station, this ATEN pick delivers 100W charging and up to 8K/144Hz resolution in a more compact single-monitor design, at $50 less than the full docking stations above.\n\nIts confirmed compatibility with iPhone 15 Pro and Samsung DeX devices extends beyond typical laptop-and-desktop switching, and ATEN's 3-year limited hardware warranty with stated durability testing matches the reliability focus of the pricier ATEN pick in our under $150 guide.\n\nBest for buyers who want ATEN's charging and resolution capabilities without paying for triple-monitor or full docking station features they may not need.",
     "specs": [
       "2-port USB-C KVM, 8K/144Hz, DisplayPort output",

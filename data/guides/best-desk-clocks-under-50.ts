@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-u7rlMnsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPLR7FWX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPLR7FWX",
     "description": "This is the only pick in this comparison with a genuine retro auto-flip mechanism, using real sapele wood specifically chosen for its fancy grain pattern suited to modern interior design, a mechanical novelty and aesthetic statement piece the digital and standard analog picks in this comparison don't offer.\n\nIts big number font specifically designed by mooas for readability lets you check the time from a distance despite the vintage flip-clock format, and clear AM/PM markings on each time panel address a common ambiguity with simpler 12-hour displays.\n\nBest for buyers who want a distinctive retro flip-clock mechanism as both a functional timepiece and a design statement.",
     "specs": [
       "Auto-flip mechanism, sapele wood construction",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bk0FzhVzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWL7ST6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWL7ST6S",
     "description": "This weather station remains the most functionally comprehensive pick in this comparison, combining WWVB atomic time accuracy with support for up to 3 wireless outdoor sensors and 12-24 hour weather forecasting based on a 7-day calibration period.\n\nIts high/low temperature alert function and 5-level adjustable backlight brightness round out a feature-rich package, positioned here as the functional alternative to the mooas flip clock's design-forward approach.\n\nBest for buyers who want the most functionally comprehensive weather and time monitoring in this comparison.",
     "specs": [
       "5\" x 7.9\" x 1.2\", supports up to 3 outdoor sensors (1 included)",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gFXg0mqgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0836CM7KY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0836CM7KY",
     "description": "At the same price as the DreamSky pick, this Newentor weather station offers a large color LCD display that presents multiple weather metrics in a faster-to-read, color-coded format, plus dual alarm support for households with different wake schedules.\n\nIts same 3-sensor expandability and 12-24 hour forecasting with 7-10 day calibration provide equivalent core functionality to the DreamSky pick, making the choice between them mostly a matter of color display preference versus dual alarm needs.\n\nBest for buyers who want a color-coded display and dual alarm support at the same price as the monochrome DreamSky alternative.",
     "specs": [
       "Color LCD display, supports up to 3 remote sensors (1 included)",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zGtS5EIxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2SF7BMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2SF7BMW",
     "description": "Rounding out this comparison at the lowest price, this Maxspace analog wood clock offers the simplest, quietest experience here, without the weather stations' sensor management or the mooas flip clock's mechanical complexity.\n\nIts silent non-ticking movement and clear 8 inch dial with bold numbers deliver reliable, distraction-free timekeeping, and the single-AA-battery power source means minimal ongoing maintenance compared to every other pick in this comparison.\n\nBest for buyers who want the simplest, quietest, lowest-maintenance clock in this comparison.",
     "specs": [
       "8\" analog dial, real wood construction",

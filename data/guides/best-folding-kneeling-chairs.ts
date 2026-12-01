@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FahSyj-GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q8BJ2RQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q8BJ2RQ",
     "description": "Master Massage Ergonomic Wooden Foldable Kneeling Chair for Office, Wood is the top pick in this comparison. 80lbs (chair only) plus: 6 hole manually adjustable seat height. Breech wood, durable pvc vinyl upholstering cover & foam: 5cm foam cushion on the knee padded and seat.\n\nMaster Massage Ergonomic Steel Prefect for Home Kneeling Chair Metal Folding covers similar ground, though relieving neck strain, keep spine in the right position and prevent humpbacked from getting worse, and support the whole body and relieve the anterior knees pain is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "13\"x 13\"(w x l) & weigh: 14.80lbs (chair only) plus: 6 hole",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31d-6AmIJbS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097FW67ML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097FW67ML",
     "description": ", our master correction chair is foldable and offers 6 gear seat height adjustment.\n\nThe gap between this and Master Massage Ergonomic Wooden Foldable Kneeling Chair for Office, Wood isn't in the essentials, it shows up in, encourage better posture with our innovative posture correction stool chair.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Unique ergonomic design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SnB+9Ti1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVFGCDF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVFGCDF5",
     "description": "Kneeling Chair with Backrest Adjustable PU Leather Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. This ergonomic kneeling chair perfectly fits home office and various work scenarios, ideal for office workers, students, hair salon staff, r&d staff and sedentary people. 5 inch adjustable seat height with fast hydraulic lifting for effortless tuning.\n\nMaster Massage Ergonomic Wooden Foldable Kneeling Chair for Office, Wood lands in a similar spot overall, but the deciding factor between the two is equipped with upgraded smooth silent rolling casters for effortless overall movement.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Ergonomic design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SJt0rTKgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073ZN7B52?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073ZN7B52",
     "description": "Ergonomic Kneeling Chair is a strong alternative worth comparing directly against the top pick. We’ve got your back with this ergonomic kneeling office chair, made with a 3\" vinyl cushion for great support. This posture chair has a smart design that combines the posture benefits of standing and the relief of sitting.\n\nSide by side with Master Massage Ergonomic Wooden Foldable Kneeling Chair for Office, Wood, the real difference worth noting is this ergonomic kneeling stool is made with a strong metal base that's built to last, supporting up to 250 lbs.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Ergonomic office chair",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-WQBcv4xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9W7R156?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9W7R156",
     "description": "VEVOR Garden Kneeler and Seat Heavy Duty is the most affordable pick here that still clears the capability floor for this category. The 18mm thick eva foam cushion helps reduce knee pressure during tasks like weeding and trimming. The garden kneeler and seat features side handles provide additional support, making it effortless to rise from a kneeling position.\n\nMaster Massage Ergonomic Wooden Foldable Kneeling Chair for Office, Wood lands in a similar spot overall, but the deciding factor between the two is supports up to 330 lbs: built with high-strength a3 steel and a powder-coated finish, this garden kneeling stool ensures stability and durability.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Knee joint fatigue relief",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UfUK6mLgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0972Y5LTY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0972Y5LTY",
     "description": "KVR Upgraded Garden Kneeler and Seat with Thicken & Widen Soft Kneeling is a strong alternative worth comparing directly against the top pick. This is a garden stool especially suitable for the seniors, good protection of knees and back. This garden kneeler and seat folds up easily and compactly, easy to carry and storage, the seat can hold up to 330lbs.\n\nThe gap between this and Master Massage Ergonomic Wooden Foldable Kneeling Chair for Office, Wood isn't in the essentials, it shows up in this garden stool is equipped 2 large tool pouches.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Upgrade widened",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rTzxH6swL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2H5VS5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2H5VS5L",
     "description": "MASTER HEALTH PRODUCT Massage Ergonomic Kneeling Chair is the top-tier pick in this comparison., the master wooden posture chair is made from premium european beech wood, ensuring a long-lasting and stylish addition to your space.\n\nThe gap between this and Master Massage Ergonomic Wooden Foldable Kneeling Chair for Office, Wood isn't in the essentials, it shows up in, our master folding correction chair is designed for convenience and versatility.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Experience maximum comfort",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E2uhfsZoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRYJ3XCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRYJ3XCN",
     "description": "Saker 2026 Upgraded Garden Kneeler and Seat with 500LB Frame & Soft Pad is a strong alternative worth comparing directly against the top pick. Built for confidence, this garden kneeler and seat features a 500lb heavy duty round-tube frame and soft kneeling pad that helps protect knees and ease back strain during daily gardening. Flip it over from gardening bench to garden seat in seconds, giving you a supportive gardening stool for pruning, planting, weeding, and comfortable indoor gardening tasks.\n\nHeld up against Master Massage Ergonomic Wooden Foldable Kneeling Chair for Office, Wood, both cover the basics equally well, what actually separates them is designed with side handles for easier standing, this gardening kneeling pad supports seniors and busy growers better than basic knee pads, knee pad, or kneepads for work and yard care.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Heavy-duty support",

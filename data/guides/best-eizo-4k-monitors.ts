@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k2xoa0c1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D892Q9B3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D892Q9B3",
     "description": "Philips 27\" Computer Monitor 4K UHD IPS USB-C Charging HDR400 is the strongest all-around choice here. 27\" Ultraclear 4K uhd display enjoy exceptional detail with a 27-inch ips panel and 3840x2160 ultra HD resolution, delivering sharp visuals and accurate colors for work, entertainment, and content creation. Connect and charge compatible laptops with USB-C power delivery up to 65w, while transferring video and data through a single cable for a cleaner workspace.\n\nASUS VY27UQ 27 Inch 4K UHD IPS Computer Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27\" Ultraclear 4K uhd display enjoy exceptional detail",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R98Oj6zvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV1V12R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV1V12R7",
     "description": "ASUS VY27UQ 27 Inch 4K UHD IPS Computer Monitor is a low-cost pick that doesn't skip the essentials. High-resolution 4K display: 27-inch uhd (3840 x 2160) resolution display with ips 178 wide viewing angle for sharp and immersive visuals. HDR-10 support: enhances bright and dark areas, delivers lifelike viewing experience with superior contrast and color accuracy.\n\nAgainst Philips 27\" Computer Monitor 4K UHD IPS USB-C Charging HDR400, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-resolution 4K display",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uS+sUnuaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS2TCW9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS2TCW9L",
     "description": "LG 27UP650K-W 27-inch Ultrafine 4K UHD (3840 x 2160) IPS Computer Monitor is a strong alternative worth comparing directly against the top pick. Stunning image quality in 4K display - the 27-inch uhd 4K (3840 x 2160) ips display reproduces clear images and vibrant colors with up to 95% dci-p3 color gamut expression. Color your world - explore HDR content the way it was meant to be seen with up to 95% dci-p3 color gamut expression, an elevated color spectrum that brings brilliant color to life.\n\nNever in the dark - light up your gameplay with enhanced vision, a detail worth checking closely before choosing between this and Philips 27\" Computer Monitor 4K UHD IPS USB-C Charging HDR400.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning image quality in 4K display - the 27-inch uhd 4K",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4172aUcZvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2",
     "description": "ASUS TUF Gaming VG27UQ1A 27 Inch 4K 160Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. Features 3840 x 2160 resolution gaming monitor with ultra-fast 160hz refresh rate designed for professional gamers and immersive gameplay. Elmb sync technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nSet next to Philips 27\" Computer Monitor 4K UHD IPS USB-C Charging HDR400, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Features 3840 x 2160 resolution gaming monitor with ultra-fast",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415Rl26-C-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZ58V9S8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZ58V9S8",
     "description": "ViewSonic VX2776-4K-MHDU 27 Inch 4K UHD Monitor is a strong alternative worth comparing directly against the top pick. Simplify your home setup and reduce cable clutter with a single-cable USB-C connection that delivers fast data, audio, and video; enjoy 65w charging to keep your laptop powered for an organized and efficient workspace. Seamlessly connect your laptops, pcs, and macs with versatile input options; this monitor features USB-C, HDMI, and displayport inputs, providing the reliable compatibility needed for modern hardware and high-end media.\n\nAgainst Philips 27\" Computer Monitor 4K UHD IPS USB-C Charging HDR400, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning 4K ultra HD entertainment: elevate your home office with this 27 inch",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yMsGhCSrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08D291SYZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08D291SYZ",
     "description": "Eizo ColorEdge CS2740-4K-BK 27'' 4K UHD Color Accurate Professional Monitor is a strong alternative worth comparing directly against the top pick. 27-Inch wide gamut lcd with 3840x2160 resolution for the finest details. Wide color gamut with 99% adobergb and 100% srgb color space coverage.\n\nWeighing this against Philips 27\" Computer Monitor 4K UHD IPS USB-C Charging HDR400, displayport, HDMI, & USB type-c ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27-Inch wide gamut lcd with 3840x2160 resolution for the finest details",

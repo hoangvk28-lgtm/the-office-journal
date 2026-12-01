@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "96",
     "imageUrl": "https://m.media-amazon.com/images/I/31QTbz37LdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4JVT92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4JVT92",
     "description": "8mm) for different device thicknesses.\n\nOn price, it's actually priced above LORADAR Security Hardware Cable Lock Kit, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Keyed only, no combination version.",
     "specs": [
       "Adjustable arms for 11.1-15.7 in width, dual lock clips for thickness",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "232",
     "imageUrl": "https://m.media-amazon.com/images/I/41-X93oc2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YWS24QH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YWS24QH",
     "description": "Explicitly names Surface Book among compatible devices, fitting laptops with a 3x7mm security lock hole directly, or working with an anchor plate for Surface devices without one. 2 feet and rebounds to a compact 4-inch minimum size.\n\nOn the other side, Self-rolling cable is shorter than a fixed-length alternative.",
     "specs": [
       "3x7mm keyhole direct fit, or anchor plate for slotless Surface devices",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "10",
     "imageUrl": "https://m.media-amazon.com/images/I/31gR7UW3SIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3W9WKH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3W9WKH",
     "description": "A complete kit bundling a NanoSaver cable lock with a 3M adhesive anchor plate, ideal for Surface devices without a built-in security slot. Kensington documents the adhesive as tested for attachment reliability rather than an unspecified generic adhesive.",
     "specs": [
       "3M double-sided adhesive, tested for attachment reliability",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "420",
     "imageUrl": "https://m.media-amazon.com/images/I/413AVH2+RbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01C6T36EY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01C6T36EY",
     "description": "Explicitly names Microsoft Surface among compatible devices via the included anchor plate, alongside laptops with a Standard slot directly.\n\nThe real tradeoff against that pick: Adhesive anchor still carries cosmetic residue risk on removal.\n\nOn the other side, Listing itself warns some models require the separate adhesive plate.",
     "specs": [
       "Anchor plate for Surface, plus Standard slot laptop head",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "33",
     "imageUrl": "https://m.media-amazon.com/images/I/31a18CQh4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P",
     "description": "5mm audio port rather than adhesive, avoiding cosmetic residue risk entirely. 7-meter cable and resettable 4-digit combination lock.\n\nOn the other side, Occupies the audio port while attached.",
     "specs": [
       "Audio-port anchor, Surface named compatible",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41mP2GJ3eWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM1RXZJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM1RXZJT",
     "description": "This is a different category worth disclosing directly: a data-security port blocker that physically seals USB-C ports to stop unauthorized charging or data transfer, not an anti-theft cable lock. It works on Surface devices with USB-C ports among other laptops and tablets.\n\nOn the other side, No confirmed review count for this listing.",
     "specs": [
       "Physically seals USB-C ports against unauthorized charging or data access",

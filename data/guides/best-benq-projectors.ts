@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ThgS0VZ-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076MHKTFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076MHKTFH",
     "description": "BenQ TH671ST 3000 Lumens 1080p Short Throw Home Entertainment Projector is the top pick in this comparison. Projector, comes with native full HD 1080p resolution, 92% rec. Ultra-fast low input lag and a refresh rate that matches the max output of xbox one x & ps4 pro ensure ultra-smooth gaming experiences without motion blur to keep you on the top of your game.\n\nTake the action to the big screen by projecting a 100 inch screen from just 5 feet away, which is the main thing that distinguishes this pick from BenQ TH575i 1080p Home Projector.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Unparalleled picture quality",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QUMBkGpdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7T3RBGJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7T3RBGJ",
     "description": "BenQ TH575i 1080p Home Projector is a strong alternative worth comparing directly against the top pick. 120\" big screen: enjoy a vibrant 120-inch big-screen experience even with the lights on. Comes with an officially licensed google tv dongle for endless streaming.\n\n7ms low input lag ensures an ultra-smooth and responsive experience.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "120\" big screen: enjoy a vibrant 120-inch",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MdgFHTPwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D485KG39?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D485KG39",
     "description": "BenQ TK710 4K HDR Laser 3200 Lms Home Entertainment Movie& Gaming Projector is a strong alternative worth comparing directly against the top pick. This tv projector is great addition to your home theater set up. Enjoy superior saturation and vibrant colors while eliminating the hassle of frequent lamp replacements.\n\nTrue 4K uhd with hdr10/hlg: rich detail and improved contrast for movies, sports and gaming, which is the main thing that distinguishes this pick from BenQ TH671ST 3000 Lumens 1080p Short Throw Home Entertainment Projector.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Brighten your living room",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31la4Z11aFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTNNJDTG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTNNJDTG",
     "description": "BenQ MW560C WXGA Business Projector for meeting rooms 4000 Lumens is a strong alternative worth comparing directly against the top pick. 4000 ANSI lumens high brightness and 20000:1 contrast deliver stunning display presentations.\n\nExclusive data review mode showcases every letter and digit with clarity, which is the main thing that distinguishes this pick from BenQ TH671ST 3000 Lumens 1080p Short Throw Home Entertainment Projector.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Brilliant image quality",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yHS9+RRIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CJGQ9MJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CJGQ9MJ",
     "description": "2ms Latency is a strong alternative worth comparing directly against the top pick.\n\nBenQ TH671ST 3000 Lumens 1080p Short Throw Home Entertainment Projector is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Tk700 vs tk700sti: tk700 utilizes standard throw"
@@ -346,7 +346,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zlEmrUmfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D486MJN9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D486MJN9",
     "description": "BenQ TK710STi 3200 Lumens 4K HDR Short Throw Home Entertainment Projector is the priciest pick in this lineup. This tv projector is great addition to your home theater set up. Enjoy superior saturation and vibrant colors while eliminating the hassle of frequent lamp replacements.\n\n709 color coverage is what tips the choice one way or the other.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Brighten your living room",
@@ -374,7 +374,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uZzRRz-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB",
     "description": "Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth is the most affordable pick here that still clears the capability floor for this category. A roku account and internet connection are required for activation (creating an account is free). A simple and fast home screen: enjoy a simple projector interface with intuitive navigation, quick search, and personalized recommendations.\n\nThe gap between this and BenQ TH671ST 3000 Lumens 1080p Short Throw Home Entertainment Projector isn't in the essentials, it shows up in 1080p full HD resolution: enjoy your favorite movies and tv shows in stunning high-definition picture quality for enhanced clarity and detail.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Roku account and internet connection are required",
@@ -402,7 +402,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41j+2OvXcmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CK3K8G8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CK3K8G8J",
     "description": "2ms Response time ANSI 3300 Lms is a strong alternative worth comparing directly against the top pick. True 4K uhd, hdr10 + HDR-pro: experience games in stunning clarity & detail, this 4K gaming projector showcases every pixel with precision & vibrancy. Experience gaming with zero latency with response times as quick as 4ms (1080p@240hz).\n\n3x zoom, which is the main thing that distinguishes this pick from BenQ TH671ST 3000 Lumens 1080p Short Throw Home Entertainment Projector.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "True 4K uhd, hdr10 + HDR-pro",

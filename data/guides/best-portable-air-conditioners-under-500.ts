@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31j-NMIDBIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTHGM7NM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTHGM7NM",
     "description": "10,000 BTU Portable Air Conditioners is the top pick in this comparison. The 10,000 btu portable air conditioners will provide powerful cooling air for rooms up to 450 sq. This portable ac acts as a fan, air cooler and dehumidifier.\n\nCompared with Tehanld 12000 BTU Portable Air Conditioner, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: our ac unit portable feature an easily-read deluxe pcb display and a big soft-touch control panel, which could be effortlessly switched the power, mode, fan speed, temperature, timer and lock setting.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The 10,000 btu portable air conditioners will provide powerful",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fzkmQBVJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR4LPW14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR4LPW14",
     "description": "Tehanld 12000 BTU Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. More than just a portable ac, this unit combines cooling, dehumidifying, fan, and sleep functions in one compact design.\n\n1 ceer rating for efficient cooling and lower energy use.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Delivering powerful 12,000 btu (ashrae) / 8",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41x89y2jRsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B098BJB1MF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B098BJB1MF",
     "description": "SereneLife Portable Air Conditioner 14,000 BTU with Built-in Dehumidifier is a strong alternative worth comparing directly against the top pick. Infuse a chilling super satisfying environment into every hot place you go to in your home or office with 14,000 btu of portable cooling power. A dehumidifier, and a fan, all 3-in-1: a chilly room temperature from a room air conditioner is not always the requirement, because of which it comes with a built-in dehumidifier and a fan mode with 3 speed settings.\n\nAgainst 10,000 BTU Portable Air Conditioners, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: serenelife’s portable ac unit for rooms comes with loads of features for ultimate convenience.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Infuse a chilling super satisfying environment into every hot",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IYlPJTKPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWJ4",
     "description": "BLACK+DECKER Smart Portable Air Conditioner with Heat is the priciest pick in this lineup. Our 14,000 btu ashrae (10,200 btu sacc) air conditioner also offers 10,000 btu heat for cold winter months. 09) in rooms up to 700 sq.\n\nSet it next to 10,000 BTU Portable Air Conditioners and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: our portable ac unit comes with a full function remote control that features a follow me function, which allows the remote to act as a thermostat for precise temperature control.\n\nGo with this pick if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Our 14,000 btu ashrae (10,200 btu sacc) air conditioner also",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310btoeFbdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5324H1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5324H1H",
     "description": "Uhome 12000 BTU Portable Air Conditioner w/Heater up to 450 Sq. Ft is a strong alternative worth comparing directly against the top pick. It is well known that machines with refrigerants are not intended to be used near open flames or heat sources.\n\nSet it next to 10,000 BTU Portable Air Conditioners and the two are closely matched on the fundamentals, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "It is well known that machines with refrigerants are not intended"
@@ -333,7 +333,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313SDob3FIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HCZ4QXJF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HCZ4QXJF",
     "description": "Garvee 14,000 BTU AC Unit, 3-in-1 Portable Air Conditioner and is built around 3-in-1 portable air conditioner: enjoy cool air, positioning it for under 500 buyers specifically.\n\nComfort Sleep Mode is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 500, though as with any appliance purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "3-in-1 Portable Air Conditioner: Enjoy cool air",
@@ -360,7 +360,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NTecSYRgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQW6R81R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQW6R81R",
     "description": "Midea 8,500 BTU ASHRAE Portable Air Conditioner, Cools up to 150 Sq. And is built around smartcool - midea 8,500 btu ashrae (5,000, positioning it for under 500 buyers specifically.\n\nSMART CONTROL - Control your portable AC is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 500, though as with any appliance purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "SMARTCOOL - Midea 8,500 BTU ASHRAE (5,000",

@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q3ydwMC+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9PBGGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9PBGGW",
     "description": "A full 240-function scientific calculator paired with an LCD writing tablet and a dual-line display, appropriate for students working through math or physics problems who want scratch space alongside real calculation power. Genuine 240-function scientific calculator, not a basic model. On value, which is worth weighing if cost is your deciding factor between the two. On the other side, Verify current review data on the listing.",
     "specs": [
       "240-function scientific calculator",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51Tluu64-9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WYD8GLN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WYD8GLN",
     "description": "An even higher 349-function scientific calculator with solar power, reducing battery dependency for the calculator portion specifically, paired with the same writing tablet convenience.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "349-function scientific calculator",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41HqMZpdACL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K4136SF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K4136SF",
     "description": "5 inch writing tablet, appropriate for everyday office arithmetic rather than scientific or engineering calculations.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "12-digit basic calculator",

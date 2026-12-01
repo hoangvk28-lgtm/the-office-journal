@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UTK6IqgDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8B9VQZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8B9VQZQ",
     "description": "Stripes Velvet Home Office Desk Chair is the strongest all-around choice here. This chair is made of high quality corduroy fabric. Height adjustablewith adjustable height functionality, this chair ensures that you can easily find your preferred seating position.\n\nOur rotary office chairs are made of high-quality velvet to provide well suited comfort, a detail worth checking closely before choosing between this and Upholstered Armless Office Chair Fabric Swivel Home Desk Chair with Wheels.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "High quality velvet fabric",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416XI7h9OWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCRSVM33?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCRSVM33",
     "description": "Upholstered Armless Office Chair Fabric Swivel Home Desk Chair with Wheels is the premium option here, positioned above the rest on price. Product dimension-this upholstered office chair offers a spacious seating area.\n\nStripes Velvet Home Office Desk Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "360°Swivel and height adjustment - our office desk chair",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516NRQs2leL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5W84M5D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5W84M5D",
     "description": "BRTHORY Fabric Office Chair High Back Ergonomic Executive Chair Flip Arms is a strong alternative worth comparing directly against the top pick. High-back design with built-in lumbar support follows your spine’s natural curve to help reduce pressure during extended sitting. Crafted with durable breathable cloth fabric, this office chair provides a soft and comfortable seating experience without the stuffiness of traditional materials.\n\nStripes Velvet Home Office Desk Chair covers similar ground, though adjust the seat height to match different desk setups and users is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic office chair for long hours working",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UI+7rXvDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4QC3D81?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4QC3D81",
     "description": "Comfortable Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. Featuring thick double-layer padding on both the seat and backrest, this office chair provides plush comfort and reliable support throughout the day. Designed with a supportive curved backrest and padded armrests, this desk chair promotes a comfortable sitting posture while helping reduce everyday fatigue.\n\nCustomize your seating position with easy height adjustment to match different desks and users, a detail worth checking closely before choosing between this and Stripes Velvet Home Office Desk Chair.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Double-layer cushioning for enhanced comfort",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419OqUuTmkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV2HZTRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV2HZTRG",
     "description": "Sweetcrispy Armless Vanity Chair is the best-value option in this roundup, priced lowest without a real capability gap. This armless office desk chair is wrapped in soft polyester and filled with thick sponge cushioning that keeps its shape. With a clean, modern look and smooth-rolling wheels, this vanity chair with wheels is made to move effortlessly from desk to vanity to study nook, well suited fit for apartments, bedrooms, dorms, or home offices.\n\nHeld up against Stripes Velvet Home Office Desk Chair, both cover the basics equally well, what actually separates them is absolutely no complicated instructions, no special tools.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "All day comfort you can feel",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qdZiUx3fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG7ZVD13?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG7ZVD13",
     "description": "Amseatec Small Desk Chair is a strong alternative worth comparing directly against the top pick. Ergonomic comfort for long time sitting - an ergonomically 3 stages backrest provides excellent support to neck, back and rumpbone individually. Combines artistic sensibility with easy care, breathable and comfortable.\n\nSet next to Stripes Velvet Home Office Desk Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic comfort for long time sitting - an ergonomically 3 stages",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sKebwkgaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YFSDCP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YFSDCP",
     "description": "500LBS Drafting Chair is a strong alternative worth comparing directly against the top pick. Experience superior lumbar and back support with the high backrest of our 500lbs drafting chair. 3 inches, making it a well suited match for various desk heights and standing work setups.\n\nWeighing this against Stripes Velvet Home Office Desk Chair, this high back padded drafting chair is engineered with safety in mind ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Enhanced safety with high",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jkMlUVE0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XR1JD6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XR1JD6F",
     "description": "Nrizc Velvet Office Desk Chair is a strong alternative worth comparing directly against the top pick. This velvet make up chair adopts fashionable design and popular color. The cushion, armrest and backrest, which are made of superior velvet and high density foam, are cast in one piece with good stitching.\n\nSet next to Stripes Velvet Home Office Desk Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Modern design",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O1fry8OcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KXVYGSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KXVYGSF",
     "description": "5\" Wired Studio Monitors Pair is the top pick in this comparison. Latency free wired connection - engineered for zero-latency audio monitoring, these wired desktop speakers provide a pure, uninterrupted signal well suited to live streaming, gaming, podcasting, and studio work. Studio-grade sound - upgrade your built-in computer speakers with crystal-clear, bi-amplified power that delivers professional studio monitor quality directly to your desktop.\n\n5-inch kevlar woofers - designed for ultimate acoustic performance, the black kevlar low-frequency drivers provide a smooth, punchy bass response tailored for music production and recording.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Latency free wired connection - engineered for zero-latency audio",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fY2ymSB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C88ZB3D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C88ZB3D9",
     "description": "5 Powered Studio Monitors is a strong alternative worth comparing directly against the top pick. True studio sound for music production, gaming, movies, streaming, and everyday audio. 50 watts of built-in amplification drives clear, dynamic sound at any volume, powerful enough to fill the room, clean enough to hear every detail.\n\n5” woven-composite woofers deliver deeper, tighter bass while 1” silk-dome tweeters smooth out harshness for clear, balanced highs across the full range (80 hz, 20 khz).\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "True studio sound for music production, gaming, movies, streaming",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-+U7x65uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2F4T9RJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2F4T9RJ",
     "description": "5 Powered Studio Monitors (True studio sound for music) is a strong alternative worth comparing directly against the top pick. True studio sound for music production, gaming, movies, streaming, and everyday audio. 50 watts of built-in amplification drives clear, dynamic sound at any volume, powerful enough to fill the room, clean enough to hear every detail.\n\n5” woven-composite woofers deliver deeper, tighter bass while 1” silk-dome tweeters smooth out harshness for clear, balanced highs across the full range (80 hz, 20 khz).\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "True studio sound for music production, gaming, movies, streaming",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3180Q36LZLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZZ5ZZY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZZ5ZZY",
     "description": "5\" Creative Reference Powered Studio Monitors with Tone Knob and is a strong alternative worth comparing directly against the top pick. 5 the best studio monitors, gaming speakers and party speakers, all wrapped into one. 5 to just about anything.\n\n5\" Wired Studio Monitors Pair, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: use the tone knob to shape the sound, starting with the transparent response you expect from studio monitors.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Mackie cr3.5 creative reference powered studio monitors combine",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413HdG+pxqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GP56OYA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GP56OYA",
     "description": "5\" Near Field Studio Monitor (Pair) is the priciest pick in this lineup. The natural high-frequency response of the 1-inch low-mass, silk-dome transducers (tweeters) provide superior stereo imaging from nearly any listening angle. ¼-inch trs balanced inputs on the back panel for professional audio devices, unbalanced rca inputs for consumer electronics, plus a convenient front-panel ⅛-inch trs stereo aux input for your phone.\n\n5\" Wired Studio Monitors Pair and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: high- and low-frequency tuning controls allow you to customize your audio output for your ears, room size, and speaker orientation.\n\nChoose this if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The natural high-frequency response of the 1-inch low-mass",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fY2ymSB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C88ZB3D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C88ZB3D9",
     "description": "5 Active Near and is built around trusted studio-quality sound, positioning it for under 200 buyers specifically.\n\nPOWERFUL, DISTORTION-FREE SOUND is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 200, though as with any audio equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "TRUSTED STUDIO-QUALITY SOUND",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vk2IqOJ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084Z8X1TK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084Z8X1TK",
     "description": "PreSonus Eris E7 XT 2-Way Active Studio Monitor with EBM Waveguide (Pack of 1) is a strong alternative worth comparing directly against the top pick. 55-inch woven composite low-frequency transducer gives deep lows. 25-inch (32 mm), ultra-low-mass, silk-dome, high-frequency transducer provides smooth highs.\n\n5\" Wired Studio Monitors Pair on paper, so the real decision comes down to a specific detail rather than a big capability gap: now comes included with studio one prime and studio magic plug-in suite, over $1000 usd worth of music production software.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "6.55-inch woven composite low-frequency transducer gives deep",

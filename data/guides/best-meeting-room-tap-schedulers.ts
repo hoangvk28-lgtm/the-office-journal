@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Nxlf1+oaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00D2YCCDO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00D2YCCDO",
     "description": "Mead Classroom Wall Scheduler is the top pick in this comparison. Keeps everyone on time and on task. 10 Pockets and double sided dry erase cards allow for customization.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Keeps everyone on time and on task",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11+jRpKjB0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXGWLQNB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXGWLQNB",
     "description": "1\" Touchscreen is a strong alternative worth comparing directly against the top pick. Designed for seamless integration with video conferencing systems through network connectivity for efficient meeting control. Features an intuitive touch-based control panel for easy navigation and meeting management.\n\nSet next to Mead Classroom Wall Scheduler, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Designed for seamless integration with video conferencing systems through network connectivity for efficient meeting control",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zq8vlTaZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLHR4WDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLHR4WDG",
     "description": "Yealink ROOMPANEL E2 8 in. Android Based E2 Version Room Scheduling Panel Black is a strong alternative worth comparing directly against the top pick.\n\nMead Classroom Wall Scheduler is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Maximum video resolution",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O7erkrvnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX1WG8N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX1WG8N7",
     "description": "PoE Texas 8\" Conference Room Scheduler with Color Changing LED Status is a strong alternative worth comparing directly against the top pick. This 8-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance. The pre-installed dash app syncs with all major business calendar platforms including zoom rooms, microsoft teams, outlook 365, google workspace, robin, skedda, and yarooms.\n\nMead Classroom Wall Scheduler is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "8-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DNjTiPoyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZMNM8MS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZMNM8MS",
     "description": "Yealink Roompanel E2 All-in-One Meeting Room Scheduling Panel, 1303172 is a strong alternative worth comparing directly against the top pick.\n\nMead Classroom Wall Scheduler is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "See full specifications on the product listing"
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rAjinFZNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WXVWHZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WXVWHZ3",
     "description": "Joan 6 Pro Black: Wireless Meeting Room Scheduler: 6 Inch Tablet E Ink Carta is a strong alternative worth comparing directly against the top pick. Pro, an e-paper conference room booking display, seamlessly syncs with your company calendar (workspace, exchange, office 365, and icalendar). No need for complicated installations!\n\nMead Classroom Wall Scheduler is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Seamless meeting room management",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Hy+VNnvKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWNWQ8K1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWNWQ8K1",
     "description": "10pcs NFC Stickers NFC Tags Sticker NTAG215 NFC Rewritable Black Tags NFC is a low-cost pick that doesn't skip the essentials. Good choice as a small gift for your friend or family. High quality ntag215 chip, with 504 bytes of available ndef memory.\n\nSide by side with Mead Classroom Wall Scheduler, the real difference worth noting is the round sticker is self-adhesive and easy to stick on books, tables, walls and most surfaces.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "About product",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21ouMuVflzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXN6M15V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXN6M15V",
     "description": "7H-952000085 Meeting Room Touch Controller with PoE Connectivity is the priciest pick in this lineup. Professional meeting room touch controller with intuitive interface for seamless meeting management and room control. Features power over ethernet (poe) capability allowing single-cable installation for both power and network connection.\n\nWeighing this against Mead Classroom Wall Scheduler, sleek graphite finish complements modern meeting spaces while maintaining a professional appearance ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Touch controller",

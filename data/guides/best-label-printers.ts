@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WSRxbOkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is the strongest all-around choice here. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nSet next to MUNBYN Bluetooth Thermal Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "For home and small business",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419715Lq0uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB",
     "description": "MUNBYN Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Designed as a thermal printer, it lasts up to 970,000 labels, six times more than ordinary devices. 8% of label misalignment and delivers precision for flawless packaging and shipping labels.\n\nSUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Versatile label sizes for more uses",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FPHmqZLIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888",
     "description": "Nelko Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Download the \"nelko\"app to print via bluetooth on your nelko bluetooth thermal label printer for ios and android. For windows (7 and later), mac os, chrome os, you can connect the desktop label printer via USB cable.\n\nSUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Go wireless by bluetooth",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41biwFco7ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MTYE0X6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MTYE0X6",
     "description": "Brother QL-820NWB Professional is the premium option here, positioned above the rest on price. Also offers a USB host interface for use with a peripheral such as a scanner.\n\nUltra fast, up to 110 standard address labels per minute with black text at 300dpi, a detail worth checking closely before choosing between this and SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Flexible connectivity the ql 820nwb network label printer features bluetooth wireless technology",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418T-SRI08L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75",
     "description": "SUPVAN E11 Keyboard & Bluetooth Label Maker Machine with 4 Tapes is a strong alternative worth comparing directly against the top pick. 3\"), ideal for on-the-go labeling. 2\" margin, just 1/5 the size of others; saves material while improving label efficiency.\n\nSUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print directly via the keyboard for quick frequent labeling",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nAgainst SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",

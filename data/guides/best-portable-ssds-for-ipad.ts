@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,340 Amazon ratings",
     "reviews": "2,340 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31HBU-HAxoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M",
     "description": "Explicitly marketed and tested for iPad compatibility. On price, it's actually priced above Samsung T7 Portable SSD 1TB Titan Gray, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Power draw impact on iPad battery not independently benchmarked here.",
     "specs": [
       "Dual USB Type-C and Type-A connectors",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 21,124 Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "On the other side, Power draw impact on iPad battery not independently benchmarked.",
     "specs": [
       "Up to 1,050MB/s",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,542 Amazon ratings",
     "reviews": "3,542 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PngdJb7FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8",
     "description": "On the other side, Not explicitly tested for direct video-editing workflows.",
     "specs": [
       "Up to 1,050MB/s",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 91,365 Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "The real tradeoff against that pick: Higher price than the budget picks in this guide.\n\nOn the other side, Power draw impact on iPad battery not independently benchmarked.",
     "specs": [
       "Rated IP65 water and dust resistance",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 10,968 Amazon ratings",
     "reviews": "10,968 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-T4nAAufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY",
     "description": "On the other side, Verify read/write vs. Read-only access for your specific iPadOS version.",
     "specs": [
       "Up to 800MB/s",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tFFRThURL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB217D82?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB217D82",
     "description": "The AFIING is the largest pad here, 55 x 24 inches, enough to cover most of a standard desk including under a monitor. It is PU leather, which wipes clean, with a soft suede backing designed to keep it from shifting.\n\nIt was under $30 at the time of writing. Check your desk is at least 55 inches wide, or the edges will overhang.",
     "specs": [
       "Size: 55 x 24\"",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "The Aothia is a low-cost PU leather protector at 23.6 x 13.7 inches, which is compact rather than extra-large: enough for a laptop, or a compact keyboard and mouse.\n\nIt's included as a budget alternative, but it won't cover a full desk.",
     "specs": [
       "Size: 23.6 x 13.7\"",
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fbr5QGnDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL",
     "description": "The KTRIO is a low-cost cloth pad, 31.5 x 11.8 inches, with a micro-weave surface designed for mouse control and stitched edges to resist fraying.\n\nIt covers a keyboard and mouse but is shallow and standard size, not extra-large.",
     "specs": [
       "Size: 31.5 x 11.8\"",
@@ -126,7 +126,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oQvh4OHlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B",
     "description": "The YSAGi Leather Desk Protector is a plain PU leather pad described as protecting against scratches, stains, spills, heat and scuffs.\n\nYSAGi sells several sizes; this listing's summary doesn't state which, so confirm it's the large size you want. It cost about $4 more than the other YSAGi listing here at the time of writing.",
     "specs": [
       "Surface: PU leather",
@@ -156,7 +156,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CF62OPpgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X",
     "description": "This YSAGi listing has the same description as the one above and was about $10 at the time of writing.\n\nAs with the other listing, confirm the size before buying; it may be smaller than an extra-large pad.",
     "specs": [
       "Surface: PU leather",
@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11z29s4uvKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC",
     "description": "The SteelSeries QcK is one of the best-known cloth gaming surfaces; SteelSeries says over 10 million have been sold and that the surface is tested by a mouse sensor manufacturer. This listing references the XXL size.\n\nIt costs more than most cloth pads here, and the listing summary doesn't state dimensions, so confirm the size variant.",
     "specs": [
       "Surface: cloth (QcK)",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fo7BZCr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFLJ1H8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFLJ1H8J",
     "description": "The iCasso is a decorative pick, 35.4 x 15.7 inches, with a pink floral print on a lycra surface over a rubber base.\n\nIt's a generous standard size rather than extra-large, covering keyboard and mouse but not a monitor stand.",
     "specs": [
       "Size: 35.4 x 15.7\"",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21vQwbaH9vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FDDSLR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FDDSLR3",
     "description": "The Black Shark is the extra-large cloth option: 47.2 x 23.6 inches and 3mm thick, enough for a monitor stand, keyboard, mouse and headphones, with a soft cloth surface for smooth mouse movement.\n\nIt was the most expensive pad here at the time of writing, and cloth needs spot-cleaning after spills.",
     "specs": [
       "Size: 47.2 x 23.6 x 0.12\" (1200 x 600 x 3mm)",

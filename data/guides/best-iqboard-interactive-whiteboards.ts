@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JwAk52DvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL",
     "description": "COOLHOOD's 65-inch board runs an octa-core (4 A73 + 4 A53) processor with Android 13 and 128GB storage, backed by 20-point multi-touch with a 6ms response time and plus-or-minus 1mm precision for smooth annotation and sketching.\n\nAn open app ecosystem with enterprise-grade security lets IT admins install whatever apps a specific deployment needs, and QR-code file sharing speeds up distributing notes without cables. The stand ships separately from the wall mount due to its size, worth planning for before installation day.",
     "specs": [
       "65in 4K, Android 13, 20-point touch",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H6jjOB3ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75",
     "description": "The NewBoard 65E is Google EDLA-certified, meaning full Google Play Store, Workspace, and Education Suite access with enterprise-grade privacy protection and regular OTA updates, not just an Android skin with app-sideloading.\n\nAndroid 14 with 8GB RAM and 64GB storage keeps multitasking smooth, and 50-point multi-touch lets up to 10 users write simultaneously, a high concurrent-user ceiling for classroom or brainstorming use. Wireless casting supports up to 16 devices at once.",
     "specs": [
       "65in 4K, EDLA-certified Android 14",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L8G06liXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4",
     "description": "7 billion colors and a 1200:1 contrast ratio, running Android 14 on an A16 processor with 8GB RAM and a generous 256GB of storage, more than most rivals in this comparison.\n\n8mm and 8mm pen tip recognition, and an OPS expansion slot lets buyers add a Windows module later without replacing the whole unit. A built-in 48MP AI camera and microphone round out the collaboration hardware.",
     "specs": [
       "55in 4K, 256GB storage, 60-point touch",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GFRZhBw4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BC37HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BC37HB",
     "description": "The Pro version steps up JAV's line with a 48MP AI camera, 100W soundbar, and an 8-array microphone with 180-degree pickup plus AI noise suppression, voice enhancement, and echo cancellation, a serious video conferencing hardware set.\n\nAI-powered teaching aids include OCR text recognition, palm-erase technology, multi-finger zoom, and preloaded sports/creative templates for coaching scenarios. Face recognition and speaker tracking let the camera automatically frame whoever is speaking during a meeting.",
     "specs": [
       "55in 4K, 48MP AI camera, 100W soundbar",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O9OscQVSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN",
     "description": "JAV's board carries genuine Google EDLA certification with screen lock and USB password protection for data confidentiality, plus secure wireless file sharing via QR code that doesn't compromise security during collaboration.\n\nAndroid 14 with 8GB RAM and 128GB storage handles heavy workloads, and 4mm anti-glare tempered glass on the 4K touchscreen keeps images bright and sharp with minimal reflections even in brightly lit rooms, with a built-in camera for remote conferencing.",
     "specs": [
       "55in 4K, EDLA-certified Android 14",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cH5nX6yuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ28CG28?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ28CG28",
     "description": "QIXZOCV integrates a full computer (8GB RAM, 128GB ROM), 4K display, professional conferencing tools, and interactive software into one unit, eliminating the need for separate projectors, PCs, and conferencing gear that other setups require piecemeal.\n\nA 13MP auto-focus camera, 8-array microphone, and dual 20W speakers handle video conferencing, while wired and wireless screen sharing supports up to 4 simultaneous sources with split-screen comparison, useful for evaluating multiple student submissions or data sets side by side.",
     "specs": [
       "55in 4K, 8GB RAM, 128GB ROM",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yWMEcVfML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFQCBFR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFQCBFR",
     "description": "HORION's board uses a 4K anti-glare 40-point touchscreen rated under 30ms latency, with 4-way split-screen collaboration, BYOM conferencing, and direct touchback control that lets you operate a connected laptop right from the big display.\n\n2 keep the system stable, and dual 20W built-in speakers support external cameras and mics for buyers who want to use existing conferencing gear. The 18-month warranty is longer than several rivals' standard terms.",
     "specs": [
       "65in 4K, 40-point touch, under 30ms latency",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lhnQRgSDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB3VD3VT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB3VD3VT",
     "description": "The 75-inch Shiarffe X5 shares its 86-inch sibling's industrial-grade reinforced chassis built for daily K-12 use, Google EDLA certification with zero subscription fees, and consistent sizing across the 55/65/75/86-inch range.\n\n4K anti-glare IPS screen with 20-point multi-touch and automatic brightness adjustment carries over, and select models include an integrated camera for hybrid learning, with wall-mount hardware included and mobile carts available separately.",
     "specs": [
       "75in 4K, industrial-grade construction",

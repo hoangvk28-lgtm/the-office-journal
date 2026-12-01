@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41AciyKwigL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ7TQVBW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ7TQVBW",
     "description": "From Dragon Touch, a brand with an existing track record building budget Android tablets, at a moderate price with an interactive touchscreen interface.\n\nThe chore chart feature adds real organizational function beyond a basic calendar app, useful for a desk or kitchen counter that doubles as a family task hub.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "10.1 inch interactive touchscreen",
@@ -207,7 +207,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51BHkAZaKEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY3FYHGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY3FYHGF",
     "description": "1 inch screen size as the Dragon Touch pick, with no subscription requirement explicitly confirmed.\n\nA newer brand than Dragon Touch, but the confirmed subscription-free operation is a meaningful long-term cost advantage over unconfirmed alternatives.",
     "specs": [
       "10.1 inch touchscreen",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/413qIxwyFZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMRM3WT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMRM3WT",
     "description": "1 inch touchscreen positioned at the top of this comparison's price range, marketed with a broad electronic-organizer feature set beyond a basic calendar view.\n\nVerify current subscription terms directly on the listing, since this wasn't explicitly confirmed subscription-free in our research.\n\n1 inch tablets in this comparison.",
     "specs": [
       "10.1 inch touchscreen",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/418VBQ43fnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXFR4YR2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXFR4YR2",
     "description": "Worth comparing feature-by-feature against the cheaper Cotoala pick, since screen size alone doesn't explain the price gap between the two.\n\n6 inch size from the same brand.",
     "specs": [
       "10.1 inch touchscreen",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41NUEI-nAdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9V811L6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9V811L6",
     "description": "The largest screen and highest price among this specific comparison's tablet-style options, from the most established brand in the family-calendar category.\n\nThis moves beyond a simple desk tablet into a larger dedicated display, worth the premium if brand track record and screen real estate matter more than staying compact.\n\n1 inch tablets in this comparison.",
     "specs": [
       "15 inch touchscreen",

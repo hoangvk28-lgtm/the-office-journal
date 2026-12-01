@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412GOWawq7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2",
     "description": "KNAON Shipping Thermal Label Printer is the strongest all-around choice here. Knaon y41bt bluetooth shipping label printer enables wireless printing. This printer ensures seamless USB connectivity with macos, windows (7 and above), chromeos, and linux.\n\nSet next to IDPRT ID880 Industrial Thermal Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Bluetooth wireless connection",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aIJSjXQFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPR25SGQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPR25SGQ",
     "description": "IDPRT ID880 Industrial Thermal Label Printer is the top-tier pick in this comparison. Easy setup, start printing in minutes - connect the included USB cable or ethernet cord, download the driver via the qr code in the manual or from the idprt official website, and start printing. Print crisp, smudge-proof labels at speeds up to 6 inches per second.\n\nKNAON Shipping Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Commercial grade thermal printer for high-volume operations",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FPHmqZLIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888",
     "description": "Nelko Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Download the \"nelko\"app to print via bluetooth on your nelko bluetooth thermal label printer for ios and android. For windows (7 and later), mac os, chrome os, you can connect the desktop label printer via USB cable.\n\nKNAON Shipping Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Go wireless by bluetooth",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419715Lq0uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB",
     "description": "MUNBYN Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Designed as a thermal printer, it lasts up to 970,000 labels, six times more than ordinary devices. 8% of label misalignment and delivers precision for flawless packaging and shipping labels.\n\nSet next to KNAON Shipping Thermal Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Versatile label sizes for more uses",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p5K6MV+EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3",
     "description": "HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is a strong alternative worth comparing directly against the top pick. N40 thermal label printer features automatic calibration, smart paper ejection to prevent jams and waste. This shipping label printer ensures seamless USB connectivity with windows (7 and above), macos, linux.\n\nThis thermal printer is designed for both commercial and home use, which is the main thing that distinguishes this pick from KNAON Shipping Thermal Label Printer.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Wireless bluetooth connectivity",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nAgainst KNAON Shipping Thermal Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",

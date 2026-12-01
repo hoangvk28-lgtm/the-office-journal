@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+cS+mzdAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4WGMT9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4WGMT9W",
     "description": "ZIIWIND Adjustable 2-Tier PC Stand is the top pick in this comparison. Adjustable PC tower stand for most computer cases: ziiwind adjustable PC stand fits most cpu towers and computer cases, keeping your desktop computer tower stable, elevated, and organized under desk or beside desk. Heavy duty cpu stand, 44 lb load capacity: this heavy duty computer case stand supports up to 44 lb and helps reduce floor contact, protecting your computer tower from dust, moisture, and accidental bumps.\n\nMonTEK Under Desk PC Mount is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Adjustable PC tower stand for most computer cases",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312Ac+IIv4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHVQ5T8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHVQ5T8N",
     "description": "MonTEK Under Desk PC Mount is the priciest pick in this lineup. Built from reinforced steel and tested to hold up to 66 lbs, this under desk PC mount securely supports gaming pcs, workstations, and standard computer towers without wobbling or shifting. Keep your workspace clean and organized by mounting your PC under the desk.\n\nWeighing this against ZIIWIND Adjustable 2-Tier PC Stand, worried about scratches on your PC? Ends up being the detail that matters most for most buyers.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Stable heavy-duty support",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31j4-i9EjqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H4DMLVH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H4DMLVH",
     "description": "HUANUO Monitor Stand is the best-value option in this roundup, priced lowest without a real capability gap. 09” storage space underneath the platform to organize office supplies.\n\nSide by side with ZIIWIND Adjustable 2-Tier PC Stand, the real difference worth noting is tools are not required for the monitor stand assembly.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Ergonomic height adjustment",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31t8nBX+HEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBB2W47P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBB2W47P",
     "description": "VIVO Black Heavy Duty Under Desk Large Office PC Mount is a strong alternative worth comparing directly against the top pick. This heavy-duty cpu holder conveniently mounts your PC to the underside of a desk to conserve floor space, protect your equipment, and provide easy access to ports. Designed to fit the majority of PC models on the market, this versatile mount features 5 different height settings ranging from 16” to 24” and adjustable width from 5” to 10”.\n\nAgainst ZIIWIND Adjustable 2-Tier PC Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Under desk PC mount",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hxCzq3j0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9",
     "description": "Liitrton Mobile CPU Stand Adjustable Computer Tower Stand Fits Most PC is a strong alternative worth comparing directly against the top pick. The PC stand has four casters that can rotate 360 ​​degrees.\n\nZIIWIND Adjustable 2-Tier PC Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Mobile cpu stand",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mlouH9-1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01M4P7EXU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01M4P7EXU",
     "description": "CPU Under Desk Mount Bracket is a strong alternative worth comparing directly against the top pick. This PC computer holder features a 360 degree swivel so that you can easily access the cables and ports on the back of the tower.\n\nThe gap between this and ZIIWIND Adjustable 2-Tier PC Stand isn't in the essentials, it shows up in hardware accessories and detailed installation guide are included with this computer tower holder.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Universal cpu mount",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415ztv69sUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9YH8SDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9YH8SDG",
     "description": "HOOBRO PC Stand, 2-Tier PC Tower Stand Fits Most Computer Towers, CPU Holder is a strong alternative worth comparing directly against the top pick. This computer tower stand features a 2-tier design with 3-height adjustment options to meet your diverse storage needs, optimize office space, and create an efficient and tidy working environment for you. The PC tower stand has four 360° swivel casters for easy movement, with 2 featuring brakes for secure fixation.\n\nZIIWIND Adjustable 2-Tier PC Stand covers similar ground, though the cpu stand cart is simple in structure is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Double-layer adjustable computer stand",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413pQoF8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL",
     "description": "ZUAVIALA Computer Tower Stand with Power Outlet is a strong alternative worth comparing directly against the top pick. Our PC stand with power outlet are made of strong, sturdy frames and solid metal construction.\n\nZIIWIND Adjustable 2-Tier PC Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Sturdy and compact computer tower cart",

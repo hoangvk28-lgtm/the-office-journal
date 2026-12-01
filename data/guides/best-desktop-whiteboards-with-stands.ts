@@ -147,7 +147,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31xK08Bp9kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3QDBPQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3QDBPQH",
     "description": "A glass board with a reversible wood stand, meaning the stand can be flipped or repositioned per the listing, offering more flexibility than a fixed one-position stand.\n\nThe wood construction gives a different aesthetic than the plastic or metal stands common on other picks in this guide, worth considering if you want the stand itself to look intentional on your desk.",
     "specs": [
       "Reversible wood stand",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ofaC4xQiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08R3V1YTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08R3V1YTB",
     "description": "A larger 16x12 inch board with a stand included, at a lower price than most other stand-equipped picks in this guide, giving more writing area per dollar if you don't need glass.\n\nDouble-sided in addition to the stand, so you get two writing surfaces on one freestanding unit.",
     "specs": [
       "Includes stand",
@@ -207,7 +207,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41FLEFa9xDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS",
     "description": "Same 16x12 size and stand inclusion as our value pick above, from a different brand, giving you a near-identical alternative if you prefer AMUSIGHT's specific build.\n\nThe stand supports the double-sided design, meaning it needs to hold the board steady from either face depending on which side you're using.",
     "specs": [
       "Includes stand",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+-w5AGGrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN",
     "description": "Here the stand does double duty as a keyboard stand, so the board's support structure is also elevating your keyboard, a more integrated use of desk space than a stand that only holds up the board.\n\nGlass and includes a drawer, so this pick combines stand, storage, and writing surface into one footprint.",
     "specs": [
       "Multi-function keyboard stand design",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MYxgVGDSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08V4QSPFD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08V4QSPFD",
     "description": "A 14x10 inch double-sided board with a stand, and the listing specifically calls out a magnetic calendar feature, meaning one side or an included accessory offers calendar-style content, verify via listing images for exact layout.\n\nMid-sized between our compact and larger stand-equipped picks, a reasonable middle ground on footprint.",
     "specs": [
       "Includes stand",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4139fisIqSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VL1QL8F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VL1QL8F",
     "description": "The lowest price of any stand-equipped board in this guide, 16x12 inches, double-sided, magnetic, and explicitly described as portable, suggesting a lighter-weight stand than some competing picks.\n\nA reasonable entry point if you want a freestanding board without paying extra for glass or added features.",
     "specs": [
       "Includes stand",
@@ -327,7 +327,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/21u3Y9nx6oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LSDSG52?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LSDSG52",
     "description": "The smallest stand-equipped board in this guide, explicitly labeled mini, meaning the stand footprint itself is likely the smallest here too, though exact dimensions aren't stated.\n\nDouble-sided and magnetic, useful if you want a minimal-footprint freestanding board rather than a larger stand setup.",
     "specs": [
       "Includes stand",

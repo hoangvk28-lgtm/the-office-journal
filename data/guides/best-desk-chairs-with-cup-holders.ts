@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4,180",
     "imageUrl": "https://m.media-amazon.com/images/I/31irI2uhBtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001YJGDY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001YJGDY8",
     "description": "This is the one relevant product for this search, an armrest-mounted cup holder originally designed for wheelchairs and mobility scooters but compatible with many standard office chair armrests given its 'nearly universal' fit claim and strong review history.\n\nBe aware this attaches to your existing chair's armrest rather than being a built-in feature, so verify your specific chair's armrest shape and width before ordering.",
     "specs": [
       "Armrest-mounted clamp",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "3,873",
     "imageUrl": "https://m.media-amazon.com/images/I/31TCjuvei2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDFRLKPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDFRLKPV",
     "description": "Honesty note: this well-reviewed PU leather chair does not include a built-in cup holder as a standard feature. We include it because it's a strong desk chair with adjustable arms, useful if you plan to pair it with the armrest cup holder accessory above.",
     "specs": [
       "PU leather upholstery",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,953",
     "imageUrl": "https://m.media-amazon.com/images/I/51cXeitIZML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGXH8F67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGXH8F67",
     "description": "Honesty note: this ergonomic mesh chair also does not include a built-in cup holder. Its flip-up armrests may or may not be compatible with the clamp-style cup holder accessory above depending on the armrest's exact width and shape, so verify before buying both together.",
     "specs": [
       "Ergonomic mesh back",

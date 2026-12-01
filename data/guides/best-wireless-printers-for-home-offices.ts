@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF",
     "description": "The DeskJet 4355 connects to a standard network WiFi setup through the HP Smart app, a guided process that walks through selecting your network and entering a password rather than assuming a WPS button exists. HP printers have a documented tendency to drop offline after sleep mode more than Brother or Epson models, worth knowing going in.\n\nIf your printer sits in a low-traffic room and goes idle for hours between print jobs, budget a few extra seconds after waking it to reconnect before your first print job goes through. It's a known pattern across the HP lineup rather than a defect specific to this model.",
     "specs": [
       "Network WiFi via HP Smart app setup",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21igSrZPOwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C",
     "description": "The PIXMA TS4320 connects over standard network WiFi with duplex printing built in, a compact single-tray unit suited to a small home office desk. Canon's setup app handles the connection in a few guided steps, with fewer forced account-creation complaints historically than some competitors.",
     "specs": [
       "Network WiFi, dual-band router compatible",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21U5jLy1DeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBTJLX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBTJLX6",
     "description": "42-inch OLED display gives the TS6520 a real edge for diagnosing wireless issues, plain status messages about connection state are easier to act on than a blinking light pattern when the printer appears offline. Duplex printing and an intuitive control panel round out the daily experience.\n\nLike other Canon PIXMA models in this list, setup runs through network WiFi with a guided app process rather than requiring a WPS button, which matters for anyone on a mesh router system like Eero or Google Nest WiFi that often lacks one.\n\nNo WPS-button dependency for setup.",
     "specs": [
       "Network WiFi with app-guided setup",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/418KMpgzGBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT8ZJ7ZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT8ZJ7ZC",
     "description": "The OfficeJet Pro 8125e is built for a home office with multiple devices connecting to it, laptop, phone, tablet, over the same network WiFi, with ADF and duplex printing to match business-style workloads. A 3-month Instant Ink trial is included.\n\nAs with the DeskJet above, HP models as a brand show a higher documented rate of going offline after idle periods compared to Brother or Epson, a real consideration for a shared home-office printer that sits unused between print jobs during the workday.",
     "specs": [
       "Network WiFi, multi-device support",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415PuxvZ1wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9",
     "description": "The PIXMA TR4720 pairs network WiFi with an automatic document feeder, giving a home office multi-page scanning capability at a lower price than the higher-tier HP picks. Mobile printing setup follows a short guided process.\n\nCanon's brand-level wireless stability, particularly on macOS, has historically trended more reliable than HP's, though any printer can encounter IPv4/IPv6 mismatches on certain routers that make it briefly appear offline despite being connected.\n\nReasonable macOS wireless stability by brand reputation.",
     "specs": [
       "Network WiFi with automatic document feeder",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Pb1fcUXbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV",
     "description": "Brother as a brand tends to show up less often in wireless offline complaint patterns than HP, and this compact monochrome laser printer, with copy, scan, duplex printing, and mobile printing support, is a solid fit for a text-heavy home office that wants dependable wireless printing above all else.\n\nA Refresh Subscription toner trial is included, and Alexa compatibility adds voice-triggered printing if that fits your workflow. As a laser printer, it's a better long-term match for high text volume than the inkjet picks in this list.",
     "specs": [
       "Network WiFi, compact laser printer",
@@ -376,7 +376,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41MuruhvCqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GPFHCYK7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GPFHCYK7",
     "description": "The standard OfficeJet Pro 8125 shares the ADF and duplex printing combination of the 8125e above at a similar price point, network WiFi for multi-device home office use with a 3-month Instant Ink trial included.\n\nThe same brand-level caveat applies here as with other HP picks, budget for the printer occasionally needing a reconnect after extended idle time, a documented pattern across HP's lineup rather than an issue specific to this unit.\n\nADF and duplex printing included.",
     "specs": [
       "Network WiFi, multi-device support",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31eKmxnpbkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096N8DN2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096N8DN2H",
     "description": "Epson's brand-level wireless stability tends to trend better than HP's in offline complaint patterns, and the ET-2800's cartridge-free supertank ink system means fewer interruptions for ink swaps alongside a stable network WiFi connection. Scan and copy are built in for basic home office document handling.\n\nSetup runs through network WiFi via Epson's app rather than requiring a WPS button, a plus for anyone on a mesh router without one. As a supertank printer, the upfront cost is higher, but ink lasts considerably longer between refills than a cartridge-based printer.",
     "specs": [
       "Network WiFi, cartridge-free supertank system",

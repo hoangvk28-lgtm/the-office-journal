@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qnD+3Zg1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B098B1F41N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B098B1F41N",
     "description": "Focal Alpha 50 Evo, 5\" Active 2-Way Studio Monitor is the top pick in this comparison. Neutral, detailed sound, 5\" slatefiber woofer and 1\" aluminum tweeter deliver accurate, balanced monitoring at any volume. Flexible connections, TRS, XLR, and RCA inputs let you connect up to three audio sources.\n\n5-Channel Studio Monitor, both cover the basics equally well, what actually separates them is customizable tuning, adjustable LF and HF shelving plus sensitivity control for room and workflow adaptation.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Neutral, detailed sound, 5\" slatefiber woofer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C4j8lz4wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09RQ46K65?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09RQ46K65",
     "description": "5-Channel Studio Monitor is a strong alternative worth comparing directly against the top pick. Wide dispersion enabling the same sound to be maintained throughout the entire room. Slatefiber cone manufactured in france: sound neutrality, no distortion.\n\nHeld up against Focal Alpha 50 Evo, 5\" Active 2-Way Studio Monitor, both cover the basics equally well, what actually separates them is identical tonal balance at both low and high volume.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Excellent dynamics",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Bj-3nAIgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09S2V7TJH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09S2V7TJH",
     "description": "Focal Alpha 80 Evo, 8\" Active 2-Way Studio Monitor is a strong alternative worth comparing directly against the top pick. High-output precision, 8\" slatefiber woofer and 1\" aluminum tweeter deliver balanced, detailed monitoring with deep low end. Flexible connectivity, TRS, XLR, and RCA inputs support up to three audio sources at once.\n\nHeld up against Focal Alpha 50 Evo, 5\" Active 2-Way Studio Monitor, both cover the basics equally well, what actually separates them is custom room tuning, adjustable LF and HF shelving plus sensitivity control for any studio space.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "High-output precision, 8\" slatefiber woofer and 1\"",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZtZu9-N5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B072Q1JZ79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B072Q1JZ79",
     "description": "5 Inches Powered Studio Monitor is a strong alternative worth comparing directly against the top pick. 1\" m-profile aluminum-magnesium inverted-dome tweeter.\n\n40hz-35khz frequency response (each), a detail worth checking closely before choosing between this and Focal Alpha 50 Evo, 5\" Active 2-Way Studio Monitor.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "2-way powered studio monit with 6.5\" flax",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OT2b9TGcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0989ZV9BH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0989ZV9BH",
     "description": "5\" Active 2-Way Studio Monitor is a strong alternative worth comparing directly against the top pick. 5\" slatefiber woofer and 1\" aluminum tweeter deliver consistent tonal balance at any volume. Flexible input options, TRS, XLR, and RCA inputs allow connection of up to three audio sources.\n\nHeld up against Focal Alpha 50 Evo, 5\" Active 2-Way Studio Monitor, both cover the basics equally well, what actually separates them is room-tuned performance, adjustable LF/HF shelving and sensitivity controls for optimal sound in any studio space.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Accurate, neutral sound, 6.5\" slatefiber woofer",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31r41h25W2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06Y2FRYCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06Y2FRYCB",
     "description": "Focal Professional Shape 50 Studio Monitors is a strong alternative worth comparing directly against the top pick. Low directivity tweeter for a flexible listening position. Designed without a port allowing it to be placed near a wall.\n\nFocal Alpha 50 Evo, 5\" Active 2-Way Studio Monitor lands in a similar spot overall, but the deciding factor between the two is numerous settings for optimal integration & accurate control, even in the very high end.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Low directivity tweeter for a flexible listening",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Oh9dRa28L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09S2XKX7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09S2XKX7X",
     "description": "Focal Sub One, Dual 8\" Active Studio Subwoofer is a strong alternative worth comparing directly against the top pick. Precise low-end control, dual 8\" slatefiber woofers deliver neutral, dynamic bass from 32hz to 120hz. Powerful output, 200w rms class d amplification reaches up to 114db SPL peak at 1m.\n\nHeld up against Focal Alpha 50 Evo, 5\" Active 2-Way Studio Monitor, both cover the basics equally well, what actually separates them is versatile integration, lfe, left/right inputs, and outputs with link capability for multiple subs.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Precise low-end control, dual 8\" slatefiber woofers",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-FvLCTgSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SGZXZC3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SGZXZC3",
     "description": "Focal TRIO11 Be 10 Inches Powered Studio Monitor is the priciest pick in this lineup. 450w 3-way studio reference monitor with 10\" subwoofer.\n\nAgainst Focal Alpha 50 Evo, 5\" Active 2-Way Studio Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "450w 3-way studio reference monitor with 10\"",

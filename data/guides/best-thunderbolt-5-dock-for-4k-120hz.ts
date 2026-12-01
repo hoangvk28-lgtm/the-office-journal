@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31UQfIgM7DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZFPC9TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZFPC9TL",
     "description": "This dock's listing specifically states it can drive up to three 8K@60Hz displays or four monitors in configurations including two 4K@240Hz and two 4K@120Hz simultaneously, a granular breakdown of exactly which refresh rate and display count combinations are supported. 1 charges a demanding laptop while running that display load, and 120Gbps data speeds come through its Thunderbolt 5 connection.\n\nCompared to the CalDigit and Brydge picks below, this one's Intelligent Management via Lenovo's Accessories Fleet Manager, a cloud-based tool powered by AWS, lets IT managers remotely configure, update, and diagnose fleets of docks from anywhere, an enterprise-oriented feature the other picks in this comparison lack.\n\nBest for buyers who want the most granular documented refresh rate breakdown across four simultaneous displays with enterprise-grade remote fleet management.",
     "specs": [
       "Up to 3x 8K@60Hz or 4 displays incl. 2x 4K@240Hz + 2x 4K@120Hz",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QKkkmqqhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX8FS8KC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX8FS8KC",
     "description": "This dock's listing specifically discloses that Windows Thunderbolt 5 hosts can drive three 4K@144Hz displays, while Mac hosts are limited to two 6K@60Hz or 8K@60Hz displays, or dual 4K@240Hz specifically on Macs that support these resolutions, a transparent platform-specific breakdown rather than a single blended spec. Its Bandwidth Boost feature shifts up to 120Gb/s toward displays when ultra high-refresh monitors are connected.\n\nCompared to the Lenovo pick above, this one's 90W sustained power delivery across all 9 connected devices simultaneously, backed by a 180W power supply and Offline Charging that works even when not connected to a host, is a differentiated feature for shared desk setups.\n\nBest for buyers who want the lowest price in this comparison with transparent platform-specific refresh rate documentation.",
     "specs": [
       "3x 4K@144Hz (Windows) or dual 4K@240Hz (Mac)",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ICct2OHNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H89326CQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H89326CQ",
     "description": "This dock's listing specifically states triple 4K displays at 144Hz or dual 8K displays at 60Hz, with the explicit caveat that display count and refresh rate depend on your exact MacBook chip and Apple's own display limits, an honest disclosure rather than an overstated blanket claim. Its vertical aluminum stand holds a MacBook Pro upright in a space black finish, reducing desk footprint while keeping airflow open around the laptop.\n\nCompared to the Lenovo and CalDigit picks above, this one is purpose-built specifically for MacBook Pro 16-inch models with M1 Max through M5 Max chips, shipping with a precision-fit sleeve, a vertical stand, and a Thunderbolt 5 cable in the box, a more complete out-of-box package than a standalone dock.\n\nBest for MacBook Pro owners who want a vertical desk-saving design with an honest per-chip display disclosure.",
     "specs": [
       "Triple 4K@144Hz or dual 8K@60Hz (chip-dependent)",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b3ZqoNnJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSGXWGRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSGXWGRR",
     "description": "This dock's listing specifically highlights a modular dock design with swappable module capability, letting you upgrade the dock's capabilities over time rather than replacing the entire unit when your needs change, a distinct approach among the picks in this comparison. 1, and 2x Thunderbolt 5.\n\nCompared to the CalDigit pick above, this one's 180W power adapter and broader OS compatibility spanning macOS, Windows 10, Windows 11, and Ubuntu OS makes it a more platform-agnostic choice for a mixed-device household or office.\n\nBest for buyers who want a future-upgradeable modular dock design with the broadest listed OS compatibility.",
     "specs": [
       "2x DP2.1, 1x HDMI 2.1, 2x Thunderbolt 5 ports",

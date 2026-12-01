@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CMLolz7QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0842QPR1Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0842QPR1Z",
     "description": "Optoma HD146X 1080P Full HD Vibrant Home Theater Projector is the top pick in this comparison.\n\nSet next to Optoma HD30LV 1080p Full HD Home Projector, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Home cinema experience",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GnmnR3HrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9R2YS44?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9R2YS44",
     "description": "Optoma HD30LV 1080p Full HD Home Projector is a strong alternative worth comparing directly against the top pick. 4,500 lumens for lights on viewing.\n\nOptoma HD146X 1080P Full HD Vibrant Home Theater Projector is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "4,500 lumens for lights on viewing",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jSpBO1mTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5BBCXRK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5BBCXRK",
     "description": "Optoma GT2000HDR Ultra-Compact Short Throw Full HD Home Laser Projector is a strong alternative worth comparing directly against the top pick.\n\nAgainst Optoma HD146X 1080P Full HD Vibrant Home Theater Projector, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Eco-friendly design",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3121MYOM2PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSHRN6TV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSHRN6TV",
     "description": "Optoma GT2400HDR is a strong alternative worth comparing directly against the top pick. Brightness of 4200 iso lumens.\n\n30,000-hour duracore laser light source, which is the main thing that distinguishes this pick from Optoma HD146X 1080P Full HD Vibrant Home Theater Projector.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Brightness of 4200 iso lumens",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cDl7mp3BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGVGDB72?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGVGDB72",
     "description": "Optoma UHD38x Bright is a strong alternative worth comparing directly against the top pick.\n\nSet next to Optoma HD146X 1080P Full HD Vibrant Home Theater Projector, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "True 4K ultra HD",
@@ -343,7 +343,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O5us86dZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGVZW2X2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGVZW2X2",
     "description": "Optoma UHZ36 4K UHD Laser HDR Home Theater Projector is the priciest pick in this lineup. See the difference 4K uhd makes. Preserves the directors original vision.\n\nAgainst Optoma HD146X 1080P Full HD Vibrant Home Theater Projector, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "See the difference 4K uhd makes",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31AftRhWD+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4KWSFBW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4KWSFBW",
     "description": "Optoma GT2100HDR Compact Short Throw Laser Home Theater and Gaming Projector is a strong alternative worth comparing directly against the top pick.\n\nOptoma HD146X 1080P Full HD Vibrant Home Theater Projector is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Eco-friendly design",
@@ -397,7 +397,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QwmDeZl8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQSZ63ZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQSZ63ZP",
     "description": "Optoma PK31 Photon Life 4K UHD Compact Home Entertainment Projector is the most affordable pick here that still clears the capability floor for this category.\n\nAgainst Optoma HD146X 1080P Full HD Vibrant Home Theater Projector, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Stunning 4K uhd image",

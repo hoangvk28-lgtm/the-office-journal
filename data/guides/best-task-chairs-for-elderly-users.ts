@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sj7L-je4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFJLJZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFJLJZ2",
     "description": "DUMOS Home Office Chair is the top pick in this comparison. This small armless office chair is designed with space-saving features in mind. This small office chair without armrest is constructed by top-notch materials to guarantee maximum comfort and longevity.\n\nSide by side with Amazon Basics Low Back Office Chair, the real difference worth noting is this armless office chair is ergonomically designed for optimal comfort and support.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Space saving design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31s1S-ZhVQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01D7P5BFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01D7P5BFS",
     "description": "Amazon Basics Low Back Office Chair is a strong alternative worth comparing directly against the top pick. Experience lasting comfort with this mesh back rolling desk chair that provides support and airflow. Sit comfortably in this computer chair with pneumatic seat-height adjustment.\n\nDUMOS Home Office Chair lands in a similar spot overall, but the deciding factor between the two is effortlessly navigate your space in this swivel office chair with smooth rolling caster wheels.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EK13eQ4EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H743GFM3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H743GFM3",
     "description": "Heavy-Duty Rolling Shower Chair with 10\" Solid Wheels for Elderly is a strong alternative worth comparing directly against the top pick. Seamlessly converting into a self-propelled wheelchair, waterproof shower seat, bedside commode, or elevated toilet frame. 10\" All-terrain wheels & anti-rust bearings: equipped with oversized 10-inch solid rear tires that offer superior traction on wet, slippery bathroom tiles.\n\nAgainst DUMOS Home Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Seamlessly converting into a self-propelled wheelchair",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Gbm69JNbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00IFHPVEU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00IFHPVEU",
     "description": "Amazon Basics Office Task Chair with Adjustable Height is a strong alternative worth comparing directly against the top pick. Mid-back office desk chair in black; ideal for home office, work station, or conference room. Height-adjustable seat with adjustable seat angle and tilt control, plus 360-degree swivel for easy multi-tasking.\n\nAgainst DUMOS Home Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Mid-back office desk chair in black; ideal for home",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vpuBQ96yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4GHNXDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4GHNXDK",
     "description": "Rolling Shower Wheelchair with Commode with 10\" Solid Wheels for Elderly is a strong alternative worth comparing directly against the top pick. Seamlessly converting into a self-propelled wheelchair, waterproof shower seat, bedside commode, or elevated toilet frame. 25mm aluminum alloy frame and a robust double-crossbar support, this bariatric-rated chair safely accommodates up to 330 lbs.\n\nAgainst DUMOS Home Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Seamlessly converting into a self-propelled wheelchair",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ovPFctuTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08917SHSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08917SHSC",
     "description": "BestOffice Ergonomic Office Chair is the most affordable pick here that still clears the capability floor for this category. 100% Ventilated mesh back promotes airflow to keep you cool and comfortable during long hours of sitting, ideal for home offices and workspaces, and daily use. Curved mid-back design with lumbar support and ergonomic armrests reduces fatigue, while a high-density cushion offers breathable, all-day seating comfort.\n\nAgainst DUMOS Home Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Breathable mesh",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sfij4jIBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS57S2V5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS57S2V5",
     "description": "NEO CHAIR Home Office Desk Chair Ergonomic Mesh with Lumbar Support is a strong alternative worth comparing directly against the top pick. Durable, elastic mesh provides airflow and light support for balanced, all-day comfort, keeping the back cool during extended use. Thick molded foam and soft fabric offer lasting comfort with a wide, cozy feel, well suited to long hours at home or in the office.\n\nDUMOS Home Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Durable, elastic mesh provides airflow and light support",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vol3hLXOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH3P8KGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH3P8KGT",
     "description": "ELABEST Ergonomic Mesh Office Chair, Comfy Computer Desk Chair is the premium option here, positioned above the rest on price. Unlike standard single-layer mesh that loses shape, our bionic-curve backrest mimics your spine's natural shape with an adjustable lumbar support. Specifically engineered for professionals who spend all day typing and coding, this mesh computer chair's \"golden triangle\" back structure provides stable, targeted support for your shoulders and upper back.\n\nDUMOS Home Office Chair covers similar ground, though stay cool and focused with a full-mesh seat that actively prevents heat buildup is what tips the choice one way or the other.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Unlike standard single-layer mesh that loses shape",

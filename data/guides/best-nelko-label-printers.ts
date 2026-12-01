@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51x7E+0vBLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5R8PD6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5R8PD6K",
     "description": "Nelko Label Maker Machine with Tape is the top pick in this comparison. Easy to use- pm220 bluetooth label maker supports ios & android and PC. Powerful app- the pm220 label maker machine with tape is equipped with abundant built-in label templates, and you can also save personalized custom templates for repeated use.\n\nPortable- 2 inch pm220 label maker machine with tape compatible with smartphone & PC, which is the main thing that distinguishes this pick from Nelko P21 Label Maker Machine with Tape.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easy to use- pm220 bluetooth label maker supports ios & android and PC",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dzdtgigbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHJR142G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHJR142G",
     "description": "Nelko P21 Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. 2026 New version: compared with traditional label makers, nelko p21 handheld label maker has half the weight and size, making it smaller, smarter, and ultra-portable. The p21 label maker features bpa-free direct thermal technology.\n\nSide by side with Nelko Label Maker Machine with Tape, the real difference worth noting is nelko label printer connects with ios & android phones via bluetooth.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "2026 New version: compared with traditional label makers",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZSyR9xOTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6SRK2Y5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6SRK2Y5",
     "description": "Nelko Genuine P21 Label Maker Tape is the best-value option in this roundup, priced lowest without a real capability gap. P21 label maker tape: this thermal label tape is specially designed for the nelko p21 printer. This label tape is compatible with the nelko p21 portable label maker.\n\nHeld up against Nelko Label Maker Machine with Tape, both cover the basics equally well, what actually separates them is do not tear the chip on the tape strip.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "P21 label maker tape",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CRp0xMkOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPX15Y15?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPX15Y15",
     "description": "Nelko 4x6 Thermal Labels Fanfold is a strong alternative worth comparing directly against the top pick. Designed for use with the nelko pl70e thermal label printer and compatible with other models. Made from bpa-free materials, nelko thermal labels are built to last, resistant to scratches, water, dirt, dust, and grease.\n\nNelko Label Maker Machine with Tape is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Nelko genuine",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FPHmqZLIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888",
     "description": "Nelko Bluetooth Thermal Shipping Label Printer is the premium option here, positioned above the rest on price. Download the \"nelko\"app to print via bluetooth on your nelko bluetooth thermal label printer for ios and android. For windows (7 and later), mac os, chrome os, you can connect the desktop label printer via USB cable.\n\nAgainst Nelko Label Maker Machine with Tape, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Go wireless by bluetooth",

@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XgDaElikL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8ZJKPWC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8ZJKPWC",
     "description": "AOC 27 Inch Gaming Monitor QHD 180Hz Mini-LED HDR1000 is our overall pick in this lineup. Witness virtual worlds come to life on a stunning va panel equipped with state-of-the-art mini-LED backlight technology and 336 individual dimming zones that produce true blacks and brighter whites. With panel resolution 2560x1440, this monitor boasts a pixel density that delivers brilliantly sharp images with the finest details.\n\nThe gap between this and AOC 27 Inch Computer Monitor 4K UHD IPS HDR Built-in Speakers isn't in the essentials, it shows up in the 3-sided frameless display with calibrated color gamut provides true-to-life images.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Witness virtual worlds come to life on a stunning",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hmonioc6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D51L1475?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D51L1475",
     "description": "AOC 27 Inch Computer Monitor 4K UHD IPS HDR Built-in Speakers is the most affordable pick here that still clears the capability floor for this category. Specific uses for product - multimedia. Ips panel with wide viewing angles and produces over 1 billion colors for rich details.\n\nAOC 27 Inch Gaming Monitor QHD 180Hz Mini-LED HDR1000 lands in a similar spot overall, but the deciding factor between the two is 3-Sided frameless design, ideal for seamless setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Aoc 27” 4K uhd 3840 x 2160 uhd LED monitor.specific uses for product - multimedia",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aGMYKpSYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT2HRS9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT2HRS9C",
     "description": "AOC 27\" Gaming Monitor 4K Mini-LED Dual Mode 320Hz NVIDIA G-SYNC U27G4XM is a strong alternative worth comparing directly against the top pick. 27\" 4K uhd mini-LED display experience exceptional detail with a 27-inch 4K uhd 3840x2160 resolution and mini-LED backlight featuring 1152 local dimming zones for deeper contrast and vivid HDR visuals.\n\nSet next to AOC 27 Inch Gaming Monitor QHD 180Hz Mini-LED HDR1000, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27\" 4K uhd mini-LED display experience exceptional detail",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ok7ETYiWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN5KBW87?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN5KBW87",
     "description": "3ms HDR is a strong alternative worth comparing directly against the top pick. 34\" Ultrawide wqhd curved display immerse yourself in a 34-inch ultrawide 21:9 display with sharp 3440x1440 wqhd resolution and a 1500r curved va panel for panoramic gaming and multitasking. 0, ideal for fast-paced PC gaming.\n\nSet next to AOC 27 Inch Gaming Monitor QHD 180Hz Mini-LED HDR1000, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "34\" Ultrawide wqhd curved display immerse yourself",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512GPUmnUAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRD25PX7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRD25PX7",
     "description": "AOC 32\" Gaming Monitor 4K Mini-LED 240Hz HDR1000 NVIDIA G-SYNC U32G4ZMN is the premium option here, positioned above the rest on price. 1 and a lightning-fast 1ms gtg response time, reducing motion blur and ghosting for fast-paced gameplay. Includes shadow control, game mode presets, flicker-free technology, and a user-friendly graphical osd menu, giving gamers fast control and optimized visuals for different gameplay scenarios.\n\nAgainst AOC 27 Inch Gaming Monitor QHD 180Hz Mini-LED HDR1000, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "31.5\" 4K mini-LED display experience ultra-sharp 3840×2160 4K resolution",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Uh+JqcfTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D682HF6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D682HF6R",
     "description": "03ms is a strong alternative worth comparing directly against the top pick. 03ms gtg response time, and g-sync unleash unprecedented fluidity to help you dominate the playing field and speed into victory.\n\nAOC 27 Inch Gaming Monitor QHD 180Hz Mini-LED HDR1000 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "speed",

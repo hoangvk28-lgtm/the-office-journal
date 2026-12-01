@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "312",
     "imageUrl": "https://m.media-amazon.com/images/I/41vW3Vfn8LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G25C85PT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G25C85PT",
     "description": "A saw-tooth edge tilting baffle in the front deposit drawer specifically prevents intruders from fishing contents back out, genuine anti-fishing engineering rather than just a hole in the door. Three round 28mm locking bolts and a 50mm reinforced door back the main compartment.\n\nA USB-Type C battery box protects against dead batteries or lost keys during business hours, and an included fireproof letter bag keeps documents and cash together. Three ways to open, code, emergency keys, or external battery plus code, cover recovery scenarios.\n\nUSB-C battery backup prevents a dead-battery lockout during business hours.",
     "specs": [
       "2.6 cu ft, saw-tooth anti-fishing baffle",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "278",
     "imageUrl": "https://m.media-amazon.com/images/I/41R09EMRykL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BD7BKKNP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BD7BKKNP",
     "description": "This confirms the most detailed anti-fishing design in this comparison: a deep, long baffle with jagged teeth at the drop end and a second row of jagged teeth above the door, doubling the fishing resistance. A 10mm door panel is described as stronger than traditional hollow designs, backed by 30mm solid lock bolts and concealed U-shaped hinges.\n\nAn LED light automatically illuminates for code entry, a silent mute function provides discretion in risky situations, and a 120° door opening is wider than the older 90° standard, easier for depositing larger items.",
     "specs": [
       "Dual jagged-teeth anti-fishing baffle",
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1247",
     "imageUrl": "https://m.media-amazon.com/images/I/41lO+NKUJhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Q33TGKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Q33TGKJ",
     "description": "Programmable with two separate codes, useful for a business where different shift employees need independent deposit access without sharing one credential. A saw-tooth edge tilting baffle in the drop drawer prevents fishing, and pry-proof locking bolts add a second layer of protection beyond the electronic lock.\n\nHeavy-duty carbon steel with a thickened front door and body resists impact from hands and mechanical tools, and two override keys cover emergency access, at the lowest price among the genuine drop-slot picks here.\n\nLowest price among the genuine drop-slot picks.",
     "specs": [
       "1.7 cu ft, carbon steel, thickened door and body",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "We're disclosing this honestly: this has no drop slot at all, deposits require opening the main door every time, a meaningfully different workflow from the three genuine drop-slot picks above. A magnetic auto-locking door and reinforced solid steel construction back general security.\n\nIncluded here only because it surfaced in our research pool, at the lowest price in this entire comparison, but not a substitute for genuine drop-slot functionality if that's your actual requirement.",
     "specs": [
       "No drop slot, requires opening main door for every deposit",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "8214",
     "imageUrl": "https://m.media-amazon.com/images/I/41RK6qkncSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q",
     "description": "Also no drop slot, disclosed here honestly. An adjustable, removable interior shelf reconfigures for varied storage, and pre-drilled mounting holes with four included expansion bolts let you anchor it to a counter or wall.\n\nIf contact-free, main-door-free deposits actually matter to your workflow, choose one of the three genuine drop-slot picks above instead; this is a reasonable general security safe otherwise.\n\nReconfigurable interior shelf for general storage needs.",
     "specs": [
       "No drop slot, requires opening main door for every deposit",
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "No drop slot here either, though this offers the largest capacity among the non-drop-slot alternatives with a removable shelf and three access methods including USB-C emergency power backup.\n\nIf your business needs contact-free deposits, the drop-slot picks above are the actual solution. This is a reasonable general storage safe if that specific workflow isn't required.\n\nLargest capacity and most access-method redundancy among the non-drop-slot alternatives.",
     "specs": [
       "No drop slot, requires opening main door for every deposit",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3167",
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "No drop slot, disclosed honestly, though this offers an automatic interior light and a low-battery warning that could be useful for a counter placement in dim lighting.\n\nA three-wrong-entries lockout deters code guessing, but every deposit or withdrawal still requires opening the main door, a meaningfully different workflow than the genuine drop-slot picks above.",
     "specs": [
       "No drop slot, requires opening main door for every deposit",
@@ -364,7 +364,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "No drop slot, disclosed honestly, though this does support two independent access codes, useful for shift-based staff access even without contact-free deposits. SPCC steel construction with 18mm dual locking bolts backs the security.\n\nIf your business needs staff to deposit cash without opening the main door, the genuine drop-slot picks above are the actual solution. This works if staff can open the main door for each transaction instead.\n\nMulti-code access supports shift-based staff use even without a drop slot.",
     "specs": [
       "No drop slot, requires opening main door for every deposit",

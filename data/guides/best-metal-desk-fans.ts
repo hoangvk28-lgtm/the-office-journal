@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NsLRIk-YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00TX79BK6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00TX79BK6",
     "description": "Vintage Air Circulator Fan is the top pick in this comparison. This desk fan features vintage green metal construction with 2-speed settings, ideal as a dorm room fan for bedroom, office, or tabletop placement. Multi-directional tilt head allows you to direct powerful air circulation exactly where needed.\n\nThe gap between this and Lasko Oscillating Table Top Fan isn't in the essentials, it shows up in the vintage fan design combines nostalgic appeal with modern performance.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Desk fan features vintage green metal construction with 2-speed settings",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mHhTQP3hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BQDUVMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BQDUVMQ",
     "description": "Lasko Oscillating Table Top Fan is the priciest pick in this lineup. This small oscillating fan is built with a durable all-metal design, finished with oil-rubbed bronze for a vintage look and feel. Keep your cool where you need it most.\n\nSet next to Vornado VFAN Jr. Vintage Air Circulator Fan, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Portable style",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z3tMSZiRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBZDL22C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBZDL22C",
     "description": "Vornado VFANTM Mini Classic Vintage Metal Desk Fan is a low-cost pick that doesn't skip the essentials. This mini desk fan delivers powerful personal cooling with Vornado' s signature air circulation technology. Featuring retro metal construction and classic styling, this tabletop fan combines timeless design with modern performance.\n\nThe gap between this and Vornado VFAN Jr. Vintage Air Circulator Fan isn't in the essentials, it shows up in our standards are high, and so are your expectations.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Mini desk fan delivers powerful personal cooling with Vornado' s signature air circulation technology",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51c7sw3vVDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B013WQ6UTI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B013WQ6UTI",
     "description": "Vintage Metal Desk Fan is a strong alternative worth comparing directly against the top pick. This desk fan features vintage white metal construction with 2-speed settings, ideal as a dorm room fan for bedroom, office, or tabletop placement. Our standards are high, and so are your expectations.\n\nVintage Air Circulator Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Desk fan features vintage white metal construction with 2-speed settings",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IPUYpCD1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6YKK17Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6YKK17Y",
     "description": "Good Housekeeping 92603 All-Metal 12\" Retro Desk Office Table Fan with Wide is a strong alternative worth comparing directly against the top pick.\n\nVintage Air Circulator Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "All metal construction",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mdX-BP77L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14R1FNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14R1FNV",
     "description": "AMACOOL Oscillating Vintage Fan is a strong alternative worth comparing directly against the top pick. Power cord with exclusive safety fuse to shut off power if there any electrical fault, fully assembled out of box, fan grilles can be take off for easy cleaning, 12-month product service.\n\nVintage Air Circulator Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Fit size & timeless design",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RHZ2qC2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD2HW295?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD2HW295",
     "description": "Holmes 12\" Vintage Metal Table Fan 3-Speed Brushed Copper Finish is a strong alternative worth comparing directly against the top pick. 3 Speed settings allow personalized airflow control. 4 ft/sec velocity for efficient cooling.\n\n80° Oscillation circulates cool air evenly throughout your space, a detail worth checking closely before choosing between this and Vornado VFAN Jr.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Custom comfort",

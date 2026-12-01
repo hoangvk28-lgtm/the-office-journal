@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B08T6RJlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BH3R1KPH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BH3R1KPH",
     "description": "4W at 10Mbps over 800m, a detailed disclosure rather than a single blended maximum-distance claim. Its IP67-rated weatherproof housing operates from 14 to 131 degrees Fahrenheit, suited for exposed camera links in changing outdoor conditions.\n\n3af standards on both the power-sourcing and powered-device sides gives it the broadest documented PoE standard compatibility in this comparison.\n\nBest for buyers who want the most detailed distance-versus-power documentation with the broadest PoE standard support.",
     "specs": [
       "Up to 3280ft (1000m) max range",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21gbLGOISyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SC4LXP2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SC4LXP2",
     "description": "This extender's listing specifically states a direct burial rated design, meaning the unit itself can be buried underground as part of the cable run rather than requiring an above-ground enclosure or mounting point, a distinct installation approach among the picks in this comparison. Its IP67 waterproof rating pairs with that direct burial capability for a fully concealed outdoor installation.\n\nCompared to the Intellinet pick above, this one maintains a fast 100Mbps transmission speed across its full extension range without the more dramatic bandwidth drop-off some longer-range extenders accept, though its total extension distance is more modest at an additional 100 meters.\n\nBest for buyers who want a fully buried, concealed installation without an above-ground extender box.",
     "specs": [
       "Direct burial rated, IP67 waterproof",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kiZHZQiWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHH196V5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHH196V5",
     "description": "This extender's listing specifically states built-in 6KV surge protection to safeguard connected PoE equipment against electrical surges and transient voltage spikes, a concrete protection rating not commonly disclosed on competing extenders in this comparison. Its aluminum alloy housing operates reliably from -40F to 149F, specifically marketed for remote farms, ranches, and outdoor stations.\n\nCompared to the Intellinet and FASTCALBING picks above, this one's 30W PoE+ output from a 60W max input specifically targets higher-power devices like mesh nodes and LED display signage, while explicitly noting that longer transmission distances result in lower voltage power and lower speed output.\n\nBest for buyers in remote or surge-prone locations who want explicit electrical surge protection.",
     "specs": [
       "6KV surge protection, aluminum alloy housing",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21mxN3gYJbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTH7WNPK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTH7WNPK",
     "description": "This extender's listing specifically states that pairing two units reaches up to 2600ft in Paired Mode, activated automatically when two orange input ports connect directly, the longest total documented distance among the picks in this comparison at this price tier. Its IP67 waterproof standard and -10C to 50C wide temperature range are built for harsh outdoor environments.\n\nCompared to the Intellinet pick above, this one's automatic Paired Mode activation removes any manual configuration step, though its bandwidth drops to 10Mbps past 1960ft, a real tradeoff for reaching its maximum distance.\n\nBest for buyers who need to reach the greatest possible distance and can accept reduced bandwidth at the far end.",
     "specs": [
       "Up to 2600ft paired distance, automatic Paired Mode",

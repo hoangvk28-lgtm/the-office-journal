@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/412Uv1YKYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ",
     "description": "A genuine single-fan design with an aluminum body for passive heat dissipation on top of the active fan, and 7 height settings for ergonomic angle adjustment, at the lowest price in this comparison.\n\nConfirmed single-fan design, simpler than multi-fan alternatives. On price, it comes in below OImaster Laptop Cooler with Adjustable Stand, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Single large fan",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41T6SH91WcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JJTMR7R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JJTMR7R",
     "description": "A cross-flow turbine fan design with 3-speed adjustment, doubling as a general desk fan for a tablet or phone as well as a laptop.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Cross-flow turbine fan",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "45,172",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "On the other side, Not actually single-fan, included for direct comparison against the true single-fan picks.",
     "specs": [
       "3 fans, not single-fan",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "A slim, portable design covering a wide laptop size range, at a moderate price, useful for buyers who want to minimize desk footprint alongside cooling.\n\n6\"-17\" Laptop Cooler Cooling Pad. The real tradeoff against that pick: No review history available yet on this specific listing.\n\nOn the other side, Fan count not specifically confirmed as single.",
     "specs": [
       "Slim, portable design",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,775",
     "imageUrl": "https://m.media-amazon.com/images/I/513ogekjTDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H5FBRD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H5FBRD4",
     "description": "Also not a true single-fan design (2 big fans), but included as the cheapest well-reviewed option with large fans rather than several small ones, plus RGB lighting.\n\nOn the other side, Not strictly single-fan.",
     "specs": [
       "2 large fans, RGB lighting"

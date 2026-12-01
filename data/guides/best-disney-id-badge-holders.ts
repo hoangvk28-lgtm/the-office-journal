@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51m8EOTbcrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CR16WBSZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CR16WBSZ",
     "description": "Cartoon Mouse ID Badge Holder with Lanyard Retractable Badge Reel is the top pick in this comparison. 3inches length)+ 1pcs badge reel (about 28inches length). The lanyard is made of polyester material, which is soft and durable.\n\nThe retractable badge reel is made of high-quality ABS and metal, which is the main thing that distinguishes this pick from Magic Kingdom Gift.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "1Pcs detachable lanyard (about 22.5inches length)+ 1pcs id holder",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511xuTSDlDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG2QNTRC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG2QNTRC",
     "description": "Magic Kingdom Gift is the premium option here, positioned above the rest on price. Id badge lanyard has a vibrant design, interesting and funny. Badge reel and id holder are made of ABS material with carabiner clip on the back and coming with key ring.\n\nAgainst Cartoon Mouse ID Badge Holder with Lanyard Retractable Badge Reel, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Unique design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410wjegE5PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ1XNTV2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ1XNTV2",
     "description": "Funny Turtle Nurse Badge Reel is a strong alternative worth comparing directly against the top pick. Introducing our delightful turtle badge reel, the purr-fect accessory to brighten up your workday! The badge reel is made of strong acrylic material overall with sturdy metal alligator clips.\n\nSet next to Cartoon Mouse ID Badge Holder with Lanyard Retractable Badge Reel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Introducing our delightful turtle badge reel",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51exmRD3ADL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSGYRSHN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSGYRSHN",
     "description": "Fireworks Castle Badge Holder Retractable Lanyard is a strong alternative worth comparing directly against the top pick. The lanyard for id badge features fireworks castle. This cute id card holder is made of plastic.\n\nSet next to Cartoon Mouse ID Badge Holder with Lanyard Retractable Badge Reel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Funny design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IHsQC1KhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3J3LSNS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3J3LSNS",
     "description": "Anime Id Badge Holder with Lanyard, Retractable Badge Holders Reels, Colorful is a strong alternative worth comparing directly against the top pick. 1X breakaway lanyard, 1x badge holder, 1x retractable badge reel. This badge holder is made of durable ABS material, which is durable, strong, lightweight, waterproof and dustproof.\n\nHeld up against Cartoon Mouse ID Badge Holder with Lanyard Retractable Badge Reel, both cover the basics equally well, what actually separates them is it can be used for holding keys, phones, id badges, and other accessories.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "1X breakaway lanyard",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31S79pc45gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B9XXMBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B9XXMBM",
     "description": "Disney 85927 Mickey & Gang Lanyard Novelty and Amusement Toys is a strong alternative worth comparing directly against the top pick.\n\nSet next to Cartoon Mouse ID Badge Holder with Lanyard Retractable Badge Reel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Product type",

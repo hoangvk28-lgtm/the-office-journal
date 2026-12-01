@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Explicitly marketed as slim and portable, covering a wide 12-17 inch laptop range, directly matching the thin/slim category this search targets.\n\n6\"-17\" Laptop Cooler Cooling Pad for one main reason. 6\"-17\" Laptop Cooler Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Explicitly slim, portable design",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "45,172",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "On the other side, Slightly higher price than the TECKNET pick.",
     "specs": [
       "Slim, portable design"
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51KmjcikP8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082SSJY2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082SSJY2C",
     "description": "Explicitly described as \"ultra slim\" in the listing, fitting 6 fans into a low-profile design.\n\n6\"-17\" Laptop Cooler Cooling Pad.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Explicitly ultra-slim design",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/412Uv1YKYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ",
     "description": "An aluminum-bodied pad that's inherently lower profile than plastic fan-array designs, with 7 height settings and the lowest price in this comparison.\n\nThe real tradeoff against that pick: No review history available yet on this specific listing.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Aluminum body, single fan",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "14,981",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "On the other side, Not specifically marketed as thin/slim like the other picks.",
     "specs": [
       "5 quiet fans",

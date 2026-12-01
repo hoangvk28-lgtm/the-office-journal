@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3",
     "description": "5K (2560x1600) 16:10 panel that mirrors the MacBook Pro's own aspect ratio for full-screen use without black bars, plus a full metal chassis and dual VESA mounting holes for a permanent desk setup. The 110% SRGB gamut is a real step above budget 1080p panels, though it's still well short of the MacBook Pro's 100% P3/XDR coverage.\n\n6 Inch 4K UHD 145% SRGB for one main reason. 16:10 ratio matches MacBook Pro's aspect ratio for clean full-screen use. 6 Inch 4K UHD 145% SRGB, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Uses one of your limited Thunderbolt ports.",
     "specs": [
       "16-inch 2.5K QHD (2560x1600), 16:10 ratio",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,044 Amazon ratings",
     "reviews": "2,044 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Vtb2coigL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMC4BYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMC4BYJ",
     "description": "This is the most color-capable pick in this guide, and the closest a budget-tier portable monitor gets to the MacBook Pro's own wide-gamut XDR display, with a 4K panel and a claimed 145% SRGB gamut. It's still an 8-bit panel without HDR/XDR local dimming certification, so HDR content from a 14/16-inch mini-LED MacBook Pro will downgrade to SDR or render inaccurately here, don't expect an XDR-matching preview screen. 5K QHD 110% SRGB 144Hz USB-C. On the other side, Highest price in this guide.",
     "specs": [
       "15.6-inch 4K UHD, 145% SRGB claimed",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "At 470 nits this is the brightest panel in this guide, useful for a MacBook Pro user working near a bright window, and it pairs that with 8-bit+2FRC color processing for smoother gradients than a basic 6-bit panel. The 16:10 ratio again matches MacBook Pro's own screen shape, and it ships with a full accessory kit including both a full-size HDMI cable and two USB-C cables.\n\n6 Inch 4K UHD 145% SRGB.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz, 470 nits",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,044 Amazon ratings",
     "reviews": "2,044 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51+nqT75sRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH",
     "description": "5 inches this is the largest screen at this price point in the guide, useful if your priority is raw screen real estate for spreadsheet or multi-window work rather than pixel density. 6-16-inch QHD picks above, text will look softer up close on this one.\n\nOn the other side, 100Hz, not a genuine ProMotion match.",
     "specs": [
       "18.5-inch FHD, 100Hz, 125% SRGB",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OXc4g9NHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9",
     "description": "5-inch large-screen footprint with a genuine 2K QHD resolution instead of 1080p stretched over the same size, giving noticeably sharper text and a 120% SRGB gamut that's a real step above budget panels. The 120Hz refresh rate happens to line up closely with MacBook Pro's own 120Hz ProMotion ceiling, making this one of the better refresh-rate matches in this guide rather than an overshoot like the 144Hz picks.\n\nOn the other side, Still short of MacBook Pro's P3/XDR gamut.",
     "specs": [
       "18.5-inch 2K QHD, 120Hz, 120% SRGB",
@@ -361,7 +361,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 10,899 Amazon ratings",
     "reviews": "10,899 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OlDMVIAEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ",
     "description": "Buy this for the 120Hz panel and 125% SRGB color, not for FreeSync, which won't do anything meaningful in a MacBook Pro setup.\n\n5 Inch 2K QHD 120Hz 120% SRGB.\n\nOn the other side, Lower rating than the VisionOwl/cocopar premium picks.",
     "specs": [
       "18.5-inch 120Hz, 125% SRGB, 1ms response",
@@ -391,7 +391,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31y1n0H2EtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW",
     "description": "This is a simpler 1080p, 60Hz panel without the QHD/4K ambitions of the picks above, but it still includes a full-size HDMI port and real VESA mounting holes, features some pricier competitors skip. At 85% SRGB, color accuracy is noticeably behind the premium picks in this guide, fine for email and documents, less so for any color-sensitive MacBook Pro work.\n\nThe real tradeoff against that pick: 85% SRGB is the weakest color gamut of the picks in this guide.\n\n6 inches is a visible step down from MacBook Pro's Retina display.",
     "specs": [
       "15.6-inch 1080P, 60Hz, 85% SRGB",
@@ -422,7 +422,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,090 Amazon ratings",
     "reviews": "13,090 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "This is the most reviewed monitor in this guide by a wide margin, and the cheapest, but it uses mini-HDMI rather than full-size HDMI, so a Thunderbolt/USB-C connection to your MacBook Pro is the more reliable path (which nearly all MacBook Pro models support natively). No VESA mounting holes here either, it's a fold-out cover-stand design only.\n\n6 Inch 1080P FHD 60Hz 85% SRGB.\n\nOn the other side, Cover-stand offers only two fixed viewing angles.",
     "specs": [
       "15.6-inch 1080P IPS, 178° viewing angle",

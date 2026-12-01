@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 127 Amazon ratings",
     "reviews": "127 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31E89kCEPNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F28HTJP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F28HTJP3",
     "description": "Explicit AI noise cancellation filters background sound like typing or HVAC hum from your mic pickup, separate from the full-duplex echo cancellation that keeps your own speaker output from feeding back in. 13ft pickup radius and 360 omni mic cover a small meeting table.",
     "specs": [
       "AI noise cancellation, full-duplex",
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,801 Amazon ratings",
     "reviews": "5,801 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41x468UYHLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CV6MGJH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CV6MGJH",
     "description": "6 physical microphones improve voice isolation across a table compared to a single-mic design, the real driver of noise-canceling performance in a real conference room, not just a marketing claim. Zoom certification confirms tested compatibility with that specific platform.",
     "specs": [
       "6 microphones, Zoom certified",
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 67 Amazon ratings",
     "reviews": "67 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31EhqapD3KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4GCS5WG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4GCS5WG",
     "description": "Jabra's 2025 edition brings refined noise and echo handling from a company with a long track record in professional audio conferencing, worth the premium if call clarity is the priority over price.\n\nStill a newer release with a modest review count so far, weigh that against the strong early rating and Jabra's established reputation.",
     "specs": [
       "Wireless Bluetooth, 2025 edition",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 68 Amazon ratings",
     "reviews": "68 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31oHJerSTwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWKTR73Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWKTR73Y",
     "description": "4 noise-cancelling mics with certification for both Zoom and Google Meet specifically, useful if your team switches between platforms rather than standardizing on one. USB-An and USB-C connections cover most laptop setups.",
     "specs": [
       "4 noise-cancelling mics",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,596 Amazon ratings",
     "reviews": "1,596 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51zfICZQrEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVZLS5GZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVZLS5GZ",
     "description": "360° pickup means it's designed for a small round table rather than a directional setup.\n\nNo specific platform certification listed, but works over standard USB/Bluetooth with any video conferencing software.",
     "specs": [
       "4 mics, 360° voice pickup",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 164 Amazon ratings",
     "reviews": "164 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/413BTmTk1LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC3XV5DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC3XV5DK",
     "description": "The highest rating of any pick in this guide, genuine evidence of strong call quality and noise handling from Jabra's refreshed 2025 edition. Portable USB and Bluetooth design suits moving between a desk and a small meeting room.\n\nModest review count as a newer release, but the high rating and Jabra's track record make this a strong portable option.\n\nPortable for moving between spaces.",
     "specs": [
       "Portable USB Bluetooth speaker, 2025 edition",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gPKxt1FgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09JBVR5B4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09JBVR5B4",
     "description": "RØDE PSA1+ Professional Studio Boom Arm with Spring Damping is our overall pick in this lineup. Internal spring damping moves the arm mid-recording without creaks or handling noise.\n\nSide by side with RØDE PSA1 Professional Studio Arm, the real difference worth noting is degree rotation with full extension, integrated cable management keeps XLR runs hidden.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Fits your desk and mic",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mx6aaLfIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001D7UYBO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001D7UYBO",
     "description": "RØDE PSA1 Professional Studio Arm is a strong alternative worth comparing directly against the top pick. A professional studio boom arm that allows easy and precise placement of any microphone when podcasting, streaming or recording. Durable design and noise-free operation is suitable for home, office and studio use.\n\nRØDE PSA1+ Professional Studio Boom Arm with Spring Damping lands in a similar spot overall, but the deciding factor between the two is innovative parallelogram operation and internal springs means the microphone stays in the correct orientation when repositioning the boom arm.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Professional studio boom arm that allows easy and precise",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21+7CAvW6KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPTZC8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPTZC8H",
     "description": "RØDE PSA1+ Professional Studio Boom Arm with Spring Damping is a strong alternative worth comparing directly against the top pick. Includes easy-to-use clamp mount for any desk, as well as a surface-mount option for sleek, low-profile installation that fits the standard cut-out holes found in many office desks. 2kg, including USB, studio and broadcast microphones.\n\nWeighing this against the other picks in this comparison, integrated cable management for both USB and XLR cables keeps your setup neat and reduces visual clutter ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Innovative parallelogram spring design for precise mic placement",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gfSSTEAmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJV5S52N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJV5S52N",
     "description": "InnoGear Mic Arm Microphone Boom Arm Cable Management for Blue Yeti is a low-cost pick that doesn't skip the essentials. The boom arm is fully adjustable in 135° back and forth, and 180° up and down, easy to adjust in multiple directions silently. 3 inches extension riser for extra height.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Cable management channels",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cf8DH9d8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9",
     "description": "FIFINE BM88 Low Profile Microphone Boom Arm Stand for Gaming Streaming is a strong alternative worth comparing directly against the top pick. The all metal microphone arm stand provides stability and sturdy protection for your podcast microphone whether you're gaming, podcasting, recording or streaming. The arm stand for gaming can extend from the bottom of your computer screen.\n\nRØDE PSA1+ Professional Studio Boom Arm with Spring Damping lands in a similar spot overall, but the deciding factor between the two is the low profile microphone boom stand is equipped with cable managements in hiddenness to organize your microphone cables.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Sturdy metal",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315A3fFOMHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQTGSG5P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQTGSG5P",
     "description": "RØDE PSA1+ Professional Studio Boom Arm with Spring Damping is a strong alternative worth comparing directly against the top pick. A professional studio boom arm that allows easy and precise placement of any microphone when podcasting, streaming or recording. Durable design and noise-free operation is suitable for home, office and studio use.\n\nHeld up against the other picks in this comparison, both cover the basics equally well, what actually separates them is innovative parallelogram operation and internal springs means the microphone stays in the correct orientation when repositioning the boom arm.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Professional studio boom arm that allows easy and precise",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21VtqRH7u9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD6P8BBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD6P8BBG",
     "description": "RØDE DS2 Desktop Studio Arm for Microphones is a strong alternative worth comparing directly against the top pick. Heavy base stand for mounting onto a desk. Ideal for lightweight devices (maximum weight capacity: 900g).\n\nWeighing this against RØDE PSA1+ Professional Studio Boom Arm with Spring Damping, two pivot points for ultra-flexible positioning ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Heavy base stand for mounting onto a desk",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31k0JjygdpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HWJH8FK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HWJH8FK",
     "description": "Rode PSA1+ Pro Studio Boom Arm for Podcasting and Streaming with Professional is the premium option here, positioned above the rest on price. Premium professional studio boom arm for podcasters, streamers, broadcasters, and creators. Innovative parallelogram spring design for precise mic placement and ultra-smooth movement.\n\nFully damped springs for completely silent operation, which is the main thing that distinguishes this pick from RØDE PSA1+ Professional Studio Boom Arm with Spring Damping.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Premium professional studio boom arm for podcasters, streamers, broadcasters",

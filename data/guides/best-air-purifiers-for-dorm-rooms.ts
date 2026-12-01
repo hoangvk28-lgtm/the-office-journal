@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 44,671 Amazon ratings",
     "reviews": "44,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ODC2Uu41L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GTRVJQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GTRVJQM",
     "description": "Verify your specific university's fire-safety or electrical wattage policy for personal appliances before assuming this or any purifier is automatically permitted.",
     "specs": [
       "Dorm-room marketed",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 44,671 Amazon ratings",
     "reviews": "44,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31e6d46ZnyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R",
     "description": "Roommate noise tolerance and shared-space etiquette introduce a joint-decision noise threshold, discuss this with your roommate before committing to running it overnight.\n\nQuiet-focused design for shared roommate situations.",
     "specs": [
       "Small, quiet-focused design",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,517 Amazon ratings",
     "reviews": "5,517 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414NIpA+xLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSKPNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSKPNL",
     "description": "Certified True HEPA H13 filtration with a night light feature, useful for a dorm room where a nightlight can be practical for a shared space.\n\nNo ionizer feature confirmed, a genuine plus given the elevated ozone-risk consideration in a small, poorly ventilated, overnight-occupied dorm room specifically.\n\nThe standout detail is that night light feature useful for a shared dorm room. Balancing that out, lower rating than the top picks.",
     "specs": [
       "True HEPA H13 filter",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,026 Amazon ratings",
     "reviews": "4,026 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41BE3lVftQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY4S3HP2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY4S3HP2",
     "description": "Dorm room move-in and move-out logistics mean limited storage over summer break, verify this unit's storage footprint fits your realistic summer-storage situation.",
     "specs": [
       "Up to 1076 sq ft rated",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,997 Amazon ratings",
     "reviews": "2,997 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Apo3YcVHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9SL7894?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9SL7894",
     "description": "Dorm rooms compete for outlet access with a mini-fridge and microwave, verify your room's realistic outlet availability before committing to running this alongside other shared appliances.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Up to 880 sq ft rated",

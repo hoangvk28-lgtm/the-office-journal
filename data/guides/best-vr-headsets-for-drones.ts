@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41U8c3TbynL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFSV8T4H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFSV8T4H",
     "description": "VR FPV Drone with Camera and VR Glasses for Adult Beginner is our overall pick in this lineup. Experience first-person view flight with the included rechargeable vr headset and 100m wi-fi transmission. Powered by a durable brushless motor delivering quiet, smooth performance.\n\nSet next to DJI Avata 2 Fly More Combo (1 Battery), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive fpv drone with vr goggles & dual cameras",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R3AtL33HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS6GJJJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS6GJJJG",
     "description": "DJI Avata 2 Fly More Combo (1 Battery) is the priciest pick in this lineup. Unlock adrenaline-pumping immersive flying - prompt visual feedback through goggles as if you were right there in the cockpit, enjoying a breathtaking perspective, pure thrill and total freedom. Intuitive motion control - effortlessly control the drone's movement with your hand, no complex buttons, just natural, easy movements, enabling even beginners to fly confidently and with ease.\n\n, which is the main thing that distinguishes this pick from VR FPV Drone with Camera and VR Glasses for Adult Beginner.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Unlock adrenaline-pumping immersive flying - prompt visual feedback through",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H90ze0JPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG21SDWF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG21SDWF",
     "description": "VR FPV Drones with HD Camera and VR Goggles Kit is a strong alternative worth comparing directly against the top pick. Enjoy a fully immersive first-person flying experience with a vr headset that transports you into the heart of the action. Equipped with powerful brushless motors and adjustable speed settings, this drone delivers smooth, stable, and responsive flight performance, ideal for both casual flying and executing advanced aerial stunts.\n\nAgainst VR FPV Drone with Camera and VR Glasses for Adult Beginner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive vr experience",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5179TTdEyWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H94C5KVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H94C5KVG",
     "description": "Adult FPV Drone with VR Goggles is a strong alternative worth comparing directly against the top pick. First-person fpv experience with head-mounted vr glasses: enjoy an immersive first-person view (fpv) flight with the included head-mounted vr glasses, providing a thrilling and immersive drone flying experience. Dual cameras & 150° adjustable electric tilt camera: capture stunning photos and videos with dual cameras and a 150° adjustable electric tilt camera, offering versatile shooting angles.\n\nAgainst VR FPV Drone with Camera and VR Glasses for Adult Beginner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "First-person fpv experience with head-mounted vr glasses",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51SKtqP--WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDZYK4TZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDZYK4TZ",
     "description": "FPV Drone with Camera and VR Goggles for Adults is a strong alternative worth comparing directly against the top pick. Equipped with vr glasses and a remote control, real-time image transmission, and a first-person view (fpv) experience, allowing you to enjoy the fun of flying as if you were there. The brushless motor provides strong power, and the optical flow positioning technology ensures stable flight.\n\nSet next to VR FPV Drone with Camera and VR Glasses for Adult Beginner, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive flight experience",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Balrx+CaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZZZ9Y44?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZZZ9Y44",
     "description": "DroneMask 1, Patented Unibody Lens FPV Goggles, Immersive VR Headset for DJI is a strong alternative worth comparing directly against the top pick. Dronemask 1 is not just another fpv vr headset; its unibody lens technology offers a full-screen immersion with four times greater increase in resolution compared to traditional fpv goggles. Use any camera drone with headset.\n\nVR FPV Drone with Camera and VR Glasses for Adult Beginner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Dronemask 1 is not just another fpv vr headset",

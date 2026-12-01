@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31g3ScsUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFW4QR4Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFW4QR4Y",
     "description": "3af/at and DC48V-57V passive PoE switches and injectors, a broader compatibility range than the other budget picks in this comparison that support only standard active PoE. Its passthrough design requires no local power, drawing everything from the PoE input.\n\nCompared to the Revotech and CENTROPOWER picks below, this one's dual compatibility with both active and passive PoE sources gives it real flexibility for buyers unsure which type of PoE source they're working with.\n\nBest for buyers who want broad compatibility with both active and passive PoE sources at the lowest price in this comparison.",
     "specs": [
       "2-port, supports active and passive PoE sources",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417l35BRn-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PVQ8F84?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PVQ8F84",
     "description": "This extender's listing specifically states support for cascading up to 6 pieces to reach 2296ft (700 meters) total distance, the longest cascade capability among the budget picks in this comparison. Its 30W PoE input splits into two 15W output ports, powering two PoE IP devices from a single cable run.\n\n3af/at compliance for standard PoE sources.\n\nBest for buyers who need the longest possible cascade distance from a budget-tier extender.",
     "specs": [
       "2-port, 30W input split into two 15W outputs",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lz7zrQqGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FMNHYP8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FMNHYP8",
     "description": "This extender's listing specifically states daisy-chain support with up to 4 units for a maximum distance of 400 meters, a solid single-port cascade option at a low price. Its explicit compatibility note clarifies it works only with standard PoE equipment like IP cameras, access points, and VoIP phones, not non-PoE devices like switches or laptops.\n\nCompared to the multi-port picks above, this one's single-port simplicity is specifically framed for situations where power lines are unavailable or far from outlets, suitable for hotels, schools, and other buildings needing straightforward single-device extension.\n\nBest for buyers who want a simple, no-frills single-device extender for a straightforward installation.",
     "specs": [
       "1 port, IEEE 802.3af compliant, 100Mbps",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YMZnLyzhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5QWT3R1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5QWT3R1",
     "description": "This extender's listing specifically states an unmanaged plug-and-play design with automatic power detection, powering up to three PoE devices from a single input without requiring configuration or a local power adapter. Its 3-level cascading support increases PoE coverage at a low cost for a basic multi-device installation.\n\nCompared to the single and dual-port picks above, this one's ability to power three separate devices from one unit delivers meaningfully more value per dollar for a buyer needing to extend multiple nearby devices rather than just one or two.\n\nBest for buyers who need to power three separate devices at the lowest cost per device in this comparison.",
     "specs": [
       "1 in 3 out, powers 3 separate devices",

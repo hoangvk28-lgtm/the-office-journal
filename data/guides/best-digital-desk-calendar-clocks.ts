@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41o-gDoZxmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C16TZWCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C16TZWCG",
     "description": "5 inch writing notepad, adding a day-of-week readout alongside the digital clock, date, and indoor temperature display. Like its black counterpart, this is an erasable drawing pad with a small digital readout, not a touchscreen calendar with a scrollable month view.\n\n5inch Writing Board for Office Business Home Decor (Black) for one main reason. Adds a day-of-week readout over the base model. 5inch Writing Board for Office Business Home Decor (Black) on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Small date readout only, no month grid view.",
     "specs": [
       "9.5 inch rechargeable writing notepad",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31TEKpDho8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM23Z5HY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM23Z5HY",
     "description": "5 inch erasable writing notepad with a small built-in digital clock, date, and indoor temperature readout, not a full-screen calendar hub with a monthly grid view. It is useful as a compact desk memo pad that also shows the time and date at a glance without a separate battery-powered clock taking up space.\n\n5inch Drawing Pad for Office Home Business (White).\n\nOn the other side, Small date readout only, no month grid view.",
     "specs": [
       "9.5 inch rechargeable writing notepad",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41NUEI-nAdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9V811L6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9V811L6",
     "description": "Skylight is an established name in this category, and this 15 inch touchscreen display is built specifically around family scheduling, with a chore chart and rewards system alongside genuine sync to personal calendar accounts. The white frame keeps it looking like a picture frame rather than a gadget on a kitchen counter or home office wall.\n\n5inch Writing Board for Office Business Home Decor (Black).\n\nOn the other side, Touchscreen sync depends on steady WiFi.",
     "specs": [
       "15 inch touchscreen display",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51RBTmIEkTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2QWV91F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2QWV91F",
     "description": "6 inch touchscreen display auto syncs with personal calendar accounts and needs no ongoing subscription, a real cost advantage over calendar hubs that charge a monthly fee for basic sync. It doubles as a digital photo frame when idle and includes built-in chore chart, meal planner, and task and reward tools aimed at shared family or household scheduling.\n\nThe real tradeoff against that pick: Larger footprint than a paper or phone calendar.\n\nOn the other side, Higher price than a basic electronic notepad calendar.",
     "specs": [
       "15.6 inch touchscreen display",

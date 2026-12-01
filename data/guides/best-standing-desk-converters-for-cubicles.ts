@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "A proven mid-size 32 inch platform that fits most standard cubicle desks without excessive forward projection.\n\nStanding Desk Converter 32 x 22 for one main reason. On price, it comes in below Mount-It! Standing Desk Converter 32 x 22, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify your specific cubicle desk depth accommodates the base footprint.",
     "specs": [
       "32 inch platform"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "330",
     "imageUrl": "https://m.media-amazon.com/images/I/41CL16+db2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0747WDDMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0747WDDMC",
     "description": ", an ergonomic-focused brand, well suited to a smaller cubicle desk.",
     "specs": [
       "32 x 22 inch platform, gas-spring lift"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,412",
     "imageUrl": "https://m.media-amazon.com/images/I/51Z4mzo+NKS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B",
     "description": "A well-reviewed alternative at the same 32 inch size as our top pick, a reasonable option for a standard cubicle desk.\n\nStanding Desk Converter 32 x 22, it's priced lower than Mount-It! Standing Desk Converter 32 x 22.",
     "specs": [
       "32 inch platform"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,550",
     "imageUrl": "https://m.media-amazon.com/images/I/51sPBSqTYXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCT6VS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCT6VS",
     "description": "A slightly wider 36 inch platform for a cubicle desk that needs dual-monitor space, at a still-manageable footprint.\n\nThe real tradeoff against that pick: Larger footprint than the compact options, verify your cubicle desk depth.\n\nOn the other side, Larger footprint than the compact options, verify your cubicle desk depth.",
     "specs": [
       "36 inch platform"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,243",
     "imageUrl": "https://m.media-amazon.com/images/I/412VP8wOKyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GKXXT22?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GKXXT22",
     "description": "An ultra-slim, compact design well suited to a small cubicle desk where every inch of surface and clearance matters.\n\nOn the other side, Compact platform, limited surface for multiple devices.",
     "specs": [
       "Ultra-slim single-top compact design"

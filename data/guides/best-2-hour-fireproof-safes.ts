@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+ZaOADbhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ83PN3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ83PN3G",
     "description": "This is UL classified for 2 hours at 1850°F, a notably longer duration than the 30-minute chests in this category, and separately ETL verified for 24 hours in up to 5 inches of water. Master Lock backs this with over a century of lock-making credibility.\n\nSix 1-inch door bolts, steel construction, a pry-resistant hinge bar, and bolt-down hardware give this real physical security alongside the fire rating, at a substantial 2 cu ft capacity for a full-size home safe.",
     "specs": [
       "2.0 cu ft, UL 2hr at 1850°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413ZyU3I2ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT6VKTMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT6VKTMN",
     "description": "0 Cub Large Fireproof Safes for Home Use, Digital Security Safe Box Fireproof Waterproof and is built around fire safe box for home, positioning it for 2 hour buyers specifically.\n\nALL STEEL STRUCTURE & THICKENED DOOR is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 2 hour, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "FIRE SAFE BOX FOR HOME",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jt-xTGAWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT",
     "description": "0 Cuft Fireproof Safe Box for Home,Digital Keypad,35-Min Fire Protection and is built around 35min fire protection, positioning it for 2 hour buyers specifically.\n\nLarge Capacity & Adjustable Interior is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 2 hour, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "35Min Fire Protection",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413uZOPzFsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCZXR9B8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCZXR9B8",
     "description": "0 Cubic Feet Biometric Fingerprint Fire Proof Safes Box for Home and is built around ul-rated fire protection - our fireproof safe, positioning it for 2 hour buyers specifically.\n\nSECURITY PROTECTION - Made using one-piece bending is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 2 hour, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "UL-RATED FIRE PROTECTION - Our fireproof safe",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pN1+zNVgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH1QDGGK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH1QDGGK",
     "description": "5 Cubic Feet Home Security Safes with Fireproof Lock and is built around fireproof safe, positioning it for 2 hour buyers specifically.\n\nSturdy Durable is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 2 hour, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Fireproof Safe",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gXP0PjqmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLF7Q1DW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLF7Q1DW",
     "description": "6 Cu Ft Large Safe for Home and is built around 35-minute fire protection & advanced sealing: constructed, positioning it for 2 hour buyers specifically.\n\nHeavy-Duty Security with Anti-Pry Locking Bolts: Built is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 2 hour, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "35-Minute Fire Protection & Advanced Sealing: Constructed",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WUsrhDxML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM",
     "description": "A flush-mounted lid design distinguishes this from SentrySafe's other small chests, sealing tighter against both fire and water intrusion. It's classified to protect documents, valuables, and digital media like CDs, DVDs, hard drives, and memory sticks together.\n\nThe privacy key lock and carrying handle keep this in the same portable-chest category as SentrySafe's other small units, and the dark gray finish is a genuine color alternative to the brand's more common black.",
     "specs": [
       "0.28 cu ft, flush-mounted lid design",

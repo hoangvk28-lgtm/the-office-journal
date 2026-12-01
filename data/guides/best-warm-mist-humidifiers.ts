@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+sWqQWZbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001FWXKTA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001FWXKTA",
     "description": "Vicks Warm Mist Humidifier for Small to Medium Rooms is the top pick in this comparison. Maintain ideal humidity levels in your home (40-60%) with Vicks warm mist humidifier and keep your throat and nasal passages hydrated, supporting better breathing and all-day comfort, especially during illness. With a top fill, 1 gallon tank providing 24 hours of use in a small or large room up to 600 sq.\n\nSet next to Coolfiqu 6L Warm & Cool Mist Humidifiers for Bedroom, Large Room, Plants, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Breathe better, live better",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311x-SO5+-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWK7WYM6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWK7WYM6",
     "description": "Coolfiqu 6L Warm & Cool Mist Humidifiers for Bedroom, Large Room, Plants is a strong alternative worth comparing directly against the top pick. Our ultrasonic humidifiers offers both cool and warm mist options, switchable with a single touch. Top fill humidifiers design revolutionizes refilling, letting you easily pour water directly into the tank.\n\nSide by side with Vicks Warm Mist Humidifier for Small to Medium Rooms, the real difference worth noting is our 6l humidifiers operates 60 hours per fill for extended use.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Warm and cool mist humidifiers",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417PPCmWQrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000TN7ME?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000TN7ME",
     "description": "Vicks Warm Steam Vaporizer & Humidifier for Small and Medium Rooms is a strong alternative worth comparing directly against the top pick. Ideal for cold and flu season, this warm steam humidifier helps relieve dry air discomfort; compatible with Vicks vapopads and vaposteam for extra soothing comfort in bedrooms and nurseries. Adds moisture to dry indoor air to ease coughing, nasal congestion, and throat irritation; especially helpful for kids and adults during illness or allergy season.\n\nVicks Warm Mist Humidifier for Small to Medium Rooms is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Soothing warm mist for restful sleep",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eLomba1WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1DQ8KV3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1DQ8KV3",
     "description": "Levoit Humidifiers for Bedroom is a strong alternative worth comparing directly against the top pick. Dealing with sinuses, congestions, and restless sleep. Enjoy your ideal humidifier choice.\n\nManage humidifiers for your bedroom and home remotely at anytime and anywhere, which is the main thing that distinguishes this pick from Vicks Warm Mist Humidifier for Small to Medium Rooms.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Rapid moisture, instant relief",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NzaT8-zsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4YFFN7C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4YFFN7C",
     "description": "7L Smart Humidifier for Bedroom is a strong alternative worth comparing directly against the top pick. Our upgraded smart humidifier features both warm and cool mist modes to meet your needs all year long.\n\nVicks Warm Mist Humidifier for Small to Medium Rooms is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Upgraded smart humidifier features both warm and cool mist",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HNHstZKIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB4CK3ZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB4CK3ZS",
     "description": "DREO 6L Smart Humidifiers for Bedroom is a strong alternative worth comparing directly against the top pick. The humidifiers for bedroom creates a comforting, 133°f smart warm and cool mist in just 5 minutes for instant relief. 3 Modes, total control: the humidifier large roomoffers 3 modes to customize your comfort: manual with 3 mist levels, auto to maintain your target humidity anywhere between 30% to 90%, and a dark, quiet sleep mode.\n\nAgainst Vicks Warm Mist Humidifier for Small to Medium Rooms, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Super fast, instant warm mist",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RJf5yv-6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9Y9Q7PH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9Y9Q7PH",
     "description": "JRD Warm & Cool Mist Humidifiers for Bedroom 5L is a low-cost pick that doesn't skip the essentials. Our humidifier with warm and cool mist, combined with ultrasonic air humidification technology, offers quicker and more even humidification. No need to wire up any crazy features or stuff on your device.\n\nSet next to Vicks Warm Mist Humidifier for Small to Medium Rooms, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Humidifier with warm and cool mist",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c46j97qwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095KGXPW5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095KGXPW5",
     "description": "Levoit LV600S Smart Warm& Cool Mist Humidifiers for Home Bedroom Large Room is the top-tier pick in this comparison. Enhanced humidity throughout a 753-ft2 room with both warm and cool mist for customizable comfort. Use the vesync app to monitor humidity, as well as set schedules and timers.\n\nEfficient, even humidification with both warm and cool mist, which is the main thing that distinguishes this pick from Vicks Warm Mist Humidifier for Small to Medium Rooms.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Moisture extended in every corner",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ApDnqgPNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZFD6SKP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZFD6SKP",
     "description": "Pre-assembled main parts, specifically the gantry frame and one-piece aluminum spoilboard, cut real setup time versus a full kit build, with SainSmart claiming under an hour from box to first cut. The accessory ecosystem is wide here, covering extension kits, a more powerful spindle, and offline control add-ons.\n\nIt engraves wood, plastic, acrylic, PVC, PCB, carbon fiber, and density board, plus soft metals like copper and aluminum, with the right bits. SainSmart's own Resource Center and support team back it if setup or software questions come up.",
     "specs": [
       "Pre-assembled gantry + spoilboard, sub-1hr setup",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41948+APPKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHTMC1SX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHTMC1SX",
     "description": "Advanced X-axis and Z-axis linear guideway structures are the specific upgrade driving better motion stability here versus the standard 4040-PRO. The reinforced spoilboard's integrated T-track doubles as both sag prevention and a clamping/fixture mounting point, two functions in one part.\n\nThe 710W digital-display router is a real step up in cutting power, and reduced machine vibration is cited specifically for keeping high-power, high-speed operations precise. A 100mm pass height, over 40% taller than the base PRO version, lets it handle taller stock without losing engraving capability.",
     "specs": [
       "710W digital-display router",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412lYJNZxGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWJSPHCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWJSPHCC",
     "description": "5mm deep into aluminum in a single pass, a specific and checkable capability figure. All-metal construction spans a robust 4040 Y-axis profile, a one-piece aluminum spoilboard with measurement scale, and closed mold materials for stability.\n\nA redesigned power supply eliminates the heavy external power box entirely, integrating a cooling fan directly into the motherboard for both a cleaner setup and a claimed 15-minute installation. Φ65mm and Φ52mm adapters cover spindle and laser swaps, with Φ69mm bracket compatibility for further upgrades sold separately.",
     "specs": [
       "710W spindle, cuts 1.5mm aluminum in one pass",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KqrSi7A7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KTV13TY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KTV13TY",
     "description": "A robust 4040 Y-axis profile paired with a one-piece machined aluminum spoilboard and measurement scale builds on the original frame with a more stable dual steel X-axis guide rail and new backplate. The integrated molded Z-axis C-mount improves stability and simplifies future spindle upgrades versus the prior design.\n\nThe power supply mounts conveniently on the X-axis backplate to maximize workspace, and pre-assembled XZ gantry and base modules with pre-organized wiring cut real setup time.",
     "specs": [
       "11.8 x 8.1 x 3.1in working area",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xA1CF20FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMTJ6CZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMTJ6CZC",
     "description": "Semi-preinstalled construction with a one-piece machined aluminum spoilboard gets this running in about 35 minutes, a specific and checkable setup time. Upgraded Toshiba TB6S109 drivers with 32-bit chips replace earlier louder driver hardware for quieter operation.\n\nIt's compatible with Carveco, Fusion 360, and Easel out of the box, and the redesigned Z-axis carriage specifically targets engraving accuracy over the prior generation. SainSmart's comprehensive accessory range lets the machine grow as skills and project needs increase.",
     "specs": [
       "~35 minute setup time",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hCi0WWGNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHDS1DMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHDS1DMC",
     "description": "Bambu Lab P1S Combo is our overall pick in this lineup. Up to 16 colors: bring your designs to life with vibrant multi-color/multi-material printing capabilities, well suited to showcasing your creativity. 500Mm/s and 20000 mm/s2 acceleration true high speed: don't wait around for your masterpieces.\n\nFLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling lands in a similar spot overall, but the deciding factor between the two is set up in 15 minutes: spend more time printing and less time setting up.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Up to 16 colors",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a strong alternative worth comparing directly against the top pick. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nWeighing this against Bambu Lab P1S Combo, combines a 280°c direct drive extruder with dual-fan cooling and vibration compensation ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "One-click automatic printing",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310MKMdMPvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHDM8VVZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHDM8VVZ",
     "description": "Bambu Lab P1S 3D Printer is a strong alternative worth comparing directly against the top pick. Up to 16 colors: bring your designs to life with vibrant multi-color/multi-material printing capabilities, well suited to showcasing your creativity. 500Mm/s and 20000 mm/s2 acceleration true high speed: don't wait around for your masterpieces.\n\nBambu Lab P1S Combo covers similar ground, though set up in 15 minutes: spend more time printing and less time setting up is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Up to 16 colors",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iURSU5R7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB",
     "description": "Bambu Lab A1 3D Printer is a strong alternative worth comparing directly against the top pick. Experience unparalleled speed and precision with the bambu lab a1 3D printer. Unlock your creativity with vibrant and multi-colored 3D prints.\n\nBambu Lab P1S Combo lands in a similar spot overall, but the deciding factor between the two is achieve consistently smooth prints with active flow rate compensation.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-speed precision",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-I7mYKWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B",
     "description": "FLASHFORGE AD5X Multi-Color 3D Printer is a strong alternative worth comparing directly against the top pick. Bring your creations to life with vibrant, multi-color prints. Enjoy smooth, uninterrupted prints with the advanced 1-click auto leveling feature that automatically calibrates your print bed for optimal results every time.\n\nBambu Lab P1S Combo is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vivid multi-color printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eiIgTaoqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R",
     "description": "Entina TINA2C 3D Printer for Kids & Beginners is a low-cost pick that doesn't skip the essentials. Tina2c mini 3D printer is designed for first-time users and kids, with guided setup through the poloprint cloud app. Powered by the poloprint cloud app, users can access ai-powered search, photo-to-print features, and 20+ creative modules.\n\nSet next to Bambu Lab P1S Combo, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Easy start, beginner friendly 3D printer",

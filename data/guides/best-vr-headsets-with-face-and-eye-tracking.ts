@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tUiZCxkjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV1SXXC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV1SXXC2",
     "description": "Pico 4E (Enterprise) VR Headset is the top pick in this comparison.\n\nSet next to HTC Vive XR Elite with Deluxe Pack, Mixed Reality and PC VR Headset +, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Pico 4e enterprise"
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hoQRpAMfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6D5Q5M2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6D5Q5M2",
     "description": "HTC Vive XR Elite with Deluxe Pack, Mixed Reality and PC VR Headset + is a strong alternative worth comparing directly against the top pick. 0, vive deluxe strap, vive temple clips, and vive mr gasket. Bring captivating PC vr games to your all‐in‐one vr headset.\n\nHeld up against Pico 4E (Enterprise) VR Headset, both cover the basics equally well, what actually separates them is no base stations needed with this standalone vr headset.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Includes deluxe pack vr accessories",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KTYshbc+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHC2P7NB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHC2P7NB",
     "description": "HTC Vive Focus Vision Wired Bundle, XR Headset with DisplayPort PC VR is a strong alternative worth comparing directly against the top pick. The vive focus series offers standalone and PC vr experiences. Immerse yourself in low-latency viveport andsteamvr gameplay.\n\nSide by side with Pico 4E (Enterprise) VR Headset, the real difference worth noting is connect in vrchat like never before.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "All-in-one vr solution",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XJGuHmz5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQYT4CGH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQYT4CGH",
     "description": "Pimax Crystal Super VR Headset & VR Glasses with Micro-OLED is the priciest pick in this lineup. Crystal super vr headset with micro-oled + complementary accessory: studioform face cushion covers face pad kit. Boasting an impressive 3840 × 3552 pixels per eye, these displays render razor-sharp textures and lifelike environments, setting a new benchmark for visual realism in vr.\n\nSet next to Pico 4E (Enterprise) VR Headset, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Crystal super vr headset with micro-oled + complementary accessory: studioform face cushion covers face pad kit",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mUaqdWrhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H",
     "description": "Meta Quest 3S 128GB is a strong alternative worth comparing directly against the top pick. Get our best gorilla tag bundle yet with this amazon exclusive deal. Enjoy lightning-fast load times and next-gen graphics for smooth gaming powered by the snapdragon xr2 gen 2 processor.\n\nCharge less, play longer and stay in the action with an improved battery that keeps up, a detail worth checking closely before choosing between this and Pico 4E (Enterprise) VR Headset.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QhYSb3gKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y5NNP2B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y5NNP2B",
     "description": "HTC Vive Pro Focus Plus 6DOF VR Headset in Almond White Bundle Including VR is a strong alternative worth comparing directly against the top pick.\n\nSet next to Pico 4E (Enterprise) VR Headset, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "See full specifications on the product listing"

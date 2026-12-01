@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517ZTB8szsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C355933M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C355933M",
     "description": "BOSS Gigcaster 8 is the top pick in this comparison. Gigcaster 8 is a powerful all-in-one audio command center purpose-built for musicians who livestream and create audio and video content. Delivering all the tools you need for professional sound in a single desktop interface, along with quick-access live control via faders, knobs, eight assignable pads, and a vivid color touchscreen.\n\nBOSS Gigcaster 5 Compact 5-Channel Audio Streaming Mixer with Direct lands in a similar spot overall, but the deciding factor between the two is plug in a guitar or bass and play with flagship-level gt amps and effects.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Gigcaster 8 is a powerful all-in-one audio",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41U+W3nlKFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C34RKY7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C34RKY7D",
     "description": "BOSS Gigcaster 5 Compact 5-Channel Audio Streaming Mixer with Direct is a strong alternative worth comparing directly against the top pick. Gigcaster 5 is a powerful all-in-one audio command center purpose-built for musicians who livestream and create audio and video content.\n\nPlug in a guitar or bass and play with flagship-level gt-1000 amps and effects, which is the main thing that distinguishes this pick from BOSS Gigcaster 8.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Gigcaster 5 is a powerful all-in-one audio",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51d8QP-91yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5",
     "description": "FIFINE Gaming Audio Mixer is a strong alternative worth comparing directly against the top pick. One XLR microphone input interface is set on the gaming audio mixer, which is great to up your audio quality with your XLR setup. Gaming audio mixer for one mic recording with smooth volume slider fader take your streaming recording to a whole new level with full pleasure.\n\nThe front mute and monitor buttons but not at the back, make it easier to get the audio interface use, a detail worth checking closely before choosing between this and BOSS Gigcaster 8.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "XLR mic input",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ty+oT8IcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLD7FK7C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLD7FK7C",
     "description": "TENLAMP G10 Creator Audio Mixer Bundle with Microphone for Streaming is a strong alternative worth comparing directly against the top pick. Capture clean, natural sound with reduced background noise. Well suited to live singing, tiktok streams, and online performances.\n\nSwitch between different voice styles and trigger sound effects like applause or laughter to enhance engagement during streaming or recording sessions ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "All-in-one audio setup for creators",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JXUVBU4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BD6BC55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BD6BC55",
     "description": "TASCAM Mixcast 4 Podcast Streaming Mixer is a strong alternative worth comparing directly against the top pick. Mixcast 4 makes professional content creation easy. Stress-free touch panel control: equipped with four mic inputs and four individual headphones outputs, the mixcast 4 is always ready for podcast production without complicated settings.\n\nThe gap between this and BOSS Gigcaster 8 isn't in the essentials, it shows up in enhance content with real-time sound effects: the mixcast 4 comes with eight banks of fully customizable, illuminated sound pads which can be triggered during a podcast production or live broadcast.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Mixcast 4 makes professional content creation easy",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rDOJt4ekL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYYWJ45K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYYWJ45K",
     "description": "PUPGSIS Gaming Audio Mixer For Streaming is the most affordable pick here that still clears the capability floor for this category. This sound card is not compatible with 48v dynamic microphones or USB microphones. All-in-one audio interface for streaming, this mixer works as a complete audio hub for live streaming, podcasting, and gaming.\n\nThe gap between this and BOSS Gigcaster 8 isn't in the essentials, it shows up in effective noise cancellation, equipped with advanced noise reduction technology, the pupgsis mixer filters out background hum, fan noise, and other unwanted sounds.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Sound card is not compatible with 48v",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BTiZvf8PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ13Q47W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ13Q47W",
     "description": "MAONO E2 GEN2 Podcast Equipment Bundle Audio Interface Mixer is a strong alternative worth comparing directly against the top pick. Upgraded podcast equipment bundle: elevate your podcasting, streaming, and studio recording with the e2 gen2 podcast equipment bundle. Crystal-clear audio with XLR interface: the e2 gen2 podcast interface has two premium and low-noise preamps, delivering up to 60db of gain.\n\nBOSS Gigcaster 8 covers similar ground, though add personality with 8 custom sound effects: bring your content to life with the e2 gen2's 8 customizable sound effect buttons is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Upgraded podcast equipment bundle",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51H5t1l03DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4NGRJVM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4NGRJVM",
     "description": "FIFINE Audio Mixer is a strong alternative worth comparing directly against the top pick. Featured four individual control channels, the gaming mixer can be individually adjusted different devices. Supporting XLR microphone input, the mixer improve audio performance of your microphone.\n\nHeld up against BOSS Gigcaster 8, both cover the basics equally well, what actually separates them is with the basic usage functions, including mute button, volume adjustment and real-time monitoring, the podcast mixer gives you a quick attention on using the mixer inter to solve the problem of audio adjustment.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "4-channel design",

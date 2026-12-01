@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aeR+M7uyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFZHSBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFZHSBQ",
     "description": "Mouse Pad Gaming is the strongest all-around choice here. The keyboard pad adopts advanced printing technology, the beautiful and vivid pattern is clearly printed on the gaming mousepad, even after many times of washing can keep the pattern clear and bright.\n\nSet next to Anime Mouse Pad Black White Manga Cute Girl Eye Large Desk Mat Extended Large, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Comfortable and durable",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jizbB5AgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN4967XV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN4967XV",
     "description": "Anime Mouse Pad Black White Manga Cute Girl Eye Large Desk Mat Extended Large is a strong alternative worth comparing directly against the top pick. 8 inches (80 × 30 cm), thisanime mouse pad provides ample space for both your keyboard and mouse. Crafted with a 3mm thick design, this full desk mouse pad feels soft and comfortable to the touch, reducing typing noise and providing wrist support during long hours of gaming or office work.\n\nAgainst Mouse Pad Gaming, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large extended size",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nx6Ohpz0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFTFQ25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFTFQ25",
     "description": "Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. The desk pad mat adopts advanced printing technology, which makes the keyboard pad can keep the surface pattern clear and bright without fading even after many times of washing. 3cm), the extra large size of the large mouse pad for desk not only leaves enough space for your gaming and working, but also protects the desktop.\n\nAgainst Mouse Pad Gaming, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Excellent quality",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mENyzyFFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4XVVP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4XVVP7",
     "description": "Japanese Mouse Pad is a strong alternative worth comparing directly against the top pick. This large mouse pad adopts superfine lycra cloth on cover, which will make your mice glide on its surface smoothly. 8 inches, big enough to accommodate your computer, laptop, keyboard, and other desk items, and still leave plenty of space for your mouse to move all around.\n\nMouse Pad Gaming is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large mouse pad adopts superfine lycra cloth on cover",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NgFvaxkcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDVDWS3Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDVDWS3Y",
     "description": "Large Gaming Mouse Pad, Anime Mousepad Suitable for Home Office School is a strong alternative worth comparing directly against the top pick. 8\") offers ample space for both keyboard and mouse, ideal for gaming or office setups. This gaming mouse pad features a bold crimson sun and ancient architecture design inspired by japanese anime.\n\nHeld up against Mouse Pad Gaming, both cover the basics equally well, what actually separates them is the spill-proof coating repels liquids, preventing stains from coffee or drinks.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Elegant anime patterns",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M-DzEIbIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKC41B9Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKC41B9Z",
     "description": "Jujutsu Kaisen Large Gaming Mouse Pad 31\"x15\" XL Computer Desk Mat is the premium option here, positioned above the rest on price. Not just for gaming, this versatile computer desk mat also doubles as a writing surface. Enjoy immersive play with this large gaming mouse pad, offering 31\" x 15\" of smooth tracking space.\n\nWeighing this against Mouse Pad Gaming, turn your setup into a gamer’s haven with this sleek gaming desk mat featuring bold graphics ends up being the detail that matters most for most buyers.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Multi-purpose desk upgrade",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+27FBm-hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFW3TJB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFW3TJB5",
     "description": "YKJWW Desk Pad Anime Black Pom Gaming Large Mouse Pad for Women Dask Mat is a strong alternative worth comparing directly against the top pick. This XXL mouse pad adopts superfine lycra cloth on cover, which will make your mice glide on its surface smoothly.\n\nThe gap between this and Mouse Pad Gaming isn't in the essentials, it shows up in double stitched edges protect the mouse mat from wear, deformation, fraying.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Large mouse pad",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CxSJT3zfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVDT5WXM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVDT5WXM",
     "description": "FreeNook White Ukiyo-e Style Sports Car Anime Mouse Pad is the best-value option in this roundup, priced lowest without a real capability gap. This gaming mouse pad features a design combining waves and cars, inspired by japanese anime. Ideal as office desk accessories or gaming accessories for desk, this desk pad mat suits any setup.\n\nSet next to Mouse Pad Gaming, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large size",

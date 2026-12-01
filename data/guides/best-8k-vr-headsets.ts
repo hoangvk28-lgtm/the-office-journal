@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319PFtNQZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP",
     "description": "TECKNET VR Headset for Phone with Bluetooth Controller is the top pick in this comparison. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Comes with a responsive bluetooth controller for precise operation.\n\nTECKNET VR Headset for Phone is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31azpEwrHiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV",
     "description": "TECKNET VR Headset for Phone is the best-value option in this roundup, priced lowest without a real capability gap. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes.\n\nAgainst TECKNET VR Headset for Phone with Bluetooth Controller, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 3D experience",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qZ4hIVtbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3TFTMNK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3TFTMNK",
     "description": "Vision 8K Plus Compatible for Pimax Vision 8K+ VR Headset 8K Plus VR Headset is the priciest pick in this lineup. Adopt advanced lens optics to deliver wide panoramic viewing and sharp HD visuals, immersing users fully into vivid virtual scenarios. Ergonomically balanced frame paired with adjustable fitting design removes uncomfortable pressure spots for all-day comfortable prolonged wear.\n\nTECKNET VR Headset for Phone with Bluetooth Controller is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Adopt advanced lens optics to deliver wide panoramic viewing and sharp HD visuals",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MMPTYoYwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6YYW3PB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6YYW3PB",
     "description": "Pimax Crystal Light VR Headset for PC is a strong alternative worth comparing directly against the top pick. 6 million pixels, enjoy the pinnacle of clarity. Display, supporting local dimming and HDR, achieving high contrast and vivid colors.\n\nWeighing this against TECKNET VR Headset for Phone with Bluetooth Controller, glass aspheric lens, providing edge-to-edge clarity and reducing distortion ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "2880 X 2880 per eye resolution and 16.6 million pixels",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MMPTYoYwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D49WRMF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D49WRMF5",
     "description": "Pimax Crystal Light VR Headset with Controllers is a strong alternative worth comparing directly against the top pick. You can play all popular vr games, such as half-life: alyx, beat saber, vr chat.... 2880×2880 Per-eye resolution with 35 ppd for razor-sharp details, even small in-game text.\n\nSide by side with TECKNET VR Headset for Phone with Bluetooth Controller, the real difference worth noting is large fov (close to natural human vision) enhances presence in vr.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Steam vr compatibility",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zOTx35AZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3V22GQB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3V22GQB",
     "description": "8KX VR Headset Virtual Reality Glasses Bundle Play Kit and Hand Tracking is a strong alternative worth comparing directly against the top pick. Adopt advanced lens optics to deliver wide panoramic viewing and sharp HD visuals, immersing users fully into vivid virtual scenarios. Ergonomically balanced frame paired with adjustable fitting design removes uncomfortable pressure spots for all-day comfortable prolonged wear.\n\nSet next to TECKNET VR Headset for Phone with Bluetooth Controller, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Adopt advanced lens optics to deliver wide panoramic viewing and sharp HD visuals",

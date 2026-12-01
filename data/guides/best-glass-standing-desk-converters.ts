@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "352",
     "imageUrl": "https://m.media-amazon.com/images/I/41yUqYnFvqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS36RZJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS36RZJG",
     "description": "On price, it comes in below HUANUO Glass Standing Desk with Drawers, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Replaces your entire desk, not a converter that sits on top of an existing one.",
     "specs": [
       "48 x 24 inch glass top, full electric standing desk, not a converter"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "159",
     "imageUrl": "https://m.media-amazon.com/images/I/41-ZqAmc-TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G48KSDM4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G48KSDM4",
     "description": "Also a complete standing desk, not a converter, with built-in storage drawers and USB charging ports alongside the glass top.\n\nOn the other side, Replaces your entire desk, not a converter.",
     "specs": [
       "48 x 24 inch glass top, full electric standing desk with drawers, not a converter"
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "208",
     "imageUrl": "https://m.media-amazon.com/images/I/41eaN+lgLDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3DPKBL6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3DPKBL6",
     "description": "Another full glass electric standing desk alternative, not a converter, with a storage drawer and USB charging ports.\n\nOn the other side, Replaces your entire desk, not a converter.",
     "specs": [
       "48 x 24 inch glass top, full electric standing desk with drawer, not a converter"
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "891",
     "imageUrl": "https://m.media-amazon.com/images/I/21fvlrZPdFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N3MA9CA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N3MA9CA",
     "description": "This is a fixed-height glass monitor riser, not an adjustable sit-stand converter, simply raising your monitor a few inches on a stable glass platform.\n\nThe real tradeoff against that pick: Fixed height, no sit-stand adjustment, not a genuine converter.\n\nOn the other side, Fixed height, no sit-stand adjustment, not a genuine converter.",
     "specs": [
       "22 x 8.25 inch glass platform, fixed 3.25 inch height, not height-adjustable"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,262",
     "imageUrl": "https://m.media-amazon.com/images/I/31x8qXwhvdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MAYTHPT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MAYTHPT",
     "description": "On the other side, Fixed height, no sit-stand adjustment, not a genuine converter.",
     "specs": [
       "30.8 x 11 inch glass platform, fixed height, not height-adjustable"

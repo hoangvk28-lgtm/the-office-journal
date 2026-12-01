@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KyZzIEruL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP",
     "description": "What sold us on Carverall K15 Pro Laser Engraver 10W-Laser Engraving Machine is simple. Truly beginner-friendly, free software, AI & offline control - hate complicated software and messy wiring? 500,000+ users, lifetime support & creative community - nervous about setup or getting stuck mid-project?\n\nTrue 10w power, 300+ materials & stays cool - worried about inflated power and overheating ruining long jobs? Compact a4 workspace, no project limits - worried a laser engraver will hog your desk or limit your projects? Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Truly beginner-friendly, free software, AI & offline control - hate complicated",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RRzcmVerL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF",
     "description": "What sold us on ACMER S1 Laser Engraver Machine is simple. Hate complicated software, confusing settings, or messy workflows? Acmer s1 laser engraver machine with 6000mw diode laser power, 48w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nOn top of that, Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. A strong contender once you look past the headline spec.",
     "specs": [
       "Hate complicated software, confusing settings, or messy workflows",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518TXRC1-mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZVL2WWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZVL2WWK",
     "description": "Twotrees TS1 Mini 3000mW Laser Engraver is the pick that surprised us most in this lineup. This laser engraver leave the laptop behind!\n\nThe 3w (adjustable) laser is expertly tuned for detailed engraving and light cutting on a variety of thin materials. With a tiny footprint of 157x157x167mm and weighing only about 1 kg, the ts1 laser cutter fits perfectly on any desk, shelf, or craft table. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Start creating with confidence",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tvvnhtgvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQBD23H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQBD23H",
     "description": "Dig into the spec sheet and ACMER S1 Laser Engraver Machine holds up. The engraver is fully optimized for acmerstudio, our self-developed engraving software, which is free to use and ready right out of the box. Acmer s1 laser engraver machine with 2500mw diode laser power, 24w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nOn top of that, Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. A strong contender once you look past the headline spec.",
     "specs": [
       "Engraver is fully optimized for acmerstudio, our self-developed engraving software, which",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XsCu4cnjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3W7BH3M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3W7BH3M",
     "description": "There's a real reason AlgoLaser 3W Mini Laser Engraver Machine made this list. Professional laser engraver for diy & business turn your ideas into reality with the t150 pro laser engraver machine. Portable & space-saving desktop design unlike bulky engraving machines, the compact and lightweight t150 pro is designed for home creators, classrooms, and workshops.\n\nIt doesn't stop there either. Large workspace, high speed & full compatibility enjoy a 150×150mm engraving area,engrave at up to 8000mm/min with unmatched precision. Quick setup with built-in safety features start creating in minutes with a 90% pre-assembled design, no complicated installation required. That combination alone makes it worth a second look.",
     "specs": [
       "Professional laser engraver for diy & business turn your ideas into",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418htbyGRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM",
     "description": "ATOMSTACK P1 5W Laser Engraver Dual doesn't just check boxes. 2w infrared laser, laser engraver machine is the world's first entry-level class 1 safety laser engraving machine.\n\nBottom line: 110x110mm area and max processing height 50mm. Supported materials include wood, bamboo, paper, leather, cardboard, cork, rock, felt, fabric, mdf, coated metal, some dark opaque acrylic, etc. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Safe and easy for beginners, fda/class 1 laser safety: atomstack p1",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5123zwl-ntL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHHFHSG1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHHFHSG1",
     "description": "Creality Falcon 5W Laser Engraver Machine earns its spot here for one clear reason: The laser engraver machine offers a larger working area of 400x415mm for you to engrave and cut larger materials in one go. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.",
     "specs": [
       "Laser engraver machine offers a larger working area of 400x415mm",

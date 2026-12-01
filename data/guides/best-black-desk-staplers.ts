@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415L0VkeSxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL8KP9J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL8KP9J8",
     "description": "Stapler with 5000 Staples is the strongest all-around choice here. Includes 1 black staper & 5000 staples. The stapler is designed for desktop use.\n\nWeighing this against Bostitch Office Stapler, the stapler with 25-sheet capacity is a practical and stylish addition to any desk ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Value package",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zFTU9QpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1",
     "description": "Bostitch Office Stapler is the most affordable pick here that still clears the capability floor for this category. Staple together papers with the bostitch office no-jam premium desktop stapler. No-jam technology for smooth stapling.\n\nStapler with 5000 Staples lands in a similar spot overall, but the deciding factor between the two is opens for bulletin board tacking.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Staple together papers with the bostitch office no-jam premium desktop stapler",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CF8EvQ7iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ",
     "description": "Bostitch Office Heavy Duty Stapler is a strong alternative worth comparing directly against the top pick. No-jam technology eliminates frustrating staple jams. Opens 180 degrees for tacking or crafting use.\n\nWeighing this against Stapler with 5000 Staples, flat clinch design for flatter and neater paper stacks ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "No-jam technology eliminates frustrating staple jams",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n24uTAQTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079ZV4V3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079ZV4V3C",
     "description": "Amazon Basics Office Stapler with 1000 Staples is a strong alternative worth comparing directly against the top pick. Desktop office stapler that holds up to 210 staples. 1000 Staples included in the package; the staples have a standard 1/4 inch leg length.\n\nGreat for schools, offices, and home for everyday stapling, which is the main thing that distinguishes this pick from Stapler with 5000 Staples.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Desktop office stapler that holds up to 210 staples",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nj1G-zcaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IFKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IFKW",
     "description": "Swingline Stapler Value Pack is a strong alternative worth comparing directly against the top pick. Crafted with a modern look and feel, this easy-to-use stapler consistently delivers high quality stapling. Convenient package covers all of your stapling essentials.\n\nF is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Crafted with a modern look and feel",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JDDoSZQiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC5GJKM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC5GJKM1",
     "description": "Metal Stapler Heavy Duty 50 Sheet Capacity with 1750 Staples and Staple Remover is the priciest pick in this lineup. Our stapler heavy duty with metal structure ensures high quality no-jam stapling and long term use. Package includs a metal stapler, a staple remover, a box of 1,250 standard 1/4\" staples and a box of 500 5/16\" staples.\n\nOur stapler can hold a full strip of 210 standard staples, a detail worth checking closely before choosing between this and Stapler with 5000 Staples.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Durable metal stapler",

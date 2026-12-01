@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "4,460",
     "imageUrl": "https://m.media-amazon.com/images/I/51M6nLrVD8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWQMZPJC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWQMZPJC",
     "description": "The SANSUI is the least expensive way into a 34-inch 3440 x 1440 ultrawide in this guide, and on paper it gives up little: a 200Hz refresh rate, the highest listed here, and a stated 97% DCI-P3 color coverage.\n\nIt also supports picture-in-picture and picture-by-picture, useful if you want a laptop and a desktop on screen at once, with two HDMI 2.1 ports and DisplayPort 1.4.\n\nThe limits are practical rather than visual. There is no USB-C, the listing doesn't mention height adjustment, and the curve radius isn't specified. If you work from a laptop, the LG or Dell's USB-C charging may matter more than the refresh rate.",
     "specs": [
       "Panel: 34\" 3440 x 1440 curved VA",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "2,607",
     "imageUrl": "https://m.media-amazon.com/images/I/41pP4kekZ9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MVBYWGQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MVBYWGQ",
     "description": "The Odyssey G5 is the pick if you want the most pronounced curve: its 1000R radius is tighter than the 1500R used by most monitors here, so the edges wrap further toward you.\n\nSamsung pairs that with a 165Hz 3440 x 1440 VA panel, HDR10 support and FreeSync Premium. A tighter curve can feel more immersive for games and video when you sit close, though it is a matter of preference, and some people find it distracting for spreadsheets and design work.\n\nThe listing doesn't mention USB-C or extra ports, and 165Hz is lower than several similarly priced options.",
     "specs": [
       "Panel: 34\" 3440 x 1440 curved VA",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "55",
     "imageUrl": "https://m.media-amazon.com/images/I/41sbKOnrFpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFCKFWQX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFCKFWQX",
     "description": "The AOC's main advantage is its stand: 130mm of height adjustment plus swivel and tilt, uncommon at this price, where many ultrawides only tilt.\n\nThat matters for fit. A stand that raises the screen can bring it closer to eye level without a monitor arm or riser. The panel is a 1500R 3440 x 1440 VA at 180Hz, with a listed 0.5ms MPRT response time and FreeSync Premium.\n\nThe listing doesn't mention USB-C or extra ports. It is also one of the newer listings in this guide, with fewer buyer reviews than the long-established models, so there is less feedback to go on.",
     "specs": [
       "Panel: 34\" 3440 x 1440 curved VA",
@@ -133,7 +133,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "245",
     "imageUrl": "https://m.media-amazon.com/images/I/41HhRKN-D9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXS8J4Y5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXS8J4Y5",
     "description": "The ASUS TUF is the one to consider if the monitor doubles as a hub: it lists four USB 3.2 ports, the most here, plus built-in speakers and a three-year warranty.\n\nUSB ports on the monitor are handy for a wireless dongle, a headset or charging a controller without reaching behind the PC. The panel is a 1500R 3440 x 1440 VA at 180Hz with a stated 90% DCI-P3 coverage.\n\nThere is no USB-C or Power Delivery, so it won't charge a laptop, and the listing doesn't highlight stand adjustment.",
     "specs": [
       "Panel: 34\" 3440 x 1440 curved VA",
@@ -166,7 +166,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "604",
     "imageUrl": "https://m.media-amazon.com/images/I/41um0FZCuPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZL719V1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZL719V1",
     "description": "The Alienware is the pick if one screen serves both a gaming PC and a console: it is the only monitor here with a dedicated console mode.\n\nIt is also a strong gaming panel on paper, with a 1500R 3440 x 1440 VA at 180Hz, a stated 1ms response time and a 3000:1 contrast ratio, backed by a three-year warranty.\n\nThere is no USB-C, and it sits near the top of this guide's price range. If you only game on a PC, the console mode adds little, and the MSI or AOC covers similar specifications for less.",
     "specs": [
       "Panel: 34\" 3440 x 1440 curved VA",
@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "210",
     "imageUrl": "https://m.media-amazon.com/images/I/41x4uwmvQpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQF8LRGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQF8LRGZ",
     "description": "The LG is the better fit if your ultrawide is mainly for work: USB-C with 65W Power Delivery lets a laptop connect and charge over a single cable, and the stand adjusts for height and tilt.\n\nLG adds Reader Mode, which it says reduces blue light for reading, picture-by-picture for two sources, and its OnScreen Control software for arranging windows. The 3440 x 1440 VA panel runs at 100Hz, which is plenty for office work but the lowest here.\n\nFor fast-paced games, the gaming-focused models are better suited. And 65W may not keep a high-performance laptop fully charged under heavy load.",
     "specs": [
       "Panel: 34\" 3440 x 1440 curved VA",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "115",
     "imageUrl": "https://m.media-amazon.com/images/I/41x+8KvLpWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYKJVX71?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYKJVX71",
     "description": "The MSI is a sensible choice if you aren't sure which graphics card you will use next: it is the only monitor here listed as both G-Sync Compatible and FreeSync certified.\n\nIt also brings a height-adjustable stand and built-in speakers at a mid-range price, with a 3440 x 1440 VA panel at 180Hz, a stated 1ms MPRT response time and 3000:1 contrast.\n\nThe listing doesn't mention USB-C, and it has fewer buyer reviews than the most established models here.",
     "specs": [
       "Panel: 34\" 3440 x 1440 curved VA",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "467",
     "imageUrl": "https://m.media-amazon.com/images/I/41oTaXgx2fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN",
     "description": "The Dell covers work and play in one screen: USB-C with 65W charging for a laptop, a 120Hz refresh rate and stated 99% sRGB and 95% DCI-P3 color coverage.\n\nCompared with the LG, it trades some office features, such as Reader Mode and window software, for a faster refresh rate and stronger stated color. Dell lists a 0.03ms response time; response times are measured in different ways across brands, so we wouldn't treat that figure as directly comparable with the others here. It is backed by Dell's Premium Panel warranty.\n\nIt is the most expensive monitor in this guide, and it lacks the console mode and dual G-Sync/FreeSync listing of the gaming-focused picks.",
     "specs": [
       "Panel: 34\" 3440 x 1440 curved VA",

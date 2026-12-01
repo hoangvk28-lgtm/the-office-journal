@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "5,076",
     "imageUrl": "https://m.media-amazon.com/images/I/41PdCI0nCgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T6P8LB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T6P8LB6",
     "description": "Confirmed letter-size with genuine hanging file rails, this Pendaflex box carries the strongest combined rating and review volume in this comparison, real evidence of reliable long-term performance for standard document storage.\n\nMost proven pick by review volume. On price, it's actually priced above IRIS USA File Box Organizer with Lid, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No lock.",
     "specs": [
       "Confirmed letter size",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "3,133",
     "imageUrl": "https://m.media-amazon.com/images/I/41GQ8rqDXhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L",
     "description": "The most affordable well-reviewed letter-size pick here, this IRIS USA box's lid and portable handle are proven at scale via a substantial review count, a solid choice for standard letter document storage.\n\nOn the other side, No lock.",
     "specs": [
       "Confirmed letter size",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "721",
     "imageUrl": "https://m.media-amazon.com/images/I/41khvywa+7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004GXB6RI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004GXB6RI",
     "description": "This Sterilite 4-pack of letter-size boxes offers a strong per-unit value if you need multiple boxes for a household or small office, at roughly its price per box. On the other side, Standard plastic construction.",
     "specs": [
       "4-pack of letter file boxes",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,128",
     "imageUrl": "https://m.media-amazon.com/images/I/317LJOZfFQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V",
     "description": "This Staples tote-style box is explicitly confirmed for letter-size hanging files at the most affordable price in this comparison, a solid low-cost alternative.\n\nThe real tradeoff against that pick: Basic latch, not double-locking.\n\nOn the other side, No lock.",
     "specs": [
       "Confirmed letter size hanging files",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,128",
     "imageUrl": "https://m.media-amazon.com/images/I/31xiANpUwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTWYT23D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTWYT23D",
     "description": "A 2-pack version of the letter-size Staples tote, this offers a good middle-ground value between buying a single box and the larger Sterilite 4-pack, for buyers who need exactly two boxes.\n\nOn the other side, Standard plastic durability.",
     "specs": [
       "2-pack of letter-size totes",

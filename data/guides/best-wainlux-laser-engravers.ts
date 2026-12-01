@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yJl60M78L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4W981SZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4W981SZ",
     "description": "01mm Spot Precision, and is built around class 1 certified & safe for home, positioning it for wainlux buyers specifically.\n\nHIGH-PRECISION LASER ENGRAVING & CUTTING - Powerful is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for wainlux, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "CLASS 1 CERTIFIED & SAFE FOR HOME",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZreLgNeYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6JFM7CB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6JFM7CB",
     "description": "05mm Accuracy, BT Connection and is built around simple connect& smart control you can connect, positioning it for wainlux buyers specifically.\n\n05mm Laser Spot for Precision Results is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for wainlux, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "SIMPLE CONNECT& SMART CONTROL You can connect",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41t552359jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLFTJFZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLFTJFZ3",
     "description": "WAINLUX K8 Mini Laser Engraver, Laser Engraving Machine, 10000mW Fully Enclosed with Viewable and is built around safely&assembly, positioning it for wainlux buyers specifically.\n\nSmart Camera&Humanized Degign is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for wainlux, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "SAFELY&ASSEMBLY",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51O99HPQd8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9L9Z58Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9L9Z58Q",
     "description": "01mm Ultra-Precision Laser Cutter measures 150x200 and is built around powerful engraving and cutting functions, positioning it for wainlux buyers specifically.\n\nSafe and Convenient to Use is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for wainlux, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "150x200 dimensions",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hezNUhSFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9YQT69B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9YQT69B",
     "description": "WAINLUX X2 3W Laser Engraver, Desktop CNC Laser Cutter, 200x150mm Work Area, APP Control, High measures 200x150 and is built around pre-assembled & ready to create, positioning it for wainlux buyers specifically.\n\nProfessional 3w Laser In Compact Desktop Design is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for wainlux, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "200x150 dimensions",

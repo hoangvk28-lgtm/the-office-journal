@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ixqOB00lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071X6K9D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071X6K9D3",
     "description": "MaxGear Acrylic Business Card Holder is the top pick in this comparison. Designed with 8 individual pockets, this acrylic business card holder can store a large number of standard-size business cards. 8\" h and sits securely on desks, counters, or reception tables.\n\nSuitable for offices, reception desks, retail counters, and exhibitions, which is the main thing that distinguishes this pick from MaxGear Business Card Holder for Desk.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "High-capacity card storage",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-yPVd0FDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06X93CYKK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06X93CYKK",
     "description": "MaxGear Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. Great business card storage box with expandable design, the transparent lid can be opened easily for you to access your business cards at any moment; and the whole box can be easily taken apart for cleaning.\n\nMaxGear Acrylic Business Card Holder lands in a similar spot overall, but the deciding factor between the two is this large business card case is well suited to storing and organizing business cards.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Large capacity",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u9ayBWRAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W68P5CS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W68P5CS",
     "description": "Sooez Leather Professional Business Card Book Holder Organizer for 240 Card is a strong alternative worth comparing directly against the top pick. This book-style business card organizer can hold up to 240 business cards, two cards back-to-back in each pouch. Name card holder is made from high-quality PU leather cover and PVC pocket sheets.\n\nMaxGear Acrylic Business Card Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Large capacity business card storage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MTJ2PzMfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T425CNW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T425CNW",
     "description": "Outus 2 Pcs Business Card Holder PU Leather is a strong alternative worth comparing directly against the top pick. Business card holder can hold about 25-30 business cards ( according to the thickness of your cards) or other universal cards, large capacity to meet your need. With flip-top design, it also includes a built-in magnetic clasp that provides magnetic force to prevent cards from falling out.\n\nMaxGear Acrylic Business Card Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Quality design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31oKK+QxdjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B011D3Y1AW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B011D3Y1AW",
     "description": "Leatherboss Genuine Leather Business Card Holder Wallet is a strong alternative worth comparing directly against the top pick. Crafted from high-quality top grain leather for durability. Holds over 10 business cards, credit cards, or ids with ease.\n\nThe gap between this and MaxGear Acrylic Business Card Holder isn't in the essentials, it shows up in slim and stylish, ideal for both men and women.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Crafted from high-quality top grain leather for durability",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ikl-EdpDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG4JPDTY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG4JPDTY",
     "description": "Vevitts 20 Slots Acrylic Business Card Holder is the priciest pick in this lineup. Crafted from high-grade clear acrylic, this multi-card display rack strikes the well suited balance of sturdiness and lightweight design. Thoughtfully engineered with a 5-tier structure and 20 individual slots for seamless card retrieval and organized classification.\n\n0 inch standard business cards, the most common size on the market ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Polished professional display for business scenarios",

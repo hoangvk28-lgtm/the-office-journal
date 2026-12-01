@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xJxW+-tGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H87FWHBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H87FWHBD",
     "description": "DUMOS 5 Drawer File Cabinet with Wheels is the top pick in this comparison. Each drawer is designed with smooth metal slides for convenient opening and closing during daily use. Made from sturdy engineered wood panels, this office storage cabinet provides reliable support for daily organization needs.\n\nAgainst OLIXIS 5 Drawer File Cabinet with Wheels, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Multi-drawer storage cabinet for home & office organization",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VVJNWXoYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7BJ58FC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7BJ58FC",
     "description": "OLIXIS 5 Drawer File Cabinet with Wheels is a strong alternative worth comparing directly against the top pick. Organize effortlessly with our 5-drawer file cabinet, offering large capacity to declutter your space. Enjoy noiseless drawer movement thanks to steel ball-bearing slides, ensuring a quiet environment.\n\nSet next to DUMOS 5 Drawer File Cabinet with Wheels, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Spacious & versatile storage",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Za9IC4h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2Q6BTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2Q6BTN",
     "description": "TOOL DORM MINI File Cabinet is the premium option here, positioned above the rest on price. Compact size fits under desks/corners. Crafted from premium steel, this small metal cabinet withstands daily use.\n\nDUMOS 5 Drawer File Cabinet with Wheels covers similar ground, though more than a document organizer! Is what tips the choice one way or the other.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Space - savvy design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nz-Myx-1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7",
     "description": "Letaya 3 Drawer Mobile File Cabinet with Lock, Under Desk Metal Filing Cabinets is a strong alternative worth comparing directly against the top pick. 8mm thick steel, whole is solid and does not deform, and it is stronger than wooden filing cabinets in terms of firmness, durability, moisture resistance, and fire protection. 1 Lock secures all three drawers, comes with 2 keys for your locking.\n\nSide by side with DUMOS 5 Drawer File Cabinet with Wheels, the real difference worth noting is letaya file cabinet no assembly required except wheels.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Metal material",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31j516e9stL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1BFK29N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1BFK29N",
     "description": "Sweetcrispy 7 Drawer Rolling Storage Cabinet is a strong alternative worth comparing directly against the top pick. Crafted with high-quality mdf boards, smooth metal drawer slides, and sturdy wheels, this 7-drawer cabinet is built for long-lasting daily use. Designed with four 360-degree swivel casters, including two lockable wheels, this cabinet moves effortlessly from room to room.\n\nAll necessary hardware, tools, and clear instructions are included for easy setup, which is the main thing that distinguishes this pick from DUMOS 5 Drawer File Cabinet with Wheels.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Crafted with high-quality mdf boards",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sJzcnhnEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBGDNFX2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBGDNFX2",
     "description": "Approgreent 3 Drawer File Cabinet for Home Office is a strong alternative worth comparing directly against the top pick. This office file cabinet features three drawers, including a bottom drawer specifically designed to accommodate a4, letter, and legal-size files. The file cabinets for home office is equipped with four wheels, allowing easy mobility within your office space.\n\nSet next to DUMOS 5 Drawer File Cabinet with Wheels, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Versatile storage",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XnhUX2ZnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKP6B26G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKP6B26G",
     "description": "SWTYMIKI Rolling File Cart with Drawers is a strong alternative worth comparing directly against the top pick.\n\nSet next to DUMOS 5 Drawer File Cabinet with Wheels, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Stable heavy duty structure",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ctrIee2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ3VNT3J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ3VNT3J",
     "description": "ATAUEFHEY Vertical File Cabinet is a strong alternative worth comparing directly against the top pick. This vertical file cabinet features 6 drawers that sort and store data cables, files, and daily essentials, creating a cleaner, tidier office and home environment. 6 to 22 lbs per tier.\n\nThe gap between this and DUMOS 5 Drawer File Cabinet with Wheels isn't in the essentials, it shows up in this rolling file cabinet can be placed in offices, studies, dressers, and more.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Excellent 6-drawer organizer",

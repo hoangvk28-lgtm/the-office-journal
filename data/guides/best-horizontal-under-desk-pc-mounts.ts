@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "44 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5F8LUWzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWGZCWWX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWGZCWWX",
     "description": "\\n\\nHorizontal orientation on this mount needs meaningfully more under-desk width and depth than the vertical setting, measure your available under-desk space before ordering rather than assuming it fits based on the mount's compact vertical footprint alone.\n\nIt leads this comparison on the strength of its balance between price and disclosed capacity, and it's worth weighing directly against the PUTORSEN Under Desk PC Mount for Mid/Mini before deciding.\n\nOn the other side, Horizontal orientation needs meaningfully more under-desk clearance.",
     "specs": [
       "Vertical or horizontal orientation",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "44 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31FzJr+WRPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZXWGNRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZXWGNRY",
     "description": "\\n\\nCable routing in horizontal orientation still differs from vertical, ports face a different direction relative to your seated position, verify realistic access before committing to horizontal mounting.\n\nSet against the PUTORSEN Under Desk PC Mount for Full/Mid, the tradeoff here comes down to price versus disclosed weight capacity, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Still requires more clearance in horizontal mode than vertical.",
     "specs": [
       "Vertical or horizontal orientation",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "433 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31DzC4Wn1JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQR4DNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQR4DNJ",
     "description": "\\n\\nDust accumulation on the now-upward-facing top surface is a genuine consideration for horizontal orientation, worth factoring into cleaning routines that a vertically-mounted side panel wouldn't need.\n\nRelative to the PUTORSEN Under Desk PC Mount for Mid/Mini, this pick leans toward a different priority, whether that's a higher capacity rating, a lower price, or a mounting method suited to a different install situation.\n\nOn the other side, Verify orientation flexibility specifics against your exact under-desk space.",
     "specs": [
       "Up to 77 lbs capacity",
@@ -284,7 +284,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "49 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41uzdCGRrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6YWLKQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6YWLKQH",
     "description": "\\n\\nAs with any horizontal mount, verify your specific case's cooling design tolerates the orientation change, since some cases are optimized for vertical airflow and horizontal mounting can shift thermal performance.\n\nCompared with the Heavy Duty Under Desk PC Holder above, this pick trades some of that pick's proven track record for a different balance of price and capacity, worth weighing against your own priorities.",
     "specs": [
       "Max 66 lbs capacity",

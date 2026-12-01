@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,847",
     "imageUrl": "https://m.media-amazon.com/images/I/51rafiFi9aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077Z3GCDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077Z3GCDL",
     "description": "On price, it comes in below TechOrbits OF-S06-2 Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Smallest platform in the TechOrbits lineup.",
     "specs": [
       "32 inch platform, confirmed MDF wood construction"
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,923",
     "imageUrl": "https://m.media-amazon.com/images/I/51rQq+TqKyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07613BR1D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07613BR1D",
     "description": "The highest rating in TechOrbits' current lineup, a step up in platform size from the 32 inch model, still confirmed MDF wood construction.",
     "specs": [
       "37 inch platform, confirmed MDF wood construction"
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,204",
     "imageUrl": "https://m.media-amazon.com/images/I/51ql3SmLQXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09G9L9X8B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09G9L9X8B",
     "description": "TechOrbits' largest confirmed current platform, at 42 inches, the highest price in the lineup with a still-solid review base.\n\nSitting just under TechOrbits OF-S06-2 Desk Converter, it costs more than TechOrbits OF-S06-2 Desk Converter. Here's the honest tradeoff: Smallest review base in the TechOrbits lineup, highest price. And here's what it gets you instead: Largest confirmed current TechOrbits platform. That's the real difference between the two picks, not just a ranking number.\n\nWorth knowing before you decide: Largest confirmed current TechOrbits platform. On the other side, Smallest review base in the TechOrbits lineup, highest price. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "42 inch platform, confirmed MDF wood construction"

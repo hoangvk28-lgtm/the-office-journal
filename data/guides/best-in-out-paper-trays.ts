@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HOYlKGjIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NKBP6ZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NKBP6ZL",
     "description": "Mind Reader Stackable Paper Tray is the top pick in this comparison. Metal mesh trays hold letter-size documents and enhance organization in any workspace. Stack vertically or separate across different workspaces.\n\nGreat for organizing paperwork, folders, schoolwork, or incoming mail at home or office, a detail worth checking closely before choosing between this and BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Sleek & functional design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tr-lF1toL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN",
     "description": "BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays is the priciest pick in this lineup. Designed as functional stackable file trays, this set of two keeps letters, paperwork, and documents neatly sorted while maximizing vertical space on desks, tables, or shelves. Crafted from sturdy metal mesh, these trays provide long-lasting support for daily document handling while maintaining airflow and visibility for efficient desk organization.\n\nMind Reader Stackable Paper Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Designed as functional stackable file trays",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cgJskgm6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083P3NHQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083P3NHQY",
     "description": "KIRIGEN Wooden Letter Tray is a strong alternative worth comparing directly against the top pick. Made from lightweight paulownia wood with visible grain and an oil finish, this single-tier letter tray adds a warm wood look to desks, counters, printer stands, reception areas, and home office spaces.\n\nMind Reader Stackable Paper Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Wooden design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41giX6TbFBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF6768TF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF6768TF",
     "description": "Simple Trending 5-Tier Paper Tray Organizer is a strong alternative worth comparing directly against the top pick. 13\"L x 9\"w x 13\"h spacious design holds letter-size documents, files, books and office supplies, keeping your workspace tidy and essentials within easy reach. Built-in rubber feet prevent sliding and secure the organizer in place, while also protecting your desktop from scratches and scuffs during daily use.\n\nSet next to Mind Reader Stackable Paper Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5-Tier large capacity storage",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is a strong alternative worth comparing directly against the top pick. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nAgainst Mind Reader Stackable Paper Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "5 tier letter tray with handle pull out trays",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xaIoRL6KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSYDQM8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSYDQM8V",
     "description": "NUOGIC 4-Tier Paper Organizer Desk Organizer Acrylic Paper Tray is a strong alternative worth comparing directly against the top pick. Durability and clarity you can trust, no flimsy plastic here. Transparent design lets you spot what you need in seconds.\n\nHeld up against Mind Reader Stackable Paper Tray, both cover the basics equally well, what actually separates them is just set the trays on top of each other, no screws, no instructions.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Build to last",

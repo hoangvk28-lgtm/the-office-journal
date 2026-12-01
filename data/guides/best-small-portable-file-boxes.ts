@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "867",
     "imageUrl": "https://m.media-amazon.com/images/I/41BoSK8sBwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK3BCNFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK3BCNFQ",
     "description": "This compact cardboard box is the most affordable pick in this comparison, sold as a 2-pack, appropriate for a modest personal document collection like tax records or a small project's files rather than an active larger filing system.\n\nOn price, it comes in below Pendaflex Portable File Box, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No lid seal or lock.",
     "specs": [
       "Compact cardboard construction",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,820",
     "imageUrl": "https://m.media-amazon.com/images/I/41U02LvHAEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TQ6HY4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TQ6HY4J",
     "description": "While not the smallest pick here, this compact plastic box's hinged double-latch lid provides more durable, secure containment than the cardboard alternative above, worth the price premium if you want a more durable small box.\n\nOn the other side, Letter size only.",
     "specs": [
       "Compact plastic construction",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "975",
     "imageUrl": "https://m.media-amazon.com/images/I/413ecwU-oVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHNSXXPQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHNSXXPQ",
     "description": "This compact box's mesh pocket adds a genuine small-item organization feature beyond just hanging file storage, useful for a modest collection of documents plus loose small items like receipts or paper clips.\n\nOn the other side, Mesh may not fully contain the smallest items.",
     "specs": [
       "Compact size with lid",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "3,133",
     "imageUrl": "https://m.media-amazon.com/images/I/41GQ8rqDXhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L",
     "description": "This IRIS USA box sits between the most compact cardboard picks and a full standard-size box, offering the highest review count in this comparison as evidence of proven reliability at this moderate size tier.\n\nThe real tradeoff against that pick: Not the most compact option here.\n\nOn the other side, No lock.",
     "specs": [
       "Moderate-compact size",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "721",
     "imageUrl": "https://m.media-amazon.com/images/I/41khvywa+7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004GXB6RI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004GXB6RI",
     "description": "If your need is several small, separate document collections (one per year, one per project), this 4-pack offers a strong per-unit value rather than buying four compact boxes individually.\n\nOn the other side, Not the most compact single-box option.",
     "specs": [
       "4-pack of compact-moderate boxes",

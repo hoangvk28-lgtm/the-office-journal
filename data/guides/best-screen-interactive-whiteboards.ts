@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JwAk52DvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL",
     "description": "COOLHOOD's 65-inch board runs an octa-core (4 A73 + 4 A53) processor with Android 13 and 128GB storage, backed by 20-point multi-touch with a 6ms response time and plus-or-minus 1mm precision for smooth annotation and sketching.\n\nAn open app ecosystem with enterprise-grade security lets IT admins install whatever apps a specific deployment needs, and QR-code file sharing speeds up distributing notes without cables. The stand ships separately from the wall mount due to its size, worth planning for before installation day.",
     "specs": [
       "65in 4K, Android 13, 20-point touch",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PJwJ0WlKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3T2LRYT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3T2LRYT",
     "description": "The 75-inch COOLHOOD board shares its 65-inch sibling's octa-core processor, Android 13, 128GB storage, and 20-point multi-touch at 6ms response and plus-or-minus 1mm precision, scaled up for larger rooms.\n\nThe same open app ecosystem, QR-code file sharing, and video conferencing integration with Zoom, Meet, Teams, and Webex carry over unchanged, and the stand again ships separately from the included wall mount.",
     "specs": [
       "75in 4K, Android 13, 20-point touch",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H6jjOB3ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75",
     "description": "The NewBoard 65E is Google EDLA-certified, meaning full Google Play Store, Workspace, and Education Suite access with enterprise-grade privacy protection and regular OTA updates, not just an Android skin with app-sideloading.\n\nAndroid 14 with 8GB RAM and 64GB storage keeps multitasking smooth, and 50-point multi-touch lets up to 10 users write simultaneously, a high concurrent-user ceiling for classroom or brainstorming use. Wireless casting supports up to 16 devices at once.",
     "specs": [
       "65in 4K, EDLA-certified Android 14",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JElj6D14L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT6PSH74?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT6PSH74",
     "description": "The 75-inch sibling to NEWORK's 65E carries identical Google EDLA certification, Android 14 with 8GB RAM and 64GB storage, and the same 50-point multi-touch supporting 10 simultaneous writers, just scaled to a larger classroom or conference room.\n\nThe 178-degree viewing angle and 85% NTSC color gamut keep the larger screen legible from wider seating angles, and wireless casting for up to 16 devices carries over unchanged from the smaller model.",
     "specs": [
       "75in 4K, EDLA-certified Android 14",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IMwS-nZ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYLDWZ2G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYLDWZ2G",
     "description": "YCKJNB's board combines a 13MP built-in camera, 8-array microphones, and dual 20W speakers specifically tuned for video conferencing, alongside a 4K UHD touchscreen with stable infrared 20-point multi-touch for sensitive, precise annotation.\n\nThe open app ecosystem lets buyers install whatever software fits their use case, including using the board as a children's whiteboard or home movie display outside work hours. Wireless screen projection supports up to 4 simultaneous users with reverse touch control available.",
     "specs": [
       "65in 4K, 13MP camera, 8-mic array",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nBQQUqa7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBLBH7VW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBLBH7VW",
     "description": "The 55-inch version of YCKJNB's board shares its larger sibling's 13MP camera, 8-array microphones, and dual 20W speaker setup tuned for video conferencing, in a size better suited to smaller huddle rooms or home offices.\n\nThe same 20-point infrared multi-touch, open app ecosystem, and 4-user wireless screen projection with reverse touch control carry over from the 65-inch model, just at a smaller physical footprint.",
     "specs": [
       "55in 4K, 13MP camera, 8-mic array",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dKlWOHmuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5YCD65Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5YCD65Y",
     "description": "The 86-inch JASZDOT shares its 55-inch sibling's Android 14 OS with 8GB RAM and 128GB storage, true 4K UHD touchscreen at over 400 nits brightness, and 20-point infrared touch at plus-or-minus 1mm precision and 6ms response, scaled to a large-room size.\n\nThe same thorough front, rear, and bottom port layout carries over unchanged, including front USB/HDMI/touch, rear TOUCH/USB/TF/RS232, and bottom LAN/VGA/DisplayPort, giving IT departments a consistent connectivity experience across JASZDOT's size range.",
     "specs": [
       "86in 4K, Android 14, 400+ nits",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yWMEcVfML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFQCBFR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFQCBFR",
     "description": "HORION's board uses a 4K anti-glare 40-point touchscreen rated under 30ms latency, with 4-way split-screen collaboration, BYOM conferencing, and direct touchback control that lets you operate a connected laptop right from the big display.\n\n2 keep the system stable, and dual 20W built-in speakers support external cameras and mics for buyers who want to use existing conferencing gear. The 18-month warranty is longer than several rivals' standard terms.",
     "specs": [
       "65in 4K, 40-point touch, under 30ms latency",

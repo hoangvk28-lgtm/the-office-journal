@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 7,992 Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "On price, it's actually priced above Perixx PERIBOARD-335RD Wired Ergonomic Mechanical Compact Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Larger footprint than a compact keyboard due to the full-size split layout.",
     "specs": [
       "Full-size split layout, standard symbol key positions",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from 60 Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51yI4NqNkGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLZPLWX4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLZPLWX4",
     "description": "Genuine programmable macro keys here directly address the remapping benefit relevant to this technical audience, letting a developer assign frequently used symbols or IDE shortcuts to dedicated programmable keys rather than reaching for a multi-key combination repeatedly.\n\nOn the other side, Compact layout may compress some symbol key spacing, verify against your specific needs.",
     "specs": [
       "Genuine programmable macro keys",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 9,553 Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "On the other side, Wired-only, no wireless flexibility for buyers wanting that.",
     "specs": [
       "Split layout, standard symbol key positions",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,047 Amazon ratings",
     "reviews": "1,047 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31hUfgJWI9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z7J4KV3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z7J4KV3",
     "description": "The highest average rating in this guide, this mechanical TKL keyboard offers consistent tactile actuation feedback well suited to the rapid, repetitive keystrokes common in coding, similar to the RSI-focused actuation force considerations relevant elsewhere in keyboard research.\n\nThe real tradeoff against that pick: No split or tenting ergonomic layout for developers wanting that specifically.\n\nOn the other side, Gaming-oriented styling may not suit every professional office aesthetic.",
     "specs": [
       "Genuine mechanical switches, TKL layout",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 677 Amazon ratings",
     "reviews": "677 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31JeP36QFCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N9CPX34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N9CPX34",
     "description": "The lowest price in this guide from an established keyboard brand, this compact TKL layout retains standard symbol key legends and positioning despite its smaller footprint, an important verification for coding-relevant keys on any compact design.\n\nOn the other side, No numeric entry due to the TKL form factor.",
     "specs": [
       "Explicitly labeled TKL, standard symbol legends",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DvsTeExRS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DG2LY5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DG2LY5B",
     "description": "EVEO Cable Management Under Desk Kit (6 Units) is our overall pick in this lineup. Transform your workspace with eveo cable management: sleek cable raceway ensures well suited under desk cable management, creating a clutter-free, professional wire management environment. Strong adhesive allows hassle-free cable management under desk installation without tools for convenient cord management under desk and wire organizers for cords.\n\nSet next to Under Desk Cable Management Net, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Transform your workspace with eveo cable management",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-DOcKnOZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQRP69R6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQRP69R6",
     "description": "Under Desk Cable Management Net is a strong alternative worth comparing directly against the top pick. This under table cable management is lightweight and flexible, hard to sag. Flame retardant cable management net and easy to use: the desk cord management net could evenly dissipates heat to protect your socket and other electronic devices and extend the lifespan.\n\nEVEO Cable Management Under Desk Kit (6 Units) covers similar ground, though our desk cable net is suitable for most standard office desk is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Strong & high intensive under desk cable management net",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GBQwI3Z6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PFB4HDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PFB4HDT",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nSet next to EVEO Cable Management Under Desk Kit (6 Units), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yEf78-F9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6",
     "description": "AGPTEK White Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nWeighing this against EVEO Cable Management Under Desk Kit (6 Units), the self-closing cable sleeve is made of flame-retardant material ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Wire cover for many cables +easy to cut",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PDIocIxCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3RDGML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3RDGML",
     "description": "AGPTEK Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nEVEO Cable Management Under Desk Kit (6 Units) lands in a similar spot overall, but the deciding factor between the two is the self-closing cable sleeve is made of flame-retardant material.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Wire cover for many cables +easy to cut",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jnW29OITL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B687J37D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B687J37D",
     "description": "N NOROCME 192 PCS Cable Management Kit 4 Wire Organizer Sleeve is a strong alternative worth comparing directly against the top pick. Made of highly sturdy and quality materials the components included in this kit are built to las, ensuring clutter free organization of your cords and cables for years to come. Our wire loom is split and easy to load wires.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Cable management kit",

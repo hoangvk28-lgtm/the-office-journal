@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EdJsfqo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R",
     "description": "0 connectivity cover the essentials for this simplest KVM category.\n\nPurpose-built for the simplest, most common 2-port use case. On price, it comes in below UGREEN HDMI KVM Switch 1 Monitor 2 Computers, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No expansion beyond two ports.",
     "specs": [
       "2 ports, 1 monitor",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41K5Wvne7oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26",
     "description": "A high 8K@60Hz resolution ceiling on a 2-port switch, future-proofing this simple category well beyond typical current monitor needs.\n\n0 HDMI KVM Switch 1 Monitors 2 Computers 4K60Hz KVM Switches 2 Ports for 2 PC 1 Monitor.\n\nOn the other side, No expansion beyond two ports.",
     "specs": [
       "2 ports, 1 monitor",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ",
     "description": "0 ports for reasonable peripheral switching capability beyond just keyboard and mouse.\n\n0 ports for more peripheral flexibility. On the other side, No expansion beyond two ports.",
     "specs": [
       "2 ports, 1 monitor",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ll9M3dnWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H",
     "description": "The absolute lowest price point in this guide, appropriate for buyers with a simple 2-port setup wanting the most affordable reliable option.\n\n0 KVM Switch 2 Port HDMI. The real tradeoff against that pick: Fewer USB ports than pricier alternatives.\n\nOn the other side, Build quality less proven than higher-priced alternatives.",
     "specs": [
       "2 ports, 1 monitor",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41BxNjK7PrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4R958W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4R958W",
     "description": "Explicitly built for a common one-laptop-one-desktop pairing, USB-C connectivity alongside HDMI gives real flexibility for a mixed device setup.\n\n0 HDMI KVM Switch for 2 Computers 1 Monitor.\n\nOn the other side, No expansion beyond two ports.",
     "specs": [
       "2 ports, 1 monitor",

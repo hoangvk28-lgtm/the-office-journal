@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "84 inches with a removable shelf, this is the roomiest safe in our top tier, built from SPCC steel with two 18mm-diameter locking bolts rather than the thinner single-bolt hardware some budget competitors use. The felt-lined bottom keeps jewelry and watch cases from scratching, and pre-drilled holes with two included expansion screws let you fix it inside a wall cabinet instead of leaving it freestanding. What actually sets it apart is the three-way access system: personal code, an emergency override key (two included), or a Type-C cable plugged into the battery box if the internal batteries die or you forget the code. That third option removes the single most common failure mode of keypad safes, being locked out with dead batteries and no backup plan. It's FCC certified and backed by manufacturer support, which matters more here than on a lockbox since you're trusting it with the largest capacity in this lineup.",
     "specs": [
       "0.6 cu ft (13.78×9.84×9.84 in), removable shelf",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3167",
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "This is the only safe in our top tier with an automatic interior light, the sensor turns it on for 30 seconds when you open the door via keypad, which helps if the safe lives on a low closet shelf or under a desk where you can't see inside easily. The keypad also gives visual feedback: an indicator light confirms whether your entry was correct, and it warns you with a red light before the batteries actually die, rather than leaving you guessing.\n\nSecurity-wise, it uses reinforced alloy steel with two enhanced bolts, pry-resistant concealed hinges, and a tamper-proof door, and it includes a separate waterproof/fireproof document bag inside for double protection on paper documents specifically (the safe body itself isn't rated fireproof). A three-wrong-entries lockout triggers a 5-minute cooldown, a real deterrent against someone just guessing codes. 5 inches exterior, this is meaningfully smaller than the Bonsaii pick above, so measure your intended contents before ordering.\n\nLow-battery warning prevents surprise lockouts. That said, smaller interior than the Bonsaii top pick, verify your items fit before buying.",
     "specs": [
       "0.23 cu ft (9×6.6×6.5 in exterior, 8.6×6.2×6.1 in interior)",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "It also includes a magnetic auto-locking mechanism, so the door locks itself the moment you close it rather than requiring you to manually engage the bolts every time. 12 interior), it's compact, this is meant for cash, a passport, or jewelry, not binders or a laptop. Two emergency keys ship in the box for backup access if you forget your code, and pre-drilled mounting holes with included bolts mean wall or floor anchoring is possible out of the box rather than needing separately purchased hardware.",
     "specs": [
       "0.2 cu ft (9.05×6.69×6.69 in ext, 6.29×8.9×5.12 in int)",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "6 liters, sized specifically to fit a closet, drawer, or under a table without dominating the space. Setup takes 4 documented steps (remove the override key cover, install 4 AA batteries, press reset, enter your new code within 15 seconds), which is more involved than a plug-and-go safe but means the process is fully documented rather than left to guesswork.\n\nAccess works two ways: a covered key plus turn-knob, or a personal/master code plus rotary knob, and it accepts two separate codes for multi-user access, useful if two household members each want their own code rather than sharing one. Hidden pry-resistant hinges and two live bolts back up the code system with actual physical resistance, and the package includes an anti-scratch carpet liner plus a full printed manual.\n\nSame steel-and-bolt construction as pricier picks at a lower price.",
     "specs": [
       "4.6L (6.7×9.0×6.7 in), SPCC steel, 18mm dual bolts",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "71-inch reinforcement bolts, and hidden hinges, and it keeps the same USB-C emergency power interface for when an external power bank can revive a dead battery instead of leaving you locked out.\n\nThe package includes two emergency keys, two expansion bolts for mounting, a floor mat, and a user manual, essentially the same accessory bundle as the larger Bonsaii model. This specific listing hadn't accumulated a confirmed review count in our data pull, so weigh the strong Bonsaii track record on the sister product against the fact that this exact SKU is comparatively unproven.\n\nThe standout detail is that full accessory bundle: keys, mounting bolts, floor mat, manual. Balancing that out, no confirmed review count for this specific listing yet.",
     "specs": [
       "0.23 cu ft (9.06×6.69×6.69 in ext, 8.98×6.46×6.61 in int)",
@@ -333,7 +333,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "902",
     "imageUrl": "https://m.media-amazon.com/images/I/414LF-aE4zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88",
     "description": "3 cubic feet, positioned for cash, jewelry, passports, and a handful of documents rather than bulk storage. Security comes from two 20mm locking bolts and a notably thick 42mm door, and a solid matte black finish helps it blend into a closet or cabinet rather than announcing itself.\n\nThree differentiated features stand out here: an alarm that triggers after three wrong keypad entries (with a silent mode you can toggle by holding * then pressing 8, useful if the safe is in a bedroom), an automatic LED light that turns on when the door opens, and a backup-key replacement service tied to the safe's unique lock hole serial number if you lose your key entirely, something none of the other picks in this list explicitly offer. It ships with a separate fireproof bag for extra document protection, though the safe body itself carries no fire rating.\n\nManufacturer-backed backup key replacement via serial number if you lose your key.",
     "specs": [
       "0.3 cu ft (10.63×6.69×6.69 in), 42mm door thickness",
@@ -360,7 +360,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "2317",
     "imageUrl": "https://m.media-amazon.com/images/I/31i0vOFYG3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CSMV7BE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CSMV7BE",
     "description": "This is the only safe in our lineup with pre-drilled mounting holes and all hardware included specifically for bolting to a floor or shelf, from a brand (Honeywell) with a longer institutional track record than most of the other manufacturers here. The cabinet and door are solid steel construction, backed by two solid steel live lock bolts and a programmable digital keypad, with two emergency override keys included in case the keypad ever fails. The scratch-resistant black powder coat finish is a small but real detail: cheaper powder coats chip and expose bare steel to rust over time, and Honeywell's listing specifically calls this out as scratch resistant rather than just painted., this is the most expensive pick in our top tier, but the price reflects genuine anti-removal capability none of the cheaper picks confirm as clearly: a determined thief can't simply pick the safe up and walk away once it's bolted down. Established safe brand with a longer institutional track record. Both are worth keeping in mind before deciding.",
     "specs": [
       "Bolt-down mounting hardware + pre-drilled holes included",
@@ -386,7 +386,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "298",
     "imageUrl": "https://m.media-amazon.com/images/I/41iTPTu+ahL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWMHJGHP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWMHJGHP",
     "description": "236 cubic feet, this is sized to sit in a drawer, cabinet, nightstand, or shelf without taking up much room, and the listing is explicit that emergency keys should never be stored inside the safe itself, a small but useful reminder for households setting this up for the first time. Access works two ways: digital password entry, or a documented manual process (remove the key cover on the left panel, turn the key counterclockwise while holding it, then rotate the knob clockwise).\n\nConstruction uses heavy-duty steel with a corrosion-resistant coating and two solid anti-pry bolts, and the package includes two emergency keys, two mounting bolts, a scratch-resistant carpet liner, and a manual, the same accessory completeness as the pricier picks here despite the lower price. While marketed toward kids, nothing about the construction is actually scaled down or simplified for that use case, it's the same security-grade hardware as the adult-focused picks, just positioned as a good first safe for teaching responsibility around a code and a key.",
     "specs": [
       "0.236 cu ft (6.7×9.0×6.7 in)",

@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JdlXAUIqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS3FHR7L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS3FHR7L",
     "description": "Acer Nitro 27in 4K 3840x2160 IPS 72Hz DFR 144Hz Gaming Monitor VG270K L1 is the strongest all-around choice here. The vg270k 27\" ips monitor with 3840 x 2160 uhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Quality visuals",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nSide by side with Acer Nitro 27in 4K 3840x2160 IPS 72Hz DFR 144Hz Gaming Monitor VG270K L1, the real difference worth noting is immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4172aUcZvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2",
     "description": "ASUS TUF Gaming VG27UQ1A 27 Inch 4K 160Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. Features 3840 x 2160 resolution gaming monitor with ultra-fast 160hz refresh rate designed for professional gamers and immersive gameplay. Elmb sync technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nAgainst Acer Nitro 27in 4K 3840x2160 IPS 72Hz DFR 144Hz Gaming Monitor VG270K L1, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Features 3840 x 2160 resolution gaming monitor with ultra-fast",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51W-Il5dVAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNMYLGR2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNMYLGR2",
     "description": "Z-Edge 27-inch 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Ultimately clear 4K uhd gaming monitor: with its breathtaking 3840*2160 resolution, this 27-inch monitor delivers astonishingly sharp and lifelike images, allowing you to enjoy flawless details in every frame. 120Hz refresh rate: paired with a blazing-fast 120hz refresh rate and ultra-responsive 1ms response time, it ensures fluid motion and lightning-quick reactions.\n\nAgainst Acer Nitro 27in 4K 3840x2160 IPS 72Hz DFR 144Hz Gaming Monitor VG270K L1, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ultimately clear 4K uhd gaming monitor",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412urGQRLsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8LH2VSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8LH2VSP",
     "description": "Acer Nitro 27in QHD 2560x1440 IPS 180Hz Gaming Monitor KG271U N3bmiipx is the most affordable pick here that still clears the capability floor for this category. The kg271u 27\" ips monitor with 2560 x 1440 qhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Up to 180hz: the 180hz refresh rate speeds up the frames per second to deliver an ultra-smooth 2D motion scene.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Up to 180hz: the 180hz refresh rate speeds",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fEMcXIkpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F765XFX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F765XFX8",
     "description": "Acer Nitro 27in 4K 3840x2160 IPS 160Hz DFR 320Hz Gaming Monitor VG270K V4 is a strong alternative worth comparing directly against the top pick. With a nitro vg270k monitor, you’ll want to see as much of the display as possible. Change how you see your games with acer HDR 10 support for up to a wide dci-p3 90% color gamut.\n\nThe gap between this and Acer Nitro 27in 4K 3840x2160 IPS 72Hz DFR 144Hz Gaming Monitor VG270K L1 isn't in the essentials, it shows up in 27\" Uhd (3840 x 2160) widescreen ips gaming monitor.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Zeroframe design",

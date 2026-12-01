@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SWXfyGHLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BR7TLF91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BR7TLF91",
     "description": "3 Pack Heavy Duty Badge Holder with Retractable Reel is our overall pick in this lineup. Are you bored of dull badge holders and badge reels? The durable nylon cord of the badge reel can be easily extended up to 23 inches.\n\nAgainst Uniclife 3 Pack Sliding Vertical Badge Holders for Office School IDs, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Unique design badge & holder",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YFAj4kf9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5YZNQCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5YZNQCR",
     "description": "Uniclife 3 Pack Sliding Vertical Badge Holders for Office School IDs is a strong alternative worth comparing directly against the top pick. Easy to open the case by sliding the back cover up and close the case by sliding it down. Ideal for displaying your id card due to its clear front window.\n\nThe gap between this and 3 Pack Heavy Duty Badge Holder with Retractable Reel isn't in the essentials, it shows up in handy to attach it to a retractable badge reel, lanyard or flat strap through the middle slot.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "3.4\" L x 2.2\" w",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ELXanckkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB3QYPTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB3QYPTQ",
     "description": "Uniclife Fashionable Sliding Badge Holder Starry Night Plastic Card Holder is a strong alternative worth comparing directly against the top pick. Inspired by iconic starry night, the sliding badge holder perfectly adds artistic flair to your everyday look, bringing a burst of visual brightness.\n\n3 Pack Heavy Duty Badge Holder with Retractable Reel covers similar ground, though super easy to open or close the badge holder by sliding its back cover up or down is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Hold 2 badges: inner size: 3.4\" l x 2.2\" w",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PdmRPZLkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CKF4LD9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CKF4LD9",
     "description": "KTRIO ID Badge Holder with Retractable Reel is a strong alternative worth comparing directly against the top pick. Reinforced construction with thickened snap hooks and reinforced back clip reels, allowing the badge holder to stay securely attached to collars, belts, or pockets. 5 oz or 7 keys safely.\n\nAgainst 3 Pack Heavy Duty Badge Holder with Retractable Reel, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Upgraded design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q7lP6SHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1JQX3RH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1JQX3RH",
     "description": "2 Pack Badge Holders Retractable Badge Reel with Clear Acrylic ID Holder is a strong alternative worth comparing directly against the top pick. You will receive 2 pcs retractable badge reels and 2 pcs hard plastic vertical id badge holder, which is reasonable combination of products for work. This id badge holder is made of high quality acrylic, that is a clear, sturdy material that protects the cards well from distortion and folding.\n\nAgainst 3 Pack Heavy Duty Badge Holder with Retractable Reel, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "You will receive 2 pcs retractable badge reels and 2 pcs",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UK4gUpEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC86W9G9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC86W9G9",
     "description": "6 Pack ID Badge Holder is the best-value option in this roundup, priced lowest without a real capability gap. 6 Pack badge holder - you will get 6 transparent design PVC badge holders, enough quantity for your daily use and replacement, you can also share them with your colleagues, classmates, and family members. High clear transparency - the high transparency of the id card badge holder ensures that the contents are visualized, easy to read and scan, even if multiple badge holders overlap.\n\nSet next to 3 Pack Heavy Duty Badge Holder with Retractable Reel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "6 Pack badge holder - you will get 6 transparent design PVC badge holders",

@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/415bG0b3CeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRP316J1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRP316J1",
     "description": "Explicitly upgradable 16GB DDR5 RAM alongside a capable Ryzen 7 6800H processor, giving genuine future-proofing if your needs grow beyond 16GB later.\n\nExplicitly upgradable RAM avoids the soldered-memory limitation. On price, it comes in below MeLE Quieter4C N150 Fanless Mini PC with Win-11-Pro 16GB RAM DDR4 512GB SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 16GB may need upgrading later for heavier multitasking.",
     "specs": [
       "AMD Ryzen 7 6800H",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/511RCdDwIEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZGRLFLQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZGRLFLQ",
     "description": "Explicitly fanless with Windows 11 Pro included, a well-rounded 16GB package for buyers wanting silent operation alongside the included OS license value.\n\nOn the other side, N150 processor tier suits light tasks rather than heavy multitasking.",
     "specs": [
       "Intel N150",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41C5eN3lttL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMCRSBNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMCRSBNT",
     "description": "Windows 11 Pro included at this budget price point is good value, avoiding a separate OS license purchase for buyers who need the Pro edition.\n\nOn the other side, Not suited for demanding multitasking or professional workloads.",
     "specs": [
       "AMD Ryzen R2544",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51bh0tba6dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1KCNPQV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1KCNPQV",
     "description": "A more moderately priced fanless 16GB option with 512GB storage and Windows 11 Pro included, appropriate for buyers wanting the well-rounded package at a somewhat lower price.\n\nThe real tradeoff against that pick: N150 processor tier suits light tasks rather than heavy multitasking.\n\nOn the other side, Verify current reviews for build quality confirmation.",
     "specs": [
       "Intel N150",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WgxeHNYYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT68M444?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT68M444",
     "description": "A generous 512GB SSD alongside the 16GB RAM configuration, appropriate for buyers wanting more storage headroom than typical budget picks offer.\n\nOn the other side, N150 processor tier suits light tasks rather than heavy multitasking.",
     "specs": [
       "Intel N150 (up to 3.6GHz)",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CsZWpddTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H35RQ6ZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H35RQ6ZQ",
     "description": "OLIXIS Armless Home Office Chair is the strongest all-around choice here. To match your spine's curve, the y-shaped backrest distributes pressure evenly. This high-density foam seat delivers exceptional comfort and support.\n\nHeld up against amseatec Mesh Office Chair, both cover the basics equally well, what actually separates them is the reinforced base passed strict bifma safety standards for long-term reliability.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic y-shaped mesh backrest",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+1rLZTTNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F91TJL3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F91TJL3D",
     "description": "Amseatec Mesh Office Chair is a strong alternative worth comparing directly against the top pick. The aerospace-grade plastic frame safely supports up to 300 lbs, ensuring superior durability and reliability. Flip-up armrests let you slide the chair under your desk easily, ideal for small spaces like bedrooms, home offices, dorm rooms, or apartments.\n\nOLIXIS Armless Home Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Strong & certified quality",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zJuMYMMXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3644DZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3644DZC",
     "description": "AMAMIA Folding Office Chair is a strong alternative worth comparing directly against the top pick. Stay cool with a contoured mesh back. Engineered with a thickened metal frame, this 21\" x 18\" x 26\" black chair supports up to 300 lbs.\n\nOLIXIS Armless Home Office Chair lands in a similar spot overall, but the deciding factor between the two is glide quietly on floor-friendly PU wheels.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Max space efficiency",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UEOQWfIEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46",
     "description": "Sweetcrispy Computer Desk Chair is a strong alternative worth comparing directly against the top pick. The ergonomically designed backrest of our ergonomic office chair has prominent lumbar support to fit the natural curvature of the spine. Ergonomic features an all-elastic premium mesh back and a high-density sponge seat making the mesh office chair for all-day comfortable office seating.\n\nSide by side with OLIXIS Armless Home Office Chair, the real difference worth noting is flip-up armrests are available and won't be in your way when not in use.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic lumbar support",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31s1S-ZhVQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01D7P5BFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01D7P5BFS",
     "description": "Amazon Basics Low Back Office Chair is a strong alternative worth comparing directly against the top pick. Experience lasting comfort with this mesh back rolling desk chair that provides support and airflow. Sit comfortably in this computer chair with pneumatic seat-height adjustment.\n\nThe gap between this and OLIXIS Armless Home Office Chair isn't in the essentials, it shows up in effortlessly navigate your space in this swivel office chair with smooth rolling caster wheels.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sj7L-je4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFJLJZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFJLJZ2",
     "description": "DUMOS Home Office Chair is a strong alternative worth comparing directly against the top pick. This small armless office chair is designed with space-saving features in mind. This small office chair without armrest is constructed by top-notch materials to guarantee maximum comfort and longevity.\n\nHeld up against OLIXIS Armless Home Office Chair, both cover the basics equally well, what actually separates them is this armless office chair is ergonomically designed for optimal comfort and support.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Space saving design",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TCjuvei2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDFRLKPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDFRLKPV",
     "description": "NEO CHAIR PU Leather Office Desk Chair with Adjustable Arms is a strong alternative worth comparing directly against the top pick. A padded headrest and supportive wing design promote proper posture and deliver full-body comfort all day long. Lift the armrests to slide the chair under your desk easily for space-saving or enjoy sitting in any position with all-day comfort, well suited to versatile use.\n\nOLIXIS Armless Home Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Padded headrest and supportive wing design promote proper posture",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V0i160vFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGK4LBX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGK4LBX9",
     "description": "Office Chair, Ergonomic Desk Chairs 330LBS Capacity High Back Mesh Computer is the top-tier pick in this comparison. The reliable office chair is purpose-built to encourage good posture. Easily tuck the chair under your desk with 90° flip-up armrests, ideal for small spaces.\n\nOLIXIS Armless Home Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic work chair",

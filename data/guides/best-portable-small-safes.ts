@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "18027",
     "imageUrl": "https://m.media-amazon.com/images/I/41oN5m8A2mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ",
     "description": "A tether cable is the core of this portable design: secure it to a bed frame, radiator, or luggage rack in a hotel room rather than a permanent mount, addressing the exact tradeoff portable safes face. A set-your-own four-digit combination avoids carrying a key that could be lost while traveling.\n\nA dedicated ear bud or charging cable access port lets you charge a phone while it stays locked and cabled in place, and shock-absorbing foam construction is designed to be water-resistant for a bag or backpack during transit.\n\nOnly pick here with a dedicated charging cable access port.",
     "specs": [
       "Tether cable for hotel/rental anchoring",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "9964",
     "imageUrl": "https://m.media-amazon.com/images/I/31iXiZaJiIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077K1YH8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077K1YH8Z",
     "description": "Anti-pry steel construction with a foam-padded interior is explicitly rated for cash, jewelry, documents, and firearms together, a broad travel-item scope. A zinc alloy combination lock avoids managing a physical key while moving between locations.\n\nSmall enough to store discreetly in a suitcase or vehicle, and lightweight for carrying, the compact design trades mounting capability entirely for ease of transport between a car, hotel, or temporary living situation.\n\nThe standout detail is that lightweight and easy to pack. Balancing that out, no tether or mounting option, purely portable.",
     "specs": [
       "Portable, anti-pry steel construction",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "298",
     "imageUrl": "https://m.media-amazon.com/images/I/41L5x2i66HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX2969Y8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX2969Y8",
     "description": "69\" H, this fits tiny apartment or dorm spaces, and reserved holes inside let you secure it in a concealed cabinet or on a wall, a middle ground between fully portable and fully mounted. A wrong password entered 3 times triggers a 60-second alarm with mute mode for discreet use, specifically framed by the manufacturer as a deterrent against roommates or guests.\n\nThree unlocking ways, keypad, key, and external battery case, mean no single point of failure if you're moving between locations frequently. Two steel lock bolts provide physical protection, though the safe body itself is not fireproof despite the included fireproof bag.\n\nReserved anchor holes offer optional semi-permanent security.",
     "specs": [
       "10.63×6.69×6.69 in, semi-portable with optional anchoring",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "2541",
     "imageUrl": "https://m.media-amazon.com/images/I/317kzwqRXbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004LAMJVI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004LAMJVI",
     "description": "A resettable three-digit combination provides keyless convenience with no batteries, useful for portable use where you don't want to track a physical key. A tethering cable secures it to a fixed object, explicitly marketed for campus, coffee shops, or office use, settings where you're not the one controlling the walls.\n\n0\" D exterior, solid steel construction handles compact items like keys, cash, credit cards, and USB drives, small enough to travel in a bag.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Resettable 3-digit combination, no batteries",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "312",
     "imageUrl": "https://m.media-amazon.com/images/I/51xzFNOAeLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK",
     "description": "A soft-bag design is lighter and easier to pack than any steel safe in this comparison, with a strong handle specifically designed to insert into a suitcase handle sleeve for travel. Waterproof zippers seal the bag closed with a combination lock.\n\nInternal organization includes 8 passport mesh bags, 16 card slots, 4 USB drive pockets, and 7 folder layers, the most travel-document-specific organization here, useful if you're carrying passports, cards, and files together while moving.",
     "specs": [
       "Soft bag, suitcase-handle-compatible carry design",
@@ -326,7 +326,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "22264",
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "Built-in carrying grips make this portable while still delivering UL classified fire endurance at 1550°F for documents, unlike the lighter-duty combination lock boxes here. A separate ETL verification covers digital media specifically.\n\nA privacy key lock (2 keys included) prevents unauthorized access, and a lifetime after-fire replacement guarantee backs the safe directly, a meaningful assurance for a portable safe you might be relying on during an actual emergency.\n\nThat said, heavier than the lighter combination-lock travel boxes here.",
     "specs": [
       "Carrying grips, UL Classified: 1/2 hr at 1550°F",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2807",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZBhxLuCQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34",
     "description": "This is explicitly marketed for both home and travel use, with a built-in carrying handle for portability and bolt-down hardware included for when it's staying put at home instead. UL Classified fire endurance and ETL digital-media verification match the sibling SentrySafe pick above.\n\nA flat key lock design specifically prevents the lid from opening during a fire, with 2 keys included, useful whether this safe is traveling with you or anchored at home for a season.",
     "specs": [
       "Carrying handle + bolt-down hardware for dual use",

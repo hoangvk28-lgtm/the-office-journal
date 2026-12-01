@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "69 inches, the installation footprint is small enough to patch easily at move-out if your lease requires restoring the wall or shelf. A magnetic auto-locking door secures itself the moment you close it.\n\nReinforced solid steel construction with dual door locking bolts backs the physical security, and the corrosion-resistant finish holds up in an apartment closet that might see seasonal humidity, at the lowest price in this comparison.\n\nLowest price in this comparison. Both are worth keeping in mind before deciding.",
     "specs": [
       "0.2 cu ft, small mounting footprint (easy to patch)",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "18027",
     "imageUrl": "https://m.media-amazon.com/images/I/41oN5m8A2mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ",
     "description": "A tether cable secures this to a fixed object, a bed frame, closet rod, or heavy furniture, without drilling into walls or floors at all, directly solving the strictest no-alteration lease clauses. A set-your-own four-digit combination avoids needing a key you might lose during a move.\n\nA dedicated ear bud or charging cable access port lets you charge devices while locked and tethered, and shock-absorbing foam construction is designed to be water-resistant, useful during the general wear of apartment living.",
     "specs": [
       "Tether cable, zero wall or floor drilling required",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "298",
     "imageUrl": "https://m.media-amazon.com/images/I/41L5x2i66HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX2969Y8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX2969Y8",
     "description": "69\" H, this fits tiny apartment spaces well, and reserved anchor holes let you optionally secure it in a concealed cabinet or wall rather than leaving it visible on a shelf. A wrong password entered 3 times triggers a 60-second alarm with mute mode, a real deterrent explicitly framed by the manufacturer around roommates and guests.\n\nThree unlocking ways, keypad, key, and external battery case, prevent a single point of failure, relevant for shared or sublet apartment living where roommates or a landlord might have access.\n\nOptional anchoring rather than requiring it. That said, safe body itself is explicitly not fireproof.",
     "specs": [
       "10.63×6.69×6.69 in, optional concealed anchoring",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "A removable shelf splits valuables across layers at the largest capacity in this comparison, with pre-drilled mounting holes and two included expansion screws for anchoring inside a closet cabinet. Three access methods, personal code, emergency key, or Type-C emergency power, mean multiple recovery paths.\n\nThe felt-lined bottom protects stored items from scratching, useful for an apartment where you're storing a genuine mix of documents, jewelry, and cash rather than just one category.",
     "specs": [
       "0.6 cu ft, removable shelf for organizing",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "412",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ze3nZUyLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LDLRLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LDLRLW",
     "description": "At 20 pounds, this is heavy enough to resist casual carry-away even without mounting hardware confirmed in this listing, a genuine consideration for an apartment where drilling isn't an option. 3-second recognition) pairs with a numeric keypad, emergency key, and Type-C external power for four total access methods.\n\nTwo 20mm solid locking bolts and a 42mm thick door back the physical security, and a silent mode with keypad light supports quiet nighttime access without disturbing roommates or neighbors through shared walls.\n\n20-pound weight provides real carry-away resistance without requiring mounting.",
     "specs": [
       "20 lbs, weight alone deters casual carry-away",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3167",
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "A three-wrong-entries lockout with a 5-minute cooldown deters code guessing through thin apartment walls or in close quarters with neighbors. An automatic interior light switches on for 30 seconds on keypad entry, useful in a dim apartment closet.\n\nReinforced alloy steel with pry-resistant concealed hinges backs the security, and an included waterproof/fireproof document bag adds protection for lease documents or cash bundled inside.\n\nThe standout detail is that lockout cooldown deters code-guessing in close-quarters apartment living. Balancing that out, compact interior similar to other budget options.",
     "specs": [
       "0.23 cu ft, mountable steel box",
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "A USB-C interface supporting an external power bank avoids a dead-battery lockout, useful in an apartment where you might not have spare AA batteries on hand but almost certainly have a phone charger. 71-inch steel reinforcement bolts and hidden hinges back the mounting.\n\n61 inches of usable interior, with a compact mounting footprint that's straightforward to patch at move-out.\n\nCompact mounting footprint, easy to patch at move-out.",
     "specs": [
       "0.23 cu ft, small mounting footprint",

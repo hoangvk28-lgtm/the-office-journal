@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pM7vE0OhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMF5GF5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMF5GF5F",
     "description": "DPVR E4 PC VR Headset is the strongest all-around choice here. Discover the dpvr e4, a powerful vr headset for PC designed for serious PC gamers and professional vr applications. Experience sharp, fluid visuals with the dpvr e4 PC vr headset, featuring a 3664 × 1920 fast lcd display and adjustable 72hz, 90hz, and 120hz refresh rates.\n\nSet next to Pimax Crystal Light VR Headset for PC, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "PC vr headset for immersive gaming",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MMPTYoYwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6YYW3PB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6YYW3PB",
     "description": "Pimax Crystal Light VR Headset for PC is the premium option here, positioned above the rest on price. 6 million pixels, enjoy the pinnacle of clarity. Display, supporting local dimming and HDR, achieving high contrast and vivid colors.\n\nSide by side with DPVR E4 PC VR Headset, the real difference worth noting is glass aspheric lens, providing edge-to-edge clarity and reducing distortion.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "2880 X 2880 per eye resolution and 16.6 million pixels",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mUaqdWrhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4SCX27Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4SCX27Q",
     "description": "Meta Quest 3S 256GB is a strong alternative worth comparing directly against the top pick. Get our best gorilla tag bundle yet with this amazon exclusive deal. Enjoy lightning-fast load times and next-gen graphics for smooth gaming powered by the snapdragon xr2 gen 2 processor.\n\nHeld up against DPVR E4 PC VR Headset, both cover the basics equally well, what actually separates them is charge less, play longer and stay in the action with an improved battery that keeps up.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NAk4BAXEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDWH41HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDWH41HB",
     "description": "Meta Quest 3 512GB is a strong alternative worth comparing directly against the top pick. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K infinite display. Blend virtual objects with your physical space and experience two worlds at once.\n\nWeighing this against DPVR E4 PC VR Headset, elevate your play with 8gb of ram ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience every thrill in breathtaking detail with sharp graphics and stunning 4K infinite display",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MMPTYoYwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D49WRMF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D49WRMF5",
     "description": "Pimax Crystal Light VR Headset with Controllers is a strong alternative worth comparing directly against the top pick. You can play all popular vr games, such as half-life: alyx, beat saber, vr chat.... 2880×2880 Per-eye resolution with 35 ppd for razor-sharp details, even small in-game text.\n\nSide by side with DPVR E4 PC VR Headset, the real difference worth noting is large fov (close to natural human vision) enhances presence in vr.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Steam vr compatibility",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I2k3NGEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN",
     "description": "TECKNET VR Headset for Phone is a low-cost pick that doesn't skip the essentials. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Enjoy all-day comfort with the tecknet vr headset.\n\nAgainst DPVR E4 PC VR Headset, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 3D experience",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Li2jDBgqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2L1G66J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2L1G66J",
     "description": "This pairs the same 1500W AC, 3000W surge Explorer 1000 v2 station with a genuine bundled 200W solar panel, a real value versus buying separately, plus 5 years of coverage instead of the standard warranty. 8 lbs with a foldable handle, it stays liftable for camping trips.\n\nWith the bundled 200W panel specifically, charging to 80% takes about 6 hours, or a full charge via a 600W Alternator Charger (sold separately) takes 3 hours. The LFP battery retains over 70% capacity after 4000 cycles for a documented decade-plus lifespan, and note the station and panel ship separately per the listing.",
     "specs": [
       "1070Wh, 1500W, includes 200W solar panel",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51N0Qi-dPkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHFM3V8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHFM3V8Q",
     "description": "5% conversion efficiency, better than polycrystalline panels in low light. Two 300W AC outlets plus a DC port, three USB ports, and a quick-charge USB port cover most camping devices, with a built-in flashlight offering reading and SOS modes.\n\nThe listing is direct that devices over 300W, especially heat-producing ones like coffee makers or hair dryers, can damage the unit. Built-in BMS covers short-circuit, over-current, over-voltage, and overload protection, with an automatic cooling fan. The listing specifically recommends keeping the battery between 60-80% rather than running it down fully.",
     "specs": [
       "Includes 60W solar panel, 20.5% efficiency",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Rfqfec41L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZDX262N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZDX262N",
     "description": "5% conversion efficiency, better than most budget panels. 0, USB-A, USB-C PD, and a DC output.\n\nThe listing is direct that devices exceeding 300W, particularly those with heating elements, can damage the unit. A three-mode LED flashlight (flashlight, strobe, SOS) adds genuine emergency utility, and the panel's smart chip recognizes connected devices to optimize charging speed while guarding against overcharging.",
     "specs": [
       "237Wh, includes 60W solar panel (21.5-23.5% eff.)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519M0Y5tHeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMK7RX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMK7RX5",
     "description": "5 lbs, the 296Wh station packs 8 output ports including dual 110V pure sine wave AC outlets, two regulated 12V/24V DC outputs, and both USB-An and USB-C fast charging.\n\nA built-in battery management system covers voltage and temperature control against short circuits, overcharging, and overload, with over 1000 rated charge cycles. Three charging methods work together: any compatible 12-25V solar panel, wall outlet, or 12V car socket, reaching full charge in about 3 hours at maximum 65W charging speed.",
     "specs": [
       "296Wh, 300W AC, includes 60W solar panel",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S0DhkhCvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G429L5B4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G429L5B4",
     "description": "5 lbs, 17%-lighter-than-average Explorer 300 station with a genuine 40W Air Solar Panel bundled in, a real cost saver versus buying the panel separately. Six devices connect at once across 2 AC outlets, a 100W USB-C PD port, 2 USB-A ports, and a 120W car port.\n\nPremium LiFePO4 chemistry delivers over 4000 charge cycles before dropping to 70% capacity, a documented 11-plus year service life. 5 hours, useful for extended off-grid stays. Note the station and panel ship separately per the listing.",
     "specs": [
       "292Wh, 300W AC, includes 40W solar panel",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kdaoQl9LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR",
     "description": "1000W continuous power (2000W peak) through pure sine wave AC outlets safely powers laptops, CPAP devices, mini-fridges, and rice cookers. Ten devices connect simultaneously across dual AC outlets, USB-C PD 60W, three USB-A QC ports, a wireless pad, a car port, and dual DC outputs, with individual switches controlling each module independently.\n\nTriple MPPT charging technology accepts AC wall power, 800W MPPT solar panels, or a 12V car port, with pass-through charging enabling simultaneous charge and discharge. The automotive-grade battery is rated for over 2000 charge cycles, and at 17 pounds with an ergonomic handle, it's built for one-handed transport with a 24-month warranty backing it.",
     "specs": [
       "999Wh, 1000W (2000W peak), 17 lbs",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W9wae+RPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W",
     "description": "1000W pure sine wave output (2000W surge) supports up to ten simultaneous devices across AC, USB QC, USB-C PD, DC, and wireless charging ports. The battery management system stops charging automatically when full and applies the same overcurrent protection to solar input, guarding against fried circuits on both ends.\n\nBuilt-in MPPT specifically extracts maximum power from variable solar input, and dual silent cooling fans keep the unit from overheating during extended use. Three recharge paths (AC, solar, car) give genuine flexibility, and GRECELL includes a cable storage bag alongside all three charging cable types in the box.",
     "specs": [
       "999Wh, 1000W (2000W surge)",

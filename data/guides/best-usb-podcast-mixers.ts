@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51d8QP-91yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5",
     "description": "FIFINE Gaming Audio Mixer is the top pick in this comparison. One XLR microphone input interface is set on the gaming audio mixer, which is great to up your audio quality with your XLR setup. Gaming audio mixer for one mic recording with smooth volume slider fader take your streaming recording to a whole new level with full pleasure.\n\nFIFINE AmpliTank K688CT Podcast Microphone Kit covers similar ground, though the front mute and monitor buttons but not at the back, make it easier to get the audio interface use is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "XLR mic input",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WQG5fyf7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D458QDVN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D458QDVN",
     "description": "FIFINE AmpliTank K688CT Podcast Microphone Kit is a strong alternative worth comparing directly against the top pick. Experience natural sound reproduction with the podcast microphone with boom arm to preserve the audio sound without distortion. Equipped with both USB and XLR connections, recording studio microphone kit offers versatility to suit your streaming/gaming needs.\n\nCrafted from durable metal, the boom arm microphone stand ensure secure placement of the XLR/USB dynamic microphone, a detail worth checking closely before choosing between this and FIFINE Gaming Audio Mixer.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Authentic sound integrity",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Oez+b87iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXHBVZCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXHBVZCB",
     "description": "MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar is a strong alternative worth comparing directly against the top pick. Dual USB ports with mfi-certified connectivity connect your computer and phone or ipad simultaneously. 56db dual XLR audio interface compatible with most condenser and dynamic microphones.\n\nHeld up against FIFINE Gaming Audio Mixer, both cover the basics equally well, what actually separates them is built for podcasters, streamers, and musician creators.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Hybrid connectivity",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BTiZvf8PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ13Q47W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ13Q47W",
     "description": "MAONO E2 GEN2 Podcast Equipment Bundle Audio Interface Mixer is the priciest pick in this lineup. Upgraded podcast equipment bundle: elevate your podcasting, streaming, and studio recording with the e2 gen2 podcast equipment bundle. Crystal-clear audio with XLR interface: the e2 gen2 podcast interface has two premium and low-noise preamps, delivering up to 60db of gain.\n\nAdd personality with 8 custom sound effects: bring your content to life with the e2 gen2's 8 customizable sound effect buttons, which is the main thing that distinguishes this pick from FIFINE Gaming Audio Mixer.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Upgraded podcast equipment bundle",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vZkgLpKmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMFQP2ZZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMFQP2ZZ",
     "description": "FIFINE AmpliGame AM8 USB/XLR Dynamic Microphone for Gaming Streaming is a strong alternative worth comparing directly against the top pick. Operated with frequency response of 50hz-16khz, the podcasting XLR mic delivers balanced audio range, likely to resonate with your audience. To use XLR connection, connect the podcast microphone to an audio interface (or mixer) using a separate XLR cable (not included).\n\nWeighing this against FIFINE Gaming Audio Mixer, skip the hassle of setting something up and plug the cable to play the dynamic USB microphone directly, which suits for beginner creators or daily podcast ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Natural audio clarity",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51o2SVMMNDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF5XDSR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF5XDSR",
     "description": "6-Channel Professional Audio Mixer is a strong alternative worth comparing directly against the top pick. Dejasound FX series 6-channel professional mixer is designed for advanced mixers, distinguishing it from beginner versions. Each dejasound FX series 6-channel professional mixer includes one mixer, one power cable, and one user manual.\n\nHeld up against FIFINE Gaming Audio Mixer, both cover the basics equally well, what actually separates them is the dejasound FX series 6-channel mixer is equipped with 48v phantom power, bluetooth functionality, and a USB interface, making it easier to connect external devices and wirelessly transmit audio.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Advanced mixing experience",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319T1FNtxxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8SNVK5K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8SNVK5K",
     "description": "FIFINE AmpliTank K688 Dynamic Microphone is a strong alternative worth comparing directly against the top pick. Featured with durability and adaptability, the metal-build podcast microphone, with SPL of 130db, will not distort the audio from vocal, video or music recording to keep its originality. XLR microphone reduces circuit noise interference and enhances the sense of audio space.\n\nSide by side with FIFINE Gaming Audio Mixer, the real difference worth noting is provided with both XLR to USB connections, the dynamic USB microphone is a significant benefit for you to record in various ways working with windows or mac os.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Clean sound quality",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-oPBX5kUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCDPXW4K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCDPXW4K",
     "description": "BOMGE mini 2 Channel USB Audio Interface for Recording is the most affordable pick here that still clears the capability floor for this category. Podcast, record, live stream, this portable audio interface covers it all, USB sound card for mac or PC delivers 48 kHz audio resolution for pristine recording every time. 2 in/2 out and connect more devices: the portable audio interface has 2 jacks: 2 combo XLR/mic/line inputs with phantom power for recording guitar, vocals or line-in signals.\n\n48v phantom power: for reliable power, the stage audio mixer is equipped with +48v phantom power, which is the main thing that distinguishes this pick from FIFINE Gaming Audio Mixer.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "USB audio interface",

@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK",
     "description": "6-inch panel with a built-in kickstand, explicit multi-device compatibility across PC, Mac, phone, Xbox, and PS5 gives real setup flexibility for portable use.\n\nSingle-cable USB-C connectivity draws power through your laptop by default, verify your laptop's battery capacity if you plan extended off-outlet use.\n\nExplicit multi-device compatibility including consoles. Both are worth keeping in mind before deciding.",
     "specs": [
       "15.6-inch FHD IPS panel",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3FWMPL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3FWMPL",
     "description": "Includes a protective sleeve for travel, a practical inclusion most competitors charge extra for or omit entirely.\n\nThe built-in 90-degree adjustable stand gives real viewing angle flexibility without needing to carry a separate accessory.",
     "specs": [
       "15.6-inch 1080P panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW",
     "description": "Integrated speakers avoid needing separate audio equipment while traveling, a genuine convenience for video calls or media playback away from your desk setup.\n\n85% SRGB coverage gives reasonably accurate color for casual creative work on the go.\n\n85% SRGB coverage for reasonably accurate color. That said, USB-C power draw comes from your laptop by default.",
     "specs": [
       "15.6-inch FHD 1080P panel",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP7XRW9S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP7XRW9S",
     "description": "6-inch portable monitor with single-cable USB-C connectivity, appropriate for buyers wanting a no-frills reliable second screen for travel.\n\nCheck current reviews for reports on build quality and brightness given the lower price point relative to feature-rich alternatives.",
     "specs": [
       "15.6-inch panel",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "The most low-cost option in this guide, HDR support and IPS panel technology give reasonably good picture quality despite the low price point.\n\nAppropriate for buyers testing whether a portable monitor fits their workflow before investing in a pricier option.\n\nHDR support and IPS panel for reasonable picture quality.",
     "specs": [
       "15.6-inch FHD IPS panel",

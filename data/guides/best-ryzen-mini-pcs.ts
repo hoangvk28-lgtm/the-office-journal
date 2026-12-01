@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,247 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41NGsh2eXOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7437S8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7437S8H",
     "description": "A capable Ryzen 5 5625U, a U-class chip prioritizing efficiency, with 6 cores and 12 threads for solid everyday multitasking.\n\nU-class chip prioritizes efficiency for everyday use. On price, it comes in below Beelink SER5 Mini PC, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not suited for the most demanding parallel workloads.",
     "specs": [
       "AMD Ryzen 5 5625U (U-class), 6C/12T",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "892 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/517j12WiQeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6G965BC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6G965BC",
     "description": "Another U-class Ryzen 5 5500U with 16GB RAM and generous 480GB storage included, appropriate for buyers wanting a complete configured system rather than a barebones kit.\n\nOn the other side, Check sustained-load thermal reports for this specific chassis.",
     "specs": [
       "AMD Ryzen 5 5500U (U-class), 6C/12T",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "341 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41mRy1hD2yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D",
     "description": "A Ryzen 7 7730U paired with 32GB RAM, appropriate for buyers wanting more RAM headroom than typical U-class configurations while staying in an efficient power envelope.\n\nOn the other side, Mid-range price relative to the most budget-focused picks.",
     "specs": [
       "AMD Ryzen 7 7730U (U-class), 32GB RAM",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "218 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ydc8fgeIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLJQW1RD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLJQW1RD",
     "description": "A genuine HS-class Ryzen 7640HS, balancing performance and heat better than a U-class chip, with 32GB DDR5 RAM and 1TB SSD for a well-specced build.\n\nThe real tradeoff against that pick: Higher price reflecting the HS-class performance step-up.",
     "specs": [
       "AMD Ryzen 7640HS (HS-class)",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "176 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415bG0b3CeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRP316J1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRP316J1",
     "description": "A genuine H-class Ryzen 7 6800H with explicitly upgradable DDR5 RAM, appropriate for buyers wanting both strong performance and future RAM expandability.",
     "specs": [
       "AMD Ryzen 7 6800H (H-class), upgradable RAM",

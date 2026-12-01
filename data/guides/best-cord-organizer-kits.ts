@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KMmg7VGpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGG222H5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGG222H5",
     "description": "Cable Management Kit is the top pick in this comparison. 11 Types cable clips: you will get the 67pcs adhesive cord clips in various sizes and designs. 4 Split cable sleeves & 3 styles cable straps: this set includes 4 sturdy, flexible pet cord sleeves to neatly bundle multiple cables.\n\nTopavatop cable sleeves is made from high-quality pet material, sturdy, flexible, and self-wrapping, which is the main thing that distinguishes this pick from ZIIYAN 163 PCS Cable Management Kit.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "11 Types cable clips",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LjGUELzuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYP34S36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYP34S36",
     "description": "ZIIYAN 163 PCS Cable Management Kit is the most affordable pick here that still clears the capability floor for this category. 3 Cable sleeves, 8 self-adhesive anti-slip soft cable holders, 20+5 plastic cable clips, 5 cable zip tie mounts, 10 adhesive wall cable tie, 10 hook and loop cable ties, and 2 cable tie rolls, 100 cable fastening ties. Made of highly durable and quality materials.\n\nCable Management Kit covers similar ground, though our cable sleeve is split and easy to load wires is what tips the choice one way or the other.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Package contents",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jDvwjSZYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D53KLM7K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D53KLM7K",
     "description": "ELII 327 PCS Cable Management Kit 4 Cable Cable Sleeves, 65 Cable Clips is a strong alternative worth comparing directly against the top pick. No nails, no holes, no damage to the desktop, comes with a highly adhesive glue, leaving no marks. Cable sleeves are made from pet material, nontoxic, extra strong a durable, and easy self wrapping.\n\nPreventing pets from biting the wires that causing safety hazards, a detail worth checking closely before choosing between this and Cable Management Kit.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "327 Pcs cable management kit:4 cord protector 20 in l x 0.4",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jnW29OITL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B687J37D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B687J37D",
     "description": "N NOROCME 192 PCS Cable Management Kit 4 Wire Organizer Sleeve is a strong alternative worth comparing directly against the top pick. Made of highly sturdy and quality materials the components included in this kit are built to las, ensuring clutter free organization of your cords and cables for years to come. Our wire loom is split and easy to load wires.\n\n5 inches in width, which is the main thing that distinguishes this pick from Cable Management Kit.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Cable management kit",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51A4i4wwJCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09478CKG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09478CKG2",
     "description": "Cord Management Organizer Kit 4 Cable Sleeve split 192PCS Cable Management is a strong alternative worth comparing directly against the top pick. Made of highly sturdy and quality materials the components included in this kit are built to las, ensuring clutter free organization of your cords and cables for years to come. Our wire loom is split and easy to load wires.\n\nThe gap between this and Cable Management Kit isn't in the essentials, it shows up in including10pcs and 2 roll self adhesive ties.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Cable management organizer kit",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PCX6Cg8xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS1QTW77?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS1QTW77",
     "description": "AOOTOOSPORT 137PCS Cable Management Kit 4 Cable Sleeve Split 100 Cable Zip Ties is a strong alternative worth comparing directly against the top pick. This all-inclusive kit features 2 durable cable sleeves, 15 adhesive clips, 10 reusable ties, 10 cable clips, 10 cable zip tie and 100 zip ties for a clutter-free space. High-quality pet material for cable sleeves, sturdy and self-wrapping.\n\nWeighing this against Cable Management Kit, various sizes for easy cord management, preventing tangles on desks, walls, and more ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "All-inclusive kit features 2 durable cable sleeves",

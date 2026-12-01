@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ls1qqDdIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRMX3SWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRMX3SWH",
     "description": "Office Desk Accessories 2pcs Computer Monitor Memo Board Office Supplies is the strongest all-around choice here. You'll get 2 pieces computer monitor memo boards that you can stick on the left and right edges of your monitor, and they're the well suited office desk organizers and accessories. The material of computer screen side note holder is transparent acrylic.\n\n1\" Transparent Acrylic Monitor Memo Board, both cover the basics equally well, what actually separates them is the adhesive force of the computer sticky note holder is very strong.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "You'll get 2 pieces computer monitor memo boards",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O09yYEPAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQXHVNS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQXHVNS5",
     "description": "1\" Transparent Acrylic Monitor Memo Board is a strong alternative worth comparing directly against the top pick. Transform your cluttered desk into a streamlined workspace with our monitor memo board. Crafted from high-grade, shatter-resistant transparent acrylic, these acrylic note holders offer a sleek, minimalist look that complements any modern office decor.\n\nSet next to Office Desk Accessories 2pcs Computer Monitor Memo Board Office Supplies, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Boost productivity & stay focused",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kUKaUor1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YPT1FL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YPT1FL3",
     "description": "Office Desk Accessories 2pcs Multifunction Computer Monitor Memo Board is the most affordable pick here that still clears the capability floor for this category. Left and right display sides panel is made of transparent acrylic material, durable, simple and stylish.\n\nThe gap between this and Office Desk Accessories 2pcs Computer Monitor Memo Board Office Supplies isn't in the essentials, it shows up in acrylic message board is a pair of suits, one on each side (left and right) 1 set.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Durable material",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418zeQkLZ1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3H9V6C6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3H9V6C6",
     "description": "Monitor Memo Board is a strong alternative worth comparing directly against the top pick. Our computer monitor memo board is made of acrylic material, which is light and durable, not easy to be broken. The package include a pair of monitor memo board, one on each side (left and right, 30*8 cm); one pack sticky note and one sheet index tabs.\n\nThe gap between this and Office Desk Accessories 2pcs Computer Monitor Memo Board Office Supplies isn't in the essentials, it shows up in there are adhesive tapes on the back of each sticky note holder for computer screen.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Sturdy monitor memo board",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+NNFqMF-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRMXVC6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRMXVC6R",
     "description": "MDOZQ Office Desk Accessories 2pcs Sticky Note Holder Phone Holder is a strong alternative worth comparing directly against the top pick. You will get 2 pieces memo board for computer monitor that you can stick on the left and right side of your monitor, and computer monitor accessories for office are your well suited desktop organizers. The material of computer screen side note holder is transparent acrylic.\n\nOffice Desk Accessories 2pcs Computer Monitor Memo Board Office Supplies covers similar ground, though the adhesive force of the computer sticky note holder is very strong is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "You will get 2 pieces memo board for computer",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vYTNR51UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1QW9HJL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1QW9HJL",
     "description": "Joyberg 3PCS Monitor Memo Board is a strong alternative worth comparing directly against the top pick. 1、Higher quality: our products are made of clear acrylic. 07 inches and fits most computer monitors.\n\nAgainst Office Desk Accessories 2pcs Computer Monitor Memo Board Office Supplies, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "1、Higher quality",

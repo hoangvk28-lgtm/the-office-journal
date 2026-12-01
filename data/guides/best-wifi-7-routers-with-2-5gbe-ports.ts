@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,401 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41u8VJ6j2gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8",
     "description": "5G ports at a very affordable price, appropriate for buyers wanting the cost-effective middle wired tier without the expense of a full 10GbE setup.\n\n5GbE-capable adapters before expecting the upgrade to apply everywhere, since many laptops and desktops still ship with 1GbE-only adapters.",
     "specs": [
       "2x 2.5G ports + 3x 1G ports",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,324 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kg9-1bsvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y",
     "description": "5Gbps range specifically, worth confirming your plan's actual speed against these ports rather than overpaying for a 10GbE router you won't fully use.\n\nBalancing that out, no 6GHz radio limits full Wi-Fi 7 wireless feature set.",
     "specs": [
       "Dual 2.5Gbps ports",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EClf31jxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQP4DNNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQP4DNNJ",
     "description": "5GbE middle tier across a whole-home mesh setup.\n\n5GbE backhaul avoids the shared-bandwidth tradeoff wireless backhaul creates, a genuine reliability advantage over mesh kits without this option.",
     "specs": [
       "2x 2.5G wired backhaul ports",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,158 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31cXnHQNtzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKVDZXSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKVDZXSN",
     "description": "5GbE wired tier rather than jumping to full 10GbE cost and complexity.\n\n5GbE wired middle tier for a balanced whole-home setup.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Dual-band mesh with 2.5GbE-class ports",

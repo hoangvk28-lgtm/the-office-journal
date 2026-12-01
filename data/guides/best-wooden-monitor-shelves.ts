@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "3,077 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/312XuwnWdzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHMW8HFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHMW8HFB",
     "description": "For buyers wanting a genuine wood aesthetic with a dependable capacity rating Built with a wood platform rated to 40 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn price, it comes in below WESTREE Dual Monitor Stand Riser, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "40 lbs rated capacity (evenly distributed)",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "3,764 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51oe+oiyh9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QWC568X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QWC568X",
     "description": "For buyers wanting wood aesthetics with metal-reinforced strength Built with a wood platform rated to 66 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "66 lbs rated capacity (evenly distributed)",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "764 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/411WQcE8coL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFQ5Y7SY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFQ5Y7SY",
     "description": "For buyers wanting a heavier, more substantial wood build with real storage Built with a wood platform rated to 50 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "50 lbs rated capacity (evenly distributed)",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "1,661 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51UI331C8ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FM3DJ3Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FM3DJ3Q",
     "description": "For budget buyers wanting a wood look without the premium price Built with a wood platform rated to 33 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nThe real tradeoff against that pick: Rated capacity assumes evenly distributed weight, not a single point load.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "33 lbs rated capacity (evenly distributed)",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313GTkt3duL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTYQQMXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTYQQMXB",
     "description": "VEVOR Under Desk Drawer Slide Out is the top pick in this comparison. 36\" h) to store tools, office supplies, and more. This 33-inch under table drawer for desk not only provides hidden storage under your desk but also doubles as a keyboard tray by easily removing the front panel.\n\nVIVO Black Under Desk 33 x 9 in Slide Out Storage Drawer covers similar ground, though pull the hidden handle and enjoy the smooth glide of this large under desk drawer is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Extra-wide storage space",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31tzISdruTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLT4S76T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLT4S76T",
     "description": "VIVO Black Under Desk 33 x 9 in Slide Out Storage Drawer is a strong alternative worth comparing directly against the top pick. 75” thick) and provides ample room for organizing your area. 3” High interior preserves much-needed leg room while the 9” deep design allows ample room for all of your daily essentials.\n\nSet next to VEVOR Under Desk Drawer Slide Out, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Extra large storage drawer",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21BowenVBaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KZP1KLB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KZP1KLB",
     "description": "FRMSAET Under Desk 20/24/30 inch Keyboard Drawer Platform (30 in, White) is a strong alternative worth comparing directly against the top pick. Wooden keyboard drawer are not only sturdy but also stylish, suitable for a variety of applications. Equipped with heavy-duty 14-inch ball bearing 3/4 extended keyboard slide.\n\nSet next to VEVOR Under Desk Drawer Slide Out, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "High quality material",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Lr1M3BtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDCQYYBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDCQYYBG",
     "description": "Elysian 29\" Wood Roll-Out Drawer for 33\" Kitchen Unit is a strong alternative worth comparing directly against the top pick. Crafted with solid wood sides and a strong plywood bottom using dovetail joints for maximum durability. Side-mounted 35mm ball bearing slides ensure the drawer pulls out fully for easy access to all contents.\n\nSet next to VEVOR Under Desk Drawer Slide Out, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "29\"",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ii9VHI6IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKR64ZG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKR64ZG3",
     "description": "Solid Walnut Wood Under Desk Drawer Attachment is the top-tier pick in this comparison. Our drawer is made from durable walnut wood, known for its strength and design. 5”h, this under-desk drawer features two compartments.\n\nSide by side with VEVOR Under Desk Drawer Slide Out, the real difference worth noting is our desk drawers come with (x4) 1” screws for quick installation under desks up to 1” thick.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Under desk storage drawer",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sV-yH2XsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM4ZN4QX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM4ZN4QX",
     "description": "6 Inch Under Desk Drawer Slide Out is a strong alternative worth comparing directly against the top pick. Built to last - built with high-grade q235 carbon steel, our drawers under desk is built to last. The space - don’t settle for an attachable drawer under desk that can’t be pulled out all the way making it hard to reach items in the back.\n\nAgainst VEVOR Under Desk Drawer Slide Out, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Built to last - built with high-grade q235 carbon steel",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5167hvRn-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX9GS4BC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX9GS4BC",
     "description": "SVNNELP Under Desk Table Drawer Storage Organizer, 3 Pack Large & Medium & Small is a low-cost pick that doesn't skip the essentials. This under desk storage drawers is suitable for dormitory/office/home/kitchen. 5 inchs, which is enough to keep your small items in order.\n\nVEVOR Under Desk Drawer Slide Out is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Add storage space",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411HLxkYXWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR5W4BX1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR5W4BX1",
     "description": "VIVO Black Clamp-on 23” to 30” x 11\" Adjustable Keyboard Tray is a strong alternative worth comparing directly against the top pick. Easily slide the tray in and out and enjoy ergonomic typing angles that relieve stress on your wrists and shoulders. 5” to 36” including clamps) x 11\" under-desk keyboard tray holds your keyboard, mouse, and other accessories below your desk for added work space.\n\nVEVOR Under Desk Drawer Slide Out is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Easily slide the tray in and out and enjoy",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310-v6uzXQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F99876ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F99876ZR",
     "description": "AUBKN X-Large 1500W Electric Space Heaters for Indoor Use is our overall pick in this lineup. 1500W ceramic fast heating: this electric space heater features advanced ptc ceramic heating technology for instant warmth, heats up in just 3 seconds to quickly bring comfort to bedrooms, studies, or offices. 1-12 Hour smart timer: equipped with a 1-12 hour programmable timer, this heater allows you to set the operating time freely.\n\nSet next to PELONIS 30” Ceramic Tower Space Heater with Adjustable Thermostat for Large Room, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "1500W ceramic fast heating: this electric space heater",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C5bsIuOGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHJCPB8D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHJCPB8D",
     "description": "PELONIS 30” Ceramic Tower Space Heater with Adjustable Thermostat for Large Room is a strong alternative worth comparing directly against the top pick. Using reliable and effective ceramic heating technology, this powerful 1500w heater quickly heats up to 70°f in 3s, providing a consistent and comfortable temperature. Our 30” tower heater can cover up to 280 ft2, paired with a 75° wide oscillation helps the heat cover every corner of the room, well suited choice for large bedrooms and large living rooms.\n\nAUBKN X-Large 1500W Electric Space Heaters for Indoor Use is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Rapid heating & constant temperature",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411a7d-cU7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHJ8V9H1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHJ8V9H1",
     "description": "PELONIS Oscillating Ceramic Tower Indoor Space Heater for Home with Oscillation is a strong alternative worth comparing directly against the top pick. Using reliable and effective ceramic heating technology, this powerful 1500w heater quickly heats up to 70°f in 3s, providing a consistent and comfortable temperature. Our 23” tower heater can cover up to 220 ft2, paired with a 75° wide oscillation helps the heat cover every corner of the room, well suited choice for large bedrooms and large living rooms.\n\nSet next to AUBKN X-Large 1500W Electric Space Heaters for Indoor Use, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Rapid heating & constant temperature",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415AU8OWLEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCJGKY4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCJGKY4M",
     "description": "DREO 25 Inch Electric Space Heater for Indoor Use is the premium option here, positioned above the rest on price. This room heater for indoor is fully packed to safely warm up your winter. Bring warm air to every corner of your room.\n\nAgainst AUBKN X-Large 1500W Electric Space Heaters for Indoor Use, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Dreo's upgraded 25\" space heaters for indoor use brings 11.5",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31w8P8D3oqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNNK8LPR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNNK8LPR",
     "description": "Vornado Rise 20H (2026) Whole Room Tower Heater is the best-value option in this roundup, priced lowest without a real capability gap. Experience peace of mind with the Vornado rise 20h tower heater, designed with essential safety elements such as tip over protection, a 2-stage auto shutoff, and a cool-touch casing. This versatile heater is equipped with three distinct heat settings, allowing you to customize your comfort level with ease.\n\nTransitioning from heat to cool is effortless with the rise 20h's fan-only mode, a detail worth checking closely before choosing between this and AUBKN X-Large 1500W Electric Space Heaters for Indoor Use.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Experience peace of mind with the Vornado rise 20h tower heater",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HKSVU9OqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBM16LGQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBM16LGQ",
     "description": "Space Heater for Indoor Use with Remote is a strong alternative worth comparing directly against the top pick. The touchscreen is placed on top of the heater for easier reach, and the remote provides full access from up to 25 feet away. Thanks to oblique airflow technology, this electric heater greatly reduces wind noise to 32db, keeping you feel like in a quiet library.\n\nHeld up against AUBKN X-Large 1500W Electric Space Heaters for Indoor Use, both cover the basics equally well, what actually separates them is you can set the target temperature within 76-84°f.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Portable heater",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31y41cYCNgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076CX2QC3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076CX2QC3",
     "description": "Honeywell Slim Ceramic Tower Heater is a strong alternative worth comparing directly against the top pick. Choose between 1500w (high) and 750w (low) heat output with a programmable digital thermostat that maintains your desired temperature. Dual overheat protection (electronic sensor + backup cut-off fuse), 360-degree tip-over switch that auto-shuts if bumped or moved, and cool-touch plastic housing.\n\nAUBKN X-Large 1500W Electric Space Heaters for Indoor Use is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Two heat settings with programmable thermostat",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bM3qRD-lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VH3TKQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VH3TKQ",
     "description": "WINHL Space Heaters for Indoor Use with Thermostat is a strong alternative worth comparing directly against the top pick. This ceramic heater uses advanced ptc ceramic heating technology. Designed for indoor use, this heater offers three adjustable power levels, 700w, 1000w, and 1500w, to accommodate different room temperatures and personal preferences.\n\nSet next to AUBKN X-Large 1500W Electric Space Heaters for Indoor Use, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Fast heating",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410Pb5ifSiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BYLRKHZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BYLRKHZ",
     "description": "Sooez 10 Pack Plastic Envelopes File Folders is our overall pick in this lineup. Our plastic pouch is portable to keep your items organized and help you sort the clutter, the envelopes bags can be used at school, home, work, office, travel, and business trip. It’s easy to organize and distinguish your paper with 100% clear file folders.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Easy storage",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gKPVUo0jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY29GJGN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY29GJGN",
     "description": "5 x 11 is the priciest pick in this lineup. 5 x 11'': made from crystal clear acrylic sheets for exceptional clarity and durability, providing pristine visibility for your signage. Each sign holder comes with a protective film on both sides to safeguard against scratches during transportation and handling.\n\n12 Pack acrylic sign holders: well suited to bulk purchases or multi-location displays, which is the main thing that distinguishes this pick from Sooez 10 Pack Plastic Envelopes File Folders.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "solid build acrylic sign holder 8.5 x 11''",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412wR+9jt1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K928BX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K928BX5",
     "description": "Amazon Basics Heavy Duty Dry Erase Job Ticket Holders is a strong alternative worth comparing directly against the top pick. Ticket holder (25-pack) for holding ticket orders or for use as a dry-erase pocket sleeve for home or school learning activities.\n\nSet next to Sooez 10 Pack Plastic Envelopes File Folders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Ticket holder (25-pack) for holding ticket orders",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413wuE3djAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08911CDQ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08911CDQ1",
     "description": "Dunwell Clear Folders for Documents is a strong alternative worth comparing directly against the top pick. Thick, tear-resistant material won't crack or split. Well suited clear folder sleeves for business presentations, client materials, home filing systems.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Clear plastic project folders",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Jb-uKn+IS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ZC7F3QK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ZC7F3QK",
     "description": "6 Pack Clear Document Folders Plastic Envelopes is a low-cost pick that doesn't skip the essentials. 25 inches well suited to us letter/a4 size paper and other small items storage. 6 Assorted colors: transparent blue, green, yellow, purple, pink and red.\n\nSet next to Sooez 10 Pack Plastic Envelopes File Folders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Durable pp material plastic envelope folder",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410FbV2yQJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C23137LG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C23137LG",
     "description": "5 x 11 is a strong alternative worth comparing directly against the top pick. 5 x 11 acrylic sign holders with crystal-clear visibility. Use as menu holders, picture holders for tables, or paper stands in offices, weddings, or retail counters.\n\nDisplays two sheets back to back, which is the main thing that distinguishes this pick from Sooez 10 Pack Plastic Envelopes File Folders.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Crystal clear acrylic sign holder",

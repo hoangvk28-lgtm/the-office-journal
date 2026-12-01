@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417tKbQAr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G29NG9HV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G29NG9HV",
     "description": "POWERTEC 7\" Color LCD Rechargeable Air Quality Monitor is the strongest all-around choice here. Built for woodworking shops, garages, and industrial spaces, this air quality monitor continuously tracks sawdust, paint fumes, and airborne pollutants during cutting, sanding, and finishing. Equipped with next-generation infrared (ndir) co2 sensors for enhanced accuracy and sensitivity, offering far more reliable readings than conventional low-cost air quality monitors.\n\nBonoch 16 in 1 Air Quality Monitor Indoor 7\" HD High-Precision CO2 Monitor lands in a similar spot overall, but the deciding factor between the two is built-in 2500mAh lithium-ion battery recharges in just 2 hours for up to 6 hours of cordless use.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Workshop-ready air monitoring",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412vgFCg6CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DS5YPT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DS5YPT",
     "description": "Bonoch 16 in 1 Air Quality Monitor Indoor 7\" HD High-Precision CO2 Monitor is a strong alternative worth comparing directly against the top pick. Ensure healthier indoor air with bonoch’s airsentry 16-in-1 air quality monitor, your ultimate indoor air quality monitor for home.\n\n0/pm10, hcho, tvoc, and aqi.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "16-In-1 air quality monitor indoor",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ciDTiO2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB",
     "description": "BREATHE Airmonitor Plus Indoor Air Quality Monitor w/CO2 is a strong alternative worth comparing directly against the top pick. & 6-Hour battery: the latest breathe airmonitor plus gen 2 features upgraded battery performance with up to 6 hours of portable use, plus 90-day app data history and data export. 5, pm10, tvoc, formaldehyde (hcho), temperature and humidity in real time.\n\nAgainst POWERTEC 7\" Color LCD Rechargeable Air Quality Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "& 6-Hour battery: the latest breathe airmonitor plus gen",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qfZxwlglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3",
     "description": "Amazon Smart Air Quality Monitor is a strong alternative worth comparing directly against the top pick. An alexa air quality monitor that makes it easy to understand what’s in your indoor air. 5), volatile organic compounds (vocs), carbon monoxide (co), humidity, and temperature.\n\nAgainst POWERTEC 7\" Color LCD Rechargeable Air Quality Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Alexa air quality monitor that makes it easy to understand what’s in your indoor air",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sEJ06Z7dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H32NSCYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H32NSCYC",
     "description": "5 is the most affordable pick here that still clears the capability floor for this category. Since clean air means a lot to everyone. A hanging hole is designed on the back of this portable air quality detector so that you can hang it up to the wall for easy viewing.\n\nPOWERTEC 7\" Color LCD Rechargeable Air Quality Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a capable pick without paying for headroom you won't use. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "High accuracy & fast refresh data",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iCZ2H+oVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0787Z5DK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0787Z5DK9",
     "description": "5 Monitor is a strong alternative worth comparing directly against the top pick. Advanced industrial-grade sensor offers more than 20,000 hours lifespan. Large storage capacity to store and display the data of the past 12 hours, check the air status via the histogram and track the trend of air quality for the specific time period.\n\nAgainst POWERTEC 7\" Color LCD Rechargeable Air Quality Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Upgraded sensor",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GJqXia4+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHTLW9H7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHTLW9H7",
     "description": "LifeBasis Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. 5, pm10, particles, hcho, tvoc, temperature and humidity, dual alert system-visual and audible. The color of the icon corresponding to a single gas changes according to the gas concentration, which are good (green), moderate pollution (yellow), poor (orange), abnormal (red) four grades.\n\nWeighing this against POWERTEC 7\" Color LCD Rechargeable Air Quality Monitor, equipped with a 2500mAh battery and type-c charging port, easy to use and portable ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Multifunction monitoring",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31A08dfjnBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DNJ8L55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DNJ8L55",
     "description": "5 PM10 Particle Counter is a strong alternative worth comparing directly against the top pick. 5, pm10, hcho, vocs, humidity, temperature, and aqi in one device. 5 and hcho fluctuations to identify pollution sources like cooking, incense, or renovation fumes.\n\nLog all 7 parameters continuously via USB and export to excel spreadsheets, a detail worth checking closely before choosing between this and POWERTEC 7\" Color LCD Rechargeable Air Quality Monitor.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Track pm2.5, pm10, hcho, vocs, humidity, temperature, and aqi in one device",

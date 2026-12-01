@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41x4njQ1ZWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1WD42CJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1WD42CJ",
     "description": "This kit's listing specifically states industrial-grade protection with +/-8KV surge protection and +/-15KV ESD air discharge protection rated Class A, the most detailed electrical safety specification among the picks in this comparison. Its 150W injector plus isolated 100W splitter combination delivers reliable power for demanding Starlink Mini setups.\n\nCompared to the SURVADV and XLTTYWL picks below, this one's specifically stated wide temperature range spanning -20C to 70C for its two components, plus storage temperature down to -40C, targets the most extreme outdoor deployment conditions.\n\nBest for buyers who want the most detailed electrical protection specifications for a demanding outdoor Starlink Mini setup.",
     "specs": [
       "150W injector + 100W isolated splitter",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TxXKG9sxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6JB492Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6JB492Z",
     "description": "This splitter's listing specifically states an IP68 protection rating certified to withstand prolonged immersion in water and heavy downpours, a higher water resistance standard than the other picks in this comparison at the lowest price. Its reinforced locking connectors are specifically designed to prevent accidental disconnection from vehicle vibration or strong winds.\n\nCompared to the EDUP LOVE pick above, this one's specific framing around RV, marine, and overlanding use, combined with its true submersion-rated housing, makes it the strongest choice for a mobile Starlink Mini setup facing genuine water exposure.\n\nBest for buyers in an RV, marine, or overlanding setup who need genuine submersion-level waterproofing.",
     "specs": [
       "IP68 waterproof, certified for prolonged submersion",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ScwflEUGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLW9BCNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLW9BCNC",
     "description": "This set's listing specifically states 150W of injector power paired with a 100W isolated splitter, framed specifically around consistent performance for streaming and online gaming applications that benefit from stable, uninterrupted power. Its surge protection rated at plus-or-minus 8KV and ESD protection at plus-or-minus 8KV contact and 15KV air matches strong electrical safety specs at a lower price than the EDUP LOVE pick.\n\nCompared to the IP68 pick above, this one's specifically stated -25C to 70C operating range targets harsh outdoor or industrial conditions without the full submersion rating.\n\nBest for buyers who specifically want reliable power for streaming and gaming applications at a moderate price.",
     "specs": [
       "150W injector + 100W isolated splitter",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4198zmnSTjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKXMVPBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKXMVPBG",
     "description": "This adapter's listing specifically states a patented soldering-type RJ45 port for flawless Gigabit network transmission, designed to utilize your original Starlink Mini cable for a quick, hassle-free setup without cutting or splicing. Its innovative splitter design ensures a secure, stable connection specifically eliminating worries about loose plugs.\n\nCompared to the SURVADV pick above at the same price, this one's design specifically integrates with your existing Starlink Mini cable rather than requiring a full replacement setup, a convenient installation approach.\n\nBest for buyers who want to integrate with their existing Starlink Mini cable without cutting or splicing.",
     "specs": [
       "150W power delivery, patented soldering-type RJ45",

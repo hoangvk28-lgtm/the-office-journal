@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KA1X8ic3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5ZKSR9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5ZKSR9C",
     "description": "Samsung 27\" Odyssey G3 (G30D) Series FHD Gaming Monitor is our overall pick in this lineup. 180Hz refresh rate eliminates lag for exhilarating gameplay with ultrasmooth action; 1ms response time (mprt) provides frames with minimal blur, allowing you to jump on enemies right when you see them1. Radeon freesync keeps your monitor and graphics card refresh rate in sync to reduce image tearing; watch movies and play games without interruptions; even the fastest scenes look seamless and smooth2.\n\nSANSUI 32 Inch Curved 240Hz Gaming Monitor High Refresh Rate is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "React in real time",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LnKZhJNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH",
     "description": "SANSUI 32 Inch Curved 240Hz Gaming Monitor High Refresh Rate is the priciest pick in this lineup. 32 Inch curved 1500r gaming monitor, 240hz high refresh rate for gameplay. 240Hz refresh rate, full HD 1920*1080p resolution, 1ms mprt response time, built-in freesync technology, anti-flicker, low blue light.\n\n4 up to 240hz, earphone jack, no speakers built-in ends up being the detail that matters most for most buyers.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "32 Inch curved 1500r gaming monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51evCDq1x5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5FJXKRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5FJXKRG",
     "description": "Sceptre Curved 27-inch Prime Gaming Monitor DisplayPort x2 180Hz HDMI x2 is a strong alternative worth comparing directly against the top pick. Experience vibrant and true-to-life colors with 100% srgb color gamut performance, ensuring accurate and stunning visuals for all your creative and multimedia tasks. Protect your eyes and enhance your comfort with blue-light shift technology.\n\nSet next to Samsung 27\" Odyssey G3 (G30D) Series FHD Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "True to life colors",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VEzdkmr3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVS7RQG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVS7RQG3",
     "description": "Hikers 27 Inch Curved Monitor 170Hz 144Hz is a strong alternative worth comparing directly against the top pick. 1 fast va panel 4000:1 contrast ratio with ai crosshair, ai bluelight and ai picture quality. 2K resolution - with wqhd 2560×1440 and fast va panel, this gaming monitor delivers ultra-clear visuals, revealing every detail with precision.\n\nSamsung 27\" Odyssey G3 (G30D) Series FHD Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Hikers 27 inch wqhd 2560×1440 2k 170hz 144hz curved gaming monitor HDMI 2.1 fast",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q0yfVIZgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6",
     "description": "Sceptre New 22-Inch Gaming Monitor is the most affordable pick here that still clears the capability floor for this category. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free. Our sleek minimal bezel design ensures undivided attention.\n\nSamsung 27\" Odyssey G3 (G30D) Series FHD Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Integrated speakers",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zxRMQC0aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD",
     "description": "Samsung 32\" Odyssey (G55C) Series QHD 1000R Curved Gaming Monitor, is a strong alternative worth comparing directly against the top pick. Your gaming world, more lifelike than ever. Experience the next level of heart-pounding gaming; vivid scenes wrap even more tightly around you with the 1000r curved display, filling your peripheral vision and drawing you right into the character's shoes.\n\nSet next to Samsung 27\" Odyssey G3 (G30D) Series FHD Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Boost your reality",

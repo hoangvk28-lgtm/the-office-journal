@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vUFNP4KOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0868JQR7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0868JQR7V",
     "description": "100W Fiber Laser Marking Machine is the pick that surprised us most in this lineup. Mopa jpt m7+; repetition rate frequency : 1-4000khz; pulse duration: 2-500ns program : ezcad stable performance and high reliability.\n\nColor marking on stainless steel. Fiber laser marking machine can work on all metals such as aluminum,stainless steel, brass, copper etc. A strong contender once you look past the headline spec.",
     "specs": [
       "100w, class 1 laser output power 0.39mw, laser marking area: 300×300mm.maximum",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+ffTbkYJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBMF4ZQZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBMF4ZQZ",
     "description": "Dig into the spec sheet and Auto Focus 100W JPT MOPA M7 Fiber Laser Engraver Galvo Fiber Laser Marker holds up. Jpt mopa m7; repetition rate frequency: 1-4000khz; pulse duration: 2-500ns; max.\n\nIt doesn't stop there either. Auto-focus galvanometer with built-in infrared distance sensor to make focusing quick and easy. Output power adjustment range 10%-100%; high-rate of electrical-optical conversion: up to 70%; imported laser scanning system makes the marking speed up to 7m/s. That combination alone makes it worth a second look.",
     "specs": [
       "175×175mm+auto focus galvanometer+motorized z axis+ezcad2.0; class 1 laser output power 0.39mw",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317bmhyivrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DL56J56C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DL56J56C",
     "description": "There's a real reason ComMarker B6 60W JPT Mopa Fiber Laser Engraver made this list. Commarker b6 laser engraving machine uses 60w jpt m7 laser source with engraving speed 15,000mm/s. Commarker b6 60w mopa fiber laser engraving machine with touch screen for auto focus, compact size only 13kg.\n\nOn top of that, Fiber laser marking engraver supports lightburn and ezcad2 (we provide). This fiber laser engraving machine can engrave stainless steel (best results), aluminum, gold, silver and alloys, and mark most painted products and non-transparent plastics. A strong contender once you look past the headline spec.",
     "specs": [
       "Commarker b6 laser engraving machine uses 60w jpt m7 laser source",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kCzyc1JAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0852W96RF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0852W96RF",
     "description": "0mj; repetition rate frequency : 1-4000khz; pulse duration: 2-500ns.\n\nUp to 70%; imported laser scanning system makes the marking speed up to 7m/s. Carbon steel, aluminum, stainless steel, brass, copper,gold, silver, etc. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "≤1.0mm+80mm rotary axis+ezcad2.0(compatible with lightburn) class 1 laser output power 0.39mw",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CW6VcS-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK1HVN69?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK1HVN69",
     "description": "LaserPecker LP5 20W Fiber & Diode Dual Laser Engraver punches above its price tier. Start engraving during customer wait times, well suited to mall kiosks. 02kg): half the weight of similar engravers.\n\nLds system creates depth-controlled coins/relief art, turn scrap into $50+ jewelry; 80% less test runs with material test array. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Start engraving during customer wait times, well suited to mall kiosks",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RuPX4PQcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL",
     "description": "What sold us on ATOMSTACK 20W Laser Engraver is simple. Powerful & precise」the atomstack a20 pro v2 laser engraver features an advanced, independently developed motherboard for enhanced power, intelligence, and stability. Easy assembly & safety」the atomstack a20 pro v2 features an integrated linear guide motion structure for quick assembly and high precision, extending the machine's lifespan.\n\nIt doesn't stop there either. Easy to use」support for multifunctional human-computer interaction via type-c or USB stick enhances versatility. Exceptional service」with a lifespan of up to 10000 hours and low maintenance costs, the atomstack a20 pro v2 is backed by 24/7 customer service and lifetime technical support. That combination alone makes it worth a second look.",
     "specs": [
       "Powerful & precise」the atomstack a20 pro v2 laser engraver features",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mfoxuHiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD",
     "description": "Longer RAY5 20W Laser Engraver earns its spot here for one clear reason: Longer ray5 20w laser engraver enables faster and more efficient engraving and cutting tasks, saving customers time and costs. 1mm compressed beam laser head and precise rails.\n\n5-inch color touch screen, allowing customers to conveniently monitor engraving progress, adjust engraving speed, and execute other operations. The laser engraving machine is suitable for a wide range of materials such as cutting 25mm wood and 35mm acrylic, cutting 0. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Longer ray5 20w laser engraver enables faster and more efficient engraving",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UMn20q9pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCY4BP8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCY4BP8C",
     "description": "SFX 60W Fiber Laser Engraver Handheld Portable Metal Marking Machine punches above its price tier. 5kg, portable laser engraver compact laser engraver is built for mobility. Handheld laser marking machine includes a 7-inch capacitive touchscreen controller running a linux-based ezcad system.",
     "specs": [
       "Truly portable & lightweight.13.5kg with handheld marking head.weighing only 13.5kg, portable",

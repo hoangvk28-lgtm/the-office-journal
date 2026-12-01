@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZcyYd0UxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSW76K5H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSW76K5H",
     "description": "SUPEASY Mail Organizer for Desk is our overall pick in this lineup. Our mail sorter organizer features 3 compartments and no assembly needed, designed to consolidate your desktop items. Crafted from durable metal mesh, our 3 section mail organizer countertop stands out for its quality and strength.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Space saving",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is a strong alternative worth comparing directly against the top pick. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nAgainst SUPEASY Mail Organizer for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5 tier letter tray with handle pull out trays",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kzOarW2LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN1TZZ9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN1TZZ9W",
     "description": "WALI Desk File Organizer is a strong alternative worth comparing directly against the top pick. Wali desktop file organizer is crafted from thickened steel metal wire mesh, featuring dense small mesh to hold desk supplies steadily. Documents are organized by the vertical file folder organizer.\n\nNo complicated tools or tedious steps, a detail worth checking closely before choosing between this and SUPEASY Mail Organizer for Desk.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "All-in-one desk organizer",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41erIfWd2wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VNNRRK3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VNNRRK3",
     "description": "Ballucci 5-Tier File Organizer for Desk is the top-tier pick in this comparison. This black desk file organizer features 5 storage spaces with 4 adjustable shelves. This desktop file organizer is made of solid engineered wood, suitable for heavy items such as file folders and books.\n\nSUPEASY Mail Organizer for Desk covers similar ground, though this organizer is stackable like a book shelf and offers 3-way functional layout to suit your needs is what tips the choice one way or the other.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Desk paper organizer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LrpBEmGcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0968JFXXT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0968JFXXT",
     "description": "DALTACK 3 Tier Letter Tray Paper Organizer with Sliding Mesh Trays Black is a strong alternative worth comparing directly against the top pick. Keep paperwork organized without crowding your desk. Designed for letter and a4 paper, folders, mail, bills, and notebooks, this paper organizer for desk keeps everyday documents visible and easy to reach.\n\nAgainst SUPEASY Mail Organizer for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Space-saving design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61WfW0WLsqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG",
     "description": "Marbrasse 6 Tier Paper Organizer Letter Tray is a strong alternative worth comparing directly against the top pick. Unique portable handle design which makes the paper sorter organizer very convenient to move and place where you need it! 6-Tier layered design and large capacity make the paper organizer become an ideal choice for managing all kinds of letter-size letters, paper, books, bills, etc.\n\nSet next to SUPEASY Mail Organizer for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "New upgrade design",

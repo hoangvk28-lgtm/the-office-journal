@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i4gkNC3XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTTTDJCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTTTDJCV",
     "description": "Brother QL-820NWBC Ultra Flexible Label Printer with Multiple Connectivity is our overall pick in this lineup. Ultra-fast, up to 110 standard address labels per minute with black text at 300 dpi.\n\nArkscan 2054A-LAN Ethernet Network Shipping Label Printer for Windows Mac lands in a similar spot overall, but the deciding factor between the two is print black/red labels using dk-2251.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Flexible connectivity - the ql-820nwbc network label printer features WiFi bluetooth wireless technology",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Gi1Wq6EHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QKS1CYL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QKS1CYL",
     "description": "Arkscan 2054A-LAN Ethernet Network Shipping Label Printer for Windows Mac is a strong alternative worth comparing directly against the top pick. A multi-functional printer to print shipping label, product label, barcode label, labels for other purpose.\n\nSet next to Brother QL-820NWBC Ultra Flexible Label Printer with Multiple Connectivity, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print shipping labels for amz seller merchant fulfillment",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cblf1KiXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01INVSS42?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01INVSS42",
     "description": "Brother PT-P950NW Industrial Network Label Printer is the priciest pick in this lineup. Brother labels are durable laminated labels up to 36mm wide. This wireless label printer has wired network and wi-fi to print labels from several devices at once, including tablets and smartphones.\n\nHeld up against Brother QL-820NWBC Ultra Flexible Label Printer with Multiple Connectivity, both cover the basics equally well, what actually separates them is thermal label printer with built-in auto cutter and easy peel function.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Durable identification",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WvnLOCzVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TMG88RP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TMG88RP",
     "description": "DYMO LabelWriter 550 Turbo Label Printer is the most affordable pick here that still clears the capability floor for this category. High-speed direct thermal printing delivers fast, professional-quality label printing without the need for ink or toner, reducing operational costs and maintenance requirements. Automatic label recognition instantly recognizes label size, type, and number of labels remaining, eliminating manual settings and reducing printing errors.\n\nAgainst Brother QL-820NWBC Ultra Flexible Label Printer with Multiple Connectivity, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-speed direct thermal printing delivers fast",

@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514rtUyQAtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1DPFZLZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1DPFZLZ",
     "description": "Samsung 27” Odyssey OLED G6 (G60SD) Series Gaming Monitor with QHD & QD-OLED is the strongest all-around choice here. Samsung qd-oled monitor delivers superior brightness and dynamic contrast, with an expansive spectrum of colors and nearly limitless shades for consistently brilliant imagery. 1 and displayport connections and a 360hz refresh rate in qhd resolution1.\n\nSet next to Alienware AW2725DF OLED Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning visuals and brighter highlights",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Y7My-qOaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZSGWLD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZSGWLD5",
     "description": "Alienware AW2725DF OLED Gaming Monitor is a strong alternative worth comparing directly against the top pick. Qd-oled technology enables stunningly rich color and clarity, while qhd resolution (2560x1440) provides high level of detail. 360Hz refresh rate translates to superb motion clarity, empowering players to see and react to in-game situations at high speed.\n\nSet next to Samsung 27” Odyssey OLED G6 (G60SD) Series Gaming Monitor with QHD & QD-OLED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Qd-oled technology enables stunningly rich color and clarity, while",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yrPnTyy9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT3DHSC7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT3DHSC7",
     "description": "GAMEPOWER Rapid 27 inch Gaming Monitor 360Hz 1ms is a strong alternative worth comparing directly against the top pick. 360Hz refresh rate and 1ms response time: enjoy smooth gameplay with a high refresh rate and near-instant response, well suited to fast paced gaming. 27 Inch 1080p resolution: delivers clear and detailed visuals for a sharp viewing experience.\n\nAgainst Samsung 27” Odyssey OLED G6 (G60SD) Series Gaming Monitor with QHD & QD-OLED, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "360Hz refresh rate and 1ms response time: enjoy smooth",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BinDzzsBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7NSZRJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7NSZRJW",
     "description": "5” 1440P QD-OLED Gaming Monitor (XG27ACDNG) -QHD (2560x1440) is the premium option here, positioned above the rest on price. 03 ms response time for immersive gaming. Highly efficient custom heatsink, advanced airflow design, and asus oled care+ functions to reduce the risk of burn-in.\n\nSamsung 27” Odyssey OLED G6 (G60SD) Series Gaming Monitor with QHD & QD-OLED is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive qhd qd-oled display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gTg0NhOcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTS1RQ6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTS1RQ6Y",
     "description": "Msi MPG 271QRX QD-OLED is a strong alternative worth comparing directly against the top pick. With stunning image quality and fast response time. 03ms gtg response time and 360hz refresh rate.\n\nSamsung 27” Odyssey OLED G6 (G60SD) Series Gaming Monitor with QHD & QD-OLED lands in a similar spot overall, but the deciding factor between the two is vesa displayhdr true black 400.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning image quality and fast response time",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kXjfHNTPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQWV6R1Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQWV6R1Y",
     "description": "AOC 27\" Gaming Monitor QHD 360Hz QD OLED NVIDIA G-SYNC Compatible Q27G40SDE is a strong alternative worth comparing directly against the top pick. 27\" Qhd display: immerse yourself in stunning visuals with a 27-inch qhd (2560x1440) resolution, delivering crisp detail and vibrant colors.\n\nSet next to Samsung 27” Odyssey OLED G6 (G60SD) Series Gaming Monitor with QHD & QD-OLED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27\" Qhd display",

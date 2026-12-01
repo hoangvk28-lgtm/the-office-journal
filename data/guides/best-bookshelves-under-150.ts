@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eyOpLwdKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMF9P3NQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMF9P3NQ",
     "description": "This bookshelf's stated 300 lb total weight capacity and 50 lb per-shelf rating are the highest in this comparison, built from New Zealand pine and premium MDF with an elegant drapery-inspired base that adds both stability and aesthetic appeal.\n\nIts arched top design and artistic base elevate the visual presence well beyond a purely functional industrial frame, fitting modern minimalist, French, Italian light luxury, or Nordic decor styles, and the modular assembly design with numbered parts saves setup time.\n\nBest for buyers who want the highest weight capacity in this comparison paired with an elegant, decor-elevating design.",
     "specs": [
       "9.5\"D x 31.5\"W x 76.4\"H, 6 tiers",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BEL3LNFPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083WDWHG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083WDWHG3",
     "description": "This ladder-style bookshelf's 90-degree right angle rear design lets it stand freely in the middle of a room or sit flush against a wall, genuine placement flexibility the straight-frame picks in this comparison don't offer in quite the same way.\n\nIts thick particle board combined with a sturdy metal frame supports up to 50 lbs per shelf, matching the TVU pick's per-shelf rating, and the vintage rustic brown finish with an old-time classic appearance suits a different aesthetic than the modern elegant TVU design.\n\nBest for buyers who want the flexibility to place the bookshelf freely in a room or flush against a wall, in a vintage rustic style.",
     "specs": [
       "23.6\"L x 15.7\"W x 56.5\"H, 5 tiers",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MmPs9YI1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRK5S8HP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRK5S8HP",
     "description": "This bookshelf's back panel design distinguishes it from a standard open bookcase, letting it stand freely away from a wall without worrying about items falling off the back, while the stable side steel tube frame and connecting fittings provide high structural stability.\n\nIts 4 adjustable foot pads accommodate uneven floors and protect flooring during movement, a detail worth noting for a tall, heavy unit, and the scratch-resistant, impact-resistant, waterproof shelf surface addresses everyday wear and tear directly.\n\nBest for buyers who want a back-panel design that stands freely away from a wall with high stability engineering.",
     "specs": [
       "23.62\"W x 11.81\"D x 70.94\"H, 6 tiers",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51iqhxKQjtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTMLWLNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTMLWLNL",
     "description": "7 inches, with transparent glass doors that display collectibles, art books, or framed photos while keeping dust completely out, backed by an 80 lb per-shelf load capacity.\n\nIts deep lower cabinet doubles as a cozy reading nook with a cushion added, a unique feature none of the other picks in this comparison offer, and the modern fluted vertical stripe design sets it apart from the plain industrial or vintage aesthetics elsewhere.\n\nBest for buyers who want genuine glass-door display protection plus a uniquely dual-purpose reading nook cabinet.",
     "specs": [
       "30.71\"W x 19.68\"D x 78.74\"H, 5 tiers with glass doors",

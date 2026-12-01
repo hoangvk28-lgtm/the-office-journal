@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31w0r8nZZVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HL1BG4X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HL1BG4X",
     "description": "4oz weight, aimed at ThinkPad business laptop buyers.\n\nThe listing itself is sparse on performance details beyond basic networking device classification, a real limitation for buyers wanting explicit speed and compatibility documentation before purchase.",
     "specs": [
       "ThinkPad-branded USB-C Ethernet adapter",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FgUQJlGsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GVZH5VG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GVZH5VG",
     "description": "A Lenovo-branded USB-C to Ethernet adapter with minimal published listing detail beyond the brand and basic product classification.\n\nAs with several OEM accessory listings in this cluster, buyers should verify exact speed and host compatibility directly with Lenovo's support documentation before purchasing, since the retail listing itself is thin on specifics.",
     "specs": [
       "Lenovo-branded USB-C Ethernet adapter",

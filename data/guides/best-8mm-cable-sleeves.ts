@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bo6gdzutL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8Q6XDXD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8Q6XDXD",
     "description": "25ft PET Expandable Braided Cable Sleeve 1/3inch(8mm) Pet Braided Cable Sleeve is the strongest all-around choice here. The pet braided sleeve mesh is made of pet material, which is easy to bend and can be loosened or tightened, with good elasticity and wear resist. The pet braided sleeve has good stretchability, elasticity, and is easy to bend.\n\nThe gap between this and uxcell Flexible Spiral Cable Wrap Wire Cord Wraps Management Sleeve 8mm x 10mm isn't in the essentials, it shows up in you will receive a 25ft long size 1/3 inch \"(8mm) pet expandable braided cable sleeve.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Pet material",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GTVerD-uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Z2VBSJ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Z2VBSJ2",
     "description": "Uxcell Flexible Spiral Cable Wrap Wire Cord Wraps Management Sleeve 8mm x 10mm is the priciest pick in this lineup. The production material is pe new material, thickened material, wear-resistant, corrosion-resistant, good smooth, and gloss.\n\nHeld up against 25ft PET Expandable Braided Cable Sleeve 1/3inch(8mm) Pet Braided Cable Sleeve, both cover the basics equally well, what actually separates them is for split, organize and protect cables.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "8Mm x 10mm / 0.31 inch x 0.39 inch (id x od).length: 3 meters",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FVZLCQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FVZLCQY",
     "description": "Alex Tech 10ft - 3/8 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the best-value option in this roundup, priced lowest without a real capability gap. Our cord protector keeps cat from chewing cables.\n\nSet next to 25ft PET Expandable Braided Cable Sleeve 1/3inch(8mm) Pet Braided Cable Sleeve, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "3/8\"",

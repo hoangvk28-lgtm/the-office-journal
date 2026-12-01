@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "Wave Keys is the closest thing in this list to a purpose-built ergonomic keyboard rather than a standard board wearing the label. Its curved key deck and attached rocking palm rest reduce wrist bend compared to a flat keyboard, even though it is a wave curve rather than a true split that separates into two halves.\n\nErgonomic curved design, not just labeled that way. On price, it comes in below Logitech Ergo K860 Wireless Ergonomic Split Keyboard with Wrist Rest, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No bundled mouse in this specific listing.",
     "specs": [
       "Wave-curved key deck, single-piece frame",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "The Ergo K860 uses a separated key layout split into two angled halves, not a single curved wave surface, and it is the only pick in this list built around a true split rather than a curve marketed as one. A dense memory foam palm rest runs the full width of the board.\n\nOn the other side, Wider overall footprint than a wave keyboard.",
     "specs": [
       "True split key layout, not a wave curve",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "The PERIBOARD-512B pairs a split key section with a wired USB connection, the cheapest way in this list to get a real split layout rather than a curved single-piece frame. Its firmer molded plastic wrist rest trades softness for a surface that resists flattening over years of use.\n\nOn the other side, Shortcut row is Windows-specific.",
     "specs": [
       "Genuine split key layout",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41UwyzL63IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLBD36HL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLBD36HL",
     "description": "This set is a matched keyboard and mouse pairing sold together, unlike most of the standalone ergonomic keyboards above. The keyboard has a mildly curved key layout marketed as ergonomic, though it is a much gentler curve than the Wave Keys or true split picks, and the included mouse is a standard sculpted shape rather than anything vertical.\n\nThe real tradeoff against that pick: Curve is much milder than a true wave or split keyboard.\n\nOn the other side, Build quality expectations should match the price.",
     "specs": [
       "Mildly curved full-size key layout",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41F9wsyh5rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDT75R2R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDT75R2R",
     "description": "This is functionally the same tier of product as the previous pick: a matched wireless keyboard and mouse set with a mildly curved keyboard shape and a standard sculpted mouse, sold here in an Avocado Green finish for buyers who want a colorway beyond black or graphite.\n\nOn the other side, Same modest ergonomic benefit as the black budget option.",
     "specs": [
       "Mildly curved full-size key layout",
@@ -366,7 +366,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/318zs7Y1XML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00QXT5T3U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00QXT5T3U",
     "description": "The MK345 is a standard flat keyboard and mouse combo, not an ergonomic one, and it is included here specifically as a comparison point rather than a recommended ergonomic pick. There is no curve to the key deck and no sculpted shaping to the mouse beyond a basic contour.\n\nOn the other side, Mouse has no real ergonomic shaping.",
     "specs": [
       "Flat, standard key layout",
@@ -397,7 +397,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31proj8-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBPNWCVS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBPNWCVS",
     "description": "Like the MK345, the MK540 is a standard flat combo, not an ergonomic one, despite frequently surfacing in searches for ergonomic keyboard and mouse sets. It adds a spill-resistant design and a slightly more refined mouse shape than the MK345, along with a longer claimed battery life.\n\nThe real tradeoff against that pick: Not ergonomic, priced similarly to a curved keyboard.\n\nOn the other side, Mouse has no real ergonomic shaping.",
     "specs": [
       "Flat, standard key layout",
@@ -428,7 +428,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41N1LPbRaCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079JLY5M5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079JLY5M5",
     "description": "The MK270 is the cheapest pick in this entire list and, like the MK345 and MK540, is a standard flat combo with no ergonomic shaping to either the keyboard or mouse. It is a reasonable no-frills pick if all you need is a working wireless keyboard and mouse for basic tasks.\n\nOn the other side, No wrist relief benefit whatsoever.",
     "specs": [
       "Flat, standard key layout",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418htbyGRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM",
     "description": "ATOMSTACK P1 5W Laser Engraver Dual is the pick that surprised us most in this lineup. 2w infrared laser, laser engraver machine is the world's first entry-level class 1 safety laser engraving machine.\n\n110x110mm area and max processing height 50mm. Supported materials include wood, bamboo, paper, leather, cardboard, cork, rock, felt, fabric, mdf, coated metal, some dark opaque acrylic, etc. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Safe and easy for beginners, fda/class 1 laser safety: atomstack p1",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51O05TmfaRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRSYH6F6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRSYH6F6",
     "description": "2W IR & 12W Diode Dual Laser Engraver earns its spot here for one clear reason: Complies with strict fda/class 1 laser safety standards. 2w infrared laser for marking metal, glass, and plastic, covering 90% of daily crafting materials.\n\nOn top of that, No complicated assembly required-unbox and use in 5 minutes. Powered by a 32-bit high-speed motherboard, it achieves 10000mm/min engraving speed. A strong contender once you look past the headline spec.",
     "specs": [
       "Complies with strict fda/class 1 laser safety standards",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OfOUHtYqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZZ42CBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZZ42CBD",
     "description": "2W IR Dual Laser Engraver Machine made this list. Equipped with quick-release module design to easily upgrade your sculpfun icube ultra laser engraver machine. 01mm positioning accuracy, the sculpfun icube ultra laser engraver comes with a rigid frame and ultra-fine laser spot.\n\nIt doesn't stop there either. Featured with intelligent auto focus, the sculpfun icube ultra laser cutter and engraver machine auto-adjusts laser height for various materials, no manual calibration required. No installation require and comes with detailed manuals, tutorial videos, and recommended engraving settings for common materials. That combination alone makes it worth a second look.",
     "specs": [
       "Quick-release module design to easily upgrade your sculpfun icube ultra laser",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UPOB6X8+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFB8C7J5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFB8C7J5",
     "description": "Dig into the spec sheet and LaserPecker LP4 Dual Laser Engraver holds up. Engrave virtually anything you can imagine thanks to seamless switching between laser sources.\n\nIt doesn't stop there either. Powered by high-speed galvanometer scanning, laserpecker reaches engraving speeds of up to 2000 mm/s. Switching between laser sources has never been easier. That combination alone makes it worth a second look.",
     "specs": [
       "Laserpecker delivers groundbreaking engraving precision at an 8k resolution, achieving",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Ugs5pP3fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2VZ1Z94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2VZ1Z94",
     "description": "ACMER Laser Engraving Machine doesn't just check boxes. The laser engraver machine delivers a robust 10w(10000mw) and 2w (2000mw) dual laser output, allowing you to easily switch between infrared and diode lasers. 08mm compressed spot technology, this laser engraving machine ensures high-speed precision.\n\nOn top of that, Sgs class 1, the laser cutter is equipped with automatic fire detection, over-temperature protection, and a closed-box design that reduces 90% of smoke and sound. Crafted with industrial-grade aluminum and linear guides, this laser engraver offers exceptional stability and long-lasting durability. A strong contender once you look past the headline spec.",
     "specs": [
       "Laser engraver machine delivers a robust 10w(10000mw) and 2w (2000mw) dual",

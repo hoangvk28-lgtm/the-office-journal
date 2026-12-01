@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+E8F6Ed6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DV85M6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DV85M6Y",
     "description": "Logitech Studio Series Desk Mat Large 28x12 Inches is the strongest all-around choice here. Add color, style and comfort into your workspace and keep your desk protected with the Logitech studio series soft cloth desk mat in lavender, dark rose, or mid gray. This extra-large desk protector mat features a spill-repellent surface to withstand accidental mishaps, so liquids can easily be wiped away with a damp cloth.\n\nLogitech G840 XL Cloth Gaming Mouse Pad (900x400x3) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Elevate your desktop",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11Ywq-hqMvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHMN52LY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHMN52LY",
     "description": "Logitech G840 XL Cloth Gaming Mouse Pad (900x400x3) is the top-tier pick in this comparison. Extra large gaming mouse pad surface gives the right amount of resistance to the mouse feet when starting or stopping a rapid or sudden movement common to low dpi gaming. Provides optimal imagery for the sensor to translate mouse movement into cursor movement in high speed gaming.\n\nThe gap between this and Logitech Studio Series Desk Mat Large 28x12 Inches isn't in the essentials, it shows up in for all those wrist movements going back and forth across the edge of the gaming mouse pad.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Extra large mouse pad â",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319GzM0EaHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DV56338?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DV56338",
     "description": "Logitech Studio Series Small Mouse Pad is the most affordable pick here that still clears the capability floor for this category. The studio series mouse pad features a smooth, comfortable cloth surface with a fine weave for effortless, silent gliding on any surface whether in the office or at home. The desk pad's coated surface lets you easily wipe away any accidental mishaps; wipe liquids clean with a damp cloth.\n\nSet next to Logitech Studio Series Desk Mat Large 28x12 Inches, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Move and glide effortlessly",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21D+iCEP3RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHMLWH3Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHMLWH3Z",
     "description": "Logitech G240 Cloth Gaming Mouse Pad (340x280x1) is a strong alternative worth comparing directly against the top pick. Gaming mousepad with cloth surface gives the right amount of resistance to the mouse feet when starting or stopping a rapid or sudden movement common to low dpi gaming. A surface texture close to the optimal testing environment gives PC gamers access to the fullest Logitech g mouse sensor accuracy and precision.\n\nAgainst Logitech Studio Series Desk Mat Large 28x12 Inches, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Moderate surface friction",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11n1OjG-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHMK6B2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHMK6B2X",
     "description": "Logitech G440 Hard Gaming Mouse Pad (340x280x5) is a strong alternative worth comparing directly against the top pick. The hard surface of the mousepad gives the right amount of resistance to the mouse feet for sudden starts, stops, and rapid movement in low-dpi gaming and improved cursor control. Keeps the hard gaming mouse pad in place during intense gaming action.\n\nLogitech Studio Series Desk Mat Large 28x12 Inches covers similar ground, though gaming mousepad made to last with a hard tracking surface and strong polymer core is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Low surface friction",

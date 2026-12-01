@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413aK8nsTNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDBR17LL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDBR17LL",
     "description": "This is the only pick in this comparison with genuine WWVB atomic time syncing across 7 time zones, automatically correcting itself overnight and adjusting for daylight saving time without any manual intervention, a real accuracy upgrade over manually-set clocks.\n\nIts large 6 inch color VA display shows time, date, day, indoor temperature, humidity, and moon phases all at once, and 2 USB charging ports let you charge devices overnight, while a low-battery warning specifically alerts you before your backup batteries fail.\n\nBest for buyers who want genuine atomic time accuracy plus comprehensive indoor climate and moon phase information in one display.",
     "specs": [
       "6\" color VA display, WWVB atomic sync, 7 time zones",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zGtS5EIxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2SF7BMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2SF7BMW",
     "description": "This is the only pick in this comparison with genuine analog design and real wood construction, delivering a silent, non-ticking movement that runs without the audible mechanical sound some analog clocks produce, ideal for a quiet work or sleep environment.\n\nIts 8 inch large screen with black bold numbers on a light-colored dial stays easy to read from a distance, and the single-AA-battery power source means minimal ongoing maintenance compared to the multi-battery digital picks in this comparison.\n\nBest for buyers who want a quiet analog wood clock rather than a digital display.",
     "specs": [
       "8\" analog dial, real wood construction",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F9-HWcDgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKG7ZWM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKG7ZWM1",
     "description": "This is the only pick in this comparison specifically designed for always-visible display in rooms without convenient outlets, running on 4 AA batteries with an energy-saving circuit that keeps the display continuously lit rather than requiring a button press to check the time.\n\nIts ambient light sensor with 3 brightness levels automatically keeps the screen comfortable as lighting changes, and high-contrast digits stay clearly readable from up to 5 meters in daylight, useful for a larger room or shared space.\n\nBest for buyers in rooms without convenient outlets who want an always-visible, energy-efficient battery display.",
     "specs": [
       "2.32\" x 4.88\" x 1.22\", always-on LED display",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319M-pNc3NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPYZ68GK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPYZ68GK",
     "description": "8 inch big bold numbers, a hybrid approach between the fully analog Maxspace pick and the fully plastic digital picks in cheaper tiers.\n\nIts 6 dimmable brightness levels and 5 adjustable alarm volumes up to 105dB match the customization range of pricier picks, and one-click DST and 12/24-hour format switching keep daily operation simple despite the added features.\n\nBest for buyers who want wood aesthetics combined with full digital clock functionality at the lowest price in this comparison.",
     "specs": [
       "Wooden casing, 1.8\" digital LED numbers",

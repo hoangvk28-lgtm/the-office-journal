@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519UVM73B6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY",
     "description": ", Use this desk file organizer to keep letter-size paper, file folders, documents, mail, bills, forms, and notebooks neatly separated for quick access during daily work or study.\n\nAgainst Stock Your Home Medium Disposable Brown Kraft Paper Food Trays, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "5-Tier paper organizer with handle",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xiXli2LoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T1NP52W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T1NP52W",
     "description": "Stock Your Home Medium Disposable Brown Kraft Paper Food Trays is a strong alternative worth comparing directly against the top pick. Our food grade boats are a great alternative to paper plates. We've upgraded our heavy duty paper food trays with a pe coating to combat greasy foods, and extra height so you can pile on the toppings.\n\nThe gap between this and Supeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders isn't in the essentials, it shows up in effortlessly reheat dishes in the microwave.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Natural kraft paper",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is a strong alternative worth comparing directly against the top pick. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nSet next to Supeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "5 tier letter tray with handle pull out trays",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nzQgT-gJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB5V8PQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB5V8PQ6",
     "description": "DAOUTIME 3-Tier Paper Letter Tray is the premium option here, positioned above the rest on price. This letter tray organizer is suitable for children's homework, school supplies, and books. Great for organizing printer paper.\n\nSet next to Supeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Business office desk organizer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fxHlhhtSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4",
     "description": "FANXIYQ 4-Tier Acrylic Paper Tray Organizer is a strong alternative worth comparing directly against the top pick. 4 Spacious tiers let users organize homework, lesson plans, art supplies, office documents, and stationary. Made from 5mm industrial-grade acrylic, these trays resist warping and support heavy stacks of textbooks, documents, and craft materials.\n\nSupeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders covers similar ground, though simply stack the trays and start organizing instantly is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "4 Spacious tiers let users organize homework",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51HpFp+G63L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01K07MXYS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01K07MXYS",
     "description": "Simple Houseware 3 Tier Paper Organizer is a strong alternative worth comparing directly against the top pick. Sturdy steel construction - built with a durable steel frame for superior strength and long-lasting use. Sliding trays for easy access - smooth-gliding trays let you effortlessly reach your items.\n\nSupeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders lands in a similar spot overall, but the deciding factor between the two is stackable design - double or triple your storage by stacking multiple units.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Sturdy steel construction - built with a durable steel frame for superior strength and long-lasting use",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QRGCH8aDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DP8AFOO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DP8AFOO",
     "description": "BOX USA (1 Pack) Heavy-Duty Carton Sealing Tape Dispenser is the top pick in this comparison.\n\nAdjustable tension control, which is the main thing that distinguishes this pick from by Excell Triple Premium Extra Wide Metal Multi-Roll Desktop Tape Dispenser.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Heat treated cutting blades",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sx6RrRzyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP9RZPKY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP9RZPKY",
     "description": "By Excell Triple Premium Extra Wide Metal Multi-Roll Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. High-quality multi-track tape dispenser with extra wide, anti-rust blade to reduce working time from aligning the tape end with cutting edge. Steel desktop tape dispenser that comes with suction cup feet to secure the dispenser to a work surface for a no slipping guaranteed stability.\n\nBOX USA (1 Pack) Heavy-Duty Carton Sealing Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "High-quality multi-track tape dispenser with extra wide",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G2Sy5BSxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4L4TBL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4L4TBL3",
     "description": "4 Mil x 55 Yards Heavy Duty Packaging is a strong alternative worth comparing directly against the top pick. The dimension of this packing tape measures at 3 inch width x 55 yards length. Clear packaging tape refill rolls with strong 3 inch metal dispenser, can help us work better and more convenient.\n\nBOX USA (1 Pack) Heavy-Duty Carton Sealing Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Wide roll",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aAnOXGSjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BVYXQWC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BVYXQWC",
     "description": "Pen- Packing Tape Dispenser Gun is a strong alternative worth comparing directly against the top pick. Tape gun fits 3-inch wide tape for heavy duty packaging and shipping, industrial, or commercial use, or using for light jobs at the office, or home. Easy and safe loading packing tape dispenser, and smooth unrolling design.\n\nWeighing this against BOX USA (1 Pack) Heavy-Duty Carton Sealing Tape Dispenser, with comfortable handle to prevent hand and arm fatigue ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Tape gun fits 3-inch wide tape for heavy duty packaging and shipping",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41of6SySqDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077GCV6PH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077GCV6PH",
     "description": "Tape King Packing Tape Dispenser Gun is a strong alternative worth comparing directly against the top pick. From sealing cartons to organizing supplies, this packaging tape with dispenser for packing boxes provides a reliable tool for home, office, shipping supplies and warehouse packaging tasks. This gun tape dispensers with adjustable brake for controlled tension is built for multiple packaging needs, keeping your tape aligned and ready for consistent application on boxes and cartons.\n\nBOX USA (1 Pack) Heavy-Duty Carton Sealing Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Versatile packing support",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Xz3RyWehL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08636BKNH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08636BKNH",
     "description": "Box USA Tape Logic 4 Inch Heavy-Duty Packing Tape Dispenser Gun is the premium option here, positioned above the rest on price. Clear tape used for sealing cartons in moving, shipping, and storage applications; compatible with standard handheld tape dispensers. For use on small, medium, and large cartons; tear-resistant film designed for carton sealing for e-commerce fulfillment and transit.\n\nAgainst BOX USA (1 Pack) Heavy-Duty Carton Sealing Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Packing tape refills for shipping and storage",

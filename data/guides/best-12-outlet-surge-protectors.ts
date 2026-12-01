@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 2,666 Amazon ratings",
     "reviews": "2,666 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eRaMa6u1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F",
     "description": "The highest joule rating in this guide at 4800, real headroom for the largest number of devices sharing one budget at this outlet tier. \\n\\nConsolidating an entire home theater or office onto this single unit means it becomes a single point of failure, weigh convenience against risk concentration before combining everything onto one strip.\n\nOn the other side, Single point of failure if consolidating an entire setup.",
     "specs": [
       "12 outlets, 4800 joules",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "\\n\\nCalculate combined wattage against a standard 15A circuit before filling all 12 outlets, this tier is most likely to tempt circuit-overloading combinations.\n\nSet against the Surge Protector Power Strip 4800J, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Single point of failure if consolidating an entire setup.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,281 Amazon ratings",
     "reviews": "3,281 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415tn9cXV7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH",
     "description": "UL listed with 3,780 joules from an established brand, real confidence given this outlet tier concentrates the most devices onto one unit. \\n\\nEstablished brand build quality matters more here since a single-point-of-failure risk is highest at this outlet count, prioritize verified reliability.\n\nRelative to the Power Strip, this pick leans toward a different priority, whether that's a lower price, more outlets, or a form factor suited to a different install situation.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "12 outlets, 3780 joules",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 535 Amazon ratings",
     "reviews": "535 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3148JhvbR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP",
     "description": "4000 joules and 12 outlets, real capacity for a demanding gaming room or office setup. \\n\\nSame risk-concentration consideration applies at this outlet count, weigh the convenience of one high-capacity unit against having your entire setup dependent on it.\n\nCompared with the Belkin 12 above, this pick trades some of that pick's proven track record for a different balance of price and joule rating, worth weighing against your own equipment.",
     "specs": [
       "12 outlets, 4000 joules",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 12,520 Amazon ratings",
     "reviews": "12,520 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41vcM-QMtVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z2ZKVXX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z2ZKVXX",
     "description": "Technically 22 outlets rather than 12, included here as an alternative if you need even more capacity than the standard 12-outlet tier. \\n\\nThe usable-outlet-spacing gap is most consequential at this even-higher density, verify real usable spacing against your actual adapters before assuming all 22 are practical.\n\nSet against the Amazon Basics 12, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Lower joule rating than the top picks.",
     "specs": [
       "22 AC outlets, 6 USB ports",

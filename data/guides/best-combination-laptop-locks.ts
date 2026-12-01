@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1447",
     "imageUrl": "https://m.media-amazon.com/images/I/41uKp7JP60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W",
     "description": "A resettable 4-wheel dial gives 10,000 possible codes with a push-button one-handed attach, built for the Standard T-Bar slot on HP, Lenovo, Acer, and Asus laptops. The listing is explicit that it won't fit Dell or Alienware laptops, which use a different slot standard entirely.\n\nOn price, it's actually priced above Kensington N17 Dell Laptop Combination Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Standard slot only.",
     "specs": [
       "Resettable 4-wheel dial, 10,000 combinations",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "777",
     "imageUrl": "https://m.media-amazon.com/images/I/318e9NPLaXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8",
     "description": "The Wedge-slot counterpart to the Standard-slot dial lock above, purpose-built for 2016-and-newer Dell and Alienware laptops. The same resettable 4-wheel, 10,000-combination mechanism applies, with the wedge head engaging under tension for what Kensington documents as a stronger connection than a straight-slot design.\n\nOn the other side, No keyed version in this comparison for Wedge-slot devices.",
     "specs": [
       "Resettable 4-wheel dial, 10,000 combinations",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/41gr1hkG9IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRTMT316?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRTMT316",
     "description": "One lock body covering Standard, Nano, and N17 Wedge slots with a full 360-degree rotatable head, letting the same resettable 4-digit dial work across whichever laptop you own without buying a separate lock per slot type. This solves the compatibility question entirely rather than the combination-quality question.\n\nOn the other side, Minimal review history at time of research.",
     "specs": [
       "Interchangeable Standard, Nano, and N17 Wedge tips",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "273",
     "imageUrl": "https://m.media-amazon.com/images/I/31aTmwV+A2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK",
     "description": "Built for Kensington's Nano slot on select thin HP, Lenovo, and Asus models, with a slim head sized so the laptop lies flat once locked. Kensington's Register and Retrieve program lets you look up a forgotten combination online, a genuine recovery path that not every lock in this comparison offers.\n\nThe real tradeoff against that pick: Nano slot only, a narrow compatibility pool.\n\nOn the other side, Priced above the equivalent Standard-slot combination lock.",
     "specs": [
       "Nano slot only, select HP/Lenovo/Asus models",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "56",
     "imageUrl": "https://m.media-amazon.com/images/I/21wh6b9wJwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L",
     "description": "A 5-foot anti-shearing cable with a 360-degree head pivot and one-handed slider attachment, at the lowest price of any Standard-slot combination lock in this comparison. The resettable 4-wheel mechanism works the same way as the pricier Standard-slot picks, just paired with a shorter cable and a lower-cost build.",
     "specs": [
       "Resettable 4-wheel dial, 10,000 combinations",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "164",
     "imageUrl": "https://m.media-amazon.com/images/I/31gawjeeBDS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW",
     "description": "The original 3-in-1 universal combination lock, covering Standard, Nano, and Wedge slots with tethered spare tips so unused heads don't get lost in a bag. 0 above, this carries a meaningfully longer track record at a lower price.\n\n0 version with the same slot coverage. On the other side, Doesn't help slotless laptops like most MacBook Air models.",
     "specs": [
       "Interchangeable Standard, Nano, and Wedge tips, tethered",
@@ -355,7 +355,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/31LttUDlWsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG37WWDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG37WWDC",
     "description": "The only combination lock in this comparison built for a slotless laptop, a corner-mounted adapter validated for M2 through M5 13-inch MacBook Air generations, described by Compulocks as the smallest MacBook lock-slot adapter available. Once installed, it accepts a Standard T-Bar cable lock, and this specific listing pairs it with combination-style access.\n\nThe real tradeoff against that pick: Highest price in this comparison by a wide margin.\n\nOn the other side, Limited review history at time of research.",
     "specs": [
       "Corner-mount adapter validated for M2-M5 13-inch MacBook Air",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "33",
     "imageUrl": "https://m.media-amazon.com/images/I/31a18CQh4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P",
     "description": "7-meter cable so there's nothing else to buy. The audio-port method works across Surface, Dell, Lenovo, and other laptops with that port.\n\nOn the other side, Not validated to a specific chassis generation like the MacBook Air adapter.",
     "specs": [
       "Audio-port anchor with included 1.7m cable",

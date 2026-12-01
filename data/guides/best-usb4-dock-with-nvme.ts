@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Pkc+S9DWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7VZKXPZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7VZKXPZ",
     "description": "2 NVMe enclosure supports up to 8TB of PCIe 4x4 storage working at up to 6000MB/s, a fast interface speed that lets you work directly from the dock without needing a separate external drive. Its adaptive cooling system and vented aluminum design specifically maintain performance during long renders, backups, or gaming marathons while operating at a stated 20-40 DB(A) fan noise level.\n\nCompared to the other picks in this comparison, this one's single Thunderbolt 5 connection also powers multi-display output up to triple 8K 60Hz on Windows, combining storage and display expansion in one elegant aluminum cube. Its 140W host charging and 2-year limited warranty round out a premium, all-in-one desk solution.\n\nBest for buyers who want the fastest NVMe enclosure speed combined with high-end multi-display support in one unit.",
     "specs": [
       "Up to 8TB M.2 NVMe PCIe 4x4, up to 6000MB/s",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sklMhdnqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62RQ2QM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62RQ2QM",
     "description": "2 NVMe slot with essential connectivity including 4K@60Hz HDMI, Gigabit Ethernet, and an SD/TF card reader, all at a fraction of the Satechi CubeDock's price. Its listing specifically confirms plug-and-play compatibility across MacBook, Windows laptops, Mac Mini M6/M4, iPad Pro, Steam Deck, and ROG Ally.\n\nCompared to the Satechi pick above, this one trades the highest-end multi-display and enclosure speed for genuine value and broad device compatibility, appealing to buyers who want NVMe expansion without paying a premium price. Its 100W PD charging keeps your laptop powered while the dock handles storage and peripheral connectivity.\n\nBest for buyers who want NVMe storage expansion with broad device compatibility at a low price.",
     "specs": [
       "Built-in M.2 NVMe slot, 10-in-1 port design",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SbsZbcaAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2659QTR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2659QTR",
     "description": "6cm, creating more ventilation space for cooling while also leaving a small hole to access the power button without lifting the Mac mini every time. 2 NVMe enclosure supports up to 8TB at 40Gbps speed specifically via the Mac mini's Thunderbolt 5 port, while remaining compatible with Thunderbolt 4 and USB4 ports.\n\nCompared to the more universal UGREEN pick above, this one's listing is specifically explicit that it is only compatible with the 2024 Mac mini M4 and M4 Pro chips and does not support older Mac mini models, a narrower but more purpose-built compatibility scope. 5mm audio jack round out basic peripheral connectivity.\n\nBest for buyers who specifically own a 2024 Mac mini M4 or M4 Pro and want a purpose-built storage and cooling stand.",
     "specs": [
       "Up to 8TB M.2 NVMe at 40Gbps",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rd9nil+3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX1KF8CF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX1KF8CF",
     "description": "This hub's premium aluminum alloy construction is specifically designed to dissipate heat without needing a cooling fan, keeping the compact 6-in-1 design slim, lightweight, and portable for use on the go. 1 Gen2 interface delivering up to 1000MB/s, transferring a 1GB file in about 1 second according to the listing.\n\nCompared to the other three picks in this comparison, this one is the lowest price by a significant margin while still combining 4K@60Hz HDMI, 100W PD charging, and dual 10Gbps USB ports alongside the NVMe enclosure. Its broad compatibility spans MacBook, various Type-C laptops, and several Samsung and Huawei phone models with video-output-capable USB-C ports.\n\nBest for buyers who want basic NVMe storage expansion and display output at the lowest possible price.",
     "specs": [
       "M.2 NVMe enclosure, up to 1000MB/s via USB 3.1 Gen2",

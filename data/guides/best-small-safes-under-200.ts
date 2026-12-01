@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515UO5Qe-DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL1SF4GH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL1SF4GH",
     "description": "[𝟑𝟓-𝐌𝐢𝐧 𝟏𝟕𝟎𝟎°𝐅] Fireproof Safe for Home is the top pick in this comparison. Designed to protect what matters most. At 22 pounds, this small fireproof safe is significantly heavier than many similar-size safes on the market that weigh only around 12 lbs.\n\n4 Cub Large Safes for Home Use, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: fire roof safes for home use is built with a 3-layer fireproof design, including a special fire-resistant insulation layer and gypsum board base that helps absorb heat and slow fire penetration.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Designed to protect what matters most",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v+2qgCkGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1LWZ1X6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1LWZ1X6",
     "description": "4 Cub Large Safes for Home Use is a strong alternative worth comparing directly against the top pick. Tired of worrying about your valuables? The security safe is made of solid steel, features round 20mm locking bolts, a 53mm reinforced, pry-resistant embedded door, and internal concealed hinges provide physical protection against forced entry.\n\nAgainst [𝟑𝟓-𝐌𝐢𝐧 𝟏𝟕𝟎𝟎°𝐅] Fireproof Safe for Home, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: our safe equipped with three ways of unlocking.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Tired of worrying about your valuables",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M-djRVFPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGSJQCXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGSJQCXG",
     "description": "54\" Tall Large Fire proof Safe Box with Fireproof Waterproof Bag is a strong alternative worth comparing directly against the top pick. This office safe is designed with a combination lock keypad and spare key, which is more flexible and convenient to use. This wall-mounted lockbox safe features pre-drilled holes at the bottom, which makes it easy to install.\n\nSet it next to [𝟑𝟓-𝐌𝐢𝐧 𝟏𝟕𝟎𝟎°𝐅] Fireproof Safe for Home and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: the LED light in the closet safe ensures immediate visibility upon unlocking with a passcode, allowing you to quickly locate your belongings without searching in the dark, thus saving time and reducing frustration.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This office safe is designed with a combination lock keypad and",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qyr9zOddL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTL48PX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTL48PX9",
     "description": "2 Cub Large Fireproof Safes for Home Use is a strong alternative worth comparing directly against the top pick. Our large-capacity digital safe is engineered to be the reliable, silent guardian of your home, office, or dorm room. The security safe is made of solid steel, features 4 round 20mm locking bolts, a 67mm reinforced, pry-resistant embedded door, and internal concealed hinges provide physical protection against forced entry.\n\nAgainst [𝟑𝟓-𝐌𝐢𝐧 𝟏𝟕𝟎𝟎°𝐅] Fireproof Safe for Home, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: our safe equipped with three ways of unlocking.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Our large-capacity digital safe is engineered to be the reliable",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oIWzJJM3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTLBDRHK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTLBDRHK",
     "description": "1 Cuft Large Home Safes Water and Fireproof with Digital Keypad & Key Lock is a strong alternative worth comparing directly against the top pick. It was double boxed with plenty of padding surrounding the safe for enhanced durability during transportation. 2\"d, this safe offers ample storage space for cash, jewelry, passports, tablets, and important documents while still fitting discreetly in most home and office.\n\nAgainst [𝟑𝟓-𝐌𝐢𝐧 𝟏𝟕𝟎𝟎°𝐅] Fireproof Safe for Home, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: the safe features both a digital keypad and emergency key access for maximum reliability.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "It was double boxed with plenty of padding surrounding the safe",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ato9cq+CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXBYLCTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXBYLCTT",
     "description": "56\"H Steel Safe Box is the priciest pick in this lineup. The security safe is made of sturdy cold-rolled steel, which has good rust resistance and high temperature resistance, making it strong and durable.\n\nCompared with [𝟑𝟓-𝐌𝐢𝐧 𝟏𝟕𝟎𝟎°𝐅] Fireproof Safe for Home, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: this anti-theft safe is equipped with an intelligent alarm system to prevent unauthorised access.\n\nThis fits best if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This safe box has a large enough storage space",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rUFoq2saL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZNSPVYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZNSPVYH",
     "description": "3 Cuft Large Home Safes Water and Fireproof is a strong alternative worth comparing directly against the top pick. Our large home safe has a large capacity. Our personal home safe features 3 round live-locking bolts, seamless forming construction, and pry-resistant concealed hinges, provides long-lasting and reliable protection against forced entry.\n\n①enter your own code on the digital keypad for daily use and don’t have to worry about hiding & keeping track of a key..\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Our large home safe has a large capacity",

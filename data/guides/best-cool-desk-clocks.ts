@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41k3GTPieAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y",
     "description": "Watching a physical number card flip down on the minute is a satisfying, novel thing to see happen on a desk, and this clock's internal gear mechanism delivers that reliably. It's the kind of desk object that draws a comment from someone seeing it for the first time.\n\nOn price, it comes in below Luxurious Marble Desk Clock on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Auto internal gear flip mechanism",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41i8q0Okr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC",
     "description": "Genuine hand-carved marble has a weight and material presence that stands out purely because so few desk objects use real stone. It's cool in a quieter way than a flip clock, the interest comes from touching and seeing the material rather than watching it move.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Hand carved marble construction",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KphJ99WZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH",
     "description": "Crystal catches and refracts light in a way plastic or wood simply can't, giving this compact clock a different visual quality depending on where it sits relative to a window or desk lamp. The optional custom engraving adds a personal layer of interest too.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Crystal material",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41yZW1xjgmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4",
     "description": "This flip clock delivers the same cool flip-card visual as the top pick but with a silent electronic movement, meaning you get the moving-parts novelty without the audible click. The walnut wood base adds a furniture-grade look that elevates it beyond a purely novelty gadget.\n\nThe real tradeoff against that pick: Higher price than the top flip clock pick.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Walnut wood base",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/11bo03J0rOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00EZANSR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00EZANSR8",
     "description": "A rich black marble mantel clock in a round silhouette, this piece delivers real material interest at a more accessible price than the hand-carved marble pick above. Its round shape stands out against the rectangular and flat pieces common elsewhere.\n\nOn the other side, Static object, no moving-part novelty. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Round black marble construction",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41T58utJi8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZXMMVDP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZXMMVDP",
     "description": "Uxcell Insulation Cable Protector is our overall pick in this lineup. 35mm; working temp range:, 30°c~+600°c; working voltage: 500v~800v; flame resistance: vw-1. This heat sleeve fiberglass are for high temperature applications, also, it keeps wire neat and organized.\n\nSide by side with StangH Flexible Office Cable Management kit 39 Inches, the real difference worth noting is this product is made of alkali-free fiberglass.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "3.0 Meter / 9.8 feet; inner diameter: 10mm; thickness: 0.35mm",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412t4YtSK7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HSZ2KLL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HSZ2KLL",
     "description": "StangH Flexible Office Cable Management kit 39 Inches is a strong alternative worth comparing directly against the top pick. The cable sleeves are designed with zippers, easy to install and remove, easy to clean and reuse, and simple to replace. Our cables organizer is crafted with durable blackout fabric which can block out the light and heat to prevent wire aging.\n\nUxcell Insulation Cable Protector is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Cable sleeves are designed with zippers",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Me5nbxDxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JXXNWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JXXNWQ",
     "description": "BEST CONNECTIONS Split Wire Loom Flex-Guard Convoluted Tubing Protective Split is a strong alternative worth comparing directly against the top pick. Convoluted black wire loom tubing is made of high-quality polyethylene, from 100% new raw material. The polyethylene split wire loom is resistant to auto fluids and chemicals and can withstand temperatures of 65 °c (149 °f) continuously and 90 °c (194 °f) for a short time.\n\nSet next to uxcell Insulation Cable Protector, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Specification, color",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EwwrxMXKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WCC7X3Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WCC7X3Q",
     "description": "ZhiYo 10FT 1” Wire Loom Split Tubing Auto Wire Conduit Flexible Cover is a strong alternative worth comparing directly against the top pick. High quality material and high operating range flex tubing will protect your wires from oil or heat or a chewing-like pet. With newly high tech to heighten density, our wire protector tubing is thermostable and inflaming retarding!\n\nWeighing this against uxcell Insulation Cable Protector, resistant to abrasion, corrosion, gasoline, oil, and other harmful chemicals ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "More high operation temperature range",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WLT5H6YpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ26Y82J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ26Y82J",
     "description": "Sonoreboom Split Braided Wire Sleeving Loom Mesh Woven Tubing 1/4\"-18ft is a strong alternative worth comparing directly against the top pick. Braided wire loom self-wrapping side entry design makes installation and bundle maintain easy. Cable management sleeve made from heat-retardant woven polymer material.\n\nUxcell Insulation Cable Protector is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Maintain easy side entry design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oqa7zB-iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H13W4RJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H13W4RJR",
     "description": "Tatuo 151 ft Braided Cable Sleeve Expandable Wire Sheathing(Green, Black) is the premium option here, positioned above the rest on price. 75 ft in length per roll, 151 ft in total, comes with 240 pieces of heat shrink tubings, sufficient quantity and different sizes can meet your different demands. These braided wire loom are flexible, convenient and practical, can protect and prolong the life of wires, easy to install.\n\nUxcell Insulation Cable Protector is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "What you will get",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "54,421",
     "imageUrl": "https://m.media-amazon.com/images/I/310m+F+gY5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N99XMM2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N99XMM2",
     "description": "The HON/OFM Essentials mat is the sensible choice for a typical office carpet: a 2.2mm vinyl mat with molded cleats and anchor bars for low-pile carpet up to 1/4 inch, and a five-year warranty.\n\nThe extended lip reaches under the desk, and ramped edges make it easier to roll on and off. The top has an anti-skid finish.\n\nIt is carpet only and rated only for low pile; for thicker carpet, the Floortex or Marvelux are the options here. Like most vinyl mats, it ships rolled and may need time to flatten.",
     "specs": [
       "Size: 36 x 48\" with lip",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "19,765",
     "imageUrl": "https://m.media-amazon.com/images/I/51umupvRX3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP",
     "description": "The MuArts is the rigid plastic option for anyone who may move the mat between carpet and hard floors: at 5mm, MuArts says it stays flat on either surface.\n\nIt lists a 1,400 lb capacity, the highest here, in a wide 54 x 32-inch shape, with a 12-month warranty.\n\nIt costs more than basic vinyl, is heavier to move, and its warranty is shorter than the five years on the HON, Floortex and Lorell mats. Check the shallow 32-inch depth against how far your chair rolls back.",
     "specs": [
       "Size: 54 x 32\"",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "10,646",
     "imageUrl": "https://m.media-amazon.com/images/I/51-SqFH4ZoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0893BD69B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0893BD69B",
     "description": "The Kuyal is the low-cost choice for hardwood, tile or laminate: a 2mm clear PVC mat with an anti-slide coating underneath instead of cleats, for about $33 at the time of writing.\n\nThe dull polish finish should make small scratches less noticeable than on a glossy mat, and Kuyal lists it as odorless and BPA-free. It is widely reviewed.\n\nIt is for hard floors only and will not grip carpet, and it is much thinner than the rigid and glass mats.",
     "specs": [
       "Size: 36 x 48\"",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "1,200",
     "imageUrl": "https://m.media-amazon.com/images/I/31d9jTEL4sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00272N7RM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00272N7RM",
     "description": "The Floortex Ultimat is the step up for thicker carpet and larger desk areas: a 48 x 60-inch polycarbonate mat with a gripper back, rated for carpet up to 1/2 inch.\n\nPolycarbonate is stiffer than vinyl, which helps on medium pile. Floortex lists fire resistance and GREENGUARD certification, useful in shared or regulated workplaces, and a five-year warranty.\n\nIt costs about twice the HON at the time of writing, and it is not rated for high-pile carpet.",
     "specs": [
       "Size: 48 x 60\"",
@@ -164,7 +164,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "201",
     "imageUrl": "https://m.media-amazon.com/images/I/51UDuDStG2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D96LWLZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D96LWLZ7",
     "description": "The Marvelux is the mat for thick carpet: a 0.11-inch polycarbonate mat with a studded underside, rated for carpet up to 3/4 inch, the deepest pile rating here.\n\nIts rigidity is the point, since a thin mat on thick carpet tends to sink and dent. Marvelux states it is made using 50 percent renewable energy and is fully recyclable.\n\nIt is one of the more expensive mats here and has fewer buyer reviews than most.",
     "specs": [
       "Size: 48 x 60\"",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,486",
     "imageUrl": "https://m.media-amazon.com/images/I/51Dfg8DnF5S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PD3ZHJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PD3ZHJT",
     "description": "The GLSLAND is the lowest-priced glass mat here: 0.2-inch tempered glass in a 36 x 46-inch size, rated for 1,200 lb, with four anti-slip pads underneath.\n\nGlass is scratch-resistant, does not yellow like some plastics, and works on either floor type. The polished, rounded corners are a sensible safety detail. GLSLAND lists it as BPA- and phthalate-free.\n\nIt is heavy to move, and pads give lighter grip than cleats. It costs about the same as the MuArts rigid plastic mat at the time of writing.",
     "specs": [
       "Size: 36 x 46\"",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,085",
     "imageUrl": "https://m.media-amazon.com/images/I/41UO1C7z6QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXSFBQLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXSFBQLH",
     "description": "The Koonmi is the glass mat for bigger desk areas: 0.2-inch tempered glass in a 46 x 55-inch size, rated for over 1,000 lb.\n\nIts detachable anti-slip pad can be repositioned under the area where the chair rolls most, and it has polished, rounded corners. It works on carpet or hard floors.\n\nIt is the most expensive mat here at the time of writing and, given its size, the heaviest to handle.",
     "specs": [
       "Size: 46 x 55\"",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "10,717",
     "imageUrl": "https://m.media-amazon.com/images/I/21V7PYvl22L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K95V7X2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K95V7X2",
     "description": "The Lorell is the glass mat to consider if warranty matters: 0.25-inch tempered glass, the thickest here, rated for 1,000 lb and for carpet, hard floors or marble, with a five-year warranty.\n\nIts 46 x 36-inch size is similar to the GLSLAND's, and it is the most widely reviewed glass mat in this guide.\n\nAvailability and price vary on this listing, so check the current price before comparing it with the other glass mats.",
     "specs": [
       "Size: 46 x 36\"",

@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XwL44tfoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MZXDGZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MZXDGZ2",
     "description": "The IPEVO IW2 turns any flat surface into an interactive whiteboard using an included Interactive Pen with no Wi-Fi required, at a fraction of the price of a fixed flat-panel system, portable conversion hardware rather than an all-in-one display.\n\nFree IPEVO Annotator software handles drawing and annotation for remote teaching, and the pen doubles as a mouse-cursor remote for online conferencing, letting you sketch and share ideas through any video conferencing software while collaborating across distance.",
     "specs": [
       "Portable pen-based conversion system",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dOIZ7eXEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14MCG58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14MCG58",
     "description": "This portable system connects to a computer via USB and a projector via HDMI/VGA, turning nearly any wall or projection surface into an interactive whiteboard, compatible across Windows XP through Windows 11 for broad legacy compatibility.\n\nA 360-degree adjustable design plus automatic calibration means setup after moving rooms is fast without manual recalibration steps, and the high-precision smart pen supports multiple simultaneous users writing on surfaces up to 90 inches.",
     "specs": [
       "Portable sensor + pen system, up to 90in surface",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L8G06liXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4",
     "description": "7 billion colors and a 1200:1 contrast ratio, running Android 14 on an A16 processor with 8GB RAM and a generous 256GB of storage, more than most rivals in this comparison.\n\n8mm and 8mm pen tip recognition, and an OPS expansion slot lets buyers add a Windows module later without replacing the whole unit. A built-in 48MP AI camera and microphone round out the collaboration hardware.",
     "specs": [
       "55in 4K, 256GB storage, 60-point touch",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5198SyrefwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5Y8W3MD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5Y8W3MD",
     "description": "JASZDOT's 55-inch board runs Android 14 with 8GB RAM and 128GB storage, a genuine 4K UHD panel at over 400 nits brightness with flicker-free eye-care technology, and 20-point infrared touch at plus-or-minus 1mm precision and 6ms response.\n\nConnectivity is unusually thorough: front ports include 2 USB, HDMI, and touch input for quick device swaps, while the rear adds a second HDMI, RS232, and a TF card slot, and the bottom panel adds LAN, VGA, and DisplayPort for a complete multimedia setup.",
     "specs": [
       "55in 4K, Android 14, 400+ nits",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nBQQUqa7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBLBH7VW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBLBH7VW",
     "description": "The 55-inch version of YCKJNB's board shares its larger sibling's 13MP camera, 8-array microphones, and dual 20W speaker setup tuned for video conferencing, in a size better suited to smaller huddle rooms or home offices.\n\nThe same 20-point infrared multi-touch, open app ecosystem, and 4-user wireless screen projection with reverse touch control carry over from the 65-inch model, just at a smaller physical footprint.",
     "specs": [
       "55in 4K, 13MP camera, 8-mic array",

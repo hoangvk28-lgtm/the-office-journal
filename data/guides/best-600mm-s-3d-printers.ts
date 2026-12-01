@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k1UTEivDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPSZ9PGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPSZ9PGS",
     "description": "FLASHFORGE Adventurer 5M 3D Printer, Support Multi Materials is the top pick in this comparison. With core xy all metal structure, flashforge adventurer 5m can realize max 600mm/s travel speed and 20000mm/s2 acceleration, more than 70% shorter time when printing at least. Effortless to get flawless first layers without any operation or attention.\n\nSide by side with FLASHFORGE Adventurer 5M 3D Printer High Speed Max 600mm/s with Auto Leveling, the real difference worth noting is dual-channel effective cooling fan enhances the cooling effect.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Unparalleled speed",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Nf0OtRMfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F38G4PJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F38G4PJ",
     "description": "FLASHFORGE Adventurer 5M 3D Printer High Speed Max 600mm/s with Auto Leveling is a strong alternative worth comparing directly against the top pick. 600Mm/s hyper-speed & rapid heating.\n\nThe gap between this and FLASHFORGE Adventurer 5M 3D Printer, Support Multi Materials isn't in the essentials, it shows up in well suited first layers every time.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Beginner-friendly & classroom-ready",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cFvjuSW8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8PZ1WCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8PZ1WCT",
     "description": "FLASHFORGE AD5X Multi-Color 3D Printer 4 Colors with IFS is a strong alternative worth comparing directly against the top pick. Equipped with the intelligent filament system, the ad5x ensures seamless filament management. High-speed performance - with a maximum printing speed of 600mm/s and an impressive acceleration of 20,000mm/s, the flashforge ad5x delivers rapid and precise printing.\n\nAgainst FLASHFORGE Adventurer 5M 3D Printer, Support Multi Materials, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Advanced multi-color printing technology - the flashforge ad5x 3D printer features an innovative multi-color printing capability",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sSnkSHvCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYJFJRYL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYJFJRYL",
     "description": "FLASHFORGE AD5X 3D Printer, Multi-Color 3D Printer with IFS, Fully Auto Leveling is a strong alternative worth comparing directly against the top pick. The flashforge ad5x 3D printer features advanced ifs (independent filament system) technology, allowing you to print with up to four different colors simultaneously. Say goodbye to manual bed leveling!\n\nAgainst FLASHFORGE Adventurer 5M 3D Printer, Support Multi Materials, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Flashforge ad5x 3D printer features advanced ifs (independent filament system) technology",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xbPAz2wFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V",
     "description": "Creality K2 Combo (A) 3D Printer is a strong alternative worth comparing directly against the top pick. Multicolor 3D printing: 4 × cfs for up to 16 colors. Silent mode for a quieter printing experience.\n\nPre-assembled for plug and play, a detail worth checking closely before choosing between this and FLASHFORGE Adventurer 5M 3D Printer, Support Multi Materials.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Multicolor 3D printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R6eGvIRaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2FLNK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2FLNK9",
     "description": "Creality K2 (A) Combo 3D Printer is the premium option here, positioned above the rest on price. K2 combo 3D printer comes with one cfs unit (expandable up to 4 cfs units) for up to 16 vibrant colors. Experience intelligent filament handling with auto identification, auto relay, and moisture-proof storage.\n\nSet next to FLASHFORGE Adventurer 5M 3D Printer, Support Multi Materials, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "K2 combo 3D printer comes with one cfs unit",

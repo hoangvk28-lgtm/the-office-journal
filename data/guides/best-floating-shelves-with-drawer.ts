@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k-fbM+H3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWJ4JHWC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWJ4JHWC",
     "description": "NiHome Floating Nightstand with Drawer is our overall pick in this lineup. The hidden drawer plus wall‐mounted design eliminates clutter, making any room appear larger and more organized. 95 in, it holds phones, remotes, books, small plants, spices, and picture frames.\n\nYesland 2 Packs Space-Saving Floating Nightstand with Drawer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Arrives pre‐assembled",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RpWh4r3SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D264H1DX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D264H1DX",
     "description": "Yesland 2 Packs Space-Saving Floating Nightstand with Drawer is the best-value option in this roundup, priced lowest without a real capability gap. Well suited to small spaces & apartments - compact floating design maximizes floor space in bedrooms, dorms, tiny homes, and apartments by mounting directly to the wall without taking up valuable floor area. Space-saving storage solution - each floating drawer provides convenient bedside storage while keeping your small room clutter-free and organized; ideal for minimalist living and compact bedroom layouts.\n\nAgainst NiHome Floating Nightstand with Drawer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "well suited to small spaces & apartments - compact floating design maximizes floor space in bedrooms",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Y3mcD-ajL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZGZ7VYW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZGZ7VYW",
     "description": "Floating Shelves With Drawers Set of 2 is a strong alternative worth comparing directly against the top pick. Made of real solid wood and metal, each board retains its natural grain and color, the industrial look is simple and modern, and has applied for a design patent. In the bathroom, the bathroom shelf can hold skincare items such as shampoo, conditioner, shower gel, lotions, and perfumes.\n\nThe gap between this and NiHome Floating Nightstand with Drawer isn't in the essentials, it shows up in as shown in the picture, there are two ways to install the floating shelves.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Rustic floating shelves with drawer",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IcuZPfc7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGZLJ7RN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGZLJ7RN",
     "description": "TuckTect Floating Solid Wood Console Table is a strong alternative worth comparing directly against the top pick. Smooth round edge is much safer than sharp square corners. The hall console table is suitable for putting something decorative like a vase, photo frame, books.\n\nAgainst NiHome Floating Nightstand with Drawer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Sturdy & durable",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wF0AiEAML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KHP2W58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KHP2W58",
     "description": "Kate and Laurel Kitt Modern Floating Shelf with Drawers is the top-tier pick in this comparison. The sophisticated design of this floating console desk features a rustic medium brown finish and clean, simple lines for a dimensional look fit for any wall. This wall storage shelf has a premium, high-quality 100% wood material, providing you with a sturdy and resilient statement piece for any wall of your home.\n\nNiHome Floating Nightstand with Drawer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Modern design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vY1j79IIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQ5G8QY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQ5G8QY8",
     "description": "WDSHIYI Floating Nightstand Wall Mounted Bedside Shelf Handmade Bedroom is a strong alternative worth comparing directly against the top pick. Crafted from high-quality mdf boards with scratch-proof surfaces, four legs made from solid beech wood are stably placed in a splayed shape to prevent wobbling.\n\nAgainst NiHome Floating Nightstand with Drawer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Crafted from durable materials",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fHvF+ffEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0812C2KGH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0812C2KGH",
     "description": "Kate and Laurel Kitt Modern Floating Wall Shelf Side Table with Drawer is a strong alternative worth comparing directly against the top pick. A modern chic look for your wall, this decorative solid wooden decor accent works as either a shelf or side table. The ingenious design is made to be multi-purpose and is well suited to utilizing your walls efficiently to create more floor space.\n\n5 inches high ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Decorative yet practical",

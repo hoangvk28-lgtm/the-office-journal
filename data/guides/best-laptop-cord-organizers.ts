@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ILtjZSHaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PTP17LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PTP17LK",
     "description": "MATEIN Electronics Organizer Travel Case is the strongest all-around choice here. 5 inches (similar to a 10-inch tablet, or smaller than letter size), this cord organizer will be a well suited helper while you are on travel or business trip. Gadget storage case has 3 removable padded dividers, so you can design the layout as you wish to keep all your electronic travel accessories in well suited order.\n\nFYY Electronic Organizer lands in a similar spot overall, but the deciding factor between the two is waterproof & protected - the cable case is made of waterproof and shockproof material.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Compact & portable - size",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bkqVa-vPS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0924H4XB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0924H4XB9",
     "description": "FYY Electronic Organizer is a strong alternative worth comparing directly against the top pick. This electronic organizer travel case made of high quality durable waterproof oxford and soft sponge inside to secure your gadgets in place and deliver a quick access whenever you want. Comes with a comfortable hand strap for easy carrying; you may carry it in your hand when heading out.\n\nMATEIN Electronics Organizer Travel Case is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "7.5\" X 4.3\" x 2.2\"",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PH8Z4YqgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1J7N2F2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1J7N2F2",
     "description": "MVYC 120PCS 6 Inch Cable Ties Reusable Multi-Purpose Wire Ties Cord Organizer is a strong alternative worth comparing directly against the top pick. 120Pcs cable straps is enough for your home and office use. Cable ties reusable made from high quality microfiber cloth.\n\nAgainst MATEIN Electronics Organizer Travel Case, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Super valuable",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pZneIPMZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6BT92J5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6BT92J5",
     "description": "Tofun Laptop Chargers Case, Zipper Mesh Electronics Accessories Bag for Laptop is a strong alternative worth comparing directly against the top pick. Made of nylon with smooth zippers, breathable mesh, and a see-through design for easy visibility. 45In (length) x 4in (width) x 2in (thickness).\n\nAgainst MATEIN Electronics Organizer Travel Case, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Made of nylon with smooth zippers",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iX6VeiC+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL",
     "description": "Oligei 25 Pcs Silicone Cable Ties is a strong alternative worth comparing directly against the top pick. Our silicone cable ties are made of high-quality silicone material with high elasticity, abrasion resistance and reusable properties. 55 inches wide, compact and easy to carry, use them anytime and anywhere.\n\nAgainst MATEIN Electronics Organizer Travel Case, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "High elastic silicone",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOzWw76ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61",
     "description": "Nettbe 60 PCS 6 Inches Reusable Cable Ties is a low-cost pick that doesn't skip the essentials. Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times. This cable organizer can be use in wrap all of loose cords.\n\nWeighing this against MATEIN Electronics Organizer Travel Case, easily used and removed or adjust the cable ties when you need ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31-J6rY9HEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q8TJ2KL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q8TJ2KL",
     "description": "The Ergotron LX is the established choice for a single monitor up to 34 inches, including curved and ultrawide panels, rated for 7 to 25 lb with VESA 75 or 100mm, and it mounts by clamp or grommet.\n\nIt costs several times more than the budget arms here at the time of writing; what the extra buys is Ergotron's track record and wide weight range.",
     "specs": [
       "Screen: up to 34\" (flat, curved, ultrawide)",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41FAEzhc2PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T3KCQ94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T3KCQ94",
     "description": "The HUANUO FlowLift covers standard monitors from 13 to 32 inches and 4.4 to 19.8 lb, with both a C-clamp and grommet base in the box, plus tilt, swivel and rotation.\n\nIt was under $35 at the time of writing. Heavier or larger screens need a higher-rated arm.",
     "specs": [
       "Screen: 13–32\"",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wd1NwAowL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQM6QB48?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQM6QB48",
     "description": "The ErGear is the least expensive arm here: it holds 13- to 34-inch screens up to 19.8 lb, with a tool-free VESA plate (up to 100 x 100mm), a clamp mount and built-in cable management.\n\nIt was under $20 at the time of writing. A grommet option isn't mentioned.",
     "specs": [
       "Screen: 13–34\"",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41muNp04WgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGPZR6P1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGPZR6P1",
     "description": "The WALI carries more weight than the other budget arms, up to 26.4 lb, for 13- to 34-inch screens (WALI suggests regular screens up to 32 inches), with a VESA 75/100mm plate and clamp mount.\n\nIt was under $20 at the time of writing. A grommet option isn't mentioned in the summary.",
     "specs": [
       "Screen: 13–34\" (regular up to 32\")",
@@ -162,7 +162,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41--azXaNzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GK7FVTR4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GK7FVTR4",
     "description": "The FlowLift Pro adds a tool-free VESA attachment to the FlowLift formula: 13- to 32-inch screens up to 19.8 lb, clamp and grommet bases included, with tilt, swivel and rotation.\n\nIt was slightly cheaper than the standard FlowLift at the time of writing.",
     "specs": [
       "Screen: 13–32\"",
@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/419F+Cl-4lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ19YC9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ19YC9H",
     "description": "The TitanLift is the arm for big screens: rated up to 49 inches and 44 lb, aluminum, with a dual C-clamp base, and HUANUO describes a reinforced design. It has a five-year warranty in other listings.\n\nVESA is 100 x 100mm maximum, so check larger monitors' patterns, and the dual clamp needs clear desk edge.",
     "specs": [
       "Screen: up to 49\"",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/314R591Wn2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSJN4XSX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSJN4XSX",
     "description": "The Ergotron LX Pro is the premium version in white, for flat, curved or ultrawide monitors up to 34 inches from 4 to 22 lb, with clamp or grommet mounting and VESA 75 or 100mm.\n\nIts upper weight limit is lower than the standard LX's 25 lb, and it costs more; the white finish is the main reason to choose it.",
     "specs": [
       "Screen: up to 34\"",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31bAMzC7aaS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00358RFJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00358RFJ8",
     "description": "The Ergotron LX wall mount frees the desk entirely: the arm attaches to a wall rather than the desk, holding monitors up to 34 inches from 7 to 25 lb, in polished aluminum.\n\nIt requires installation into a wall stud, so it involves drilling and suits spaces where that's allowed. It was the most expensive arm here at the time of writing.",
     "specs": [
       "Mount: wall (stud installation)",

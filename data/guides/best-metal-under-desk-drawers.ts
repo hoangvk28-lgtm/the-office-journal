@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313agFaDqkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJS7T8GX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJS7T8GX",
     "description": "Mofangtech Under Desk Mounted Sliding Pull-out Drawer for Office Desk is the strongest all-around choice here. Designed for universal fit, this under-desk mounted drawer can be installed on most office desks or sit-stand workstations without crosspieces.\n\nAfter removing from the box, you only need to simply attach the support brackets to the drawer, which is the main thing that distinguishes this pick from Gaxomo Under Desk Mounted Sliding Drawer with 60 Degree Tilt Panel to Pull Out.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Versatile compatibility",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31G7vDORJdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLKKP9ZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLKKP9ZN",
     "description": "Gaxomo Under Desk Mounted Sliding Drawer with 60 Degree Tilt Panel to Pull Out is a strong alternative worth comparing directly against the top pick. This drawer provides an extra storage space for office supplies, writing utensils, electronic devices, and other items. The drawer is made of high-quality cold-rolled steel, which is strong and durable.\n\nSet next to Mofangtech Under Desk Mounted Sliding Pull-out Drawer for Office Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Humanized detail",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UBYWSNzRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN7GNT3Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN7GNT3Y",
     "description": "3\" with Lock & Keys is a strong alternative worth comparing directly against the top pick. 3\", makes your workspace look organized and professional. Mountable drawer can be securely installed under your desk, freeing up a lot of needed space for your desktop and providing ample storage for work supplies.\n\nSet next to Mofangtech Under Desk Mounted Sliding Pull-out Drawer for Office Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Reasonable dimension",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41j71FPQVAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHSGBTRX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHSGBTRX",
     "description": "Under Desk Drawer Slide Out Attachment is a strong alternative worth comparing directly against the top pick. Elevate your workspace with our undermount desk drawer, made of premium carbon steel and a matte black finish. Our workbench drawers offer dedicated cable holes and included cable clips as an added feature, well suited to those who appreciate a clean setup.\n\nAgainst Mofangtech Under Desk Mounted Sliding Pull-out Drawer for Office Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Elevate your workspace with our undermount desk drawer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TF-TDcNRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00P2RFYPW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00P2RFYPW",
     "description": "Lorell LYS 26-1/2\" Mobile Storage Cabinet is the premium option here, positioned above the rest on price. Secure valuables in top locking drawers. Drawers can hold letter/legal-size paper.\n\nMofangtech Under Desk Mounted Sliding Pull-out Drawer for Office Desk lands in a similar spot overall, but the deciding factor between the two is smooth-glide suspension for easy opening and closing.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Secure valuables in top locking drawers",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sV-yH2XsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM4ZN4QX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM4ZN4QX",
     "description": "6 Inch Under Desk Drawer Slide Out is a strong alternative worth comparing directly against the top pick. Built to last - built with high-grade q235 carbon steel, our drawers under desk is built to last. The space - don’t settle for an attachable drawer under desk that can’t be pulled out all the way making it hard to reach items in the back.\n\nAgainst Mofangtech Under Desk Mounted Sliding Pull-out Drawer for Office Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Built to last - built with high-grade q235 carbon steel",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YpYvY4LwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ",
     "description": "Homeify Under Desk Drawer Organizer Clamp-On is a strong alternative worth comparing directly against the top pick. Installs in minutes with no drilling required. Clear the clutter from your home and office desk with the modern hidden under desk drawer organizer.\n\nThe 2 pull out drawers were designed to fit all your office supplies in one tidy spot, a detail worth checking closely before choosing between this and Mofangtech Under Desk Mounted Sliding Pull-out Drawer for Office Desk.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Installs in minutes with no drilling required",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nz-Myx-1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7",
     "description": "Letaya 3 Drawer Mobile File Cabinet with Lock, Under Desk Metal Filing Cabinets is a strong alternative worth comparing directly against the top pick. 8mm thick steel, whole is solid and does not deform, and it is stronger than wooden filing cabinets in terms of firmness, durability, moisture resistance, and fire protection. 1 Lock secures all three drawers, comes with 2 keys for your locking.\n\nMofangtech Under Desk Mounted Sliding Pull-out Drawer for Office Desk lands in a similar spot overall, but the deciding factor between the two is letaya file cabinet no assembly required except wheels.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Metal material",

@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,800+ Amazon ratings",
     "reviews": "4,800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "On price, it comes in below Mobile Pixels Duex Plus Portable Monitor for Laptops, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify power draw against your specific laptop's output.",
     "specs": [
       "14-inch FHD IPS panel, adds one screen",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 3,200+ Amazon ratings",
     "reviews": "3,200+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41fk87-k9oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V465K93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V465K93",
     "description": "On the other side, Not a two-extra-panel kit for buyers wanting that specifically.",
     "specs": [
       "13.3-inch panel, adds one screen",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 900+ Amazon ratings",
     "reviews": "900+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41iw9vq3GFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8YYGVKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8YYGVKV",
     "description": "Explicitly marketed with both 'triple' and 'dual' terminology in its own listing, a genuine example of the ambiguous naming this article flags, verify the actual configuration matches your specific dual-monitor intent before ordering.\n\nOn the other side, Wireless latency should be verified for your specific use case.",
     "specs": [
       "14-inch wireless panel",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 13,000+ Amazon ratings",
     "reviews": "13,000+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "6-inch size adds more bulk than smaller alternatives.\n\nOn the other side, Verify whether the cover also functions as a stand.",
     "specs": [
       "15.6-inch 1080P panel, adds one screen",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 800+ Amazon ratings",
     "reviews": "800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51k2TKAKpxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVWQ6KZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVWQ6KZS",
     "description": "A variant of the KEFEYA 14-inch design at a slightly lower price, genuine single-extra-panel dual-monitor setup with explicit Mac compatibility marketing alongside Windows.\n\n6\" 1080P Computer Monitor Screen Extender w/Cover.\n\nOn the other side, Not a two-extra-panel kit for buyers wanting that.",
     "specs": [
       "14-inch FHD IPS panel, adds one screen",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EoFt7MXgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFQTLVSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFQTLVSC",
     "description": "Energy Star Smart Dehumidifier for Home Basements & is the top pick in this comparison. 32 pint (previously 50 pint). Enabled with alexa & google home voice controls: control humidity settings from almost anywhere.\n\nWeighing this against 2024 NEW! Honeywell 50-Pint ENERGY STAR Dehumidifier with Built-in PUMP, honeywell dehumidifiers undergo 11 rigorous stages of safety checks with added safety features for your peace of mind ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Moisture removal capacity",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31V5cK6fr5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRVQKSBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRVQKSBD",
     "description": "Honeywell 50-Pint ENERGY STAR Dehumidifier with Built-in PUMP, is the priciest pick in this lineup. Experience the newly launched tp-fit series, energy-efficient and reliable, now with enhanced features! High-capacity 4000 sqft coverage: protects walls and furniture in moisture-prone areas, ideal for basements, cottages, warehouses, and crawl spaces.\n\nThe gap between this and Honeywell 3000 Sq. Energy Star Smart Dehumidifier for Home Basements & isn't in the essentials, it shows up in efficiently dry damp laundry or set the dehumidifier for discreet operation based on room temperature.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Top-rated upgrade",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/2125jn-3fwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP1L6W89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP1L6W89",
     "description": "Frigidaire 50 Pint Dehumidifier w/Wifi is a strong alternative worth comparing directly against the top pick. Capture dust from the air and keep your dehumidifier working efficiently with our easy-to-clean washable filter. Maximize your comfort with customized control over the amount of humidity in your room.\n\nWeighing this against Honeywell 3000 Sq. Energy Star Smart Dehumidifier for Home Basements &, capture dust from the air and keep your dehumidifier working efficiently with our easy-to-clean washable filter ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Easy to clean washable filter",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417Ro6HlE5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM",
     "description": "BEDRED Dehumidifier is the most affordable pick here that still clears the capability floor for this category. Semiconductor dehumidifiers use thermoelectric cooling to remove moisture from the air. Our home dehumidifier features intelligent auto-shutoff, automatically powering down when the water tank is full.\n\nOur dehumidifier features a captivating 7-color ambient light, allowing you to bathe your room in a spectrum of soothing hues, which is the main thing that distinguishes this pick from Honeywell 3000 Sq. Energy Star Smart Dehumidifier for Home Basements &.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Semiconductor dehumidifiers use thermoelectric cooling to remove moisture",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PVrmTchaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF",
     "description": "Ft Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D is a strong alternative worth comparing directly against the top pick. Don't fall for competitors' word games. 80 pint/day in the humid mid-summer (95°f, 95%RH); 56 pint/day in the warm, damp basement (86°f, 80%RH)!\n\nBreaking industry barriers, one of the first brands to achieve energy star most efficient 2025, which is the main thing that distinguishes this pick from Honeywell 3000 Sq. Energy Star Smart Dehumidifier for Home Basements &.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Don't fall for competitors' word games",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bDIIQZAkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085NYKWTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085NYKWTQ",
     "description": "Honeywell Smart WiFi Dehumidifier is a strong alternative worth comparing directly against the top pick. The energy star qualified dehumidifier efficiently removes up to 30 pints of moisture in 24 hours from spaces up to 3,000 sq. The humidistat control system automatically detects room moisture levels and activates dehumidification, while the LED digital display shows room temperature, humidity level, and timer settings.\n\nThe dehumidifier offers two fan speeds along with a 24-hour programmable timer, is compatible with amazon alexa, and also includes an auto restart feature for resuming operation after a power outage, a detail worth checking closely before choosing between this and Honeywell 3000 Sq. Energy Star Smart Dehumidifier for Home Basements &.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Energy saving",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ANMHIIIWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC39BJ6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC39BJ6N",
     "description": "Ft Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. Designed for spaces up to 2,500 sq. Choose between continuous drainage and manual tank drainage to suit different spaces and daily needs.\n\nEnergy Star Smart Dehumidifier for Home Basements & lands in a similar spot overall, but the deciding factor between the two is the banabie dehumidifier uses a built-in humidity sensor to monitor room humidity and adjust operation based on your selected settings.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Designed for spaces up to 2,500 sq",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Z47hoRk4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NRDBBH5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NRDBBH5",
     "description": "Midea 22 Pint Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. This model has quiet operation as 47 dba. This unit is energy star certified and saves 31% energy when compared to traditional dehumidifiers.\n\nThe gap between this and Honeywell 3000 Sq. Energy Star Smart Dehumidifier for Home Basements & isn't in the essentials, it shows up in this dehumidifier is wi-fi enabled and can be controlled from anywhere through the cloud using the smarthome app on ios or android.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "1,500 sq",

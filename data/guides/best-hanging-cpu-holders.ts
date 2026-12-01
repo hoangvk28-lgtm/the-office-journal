@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R2fUTfTqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9VHJCP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9VHJCP",
     "description": "ZUAVIALA Computer Tower Stand is our overall pick in this lineup. Our PC stand are made of strong, sturdy frames and solid metal construction.\n\nTOPSKY Under Desk PC Mount No Drill CPU Holder 50 lb Capacity is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Sturdy and compact computer tower stand",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415erSK8FIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWCHJBFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWCHJBFN",
     "description": "TOPSKY Under Desk PC Mount No Drill CPU Holder 50 lb Capacity is a strong alternative worth comparing directly against the top pick. Only fits electric standing desk legs sized 65×45mm, 75×45mm, or 80×50mm. No-drill clamp installation mounts directly to compatible desk legs, keeping your PC elevated from dust, moisture, and accidental kicks.\n\n65\", a detail worth checking closely before choosing between this and ZUAVIALA Computer Tower Stand.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Desk leg compatibility notice",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31U1NGkx4qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQPHDBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQPHDBM",
     "description": "Heavy Duty Under Desk PC Holder, Up to 77 lbs Load Capacity is a strong alternative worth comparing directly against the top pick. The under desk PC mount is designed to support heavy continuous loads, this desk cable management system is well suited to a wide range of PC cases, offering maximum safety for weights up to 77 lb. The PC holder under desk is highly flexible in terms of height, width and the space under the table.\n\nZUAVIALA Computer Tower Stand lands in a similar spot overall, but the deciding factor between the two is a good cooling system is particularly important for high-performance computers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Extremely high load capacity",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419NEcEgIxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2P8SJVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2P8SJVY",
     "description": "Heavy Duty Under Desk PC Mount for Standing Desk is the premium option here, positioned above the rest on price. Built for a desk that moves, not one that sits still, standing desks raise and lower daily, and a flimsy or plastic mount won't survive that stress. A lifetime manufacturer warranty and us-based product support come standard, coverage most under-desk mounts in this category don't offer at any price.\n\nSet next to ZUAVIALA Computer Tower Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Built for a desk that moves",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zzO5C9vyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDQXNMJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDQXNMJT",
     "description": "5-8\" Computer Tower Holder is a strong alternative worth comparing directly against the top pick. This computer tower stand can be installed under your desk, ensuring easier use of the cpu to enhance your working or gaming experience. Built from reinforced cold-rolled steel, this under desk computer mount can securely hold heavy cases up to 22 lbs.\n\nSet next to ZUAVIALA Computer Tower Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "360 Degree smooth rotation: featuring a full rotation design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31t8nBX+HEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBB2W47P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBB2W47P",
     "description": "VIVO Black Heavy Duty Under Desk Large Office PC Mount is a strong alternative worth comparing directly against the top pick. This heavy-duty cpu holder conveniently mounts your PC to the underside of a desk to conserve floor space, protect your equipment, and provide easy access to ports. Designed to fit the majority of PC models on the market, this versatile mount features 5 different height settings ranging from 16” to 24” and adjustable width from 5” to 10”.\n\nSet next to ZUAVIALA Computer Tower Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Under desk PC mount",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416Qk72eERL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCY4Q147?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCY4Q147",
     "description": "JOY worker Under Desk PC Mount for Standing Desk is a strong alternative worth comparing directly against the top pick. 8\" Wide), well suited to standing desks, works best with inverted legs, not compatible with round legs.\n\nHeld up against ZUAVIALA Computer Tower Stand, both cover the basics equally well, what actually separates them is installs in minutes - just clamp, tighten, and adjust.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "PC mount under desk",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BR32Sfz1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4CQR6N5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4CQR6N5",
     "description": "Under Desk PC Mount is the best-value option in this roundup, priced lowest without a real capability gap. Specifically engineered for electric workstations, this under desk PC mount moves seamlessly with your desk to prevent cable strain and ensure your tower stays safely elevated at any height. Protect your expensive furniture with our tool-free, clamp-on design that requires absolutely no drilling into your desktop.\n\nElevating your PC off the floor protects it from dust, moisture, accidental bumps, and kicks, which is the main thing that distinguishes this pick from ZUAVIALA Computer Tower Stand.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Stable & secure for standing desks",

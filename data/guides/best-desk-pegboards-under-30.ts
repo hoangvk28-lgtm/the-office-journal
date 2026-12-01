@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4153UROoWIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ7N1KDF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ7N1KDF",
     "description": "This kit's 4 panels each support up to 33 lbs with screw mounting or 11 lbs with adhesive, documented weight figures by mounting method that most competitors leave vague. 79 inch spacing works with standard hooks and holders for easy customization.\n\nIts complete organizer set includes hooks, clamps, and storage boxes, everything needed to build a functional pegboard system out of the box, and flexible mounting between no-drill adhesive sheets or secure screws suits different wall types and rental situations.\n\nBest for buyers who want documented weight capacity by mounting method and a complete accessory set.",
     "specs": [
       "4 panels, 33 lbs (screw) or 11 lbs (adhesive) per panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CV-NAdwRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX6JC3ZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX6JC3ZS",
     "description": "This pegboard is specifically designed as a standing desktop organizer rather than a wall-mounted panel, using freestanding T-shaped support stands that let it sit on a flat desk, shelf, or worktop with no wall drilling needed at all. 17 inches, its metal panel keeps small office items visible, including notes, cables, stationery, and daily desk accessories.\n\nIts accessory set includes 2 T-shaped support stands, a long and short J hook, a phone holder, a flanged shelf, a mini flat shelf, and 2 magnetic patches, all repositionable on the perforated panel for a customized layout suited to your specific workspace.\n\nBest for buyers who want a complete standing desktop organizer with repositionable accessories and no wall mounting.",
     "specs": [
       "Standing desk pegboard, 8.67x14.17 in, no wall mounting",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a0SzkvMbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSK3PRMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSK3PRMR",
     "description": "This kit's upgraded ABS material is thicker and sturdier than a standard plastic panel, with a sturdy skeleton strip on the back of each panel supporting a combined 200 lbs total capacity when all 4 are installed correctly, a high aggregate figure. Each 12 by 12 inch panel can be spliced into 24 by 24 inch or 12 by 48 inch display configurations for larger storage areas.\n\nIts two installation methods, 20 self-adhesive mounting brackets for no-drill setup or a 20-screw and expansion screw kit for drilled installation, offer genuine flexibility, and standard 1/4 inch holes with 1 inch spacing accept universal pegboard hooks and accessories.\n\nBest for buyers who want the highest total weight capacity across a 4-panel kit at this price.",
     "specs": [
       "4 panels, 12x12 in each, 200 lbs total capacity",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JqDXOlrnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FB2P2TR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FB2P2TR",
     "description": "This kit remains the budget anchor in this comparison, offering a 4-pack of trinket shelf pegboards specifically designed with a cute, room-decor-friendly aesthetic alongside functional storage. Its included hooks provide basic hanging capability right out of the box.\n\nCompared to the more heavily documented weight-capacity picks above, it trades detailed load-rating specifications for a lower price and a distinctly decorative design, suiting buyers whose priority is displaying small trinkets rather than heavy-duty storage.\n\nBest for buyers who want an affordable, decorative pegboard kit for lightweight trinkets and small display items.",
     "specs": [
       "4-pack trinket shelf pegboards, includes hooks",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KchPbA7TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4T4BVT3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4T4BVT3",
     "description": "WOPITUES Floating Shelves Set of 6 for Wall Decor & Storage is the top pick in this comparison. Sturdy & easy to assemble- the l-shaped metal brackets are durable, with a capacity of 40lb.\n\nSet next to upsimples Floating Shelves for Wall Decor and Storage, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Floating shelves for wall storage set",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gHnYQdXaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D128H4KJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D128H4KJ",
     "description": "Upsimples Floating Shelves for Wall Decor and Storage is a strong alternative worth comparing directly against the top pick. Centerpiece of room decoration - these shelves boast a distinctive design and an elegant shape, making them a focal point that elevates the style of any room. Effortless installation - installing shelves can often be a daunting task, but we've simplified the process with a design that ensures even those new to diy can complete the installation with ease.\n\nAgainst WOPITUES Floating Shelves Set of 6 for Wall Decor & Storage, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Centerpiece of room decoration - these shelves boast a distinctive design and an elegant shape",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413RLu5+CPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQHV84H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQHV84H6",
     "description": "7in is a strong alternative worth comparing directly against the top pick. The hidden bracket design gives a clean, floating look that works beautifully as home decor wall shelves in modern, farmhouse, rustic, or industrial decor styles. Built with enhanced steel brackets, these floating shelves provide rock-solid support for everyday items.\n\nWOPITUES Floating Shelves Set of 6 for Wall Decor & Storage covers similar ground, though a detailed instruction guide and a free level tool are included for quick setup is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Modern & versatile style",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mq1zpzkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ",
     "description": "5in is a strong alternative worth comparing directly against the top pick. Modern & minimalist style - featuring clean lines and a rustic brown finish, these wall-mounted shelves bring warm farmhouse charm and modern style to any space. 1\"t, these long floating shelves provide ample wide display space for organizing or showcasing items without crowding your wall.\n\nMaterial and color notice - not solid wood, a detail worth checking closely before choosing between this and WOPITUES Floating Shelves Set of 6 for Wall Decor & Storage.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Modern & minimalist style - featuring clean lines and a rustic brown finish",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MxC+heKCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW8XM6LV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW8XM6LV",
     "description": "RALGEND Floating Shelves for Wall is a strong alternative worth comparing directly against the top pick. 5\"h, providing ample display space for your items. 5\" thick wall floating shelf supports up to 22 lb.\n\nWeighing this against WOPITUES Floating Shelves Set of 6 for Wall Decor & Storage, with a simple structure and complete parts, installation can be completed in just 4 steps ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "1.5\" Thick wall-mounted storage: each tier of the wall",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PollgYKhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088ZYNX1J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088ZYNX1J",
     "description": "7\" Floating Shelves for Wall Decor & Storage is a strong alternative worth comparing directly against the top pick. Our white floating shelves for wall are made of mdf laminate. 2\"h and offers more space to store more items.\n\nSet next to WOPITUES Floating Shelves Set of 6 for Wall Decor & Storage, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Well-designed floating shelves",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51omw824B6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB1W21MM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB1W21MM",
     "description": "FLYJOE Floating Picture Ledge Shelves for Wall Set of 4 is the priciest pick in this lineup. Flyjoe picture ledge shelves for wall turn your walls into a stunning photo gallery! Each floating wood shelves is made of high-quality wood, each shelf is designed for exceptional durability.\n\nSide by side with WOPITUES Floating Shelves Set of 6 for Wall Decor & Storage, the real difference worth noting is flyjoe picture ledge shelves are quick and easy to install!.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Picture ledge well suited to display",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51urwA-NrmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T66W5D1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T66W5D1",
     "description": "7\") is a low-cost pick that doesn't skip the essentials. 5° upward angle keeps items steady and sag-free.\n\nWOPITUES Floating Shelves Set of 6 for Wall Decor & Storage covers similar ground, though farmhouse vibe fill in empty wall space above a desk, fireplace, entryway, vanity, between windows is what tips the choice one way or the other.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Medium density fiberboard",

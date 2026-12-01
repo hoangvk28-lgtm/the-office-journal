@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A13obhQPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6G47BW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6G47BW7",
     "description": "The Hovadova is the simple, low-cost choice: a metal stand whose width adjusts from 7.87 to 10.23 inches, 16.9 inches long, with protective rails on both sides, a ventilated base and wheels.\n\nIts 16.9-inch length is shorter than some stands here, so check it against a deeper full-tower case.",
     "specs": [
       "Width: 7.87–10.23\" adjustable",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415+8Y1WozL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNWMM9XN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNWMM9XN",
     "description": "The PUTORSEN adjusts height, from 5.2 to 11.9 inches, which lets you raise a mid-tower closer to a sit-stand desk or lift it well off the carpet. It is steel and needs no drilling.\n\nIt costs more than the width-only stands, and PUTORSEN lists it for most mid-towers; check full-tower fit.",
     "specs": [
       "Height: 5.2–11.9\" adjustable",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vEvm6xUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2N9FHMY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2N9FHMY",
     "description": "This stand suits bigger cases: its 19.29-inch length and 8.07- to 10.63-inch width are designed for standard and gaming PC cases, with a ventilated base.\n\nIt has four 360-degree casters, two of which lock, so it can be fixed in place. The brand isn't named in the listing.",
     "specs": [
       "Width: 8.07–10.63\" adjustable",
@@ -130,7 +130,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sb0MsVmIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C89RMK9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C89RMK9B",
     "description": "This stand covers the basics: side rails to keep the case from slipping off and four 360-degree wheels so you can roll the tower out to clean.\n\nThe listing summary doesn't give its width range or dimensions, so check them against your case before buying.",
     "specs": [
       "Side rails: yes",
@@ -160,7 +160,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sf7YBwzFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D53MPF7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D53MPF7X",
     "description": "The AGPTEK adjustable stand has the widest ranges here: 6.3 to 11.8 inches wide and 15.7 to 20 inches long, so it can fit a slim case or a large tower.\n\nIt rolls on four 360-degree casters. Its price sits in the middle of this guide at the time of writing.",
     "specs": [
       "Width: 6.3–11.8\" adjustable",
@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dVJ17mlHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHZTNS8Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHZTNS8Y",
     "description": "The fulkun is the stand to choose if it will be visible: wood pieces with PVC in a walnut finish, with a ventilated platform and four universal wheels that lock.\n\nfulkun describes it as having greater load-bearing capacity, but the listing summary doesn't give a figure or dimensions.",
     "specs": [
       "Material: wood + PVC, walnut finish",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CKxoxTcgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SCYSFP9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SCYSFP9",
     "description": "The EUREKA ERGONOMIC stand is a two-tier cart rather than a simple platform: height-adjustable, with a second shelf for a UPS, router or storage, and four 360-degree wheels described as quiet and suited to carpet.\n\nIt was the most expensive stand here at the time of writing, several times the price of the basic stands.",
     "specs": [
       "Design: 2-tier cart",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fhZCJk82L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W965K7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W965K7D",
     "description": "The AGPTEK CPU Stand is the least expensive option here: a steel rolling stand with four wheels AGPTEK describes as upgraded.\n\nThe listing summary doesn't state an adjustment range or dimensions, so confirm it fits your case.",
     "specs": [
       "Construction: steel",

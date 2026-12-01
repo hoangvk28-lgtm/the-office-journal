@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FF4Gt-YvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2L2C99H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2L2C99H",
     "description": "2Pack Black Desk Dividers for Student is our overall pick in this lineup. This is a 2-pack of black desk dividers for students. These privacy folders for students create a private study space with 3-sided protection.\n\nThese folding privacy panels shields are ideal for creating focused zones in various settings, a detail worth checking closely before choosing between this and Cable Hider Raceway Kit.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "2-Pack desk dividers",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s2RiFli4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRHT8JSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRHT8JSN",
     "description": "Cable Hider Raceway Kit is a strong alternative worth comparing directly against the top pick. New cable raceway kit's magnetic cord management won't damage desk. Larger holes fit thick cords.\n\nWeighing this against 2Pack Black Desk Dividers for Student, well suited to hiding computer, gaming desk, HDMI, coaxial, network, power cord, tv cables ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "New cable raceway kit's magnetic cord management won't damage desk",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RH9mycIVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG9YYYTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG9YYYTT",
     "description": "Tegeme 108\" Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt Black is a strong alternative worth comparing directly against the top pick.\n\nAgainst 2Pack Black Desk Dividers for Student, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Versatile 3-in-1 configuration for multiple desk sizes",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GX1oxeL7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F43HF3T1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F43HF3T1",
     "description": "Keemute Desk Divider Privacy Screen 3 Panel Sound Absorbing is a strong alternative worth comparing directly against the top pick. Crafted from high-density polyester fiber, these panels are engineered to control noise diffusion and reduce echoes, effectively bringing a quieter and more focused environment to your open workspace or study area. 7 inches, these dividers sit securely on your desk to create a personal sanctuary.\n\nAgainst 2Pack Black Desk Dividers for Student, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Effective noise absorption",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aXsxhBPsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8TP9QN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8TP9QN4",
     "description": "ERGO COLLECT Desk Privacy Panel, 2PCS L-Shaped Clamp-On Office Desk is a strong alternative worth comparing directly against the top pick. Versatile l-shaped design & easy setup - this set of 2 l-shaped desk partitions creates an instant personal workspace. Dual-function privacy & modesty panel - maximize your desk's functionality!\n\nAgainst 2Pack Black Desk Dividers for Student, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Versatile l-shaped design & easy setup - this set",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ltR8tupvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZQ4J6L2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZQ4J6L2",
     "description": "OBEX Polycarbonate Table Mounted Modesty Panel Easy Install Privacy Shields is the priciest pick in this lineup. Our modesty panels provide users with more privacy, so they can complete their tasks comfortably and relaxed. Our desk and table-mount privacy shield can be installed in 10 minutes or less.\n\nSet next to 2Pack Black Desk Dividers for Student, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Privacy and structural support",

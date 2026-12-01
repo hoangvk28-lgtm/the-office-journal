@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fY2ymSB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C88ZB3D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C88ZB3D9",
     "description": "5 Powered Studio Monitors is the top pick in this comparison. True studio sound for music production, gaming, movies, streaming, and everyday audio. Watts of built-in amplification drives clear, dynamic sound at any volume, powerful enough to fill the room, clean enough to hear every detail.\n\n5” woven-composite woofers deliver deeper, tighter bass while 1” silk-dome tweeters smooth out harshness for clear, balanced highs across the full range (80 Hz, 20 kHz).\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Trusted studio-quality sound",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d3VT4FYbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDHHMBFM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDHHMBFM",
     "description": "3 is a strong alternative worth comparing directly against the top pick. 5-inch mid-bass golden acoustic combination, with a suspended sound structure, delivers precise and clean mid-low frequencies, smooth and transparent highs, and more stable details. Through extensive laboratory adjustments and meticulous comparisons, the speaker units have been finely tuned to achieve a flat response curve.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Multiple inputs",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TsF7XktTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F21J59Y1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F21J59Y1",
     "description": "OHAYO 60W Computer Speakers for Music and Gaming is the most affordable pick here that still clears the capability floor for this category. With its modern aesthetic and compact design, this stylish black speaker complements contemporary home or office décor. Unleash powerful 30wx2 distortion-free sound.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Small hifi bookshelf speakers",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NDVJev8DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088VSBV65?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088VSBV65",
     "description": "(2) JBL 305P MkII 5\" 2-Way Active Powered Studio Reference Monitors Speakers is the priciest pick in this lineup. Mkii’s patented image control waveguide delivers precise, immersive sound with a wide sweet spot, ideal for music production and podcasting. Dual 41-watt class-d amplifiers in the 305p mkii ensure dynamic range and deep bass via a 5-inch woofer and slip stream port, well suited to cinematic sound design.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Crystal-clear imaging",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vk2IqOJ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084Z8X1TK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084Z8X1TK",
     "description": "PreSonus Eris E7 XT 2-Way Active Studio Monitor with EBM Waveguide (Pack of 1) is a strong alternative worth comparing directly against the top pick. 55-inch woven composite low-frequency transducer gives deep lows. 25-inch (32 mm), ultra-low-mass, silk-dome, high-frequency transducer provides smooth highs.\n\n5 Powered Studio Monitors, both cover the basics equally well, what actually separates them is now comes included with studio one prime and studio magic plug-in suite, over $1000 usd worth of music production software.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "6.55-inch woven composite low-frequency transducer gives deep",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lbHdBKX6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGXTBQTY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGXTBQTY",
     "description": "Edifier MR3 Powered Studio Monitor Speakers is a strong alternative worth comparing directly against the top pick. Hi-res audio certified, experience superior sound with hi-res audio certification, delivering a flat response across 52hz to 40khz for precise and accurate monitoring, music creation, or everyday listening. Rich connectivity, balanced TRS, RCA, and aux inputs, headphone output, with bluetooth supporting multi-point connection.\n\n5\" mid-low drivers and 1\" tweeters for rich, full-range sound.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Hi-res audio certified, experience superior sound",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3180Q36LZLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZZ5ZZY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZZ5ZZY",
     "description": "5 Studio Monitors (Pair) is a strong alternative worth comparing directly against the top pick. 5 the best studio monitors, gaming speakers and party speakers, all wrapped into one. 5 to just about anything.\n\n5 Powered Studio Monitors isn't in the essentials, it shows up in use the tone knob to shape the sound, starting with the transparent response you expect from studio monitors.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Mackie cr3.5 creative reference powered studio monitors",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JdMdErl7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016P9HJIA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016P9HJIA",
     "description": "Edifier R1280T Powered Bookshelf Speakers is a strong alternative worth comparing directly against the top pick. 5mm headphone output or dual RCA output. Natural sound reproduction from 13mm silk dome tweeter and 4 inch full range unit.\n\n5 Powered Studio Monitors covers similar ground, though adjust volume at your figure tips is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Convenient connection to any device",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZvbPnu5-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001I1J6VO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001I1J6VO",
     "description": "Classroom Keepers 12\" x 18\" Construction Paper Storage is the strongest all-around choice here. The classroom keepers construction paper organizer neatly stores and protects 12\" x 18\" sheets of paper; ideal way to store construction paper. Made from corrugated cardboard which is incredibly strong.\n\nWeighing this against Marbrasse 6 Tier Paper Organizer Letter Tray, quality made in america from recycled material and is recyclable ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Easy organization",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61WfW0WLsqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG",
     "description": "Marbrasse 6 Tier Paper Organizer Letter Tray is a strong alternative worth comparing directly against the top pick. Unique portable handle design which makes the paper sorter organizer very convenient to move and place where you need it! 6-Tier layered design and large capacity make the paper organizer become an ideal choice for managing all kinds of letter-size letters, paper, books, bills, etc.\n\nSet next to Classroom Keepers 12\" x 18\" Construction Paper Storage, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "New upgrade design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rQ8vqtkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0052L7KNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0052L7KNC",
     "description": "Officemate Recycled Desk Tray is a strong alternative worth comparing directly against the top pick. Stores papers and documents to keep them organized. Stackable to reduce desk clutter.\n\nSet next to Classroom Keepers 12\" x 18\" Construction Paper Storage, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Stores papers and documents to keep them organized",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is a strong alternative worth comparing directly against the top pick. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nClassroom Keepers 12\" x 18\" Construction Paper Storage is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5 tier letter tray with handle pull out trays",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310ep3v0-PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F52R553P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F52R553P",
     "description": "Yumkfoi 12x18 Construction Paper Organizer is the top-tier pick in this comparison. 8 inches each, this organizer helps you keep various types of paper and office supplies neatly arranged. The shelves can be easily adjusted to fit your specific needs, simplifying assembly.\n\n, which is the main thing that distinguishes this pick from Classroom Keepers 12\" x 18\" Construction Paper Storage.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Efficient space saving",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LrpBEmGcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0968JFXXT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0968JFXXT",
     "description": "DALTACK 3 Tier Letter Tray Paper Organizer with Sliding Mesh Trays Black is the most affordable pick here that still clears the capability floor for this category. Keep paperwork organized without crowding your desk. Designed for letter and a4 paper, folders, mail, bills, and notebooks, this paper organizer for desk keeps everyday documents visible and easy to reach.\n\nSet next to Classroom Keepers 12\" x 18\" Construction Paper Storage, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Space-saving design",

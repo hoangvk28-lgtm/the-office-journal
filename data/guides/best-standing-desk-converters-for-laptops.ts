@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eh8j3wCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3",
     "description": "Standing Desk Converter for one main reason. On value, which is worth weighing if cost is your deciding factor between the two. On the other side, Raising the laptop alone likely leaves the built-in keyboard too high for neutral typing.",
     "specs": [
       "26 inch platform"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "381",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eh8j3wCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0765BQ7RN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0765BQ7RN",
     "description": ", an ergonomic-focused brand, well suited to a laptop-plus-keyboard setup.\n\nOn the other side, Current price not confirmed, verify on listing.",
     "specs": [
       "Compact platform, gas-spring lift"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,550",
     "imageUrl": "https://m.media-amazon.com/images/I/51sPBSqTYXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCT6VS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCT6VS",
     "description": "Standing Desk Converter, pricing between it and Mount-It! Standing Desk Converter isn't directly comparable here.\n\nOn the other side, Larger footprint than the most compact laptop-only options.",
     "specs": [
       "36 inch platform"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "282",
     "imageUrl": "https://m.media-amazon.com/images/I/41EwRQZYUsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKGL1M7P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKGL1M7P",
     "description": "A 30 inch platform at a reasonable price, wide enough for a laptop and external keyboard without the largest footprint.\n\nThe real tradeoff against that pick: Not as compact as the smallest laptop-only options.\n\nOn the other side, Not as compact as the smallest laptop-only options.",
     "specs": [
       "30 inch platform, gas-spring lift"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "632",
     "imageUrl": "https://m.media-amazon.com/images/I/41Br1CxfavL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K",
     "description": "A single-top compact design well suited to laptop-only use where an external keyboard isn't a priority.\n\nHeight Adjustable Standing Desk Converter in this ranking, it's priced lower than Mount-It! Height Adjustable Standing Desk Converter.\n\nOn the other side, No separate keyboard tray; built-in laptop keyboard sits at platform height.",
     "specs": [
       "29 inch platform, single-top design"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "109",
     "imageUrl": "https://m.media-amazon.com/images/I/41azPSHnDnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4FN3SNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4FN3SNT",
     "description": "The lowest price in this comparison, a simple riser design suited to basic laptop elevation.",
     "specs": [
       "Adjustable height riser, simple design"

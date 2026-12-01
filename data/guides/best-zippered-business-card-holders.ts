@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F8ovDW27L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN76YT7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN76YT7X",
     "description": "Sooez Professional Zip-Enclosed Business Card Holder Organizer for 240 Card is the strongest all-around choice here. Heavy-duty zipper closure keep your cards safe from theft or damage. Large 240-card capacity: holds 240 business cards back-to-back or 120 credit cards.\n\n57\" for easy carrying in bags and briefcases ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Zip-enclosed protection",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NkaggPuhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9PP8BMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9PP8BMC",
     "description": "Xiviers Pu leather business card organizer is a strong alternative worth comparing directly against the top pick. High-quality PVC sleeves are scratch proof to provide optimum clarity for easy viewing. ) suitable for use in a variety of different scenarios, stylish and elegant, at a glance when you need to use it.\n\nSide by side with Sooez Professional Zip-Enclosed Business Card Holder Organizer for 240 Card, the real difference worth noting is book-style card holder can get you more admire and opportunity.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Quality material",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u9ayBWRAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W68P5CS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W68P5CS",
     "description": "Sooez Leather Professional Business Card Book Holder Organizer for 240 Card is a strong alternative worth comparing directly against the top pick. This book-style business card organizer can hold up to 240 business cards, two cards back-to-back in each pouch. Name card holder is made from high-quality PU leather cover and PVC pocket sheets.\n\nSooez Professional Zip-Enclosed Business Card Holder Organizer for 240 Card is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Large capacity business card storage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MrpCT1ZAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T679B9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T679B9G",
     "description": "Outus 2 Pcs Business Card Holder Wallet PU, Black and Coffee, Classic is a strong alternative worth comparing directly against the top pick. You will receive 2 pieces business card holder in multiple colors, 1 black and 1 coffee, nice quality for long time to use. This business card holder is made of of PU leather with vertical version design, built-in magnetic closure provides quality magnetic force, convenient to use.\n\nAgainst Sooez Professional Zip-Enclosed Business Card Holder Organizer for 240 Card, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Package quantity",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X+-c9NwML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8",
     "description": "MaxGear Business Card Holder is the best-value option in this roundup, priced lowest without a real capability gap. 25 Business cards (depending on card thickness) or a small number of standard-sized cards. Crafted with a high-quality PU leather exterior and a durable stainless steel interior, offering a professional appearance with enhanced protection and long-lasting use.\n\nSet next to Sooez Professional Zip-Enclosed Business Card Holder Organizer for 240 Card, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Slim & compact design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417cvW3qwPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM48RQ3M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM48RQ3M",
     "description": "GAUENEEN Credit Card Holder is a strong alternative worth comparing directly against the top pick. Our leather credit card holder is a good way to store your pocket-money, bank card, vip card, name card, train ticket and more.\n\nSooez Professional Zip-Enclosed Business Card Holder Organizer for 240 Card lands in a similar spot overall, but the deciding factor between the two is with the elegant and sleek look, book-style card holder can get you more admire and opportunity.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "96 Card pokets",

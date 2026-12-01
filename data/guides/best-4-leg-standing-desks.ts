@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,226 Amazon ratings",
     "reviews": "2,226 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ikoMgen5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9X3FDYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9X3FDYY",
     "description": "The HUANUO 32-inch desk is the pick when space is the limit: it gives push-button height adjustment and 4 memory presets in a footprint small enough for a dorm room or a corner.\n\nIt comes in a light walnut finish option. The listing doesn't state a leg configuration or a weight capacity.\n\nA 32-inch top fits a laptop or one small monitor; for two screens or monitor arms, a larger frame with a stated capacity is the safer choice.",
     "specs": [
       "Desktop: 32\" wide",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 4,345 Amazon ratings",
     "reviews": "4,345 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Wq-+TZNRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08C2LC3H2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08C2LC3H2",
     "description": "The TOPSKY is a frame-only kit with a lot of range for its price: it fits desktops up to 70.8 x 31.5 inches and is rated for 225 lb.\n\nThe listing describes a dual-motor, two-leg C-frame design, one motor per leg.\n\nYou need to supply your own top, and a wide top needs floor space to match.",
     "specs": [
       "Type: frame only",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 222 Amazon ratings",
     "reviews": "222 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XkTgfpQgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK3DD4F1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK3DD4F1",
     "description": "The Furmax is the simplest complete desk here: a 45 x 24-inch top in rustic brown, electric adjustment and 4 memory presets in one box, at a low price at the time of writing.\n\nAt 45 inches, it sits between the compact HUANUO and full-size desks.\n\nThe listing doesn't state a leg configuration or capacity, and it has less buyer feedback than several picks here.",
     "specs": [
       "Desktop: 45 x 24\", included",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 547 Amazon ratings",
     "reviews": "547 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41S5Krgo22L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQNV8WBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQNV8WBS",
     "description": "The ErGear frame covers the widest range of desktops, 44 to 90 inches, and has the highest capacity here at 264 lb.\n\nIts leg width adjusts to suit the top. It is a dual-motor frame without a desktop.\n\nMatch the frame width to your top rather than stretching to the extremes of the range. Like the other dual-motor frames, it is not described as a four-leg design.",
     "specs": [
       "Type: frame only",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 353 Amazon ratings",
     "reviews": "353 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/312SqhEUIaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D21VTP3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D21VTP3R",
     "description": "The HUANUO T-shaped frame puts its stability into the feet: T-shaped legs spread the base on a two-leg frame. It fits tops up to 75 x 35 inches and uses a brushless motor rated for 220 lb.\n\nHUANUO describes the steel as automotive-grade.\n\nT-shaped feet are not the same as four legs. On uneven floors, check that the feet have leveling adjustment.",
     "specs": [
       "Type: frame only",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 311 Amazon ratings",
     "reviews": "311 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41WJcV8uQrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVQMQMY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVQMQMY2",
     "description": "The FLEXISPOT E6 is the complete desk to choose if you want a full-size setup: a 55 x 28-inch top on a 3-stage dual-motor frame, rated for 220 lb, with memory presets.\n\nThe 3-stage columns give a wider height range than 2-stage frames; they are not extra legs, and the frame is a two-leg design.\n\nIt ships in two boxes and is more involved to assemble than the simpler desks, easier with a second person. It costs considerably more than the Furmax.",
     "specs": [
       "Desktop: 55 x 28\", included",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 763 Amazon ratings",
     "reviews": "763 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PnkwnA3VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DYF1SRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DYF1SRQ",
     "description": "The E6 Bamboo is the same 3-stage dual-motor frame and 220 lb rating as the standard E6, with a solid bamboo top in place of the laminate, on a white frame.\n\nThe bamboo is the reason to pay more: a warmer, natural surface.\n\nIt was the most expensive desk here at the time of writing and has the same two-box, two-person assembly as the standard E6.",
     "specs": [
       "Desktop: 55 x 28\", solid bamboo",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 7,239 Amazon ratings",
     "reviews": "7,239 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31+f1oDDjoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003M96GY0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003M96GY0",
     "description": "The Techni Mobili is not a desk frame at all: it is a rolling laptop cart on casters with manual sit-to-stand height adjustment and built-in storage, 22 x 16 x 46 inches in graphite.\n\nIt costs a fraction of any frame here, moves between rooms and has an extensive base of buyer feedback.\n\nIt suits a laptop and light accessories, not a monitor setup, and a cart on casters won't be as steady as a fixed desk.",
     "specs": [
       "Type: rolling cart on casters",

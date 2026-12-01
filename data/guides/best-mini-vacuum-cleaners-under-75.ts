@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ES4+OEA1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7FS8VFY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7FS8VFY",
     "description": "Vishui Mini Desk Vacuum Cleaner is the top pick in this comparison. Mini vacuum for desk is made of high quality clear plastic and acrylic panel, it feels and looks nice, the panel is similar to glass, with a chic display, stronger and safer. Mini vacuum cordless for desk easily cleans dust from desktops, computers, keyboards, and other surfaces; thanks to its handheld size, it effectively cleans hair and dust in different hard-to-reach places.\n\nAgainst Car Vacuum Portable Cordless, 18000Pa 4in1 Portable Handheld Cleaner Vacuum, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Elegant construction",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413qynouqQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGMX2MNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGMX2MNC",
     "description": "Car Vacuum Portable Cordless, 18000Pa 4in1 Portable Handheld Cleaner Vacuum is a strong alternative worth comparing directly against the top pick. Multifunctional 4-in-1 vacuum cleaner& air duster : our cordless vacuum cleaner comes with multiple accessories to meet all your different needs. Comes with a complete set of cleaning attachments (including brush heads, crevice tools, and extension tubes) to adapt to every cleaning scenario.\n\nAgainst Vishui Mini Desk Vacuum Cleaner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Multifunctional 4-in-1 vacuum cleaner& air duster",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GuMSUfWoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRNK6SSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRNK6SSP",
     "description": "AHNR 20000PA Handheld Car Vacuum Portable Cordless with Brushless Motor is a strong alternative worth comparing directly against the top pick. Car vacuum cleaner comes with a variety of accessories for blowing, sucking, and inflating multiple scenarios of use. Car vacuum cleaner uses brushless motor technology compared to ordinary brushed motors, it can effectively reduce wear and tear and extend the life of the car vacuum cleaner.\n\n95lb, equivalent to the weight of 1 bottle of coke.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "3-In-1 multi-function vacuum cleaner",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lwqNc+2LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS84C2VF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS84C2VF",
     "description": "Shop-Vac Wet/Dry Handheld Vacuum Cordless is a strong alternative worth comparing directly against the top pick. 5kpa suction power, this small vacuum is ideal for daily cleaning tasks, effectively removing dust, food crumbs, pet hair, and other debris from carpets, desks, hardwood floors, and upholstery. 2v lithium battery, this portable vacuum for car delivers up to 14 minutes of cordless cleaning, enough to clean a living room, bedroom, or entire car on a single charge.\n\nVishui Mini Desk Vacuum Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "5.5kpa suction power",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41piEH6-zyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJDN396G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJDN396G",
     "description": "ECBELLTX Car Vacuum 3 in 1 High Power Cordless Mini Vacuum Cleaner & Air Blower is a strong alternative worth comparing directly against the top pick. Powerful brushless motor & 3 adjustable speeds equipped with a state-of-the-art brushless motor, this vacuum reaches up to 25000pa strong suction, far more powerful than traditional brushed motors. ) to meet all your cleaning and multi-scenario needs.\n\nVishui Mini Desk Vacuum Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Powerful brushless motor & 3 adjustable speeds equipped with a state-of-the-art brushless motor",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31346D81uFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7YS4MW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7YS4MW4",
     "description": "Shark Cyclone PET Handheld Vacuum is the priciest pick in this lineup. Hypervelocity suction delivers deep- cleaning performance in a compact, lightweight design, ideal for tackling pet hair, carpet, upholstery, car interiors, and everyday messes wherever they happen. 6 lbs, this cordless handheld vacuum is effortless to carry, store, and maneuver from room to room, delivering powerful, reliable cleaning performance without the bulk or hassle.\n\nSet next to Vishui Mini Desk Vacuum Cleaner, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Hypervelocity suction delivers deep- cleaning performance in a compact",

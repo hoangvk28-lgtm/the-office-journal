@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "10",
     "imageUrl": "https://m.media-amazon.com/images/I/418aSHA0QpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMFTKZGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMFTKZGY",
     "description": "This actually charges 32 devices across 30 padded bays plus 2 bonus outlets, while securely locking exactly 30 at a time, a real distinction between charging capacity and storage capacity most competitors blur. 5W inches for screens up to 13 inches, with cable management slots built into the dividers and dedicated charger baskets.\n\nFull assembly is required, but front and back doors both open completely for full access to devices and cabling. The highest confirmed rating among true 30-device carts in this comparison, worth confirming current slot geometry against your specific device mix.\n\nThe standout detail is that 32 simultaneous charging outlets while only 30 occupy locked storage. Balancing that out, highest price among the true 30-device options.",
     "specs": [
       "30 bays + 2 bonus outlets (32 charged, 30 stored/locked)",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "9",
     "imageUrl": "https://m.media-amazon.com/images/I/41eKX9IVyVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCYJL44Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCYJL44Z",
     "description": "The lowest price of any confirmed 30-device cart here, a bit less than the Pearington pick, explicitly rated for mixed Chromebook, iPad, and laptop fleets. A strong price-to-capacity ratio if mixed-device support matters to your fleet. Explicitly supports mixed device types.",
     "specs": [
       "30-device capacity, mixed-fleet rated"
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "11",
     "imageUrl": "https://m.media-amazon.com/images/I/41H0UWGgsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZ7K2PVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZ7K2PVL",
     "description": "A reasonable middle option if you specifically want a K-12-marketed listing rather than a general mixed-fleet one.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "30-device capacity",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "12",
     "imageUrl": "https://m.media-amazon.com/images/I/41TgPDM2lGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PSJ5K6M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PSJ5K6M",
     "description": "A third manufacturer at the 30-bay tier, worth comparing directly against the POCHAR picks before standardizing.",
     "specs": [
       "30-bay capacity",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "12",
     "imageUrl": "https://m.media-amazon.com/images/I/41Xo3T0QfxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1LM3922?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1LM3922",
     "description": "An open (non-locking) design at 30-device capacity, generally faster for daily access than a locking cart, from the same POCHAR line as several other picks here.\n\nThe lowest rating in this comparison, so weigh the open-access convenience against that signal.\n\nOpen design likely speeds daily handout. That said, lowest rating among the true 30-device carts here.",
     "specs": [
       "30-device capacity, open design"
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "1",
     "imageUrl": "https://m.media-amazon.com/images/I/31jrRbuMCfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P2BBY72?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P2BBY72",
     "description": "Exceeds the 30-device target at 42 confirmed ports, included here for buyers who searched 30-device but actually want headroom for fleet growth.\n\nA significant price jump over the true 30-device options, reflecting genuine enterprise-tier build and support.",
     "specs": [
       "42-port AC charging (exceeds 30-device target)"
@@ -332,7 +332,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "13",
     "imageUrl": "https://m.media-amazon.com/images/I/31c1gVuEKlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2PB8LK1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2PB8LK1",
     "description": "Rated for up to 36 units rather than exactly 30, priced close to the true 30-device carts, worth considering if your fleet is closer to the mid-30s.\n\nRoom for growth past 30 devices at a similar price to the true 30-device carts.",
     "specs": [
       "Up to 36-unit capacity (exceeds 30-device target)"
@@ -354,7 +354,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31ZL16lhGFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1RWF2FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1RWF2FW",
     "description": "Explicitly stated at 30+2 bays, giving a small buffer above the exact 30-device target, at a higher price than the true 30-device picks.\n\nNo review history or confirmed rating in our data pull, so this is our lowest-confidence pick despite the extra bay buffer.\n\nThe standout detail is that small buffer above the exact 30-device target. Balancing that out, no review history or confirmed rating available yet.",
     "specs": [
       "30+2 bay capacity"

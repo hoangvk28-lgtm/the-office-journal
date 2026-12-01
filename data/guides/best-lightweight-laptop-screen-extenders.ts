@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,827 Amazon ratings",
     "reviews": "4,827 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "6\" Laptop Screen Extender New Upgraded Ultra-Thin & Light for one main reason. 6\" Laptop Screen Extender New Upgraded Ultra-Thin & Light, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Mid-range price relative to the most budget-focused picks.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 900+ Amazon ratings",
     "reviews": "900+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41IP6az7TyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5",
     "description": "Explicitly built around minimizing weight, one of the lighter triple-screen designs available given the ultra-thin panel construction.\n\nOn the other side, Triple-panel setup adds overall weight despite thin individual panels.",
     "specs": [
       "15.6-inch, ultra-thin and light build",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,288 Amazon ratings",
     "reviews": "1,288 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414VyKmpPFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWQZ1HT4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWQZ1HT4",
     "description": "A light single-panel design, its two-mode stand keeps the overall build simple rather than adding extra hardware weight.\n\n6\" Laptop Screen Extender New Upgraded Ultra-Thin & Light.\n\nOn the other side, Verify actual measured weight against your specific laptop bag limit.",
     "specs": [
       "Single-panel, two-mode stand support",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 700+ Amazon ratings",
     "reviews": "700+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51v0lF1WQ5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5",
     "description": "A compact build that keeps overall weight down through smaller panel dimensions rather than just thinner materials, appropriate for buyers who want a smaller footprint alongside lighter weight.\n\nOn the other side, Build robustness at this weight less proven than top picks.",
     "specs": [
       "Compact panel dimensions",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,463 Amazon ratings",
     "reviews": "3,463 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/516aprtQQ4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2",
     "description": "On the other side, Verify total weight against your specific bag capacity.",
     "specs": [
       "16-inch 1200P panel",

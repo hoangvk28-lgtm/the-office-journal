@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 44,144 Amazon ratings",
     "reviews": "44,144 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J41Z-k38L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47",
     "description": "Flat plug for genuine flush-wall clearance, paired with 8 outlets, 4 USB ports, and real 2700 joule surge protection.\n\nFlat plug for genuine flush-wall clearance. On price, it comes in below Surge Protector Power Strip 15 Ft Cord, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No USB-C port.",
     "specs": [
       "8 outlets, 4 USB ports, flat plug",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,431 Amazon ratings",
     "reviews": "6,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J0Gowt80L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM",
     "description": "A long 15ft braided cord with a flat plug, useful if your furniture is both flush against the wall and far from where you need the strip itself. 2 USB-C ports among 4 total.\n\nRotating plug orientation for your outlet.\n\nOn the other side, Higher price than basic flat-plug picks.",
     "specs": [
       "8 outlets, 4 USB ports (2 USB-C), flat plug",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 12,978 Amazon ratings",
     "reviews": "12,978 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31jROJAJWBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1DKN9HG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1DKN9HG",
     "description": "An affordable flat-plug option with 900 joules of disclosed surge protection, appropriate for basic behind-furniture placement without needing a large joule budget.\n\nOn the other side, Verify plug orientation for your outlet.",
     "specs": [
       "900 joules, flat plug",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 8,127 Amazon ratings",
     "reviews": "8,127 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM1NkEevL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC6GXZSV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC6GXZSV",
     "description": "8 outlets and 2 USB-C ports among 4 total, at an affordable price with a braided cord for durability behind furniture.\n\nThe real tradeoff against that pick: Strip body still needs its own space.\n\nOn the other side, Verify plug orientation compatibility.",
     "specs": [
       "8 outlets, 4 USB ports (2 USB-C), flat plug",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,583 Amazon ratings",
     "reviews": "6,583 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LXOWiw2vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ254SSR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ254SSR",
     "description": "A 10ft cord with a flat plug, a genuine middle ground between the standard 5-6ft picks and the longer 15ft option, useful for medium-distance behind-furniture routing.\n\nOn the other side, No USB ports confirmed.",
     "specs": [
       "10ft cord, flat plug",

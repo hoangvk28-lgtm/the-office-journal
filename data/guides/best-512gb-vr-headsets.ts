@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31azpEwrHiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV",
     "description": "TECKNET VR Headset for Phone is the top pick in this comparison. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Enjoy all-day comfort with the tecknet vr headset.\n\nMeta Quest 3 512GB is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is a strong alternative worth comparing directly against the top pick. Get our best gorilla tag bundle yet with this amazon exclusive deal. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display.\n\nSide by side with TECKNET VR Headset for Phone, the real difference worth noting is blend virtual objects with your physical space and experience two worlds at once in your vr headset.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mUaqdWrhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H",
     "description": "Meta Quest 3S 128GB is a strong alternative worth comparing directly against the top pick. Take gaming to a new level and blend virtual objects with your physical space to experience two worlds at once in your vr headset. Charge less, play longer and stay in the action with an improved battery that keeps up.\n\nTECKNET VR Headset for Phone covers similar ground, though upgrade your vr game system with 8gb of ram is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Take gaming to a new level and blend virtual",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CvooZpn+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX2SDKW9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX2SDKW9",
     "description": "Meta Quest 3 512GB + Meta Quest Digital Currency $25 is a strong alternative worth comparing directly against the top pick. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K infinite display. Blend virtual objects with your physical space and experience two worlds at once.\n\nElevate your play with 8gb of ram, which is the main thing that distinguishes this pick from TECKNET VR Headset for Phone.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience every thrill in breathtaking detail with sharp graphics and stunning 4K infinite display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hOmDgq4XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJV63WVB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJV63WVB",
     "description": "Quest 3 512GB + Elite Strap is the priciest pick in this lineup. Dive into virtual reality activities with the meta quest 3, offering a wide range of uses for an immersive experience. Store more games and apps with the 512gb memory storage capacity, providing ample space for your vr library.\n\nSet next to TECKNET VR Headset for Phone, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Versatile vr headset",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319PFtNQZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP",
     "description": "TECKNET VR Headset for Phone with Bluetooth Controller is a strong alternative worth comparing directly against the top pick. Comes with a responsive bluetooth controller for precise operation.\n\nAgainst TECKNET VR Headset for Phone, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Bluetooth controller for easy interaction",

@@ -114,7 +114,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31AJxkIUHkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Z8P4JZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Z8P4JZ2",
     "description": "The GS324P brings PoE to NETGEAR's 24-port unmanaged line, with 16 PoE+ ports and a 190W total budget plus dynamic allocation, striking a balance between port count and PoE-capable ports for mixed camera/AP/workstation deployments.\n\nDesktop or rack-mount flexibility and the same fanless energy-efficient design carry over from NETGEAR's non-PoE 24-port models.",
     "specs": [
       "24 ports, 16x PoE+ @190W total",
@@ -141,7 +141,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TZBEEfJSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082KNP2Y6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082KNP2Y6",
     "description": "3af/at, supporting bandwidth up to 16Gbps, with each port capable of delivering up to 30W simultaneously across the fleet.\n\nVLAN isolation across ports 1-24 reduces network traffic and improves security, while a rack-mountable design with industrial fan cooling and bilateral heat dissipation handles the thermal load of the higher power budget.",
     "specs": [
       "24x PoE ports @400W total, 2 uplinks",
@@ -168,7 +168,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lRw0mF7sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08J9ZC6J5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08J9ZC6J5",
     "description": "The TL-SG1428PE packs 24 PoE+ ports into a 28-port switch with a 250W total budget, 2 non-PoE Gigabit ports, and 2 SFP slots, managed through TP-Link's Easy Smart web interface for VLAN segmentation and traffic control.\n\nPoE Auto Recovery automatically restarts dropped devices without manual intervention, a genuine time-saver for a 24-camera or AP deployment where checking every port manually isn't practical.",
     "specs": [
       "24x PoE+ @250W total, 2 SFP slots",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/217fnUvhgbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CQPGXZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CQPGXZB",
     "description": "The GS524PP delivers a 300W PoE+ budget across 24 ports in NETGEAR's familiar fanless zero-configuration design, appropriate for larger camera or AP fleets that need real power headroom without a management interface.\n\n3az energy efficiency reducing running costs on non-PoE traffic.",
     "specs": [
       "24x PoE+ ports @300W total",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/212R6N2YEVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2JLGLWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2JLGLWQ",
     "description": "The GS724TP steps up to Smart Managed with 24 PoE+ ports (190W budget), 2 SFP ports for fiber expansion, and a useful year of NETGEAR Insight included for remote network management from anywhere.\n\nSNMP support via NMS 300 rounds out a feature set aimed at small businesses that need real visibility into a growing PoE deployment without jumping to a full Layer 3 enterprise switch.",
     "specs": [
       "24x PoE+ @190W + 2 SFP, smart managed",

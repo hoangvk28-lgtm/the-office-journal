@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11GnmMSKD-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9LM6CJD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9LM6CJD",
     "description": "Hisense 8,000 BTU DOE/SACC (10,000 ASHRAE) Portable Air Conditioner Dual Hose & is the top pick in this comparison. 8,000 BTU doe/SACC (10,000 ASHRAE). 3-in-1 operation - enjoy cooling, dehumidifying, and fan mode with our versatile 3-in-1 portable air conditioner.\n\nHeld up against Hisense 8,000 BTU Portable Air Conditioner with Dual Hose & Inverter, both cover the basics equally well, what actually separates them is dual-hose technology - dual hose technology provides faster, more efficient cooling and consistent room temperatures.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "8,000 BTU doe/SACC (10,000 ASHRAE)",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21HFgiQxlhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D94WL44L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D94WL44L",
     "description": "Hisense 8,000 BTU Portable Air Conditioner with Dual Hose & Inverter is a strong alternative worth comparing directly against the top pick. Provides faster cooling by eliminating the vacuum effect of standard portable air conditioners. Energy efficient, offering up to 40% more efficiency compared to traditional models.\n\nSide by side with Hisense 8,000 BTU DOE/SACC (10,000 ASHRAE) Portable Air Conditioner Dual Hose &, the real difference worth noting is achieves a noise level of 42 DB(a) when running in quiet mode for a peaceful environment.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Dual-hose design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E2RKFh16L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453",
     "description": "GrowthWing 14,000 BTU Smart WiFi Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Control your ac anytime through the app, voice commands, or the included remote.\n\nThe self-evaporating system reduces the need for manual drainage, providing up to 72 hours of drainage-free cooling in most environments, a detail worth checking closely before choosing between this and Hisense 8,000 BTU DOE/SACC (10,000 ASHRAE) Portable Air Conditioner Dual Hose &.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "12,000 BTU ASHRAE cooling power, an upgraded compressor",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mcucuXm1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NTXWX7S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NTXWX7S",
     "description": "9” Exhaust Hose is the most affordable pick here that still clears the capability floor for this category. This window kit keeps your room cool for longer and save electricity charges. This window sealing kit is made of pvc, which does not deteriorate easily and can be used year after year.\n\nFits for sliding window or sliding door, embed the plates into the window track and supplement with window seal strip to achieve a good sealing effect, which is the main thing that distinguishes this pick from Hisense 8,000 BTU DOE/SACC (10,000 ASHRAE) Portable Air Conditioner Dual Hose &.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Good sealing",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RBo4JlWDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VSP8PJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VSP8PJ",
     "description": "BLACK+DECKER Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 8,500 BTU (5,100 BTU SACC) portable air conditioner combines an air conditioner, dehumidifier and fan for all your cooling & ventilation needs in rooms up to 350 sq. Our room air conditioners provide fast, effective cooling for up to 350 sq.\n\nFeaturing a top-mounted control panel with LED display, this ac unit for bedroom allows you to easily manage your indoor air conditioner settings for personalized comfort, a detail worth checking closely before choosing between this and Hisense 8,000 BTU DOE/SACC (10,000 ASHRAE) Portable Air Conditioner Dual Hose &.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Three-in-one ac unit",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/212tYn978xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D63Y6F1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D63Y6F1L",
     "description": "Hisense 10,000 BTU Smart Inverter Portable Air Conditioner with Dual-Hose is the priciest pick in this lineup. 3-in-1 unit: this inverter portable air conditioner features powerful cooling at 10,000 btus, 3 fan speeds, and a dry mode for excess moisture removal to keep you comfortable in rooms up to 450 square feet. This unit's inverter capability saves energy and maintains stable temperatures at the desired level by varying the rotation speed of the compressor, making it run quieter as well.\n\nThis wi-fi enabled unit works with the connectlife app on your phone so you can adjust the settings wherever, whenever, a detail worth checking closely before choosing between this and Hisense 8,000 BTU DOE/SACC (10,000 ASHRAE) Portable Air Conditioner Dual Hose &.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "3-in-1 unit",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31y-INYEUSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6C91C6L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6C91C6L",
     "description": "Hisense Portable Air Conditioner with Heater 10000-BTU 115 Volt WiFi is a strong alternative worth comparing directly against the top pick. 4-in-1 operation: this model can operate in three modes (cool, heat, dehumidify and fan) to fit your needs. The hisense portable air conditioner operates at a low sound so that you can sleep soundly while keeping cool.\n\nHisense 8,000 BTU DOE/SACC (10,000 ASHRAE) Portable Air Conditioner Dual Hose & covers similar ground, though the control panel and remote control are simple and intuitive is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "4-in-1 operation",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21WdF8Efm4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPJFB4DW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPJFB4DW",
     "description": "Mora Mora by Hisense 6,000 BTU (DOE) is a strong alternative worth comparing directly against the top pick. Hassle-free, no-drain operation, designed for convenience, our unit automatically evaporates and expels condensation, eliminating the need for manual draining, even in humid conditions. Quick & easy setup, get up and running in no time with a straightforward installation process, no complex tools or professional assistance required.\n\nHisense 8,000 BTU DOE/SACC (10,000 ASHRAE) Portable Air Conditioner Dual Hose & covers similar ground, though intuitive controls for effortless comfort, easily adjust temperature, fan speed, and modes using the user-friendly control panel or the handy remote control, putting customized comfort at your fingertips is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Versatile 3-in-1 comfort, enjoy ultimate flexibility with three tailored",

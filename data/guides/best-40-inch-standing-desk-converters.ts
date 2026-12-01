@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41jeNZ2uiSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1",
     "description": "On price, it's actually priced above FLEXISPOT 40 Inch Electric Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires power outlet access, highest price in this comparison.",
     "specs": [
       "40 inch platform, electric push-button lift"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "214",
     "imageUrl": "https://m.media-amazon.com/images/I/4145NueHmqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H3NH6W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H3NH6W",
     "description": "A significantly lower price than VERSADESK's equivalent, still electric lift at the confirmed 40 inch width.",
     "specs": [
       "40 inch platform, electric lift"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41mkQi1Vv9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XVQ9YJN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XVQ9YJN",
     "description": "This VIVO listing is confirmed 42 inches in our data, close to but not exactly 40; included for buyers comparing nearby sizes who want VIVO's massive review pool.\n\nOn the other side, Confirmed at 42 inches, not exactly 40; verify against your specific need.",
     "specs": [
       "42 inch platform (verify against a strict 40 inch requirement)"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "73",
     "imageUrl": "https://m.media-amazon.com/images/I/41-0gh3MViL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX945CJZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX945CJZ",
     "description": "A confirmed 40 inch manual platform at a much lower price than the electric alternatives, from FlexiSpot.",
     "specs": [
       "40 inch platform, manual gas-spring lift"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,279",
     "imageUrl": "https://m.media-amazon.com/images/I/411LiqBlrgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTR12D3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTR12D3V",
     "description": "This Rocelco listing is confirmed at 45 inches, larger than our strict 40 inch category; included for buyers comparing nearby sizes who specifically want a retractable keyboard tray feature.\n\nOn the other side, Confirmed at 45 inches, not 40; verify against your specific desk space.",
     "specs": [
       "45 inch platform (verify against a strict 40 inch requirement)",

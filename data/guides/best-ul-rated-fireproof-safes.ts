@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XTyTneoXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JQ753YQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JQ753YQ",
     "description": "UL Classified for a full hour at 1700°F, this safe is also ETL verified to survive a 15-foot fall during a fire and remain closed, a specific structural-integrity test beyond just heat resistance. It's separately ETL verified for 24 hours in up to 8 inches of water.\n\n05 cu ft interior organized.",
     "specs": [
       "2.05 cu ft, UL 1hr at 1700°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BauXQBkfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUH94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUH94",
     "description": "UL Classified for a full hour at 1700°F, this SentrySafe lets you set your own combination directly on the keypad rather than a factory-preset code, at a substantial 85 lb weight backed by 4 live-locking bolts and a pry-resistant hinge bar.\n\n23 cu ft interior into distinct zones, useful for separating documents from smaller items rather than one open cavity.",
     "specs": [
       "1.23 cu ft, 85 lbs, UL 1hr at 1700°F",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vwOEUg7fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005P12F2K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005P12F2K",
     "description": "23 cu ft safe uses a dial combination rather than digital keypad, avoiding battery dependency entirely.\n\nFour live-locking bolts, steel construction, a pry-resistant hinge bar, and bolt-down hardware secure the interior, and SentrySafe backs it with a genuine fire/water damage replacement warranty, a meaningful protection beyond the rating itself.",
     "specs": [
       "1.23 cu ft, 86 lbs, UL 1hr at 1700°F",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WUsrhDxML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM",
     "description": "A flush-mounted lid design distinguishes this from SentrySafe's other small chests, sealing tighter against both fire and water intrusion. It's classified to protect documents, valuables, and digital media like CDs, DVDs, hard drives, and memory sticks together.\n\nThe privacy key lock and carrying handle keep this in the same portable-chest category as SentrySafe's other small units, and the dark gray finish is a genuine color alternative to the brand's more common black.",
     "specs": [
       "0.28 cu ft, flush-mounted lid design",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "This box pairs UL fire classification with genuine ETL water-submersion verification, addressing both hazards a home emergency can bring rather than fire alone. The spacious interior specifically fits hanging file folders for passports, birth certificates, and insurance records.\n\nA durable key lock with two included keys secures the lid during a fire event, and the compact footprint is designed to slide into closets or under desks while remaining portable enough to relocate quickly.",
     "specs": [
       "UL 1/2hr fire rating, ETL water-submersion verified",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-pqdzkxAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLGL8XSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLGL8XSY",
     "description": "Tested to 1800°F for a genuine 60 minutes, this safe uses a traditional mechanical key lock with no batteries, passcodes, or electronic components at all, a deliberate simplicity choice for buyers wanting zero digital dependency.\n\nA soft patented interior lining protects delicate items from scratches and light moisture, and three removable shelves organize the substantial interior, with factory-drilled mounting holes and included fire-resistant hole covers for unused openings.",
     "specs": [
       "60 min at 1800°F, mechanical key lock only",

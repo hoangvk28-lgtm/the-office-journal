@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mABHEKN8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00K4DS5KU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00K4DS5KU",
     "description": "The TL-SG108E brings TP-Link's Easy Smart management to 8 ports, supporting up to 32 simultaneous VLANs (out of 4K VLAN IDs), port mirroring, loop prevention, and cable diagnostics through a free web-based configuration utility.\n\nLayer 2 features like Link Aggregation add real throughput and redundancy options rarely found this low in the product line, backed by TP-Link's standard 3-year warranty.",
     "specs": [
       "8 ports, 32 simultaneous VLANs",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31g69LRlWUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKPNRFGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKPNRFGF",
     "description": "5G speeds to an Easy Managed switch that integrates into the wider Omada SDN ecosystem for centralized cloud management alongside Omada access points and gateways.\n\n5G port speeds and with the option to fold into a full Omada-controlled network if you're already running that platform.",
     "specs": [
       "8x 2.5G ports, Omada managed",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BVaYGssHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0721V1TGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0721V1TGV",
     "description": "The TL-SG1016PE pairs 8 PoE+ ports (150W budget) with 8 non-PoE Gigabit ports and Easy Smart web-based management, adding overload protection that disables lower-priority ports automatically if total draw hits the 150W ceiling.\n\nVLAN segmentation and PoE Auto Recovery round out a feature set that bridges unmanaged simplicity with real network security, backed by TP-Link's 3-year warranty and free expert support.",
     "specs": [
       "8x PoE+ @150W + 8 non-PoE ports",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MZRiYMZjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD",
     "description": "The GS308E scales NETGEAR's Easy Smart management to 8 ports, with a cross-platform web GUI on Windows, Mac, or Linux rather than a Windows-only utility some competing managed switches require.\n\nUp to 64 VLANs, QoS, IGMP snooping, and port mirroring keep traffic organized, while auto DoS prevention, loop detection, and broadcast storm control add real stability protections, all in a rugged fanless housing running at 0 DBA.",
     "specs": [
       "8 ports, up to 64 VLANs",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E0Rf5SqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN6FL5S5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN6FL5S5",
     "description": "5G network cards, an honest caveat that clarifies a common point of confusion about multi-gig switches.",
     "specs": [
       "8x 2.5G ports + 1x10G SFP+ uplink",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21D43ld32cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08X6GQC6C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08X6GQC6C",
     "description": "The FortiSwitch 124F is a fanless Layer 2 switch with 24 Gigabit ports and 4 SFP+ uplinks, built to integrate tightly with Fortinet's Security Fabric through FortiLink, letting you manage the switch directly from a FortiGate firewall's interface.\n\nThis single-pane-of-glass management gives complete visibility into users and devices regardless of connection type, positioning it for SD-Branch deployments that want security and network access converged into one dashboard.",
     "specs": [
       "24 GE + 4 SFP+ ports, fanless",

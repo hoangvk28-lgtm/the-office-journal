@@ -170,7 +170,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yaJir8URL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WLD32RP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WLD32RP",
     "description": "2Wh, wired to four DC 12V ports, one DC 9V port, and two USB ports (one with 18W PD). TalentCell caps continuous draw at 37W and is explicit that pushing past it will drain the pack fast rather than protect the load.\n\n1mm barrel, which fits most routers but not all; TalentCell tells buyers up front to check their device's port size before ordering since a mismatched connector needs a separate cable. 6V/2A charger, no USB-C PD cable included despite the USB-C port.\n\nThe standout detail is that four separate 12V ports for multi-device setups. Balancing that out, 37W continuous limit is lower than its capacity might suggest.",
     "specs": [
       "27,000mAh / 97.2Wh (12-cell)",
@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CNQauTYFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP693BWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP693BWD",
     "description": "5A port, positioned by RGTTOTG as its newest revision as of late 2024. The standout claim is a 0-second switchover, the listing states the connected device doesn't need to restart when mains power drops, unlike UPS designs with a brief relay-switching gap.\n\n6Wh is on the lower end of this cluster's range. Treat the zero-second-switchover claim as manufacturer-stated rather than independently verified.\n\nSmallest, lightest footprint in this cluster. 6Wh capacity is on the low end for the price.",
     "specs": [
       "8,000mAh / 29.6Wh battery",

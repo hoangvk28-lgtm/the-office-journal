@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,226 Amazon ratings",
     "reviews": "2,226 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ikoMgen5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9X3FDYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9X3FDYY",
     "description": "The HUANUO 32-inch is the smallest complete desk here and the least expensive at the time of writing, with electric adjustment and 4 memory presets in a light walnut finish.\n\nIts compact footprint suits a dorm room or tight corner.\n\nThe top is fixed, and 32 inches suits a laptop or one small monitor rather than a dual-screen setup.",
     "specs": [
       "Desktop: 32\" wide, included",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,747 Amazon ratings",
     "reviews": "1,747 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41k4VBjAQzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWMNPW7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWMNPW7D",
     "description": "The Veken gives a 55-inch surface, enough for two monitors, for close to the price of the 48-inch desks at the time of writing. It comes in white with electric adjustment.\n\nIt has a substantial base of buyer feedback.\n\nThe listing summary doesn't give depth or preset count, and white shows scuffs more readily.",
     "specs": [
       "Desktop: 55\" wide, included",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 11,572 Amazon ratings",
     "reviews": "11,572 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415He+cLvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B41YH9B6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B41YH9B6",
     "description": "The ErGear is the standard-size default: 48 x 24 inches in black, with electric adjustment, and the largest base of buyer feedback in this guide, which is broadly positive.\n\nIt was among the lowest-priced full-size desks at the time of writing.\n\nAt 24 inches deep, space is tight for a monitor, keyboard and accessories together, and it has no built-in power.",
     "specs": [
       "Desktop: 48 x 24\", included",
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 8,463 Amazon ratings",
     "reviews": "8,463 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418JjdqdnpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8MHPVPH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8MHPVPH",
     "description": "The FEZIBO is chosen mainly for looks: a maple-tone splice-board top on a white frame, 48 x 24 inches, with electric adjustment and a solid base of buyer feedback.\n\nA splice board is made from joined panels, so there's a visible seam.\n\nIf you plan to clamp a monitor arm, check the top's thickness on the listing; the summary doesn't state it.",
     "specs": [
       "Desktop: 48 x 24\" splice board, included",
@@ -157,7 +157,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,316 Amazon ratings",
     "reviews": "5,316 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41oErF+y4gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZ7GXM4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZ7GXM4M",
     "description": "The Claiks is the warm-toned counterpart to the FEZIBO: a rustic brown splice-board top on a black steel frame, the same 48 x 24-inch size and price at the time of writing.\n\nFunctionally it lines up with the FEZIBO and ErGear, so choose on finish.\n\nBuyer feedback is slightly less positive than for the similarly priced desks, and the splice-board top has a seam.",
     "specs": [
       "Desktop: 48 x 24\" splice board, included",
@@ -187,7 +187,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 155 Amazon ratings",
     "reviews": "155 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rUtvN6YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS9B1X5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS9B1X5X",
     "description": "The Huuger 47 x 24 builds power into the frame: outlets and a USB-C port mean no extension lead across the desk. It has 4 height presets and a steel frame.\n\nIt costs slightly more than the plain 48-inch desks at the time of writing.\n\nIt has the least buyer feedback here, and its 24-inch depth is tight for accessories.",
     "specs": [
       "Desktop: 47 x 24\", included",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 555 Amazon ratings",
     "reviews": "555 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41oHg37v77L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT3Y1X96?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT3Y1X96",
     "description": "The Huuger 55 x 28 is the deepest desk here at 27.6 inches, which leaves room for a keyboard and a monitor arm base without crowding the front edge. It comes in rustic brown with two hooks.\n\nIt has 3 height presets.\n\nIt needs more floor space than the other desks and has one fewer preset than the 4-preset models.",
     "specs": [
       "Desktop: 55 x 28\" (27.6\" deep), included",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 598 Amazon ratings",
     "reviews": "598 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41daFWT9JPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNH9SQT7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNH9SQT7",
     "description": "The VIVO is not a desk at all: it is a 42-inch converter that sits on your existing desk and includes a built-in dual monitor stand for 13- to 30-inch screens.\n\nIt suits renters or anyone who wants sit-stand use without replacing a desk.\n\nIt was the most expensive option here at the time of writing, needs a desk underneath, and takes up desktop depth.",
     "specs": [
       "Type: tabletop converter",

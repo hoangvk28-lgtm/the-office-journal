@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X9mnJSCvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3ZBLF8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3ZBLF8Z",
     "description": "Silkland 6 Pack Snap-Lock Cable Clips is the strongest all-around choice here. Featuring an upgraded large snap-lock design, our unique mechanism locks tight and holds cables securely, unlike magnetic clips or spring cable clips that let wires pop out. Unlike fixed cord organizers that lock cables at one angle, our 360° rotatable cord holder lets you route them where you want with smooth, effortless rotation.\n\nAGPTEK 8 Pack Magnetic Cable Clips is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "One-handed snap lock & 70° open angle",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41f2tBUBZCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXZDFMK7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXZDFMK7",
     "description": "AGPTEK 8 Pack Magnetic Cable Clips is a strong alternative worth comparing directly against the top pick. Upgraded magnetic wire clips, securely hold cable never falling, unique magnetic cable organizer, firmly holds and locks cables, 1s pull and relax. The cable clips wire management adopts a unique 360° rotating base.\n\nSilkland 6 Pack Snap-Lock Cable Clips is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Magnetic clamp design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NnpR5v8IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4LNJKZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4LNJKZH",
     "description": "Lamicall 6Pack Cord Organizer is a strong alternative worth comparing directly against the top pick. Our cord holder clips feature an innovative spring open-close mechanism, combine with the unique design of the spring's 60° rotation shaft and thoughtful angled opening. Unlike ordinary 3m adhesive tapes, our cable holder organizer utilizes the acrylic adhesive that is stronger and leaves no residue when removed.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Spring locking design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MHdY3ncDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBVCL44N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBVCL44N",
     "description": "Lamicall 8 Pack Cord Organizer is a strong alternative worth comparing directly against the top pick. Our cord holder clips feature an innovative spring open-close mechanism, combine with the unique design of the spring's 60° rotation shaft and thoughtful angled opening. Unlike ordinary 3m adhesive tapes, our cable holder organizer utilizes the stronger acrylic adhesive.\n\n55\", 3g ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "1S spring-lock design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k966wKO6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ",
     "description": "Lamicall 6 Pack Rotatable Cord Organizer is a strong alternative worth comparing directly against the top pick. Tired of cables getting stuck or popping out with traditional clips? Our cord holder clips are equipped with a spring open-close mechanism that combines a 60° rotation shaft and a thoughtfully angled opening.\n\nSilkland 6 Pack Snap-Lock Cable Clips covers similar ground, though tired of sticky mess and damaged surface from ordinary adhesive? Is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Tired of cables getting stuck or popping out with traditional clips",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416y1ZuvtkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCY91T4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCY91T4J",
     "description": "Daisyhome Rotatable Cord Organizer is a strong alternative worth comparing directly against the top pick. Rotate the cable organizer smoothly to guide cords left, right, up, or down, no more tangled messes or cords popping out unexpectedly. Easy 1-hand use: just press cables into the extra-wide opening, springs snap shut securely but open easily when needed.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Spin it any way you need",

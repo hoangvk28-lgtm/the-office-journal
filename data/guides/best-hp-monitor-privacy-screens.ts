@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "245",
     "imageUrl": "https://m.media-amazon.com/images/I/41bBVV2-y7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXL2YK6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXL2YK6R",
     "description": "The only pick in this comparison that explicitly lists HP among its stated compatible brands, alongside Dell, Asus, Acer and Samsung, at a confirmed 24 inch, 16:9 fit.\n\nExplicitly lists HP among stated compatible brands. On price, it comes in below Peslv [2-Pack] 24 Inch Privacy Screen for Computer Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Compatibility is general 24 inch 16:9 sizing, not HP certification.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51LJJ4eL26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW",
     "description": "Doesn't name HP specifically, but this is the most reviewed 24 inch 16:9 filter in our broader research, and HP's most common 24 inch business monitors use this standard aspect ratio.\n\nOn the other side, Does not specifically name HP, verify your model's dimensions directly.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "938",
     "imageUrl": "https://m.media-amazon.com/images/I/31DjyuCBmWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP",
     "description": "On the other side, Does not specifically name HP, verify your model's dimensions directly.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/41k059xiB9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8",
     "description": "Some of HP's smaller and older business monitors use a 16:10 aspect ratio rather than 16:9, and this pick is specifically sized for that ratio at 22 inches.\n\nThe real tradeoff against that pick: Only fits 16:10 monitors, confirm your HP model's exact aspect ratio first.\n\nOn the other side, Only fits 16:10 monitors, confirm your HP model's exact aspect ratio first.",
     "specs": [
       "22 inch, 16:10 aspect ratio",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "370",
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW",
     "description": "The lowest price for a 24 inch 16:9 filter across our research, a reasonable choice if you're testing whether a privacy filter is worth it before buying a pricier option.\n\nOn the other side, Does not specifically name HP.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "189",
     "imageUrl": "https://m.media-amazon.com/images/I/41JfBJ04jjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJBHHGPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJBHHGPG",
     "description": "A competitively priced 24 inch 16:9 2-pack, worth comparing directly against the IPROKKO top pick since both are similarly priced.",
     "specs": [
       "24 inch, 16:9 aspect ratio",

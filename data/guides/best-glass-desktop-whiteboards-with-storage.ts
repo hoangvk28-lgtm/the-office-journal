@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "1,020",
     "imageUrl": "https://m.media-amazon.com/images/I/41KvzD4pxFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093B83ZSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093B83ZSN",
     "description": "Highest rating in this comparison, with genuine organizer compartments and a to-do list section built into the glass board, not just a marker groove.",
     "specs": [
       "Glass surface with organizer compartments",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "723",
     "imageUrl": "https://m.media-amazon.com/images/I/31W4Q2LBraL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PHHT8DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PHHT8DM",
     "description": "The same core storage design as the top pick, at the same price — check the current listing for any accessory differences between the two.",
     "specs": [
       "Glass surface with organizer compartments"
@@ -173,7 +173,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "1,524",
     "imageUrl": "https://m.media-amazon.com/images/I/41aTFk156tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8",
     "description": "The largest review base among the glass options here, designed for keyboard-adjacent placement with integrated storage, at the highest price in this comparison.",
     "specs": [
       "Glass surface, keyboard-stand design with storage"
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "2,500",
     "imageUrl": "https://m.media-amazon.com/images/I/41+-w5AGGrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN",
     "description": "The largest review base in this entire comparison at 2,500 reviews, slightly cheaper than the top-rated keyboard-stand pick with a similar storage design.",
     "specs": [
       "Glass surface with storage"
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "287",
     "imageUrl": "https://m.media-amazon.com/images/I/41p7y7rrfnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL42YP8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL42YP8H",
     "description": "The cheapest glass-with-storage option in this comparison, though with a noticeably lower rating and smaller review base than the other picks — worth reading current feedback before choosing this over the Varhomax or TSJ options.",
     "specs": [
       "Glass surface with storage"

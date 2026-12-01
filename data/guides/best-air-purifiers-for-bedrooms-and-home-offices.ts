@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "True HEPA H13 filtration quoted at 24dB.\n\nA combined bedroom-office space runs near-continuous occupancy, calculate filter replacement against this heavier real-world usage rather than assuming daytime-only or nighttime-only schedules.\n\nThe standout detail is that true HEPA H13 filtration. Balancing that out, no night mode confirmed for sleep-specific dimming.",
     "specs": [
       "True HEPA H13 filter",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Smart app control useful for scheduling different modes between nighttime sleep and daytime work in the same combined space.\n\nIf this offers a night mode, understand it's a sleep benefit that could be counterproductive if left engaged during daytime home-office use, reducing effective CADR when you need it most.\n\nLarge rated coverage for a combined-use space.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 44,671 Amazon ratings",
     "reviews": "44,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31e6d46ZnyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R",
     "description": "These are different noise-tolerance contexts, verify this design's noise level at the speed needed for real air changes works for both your sleep and your calls.\n\nQuiet-focused design relevant to both sleep and calls. Both are worth keeping in mind before deciding.",
     "specs": [
       "Small, quiet-focused design",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 10,110 Amazon ratings",
     "reviews": "10,110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31CcBFzC6wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4",
     "description": "Calculate filter loading against near-24/7 combined-space occupancy rather than assuming a lighter single-purpose schedule.",
     "specs": [
       "HEPA filtration",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 105,576 Amazon ratings",
     "reviews": "105,576 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ezUHfn5wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FJ678YK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FJ678YK",
     "description": "Voice control convenience doesn't change the underlying noise-context math, verify the actual DB level at your typical operating speed suits both use cases.\n\nSmart and voice control for hands-free adjustment day or night. That said, smaller rated coverage than premium picks.",
     "specs": [
       "Smart and voice control",

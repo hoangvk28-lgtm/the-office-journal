@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41KVUYtCF9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G9C4S2MG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G9C4S2MG",
     "description": "For home labs with a dedicated 10-inch rack, this shelf works across Dell, Lenovo, and HP mini PCs with cable-routing cutouts, the most flexible rack-format option in this comparison.\n\nWidest confirmed brand compatibility for a rack shelf. On price, it's actually priced above SplashNColor Mac mini Rack Mount for 10 Inch Server Rack, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires an existing 10-inch rack.",
     "specs": [
       "1U, 10 inch rack shelf",
@@ -215,7 +215,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31qkrJ347eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTWYJTR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTWYJTR8",
     "description": "A half-width rack shelf, useful for home labs where you want to pack more devices per rack unit.\n\nOn the other side, Half-width sizing limits which mini PC chassis fit.",
     "specs": [
       "Half-width, 10 inch rack shelf"
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "702",
     "imageUrl": "https://m.media-amazon.com/images/I/41nWvL8pqlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG",
     "description": "On the other side, Not a rack-format product if you specifically want rack organization.",
     "specs": [
       "Fits 0.65-2.55 in device depth",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "190",
     "imageUrl": "https://m.media-amazon.com/images/I/31l-EL12D-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM",
     "description": "The highest rating in this comparison, useful for a home-lab node mounted directly to a wall in a closet or utility space rather than a formal rack.\n\nThe real tradeoff against that pick: Not a rack-format product.\n\nOn the other side, Not a rack-format product.",
     "specs": [
       "Wall mount or VESA behind-monitor mount"
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31mtZrZsgiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2Y8B6J3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2Y8B6J3",
     "description": "The cheapest option in this comparison, a simple wall-mounted shelf that also accommodates a router, useful for a minimal home-lab setup with a mini PC and networking gear together.\n\nOn the other side, Not a rack-format product.",
     "specs": [
       "Adjustable wall mount shelf",

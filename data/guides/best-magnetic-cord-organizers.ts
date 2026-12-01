@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K7jjDw8mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGRQYCPT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGRQYCPT",
     "description": "JOYROOM 9 Pack Magnetic Cable Clips Cord Organizer Adhesive Wire Management is the strongest all-around choice here. 5 mm) can hold most cables, such as phone charging cables, USB cords, HDMI thick cables, computer power cords, etc. The unique magnetic opening and closing cable clip design allows you to place and remove cables with only one hand.\n\n9 Pack Cord Organizer Magnetic Cable Clips Adhesive Wire Management 1s Lock covers similar ground, though joyroom cable organizer could hold cables in place firmly and keep them off the floor is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "7.5 Mm well suited cable slot diameter: diameter of 0.3 inches",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dUxv8gQhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7",
     "description": "9 Pack Cord Organizer Magnetic Cable Clips Adhesive Wire Management 1s Lock is a strong alternative worth comparing directly against the top pick. Secure magnetic grasp opening and closing allow easy cord in, and powerful magnetic lock the organizer firmly to hold any charging head without falling off, more convenient to pull the cables out for smoothly using. Please clean the desired surface with rubbing alcohol (not household cleaners) before sticking, keep pressing for 30 seconds to enhance the adhesion of the sticky pad.\n\nSet next to JOYROOM 9 Pack Magnetic Cable Clips Cord Organizer Adhesive Wire Management, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Keeping all cords organized",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ebUhGvhHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH159ZNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH159ZNT",
     "description": "JOYROOM 9 Pack Magnetic Cable Clips is a strong alternative worth comparing directly against the top pick. 5 mm) can hold most cables, such as phone charging cables, USB cords, HDMI thick cables, computer power cords, etc. The unique magnetic opening and closing cable clip design allows you to place and remove cables with only one hand.\n\nJOYROOM 9 Pack Magnetic Cable Clips Cord Organizer Adhesive Wire Management covers similar ground, though joyroom cable organizer could hold cables in place firmly and keep them off the floor is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "7.5 Mm well suited cable slot diameter: diameter of 0.3 inches",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41l3fxjJWkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CSSHXT6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CSSHXT6",
     "description": "SUNFICON 6 Pack Magnetic Cord Organizers Cable Clips Cable Straps Silicone is a strong alternative worth comparing directly against the top pick. Whether you need to keep your laptop cables and cords from becoming a hazard, or just keep your desk clear from trailing charging cables. Includes 6 silicone headphone and cable organizers back to school suppliers compatible with all mobile devices and accessories.\n\nJOYROOM 9 Pack Magnetic Cable Clips Cord Organizer Adhesive Wire Management is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Organize your life",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kVl8-QdfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBWS9PPX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBWS9PPX",
     "description": "Fironst Reusable Silicone Magnetic Cable Ties is the premium option here, positioned above the rest on price. These silicone cable ties feature built-in strong magnets on both ends. Our magnetic cable ties are made of high-quality silicone, which is soft, flexible, and wear-resistant.\n\nSet next to JOYROOM 9 Pack Magnetic Cable Clips Cord Organizer Adhesive Wire Management, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Cord organizer with magnet design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51SvhSAiskL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V5H5X8K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V5H5X8K",
     "description": "Silicone Magnetic Cable Ties is a strong alternative worth comparing directly against the top pick. Our updated magnets and exterior design are integrated with a semi-packaged design. The package includes 24 silicone magnetic cable organizers in 8 colors (yellow, green, white, purple, gray, red, rose red, pink), with each cable color having 3 packs.\n\nThe gap between this and JOYROOM 9 Pack Magnetic Cable Clips Cord Organizer Adhesive Wire Management isn't in the essentials, it shows up in colorful, eye-catching, funny, and widely applicable.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Magnetic cable ties material",

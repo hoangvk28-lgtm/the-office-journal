@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EAoLV9pQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM4VGTS8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM4VGTS8",
     "description": "This dock's listing specifically breaks down display support by exact platform and chip: dual 6K@60Hz on MacBook Pro/Max chips, single 8K@60Hz on all M4 silicon, and triple 8K@30Hz or 4K@144Hz on Windows Thunderbolt 5 laptops, packed into an 11-in-1 design that avoids the bulk of a full 20-port dock. Its Thunderbolt Share feature lets two Windows 11 PCs share screens, keyboards, mice, storage, and files directly over the Thunderbolt connection.\n\nCompared to the CalDigit and OWC picks below, this one's Cable Matters EZ Dock Software adds MAC address pass-through specifically for smooth online gaming and streaming, a software-level feature the hardware-only competitors in this comparison don't offer.\n\nBest for buyers who want a detailed per-chip display breakdown and Thunderbolt Share PC-to-PC connectivity in a compact 11-port design.",
     "specs": [
       "11-in-1 ports, 140W PD, 2.5G Ethernet",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31A6WwQw03L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR6SQYNS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR6SQYNS",
     "description": "2 PCIe Gen 4 x4 and Gen 3 slot supports both high-capacity NVMe SSDs and compatible PCIe-based modules like AI accelerators, a more flexible expansion slot than a storage-only NVMe bay. Its Thunderbolt Share feature connects two PCs to share files, devices, and control with low latency and no network required, letting one keyboard and mouse run both computers.\n\nCompared to the Cable Matters pick above, this one packs Nano and Standard security lock slots directly into its compact chassis, a physical security feature aimed specifically at shared office or coworking environments where the dock might be left unattended.\n\nBest for professionals who want built-in NVMe and PCIe module expansion in a compact, security-lockable dock.",
     "specs": [
       "Built-in M.2 PCIe Gen 4x4/Gen3 slot, AI module support",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QKkkmqqhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX8FS8KC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX8FS8KC",
     "description": "This dock's listing specifically states its compact 9-port design still delivers 90W sustained power delivery across all connected devices simultaneously, backed by a 180W power supply, showing that a smaller port count doesn't necessarily mean a compromise on power reliability. Its Bandwidth Boost feature shifts up to 120Gb/s toward displays when ultra high-refresh monitors are connected.\n\nCompared to the Cable Matters and HyperDrive picks above, this one's Offline Charging feature lets connected devices keep charging even when the hub isn't connected to a host computer, a useful feature for a compact dock that might double as a bedside or travel charging station.\n\nBest for buyers who want sustained power delivery and offline charging in the smallest port count of this comparison.",
     "specs": [
       "9 total ports, 90W sustained PD across all devices",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BnpkMKwqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPKL911T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPKL911T",
     "description": "This hub's fanless aluminum enclosure is specifically designed for quiet, cool operation without active cooling components, making it the smallest and most minimalist pick in this comparison at a small 3-inch by 6-inch by 1-inch footprint. Its listing specifically states it can create three separate daisy chains of devices, even bus-powered ones, removable from one chain without affecting the others.\n\nCompared to the Cable Matters, HyperDrive, and CalDigit picks above, this one is the lowest price in this comparison by a wide margin while still delivering genuine 140W laptop charging and up to three 8K displays through daisy-chained connections.\n\nBest for buyers who want the smallest physical footprint and lowest price while still getting genuine 140W charging.",
     "specs": [
       "5 ports, fanless aluminum enclosure, 3\"x6\"x1\" footprint",

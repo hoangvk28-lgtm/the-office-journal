@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "True HEPA H13 filtration at a quoted 24dB, though check this figure against the speed needed for real air changes in a furnished room.\n\nA furnished home office with a closed door reduces effective coverage below the open-room CADR rating, size up from the manufacturer's nominal square footage claim for your specific room.",
     "specs": [
       "True HEPA H13 filter",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Rated up to 1875 square feet in open-room conditions, genuine extra headroom for a furnished home office where effective coverage falls below the open-room rating. Smart controls for app-based monitoring.\n\nEven with this large rated coverage, a closed-door furnished office still reduces effective air changes, this headroom helps offset that gap.\n\nThe standout detail is that smart app control for monitoring. Balancing that out, higher price than compact alternatives.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "Auto and Eco modes plus a 3-year warranty.\n\nAir quality monitor readings reflect conditions near the unit's own intake, which may not represent the whole furnished room, especially with a desk and shelving nearby.\n\nBuilt-in air quality monitor for real-time feedback.",
     "specs": [
       "Up to 1748 sq ft rated (open room)",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pCHKKqN2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01728NLRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01728NLRG",
     "description": "The same proven design as the black Coway pick in a white finish, appropriate if you want this model's air quality monitor and warranty in a lighter aesthetic for your home office.\n\nSame considerations apply, monitor readings reflect intake-proximity conditions, and effective coverage in a furnished room falls below the open-room rating.\n\nAir quality monitor for real-time feedback. Both are worth keeping in mind before deciding.",
     "specs": [
       "Up to 1748 sq ft rated (open room)",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 10,110 Amazon ratings",
     "reviews": "10,110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31CcBFzC6wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4",
     "description": "Verify whether this specific listing uses certified True HEPA or a looser 'HEPA-type' claim before assuming premium filtration performance.",
     "specs": [
       "HEPA filtration",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 105,576 Amazon ratings",
     "reviews": "105,576 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ezUHfn5wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FJ678YK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FJ678YK",
     "description": "Voice control convenience doesn't change the underlying CADR-vs-furnished-room math, still size up from the open-room rating for your actual home office.\n\nSmart and voice control for hands-free adjustment. That said, smaller rated coverage than premium picks.",
     "specs": [
       "Smart and voice control",

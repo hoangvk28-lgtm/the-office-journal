@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xFHYFhxLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT7BT4FF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT7BT4FF",
     "description": "16-in-1 Indoor Air Quality Monitor is the top pick in this comparison. 5, pm10, tvoc, hcho, carbon dioxide, temperature and humidity, covering 7 core ambient indicators. One button controls power on/off and °c/°f unit switching; double tap to turn off the built-in audio prompt.\n\nCO2 Monitor Air Quality Monitor Indoor Temperature Humidity Meter (White) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "16-In-1 comprehensive air quality tracking",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eLqSZ9vTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H94XM9KC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H94XM9KC",
     "description": "CO2 Monitor Air Quality Monitor Indoor Temperature Humidity Meter (White) is a strong alternative worth comparing directly against the top pick. This air quality monitor is small and thin, easy to carry. Multifunctional co2 monitor: not only detect co2 levels, but also monitor the current temperature and humidity in real time.\n\nHighly versatile and finds application in various settings, a detail worth checking closely before choosing between this and 16-in-1 Indoor Air Quality Monitor.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Battery powered, small and portable",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u0JXRgaEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1K7GNPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1K7GNPM",
     "description": "Temtop M10+ 6-in-1 CO2 Meter & Indoor Air Quality Monitor is the top-tier pick in this comparison. 5, tvocs, temperature, and humidity in one compact device. Utilize the temtop app for air quality updates, historical data analysis, and convenient device calibration, all from your smartphone.\n\n16-in-1 Indoor Air Quality Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Indoor air quality monitor with temperature & humidity tracking: monitor co2",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gA8PShDZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKNCS3SR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKNCS3SR",
     "description": "Air Quality Monitor is the best-value option in this roundup, priced lowest without a real capability gap. Real-time 5-in-1 air quality monitor: this detector simultaneously measures co2, for maldehyde, and tvoc levels with a semiconductor sensor. Equipped with an advanced internal chipset that accurately captures minute electrical signals from the electrochemical reaction process.\n\nSet next to 16-in-1 Indoor Air Quality Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Real-time 5-in-1 air quality monitor",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KtH6aVDJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FL2LFR3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FL2LFR3S",
     "description": "KETOTEK CO2 Monitor Indoor Air Quality Meter is a strong alternative worth comparing directly against the top pick. No need to worry about air quality anymore.\n\nThis co2 monitor is equipped with a swiss sensirion industrial-grade photoacoustic sensor, which is the main thing that distinguishes this pick from 16-in-1 Indoor Air Quality Monitor.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Co2 detection range: 400-5000ppm",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HbZ5Q6QZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCDCWKJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCDCWKJV",
     "description": "16 in 1 Air Quality Monitor Indoor 7\" High-Precision Real-Time CO2 Monitor is a strong alternative worth comparing directly against the top pick. Enjoy a 7-inch LED display for sharp, clear air quality readings. 001 units) by directly sampling the air.\n\nSwitch time format: click the “time button” to toggle between 12/24-hour format.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "16-In-1 air quality monitor indoor",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gGMBPqX3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY2DS68G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY2DS68G",
     "description": "Temtop C1 Dual Pack CO2 Monitor is a strong alternative worth comparing directly against the top pick. Advanced co2 monitoring: each unit in the dual pack actively measures co2, temperature, and humidity, ensuring comprehensive air quality monitoring in multiple locations or rooms. Featuring the latest photoacoustic co2-sensor with intelligent algorithms, these monitors support dual detection modes and boast an impressive standby time of up to 70 days.\n\nSet next to 16-in-1 Indoor Air Quality Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Advanced co2 monitoring: each unit in the dual pack actively measures co2",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417LEMsHhgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGX22CR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGX22CR8",
     "description": "Temtop CO2 Monitor Indoor air Quality Monitor Portable CO2 Meter is a strong alternative worth comparing directly against the top pick. Powered by a swiss-engineered co2 sensor with advanced ndir technology, this monitor delivers outstanding accuracy of ±40 ppm +5% of reading within the critical 400 to 2500 ppm range. 70 Days standby: the recently introduced photoacoustic co2 sensor has dual detection modes, a sophisticated algorithm, and a 70-day battery life!\n\nSet next to 16-in-1 Indoor Air Quality Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Multifunctional indoor thermometer & co2 monitor",

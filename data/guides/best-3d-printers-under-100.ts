@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MD5mWlR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY8CYDG7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY8CYDG7",
     "description": "YOOPAI Multifunctional Resin 3D Printer Enclosure with Ventilation Filter is our overall pick in this lineup. Say hello to a clean and hassle-free resin printing experience with our resin 3D printer enclosure! The preferred PVC material with light weight, high toughness and no wrinkles, and a high-transparency large window at the front, which is convenient for observing the printing dynamics from time to time.\n\nSide by side with OilStick 3 Pack - 3D Printer Lubricant Brush for Linear Rails, the real difference worth noting is compatible with elegoo photon mono / saturn/ mars / halot series lcd sla DLP 3D printers.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Say hello to a clean and hassle-free resin printing experience with our resin 3D printer enclosure",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41guvF-es0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2WY1QKZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2WY1QKZ",
     "description": "OilStick 3 Pack - 3D Printer Lubricant Brush for Linear Rails is a strong alternative worth comparing directly against the top pick. Made for routine 3D printer maintenance without the mess of traditional oil bottles. Each oilstick contains roughly 1 year worth of oil for regular 3D printer maintenance.\n\nAgainst YOOPAI Multifunctional Resin 3D Printer Enclosure with Ventilation Filter, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Drip-free lubrication",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512-5MXc8-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F38G7SDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F38G7SDT",
     "description": "68Pcs 3D Printer Tools Kit with Storage Case is a strong alternative worth comparing directly against the top pick. Designed by a team of 15-year 3D printing enthusiasts, the kit includes all essential tools. Our model polishing tools include 3 engraving knives with 9 types of blades, 5 different metal files and a 360° swivel-head deburring tool.\n\nYOOPAI Multifunctional Resin 3D Printer Enclosure with Ventilation Filter is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Designed by a team of 15-year 3D printing enthusiasts",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41clZ05c+ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGXV787Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGXV787Z",
     "description": "3D Printer with Enclosed Chamber and Touch Screen is the premium option here, positioned above the rest on price. Features a fully enclosed design that maintains stable temperatures for consistent, high-quality 3D prints. Equipped with an intuitive color touchscreen display for easy navigation, print monitoring, and printer control.\n\nAgainst YOOPAI Multifunctional Resin 3D Printer Enclosure with Ventilation Filter, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Enclosed build chamber",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51g16wz0pfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F389YZT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F389YZT2",
     "description": "3D Printer Tools Kit is a strong alternative worth comparing directly against the top pick. Designed and selected by a 15-year 3D print enthusiasts team, this kit includes all essential tools.\n\nSet next to YOOPAI Multifunctional Resin 3D Printer Enclosure with Ventilation Filter, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Designed and selected by a 15-year 3D print enthusiasts team",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Jn+3Qk1ZL._SL500_.png",
-    "amazonUrl": "https://www.amazon.com/dp/B00WHKB20S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00WHKB20S",
     "description": "3D Printers Online Store is a low-cost pick that doesn't skip the essentials. Shop 3D printers from your mobile.\n\nSet next to YOOPAI Multifunctional Resin 3D Printer Enclosure with Ventilation Filter, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Shop 3D printers from your mobile",

@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "A curved split keyboard with a negative tilt, front higher than back, which keeps the wrist closer to a neutral position during typing rather than bent upward the way a flat, positive-tilt keyboard forces it. This design addresses wrist positioning specifically, not a treatment for carpal tunnel syndrome itself.\n\nNegative tilt supports a straighter wrist position while typing. On price, it's actually priced above Perixx PERIBOARD-512B Wired Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Adjustment period for new split-layout users.",
     "specs": [
       "Curved split layout with negative tilt",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "A wired, fixed-angle split keyboard with a padded wrist rest, offering a lower-cost way to test whether a split layout helps your wrist positioning before spending more on a premium model. As with any keyboard in this guide, it is not medical treatment, and existing symptoms warrant seeing a doctor rather than relying on hardware alone.\n\nOn the other side, Basic build materials at this price.",
     "specs": [
       "Wired USB connection",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "A one-piece wave-shaped keyboard with a gentler curve and reduced tilt than a fully split design, offering a lower-effort introduction to ergonomic typing positioning. It is not a treatment for carpal tunnel syndrome, and existing symptoms should be evaluated by a doctor rather than addressed through a keyboard purchase alone.\n\nOn the other side, Not a treatment for carpal tunnel syndrome.",
     "specs": [
       "One-piece wave-shaped frame",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "675 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51J8PEUgcWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084BP8T18?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084BP8T18",
     "description": "A curved mechanical ergonomic keyboard using Kailh tactile switches, appropriate for buyers who want mechanical typing feel alongside a wrist-positioning-focused curved layout. As with the other picks here, this addresses positioning only, not a treatment for carpal tunnel syndrome, and doesn't replace medical evaluation for existing symptoms.\n\nThe real tradeoff against that pick: Highest price in this guide.\n\nOn the other side, Exact actuation force not stated, verify before assuming lighter feel.",
     "specs": [
       "Kailh tactile mechanical switches",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "A split, angled keyboard with a built-in cushioned palm rest, offering a middle-ground positioning option between the budget Perixx pick and the premium Logitech K860 above. As with every keyboard in this guide, this addresses wrist positioning only, it is not medical treatment, and existing pain, numbness, tingling, or weakness should be evaluated by a doctor rather than managed through hardware alone.\n\nOn the other side, Adjustment period for new split-layout users.",
     "specs": [
       "Split, angled key layout",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,166 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51mIgAEAexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6",
     "description": "A split, backlit keyboard connecting over wired USB, combining the same wrist-positioning benefit as the other Arteck pick in this guide with illuminated keys for low-light typing. This remains strictly a positioning aid, not a treatment for carpal tunnel syndrome, and existing symptoms still warrant a doctor's evaluation rather than a hardware purchase.\n\nOn the other side, Limited backlighting value for touch typists.",
     "specs": [
       "Split, angled key layout",
@@ -375,7 +375,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "872 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nNQhQDCpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6DR13F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6DR13F",
     "description": "A wireless ergonomic keyboard and mouse combo, offering a matched positioning-focused pair rather than sourcing a separate ergonomic mouse to complement the keyboard. Neither the keyboard nor the included mouse treats or cures carpal tunnel syndrome, and a matched combo is not a substitute for seeing a doctor about existing symptoms.\n\nThe real tradeoff against that pick: Not a true split keyboard layout.\n\nOn the other side, Higher price than a keyboard-only pick.",
     "specs": [
       "Wireless keyboard and mouse combo",
@@ -403,7 +403,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "1,141 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41LVGOn5JLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G1WNS6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G1WNS6F",
     "description": "A one-piece curved keyboard at the lowest price in this guide, offering a gentler introduction to wrist-positioning-focused typing than a fully split layout. As with every pick here, this is not a treatment for carpal tunnel syndrome, and symptoms should be evaluated by a doctor rather than managed through a keyboard purchase.\n\nOn the other side, Not a treatment for carpal tunnel syndrome.",
     "specs": [
       "One-piece curved ergonomic frame",

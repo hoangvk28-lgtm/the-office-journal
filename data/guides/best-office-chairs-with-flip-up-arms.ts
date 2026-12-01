@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,070 Amazon ratings",
     "reviews": "4.5 stars from 3,070 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tzbvyly7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D33BXHL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D33BXHL",
     "description": "This executive-style task chair has flip-up armrests confirmed in its listing, a PU leather seat with a mesh back and adjustable lumbar support, on a swivel base.\n\nThe brand isn't named in the listing, and seat dimensions and weight rating aren't given in the summary.",
     "specs": [
       "Arms: flip-up (confirmed)",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 3,572 Amazon ratings",
     "reviews": "4.3 stars from 3,572 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31qifS1PZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B41X9SMT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B41X9SMT",
     "description": "The Primy is a tall drafting chair with flip-up armrests, a footrest ring you can adjust and lumbar support, suited to standing desks at a raised height, counters or drafting tables.\n\nThe listing summary doesn't give its exact height range; check it against your work surface.",
     "specs": [
       "Type: drafting chair",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,783 Amazon ratings",
     "reviews": "4.3 stars from 1,783 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/411wlpMNg+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS",
     "description": "The Marsail has 3D armrests that move up and down, forward and back, and pivot, plus a high mesh back, adjustable lumbar and a headrest.\n\nIts listing doesn't confirm flip-up arms. Lowering 3D arms may clear some desks, but if flip-up is essential, choose a chair that confirms it.",
     "specs": [
       "Arms: 3D (height, depth, pivot); flip-up not confirmed",
@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,871 Amazon ratings",
     "reviews": "4.3 stars from 1,871 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41DJb5724iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPLP3BND?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPLP3BND",
     "description": "The NEO CHAIR in pink is a low-cost mesh chair with confirmed flip-up arms, adjustable height, lumbar support and swivel casters, at under $60 at the time of writing.\n\nIts listing summary doesn't give seat dimensions or a weight rating.",
     "specs": [
       "Arms: flip-up (confirmed)",
@@ -160,7 +160,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 2,568 Amazon ratings",
     "reviews": "4.2 stars from 2,568 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41g7G7Hgo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKNN49QP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKNN49QP",
     "description": "This NEO CHAIR has a high mesh back, confirmed flip-up armrests, lumbar support, adjustable height and rolling casters, at about the same price as the pink model at the time of writing.\n\nIt's close to a duplicate of the pink chair; choose by color and back height.",
     "specs": [
       "Arms: flip-up (confirmed)",
@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 3,442 Amazon ratings",
     "reviews": "4.3 stars from 3,442 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41vkBVigJkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXX75JN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXX75JN5",
     "description": "This mid-back NEO CHAIR is the lowest-priced chair here, with a mesh back, adjustable height and swivel casters.\n\nThe listing doesn't specify the arm style, so it may not have flip-up arms; check photos and details before buying for that feature.",
     "specs": [
       "Arms: style not specified",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 64,003 Amazon ratings",
     "reviews": "4.3 stars from 64,003 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41qkMtzBIdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQDM23S4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQDM23S4",
     "description": "The BestOffice is a low-cost mid-back chair with a breathable backrest, lumbar support, adjustable height and a sponge seat.\n\nIts listing doesn't specify whether the arms flip up.",
     "specs": [
       "Arms: style not specified",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 5,382 Amazon ratings",
     "reviews": "4.3 stars from 5,382 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41b4JMojCoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ",
     "description": "The Furmax is a high-back PU leather executive chair with lumbar support, adjustable height and a swivel base.\n\nIts listing doesn't specify flip-up arms, so it may not tuck under a desk.",
     "specs": [
       "Arms: style not specified",

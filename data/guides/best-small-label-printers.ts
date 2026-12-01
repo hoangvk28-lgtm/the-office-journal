@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XUx6oDEXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HV3MPFD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HV3MPFD",
     "description": "Phomemo Label Maker is the top pick in this comparison. Upgrade version -phomemo d30 bluetooth label maker supports both continuous label tapes and fixed‐length labels. Unlock endless labeling possibilities on this mini label maker through the dedicated \"print master\" app.\n\nAgainst NIIMBOT D110 Mini Label Maker Machine with Tape for Home School, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Upgrade version -phomemo d30 bluetooth label maker supports both continuous label tapes and fixed‐length labels",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31A78iOrCIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ6WCHGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ6WCHGF",
     "description": "NIIMBOT D110 Mini Label Maker Machine with Tape for Home School is a strong alternative worth comparing directly against the top pick. Niimbot d110 upgraded version mini bluetooth labeler measuring just 149g. Upgraded the automatic paper rewind positioning function, and the position of the first label is automatically calibrated when the label maker is turned on.\n\nSet next to Phomemo Label Maker, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "New upgrade",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WIu93O2oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BCW4YMR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BCW4YMR8",
     "description": "NIIMBOT B1 Label Maker is a strong alternative worth comparing directly against the top pick. The niimbot b1 portable label printer works seamlessly with both ios and android devices. The app auto-detects label size, eliminating manual setup.\n\nHeld up against Phomemo Label Maker, both cover the basics equally well, what actually separates them is charge immediately before turning on for testing.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easy bluetooth connectivity & user-friendly",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418T-SRI08L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75",
     "description": "SUPVAN E11 Keyboard & Bluetooth Label Maker Machine with 4 Tapes is a strong alternative worth comparing directly against the top pick. 3\"), ideal for on-the-go labeling. 2\" margin, just 1/5 the size of others; saves material while improving label efficiency.\n\nPhomemo Label Maker is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print directly via the keyboard for quick frequent labeling",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jXroCi2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3L93F2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3L93F2Q",
     "description": "Nelko P21 Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. 2026 New version: compared with traditional label makers, nelko p21 handheld label maker has half the weight and size, making it smaller, smarter, and ultra-portable. The p21 label maker features bpa-free direct thermal technology.\n\nNelko label printer connects with ios & android phones via bluetooth, a detail worth checking closely before choosing between this and Phomemo Label Maker.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "2026 New version: compared with traditional label makers",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JT3kGfdfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8Q1QQTC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8Q1QQTC",
     "description": "NDYIN N12 Label Maker Machine with 1 Tape Bluetooth Label Printer is the best-value option in this roundup, priced lowest without a real capability gap. With bpa-free direct thermal technology, the n12 bluetooth label maker can print without the need for ink, toner, or ribbons. The n12 label printer, equipped with bluetooth wireless technology, allows you to create personalized labels easily via the free “nada print” app.\n\nWeighing this against Phomemo Label Maker, this label maker machine is well suited to home, office, and school use ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Save costs",

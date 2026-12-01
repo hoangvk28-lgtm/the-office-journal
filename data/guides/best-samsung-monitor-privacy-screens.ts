@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51LJJ4eL26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW",
     "description": "The most reviewed 24 inch 16:9 filter in our research, a strong match for Samsung's common flat business and productivity monitors.\n\nOn price, it comes in below [2-Pack] 24 Inch Privacy Screen for Computer Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Does not specifically name Samsung, verify your model's dimensions directly.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "67",
     "imageUrl": "https://m.media-amazon.com/images/I/41myUlG2izL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX3L5WQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX3L5WQ3",
     "description": "Samsung's business monitors often feature thin or near-frameless bezels, and this hanging-hook design works on a wider range of bezel shapes than a traditional tab clip.\n\nOn the other side, Not compatible with fully frameless monitors that have nothing to hang from.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/516RiyvDVlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VX98475?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VX98475",
     "description": "On the other side, Does not specifically name Samsung.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51tNp24VKxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9LCQMFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9LCQMFW",
     "description": "The real tradeoff against that pick: Higher price than a single unit if you only need one.\n\nOn the other side, Higher price than a single unit if you only need one.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "192",
     "imageUrl": "https://m.media-amazon.com/images/I/41IP3Vz5TqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX4W3M89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX4W3M89",
     "description": "A magnetic hanging design, useful for Samsung monitor owners who want to toggle privacy quickly during screen-sharing calls without repositioning a clip.\n\nOn the other side, Higher price than the traditional tab-clip alternative.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "A single-unit alternative at a lower price for buyers with a single 24 inch flat Samsung monitor.\n\nOn the other side, Single unit only, buy two separately for a dual-monitor desk.",
     "specs": [
       "24 inch, 16:9 aspect ratio",

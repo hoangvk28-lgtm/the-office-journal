@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VkRux4RUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW",
     "description": "This dock's combination of native USB-C Alt Mode video output and DisplayLink graphics technology specifically bypasses native single-display limitations on Apple M1/M2/M3/M4/M5 MacBooks, delivering up to 3 extended HDMI displays where a purely native-video dock would cap Apple Silicon Macs at one screen. Its listing specifically confirms compatibility across Dell XPS and Latitude, HP EliteBook and ProBook, Lenovo ThinkPad, and MacBook M series laptops.\n\nCompared to the Acer and HoDo picks below, this one is specifically positioned for enterprise hybrid-team deployments, backed by North American technical support and a compatibility guarantee that promises resolution if something doesn't work. Its 100W USB-C Power Delivery ensures continuous host charging specifically validated for enterprise environments.\n\nBest for buyers who want genuine triple-display support on Apple Silicon Macs plus enterprise-grade support and compatibility guarantees.",
     "specs": [
       "Triple display: 1x 4K@30Hz Alt Mode + 2x 1080p@60Hz DisplayLink",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GxnLkJL8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8769Y5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8769Y5Q",
     "description": "This dock's triple independent screen support via 2 HDMI plus 1 DisplayPort uses MST technology on compatible Windows laptops, with triple 4K@30Hz output specifically available if your host laptop and GPU support Display Stream Compression. Its included 110W power adapter delivers a robust 100W directly to the host laptop, specifically described as essential for reliably running a triple-monitor setup without performance drops.\n\nCompared to the Plugable pick above, this one's listing is transparent that macOS only supports mirroring across multiple displays with no extended desktop mode available on Mac at all, a more limited Mac experience than the Plugable's DisplayLink-assisted approach. Its integrated security slot lets you lock the docking station and laptop to a desk with a standard cable lock, suited to offices, dorms, or public workspaces.\n\nBest for buyers on Windows who want triple independent displays with a robust included power adapter and physical security.",
     "specs": [
       "Triple display via MST: 2x HDMI + 1x DP 1.4",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zt6JO09EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW85W3FV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW85W3FV",
     "description": "This dock's lock button is a distinct security feature at this price point, with a single click locking Windows devices and a 3-second press-and-hold locking Mac devices, a small but thoughtful detail for shared or semi-public workspaces.\n\nCompared to the pricier Acer and Plugable picks above, this one is the lowest price in this comparison by a wide margin while still delivering dual 4K@60Hz displays, 100W PD charging, and dual SD/MicroSD card slots. Its listing specifically confirms compatibility with Dell, Lenovo, and Surface devices, while noting macOS can only mirror identical content across external monitors.\n\nBest for buyers who want dual 4K display support and a device-lock security feature at the lowest price in this comparison.",
     "specs": [
       "Dual 4K@60Hz via 2 HDMI ports",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oeLbIgAwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRDJRZP6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRDJRZP6",
     "description": "This dock's 4 video output ports (2 HDMI, DisplayPort, and VGA) specifically support up to 4K dual or triple display combinations, with the listing transparently noting that connecting the VGA port limits all displays to 1080p resolution, a real tradeoff worth knowing before wiring up a legacy monitor. Its 100W USB-C PD charging port delivers up to 87W safely into a connected laptop.\n\nCompared to the Acer picks above, this one's listing includes an unusually specific and detailed list of incompatible laptop models, explicitly naming Dell Gaming Laptop, Dell Latitude 3440/3340, ThinkPad X1 Carbon Gen 7/8, Lenovo Yoga, HP EliteBook 855 G8/G7, HP Envy 16-inch, and Surface Pro 7/8 as lacking the required video-capable USB-C port. 0 ports handle basic peripherals like a keyboard and mouse without lag.\n\nBest for buyers who want VGA legacy display support with an unusually detailed compatibility exclusion list to check against before buying.",
     "specs": [
       "4 video outputs: 2 HDMI + DP + VGA",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-zDegEXYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F22GC1CW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F22GC1CW",
     "description": "Aesthetic Desk Accessories Set for Women is the strongest all-around choice here. Keep your workspace neat with kibaga’s office supplies for a desk! Stay on top of your tasks with the aesthetic office desk supplies for women!\n\nScotch Desktop Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Complete office organization",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is the most affordable pick here that still clears the capability floor for this category. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nWeighing this against Aesthetic Desk Accessories Set for Women, replaceable core hub holds up to 1 in ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Classic tape dispenser",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31L9ORBp87L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGVP7LGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGVP7LGM",
     "description": "BLU MONACO White and Gold Tape Dispenser is a strong alternative worth comparing directly against the top pick. This acrylic tape dispenser features a white body paired with gold accents, creating a chic and stylish addition to any desk. Crafted from durable acrylic and high-quality components, this dispenser offers a sharp metal cutting edge for smooth, clean tape application, ensuring effortless performance for daily office or creative tasks.\n\nAesthetic Desk Accessories Set for Women is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Luxurious modern design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IpdtSZ6UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YLCM7PD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YLCM7PD",
     "description": "Desktop Tape Dispenser Heavy Duty Desk Accessories Floral Office Tape Dispensers is a strong alternative worth comparing directly against the top pick. Heavy duty (180g): they are usually designed with intuitive one-handed operation mechanism, users can easily complete the tape cutting action, without complex operation steps, improve work efficiency. The comfortable design makes the user less likely to feel tired during frequent cutting operations, while saving the trouble of finding break points and pulling the tape.\n\nSet next to Aesthetic Desk Accessories Set for Women, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Heavy duty (180g): they are usually designed with intuitive one-handed operation mechanism",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rJ7nItp3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCV47QMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCV47QMX",
     "description": "JEFURE Transparent Acrylic Tape Dispenser is a strong alternative worth comparing directly against the top pick. 44 inches, which fits standard 1 inch tape refill rolls. Acrylic desktop tape dispenser features fixed small sharp serrated blade, which is easy to cut tape, no rusting, and safe.\n\n47 oz, a detail worth checking closely before choosing between this and Aesthetic Desk Accessories Set for Women.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Standard size",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/2174u6P7NCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2ZS1W32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2ZS1W32",
     "description": "Scotch Tape Dispenser is a strong alternative worth comparing directly against the top pick. Ideal choice for easy, one-handed dispensing when you need it. A reliable, classic design from scotch brand for your home, office or school.\n\nAgainst Aesthetic Desk Accessories Set for Women, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Ideal choice for easy",

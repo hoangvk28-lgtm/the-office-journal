@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jRzO+vcAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZPDQWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZPDQWD",
     "description": "This is a different technology from every other pick in this comparison: a thermal printer that uses heat-sensitive paper rather than any ink at all, meaning there's no ink or toner to ever run out or subscribe to in the first place.\n\n1 lbs and a built-in 2000mAh battery rated for up to 200 pages per charge.\n\nBest for buyers who want the lowest-cost, most portable option and don't need color printing or standard ink-based output quality.",
     "specs": [
       "Thermal printing, no ink or toner ever needed",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TonwUym9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BM9BFLMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BM9BFLMX",
     "description": "Epson states a specific yield here: each ink bottle set is equivalent to about 80 individual cartridges, and the printer ships with up to 2 years of ink included in the box, printing up to 4,500 black and white pages or 7,200 color pages before needing a refill.\n\nAgainst the pricier EcoTank models below, this is Epson's entry-level supertank model, with the same core cartridge-free refill system but fewer additional features like a document feeder.\n\nBest for buyers who want Epson's proven cartridge-free system at the lowest price in the EcoTank lineup, without needing extra features like an automatic document feeder.",
     "specs": [
       "Up to 2 years of ink included",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31w5b-lVKxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHXNP6B1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHXNP6B1",
     "description": "This model states a slightly higher color page yield than the ET-2400, up to 7,500 color pages per ink fill versus 7,200, alongside the same 4,500 black and white page yield and 2-year included ink claim.\n\nAgainst the cheaper ET-2400, the $10 difference buys that marginally higher color yield, though the core cartridge-free technology and savings claim (80 cartridges per bottle set) stays identical between the two models.\n\nBest for buyers who print more in color specifically and want the slightly higher stated color page yield over the base ET-2400 model.",
     "specs": [
       "Up to 2 years of ink included",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Z17Qr-TPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCS9LJN3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCS9LJN3",
     "description": "This listing bundles the ET-2800 with an extra ultra-high-capacity black ink bottle included, and states a specific print speed of up to 10 pages per minute in black, using Epson's Micro Piezo Heat-Free print head technology named directly in the listing.\n\nAgainst the ET-2400 and ET-2803, this bundle gives you a head start on your first refill since a spare bottle ships in the box, worth factoring into the value comparison beyond the printer's base price alone.\n\nBest for buyers who want a documented print speed figure and the convenience of an extra ink bottle included from the start.",
     "specs": [
       "10 pages/minute black print speed",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EAIoCQBIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XGNLFJC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XGNLFJC",
     "description": "HP's Smart Tank Plus 651 is the only pick in this comparison with an automatic document feeder, letting you scan, copy, or fax multi-page documents without manually placing each page, alongside HP's own stated 2-year included ink claim matching the Epson models.\n\nAgainst the Epson EcoTank picks, this is the priciest in the comparison, but the document feeder is a genuine functional addition for anyone who regularly scans or copies multi-page documents rather than single sheets.\n\nBest for buyers who regularly scan, copy, or fax multi-page documents and want an automatic document feeder alongside cartridge-free printing.",
     "specs": [
       "Automatic document feeder included",

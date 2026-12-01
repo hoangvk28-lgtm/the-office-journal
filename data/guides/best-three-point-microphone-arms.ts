@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21kwm-U4iOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01LYT122B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01LYT122B",
     "description": "NEEWER NW-7000 Microphone Boom Arm is our overall pick in this lineup. Standard 5/8\"-27 threads with solid brass male end and internal 3/8\"-16 threads. Ergonomically spaced and comfortable eva rubber hand grips.\n\n1' ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Standard 5/8\"-27 threads with solid brass male end",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vc8XueCOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09G665WQZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09G665WQZ",
     "description": "Handheld Boom Pole for Shotgun Mic is a strong alternative worth comparing directly against the top pick. Rugged aluminum alloy material is resistant to humidity and corrosion for outdoor field and studio recording. 55m, you can place the shotgun mic stick as close as possible to the recording location.\n\nNEEWER NW-7000 Microphone Boom Arm lands in a similar spot overall, but the deciding factor between the two is the mic boom pole with 3/8\" to 5/8\" conversion nuts, allowing direct installation of various microphones, shock mounts, microphone clips and other equipments.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "3 Section stretchable microphone boom pole",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZQwbdMxOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ6ZNT1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ6ZNT1K",
     "description": "KU XIU Aluminum Alloy Boom Arm Microphone Stand for Desk is a strong alternative worth comparing directly against the top pick. Equipped with a standard 5/8-inch or 3/8-inch thread, the microphone arm holder is compatible with popular microphones. 77 in/68 cm is ideal for higher angles and longer distances.\n\nWeighing this against NEEWER NW-7000 Microphone Boom Arm, the body of the microphone boom arm is made of aircraft-grade aluminum alloy, which is more durable and rust-resistant than normal stands ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Universal brand compatibility",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TAX7--STL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6Y4F35M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6Y4F35M",
     "description": "RGB Low Profile Microphone Boom Arm is the top-tier pick in this comparison. Break free from the limits of traditional 2-section mic arms. 4 lb / 2 kg.\n\nBring more personality to your gaming or streaming desk with integrated RGB lighting, which is the main thing that distinguishes this pick from NEEWER NW-7000 Microphone Boom Arm.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "3-Section detachable & fully adjustable",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cf8DH9d8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9",
     "description": "FIFINE BM88 Low Profile Microphone Boom Arm Stand for Gaming Streaming is a strong alternative worth comparing directly against the top pick. The all metal microphone arm stand provides stability and sturdy protection for your podcast microphone whether you're gaming, podcasting, recording or streaming. The arm stand for gaming can extend from the bottom of your computer screen.\n\nNEEWER NW-7000 Microphone Boom Arm lands in a similar spot overall, but the deciding factor between the two is the low profile microphone boom stand is equipped with cable managements in hiddenness to organize your microphone cables.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Sturdy metal",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ANpSvHwVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PYS1YKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PYS1YKW",
     "description": "QuadCast Boom Arm is a strong alternative worth comparing directly against the top pick. Mic boom arm is dual suspension springs on each boom arm, the knobs are reinforced to keep the mic arm where you want it to be, protects the hyperx quadcast s microphone from shaking, sinking and making noise. Before you receive this mic stand for hyperx quadcast, we pre-install the silver adapter for hyperx quadcast boom arm.\n\n8cm thick, which is the main thing that distinguishes this pick from NEEWER NW-7000 Microphone Boom Arm.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Boom arm",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GCSlEfb9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS6411MB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS6411MB",
     "description": "TODI Mic Arm for Lightweight Mics is a strong alternative worth comparing directly against the top pick. With integrated all metal body and strengthened screws, this microphone stand boom arm is very sturdy, ensuring stability, no shaking. The maximum extension is 29 inches, suitable for large of office desktops.\n\nIt’s available to adjust from multiple angles, which is the main thing that distinguishes this pick from NEEWER NW-7000 Microphone Boom Arm.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Stable& sturdy for ligt mics",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21vka2nK4WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8J2SQGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8J2SQGY",
     "description": "Andoer Handheld Microphone Boom Arm 5-Section Extendable Mic Arm Aluminum Alloy is the most affordable pick here that still clears the capability floor for this category. The microphone boom arm is designed for capturing clear sound while keeping the mic out of frames in filmmaking, tv broadcast, interviews, vlogging, etc. Made of aluminum alloy material, durable and lightweight, easy to hold in hand and carry around, suitable for long time use.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Handheld microphone boom arm",

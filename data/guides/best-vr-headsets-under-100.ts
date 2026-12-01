@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I2k3NGEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN",
     "description": "TECKNET VR Headset for Phone is the top pick in this comparison. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Enjoy all-day comfort with the tecknet vr headset.\n\nDESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V1T3y11ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6",
     "description": "DESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes is a strong alternative worth comparing directly against the top pick. Please check the actual vr headset experience video in the main images or a+ content before purchase to avoid returns due to unmet expectations. Ios limited to youtube app control only, full interactive vr functions require android.\n\nTECKNET VR Headset for Phone is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Please check the actual vr headset experience video",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ECJtaXKCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GG9W3P1W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GG9W3P1W",
     "description": "Virtual Reality Goggles is a strong alternative worth comparing directly against the top pick. Double spherical optical lens, restore the real image, more high-definition. Full-screen vr rejects the black box effect.\n\nThe gap between this and TECKNET VR Headset for Phone isn't in the essentials, it shows up in with a 100 degree wide-angle lens, the immersion is better.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "HD wide angle lens",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yucfUXqNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK8BK66S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK8BK66S",
     "description": "3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen is a low-cost pick that doesn't skip the essentials. Gaming and watching movies with virtual reality headsets work best when your eyes properly align with the screen box. 5-7inch mobile phones, compatible with more types of large-screen mobile phones.\n\nTECKNET VR Headset for Phone covers similar ground, though this premium vr headset is the well suited present for father's day, halloween, easter, or christmas is what tips the choice one way or the other.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Support for myopia users",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319PFtNQZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP",
     "description": "TECKNET VR Headset for Phone with Bluetooth Controller is the premium option here, positioned above the rest on price. Comes with a responsive bluetooth controller for precise operation. Our vr headset is a well suited gift for children and friends on occasions like father's day, halloween, easter, christmas and other holidays.\n\nTECKNET VR Headset for Phone is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yucfUXqNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5QGFSPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5QGFSPV",
     "description": "VR Headset, Universal 3D Virtual Reality Goggles Support 360°Panorama Large is a strong alternative worth comparing directly against the top pick. Gaming and watching movies with virtual reality headsets work best when your eyes properly align with the screen box. 7-7 inch mobile phones, compatible with more types of large-screen mobile phones.\n\nSide by side with TECKNET VR Headset for Phone, the real difference worth noting is this premium vr headset is the well suited present for father's day, halloween, easter, or christmas.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Support for myopia users",

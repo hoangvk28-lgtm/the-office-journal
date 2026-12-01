@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-QvY5eErL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3XGSNT7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3XGSNT7",
     "description": "Generic Manual Label Applicator is the top pick in this comparison. 5” in width (necessary gaps between labels). Label applicator features a smooth roller made of premium tpr material, soft and wear resistant.\n\nWeighing this against FunooFuno Target Paster Label Applicator Gun, Yh-30, label gun equipped with an ergonomically designed handle, effotless to paste with a single hand ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Label gun works with label roll of I.d.1.0” and o.d.4.0”",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4183uc9LLJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLY89FZG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLY89FZG",
     "description": "FunooFuno Target Paster Label Applicator Gun, Yh-30 is a strong alternative worth comparing directly against the top pick.\n\nGeneric Manual Label Applicator is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Comfortable grip and easy use",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412q-azCKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV3NN373?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV3NN373",
     "description": "VEVOR Manual Round Labeling Machine is a strong alternative worth comparing directly against the top pick. Our labeling machine ensures quick and hassle-free label application. Our label applicator comes with a nifty round bottle press bar and a rubber roller to make sure labels adhere smoothly and without any pesky bubbles.\n\nGeneric Manual Label Applicator covers similar ground, though the bottle labeling machine is incredibly versatile is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Fast labeling",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lCMijTQIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001O82I02?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001O82I02",
     "description": "Primera AP362 Label Applicator is the priciest pick in this lineup. Quick set-up and easy operation. Semi-automatic, up to 1200 containers per hour.\n\nGeneric Manual Label Applicator lands in a similar spot overall, but the deciding factor between the two is applies labels to cylindrical containers (bottles, cans, jars and tubes).\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Quick set-up and easy operation",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LVCNnWWdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005WK8X16?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005WK8X16",
     "description": "Towa APN-60 Label Applicator is a strong alternative worth comparing directly against the top pick.\n\nWeighing this against Generic Manual Label Applicator, adjustable carriage with accurate dispensing ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easy grip handle",

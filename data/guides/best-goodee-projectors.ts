@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VsFRvYrkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9KWD28D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9KWD28D",
     "description": "GooDee 4K Smart Projector with 5G WiFi 6 & Bluetooth is the top pick in this comparison. Goodee’s outdoor projector features an intelligent system deeply integrated with the global streaming ecosystem. Experience 98% ntsc movie-grade color with HDR support; this 4K projector brings every scene to life with vivid, lifelike precision.\n\nThis home theater projector features an advanced tof sensor for fast, precise autofocus, delivering pixel-well suited clarity instantly, which is the main thing that distinguishes this pick from GOODEE Mini Projector Built-in Apps.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Smart projector with built-in streaming apps",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518z0NnmI3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4QV9LLL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4QV9LLL",
     "description": "GOODEE Mini Projector Built-in Apps is a strong alternative worth comparing directly against the top pick. Control your portable projector with your voice. Enjoy crystal-clear visuals with native 1920x1080 resolution, delivering sharper, brighter, and more vibrant images.\n\nThe gap between this and GooDee 4K Smart Projector with 5G WiFi 6 & Bluetooth isn't in the essentials, it shows up in this WiFi and bluetooth projector comes with hi-fi dual speakers and precision-tuned diaphragms that deliver deep, powerful bass and crisp, balanced treble.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Streaming with google tv",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41isfXu6gNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFL912Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFL912Q",
     "description": "GooDee 4K Smart Projector with 5G WiFi & Bluetooth is a strong alternative worth comparing directly against the top pick. Enjoy your favorite content with a smart projector that is compatible with netflix, youtube, and prime video directly. Experience the pinnacle of clarity with our native 1080p smart projector.\n\nSay goodbye to the struggle of manual dial adjustments, which is the main thing that distinguishes this pick from GooDee 4K Smart Projector with 5G WiFi 6 & Bluetooth.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Smart streaming experience - no extra devices!",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GaGZsaVbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7HQYLB7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7HQYLB7",
     "description": "GooDee AI Smart Mini Projector with WiFi & Bluetooth is a strong alternative worth comparing directly against the top pick. The goodee yg600-mini runs a smart streaming system with quick access to popular apps. Get a sharp image fast with instant auto focus and auto keystone correction for a well-aligned rectangular picture.\n\nBuilt with advanced ai optical technology and a high-transmittance german lens, our precision glass optics ensure exceptional light efficiency and eliminated edge blur, a detail worth checking closely before choosing between this and GooDee 4K Smart Projector with 5G WiFi 6 & Bluetooth.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Goodee yg600-mini runs a smart streaming system",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41z1uFhCtFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1N175RZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1N175RZ",
     "description": "GOODEE Mini Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. Movie projector comes pre-loaded with netflix/youtube/prime video, also can load other 100,000+ apps yourself, offering a vast library of free and subscription content. Projector immerse yourself in stunning visuals with full video support and full-format decoding that reveals every vibrant detail.\n\nGooDee 4K Smart Projector with 5G WiFi 6 & Bluetooth lands in a similar spot overall, but the deciding factor between the two is wiFi projector ensures a super stable connection for buffer-free video and smooth smartphone mirroring.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Built-in apps",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uZzRRz-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB",
     "description": "Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. A roku account and internet connection are required for activation (creating an account is free). A simple and fast home screen: enjoy a simple projector interface with intuitive navigation, quick search, and personalized recommendations.\n\n1080p full HD resolution: enjoy your favorite movies and tv shows in stunning high-definition picture quality for enhanced clarity and detail, which is the main thing that distinguishes this pick from GooDee 4K Smart Projector with 5G WiFi 6 & Bluetooth.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Roku account and internet connection are required",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6",
     "description": "YGSKK Mini Projector with Wifi and Bluetooth is a strong alternative worth comparing directly against the top pick. This is a projector for iphone. Ygskk projector for bedroom is equipped with three interfaces: HDMI, USB and audio (with an HDMI cable included).\n\nThis is a model featuring electric focusing function portable projector, its operation is more convenient than other manual focusing functions on the market, which is the main thing that distinguishes this pick from GooDee 4K Smart Projector with 5G WiFi 6 & Bluetooth.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Projector with wi-fi and bluetooth is equipped",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XITkJM-BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ",
     "description": "4 is the most affordable pick here that still clears the capability floor for this category. 2ft distance for a 80\" screen. Enhanced clarity and brightness: with 200 ANSI and an 2000:1 contrast ratio, this projector provides sufficient brightness for casual movie watching, kids' shows, or gaming.\n\nSide by side with GooDee 4K Smart Projector with 5G WiFi 6 & Bluetooth, the real difference worth noting is this mini proyector offers flexibility with ceiling mounting, table placement, tripod installation, or 180-degree rotation.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "For the best viewing experience, we recommend",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X+-c9NwML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8",
     "description": "MaxGear Business Card Holder is the top pick in this comparison. 25 Business cards (depending on card thickness) or a small number of standard-sized cards. Crafted with a high-quality PU leather exterior and a durable stainless steel interior, offering a professional appearance with enhanced protection and long-lasting use.\n\nSet next to DMFLY Slim Business Card Case for Men & Women, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Slim & compact design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+O9A6OBTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MTGFDFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MTGFDFS",
     "description": "DMFLY Slim Business Card Case for Men & Women is a strong alternative worth comparing directly against the top pick. Our business card holder is made of high-quality stainless steel, the lid and the base are all metal, compare with other plastic cases, this card holder is enough solid. 3\"h, can hold business cards up to 20, depending on your business card thickness.\n\n, a detail worth checking closely before choosing between this and MaxGear Business Card Holder.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Metal card case",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVl7wQOFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RVLV6MR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RVLV6MR",
     "description": "MaxGear Stainless Steel Business Card Holder is a low-cost pick that doesn't skip the essentials. Store approximately 10-20 business cards, also suitable for id cards, credit cards, gift cards, and more. The professional business appearance and feeling will help you leave a good first impression on your clients, associates, and entrepreneurs.\n\nAgainst MaxGear Business Card Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Store approximately 10-20 business cards",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41z-qFNQgjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRY1DM2S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRY1DM2S",
     "description": "GOWALL Black Carbon Business Card Holder with Magnetic Closure is a strong alternative worth comparing directly against the top pick. Combining premium black carbon PU finish and stainless steel that make a lasting impression.\n\nMaxGear Business Card Holder lands in a similar spot overall, but the deciding factor between the two is hold about 15-25 business cards (depends on the thickness of the card).\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Professional look & unique style",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p3CZlmHPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKGKWNGQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKGKWNGQ",
     "description": "VULKIT Leather Business Card Holder 2 Sided Slim Business Name Card Organizer is the priciest pick in this lineup. Ultra slim & lightweight- approximately holds up to 20 business cards. Two-sided design - two internal compartments to store your business card or note cards, allowing you quick access to the item.\n\nPortable & practical- easy to carry on your business trip, suitable for anything social occasion, which is the main thing that distinguishes this pick from MaxGear Business Card Holder.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Ultra slim & lightweight- approximately holds up to 20 business cards",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311Ldr-cisL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01NCMKRR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01NCMKRR6",
     "description": "Business Card Holder is a strong alternative worth comparing directly against the top pick. Slim style design business card holder for both men and women. The well suited first impression on your customers.\n\nStores approximately 13-18 business cards depending on thickness, a detail worth checking closely before choosing between this and MaxGear Business Card Holder.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Slim style design business card holder for both men and women",

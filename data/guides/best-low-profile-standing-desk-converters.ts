@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "330",
     "imageUrl": "https://m.media-amazon.com/images/I/41CL16+db2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0747WDDMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0747WDDMC",
     "description": ", a brand focused on ergonomic engineering.\n\nHighest rating among low-profile-focused converters. On price, it's actually priced above VIVO Ultra-Slim Single Top Height Adjustable Standing Desk Riser, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify exact minimum height against your desk before ordering.",
     "specs": [
       "32 x 22 inch platform, gas-spring lift"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,243",
     "imageUrl": "https://m.media-amazon.com/images/I/412VP8wOKyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GKXXT22?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GKXXT22",
     "description": "Standing Desk Converter 32 x 22 in this ranking, it's priced lower than Mount-It! Standing Desk Converter 32 x 22.\n\nOn the other side, Compact platform, limited surface for multiple devices.",
     "specs": [
       "Ultra-slim single-top compact design"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "64",
     "imageUrl": "https://m.media-amazon.com/images/I/418VudppzfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C9LBN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C9LBN5",
     "description": "Explicitly marketed as extra-slim, the smallest and cheapest option in this comparison, likely adding the least height above your existing desk.",
     "specs": [
       "24 x 14 inch platform, extra-slim, manual lift"
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eh8j3wCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3",
     "description": "The real tradeoff against that pick: Not explicitly marketed as low-profile, verify minimum height directly.\n\nOn the other side, Not explicitly marketed as low-profile, verify minimum height directly.",
     "specs": [
       "26 inch platform, compact"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "381",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eh8j3wCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0765BQ7RN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0765BQ7RN",
     "description": ", an ergonomic-focused brand likely to have considered low-profile fit in its engineering.\n\nOn the other side, Current price not confirmed, verify on listing.",
     "specs": [
       "Compact platform, gas-spring lift"

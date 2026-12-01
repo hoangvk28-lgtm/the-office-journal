@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "A split, fixed-angle keyboard at a budget price, an example of real split design surviving at a lower price point rather than a one-piece board marketed as ergonomic.\n\nGenuine split design surviving at a budget price. On price, it comes in below Arteck Split Ergonomic Keyboard with Palm Rest, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Check current listing for specific warranty length.",
     "specs": [
       "Genuine split, fixed-angle layout",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "4G receiver, showing that real split ergonomic design isn't exclusive to wired budget options. Its built-in cushioned palm rest is included, no separate accessory purchase needed.\n\nOn the other side, Windows-focused compatibility.",
     "specs": [
       "Genuine split, angled layout",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,166 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51mIgAEAexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6",
     "description": "A split, backlit keyboard at a budget-adjacent price, another example of real ergonomic design tier surviving price-cutting rather than a compromised one-piece board. Its wired connection removes any backlight battery-life tradeoff entirely.\n\nOn the other side, Check current listing for specific warranty length.",
     "specs": [
       "Genuine split, angled layout",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "2,121 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PN1jDkweL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX791FXY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX791FXY",
     "description": "A budget wireless combo using a wave-style, one-piece ergonomic keyboard shape rather than a true split, a common tradeoff at this price tier worth acknowledging directly rather than implying it delivers the same ergonomic benefit as the split picks above.\n\nThe real tradeoff against that pick: One-piece wave shape, not a true split design.\n\nOn the other side, Check current listing for specific warranty length.",
     "specs": [
       "One-piece wave-style ergonomic shape",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "368 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51sxkeGyuJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJWMGFF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJWMGFF5",
     "description": "A rechargeable wireless combo at a budget-adjacent price, avoiding disposable battery costs over time compared to combos requiring replaceable batteries. As with the wave-style combo above, verify whether this specific design offers true split ergonomics or a one-piece curved shape before assuming maximum ergonomic benefit at this price.\n\nOn the other side, Check current listing for specific warranty length.",
     "specs": [
       "Rechargeable 4000mAh battery",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "1,141 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41LVGOn5JLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G1WNS6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G1WNS6F",
     "description": "A one-piece curved keyboard at one of the lowest prices in this guide, worth being direct that this is a one-piece shape rather than genuine split design, a common tradeoff at this price tier. Its high rating relative to price is a reasonable signal, though verify recent buyer feedback for durability under sustained daily use.\n\nOn the other side, Check current listing for specific warranty length.",
     "specs": [
       "One-piece curved ergonomic frame",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "280 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419u8a5c96L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMDJB6G2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMDJB6G2",
     "description": "A low-cost wired keyboard that includes an attached wrist rest out of the box, a small added value at nearly the same price as the X9 pick above. As with any budget one-piece keyboard, this isn't a genuine split design, verify your ergonomic expectations against what this price tier actually delivers.\n\nThe real tradeoff against that pick: One-piece shape, not a true split design.\n\nOn the other side, Check current listing for specific warranty length.",
     "specs": [
       "Wired USB connection",
@@ -399,7 +399,7 @@ export const products: GuideProduct[] = [
     "rating": "3.4 stars from Amazon ratings",
     "reviews": "21 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kuxYbya+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXKJWH2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXKJWH2H",
     "description": "A wired keyboard combining backlit keys with a built-in wrist rest at a low price, drawing illumination power directly from the USB port with no battery-life tradeoff.\n\nOn the other side, Check current listing for specific warranty length.",
     "specs": [
       "Wired USB connection",

@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e4chfOUPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9NHFHS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9NHFHS",
     "description": "5G ports (auto-negotiating 100/1000/2500) plus 2 SFP+ slots for fiber uplinks, appealing to homelab operators comfortable with MikroTik's deep configuration options.\n\nRouterOS gives access to advanced routing, firewall, and traffic-shaping features well beyond typical smart-managed switches, at the cost of a steeper learning curve than a GUI-only competitor.",
     "specs": [
       "8x 2.5G ports + 2x SFP+, RouterOS",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-GPWO1q4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NFXN4SS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NFXN4SS",
     "description": "The CRS305 packs 4 SFP+ ports (up to 10 Gbit each) into a compact, fanless metal case with a single Gigabit copper management port and two DC jacks for power redundancy, an unusually small footprint for a switch with real 10G fiber capability.\n\nLike the CRS309, it offers the same dual-boot RouterOS/SwOS choice, letting buyers pick between full routing features or a simplified switch-only interface depending on their comfort level.",
     "specs": [
       "4x SFP+ (up to 10Gbit each) + 1 GbE mgmt",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jdnMFnR4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LFKGP1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LFKGP1L",
     "description": "This is MikroTik's CRS305, a compact fanless switch with 4 SFP+ ports for up to 10Gbit per port, a single Gigabit copper management port, and dual DC jacks for power redundancy, all in a sleek metallic case without any moving parts.\n\nThe dual-boot RouterOS/SwOS feature lets you choose between simplified switch-only operation or full Layer 3 routing, running on an 800MHz CPU with 512MB RAM and 16MB storage.",
     "specs": [
       "4x SFP+ (10Gbit each) + 1 GbE mgmt",

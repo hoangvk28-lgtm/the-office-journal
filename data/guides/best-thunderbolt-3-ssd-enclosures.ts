@@ -142,7 +142,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yCHYDUiqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7",
     "description": "Built around the Intel JHL7440 certified chip for true USB4/Thunderbolt 4/3 compatibility with a dual-chip design, plus an integrated cooling fan and precision heat-dissipation holes to prevent thermal throttling under sustained load.\n\nACASIS tested read/write speeds up to 2,805/2,734 MB/s using a Samsung 980 Pro on a MacBook, and it supports 2230/2242/2260/2280 sizes for M1/M2/M3 Mac and PC hosts. Its compact, travel-friendly form factor targets pro users needing a genuine Thunderbolt-certified enclosure, not just a compatible one.",
     "specs": [
       "40Gbps via Intel JHL7440, USB4/TB3/TB4",
@@ -170,7 +170,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3181Im0e4IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FV1PNJ5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FV1PNJ5B",
     "description": "2 NVMe SSDs in 2230-2280 sizes, rated up to 3,187MB/s over the 40Gbps interface. The built-in fan and vent design support up to 4 hours of sustained full-speed operation.\n\nFeatures a transparent back plate showing internal components, and the compact RNE-01 form factor is built to fit in a pocket or bag for mobile professionals. Works across macOS and Windows, supports drives up to 8TB.",
     "specs": [
       "Up to 3,187MB/s via ASM2464PD",
@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411cQUWSx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CR7BY3Y3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CR7BY3Y3",
     "description": "5GB file in a few seconds.\n\nThe aluminum alloy shell pairs with a PWM turbo high-speed fan that automatically adjusts speed to maintain temperature while staying relatively quiet, supporting 2230/2242/2260/2280 SSDs up to 8TB (M and B&M key), not SATA NGFF or MSATA.",
     "specs": [
       "Up to 2,700MB/s, dual JHL7440 + RTL9210 chips",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gSQy7ZGNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZKB4SLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZKB4SLK",
     "description": "2 Gen 2, supporting 2230/2242/2260/2280 M-Key/B+M-Key NVMe SSDs, with an aluminum alloy ROG case and thermal pads pulling heat away from the drive.\n\nASUS Aura Sync RGB lighting synchronizes with a wider ecosystem of Aura Sync products for a coordinated gaming setup look, a differentiator most competitors don't offer. Ships with both a USB-C-to-C and USB-C-to-A cable, backed by a 1-year warranty.",
     "specs": [
       "10Gbps USB-C 3.2 Gen 2",

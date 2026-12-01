@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/410AHQcKwvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG",
     "description": "Erases instantly with a single button and is ready to write on again immediately, unlimited times, with no ink or paper consumed in the process.\n\n5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday for one main reason. 5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "10 inch LCD screen",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41t9uG0evoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6",
     "description": "5 inches there is real room to sketch or write multiple lines before needing to clear the screen.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "11.5 inch reusable screen",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nX4myeBUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O",
     "description": "Instant erase, a durable design from an established brand, and built-in magnets plus a kickstand make this reusable screen usable in more locations than a flat pad alone.\n\n5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday.\n\nOn the other side, Pink color option may not suit all buyers.",
     "specs": [
       "8.5 inch reusable LCD screen",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/415GOWrUsiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B013XFGFZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B013XFGFZ2",
     "description": "A no-frills entry from the same established Boogie Board line, keeping the core reusable erase-and-rewrite function without the added magnets or kickstand of the pricier Jot model.\n\nThe real tradeoff against that pick: No magnets or kickstand unlike the Jot model.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "8.5 inch reusable LCD screen",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41O05nK72nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNKJ4SL8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNKJ4SL8",
     "description": "5 inch reusable screen with no extra accessories, keeping the price down while still offering an unlimited erase-and-rewrite cycle.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "9.5 inch reusable LCD screen",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4131yLyXeiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Y52L628?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Y52L628",
     "description": "A memory lock button adds a way to prevent accidental erasing mid-use, useful for a reusable screen you want to keep displaying content on for a while before clearing it.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.5 inch reusable screen, 2-pack",

@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319GzM0EaHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DV56338?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DV56338",
     "description": "Logitech Studio Series Small Mouse Pad is our overall pick in this lineup. The studio series mouse pad features a smooth, comfortable cloth surface with a fine weave for effortless, silent gliding on any surface whether in the office or at home. The desk pad's coated surface lets you easily wipe away any accidental mishaps; wipe liquids clean with a damp cloth.\n\nAgainst MROCO Ergonomic Mouse Pad with Gel Wrist Rest, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Move and glide effortlessly",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OldV+I7IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DVCGX7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DVCGX7G",
     "description": "MROCO Ergonomic Mouse Pad with Gel Wrist Rest is a strong alternative worth comparing directly against the top pick. The ergonomic wrist rest contains soft gel to provide soothing comfort and effective support, helping reduce wrist strain and the risk of repetitive motion disorders. The premium lycra cloth surface provides a silky-smooth, comfortable feel for your wrist and hand while moving the mouse.\n\nSet next to Logitech Studio Series Small Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Comfortable gel cushioning",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31u+N5RopyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK4GRHXM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK4GRHXM",
     "description": "ErgoComfort Gel Wrist Rest Mouse Pad-Ergonomic Office Mousepad with Wrist is a strong alternative worth comparing directly against the top pick. Enhanced ergonomic support experience unparalleled comfort with our ergocomfort gel wrist rest mouse pad, designed to conform precisely to the natural curve of your wrist and hand for optimal ergonomics. Superior glide surface our mouse pad features a - premium lycra surface -, renowned for its smooth, low-friction characteristics that ensure - seamless and precise - mouse movements.\n\nLogitech Studio Series Small Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Enhanced ergonomic support experience unparalleled comfort with our ergocomfort",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ckd3mm-yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCVVZ6CT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCVVZ6CT",
     "description": "MOSISO Wrist Rest Support for Mouse Pad& Keyboard Set is the priciest pick in this lineup. This mouse pad with wrist rest is ergonomically designed with breathable neoprene cloth and silicone lining.\n\nLogitech Studio Series Small Mouse Pad covers similar ground, though non-slip base can firmly grasp the desk to prevent sliding or any unintentional movement is what tips the choice one way or the other.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Dimension of keyboard wrist rest",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bqr1s7ToL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B7LBPNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B7LBPNZ",
     "description": "MROCO Essential Office & Gaming Mouse Pad is the most affordable pick here that still clears the capability floor for this category. 5” x 11” letter-size mouse pad fits almost any workspace. Performance-tuned surface ensures precise and consistent tracking.\n\nAgainst Logitech Studio Series Small Mouse Pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Classic black, standard size",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VfX7hyxyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085XRMSTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085XRMSTT",
     "description": "EooCoo Ergonomic Mouse Pad with Wrist Rest is a strong alternative worth comparing directly against the top pick. Mouse pad with wrist support made from memory foam to relieve the pressure and fatigue of the wrist. Texture is denser to make the pad track the mouse more accurately during working and gaming.\n\nLogitech Studio Series Small Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Wrist rest",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse is a strong alternative worth comparing directly against the top pick. Made of durable PU leather material, which protects your desk from scratches, stains, spills, heat and scuffs. 7 inch size is large enough to accommodate your laptop, mouse and keyboard.\n\nWe are dedicated to providing our customers with high quality products and superior service, a detail worth checking closely before choosing between this and Logitech Studio Series Small Mouse Pad.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Protect your desk",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Eojf7glwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C3XZMC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C3XZMC6",
     "description": "JIKIOU 3 Pack Mouse Pad with Stitched Edge is a strong alternative worth comparing directly against the top pick. The mouse pad is made of natural rubber to avoid the trouble of choosing poor product quality and material, designed to provide you a great product that cares about your living. It's time to get your money's worth!\n\nLogitech Studio Series Small Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Durable mouse pad",

@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51tNp24VKxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9LCQMFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9LCQMFW",
     "description": "On price, it comes in below Verponity 2 Pack 27 Inch Magnetic Privacy Screen for Computer Monitor 16:9, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Higher price than a single unit if you only need one.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "18",
     "imageUrl": "https://m.media-amazon.com/images/I/41APxhhP6iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2XH9RM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2XH9RM1",
     "description": "On the other side, Highest price in this comparison.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/516RiyvDVlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VX98475?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VX98475",
     "description": "On the other side, Single unit only, buy two separately for a dual-monitor desk.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "31",
     "imageUrl": "https://m.media-amazon.com/images/I/41GurJDkLeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXM8JLXN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXM8JLXN",
     "description": "Uses a tape-free nano-suction bezel rather than adhesive or clips, explicitly rated for both curved and flat 27 inch monitors, and washable.",
     "specs": [
       "27 inch, 16:9, curved and flat compatible",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "310",
     "imageUrl": "https://m.media-amazon.com/images/I/31X1u3hO4hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00433SNSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00433SNSQ",
     "description": "The most reviewed genuine 3M filter across our entire research, giving more confidence in its rating than 3M's smaller-sample 24 inch picks.\n\nOn the other side, Highest standard-filter price in this comparison.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "938",
     "imageUrl": "https://m.media-amazon.com/images/I/31DjyuCBmWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP",
     "description": "Bundles genuine privacy with blue-light filtering, a matched 2-pack at roughly half the price of the 3M pick above.\n\nOn the other side, Not from an established filter-specific brand.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "370",
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZL9YCLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZL9YCLY",
     "description": "The real tradeoff against that pick: Single unit only.\n\nOn the other side, Single unit only.",
     "specs": [
       "27 inch, 16:9 aspect ratio",

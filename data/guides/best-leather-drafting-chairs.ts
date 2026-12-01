@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gVi4KhZ1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXB1BH4V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXB1BH4V",
     "description": "Drafting Chair, Tall Office Chair for Standing Desk, High Executive Leather is our overall pick in this lineup. The standing chair seat cushion and backrest are generously padded with soft natural sponge, ensuring a plush and comfortable sitting experience. Our office drafting chair is crafted with precision to offer the ultimate ergonomic experience.\n\nThis ergonomic drafting chair offers smooth adjustment, adapting easily to drafting tables, high desks, and tall workstations, a detail worth checking closely before choosing between this and 500LBS Drafting Chair.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Lumbar support on a drafting chair is typically thinner and less adjustable than on a dedicated ergonomic office chair, so long seated sessions may need a cushion.",
     "specs": [
       "Built for standing desk & elevated workstations",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+gCISXD5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK3X8GJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK3X8GJX",
     "description": "500LBS Drafting Chair is a strong alternative worth comparing directly against the top pick. Experience superior lumbar and back support with the high backrest of our 500lbs drafting chair. 3 inches, making it a well suited match for various desk heights and standing work setups.\n\nHeld up against Drafting Chair, Tall Office Chair for Standing Desk, High Executive Leather, both cover the basics equally well, what actually separates them is this high back padded drafting chair is engineered with safety in mind.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A drafting chair's higher seat range only pays off at standing-desk height, roughly 40 to 44 inches, so measure your actual desk before assuming it fits.",
     "specs": [
       "Enhanced safety with high",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yjV9L6QiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR5WZ4TH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR5WZ4TH",
     "description": "Misolant Drafting Chair is a strong alternative worth comparing directly against the top pick. The s-shaped drafting chairs is designed according to the curve of the human body, perfectly fitting the structure of the human body and protecting the body from damage caused by work. The ergonomic drafting chair is designed according to the curve of the human body, fitting the structure of the human body.\n\nDrafting Chair, Tall Office Chair for Standing Desk, High Executive Leather covers similar ground, though our standing desk chairs are made with high-quality materials is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Lumbar support on a drafting chair is typically thinner and less adjustable than on a dedicated ergonomic office chair, so long seated sessions may need a cushion.",
     "specs": [
       "Ergonomic design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CqM6WM-wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9YCV6N9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9YCV6N9",
     "description": "Misolant Drafting Chair is a strong alternative worth comparing directly against the top pick. Our office drafting chair is crafted with precision to offer the ultimate ergonomic experience. The standing chair seat cushion and backrest are generously padded with soft natural sponge, ensuring a plush and comfortable sitting experience.\n\nWeighing this against Drafting Chair, Tall Office Chair for Standing Desk, High Executive Leather, our tall office chair have passed the us bifma test, and gas rod that has been certified by sgs, ensuring they are safe and strong to use ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A drafting chair's higher seat range only pays off at standing-desk height, roughly 40 to 44 inches, so measure your actual desk before assuming it fits.",
     "specs": [
       "Exceptional design experience",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nTWVoqgcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTCPJ2W9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTCPJ2W9",
     "description": "Ergonomic Mid-Back Premium Faux Leather Adjustable Drafting Chair with is a strong alternative worth comparing directly against the top pick.\n\nAgainst Drafting Chair, Tall Office Chair for Standing Desk, High Executive Leather, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Lumbar support on a drafting chair is typically thinner and less adjustable than on a dedicated ergonomic office chair, so long seated sessions may need a cushion.",
     "specs": [
       "See full specifications on the product listing"
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C7iuQqynL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GK22BGZ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GK22BGZ4",
     "description": "Marsail Ergonomic Drafting Chair for Standing Desk is a low-cost pick that doesn't skip the essentials. Our office chair is crafted with soft leather fabric and a fleece backing for a premium look and plush feel. 5′′ thick seat cushion, featuring a sturdy base and high-density foam that ensures comfort during long hours of sitting, while resisting collapse.\n\nFlexible, flip-up armrests: the armrests can be flipped 0-75°, and when flipped up, they don't take up extra space, allowing the high chair to be pushed under a desk to keep your workspace tidy, a detail worth checking closely before choosing between this and Drafting Chair, Tall Office Chair for Standing Desk, High Executive Leather.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A drafting chair's higher seat range only pays off at standing-desk height, roughly 40 to 44 inches, so measure your actual desk before assuming it fits.",
     "specs": [
       "Comprehensive support for long hours",
@@ -376,7 +376,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IwF1bizML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4V78XX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4V78XX6",
     "description": "BOLISS Leather Drafting Chair Ergonomic Tall Office Chair is the priciest pick in this lineup. Designed for long hours of focus, this high-back drafting chair features a 4-level adjustable headrest that moves up and down to perfectly align with your neck height. Recharging your office aesthetic without the high-maintenance flaws of animal hides.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Lumbar support on a drafting chair is typically thinner and less adjustable than on a dedicated ergonomic office chair, so long seated sessions may need a cushion.",
     "specs": [
       "Customizable neck & back support",
@@ -404,7 +404,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51huEYi0vtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3WG1VVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3WG1VVC",
     "description": "Drafting Chair, Tall Office Chair with PU Leather Seat, Standing Desk Chair is a strong alternative worth comparing directly against the top pick. The breathable mesh back allows air to circulate, providing cooling and comfort all day, helping you work and study more efficiently. 65'' wide footrest ring is 20% wider than the footrest ring of other drafting chairs on the market, giving the foot a larger area of support.\n\nAll ours drafting chair comes with the necessary installation tools, installation videos and paper instructions, according to the instructions, it is expected that one person can complete the installation in 25 minutes, which is the main thing that distinguishes this pick from Drafting Chair, Tall Office Chair for Standing Desk, High Executive Leather.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A drafting chair's higher seat range only pays off at standing-desk height, roughly 40 to 44 inches, so measure your actual desk before assuming it fits.",
     "specs": [
       "Ergonomic standing desk chair",

@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Krbc-0cqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C22T9TDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C22T9TDS",
     "description": "1mm) and a green terminal connector, delivering up to 51W of the total 60W PoE input to connected devices. Its industrial-grade design supports DIN-rail installation with an IP40 dustproof rating and an operating range from -40F to 167F.\n\nCompared to the ThePoEstore and LINOVISION picks below, this one's dual DC output connector types (both jack and terminal block) give installers flexibility to choose whichever connection method matches their existing wiring setup.\n\nBest for buyers who want flexible DC output connector options for a 12V DIN-rail installation.",
     "specs": [
       "60W input, 51W max output, 12V/4.25A",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vmgGkKYVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1QZ9TB1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1QZ9TB1",
     "description": "This splitter's listing specifically states two DC outputs functioning simultaneously, a fixed 24V output alongside an adjustable 3-36V output with a real-time voltage LED display panel, a unique dual-output design among the picks in this comparison. Its wide 3-36V adjustable range ensures compatibility with diverse devices including PTZ cameras, door controllers, and adjustable LED fill lights.\n\nCompared to the single-output picks above, this one can power two separate devices with entirely different voltage requirements from one splitter, backed by 6kV surge immunity and 8kV ESD protection for industrial reliability.\n\nBest for buyers who need to power two devices with different voltage requirements simultaneously from one splitter.",
     "specs": [
       "Simultaneous 24V + adjustable 3-36V outputs",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311OQHeNBWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF25TNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF25TNT",
     "description": "This splitter's listing specifically states a switchable 5V/9V/12V/24V DC output via terminal blocks from a 90W PoE++ input, delivering up to 72W total output with an intelligent LED indicator showing the currently selected voltage. Its industrial metal shell handles operating temperatures from -40 to 75C and humidity up to 90% non-condensing.\n\nCompared to the LINOVISION dual-output pick above, this one's lower price still delivers the same switchable four-voltage flexibility, though only one voltage at a time rather than two simultaneous outputs.\n\nBest for buyers who want switchable multi-voltage output at a lower price than the dual-simultaneous-output pick.",
     "specs": [
       "Switchable 5V/9V/12V/24V, 72W total output",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21GMh9B3v9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BQZ5ZX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BQZ5ZX3",
     "description": "This splitter's listing specifically states a selectable DC12V or DC24V output alongside an optional passive PoE output mode for wireless APs and bridges, delivered through a full metal design supporting both DIN-rail and wall-mount installation. 98-inch dimensions save space in crowded control cabinets.\n\nCompared to the higher-wattage picks above, this one's lower 30W power ceiling and lower price make it the most accessible entry point into DIN-rail PoE splitting for standard-wattage industrial devices.\n\nBest for buyers who want the lowest price for a metal DIN-rail splitter with selectable 12V/24V output.",
     "specs": [
       "Selectable DC12V or DC24V, 30W max",

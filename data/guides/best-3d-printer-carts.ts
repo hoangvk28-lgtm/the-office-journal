@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ndXlGGojL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSYXVNXH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSYXVNXH",
     "description": "VASAGLE 3-Tier Printer Stand with Locking Wheels is the strongest all-around choice here. 6\"h home printer stand supports an inkjet or large laser printer, scanner, cricut, or 3D printer. The middle shelf on this 3-tier printer stand adjusts to 6 height levels, so you can fit a taller printer, scanner, paper stacks, or storage bins, flexible storage that adapts as your setup changes.\n\nAgainst HOOBRO Industrial Printer Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Roomy storage, fits large printers",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tnILjLZEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVHYLM57?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVHYLM57",
     "description": "HOOBRO Industrial Printer Stand is the most affordable pick here that still clears the capability floor for this category. The power is insufficient but you can't find the socket? The composite structure of metal and particleboard enables the printer cart to serve longer with excellent stability and support.\n\nAgainst VASAGLE 3-Tier Printer Stand with Locking Wheels, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Printer stand with charging station",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LtxLiQxmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZT15S6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZT15S6B",
     "description": "Homieasy 3D Printer Stand with Power Outlet is the premium option here, positioned above the rest on price. Featuring a robust steel frame and thickened engineered wood shelves, this heavy-duty printer stand holds up to 280 lbs. 2 Ac outlets + 3 USB ports: power your 3D printer, office printer, and laptop simultaneously with the built-in charging station - no extension cords on your desk.\n\n9\": roll freely on four 360° locking caster wheels, which is the main thing that distinguishes this pick from VASAGLE 3-Tier Printer Stand with Locking Wheels.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Large surface, 3-tier storage",

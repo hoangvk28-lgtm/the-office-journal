@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yEf78-F9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6",
     "description": "AGPTEK White Cable Management Sleeve is our overall pick in this lineup. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nThe gap between this and Alex Tech 10ft - 1 inch Cord Protector Wire Loom Tubing Cable Sleeve Split isn't in the essentials, it shows up in the self-closing cable sleeve is made of flame-retardant material.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Wire cover for many cables +easy to cut",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW388KV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW388KV",
     "description": "Alex Tech 10ft - 1 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nAgainst AGPTEK White Cable Management Sleeve, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Operating temp (degree f.):-103",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31j+BrZ3+HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMXN7LSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMXN7LSH",
     "description": "Hkoaodeo Fabric Cord Cover is a strong alternative worth comparing directly against the top pick. 8m; you can cut the right size according to your needs. The chain cord covers are great for covering chandelier chains, ropes, curtain rods, and other branching metal chain rods, as well as covering cords for wall-mounted televisions or other household appliances.\n\nSet next to AGPTEK White Cable Management Sleeve, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "What you get",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GgQFwSBEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5GZQYXP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5GZQYXP",
     "description": "Automotive Wire Loom High Temperature Braided Wire Loom is the top-tier pick in this comparison. The braided construction facilitates heat dissipation, mitigating the risks associated with elevated wire temperatures. Our precision-woven encryption wear-resistant split-sleeve offers discreet and durable protection for your wiring needs.\n\nAGPTEK White Cable Management Sleeve covers similar ground, though no need to return it to us is what tips the choice one way or the other.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Top-notch heat tolerance and heat dispersion",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC",
     "description": "Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nAGPTEK White Cable Management Sleeve is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410JGTNkjqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M",
     "description": "JOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black is a low-cost pick that doesn't skip the essentials. 2\" diameter when zipped up. Form-fitting neoprene stretchy material allows for multiple cables and flexibility (each sleeve can hold up to 8-10 cables).\n\nIdeal for keeping cords organized behind the tv entertainment system, computer monitor, etc, a detail worth checking closely before choosing between this and AGPTEK White Cable Management Sleeve.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Set",

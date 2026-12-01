@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "47892",
     "imageUrl": "https://m.media-amazon.com/images/I/41jgg97PVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BGY010C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BGY010C",
     "description": "93 inches) can fit a laptop, but the listing makes no claim about ventilation or cable grommets, and running a laptop while sealed inside is not something the manufacturer documents or supports.\n\nOn price, it's actually priced above Vaultz Locking Storage Chest with Dual Combination Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, General security safe, not designed for a laptop running while enclosed.",
     "specs": [
       "0.7 cu ft, digital keypad + 2 emergency keys",
@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "3360",
     "imageUrl": "https://m.media-amazon.com/images/I/41fsNSK97hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00I0HREBI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00I0HREBI",
     "description": "25 inches) plus a built-in cable grommet and double loop tether for a genuine second layer of theft protection beyond the box itself. Two independent combination locks are keyless, so there's no key to lose or copy, and both can be reset at any time.\n\n18 inch height limits it to laptop plus small accessories, not bulky charging gear.\n\nOn the other side, Lower price sibling listing (B00EJZ4OPE) exists at a different price point, check current listing carefully.",
     "specs": [
       "17.52 x 12.4 x 4.25 in laptop-sized interior",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "3360",
     "imageUrl": "https://m.media-amazon.com/images/I/41dHlbev4-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00EJZ4OPE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00EJZ4OPE",
     "description": "25 inch laptop-sized interior, the same cable grommet and double loop tether, and the same dual keyless combination lock design, listed under a separate ASIN at a different price. This is a genuine duplicate listing rather than a different product, likely a different color or a separate seller offer of the same physical item.\n\nOn the other side, Currently priced higher than the sibling listing in our data pull.",
     "specs": [
       "Identical to the primary Vaultz listing: 17.52 x 12.4 x 4.25 in interior",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "653",
     "imageUrl": "https://m.media-amazon.com/images/I/41B9RT6zTCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNX55B2N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNX55B2N",
     "description": "8 x 9 inches external, marketed for cigarettes, medication, snacks, and electronics broadly rather than a laptop-specific enclosure. Two separate 3-digit combination locks both need to be dialed correctly to open, a stronger deterrent than a single combination but with a real recovery risk since the manufacturer states the code cannot be reset if forgotten.\n\nThe real tradeoff against that pick: No documented laptop-specific ventilation or cable grommet.\n\nOn the other side, Combination cannot be reset if forgotten, a real recovery risk.",
     "specs": [
       "15 x 10.8 x 9 in external, general personal-items enclosure",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "79",
     "imageUrl": "https://m.media-amazon.com/images/I/41mPkBtiMHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6D4DJ4F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6D4DJ4F",
     "description": "This is a multi-device charging cabinet with 8 divider slots, not a single-laptop lock box, and we're including it with that distinction stated upfront since it surfaces under this search term. It fits devices up to 14 inches and includes an 8-outlet power strip plus ventilated sides specifically designed to prevent overheating across 8 simultaneously charging devices.\n\nOn the other side, Highest price in this comparison for a very different use case.",
     "specs": [
       "8 divider slots, fits devices up to 14 inches",

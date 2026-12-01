@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uXfL0+mzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01K07MYA6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01K07MYA6",
     "description": "Simple Houseware 6-Tier Desk Organizer & Sliding Paper Tray is the strongest all-around choice here. 6 Letter trays for ample storage - mesh steel trays provide plenty of space for letter/a4 size papers, folders, binders, and more. Sliding trays for easy access - removable sliding trays allow you to customize your storage options and maximize accessibility.\n\n5''h ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "6 Letter trays for ample storage - mesh steel",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VvW2Unr9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087CRBMD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087CRBMD4",
     "description": "Huron Desktop Horizontal 5-Slot File Binder Organizer Storage Letter Tray is a strong alternative worth comparing directly against the top pick.\n\nSimple Houseware 6-Tier Desk Organizer & Sliding Paper Tray covers similar ground, though constructed of long lasting, durable commercial-grade steel is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Shelves are a standard 11.5 inches long",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O+SkVdH7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HXLQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HXLQM",
     "description": "Fellowes Workstation 3\" Letter Desk Tray Organizer is a strong alternative worth comparing directly against the top pick. Get organized-get organized with this 3\" desk bin.\n\nSimple Houseware 6-Tier Desk Organizer & Sliding Paper Tray covers similar ground, though ideal for any space you need to organize such as desk, pantry, closet, laundry room is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Get organized-get organized with this 3\" desk bin",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NDib5+H6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FXPZRTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FXPZRTB",
     "description": "Pen- Mesh Desk Organizer is a strong alternative worth comparing directly against the top pick. 5\" x 11\" sized paper. Durable powder coat finish helps resist chipping or scratching, while the steel mesh design promotes airflow to reduce dust buildup.\n\nAgainst Simple Houseware 6-Tier Desk Organizer & Sliding Paper Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Each paper file tray measures 13.4\"l x 9.8\"w x",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41osAszI9hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083XL1C7M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083XL1C7M",
     "description": "Staples Front-Loading Letter Tray is a strong alternative worth comparing directly against the top pick. Save space around your desk with front-loading letter trays. Black in color and made of steel.\n\n5\" x 11\") documents and folders.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Save space around your desk with front-loading letter trays",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ECRHKy9oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0017TKVPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0017TKVPC",
     "description": "Safco 3127BL Steel Desk Organizer Tray Sorter with 5 Shelves is a strong alternative worth comparing directly against the top pick. Steel desk tray with 5 sorting shelves. Slanted shelves with finger cutouts.\n\nHeld up against Simple Houseware 6-Tier Desk Organizer & Sliding Paper Tray, both cover the basics equally well, what actually separates them is steel construction with durable powder coat finish.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Steel desk tray with 5 sorting shelves",

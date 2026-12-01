@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ECJtaXKCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHRQWLSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHRQWLSL",
     "description": "Virtual Reality Goggles is the strongest all-around choice here. Double spherical optical lens, restore the real image, more high-definition. Easy to set up and use, place the phone horizontally with reference to the center line, adjust pupil distance and object distance.\n\nHeld up against VR Headset 3D VR Glasses Universal Virtual Reality Goggles Support 360°Panorama, both cover the basics equally well, what actually separates them is with a 100 degree wide-angle lens, the immersion is better.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "HD lens",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mpAtZwE6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YRLKC6V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YRLKC6V",
     "description": "VR Headset 3D VR Glasses Universal Virtual Reality Goggles Support 360°Panorama is a strong alternative worth comparing directly against the top pick. Gaming and watching movies with virtual reality headsets work best when your eyes properly align with the screen box. 7-7 inch mobile phones, compatible with more types of large-screen mobile phones.\n\nHeld up against Virtual Reality Goggles, both cover the basics equally well, what actually separates them is this premium vr headset is the well suited present for father's day, halloween, easter, or christmas.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Support for myopia users",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mUaqdWrhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H",
     "description": "Meta Quest 3S 128GB is a strong alternative worth comparing directly against the top pick. Get our best gorilla tag bundle yet with this amazon exclusive deal. Enjoy lightning-fast load times and next-gen graphics for smooth gaming powered by the snapdragon xr2 gen 2 processor.\n\nVirtual Reality Goggles covers similar ground, though charge less, play longer and stay in the action with an improved battery that keeps up is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is the top-tier pick in this comparison. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display. Blend virtual objects with your physical space and experience two worlds at once in your vr headset.\n\nWeighing this against Virtual Reality Goggles, upgrade your vr game system with 8gb of ram ends up being the detail that matters most for most buyers.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319PFtNQZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP",
     "description": "TECKNET VR Headset for Phone with Bluetooth Controller is a strong alternative worth comparing directly against the top pick. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Comes with a responsive bluetooth controller for precise operation.\n\nVirtual Reality Goggles is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V1T3y11ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6",
     "description": "DESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes is a strong alternative worth comparing directly against the top pick. Please check the actual vr headset experience video in the main images or a+ content before purchase to avoid returns due to unmet expectations. Ios limited to youtube app control only, full interactive vr functions require android.\n\nVirtual Reality Goggles is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Please check the actual vr headset experience video",

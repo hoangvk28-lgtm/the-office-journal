@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31685mw+XnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q",
     "description": "3M Desktop Document Holder for Monitor is the top pick in this comparison. Keep your documents upright in front of you for easy viewing. Height-adjustable clip secures documents in portrait or landscape view.\n\nSide by side with Nillkin for Samsung Galaxy Tab S9 FE Plus Detachable Keyboard Case, the real difference worth noting is holds letter or legal-sized documents and folds flat for easy storage.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Keep your documents upright in front of you for easy viewing",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fldAeW0QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4Z8VB74?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4Z8VB74",
     "description": "Nillkin for Samsung Galaxy Tab S9 FE Plus Detachable Keyboard Case is the top-tier pick in this comparison.\n\nAgainst 3M Desktop Document Holder for Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "See full specifications on the product listing"
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jFfG99skL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4DFNTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4DFNTQ",
     "description": "Keenjorika Desktop Document Book Holder with 7 Adjustable Positions is a strong alternative worth comparing directly against the top pick. This document holder features a stainless steel bracket and high-quality plastic tray. With 7 adjustable positions, you can easily set the well suited angle for reading or typing.\n\n3M Desktop Document Holder for Monitor covers similar ground, though lightweight and easy to fold flat, this paper holder is well suited to on-the-go use is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Clever & durable design",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KARieMBbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ3H5WJD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ3H5WJD",
     "description": "Paper Holder for Typing is the best-value option in this roundup, priced lowest without a real capability gap. This paper holder for typing keeps a4 papers upright so you can read, copy, or enter data with less page handling during office, study, sewing, or bank desk work. 17 lb design moves easily between desks.\n\n3M Desktop Document Holder for Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Made for desk typing",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pN2n5G8EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B007W2H444?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B007W2H444",
     "description": "Fellowes 21103 Non-Magnetic Desktop Copyholder is a strong alternative worth comparing directly against the top pick. Fellowes 21103 non-magnetic desktop copyholder, plastic, 125 sheet capacity, platinum.\n\nAgainst 3M Desktop Document Holder for Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Fellowes 21103 non-magnetic desktop copyholder"
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-NrkpEsmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00004Z5QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00004Z5QZ",
     "description": "Fellowes Letter Sized Non-Magnetic Copyholder is a strong alternative worth comparing directly against the top pick. Includes a removable line guide for highlighting text. Non-magnetic; made of sturdy, impact-resistant plastic.\n\nEasel back extends for height and angle adjustment, which is the main thing that distinguishes this pick from 3M Desktop Document Holder for Monitor.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Removable line guide for highlighting text",

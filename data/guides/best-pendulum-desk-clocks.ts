@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "46",
     "imageUrl": "https://m.media-amazon.com/images/I/41NtvBNxzsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSJC5ZKH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSJC5ZKH",
     "description": "A genuine revolving pendulum, confirmed directly in the product name, at a mid-range mantel-clock price, with a silver finish.\n\nConfirmed genuine revolving pendulum mechanism. On price, it comes in below FOUNTAIN DESIGNS 9\" Genevieve Mantel Clock with Revolving Pendulum on price, which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "9 inch mantel clock",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "46",
     "imageUrl": "https://m.media-amazon.com/images/I/41KKs7gB4tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSK1PRGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSK1PRGV",
     "description": "The same confirmed pendulum mechanism as the silver pick above, in a bronze finish, at an identical price and review profile.\n\nOn the other side, Identical review data to the silver version, pick based on finish preference alone.",
     "specs": [
       "9 inch mantel clock",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "8",
     "imageUrl": "https://m.media-amazon.com/images/I/41L7kAQi4nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001811X7Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001811X7Y",
     "description": "A premium Bulova tabletop clock with a well suited rating, though from a very small review sample, a well-established watch and clock brand worth considering despite limited review volume.\n\nOn the other side, Very small review sample, read current feedback carefully given the limited data.",
     "specs": [
       "Tabletop clock",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "257",
     "imageUrl": "https://m.media-amazon.com/images/I/41ookx2nhgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Q7PZ9QV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Q7PZ9QV",
     "description": "The real tradeoff against that pick: Higher price point than the mid-range mantel options.\n\nOn the other side, Higher price point than the mid-range mantel options.",
     "specs": [
       "9 inch glass dome",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "57",
     "imageUrl": "https://m.media-amazon.com/images/I/41HYB7M0qKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000BUNKLU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000BUNKLU",
     "description": "The most premium mantel clock in this comparison at premium dark mahogany finish, for buyers who want a genuine statement piece rather than a budget option. On the other side, Highest price by a wide margin, with a rating lower than the mid-range options.",
     "specs": [
       "Dark mahogany finish",

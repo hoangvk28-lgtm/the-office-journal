@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O90iJpE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7",
     "description": "The YOSE stand was the least expensive option here at the time of writing, at under $15.\n\nIts listing summary gives no specifications, so check dimensions, adjustment range and whether it has wheels on the product page before buying.",
     "specs": [
       "Specifications: see product listing"
@@ -64,7 +64,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hxCzq3j0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9",
     "description": "The Liitrton adjusts both length (from 16.93 inches) and width to fit most towers, with four 360-degree casters, at under $15 at the time of writing.\n\nThat makes it the low-cost alternative to the AGPTEK for longer cases. Locking isn't mentioned in the listing summary.",
     "specs": [
       "Length: adjustable from 16.93\"",
@@ -94,7 +94,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21GekOiJKQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08F6ZZHVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08F6ZZHVD",
     "description": "This is another Liitrton listing with the same description: adjustable length and width, four 360-degree casters, at about $1 more at the time of writing.\n\nIt likely differs in color or size; compare both Liitrton pages and buy the one that fits for less.",
     "specs": [
       "Length and width: adjustable",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417w+8zgeSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3JJPBP4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3JJPBP4",
     "description": "The PC Stand for Floor is the value rolling stand: it adjusts to fit ATX, micro-ATX and mini-ITX cases, rolls on four universal casters that lock, and has a ventilated base.\n\nIt was under $20 at the time of writing. The listing summary doesn't give dimensions or capacity.",
     "specs": [
       "Fit: ATX, micro-ATX, mini-ITX",
@@ -154,7 +154,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fhZCJk82L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W965K7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W965K7D",
     "description": "The AGPTEK CPU Stand is the least expensive option here: a steel rolling stand with four wheels AGPTEK describes as upgraded.\n\nThe listing summary doesn't state an adjustment range or dimensions, so confirm it fits your case.",
     "specs": [
       "Construction: steel",
@@ -184,7 +184,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318uOjWV-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM2VFKV5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM2VFKV5",
     "description": "The suptek is the only stand here with a stated capacity, 110 lb, on a steel frame with a hollow base design for airflow and four wheels.\n\nIts listing gives conflicting width figures (7.8 to 14 inches in one place, 5.5 to 9.8 inches in another), so confirm the fit for your case. It was just under $25 at the time of writing.",
     "specs": [
       "Capacity: 110 lb",

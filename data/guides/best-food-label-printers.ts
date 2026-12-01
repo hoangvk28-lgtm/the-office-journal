@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WIu93O2oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BCW4YMR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BCW4YMR8",
     "description": "NIIMBOT B1 Label Maker is our overall pick in this lineup. The niimbot b1 portable label printer works seamlessly with both ios and android devices. The app auto-detects label size, eliminating manual setup.\n\nCharge immediately before turning on for testing, a detail worth checking closely before choosing between this and SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easy bluetooth connectivity & user-friendly",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WSRxbOkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nNIIMBOT B1 Label Maker is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For home and small business",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vDh7uqloL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTNXB1X3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTNXB1X3",
     "description": "TYPONOS PM240 Label Maker Machine with 3 Tapes is a strong alternative worth comparing directly against the top pick. The labelnize app for the pm240 label maker includes 2500+ icons, 3800+ templates, and 430 fonts. The pm240 bluetooth label maker is compatible with ios, android and PC.\n\nSide by side with NIIMBOT B1 Label Maker, the real difference worth noting is bluetooth and USB can't be connected at the same time.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-definition printing",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516JTpeV2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7",
     "description": "Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business is a strong alternative worth comparing directly against the top pick. The nulltonex shipping label printer uses direct thermal technology, eliminating the need for ink or toner and reducing maintenance and replacement costs. Connect seamlessly to your phone, laptop or PC via bluetooth or USB.\n\nAgainst NIIMBOT B1 Label Maker, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High‐quality, energy‐efficient thermal printing",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p5K6MV+EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3",
     "description": "HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is a strong alternative worth comparing directly against the top pick. N40 thermal label printer features automatic calibration, smart paper ejection to prevent jams and waste. This shipping label printer ensures seamless USB connectivity with windows (7 and above), macos, linux.\n\nThis thermal printer is designed for both commercial and home use, which is the main thing that distinguishes this pick from NIIMBOT B1 Label Maker.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Wireless bluetooth connectivity",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oeFB713JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHP8LQH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHP8LQH7",
     "description": "Ponek Label Maker Machine with Tape is a low-cost pick that doesn't skip the essentials. 78\" to 2\", it‘s suitable for small business such as creating address labels, barcodes, logos, and qr codes. The m100 bluetooth thermal label maker is compatible with android, ios, and PC.\n\nSet next to NIIMBOT B1 Label Maker, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For small business, home and office",

@@ -159,7 +159,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31xK08Bp9kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3QDBPQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3QDBPQH",
     "description": "7 inch board with a black finish and reversible wood stand, small enough to sit on a corner of the desk without crowding your workspace.\n\nThe black glass surface offers a different visual look than a standard white board and, per the listing, includes marker and eraser so you're not buying those separately.",
     "specs": [
       "9.5\" x 6.7\" black glass surface",
@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+-w5AGGrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN",
     "description": "Combines a glass writing surface with a keyboard stand and built-in drawer, useful if you want ghosting resistance plus a place to store markers and small supplies.\n\nThe added drawer means more combined weight resting on the stand structure, worth checking reviews for stability reports if you write on it often.",
     "specs": [
       "Glass dry erase surface",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nG4S2IqnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFLB1LPN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFLB1LPN",
     "description": "A glass board bundled with a calculator and organizer features, aimed at buyers who want a small command-center style desk accessory rather than just a writing surface.\n\nThe higher price reflects the added calculator and organizer accessories, worth it if you'll actually use those extras rather than just the glass surface itself.",
     "specs": [
       "Glass dry erase surface",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/21DN1-VtYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MFGICQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MFGICQT",
     "description": "A glass 9x11 inch pad from Quartet, a long-established office supply brand, with a removable clip for holding a sheet of paper.\n\nBrand consistency matters more for glass products than for basic melamine boards, since edge finish and glass quality directly affect handling safety and durability.",
     "specs": [
       "9\" x 11\" glass writing surface",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/21yNZpZHGyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01M2DADUX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01M2DADUX",
     "description": "An 18x6 inch glass pad shaped for placement in front of a keyboard, glass per the listing, with storage and one marker included.\n\nThe wide, short shape suits jotting a running line of notes or reminders rather than a full page of writing, a different use case than a taller square board.",
     "specs": [
       "18\" x 6\" glass writing surface",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31tgGY53X0S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0774Y814B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0774Y814B",
     "description": "The largest glass panel in this guide at 17x23 inches, magnetic, with accessory trays and included magnets for task cards.\n\nAt this size, glass weight and edge handling matter more than on the compact picks, worth checking reviews for how buyers describe setup and mounting.",
     "specs": [
       "17\" x 23\" glass writing surface",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41aTFk156tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8",
     "description": "Similar in concept to our storage-drawer pick above, a glass board combined with a keyboard stand and drawer, offered here in a grey finish as an alternate style option.\n\nIf the black or white finish of a competing pick doesn't match your desk setup, this is a functionally similar glass-with-storage option in a different color.",
     "specs": [
       "Glass dry erase surface",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41StKUeQCkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09W5P5C5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09W5P5C5N",
     "description": "The smallest genuine glass board in this guide at 8x6 inches, explicitly labeled \"pure glass\" in the listing, and the only pick here that explicitly states 5 markers included.\n\nAt this size it's best suited to single reminders or a quick status note rather than a running task list, but the low price and included markers make it an easy add-on purchase.",
     "specs": [
       "8\" x 6\" pure glass surface",

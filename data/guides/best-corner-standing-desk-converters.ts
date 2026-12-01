@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "421",
     "imageUrl": "https://m.media-amazon.com/images/I/517aMgUqrpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078WZCYP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078WZCYP7",
     "description": "On price, it's actually priced above VIVO Extra Wide 38 inch Corner Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Only fits desks with a genuine corner return.",
     "specs": [
       "43 inch corner platform"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "715",
     "imageUrl": "https://m.media-amazon.com/images/I/41pKou67Z0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B44LD4S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B44LD4S",
     "description": "On the other side, Smaller platform than the 43 inch option.",
     "specs": [
       "38 inch corner platform, extra wide"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "159",
     "imageUrl": "https://m.media-amazon.com/images/I/41Cnso48ORL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LBBZR7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LBBZR7V",
     "description": "The only electric-lift corner converter we confirmed, combining L-shaped desk fit with push-button height adjustment.",
     "specs": [
       "43 inch corner platform, electric lift"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "8",
     "imageUrl": "https://m.media-amazon.com/images/I/41OWaJEiRaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXDZM4F1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXDZM4F1",
     "description": "The largest corner converter platform we confirmed, at 47 inches, though with only 8 reviews at research time.\n\nRanked just behind VIVO Black 43 in Electric Corner Desk Converter, it's priced lower than VIVO Black 43 in Electric Corner Desk Converter. The real tradeoff against that pick: Only 8 reviews, far too few for a confident rating. In exchange, it offers this instead: Largest corner converter platform in this comparison. That's the swap that decides whether this pick or the one above it is the better fit for your desk.\n\nWorth knowing before you decide: Largest corner converter platform in this comparison. On the other side, Only 8 reviews, far too few for a confident rating. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "47 inch corner platform"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "40",
     "imageUrl": "https://m.media-amazon.com/images/I/41zpkkoPYML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4MD3T4B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4MD3T4B",
     "description": "The lowest price for a corner converter in this comparison, a 32 inch design in white, though with a lower rating and smaller review base than the VIVO options.\n\nOne spot below Lubvlook 47 inch Corner Standing Desk Converter in this ranking, it's priced lower than Lubvlook 47 inch Corner Standing Desk Converter. The compromise here is straightforward: Lower rating and smaller review base than the VIVO corner options. What you gain in return: Lowest price for a corner converter in this comparison. Whether that trade is worth it depends on which side matters more for your setup.\n\nWorth knowing before you decide: Lowest price for a corner converter in this comparison. On the other side, Lower rating and smaller review base than the VIVO corner options. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "32 inch corner platform, white finish"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41M1ekKczDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S",
     "description": "On the other side, Not designed for corner geometry, only fits a wide straight desk section.",
     "specs": [
       "36 inch rectangular platform, electric lift",

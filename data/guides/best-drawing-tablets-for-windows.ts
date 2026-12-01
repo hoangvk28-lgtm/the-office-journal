@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QUDvbQX0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF",
     "description": "Wacom's EMR battery-free pen technology is the industry benchmark other brands still get measured against, and the wired Intuos Small delivers that pen-on-paper feel without needing to charge a stylus. Every purchase includes real creative software and access to Wacom's online training, a genuine value-add most budget tablets skip entirely.\n\nAs a screenless pen tablet, it maps to your existing monitor rather than adding a second display, keeping the setup simple and the price low. Wacom backs it with over 40 years in the category, which shows up in driver maturity and long-term software compatibility.",
     "specs": [
       "Wired USB, EMR battery-free pen",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FbOAc2veL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7",
     "description": "The stylus here runs a genuine 16,384 pressure levels, double the 8192 still common at this price point, with 60 degrees of tilt and no battery or charging required. Eight customizable shortcut keys sit on both sides for right- and left-handed layouts.\n\n0 and above through the XPPen Tools app, which adapts to different phone aspect ratios automatically. At just 8mm thin, it packs into a bag easily, and the box includes a stand, glove, and both USB-C and USB-A cables for broad host compatibility.",
     "specs": [
       "16,384 pressure levels, 60° tilt",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hEzYb5kkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2",
     "description": "25 inch working area gives real room to work in, and the battery-free PW100 stylus supports plus-or-minus 60 degrees of tilt for genuine shading gestures, not just line weight. Twelve programmable press keys plus sixteen soft keys is an unusually deep shortcut set for this price tier.\n\nThe symmetrical design supports left-handed use via a 180-degree driver rotation, and phones connect over OTG (though iPhone/iPad are not supported, and Samsung Galaxy S-series cursor display has a known limitation). Compatible with Windows, macOS, Android, and Linux via Xorg specifically, not Wayland.",
     "specs": [
       "10x6.25in area, 12+16 hot keys",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ksr0Ee8BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P82FSFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P82FSFW",
     "description": "The V3 revision keeps the 10x6 inch papery-textured active area with 16384-level passive stylus technology, a more affordable pressure system that still scales line weight with pen pressure accurately. Eight customizable express keys handle eraser, zoom, and undo shortcuts.\n\n0+, Chrome OS 88+, and Linux, working with Photoshop, Illustrator, ZBrush, and other major creative software. USB to USB-C connectivity with included adapters keeps setup straightforward for laptops, desktops, Chromebooks, and tablets alike.",
     "specs": [
       "10x6in area, 16384-level passive stylus",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UNYNGpeHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TC1N6JS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TC1N6JS",
     "description": "This is explicitly not a standalone tablet and must connect to a computer, laptop, or Android phone to work. A 10x6 inch active area pairs with a battery-free pen at 8192 pressure levels, and 20 replacement nibs ship included, a generous spare-parts count.\n\nTwelve customizable shortcut keys plus 10 multimedia keys (Windows-only) cover a broad range of workflow shortcuts. Mac users need to grant specific Accessibility, Input Monitoring, and Full Disk Access permissions after installation, a setup detail worth knowing before buying, and it works with Word, Excel, PowerPoint, and major creative software like Photoshop and SAI.",
     "specs": [
       "10x6in area, 8192 pressure levels",

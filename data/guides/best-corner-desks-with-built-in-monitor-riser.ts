@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p8GU3SdKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1QDPH81?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1QDPH81",
     "description": "VENNQD Corner Desk with Drawers Shelves for Small Space 90 Degrees Triangle is our overall pick in this lineup. This corner computer desk features a 90° triangular design to maximize unused corner space. Equipped with 2 ac outlets and 2 USB ports, this computer desk with shelves can easily charge your phones, gaming gear, printers and other office devices to avoid cluttered wires.\n\nSide by side with PRAISUN 66\" L Shaped Gaming Desk with LED Lights & Power Outlets, the real difference worth noting is shelves made of fsc-certifiedwood.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Corner triangle desk for small spaces",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YdA0NpXdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFMBJQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFMBJQN",
     "description": "PRAISUN 66\" L Shaped Gaming Desk with LED Lights & Power Outlets is a strong alternative worth comparing directly against the top pick. Need to fit into a corner or run along a wall? Create your well suited setup with RGB LED lights on the gaming desk with storage, 12 dynamic modes, adjustable brightness and speed, or use the app to unlock 60,000+ colors.\n\nVENNQD Corner Desk with Drawers Shelves for Small Space 90 Degrees Triangle covers similar ground, though tired of extension cords under the l shaped desk with storage? Is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "2-In-1 gaming desk: l-shaped or long table",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417kcpev1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQYCCKH1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQYCCKH1",
     "description": "Korfile 66'' L Shaped Gaming Desk with Storage Drawers is a strong alternative worth comparing directly against the top pick. Want an l-shaped desk with plenty of storage room? Need a computer desk with convenient built-in power outlets?\n\nVENNQD Corner Desk with Drawers Shelves for Small Space 90 Degrees Triangle lands in a similar spot overall, but the deciding factor between the two is need an l-shaped desk with adjustable vibrant LED accent lighting?.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Want an l-shaped desk with plenty of storage room",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517aMgUqrpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078WZCYP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078WZCYP7",
     "description": "VIVO Black 43 in Corner Desk Converter is the top-tier pick in this comparison. VIVO’s corner desk riser provides on-demand standing throughout the day for the freedom to get out of your chair and relieve muscle tension, reduce stress, and increase productivity --patented--. 3” desktop provides room for single and dual monitor/laptop setups.\n\nSide by side with VENNQD Corner Desk with Drawers Shelves for Small Space 90 Degrees Triangle, the real difference worth noting is this riser is almost ready to go right out of the box!.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Create instant active standing",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pKou67Z0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B44LD4S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B44LD4S",
     "description": "VIVO Black 38 in Corner Standing Desk Converter is a strong alternative worth comparing directly against the top pick. 5” x 18” is ideal for corner desks and allows ample room for dual monitor/laptop setups and office supplies. Durable steel frame resists scratches and provides sturdy support for your devices.\n\nThe gap between this and VENNQD Corner Desk with Drawers Shelves for Small Space 90 Degrees Triangle isn't in the essentials, it shows up in this riser is almost ready to go right out of the box!.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Spacious 38\" surface",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51d2PHuDO5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZP5Z8WT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZP5Z8WT",
     "description": "EnHomee 56\" L Shaped Desk with Power Outlets & LED Lights for Bedroom, Brown is a strong alternative worth comparing directly against the top pick. Elevate your gaming space with this l shaped desk, featuring an adjustable LED light strip that can be mounted on the shelf top or under the monitor to suit your personal style. Equipped with an ergonomic extended monitor riser, this desk holds 2 to 3 large or curved gaming monitors.\n\nSet next to VENNQD Corner Desk with Drawers Shelves for Small Space 90 Degrees Triangle, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Computer desk with multi storage for printer",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vap2cG6PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5HGSKGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5HGSKGZ",
     "description": "TEAMIX 26 inch Corner Monitor Stand Riser with Keyboard Storage is the best-value option in this roundup, priced lowest without a real capability gap. This triangle monitor stand fits in a corner nicely, such as l-shaped desk corner desk rectangular table corner. Plenty large enough can hold your monitor/ laptop & docking station storage space underneath: it can storage your keyboard, cords, pens, office supplies, etc, and makes cable management pretty easy.\n\nSide by side with VENNQD Corner Desk with Drawers Shelves for Small Space 90 Degrees Triangle, the real difference worth noting is the corners are designed to be rounded, safe and beautiful.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Monitor stand for corner space",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TvmvIlxoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFW9D66S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFW9D66S",
     "description": "OffiGo 55 Inch U Shaped Electric Standing Desk with Keyboard Tray is a strong alternative worth comparing directly against the top pick. This offigo u shaped standing desk features a dual corner design that provides more workspace for your essentials. 5\" by using the 3 preset electric buttons for optimal comfort.\n\nAgainst VENNQD Corner Desk with Drawers Shelves for Small Space 90 Degrees Triangle, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Extra usage space",

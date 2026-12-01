@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31Y4EihkDZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6JJL7HZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6JJL7HZ",
     "description": "A genuine flagship-tier Ryzen 9 8945HS with strong integrated graphics, appropriate for buyers wanting the most graphics headroom for driving three or more simultaneous displays.\n\nGenuine flagship-tier chip for the strongest multi-monitor graphics headroom. On price, it comes in below GMKtec M2 Pro S Mini PC Intel Core i7-1185G7, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Confirm the exact output port combination matches your monitors.",
     "specs": [
       "AMD Ryzen 9 8945HS, 8C/16T",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41e4GJOrtML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D79439GH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D79439GH",
     "description": "A genuine Core i7 chip with mature Intel integrated graphics drivers, appropriate for buyers wanting well-tested multi-monitor driver support across three or more displays.\n\nOn the other side, Confirm the exact output port combination matches your monitors.",
     "specs": [
       "Intel Core i7-1185G7, Turbo 4.8GHz",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ydc8fgeIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC",
     "description": "On the other side, HS-class chip draws more idle power than a dedicated efficient chip.",
     "specs": [
       "AMD Ryzen 7640HS (HS-class)",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "199 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51I+6dQFNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW",
     "description": "A well-reviewed build with capable Ryzen 7 integrated graphics, appropriate for buyers wanting a proven, value-focused pick for a multi-monitor setup.\n\nThe real tradeoff against that pick: Verify the actual simultaneous active display count for this chip.\n\nOn the other side, Confirm the exact output port combination matches your monitors.",
     "specs": [
       "AMD Ryzen 7 7730U",

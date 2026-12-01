@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C+1aHks5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F47JVR5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F47JVR5B",
     "description": "Residential Clean Energy Credit on qualified solar costs, worth verifying with a tax professional before buying. A 3840Wh capacity, expandable to 11,520Wh, pairs with EV-grade LiFePO4 cells rated for over 4000 cycles and up to a 10-year lifespan.\n\n29 hours, or 3 hours via AC alone. Fifteen output ports handle a wide device range, and an extendable telescoping handle with durable wheels makes this large-scale unit realistically transportable, with integrated Bluetooth app monitoring for remote adjustments.",
     "specs": [
       "3840Wh (expandable to 11,520Wh), 3600W",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F-zTqWUNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQ4XD25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQ4XD25",
     "description": "This bundles a genuine 400W solar panel with the 2016Wh, 3600W station, roughly 25% lighter than standard products of the same capacity at just 52 lbs.\n\nAutomotive-grade A-quality LiFePO4 cells document over 6000 charge cycles and a service life exceeding 15 years, up to 8 times longer than standard lithium batteries, with 11 documented safety protections. Fourteen output ports run 14 devices simultaneously including 4 pure sine wave AC outlets, and under-10ms automatic EPS switchover ensures zero interruption for critical devices, all monitored via a dedicated mobile app with firmware update support.",
     "specs": [
       "2016Wh, 3600W (7200W peak), includes 400W solar panel",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZB4RS5HFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQ3RMJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQ3RMJP",
     "description": "This shares the same 2016Wh, 3600W (7200W peak) core as OSCAL's solar-panel bundle but without the included panel, roughly 25% lighter than standard products of the same capacity at just 52 lbs. 5 hours and up to 1600W max solar input for those adding their own panels.\n\nAutomotive-grade A-quality LiFePO4 cells document over 6000 charge cycles and a service life exceeding 15 years, backed by 11 documented safety protections monitoring voltage, temperature, and short-circuit risks 24/7. Fourteen output ports run 14 devices simultaneously, and under-10ms automatic EPS switchover ensures zero interruption for critical devices like refrigerators and security systems, all with dedicated app control.",
     "specs": [
       "2016Wh, 3600W (7200W peak), 52 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RemlztFkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTHSYSGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTHSYSGT",
     "description": "Residential Clean Energy Credit on qualified solar purchases, worth checking with a tax professional before buying. 5kWh with additional battery packs.\n\nUnder-10ms UPS transfer time helps keep computers, security cameras, and medical freezers running through storms, with documented runtime estimates of about 17 hours for common household essentials or 1-2 days for a refrigerator specifically. 5 hours to full under supported conditions, and fifteen ports plus app control cover AC, USB-A, USB-C, DC5521, XT60, and a 12V car socket, backed by UL Listing and a 7-year support period.",
     "specs": [
       "3840Wh (expandable to 11.5kWh), 3600W",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MyGmNjEFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6YCRKTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6YCRKTJ",
     "description": "Thirteen simultaneous devices connect via 3600W pure sine wave output, supporting heavy-duty appliances like refrigerators, air conditioners, and power tools from a 3072Wh capacity documented for 2-3 days of home essentials. AC charging at 1800W max completes a full 0-100% recharge in fast 2 hours, 30% faster than competitors per PECRON's own comparison.\n\nTriple charging options (AC, solar up to 1600W, and car) give real flexibility for different scenarios, and thirteen ports include 6 AC outlets plus dual 100W USB-C PD for laptop charging. Instant UPS mode switches in 8-20ms to protect computers and medical devices, and app-based real-time monitoring helps manage electricity usage smarter, all backed by a 2+3 year worry-free warranty.",
     "specs": [
       "3072Wh (expandable to 10,752Wh), 3600W",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b1QdWQKaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D83QYRDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D83QYRDS",
     "description": "Sixteen output options lead this capacity class, including four AC outlets, a TT30-R RV connector, four USB-A, dual 100W USB-C, an XT60-F output, a cigar port, and a DC5525 output, covering essentially every device type at once. 43kWh maximum, real headroom for extended off-grid stays.\n\n5 hours using eight 300W solar panels combined. Built-in BMS handles short circuits, overload, and overheating self-protection, and the 2+3 year worry-free warranty backs the whole kit including two AC cable types, solar cables, and a slotted screwdriver for setup.",
     "specs": [
       "3072Wh (expandable to 18.43kWh), 3600W",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KIGgJyozL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFNB199Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFNB199Y",
     "description": "3500+ cycle UL-certified automotive-grade LiFePO4 cells retain 80% capacity after full discharge-charge cycles, durable for 10 years of home backup, camping, or RV off-grid living. 76kWh maximum, supports high-power devices up to 4200W AC.\n\nFourteen output ports include four 4200W AC outlets plus a TT30-R RV-ready outlet delivering genuine 100V-120V pure sine wave power. 4 hours at 3200W), solar (up to 3000W input), and car charging, with 8-20ms UPS instant protection for computers and telecom equipment, plus LCD touchscreen and WiFi/Bluetooth app control for remote monitoring.",
     "specs": [
       "3840Wh (expandable to 53.76kWh), 4200W",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FEOGNT1bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWK74W5M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWK74W5M",
     "description": "1800W AC input plus 1200W PV input combine for a genuine 38-minute 0-80% charge, among the fastest documented in this capacity class. 24kWh with extra batteries, and dual PV inputs let you add multi-channel DC solar input without extra MPPT management hardware.\n\nA server-level under-10ms UPS response handles power fluxes instantly, and the inverter uses pure sine wave exclusively for both input and output, matching standard wall outlet power quality. A NEMA TT-30 industrial outlet on the 2800W output specifically supports high-wattage appliances, backed by a documented 4000+ cycle, 10-year LFP battery.",
     "specs": [
       "2048Wh (expandable to 10.24kWh), 2800W",

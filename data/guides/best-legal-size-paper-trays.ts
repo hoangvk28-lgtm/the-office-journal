@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lNke7ctYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJS828SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJS828SV",
     "description": "4 is the top pick in this comparison. Suitable for legal size, a4 and letter size, it can’t be relaced by other desk paper organizer. All shelves are attached, all shelves will not be taken out along with things when they are taken out.\n\n1InTheOffice Desk Trays Stackable Legal Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Suitable for legal size",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Rd6HMMH7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4R62YSD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4R62YSD",
     "description": "1InTheOffice Desk Trays Stackable Legal Tray is a strong alternative worth comparing directly against the top pick. Desk tray for office organization. 5\" x 14\" sized paper.\n\n4 isn't in the essentials, it shows up in tray feet prevents slipping and scratching when put on top of desk.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Desk tray for office organization",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ASjcURlhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002MCZA36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002MCZA36",
     "description": "Officemate 26054 Recycled Desk Tray is the most affordable pick here that still clears the capability floor for this category. Legal size trays accommodate both letter and legal papers. Made from 30% post-consumer recycled plastic.\n\n4, ribbed base for ease in handling papers ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Legal size trays accommodate both letter and legal papers",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51K2+O7ODjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D62XLSB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D62XLSB5",
     "description": "Legal/A4 5 Tier Paper Organizer, Paper Tray Holder for Desk, Letter Size File is a strong alternative worth comparing directly against the top pick. Legal size, a4, letter size are applicable to this paper organizer, generally, other similar files organizer in the market can't use legal size. ) will not be taken out along with things when they are taken out.\n\n4 isn't in the essentials, it shows up in sturdy metal mesh panel, leak proof, solid steel frame, stable and more strength.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Applicable range",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nH5GqYBuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V7KFHWJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V7KFHWJ",
     "description": "1InTheOffice Side Load Letter Tray Stackable is a strong alternative worth comparing directly against the top pick. Secure stacking of up to four trays to create the organizational system that works best for you. The mesh letter tray looks great on your desk with its clean, simple lines and is easy to use.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Secure stacking of up to four trays",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DvvR6gF6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TQKKVNN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TQKKVNN",
     "description": "1inTheOffice Stackable Paper Tray is a strong alternative worth comparing directly against the top pick. With its modern and innovative design, this side load plastic desktop file organizer can be stacked. It can be used on any desk or inside cabinets, and is well suited to offices, clinics, schools, homes, and much more.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Modern and innovative design, this side load plastic desktop file organizer can be stacked",

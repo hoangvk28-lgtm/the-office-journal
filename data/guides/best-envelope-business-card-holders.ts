@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516UoWPTYPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NYGSS98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NYGSS98",
     "description": "HISCOW Full Grain Leather Envelope Business Card Holder is the strongest all-around choice here. Supple full grain nappa cowhide, handmade in italy by senior craftsmen with quality; our genuine leather is rich looking, smells wonderful and smooth texture. Utilizes the technical folded edge (rembordé) construction where leather edges are thinned and folded; prevents the common pain point of edge paint peeling or cracking for long-term use.\n\nSet next to FenZen Business Card Holder, PU Leather Business Card Case Wallet White, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Italian leather",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lkv4zXULL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H296YCGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H296YCGZ",
     "description": "FenZen Business Card Holder, PU Leather Business Card Case Wallet White is a strong alternative worth comparing directly against the top pick. The business card holders are made of premium PU leather with high-definition multi-layer curing printing, showcasing our blossom cat pattern that stays vivid and fade-resistant even with long-term use. Stylish and unique printed business card case feature our charming blossom cat design.\n\nSet next to HISCOW Full Grain Leather Envelope Business Card Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "High-quality leather",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X+-c9NwML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8",
     "description": "MaxGear Business Card Holder is a low-cost pick that doesn't skip the essentials. 25 Business cards (depending on card thickness) or a small number of standard-sized cards. Crafted with a high-quality PU leather exterior and a durable stainless steel interior, offering a professional appearance with enhanced protection and long-lasting use.\n\nHISCOW Full Grain Leather Envelope Business Card Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Slim & compact design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qOTurTUoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1CHJNWX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1CHJNWX",
     "description": "JONYEE Business Credit Card Holders is a strong alternative worth comparing directly against the top pick. Our card box can hold multiple cards, depending on their thickness (each card pack can hold 20 business cards or 10-12 bank cards). Built in magnetic seal, easy to open and close.\n\nThe gap between this and HISCOW Full Grain Leather Envelope Business Card Holder isn't in the essentials, it shows up in our products are beautiful and fashionable.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Large capacity",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u9ayBWRAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W68P5CS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W68P5CS",
     "description": "Sooez Leather Professional Business Card Book Holder Organizer for 240 Card is a strong alternative worth comparing directly against the top pick. This book-style business card organizer can hold up to 240 business cards, two cards back-to-back in each pouch. Name card holder is made from high-quality PU leather cover and PVC pocket sheets.\n\nAgainst HISCOW Full Grain Leather Envelope Business Card Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Large capacity business card storage",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UD2h2ELTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTQ63KJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTQ63KJV",
     "description": "JOHOUSE 50PCS Mini Gift Card Envelopes is a strong alternative worth comparing directly against the top pick. 50 Pack bulk & well suited gift card size: stay event-ready with this premium 50-piece set. Upgrade to our heavy-duty, thick kraft paper for a superior feel.\n\nHeld up against HISCOW Full Grain Leather Envelope Business Card Holder, both cover the basics equally well, what actually separates them is the definitive gift card holder for every celebration and professional need.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "50 Pack bulk & well suited gift card size",

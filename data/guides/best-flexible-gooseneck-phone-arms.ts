@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "43,079",
     "imageUrl": "https://m.media-amazon.com/images/I/31-9l0KA5YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S9JXQP2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S9JXQP2",
     "description": "With the highest review volume of any gooseneck in this comparison, this arm has the broadest real-world track record for holding position over time. It uses a standard flexible metal core rather than a stiff-core design, meaning it bends more easily with one hand but can drift slightly under heavier phone-plus-case combinations.\n\nIt leads this comparison mainly on build reinforcement and how well it holds a phone steady during touch interaction, worth weighing directly against the SAIJI Gooseneck Bed Phone Holder.",
     "specs": [
       "Long flexible gooseneck",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "32,606",
     "imageUrl": "https://m.media-amazon.com/images/I/31+F3sAWSTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P2VK93P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P2VK93P",
     "description": "5mm aluminum alloy core the listing states is hard to fracture. 46 inches it offers substantial reach while maintaining a reasonably firm hold, backed by a 12-month replacement warranty against defects.\n\nSet against the Long Gooseneck Phone Arm for Bed and Desk, the tradeoff here comes down to arm reach and clamp range versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "8.5mm aluminum alloy core, disclosed gauge",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "23,326",
     "imageUrl": "https://m.media-amazon.com/images/I/31sVYQbspmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079QY6RFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079QY6RFQ",
     "description": "MAGIPEA explicitly markets this arm's stiffness as intentional, using a high-density aluminum alloy core specifically to prevent drooping, a direct answer to the sag problem this whole category is prone to.\n\nRelative to the SAIJI Gooseneck Bed Phone Holder, this pick leans toward a different priority, whether that's a lower price, a longer reach, or a mounting style suited to a different desk edge.\n\nWide clamp fits thicker desk edges.",
     "specs": [
       "High-density aluminum alloy core",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "11,813",
     "imageUrl": "https://m.media-amazon.com/images/I/31HD++Czq5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9N41MCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9N41MCS",
     "description": "This arm's nylon-braided outer sleeve is a genuine long-term durability feature, protecting the internal flexible core from abrasion if the arm regularly rubs against a desk edge or nearby objects during repositioning, a wear factor most competitors don't address.\n\nCompared with the MAGIPEA Gooseneck Phone Holder above, this pick trades some of that pick's reach or reinforcement for a different balance of price and simplicity, worth weighing against your own desk setup.\n\nLongest reach in this comparison.",
     "specs": [
       "38in nylon-braided gooseneck",
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "2,655",
     "imageUrl": "https://m.media-amazon.com/images/I/515BergNltL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYS81T4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYS81T4",
     "description": "Rather than relying on a single flexible core, this arm uses a steel body with shock-absorbing springs and individually adjustable tension knobs at each joint, a different reinforcement approach that lets you dial in exact firmness per joint rather than relying on uniform material stiffness alone.\n\nSet against the Lamicall Nylon Braided Gooseneck Phone Holder for Bed, the tradeoff here comes down to arm reach and clamp range versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Steel body construction",

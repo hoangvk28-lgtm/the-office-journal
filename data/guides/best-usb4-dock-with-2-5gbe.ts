@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i3VTbAlnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDLD3KFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDLD3KFX",
     "description": "5GbE connection for transferring large files or working directly from cloud environments. Its listing explicitly states driverless plug-and-play deployment on Windows and ChromeOS, engineered for scalable zero-touch rollouts across shared workspaces and corporate environments.\n\nCompared to the other picks in this comparison, this one's built-in lock slots and Surface/VESA mounting compatibility support secured, organized shared-desk deployments, while PXE Boot and Wake-on-LAN support specifically target IT-managed environments. Its listing transparently states it is not compatible with macOS, positioning it specifically for Windows and ChromeOS fleets.\n\n5GbE networking specifically for Windows or ChromeOS IT deployments.",
     "specs": [
       "Triple 4K@60Hz native uncompressed video",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nMap6jCUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D638ZP7P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D638ZP7P",
     "description": "This dock's 21-in-1 design specifically confirms compatibility with Thunderbolt 5/4/3 devices and M3/M4 MacBooks alongside Dell, HP, Lenovo, and ThinkPad laptops, a broad cross-platform compatibility claim. 5GbE-compatible device or higher on the other end of the connection.\n\nCompared to the StarTech pick above, this one supports single 8K or dual 4K display output through 2 dedicated 40Gbps interfaces plus an HDMI port, and its 90W charging works with any Thunderbolt or USB-C host device including larger power-hungry laptops. 0 card slot supports UHS-3 transmission at up to 150MB/s for fast media file access.",
     "specs": [
       "Single 8K or dual 4K display via 2x 40Gbps + HDMI",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21zuicBZtfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQMLZQQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQMLZQQF",
     "description": "5GBASE-T controller specifically delivers speeds of 10/100/1000/2500Mbps, designed for laptops and devices without a built-in USB-A port or Ethernet, such as MacBooks or iPad Air/Pro, while still providing USB-C charging pass-through. 0 pass-through reserves 15W specifically for the hub itself, a transparent power allocation designed to avoid device dropouts common in other hubs.\n\nCompared to the pricier picks above, this one's extra-long 1ft attached cable with a TPE jacket is specifically designed to reduce port strain on 2-in-1 convertible laptops or laptops mounted on riser stands. Its included IT tools, USB Event Monitoring, MAC Address Cloning, and WIFI Auto Switch utilities, specifically target IT help-desk support teams despite the hub's compact, low-cost size.\n\n5GbE hub with genuine IT support tooling included.",
     "specs": [
       "2.5GBASE-T, 10/100/1000/2500Mbps",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yu-us59XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZPGQH3X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZPGQH3X",
     "description": "Its 4 Thunderbolt 5 ports support connecting three additional Thunderbolt 5, 4, or 3 peripherals for genuine expansion.\n\nCompared to the other picks in this comparison, this one's display support scales up to 8K at 240Hz, with combinations including up to three 4K displays, two 6K or 8K displays, or a single display up to 8K depending on your computer's own capabilities. Its 140W charging through the included Thunderbolt 5 cable covers even the most demanding laptops.\n\n5GbE and premium multi-display support.",
     "specs": [
       "Built-in Kingston PCIe 4.0 NVMe SSD, up to 6600 MB/s",

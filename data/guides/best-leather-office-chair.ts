@@ -34,7 +34,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "Verified ratings",
     "imageUrl": "/images/guides/best-leather-office-chair/homall-gaming-chair-pu.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MRZ02TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MRZ02TL",
     "description": "The Homall is the low-cost racing-style option with more capacity than the cheapest chair here: a high-back PU leather chair with lumbar and headrest pillows, recline and a 300 lb rating for about $80 at the time of writing.\n\nThe 17- to 21-inch seat range suits many people at a standard desk. Lumbar support comes from a pillow rather than an adjustable mechanism.\n\nIts racing styling may not suit a professional-looking office; the Amazon Basics or Furmax executive chairs give a more traditional look for a little more.",
     "specs": [
       "Upholstery: PU leather",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "/images/guides/best-leather-office-chair/amazon-basics-mid-back-leather.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00IFHPVEU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00IFHPVEU",
     "description": "The Amazon Basics mid-back chair is the pick for a traditional, lower-profile office chair rather than a towering executive or racing design.\n\nIt has padded PU leather upholstery, padded armrests, a tilt lock and a 17.1- to 20.9-inch seat range. The mid-back looks less imposing in a small room, but it supports less of the upper back than the high-back chairs here.\n\nThe listing does not mention lumbar adjustment or a weight capacity.",
     "specs": [
       "Upholstery: PU leather",
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "/images/guides/best-leather-office-chair/furmax-gaming-chair-leather.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01LXXM5EK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01LXXM5EK",
     "description": "The Furmax gaming chair is the lowest-priced chair here at about $70 at the time of writing, with a high-back PU leather racing design, lumbar and headrest pillows and a 90- to 135-degree tilt.\n\nThe savings over the Homall come with a lower 250 lb rating and thinner padding. It otherwise covers the same basics.\n\nIf you want a racing-style chair with more capacity, the Homall is about $10 more.",
     "specs": [
       "Upholstery: PU leather",
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "/images/guides/best-leather-office-chair/amazon-basics-executive-high.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZP9QB9Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZP9QB9Z",
     "description": "The Amazon Basics high-back executive chair is the sensible choice for a classic executive look with adjustable lumbar, which most chairs at this price replace with a pillow or cushion.\n\nIt has padded armrests, a tilt lock and a 17.5- to 21.3-inch seat range. The 250 lb capacity is on the lower side.\n\nIf you want an inflatable lumbar you can firm up, the COLAMY is about $25 more.",
     "specs": [
       "Upholstery: PU leather",
@@ -159,7 +159,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "/images/guides/best-leather-office-chair/colamy-high-back-executive.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BD7Z94ZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BD7Z94ZQ",
     "description": "The COLAMY is the only chair here with a lumbar airbag: a hand pump inflates it, so you can set how firm the lower-back support feels rather than relying on a fixed cushion.\n\nIt pairs that with a 300 lb rating, padded armrests, a tilt lock and a 17.7- to 21.7-inch seat range.\n\nThe pump is an extra step, and the upholstery is PU leather like everything else here.",
     "specs": [
       "Upholstery: PU leather",
@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "/images/guides/best-leather-office-chair/furmax-executive-high-back.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ",
     "description": "The Furmax executive chair is the budget way to get the executive look with one feature many chairs here lack: adjustable armrests.\n\nIts 18- to 22-inch seat range is one of the higher ones, which may suit taller users, and it tilts from 90 to 135 degrees. Lumbar comes from a cushion.\n\nThe 250 lb capacity and thinner padding are the trade-offs against the pricier executive chairs.",
     "specs": [
       "Upholstery: PU leather",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars",
     "reviews": "Verified ratings",
     "imageUrl": "/images/guides/best-leather-office-chair/lazboy-delano-big-tall.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0116W5B5O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0116W5B5O",
     "description": "The La-Z-Boy Delano is the chair for larger users: La-Z-Boy lists a 400 lb capacity and a 22.5-inch-wide seat, well beyond anything else here.\n\nIt adds ComfortCore Plus foam, a waterfall seat edge that curves down at the front, adjustable lumbar and a three-year warranty.\n\nIt is the most expensive chair here at the time of writing, and the listing does not give the upholstery type or a seat height range, so check both before ordering.",
     "specs": [
       "Weight capacity: 400 lb",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "Verified ratings",
     "imageUrl": "/images/guides/best-leather-office-chair/lazboy-bradley-executive.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01JCHG7P8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01JCHG7P8",
     "description": "The La-Z-Boy Bradley is for buyers who want a traditional furniture-style executive chair from an established furniture brand, backed by a three-year warranty.\n\nIt uses bonded leather and ComfortCore foam. The 18.5- to 22.5-inch seat range is the highest here, which may suit taller users but could be too high for shorter ones.\n\nAdjustment is limited to height and a tilt lock, and bonded leather tends to show surface wear sooner than PU or genuine leather. You are mainly paying for styling and brand.",
     "specs": [
       "Upholstery: bonded leather",

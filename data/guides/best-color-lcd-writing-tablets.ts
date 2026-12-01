@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/410AHQcKwvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG",
     "description": "The most protected and professional-feeling option in this comparison, including a PU cover, at a higher price point than the basic doodle boards.\n\nOn price, it's actually priced above TEKFUN LCD Writing Tablet for Kids, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "10 inch, PU protective cover",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51oJxvDqwyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085NDX8Y2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085NDX8Y2",
     "description": "Confirmed pink, explicitly marketed as travel-friendly, positioned toward mess-free drawing for kids and casual use.\n\nOn the other side, No review history available yet.",
     "specs": [
       "10 inch, confirmed pink",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41qArjcM5UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082KFTF41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082KFTF41",
     "description": "Directly named \"Colorful\" in the listing, with pressure-sensitive line drawing.\n\nOn the other side, No review history available yet.",
     "specs": [
       "10 inch, pressure-sensitive",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41N90PNPrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26",
     "description": "\"Colorful\" is directly in the name, confirmed blue, with a memory lock function to prevent accidental erasing, the cheapest option in our entire LCD tablet research.\n\nThe real tradeoff against that pick: No review history available yet.\n\nOn the other side, No review history available yet.",
     "specs": [
       "10 inch, memory lock",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41I6o-H3--L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894NCPQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894NCPQY",
     "description": "The same design as the pick above at the same price, confirmed in pink, useful if you want a second unit in a different color, for gifting or a household with multiple users.\n\nOn the other side, No review history available yet.",
     "specs": [
       "10 inch, memory lock",

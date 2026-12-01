@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DStjZxsuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7FSVXYF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7FSVXYF",
     "description": "ACMER M4 Laser Rotary Roller punches above its price tier. Designed for smooth y-axis rotary motion, the acmer m4 laser rotary roller attachment enables precise 360° engraving on cylindrical and round objects such as bottles, cups, tumblers, pens, rings, and tubes. Flexible rotary roller spacing supports a wide diameter range from small rings to large cylindrical items, providing stable and consistent results for laser rotary engraving projects.\n\nOn top of that, This laser engraver rotary attachment comes 100% pre-assembled, simply connect it to the y-axis port of your laser engraver and start engraving cylindrical objects with no complex setup. Built with high-friction rubber rollers and a rigid aluminum frame, this rotary roller for laser engraver ensures strong grip, reduced slipping, and accurate engraving on long or heavy cylindrical materials. A strong contender once you look past the headline spec.",
     "specs": [
       "Designed for smooth y-axis rotary motion, the acmer m4 laser rotary",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bhp6ijPVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWRS3DRN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWRS3DRN",
     "description": "Dig into the spec sheet and ACMER M3 Laser Rotary Roller holds up. Engrave cups, tumblers, bottles, pens, tubes, bowls, and other round items with exceptional accuracy. A convenient toggle switch lets you switch between rotary and non-rotary modes in seconds.\n\nIt doesn't stop there either. Engineered to work seamlessly with most laser engraving machines, this rotary roller expands your creative possibilities. That combination alone makes it worth a second look.",
     "specs": [
       "Engrave cups, tumblers, bottles, pens, tubes, bowls, and other round items",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wLutPv5NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYNXZ42S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYNXZ42S",
     "description": "LONGER Laser Engraver Ray5 5000mW Engraver Machine is the pick that surprised us most in this lineup. The longer ray5 5000mw laser engraving machine features an advanced 240mhz esp32 chipset, delivering impressive speeds of up to 10,000mm/min. The longer ray5 5000mw laser engraving machine supports USB, TF card, WiFi, and app connections, making offline use easy and convenient.\n\nAdd to that The longer laser kit features adjustable airflow from 10 to 30l/min, effectively reducing smoke and dust to prevent laser energy loss. The 4-in-1 laser rotary k is compatible with 98% of cylindrical objects, including glasses, tumblers, baseball bats, rings, spheres, and mugs with handles. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Longer ray5 5000mw laser engraving machine features an advanced 240mhz esp32",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pR+Dqpf8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FYMTVNMT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FYMTVNMT",
     "description": "There's a real reason BlazeX Rotary Roller and Risers Kit made this list. Unlock new possibilities with the blazex rotary roller. The included risers kit solves the common \"low-clearance\" problem.\n\nOn top of that, Crafted with high-friction silicone rollers and a heavy-duty frame, this rotary attachment ensures your projects stay securely in place. Elevate your small business or diy hobby. A strong contender once you look past the headline spec.",
     "specs": [
       "Unlock new possibilities with the blazex rotary roller",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IBh5yYN2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC2QCGC5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC2QCGC5",
     "description": "Rotary Roller Y Axis Rotary Roller Engraving Module and is built around material, positioning it for rotary attachments for buyers specifically.\n\nAdjustable is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for rotary attachments for, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Material",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qokePG2DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVDCS4Z2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVDCS4Z2",
     "description": "Artilume Laser Rotary Roller 360 Y-Axis Rotary Module and is built around rotates 360 degrees, positioning it for rotary attachments for buyers specifically.\n\nEffortless Engraving is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for rotary attachments for, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Rotates 360 Degrees",

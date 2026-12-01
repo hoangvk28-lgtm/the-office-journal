@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51usSFAEiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07D7HYJ83?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07D7HYJ83",
     "description": "ID Stronghold - RFID Blocking Secure Badge Holder - Duolite 2 Card ID Holder is the top pick in this comparison. 56 mhz signals to prevent electronic skimming, badge cloning, and data theft while allowing clear visibility of your id for workplace checks. Holds two iso7810 id-1 (credit card size) badges back-to-back; well suited to employees carrying building access, proximity, and smart id cards simultaneously.\n\nAgainst GOVO T4 Badge Holder/Wallet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Government-compliant electromagnetically opaque sleeve shields contactless smart cards from unauthorized reads",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-6tp4R85L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C2439BH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C2439BH",
     "description": "GOVO T4 Badge Holder/Wallet is the top-tier pick in this comparison. The holder’s body and screen are made from 2mm thick polycarbonate and secured by steel fasteners. The only badge holder equipped with steel wire spring that holds cards well, whether loaded with 1 or 4 cards.\n\nHeld up against ID Stronghold - RFID Blocking Secure Badge Holder - Duolite 2 Card ID Holder, both cover the basics equally well, what actually separates them is clip is made from manganese steel, stronger than standard steel.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Durable and light weight",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gPX74LFaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07M8CZJB1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07M8CZJB1",
     "description": "RFID Blocking ID Badge Holder is a strong alternative worth comparing directly against the top pick. This rfid protection card holder holds one or two cards which are size as standard credit card. This rfid blocker badge holder is made by rfid protection material which blocking rfid reading when cards are in the id card holder.\n\nSide by side with ID Stronghold - RFID Blocking Secure Badge Holder - Duolite 2 Card ID Holder, the real difference worth noting is this rfid safe badge holder is gsa fips 201 approved.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Rfid protection card holder holds one or two cards which are size as standard credit card",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RlHxqCMZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79",
     "description": "MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge is a strong alternative worth comparing directly against the top pick. The set is composed of PC retractable keychain and PC badge holder, heavy-duty original design, durable and stylish! 5 inches, and the door can be opened quickly and easily without pulling out the key.\n\nID Stronghold - RFID Blocking Secure Badge Holder - Duolite 2 Card ID Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Original design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Gb8EGhCxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005VSY1VK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005VSY1VK",
     "description": "RFID Blocking ID Badge Holder (Holds 2 Cards) is a strong alternative worth comparing directly against the top pick. 56mhz radio frequency signal - hspd 12 badge holder - built to former fips 201 approved standards. Open face, double sided - well suited solution for holding 2 proximity cards, credit cards, work id, dod, twic, piv, government and military cac.\n\nSet next to ID Stronghold - RFID Blocking Secure Badge Holder - Duolite 2 Card ID Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Rfid id badge blocker - helps to prevent",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YFAj4kf9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5YZNQCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5YZNQCR",
     "description": "Uniclife 3 Pack Sliding Vertical Badge Holders for Office School IDs is a strong alternative worth comparing directly against the top pick. Easy to open the case by sliding the back cover up and close the case by sliding it down. Ideal for displaying your id card due to its clear front window.\n\nHandy to attach it to a retractable badge reel, lanyard or flat strap through the middle slot, a detail worth checking closely before choosing between this and ID Stronghold - RFID Blocking Secure Badge Holder - Duolite 2 Card ID Holder.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "3.4\" L x 2.2\" w",

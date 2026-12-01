@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yEf78-F9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6",
     "description": "AGPTEK White Cable Management Sleeve is our overall pick in this lineup. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nThe gap between this and Electriduct 2\" PET Expandable Braid Sleeving Flame Retardant Flexible Wire Mesh isn't in the essentials, it shows up in the self-closing cable sleeve is made of flame-retardant material.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Wire cover for many cables +easy to cut",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IogL+eTkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00QQXQ4GE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00QQXQ4GE",
     "description": "Electriduct 2\" PET Expandable Braid Sleeving Flame Retardant Flexible Wire Mesh is a strong alternative worth comparing directly against the top pick. Constructed of durable expandable pet material for resistance to abrasion, chemicals, and more. Used in many applications including home, theater, office, marine, automotive and industrial.\n\nSet next to AGPTEK White Cable Management Sleeve, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "3.14\"",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ej+AWwhkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00QSH278C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00QSH278C",
     "description": "Electriduct 2\" Hook Self Closing Wrap Around Sleeve is a strong alternative worth comparing directly against the top pick. Made from lightweight, high-strength polyester with a loose, flame-retardant weave, this sleeving delivers excellent abrasion resistance and durable protection. Engineered with a 25% overlap in a self-wrapping tube, this sleeving securely encloses cables and wires, no need for cable ties, hook-and-loop straps, or heat-shrink tubing.\n\nSet next to AGPTEK White Cable Management Sleeve, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Black",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XmddiA89L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPG6C6C4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPG6C6C4",
     "description": "8 mm) ID Black is a strong alternative worth comparing directly against the top pick. The cable management sleeve is a flexible cable sleeve that is not easy to kink or curl. 6ft / 2m; material: pe; color: black.\n\nDue to the open design, inner diameter measurements may vary by approx, a detail worth checking closely before choosing between this and AGPTEK White Cable Management Sleeve.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Cable management sleeve is a flexible cable sleeve that is not easy to kink or curl",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3108GiqR7tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHGV3NG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHGV3NG5",
     "description": "XIENLIU Spiral Wrap Cable Protector is a strong alternative worth comparing directly against the top pick. The flat spiral protective cover and the neat flat cut make the wrapped cable more neat and beautiful, and the spiral design is easy to disassemble and assemble. The unique spiral design is very good for wrapping the cable, which can be cut to the right length according to the needs, and will not slip off after installation.\n\nAgainst AGPTEK White Cable Management Sleeve, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Product size",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hVoLFIqhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGFCQ16M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGFCQ16M",
     "description": "Electriduct 2\" Polypropylene Non-Slit Wire Loom Corrugated Flexible Conduit is a strong alternative worth comparing directly against the top pick. Ideal for use in areas where environmental factors such as water, oils, or chemicals may seep into a side split. Polypropylene (pp) material that can be used in harsh environments from -30°c to 110°c (-22°f to 230°f).\n\nSide by side with AGPTEK White Cable Management Sleeve, the real difference worth noting is automotive, home theater, manufacturing, marine, and industrial.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "2\" Outer diameter (od)",

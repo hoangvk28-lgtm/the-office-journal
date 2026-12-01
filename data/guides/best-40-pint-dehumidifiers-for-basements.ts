@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JsMAQ1ErL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR4PVP95?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR4PVP95",
     "description": "HUMILABS 52 Pints Dehumidifier for Home is the top pick in this comparison. This high-efficiency dehumidifier removes up to 52 pints of moisture per day (at 95°f / 90% RH), helping maintain a healthy indoor humidity level between 45% and 55%. Designed for nighttime use and light sleepers.\n\n3 ft drain hose for continuous drainage, simply connect it to the drain, set your desired humidity level, and let it run without manually emptying the tank is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "High-efficiency dehumidifier removes up to 52 pints of moisture",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fB9xzclvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42TW3MS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42TW3MS",
     "description": "Arecovas 52 Pints Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. Discover the benefits of arecovas powerful dehumidifier, which efficiently removes up to 52 pints of moisture each day at 95°f and 90% humidity! Get ready to experience the 2025 energy star dehumidifier!\n\nArecovas dehumidifier featuring three custom modes: dehu (maintains ideal humidity), dry (accelerates clothes drying), and cont (continuous dehumidification), all accessible with a single touch, a detail worth checking closely before choosing between this and HUMILABS 52 Pints Dehumidifier for Home.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Discover the benefits of arecovas powerful dehumidifier",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Q0jyVN7yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJRMRZZ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJRMRZZ5",
     "description": "Ft Max 32 Pints Dehumidifier for Basement with Drain Hose is the most affordable pick here that still clears the capability floor for this category. High airflow, low noise - we understand how deeply noise can affect your quality of life. 2 drainage options - manual or continuous, you can maintain a dry and comfortable room by selecting the drainage option that best suits your needs.\n\nHeld up against HUMILABS 52 Pints Dehumidifier for Home, both cover the basics equally well, what actually separates them is easy to move & smart design - easily move it anywhere with 360° wheels with handle.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "2500 sq",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31i5Z+6K1FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081RG8JYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081RG8JYR",
     "description": "Waykar 34 Pints 2000 Sq. 2025 Energy Star Dehumidifier for Home is a strong alternative worth comparing directly against the top pick. Removes up to 34 pints of moisture per day (95°f, 90% RH), ideal for basements, whole homes, garages, and commercial spaces. This unit features a manual 90° airflow adjustment that allows you to direct dry air where it’s needed most.\n\nHUMILABS 52 Pints Dehumidifier for Home covers similar ground, though unlike standard units limited to 40% RH minimum, this dehumidifier offers a wider 30%, 80% humidity range is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Removes up to 34 pints of moisture per day (95°f, 90%",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Mw4VeTt5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9KMVWZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9KMVWZD",
     "description": "Manastin 50 Pint dehumidifier for basement with drain hose is a strong alternative worth comparing directly against the top pick. Mnastin dehumidifier extracts up to 50 pints of moisture per day under hot humid (95°f, 90% RH), and maintains a stable 43 pints in typical damp basement settings (86°f, 80% RH). 89 l/kwh efficiency, ranking a tier above standard energy star dehumidifiers.\n\n, a detail worth checking closely before choosing between this and HUMILABS 52 Pints Dehumidifier for Home.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Mnastin dehumidifier extracts up to 50 pints of moisture",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ANMHIIIWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC39BJ6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC39BJ6N",
     "description": "Ft Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. Designed for spaces up to 2,500 sq. Choose between continuous drainage and manual tank drainage to suit different spaces and daily needs.\n\nThe banabie dehumidifier uses a built-in humidity sensor to monitor room humidity and adjust operation based on your selected settings, a detail worth checking closely before choosing between this and HUMILABS 52 Pints Dehumidifier for Home.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Designed for spaces up to 2,500 sq",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OcE1aq72L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRQVWSS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRQVWSS4",
     "description": "AEOCKY 50 Pint/Day is a strong alternative worth comparing directly against the top pick. When you choose aeocky, you get double market validation. Unlike inflated claims, boreas-001 provides verified, heavy-duty humidity control for varied residential needs.\n\nHUMILABS 52 Pints Dehumidifier for Home covers similar ground, though built with premium materials and advanced acoustic engineering, boreas-001 delivers powerful dehumidification without disruptive noise is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "When you choose aeocky, you get double market validation",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nABk24MML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX4MM59V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX4MM59V",
     "description": "Ft Dehumidifier for Basement with Drain Hose is the priciest pick in this lineup. Includes a continuous drain hose so you never empty a bucket, ideal for unattended basements, crawl spaces and long trips. 40db quiet, runs while you sleep, at a whisper-quiet 40db on low, this quiet dehumidifier for home and bedroom won't wake light sleepers or drown out the tv.\n\n+ power-off memory, a clear LED display shows real-time humidity at a glance and lets you set your exact target level, a detail worth checking closely before choosing between this and HUMILABS 52 Pints Dehumidifier for Home.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "2,800 sq ft, with up to 36 pints",

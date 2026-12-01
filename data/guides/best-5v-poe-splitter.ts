@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uKsr2q6gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GM7BB77?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GM7BB77",
     "description": "4A, 100Mbps splitters common in this category. Its 1500V high voltage isolation circuit protection is a detailed electrical safety specification.\n\nCompared to the UCTRONICS and ANVISION picks below, this one's Gigabit speed support makes it the strongest choice for a Raspberry Pi 4 or similar device running network-intensive applications that benefit from more than 100Mbps.\n\nBest for buyers who want Gigabit speed with higher 3A amperage for a Raspberry Pi 4 or similar device.",
     "specs": [
       "5V/3A Micro USB, Gigabit 10/100/1000Mbps",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yrqOTd9zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MDLUSE7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MDLUSE7",
     "description": "This splitter's listing specifically states 12W of Micro USB power delivered up to 328-492ft (100-150m) via Ethernet cable, a longer documented range than the standard 100m limit found on most PoE splitters. 4A output with overvoltage protection targets Android tablets, Dropcam, and Raspberry Pi 2/3B+ specifically.\n\nCompared to the Gigabit pick above, this one's lower price makes it a straightforward choice for buyers whose Raspberry Pi or tablet doesn't need Gigabit speed, and the listing specifically notes a Gigabit-compatible model (U515902) is available separately if needed.\n\nBest for buyers who want a straightforward, lower-priced Micro USB splitter for a Raspberry Pi 2/3B+ or tablet.",
     "specs": [
       "5V 2.4A Micro USB, up to 492ft (150m) range",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51maAWVXnwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079D99Y3Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079D99Y3Y",
     "description": "3af compliance, delivering genuine per-unit value for buyers converting multiple Dropcam, Raspberry Pi, or IP camera devices at once. Its Micro USB jack matches the same connector type as the UCTRONICS pick above.\n\n25 per unit, a meaningfully lower per-device cost for a multi-device deployment than buying four single units separately.\n\nBest for buyers converting multiple Micro USB devices at once who want the best per-unit value.",
     "specs": [
       "5V 2.4A Micro USB, 12W max, 4-pack",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3153dUn87KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZF2MXHY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZF2MXHY",
     "description": "This splitter's listing specifically names compatibility with Fire TV Stick, Roku, Echo Dot, baby monitors, and USB security cameras that charge via a standard USB-A female port, a different connector type than the Micro USB splitters in this comparison, while explicitly noting it's not suitable for devices requiring USB data transfer like a mouse or keyboard. Its 18-month warranty is the longest stated coverage among the picks in this comparison.\n\nCompared to the Micro USB picks above, this one's USB-A female output specifically matches streaming sticks and smart speakers that use a standard USB-A power plug rather than Micro USB or USB-C.\n\nBest for buyers powering a Fire TV Stick, Roku, Echo Dot, or other USB-A powered device.",
     "specs": [
       "5V 2.4A USB-A female output, 12W max",

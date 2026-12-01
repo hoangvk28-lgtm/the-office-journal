@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,340 Amazon ratings",
     "reviews": "2,340 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31HBU-HAxoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M",
     "description": "Explicitly marketed and tested for Steam Deck compatibility. On price, it's actually priced above Samsung T7 Portable SSD 1TB Titan Gray, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Power draw from the Deck's battery should be considered for portable play.",
     "specs": [
       "Explicitly marketed for Steam Deck and other handhelds",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 21,124 Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "On the other side, Physical form-factor fit with a dock/stand should be checked separately.",
     "specs": [
       "Up to 1,050MB/s",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,542 Amazon ratings",
     "reviews": "3,542 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PngdJb7FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8",
     "description": "On the other side, Not explicitly tested for Steam Deck like the top pick.",
     "specs": [
       "Up to 1,050MB/s",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 436 Amazon ratings",
     "reviews": "436 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31a33qlUGuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLV9GG54?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLV9GG54",
     "description": "A fast 2100MB/s rated speed in a compact zinc alloy case, appropriate for a Steam Deck owner wanting quick load times for external-drive-installed games at an affordable price.\n\nThe real tradeoff against that pick: Smallest capacity in this guide at 512GB.\n\nOn the other side, Verify SteamOS exFAT handling and Steam client migration support directly.",
     "specs": [
       "Up to 2100MB/s (fastest rated speed in this guide)",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 91,365 Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "On the other side, Physical dock/stand fit should be checked for this specific form factor.",
     "specs": [
       "Rated IP65 water and dust resistance",

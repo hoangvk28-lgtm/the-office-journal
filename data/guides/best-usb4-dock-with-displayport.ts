@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410l2IjuwXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMRH6QRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMRH6QRR",
     "description": "This dock's integrated USB4 cable is built directly into the unit, combining high-speed data, power delivery, and display support through one permanently attached connection rather than a separate cable that could be lost or swapped for a lower-quality one. 4 outputs gives you two different connector types for whatever displays you have on hand.\n\nCompared to the StarTech and Plugable picks below, this one's 100W USB Power Delivery covers demanding laptops while its comprehensive USB-An and USB-C port selection handles a wide range of peripherals. Its built-in Gigabit Ethernet ensures stable wired network access independent of Wi-Fi conditions.\n\n4 outputs in one dock.",
     "specs": [
       "Integrated USB4 cable, HDMI 2.1 + DisplayPort 1.4",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yJdJ0DYTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GH25NGGG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GH25NGGG",
     "description": "This dock's dual 4K 60Hz DisplayPort output specifically uses uncompressed video powered by your laptop's native GPU rather than software compression, delivering higher-fidelity dual-display output for demanding visual workflows. Its listing explicitly targets scalable, zero-touch rollouts across shared workspaces, corporate environments, and BYOD (bring your own device) deployments specifically.\n\nCompared to the Lenovo pick above, this one's driverless plug-and-play design works on Windows with no software to install, though the listing explicitly states it is not compatible with macOS or ChromeOS. Its built-in lock slots and Surface/VESA mounting compatibility support secure, organized shared-desk deployments.\n\nBest for buyers who specifically want native uncompressed dual DisplayPort output for BYOD or shared workspace deployments.",
     "specs": [
       "Dual 4K@60Hz native uncompressed DisplayPort",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yt+T+i8hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KJG4ZYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KJG4ZYQ",
     "description": "This mini dock's dual 4K 60Hz DisplayPort output also uses direct GPU performance with no software or compression, matching the pricier StarTech pick's native video quality at a small fraction of the price. Its listing specifically documents per-chip Mac compatibility: dual display on M1, M2, M3 Max/Pro, and M4 Pro/Max MacBooks, with single display on base M-series MacBooks and iPad Pro M1 and later.\n\nCompared to the BYOD-focused StarTech pick above, this one's extra-long 11-inch attached cable is specifically designed to reduce port strain on 2-in-1 convertible laptops or laptops mounted on riser stands. Its Gigabit Ethernet with PXE boot and Wake-on-LAN support still targets enterprise deployment scenarios despite the dramatically lower price.\n\nBest for buyers who want native uncompressed dual DisplayPort output at the lowest price in this comparison by a wide margin.",
     "specs": [
       "Dual 4K@60Hz native uncompressed DisplayPort",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gqpBkIkYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08B6CZ29Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08B6CZ29Q",
     "description": "This dock's listing is unusually transparent about its DisplayLink technology's real limitations, explicitly stating it does not support gaming or protected content playback like Netflix or Hulu, and does not charge the host computer, disclosures that directly shape whether this dock fits your actual use case. Its sleek vertical form factor supports dual 4K monitors at 3840x2160@60Hz through either DisplayPort or HDMI outputs.\n\nCompared to the native-video StarTech picks above, this one specifically markets itself as best suited for web browsing, productivity, and office applications rather than gaming or streaming protected video content. Its broad OS compatibility spans Windows, macOS (with a required driver), and ChromeOS, though it explicitly does not work with Linux.\n\nBest for buyers who specifically want dual 4K office productivity displays and understand the DisplayLink gaming and streaming limitations upfront.",
     "specs": [
       "Dual 4K@60Hz via DisplayPort or HDMI (DisplayLink)",

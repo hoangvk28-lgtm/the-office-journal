@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 13,000+ Amazon ratings",
     "reviews": "13,000+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "6-inch size category, a real reliability signal for this most-common panel dimension.\n\n6'' FHD 1080P for one main reason. 6'' FHD 1080P, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No HDMI fallback.",
     "specs": [
       "15.6-inch 1080P panel",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 2,100+ Amazon ratings",
     "reviews": "2,100+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK",
     "description": "6-inch size, an integrated kickstand adds standalone positioning flexibility for this larger panel.\n\n6\" 1080P Computer Monitor Screen Extender w/Cover.\n\nOn the other side, Verify power draw against your specific laptop's output.",
     "specs": [
       "15.6-inch ultra-slim IPS panel",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,302 Amazon ratings",
     "reviews": "6,302 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31y1n0H2EtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW",
     "description": "6-inch picks in this guide.\n\nOn the other side, 85% SRGB is solid but not the highest color accuracy available.",
     "specs": [
       "15.6-inch 1080P panel, 85% SRGB",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 6,018 Amazon ratings",
     "reviews": "6,018 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51oiLqGMfnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNWWF32B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNWWF32B",
     "description": "6 Inch 1080P FHD 60Hz 85% SRGB Travel Monitor with Speaker HDMI USB-C Second Screen for Laptop MacBook Surface PC Xbox PS4/5. The real tradeoff against that pick: Verify color accuracy expectations at this budget price point.\n\nOn the other side, Zero-frame design may need extra care during handling.",
     "specs": [
       "15.6-inch ultra-thin zero-frame IPS panel",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 11,988 Amazon ratings",
     "reviews": "11,988 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/5130Dsp2DML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "On the other side, No integrated stand solution beyond basic support.",
     "specs": [
       "15.6-inch FHD IPS panel with HDR",

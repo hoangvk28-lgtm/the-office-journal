@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qyKXgPnsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F6S3X9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F6S3X9Y",
     "description": "Frigidaire 12,000 BTU Smart Portable Air Conditioner is the top pick in this comparison. Easily control your 3-in-1 portable air conditioner from anywhere with the frigidaire app or connect it to your amazon alexa or google home devices for smart, hands-free cooling. Achieve optimal air circulation with the auto swing louver, custom temperature settings, and three different fan speeds, ideal for spaces up to 550 sq.\n\nSleep mode gradually adjusts the temperature overnight for enhanced comfort, quiet operation, and energy savings, while dry mode removes excess moisture from the air to create a more peaceful environment, which is the main thing that distinguishes this pick from Frigidaire 8,000 BTU Portable Air Conditioner.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Wi-fi enabled",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bIDxoPUFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NWKLW8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NWKLW8N",
     "description": "Frigidaire 8,000 BTU Portable Air Conditioner is the most affordable pick here that still clears the capability floor for this category. Effortlessly cool any space with this compact and lightweight air conditioner, featuring caster wheels that allow you to easily move the unit room-to-room whenever you need it. Enjoy more cooling flexibility with custom temperature settings and two different fan speeds, ideal for spaces up to 350 sq.\n\nHeld up against Frigidaire 12,000 BTU Smart Portable Air Conditioner, both cover the basics equally well, what actually separates them is set the 24-hour on/off timer to match your schedule and benefit from the auto restart feature, which automatically restores the unit’s previous settings once power is restored.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Portable design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E2RKFh16L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453",
     "description": "GrowthWing 14,000 BTU Smart WiFi Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Control your ac anytime through the app, voice commands, or the included remote.\n\nThe self-evaporating system reduces the need for manual drainage, providing up to 72 hours of drainage-free cooling in most environments, a detail worth checking closely before choosing between this and Frigidaire 12,000 BTU Smart Portable Air Conditioner.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "12,000 BTU ASHRAE cooling power, an upgraded compressor",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GDG31afML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV",
     "description": "14,000 BTU Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Summer electric bills shouldn't make you sweat twice. Most portable air conditioners sound like a constant conversation in your room.\n\nWeighing this against Frigidaire 12,000 BTU Smart Portable Air Conditioner, start cooling before you walk through the door ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Cool the heat, not your bills",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RBo4JlWDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VSP8PJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VSP8PJ",
     "description": "BLACK+DECKER Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 8,500 BTU (5,100 BTU SACC) portable air conditioner combines an air conditioner, dehumidifier and fan for all your cooling & ventilation needs in rooms up to 350 sq. Our room air conditioners provide fast, effective cooling for up to 350 sq.\n\nFeaturing a top-mounted control panel with LED display, this ac unit for bedroom allows you to easily manage your indoor air conditioner settings for personalized comfort, a detail worth checking closely before choosing between this and Frigidaire 12,000 BTU Smart Portable Air Conditioner.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Three-in-one ac unit",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JR2l1mwrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWG2",
     "description": "BLACK+DECKER Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 10,000 BTU (5,550 doe) air conditioner also functions as a dehumidifier & fan. 8\") in rooms up to 450 sq.\n\nFrigidaire 12,000 BTU Smart Portable Air Conditioner lands in a similar spot overall, but the deciding factor between the two is our portable ac unit comes with a full function remote control that features a follow me function, which allows the remote to act as a thermostat for precise temperature control.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Three-in-one unit",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uf2eaiD6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ",
     "description": "BLACK+DECKER Smart Portable Air Conditioner is the priciest pick in this lineup. Our 14,000 BTU ASHRAE (10,200 BTU SACC) air conditioner also functions as a dehumidifier & fan. 09) in rooms up to 700 sq.\n\nThis smart air conditioner allows wi-fi connectivity and can be controlled using our mobile app available on ios and google play stores, and voice controlled by amazon alexa or google assistant, which is the main thing that distinguishes this pick from Frigidaire 12,000 BTU Smart Portable Air Conditioner.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Three-in-one unit",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m-z7iHpEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWL2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWL2",
     "description": "BLACK+DECKER Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 9000 BTU (5,300 BTU SACC) air conditioner also functions as a dehumidifier & fan. 8”) in rooms up to 400 sq.\n\nAgainst Frigidaire 12,000 BTU Smart Portable Air Conditioner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Three-in-one unit",

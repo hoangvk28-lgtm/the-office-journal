@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is the dock to choose if you want certified performance: it is Thunderbolt 4 certified, supports dual 4K or a single 6K display, and charges at up to 100W.\n\nIt has six USB ports, an SD card slot and Ethernet, needs no drivers on Mac or Windows, and Plugable lists it for M4 and M5 MacBook Air and Pro.\n\nIt was the most expensive dock here at the time of writing, and its full bandwidth needs a Thunderbolt or USB4 port on the laptop. Like every 100W dock, it won't match the charging speed of a larger laptop's higher-wattage charger.",
     "specs": [
       "Certification: Thunderbolt 4",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Gpx+DZnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFS34WRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFS34WRY",
     "description": "The WAVLINK uses DisplayLink to drive two external displays at up to 5K or 4K at 60Hz, which WAVLINK lists as working across M1 to M4 Macs and Windows. That matters because many base M-series Macs natively support only one external display.\n\nIt has a 130W PD rating, two HDMI and two DisplayPort outputs, Gigabit Ethernet, five USB ports and audio.\n\nDisplayLink requires driver software, adds some processor load and is less suited to color-critical work or gaming. Charging to one laptop is still subject to USB PD limits.",
     "specs": [
       "Charging: 130W PD rating",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41MOnEquH1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DCLK55V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DCLK55V",
     "description": "The WAVLINK Pro is the route to two 4K monitors on laptops that can't drive them natively: it uses DisplayLink to output dual 4K at 60Hz, and connects over USB-C or USB-A, so it works with older laptops too.\n\nDisplayLink requires installing driver software, adds some processor load and is less suited to gaming or color-critical work. The listing summary doesn't state charging wattage.",
     "specs": [
       "Displays: dual 4K@60Hz via DisplayLink",
@@ -130,7 +130,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime puts 14 ports and 160W of total output into one dock, with dual 4K display support and 10Gbps data, suited to two monitors plus drives and peripherals on one cable.\n\nThe 160W is shared across devices; standard USB-C charging to one laptop is capped at 100W. Dual display depends on your laptop's support.",
     "specs": [
       "Ports: 14",
@@ -161,7 +161,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31VkRux4RUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW",
     "description": "The Plugable triple-display dock drives three monitors while keeping 100W charging, with support for Windows, macOS and ChromeOS.\n\nRead the display split carefully: one HDMI runs 4K at 30Hz and two run 1080p at 60Hz. It has six 5Gbps USB ports.\n\nA 4K display at 30Hz feels less smooth when moving windows or scrolling, so this suits three modest monitors better than a 4K setup. The listing doesn't mention Ethernet.",
     "specs": [
       "Charging: 100W",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41HZ73O5J4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD",
     "description": "The UGREEN 10-in-1 covers the everyday essentials for about $40 at the time of writing: 100W charging, dual HDMI at 4K 60Hz or a single 8K 30Hz display, Gigabit Ethernet and an SD/TF card reader.\n\nIts USB-C and USB-A data ports run at 5Gbps.\n\nIt is not Thunderbolt certified, and dual-display output depends on your laptop supporting it over USB-C.",
     "specs": [
       "Charging: 100W",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4",
     "description": "The Anker 8-in-1 is a compact hub with two HDMI ports for dual 4K displays, Gigabit Ethernet, an SD reader and 85W passthrough charging.\n\nThe listing summary doesn't state the 4K refresh rate; check whether it's 60Hz or 30Hz, and on a Mac, two HDMI outputs may mirror rather than extend.",
     "specs": [
       "Ports: 8",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/310OoVrsP4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM",
     "description": "The Anker Nano is two products in one: a desk dock supporting three displays via two HDMI and one DisplayPort, and a detachable 6-in-1 hub you can take with you.\n\nIt has a 10Gbps USB-C port, three USB-A ports, SD/TF reader, Ethernet and audio, with 100W charging.\n\nTriple-display support depends on your laptop and operating system, and the detachable hub is one more part to keep track of.",
     "specs": [
       "Charging: 100W",

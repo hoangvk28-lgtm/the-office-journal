@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "6-inch 1080P portable monitor at a low price, appropriate for buyers wanting a reliable second screen without a large budget commitment.\n\n6\" FHD IPS USB-C HDMI Portable Monitor for one main reason. Low price for a full 1080P portable monitor. 6\" FHD IPS USB-C HDMI Portable Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current reviews for build quality reports.",
     "specs": [
       "15.6-inch FHD 1080P panel",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51hVTfsBxqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D44QFCPQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D44QFCPQ",
     "description": "A genuine IPS panel at the lowest price point in this guide, appropriate for buyers wanting the most low-cost entry into portable monitors while still getting IPS viewing angles.\n\n6\" 1080P Computer Monitor Screen Extender.\n\nOn the other side, Basic accessory bundle compared to pricier alternatives.",
     "specs": [
       "15.6-inch FHD IPS panel",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/5130Dsp2DML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "An HDR-labeled IPS panel with gaming-oriented marketing, appropriate for buyers wanting a budget portable monitor for light gaming alongside general use.\n\n6\" FHD IPS USB-C HDMI Portable Monitor.\n\nOn the other side, Set realistic expectations for brightness at this price point.",
     "specs": [
       "15.6-inch FHD IPS panel",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41P2640OZGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3MMK1J4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3MMK1J4",
     "description": "A genuine 16-inch IPS panel from AOC, an established monitor brand with a long track record in display manufacturing, appropriate for buyers wanting more brand confidence. 6\" FHD 60Hz Portable Monitor USB-C HDMI IPS HDR Gaming. The real tradeoff against that pick: Higher price than the most budget-focused picks in this guide. On the other side, Single USB-C connectivity, verify compatibility with your device.",
     "specs": [
       "16-inch FHD IPS panel",

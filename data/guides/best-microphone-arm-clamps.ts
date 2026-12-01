@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319ug+npvnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093H4C1BW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093H4C1BW",
     "description": "Metal Desk Clamp For Microphone Suspension Boom Scissor Arm Stand Holder with is the top pick in this comparison. Aluminum alloy adjustable table mounting clamp is specially designed for a microphone stand, which can be firmly installed on the desk or other flat surface you want to fix.\n\nSide by side with InnoGear Boom Arm Microphone Mic Stand for Blue Yeti Fifine HyperX, the real difference worth noting is soft foam padding protection at the contact point with the table considerately protects your desktop surface from any scratches.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Aluminum alloy adjustable table mounting clamp is specially designed",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CAkB3jY5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01L3LL95O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01L3LL95O",
     "description": "InnoGear Boom Arm Microphone Mic Stand for Blue Yeti Fifine HyperX is a strong alternative worth comparing directly against the top pick. Unlike other microphone stands that have a knob on the arm shaft getting in the way and causing spring deformation.\n\nThe gap between this and Metal Desk Clamp For Microphone Suspension Boom Scissor Arm Stand Holder with isn't in the essentials, it shows up in the desk clamp is specifically designed to securely grip squared edges up to 2 inches in thickness; please ensure your desk edge is flat and not slanted or curved for optimal functionality.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Free position mic arm",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31trFp3QSZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06ZY6D58C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06ZY6D58C",
     "description": "NEEWER Metal Table Mounting Clamp for Microphone Suspension Boom Arm Stand is a strong alternative worth comparing directly against the top pick. Adjustable table mounting clamp is designed to securely mount your microphone stand to table top or other flat surface using an adjustable positioning screw. 6 centimeters thickness; suitable for any stores, families, stages, studios, broadcasting.\n\nMetal Desk Clamp For Microphone Suspension Boom Scissor Arm Stand Holder with lands in a similar spot overall, but the deciding factor between the two is heavy-duty metal clip base provides a sturdy and reliable way to hold your microphone stand.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Adjustable table mounting clamp is designed to securely mount",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31UBDktchtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MD4PX8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MD4PX8Z",
     "description": "Heavy-Duty Metal Table Mount Clamp is a strong alternative worth comparing directly against the top pick. Upgraded desk mount clamp has 4 times larger contact area than other microphone stand holders. Table c clamp is made of high-quality iron material that gives you powerful leverage more sturdier not easy snapped than other clamps, rock solid.\n\nSide by side with Metal Desk Clamp For Microphone Suspension Boom Scissor Arm Stand Holder with, the real difference worth noting is the screw-in design allows the stand to rotate 360°, also can hold the microphone stand to the position, you can easily adjust it to get the best pickup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Better construction",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31riT3iDSQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087T4T8D5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087T4T8D5",
     "description": "8 Inches Magic Arm Clamp Kit with 1/4\" and 3/8\" Threaded Holes is a strong alternative worth comparing directly against the top pick. Smallrig 2732 comes with a super clamp with 1/4\" and 3/8\" threads and an articulating arm with 1/4” screws on both ends respectively. Double 360 degrees ball head articulating design adjusts any angles based on your needs.\n\nHeld up against Metal Desk Clamp For Microphone Suspension Boom Scissor Arm Stand Holder with, both cover the basics equally well, what actually separates them is both the super clamp and the articulating magic arm features a rubber cushion which could prevent the scratches of monitor and help to lock your accessories tighter.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Smallrig 2732 comes with a super clamp with 1/4\"",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ANpSvHwVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PYS1YKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PYS1YKW",
     "description": "QuadCast Boom Arm is a strong alternative worth comparing directly against the top pick. Mic boom arm is dual suspension springs on each boom arm, the knobs are reinforced to keep the mic arm where you want it to be, protects the hyperx quadcast s microphone from shaking, sinking and making noise. Before you receive this mic stand for hyperx quadcast, we pre-install the silver adapter for hyperx quadcast boom arm.\n\n8cm thick, which is the main thing that distinguishes this pick from Metal Desk Clamp For Microphone Suspension Boom Scissor Arm Stand Holder with.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Boom arm",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cf8DH9d8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9",
     "description": "FIFINE BM88 Low Profile Microphone Boom Arm Stand for Gaming Streaming is the top-tier pick in this comparison. The all metal microphone arm stand provides stability and sturdy protection for your podcast microphone whether you're gaming, podcasting, recording or streaming. The arm stand for gaming can extend from the bottom of your computer screen.\n\nThe low profile microphone boom stand is equipped with cable managements in hiddenness to organize your microphone cables, which is the main thing that distinguishes this pick from Metal Desk Clamp For Microphone Suspension Boom Scissor Arm Stand Holder with.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Sturdy metal",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gfSSTEAmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJV5S52N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJV5S52N",
     "description": "InnoGear Mic Arm Microphone Boom Arm Cable Management for Blue Yeti is a strong alternative worth comparing directly against the top pick. The boom arm is fully adjustable in 135° back and forth, and 180° up and down, easy to adjust in multiple directions silently. 3 inches extension riser for extra height.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Cable management channels",

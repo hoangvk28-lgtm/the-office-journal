@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51M0gOD5J6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGD37YM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGD37YM1",
     "description": "8\" 3840x2160P 4K 100% SRGB 315°Adjustable is our overall pick in this lineup. Dual monitor 4K deliver doubled workspace instantly! Both screens feature 100% srgb wide color gamut + uhd 3840×2160 resolution!\n\nHDMI to Mini HDMI Adapter 5 Pack is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Dual monitor 4K deliver doubled workspace instantly",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412azfb2dnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXP6DVFL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXP6DVFL",
     "description": "HDMI to Mini HDMI Adapter 5 Pack is a strong alternative worth comparing directly against the top pick. This HDMI female to mini HDMI male converter plugs into the HDMI male cable, stream audio and video from a mini HDMI port camera, laptop, or tablet to a hdtv, projector, monitor with HDMI port. 90 Degree and 270 degree right angle mini HDMI adapter can be selected to change the interface direction to avoid bending mini HDMI cables and relief the strain on mini HDMI ports.\n\n8\" 3840x2160P 4K 100% SRGB 315°Adjustable is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Mini HDMI to HDMI adapter",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v5shKxH1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG9PZDYL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG9PZDYL",
     "description": "OREI SplitExtend HDMI Splitter Extended Display for Quad Monitor is a strong alternative worth comparing directly against the top pick. This USB to HDMI multi monitor adapter lets you connect up to 4 displays, enabling true HDMI splitter for extended display functionality with up to 5 total screens including your laptop. Powered by silicon motion technology, this USB to HDMI multi monitor adapter requires driver installation to deliver consistent performance.\n\n8\" 3840x2160P 4K 100% SRGB 315°Adjustable, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "USB to HDMI multi monitor adapter lets you connect",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pmQxPlW0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0725K1MHH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0725K1MHH",
     "description": "0 to Dual HDMI Adapter is a strong alternative worth comparing directly against the top pick. To dual HDMI monitor adapter lets you extend your desktop by adding up to two HDMI monitors to your laptop or desktop computer; ideal for your workstation setup in the office or working from home. Enjoy exceptional USB video performance with this USB to HDMI dongle; video adapter support video resolutions up to 4K (3840x2160) at 30hz.\n\n8\" 3840x2160P 4K 100% SRGB 315°Adjustable, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Adapter is only compatible with windows and does not support macos",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uQW0-fQfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5QVTWD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5QVTWD6",
     "description": "6\" Triple Screen Laptop Monitor Extender is a strong alternative worth comparing directly against the top pick. These portable laptop monitor require full-featured USB-C ports to receive video signals from your laptop. 6-inch screens, save 90+ minutes per hour on complex tasks.\n\n8\" 3840x2160P 4K 100% SRGB 315°Adjustable, the real difference worth noting is connect each screen via included USB-C to USB-C cables (video + power).\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Check your ports first",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41--Zq2LtrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY8789XZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY8789XZ",
     "description": "UANTIN USB C to Dual HDMI Adapter 4K@60Hz is a strong alternative worth comparing directly against the top pick. This USB c dual HDMI adapter drives two independent displays at 4K@60hz each. This dual-monitor adapter is ideal for traders who need to monitor charts, programmers who debug code across multiple screens, designers who work with dual canvases, and multitaskers who need to compare documents.\n\n8\" 3840x2160P 4K 100% SRGB 315°Adjustable, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Dual 4K@60hz extended display for windows mst",

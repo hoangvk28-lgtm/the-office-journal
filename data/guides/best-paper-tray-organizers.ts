@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xtMjCtjxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJY77MR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJY77MR8",
     "description": "OUTWOLF 10 Tier Paper Organizer is the strongest all-around choice here. Our desk organizer has a large capacity for all your office supplies and desk accessories. The paper tray allows you to customize your office organization, if you need more space, simply slide out one of the trays to create more room for personal use.\n\nAgainst Marbrasse 6 Tier Paper Organizer Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "10 Tier paper organizer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61WfW0WLsqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG",
     "description": "Marbrasse 6 Tier Paper Organizer Letter Tray is a strong alternative worth comparing directly against the top pick. Unique portable handle design which makes the paper sorter organizer very convenient to move and place where you need it! 6-Tier layered design and large capacity make the paper organizer become an ideal choice for managing all kinds of letter-size letters, paper, books, bills, etc.\n\nSet next to OUTWOLF 10 Tier Paper Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "New upgrade design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is a strong alternative worth comparing directly against the top pick. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nSet next to OUTWOLF 10 Tier Paper Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "5 tier letter tray with handle pull out trays",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519UVM73B6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY",
     "description": ", Use this desk file organizer to keep letter-size paper, file folders, documents, mail, bills, forms, and notebooks neatly separated for quick access during daily work or study.\n\nOUTWOLF 10 Tier Paper Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5-Tier paper organizer with handle",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kzOarW2LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN1TZZ9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN1TZZ9W",
     "description": "WALI Desk File Organizer is a strong alternative worth comparing directly against the top pick. Wali desktop file organizer is crafted from thickened steel metal wire mesh, featuring dense small mesh to hold desk supplies steadily. Documents are organized by the vertical file folder organizer.\n\nHeld up against OUTWOLF 10 Tier Paper Organizer, both cover the basics equally well, what actually separates them is no complicated tools or tedious steps.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "All-in-one desk organizer",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514gh6zAZHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CF5D4Z1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CF5D4Z1V",
     "description": "LEKETREE Desk Organizers and Accessories is a strong alternative worth comparing directly against the top pick. The leketree desk organizer has 5 sliding trays and side file shelves, which can help you quickly distinguish between files and items in each compartment, making accessing items more efficient. The vertical spatial structure design can accommodate more items, save desktop space, and facilitate office work.\n\nOUTWOLF 10 Tier Paper Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Improve your work efficiency",

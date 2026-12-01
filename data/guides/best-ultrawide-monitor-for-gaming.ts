@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,320",
     "imageUrl": "https://m.media-amazon.com/images/I/31Lfk2K0TgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LCMYT54?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LCMYT54",
     "description": "The ASUS TUF VG34VQL1B is the sensible entry point for someone trying an ultrawide for the first time: a 34-inch 3440 x 1440 VA panel at 165Hz for about $280 at the time of writing.\n\nIts listed 4000:1 contrast is the highest of the VA monitors here, and it adds DisplayHDR 400, a height-adjustable stand and a three-year warranty. VA panels can show some smearing in fast, dark scenes, which is where OLED pulls ahead.\n\nThe sister VG34VQ3B costs the same at the time of writing and runs at 180Hz with more USB ports, so check both prices before ordering.",
     "specs": [
       "Panel: 34\" VA, 1500R, 3440 x 1440",
@@ -69,7 +69,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "604",
     "imageUrl": "https://m.media-amazon.com/images/I/41um0FZCuPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZL719V1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZL719V1",
     "description": "The Alienware AW3425DWM is the VA monitor to choose if a console shares the screen with your PC: it is the only monitor here that lists a dedicated console mode.\n\nIt also runs at 180Hz, lists 95 percent DCI-P3 color coverage and 3000:1 contrast, and comes with a height-adjustable stand and three-year warranty, for about $20 more than the ASUS TUF models at the time of writing.\n\nIt is still a VA panel, so the contrast and dark-scene response gap to OLED remains.",
     "specs": [
       "Panel: 34\" VA, 1500R, 3440 x 1440",
@@ -101,7 +101,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "245",
     "imageUrl": "https://m.media-amazon.com/images/I/41HhRKN-D9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXS8J4Y5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXS8J4Y5",
     "description": "The ASUS TUF VG34VQ3B is the better-equipped version of the VG34VQL1B at the same price at the time of writing: it runs at 180Hz and adds four USB 3.2 ports and built-in speakers.\n\nThe USB ports make it a convenient hub for a webcam, headset dongle or drive, and the speakers cover basic audio without extra hardware. Its listed 90 percent DCI-P3 is a little below the Alienware AW3425DWM's 95 percent.\n\nThe listing does not give a contrast figure, and it remains a VA panel.",
     "specs": [
       "Panel: 34\" VA, 1500R, 3440 x 1440",
@@ -134,7 +134,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "241",
     "imageUrl": "https://m.media-amazon.com/images/I/51Ti7K0xx4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTRXPJMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTRXPJMC",
     "description": "The MSI MAG 341CQP is the lowest-cost way into QD-OLED in this guide, and it brings the core OLED advantages: a listed 1,500,000:1 contrast and 0.03ms response, against 3000 to 4000:1 on the VA panels.\n\nIt runs at 175Hz on a gentler 1800R curve and adds USB-C for a single-cable laptop connection. The warranty is two years, where the other OLED monitors here list three.\n\nOLED panels can be susceptible to burn-in with static on-screen elements, so warranty terms deserve a close look. The Alienware AW3425DW adds 240Hz and a three-year warranty for about $100 more at the time of writing.",
     "specs": [
       "Panel: 34\" QD-OLED, 1800R, 3440 x 1440",
@@ -166,7 +166,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "332",
     "imageUrl": "https://m.media-amazon.com/images/I/41ntQSLkfRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N",
     "description": "The Alienware AW3425DW is the well-rounded OLED choice: 240Hz on a 34-inch QD-OLED panel, support for both G-Sync and FreeSync Premium Pro, and a three-year warranty.\n\nThat combination addresses the MSI's two weak points, refresh rate and warranty, for about $100 more at the time of writing. Dell also lists 99.3 percent DCI-P3 and HDR TrueBlack 400.\n\nIf you want to go faster, the ASUS PG34WCDN reaches 360Hz, but costs considerably more.",
     "specs": [
       "Panel: 34\" QD-OLED, 1800R, 3440 x 1440",
@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "722",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ea5WkWNXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VQ48X5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VQ48X5Q",
     "description": "The Alienware AW3423DW makes sense mainly for NVIDIA owners who specifically want G-Sync Ultimate, NVIDIA's highest certification tier; it is the only monitor here that carries it.\n\nIt lists 175Hz, 0.1ms, 99.3 percent DCI-P3, 1,000,000:1 contrast, five USB ports, AlienFX lighting and a three-year warranty.\n\nThe newer AW3425DW is faster at 240Hz and costs less at the time of writing, so unless the certification matters to you, it is likely the better buy.",
     "specs": [
       "Panel: 34\" QD-OLED, 1800R, 3440 x 1440",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "203",
     "imageUrl": "https://m.media-amazon.com/images/I/41BgHCJ9CkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV1WNF1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV1WNF1Q",
     "description": "The LG 45GS95QE is the choice for a larger, more wrap-around screen: a 45-inch OLED with an 800R curve, the tightest here, running at 240Hz.\n\nIt keeps the 3440 x 1440 resolution of the 34-inch models, so pixel density is lower and text will look less sharp up close. It lists 1,500,000:1 contrast, 98.5 percent DCI-P3 and G-Sync and FreeSync Premium Pro support.\n\nA 45-inch screen needs more desk width and depth than a 34-inch one, and it costs about $1,200 at the time of writing. The listing does not state a warranty length.",
     "specs": [
       "Panel: 45\" OLED, 800R, 3440 x 1440",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "3",
     "imageUrl": "https://m.media-amazon.com/images/I/51qaZikp67L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G31ZYMW3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G31ZYMW3",
     "description": "The ASUS ROG Swift PG34WCDN is for competitive players whose GPU can push very high frame rates: at 360Hz it is the fastest monitor here.\n\nIt also lists DisplayPort 2.1, 90W USB-C, HDR500 True Black, 99 percent DCI-P3, a proximity sensor and a three-year warranty, making it the most connected monitor here.\n\nThe extra refresh rate matters mostly in fast competitive games running at very high frame rates. It is the most expensive monitor here at the time of writing, and it had few buyer reviews when this guide was updated.",
     "specs": [
       "Panel: 34\" QD-OLED, 3440 x 1440",

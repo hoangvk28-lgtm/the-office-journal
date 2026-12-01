@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21-EtjvbkUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH39S1XJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH39S1XJ",
     "description": "This is a complete 3-unit mesh system out of the box, covering up to 6,000 sq. For up to 70 devices, a genuine whole-home solution rather than a single router you'd need to pair with separate extenders to achieve similar coverage.\n\nOrbi's Enhanced Backhaul technology helps keep every device fast simultaneously across all three units, and the system is expandable with additional Orbi 370 satellites for up to 2,000 sq. More coverage per unit if your home is even larger than the included 3-pack covers.\n\nBest for buyers with larger or multi-story homes who want genuine whole-home mesh coverage without piecing together a system from separate router and extender purchases.",
     "specs": [
       "Dual-band mesh, up to 5 Gbps, 3-pack included",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415NxCTrJpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8",
     "description": "4GHz, faster peak figures across every band than the tri-band BE550 covered in our under $200 guide, backed by a 10 Gbps WAN/LAN port that future-proofs against the fastest residential internet plans available today.\n\nCoverage for 120 devices is the largest single-router coverage claim in this comparison, and six optimally positioned antennas with Beamforming specifically target hard-to-cover areas, positioning this as the strongest choice for a large single-story home that doesn't need a multi-unit mesh system.\n\nBest for buyers who want the fastest single-router tri-band speeds in this comparison plus a future-proof 10 Gbps port.",
     "specs": [
       "Tri-band, 5765/2882/1032 Mbps across 6GHz/5GHz/2.4GHz",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OzIj-J2ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT2K9XBV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT2K9XBV",
     "description": "5G ports offering flexible WAN/LAN configuration for buyers who want multi-gig wired flexibility without paying for the TP-Link BE600's 10 Gbps port.\n\nIts AiMesh Extendable Network lets you add compatible ASUS routers later for whole-home roaming, and Smart Home Master with up to three SSIDs plus commercial-grade AiProtection give it a similar feature set to the ASUS picks in our cheaper guides, scaled up with tri-band speed.\n\nBest for buyers who want genuine tri-band speed at the lowest price in this comparison, without needing a 10 Gbps port.",
     "specs": [
       "Tri-band, up to 9400 Mbps, 320MHz channels, 4096-QAM",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21BSJ9e6p4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLYD6FMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLYD6FMX",
     "description": "D-Link specifically markets this router's sculptured-wing design and hidden venting as living-room-friendly, a genuine differentiator from the more utilitarian looks of the other picks in this comparison, without sacrificing tri-band WiFi 7 speeds up to 9 Gbps and 320MHz channels.\n\n5 GbE WAN port match the multi-gig wired capability of the ASUS pick above, and its self-optimizing mesh support lets you expand coverage later if a single unit doesn't cover your whole home.\n\nBest for buyers who want tri-band WiFi 7 speed in a router designed to look presentable in a visible living space rather than hidden away.",
     "specs": [
       "Tri-band, up to 9 Gbps, 320MHz channels",

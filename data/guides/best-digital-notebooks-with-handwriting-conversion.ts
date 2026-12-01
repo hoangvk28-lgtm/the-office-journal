@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "ReMarkable devices are generally known in the broader market for handwriting-to-text conversion as part of their software ecosystem, though this specific listing doesn't itemize OCR accuracy claims. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nGenerally known for handwriting conversion features in its software. On price, it comes in below reMarkable Paper Pro with Marker Plus, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current software feature availability directly.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/412wtt+9l5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG9ZXWMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG9ZXWMK",
     "description": "As with the standard reMarkable, the Paper Pro is part of an ecosystem generally known for handwriting conversion software, though this listing doesn't itemize specific OCR accuracy figures. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, Verify current subscription requirements for full software features.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41BunSeRP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4L5XMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4L5XMV",
     "description": "BOOX devices are generally known in the broader market for handwriting recognition features as part of their Android-based software and app ecosystem. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, Android interface has more complexity than a single-purpose device.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM5RJPa2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C",
     "description": "SyncPen is one of the few products in this pool that explicitly states OCR as a feature on its listing, capturing handwriting and converting it as you write. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\n3in Note Air 5 C. The real tradeoff against that pick: Verify current OCR accuracy through recent reviews regardless of the stated feature.\n\nOn the other side, Smaller ecosystem than Rocketbook or reMarkable.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/411Fba5TlmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM3WLT2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM3WLT2H",
     "description": "The Ophayapen set captures handwriting in real time and syncs it to the mobile app, a workflow closer to OCR-style capture than a scan-and-convert-later approach. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Smaller brand, verify current app support.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qpKUZLCvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYP89RTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYP89RTN",
     "description": "Snapmaker U1 3D Printer, 4-Toolhead with 5s Toolchanger, Multi-Color Printing is the strongest all-around choice here. Unlike traditional filament-changing systems, snapmaker u1 3D printer swaps toolheads instead of repeatedly loading, unloading, and purging filaments. Snapmaker u1 3D printer combines rigid and flexible materials, water-soluble supports, and engineering materials in a single print.\n\nFLASHFORGE AD5X Multi-Color 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Powered by the snapswap system, snapmaker u1 multi-color 3D",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-I7mYKWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B",
     "description": "FLASHFORGE AD5X Multi-Color 3D Printer is a strong alternative worth comparing directly against the top pick. Bring your creations to life with vibrant, multi-color prints. Enjoy smooth, uninterrupted prints with the advanced 1-click auto leveling feature that automatically calibrates your print bed for optimal results every time.\n\nAgainst Snapmaker U1 3D Printer, 4-Toolhead with 5s Toolchanger, Multi-Color Printing, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Vivid multi-color printing",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QJrtDu-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161",
     "description": "FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is a strong alternative worth comparing directly against the top pick. Powered by an all-metal corexy frame and 20,000mm/s2 acceleration, adventurer 5m pro reaches speeds up to 600mm/s.\n\nAgainst Snapmaker U1 3D Printer, 4-Toolhead with 5s Toolchanger, Multi-Color Printing, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Powered by an all-metal corexy frame",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is the best-value option in this roundup, priced lowest without a real capability gap. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nSnapmaker U1 3D Printer, 4-Toolhead with 5s Toolchanger, Multi-Color Printing lands in a similar spot overall, but the deciding factor between the two is combines a 280°c direct drive extruder with dual-fan cooling and vibration compensation.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "One-click automatic printing",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qiJCkf7GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF87BKPD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF87BKPD",
     "description": "QIDI MAX4 Combo 3D Printer is the premium option here, positioned above the rest on price. The max4 series does not come with the polar cooler.\n\nSet next to Snapmaker U1 3D Printer, 4-Toolhead with 5s Toolchanger, Multi-Color Printing, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Qidi max4 combo has a 390×390×340mm printing area",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iURSU5R7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB",
     "description": "Bambu Lab A1 3D Printer is a strong alternative worth comparing directly against the top pick. Experience unparalleled speed and precision with the bambu lab a1 3D printer. Unlock your creativity with vibrant and multi-colored 3D prints.\n\nAchieve consistently smooth prints with active flow rate compensation, which is the main thing that distinguishes this pick from Snapmaker U1 3D Printer, 4-Toolhead with 5s Toolchanger, Multi-Color Printing.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-speed precision",

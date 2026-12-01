@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Morac88L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN",
     "description": "Dell 32 Monitor S3225QS is the top pick in this comparison. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nImmerse yourself in 4K visuals with a va panel, a detail worth checking closely before choosing between this and Alienware 34 Curved Gaming Monitor, AW3425DWM.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41um0FZCuPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZL719V1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZL719V1",
     "description": "Alienware 34 Curved Gaming Monitor, AW3425DWM is a strong alternative worth comparing directly against the top pick. Bring virtual worlds to life with wqhd quality: explore your games' vast, detailed landscapes with wqhd resolution and fluid, responsive visuals in an iconically designed ultrawide gaming monitor. Whether you’re exploring open worlds or completing challenges, you’ll never miss a detail thanks to wqhd resolution and a 34” ultrawide panel with a 1500r curve.\n\nDell 32 Monitor S3225QS is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Bring virtual worlds to life with wqhd quality",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4149j80u+9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H85TLJML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H85TLJML",
     "description": "Samsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32\" viewfinity s7 (s71h) 4K uhd monitors provide exceptional clarity for professionals across all industries. More screen space enables the creation of intricate designs, complex diagrams, and dynamic video content.\n\nSet next to Dell 32 Monitor S3225QS, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 32\" viewfinity s7 (s71h) 4K uhd monitors provide exceptional clarity for professionals across all industries",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413An7mLv8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY",
     "description": "Sceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R is a strong alternative worth comparing directly against the top pick. Seamlessly link your devices to our two HDMI ports and two displayport providing up to 240hz refresh rate, ensuring not only versatile connectivity but also a buttery-smooth visual experience for both work and play. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free.\n\nDell 32 Monitor S3225QS covers similar ground, though protect your eyes and enhance your comfort with blue-light shift technology is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Seamless connectivity & performance",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eoozxwGFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ61BN6Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ61BN6Z",
     "description": "Samsung 27\" ViewFinity S7 (S70H) High-Resolution Monitor is a low-cost pick that doesn't skip the essentials. Samsung’s 27\" viewfinity s7 (s70h) high-resolution monitor: delivers exceptional productivity. Reveals greater levels of detail.\n\nWith HDMI and dp ports for a convenient interface, a detail worth checking closely before choosing between this and Dell 32 Monitor S3225QS.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 27\" viewfinity s7 (s70h) high-resolution monitor",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Immerse yourself in breathtaking 4K visuals with in-plane switching technology. Designed with a sleek, modern aesthetic and an ash white finish, this display features ultra-thin bezels for a refined, minimalist design.\n\nAgainst Dell 32 Monitor S3225QS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",

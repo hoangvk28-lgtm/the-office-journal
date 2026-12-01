@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Po7KomOpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NVK1VW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NVK1VW7",
     "description": "Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet is the top pick in this comparison. Helps to bookmark where you left off and pinch the document. E sheet music, cook book, documents, ipads, laptops, etc under all circumstances.\n\nClassy, simple but elegant design, which is the main thing that distinguishes this pick from Paper Holder for Typing.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "A highlighting side clip",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KARieMBbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ3H5WJD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ3H5WJD",
     "description": "Paper Holder for Typing is a low-cost pick that doesn't skip the essentials. This paper holder for typing keeps a4 papers upright so you can read, copy, or enter data with less page handling during office, study, sewing, or bank desk work. 17 lb design moves easily between desks.\n\nAgainst Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Made for desk typing",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZaXgp4I7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D22C7Y4V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D22C7Y4V",
     "description": "Black Acrylic Tilted Computer Keyboard Holder for Ergonomic Typing is a strong alternative worth comparing directly against the top pick. By incorporating a high-quality silicone material, the non-slip strip effectively enhances keyboard stability, eliminating any concerns about slippage while typing and safeguarding the desktop from potential harm.\n\nThe gap between this and Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet isn't in the essentials, it shows up in it is made from grade an acrylic material, ensuring stability and durability.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Size of this computer keyboard stand is: 17 x 5.7 x",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sEarpe3+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9PH5ZN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9PH5ZN6",
     "description": "Vu Ryte Memoscape Pro Adjustable in-Line Document Copy Holder is a strong alternative worth comparing directly against the top pick. 18 In wide work surface in-line between monitor and keyboard, keeping documents, notes, books, and reference materials centered in your workspace, includes adjustable side arm for additional support. Six angles for personal comfort, included stabilizers give sturdy desktop support.\n\nSet next to Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "18 In wide work surface in-line between monitor and keyboard",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31SZ8kEHUJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09G18ZH1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09G18ZH1X",
     "description": "Adjustable Document Holder for Typing is a strong alternative worth comparing directly against the top pick. And its small & light weight easy to carry and use. Copyholder clip easy attaches to above computer notebook, crt or flat panel monitor, good for office desk work or drawing & painting artwork.\n\nAgainst Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Paper holder for typing",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oqhU1fdBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXZGSFJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXZGSFJG",
     "description": "Ergoverse Microdesk Document Holder/Writing Surface (Compact) is the top-tier pick in this comparison. Measuring 22\" wide x 12\" deep, the regular microdesk accommodates all current standard keyboard widths and provides plenty of space for convenient reading and writing. Using the standard side accessory (included with all microdesks), the microdesk can be used on the desk surface.\n\nAgainst Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Generous worksurface",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31M0jZX2s9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001K3EXZ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001K3EXZ4",
     "description": "MemoScape Adjustable in-Line Document Holder for Typing is a strong alternative worth comparing directly against the top pick. The \"arabian night\" version of memoscape has a rich black base and clear easel.\n\nSet next to Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "\"arabian night\" version of memoscape has a rich black base and clear easel",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eCiUJ5oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV",
     "description": "TONOS Paper Stand Document Holder is a strong alternative worth comparing directly against the top pick. This tonos document holder for desk offers 7 adjustable viewing positions for typing, reading, studying, proofreading, and transcription. Use this versatile desktop stand as a book holder, book page holder, sheet holder, clipboard stand, recipe holder, or recipe book stand.\n\nSet next to Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Ergonomic 7-position viewing",

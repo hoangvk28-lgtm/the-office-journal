@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fX-c3sVSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082QNW32L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082QNW32L",
     "description": "Praxxis Pro Office Supplies is the strongest all-around choice here. Built with a premium all-metal body for long-lasting durability and dependable performance. & Hidden storage ready to use right out of the box with standard 26/6 staples included.\n\nSet next to Swingline Stapler, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Built with a premium all-metal body for long-lasting durability and dependable performance",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318bvqRFdVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTL7PTJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTL7PTJ8",
     "description": "Swingline Stapler is a strong alternative worth comparing directly against the top pick. Stapler fastens up to 20 sheets of paper. Premium metal construction with textured powder coat finish that stands up to daily wear and tear.\n\nSide by side with Praxxis Pro Office Supplies, the real difference worth noting is stapler swings open to tack documents to a vertical surface.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Small but mighty",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zFTU9QpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1",
     "description": "Bostitch Office Stapler is the best-value option in this roundup, priced lowest without a real capability gap. Staple together papers with the bostitch office no-jam premium desktop stapler. No-jam technology for smooth stapling.\n\nHeld up against Praxxis Pro Office Supplies, both cover the basics equally well, what actually separates them is opens for bulletin board tacking.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Staple together papers with the bostitch office no-jam premium desktop stapler",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CF8EvQ7iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ",
     "description": "Bostitch Office Heavy Duty Stapler is a strong alternative worth comparing directly against the top pick. No-jam technology eliminates frustrating staple jams. Opens 180 degrees for tacking or crafting use.\n\nFlat clinch design for flatter and neater paper stacks, a detail worth checking closely before choosing between this and Praxxis Pro Office Supplies.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "No-jam technology eliminates frustrating staple jams",

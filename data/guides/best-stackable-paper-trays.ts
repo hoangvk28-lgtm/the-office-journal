@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519UVM73B6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY",
     "description": ", Use this desk file organizer to keep letter-size paper, file folders, documents, mail, bills, forms, and notebooks neatly separated for quick access during daily work or study.\n\nAgainst Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "5-Tier paper organizer with handle",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is a strong alternative worth comparing directly against the top pick. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nAgainst Supeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5 tier letter tray with handle pull out trays",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rQ8vqtkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0052L7KNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0052L7KNC",
     "description": "Officemate Recycled Desk Tray is a strong alternative worth comparing directly against the top pick. Stores papers and documents to keep them organized. Stackable to reduce desk clutter.\n\nSet next to Supeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Stores papers and documents to keep them organized",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fxHlhhtSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4",
     "description": "FANXIYQ 4-Tier Acrylic Paper Tray Organizer is a strong alternative worth comparing directly against the top pick. 4 Spacious tiers let users organize homework, lesson plans, art supplies, office documents, and stationary. Made from 5mm industrial-grade acrylic, these trays resist warping and support heavy stacks of textbooks, documents, and craft materials.\n\nSide by side with Supeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders, the real difference worth noting is simply stack the trays and start organizing instantly.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "4 Spacious tiers let users organize homework",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NmQmqbziL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S",
     "description": "4 Pack Stackable Paper Trays for Letter Documents is a strong alternative worth comparing directly against the top pick. These trays are stackable, allowing you to maximize vertical space on your desk or workspace, keeping your documents organized without taking up too much room. Made from high-quality materials, these trays are designed to withstand daily use while maintaining their shape and functionality, ensuring long-lasting organization.\n\nSet next to Supeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Space-saving design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514gh6zAZHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CF5D4Z1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CF5D4Z1V",
     "description": "LEKETREE Desk Organizers and Accessories is a strong alternative worth comparing directly against the top pick. The leketree desk organizer has 5 sliding trays and side file shelves, which can help you quickly distinguish between files and items in each compartment, making accessing items more efficient. The vertical spatial structure design can accommodate more items, save desktop space, and facilitate office work.\n\nSupeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Improve your work efficiency",

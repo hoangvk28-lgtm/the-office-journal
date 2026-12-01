@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS",
     "description": "This pad combines an industrial-grade turbofan spinning up to 5000 RPM with sealed foam for a 360 degree airflow path, and the listing specifically calls out rear-exhaust gaming laptops, which describes most TUF chassis, as a good match for its bottom air intake design. Infinitely variable speed from 0 to 5000 RPM lets you dial in exactly how much cooling a given TUF session needs.\n\nStrongest documented airflow in this guide. On price, it comes in below llano V12 Gaming Laptop Cooling Pad Laptop Cooler Fan Stand, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Sealed foam fit still needs checking against your specific TUF model.",
     "specs": [
       "Turbofan up to 5000 RPM",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "5 inch turbo booster fan and sealed foam design are the core of this pad, and the listing states a 44 degree Celsius drop in 90 seconds under combined CPU and GPU load, a figure relevant to TUF's sustained gaming heat output. 6 to 19 inches, which covers most TUF models' larger footprint.\n\nOn the other side, Overkill if your TUF model runs relatively cool.",
     "specs": [
       "5.5\" turbo booster fan",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD",
     "description": "This is a slightly toned-down version of the GT500 line, with a 4200 RPM turbofan and the same bottom-intake design aimed at rear-exhaust gaming laptops, a category that includes most TUF models. Sealed foam sized to your laptop's footprint helps direct airflow rather than letting it dissipate around the chassis edges.\n\nOn the other side, Sealed foam fit depends on your exact TUF model's dimensions.",
     "specs": [
       "Turbofan up to 4200 RPM",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MNLZRfO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1",
     "description": "Six transparent fans with vents on the top and bottom of the case give this pad a much lower price point than the turbo-fan picks above while still offering real multi-fan airflow, a reasonable entry point for lighter TUF gaming sessions. An LCD readout shows current fan speed at a glance.\n\nThe real tradeoff against that pick: Less sustained cooling power than a turbo-fan design.\n\nOn the other side, Confirm size and weight capacity against your TUF model.",
     "specs": [
       "6 fans, top and bottom vents",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "This pad automatically changes fan speed based on system temperature rather than requiring manual adjustment, and an airtight pressure chamber with foam seals works alongside a 140mm brushless fan spinning up to 3000 RPM. Three magnetic frames let it adapt to different laptop sizes, from a compact ultrabook up to an 18 inch chassis.\n\nOn the other side, Requires Razer Synapse software for full customization.",
     "specs": [
       "Automatic smart fan speed control",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41famjBML2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449",
     "description": "3 inches, which covers most TUF models' larger gaming footprint at a fraction of the turbo-fan picks' price. An LCD display shows live fan speed alongside adjustable RGB lighting.\n\nOn the other side, Nine fans will be audible at higher speeds.",
     "specs": [
       "9 fans, top and bottom vents",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mZs4mzS3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X",
     "description": "5 inch turbo fan and a stated 44 degree Celsius drop in 90 seconds, and the listing explicitly names ASUS ROG among compatible laptops, a useful signal for TUF owners since both lines share ASUS's gaming chassis design language. Double non-slip baffles anchor the laptop securely during use.\n\nThe real tradeoff against that pick: ROG compatibility mention doesn't guarantee an exact TUF fit.\n\nOn the other side, Verify your TUF model's weight against the stand's rating.",
     "specs": [
       "5.5\" turbo fan, LED display",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41j-FtJD3ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMP5LX5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMP5LX5G",
     "description": "Unlike the fan-only pads in this guide, this pick uses thermoelectric cooling technology combined with two quiet fans, and a detachable cooling panel with spring dampers presses directly against the laptop's base for closer contact than a mesh surface alone. 6 inches and 20 lbs, which covers most TUF models' weight.\n\nOn the other side, Thermoelectric panel may develop surface mist in high humidity.",
     "specs": [
       "Thermoelectric (Peltier) cooling panel",

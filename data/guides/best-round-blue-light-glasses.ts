@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41adM3Ta56L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9YN7LJ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9YN7LJ1",
     "description": "Logclub 2 Pack Blue Light Glasses For Woman/Men is our overall pick in this lineup. Our anti-blue light glasses can block and filter blue light from electronic screens and daylight. Ultra-light and durable frame with blue light lens for comfortable long-term wearing.\n\nGleyemor Blue Light Glasses for Men Women is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "High quality blue light glasses",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413tIXgqAkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086C87M6Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086C87M6Z",
     "description": "Gleyemor Blue Light Glasses for Men Women is a strong alternative worth comparing directly against the top pick. Anti harmful blue light, 100%uv protection, reduce visual fatigue and headache from long time of working gaming on computers, without getting that harsh yellow found in other glasses.\n\nSet next to logclub 2 Pack Blue Light Glasses For Woman/Men, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Glasses dimension - lens width",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ETkRSAduL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08J2DK6BZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08J2DK6BZ",
     "description": "Brigtlaiff Round Blue Light Blocking Glasses for Men Women John Lennon Style is a strong alternative worth comparing directly against the top pick. These blue light blocking glasses are made of reinforced metal frames, soft silicone nose pads, and durable metal hinges, all the details ensuring you a well suited performance. It's well suited choice for party, fishing, golf, shopping, travelling and all outdoor activities.\n\nSet next to logclub 2 Pack Blue Light Glasses For Woman/Men, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Blue light blocking glasses protects your eyes by filtering out 95%",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510lqcKoY4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NX85S3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NX85S3T",
     "description": "IBOANN Blue Light Blocking Glasses for Women is a strong alternative worth comparing directly against the top pick. Our blue light glasses boast uv400 protection, blocking harmful blue rays from computer screens. Our bluelight glasses are engineered to reduce blurry vision or strain caused by prolonged screen time.\n\nSet next to logclub 2 Pack Blue Light Glasses For Woman/Men, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Blue light blocking",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I3SyN0wXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XL9MFZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XL9MFZQ",
     "description": "Gaoye Round Blue Light Blocking Glasses is a strong alternative worth comparing directly against the top pick. Blue light blocker with uv400 lenses help you block harmful blu ray & uva/uvb, which must have for tv, video, PC, phone or other digital screen. Extremely durable and super light, you can barely feels its presence, suitable to wear for a long time.\n\nSide by side with logclub 2 Pack Blue Light Glasses For Woman/Men, the real difference worth noting is suitable for all face type.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Anti blue light glasses",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wEMZqpBkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JVBGXF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JVBGXF7",
     "description": "TIJN Blue Light Blocking Glasses Men Women, Vintage Round Frame Eyeglasses is a strong alternative worth comparing directly against the top pick. Designed to filter blue light and reduce distracting screen glare from computers, phones, tablets, and other digital devices. Timeless circular lenses with smooth curves create a clean, retro-inspired look that complements various face shapes.\n\nLogclub 2 Pack Blue Light Glasses For Woman/Men is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Blue light blocking glasses for screen use",

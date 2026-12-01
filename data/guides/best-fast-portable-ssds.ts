@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "30 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Kx15NoFzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7NZJ1SK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7NZJ1SK",
     "description": "SABRENT's Rocket XTRM 5 uses a Thunderbolt 5 connection rated up to 64Gbps transfer, the highest interface ceiling in this group, and remains backward compatible with Thunderbolt 4, Thunderbolt 3, and USB4.\n\nHighest interface ceiling in this comparison. On price, it's actually priced above Corsair EX400U Survivor 1TB USB4 External SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Premium price reflecting the top interface tier.",
     "specs": [
       "2TB capacity",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21K3rg5MWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT",
     "description": "Corsair's EX400U Survivor pairs a USB4 bridge rated up to 4000MB/s with an IP55 rugged rating, a strong combination of real speed and everyday durability.\n\nOn the other side, 1TB capacity may be limiting for very large libraries.",
     "specs": [
       "1TB capacity",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "382 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21F-0rmbcOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86",
     "description": "Corsair's EX400U 2TB scales the same fast USB4 bridge, rated up to 4000MB/s read, to a larger capacity, useful for buyers who need both real speed and a bigger library.",
     "specs": [
       "2TB capacity",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "2,363 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/312gFk3+1CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3377JBN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3377JBN",
     "description": "2, a genuine step up from basic Gen 2 only drives without requiring a Thunderbolt or USB4 port.\n\nThe real tradeoff against that pick: Still bottlenecked below Thunderbolt or USB4 drives.",
     "specs": [
       "1TB capacity",

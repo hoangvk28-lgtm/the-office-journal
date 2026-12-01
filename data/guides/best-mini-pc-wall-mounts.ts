@@ -194,7 +194,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41hkBlNF4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJH53M9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJH53M9G",
     "description": "This mount uses adjustable straps rated for devices up to a 17 inch perimeter, and it names a wide list of compatible devices, including specific Dell OptiPlex, Lenovo ThinkCentre, and HP mini PC model numbers rather than a vague generic fit claim. It is designed to be mounted behind a monitor or TV, or directly on a wall.\n\nNamed model compatibility list beyond just generic size specs. On price, it's actually priced above Monzlteck Adjustable Small Device Wall Mount, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Included anchors are generic, verify against your specific wall material.",
     "specs": [
       "Strap-based universal mount",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31l-EL12D-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM",
     "description": "8 inches thick, built from steel with anti-scratch EVA pads and installed with just two screws. The included hardware covers both drywall anchors and short screws, letting you choose based on whether you can hit a stud at the mounting location.\n\nOn the other side, Drywall anchors alone are a weaker long-term anchor than a stud.",
     "specs": [
       "High-quality steel construction",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31mtZrZsgiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2Y8B6J3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2Y8B6J3",
     "description": "6 pounds, and adjusts its push plate for widths from 0 to 65mm depending on orientation. It supports both screw and adhesive installation, which is useful in rental housing where drilling is restricted, though the listing recommends waiting 24 to 48 hours after applying adhesive before loading any weight.\n\nOn the other side, Less rigid hold than a full steel bracket.",
     "specs": [
       "Adjustable push-plate width, 0 to 65mm",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41PIBhYD0hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB2CPVRC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB2CPVRC",
     "description": "Built specifically for a named list of Lenovo ThinkCentre Tiny desktop models, this bracket wall mounts (or alternatively VESA or under-desk mounts) with an anti-scratch rubber mat protecting the chassis. Velcro straps secure the ThinkCentre's power adapter to the top of the bracket, keeping cabling organized once mounted.\n\nThe real tradeoff against that pick: Only fits listed Lenovo ThinkCentre Tiny models.\n\nOn the other side, Wall anchoring hardware is generic, verify against your wall material.",
     "specs": [
       "Purpose-built for named Lenovo ThinkCentre Tiny models",
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41X2PrniDzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9SVTQHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9SVTQHG",
     "description": "This bracket targets a long, named list of Dell OptiPlex Micro Form Factor models and explicitly excludes tower, small form factor, and Wyse variants. Wall mounting is one of three supported methods alongside VESA and under-desk, with Velcro straps to keep the power adapter's cabling organized on the wall.\n\nOn the other side, Generic wall hardware needs matching to your actual wall type.",
     "specs": [
       "Purpose-built for named Dell OptiPlex Micro models",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nWvL8pqlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG",
     "description": "Wall mounting is included alongside VESA and pole mounting, giving flexibility if you later decide to reposition the Mini PC off the wall.\n\nOn the other side, Side power button requirement excludes some NUC models.",
     "specs": [
       "11 lb weight rating",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/419hWbxp-bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q",
     "description": "1 centimeters of width and is rated for up to 5 kilograms, or about 11 pounds, with a powder coated rust-resistant finish. Wall mounting is one of three supported locations, backed by a 3-year manufacturer warranty, longer than most competitors in this category.\n\nThe real tradeoff against that pick: 11 lb capacity is average, not class-leading.\n\nOn the other side, Generic wall hardware needs matching to your wall type.",
     "specs": [
       "Solid steel, powder coated finish",
@@ -411,7 +411,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31kNvSkfybL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2PTMHDD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2PTMHDD",
     "description": "7 inches of width and is rated to support up to 11 pounds on solid steel with a rust-proof coating. The listing specifically calls out its open-frame design as reducing thermal throttling risk, which matters on a wall where a Mini PC often sits in a corner with less casual airflow than a desk surface provides.\n\nOn the other side, Strap-based retention needs periodic tightness checks over time.",
     "specs": [
       "Solid steel construction",

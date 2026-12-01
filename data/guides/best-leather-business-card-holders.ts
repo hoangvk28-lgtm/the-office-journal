@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41++yaxIe7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078X7QKT1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078X7QKT1",
     "description": "RFID Blocking Wallet is the strongest all-around choice here.\n\nAgainst VULKIT Leather Business Card Holder Case for Men Slim Pocket Business Card, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "See full specifications on the product listing"
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41akEa68KCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCM83DPH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCM83DPH",
     "description": "VULKIT Leather Business Card Holder Case for Men Slim Pocket Business Card is a strong alternative worth comparing directly against the top pick. Premium leather - crafted with durable top-grain leather that ages beautifully, developing a unique patina. Ultra-slim single-slot design - streamlined profile slides seamlessly into suit pockets.\n\nHeld up against RFID Blocking Wallet, both cover the basics equally well, what actually separates them is rigid card protection system - reinforced casing prevents bending and debris damage.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Premium leather - crafted with durable top-grain leather that ages beautifully",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PRuAdU5WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0117KNPFI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0117KNPFI",
     "description": "HISCOW Full Grain Leather Business Card Holder Case is the premium option here, positioned above the rest on price. Supple full grain nappa leather, handmade in italy by senior craftsmen with authentic quality; our genuine leather is rich looking, smells wonderful and smooth texture. 55\"d; small size is well suited to fit in your front shirt pocket or handbag.\n\nHolds up to 25 business cards or 15 credit cards depending on thickness, which is the main thing that distinguishes this pick from RFID Blocking Wallet.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "The hiscow",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u9ayBWRAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W68P5CS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W68P5CS",
     "description": "Sooez Leather Professional Business Card Book Holder Organizer for 240 Card is a strong alternative worth comparing directly against the top pick. This book-style business card organizer can hold up to 240 business cards, two cards back-to-back in each pouch. Name card holder is made from high-quality PU leather cover and PVC pocket sheets.\n\nAgainst RFID Blocking Wallet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Large capacity business card storage",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X+-c9NwML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8",
     "description": "MaxGear Business Card Holder is the best-value option in this roundup, priced lowest without a real capability gap. 25 Business cards (depending on card thickness) or a small number of standard-sized cards. Crafted with a high-quality PU leather exterior and a durable stainless steel interior, offering a professional appearance with enhanced protection and long-lasting use.\n\nSet next to RFID Blocking Wallet, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Slim & compact design",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DHm+IZ-+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S15LNWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S15LNWH",
     "description": "Ocadux Cofee Leather Business Card Holder Case for Men or Women Pocket Business is a strong alternative worth comparing directly against the top pick. Approximately holds up to 25 business cards, credit cards and id cards. The PU leather business card holder is endowed with fine texture and comfortable tactile impression for refined PU leather.\n\nRFID Blocking Wallet lands in a similar spot overall, but the deciding factor between the two is stylish design and sturdy construction, interior pockets hold business cards, or credit cards.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "PU leather business card holder is endowed with fine",

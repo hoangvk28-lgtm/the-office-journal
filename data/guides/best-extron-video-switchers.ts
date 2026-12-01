@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FLe9LS+NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00HFXI4XA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00HFXI4XA",
     "description": "Extron ISS 408 Eight Input Seamless Switcher is the top pick in this comparison. Dynamic motion interpolation, dmi technology is an advanced motion detection and compensation method used to deliver the best aspects of still and motion algorithms. The iss 408 can be controlled and monitored through the rs-232 port or the ethernet port.\n\nWeighing this against Tenveo 4K60FPS HDMI Video Switcher Mixer, scales composite, s-video, component, rgbhv, and hdtv signals selectable output rates from 640x480 to 1400x1050 ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Msrp $7,999",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513c1YvwDxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3",
     "description": "Tenveo 4K60FPS HDMI Video Switcher Mixer is the priciest pick in this lineup. Tenveo pc500 - a professional live streaming video mixer switcher, integrates video encoding, multi-channel switching, ptz/NDI camera control, multi-camera live streaming, real-time monitoring and USB recording. Tenveo pc500 supports 4ch flexible inputs - video input: 4*HDMI inputs(2*HDMI with 4k60fps), 4*SDI inputs, 1*USB input(pgm recording/video playback/file loading/uvc input, NDI.\n\n0 type-c)and ip streaming which are srt, RTMP, rtsp and NDI is what tips the choice one way or the other.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "𝐓𝐞𝐧𝐯𝐞𝐨 𝐌𝐮𝐥𝐭𝐢-𝐅𝐮𝐧𝐜𝐭𝐢𝐨𝐧 𝐕𝐢𝐝𝐞𝐨 𝐌𝐢𝐱𝐞𝐫 𝐒𝐰𝐢𝐭𝐜𝐡𝐞𝐫",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KaCweawIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00KXVBB7C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00KXVBB7C",
     "description": "Panlong 8-Way AV Switch RCA Switcher 8 in 1 Out Composite Video L/R Audio is the most affordable pick here that still clears the capability floor for this category. 8-way av RCA audio video switcher selector for xbox dvd ps2 ps3 wii cable box to tv. Mechanical design, simple push-button switching.\n\nSide by side with Extron ISS 408 Eight Input Seamless Switcher, the real difference worth noting is metal enclosure, excellent stability and longevity.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "8-way av RCA audio video switcher selector",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Y7bs9fmZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPFR47YB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPFR47YB",
     "description": "FoMaKo 4K HDMI Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. 3 video out, 2x HDMI+1 uvc streaming. Audio mixing/delay adjustment+alc, 4 HDMI + 2 mic inputs with independent channel control (volume, mix, delay).\n\n1 plug and play streaming ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Multi-signal 4K all-in-one switcher",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416ojTtXYiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V",
     "description": "Osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. The osee gostream deck video switcher comes with 4 HDMI inputs and 2 HDMI outputs, allowing you to connect four different media sources and two displays for multiview and monitoring. The osee gostream deck video switcher features various audio control buttons and adjustable knobs.\n\nThe gap between this and Extron ISS 408 Eight Input Seamless Switcher isn't in the essentials, it shows up in this live streaming video switcher can simultaneously stream to 3 platforms like youtube, facebook, zoom, or any RTMP server via the ethernet port.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Rich connection ports",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bMCiM-aUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC",
     "description": "Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher is a strong alternative worth comparing directly against the top pick. Includes 4-camera multiview; cut, mix, dip, wipe, and dve transitions; luma, linear, chroma, and pattern upstream keys; downstream keyer; and a built-in 6-input, 2-channel audio mixer. Multicamera live streaming to the internet or broadcast applications.\n\n5mm stereo analog audio; 1 x rj45 ethernet is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Feature rich",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B59uhOiGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRSBH11T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRSBH11T",
     "description": "Mixer Plus Compact Video Switcher 4 HDMI with 4''Built-in Screen is a strong alternative worth comparing directly against the top pick. The multi view (mv) feature allows users to monitor all input sources simultaneously on a single display.\n\nAgainst Extron ISS 408 Eight Input Seamless Switcher, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Ultra-compact &build in screen",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wjrd9aanL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ98YVY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ98YVY3",
     "description": "Osee GoStream Duet Multiple Camera SDI and HDMI Live Stream Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. Unlimited inputs select from 4*SDI, 4*HDMI and USB-type c, NDI HX source and sd/ssd playback. Control your live event via gostream built-in gui & gostream computer software (both for mac and win) & bitfocus companion.\n\nSide by side with Extron ISS 408 Eight Input Seamless Switcher, the real difference worth noting is rich key effects and transitions: multisource, luam key, chroma key, pattern key, pip, dsk.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Enriched inputs selection",

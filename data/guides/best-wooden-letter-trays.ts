@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bM5s1AmhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK",
     "description": "Wood Letter Tray is our overall pick in this lineup. The letter tray is made of acacia wood, natural material, beautiful color, good sense of touch, it can add modern and texture feeling for your home. 6 inch, please confirm in advance whether the internal dimension of the tray is what you need.\n\nYeaqee 4 Pcs Stackable Organizer Tray Wood Desk Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Letter tray is made of acacia wood",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UhURIYUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6991JX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6991JX5",
     "description": "Yeaqee 4 Pcs Stackable Organizer Tray Wood Desk Organizer is a strong alternative worth comparing directly against the top pick. With 4 trays included in the package, this stackable letter organizer ensures that you have ample storage space to keep your workspace organized and clutter free. The document tray is crafted with quality wood that exudes sophistication and elegance, making it the ideal addition to any workspace.\n\nSet next to Wood Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Efficient storage",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A-qvAG6qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG23T44N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG23T44N",
     "description": "EDHAS Letter Trays & Stacking Supports Acacia Wood Desk Document is a strong alternative worth comparing directly against the top pick. Made of durable solid wood for long-lasting reliable strength; our letter tray is a well suited to storing letter size printing papers. Well suited to home decor on desks, tables, or counter tops, storing various small objects as desktop mail tray or desk mail organizer.\n\nSet next to Wood Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Made of durable solid wood for long-lasting reliable strength",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cgJskgm6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083P3NHQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083P3NHQY",
     "description": "KIRIGEN Wooden Letter Tray is a strong alternative worth comparing directly against the top pick. Made from lightweight paulownia wood with visible grain and an oil finish, this single-tier letter tray adds a warm wood look to desks, counters, printer stands, reception areas, and home office spaces.\n\nAgainst Wood Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Wooden design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FW2sz8zRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP3VX8J4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP3VX8J4",
     "description": "DEMIGO Desk Organizer Letter Tray Set of 2 is a strong alternative worth comparing directly against the top pick. This letter tray desk organizer set will help you control and manage your documents effectively with the aid of a paper tray. 4 inches which is ideal for storing copy print paper size, keeping your documents organized separately from other types.\n\nWood Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Keep your documents organized",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kpYGD4sTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZQ6YQF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZQ6YQF9",
     "description": "Mind Reader Paper Tray is the best-value option in this roundup, priced lowest without a real capability gap. The open-ended structure adds modern glamour to your office decor and desk setup. Neatly organize papers, folders, bills, and notebooks within easy reach.\n\nPair with other mind reader rayon from bamboo items for a sophisticated, unified workspace, which is the main thing that distinguishes this pick from Wood Letter Tray.\n\nChoose this if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Contemporary design",

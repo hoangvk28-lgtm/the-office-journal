@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516QjCyB24L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093GC8LJ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093GC8LJ7",
     "description": "MATEIN Cable Organizer Bag is the strongest all-around choice here. With two main separate layers, cable organizer bag keeps electronics accessories well organized. The surface of this electronics organizer travel case is made of advanced & water-resistant PVC material which has a strong waterproof effect providing great protection for your stuff from getting wet.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Double layers & organized",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ItHiucHrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6",
     "description": "INCHOR Cord Organizer for Desk is a strong alternative worth comparing directly against the top pick. Our cord organizer are super useful for organizing cables. This phone cord holder for desk comes with a strong 3m adhesive pad that can adhere to any smooth and clean surfaces at home or office, such as glass, plastic, metal or wood tables, desks and walls.\n\n26 inch (6mm), a detail worth checking closely before choosing between this and MATEIN Cable Organizer Bag.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Cable holder for car",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k966wKO6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ",
     "description": "Lamicall 6 Pack Rotatable Cord Organizer is a strong alternative worth comparing directly against the top pick. Tired of cables getting stuck or popping out with traditional clips? Our cord holder clips are equipped with a spring open-close mechanism that combines a 60° rotation shaft and a thoughtfully angled opening.\n\nThe gap between this and MATEIN Cable Organizer Bag isn't in the essentials, it shows up in tired of sticky mess and damaged surface from ordinary adhesive?.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Tired of cables getting stuck or popping out with traditional clips",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FvMs7WMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFHQVV5H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFHQVV5H",
     "description": "Nearockle 24Pcs Silicone Cable Ties is a strong alternative worth comparing directly against the top pick. Our ties are made of high-quality silicone, which is elastic, wear-resistant, easy to clean and reusable. The round hole design on the top of this cable tie can not only be fixed on the cable to prevent loss, but also the tied cable can be hung to save space.\n\nAgainst MATEIN Cable Organizer Bag, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Silicone material & multifunction",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ziTn9mLCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVSZHBJN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVSZHBJN",
     "description": "Charger Cable Cord Storage Organizer Box is a strong alternative worth comparing directly against the top pick. Transparent design help you organize it well and clearly. Enlarged compartments allow you to easily store chargers, headphone cases and more.\n\nSet next to MATEIN Cable Organizer Bag, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Easy storage without cable ties",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PqkWJwFjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTK3RDZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTK3RDZP",
     "description": "Donruby 24Pcs Silicone Cable Ties is the best-value option in this roundup, priced lowest without a real capability gap. 1 Effortless cable organization: simply insert, lock, and roll. 2 Durable, reusable silicone: waterproof, flexible, and wear-resistant.\n\n33\" locking design keeps cords firmly in place.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "1 Effortless cable organization",

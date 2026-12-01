@@ -115,7 +115,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WmdW+SsPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1HXD6BJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1HXD6BJ",
     "description": "3-inch aluminum housing rated for -40°C to 75°C operation, with 12-48V DC input that boosts to 48V output and supports redundant power.\n\nDIN-rail mounting is included for control cabinet installs, and the flexible DC input voltage range solves a real problem: it works whether your site only has 12V or 24V centralized power available.",
     "specs": [
       "8+2 Gigabit ports, industrial",
@@ -142,7 +142,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31226DBrsbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TBXGN7J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TBXGN7J",
     "description": "This 5-port industrial switch pairs Fast Ethernet ports with a 1Gbps switching backbone, rated for -40°C to 70°C operation with three redundant power inputs, each supporting anti-reverse connection protection.\n\nThe rugged iron shell design improves heat dissipation over plastic industrial switches, and DIN-rail mounting drops straight into an electric control box or weak current box setup common in industrial installs.",
     "specs": [
       "5 Fast Ethernet ports, 1Gbps backbone",
@@ -169,7 +169,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41r7v9-NIqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FJLYLLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FJLYLLY",
     "description": "18-inch aluminum housing rated -40°C to 167°F, complying with CE EN 55022 Class A standards and including surge protection for electrically noisy industrial environments.\n\nBoth DIN-rail and wall-mount hardware ship in the box, giving installers flexibility for control cabinets or direct wall placement without buying separate mounting accessories.",
     "specs": [
       "5 Gigabit ports, industrial",
@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vs9JGHGzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WY79QBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WY79QBM",
     "description": "This smaller sibling to Steloproad's 8-port industrial switch offers 5 total Gigabit ports (4 plus uplink) in the same rugged aluminum housing rated for -40°C to 75°C, with 12-48V DC input and redundant power support.\n\n18-inch size and DIN-rail/wall-mount flexibility of Steloproad's other industrial models, appropriate for smaller control cabinet deployments that don't need 8 ports.",
     "specs": [
       "4+1 Gigabit ports, industrial",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EdYoYTZrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y5ZWBCY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y5ZWBCY",
     "description": "The TI-E50 is a 5-port Fast Ethernet industrial switch in an IP50-rated hardened housing built to withstand vibration and shock across a -40°C to 75°C range, backed by TRENDnet's Lifetime Manufacturer Protection and NDAA/TAA compliance.\n\nRedundant power inputs and an output alarm relay signal input power failure events, while a 4-pin removable terminal block simplifies field wiring compared to a standard power brick.",
     "specs": [
       "5 Fast Ethernet ports, IP50 rated",

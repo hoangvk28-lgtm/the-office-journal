@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QPxGWPBCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BZ1NBKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BZ1NBKW",
     "description": "Comecase Hard Carrying Case for Meta Quest 3S/3/2 Headset is the strongest all-around choice here. Designed for meta quest 3s, for meta quest 3 and for meta quest 2, this hard carrying case keeps the vr headset, two touch controllers and small accessories together in one organized place. Placing expensive vr equipment loose in a backpack can expose it to keys, chargers and other hard objects.\n\nSet next to STARTRC GAMES Large Carrying Case for Meta Quest 3/Quest 3S, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Everything ready for the next game",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lGbDD5pjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFYS5ZCP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFYS5ZCP",
     "description": "STARTRC GAMES Large Carrying Case for Meta Quest 3/Quest 3S is the priciest pick in this lineup. Large carrying case for quest 3/quest 3s: this carrying case is specially designed for meta quest 3/quest 3s vr headset and other accessories. The travel case for oculus quest 3 perfectly fit vr headset, all of elite strap, controllers, charger, cables and other accessories (not included).\n\nAgainst Comecase Hard Carrying Case for Meta Quest 3S/3/2 Headset, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Large carrying case for quest 3/quest 3s",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41726UWWv0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK8QG1BL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK8QG1BL",
     "description": "Hard Carrying Case for Meta Quest 3S/Quest 3/Quest 2/Vision Pro(Pink) is a strong alternative worth comparing directly against the top pick. The case is only for official original strap, not for elite straps or any other 3rd-party head strap. Made of high-density eva material, offering complete protection.\n\n, which is the main thing that distinguishes this pick from Comecase Hard Carrying Case for Meta Quest 3S/3/2 Headset.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Case is only for official original strap",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mfeH7lpoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N6N3J8D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N6N3J8D",
     "description": "JSVER Hard Travel Storage Case For Meta Quest 3S Carrying Case for Oculus Quest is the best-value option in this roundup, priced lowest without a real capability gap. The interior elastic strap keeps the headset secure during mobility, mesh pocket can store other accessories at your convenience.\n\nAgainst Comecase Hard Carrying Case for Meta Quest 3S/3/2 Headset, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Exterior dimensions",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bIBZZfV8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR29C9SP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR29C9SP",
     "description": "OPTOSLON Q3S Hard Carrying Case for Meta Quest 3/Quest 3S VR Headset is a strong alternative worth comparing directly against the top pick. Quest 3 serise travel case provides a custom-fit storage solution for your vr headset, touch controllers and other essential accessories.\n\nThe small version design elevates the grade's taste just as much as the actual cloth, a detail worth checking closely before choosing between this and Comecase Hard Carrying Case for Meta Quest 3S/3/2 Headset.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Designed for meta quest 3/3s",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rGAJKHNoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PQCW529?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PQCW529",
     "description": "Sarlar VR Carrying Case for Meta Quest 3S/3/2 is a strong alternative worth comparing directly against the top pick. The mini case designed by sarlar for quest 3s/quest 3/quest 2/vision pro/steam frame vr. As supreme as official fabric, mini version design enhances the taste of grade.\n\nWeighing this against Comecase Hard Carrying Case for Meta Quest 3S/3/2 Headset, high-end linear design, majestic, high-grade ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Small space and large capacity",

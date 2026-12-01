@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i9AVJl3DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5FH2JRN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5FH2JRN",
     "description": "Spiral Cable Wrap is our overall pick in this lineup. Our cable organizer come in various styles. The core of the cable sleeve is made of high-quality pp material, which is wear-resistant and corrosion-resistant.\n\nThe wire management adopts a spiral design, making manual installation convenient and easy, which is the main thing that distinguishes this pick from uxcell Black PVC Tube Wire Harness Tubing.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "More colors and sizes",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316zlNcvapL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091B95Y83?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091B95Y83",
     "description": "Uxcell Black PVC Tube Wire Harness Tubing is the premium option here, positioned above the rest on price. 12Mm inner dia, 13mm outer dia black PVC tubing for wire sheathing. 23Ft length wire harness tubing for electrical wire protection.\n\nSpiral Cable Wrap lands in a similar spot overall, but the deciding factor between the two is 221 Degrees fahrenheit (105 degrees celsius).\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "12Mm inner dia",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM",
     "description": "50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech is a strong alternative worth comparing directly against the top pick. Our cable sleeving protects and prolongs the life of wires.\n\nAgainst Spiral Cable Wrap, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Black",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51n2GZuxN6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8Q7F2X3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8Q7F2X3",
     "description": "25ft PET Expandable Braided Cable Sleeve 1/2inch(12mm) Pet Braided Cable Sleeve is a strong alternative worth comparing directly against the top pick. The pet braided sleeve mesh is made of pet material, which is easy to bend and can be loosened or tightened, with good elasticity and wear resist. The pet braided sleeve has good stretchability, elasticity, and is easy to bend.\n\nYou will receive a 25ft long size 1/2 inch \"(12mm) pet expandable braided cable sleeve, which is the main thing that distinguishes this pick from Spiral Cable Wrap.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Pet material",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fupffInjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JPG2672?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JPG2672",
     "description": "20Ft XHF 1/2\" Spiral Cable Wrap 12mm(Wrapping Range:9mm-65mm) Cord for Computer is a strong alternative worth comparing directly against the top pick. Made from premium pe materials, it is durable, wear-resistant, flame-retardant and safe to use. Fix one end with safety safety belt first, then circle the wires clockwise to make them tighen.\n\nSpiral Cable Wrap is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Made from premium pe materials, it is durable, wear-resistant, flame-retardant and safe to use",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21X5JPTj-HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8Q7CGD1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8Q7CGD1",
     "description": "25ft PET Expandable Braided Cable Sleeve 1/2inch(12mm) Pet Braided Cable Sleeve is a strong alternative worth comparing directly against the top pick. The pet braided sleeve mesh is made of pet material, which is easy to bend and can be loosened or tightened, with good elasticity and wear resist. The pet braided sleeve has good stretchability, elasticity, and is easy to bend.\n\nSide by side with Spiral Cable Wrap, the real difference worth noting is you will receive a 25ft long size 1/2 inch \"(12mm) pet expandable braided cable sleeve.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Pet material",

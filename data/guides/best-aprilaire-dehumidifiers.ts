@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41w0kj7SUsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPXRPBBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPXRPBBG",
     "description": "AprilAire E080W Smart Wi-Fi Whole-House Dehumidifier is the top pick in this comparison. Removes up to 80 pints of moisture per day to help maintain a healthier, more comfortable home. Take control from anywhere with built-in wi-fi and the aprilaire connect app.\n\nAprilAire E080 Pro Dehumidifier Bundle covers similar ground, though this bundle includes a quiet, low-profile condensate pump with bracket and tubing for versatile installation, even where drains are elevated or out of reach is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Dehumidifers for home",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ktjs2ckkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQRYS6N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQRYS6N1",
     "description": "AprilAire E080 Pro Dehumidifier Bundle is a strong alternative worth comparing directly against the top pick. There is no messy water tray to empty and set up is simple. This energy star most efficient certified dehumidifier removes up to 80 pints (10 gallons) of moisture per day in homes up to 4,400 sq.\n\nAprilAire E080W Smart Wi-Fi Whole-House Dehumidifier covers similar ground, though with corrosion-resistant aluminum coils, aprilaire whole-house dehumidifiers efficiently remove excess humidity from the air is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Aprilaire dehumidifier bundle",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IUD43SbOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094PWS7K2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094PWS7K2",
     "description": "AprilAire E080 Pro 80-Pint Whole-House Dehumidifier is the most affordable pick here that still clears the capability floor for this category. Reduces & controls basement & whole home humidity to help prevent damp carpeting and furnishings, mold, mildew, and odors, and mold, termites, structural wood rot, and odors in a sealed crawl space. Smart sensing technology automatically starts dehumidification when humidity above target is sensed.\n\nWeighing this against AprilAire E080W Smart Wi-Fi Whole-House Dehumidifier, energy star most efficient certified dehumidifier removes up to 80 ppd of moisture using less energy, reducing the impact on your energy bill and the environment ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Reduces & controls basement & whole home humidity",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ktjs2ckkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C299N8PC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C299N8PC",
     "description": "AprilAire E100 Pro Dehumidifier Bundle is a strong alternative worth comparing directly against the top pick. There is no messy water tray to empty and set up is simple. 5 gallons) of moisture per day in homes up to 5,500 sq.\n\nWeighing this against AprilAire E080W Smart Wi-Fi Whole-House Dehumidifier, with corrosion-resistant aluminum coils, aprilaire whole-house dehumidifiers efficiently remove excess humidity from the air ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Aprilaire dehumidifier bundle",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IUD43SbOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094PZ8YSK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094PZ8YSK",
     "description": "AprilAire E100 Pro 100-Pint Whole-House Dehumidifier is the priciest pick in this lineup. Energy star most efficient certified dehumidifier removes up to 100 ppd of moisture using less energy, reducing the impact on your energy bill and the environment.\n\nAgainst AprilAire E080W Smart Wi-Fi Whole-House Dehumidifier, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Reduces & controls basement & whole home humidity",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dbbl7ICAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG3T7M7K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG3T7M7K",
     "description": "AprilAire E080 Whole House Dehumidifier for Basement & Crawl Space, 80-Pint is a strong alternative worth comparing directly against the top pick. The e080 dehumidifier is rated energy star most efficient for 2024. The easy-to-use digital interface lets you select the desired relative humidity level and the dehumidifier does the rest, maximizing efficiency and removal capacity without sacrificing ease of use.\n\nWeighing this against AprilAire E080W Smart Wi-Fi Whole-House Dehumidifier, this bucketless dehumidifier removes moisture through an existing pipe or drain, and offers versatile installation options for attaching to existing ductwork and mounting off the ground with the included hanging kit ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "E080 dehumidifier is rated energy star most efficient",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZU+te9EGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPXRSGBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPXRSGBQ",
     "description": "AprilAire E070W Smart Wi-Fi Crawl Space Dehumidifier is a strong alternative worth comparing directly against the top pick. Removes up to 70 pints of moisture per day to help maintain a healthier, more comfortable home. Skip the hardware store, everything you need is included: hanging kit, condensate pump, pump bracket, and merv 11 filter.\n\nAprilAire E080W Smart Wi-Fi Whole-House Dehumidifier covers similar ground, though helps reduce allergens like mold, mildew, and dust mites while improving indoor air quality is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Dehumidifers for home",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417vsxKq6eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG4291WF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG4291WF",
     "description": "AprilAire E070 Crawl Space Dehumidifier for Basement & Crawlspace, 70-Pint is a strong alternative worth comparing directly against the top pick. Includes built-in automatic digital control with display, conveniently mounted on the front of the unit. Aprilaire dehumidifiers contain r32 refrigerant, ensuring a low global warming potential and zero ozone depletion potential, all with the same superior product performance.\n\nAprilAire E080W Smart Wi-Fi Whole-House Dehumidifier lands in a similar spot overall, but the deciding factor between the two is the included merv 8 filter (model 5695) cleans the air entering and leaving the unit, and it’s easy to remove for washing.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "E070 dehumidifier removes up to 70 pints of moisture",

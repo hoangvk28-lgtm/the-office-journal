@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jMIiWPojL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV26XVMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV26XVMD",
     "description": "ASUS ROG PG32UCDM 32 Inch 4K 240Hz OLED Gaming Monitor QD-OLED is our overall pick in this lineup. 03 ms (gtg) response time for immersive gaming. Highly efficient custom heatsink, advanced airflow design, and graphene film for better heat management to reduce the risk of burn-in.\n\n5in Curved 4K 3840x2160 QD-OLED 240Hz Gaming Monitor X32 X is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 4K qd-oled display",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MBWdo4noL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8LFHH4D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8LFHH4D",
     "description": "5in Curved 4K 3840x2160 QD-OLED 240Hz Gaming Monitor X32 X is a strong alternative worth comparing directly against the top pick. With a display of these mammoth-like proportions, everything must look good. Boasting a dci-p3 99% color gamut and vesa displayhdr true black 400 (min.\n\nHeld up against ASUS ROG PG32UCDM 32 Inch 4K 240Hz OLED Gaming Monitor QD-OLED, both cover the basics equally well, what actually separates them is for blazing-fast gameplay that defies expectations, look no further.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Oled makes all the difference",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KzAgj1tTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F732KMQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F732KMQQ",
     "description": "ASUS ROG XG32UCWMG 32 Inch 4K 240Hz Glossy OLED G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 32-Inch 4K (3840 x 2160) trueblack glossy woled gaming monitor with versatile dual mode (4K@240hz, fhd@480hz). Exclusive new trueblack glossy panel provides a zero-haze surface and exceptionally sharp imagery.\n\nASUS ROG PG32UCDM 32 Inch 4K 240Hz OLED Gaming Monitor QD-OLED is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32-Inch 4K (3840 x 2160) trueblack glossy woled gaming monitor with versatile dual mode",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xnwJsg8ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7NNK43H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7NNK43H",
     "description": "ASUS ROG PG32UCDP 32 Inch 4K 240Hz OLED Gaming Monitor is a strong alternative worth comparing directly against the top pick. 32-Inch 4K (3840 x 2160) woled gaming monitor with versatile dual mode (4K @ 240 Hz or fhd @ 480 Hz). Helps reduce the flicker during refresh-rate fluctuations for more comfortable viewing during extended gaming sessions.\n\nWeighing this against ASUS ROG PG32UCDM 32 Inch 4K 240Hz OLED Gaming Monitor QD-OLED, 3 Years warranty with arr and burn-in coverage for peace of mind ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "32-Inch 4K (3840 x 2160) woled gaming monitor",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bvldgIvYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXZP328?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXZP328",
     "description": "Msi MAG 321CUP QD-OLED is a strong alternative worth comparing directly against the top pick. 03 ms (gtg) response time for a supreme vesa clearmr 9000 motion clarity rating; an elite graphene heatsink (fanless) enhances panel durability. 0 to help prevent burn-in, ai supported software (smart crosshair), console modes & game assistance; pip/pbb compatible; features a 3-way adjustable stand (vesa 100mm).\n\nASUS ROG PG32UCDM 32 Inch 4K 240Hz OLED Gaming Monitor QD-OLED is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Msi mag 321cup qd-oled curved gaming monitor combines 10-bit",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5103QdDfRuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q",
     "description": "Msi MPG 321CURX QD-OLED is a strong alternative worth comparing directly against the top pick. With stunning image quality and fast response time. 03ms gtg response time and 240hz refresh rate.\n\nSide by side with ASUS ROG PG32UCDM 32 Inch 4K 240Hz OLED Gaming Monitor QD-OLED, the real difference worth noting is vesa displayhdr true black 400.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Stunning image quality and fast response time",

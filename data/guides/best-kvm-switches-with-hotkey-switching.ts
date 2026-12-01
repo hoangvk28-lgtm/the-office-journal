@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41K5Wvne7oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26",
     "description": "UGREEN's switches typically support both hotkey combinations and a physical button, giving genuine backup flexibility if a hotkey conflict arises in a specific application.\n\nTypically supports both hotkey and physical button switching for backup flexibility. On price, it comes in below UGREEN HDMI KVM Switch 2 Monitors 2 Computers 4K@60Hz, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Single monitor only, not suited for a dual-display setup.",
     "specs": [
       "1 monitor, 2 computers",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZrB2w7oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR",
     "description": "Hotkey switching across a dual-monitor setup should synchronize both displays together, worth verifying this works as a single hotkey press rather than needing separate commands per monitor.\n\n0 ports for full peripheral switching. On the other side, Higher price than a single-monitor switch.",
     "specs": [
       "2 monitors, 2 computers",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ",
     "description": "A low-cost switch appropriate for buyers wanting to test hotkey switching without a premium price commitment.\n\n0 ports for reasonable peripheral switching. On the other side, Verify EDID emulation behavior through current reviews.",
     "specs": [
       "1 monitor, 2 computers",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ll9M3dnWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H",
     "description": "The absolute lowest price point in this guide, appropriate for buyers with a simple setup wanting the most affordable hotkey-capable switch.\n\n0 KVM Switch 2 Port HDMI. The real tradeoff against that pick: Fewer USB ports than pricier alternatives.\n\nOn the other side, Build quality less proven than higher-priced alternatives.",
     "specs": [
       "1 monitor, 2 computers",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EdJsfqo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R",
     "description": "A purpose-built two-source switch at a low-cost price, appropriate for buyers wanting straightforward hotkey switching without unnecessary complexity.\n\n0 HDMI KVM Switch for 2 Computers 1 Monitor.\n\nOn the other side, No multi-monitor support if your needs grow.",
     "specs": [
       "1 monitor, 2 computers",

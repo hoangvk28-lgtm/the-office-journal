@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hnq503xlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9FGC1ZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9FGC1ZB",
     "description": "The TopMade 15W pad is the sensible default: a 31.5 x 15.75-inch mat, large enough for keyboard and mouse, with a 15W Qi charging spot that TopMade says is designed for MagSafe iPhones.\n\nIt protects the desk from scratches and spills, and it has no RGB lighting, which suits a work desk.\n\nIt costs about $44 at the time of writing; check whether a power adapter is included.",
     "specs": [
       "Size: 31.5 x 15.75\"",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G1j0O6wJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1DT2Z5V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1DT2Z5V",
     "description": "This mat combines dual wireless charging with a foldable phone stand that props the phone up for video calls or messages, plus adjustable RGB lighting.\n\nThe listing does not give dimensions or charging wattage, so check both.",
     "specs": [
       "Dual wireless charging",
@@ -95,7 +95,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DxnTqCodL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFB3MTM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFB3MTM",
     "description": "This is the cheapest charging mat here: a 31.5 x 11.81-inch, 4mm mat with a Qi-certified charger, listed at 15W, and RGB lighting with 11 colors and 5 modes.\n\nAt 11.81 inches deep it is shallow, better for keyboard and mouse than a laptop.",
     "specs": [
       "Size: 31.5 x 11.81\", 4mm",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mSX57BeJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG828417?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG828417",
     "description": "The VOVIPO is the pick if you charge several devices: VOVIPO lists 15W for a phone, 5W for earbuds and 2.5W for a smartwatch on one large mat.\n\nIt costs about $27 at the time of writing.\n\nOnly devices that support wireless charging work, and watch compatibility varies by model, so check yours.",
     "specs": [
       "Charging: phone 15W, earbuds 5W, watch 2.5W",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CbUrxerAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1Y45577?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1Y45577",
     "description": "This TopMade listing is a close sibling of the top pick: 31.5 x 15.75 inches, a non-slip rubber base, easy to clean, with wireless charging.\n\nIt costs about a dollar less at the time of writing. The listing does not repeat the 15W or MagSafe details, so compare the two before ordering.",
     "specs": [
       "Size: 31.5 x 15.75\"",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sf5eU6lCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2SLVG55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2SLVG55",
     "description": "This mat charges a phone at up to 15W and earbuds at 5W at the same time, with a built-in foldable phone holder, on a 31.5 x 15.8-inch surface large enough for keyboard and mouse.\n\nIt costs about $38 at the time of writing. The brand is not named in the listing.",
     "specs": [
       "Size: 31.5 x 15.8\"",
@@ -206,7 +206,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aePBlk4GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHHKGK31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHHKGK31",
     "description": "This is the wipe-clean option: a 31.5 x 15.7-inch mat with a smooth PU leather surface and non-slip PU base, with 15W wireless charging.\n\nPU suits a work desk and handles spills better than cloth.\n\nIt is the most expensive pad here at about $52 at the time of writing.",
     "specs": [
       "Size: 31.5 x 15.7\"",
@@ -233,7 +233,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mbC3sNteL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F262KKSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F262KKSG",
     "description": "This XXL mat combines 15W wireless charging with a phone holder and RGB lighting (2 dynamic and 11 static modes), for about $27 at the time of writing.\n\nThe listing does not give exact dimensions.",
     "specs": [
       "Charging: 15W",

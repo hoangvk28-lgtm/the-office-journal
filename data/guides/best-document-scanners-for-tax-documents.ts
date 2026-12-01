@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 991 Amazon ratings",
     "reviews": "991 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41LZ7HiXsPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWGTB3S3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWGTB3S3",
     "description": "A 100-sheet feeder with high sustained duty cycle, well-suited to a one-time project digitizing years of accumulated paper tax records, a different need than lighter ongoing annual scanning. Running at higher archival DPI settings will meaningfully slow per-page speed versus this scanner's rated ppm, plan your backlog project timeline accordingly.\n\nNo tax-form auto-recognition (W-2/1099/K-1) or year-based auto-foldering confirmed, this is a strong raw-scanning workhorse, not an automated tax-document organizer.\n\nHigh sustained duty cycle for multi-year archives. Both are worth keeping in mind before deciding.",
     "specs": [
       "100-sheet feeder, high sustained duty cycle",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,226 Amazon ratings",
     "reviews": "1,226 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rW4JApydL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P3YVH3X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P3YVH3X",
     "description": "A 50-sheet ADF is appropriate sizing for ongoing annual tax-document scanning, a much lighter use case than a full multi-year backlog project, don't overspend on the largest-capacity picks if this describes your actual need. Searchable PDF OCR is built in, useful for finding specific documents come filing season.\n\nSensitive tax data (SSNs, account numbers) deserves verified encryption for any cloud storage destination, this scanner doesn't disclose a specific encryption standard, verify separately with your storage provider.",
     "specs": [
       "50-sheet ADF, duplex, appropriately sized for annual use",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 2,338 Amazon ratings",
     "reviews": "2,338 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/218Q14ube6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B",
     "description": "Its explicit 500 scans/day suggested daily volume helps plan a realistic tax-season digitization schedule, whether for an ongoing annual routine or spread across several sessions for a backlog project. Real 20-sheet ADF hopper and portability let you scan wherever your tax documents are stored.\n\nEncryption for sensitive SSN/account-number content isn't disclosed, verify with your chosen storage destination separately.\n\nPortable for scanning wherever documents are stored. That said, lower capacity than the desktop high-volume picks for a large backlog.",
     "specs": [
       "20-sheet ADF hopper, duplex",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,768 Amazon ratings",
     "reviews": "1,768 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yWYf2uT0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK",
     "description": "Standalone scan-to-cloud lets you file digitized tax documents to a cloud storage destination directly, convenient for an ongoing annual routine. Verify your specific cloud provider uses encryption appropriate for SSN/account-number-sensitive tax content, this scanner itself doesn't confirm an encryption standard.\n\nCompact ADF hopper is appropriately sized for annual tax-document intake rather than a large multi-year backlog.",
     "specs": [
       "Standalone scan-to-cloud",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 385 Amazon ratings",
     "reviews": "385 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4143ozv-CML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6NL3HFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6NL3HFX",
     "description": "A low-cost single-sided sheetfed scanner, appropriate if your tax document volume is modest, a handful of forms scanned individually each year rather than a large batch project. HP WorkScan software is included without tax-specific features.\n\nSame encryption caveat applies, verify your cloud storage destination's security standard separately for sensitive SSN-containing tax documents.\n\nPortable, PC and Mac compatible.",
     "specs": [
       "Portable 1-sided sheetfed scanning",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 5,857 Amazon ratings",
     "reviews": "5,857 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ty0waBx4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN",
     "description": "Wireless connectivity built in, useful if your tax-document storage location isn't near a direct USB connection point.\n\nSame encryption verification caveat as every pick in this guide applies to sensitive tax data transmitted wirelessly or to cloud storage.\n\nThe standout detail is that wireless flexibility for document storage location. Balancing that out, highest price in this guide.",
     "specs": [
       "Wireless + USB desktop scanner",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51Tb3323xjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG",
     "description": "This is the pick in this guide with the most complete documented case for 'powerful': a stated up to 3500 RPM from a pure copper motor, plus a stated 38 degree Celsius reduction within minutes, both published together rather than one substituting for the other. A flat contact surface is also stated to support liquid metal-cooled laptops, a specific engineering detail beyond generic marketing.\n\nRPM and temperature-drop figures both documented together. On price, it's actually priced above IETS GT500 Powerful Turbo-Fan, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No stated DB figure to compare noise directly.",
     "specs": [
       "Documented up to 3500 RPM, pure copper motor",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS",
     "description": "This is the same pad topping our high-RPM guide, included here because its 5000 RPM turbofan is the strongest raw airflow spec in this comparison pool, paired with a combined sealed foam design that turns raw fan speed into directed pressure rather than diffuse airflow. The bottom air intake specifically targets rear-exhaust laptop heat backflow.\n\nOn the other side, Highest price point here.",
     "specs": [
       "Turbofan up to 5000 RPM, 0-5000 variable",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "This pad's 'powerful' case rests almost entirely on a stated 44 degree Celsius reduction across CPU and GPU in 90 seconds, the largest documented temperature-drop figure in this guide, without publishing a specific RPM number. A 36W external power adapter, notably higher wattage than most USB-only pads, is at least indirect evidence of real fan power behind that claim.\n\nOn the other side, Premium price without a full spec sheet.",
     "specs": [
       "Stated 44°C reduction (CPU+GPU) in 90 seconds",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mZs4mzS3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X",
     "description": "This variant shares the same stated 44 degree Celsius reduction in 90 seconds as its sibling above, again without a published RPM number, but adds a real-time LED display showing actual fan speed as it runs. That display doesn't translate to a spec you can compare against other pads, but it does let you see the fan responding to your own adjustments in real time.\n\nThe real tradeoff against that pick: No published RPM figure.\n\nOn the other side, Premium price without a full spec sheet.",
     "specs": [
       "Stated 44°C reduction (CPU+GPU) in 90 seconds",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "Razer documents a 3000 RPM 140mm brushless fan working inside an airtight pressure chamber, meaning its 'powerful' case rests on converting a moderate RPM figure into stronger effective airflow through sealing engineering, rather than chasing the highest raw speed number. Adaptive smart cooling adjusts fan speed automatically based on system temperature.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "Documented 3000 RPM, 140mm brushless fan",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD",
     "description": "The lower-RPM GT500 sibling documents 4200 RPM with the same sealed foam and bottom intake design as our number-two pick, at a lower price and a lower noise ceiling of up to 55dB. Like its sibling, it does not publish a temperature-drop percentage, relying on RPM and airflow-direction engineering as its power argument.\n\nOn the other side, No RGB or hub extras.",
     "specs": [
       "Turbofan up to 4200 RPM, 0-4200 variable",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41j-FtJD3ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMP5LX5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMP5LX5G",
     "description": "This pad's power claim is fundamentally different from every other pick here: it uses thermoelectric Peltier cooling through a semiconductor panel rather than fan speed alone, with a stated 20W of cooling power available when paired with a compatible 20W adapter. Four spring dampers keep the cooling panel in snug contact with the laptop's base for better heat transfer.\n\nThe real tradeoff against that pick: Requires a separate compatible 20W adapter for maximum power, sold separately.\n\nOn the other side, Not directly comparable to fan-RPM-based 'powerful' claims.",
     "specs": [
       "Thermoelectric Peltier semiconductor cooling",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41xCxkMFWpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7VQCCG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7VQCCG9",
     "description": "We're including this pad's 13-fan count honestly, but its listing publishes neither an RPM figure nor a temperature-drop percentage, relying on fan count alone to imply power. Thirteen small and large fans working together can move meaningful air, but without a speed or airflow spec, that claim is harder to verify against the documented picks ranked above.\n\nOn the other side, Runs entirely off laptop USB power.",
     "specs": [
       "13 fans (3 large, 10 small), RPM not published",

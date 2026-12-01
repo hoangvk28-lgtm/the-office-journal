@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "20,657 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31+UCQHBazL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Y1Q2KSZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Y1Q2KSZ",
     "description": "0, purpose-marketed for console game libraries but equally usable for general media storage.\n\nGenuine 2TB capacity at a reasonable price. On price, it comes in below Samsung T7 Shield Portable SSD 2TB, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Best for capacity-first buyers, not speed-first.",
     "specs": [
       "2TB capacity",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLHR4JC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLHR4JC",
     "description": "On the other side, Usable space will read below the advertised 2TB.",
     "specs": [
       "2TB capacity",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "382 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21F-0rmbcOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86",
     "description": "Corsair's EX400U 2TB pairs USB4 connectivity with Thunderbolt 4 compatibility, rated up to 4000MB/s read, a genuine speed tier above the USB 3.2 Gen 2 competition.\n\nSitting just under Samsung T7 Shield Portable SSD 2TB, it costs more than Samsung T7 Shield Portable SSD 2TB. Here's the honest tradeoff: Needs a USB4 or Thunderbolt host port to matter. And here's what it gets you instead: Genuine high-speed USB4 bridge for a large capacity drive. That's the real difference between the two picks, not just a ranking number.\n\nWorth knowing before you decide: MagSafe compatibility adds real convenience for iPhone use. On the other side, Premium price versus USB 3.2 Gen 2 drives. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "2TB capacity",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "SanDisk's Extreme 2TB (older model) delivers up to 1050MB/s with IP65 water and dust resistance, a well-rounded balance of capacity, durability, and price.\n\nThe real tradeoff against that pick: 1050MB/s ceiling trails the USB4 option here.\n\nOn the other side, Sustained speed can dip after cache exhaustion.",
     "specs": [
       "2TB capacity",

@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Oak2z5XFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2MR53D6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2MR53D6",
     "description": "213) with 512MB storage, the newest firmware version and largest storage in this comparison for installing OpenWrt plugins. Its touchscreen interface lets you scan QR codes for quick Wi-Fi sharing, monitor speed in real time, and toggle VPN on and off directly on the display, a unique hardware feature among OpenWrt travel routers.\n\n02, though it delivers a lower stated WireGuard VPN speed ceiling.\n\nBest for buyers who want the newest OpenWrt firmware version alongside a useful touchscreen interface for on-the-go network management.",
     "specs": [
       "OpenWrt 23.05, 512MB storage",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21PMphkIQTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF1J99S4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF1J99S4",
     "description": "This router's listing specifically states a maximum WireGuard VPN speed of 1100 Mbps and OpenVPN-DCO speed of 1000 Mbps, dramatically higher than the Slate 7's stated ceiling, a different tier of VPN performance for an OpenWrt travel router. 5G Ethernet ports and support for up to 120 simultaneous devices match the Slate 7's core capability.\n\n05, but its dramatically higher VPN throughput and lower price make it the better choice if raw VPN speed matters more than firmware recency or the touchscreen feature.\n\nBest for buyers who want the highest VPN throughput in this comparison and don't need the touchscreen interface.",
     "specs": [
       "OpenWrt 21.02, 512MB storage",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cQhCMxTqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPSGJN7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPSGJN7T",
     "description": "5G WAN port for fast wired hotel connections. Its Wi-Fi 6 radio and VPN client/server dual capability match the core feature set of the pricier Wi-Fi 7 picks above at a meaningfully lower price.\n\nCompared to the two Wi-Fi 7 picks above, this one trades the newer wireless standard for a lower price while keeping full OpenWrt customization and VPN capability intact.\n\nBest for buyers who want full OpenWrt customization and VPN capability without paying for Wi-Fi 7 speed.",
     "specs": [
       "OpenWrt 21.02, 5,000+ plug-ins",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21lO76dEODL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0777L5YN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0777L5YN6",
     "description": "This router's listing specifically states a 39-gram weight while still running OpenWrt with USB disk extensibility and 128MB RAM plus 16MB NOR Flash, proving OpenWrt customization doesn't require a larger, pricier device. Its OpenVPN and WireGuard client and server support matches the core VPN capability of the much pricier picks above.\n\nCompared to the three pricier picks above, this one trades Wi-Fi speed and available storage for genuine pocket-sized portability at roughly a quarter of the Beryl 7's price.\n\nBest for buyers who want OpenWrt customization in the smallest, lightest, and cheapest package in this comparison.",
     "specs": [
       "OpenWrt, 128MB RAM, 16MB Flash",

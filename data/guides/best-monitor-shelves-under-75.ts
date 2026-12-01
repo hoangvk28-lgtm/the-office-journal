@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FlB5HhimL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TLP6FP6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TLP6FP6",
     "description": "This is the highest weight capacity pick in this entire budget-tier series at 200 lbs, fitted with 6 strong steel legs specifically engineered to handle the heaviest desk setups, whether you're using it for dual monitors, a TV, or a printer station.\n\nIts hand-made and hand-polished solid Acacia hardwood top means each piece has unique grain, burls, and natural patterns, a real one-of-a-kind quality no mass-produced bamboo or metal stand can match, and height-adjustable matte black steel legs fine-tune the height up to half an inch to adapt to uneven surfaces.\n\nBest for buyers who want the highest weight capacity in this comparison paired with one-of-a-kind hardwood craftsmanship.",
     "specs": [
       "42\" x 10.5\" hand-polished solid Acacia hardwood top",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515cv-7mjzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HKN2ZRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HKN2ZRT",
     "description": "This is the only pick in this comparison with a patented modular design, letting you reconfigure it as a single unit or separate it into 2 or 3 individual desk shelves, specifically useful for L-desks, corner desks, or gamers running multiple monitors in unconventional arrangements.\n\nIts FSC-certified wood components (excluding screws) match the sustainable material standard of the ROCDEER bamboo pick covered in our under $50 guide, and it's tested to hold 130 lbs without deformation, with slots for phones, pens, and office supplies built directly into the design.\n\nBest for buyers with an L-desk, corner desk, or multi-monitor setup who want a reconfigurable modular stand.",
     "specs": [
       "Accommodates 2-3 monitors, modular 1/2/3-shelf configuration",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GjUxbvjwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VN5T7K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VN5T7K",
     "description": "For buyers exploring this $75-ceiling comparison who want meaningful savings, this ROCDEER bamboo pick still delivers a genuine 100 lb weight capacity with FSC-Certified sustainable construction and a dedicated T-shaped cable routing slot, at roughly $10-20 less than the pricier hardwood and modular picks above.\n\nIts mortise-and-tenon joinery and rounded corners reflect the same precision craftsmanship covered in our under $50 guide, positioned here as the accessible entry point into this comparison's higher-quality construction standards.\n\nBest for buyers who want genuine FSC-certified craftsmanship and a 100 lb weight capacity while saving versus the pricier picks in this comparison.",
     "specs": [
       "Up to 100 lb weight capacity, fits 24-32\" monitors",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pTJauWRYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2RYGFDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2RYGFDK",
     "description": "Rounding out this comparison at the lowest price, this HOOBRO pick's 39 inch wide platform still accommodates two monitors up to 27 inches each, a straightforward dual-monitor solution for buyers who don't need the hardwood craftsmanship or modular reconfiguration of the pricier picks above.\n\nIts particleboard-and-metal-leg construction with non-slip base pads provides reliable daily durability, and open underneath storage keeps a keyboard and mouse organized, covering the core dual-monitor use case at nearly half the price of the Nordik pick.\n\nBest for buyers who want straightforward dual-monitor support without paying for hardwood or modular features.",
     "specs": [
       "39\" wide platform, fits two 27\" monitors",

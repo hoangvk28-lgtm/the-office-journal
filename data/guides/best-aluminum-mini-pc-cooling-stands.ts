@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "19",
     "imageUrl": "https://m.media-amazon.com/images/I/41rvTsVvGiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJLK2894?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJLK2894",
     "description": "This listing specifies aerospace-grade aluminum construction with precision CNC machining, and explicitly names Mac mini and Mini PCs as compatible devices rather than a generic aluminum-look product. It combines the material with an active 120mm fan and a speed control switch for adjustable airflow.\n\nVerified aluminum construction, not just an aluminum-look finish. On price, it comes in below Aluminum Mini PC Cooler Stand with 120mm Fan, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Lightweight at 1 lb, benefits from a non-slip mat.",
     "specs": [
       "Aerospace-grade aluminum, CNC machined",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "3.7",
     "reviews": "43",
     "imageUrl": "https://m.media-amazon.com/images/I/31s+w6dIYpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1NFXV1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1NFXV1H",
     "description": "This stand describes its build as aerospace-grade aluminum alloy with anodized, precision CNC-machined edges, offering both passive cooling through the aluminum body alone and active cooling via a switchable 120mm fan. The dual-mode design means the aluminum material does real thermal work even with the fan switched off.\n\nOn the other side, No independently verified temperature test.",
     "specs": [
       "Aerospace-grade aluminum alloy, CNC machined",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31-TbKGv7LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4ZGPJJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4ZGPJJK",
     "description": "6 DBA noise, more precise figures than most competitors publish. It explicitly lists Mac mini, Mac Studio, and Mini PCs as compatible devices.\n\nOn the other side, Hard to differentiate from similar-spec competitors without independent reviews.",
     "specs": [
       "CNC anodized aluminum frame",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "42",
     "imageUrl": "https://m.media-amazon.com/images/I/31jzso+fIGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9L5D9R2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9L5D9R2",
     "description": "This stand's listing specifies aircraft-grade aluminum brackets, purpose-machined to the Mac Studio and Mac mini chassis shapes, with no fan at all. Aluminum matters most here specifically because there's no active airflow to compensate for a poor material choice.\n\nThe real tradeoff against that pick: No active airflow, smaller gains than a fan-equipped stand.\n\nOn the other side, No documented sustained-load temperature test.",
     "specs": [
       "Aircraft-grade aluminum brackets",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31-xO65uCCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Z2NZZBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Z2NZZBS",
     "description": "This listing specifies premium aluminum with accurate CNC processing, machined to mount directly to an Intel NUC's own VESA holes. It's compatible with 6th, 7th, 8th, 10th, and 11th generation thin-edition NUC kits specifically, and explicitly does not fit 5th generation or earlier, nor other manufacturers' Mini PCs.\n\nOn the other side, No active airflow for sustained heavy workloads. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Premium CNC aluminum",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515DZxRlZuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPG5FN58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPG5FN58",
     "description": "Dunzoom Business Card Holder for Desk is our overall pick in this lineup.\n\nAgainst HIIMIEI Acrylic Business Card Holder Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Intuitive structure",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413kLBctfaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C68KCVHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C68KCVHM",
     "description": "HIIMIEI Acrylic Business Card Holder Desk is a strong alternative worth comparing directly against the top pick., so that your business cards become organized. 5 * 2 inch standard size.\n\nAgainst Dunzoom Business Card Holder for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Seal the deal",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418VE498dqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMX9G7QH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMX9G7QH",
     "description": "HSYMQ Clear Plastic Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. Up to 640 business cards per card holder, great for desktop organizer. Widely used in homes, offices, retail stores, travel agencies, trade show booths, conference rooms, hotels, reception centers and more.\n\n37 Inches 1 piece set is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Widely used in homes",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31id6Px2LEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMXCTZWJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMXCTZWJ",
     "description": "HSYMQ 1 Piece Desktop Clear Bussiness Card Holder is the best-value option in this roundup, priced lowest without a real capability gap. Each business card holder holds up to 320 business cards, making it the well suited desktop business card organizer. Made of sturdy acrylic plastic, lightweight, design small and cute with no sharp corners, making it suitable as a gift for women.\n\nWeighing this against Dunzoom Business Card Holder for Desk, 1 Pack of business card holders ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Each business card holder holds up to 320 business cards",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZF2w9QbeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLRLY2N5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLRLY2N5",
     "description": "Acrylic Business Card Holder for Desk 9 Slot 3 Tier Multiple Card Display is a strong alternative worth comparing directly against the top pick. 5 x 9 cm, each pocket measures approximately.\n\nAgainst Dunzoom Business Card Holder for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "What you can get",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dev20+UoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCNDYS6C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCNDYS6C",
     "description": "Acacia Wood Business Card Holder 4 Tier Multiple Business Card Display Stands is a strong alternative worth comparing directly against the top pick. You don’t have to stress about your business cards running out fast anymore.\n\nDunzoom Business Card Holder for Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "well suited size",

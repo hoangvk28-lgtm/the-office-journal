@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41liRGFZksL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFZM5V3J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFZM5V3J",
     "description": "14pcs Sublimation id Badge Holder Blanks Bulk Heat Transfer Print Waterproof is the top pick in this comparison. You will got 14 pcs sublimation id badge holder in the packages, enjoy customization of your sublimation project. The badge holders is made of PU leather, protective film on PU leather sublimation badge holder prevents bending, scratches, or loss, high quality patterns, used for school ids or hospital badges.\n\n30 Pack Sublimation Blanks Bulk Pu Leather ID Badge Holder Heat Transfer Print is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Sublimation id badge holder blanks bulk",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GvgSg26xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRXD8YC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRXD8YC1",
     "description": "30 Pack Sublimation Blanks Bulk Pu Leather ID Badge Holder Heat Transfer Print is a strong alternative worth comparing directly against the top pick. You will receive 30pcs sublimation blanks id badge holder,. This work badge holder is versatile and suitable for various purposes.\n\n14pcs Sublimation id Badge Holder Blanks Bulk Heat Transfer Print Waterproof is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "You will receive 30pcs sublimation blanks id badge holder",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EaU8kKlvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZW2DRK4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZW2DRK4",
     "description": "30pcs Sublimation ID Badge Holder Blanks is a strong alternative worth comparing directly against the top pick. This package includes 14 sublimation id badge holders, allowing you to sublimate any information. The sublimation id badge holder blanks is made of durable and soft PU leather.\n\n14pcs Sublimation id Badge Holder Blanks Bulk Heat Transfer Print Waterproof is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Sublimation blank id holder bulk pack",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YEIqZUjrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFZN5B5C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFZN5B5C",
     "description": "4pcs Sublimation id Badge Holder Blanks Bulk Heat Transfer Print Waterproof is the most affordable pick here that still clears the capability floor for this category. You will got 4 pcs sublimation id badge holder in the packages, enjoy customization of your sublimation project. It is recommended that you use a temperature of 180°c/356°f and transfer for about 60 seconds for better sublimation results.\n\n14pcs Sublimation id Badge Holder Blanks Bulk Heat Transfer Print Waterproof is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Sublimation id badge holder blanks bulk",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GALroVuWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT8XT2JT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT8XT2JT",
     "description": "30 Pack Sublimation Blanks PU Leather ID Badge Holder Heat Transfer Print is a strong alternative worth comparing directly against the top pick. You will receive 30pcs sublimation blanks horizontal id badge holder,. This work badge holder is versatile and suitable for various purposes.\n\nSet next to 14pcs Sublimation id Badge Holder Blanks Bulk Heat Transfer Print Waterproof, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "You will receive 30pcs sublimation blanks horizontal id badge holder",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sNFn+PLGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSS2C3TP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSS2C3TP",
     "description": "14pcs Sublimation ID Badge Holder Blanks is a strong alternative worth comparing directly against the top pick. This package includes 14 sublimation id badge holders, allowing you to sublimate any information. The sublimation id badge holder blanks is made of durable and soft PU leather.\n\nSet next to 14pcs Sublimation id Badge Holder Blanks Bulk Heat Transfer Print Waterproof, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Sublimation blank id holder bulk pack",

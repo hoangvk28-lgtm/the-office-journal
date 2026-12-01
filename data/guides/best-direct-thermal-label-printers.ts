@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HTgOMLXtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082183BM6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082183BM6",
     "description": "9527 Product Fanfold 4 x 6 Direct Thermal Labels White Perforated Shipping is the top pick in this comparison. 500 Labels per stack, 1 stack. 4 Inch x 6 inch (100mm x 152mm), with perforated line.\n\nMUNBYN Bluetooth Thermal Label Printer lands in a similar spot overall, but the deciding factor between the two is strong adhesive to corrugated boxes and envelope.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "500 Labels per stack, 1 stack",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419715Lq0uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB",
     "description": "MUNBYN Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Designed as a thermal printer, it lasts up to 970,000 labels, six times more than ordinary devices. 8% of label misalignment and delivers precision for flawless packaging and shipping labels.\n\n9527 Product Fanfold 4 x 6 Direct Thermal Labels White Perforated Shipping is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Versatile label sizes for more uses",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+ONy0DNTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5",
     "description": "Rollo USB Shipping Label Printer is the priciest pick in this lineup. Our complimentary shipping app provides a streamlined and cost saving way to mail packages; connect any ecommerce platform and gain access to exclusive shipping rates without needing another shipping platform.\n\nAgainst 9527 Product Fanfold 4 x 6 Direct Thermal Labels White Perforated Shipping, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Rollo printer",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Cju05pCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9Q1YRM4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9Q1YRM4",
     "description": "Phomemo Bluetooth Shipping Label Printer, 241BT Label Printer & 20Pcs Labels is a strong alternative worth comparing directly against the top pick. Phomemo bluetooth shipping label printer supports wireless printing through bluetooth connection. For PC, windows, mac os, chrome os, and linux systems.\n\n9527 Product Fanfold 4 x 6 Direct Thermal Labels White Perforated Shipping lands in a similar spot overall, but the deciding factor between the two is phone and tablet start print - step 1: download the app 'labelife'.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print wirelessly",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31z71o0R+AS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B072N3S7LV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B072N3S7LV",
     "description": "Arkscan 2054A Shipping Label Printer for Windows Mac Chromebook Android is a strong alternative worth comparing directly against the top pick. A multi-functional printer to print shipping label, product label, barcode label, labels for other purpose.\n\nSet next to 9527 Product Fanfold 4 x 6 Direct Thermal Labels White Perforated Shipping, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print shipping labels for amz seller merchant fulfillment",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516JTpeV2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7",
     "description": "Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business is a strong alternative worth comparing directly against the top pick. The nulltonex shipping label printer uses direct thermal technology, eliminating the need for ink or toner and reducing maintenance and replacement costs. Connect seamlessly to your phone, laptop or PC via bluetooth or USB.\n\n9527 Product Fanfold 4 x 6 Direct Thermal Labels White Perforated Shipping is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High‐quality, energy‐efficient thermal printing",

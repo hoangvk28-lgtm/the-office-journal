@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "This is the pad in this guide with the clearest sustained-load evidence, a stated 44 degree Celsius CPU and GPU temperature reduction within 90 seconds during 4K rendering and AAA gaming workloads. 5 inch turbo fan paired with sealed foam and a removable dust filter is purpose-built for the kind of heat gaming laptops actually produce, not casual browsing.\n\nDocumented sustained-load figure specific to gaming and rendering. On price, it comes in below Razer Laptop Cooling Pad Adaptive Smart, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Needs its own power adapter and cable.",
     "specs": [
       "5.5\" turbo fan with sealed foam",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "Rather than a fixed fan speed, this pad automatically adjusts based on measured system temperature, which directly answers the noise-versus-cooling tradeoff gaming laptop owners face during long sessions. A 140mm brushless fan rated up to 3000 RPM sits inside an airtight pressure chamber formed by foam seals, and three magnetic frames adapt the footprint from a 14 inch laptop up to an 18 inch gaming rig.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "Auto fan-speed adjustment by temperature",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41famjBML2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449",
     "description": "Nine fans positioned across both the top and bottom of the case aim to address the fact that large gaming laptops often exhaust heat from more than one location, unlike a single center-vented ultrabook. An LCD display shows the current fan speed directly, giving you a way to check the setting at a glance instead of guessing from a switch position.\n\nOn the other side, 2 USB ports only, less hub capacity than some competitors.",
     "specs": [
       "9 fans, top and bottom vent coverage",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Jqy02xExL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN",
     "description": "Nine fans with stepless speed control up to 2600 RPM aim for 360 degree surrounding airflow, and the listing states a noise level under 40dB, a specific figure worth comparing against competitors that only claim to be quiet. LED brightness syncs to fan speed, giving a visual cue for current output without checking a display.\n\n6 inch range excludes larger 17-18 inch gaming laptops.\n\nOn the other side, Stepless control has no marked speed presets to return to.",
     "specs": [
       "9 fans, stepless speed to 2600 RPM",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51cdB-ugjML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2",
     "description": "Six fans can run together or as three separate zones, with two switches controlling speed from off to maximum independently, giving some of the multi-zone control that pricier gaming-specific pads offer at a fraction of the price. A large metal mesh surface with diamond-shaped grooves is designed to accelerate heat dissipation rather than simply provide a flat platform.\n\nOn the other side, 6 smaller fans versus one large turbo fan is a different, less concentrated airflow approach.",
     "specs": [
       "6 fans, independent zone control",
@@ -360,7 +360,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "76 inch corner fans, run in staged 1, 4, or 5-fan modes, letting you scale airflow to match a lighter gaming session instead of running everything at maximum by default.\n\nOn the other side, Broad size range means fan position won't align perfectly with every gaming laptop chassis.",
     "specs": [
       "5 fans, staged 1/4/5-fan control",

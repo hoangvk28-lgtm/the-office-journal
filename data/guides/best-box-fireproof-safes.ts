@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "This is UL classified for 1/2 hour at 1550°F, not just a marketing claim, with a separate ETL water-verification for digital media like CDs and USB drives. A lifetime after-fire replacement guarantee backs the fire rating directly.\n\n197 cu ft usable interior it suits documents and small valuables, not bulk storage.",
     "specs": [
       "UL 1/2hr at 1550°F, ETL digital media verified",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WUsrhDxML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM",
     "description": "A flush-mounted lid design distinguishes this from SentrySafe's other small chests, sealing tighter against both fire and water intrusion. It's classified to protect documents, valuables, and digital media like CDs, DVDs, hard drives, and memory sticks together.\n\nThe privacy key lock and carrying handle keep this in the same portable-chest category as SentrySafe's other small units, and the dark gray finish is a genuine color alternative to the brand's more common black.",
     "specs": [
       "0.28 cu ft, flush-mounted lid design",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bga8Z6v2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004FORBWW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004FORBWW",
     "description": "Built from strong ABS plastic rather than steel, this Honeywell chest is rated for 30 minutes at 1550°F and separately verified for 24-hour waterproofing to a full meter underwater, a deep submersion claim for a box this size.\n\n15 cu ft interior it's sized specifically for folded letter documents, not flat files, and the carry handle makes it easy to grab in an emergency evacuation.",
     "specs": [
       "0.15 cu ft, fits folded letter documents",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31tKYJCZ7GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004FORBX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004FORBX6",
     "description": "This Honeywell chest documents a 30-minute UL rating at 1550°F alongside a long 100-hour waterproof seal verified to 39 inches submersion, longer duration than many comparable chests claim.\n\n24 cu ft capacity keep it in the portable-chest category for home, office, or dorm use.",
     "specs": [
       "0.24 cu ft, fits flat letter/A4 documents",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51j5rL5OMhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000MPRHBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000MPRHBS",
     "description": "A straightforward fire-only chest (no waterproof claim) rated for 30 minutes at 1550°F, sized specifically for money, small electronic media, and other compact items rather than full document storage.\n\nThe clamping-style latch with key lock (2 keys included) is a simple, battery-free closure, and the carrying handle keeps this portable despite its steel construction.",
     "specs": [
       "0.17 cu ft, fire-only (no waterproof claim)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QUJenr3kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000MPMEZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000MPMEZ2",
     "description": "17 cu ft capacity, independently verified to protect electronic media specifically.\n\nSame clamping-style key lock with 2 included keys, making the choice between this and the fire-only 2011F mainly about whether water exposure is a real concern for the storage location.",
     "specs": [
       "0.17 cu ft, fire and waterproof",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XYDJO3SZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CDFMX5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CDFMX5X",
     "description": "The manufacturer is upfront that the lid has a slight gap for ease of opening, without compromising fire function.\n\n1\" interior, sized for folded letter documents, passports, cash, and jewelry, with a scratch-resistant powder-coated steel finish for daily durability.",
     "specs": [
       "12.6\"x8.3\"x3.58\" exterior, double cold-rolled steel",

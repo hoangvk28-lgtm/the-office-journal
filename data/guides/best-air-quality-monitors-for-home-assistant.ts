@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ioNdi11xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YY7BH2W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YY7BH2W",
     "description": "Aranet4 Indoor Air Quality Monitor is the strongest all-around choice here. Aranet4 co2 meter measures co2 levels, temperature, relative humidity, and atmospheric pressure in real-time, empowering you to make informed decisions for healthy ventilation. The power-efficient e-ink display guarantees an extended battery life of up to 4 years for this wireless air quality monitor, ensuring worry-free monitoring without the hassle of cables and cords.\n\n16-in-1 Indoor Air Quality Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Breathe easily",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xFHYFhxLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HCGXTZ6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HCGXTZ6J",
     "description": "16-in-1 Indoor Air Quality Monitor is a strong alternative worth comparing directly against the top pick. 5, pm10, co2, tvoc, hcho, temperature and humidity, covering 7 core ambient indicators. One button controls power on/off and °c/°f unit switching; double tap to turn off the built-in audio prompt.\n\nAranet4 Indoor Air Quality Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "16-In-1 comprehensive air quality tracking",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418a2yGb-LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2WDPB29?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2WDPB29",
     "description": "SONOFF AirGuard CO2 SAWF-08P is a strong alternative worth comparing directly against the top pick. As an air quality meter that supports the matter ecosystem, it can seamlessly integrate with various smart home platforms (including apple home, amazon alexa, google home, smartthings, and home assistant). With a built-in ndir sensor, this co2 meter delivers ±(50ppm + 5%) accuracy across a range of 400-5000ppm.\n\nSide by side with Aranet4 Indoor Air Quality Monitor, the real difference worth noting is co2, temperature, and humidity, all displayed together on one screen.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Matter compatibility",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qfZxwlglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3",
     "description": "Amazon Smart Air Quality Monitor is a strong alternative worth comparing directly against the top pick. An alexa air quality monitor that makes it easy to understand what’s in your indoor air. 5), volatile organic compounds (vocs), carbon monoxide (co), humidity, and temperature.\n\nAgainst Aranet4 Indoor Air Quality Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Alexa air quality monitor that makes it easy to understand what’s in your indoor air",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ql7tW8kaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2W4FVQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2W4FVQF",
     "description": "5 is a strong alternative worth comparing directly against the top pick. 5 accuracy is maintained at ±10μg/m3 (0-100μg/m3) and ±10% (100-500μg/m3), while temperature and humidity accuracies are ±1°f and ±3%RH, respectively.\n\nHeld up against Aranet4 Indoor Air Quality Monitor, both cover the basics equally well, what actually separates them is via a sound prompt, a multi-color LED indicator, and app notifications.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Matter compatibility",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5z53eYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF",
     "description": "Air Quality Monitor Indoor is the most affordable pick here that still clears the capability floor for this category. This co2 detector features a high-definition color screen that displays data in real time, ensuring clear readings. This compact and portable indoor air quality monitor can measure air quality in bedrooms, living rooms, kitchens, offices, cars, schools, hotels, basements, restaurants, campsites, and other environments.\n\nAranet4 Indoor Air Quality Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Professional 10-in-1 air quality monitor",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xzPQ9da8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZV1XG6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZV1XG6Y",
     "description": "5 H5106 is a strong alternative worth comparing directly against the top pick.\n\nWeighing this against Aranet4 Indoor Air Quality Monitor, set your target air quality and link with your other goveehome smart appliances ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "High accuracy & fast refresh data",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315uXxx+-iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08WXT6166?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08WXT6166",
     "description": "Frient Air Quality Sensor is a strong alternative worth comparing directly against the top pick. Track indoor air quality in real time with intelligent voc (volatile organic compound) monitoring designed to help you identify poor ventilation, pollutants, and unhealthy indoor conditions. & Humidity get a complete picture of your indoor environment with accurate readings for air quality, temperature, and humidity in a single compact zigbee sensor.\n\nAgainst Aranet4 Indoor Air Quality Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Track indoor air quality in real time with intelligent",

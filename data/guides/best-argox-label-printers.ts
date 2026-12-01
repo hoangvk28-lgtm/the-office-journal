@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FPQdXAaJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6CW6118?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6CW6118",
     "description": "ARGOX OS-214plus Pro 4x6 Thermal Transfer Shipping Label Printer is the top pick in this comparison. 33 inches wide for varied business labeling needs. Add names, logos and personalized messages to tested compatible satin ribbons and fabric media for florists, gift shops, boutiques, weddings and branded packaging.\n\nAgainst ARGOX P4-350 Pro 4-Inch 300 dpi Ethernet Thermal Transfer Barcode Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Broad media support",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412faP8LbiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTV2PSBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTV2PSBG",
     "description": "ARGOX P4-350 Pro 4-Inch 300 dpi Ethernet Thermal Transfer Barcode Printer is the premium option here, positioned above the rest on price. 300 Dpi precision: produces sharp barcodes, qr codes, small text and detailed graphics at up to 4 ips; ideal for inventory, laboratory and healthcare labels where readable detail matters. Supports thermal transfer and direct thermal printing; long ribbon capacity helps reduce ribbon changes during batch labeling and higher-volume workflows.\n\nSet next to ARGOX OS-214plus Pro 4x6 Thermal Transfer Shipping Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "300 Dpi precision: produces sharp barcodes",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ra0jiuygL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FL815Q72?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FL815Q72",
     "description": "ARGOX CP-2140EX Pro 4-Inch Ethernet Thermal Transfer Barcode Label Printer is a strong alternative worth comparing directly against the top pick. Print barcodes, qr codes, text and graphics at up to 6 ips. Run longer between ribbon changes using wax, wax/resin or resin ribbons.\n\nARGOX OS-214plus Pro 4x6 Thermal Transfer Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print barcodes, qr codes, text and graphics at up to 6 ips",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nARGOX OS-214plus Pro 4x6 Thermal Transfer Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+ONy0DNTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5",
     "description": "Rollo USB Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Our complimentary shipping app provides a streamlined and cost saving way to mail packages; connect any ecommerce platform and gain access to exclusive shipping rates without needing another shipping platform.\n\nSet next to ARGOX OS-214plus Pro 4x6 Thermal Transfer Shipping Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Rollo printer",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sQ6wwwQrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GNVLW8B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GNVLW8B",
     "description": "Arkscan 2054K-WF Shipping Label Printer USB & WiFi Connection is a strong alternative worth comparing directly against the top pick. A multi-functional printer to print shipping label, product label, barcode label, labels for other purpose.\n\nSet next to ARGOX OS-214plus Pro 4x6 Thermal Transfer Shipping Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print shipping labels for amz seller merchant fulfillment",

@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TUctnmalL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G21Y41PV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G21Y41PV",
     "description": "GPX 720p Vertical Projector w/ Bluetooth Transmitter is the top pick in this comparison. Up to 140-inch viewable screen size for room-wide viewing. 120 ANSI lumens provides visibility in both dark rooms and rooms with ambient light.\n\nAurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth covers similar ground, though 1280 x 720 native resolution provides a clear picture is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Up to 140-inch viewable screen size",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uZzRRz-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB",
     "description": "Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. A roku account and internet connection are required for activation (creating an account is free). A simple and fast home screen: enjoy a simple projector interface with intuitive navigation, quick search, and personalized recommendations.\n\nWeighing this against GPX 720p Vertical Projector w/ Bluetooth Transmitter, 1080p full HD resolution: enjoy your favorite movies and tv shows in stunning high-definition picture quality for enhanced clarity and detail ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Roku account and internet connection are required",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6",
     "description": "YGSKK Mini Projector with Wifi and Bluetooth is a strong alternative worth comparing directly against the top pick. This is a projector for iphone. Ygskk projector for bedroom is equipped with three interfaces: HDMI, USB and audio (with an HDMI cable included).\n\nWeighing this against GPX 720p Vertical Projector w/ Bluetooth Transmitter, this is a model featuring electric focusing function portable projector, its operation is more convenient than other manual focusing functions on the market ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Projector with wi-fi and bluetooth is equipped",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PFkjGmn0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G21BTXHR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G21BTXHR",
     "description": "GPX The Max 1080p Projector with Bluetooth Transmitter is the priciest pick in this lineup. 1920 x 1080 native resolution provides an ultra clear picture. 41\" tft lcd display technology with LED lamp.\n\nGPX 720p Vertical Projector w/ Bluetooth Transmitter covers similar ground, though 280 ANSI lumens provides visibility in both dark rooms and rooms with ambient light is what tips the choice one way or the other.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "1920 x 1080 native resolution provides",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XITkJM-BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ",
     "description": "4 is the most affordable pick here that still clears the capability floor for this category. 2ft distance for a 80\" screen. Enhanced clarity and brightness: with 200 ANSI and an 2000:1 contrast ratio, this projector provides sufficient brightness for casual movie watching, kids' shows, or gaming.\n\nHeld up against GPX 720p Vertical Projector w/ Bluetooth Transmitter, both cover the basics equally well, what actually separates them is this mini proyector offers flexibility with ceiling mounting, table placement, tripod installation, or 180-degree rotation.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "For the best viewing experience, we recommend",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51I8uy-U8bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFTSPTG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFTSPTG",
     "description": "White Smart Mini Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. 69 inches) and easily fits into a handbag. One touch is right, own your view - the smart projector with ai autofocus, 3 seconds to capture the best focus, clear picture without waiting, free placement without entanglement.\n\n2 high-speed bluetooth, the xuanpad projector with bluetooth and WiFi delivers zero-lag, high-fidelity audio sync ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Exciting moments begin - the xuanpad mini",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zerm8YmJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMF271S5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMF271S5",
     "description": "81\" Smart Mini Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. \" instantly access a global library with pre-installed youtube/prime video, offering 1000,000+ titles at your fingertips. The smart projector 4K combines automatic fast focus and 6d all-around keystone correction technology, from power on to enjoyment, auto fcous projector only takes 5 seconds.\n\nThe gap between this and GPX 720p Vertical Projector w/ Bluetooth Transmitter isn't in the essentials, it shows up in projector delivers an extraordinary visual feast with native 1080p resolution.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Compatibe with netflix, no extra devices needed",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hrM08agnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGH9DJ9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGH9DJ9Q",
     "description": "Mini Projector, Portable Projector with Wifi and Bluetooth, Built in Apps is a strong alternative worth comparing directly against the top pick. 4g + 5g ensures fast and stable wireless streaming. Supports 4K video playback via USB drive for smooth viewing.\n\nGPX 720p Vertical Projector w/ Bluetooth Transmitter lands in a similar spot overall, but the deciding factor between the two is activate the dynamic starry sky mode with one-touch control on the remote.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Built-in WiFi & bluetooth projector with apps",

@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21AXnGIKhpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW1KJ6BF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW1KJ6BF",
     "description": "TECKNET Mouse Pad with Durable Anti-fray Stitching is the strongest all-around choice here. Designed with superfine fiber braided material which is super soft. The mouse pad is made of dense slip-resistant rubber material, which firmly grips the desktop and provides stable operation for the mouse.\n\nHeld up against Premium Square Waterproof Mouse Pad, both cover the basics equally well, what actually separates them is the 270 x 210 x 3 mm mouse mat is suitable for all types of mice.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Designed with superfine fiber braided material which is super",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31miqycytBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPYRRTND?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPYRRTND",
     "description": "Premium Square Waterproof Mouse Pad is a low-cost pick that doesn't skip the essentials. 9X9 \"3mm thickened design to accommodate all surfaces,. Carefully printed, bright colors, do not fade, do not wrinkle,.\n\nTECKNET Mouse Pad with Durable Anti-fray Stitching lands in a similar spot overall, but the deciding factor between the two is the surface can be washed with water, rinse with clean water or wipe gently.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Mousepad size",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse is a strong alternative worth comparing directly against the top pick. Made of durable PU leather material, which protects your desk from scratches, stains, spills, heat and scuffs. 7 inch size is large enough to accommodate your laptop, mouse and keyboard.\n\nThe gap between this and TECKNET Mouse Pad with Durable Anti-fray Stitching isn't in the essentials, it shows up in we are dedicated to providing our customers with high quality products and superior service.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Protect your desk",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CG9yMxfEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH6Q6VQ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH6Q6VQ4",
     "description": "TECKNET 4 Pack Mouse Pad with Durable Anti-fray Stitching is a strong alternative worth comparing directly against the top pick. Soft and smooth, allowing your mouse to glide effortlessly, delivering responsive tracking. This mouse mat features a dense, slip-resistant rubber base that grips the desktop firmly and ensures stable mouse operation, plus, it delivers maximum comfort for all-day use.\n\nSet next to TECKNET Mouse Pad with Durable Anti-fray Stitching, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Soft and smooth",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IzMHyYlDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G717LM2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G717LM2Q",
     "description": "Large Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. We areylo gaming mouse pad features a soft and smooth cloth surface that allows the mouse to glide smoothly. Reinforced stitching along the edges prevents fraying and peeling over time.\n\nTECKNET Mouse Pad with Durable Anti-fray Stitching is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Smooth surface and anti-slip base",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aFZJkq3GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK23757F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK23757F",
     "description": "5 Pack Bulk Black Small Mouse Pad is a strong alternative worth comparing directly against the top pick. 5\" x 7\", offering a compact yet practical size that perfectly balances portability and usable space, allowing you to operate easily in any environment. This portable mousepad features a premium non-slip rubber base with a thickness of 1/8 inch, ensuring it stays securely in place during every mouse movement for uninterrupted precision and control.\n\nAgainst TECKNET Mouse Pad with Durable Anti-fray Stitching, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Black mouse pad measures 8.5\" x 7\"",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4196z6GQ81L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMDKC3RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMDKC3RK",
     "description": "TECKNET Gel Mouse Pad with Wrist Rest for Relieve Wrist Pain Comfortably is the priciest pick in this lineup. Tecknet mouse pad features a high-quality gel-filled wrist rest, offering soft and comfortable support that perfectly contours to your wrist, providing just the right amount of cushioning. The \"s\" shaped wrist rest of this mouse pad with wrist support combines ergonomic design and visual appeal seamlessly.\n\nHeld up against TECKNET Mouse Pad with Durable Anti-fray Stitching, both cover the basics equally well, what actually separates them is boost productivity with this PVC mouse pad with wrist support!.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Gel cushion, comfort redefined",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fbr5QGnDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL",
     "description": "KTRIO Large Gaming Mouse Pad Desk Mat for Gamer is a strong alternative worth comparing directly against the top pick. 8 inch extended size for keyboard and mouse: this x-large mouse pad provides ample space for a gaming mouse, full-size mechanical keyboard, and desk accessories, creating a clean and organized setup. Highly durable design with anti-fray stitched edges: reinforced stitching along the edges prevents fraying and peeling over time.\n\nTECKNET Mouse Pad with Durable Anti-fray Stitching lands in a similar spot overall, but the deciding factor between the two is spill-resistant coating causes liquids to bead up for easy cleanup with a damp cloth.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "31.5 X 11.8 inch extended size for keyboard",

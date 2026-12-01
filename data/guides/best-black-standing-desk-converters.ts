@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "On price, it comes in below FITUEYES Height Adjustable Standing Desk 32 Inch Wide Sit to Stand Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, None significant given the proven track record.",
     "specs": [
       "32 inch platform, confirmed black finish"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,412",
     "imageUrl": "https://m.media-amazon.com/images/I/51Z4mzo+NKS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B",
     "description": "Confirmed black at a similar price and platform size to the VIVO top pick, with a solid review base.\n\nOne spot below VIVO 32 inch Desk Converter in this ranking, it costs more than VIVO 32 inch Desk Converter. The compromise here is straightforward: Smaller review base than the VIVO top pick. What you gain in return: Well-reviewed alternative. Whether that trade is worth it depends on which side matters more for your setup.\n\nWorth knowing before you decide: Well-reviewed alternative. On the other side, Smaller review base than the VIVO top pick. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "32 inch platform, confirmed black finish"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41mkQi1Vv9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XVQ9YJN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XVQ9YJN",
     "description": "A confirmed black 42 inch platform sharing VIVO's massive review pool, for buyers who need a larger surface than the standard 32 inch tier.\n\nOn the other side, Requires a larger desk footprint than the 32 inch tier.",
     "specs": [
       "42 inch platform, confirmed black finish"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,923",
     "imageUrl": "https://m.media-amazon.com/images/I/51rQq+TqKyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07613BR1D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07613BR1D",
     "description": "A confirmed black finish with genuine MDF wood construction underneath, the highest rating among TechOrbits' current lineup.",
     "specs": [
       "37 inch platform, confirmed black finish, MDF wood construction"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41M1ekKczDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S",
     "description": "On the other side, Requires power outlet access, price premium.",
     "specs": [
       "36 inch platform, electric push-button lift"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,279",
     "imageUrl": "https://m.media-amazon.com/images/I/411LiqBlrgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTR12D3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTR12D3V",
     "description": "On the other side, Higher price than the fixed-tier black alternatives.",
     "specs": [
       "45 inch platform, retractable keyboard tray"

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hLOYHG5nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JPCSDMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JPCSDMP",
     "description": "Weilisi 10\" Ring Light with Stand 72'' Tall & Phone Holder, 38 Color Modes is the strongest all-around choice here. New RGB dynamic modes and 3 normal colors: selfie ring light has warm light, white light, daylight, red, yellow, green, sky blue, blue, purple, RGB light provide 39 dynamic, breathing and illusory color mode. Our light ring features exclusive stepless speed regulation and dimming.\n\nThe gap between this and 10\" Selfie Ring Light with 73\" Tripod Stand & 1 Phone Holder isn't in the essentials, it shows up in this tripod for the ring light reaches a maximum height of 62\" and an overall height of up to 72\".\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "New RGB dynamic modes and 3 normal colors",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v92SMF0sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXL7RQXK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXL7RQXK",
     "description": "10\" Selfie Ring Light with 73\" Tripod Stand & 1 Phone Holder is a strong alternative worth comparing directly against the top pick. Take your creativity to the next level with ring light's unique music follow mode. Our ring light offers three conventional lighting modes, including warm light (3000k), nature light (4500k), and cool white light (6500k).\n\nWeilisi 10\" Ring Light with Stand 72'' Tall & Phone Holder, 38 Color Modes covers similar ground, though our LED ring lights are equipped with bluetooth camera remote control is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Dynamic audio-visual experience",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XTdSZp+CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1G8RWDZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1G8RWDZ",
     "description": "NEEWER 19\" RGB LED Ring Light with Stand is the priciest pick in this lineup. Rp19c is a 19\" large RGB ring light for makeup, live streaming, zoom calls, video conferencing, and selfies. Cct mode offers a 2500k-10000k color temperature range for all skin tones and a ±50 gm function for precise color adjustment.\n\nAgainst Weilisi 10\" Ring Light with Stand 72'' Tall & Phone Holder, 38 Color Modes, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Versatile 19\" RGB LED ring light",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410NXLPFIWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTXWSP65?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTXWSP65",
     "description": "SENSYNE Ring Light with Stand is a strong alternative worth comparing directly against the top pick. Sensyne selfie ring light features a high sensitivity touch panel design that has a longer life than traditional mechanical buttons. The USB-powered control helps protect your safety while improving the ring light’s brightness.\n\nSet next to Weilisi 10\" Ring Light with Stand 72'' Tall & Phone Holder, 38 Color Modes, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "High brightness & clever touch control",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417vd0+d9hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLFKNRVJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLFKNRVJ",
     "description": "3\"Ring Light with Music Mode is a strong alternative worth comparing directly against the top pick. 5 inches to 75 inches. We provide two 360-degree rotatable smartphone holders that offer more viewing angles.\n\nAgainst Weilisi 10\" Ring Light with Stand 72'' Tall & Phone Holder, 38 Color Modes, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "3 Cct mode & 96 color modes",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tR6IYWY9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093128Z2F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093128Z2F",
     "description": "Weilisi 12'' Ring Light with Stand 72'' Tall & 2 Phone Holders, 38 Color Modes is a strong alternative worth comparing directly against the top pick. Offers 38 lighting modes with adjustable brightness and speed. A 12'' ring light compatible with most smartphones, providing soft and even illumination.\n\nPatented 72'' tripod made of durable aluminum alloy for stability, a detail worth checking closely before choosing between this and Weilisi 10\" Ring Light with Stand 72'' Tall & Phone Holder, 38 Color Modes.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Versatile lighting",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IfuDe2jBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT3HQHPX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT3HQHPX",
     "description": "2\" Ring Light with Stand and Phone Holder is a strong alternative worth comparing directly against the top pick. Ring light tripod for iphone is made of high-quality aluminum alloy and equipped with a weighted tripod base for added stability.\n\nThe gap between this and Weilisi 10\" Ring Light with Stand 72'' Tall & Phone Holder, 38 Color Modes isn't in the essentials, it shows up in LED ring light with 360° tripod head for tilt and swivel motion.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "3 Cct modes & 96 color modes",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+3ubjKVqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094GSBNSD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094GSBNSD",
     "description": "Bower 10 inch RGB Selfie Desktop Ring Light Stand Studio Kit is a low-cost pick that doesn't skip the essentials. 8 Special effect modes ideal for various content: add creative flair and enhance your videos with 8 dynamic lighting effects, setting the right mood for your vlogs, live streams, or social media content. The kit comes with a 360-degree ball head tripod that provides stability and adjustable optimal lighting angles, ensuring the well suited lighting perspective.\n\nSet next to Weilisi 10\" Ring Light with Stand 72'' Tall & Phone Holder, 38 Color Modes, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Ultra wide angle, vibrant multi-color RGB ring light: illuminate your content with 9 different",

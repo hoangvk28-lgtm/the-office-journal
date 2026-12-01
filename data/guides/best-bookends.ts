@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oqLnw4KAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8VTC8MC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8VTC8MC",
     "description": "Book Ends, 1 Pair Bookends Wood Book Ends Universal Economy Bookend is the strongest all-around choice here. Non-slip foam pads on the bottom are designed to help secure the bookends, keep the bookends from sliding and protect the desktop from wear and tear. Made of premium walnut wood, heavy sturdy metal on the bottom.\n\nSide by side with 4 Pcs Acrylic Bookends, the real difference worth noting is solid wood book ends and iron combine to increase natural style.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Non-slip base design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31taezMl6OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF",
     "description": "4 Pcs Acrylic Bookends is a strong alternative worth comparing directly against the top pick. Bookends---unlike other iron bookends on the market, these bookends are made of high-quality acrylic. Design---this heavy-duty bookend features a special curved corner design with smooth, flat edges to protect your fingers and books from scratches.\n\nSet next to Book Ends, 1 Pair Bookends Wood Book Ends Universal Economy Bookend, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends---unlike other iron bookends on the market",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dVw8Vl9yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG59WL25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG59WL25",
     "description": "VFINE 4-Piece Modern Metal Bookends for Shelves is a strong alternative worth comparing directly against the top pick. Unique tree style metal bookends help you convenient to organize books and are also a chic sight whether in home or office. These tree book ends are made of thickened quality metal, combined with plasma cutting technology, exquisite shaped, sturdy and not easy to bend, which can hold books neatly and also suitable for large books.\n\nAgainst Book Ends, 1 Pair Bookends Wood Book Ends Universal Economy Bookend, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Unique tree style metal bookends help you convenient",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PpSd7yVGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPGFWGLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPGFWGLH",
     "description": "VFINE Bookends 3 Pairs is a strong alternative worth comparing directly against the top pick. Made of heavy gauge steel with advanced stamping processing, strong and heavy enough to keep all your books neat and upright. Our metal book end with black flat paint surface electrostatic spray prolong service life of these bookends.\n\nSide by side with Book Ends, 1 Pair Bookends Wood Book Ends Universal Economy Bookend, the real difference worth noting is these 8 inch metal bookend is sturdy enough to hold multiple size of books.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Made of heavy gauge steel with advanced stamping processing",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LQfa6T3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS",
     "description": "VFINE Bookends 1 Pair is a strong alternative worth comparing directly against the top pick. Made of heavy gauge steel with advanced stamping processing, strong and heavy enough to keep all your books neat and upright. Our metal book end with black flat paint surface electrostatic spray prolong service life of these bookends.\n\nThese 8 inch metal bookend is sturdy enough to hold multiple size of books, which is the main thing that distinguishes this pick from Book Ends, 1 Pair Bookends Wood Book Ends Universal Economy Bookend.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Made of heavy gauge steel with advanced stamping processing",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EiCn1cMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS",
     "description": "Acrylic Bookends 4 Pcs is a strong alternative worth comparing directly against the top pick. Bookends---this bookends is made of high quality transparent acrylic material, which is strong and durable, has a long service life. Pads---each bookend is equipped with 4 anti-slip pads, stick them on the bottom of the bookend, it can increase the stability and not easy to slide, and it can also protect the desktop/bookshelf from scratches.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends---this bookends is made of high quality transparent acrylic material",

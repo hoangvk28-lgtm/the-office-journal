@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZMnbfSdnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0796GPK9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0796GPK9B",
     "description": "WOD TTD3SD Tabletop Multi-Roll Steel Desktop Tape Dispenser is the top pick in this comparison. Holds a single roll up to 3 inch wide. Wod excell desktop tape dispenser is a handy item that can be place anywhere.\n\nSide by side with Excell ET-227 Blue/Grey Premium Twin-Roll Steel Desk Top Dispenser: 2 in. Wide, the real difference worth noting is it is able to cut through tape up to 3-mils thick.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Holds a single roll up to 3 inch wide",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nrby+v3JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB1XX5CJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB1XX5CJ",
     "description": "Excell ET-227 Blue/Grey Premium Twin-Roll Steel Desk Top Dispenser: 2 in. Wide is a strong alternative worth comparing directly against the top pick. Features suction cup feet to secure the dispenser to a work surface for guaranteed stability and no slipping during use. Comes with two 1-inch wide rollers so you can use the dispenser for one 2-inch wide roll or two individual 1-inch wide tape rolls.\n\nSet next to WOD TTD3SD Tabletop Multi-Roll Steel Desktop Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Secure steel desktop construction",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YsuU5SmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C",
     "description": "Officemate 2-in-1 Heavy Duty Tape Dispenser is a strong alternative worth comparing directly against the top pick. Accommodates standard 2-inch packing tape and 3/4-inch tape rolls. 5 lb base firmly grips the desk, allowing smooth one-hand dispensing without shifting during use.\n\nWOD TTD3SD Tabletop Multi-Roll Steel Desktop Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Fits multiple tape sizes",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xIcR+BuTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1M9Z79X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1M9Z79X",
     "description": "Excell ET-447 Heavy Duty Steel Desk Tape Dispenser 4\" Wide 3\" Core is the priciest pick in this lineup. Safety blade cover protects you from any injuries while the device is not in use. Durable metal and weighted base with non-slip rubber pad.\n\nSet next to WOD TTD3SD Tabletop Multi-Roll Steel Desktop Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Safety blade cover protects you from any injuries while the device is not in use",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aMuXnMpTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00437DG5C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00437DG5C",
     "description": "Excell EX-17/3IN JVCC EX-17 Steel Desk Top Tape Dispenser: 3\" wide is a strong alternative worth comparing directly against the top pick. The excell ex-17 steel desktop tape dispenser is an industrial grade steel desk tape dispenser. Includes a safety guard over the serrated blade which can easily be pushed back when you’re ready to cut your tape.\n\nWeighing this against WOD TTD3SD Tabletop Multi-Roll Steel Desktop Tape Dispenser, this dispenser is made for 3-inch diameter core tape ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Excell ex-17 steel desktop tape dispenser is an industrial grade steel desk tape dispenser",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is the best-value option in this roundup, priced lowest without a real capability gap. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nReplaceable core hub holds up to 1 in, which is the main thing that distinguishes this pick from WOD TTD3SD Tabletop Multi-Roll Steel Desktop Tape Dispenser.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Classic tape dispenser",

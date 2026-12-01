@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319Zp1ATBTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5CTN3LV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5CTN3LV",
     "description": "ATEN combines a genuine KVM switch with a built-in docking station in this pick, supporting up to 100W Power Delivery laptop charging alongside 8K/4K video at up to 144Hz, specs that put it at the top of this comparison for both charging capability and display quality.\n\n2 Type-A ports plus specific compatibility with iPhone 15 Pro and Samsung DeX devices extend its usefulness beyond just laptop switching, and ATEN backs it with a 3-year limited hardware warranty, rigorously tested under diverse environmental conditions according to the listing.\n\nBest for buyers who want the highest Power Delivery wattage and display resolution ceiling in this comparison, backed by ATEN's stated durability testing.",
     "specs": [
       "2-port USB-C KVM, 8K/144Hz, DisplayPort output",
@@ -235,7 +235,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31K6PD-ljFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087ZPJDWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087ZPJDWD",
     "description": "This ATEN pick prioritizes fast, lag-free switching, ATEN specifically states just a 2-second switch time, over the higher resolution ceiling of the US3311 above, using ATEN's Video DynaSync technology to eliminate the switching lag and resolution issues common on cheaper switches.\n\nIts 85W Power Delivery charging and HDMI output at 4K@30Hz suit buyers connecting an iPad Pro or smartphone alongside a laptop rather than requiring the highest possible refresh rate, and it's specifically confirmed compatible with Apple M1/M2 chip MacBooks.\n\nBest for buyers who want fast, lag-free switching between mixed device types like a laptop, iPad Pro, and smartphone, with confirmed Apple Silicon compatibility.",
     "specs": [
       "2-port USB-C KVM dock, 4K@30Hz HDMI output",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41997IfxUlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8S59JM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8S59JM8",
     "description": "1 connections for up to 8K@60Hz or 4K@144Hz resolution, a genuine multi-monitor solution for buyers managing multiple systems simultaneously.\n\n0 ports handle keyboard, mouse, and additional peripheral sharing across the four connected computers.\n\nBest for buyers who need genuine triple-monitor output while managing up to four separate computers from one shared setup.",
     "specs": [
       "4-computer, 3-monitor KVM, 2x DisplayPort + HDMI 2.1",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5157r3C3OmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZCW9NF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZCW9NF",
     "description": "This switch's standout feature is accepting four different input combinations simultaneously, one laptop via USB-C, and three desktops via various DisplayPort and HDMI combinations, solving a mixed-hardware office setup that none of the other picks in this comparison handle as flexibly.\n\nIts EDID ON/OFF dial lets you enable EDID emulation specifically to prevent window positions from resetting when switching computers, or disable it if that causes compatibility issues with certain hardware, plus 100W Power Delivery charging (delivering 73-85W in practice per the listing) for the connected laptop.\n\nBest for buyers with a mixed office setup, one laptop and multiple desktops with different port types, who want charging and EDID control in one switch.",
     "specs": [
       "4-port hybrid KVM (USB-C, DP, HDMI combinations), dual 4K@60Hz",

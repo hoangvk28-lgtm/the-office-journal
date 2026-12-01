@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d9vker24L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4R8KHF4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4R8KHF4",
     "description": "OUTIOE 2-Tier Desk Shelf is our overall pick in this lineup. This double-tier desk shelf instantly expands your usable workspace, helping you conquer clutter and maintain a clean, efficient work area. The desk shelf (for desk top) offers two installation methods.\n\n, a detail worth checking closely before choosing between this and Furinno Classic 2-Tier Monitor Riser.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Maximize & organize your desktop",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iKu2IOCtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4LNVHFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4LNVHFC",
     "description": "Furinno Classic 2-Tier Monitor Riser is a low-cost pick that doesn't skip the essentials. A small desk gets crowded fast, especially when bottles, notebooks, and daily supplies start a takeover.\n\nSet next to OUTIOE 2-Tier Desk Shelf, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Desktop space saver",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gjdWmyp+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4QG6C59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4QG6C59",
     "description": "OPNICE Adjustable Monitor Stand Riser for Desk is a strong alternative worth comparing directly against the top pick. Customize your ideal viewing height with 4 adjustable levels, easily raising your monitor or laptop to a comfortable eye level. Designed with a durable wooden top, this monitor stand brings a natural and modern touch to your workspace.\n\nOUTIOE 2-Tier Desk Shelf is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "4-Level ergonomic height adjustment",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/219rlz5MBHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBN1QRYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBN1QRYR",
     "description": "Pixio 12 inch White Monitor Storage Top Shelf is a strong alternative worth comparing directly against the top pick. Expand your desk space - create additional workspace with this versatile monitor top shelf. Universal compatibility - designed to fit a wide range of monitors of all panel sizes, including flat, curved, and tv screens, offering maximum flexibility.\n\nAgainst OUTIOE 2-Tier Desk Shelf, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Expand your desk space - create additional workspace with this versatile monitor top shelf",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QpsPHJcqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSFH1R36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSFH1R36",
     "description": "Gianotter Monitor Stand with Drawer and 2 Pen Holders is a strong alternative worth comparing directly against the top pick. The monitor stand has a classic black coating, adding elegance and modernity to your office while being sturdy and practical. The monitor riser comes with a sliding drawer and two pen holders.\n\nHeld up against OUTIOE 2-Tier Desk Shelf, both cover the basics equally well, what actually separates them is monitor riser / stand for printer, computer, laptop, notebook.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Unique desk decor",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tWuVEuo0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8HYFZSW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8HYFZSW",
     "description": "Gianotter Desk Organizers and Accessories is a strong alternative worth comparing directly against the top pick. This ergonomic monitor riser elevates your screen to a comfortable eye level, effectively reducing neck strain by preventing you from hunching over your desk, ultimately enhancing your overall work comfort. This desk monitor stand/organizer features two tiers of storage for files and notes.\n\nAgainst OUTIOE 2-Tier Desk Shelf, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Enhances work comfort",

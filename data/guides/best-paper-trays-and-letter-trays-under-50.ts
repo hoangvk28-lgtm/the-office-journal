@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oYJz0eXXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GKMFWM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GKMFWM7",
     "description": "Hipiwe Set of 2 Flat Wicker Storage Basket Bins with Lid Woven Seagrass Box is the strongest all-around choice here. Multipurpose baskets - the organizer baskets can hold chargers, data cable, makeups, socks, underware to place on coffee table, shelf, kitchen, bathroom vanity, tv bench, wardrobe and dresser.\n\nBLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Natural seagrass- made of seagrass which is sturdy and long lasting",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tr-lF1toL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN",
     "description": "BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays is a strong alternative worth comparing directly against the top pick. Designed as functional stackable file trays, this set of two keeps letters, paperwork, and documents neatly sorted while maximizing vertical space on desks, tables, or shelves. Crafted from sturdy metal mesh, these trays provide long-lasting support for daily document handling while maintaining airflow and visibility for efficient desk organization.\n\nHipiwe Set of 2 Flat Wicker Storage Basket Bins with Lid Woven Seagrass Box is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Designed as functional stackable file trays",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i8PY5V9KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKN52P9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKN52P9W",
     "description": "SVNNELP Under Desk Table Drawer Storage Organizer, 3 Pack Large & Medium & Small is a strong alternative worth comparing directly against the top pick. 5 inchs, which is enough to keep your small items in order. This under desk storage drawers is suitable for office/home/kitchen/dormitory.\n\nSet next to Hipiwe Set of 2 Flat Wicker Storage Basket Bins with Lid Woven Seagrass Box, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Large capacity",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FS+U+huJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VFLQ7C6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VFLQ7C6",
     "description": "DDYURI Desktop File Trays Stackable Paper Tray for Letter/A4 Size Magazine is the top-tier pick in this comparison. With anti-tilt slot, non-slip pads design, this desktop organizer document tray is stable and stackable, convenient to use. The lettry tray is stackable, so you can store many documents, files, folders, mails, letter and a4 size paper sideways at once, organize various magazine categories, books, so you can quickly find them from the spine.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "With anti-tilt slot design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Jj91Fy7DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0091GANX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0091GANX8",
     "description": "Officemate Magnetic Paper Clip Dispenser is the best-value option in this roundup, priced lowest without a real capability gap. 77 x 3-inch magnetic clear dispenser, automatically dispenses paper clips one at a time to keep workspace organized and clutter-free. 100 Paper clips capacity: can hold up to 100 paper clips, ideal for temporarily keeping loose papers and documents grouped together.\n\nSet next to Hipiwe Set of 2 Flat Wicker Storage Basket Bins with Lid Woven Seagrass Box, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Magnetic top paper clip holder",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-gfmUUo9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008MAB4S2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008MAB4S2",
     "description": "Raw Metal Rolling Tray Large 14 x 11 Inch is a strong alternative worth comparing directly against the top pick. Raw metal rolling tray - medium. Non flexible, sturdy and durable.\n\nThe gap between this and Hipiwe Set of 2 Flat Wicker Storage Basket Bins with Lid Woven Seagrass Box isn't in the essentials, it shows up in smooth curved edges, high quality.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Raw metal rolling tray - medium",

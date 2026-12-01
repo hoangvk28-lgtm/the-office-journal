@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41OccK3d-wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN",
     "description": "The most powerful processor in this guide, a genuine top-tier Ryzen AI 9 HX 370 with high AI processing capability alongside strong general performance.\n\nThe most powerful processor across this guide. On price, it's actually priced above GEEKOM A8 MAX Gaming Mini PC AMD Ryzen 9 8945HS 32GB DDR5 & 1TB SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Check sustained-load thermal reports for extended demanding use.",
     "specs": [
       "AMD Ryzen AI 9 HX 370",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41dRSelt6aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G19ZF99R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G19ZF99R",
     "description": "A powerful Ryzen 9 8945HS processor with 32GB DDR5 RAM, appropriate for buyers wanting strong performance for both demanding productivity and gaming.\n\nOn the other side, Check sustained-load thermal reports for extended demanding sessions.",
     "specs": [
       "AMD Ryzen 9 8945HS",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/312DTHCV2TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWSLBS9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWSLBS9B",
     "description": "A genuine 8-core, 16-thread processor paired with massive 64GB DDR5 RAM, appropriate for buyers whose high-performance needs specifically involve virtualization or heavy multitasking.\n\nOn the other side, Check sustained-load thermal reports for extended demanding sessions.",
     "specs": [
       "AMD Ryzen 7 H255, 8C/16T",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/3126EO7Hc7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHQX488K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHQX488K",
     "description": "A genuine flagship Intel Core i9-14900HX with an impressive 24-core, 32-thread configuration, appropriate for buyers specifically wanting Intel's top-tier mobile processor architecture.\n\nThe real tradeoff against that pick: High 55W power draw generates more heat than lower-tier chips.\n\nOn the other side, Mid-to-high price relative to the guide's range.",
     "specs": [
       "Intel Core i9-14900HX, 24C/32T, 55W",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41HfTCupHML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2C2CDR4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2C2CDR4",
     "description": "A powerful Ryzen 9 7940HS processor at a more accessible price than the top picks in this guide, appropriate for buyers wanting strong performance without the highest-end pricing.\n\nOn the other side, Verify RAM and storage configuration matches your specific needs.",
     "specs": [
       "AMD Ryzen 9 7940HS",

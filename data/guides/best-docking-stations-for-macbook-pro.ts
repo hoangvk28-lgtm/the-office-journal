@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41vRhWPsvhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQJWKBMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQJWKBMF",
     "description": "The Plugable 16-in-1 is the dock to consider for a recent MacBook Pro: Plugable validates its native dual 4K output for M4 and M5 MacBook Air and Pro, with 100W charging, 16 ports and no drivers.\n\nOn older base-chip Macs that support only one external display, it won't add a second; that needs a DisplayLink dock.",
     "specs": [
       "Connection: certified Thunderbolt 4",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31DKJ3K5cUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GK8LBWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GK8LBWS",
     "description": "The CalDigit TS4 has the most ports here, 18, over certified Thunderbolt 4, from a brand with a long record in Mac docks. It's suited to a desk with many drives and accessories.\n\nIt costs more than the Plugable options at the time of writing, and the listing summary doesn't give charging or display figures; check them for your model.",
     "specs": [
       "Connection: certified Thunderbolt 4",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31J58ZzJmlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GQZXVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GQZXVL",
     "description": "The CalDigit TS5 Plus is positioned for MacBook Pros with Pro and Max chips, which support more external displays than base chips, with Thunderbolt 5 bandwidth and a high port count.\n\nThunderbolt 5's extra bandwidth needs a Thunderbolt 5 Mac. It was the most expensive dock here at the time of writing, and exact port and charging figures aren't in the listing summary.",
     "specs": [
       "Connection: Thunderbolt 5",
@@ -128,7 +128,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/313ZbpJoZ0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM2WKGLC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM2WKGLC",
     "description": "The UGREEN Revodok Max 208 is the lower-cost Thunderbolt 4 dock, and UGREEN lists compatibility with M1 to M4 Pro and Max chips. It drives dual 4K at 60Hz or a single 8K display and has three downstream Thunderbolt 4 ports.\n\nIts 85W charging is below the 100W some MacBook Pros' chargers supply, so a 14- or 16-inch Pro may charge more slowly under load.",
     "specs": [
       "Connection: Thunderbolt 4, 40Gbps",
@@ -160,7 +160,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM covers a two-monitor MacBook Pro desk compactly: certified Thunderbolt 4, dual 4K over HDMI or a single 6K display, 100W charging, six USB ports, SD reader and Ethernet, with driverless setup.\n\nDual display still depends on your Mac's chip.",
     "specs": [
       "Connection: certified Thunderbolt 4",
@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41mGW0G5I3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSVVJXK5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSVVJXK5",
     "description": "The Anker Prime TB5 brings Thunderbolt 5 to 14 ports for less than the CalDigit TS5 Plus, positioned for newer Pro and Max Macs running several displays.\n\nIt needs a Thunderbolt 5 Mac to use its extra bandwidth, and the listing summary doesn't give display or charging figures.",
     "specs": [
       "Connection: Thunderbolt 5",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime 14-port isn't a Thunderbolt dock, but it offers 14 ports, 160W of total output shared across devices and 10Gbps data at a lower price than the Thunderbolt options.\n\nOn a Mac, dual 4K output from a non-Thunderbolt USB-C dock may be limited to mirroring; check Anker's Mac notes.",
     "specs": [
       "Ports: 14",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4",
     "description": "The Anker 8-in-1 is a compact USB-C hub for travel: two HDMI ports, Gigabit Ethernet, an SD slot and 85W passthrough charging, at the lowest price here.\n\nOn a Mac, two HDMI outputs from a USB-C hub may mirror rather than extend; treat it as a single-monitor hub unless Anker's notes say otherwise.",
     "specs": [
       "Ports: 8",

@@ -137,7 +137,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411fuyCdRqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3FM7Z4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3FM7Z4L",
     "description": "2 Gen 2 (10Gbps) port or higher to achieve the full 5Gbps.\n\nSupports USB-C, USB4, Thunderbolt 5, Thunderbolt 4, and Thunderbolt 3 devices, though explicitly does not support Android. Recommends the Realtek RTL8157 driver on older Windows or certain Linux kernels.",
     "specs": [
       "5000Mbps Ethernet, requires USB 3.2 Gen 2+",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WgeE6v2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHXLGC92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHXLGC92",
     "description": "5Gbps adapter with aluminum housing and braided pigtail cable for durability, working out of the box with plug-and-play installation on most systems.\n\n5G Ethernet Controller driver on older operating systems or certain Linux kernels for best speed, and notes it does not support Android devices.",
     "specs": [
       "2.5Gbps Ethernet",
@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417xVcGCQHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC61NLVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC61NLVD",
     "description": "1 charging, specifically calling out MacBook Pro 16\" compatibility for high-wattage charging needs.\n\n5G Ethernet Controller driver on older OS versions or certain Linux kernels, with wide compatibility across MacBook, iMac, Dell XPS, iPad Pro, Surface, NAS systems, routers, and switches.",
     "specs": [
       "2.5Gbps Ethernet + 140W PD 3.1",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yhx+F7n-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8B7143W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8B7143W",
     "description": "A straightforward Gigabit adapter supporting Wake-on-LAN, PXE booting, and MAC address cloning, genuine enterprise manageability features rarely found on budget adapters.\n\nAluminum housing with braided pigtail cable, works across Windows, macOS, Linux, ChromeOS, and IOS. Explicitly not for Nintendo Switch.",
     "specs": [
       "Gigabit Ethernet with WoL, PXE, MAC cloning",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419xD92DGmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8TDL49F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8TDL49F",
     "description": "Pairs full Gigabit Ethernet with a substantial 140W (28V/5A) Power Delivery passthrough, enough to charge high-performance laptops like the MacBook Pro or Dell XPS through the same port.\n\nNotably also compatible with Chromecast with Google TV (2020+) for a wired connection up to 480Mbps, a use case few competitors mention. Lightweight aluminum housing with a flexible braided pigtail cable.",
     "specs": [
       "Gigabit Ethernet + 140W PD (28V/5A)",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tU52drFJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVDG68JX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVDG68JX",
     "description": "Combines 5Gbps Ethernet with a substantial 140W USB-C Power Delivery passthrough, ideal for desk setups and travel where you want both fast wired networking and high-wattage charging from one port.\n\n2 Gen 2 (10Gbps)+ for full speed and 5GbE network equipment. MacOS is driver-free; Windows or certain Linux kernels may need the RTL8157 driver.",
     "specs": [
       "5Gbps Ethernet + 140W PD",

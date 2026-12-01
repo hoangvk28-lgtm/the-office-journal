@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6",
     "description": "YGSKK Mini Projector with Wifi and Bluetooth is the top pick in this comparison. This is a projector for iphone. Ygskk projector for bedroom is equipped with three interfaces: HDMI, USB and audio (with an HDMI cable included).\n\nSide by side with Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth, the real difference worth noting is this is a model featuring electric focusing function portable projector, its operation is more convenient than other manual focusing functions on the market.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Projector with wi-fi and bluetooth is equipped",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uZzRRz-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB",
     "description": "Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth is the priciest pick in this lineup. A roku account and internet connection are required for activation (creating an account is free). A simple and fast home screen: enjoy a simple projector interface with intuitive navigation, quick search, and personalized recommendations.\n\nWeighing this against YGSKK Mini Projector with Wifi and Bluetooth, 1080p full HD resolution: enjoy your favorite movies and tv shows in stunning high-definition picture quality for enhanced clarity and detail ends up being the detail that matters most for most buyers.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Roku account and internet connection are required",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XITkJM-BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ",
     "description": "4 is a strong alternative worth comparing directly against the top pick. 2ft distance for a 80\" screen. Enhanced clarity and brightness: with 200 ANSI and an 2000:1 contrast ratio, this projector provides sufficient brightness for casual movie watching, kids' shows, or gaming.\n\nThis mini proyector offers flexibility with ceiling mounting, table placement, tripod installation, or 180-degree rotation, a detail worth checking closely before choosing between this and YGSKK Mini Projector with Wifi and Bluetooth.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "For the best viewing experience, we recommend",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fGmnvk0+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPVM9T7Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPVM9T7Y",
     "description": "Mini Projector with WiFi and Bluetooth & Android 12 is a strong alternative worth comparing directly against the top pick. Bluetooth function supports audio transmission only, not video!! Experience seamless wireless streaming and casting with cutting-edge dual-band WiFi 6 technology.\n\nSide by side with YGSKK Mini Projector with Wifi and Bluetooth, the real difference worth noting is mini portable projector delivers a stunning 1200 ANSI lumens bright image with native 1080p and 4K support.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Built-in smart apps & smooth operation",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mKV0J+8VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5267PHD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5267PHD",
     "description": "4 is a strong alternative worth comparing directly against the top pick. The remote control of the wowlink w210 portable projector has the air remote function based on gyroscope technology. The wowlink w210 portable mini projector has built-in immersive base-type stereo speaker that provide detailed sound, clear highs, and deep, powerful bass.\n\nWowlink, an inspiration from life, links to a 'wow' world, which is the main thing that distinguishes this pick from YGSKK Mini Projector with Wifi and Bluetooth.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Projector with air remote function & built-in apps",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31UG7i79JXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HT8LL87?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HT8LL87",
     "description": "Mini Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. Newly upgraded p2p connection method, ios/android no longer needs to connect to the projector under WiFi environment. 4g dual-screen WiFi connection and is compatible with android/ios/windows 10.\n\nSide by side with YGSKK Mini Projector with Wifi and Bluetooth, the real difference worth noting is the akiyo 2025 updated mini WiFi projector supports full HD 1080p.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "P2p direct connection & no WiFi required",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hG7paP5SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8B614M8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8B614M8",
     "description": "Wireless Mini Projector with WIFI 6 and Bluetooth is the most affordable pick here that still clears the capability floor for this category. Portable projector with built-in wifi6 & 5g & speaker. The projector base is equipped with a 180° swivel bracket, which allows the projector to point in various directions, including from the wall to the ceiling.\n\nYGSKK Mini Projector with Wifi and Bluetooth covers similar ground, though support 1080p/4K resolution, bring good visual effects is what tips the choice one way or the other.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Wifi6 & bluetooth & speaker function",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hrM08agnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGH9DJ9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGH9DJ9Q",
     "description": "Mini Projector, Portable Projector with Wifi and Bluetooth, Built in Apps is a strong alternative worth comparing directly against the top pick. 4g + 5g ensures fast and stable wireless streaming. Supports 4K video playback via USB drive for smooth viewing.\n\nYGSKK Mini Projector with Wifi and Bluetooth lands in a similar spot overall, but the deciding factor between the two is activate the dynamic starry sky mode with one-touch control on the remote.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Built-in WiFi & bluetooth projector with apps",

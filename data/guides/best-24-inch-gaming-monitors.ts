@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41epGzH7RnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKFLQ9SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKFLQ9SW",
     "description": "Dell 24 240Hz Gaming Monitor is the strongest all-around choice here. 5ms response time provide crisp visuals and fluid movement with less input lag. Freesync premium and HDMI vrr eliminate tearing for smooth, responsive PC and console gameplay.\n\n5ms response with excellent color accuracy across wide ips viewing angles ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Smooth motion",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dB3dH36vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG5XLWNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG5XLWNV",
     "description": "Msi PRO MP243L E14 24-inch IPS 1920 x 1080 (FHD) Gaming Office Monitor is a strong alternative worth comparing directly against the top pick. Eliminating the ~200hz screen flicker common on standard monitors and reducing harmful blue light exposure to minimize eye strain during extended gaming or work sessions. Free sync dynamically matches the monitor's refresh rate to your gpu's frame output, eliminating screen tearing, stuttering, and input lag for consistently smooth, tear-free gameplay across the full frame rate range.\n\nAgainst Dell 24 240Hz Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Msi's 23.8-inch full HD ips gaming monitor (1920×1080)",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qY+4ZLC9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KXSR99Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KXSR99Y",
     "description": "Sceptre Curved 24-inch Gaming Monitor 1080p R1500 98% SRGB HDMI x2 VGA Build-in is a strong alternative worth comparing directly against the top pick. 1800R curve monitor the curved display delivers a revolutionary visual experience with a leading 1800r screen curvature as the images appear to wrap around you for an in depth, immersive experience. HDMI, vga & PC audio in ports.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "1800R curve monitor the curved display delivers a revolutionary",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q0yfVIZgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6",
     "description": "Sceptre New 22-Inch Gaming Monitor is a low-cost pick that doesn't skip the essentials. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free. Protect your eyes and enhance your comfort with blue-light shift technology.\n\nSet next to Dell 24 240Hz Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Integrated speakers",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bJWmY458L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL",
     "description": "SANSUI 24 Inch Curved 160Hz Gaming Monitor, 1500R Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer. Up to 160hz refresh rate, mprt 1ms response time, freesync compatibility.\n\n7m display colors, HDR, which is the main thing that distinguishes this pick from Dell 24 240Hz Gaming Monitor.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XEW43TVIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5ZZ9G26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5ZZ9G26",
     "description": "Samsung 24\" Odyssey G3 (G30D) Series FHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. 180Hz refresh rate eliminates lag for exhilarating gameplay with ultrasmooth action; 1ms response time (mprt) provides frames with minimal blur, allowing you to jump on enemies right when you see them1. Radeon freesync keeps your monitor and graphics card refresh rate in sync to reduce image tearing; watch movies and play games without interruptions; even the fastest scenes look seamless and smooth2.\n\nSet next to Dell 24 240Hz Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "React in real time",

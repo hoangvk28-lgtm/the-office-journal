@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 91,365 Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "On price, it's actually priced above Samsung T7 Shield Portable SSD 1TB, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Power draw specifics not independently benchmarked here.",
     "specs": [
       "Rated IP65 water and dust resistance",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 16,380 Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S",
     "description": "On the other side, IP65 water-resistant, not full submersion rated.",
     "specs": [
       "Rated IP65 protection, shock-resistant design",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 21,124 Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "On the other side, Not the most rugged option in this guide.",
     "specs": [
       "Up to 1,050MB/s",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 10,968 Amazon ratings",
     "reviews": "10,968 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-T4nAAufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY",
     "description": "The real tradeoff against that pick: Lower rated speed than the Extreme line for higher-bitrate footage.\n\nOn the other side, Verify against your specific drone's actual sustained bitrate needs.",
     "specs": [
       "Up to 800MB/s",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 436 Amazon ratings",
     "reviews": "436 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31a33qlUGuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLV9GG54?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLV9GG54",
     "description": "A fast 2100MB/s rated speed at the lowest price in this guide, appropriate for a compact drive prioritizing quick between-flight offload over maximum capacity.\n\nOn the other side, No specific IP rating for outdoor field durability.",
     "specs": [
       "Up to 2100MB/s (fastest rated speed in this guide)",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 277 Amazon ratings",
     "reviews": "277 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41GLN4Wv-1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPC7XF5D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPC7XF5D",
     "description": "The SIAGO has the most room here: its 60 x 28-inch top is the widest and, with the Huuger 55 x 28, the deepest, enough for two monitors and a keyboard with space left over. The top is 1 inch thick.\n\nIt has a dual-motor lift, height memory presets and a steel frame.\n\nIt was the most expensive desk here at the time of writing, the listing summary doesn't state a weight capacity or preset count, and it needs a correspondingly large room.",
     "specs": [
       "Desktop: 60 x 28\", 1\" thick",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,747 Amazon ratings",
     "reviews": "1,747 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41k4VBjAQzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWMNPW7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWMNPW7D",
     "description": "The Veken gives you a 55-inch desktop for close to the price of the 48-inch desks here, at the time of writing, with a dual-motor lift and a cable management grommet.\n\nIt is marketed as a gaming table but suits office use equally, and it has a substantial base of buyer feedback.\n\nThe listing summary doesn't give depth, capacity or preset count, and white finishes show scuffs more readily.",
     "specs": [
       "Desktop: 55\" wide (depth not stated)",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 155 Amazon ratings",
     "reviews": "155 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rUtvN6YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS9B1X5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS9B1X5X",
     "description": "The Huuger 47 x 24 builds power into the desk: outlets and a USB-C port on the frame mean one less power strip to mount, and it has 4 memory presets for switching heights or sharing the desk.\n\nIt has a dual-motor lift on a steel frame.\n\nIts 47 x 24-inch top is the smallest here, better for a laptop or one monitor than a multi-screen setup, and it has less buyer feedback than the ErGear or FLEXISPOT.",
     "specs": [
       "Desktop: 47 x 24\"",
@@ -130,7 +130,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 11,572 Amazon ratings",
     "reviews": "11,572 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415He+cLvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B41YH9B6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B41YH9B6",
     "description": "The ErGear is the straightforward choice: a 48 x 24-inch black desk with a dual-motor lift and steel frame, at the lowest price here at the time of writing, and with the largest base of buyer feedback in this guide.\n\nIt skips extras like built-in outlets.\n\nThe listing summary doesn't state a preset count or weight capacity, so check both before buying if you plan a heavy setup.",
     "specs": [
       "Desktop: 48 x 24\"",
@@ -161,7 +161,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 12,575 Amazon ratings",
     "reviews": "12,575 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41fVLrl+dnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BHPMYGK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BHPMYGK",
     "description": "The FLEXISPOT EN1 is the desk here with a clearly stated capacity: 176 lb. It also has 4 memory presets and a one-piece top without the seam of a splice board.\n\nIt is 48 x 24 inches, marketed for dual monitors, from a brand that specializes in standing desks, and it has extensive buyer feedback.\n\nIt costs a little more than the ErGear at a similar size, and has no built-in power. Confirm the motor configuration on the listing you buy from.",
     "specs": [
       "Desktop: 48 x 24\", one piece",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 8,463 Amazon ratings",
     "reviews": "8,463 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418JjdqdnpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8MHPVPH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8MHPVPH",
     "description": "The FEZIBO is a styling pick: a white frame with a maple-tone top, lighter than the black or brown desks here, with a dual-motor lift and steel frame.\n\nIts top is a splice board, joined from two panels, so it has a visible seam. It has a substantial base of buyer feedback.\n\nPresets and capacity aren't stated in the listing summary, and there's no built-in power.",
     "specs": [
       "Desktop: 48 x 24\", splice board",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,316 Amazon ratings",
     "reviews": "5,316 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41oErF+y4gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZ7GXM4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZ7GXM4M",
     "description": "The Claiks is the warm-toned alternative to the FEZIBO: a rustic brown splice-board top on a black frame, the same 48 x 24-inch size and a dual-motor lift, at the same price at the time of writing.\n\nFunctionally, it lines up closely with the FEZIBO and ErGear, so the choice is mostly about finish.\n\nThe top has a visible seam, buyer feedback is a little less positive than for the top picks, and presets and capacity aren't stated.",
     "specs": [
       "Desktop: 48 x 24\", splice board",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 555 Amazon ratings",
     "reviews": "555 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41oHg37v77L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT3Y1X96?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT3Y1X96",
     "description": "The Huuger 55 x 28 gives nearly the SIAGO's depth for less: at 27.6 inches deep, there's room for a monitor arm clamp, a laptop stand and a keyboard at once. It has 3 memory presets and two side hooks for headphones or a bag.\n\nIt has a dual-motor lift and a rustic brown finish.\n\nThree presets are one fewer than the Huuger 47 x 24 or FLEXISPOT EN1, it has less buyer feedback than the established picks, and it needs a large room.",
     "specs": [
       "Desktop: 55 x 28\" (27.6\" deep)",

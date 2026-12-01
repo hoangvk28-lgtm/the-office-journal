@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ApDnqgPNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZFD6SKP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZFD6SKP",
     "description": "Pre-assembled main parts, specifically the gantry frame and one-piece aluminum spoilboard, cut real setup time versus a full kit build, with SainSmart claiming under an hour from box to first cut. The accessory ecosystem is wide here, covering extension kits, a more powerful spindle, and offline control add-ons.\n\nIt engraves wood, plastic, acrylic, PVC, PCB, carbon fiber, and density board, plus soft metals like copper and aluminum, with the right bits. SainSmart's own Resource Center and support team back it if setup or software questions come up.",
     "specs": [
       "Pre-assembled gantry + spoilboard, sub-1hr setup",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xA1CF20FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMTJ6CZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMTJ6CZC",
     "description": "Semi-preinstalled construction with a one-piece machined aluminum spoilboard gets this running in about 35 minutes, a specific and checkable setup time. Upgraded Toshiba TB6S109 drivers with 32-bit chips replace earlier louder driver hardware for quieter operation.\n\nIt's compatible with Carveco, Fusion 360, and Easel out of the box, and the redesigned Z-axis carriage specifically targets engraving accuracy over the prior generation. SainSmart's comprehensive accessory range lets the machine grow as skills and project needs increase.",
     "specs": [
       "~35 minute setup time",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DrHm4D5FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P6K9BL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P6K9BL3",
     "description": "A raised base is the specific fix here for the wobble common on flat-base 3018-class machines, paired with an upgraded assembly process that reduces setup complexity versus the original 3018. GRBL control keeps it open-source and community-supported, with Candle handling movement and G-code.\n\nThe 300 x 180 x 45mm working area is modest but useful for signs, small parts, and PCB prototypes. An included offline controller runs basic functions and compatible G-code files without a connected computer, useful for a workshop that doesn't want a laptop tied up.",
     "specs": [
       "300 x 180 x 45mm working area",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KqrSi7A7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KTV13TY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KTV13TY",
     "description": "A robust 4040 Y-axis profile paired with a one-piece machined aluminum spoilboard and measurement scale builds on the original frame with a more stable dual steel X-axis guide rail and new backplate. The integrated molded Z-axis C-mount improves stability and simplifies future spindle upgrades versus the prior design.\n\nThe power supply mounts conveniently on the X-axis backplate to maximize workspace, and pre-assembled XZ gantry and base modules with pre-organized wiring cut real setup time.",
     "specs": [
       "11.8 x 8.1 x 3.1in working area",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K0w8BPrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F18TC7QL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F18TC7QL",
     "description": "5mm deep into aluminum in a single pass, a specific capability figure rather than a vague metal-cutting claim. All-metal construction includes dual linear rails on X and 10mm/12mm polished rods on Z and Y.\n\nThe enclosed mold materials and reinforced X-axis backplate are built specifically for stability under that cutting load. A Φ65mm spindle holder plus Φ52mm adapter cover spindle and laser swaps, and it's also compatible with Φ69mm brackets for further upgrades.",
     "specs": [
       "710W spindle, 6500-30000 RPM, 7.3 Nm torque",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SN4wI+-aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT8MWK2G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT8MWK2G",
     "description": "A 2GT belt plus V-wheel setup on X/Y axes paired with a round linear guide and TR8-2T screw on Z is a hybrid motion system, not full linear rails throughout, worth knowing before comparing it to ball-screw machines in this cluster. The 500W spindle with 52mm/65mm clamps allows an easy upgrade path.\n\nThe full accessory kit here is complete: clamps, Z-probe, test wood board, brush, wrenches, hex keys, and both USB and power cables, so nothing extra needs ordering to start cutting. GRBL plus Candle over USB gives 3D preview, origin setting, and real-time display.",
     "specs": [
       "15.7 x 15.7 x 2.9in working area",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LRJLgu43L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HB4SSV32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HB4SSV32",
     "description": "1mm engraving accuracy and speeds up to 1500mm/min, real figures rather than a vague precision claim. The 300 x 180 x 40mm work area suits detailed small-scale work in a 420 x 355 x 280mm overall footprint.\n\n5-7mm bits functions as both a router for wood and plastics and a light-duty mill for soft metals. It carries CE-EMC, CE-LVD, CE-MD, CE-RED, RoHS, and FCC certifications, plus 24-hour support from the manufacturer.",
     "specs": [
       "0.1mm accuracy, up to 1500mm/min",

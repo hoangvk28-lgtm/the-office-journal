@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3121MYOM2PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSHRN6TV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSHRN6TV",
     "description": "Optoma GT2400HDR is the top pick in this comparison. Brightness of 4200 iso lumens.\n\n30,000-hour duracore laser light source, a detail worth checking closely before choosing between this and ViewSonic PS502W WXGA Short Throw Projector 4000 Lumens.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Input lag specs aren't always published clearly, so check independent reviews if you'll also use it for fast-paced gaming.",
     "specs": [
       "Brightness of 4200 iso lumens",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LVZOh+FSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BY93ZD4C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BY93ZD4C",
     "description": "ViewSonic PS502W WXGA Short Throw Projector 4000 Lumens is a strong alternative worth comparing directly against the top pick. 5 throw ratio; ideal for projecting large, clear images in classrooms or small meeting rooms without shadows. Clear performance in ambient light: deliver punchy images with 4,000 ANSI lumens that hold up against moderate ambient lighting; ensuring presentations stay visible and detailed during daytime sessions.\n\nOptoma GT2400HDR lands in a similar spot overall, but the deciding factor between the two is enjoy stunningly beautiful images powered by proprietary supercolor technology; providing a wide color gamut for lifelike visuals in educational or professional settings.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Lamp brightness fades gradually with the daily use a golf simulator gets, so budget for that over a few years.",
     "specs": [
       "Short throw wxga projector",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jSpBO1mTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5BBCXRK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5BBCXRK",
     "description": "Optoma GT2000HDR Ultra-Compact Short Throw Full HD Home Laser Projector is a strong alternative worth comparing directly against the top pick.\n\nAgainst Optoma GT2400HDR, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input lag specs aren't always published clearly, so check independent reviews if you'll also use it for fast-paced gaming.",
     "specs": [
       "Eco-friendly design",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vjs+AtBQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFNMVG9D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFNMVG9D",
     "description": "Short Throw Projector 4K with Built-in Apps AI Auto Focus is the most affordable pick here that still clears the capability floor for this category. Unveil 2026 new era of smart projectors: say goodbye to messy cables, long throw distances, and tedious setup. Immersive experience with a true smart tv os: the smart projector comes with streaming apps, including support for prime video, and youtube.\n\nInstant focus in real time: experience true set-and-forget convenience with the gc355 outdoor projector, powered by advanced time-of-flight (tof) technology, a detail worth checking closely before choosing between this and Optoma GT2400HDR.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Lamp brightness fades gradually with the daily use a golf simulator gets, so budget for that over a few years.",
     "specs": [
       "Unveil 2026 new era of smart projectors",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ThgS0VZ-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076MHKTFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076MHKTFH",
     "description": "BenQ TH671ST 3000 Lumens 1080p Short Throw Home Entertainment Projector is a strong alternative worth comparing directly against the top pick. Projector, comes with native full HD 1080p resolution, 92% rec. Ultra-fast low input lag and a refresh rate that matches the max output of xbox one x & ps4 pro ensure ultra-smooth gaming experiences without motion blur to keep you on the top of your game.\n\nWeighing this against Optoma GT2400HDR, take the action to the big screen by projecting a 100 inch screen from just 5 feet away ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input lag specs aren't always published clearly, so check independent reviews if you'll also use it for fast-paced gaming.",
     "specs": [
       "Unparalleled picture quality",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3121MYOM2PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8WW98GV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8WW98GV",
     "description": "Optoma GT3900UHD, True 4K UHD is a strong alternative worth comparing directly against the top pick. Experience true 4K uhd resolution with razor-sharp detail, vibrant colors, and HDR compatibility for immersive movies, sports, gaming, and golf simulation. 496:1 short throw lens projects a large image from a short distance, helping reduce player shadows, maximize room space, and keep the projector safely out of the swing zone.\n\nThe gap between this and Optoma GT2400HDR isn't in the essentials, it shows up in enjoy vivid, high-impact visuals even with ambient light.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Lamp brightness fades gradually with the daily use a golf simulator gets, so budget for that over a few years.",
     "specs": [
       "Experience true 4K uhd resolution",
@@ -367,7 +367,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NAAC1JbxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BY93686L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BY93686L",
     "description": "ViewSonic PS502X XGA Short Throw Projector 4000 Lumens is a strong alternative worth comparing directly against the top pick. 6 throw ratio; well suited to standard business presentations and classroom instruction in compact environments. Clear images with ambient lighting: maintain visibility in rooms with moderate light thanks to 4,000 ANSI lumens; preventing text and graphics from washing out during collaborative brainstorming workshops.\n\nOptoma GT2400HDR covers similar ground, though experience rich contrast and accurate colors with supercolor technology; ensuring that slideshows and educational content look professional and engaging is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input lag specs aren't always published clearly, so check independent reviews if you'll also use it for fast-paced gaming.",
     "specs": [
       "Short throw xga visuals",
@@ -395,7 +395,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZCUVLNxlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GNZ6NS78?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GNZ6NS78",
     "description": "BenQ AH700ST 4000-Lumen Full HD Short-Throw Laser DLP Golf Simulator Projec is the priciest pick in this lineup. Experience stunning full HD (1920 x 1080) resolution with 4000 ANSI lumens brightness, ensuring vibrant and clear images for an unparalleled golf simulation experience. Achieve exceptional color reproduction with 95% rec.\n\n2x zoom, allowing for flexible installation in various spaces while maintaining a large, crisp image ends up being the detail that matters most for most buyers.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Lamp brightness fades gradually with the daily use a golf simulator gets, so budget for that over a few years.",
     "specs": [
       "Experience stunning full HD (1920 x 1080)",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yl-4HT31L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHZ7HYQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHZ7HYQC",
     "description": "MORENTO Space Heaters for Indoor Use is the strongest all-around choice here. Space heaters for indoor use engineered new airflow design brings down noise as low as 36db, making this electric heater for home and office an ideal option. This space heaters for indoor use is a 1500w ptc ceramic heater that can quickly heat up within seconds.\n\nSereneLife Smart Space Heater, 1500W Indoor Electric Heater with Thermostat is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Only support 2.4g wi-fi",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51b-QxDupSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTZHYNQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTZHYNQ2",
     "description": "SereneLife Smart Space Heater, 1500W Indoor Electric Heater with Thermostat is a strong alternative worth comparing directly against the top pick. This 1500w ptc ceramic space heater is designed to heat up your space quickly and evenly. Stay in control with wi-fi app connectivity and a remote.\n\nSide by side with MORENTO Space Heaters for Indoor Use, the real difference worth noting is lightweight and designed for easy mobility, this space heater comes with a built-in carry handle.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "1500w ptc ceramic space heater is designed to heat up your space quickly and evenly",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O3UZvwooL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3PTSM57?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3PTSM57",
     "description": "FLANUR 1500W Space Heaters for Indoor Use Large Room is a strong alternative worth comparing directly against the top pick. Flanur 1500w space heaters for indoor use deliver immediate comfort on chilly days. Stop worrying about getting up to adjust your electric heater.\n\nWith 3 heat modes, the space heaters for indoor use can instantly match your personal warmth needs, which is the main thing that distinguishes this pick from MORENTO Space Heaters for Indoor Use.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Rapid heating",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OtNcltnHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D819MVKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D819MVKF",
     "description": "DREO Smart Electric Wall Heater for Indoor Use is a strong alternative worth comparing directly against the top pick. 5 ft/s airflow and low 28 DB noise level. Control your Dreo wall-mounted heater effortlessly using the included remote control, the Dreo app, or even voice commands through alexa.\n\nStay comfortable all winter thanks to Dreo's precise eco mode, a detail worth checking closely before choosing between this and MORENTO Space Heaters for Indoor Use.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Thanks to the ptc heating system and optimized airflow design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21f6D1vVqfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNWX8R2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNWX8R2L",
     "description": "ROVSUN 24IN Electric Space Heater w/Remote & APP Control is a strong alternative worth comparing directly against the top pick. Powerful 1500w output with dual ptc stones quickly heats up to 200 sq ft. Control your comfort from anywhere!\n\nWeighing this against MORENTO Space Heaters for Indoor Use, its modern tower shape saves space ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Fast, whole-room warming",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PU74XgKHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKBNZQBV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKBNZQBV",
     "description": "FLANUR 1500W PTC Ceramic Smart Space Heaters for Indoor Use is the premium option here, positioned above the rest on price. Flanur space heater supports voice control via app 'havaworks' (compatible with alexa & google assistant)., make it an ideal room heater for office, powerful heater for bedroom.\n\nManage your comfort heat mode with flanur space heater control panel/remote/app, a detail worth checking closely before choosing between this and MORENTO Space Heaters for Indoor Use.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Flanur space heater supports voice control via app 'havaworks' (compatible with alexa & google assistant)",

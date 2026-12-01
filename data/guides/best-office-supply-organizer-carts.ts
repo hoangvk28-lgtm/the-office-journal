@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15173",
     "imageUrl": "https://m.media-amazon.com/images/I/31stRsB6CqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GS9T78W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GS9T78W",
     "description": "80\"H with each shelf holding up to 22 lbs. Four wheels (2 lockable) with height-adjustable feet keep it even and rolling smoothly rather than wobbling on an uneven floor.\n\nThe manufacturer specifically recommends tightening the screws between baskets and frame for better stability, a detail worth following since loose hardware is the most common complaint on budget carts like this.",
     "specs": [
       "3-tier open shelving, 13.00×16.50×33.80 in",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "3825",
     "imageUrl": "https://m.media-amazon.com/images/I/51Hm2UAL1GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNF65DK1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNF65DK1",
     "description": "The removable top drawer here does real double duty: pull it out for easier cleaning, or leave it off entirely to gain extra tier height for taller items. Rated to hold 124 lbs total, 24 lbs on the drawer tier and 50 lbs on each of the other two, solid for the lowest price in this comparison.\n\nLightweight, rust-resistant plastic construction stays easy to clean, with an openwork bottom pattern aiding drainage if used somewhere damp. It's also reconfigurable, adjust between 3 and 5 tiers, at 360° swivel wheels with two lockable casters.\n\nRemovable drawer adds flexible extra height when needed.",
     "specs": [
       "3-tier + removable drawer, 124 lb total capacity",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1623",
     "imageUrl": "https://m.media-amazon.com/images/I/41E0AvqYlFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F373KBDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F373KBDG",
     "description": "A patent-pending frame geometry optimizes weight distribution so this rolls smoothly loaded up to a high 110 lbs without wobbling. High-gloss, scratch-resistant coating resists chips and corrosion, and 2-inch heavy-duty urethane wheels glide on both carpet and hardwood without scratching floors.\n\nBeyond the 3 baskets, it includes 2 hanging cups and 3 hooks for supplies that don't fit neatly in a basket. Assembly uses just 12 identical screws and 2 tools, around 15 minutes, and it holds the highest rating in this whole comparison despite having no drawers at all.",
     "specs": [
       "3-tier open shelving, 110 lb capacity",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2344",
     "imageUrl": "https://m.media-amazon.com/images/I/317ADf-dMxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCV9YQLR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCV9YQLR",
     "description": "A near-identical value proposition to the Goovilla pick above, at a similar low price with one enclosed drawer plus open tiers.\n\nLow price with one enclosed drawer included.",
     "specs": [
       "3-tier with one drawer"
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1241",
     "imageUrl": "https://m.media-amazon.com/images/I/41qgAWlMj7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4281WTD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4281WTD",
     "description": "The first fully-enclosed multi-drawer organizer in this comparison, with 8 separate drawers for real supply category separation.\n\nThe highest price so far, but the only pick with full drawer organization across every tier.\n\nOnly pick with full 8-drawer enclosed organization.",
     "specs": [
       "8-drawer, fully enclosed organization"
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1241",
     "imageUrl": "https://m.media-amazon.com/images/I/51e-wJrocqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTK7W24V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTK7W24V",
     "description": "A color and cross-use alternative at the identical price and proven quality.",
     "specs": [
       "8-drawer, green finish"
@@ -334,7 +334,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "349",
     "imageUrl": "https://m.media-amazon.com/images/I/41f5SO4ZrBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDB1RTVS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDB1RTVS",
     "description": "4 fully enclosed drawers with a usable wooden top surface, a middle-capacity organizer between the single-drawer budget options and the full 8-drawer picks.\n\n4 fully enclosed drawers plus usable top workspace.",
     "specs": [
       "4-drawer, wooden top surface"
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/51cv3WLqkDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWC695GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWC695GD",
     "description": "5 fully enclosed drawers in a white finish, a genuine style alternative to the black-dominated field in this comparison.",
     "specs": [
       "5-drawer, white finish"

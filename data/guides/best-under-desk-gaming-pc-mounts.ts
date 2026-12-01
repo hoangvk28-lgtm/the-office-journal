@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "222 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31t8nBX+HEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBB2W47P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBB2W47P",
     "description": "\\n\\nBefore mounting a showcase gaming build under the desk, weigh honestly whether hiding RGB lighting and a tempered-glass panel out of sight actually fits your reasons for buying that build in the first place.\n\nIt leads this comparison on the strength of its balance between price and disclosed capacity, and it's worth weighing directly against the Heavy Duty Under Desk PC Holder before deciding.\n\nOn the other side, Under-desk placement hides RGB and glass-panel aesthetics you may have paid extra for.",
     "specs": [
       "Up to 66 lbs capacity",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "433 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31DzC4Wn1JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQR4DNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQR4DNJ",
     "description": "\\n\\nGaming PCs under sustained load generate the heaviest realistic thermal output of any PC type in this cluster, worth checking your case's specific cooling design tolerates the more limited airflow of an enclosed under-desk location during long gaming sessions.\n\nSet against the VIVO Heavy Duty Adjustable Under, the tradeoff here comes down to price versus disclosed weight capacity, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Enclosed under-desk placement adds real thermal risk under sustained gaming load.",
     "specs": [
       "Up to 77 lbs capacity",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "44 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5F8LUWzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWGZCWWX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWGZCWWX",
     "description": "\\n\\nIf your gaming tower carries a heavy graphics card, note that horizontal mounting can shift GPU sag differently since gravity now pulls in a different direction relative to the PCIe slot, worth weighing against vertical mounting for a GPU-heavy build.\n\nRelative to the Heavy Duty Under Desk PC Holder, this pick leans toward a different priority, whether that's a higher capacity rating, a lower price, or a mounting method suited to a different install situation.\n\nOn the other side, Horizontal orientation needs meaningfully more under-desk clearance.",
     "specs": [
       "Vertical or horizontal orientation",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "49 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41uzdCGRrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6YWLKQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6YWLKQH",
     "description": "\\n\\nAdditional RGB and lighting-control cables add real cable-management complexity beyond a standard PC's cable count, plan routing carefully before mounting a fully RGB-equipped build out of sight under the desk.\n\nCompared with the PUTORSEN Under Desk PC Mount for Full/Mid above, this pick trades some of that pick's proven track record for a different balance of price and capacity, worth weighing against your own priorities.",
     "specs": [
       "Max 66 lbs capacity",

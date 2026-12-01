@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "1,732 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3179Kj81G3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR",
     "description": "A genuine tri-band router including the 6GHz radio that defines the Wi-Fi 7 standard, appropriate for buyers wanting the real capability rather than a dual-band product carrying the Wi-Fi 7 label without 6GHz.\n\n5G ports across the board prevent the wired bottleneck that undermines many otherwise capable Wi-Fi 7 routers paired with gigabit-only LAN.\n\n5G ports avoid the wired bottleneck common on gigabit-only alternatives. 1-star rating, verify current reviews for firmware stability.",
     "specs": [
       "Tri-band, genuine 6GHz radio",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,401 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41u8VJ6j2gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8",
     "description": "This is a dual-band product, meaning it skips the 6GHz radio entirely, so verify that tradeoff matches your expectations before assuming full Wi-Fi 7 capability.",
     "specs": [
       "Dual-band (no 6GHz radio)",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "472 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415NxCTrJpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8",
     "description": "5G LAN ports, appropriate for buyers with fiber plans exceeding 1Gbps or a NAS setup wanting fast wired transfers.\n\n320MHz channel width support is genuine Wi-Fi 7 capability, though real-world 320MHz operation is less reliable in dense apartment environments than in a standalone house.\n\n5G LAN ports for a multi-gig wired network.",
     "specs": [
       "Tri-band with genuine 6GHz radio",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "92 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41iU+ggyo7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCQFVDNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCQFVDNJ",
     "description": "A higher BE12000 combined rating with a genuine 6GHz band, appropriate for buyers with a denser device count wanting more total capacity across bands.\n\nRemember that BE12000 is a combined theoretical sum across all bands, not a speed any single device will reach on its own.\n\nThe standout detail is that higher combined capacity for households with many simultaneous devices.",
     "specs": [
       "Tri-band with genuine 6GHz radio",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,373 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21--ly92xtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW27FNG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW27FNG3",
     "description": "A well-reviewed NETGEAR Nighthawk option, appropriate for buyers preferring NETGEAR's firmware and app ecosystem over TP-Link alternatives.\n\nThis is a dual-band product without the 6GHz radio, verify that tradeoff matches what you expect from a Wi-Fi 7 purchase.\n\nCompetitive price for the NETGEAR Nighthawk platform.",
     "specs": [
       "Dual-band (no 6GHz radio)",

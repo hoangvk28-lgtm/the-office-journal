@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fUouIn7dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW9PHCMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW9PHCMX",
     "description": "1InTheOffice Black Metal Bookends is our overall pick in this lineup. Metal bookends feature high-quality metal iron construction to make them sturdier and more long-lasting. Bookend’s thick design, not easily bent, is strong and heavy enough to hold your book upright, and the rounded corners design does not hurt your hand.\n\nHeavy duty bookends in t-shaped designed to hold the books properly without scratching your books, which is the main thing that distinguishes this pick from DRELIFAM Wood Handmade Book Ends to Hold Books Large Heavy Duty Bookends.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Metal bookends feature high-quality metal iron construction to make them sturdier and more long-lasting",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Y0JwwMJDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZXVQ59Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZXVQ59Z",
     "description": "DRELIFAM Wood Handmade Book Ends to Hold Books Large Heavy Duty Bookends is a strong alternative worth comparing directly against the top pick. The triangular design makes the bookend more stable. There are four silicone non slip pads at the bottom to prevent sideslip.\n\n1InTheOffice Black Metal Bookends lands in a similar spot overall, but the deciding factor between the two is the heavy book stoppers are made of sapele wood, so each one has a unique natural wood grain.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Strong stability",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bV509zc1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BQX0U96?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BQX0U96",
     "description": "STEELMASTER by BankSupplies 10-Inch Heavy Duty Bookends is the priciest pick in this lineup. These 10-inch bookends are functional with attractive style that is well suited to housing binders, magazines, and thicker manuals for use in the office or even at home. Constructed of sturdy, heavy gauge material, these black bookends are designed to stand up to daily use.\n\nAgainst 1InTheOffice Black Metal Bookends, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Versatile metal bookends",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uksy2zuJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PTWF1DF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PTWF1DF",
     "description": "Muso Wood Handmade Walnut Non-Skid Book Ends is a strong alternative worth comparing directly against the top pick. Made of premium american walnut wood, heavy sturdy metal on the bottom. The non-slip foam pads on the bottom prevent the bookends from sliding.\n\nSolid wood and iron combine to increase natural style, a detail worth checking closely before choosing between this and 1InTheOffice Black Metal Bookends.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends support",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PpSd7yVGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPGFWGLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPGFWGLH",
     "description": "VFINE Bookends 3 Pairs is the most affordable pick here that still clears the capability floor for this category. Made of heavy gauge steel with advanced stamping processing, strong and heavy enough to keep all your books neat and upright. Our metal book end with black flat paint surface electrostatic spray prolong service life of these bookends.\n\n1InTheOffice Black Metal Bookends covers similar ground, though these 8 inch metal bookend is sturdy enough to hold multiple size of books is what tips the choice one way or the other.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Made of heavy gauge steel with advanced stamping processing",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X-rCLbHnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JGLT7FT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JGLT7FT",
     "description": "HappyHapi 7 Pairs Book Ends is a strong alternative worth comparing directly against the top pick. T-shaped design and steel material enhance the stability and robustness of bookends. 3 Foam anti-skid pads at the bottom of the bookends, which prevent the book holder from sliding and won't scratch the shelves when you move the book stopper.\n\nSet next to 1InTheOffice Black Metal Bookends, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Sturdy metal bookends",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i4gkNC3XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTTTDJCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTTTDJCV",
     "description": "Brother QL-820NWBC Ultra Flexible Label Printer with Multiple Connectivity is our overall pick in this lineup. Ultra-fast, up to 110 standard address labels per minute with black text at 300 dpi.\n\nBrother PT-M95 P-Touch Monochrome Label Maker Bundle lands in a similar spot overall, but the deciding factor between the two is print black/red labels using dk-2251.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Flexible connectivity - the ql-820nwbc network label printer features WiFi bluetooth wireless technology",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415uj3o2htL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QXY689D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QXY689D",
     "description": "Brother PT-M95 P-Touch Monochrome Label Maker Bundle is a low-cost pick that doesn't skip the essentials. Brother p-touch pt-m95 label maker this p-touch labeler is lightweight, portable, and easy to use. Get your home and home office organized and personalized add a custom touch to all your items, from files and folders in your home office to school projects and gift bags at home.\n\nBrother QL-820NWBC Ultra Flexible Label Printer with Multiple Connectivity lands in a similar spot overall, but the deciding factor between the two is the pt-m95 can print 1 or 2 lines of text and includes 8 deco mode patterns, 9 ty.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Brother p-touch pt-m95 label maker this p-touch labeler is lightweight",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DEyi2t0NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QXZ7ZRD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QXZ7ZRD",
     "description": "Brother P-Touch, PTD210, Easy-to-Use Label Maker Bundle is a strong alternative worth comparing directly against the top pick. Portable, use it on the go or at your desk. Genuine tapes from brother for the home and office.\n\nSet next to Brother QL-820NWBC Ultra Flexible Label Printer with Multiple Connectivity, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "So many uses",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CM-KARXXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B3NDQ86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B3NDQ86",
     "description": "Samstar Desk File Organizer is the top pick in this comparison. Unique 3+2 shelves design: 3 tier sliding trays are well suited to storage all your documents, file folders and other desk accessories, 2 upright section is ideal for place your other paper/letters vertically. Made of sturdy metal steel mesh with smooth edge and professional black finish, more durable and stable, strong enough to hold all your files and sundries.\n\nSet next to FANXIYQ 4-Tier Acrylic Paper Tray Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Unique 3+2 shelves design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fxHlhhtSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4",
     "description": "FANXIYQ 4-Tier Acrylic Paper Tray Organizer is a strong alternative worth comparing directly against the top pick. 4 Spacious tiers let users organize homework, lesson plans, art supplies, office documents, and stationary. Made from 5mm industrial-grade acrylic, these trays resist warping and support heavy stacks of textbooks, documents, and craft materials.\n\nSimply stack the trays and start organizing instantly, which is the main thing that distinguishes this pick from Samstar Desk File Organizer.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "4 Spacious tiers let users organize homework",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CeE29c0tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2D4JBJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2D4JBJ4",
     "description": "Gawerk 5-Section Vertical Desktop Organizer is a strong alternative worth comparing directly against the top pick. You can arrange the clutter on the desktop neatly, save space and keep the desktop clean.\n\nSamstar Desk File Organizer covers similar ground, though open design, allowing for quick retrieval and hassle-free document distribution is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "9.25\" L x 8.78\" w x 7.28\" h",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61WfW0WLsqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG",
     "description": "Marbrasse 6 Tier Paper Organizer Letter Tray is a strong alternative worth comparing directly against the top pick. Unique portable handle design which makes the paper sorter organizer very convenient to move and place where you need it! 6-Tier layered design and large capacity make the paper organizer become an ideal choice for managing all kinds of letter-size letters, paper, books, bills, etc.\n\nAgainst Samstar Desk File Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "New upgrade design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514gh6zAZHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CF5D4Z1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CF5D4Z1V",
     "description": "LEKETREE Desk Organizers and Accessories is a strong alternative worth comparing directly against the top pick. The leketree desk organizer has 5 sliding trays and side file shelves, which can help you quickly distinguish between files and items in each compartment, making accessing items more efficient. The vertical spatial structure design can accommodate more items, save desktop space, and facilitate office work.\n\nSet next to Samstar Desk File Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Improve your work efficiency",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is a strong alternative worth comparing directly against the top pick. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nAgainst Samstar Desk File Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5 tier letter tray with handle pull out trays",

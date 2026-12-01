@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,467 Amazon ratings",
     "reviews": "3,467 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31rIE-toOYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GRY1W93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GRY1W93",
     "description": "Explicitly listed as active-PFC compatible, meaning it's designed to work cleanly with the APFC power supplies found in essentially all modern desktop PCs, avoiding the buzzing and overheating that modified sine wave units can trigger on this exact hardware. Up to 73 minutes of runtime at 100W gives real headroom for a full desktop setup during an outage., this commands the 30-50% premium pure sine wave designs typically carry over modified sine wave, worth it specifically because APFC power supplies are now the desktop standard, not a niche case.",
     "specs": [
       "1500VA/900W, pure sine wave",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,579 Amazon ratings",
     "reviews": "1,579 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41mMZ5UlDyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0779KYKLB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0779KYKLB",
     "description": "A lower-capacity pure sine wave option at a meaningfully lower price than the 1500VA model, a reasonable middle ground if your APFC equipment load is a single PC plus monitor rather than a full multi-device desktop setup.\n\nStill APFC compatible, so you get the buzzing/shutdown-avoidance benefit without paying for headroom you don't need.\n\nGenuine APFC compatibility at this capacity tier. That said, less headroom than the 1500VA model for larger setups.",
     "specs": [
       "1000VA/600W, pure sine wave",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 11,256 Amazon ratings",
     "reviews": "11,256 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31DYxDN0bTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00429N19W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00429N19W",
     "description": "AVR is bundled in, correcting moderate brownouts without draining the battery, a genuine complement to the pure sine wave output for APFC equipment.\n\n12 outlets and UL certification round out a well-equipped mid-tier pick at a lower price than the top APC option.",
     "specs": [
       "1500VA/1000W, PFC sinewave",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 2,382 Amazon ratings",
     "reviews": "2,382 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nDi+6Lz+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00429N192?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00429N192",
     "description": "A more affordable 1000W-class PFC sinewave alternative to the APC BR1000MS, useful if you want CyberPower's ecosystem or a lower price point at a similar capacity tier.\n\nLower rating than its sibling products in this guide, worth weighing against the price savings if APFC compatibility at this capacity is your main requirement.",
     "specs": [
       "PFC sinewave output",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 896 Amazon ratings",
     "reviews": "896 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/317PvPHMHKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00429N18S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00429N18S",
     "description": "The lowest-capacity pure sine wave pick in this guide, appropriately sized for a single APFC-equipped PC without extra peripherals rather than a full multi-monitor desktop setup.\n\nStill PFC sinewave, so you avoid the buzzing/shutdown risk on modern power supplies without paying for capacity you won't use.\n\nThe standout detail is that appropriately sized for a single-PC setup. Balancing that out, lowest capacity in this guide, not for multi-device loads.",
     "specs": [
       "850VA PFC sinewave",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 602 Amazon ratings",
     "reviews": "602 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/319TmSlbEUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077Y62GSJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077Y62GSJ",
     "description": "A genuine step up to line-interactive topology with SmartConnect cloud monitoring, worth the significantly higher price if you want remote visibility into UPS health and battery status rather than just an in-room LCD.\n\nThe highest price in this guide by a wide margin, this is a workstation/server-grade pick, not the right choice for a simple desktop setup that just needs APFC compatibility.\n\nSmartConnect remote monitoring, useful for unattended equipment.",
     "specs": [
       "1500VA/900W, line-interactive, pure sine wave",
@@ -365,7 +365,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,399 Amazon ratings",
     "reviews": "1,399 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41lBJ4oYPfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5QSYK69?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5QSYK69",
     "description": "A lithium-battery-based alternative to the traditional lead-acid designs used by the APC and CyberPower picks in this guide, lithium batteries generally handle heat and charge cycles better over the long term, worth considering if longevity matters more than upfront cost.\n\nStill pure sine wave, so APFC compatibility holds versus the APC 1000VA pick.\n\nCompetitive price at this capacity tier. Both are worth keeping in mind before deciding.",
     "specs": [
       "1000VA/800W, lithium battery, pure sine wave",

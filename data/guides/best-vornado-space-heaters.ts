@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31w8P8D3oqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNNK8LPR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNNK8LPR",
     "description": "Vornado Rise 20H (2026) Whole Room Tower Heater is the top pick in this comparison. Experience peace of mind with the Vornado rise 20h tower heater, designed with essential safety elements such as tip over protection, a 2-stage auto shutoff, and a cool-touch casing. This versatile heater is equipped with three distinct heat settings, allowing you to customize your comfort level with ease.\n\nThe gap between this and Vornado AVH10 (2026) Space Heater isn't in the essentials, it shows up in transitioning from heat to cool is effortless with the rise 20h's fan-only mode.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Experience peace of mind with the Vornado rise 20h tower heater",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fhS1lkuBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK5XX2VQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK5XX2VQ",
     "description": "Vornado AVH10 (2026) Space Heater is a strong alternative worth comparing directly against the top pick. Experience whole-room warmth with vortex heat circulation that gently distributes heat throughout small to medium-sized spaces, just like a mini forced-air furnace. Enjoy personalized comfort with 2 quiet heat settings plus a fan-only mode for year-round use.\n\nWeighing this against Vornado Rise 20H (2026) Whole Room Tower Heater, our standards are high, and so are your expectations ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Smart space heater automatically senses how much heat",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lUWdFO0yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNPBF5YJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNPBF5YJ",
     "description": "Vornado MVH Space Heater (2026) is a strong alternative worth comparing directly against the top pick. The Vornado heater uses vortex heat circulation to gently and evenly warm all the air in small to medium-sized rooms, working like a mini forced-air furnace. Built for safe operation, this portable heater includes a cool-touch exterior, tip-over protection, and an automatic shut-off system.\n\nChoose from 3 heat modes (low, medium, high) to customize warmth and energy use, which is the main thing that distinguishes this pick from Vornado Rise 20H (2026) Whole Room Tower Heater.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Vornado heater uses vortex heat circulation to gently",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419b4scl4nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM4LNM5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM4LNM5L",
     "description": "Vornado VMHI500 (2026) Metal Space Heater is a strong alternative worth comparing directly against the top pick. Transform your space with the vmhi500's innovative vortex heat circulation. Prioritize safety with the vmhi500’s advanced features.\n\nAgainst Vornado Rise 20H (2026) Whole Room Tower Heater, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Transform your space with the vmhi500's innovative vortex heat circulation",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ra6Wd2jcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK5WWK7P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK5WWK7P",
     "description": "Vornado VH10 (2026) Space Heater is a strong alternative worth comparing directly against the top pick. Gently heat all in the air in a small to medium-sized room through vortex heat circulation without using intense heat, similar to how a forced air furnace works, just on a smaller scale. Choose from 2 heat settings for efficient, adjustable warmth and energy-saving performance in any room or small space.\n\nSet next to Vornado Rise 20H (2026) Whole Room Tower Heater, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Gently heat all in the air in a small",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514paOhFcaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNQJ1QFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNQJ1QFK",
     "description": "Vornado VC-01 Ceramic Heater with Velocity Tuned Heat® is a strong alternative worth comparing directly against the top pick. Unlike standard ceramic heaters, the Vornado vc-01 uses velocity tuned heat to project hotter heat that moves faster and travels farther. Designed with selectable personal or whole room modes and 15° tilt adjustment, this ceramic electric heater adapts to your comfort needs.\n\nSet next to Vornado Rise 20H (2026) Whole Room Tower Heater, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Unlike standard ceramic heaters",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dCFHZ0xgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNNYCBP1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNNYCBP1",
     "description": "Vornado Velocity CUBE 5 OSC Whole Room Space Heater with 70o Oscillation is a strong alternative worth comparing directly against the top pick. Experience next-level heating with velocity tuned heat technology that delivers hotter heat, moving faster and traveling farther than traditional space heaters. The velocity cube 5 osc electric heater combines 70° oscillation, 3 heat settings, and a fan-only mode for all-season use.\n\nVornado Rise 20H (2026) Whole Room Tower Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Experience next-level heating with velocity tuned heat technology that delivers hotter heat",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E5WHVC29L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK5YDP2M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK5YDP2M",
     "description": "Vornado TAVH10 (2026) Space Heater with Remote is the priciest pick in this lineup. The tavh10 space heater intelligently senses how much heat and circulation is needed to maintain a set temperature, and makes adjustments automatically so that you don't have to. Set your comfort using the lcd screen and touch-sensitive controls to select between the 2 heat settings, fan only option, and 12-hour timer to tailor heat output and energy consumption.\n\nVornado Rise 20H (2026) Whole Room Tower Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Tavh10 space heater intelligently senses how much heat",

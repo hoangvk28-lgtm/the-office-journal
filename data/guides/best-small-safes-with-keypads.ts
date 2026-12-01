@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "Beyond the keypad and emergency key, this confirms a rare third access path: a Type-C interface accepting an external power bank if the internal batteries die, meaning a dead battery never fully locks you out. The keypad itself controls entry to the largest capacity in this comparison, with a removable shelf inside.\n\nTwo emergency override keys back up the keypad as a second fallback beyond the USB-C option, and pre-drilled mounting holes let you anchor the safe the keypad is protecting.\n\nLargest capacity in this comparison.",
     "specs": [
       "3 access paths: keypad, key, USB-C power backup",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "71-inch steel reinforcement bolts and hidden hinges back the keypad-controlled door.\n\nPersonal password or emergency key both work for daily or backup access, and pre-drilled installation holes let you fix it under a closet, drawer, or table, giving you the dead-battery protection without the larger unit's capacity or price.\n\nUSB-C backup power in a more compact, lower-cost footprint than the larger Bonsaii pick. Both are worth keeping in mind before deciding.",
     "specs": [
       "3 access paths: keypad, key, USB-C power backup",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3167",
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "The keypad here gives more feedback than most: an indicator light confirms whether your entry was correct, and a separate red light warns before the battery actually dies rather than leaving you guessing. Three wrong entries trigger a 5-minute lockout, genuine deterrent behavior against code guessing.\n\nAn automatic interior light switches on for 30 seconds on keypad entry, and reinforced alloy steel with pry-resistant concealed hinges backs the security, with 2 unlock ways (keypad or emergency key) built in.",
     "specs": [
       "Correct-entry indicator light, low-battery warning light",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "8214",
     "imageUrl": "https://m.media-amazon.com/images/I/41RK6qkncSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q",
     "description": "Three operation indicator lights confirm keypad status at a glance, and an adjustable, removable interior shelf lets you reconfigure the layout for what you're actually storing, a genuine flexibility advantage. Two emergency override keys back up the keypad specifically for forgotten passcodes or dead batteries.\n\nA carpeted floor protects items from scratches, and pre-drilled mounting holes with four included expansion bolts let you mount to wall, floor, or shelf, though this requires 4 AA batteries not included.\n\nAdjustable interior shelf uniquely reconfigures for varied storage needs among keypad picks. That said, requires separately purchased AA batteries.",
     "specs": [
       "3 operation indicator lights, adjustable removable shelf",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3891",
     "imageUrl": "https://m.media-amazon.com/images/I/31NRp-xRm+S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U",
     "description": "This is the only pick here confirming a full interior light rather than just a status indicator, useful for seeing what's stored inside without pulling everything out into better lighting. Two override keys ensure access even if the keypad ever fails entirely.\n\n78 cubic feet with the widest interior in this comparison, digital combination access covers laptops, cash, and small valuables, though this is explicitly stated as not a fireproof safe and is California DOJ certified as a gun safe.",
     "specs": [
       "Confirmed full interior light",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "This keypad accepts two entirely separate codes simultaneously, a genuine differentiator most single-code keypads here don't offer, useful for shared access without sharing one credential. A documented 4-step setup process walks through installing AA batteries, pressing reset, and entering your new code within 15 seconds.\n\nSPCC steel construction with 18mm dual locking bolts backs the keypad-controlled door, and the package includes a full printed manual to guide the multi-code setup process.\n\nOnly keypad pick here confirming genuine dual-code support.",
     "specs": [
       "Accepts 2 separate access codes simultaneously",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "A magnetic auto-locking door is the standout keypad-adjacent feature here: it locks itself the moment you close it, so you never accidentally leave the safe unlocked after entering your code and removing items. Reinforced solid steel construction with dual door locking bolts backs the physical security.\n\nTwo emergency keys ship as a keypad backup, and pre-drilled mounting holes with included bolts let you anchor it, at the lowest price among the keypad options here.\n\nThe standout detail is that lowest price in this comparison. Balancing that out, no confirmed low-battery warning, no dedicated interior light.",
     "specs": [
       "Magnetic auto-locking door",
@@ -372,7 +372,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "187",
     "imageUrl": "https://m.media-amazon.com/images/I/41BeFzmCRBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F98ZD7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F98ZD7P4",
     "description": "A customizable 3-8 digit password is the most flexible code length in this comparison, letting you choose a longer, harder-to-guess password rather than a fixed 3-4 digit format. Reinforced solid steel wall structure with double solid door bolts backs the security.\n\nTwo expansion bolts and four pre-drilled mounting holes make this mountable, and a magnetic lock auto-locks for convenience, with two emergency keys included as a keypad backup if the code is forgotten.\n\nMost flexible password length in this comparison, from 3 to 8 digits.",
     "specs": [
       "Customizable 3-8 digit password length",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WZB-QvgQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V6M3PDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V6M3PDX",
     "description": "Amazon Basics Ceramic Space Heater is the top pick in this comparison. Choose from three settings to suit your needs - high (1500w), low (900w), or fan only for air circulation without heat. 5“h, this space heater is easy to move and well suited to your home, office.\n\nWeighing this against GiveBest Space Heater, built-in tip-over protection, overheat protection, and a power indicator light for safe operation ends up being the detail that matters most for most buyers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Customizable heating options",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kcwsiE0zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7",
     "description": "GiveBest Space Heater is a strong alternative worth comparing directly against the top pick. 2 In 1 heater fan: this ceramic heater offers dual heating modes (1500w/750w) plus a cool air fan, making it ideal for both winter and summer. These heaters are made of v0 flame retardant material avoiding any fire hazard.\n\nAmazon Basics Ceramic Space Heater covers similar ground, though upgrade ABS material applied, which is more flame resident is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "2 In 1 heater fan",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513K8M38uxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML",
     "description": "DREO Space Heater is the top-tier pick in this comparison. Dreo goes beyond the unexpected to deliver peace of mind with every room heater. This portable heater handle makes it easier to carry and is equipped with multiple heating levels and modes to heat as you like (power heat, eco, fan only).\n\nAmazon Basics Ceramic Space Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Dreo space heaters for indoor combines hyperamics 1500w",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ARnx-F3RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F192PKMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F192PKMF",
     "description": "Space Heater, WINHL Portable Electric Heaters for Indoor Use, 70°Oscillation is a strong alternative worth comparing directly against the top pick. The indoor small-space heater features advanced ptc ceramic heating technology, providing rapid heat-up in seconds and delivering continuous warmth to small spaces. This portable heater supports wide-angle automatic oscillation, ensuring even heat distribution and expanding the heating coverage area, so every corner of the room stays warm.\n\nSet next to Amazon Basics Ceramic Space Heater, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Efficient and fast heating",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wWEYQMI2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH2GCD7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH2GCD7V",
     "description": ", Easily switch between high heat and low heat modes for customizable comfort and energy-saving use.\n\nAmazon Basics Ceramic Space Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Instant warmth in 2 seconds",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vedQRvSEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG8DX1J1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG8DX1J1",
     "description": "ASNUG Space Heater is the most affordable pick here that still clears the capability floor for this category. This space heater for indoor use is designed with a silent mode and energy efficiency, operating with minimal noise to ensure it doesn’t disturb your rest, making it ideal for the bedroom. Our small space heater is crafted from high-temperature resistant, flame-retardant materials.\n\nJust press to start or stop, which is the main thing that distinguishes this pick from Amazon Basics Ceramic Space Heater.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Efficient & quiet heating",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P7raTXyrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFBD1MDM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFBD1MDM",
     "description": "JIBUFI Portable Space Heater for Indoor Use with 70° Oscillation and Remote is a strong alternative worth comparing directly against the top pick. This space heater delivers 1500w power for quick and warmth. Etl certified with features like tip-over and protection, along with an enhanced safety plug.\n\nAgainst Amazon Basics Ceramic Space Heater, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Rapid heating",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KyZzIEruL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP",
     "description": "What sold us on Carverall K15 Pro Laser Engraver 10W-Laser Engraving Machine is simple. Truly beginner-friendly, free software, AI & offline control - hate complicated software and messy wiring? 500,000+ users, lifetime support & creative community - nervous about setup or getting stuck mid-project?\n\nTrue 10w power, 300+ materials & stays cool - worried about inflated power and overheating ruining long jobs? Compact a4 workspace, no project limits - worried a laser engraver will hog your desk or limit your projects? Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Truly beginner-friendly, free software, AI & offline control - hate complicated",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Xz-SgweL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8",
     "description": "Creality Falcon 10W Laser Engraver Machine is the pick that surprised us most in this lineup. The creality falcon 10w laser engraver and cutter machine delivers an effective power of 72w, effortlessly cutting through 12mm wood boards and 5mm black acrylic in one pass. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.\n\nThis cutter and engraver machine has an anti-uv filter acrylic on the end of the laser module, which can reduce 97% of ultraviolet rays, effectively preventing it from harming you and your eyes. The laser engraving machine compatible with lightburn (win 7 / win 8/ win 10/win xp system) and lasergrbl (window /mac /linux system). Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Creality falcon 10w laser engraver and cutter machine delivers an effective",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5123zwl-ntL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHHFHSG1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHHFHSG1",
     "description": "Dig into the spec sheet and Creality Falcon 5W Laser Engraver Machine holds up. The laser engraver machine offers a larger working area of 400x415mm for you to engrave and cut larger materials in one go. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.",
     "specs": [
       "Laser engraver machine offers a larger working area of 400x415mm",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RRzcmVerL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF",
     "description": "Dig into the spec sheet and ACMER S1 Laser Engraver Machine holds up. Hate complicated software, confusing settings, or messy workflows? Acmer s1 laser engraver machine with 6000mw diode laser power, 48w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nOn top of that, Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. A strong contender once you look past the headline spec.",
     "specs": [
       "Hate complicated software, confusing settings, or messy workflows",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tvvnhtgvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQBD23H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQBD23H",
     "description": "ACMER S1 Laser Engraver Machine is the pick that surprised us most in this lineup. The engraver is fully optimized for acmerstudio, our self-developed engraving software, which is free to use and ready right out of the box. Acmer s1 laser engraver machine with 2500mw diode laser power, 24w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nIt doesn't stop there either. Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. That combination alone makes it worth a second look.",
     "specs": [
       "Engraver is fully optimized for acmerstudio, our self-developed engraving software, which",

@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "This sensor detects general particulate concentration, not VOCs or CO2 specifically, a good reading means clear particulate air, not necessarily an absence of odor-causing compounds.\n\nAuto and Eco modes adjust fan speed automatically. Both are worth keeping in mind before deciding.",
     "specs": [
       "Air quality monitor with Auto and Eco modes",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,559 Amazon ratings",
     "reviews": "3,559 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31K9NLoXncL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN2MGV5H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN2MGV5H",
     "description": "An air quality sensor paired with HEPASilent high-airflow technology, useful for a large room where the sensor-driven auto mode needs to ramp fan speed up quickly when triggered.\n\nA sensor-driven auto mode saves energy and noise when air is clear, but understand the fan runs slower during those periods too, a real tradeoff versus running at a fixed high speed continuously.",
     "specs": [
       "Air quality sensor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "App-based sensor history helps you spot patterns in your room's particulate levels over time, more useful than a single on-unit reading in the moment.\n\nThat said, higher price than budget alternatives.",
     "specs": [
       "Smart app control with sensor feedback",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "Running at a manually chosen fixed speed avoids the fan-ramp-down tradeoff of sensor-driven auto mode entirely, a reasonable choice if you prefer predictable, consistent airflow.",
     "specs": [
       "True HEPA H13, 99.97% particulate removal",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 31,954 Amazon ratings",
     "reviews": "31,954 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wb8TGSnPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L",
     "description": "An indicator light shows general air quality status at a glance, useful for a quick check without needing to open an app or read a numeric display.\n\nSensor-driven auto mode with at-a-glance indicator light.",
     "specs": [
       "Sensor-driven auto mode with indicator light",

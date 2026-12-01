@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412SvBqPdfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJQKQYWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJQKQYWS",
     "description": "ToLife Dehumidifier is the top pick in this comparison. Upgrade high efficient dehumidification: dehumidifier utilize semi conductor condensation technology, ensuring quiet operation while effectively extracting moisture from the air. The dehumidifiers for home offers a powerful mode that efficiently reduces humidity, allowing for quick and effective moisture elimination.\n\nCompared with NineSky Dehumidifiers for Home, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: seven color options for amblance lighting: this dehumidifier comes in 7 different colors that are constantly changing.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Upgrade high efficient dehumidification: dehumidifier utilize",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nmh1gasmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2D6YRJ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2D6YRJ5",
     "description": "NineSky Dehumidifiers for Home is a strong alternative worth comparing directly against the top pick. Quiet & high-efficiency dehumidifier: adopting next-generation semiconductor cooling technology, efficient moisture removal while maintaining ultra-low noise operation. Smart auto shut‑off protection: our dehumidifiers for home is equipped with an intelligent auto-shutoff feature, immediately cutting off power when the water tank is full or not properly installed.\n\nAgainst ToLife Dehumidifier, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: remove humidity, say goodbye to dampness: this dehumidifier for basement quickly removes moisture, absorbing up to 34 oz per day (tested at 86°f, 80% rh) and effectively effectively improving air quality.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Quiet & high-efficiency dehumidifier: adopting next-generation",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417Ro6HlE5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM",
     "description": "BEDRED Dehumidifier is a strong alternative worth comparing directly against the top pick. Semiconductor dehumidifiers use thermoelectric cooling to remove moisture from the air. Our home dehumidifier features intelligent auto-shutoff, automatically powering down when the water tank is full.\n\nSet it next to ToLife Dehumidifier and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: our dehumidifier features a captivating 7-color ambient light, allowing you to bathe your room in a spectrum of soothing hues.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Semiconductor dehumidifiers use thermoelectric cooling to remove",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CHyXFmX0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6GQ7B3Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6GQ7B3Q",
     "description": "OWAAE Dehumidifier for Home with Auto Shutoff Sleep Mode is a strong alternative worth comparing directly against the top pick. Effective moisture control for home use: owaae dehumidifier is designed to reduce excess moisture and help maintain comfortable humidity levels in everyday living spaces. Ultra-quiet operation for bedrooms and nighttime comfort: with a low-noise sleep mode operating under 30 db, this dehumidifier for bedroom use runs quietly through the night without disrupting sleep.\n\nSet it next to ToLife Dehumidifier and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: reliable performance in bathrooms and enclosed spaces: optimized for enclosed areas where humidity tends to build up, this dehumidifier for bathroom use helps manage moisture caused by steam and daily activities.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Effective moisture control for home use: owaae dehumidifier is",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qQyRNwbNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4PD3FY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4PD3FY4",
     "description": "UBBO 95oz Dehumidifiers for Home is the most affordable pick here that still clears the capability floor for this price tier. 2l/day boosted by dual semiconductor condensers, the ubbo dehumidifier delivers nearly twice the efficiency of conventional models. Designed for bedrooms and quiet spaces, this dehumidifier operates at a whisper-quiet 35 db in sleep mode, so silent, you’ll barely notice it’s on.\n\nSet it next to ToLife Dehumidifier and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: auto shut-off & overflow protection: the ubbo dehumidifier automatically stops operation once the water tank is full, preventing any overflow.\n\nThis one is the right call if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Dual semiconductor conderser dehumidifier: up to 1.2l/day boosted",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21VmSDJgC7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5V2YZPZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5V2YZPZ",
     "description": "Waykar 80 Pints 5000 Sq. Ft 2025 Energy Star Dehumidifier for Basement is the priciest pick in this lineup. Distributes dry air evenly across the room, helping cover every corner and reduce uneven humidity levels.\n\nIt sits close to ToLife Dehumidifier on paper, so the real decision comes down to a specific detail rather than a big capability gap: unlike many standard dehumidifiers limited to a minimum of 40% rh, this unit can reach as low as 30%, offering a wider and more flexible control range.\n\nThis one is the right call if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Quickly removes excess moisture from basements, bathrooms",

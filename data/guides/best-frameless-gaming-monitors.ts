@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LnKZhJNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH",
     "description": "SANSUI 32 Inch Curved 240Hz Gaming Monitor High Refresh Rate is the strongest all-around choice here. 32 Inch curved 1500r gaming monitor, 240hz high refresh rate for gameplay. 240Hz refresh rate, full HD 1920*1080p resolution, 1ms mprt response time, built-in freesync technology, anti-flicker, low blue light.\n\n4 up to 240hz, earphone jack, no speakers built-in is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32 Inch curved 1500r gaming monitor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bJWmY458L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL",
     "description": "SANSUI 24 Inch Curved 160Hz Gaming Monitor, 1500R Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer. Up to 160hz refresh rate, mprt 1ms response time, freesync compatibility.\n\n7m display colors, HDR, a detail worth checking closely before choosing between this and SANSUI 32 Inch Curved 240Hz Gaming Monitor High Refresh Rate.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516kjOUynNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMZPV7FS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMZPV7FS",
     "description": "5 Inch is a strong alternative worth comparing directly against the top pick. 5-inch gaming monitor combines high resolution with an impressive 200hz refresh rate. Exceptional gaming experience - lxz PC monitors utilize adaptive-sync technology for smooth, tear-free gaming experiences, eliminating lag and input delays.\n\nAgainst SANSUI 32 Inch Curved 240Hz Gaming Monitor High Refresh Rate, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "200Hz PC monitor - lxz 24.5-inch gaming monitor combines",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yYgMFvl5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9MK23S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9MK23S7",
     "description": "Acer 27in FHD 1920x1080 IPS 120Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. The acer kb272 g0bi 27\" monitor with 1920 x 1080 full HD resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Get fast refresh rates thanks to the adaptive-sync support (freesync compatible) product that matches the refresh rate of your monitor with your graphics card.\n\n: fast response time of 1ms enhances the experience.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "images",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Oyz2tX33L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJVK87Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJVK87Y7",
     "description": "Acer Nitro 27in QHD 2560x1440 Curved 180Hz Gaming Monitor EDA270U Pbmiipx is a strong alternative worth comparing directly against the top pick. 27\" Wqhd (2560 x 1440) 1500r curved widescreen gaming monitor. Vesa mounting compliant (75 x 75mm).\n\n0 & 1 x audio out (display port and HDMI cable included) ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27\" Wqhd (2560 x 1440) 1500r curved widescreen gaming monitor",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GL8+Rm3LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDP95J7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDP95J7T",
     "description": "ArcticPro 22 Inch Gaming Monitor 144Hz is a strong alternative worth comparing directly against the top pick. Enjoy the crystal-clear image quality of arcticpro fhd computer monitor with a sharp 1920x1080p full HD resolution, providing more vivid colors and sharper details. The monitor features a maximum refresh rate of 144hz and a rapid response time, designed for both daily work and gaming.\n\nAgainst SANSUI 32 Inch Curved 240Hz Gaming Monitor High Refresh Rate, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Full HD resolution",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WtPyXa0eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQY3VDCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQY3VDCX",
     "description": "SEDETA Farmhouse Corner Desk for Small Space is the top pick in this comparison. This corner desk for small space features a triangular design to make the most of your corner space.\n\nArmocity Corner Desk Small Desk with Outlets Corner Table for Small Space is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Sturdy & durable construction",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516e-euu-oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z8721Z5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z8721Z5",
     "description": "Armocity Corner Desk Small Desk with Outlets Corner Table for Small Space is a strong alternative worth comparing directly against the top pick. This corner desk with outlets and USB ports features an integrated power strip with 2 ac outlets and 3 USB ports, making it easy to charge a laptop, phone, tablet, desk lamp, or printer without an extra power strip. Designed as a triangle corner desk, this compact table fits neatly into bedroom corners, living rooms, or home offices.\n\nAgainst SEDETA Farmhouse Corner Desk for Small Space, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Corner desk with outlets and USB ports",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VXwmbKc1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KV8WX5Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KV8WX5Z",
     "description": "Tangkula White Corner Desk is a strong alternative worth comparing directly against the top pick. Featuring the special corner design, the computer desk can make full use of the limited space through perfectly fitting in wall corners. Spacious tabletop is capable of accommodating your laptop, notebooks, lamp, etc.\n\nWeighing this against SEDETA Farmhouse Corner Desk for Small Space, with detailed manual, the whole assembling process is relatively easy and effortless ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Triangle corner design",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yIUDDxUrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GTM8ZLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GTM8ZLW",
     "description": "Armocity Corner Small Desk with Outlets Corner Table for Small Space Industrial is a strong alternative worth comparing directly against the top pick. This corner desk with outlets and USB ports features an integrated power strip with 2 ac outlets and 3 USB ports, making it easy to charge a laptop, phone, tablet, desk lamp, or printer without an extra power strip. Designed as a triangle corner desk, this compact table fits neatly into bedroom corners, living rooms, or home offices.\n\nAgainst SEDETA Farmhouse Corner Desk for Small Space, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Corner desk with outlets and USB ports",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ER7DwysZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY39DJT7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY39DJT7",
     "description": "DurayLoly 63\"Triangular Corner Desk with Hutch, Ample Storage for Small Room is the top-tier pick in this comparison. Measuring width 36 * height 63. Features multi-tier shelves for printers and books, practical drawers for supplies, a headphone hook, and three storage drawers.\n\nWe understand the importance of convenience and efficiency, which is the main thing that distinguishes this pick from SEDETA Farmhouse Corner Desk for Small Space.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Measuring width 36 * height",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jLqE8+3jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCCHH9CH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCCHH9CH",
     "description": "VENNQD Corner Desk with 6 Fabric Drawers Shelves for Small Space Computer Desk is a strong alternative worth comparing directly against the top pick. This corner computer desk comes with 90 degrees triangle design to make use of small space, providing ample space for writing, working, makeup and other activities. Charging station and LED lights equipped with 2 ac outlets, 2 USB ports, this computer desk with shelves can easily charge your phones, gaming gear, printer and other office devices, avoiding cluttered wires.\n\nAgainst SEDETA Farmhouse Corner Desk for Small Space, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Corner computer desk comes with 90 degrees triangle design to make use of small space",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p8GU3SdKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1QDPH81?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1QDPH81",
     "description": "VENNQD Corner Desk with Drawers Shelves for Small Space 90 Degrees Triangle is a strong alternative worth comparing directly against the top pick. This corner computer desk features a 90° triangular design to maximize unused corner space. Equipped with 2 ac outlets and 2 USB ports, this computer desk with shelves can easily charge your phones, gaming gear, printers and other office devices to avoid cluttered wires.\n\nShelves made of fsc-certifiedwood, which is the main thing that distinguishes this pick from SEDETA Farmhouse Corner Desk for Small Space.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Corner triangle desk for small spaces",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411I5F3wI5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVXLBQ72?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVXLBQ72",
     "description": "Pamray 40 Inch L Shaped Computer Desk with Reversible Side Storage Shelves is a low-cost pick that doesn't skip the essentials. The l-shaped design enlarges the desktop space that provides spacious workstation for printers and other items, meeting your needs for home office, writing, studying, gaming, etc. The side shelf of the computer desk can be installed on the left or right side according to your space layout.\n\nAgainst SEDETA Farmhouse Corner Desk for Small Space, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Ample desktop space",

@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Le3Kt7hgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNTN886Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNTN886Y",
     "description": "POP Keys is the one keyboard in this list that uses mechanical switches, described by Logitech as typewriter-style mechanical keys, paired with the compact POP Mouse over Bluetooth. That makes it the closest thing to an actual mechanical keyboard and mouse combo currently sold as a matched set.\n\nThe mouse itself is a standard optical Bluetooth mouse, not a mechanical-switch mouse, since mechanical mice with true mechanical click mechanisms are a separate, much smaller category. Emoji shortcut keys and a compact, colorful design lean more toward personal and creative use than a serious productivity or gaming setup.",
     "specs": [
       "Wireless keyboard, Bluetooth connection",
@@ -215,7 +215,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31qNb+bxSwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDWP1D58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDWP1D58",
     "description": "Worth being direct about this one, the K668 is a mechanical keyboard with hot-swappable red switches and sound-absorbing foam, but the current listing does not include a bundled mouse despite this guide's combo theme. It's included because it's a strong mechanical board at a low price, and pairing it yourself with a separate mouse is often the more honest path to a real mechanical keyboard setup.\n\nWith 108 keys, 4 extra hotkeys, and two sets of mixed-color keycaps, it's built for buyers who want to customize their setup rather than accept a generic bundled mouse of unknown quality.",
     "specs": [
       "108-key full layout with 4 extra hotkeys",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41khzfsV4mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CF3VGQFL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CF3VGQFL",
     "description": "Like the K668 above, this Redragon board is a real hot-swappable mechanical keyboard with red switches and double-shot PBT keycaps, but its current listing also doesn't include a mouse. It's the cheapest mechanical option in this entire guide, worth pairing with a separate budget mouse if a true mechanical feel matters more than getting a matched set. Anti-ghosting and 11 programmable backlight modes add gaming-style extras that a pure office typist may not need, but the hot-swap sockets mean the switches can be changed later without new hardware. Hot-swappable switches for future customization.",
     "specs": [
       "Full-size hot-swappable mechanical keyboard",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsgOOj+1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKVY4WKT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKVY4WKT",
     "description": "This is a premium combo, but it's built on Logitech's low-profile scissor-switch keyboard, not a mechanical one, paired with the MX Master mouse line. It's the most expensive pick in this guide, and that price buys excellent ergonomics and precision rather than a mechanical typing feel.\n\nFor buyers who came to this guide expecting mechanical switches, this pick is worth skipping unless build quality and mouse precision matter more to you than the switch technology, in which case it's a legitimately strong performance combo.",
     "specs": [
       "Full-size low-profile scissor-switch keyboard",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31proj8-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBPNWCVS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBPNWCVS",
     "description": "The MK540 is a standard membrane keyboard, not a mechanical one, matched with a full-size mouse in a single wireless receiver setup. It's a reliable, no-frills full-size combo for a home office rather than a mechanical typing experience.\n\nIts main strength is simplicity, one receiver for both devices, a spill-resistant keyboard design, and a comfortable full-size layout with a number pad, all.",
     "specs": [
       "Full-size membrane keyboard with number pad",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41ofUJaw9XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089KV4YYX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089KV4YYX",
     "description": "Logitech built the MK295 specifically around SilentTouch technology, reducing keyboard and mouse click noise by a meaningful margin compared to a standard membrane combo. It's not a mechanical keyboard, but for a shared office or a video-call-heavy day, its quietness is arguably a bigger practical win than mechanical switches would be. A full-size layout with a number pad and a single wireless receiver keep the setup simple, and the low price makes it an easy, low-risk pick for a secondary desk.",
     "specs": [
       "Full-size layout with number pad",
@@ -365,7 +365,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31WcNEJA2vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F36RKWDH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F36RKWDH",
     "description": "It's a basic membrane keyboard and mouse pairing, not a mechanical one, aimed squarely at budget desk setups. It's one of the cheapest combos in this list, a reasonable pick for a secondary computer or a spare desk rather than a primary daily-use workstation.",
     "specs": [
       "Compact membrane keyboard, not mechanical",
@@ -395,7 +395,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41N1LPbRaCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079JLY5M5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079JLY5M5",
     "description": "It makes no claim to mechanical switches, which makes its listing more honest than several pricier combos that lean on vague combo language.\n\nIt's a fine choice for a spare desk, a guest workstation, or any setup where the priority is a working keyboard and mouse at the lowest possible price, not a premium typing experience.",
     "specs": [
       "Full-size membrane keyboard with number pad",

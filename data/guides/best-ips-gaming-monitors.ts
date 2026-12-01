@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b7IGf2CkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494",
     "description": "Dell 27 240Hz Gaming Monitor is the top pick in this comparison. 5ms response time provide crisp visuals and fluid movement with less input lag. Freesync premium and HDMI vrr eliminate tearing for smooth, responsive PC and console gameplay.\n\n5ms response with excellent color accuracy across wide ips viewing angles.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Smooth motion",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412urGQRLsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8LH2VSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8LH2VSP",
     "description": "Acer Nitro 27in QHD 2560x1440 IPS 180Hz Gaming Monitor KG271U N3bmiipx is a strong alternative worth comparing directly against the top pick. The kg271u 27\" ips monitor with 2560 x 1440 qhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Quality visuals",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41epGzH7RnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKFLQ9SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKFLQ9SW",
     "description": "Dell 24 240Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5ms response time provide crisp visuals and fluid movement with less input lag. Freesync premium and HDMI vrr eliminate tearing for smooth, responsive PC and console gameplay.\n\n5ms response with excellent color accuracy across wide ips viewing angles.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Smooth motion",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lt0+PGqDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZR9TMBJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZR9TMBJ",
     "description": "ASUS TUF Gaming VG27AQ3A 27 Inch 1440p 180Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 27-Inch qhd (2560 x 1440) gaming monitor with 180hz refresh rate designed for professional gamers and immersive gameplay. Elmb sync technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nSet next to Dell 27 240Hz Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-resolution qhd gaming display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dB3dH36vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG5XLWNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG5XLWNV",
     "description": "Msi PRO MP243L E14 24-inch IPS 1920 x 1080 (FHD) Gaming Office Monitor is a strong alternative worth comparing directly against the top pick. Eliminating the ~200hz screen flicker common on standard monitors and reducing harmful blue light exposure to minimize eye strain during extended gaming or work sessions. Free sync dynamically matches the monitor's refresh rate to your gpu's frame output, eliminating screen tearing, stuttering, and input lag for consistently smooth, tear-free gameplay across the full frame rate range.\n\nDell 27 240Hz Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Msi's 23.8-inch full HD ips gaming monitor (1920×1080)",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CiIDZJusL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLQXKKVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLQXKKVY",
     "description": "8-inch FHD (1920x1080) 144Hz 1ms Display is the best-value option in this roundup, priced lowest without a real capability gap. Tüv rheinland 3‐star* certification reduces harmful blue light while preserving stunning color quality without compromise. Get consistent views across a wide 178° /178° viewing angle.\n\nSide by side with Dell 27 240Hz Gaming Monitor, the real difference worth noting is maximize your viewing experience with thin bezels.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Clear visuals",

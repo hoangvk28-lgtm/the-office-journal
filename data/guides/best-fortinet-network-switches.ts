@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21D43ld32cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08X6GQC6C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08X6GQC6C",
     "description": "The FortiSwitch 124F is a fanless Layer 2 switch with 24 Gigabit ports and 4 SFP+ uplinks, built to integrate tightly with Fortinet's Security Fabric through FortiLink, letting you manage the switch directly from a FortiGate firewall's interface.\n\nThis single-pane-of-glass management gives complete visibility into users and devices regardless of connection type, positioning it for SD-Branch deployments that want security and network access converged into one dashboard.",
     "specs": [
       "24 GE + 4 SFP+ ports, fanless",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I8jegFIRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZT6PKGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZT6PKGY",
     "description": "The FortiSwitch 108F scales Fortinet's FortiLink-integrated management down to a compact 8-port fanless switch with 2 SFP uplinks, suited to smaller branch offices already running FortiGate security infrastructure.\n\nLike its larger sibling, it can be managed as a non-FortiLink deployment through onboard GUI, API, or CLI if a full FortiGate integration isn't needed yet.",
     "specs": [
       "8 GE + 2 SFP ports, fanless",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21z9h7anAiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HG8ZNBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HG8ZNBM",
     "description": "The FortiSwitch 108E-FPOE is an 8-port manageable Layer 2 switch with 2 SFP slots supporting both twisted pair and optical fiber connections, in a 1U rack-mountable, desktop, or standalone chassis.\n\nAs part of the FortiSwitch family it integrates with FortiGate for unified security and network management when deployed alongside Fortinet firewall infrastructure.",
     "specs": [
       "8 ports + 2 SFP slots",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/211ouiK7FJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2534G1N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2534G1N",
     "description": "The 108F-POE adds 65W of PoE budget to Fortinet's 108F-series Layer 2+ managed switch, integrating through FortiLink for single-pane-of-glass management from a connected FortiGate firewall.\n\nLike the rest of the FortiSwitch line, it's positioned for SD-Branch deployments converging security and network access into one dashboard rather than managing switches and firewalls separately.",
     "specs": [
       "Layer 2+ managed switch, 65W PoE",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21g6FibAdJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWWWF43C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWWWF43C",
     "description": "This 108F-FPOE variant packs 8 GE PoE+ capable ports, 2 SFP uplinks, and 4 additional 10GE SFP+ uplink ports into a fanless entry-level switch, supporting Zero-Touch Provisioning for auto-discovery and configuration of ports and security policies.\n\nIt supports non-FortiLink deployment through onboard GUI, API, or CLI for buyers who don't yet want to fold it into a full FortiGate-managed architecture.",
     "specs": [
       "8 GE PoE+ + 2 SFP + 4x 10GE SFP+ uplinks",

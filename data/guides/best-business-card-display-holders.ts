@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AGM4urvxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08211P47L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08211P47L",
     "description": "Qizpcer 16 Pack Clear Desktop Business Card Holder Display is our overall pick in this lineup. Package 16 clear acrylic desktop business card holders. Business card holders made of high quality acrylic.\n\nCompartment holds about 30-50 business cards, a detail worth checking closely before choosing between this and HSYMQ Acrylic Business Card Holder for Desk.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Package 16 clear acrylic desktop business card holders",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ffnrnxkKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Y1SPGVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Y1SPGVC",
     "description": "HSYMQ Acrylic Business Card Holder for Desk is the most affordable pick here that still clears the capability floor for this category. Each business card holder can fit 40-50 cards, clear business card holder is ideal for creating an organized and professional desktop or countertop. For desk has extensive use.\n\nSide by side with Qizpcer 16 Pack Clear Desktop Business Card Holder Display, the real difference worth noting is light weight, simple and elegant design.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Each business card holder can fit 40-50 cards",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ixqOB00lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071X6K9D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071X6K9D3",
     "description": "MaxGear Acrylic Business Card Holder is a strong alternative worth comparing directly against the top pick. Designed with 8 individual pockets, this acrylic business card holder can store a large number of standard-size business cards. 8\" h and sits securely on desks, counters, or reception tables.\n\nSide by side with Qizpcer 16 Pack Clear Desktop Business Card Holder Display, the real difference worth noting is suitable for offices, reception desks, retail counters, and exhibitions.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "High-capacity card storage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51usZYCvBFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B098L34WHH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B098L34WHH",
     "description": "Pen- Metal Mesh Business Card Holders is a strong alternative worth comparing directly against the top pick. You can use it as an everyday business card holder, smartphone holder, small size holder, or sticky note holder.\n\nQizpcer 16 Pack Clear Desktop Business Card Holder Display is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Business card holders",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31i-AkvetvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHVKS2Z5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHVKS2Z5",
     "description": "Uniclife 2 Pack Acrylic Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. The business card holder keeps all your cards neatly organized and within reach.\n\nQizpcer 16 Pack Clear Desktop Business Card Holder Display is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Efficient card organizer",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419Ye0BrwaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCD95ZYX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCD95ZYX",
     "description": "Muso wood Cherry Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. Holds up to 75 business cards depending on their thickness. Ideal for offices, business parties, trade shows, business meetings and places where business cards or other cards with business cards need to be displayed.\n\nQizpcer 16 Pack Clear Desktop Business Card Holder Display is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Business card holder is made of a combination of cherry and high-quality brass",

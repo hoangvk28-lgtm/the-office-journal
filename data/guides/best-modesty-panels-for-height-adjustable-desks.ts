@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NZzn-bmoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYG9BLBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYG9BLBC",
     "description": "OBEX Table Mounted Modesty Panel Acrylic Desk Privacy Panel & Barrier is the top pick in this comparison. Add some privacy and a barrier beneath your workspace with the obex modesty panel. Made with high-quality 1/4\" thick acrylic and anodized aluminum brackets, the modesty panel is constructed to fit any desk and not only provide privacy but also hide pesky chords and improve productivity.\n\nWeighing this against HolyMaji 60\" Under Desk Privacy Panel Self-Adhesive Modesty Panel with Wire, don't worry about a difficult setup with the privacy shields ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Privacy modesty panel",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GzI5fQmhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ1HWXD8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ1HWXD8",
     "description": "HolyMaji 60\" Under Desk Privacy Panel Self-Adhesive Modesty Panel with Wire is a strong alternative worth comparing directly against the top pick. Our 60-inch under desk privacy panel provides dual functionality - shielding your workspace while organizing cables. Features strong self-adhesive backing for tool-free installation.\n\nThe gap between this and OBEX Table Mounted Modesty Panel Acrylic Desk Privacy Panel & Barrier isn't in the essentials, it shows up in specially designed to conceal and organize messy cables under your desk.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "60-inch under desk privacy panel provides dual functionality - shielding your workspace while organizing cables",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tgZoW6BtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD7PZXJZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD7PZXJZ",
     "description": "Sturion Felt Desk Divider is a strong alternative worth comparing directly against the top pick. Improve desk privacy - create a more focused workspace with these felt desk privacy panels. Sound absorbing felt material - made from dense acoustic felt, these desk dividers help absorb surrounding noise and soften sound reflections.\n\nSet next to OBEX Table Mounted Modesty Panel Acrylic Desk Privacy Panel & Barrier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Improve desk privacy - create a more focused workspace with these felt desk privacy panels",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316C4K3DpBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWYJ6HRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWYJ6HRS",
     "description": "VIVO Black Laminate 59 x 12 in Modesty Panel for Office Desk is a strong alternative worth comparing directly against the top pick. 8” panel attaches to your workstation for privacy below your desk, convenient cable routing, and a complete appearance for your workstation. Route your cables along the back of the panel for a clean and organized workspace that encourages concentration and boasts professionalism.\n\nSet next to OBEX Table Mounted Modesty Panel Acrylic Desk Privacy Panel & Barrier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Laminate modesty panel",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eHAjoSbFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089B6Y7HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089B6Y7HB",
     "description": "Under Desk Modesty Panel for Office Desks and Sit Stand Workstations is a strong alternative worth comparing directly against the top pick. Our desk modesty panel is designed to cover the sides of your desk, giving you optimal privacy and coverage. Our under desk panel features a simple cable and wire system using intuitive pockets that hold your cords in place, keeping them hidden and out of sight.\n\nSet next to OBEX Table Mounted Modesty Panel Acrylic Desk Privacy Panel & Barrier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Sleek desk modesty",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311UVhcP7GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B8NQXRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B8NQXRQ",
     "description": "ApexDesk Artsonic 54-Inch Dual-Use Modesty Vanity Panel Divider is a strong alternative worth comparing directly against the top pick. Acoustic style panel - enhance privacy and reduce noise while helping foster safe separation and boost productivity. Easy installation - clamp-on, height-adjustable design, lightweight panels, and sturdy steel hardware make it easy to set up no damage to desk.\n\nSet next to OBEX Table Mounted Modesty Panel Acrylic Desk Privacy Panel & Barrier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Acoustic style panel - enhance privacy and reduce noise",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316vqY7LtAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZQK82LS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZQK82LS",
     "description": "OBEX Modesty Desk PET Privacy Screen Acoustic Sound Absorbing Panel is a strong alternative worth comparing directly against the top pick. Add some privacy when you sit at your desk, as our privacy screen covers the upper part of your legs and can hide all of your loose wires. Our desk shield is constructed with highly acoustical material that is used for sound panels.\n\nOBEX Table Mounted Modesty Panel Acrylic Desk Privacy Panel & Barrier lands in a similar spot overall, but the deciding factor between the two is our modesty panel for desks is available in 8 widths, 3 heights, and 3 color options.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Privacy panel",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Css5-QVOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR6CLLM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR6CLLM8",
     "description": "Standing Computer Gaming Office Desk is a strong alternative worth comparing directly against the top pick. Electric standing desk with smooth lifting system, <50db low noise. Stand up desk with pre-labeled parts, aligned holes, clear manual.\n\nOBEX Table Mounted Modesty Panel Acrylic Desk Privacy Panel & Barrier lands in a similar spot overall, but the deciding factor between the two is 6 48\"X24\" home office standing desk: spacious 120×60cm desktop fits monitors, laptop, accessories.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "1 No wobble stability",

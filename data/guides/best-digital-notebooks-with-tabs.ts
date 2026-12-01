@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,563",
     "imageUrl": "https://m.media-amazon.com/images/I/41mQqnKMytL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GP3H4SM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GP3H4SM",
     "description": "This is a real paper notebook, not a digital device.\n\nHighest rating in this comparison. On price, it's actually priced above Five Star Advance Spiral Notebook + Study App, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Physical paper notebook, not a digital device, no scan/export function.",
     "specs": [
       "B5 size, physical paper notebook",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "3,341",
     "imageUrl": "https://m.media-amazon.com/images/I/51qkkJ8SPkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00X7X2KDM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00X7X2KDM",
     "description": "On the other side, The \"app\" is a study tool, not a note-capture/sync system.",
     "specs": [
       "3-subject, college ruled",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "177",
     "imageUrl": "https://m.media-amazon.com/images/I/41mij-vhczL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHR17YZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHR17YZP",
     "description": "A leather-bound hardcover journal with organizational tabs, tied for the highest rating in this comparison though with a smaller review base than the top picks.\n\nSitting just under Five Star Advance Spiral Notebook + Study App, it costs more than Five Star Advance Spiral Notebook + Study App. Here's the honest tradeoff: Smaller review base than the top-selling picks. And here's what it gets you instead: Matches the highest rating in this comparison. That's the real difference between the two picks, not just a ranking number.\n\nWorth knowing before you decide: Leather hardcover for a more premium feel. On the other side, Smaller review base than the top-selling picks. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "8x10 in, leather hardcover",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "503",
     "imageUrl": "https://m.media-amazon.com/images/I/51nZ2zi-zqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6BJWY8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6BJWY8N",
     "description": "Full letter-size pages with removable dividers, giving more writing area per section than the smaller options in this comparison.\n\nThe real tradeoff against that pick: Physical notebook, no digital capture function.\n\nOn the other side, Physical notebook, no digital capture function.",
     "specs": [
       "8.5 x 11 in",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "316",
     "imageUrl": "https://m.media-amazon.com/images/I/41eaK401yuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCHJHTR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCHJHTR",
     "description": "The cheapest leather-bound option with removable dividers in this comparison, at a rating in line with the pricier picks.\n\n5\" x 11\" with Removable Dividers.",
     "specs": [
       "Leather-bound hardcover, lined pages",

@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S",
     "description": "Genuine 1TB capacity with rugged protection. On price, it's actually priced above Samsung T7 Portable SSD 1TB Titan Gray, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Sustained speed can dip once cache fills.",
     "specs": [
       "1TB capacity",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "The standard Samsung T7 offers the same genuine 1TB capacity and 1050MB/s rating without the Shield's extra bulk.\n\nOn the other side, 1050MB/s ceiling is not the fastest available.",
     "specs": [
       "1TB capacity",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "91 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41UpTn5oveL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMWYYRQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMWYYRQL",
     "description": "SanDisk's newer Extreme model rates up to 2000MB/s at the 1TB capacity, a genuine step up in speed tier for buyers with a compatible USB-C port.\n\nOn the other side, Sustained speed after cache exhaustion needs verification.",
     "specs": [
       "1TB capacity",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "10,968 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-T4nAAufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY",
     "description": "SanDisk's standard Portable SSD offers a genuine 1TB of storage at a noticeably lower price, rated up to 800MB/s.\n\nThe real tradeoff against that pick: Lowest speed ceiling of this group.\n\nOn the other side, Best suited to everyday files, not large video work.",
     "specs": [
       "1TB capacity",

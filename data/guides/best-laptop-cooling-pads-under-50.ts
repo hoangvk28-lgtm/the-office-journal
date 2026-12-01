@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51PnCXd8jfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XGZKFKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XGZKFKJ",
     "description": "Verified as of 2026-08-08, this is the lowest priced pad in this guide by a wide margin, well under the ceiling. It states two fans, a precision metal mesh design, and five height settings controlled through a rolling wheel speed dial. Furthest under the ceiling of any pick here. On value, it comes in below LIENS Laptop Cooling Pad with Adjustable Height, which is worth weighing if cost is your deciding factor between the two. On the other side, Only 2 fans versus the 5-fan picks in this guide.",
     "specs": [
       "2 fans with metal mesh surface",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41bJENsXGEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SW4RWWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SW4RWWQ",
     "description": "1 inch fans with an 800 to 2000 RPM adjustable speed range and a stated noise level of 5 to 15dB. On the other side, Height range tops out lower than some picks.",
     "specs": [
       "2 fans, 5.1 inch each",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51Vorw+d7TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5QT3197?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5QT3197",
     "description": "Verified as of 2026-08-08, this pad states two fans with a metal mesh surface and adds a hideable phone stand on the side. Five height settings and two anti-slip baffles are included per the listing. On the other side, Only 2 fans.",
     "specs": [
       "2 fans with metal mesh",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51rnNYYdEHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9P7NDJY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9P7NDJY",
     "description": "Verified as of 2026-08-08, this pad states three large fans with a maximum noise level around 40dB, plus a wheel switch for simple speed adjustment. Five height settings adjust via a metal support bar for ergonomic positioning. The real tradeoff against that pick: No fan RPM figure stated. On the other side, Wider laptop compatibility not confirmed beyond 17 inches.",
     "specs": [
       "3 fans, ~40dB max stated noise",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51uaAp0-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV",
     "description": "Verified as of 2026-08-08, this pad states five fans, one small central fan flanked by four larger fans, plus a honeycomb metal mesh and five adjustable stand heights. That is meaningfully more fan hardware than the two-fan picks above at a similar or lower price.",
     "specs": [
       "5 fans (1 small + 4 large)",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jbtM+PovL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK",
     "description": "Verified as of 2026-08-08, this pad states two 110mm fans with an internal channel design meant to direct airflow toward the laptop's center, plus a side switch for speed from zero to maximum. Both USB-C and USB-A ports are included. On the other side, Slightly higher price than the cheapest picks here.",
     "specs": [
       "2 fans, 110mm each",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "76 inch fans, with staged switches letting you run one fan, four fans, or all five together. That staged control is a real feature difference from the fixed two-fan pads earlier in this guide. The real tradeoff against that pick: No warranty information stated. On the other side, Second-highest price in this guide.",
     "specs": [
       "5 fans (1 large + 4 small)",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Verified as of 2026-08-08, this pad states three fans running at 1200 RPM, a specific figure rather than a vague claim, pulling air from underneath the laptop. It is USB powered directly from the laptop with no external adapter needed. On the other side, Closest to the higher end of this guide's price range, though still well.",
     "specs": [
       "3 fans, 1200 RPM stated",

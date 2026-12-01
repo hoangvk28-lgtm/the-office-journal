@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/518GE0cGXyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW2M9G6M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW2M9G6M",
     "description": "On price, it's actually priced above Vxaop [2-Pack] 32 Inch Computer Privacy Screen Filter (16:9 Aspect Ratio), which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "32 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/41smmK8BJhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZVFQJY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZVFQJY5",
     "description": "A strong 4.6 rating on a smaller but real review base, at roughly half the price of the Peslv 2-pack top pick.\n\nOne spot below Peslv [2 Pack] 32 Inch Privacy Screen for Computer Monitor in this ranking, it's priced lower than Peslv [2 Pack] 32 Inch Privacy Screen for Computer Monitor. The compromise here is straightforward: Smaller review base than the Peslv top pick. What you gain in return: Highest rating among confirmed 32 inch filters. Whether that trade is worth it depends on which side matters more for your setup.\n\nWorth knowing before you decide: Roughly half the price of the top pick. On the other side, Smaller review base than the Peslv top pick. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "32 inch, 16:9 aspect ratio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "42",
     "imageUrl": "https://m.media-amazon.com/images/I/41BCrQCP+uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMCXH1S6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMCXH1S6",
     "description": "A newer listing bundling anti-glare and blue-light filtering, at a lower price than the 2-pack options for buyers with a single 32 inch monitor.",
     "specs": [
       "32 inch, 16:9 aspect ratio",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "352",
     "imageUrl": "https://m.media-amazon.com/images/I/41HaHUkplPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42MR51Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42MR51Y",
     "description": "The real tradeoff against that pick: No blue-light filtering, unlike some other picks at this size.\n\nOn the other side, No blue-light filtering, unlike some other picks at this size.",
     "specs": [
       "32 inch, anti-glare filter",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/513YaFkBLWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G21XFMYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G21XFMYP",
     "description": "From SightPro, a brand with strong review histories at other sizes, but this specific 32 inch listing has only 4 reviews so far, too few to draw strong conclusions from.\n\nOne spot below J J-Dream 32 Inch Computer Monitor Privacy Screen in this ranking, it costs more than J J-Dream 32 Inch Computer Monitor Privacy Screen. The compromise here is straightforward: Only 4 reviews on this specific listing, too few for a confident rating. What you gain in return: From a brand with strong review histories at other sizes. Whether that trade is worth it depends on which side matters more for your setup.\n\nWorth knowing before you decide: From a brand with strong review histories at other sizes. On the other side, Only 4 reviews on this specific listing, too few for a confident rating. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "32 inch, 16:9 aspect ratio",

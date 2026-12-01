@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "2,320 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51VaGQY7KwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095RLRP2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095RLRP2L",
     "description": "For buyers wanting reliable height adjustment that holds position over repeated use Built with a metal platform rated to 33 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn price, it comes in below BoYata Monitor Stand, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "33 lbs rated capacity (evenly distributed)",
@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "4,261 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/315v9gEvo9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L3TMM2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L3TMM2X",
     "description": "For buyers wanting a simple height-only adjustment without extra features Built with a metal platform rated to 33 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "33 lbs rated capacity (evenly distributed)",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "1,009 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XbNEZaVzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097DB15ZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097DB15ZH",
     "description": "For buyers who want a defined, repeatable set of height positions rather than continuous adjustment Built with a metal platform rated to 33 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "33 lbs rated capacity (evenly distributed)",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "3,294 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51925teREsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KK6RXS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KK6RXS2",
     "description": "For buyers who want both height adjustment and the ability to fold the shelf away Built with a metal platform rated to 33 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nThe real tradeoff against that pick: Rated capacity assumes evenly distributed weight, not a single point load.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "33 lbs rated capacity (evenly distributed)",

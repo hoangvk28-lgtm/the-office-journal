@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419CWIk4HpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9V8R5X9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9V8R5X9",
     "description": "Omezizy Bluetooth Shipping Label Printer with Built-in Label Bin is the strongest all-around choice here. The d450bt bluetooth shipping label printer boasts reliable bluetooth, pairing instantly with android/ios, windows/macos/linux, and chromeos. 6 inch widths, well suited to shipping, mailing, barcode labels and more.\n\nAgainst JADENS Bluetooth Thermal Shipping Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "compact thermal printer",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nAgainst Omezizy Bluetooth Shipping Label Printer with Built-in Label Bin, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Wfr8noQUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMKRR64P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMKRR64P",
     "description": "HP Envy 6155 Wireless All-in-One Color Inkjet Printer is the priciest pick in this lineup. The envy 6155 is well suited to homes printing everyday high-quality color documents like homework and borderless photos. Subscribe to the instant ink delivery service to get ink delivered directly to your door before you run out, and you save up to 50% on ink.\n\nHeld up against Omezizy Bluetooth Shipping Label Printer with Built-in Label Bin, both cover the basics equally well, what actually separates them is color print, copy and scan, plus auto 2-sided printing and a 100-sheet input tray.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Envy 6155 is well suited to homes printing everyday high-quality color documents like homework and borderless photos",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZuCzq4JxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTYD7H28?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTYD7H28",
     "description": "Phomemo Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Phomemo bluetooth shipping label printer supports wireless printing through bluetooth connection. For PC, windows, mac os, chrome os, and linux systems.\n\nOmezizy Bluetooth Shipping Label Printer with Built-in Label Bin covers similar ground, though phone and tablet start print - step 1: download the app 'labelife' is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print via USB cable",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nRKLHEx0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKJZ864R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKJZ864R",
     "description": "HP DeskJet 2955 Wireless All-in-One Color Inkjet Printer is a strong alternative worth comparing directly against the top pick. Print everyday color documents like to-do lists, letters, financial documents and recipes. Color print, copy, scan, and a 60-sheet input tray, plus mobile and wireless printing.\n\nThe gap between this and Omezizy Bluetooth Shipping Label Printer with Built-in Label Bin isn't in the essentials, it shows up in print your basic documents with ease from the intuitive control panel.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print everyday color documents like to-do lists",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516JTpeV2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7",
     "description": "Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business is a strong alternative worth comparing directly against the top pick. The nulltonex shipping label printer uses direct thermal technology, eliminating the need for ink or toner and reducing maintenance and replacement costs. Connect seamlessly to your phone, laptop or PC via bluetooth or USB.\n\nOmezizy Bluetooth Shipping Label Printer with Built-in Label Bin is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High‐quality, energy‐efficient thermal printing",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FlBcJdX7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083XKPLVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083XKPLVP",
     "description": "Jpt lp+ series; repetition rate frequency: 1-600khz; pulse duration: 200ns.\n\nIt doesn't stop there either. Fiber laser marking machine can work on all metals such as aluminum,stainless steel, brass, copper etc. 002mm; high-rate of electrical-optical conversion: up to 70%. That combination alone makes it worth a second look.",
     "specs": [
       "50w fiber laser marking machine equipped jpt laser source and dia.80mm",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kCzyc1JAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084GHKWT6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084GHKWT6",
     "description": "What sold us on US Stock 50W JPT Fiber Laser Marking Machine Fiber Laser Engraver is simple.\n\nIt doesn't stop there either. Output power adjustment range 10%-100%; high-rate of electrical-optical conversion: up to 70%; imported laser scanning system makes the marking speed up to 7m/s. That combination alone makes it worth a second look.",
     "specs": [
       "Class 1 laser output power 0.39mw; model number: sfx-50gs; power: 50w+marking",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316Y8AAwBkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFM5L5MD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFM5L5MD",
     "description": "OMTech K40+ 45W Desktop CO2 Laser Engraver & Cutter is the pick that surprised us most in this lineup. Our 24/7 global support team delivers expert assistance, including technical guidance and local demos by appointment. 31\" (8mm) wood with ease.\n\nOn top of that, Engrave at speeds up to 300 mm/s, ideal for complex designs and bulk orders. A compact 12\"×8\" workspace supports both standard and irregular materials. A strong contender once you look past the headline spec.",
     "specs": [
       "24/7 global support team delivers expert assistance, including technical guidance",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M-WaqQDlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5B2B6RL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5B2B6RL",
     "description": "What sold us on CO2 Laser Engraver Machine is simple. Large 16 x 16 inch engraving surface provides ample space for various creative projects and professional applications. Laser tube delivers precise cutting and engraving capabilities for multiple materials including wood, acrylic, and leather.\n\nBottom line: Compatible with multiple file formats and design software for enhanced creative flexibility and project variety. Advanced motion control system ensures accurate engraving results with detailed pattern reproduction. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Large 16 x 16 inch engraving surface provides ample space",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QeoRzP2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H32VQYC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H32VQYC1",
     "description": "CO2 Laser Engraver Machine doesn't just check boxes. Large 20 x 16 inch engraving surface provides ample space for various creative projects and professional applications. Laser tube delivers precise cutting and engraving capabilities for multiple materials including wood, acrylic, and leather.\n\nOn top of that, Compatible with multiple file formats and design software for enhanced creative flexibility and project variety. Advanced motion control system ensures accurate engraving results with detailed pattern reproduction. A strong contender once you look past the headline spec.",
     "specs": [
       "Large 20 x 16 inch engraving surface provides ample space",

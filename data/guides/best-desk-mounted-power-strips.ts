@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 4,340 Amazon ratings",
     "reviews": "4,340 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31g5Q1uDYCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXP2ZTWB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXP2ZTWB",
     "description": "Clamp mounting is damage-free, no screws or adhesive needed, making this a real option for renters or shared desks. 5 outlets and 40W of USB-C charging round out a well-equipped pick.\n\nDamage-free clamp mount, renter-friendly. On price, it comes in below Jgstkcity Desk Clamp Power Strip, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Still requires desk-edge thickness verification.",
     "specs": [
       "Clamp mount, damage-free",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 551 Amazon ratings",
     "reviews": "551 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31WV5ahbGyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBSTDM5D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBSTDM5D",
     "description": "Same damage-free clamp mounting approach with higher combined USB wattage, 45W across 8 total ports, useful if you charge several devices at once from a mounted position.\n\nOn the other side, Verify desk edge compatibility separately.",
     "specs": [
       "4 USB-C, 4 USB-A, 45W total",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 769 Amazon ratings",
     "reviews": "769 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31vu7nVrV6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCZFXDDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCZFXDDS",
     "description": "A more affordable damage-free clamp mount, appropriate if you don't need the higher combined USB wattage of the premium picks. Surge protector included for real electrical safety.\n\nOn the other side, Verify desk edge compatibility before ordering.",
     "specs": [
       "30W PD charging",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 28,893 Amazon ratings",
     "reviews": "28,893 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41KswK3B2OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V32PJ59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V32PJ59",
     "description": "3 outlets and 4 USB ports cover basic needs.\n\nThe real tradeoff against that pick: Not a true desk-mounted design.\n\nOn the other side, No USB-C PD.",
     "specs": [
       "3 outlets, 4 USB ports, 22.5W",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,281 Amazon ratings",
     "reviews": "3,281 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415tn9cXV7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH",
     "description": "Not a mounted design, but worth considering if 12 outlets and heavy-duty 3,780 joule protection matter more than avoiding desk clutter. UL listed from an established brand.\n\nOn the other side, Higher price than basic strips.",
     "specs": [
       "12 outlets, 3780 joules",

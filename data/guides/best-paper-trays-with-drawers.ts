@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fxHlhhtSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4",
     "description": "FANXIYQ 4-Tier Acrylic Paper Tray Organizer is the top pick in this comparison. 4 Spacious tiers let users organize homework, lesson plans, art supplies, office documents, and stationary. Made from 5mm industrial-grade acrylic, these trays resist warping and support heavy stacks of textbooks, documents, and craft materials.\n\nHeld up against Cawukege 5 Tier Paper Organizer with Handle, both cover the basics equally well, what actually separates them is simply stack the trays and start organizing instantly.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "4 Spacious tiers let users organize homework",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/618ZuTpD7yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHGSWFF4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHGSWFF4",
     "description": "Cawukege 5 Tier Paper Organizer with Handle is the most affordable pick here that still clears the capability floor for this category. Keep your desk tidy and clutter-free with our 5-tier paper organizer with handle. You could lift this file organizer easily with smooth handles.\n\nHeld up against FANXIYQ 4-Tier Acrylic Paper Tray Organizer, both cover the basics equally well, what actually separates them is this desk file organizer is crafted from premium metal mesh.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Efficient desk organizer",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UKSAnWSfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFCV4Y7S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFCV4Y7S",
     "description": "8 Tier Paper Letter Tray Organizer (Black-with Drawer, Pen Holders) is a strong alternative worth comparing directly against the top pick. 2 inches for each tray. With 2 portable handles, you can move the desk file tray organizer as you want.\n\nThe gap between this and FANXIYQ 4-Tier Acrylic Paper Tray Organizer isn't in the essentials, it shows up in ideal for mails, forms, catalogs, invoices and any letter size literature, magazines, etc.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "8-Tier large capicity",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412cB1LtumL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KT8PRQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KT8PRQL",
     "description": "Durable, Varicolor Drawer Organizer, 10 Color Coded Drawers, White is a strong alternative worth comparing directly against the top pick. Storage unit which is well suited to any workplace or home office. The colored draws make it easy to organize documents and important information and the draw tabs can be labelled to quickly find your papers.\n\nHeld up against FANXIYQ 4-Tier Acrylic Paper Tray Organizer, both cover the basics equally well, what actually separates them is the draws are made from solid build plastics so that it is built to last.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Storage unit which is well suited to any workplace or home office",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41njhgUEs8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008QVYX80?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008QVYX80",
     "description": "Durable Varicolor 10 Drawer Unit is the priciest pick in this lineup. Storage unit which is well suited to any workplace or home office. The colored draws make it easy to organize documents and important information and the draw tabs can be labelled to quickly find your papers.\n\nSide by side with FANXIYQ 4-Tier Acrylic Paper Tray Organizer, the real difference worth noting is the draws are made from solid build plastics so that it is built to last.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Storage unit which is well suited to any workplace or home office",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nFDaPFVpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0784T2714?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0784T2714",
     "description": "EXERZ Paper Sorter 3 Tier Drawers A4 / Multifunctional Desk Organiser/Letter is a strong alternative worth comparing directly against the top pick. Exerz mesh metal desk organiser with 3 pulling-out drawers which are large enough to hold a4 papers;.\n\nFANXIYQ 4-Tier Acrylic Paper Tray Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Exerz mesh metal desk organiser with 3 pulling-out drawers",

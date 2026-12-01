@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41HgpVRGRnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C",
     "description": "A confirmed genuine dual-fan design from Targus, an established laptop-accessory brand, using a soft neoprene surface for lap use rather than a rigid desk stand.\n\nConfirmed genuine dual-fan design from an established brand. On price, it's actually priced above LIANGSTAR Laptop Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Confirmed dual-fan design",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,775",
     "imageUrl": "https://m.media-amazon.com/images/I/513ogekjTDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H5FBRD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H5FBRD4",
     "description": "On the other side, Fewer height-adjustment options than the pricier picks.",
     "specs": [
       "2 large fans, RGB lighting"
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "45,172",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "On the other side, Not actually dual-fan, included for direct comparison.",
     "specs": [
       "3 fans, not dual-fan",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "14,981",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "6\"-17\" Laptop Cooler Cooling Pad. The real tradeoff against that pick: Not dual-fan, has significantly more fans.\n\nOn the other side, Not dual-fan, has significantly more fans.",
     "specs": [
       "5 quiet fans, not dual-fan",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51KmjcikP8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082SSJY2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082SSJY2C",
     "description": "The maximum fan count in this comparison at 6 LED fans, included for buyers who want to compare a much higher fan count directly against the dual-fan and 3-fan options.\n\nOn the other side, No review history available yet.",
     "specs": [
       "6 quiet LED fans, not dual-fan",

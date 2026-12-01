@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bC5L5emaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC5FV8XR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC5FV8XR",
     "description": "VEVOR Folding Garden Kneeler and Seat Heavy Duty is our overall pick in this lineup. This innovative garden kneeler and seat combine the convenience of a sitting and kneeling stool, providing a seamless transition for various tasks. Our kneeling bench for gardening is equipped with a comfortable 8-inch eva seat pad, reducing discomfort and knee strain associated with extended kneeling periods.\n\n03\" thickened steel tubes is what tips the choice one way or the other.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Experience unmatched versatility",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-WQBcv4xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9W7R156?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9W7R156",
     "description": "VEVOR Garden Kneeler and Seat Heavy Duty is the most affordable pick here that still clears the capability floor for this category. The 18mm thick eva foam cushion helps reduce knee pressure during tasks like weeding and trimming. The garden kneeler and seat features side handles provide additional support, making it effortless to rise from a kneeling position.\n\nVEVOR Folding Garden Kneeler and Seat Heavy Duty covers similar ground, though supports up to 330 lbs: built with high-strength a3 steel and a powder-coated finish, this garden kneeling stool ensures stability and durability is what tips the choice one way or the other.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Knee joint fatigue relief",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hH0XLIwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMSVWSLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMSVWSLH",
     "description": "VEVOR Ergonomic Kneeling Chair is a strong alternative worth comparing directly against the top pick. Adjust our kneeling desk chair with side screws to fit different heights and desk setups, rocking base helps reduce stiff sitting so you can read, think, or work with more ease. Solid wood frame with 265 lbs/120 kg load capacity, bottom strips add grip to help limit sliding or tipping and help avoid floor scratches.\n\nVEVOR Folding Garden Kneeler and Seat Heavy Duty covers similar ground, though use this kneeling chair as a posture chair, meditation chair, office chair, or study chair, great for a home office or study area, supports active sitting for working, reading, or relaxing with better focus is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Improve posture",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IYAI47rFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMV78S7H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMV78S7H",
     "description": "VEVOR Ergonomic Kneeling Chair is a strong alternative worth comparing directly against the top pick. Adjust our kneeling desk chair with side screws to fit different heights and desk setups, rocking base helps reduce stiff sitting so you can read, think, or work with more ease. Solid wood frame with 265 lbs/120 kg load capacity, bottom strips add grip to help limit sliding or tipping and help avoid floor scratches.\n\nWeighing this against VEVOR Folding Garden Kneeler and Seat Heavy Duty, use this kneeling chair as a posture chair, meditation chair, office chair, or study chair, great for a home office or study area, supports active sitting for working, reading, or relaxing with better focus ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Improve posture",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mA5o-fJLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMVFFMCY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMVFFMCY",
     "description": "VEVOR Ergonomic Kneeling Chair is the priciest pick in this lineup. Adjust our kneeling desk chair with side screws to fit different heights and desk setups, rocking base helps reduce stiff sitting so you can read, think, or work with more ease. Solid wood frame with 265 lbs/120 kg load capacity, bottom strips add grip to help limit sliding or tipping and help avoid floor scratches.\n\nUse this kneeling chair as a posture chair, meditation chair, office chair, or study chair, great for a home office or study area, supports active sitting for working, reading, or relaxing with better focus, a detail worth checking closely before choosing between this and VEVOR Folding Garden Kneeler and Seat Heavy Duty.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Improve posture",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vaIyf03XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMTG799S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMTG799S",
     "description": "VEVOR Ergonomic Kneeling Chair is a strong alternative worth comparing directly against the top pick. Adjust our kneeling desk chair with side screws to fit different heights and desk setups, rocking base helps reduce stiff sitting so you can read, think, or work with more ease. Solid wood frame with 265 lbs/120 kg load capacity, bottom strips add grip to help limit sliding or tipping and help avoid floor scratches.\n\nVEVOR Folding Garden Kneeler and Seat Heavy Duty lands in a similar spot overall, but the deciding factor between the two is use this kneeling chair as a posture chair, meditation chair, office chair, or study chair, great for a home office or study area, supports active sitting for working, reading, or relaxing with better focus.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Improve posture",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ldcvf4-gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZL9P6SC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZL9P6SC",
     "description": "VEVOR Large Folding Garden Kneeler and Seat Heavy Duty is a strong alternative worth comparing directly against the top pick. Our innovative garden kneeler and seat combine the convenience of a sitting and kneeling stool, providing a seamless transition for various tasks. Our kneeling bench for gardening is equipped with a comfortable 10-inch eva seat pad, reducing discomfort and knee strain associated with extended kneeling periods.\n\nWeighing this against VEVOR Folding Garden Kneeler and Seat Heavy Duty, this garden kneeler features a smart foldable design, making storage and transportation a breeze ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Experience unmatched versatility",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E2uhfsZoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRYJ3XCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRYJ3XCN",
     "description": "Saker 2026 Upgraded Garden Kneeler and Seat with 500LB Frame & Soft Pad is a strong alternative worth comparing directly against the top pick. Built for confidence, this garden kneeler and seat features a 500lb heavy duty round-tube frame and soft kneeling pad that helps protect knees and ease back strain during daily gardening. Flip it over from gardening bench to garden seat in seconds, giving you a supportive gardening stool for pruning, planting, weeding, and comfortable indoor gardening tasks.\n\nHeld up against VEVOR Folding Garden Kneeler and Seat Heavy Duty, both cover the basics equally well, what actually separates them is designed with side handles for easier standing, this gardening kneeling pad supports seniors and busy growers better than basic knee pads, knee pad, or kneepads for work and yard care.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Heavy-duty support",

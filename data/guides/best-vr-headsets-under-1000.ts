@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319PFtNQZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP",
     "description": "TECKNET VR Headset for Phone with Bluetooth Controller is the top pick in this comparison. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Comes with a responsive bluetooth controller for precise operation.\n\n3D VR Headset for Kids + Android Remote is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wlAmLbVPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH5G4KRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH5G4KRT",
     "description": "3D VR Headset for Kids + Android Remote is a strong alternative worth comparing directly against the top pick. 0 fits more phone models than any other vr model. Free vr content - our vr headsets come with vr apps & videos for iphones and android for beginners.\n\nAgainst TECKNET VR Headset for Phone with Bluetooth Controller, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Compatibility - feebz vr headset for iphone & android model 2.0 fits",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I2k3NGEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN",
     "description": "TECKNET VR Headset for Phone is a strong alternative worth comparing directly against the top pick. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes.\n\nAgainst TECKNET VR Headset for Phone with Bluetooth Controller, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pMr4jRWsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2WDLQQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2WDLQQP",
     "description": "Sony Playstation VR Marvel's Iron Man Bundle is a strong alternative worth comparing directly against the top pick. Become iron man with the sony playstation vr marvel's iron man vr bundle. Pop in the included marvel's iron man vr game disc into your playstation 4 console and put on the vr headset to become iron man.\n\nThe gap between this and TECKNET VR Headset for Phone with Bluetooth Controller isn't in the essentials, it shows up in don the playstation vr headset to suit up as the armored avenger in an original iron man adventure!.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Become iron man with the sony playstation vr marvel's iron man vr bundle",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QhYSb3gKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y5NNP2B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y5NNP2B",
     "description": "HTC Vive Pro Focus Plus 6DOF VR Headset in Almond White Bundle Including VR is a strong alternative worth comparing directly against the top pick.\n\nAgainst TECKNET VR Headset for Phone with Bluetooth Controller, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "See full specifications on the product listing"
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mUaqdWrhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H",
     "description": "Meta Quest 3S 128GB is a strong alternative worth comparing directly against the top pick. Get our best gorilla tag bundle yet with this amazon exclusive deal. Enjoy lightning-fast load times and next-gen graphics for smooth gaming powered by the snapdragon xr2 gen 2 processor.\n\nTECKNET VR Headset for Phone with Bluetooth Controller lands in a similar spot overall, but the deciding factor between the two is charge less, play longer and stay in the action with an improved battery that keeps up.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",

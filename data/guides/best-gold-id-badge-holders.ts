@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Gr-mLLWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4WH1WXV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4WH1WXV",
     "description": "2 Pack Retractable Key Chain is the strongest all-around choice here. Comes with key ring and well suited as retractable key chain. The retractable keychain features high-quality zinc alloy metal construction with a durable polyester cord that resists wear and breakage.\n\n7 inches (35cm) long and suitable for most necessary distances.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Retractable badge reel",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-r1IUaZ2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1T84QHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1T84QHQ",
     "description": "IBOVODI 2 Pack Metal Retractable Badge Reel ID Badge Holder with Cord is a strong alternative worth comparing directly against the top pick. Comes with key ring and well suited as retractable key chain. The retractable badge clips are all metal casing construction with polyester cord makes the most durable retractable badge holder, no worry about the cord being worn or broken.\n\nGood secure badge for your id card, keys, whistles, lanyards, etc, a detail worth checking closely before choosing between this and 2 Pack Retractable Key Chain.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Ibovodi retractable badge reel",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413jWKhlACL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDH31RJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDH31RJV",
     "description": "1 Pack Badge Holder is the most affordable pick here that still clears the capability floor for this category. 2\"w, allow carry 2 cards, like credit card, driver’s license, work id, keycard, but only for 1 thicker cards like proximity cards or rfid cards! Easy to open the case through the slot at the top, and to close it by pressing the 2 pieces together.\n\nIdeal for displaying your id card due to its clear front window, a detail worth checking closely before choosing between this and 2 Pack Retractable Key Chain.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Outer size 4.3”lx2.7”w and inner size 3.9\"l x2.2\"w",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PAzzszYDS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095KS2BYS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095KS2BYS",
     "description": "Vzrflee Retractable Lanyards for ID Badges with 2 Pieces ID Holder Gold is a strong alternative worth comparing directly against the top pick. Made from hypo-allergenic premium stainless steel for long life, this badge lanyard set with retractable badge reel pendant makes it look stylish and elegant. 5 inch long extension retractable cord, the length is adjustable for your comfort wearing and you don’t have to take it off to scan id cards easily.\n\nAgainst 2 Pack Retractable Key Chain, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Fashion retractable badge",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sXQoAsWEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLWJBBFM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLWJBBFM",
     "description": "Gold Stainless Steel Lanyards for Id Badges with 2 Holders Retractable Reel is a strong alternative worth comparing directly against the top pick. Teacher lanyard is made of stainless steel material, durable, not easy to rust, not easy to fade, comfortable to wear. 5 inch, you can easily scan your id card or card without getting close to the scanner; the lanyard comes with an extension chain, and the length can be adjusted according to needs.\n\nSet next to 2 Pack Retractable Key Chain, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "You will get",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yfOdU+cyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2DFST66?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2DFST66",
     "description": "Leather Badge Holder and Adjustable Retractable Lanyards is a strong alternative worth comparing directly against the top pick. 8\" strap length) with accessories. Stainless swivel metal clasp, durable id badge clip, detachable buckle.\n\n2 Pack Retractable Key Chain lands in a similar spot overall, but the deciding factor between the two is 1 Pack leather badge holders, 1 pack retractable lanyards with accessories.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "1 Pack PU leather badge holders with credit card slots",

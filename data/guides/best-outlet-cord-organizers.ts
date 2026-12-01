@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dUxv8gQhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7",
     "description": "9 Pack Cord Organizer Magnetic Cable Clips Adhesive Wire Management 1s Lock is the strongest all-around choice here. Secure magnetic grasp opening and closing allow easy cord in, and powerful magnetic lock the organizer firmly to hold any charging head without falling off, more convenient to pull the cables out for smoothly using. Please clean the desired surface with rubbing alcohol (not household cleaners) before sticking, keep pressing for 30 seconds to enhance the adhesion of the sticky pad.\n\nAgainst Cable Management Box, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Keeping all cords organized",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51L3hGaUIjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMLQNX3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMLQNX3V",
     "description": "Cable Management Box is a strong alternative worth comparing directly against the top pick. Handcrafted with premium synthetic rattan, this cord organizer adds warm texture and visual balance to your space, designed to be left out, not hidden. 1-inch box, while the flat lid doubles as a surface for small decor or essentials.\n\nAgainst 9 Pack Cord Organizer Magnetic Cable Clips Adhesive Wire Management 1s Lock, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Original design, u.s",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uhM0axxEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCW7LVBF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCW7LVBF",
     "description": "Cord Minder Organizer for Appliances & Lighting is a strong alternative worth comparing directly against the top pick. Attaches securely to standard 2-socket wall outlets or decora outlets with strong adhesive strips; access holes allow decora cover removal without uninstalling, ensuring a hassle-free setup that’s quick and reliable. Features heavy-duty adhesive strips that securely hold even the heaviest electrical cords; ideal for high-use areas, providing dependable performance without the need for drilling or additional mounting hardware.\n\n9 Pack Cord Organizer Magnetic Cable Clips Adhesive Wire Management 1s Lock is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Easy installation",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514hrhDbu4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPLRX32S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPLRX32S",
     "description": "Under Desk Cable Management Tray White is a strong alternative worth comparing directly against the top pick. No need to drilling holes - instead of damaging to your desk, our under desk cable management tray can be hanged directly to desk frames and change its position easily as you like, unlike others screw installation. Unique-designed management - comes with anti-scratch mats, effectively avoid the clip to scratch the desktop which compared with other wire organizer.\n\nSave storage space - no more mess, a detail worth checking closely before choosing between this and 9 Pack Cord Organizer Magnetic Cable Clips Adhesive Wire Management 1s Lock.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "No need to drilling holes - instead of damaging to your desk",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ee7uA9V5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09JBZ7WMT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09JBZ7WMT",
     "description": "FABROK Cable Management Box is a strong alternative worth comparing directly against the top pick. Fabrok cord organizer is made up of premium plastic material that helps in organizing cables and controls heat and fire. The package comes with 1 small size green box with 10 cable ties.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Fabrok cord organizer is made up of premium plastic",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21XBK3NtXVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00B1EO1Z4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00B1EO1Z4",
     "description": "D-Line Cable Management Box is the priciest pick in this lineup. D-line cable management box contains popular sized power strips and excess cord clutter. D-line cord organizer boxes are made in the uk from high quality electrically safe ABS plastic, so you can use with confidence!\n\nCurved edges & pin holes blend with surroundings, a detail worth checking closely before choosing between this and 9 Pack Cord Organizer Magnetic Cable Clips Adhesive Wire Management 1s Lock.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "D-line cable management box contains popular sized power strips and excess cord clutter",

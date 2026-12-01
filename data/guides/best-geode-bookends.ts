@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410+rZSsaOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B48CFDR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B48CFDR",
     "description": "AMOYSTONE Teal Agate Bookends Small Geode Crystal Book Ends for Desk Decor is our overall pick in this lineup. Enhance your bookshelf or crystal altar with our decorative agate bookends. Organizing light and light weight books, such as magazines, recipes, children's books, cds, and other items remain upright, suitable for various bookshelves and desktops.\n\n8 Pcs small clear rubber bumpers, a detail worth checking closely before choosing between this and Nature's Decorations Agate Bookends.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Elegant stone bookends",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Lvb7sYSLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTJ13S97?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTJ13S97",
     "description": "Nature's Decorations Agate Bookends is a strong alternative worth comparing directly against the top pick. Geode bookends - enhance your bookshelf decor with these stunning natural green agate book ends, fitted with non-slip grips they are designed to hold your books securely and add a touch of elegance to your home. Heavy duty bookends - our book ends are designed to hold books heavy duty, ensuring your even the most heavy books stay upright.\n\nSet next to AMOYSTONE Teal Agate Bookends Small Geode Crystal Book Ends for Desk Decor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Geode bookends - enhance your bookshelf decor with these stunning natural green agate book ends",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418TNodfdDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00W83QW86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00W83QW86",
     "description": "JIC Gem Heavy Blue Agate Geode Bookends Anti-Slip Rubber Pads Decor 6-8 lbs is the priciest pick in this lineup. 1 Pair agate bookends, weight 6-8lbs, included 2 sets of 4 (8 total) clear rubber bumpers, you can put them on the bottom of the bookend to protect your furniture 、book and non-slip. Each blue agate bookend is cut, polished and polished from agate geodes, dyed blue, and each pattern and shape is unique.\n\nAMOYSTONE Teal Agate Bookends Small Geode Crystal Book Ends for Desk Decor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "1 Pair agate bookends",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41w80L+HyEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S1M972T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S1M972T",
     "description": "Agate Geode Bookends Heavy Duty Teal Crystal Stone Book Holders Decorative is a strong alternative worth comparing directly against the top pick. 1 Pair of agate bookends (weight 2-3 lbs). Keeps books, movies, and cds vertically organized.\n\nWeighing this against AMOYSTONE Teal Agate Bookends Small Geode Crystal Book Ends for Desk Decor, smooth and cool to the touch ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "1 Pair of agate bookends (weight 2-3 lbs)",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PRqHBxowL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00M9R3VGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00M9R3VGM",
     "description": "JIC Gem Black Agate Geode Bookends Decorative Stone Book Holder Heavy Duty is a strong alternative worth comparing directly against the top pick. And back retains the natural rough crust of agate, concave and convex. Pure agate stone gives you a natural beauty; natural texture and simple fashion design, reflecting the simple and generous.\n\nAMOYSTONE Teal Agate Bookends Small Geode Crystal Book Ends for Desk Decor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "1 Pair",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410HrNhRMhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097F3X8BP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097F3X8BP",
     "description": "Nature's Decorations Natural Agate Bookends is a strong alternative worth comparing directly against the top pick. Geode bookends - enhance your bookshelf decor with these stunning natural natural agate book ends, fitted with non-slip grips they are designed to hold your books securely and add a touch of elegance to your home. Us company - nature's decorations is a us-based company that only uses the highest grade geode stone, ensuring a+ quality for your home decor, office decor, and shelf decor needs.\n\nSet next to AMOYSTONE Teal Agate Bookends Small Geode Crystal Book Ends for Desk Decor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Geode bookends - enhance your bookshelf decor with these stunning natural natural agate book ends",

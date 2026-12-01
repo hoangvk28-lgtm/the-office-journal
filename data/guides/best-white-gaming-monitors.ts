@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mU0-MS+JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPCRMXVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPCRMXVC",
     "description": "CRUA 24\" FHD 1080P 200Hz Curved Gaming Monitor is our overall pick in this lineup. 4) for smooth motion and 0 input lag. 7 million colors on a fhd 1920x1080p curved display.\n\nAgainst Z-Edge 27\" White Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "200Hz refresh rate: experience seamless gameplay with the 24-inch curved game monitor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515tZOkgq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYHRHZ62?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYHRHZ62",
     "description": "Z-Edge 27\" White Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 300Hz curved gaming monitor: elevate your competitive edge with an ultra-fast 300hz refresh rate, delivering smooth, tear-free gameplay well suited to e-sports and high-speed action. 1Ms response time: experience razor-sharp accuracy and minimal input lag with a 1ms response time, allowing you to make split-second decisions without motion blur or ghosting.\n\nAgainst CRUA 24\" FHD 1080P 200Hz Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "300Hz curved gaming monitor: elevate your competitive edge with an ultra-fast 300hz refresh rate",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eSpi7E0yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMHV5BG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMHV5BG9",
     "description": "5-inch IPS 1920 x 1080 (FHD) Gaming Office Monitor is a strong alternative worth comparing directly against the top pick. 5-Inch broadened display, enjoy the upgraded canvas in the limited space. 120 Hz refresh rate provides a better viewing experience with flicker-free image.\n\nWeighing this against CRUA 24\" FHD 1080P 200Hz Curved Gaming Monitor, ips panel with 178° wide viewing angle designed for a solid build picture ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "24.5-Inch broadened display",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Q0yxBFL3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7XSYQ6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7XSYQ6K",
     "description": "5 in Gaming Curved Monitor is the best-value option in this roundup, priced lowest without a real capability gap. This monitor features a 120hz high refresh rate, delivering significantly smoother and more fluid motion compared to standard 60hz screens, effectively reducing motion blur and stuttering. With 1080p full HD resolution, the display delivers crisp, lifelike images, razor-sharp text, and vibrant colors.\n\nCRUA 24\" FHD 1080P 200Hz Curved Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Monitor features a 120hz high refresh rate",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G6kwNmQEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCXZ17JQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCXZ17JQ",
     "description": "Amzfast 27\" White Gaming Monitor is a strong alternative worth comparing directly against the top pick. This 27 inch qhd 2560x1440 ips panel runs at 200hz over dp and 144hz over HDMI. 130% Srgb and 95% dci-p3 with 8-bit + frc.\n\nHeld up against CRUA 24\" FHD 1080P 200Hz Curved Gaming Monitor, both cover the basics equally well, what actually separates them is all your devices, one monitor.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-speed performance for competitive gaming",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oP4h0SwlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKTXF5BX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKTXF5BX",
     "description": "Msi MAG 274QRFW X32 27-inch 2560 x 1440 (QHD) Gaming Monitor is the priciest pick in this lineup. ) response time, optimizes screen colors and brightness. Respond faster with smoother frames.\n\n) response time, eliminate screen tearing and choppy frame rates.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Provides 0.5ms",

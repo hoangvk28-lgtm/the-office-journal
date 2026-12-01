@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dCLaWkbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMZYQYJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMZYQYJV",
     "description": "5mm 9V1A 12V1A Portable is the top pick in this comparison. Widely use for router, loudspeaker, camera cellphone tablet webcam and more. Adopts safe and environmental 10400mah lithium large capacity and longer life.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Widely use for router, loudspeaker",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H73IirdYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJL3P9BT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJL3P9BT",
     "description": "Mini UPS Battery Backup with Replaceable Lithium Battery is a strong alternative worth comparing directly against the top pick. It can meet the power supply needs of various devices such as routers,cameras,smartphones,and more. The battery can be disassembled and installed repeatedly, using 18650 batteries.\n\n6-9v) *， dc 9v/2a maximum.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The product is equipped with four output ports,including 9v/2a",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31y9DvPt3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8JTX8WW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8JTX8WW",
     "description": "13500mAh Uninterruptible Power Supply for Routers and Modems 12H Backups Double is a strong alternative worth comparing directly against the top pick. Ideal for home users, small workers, and outdoor adventurers who need stable power to maintain essential networking devices and stay connection. With a long backup time of up to 12 hours and durability abs construction, this power delivers dependable safeguards your connectivity without interruptions.\n\n5mm 9V1A 12V1A Portable and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: ensuring uninterrupted operating of your router and modem during power outages with this reliabled uninterruptible power supply power supply, featuring a high capacity 13500mah battery for consistent backup power.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Ideal for home users, small workers",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31y9DvPt3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWDHHBDJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWDHHBDJ",
     "description": "13500mAh Battery Power Supply for Router Modem Backup Ensuring Double Voltages is a strong alternative worth comparing directly against the top pick. With a long backup time of up to 12 hours and durability abs construction, this power delivers dependable safeguards your connectivity without interruptions. Well suited to scenarios at home, in the workplace, or during outdoor trips, it keeps your internet access and critical equipment running smoothly during unexpected power failures.\n\n5mm 9V1A 12V1A Portable, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: ensuring uninterrupted operating of your router and modem during power outages with this reliabled uninterruptible power supply power supply, featuring a high capacity 13500mah battery for consistent backup power.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "With a long backup time of up to 12 hours and durability abs",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31y+hnODikL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H31J486N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H31J486N",
     "description": "Luqeeg 18000mAh Mini DC UPS is a strong alternative worth comparing directly against the top pick. Ensure uninterrupted work of your essential devices with our ups, providing dependable backup power that keeps your security cameras, routers, and fingerprint scanners running smoothly during outages. With a built in 18,000mah battery, our ups guarantees seamless power delivery to your devices without delays, serving as your trusted backup power source.\n\n5mm 9V1A 12V1A Portable, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: experience insight with our HD digital display.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Ensure uninterrupted work of your essential devices with our ups",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V-YhZ+MQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXXV2MK3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXXV2MK3",
     "description": "Eujgoov 20800mAh Mini UPS Battery Backup Power Supply with DC Output is a strong alternative worth comparing directly against the top pick. The best solution for maintaining a stable network connection, with a capacity of 20,800mah, capable of powering a router and modem (18w) for up to 10 hours. No need for a separate power adapter, supporting a wide range of ac voltage inputs.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The best solution for maintaining a stable network connection",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KkbZCPZHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPNGJ3GF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPNGJ3GF",
     "description": "Eaton Tripp Lite BC350R 350VA Small UPS 210W Battery Backup Surge Protector is the priciest pick in this lineup. Uninterruptible power supply provides low-maintenance battery backup and surge protection. Built for computing, networking and av applications.\n\n5mm 9V1A 12V1A Portable, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: internal battery is easy replaceable with eaton's ag-075c cartridge.\n\nChoose this if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Uninterruptible power supply provides low-maintenance battery",

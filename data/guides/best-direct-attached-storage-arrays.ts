@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OiiopY9QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y4F5SCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y4F5SCK",
     "description": "5-inch bays over a 10Gbps USB-C connection, with a rear USB-C port for daisy-chaining a second dock.\n\nA 120mm PWM temperature-controlled fan only ramps up as drives warm, keeping it quieter during light use while protecting drives during heavy transfers. Like the 4-bay model, it's JBOD-only DAS, not RAID and not a NAS, with a 1-year warranty extendable to 2 years.",
     "specs": [
       "5x 3.5in bays, 10Gbps USB-C",
@@ -154,7 +154,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rmuqxnscL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y3WDHLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y3WDHLD",
     "description": "5-inch SATA bays gets a stable, independent connection up to 80TB total (4x20TB) over a single 10Gbps USB-C port.\n\nDrives ship empty and mount individually, JBOD-style, not hardware RAID. Tool-free trays, a locking key, a Kensington slot, and a 92mm active-cooling fan round out a build meant for 24/7 desk use, backed by a 1-year warranty extendable to 2 years.",
     "specs": [
       "4x 3.5in bays, 10Gbps USB-C",
@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ONkXRfq7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZHSK29B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZHSK29B",
     "description": "TerraMaster explicitly notes the D6-320 does not support RAID arrays, working only with individual disks. 2, Thunderbolt 3, and Thunderbolt 4 hosts.",
     "specs": [
       "6-bay, up to 132TB total",
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+y9KLvYdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3YZSK95?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3YZSK95",
     "description": "2 2280 NVMe slots, for up to 152TB total (30TB x 4 HDD bays + 8TB x 4 NVMe slots), letting hot NVMe-speed data and cold HDD-capacity data live in the same enclosure.\n\n2 SSD reaches up to 980MB/s. TerraMaster's TPC Backupper software schedules backups, and power-loss recovery auto-restarts the unit after an outage for unattended operation.",
     "specs": [
       "4 HDD + 4 NVMe bays, up to 152TB",
@@ -235,7 +235,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310l7keevAS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K4RC7X9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K4RC7X9",
     "description": "5-inch SATA bays, connected via USB Type-C for use as either standalone external storage or QNAP NAS backup expansion.\n\nQNAP is explicit about a real limitation: the TR-004's storage pool cannot be combined into a connected NAS's own pool, and drives can only migrate between TR-004 units, not to a different NAS model, a genuine gotcha worth knowing before buying it purely as NAS expansion.",
     "specs": [
       "4x 3.5in bays, hardware RAID 0/1/5/JBOD",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kWVoXPWgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXPD9J6X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXPD9J6X",
     "description": "Unlike CENMATE's non-RAID 4-bay model, this version adds a genuine hardware RAID controller (JMS567+JMB393 chip) supporting 8 modes: RAID 0/1/3/5/10, CLONE, LARGE, and NORMAL, switched via a physical toggle and reset-button sequence rather than software.\n\n0 plus an ESATA output for an alternate connection path, at up to 5Gbps. CENMATE notes macOS has no RAID software support for this unit and warns that switching RAID modes can cause data loss, back up first.",
     "specs": [
       "4-bay hardware RAID, 8 modes, up to 80TB",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QZ11oOYXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDX8PVH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDX8PVH7",
     "description": "0 transfer speed and a built-in 150W power supply for stable multi-disk operation.\n\nAn 80mm silent cooling fan with front and rear vents handles the added thermal load of a fifth drive, and the same bracket-free, independently-locked tray design carries over from ORICO's smaller RAID enclosures.",
     "specs": [
       "5-bay RAID, 8 modes, up to 110TB",
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wHCBQoDhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4QJZL6X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4QJZL6X",
     "description": "0 interface matched to SATA 6Gbps drives.\n\nA built-in 150W power supply avoids a bulky external adapter even with 4 high-consumption mechanical drives running simultaneously, and an 80mm silent cooling fan with front/rear vents handles sustained heat load. A tray-less design with an independent safety lock secures drives against accidental ejection.",
     "specs": [
       "4-bay RAID, 8 modes, up to 88TB",

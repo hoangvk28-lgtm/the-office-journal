@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NSW5TYW2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CVX9GTHY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CVX9GTHY",
     "description": "TidyHelper 100 PCS Adhesive Cable Clips White is the strongest all-around choice here. Package include 50 pcs large cable clips and 50 pcs small cable clips. Those cable management clips have a upgraded sticky adhesive that can firmly hold cables, wires, and cords in place, remove without any residues and damage.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Assorted sizes",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i3uVHiyXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYZPD7PZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYZPD7PZ",
     "description": "YesBes Cord Hider Kit for Wall Mount TV is a strong alternative worth comparing directly against the top pick. 96 inch inner width, ensuring a total length of 116 inches. Say goodbye to complex installations, no screws required, without drilling, strong adhesion, one tear and one paste, easy to complete.\n\nSide by side with TidyHelper 100 PCS Adhesive Cable Clips White, the real difference worth noting is untidy cables can be dangerous to your family, especially kids and pets.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Kit content",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yUIfuKM0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4XDVKR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4XDVKR5",
     "description": "19 Slots Wall mountable Cable Hanger and Organizer, Cable Holder, Cable Organizer is the premium option here, positioned above the rest on price. No more digging and untangling from the bin and minimize space. The wall mount cable hanger made made from very heavy gauge steel, electrophoresis black to prevent rust and corrosion, sturdy enough to last a very very long time and extremely.\n\nThe gap between this and TidyHelper 100 PCS Adhesive Cable Clips White isn't in the essentials, it shows up in if you need a cable hanger with narrow enough slots consistent with for example USB c cable.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TfSAjlzmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GPFDL1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GPFDL1K",
     "description": "Delamu Cord Hider is a strong alternative worth comparing directly against the top pick. Delamu tv cord hider is super easy to set up. Use the delamu wall cord hider for home office essentials, a cord covers for 2-4 wires on wall that will make your house look neat, to hide and organize conspicuous cords in your home and office.\n\nHeld up against TidyHelper 100 PCS Adhesive Cable Clips White, both cover the basics equally well, what actually separates them is delamu tv cord hiders are not just empty words.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Passing the ul94 v-0 rating test",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417tPOwqNcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDTDPDT4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDTDPDT4",
     "description": "Cable Organizer - Give Every Cord a Home So It's Easy to Find and Grab is a strong alternative worth comparing directly against the top pick. Strong self-adhesive hooks stick securely to smooth surfaces like desks, walls, tiles, glass, and cabinets. Made from soft, durable silicone, these cable ties are flexible, washable, and reusable.\n\nIdeal for phone chargers, USB cables, laptop cords, kitchen appliances, and thicker power cables, a detail worth checking closely before choosing between this and TidyHelper 100 PCS Adhesive Cable Clips White.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "No-drill adhesive hook organizer",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PpIJOA-9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09X5GH5C1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09X5GH5C1",
     "description": "XHF 120PCS 5/8” White Adhesive Cable Wire Wall Light Clips is a strong alternative worth comparing directly against the top pick. Xhf adhesive cable clips are manufactured from strong adhesive and pa66 nylon. USB cable, ethernet cable, outdoor string lights, LED strip lights, tachograph cable, tv cable, desk and under desk cables, etc.\n\nTidyHelper 100 PCS Adhesive Cable Clips White lands in a similar spot overall, but the deciding factor between the two is base 5/8\" x 5/8\", inner diameter of buckle 1/4\" x 2/5\", 120pcs.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "High quality material",

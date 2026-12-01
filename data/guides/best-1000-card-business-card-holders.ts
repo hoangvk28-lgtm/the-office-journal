@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hlfoh1ljL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5GPDTRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5GPDTRQ",
     "description": "Uniclife Acrylic Business Card Holder for Desk 1 Slot is the top pick in this comparison. The business card holder keeps all your cards neatly organized and within reach. Crafted from reliable acrylic, the business card display stand combines sleek transparency with exceptional sturdiness.\n\nUniclife Acrylic Business Card Holder for Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Efficient card organizer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41buln7hQsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHV9K6RQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHV9K6RQ",
     "description": "Uniclife Acrylic Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. Featuring a slightly angled design, the business card organizer ensures maximum stability and visibility on the desktop.\n\nSet next to Uniclife Acrylic Business Card Holder for Desk 1 Slot, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "4.2\" L x 1.8\" w x 1.85\" h",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-yPVd0FDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06X93CYKK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06X93CYKK",
     "description": "MaxGear Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. Great business card storage box with expandable design, the transparent lid can be opened easily for you to access your business cards at any moment; and the whole box can be easily taken apart for cleaning.\n\nHeld up against Uniclife Acrylic Business Card Holder for Desk 1 Slot, both cover the basics equally well, what actually separates them is this large business card case is well suited to storing and organizing business cards.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Large capacity",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31M5PyyW+iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DL11Y4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DL11Y4T",
     "description": "MyLifeUNIT Business Card Book is a strong alternative worth comparing directly against the top pick. Hard pp shell with advanced three layers thicken treatment, this business card book is more durable than others in the market, and it will recover to original shape even after hard bending. The interior slots are made of clear PVC material, you can easily find the card you need.\n\nSide by side with Uniclife Acrylic Business Card Holder for Desk 1 Slot, the real difference worth noting is any pages can be removed from the ring binder and rearranged by varied category habit.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Durable material",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M0ZCQtGDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYDDN1PB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYDDN1PB",
     "description": "BYSTER A4 Business Card Binder is the priciest pick in this lineup. 2\"), keeping all your important contacts organized and accessible. Business card binder made from waterproof and eco-friendly PU leather, offering durable protection with a sleek, professional appearance.\n\nWeighing this against Uniclife Acrylic Business Card Holder for Desk 1 Slot, the business card organizer made from polypropylene, non-toxic, PVC-free, and safe for your cards ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Large capacity storage",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417dnRE01xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076ZZGWQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076ZZGWQQ",
     "description": "Business Card Holder Book Organizer is a strong alternative worth comparing directly against the top pick. This business card holder book is designed for easy organization and is compact enough to take with you wherever you go. The transparent slots in this business card organizer book make it simple to read and find information quickly.\n\nUniclife Acrylic Business Card Holder for Desk 1 Slot is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Portable & convenient",

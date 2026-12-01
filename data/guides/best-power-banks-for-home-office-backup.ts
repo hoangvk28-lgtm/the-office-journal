@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CQeTs7kzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLFY6TGQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLFY6TGQ",
     "description": "Portable Power Bank with AC Outlet is the top pick in this comparison. The ac outlet up to 100w, which can meet the charging and on-load needs of electrical appliances less than 100w. The pd type-c port provides 65w output and input, well suited solution for your USB-C devices and charge at the fastest speeds.\n\n6Wh LiFePO4 Battery 100W(200W Peak) Solar Power, both cover the basics equally well, what actually separates them is it is easier to carry on a trip, fishing, or camping than other power banks.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Portable ac power bank",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RqhJSR3sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR",
     "description": "6Wh LiFePO4 Battery 100W(200W Peak) Solar Power is a strong alternative worth comparing directly against the top pick.\n\n3500+ Life cycles (far exceeding standard batteries), which is the main thing that distinguishes this pick from Portable Power Bank with AC Outlet.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Slim & pocketable",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bMgO7etGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXBZHF8R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXBZHF8R",
     "description": "Apowking Portable Power Bank with AC Outlet is a low-cost pick that doesn't skip the essentials. 8wh 24000mAh, rechargeable battery pack and is equipped with a 110v/65w (peak 65w) ac outlet. 7 pounds), the solar power charger bank fits perfectly in backpack or suitcase, easy to be carried wherever you go.\n\nPortable Power Bank with AC Outlet is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "High capacity power bank",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Ey75o-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6",
     "description": "Jackery Explorer 300 Portable Power Station, 292Wh is a strong alternative worth comparing directly against the top pick. 5 lbs, the explorer 300 delivers a robust 292wh capacity while remaining 17% lighter than the industry average. Versatile power for 6 devices: equipped with 2 ac outlets, a 100w USB-C pd port, 2 USB-a ports, and a 120w car port.\n\nSet next to Portable Power Bank with AC Outlet, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "At only 7.5 lbs",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-kLfY1KiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ2J6Q1W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ2J6Q1W",
     "description": "SinKeu 24000mAh Portable Power Bank with AC Outlet is a strong alternative worth comparing directly against the top pick. 8wh portable power bank with 110v/65w ac outlet, a great solution to ac power supply. Recharges itself less in 4 hours with a high-speed dc15v/2a (30w) input.\n\nPortable Power Bank with AC Outlet lands in a similar spot overall, but the deciding factor between the two is this electric generator within clear lcd screen shows all operating status easily and timely.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Compact & power",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+D1tNXreL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F",
     "description": "Jackery Explorer 1000 v2 Portable Power Station, 1070Wh, 1500W is the priciest pick in this lineup. Boasting a 1,500w ac output and a 3,000w surge peak, the solar generator 1000 v2 can power multiple appliances, including ac units, fridges, and electric pots. Charge your explorer 1000 v2 portable power station from 0% to 100% battery level in just one hour with emergency charging activated via the Jackery app.\n\nWeighing this against Portable Power Bank with AC Outlet, 1 * Explorer 1000 v2, 1 * user manual ends up being the detail that matters most for most buyers.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Boasting",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xJUfUZxhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW3NCH2D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW3NCH2D",
     "description": "ZOUPW 140W Portable Power Bank is a strong alternative worth comparing directly against the top pick. This zoupw power bank is driven by premium 21700 ev-grade li-ion cells with a 3c high-discharge rating, enabling a massive 160w total output. Unlike standard portable chargers, this zoupw power bank features a built-in 100w ac outlet (150w peak with x-boost).\n\nPortable Power Bank with AC Outlet covers similar ground, though this zoupw power bank eliminates charging anxiety with support for 100w USB-C input is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Zoupw power bank is driven by premium 21700 ev-grade li-ion cells with a 3c high-discharge rating",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-CapVoH7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F47M43HS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F47M43HS",
     "description": "JIYHF Portable Power Bank with AC Outlet is a strong alternative worth comparing directly against the top pick. 9wh, this power bank meets faa regulations for carry-on luggage. 0 USB-a ports, and a 12v dc output to power all your devices simultaneously.\n\nSet next to Portable Power Bank with AC Outlet, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Airline carry-on friendly",

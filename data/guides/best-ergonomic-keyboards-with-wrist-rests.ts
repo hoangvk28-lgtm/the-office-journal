@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "Remember to hover your wrists while actively typing and rest them here only during pauses for the intended benefit.\n\nOn price, it's actually priced above Perixx PERIBOARD-512B Wired Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Foam material breathability not independently verified.",
     "specs": [
       "Built-in, non-removable dense foam wrist rest",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "Verify the current listing for whether the padding is detachable for cleaning or replacement, and check that its length adequately spans this keyboard's split, angled width.\n\nOn the other side, Rest material breathability not independently verified.",
     "specs": [
       "Padded wrist rest",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "A cushioned palm rest attached to the front edge of a one-piece wave frame, offering a gentler introduction than a fully split keyboard's wrist rest setup. Its rest is sized proportionally to the compact wave frame, verify current listings for whether it's detachable if cleaning or replacement matters to you.\n\nOn the other side, Less ergonomic benefit than a true split design.",
     "specs": [
       "Cushioned attached palm rest",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "Verify the current listing for rest length relative to this keyboard's split width, since a too-short rest can leave part of a wide split frame unsupported.\n\nThe real tradeoff against that pick: Verify rest length adequately spans the split width.\n\nOn the other side, Rest material breathability not independently verified.",
     "specs": [
       "Cushioned wrist and palm rest",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "541 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41M-dFoGk+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT",
     "description": "A cushioned wrist rest paired with a split layout point, positioned between the Perixx and Arteck picks above. Verify the current listing for detachability and rest length against the split width before assuming it fits your keyboard's full span.\n\nOn the other side, Fixed split angle, not tenting-adjustable.",
     "specs": [
       "Cushioned wrist rest",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,166 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51mIgAEAexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6",
     "description": "4G receiver on the other Arteck pick in this guide. Verify current listings for rest length relative to this keyboard's split width, the same consideration that applies to any wide split frame.\n\nOn the other side, Rest material breathability not independently verified.",
     "specs": [
       "Cushioned wrist and palm rest",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "280 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419u8a5c96L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMDJB6G2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMDJB6G2",
     "description": "An attached wrist rest at the lowest price in this guide, plugging in over a single wired USB cable with no battery to manage. Verify the current listing for whether the rest is detachable for cleaning, and check its length against the keyboard's own width before assuming full support.\n\nOn the other side, Basic build materials at this price.",
     "specs": [
       "Attached wrist rest",
@@ -399,7 +399,7 @@ export const products: GuideProduct[] = [
     "rating": "3.4 stars from Amazon ratings",
     "reviews": "21 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kuxYbya+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXKJWH2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXKJWH2H",
     "description": "A backlit keyboard with an attached wrist rest at a low price, drawing illumination power directly from the USB port so there's no battery-life tradeoff from the backlighting.\n\nOn the other side, Verify detachability on current listing.",
     "specs": [
       "Attached wrist rest",

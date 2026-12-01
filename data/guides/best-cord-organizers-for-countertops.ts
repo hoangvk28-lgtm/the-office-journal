@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41igESYFEiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1YL7C2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1YL7C2T",
     "description": "Cable Management Under Desk is the top pick in this comparison. Tired of tangled cables under your desk? The flexible segmented design allows easy adjustments without removing the entire unit, making installation hassle-free.\n\nCable Management Box is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Under-desk cable management",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51L3hGaUIjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMLQNX3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMLQNX3V",
     "description": "Cable Management Box is a strong alternative worth comparing directly against the top pick. Handcrafted with premium synthetic rattan, this cord organizer adds warm texture and visual balance to your space, designed to be left out, not hidden. 1-inch box, while the flat lid doubles as a surface for small decor or essentials.\n\nAgainst Cable Management Under Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Original design, u.s",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bgYVWy3IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZ3GHM8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZ3GHM8N",
     "description": "Under Desk Cable Management Tray No Drill is a strong alternative worth comparing directly against the top pick. Cable management tray can be assembled in as little as 3 minutes or less-simply. Wire organizer under desk built-in soft rubber pads on the clamp protect your desk from scratches, so you will not damage your furniture or office.\n\nCable Management Under Desk covers similar ground, though cord management under desk is made of high-quality carbon steel and holds about 15 lbs is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "No drill mounted",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fShHRUXnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JC55TTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JC55TTL",
     "description": "Naeety 2Pack Cable Management Box, Wooden Style Cord Organizer Cord Hide Box is the priciest pick in this lineup. Our cord cover floor box set is versatile and suitable for most wires and cables at home or the office. If you’re tired of dealing with cable clutter then our under desk cable management boxes have you covered.\n\nCable Management Under Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "All in one cable management set",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514hrhDbu4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPLRX32S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPLRX32S",
     "description": "Under Desk Cable Management Tray White is a strong alternative worth comparing directly against the top pick. No need to drilling holes - instead of damaging to your desk, our under desk cable management tray can be hanged directly to desk frames and change its position easily as you like, unlike others screw installation. Unique-designed management - comes with anti-scratch mats, effectively avoid the clip to scratch the desktop which compared with other wire organizer.\n\nCable Management Under Desk lands in a similar spot overall, but the deciding factor between the two is save storage space - no more mess.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "No need to drilling holes - instead of damaging to your desk",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ItHiucHrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6",
     "description": "INCHOR Cord Organizer for Desk is a low-cost pick that doesn't skip the essentials. Our cord organizer are super useful for organizing cables. This phone cord holder for desk comes with a strong 3m adhesive pad that can adhere to any smooth and clean surfaces at home or office, such as glass, plastic, metal or wood tables, desks and walls.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Cable holder for car",

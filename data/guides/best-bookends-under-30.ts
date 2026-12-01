@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410HrNhRMhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097F3X8BP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097F3X8BP",
     "description": "Nature's Decorations Natural Agate Bookends is the top pick in this comparison. Geode bookends - enhance your bookshelf decor with these stunning natural natural agate book ends, fitted with non-slip grips they are designed to hold your books securely and add a touch of elegance to your home. Heavy duty bookends - our book ends are designed to hold books heavy duty, ensuring your even the most heavy books stay upright.\n\nAgainst 4 Pcs Acrylic Bookends, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Geode bookends - enhance your bookshelf decor with these stunning natural natural agate book ends",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31taezMl6OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF",
     "description": "4 Pcs Acrylic Bookends is the best-value option in this roundup, priced lowest without a real capability gap. Bookends---unlike other iron bookends on the market, these bookends are made of high-quality acrylic. Design---this heavy-duty bookend features a special curved corner design with smooth, flat edges to protect your fingers and books from scratches.\n\nSet next to Nature's Decorations Natural Agate Bookends, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends---unlike other iron bookends on the market",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51njVry0QJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5W18N1R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5W18N1R",
     "description": "BEUNITONE 1 Pairs Ukiyo-e Style Landscape Black Metal Bookends for Shelves is a strong alternative worth comparing directly against the top pick. These 2 pcs ukiyo - e - style landscape metal bookends bring the of japanese culture to your bookshelf. Made of metal, these 12cm x 18cm bookends have non - slip pads for reliable support.\n\nThe black finish is modern and versatile, which is the main thing that distinguishes this pick from Nature's Decorations Natural Agate Bookends.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Authentic ukiyo - e art",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-mXxGrEWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6SYJYGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6SYJYGV",
     "description": "Clear Bookends for Heavy Books, 8pcs Acrylic Book Shelf Organizer is a strong alternative worth comparing directly against the top pick. Simple modern \"l\" shape smooth flat surface and curved edge designed be safer than right angles, keeps books neatly upright and tabletops flat, which protects your hands and your desktops or furniture from scratches.\n\nNature's Decorations Natural Agate Bookends is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Made from high quality acrylic will not deform and rust",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OlGN7xI4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXGLYV69?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXGLYV69",
     "description": "BEUNITONE Gothic Gate Book Shelf Decorative Bookends for Shelves is a strong alternative worth comparing directly against the top pick. Ornate book ends decorative feature gothic arch patterns, creating dramatic bookshelf decor. 54\" book ends for heavy books feature reinforced l-shaped metal frames.\n\nHeld up against Nature's Decorations Natural Agate Bookends, both cover the basics equally well, what actually separates them is four foam pads on each book ends for shelves prevent sliding and surface damage.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Gothic gate design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51boj1RPK3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N0IELO1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N0IELO1",
     "description": "Anwenk Vintage Bookends Book Ends Bronze Heavy Duty Book Holders Long Base is a strong alternative worth comparing directly against the top pick. Keeps your books, magazines, catalogs, dvd's, video games, cd's well organized and in good view! Iron metal with a bronze painted finish for higher durability and anti-scratches, quality look and retro style.\n\nNature's Decorations Natural Agate Bookends covers similar ground, though unique design- retro style that you wont be fed up with is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Heavy weight to hold as many books as you like!!keeps your books",

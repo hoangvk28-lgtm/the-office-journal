@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Kp-XQeHzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RK94L8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RK94L8J",
     "description": "SmiLife Cable Clips is the strongest all-around choice here. Effectively organizes and secures charging cables, computer wires, and other cords, smilife cable clips help reducing clutter and tangling for a clean workspace or home setup. Features a durable, sticky acrylic adhesive, the cord holder can firmly stick to various surfaces like wood, glass, metal, and plastic without leaving residue after removal.\n\nThe gap between this and INCHOR Cord Organizer for Desk isn't in the essentials, it shows up in simply peel and stick the cord clips to your desired location.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Effectively organizes and secures charging cables",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ItHiucHrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6",
     "description": "INCHOR Cord Organizer for Desk is a strong alternative worth comparing directly against the top pick. Our cord organizer are super useful for organizing cables. This phone cord holder for desk comes with a strong 3m adhesive pad that can adhere to any smooth and clean surfaces at home or office, such as glass, plastic, metal or wood tables, desks and walls.\n\n26 inch (6mm), a detail worth checking closely before choosing between this and SmiLife Cable Clips.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Cable holder for car",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MHdY3ncDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBVCL44N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBVCL44N",
     "description": "Lamicall 8 Pack Cord Organizer is a strong alternative worth comparing directly against the top pick. Our cord holder clips feature an innovative spring open-close mechanism, combine with the unique design of the spring's 60° rotation shaft and thoughtful angled opening. Unlike ordinary 3m adhesive tapes, our cable holder organizer utilizes the stronger acrylic adhesive.\n\n55\", 3g is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "1S spring-lock design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iX6VeiC+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL",
     "description": "Oligei 25 Pcs Silicone Cable Ties is a strong alternative worth comparing directly against the top pick. Our silicone cable ties are made of high-quality silicone material with high elasticity, abrasion resistance and reusable properties. 55 inches wide, compact and easy to carry, use them anytime and anywhere.\n\nSmiLife Cable Clips is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "High elastic silicone",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O2vlYWoLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNSYPZBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNSYPZBQ",
     "description": "Flezoo 12PCS Black Adhesive Cable Clips Cord Organizer for Wire Management is a strong alternative worth comparing directly against the top pick. The product includes a total of 12 packs of black cable clips. Our adhesive cable clips are well-designed and can firmly adhere to various surfaces such as wood, wall, plastic, glass, metal, or rubber.\n\nSimply peel off the protective film from the cable holder and apply it to the desired surface, which is the main thing that distinguishes this pick from SmiLife Cable Clips.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Packaging instructions",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QazJzWELL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7TNXZQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7TNXZQS",
     "description": "XHF 60PCS 5/8” Clear Adhesive Cable Wire Wall Light Clips is a strong alternative worth comparing directly against the top pick. Xhf adhesive cable clips are manufactured from strong adhesive and pa66 nylon. USB cable, ethernet cable, outdoor string lights, LED strip lights, tachograph cable, tv cable, desk and under desk cables, etc.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "High quality material",

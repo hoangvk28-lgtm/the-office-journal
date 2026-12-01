@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vfCX-04BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHZGXZH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHZGXZH7",
     "description": "This router's listing specifically states Router Mode for Ethernet or USB phone tethering connections as one of three named operating modes, alongside Wi-Fi 7 speeds up to 2882 Mbps on 5GHz supporting up to 90 simultaneously connected devices. Its Multi-Link Operation combines frequency bands for enhanced throughput and lower latency, a genuine Wi-Fi 7 feature that benefits a tethered connection shared across multiple devices.\n\nCompared to the Roam 6 AX3000 below, this one adds Wi-Fi 7 speed and Multi-Link Operation, at a higher price justified by supporting nearly double the simultaneous device count.\n\nBest for buyers who want the newest Wi-Fi 7 standard alongside explicit USB tethering support for the highest simultaneous device count.",
     "specs": [
       "USB phone tethering, Router/Hotspot/AP modes",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O2lueo7pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY8K122V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY8K122V",
     "description": "This router's listing specifically states Router Mode for Ethernet or USB phone tethering as a named mode, matching the Roam 7's tethering capability at a meaningfully lower price. 5G WAN/LAN port deliver strong performance for a tethered connection shared across your devices.\n\nBest for buyers who want explicit USB tethering support and fast wired ports without paying for Wi-Fi 7.",
     "specs": [
       "USB phone tethering, Router/Hotspot/AP modes",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31T3eIAHRCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D41G5N95?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D41G5N95",
     "description": "This router's listing specifically states the same Router Mode for Ethernet or USB phone tethering connections as its pricier Roam 6 and Roam 7 siblings, at a notably lower price. Its Wi-Fi 6 speeds of 1201 Mbps on 5GHz are lower than the AX3000's ceiling but still comfortably handle a typical tethered cellular connection's actual bandwidth.\n\n5G port and higher Wi-Fi speed ceiling for a lower price, a reasonable tradeoff since a tethered phone's cellular data speed rarely approaches either router's maximum wireless capability anyway.\n\nBest for buyers who want reliable USB tethering support at the lowest price among the TP-Link Roam lineup.",
     "specs": [
       "USB phone tethering, Router/Hotspot/AP modes",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VKdnsfk1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSR2PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSR2PX",
     "description": "02 for buyers who want tethering support combined with deeper customization than the TP-Link picks offer. Its VPN client and server with kill switch and per-site routing policies add security depth not available on the simpler TP-Link Roam lineup.\n\nCompared to the three TP-Link picks above, this one adds OpenWrt customization and advanced VPN policy features to tethering support, at a price between the Roam 6 AX3000 and Roam 7.\n\nBest for buyers who want USB tethering support combined with OpenWrt customization and advanced VPN policy control.",
     "specs": [
       "Tethering compatible, OpenWrt 21.02",

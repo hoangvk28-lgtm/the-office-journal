@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mUaqdWrhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H",
     "description": "Meta Quest 3S 128GB is the top pick in this comparison. Get our best gorilla tag bundle yet with this amazon exclusive deal. Enjoy lightning-fast load times and next-gen graphics for smooth gaming powered by the snapdragon xr2 gen 2 processor.\n\nThe gap between this and TECKNET VR Headset for Phone with Bluetooth Controller isn't in the essentials, it shows up in charge less, play longer and stay in the action with an improved battery that keeps up.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319PFtNQZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP",
     "description": "TECKNET VR Headset for Phone with Bluetooth Controller is a strong alternative worth comparing directly against the top pick. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Comes with a responsive bluetooth controller for precise operation.\n\nAgainst Meta Quest 3S 128GB, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 3D experience",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316T8LboDYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM2SBTKK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM2SBTKK",
     "description": "Meta Quest Pro Headset with Virtual Reality Field Trips 1-Month Subscription is a strong alternative worth comparing directly against the top pick. Your purchase of this item includes a new meta quest pro 256 gb vr headset and a 12-month subscription to optima academy online (oao) field trips. Optima academy online (oao) harnesses the power of virtual reality to make previously impossible learning opportunities just a few clicks away.\n\nShare your true emotions and reactions with real time natural avatar expressions, which is the main thing that distinguishes this pick from Meta Quest 3S 128GB.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Your purchase of this item includes a new meta quest pro 256 gb",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V1T3y11ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6",
     "description": "DESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes is a strong alternative worth comparing directly against the top pick. Please check the actual vr headset experience video in the main images or a+ content before purchase to avoid returns due to unmet expectations. Ios limited to youtube app control only, full interactive vr functions require android.\n\nSet next to Meta Quest 3S 128GB, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Please check the actual vr headset experience video",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is a strong alternative worth comparing directly against the top pick. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display. Blend virtual objects with your physical space and experience two worlds at once in your vr headset.\n\nUpgrade your vr game system with 8gb of ram, a detail worth checking closely before choosing between this and Meta Quest 3S 128GB.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31azpEwrHiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV",
     "description": "TECKNET VR Headset for Phone is a low-cost pick that doesn't skip the essentials. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes.\n\nAgainst Meta Quest 3S 128GB, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 3D experience",

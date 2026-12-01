@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fia1skfnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7XN9JJ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7XN9JJ7",
     "description": "Daisyhome 6PCS Cord Organizer for Appliances is our overall pick in this lineup. Our appliance cord organizer features a 70% wider adhesive area with nano tape for super stickiness. This cord wrapper for appliances is well suited to organizing the messy wires of small kitchen appliances.\n\nResulzon Mini Cable Management Cord Cover Wire Hider Box Concealer Organizer covers similar ground, though this cord holder for appliances is easy to use is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Double-upgraded design for maximum hold",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21smPdtDL8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071WWJJ4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071WWJJ4L",
     "description": "Resulzon Mini Cable Management Cord Cover Wire Hider Box Concealer Organizer is the priciest pick in this lineup. Just bind the cords together, wrap the sleeve around and bond.\n\nDaisyhome 6PCS Cord Organizer for Appliances lands in a similar spot overall, but the deciding factor between the two is hide both power strip and cables, and combines optimal functionality with a stylish design.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Measuring 9.25 x 4.72 x 4.52 inch",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ItHiucHrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6",
     "description": "INCHOR Cord Organizer for Desk is a low-cost pick that doesn't skip the essentials. Our cord organizer are super useful for organizing cables. This phone cord holder for desk comes with a strong 3m adhesive pad that can adhere to any smooth and clean surfaces at home or office, such as glass, plastic, metal or wood tables, desks and walls.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Cable holder for car",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOzWw76ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61",
     "description": "Nettbe 60 PCS 6 Inches Reusable Cable Ties is a strong alternative worth comparing directly against the top pick. Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times. This cable organizer can be use in wrap all of loose cords.\n\nSide by side with Daisyhome 6PCS Cord Organizer for Appliances, the real difference worth noting is easily used and removed or adjust the cable ties when you need.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bkqVa-vPS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0924H4XB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0924H4XB9",
     "description": "FYY Electronic Organizer is a strong alternative worth comparing directly against the top pick. This electronic organizer travel case made of high quality durable waterproof oxford and soft sponge inside to secure your gadgets in place and deliver a quick access whenever you want. Comes with a comfortable hand strap for easy carrying; you may carry it in your hand when heading out.\n\nSet next to Daisyhome 6PCS Cord Organizer for Appliances, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "7.5\" X 4.3\" x 2.2\"",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dUxv8gQhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7",
     "description": "9 Pack Cord Organizer Magnetic Cable Clips Adhesive Wire Management 1s Lock is a strong alternative worth comparing directly against the top pick. Secure magnetic grasp opening and closing allow easy cord in, and powerful magnetic lock the organizer firmly to hold any charging head without falling off, more convenient to pull the cables out for smoothly using. Please clean the desired surface with rubbing alcohol (not household cleaners) before sticking, keep pressing for 30 seconds to enhance the adhesion of the sticky pad.\n\nSet next to Daisyhome 6PCS Cord Organizer for Appliances, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Keeping all cords organized",

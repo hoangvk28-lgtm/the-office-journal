@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FIr58liEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6RCXF37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6RCXF37",
     "description": "TOWOND Projector Screen with Stand is the top pick in this comparison. Lightweight and detachable tripod:projector screen stand is very durable, making it not easy to bend, deform, and break. 100 inch projector screen, 16:9 format, 160° wide viewing angle.\n\nHeld up against AAJK 100inch Outdoor Projector Screen Anti Crease Portable Movie Screen, both cover the basics equally well, what actually separates them is easy to assemble and disassemble: outdoor projector screen comes with an instruction manual to quickly set up and get started in just a few steps.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Lightweight and detachable tripod",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nyrjdbd5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09339X99P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09339X99P",
     "description": "AAJK 100inch Outdoor Projector Screen Anti Crease Portable Movie Screen is a strong alternative worth comparing directly against the top pick. Made from white, soft-touch material, our thickened, smooth projector screen is crease-free and nontransparent, delivering brighter colors. The unique projector screen is 100 inches in 16:9 screen format, 160° wide viewing angle, provides a 89\"×50\" viewing area.\n\nThe gap between this and TOWOND Projector Screen with Stand isn't in the essentials, it shows up in the screen can be fastened easily with hooks, brackets, nails, double side tape from left to right, and the wall/mount pull down the white projector screen ties.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Movie screen fabric",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4103NnDJGcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZCJY4SY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZCJY4SY",
     "description": "VIVOHOME 100 Inch 16:9 Pull Down Projector Screen is a strong alternative worth comparing directly against the top pick. Tired of complex assembly with tiny parts? This movie screen supports 3d, 1080p, 4K, 8k, and full HD images; matte white surface with 160° viewing angle delivers bright, uniform images while minimizing glare and ambient light for an immersive theater experience.\n\nTOWOND Projector Screen with Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Vivohome manual projector screen provides a 100-inch",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eshexOQPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084FY7TBF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084FY7TBF",
     "description": "100 Inch Motorized Projector Screen with RF Remote is the priciest pick in this lineup. Equipped with a premium, whisper-quiet electric motor for effortless drop and rise settings. 1 gain pvc matte white screen that ensures outstanding color reproduction, yellow-staining-free longevity, and a 100% wrinkle-free surface.\n\nThe gap between this and TOWOND Projector Screen with Stand isn't in the essentials, it shows up in built with a heavy-duty, sleek metal casing, this electric projection screen offers versatile installation options.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Smooth & quiet electric control",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61PUctslTmS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XK7DQ6P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XK7DQ6P",
     "description": "100\" Motorized Projector Screen is a strong alternative worth comparing directly against the top pick. Energy efficient, quiet <42db motor that enhances longevity.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Size and aspect ratio",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51cts2wVGAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BLBRW9N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BLBRW9N",
     "description": "Projector Screen is the most affordable pick here that still clears the capability floor for this category.\n\nSet next to TOWOND Projector Screen with Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "See full specifications on the product listing"
@@ -374,7 +374,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411sXy+jciL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MJPBMW5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MJPBMW5",
     "description": "VIVOHOME 100 Inch 16:9 Pull Down Projector Screen is a strong alternative worth comparing directly against the top pick. Tired of complex assembly with tiny parts? This movie screen supports 3d, 1080p, 4K, 8k, and full HD images; matte white surface with 160° viewing angle delivers bright, uniform images while minimizing glare and ambient light for an immersive theater experience.\n\nTOWOND Projector Screen with Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Vivohome manual projector screen provides a 100-inch",
@@ -402,7 +402,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417hbdlDxhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VQXFCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VQXFCT",
     "description": "IOLIEO 100 Inch Projector Screen with Black Backing is a strong alternative worth comparing directly against the top pick. Light bleed is eliminated by the black backing layer, significantly improving image quality. Thicker material and tailored accessories make the borders straighter than other screens.\n\nHeld up against TOWOND Projector Screen with Stand, both cover the basics equally well, what actually separates them is the screen is foldable, machine washable, and wrinkle-free, made with durable materials.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Better contrast and color",

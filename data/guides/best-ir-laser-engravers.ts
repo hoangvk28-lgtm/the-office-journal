@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418htbyGRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM",
     "description": "ATOMSTACK P1 5W Laser Engraver Dual is the pick that surprised us most in this lineup. 2w infrared laser, laser engraver machine is the world's first entry-level class 1 safety laser engraving machine.\n\n110x110mm area and max processing height 50mm. Supported materials include wood, bamboo, paper, leather, cardboard, cork, rock, felt, fabric, mdf, coated metal, some dark opaque acrylic, etc. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Safe and easy for beginners, fda/class 1 laser safety: atomstack p1",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417PtaUbCJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS4K585S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS4K585S",
     "description": "Creality Falcon 2W 1064nm Infrared Laser Module punches above its price tier. Turn your falcon a1 pro into a professional metal engraving system with the original creality 2w 1064nm infrared laser module. Reach engraving speeds up to 600mm/s while maintaining outstanding detail and consistency.\n\nAdd to that Unlock vivid color engraving on stainless steel while achieving crisp permanent markings on aluminum, titanium and precious metals. Designed exclusively for the falcon a1 pro modular platform, the laser module installs in seconds without complicated tools. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Turn your falcon a1 pro into a professional metal engraving system",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YTecnEPVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMY8NKC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMY8NKC4",
     "description": "Creality Falcon 2W IR Laser Module is the pick that surprised us most in this lineup. This creality falcon 2w ir laser module is optimized for metals and plastics. Strictly compatible only with falcon a1 pro.\n\n01mm moving accuracy, this module perfectly captures the intricate details of photos with professional-grade clarity and rock-solid stability. Boost your productivity with a blistering engraving speed of 600mm/s, up to 3x faster than standard modules. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Creality falcon 2w ir laser module is optimized for metals and plastics",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WBFNjz-EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYDTW84S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYDTW84S",
     "description": "There's a real reason AlgoLaser Pixi 1064nm Infrared Metal Laser Engraver made this list. Pixi is designed to reduce the learning curve without limiting your creativity.\n\nOn top of that, Powered by a 1064nm infrared laser, this model is specifically optimized for precise marking on stainless steel, aluminum, brass and other compatible metals. Ideal for jewelry makers, customization businesses and professionals who specialize in metal products. A strong contender once you look past the headline spec.",
     "specs": [
       "Unlike traditional lazer engraver machines that require constant computer connection",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5123zwl-ntL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHHFHSG1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHHFHSG1",
     "description": "There's a real reason Creality Falcon 5W Laser Engraver Machine made this list. The laser engraver machine offers a larger working area of 400x415mm for you to engrave and cut larger materials in one go. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.",
     "specs": [
       "Laser engraver machine offers a larger working area of 400x415mm",

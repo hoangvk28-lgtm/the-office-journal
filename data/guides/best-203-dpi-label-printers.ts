@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21vd0Iu-NbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPMPSMCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPMPSMCQ",
     "description": "P1080383-226 New Printhead for Zebra ZD420 ZD620 ZD621 Thermal Label Printer is the strongest all-around choice here. Suitable for zebra printer original, security reliable, durable & strong. Work for for zebra zd420d/ zd420t /zd620d /zd620t /zd621d /zd621t thermal label printer 203dpi.\n\nZebra ZD621 Thermal Shipping Label Printer lands in a similar spot overall, but the deciding factor between the two is 1X thermal printhead genuine, zd420/zd620/zd621 203dpi.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Versatile original",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O9yWL57rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BXMFLNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BXMFLNT",
     "description": "Zebra ZD621 Thermal Shipping Label Printer is the premium option here, positioned above the rest on price. Direct thermal printer, requires no ink or toner, well suited to printing labels, barcodes, and shipping documents with 203 dpi resolution at 8 ips; energy star qualified. The intuitive user interface is easy to use with minimal training and allows you to see status at a glance with the five LED icons.\n\nThe gap between this and P1080383-226 New Printhead for Zebra ZD420 ZD620 ZD621 Thermal Label Printer isn't in the essentials, it shows up in connect to your existing wired or wireless networks, or directly to any PC.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Direct thermal printer",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eBncIQwtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6KKXHBR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6KKXHBR",
     "description": "Printhead for Zebra ZT510 203dpi Label Printer P1083347-005 P1085894 is a strong alternative worth comparing directly against the top pick. Printhead for zebra zt510 thermal label printer 203dpi.\n\nSet next to P1080383-226 New Printhead for Zebra ZD420 ZD620 ZD621 Thermal Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Printhead for zebra zt510 thermal label printer 203dpi",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ERixY69hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BV8Z8GJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BV8Z8GJV",
     "description": "Zebra ZD411 Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Direct thermal printer, requires no ink or toner, well suited to printing labels, barcodes, and shipping documents with 203 dpi resolution at 6 ips; energy star qualified. 3-Button user interface and 5 LED icons allow you to instantly see what's needed to keep your printer up and running, from replenishing media to resolving printer issues.\n\nSide by side with P1080383-226 New Printhead for Zebra ZD420 ZD620 ZD621 Thermal Label Printer, the real difference worth noting is produce professional-grade, 203 dpi resolution labels with a narrow 2-inch print width.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "3-Button user interface and 5 LED icons",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51EulovWivL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS6JZY3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS6JZY3P",
     "description": "P1105147-008 Motherboard Main Logic Board for Zebra ZT411 ZT421 Thermal Label is a strong alternative worth comparing directly against the top pick. Brand new and genuine zebra mainboard zt411,3 months warranty.\n\nP1080383-226 New Printhead for Zebra ZD420 ZD620 ZD621 Thermal Label Printer covers similar ground, though 1X zt411/zt421 main logic board, (economy printer models have control panels without USB ports) is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Brand new and genuine zebra mainboard zt411,3 months warranty",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y63GnACuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGDT6QRX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGDT6QRX",
     "description": "ZP450 Direct Thermal Barcode Label Printer USB Serial Parallel 203 DPI 1 Year is a strong alternative worth comparing directly against the top pick. This printer operates using direct thermal print technology and is designed for printing 4x6 barcode and shipping labels on compatible thermal media. Well suited to shipping & e-commerce businesses designed for fedex, ups, usps, and online sellers.\n\nP1080383-226 New Printhead for Zebra ZD420 ZD620 ZD621 Thermal Label Printer covers similar ground, though easy plug & play setup simple USB connectivity allows quick installation on windows systems is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Printer operates using direct thermal print technology",

@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tHrGT2pfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW474SMH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW474SMH",
     "description": "ArcticPro 22 Inch Monitor 144Hz 120Hz is the strongest all-around choice here. Enjoy the crystal-clear image quality of arcticpro monitor with a sharp 1920x1080p full HD resolution, providing more vivid colors and sharper details for an immersive viewing experience. With a 144hz refresh rate, fast response time and low blue light, arcticpro monitor delivers smooth and better gaming experience.\n\nSamsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Full HD resolution",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EkMWbwMtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLV9PML4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLV9PML4",
     "description": "Samsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor is the priciest pick in this lineup. 7 times the pixel density of full HD for incredibly detailed pinsharp images. Hdr10 provides brighter highlights and nuanced shadow for added depth - making every scene feel more vivid and realistic.\n\nThe gap between this and ArcticPro 22 Inch Monitor 144Hz 120Hz isn't in the essentials, it shows up in the 180hz refresh rate minimizes lag for gameplay with ultra-smooth action.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Qhd resolution (2560 x 1440) has 1.7 times",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GL8+Rm3LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDP95J7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDP95J7T",
     "description": "ArcticPro 22 Inch Gaming Monitor 144Hz is a strong alternative worth comparing directly against the top pick. Enjoy the crystal-clear image quality of arcticpro fhd computer monitor with a sharp 1920x1080p full HD resolution, providing more vivid colors and sharper details. The monitor features a maximum refresh rate of 144hz and a rapid response time, designed for both daily work and gaming.\n\nAgainst ArcticPro 22 Inch Monitor 144Hz 120Hz, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Full HD resolution",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bJWmY458L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL",
     "description": "SANSUI 24 Inch Curved 160Hz Gaming Monitor, 1500R Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer. Up to 160hz refresh rate, mprt 1ms response time, freesync compatibility.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51x0gr6Rc4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF6CHRYD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF6CHRYD",
     "description": "5ms HDR is a strong alternative worth comparing directly against the top pick. 8′′ viewable) aoc gaming monitor delivers crisp full HD visuals. Lightning-fast 144hz refresh rate and rapid 1ms mprt response time lets you target moving opponents with precision.\n\nThe gap between this and ArcticPro 22 Inch Monitor 144Hz 120Hz isn't in the essentials, it shows up in this sleek gaming monitor is frameless on three sides, so you get minimal bezel distraction.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Sharp clarity",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41njjitzfRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDFGPQQX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDFGPQQX",
     "description": "KTC H27S5C 27 Inch Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. The ktc 27 inch curved monitor with 1500r curvature delivers an enveloping viewing experience that reduces eye strain and enhances focus for both office use and gaming sessions on this curved gaming monitor 1440p. Stunning 2k qhd resolution: enjoy crisp, vivid images with the 2560×1440 resolution on this 1440p 144hz monitor, well suited to detailed work and smooth gameplay on your 2k gaming monitor or PC monitor gaming setup.\n\nSet next to ArcticPro 22 Inch Monitor 144Hz 120Hz, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive curved design",

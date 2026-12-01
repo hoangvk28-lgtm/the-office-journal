@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sIR0dkJfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJYHFVP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJYHFVP7",
     "description": "Mervkis Book Ends for Shelves to Hold Books Heavy Duty, Decorative Bookend is the top pick in this comparison. The bookends feature the vivid dogs in vintage gold finish sitting patiently to wait his master's arrival, which will amaze your relatives and guests. 11 inch and the l shape design and heavy weight are to keep your heavy books stable and upright.\n\nMXARLTR Decorative Bookends for Shelves is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Unique design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xdcQ3n0SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8W9CF83?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8W9CF83",
     "description": "MXARLTR Decorative Bookends for Shelves is the premium option here, positioned above the rest on price. This set includes two different labrador dog poses, one standing, one sitting, creating a charming and lifelike display that adds warmth and personality to any bookshelf or desk. Designed to securely hold books while doubling as stylish dog figurines.\n\nGreat for living rooms, home offices, kids’ rooms, or libraries, a detail worth checking closely before choosing between this and Mervkis Book Ends for Shelves to Hold Books Heavy Duty, Decorative Bookend.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Unique labrador design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41l0MsM7AuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7RRLQNN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7RRLQNN",
     "description": "Antique Brass Dog Bookends Set of 2 is a strong alternative worth comparing directly against the top pick. Add character to your bookshelf with this set of 2 antique brass dog bookends, combining practical book support with charming home decor. Features a vintage brass look with textured details, creating a classic accent that fits farmhouse, traditional, modern, and office spaces.\n\nAgainst Mervkis Book Ends for Shelves to Hold Books Heavy Duty, Decorative Bookend, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Decorative dog bookends",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DHARovCKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D363LYX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D363LYX6",
     "description": "Dog Bookends, Book Ends for Shelves to Hold Books Heavy Duty, Creative Resin is a strong alternative worth comparing directly against the top pick. The bookend are not only decorative but also very practical. Weighing in at 3 pounds, this dog book ends are well suited to heavier books such as decorative books, the non-slip bottoms keep these heavy bookends in place so heavy books are less likely to topple over.\n\nSet next to Mervkis Book Ends for Shelves to Hold Books Heavy Duty, Decorative Bookend, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends decoration are made of high quality resin",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uqX-r-MWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7RYG96F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7RYG96F",
     "description": "Tatuo 2 Pcs Decorative Golden Brass Dog Bookends for Shelves is the most affordable pick here that still clears the capability floor for this category. This elegant and vintage book ends is ideal decoration for home or office; also an ideal gift to your families, friends, dog lover and relatives at birthday day, christmas, book club day.\n\nAgainst Mervkis Book Ends for Shelves to Hold Books Heavy Duty, Decorative Bookend, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Vintage brass dog bookends",

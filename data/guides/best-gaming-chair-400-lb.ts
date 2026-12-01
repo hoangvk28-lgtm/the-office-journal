@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "34,164 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41lDR7qjYlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS",
     "description": "The GTRACING Big & Tall is the most established chair here, with by far the largest and a very positive base of buyer feedback. That track record is its main advantage over newer listings with similar specifications.\n\nIt has a 3D saddle cushion designed to spread weight, a dual-spring lumbar, a two-sided wingback, height-adjustable armrests, a chrome metal frame, a footrest and a 90- to 150-degree recline.\n\nThe listing doesn't specify gas lift class or base certification, it costs more than several alternatives, and the frame is bulky.",
     "specs": [
       "Cushion: 3D saddle",
@@ -69,7 +69,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "10,743 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rkQ70Jb6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09B3FJHHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09B3FJHHT",
     "description": "The LEMBERI pairs a Class 4 gas lift with a price under $100 at the time of writing, and it has a large base of buyer feedback.\n\nIt has a 52.9-inch back, a thick steel frame, massage lumbar, synchronized linkage armrests, a footrest, a 90- to 155-degree recline and casters LEMBERI rates for 1,000 miles.\n\nIt is PU leather, and the listing doesn't mention a BIFMA-tested base.",
     "specs": [
       "Gas lift: Class 4",
@@ -102,7 +102,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "399 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51f-ATx+PEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H14F136K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H14F136K",
     "description": "The GTPLAYER VN-GT829 is the fabric option: breathable fabric over a triple-pad spring seat GTPLAYER calls cloud-like, with a 52-inch back and embroidery details.\n\nIt has linkage armrests, a pull-out footrest, an SGS Class 3 gas lift, an FSC-certified wood frame and a one-year warranty.\n\nIts gas lift is Class 3 rather than Class 4, and it has less buyer feedback than the top picks.",
     "specs": [
       "Upholstery: fabric",
@@ -135,7 +135,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "1,735 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/413HCPrWx5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHB3CG9X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHB3CG9X",
     "description": "The GTPLAYER CH6MK530 has the strongest stated hardware here: an SGS Class 4 gas lift and a BIFMA-tested base.\n\nIt has a pocket-spring lumbar, embossed four-leaf-clover leather, a wingback with a wide wingless seat for hip room, a footrest, a 90- to 150-degree recline, FSC-certified wood and a one-year warranty.\n\nIt shares its design and certifications with the COMHOMA CH511 at a lower price at the time of writing.",
     "specs": [
       "Gas lift: SGS Class 4",
@@ -168,7 +168,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "6,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41crmkDqAXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWFX3B8R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWFX3B8R",
     "description": "The COMHOMA CH511 matches the GTPLAYER CH6MK530's embossed leather, pocket-spring lumbar, wide wingless seat, SGS Class 4 gas lift and BIFMA-tested metal base.\n\nIts advantage is a much larger base of buyer feedback. It has a footrest, a 90- to 150-degree recline, FSC-certified wood and a one-year warranty.\n\nIt was the most expensive chair here at the time of writing, about $70 more than the GTPLAYER version, and its feedback is somewhat less positive than most here.",
     "specs": [
       "Gas lift: SGS Class 4",
@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "52 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41QaOa1TIgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H262PKQ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H262PKQ1",
     "description": "The N-GEN NYX-05 offers a pocket-spring cushion, stainless steel frame, synchronized linked armrests and a footrest under $100 at the time of writing.\n\nIt has an SGS Class 3 gas lift, a 90- to 135-degree recline and a one-year warranty.\n\nIts recline is among the shallowest here, its lift is Class 3, and buyer feedback is limited so far.",
     "specs": [
       "Cushion: pocket spring",
@@ -234,7 +234,7 @@ export const products: GuideProduct[] = [
     "rating": "4.9 stars",
     "reviews": "327 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41I1NCqlnRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6SD9317?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6SD9317",
     "description": "The JECQCUPG is the least expensive chair here at the time of writing, and it has an extra-wide 51cm (about 20-inch) seat of pocket springs and foam, with what JECQCUPG calls 7-point ergonomic support.\n\nIt has synchronized armrests, an SGS-rated gas lift, PU leather and a 90- to 135-degree recline. Buyer feedback is very positive, from a moderate number of reviews.\n\nIts gas lift class isn't specified, and the recline is shallow.",
     "specs": [
       "Seat: 51cm, pocket spring + foam",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "1,068 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41AiE958EXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6VH31C1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6VH31C1",
     "description": "The HESL combines the most features here: 6-point vibration massage, heating HESL lists to 120°F, memory foam, and the deepest recline in this guide at 90 to 160 degrees.\n\nIt has self-adjusting armrests, a footrest, an SGS-rated gas lift and a 365-day parts warranty. HESL quotes about 15 minutes of assembly.\n\nIt was the second most expensive chair here at the time of writing, and massage and heat add wiring and parts.",
     "specs": [
       "Massage: 6-point vibration",

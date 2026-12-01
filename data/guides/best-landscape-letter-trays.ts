@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PayqQ1v-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3M2TJRB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3M2TJRB",
     "description": "Poppin Stackable Letter Tray is our overall pick in this lineup. Both the letter tray and the landscape letter tray each hold up to 300 sheets, making them the well suited paper holder and mail catch for offices and schools. The medium and small accessory trays are designed to stack on top of either the large accessory tray or the letter tray.\n\nLeitz A4 Landscape Letter Tray lands in a similar spot overall, but the deciding factor between the two is available in white, blush pink, dark gray, slate blue, aqua and sage.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "High capacity letter trays",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kkK+0ZF1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003EI4FDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003EI4FDS",
     "description": "Leitz A4 Landscape Letter Tray is a strong alternative worth comparing directly against the top pick. A4 landscape letter tray in blue with a matte finish for the organisation of a4 documents, magazines and folders with easy to handle ergonomic shape. Sturdy plastic material with space saving design does not bend when full and has a front slope for easy retrieval of documents, ideal for the home, office or school.\n\nPoppin Stackable Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "A4 landscape letter tray in blue with a matte finish for the organisation of a4 documents",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NmQmqbziL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S",
     "description": "4 Pack Stackable Paper Trays for Letter Documents is a strong alternative worth comparing directly against the top pick. These trays are stackable, allowing you to maximize vertical space on your desk or workspace, keeping your documents organized without taking up too much room. Made from high-quality materials, these trays are designed to withstand daily use while maintaining their shape and functionality, ensuring long-lasting organization.\n\nAgainst Poppin Stackable Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Space-saving design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Aw16k+hsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3M2MVMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3M2MVMQ",
     "description": "Poppin Stackable Landscape Letter Tray is a strong alternative worth comparing directly against the top pick. Multiple landscape letter trays can be stacked on top of each other to create a multi-tier organizer for school papers, artwork, mail and more. Designed by poppin in nyc, these desk organizer trays coordinate perfectly with our full line of office supplies, from pens to notebooks to file folders and more.\n\nPoppin Stackable Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "High capacity letter trays",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319+D4wdOZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0086BE286?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0086BE286",
     "description": "16\" × is a low-cost pick that doesn't skip the essentials. Combine like-it medix office organizer series and create your own desktop solution.\n\nPoppin Stackable Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "13.27L x 10.16w x 2.44h",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41duObC2A9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WH8L1M2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WH8L1M2",
     "description": "Tomorotec 2 Pack White Stackable Letter Tray is a strong alternative worth comparing directly against the top pick. This desktop organizer is designed to fit standard sheets of paper. Made of durable, break-resistant plastic, sturdy and heavy-duty.\n\nHeld up against Poppin Stackable Letter Tray, both cover the basics equally well, what actually separates them is minimum assembly, no screws needed!.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Organize your desktop in a snap",

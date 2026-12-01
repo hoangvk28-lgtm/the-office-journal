@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v2MPcfsjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3NS1GNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3NS1GNV",
     "description": "AURTSAU Oversized Cat Eye Blue Light Blocking Glasses for Women Men Fashion is our overall pick in this lineup. Blue light blocking - designed for long hours in front of computers, laptops, and phones. Over sized cat eye frame design - stylish oversized frame design, ideal for almost every kind of face.\n\n0 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Blue light blocking - designed for long hours in front of computers",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VzUUmRLLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WH8T997?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WH8T997",
     "description": "0 is a strong alternative worth comparing directly against the top pick. ) when gaming and working. Cool flexible spring hinge - the adjustable spring hinges design can find the well suited fit for different face shapes to reduce press on temples and offer comfortable feeling.\n\nAURTSAU Oversized Cat Eye Blue Light Blocking Glasses for Women Men Fashion lands in a similar spot overall, but the deciding factor between the two is 4 Pairs one set - four different colors and medium size.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Anti blue light reading glasses-blue light lens can block and filter harmful blue ray",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I3SyN0wXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XL9MFZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XL9MFZQ",
     "description": "Gaoye Round Blue Light Blocking Glasses is a strong alternative worth comparing directly against the top pick. Blue light blocker with uv400 lenses help you block harmful blu ray & uva/uvb, which must have for tv, video, PC, phone or other digital screen. Extremely durable and super light, you can barely feels its presence, suitable to wear for a long time.\n\nSuitable for all face type, which is the main thing that distinguishes this pick from AURTSAU Oversized Cat Eye Blue Light Blocking Glasses for Women Men Fashion.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Anti blue light glasses",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HQZVSXwnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZTZWKC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZTZWKC1",
     "description": "5 Women is the top-tier pick in this comparison. These readers feature a signature wide-frame cat-eye design. Built with durable flexible spring hinges, the temples can gently adapt to different head sizes for a more secure and custom fit.\n\nAURTSAU Oversized Cat Eye Blue Light Blocking Glasses for Women Men Fashion is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Wide-frame retro cat-eye design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qT0HpY4qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085XGKBDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085XGKBDT",
     "description": "Gaoye Blue Light Glasses for Women is a low-cost pick that doesn't skip the essentials. Durable, flexible and super light plycarbonate frame, suitable for long-term wearing; stylish style, puts you in the spotlight all the time. Anti reflective, non-prescription amber tint lens; high transparency, restore the true color; besides, you can remove the lens and replace it with the prescription lens you want.\n\nAURTSAU Oversized Cat Eye Blue Light Blocking Glasses for Women Men Fashion is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Filter blue light glasses",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vA-NYd1wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTZRFHPY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTZRFHPY",
     "description": "ANDWOOD Blue Light Blocking Glasses Women Bluelight Blocker Computer Cateye is a strong alternative worth comparing directly against the top pick. Andwood blue blocker glasses women are use substrate anti-blue light lens: filter high level blue light from digital screen of computer, phone and tv, maintain HD clear vision with less color distortion. This bluelight glasses womens is made light weight plastic frame with anti-blue light polycarbonate lens, spring hinge provide you comfort fit.\n\nAURTSAU Oversized Cat Eye Blue Light Blocking Glasses for Women Men Fashion is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Substrate anti-blue light lens",

@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317F+eS9Q4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J8JLW5D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J8JLW5D",
     "description": "This tower's 16 grounded outlets plus 4 USB ports handle 20 devices simultaneously at a total power rating up to 1875W, and its vertical design positions sockets perpendicular to the floor, maximizing usable outlet space compared to a flat strip laid across a desk. Its 1080J surge protection is backed by overload, over-voltage, circuit breaker, and overcurrent protection working together.\n\nIts casing uses advanced ABS and PC fireproof materials rated to withstand temperatures up to 1382 degrees Fahrenheit, and the 100% pure copper cord ensures excellent heat dissipation and conductivity. The 45-degree flat plug fits behind furniture without blocking the wall socket's other outlet.\n\nBest for buyers who want the most total outlets in a space-saving vertical tower design.",
     "specs": [
       "16 outlets, 4 USB ports, 1080J surge protection",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ypp4x33JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF1RQ2SP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF1RQ2SP",
     "description": "This strip's 6 independent switches each control their own dedicated AC outlet, letting you instantly power specific devices on or off without unplugging anything, a genuine convenience upgrade over an all-or-nothing single switch design. Its 6 outlets plus 3 USB-An and 1 USB-C port create a 10-in-1 charging hub for a full desk or nightstand setup.\n\n2 inches, it's compact enough for travel or dorm use. Notably, it's specifically designed without surge protection to remain cruise-ship friendly, since many cruise lines restrict surge protectors onboard.\n\nBest for buyers who want per-outlet switch control and don't need built-in surge protection.",
     "specs": [
       "6 outlets with 6 individual switches",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A+Xkyv-7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY7FX5DH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY7FX5DH",
     "description": "5 foot cord is dramatically longer than the 5-foot cords typical of competing towers, letting it reach an outlet far across a room without an extension cord. 4A output, charge 16 devices simultaneously without blocking.\n\n5 inch tower rock-solid without sliding or tipping.\n\nBest for buyers who need to reach a distant outlet without adding a separate extension cord.",
     "specs": [
       "12 outlets, 4 USB ports (2 USB-C), 16.5 ft cord",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OLGdqQpVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P6HX1P2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P6HX1P2",
     "description": "This strip's UL certification conforms to both UL 1363 and UL 1449 standards, a documented safety credential covering both basic power strip performance and surge suppression device standards. Its 15 amp fused circuit breaker combined with 500 joules of surge protection guards against lightning, surges, spikes, short circuits, and overloads.\n\nIts 15-foot cord uses durable, wear-resistant SJT 14/3C gauge wire, among the longest cords in this comparison, and the low-profile right-angle flat plug allows furniture to sit flush against the wall. Two keyhole mounting slots on the back support wall, workbench, or under-desk installation.\n\nBest for buyers who want dual UL certification and a long cord at the lowest price in this comparison.",
     "specs": [
       "6 outlets, 500J surge protection, UL 1363/1449 certified",

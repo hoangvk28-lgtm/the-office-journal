@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51DmmP4e8HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9LDQT98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9LDQT98",
     "description": "On price, it's actually priced above SYHUAIFEI [2-Pack] 23 Inch Privacy Screen for Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Higher price than a single unit if you only need one.",
     "specs": [
       "23 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "26",
     "imageUrl": "https://m.media-amazon.com/images/I/41pEH12dyIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXDRSXB3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXDRSXB3",
     "description": "The highest rating among confirmed 23 inch filters, on a smaller but growing review base, at a lower price than the Peslv top pick.\n\nOne spot below Peslv [2 Pack] 23 Inch Privacy Screen for Computer Monitor in this ranking, it's priced lower than Peslv [2 Pack] 23 Inch Privacy Screen for Computer Monitor. The compromise here is straightforward: Smaller review base than the established leaders. What you gain in return: Highest rating among confirmed 23 inch filters. Whether that trade is worth it depends on which side matters more for your setup.\n\nWorth knowing before you decide: Lower price than the Peslv top pick. On the other side, Smaller review base than the established leaders. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "23 inch, 16:9 aspect ratio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,564",
     "imageUrl": "https://m.media-amazon.com/images/I/41ybDWLXP+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR626W9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR626W9",
     "description": "A substantial review history for a matched 2-pack, explicitly marketed with an anti-scratch protector film alongside the privacy function.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "23 inch, 16:9 aspect ratio",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51zmuyZVkaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6RQY4H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6RQY4H",
     "description": "The real tradeoff against that pick: Single unit only, buy two separately for a dual-monitor desk.\n\nOn the other side, Single unit only, buy two separately for a dual-monitor desk.",
     "specs": [
       "23 inch, 16:9 aspect ratio",

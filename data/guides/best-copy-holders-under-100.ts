@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310kkq-vj5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1D2GYVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1D2GYVX",
     "description": "UtySty Desktop Document Holder Stand Printer Paper Holder Clamp Clips is the strongest all-around choice here. The paper holder is made of high-quality plastic material, and the bottom is weighted to prevent it from turning over, and it is durable.\n\nThe gap between this and MSDADA Desk Book Stand Metal Reading Rest Book Holder Adjustable isn't in the essentials, it shows up in reading, typing, office, studying, etc.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "1 Pcs document paper holder.size: 9.5*5 cm/3.47*1.97",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TOCojgHaS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MTW3CSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MTW3CSG",
     "description": "MSDADA Desk Book Stand Metal Reading Rest Book Holder Adjustable is a strong alternative worth comparing directly against the top pick. The adjustable metal bookstand to reduce head and neck strain; children can effectively correct bad reading posture. Quick folding for easy storage.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Adjustable metal bookstand to reduce head and neck strain; children can effectively correct bad reading posture",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31SZ8kEHUJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09G18ZH1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09G18ZH1X",
     "description": "Adjustable Document Holder for Typing is a strong alternative worth comparing directly against the top pick. And its small & light weight easy to carry and use. Copyholder clip easy attaches to above computer notebook, crt or flat panel monitor, good for office desk work or drawing & painting artwork.\n\nSet next to UtySty Desktop Document Holder Stand Printer Paper Holder Clamp Clips, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Paper holder for typing",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21gncL4RK2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HJ64823W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HJ64823W",
     "description": "2pcs Plastic Copy Holder for Desk Typing is a strong alternative worth comparing directly against the top pick. The data entry copy holder offers adjustable angle support, functioning as a desktop copyholder for paper reading holder users to minimize eye and neck strain over long sessions, desktop note stand, typing copy stand. Acting as a reading document stand, the adjustable inclination document viewing for a healthier posture, fit for a desktop note stand during extended study or rehearsals, paper holder stand, page holder for desk.\n\nUtySty Desktop Document Holder Stand Printer Paper Holder Clamp Clips is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Flexible stand positioning",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31685mw+XnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q",
     "description": "3M Desktop Document Holder for Monitor is a strong alternative worth comparing directly against the top pick. Keep your documents upright in front of you for easy viewing. Height-adjustable clip secures documents in portrait or landscape view.\n\nUtySty Desktop Document Holder Stand Printer Paper Holder Clamp Clips lands in a similar spot overall, but the deciding factor between the two is holds letter or legal-sized documents and folds flat for easy storage.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Keep your documents upright in front of you for easy viewing",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jTO4FvriL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00449YDYM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00449YDYM",
     "description": "3M DH630 in-Line Document Holder is the priciest pick in this lineup. Won't block lower edge of monitor.\n\nUtySty Desktop Document Holder Stand Printer Paper Holder Clamp Clips is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Won't block lower edge of monitor",

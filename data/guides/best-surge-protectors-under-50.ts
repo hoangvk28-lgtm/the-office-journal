@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31a9o0I8eCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GP9GPZ2N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GP9GPZ2N",
     "description": "This strip protects TV, phone, Ethernet, and WiFi router connections in one unit, with Ethernet (RJ45), phone line (RJ11), and coax ports guarding against dangerous data line surges alongside its 4200 joule AC protection across 11 outlets, the most comprehensive line coverage in this comparison. Its Ethernet port passes through speeds up to 100 Mbps without bottlenecking your connection.\n\nIts 6 side-facing outlets specifically fit bulky transformers, and the 8-foot flat plug braided extension cord lets furniture and equipment move flush against the wall. Filtering out threatening EMI/RFI line noise helps prevent both damage and data loss, and it's UL Certified under both 1363 and 1449 standards, backed by a Lifetime Limited Manufacturer's Warranty.\n\nBest for buyers who want comprehensive protection across AC, Ethernet, phone, and coax lines all in one surge protector.",
     "specs": [
       "11 outlets, 4200J surge protection, flat plug",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XEVUmkwlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000JE9LD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000JE9LD4",
     "description": "This strip combines 12 total outlets, 8 of which rotate for easier plug positioning, with 1-in-2-out RJ11 telephone or fax protection and coaxial cable protection safeguarding cable box and satellite connections. Its 4,320 joules of overcurrent and overload protection is backed by extensive testing covering computers, monitors, hard drives, and home theaters.\n\nIts 8-point safety system covers over-temperature, overcurrent, overload, short circuit, and clamping protection, plus 3-line AC protection against surges between hot, neutral, and ground lines. The 8-foot cord with a 3-prong angle plug fits tight spaces, and Belkin backs the purchase with a 2-year warranty and a substantial $300,000 Connected Equipment Warranty.\n\nBest for buyers who want rotating outlets, phone and coax protection, and the highest documented equipment warranty in this comparison.",
     "specs": [
       "12 outlets (8 rotating), 4,320J surge protection",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eEbDEOeoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014JWEELK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014JWEELK",
     "description": "For buyers who don't need Ethernet or coax protection, this strip's flat plug design still lets furniture sit flush against the wall, and 3 wide-spaced outlets among its 8 total fit bulky transformers without blocking neighbors. Its 1440 joule rating is backed by both UL Certification and UL Listing.\n\nIts sliding safety covers block accidental contact with unused outlets, and an 8-foot extension cord with keyhole slots supports flexible mounting. A 15A circuit breaker and diagnostic LEDs confirm proper grounding, all backed by a Lifetime Limited Manufacturer's Warranty and $75,000 Ultimate Connected Equipment insurance.\n\nBest for buyers who want a flat plug design and strong documented warranty without paying for data line protection.",
     "specs": [
       "8 outlets, 1440J surge protection, flat plug",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ifGw1gOlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HHDS2DR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HHDS2DR",
     "description": "This strip's 3420 joule surge protection remains a high raw protection capacity at the lowest price in this comparison, packed into a slim, easily concealable design suited to a TV, office, or gaming setup. Fire-proof MOVs absorb excess voltage while filtering harmful signals to help connected gear run better and longer.\n\nIts built-in safety covers block unused outlets from accidental contact, and extra spacing between 3 of its 8 outlets accommodates oversized plugs without blocking neighbors. UL certification is backed by a 5-year, $25,000 connected equipment warranty.\n\nBest for buyers who want high joule protection in a slim design at the lowest price in this comparison.",
     "specs": [
       "8 outlets, 3420J surge protection, slim design",

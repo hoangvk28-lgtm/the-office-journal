@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,373 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-filing-cabinets-for-small-spaces/letaya-3-drawer-mobile.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7",
     "description": "The Letaya 3 Drawer ships fully assembled and is sized to slide directly under a standard desk, which matters most in a small room where floor space cannot be given up to a freestanding cabinet. Three lockable drawers cover letters, legal, and A4 sizes, and the narrow body keeps the footprint close to a typical desk pedestal.\n\nThe main tradeoff in tight rooms is drawer swing. A fully extended top drawer needs close to three feet of clearance in front of the cabinet, so placement against a wall opposite a walking path works better than wedging it into a corner. It rolls on casters, so nudging it out for access is easy even in a cramped office.\n\nFully assembled out of the box.",
     "specs": [
       "3 drawers",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,681 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-filing-cabinets-for-small-spaces/devaise-2-drawer-under-desk.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G53L8B5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G53L8B5",
     "description": "DEVAISE built this 2 drawer cabinet specifically to sitting-height desk clearance, which typically runs 23 to 28 inches. It arrives fully assembled and locks, and its shorter height means it fits under desks where a 3-drawer model would bump the underside of the desktop.\n\nBecause it is a vertical two-drawer body rather than lateral, it needs less width but slightly more front-to-back reach when a drawer opens fully. If your desk sits on a standing-desk frame, measure your sitting-height clearance before ordering since 2-drawer pedestal height can run close to the low end of that range.",
     "specs": [
       "2 drawers",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,671 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-filing-cabinets-for-small-spaces/letaya-2-drawer-lateral.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTNJY2HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTNJY2HB",
     "description": "This lateral cabinet opens sideways rather than pulling straight out, which is the better choice for a small room where you have wall width to spare but not much depth to give up. At roughly 28 inches wide and under 16 inches deep, it sits flush against a wall without eating into the walking path in front of it.\n\nHanging letter and legal files load side-to-side in this design, so check that your existing folders are rated for lateral hanging rails before switching from a vertical cabinet. The lock covers both drawers from one keyed point.\n\nOpens sideways, not into the walkway.",
     "specs": [
       "2 drawers",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,425 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-filing-cabinets-for-small-spaces/gyiiyuo-2-drawer-desktop.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94",
     "description": "GYIIYUO adds a 24-inch flat top and a side storage bag to a rolling 2-drawer cabinet, which doubles as a printer stand next to a small desk instead of taking up a second piece of furniture. The fabric drawer fronts keep the overall weight lower than an all-metal cabinet, which helps when you need to move it for cleaning.\n\nAt this price, expect the fabric drawers and lighter frame to feel less rigid than the metal DEVAISE or Letaya picks above. It is best treated as a printer stand with file storage underneath rather than a heavy-duty document archive.",
     "specs": [
       "2 drawers",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 2,444 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-filing-cabinets-for-small-spaces/devaise-3-drawer-mobile.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0989HLF81?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0989HLF81",
     "description": "This is the highest-capacity cabinet in this roundup at a similar footprint to the 2-drawer options, which makes sense if you need more storage but still only have a single small-desk-sized gap to place it in. The lateral layout means the width is the main space commitment rather than the depth.\n\nWith three drawers loaded, a filled cabinet like this can reach 80 to 100 lbs, so plan its final position before loading it since repositioning a fully loaded lateral cabinet on carpet is a two-person job even with casters.",
     "specs": [
       "3 drawers",
@@ -344,7 +344,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 7,901 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-filing-cabinets-for-small-spaces/vasagle-custos-small-rolling.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQJ5WL24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQJ5WL24",
     "description": "6 inches, this is one of the smallest true footprints in this guide, and VASAGLE markets it explicitly as a printer stand alternative, which fits the small-space brief well. The narrow width means it slots into gaps beside a desk that a wider lateral cabinet cannot use.\n\n6 inches tall, it clears most sitting-height desk aprons, but check your specific desk's under-surface clearance since a few standing desks sit lower than this at their minimum height.",
     "specs": [
       "2 drawers",
@@ -375,7 +375,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from 1,303 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-filing-cabinets-for-small-spaces/bynsoe-2-drawer-vertical.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9XYD75W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9XYD75W",
     "description": "BYNSOE's vertical layout keeps the footprint narrow front-to-back, which suits a small room where you want the cabinet flush against a wall rather than jutting into the room. It locks and is priced below most of the metal options here.\n\nThis one requires assembly rather than arriving ready to use, which is worth factoring into your setup time. It has no listed casters, so plan its position as fairly permanent rather than something you'll frequently slide around.",
     "specs": [
       "2 drawers",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from 382 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-filing-cabinets-for-small-spaces/steeloong-2-drawer.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2QSQZ1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2QSQZ1X",
     "description": "SteeLoong keeps this cabinet simple: two locking metal drawers in a compact black frame at a similar price point to the BYNSOE pick. It is a reasonable stand-in if that model is out of stock, with a comparable narrow footprint suited to small rooms.\n\nWith a smaller review count than most other picks here, treat this as a solid budget alternative rather than a top recommendation. Confirm current listing details before buying since specs on lower-volume listings change more often.",
     "specs": [
       "2 drawers",

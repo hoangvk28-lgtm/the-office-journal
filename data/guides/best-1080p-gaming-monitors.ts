@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dB3dH36vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG5XLWNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG5XLWNV",
     "description": "Msi PRO MP243L E14 24-inch IPS 1920 x 1080 (FHD) Gaming Office Monitor is the strongest all-around choice here. Eliminating the ~200hz screen flicker common on standard monitors and reducing harmful blue light exposure to minimize eye strain during extended gaming or work sessions. Free sync dynamically matches the monitor's refresh rate to your gpu's frame output, eliminating screen tearing, stuttering, and input lag for consistently smooth, tear-free gameplay across the full frame rate range.\n\nSANSUI 24 Inch 180Hz Gaming Computer Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Msi's 23.8-inch full HD ips gaming monitor (1920×1080)",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GU2Aif7aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9TK1RFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9TK1RFC",
     "description": "SANSUI 24 Inch 180Hz Gaming Computer Monitor is a strong alternative worth comparing directly against the top pick. Sansui 24 inch 180hz refresh rate fhd 1080p gaming monitor. Smooth gaming - 180hz & 1ms mprt response time, freesync technology; crosshair /timer /rts /fps /racing game assistants.\n\nSet next to msi PRO MP243L E14 24-inch IPS 1920 x 1080 (FHD) Gaming Office Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Sansui 24 inch 180hz refresh rate fhd 1080p gaming monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ilxKFsg9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTZSXPLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTZSXPLY",
     "description": "Msi MAG 274CF X24 27-inch 1920 x 1080 (FHD) Gaming Monitor is a strong alternative worth comparing directly against the top pick. ) response time, optimizes screen colors and brightness. Respond faster with smoother frames.\n\n) response time, eliminate screen tearing and choppy frame rates.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Provides 0.5ms",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Ywcy6aXRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D685N3NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D685N3NV",
     "description": "3ms HDR is a strong alternative worth comparing directly against the top pick. 3ms response time, delivering unparalleled smoothness and precision. The 1500r curvature provides a more engaging and immersive viewing experience, well suited to gaming and multimedia.\n\nMsi PRO MP243L E14 24-inch IPS 1920 x 1080 (FHD) Gaming Office Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience gaming at a new level with a 280hz refresh rate and 0.3ms response time",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b7IGf2CkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494",
     "description": "Dell 27 240Hz Gaming Monitor is the premium option here, positioned above the rest on price. 5ms response time provide crisp visuals and fluid movement with less input lag. Freesync premium and HDMI vrr eliminate tearing for smooth, responsive PC and console gameplay.\n\n5ms response with excellent color accuracy across wide ips viewing angles is what tips the choice one way or the other.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Smooth motion",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qY+4ZLC9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KXSR99Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KXSR99Y",
     "description": "Sceptre Curved 24-inch Gaming Monitor 1080p R1500 98% SRGB HDMI x2 VGA Build-in is a strong alternative worth comparing directly against the top pick. 1800R curve monitor the curved display delivers a revolutionary visual experience with a leading 1800r screen curvature as the images appear to wrap around you for an in depth, immersive experience. HDMI, vga & PC audio in ports.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "1800R curve monitor the curved display delivers a revolutionary",

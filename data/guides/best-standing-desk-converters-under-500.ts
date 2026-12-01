@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413vrLzk5eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZC5W7BK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZC5W7BK",
     "description": "JOY worker Standing Desk Converter is the top pick in this comparison. 7\" top tier, providing ample room for up to dual monitors set up. The riser comes with almost everything assembled.\n\n4lbs on the lower tier.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Wide 31.5\" x 15.7\" top tier",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Z4mzo+NKS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B",
     "description": "FITUEYES Height Adjustable Standing Desk 32” Wide Sit to Stand Converter is the most affordable pick here that still clears the capability floor for this price tier. 7” providing plenty of space for single monitor, dual monitor, and laptop + computer monitor setups. Go from sitting to standing in one easy smooth motion with dual gas spring force.\n\nAgainst JOY worker Standing Desk Converter, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: adjustable workstation allows you to find that needed healthy balance between sitting and standing up throughout the day.\n\nThis fits best if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The top surface measures 31.5” x 15.7” providing plenty of space",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M1ekKczDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S",
     "description": "VERSADESK PowerPro 36 Inch Electric Standing Desk Converter, Push-Button is the priciest pick in this lineup. Experience effortless sit-to-stand transitions with a push-button electric desk riser, standing desk converter featuring smooth, quiet motorized lifting. Upgrade your desk into a spacious electric sit-to-stand desk riser for dual monitors or two monitors plus laptop setup.\n\nCompared with JOY worker Standing Desk Converter, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: ergonomic two-tier layout provides dedicated space for monitors, keyboard, and accessories to support natural posture and reduce strain.\n\nChoose this if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Experience effortless sit-to-stand transitions with a push-button",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ci1d+OvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08B2L36HF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08B2L36HF",
     "description": "VIVO Black 32 inch Standing Desk Riser, DESK-V000S measures 32 inch and is built around create instant active standing, positioning it for under 500 buyers specifically.\n\nSpace-Efficient 32\" Surface: The top surface measures is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 500, though as with any purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "32 inch dimensions",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "VIVO Black 32 in Standing Desk Converter, DESK-V000K and is built around create instant active standing - vivo s, positioning it for under 500 buyers specifically.\n\n5\" Surface - The top is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 500, though as with any purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Create Instant Active Standing - VIVO s",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415w+aB6IqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VZ4CQG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VZ4CQG9",
     "description": "JYLH JOYSEEKER 32\" Standing Desk Converter, Quick Sit to Stand Desk Riser and is built around compact design, positioning it for under 500 buyers specifically.\n\nSturdy X-lift Structure is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 500, though as with any purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Compact Design",

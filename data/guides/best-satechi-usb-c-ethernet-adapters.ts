@@ -112,7 +112,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kE-WjRiRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ78YZVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ78YZVL",
     "description": "Doubles the performance of traditional Gigabit Ethernet with a sleek aluminum enclosure, tangle-free braided cable, and reinforced neck, plus Ethernet pass-through capability on PCs.\n\nSatechi lists broad compatibility across the latest MacBook Pro/Air, iPad Pro/Air, iPhone 17 series, Dell XPS, Surface Pro, and more, backed by a 2-year limited warranty.",
     "specs": [
       "2.5Gbps, Ethernet pass-through on PCs",
@@ -140,7 +140,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-zCi44-fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071SLP2B8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071SLP2B8",
     "description": "A slim, compact Gigabit (10/100/1000Mbps) adapter with a modern brushed aluminum design meant to complement other Satechi and Apple accessories on a desk.\n\nTrue plug-and-play with no additional drivers or software needed, backed by Satechi's 2-year limited warranty and included user manual.",
     "specs": [
       "10/100/1000Mbps Gigabit Ethernet",
@@ -168,7 +168,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Kx1G4ubxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D953K2WK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D953K2WK",
     "description": "0, in a travel-friendly design with chamfered edges and a reinforced neck.\n\nSatechi lists compatibility with the latest MacBook Air/Pro M5/M4, iPad Air/Pro M5/M4, iPhone 17, Surface, Dell XPS, and HP Spectre, backed by a 2-year limited warranty.",
     "specs": [
       "2.5Gb Ethernet + 3x USB-C Gen 2 (10Gbps)",
@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3166Jc3nU1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075FW7H5J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075FW7H5J",
     "description": "0, Micro/SD card readers, and up to 115W USB-C PD charging in one compact, durable aluminum build.\n\nDesigned specifically for everyday USB-C expansion on MacBook Air/Pro and compatible with Windows laptops and iPad Pro, backed by Satechi's 2-year limited warranty.",
     "specs": [
       "8-in-1: 4K@60Hz HDMI, Gigabit Ethernet, USB-A, SD/microSD, 115W PD",

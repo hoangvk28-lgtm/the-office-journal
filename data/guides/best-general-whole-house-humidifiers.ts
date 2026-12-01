@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fE06YKcML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0069VWNU4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0069VWNU4",
     "description": "GeneralAire 1042LH Legacy Humidifier is the strongest all-around choice here. Furnace mounted, 24 volt, comes with 120v transformer. Use only genuine GeneralAire 990-13 replacement pads and replace once or twice per season.\n\nThe gap between this and GeneralAire Humidifier Unit 1042-LH isn't in the essentials, it shows up in reversible- RH or lh 6\"duct connection.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Furnace mounted, 24 volt, comes with 120v transformer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fE06YKcML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00AZOSIY6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00AZOSIY6",
     "description": "GeneralAire Humidifier Unit 1042-LH is a strong alternative worth comparing directly against the top pick. Furnace mounted, 24 volt, comes with 120v transformer. Use only genuine GeneralAire 990-13 replacement pads and replace once or twice per season.\n\nReversible- RH or lh 6\"duct connection, which is the main thing that distinguishes this pick from GeneralAire 1042LH Legacy Humidifier.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Furnace mounted, 24 volt, comes with 120v transformer",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ItRLiHtxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077MVB6SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077MVB6SD",
     "description": "GeneralAire Model 3200M Evaporative Humidifier With Manual Humidistat is a strong alternative worth comparing directly against the top pick.\n\nSet next to GeneralAire 1042LH Legacy Humidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Easy installation",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DW9q-MJlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3Y8PKYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3Y8PKYC",
     "description": "GeneralAire Whole House Fan-Assist Humidifier Model 4400A With GFX4 Control is a strong alternative worth comparing directly against the top pick. Fan assist provides greater output. Stainless steel water tube allows hot water installation for greater humidity output.\n\nGeneralAire 1042LH Legacy Humidifier lands in a similar spot overall, but the deciding factor between the two is low profile for small installation spaces.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Fan assist provides greater output",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315CUqnkfaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CPJHVWJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CPJHVWJ",
     "description": "GeneralAire Model 5500 Steam Humidifier White is the top-tier pick in this comparison. Gfx4 digital automatic humidistat controls the furnace blower motor, with included duct mount kit.\n\n5 gallons per day (gpd), a detail worth checking closely before choosing between this and GeneralAire 1042LH Legacy Humidifier.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "One unit for 115v and 230v installations via an internal switch",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wq0ruS5XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BFVVJV6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BFVVJV6",
     "description": "Generalaire Humidifier Part # 990-13 for Models1042 is the most affordable pick here that still clears the capability floor for this category. This humidifier pad comes with a metal frame casing. Manufacturer recommends changing pad after every heating season.\n\nHeld up against GeneralAire 1042LH Legacy Humidifier, both cover the basics equally well, what actually separates them is manufactured in north america.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Humidifier pad comes with a metal frame casing",
@@ -378,7 +378,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zUXNujpPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00C2JBSFI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00C2JBSFI",
     "description": "3 GPD Power Humidifier is a strong alternative worth comparing directly against the top pick. 18 (Based on 120° f plenum temperature). For home sizes up to 3, 000 square feet.\n\nHeld up against GeneralAire 1042LH Legacy Humidifier, both cover the basics equally well, what actually separates them is warm air / return air plenum.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Dimensions (inches)",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21BZjDEVz9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CY1T8KN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CY1T8KN",
     "description": "GeneralAire Model 3200A Evaporative Humidifier With An Automatic Humidistat is a strong alternative worth comparing directly against the top pick.\n\nAgainst GeneralAire 1042LH Legacy Humidifier, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "See full specifications on the product listing"

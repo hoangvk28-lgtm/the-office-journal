@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SOGm3OMwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6KC23JH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6KC23JH",
     "description": "FANNYGO Kids Blue Light Glasses is the strongest all-around choice here. Computer eyewear for boys and girls during studying, gaming and daily screen use. Bendable material, built for active daily use by children.\n\nThe gap between this and Gaoye Blue Light Glasses for Computer & Gaming isn't in the essentials, it shows up in various color choices to meet different kids' personal preferences.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Blue light blocking lenses",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Cs1ooXYdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY8Q76LT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY8Q76LT",
     "description": "Gaoye Blue Light Glasses for Computer & Gaming is the most affordable pick here that still clears the capability floor for this category. Our blue light glasses for men and women boast uv400 protection, blocking harmful blue rays from electronic screens. Prolonged blue light exposure from computers, phones, tv, and tablets can cause eye strain, but with our stylish blue light glasses, you can work online worry-free.\n\nAgainst FANNYGO Kids Blue Light Glasses, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Blue light blocking",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iAUogmd9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FGC4CC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FGC4CC8",
     "description": "DYLB Kids Blue Light Blocking Glasses 2 Pack for Girls Boys Age 3-10 is a strong alternative worth comparing directly against the top pick. Long time exposure to harmful blue light will cause headaches, eyestrain and sleep disorder. The novel clear transparent frame make the kids look fashionable and unique.\n\nDylb kids anti blue light glasses are made of light weight tr90 material, a detail worth checking closely before choosing between this and FANNYGO Kids Blue Light Glasses.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Kids blue light blocking protection",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gQxhz8GtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6KBKPHR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6KBKPHR",
     "description": "FANNYGO Kids Blue Light Blocking Glasses, Light blue+Light purple+Light pink is a strong alternative worth comparing directly against the top pick. Computer eyewear for boys and girls during studying, gaming and daily screen use. Bendable material, built for active daily use by children.\n\nHeld up against FANNYGO Kids Blue Light Glasses, both cover the basics equally well, what actually separates them is various color choices to meet different kids' personal preferences.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Blue light blocking lenses",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419dn3sF3mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF5XHW22?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF5XHW22",
     "description": "WINTOO Blue Light Glasses for Kids Boys Girls Teens, Square Frame, 3 Pack is a strong alternative worth comparing directly against the top pick. Wintoo kids blue light glasses use multi-layer coating technology to filter high-energy blue rays (400-440nm) from cellphones, computer, tv and tablets, and digital screens. We offer 3 professional sizes for every growth stage: size small (age 2-5), size medium (age 6-9), and size large (age 10-18).\n\nAgainst FANNYGO Kids Blue Light Glasses, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Kids blue light blocking glasses",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dsUxCzdeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PGFML7W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PGFML7W",
     "description": "Okany Blue Light Glasses for Kids 3 Pack Blue Light Blocking Glasses for Girls is a strong alternative worth comparing directly against the top pick. Blue light seriously hurts human eyes, especially in video time, and our kids touch cellphone, computer, tv, and tablets earlier and frequently. Ultra-lightweight and flexible tr90 frames make these computer glasses only half the weight of plastic glasses but double durable.\n\nFANNYGO Kids Blue Light Glasses lands in a similar spot overall, but the deciding factor between the two is we know you are a detail-oriented parent.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Soft and comfortable",

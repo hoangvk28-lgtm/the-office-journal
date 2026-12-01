@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G0Zhdw8aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTJXBZ3Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTJXBZ3Q",
     "description": "5 Inch 300hz 240hz is our overall pick in this lineup. 5 inch 300hz fhd 1080p gaming computer monitor for PC gamers. Ultra-smooth gaming - up to 240hz/300hz refresh rate, 1ms mprt response time, freesync premium.\n\nAgainst Amzfast 25 Inch White Gaming Monitor 320Hz/300Hz/240Hz, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Sansui 24.5 inch 300hz fhd 1080p gaming computer monitor for PC gamers",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ht9xuFS7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCXZVYGN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCXZVYGN",
     "description": "Amzfast 25 Inch White Gaming Monitor 320Hz/300Hz/240Hz is a strong alternative worth comparing directly against the top pick. The newly upgraded metal base and stand will gradually replace the original ones. Optimized with fps/rts/rpg game modes, ai crosshair assist, sreen size adjustment and night vision for enhanced visibility, adaptive-sync for seamless performance.\n\n5 Inch 300hz 240hz, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Base& stand gradually upgraded",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51H3XCT4JOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFQ8V151?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFQ8V151",
     "description": "Z-Edge 27 inch Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 300Hz gaming monitor: leave lag behind with a groundbreaking 300hz refresh rate, this monitor delivers smooth, tear-free gameplay, making it ideal for competitive e-sports and fast-paced action games. 1Ms response time : say goodbye to motion blur and ghosting, ensuring your actions are reflected on screen with razor-sharp precision.\n\n5 Inch 300hz 240hz is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "300Hz gaming monitor: leave lag behind with a groundbreaking 300hz refresh rate",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414szQmVnCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F233D6W1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F233D6W1",
     "description": "ASUS TUF Gaming VG27AQM5A 27 Inch 1440p 300Hz G-SYNC Gaming Monitor is the top-tier pick in this comparison. 27-Inch qhd (2560x1440) gaming monitor with 300hz refresh rate designed for professional gamers and immersive gameplay. ) for sharp gaming visuals with high frame rates.\n\n5 Inch 300hz 240hz, both cover the basics equally well, what actually separates them is displaywidget center enables easy monitor settings adjustments with a mouse.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-resolution qhd gaming display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516hZ7KSE6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR89MJWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR89MJWH",
     "description": "ArcticPro 27 Inch Gaming Monitor is a low-cost pick that doesn't skip the essentials. Enjoy the crystal-clear image quality of arcticpro gaming monitor with a sharp 1920x1080p full HD resolution, providing more vivid colors and sharper details for an immersive viewing experience. With adaptive sync technology, it effectively solves picture lagging and tearing problems; watch movies and play games without any interruptions.\n\n5 Inch 300hz 240hz, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Full HD resolution",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5157D2RcPbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4X7V78J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4X7V78J",
     "description": "5 Inch Gaming Monitor QHD 1440P 300Hz 240Hz is a strong alternative worth comparing directly against the top pick. 5 Inch 300hz gaming monitor qhd 2560×1440 ips computer monitor. Soomth gaming - 300hz refresh rate, fast ips panel, freesync technology, 1ms od/mprt response time; crosshair /timer /rts /fps /racing game assistants.\n\n5 Inch 300hz 240hz, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "24.5 Inch 300hz gaming monitor qhd 2560×1440 ips computer monitor",

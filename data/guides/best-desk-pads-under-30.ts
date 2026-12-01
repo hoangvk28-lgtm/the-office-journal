@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zw8rzQFGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MVT9Y98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MVT9Y98",
     "description": "The DAWNTREES 36 x 12-inch mat is the simple choice for covering keyboard and mouse: soft felt that DAWNTREES describes as durable, for about $15 at the time of writing.\n\nAt 12 inches deep it leaves the rest of the desk bare, which suits a small or shared desk.\n\nFelt absorbs liquids, so spills need prompt blotting.",
     "specs": [
       "Size: 36 x 12\"",
@@ -63,7 +63,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+Gtgg8jyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQBMX7C6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQBMX7C6",
     "description": "The Nordik is the more finished option: a 35 x 17-inch felt mat without stitching for a clean edge, rubber dots underneath for grip and a leather logo tab, in a choice of warm colors.\n\nIt costs about $25 at the time of writing, more than the basic felt mats.",
     "specs": [
       "Size: 35 x 17\"",
@@ -92,7 +92,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51J2v5kEtrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3X1RNQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3X1RNQG",
     "description": "The large DAWNTREES covers almost the entire desktop at 47.2 x 23.6 inches, with room for laptop, keyboard, mouse and more.\n\nIt was slightly above $30 at the time of writing, so it is a small stretch for this budget.",
     "specs": [
       "Size: 47.2 x 23.6\" (120 x 60 cm)",
@@ -118,7 +118,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YcV3OQc-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MVVQKSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MVVQKSY",
     "description": "This DAWNTREES listing is a felt tabletop protector that DAWNTREES says guards glass, wood and plastic surfaces against scratches, spills, heat and abrasion, for about $14 at the time of writing.\n\nThe listing does not give dimensions; it may be another size of the 36 x 12-inch mat.",
     "specs": [
       "Material: felt",
@@ -143,7 +143,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51z3z7yI6+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09X9YBSR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09X9YBSR5",
     "description": "The Bright Stone is 3mm felt with a fine texture and an anti-slip design, which Bright Stone says resists heat and abrasion and suits writing.\n\nIt costs about $17 at the time of writing. The listing does not give dimensions.",
     "specs": [
       "Material: 3mm felt",
@@ -170,7 +170,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418LlWYB6fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZDJ7W47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZDJ7W47",
     "description": "This 40 x 16-inch felt mat is the value pick: large enough for a laptop, keyboard and mouse, with plastic grip dots underneath, for about $10 at the time of writing.\n\nThe brand is not named in the listing.",
     "specs": [
       "Size: 40 x 16\" (100 x 40 cm)",

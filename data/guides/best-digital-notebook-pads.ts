@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "26,593",
     "imageUrl": "https://m.media-amazon.com/images/I/41DUQEUXetL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK",
     "description": "On price, it's actually priced above Rocketbook Mini Reusable Smart Notepad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Full letter size, not compact.",
     "specs": [
       "Letter size",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "281",
     "imageUrl": "https://m.media-amazon.com/images/I/41uG7qo+QwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW9JZ1MF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW9JZ1MF",
     "description": "A genuine notepad-format product, the smallest in the entire search, fitting a coat pocket without a folio.\n\nOn the other side, Small page limits notes per page before erasing.",
     "specs": [
       "3.5 x 5.5 in",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "100",
     "imageUrl": "https://m.media-amazon.com/images/I/41RhAqe3azL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JMP14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JMP14",
     "description": "Full letter-size dot-grid pages without built-in planning templates, for buyers who want a blank writing surface.\n\nOn the other side, Much smaller review count than the Fusion line at time of writing.",
     "specs": [
       "8.5 x 11 in",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "11,065",
     "imageUrl": "https://m.media-amazon.com/images/I/41E9SFRPDeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CZF628C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CZF628C",
     "description": "The real tradeoff against that pick: Small format limits per-page writing area.\n\nOn the other side, Small format limits per-page writing area.",
     "specs": [
       "Mini spiral-bound"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3,200",
     "imageUrl": "https://m.media-amazon.com/images/I/416XcHl7ssL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLPPZZJL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLPPZZJL",
     "description": "An updated version of the planning templates at a compact Executive size, with a smaller review base as the newer revision.\n\nOne spot below Rocketbook Smart Reusable Notebook in this ranking, it costs more than Rocketbook Smart Reusable Notebook. The compromise here is straightforward: Smaller review base than the standard Fusion Hybrid at the same size. What you gain in return: Newest template revision available. Whether that trade is worth it depends on which side matters more for how you'll actually use it.\n\nWorth knowing before you decide: Newest template revision available. On the other side, Smaller review base than the standard Fusion Hybrid at the same size. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "6 x 8.8 in",

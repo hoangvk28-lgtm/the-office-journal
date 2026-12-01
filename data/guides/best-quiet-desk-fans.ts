@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Dc4DwNHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NQXLYFJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NQXLYFJ",
     "description": "SWEETFULL Small USB Desk Fan is the strongest all-around choice here. 8-inch airflow area delivers broader cooling at under 25 DB. 360° To direct airflow exactly where you need it.\n\nSide by side with Honeywell TurboForce Air Circulator, the real difference worth noting is choose low, medium, or high with simple one-button control for personalized comfort.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Large airflow & quiet",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lT-5dMvLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001R1RXUG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001R1RXUG",
     "description": "Honeywell TurboForce Air Circulator is a strong alternative worth comparing directly against the top pick. ** it’s sized to be a table or desk fan or wall-mounted, and provides cooling in small to medium-sized rooms. Honeywell turboforce fans have an aerodynamic turbo design to maximize air movement and power for intense cooling or energy-saving air circulation.\n\nHeld up against SWEETFULL Small USB Desk Fan, both cover the basics equally well, what actually separates them is with 3 speeds and a 90° pivoting adjustable head, you’ll always be comfortable and cool!.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Small floor or tabletop fan",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KnE-wpqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00YU1O15U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00YU1O15U",
     "description": "Honeywell QuietSet Personal Table Fan is a strong alternative worth comparing directly against the top pick. Help improve cooling and energy savings* throughout the indoors from living room to bedroom with a Honeywell tower fan; choose from tower fans to personal portable fans and whole room fans that are all a great choice. The #1 selling tower fan* is not just a personal fan.\n\nSet next to SWEETFULL Small USB Desk Fan, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Honeywell quality",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QWaETkRZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWMYGNHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWMYGNHQ",
     "description": "KONSIDEN Desk Fan Bladeless is the top-tier pick in this comparison. Compared to traditional fan, this small desk fan adopts turbine technology, which is a well suited combination of functionality and design. This table fan is small and light, its compact design doesn't take much space, you could easily take it to anywhere you like.\n\nHeld up against SWEETFULL Small USB Desk Fan, both cover the basics equally well, what actually separates them is this bladeless desk fan adopts intelligent touch control, fashionable and convenient.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Futuristic bladeless design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51phq9sZfvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3LXXH1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3LXXH1K",
     "description": "TriPole USB Desk Fan Small Portable is the best-value option in this roundup, priced lowest without a real capability gap. With the three speed wind modes, you have the flexibility to choose the airflow intensity that suits your needs. 5 inch, this mini fan is space-saving on desktop or nightstand and portable enough to carry for trip.\n\nSWEETFULL Small USB Desk Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Personalized cooling",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DDI+JvQoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GH7X9FGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GH7X9FGS",
     "description": "Levoit Tower Fan for Bedroom is a strong alternative worth comparing directly against the top pick. With an efficient dc motor and vortexair technology, this fan produces high-performance airflow and a strong, focused breeze for consistent comfort. Our upgraded dc motor maintains low noise output, from 20 to 43db across all speed levels, with optional sound and display-off functions, creating a peaceful environment for work, rest, or distraction-free sleep.\n\nSWEETFULL Small USB Desk Fan covers similar ground, though with 5 fan speeds and an additional turbo speed, this fan delivers personalized comfort is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Comfort without compromise",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xkPFkQlbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082MY2MX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082MY2MX3",
     "description": "Amazon Basics Air Circulator Desk Fan for Bedroom is a strong alternative worth comparing directly against the top pick. 9 inches (lxwxh) with three 7-inch blades, this fan occupies minimal space on floors or tables, well suited to various room types such as bedrooms, living rooms, home offices, and kitchens. Enjoy personalized airflow with a 90-degree variable tilt feature, allowing you to direct the airflow precisely where you need it.\n\nSide by side with SWEETFULL Small USB Desk Fan, the real difference worth noting is save energy without sacrificing performance.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Compact design",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pEKPxCUhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BSH75KZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BSH75KZ3",
     "description": "DREO Fan for Bedroom is a strong alternative worth comparing directly against the top pick. Dreo's wingboost system combines deep-pitched blades and aerodynamic design to propel air as far as 70 ft, helping your desk fan to circulate strong air throughout your whole room. Pair it with multiple appliances to increase efficiency and reduce your energy bills.\n\nSWEETFULL Small USB Desk Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Dreo's wingboost system combines deep-pitched blades and aerodynamic design",

@@ -176,7 +176,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41r-g4mzwpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y",
     "description": "Supports three monitors switching between two computers, its high 8K@60Hz per-port rating gives real headroom for total combined bandwidth across all three displays.\n\nSupports three monitors with high per-port bandwidth headroom. On price, it comes in below KVM Switch 3 Monitors 2 Computers 4K@120Hz Displayport and 4K@60Hz HDMI USB C KVM Switch Dock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Cable management gets more complex with three monitors.",
     "specs": [
       "3 monitors, 2 computers",
@@ -206,7 +206,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/414CqbIpl1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX1D9MCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX1D9MCB",
     "description": "A high 4K@120Hz refresh rate via DisplayPort across three monitors, appropriate for buyers wanting smooth motion alongside multi-monitor switching.\n\nOn the other side, Cable management gets more complex with three monitors.",
     "specs": [
       "3 monitors, 2 computers",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51JLfbr+MVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6X7Y3WZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6X7Y3WZ",
     "description": "A strong combination of 8K@60Hz and 4K@120Hz support across mixed HDMI and dual DisplayPort connectivity, appropriate for buyers with varied monitor specs in their three-display setup.\n\nOn the other side, Verify EDID emulation behavior specifically for three-monitor synchronization.",
     "specs": [
       "3 monitors, 2 computers",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KfwfvqAqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4",
     "description": "Included as a strong dual-monitor option for buyers whose multi-monitor needs top out at two displays rather than three, appropriate for laptop-and-desktop hybrid switching.\n\nThe real tradeoff against that pick: Caps out at two monitors, not suited for buyers needing three or more.\n\nOn the other side, More complex initial setup than a basic switch.",
     "specs": [
       "2 monitors, laptop and desktop switching",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31N0WCJrr2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWC9NS9V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWC9NS9V",
     "description": "A premium all-in-one docking solution explicitly built for three-monitor switching between a laptop and desktop, appropriate for buyers wanting the most robust multi-monitor docking experience.\n\nOn the other side, Verify total throughput comfortably supports all three monitors simultaneously.",
     "specs": [
       "3 monitors, laptop and desktop",

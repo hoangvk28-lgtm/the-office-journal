@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZZIolzR8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6R13PMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6R13PMP",
     "description": "VIVO Clamp-on 17 inch Corner Desk Connector Sleeve Plate is the top pick in this comparison. Make the most of unused space at your corner workstation with this sturdy platform that clamps to the corner of your l-shaped desk, creating additional room for a keyboard, monitor, laptop, and more! 1” in thickness and features 3 clamp sizes to accommodate most desktops.\n\nSuptek 17-inch Black Corner Mounting Bracket Extender for L-Shaped Desks, Fits is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Clamp-on corner extension",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vWO2D1qDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZFTJSJD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZFTJSJD",
     "description": "Suptek 17-inch Black Corner Mounting Bracket Extender for L-Shaped Desks, Fits is the best-value option in this roundup, priced lowest without a real capability gap. Optimize your workspace - transform unused corner space into a functional area with this clamp-on corner extension.\n\nThe gap between this and VIVO Clamp-on 17 inch Corner Desk Connector Sleeve Plate isn't in the essentials, it shows up in effortless installation - enjoy a hassle-free setup with this mostly assembled corner extension.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Optimize your workspace - transform unused corner space",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21NfBd8NqCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6T4ZJ6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6T4ZJ6K",
     "description": "BOUNHOHE 17 inch Clamp-on Corner Desk Connector Sleeve Plate is a strong alternative worth comparing directly against the top pick. Use desk corner connector on your l-shaped desk to expand your desk area and make more room for your keyboard, mouse, laptop and more! Solid steel provides strong support for your desktop, making it durable and sturdy, adding an innovative and practical element to the corner of your l-shaped desk.\n\n4\" thick ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Clamp-on desk extender",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kHKs1UoWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089D1VTN1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089D1VTN1",
     "description": "VIVO Black 17 in Corner Desk Connector Platform is a strong alternative worth comparing directly against the top pick. 4” in thickness and fits VIVO under-desk keyboard trays: mount-kb01, mount-kb03b, and mount-kb04c. Sturdy construction - solid steel material creates strong support for your accessories and is made to last, giving your corner workstation an element of innovation and practicality.\n\nAgainst VIVO Clamp-on 17 inch Corner Desk Connector Sleeve Plate, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Corner extension - make the most of unused space",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21VGzm6HtuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6GVX3T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6GVX3T8",
     "description": "VIVO White 17 in Corner Desk Connector Platform is a strong alternative worth comparing directly against the top pick. Make the most of unused space at your corner workstation with this sturdy platform that attaches to the corner of your l-shaped desk, creating additional room for a keyboard above or beneath the table surface. 4” in thickness and fits VIVO under-desk keyboard trays: mount-kb01, mount-kb03b, and mount-kb04c.\n\nVIVO Clamp-on 17 inch Corner Desk Connector Sleeve Plate is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Corner extension",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YeUdyVaaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDQV8QTD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDQV8QTD",
     "description": "CycleCrew Large L-Shaped Desk Extension is the top-tier pick in this comparison. Upgrade your current setup with a full-size desk extension instead of investing in a completely new desk. Unlike typical clip-on desk extensions, this freestanding design features a spacious tabletop that provides real, usable workspace.\n\nSet next to VIVO Clamp-on 17 inch Corner Desk Connector Sleeve Plate, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Expand your desk, not your space",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419Z88KJ80L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJCMDK9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJCMDK9K",
     "description": "Com Clamp-On Steel Desk Corner Sleeve for L-Shaped/Corner Desk is a strong alternative worth comparing directly against the top pick.\n\nSet next to VIVO Clamp-on 17 inch Corner Desk Connector Sleeve Plate, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Maximize desk space",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BYmyV0O-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRLCFHCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRLCFHCR",
     "description": "YuPinDiZu 17 inch Corner Desk Connector Platform for Mounting on L-Shaped Desk is a strong alternative worth comparing directly against the top pick. Specifically designed for the corner of l-shaped desks, this sturdy platform fully activates unused corner space. 8\", the extension adopts a clamp-on installation method.\n\nSide by side with VIVO Clamp-on 17 inch Corner Desk Connector Sleeve Plate, the real difference worth noting is no drilling or additional tools are required.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Maximize corner space for better expansion",

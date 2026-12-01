@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bqr1s7ToL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B7LBPNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B7LBPNZ",
     "description": "MROCO Essential Office & Gaming Mouse Pad is the strongest all-around choice here. 5” x 11” letter-size mouse pad fits almost any workspace. Performance-tuned surface ensures precise and consistent tracking.\n\nJIKIOU Mouse Pad with Stitched Edge is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Classic black, standard size",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31boRsMwLtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L92MJSZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L92MJSZ",
     "description": "JIKIOU Mouse Pad with Stitched Edge is a strong alternative worth comparing directly against the top pick. 12inch, not too large or small, standard size is well suited to macbook bags, designed for placing it in your bag without worrying about it warping. Made of premium-textured and smooth cloth surface that the mouse glides over nicely, it is optimized for fast movement while maintaining excellent speed and control, great for daily work or gaming.\n\nMROCO Essential Office & Gaming Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "It's time to get your money's worth!",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gk4K4sRaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVSBJR58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVSBJR58",
     "description": "Dacovi Black Mouse pad is a strong alternative worth comparing directly against the top pick. Usable both horizontally and vertically. Thanks to the wear-resistant, durable ribbed edges, you can say goodbye to wear and tear.\n\nMROCO Essential Office & Gaming Mouse Pad covers similar ground, though dense anti-slip rubber is firmly fixed to the tabletop is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "well suited design",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I95dz5qML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTM52VPF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTM52VPF",
     "description": "Senetem 4-Pack Mouse Pad is the premium option here, positioned above the rest on price. Senetem mouse pad features a clean, pure black square design that blends seamlessly with any desktop or device, maximizing mouse performance without being distracting. The durable rubber base keeps the mouse pad firmly in place, preventing unwanted movement even during intense use, whether at work or play.\n\nSet next to MROCO Essential Office & Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Sleek minimalist design",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CG1PiNkzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZDQ1SGG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZDQ1SGG",
     "description": "ZYAOTWQZ Pink Mouse Pad is a strong alternative worth comparing directly against the top pick. 4 Corners with mouse curvature design, compared to the right angle square they use the same area, but occupy a smaller area.\n\nMROCO Essential Office & Gaming Mouse Pad covers similar ground, though mouse pad surface is treated with 230°f high temperature and pressure for denser texture is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "10.2 X 8.2 inches, 3mm thickness",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AmX3rJKHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZNM7DTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZNM7DTT",
     "description": "Rcege Large Gaming Mouse Pad Extended Desk Mat with Non Slip Stitched Edge is a strong alternative worth comparing directly against the top pick. The gaming mouse pad is available in several sizes, providing a spacious area for your keyboard and mouse to move freely. Crafted with a soft and smooth cloth surface, our gaming mouse pad ensures effortless gliding for your mouse.\n\nAgainst MROCO Essential Office & Gaming Mouse Pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large mouse pad",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314JA4WFLOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVWQC6XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVWQC6XQ",
     "description": "1\" Non-Slip Rubber Base is the most affordable pick here that still clears the capability floor for this category. 1 inches in classic black color. Features a durable rubber base that keeps the mouse pad securely in place during use on your desk.\n\nMROCO Essential Office & Gaming Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Value pack",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pjQLa1-uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMK7FBWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMK7FBWP",
     "description": "JYWYBF Ergonomic Mouse Pad with Wrist Rest is a strong alternative worth comparing directly against the top pick. This is a wrist support mouse pad with a unique comfort gel padded cushion that moulds to the wrist for maximum comfort and support. The bottom of the computer mouse pad is made of non-slip PU material, even when operating the mouse in the most intense and frequent games, our ergonomic mouse pad can firmly grasp the desktop is not easy to slide.\n\nMROCO Essential Office & Gaming Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Effective relief of wrist strain",

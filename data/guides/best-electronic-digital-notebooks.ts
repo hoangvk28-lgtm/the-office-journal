@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+shKsz0LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H83GCBT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H83GCBT",
     "description": "3 is genuine electronic hardware, running Android 10 on a rechargeable battery with an e-ink screen. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\n3in Note Air 5 C for one main reason. Genuine electronic hardware with a rechargeable battery. 3in Note Air 5 C, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Android interface has some learning curve.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41BunSeRP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4L5XMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4L5XMV",
     "description": "The BOOX Note Air 5 C is unambiguously electronic hardware, with 6GB RAM, 64GB storage, and a rechargeable battery driving a color e-paper display. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\n3 E Ink Tablet isn't directly comparable here.\n\nOn the other side, Premium price relative to non-electronic notebooks.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "The reMarkable 2 is real electronic hardware built around a rechargeable e-ink display and onboard digital storage, no paper or scanning involved. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\n3in Note Air 5 C.\n\nOn the other side, Black and white display only.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41GKOIDaTmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2M2T6VN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2M2T6VN",
     "description": "This smart pen set includes genuine onboard electronics in the pen itself, capturing and syncing handwriting in real time rather than relying on a passive paper surface alone. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nThe real tradeoff against that pick: Higher price than most smart pen sets.\n\nOn the other side, Pen requires periodic charging.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM5RJPa2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C",
     "description": "SyncPen's Bluetooth pen contains real onboard electronics, capturing handwriting and audio, processing OCR, and syncing to the app, all genuine electronic functions. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Smaller ecosystem than larger brands.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+UCf2-LrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM4K63P3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM4K63P3",
     "description": "The Noteorius pen contains real electronics for real-time capture and cloud storage, functionally different from the zero-electronics design of a reusable paper notebook. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Requires the specific paired pen.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/414TCBsOXsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCV6XVX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCV6XVX6",
     "description": "The Ophayapen set's electronics handle real-time capture and stated conversion to text, functions entirely absent from a non-electronic paper notebook. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nThe real tradeoff against that pick: Verify current text-conversion accuracy through reviews.\n\nOn the other side, Pen requires periodic charging.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",

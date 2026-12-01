@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "210",
     "imageUrl": "https://m.media-amazon.com/images/I/41x4uwmvQpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQF8LRGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQF8LRGZ",
     "description": "The LG 34WR55QK-B is the least expensive way into a one-cable ultrawide: a 34-inch curved VA panel at 3440 x 1440 and 100Hz, with 65W USB-C charging, at the lowest price here at the time of writing.\n\nIt adds a Reader Mode that reduces blue light, picture-by-picture for two sources side by side, LG's OnScreen Control software and a stand that adjusts for height and tilt.\n\n65W suits many thin-and-light laptops but may not keep up with a higher-power laptop under load. It has no KVM switch or Ethernet.",
     "specs": [
       "Panel: 34\" curved VA, 3440 x 1440, 100Hz",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "467",
     "imageUrl": "https://m.media-amazon.com/images/I/41oTaXgx2fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN",
     "description": "The Dell S3425DW suits a desk that doubles for games or fast motion: it runs up to 120Hz and Dell lists a 0.03ms response time, alongside 99% sRGB and 95% DCI-P3 coverage and 3000:1 contrast.\n\nIt has 65W USB-C charging and built-in speakers, and Dell's Premium Panel warranty covers bright-pixel defects.\n\nIt costs more than the LG for the same 65W charging, and there's no KVM or Ethernet. As a VA panel, viewing angles trail the IPS UltraSharp models.",
     "specs": [
       "Panel: 34\" curved VA, 3440 x 1440, up to 120Hz",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "328",
     "imageUrl": "https://m.media-amazon.com/images/I/51jbyzHVvdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLT79X2G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLT79X2G",
     "description": "The Samsung ViewFinity S65UA is the 34-inch pick for a laptop that needs more than 65W: it supplies 90W over USB-C and adds a built-in Ethernet port, so it can act as a basic dock.\n\nIts 3440 x 1440, 100Hz VA panel has a tight 1000R curve and HDR10 support. It carries TÜV eye-care certification and a three-year warranty.\n\nIt costs more than the LG and Dell 34 Plus, and there's no KVM switch. A 1000R curve is pronounced; if you prefer a flatter screen, check the curvature of the alternatives.",
     "specs": [
       "Panel: 34\" VA, 1000R, 3440 x 1440, 100Hz",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "306",
     "imageUrl": "https://m.media-amazon.com/images/I/41yVOCPk2aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQQ7H8TZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQQ7H8TZ",
     "description": "The Philips 34E1C5600HE builds the video-call hardware into the monitor: a 5MP webcam with Windows Hello facial recognition and a noise-canceling microphone, plus dual 5W speakers.\n\nThe panel is a 34-inch curved VA at 3440 x 1440 and 100Hz, with 65W USB-C charging, and Philips offers a four-year advance replacement warranty.\n\nBuyer feedback is less positive than for the other monitors here, and 65W charging is at the low end of this list.",
     "specs": [
       "Panel: 34\" curved VA, 3440 x 1440, 100Hz",
@@ -164,7 +164,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "299",
     "imageUrl": "https://m.media-amazon.com/images/I/51djWdwRb-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y5ZZW3Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y5ZZW3Y",
     "description": "The Philips 346B1C is the 34-inch choice for a desk with two computers: its built-in KVM switch lets one keyboard and mouse control both, and it adds Gigabit Ethernet and 95W USB-C charging, the highest wattage here.\n\nPhilips lists 119% sRGB and 90% Adobe RGB coverage on its 3440 x 1440, 100Hz curved VA panel, and a four-year advance replacement warranty.\n\nIf you only use one computer, the KVM adds cost you won't use, and it costs more than the Samsung S65UA.",
     "specs": [
       "Panel: 34\" curved VA, 3440 x 1440, 100Hz",
@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "101",
     "imageUrl": "https://m.media-amazon.com/images/I/31nmpKDSrtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D63Y6WYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D63Y6WYJ",
     "description": "The Dell UltraSharp U3425WE is the only monitor here with Thunderbolt 4, and it has the most ports among the 34-inch models: 10 USB 3.2 Gen 2 ports plus Ethernet.\n\nIts IPS panel runs 3440 x 1440 at 120Hz, with picture-by-picture, an ambient light sensor and G-Sync compatibility. It has a three-year warranty.\n\nThunderbolt only helps if your laptop supports it, the listing summary doesn't give a charging wattage, and it costs well above the other 34-inch models at the time of writing.",
     "specs": [
       "Panel: 34\" IPS, 3440 x 1440, 120Hz",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "90",
     "imageUrl": "https://m.media-amazon.com/images/I/41A7PYEypCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6QRTBHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6QRTBHM",
     "description": "The Dell UltraSharp U4924DW is the pick to replace a two-monitor setup with one screen: a 49-inch IPS Black panel at 5120 x 1440, the widest here.\n\nIt has 90W USB-C charging, an automatic KVM switch, 2.5GbE Ethernet and 11 USB ports, plus dual 9W speakers and 100% sRGB coverage.\n\nIt was the most expensive monitor here by a wide margin at the time of writing, and a 49-inch screen needs a deep, wide desk; measure before buying.",
     "specs": [
       "Panel: 49\" IPS Black, 5120 x 1440",

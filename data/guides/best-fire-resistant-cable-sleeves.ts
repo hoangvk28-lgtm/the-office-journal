@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lrOr165JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2L3DBVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2L3DBVD",
     "description": "30ft Wire Loom Automotive is the strongest all-around choice here. Our wire loom features an original inner diameter of 1/2 inch with expandable stretch up to 3/4 inch. Split self-locking sleeve with automatic closing design.\n\n4FT Hook and Loop Nylon Fast Wrap Sleeve Cable Management, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Stretchable cable sleeve",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417KZQ9ucBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2VV6S4Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2VV6S4Y",
     "description": "4FT Hook and Loop Nylon Fast Wrap Sleeve Cable Management is the top-tier pick in this comparison. 5mm, this cable sleeve is wear-resistant, dust-proof, and noise-reducing, ensuring long-lasting protection for your wires in various environments. The built-in hook and loop fastener allows for easy, tool-free installation, simply wrap around cables and secure.\n\nThis flexible sleeve effectively hides and protects cables, reducing clutter and tangling, a detail worth checking closely before choosing between this and 30ft Wire Loom Automotive.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Made of high-quality polyester fabric with a thickness of 2.5mm",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51px9r3-ZqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLVVJNJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLVVJNJ8",
     "description": "Split Braided Sleeve Cable Management Wire Loom Cord Covers is a strong alternative worth comparing directly against the top pick. If you want a clean professional solution to keep cables tidy, look no further. We will highly recommend you to purchase this wire loom if you have any pets who love wires, stop them from chewing on your cables, braided cable management sleeve help you solve a big trouble, right?\n\nSet next to 30ft Wire Loom Automotive, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "If you want a clean professional solution to keep cables tidy",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41T58utJi8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZXMMVDP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZXMMVDP",
     "description": "Uxcell Insulation Cable Protector is a strong alternative worth comparing directly against the top pick. 35mm; working temp range:, 30°c~+600°c; working voltage: 500v~800v; flame resistance: vw-1. This heat sleeve fiberglass are for high temperature applications, also, it keeps wire neat and organized.\n\nThis product is made of alkali-free fiberglass, a detail worth checking closely before choosing between this and 30ft Wire Loom Automotive.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "3.0 Meter / 9.8 feet; inner diameter: 10mm; thickness: 0.35mm",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Ur1yc6tlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F67QZ9J2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F67QZ9J2",
     "description": "Flauzmann 1/4\" - 10Ft Split Braided Cable Sleeve is a low-cost pick that doesn't skip the essentials. 1/4\" Diameter, 10 ft length, black. 58°F to 302°f; melt point: 464°f.\n\nSide by side with 30ft Wire Loom Automotive, the real difference worth noting is rohs, vw-1 flame-retardant rating.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Easy installation & secure wrap",

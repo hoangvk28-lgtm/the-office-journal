@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312p5-wC-LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF9QS7LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF9QS7LK",
     "description": "A larger-capacity sibling to the 10,000mAh aluminum-housed model in this lineup, this one packs 20,000mAh (74Wh) into the same aluminum-alloy shell and same five-rail layout: 5V USB, 5V DC, 9V DC, and two separate 12V DC outputs, rated for a combined 60W.\n\nHaving two independent 12V DC rails (each sharing a 5A budget) is the practical differentiator here, it's built to run a router and a modem off the same unit simultaneously rather than forcing a choice between one 12V device and the 9V rail. Like its sibling, the battery isn't sold as a standalone spare.",
     "specs": [
       "20,000mAh / 74Wh built-in",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CH0ulmnKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQR5GMN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQR5GMN4",
     "description": "20,000mAh with 5V, 9V, and 12V DC outputs plus USB and Type-C charging ports, and it's one of the few in this cluster that specifically calls out AVR (automatic voltage regulation) to keep output stable rather than just listing raw capacity.\n\nThe LED battery indicator shows remaining charge at a glance, useful during an extended outage when you're deciding whether to keep the router running or conserve the pack for a security camera instead. SKE markets this as a home-or-travel unit given its slim form factor, but doesn't publish a hard output-wattage ceiling the way TalentCell or CHINTE do.\n\n5V/9V/12V plus USB and Type-C charging in one unit.",
     "specs": [
       "20,000mAh with AVR regulation",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yaJir8URL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WLD32RP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WLD32RP",
     "description": "2Wh, wired to four DC 12V ports, one DC 9V port, and two USB ports (one with 18W PD). TalentCell caps continuous draw at 37W and is explicit that pushing past it will drain the pack fast rather than protect the load.\n\n1mm barrel, which fits most routers but not all; TalentCell tells buyers up front to check their device's port size before ordering since a mismatched connector needs a separate cable. 6V/2A charger, no USB-C PD cable included despite the USB-C port.\n\nThe standout detail is that four separate 12V ports for multi-device setups. Balancing that out, 37W continuous limit is lower than its capacity might suggest.",
     "specs": [
       "27,000mAh / 97.2Wh (12-cell)",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pHhSDy6PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWC8GVGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWC8GVGZ",
     "description": "The PoE output can carry both power and data over a single Ethernet run for supported gear.\n\nCHINTE is explicit that total draw must stay under 36W (voltage times current), so a 12V device pulling near 2A leaves little headroom for a second load on another rail. 7in footprint meant for a desk, shelf, or cabinet.\n\nPassive PoE (15V/24V) plus full DC rail lineup.",
     "specs": [
       "16,000mAh LiFePO4 battery",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21xJ+03Si1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJBWXM66?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJBWXM66",
     "description": "5A, 5V/2A, and USB-A/USB-C rails, with a 30W combined ceiling. 3af/at active PoE, so confirm your ONT/ONU or CPE uses passive injection before buying.\n\nIt ships with a 12V/3A adapter, a DC5521 cable, and eight interchangeable DC connector tips, which covers most US router/ONU barrel sizes without a separate purchase. 01lb, it's the most compact multi-rail unit in this cluster.\n\nShips with 8 DC connector tips covering most router/ONU barrels. Both are worth keeping in mind before deciding.",
     "specs": [
       "48Wh (9.6V/5000mAh) battery",
@@ -332,7 +332,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317XD3klVpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2QWNVCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2QWNVCK",
     "description": "A straightforward 13,500mAh pack with 12V, 9V, and 5V DC output ports and a power-indicator LED for checking remaining charge without connecting to an app or display. VISLONE markets it across routers, cameras, switches, ONU, and modems without a stated wattage ceiling in the listing.\n\nThe compact, lightweight build is aimed as much at portable/travel charging as at fixed router backup, so buyers who need a documented maximum continuous output for load planning should look at CHINTE or TalentCell instead, which both publish explicit wattage caps.",
     "specs": [
       "13,500mAh battery",

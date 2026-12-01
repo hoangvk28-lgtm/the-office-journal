@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E6neJ3zQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ8XJFTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ8XJFTL",
     "description": "0 and Clip Studio Paint EX, uploading finished work to the cloud on the go. A 7000mAh battery delivers over nine hours at an 8% hourly drain rate, with 18W fast charging hitting 50% in just 60 minutes.\n\n95mm thin and 466g, it's thinner than most smartphones including the iPhone 15, slipping into a backpack. The 100% SRGB, 2K (2000x1200, 277 PPI) nano-etched matte screen sharpens fine linework, and the Mediatek Helio G99 with 6GB RAM and 128GB storage (expandable to 1TB) handles multitasking with dual 8MP cameras for direct reference capture.",
     "specs": [
       "10.36in 2K (277 PPI), Android 14",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iZmynD2WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XYN3HDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XYN3HDX",
     "description": "This graphics tablet is explicitly a peripheral, not standalone, requiring connection to a computer or Android device to function. 25 inch working area gives real room to work, and the pen carries 8192 levels of pressure sensitivity with a paper-like surface texture.\n\nEight customizable express keys handle shortcuts like eraser, zoom, and undo, and 60-degree tilt brush support adds shading realism. 0+, working with ibis Paint X, FlipaClip, MediBang, and other creative apps, though not with iPhone.",
     "specs": [
       "10x6.25in area, 8192 pressure levels",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ksr0Ee8BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P82FSFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P82FSFW",
     "description": "The V3 revision keeps the 10x6 inch papery-textured active area with 16384-level passive stylus technology, a more affordable pressure system that still scales line weight with pen pressure accurately. Eight customizable express keys handle eraser, zoom, and undo shortcuts.\n\n0+, Chrome OS 88+, and Linux, working with Photoshop, Illustrator, ZBrush, and other major creative software. USB to USB-C connectivity with included adapters keeps setup straightforward for laptops, desktops, Chromebooks, and tablets alike.",
     "specs": [
       "10x6in area, 16384-level passive stylus",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p8HQMsosL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFY7SRXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFY7SRXC",
     "description": "A 6nm octa-core processor running Android 14 handles smooth multitasking, and the 10000mAh battery with 27W DC fast charging keeps sessions uninterrupted. The U-Key control specifically switches between regular, ink-paper, and color-paper display modes for different activities.\n\n25-inch screen used for extended reading or drawing. 95mm thin and 760g, it stays lightweight despite the larger display, aimed at art enthusiasts, students, and professionals wanting one device for multiple tasks.",
     "specs": [
       "14.25in screen, Android 14, standalone",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aDv86NkyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D78R6ZKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D78R6ZKF",
     "description": "7 million colors at 8-bit depth, and four switchable color spaces (SRGB, Adobe RGB, DCI-P3, black & white) let you match the display to the task at hand. The U-Pencil uses a slim, pencil-like grip with two customized hotkeys and a pressure-sensitive eraser.\n\nEight physical shortcut keys provide tactile feedback, and a scroll wheel switches between four preset functions with a single button press. 0+, and Linux, working with Photoshop, Illustrator, SAI, and ibis Paint X.",
     "specs": [
       "15.4in screen, 143% SRGB, 16K pressure",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cPrr4RaJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3XGGK6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3XGGK6B",
     "description": "6-inch FHD screen targets zero-parallax drawing with 124% SRGB coverage, switchable across SRGB, Adobe RGB, and DCI-P3 color spaces. The battery-free stylus carries two programmable hot keys plus 16K-level pressure sensitivity and 60-degree tilt recognition.\n\nDual Type-C ports allow blind plug-in from either side, and a single full-featured USB-C cable connects computers, laptops, Android phones, and tablets directly.",
     "specs": [
       "11.6in FHD, 124% SRGB, zero-parallax",

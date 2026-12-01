@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-YKya2zpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLS8J6ZZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLS8J6ZZ",
     "description": "This certified refurbished unit is tested and certified to look and work like new, backed by the same limited warranty as a new device, and its 8 inch HD touchscreen with spatial audio delivers a meaningfully larger, richer viewing experience than the smaller Echo Show 5 at a similar price. Its built-in smart home hub pairs and controls devices compatible with Zigbee, Matter, and Thread without needing a separate hub.\n\nIts 13 MP camera with auto-framing supports crisper, more natural video calls, and Adaptive Content lets you glance at your calendar from across the room or see more detail up close. Being made from 29 percent recycled materials, it also reflects a genuine sustainability commitment.\n\nBest for buyers who want the larger 8-inch Echo Show experience at a price closer to the smaller model, thanks to certified refurbished condition.",
     "specs": [
       "8 in HD touchscreen, spatial audio, Alexa built-in",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41D-csnQNEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDD9R644?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDD9R644",
     "description": "This is the only pick in this comparison built around Google Assistant rather than Alexa, making it the natural choice if your existing smart home devices already run on Google's ecosystem. Its 7 inch touchscreen displays weather, calendar, YouTube videos, and Google Photos at 1024x600 resolution, and it's compatible with over 200 devices from more than 50 brands including lights, cameras, and thermostats.\n\nIts Voice Match feature personalizes routines, commute updates, and reminders based on recognizing your specific voice among household members, and it streams music and video from YouTube, Spotify, Pandora, and more with high-quality sound.\n\nBest for buyers already invested in the Google Assistant ecosystem who want a genuine Google-native smart display.",
     "specs": [
       "7 in touchscreen, 1024x600, Google Assistant built-in",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317OPCHf5JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFCBKXWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFCBKXWL",
     "description": "This is a different form factor from the flat-screen picks in this comparison, a round smart alarm clock specifically designed for nightstands, offices, and kitchens rather than general-purpose viewing. Its customizable clock face lets you personalize the display with different colors and styles, and it shows time, weather, and song titles at a glance.\n\nIts built-in eero technology doubles as a mesh WiFi extender, adding up to 1,000 square feet of coverage to an existing eero network, a unique bonus feature no other pick in this comparison offers. Alexa routines can gently wake you with music and gradual light, and it's made from 36 percent recycled materials.\n\nBest for buyers who specifically want a nightstand-focused smart alarm clock rather than a general-purpose flat display.",
     "specs": [
       "Round smart alarm clock design, customizable clock face",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qOIWagKNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09B2SBHQK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09B2SBHQK",
     "description": "5 inch display showing news, weather, and song titles at a glance, plus 2x the bass and clearer sound than earlier generations for streaming music and shows from Amazon Music, Spotify, and Prime Video. Its built-in camera supports video calling and home monitoring, including compatible video doorbells.\n\nIts privacy controls include a dedicated mic/camera off button and a built-in camera shutter, and the device's fabric is made from 100 percent post-consumer recycled polyester yarn with 100 percent recycled aluminum, a genuine sustainability commitment.\n\nBest for buyers who want a compact, affordable entry point into the Alexa smart display ecosystem.",
     "specs": [
       "5.5 in display, Alexa built-in, 2 MP camera",

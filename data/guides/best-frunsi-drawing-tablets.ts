@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+WaZphQ5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHRQDNDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHRQDNDT",
     "description": "Running Android 13 on a 1200x800 display, this is a portable canvas built for artists who want to work unchained from a desk. An MTK quad-core CPU with 4GB RAM and 64GB storage (expandable to 256GB) handles demanding design apps.\n\nA 4000mAh battery delivers up to 20 hours of drawing time, a long runway for extended sessions. Full Android integration means real access to SketchBook, ArtFlow, and ibis Paint X, with pre-installed drawing apps and tutorials aimed specifically at beginners and students getting started.",
     "specs": [
       "8in display, Android 13, standalone",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514i6-JOy3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G1B3H5V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G1B3H5V",
     "description": "1-inch Full HD IPS screen (1920x1200) and no external device required to operate. A built-in 5800mAh battery delivers up to five hours of continuous use, with USB-C charging and mobile power bank compatibility for extending sessions while traveling.\n\nThe high-sensitivity pressure pen needs no battery and supports multi-touch for zooming and panning. It ships with a suite of pre-installed drawing apps plus an adjustable stand case for both desktop and travel use, and it's certified to GMS, FCC, and CE standards with a 12-month warranty.",
     "specs": [
       "10.1in FHD IPS, standalone Android",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5113YGxzkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKFZQHL1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKFZQHL1",
     "description": "A 12-inch Full HD display with full lamination minimizes parallax between stylus and screen, paired with an anti-glare coating for a paper-like feel. The tablet comes loaded with top-tier drawing and animation apps including Sketchbook, Krita, Infinite Painter, and Flipaclip. Four bonus items worth noting ship included: a tablet case, drawing glove, universal power adapter, and pre-applied screen protector. An octa-core CPU with 6GB RAM and 128GB storage ensures smooth performance across creative tasks and general entertainment use.",
     "specs": [
       "12in Full HD, full-laminated screen",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZVEhzQucL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQSYYBYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQSYYBYP",
     "description": "1-inch Full HD IPS screen (1920x1200) delivers vibrant colors and wide viewing angles on this self-contained standalone tablet. A 10000mAh battery provides up to five hours of continuous use, with USB-C charging and power-bank compatibility for extending sessions on the road.\n\nThe high-sensitivity pressure pen needs no battery and supports multi-touch zooming, panning, and scrolling. It ships with pre-installed professional-grade drawing apps aimed at both beginners and experienced artists, plus an adjustable stand case for desktop and travel use, well suited to meeting notes and classroom work beyond drawing.",
     "specs": [
       "14.1in FHD IPS, standalone Android",

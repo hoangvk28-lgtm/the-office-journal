@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,624 Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "On price, it comes in below ProtoArc EK01 Plus Backlit Bluetooth Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Charge-while-typing capability should be verified through current documentation.",
     "specs": [
       "Connected-body split, single charge point",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,488 Amazon ratings",
     "reviews": "1,488 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/417L5Ta5edL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ6TC9D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ6TC9D8",
     "description": "On the other side, Charge-while-typing capability should be verified through current documentation.",
     "specs": [
       "Single-body full-size ergonomic layout",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,488 Amazon ratings",
     "reviews": "1,488 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41b1vrBnYfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ4T5M8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ4T5M8C",
     "description": "The grey color sibling of the same proven ProtoArc design, sharing identical single-body construction, backlighting, and charging logistics, appropriate for buyers wanting a lighter desk aesthetic while keeping the same practical single-charge-point simplicity.\n\nOn the other side, Charge-while-typing capability should be verified through current documentation.",
     "specs": [
       "Single-body full-size ergonomic layout",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 219 Amazon ratings",
     "reviews": "219 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41nJBsy2cuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3PCSK8B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3PCSK8B",
     "description": "A solid rating with a cushioned wrist rest, this is explicitly marketed as rechargeable directly in the product name, addressing the rechargeable-versus-replaceable-battery distinction clearly upfront rather than leaving it ambiguous.\n\nOn the other side, Realistic charge frequency under heavy daily use not independently disclosed.",
     "specs": [
       "Explicitly labeled rechargeable, split layout",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 132 Amazon ratings",
     "reviews": "132 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4111FGMHFCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6ZZ95GB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6ZZ95GB",
     "description": "A disclosed 2500mAh battery capacity, a rare specificity most competitors don't publish, appropriate for a buyer wanting real capacity numbers to compare against other rechargeable keyboards rather than a vague maximum-battery-life claim alone.\n\nOn the other side, Per-half charging logistics not applicable, but verify if this is a genuine split design.",
     "specs": [
       "Disclosed 2500mAh battery capacity",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZKdKCK8sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MYCCL5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MYCCL5",
     "description": "File Paper Organizer Letter Tray For Desk Office Supplies Folder Accessories is the strongest all-around choice here. Upscale your office desk accessories. Ultimate file organizer for desk for office desk accessories, use for files folders documents letters books paper stationary binder literature magazines bills mail forms catalog sheets looseleaf and all your items.\n\nSet next to U Brands Letter Tray Paper Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Upscale your office desk accessories",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vH9tXBMBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01LZSNHYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01LZSNHYC",
     "description": "U Brands Letter Tray Paper Organizer is a low-cost pick that doesn't skip the essentials. Add simple sophistication and style to your desk or office with this unique paper tray. Quickly store mail, letters, file folders and more while keeping everything in view and within reach.\n\n12\" d is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Add simple sophistication and style to your desk or office with this unique paper tray",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4131UTw82hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWR78S7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWR78S7X",
     "description": "Wesiti 98 Slots 98 Slots Vintage Wooden Printer Tray Display is the premium option here, positioned above the rest on price. You will get 1 wooden printer tray, offering generous capacity to hold a variety of small decorative objects, collectible pins, or vintage specimens in one organized unit.\n\nFile Paper Organizer Letter Tray For Desk Office Supplies Folder Accessories is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "98 Slots",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BYnXKSzLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08V8N9T1P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08V8N9T1P",
     "description": "MaxGear Acrylic Letter Tray is a strong alternative worth comparing directly against the top pick. Crafted from thick, crystal-clear acrylic, this letter tray offers superior durability and a sleek, modern look. 1 inches, this tray offers ample space for a4/letter-size documents, folders, and magazines.\n\nFile Paper Organizer Letter Tray For Desk Office Supplies Folder Accessories is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Crafted from thick",

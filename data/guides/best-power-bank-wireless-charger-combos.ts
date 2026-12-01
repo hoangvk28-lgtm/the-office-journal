@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qFmYH0WXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7DKJ75M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7DKJ75M",
     "description": "Anker MagGo Power Bank is the strongest all-around choice here. 09 inches, this 10,000mAh Anker power bank delivers exceptional portability without compromising power capacity. Equipped with a 15w max Qi wireless charging pad and a 30w max USB-C port, you can effortlessly charge your devices at home or on the go.\n\nSet next to Magnetic Portable Charger 10000mAh, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Slim and portable",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41av22UAPhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX6J94LN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX6J94LN",
     "description": "Magnetic Portable Charger 10000mAh is a strong alternative worth comparing directly against the top pick. 10000mAh real capacity + smart LED display: go all day without hunting for an outlet. Say goodbye to tangled cables and \"low battery anxiety\".\n\nHeld up against Anker MagGo Power Bank, both cover the basics equally well, what actually separates them is 20W ultra-fast & high-density slim design:stop waiting all day for your phone to charge.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "10000mAh real capacity + smart LED display: go all day without hunting for an outlet",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wOBGgNjoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB2SDTB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB2SDTB9",
     "description": "For Magsafe Portable Charger is a strong alternative worth comparing directly against the top pick. This magnetic portable charger iphone is designed for compatible with magsafe, featuring a strong 15n magnetic force that instantly snaps onto your iphone, keeping it firmly attached even when you're on the move. Bulky power banks just don't fit your active lifestyle.\n\nSet next to Anker MagGo Power Bank, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Precise magnetic alignment, rock-solid hold",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dwLotNDDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSW947RH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSW947RH",
     "description": "Podoru for MagSafe Power Bank 5000mAh is the best-value option in this roundup, priced lowest without a real capability gap. Podoru mag-safe battery pack with the newest magnetic technology (stronger magnetic and nano adsorption), can directly hold the back of your iphone 17/16/15/14/13/12 series, providing up to 15w wireless charging. We recommend charging with magsafe phone case or without cases to get enough suction (note:using a non-magnetic phone case will cause the phone to not adsorb properly).\n\nA) please follow manufacturer's instructions before using the product, a detail worth checking closely before choosing between this and Anker MagGo Power Bank.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Great compatibility",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21DT8vQ1e1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099284SRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099284SRR",
     "description": "Anker 621 MagGo Power Bank is a strong alternative worth comparing directly against the top pick. Anker's new minicell technology delivers identical charging performance with fewer components. 41 oz, it snaps to your phone and fits effortlessly into your bag, purse, or pocket.\n\nWeighing this against Anker MagGo Power Bank, align your iphone and battery with a snap ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Smaller than ever",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mTnIFevSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCNKDS5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCNKDS5B",
     "description": "Anker Zolo Magnetic Power Bank, 10,000mAh Magsafe Portable Charger is a strong alternative worth comparing directly against the top pick. 5w wireless or a high-speed 30w wired connection. 5 charges for an iphone 15 pro max, keeping you powered throughout the day.\n\nAgainst Anker MagGo Power Bank, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Wireless and wired options",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uMrUGmHfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6ST48MS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6ST48MS",
     "description": "Podoru for MagSafe Power Bank 10000 mAh is a strong alternative worth comparing directly against the top pick. 10000mAh large capacity magnetic wireless charger: podoru wireless power bank equipped with 10000mAh large capacity and high density battery design can provide all-day power. Podoru portable charger with the newest magnetic technology (stronger magnetic and nano adsorption), super magnetic adsorption on the back of your iphone.\n\n41lb (104*68*21mm) ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Great compatibility power bank",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WAKNzzCML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTYYMFXR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTYYMFXR",
     "description": "LYAOAO for MagSafe Power Bank 10000mAh is a strong alternative worth comparing directly against the top pick. Ideal for travel & daily carry ditch the brick-like chargers. Charge 2 devices simultaneously experience true high-speed wireless charging with 15w output, need a quicker boost?\n\nHeat-proof & fire-resistant safety first, a detail worth checking closely before choosing between this and Anker MagGo Power Bank.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Ideal for travel & daily carry ditch the brick-like chargers",

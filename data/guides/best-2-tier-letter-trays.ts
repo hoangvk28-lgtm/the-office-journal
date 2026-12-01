@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jWZWV0l1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM2HBF3H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM2HBF3H",
     "description": "Marbrasse 2 Tier Paper Organizer Letter Tray is the strongest all-around choice here. Unique portable handle design which makes the paper sorter organizer very convenient to move and place where you need it! 2-Tier layered design and large capacity make the paper organizer become an ideal choice for managing all kinds of letter-size letters, paper, books, bills, etc.\n\nAgainst Ballucci File Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "New upgrade design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41huuaF6UKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KR8B24Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KR8B24Y",
     "description": "Ballucci File Organizer is a strong alternative worth comparing directly against the top pick. This black desk organizer is one of our office must haves. This paper storage is a great addition to your home office, kitchen, or doorway, and even works as a classroom organization for teachers.\n\nAgainst Marbrasse 2 Tier Paper Organizer Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Functional desktop organizer",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HOYlKGjIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NKBP6ZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NKBP6ZL",
     "description": "Mind Reader Stackable Paper Tray is a strong alternative worth comparing directly against the top pick. Metal mesh trays hold letter-size documents and enhance organization in any workspace. Stack vertically or separate across different workspaces.\n\nHeld up against Marbrasse 2 Tier Paper Organizer Letter Tray, both cover the basics equally well, what actually separates them is great for organizing paperwork, folders, schoolwork, or incoming mail at home or office.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Sleek & functional design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410rnt7e-iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQJ933JX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQJ933JX",
     "description": "Mind Reader 2-Tier Rustic Letter Tray Organizer with Metal Frame is a strong alternative worth comparing directly against the top pick. Includes 2 paper trays that can be used stacked or side by side. Wood base with black metal frame adds a decorative accent.\n\n5\" x 11\" documents and standard file folders.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Two-tier storage",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tv+Yp-itL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4L7TDD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4L7TDD4",
     "description": "WALI Desk File Organizer is the most affordable pick here that still clears the capability floor for this category. Wali multi-tier desk organizer features 2 letter trays, keeping your office supplies for desk tidy and maximizing desktop space, ideal for women and men as office desk accessories. Wali desktop file organizer is crafted from wood plastic composite, holding desk supplies steadily.\n\nHeld up against Marbrasse 2 Tier Paper Organizer Letter Tray, both cover the basics equally well, what actually separates them is no complicated tools or tedious steps.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "All-in-one desk organizer",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519AgzbXxwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B76V25CP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B76V25CP",
     "description": "2 Pack Letter Tray 5-Tier Desk Organizer File Paper Holder with Handle is the premium option here, positioned above the rest on price. Value 2 pack - the 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nAgainst Marbrasse 2 Tier Paper Organizer Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Value 2 pack - the 5 tier letter tray",

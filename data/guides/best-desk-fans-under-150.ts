@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QWaETkRZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWMYGNHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWMYGNHQ",
     "description": "KONSIDEN Desk Fan Bladeless is the strongest all-around choice here. Compared to traditional fan, this small desk fan adopts turbine technology, which is a well suited combination of functionality and design. This table fan is small and light, its compact design doesn't take much space, you could easily take it to anywhere you like.\n\nWeighing this against let'me Bladeless Desk Fan Small Quiet, this bladeless desk fan adopts intelligent touch control, fashionable and convenient ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Futuristic bladeless design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lr+iLcZNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKFFD845?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKFFD845",
     "description": "Let'me Bladeless Desk Fan Small Quiet is a strong alternative worth comparing directly against the top pick. Safety is at the heart of every let'me fan. Enjoy wider air coverage with 70° left/right oscillation, well suited to sharing a cool breeze with a nearby seatmate.\n\nKONSIDEN Desk Fan Bladeless covers similar ground, though more than just a fan, it's a gentle night companion is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Safety is at the heart of every let'me fan",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DDI+JvQoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GH7X9FGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GH7X9FGS",
     "description": "Levoit Tower Fan for Bedroom is a strong alternative worth comparing directly against the top pick. With an efficient dc motor and vortexair technology, this fan produces high-performance airflow and a strong, focused breeze for consistent comfort. Our upgraded dc motor maintains low noise output, from 20 to 43db across all speed levels, with optional sound and display-off functions, creating a peaceful environment for work, rest, or distraction-free sleep.\n\nWith 5 fan speeds and an additional turbo speed, this fan delivers personalized comfort, which is the main thing that distinguishes this pick from KONSIDEN Desk Fan Bladeless.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Comfort without compromise",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31SGv02sSmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR4P4HFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR4P4HFX",
     "description": "Senmeo Bladeless Fan for Bedroom is the priciest pick in this lineup. Senmeo tower fan can provide fresh air without rotating blades, so it can avoid potential injuries and safety risks, especially for families with children or pets. 90° Swing and 8 wind speeds : our bladeless fan efficiently distributes sufficient air circulation.\n\nKONSIDEN Desk Fan Bladeless covers similar ground, though equipped with an LED display and wireless remote control, this bedroom fan is easy to operate is what tips the choice one way or the other.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Bladeless for maximum safety",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CJ5TDe+vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFRFL2PK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFRFL2PK",
     "description": "Desk Fan Bladeless is a strong alternative worth comparing directly against the top pick. This desk fan adopts innovative bladeless design, not only offering a sleek and modern look but also eliminating the safety hazards associated with traditional fan blades. The table fan's 120° wide-angle oscillation ensures an even air distribution across you, creating a comfortable and refreshing environment without loud noise.\n\nSet next to KONSIDEN Desk Fan Bladeless, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Bladeless design, safe and worry-free",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31i8ft92cjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H82W5ZB8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H82W5ZB8",
     "description": "KONSIDEN Bladeless Desk Fan for Office is the best-value option in this roundup, priced lowest without a real capability gap. Compared to traditional fans, this desk fan adopts bladeless design and turbocharging technology, so it can avoid potential injuries and safety risks, especially for families with children or pets. 5 Wind speed & 9h timer: our table fan offers 5 adjustable speed settings, easily adjust the wind speed you want with push-button controls, well suited to personalized comfort in any season.\n\nKONSIDEN Desk Fan Bladeless is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Compared to traditional fans",

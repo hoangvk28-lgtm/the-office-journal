@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DjS4xHHAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6G8763V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6G8763V",
     "description": "1 ports delivering up to 8K@60Hz or 4K@144Hz with no adapters needed on Thunderbolt 5 hosts, a cleaner setup than relying on a USB-C to HDMI adapter that could bottleneck bandwidth. Its 16-in-1 design includes 6 USB-C ports, two of which are front-facing 30W charging ports for quick access.\n\nCompared to the CalDigit and Sonnet picks below, this one's listing is unusually specific about exclusions: Thunderbolt 3, USB-C-only, and Windows ARM hosts are explicitly not supported, and gaming laptops with a DisplayPort MUX are also excluded, an honest disclosure that helps avoid a mismatched purchase.\n\nBest for buyers who want native adapter-free 8K HDMI output with clear compatibility disclosures.",
     "specs": [
       "Native Dual HDMI 2.1, 8K@60Hz or 4K@144Hz (no adapters)",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31J58ZzJmlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GQZXVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GQZXVL",
     "description": "This dock's listing specifically states Windows Thunderbolt 5 hosts can reach up to Dual 8K@60Hz, while Thunderbolt 4 Windows hosts are limited to dual 6K@60Hz, a clear generational distinction that helps set correct expectations before buying. On macOS, it supports dual 6K@60Hz or dual 8K@60Hz specifically on Macs that support those resolutions.\n\nCompared to the Plugable pick above, this one's 20 total ports and dual USB controller architecture, giving front and rear ports independent 10Gb/s controllers, deliver more comprehensive connectivity for a workstation that also needs extensive peripheral support alongside its 8K displays.\n\nBest for Windows buyers who want dual 8K display support with the most comprehensive total port count.",
     "specs": [
       "Dual 8K@60Hz (Windows TB5), dual 6K@60Hz (TB4)",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417B5Pe7ZJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GW1KFHQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GW1KFHQP",
     "description": "This dock's listing specifically states built-in outputs support one up to 8K HDMI or one 4K DisplayPort monitor directly, plus additional displays through Thunderbolt peripheral ports, and depending on your computer, up to two 8K displays total. 2 NVMe SSD slot supports a user-installed drive up to 8TB, adding fast internal storage alongside its 8K display capability.\n\nCompared to the Plugable and CalDigit picks above, this one's single-cable 140W charging supports Mac, Windows, Chromebook, and iPad Pro with Thunderbolt or USB4, a broader stated device compatibility list for buyers with a mixed-device household.\n\nBest for buyers who want built-in NVMe storage expansion alongside genuine 8K display support.",
     "specs": [
       "Up to 2x 8K displays (device-dependent), built-in 8K HDMI",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ICct2OHNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H89326CQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H89326CQ",
     "description": "This dock's listing specifically states the dock drives up to two 8K displays at 60Hz or three 4K monitors at 144Hz on a Thunderbolt 5 MacBook, with the honest caveat that display count and refresh rate depend on your exact MacBook chip and Apple's own display limits. Its vertical aluminum stand holds a MacBook Pro upright in a space black finish, reducing desk footprint.\n\nCompared to the Plugable, CalDigit, and Sonnet picks above, this one is purpose-built specifically for MacBook Pro 16-inch models with M1 Max through M5 Max chips, shipping with a precision-fit sleeve, a vertical stand, and a Thunderbolt 5 cable included in the box.\n\nBest for MacBook Pro owners who want dual 8K support in a vertical, desk-saving design with included accessories.",
     "specs": [
       "Dual 8K@60Hz or triple 4K@144Hz (chip-dependent)",

@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 6,498 Amazon ratings",
     "reviews": "6,498 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tx2mcz3eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YJ7V76J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YJ7V76J",
     "description": "This 5-gallon pull-out bin includes a patented Safety Lock, a genuine safety feature not every pull-out design offers, useful for homes with kids or pets. Fellowes' established reputation (100+ years in this space) adds real confidence to the slide-rail durability question over time.\n\nRemember this bin needs to fully extend forward to empty, measure your intended placement (under-desk, corner cabinet) for that clearance before assuming it fits.\n\nEstablished Fellowes brand reputation for durability.",
     "specs": [
       "5-gallon pull-out bin, patented Safety Lock",
@@ -215,7 +215,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 10,748 Amazon ratings",
     "reviews": "10,748 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41FCXr1akDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00IOFD08C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00IOFD08C",
     "description": "At 6 gallons and 400+ sheets, this is the largest pull-out bin in this guide, meaning a heavier pull when full, worth factoring into the slide-rail wear consideration over time given the added weight versus smaller bins. Casters help offset that weight when moving the whole unit.\n\nA full-size pull-out bin this large needs meaningful clearance space to extend, plan your placement accordingly.",
     "specs": [
       "6-gallon pull-out bin, 400+ sheets",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,048 Amazon ratings",
     "reviews": "1,048 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31lBbbWrCsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSJ3K6T3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSJ3K6T3",
     "description": "A 6-gallon pull-out bin paired with a 120-sheet auto-feed hopper, meaning this bin fills faster per session than a manual-feed shredder's, worth factoring into how often you'll be pulling it out. 360-degree casters make positioning the whole unit for bin access easier in a shared office.\n\nStatic buildup is a real consideration with cross-cut/micro-cut paper during pull-out, shreds can cling to the bin walls, making it look emptier than it is.\n\nCasters ease positioning for bin access.",
     "specs": [
       "6-gallon pull-out bin",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,629 Amazon ratings",
     "reviews": "1,629 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31VvTJMBXPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG2MGVMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG2MGVMV",
     "description": "2-gallon pull-out bin than the rank-3 pick, meaning less clearance space needed to fully extend it, useful in a tighter under-desk placement. Bin-full indicator helps you plan the pull-out timing rather than being surprised.\n\nA reasonable choice if clearance space is tight and you don't need the largest pull-out bin in this guide.\n\nBin-full indicator for planning pull-out timing.",
     "specs": [
       "4.2-gallon pull-out bin, bin-full indicator",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 9,126 Amazon ratings",
     "reviews": "9,126 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/413GY12YKjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CX4DZ4Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CX4DZ4Z",
     "description": "LED indicators show bin-full status directly.\n\nA proven, well-trusted pull-out design at a moderate size, not the largest but reliable based on the volume of positive feedback.",
     "specs": [
       "5-gallon pull-out bin, LED bin-full indicator",
@@ -333,7 +333,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,194 Amazon ratings",
     "reviews": "1,194 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41QmnUvb1tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6LXQTST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6LXQTST",
     "description": "A 4-gallon pull-out bin with caster wheels for smooth rolling mobility, useful for repositioning the whole unit to gain pull-out clearance in a tight space rather than needing fixed clearance behind it. P-4 micro-cut security at a moderate price.\n\nA sensible pick if your placement doesn't have permanent fixed clearance and you'd rather roll the unit out to empty it.\n\nP-4 security at a moderate price.",
     "specs": [
       "4-gallon pull-out bin, caster wheels",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 1,061 Amazon ratings",
     "reviews": "1,061 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LSE9gHSWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTKBX3D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTKBX3D9",
     "description": "3-gallon pull-out bin on casters, proportioned to its higher 14-sheet, 20-minute run capacity, meaning fewer pull-out-and-empty cycles per large session than a smaller bin would require. Real-time overheat/overload indicators are a bonus alongside the pull-out design.\n\nLowest rating among the higher-capacity picks here, weigh that against the well-matched bin-to-capacity ratio.",
     "specs": [
       "5.3-gallon pull-out bin, casters",
@@ -393,7 +393,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,685 Amazon ratings",
     "reviews": "1,685 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/310qS+3q87L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524",
     "description": "5-gallon pull-out bin at a moderate price, large for the cost, and the transparent window lets you check fill level without fully extending the bin every time. Jam-proof reverse system keeps sessions moving.\n\nA reasonable, well-rated budget-conscious choice for a large pull-out bin.\n\nTransparent window reduces unnecessary pull-outs to check fill level.",
     "specs": [
       "5.5-gallon pull-out bin, transparent window",

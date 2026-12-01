@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "350",
     "imageUrl": "https://m.media-amazon.com/images/I/31PZYIgSKKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N2AMAVA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N2AMAVA",
     "description": "A 5mm keying system with hidden-pin anti-pick technology backs the physical security claim.\n\nHighest confirmed rating in this comparison. On price, it's actually priced above Kensington N17 Dell Laptop Combination Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Keyed only, no combination fallback.",
     "specs": [
       "Dell Wedge slot, XPS 2016-through-recent generations",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "777",
     "imageUrl": "https://m.media-amazon.com/images/I/318e9NPLaXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8",
     "description": "The resettable combination version of the Wedge-slot lock above, with a resettable 4-wheel dial and independent torque, pull, and corrosion testing behind the claim.\n\nOn the other side, No online code recovery documented.",
     "specs": [
       "Dell Wedge slot, resettable 4-wheel dial",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/21wCDozr2jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GPFGVYXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GPFGVYXJ",
     "description": "Designed exclusively for the newest XPS 14 and 16 laptops (2026+) with specialized USB-C security slots, this Dell-approved lock is explicitly built to eliminate the need for a bulky adhesive adapter while preserving the laptop's design. A 5mm keying system standardized across Kensington's newest locks includes Register and Retrieve for lost-key replacement.\n\nOn the other side, No confirmed review count yet, reflecting how new this lock and XPS generation are.",
     "specs": [
       "USB-C security slot, XPS 14/16 (2026+) specifically",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6",
     "imageUrl": "https://m.media-amazon.com/images/I/41iWHt-D9YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5N51895?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5N51895",
     "description": "StarTech names Dell XPS explicitly in its Wedge-slot compatibility documentation, offering a second-source alternative to the Kensington locks above. 6-foot cable and a ball-joint enabling 360-degree rotation plus 90-degree pivot reduce strain on the lock slot over repeated use.\n\nOn the other side, Keyed only, no combination version from StarTech in this comparison.",
     "specs": [
       "Noble Wedge slot, XPS named compatible",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "164",
     "imageUrl": "https://m.media-amazon.com/images/I/31gawjeeBDS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW",
     "description": "Covers the Wedge slot alongside Standard and Nano with interchangeable tips, useful if you're upgrading between XPS generations or have both an older Wedge-slot XPS and a newer device with a different slot standard. This does not, however, cover the newest USB-C-based XPS security slot, which requires the dedicated PortLock above.\n\nOn the other side, Priced above the dedicated Kensington Wedge lock for confirmed Wedge-only needs.",
     "specs": [
       "Interchangeable Standard, Nano, and Wedge tips, tethered",

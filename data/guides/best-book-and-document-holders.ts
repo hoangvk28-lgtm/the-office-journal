@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JwYvlwCJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XMDL3Z9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XMDL3Z9",
     "description": "Camelmother Metal Book Holder Adjustable Book Stand for Reading is our overall pick in this lineup. Book holder to reduce head and neck strain children can effectively correct bad reading posture. Adjust the height between the eyes and reading books or documents well.\n\nSTAGEEK 30-Pocket Portfolio Binder Display 60 Pages lands in a similar spot overall, but the deciding factor between the two is thank you for your trust in camelmother book holder.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Book holder",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4125KYjCebL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4PK7P7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4PK7P7",
     "description": "STAGEEK 30-Pocket Portfolio Binder Display 60 Pages is a strong alternative worth comparing directly against the top pick. 5x11inch portfolio binder: this document file folder with 30 top-loading pockets, displaying 60 pages. Stageek file folder organizer allows you to add labels, stickers or handwritten notes to mark contents instantly.\n\nCamelmother Metal Book Holder Adjustable Book Stand for Reading is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "well suited 8.5x11inch portfolio binder: this document file folder",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eCiUJ5oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV",
     "description": "TONOS Paper Stand Document Holder is a strong alternative worth comparing directly against the top pick. This tonos document holder for desk offers 7 adjustable viewing positions for typing, reading, studying, proofreading, and transcription. Use this versatile desktop stand as a book holder, book page holder, sheet holder, clipboard stand, recipe holder, or recipe book stand.\n\nAgainst Camelmother Metal Book Holder Adjustable Book Stand for Reading, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Ergonomic 7-position viewing",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G5lv+D5wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088ZR4VZF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088ZR4VZF",
     "description": "Dunwell Presentation Binder 48-Pocket is a strong alternative worth comparing directly against the top pick. Bound sleeves display 96 pages, well suited to client meetings, business presentations, job interviews. 5X11 letter size documents: lightweight design, easy to carry to meetings.\n\nFor easy identification, better organization and a great look, a detail worth checking closely before choosing between this and Camelmother Metal Book Holder Adjustable Book Stand for Reading.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Presentation ready",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519B0HXe19L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9FH97RP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9FH97RP",
     "description": "LOXP Book Stand for Reading is the top-tier pick in this comparison. 360° Adjustable viewing, unlock comfort in any scenario​ - ​horizontal 360° rotation + vertical 0-180° tilt​ (15 locking positions) for desks, beds, sofas.\n\nSet next to Camelmother Metal Book Holder Adjustable Book Stand for Reading, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "360° Adjustable viewing",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hZgHWadPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097274CBW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097274CBW",
     "description": "Sooez 30-Pocket Binder with Plastic Sleeves 9x12 is a strong alternative worth comparing directly against the top pick. Each art binder with 30 bound clear sheet protectors, letting you show 60 pages of 9x12\" letter size or smaller. You can label and identify your watercolors, sketches, scrapbook, art pieces, sheet music, certificates, and other projects by customizing the reversible spine insert.\n\nCamelmother Metal Book Holder Adjustable Book Stand for Reading is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "30-Pocket portfolio display book",

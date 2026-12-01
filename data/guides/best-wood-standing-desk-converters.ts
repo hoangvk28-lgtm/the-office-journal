@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,923",
     "imageUrl": "https://m.media-amazon.com/images/I/51rQq+TqKyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07613BR1D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07613BR1D",
     "description": "Explicitly confirms MDF wood construction. On price, it's actually priced above TechOrbits Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, MDF is heavier than metal-frame alternatives.",
     "specs": [
       "37 inch platform, confirmed MDF wood construction"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,847",
     "imageUrl": "https://m.media-amazon.com/images/I/51rafiFi9aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077Z3GCDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077Z3GCDL",
     "description": "On the other side, Smaller platform than the 37 inch alternative.",
     "specs": [
       "32 inch platform, confirmed MDF wood construction"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "892",
     "imageUrl": "https://m.media-amazon.com/images/I/31p0Yglw5jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7SCRXMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7SCRXMX",
     "description": "Explicitly labeled real bamboo rather than a wood-look laminate, a different material category from the MDF wood options.\n\nOn the other side, Bamboo has different scratch and moisture behavior than MDF wood.",
     "specs": [
       "32 inch platform, confirmed real bamboo construction"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "318",
     "imageUrl": "https://m.media-amazon.com/images/I/41eSj5kZ-BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VR922C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VR922C",
     "description": "A compact 22 inch bamboo riser at a much lower price than the standard-size VIVO bamboo option, with a dual-purpose lap desk function.\n\nThe real tradeoff against that pick: Small platform, suited to a single laptop or small monitor.\n\nOn the other side, Small platform, suited to a single laptop or small monitor.",
     "specs": [
       "22 inch platform, confirmed bamboo, lap desk function"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "715",
     "imageUrl": "https://m.media-amazon.com/images/I/41pKou67Z0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B44LD4S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B44LD4S",
     "description": "This corner-desk converter's construction material was not explicitly confirmed as wood in our specific data pull; verify the exact material on the current listing before assuming it matches the wood options above.\n\nOn the other side, Construction material not explicitly confirmed as wood in our data, verify on listing.",
     "specs": [
       "38 inch corner platform",

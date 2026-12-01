@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41I6SudFPZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ML3BFD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ML3BFD4",
     "description": "VIVOHOME 80 Inch 16:9 Pull Down Projector Screen is the top pick in this comparison. Tired of complex assembly with tiny parts? This movie screen supports 3d, 1080p, 4K, 8k, and full HD images; matte white surface with 160° viewing angle delivers bright, uniform images while minimizing glare and ambient light for an immersive theater experience.\n\nVIVOHOME 100 Inch 16:9 Pull Down Projector Screen is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Vivohome manual projector screen provides a 80-inch",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411sXy+jciL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MJPBMW5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MJPBMW5",
     "description": "VIVOHOME 100 Inch 16:9 Pull Down Projector Screen is a strong alternative worth comparing directly against the top pick. Tired of complex assembly with tiny parts? This movie screen supports 3d, 1080p, 4K, 8k, and full HD images; matte white surface with 160° viewing angle delivers bright, uniform images while minimizing glare and ambient light for an immersive theater experience.\n\nSet next to VIVOHOME 80 Inch 16:9 Pull Down Projector Screen, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Vivohome manual projector screen provides a 100-inch",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J0gqfvlIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHVN9Q1Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHVN9Q1Z",
     "description": "DINAH 120 Inch Electric Projector Screen with Remote is a strong alternative worth comparing directly against the top pick. With an automatic air indoor projector screen, you can easily control the screen with the included remote control, making it easy to lower or retract the screen at the touch of a button. The screen is designed for 4K 3d HD projection, ensuring that your movies, videos, and presentations are displayed with stunning clarity and vivid colors.\n\nWith a drop-down projector screen that pulls down from the ceiling or wall, you can maximize your space and create a sleek, professional look in your home theater, office, or classroom, which is the main thing that distinguishes this pick from VIVOHOME 80 Inch 16:9 Pull Down Projector Screen.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Large 120-inch screen: the dinah electric projector",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41q-YVRtmPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GSMTWGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GSMTWGP",
     "description": "VIVOHOME 120 Inch 1:1 Pull Down Projector Screen is a strong alternative worth comparing directly against the top pick. Tired of complex assembly with tiny parts? This movie screen supports 3d, 1080p, 4K, 8k, and full HD images; matte white surface with 160° viewing angle delivers bright, uniform images while minimizing glare and ambient light for an immersive theater experience.\n\nAgainst VIVOHOME 80 Inch 16:9 Pull Down Projector Screen, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Vivohome manual projector screen provides a 120-inch",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ffFvcaSaS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0829MTNCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0829MTNCH",
     "description": "Motorized Projector Screen is the priciest pick in this lineup. Energy efficient, quiet <42db motor that enhances longevity.\n\n2 gain, a detail worth checking closely before choosing between this and VIVOHOME 80 Inch 16:9 Pull Down Projector Screen.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Size and aspect ratio",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418TACJP57L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07D283SD9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07D283SD9",
     "description": "SUPER DEAL 100'' 16:9 HD Projection Screen Foldable Anti-Crease Portable is a strong alternative worth comparing directly against the top pick. 4-side black border masking, and a crisp, white matte screen, images on this screen will appear sharper, clearer, and more dynamic than ever. The adjustable projection screen can be fastened easily with hooks, ropes, bracket, nails, double side tape on the wall/mount.\n\nSide by side with VIVOHOME 80 Inch 16:9 Pull Down Projector Screen, the real difference worth noting is home, school, office, church, classroom, backyard; on any venues: presentations, conferences, weddings, parties; for any entertainments: sport events, movies, tv shows, video gaming, youtube.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Premium pvc materials",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Tix-q+A6S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FB6VW1M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FB6VW1M",
     "description": "Mdbebbron 120 inch Projector Screen 16:9 Foldable Anti-Crease Portable is the most affordable pick here that still clears the capability floor for this category. Compact one-piece, lightweight and folding design. Ideal choice for home theater movie, office, education, conference room presentation, public display, outdoor movie and more.\n\nSide by side with VIVOHOME 80 Inch 16:9 Pull Down Projector Screen, the real difference worth noting is made with natural polyester fabric that the projection is sharper and brighter than most other projection screens, the projecor screen are thicken and smooth, no wrinkle when folded / crushed.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Convenient to storage and carry",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519klol+bCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6FH74JK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6FH74JK",
     "description": "Pyle 72-Inch Manual Pull Down Projector Screen is a strong alternative worth comparing directly against the top pick. This projector screen pull down system has an auto-locking mechanism that easily adjusts to your preferred height. Enjoy vibrant colors and crisp video with the matte white projection screen surface.\n\nThis projection screen offers a flexible setup with dual mounting options, which is the main thing that distinguishes this pick from VIVOHOME 80 Inch 16:9 Pull Down Projector Screen.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Projector screen pull down system",

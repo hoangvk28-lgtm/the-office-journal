@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51SYmMacDfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTVBBCY9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTVBBCY9",
     "description": "Socodox 5 Channel Audio Mixer with Bluetooth & 99 DSP Effects for Streaming is the top pick in this comparison. 35mm (l/r) and RCA (l/r) stereo inputs for cd players, keyboards, or computers. Stream music wirelessly from any bluetooth device, connect the mixer to PC/mac via USB, or insert a USB flash drive to play mp3/wav files, all without additional drivers.\n\nWeighing this against Aveek 5 Channel Audio Mixer, access 99 digital effects with a single control: reverb, delay, chorus, and flanger ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "5-channel mixer with multiple inputs",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pbrcLgRsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZYHBJPJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZYHBJPJ",
     "description": "Aveek 5 Channel Audio Mixer is a strong alternative worth comparing directly against the top pick. 35mm and 1 pair l/r RCA stereo inputs to connect cd plays/keyboard/computer. Our audio mixer features a built-in recording chip that allows plug-and-play recording.\n\nEasily connect your USB stick to mix and play your mp3 music on this sound mixer, which is the main thing that distinguishes this pick from Socodox 5 Channel Audio Mixer with Bluetooth & 99 DSP Effects for Streaming.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Mic line + stereo line inputs",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u21eMOHjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00ND1K8T6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00ND1K8T6",
     "description": "Mackie MIX5 5-Channel Compact Mixer is the priciest pick in this lineup. 5-channel compact mixer with proven high-headroom, low-noise performance. 1 mic/line input with studio-level audio quality, 2-band eq with clean, precise tone shaping, phantom power for studio condenser mics.\n\nSocodox 5 Channel Audio Mixer with Bluetooth & 99 DSP Effects for Streaming lands in a similar spot overall, but the deciding factor between the two is 2 stereo 1/4\" line inputs.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "5-channel compact mixer with proven high-headroom, low-noise",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hozaC87KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL22GF49?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL22GF49",
     "description": "6-Channel Audio Mixer for Beginners with Bluetooth USB/MP3 Sound Card is a strong alternative worth comparing directly against the top pick. 6-channel audio control: features 6 input channels for microphones, instruments, and line sources with independent gain, eq, and volume adjustment, providing flexible sound mixing for any performance or recording setup. Bluetooth & USB/mp3 playback: stream music wirelessly from your phone or connect via USB/mp3 input to play background tracks or mix along with pre-recorded music, ideal for djs and live events.\n\nSide by side with Socodox 5 Channel Audio Mixer with Bluetooth & 99 DSP Effects for Streaming, the real difference worth noting is includes digital reverb, delay, and echo effects for enhancing vocals and instruments, giving your audio a professional studio-quality sound during karaoke, podcasts, or live shows.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "6-channel audio control",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51i49LyOOWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNFCS1BD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNFCS1BD",
     "description": "BOMGE Audio Mixer is a strong alternative worth comparing directly against the top pick. 5mm headphone jack that allows you to plug in headphones at any time to monitor the sound and volume. ***USB-an interface for music playback/recording easily connect your USB stick to mix and play your mp3 music on this sound mixer.\n\nSocodox 5 Channel Audio Mixer with Bluetooth & 99 DSP Effects for Streaming covers similar ground, though ***bluetooth wireless connection wirelessly stream music from pad, phone, tablets, computer, and other bluetooth devices with ease is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "***mic line + stereo line inputs",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MB2AimvCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BY2241Z7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BY2241Z7",
     "description": "6 Channel Audio Interface Sound Board Mixing Console 16-Bit DSP DJ Mixer Audio is a strong alternative worth comparing directly against the top pick. The 6-channel bluetooth mixer, built-in wireless bluetooth, DSP reverberation effect, 3-band equalization adjustment, comes with USB interface, support u disk playback function.\n\nSide by side with Socodox 5 Channel Audio Mixer with Bluetooth & 99 DSP Effects for Streaming, the real difference worth noting is *this bluetooth mixer enables users to wirelessly stream music from ipad/smartphone.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Music mixer board",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51U8BvE6SQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX5RLYMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX5RLYMP",
     "description": "BOMGE Audio Mixer is the most affordable pick here that still clears the capability floor for this category. ***USB-an interface for music playback/recording easily connect your USB stick to mix and play your mp3 music on this sound mixer. ***bluetooth wireless connection wirelessly stream music from pad, phone, tablets, computer, and other bluetooth devices with ease.\n\nYou can feel free to switch 48v phantom power and the audio mixer has ultra-low noise enables to be used with condenser microphone, a detail worth checking closely before choosing between this and Socodox 5 Channel Audio Mixer with Bluetooth & 99 DSP Effects for Streaming.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "***mic line + stereo line inputs",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GLkvTvIjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009GU4UHY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B009GU4UHY",
     "description": "Pyle 5-Channel Rechargeable Mini Portable Audio Mixer, Compact Music Mixer DJ is a strong alternative worth comparing directly against the top pick. This personal mixer has a USB soundcard and audio interface to record and connect to mac or PC and it has universal digital audio file compatibility. This portable 5 channel dj console sound controller mixer has an ultra-low noise design with high headroom.\n\nSocodox 5 Channel Audio Mixer with Bluetooth & 99 DSP Effects for Streaming covers similar ground, though 5 channels: the device caters multiple device connectivity because it has 5 channels is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Record and connect to PC",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21yyT8OnC6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N6RXLWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N6RXLWY",
     "description": "Native Instruments Komplete Audio 2 Two-Channel Audio Interface is the top pick in this comparison. Easily record audio into your computer. Choose from two flavors, same pristine audio quality, different ways to plug in and play back.\n\nThe full package for creating, all the software you need to record and build tracks, plus synths, effects, and more, a detail worth checking closely before choosing between this and Native Instruments Komplete Audio 6 USB Audio Interface with Recording.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Easily record audio into your computer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516lQY8uBJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004YPRPJ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004YPRPJ6",
     "description": "Native Instruments Komplete Audio 6 USB Audio Interface with Recording is a strong alternative worth comparing directly against the top pick. Low-latency performance for using virtual instruments and effects. High-quality pre-amps with individual gain controls.\n\nNative Instruments Komplete Audio 2 Two-Channel Audio Interface covers similar ground, though direct monitoring for live, latency-free recording is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Low-latency performance for using virtual instruments",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ty6bmUmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB",
     "description": "Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface is a strong alternative worth comparing directly against the top pick. Pro performance with great pre-amps - achieve a brighter recording thanks to the high performing mic pre-amps of the scarlett 3rd gen. Get the well suited guitar and vocal take with - with two high-headroom instrument inputs to plug in your guitar or bass so that they shine through.\n\nNative Instruments Komplete Audio 2 Two-Channel Audio Interface covers similar ground, though studio quality recording for your music & podcasts - achieve pro sounding recordings with scarlett 3rd gen’s high-performance converters enabling you to record and mix at up to 24-bit/192khz is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Pro performance with great pre-amps",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31un1vrgZnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N2VQ1NH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N2VQ1NH",
     "description": "Native Instruments Komplete Kontrol M32 Controller Keyboard (26154) is a strong alternative worth comparing directly against the top pick. 32 compact keys to control all your instruments and effects. Sleek and solid design, fused with professional production features.\n\nComes with a powerful software package, including synths, basses, drums, effects, plus ableton live 10 lite, which is the main thing that distinguishes this pick from Native Instruments Komplete Audio 2 Two-Channel Audio Interface.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "32 compact keys to control all",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mqZvTgnhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075FNQ1RN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075FNQ1RN",
     "description": "Native Instruments Maschine MK3 Drum Controller is a strong alternative worth comparing directly against the top pick. Integrated hardware/software system includes sampler, arranger, mixer, FX, and more. Includes 25 gb komplete 11 select library featuring 25 pro-quality studio and creative FX.\n\nWeighing this against Native Instruments Komplete Audio 2 Two-Channel Audio Interface, pro-grade, 96 kHz / 24-bit audio interface with 2 x 1/4” TRS line outputs, 2 x 1/4” TRS line inputs, 1/4” dynamic mic input, stereo headphone output, 1 x MIDI in, 1 x MIDI out; 1 x footswitch ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Integrated hardware/software system includes sampler, arranger, mixer",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31V1JqLqB3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JSHP7M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JSHP7M",
     "description": "Focusrite Scarlett Solo 4th Gen USB-C Audio Interface is a strong alternative worth comparing directly against the top pick. The new generation of the songwriter's interface: plug in your mic and guitar and let scarlett solo 4th gen bring big studio sound to wherever you make music. With a huge 120db dynamic range, the newest generation of scarlett uses the same converters as focusrite’s flagship interfaces, found in the world's biggest studios.\n\nNative Instruments Komplete Audio 2 Two-Channel Audio Interface covers similar ground, though scarlett 4th gen's improved air mode lifts vocals and guitars to the front of the mix, adding musical presence and rich harmonic drive to your recordings is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "The new generation of the songwriter's interface",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fo0QEzlBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Q1V77NR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Q1V77NR",
     "description": "M-AUDIO M-Track Duo USB Audio Interface is the most affordable pick here that still clears the capability floor for this category. Podcast, record, live stream, this portable audio interface covers it all - USB sound card for mac or PC delivers 48khz audio resolution for pristine recording every time. Record guitar, vocals or line input signals with two combo XLR / line / instrument inputs with phantom power.\n\nEverything you demand from an audio interface for fuss-free monitoring - 1/4\" headphone output and stereo 1/4\" outputs for total monitoring flexibility; USB/direct switch for zero latency monitoring, which is the main thing that distinguishes this pick from Native Instruments Komplete Audio 2 Two-Channel Audio Interface.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Podcast, record, live stream, this portable audio",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+0Dt9UejL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH3XCMB7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH3XCMB7",
     "description": "Native Instruments S-Series Komplete Kontrol S61 MK3 Keyboard Controller is the priciest pick in this lineup. Unparalleled software integration with next-generation nks technology ensures a direct and immersive connection to kontakt and partner instruments, effects, and sounds. 61 semi-weighted keys set in a fatar keybed.\n\nNative Instruments Komplete Audio 2 Two-Channel Audio Interface covers similar ground, though polyphonic aftertouch as standard is what tips the choice one way or the other.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Unparalleled software integration with next-generation nks technology",

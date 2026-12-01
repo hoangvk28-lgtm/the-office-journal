@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qPqABkVyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB3GBFF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB3GBFF7",
     "description": "A magnetic MagSafe-style enclosure specifically compatible with iPhone 15 and iPhone 16 series (explicitly NOT fully compatible with iPhone 17 or IOS 26+ per Ulanzi's own listing), supporting 2230/2242 SSDs up to 2TB with dual-side magnets for use with Ulanzi's broader tripod/light accessory ecosystem.\n\nRecords 4K ProRes directly to the SSD to preserve phone storage and battery life, with a built-in cooling fan paired with an aluminum body for thermal management. 51in it's smaller than a credit card, but buyers on iPhone 17 or IOS 26+ should read Ulanzi's own compatibility workaround steps before buying.\n\nDual-side magnetic design works with Ulanzi's broader tripod and light accessory ecosystem. On price, it comes in below ACASIS Magnetic Enclosure with HDMI, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 2242 support is more limited than competitors offering 2230/2242 without caveats.",
     "specs": [
       "10Gbps, MagSafe magnetic, 2230/2242, up to 2TB",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F2+K-ec9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRX4X7VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRX4X7VD",
     "description": "Combines a magnetic MagSafe-style attachment with a built-in 4K@60Hz HDMI port for seamless mobile-to-desktop switching, aimed at video editors and content creators using compatible iPhone 15/16/17 Pro/Pro Max models for direct ProRes recording.\n\nTriple heat dissipation (aerospace-grade aluminum, silicone thermal pad, built-in fan) manages sustained recording heat. ACASIS recommends formatting new SSDs to ExFAT/APFS before first connecting to a phone, and suggests external power for SSDs over 1TB or multi-device use.\n\nOn the other side, Requires manual SSD formatting steps before first phone connection.",
     "specs": [
       "10Gbps, MagSafe magnetic + 4K@60Hz HDMI out",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HLJWfN2CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2XMHJLQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2XMHJLQ",
     "description": "Identical hardware to ACASIS's Black magnetic HDMI enclosure: 4K@60Hz HDMI output, triple heat dissipation, magnetic MagSafe-style attachment, and iPhone 15/16/17 Pro/Pro Max compatibility for direct ProRes recording.\n\nSame recommendations apply around formatting and external power for larger SSDs or multi-device setups. The Orange colorway is purely cosmetic, functionally identical to the Black version.\n\nOn the other side, No functional advantage over the cheaper-priced Black version besides color.",
     "specs": [
       "10Gbps, MagSafe magnetic + 4K@60Hz HDMI out",

@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Auto mode adjusts fan speed based on detected air quality.\n\nSensor accuracy isn't independently verified against a reference-grade monitor, treat auto-mode decisions as a useful estimate rather than laboratory-precise measurement.\n\nSmart app control and auto mode.",
     "specs": [
       "Smart app control, auto mode",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "Sensor placement on the unit itself means the displayed reading reflects air quality near the intake specifically, which may not represent the whole room, especially in larger or partitioned spaces.\n\nBuilt-in air quality monitor for real-time feedback. Both are worth keeping in mind before deciding.",
     "specs": [
       "Air quality monitor, Auto/Eco mode",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pCHKKqN2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01728NLRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01728NLRG",
     "description": "The same proven air quality monitor and Auto/Eco mode design in a white finish, appropriate for a lighter aesthetic while keeping the same sensor-based operation.\n\nSame sensor-placement caveat applies, intake-proximity readings may not represent the whole room, especially in a larger or partitioned space.",
     "specs": [
       "Air quality monitor, Auto/Eco mode",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 105,576 Amazon ratings",
     "reviews": "105,576 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ezUHfn5wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FJ678YK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FJ678YK",
     "description": "More internal electronic complexity, WiFi radio, processor, than a non-smart unit introduces additional potential failure points separate from the core air-purification hardware.\n\nSmart and voice control at an affordable price. That said, added smart circuitry complexity beyond core filtration hardware.",
     "specs": [
       "Smart and voice control",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 11,367 Amazon ratings",
     "reviews": "11,367 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415AbiHqgpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNDM2RNG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNDM2RNG",
     "description": "A washable pre-filter alongside a solid rating base, useful for tracking filter status alongside any smart features this model offers. Up to 1073 sq ft rated.\n\nVerify whether this specific model's smart features extend to genuine air-quality sensing or are limited to basic remote control and filter-status notifications.",
     "specs": [
       "Washable pre-filter, HEPA filtration",

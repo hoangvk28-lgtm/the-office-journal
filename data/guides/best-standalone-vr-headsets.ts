@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319PFtNQZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP",
     "description": "TECKNET VR Headset for Phone with Bluetooth Controller is the top pick in this comparison. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Comes with a responsive bluetooth controller for precise operation.\n\nTECKNET VR Headset for Phone is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31azpEwrHiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV",
     "description": "TECKNET VR Headset for Phone is the best-value option in this roundup, priced lowest without a real capability gap. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes.\n\nAgainst TECKNET VR Headset for Phone with Bluetooth Controller, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 3D experience",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mUaqdWrhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GYMC8H",
     "description": "Meta Quest 3S 128GB is a strong alternative worth comparing directly against the top pick. Get our best gorilla tag bundle yet with this amazon exclusive deal. Enjoy lightning-fast load times and next-gen graphics for smooth gaming powered by the snapdragon xr2 gen 2 processor.\n\nTECKNET VR Headset for Phone with Bluetooth Controller covers similar ground, though charge less, play longer and stay in the action with an improved battery that keeps up is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is a strong alternative worth comparing directly against the top pick. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display. Blend virtual objects with your physical space and experience two worlds at once in your vr headset.\n\nWeighing this against TECKNET VR Headset for Phone with Bluetooth Controller, upgrade your vr game system with 8gb of ram ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311JcBAjNNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B4NLKKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B4NLKKF",
     "description": "Oculus Go Standalone Virtual Reality Headset is a strong alternative worth comparing directly against the top pick. Oculus rift s requires your facebook account to log in, making it easy to meet up with friends in vr and discover communities around the world.\n\nTECKNET VR Headset for Phone with Bluetooth Controller is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Personal viewing",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QhYSb3gKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y5NNP2B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y5NNP2B",
     "description": "HTC Vive Pro Focus Plus 6DOF VR Headset in Almond White Bundle Including VR is a strong alternative worth comparing directly against the top pick.\n\nSet next to TECKNET VR Headset for Phone with Bluetooth Controller, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "See full specifications on the product listing"

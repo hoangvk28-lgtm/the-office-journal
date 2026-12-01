@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "280",
     "imageUrl": "https://m.media-amazon.com/images/I/51XpqFad+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXCS7YBL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXCS7YBL",
     "description": "\\n\\nTop and bottom tiers do require more reach than a compact 3-4 tier design, a real accessibility tradeoff for this maximum-capacity vertical structure.\n\nIt leads this comparison mainly on rated capacity and build reinforcement for a loaded file collection, worth weighing directly against the Jakyitvi Adjustable 5 Tiers Wall File Organizer Metal Hanging Holder.\n\nLighter mesh construction reduces mounting stress.",
     "specs": [
       "7 vertical tiers",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "491",
     "imageUrl": "https://m.media-amazon.com/images/I/51NHUcgYmoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8MK52TC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8MK52TC",
     "description": "Set against the Simple Trending Wall File Organizer, the tradeoff here comes down to mounting method and tier count versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "5 adjustable vertical tiers",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "366",
     "imageUrl": "https://m.media-amazon.com/images/I/51jmG3xLXjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX",
     "description": "This 5-tier design's fixed spacing keeps the overall height moderate, minimizing the reach-difficulty tradeoff of a taller vertical structure, while its added hooks provide extra hanging points at the same wall footprint.\n\nRelative to the Jakyitvi Adjustable 5 Tiers Wall File Organizer Metal Hanging Holder, this pick leans toward a different priority, whether that's a lower price, a different attachment method, or a finish suited to a different space.\n\nModerate height keeps tiers reachable.",
     "specs": [
       "5 fixed vertical tiers",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "405",
     "imageUrl": "https://m.media-amazon.com/images/I/51Cr5PIjCqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DPWLUU8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DPWLUU8",
     "description": "This 3-tier vertical design hangs from a desk edge rather than a wall, avoiding the leverage-on-mounting-point concern entirely since it doesn't rely on wall anchors, though its more compact tier count offers less maximum capacity than the wall-mounted alternatives.\n\nCompared with the JMHUD 5 above, this pick trades some of that pick's capacity or adjustability for a different balance of price and mounting simplicity, worth weighing against your own wall or desk situation.\n\nCompact height, all tiers easily reachable.",
     "specs": [
       "3 vertical trays, desk-edge hanging",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "199",
     "imageUrl": "https://m.media-amazon.com/images/I/51Z7iBgMAJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0856Y4YZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0856Y4YZD",
     "description": "A freestanding alternative with vertical compartment stacking, this design's wide base entirely avoids any mounting-point leverage question since it sits on the desk surface rather than hanging from anything.\n\nSet against the Safco Onyx Hanging Desktop Organizer with 3 Vertical Trays, the tradeoff here comes down to mounting method and tier count versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "4 vertical compartments, freestanding",

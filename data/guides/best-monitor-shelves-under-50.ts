@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GjUxbvjwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VN5T7K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VN5T7K",
     "description": "This is the highest weight capacity pick in this comparison at 100 lbs, supporting most 24-32 inch monitors, curved displays, laptops, or even home printers, backed by FSC-Certified wood and an odorless, water-based varnish for genuine sustainability credentials.\n\nIts T-shaped cable routing slot at the back simplifies cord management, a specific engineering detail beyond generic cable cutouts, and mortise-and-tenon joinery construction with rounded corners reflects precision craftsmanship uncommon at this price point.\n\nBest for buyers who want the highest weight capacity and genuine FSC-certified sustainable construction with precision joinery.",
     "specs": [
       "Up to 100 lb weight capacity, fits 24-32\" monitors",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t9olm2s2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZ9NYTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZ9NYTL",
     "description": "This is a step-up version of gianotter's dual-monitor drawer stand, keeping the same magnetic pen holders and USPTO patented design at a price between the brand's base model and the pricier bamboo picks in this comparison.\n\nIts no-assembly design and high-strength metal materials deliver the same core convenience as gianotter's cheaper model, positioned here as the mid-range option for buyers who want dual-monitor drawer storage without paying for bamboo's premium material and weight capacity.\n\nBest for buyers who want gianotter's dual-monitor drawer storage at a price between the brand's base model and the premium bamboo picks.",
     "specs": [
       "Sized for dual-monitor setups",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51obD++ofqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BS9RB6J7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BS9RB6J7",
     "description": "This pick's built-in phone and tablet holder keeps a second screen in sight for calls or multitasking, and its customizable organizer tray with 6 removable dividers creates up to 9 separate compartments, the most granular organization system in this comparison.\n\n3 inches to a full 45 inches when needed, offering some size flexibility beyond a single fixed width.\n\nBest for buyers who want the most granular organizational system with a built-in phone or tablet holder.",
     "specs": [
       "Extends from 33.3\" to 45\" wide",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V-sc++c2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVFG7GJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVFG7GJV",
     "description": "91 inches) for genuine ergonomic customization.\n\n87 inch surface fits most standard monitors, and rounded edges with pre-attached felt pads protect both users and desk surfaces, backed by a stated 1-year warranty and US-based support team.\n\nBest for buyers who want the same 100 lb weight capacity as the pricier ROCDEER pick with genuine height adjustability at a lower price.",
     "specs": [
       "4 height settings: 4.25\" to 5.91\"",

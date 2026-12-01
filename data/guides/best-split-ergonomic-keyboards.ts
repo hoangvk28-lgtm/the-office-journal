@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "The Logitech Ergo K860 is the easiest step into a split layout: the keys are divided and angled on one curved, domed body, with negative tilt available and a cushioned palm rest attached. It connects over Bluetooth or a USB receiver and pairs with multiple devices.\n\nThe halves don't separate, so you can't adjust the distance between them, and it has a large footprint.",
     "specs": [
       "Layout: fixed split, row-staggered",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31j7o6HXFTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT444BH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT444BH6",
     "description": "The Kinesis Advantage360 Professional is the most thoroughly ergonomic design here: fully separate halves, column-staggered keys in contoured wells, adjustable tenting, quiet mechanical switches and fully programmable open-source firmware, over Bluetooth.\n\nIt was by far the most expensive keyboard here at the time of writing, and the column-staggered, key-well layout takes time to learn.",
     "specs": [
       "Layout: fully split, column-staggered",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41V9ZhVnSZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CMALD3E?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CMALD3E",
     "description": "The Kinesis Freestyle2 is the affordable fully split keyboard: two low-profile halves joined by a cable that allows up to 9 inches of separation, with a standard row-staggered layout, wired USB and no software required.\n\nIt lies flat out of the box; tenting needs an accessory kit such as the VIP3 lifters.",
     "specs": [
       "Layout: split, row-staggered",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41t-gi6gelL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVQ99JB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVQ99JB5",
     "description": "The Logitech Wave Keys is included as a gentler starting point: a one-piece keyboard with a wave-shaped key layout and cushioned palm rest, compact, powered by AAA batteries, over Bluetooth or USB receiver.\n\nIt isn't a split keyboard, so it doesn't separate or angle the halves, but it may suit someone who wants a small change from a standard board.",
     "specs": [
       "Layout: one-piece wave",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41nJBsy2cuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3PCSK8B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3PCSK8B",
     "description": "The Nulea is the lowest-cost split here: a row-staggered layout on a hinged body, so the halves angle apart, with a cushioned wrist rest, Bluetooth and USB-C wireless, and a rechargeable battery. It works with Windows and Mac.\n\nA hinge limits how far apart the halves can go compared with a fully separable design.",
     "specs": [
       "Layout: hinged split, row-staggered",
@@ -194,7 +194,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "The Arteck adds adjustable tenting to a low-cost hinged split, raising the middle of the keyboard, with a cushioned wrist and palm rest and a 2.4GHz USB receiver.\n\nArteck lists Windows desktop and laptop compatibility; Bluetooth isn't mentioned.",
     "specs": [
       "Layout: hinged split, row-staggered",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/310QWdQ0GbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0089ZLENA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0089ZLENA",
     "description": "This bundle pairs the Freestyle2 split keyboard with Kinesis's VIP3 lifters, which add adjustable tenting to the otherwise flat halves. It's wired USB-A with no software required.\n\nIt costs about $45 more than the Freestyle2 alone at the time of writing.",
     "specs": [
       "Layout: split, row-staggered",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41DqykmZM+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKCYLM55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKCYLM55",
     "description": "The Freestyle Edge RGB is a split mechanical keyboard for typing and gaming: cable-connected halves, hot-swappable linear switches, RGB lighting, full programmability and a detachable palm support. It includes Mac keycaps and a lift kit.\n\nLinear switches suit some typists more than others, and it costs more than the Freestyle2.",
     "specs": [
       "Layout: split, row-staggered",

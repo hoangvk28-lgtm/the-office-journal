@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41us+ADBfQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5T7MJBN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5T7MJBN",
     "description": "SERVOMASTER Handheld Vacuum Cordless is the strongest all-around choice here. With its great motor, the car vacuum portable cordless can remove many kinds of fine particles and small debris and help you clean thoroughly. The servomaster car vacuum is cordless and therefore very portable.\n\nThe gap between this and Wansimoo Handheld Car Vacuum Cleaner, 25000PA Strong Cyclonic Suction Foldable isn't in the essentials, it shows up in the integrated HEPA filter is removable and washable.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Great motor, the car vacuum portable cordless can remove",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bt9+-iPUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G18RKV78?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G18RKV78",
     "description": "Wansimoo Handheld Car Vacuum Cleaner, 25000PA Strong Cyclonic Suction Foldable is a strong alternative worth comparing directly against the top pick. The mini vacuum has a strong suction power, up to 25000pa which is twice that of ordinary handheld vacuum cleaners. This handheld mini vacuum is equipped with a digital display, let you monitor power consumption at any time.\n\nWeighing this against SERVOMASTER Handheld Vacuum Cordless, the mini vacuum cleaner is equipped with four functions: suction, blowing, inflation and vacuuming ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Mini vacuum has a strong suction power",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415pypZnrNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVRVCKZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVRVCKZH",
     "description": "HFFLH Cordless Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. This vacuum is equipped with a 600w high-efficiency brushless motor, delivering 50kpa of strong suction to instantly remove stubborn dirt, pet hair, and dust from deep within carpets and crevices. This cordless vacuum cleaner is equipped with 8*2800mAh rechargeable battery pack, providing up to 65 minutes of continuous cordless runtime, ideal for large homes.\n\nSERVOMASTER Handheld Vacuum Cordless lands in a similar spot overall, but the deciding factor between the two is our cordless stick vacuum’s v-shaped floor brush deep-cleans carpets while protecting hard floors.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Vacuum is equipped with a 600w high-efficiency brushless motor",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hwji9pb7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67",
     "description": "KMM Handheld Car Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. The electric vacuum cleaner features a built-in 4000mAh battery with a fast-charging port. With just one-click disassembly, you can easily empty the dust cup and clean the vacuum.\n\nSet next to SERVOMASTER Handheld Vacuum Cordless, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Rechargeable battery & fast charging",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e9V04eq6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ",
     "description": "BLACK+DECKER dustbuster Cordless Handheld Vacuum is a strong alternative worth comparing directly against the top pick. #1 Brand in hand vacuums* - tackle messes big and small with convenient solutions that make cleaning easy by design. High performance - banish dirt and debris with high-powered suction that helps optimize performance.\n\nAgainst SERVOMASTER Handheld Vacuum Cordless, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "#1 Brand in hand vacuums* - tackle messes big",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WtoZYBB5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B006LXOJC0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B006LXOJC0",
     "description": "Black+Decker, Dustbuster AdvancedClean Handheld Vacuum Cordless, Compact Home is a strong alternative worth comparing directly against the top pick. Cordless convenience - portable, rechargeable, lightweight for use around your home and in your vehicle. Multi-surface use removes hair, dirt, debris, and pet hair as stair vacuum for carpet, portable car vacuum, couch vacuum, furniture, and high-traffic areas.\n\nSERVOMASTER Handheld Vacuum Cordless covers similar ground, though compact design - easy to hold when in use and easy to store until you're ready to use again is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "#1 Brand in hand vacs**",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Yt7rL5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQYTNNW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQYTNNW7",
     "description": "Fanttik Slim V8 APEX Cordless Car Vacuum & Air Duster is a strong alternative worth comparing directly against the top pick. Fanttik v8 apex car vacuum cleaner cordless comes with multiple accessories to meet all your different needs. 10 Practical accessories: crevice nozzle and flexible hose can easily clean hard-to-reach corners, push-in brush for stubborn dust, multi-surface brush and pet brush suitable for picking up pet hair on fabric surfaces.\n\n5 hours, a detail worth checking closely before choosing between this and SERVOMASTER Handheld Vacuum Cordless.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "4-In-1 multifunctional mini vacuum",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517EaiWcEeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDNZWJRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDNZWJRV",
     "description": "FAOGO Car Vacuum Portable Cordless is a strong alternative worth comparing directly against the top pick. 50,000Pa ultra-strong suction & brushless motor: experience professional-grade cleaning with 50,000pa of powerful suction, effortlessly removing dust, pet hair, and debris from car interiors, homes, and tight spaces. This versatile car vacuum portable cordless combines vacuuming, blowing, inflating, and more into one compact device.\n\n9 pounds, this handheld vacuum cordless is designed for on-the-go cleaning.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "50,000Pa ultra-strong suction & brushless motor: experience professional-grade cleaning with 50,000pa of powerful suction",

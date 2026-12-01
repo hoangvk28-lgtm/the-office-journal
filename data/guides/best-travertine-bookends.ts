@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wIrcpuLSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CST4LB2R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CST4LB2R",
     "description": "Creative Co-Op Decorative Travertine Wave Bookends is the strongest all-around choice here. A pair of unique and elegant bookends that features a natural travertine material and a wave shape. A suitable accessory for any farmhouse, french country, boho, coastal, or french country style home.\n\n5 inches in length, 2 inches in width, and 6 inches in height.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Pair of unique and elegant bookends that features a natural travertine material and a wave shape",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4113aKOsUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VBQ2JH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VBQ2JH",
     "description": "Karibiber Travertine Bookends for Heavy Books is a strong alternative worth comparing directly against the top pick. This bookends for shelves made of roman travertine, which is produced in italy. The heavy duty bookends weight 6lb and are equipped with 4 non-slip pads to effectively minimize scratches on your desktop.\n\nCreative Co-Op Decorative Travertine Wave Bookends covers similar ground, though the bookends for heavy books, lightweight and beautiful books is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Strong and durable",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ElAS7CQwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRGR3D3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRGR3D3S",
     "description": "Koville Italian Travertine Bookends for Shelves is the most affordable pick here that still clears the capability floor for this category. Travertino romano has been formed by geological processes over millions of years, under pressure and heat. Each set of koville stone book ends includes four anti-slip pads that ensure a secure grip on any surface, weighted 7lbs, preventing your books from toppling over.\n\nSet next to Creative Co-Op Decorative Travertine Wave Bookends, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Italian natural travertine",

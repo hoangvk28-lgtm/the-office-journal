@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+D1tNXreL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F",
     "description": "8 lbs with a foldable handle it stays liftable for camping trips.\n\nThe LFP battery retains over 70% capacity after 4000 cycles, a documented decade-plus lifespan. Three pure sine wave AC ports, two USB-C, one USB-A, and a DC car port cover most devices at once, and the app's 30dB quiet overnight mode is a genuine option for light sleepers.",
     "specs": [
       "1070Wh, 1500W AC, 3000W surge",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LPWKTY8CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L",
     "description": "HyperFlash tech delivers a genuine 49-minute full recharge at 1600W once enabled in the Anker app, and 2000W output across 10 ports covers most home and RV backup scenarios. At 14% smaller and 11% lighter than similar models, it's a real improvement in portability for the capacity class.\n\nThe battery retains at least 80% capacity after 4000 cycles for a documented 10-year lifespan. Under-10ms UPS switchover keeps CPAP machines and laptops running through outages, and TOU mode via the app helps avoid peak utility charges for remote work setups.",
     "specs": [
       "1024Wh, 2000W output, 10 ports",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kdaoQl9LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR",
     "description": "1000W continuous power (2000W peak) through pure sine wave AC outlets safely powers laptops, CPAP devices, mini-fridges, and rice cookers. Ten devices connect simultaneously across dual AC outlets, USB-C PD 60W, three USB-A QC ports, a wireless pad, a car port, and dual DC outputs, with individual switches controlling each module independently.\n\nTriple MPPT charging technology accepts AC wall power, 800W MPPT solar panels, or a 12V car port, with pass-through charging enabling simultaneous charge and discharge. The automotive-grade battery is rated for over 2000 charge cycles, and at 17 pounds with an ergonomic handle, it's built for one-handed transport with a 24-month warranty backing it.",
     "specs": [
       "999Wh, 1000W (2000W peak), 17 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W9wae+RPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W",
     "description": "1000W pure sine wave output (2000W surge) supports up to ten simultaneous devices across AC, USB QC, USB-C PD, DC, and wireless charging ports. The battery management system stops charging automatically when full and applies the same overcurrent protection to solar input, guarding against fried circuits on both ends.\n\nBuilt-in MPPT specifically extracts maximum power from variable solar input, and dual silent cooling fans keep the unit from overheating during extended use. Three recharge paths (AC, solar, car) give genuine flexibility, and GRECELL includes a cable storage bag alongside all three charging cable types in the box.",
     "specs": [
       "999Wh, 1000W (2000W surge)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qTAzcOjJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLMFTY1B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLMFTY1B",
     "description": "1000W continuous output with 999Wh capacity is documented to run floodlights for 212 hours or keep a TV on for 56 hours, genuine runway for both camping and home backup use. Pass-through charging lets you charge the unit while simultaneously powering devices, a real convenience most budget stations skip.\n\nA 10W wireless charging pad joins the AC outlet, dual 12V DC ports, a 12V/10A car outlet, and 60W PD USB-C for a complete port set. Hibernation mode kicks in after 8 hours of low load specifically to preserve battery life, and the LCD screen auto-sleeps after 20 seconds to save energy.",
     "specs": [
       "999Wh, 1000W output",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YqKafRkwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVJKMV8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVJKMV8J",
     "description": "1000W continuous output and 1024Wh capacity documents running lights, routers, and mini fridges for 2-3 days during outages, or charging an iPhone 28 times and running a laptop 8 hours. Two 110V AC outlets, a 60W PD USB-C port (documented to charge a laptop 50% in 30 minutes), and two USB-A ports cover five devices at once.\n\nThe listing specifically notes Starlink compatibility with low-interference stable power, a genuine niche use case most competitors don't call out. 73 lbs with a non-slip handle, it comes in three color options.",
     "specs": [
       "1024Wh, 1000W output, 27.73 lbs",

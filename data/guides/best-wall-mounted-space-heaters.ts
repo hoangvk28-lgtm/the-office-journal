@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OtNcltnHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D819MVKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D819MVKF",
     "description": "DREO Smart Electric Wall Heater for Indoor Use is our overall pick in this lineup. 5 ft/s airflow and low 28 DB noise level. Control your Dreo wall-mounted heater effortlessly using the included remote control, the Dreo app, or even voice commands through alexa.\n\nSide by side with DREO Smart Wall Heater, the real difference worth noting is stay comfortable all winter thanks to Dreo's precise eco mode.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Thanks to the ptc heating system and optimized airflow design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kwvYer0oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBBR4TLX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBBR4TLX",
     "description": "DREO Smart Wall Heater is a strong alternative worth comparing directly against the top pick. Dreo's 120° wide oscillation heating distributes warm air evenly from top to bottom, helping to bring fast heat to every corner of your room more efficiently than regular wall-mounted heaters. Schedule room heating hours to match your routine, access your heater settings from anywhere with the Dreo app, or even use your voice to control it thanks to alexa and google home compatibility.\n\nThe gap between this and DREO Smart Electric Wall Heater for Indoor Use isn't in the essentials, it shows up in set the room temp as you like, choose from 41 to 95°f range with an unprecedented 1°f accuracy.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Widespread warmth",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gyEyP3boL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJDD8ZSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJDD8ZSS",
     "description": "JNDRO Wall-Mounted Space Heater with Thermostat and Remote Control is a low-cost pick that doesn't skip the essentials. This wall-mounted heater features an intelligent eco mode that automatically adjusts heating power based on the ambient temperature, helping to save energy while maintaining comfort. Comes with a responsive remote control that allows you to adjust temperature, timer, fan speed, and oscillation angle from a distance.\n\nSet next to DREO Smart Electric Wall Heater for Indoor Use, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Eco energy-saving thermostat mode",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JFG33wKKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N616JHS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N616JHS",
     "description": "Envi Plug-in Electric Panel Wall Heaters for Indoor Use is the top-tier pick in this comparison. This wall-mounted heater is designed to provide targeted comfort in specific areas of your home. This heater operates at a cool 90°f and includes a wall-sense safety sensor that cuts power if it’s removed from the wall.\n\nNo drill or contractor needed, a detail worth checking closely before choosing between this and DREO Smart Electric Wall Heater for Indoor Use.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Efficient low-wattage wall heater",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qzZnEpZrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JXRWJ8D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JXRWJ8D",
     "description": "Heat Storm HS-1500-PHX-WIFI Infrared Heater is a strong alternative worth comparing directly against the top pick. ) wi-fi enabled makes it possible for you to control the temperature from your phone! Tip-over safety shut off, touch screen with digital thermostat, and remote included.\n\nWeighing this against DREO Smart Electric Wall Heater for Indoor Use, when installed over the outlet, you can hide the cord inside the heater ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "(Wall mounted heater only.) wi-fi enabled makes it possible",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cuh9UhOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDQ1Y78W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDQ1Y78W",
     "description": "GiveBest 1500W Electric Wall Heater with WiFi & Remote Control is a strong alternative worth comparing directly against the top pick. ​Upgrade your winter comfort with this smart wall heater. ​Designed for ultimate versatility, securely install it as a wall-mounted heater to save valuable floor space in tight areas.\n\nDREO Smart Electric Wall Heater for Indoor Use covers similar ground, though ​Stop wasting money on high electric bills is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "​Upgrade your winter comfort with this smart wall heater",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nbl-AkyLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG1F1TKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG1F1TKN",
     "description": "GiveBest Smart Wall Mounted Heater for Indoor Use with Remote Control/APP is a strong alternative worth comparing directly against the top pick. The design of 120°wide oscillation heating distributes warm air indoors gently, helping the wall heater bring instant heat to every corner of your room. Experience rapid warmth in just 2 seconds with adjustable heating modes (adjustable heating, eco, fan).\n\nDREO Smart Electric Wall Heater for Indoor Use covers similar ground, though this heater can be wall-mounted or used on the floor with its standing base is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Design of 120°wide oscillation heating distributes warm air indoors gently",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VuDk66SML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJCYHFJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJCYHFJK",
     "description": "24-Inch Wall Mounted Electric Heater is a strong alternative worth comparing directly against the top pick. The wall-mounted electric heater offers three power settings, 900w, 1300w, and 1500w, allowing flexible adjustment based on seasonal and personal needs. Equipped with a high-precision thermostat, the room heater continuously monitors the ambient temperature and automatically adjusts heating.\n\nDREO Smart Electric Wall Heater for Indoor Use is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Three heating modes + eco energy-saving function",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XU4Tlu8WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM",
     "description": "2 Gen 2, with a tool-free buckle design for M/B+M key NVMe SSDs in 2230/2242/2260/2280 sizes up to 8TB. Ships with an extra silicone case for added protection.\n\nBuilt-in short-circuit and over-current protection guards the SSD during transfers. 2 Gen 2 cable, and it does not support SATA NGFF or MSATA drives.\n\n2 NVMe SSD Enclosure for one main reason. RTL9210 chip includes short-circuit and over-current protection. 2 NVMe SSD Enclosure, which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "10Gbps USB 3.2 Gen 2, RTL9210 chip",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31d715Y4x5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D53K7HK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D53K7HK9",
     "description": "The budget sibling in UGREEN's 10Gbps lineup, built around the same RTL9210 chip for UASP/TRIM support, 2230/2242/2260/2280 NVMe compatibility up to 8TB, and an aluminum case with a thermal pad that maintains contact with the case for heat dissipation.\n\nNotably it explicitly does not support SSDs with a pre-installed heatsink, unlike some competitors, so check your drive before buying. Comes with an extra silicone sleeve for portability.",
     "specs": [
       "10Gbps USB 3.2 Gen 2, RTL9210 chip",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HUxEOZ3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN5ZM2ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN5ZM2ZR",
     "description": "2 Gen 2x2 (20Gbps), though UGREEN flags that Thunderbolt 3/4 hosts and many MacBooks cap out at 10Gbps regardless.\n\nThe RTL9220 chip adds short-circuit and over-current protection plus UASP/TRIM support, and the aluminum case with thermal pad handles heat dissipation. Only one screw is needed to secure the SSD.\n\nOn the other side, M-SATA specifically not supported.",
     "specs": [
       "20Gbps USB 3.2 Gen 2x2 (10Gbps on TB3/4 hosts)",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Alq1-d8qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2NHJT6T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2NHJT6T",
     "description": "Nearly identical to UGREEN's other 20Gbps model: PCIe NVMe or SATA NGFF SSD support up to 8TB in 2230/2242/2260/2280 sizes, RTL9210B chip with short-circuit and over-current protection, and a grooved aluminum case with thermal pad contact.\n\nThe silicone cover surrounding the aluminum case adds drop protection specifically, a detail not called out on UGREEN's other 20Gbps listing. Same caveat applies: Thunderbolt 4 and other non-Gen-2x2 interfaces cap at 10Gbps.\n\n2 Gen 2x2 port for the full 20Gbps, Thunderbolt 4 caps at 10Gbps.\n\nOn the other side, M-SATA not supported.",
     "specs": [
       "20Gbps USB 3.2 Gen 2x2 (10Gbps on TB4)",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JHbCBZxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3",
     "description": "Built around the ASM2464PD chip for up to 3600MB/s over USB4/Thunderbolt 3/4 (Thunderbolt 4 cable and device required to hit the full speed), with a double-sided fin design plus a three-dimensional cooling system that UGREEN says delivers several times the heat dissipation of standard enclosures, entirely fanless.\n\nSupports 2230/2242/2260/2280 NVMe SSDs up to 8TB, but not SSDs with a pre-installed heatsink or SATA NGFF/MSATA drives. UGREEN notes some thicker SSDs may need a thinner thermal pad swapped in to fit properly.\n\nOn the other side, Some thicker SSDs need a thinner thermal pad swap to fit.",
     "specs": [
       "40Gbps via ASM2464PD, USB4/TB3/TB4",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4163oKenw5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLV3D3H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLV3D3H6",
     "description": "Adds UGREEN's PWM turbo high-speed fan on top of the same triple heat-dissipation approach (aluminum casing, silicone thermal pad) used in its fanless model, automatically adjusting fan speed to maintain temperature while staying relatively quiet.",
     "specs": [
       "40Gbps via ASM2464PD, active PWM fan",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31C0c9qFaML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GG9PS1F6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GG9PS1F6",
     "description": "A dual-chip design combining the Intel JHL9480 Thunderbolt controller with a JMicron JMS583 bridge controller, rated up to 7,000MB/s, moving a 6GB file in about one second. Dual-sided aluminum alloy biomimetic fins increase heat dissipation by a claimed 91% versus standard designs.\n\nSupports 2230/2242/2260/2280 SSDs up to 8TB, but not SATA/MSATA drives or SSDs with a pre-installed heatsink. UGREEN notes some thicker SSDs may need a thinner thermal pad substituted in to fit.\n\nThe real tradeoff against that pick: Requires an 80Gbps-capable host to realize full speed.\n\nOn the other side, Some thicker SSDs need a thermal pad swap to fit.",
     "specs": [
       "Up to 7,000MB/s, dual-chip JHL9480 + JMS583",

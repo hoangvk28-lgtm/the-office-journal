@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "420 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OXUOdhrKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3J58T4N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3J58T4N",
     "description": "The IRONCK is a genuine bookshelf-style unit, a triple-wide 6-tier frame with a back fence on each shelf that keeps books from sliding through to the other side. That back fence is what gives it real visual privacy rather than the open sightlines you get on shelves without one, though gaps between books themselves can still allow glimpses through depending on how full each shelf is loaded. As with any tall, wide open shelving unit intended for center-of-room placement, plan on anchoring it since no wall is available to lean it against for tip resistance.",
     "specs": [
       "Triple-wide 6-tier design",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "376 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/512GcnTIgpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZNVB9M5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZNVB9M5",
     "description": "The SILKYDRY is a bookshelf-style piece with a staggered S-shaped tier design, marketed directly as a book shelf room divider at 75 inches tall. It's built as open shelving without a solid back fence, which means light and sightlines pass through freely from one side to the other, this is an aesthetic divider first and a privacy divider only as much as the books you place on it block the view.\n\nIts 75-inch height is taller than most picks in this category, worth noting if ceiling clearance or tipping risk is a concern.\n\n75 in height, tallest true bookshelf here.",
     "specs": [
       "bookshelf-style, marketed as room divider",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "26 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41fGlpAIWXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8Q51T9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8Q51T9M",
     "description": "The Tangkula is a genuine open bookcase at 64 inches tall, explicitly listed as a free-standing wood room divider display shelf and, importantly, it ships with anti-tip kits included, a real safety feature that several other freestanding tall shelving units in this category leave out. This is an open-back design, so treat it as a visual and organizational divider rather than a true privacy solution. 2-star average should be read with some caution. Most affordable genuine bookshelf pick here.",
     "specs": [
       "bookshelf-style, open back",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31YqZVLAygL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBZ6HFBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBZ6HFBX",
     "description": "This is a double-sided book shelf unit by name and design, a 2-shelf mobile storage cabinet built to be loaded and accessed from both sides. It's a shorter, more classroom-style storage piece than the taller open bookcases above, better suited for smaller item and book storage than a full home library wall.\n\nAs a new listing it has no rating history yet, so weigh that against the fact that it is explicitly designed and marketed as double-sided, unlike several other products in this shared pool that are simply repurposed from other categories.",
     "specs": [
       "Explicitly double-sided by design",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "1,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31ukHwAN+yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTNJY2HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTNJY2HB",
     "description": "We're flagging this one honestly: this is a locking 2-drawer metal lateral file cabinet, not a bookshelf or a double-sided unit of any kind. It appears in the shared product pool for this category but does not match the double-sided bookshelf use case this guide covers.\n\nLocking drawers for document security.",
     "specs": [
       "NOT a bookshelf, standard 2-drawer file cabinet",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "2,444 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51vzgnkbcjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0989HLF81?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0989HLF81",
     "description": "Another honest mismatch flag: this is a 3-drawer mobile lateral file cabinet, single-sided by design, and not a double-sided bookshelf or room divider. It shows up in the same shared product pool as the genuine bookshelf picks above but serves a completely different storage purpose.",
     "specs": [
       "NOT a bookshelf, standard 3-drawer lateral file cabinet",
@@ -362,7 +362,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "2,071 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31cx80Jq7-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0832D9S62?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0832D9S62",
     "description": "A third honest mismatch flag: this is a 5-drawer office storage cabinet built to also function as a printer stand, with an adjustable open shelf and wheels for mobility. It is not a bookshelf and not double-sided, sold from a single face like any standard storage cabinet.",
     "specs": [
       "NOT a bookshelf, 5-drawer storage cabinet",
@@ -388,7 +388,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "1,499 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41uULXHLL1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFH8C526?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFH8C526",
     "description": "The clearest mismatch in this shared product pool: this is a fabric tension-rod curtain divider with no shelving, storage, or book-display function whatsoever. It appears here purely because it shares a search category with double-sided bookshelves, but it has nothing in common with a bookshelf beyond both being classified as room dividers.\n\nAdjustable height reaches most ceilings.",
     "specs": [
       "NOT a bookshelf, plain curtain rod divider",

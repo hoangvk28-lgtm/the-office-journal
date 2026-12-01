@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "The reMarkable 2 ships with the Marker Plus stylus included, no separate purchase needed to start writing on the device. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nMarker Plus stylus included in the box. On price, it comes in below reMarkable Paper Pro with Marker Plus, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Black and white display only.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/412wtt+9l5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG9ZXWMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG9ZXWMK",
     "description": "The reMarkable Paper Pro includes the Marker Plus stylus alongside its color e-paper display, a complete premium writing kit in one box. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, Overkill if you only need basic notes.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "The Kindle Scribe Colorsoft includes a pen in the box, letting you write and annotate immediately on its stated color paper-like display. This is a true e-ink digital notebook device (a standalone tablet with an e-paper screen you write on directly with a stylus, with files stored and synced digitally).\n\nOn the other side, Verify current handwriting conversion accuracy.",
     "specs": [
       "E-ink digital notebook device, Type 2",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+UCf2-LrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM4K63P3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM4K63P3",
     "description": "The Noteorius set includes both the sensor pen and a folio in the box, a complete real-time digitizing kit for paper-based writing. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nThe real tradeoff against that pick: Pen requires charging periodically.\n\nOn the other side, Verify current app compatibility.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM5RJPa2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C",
     "description": "SyncPen includes its Bluetooth sensor pen as part of the set, the lowest-priced pen-included option in this guide. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Pen requires periodic charging.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/414TCBsOXsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCV6XVX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCV6XVX6",
     "description": "The Ophayapen set includes both the sensor pen and a companion notebook, with the listing specifically stating real-time handwriting conversion to text. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nOn the other side, Smaller brand, verify current support.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4114LI7TXAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR2PZ5LC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR2PZ5LC",
     "description": "The Yuan set bundles the sync pen with a matching notebook, a compact real-time digitizing kit. This is a smart pen and paper digitizer set (a sensor-equipped pen used with special dot-pattern paper that captures your handwriting in real time and syncs it to an app as you write).\n\nThe real tradeoff against that pick: Smaller brand, verify current app support.\n\nOn the other side, Pen requires periodic charging.",
     "specs": [
       "Smart pen and paper digitizer set, Type 3",

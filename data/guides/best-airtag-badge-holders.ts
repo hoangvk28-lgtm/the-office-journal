@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z33+bUZcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPLWCZ91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPLWCZ91",
     "description": "LIUGX 2 Pack Retractable Keychain for Airtag with Belt Clip is the strongest all-around choice here. Unlike other keychains on the market, ours comes with a convenient retractable feature.\n\nSet next to Retractable Keychain for AirTag Holder 2nd/1st Gen, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "For airtag functionality",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rGBTXkyoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV4PVP7Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV4PVP7Z",
     "description": "Retractable Keychain for AirTag Holder 2nd/1st Gen is a strong alternative worth comparing directly against the top pick. 1:1 Precision mold for airtag case with raised, wear-resistant edges holds airtag firmly, preventing loss of keys, cards, and other essentials, plus accidental drops. 6′′ and auto retracts, preventing tangles.\n\nSet next to LIUGX 2 Pack Retractable Keychain for Airtag with Belt Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Compatible model",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41haw8tVh5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGKZ2QNK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGKZ2QNK",
     "description": "TALONITE Badge Holder for AirTag is a strong alternative worth comparing directly against the top pick. This id badge holder is made by PU leather which has reinforced stitching to provide durability, is much more durable and last longer. 5cm), the lanyard is 20 inches long.\n\nAgainst LIUGX 2 Pack Retractable Keychain for Airtag with Belt Clip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "PU leather material I'd badge holder",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31UtxPZcliL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3THLLNR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3THLLNR",
     "description": "GATYZGEAR Metal Retractable Keychain Reel with AirTag Holder is a strong alternative worth comparing directly against the top pick. This badge holder retractable clip is great for outdoor wear but also great for everyday clothes. This heavy duty badge reel features a strong clip and sturdy body design for long-lasting use.\n\nThe gap between this and LIUGX 2 Pack Retractable Keychain for Airtag with Belt Clip isn't in the essentials, it shows up in are you in search of an exceptional present for a special someone?.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Versatile and widely useful",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wU8R3MUjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKSP4K9T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKSP4K9T",
     "description": "GATYZGEAR - ID Card Holder Case with AirTag Holder is a strong alternative worth comparing directly against the top pick. This compact id card holder comes with a built-in airtag slot, making it easy to keep your id visible and trackable. This is crafted from durable premium plastic.\n\nLIUGX 2 Pack Retractable Keychain for Airtag with Belt Clip lands in a similar spot overall, but the deciding factor between the two is these black lanyards for id badges combine style, protection, and functionality.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Compact id card holder",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21LvUsNr8AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJHYFRB1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJHYFRB1",
     "description": "Alligator Clip ID Badge Reel with AirTag Holder, Apple AirTag Compatible ID is a strong alternative worth comparing directly against the top pick. The badge holder breakaway lanyard comes with a convenient clip that can be easily attached to your clothing or belt, and you can choose between the standard clip or the alligator clip. Don’t compromise on your sleek style to work with this clip-on airtag keychain holder that will compliment any formal outfit you choose to wear.\n\nAgainst LIUGX 2 Pack Retractable Keychain for Airtag with Belt Clip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Introducing the retractable id badge holder retractable with clip",

@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "214",
     "imageUrl": "https://m.media-amazon.com/images/I/416Vd3ngfML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H2PZ5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H2PZ5X",
     "description": "On price, it's actually priced above FLEXISPOT 40 Inch Electric Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires power outlet access.",
     "specs": [
       "42 inch platform, electric motorized lift"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "214",
     "imageUrl": "https://m.media-amazon.com/images/I/4145NueHmqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H3NH6W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H3NH6W",
     "description": "The lowest price among FlexiSpot's larger electric platforms, sharing the same review pool as the 42 inch options.\n\nOn the other side, Slightly smaller than the 42 inch options.",
     "specs": [
       "40 inch platform, electric lift"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "73",
     "imageUrl": "https://m.media-amazon.com/images/I/41AqM0yRs2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVCDDCYG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVCDDCYG",
     "description": "A manual gas-spring 36 inch riser at a much lower price than FlexiSpot's electric line, for buyers who don't need push-button adjustment.",
     "specs": [
       "36 inch platform, manual gas-spring lift"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "2",
     "imageUrl": "https://m.media-amazon.com/images/I/41shGgPUZ0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8NL4T8D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8NL4T8D",
     "description": "The lowest price among FlexiSpot's electric options and the smallest confirmed electric platform, though with only 2 reviews at research time.\n\nRanked just behind FLEXISPOT Standing Desk Converter 36 Inch Desk Riser, it costs more than FLEXISPOT Standing Desk Converter 36 Inch Desk Riser. The real tradeoff against that pick: Only 2 reviews, far too few for a confident rating. In exchange, it offers this instead: Lowest price for a FlexiSpot electric converter. That's the swap that decides whether this pick or the one above it is the better fit for your desk.\n\nWorth knowing before you decide: Lowest price for a FlexiSpot electric converter. On the other side, Only 2 reviews, far too few for a confident rating. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "36 inch platform, electric lift"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "73",
     "imageUrl": "https://m.media-amazon.com/images/I/41-0gh3MViL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX945CJZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX945CJZ",
     "description": "A large 40 inch manual riser at a much lower price than the electric equivalent, for buyers who want more platform space without paying for a motor.",
     "specs": [
       "40 inch platform, manual gas-spring lift"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "73",
     "imageUrl": "https://m.media-amazon.com/images/I/41jps08I7XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5JSLCSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5JSLCSL",
     "description": "The largest manual platform in FlexiSpot's current lineup at 42 inches, priced well below the electric 42 inch equivalent.",
     "specs": [
       "42 inch platform, manual gas-spring lift"
@@ -337,7 +337,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "73",
     "imageUrl": "https://m.media-amazon.com/images/I/41ImFpRX7sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVCPYQT1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVCPYQT1",
     "description": "The lowest price in FlexiSpot's current lineup, a 32 inch space-saving design suited to smaller home-office desks.",
     "specs": [
       "32 inch platform, space-saving design"
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "214",
     "imageUrl": "https://m.media-amazon.com/images/I/41s0FAE14gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H29VVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H29VVC",
     "description": "A 35 inch electric option sharing the same review pool as FlexiSpot's other electric converters, sized between the 36 and 40 inch alternatives.\n\nOn the other side, Current price not confirmed, verify on listing.",
     "specs": [
       "35 inch platform, electric motorized lift"

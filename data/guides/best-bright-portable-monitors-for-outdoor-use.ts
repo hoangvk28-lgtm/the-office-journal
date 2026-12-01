@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,189 Amazon ratings",
     "reviews": "5,189 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Ba0HFHrkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F99H1KSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F99H1KSL",
     "description": "At 1,200 nits this is roughly 3x brighter than a standard 400-nit portable monitor, and the listing itself explicitly notes peak brightness requires power connection plus a white background, unusually direct honesty about a spec most competitors just quote as a flat number. The 4K resolution and 145% SRGB add genuine detail and color for outdoor photo review work.\n\nOn price, it's actually priced above EVICIV Portable Monitor 4K 1200 Nits 16\", which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 4K increases power draw versus 1080p.",
     "specs": [
       "16-inch 4K UHD, 1200 nits peak, 145% SRGB",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 10,892 Amazon ratings",
     "reviews": "10,892 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416rIDWRz3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZT2V5HW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZT2V5HW",
     "description": "This listing specifically calls out its matte, glare-eliminating finish for outdoor use, a genuine tradeoff worth understanding: matte coatings scatter reflected light to reduce glare, but this also slightly reduces perceived contrast and color vibrancy compared to a glossy panel. At this price, it's the most affordable 1200-nit option in this guide.\n\nOn the other side, Full brightness still requires wired power.",
     "specs": [
       "16-inch 4K UHD, 1200 nits, matte anti-glare",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 429 Amazon ratings",
     "reviews": "429 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51n2fiIhKCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F99S27MZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F99S27MZ",
     "description": "This is the only 1200-nit pick in this guide with genuine FreeSync support, useful if you're gaming outdoors with an AMD GPU-equipped laptop. Its matte screen and 2000:1 contrast ratio pair well with the outdoor use case, and VESA mounting plus portrait mode support add flexibility.\n\nOn the other side, Not the cheapest option in this guide.",
     "specs": [
       "16-inch 4K, 1200 nits, 2000:1 contrast",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,460 Amazon ratings",
     "reviews": "5,460 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51rHXdw8C0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSZZHJKC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSZZHJKC",
     "description": "This listing is unusually explicit about power requirements at 4K brightness: it directly states a single USB-C to USB-C cable may not deliver enough power to drive 3840x2400 at peak brightness on all devices, recommending the included USB-C to USB-A plus power adapter combo instead for stable full-resolution output. That's a useful disclosure most competitors omit.\n\nThe real tradeoff against that pick: Requires the specific USB-A+adapter combo for full power at peak brightness.\n\n2 lb is not the lightest in this guide.",
     "specs": [
       "16-inch 4K, 3840x2400 (16:10), 1200 nits, 145% SRGB",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "At 470 nits, this doesn't reach true sunlight-readable brightness (still shade/overcast territory, not direct sun), but it's the brightest non-4K pick in this guide and a reasonable middle ground if the 1200-nit picks are more than you need or want to pay for. Highest rating in this guide overall.\n\nOn the other side, Lower resolution than the 4K outdoor-specific picks.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz, 470 nits",
@@ -337,7 +337,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OXc4g9NHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9",
     "description": "5 inches with moderate brightness (not the 1200-nit tier), this is for buyers prioritizing screen size over outdoor legibility specifically. Fine for a shaded patio or covered outdoor workspace, not for direct sun.\n\nOn the other side, Better suited to shade than direct sun.",
     "specs": [
       "18.5-inch 2K QHD, 120Hz, 120% SRGB",
@@ -365,7 +365,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41grMODJbhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR2222FL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR2222FL",
     "description": "54 lb) metal-bodied 4K panel with a matte screen for reduced glare, though its brightness isn't explicitly rated at the 1200-nit tier the way the dedicated outdoor picks above are, treat this as a strong general 4K monitor rather than a specialized sunlight-readable one.\n\n5 Inch 2K QHD 120Hz 120% SRGB. The real tradeoff against that pick: Not explicitly rated at 1200 nits like the dedicated outdoor picks.\n\nOn the other side, 60Hz only.",
     "specs": [
       "15.6-inch 4K UHD, 145% SRGB, matte screen",
@@ -394,7 +394,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31y1n0H2EtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW",
     "description": "Included as the honest budget option: this panel's brightness isn't specified at any outdoor-specific tier, and at this price it's realistically a shade-only or indoor-facing-a-window monitor, not a direct-sunlight solution. If your outdoor use is really just a covered patio, this saves real money over the 1200-nit picks.\n\n6 Inch 4K UHD 60Hz 145% SRGB.\n\nOn the other side, Basic 1080p color accuracy.",
     "specs": [
       "15.6-inch 1080P, 60Hz, 85% SRGB",

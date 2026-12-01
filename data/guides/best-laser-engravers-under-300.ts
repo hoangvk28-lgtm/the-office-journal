@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RRzcmVerL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF",
     "description": "ACMER S1 Laser Engraver Machine is the top pick in this comparison. Hate complicated software, confusing settings, or messy workflows? High-precision laser engraving and cutting: acmer s1 laser engraver machine with 6000mw diode laser power, 48w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nCompared with Carverall K15 Pro Laser Engraver 10W-Laser Engraving Machine for Coated Metal, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: 2-in-1 engraving & cutting versatility: dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Beginner-friendly software with ai design",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KyZzIEruL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP",
     "description": "Carverall K15 Pro Laser Engraver 10W-Laser Engraving Machine for Coated Metal is a strong alternative worth comparing directly against the top pick. Truly beginner-friendly, free software, ai & offline control - hate complicated software and messy wiring? 500,000+ users, lifetime support & creative community - nervous about setup or getting stuck mid-project?\n\nCompared with ACMER S1 Laser Engraver Machine, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: true 10w power, 300+ materials & stays cool - worried about inflated power and overheating ruining long jobs?\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Truly beginner-friendly, free software, ai & offline",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vi9bbmLBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5NZCF1J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5NZCF1J",
     "description": "LONGER Laser Engraver Ray5 10W is a strong alternative worth comparing directly against the top pick. The longer ray5 10000mw laser engraver is equipped with a 10w output laser module and the latest 240mhz esp32 chipset. With cutting-edge dual-beam technology, the longer ray5 achieves a remarkable maximum engraving speed of 10,000mm/min.\n\nIt sits close to ACMER S1 Laser Engraver Machine on paper, so the real decision comes down to a specific detail rather than a big capability gap: the longer ray5 10000mw laser engraving machine offers a spacious 400x400mm working area, accommodating various sizes for your engraving projects.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Longer ray5 10000mw laser engraver is equipped",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Xz-SgweL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8",
     "description": "Creality Falcon 10W Laser Engraver Machine is a strong alternative worth comparing directly against the top pick. The creality falcon 10w laser engraver and cutter machine delivers an effective power of 72w, effortlessly cutting through 12mm wood boards and 5mm black acrylic in one pass. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.\n\nIt sits close to ACMER S1 Laser Engraver Machine on paper, so the real decision comes down to a specific detail rather than a big capability gap: this cutter and engraver machine has an anti-uv filter acrylic on the end of the laser module, which can reduce 97% of ultraviolet rays, effectively preventing it from harming you and your eyes.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Powerful & precise",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kc+d-Ss0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9BZS3PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9BZS3PX",
     "description": "Creality Laser Engraver Machine 10W Output Power is a strong alternative worth comparing directly against the top pick. Creality class ⅲa laser engraver machine has 72000mw machine power and 10w output power. Creality cutter and engraver machine has the anti-uv filter acrylic on the cutting laser machine module filters 97% of uv rays to protect your eyes and those around you.\n\nSet it next to ACMER S1 Laser Engraver Machine and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: creality laser engraver can be compatible with various mature engraving software, lightburn for experirenced laser user and lasergrbl for new laser user.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Creality class ⅲa laser engraver machine has",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NzNWIxyZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJC2CCZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJC2CCZB",
     "description": "Twotrees TTS-55 Pro Laser Engraver 5500mW Laser Engraving Machine is a strong alternative worth comparing directly against the top pick. 5w) laser (class ii) and includes a newly added metal air-assisted nozzle and red laser shield. 46mm super fine spot focus,capable of engraving and cutting a wide range of materials including wood, leather, acrylic, paper, stainless steel, and more.\n\nIt sits close to ACMER S1 Laser Engraver Machine on paper, so the real decision comes down to a specific detail rather than a big capability gap: equipped with ld+fac+c-lens compression technology, the short 23mm focal length delivers stronger cutting power and sharper engraving detail.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Upgraded laser power with air assist support",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lWaBzgL6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1BH83YY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1BH83YY",
     "description": "Ortur Laser Master 3 LE 5,000mW Laser Engraving Machine is the most affordable pick here that still clears the capability floor for this price tier. 01 mm accuracy, ideal for fine-detail engraving. Smart app control & wide software compatibility: operate your laser the way you want.\n\nSet it next to ACMER S1 Laser Engraver Machine and the two are closely matched on the fundamentals, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nGo with this pick if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Ultra-fine laser spot precision",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AtX8zCIGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRYHB5JN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRYHB5JN",
     "description": "Ortur Laser Master 2 Pro S2 10000mW Laser Engraver is the priciest pick in this lineup. Ortur laser master 2 pro s2 equipped with true 10000mw laser module. Ortur laser master 2 pro s2 lu2-10a laser engraving machine is upgraded with a 10000mw laser module with 390*410mm engraving area.\n\nAgainst ACMER S1 Laser Engraver Machine, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: industrial grade full metal structure and modular design makes ortur laser master 2 pro s2 laser engraver more reliable and convenient for users to assemble, repair, and replace and update machine parts.\n\nThis fits best if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Ortur laser master 2 pro s2 equipped",

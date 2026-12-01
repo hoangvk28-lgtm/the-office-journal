@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 34,180 Amazon ratings",
     "reviews": "34,180 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41lDR7qjYlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS",
     "description": "The GTPLAYER Big and Tall is the footrest chair for larger users: it lists a 400 lb capacity, the highest here, on a wide high-back frame.\n\nIts pull-out footrest locks when extended, and the lumbar cushion uses pocket springs rather than plain foam. GTPLAYER describes a 3D saddle-shaped seat and recline to a near-flat position.\n\nIt is bulky, so check the floor space behind and in front of the chair with the footrest out, and it costs about twice as much as the mid-priced footrest chairs.",
     "specs": [
       "Weight capacity: 400 lb",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,843 Amazon ratings",
     "reviews": "3,843 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418u8mAj3QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLX92FFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLX92FFH",
     "description": "The N-GEN is the value pick among the footrest chairs: a high-back recliner with a pull-out footrest and lumbar support that adjusts for height.\n\nThe high back supports the shoulders and head when reclined, which matters more on a footrest chair than on an upright task chair.\n\nThe armrests are fixed, the recline uses a tension mechanism rather than listed lock positions, and the leather-look cover runs warmer than mesh.",
     "specs": [
       "Footrest: pull-out",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 16,386 Amazon ratings",
     "reviews": "16,386 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41uXzrx44BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVXRZJ12?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVXRZJ12",
     "description": "This GTPLAYER model is the pick if head support while reclined matters: its headrest is a separate adjustable piece that can be raised to meet your head, rather than being molded into the backrest.\n\nIt keeps the pull-out footrest, 360-degree swivel and gas-lift height adjustment, at about half the price of the GTPLAYER Big and Tall.\n\nThe lumbar is a fixed cushion, the weight rating is lower than the Big and Tall's, and the recline uses a single tension setting.",
     "specs": [
       "Footrest: pull-out",
@@ -130,7 +130,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,143 Amazon ratings",
     "reviews": "1,143 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/413959p7qkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF3GMW36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF3GMW36",
     "description": "This big and tall chair is for people who sit cross-legged or tuck a leg under: it has a wide teddy-fleece seat and flip-up armrests that get out of the way, plus an included footrest.\n\nIt has an executive-style high back and reclines. The fleece is softer than leatherette or mesh.\n\nIt is the most expensive chair here at the time of writing, fleece holds more heat, and the listing does not give a weight capacity despite the big and tall name. It has fewer buyer reviews than most chairs here.",
     "specs": [
       "Seat: wide, teddy fleece",
@@ -161,7 +161,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 3,548 Amazon ratings",
     "reviews": "3,548 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416C7AvAoJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4Q7M3VC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4Q7M3VC",
     "description": "The Homall adds a vibrating massage lumbar cushion to the usual footrest-and-headrest layout, which none of the other chairs here include.\n\nOtherwise it matches the mid-priced chairs: a pull-out footrest, adjustable headrest, reclining back and gas-lift swivel base, for about $85 at the time of writing.\n\nThe massage unit needs its own power, adds a little noise and is one more part that can fail. The listing does not give a weight capacity.",
     "specs": [
       "Footrest: pull-out",
@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 3,442 Amazon ratings",
     "reviews": "3,442 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41vkBVigJkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXX75JN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXX75JN5",
     "description": "The NEO CHAIR does not include a footrest, and its listing gives no recline range, so it does not meet the main brief of this guide. It is here as a budget alternative for buyers who decide a breathable task chair matters more.\n\nIt has a mid-back mesh seat and back, basic lumbar support and height adjustment, for under $40 at the time of writing.\n\nIf a footrest is the reason you are shopping, choose one of the chairs above.",
     "specs": [
       "No footrest",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 64,003 Amazon ratings",
     "reviews": "64,003 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41qkMtzBIdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQDM23S4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQDM23S4",
     "description": "The BestOffice does not include a footrest or list a recline range. It is included as a widely reviewed budget alternative for buyers who decide a footrest is not essential.\n\nIt has a mid-back mesh backrest, basic lumbar support and height adjustment, for under $40 at the time of writing, and is the most widely reviewed chair here.\n\nFor reclining with your feet up, one of the footrest chairs above is the better fit.",
     "specs": [
       "No footrest",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 5,382 Amazon ratings",
     "reviews": "5,382 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41b4JMojCoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ",
     "description": "The Furmax executive chair reclines but does not include a footrest. It is here for buyers who prefer a traditional office look and are willing to add a separate footrest.\n\nIt has a high back, PU leather upholstery that wipes clean, and adjustable lumbar support, for about $90 at the time of writing.\n\nPU leather runs warmer than mesh, and the listing does not describe recline lock positions.",
     "specs": [
       "No footrest",

@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KpXhHx2+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPJDK31N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPJDK31N",
     "description": "BenQ W2720i 4K Smart AI Home Theater Projector 2500 Lumens w/ Android TV is the top pick in this comparison. Cinema mode adapts colors based on ambient light and scene for superior image quality. 709 with delta e < 3 precise factory calibration from benq cinematiccolor technology.\n\nBenQ W4100i 4K HDR Smart Home Theater Projector 3200 Lumens covers similar ground, though features durable 30,000-hour LED lifespan for sustained use is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Ai-powered cinema",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Wi6g5yNtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2VX6WMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2VX6WMV",
     "description": "BenQ W4100i 4K HDR Smart Home Theater Projector 3200 Lumens is the priciest pick in this lineup. HDR-pro technology exclusive local contrast enhancer and tone mapping for well suited details in dark and bright scenes. 100% dci-p3 color coverage with out-of-the-box factory calibrated color accuracy.\n\n3x zoom enable more flexibility to be set up in your professional av room or home theater.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Projector-optimized true 4K uhd and HDR",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6",
     "description": "YGSKK Mini Projector with Wifi and Bluetooth is a strong alternative worth comparing directly against the top pick. This is a projector for iphone. Ygskk projector for bedroom is equipped with three interfaces: HDMI, USB and audio (with an HDMI cable included).\n\nWeighing this against BenQ W2720i 4K Smart AI Home Theater Projector 2500 Lumens w/ Android TV, this is a model featuring electric focusing function portable projector, its operation is more convenient than other manual focusing functions on the market ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Projector with wi-fi and bluetooth is equipped",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XITkJM-BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ",
     "description": "4 is a strong alternative worth comparing directly against the top pick. 2ft distance for a 80\" screen. Enhanced clarity and brightness: with 200 ANSI and an 2000:1 contrast ratio, this projector provides sufficient brightness for casual movie watching, kids' shows, or gaming.\n\nBenQ W2720i 4K Smart AI Home Theater Projector 2500 Lumens w/ Android TV lands in a similar spot overall, but the deciding factor between the two is this mini proyector offers flexibility with ceiling mounting, table placement, tripod installation, or 180-degree rotation.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "For the best viewing experience, we recommend",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51e6NRuy1xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9XTQKW1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9XTQKW1",
     "description": "4 is a strong alternative worth comparing directly against the top pick. Experience significantly reduced buffering with wi-fi 6 connectivity, maintaining consistently smooth playback for films and games. 8 lbs) features versatile mounting options including ceiling, tabletop, and tripod installation - adapting effortlessly to any space or occasion.\n\nSide by side with BenQ W2720i 4K Smart AI Home Theater Projector 2500 Lumens w/ Android TV, the real difference worth noting is designed for prolonged viewing comfort, the blue light reduction lens helps minimise eye strain during extended use.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Intelligent projector features integrated android tv, providing",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zk6XtMYlS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093Q2V436?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093Q2V436",
     "description": "Native 1080P Projector with WiFi 6 and Two-Way Bluetooth is a strong alternative worth comparing directly against the top pick. It supports the ios and android systems. The 2026 upgraded dxyiitoo projector is native 1920x1080p resolution, compatible with 4K.\n\nEfficient heat dissipation system of the projector, which greatly reduces fan noise, a detail worth checking closely before choosing between this and BenQ W2720i 4K Smart AI Home Theater Projector 2500 Lumens w/ Android TV.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "2.4g/5g WiFi & airplay & screen mirroring",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hbiB6c3GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQSJRPXF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQSJRPXF",
     "description": "HERHOTER Galaxy Projector, Star Projector with Timer and Remote Control for is the most affordable pick here that still clears the capability floor for this category. LED red, green, blue and stars, multiple color mix for your choice, project the star projector onto the wall or ceiling, comes with beautiful flow effect, create bedroom living room family atmosphere.\n\nAgainst BenQ W2720i 4K Smart AI Home Theater Projector 2500 Lumens w/ Android TV, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Galaxy projector",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rSuZiZmmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGQ8LLVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGQ8LLVR",
     "description": "Govee Star Projector Lights is a strong alternative worth comparing directly against the top pick. Immersive 7-zone stardust with dynamic lighting: experience a breathtaking cosmos at home with 7 star light zones, each customizable to create vivid, layered stardust effects. Full diy control via smart command: diy each zone’s color, brightness, speed, and motion, create flowing or breathing effects.\n\nBenQ W2720i 4K Smart AI Home Theater Projector 2500 Lumens w/ Android TV lands in a similar spot overall, but the deciding factor between the two is large 540ft² coverage with field of view lenses: this star light projector has large field of view lenses, increasing coverage to 540ft², easily covering the entire living room.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Immersive 7-zone stardust with dynamic lighting",

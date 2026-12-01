@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "14963",
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "The interior is specifically sized for hanging file folders, a genuine organizational advantage over a flat compartment where documents can slide and bend. UL Classified to withstand high temperatures for up to 30 minutes and separately ETL Verified for water exposure, both hazards independently documented.\n\nA durable key lock (2 keys included) prevents unauthorized access, and the compact footprint fits a closet or under a desk while remaining portable enough to grab during an evacuation.",
     "specs": [
       "Hanging file folder capacity",
@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "22264",
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "UL classified for fire endurance at 1/2 hour at 1550°F specifically for documents, with a separate ETL verification for digital media like CDs, DVDs, and memory sticks, two distinct certifications for the two content types a document safe typically holds. A lifetime after-fire replacement guarantee backs the claim directly.\n\nA privacy key lock (2 keys included) specifically prevents the lid from opening during a fire event, and built-in carrying grips make it portable during an evacuation.\n\nThat said, no confirmed hanging-folder organization like the top pick.",
     "specs": [
       "UL classified: 1/2 hr at 1550°F (documents)",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "312",
     "imageUrl": "https://m.media-amazon.com/images/I/51xzFNOAeLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK",
     "description": "This is a soft fireproof organizer rather than a steel safe, made of thickened silicone-coated fireproof cotton with 8 layers and an aluminum foil lining, claimed to withstand up to 5200°F. The large-capacity interior includes 8 passport mesh bags, 16 card slots, 4 USB drive pockets, and 7 folder layers, deep organization a steel box doesn't offer.\n\nA combination lock secures the bag closed, and waterproof zippers are rated to withstand a high-speed fire hose spray. Lighter and easier to carry than a steel safe, though it's a soft bag rather than a rigid box, worth weighing against your specific durability needs.",
     "specs": [
       "Soft fireproof organizer, claimed 5200°F resistance",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2807",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZBhxLuCQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34",
     "description": "UL Classified to endure 1/2 hour at 1550°F for documents and separately ETL Verified for CDs, DVDs, and USBs, with a flat key lock design preventing the lid from opening during a fire. Bolt-down hardware ships included, letting you anchor important documents at home rather than leaving the safe portable only.\n\nA built-in carrying handle explicitly supports travel or moving documents between home and another location, useful if you need to grab critical paperwork during a trip.\n\nCarrying handle supports genuine travel document portability.",
     "specs": [
       "UL Classified: 1/2 hr at 1550°F",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3891",
     "imageUrl": "https://m.media-amazon.com/images/I/31NRp-xRm+S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U",
     "description": "This is directly stated as not a fireproof safe, a basic security safe with digital combination access, two live-locking bolts, and bolt-down hardware, worth weighing honestly against the fire-rated picks above if fire protection is your actual priority. It's rated for laptops, cash, and small valuables alongside documents, and California DOJ certified as a gun safe.\n\n9\" interior), this is the widest, most laptop-friendly interior in this comparison, useful if your document storage overlaps with securing a device too.\n\nThe standout detail is that CA DOJ gun safe certification, a distinct security credential. Balancing that out, explicitly not a fireproof or waterproof safe, security-only design.",
     "specs": [
       "16.9×14.6×7.1 in exterior, 0.78 cu ft, NOT fireproof",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "A removable shelf lets you separate documents from cash or jewelry onto different layers rather than mixing everything together, at the largest capacity among the non-fireproof security boxes here. No fire rating is documented for this listing, so weigh it as a security-focused document box rather than a disaster-protection one.\n\nThree access methods, personal code, emergency key, or Type-C emergency power, mean multiple recovery paths if you need a document urgently and face a dead battery.\n\nRemovable shelf helps separate documents from other valuables.",
     "specs": [
       "0.6 cu ft, removable shelf for organizing",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "A magnetic auto-locking door and reinforced solid steel construction with dual door locking bolts provide basic security for documents, though this listing doesn't document fire protection either. 12\" fit standard documents without hanging-folder organization.\n\nTwo emergency keys back up the keypad if you forget your code, and pre-drilled mounting holes with included bolts let you anchor it, at the lowest price in this comparison for a mountable steel option.\n\nLowest price among the mountable steel options here. Both are worth keeping in mind before deciding.",
     "specs": [
       "0.2 cu ft, mountable, no documented fire resistance",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "A USB-C interface supporting an external power bank means you're not locked out of an urgently needed document, like a passport before a flight, over a dead battery. 71-inch steel reinforcement bolts and hidden hinges back the mounting, though this listing doesn't document fire protection.\n\n61 inches of usable interior.",
     "specs": [
       "0.23 cu ft, mountable, no documented fire resistance",

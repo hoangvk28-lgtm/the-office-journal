@@ -113,7 +113,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "1,524",
     "imageUrl": "https://m.media-amazon.com/images/I/41aTFk156tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8",
     "description": "A genuine freestanding glass board with the highest rating and largest review base among the compact options in this comparison.",
     "specs": [
       "Glass surface, self-supporting stand"
@@ -136,7 +136,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "2,500",
     "imageUrl": "https://m.media-amazon.com/images/I/41+-w5AGGrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN",
     "description": "The largest review base in this entire comparison, a similarly compact glass freestanding board at a slightly lower price.",
     "specs": [
       "Glass surface, self-supporting stand"
@@ -158,7 +158,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "2,486",
     "imageUrl": "https://m.media-amazon.com/images/I/41caJzrXfNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RT4LWYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RT4LWYY",
     "description": "The largest freestanding board here at 16x12 inches, double-sided, magnetic, with a nearly identical rating to the top glass picks.",
     "specs": [
       "16 x 12 in, freestanding, double-sided, magnetic"
@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,356",
     "imageUrl": "https://m.media-amazon.com/images/I/41FLEFa9xDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS",
     "description": "The same large 16x12 footprint as the Tankee pick above at a lower price, with its own stand for genuine freestanding use.",
     "specs": [
       "16 x 12 in, freestanding, double-sided, magnetic"
@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,191",
     "imageUrl": "https://m.media-amazon.com/images/I/4180Al3c9zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MZ5ZD4N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MZ5ZD4N",
     "description": "A genuine freestanding stand at the smallest footprint in this comparison, with a high rating and strong review base.",
     "specs": [
       "8 x 6 in, freestanding stand"

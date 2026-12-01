@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51e90oikXPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQHNGS35?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQHNGS35",
     "description": "Fannova Large Printer Stand with PC Tower Shelf for Home Office Storage is the top pick in this comparison. Enlarged tabletop 22\"w x 18\"d offers ample space for holding large and heavy printer, scanner and other bulky machinery. Each shelf of this printer stand is supported by the robust steel tube underneath rather than simply screwed into the side frame, contributing to a solid construction and exceptional load capacity.\n\nAgainst HOOBRO Computer Tower Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Large size with tons of storage space",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pG0oQ0l+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9YGFX9X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9YGFX9X",
     "description": "HOOBRO Computer Tower Stand is a strong alternative worth comparing directly against the top pick. The PC stand is constructed with high-quality particleboard and a metal frame for strength and longevity. The tower stand cart boasts a multi-function power strip with 2 ac outlets, 1 USB port and 1 type-c port for easy charging of your tower, printer, and more.\n\n7\"h, the PC tower stand matches the height of most office desks.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Sturdy build and easy assembly",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uhJih-ycL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7GH451H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7GH451H",
     "description": "VEDECASA Corner Printer Stand Table with Power Outlet Charging Plugs USB Port is a strong alternative worth comparing directly against the top pick. This printer stand features a unique polygonal design that allows it to fit seamlessly into any corner of your room. This corner printer stand comes with a built-in power outlet and two USB ports, which provide easy access to charging your printer, laptop, computer, or smartphone without the need for additional outlets.\n\nSet next to Fannova Large Printer Stand with PC Tower Shelf for Home Office Storage, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Maximizing space with unique design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R2fUTfTqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9VHJCP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9VHJCP",
     "description": "ZUAVIALA Computer Tower Stand is a strong alternative worth comparing directly against the top pick. Our PC stand are made of strong, sturdy frames and solid metal construction.\n\nSet next to Fannova Large Printer Stand with PC Tower Shelf for Home Office Storage, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Sturdy and compact computer tower stand",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rQI+gi3lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D69W6H91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D69W6H91",
     "description": "JANE EYRE Computer Tower Stand is a strong alternative worth comparing directly against the top pick. Discover the well suited fit for your office with our 2-tier computer cpu stand for a business environment which offers ten distinct height adjustments. 5 wide, offering more space.\n\nSet next to Fannova Large Printer Stand with PC Tower Shelf for Home Office Storage, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "PC tower stands with charge station",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413pQoF8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL",
     "description": "ZUAVIALA Computer Tower Stand with Power Outlet is a strong alternative worth comparing directly against the top pick. Our PC stand with power outlet are made of strong, sturdy frames and solid metal construction. This PC cart comes with all the necessary accessories and installation instructions.\n\nAgainst Fannova Large Printer Stand with PC Tower Shelf for Home Office Storage, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Sturdy and compact computer tower cart",

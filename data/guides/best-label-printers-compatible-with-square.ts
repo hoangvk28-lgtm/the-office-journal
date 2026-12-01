@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516JTpeV2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7",
     "description": "Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business is our overall pick in this lineup. The nulltonex shipping label printer uses direct thermal technology, eliminating the need for ink or toner and reducing maintenance and replacement costs. Connect seamlessly to your phone, laptop or PC via bluetooth or USB.\n\nSet next to Ponek Label Maker Machine with Tape, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High‐quality, energy‐efficient thermal printing",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oeFB713JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHP8LQH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHP8LQH7",
     "description": "Ponek Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. 78\" to 2\", it‘s suitable for small business such as creating address labels, barcodes, logos, and qr codes. The m100 bluetooth thermal label maker is compatible with android, ios, and PC.\n\nSet next to Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For small business, home and office",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412GOWawq7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2",
     "description": "KNAON Shipping Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Knaon y41bt bluetooth shipping label printer enables wireless printing. This printer ensures seamless USB connectivity with macos, windows (7 and above), chromeos, and linux.\n\nAgainst Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Bluetooth wireless connection",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WDK-5RCqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HP4WC4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HP4WC4M",
     "description": "Premium Label Supply White Sticker Square Labels, 2\" x 2\", Laser/Inkjet is a low-cost pick that doesn't skip the essentials. This set of 500 (2” x 2”) labels is great for labeling a wide variety of different products. Our labels are made with a strong general-purpose permanent adhesive that aggressively holds to many different packages and surfaces.\n\nAgainst Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Multipurpose labels",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nThermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419CWIk4HpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9V8R5X9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9V8R5X9",
     "description": "Omezizy Bluetooth Shipping Label Printer with Built-in Label Bin is a strong alternative worth comparing directly against the top pick. The d450bt bluetooth shipping label printer boasts reliable bluetooth, pairing instantly with android/ios, windows/macos/linux, and chromeos. 6 inch widths, well suited to shipping, mailing, barcode labels and more.\n\nSet next to Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "compact thermal printer",

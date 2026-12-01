@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X+-c9NwML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8",
     "description": "MaxGear Business Card Holder is the top pick in this comparison. 25 Business cards (depending on card thickness) or a small number of standard-sized cards. Crafted with a high-quality PU leather exterior and a durable stainless steel interior, offering a professional appearance with enhanced protection and long-lasting use.\n\nSet next to Crtiin 3 Pcs Outdoor Business Card Holder Waterproof Acrylic Wall Mount, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Slim & compact design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G7il6QKPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBMR3BNY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBMR3BNY",
     "description": "Crtiin 3 Pcs Outdoor Business Card Holder Waterproof Acrylic Wall Mount is the priciest pick in this lineup. ; it is convenient and can keep your business cards neatly organized.\n\nMaxGear Business Card Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Outdoor business card set",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ffnrnxkKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Y1SPGVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Y1SPGVC",
     "description": "HSYMQ Acrylic Business Card Holder for Desk is the best-value option in this roundup, priced lowest without a real capability gap. Each business card holder can fit 40-50 cards, clear business card holder is ideal for creating an organized and professional desktop or countertop. For desk has extensive use.\n\nMaxGear Business Card Holder covers similar ground, though light weight, simple and elegant design is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Each business card holder can fit 40-50 cards",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416q9ecMBHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPG46D3N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPG46D3N",
     "description": "HUAHAITGCH Business Card Holder PU Leather& Metal Business Card Case, Black1 is a strong alternative worth comparing directly against the top pick. This business card holder for purse is crafted from premium leather and polished high quality stainless steel accents. Portable business card holder case slim compact design easily fits in your pocket, purse or briefcase without extra bulk.\n\nAgainst MaxGear Business Card Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Business card holder for purse is crafted from premium",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41z-qFNQgjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRY1DM2S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRY1DM2S",
     "description": "GOWALL Black Carbon Business Card Holder with Magnetic Closure is a strong alternative worth comparing directly against the top pick. Combining premium black carbon PU finish and stainless steel that make a lasting impression.\n\nHeld up against MaxGear Business Card Holder, both cover the basics equally well, what actually separates them is hold about 15-25 business cards (depends on the thickness of the card).\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Professional look & unique style",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515YXZp1t0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PPGK6ZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PPGK6ZH",
     "description": "Padike Professional Business Card Holder PU Leather Business Card Case Name is a strong alternative worth comparing directly against the top pick. Business card holder is made of high quality PU leather and stainless steel. Lightweight, high quality, elegant design.\n\nProfessional-looking name card holder, a detail worth checking closely before choosing between this and MaxGear Business Card Holder.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Business card holder is made of high quality PU leather and stainless steel",

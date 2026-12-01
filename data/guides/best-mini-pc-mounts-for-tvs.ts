@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31L4FiZcVdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZBPR859?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZBPR859",
     "description": "Explicitly designed for behind-display mounting, supports up to 12 lbs, and lists wide device compatibility including HP, Dell, KAMRUI, Mac Mini, and GMKtec devices, verify weight and VESA compatibility with your specific TV mount.\n\nExplicitly designed for behind-display mounting. On price, it comes in below HumanCentric Thin Client Mount Bracket Mini PC VESA Monitor Arm, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Fits 0.63-2.8 in device width",
@@ -215,7 +215,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "702",
     "imageUrl": "https://m.media-amazon.com/images/I/41nWvL8pqlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG",
     "description": "On the other side, Higher price than the budget options.",
     "specs": [
       "Fits 0.65-2.55 in device depth",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "190",
     "imageUrl": "https://m.media-amazon.com/images/I/31l-EL12D-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM",
     "description": "Explicitly supports both wall mounting and behind-monitor VESA mounting, the highest rating in this comparison, useful for buyers who want to mount directly to the wall near a TV rather than sharing VESA holes.",
     "specs": [
       "Wall mount or VESA behind-monitor mount"
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ohj6NQqpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076N6B6GQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076N6B6GQ",
     "description": "From StarTech, an established computer-hardware brand, with multiple mounting options including behind-display, at the highest price in this comparison.\n\nThe real tradeoff against that pick: Highest price in this comparison.\n\nOn the other side, No review history available yet.",
     "specs": [
       "Fits 0.7-2.8 in device depth",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31NPNbWgygL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F66MHHWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F66MHHWH",
     "description": "A compact VESA bracket supporting both wall and desk-hanging configurations, useful for tight spaces behind a wall-mounted TV where a bulkier bracket won't fit.\n\nOn the other side, Highest price of the compact options, with no review history yet.",
     "specs": [
       "Compact VESA bracket",

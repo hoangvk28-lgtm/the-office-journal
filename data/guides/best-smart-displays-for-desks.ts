@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31qOIWagKNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09B2SBHQK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09B2SBHQK",
     "description": "5 inches this is the smallest and most desk-appropriate Echo Show in this guide, small enough to sit beside a keyboard without blocking a monitor. It carries a basic camera suitable for casual video calls, plus improved bass and clearer sound over earlier Show 5 generations.\n\nIts small screen limits how much information fits at a glance compared to the 10 or 15 inch models, so treat it as a bedside or compact desk clock-and-notifications display rather than a full home organization hub. The low price makes it an easy add-on even for a secondary desk.",
     "specs": [
       "Approximately 5.5 inch display",
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31xy1VOYHUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLBMVWK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLBMVWK2",
     "description": "The Nest Hub is a genuine 7 inch display and, unlike every Echo Show in this guide, it has no built-in camera at all, an important distinction for anyone specifically avoiding a camera on their desk. It runs Google Assistant instead of Alexa, a real difference if your calendar and reminders already live in a Google account.\n\nThe compact size and lack of camera make it well suited to a desk or nightstand where a lens pointed at you is unwelcome, though it also means it cannot do Alexa-style video calling that the Echo Show models support. It also ships in a lighter Chalk color option for buyers who prefer that finish.\n\nCompact 7 inch size fits small spaces easily.",
     "specs": [
       "7 inch display",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31gjXvcGopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VHZ41L8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VHZ41L8",
     "description": "1 inch HD screen with a motorized base that physically rotates to follow you around a room, a distinctive feature none of the other displays in this guide offer. Premium front-firing speakers make it a strong pick for background music or video calls at a desk, not just glanceable information.\n\nThe motion tracking uses a camera, so buyers with privacy concerns should check the physical camera shutter and motion settings in the Alexa app before relying on it near a desk. It is also the largest 10 inch class display here, taking noticeably more desk space than the Echo Show 5 or Nest Hub.\n\nThe standout detail is that premium sound quality for a smart display. Balancing that out, larger desk footprint than compact models.",
     "specs": [
       "10.1 inch HD display",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31kYmnfM4wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5DPSW5Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5DPSW5Y",
     "description": "3x zoom, a real jump from the 5 megapixel camera on the original model, and it is marketed as a kitchen and home organization hub rather than a desk display. Built-in Fire TV support means it can double as a small streaming screen without extra hardware.\n\n6 inches it is too large for most compact desks, better suited to a kitchen counter or shared wall in a home office. Alexa+ support brings more capable conversational features, but confirm current Alexa+ availability and any subscription terms on the listing before assuming it is included free.\n\nBuilt-in Fire TV, no extra streaming device needed.",
     "specs": [
       "15.6 inch Full HD display",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jNqlfecJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F1VTBX2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F1VTBX2",
     "description": "6 inch Echo Show 15 with a tilt stand, which matters because the Show 15 was originally designed as a wall-mounted display and needs the stand to sit upright on a desk or counter at a usable angle. It carries a 5 megapixel camera for video calls and the same widget-based home screen as other Echo Show 15 units.\n\nThis is a large display, closer to a small TV than a compact smart display, so it fits a shared kitchen counter or home office wall far better than a small desk. Buyers wanting a desk-sized display should look at the Echo Show 10 or Echo Show 5 instead.\n\nLarge screen suits shared kitchen or family room placement. Both are worth keeping in mind before deciding.",
     "specs": [
       "15.6 inch display",

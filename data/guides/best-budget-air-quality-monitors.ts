@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AsPatGCtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BD1SK5V6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BD1SK5V6",
     "description": "Digital Air Quality Monitor Indoor is our overall pick in this lineup. Our co2 monitor detects co2 levels in your house to improve ventilation; highly recommended for patients with lungs or breathing issues. Made up of high-quality semiconductors and high-performance chips, it displays accurate data in real-time with quick reaction speed.\n\n5 PM10 Particle Counter is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Healthy air, healthy",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31A08dfjnBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DNJ8L55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DNJ8L55",
     "description": "5 PM10 Particle Counter is the premium option here, positioned above the rest on price. 5, pm10, hcho, vocs, humidity, temperature, and aqi in one device. 5 and hcho fluctuations to identify pollution sources like cooking, incense, or renovation fumes.\n\nHeld up against Digital Air Quality Monitor Indoor, both cover the basics equally well, what actually separates them is log all 7 parameters continuously via USB and export to excel spreadsheets.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Track pm2.5, pm10, hcho, vocs, humidity, temperature, and aqi in one device",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5z53eYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF",
     "description": "Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. This co2 detector features a high-definition color screen that displays data in real time, ensuring clear readings. This compact and portable indoor air quality monitor can measure air quality in bedrooms, living rooms, kitchens, offices, cars, schools, hotels, basements, restaurants, campsites, and other environments.\n\nDigital Air Quality Monitor Indoor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Professional 10-in-1 air quality monitor",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G5Mnb5S1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLCL9HH4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLCL9HH4",
     "description": "5 Air Quality Monitor & Indoor Thermometer is a strong alternative worth comparing directly against the top pick. 5 and aqi, while also serving as a precise indoor thermometer and thermo-hygrometer for temperature and humidity.\n\nDigital Air Quality Monitor Indoor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Improve your comfort & health",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uii92QZRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4Y3X182?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4Y3X182",
     "description": "16-in-1 Indoor Air Quality Monitor is a strong alternative worth comparing directly against the top pick. 5, pm10, co2, tvoc, hcho, temperature and humidity, covering 7 core ambient indicators. One button controls power on/off and °c/°f unit switching; double tap to turn off the built-in audio prompt.\n\nDigital Air Quality Monitor Indoor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "16-In-1 comprehensive air quality tracking",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411DAiclkrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HF3477J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HF3477J8",
     "description": "ZEMEOLLO Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. 5 and pm10 with an error margin of less than ±5%. The monitor is equipped with a high-definition color display screen, which presents real-time detection data in a clear and intuitive layout.\n\nSet next to Digital Air Quality Monitor Indoor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Portable intelligent air quality tester delivers ultra-precise multi-gas detection, accurately monitoring co2",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qfZxwlglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3",
     "description": "Amazon Smart Air Quality Monitor is a strong alternative worth comparing directly against the top pick. An alexa air quality monitor that makes it easy to understand what’s in your indoor air. 5), volatile organic compounds (vocs), carbon monoxide (co), humidity, and temperature.\n\nDigital Air Quality Monitor Indoor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Alexa air quality monitor that makes it easy to understand what’s in your indoor air",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412vgFCg6CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DS5YPT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DS5YPT",
     "description": "Bonoch 16 in 1 Air Quality Monitor Indoor 7\" HD High-Precision CO2 Monitor is a strong alternative worth comparing directly against the top pick. Ensure healthier indoor air with bonoch’s airsentry 16-in-1 air quality monitor, your ultimate indoor air quality monitor for home.\n\n0/pm10, hcho, tvoc, and aqi, a detail worth checking closely before choosing between this and Digital Air Quality Monitor Indoor.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "16-In-1 air quality monitor indoor",

@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "15,803 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31VzBQ+jwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094QTGHNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094QTGHNZ",
     "description": "For buyers who specifically want continuous height adjustment Built with a metal platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nThe adjustable range makes eye-level fine-tuning realistic rather than locked to a few fixed steps. As with any shelf in this weight class, a single heavy item centered on the platform concentrates more stress than the rating reflects, so keep that margin in mind.\n\nMetal build appropriate for this use case.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "15,385 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kQEYuq+KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073VKC134?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073VKC134",
     "description": "For buyers who want a simple riser without paying for storage they won't use Built with a metal platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nThe vented platform helps with heat while keeping the riser-versus-shelf distinction honest. As with any shelf in this weight class, a single heavy item centered on the platform concentrates more stress than the rating reflects, so keep that margin in mind.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "2,320 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51VaGQY7KwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095RLRP2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095RLRP2L",
     "description": "For buyers who want adjustable height plus a small drawer, not a pure lift-only riser Built with a metal platform rated to 33 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nWorth knowing this is a hybrid before buying it expecting a bare riser. As with any shelf in this weight class, a single heavy item centered on the platform concentrates more stress than the rating reflects, so keep that margin in mind.\n\nMetal build appropriate for this use case.",
     "specs": [
       "33 lbs rated capacity (evenly distributed)",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "3,082 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51iOtKHzvCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB8F7GDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB8F7GDN",
     "description": "For buyers who actually want shelf-level storage under a 'riser' search term Built with a wood and metal platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nIt functions more like a shelf than a pure riser, useful to know before comparing it against bare lift platforms. As with any shelf in this weight class, a single heavy item centered on the platform concentrates more stress than the rating reflects, so keep that margin in mind.\n\nWood and metal build appropriate for this use case.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",

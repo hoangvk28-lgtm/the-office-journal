@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,491",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ut4+ko99L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C77YK94D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C77YK94D",
     "description": "The top pick from our under-desk cup holder research, this rotating cup holder combined with a genuine headphone hanger has the strongest review history of any hanging accessory across our entire research batch.\n\nIt leads this comparison mainly on rated capacity and build reinforcement for a loaded file collection, worth weighing directly against the 4 in 1 Metal Clip On Cup Holder Attachment.",
     "specs": [
       "Rotating cup holder",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "162",
     "imageUrl": "https://m.media-amazon.com/images/I/41z6n2eEheL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLLCWTR4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLLCWTR4",
     "description": "The largest disclosed cup capacity across our cup holder research, this metal clip combines a 40oz-rated cup holder with headphone and accessory hanging points on one desk-edge clamp.\n\nSet against the KDD 4, the tradeoff here comes down to mounting method and tier count versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Metal clip attachment",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "491",
     "imageUrl": "https://m.media-amazon.com/images/I/51NHUcgYmoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8MK52TC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8MK52TC",
     "description": "Relative to the 4 in 1 Metal Clip On Cup Holder Attachment, this pick leans toward a different priority, whether that's a lower price, a different attachment method, or a finish suited to a different space.",
     "specs": [
       "Wall-mounted, requires drilling",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "405",
     "imageUrl": "https://m.media-amazon.com/images/I/51Cr5PIjCqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DPWLUU8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DPWLUU8",
     "description": "For buyers who specifically want a no-drill hanging accessory, this hangs from a desk edge, an established Safco office furniture design at the highest price of any pick in this roundup.\n\nCompared with the Jakyitvi Adjustable 5 Tiers Wall File Organizer Metal Hanging Holder above, this pick trades some of that pick's capacity or adjustability for a different balance of price and mounting simplicity, worth weighing against your own wall or desk situation.",
     "specs": [
       "Desk-edge hanging, no drilling",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "896",
     "imageUrl": "https://m.media-amazon.com/images/I/51YpYvY4LwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ",
     "description": "Our top hanging drawer pick, this clamp-on unit adds two genuine slide-out compartments under the desk without drilling, carrying a strong review count from our under-desk organizer research.\n\nSet against the Safco Onyx Hanging Desktop Organizer with 3 Vertical Trays, the tradeoff here comes down to mounting method and tier count versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Clamp-on, no drilling",
@@ -332,7 +332,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "280",
     "imageUrl": "https://m.media-amazon.com/images/I/51XpqFad+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXCS7YBL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXCS7YBL",
     "description": "The highest tier count across our vertical organizer research, this mesh design maximizes document category separation, though it requires wall drilling and ideally a stud mount given its height.\n\nRelative to the Homeify Under Desk Drawer Organizer Clamp, this pick leans toward a different priority, whether that's a lower price, a different attachment method, or a finish suited to a different space.",
     "specs": [
       "Wall-mounted mesh design",
@@ -362,7 +362,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "366",
     "imageUrl": "https://m.media-amazon.com/images/I/51jmG3xLXjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX",
     "description": "The most affordable well-reviewed wall-mounted pick across our research, combining 5-tier file storage with 5 hooks for keys or small items, at the lowest price of any 5-tier design we found.\n\nCompared with the Simple Trending Wall File Organizer above, this pick trades some of that pick's capacity or adjustability for a different balance of price and mounting simplicity, worth weighing against your own wall or desk situation.",
     "specs": [
       "Wall-mounted, 5 tiers plus 5 hooks",
@@ -392,7 +392,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "75",
     "imageUrl": "https://m.media-amazon.com/images/I/61-H71DCbEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJDS9JZ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJDS9JZ8",
     "description": "A compact, no-drill clamp-on mesh drawer that rounds out this hub with a small-footprint storage option, well-suited to buyers who want just one added compartment rather than a larger combined system.\n\nSet against the JMHUD 5, the tradeoff here comes down to mounting method and tier count versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Clamp-on, no drilling",

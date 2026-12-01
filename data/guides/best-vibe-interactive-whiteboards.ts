@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XljAUHgNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH15YS6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH15YS6Y",
     "description": "The Vibe S1 75-inch runs VibeOS on Chromium OS with an Arm RK3588 chip, 8GB RAM, and 128GB storage, delivering 20-point infrared touch at under 10ms response time, fast for a board this size.\n\n250+ apps are accessible through the Vibe App Store spanning Google Workspace to Microsoft 365, and enterprise-level Chromium OS security pairs with fleet management letting IT admins securely manage users and devices across a deployment.",
     "specs": [
       "75in 4K, VibeOS on Chromium OS",
@@ -156,7 +156,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KKp-Jd+LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJM28JLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJM28JLM",
     "description": "The 55-inch Vibe S1 targets huddle rooms and smaller teams specifically, with 10-point infrared touch at under 8ms response time, even faster than its 75-inch sibling, and the same VibeOS on Chromium OS foundation.\n\nThe same 250+ app ecosystem, Arm RK3588 chip with 8GB RAM and 128GB storage, and enterprise-grade fleet management carry over, positioned explicitly for smaller-team collaboration rather than large classroom deployment.",
     "specs": [
       "55in 4K, VibeOS on Chromium OS",

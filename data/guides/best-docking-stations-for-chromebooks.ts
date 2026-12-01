@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41ROxKA58EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BSG1V54Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BSG1V54Y",
     "description": "The Plugable 12-in-1 is the safest starting point if two external monitors on a Chromebook is the goal: it is the only dock here that Plugable lists as Chromebook certified, and its dual 4K output uses DisplayLink rather than depending on the laptop's native display support alone.\n\nThat matters on Chromebooks limited to one external display over USB-C, where DisplayLink is the practical route to a second screen. The cost is a setup step: you need the DisplayLink extension for ChromeOS installed. The 12-port layout and built-in Ethernet suit a shared or classroom desk.\n\nIts 60W charging is the lowest rating here; check it against your Chromebook's charger.",
     "specs": [
       "Displays: dual 4K via DisplayLink",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31VkRux4RUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW",
     "description": "The Plugable Triple Display dock suits a Chromebook desk that wants three screens for documents and dashboards rather than three 4K panels: its HDMI outputs are listed as one 4K at 30Hz and two 1080p at 60Hz.\n\nIt adds six USB 5Gbps ports and 100W power delivery, and Plugable lists Windows, macOS and ChromeOS compatibility. The previous version of this guide positioned it as a Thunderbolt dock, but the listing describes a USB-C dock, and it does not state how it reaches three outputs on ChromeOS, so check Plugable's notes for your model.\n\nThe 4K output runs at 30Hz, which can feel sluggish for scrolling and mouse movement.",
     "specs": [
       "Displays: 3x HDMI (1x 4K 30Hz, 2x 1080p 60Hz)",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41X9Es+HsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKJNZRW3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKJNZRW3",
     "description": "The Plugable UD-MSTH2 is the choice if you want two 4K 60Hz monitors without installing an extension, and your Chromebook's documentation confirms it supports two external displays natively.\n\nPlugable lists it as driverless on Windows and ChromeOS, with dual HDMI 4K 60Hz, 65W charging, Gigabit Ethernet and three USB-A 5Gbps ports plus USB-C. Because it relies on the laptop's own display output rather than DisplayLink, it cannot add a second screen to a Chromebook limited to one.\n\nThat is the key difference from the certified 12-in-1: less setup, but less help when the laptop is the bottleneck.",
     "specs": [
       "Displays: 2x HDMI, 4K 60Hz",
@@ -130,7 +130,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime makes sense when the same dock serves a Chromebook and a more power-hungry Windows or Mac laptop: its 160W maximum output is far beyond what a Chromebook needs, but it leaves room for the other machine and connected devices.\n\nIt lists 14 ports, dual 4K display support and 10Gbps data, and its built-in status screen shows connection details, which may help when working out whether a display problem is the dock or the laptop.\n\nFor a Chromebook-only desk it is the most expensive dock here, and most of its power headroom would go unused.",
     "specs": [
       "Ports: 14",
@@ -162,7 +162,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4",
     "description": "The Anker 8-in-1 is the sensible buy for a Chromebook that already drives one external monitor well and mainly needs ports: two HDMI outputs, Gigabit Ethernet, USB-A and an SD card reader in a compact hub.\n\nIt lists 85W passthrough charging, though you supply the USB-C charger yourself. There is no DisplayLink chip, so the second HDMI port only adds a monitor if your Chromebook supports two external displays natively.\n\nThe unbranded 14-in-1 costs a little less at the time of writing and has more ports, but Anker is the more established brand.",
     "specs": [
       "Type: 8-in-1 USB-C hub",
@@ -194,7 +194,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/5190VfU0ZEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2BW24HM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2BW24HM",
     "description": "The unbranded 14-in-1 is the lowest-priced dock here at the time of writing and has the most ports for the money: dual HDMI and DisplayPort, four USB-A, two USB-C, Ethernet, SD/TF slots and audio.\n\nIt lists 100W passthrough charging. Like the Anker hub, it has no DisplayLink chip, so its video outputs only work up to what your Chromebook supports natively.\n\nThe trade-off is brand: it is a generic unit with less documentation than Anker or Plugable, so ChromeOS-specific support information is thin.",
     "specs": [
       "Type: 14-in-1 USB-C hub",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41iZIRUZlQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKP61LKH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKP61LKH",
     "description": "The Selore dock is worth considering when a Chromebook shares the desk with a laptop that can use its triple-display output: it lists three HDMI and two DisplayPort ports, 100W PD, Gigabit Ethernet and 10Gbps USB-A and USB-C.\n\nOn a Chromebook, the number of screens you get depends on what the laptop supports natively, so on many models some of those outputs will go unused; the listing does not say it uses DisplayLink. The previous version of this guide tied its triple-display use to Thunderbolt Chromebooks, but the listing describes a USB-C dock, so check the maker's compatibility notes.\n\nIts built-in display shows weather and connection status, and it adds an SD/microSD reader.",
     "specs": [
       "Displays: 3x HDMI + 2x DP (triple 4K listed)",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41VyJOXfkbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YRP5FS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YRP5FS",
     "description": "The MOKiN is here as a close alternative to the Selore rather than a distinct pick: it lists the same three HDMI and two DisplayPort outputs, 100W PD, Gigabit Ethernet, 10Gbps USB-A and USB-C, an SD/TF reader and a built-in status display.\n\nIt costs slightly more at the time of writing, and MOKiN lists Mac, Dell and HP compatibility. The same caution applies on a Chromebook: the number of monitors you get depends on the laptop, not the port count.\n\nBuy it if the Selore is unavailable or you prefer its listed compatibility notes.",
     "specs": [
       "Displays: 3x HDMI + 2x DP",

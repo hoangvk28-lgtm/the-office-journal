@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aHn+TfzkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002L80P2M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002L80P2M",
     "description": "LEM Products Freezer Tape is our overall pick in this lineup. Our high-quality freezer tape has an acrylic adhesive that helps it hold tight in freezer temperatures. Each roll of tape is approximately 60 yards long and is 3/4\" wide.\n\nAgainst IHOMECOOKER Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "High-quality tape",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qCGIi01XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z7CBR2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z7CBR2X",
     "description": "IHOMECOOKER Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) is a low-cost pick that doesn't skip the essentials. It can be used to cut most tape andheat resistant tape. The tape can be cut quickly and cleanly.\n\nLEM Products Freezer Tape is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Desktop tape dispenser size",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41inREbpSsS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09231398J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09231398J",
     "description": "Lichamp Desk Tape Dispenser 3in Core for Masking/Painters Tapes is a strong alternative worth comparing directly against the top pick. Lichamp tape dispenser is a handy item that can be placed anywhere. This wonderful item allows you to multi-task while dispensing the required amount of tape.\n\nLEM Products Freezer Tape is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Multi-purpose uses",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MIIlI1BfS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096QR7192?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096QR7192",
     "description": "Kitchen Stickin’® Tape Dispenser is the premium option here, positioned above the rest on price. Mounts damage-free on refrigerators, walls--even out of sight in cabinets and pantries. Keeps tape and a marking pen always handy, yet up and out of the way.\n\nLEM Products Freezer Tape lands in a similar spot overall, but the deciding factor between the two is label containers, seal bags and boxes, and more.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Mounts damage-free on refrigerators",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31faRNaf6jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01IPXZ5OE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01IPXZ5OE",
     "description": "LEM Products Freezer Tape Dispenser with Tape is a strong alternative worth comparing directly against the top pick. Our freezer tape dispenser will hold and dispense your freezer tape so you don't need to fumble around with a loose roll, making your meat packing process more seamless. To give you the very best user experience possible, this heavy-duty tape dispenser has a weighted, rubber bottom that won't slide or move around when using it.\n\nAgainst LEM Products Freezer Tape, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Improve your process",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31x-TBjXtgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08N6VP51J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08N6VP51J",
     "description": "Lichamp Desktop Tape Dispenser Holder with Large 3 inch Core for Masking is a strong alternative worth comparing directly against the top pick. Lichamp tape dispenser is a handy item that can be placed anywhere. This wonderful item allows you to multi-task while dispensing the required amount of tape.\n\nSet next to LEM Products Freezer Tape, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Multi-purpose uses",

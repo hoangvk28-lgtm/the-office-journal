@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EjVOSYMLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A128S24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A128S24",
     "description": "1p/DSCP QoS and IGMP Snooping baked in even though the switch itself is otherwise unmanaged, useful for prioritizing video or voice traffic without a management interface.\n\nIt ships with a 3-year warranty and free technical support, and its metal casing supports both desktop and wall-mount placement. 3X flow control keeps data transfer reliable even on a saturated small network.",
     "specs": [
       "5 Gigabit ports, QoS + IGMP snooping",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3170T4eTHNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMXXPTVH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMXXPTVH",
     "description": "5G switch mirrors the TL-SG108S-M2's Cat5e-compatible multi-gig upgrade path in a smaller form factor, delivering 25Gbps of switching capacity across 5 ports.",
     "specs": [
       "5x 2.5G ports, 25Gbps capacity",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311mv6y46wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y",
     "description": "5G speeds so it drops right into a mixed-speed network without configuration.\n\n5G upgrade works over existing Cat5e cabling, no need to rewire to Cat6 first, which meaningfully lowers the real cost of a multi-gig upgrade for LAN parties, home offices, or small studios.",
     "specs": [
       "8x 2.5G ports, 40Gbps capacity",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m3lB8222L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN",
     "description": "The TL-SG116 brings TP-Link's Gigabit unmanaged line to 16 ports in the same sturdy fanless metal case, rated for a 0 to 40 degree Celsius operating range that's wider than most desktop switches bother to publish.\n\n1p/DSCP QoS and IGMP Snooping carry over from the smaller models, giving basic multicast and voice/video prioritization without a management interface. Backed by the same 3-year warranty as the rest of the TP-Link SG line.",
     "specs": [
       "16 Gigabit ports, QoS + IGMP snooping",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kx+YQoVLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F",
     "description": "TP-Link's TL-SG1005P delivers 4 PoE+ ports at up to 30W each with a 65W total budget alongside 1 non-PoE Gigabit port, plus Port-based QoS and IGMP Snooping for prioritizing camera or VoIP traffic.\n\nThe metal shielded-port case is built for the same desktop or wall-mount flexibility as TP-Link's non-PoE models, and it carries the identical 3-year warranty and free technical support.",
     "specs": [
       "4x PoE+ ports @65W total, 1 uplink",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41os9hHiVZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0779R9LJ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0779R9LJ3",
     "description": "7 inches to fit a 1U rackmount slot, while its all-metal casing improves heat dissipation and EMI protection over cheaper plastic-cased switches.\n\nIt remains a fully unmanaged, fanless design despite the port count, so it's whisper-quiet even in an enclosed rack. TP-Link backs it with the same 3-year warranty and free technical support as its smaller SG-series models.",
     "specs": [
       "24 Gigabit ports, 1U rackmount",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lHCOc4OrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7M592CC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7M592CC",
     "description": "The SG2452LP is a fully managed 48-port switch integrating with TP-Link's Omada SDN platform for centralized remote configuration, AI-assisted features, and Zero Touch Provisioning across a whole network, not just this one switch.\n\nIt stays fanless despite full management capability and carries a 5-year warranty, longer than TP-Link's usual 3-year term, alongside a formal signatory commitment to CISA's Secure-by-Design cybersecurity pledge.",
     "specs": [
       "48-port Omada SDN managed",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Y8GW4ubPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092CK2366?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092CK2366",
     "description": "The TL-SG3452P delivers 48 PoE+ ports with a substantial 384W total budget, 4 SFP slots, and full L2+ management including static routing, integrating with TP-Link's Omada SDN platform for centralized network control.\n\n1X RADIUS authentication, an enterprise-grade feature set backed by a 5-year warranty.",
     "specs": [
       "48x PoE+ @384W, L2+ managed",

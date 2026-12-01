@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,801 Amazon ratings",
     "reviews": "5,801 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41x468UYHLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CV6MGJH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CV6MGJH",
     "description": "Explicitly Zoom certified, meaning it's passed Zoom's own hardware testing program, not just general USB plug-and-play compatibility. 6 microphones improve voice isolation for Zoom calls with several people around a table.\n\n6 mics for strong voice isolation on Zoom calls.",
     "specs": [
       "6 microphones, Zoom certified",
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 68 Amazon ratings",
     "reviews": "68 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31oHJerSTwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWKTR73Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWKTR73Y",
     "description": "Certified for both Zoom and Google Meet specifically, useful if your team occasionally uses both platforms rather than exclusively Zoom. 4 noise-cancelling mics with wideband audio for clear call quality.",
     "specs": [
       "4 noise-cancelling mics, certified for Zoom and Google Meet",
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 5,905 Amazon ratings",
     "reviews": "5,905 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Hwa9J+9XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00AQUO5RI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00AQUO5RI",
     "description": "Portable wireless form factor suits moving between a desk and a meeting room.\n\nAn older but proven design, the large review count reflects years of real-world Zoom call usage.",
     "specs": [
       "Wireless Bluetooth, certified for Zoom and Google Meet",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 127 Amazon ratings",
     "reviews": "127 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31E89kCEPNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F28HTJP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F28HTJP3",
     "description": "The most affordable pick in this guide, works over standard USB/Bluetooth with Zoom without carrying explicit Zoom certification, general compatibility that's fine for most everyday calls but not the same tested guarantee as a certified device.\n\nAI noise cancellation and full-duplex audio help call clarity, even without formal Zoom certification.\n\nAI noise cancellation and full-duplex audio.",
     "specs": [
       "AI noise cancellation, full-duplex, general USB/Bluetooth compatibility",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 435 Amazon ratings",
     "reviews": "435 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Iv2SVmQfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WWYKP42?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WWYKP42",
     "description": "A simple USB plug-and-play design, works with Zoom over standard USB audio without any specific setup, a reasonable option if you just need reliable basic call audio rather than certified premium features.\n\nSolid rating base for the price, though it lacks the explicit platform certification of the top picks in this guide.",
     "specs": [
       "USB plug-and-play, 360° voice pickup",

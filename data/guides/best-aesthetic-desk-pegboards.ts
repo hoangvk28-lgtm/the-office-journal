@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 392 Amazon ratings",
     "reviews": "392 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41L0K5UFHAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ9HJGLB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ9HJGLB",
     "description": "Despite the clean, minimalist look, this maintains standard hole density rather than sacrificing hook count for visual novelty, a genuine functional-plus-aesthetic combination.\n\n10 included accessories confirm genuine hook capacity. That said, compact size limits total accessory-hanging capacity regardless of aesthetic.",
     "specs": [
       "Standard hole-spacing, clean white design",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 392 Amazon ratings",
     "reviews": "392 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MYGQyCPSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ9G6F49?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ9G6F49",
     "description": "The same proven standard hole-spacing and genuine functionality as the white variant, in a sleek black finish for a darker minimalist aesthetic.\n\nThis article's price comparison found a modest premium for black over white in this specific product line, weigh that small cost difference against your aesthetic preference.",
     "specs": [
       "Standard hole-spacing, sleek black design",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 580 Amazon ratings",
     "reviews": "580 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eUYOCvwYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFD7C4D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFD7C4D",
     "description": "5-inch alternatives due to the larger overall surface.\n\nA larger surface area at standard hole-spacing means more practical accessory-hanging capacity, not a tradeoff of aesthetic for function, larger aesthetic pegboards can offer both.",
     "specs": [
       "22\" x 22\", white finish",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 367 Amazon ratings",
     "reviews": "367 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41oY7B95iKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHN1KJRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHN1KJRJ",
     "description": "A modular white storage system useful for buyers wanting to build an aesthetic-first arrangement incrementally rather than committing to one fixed panel size.\n\nThis price is identical to the same brand's black variant in this guide's other findings, confirming no price premium for the aesthetic-focused white color choice within this specific line.\n\nThe standout detail is that no price premium versus the black color variant. Balancing that out, modularity adds assembly complexity versus a fixed single panel.",
     "specs": [
       "Modular storage system, white finish",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,790 Amazon ratings",
     "reviews": "1,790 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51q0NC8hQPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NCZ53X9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NCZ53X9",
     "description": "This natural-toned aesthetic-focused color should be cross-referenced with the general finish-durability findings, a plastic panel's tan coloring likely shows wear differently than a painted metal surface.\n\nDistinct natural tan-brown aesthetic versus common black/white options.",
     "specs": [
       "Plastic modular panels, tan brown finish",

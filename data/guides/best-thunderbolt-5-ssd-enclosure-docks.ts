@@ -142,7 +142,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31trD9enlbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRM8Q873?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRM8Q873",
     "description": "2 slot for 2230-2280 SSDs up to 8TB, positioned as a full workstation hub rather than a pure storage enclosure.\n\nAI smart cooling with a 60mm fan keeps noise below 30dB under heavy load, though UGREEN notes SSDs with a heatsink wider than 24mm (including several popular models) are not compatible.",
     "specs": [
       "120Gbps Thunderbolt 5, 17 ports total",
@@ -170,7 +170,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Pkc+S9DWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7VZKXPZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7VZKXPZ",
     "description": "2 storage at up to 6,000MB/s, directly from the dock with no separate external drive needed.\n\nSupports single 8K@144Hz, dual 8K@120Hz, or triple 8K@60Hz displays on Windows, or dual 6K@60Hz on macOS M3/M4/M5, no drivers or DisplayLink required. Adaptive cooling keeps fan noise between 20-40dB(A) even during long renders or backups, backed by Satechi's 2-year warranty.",
     "specs": [
       "120Gbps Thunderbolt 5, built-in NVMe up to 6,000MB/s",
@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31A6WwQw03L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR6SQYNS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR6SQYNS",
     "description": "2 PCIe Gen4 x4 and Gen 3 slot, distinguished by Thunderbolt Share: connecting two PCs to share files, devices, and control with low latency and no network required, letting one keyboard and mouse control both computers.\n\n5G Ethernet and both Nano and Standard security lock slots for physical theft deterrence in shared office settings.",
     "specs": [
       "120Gbps Thunderbolt 5, built-in M.2 PCIe Gen4x4 slot",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LWoUFub-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWC16GK6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWC16GK6",
     "description": "Combines the Intel JHL9480 and RTL9210B chipset for PCIe Gen5 SSD support at up to 80Gbps, transferring 100GB in about 15 seconds, which MOKiN says is 6-7x faster than a 10Gbps reader. A unique LCD screen shows real-time temperature status (Normal/Medium/High) and fan speed.\n\nThe active fan starts at 40°C across three speed levels (Low/Medium/High) to prevent thermal throttling. 0, though 80Gbps specifically requires a Thunderbolt 5 port and cable.",
     "specs": [
       "Up to 80Gbps via JHL9480+RTL9210B, PCIe Gen5",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415akCu3nZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF5SV2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF5SV2L",
     "description": "4-or-higher SSD is needed to exceed 3,000MB/s). The smart cooling fan auto-starts at 55°C and stops at 40°C, with a manual override via a 1-second button hold.\n\n0, but ACASIS explicitly states it is NOT compatible with Thunderbolt 3 devices. Ships with the 80Gbps cable, silicone stoppers, an SSD size adapter, and thermal pads.",
     "specs": [
       "Up to 6,000MB/s via JHL9480, USB4 V2.0/80Gbps",

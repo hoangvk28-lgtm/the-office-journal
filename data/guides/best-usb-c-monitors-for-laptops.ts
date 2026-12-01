@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uYhQ+-HGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z",
     "description": "A well-balanced QHD panel with clearly documented USB-C specs, appropriate for buyers wanting a reliable primary external display for their laptop.\n\n144Hz refresh rate adds smoothness for both productivity scrolling and casual gaming when paired with a capable laptop GPU.\n\n144Hz refresh rate for smoother motion. That said, verify your laptop's USB-C port actually supports DisplayPort Alt Mode.",
     "specs": [
       "27-inch QHD (2560x1440) panel",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DSJsc4qKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BXXWT6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BXXWT6K",
     "description": "A more low-cost QHD option with built-in speakers, appropriate for buyers wanting reliable laptop connectivity without paying for the highest refresh rate.\n\nBuilt-in speakers avoid needing separate desk audio equipment, a genuine convenience for laptop-based video calls.",
     "specs": [
       "27-inch WQHD (2560x1440) panel",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+NCPHB1gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K2NT2G7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K2NT2G7",
     "description": "Part of ASUS's ProArt professional line, appropriate for laptop-based design or photo work needing color-accurate calibration on the external display.\n\nA 24-inch 1080p panel keeps resolution reasonably close to many laptop screens, reducing the jarring mismatch some buyers notice with a larger, higher-resolution external monitor.\n\n24-inch 1080p keeps resolution closer to typical laptop screens.",
     "specs": [
       "24-inch 1080p IPS panel",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41f7dOeOBuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6PCXZ79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6PCXZ79",
     "description": "Explicitly marketed for laptop use, a genuine 4K IPS panel at a highly competitive price for buyers wanting sharper resolution than their laptop's own screen.\n\n4 or newer for full 4K at 60Hz over the single cable.\n\nThe standout detail is that explicitly marketed and positioned for laptop use.",
     "specs": [
       "27-inch true 4K (3840x2160) IPS panel",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ye7a0oJkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHZVYNQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHZVYNQ2",
     "description": "A low-cost 24-inch 1080p IPS monitor with a surprisingly high 120Hz refresh rate for everyday laptop productivity use.\n\nA sensible entry point for buyers who mainly want a larger external display without significant extra spend.\n\nSurprisingly high 120Hz refresh rate at this price point.",
     "specs": [
       "24-inch 1080p IPS panel",

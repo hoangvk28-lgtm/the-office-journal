@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51TxqVXL5fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVYN73TX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVYN73TX",
     "description": "SUNALLY Rolling Carts with 5 Drawers is the strongest all-around choice here. Unlike ordinary rolling carts, our upgraded rolling storage cart features reinforced support bars for enhanced structural stability. This rolling cart with drawers includes 5 spacious storage drawers to help organize supplies by category and keep your space clutter-free.\n\nGiantex 15 Drawers Rolling Cart covers similar ground, though built with a powder-coated steel frame, this storage drawer cart offers excellent water-resistant and rust-resistant performance for long-lasting use is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Upgraded anti-drop support bar design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412D30LnM0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9JJGVLF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9JJGVLF",
     "description": "Giantex 15 Drawers Rolling Cart is a strong alternative worth comparing directly against the top pick. 5\") to meet your needs. With 4 smooth & quiet rolling casters, the utility cart turns into a handy sidekick that brings essentials tools, sewing stuffs, office supplies whenever and wherever you need.\n\nThe storage organizer cart with multi-layer structure is constructed with sturdy baking finish metal frame, allowing a considerable capacity and long-lasting service, which is the main thing that distinguishes this pick from SUNALLY Rolling Carts with 5 Drawers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Removable drawers & large capacity",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HqNLPJQGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSJWLFK8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSJWLFK8",
     "description": "LDAILY 15 Drawer Rolling Storage Cart is the premium option here, positioned above the rest on price. With 5 large drawers and 10 small drawers, this drawer cart can provide with ample storage space to store different types of items. Made of high-quality spray-painted finish metal frame, this 15 drawer rolling storage cart is rustproof.\n\nThe craft cart features carrying handles with rounded corners, providing a comfortable grip, which is the main thing that distinguishes this pick from SUNALLY Rolling Carts with 5 Drawers.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Spacious storage space with 15 drawers",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-ftRy1eKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRS3DG1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRS3DG1",
     "description": "Pipishell Rolling Cart with 8 Drawers for Classroom is a strong alternative worth comparing directly against the top pick. 3′′h) offers ample storage and is well suited to craft rooms, classrooms, sewing rooms, home offices, study rooms, and kids' rooms. 8 Drawers to sort it all: no more digging around for what you need.\n\nThis rolling cart with drawers features a durable, waterproof, scratch-resistant wooden top supporting up to 33 lbs, which is the main thing that distinguishes this pick from SUNALLY Rolling Carts with 5 Drawers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Multi-use rolling drawer cart",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rF3M5sjdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVYGDX4V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVYGDX4V",
     "description": "SUNALLY Rolling Cart With 8 Drawers, Storage Drawer Cart for Craft Art, Green is a strong alternative worth comparing directly against the top pick. This rolling cart with drawers includes 8 spacious storage drawers to help organize supplies by category and keep your space clutter-free. Whether used as a craft organizer, classroom storage cart, office organizer, beauty station, or utility cart, this multi-purpose drawer cart adapts to a variety of needs.\n\nSet next to SUNALLY Rolling Carts with 5 Drawers, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Upgraded anti-drop support bar design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gEDxMgy2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D34HFHZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D34HFHZH",
     "description": "SUNALLY 3 Tier Rolling Cart with Drawer is the best-value option in this roundup, priced lowest without a real capability gap. A hidden home for the little things that always get lost. Effortless mobility with smooth-glide brake wheels!\n\nSUNALLY Rolling Carts with 5 Drawers lands in a similar spot overall, but the deciding factor between the two is quick & easy tool-free assembly!.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Hidden home for the little things that always get",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41f5SO4ZrBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDB1RTVS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDB1RTVS",
     "description": "Rolling Cart with Drawers is a strong alternative worth comparing directly against the top pick. This metal rolling cart is built with a reinforced metal frame and wooden top, holding up to 150 lbs. Designed as a storage cart on wheels, this utility cart with drawers comes with 360° swivel casters for smooth movement.\n\nEach drawer slides in and out effortlessly on premium tracks, a detail worth checking closely before choosing between this and SUNALLY Rolling Carts with 5 Drawers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Metal rolling cart is built with a reinforced metal",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E0AvqYlFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F373KBDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F373KBDG",
     "description": "YASONIC 3 Tier Metal Rolling Cart is a strong alternative worth comparing directly against the top pick. Our patent-pending frame geometry combines optimized weight distribution with premium materials to ensure the rolling metal cart moves easily without wobbling when loaded up to 110 lbs. Elevate your space with the rolling storage cart on wheels that masters both style and substance.\n\nSide by side with SUNALLY Rolling Carts with 5 Drawers, the real difference worth noting is with 2in heavy-duty wheels paired with sturdy frame, the metal rolling cart with wheels glides smoothly and stays stable on carpet or hardwood.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Patent-pending frame geometry combines optimized weight distribution with premium",

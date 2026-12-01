@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nteg-PPcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH",
     "description": "This strip's 3,780 joule surge protection rating, described in Belkin's own testing as 3,940 joules of overcurrent and overload protection, is the highest in this comparison, backed by a documented $300,000 Connected Equipment Warranty that reimburses connected device damage if the surge protection ever fails. Its 12 widely spaced AC outlets accommodate large plugs and chargers without blocking neighbors.\n\nIts UL safety certification confirms independent lab testing meets or exceeds safety standards, and the housing is made with a minimum of 72 percent PCR recycled material, a genuine sustainability detail few competitors mention. The 8-foot flat plug cord and safety indicator light round out a well-documented, heavy-duty design backed by a 2-year limited warranty.\n\nBest for buyers who want the highest joule rating and a documented equipment warranty from an established brand.",
     "specs": [
       "12 outlets, 3,780J surge protection, UL certified",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eIUhRPqpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SG2Q23M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SG2Q23M",
     "description": "This strip's 20W USB-C port specifically charges an iPhone 15 from 0 to 50 percent in just 26 minutes according to Anker's own testing, meaningfully faster than the 15W or lower output found on most competing strips at this price. Its 8-point safety system combines surge protection, fire resistance, overload protection, and temperature control into one comprehensive package.\n\nIts 12 AC outlets feature extra spacing to accommodate bulky plugs, and the 5-foot cord suits desks 4 to 5 feet wide or bedside and sofa side tables. Anker backs the purchase with an 18-month warranty plus a lifetime $200,000 connected equipment warranty, a strong assurance from a recognized electronics brand.\n\nBest for buyers who specifically want the fastest USB-C charging speed in this comparison from a recognized brand.",
     "specs": [
       "12 outlets, 2100J surge protection, 20W USB-C",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eRaMa6u1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPH3WTC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPH3WTC1",
     "description": "Its 12 AC outlets plus 2 USB-An and 2 USB-C ports power up to 16 devices simultaneously.\n\n31 inch ultra-thin flat plug fits flush behind furniture in tight spots, with wall-mountable installation for a fixed setup.\n\nBest for buyers who want the single highest joule rating in this comparison paired with an exceptionally long cord.",
     "specs": [
       "12 outlets, 2 USB-A, 2 USB-C, 4800J surge protection",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cSnpYZWZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J86D71C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J86D71C",
     "description": "This tower includes a unique feature among this comparison's picks: a built-in night light with three brightness levels, letting it double as bedside lighting alongside its 12 AC outlets and 5 smart-charging USB ports. Its 4-separated switch design controls groups of outlets together rather than requiring you to manage each outlet individually or all at once.\n\nIts FCC and CE safety certifications, along with UL-certified major components like the extension cord itself, back its safety claims, and the 10-foot cord with thicker copper wires supports multiple simultaneous devices. Its 1382-degree fire-resistant PC shell adds structural safety margin.\n\nBest for buyers who want a unique night light feature alongside solid outlet and USB capacity.",
     "specs": [
       "12 outlets, 5 USB ports, night light with 3 brightness levels",

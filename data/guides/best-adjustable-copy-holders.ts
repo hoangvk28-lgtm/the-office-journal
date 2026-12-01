@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-x50rGMkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002XCPW24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002XCPW24",
     "description": "Aidata CH012A Metal Arm Copy Holder is the top pick in this comparison. Easily view copy material with the adjustable viewing angles. Adjustable clip for different paper sizes.\n\nHeld up against TONOS Paper Stand Document Holder, both cover the basics equally well, what actually separates them is removable and see through line guide.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Easily view copy material with the adjustable viewing angles",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eCiUJ5oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV",
     "description": "TONOS Paper Stand Document Holder is the most affordable pick here that still clears the capability floor for this category. This tonos document holder for desk offers 7 adjustable viewing positions for typing, reading, studying, proofreading, and transcription. Use this versatile desktop stand as a book holder, book page holder, sheet holder, clipboard stand, recipe holder, or recipe book stand.\n\nAgainst Aidata CH012A Metal Arm Copy Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Ergonomic 7-position viewing",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jFfG99skL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4DFNTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4DFNTQ",
     "description": "Keenjorika Desktop Document Book Holder with 7 Adjustable Positions is a strong alternative worth comparing directly against the top pick. This document holder features a stainless steel bracket and high-quality plastic tray. With 7 adjustable positions, you can easily set the well suited angle for reading or typing.\n\nAidata CH012A Metal Arm Copy Holder covers similar ground, though lightweight and easy to fold flat, this paper holder is well suited to on-the-go use is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Clever & durable design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XEt4tbjxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BZF3D9S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BZF3D9S",
     "description": "Adjustable Copy Holder Clip, Flexiable Docments Holder is a strong alternative worth comparing directly against the top pick. Handy art clip is made of professional ABS material, which is strong and durable, joint action is smooth, quality construction. Bidirectional copy holder clip is not only functional for drawing or painting, buy also a great handy helper for office work.\n\nSet next to Aidata CH012A Metal Arm Copy Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "High quality",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pbQx5tCAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQV9WDKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQV9WDKL",
     "description": "OSPNIEEK 2 Pack Desktop Document Holder Stand with 7 Adjustable Position is a strong alternative worth comparing directly against the top pick. Package includes 2 pcs document stands. Design with highlighting line guide makes you're easier to see where you left off and keep your track while typing, reading or transcribing.\n\nAidata CH012A Metal Arm Copy Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Value pack & foldable",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QWoV3TGEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000F78PAA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000F78PAA",
     "description": "3M Desktop Document Holder 14 in x 12 in x 3 in is the top-tier pick in this comparison. Height and angle adjustable document holder places documents in-line with your monitor and keyboard reducing movement of eyes, neck and shoulders minimizing strain and increasing comfort. The base attaches to desk with command adhesive allowing ledge to dip below the desk edge increasing desk space.\n\nWeighing this against Aidata CH012A Metal Arm Copy Holder, 40% Preconsumer recycled content ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Height and angle adjustable document holder places documents in-line",

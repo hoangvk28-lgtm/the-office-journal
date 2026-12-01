@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316eDWLDW1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4X9FT67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4X9FT67",
     "description": "5Gbps speed for demanding modern cameras. Its auto-adaptive 10/100/1000/2500Mbps speed handles a wide range of device bandwidth needs.\n\nCompared to the industrial IPOE-175S pick below, this one's meaningfully lower price still delivers genuine IP67 outdoor protection with 65W of power, a strong balance of capability and cost.\n\n5Gbps speed at a moderate price.",
     "specs": [
       "IP67 metal housing, waterproof cable caps",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p7GgVmwSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7Q1HJVZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7Q1HJVZ",
     "description": "This splitter's listing specifically states an operating temperature range from -40C to 75C, the widest extreme in this comparison, alongside TAA compliance for government and institutional procurement requirements. Its full-load DC12V/5A output delivers up to 70W of power for the most demanding outdoor equipment.\n\nCompared to the MokerLink pick above, this one's TAA compliance and extreme -40C to 75C rating target industrial and government deployments where standard consumer-grade outdoor splitters aren't suitable procurement options.\n\nBest for buyers with government procurement requirements or extreme temperature exposure needs.",
     "specs": [
       "-40C to 75C operating range, TAA compliant",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GELGLjGML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42RK5HL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42RK5HL",
     "description": "This converter's listing specifically states 4KV surge resistance combined with overheat, overvoltage, overload, and short-circuit protection, a comprehensive electrical safeguard set for outdoor 24V device conversion. Its ABS housing operates from -20C to 60C with included IP-rated waterproof accessories for genuine outdoor durability.\n\nCompared to the higher-wattage picks above, this one specifically targets 24V wireless bridges and access points rather than standard 12V cameras, filling a different voltage niche in outdoor installations.\n\nBest for buyers powering a 24V wireless bridge or access point outdoors who want comprehensive electrical protection.",
     "specs": [
       "24V passive PoE output, 25W max",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410+Sf0RBNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B63DDC8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B63DDC8C",
     "description": "This splitter's listing specifically describes a sender-and-receiver design that runs two nearby IP cameras on one cable back to your switch, with the receiver unit's weatherproof RJ45 connectors allowing full outdoor exposure at the lowest price in this comparison. Its plug-and-play design requires no configuration on standard PoE network switches.\n\nCompared to the higher-power DC-conversion picks above, this one solves a different problem, combining two nearby cameras onto one cable run rather than converting PoE to a specific DC voltage, at a fraction of the price.\n\nBest for buyers who need to run two nearby outdoor cameras on one cable at the lowest price in this comparison.",
     "specs": [
       "Sender + receiver combiner design",

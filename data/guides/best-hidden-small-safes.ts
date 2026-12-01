@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "This is a smart concealed design by explicit intent, not just a safe placed out of sight: two mounting pegs let you hide it on a shelf, wall, or cabinet specifically, engineered for blending into your home or office environment. SPCC steel construction with 18mm dual locking bolts backs the physical security.\n\n7\" footprint that disappears behind shelving.\n\nGenuine concealment engineering (peg-mounting), not just placement out of sight. Both are worth keeping in mind before deciding.",
     "specs": [
       "Peg-mounting system, explicitly designed for concealment",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "298",
     "imageUrl": "https://m.media-amazon.com/images/I/41L5x2i66HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX2969Y8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX2969Y8",
     "description": "69\" H, the compact size alone aids concealment, and reserved anchoring holes let you secure it inside a concealed cabinet or on a wall specifically. The manufacturer directly frames the whole product around discretion: a mute mode on the wrong-entry alarm means you can access valuables without giving away your location.\n\nThree unlocking ways, keypad, key, and external battery case, ensure access without needing to reveal the safe's location by fumbling for a specific method. Two steel lock bolts back the mounting.",
     "specs": [
       "10.63×6.69×6.69 in, reserved concealed anchor holes",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "2876",
     "imageUrl": "https://m.media-amazon.com/images/I/41MIp-c2i2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078WPCQWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078WPCQWK",
     "description": "A slim profile fits inside an existing desk drawer, concealment by disappearing into furniture you already own rather than a standalone hidden design. Pre-drilled mounting holes and included hardware let you fix it directly inside the drawer itself.\n\nA programmable electronic keypad pairs with an included emergency backup key, and 2 live-door bolts with pry-resistant concealed hinges back the security, a small handle allowing quick access once you know exactly where to look.\n\nConcealment via disappearing into existing furniture rather than a standalone hidden mount. That said, slim profile limits capacity versus larger dedicated concealment picks.",
     "specs": [
       "Slim profile, fits inside existing furniture (desk drawer)",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "2535",
     "imageUrl": "https://m.media-amazon.com/images/I/41sdhXik28L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTMU8VY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTMU8VY",
     "description": "This is directly named and marketed by Honeywell as a hideable design, the most explicit concealment framing of any pick here. Double steel wall construction provides fire-resistant insulation, and a personalized digital entry code offers keypad access with 2 backup keys.\n\nA concealed hinge specifically helps prevent tampering even if someone locates the safe, engineered for placement where it isn't the first thing an intruder finds, at the highest price among the dedicated concealment picks here.",
     "specs": [
       "Explicitly marketed as \"Hideable\" by the manufacturer",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "612",
     "imageUrl": "https://m.media-amazon.com/images/I/51iNMIzAY4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH4R471?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH4R471",
     "description": "We're disclosing this honestly: this is a general security box you can place out of sight, not a safe with dedicated hidden-mounting engineering like the pegs or hideable framing above. Durable SPCC steel with a pry-resistant door and hidden hinges backs the physical security.\n\n69\" H footprint helps it disappear in a general storage location, though this is placement-based concealment rather than a designed-for-hiding feature.\n\nCompact footprint aids general placement-based concealment.",
     "specs": [
       "General security box, no dedicated concealment engineering",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "Also a general security box rather than dedicated concealment, disclosed honestly. A magnetic auto-locking door and reinforced solid steel construction back the security, at the lowest price in this comparison.\n\nPre-drilled mounting holes let you install it wherever you choose to place it out of sight, but there's no specific hidden-mounting engineering like the pegs or hideable framing on the dedicated concealment picks above.\n\nThe standout detail is that lowest price in this comparison. Balancing that out, no dedicated concealment engineering, relies on where you place it.",
     "specs": [
       "General security box, no dedicated concealment engineering",
@@ -346,7 +346,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "Also placement-based rather than dedicated concealment, this offers the largest capacity among the general alternatives here, with a removable shelf and pre-drilled mounting holes for installation inside a wall cabinet.\n\nThree access methods, personal code, emergency override key, or Type-C emergency power, cover recovery scenarios, useful if you're storing more in your chosen hiding spot than the smaller picks here allow.\n\nLargest capacity among the general placement-based alternatives.",
     "specs": [
       "General security box, no dedicated concealment engineering",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3167",
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "General placement-based concealment again, but the automatic interior light here is useful for a hidden spot that's typically also dim, like the back of a closet or under furniture. A low-battery warning avoids a surprise lockout in a rarely-checked hiding place.\n\nReinforced alloy steel with pry-resistant concealed hinges backs the security, and a three-wrong-entries lockout deters anyone who does happen to find the hidden safe from guessing the code.\n\nAuto interior light and low-battery warning useful for a dim, rarely-checked hiding spot. Both are worth keeping in mind before deciding.",
     "specs": [
       "General security box, no dedicated concealment engineering",

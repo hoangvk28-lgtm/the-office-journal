@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "164 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31UOe1N82FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D48GS6KB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D48GS6KB",
     "description": "Explicitly marketed for VPN compatibility, appropriate for buyers specifically prioritizing router-level VPN support alongside dual-band Wi-Fi 7 and mesh compatibility.\n\nVerify whether your specific commercial VPN provider supports this router's built-in protocol before buying, since 'VPN support' can mean either client routing or site-to-site remote access depending on the feature set.\n\nBalancing that out, router-based VPN throughput is CPU-limited, verify realistic speed expectations.",
     "specs": [
       "Explicit VPN compatibility",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,401 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41u8VJ6j2gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8",
     "description": "An affordable router appropriate for buyers wanting basic VPN client functionality without paying for hardware-accelerated encryption they may not need at typical home usage levels.\n\nWithout hardware VPN acceleration, expect sustained VPN speeds meaningfully below this router's rated Wi-Fi speed under real load, worth confirming this tradeoff matches your expectations before buying.",
     "specs": [
       "Basic VPN client support",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,324 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kg9-1bsvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y",
     "description": "5Gbps ports, appropriate for buyers running VPN traffic more regularly who want more CPU and port headroom than the entry-tier budget pick above.\n\nBenchmark actual VPN throughput on this model rather than assuming its rated Wi-Fi speed applies, since router-based VPN performance is CPU-limited and typically well below the router's headline wireless rating.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "VPN client support",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "1,732 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3179Kj81G3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR",
     "description": "5G ports support a fast wired VPN gateway setup, though as with any router, actual VPN throughput remains CPU-limited rather than determined by the wireless radio's speed.\n\n1-star rating, verify recent reviews.",
     "specs": [
       "VPN client support",

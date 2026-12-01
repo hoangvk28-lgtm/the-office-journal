@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ka+5G7acL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLX1B4LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLX1B4LK",
     "description": "Mesh Office Chair is the top pick in this comparison. Stay cool and focused with our advanced mesh design that promotes airflow, reducing sweat and discomfort during long work sessions, well suited to hot days or intense projects. Enjoy superior cushioning with our premium foam seat that retains shape over time, ensuring plush comfort for extended use without sagging or hardness.\n\nAgainst BestOffice Ergonomic Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Breathable mesh backrest for all-day cool comfort",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gGmdnWlNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FS3VJAO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FS3VJAO",
     "description": "BestOffice Ergonomic Office Chair is a low-cost pick that doesn't skip the essentials. 100% Ventilated mesh back promotes airflow to keep you cool and comfortable during long hours of sitting, ideal for home offices and workspaces, and daily use. Curved mid-back design with lumbar support and ergonomic armrests reduces fatigue, while a high-density cushion offers breathable, all-day seating comfort.\n\nAgainst Mesh Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Breathable mesh",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417QhPHF8KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR",
     "description": "Ergonomic Office Chair is the top-tier pick in this comparison. The lumbar support of molents office chair can be adjusted up and down, forward and backward to deliver tailored support for your lower back. Molents ergonomic office chair with 3D adjustable armrests offer tailored support for your arms and shoulders, reducing strain and enhancing comfort throughout the workday.\n\nSet next to Mesh Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Adjustable lumbar support",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GZ1MzuA8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Z44KBR7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Z44KBR7",
     "description": "Staples Dexley Ergonomic Mesh Task Chair is a strong alternative worth comparing directly against the top pick. Staples dexley ergonomic office chair features an adjustable lumbar support and supportive high-back design to help promote comfortable posture throughout the workday. Ventilated black mesh promotes airflow to help keep you cool and comfortable during extended work sessions, making this task chair ideal for home offices, workstations, and professional spaces.\n\nAgainst Mesh Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic support for all-day comfort",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31s1S-ZhVQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01D7P5BFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01D7P5BFS",
     "description": "Amazon Basics Low Back Office Chair is a strong alternative worth comparing directly against the top pick. Experience lasting comfort with this mesh back rolling desk chair that provides support and airflow. Sit comfortably in this computer chair with pneumatic seat-height adjustment.\n\nThe gap between this and Mesh Office Chair isn't in the essentials, it shows up in effortlessly navigate your space in this swivel office chair with smooth rolling caster wheels.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bMm-d5E+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H2J1G9D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H2J1G9D",
     "description": "Staples Ergonomic Mesh Task Chair is a strong alternative worth comparing directly against the top pick. Designed with your comfort in mind, this office chair features a mesh back for breathability and a contoured fabric seat for optimal support and relaxation. This sleek, modern desk chair will elevate the look and feel of your workspace instantly.\n\nSet next to Mesh Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic comfort and support",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ETu+0TWCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW53JH6H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW53JH6H",
     "description": "ALLGOD Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. Designed for all-day comfort, this ergonomic office chair conforms to your body's natural spinal curvature. Soft padded armrests relieve shoulder and wrist fatigue.\n\nThe longer you sit, the better it feels, a detail worth checking closely before choosing between this and Mesh Office Chair.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic lumbar support",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GWwO+WLSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q3SWZ2D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q3SWZ2D",
     "description": "Staples Kroy Ergonomic Mesh Task Chair is a strong alternative worth comparing directly against the top pick. Task chair is a smart addition to any office space. Black mesh seat with breathable mesh back for comfort.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Task chair is a smart addition to any office",

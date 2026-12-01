@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CsZWpddTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H35RQ6ZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H35RQ6ZQ",
     "description": "OLIXIS Armless Home Office Chair is the strongest all-around choice here. To match your spine's curve, the y-shaped backrest distributes pressure evenly. This high-density foam seat delivers exceptional comfort and support.\n\nHeld up against Mesh Office Chair, both cover the basics equally well, what actually separates them is the reinforced base passed strict bifma safety standards for long-term reliability.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic y-shaped mesh backrest",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ka+5G7acL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLX1B4LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLX1B4LK",
     "description": "Mesh Office Chair is a strong alternative worth comparing directly against the top pick. Stay cool and focused with our advanced mesh design that promotes airflow, reducing sweat and discomfort during long work sessions, well suited to hot days or intense projects. Enjoy superior cushioning with our premium foam seat that retains shape over time, ensuring plush comfort for extended use without sagging or hardness.\n\nAgainst OLIXIS Armless Home Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Breathable mesh backrest for all-day cool comfort",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OZUJEq3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBPY8BZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBPY8BZ2",
     "description": "DUMOS Home Office Chair is a strong alternative worth comparing directly against the top pick. Dumos features a scientifically contoured mid-back design and lumbar support that precisely fits the natural curve of your spine, relieve the soreness in your back and waist. When you need a break, engage the 90°-120°tilt mechanism to recline comfortably.\n\nWeighing this against OLIXIS Armless Home Office Chair, the reinforced metal base and smoothly rolling silent casters ensure stable and quiet movement ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Comfort ergonomic design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gGmdnWlNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FS3VJAO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FS3VJAO",
     "description": "BestOffice Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. 100% Ventilated mesh back promotes airflow to keep you cool and comfortable during long hours of sitting, ideal for home offices and workspaces, and daily use. Curved mid-back design with lumbar support and ergonomic armrests reduces fatigue, while a high-density cushion offers breathable, all-day seating comfort.\n\nOLIXIS Armless Home Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Breathable mesh",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417QhPHF8KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR",
     "description": "Ergonomic Office Chair is the premium option here, positioned above the rest on price. The lumbar support of molents office chair can be adjusted up and down, forward and backward to deliver tailored support for your lower back. Molents ergonomic office chair with 3D adjustable armrests offer tailored support for your arms and shoulders, reducing strain and enhancing comfort throughout the workday.\n\nAgainst OLIXIS Armless Home Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Adjustable lumbar support",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UEOQWfIEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46",
     "description": "Sweetcrispy Computer Desk Chair is a strong alternative worth comparing directly against the top pick. The ergonomically designed backrest of our ergonomic office chair has prominent lumbar support to fit the natural curvature of the spine. Ergonomic features an all-elastic premium mesh back and a high-density sponge seat making the mesh office chair for all-day comfortable office seating.\n\nWeighing this against OLIXIS Armless Home Office Chair, flip-up armrests are available and won't be in your way when not in use ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic lumbar support",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GZ1MzuA8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Z44KBR7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Z44KBR7",
     "description": "Staples Dexley Ergonomic Mesh Task Chair is a strong alternative worth comparing directly against the top pick. Staples dexley ergonomic office chair features an adjustable lumbar support and supportive high-back design to help promote comfortable posture throughout the workday. Ventilated black mesh promotes airflow to help keep you cool and comfortable during extended work sessions, making this task chair ideal for home offices, workstations, and professional spaces.\n\nAgainst OLIXIS Armless Home Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic support for all-day comfort",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TCjuvei2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDFRLKPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDFRLKPV",
     "description": "NEO CHAIR PU Leather Office Desk Chair with Adjustable Arms is a strong alternative worth comparing directly against the top pick. A padded headrest and supportive wing design promote proper posture and deliver full-body comfort all day long. Lift the armrests to slide the chair under your desk easily for space-saving or enjoy sitting in any position with all-day comfort, well suited to versatile use.\n\nAgainst OLIXIS Armless Home Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Padded headrest and supportive wing design promote proper posture",

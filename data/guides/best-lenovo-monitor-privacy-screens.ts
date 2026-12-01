@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51LJJ4eL26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW",
     "description": "The most reviewed 24 inch 16:9 filter in our research, a strong match for Lenovo's common 24 inch ThinkVision business monitors.\n\n5 Inch 16:9 Computer Privacy Screen Filter for Monitor for one main reason. 5 Inch 16:9 Computer Privacy Screen Filter for Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Does not specifically name Lenovo, verify your model's dimensions directly.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/519bz3+kW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KZ919F5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KZ919F5",
     "description": "5 inch, a size common on Lenovo's entry-level ThinkVision business monitors.\n\nOn the other side, Does not specifically name Lenovo.",
     "specs": [
       "21.5 inch, 16:9 aspect ratio",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51yLgwOOaTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RJ22HDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RJ22HDN",
     "description": "8 inch ThinkVision monitors are common in mid-range business configurations, and this filter is specifically sized for that exact dimension rather than the nearby 24 inch.\n\n5 Inch 16:9 Computer Privacy Screen Filter for Monitor. 8 inch, not rounded to 24 inch.\n\n8 inch, not rounded to 24 inch. On the other side, Does not specifically name Lenovo.",
     "specs": [
       "23.8 inch, 16:9 aspect ratio",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "938",
     "imageUrl": "https://m.media-amazon.com/images/I/31lS0FwCceL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDKKTFRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDKKTFRG",
     "description": "8 inch, at a lower price than the SightPro single-unit alternative, sold as a matched 2-pack with bundled blue-light filtering.\n\n8 Inch 16:9 Computer Privacy Screen Filter for Monitor. The real tradeoff against that pick: Does not specifically name Lenovo.\n\nOn the other side, Does not specifically name Lenovo.",
     "specs": [
       "23.8 inch, 16:9 aspect ratio",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/41k059xiB9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8",
     "description": "Some of Lenovo's older or compact ThinkVision models use a 16:10 aspect ratio, and this pick is specifically sized for that ratio at 22 inches.\n\n8 Inch Computer Monitor Privacy Screen.\n\nOn the other side, Only fits 16:10 monitors, confirm your model's exact aspect ratio first.",
     "specs": [
       "22 inch, 16:10 aspect ratio",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "A single-unit alternative to the Peslv 2-pack top pick, lower priced for buyers with a single 24 inch ThinkVision monitor.\n\nOn the other side, Single unit only, buy two separately for a dual-monitor desk.",
     "specs": [
       "24 inch, 16:9 aspect ratio",

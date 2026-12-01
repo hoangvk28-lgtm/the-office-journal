@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Lp9zRqkbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094FPRBQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094FPRBQ6",
     "description": "7\") is our overall pick in this lineup. 5° upward angle keeps items steady and sag-free.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Medium density fiberboard (mdf)",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X36yakuSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWMLC9BJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWMLC9BJ",
     "description": "7\") is a strong alternative worth comparing directly against the top pick. Medium density fiberboard, outlasts wood in damp bathroom environments. Holds 25 lbs without wobbling or sagging, thanks to strong steel brackets.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Medium density fiberboard, outlasts wood in damp bathroom environments",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51urwA-NrmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T66W5D1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T66W5D1",
     "description": "7\") is a strong alternative worth comparing directly against the top pick. Farmhouse vibe fill in empty wall space above a desk, fireplace, entryway, vanity, between windows.\n\n7\") is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Medium density fiberboard",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512BpIQitCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP27Z2PR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP27Z2PR",
     "description": "Amada Bathroom Shelves with Storage Basket is a strong alternative worth comparing directly against the top pick. Our floating shelves are crafted from 100% paulownia wood with a fine wood grain and attractive finish. 5′′ h storage basket on the bottom that can hold up to 22 lbs.\n\n7\") lands in a similar spot overall, but the deciding factor between the two is with heavy-duty metal brackets, each wood bathroom shelf can hold up to 22 lbs.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Solid paulownia wood",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51SLQukZdWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XKZS1R3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XKZS1R3",
     "description": "Meangood Floating Shelves Wall Mounted Set of 2 is a strong alternative worth comparing directly against the top pick. Made of real solid wood and metal, the industrial look is simple and modern. In the bathroom, the storage shelf can hold skincare items such as shampoo, conditioner, shower gel, lotions, and perfumes.\n\n7\"), both cover the basics equally well, what actually separates them is the overall structure is very stable and durable.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Rustic wood shelves",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LchqGYERL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDX7C918?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDX7C918",
     "description": "WOPITUES Floating Shelves for Wall with Cube Shelf is the premium option here, positioned above the rest on price. Our floating shelves are handcrafted from sturdy and durable mdf - sure to become an old companion that brings you a comfortable and durable experience. If our products bring you any unsatisfactory experience, please do not get angry, please inform us through amazon, we will give you a reply will make you happy, customer satisfaction is always our purpose of service.\n\n7\"), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Excellent quality for long lasting use",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eLdQGZeiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWHWP66X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWHWP66X",
     "description": "Floating Bathroom Shelves Wall Mounted is a strong alternative worth comparing directly against the top pick. Unlike mdf shelves that absorb moisture and warp over time, our solid wood bathroom shelf set resist humidity and offer superior durability. Gailia's sleek black wall shelves provide ample storage for bathroom accessories, while the metal basket offers a dedicated spot to neatly organize toilet paper rolls and keep your daily essentials within easy reach.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Moisture-resistant bathroom shelves",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mq1zpzkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ",
     "description": "5in is a strong alternative worth comparing directly against the top pick. Modern & minimalist style - featuring clean lines and a rustic brown finish, these wall-mounted shelves bring warm farmhouse charm and modern style to any space. 1\"t, these long floating shelves provide ample wide display space for organizing or showcasing items without crowding your wall.\n\n7\") isn't in the essentials, it shows up in material and color notice - not solid wood.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Modern & minimalist style - featuring clean lines and a rustic brown finish",

@@ -167,7 +167,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "470 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415bG0b3CeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRP316J1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRP316J1",
     "description": "A capable Ryzen 7 6800H with upgradable RAM, appropriate for buyers wanting strong performance in a VESA-mountable behind-monitor build.\n\nOn price, it's actually priced above GMKtec Gaming Mini PC Ryzen 7640HS, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify port access remains reasonable once mounted.",
     "specs": [
       "AMD Ryzen 7 6800H",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ydc8fgeIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC",
     "description": "A genuine HS-class Ryzen 7640HS with fast NVMe storage, appropriate for buyers wanting responsive performance in a compact behind-monitor VESA setup.\n\nOn the other side, Verify cable clearance and port access once mounted.",
     "specs": [
       "AMD Ryzen 7640HS (HS-class)",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "965 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41mRy1hD2yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D",
     "description": "32GB RAM gives real multitasking headroom for a VESA-mounted setup, appropriate for buyers wanting more RAM than typical behind-monitor builds offer.\n\nOn the other side, Verify cable clearance and port access once mounted.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "2,353 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31B9Glv3nXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099KSJN8P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099KSJN8P",
     "description": "The real tradeoff against that pick: Entry-level Celeron processor suits light tasks rather than demanding workloads.\n\nOn the other side, Check current reviews for mounted-orientation thermal reports.",
     "specs": [
       "Intel Celeron N5095 (Up to 2.9GHz)",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,989 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41YvE1nAkeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BC7S9R5C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BC7S9R5C",
     "description": "On the other side, 256GB storage is modest for a larger software library.",
     "specs": [
       "AMD Ryzen 7330U",

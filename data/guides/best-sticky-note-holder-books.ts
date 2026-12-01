@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MJRWZef7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4TS6RFJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4TS6RFJ",
     "description": "INCOK Book Gift Sticky Note Vintage Back to School Stationary is the top pick in this comparison. Including 9 packs of vintage watercolor book themed office sticky notes, 50 pages per pad; enough quantity and artistic retro patterns support your daily office memo use. Adopting vintage watercolor book style design, artistic and delicate, with retro literary flair, bringing elegant enjoyment to office memos.\n\nBesarme 3x3 Sticky Note Holder with 7 Stencils for Desk Office is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Meet your requirements",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419uDwNVtYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4VCJZ1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4VCJZ1X",
     "description": "Besarme 3x3 Sticky Note Holder with 7 Stencils for Desk Office is a strong alternative worth comparing directly against the top pick. This sticky note holder comes with 7 built-in templates, allowing you to quickly create square grids, horizontal lines, horizontal frames, and other shapes, easily creating well-organized and highly creative notes. This sticky note holder and template combo keeps your notes organized, preventing them from scattering or curling, protecting them from clutter on your desk, and adding a touch of practicality and style.\n\nINCOK Book Gift Sticky Note Vintage Back to School Stationary covers similar ground, though compatible with standard 3x3 inch (76x76mm) sticky notes is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Versatile stencil set",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sn+f6NRFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFN1CN5R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFN1CN5R",
     "description": "Chicvilla Acacia Wood Sticky Note Holder with 3 Pen Holders is a strong alternative worth comparing directly against the top pick. Fits 3x3 inch sticky notes, memo cubes, or self-stick notes, plus 3 built-in pen holes for standard pens, markers, or pencils. Stores sticky notes, pens, and small supplies in one spot.\n\nAgainst INCOK Book Gift Sticky Note Vintage Back to School Stationary, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "All-in-one size with pen storage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J9jXkWrLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ9YCLPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ9YCLPC",
     "description": "3x3 Inch Sticky Note Holder Post It Note Holder No Slip Base and Shatterproof is a strong alternative worth comparing directly against the top pick. Crafted from high-quality acrylic, this sticky note holder offers lasting transparency that won't yellow or cloud over time. Despite its lightweight acrylic build, this post it note holder features a non-slip bottom pad that keeps it securely anchored to your desk, fridge, or countertop.\n\nAgainst INCOK Book Gift Sticky Note Vintage Back to School Stationary, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Crafted from high-quality acrylic",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aS1cc8CIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNJCZST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNJCZST",
     "description": "3x3 Inch Scalloped Acrylic Sticky Note Holder is a strong alternative worth comparing directly against the top pick. The contour of the post-it note box features a rounded corner design, ensuring that your hands and other items won't get scratched. 7 inches, which can accommodate all standard-sized 3x3 inch sticky notes, notebooks, and mini self-adhesive sticky notes.\n\nINCOK Book Gift Sticky Note Vintage Back to School Stationary is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Scratch-resistant rounded corner design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dj0Ic3mzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1G554SL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1G554SL",
     "description": "3x3 Inch Acrylic Sticky Note Holder is the best-value option in this roundup, priced lowest without a real capability gap. Flexible dual-opening design - our sticky note holder features a versatile dual-opening structure that allows retrieval from both side and front access points. Broad 3x3\" compatibility - designed to accommodate most standard 3x3 inch sticky notes, memo pads, and mini notepads, this holder can comfortably store multiple packs.\n\nSet next to INCOK Book Gift Sticky Note Vintage Back to School Stationary, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Flexible dual-opening design - our sticky note holder",

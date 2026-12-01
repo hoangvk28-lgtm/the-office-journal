@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GXHJJyeUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRCS9XWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRCS9XWS",
     "description": "AOC 27 Inch Gaming Monitor QHD 300Hz Mini-LED HDR1000 is our overall pick in this lineup. 27\" Qhd mini-LED display experience sharp 2560×1440 qhd resolution on a 27-inch mini-LED va panel with 1152 local dimming zones, delivering deep contrast, vivid colors, and enhanced detail for immersive gaming. & 1Ms response time gain a competitive edge with an ultra-smooth 300hz refresh rate via displayport or HDMI and a fast 1ms gtg response time, minimizing motion blur and ghosting during fast-action gameplay.\n\nKTC 27 Inch 1440P Mini LED Gaming Monitor 200Hz is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27\" Qhd mini-LED display experience sharp 2560×1440 qhd resolution",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S9W7-L8KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2CR3GGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2CR3GGS",
     "description": "KTC 27 Inch 1440P Mini LED Gaming Monitor 200Hz is a strong alternative worth comparing directly against the top pick. 1440P miniled monitor: ktc 27-inch 1440p gaming monitor equipped with advanced mini-LED tech. This 2k mini LED gaming monitor has 200hz refresh rate, supports 210hz overclocking.\n\nSide by side with AOC 27 Inch Gaming Monitor QHD 300Hz Mini-LED HDR1000, the real difference worth noting is fast ips panel captures every subtle gaming movement sharply.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "1440P miniled monitor: ktc 27-inch 1440p gaming monitor equipped with advanced mini-LED tech",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uAi+-v6iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDGLD4X3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDGLD4X3",
     "description": "KOORUI 27 inch Mini-LED IPS Gaming Monitor is a strong alternative worth comparing directly against the top pick. Experience crystal-clear clarity with the qhd (2560x1440) resolution. Take your gaming to the next level with a refresh rate of up to 200hz and a rapid 1ms (gtg) response time.\n\nAOC 27 Inch Gaming Monitor QHD 300Hz Mini-LED HDR1000 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vivid visuals with qhd resolution",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UxNk-1ciL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ2H6LK4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ2H6LK4",
     "description": "INNOCN 27\" 2K 1440P 320Hz Mini LED Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5 milliseconds gray to gray (gtg) response time, allowing gamers to enjoy a smooth gaming experience. The fully upgraded picture clarity and smoothness upgrade technology provides the best visual effects for gaming and viewing.\n\nThe gap between this and AOC 27 Inch Gaming Monitor QHD 300Hz Mini-LED HDR1000 isn't in the essentials, it shows up in ga27t1m mini LED gaming monitor adopt frame-less and ultra slim design, hassle-free to install.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "New 27 inch 2k qhd 1440p 320hz mini LED",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BygM30hXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPX9LFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPX9LFN",
     "description": "Msi MPG 274URDFW E16M 27-inch 3840 x 2160 (UHD) Gaming Monitor is the premium option here, positioned above the rest on price. Improves HDR with full-array local dimming and 1,152 zones for deeper blacks and brighter highlights. Auto-adjusts to the optimal refresh rate when changing resolution for smooth transitions, no manual setup needed.\n\n) response time, eliminates screen tearing and choppy frame rates.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improves HDR with full-array local dimming",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RjKxLDPvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP45L1BH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP45L1BH",
     "description": "Msi MAG 274QPF X30MV 27-inch 2560 x 1440 (QHD) Gaming Monitor is a strong alternative worth comparing directly against the top pick. Vesa-certified eye-catching details through precise contrast and shadow adjustment. Delivers smooth visuals for faster in-game response.\n\n) response time, eliminates screen tearing and choppy frame rates, which is the main thing that distinguishes this pick from AOC 27 Inch Gaming Monitor QHD 300Hz Mini-LED HDR1000.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Vesa-certified eye-catching details through precise contrast and shadow adjustment",

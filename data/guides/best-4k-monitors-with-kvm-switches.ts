@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xEkLuh75L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BS4R8YDJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BS4R8YDJ",
     "description": "BenQ PD2706U Mac-Ready Monitor 27” 4K UHD is the top pick in this comparison. 709 with delta e 3 accuracy on an ips panel, and pantone, pantone skintone validated & calman verified. With 90w USB-C to synchronizes images, videos, data seamlessly, and charge your mac devices all-in-one cable.\n\nHeld up against BenQ MA320UG 32” 4K 120Hz Nano Gloss Monitor for Mac, both cover the basics equally well, what actually separates them is benq iccsync can be done within one second through the benq display pilot.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Covers 95% p3",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VAvrHrSGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV56DVF1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV56DVF1",
     "description": "BenQ MA320UG 32” 4K 120Hz Nano Gloss Monitor for Mac is a strong alternative worth comparing directly against the top pick. Experience 4K at 120hz for smoother motion and faster on-screen response making everything feel more precise. Connect via thunderbolt 4 daisy chain to extend your mac workspace, and switch between two computers instantly with smart kvm for a smoother creative flow.\n\nBenQ PD2706U Mac-Ready Monitor 27” 4K UHD is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Mac colors in fluid motion",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eoozxwGFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ61BN6Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ61BN6Z",
     "description": "Samsung 27\" ViewFinity S7 (S70H) High-Resolution Monitor is the most affordable pick here that still clears the capability floor for this category. Samsung’s 27\" viewfinity s7 (s70h) high-resolution monitor: delivers exceptional productivity. Reveals greater levels of detail.\n\nBenQ PD2706U Mac-Ready Monitor 27” 4K UHD covers similar ground, though with HDMI and dp ports for a convenient interface is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 27\" viewfinity s7 (s70h) high-resolution monitor",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4126vgVujyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3Y8VM5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3Y8VM5Q",
     "description": "ASUS ProArt Display 27\" 4K OLED USB-C Professional Monitor (PA279CDV), QD-OLED is a strong alternative worth comparing directly against the top pick. 1 ms (gtg) response time for smooth rendering. 1000 Nits peak brightness with vesa displayhdr true black 400 for exceptional contrast and color performance.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "26.5-Inch 4K uhd (3840 × 2160) qd-oled panel with a 120 Hz",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KzAgj1tTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F732KMQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F732KMQQ",
     "description": "ASUS ROG XG32UCWMG 32 Inch 4K 240Hz Glossy OLED G-SYNC Gaming Monitor is the top-tier pick in this comparison. 32-Inch 4K (3840 x 2160) trueblack glossy woled gaming monitor with versatile dual mode (4K@240hz, fhd@480hz). Exclusive new trueblack glossy panel provides a zero-haze surface and exceptionally sharp imagery.\n\nSet next to BenQ PD2706U Mac-Ready Monitor 27” 4K UHD, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32-Inch 4K (3840 x 2160) trueblack glossy woled gaming monitor with versatile dual mode",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418PpmCweHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1ZBTZCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1ZBTZCS",
     "description": "Samsung 37” ViewFinity S8 (S80UD) Series 4K UHD High-Resolution Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 37” viewfinity s8 monitor with 4K uhd resolution reveals crystal-clear excellence with higher pixel density. The additional 5 inches, compared to a 32” display, provides an ergonomic, expanded workspace to boost productivity.\n\nSet next to BenQ PD2706U Mac-Ready Monitor 27” 4K UHD, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 37” viewfinity s8 monitor with 4K uhd resolution reveals crystal-clear excellence with higher pixel density",

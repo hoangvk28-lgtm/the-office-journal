@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51iQV5E+r+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGKSG9V1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGKSG9V1",
     "description": "TATTMUSE Bluetooth Thermal Shipping Label Wireless 4x6 Label Printer is our overall pick in this lineup. Mini thermal printer is designed to free up your workspace. 2026 Upgraded bluetooth wireless printing: the shipping label printer offers wireless bluetooth connectivity that is compatible with iphone and android phone.\n\nWeighing this against HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer, compatible with windows, macos, chrome os and linux systems ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Maximize your space efficiency",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p5K6MV+EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3",
     "description": "HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is a strong alternative worth comparing directly against the top pick. N40 thermal label printer features automatic calibration, smart paper ejection to prevent jams and waste. This shipping label printer ensures seamless USB connectivity with windows (7 and above), macos, linux.\n\nThis thermal printer is designed for both commercial and home use, a detail worth checking closely before choosing between this and TATTMUSE Bluetooth Thermal Shipping Label Wireless 4x6 Label Printer.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Wireless bluetooth connectivity",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41g0vuGXH4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8Y9ZKKZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8Y9ZKKZ",
     "description": "ETIKEZ Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Etikez bluetooth label printer works with the \"labelnize\" app. Windows, mac, and chrome os systems must be connected to a computer via USB cable.\n\nThe thermal label printer is widely compatible with amazon, ebay, shopify, ups, fedex, and usps, a detail worth checking closely before choosing between this and TATTMUSE Bluetooth Thermal Shipping Label Wireless 4x6 Label Printer.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print via bluetooth",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tRCBIQ7LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7WSGCSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7WSGCSH",
     "description": "KNAON Shipping Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Knaon bluetooth shipping label printer enables wireless printing. This printer ensures seamless USB connectivity with macos, windows (7 and above), chromeos, and linux.\n\nAgainst TATTMUSE Bluetooth Thermal Shipping Label Wireless 4x6 Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Bluetooth wireless connection",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FPHmqZLIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888",
     "description": "Nelko Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Download the \"nelko\"app to print via bluetooth on your nelko bluetooth thermal label printer for ios and android. For windows (7 and later), mac os, chrome os, you can connect the desktop label printer via USB cable.\n\nAgainst TATTMUSE Bluetooth Thermal Shipping Label Wireless 4x6 Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Go wireless by bluetooth",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516JTpeV2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7",
     "description": "Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business is a strong alternative worth comparing directly against the top pick. The nulltonex shipping label printer uses direct thermal technology, eliminating the need for ink or toner and reducing maintenance and replacement costs. Connect seamlessly to your phone, laptop or PC via bluetooth or USB.\n\nTATTMUSE Bluetooth Thermal Shipping Label Wireless 4x6 Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High‐quality, energy‐efficient thermal printing",

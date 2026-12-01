@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31685mw+XnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q",
     "description": "3M Desktop Document Holder for Monitor is the top pick in this comparison. Keep your documents upright in front of you for easy viewing. Height-adjustable clip secures documents in portrait or landscape view.\n\n1\" Transparent Acrylic Monitor Memo Board, the real difference worth noting is holds letter or legal-sized documents and folds flat for easy storage.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Keep your documents upright in front of you for easy viewing",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O09yYEPAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQXHVNS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQXHVNS5",
     "description": "1\" Transparent Acrylic Monitor Memo Board is a strong alternative worth comparing directly against the top pick. Transform your cluttered desk into a streamlined workspace with our monitor memo board. Crafted from high-grade, shatter-resistant transparent acrylic, these acrylic note holders offer a sleek, minimalist look that complements any modern office decor.\n\nSet next to 3M Desktop Document Holder for Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Boost productivity & stay focused",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eCiUJ5oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV",
     "description": "TONOS Paper Stand Document Holder is a strong alternative worth comparing directly against the top pick. This tonos document holder for desk offers 7 adjustable viewing positions for typing, reading, studying, proofreading, and transcription. Use this versatile desktop stand as a book holder, book page holder, sheet holder, clipboard stand, recipe holder, or recipe book stand.\n\nAgainst 3M Desktop Document Holder for Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Ergonomic 7-position viewing",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YlcLOB3aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076HGDDHV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076HGDDHV",
     "description": "Adjustable Copy Holder Clip, Flexiable Docments Holder is a strong alternative worth comparing directly against the top pick. Our handy artist supplies holder is crafted with professional grade ABS material. Our bidirectional copy holder clip is not just designed for your art pursuits like drawing or painting, but it also serves as an efficient assistant for office work, ensuring multitasking capability.\n\nSet next to 3M Desktop Document Holder for Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Superior quality",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416OHiL0y0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4FWW58Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4FWW58Z",
     "description": "Chrotopic 2 Pack Clip On Document Holder is a strong alternative worth comparing directly against the top pick. This portable monitor paper stand includes 2 clips for multi-scene use. With a flexible gooseneck design, this adjustable monitor paper stand supports free angle adjustment.\n\n3M Desktop Document Holder for Monitor lands in a similar spot overall, but the deciding factor between the two is equipped with soft foam padding, this laptop paper holding clip stably holds papers tightly.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "2-Piece practical value pack",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ymri+EolL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3QQ7QSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3QQ7QSG",
     "description": "YooNotee 2 Pcs Paper Holder for Typing is a strong alternative worth comparing directly against the top pick. The package includes 2 pcs of mini clip on paper holder for typing, which can meet your daily office needs and make copying documents easier. The mini paper clip holder features foam padding to securely hold papers without damaging your computer screen.\n\nSet next to 3M Desktop Document Holder for Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "What you will receive",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O03Za2zWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5M7VYCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5M7VYCW",
     "description": "TreochtFUN Adjustable Paper Holder Copy Holder, Flexible Rotating Clips is a strong alternative worth comparing directly against the top pick. Ergonomic document holder for typing - professional ABS plastic construction provides durability and stability. 360° Rotatable paper copy holder - features innovative three-joint, four-segment design (superior to standard two-joint clips) allowing adjustable positioning at multiple angles.\n\nAgainst 3M Desktop Document Holder for Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Ergonomic document holder for typing - professional ABS plastic construction provides durability and stability",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CorzSuBXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8PJY7HW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8PJY7HW",
     "description": "QWORK 4 Pack Flexible Document Holder for Monitor is the most affordable pick here that still clears the capability floor for this category. Features multiple hinges on the arm for easy adjustment to various degrees. Crafted from reinforced pp material, these clips are built for stability.\n\nHeld up against 3M Desktop Document Holder for Monitor, both cover the basics equally well, what actually separates them is this set contains 4 black double-sided clips to meet your daily needs.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Flexible viewing angle",

@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21xJ+03Si1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJBWXM66?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJBWXM66",
     "description": "ALFOINE covers the widest output spread in this comparison at its price: standard 5V/9V/12V DC plus Passive PoE at both 24V and 48V, aimed specifically at ISP-style networking gear like fiber ONT/ONU boxes and passive PoE access points that a plain DC-only UPS can't power at all.\n\n3af/at active PoE standard used by many PoE security cameras, so confirming your specific device's PoE type before buying matters more here than on most picks in this comparison.\n\nBest for buyers with a fiber ONT/ONU or passive-PoE networking device specifically, who need output beyond standard DC voltages and are confident their equipment uses passive rather than active PoE.",
     "specs": [
       "Passive PoE 24V/48V plus DC 5V/9V/12V",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CNQauTYFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP693BWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP693BWD",
     "description": "RGTTOTG names a specific, useful capability the ALFOINE pick above doesn't call out: zero-second switchover with no restart needed when mains power drops, meaning a connected router or camera keeps running through the transition rather than briefly rebooting.\n\nAgainst ALFOINE, this pick lists compatibility with a broader device spread including laptops and switches alongside the usual routers and cameras, though it doesn't distinguish passive versus active PoE compatibility as explicitly.\n\nBest for buyers who specifically want a documented zero-downtime power transition and a slightly broader stated device compatibility list, at the same price as the ALFOINE pick.",
     "specs": [
       "PoE 24V, DC 12V/9V, USB 5V outputs",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pHhSDy6PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWC8GVGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWC8GVGZ",
     "description": "CHINTE is the only pick in this comparison built around a LiFePO4 (lithium iron phosphate) battery rather than standard lithium-ion, a chemistry that generally handles more charge cycles over its lifespan and runs cooler, at the cost of being physically larger for the same capacity.\n\nAgainst the ALFOINE and RGTTOTG picks, CHINTE adds a wider PoE voltage range (15V and 24V, versus ALFOINE's 24V/48V) plus a full six-way protection system and an LED capacity indicator most competitors here don't include.\n\nBest for buyers who specifically want the longer-cycle-life LiFePO4 chemistry over standard lithium-ion, and who need 15V PoE output specifically for compatible IP phones or networking gear.",
     "specs": [
       "LiFePO4 battery, 16000mAh, up to 36W",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zzzW2SW3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCV2Q8TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCV2Q8TB",
     "description": "Yuuki is the only pick in this comparison with a clear LCD screen showing real-time status, rather than a simple LED indicator light, so you can see exact battery percentage and active output at a glance rather than guessing from a color-coded light.\n\nAgainst the CHINTE pick above, Yuuki adds USB-C PD fast charging support on top of standard USB-A, useful if you're also using it to top up a phone or tablet, though its PoE output tops out lower at 15V/24V with a lower max wattage per port.\n\nBest for buyers who want at-a-glance visibility into exact battery status via a real screen, and who'll appreciate USB-C PD charging as a secondary use case.",
     "specs": [
       "Clear LCD real-time status screen",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yaJir8URL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WLD32RP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WLD32RP",
     "description": "2Wh) rating is more than double most competitors in this comparison, built from 12 individual lithium-ion cells rather than a single larger pack, which the listing states directly.\n\nAgainst the CHINTE and Yuuki picks, TalentCell trades PoE output entirely (it doesn't offer one) for that much larger capacity and a stated 18W USB-C PD output, plus explicit short-circuit, over-current, and over-charge protection.\n\nBest for buyers who specifically want the largest available capacity in this tier and don't need PoE support, particularly for longer outages or powering multiple standard DC devices at once.",
     "specs": [
       "27000mAh (97.2Wh), 12-cell design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312p5-wC-LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF9QS7LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF9QS7LK",
     "description": "This is the only pick in this comparison whose listing specifically states it can power a router and a modem at the same time, rather than just listing individual device compatibility, thanks to its 60W max output split across five separate ports (USB, 5V DC, 9V DC, and two 12V DC).\n\nAgainst the TalentCell pick above, the 20000mAh (74Wh) capacity is smaller, but the dual 12V DC port design is the real differentiator if your setup needs to back up two separate pieces of equipment from one unit rather than a single high-capacity device.\n\nBest for buyers whose home network setup includes both a modem and a separate router that both need backup power simultaneously, rather than a single combined gateway device.",
     "specs": [
       "60W max output, dual 12V DC ports",

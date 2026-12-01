@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "3,636 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31hCjmkrRXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DDBJHPT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DDBJHPT",
     "description": "For buyers wanting a tempered glass option with a compact corner-fit design Built with a glass platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn price, it comes in below Hemudu Clear Glass Monitor Riser with Height Adjustable Desktop Stand, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "2,507 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21eXbRxogUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071G5KX3X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071G5KX3X",
     "description": "For buyers wanting glass aesthetics with some height flexibility Built with a glass platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "3,636 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31hCjmkrRXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DDBJHPT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DDBJHPT",
     "description": "For buyers wanting a small-footprint glass option specifically for a desk corner Built with a glass platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "2,507 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21eXbRxogUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071G5KX3X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071G5KX3X",
     "description": "For buyers wanting one glass riser flexible enough for multiple device types Built with a glass platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nThe real tradeoff against that pick: Rated capacity assumes evenly distributed weight, not a single point load.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",

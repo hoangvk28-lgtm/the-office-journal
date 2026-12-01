@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X654f0qQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW7MWJD7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW7MWJD7",
     "description": "Bestier Cross Legged Office Chair with Wheels is the top pick in this comparison. Ergonomic design & modern aesthetics: elevate your workspace with this stylish ergonomic criss cross office chair, featuring a sleek pu leather finish and a gracefully curved backrest. Ultimate flexibility for active sitters: embrace the freedom to move with our unique 2-layer design.\n\nSet it next to KOMFOTT Ergonomic Kneeling Chair and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: smooth mobility for dynamic workspaces: stay productive without being tethered to one spot.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Ergonomic design & modern aesthetics: elevate your workspace with",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SJt0rTKgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073ZN7B52?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073ZN7B52",
     "description": "DRAGONN by VIVO Black Ergonomic Kneeling Chair, DN-CH-K01B and is built around ergonomic office chair, positioning it for under 100 buyers specifically.\n\nBetter Posture is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 100, though as with any ergonomic furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Ergonomic Office Chair",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n31uMv+8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089K5ZVVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089K5ZVVR",
     "description": "Luxton Home Ergonomic Kneeling Chair with Extra Padding is a strong alternative worth comparing directly against the top pick. Struggling with back pain and poor posture? Boasting a durable build, this knee chair can be used for working, studying, gaming or reading for many years to come.\n\nIt sits close to Bestier Cross Legged Office Chair with Wheels on paper, so the real decision comes down to a specific detail rather than a big capability gap: love the soothing effect of rocking chairs?\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Struggling with back pain and poor posture",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4175y7iMtCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XY6M923?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XY6M923",
     "description": "Predawn Adjustable Ergonomic Kneeling Chair, Custom Height Rocking Posture is the priciest pick in this lineup. Encourages better posture all day, say goodbye to slouching. Thick cushions for all-day comfort, high-density foam seat and knee pads provide lasting support, while breathable linen fabric keeps you cool and comfortable.\n\nIt sits close to Bestier Cross Legged Office Chair with Wheels on paper, so the real decision comes down to a specific detail rather than a big capability gap: easily adjustable to fit your needs, customize the seat height to fit your body and workspace.\n\nGo with this pick if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Encourages better posture all day, say goodbye to slouching",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E1yXekQbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKZDZX5M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKZDZX5M",
     "description": "VEVOR Ergonomic Kneeling Chair with Backrest & Wheels is a strong alternative worth comparing directly against the top pick. Seat and kneeling pads of the kneeling office chair use foam to support hips and knees for lasting comfort, help resist sagging over time, leather cover is easy to clean and helps maintain shape and color over time. Use this kneeling chair as a posture chair, meditation chair, office chair, or study chair, great for a home office or study area, supports active sitting for working, reading, or relaxing with better focus.\n\nAgainst Bestier Cross Legged Office Chair with Wheels, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: due to the nature of the product, sitting on your knees for a long time may cause discomfort.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Seat and kneeling pads of the kneeling office chair use foam to",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rqAquo+CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJM9TWC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJM9TWC9",
     "description": "GIANTEX Ergonomic Kneeling Chair for Office, Knee Stool Chair w/Adjustable Height and Seat and is built around ergonomic seating option, positioning it for under 100 buyers specifically.\n\nFlexible Height Adjustment is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 100, though as with any ergonomic furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Ergonomic Seating Option",
@@ -362,7 +362,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hMpjmt9ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7HZ6SBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7HZ6SBD",
     "description": "Cross Legged Office Chair, Ergonomic Cloud Criss Cross Desk Chair, Meditation Chair and is built around transform your sitting experience, positioning it for under 100 buyers specifically.\n\nLeg-Friendly Design is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 100, though as with any ergonomic furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Transform Your Sitting Experience",

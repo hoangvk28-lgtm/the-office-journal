@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dyzUQUgBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS82JZFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS82JZFQ",
     "description": "Yomile Mini Vacuum Cleaner is our overall pick in this lineup. This mini car vacuum has a dual mode of blowing and sucking. This cordless car vacuum cleaner features an upgraded high-speed motor, providing powerful performance.\n\nAgainst Levoit Cordless Vacuum Cleaner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "2-In-1 multifunctional mini vacuum cleaner",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41N-KLE7uPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB6B2JWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB6B2JWG",
     "description": "Levoit Cordless Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. Get up to 50 minutes of power with the crevice or pet tool in eco mode, 30 minutes with the vacuum head, and 12 minutes in turbo mode. Powerful suction handles unexpected cleaning tasks with ease, so you stay stress-free.\n\nWeighing this against Yomile Mini Vacuum Cleaner, no more wasting time untangling hair from the brush ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Ready to go whenever",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e9V04eq6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ",
     "description": "BLACK+DECKER dustbuster Cordless Handheld Vacuum is a strong alternative worth comparing directly against the top pick. #1 Brand in hand vacuums* - tackle messes big and small with convenient solutions that make cleaning easy by design. High performance - banish dirt and debris with high-powered suction that helps optimize performance.\n\nYomile Mini Vacuum Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "#1 Brand in hand vacuums* - tackle messes big",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hwji9pb7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67",
     "description": "KMM Handheld Car Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. The electric vacuum cleaner features a built-in 4000mAh battery with a fast-charging port. With just one-click disassembly, you can easily empty the dust cup and clean the vacuum.\n\nSet next to Yomile Mini Vacuum Cleaner, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Rechargeable battery & fast charging",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WtoZYBB5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B006LXOJC0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B006LXOJC0",
     "description": "Black+Decker, Dustbuster AdvancedClean Handheld Vacuum Cordless, Compact Home is a strong alternative worth comparing directly against the top pick. Cordless convenience - portable, rechargeable, lightweight for use around your home and in your vehicle. Multi-surface use removes hair, dirt, debris, and pet hair as stair vacuum for carpet, portable car vacuum, couch vacuum, furniture, and high-traffic areas.\n\nSide by side with Yomile Mini Vacuum Cleaner, the real difference worth noting is compact design - easy to hold when in use and easy to store until you're ready to use again.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "#1 Brand in hand vacs**",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mrnCLIfgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG1NGT9N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG1NGT9N",
     "description": "Cordless Handheld Car Vacuum Cleaner: 7-in-1 & 16000Pa Strong Suction is a strong alternative worth comparing directly against the top pick. The handheld vacuum engineered with premium brushless motor technology generates powerful 16000pa suction to deep clean every inch of your vehicle. Pro 7-in-1 cleaning kits: experience professional cleaning with our advanced car vacuum that includes seven dedicated accessories: brush, blower, and nozzle supporting multiple modes.\n\nSet next to Yomile Mini Vacuum Cleaner, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Handheld vacuum engineered with premium brushless motor technology generates",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31346D81uFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7YS4MW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7YS4MW4",
     "description": "Shark Cyclone PET Handheld Vacuum is a strong alternative worth comparing directly against the top pick. Hypervelocity suction delivers deep- cleaning performance in a compact, lightweight design, ideal for tackling pet hair, carpet, upholstery, car interiors, and everyday messes wherever they happen. 6 lbs, this cordless handheld vacuum is effortless to carry, store, and maneuver from room to room, delivering powerful, reliable cleaning performance without the bulk or hassle.\n\nYomile Mini Vacuum Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Hypervelocity suction delivers deep- cleaning performance in a compact",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41us+ADBfQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5T7MJBN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5T7MJBN",
     "description": "SERVOMASTER Handheld Vacuum Cordless is the most affordable pick here that still clears the capability floor for this category. With its great motor, the car vacuum portable cordless can remove many kinds of fine particles and small debris and help you clean thoroughly. The servomaster car vacuum is cordless and therefore very portable.\n\nThe integrated HEPA filter is removable and washable, which is the main thing that distinguishes this pick from Yomile Mini Vacuum Cleaner.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Great motor, the car vacuum portable cordless can remove",

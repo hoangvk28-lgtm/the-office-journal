@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41Yl3UVTsiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01EZ3C7L2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01EZ3C7L2",
     "description": "From La Crosse Technology, an established clock brand, with atomic radio-controlled time sync and a full calendar display on a backlit screen.\n\nFrom an established clock brand. On price, it's actually priced above SSINI Digital Calendar Dementia Alarm Clock with Day and Date for Elderly, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Radio sync reliability depends on regional signal strength.",
     "specs": [
       "Atomic radio-controlled sync",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41JQmUaahzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DL9LYJJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DL9LYJJT",
     "description": "Explicitly marketed for dementia and memory care, with 15 alarm slots and 5 color options for the display, more configuration than a standard clock offers.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "15 alarms, 5 color display options",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41pMYakghzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJW6NP4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJW6NP4M",
     "description": "A 7 inch large display at a lower price than the dementia-specific SSINI pick, with day and date shown clearly for elderly users who need a simple at-a-glance format.\n\nOn the other side, Fewer alarm slots than the SSINI pick.",
     "specs": [
       "7 inch large display"
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ojv38DwyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C2LL3XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C2LL3XF",
     "description": "A 7 inch calendar clock with 12 alarm options and 5-level auto-dimming, useful for a bedroom setting where screen brightness needs to adjust automatically at night.\n\nThe real tradeoff against that pick: No review history available yet on this specific listing.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "7 inch, 12 alarms, 5-level auto dimming"
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41pMYakghzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJW6NP4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJW6NP4M",
     "description": "Clock with Day and Date for Elderly,7\" Large Display Digital Calendar Clock and is built around hd display & larg font, positioning it for a general-purpose desk accessory buyers specifically.\n\n20 Normal Alarms & 20 Custom Reminders is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for a general-purpose desk accessory, though as with any purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "HD Display & Larg Font",

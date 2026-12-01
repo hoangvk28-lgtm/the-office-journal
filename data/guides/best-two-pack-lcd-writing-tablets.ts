@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4131yLyXeiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Y52L628?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Y52L628",
     "description": "5 inches per unit, with a memory lock button included on both screens at a very low total price.\n\nConfirmed genuine 2-pack in the listing title. On price, it comes in below [2 Pack] LCD Writing Tablet, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.5 inch screens, confirmed 2-pack",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mW8eNlhfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08R6R26VR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08R6R26VR",
     "description": "The same confirmed 2-pack from TIQUS, in a plain black finish for buyers who want two professional-looking screens rather than the lighter color option.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.5 inch screens, confirmed 2-pack",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41wEeIwx-TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFMNCYT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFMNCYT2",
     "description": "Confirmed as a genuine 2-pack at the rare 16 inch large-screen size, appropriate for a household wanting two large writing surfaces for a kitchen and a home office.\n\nOn the other side, Less portable than smaller-size 2-packs.",
     "specs": [
       "16 inch large screens, confirmed 2-pack",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51-zSC1eMrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YQ1ZP5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YQ1ZP5F",
     "description": "Confirmed as a genuine 2-pack at 12 inches, offered in blue and pink, appropriate for parents wanting a matched but distinguishable pair for two children.\n\nThe real tradeoff against that pick: Bright kids' styling not suited to office use.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "12 inch screens, confirmed 2-pack",

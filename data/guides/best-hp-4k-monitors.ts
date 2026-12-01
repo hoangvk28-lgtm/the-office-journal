@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VLfkUL4rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RJNWW3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RJNWW3P",
     "description": "HP 27-inch Monitor with Height Adjust (27f 4K, Natural Silver and Black) is the top pick in this comparison. Ultra high definition 4K: experience cinematic quality with the definition of 4K. Easily adjust your display to the most comfortable position with 100 mm range of travel.\n\nThe gap between this and HP Series 3 27 inch FHD Monitor isn't in the essentials, it shows up in ultra-wide 178° angle viewing with consistent detail and vibrant color.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultra high definition 4K: experience cinematic quality with the definition of 4K",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CcgFbMNwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2KLX2T3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2KLX2T3",
     "description": "HP Series 3 27 inch FHD Monitor is a strong alternative worth comparing directly against the top pick. Enjoy sharp visuals and crystal clear images with the 1920 x 1080 fhd resolution on this 27\" diagonal monitor; see the nuanced differences of color, shadow, and highlights thanks to the enhanced 1300:1 contrast ratio. With a 100hz refresh rate this monitor is capable of clearer details, smoothly moving from frame to frame, allowing for faster split-second reaction time.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Enjoy sharp visuals and crystal clear images with the 1920 x",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41t21pA06FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBD1JTZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBD1JTZ7",
     "description": "HP Series 5 527sa Monitor w/Speakers 94F48AA#ABA is a strong alternative worth comparing directly against the top pick., Monitor designed with sustainability in mind with 85% post-consumer recycled plastics and packaged in recycled materials.\n\nHP 27-inch Monitor with Height Adjust (27f 4K, Natural Silver and Black) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27 Inch ips fhd (1920x1080)",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MVtZhsPTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPL6GRCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPL6GRCZ",
     "description": "HP 324pf 24\" Class Full HD LCD Monitor is a low-cost pick that doesn't skip the essentials.\n\nHP 27-inch Monitor with Height Adjust (27f 4K, Natural Silver and Black) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Number of screens",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eoozxwGFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ61BN6Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ61BN6Z",
     "description": "Samsung 27\" ViewFinity S7 (S70H) High-Resolution Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 27\" viewfinity s7 (s70h) high-resolution monitor: delivers exceptional productivity. Reveals greater levels of detail.\n\nWith HDMI and dp ports for a convenient interface, a detail worth checking closely before choosing between this and HP 27-inch Monitor with Height Adjust (27f 4K, Natural Silver and Black).\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 27\" viewfinity s7 (s70h) high-resolution monitor",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "Dell 27 Monitor S2725QC is the top-tier pick in this comparison. The improved comfortview plus reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nHP 27-inch Monitor with Height Adjust (27f 4K, Natural Silver and Black) lands in a similar spot overall, but the deciding factor between the two is immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Low blue light",

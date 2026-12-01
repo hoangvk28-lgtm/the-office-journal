@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O90iJpE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7",
     "description": "YOSE Computer Tower Stand is our overall pick in this lineup.\n\nPc Stand, Adjustable Computer Tower Stand for Carpet Fits Most PC-Black is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "See full specifications on the product listing"
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sn9jzQPHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5",
     "description": "Pc Stand, Adjustable Computer Tower Stand for Carpet Fits Most PC-Black is a strong alternative worth comparing directly against the top pick. The adjustable width design accommodates most computer cases. 75′′ inch), effectively protecting it from dust, liquid spills, carpet fibers, and moisture.\n\nAgainst YOSE Computer Tower Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Adjustable width",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TseS21yeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH2CZHL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH2CZHL3",
     "description": "Hmseng Computer Tower Stand is a strong alternative worth comparing directly against the top pick. It is essential for cooling the computer and reducing the dust intake.\n\nYOSE Computer Tower Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "A.adjustable width adjustable width design can meet most of PC case",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318uOjWV-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM2VFKV5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM2VFKV5",
     "description": "Suptek Computer Tower Stand, Mobile CPU Rolling Stand is a strong alternative worth comparing directly against the top pick. 8’’ and supports a maximum weight of 110 lbs. Unique design - hollow design at the bottom, to ensure the host good heat dissipation, extend the computer life.\n\nYOSE Computer Tower Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Fits 7.8” to 14” wide PC - our computer",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vEvm6xUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2N9FHMY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2N9FHMY",
     "description": "Computer Tower Stand is a strong alternative worth comparing directly against the top pick. 29\" (49 cm) length provides a stable base for office, gaming, and daily use. 360° Locking swivel casters: equipped with 4 swivel wheels (2 locking), you can glide your PC effortlessly with a gentle push and lock it firmly in place with a single step for safety and convenience.\n\nAgainst YOSE Computer Tower Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Adjustable width for most PC towers",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hfG3I2sgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF434C9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF434C9Q",
     "description": "PUTORSEN Computer Tower Stand with Rolling Caster Wheels is the priciest pick in this lineup. 08\" length) securely holds most desktop computer cases, offering a snug fit that others can't match. Built to last with a robust, high-quality steel frame.\n\nSide by side with YOSE Computer Tower Stand, the real difference worth noting is glide your computer anywhere with four 360 smooth-rolling wheels.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Universal adjustable fit",

@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "8214",
     "imageUrl": "https://m.media-amazon.com/images/I/41RK6qkncSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q",
     "description": "Pre-drilled mounting holes with four included expansion bolts let you anchor this to a desk or the wall behind it, the anti-removal requirement a visible desktop safe needs. An adjustable, removable interior shelf reconfigures for what you're actually storing at the desk.\n\nThree operation indicator lights confirm keypad status, and a carpeted floor protects contents from scratches. Two emergency override keys back up the keypad for forgotten passcodes or dead batteries, requiring 4 AA batteries not included.\n\nGenuine mounting hardware for the anti-removal security a desktop safe needs.",
     "specs": [
       "Mounting hardware included (4 expansion bolts)",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "2876",
     "imageUrl": "https://m.media-amazon.com/images/I/41MIp-c2i2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078WPCQWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078WPCQWK",
     "description": "A slim profile fits either conveniently inside a desk drawer or on a desktop without dominating limited space, and pre-drilled mounting holes with included hardware let you anchor it directly to the drawer or desk surface. A programmable electronic keypad pairs with an included emergency backup key.\n\nA small handle on the door allows quick access during a workday, and 2 live-door bolts with pry-resistant concealed hinges back the security, a conspicuous-avoiding option if you'd rather it not sit visibly on the desktop at all.",
     "specs": [
       "Slim profile, mounting hardware included",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "Pre-drilled mounting holes with included bolts let you anchor this to a desk surface, and a magnetic auto-locking door closes and secures itself the instant you shut it, useful in a busy workspace where you might not remember to manually lock it. Reinforced solid steel construction with dual door locking bolts backs the physical security.\n\n69 inches, this leaves reasonable desktop room for a monitor and keyboard, at the lowest price among the mountable options here.\n\nLowest price among the mountable desktop-appropriate options here.",
     "specs": [
       "Mounting hardware included",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "Pre-drilled mounting holes with two included expansion screws anchor this to a desk cabinet or wall, meeting the anti-removal requirement at the largest capacity in this comparison. A removable shelf lets you split contents into layers, useful for a desktop safe holding a mix of items.",
     "specs": [
       "Mounting hardware included, 0.6 cu ft",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "Two mounting pegs let you hide this on a shelf, wall, or cabinet near your desk rather than leaving it as an obviously visible desktop target, directly addressing the conspicuousness problem.\n\nTwo separate access codes support shared desk access if a coworker occasionally needs entry, and hidden pry-resistant hinges reinforce the concealed placement approach.\n\nSupports two access codes for shared desk use.",
     "specs": [
       "Peg-mounting system for concealed placement",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "298",
     "imageUrl": "https://m.media-amazon.com/images/I/41L5x2i66HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX2969Y8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX2969Y8",
     "description": "A wrong password entered 3 times triggers a 60-second alarm with mute mode, a real deterrent against a coworker attempting to guess the code.\n\nThree unlocking ways, keypad, key, and external battery case, cover recovery scenarios during a workday, though the safe body itself is not fireproof despite the included fireproof bag.\n\nAlarm deterrent specifically addresses a shared-workspace security concern.",
     "specs": [
       "Reserved anchor holes, compact footprint",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "187",
     "imageUrl": "https://m.media-amazon.com/images/I/41BeFzmCRBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F98ZD7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F98ZD7P4",
     "description": "Four pre-drilled mounting holes plus two expansion bolts meet the desktop anti-removal requirement at a compact footprint, with a customizable 3-8 digit password letting you set a longer, harder-to-guess code than a fixed-length keypad allows. Reinforced solid steel wall structure with double solid door bolts backs the security.\n\nA magnetic lock auto-locks for convenience during a busy workday, and two emergency keys back up the keypad, at a small enough size to sit discreetly on a desk corner.",
     "specs": [
       "Mounting hardware included, customizable 3-8 digit password",
@@ -365,7 +365,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3167",
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "A three-wrong-entries lockout triggers a genuine 5-minute cooldown, a real deterrent in a shared office setting against a coworker or visitor attempting to guess your code while you're away from the desk. Reinforced alloy steel with pry-resistant concealed hinges backs the security, though this listing's mounting hardware is not explicitly confirmed the way several other picks here are.\n\nAn automatic interior light and low-battery warning support daily desk use, and an included waterproof/fireproof document bag adds protection for cash or paper items bundled inside.\n\nLockout cooldown deters code-guessing at a shared desk.",
     "specs": [
       "3-wrong-entry lockout (5 min)",

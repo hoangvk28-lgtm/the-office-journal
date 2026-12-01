@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "The Aothia is a simple, clearly sized protector: 23.6 x 13.7 inches of waterproof PU leather, described as guarding against scratches, stains, spills, heat and scuffs, with a non-slip design.\n\nThat size suits a laptop or compact keyboard and mouse rather than a full desk.",
     "specs": [
       "Size: 23.6 x 13.7\"",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CF62OPpgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X",
     "description": "The YSAGi Leather Office Desk Pad Protector is a PU leather pad YSAGi says protects against scratches, stains, spills, heat and scuffs.\n\nThe listing summary doesn't state size. YSAGi has three listings here with the same description, so compare sizes and colors across them.",
     "specs": [
       "Material: PU leather",
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aoSrfEj3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNX4MTB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNX4MTB9",
     "description": "This unbranded protector matches the Aothia's 23.6 x 13.7-inch size in black PU leather with a non-slip design, at about $7 at the time of writing, the lowest price here.\n\nThe brand isn't named in the listing.",
     "specs": [
       "Size: 23.6 x 13.7\"",
@@ -126,7 +126,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oQvh4OHlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B",
     "description": "This YSAGi listing shares the same description as the other two and cost about $4 more at the time of writing, which likely reflects a larger size or different color.\n\nConfirm what the extra cost buys on the listing.",
     "specs": [
       "Material: PU leather",
@@ -156,7 +156,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31g8oYEiMtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5H71DWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5H71DWY",
     "description": "The third YSAGi listing uses the same description at about $10 at the time of writing.\n\nAs with the others, check the size and color it covers before buying.",
     "specs": [
       "Material: PU leather",
@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4167ktE912L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5",
     "description": "This Aothia listing is a larger version, 15.7 inches deep, which Aothia says fits a laptop, mouse and keyboard.\n\nThe full width isn't given in the listing summary; it cost about $4 more than the compact Aothia at the time of writing.",
     "specs": [
       "Depth: 15.7\" (width: check listing)",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mDFhHn2pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1YFS87B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1YFS87B",
     "description": "The LBJFYHJN is a clear PVC mat that protects the desk while keeping its original look visible, with rounded edges and anti-static PVC.\n\nIts size and thickness aren't stated in the listing summary.",
     "specs": [
       "Material: clear PVC, anti-static",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51d4AOe1B8S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086HFPS52?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086HFPS52",
     "description": "The LovePads is the better-specified clear option: 16 x 36 inches of BPA-free PVC, offered in 1.5mm or 2mm thickness, suitable for desks and tables.\n\nIt was the most expensive protector here at the time of writing, still under $20.",
     "specs": [
       "Size: 16 x 36\"",

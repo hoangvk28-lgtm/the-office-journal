@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jbtM+PovL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK",
     "description": "This pad uses two 110mm fans paired with an internal channel design that draws air from the sides and bottom and directs it toward the center of the laptop, which is typically where the CPU sits. A side switch lets you adjust fan speed from off to maximum, and the two fans are large enough to move meaningful air without needing a higher fan count.\n\nTwo large 110mm fans channel air toward the CPU area. On price, it's actually priced above KYOLLY Ultra Slim Laptop Cooling Pad with 2 Quiet Big Fans, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No documented before/after temperature test beyond the manufacturer's own figures.",
     "specs": [
       "Two 110mm adjustable fans",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51PnCXd8jfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XGZKFKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XGZKFKJ",
     "description": "This is an ultra-slim design built around two big fans and a precision metal mesh top, with a rolling wheel controller that lets you dial in wind speed smoothly rather than only offering on and off settings. Five height settings and anti-slip baffles let it double as a laptop stand for typing and viewing angle.\n\nOn the other side, Anti-slip baffles are less substantial than some competitors' designs.",
     "specs": [
       "Two quiet big fans",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51Vorw+d7TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5QT3197?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5QT3197",
     "description": "This pad pairs two strong fans with a metal mesh surface and adds a hideable phone stand on the side, useful if you reference a second screen or take calls while working. Five adjustable height settings and two anti-slip baffles let it work as a general laptop stand in addition to its cooling function.\n\nOn the other side, Phone stand adds a moving part that could wear over time.",
     "specs": [
       "Two strong fans",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41bJENsXGEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SW4RWWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SW4RWWQ",
     "description": "1 inch fans rated at 5 to 15 DB, with speed freely adjustable between 800 and 2000 RPM. 65 pounds it is one of the lightest cooling pads in this comparison, and it folds flat for easy transport in a backpack or briefcase.\n\nThe real tradeoff against that pick: Only 4 height settings versus 5 on some competitors.\n\n65 lbs, easy to carry. On the other side, Lighter build may feel less sturdy under a heavier laptop.",
     "specs": [
       "Two 5.1\" fans, 800-2000 RPM",

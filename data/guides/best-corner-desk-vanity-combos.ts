@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZbBVAvrZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHBF1CTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHBF1CTQ",
     "description": "White L-Shaped Corner Vanity Desk with LED Lighted Mirror & Storage Shelves is our overall pick in this lineup. This vanity desk features an l-shape design that makes full use of your bedroom corners without space constraints in order to maximize closet organization and bedroom storage solutions. The 32\" HD LED lighted mirror provides you with the best illumination, making it easy to create the well suited makeup look.\n\nSide by side with FIONESO Vanity Desk with LED Light Mirror & Power Outlet, the real difference worth noting is canbinet come with sliding doors that push and pull smoothly for easy access.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "L shape corner vanity",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51I0wpMDw3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT2N7ZZV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT2N7ZZV",
     "description": "FIONESO Vanity Desk with LED Light Mirror & Power Outlet is a strong alternative worth comparing directly against the top pick. 2 -In -1 design: with a simple spin, transform the vanity into either an \"l\" shape for a compact and sleek setup or an \"I\" shape for a spacious masterpiece. Fractal design; 2 small drawers allowing you to neatly organize and display your lipsticks, brushes, and other small items.\n\nAll tools and supplies are organized and packaged separately with labels, which is the main thing that distinguishes this pick from White L-Shaped Corner Vanity Desk with LED Lighted Mirror & Storage Shelves.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "2 -In -1 design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jKGkT-Y7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHQ7WR4F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHQ7WR4F",
     "description": "Yanosaku Corner Vanity Desk with Buil-in Speaker is the premium option here, positioned above the rest on price. The corner vanity fits seamlessly into corners, maximizing unused wall space. The vanity desk has built-in speakers to set a cozy vibe, with your favorite tunes keeping you company through makeup and tidying.\n\nWhite L-Shaped Corner Vanity Desk with LED Lighted Mirror & Storage Shelves is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Modern corner design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PsDL5kSDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6WPVG7P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6WPVG7P",
     "description": "FIONESO Vanity Desk with Mirror and Lights is a strong alternative worth comparing directly against the top pick. Make the most of your bedroom corners with this l shaped vanity desk. This 29-inch HD lighted mirror is a notable for your daily beauty routine.\n\nHeld up against White L-Shaped Corner Vanity Desk with LED Lighted Mirror & Storage Shelves, both cover the basics equally well, what actually separates them is no more hunting for an outlet.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "L shape corner vanity",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F5bJMA6NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGFRWH1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGFRWH1Q",
     "description": "HAUOMS Corner Vanity Desk with Mirror Lights & Storage Bench is the most affordable pick here that still clears the capability floor for this category. This corner vanity features a tri-fold HD LED mirror. Maximize your storage with the rotating cabinet!\n\nFits seamlessly into any corner, making it well suited to small spaces, a detail worth checking closely before choosing between this and White L-Shaped Corner Vanity Desk with LED Lighted Mirror & Storage Shelves.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Tri-fold mirror and lights",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51b0A0Ze0SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXFWJKB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXFWJKB9",
     "description": "DWVO 48\" Vanity Desk with Mirror is a strong alternative worth comparing directly against the top pick. Enhance your beauty with our vanity table featuring built-in lights! Make the most of your space with this 48\" l-shaped corner vanity table!\n\nAssemble this makeup table easily with our clear, step-by-step instructions and pre-labeled parts, which is the main thing that distinguishes this pick from White L-Shaped Corner Vanity Desk with LED Lighted Mirror & Storage Shelves.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Customizable lighting",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41I90YT8W5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC6BF21G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC6BF21G",
     "description": "Corner Vanity Desk with Charging Station is a strong alternative worth comparing directly against the top pick. Designed with a space-saving corner layout, this vanity table is well suited to small bedrooms, apartments, and dorm rooms. Featuring 2 USB charging ports and 2 power outlets, allowing you to charge your phone, tablet, and other devices while getting ready.\n\nSet next to White L-Shaped Corner Vanity Desk with LED Lighted Mirror & Storage Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Ample storage space",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ogyX8+CoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2DT1S6H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2DT1S6H",
     "description": "MDGC Corner Vanity Desk with Rotating Mirror and Lights, Glass Top (White) is a strong alternative worth comparing directly against the top pick. The design of the dressing table makes it fit with the corner of the bedroom or cloakroom. In addition, the vanity rotating mirror offers 3 light colors, cold light, natural light, and warm light.\n\nWhite L-Shaped Corner Vanity Desk with LED Lighted Mirror & Storage Shelves is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Unique corner design",

@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "14,970 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Ig2YzI5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT",
     "description": "Logitech's companion software has genuine macOS support for remapping buttons, though some buyers still report needing to adjust natural scrolling separately in System Settings rather than it being handled entirely automatically.\n\nConfirm current driver compatibility with your specific macOS version before buying, since software support can lag slightly behind the very latest OS release.\n\nDual connectivity works reliably with Mac Bluetooth stacks. That said, natural scrolling may need separate manual adjustment.",
     "specs": [
       "Dual 2.4GHz and Bluetooth",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "13,635 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nb5ALnDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S",
     "description": "Shares the same brand's macOS companion software approach in a more compact body, useful for Mac users with smaller to average hands.\n\nAs with its larger sibling, expect to manually configure natural scrolling and confirm current driver support against your macOS version rather than assuming automatic, effortless compatibility.",
     "specs": [
       "Dual 2.4GHz and Bluetooth",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PGrLfkUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS",
     "description": "A budget wireless option that generally pairs fine with a Mac's Bluetooth stack for basic pointing and clicking, though it does not include Mac-specific companion software for advanced button mapping.\n\nExpect to map any extra buttons manually through System Settings rather than a dedicated app, and confirm natural scrolling behavior after pairing.",
     "specs": [
       "Bluetooth and wireless dongle options",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "15,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31rCoH07kzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC",
     "description": "Set expectations that this is a core-function pick rather than one with deep macOS-specific customization, and manually verify scroll direction and button behavior after pairing.\n\nThe standout detail is that rechargeable battery. Balancing that out, no dedicated macOS software for advanced customization.",
     "specs": [
       "2.4GHz wireless receiver",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "53,313 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31z5JT0yL+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC",
     "description": "4GHz dongle pairs reliably with a Mac's USB-A port for basic pointing and clicking, at the lowest price in this guide, though it has no dedicated macOS software for advanced button mapping.\n\nExpect to configure natural scrolling and any extra buttons manually, and note this is right-hand specific with no left-handed version available.",
     "specs": [
       "2.4GHz USB-A dongle",
@@ -334,7 +334,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "461 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41DVlxxe4WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVD5RTZ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVD5RTZ5",
     "description": "A 6-button layout gives more Mac shortcut remapping options than most picks in this guide, from a brand with cross-platform software support, though macOS-specific driver behavior should be verified on the current listing.\n\n0-star rating are worth weighing against the premium price and extra button count.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "6 programmable buttons",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "57 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31ttLEqu0hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GNMPGM7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GNMPGM7G",
     "description": "Explicitly sized for small to medium hands with a very strong review rating, though on a small sample size, and it pairs with a Mac's Bluetooth or dongle stack for basic functions without dedicated macOS software.\n\nConfirm the specific wireless method and current driver behavior on the listing before buying, since this wasn't independently verified for advanced macOS features.",
     "specs": [
       "Explicit small/medium hand sizing",
@@ -393,7 +393,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "3,694 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31vAjZuq+pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB",
     "description": "A wired USB connection plugs directly into a Mac without any pairing steps at all, avoiding Bluetooth reconnection quirks entirely, with adjustable DPI included at a low price.\n\nIt has no dedicated macOS companion software, so expect to configure natural scrolling and any extra buttons manually through System Settings.\n\nThat said, no dedicated macOS software for advanced customization.",
     "specs": [
       "Wired USB connection",

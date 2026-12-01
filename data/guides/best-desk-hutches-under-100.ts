@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pStrUlb3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVBKDDTR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVBKDDTR",
     "description": "9 ft heavy-duty extension cord with 2 AC outlets, 1 USB, and 1 USB-C port, the most complete power setup in this comparison, and it supports dual-way installation so cables route either outward for easy access or inward to stay hidden behind the grid panel. Its 3-level adjustable height clearance of 20, 24, or 28 inches accommodates monitors up to 32 inches at an ergonomic eye level.\n\nCompared to the Tangkula pick below, this one adds a genuine 100 lb total static load capacity backed by a premium steel frame, roughly double what most picks in the lower tiers claim, plus 2 anti-tip safety straps for extra security. The asymmetric layout with a heavy-duty grid panel and 4 bonus S-hooks gives you headphone and accessory storage that a plain shelf design can't match.\n\nBest for buyers who want the most complete power setup and highest weight capacity in this category.",
     "specs": [
       "100 lb static load capacity, steel frame",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qlPecCUNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4D1QJB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4D1QJB9",
     "description": "This hutch's 5-tier design pairs built-in outlets with an integrated light strip, giving you both power access and ambient lighting for displaying items or working in lower-light conditions. 3 inch SANYOUNG pick above, making it a better fit for narrower desks.\n\nCompared to that top pick, this one costs about $30 less while still including genuine outlet access and lighting, though it drops the height-adjustable clearance and the 100 lb load rating in exchange for a smaller footprint and 5 distinct storage tiers instead of 3. The wooden construction with a white or black finish option adds some styling flexibility the metal-frame SANYOUNG pick doesn't offer.\n\nBest for buyers with narrower desks who still want power access and lighting.",
     "specs": [
       "5 tiers, 30in wide wooden construction",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41seRZnMN7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHGMWMC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHGMWMC6",
     "description": "9 inch wide, 2-tier layout combines outlets and a light strip in the most affordable powered pick in this comparison, undercutting the Aetheris pick above by $13 while still offering genuine plug-in convenience. Its wooden storage rack design keeps the footprint compact for smaller desks.\n\nCompared to the Aetheris pick, this one trades 3 fewer tiers for a lower price, making it the better choice if you don't need extensive vertical storage and mainly want the power and lighting features without paying for extra shelving you won't use. The display shelf rack design still accommodates books, decor, or small electronics on its upper tier.\n\nBest for buyers who want powered features without paying for extra shelf tiers.",
     "specs": [
       "2 tiers, 29.9in wide wooden construction",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a21yjWaKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD2Q5NMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD2Q5NMM",
     "description": "This hutch's 6 storage shelves and 3-tier organizer design fit monitors up to 32 inches without needing built-in power or lighting, making it the choice for buyers who specifically want maximum passive storage over powered features. At 37 inches wide, it offers more overall shelf area than either powered pick in this comparison.\n\nCompared to the HOOBRO and Aetheris picks, this one skips outlets and lighting entirely, which keeps the price competitive with those powered picks while delivering more raw shelving. Its wooden desk hutch construction with a countertop-hutch layout suits buyers who already have power solved elsewhere on their desk.\n\nBest for buyers who want maximum shelf storage without paying for power features they won't use.",
     "specs": [
       "6 shelves, 37in W, fits monitors up to 32 inches",

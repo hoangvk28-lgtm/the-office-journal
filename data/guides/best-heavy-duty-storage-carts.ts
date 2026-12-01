@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4108WdH5r5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CK3DPPN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CK3DPPN",
     "description": "MaxWorks Heavy Duty 2‐Shelf Service Cart 500 lb Capacity Polypropylene Utility is the top pick in this comparison. Constructed from lightweight, commercial-duty polypropylene to ensure resistance against rust, stains, scratches, and dents. The cart is designed for user convenience, making it easy to clean and assemble.\n\nAgainst WDT 990Lbs Capacity Heavy Duty Rolling Utility Cart, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Durable material",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514WqRn+3yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B891FPBY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B891FPBY",
     "description": "WDT 990Lbs Capacity Heavy Duty Rolling Utility Cart is a strong alternative worth comparing directly against the top pick. 990Lbs capacity & anti-rust : wdt this commercial grade rolling utility cart is constructed from high quality industrial strength metal, and equipped with 1 inch diameter poles. 360° Silent casters: the 3 tier rolling cart is designed with 4 silent casters; it transports heavy loads swiftly and smoothly.\n\nThe gap between this and MaxWorks Heavy Duty 2‐Shelf Service Cart 500 lb Capacity Polypropylene Utility isn't in the essentials, it shows up in this mobile cart comes with a convenient handle push-bar, a ventilated basket, 3pcs shelving liners and 6 hooks.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "990Lbs capacity & anti-rust : wdt this commercial grade",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41om5dTmxaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRGNKHVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRGNKHVW",
     "description": "YASONIC 3 Tier Rolling Cart is the most affordable pick here that still clears the capability floor for this category. 100% Metal, sturdy and durable, 110 lbs high load-bearing: the h shape dual column ensures the rolling carts with wheels are stable whether they are carrying heavy loads or moving. A solid and finely engineered structure paired with large, premium heavy-duty wheels ensure this metal rolling cart with wheels glides smoothly and stays steady even when loaded with heavy items.\n\nMaxWorks Heavy Duty 2‐Shelf Service Cart 500 lb Capacity Polypropylene Utility lands in a similar spot overall, but the deciding factor between the two is the rolling storage cart organizer is treated with a proven epoxy high-temperature baking process, resulting in an odorless, smooth, and chip-resistant finish that matches your space.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "100% Metal, sturdy and durable, 110 lbs high load-bearing",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tvTyCrPmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHRHL3XD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHRHL3XD",
     "description": "Blomoba Folding Wagon Cart with Wheels is a strong alternative worth comparing directly against the top pick. Our foldable wagon has 220lbs load capacity. 360° Wheels & flexible handle: equipped with 360° rotatable wheels, this collapsible wagon ensures easy and smooth control.\n\nMade with a high-strength carbon steel frame and high-quality 300d oxford fabric, this portable wagon is built to last and is water-resistant and scratch-resistant, which is the main thing that distinguishes this pick from MaxWorks Heavy Duty 2‐Shelf Service Cart 500 lb Capacity Polypropylene Utility.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Heavy duty & large storage",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41es7T-nhtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSNCWX95?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSNCWX95",
     "description": "ELAFROS 3-Shelf Heavy Duty Rolling Utility Cart is the top-tier pick in this comparison. Who doesn’t love products with long lifespans? 3x36 inches, effortlessly supports up to 500 lbs, making it a versatile choice for a variety of needs.\n\nMaxWorks Heavy Duty 2‐Shelf Service Cart 500 lb Capacity Polypropylene Utility lands in a similar spot overall, but the deciding factor between the two is benefit from 4 swivel casters, of which 2 are lockable, this cart ensures effortless navigation even in confined spaces.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "High quality sturdy foam construction",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412Uv9aLeFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XB5Z5QT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XB5Z5QT",
     "description": "ELAFROS 2-Tier Utility Rolling Cart is a strong alternative worth comparing directly against the top pick. Equipped with four swivel casters, two of which are lockable, this cart ensures effortless navigation even in confined spaces. Our service cart ergonomic push handle is molded into top shelf with a built-in storage compartment, which provides optimum hand placement and pushing height to improve control & worker safety.\n\nThis cart can be used in various places, which is well suited to the warehouse, the classroom, garages, offices, it departments, cleaning crews, gardeners, filmmakers, or anywhere you have storing and transporting needs, a detail worth checking closely before choosing between this and MaxWorks Heavy Duty 2‐Shelf Service Cart 500 lb Capacity Polypropylene Utility.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "well suited size and storage weight",
@@ -378,7 +378,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41x8pA5Z93L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKT4X669?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKT4X669",
     "description": "BolDuck Heavy Duty Utility Cart is a strong alternative worth comparing directly against the top pick. & 990Lbs capacity: this rolling utility cart made of high quality strength metal with a chrome plated, it offers exceptional resistance to rust and oxidation. This heavy duty cart comes with a convenient handle push-bar, a ventilated basket, 3pcs shelving liners and 6 hooks.\n\nThis 3 tier rolling cart with wheels is easy to store and transport, great for storing and transporting bulky loads, a detail worth checking closely before choosing between this and MaxWorks Heavy Duty 2‐Shelf Service Cart 500 lb Capacity Polypropylene Utility.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "& 990Lbs capacity: this rolling utility cart made",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mec3DWrGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNDRBV11?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNDRBV11",
     "description": "HIKEMOON 34'' Extra Long Folding Portable Wagon Cart is a strong alternative worth comparing directly against the top pick. Featuring a patented design, this wagon is 50% longer than standard wagons. Built with a sturdy metal frame that supports up to 360 lbs, this collapsible wagon is durable.\n\nSide by side with MaxWorks Heavy Duty 2‐Shelf Service Cart 500 lb Capacity Polypropylene Utility, the real difference worth noting is the 3-section adjustable handle extends up to 42\", adapting to different heights for greater comfort.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Patented design, this wagon is 50% longer than standard",

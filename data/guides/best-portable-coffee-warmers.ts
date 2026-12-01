@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417sCYQ-ZAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR4RMPYF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR4RMPYF",
     "description": "12V Car Heating Cup Travel Coffee Maker Cup Insulated Water Heater Mug is our overall pick in this lineup. Constant temperature technology - 12v travel kettle mug is only an insulated heating cup, it can only heat the water and maintains a temperature of 60°c, cannot boil the water to 100°c. High quality car kettle - the heating cup’s outer case is made of high quality stainless steel material with pp plastic inside, which is safe to drink the boiled water, durable and easy to clean with long service life.\n\nSet next to House Gem Coffee Mug Warmer for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Constant temperature technology - 12v travel kettle mug is only an insulated heating cup",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41o33HFMUKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9",
     "description": "House Gem Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. 3 Temperature settings & fast heating: choose 130°f, 150°f, or 176°f to quickly heat coffee, tea, milk, or cocoa and keep it at your preferred temperature. The large high-temperature-resistant glass surface fits most flat-bottom ceramic, glass, and stainless-steel mugs.\n\nSet next to 12V Car Heating Cup Travel Coffee Maker Cup Insulated Water Heater Mug, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "3 Temperature settings & fast heating",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NhjtlrpXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6MVZVDQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6MVZVDQ",
     "description": "FVPE Car Electric Kettle with Boil & Keep Warm for Commute/Travel, 450ML is a strong alternative worth comparing directly against the top pick. This fvpe car kettle features automatic 12v/24v voltage recognition for plug-and-play operation. This travel electric kettle comes with boiling and heat preservation functions, with adjustable temperature ranging from 86°f to 203°f.\n\nSet next to 12V Car Heating Cup Travel Coffee Maker Cup Insulated Water Heater Mug, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Fvpe car kettle features automatic 12v/24v voltage recognition for plug-and-play operation",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vQGjaNKmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9N8Y3WL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9N8Y3WL",
     "description": "HouseGem Large Candle Warmer Plate is a strong alternative worth comparing directly against the top pick. Cup coffee warmer uses v0 flame-retardant material, LED light prevent accidental touches. Just plug it in and press the button, our electric coffee cup warmer warms drinks like milk, coffee, and tea safely, allowing you to enjoy candle scents without fire worries.\n\nSide by side with 12V Car Heating Cup Travel Coffee Maker Cup Insulated Water Heater Mug, the real difference worth noting is mug warmer better for flat-bottomed.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Safety material usage",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZaybQrcTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H67ZT8XL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H67ZT8XL",
     "description": "5oz (Black) is a strong alternative worth comparing directly against the top pick. This lingyoky 12v kettle offers 2 versatile modes. Built for the road, warmth wherever you go: widely compatible with 12v-24v cigarette lighter ports in sedans, trucks, and RVs, simply plug in and heat.\n\nSet next to 12V Car Heating Cup Travel Coffee Maker Cup Insulated Water Heater Mug, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Precise temperature control for your drinking needs",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312fMcsdRUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX16RFK5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX16RFK5",
     "description": "Portable Bottle Warmer for Travel, Fast Heating & Milk Warmer On The Go is the top-tier pick in this comparison. This portable milk warmer heats 2oz of milk to 104°f in 2 minutes or refrigerated milk to 113°f in under 5 minutes. 5-second long press, then tap to adjust temperature.\n\n149°F pasteurization for 30 minutes: more than a bottle warmer, it doubles as a mini sterilizer, which is the main thing that distinguishes this pick from 12V Car Heating Cup Travel Coffee Maker Cup Insulated Water Heater Mug.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Portable milk warmer heats 2oz of milk to 104°f in 2 minutes",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317Kx5quaNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DQK7H15?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DQK7H15",
     "description": "A distinct touch pad with four customizable touch keys and a gesture pad sets this apart from standard button-only layouts, aimed at younger artists wanting a modern, intuitive control scheme. The battery-free stylus delivers 8192 pressure levels for smooth, natural strokes.\n\nThe 10x6 inch active area is spacious for detailed work, and the reversible Type-C port ensures a stable connection either way it's plugged in. VEIKK backs it with a 1-year hardware warranty, lifetime free driver updates, and includes 8 replacement nibs, an OTG connector, artist glove, and pen pocket.",
     "specs": [
       "10x6in area, touch pad + 4 touch keys",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FbOAc2veL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7",
     "description": "The stylus here runs a genuine 16,384 pressure levels, double the 8192 still common at this price point, with 60 degrees of tilt and no battery or charging required. Eight customizable shortcut keys sit on both sides for right- and left-handed layouts.\n\n0 and above through the XPPen Tools app, which adapts to different phone aspect ratios automatically. At just 8mm thin, it packs into a bag easily, and the box includes a stand, glove, and both USB-C and USB-A cables for broad host compatibility.",
     "specs": [
       "16,384 pressure levels, 60° tilt",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cr5QigdUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078YR2MTF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078YR2MTF",
     "description": "At just 2mm thick, the StarG640 is one of the slimmest entry tablets available, built for portability over a large working area. The battery-free PN01 stylus needs no charging, and Chromebook support specifically covers Google Jamboard, Google Keep, and Google Canvas workflows.\n\nThis is a mouse-replacement tablet more than a professional illustration device, aimed at e-signatures, remote work, and light sketching rather than detailed digital art. It works across Word, PowerPoint, OneNote, and Zoom for annotation and note-taking use cases.",
     "specs": [
       "6x4in area, 2mm thick",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VNZjRAQ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX",
     "description": "41 pounds, the H640P is built specifically to travel between home, work, and class without weighing down a bag. The battery-free PW100 stylus delivers 8192 pressure levels with side buttons that switch between pen and eraser instantly.\n\nLeft-handed support is built in, making this a flexible first tablet for signing documents, note-taking, or entry-level digital art.",
     "specs": [
       "6x4in active area, 8192 pressure levels",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hEzYb5kkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2",
     "description": "25 inch working area gives real room to work in, and the battery-free PW100 stylus supports plus-or-minus 60 degrees of tilt for genuine shading gestures, not just line weight. Twelve programmable press keys plus sixteen soft keys is an unusually deep shortcut set for this price tier.\n\nThe symmetrical design supports left-handed use via a 180-degree driver rotation, and phones connect over OTG (though iPhone/iPad are not supported, and Samsung Galaxy S-series cursor display has a known limitation). Compatible with Windows, macOS, Android, and Linux via Xorg specifically, not Wayland.",
     "specs": [
       "10x6.25in area, 12+16 hot keys",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dtlYXBOIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LM73Q4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LM73Q4J",
     "description": "0 wireless pairs with a spacious 10x6 inch active area, larger than most wireless competitors in this class. The X3-Smart-Chip stylus delivers 8192 pressure levels with 60-degree tilt for subtle line and shading control.\n\nBoth USB wireless receiver and wired connection options are included for reliability, and the well-balanced surface texture provides smooth, consistent drag control. 0+, and Chrome OS, working with Photoshop, SAI, Painter, Krita, and Blender 3D among others.",
     "specs": [
       "10x6in area, wireless Bluetooth 5.0",

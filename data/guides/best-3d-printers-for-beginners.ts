@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LohHrfLiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H94B2NCD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H94B2NCD",
     "description": "AOSEED AI 3D Printer for Kids is the top pick in this comparison. Pla comes in multiple colors, but this printer supports single-color printing only. A home toy factory with endless diy fun: this mini 3D printer brings a toy factory home, helping families make new toys without extra store trips.\n\nSide by side with Bambu Lab A1 mini 3D Printer + LED Lamp Kit, the real difference worth noting is designed as a 3D printer for kids, it makes every project simple.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Pla comes in multiple colors",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CPkZdKzaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQMJ8QQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQMJ8QQT",
     "description": "Bambu Lab A1 mini 3D Printer + LED Lamp Kit is a strong alternative worth comparing directly against the top pick. A1 mini + LED lamp kit for creative light projects: bring your ideas to life with the included LED lamp kit. Access makerworld’s huge library of ready-to-print models, manage prints through the bambu handy app, and enjoy a connected ecosystem designed to make 3D printing easier, smarter, and more enjoyable.\n\nAgainst AOSEED AI 3D Printer for Kids, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "A1 mini + LED lamp kit for creative light",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eiIgTaoqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R",
     "description": "Entina TINA2C 3D Printer for Kids & Beginners is a low-cost pick that doesn't skip the essentials. Tina2c mini 3D printer is designed for first-time users and kids, with guided setup through the poloprint cloud app. Powered by the poloprint cloud app, users can access ai-powered search, photo-to-print features, and 20+ creative modules.\n\nAOSEED AI 3D Printer for Kids is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easy start, beginner friendly 3D printer",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-I7mYKWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B",
     "description": "FLASHFORGE AD5X Multi-Color 3D Printer is a strong alternative worth comparing directly against the top pick. Bring your creations to life with vibrant, multi-color prints. Enjoy smooth, uninterrupted prints with the advanced 1-click auto leveling feature that automatically calibrates your print bed for optimal results every time.\n\nSet next to AOSEED AI 3D Printer for Kids, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Vivid multi-color printing",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A3M5FgZTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHJGFVSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHJGFVSL",
     "description": "FLASHFORGE Adventurer 5M 3D Printer is a strong alternative worth comparing directly against the top pick. Full-auto one-click leveling calibrates and levels the bed properly, making you a well suited first layer for every 3D print.\n\nSide by side with AOSEED AI 3D Printer for Kids, the real difference worth noting is vibration compensation, eliminating ghosting in prints.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Succeed with a well suited first layer",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NuOeL0pnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD7F2BH9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD7F2BH9",
     "description": "Creality Ender 3 V3 SE Beginner-Friendly 3D Printer with Auto Leveling is a strong alternative worth comparing directly against the top pick. 250Mm/s high-speed printing: print at speeds of up to 250mm/s with 2500mm/s2 acceleration, helping you complete prototypes, functional parts, and everyday projects more efficiently. Designed for a fast and straightforward setup, the ender 3 v3 se can be assembled in just a few simple steps.\n\nAgainst AOSEED AI 3D Printer for Kids, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "250Mm/s high-speed printing: print at speeds of up to 250mm/s with 2500mm/s2 acceleration",

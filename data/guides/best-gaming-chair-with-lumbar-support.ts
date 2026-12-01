@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "77,842 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eBv4NHyWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MRZ02TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MRZ02TL",
     "description": "The Homall in white is the most widely reviewed chair here, and a reasonable default if a movable pillow is enough: removable lumbar and headrest pillows, recline from 90 to 155 degrees and a rocking function, rated for 300 lb.\n\nThe pillow can be moved or removed, which suits people with fairly average proportions who just want some support in the small of the back.\n\nA strap-on pillow is less precise than a built-in mechanism and can shift as you move. If you want support that stays put, the Fizzin or Synorla cost a little more.",
     "specs": [
       "Lumbar: removable pillow",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "3,517 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416C7AvAoJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4Q7M3VC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4Q7M3VC",
     "description": "This Homall variant swaps the plain pillow for a USB-powered massage lumbar pad and adds a pull-out footrest, at the same price as the standard Homall at the time of writing.\n\nIt lists a BIFMA-certified base, a Class 3 gas lift, high-density foam and a 330 lb rating.\n\nIt reclines only to 135 degrees, and a massage pad is a comfort feature rather than a way to position support more precisely. The USB pad needs a power source.",
     "specs": [
       "Lumbar: USB massage pad",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "367 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41uXzrx44BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVXRZJ12?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVXRZJ12",
     "description": "The GTPLAYER Pearl White is the pick if armrest comfort matters: its padded armrests extend from elbow to wrist, which few chairs here offer.\n\nIt has removable lumbar and headrest pillows, a footrest, thick foam that GTPLAYER says will not collapse, and a metal frame.\n\nIts 250 lb rating is the lowest here, and it has fewer buyer reviews than the Homall chairs.",
     "specs": [
       "Lumbar: removable pillow",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "125 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41xOPlvRbAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHWLZF39?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHWLZF39",
     "description": "The Kslysuty is the lowest-priced chair here and packs in a lot: a plush pocket-spring cushion, massage lumbar support, a pull-out footrest and a 400 lb rating on a steel-and-wood frame.\n\nIt is one of the few budget chairs rated to 400 lb.\n\nIt has relatively few buyer reviews, the lumbar is a massage pad rather than an adjustable mechanism, and the listing does not give a warranty.",
     "specs": [
       "Seat: pocket spring",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "no rating data yet",
     "imageUrl": "https://m.media-amazon.com/images/I/418u8mAj3QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLX92FFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLX92FFH",
     "description": "The N-GEN Carbon Black is a new listing with a reinforced lumbar pillow, an adjustable headrest, a pull-out footrest and linkage armrests that move with you.\n\nIt lists an SGS-rated gas lift, breathable PU leather, a stainless frame, a 300 lb rating and a one-year warranty.\n\nIt had no buyer ratings at the time of writing, so its specifications are promising on paper but unproven.",
     "specs": [
       "Lumbar: reinforced pillow",
@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "530 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41k6biuoUcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG547?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG547",
     "description": "The Fizzin is the value pick for adjustable lumbar: a built-in mechanism that moves 3.15 inches up and down and 1 inch forward and back, so it can be set to your lower back and stays there.\n\nIt is a mesh chair with an adjustable headrest, rated for 400 lb with a one-year warranty, and it has a solid buyer record.\n\nIt reclines only to 125 degrees, the least here, and mesh feels firmer than padded leatherette.",
     "specs": [
       "Lumbar: 3-way adjustable (3.15\" up/down, 1\" in/out)",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "1,342 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yzPz0cKLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VPSQM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VPSQM7",
     "description": "The CAPOT has the finest lumbar adjustment here: an 8-level micro-adjustable system. CAPOT claims it reduces lower-back pressure by up to 50 percent; that is a manufacturer claim we cannot verify.\n\nIt adds a 3D headrest, flip-up arms, a three-angle recline lock, a 19.3 x 20-inch mesh seat, BIFMA X5.1 certification per the listing, and a five-year warranty.\n\nIt is the most expensive chair here at the time of writing, and buyer feedback is a little less positive than for most picks.",
     "specs": [
       "Lumbar: 8-level micro-adjustable",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41V0i160vFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGK4LBX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGK4LBX9",
     "description": "The Synorla is the simpler adjustable option: a mesh chair with lumbar that sets at three heights, 90-degree flip-up arms and 3-inch foam.\n\nSynorla lists a fit for users from 5 feet 5 inches to 6 feet 2 inches, a 330 lb rating, recline to 135 degrees and about 15 minutes of assembly.\n\nThree height positions are coarser than the Fizzin's continuous range or the CAPOT's eight levels, and the listing does not give a warranty.",
     "specs": [
       "Lumbar: 3-level height adjustment",

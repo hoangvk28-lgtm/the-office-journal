@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51m8DcjqrzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QXJN1RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QXJN1RK",
     "description": "This is the only pad in our research pool whose stated compatible range, 11 to 14 inches, is centered on the 13-inch class rather than treating it as the small end of a much larger range. Two blue LED fans and a metal mesh surface handle the cooling function.\n\nCompatible range centered on 13-inch laptops. On price, it comes in below Kootek Laptop Cooling Pad Cooler Stand with 5 Quiet Fans, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not suited to larger laptops if you upgrade later.",
     "specs": [
       "11-14 inch compatible range",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "This pad's stated 12-17 inch range technically covers 13-inch laptops at the smaller end, and its 5-fan spread (with selectable 1, 4, or 5-fan modes) gives a wider coverage area that's more likely to reach a compact laptop's vents than a single centered fan would.\n\nOn the other side, Bulkier than pads sized specifically for smaller laptops.",
     "specs": [
       "12-17 inch range",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Stated to cover 12 to 17 inches, this pad's 3-fan design and USB-only power make it a reasonably sized middle-ground option for a 13-inch laptop, more compact than the widest-range pads while still offering real airflow.\n\nOn the other side, USB-A cable, Type-C needs a separate adapter.",
     "specs": [
       "12-17 inch range",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "6 inches, larger than most other picks in this guide, so a 13-inch laptop sits well below the intended range. It's included here as an honest caveat: a smaller laptop will physically fit on this larger pad's surface, but the fan placement is optimized for wider chassis.\n\nThe real tradeoff against that pick: Stated size range starts above 13 inches, oversized for this laptop class.\n\nOn the other side, Bulkier to carry than the size-appropriate picks above.",
     "specs": [
       "Stated for 15.6-17 inch, larger than a 13-inch laptop needs",
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51uaAp0-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV",
     "description": "6 inches, this pad sits between the tightly 13-focused Coolertek pick and the wider-range options, a reasonable middle ground. Its 5-fan honeycomb mesh (1 small, 4 large) provides solid coverage across the stated range.\n\nOn the other side, No USB-C option.",
     "specs": [
       "12-15.6 inch range",
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51cdB-ugjML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2",
     "description": "This pad's stated 12-17 inch range covers 13-inch laptops at the smaller end, and its standout feature is 7 height settings, the widest ergonomic range among the picks in this guide. Six fans with independently controllable groups add flexibility.\n\nOn the other side, Not explicitly marketed as small-laptop-focused.",
     "specs": [
       "12-17 inch range",

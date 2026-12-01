@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,705",
     "imageUrl": "https://m.media-amazon.com/images/I/41vOA84B1YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I",
     "description": "Vaultz specializes in locking storage products, and this box's key lock mechanism is more robust than a basic latch, appropriate for deterring casual access to sensitive documents at home or in a shared office.\n\nGenuine key lock, not just a latch. On price, it comes in below Vaultz Portable File Box with Handle, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Key loss requires a replacement lock, not a simple reset.",
     "specs": [
       "Key lock mechanism",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,935",
     "imageUrl": "https://m.media-amazon.com/images/I/31tgxXrxOrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000K3GBGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000K3GBGY",
     "description": "This premium Vaultz box uses two separate locking points rather than one, more resistant to prying open at a single weak point than a single-lock design, at the highest price in this comparison.\n\nOn the other side, Heavier overall construction.",
     "specs": [
       "Dual lock mechanism",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "81",
     "imageUrl": "https://m.media-amazon.com/images/I/41VTQqtPRTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2TTGLDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2TTGLDX",
     "description": "This box uses a combination lock rather than a key, eliminating the lost-key risk entirely in favor of a code you set yourself, though you should verify the reset process before relying on it, since combination locks can occasionally jam or require a factory-reset procedure if forgotten.\n\nOn the other side, Not safe-grade security.",
     "specs": [
       "Combination lock, no key needed",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "7,808",
     "imageUrl": "https://m.media-amazon.com/images/I/419pjtp0ZDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005T7XNDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005T7XNDK",
     "description": "Honesty note: this box uses a basic latch closure, not a genuine key or combination lock, included here for buyers who searched 'lockable' but whose actual need is simply a secure-closing lid rather than a true locking mechanism.\n\nThe real tradeoff against that pick: Not a genuine key or combination lock.\n\nOn the other side, Misleading if you specifically need real security.",
     "specs": [
       "Basic latch, not a genuine lock",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,820",
     "imageUrl": "https://m.media-amazon.com/images/I/41U02LvHAEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TQ6HY4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TQ6HY4J",
     "description": "Honesty note: also not a genuine lock, this double-latch closure is more secure against accidental opening than a single latch, but doesn't restrict deliberate access the way a key or combination lock does.\n\nOn the other side, Doesn't restrict deliberate access.",
     "specs": [
       "Double latch, not a genuine lock",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gREd2DPWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLNHSC5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLNHSC5X",
     "description": "SKYDUE Black Office Supplies Set is the strongest all-around choice here. Black desk accessories include a variety of essential office supplies, such as staplers, tape dispensers, scissors, stapler removers, clips, paper clips, offering your needed for an organized workspace. Black stapler and tape dispenser set are made from durable, high-quality plastic and metal materials, ensuring long-lasting use.\n\nAgainst SKYDUE Pink Desk Accessories 11Pcs with Rotating Pen Holder for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Black desk accessories include a variety of essential office supplies",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417USXYYpBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHXDDQK3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHXDDQK3",
     "description": "SKYDUE Pink Desk Accessories 11Pcs with Rotating Pen Holder for Desk is a strong alternative worth comparing directly against the top pick. Pink office supplies are made from high-quality materials including metal, plastic, and acrylic. The office supplies sets are designed to be both elegant and functional.\n\nSKYDUE Black Office Supplies Set is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Desk organizers and accessories set",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YcarBhEvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9RWQSCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9RWQSCG",
     "description": "7Pcs White Office Supplies Set is a strong alternative worth comparing directly against the top pick. Universal sleek desk supplies for men & women - featuring timeless classic white tone, this white office supply set boasts a modern minimalist look, unlike old bulky office tools. Premium durable material, smooth & stable use - this white office supplies set adopts high-quality thickened plastic and metal core structure.\n\nThe gap between this and SKYDUE Black Office Supplies Set isn't in the essentials, it shows up in exquisite gift choice - this white desk supplies set serves as a functional desktop decoration.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "All-in-one white office supply set - this complete white",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VYUGS83AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZJQJQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZJQJQH",
     "description": "Black Desk Organizer Set is the premium option here, positioned above the rest on price. This black office supplies contains 1x desk drawer organizer, 1x stapler, 1x staple remover, 1000x staples, 1x tape dispenser, 1x tape, 1x office scissor, 20x binder clips, 200x paper clips, 100x sticky note. The black office supplies is great for office clerks, students, teachers, designers, officers and civil servants who always have to relate to the paperwork.\n\nWeighing this against SKYDUE Black Office Supplies Set, office desk accessories are not only elegant and stylish, but also practical ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Black office supplies contains 1x desk drawer organizer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aojZAjJ5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F32KZ3DQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F32KZ3DQ",
     "description": "COMFYROOM Desk Accessories with Pen Holder is a strong alternative worth comparing directly against the top pick. This desk organizer and accessories is well suited to home office, business, school, college dormitory, or anywhere you need to keep supplies organized and readily accessible, it's the best choice for your own use or gift.\n\nSKYDUE Black Office Supplies Set is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Complete set",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XpmiPiZBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F22FSZV7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F22FSZV7",
     "description": "Aesthetic Desk Accessories Set for Women is a strong alternative worth comparing directly against the top pick. Keep your workspace neat with kibaga’s office supplies for a desk! Stay on top of your tasks with the aesthetic office desk supplies for women!\n\nAgainst SKYDUE Black Office Supplies Set, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Complete office organization",

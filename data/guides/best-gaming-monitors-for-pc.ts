@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41332WBf4dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTK1C533?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTK1C533",
     "description": "Sceptre 34-Inch Curved Ultrawide WQHD Monitor (3440 × 1440) is our overall pick in this lineup. 1Ms mprt: colors fade and illuminate instantly with a 1ms response time, eliminating ghosting and piecing together precise imagery during action-packed scenes and gaming. A colorful LED light illuminates the back cover of the monitor, delivering a uniquely modern design.\n\n21:9 Ultrawide: see more and do more with an ultrawide monitor, which is the main thing that distinguishes this pick from Acer 27in FHD 1920x1080 IPS 120Hz Gaming Monitor.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "1Ms mprt",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yYgMFvl5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9MK23S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9MK23S7",
     "description": "Acer 27in FHD 1920x1080 IPS 120Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. The acer kb272 g0bi 27\" monitor with 1920 x 1080 full HD resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Get fast refresh rates thanks to the adaptive-sync support (freesync compatible) product that matches the refresh rate of your monitor with your graphics card.\n\n: fast response time of 1ms enhances the experience.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "images",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LnKZhJNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH",
     "description": "SANSUI 32 Inch Curved 240Hz Gaming Monitor High Refresh Rate is the premium option here, positioned above the rest on price. 32 Inch curved 1500r gaming monitor, 240hz high refresh rate for gameplay. 240Hz refresh rate, full HD 1920*1080p resolution, 1ms mprt response time, built-in freesync technology, anti-flicker, low blue light.\n\n4 up to 240hz, earphone jack, no speakers built-in, a detail worth checking closely before choosing between this and Sceptre 34-Inch Curved Ultrawide WQHD Monitor (3440 × 1440).\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32 Inch curved 1500r gaming monitor",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519yG3CUXUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW",
     "description": "Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant visuals for exhilarating gameplay that’s more immersive than ever before. Qhd resolution (2560 x 1440) boasts incredibly detailed, pin-sharp images.\n\nAgainst Sceptre 34-Inch Curved Ultrawide WQHD Monitor (3440 × 1440), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GL8+Rm3LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDP95J7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDP95J7T",
     "description": "ArcticPro 22 Inch Gaming Monitor 144Hz is a strong alternative worth comparing directly against the top pick. Enjoy the crystal-clear image quality of arcticpro fhd computer monitor with a sharp 1920x1080p full HD resolution, providing more vivid colors and sharper details. The monitor features a maximum refresh rate of 144hz and a rapid response time, designed for both daily work and gaming.\n\nSceptre 34-Inch Curved Ultrawide WQHD Monitor (3440 × 1440) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Full HD resolution",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41curYKjAHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JM3NQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JM3NQG",
     "description": "Sceptre Curved 27-inch Prime Gaming Monitor 1500R 100Hz HDMI X2 DisplayPort 1ms is a strong alternative worth comparing directly against the top pick. Elevate your gaming prowess with a lightning-fast 1ms br (blur reduction) and a silky-smooth 100hz refresh rate. Protect your eyes and enhance your comfort with blue-light shift technology.\n\nAgainst Sceptre 34-Inch Curved Ultrawide WQHD Monitor (3440 × 1440), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Enhanced gaming experience",

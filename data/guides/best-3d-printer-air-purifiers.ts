@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MZGF-sZxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZFF27KL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZFF27KL",
     "description": "Creality Air Purifier for 3D Printer is our overall pick in this lineup. A surround airflow system, paired with a high-performance motor, delivers up to 250m3/h of clean air and 1700pa of suction- optimized to work without disturbing your prints. 98% Filter utilization: innovative internal flow structure ensures air passes through the entire filter-no dead zones, no wasted capacity.\n\nHeld up against Levoit Air Purifiers for Bedroom Home Pets Dorm Room, both cover the basics equally well, what actually separates them is our advanced filtraction systerm is built for endurance.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Surround airflow system, paired with a high-performance motor",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ODC2Uu41L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GTRVJQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GTRVJQM",
     "description": "Levoit Air Purifiers for Bedroom Home Pets Dorm Room is a strong alternative worth comparing directly against the top pick. (Association of home appliance manufacturers) is an ANSI-accredited organization that sets strict standards for appliance performance. Our pre-filter and main filter capture lint, hair, pet dander, fine airborne pollutants, and smoke particles, helping achieve a cleaner environment for you.\n\nWith the Levoit core mini-p, you can focus on your activities in the bedroom, kitchen, or office, which is the main thing that distinguishes this pick from Creality Air Purifier for 3D Printer.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Why choose AHAM verifide air purifiers",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ICTkYLSYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLPSBRBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLPSBRBX",
     "description": "Creality 3D Printer Air Purifier is a strong alternative worth comparing directly against the top pick. 97% of airborne particles and vocs-layer byy layer. A surround airflow system with a high-performance motor delivers 250 m3/h of clean air and 1700 pa suction, removing pollutants without disrupting prints.\n\nSide by side with Creality Air Purifier for 3D Printer, the real difference worth noting is our advanced filtration system is built for endurance.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Tailored for 3D printing",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mh0Vs28BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8HK2RL7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8HK2RL7",
     "description": "3D Printer Air Purifier with HEPA Activated Carbon Filter Kit is a strong alternative worth comparing directly against the top pick. This is a maker hardware kit instead of a fully finished air purifier. Built-in HEPA filter + activated carbon structure to capture fine plastic particles and eliminate unpleasant printing fumes & odors, creating a cleaner workspace during 3D printing.\n\nCreality Air Purifier for 3D Printer lands in a similar spot overall, but the deciding factor between the two is universal design fits most mainstream desktop fdm 3D printers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Important note: diy kit only, no pre-printed shell",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31g2-jExbJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086277CNQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086277CNQ",
     "description": "ELEGOO 2PCS Mini Air Purifier with Activated Carbon Filter and Universal is the most affordable pick here that still clears the capability floor for this category. Activated carbon can absorb and filter the irritant resin odor before they are ventilated throughout the cooling fan at a super adsorption rate, which gives you fresh and safe user experience. It comes with one activated carbon block which can be used for 3 to 6 months.\n\nWeighing this against Creality Air Purifier for 3D Printer, not only for elegoo mars printer, it also can be used for lcd, DLP, msla resin 3D printer ends up being the detail that matters most for most buyers.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Odor control",

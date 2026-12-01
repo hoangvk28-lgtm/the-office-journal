@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "Reinforced solid steel wall construction with dual door locking bolts resists casual removal once mounted, backed by pre-drilled holes and included bolts to actually anchor it rather than leave it as a portable box. A magnetic auto-locking door closes and secures itself the moment you shut it.\n\nGenuine mounting hardware, closer to a fixed safe than a portable lock box.",
     "specs": [
       "0.2 cu ft, mountable steel construction",
@@ -206,7 +206,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "18027",
     "imageUrl": "https://m.media-amazon.com/images/I/41oN5m8A2mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ",
     "description": "This is built for travel, with a tether cable to secure it to a fixed object rather than mounting hardware for a wall or floor, an explicit design choice for a hotel room or rental car rather than a permanent installation. A set-your-own four-digit combination avoids needing to carry a key.\n\nA dedicated ear bud or charging cable access port lets you charge or listen to devices while they stay locked inside, and shock-absorbing foam construction is designed to be water-resistant, useful for travel conditions a mountable steel box isn't built for.\n\nTether cable specifically designed for hotel/travel security. Both are worth keeping in mind before deciding.",
     "specs": [
       "Travel safe with tether cable (not mountable)",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "9964",
     "imageUrl": "https://m.media-amazon.com/images/I/31iXiZaJiIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077K1YH8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077K1YH8Z",
     "description": "Made with premium anti-pry steel and a foam-padded interior, this is explicitly rated for cash, jewelry, documents, and firearms together, a broader stated use case than most lock boxes in this comparison. A zinc alloy combination lock adds security without needing a key.\n\nSmall enough to store discreetly and portable for travel, the compact design trades mounting capability for the ability to move it between locations easily.",
     "specs": [
       "Portable, anti-pry steel construction",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "71-inch steel reinforcement bolts and hidden hinges back a mountable design, with pre-drilled installation holes to fix it under a closet, drawer, or table rather than leaving it portable. A USB-C interface supporting an external power bank avoids a dead-battery lockout, a genuine backup access method.\n\n61 inches of usable interior for cash, jewelry, or documents.\n\nUSB-C emergency power backup, unique dead-battery solution among these lock boxes. That said, no confirmed usage history for this specific listing yet.",
     "specs": [
       "0.23 cu ft, mountable steel security box",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "6 liters to fit a closet, drawer, or under a table. It accepts two separate access codes, useful if two people each want an independent code rather than sharing one.\n\nHidden pry-resistant hinges back up the code system, and the package includes an anti-scratch carpet liner to protect the mounting surface plus a full printed manual.",
     "specs": [
       "4.6L, SPCC steel, mountable design",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "6 cubic feet, this is the largest mountable box in this comparison, with a removable shelf for splitting valuables into layers and a felt-lined bottom to prevent scratching stored items. Two 18mm steel locking bolts back the pre-drilled mounting holes and two included expansion screws.\n\nThree access methods, personal code, emergency override key, or Type-C cable into the battery box, mean multiple recovery paths rather than a single point of failure if you're locked out.\n\nThree independent access methods including dead-battery recovery.",
     "specs": [
       "0.6 cu ft, removable shelf, mountable design",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "93",
     "imageUrl": "https://m.media-amazon.com/images/I/41oAH0K-frL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7X326ZF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7X326ZF",
     "description": "This listing directly discloses its own limitation: the metal casing offers essential protection, but its thickness is limited and may be compromised under extreme force like pry tools or blunt impact, an honest statement we're passing along rather than glossing over. 75\" give a wide, flat storage layout with a spring-loaded lid.\n\nA customizable 3-8 digit code plus 2 emergency keys cover daily and backup access, and a soft sponge-lined interior protects delicate items like jewelry or electronics from scratches during transport.\n\nThe standout detail is that manufacturer directly discloses force-resistance limitations rather than overstating security. Balancing that out, manufacturer explicitly states thin metal casing may be compromised under pry tools or blunt force.",
     "specs": [
       "11.7×9.12×2.75 in wide flat interior, spring-loaded lid",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "298",
     "imageUrl": "https://m.media-amazon.com/images/I/41iTPTu+ahL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWMHJGHP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWMHJGHP",
     "description": "A mountable design with pre-drilled holes and two included expansion screws, and the listing carries an explicit, useful warning: never store the emergency keys inside the box itself. Two solid anti-pry bolts and a corrosion-resistant coating back the physical construction.\n\n7 inches for a drawer, cabinet, or nightstand.\n\nExplicit key-storage warning, a useful detail most listings skip.",
     "specs": [
       "0.236 cu ft, mountable design",

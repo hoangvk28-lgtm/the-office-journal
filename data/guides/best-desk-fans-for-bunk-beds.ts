@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411dYxyUMyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKQ7MY3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKQ7MY3L",
     "description": "Gaiatop Portable Clip on Fan is the top pick in this comparison. 5/5/10 hours(depending on speeds), can be used while charging; suit for desks, strollers, camping, car seats; your beach/camping/travel essentials. 5mm gaps, so it will protect the infant's little fingers from entering; while keeping toddlers safe, still works quietly and provides powerful wind.\n\nGaiatop Mini Portable Stroller Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "USB or rechargeable battery operated",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412-OCipCCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKQDPP1Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKQDPP1Z",
     "description": "Gaiatop Mini Portable Stroller Fan is a strong alternative worth comparing directly against the top pick. 6mm gaps, so it will protect the infant's little fingers from entering; while keeping toddlers safe, our fans work quietly and provide powerful wind. Shell made of food-grade silicone, safe for the baby; optimized the tripod fixing method, which is more durable and not easy to fall off; you can remove the fan head to charge at will, no need to repeated fixation.\n\nSet next to Gaiatop Portable Clip on Fan, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Safe design for baby",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-FvUev4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01559O0WY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01559O0WY",
     "description": "Genesis 6-Inch Clip Convertible Table-Top & Clip Fan Two Quiet Speeds is the most affordable pick here that still clears the capability floor for this category. Want to cool down without the pesky background noise. This fan conveniently converts from a clip on fan to a table top fan so you can enjoy its features at your desk or from any other preferred angle in your space.\n\nThis fan is easy to adjust, a detail worth checking closely before choosing between this and Gaiatop Portable Clip on Fan.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Two quiet fan speeds",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31G-c1me10L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0833KVF53?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0833KVF53",
     "description": "JOEY'Z 6 INCH - 2 Speed - Adjustable Tilt is a strong alternative worth comparing directly against the top pick. The fan features 2 different speeds so you can get just the right amount of air flow. Well suited to dorm rooms, grow rooms/tents, green houses and even offices desks or beds, the joey'z clip on fan is designed to bring air flow where ever you need it.\n\nPackage contains (1) joey'z 6-inch 2-speed clip-on fans in white with a 5 ft cord, which is the main thing that distinguishes this pick from Gaiatop Portable Clip on Fan.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Ideal cooling comfort",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+x0Kga-6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRPVN877?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRPVN877",
     "description": "8\" Clip on Fan, 20000mAh Rechargeable Fan Battery Portable, Strong Airflow is a strong alternative worth comparing directly against the top pick. With a 20000 mah rechargeable battery, this portable fan provides up to 75 hours of continuous use on a single charge. The fan comes with 3 different wind speed settings and 2 light modes, allowing you to adjust the airflow and lighting to your desired level.\n\nThe gap between this and Gaiatop Portable Clip on Fan isn't in the essentials, it shows up in this portable fan is not just for personal use, but can also be used as a clip-on fan or desk fan.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Rechargeable battery",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pIKMb9+eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00XIOKER4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00XIOKER4",
     "description": "COMFORT ZONE 6-Inch 2-Speed Corded Clip-On Personal Fan is a strong alternative worth comparing directly against the top pick. High-tension, heavy-duty clamp provides a firm grip on desks, bed frames, shelves, or workbench ledges. Choose between two distinct airflow settings to effectively manage your localized air circulation.\n\nSide by side with Gaiatop Portable Clip on Fan, the real difference worth noting is fan head rotates completely around its base, allowing you to easily distribute air in any direction.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Secure clamp-on design",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FOy+N5C1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00IGFJFSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00IGFJFSY",
     "description": "Hurricane Classic Clip Fan with Tilt is a strong alternative worth comparing directly against the top pick. Classic clip fan features a mini design with a powerful 2-speed cooling breeze, making it ideal for desks, wall outlets, and small spaces, offering quiet electric plug-in functionality. Adjustable tilt and fan direction allow you to easily change the fan’s position, ensuring direct or indirect airflow for optimal comfort and circulation with desk fans small quiet electric plug in wall outlet.\n\nGaiatop Portable Clip on Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Diminutive yet strong",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4172F+azJjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089Q279R3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089Q279R3",
     "description": "BESKAR USB Clip on Fan is a strong alternative worth comparing directly against the top pick. Easily clip on to any surface, even running upside down and still be adjusted to point in every direction. USB fan is energy-saving and environmentally friendly.\n\nSet next to Gaiatop Portable Clip on Fan, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Clip fan is built in upgraded brushless motor",

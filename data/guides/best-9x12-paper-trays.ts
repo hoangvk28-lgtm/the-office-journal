@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412rV4eBakL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GH14GHYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GH14GHYQ",
     "description": "Gisgfim 12 Pack Letter Size Stackable Paper Trays for Classroom is the strongest all-around choice here. This paper tray for classroom include light beige, light green, light blue, light khaki, light pink, terracotta red, 6 rainbow bright colors. The flat storage organizers keep items secure.\n\nTurn in Trays Classroom lands in a similar spot overall, but the deciding factor between the two is flat storage organizer can transform spaces can be used to store toys, puzzles, or stationery.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Unique design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ce-bj+KqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4DHJMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4DHJMF",
     "description": "Turn in Trays Classroom is a strong alternative worth comparing directly against the top pick. 34 \", with a small internal size, it is very suitable for classrooms and offices. Texture of material - pp resin raw material, clean without impurities, thickened material, durable, simple cleaning and strong load-bearing capacity.\n\nDesign - large capacity, anti-skid handle, basket can be stacked, hollowed out and breathable, a detail worth checking closely before choosing between this and gisgfim 12 Pack Letter Size Stackable Paper Trays for Classroom.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Size - 13.58 \"x 10.23\" x 3.34 \"",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fxHlhhtSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4",
     "description": "FANXIYQ 4-Tier Acrylic Paper Tray Organizer is a strong alternative worth comparing directly against the top pick. 4 Spacious tiers let users organize homework, lesson plans, art supplies, office documents, and stationary. Made from 5mm industrial-grade acrylic, these trays resist warping and support heavy stacks of textbooks, documents, and craft materials.\n\nThe gap between this and gisgfim 12 Pack Letter Size Stackable Paper Trays for Classroom isn't in the essentials, it shows up in simply stack the trays and start organizing instantly.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "4 Spacious tiers let users organize homework",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411j-jP9JYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0986K3R13?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0986K3R13",
     "description": "EsOfficce Desk Drawer Organizer is a strong alternative worth comparing directly against the top pick. Large enough to satisfy multuple usage needs for different size items. Organized & efficient office organizer- our desk organizer tray can make your desk looks well organized and neat, space saving, you can find your items at a glance, orderly manner to make your work more efficient.\n\nSet next to gisgfim 12 Pack Letter Size Stackable Paper Trays for Classroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Black desk organizer are simple designed as you can see",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Mc4G7gSPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX8YXFZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX8YXFZH",
     "description": "12Pcs Letter Size Flat Storage Tray Organizer Bin for Classroom Office Home is a strong alternative worth comparing directly against the top pick. Includes two trays each in red, orange, yellow, green, purple, and blue, making them well suited to steam or stem color coding.\n\nGisgfim 12 Pack Letter Size Stackable Paper Trays for Classroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "12-Pack in 6 bright colors",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312i1WjqRNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074F4963B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074F4963B",
     "description": "Foam White Flat School Lunch Tray 12 x 9 is the priciest pick in this lineup. Produced with the highest grade materials.\n\nGisgfim 12 Pack Letter Size Stackable Paper Trays for Classroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Case of 250specifications",

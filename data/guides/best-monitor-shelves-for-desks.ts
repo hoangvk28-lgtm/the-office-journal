@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "15,803 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31VzBQ+jwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094QTGHNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094QTGHNZ",
     "description": "A metal-frame shelf rated to 44 lbs when weight sits evenly across the platform, appropriate for buyers wanting a stable everyday monitor lift without a large footprint eating into desk depth.\n\nOn price, it comes in below HUANUO Monitor Riser for Desk, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Center-loaded heavy monitors exceed the practical rating.",
     "specs": [
       "44 lb rated capacity (evenly distributed)",
@@ -206,7 +206,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "15,385 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kQEYuq+KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073VKC134?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073VKC134",
     "description": "A vented riser shelf priced that still carries a 44 lb rating under evenly distributed load, appropriate for buyers prioritizing value without giving up a usable platform size. On the other side, Point-load risk with a single heavy monitor.",
     "specs": [
       "44 lb rated capacity (evenly distributed)",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "13,752 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51I1QfNfgIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088NHGC48?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088NHGC48",
     "description": "A 2-tier shelf with a built-in drawer, appropriate for buyers who want the elevation benefit of a shelf plus a place to stash small desk items, keeping the desktop itself clearer.\n\nOn the other side, Not ideal for shallow desks.",
     "specs": [
       "44 lb top platform rated capacity",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "3,096 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41gO3CCIg1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T",
     "description": "A dual-monitor riser with a drawer and two pen holders, appropriate for buyers running two screens who want both elevation and a place for cable clutter and small accessories.\n\nThe real tradeoff against that pick: Widest footprint in this guide, biggest desk-depth cost.\n\nOn the other side, Drawer capacity is separate from platform rating.",
     "specs": [
       "44 lb rated capacity (evenly distributed)",

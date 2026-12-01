@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fVmPfVqkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9XZQMRL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9XZQMRL",
     "description": "This pegboard's no-drill clamp mount attaches to any table edge up to 2 inches thick using heavy-duty C-clamps, and it doubles as a visual barrier, blocking distractions in an open office, creating a private study zone, or hiding messy cables behind a gaming monitor. Its dual-position mounting lets you install the panel above the desk for daily essentials or below the desk as a modesty panel and cable management rack.\n\nBuilt from premium powder-coated steel, it's rust-resistant and magnetic, supporting heavy gaming gear or office supplies without wobbling. Its all-in-one accessory kit includes hooks, bins, clips, and magnetic holders specifically designed for both gamers and office workers.\n\nBest for buyers who want dual-position mounting that doubles as both organization and a privacy screen.",
     "specs": [
       "32x12 in, C-clamp mount (up to 2 in desk thickness)",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cKMuT+q0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHRMN1CK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHRMN1CK",
     "description": "This is the largest single-panel pegboard in this comparison at 33 by 22 inches, offering ample space and flexible layouts specifically for organizing gaming setup accessories. Its customizable accessories include hooks, bins, a headphone holder, a console holder, and a cable organizer, tailoring the system for controllers, figurines, cables, or display props.\n\nIts adaptable design allows multiple configurations for storing gaming shelves, headsets, figures, and scene props to match the specific needs of your gaming room. Available with both adhesive and screw mounting options, it's built with durable materials for long-lasting use.\n\nBest for buyers with a dedicated gaming room who want the largest single panel with gaming-specific accessories.",
     "specs": [
       "33x22 in single panel, adhesive or screw mount",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VeGUG1M-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ9FHFQW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ9FHFQW",
     "description": "6 inch version at lower price tiers, while maintaining the same sturdy steel construction and powder-coated finish. Available in black, white, or green, it complements different office or home decor styles.\n\nIts clamp mount installs without damaging the desk, requiring only a few screws to tighten, and it can be installed horizontally or vertically to suit your specific desk layout. The rich accessory set includes a storage shelf, pin magnets, hooks, pen holders, and a headphone hook.\n\nBest for buyers who want a larger clamp-on panel with more accessories than the smaller PEGZONE variant, in a choice of colors.",
     "specs": [
       "20.4x16.5 in, clamp mount, steel construction",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Jrc0iPkcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHVFZZXL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHVFZZXL",
     "description": "At the lowest price in this comparison, this kit's steel panels with a powder-coated finish still deliver genuine scalability, combining up to 6 panels into a 72 by 12 inch or 36 by 24 inch pegboard wall. Standard 1/8 and 1/4 inch hole compatibility with 1 inch spacing means existing pegboard hooks and fittings work directly with this system.\n\nCompared to the clamp-on or single-large-panel picks above, it trades desk-clamp convenience and gaming-specific accessories for wall-mounted scalability and standard accessory compatibility at a meaningfully lower price.\n\nBest for buyers who want steel construction and expandable wall-mounted scalability at the lowest price in this comparison.",
     "specs": [
       "Steel, powder-coated, 12x12 in panels (scalable to 72x12 or 36x24)",

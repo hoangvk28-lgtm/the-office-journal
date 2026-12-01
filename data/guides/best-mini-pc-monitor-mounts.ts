@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41d9ePK-7vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V",
     "description": "8 inches and supports up to 12 pounds, attaching to your monitor via a monitor arm mount point in addition to wall and under-desk options. A cable management channel and small pen holder are built in, aimed at keeping the space right behind your monitor tidy rather than a cable jumble.\n\nLowest price for monitor-arm-compatible attachment in this guide. On price, it comes in below HumanCentric Thin Client Mount Bracket, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No stated combined weight rating for monitor piggyback use.",
     "specs": [
       "Metal construction",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nWvL8pqlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG",
     "description": "This bracket rates 11 pounds for the Mini PC alone or 18 pounds combined when attached to the same VESA point as a monitor, one of the few listings in this category that actually accounts for both devices sharing one mount. 55 inches deep and supports both 75x75 and 100x100mm VESA patterns.\n\nOn the other side, Side power button requirement excludes some NUC models.",
     "specs": [
       "VESA 75x75 and 100x100mm compatible",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eo1z7YlBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKWP592F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKWP592F",
     "description": "This mount attaches an OptiPlex Micro either between a monitor stand's VESA plate and the screen, or to the back of a freestanding monitor, using the standard 75x75 or 100x100mm pattern. Because it is built for one exact chassis, the OptiPlex sits more rigidly against the monitor than a universal bracket manages.\n\nOn the other side, Same VESA mechanism as every other pick here despite the device-specific fit.",
     "specs": [
       "Purpose-built for Dell OptiPlex Micro",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31l-EL12D-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM",
     "description": "8 inches thick behind your monitor using steel construction and anti-scratch EVA pads. It is a simple, no-frills way to physically attach a Mini PC to your monitor setup, without the cable management or device-specific fit of some pricier picks here.\n\nThe real tradeoff against that pick: No cable management or pen holder.\n\nOn the other side, Same VESA mechanism as every other option here.",
     "specs": [
       "High-quality steel construction",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41X2PrniDzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9SVTQHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9SVTQHG",
     "description": "This is a second Dell OptiPlex Micro option in this guide, targeting a long list of named OptiPlex models and explicitly excluding tower, small form factor, and Wyse variants. Attachment to the monitor uses the standard 75x75 or 100x100mm VESA pattern, and Velcro straps secure the OptiPlex's power adapter to the bracket.\n\nOn the other side, No stated weight capacity.",
     "specs": [
       "Purpose-built for named Dell OptiPlex Micro models",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41TsuHcXczL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KB4YWQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KB4YWQS",
     "description": "This extension plate is the cheapest way in this guide to attach an Intel NUC to a monitor, but it is honest to note it is only a plate, not a complete standalone mount. You still need the mounting bracket that came with your NUC in the box, and this piece bridges that bracket to your monitor's VESA holes.\n\nOn the other side, No independently stated weight rating.",
     "specs": [
       "VESA extension plate only",
@@ -372,7 +372,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4122QnwgXPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXDVS61F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXDVS61F",
     "description": "8 inches and names a wide range of compatible brands, including HP, Dell, Lenovo, NUC, and several newer mini gaming PCs, all attachable to a monitor arm or stand pole. It supports up to 12 pounds, above the typical 11 pound ceiling in this category.\n\nThe real tradeoff against that pick: Not device-specific, holds less rigidly than a purpose-built bracket.\n\nOn the other side, No published combined weight rating for monitor attachment.",
     "specs": [
       "Metal, open-frame construction",
@@ -403,7 +403,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/419hWbxp-bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q",
     "description": "1 centimeters of width, rated for up to 5 kilograms, or about 11 pounds. A powder coated, rust-resistant finish and a 3-year manufacturer warranty back the construction, longer than most brackets in this category typically offer.\n\nOn the other side, No combined weight rating for monitor attachment scenarios.",
     "specs": [
       "Solid steel, powder coated finish",

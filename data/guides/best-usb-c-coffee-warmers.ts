@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jyE83InjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC3GHCSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC3GHCSH",
     "description": "Coffee Mug Warmer for Desk with 1-12 Hours Timer Auto Shutoff & 3 Temp. Is the top pick in this comparison. Enjoy every sip with this smart coffee mug warmer featuring 3 temperature settings to keep coffee, tea, hot chocolate, milk, or water at the well suited drinking temperature. Choose from low, medium, or high heat to match your beverage preference.\n\nAgainst Coffee Mug Warmer for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Enjoy every sip with this smart coffee mug warmer featuring 3 temperature",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EMFabf-lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHFP1RT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHFP1RT2",
     "description": "Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. Keep your beverage at the well suited sipping temperature with three heat levels - high (red light: 55-60°c), medium (blue light: 50-55°c), and low (green light: 40-50°c). Easily switch between temperature levels with the touch function, high grade, mid grade, low grade, or off to suit your preferences.\n\n, suitable for flat-bottomed ceramic, glass, and stainless steel cups, as well as baby bottles, etc ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Keep your beverage at the well suited sipping temperature",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410wUZvUuyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHRS7Y89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHRS7Y89",
     "description": "CEROBEAR Retro Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. A nostalgic accent for daily ritual. A tactile journey at your fingertips.\n\nCoffee Mug Warmer for Desk with 1-12 Hours Timer Auto Shutoff & 3 Temp. 8\" surface, from morning coffee to evening candlelight.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Nostalgic accent for daily ritual",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xNNvPg78L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN",
     "description": "BEARWIND Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. Fast heat, 4 temps: never drink cold coffee again! Enjoy peace of mind with a smart 2 to 12 hour timer and 4-hour auto shut-off.\n\n, the real difference worth noting is the bright, intuitive display shows both heat and timer at a glance.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Fast heat, 4 temps",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418DMXkSP8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C68YFPSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C68YFPSG",
     "description": "SWEETFULL Coffee Mug Warmer is a strong alternative worth comparing directly against the top pick. 2\" super large heating panel, which can quickly heat coffee in cups of various sizes. Designed for worry-free use, this coffee mug warmer features 4h auto shut off to help prevent overheating during extended use.\n\nCoffee Mug Warmer for Desk with 1-12 Hours Timer Auto Shutoff & 3 Temp. Is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Updated 3 temperature settings",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vQGjaNKmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9N8Y3WL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9N8Y3WL",
     "description": "HouseGem Large Candle Warmer Plate is a strong alternative worth comparing directly against the top pick. Cup coffee warmer uses v0 flame-retardant material, LED light prevent accidental touches. Just plug it in and press the button, our electric coffee cup warmer warms drinks like milk, coffee, and tea safely, allowing you to enjoy candle scents without fire worries.\n\n, mug warmer better for flat-bottomed ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Safety material usage",

@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hWfGZOJQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXB67GWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXB67GWK",
     "description": "CRUA 34 Inch 165Hz UWQHD IPS Ultrawide Gaming Monitor is the top pick in this comparison. 34 Inch ultrawide monitor: upgrade to a 34-inch 21:9 uwqhd (3440x1440) monitor and gain 33% more horizontal screen real estate than standard 1440p monitors. Buttery-smooth 165hz refresh rate & amd freesync: leave stuttering and screen tearing in the dust.\n\nHeld up against Acer 27in FHD 1920x1080 IPS 120Hz Gaming Monitor, both cover the basics equally well, what actually separates them is elevate your multitasking capabilities without the need for a second monitor.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "34 Inch ultrawide monitor: upgrade to a 34-inch 21:9",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yYgMFvl5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9MK23S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9MK23S7",
     "description": "Acer 27in FHD 1920x1080 IPS 120Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. The acer kb272 g0bi 27\" monitor with 1920 x 1080 full HD resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Get fast refresh rates thanks to the adaptive-sync support (freesync compatible) product that matches the refresh rate of your monitor with your graphics card.\n\n: fast response time of 1ms enhances the experience.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "images",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tfLoOug7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1KPXPM9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1KPXPM9",
     "description": "SAMSUNG 34\" ViewFinity S50GC Series Ultra-WQHD Monitor is the top-tier pick in this comparison. 7 million for typical sdr technology, dark colors are darker and the brightest are even brighter; content is experienced as the creator intended. An ambient light sensor on the monitor detects lighting in your workstation and automatically adjusts brightness; eye saver mode minimizes excessive blue light, and flicker free relieves eye strain.\n\nAgainst CRUA 34 Inch 165Hz UWQHD IPS Ultrawide Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "See every detail on the wider display featuring a 21:9 aspect ratio",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519yG3CUXUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW",
     "description": "Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant visuals for exhilarating gameplay that’s more immersive than ever before. Qhd resolution (2560 x 1440) boasts incredibly detailed, pin-sharp images.\n\nAgainst CRUA 34 Inch 165Hz UWQHD IPS Ultrawide Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NXWYqay5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDDM968S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDDM968S",
     "description": "5-inch Gaming Monitor 240Hz 1ms DisplayPort x2 HDMI x2 100% is a strong alternative worth comparing directly against the top pick. Elevate your gaming prowess with a lightning-fast 1ms br (blur reduction) and a silky-smooth 240hz refresh rate. Protect your eyes and enhance your comfort with blue-light shift technology.\n\nAgainst CRUA 34 Inch 165Hz UWQHD IPS Ultrawide Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Enhanced gaming experience",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p2OtaD0VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8TR5M3Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8TR5M3Z",
     "description": "Sceptre New 32-inch 2K QHD 2560 x 1440 Prime Gaming Monitor up to 210Hz USB is a strong alternative worth comparing directly against the top pick. Elevate your gaming prowess with a 2k qhd va panel featuring lightning-fast 1ms br (blur reduction) and an ultra-smooth 210hz refresh rate. Experience vibrant and true-to-life colors with 115% srgb color gamut performance, ensuring accurate and stunning visuals for all your creative and multimedia tasks.\n\nSet next to CRUA 34 Inch 165Hz UWQHD IPS Ultrawide Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "True to life colors",

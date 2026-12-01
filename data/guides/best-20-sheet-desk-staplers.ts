@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417wZ1quG7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003VNH8OO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003VNH8OO",
     "description": "Business Source Vertical Desktop Stapler is the strongest all-around choice here. Ergonomic stand-up design uses less desk space than conventional desktop staplers. Rotating anvil allows stapling and pinning.\n\nWeighing this against PaperPro(R) Prodigy(R) Stapler, loads a full strip of standard staples ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Ergonomic stand-up design uses less desk space than conventional desktop staplers",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BpG2lcjFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000GGY9LY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000GGY9LY",
     "description": "PaperPro(R) Prodigy(R) Stapler is the priciest pick in this lineup. Achieve effortless stapling with just one finger, streamlining your tasks. Made from 70% post-consumer recycled plastic, it's a green choice for your workspace.\n\nHeld up against Business Source Vertical Desktop Stapler, both cover the basics equally well, what actually separates them is the long-lasting die-cast metal body not only looks great but also stands the test of time.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Achieve effortless stapling with just one finger",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nj1G-zcaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IFKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IFKW",
     "description": "Swingline Stapler Value Pack is a strong alternative worth comparing directly against the top pick. Crafted with a modern look and feel, this easy-to-use stapler consistently delivers high quality stapling. Convenient package covers all of your stapling essentials.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Crafted with a modern look and feel",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VIyxYoouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IFKT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IFKT",
     "description": "Swingline Commercial Stapler is a strong alternative worth comparing directly against the top pick. Sturdy stapler with all-metal construction is designed for durability. The stapler is designed for desktop use.\n\nBusiness Source Vertical Desktop Stapler lands in a similar spot overall, but the deciding factor between the two is unlatch the stapler and you're ready.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Sturdy stapler with all-metal construction is designed for durability",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316Vv15egcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2B5D5T1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2B5D5T1",
     "description": "Swingline Stapler is the best-value option in this roundup, priced lowest without a real capability gap. Open the top of the stapler and you're ready to go. Swingline stands behind this high-quality stapler and staple remover with a limited 1-year warranty.\n\nAgainst Business Source Vertical Desktop Stapler, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Crafted with a modern look and feel",

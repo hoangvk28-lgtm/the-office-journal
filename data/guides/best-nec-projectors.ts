@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GO5on8V+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0145ME8PG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0145ME8PG",
     "description": "NEC Higher Brightness Video Projector (NP-V332X) is the top pick in this comparison. Quick startup/cooling/shutdown minimizes projector setup and teardown between meetings. Horizontal and vertical keystone correction.\n\nThe gap between this and NEC NP-PA500X-13ZL 5000-Lumen Advanced Professional Installation Projector with isn't in the essentials, it shows up in eco mode technology helps extend lamp life and lowers power consumption.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Quick startup/cooling/shutdown minimizes projector setup and teardown",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Cl81ozdoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004QOIDA0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004QOIDA0",
     "description": "NEC NP-PA500X-13ZL 5000-Lumen Advanced Professional Installation Projector with is a strong alternative worth comparing directly against the top pick. 79\" lcd w/ mla light output(lumens) 5000 normal/eco = approx. Contrast ratio (up to) 2000:1 lamp type 330w ac/264w eco lamp life (up to) 3000 hours normal/4000 hours eco.\n\n9m is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Display technology 0.79\" lcd w/ mla light",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gist77tWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CCKBH4Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CCKBH4Y",
     "description": "NEC NP-P401W Projector is a strong alternative worth comparing directly against the top pick. Dual HDMI inputs (with hdcp) ensures quick switching between presentations. 4000:1 contrast ratio creating extremely detailed images.\n\nHeld up against NEC Higher Brightness Video Projector (NP-V332X), both cover the basics equally well, what actually separates them is four audio inputs make it easy to add sound to enhance every presentation.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Dual HDMI inputs (with hdcp) ensures quick",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GA4Jh051L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00KJFHMY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00KJFHMY8",
     "description": "NEC NP-PA622U 6200 Lumen Advanced Professional Installation Projector is the priciest pick in this lineup. 76\" lcd w/ mla light output(lumens) 6200 normal. Resolution native wuxga 1920 x 1200 maximum wuxga 1920 x 1200 contrast ratio (up to) 6000:1 with auto iris.\n\nLamp type 350w ac lamp life (up to) 3000 hours normal / 4000 hours eco, which is the main thing that distinguishes this pick from NEC Higher Brightness Video Projector (NP-V332X).\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Display technology 0.76\" lcd w/ mla light",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IKrbaD4bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJZPY4KG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJZPY4KG",
     "description": "NEC P401W 3LCD WXGA Conference Projector 4000 Lumens HD 1080i HDMI is a strong alternative worth comparing directly against the top pick.\n\nNEC Higher Brightness Video Projector (NP-V332X) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Conference projector",
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PE-y0AABL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD63CMC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD63CMC8",
     "description": "NEC Sharp Display NP-P547UL LCD Projector is a strong alternative worth comparing directly against the top pick.\n\nNEC Higher Brightness Video Projector (NP-V332X) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "See full specifications on the product listing"
@@ -373,7 +373,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416P+2hSueL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00F9ZQQCM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00F9ZQQCM",
     "description": "NEC NP-V311X Projector is the most affordable pick here that still clears the capability floor for this category.\n\nNEC Higher Brightness Video Projector (NP-V332X) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Maximum resolution",
@@ -401,7 +401,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qqlG9QEvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074V4QLXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074V4QLXB",
     "description": "NEC Professional Video Projector (NP-P554U) is a strong alternative worth comparing directly against the top pick. Powerful 20w speakers provide volume needed for large rooms. Built-in hdbaset enables simplified installations with a single cable for video and audio over long distances.\n\nSide by side with NEC Higher Brightness Video Projector (NP-V332X), the real difference worth noting is dual HDMI inputs (with hdcp) ensures quick switching between presentations.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Powerful 20w speakers provide volume needed",

@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L8G06liXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4",
     "description": "7 billion colors and a 1200:1 contrast ratio, running Android 14 on an A16 processor with 8GB RAM and a generous 256GB of storage, more than most rivals in this comparison.\n\n8mm and 8mm pen tip recognition, and an OPS expansion slot lets buyers add a Windows module later without replacing the whole unit. A built-in 48MP AI camera and microphone round out the collaboration hardware.",
     "specs": [
       "55in 4K, 256GB storage, 60-point touch",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fDIgxGn+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3MVF134?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3MVF134",
     "description": "EUNIVON's board runs Android 14 on a Cortex-A55 x8 CPU with 8GB RAM, and screencasts from Mac, Windows, IOS, and Android devices or connects via HDMI, with annotation available on top of any shared content.\n\nEnterprise-grade security with fleet management on the smart panel lets IT admins manage information securely across a deployment, and the open app ecosystem covers everything from classroom teaching to home movie watching, a dual-purpose positioning.",
     "specs": [
       "55in 4K, Android 14, Cortex-A55 x8",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O9OscQVSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN",
     "description": "JAV's board carries genuine Google EDLA certification with screen lock and USB password protection for data confidentiality, plus secure wireless file sharing via QR code that doesn't compromise security during collaboration.\n\nAndroid 14 with 8GB RAM and 128GB storage handles heavy workloads, and 4mm anti-glare tempered glass on the 4K touchscreen keeps images bright and sharp with minimal reflections even in brightly lit rooms, with a built-in camera for remote conferencing.",
     "specs": [
       "55in 4K, EDLA-certified Android 14",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J5XPWpoxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3XG2WHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3XG2WHG",
     "description": "HORION's 55-inch board shares its 65-inch sibling's 4K anti-glare 40-point touchscreen under 30ms latency, direct touchback control for operating a connected laptop, and 4-way split-screen BYOM conferencing support.\n\n2 keep the system stable, and the same 18-month warranty and dual 20W speakers carry over from the larger model, just in a size suited to smaller rooms.",
     "specs": [
       "55in 4K, 40-point touch, under 30ms latency",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cH5nX6yuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ28CG28?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ28CG28",
     "description": "QIXZOCV integrates a full computer (8GB RAM, 128GB ROM), 4K display, professional conferencing tools, and interactive software into one unit, eliminating the need for separate projectors, PCs, and conferencing gear that other setups require piecemeal.\n\nA 13MP auto-focus camera, 8-array microphone, and dual 20W speakers handle video conferencing, while wired and wireless screen sharing supports up to 4 simultaneous sources with split-screen comparison, useful for evaluating multiple student submissions or data sets side by side.",
     "specs": [
       "55in 4K, 8GB RAM, 128GB ROM",

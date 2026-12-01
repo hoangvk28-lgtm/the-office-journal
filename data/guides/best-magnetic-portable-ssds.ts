@@ -145,7 +145,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "382 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21F-0rmbcOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86",
     "description": "Corsair's EX400U 2TB is explicitly built with MagSafe compatibility, meaning it is designed to align and attach to a MagSafe-equipped iPhone's magnet array directly, a genuine magnetic-mount feature rather than an implied one.\n\nDesigned with MagSafe magnetic compatibility.\n\nOn the other side, Premium price versus non-magnetic portable SSDs.",
     "specs": [
       "2TB capacity",

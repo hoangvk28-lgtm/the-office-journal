@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+NCPHB1gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K2NT2G7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K2NT2G7",
     "description": "This is the only monitor in this comparison with factory-calibrated Delta E under 2 color accuracy, backed by Calman verification, plus 100% SRGB and 100% Rec. 709 color gamut coverage, specs typically reserved for pricier professional displays rather than a $169 24 inch monitor.\n\nIts 65W USB-C power delivery is meaningfully higher than most sub-$150 picks, capable of fully charging most ultrabooks through a single cable, and it includes a 5-year extended warranty (3 years standard plus 2 with registration), the longest coverage in this comparison. Against the larger-screen picks below, it stays at 1080P resolution on a 24 inch panel, prioritizing color accuracy over screen real estate.\n\nBest for buyers doing color-sensitive work, like photo editing or design, who want factory-calibrated accuracy without paying for a larger, less accurate panel.",
     "specs": [
       "24\" FHD IPS, Delta E < 2, 100% SRGB, Calman Verified",
@@ -235,7 +235,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p2OtaD0VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8TR5M3Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8TR5M3Z",
     "description": "At 32 inches and 1440p resolution, this Sceptre panel offers meaningfully more screen space than the 24 inch ASUS pick above for roughly the same price, backed by a fast 210Hz refresh rate and built-in speakers that none of the other picks in this comparison include.\n\nIts 115% SRGB gamut coverage sounds impressive on paper but isn't factory-calibrated or independently verified the way the ASUS ProArt's Delta E figure is, a real tradeoff between raw size and gaming speed versus color precision. Two HDMI ports, one DisplayPort, and USB-C give it the widest input selection here.\n\nBest for buyers who want the largest screen and fastest refresh rate in this comparison, and who don't need factory-calibrated color accuracy.",
     "specs": [
       "32\" QHD VA, 210Hz, 1ms, 115% SRGB",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LA4JXX5oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWHF97TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWHF97TT",
     "description": "This pick's standout feature is 96W USB-C power delivery, the highest wattage in this entire comparison, enough to fully charge even power-hungry 16 inch laptops through a single cable, plus a built-in RJ45 Ethernet port for a wired, stable connection rather than relying on WiFi.\n\nIts 120Hz refresh rate and DisplayPort daisy-chain output let you connect additional monitors from this one, useful for a growing multi-monitor setup, while ASUS Power Sync lets HDMI-connected devices power on and off together with the monitor for a tidier desk routine.\n\nBest for buyers who specifically need to charge a power-hungry laptop over USB-C and want a wired Ethernet connection built into the monitor itself.",
     "specs": [
       "23.8\" FHD IPS, 120Hz, 178 degree viewing angle",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jCQgFVcWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRNVSNZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRNVSNZW",
     "description": "This 27 inch QHD panel splits the difference between the 24 inch color-accurate picks above and the 32 inch Sceptre pick, offering a genuine 1440p resolution bump over 1080P without going as large or losing as much precision as the 32 inch VA panel.\n\nHDR10 content support adds richer contrast and color for compatible video content, and 65W USB-C charging matches the ASUS ProArt's wattage, enough for most ultrabooks, though this pick doesn't claim the same factory-calibrated accuracy.\n\nBest for buyers who want a genuine resolution upgrade to 1440p at a moderate screen size, without committing to either the smallest or largest panel in this comparison.",
     "specs": [
       "27\" QHD IPS, HDR10, thin bezels",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eTGko28fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H878HWJ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H878HWJ9",
     "description": "Garvee 8000 BTU (5000 BTU SACC) AC Unit is the top pick in this comparison. Fast & efficient spot cooling for rooms up to 350 sq. 3-in-1 climate control: cooling, dehumidifier & fan: this portable ac offers adjustable cooling (61°f, 88°f), dehumidification (removes up to 45 pints/day), and a 2-speed fan.\n\nCompared with 10,000 BTU Portable Air Conditioners, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: smart controls & energy-saving features: the intuitive LED panel and full-function remote make it easy to adjust settings from across the room.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Fast & efficient spot cooling for rooms up to 350 sq",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31j-NMIDBIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTHGM7NM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTHGM7NM",
     "description": "10,000 BTU Portable Air Conditioners is the most affordable pick here that still clears the capability floor for this price tier. The 10,000 btu portable air conditioners will provide powerful cooling air for rooms up to 450 sq. This portable ac acts as a fan, air cooler and dehumidifier.\n\nIt sits close to Garvee 8000 BTU (5000 BTU SACC) AC Unit on paper, so the real decision comes down to a specific detail rather than a big capability gap: our ac unit portable feature an easily-read deluxe pcb display and a big soft-touch control panel, which could be effortlessly switched the power, mode, fan speed, temperature, timer and lock setting.\n\nThis one is the right call if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The 10,000 btu portable air conditioners will provide powerful",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fzkmQBVJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR4LPW14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR4LPW14",
     "description": "Tehanld 12000 BTU Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. More than just a portable ac, this unit combines cooling, dehumidifying, fan, and sleep functions in one compact design.\n\n1 ceer rating for efficient cooling and lower energy use.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Delivering powerful 12,000 btu (ashrae) / 8",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wKVOxZQ5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7Z1DX6D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7Z1DX6D",
     "description": "TCL 6,000 BTU Smart Portable Air Conditioner is the priciest pick in this lineup. New ultra compact design, same powerful performance: powerfully cools up to 250 sq. 3-in-1 comfort: chill out, cool down, or dry off with tcl’s 3-in-1 ac, fan, and dehumidifier to suit a wide array of needs.\n\nIt sits close to Garvee 8000 BTU (5000 BTU SACC) AC Unit on paper, so the real decision comes down to a specific detail rather than a big capability gap: app, remote, or voice control: cool your home with the friendly tcl home app, simple voice commands using alexa or google assistant-enabled devices, or the included remote.\n\nGo with this pick if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "New ultra compact design, same powerful performance: powerfully",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313SDob3FIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HCZ4QXJF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HCZ4QXJF",
     "description": "Garvee 14,000 BTU AC Unit, 3-in-1 Portable Air Conditioner and is built around 3-in-1 portable air conditioner: enjoy cool air, positioning it for under 400 buyers specifically.\n\nComfort Sleep Mode is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 400, though as with any appliance purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "3-in-1 Portable Air Conditioner: Enjoy cool air",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NTecSYRgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQW6R81R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQW6R81R",
     "description": "Midea 8,500 BTU ASHRAE Portable Air Conditioner, Cools up to 150 Sq. And is built around smartcool - midea 8,500 btu ashrae (5,000, positioning it for under 400 buyers specifically.\n\nSMART CONTROL - Control your portable AC is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 400, though as with any appliance purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "SMARTCOOL - Midea 8,500 BTU ASHRAE (5,000",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TYYeQpOML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG1QGRR1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG1QGRR1",
     "description": "14000 BTU Portable Air Conditioner and is built around 3-in-1 air conditioner: this 14000 btu portable, positioning it for under 400 buyers specifically.\n\nSmart & Convenient Features is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 400, though as with any appliance purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "3-in-1 Air Conditioner: This 14000 BTU portable",

@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31u-pK1+OwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SKX78PV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SKX78PV",
     "description": "This 700VA/370W UPS offers meaningfully more capacity than the 425-625VA units at lower price tiers, with a slim profile design that fits neatly in a home office or entertainment center. Its 8 NEMA 5-15R outlets split into 5 battery-backup-and-surge-protected outlets and 3 surge-only outlets, with 2 widely spaced to accommodate larger plugs.\n\n4 amps to charge tablets, smartphones, and other mobile devices, a genuine convenience beyond just AC outlet backup. GreenPower UPS design reduces standby power consumption, and it's backed by a 3-year warranty including the battery, a $100,000 Connected Equipment Guarantee, and free PowerPanel management software.\n\nBest for buyers who want the highest VA rating with USB charging and the strongest documented warranty in this comparison.",
     "specs": [
       "700VA/370W, 8 outlets (5 battery+surge, 3 surge-only)",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ltq2lqvrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000ANF8FO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000ANF8FO",
     "description": "9 minutes, giving concrete expectations rather than a single generic figure. Its 10 total outlets split into 5 battery-backup-and-surge-protected outlets and 5 surge-only outlets, and EMI/RFI filtering helps prevent hardware damage from electrical noise.\n\nIts internal battery is easily user-replaceable, and bottom keyhole tabs make it both under-desk and wall mountable. Backed by a 3-Year Limited Manufacturer's Warranty and a $100,000 Ultimate Connected Equipment insurance, Eaton's technical team supports the purchase directly.\n\nBest for buyers who want concrete, device-specific runtime figures and 10 total outlets at a lower price than the top pick.",
     "specs": [
       "550VA/300W, 10 outlets (5 battery+surge, 5 surge-only)",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RpdrMTUFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GZR9DSK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GZR9DSK",
     "description": "This 625VA/360W UPS sits between the SL700U and the smaller 425VA units, offering a genuine middle-ground capacity with 8 NEMA 5-15R outlets split into 4 battery-backup-and-surge-protected outlets and 4 surge-only outlets. 4 amps but at a lower price.\n\nIts GreenPower UPS design reduces standby power consumption, and free PowerPanel management software adds monitoring capability beyond basic LED status lights. Backed by a 3-year warranty including the battery and a Connected Equipment Guarantee up to $100,000, matching the top pick's documented coverage.\n\nBest for buyers who want USB charging and a matching $100,000 warranty at a lower price than the SL700U.",
     "specs": [
       "625VA/360W, 8 outlets (4 battery+surge, 4 surge-only)",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h0sXfkrSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FWAZEIU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FWAZEIU",
     "description": "This 600VA/330W UPS is specifically marketed to keep computers, WiFi, and routers running through power outages, delivering 23 minutes of runtime at a 100W load, enough time to safely shut down a computer or maintain internet connectivity briefly. Its 5 well-spaced outlets provide full battery backup and surge protection, plus 2 surge-only outlets for less critical gear.\n\n5A USB port works during outages, keeping a phone charged even when the power is out, and APC's easy battery replacement design lets you swap the internal battery in minutes when it ages out, using the separately sold APCRBC154 replacement battery.\n\nBest for buyers who specifically want a UPS marketed around computer and router protection with easy long-term battery replacement.",
     "specs": [
       "600VA/330W, 7 outlets (5 battery+surge, 2 surge-only)",

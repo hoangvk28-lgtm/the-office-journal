@@ -114,7 +114,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nyBGJ-Y0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC",
     "description": "The GS308EP steps up from purely unmanaged with an Easy Smart web interface offering VLANs, QoS, port monitoring, and per-port PoE controls across 8 PoE+ ports with a 62W total budget, plus uninterrupted PoE that keeps power flowing during a switch reboot.\n\nIt targets small businesses that need basic network segmentation without a full managed-switch learning curve. The fanless metal design and desktop/wall-mount flexibility carry over from NETGEAR's unmanaged line.",
     "specs": [
       "8x PoE+ ports @62W, Easy Smart managed",
@@ -141,7 +141,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313hitd9m6S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082G2G2F8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082G2G2F8",
     "description": "The GS308PP delivers 8 PoE+ ports with an 83W total budget and dynamic PoE allocation, in NETGEAR's standard fanless unmanaged design with zero configuration required beyond plugging in devices.\n\nIt sits between NETGEAR's lower-power and higher-power 8-port PoE options, offering a reasonable middle ground for mixed camera and AP deployments without needing a managed interface.",
     "specs": [
       "8x PoE+ ports @83W total",
@@ -168,7 +168,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31k-mOjSH2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07788WK5V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07788WK5V",
     "description": "The GS108PP is NETGEAR's higher-power 8-port PoE+ option, with a 123W total budget that comfortably covers 8 higher-draw devices without hitting a power ceiling, in the same fanless zero-configuration housing as the rest of the line.\n\nDesktop, wall, or rack-mount placement flexibility carries over from NETGEAR's other 8-port models, giving installers real deployment options for tight or awkward spaces.",
     "specs": [
       "8x PoE+ ports @123W total",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fYy+VFgML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWJMRTWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWJMRTWY",
     "description": "76-inch metal case, with a 65W total PoE budget and an Extend Mode button that stretches PoE transmission distance up to 820 feet for spread-out camera deployments.\n\nPoE Auto Recovery automatically reboots unresponsive PoE-powered devices without manual intervention, a real time-saver for unattended camera or AP installs. It stays fully fanless for silent operation in noise-sensitive spaces.",
     "specs": [
       "8x PoE+ ports @65W total",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mMCOyJicL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KPLZ5Q2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KPLZ5Q2",
     "description": "This budget 8-port PoE+ switch includes 2 Gigabit uplink ports and rack-mount ears out of the box, a 120W total budget, and automatic PD detection that protects non-PoE equipment from receiving power it doesn't expect.\n\nThe listing explicitly warns it doesn't support passive 24V PoE devices like some Ubiquiti access points, a caveat worth checking against your specific gear before purchase.",
     "specs": [
       "8x PoE+ ports @120W total",

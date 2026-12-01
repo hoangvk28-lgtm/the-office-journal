@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NpfhkGCaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G11RC98X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G11RC98X",
     "description": "Cedilis is built from high-carbon steel rather than lighter sheet metal, organized into a 2-tier system with a 3-cell compartment for small items like paperclips and a separate A4-sized tray for notepads or books, keeping different item types separated rather than jumbled in one open drawer.\n\nAgainst the SRJZMLY pick below, Cedilis adds a small stop mechanism preventing the drawer from being pulled all the way out accidentally, plus a rust-resistant black coating, at a slightly lower price.\n\nBest for buyers who want organized, separated storage for both small items and larger papers or books, at the lowest price in this comparison.",
     "specs": [
       "High-carbon steel, 2-tier design",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DlHl6bvbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPT4213X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPT4213X",
     "description": "SRJZMLY uses an all-metal frame with two full slide-out cabinet drawers rather than a mixed small-cell-plus-tray design, giving more uniform, flexible capacity for books, calculators, and other bulkier office supplies than a compartmentalized organizer.\n\nAgainst the Cedilis pick above, this trades organized compartments for raw open capacity in each drawer, and the listing specifically notes it can be repositioned or moved to another desk anytime without reinstallation hassle.\n\nBest for buyers who want maximum flexible storage capacity for bulkier items like books and calculators rather than organized small-item compartments.",
     "specs": [
       "All-metal frame, 2 slide-out drawers",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51I8ZHeR1qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH3GNKPL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH3GNKPL",
     "description": "6 inches of clearance from the edge, more detailed compatibility guidance than either Cedilis or SRJZMLY provide.\n\n43 lb weight capacity most competitors don't list.\n\nBest for buyers with an unusual desk edge shape (a lip or ridge near the front) who need explicit clearance guidance before buying, and who want a stated weight capacity to plan around.",
     "specs": [
       "1.97\" max clamp range, stated 15.43 lb capacity",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gJCU0ywCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQKX5FWN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQKX5FWN",
     "description": "8 inch sliding platform specifically sized to hold a keyboard and mouse below the desktop, freeing up desk surface space rather than adding drawer storage.\n\n63 inches, a real constraint to check against your specific desk before buying.\n\n63 inches thick or thinner.",
     "specs": [
       "25.6\" x 11.8\" slide-out platform",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411n64r8kAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCFZV2GP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCFZV2GP",
     "description": "63 inches, making it the better fit for a thicker desktop, and states an 11 lb weight capacity directly rather than leaving it unstated.\n\n5 inches) and desk thickness range, making the choice between them come down mostly to brand preference at this price point.\n\n9 inches) who want a stated weight capacity and a slightly lower price than the VIVO alternative.",
     "specs": [
       "1.9\" maximum desk thickness",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DR7qY1naL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HFDJCSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HFDJCSL",
     "description": "5 inches) than either the XINLEI or AX WABER picks, giving more room to lean back while typing.\n\n25 inches, a real tradeoff for the extra extension distance and brand recognition, worth checking carefully against your specific desk before choosing based on brand alone.\n\n25 inches thick or thinner.",
     "specs": [
       "8.5\" extension from desk edge",

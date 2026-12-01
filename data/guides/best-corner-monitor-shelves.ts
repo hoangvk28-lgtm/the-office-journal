@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "3,636 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31hCjmkrRXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DDBJHPT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DDBJHPT",
     "description": "For buyers with a genuine corner desk wanting a shelf shaped specifically for that geometry Built with a glass platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn price, it's actually priced above TEAMIX 20 inch Wood Monitor Stand Riser, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "3,077 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/312XuwnWdzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHMW8HFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHMW8HFB",
     "description": "For buyers wanting a wood-finish option positioned at the corner of their desk Built with a wood platform rated to 40 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "40 lbs rated capacity (evenly distributed)",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "15,385 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kQEYuq+KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073VKC134?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073VKC134",
     "description": "For buyers with limited corner space wanting a smaller-footprint option Built with a metal platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -284,7 +284,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "15,803 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31VzBQ+jwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094QTGHNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094QTGHNZ",
     "description": "For buyers wanting height adjustment specifically at an angled corner viewing position Built with a metal platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nThe real tradeoff against that pick: Rated capacity assumes evenly distributed weight, not a single point load.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",

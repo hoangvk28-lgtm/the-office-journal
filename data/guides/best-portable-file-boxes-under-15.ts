@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316ZxRulCFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC77ZW5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC77ZW5N",
     "description": "This box's transparent base lets you identify contents without opening the lid, a useful feature when you're searching for one specific folder among several stacked boxes, and its snap-on black lid keeps dust out without needing a latch mechanism. 5 by 14 by 11 inches externally, it offers generous room for both letter and legal-sized hanging file folders.\n\nIts contoured, ergonomic design makes carrying comfortable even when fully loaded, and the BPA-free, phthalate-free plastic construction is specifically called out as safe for organizing household paperwork like receipts, bills, and tax documents.\n\nBest for buyers who want to see contents at a glance and need generous capacity for both letter and legal files.",
     "specs": [
       "18.5x14x11 in, clear base with black snap lid",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KoW5Mkr4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D92STY1B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D92STY1B",
     "description": "This slim, compact box is built specifically for professionals on the go, trading some interior volume for a sleeker travel profile compared to the bulkier clear plastic pick above. Its lift-off lid provides dependable dust protection, and the sturdy plastic construction in a classic black finish gives it a more polished, professional appearance than a cardboard alternative.\n\nIts easy-grip handle makes carrying effortless even when fully loaded, and the rigid plastic body means it won't crush or deform if something is stacked on top of it, a real durability advantage over collapsible cardboard designs.\n\nBest for buyers who specifically want a slim, professional-looking box that survives being stacked or transported frequently.",
     "specs": [
       "Slim, compact profile, letter-size compatible",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hzkl6l2eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C18CYVLZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C18CYVLZ",
     "description": "This box uses a reinforced corrugated paper core structure specifically engineered to be stronger than standard cardboard, meaning it won't collapse when fully loaded despite being a fold-flat design when empty. Its stainless steel handles are rust-proof and comfortable to carry, a genuine durability upgrade over the flimsy rope or fabric handles found on cheaper collapsible boxes.\n\n8 inch dimensions are tailor-made for letter-size hanging folders, and included large label stickers let you identify contents at a glance without needing to buy labels separately, backed by a 12-month warranty.\n\nBest for buyers who want a collapsible design that folds flat for storage without sacrificing structural strength when in use.",
     "specs": [
       "Reinforced corrugated cardboard, 12.2x5.3x9.8 in",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/2175OTCJpOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTBJMDGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTBJMDGF",
     "description": "At under $6, this is by far the least expensive pick in this comparison, using eco-friendly cardboard specifically engineered to be pressure-resistant and deformation-resistant despite its budget price point. Its dual portable handles make it easy to move even when placed on a high shelf, and its lidless, compact design allows for quick item identification without needing to remove a cover first.\n\nBest for buyers on the tightest budget who want fast assembly and flat-folding storage.",
     "specs": [
       "Eco-friendly cardboard, pressure-resistant",

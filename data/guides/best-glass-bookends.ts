@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PKyKgwj8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLD6G4YN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLD6G4YN",
     "description": "Glass Book Ends with Deep Ocean Blue Crystal Sea Wave Ball is the strongest all-around choice here. These crystal bookends feature an elegant l-shaped design with light blue glass hand blown sea wave ball, elegant and chic, adding a touch of sophistication to your bookshelf or desk. This glass hand blow sea wave ball bookends are handmade, each one has unique patterns and bubbles.\n\n4 Pcs Acrylic Bookends is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Unique bookends design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31taezMl6OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF",
     "description": "4 Pcs Acrylic Bookends is the best-value option in this roundup, priced lowest without a real capability gap. Bookends---unlike other iron bookends on the market, these bookends are made of high-quality acrylic. Design---this heavy-duty bookend features a special curved corner design with smooth, flat edges to protect your fingers and books from scratches.\n\nSet next to Glass Book Ends with Deep Ocean Blue Crystal Sea Wave Ball, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends---unlike other iron bookends on the market",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414pXbn4jrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVMWCSYW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVMWCSYW",
     "description": "1 Pair Heavy Duty Book Ends for Shelves is a strong alternative worth comparing directly against the top pick. Solid crystal construction securely holds heavy books, files, and binders without tipping. Unique wave ball design adds a calming coastal touch to any home or office décor.\n\n9 inches, well suited to shelves, desks, or display areas, which is the main thing that distinguishes this pick from Glass Book Ends with Deep Ocean Blue Crystal Sea Wave Ball.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Heavy-duty support",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aRjmeRUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZR8PTWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZR8PTWQ",
     "description": "1 Pair Crystal Bookends with Crystal Ball for Heavy Books is a strong alternative worth comparing directly against the top pick. 5*4inch, weight I about 1512g. The unique combination of a fashionable crystal ball and a well suited book creates a stunning and artistic look that will enhance any room's decor.\n\nGlass Book Ends with Deep Ocean Blue Crystal Sea Wave Ball is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Strong and durable",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41izTTSjr3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFXLP9MJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFXLP9MJ",
     "description": "1 Pair Crystal Bookends with 80mm Clear Diamond for Heavy Books is a strong alternative worth comparing directly against the top pick. These crystal bookends feature an elegant l-shaped design with 80mm clear crystal diamond accent, adding a touch of sophistication to your bookshelf or desk. These bookends are built to with stand the weight of heavy books, keeping them securely in place.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Heavy duty construction",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415fXjKmJ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM36TB3X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM36TB3X",
     "description": "Mind Reader Terrarium Bookends is a strong alternative worth comparing directly against the top pick. Glass bookends with gold metal trim combine contemporary elegance with built-in storage, ideal for bookshelves, desks, or countertops. Holds books upright while doubling as storage for pens, pencils, stationery, or small plants.\n\nAgainst Glass Book Ends with Deep Ocean Blue Crystal Sea Wave Ball, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Terrarium-inspired design",

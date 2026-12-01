@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "1,066",
     "imageUrl": "https://m.media-amazon.com/images/I/41D-nemyNXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01GTX5WT0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01GTX5WT0",
     "description": "This 4-pack offers a lid closure at a strong per-unit value, verify the specific lock mechanism on the current listing since this variant's locking specifics should be confirmed directly rather than assumed from the general product family name.\n\nStrong per-unit value for 4 boxes. On price, it's actually priced above IRIS USA File Box Organizer with Lid, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Letter size only.",
     "specs": [
       "4-pack, lid closure",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "3,133",
     "imageUrl": "https://m.media-amazon.com/images/I/41GQ8rqDXhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L",
     "description": "Honesty note: this box uses a basic lid latch, not a genuine key or combination lock at the lid, included as a budget alternative for buyers whose actual need is a secure-closing lid rather than true locking access control.\n\nOn the other side, Misleading if you specifically need real lid security.",
     "specs": [
       "Basic latch, not a genuine lid lock",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,705",
     "imageUrl": "https://m.media-amazon.com/images/I/41vOA84B1YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I",
     "description": "This box's key lock is integrated into the lid closure itself, from an established locking-storage brand, real evidence this is a purpose-built lid-lock design rather than a separate front-panel mechanism.\n\nOn the other side, Key loss requires a replacement lock.",
     "specs": [
       "Genuine lid-integrated key lock",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,935",
     "imageUrl": "https://m.media-amazon.com/images/I/31tgxXrxOrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000K3GBGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000K3GBGY",
     "description": "This premium Vaultz box uses two separate lid-locking points rather than one, more resistant to prying open at a single weak point, at the highest price in this comparison.\n\nThe real tradeoff against that pick: Most expensive pick here.\n\nOn the other side, Heavier overall construction.",
     "specs": [
       "Dual lid-lock mechanism",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "10,611",
     "imageUrl": "https://m.media-amazon.com/images/I/41Xk9Q8zPPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKTMLGCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKTMLGCT",
     "description": "Honesty note: verify the current listing's specific lock details, as this Storex box's core marketing centers on its large capacity and overwhelming review count rather than dedicated lock-mechanism claims.\n\nOn the other side, Moderate rating relative to dedicated locking brands. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Large capacity, verify current lock spec",

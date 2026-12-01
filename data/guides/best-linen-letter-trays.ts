@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FW2sz8zRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP3VX8J4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP3VX8J4",
     "description": "DEMIGO Desk Organizer Letter Tray Set of 2 is the strongest all-around choice here. This letter tray desk organizer set will help you control and manage your documents effectively with the aid of a paper tray. 4 inches which is ideal for storing copy print paper size, keeping your documents organized separately from other types.\n\nSet next to Poppin Stackable Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Keep your documents organized",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PayqQ1v-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3M2TJRB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3M2TJRB",
     "description": "Poppin Stackable Letter Tray is a strong alternative worth comparing directly against the top pick. Both the letter tray and the landscape letter tray each hold up to 300 sheets, making them the well suited paper holder and mail catch for offices and schools. The medium and small accessory trays are designed to stack on top of either the large accessory tray or the letter tray.\n\nHeld up against DEMIGO Desk Organizer Letter Tray Set of 2, both cover the basics equally well, what actually separates them is available in white, blush pink, dark gray, slate blue, aqua and sage.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "High capacity letter trays",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Fvt3zKkAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM9FGL6V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM9FGL6V",
     "description": "PINXIURY Water Hyacinth Letter Tray for A4 File Desk Mail Letter-Size Paper is a strong alternative worth comparing directly against the top pick. Made from 100% hand-woven water hyacinth with a sturdy metal frame, this desk basket is designed to be durable and resilient. 8\" (l x w x h), this multifunctional desk tray easily holds letter/a4-sized paper, folders, binders, stationery, and notebooks.\n\nDEMIGO Desk Organizer Letter Tray Set of 2 covers similar ground, though each basket is a one-of-a-kind piece with slight natural variations, adding character and charm is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Natural material & durable build",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zbjlem8bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0915XGQMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0915XGQMF",
     "description": "Leather Letter Tray is a strong alternative worth comparing directly against the top pick. Covered by high quality PU leather, interior is exquisite and soft flannel, dustproof, moistureproof and durable. Stackable design promotes space-saving convenience and easy-access, the document holder is more elegant than a wire or plastic item.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Covered by high quality PU leather",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bM5s1AmhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK",
     "description": "Wood Letter Tray is a strong alternative worth comparing directly against the top pick. The letter tray is made of acacia wood, natural material, beautiful color, good sense of touch, it can add modern and texture feeling for your home. 6 inch, please confirm in advance whether the internal dimension of the tray is what you need.\n\nDEMIGO Desk Organizer Letter Tray Set of 2 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Letter tray is made of acacia wood",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rDzWAInXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZYK79GJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZYK79GJ",
     "description": "Leather Letter Tray is a strong alternative worth comparing directly against the top pick. Front-loading with curved opening for easy access, the document holder is more elegant than a wire or plastic item. What a well suited gift idea for anyone who was being overrun with letters, files, office supplies and lacking desktop space!\n\nAgainst DEMIGO Desk Organizer Letter Tray Set of 2, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Covered by high quality PU leather",

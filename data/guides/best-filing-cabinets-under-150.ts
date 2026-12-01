@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31h+ZIjbQzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F38GDDTS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F38GDDTS",
     "description": "4 inches with its own hand handle for easy access. Its powder coating process bonds and bakes a protective coating directly to the bare metal, forming a genuine barrier against corrosion.\n\nEach drawer features two sturdy ball-bearing slides ensuring smooth opening and closing without jamming or derailing, and the locking mechanism fits most desks while adding a real layer of security for your home or office.\n\nBest for buyers who want the most drawers and total storage capacity in this comparison.",
     "specs": [
       "4 drawers, 17.7x14.96x52.4 in each",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xB3CVHiaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJTY2Y2Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJTY2Y2Z",
     "description": "This cabinet's 3 drawers can each be locked separately, letting you secure specific drawers while leaving others accessible, a genuine flexibility advantage over single-lock designs. Its included anti-tip kit lets you secure the vertical cabinet to the wall, directly addressing the tipping risk a tall, narrow unit presents.\n\n6 inch footprint offers large storage in a small floor space, with adjustable hanging rails in each drawer accommodating A4 or letter-size folders. The ink black particleboard panels add warmth to a home office while the solid top doubles as a printer stand.\n\nBest for buyers who specifically want independent per-drawer locks combined with genuine anti-tip wall-securing hardware.",
     "specs": [
       "3 drawers, each independently lockable",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QwjEx4+ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZQPQQSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZQPQQSH",
     "description": "This cabinet's built-in interlock system specifically secures all drawers to prevent tipping, a mechanical safety design distinct from simply anchoring the cabinet to a wall, ensuring only one drawer can be opened at a time to maintain the unit's center of gravity. Its folding key lock is convenient to carry, and ball-bearing full suspension drawers open and close easily and quietly.\n\nIts deep, spacious 40 by 36 by 16 inch drawers with adjustable hanging bars accommodate A4, letter, or legal-size hanging file folders, and thick, high-strength cold-rolled all-steel material with powder-coated construction resists corrosion and rust for long-term use.\n\nBest for buyers who want a mechanical drawer-interlock safety system rather than relying solely on wall anchoring.",
     "specs": [
       "3 drawers, 40x36x16 in, interlock safety system",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nz-Myx-1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7",
     "description": "8mm thick steel construction is solid and won't deform, stronger than wooden filing cabinets in firmness, durability, moisture resistance, and fire protection. Its 5-wheel, 360-degree rotation caster design eases movement while the first two casters can be locked to prevent accidental rolling.\n\nIts single lock secures all three drawers with 2 included keys, and the hanging-file drawer with adjustable hanging bars stores letters, legal, and A4-size folders either front-to-back or side-by-side. It comes fully assembled except for wheels, and its well suited height fits neatly under a desk.\n\nBest for buyers who want a fully mobile 3-drawer cabinet requiring minimal assembly.",
     "specs": [
       "3 drawers, 0.8mm steel, 5 casters with 2 lockable",

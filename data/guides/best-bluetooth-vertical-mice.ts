@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "14,970 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Ig2YzI5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT",
     "description": "4GHz receiver, with companion software that handles switching between multiple paired devices from a single button press on the mouse body.\n\nThe exact Bluetooth version isn't independently confirmed here beyond what's stated in the current listing, so check the product page for the current spec if that detail matters to your setup. Reconnection after sleep is generally reported as quick by buyers.\n\n4GHz dongle if Bluetooth isn't ideal for a task.",
     "specs": [
       "Bluetooth and 2.4GHz dual connectivity",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "13,635 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nb5ALnDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S",
     "description": "A more compact dual-connectivity option offering the same category of multi-device Bluetooth switching in a smaller body, which suits buyers with average or smaller hands.\n\nAs with its larger sibling, verify the specific Bluetooth version on the current listing rather than assuming a fixed spec, since retail listings are updated over time.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Bluetooth and 2.4GHz dual connectivity",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PGrLfkUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS",
     "description": "Brings Bluetooth pairing to a much lower price point than the premium picks in this guide, useful if multi-device switching matters to you but you don't need dedicated software for it.\n\nCheck the current listing for how many devices it can store pairings for and confirm the exact Bluetooth version, since this wasn't independently verified beyond the product title.",
     "specs": [
       "Bluetooth connectivity",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "461 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41DVlxxe4WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVD5RTZ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVD5RTZ5",
     "description": "A 6-button layout gives more programmable options over Bluetooth than most budget picks, useful for buyers who want productivity shortcuts across paired devices rather than just basic navigation.",
     "specs": [
       "Bluetooth connectivity",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "57 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31ttLEqu0hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GNMPGM7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GNMPGM7G",
     "description": "4GHz-only dongle, so we're including it here with that caveat rather than assuming Bluetooth support.\n\nIf multi-device Bluetooth pairing is essential to you, verify this detail directly on the current product page before buying, since we can't confirm it from the title alone.",
     "specs": [
       "Explicit small/medium hand sizing",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "116 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XVdqDE3aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9PDRYZK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9PDRYZK",
     "description": "A wireless gaming-oriented vertical mouse with a 2400 DPI sensor and 5D rocker button, listed as wireless without the title specifically stating Bluetooth, so verify this detail on the current listing rather than assuming it here.\n\nIf confirmed Bluetooth, this is a reasonable crossover pick for buyers who want one mouse that pairs across devices for both office use and casual gaming.\n\nLow-cost for the feature set.",
     "specs": [
       "2400 DPI sensor",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41To-2WQQPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FGPWJXA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FGPWJXA",
     "description": "Vornado 133 Personal Air Circulator Fan is our overall pick in this lineup. This small desk fan features a space-saving design well suited to bedrooms, offices, and dorm rooms. Utilizes Vornado' s signature air circulation system to move air up to 25 ft effectively.\n\nHeld up against Vornado Flippi V6 Compact Air Circulator Fan, both cover the basics equally well, what actually separates them is our standards are high, and so are your expectations.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Small desk fan features a space-saving design well suited to bedrooms",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qDKHarO-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000YKC0UY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000YKC0UY",
     "description": "Vornado Flippi V6 Compact Air Circulator Fan is the best-value option in this roundup, priced lowest without a real capability gap. The Vornado flippi v6 is designed to fit comfortably on your desk, providing effective cooling in a compact form factor that doesn't clutter your workspace. Two speed manual controls allow you to easily dial in your desired breeze setting.\n\nWeighing this against Vornado 133 Personal Air Circulator Fan, flippi v6 combines the vortex technology you love with a compact and stylish design ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Vornado flippi v6 is designed to fit comfortably on your desk",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e+JzixJpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BF3XTX0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BF3XTX0",
     "description": "Vornado 460 Small Desk Fan with 3 Speed Settings is a strong alternative worth comparing directly against the top pick. This Vornado desk fan utilizes signature vortex technology to move air up to 70 ft throughout your entire room, making it a powerful fan for bedroom, office, or dorm use with quiet operation for sleeping. Features a stylish chrome glide bar that allows you to direct this small fan exactly where needed, providing personalized cooling comfort as a room fan for any space in your home, office, or bedroom areas.\n\nVornado 133 Personal Air Circulator Fan covers similar ground, though our standards are high, and so are your expectations is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Vornado desk fan utilizes signature vortex technology to move air up to 70 ft",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nkdB-S5YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01NAYWFLL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01NAYWFLL",
     "description": "Vornado Pivot Personal Air Circulator Fan is a strong alternative worth comparing directly against the top pick. The compact and stylish design of pivot makes it the well suited addition to any desk or office space while delivering a cool and refreshing breeze. Pivot combines the vortex technology you love with a compact and stylish design.\n\nThe gap between this and Vornado 133 Personal Air Circulator Fan isn't in the essentials, it shows up in pivot bolsters itself as the well suited distraction-free desk fan.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Compact and stylish design of pivot",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z3tMSZiRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBZDL22C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBZDL22C",
     "description": "Vornado VFANTM Mini Classic Vintage Metal Desk Fan is a strong alternative worth comparing directly against the top pick. This mini desk fan delivers powerful personal cooling with Vornado' s signature air circulation technology. Featuring retro metal construction and classic styling, this tabletop fan combines timeless design with modern performance.\n\nVornado 133 Personal Air Circulator Fan covers similar ground, though our standards are high, and so are your expectations is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Mini desk fan delivers powerful personal cooling with Vornado' s signature air circulation technology",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415GaEA2jpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081W8MDZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081W8MDZP",
     "description": "Vornado Pivot Clip Personal Air Circulator is a strong alternative worth comparing directly against the top pick. This compact desk fan measures 9 in tall with a 4 in diameter, making it the well suited small fan for travel, office workspace, and personal cooling as a mini portable fan for any space. Multi-surface clip attaches securely to desks, bed frames, shelves, and counters, transforming this portable fan into a convenient clip on desk fan for bed, office, or dorm room fan applications.\n\nOur standards are high, and so are your expectations, which is the main thing that distinguishes this pick from Vornado 133 Personal Air Circulator Fan.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Compact desk fan measures 9 in tall",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HPriAN0JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMXTCJN2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMXTCJN2",
     "description": "Vornado MOVIOTM 6 Personal Air Circulator is the top-tier pick in this comparison. Movio brings energy and motion to your space with omniwave multi-axis oscillation. Choose how your air moves with whole room circulation, cyclic mode for smooth rise-and-fall airflow, sleep mode to gently taper as you rest, or breeze mode that mimics the natural ebb and flow of outdoor air.\n\nDial in comfort using intuitive 10-speed touch controls with control lock, which is the main thing that distinguishes this pick from Vornado 133 Personal Air Circulator Fan.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Movio brings energy and motion to your space with omniwave multi-axis oscillation",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oz8RigWnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8BHRXSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8BHRXSN",
     "description": "Vornado 573T Small Room Air Circulator Fan with Pivoting Head is a strong alternative worth comparing directly against the top pick. Utilizes Vornado's signature vortex air circulation to more effectively move air throughout the room. With the 573t, you have full control of the direction of airflow.\n\nSide by side with Vornado 133 Personal Air Circulator Fan, the real difference worth noting is easily dial in your ideal comfort level with the integrated 3-speed manual control.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Utilizes Vornado's signature vortex air circulation to more effectively move air throughout the room",

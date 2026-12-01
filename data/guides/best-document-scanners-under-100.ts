@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PFgs9o70S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07G5XZVLQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07G5XZVLQ",
     "description": "This flatbed scanner lays documents flat under a lid for a consistent, evenly lit scan, a real step up in reliability from a hand-dragged wand for anyone scanning at a fixed desk location. Its Auto Scan Mode automatically detects what's on the glass and adjusts settings without manual input, whether it's a document, receipt, or photo.\n\nAt under $70 it undercuts every handheld pick in this comparison on price while offering the more consistent scan method, a genuine tradeoff of portability for reliability.\n\nBest for buyers scanning primarily at a desk who want consistent results without a hand-steadying learning curve.",
     "specs": [
       "Flatbed scanner, USB connection",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4143ozv-CML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6NL3HFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6NL3HFX",
     "description": "Unlike the handheld wand scanners in the lower price tier, this is a true sheet-fed scanner: you feed a single page in and it pulls the sheet through automatically at up to 15 pages per minute, a meaningfully faster and more hands-off process than dragging a wand.\n\nIts free HP WorkScan software adds auto-scan and size detection along with cropping and background cleanup, features none of the flatbed or wand scanners in this comparison offer.\n\nBest for buyers who want automatic sheet feeding rather than manual page handling, even at a simplex, single-sided scan.",
     "specs": [
       "Sheet-fed, 15ppm, up to 1200 DPI",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XgbfqXXFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBVQ2HN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBVQ2HN5",
     "description": "This handheld wand scanner needs no software installation, running on 2 AA batteries and saving files directly to an included 16GB micro SD card, making it usable anywhere a memory card reader exists. Dragging it across a page in one steady pass triggers the scan, with a green indicator light confirming completion.\n\nIt offers three resolution modes, 300, 600, and 900 DPI, letting you balance file size against detail, and saves output as either JPEG or PDF.\n\nBest for buyers who want the lowest possible price and are comfortable with a manual, hand-steadied scanning technique.",
     "specs": [
       "Handheld wand, up to 900 DPI, 3 resolution modes",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/212A1PjdNIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKLJ9BQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKLJ9BQH",
     "description": "This wand scanner specifically suits bound book pages, since dragging it by hand across a curved or open-book surface works where a flatbed or sheet-fed scanner physically cannot. It shares the Hczrc pick's three resolution tiers of 300, 600, and 900 DPI but supports up to a 32GB micro SD card, doubling the storage headroom.\n\n31 pounds it's light enough for a bag, and it runs on the same 2 AA battery power source as the Hczrc for straightforward field use.\n\nBest for buyers who specifically need to digitize book pages or bound documents no other pick in this comparison can handle.",
     "specs": [
       "Handheld wand, up to 900 DPI, 3 resolution modes",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316C61v-5DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC22PJFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC22PJFX",
     "description": "Leicraft Business Card Holder for Desk is the top pick in this comparison. Leisofter business card holder is made of high-quality metal electroplating, with exquisite color and beautiful appearance.. Well-crafted with smooth edges, this business card holder allows easy access to business cards inside.\n\nSet next to Sooez Leather Professional Business Card Book Holder Organizer for 240 Card, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Leisofter business card holder is made of high-quality metal electroplating",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u9ayBWRAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W68P5CS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W68P5CS",
     "description": "Sooez Leather Professional Business Card Book Holder Organizer for 240 Card is a strong alternative worth comparing directly against the top pick. This book-style business card organizer can hold up to 240 business cards, two cards back-to-back in each pouch. Name card holder is made from high-quality PU leather cover and PVC pocket sheets.\n\nSet next to Leicraft Business Card Holder for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Large capacity business card storage",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AGM4urvxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08211P47L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08211P47L",
     "description": "Qizpcer 16 Pack Clear Desktop Business Card Holder Display is the priciest pick in this lineup. Package 16 clear acrylic desktop business card holders. Business card holders made of high quality acrylic.\n\nHeld up against Leicraft Business Card Holder for Desk, both cover the basics equally well, what actually separates them is compartment holds about 30-50 business cards.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Package 16 clear acrylic desktop business card holders",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41z-qFNQgjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRY1DM2S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRY1DM2S",
     "description": "GOWALL Black Carbon Business Card Holder with Magnetic Closure is a strong alternative worth comparing directly against the top pick. Combining premium black carbon PU finish and stainless steel that make a lasting impression.\n\nLeicraft Business Card Holder for Desk lands in a similar spot overall, but the deciding factor between the two is hold about 15-25 business cards (depends on the thickness of the card).\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Professional look & unique style",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LAhlgLziL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073XM2HWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073XM2HWQ",
     "description": "Easyoulife Genuine Leather Credit Card Holder Zipper Wallet With 26 Card Slots is a strong alternative worth comparing directly against the top pick. Genuine leather and PVC card slots.\n\nLeicraft Business Card Holder for Desk covers similar ground, though great gift for mother, daughter, grandmother and so on is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Genuine leather and PVC card slots",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41j7U1pihCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081ZYZJ99?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081ZYZJ99",
     "description": "Qizpcer 4 Pack Clear Plastic Business Card Holder, Acrylic Business Card Display is a strong alternative worth comparing directly against the top pick. Package 4 clear acrylic desktop business card holders. Business card holders made of high quality acrylic.\n\nSide by side with Leicraft Business Card Holder for Desk, the real difference worth noting is compartment holds about 30-50 business cards.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Package 4 clear acrylic desktop business card holders",

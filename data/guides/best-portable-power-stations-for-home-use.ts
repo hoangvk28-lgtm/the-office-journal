@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8",
     "description": "A documented 6W idle power draw combined with 10% higher efficiency delivers a real 35-hour fridge backup, 20% longer than other 2kWh systems per Anker's own comparison. The 314Ah LFP cells are rated for 10,000 charge cycles, a genuine 15-year lifespan claim.\n\n7 lbs, this is documented 30% smaller and 25% lighter than the industry average for 2kWh stations. Six recharge methods include up to 400W solar input, and 8 outlets split front and rear specifically to separate everyday devices from always-on appliances for a cleaner setup.",
     "specs": [
       "2010Wh, 3000W peak, 35.7 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LPWKTY8CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L",
     "description": "HyperFlash tech delivers a genuine 49-minute full recharge at 1600W once enabled in the Anker app, and 2000W output across 10 ports covers most home and RV backup scenarios. At 14% smaller and 11% lighter than similar models, it's a real improvement in portability for the capacity class.\n\nThe battery retains at least 80% capacity after 4000 cycles for a documented 10-year lifespan. Under-10ms UPS switchover keeps CPAP machines and laptops running through outages, and TOU mode via the app helps avoid peak utility charges for remote work setups.",
     "specs": [
       "1024Wh, 2000W output, 10 ports",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RMFsLYB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG",
     "description": "1800W rated output (2700W with Power Lifting) covers 90% of everyday appliances across 11 ports, and 1200W TurboBoost AC charging or up to 1000W solar input delivers a documented 70-minute full recharge, the fastest solar charge rate BLUETTI states for this capacity class.\n\nSilent mode runs at just 30dB, 50% quieter than typical 1kWh stations, suited to overnight camping or indoor use. At only 25 lbs in a compact 17L design with a hidden one-handed handle, it's built for effortless portability, and the LiFePO4 cells offer over 4000 cycles to 80% for a documented 10-year lifespan.",
     "specs": [
       "1024Wh, 1800W (2700W Power Lifting)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jpH1mooIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCJV9LTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCJV9LTB",
     "description": "HyperWatt tech delivers a genuine 2600W continuous output with an industry-leading 3900W in power lifting mode, running high-demand appliances like hair dryers and coffee makers across 9 devices at once. Standby consumption is documented at just 10W, three times lower than similar stations, translating to real longer runtimes under identical loads.\n\nThe CNAS-certified automotive-grade LiFePO4 battery passed 33 testing standards for a documented 17-year lifespan, over 6000 cycles. Three smart charging modes (Turbo/Standard/Silent) via the app let you trade speed for noise, with Turbo hitting 0-80% in 1 hour and Silent running at just 16-30dB.",
     "specs": [
       "2073.6Wh, 2600W (3900W power lifting)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Bklv+8yZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1SMJTDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1SMJTDT",
     "description": "A genuine 1-hour full charge is possible at 1440W AC input, and the app-boosted 2700W output handles higher demands than the base 1800W rating when needed. 3 hours on solar alone, or in 1 hour combined with AC.\n\nBeyond outdoor use, the AC180 doubles as a rugged home battery backup with 20ms emergency power delivery. BLUETTI backs it with a genuine 5-year warranty and documented friendly customer service, longer coverage than many competitors at this capacity.",
     "specs": [
       "1152Wh, 1800W (2700W app-boosted)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hRboIX8pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQV6LMVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQV6LMVX",
     "description": "X-Stream technology delivers a genuine 0-80% charge in just over an hour, and X-Boost Mode pushes continuous output to 3400W, enough to run fridges, microwaves, and power tools without overload according to EcoFlow. Under-10ms transfer time protects sensitive electronics like servers and medical devices during outages.\n\nThe LiFePO4 battery is engineered for 10+ years of daily use with EV-grade CTC design, and an extended 5-year service plan ships standard, longer than many rivals' base warranty. The EcoFlow app adds Storm Alert and Self-Powered Mode for scheduled charging and cost management.",
     "specs": [
       "2048Wh, 2400W (3400W X-Boost)",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qTAzcOjJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLMFTY1B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLMFTY1B",
     "description": "1000W continuous output with 999Wh capacity is documented to run floodlights for 212 hours or keep a TV on for 56 hours, genuine runway for both camping and home backup use. Pass-through charging lets you charge the unit while simultaneously powering devices, a real convenience most budget stations skip.\n\nA 10W wireless charging pad joins the AC outlet, dual 12V DC ports, a 12V/10A car outlet, and 60W PD USB-C for a complete port set. Hibernation mode kicks in after 8 hours of low load specifically to preserve battery life, and the LCD screen auto-sleeps after 20 seconds to save energy.",
     "specs": [
       "999Wh, 1000W output",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W9wae+RPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W",
     "description": "1000W pure sine wave output (2000W surge) supports up to ten simultaneous devices across AC, USB QC, USB-C PD, DC, and wireless charging ports. The battery management system stops charging automatically when full and applies the same overcurrent protection to solar input, guarding against fried circuits on both ends.\n\nBuilt-in MPPT specifically extracts maximum power from variable solar input, and dual silent cooling fans keep the unit from overheating during extended use. Three recharge paths (AC, solar, car) give genuine flexibility, and GRECELL includes a cable storage bag alongside all three charging cable types in the box.",
     "specs": [
       "999Wh, 1000W (2000W surge)",

@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "910 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41HU4lDWnjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6988Y89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6988Y89",
     "description": "0 SSD for one main reason. 0 SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify the specific OCuLink port generation and bandwidth.",
     "specs": [
       "Intel Ultra 9 285H (Turbo 5.4GHz)",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "320 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31JqVzrFvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7F3FLDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7F3FLDN",
     "description": "An Intel Ultra 5 125U with OCuLink connectivity at a more accessible price than the top pick, appropriate for buyers wanting EGPU flexibility without premium base-system pricing.\n\nOn the other side, Verify the specific OCuLink port generation and bandwidth.",
     "specs": [
       "Intel Ultra 5 125U (up to 4.3GHz)",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "7 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51U8oEw1c+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G39HV95T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G39HV95T",
     "description": "A genuine workstation-class 24-core, 24-thread processor appropriate for buyers wanting maximum processing power alongside OCuLink EGPU expansion capability.\n\nOn the other side, Requires a separate OCuLink EGPU enclosure and card purchase.",
     "specs": [
       "Intel Core Ultra 9 285HX, 24C/24T",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ydc8fgeIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLJQW1RD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLJQW1RD",
     "description": "A genuine HS-class Ryzen 7640HS with 32GB DDR5 RAM, appropriate for buyers wanting a well-balanced base system for OCuLink EGPU pairing at a more moderate price.\n\nThe real tradeoff against that pick: Requires a separate OCuLink EGPU enclosure and card purchase.\n\nOn the other side, Less powerful base than the Intel Ultra 9 workstation-class pick.",
     "specs": [
       "AMD Ryzen 7640HS (HS-class)",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "397 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41OccK3d-wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN",
     "description": "A powerful Ryzen AI 9 HX 370 with high AI processing capability, appropriate for buyers wanting a strong AI-capable base to potentially pair with an OCuLink EGPU for combined AI and graphics workloads.\n\nOn the other side, Requires a separate OCuLink EGPU enclosure and card purchase if pursued.",
     "specs": [
       "AMD Ryzen AI 9 HX 370",

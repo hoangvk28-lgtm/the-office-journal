@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "14,944",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "This is a laptop cooling pad, not a Mini PC product, built for 12 to 17 inch laptops with 5 fans and 6 adjustable height settings.\n\nOn price, it comes in below llano V12 Gaming Laptop Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Larger footprint than a Mini PC actually needs.",
     "specs": [
       "5 fans (1 large 4.72in, 4 small 2.76in) with blue LEDs",
@@ -215,7 +215,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,201",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "5 inch turbo fan, dust filtration, and a stated 44 degree Celsius temperature reduction in 90 seconds under a laptop CPU and GPU load. It is again a laptop-first product, not a Mini PC accessory, and its 36W power draw and its price sit well above the other picks here. On the other side, Built and marketed entirely around laptop cooling, not Mini PC vent layouts.",
     "specs": [
       "5.5in turbo booster fan, up to 70dB",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3,623",
     "imageUrl": "https://m.media-amazon.com/images/I/51Vorw+d7TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5QT3197?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5QT3197",
     "description": "A simpler two-fan laptop cooling pad with a metal mesh surface and 5 adjustable height settings, at roughly a third the price of some picks here. Like the others, it was designed for a laptop's flat underside, not a Mini PC's specific vents, so airflow benefit depends on whether your Mini PC's intake happens to sit over the mesh.\n\nOn the other side, Metal mesh surface may not align with a small Mini PC's intake location.",
     "specs": [
       "2 fans with metal mesh surface",

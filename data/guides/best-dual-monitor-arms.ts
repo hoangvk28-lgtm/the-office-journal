@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/317VIj18mdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q1NJ15Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q1NJ15Q",
     "description": "The Ergotron LX Dual is a single VESA desk mount running two independent arms, each rated for 2 monitors up to 27 inches and 7 to 20 lbs per side. Independent arm movement means each monitor can be positioned separately, closing much of the gap between a true dual arm and running two single arms.\n\nAt 427 dollars it is the most expensive standard-height dual arm here, priced for buyers who want Ergotron's gas spring reliability on both sides rather than a lighter dual bracket that risks uneven tension between two different-size monitors.\n\nProven Ergotron gas spring reliability on both sides.",
     "specs": [
       "For 2 monitors up to 27\" each",
@@ -235,7 +235,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ibESROACL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T78LQYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T78LQYQ",
     "description": "This is the only pick in this list built to stack two monitors vertically rather than side by side, holding up to 40 inches and 7 to 22 lbs per monitor on a tall pole designed for that configuration. Vertical stacking suits a narrow desk where side-by-side placement would eat too much horizontal space. At 485 dollars it is the most expensive arm in this list, and the tall pole height needs headroom, measure your ceiling and desk height before buying, since a stacked pair sits noticeably taller than any side-by-side dual arm here.",
     "specs": [
       "For 2 monitors up to 40\" each",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Mr-S3C6XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T5SY43L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T5SY43L",
     "description": "The FlowLift Dual fits 13 to 32 inch screens with full motion VESA 75x75/100x100 mounting and includes both a C-clamp and grommet base for each arm. 8 lbs, enough for a standard 24-27 inch monitor pair but not for a mismatched heavy panel on one side. It is one of the cheapest true dual arms in this list, a reasonable starting point if you are running two similarly-sized standard monitors rather than an uneven pairing. Both clamp and grommet base included. 8 lb per-arm cap is tight for a heavier monitor on one side.",
     "specs": [
       "Fits 13 to 32\" screens",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41T9ePShJ2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GK6DT5SF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GK6DT5SF",
     "description": "The FlowLift Pro Dual carries over the tool-free MechaSpring mount from HUANUO's single-arm pick, fitting 13 to 32 inch screens with tilt, swivel, and rotation on both arms. 8 lbs per side, matching the standard FlowLift Dual. It costs more than the standard FlowLift Dual but skips the Allen key entirely for setup, a worthwhile tradeoff if you would rather spend 10 extra dollars than deal with tools. 8 lb per-arm cap, same ceiling as the cheaper FlowLift Dual.",
     "specs": [
       "Fits 13 to 32\" screens",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41yqyOXCyjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMT59SX2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMT59SX2",
     "description": "This HUANUO dual mount fits monitors up to 32 inches with each arm holding a max of 22 lbs, a notch above the FlowLift Dual picks and closer to what a mismatched pair of monitors might need on the heavier side. Height, tilt, swivel, and rotation are all adjustable with the advanced counterbalance system. It undercuts the FlowLift Pro Dual on price while offering a slightly higher per-arm weight ceiling, making it a solid middle-ground pick for two monitors that are not perfectly matched in size. Lower price than the FlowLift Pro Dual.",
     "specs": [
       "Fits monitors up to 32\"",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41KpK5JaEML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0855ZBPXD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0855ZBPXD",
     "description": "8 lbs and ergonomic tilt, swivel, and rotate adjustment. It gives buyers who want the space-saving benefit of stacking without the 485 dollar Ergotron vertical arm's price tag. 8 lb capacity per monitor rather than 22 lbs.",
     "specs": [
       "Fits 17 to 32\" monitors",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41t32WYz36L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009S750LA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B009S750LA",
     "description": "VIVO's steel dual mount holds 2 monitors up to 30 inches and 22 lbs each, undercutting every other dual arm in this list on price while still matching the higher 22 lb per-arm capacity of the pricier HUANUO advanced pick. Heavy-duty steel construction backs that capacity claim.\n\nBoth C-clamp and grommet mounting are included, giving desk flexibility similar to the HUANUO FlowLift picks at roughly half the price of the mid-tier options in this list.\n\n22 lb per-arm capacity matches pricier mid-tier picks.",
     "specs": [
       "Holds 2 monitors up to 30\" and 22 lbs each",
@@ -421,7 +421,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/419F+Cl-4lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ19YC9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ19YC9H",
     "description": "This is a single heavy-duty arm, not a dual bracket, and it earns a spot here because buying two of them independently solves the mismatched-monitor problem that dual arms struggle with. Each arm holds up to 44 lbs on its own, so a heavy 34\" ultrawide on one side and a lighter 24\" monitor on the other can each get an arm sized to its actual weight instead of sharing one bracket's compromised tension.\n\nBuying two single arms also means each monitor can be spaced independently, repositioned without affecting the other side, and resold separately later. 98 dollars each rather than one dual bracket, and needing two separate clamp footprints on your desk.",
     "specs": [
       "Fits screens up to 49\" per arm",

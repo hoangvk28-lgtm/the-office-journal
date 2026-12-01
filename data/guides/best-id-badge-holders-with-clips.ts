@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BWRwZsJlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4WRR2XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4WRR2XF",
     "description": "400 Pieces Name Badge Holder with Metal Clips is the strongest all-around choice here. Great value of badge holder with clip set, include 200 pieces horizontal badge holders and 200 pieces metal badge clips, enough for your daily use. The name tag holder is made of high quality clear PVC material.\n\nKINGSUM 2 Pack Waterproof Vertical ID Badge Holder Vertical Clear PVC Name covers similar ground, though the badge holder are universal and fit a lot of id card is what tips the choice one way or the other.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Value pack",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kPVzM5cJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX5FJ2H1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX5FJ2H1",
     "description": "KINGSUM 2 Pack Waterproof Vertical ID Badge Holder Vertical Clear PVC Name is a strong alternative worth comparing directly against the top pick. Badge holder clips, waterproof seal on the top provide protection for your id cards and badges.\n\nFsimply clip the hook on the lanyard to the pre-punched center slot on the holder sleeve, which is the main thing that distinguishes this pick from 400 Pieces Name Badge Holder with Metal Clips.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Inside of vertical id holder is 2.4\" (wide) x 3.62\"",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51x3oZ7+faL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBK97GZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBK97GZS",
     "description": "30Pcs Metal Badge Clips with Clear PVC Straps is a strong alternative worth comparing directly against the top pick. Made of high quality metal and PVC material. Metal clips measure 1\" x 3/8\" (l x w) and straps are 2 3/4\" x 1/2\" (l x w).\n\n400 Pieces Name Badge Holder with Metal Clips covers similar ground, though tight springs, durable PVC straps, and a stable button disc keep fingers safe is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "High quality materials",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516Mo73ksoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KRRRHDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KRRRHDG",
     "description": "100 Sets Badge Holders and Metal Clips Horizontal Name Tag Holder with Clip is a strong alternative worth comparing directly against the top pick. The id card holder made of high quality clear PVC material. Reliable waterproof seal with resealable zipper to keep your name card, id card or traffic pass secure and dry.\n\nThe badge holder are universal and fit a lot of id card, a detail worth checking closely before choosing between this and 400 Pieces Name Badge Holder with Metal Clips.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "High quality & durability",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519k9IWAMQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071F71B98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071F71B98",
     "description": "3x4 Horizontal ID Name Badge Holder w/Clip & Straps is a strong alternative worth comparing directly against the top pick. Please measure your card before ordering; this size perfectly fits the majority of cards; we also sell larger 4x6 sleeves. Heavy duty, resealable badge holders are flexible, tear-resistant, and waterproof; iron bulldog clips fasten securely.\n\n400 Pieces Name Badge Holder with Metal Clips is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Please measure your card before ordering; this size perfectly fits the majority of cards",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41om3pMiXqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WPRJY9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WPRJY9K",
     "description": "QREEL Badge Reel is a strong alternative worth comparing directly against the top pick. 360° Swivel clip & reduced friction: our qreel retractable badge holder features a premium 360-degree spinning alligator pinch clip. The sturdy alligator clip provides a firm hold without snagging or tearing your fabrics.\n\nSet next to 400 Pieces Name Badge Holder with Metal Clips, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "360° Swivel clip & reduced friction: our qreel retractable",

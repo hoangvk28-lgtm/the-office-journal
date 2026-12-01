@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+kWYP-IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1M6L4XZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1M6L4XZ",
     "description": "This is by far the largest writing surface in this comparison at 48 by 32 inches, made from high-density tempered glass for genuine durability and resilience, turning any wall near your desk into a modern focal point rather than a compact desktop accessory.\n\nIts non-absorbent glass surface wipes spotless every time, staying stain and ghost-free, and 4 high-powered glass board magnets securely display documents, while the listing specifically notes the magnetic strength isn't intended for very heavy items, a honest disclosure most competitors skip.\n\nBest for buyers who want the largest possible writing surface for a home office wall near their desk, functioning more like a genuine room whiteboard than a compact desk accessory.",
     "specs": [
       "48\" x 32\" high-density tempered glass, frameless",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jgnvX93fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08C8W35JH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08C8W35JH",
     "description": "Unlike the wall-mounted pick above, this VIVO board stays entirely freestanding on your desktop, no drilling or wall space required, while still offering a substantial 23 by 19 inch dual-sided glass writing surface with a solid support base.\n\nIts space-efficient design specifically lets you save both wall and floor space compared to a mounted or rolling whiteboard, and the dual-sided surface with dual accessory slots for markers and erasers makes it a complete desktop solution.\n\nBest for buyers who want a large, freestanding board that doesn't require wall mounting or drilling, keeping full flexibility to move or reposition it.",
     "specs": [
       "23\" x 19\" dual-sided opaque glass",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21X2Q5mJkvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1W13W9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1W13W9Q",
     "description": "This is the only pick in this comparison specifically UL GREENGUARD Gold Certified for low VOCs, a meaningful safety credential for a board that might live in a shared office or classroom space, combined with a genuine desktop privacy-partition function.\n\nIts non-skid base and heavy-duty aluminum frame keep the tall, standing board secure, and 6 rare-earth magnets, more than any other pick here, let you display multiple documents at once without running out of magnetic capacity.\n\nBest for buyers who specifically want certified low-VOC materials combined with genuine desktop privacy partitioning.",
     "specs": [
       "24\" L x 6.6\" W x 26.3\" H assembled, double-sided glass",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vA2Ch7FeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PF3RP6P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PF3RP6P",
     "description": "For buyers exploring this $100-ceiling comparison who want meaningful savings, this ZHIDIAN pick's stable, tightening adjustable stand is backed by a stated 15-year warranty, the longest coverage in this comparison, at roughly $12-32 less than the larger picks above.\n\nIts frameless tempered glass design maximizes usable writing space within its compact 16x12 footprint, making it a practical choice for buyers who don't need the largest possible surface or wall-mounted scale.\n\nBest for buyers who want the longest warranty coverage and a stable adjustable stand while saving significantly versus the larger picks in this comparison.",
     "specs": [
       "16\" x 12\" frameless tempered glass, adjustable easel stand",

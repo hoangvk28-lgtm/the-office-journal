@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,700",
     "imageUrl": "https://m.media-amazon.com/images/I/51Ee1NBJrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WMVHP2J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WMVHP2J",
     "description": "On price, it's actually priced above rjuwurv Metal Desk Clock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify \"quartz\" specifically on the current listing if that exact spec matters to you.",
     "specs": [
       "Metal body",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,512",
     "imageUrl": "https://m.media-amazon.com/images/I/4110W9wBQYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SB6ZY4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SB6ZY4P",
     "description": "On the other side, Verify quartz movement specifically on the current listing.",
     "specs": [
       "Metal body",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,514",
     "imageUrl": "https://m.media-amazon.com/images/I/51nkvcknNtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXCKLRCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXCKLRCQ",
     "description": "Not a traditional quartz analog movement, but a digital clock with its own accurate quartz-crystal-based internal timing, included for buyers who want quartz-accurate timekeeping without an analog dial.\n\nOn the other side, Not a traditional analog quartz clock, if that's specifically the aesthetic you want.",
     "specs": [
       "Mirror-surface LED display",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51nkvcknNtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092LYZZRP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092LYZZRP",
     "description": "This listing was not accessible through our product data lookup at time of research, verify current details, quartz-movement specifics, price, and availability directly before considering it.\n\nThe real tradeoff against that pick: Not independently verifiable in our current product data, check the live listing before buying.\n\nOn the other side, Not independently verifiable in our current product data, check the live listing before buying.",
     "specs": [
       "Verify current specs on the listing page"
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41k3GTPieAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0967LVL55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0967LVL55",
     "description": "Also not accessible through our product data lookup at time of research, verify current details before considering it.\n\nOn the other side, Not independently verifiable in our current product data, check the live listing before buying.",
     "specs": [
       "Verify current specs on the listing page"

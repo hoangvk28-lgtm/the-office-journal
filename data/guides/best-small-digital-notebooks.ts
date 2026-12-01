@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "281",
     "imageUrl": "https://m.media-amazon.com/images/I/41uG7qo+QwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW9JZ1MF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW9JZ1MF",
     "description": "5 inches this is pocket-sized, not just smaller than a full letter pad. It's a reusable paper notepad: you write with a Pilot FriXion pen, scan pages into the Rocketbook app, then wipe the page clean with a damp cloth to reuse it. There's no screen and no battery to charge, which is the tradeoff for the small size and low price.\n\nActually fits a jacket pocket, unlike letter-size competitors. On price, it's actually priced above Rocketbook Smart Reusable Notebook, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not a true digital display, it's a scan-and-erase paper system.",
     "specs": [
       "3.5 x 5.5 in dotted pages",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "11,065",
     "imageUrl": "https://m.media-amazon.com/images/I/41E9SFRPDeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CZF628C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CZF628C",
     "description": "The most reviewed product in this comparison by a wide margin, which matters for a reusable-paper product where the erase mechanism and page durability need to hold up over many cycles. Spiral binding makes it lie flatter on a small surface than the Mini's notepad format.\n\nOn the other side, Spiral wire can catch on bag pockets over time.",
     "specs": [
       "Mini spiral-bound size",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "226",
     "imageUrl": "https://m.media-amazon.com/images/I/41BvyAlSv+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3HLY4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3HLY4J",
     "description": "8 in) is the middle ground between the pocket-only Mini and a full letter pad: still small enough for most bags, but with meaningfully more writing area per page than the Mini. This is the Core line, Rocketbook's standard dot-grid notebook rather than the planner-formatted Fusion line.\n\nOn the other side, Still requires the specific FriXion pen to erase properly.",
     "specs": [
       "6 x 8.8 in executive size",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "100",
     "imageUrl": "https://m.media-amazon.com/images/I/41RhAqe3azL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JMP14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JMP14",
     "description": "This is the honest disqualifier pick: full letter size is what most people picture when they search \"digital notebook,\" but it is not actually small by any physical measure. We're including it so buyers can see exactly how much writing area they're giving up by choosing the Mini or Executive sizes above, and so anyone who really needs full-page notes doesn't end up with something too cramped.\n\nThe real tradeoff against that pick: Does not fit in a coat pocket or most small bags.\n\nOn the other side, Doesn't meet a genuine \"small\" bar, included only for size comparison.",
     "specs": [
       "8.5 x 11 in, standard letter size",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "26,593",
     "imageUrl": "https://m.media-amazon.com/images/I/41DUQEUXetL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK",
     "description": "It's included because it shows the ceiling of what this product family can do (calendar pages, to-do templates, goal trackers built into the reusable pages), which the truly small formats above don't offer.\n\nOn the other side, Planner templates add cost most small-notebook buyers don't need.",
     "specs": [
       "Letter size, undated planner layout",

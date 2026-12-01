@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "Understand this meaningfully reduces airborne dust, it doesn't replace regular surface cleaning, dust settles faster than any purifier can capture it airborne.",
     "specs": [
       "True HEPA H13, marketed for dust",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "A filter indicator helps track replacement timing for dust-heavy environments where filters load faster than average use.\n\nOlder homes with more settled dust reservoirs in carpets or vents may need more aggressive filter replacement than this unit's standard estimate suggests, adjust based on your home's specific dust source intensity.\n\nFilter indicator helps track dust-accelerated replacement timing. Both are worth keeping in mind before deciding.",
     "specs": [
       "HEPA filter, filter indicator",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pCHKKqN2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01728NLRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01728NLRG",
     "description": "The same proven dust-reduction design with a filter indicator in a white finish, appropriate for a lighter aesthetic while keeping the same maintenance tracking capability.\n\nA purifier actively stirring room air to capture dust can temporarily increase perceived airborne dust near the intake as settled dust gets re-suspended, don't worry if this happens during initial operation in a very dusty room.",
     "specs": [
       "HEPA filter, filter indicator",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 10,110 Amazon ratings",
     "reviews": "10,110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31CcBFzC6wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4",
     "description": "Construction or renovation dust is finer and more abrasive than routine household dust and can clog filters faster than this unit may be designed for, use a more heavy-duty pick for that specific scenario.\n\nThat said, not intended for construction/renovation-level dust.",
     "specs": [
       "HEPA filtration",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Rated up to 1875 sq ft, real headroom for a dustier environment near high-traffic areas or older homes with settled dust reservoirs in carpets and vents.\n\nDust composition varies by home type and nearby outdoor sources, size up if you're near construction, agricultural activity, or high-traffic roads specifically.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IHSGRE2ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HHDSP11K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HHDSP11K",
     "description": "ComfyCorner 60\" Buffet Cabinet with Storage, Sideboard Buffet Table Black and is built around ample buffet cabinet with storage, positioning it for under 1000 buyers specifically.\n\nVersatile Credenza Storage Cabinet is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1000, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Ample Buffet Cabinet with Storage",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ajYoPd4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR",
     "description": "ModernMate 60\" File Cabinet with Drawers & Door, Built-in Charging Station and is built around versatile storage design, positioning it for under 1000 buyers specifically.\n\nBuilt-in Power Strip on Desktop is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1000, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Versatile Storage Design",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51B0gZeLlaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HHDMRY27?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HHDMRY27",
     "description": "ComfyCorner 60\" Buffet Cabinet with Storage, Sideboard Buffet Table Brown and is built around ample buffet cabinet with storage, positioning it for under 1000 buyers specifically.\n\nVersatile Credenza Storage Cabinet is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1000, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Ample Buffet Cabinet with Storage",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WBOm-XBmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ23QBV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ23QBV9",
     "description": "ONBRILL 60\" Buffet Cabinet with Storage, 4 Doors & Adjustable Shelves Black and is built around ample storage space, positioning it for under 1000 buyers specifically.\n\nMULTIPURPOSE CABINET is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1000, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "AMPLE STORAGE SPACE",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cqkZKhvuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ",
     "description": "ModernMate 63\" Lateral File Cabinet with Lock,2-Drawer Home Office Storage and is built around high-capacity multi-functional storage cabinet - engineered, positioning it for under 1000 buyers specifically.\n\nSturdy & Heavy-Duty Construction - Built from is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1000, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "High-Capacity Multi-Functional Storage Cabinet - Engineered",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ph0D50mZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8JJJWS3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8JJJWS3",
     "description": "ONBRILL 60\" Buffet Cabinet with Storage, 4 Doors & Adjustable Shelves Brown and is built around ample storage space, positioning it for under 1000 buyers specifically.\n\nMULTIPURPOSE CABINET is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1000, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "AMPLE STORAGE SPACE",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WTVdscAxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJC5672C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJC5672C",
     "description": "Anystyle 53\" Rustic Brown Buffet Cabinet with Storage, Industrial Kitchen Sideboard with 4 and is built around industrial style & tv console design featuring, positioning it for under 1000 buyers specifically.\n\nLARGE STORAGE CAPACITY WITH 4 DOORS Keep is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1000, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "INDUSTRIAL STYLE & TV CONSOLE DESIGN Featuring",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fcx31juDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXQ4FPZZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXQ4FPZZ",
     "description": "ONBRILL 60\" Sideboard Buffet Cabinet with Adjustable Shelves Storage,Black and is built around black buffet cabinet with adjustable shelves storage, positioning it for under 1000 buyers specifically.\n\nVersatile for Any Space is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1000, though as with any furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Black Buffet Cabinet with Adjustable Shelves Storage",

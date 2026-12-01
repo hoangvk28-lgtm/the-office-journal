@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418IQ+fmUAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHJ3M46M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHJ3M46M",
     "description": "UtySty 100 Pack Hand Vacuum Filter Cover Disposable Non-Woven Fabric Filters is our overall pick in this lineup. 100 Pcs vacuum cleaner filter protective cover. The protective cover is made of high-quality non-woven material, and the breathable mesh sleeve does not affect the suction power and helps to delay the life of the vacuum cleaner filter.\n\n76in ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "100 Pcs vacuum cleaner filter protective cover",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e9V04eq6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ",
     "description": "BLACK+DECKER dustbuster Cordless Handheld Vacuum is a strong alternative worth comparing directly against the top pick. #1 Brand in hand vacuums* - tackle messes big and small with convenient solutions that make cleaning easy by design. High performance - banish dirt and debris with high-powered suction that helps optimize performance.\n\nSet next to UtySty 100 Pack Hand Vacuum Filter Cover Disposable Non-Woven Fabric Filters, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "#1 Brand in hand vacuums* - tackle messes big",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WtoZYBB5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B006LXOJC0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B006LXOJC0",
     "description": "Black+Decker, Dustbuster AdvancedClean Handheld Vacuum Cordless, Compact Home is the premium option here, positioned above the rest on price. Cordless convenience - portable, rechargeable, lightweight for use around your home and in your vehicle. Multi-surface use removes hair, dirt, debris, and pet hair as stair vacuum for carpet, portable car vacuum, couch vacuum, furniture, and high-traffic areas.\n\nCompact design - easy to hold when in use and easy to store until you're ready to use again, which is the main thing that distinguishes this pick from UtySty 100 Pack Hand Vacuum Filter Cover Disposable Non-Woven Fabric Filters.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "#1 Brand in hand vacs**",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vMQyvCIjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCZ6P4QD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCZ6P4QD",
     "description": "Gxzsk Handheld Vacuum Cordless is a strong alternative worth comparing directly against the top pick. The handheld vacuum cordless is equipped with an advanced high-speed motor that provides powerful suction power up to 15kpa, which can meet your different cleaning purposes and clean more thoroughly. The hand held vacuum cleaner with suction nozzle for cleaning hard-to-reach areas and tight spaces.\n\nUtySty 100 Pack Hand Vacuum Filter Cover Disposable Non-Woven Fabric Filters is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Handheld vacuum cordless is equipped with an advanced high-speed",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mrnCLIfgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG1NGT9N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG1NGT9N",
     "description": "Cordless Handheld Car Vacuum Cleaner: 7-in-1 & 16000Pa Strong Suction is a strong alternative worth comparing directly against the top pick. The handheld vacuum engineered with premium brushless motor technology generates powerful 16000pa suction to deep clean every inch of your vehicle. Pro 7-in-1 cleaning kits: experience professional cleaning with our advanced car vacuum that includes seven dedicated accessories: brush, blower, and nozzle supporting multiple modes.\n\nAgainst UtySty 100 Pack Hand Vacuum Filter Cover Disposable Non-Woven Fabric Filters, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Handheld vacuum engineered with premium brushless motor technology generates",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bNha6H6PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7HLHWXM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7HLHWXM",
     "description": "JONYJ Handheld Car Vacuum Cleaner Cordless is a strong alternative worth comparing directly against the top pick. This car vacuum portable cordless utilizes advanced cyclone technology to create a powerful vortex. This handheld vacuum cordless comes with 7 versatile accessories and transforms into a 4-in-1 cleaning tool: vacuuming, blowing, inflating, and vacuum compressing.\n\nUtySty 100 Pack Hand Vacuum Filter Cover Disposable Non-Woven Fabric Filters is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Car vacuum portable cordless utilizes advanced cyclone technology to create a powerful vortex",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is the straightforward certified Thunderbolt 4 choice: 100W charging, dual 4K over HDMI or a single 6K display, six USB ports, an SD reader and Gigabit Ethernet, driverless on macOS and Windows.\n\nIt has fewer display outputs than the Dell, and dual display depends on your laptop's support.",
     "specs": [
       "Certification: Thunderbolt 4",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21-k4dyJK1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7SFQM2Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7SFQM2Y",
     "description": "The Dell SD25TB4 is built around Dell's Pro laptops, with 130W charging, support for up to four displays across two DisplayPort 1.4 and HDMI 2.1 outputs, two Thunderbolt 4 ports, 2.5GbE Ethernet and Wi-Fi.\n\nFour displays and full integration depend on a compatible Dell laptop; check Dell's compatibility list.",
     "specs": [
       "Certification: Thunderbolt 4",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41mGW0G5I3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSVVJXK5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSVVJXK5",
     "description": "The Anker Prime TB5 is a Thunderbolt 5 dock, up to 120Gbps, with 140W charging, up to 8K output with dual display support and active cooling. On a Thunderbolt 4 laptop it runs at Thunderbolt 4 speeds.\n\nIt costs considerably more than the Thunderbolt 4 docks at the time of writing; it's worth considering if your next laptop will have Thunderbolt 5.",
     "specs": [
       "Connection: Thunderbolt 5, up to 120Gbps",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime 14-port works from a Thunderbolt 4 port but isn't Thunderbolt certified. It offers 14 ports, 160W total output shared across devices, dual 4K, 10Gbps data, Ethernet and audio.\n\nIt costs less than the certified docks at the time of writing. It lacks certified Thunderbolt bandwidth and daisy-chaining.",
     "specs": [
       "Certification: none (USB-C/USB4-class)",
@@ -164,7 +164,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31VkRux4RUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW",
     "description": "The Plugable triple-display dock drives three monitors with 100W charging and six 5Gbps USB ports, and supports Windows, macOS and ChromeOS.\n\nIts display split is one 4K at 30Hz and two 1080p at 60Hz, so it suits three modest monitors better than 4K screens. It isn't Thunderbolt certified.",
     "specs": [
       "Displays: 1x 4K@30Hz + 2x 1080p@60Hz",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41UFXtYm5ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FKTZLBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FKTZLBS",
     "description": "The Plugable UD-ULTCDL uses DisplayLink to drive three HDMI displays, including from Macs that natively support fewer, with 100W charging, a 20W USB-C output, Gigabit Ethernet, an SD reader and four more USB ports.\n\nIt needs the DisplayLink driver on Mac, which adds some processor load and is less suited to video playback of protected content or gaming.",
     "specs": [
       "Displays: triple HDMI via DisplayLink",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31hyr0S1C9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7",
     "description": "The Anker Prime DL7400 drives three 4K displays at 60Hz through DisplayLink, which is uncommon, with 140W total output, a built-in cooling fan and a display status indicator.\n\nAnker lists it for Windows laptops with the latest DisplayLink driver installed. It isn't Thunderbolt certified.",
     "specs": [
       "Displays: triple 4K@60Hz via DisplayLink",

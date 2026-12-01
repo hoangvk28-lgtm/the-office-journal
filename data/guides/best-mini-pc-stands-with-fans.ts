@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "3.7",
     "reviews": "43",
     "imageUrl": "https://m.media-amazon.com/images/I/31s+w6dIYpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1NFXV1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1NFXV1H",
     "description": "A switchable stand that lets you run the 120mm fan on or off, so it functions as both an active and passive option in one purchase. The listing states a 14 to 36 degree Fahrenheit passive reduction with the fan available for heavier sustained loads.\n\nOn/off switch lets you choose passive or active mode as needed. On price, it's actually priced above Quiet 120mm USB Fan, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No independently verified temperature test.",
     "specs": [
       "Aluminum alloy body",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "19",
     "imageUrl": "https://m.media-amazon.com/images/I/41rvTsVvGiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJLK2894?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJLK2894",
     "description": "This stand explicitly names Mac mini and Mini PCs as intended devices, pairing aerospace-grade aluminum with a 12025 fan and a speed control switch. The listing states an 8 to 20 degree Celsius reduction under passive cooling alone, with the fan available for heavier loads.\n\nOn the other side, Lightweight at 1 lb, benefits from a non-slip desk mat.",
     "specs": [
       "Aerospace-grade aluminum",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31-TbKGv7LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4ZGPJJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4ZGPJJK",
     "description": "17 CFM airflow rating, more precise numbers than most competitors in this category offer. It explicitly lists Mac mini, Mac Studio, and Mini PCs as compatible devices.\n\nOn the other side, Hard to differentiate from similar-spec competitors without independent reviews.",
     "specs": [
       "CNC anodized aluminum frame",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41qY7V4q6iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BP9SPPWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BP9SPPWG",
     "description": "Unlike the desktop stands above, this active-cooling mount holds the Mac mini via a wall, under-desk, or monitor-back VESA mount, removing it from the desk surface entirely while still providing cooling airflow. VESA 75mm and 100mm compatibility means it can attach to an existing monitor arm.\n\nThe real tradeoff against that pick: Only fits Mac mini 2010-2023 M2 generation.\n\nOn the other side, Mounted location may be less convenient to access for cleaning.",
     "specs": [
       "Aluminum alloy, wrap-around design",

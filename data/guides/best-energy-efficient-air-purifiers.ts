@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "High CADR at this rated coverage supports a favorable CADR-per-watt ratio, more meaningful than raw wattage alone for assessing true efficiency.\n\nExplicit Eco mode for efficient operation.",
     "specs": [
       "Auto/Eco mode",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pCHKKqN2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01728NLRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01728NLRG",
     "description": "The same proven Eco-mode design in a white finish, appropriate for a lighter aesthetic while keeping the same efficiency claims and CADR-per-watt profile.\n\nSame efficiency considerations apply, raw wattage alone doesn't tell you efficiency, this pick's high CADR at this power draw supports a favorable ratio.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Auto/Eco mode",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "Don't assume this unit's lower wattage automatically means better efficiency, verify its CADR at that wattage against a larger unit's CADR-per-watt ratio before assuming it's the more efficient choice.",
     "specs": [
       "True HEPA H13 filter",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Rated up to 1875 sq ft, real capacity that supports a favorable CADR-per-watt ratio if run at an appropriately matched speed for your actual room rather than maxed out unnecessarily.\n\nSmart features add some standby power draw from WiFi circuitry, a minor phantom-load consideration alongside the unit's core operational efficiency.\n\nSmart app control for monitoring. That said, smart WiFi circuitry adds some standby power draw.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 10,110 Amazon ratings",
     "reviews": "10,110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31CcBFzC6wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4",
     "description": "At this budget tier, running cost estimates are rarely provided with clear methodology, calculate your own realistic annual cost based on your actual usage pattern.",
     "specs": [
       "HEPA filtration",

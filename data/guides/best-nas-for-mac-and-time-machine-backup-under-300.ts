@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ACKzpdVoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNWHSPXF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNWHSPXF",
     "description": "UGREEN's DH2300 is the cheapest 2-bay diskless NAS in this comparison, rated to support up to 64TB total capacity across its two bays, giving substantial headroom for a Mac's Time Machine backups even as your data grows over the years.\n\nAgainst the pricier QNAP and Asustor picks below, UGREEN's own NAS OS is newer to the market than Synology's or QNAP's long-established software, a real consideration for anyone who values years of accumulated firmware stability and community troubleshooting resources.\n\nBest for buyers on the tightest budget in this comparison who want the highest stated capacity ceiling and don't mind running a newer, less established NAS operating system.",
     "specs": [
       "2-bay diskless, up to 64TB capacity",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fB2HcPxtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTX78T19?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTX78T19",
     "description": "QNAP names its exact processor directly in the listing, an ARM Cortex-A55 quad-core chip paired with 2GB of DDR4 RAM, giving you a concrete spec to compare against competitors rather than a vague \"efficient processor\" claim.\n\nAgainst the UGREEN pick above, QNAP's QTS operating system has a much longer market history, which matters for long-term firmware update support and the volume of community documentation available if you run into a setup issue.\n\nBest for buyers who want a named, comparable CPU spec and the backing of QNAP's established QTS software ecosystem over a newer NAS OS.",
     "specs": [
       "ARM Cortex-A55 quad-core, 2GB DDR4",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316rg+rMUIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHYPGX1M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHYPGX1M",
     "description": "5GbE networking gear (a compatible router, switch, or USB-C ethernet adapter on the Mac) and want to take advantage of faster network transfer speeds for large backups.",
     "specs": [
       "2.5GbE network port",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21VvdqtKHoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRNBVTJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRNBVTJK",
     "description": "Synology's DSM operating system has native Time Machine integration built directly into its Control Panel, letting you create a dedicated Time Machine shared folder with quota limits in a few clicks, one of the most straightforward Mac-backup setup flows among NAS operating systems.\n\nAgainst the QNAP and Asustor picks, Synology doesn't state as specific a CPU number in this listing, but DSM's years of refinement and the largest third-party app ecosystem among consumer NAS platforms are a real, checkable differentiator for anyone planning to expand beyond just Time Machine backups later.\n\nBest for buyers who specifically want DSM's polished, well-documented Time Machine setup flow and the broadest app ecosystem for future expansion beyond backup duty alone.",
     "specs": [
       "Native DSM Time Machine setup flow",

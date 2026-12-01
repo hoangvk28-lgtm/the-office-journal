@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "On price, it comes in below Vari VariDesk Pro Plus 36, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify your desk's height accommodates the converter's lowest setting.",
     "specs": [
       "32 inch platform, dual-monitor support",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "3,153",
     "imageUrl": "https://m.media-amazon.com/images/I/41I06ihR+sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK",
     "description": "On the other side, Significant price premium over comparable VIVO options.",
     "specs": [
       "36 inch platform, 11 height settings"
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "10,111",
     "imageUrl": "https://m.media-amazon.com/images/I/41i7KiJ9rwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X",
     "description": "On the other side, Larger base footprint requires more desk depth.",
     "specs": [
       "42 inch platform",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,693",
     "imageUrl": "https://m.media-amazon.com/images/I/41sW5lDV5eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS",
     "description": "The real tradeoff against that pick: Requires a large desk to accommodate the platform and base.\n\nOn the other side, Requires a large desk to accommodate the platform and base.",
     "specs": [
       "46 inch platform, triple-monitor mount"
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41M1ekKczDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S",
     "description": "A push-button electric lift rather than a manual gas-spring mechanism, useful for buyers who want precise, effortless height changes without pulling a lever or handle.\n\nOn the other side, Price premium over manual gas-spring alternatives.",
     "specs": [
       "36 inch platform, electric push-button lift"
@@ -319,7 +319,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,412",
     "imageUrl": "https://m.media-amazon.com/images/I/51Z4mzo+NKS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B",
     "description": "A well-reviewed 32 inch converter close to the VIVO top pick, worth comparing directly on specific features that matter to you.",
     "specs": [
       "32 inch platform",
@@ -342,7 +342,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "214",
     "imageUrl": "https://m.media-amazon.com/images/I/416Vd3ngfML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H2PZ5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H2PZ5X",
     "description": "A large 42 inch electric converter at a lower price than the VERSADESK electric option, from FlexiSpot, an established standing-desk brand.",
     "specs": [
       "42 inch platform, electric motorized lift"
@@ -364,7 +364,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eh8j3wCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3",
     "description": "On the other side, Limited surface area for multi-monitor setups.",
     "specs": [
       "26 inch platform, compact"

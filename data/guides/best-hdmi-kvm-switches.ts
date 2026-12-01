@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41K5Wvne7oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26",
     "description": "On price, it comes in below UGREEN HDMI KVM Switch 2 Monitors 2 Computers 4K@60Hz, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Single monitor only, not suited for a dual-display setup.",
     "specs": [
       "1 monitor, 2 computers",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZrB2w7oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR",
     "description": "4K@60Hz across two HDMI-connected monitors, appropriate for buyers with a dual-monitor setup wanting reliable resolution without needing 8K headroom.\n\n0 ports for full peripheral switching. On the other side, Higher price than a single-monitor switch.",
     "specs": [
       "2 monitors, 2 computers",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41r-g4mzwpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y",
     "description": "Both HDMI and DisplayPort connectivity give real flexibility for buyers with mixed-monitor setups not standardized on HDMI alone.\n\nOn the other side, More complex setup given the mixed connector types.",
     "specs": [
       "3 monitors, 2 computers",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ",
     "description": "A low-cost HDMI switch appropriate for buyers wanting reliable 4K@60Hz support without paying for 8K headroom they don't currently need.\n\n0-class bandwidth, no 8K headroom.\n\n0 ports for reasonable peripheral switching. On the other side, Build quality less proven than higher-priced alternatives.",
     "specs": [
       "1 monitor, 2 computers",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ll9M3dnWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H",
     "description": "The absolute lowest price point in this guide, appropriate for buyers with a simple two-computer, one-monitor HDMI setup wanting the most affordable reliable option.\n\n0 KVM Switch 2 Port HDMI.\n\nOn the other side, Build quality less proven than higher-priced alternatives.",
     "specs": [
       "1 monitor, 2 computers",

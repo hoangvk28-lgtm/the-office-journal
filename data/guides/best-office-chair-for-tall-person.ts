@@ -34,7 +34,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71TLcAA1fTL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS",
     "description": "The GTPLAYER is the low-cost choice when seat height is the priority: its 18.5- to 22-inch range tops out higher than any other budget or mid-range chair here.\n\nThe listing also gives a 300 lb capacity, a 90- to 160-degree recline and a retractable footrest, which suits reclining between tasks. Lumbar and head support come from pillows rather than an adjustable mechanism, so fit depends on where the pillows sit on your back.\n\nIt is a gaming-style chair in PU leather, which looks out of place in some offices and holds more heat than mesh. If you want mesh and adjustable lumbar at a similar price, the SIHOO M57 tops out only slightly lower, at 21.7 inches.",
     "specs": [
       "Seat height: 18.5–22\"",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71YPWS91dmL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BDFW1Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BDFW1Y7",
     "description": "The SIHOO M57 is the most complete mesh chair here for under $200, pairing a high mesh back with adjustable lumbar, an adjustable headrest and 3D armrests.\n\nFor a tall user, the high back and adjustable headrest are the practical advantages over the cheaper Marsail and the similarly priced GTPLAYER. The 3D armrests also help when you raise the seat and need the arms to follow.\n\nThe seat range tops out at 21.7 inches, so the tallest users at a standard desk may still find it low. The listing does not mention seat depth adjustment; for that, the SIHOO Doro C300 is the step up.",
     "specs": [
       "Seat height: 17.7–21.7\"",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71TkxS-LUHL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5WQ65P2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5WQ65P2",
     "description": "The SIHOO B100 covers the tall-user basics for less than the M57: a high mesh back, a headrest, adjustable lumbar and a three-year warranty.\n\nThe savings come from the armrests, which are 2D rather than 3D, and a slightly lower maximum seat height of 21 inches. For someone who mainly needs a taller backrest, those may be acceptable trade-offs.\n\nIf you are near the top of the height range, the extra 0.7 inches on the M57, or the 22 inches on the GTPLAYER, may matter more than the price difference.",
     "specs": [
       "Seat height: 17–21\"",
@@ -130,7 +130,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/712kZm3lUrL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS",
     "description": "The Marsail is the cheapest way into a high-back mesh chair with adjustable lumbar and a headrest, at about $120 at the time of writing.\n\nThe weak point for a tall buyer is seat height. At 16.5 to 20 inches, it has the lowest maximum in this guide, so it suits people whose height is mostly in the torso, or who use a lower desk, better than long-legged users. Flip-up arms let it tuck under a desk but offer little adjustment, and the warranty is one year.\n\nIf you can stretch to about $160, the SIHOO B100 adds an extra inch of seat height and a three-year warranty.",
     "specs": [
       "Seat height: 16.5–20\"",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71M28wdmSpL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3T865C2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3T865C2",
     "description": "The SIHOO Doro C300 is the budget-to-mid-range pick for tall users with longer thighs, because it is the only chair under $1,000 here that lists seat depth adjustment.\n\nSIHOO describes an auto-following backrest that moves with you and a suspended mesh back. Those are manufacturer design claims; the more concrete advantage is the sliding seat, which lets longer legs get support closer to the knee.\n\nAt about $300 it costs noticeably more than the other SIHOO chairs, and the 21.7-inch maximum seat height is the same as the M57's.",
     "specs": [
       "Seat height: 17.7–21.7\"",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41vJblEokkL._AC_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016OIF2JU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016OIF2JU",
     "description": "The Steelcase Gesture is the chair to consider if you want to configure a chair around your height rather than fit yourself to a fixed range: Steelcase offers it with extended cylinder options, and it adjusts seat height and depth.\n\nIts LiveBack design and 360-degree arms are the distinguishing features; the arms are designed to follow you when you work on a phone or tablet as well as a keyboard. The 12-year warranty is also far longer than anything under $1,000 here.\n\nThe price, about $1,510 at the time of writing, is the obvious barrier, and the tall-user benefit depends on ordering the right cylinder. Check the configuration before buying.",
     "specs": [
       "Seat height: configurable (extended cylinder options)",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/81sWuwGx1ML._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B006H1QYBA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B006H1QYBA",
     "description": "The Steelcase Leap V2 is the premium pick if lower-back adjustment matters more than arm movement: Steelcase lets you set lower-back firmness and upper-back force separately.\n\nIt also lists seat edge adjustment and height- and width-adjustable arms, and carries the same 12-year warranty as the Gesture for somewhat less at the time of writing.\n\nThere is no headrest, which is a real consideration for tall users whose head sits above a standard backrest, and the listing does not give a seat height range, so check it against your desk.",
     "specs": [
       "Lower-back firmness adjustment",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71izlgQABoL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LMM1148?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LMM1148",
     "description": "The Gesture with headrest is the same chair as the standard Gesture with an adjustable headrest added, and it is the option to choose if your head sits above the top of a typical backrest.\n\nThe headrest adjusts for height and angle, which matters most for tall users who recline. Everything else, including the LiveBack, 360-degree arms and 12-year warranty, matches the standard Gesture.\n\nIt is the most expensive chair here at about $1,720 at the time of writing, roughly $200 more than the standard Gesture. If you rarely lean back, the headrest may not justify that difference.",
     "specs": [
       "Headrest: height and angle adjustable",

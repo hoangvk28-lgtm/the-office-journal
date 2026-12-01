@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 14,970 Amazon ratings",
     "reviews": "14,970 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Ig2YzI5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT",
     "description": "This mouse can be used while charging via the cable, avoiding the frustration of a wired-only or fully unusable state during a charge cycle, a real usability advantage worth confirming for any rechargeable mouse before you're caught mid-task with a dead battery and no way to keep working.\n\nUSB-C charging matches modern cable standards.",
     "specs": [
       "USB-C charging",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 15,431 Amazon ratings",
     "reviews": "15,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31rCoH07kzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC",
     "description": "The standout detail is that meaningfully lower price than premium rechargeable alternatives. Balancing that out, charging cable type should be verified against your existing cables.",
     "specs": [
       "Rechargeable battery",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,670 Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pLezomU4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCBW3B3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCBW3B3T",
     "description": "Battery indicator accuracy matters for avoiding unexpected mid-task power loss, check current reviews specifically for feedback on this mouse's battery warning reliability before assuming the indicator is trustworthy out of the box.",
     "specs": [
       "USB-C charging",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,572 Amazon ratings",
     "reviews": "1,572 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/317OUYp22fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM8KRK37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM8KRK37",
     "description": "The highest average rating among the rechargeable picks in this guide, a distinct volume knob feature adds practical value beyond the core rechargeable functionality.\n\nLowest price in this guide. Both are worth keeping in mind before deciding.",
     "specs": [
       "Rechargeable, Bluetooth connectivity",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 12,710 Amazon ratings",
     "reviews": "12,710 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31UoLhAJ4zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG5SW7F4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG5SW7F4",
     "description": "This quoted 12-month figure should still be tested against realistic use conditions rather than accepted at face value, manufacturer battery-life claims commonly assume lighter usage patterns than a heavy daily user experiences.",
     "specs": [
       "Quoted 12-month battery life",

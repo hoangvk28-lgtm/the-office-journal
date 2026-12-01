@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ODycDzBqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9PVDHRC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9PVDHRC",
     "description": "2mm Nozzle Cleaner is the strongest all-around choice here. 3D printer cleaning needles mainly serves to clean the blocked nozzles. The nozzle cleaning kit is designed to be simple, convenient and easy to operate, the handle is easy to grip, no need for complicated tools, which brings great convenience to your cleaning work.\n\n2 mm 3D printer nozzle cleaning needles is what tips the choice one way or the other.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Efficient cleaning",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xlaiaMabL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBH81SF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBH81SF9",
     "description": "Creality 22PCS Ender 5 S1 Brass Nozzles Kit is a strong alternative worth comparing directly against the top pick. 0mm brass high speed m6 nozzles for high speed printing. Smooth inner wall without burr, minor viscosity coefficient, smoother tapping.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Kit contains 10 pcs 0.4mm",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xGNvnN04L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093SKXHL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093SKXHL3",
     "description": "Creality Official MK8 Ender 3 Nozzles 24 pcs 3D Printer Brass Nozzles Extruder is a strong alternative worth comparing directly against the top pick. Easy to install and change. 75mm pla ABS 3D printer.\n\n2mm Nozzle Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "100% Creality original--mk8 nozzles are made of high quality",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OTve70cnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W4HWL7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W4HWL7G",
     "description": "2mm MK8 Extruder Nozzles 3D Printer Nozzles for Creality Ender is the most affordable pick here that still clears the capability floor for this category. 2mm 3D printer mk8 extruder nozzle. The mk8 nozzles fit for creality ender 3/3 pro, ender 3 v2, ender 5/5 pro, cr-10/10s, makerbot mk8, reprap prusa i3, tevo tarantula, anet a8, and other 3D printers.\n\n2mm Nozzle Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "8 X 0.2mm 3D printer mk8 extruder nozzle",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ogMxrcZ4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKFNM6FV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKFNM6FV",
     "description": "2mm is a strong alternative worth comparing directly against the top pick.\n\n2mm Nozzle Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "16Pcs 3D printer nozzles mk8 extruder hotend nozzles 0.2mm",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BC+B-rURL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0969LK4ZT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0969LK4ZT",
     "description": "XIFOWE MK8 Nozzles 24 pcs Assorted Sizes 3D Printer Extruders Brass Nozzles is a strong alternative worth comparing directly against the top pick. 00Mm; output diameter: size; out thread: m6; thread length: 5mm; the outer surface is marked with a size. Compatible with cr-10, cr-10mini, cr-6, cr-10s, mk8 i3, creality ender 2, ender 3 (pro), ender 3 v2, ender 3 max, ender 5, ender 5 pro, ender 3 s1, ender 3 s1 pro, ender 3 neo and ender 6.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Premium brass",

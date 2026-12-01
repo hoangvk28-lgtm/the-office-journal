@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51F+9SZrs4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYJWL6QS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYJWL6QS",
     "description": "VELCRO Brand Reusable Cable Ties is the strongest all-around choice here. Our pre-cut ties make cable management a breeze. These reusable cable ties are a smart, everyday gift for men who value organization and efficiency.\n\nSet next to California JOS 60 PCS 6 Inches Reusable Cable Ties, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Instant organization",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51TAEWE3b-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJZ74M68?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJZ74M68",
     "description": "California JOS 60 PCS 6 Inches Reusable Cable Ties is a low-cost pick that doesn't skip the essentials. Reusable and durable cable ties made from high-quality nylon microfiber cloth with hook & loop. It is much better to organize cables than plastic ties.\n\nAgainst VELCRO Brand Reusable Cable Ties, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Reusable and durable cable ties made from high-quality nylon microfiber cloth with hook & loop",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413UiUujAxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJG2VHQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJG2VHQP",
     "description": "VORTALIS 6 Inches 60 PCS Black Reusable Cable Ties, Multi-purpose is a strong alternative worth comparing directly against the top pick. 6 Inches 60 pcs: each package contains 60 pieces 6-inch black reusable cable ties. Self-fastening ties for efficient cable management, no trimming needed, ensuring a tidy and organized space.\n\nSet next to VELCRO Brand Reusable Cable Ties, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "6 Inches 60 pcs",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iX6VeiC+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL",
     "description": "Oligei 25 Pcs Silicone Cable Ties is a strong alternative worth comparing directly against the top pick. Our silicone cable ties are made of high-quality silicone material with high elasticity, abrasion resistance and reusable properties. 55 inches wide, compact and easy to carry, use them anytime and anywhere.\n\nVELCRO Brand Reusable Cable Ties is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "High elastic silicone",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4199qFJyuPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G9J4P626?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G9J4P626",
     "description": "100 PCS 8 Inches Reusable Cable Ties is a strong alternative worth comparing directly against the top pick. 8 Inches fit organizing most cables. The wire ties are made of durable nylon, and can be used multiple times.\n\nVELCRO Brand Reusable Cable Ties lands in a similar spot overall, but the deciding factor between the two is we specialize in hook & loop products.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "8 Inches fit organizing most cables",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410tkOZ3JRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJG4TSZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJG4TSZB",
     "description": "VORTALIS 200 PCS 8 Inches Black Reusable Cable Ties is the top-tier pick in this comparison. 8 Inches 200 pcs: each package contains 200 pieces 8-inch black reusable cable ties. 200Pcs 8 inches self-fastening ties for efficient cable management, no trimming needed, ensuring a tidy and organized space.\n\nSet next to VELCRO Brand Reusable Cable Ties, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "8 Inches 200 pcs: each package contains 200 pieces 8-inch black reusable cable ties",

@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mvEO1lkIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWNXZKFG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWNXZKFG",
     "description": "5Gbps speed, the most common voltage and connector combination for standard IP cameras. Its multiple protection features include isolation circuit, short-circuit, and overvoltage protection.\n\nCompared to the USB-based picks below, this one's standard DC barrel connector and 12V output cover the majority of typical non-PoE IP camera and access point conversion needs at the lowest price in this comparison.\n\n5Gbps speed for a standard IP camera.",
     "specs": [
       "12V/2A (24W), dual DC plug compatibility",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aIh2Pv7-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4CBYJQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4CBYJQY",
     "description": "5Gbps speed as the 12V pick above. Its auto-detect function automatically delivers the right power for the connected terminal device.\n\nCompared to the 12V pick above, this one fills the 24V niche at the identical price and speed, useful specifically when your device's power specification calls for 24V rather than 12V.",
     "specs": [
       "24V/1A (24W), 5.5x2.1mm DC plug",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TGVDJpyUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHW5K5F4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHW5K5F4",
     "description": "Its plug-and-play design automatically detects power from the Power Sourcing Equipment.\n\nCompared to the DC-output picks above, this one's USB-C connector and higher 4A rating specifically address power-hungry Raspberry Pi 4 setups that benefit from both fast networking and reliable power delivery.\n\n5Gbps speed and 4A power.",
     "specs": [
       "5V/4A (20W) via USB-C, specifically for Pi 4B/4B+",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ODto0EkIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CR9Y2ZXY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CR9Y2ZXY",
     "description": "3at or the manufacturer's non-standard 48-52V passive PoE, delivered through a USB Type-A female port suited to tablets and other standard USB-A devices. This transparent tiered disclosure helps set correct power expectations based on your exact PoE source.\n\nCompared to the USB-C pick above, this one's USB-A connector specifically fits tablets and other standard USB-A powered devices rather than the newer USB-C standard.\n\nBest for buyers with a USB-A powered tablet or device who want tiered power scaling with their PoE source.",
     "specs": [
       "USB-A female, 12W (802.3af) or 20W (802.3at)",

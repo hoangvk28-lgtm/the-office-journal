@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11xOvn6h45L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT4NQZ4K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT4NQZ4K",
     "description": "Staples Carpet Chair Mat is the top pick in this comparison. Crafted with robust vinyl, this chair mat ensures longevity and is greenguard gold certified for low chemical emissions, promoting a healthier workspace. Designed to protect and extend the life of medium pile carpets up to 3/4\" thick, including padding depth, from chair caster wear and tear.\n\nAgainst Maasechs Office Workstation Chair Mat for Medium to Low Pile Carpet Protect, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Durable vinyl construction",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J41CWRr5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQHRWSD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQHRWSD",
     "description": "Maasechs Office Workstation Chair Mat for Medium to Low Pile Carpet Protect is a strong alternative worth comparing directly against the top pick.\n\nStaples Carpet Chair Mat is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Ideal size for workstations",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WoD+v9A4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWCQ8TS8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWCQ8TS8",
     "description": "Maasechs Office Workstation Chair Mat for Hard Floor Protection is the premium option here, positioned above the rest on price.\n\nAgainst Staples Carpet Chair Mat, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Ideal size for workstations",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BtFdCayuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083QLQ85M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083QLQ85M",
     "description": "ES Robbins Everlife Hard Floor Chair Mat is a strong alternative worth comparing directly against the top pick. Protects laminate, wood, tile and other hard floor surfaces from caster damage. Textured underside reduces movement and holds the mat securely in place.\n\nStaples Carpet Chair Mat lands in a similar spot overall, but the deciding factor between the two is clear vinyl design with light surface texture for optimal ergonomic rolling performance.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Protects laminate, wood, tile and other hard floor surfaces from caster damage",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51x5wFKh78L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBQ6Z481?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBQ6Z481",
     "description": "Thickened Office Chair Mat for Carpet is a strong alternative worth comparing directly against the top pick. The office chair mat for carpet is specifically designed to provide the ultimate protection for your low pile or flat pile carpet from everyday wear and tear caused by rolling casters. 08inch/2mm, this round chair mat suitable for medium to large-size work areas such as an apartment, dorm, or home office.\n\nSide by side with Staples Carpet Chair Mat, the real difference worth noting is the clear floor mat for office chairs on carpet allows the beauty of your floor to shine through.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Protect low pile carpet",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aIF9KY80L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC1ZLDL2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC1ZLDL2",
     "description": "BesWin Office Chair Mat for Carpet is the best-value option in this roundup, priced lowest without a real capability gap. Protect your carpet floor from damage caused by moving chair casters, and reduce wear and tear on your chair casters.\n\nWeighing this against Staples Carpet Chair Mat, studded underside holds the mat firmly in place on carpet floors ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Carpeted floor protection",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KqsqY0mFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D58BGTXX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D58BGTXX",
     "description": "RealspaceTM Low Pile Chair Mat for L-Shaped Workstations is a strong alternative worth comparing directly against the top pick. Protects low pile carpeting up to 3/8 deep from wear-and-tear.\n\nStaples Carpet Chair Mat covers similar ground, though workstation shape fits l, u and corner-style desks is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Protects low pile carpeting up to 3/8 deep from wear-and-tear",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aCl6uHqVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6BS89KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6BS89KS",
     "description": "Blvornl Office Chair Mat for Hardwood Floor is a strong alternative worth comparing directly against the top pick. The office mat is designed with a unique rattan-like woven pattern. The floor chair mat is waterproof, oil-resistant, and heat-resistant, which is easy to clean and maintain.\n\nWeighing this against Staples Carpet Chair Mat, our desk chair mat is made of high-quality PVC which is non-toxic, safe for daily use ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Specialized designed",

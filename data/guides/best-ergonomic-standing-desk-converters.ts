@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "10,111",
     "imageUrl": "https://m.media-amazon.com/images/I/41i7KiJ9rwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X",
     "description": "On price, it comes in below Vari VariDesk Pro Plus 36, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Single-platform design moves keyboard and monitor together.",
     "specs": [
       "42 inch platform, single-tier"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "3,153",
     "imageUrl": "https://m.media-amazon.com/images/I/41I06ihR+sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK",
     "description": "11 distinct height settings allow finer-grained positioning than a continuous gas-spring range, useful for finding the exact neutral elbow height and returning to it consistently.\n\nOn the other side, Highest price among top ergonomic picks.",
     "specs": [
       "36 inch platform, 11 fixed height settings"
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "330",
     "imageUrl": "https://m.media-amazon.com/images/I/41CL16+db2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0747WDDMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0747WDDMC",
     "description": "From Mount-It!, a brand specifically focused on ergonomic mounting products, with a solid rating on a smaller review base.\n\nSitting just under Vari VariDesk Pro Plus 36, it's priced lower than Vari VariDesk Pro Plus 36. Here's the honest tradeoff: Smaller review base than the largest competitors. And here's what it gets you instead: From a brand specifically focused on ergonomic mounting products. That's the real difference between the two picks, not just a ranking number.\n\nWorth knowing before you decide: From a brand specifically focused on ergonomic mounting products. On the other side, Smaller review base than the largest competitors. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "32 x 22 inch platform, gas-spring lift"
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "224",
     "imageUrl": "https://m.media-amazon.com/images/I/41e-fWH+dQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0747733JH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0747733JH",
     "description": ", suited to a smaller desk that still needs a genuine sit-stand ergonomic solution.\n\nStanding Desk Converter 32 x 22, it costs more than Mount-It! Standing Desk Converter 32 x 22. The real tradeoff against that pick: Lower rating than the other Mount-It!\n\nOn the other side, Lower rating than the other Mount-It!",
     "specs": [
       "Compact platform, gas-spring lift"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "282",
     "imageUrl": "https://m.media-amazon.com/images/I/41XkN4AlbTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKFL6BF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKFL6BF7",
     "description": ", with a solid rating better than the other compact Mount-It!\n\nCompact Standing Desk Riser in this ranking, it's priced lower than Mount-It!\n\nOn the other side, Smaller platform than the standard-size options.",
     "specs": [
       "30 inch platform, gas-spring lift"
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "282",
     "imageUrl": "https://m.media-amazon.com/images/I/41EwRQZYUsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKGL1M7P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKGL1M7P",
     "description": "The same 30 inch compact design and rating as the pick above, listed at a notably lower price, worth checking both listings for current stock and pricing.\n\nHeight Adjustable Standing Desk Converter, it's priced lower than Mount-It! Height Adjustable Standing Desk Converter.\n\nOn the other side, Verify current stock, as pricing between duplicate listings can shift.",
     "specs": [
       "30 inch platform, gas-spring lift"
@@ -338,7 +338,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41jeNZ2uiSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1",
     "description": "Push-button electric adjustment supports better ergonomic habits, since effortless height changes make you more likely to actually transition between sitting and standing throughout the day.\n\nHeight Adjustable Standing Desk Converter, it costs more than Mount-It! Height Adjustable Standing Desk Converter. The real tradeoff against that pick: Highest price in this comparison, requires power outlet.\n\nOn the other side, Highest price in this comparison, requires power outlet.",
     "specs": [
       "40 inch platform, electric push-button lift"
@@ -360,7 +360,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,693",
     "imageUrl": "https://m.media-amazon.com/images/I/41sW5lDV5eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS",
     "description": "For buyers running multiple monitors, proper monitor spacing and viewing distance matter as much as keyboard height for ergonomic comfort, and this platform's width supports that spacing.\n\nOn the other side, Requires a large desk to accommodate the full footprint.",
     "specs": [
       "46 inch platform, triple-monitor mount"

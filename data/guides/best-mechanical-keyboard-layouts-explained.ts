@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31hUfgJWI9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z7J4KV3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z7J4KV3",
     "description": "This is the only true tenkeyless (TKL, also called 80%) pick in this list, dropping the numpad while keeping every other key in its standard full-size position, including a full F-row and dedicated arrow, Home, End, Page Up, and Page Down keys. Because the arrow cluster and navigation keys stay in their normal spots, there is essentially no relearning curve moving from a full-size board.\n\nDropping the numpad also pulls the mouse roughly 4 to 6 inches closer to center compared to a full-size keyboard, meaningfully reducing shoulder extension on long sessions. It is the layout most people should default to if they don't specifically need a numpad.\n\nPulls the mouse noticeably closer to center than full-size.",
     "specs": [
       "TKL/80% layout, no numpad",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41gvYA4qsmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14N2QZF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14N2QZF",
     "description": "A 75% layout keeps the F-row and a compressed right-side cluster of arrow, Delete, Home, and Page Up/Down keys, but stacks them closer together than a TKL board to shrink the overall footprint. That compression is the tradeoff to know about before buying, aftermarket keycap sets don't always include correctly positioned keys for a 75% board's right-side cluster, so check keycap compatibility before ordering a replacement set.\n\n0 connectivity, features that are uncommon together at this price on any layout size.",
     "specs": [
       "75% layout, compressed right-side cluster",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41rjOMIKrmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TR4Y91J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TR4Y91J",
     "description": "At 104 keys, the RisoPhy is a standard full-size layout, a complete numpad, F-row, and navigation cluster in one continuous board with no keys relocated or combined. If your daily workflow includes entering numbers regularly, whether for spreadsheets, accounting, or data entry, a full-size layout like this one is the correct call, not a smaller layout that requires a function-layer workaround for numbers.\n\nThis is the cheapest full-size pick in this list if budget is the deciding factor.\n\nComplete numpad for daily numeric entry.",
     "specs": [
       "Full-size 104-key layout with numpad",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31qNb+bxSwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDWP1D58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDWP1D58",
     "description": "At 108 keys, the Redragon K668 is a full-size layout plus 4 extra dedicated hotkeys beyond the standard 104-key count, still keeping the complete numpad and F-row a heavy spreadsheet or numeric workflow needs. Those extra hotkeys sit outside the standard layout, so if you plan to buy an aftermarket keycap set later, expect those 4 keys specifically to be left uncovered.\n\nIt ships with 2 sets of mixed color keycaps and an upgraded hot-swappable socket, features not typical at this price on a full-size board, and sound-absorbing foam inside the case reduces the hollow, tinny sound common on inexpensive full-size keyboards.",
     "specs": [
       "Full-size 108-key layout (104 + 4 extra hotkeys)",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41GdrDKwGaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2DMKFM5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2DMKFM5",
     "description": "Another full-size layout, the Keychron V6 pairs the complete 104-plus key numpad and F-row with QMK/VIA open-source firmware support, meaning every key on this board stays fully remappable indefinitely rather than depending on a smaller brand's software that could be discontinued down the line. A rotary knob handles volume without dedicating a key to it.\n\nHot-swappable Keychron K Pro Brown switches ship pre-installed, so it's ready to type on immediately but still open to switch experimentation later, and the wired connection means no battery to manage on a board this size.",
     "specs": [
       "Full-size layout with numpad and rotary knob",
@@ -344,7 +344,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31CBQMyMfsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM8T2YZY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM8T2YZY",
     "description": "1 instead of a fixed cable, useful if your desk setup already has a wired full-size board's cable clutter to avoid. Gateron Banana switches are a linear feel, smooth and consistent keypresses without a tactile bump.\n\nBoth the V6 Max variants in this list share the same full-size hot-swap frame, so the choice between this one and the Brown switch version below comes down entirely to whether you prefer a linear or tactile keypress feel.",
     "specs": [
       "Full-size layout, wireless",
@@ -375,7 +375,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/413s7zLyA1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14L7VZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14L7VZ6",
     "description": "This is the tactile counterpart to the Banana switch V6 Max above, same full-size wireless QMK/VIA frame, but Gateron Brown switches add a subtle bump partway through each keypress instead of a smooth linear travel. That tactile feedback helps some typists feel confirmation of a keystroke without bottoming out every key.\n\n1, hot-swap sockets, and open-source firmware, so pick this one specifically if you know you prefer tactile switches over linear.\n\nTactile Gateron Brown switch feel for keystroke confirmation.",
     "specs": [
       "Full-size layout, wireless",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41kuxJTAsdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2DPFWGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2DPFWGR",
     "description": "This is a lower-cost wired V6 variant without the rotary knob, still a full-size layout with the same hot-swappable Keychron K Pro Brown tactile switches and open-source QMK/VIA firmware as the knob version, in a frosted black-translucent case that shows a hint of the internals underneath. Dropping the knob keeps the price a moderate amount lower than the knob version while keeping every other feature identical, worth choosing if you don't need a dedicated volume dial and would rather save the cost.",
     "specs": [
       "Full-size layout, no rotary knob",

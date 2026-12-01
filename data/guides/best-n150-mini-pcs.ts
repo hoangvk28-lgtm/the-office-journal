@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41IjiC3RdaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZX5DWS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZX5DWS5",
     "description": "Explicitly branded as 0dB fanless, this silent operation is a real benefit alongside 16GB RAM and 512GB SSD, a generous total package well beyond the chip upgrade alone.\n\nExplicitly 0dB fanless for silent operation. On price, it comes in below MeLE Quieter4C N150 Fanless Mini PC with Win-11-Pro 16GB RAM DDR4 512GB SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, N150's modest improvement over N100 may not justify the price for all buyers.",
     "specs": [
       "Intel N150 (upgraded N100)",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/511RCdDwIEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZGRLFLQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZGRLFLQ",
     "description": "Windows 11 Pro included alongside a fanless N150 build with 16GB RAM and 512GB SSD, a well-rounded package for buyers wanting the OS license included.\n\nOn the other side, Not suited for video editing or heavy multitasking.",
     "specs": [
       "Intel N150",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51bh0tba6dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1KCNPQV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1KCNPQV",
     "description": "The same well-rounded fanless N150 package with 16GB RAM, 512GB storage, and Windows 11 Pro as the pricier alternative above, at a more moderate price point.\n\nOn the other side, Verify current reviews for build quality confirmation.",
     "specs": [
       "Intel N150",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WgxeHNYYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT68M444?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT68M444",
     "description": "A generous 16GB RAM and 512GB SSD combination on an N150 chip at the most low-cost price in this guide.\n\nThe real tradeoff against that pick: No included Windows license, verify your OS needs separately.\n\nOn the other side, Verify fanless or thermal design details through current reviews.",
     "specs": [
       "Intel N150 (up to 3.6GHz)",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41C8DZtap0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFCMGHJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFCMGHJT",
     "description": "Included as a reference point for buyers reconsidering whether the N150's modest upgrade over N95/N100 justifies the price difference for their specific use case.\n\n4GHz clock speed for reasonable everyday responsiveness. On the other side, Not suited for video editing or heavy multitasking.",
     "specs": [
       "Intel N95 (Turbo 3.4GHz)",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mdoJRwrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002FTUWQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002FTUWQQ",
     "description": "Artistic Logo Pad Engineering Desk Mat Pad for Desktop Organization & Document is the strongest all-around choice here. Firm non-glare transparent writing surface lifts up allowing you to organize and store important documents, notes, lists and photos. Horizontal and vertical rulers in both english and metric with a protractor for angle measurements are printed on the writing surface.\n\nThe gap between this and Lift-Top Pad Desktop Organizer with Clear Overlay isn't in the essentials, it shows up in desk pad will protect and increase your desk surface.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Firm non-glare transparent writing surface lifts up allowing you to organize and store important documents",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312Lz7gthzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008YXANDY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008YXANDY",
     "description": "Lift-Top Pad Desktop Organizer with Clear Overlay is the top-tier pick in this comparison.\n\nAgainst Artistic Logo Pad Engineering Desk Mat Pad for Desktop Organization & Document, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "See full specifications on the product listing"
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ibCTsXCML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LGFN8Z3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LGFN8Z3",
     "description": "Oterri Clear Writing Desk Pad is a strong alternative worth comparing directly against the top pick. Our desk pad is made of PVC material, protects your desk from scratches, scuffs, stains. Easy to clean, you can use a dishcloth to wipe stains or clean the plastic desk pad with water.\n\nWeighing this against Artistic Logo Pad Engineering Desk Mat Pad for Desktop Organization & Document, the round edge design also protect your hands from scratches ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Protect your desks",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314s6DqKTOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0013CCJQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0013CCJQC",
     "description": "Artistic AOP41100S is a strong alternative worth comparing directly against the top pick. Cushioned writing surface for comfort. Metric and english rulers on overlay.\n\nAgainst Artistic Logo Pad Engineering Desk Mat Pad for Desktop Organization & Document, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Cushioned writing surface for comfort",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316WT9vXWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBQFTWLP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBQFTWLP",
     "description": "Eisdroma 14 x 24 Inch Clear Table Cover Protector is a low-cost pick that doesn't skip the essentials. Clear and waterproof PVC table cover protect your tables, desks, tablecloths and furniture tops from scratches, abrasions, stains, spills etc. Our plastic table covers are thick enough to hold in place.\n\nHeld up against Artistic Logo Pad Engineering Desk Mat Pad for Desktop Organization & Document, both cover the basics equally well, what actually separates them is you can mark the exact size with a pencil and cut with a sharp knife or scissors.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Complete protection",
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41htO1be76L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0041LOKPK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0041LOKPK",
     "description": "Artistic Lift-Top Pad Desktop Organizer is a strong alternative worth comparing directly against the top pick. Clear overlay keeps papers in view. Nonslip rubber base keeps desk pad in place.\n\nSet next to Artistic Logo Pad Engineering Desk Mat Pad for Desktop Organization & Document, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Cushioned writing surface for comfort",
@@ -376,7 +376,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sILw7c-tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000I5VYTS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000I5VYTS",
     "description": "75\" is a strong alternative worth comparing directly against the top pick. This desk mat from german manufacture durable, provides a comfortable and firm writing surface thanks to the multi-layered backing. This desk mat is not only practical but also looks great.\n\n5 in size to provide you with a large surface to work on, a detail worth checking closely before choosing between this and Artistic Logo Pad Engineering Desk Mat Pad for Desktop Organization & Document.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Desk mat from german manufacture durable",
@@ -404,7 +404,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-MEqQhWEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PTX54J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PTX54J8",
     "description": "ACHWAI Multifunctional Desk Mat with Calendar is a strong alternative worth comparing directly against the top pick. The desk pad is made of leather and looks elegant. The desk mat has a perpetual calendar.\n\nSet next to Artistic Logo Pad Engineering Desk Mat Pad for Desktop Organization & Document, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Desk pad is made of leather and looks elegant",

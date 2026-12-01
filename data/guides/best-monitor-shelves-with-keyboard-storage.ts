@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 3,228 Amazon ratings",
     "reviews": "3,228 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51s4NAoL3xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NFQML72?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NFQML72",
     "description": "On price, it comes in below Klearlook Computer Monitor Stand for Desk, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Basic design without additional accessory compartments.",
     "specs": [
       "Metal construction with storage drawer",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 1,943 Amazon ratings",
     "reviews": "1,943 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51b0bEdZAVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NMZF1PZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NMZF1PZ",
     "description": "On the other side, Foldable mechanism adds complexity versus a fixed design.",
     "specs": [
       "Adjustable, foldable design",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,098 Amazon ratings",
     "reviews": "3,098 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41gO3CCIg1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T",
     "description": "On the other side, Pen holders take up some of the added surface space.",
     "specs": [
       "Storage drawer plus 2 pen holders",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 8,024 Amazon ratings",
     "reviews": "8,024 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51MyIIIO4eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4SZ286V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4SZ286V",
     "description": "The real tradeoff against that pick: Verify slot dimensions specifically for keyboard versus laptop storage use.\n\nOn the other side, Swivel mechanism adds complexity versus a fixed stand.",
     "specs": [
       "Adjustable length and swivel angle",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,764 Amazon ratings",
     "reviews": "3,764 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51oe+oiyh9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QWC568X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QWC568X",
     "description": "On the other side, Wood component may show wear differently than metal alternatives.",
     "specs": [
       "Wood and steel hybrid construction",

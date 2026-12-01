@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51o7Gh0QfYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXD5XRFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXD5XRFQ",
     "description": "HP Projector Built-in Apps is the top pick in this comparison. This hp projector supports netflix, prime video, youtube, disney+ and tubi, no extra tv sticks are required for streaming or screen mirroring. No more tedious manual adjustments!\n\nSide by side with HP Projector with Apps, the real difference worth noting is enjoy hi-res audio for louder, superior sound!.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Hp projector supports netflix, prime video, youtube",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51x7XLh8u1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2M9X96Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2M9X96Y",
     "description": "HP Projector with Apps is a strong alternative worth comparing directly against the top pick. This hp projector supports netflix, prime video, youtube, disney+ and tubi, no extra tv sticks are required for streaming or screen mirroring. Ai full-scope visual calibration - auto focus & 200 iso lumens & native 1080p fhd] no more tedious manual adjustments!\n\n, a detail worth checking closely before choosing between this and HP Projector Built-in Apps.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Hp projector supports netflix, prime video, youtube",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hl3U1WyEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FL7HMB9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FL7HMB9K",
     "description": "2 is a strong alternative worth comparing directly against the top pick. Experience native clarity with this 1080p projector, featuring vibrant projector 4K support. Get a rectangular, sharp image in seconds.\n\nThe gap between this and HP Projector Built-in Apps isn't in the essentials, it shows up in enjoy seamless streaming on this projector with WiFi and bluetooth.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "No more blocked views",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rK6neJe2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWR3VQCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWR3VQCK",
     "description": "HP Projector with Netflix is a strong alternative worth comparing directly against the top pick. Supports netflix, prime video, youtube, disney+ and tubi, stream your favorite content instantly with no extra devices required for endless entertainment. Ai full-scope visual calibration - auto focus & 200 iso lumens & native 1080p fhd] no more tedious manual adjustments!\n\nHP Projector Built-in Apps covers similar ground, though enjoy hi-res audio for louder, superior sound! Is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Supports netflix, prime video, youtube, disney+",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pvGxVaGLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCR9H23V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCR9H23V",
     "description": "Projector for Camping with Phone Controller is the most affordable pick here that still clears the capability floor for this category. Projector with smart phone remote control: control the projector directly from your phone with the lumina go app. Projector with native 720p + 4K support, 350 ANSI, 5000:1 contrast: enjoy sharper viewing with native 720p (1280×720) plus 4K support for high-detail sources.\n\nSide by side with HP Projector Built-in Apps, the real difference worth noting is portable projectors with short throw setup + 210° rotation (place it anywhere): a true portable projector built for flexible spaces.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Projector with smart phone remote control",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cCdovcIuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GC6RJK3N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GC6RJK3N",
     "description": "XGIMI 100'' Fixed Frame Projector Screen 16:9 HD for Home Theater Cinema is a strong alternative worth comparing directly against the top pick. Tailored for xgimi long-throw projectors: providing an expansive, uniform viewing experience on select xgimi long-throw projectors. 3× higher brightness, the xgimi 100'' fixed frame projector screen brings sharper detail and more impactful visuals to every scene.\n\n9 lbs), the modular design makes it easy for one person to assemble in under 20 minutes.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Tailored for xgimi long-throw projectors",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GI1UEqR7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPKTX27K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPKTX27K",
     "description": "Yaber Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. Tired of connecting external speakers? Crisp, vivid 1080p image quality with bright output and true color performance.\n\nHP Projector Built-in Apps covers similar ground, though enjoy instant clarity with seamless 1-second auto vertical focus is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Jbl sound & ultra-low noise",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ReO6+NWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRZV9GW8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRZV9GW8",
     "description": "Yaber K300s Ultra Short Throw Projector is the priciest pick in this lineup. ​​ experience a ​100-inch giant screen​ from just ​9 inches away​ with the ​yaber k300s ultra short throw projector. 7cc bass chamber​ that delivers deep ​50hz lows.\n\nHeld up against HP Projector Built-in Apps, both cover the basics equally well, what actually separates them is ​​ enjoy instant access to ​netflix, youtube, disney+, prime video, and 7,000+ apps​ with ​pre-installed google tv.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Ultra short throw & space-saving design",

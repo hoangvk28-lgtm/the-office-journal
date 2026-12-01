@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "396 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31eCcCtZEoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHF5W87B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHF5W87B",
     "description": "\\n\\nTool-free installation is a genuine convenience, though verify your desk leg's shape and thickness are compatible before assuming a universal fit, and check your desk motor's rated lift capacity against the added PC weight before committing.\n\nIt leads this comparison on the strength of its balance between price and disclosed capacity, and it's worth weighing directly against the JOY worker Under Desk PC Mount for Standing Desk before deciding.\n\nOn the other side, Verify desk leg shape and thickness compatibility before buying.",
     "specs": [
       "Clamps to desk leg, moves with height adjustment",
@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "54 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416Qk72eERL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCY4Q147?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCY4Q147",
     "description": "\\n\\nAs with any leg-clamped mount, calculate your cable slack against your desk's full travel distance before installing, so cables aren't strained taut at either the lowest or highest setting.\n\nSet against the VIVO Adjustable Clamp, the tradeoff here comes down to price versus disclosed weight capacity, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Clamp-on leg design for standing desks",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "47 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31jUgclGAWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBTV38DN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBTV38DN",
     "description": "\\n\\nThis is a higher price point in this guide, appropriate for buyers specifically concerned about stability during frequent height cycling rather than the most budget-conscious shoppers.\n\nRelative to the JOY worker Under Desk PC Mount for Standing Desk, this pick leans toward a different priority, whether that's a higher capacity rating, a lower price, or a mounting method suited to a different install situation.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "Protective arms for lateral support",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "12 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41GUZbBysDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4VWDDQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4VWDDQF",
     "description": "Compared with the JOY worker Under Desk PC Mount with Protective Arms above, this pick trades some of that pick's proven track record for a different balance of price and capacity, worth weighing against your own priorities.\n\nOn the other side, Only fits 75x45mm square legs, verify your desk's exact profile first.",
     "specs": [
       "Fits 75x45mm square legs specifically",

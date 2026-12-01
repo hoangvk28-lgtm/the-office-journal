@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/2125jn-3fwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP1L6W89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP1L6W89",
     "description": "Frigidaire 50 Pint Dehumidifier w/Wifi is the top pick in this comparison. Capture dust from the air and keep your dehumidifier working efficiently with our easy-to-clean washable filter. Maximize your comfort with customized control over the amount of humidity in your room.\n\nSide by side with Lienuis 50 Pint Dehumidifier for Large Rooms & Basements, the real difference worth noting is capture dust from the air and keep your dehumidifier working efficiently with our easy-to-clean washable filter.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Easy to clean washable filter",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311BlQcT+2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ2D2YJ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ2D2YJ7",
     "description": "Lienuis 50 Pint Dehumidifier for Large Rooms & Basements is a strong alternative worth comparing directly against the top pick. 50 pint dehumidification for large areas: removes up to 50 pints/day (95°f, 90% RH) with adjustable 30%, 80% humidity control. Simple electronic controls to set humidity, fan speed, and 24-hour timer.\n\nChoose from dehu mode for daily humidity control, dry mode to support clothes drying, and sleep mode for quieter nighttime operation, a detail worth checking closely before choosing between this and Frigidaire 50 Pint Dehumidifier w/Wifi.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "50 pint dehumidification for large areas",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21O5ZBEtQKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9KMWNV7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9KMWNV7",
     "description": "Ft Dehumidifier for Basement with Drain Hose is the most affordable pick here that still clears the capability floor for this category. Ft, ideal for basements, bedrooms and laundry rooms. Meet your home’s new best friend, a powerful 50 pint dehumidifier that works harder so you don’t have to!\n\nThis dehumidifier supports two flexible drainage solutions, which is the main thing that distinguishes this pick from Frigidaire 50 Pint Dehumidifier w/Wifi.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "50 pint dehumidifier covers spaces up to 5,000 sq.ft",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wDgVZfXXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL7QFBJ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL7QFBJ9",
     "description": "Midea 50 Pint Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. This model has quiet operation as 49 dba(low mode). This dehumidifier is wi-fi enabled and can be controlled from anywhere through the cloud using the smarthome app on ios or android.\n\nSimply empty the water tank when it is full or connect a standard hose (not included) to the built-in socket for continuous draining, which is the main thing that distinguishes this pick from Frigidaire 50 Pint Dehumidifier w/Wifi.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "4,500 sq",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OcE1aq72L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRQVWSS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRQVWSS4",
     "description": "AEOCKY 50 Pint/Day is a strong alternative worth comparing directly against the top pick. When you choose aeocky, you get double market validation. Unlike inflated claims, boreas-001 provides verified, heavy-duty humidity control for varied residential needs.\n\nThe gap between this and Frigidaire 50 Pint Dehumidifier w/Wifi isn't in the essentials, it shows up in built with premium materials and advanced acoustic engineering, boreas-001 delivers powerful dehumidification without disruptive noise.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "When you choose aeocky, you get double market validation",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fB9xzclvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42TW3MS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42TW3MS",
     "description": "Arecovas 52 Pints Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. Discover the benefits of arecovas powerful dehumidifier, which efficiently removes up to 52 pints of moisture each day at 95°f and 90% humidity! Get ready to experience the 2025 energy star dehumidifier!\n\nThe gap between this and Frigidaire 50 Pint Dehumidifier w/Wifi isn't in the essentials, it shows up in arecovas dehumidifier featuring three custom modes: dehu (maintains ideal humidity), dry (accelerates clothes drying), and cont (continuous dehumidification), all accessible with a single touch.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Discover the benefits of arecovas powerful dehumidifier",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PVrmTchaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF",
     "description": "Ft Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D is a strong alternative worth comparing directly against the top pick. Don't fall for competitors' word games. 80 pint/day in the humid mid-summer (95°f, 95%RH); 56 pint/day in the warm, damp basement (86°f, 80%RH)!\n\nSide by side with Frigidaire 50 Pint Dehumidifier w/Wifi, the real difference worth noting is breaking industry barriers, one of the first brands to achieve energy star most efficient 2025.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Don't fall for competitors' word games",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Mw4VeTt5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9KMVWZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9KMVWZD",
     "description": "Manastin 50 Pint dehumidifier for basement with drain hose is a strong alternative worth comparing directly against the top pick. Mnastin dehumidifier extracts up to 50 pints of moisture per day under hot humid (95°f, 90% RH), and maintains a stable 43 pints in typical damp basement settings (86°f, 80% RH). 89 l/kwh efficiency, ranking a tier above standard energy star dehumidifiers.\n\n, which is the main thing that distinguishes this pick from Frigidaire 50 Pint Dehumidifier w/Wifi.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Mnastin dehumidifier extracts up to 50 pints of moisture",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ap6j3iSRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000CO89T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000CO89T8",
     "description": "Coffee Mug Warmer for Coffee and Tea Portable Cup Warmer for Travel Office is the top pick in this comparison. 17 Watt mug warmer for use with coffee, tea, hot cocoa & more. Easy to tote and take anywhere.\n\nGaiatop Coffee Mug Warmer lands in a similar spot overall, but the deciding factor between the two is surface easily wipes clean.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "17 Watt mug warmer for use with coffee",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UX-XzfjpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDBC748B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDBC748B",
     "description": "Gaiatop Coffee Mug Warmer is the most affordable pick here that still clears the capability floor for this category. Keeps your coffee or beverage warm. 5 Temperature settings with memory function : the corded mug warmer features 5 temperature : 95°f, 113°f, 131°f, 149°f, 167°f.\n\nCoffee Mug Warmer for Coffee and Tea Portable Cup Warmer for Travel Office is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Fast heating, good insulation effect",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xNNvPg78L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN",
     "description": "BEARWIND Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. Fast heat, 4 temps: never drink cold coffee again! Enjoy peace of mind with a smart 2 to 12 hour timer and 4-hour auto shut-off.\n\nThe gap between this and Mr. Coffee Mug Warmer for Coffee and Tea Portable Cup Warmer for Travel Office isn't in the essentials, it shows up in the bright, intuitive display shows both heat and timer at a glance.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Fast heat, 4 temps",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oyziouFPS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07G9J4745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07G9J4745",
     "description": "Cosori Coffee Mug Warmer & Mug Set is a strong alternative worth comparing directly against the top pick. The stainless steel retains heat more effectively than other mugs; making it the well suited pairing to the coffee warmer. All temperature readings are accurate within 1 degree.\n\nCoffee Mug Warmer for Coffee and Tea Portable Cup Warmer for Travel Office, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "well suited match",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41o33HFMUKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9",
     "description": "House Gem Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. 3 Temperature settings & fast heating: choose 130°f, 150°f, or 176°f to quickly heat coffee, tea, milk, or cocoa and keep it at your preferred temperature. The large high-temperature-resistant glass surface fits most flat-bottom ceramic, glass, and stainless-steel mugs.\n\nCoffee Mug Warmer for Coffee and Tea Portable Cup Warmer for Travel Office, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "3 Temperature settings & fast heating",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vQGjaNKmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9N8Y3WL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9N8Y3WL",
     "description": "HouseGem Large Candle Warmer Plate is a strong alternative worth comparing directly against the top pick. Cup coffee warmer uses v0 flame-retardant material, LED light prevent accidental touches. Just plug it in and press the button, our electric coffee cup warmer warms drinks like milk, coffee, and tea safely, allowing you to enjoy candle scents without fire worries.\n\nCoffee Mug Warmer for Coffee and Tea Portable Cup Warmer for Travel Office, mug warmer better for flat-bottomed ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Safety material usage",

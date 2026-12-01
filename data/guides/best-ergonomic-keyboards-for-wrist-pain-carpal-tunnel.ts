@@ -207,7 +207,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "The Ergo K860 uses a curved split layout with a negative tilt, meaning the front of the keyboard sits higher than the back, which keeps your wrists closer to a neutral, straight position instead of bending them upward the way a traditional flat keyboard does. That negative tilt is one of the most consistently cited design features for reducing wrist extension during long typing sessions.\n\nNegative tilt keeps wrists in a straighter typing position. On price, it's actually priced above Logitech Wave Keys Wireless Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Premium price versus a basic wave keyboard.",
     "specs": [
       "Curved split layout with negative tilt",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "Wave Keys uses a single-piece wave-shaped frame rather than a true split, so there is far less adjustment period than a separable ergonomic keyboard while still introducing a gentle wave curve and negative tilt to the typing surface. It is a reasonable first step for someone who wants to try ergonomic typing without committing to a steep learning curve.\n\nOn the other side, Palm rest is fixed, not adjustable.",
     "specs": [
       "One-piece wave-shaped frame",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41-HdWjXFRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083XT2WWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083XT2WWD",
     "description": "This bundle pairs the same curved, negative-tilt Ergo K860 with the MX Vertical, a mouse angled at 57 degrees to keep the forearm in a handshake position instead of rotated flat. That matters because wrist strain often comes from mouse use as much as, or more than, keyboard use, and pairing an ergonomic keyboard with a standard flat mouse leaves half the problem unaddressed.\n\nOn the other side, Bulkier combined footprint on a small desk.",
     "specs": [
       "Ergo K860 curved split keyboard with wrist rest",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "The PERIBOARD-512B is a wired split keyboard with an angled key layout and a padded wrist rest, and it is the most affordable true split option in this list. Because it is wired, there is no battery to manage and no wireless dropout risk, which some buyers prefer for an all-day desk setup.\n\nThe real tradeoff against that pick: Split angle is fixed, not adjustable.\n\nOn the other side, Build materials are basic at this price point.",
     "specs": [
       "Wired USB connection",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41t-gi6gelL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVQ99JB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVQ99JB5",
     "description": "This is the same Wave Keys wave-shaped, negative-tilt design as the Graphite model above, offered in a lighter Sand colorway with the same cushioned palm rest built into the front edge. If the entry-level wave layout fits your needs but graphite does not match your desk setup, this variant covers the same ergonomic ground with a different finish.\n\nOn the other side, Same capped ergonomic benefit as any single-piece wave design.",
     "specs": [
       "One-piece wave-shaped frame",
@@ -362,7 +362,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "4G wireless receiver rather than Bluetooth. That receiver choice tends to give a more consistent connection than Bluetooth in offices with a lot of competing wireless devices.\n\n4G connection is more stable than Bluetooth in crowded offices.\n\nOn the other side, Receiver can be misplaced since it is a separate small dongle.",
     "specs": [
       "Split, angled key layout",
@@ -393,7 +393,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31NAjc93zoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B688M8MW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B688M8MW",
     "description": "This bundle pairs the Ergo K860 with the Lift, a smaller vertical mouse angled at 57 degrees but built for a more compact hand size and desk footprint than the MX Vertical. Both connect over Bluetooth or Logi Bolt, and the vertical grip keeps the forearm from rotating flat the way a standard mouse forces it to.\n\nThe real tradeoff against that pick: Still a premium combined price.\n\nOn the other side, Smaller mouse body may not suit larger hands.",
     "specs": [
       "Ergo K860 curved split keyboard with wrist rest",
@@ -424,7 +424,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41UUVLpm0DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DKMB981?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DKMB981",
     "description": "This Business edition of the Ergo K860 keeps the same curved, negative-tilt split layout and integrated wrist rest, packaged for IT procurement and fleet deployment rather than individual retail sale. It is a fit for an employer or office manager sourcing ergonomic keyboards for an entire team rather than a single desk.\n\nOn the other side, No meaningful ergonomic upgrade over the standard model.",
     "specs": [
       "Curved split layout with negative tilt",

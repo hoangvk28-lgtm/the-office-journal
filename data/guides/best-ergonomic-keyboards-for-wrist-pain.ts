@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "A curved split keyboard with a negative tilt and an integrated wrist rest, appropriate for buyers wanting to support a neutral wrist position during long typing sessions. This is a positioning aid, not a treatment for wrist pain, and persistent pain warrants a doctor's evaluation.\n\nNegative tilt supports a straighter wrist position. On price, it's actually priced above Perixx PERIBOARD-512B Wired Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Adjustment period for new split-layout users.",
     "specs": [
       "Curved split layout with negative tilt",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "A wired, fixed-angle split keyboard with a padded wrist rest, a lower-cost way to test whether a split layout and correct wrist rest habits help your wrist comfort. As with any pick here, it is not medical treatment, persistent pain deserves a doctor's evaluation regardless of which keyboard you choose.\n\nOn the other side, Basic build materials at this price.",
     "specs": [
       "Wired USB connection",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "A one-piece wave-shaped keyboard with a cushioned attached palm rest, offering a gentler introduction to wrist-supportive typing than a fully split design. It is not a treatment for wrist pain, and ongoing discomfort should be evaluated by a doctor rather than managed with hardware alone.\n\nOn the other side, Not a treatment for wrist pain.",
     "specs": [
       "One-piece wave-shaped frame",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "4G receiver rather than Bluetooth for consistent connection during long sessions. This is a positioning and comfort aid, not a treatment for wrist pain, please see a doctor if pain persists.\n\nThe real tradeoff against that pick: Fixed split angle, not tenting-adjustable. 4G connection stable for long sessions.\n\nOn the other side, Windows-focused compatibility.",
     "specs": [
       "Split, angled key layout",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,166 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51mIgAEAexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6",
     "description": "A split, backlit keyboard connecting over wired USB with a built-in cushioned palm rest, offering the same positioning and support design as the other Arteck pick in this guide plus illuminated keys. This remains a positioning and comfort aid only, not a treatment for wrist pain, and persistent discomfort should be evaluated by a doctor.\n\nOn the other side, Limited backlighting value for touch typists.",
     "specs": [
       "Split, angled key layout",
@@ -342,7 +342,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "541 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41M-dFoGk+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT",
     "description": "A split wireless keyboard built specifically around a cushioned wrist rest, at a lower price than the premium Logitech pick above. As with every keyboard in this guide, it addresses positioning and comfort only, it is not medical treatment, and persistent wrist pain warrants a doctor's evaluation.\n\nOn the other side, Adjustment period for new split-layout users.",
     "specs": [
       "Split ergonomic layout",
@@ -371,7 +371,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "69 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ersIiDGuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPR2GR6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPR2GR6F",
     "description": "A cushioned-palm-rest ergonomic keyboard supporting multi-device pairing, appropriate for buyers who switch between a laptop and desktop and want consistent wrist support on both. This is a positioning and comfort aid, not a treatment for wrist pain, please see a doctor if pain persists.\n\nOn the other side, Not a true split layout.",
     "specs": [
       "Cushioned wrist palm rest, for use between bursts",
@@ -400,7 +400,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "2,121 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PN1jDkweL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX791FXY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX791FXY",
     "description": "A budget wave-shaped keyboard and mouse combo at the lowest price in this guide, offering a matched positioning-focused pair for buyers who also want wrist support on the mouse hand. As with every pick here, it is not medical treatment, and existing wrist pain should be evaluated by a doctor rather than addressed through a keyboard purchase alone.\n\nOn the other side, Basic build materials at this price.",
     "specs": [
       "Wave-shaped ergonomic keyboard and mouse combo",

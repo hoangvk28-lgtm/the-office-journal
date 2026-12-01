@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b2jNEp4bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7L9MLG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7L9MLG5",
     "description": "GAUENEEN Free Standing Clipboard and Desktop Stand with Adjustable Buckles is our overall pick in this lineup. Because of the good stability, tensile strength and impact resistance of the material, our clipboard can be folded 360 degrees.\n\nSet next to 3M Desktop Document Holder for Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Easel clipboard",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31685mw+XnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q",
     "description": "3M Desktop Document Holder for Monitor is a strong alternative worth comparing directly against the top pick. Keep your documents upright in front of you for easy viewing. Height-adjustable clip secures documents in portrait or landscape view.\n\nGAUENEEN Free Standing Clipboard and Desktop Stand with Adjustable Buckles covers similar ground, though holds letter or legal-sized documents and folds flat for easy storage is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Keep your documents upright in front of you for easy viewing",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J2GbcbbqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QNPCJBH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QNPCJBH",
     "description": "Lawei 2 Pack Desktop Document Holder with Adjustable Clip and Line Guide is a strong alternative worth comparing directly against the top pick. 2 h inches when set up and folds flat for easy storage and carry. The metal backplate, easily supports your documents.\n\nWeighing this against GAUENEEN Free Standing Clipboard and Desktop Stand with Adjustable Buckles, the size of this paper holder is well suited to hold legal, letter, and a4 documents ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Value pack",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311tu6I1GRS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IC46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IC46",
     "description": "Fellowes Kopy-Aid Black Letter Copyholder (11053) is the top-tier pick in this comparison. Places documents at eye-level to improve comfort and efficiency. Adjustable tilt customizes viewing angle to help prevent neck strain.\n\nGAUENEEN Free Standing Clipboard and Desktop Stand with Adjustable Buckles covers similar ground, though removable line guide magnet hold documents securely in place is what tips the choice one way or the other.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Places documents at eye-level to improve comfort and efficiency",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W74-e82kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGRGWZZY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGRGWZZY",
     "description": "UtySty 3 Pack Document Holder Clip Double Head Clamp Mount Rotating Stand is a strong alternative worth comparing directly against the top pick. Clip sub made of high quality plastic + stainless steel spring sheet, elastic, durable and not easy to rust, can help you finish your painting.\n\nAgainst GAUENEEN Free Standing Clipboard and Desktop Stand with Adjustable Buckles, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "3Pcs painting clip (black)",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jl3WoKg+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073WFCDCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073WFCDCG",
     "description": "Business Source 1-Inch Easel Landscape Presentation Folder Binder (2) is a strong alternative worth comparing directly against the top pick. Offers a landscape orientation and 1\" inch capacity. In the 3 hole punched internal pockets.\n\n40% Recycled material: great for proposals, school, business and trade shows, which is the main thing that distinguishes this pick from GAUENEEN Free Standing Clipboard and Desktop Stand with Adjustable Buckles.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Presentation round ring binder",

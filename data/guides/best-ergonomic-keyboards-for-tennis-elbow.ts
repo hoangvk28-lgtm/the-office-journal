@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "A curved split keyboard with negative tilt, a design that can reduce forearm pronation and wrist extension during typing, two mechanisms plausibly relevant to tennis elbow comfort as a secondary factor. This is not a treatment for tennis elbow, and persistent elbow pain warrants a doctor's evaluation, since the condition is more commonly linked to mouse and grip strain than keyboard use.\n\nNegative tilt reduces wrist extension during typing. On price, it's actually priced above Perixx PERIBOARD-512B Wired Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "Curved split layout with negative tilt",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "A wired, fixed-angle split keyboard with a padded wrist rest, a lower-cost way to test whether reduced forearm pronation from a split layout offers any secondary comfort benefit. As with every pick here, this is not a treatment for tennis elbow, please see a doctor for persistent elbow pain rather than relying on hardware alone.\n\nOn the other side, Exact actuation force not published.",
     "specs": [
       "Wired USB connection",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "A one-piece wave-shaped keyboard with a gentle curve and reduced tilt, offering a lower-effort introduction to reduced wrist extension than a fully split design. Its one-piece frame delivers less forearm pronation reduction than a true split, since it cannot be positioned at shoulder width.\n\nOn the other side, Cannot be positioned shoulder-width apart.",
     "specs": [
       "One-piece wave-shaped frame",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "4G receiver for a consistent connection during long sessions. Its split design reduces forearm pronation similarly to the other split picks in this guide, a secondary comfort factor for tennis elbow at most, not a treatment.\n\nThe real tradeoff against that pick: Fixed split angle, not tenting-adjustable. 4G connection stable for long sessions.\n\nOn the other side, Windows-focused compatibility.",
     "specs": [
       "Split, angled key layout",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "541 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41M-dFoGk+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT",
     "description": "A split wireless keyboard with a cushioned wrist rest, reducing forearm pronation similarly to the other split picks in this guide at a lower price than the premium Logitech option. As with every pick here, this is a secondary comfort factor at most for tennis elbow, not a treatment, and the condition is more commonly linked to mouse and grip strain than keyboard typing.\n\nOn the other side, Exact actuation force not published.",
     "specs": [
       "Split ergonomic layout",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "69 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ersIiDGuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPR2GR6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPR2GR6F",
     "description": "A cushioned-palm-rest keyboard supporting multi-device pairing, appropriate for buyers who switch between a laptop and desktop and want consistent forearm support on both. This is a secondary comfort factor at most for tennis elbow, not a treatment, and the condition is more commonly linked to mouse and grip strain than keyboard use.",
     "specs": [
       "Cushioned wrist palm rest",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,166 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51mIgAEAexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6",
     "description": "A split, backlit keyboard connecting over wired USB, reducing forearm pronation the same way as the other Arteck split pick in this guide with the added convenience of illuminated keys. This remains a secondary comfort factor at most for tennis elbow, not a treatment, and persistent elbow pain warrants a doctor's evaluation.\n\nThe real tradeoff against that pick: Fixed split angle, not tenting-adjustable.\n\nOn the other side, Limited backlighting value for touch typists.",
     "specs": [
       "Split, angled key layout",
@@ -400,7 +400,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "1,552 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41aKiMqHXoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZCCXJJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZCCXJJ4",
     "description": "A split keyboard paired with a vertical mouse, directly addressing both sides of the comfort equation this guide's intro emphasizes, since mouse grip and forearm rotation are more commonly implicated in tennis elbow than keyboard typing alone. The included vertical mouse changes forearm rotation during mouse use specifically, a mechanism the keyboard alone can't address.\n\nOn the other side, Higher price than a keyboard-only pick.",
     "specs": [
       "Split ergonomic keyboard",

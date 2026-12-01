@@ -38,7 +38,7 @@ export const products: FileCabinet[] = [
     lock: "No Lock",
     rating: "4.0 stars, 3,262 reviews",
     imageUrl: `${BASE}/vasagle-custos-2-drawer-snow-white.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B0BRXQ1DKF?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BRXQ1DKF",
     whyItWorks:
       "99, this is the default recommendation for most buyers. Clean white finish works in most home office styles. For a small desk setup, it fits neatly beside or under a desk without dominating the space. 0 stars holds across 3,200+ purchases means the quality is consistent and well-documented.",
     tradeoffs: [
@@ -70,7 +70,7 @@ export const products: FileCabinet[] = [
     lock: "With Lock",
     rating: "Check Amazon",
     imageUrl: `${BASE}/vasagle-custos-2-drawer-locking-white.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B0C1CB1YJZ?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0C1CB1YJZ",
     whyItWorks:
       "This is the natural upgrade from the base VASAGLE CUSTOS for anyone who needs document security. The cylinder lock secures both drawers simultaneously with one key. 0 stars validates the quality claim. Style is identical to the non-locking version - same clean white finish, same compact dimensions. Locks on cabinets in this price range are consumer-grade deterrents, not high-security mechanisms. They prevent casual access but are not designed to resist a determined effort. For remote workers storing tax records, contracts, or sensitive documents, this level of protection is usually sufficient.",
     tradeoffs: [
@@ -100,7 +100,7 @@ export const products: FileCabinet[] = [
     lock: "With Lock",
     rating: "Check Amazon",
     imageUrl: `${BASE}/vingli-2-drawer-lock-rustic-gray.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B0C8JKCZRR?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0C8JKCZRR",
     whyItWorks:
       "The VINGLI Rustic Gray is the standout value pick for buyers who need a lock. That made it the best combination of price, lock, and rating among picks in this guide. The rustic gray finish suits industrial, farmhouse-adjacent, and eclectic home office spaces where white or honey brown would look out of place.",
     tradeoffs: [
@@ -130,7 +130,7 @@ export const products: FileCabinet[] = [
     lock: "No Lock",
     rating: "4.0 stars, 1,310 reviews",
     imageUrl: `${BASE}/vasagle-2-drawer-honey-brown.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B09XF4Z5GP?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B09XF4Z5GP",
     whyItWorks:
       "The honey brown farmhouse version fills a gap that white and gray models leave open. Warm brown tone is rare in this price category and pairs naturally with medium-brown wood desks, reclaimed wood accents, and earthy decor. 0 stars confirms consistent quality at an accessible price. For buyers furnishing a farmhouse-style, boho, or eclectic home office, this is the only pick on the list that matches that aesthetic at under $150.",
     tradeoffs: [
@@ -160,7 +160,7 @@ export const products: FileCabinet[] = [
     lock: "With Lock",
     rating: "Check Amazon",
     imageUrl: `${BASE}/devaise-2-drawer-lock-gray-oak.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B0DF7JS6JV?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DF7JS6JV",
     whyItWorks:
       "4 stars - the highest on the list among wood picks. The caveat is a limited review count of 228, which is a smaller sample compared to the other picks. The rating may shift as more buyers weigh in. Worth considering if the gray oak finish matches your space and you are comfortable with a less validated product. Includes a lock and a finish that bridges modern and rustic styles.",
     tradeoffs: [
@@ -190,7 +190,7 @@ export const products: FileCabinet[] = [
     lock: "No Lock",
     rating: "Check Amazon",
     imageUrl: `${BASE}/fatigos-2-drawer-wood-vertical.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B0D41LHRP5?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0D41LHRP5",
     whyItWorks:
       "The FATIGOS is included for completeness and as a budget alternative when the higher-reviewed picks are out of stock or priced higher than expected. 0-star rating does not yet have enough data behind it to be as reliable as the top picks. Consider it only if the other options are unavailable or the specific aesthetic fits your space and your budget is especially tight.",
     tradeoffs: [
@@ -223,7 +223,7 @@ export const metalAlternative: FileCabinet = {
   lock: "With Lock",
   rating: "4.5 stars, 1,667 reviews",
   imageUrl: `${BASE}/devaise-2-drawer-metal-lock-white.webp`,
-  amazonUrl: "https://www.amazon.com/dp/B08B68KQX9?tag=theofficejournal-20",
+  amazonUrl: "https://www.amazon.com/dp/B08B68KQX9",
   whyItWorks:
     "It arrives fully assembled with no flat-pack build required. If wood styling is not a priority, this is arguably the smartest purchase in the under-$150 file cabinet category. The white powder-coated finish is clean and professional and blends with modern home office setups. The trade-off is that it is steel construction, not wood-look laminate.",
   tradeoffs: [

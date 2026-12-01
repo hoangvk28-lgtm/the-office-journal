@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JBr45IrxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFMBLS6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFMBLS6K",
     "description": "6% Blue Light Blocking Glasses for Computer Gaming Anti Eyestrain is our overall pick in this lineup. All-day wear - crafted from high-quality tr90 material, oranzi glasses are lightweight, durable, and comfortable to wear all day. Protect your eyes - gamers and esports competitors often spend long hours in dark rooms, exposing their eyes to harmful blue light.\n\n9% Anti Blue is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Improve sleep & reduce eye strain - oranzi blue",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31q6aVZleVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD2P93CY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD2P93CY",
     "description": "9% Anti Blue is a strong alternative worth comparing directly against the top pick. Numerous studies have shown that prolonged exposure to blue light can slow or stop the production of melatonin, blue light exposure before going to bed will reduce the quality of sleep recovery. Anti blue light glasses - feisedy blue light blocking glasses can protect your eyes by effectively blocking harmful blue light, effectively protect your eyes while enhancing color contrast.\n\n6% Blue Light Blocking Glasses for Computer Gaming Anti Eyestrain, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Numerous studies have shown that prolonged exposure to blue",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TZfvCHBTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDKZQZHC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDKZQZHC",
     "description": "Livho High Tech Blue Light Blocking Gaming Glasses is a strong alternative worth comparing directly against the top pick. Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses, designed to reduce eye strain and protect against harmful uv rays. Enhance your visual clarity and reduce eye fatigue with these transparent blue-light glasses, featuring a chic women's eyewear frame for added style and functionality.\n\n6% Blue Light Blocking Glasses for Computer Gaming Anti Eyestrain, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MrGYZecbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W781XWF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W781XWF",
     "description": "Livho High Tech Blue Light Glasses is a strong alternative worth comparing directly against the top pick. Enhance your visual clarity and reduce eye fatigue with these transparent blue-light glasses, featuring a chic women's eyewear frame for added style and functionality. Protect your eyes from blue light and glare with these women's eyewear frame bluelight blocking glasses, designed for screen protection during work or leisure activities.\n\n6% Blue Light Blocking Glasses for Computer Gaming Anti Eyestrain is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311skahWbaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHGMBZ36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHGMBZ36",
     "description": "TIJN Sleep Glasses with Blue Green Light Blocking is a strong alternative worth comparing directly against the top pick. Advanced red lenses reduce a wide range of blue green light from digital screens, helping create a softer, more comfortable viewing tone. Timeless unisex design pairs easily with any style, from casual setups to gaming stations, making it versatile for everyday wear.\n\n6% Blue Light Blocking Glasses for Computer Gaming Anti Eyestrain is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Advanced red lenses reduce a wide range of blue green light from digital screens",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XsHeeU5GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ6Y5L8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ6Y5L8V",
     "description": "ANYLUV Blue Light Glasses for Sleep is a strong alternative worth comparing directly against the top pick. Anyluv's advanced blue light blocking glasses effectively filter out all harmful blue and green light, signaling your brain to unwind. Enhance your overall well-being by addressing sleep disturbances that can affect your daily life.\n\n6% Blue Light Blocking Glasses for Computer Gaming Anti Eyestrain, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Sleep enhancement",

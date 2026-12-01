@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,463 Amazon ratings",
     "reviews": "3,463 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/516aprtQQ4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2",
     "description": "On price, it comes in below KYY Laptop Screen Extender Driver Need, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, True 4K panels remain limited in this product category.",
     "specs": [
       "16-inch 1200P panel (not true 4K)",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,130 Amazon ratings",
     "reviews": "5,130 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Y8l6bTK5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKXKG135?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKXKG135",
     "description": "On the other side, Driving four panels demands significant GPU and port bandwidth.",
     "specs": [
       "15.6-inch, quad-panel configuration",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,827 Amazon ratings",
     "reviews": "4,827 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "On the other side, Not suited for buyers specifically wanting 4K.",
     "specs": [
       "14-inch FHD 1080P panel (not 4K)",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 900+ Amazon ratings",
     "reviews": "900+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41IP6az7TyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5",
     "description": "The real tradeoff against that pick: Standard FHD resolution, not 4K.\n\nOn the other side, Driving three panels still adds up in total bandwidth demand.",
     "specs": [
       "15.6-inch, FHD 1080P panels (not 4K)",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 700+ Amazon ratings",
     "reviews": "700+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51v0lF1WQ5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5",
     "description": "A compact, low-cost design at standard resolution, appropriate for buyers who've decided 4K isn't a priority and want the lowest-cost reliable option instead.\n\n6\" Laptop Screen Extender New Upgraded Ultra-Thin & Light.\n\nOn the other side, Verify exact resolution specs before buying.",
     "specs": [
       "Compact panel, standard resolution (not 4K)",

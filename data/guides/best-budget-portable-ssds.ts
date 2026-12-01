@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "3,542 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PngdJb7FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8",
     "description": "SSK's Portable SSD offers a solid 1050MB/s rated speed at a budget price, a strong value proposition if verified buyer feedback confirms the drive lives up to that rating in sustained real-world use.\n\nStrong rated speed for the budget price tier. On price, it comes in below SANDISK 1TB Portable SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No official IP rating.",
     "specs": [
       "1TB capacity",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "10,968 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-T4nAAufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY",
     "description": "On the other side, May still use a DRAM-less controller, check current reviews.",
     "specs": [
       "1TB capacity",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "436 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31a33qlUGuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLV9GG54?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLV9GG54",
     "description": "KingSpec's Z5 offers the lowest price in this comparison at 512GB, rated up to 2100MB/s, an aggressive speed claim worth verifying carefully in current buyer reviews given the ultra-budget price point.\n\nOn the other side, 512GB is a smaller capacity than the other picks here.",
     "specs": [
       "512GB capacity",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "862 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21tLuKTwQpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F37WWYY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F37WWYY4",
     "description": "On the other side, Verify formatted capacity on arrival as a standard precaution.",
     "specs": [
       "1TB capacity",

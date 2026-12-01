@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tRSTCx7ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9KZXWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9KZXWR",
     "description": "2\" Desk Ring Light with Stand is the top pick in this comparison. 42in, this desk lighting makes your workspace or webcam setup optimal coverage. 180° Adjustable light head -ring light for laptop with lighting head can 180° adjust angle, like top-down easy to use for video recording, live streaming, reading, baking etc.\n\nSide by side with UBeesize 12\" LED Ring Light with 62\" Tripod Stand, the real difference worth noting is packing list -1*ring light for desk with metal c-clamp, 1*adapter.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Soft & uniform desk lamps for office -weilisi full-screen",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fDvi1ZJEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L5VKNWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L5VKNWR",
     "description": "UBeesize 12\" LED Ring Light with 62\" Tripod Stand is a strong alternative worth comparing directly against the top pick. Equipped with 240 high-efficiency leds, this 10w ring light delivers bright, stable and evenly diffused illumination. Adjust power, color temperature and brightness directly from the responsive touch-control panel.\n\n2\" Desk Ring Light with Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "240 high-efficiency leds",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41otloNJCyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCSHSSFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCSHSSFF",
     "description": "NEEWER Basic 5\" Ring Light for Video Conference Lighting is a strong alternative worth comparing directly against the top pick. These products offer basic functions and designs that meet the essential needs of most customers, while avoiding the high costs associated with over-design and the use of premium materials. 5m, 3000k-6000k color temperature, cri>97.\n\n2\" Desk Ring Light with Stand.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Neewer basics series",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kFDjToliL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08B3X7NXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08B3X7NXC",
     "description": "SENSYNE Ring Light with Stand is a strong alternative worth comparing directly against the top pick. 3 Color modes (warm, natural, cool) with 10 brightness levels let you easily create soft, even lighting for tiktok, zoom calls, makeup, and video recording. 7\" to 50\", well suited to desk use, standing filming, or full-body shots.\n\n2\" Desk Ring Light with Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "well suited lighting for video, makeup & streaming",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21ZCgx+xmkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097QZGRCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097QZGRCQ",
     "description": "Logitech for Creators Litra Glow Premium LED Streaming Light is the premium option here, positioned above the rest on price. Logitech’s truesoft technology delivers balanced, full-spectrum LED light with cinematic color accuracy and optimal lighting for video conferencing or zoom meetings. Litra glow's frameless diffuser radiates wide, soft light that flatters the subject and eliminates harsh shadows in any setting, providing flawless webcam lighting.\n\n2\" Desk Ring Light with Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Natural skin tones, radiant look",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hLOYHG5nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JPCSDMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JPCSDMP",
     "description": "Weilisi 10\" Ring Light with Stand 72'' Tall & Phone Holder, 38 Color Modes is a strong alternative worth comparing directly against the top pick. New RGB dynamic modes and 3 normal colors: selfie ring light has warm light, white light, daylight, red, yellow, green, sky blue, blue, purple, RGB light provide 39 dynamic, breathing and illusory color mode. Our light ring features exclusive stepless speed regulation and dimming.\n\n2\" Desk Ring Light with Stand lands in a similar spot overall, but the deciding factor between the two is this tripod for the ring light reaches a maximum height of 62\" and an overall height of up to 72\".\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "New RGB dynamic modes and 3 normal colors",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41r5nA1roKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095741MZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095741MZS",
     "description": "Desk Ring Light with Stand for Computer is a strong alternative worth comparing directly against the top pick. 5\" lamp head with 120 pieces LED, and its impressively curved design sets it apart from other flat lamp shades. This halo light with stand features a dimmable function with 3 color temperatures and 10 brightness levels (3000k-6500k), allowing you to customize the lighting to your specific needs.\n\n2\" Desk Ring Light with Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Brighter and softer",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tPr8wi2oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLNFNCQ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLNFNCQ5",
     "description": "GARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp is the most affordable pick here that still clears the capability floor for this category. 2-inch extended LED desk lamp that lights your entire setup. No need to occupy your socket, this small lamp for desk with a long 50-inch USB power cord can be easily powered up from your computer, desktop, laptop, power bank, wall adapter, and more.\n\n2\" Desk Ring Light with Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Extra-wide illumination for full desk coverage",

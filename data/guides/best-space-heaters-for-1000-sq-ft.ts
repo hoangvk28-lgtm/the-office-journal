@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415AU8OWLEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCJGKY4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCJGKY4M",
     "description": "DREO 25 Inch Electric Space Heater for Indoor Use is our overall pick in this lineup. This room heater for indoor is fully packed to safely warm up your winter. Bring warm air to every corner of your room.\n\nAgainst DREO Whole Room Heater, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Dreo's upgraded 25\" space heaters for indoor use brings 11.5",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cRp9VdQjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN4B5KB7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN4B5KB7",
     "description": "DREO Whole Room Heater is a strong alternative worth comparing directly against the top pick. 3D whole-room heating: this heater for bedroom delivers 12ft/s airflow with 60° vertical and 90° horizontal oscillation, ensuring fast, even warmth that keeps every corner cozy. Powered by 1500w ptc, this portable ceramic heater delivers 2s instant warmth with a 92% boost and 120cfm airflow for quick, even heating throughout any room.\n\nSet next to DREO 25 Inch Electric Space Heater for Indoor Use, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "3D whole-room heating",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cCmQQGlZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9PXNHL6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9PXNHL6",
     "description": "DREO Space Heater Large Room is a strong alternative worth comparing directly against the top pick. Stay warm this winter with peace of mind. This electric space heater offers 9 comfort levels to suit your needs.\n\n25 DB extreme quietness: enjoy a warm, comfortable environment without disturbance, a detail worth checking closely before choosing between this and DREO 25 Inch Electric Space Heater for Indoor Use.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Experience instant and efficient warmth with Dreo's 30\" ceramic heater featuring a 308mm large ptc element",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C5bsIuOGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHJCPB8D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHJCPB8D",
     "description": "PELONIS 30” Ceramic Tower Space Heater with Adjustable Thermostat for Large Room is a strong alternative worth comparing directly against the top pick. Using reliable and effective ceramic heating technology, this powerful 1500w heater quickly heats up to 70°f in 3s, providing a consistent and comfortable temperature. Our 30” tower heater can cover up to 280 ft2, paired with a 75° wide oscillation helps the heat cover every corner of the room, well suited choice for large bedrooms and large living rooms.\n\nAgainst DREO 25 Inch Electric Space Heater for Indoor Use, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Rapid heating & constant temperature",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5nIlULzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095PP1GZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095PP1GZR",
     "description": "DREO Space Heaters for Indoor Use with Thermostat is the most affordable pick here that still clears the capability floor for this category. 34Db - almost as quiet as a library. Experience enhanced comfort in large rooms with the exclusive trackball system, engineered for smooth and whisper-quiet oscillation.\n\nSide by side with DREO 25 Inch Electric Space Heater for Indoor Use, the real difference worth noting is save on energy bills and live more sustainably.\n\nChoose this if you want a capable pick without paying for headroom you won't use. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Etl-certified safety",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317ote3xznL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDCCHR17?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDCCHR17",
     "description": "DREO Whole Room Heater for Indoor Use is a strong alternative worth comparing directly against the top pick. Fast warmth in just 2 seconds: powered by a 1500w ptc ceramic heating system, this whole room heater delivers warm air in as little as 2 seconds. Equipped with safety features for maximum protection, including overheat, flame-retardant materials, and tip-over auto shutoff, this Dreo space heater provides safe and reliable everyday heat.\n\nAgainst DREO 25 Inch Electric Space Heater for Indoor Use, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "360° Whole-room warmth: distributes warm air quickly throughout",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419b4scl4nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM4LNM5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM4LNM5L",
     "description": "Vornado VMHI500 (2026) Metal Space Heater is the priciest pick in this lineup. Transform your space with the vmhi500's innovative vortex heat circulation. Prioritize safety with the vmhi500’s advanced features.\n\nOur standards are high, and so are your expectations, a detail worth checking closely before choosing between this and DREO 25 Inch Electric Space Heater for Indoor Use.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Transform your space with the vmhi500's innovative vortex heat circulation",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lUWdFO0yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNPBF5YJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNPBF5YJ",
     "description": "Vornado MVH Space Heater (2026) is a strong alternative worth comparing directly against the top pick. The Vornado heater uses vortex heat circulation to gently and evenly warm all the air in small to medium-sized rooms, working like a mini forced-air furnace. Built for safe operation, this portable heater includes a cool-touch exterior, tip-over protection, and an automatic shut-off system.\n\nChoose from 3 heat modes (low, medium, high) to customize warmth and energy use, a detail worth checking closely before choosing between this and DREO 25 Inch Electric Space Heater for Indoor Use.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Vornado heater uses vortex heat circulation to gently",

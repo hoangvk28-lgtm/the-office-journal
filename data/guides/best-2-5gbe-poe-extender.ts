@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hXdsxuwvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWD6BB4X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWD6BB4X",
     "description": "5Gbps adaptive speed alongside 90W PoE++ input split into 30W PoE+ output per port. Its 3-level cascade support reaches up to 1312ft total distance while maintaining VLAN isolation across all three output ports.\n\nCompared to the DIN-rail and Ztyuav picks below, this one's IP55 outdoor rating makes it the only weatherproof pick in this comparison, suited for outdoor WiFi bridges and security surveillance deployments that need multi-gig speed.\n\n5Gbps speed and VLAN isolation.",
     "specs": [
       "IP55 waterproof, 2.5Gbps adaptive speed",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lp-l8pZpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSLZ2FPD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSLZ2FPD",
     "description": "2-inch by 2-inch by 1-inch design supporting both wall mounting and DIN-rail installation, giving genuine flexibility for indoor control cabinet deployments that the outdoor-focused YuanLey pick above doesn't specifically target.\n\nCompared to the Ztyuav picks below, this one's specifically stated compatibility with warehouses, farms, and factories alongside its DIN-rail mounting option targets industrial indoor deployments needing multi-gig speed.\n\nBest for buyers who want DIN-rail mounting flexibility for an indoor industrial or control cabinet installation.",
     "specs": [
       "DIN-rail and wall mount, compact 3.2\"x2\"x1\"",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21oJNtJqzRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2Z2FDV4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2Z2FDV4",
     "description": "This extender's listing specifically states a One Key VLAN mode controlled by a dipswitch, letting output ports isolate from each other only when enabled, plus an extended mode reaching 250m at a reduced 10Mbps when that flexibility is needed. Its IP55 waterproof and dustproof ABS polymer casing suits both indoor and outdoor use at a lower price than the YuanLey outdoor pick.\n\nCompared to the YuanLey outdoor pick above, this one's optional VLAN toggle and lower price deliver similar core IP55 outdoor capability without the YuanLey's always-on VLAN isolation, a real cost saving if you don't need that feature active by default.\n\nBest for buyers who want optional VLAN control and IP55 outdoor capability at a lower price.",
     "specs": [
       "IP55 waterproof, optional VLAN via dipswitch",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315j89pf3YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2LWZR2Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2LWZR2Z",
     "description": "5Gbps adaptive speed as the pricier picks. Its One Key VLAN mode isolates output ports 2 through 4 from each other when enabled via dipswitch.\n\n5GbE deployment with mounting flexibility.",
     "specs": [
       "Desktop, DIN-rail, or wall mount flexibility",

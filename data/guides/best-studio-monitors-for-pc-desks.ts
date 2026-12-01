@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NB1pNiD8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075Q5T7Q1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075Q5T7Q1",
     "description": "YAMAHA HS5 Powered Studio Monitor is the top pick in this comparison. 2 way bass reflex bi amplified near field studio monitor with 5 inch cone woofer and 1 inch dome tweeter. Has monitors emphasize sonic purity without any coloring or alternation of the original sound.\n\nHeld up against (2) JBL 305P MkII 5\" 2-Way Active Powered Studio Reference Monitors Speakers, both cover the basics equally well, what actually separates them is 54 hertz to 30 kilohertz frequency response; 45w LF plus 25w HF bi amp system for high-performance 70 watts power amplification.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "2 way bass reflex bi amplified",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NDVJev8DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088VSBV65?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088VSBV65",
     "description": "(2) JBL 305P MkII 5\" 2-Way Active Powered Studio Reference Monitors Speakers is a strong alternative worth comparing directly against the top pick. Mkii’s patented image control waveguide delivers precise, immersive sound with a wide sweet spot, ideal for music production and podcasting. Dual 41-watt class-d amplifiers in the 305p mkii ensure dynamic range and deep bass via a 5-inch woofer and slip stream port, well suited to cinematic sound design.\n\nYAMAHA HS5 Powered Studio Monitor covers similar ground, though mkii’s boundary eq and HF trim adjust low and high frequencies to suit any room, ensuring accurate mixes for vloggers and producers is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Crystal-clear imaging",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UYu4Y6kmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZLF2S8G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZLF2S8G",
     "description": "M-AUDIO BX5BT 5\" Desktop Studio Monitors Pair is a strong alternative worth comparing directly against the top pick. DSP-tuned precision for any room, built-in DSP crossover ensures accurate, balanced sound in any environment. Sculpt your sound via app control, fine-tune your bx5bts with the m-audio studio control app.\n\n0 wireless streaming, stream music, mixes, and playback from any bluetooth-enabled device with ultra-low latency and a 100 ft range, optimal for cable-free creativity and casual listening.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Pro-grade sound in a compact design, experience",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bmRs41b3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9LGH6HL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9LGH6HL",
     "description": "PreSonus Eris 5BT Bluetooth Studio Monitors is a strong alternative worth comparing directly against the top pick. The natural high-frequency response of the 1-inch ultra low-mass, silk-dome transducers (tweeters) provide superior stereo imaging from nearly any listening angle.\n\n¼-inch TRS balanced inputs on the back panel for professional audio devices, unbalanced RCA inputs for consumer electronics, plus a convenient front-panel ⅛-inch TRS stereo aux input for your phone, a detail worth checking closely before choosing between this and YAMAHA HS5 Powered Studio Monitor.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Honest",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dRDErLySL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00KDWMCB0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00KDWMCB0",
     "description": "YAMAHA HS5 W 5-Inch Powered Studio Monitor (White is the priciest pick in this lineup. 2 x yamaha hs5 w 5-inch powered studio monitor (white). Hs series nearfield reference monitors are the embodiment of this philosophy, delivering a concise sound image, high resolution, and flat response.\n\nHeld up against YAMAHA HS5 Powered Studio Monitor, both cover the basics equally well, what actually separates them is when selecting studio reference monitors for mixing and music production, one consideration takes precedence above all others - accuracy.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "2 x yamaha hs5 w 5-inch powered",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410xKHGPVxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077N2GQXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077N2GQXC",
     "description": "JBL Professional 305PMkII 5-Inch 2-Way Powered is a strong alternative worth comparing directly against the top pick. Updated HF and LF transducers: new design improvements result in optimized damping for superior transient response and impressive deep bass with lower harmonic distortion.\n\nSide by side with YAMAHA HS5 Powered Studio Monitor, the real difference worth noting is restores neutral low frequency response when speakers are placed on the work surface and adjacent to walls.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Mkii series features next-generation jbl transducers, new",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VY5YwUNZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B241XZKD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B241XZKD",
     "description": "Pioneer DJ DM-50D-BT 5-inch Active Monitor Speakers is a strong alternative worth comparing directly against the top pick. 5-inch active monitors with bluetooth for accurate dj monitoring and wireless listening. The larger driver brings extra bass weight for desktops and small rooms.\n\nSide by side with YAMAHA HS5 Powered Studio Monitor, the real difference worth noting is DSP tuning delivers clear, balanced audio for mixing and producing.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Monitor and stream",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vhv+isigL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQQYNPPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQQYNPPV",
     "description": "Gemini 5\" Bluetooth Studio Monitors is the most affordable pick here that still clears the capability floor for this category. One power plug for the pair: the active speaker powers the passive speaker via included wire, so the entire stereo setup runs off a single outlet. Tune your sound to your room: built-in high and low acoustic tuning knobs let you dial in the eq for your specific space, with a front-panel headphone output for private monitoring sessions.\n\nSet next to YAMAHA HS5 Powered Studio Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Powerful sound built for your space",

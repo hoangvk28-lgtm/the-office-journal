@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "34,180 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41lDR7qjYlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS",
     "description": "The GTPLAYER is the most established option in this guide: it has far more buyer reviews than any other chair here, which gives you more real-world feedback to check before relying on its 400 lb rating.\n\nIt is a gaming-style high-back chair with pocket-spring lumbar support, a contoured seat cushion and a folding footrest for reclined breaks. The base is described as heavy-duty.\n\nThe gaming styling won't suit every home office, and the listing doesn't give seat dimensions or the gas cylinder class.",
     "specs": [
       "Weight capacity: 400 lb (stated)",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "14,478 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41TqMt5cRYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y8BXBX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y8BXBX8",
     "description": "The GABRYLLY is aimed at the \"tall\" half of big and tall: its listing targets taller users, and it adds an adjustable headrest, which a taller back is more likely to reach.\n\nIt uses a breathable mesh back, a wide cushioned seat, flip-up armrests and a 90- to 120-degree tilt lock.\n\nThis listing doesn't itemize the seat height range or weight capacity, so confirm both with the manufacturer before relying on it for tall-user fit. It is also the most expensive chair here.",
     "specs": [
       "Back: high-back mesh",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "10,760 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rkQ70Jb6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09B3FJHHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09B3FJHHT",
     "description": "The LEMBERI matches the GTPLAYER's stated 400 lb capacity for about half the price, and its listing specifically calls out a thickened steel frame and a reinforced footrest.\n\nIt adds linkage armrests and PU leather upholstery. For heavier users on a budget, it is the least expensive way into a 400 lb rating in this guide.\n\nPU leather holds more heat than mesh, and the listing doesn't detail the seat height range, which matters if you are also tall.",
     "specs": [
       "Weight capacity: 400 lb (stated)",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "165 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tetnrTgxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF9TKQTW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF9TKQTW",
     "description": "This chair has the highest stated capacity in the guide, 500 lb, along with an extra-wide seat, a heavy-duty base and upgraded casters.\n\nThe wider seat is the practical difference from most 400 lb chairs, and adjustable lumbar is included. If you need more than a 400 lb rating, this and the Indulgear are the two options here.\n\nIt has far fewer buyer reviews than the GTPLAYER, and the listing doesn't specify the warranty length or cylinder class, so check both before buying.",
     "specs": [
       "Weight capacity: 500 lb (stated)",
@@ -164,7 +164,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "546 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41k6biuoUcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG547?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG547",
     "description": "The Fizzin pairs a 400 lb stated capacity with a mesh back, which is generally cooler than the PU leather used on the gaming-style chairs here.\n\nIt also has adjustable lumbar support and a thickened cushion at a mid-range price, which makes it the more office-like option among the 400 lb chairs.\n\nIt has fewer buyer reviews than the GTPLAYER, no footrest, and no listed cylinder class.",
     "specs": [
       "Weight capacity: 400 lb (stated)",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "6,155 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51lpZXXyViL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG6V2XGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG6V2XGS",
     "description": "The TRALT 330 is the choice if you don't need a 400 lb rating but want more than a standard chair offers: its stated capacity is 330 lb, with a mesh back and a straightforward rolling base.\n\nIt has a large base of buyer reviews, and it is simpler and less expensive than most chairs here.\n\nIts capacity is the lowest among the rated chairs in this guide, so if your weight is anywhere near 330 lb, one of the 400 or 500 lb chairs leaves more margin.",
     "specs": [
       "Weight capacity: 330 lb (stated)",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "4,362 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/412WYSRjpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQD3K8PJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQD3K8PJ",
     "description": "This TRALT model is included as an alternative rather than a big-and-tall chair: it leads with adjustable lumbar support, and its listing doesn't state a big-and-tall weight capacity.\n\nThat makes it relevant mainly for taller users whose priority is lumbar adjustment rather than capacity. It has a mesh back and a large base of buyer feedback.\n\nIf weight capacity matters, one of the explicitly rated chairs here is the better choice.",
     "specs": [
       "Lumbar: adjustable",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "555 Amazon ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kNDnGgiRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDCQMGSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDCQMGSH",
     "description": "The Indulgear matches the highest stated capacity here, 500 lb, in a high-back executive style rather than the extra-wide design of the other 500 lb chair.\n\nIt has adjustable lumbar, a pocket-spring cushion and quiet rubber wheels, which suit hard floors and shared spaces.\n\nIt has fewer buyer reviews than the most established chairs here, and the listing doesn't state seat width or cylinder class.",
     "specs": [
       "Weight capacity: 500 lb (stated)",

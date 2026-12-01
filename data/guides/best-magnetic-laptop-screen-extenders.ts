@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,827 Amazon ratings",
     "reviews": "4,827 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "On price, it's actually priced above Portable Monitor Laptop Screen Extender, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Mid-range price relative to budget picks.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 700+ Amazon ratings",
     "reviews": "700+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51v0lF1WQ5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5",
     "description": "A compact magnetic-mount design, its lighter panel weight is easier for the magnets to hold securely.\n\nOn the other side, Triple-panel setup adds weight the magnets must support.",
     "specs": [
       "Compact magnetic mount",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,288 Amazon ratings",
     "reviews": "1,288 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414VyKmpPFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWQZ1HT4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWQZ1HT4",
     "description": "A two-mode design giving you the option of an independent stand rather than depending solely on the magnetic mount for support.\n\nOn the other side, Single-screen only, no multi-panel option.",
     "specs": [
       "Two-mode: magnetic or independent stand",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,463 Amazon ratings",
     "reviews": "3,463 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/516aprtQQ4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2",
     "description": "The real tradeoff against that pick: Larger 16-inch panel means more weight for the magnets to help support.\n\nOn the other side, Verify magnet strength reviews specifically for this larger panel size.",
     "specs": [
       "16-inch 1200P panel",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 900+ Amazon ratings",
     "reviews": "900+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41IP6az7TyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5",
     "description": "Its ultra-thin, light build reduces the load the magnetic mount has to support, appropriate for buyers wanting a triple-screen setup without overloading typical magnet strength.\n\nOn the other side, Verify magnet strength reviews specifically for the triple-panel configuration.",
     "specs": [
       "15.6-inch, ultra-thin and light build",

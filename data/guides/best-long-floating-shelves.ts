@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mq1zpzkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ",
     "description": "5in is the top pick in this comparison. Modern & minimalist style - featuring clean lines and a rustic brown finish, these wall-mounted shelves bring warm farmhouse charm and modern style to any space. 1\"t, these long floating shelves provide ample wide display space for organizing or showcasing items without crowding your wall.\n\nSide by side with Sorbus Floating Shelves for Wall Storage (48 Inch, 2 Pack, Black), the real difference worth noting is material and color notice - not solid wood.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Modern & minimalist style - featuring clean lines and a rustic brown finish",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31P2ZtLCO-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVB2CDFR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVB2CDFR",
     "description": "Sorbus Floating Shelves for Wall Storage (48 Inch, 2 Pack, Black) is a strong alternative worth comparing directly against the top pick. Display charming showpieces, trophies, photo frames, decorative items, and other prized possessions while offering functional storage with the wooden floating shelves by sorbus. Free up space in your home & kitchen: reduce clutter and highlight decor.\n\n5in lands in a similar spot overall, but the deciding factor between the two is floating shelves can also be used to hold beauty or hair products in the bathroom or bedroom.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Floating shelves for wall",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VXlhGRbPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVLMMRWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVLMMRWQ",
     "description": "2\") is a strong alternative worth comparing directly against the top pick.\n\n5in covers similar ground, though bring farmhouse charm to unused wall areas above desks, fireplaces, or vanities is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Medium density fiberboard (mdf)",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41skIKRzK5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY7JVJKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY7JVJKL",
     "description": "Forbena 36 Inch Floating Shelves for Wall Long Set of 3 is a strong alternative worth comparing directly against the top pick. The classic design of long floating shelves for wall fixed with hidden durable dual-pipe iron bracket stable and bearing weight capacity up to 25 lbs. Buy one set of floating shelves for wall will get 3 wall mounted shelves, provide more choices for your layout ideas, in a ladder shape, or a line, or a symmetric way.\n\n5in, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "well suited solution for your walls",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413RLu5+CPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQHV84H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQHV84H6",
     "description": "7in is a low-cost pick that doesn't skip the essentials. The hidden bracket design gives a clean, floating look that works beautifully as home decor wall shelves in modern, farmhouse, rustic, or industrial decor styles. Built with enhanced steel brackets, these floating shelves provide rock-solid support for everyday items.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Modern & versatile style",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OwXWli7qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP2FCS3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP2FCS3T",
     "description": "2Inch) is a strong alternative worth comparing directly against the top pick. Elegantly designed rustic brown woodgrain wall-mounted shelf: this wall-mounted shelf combines modern design and robust construction, seamlessly blending into any space. 8 cm), this sturdy floating shelf provides ample space for displaying decorative items or organizing lighter essentials.\n\n5in is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Elegantly designed rustic brown woodgrain wall-mounted shelf: this wall-mounted shelf combines modern design and robust construction",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JoDkFzK4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK199QQB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK199QQB",
     "description": "RICHFOCUS 72Inch Floating Shelves for Wall 2 Pack Shelves is the top-tier pick in this comparison. These shelves for room wall are made of premium engineered wood board with PVC wood grain finish.\n\n5in is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Rustic & modern floating shelves",

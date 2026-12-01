@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+HEWujNxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3T3F8VV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3T3F8VV",
     "description": "TAPEBEAR Packing Tape with Dispenser is our overall pick in this lineup. This moving tape comes with a dispenser that can neatly cut tape to the desired length without tangling or sticking to itself, making it a breeze to get your packing acctivities done quickly and efficiently. Our box tapes are made from strong bopp acrylic adhesive, strong and durable.\n\nSet next to Amazon Basics Packaging Tape Dispenser Gun, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Tape with dispensere gun",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RqPKV+jGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PK99NR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PK99NR8",
     "description": "Amazon Basics Packaging Tape Dispenser Gun is a strong alternative worth comparing directly against the top pick. Professional-quality hand-held packing tape dispenser with ergonomic handle. 88-inch tape with 3-inch inner paper core.\n\nSide by side with TAPEBEAR Packing Tape with Dispenser, the real difference worth noting is adjustable brake knob controls tape tension and delivery for efficient sealing and low-waste.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Professional-quality hand-held packing tape dispenser with ergonomic handle",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ozlL5DakL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGZNL6PC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGZNL6PC",
     "description": "6 YDs Heavy Duty Packing Tape with Dispenser is a strong alternative worth comparing directly against the top pick. Made of thick and strong bopp material, the clear tape roll with high-tensile strength unwinds easily and smoothly without silvering or splitting. Cristal clear packing tape gives your package a neat and professional look and allows you to read the barcodes or other information on the boxes.\n\nTAPEBEAR Packing Tape with Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Strong & durable bond for securely sealed",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cTZIbfBWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NEVYVOI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NEVYVOI",
     "description": "Duck HD Clear Packing Tape Dispenser Heavy Duty Packaging Tape Gun for Packing is a strong alternative worth comparing directly against the top pick. Clear packaging tape is made with an adhesive bond that strengthens over time for a long-lasting hold; great for all your storage, packing and shipping needs. Clear offers wide temperature performance and will stick well in hot or cold temperatures; ideal for any application like shipping, parcel mailing, moving, storing and organizing.\n\nHeld up against TAPEBEAR Packing Tape with Dispenser, both cover the basics equally well, what actually separates them is this tape not only holds great but looks great too.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Heavy duty packing tape with strong adhesion",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41degSdmY9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z2426RR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z2426RR",
     "description": "Zuvo Heavy Duty Tape Gun and Dispenser with 6 Clear Packaging Tapes. Clear is the top-tier pick in this comparison. Zuvo tape gun and dispenserwith 6 clear packaging tapes role are sold as a set. Made with a robust material, our parcel tape is tear-resistant and withstands various temperatures.\n\nHeld up against TAPEBEAR Packing Tape with Dispenser, both cover the basics equally well, what actually separates them is the tape gun is so much easy to use for paking the items.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Full packaging set",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310X+mSSqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XD6GWGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XD6GWGZ",
     "description": "Pen- Heavy Duty Packing Tape Dispenser Gun is a low-cost pick that doesn't skip the essentials. Tape gun fits 2-inch wide tape for heavy duty packaging and shipping, industrial, or commercial use, or using for light jobs at the office, or home. Easy and safe loading packing tape dispenser, and smooth unrolling design.\n\nHeld up against TAPEBEAR Packing Tape with Dispenser, both cover the basics equally well, what actually separates them is light weight tape gun with comfortable handle to prevent hand and arm fatigue.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Tape gun fits 2-inch wide tape for heavy duty packaging and shipping",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YpYvY4LwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ",
     "description": "Homeify Under Desk Drawer Organizer Clamp-On is the strongest all-around choice here. Installs in minutes with no drilling required. Clear the clutter from your home and office desk with the modern hidden under desk drawer organizer.\n\nHeld up against Under Desk Drawer, both cover the basics equally well, what actually separates them is the 2 pull out drawers were designed to fit all your office supplies in one tidy spot.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Installs in minutes with no drilling required",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-sA8SWqLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZHH2M44?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZHH2M44",
     "description": "Under Desk Drawer is a strong alternative worth comparing directly against the top pick. Euyona's compact desk drawer is ideal for small desks with limited space. Put small objects under the desktop, increase the storage space under the desktop in a few seconds, and make your desktop cleaner!\n\nThis storage box under the table is no need to punch holes or transform the desktop, a detail worth checking closely before choosing between this and Homeify Under Desk Drawer Organizer Clamp-On.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Store or rotate",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419lS1xob3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBW85DDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBW85DDN",
     "description": "VIVO 22 inch Clamp-on Sliding Pull-out Under Table Drawer for Office Desk is a strong alternative worth comparing directly against the top pick. Declutter your desk with this clamp-on storage solution. 08” thick) with sturdy c-clamps that hold everything in place.\n\nSet next to Homeify Under Desk Drawer Organizer Clamp-On, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Low profile under desk storage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W8MBwNLgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKZJ43CR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKZJ43CR",
     "description": "Under Desk Drawer Organizer Clamp-On is the most affordable pick here that still clears the capability floor for this category. Installs in minutes simply clamp it to your table. This sturdy drawer will last for years and not break like its plastic counterparts.\n\nAgainst Homeify Under Desk Drawer Organizer Clamp-On, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Installs in minutes simply clamp it to your table",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GLvZyDDUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKN1K959?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKN1K959",
     "description": "ROLIZOE Sliding Under Desk Drawer Organizer No Drilling 2 Drawers Slide is a strong alternative worth comparing directly against the top pick. 2 Slide out drawers: this compact under desk drawer organizer features 2 sliding drawers for convenient layered storage and easy access to office supplies. This sliding under desk organizer works well with its protection for sliding.\n\nSet next to Homeify Under Desk Drawer Organizer Clamp-On, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "2 Slide out drawers",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414fO96-lrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCS3TD9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCS3TD9B",
     "description": "EHO Under Desk Slide-Out Storage Drawer is a strong alternative worth comparing directly against the top pick. 2\" compact drawer adds storage to tight spaces, well suited to narrow desks, dorms, and apartments. Durable slide track allows the tray to glide out smoothly for easy access to pens, notebooks, or devices.\n\nSide by side with Homeify Under Desk Drawer Organizer Clamp-On, the real difference worth noting is two mounting levels for ergonomic comfort.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Compact size for small desks",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xKg63Z9tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLWRNCS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLWRNCS5",
     "description": "VIVO Black Corner Clamp-on Drawer and Shelf System is the top-tier pick in this comparison. Spacious 3-level storage (open shelf, shallow drawer, deep drawer) sits below the desk in a convenient corner location to reduce clutter.\n\nHomeify Under Desk Drawer Organizer Clamp-On lands in a similar spot overall, but the deciding factor between the two is no need to drill into your desk or the wall!.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Corner wooden storage drawers",

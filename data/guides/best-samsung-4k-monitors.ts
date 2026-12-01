@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416BkWLVP7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5WLDGLN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5WLDGLN",
     "description": "Samsung 32”M7 (M70F) Series 4K UHD Smart Monitor is the top pick in this comparison. 2 ai picture optimizer adapts the visuals to help you work on documents with comfort, get fully immersed in games with deep and rich blacks.\n\nSamsung 40” Odyssey G7 (G75F) Series WUHD Curved Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Instant access to your favorite streaming content",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412EHbbO6RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJYNVR3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJYNVR3R",
     "description": "Samsung 40” Odyssey G7 (G75F) Series WUHD Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 40” odyssey g7 g75 wuhd 180hz curved gaming monitor provides breathtaking realism for epic gameplay. 40” 1000R curved display with a 21:9 screen and brilliant ultrawide 4K resolution wraps around the field of vision for next-level gaming.\n\nSamsung 32”M7 (M70F) Series 4K UHD Smart Monitor covers similar ground, though 180Hz refresh rate and near-instant 1ms response time (gtg) minimizes lag for ultra-smooth gameplay is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 40” odyssey g7 g75 wuhd 180hz curved gaming monitor provides breathtaking realism for epic gameplay",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EgYs9jTyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJYNKQ5T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJYNKQ5T",
     "description": "Samsung 37” Odyssey G7 (G75F) Series 4K UHD Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 37” 4K uhd odyssey g7 curved gaming monitor provides spectacular realism. 37” 1000R curved display with 4K uhd resolution wraps around the field of vision for next-level gaming.\n\nSamsung 32”M7 (M70F) Series 4K UHD Smart Monitor lands in a similar spot overall, but the deciding factor between the two is 165Hz refresh rate and near-instant 1ms response time (gtg) minimizes lag for ultra-smooth gameplay.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 37” 4K uhd odyssey g7 curved gaming monitor provides spectacular realism",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YRK4ZarCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY2YQ439?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY2YQ439",
     "description": "Samsung 32” Odyssey QD-OLED G8 (G81SF) is the priciest pick in this lineup. Small details make a big difference. 1 glare free technology makes your screen 54% less glossy than conventional anti-reflection film, keeping it clear of reflections from external light sources.\n\nSamsung 32”M7 (M70F) Series 4K UHD Smart Monitor lands in a similar spot overall, but the deciding factor between the two is g-sync compatibility syncs the gpu and panel to reduce choppiness, screen lag and image tearing.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience a brighter, more detailed world",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cFFs3E+SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPYWMSMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPYWMSMX",
     "description": "Samsung 27” Odyssey G7 (G70F) Series Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 27\" odyssey g7 4K / fhd gaming monitor delivers stunning visuals and lightning-fast action. Dual mode enables effortless toggling between resolutions and refresh rates with a choice of 180hz in 4K uhd or 360hz in full HD.\n\nThe gap between this and Samsung 32”M7 (M70F) Series 4K UHD Smart Monitor isn't in the essentials, it shows up in near-instant 1ms response time (gtg) minimizes lag, ensuring that moves are captured in real-time.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 27\" odyssey g7 4K / fhd gaming monitor delivers stunning visuals and lightning-fast action",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nSamsung 32”M7 (M70F) Series 4K UHD Smart Monitor lands in a similar spot overall, but the deciding factor between the two is immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",

@@ -118,7 +118,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qWnFxWYaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CK9X9Z8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CK9X9Z8",
     "description": "A 1Gbps USB-C to Ethernet adapter with a sleek aluminum exterior and braided nylon cable, at just over half an inch thick and roughly the weight of an AA battery.\n\nBacked by Anker's 18-month warranty and customer service. 0 devices, a straightforward pick when you want a name-brand adapter without extra features.",
     "specs": [
       "1Gbps, USB-C 3.0",
@@ -146,7 +146,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ve-yPCNZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08C9HZ5YT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08C9HZ5YT",
     "description": "Combines a PD charging input, HDMI (up to 4K@30Hz), Ethernet port, a USB-C data port, and 2 USB-A ports in one hub, letting a 65W wall charger pass through power to the connected laptop.\n\nA genuine multiport solution rather than a single-purpose dongle, useful when you need display output and extra USB ports alongside wired networking from one device.",
     "specs": [
       "6-in-1: PD, HDMI 4K@30Hz, Ethernet, USB-C, 2x USB-A",
@@ -174,7 +174,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fGFEsawXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087QZVQJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087QZVQJX",
     "description": "48in USB-C cable, USB-C and 2 USB-A data ports at up to 10Gbps, Ethernet, and an SD/microSD card reader.\n\nAnker specifies the hub itself requires 15W to operate and recommends a 100W PD charger and cable for adequate power. Explicitly not compatible with Linux, a real limitation to check before buying.",
     "specs": [
       "8-in-1: 4K@60Hz HDMI, Ethernet, 10Gbps USB, PD, SD/microSD",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YvSy1QeUS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G1YLR3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G1YLR3C",
     "description": "Brother Genuine P-touch PTH111 P-Touch Pro Label Maker is our overall pick in this lineup. A total workspace labeling solution. Cable wrap, cable flag, faceplate and serialize one-touch keys simplify electrical cable labeling needs.\n\nLines and preview your labels before printing, a detail worth checking closely before choosing between this and VolenGo E1000 Heat Shrink Label Maker.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Total workspace labeling solution",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51iXluS0ePL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1YRYTF1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1YRYTF1",
     "description": "VolenGo E1000 Heat Shrink Label Maker is a strong alternative worth comparing directly against the top pick. 12Mm heat shrink tube tapes for high-end cable identification. 47 flexible-id labels are ideal for creating and formatting wire/cable wraps and flags.\n\nAgainst Brother Genuine P-touch PTH111 P-Touch Pro Label Maker, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "2Pk heat-shrink tapes",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418T-SRI08L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75",
     "description": "SUPVAN E11 Keyboard & Bluetooth Label Maker Machine with 4 Tapes is a strong alternative worth comparing directly against the top pick. 3\"), ideal for on-the-go labeling. 2\" margin, just 1/5 the size of others; saves material while improving label efficiency.\n\nSet next to Brother Genuine P-touch PTH111 P-Touch Pro Label Maker, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print directly via the keyboard for quick frequent labeling",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cErq88c-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WZDDGCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WZDDGCZ",
     "description": "Brady M210 Portable Label Printer Kit (M210-KIT) is the premium option here, positioned above the rest on price. Printer creates multi-line labels for clear identification of wires, panels, circuit boards and other industrial items. Keypad contains letters a to z and numbers 0 to 9, plus a backlit lcd graphics display for easier labeling in low-lit areas.\n\nWeighing this against Brother Genuine P-touch PTH111 P-Touch Pro Label Maker, prints in 6 different text sizes ranging from 6 point to 40 point in a single color ends up being the detail that matters most for most buyers.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Printer creates multi-line labels for clear identification of wires",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51riMEpdwAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY3QBY2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY3QBY2T",
     "description": "Vixic Label Maker Waterproof-Labels is a strong alternative worth comparing directly against the top pick. E1000 cable label maker is capable of working with heat shrink tube label tapes (sold separately).\n\nAgainst Brother Genuine P-touch PTH111 P-Touch Pro Label Maker, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "No more cable chaos with vixic e1000 wire label maker",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZkXBNMTJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPLJ79WM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPLJ79WM",
     "description": "Brother PT-E110BP Industrial Label Printer Contractor Kit is a strong alternative worth comparing directly against the top pick. Includes 3 tapes (tzefx221, tze131, tzes211), carrying case & wrist strap.\n\nBrother Genuine P-touch PTH111 P-Touch Pro Label Maker covers similar ground, though increase efficiency with 3 quick application keys for cable wrap, cable flag and faceplate labels is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Added-value bundle kit",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CAgSp1NYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB",
     "description": "Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth is the top pick in this comparison. A roku account and internet connection are required for activation (creating an account is free). A simple and fast home screen: enjoy a simple projector interface with intuitive navigation, quick search, and personalized recommendations.\n\nSet it next to 1500 ANSI lumens built-in streaming app full HD smart projector and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: 1080p full HD resolution: enjoy your favorite movies and tv shows in stunning high-definition picture quality for enhanced clarity and detail.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Roku account and internet connection are required",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GOTZn+XKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT5VLVL8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT5VLVL8",
     "description": "1500 ANSI lumens built-in streaming app full HD smart projector is a strong alternative worth comparing directly against the top pick. Transform any space into a theater with this advanced 4kdecoding projector. Happrun mini projector features dolby-certified hi-fi stereo dual speakers.\n\nSet it next to Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: with 1500 ansi lumens and native 1080p projector with 4K decoding, images are brighter, clearer, and more vibrant than ever.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Built-in apps, stream freely, no extra setup",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zk6XtMYlS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093Q2V436?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093Q2V436",
     "description": "Native 1080P Projector with WiFi 6 and Two-Way Bluetooth is a strong alternative worth comparing directly against the top pick. It supports the ios and android systems. The 2026 upgraded dxyiitoo projector is native 1920x1080p resolution, compatible with 4K.\n\nAgainst Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: efficient heat dissipation system of the projector, which greatly reduces fan noise.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "2.4g/5g WiFi & airplay & screen mirroring",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SYM7woDiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7K8THG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7K8THG2",
     "description": "81\" Smart Mini Projector is a strong alternative worth comparing directly against the top pick. \" instantly access a global library with pre-installed youtube/prime video, offering 1000,000+ titles at your fingertips. 81inch pocket projector that looks like a premium hardcover book.\n\nAgainst Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: the smart projector 4K combines automatic fast focus and 6d all-around keystone correction technology, from power on to enjoyment, auto fcous projector only takes 5 seconds.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Compatibe with netflix, no extra devices needed",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416W69zu5KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7C5LW4Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7C5LW4Z",
     "description": "【Officially-Licensed APP & 3200 ANSI】4K Mini Outdoor Projector with WiFi and is a strong alternative worth comparing directly against the top pick. Skip the extra streaming devices and enjoy instant entertainment with this mini smart projector. Bring the cinema home with 3200 ansi brightness, hdr10 technology, and 98% ntsc wide color performance.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Skip the extra streaming devices and enjoy",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DzpeQc4FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B28G5Y4R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B28G5Y4R",
     "description": "HAPPRUN Native 1080P Outdoor Smart Projector-Standard is a strong alternative worth comparing directly against the top pick. Enjoy crystal-clear visuals with happrun h1's native 1920x1080 resolution, delivering sharper, brighter, and more vibrant images for an immersive viewing experience. Designed to fit your backpack and your lifestyle.\n\nAgainst Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: connect your bluetooth projector to bluetooth speakers for a richer, more powerful sound experience, or pair with headphones for private, immersive viewing without disturbing others.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Enjoy crystal-clear visuals with happrun h1's native",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NIYa+nupL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2ZBHGLQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2ZBHGLQ",
     "description": "4 is the most affordable pick here that still clears the capability floor for this price tier. The remote control of the wowlink w210 portable projector has the air remote function based on gyroscope technology. The wowlink w210 portable mini projector has built-in immersive base-type stereo speaker that provide detailed sound, clear highs, and deep, powerful bass.\n\nSet it next to Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: wowlink, an inspiration from life, links to a 'wow' world.\n\nThis one is the right call if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Projector with air remote function & built-in apps",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YZAfiUZhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFH3WB8S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFH3WB8S",
     "description": "【Official Licensed Google TV】4K Smart Projector with WiFi and Bluetooth is the priciest pick in this lineup. Enjoy instant access to vast streaming content with zero setup, the ideal partner for portable projection. Powered by google tv ai, the home screen smartly organizes movies, shows, and live content based on your viewing habits, pushing tailored recommendations to your 4K proyector.\n\nSet it next to Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: simply press the mic button on your home theater projector remote and speak naturally.\n\nGo with this pick if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Enjoy instant access to vast streaming content",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Ryh1QCnBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8NLLS7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8NLLS7D",
     "description": "Huwena 36 Pocket Acrylic Clear Rotating Business Card Holder is the strongest all-around choice here., to store your cards, documents, business cards, photos, postcards, brochures and others.\n\nRotating Business Card Holder Sticker Display Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "36 Pockets design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b0TdyJWYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJNND16B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJNND16B",
     "description": "Rotating Business Card Holder Sticker Display Stand is a strong alternative worth comparing directly against the top pick. The card display stand measures approx. This card display rack is made of quality acrylic material, reliable and sturdy, transparent and firm, not easy to be broken, lightweight and solid, and will serve you for a long time.\n\nHuwena 36 Pocket Acrylic Clear Rotating Business Card Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Size information",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Bw10jB1kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNKZ6XHP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNKZ6XHP",
     "description": "Qunclay Acrylic Rotating Business Card Holder 18 Pocket Sticker Display is a strong alternative worth comparing directly against the top pick. Clear acrylic turn style bottom stand is made of quality acrylic material, strong and safe, not easy to break or fade, and can provide you with long term service., to store your cards, documents, business cards, photos, postcards, brochures, and others.\n\nAgainst Huwena 36 Pocket Acrylic Clear Rotating Business Card Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Protective films",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BHadg0MfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMJWKWKS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMJWKWKS",
     "description": "Pinkunn Black Rotating Display Stand is a strong alternative worth comparing directly against the top pick. Crafted from quality acrylic material, this sticker display stand is both reliable and sturdy, ensuring a long lasting performance; its firm construction resists damage, and it is lightweight.\n\nSet next to Huwena 36 Pocket Acrylic Clear Rotating Business Card Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Ideal size for space efficiency",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hiCW37eOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1RWSMMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1RWSMMM",
     "description": "LekWinGi Rotating Business Card Holder is the most affordable pick here that still clears the capability floor for this category. Effortlessly spin to access 20-36 business cards, ensuring quick and easy card retrieval. Holds 20-36 cards with a top semi-circular slot for featured card/label display.\n\n6cm pole for visibility, fits perfectly on any desktop, which is the main thing that distinguishes this pick from Huwena 36 Pocket Acrylic Clear Rotating Business Card Holder.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Efficient rotating design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jHmp3OPqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IBS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IBS6",
     "description": "Rolodex Open Metal Single Rotary File is a strong alternative worth comparing directly against the top pick. Complete with 500 address cards and a 24-division insertable a-z tabbed index. Quickly organize your list of names, phone numbers and addresses for handy use.\n\nDesigner base is made of impact-resistant plastic that stays open for easy reference, which is the main thing that distinguishes this pick from Huwena 36 Pocket Acrylic Clear Rotating Business Card Holder.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Complete with 500 address cards and a 24-division insertable a-z tabbed index",

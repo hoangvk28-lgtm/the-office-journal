@@ -194,7 +194,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41d9ePK-7vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V",
     "description": "This bracket covers all three mounting locations in one product: wall, under desk, or behind the monitor via VESA or a monitor arm. 8 inches and supports up to 12 pounds, which covers the vast majority of NUC-style, Mac mini, and thin client Mini PCs.\n\nCovers three different mounting locations. On price, it comes in below HumanCentric Thin Client Mount Bracket Mini PC VESA Monitor Arm, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No documented long-term vibration test for the monitor arm mounting mode.",
     "specs": [
       "Metal construction",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nWvL8pqlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG",
     "description": "55 inches deep and rates the mount itself for up to 11 pounds of Mini PC weight, or 18 pounds combined if a monitor is also riding on the same VESA point. That combined figure matters more than most listings admit, since a Mini PC piggybacking on a monitor's own VESA mount adds its weight to whatever that monitor arm already carries.\n\nOn the other side, Side-mounted power button requirement excludes some NUC models.",
     "specs": [
       "Fits 0.65\" to 2.55\" device depth",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/419hWbxp-bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q",
     "description": "1 centimeters of width and is rated for up to 5 kilograms, or about 11 pounds, on solid steel construction with a powder coated rust-resistant finish. It covers the same three mounting locations as the pricier options here: behind the monitor, clamped to a monitor arm pole, or installed under the desk.\n\nOn the other side, No cable management feature built in.",
     "specs": [
       "Solid steel, powder coated finish",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31kNvSkfybL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2PTMHDD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2PTMHDD",
     "description": "7 inches of width and is built from solid steel rated to support up to 11 pounds, with a rust-proof coating and adjustable shoulder straps to keep the device from sliding once mounted. The listing specifically calls out an open-frame design meant to reduce thermal throttling by letting air pass through the mounted device rather than trapping it against a solid backing plate.\n\nThe real tradeoff against that pick: Same 11 lb ceiling as several other mounts here, not a heavy-duty option.\n\nOn the other side, Strap-based retention needs periodic tightness checks over time.",
     "specs": [
       "Solid steel construction",
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31l-EL12D-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM",
     "description": "8 inches thick, built from steel with anti-scratch EVA pads inside the bracket. 75 inches thick to anchor securely.\n\nOn the other side, No stated weight capacity figure in the listing, unusual for this category.",
     "specs": [
       "High-quality steel construction",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41yEZ7bQp4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD9XCYM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD9XCYM7",
     "description": "Width-adjustable side brackets fit Mac mini, Intel NUC, Xbox, and other small form factor devices, and the listing notes the range is meant to optimize both airflow clearance and how easily you can reach the ports.\n\n3\", too shallow for some thicker Mini PC and dock combos.",
     "specs": [
       "Reinforced steel frame",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41YKV5R4WTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLJ8GKF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLJ8GKF9",
     "description": "85 inches thick with soft padding to prevent scratches. 78 inches thick, and a mounting template is included to speed up drilling.\n\nThe real tradeoff against that pick: No height or width adjustment.\n\nOn the other side, No stated weight capacity.",
     "specs": [
       "Under-desk mounting only",
@@ -411,7 +411,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41YYoCmJTAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQP5HTYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQP5HTYH",
     "description": "This under-desk mount is rated to hold up to 22 pounds, well above the 11 to 12 pound ceiling of most brackets in this guide, which makes it a better fit for a Mini PC paired with a NAS enclosure or a heavier dock. 2 to 8 inches, a wider range than most competitors, for both airflow and easy port access.\n\nOn the other side, Extra load capacity is unnecessary weight allowance for a bare, lightweight Mini PC.",
     "specs": [
       "Sturdy steel construction",

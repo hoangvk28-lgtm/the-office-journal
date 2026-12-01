@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xaO03JmnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4TQLNPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4TQLNPV",
     "description": "SakerPlus Mini Vacuum Cleaner is our overall pick in this lineup. Sakerplus handheld car vacuum cleaner offers impressive suction power of up to 15kpa, making it capable of handling various cleaning tasks with ease. Sakerplus portable vacuum cleaner is equipped with a 7500mAh battery, offering up to 40 minutes of runtime.\n\nWeighing this against V06 Cordless Handheld Vacuum, sakerplus small vacuum cleaner cordless excels in suction, blowing, and inflating functions ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Sakerplus handheld car vacuum cleaner offers impressive suction power of up to 15kpa",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BOIrrYkaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DKPT7G4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DKPT7G4",
     "description": "V06 Cordless Handheld Vacuum is a strong alternative worth comparing directly against the top pick. Auloea designed this cordless mini vacuum cleaner to be portable and lightweight, can be used in home and car;. Mini size and cordless; size fit in carry bag; available anytime for anywhere.\n\nThe gap between this and SakerPlus Mini Vacuum Cleaner isn't in the essentials, it shows up in can reach hard-to-reach corners where larger vacuums are difficult to operate.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Small and portable",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GuMSUfWoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRNK6SSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRNK6SSP",
     "description": "AHNR 20000PA Handheld Car Vacuum Portable Cordless with Brushless Motor is a strong alternative worth comparing directly against the top pick. Car vacuum cleaner comes with a variety of accessories for blowing, sucking, and inflating multiple scenarios of use. Car vacuum cleaner uses brushless motor technology compared to ordinary brushed motors, it can effectively reduce wear and tear and extend the life of the car vacuum cleaner.\n\n95lb, equivalent to the weight of 1 bottle of coke.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "3-In-1 multi-function vacuum cleaner",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kKesv3K5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHBTWZN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHBTWZN5",
     "description": "AUXTUR Handheld Cordless Car Vacuum, 3 in 1 15000PA Mini Cleaner, 120W High Power is a strong alternative worth comparing directly against the top pick. Not just a vacuum, this cleaner can also be used as a blower, pump, car vacuum cleaner high power, mini vacuum, and car cleaning kit. This car vacuum cleaner high power, with its mini design, is well suited to small spaces in your car.\n\nWeighing this against SakerPlus Mini Vacuum Cleaner, weighing only 12 volts, this portable car vacuum cleaner high power is easy to handle and operate ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "High power suction",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GSplYqv6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYC8546T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYC8546T",
     "description": "Handheld Cordless Car Vacuum is the most affordable pick here that still clears the capability floor for this category. Car vacuum portable cordless comes with a range of attachments for blowing, vacuuming, and pumping, handheld vacuum cordless to fulfill all of your regularly cleanup needs. Longer nozzle of hand held vacuum cordless can easily reach into the weird crevices and the tight spots with ease.\n\nSide by side with SakerPlus Mini Vacuum Cleaner, the real difference worth noting is 3-In-1 cordless car vacuum cordless blower for car cleaning.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "3-In-1 handheld car vacuum",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GobGETt8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB8HT646?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB8HT646",
     "description": "BESITA Car Vacuum Portable Cordless is a strong alternative worth comparing directly against the top pick. Our portable car vacuum cleaner cordless design with has a 400ml dust collection cup capacity, which allows you to effectively clean more dust at once without having to empty it frequently. The high-speed brushless motor delivers 12000pa of powerful suction to quickly and easily pick up stubborn sand, dust, and debris.\n\nSide by side with SakerPlus Mini Vacuum Cleaner, the real difference worth noting is the besita offering up to 36 minutes of runtime.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Compact & portable for comfortable operation",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Yt7rL5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQYTNNW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQYTNNW7",
     "description": "Fanttik Slim V8 APEX Cordless Car Vacuum & Air Duster is the priciest pick in this lineup. Fanttik v8 apex car vacuum cleaner cordless comes with multiple accessories to meet all your different needs. 10 Practical accessories: crevice nozzle and flexible hose can easily clean hard-to-reach corners, push-in brush for stubborn dust, multi-surface brush and pet brush suitable for picking up pet hair on fabric surfaces.\n\n5 hours, a detail worth checking closely before choosing between this and SakerPlus Mini Vacuum Cleaner.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "4-In-1 multifunctional mini vacuum",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41piEH6-zyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJDN396G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJDN396G",
     "description": "ECBELLTX Car Vacuum 3 in 1 High Power Cordless Mini Vacuum Cleaner & Air Blower is a strong alternative worth comparing directly against the top pick. Powerful brushless motor & 3 adjustable speeds equipped with a state-of-the-art brushless motor, this vacuum reaches up to 25000pa strong suction, far more powerful than traditional brushed motors. ) to meet all your cleaning and multi-scenario needs.\n\nSet next to SakerPlus Mini Vacuum Cleaner, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Powerful brushless motor & 3 adjustable speeds equipped with a state-of-the-art brushless motor",

@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51LJJ4eL26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW",
     "description": "On price, it's actually priced above SightPro 24 Inch 16:9 Computer Privacy Screen Filter for Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Mid-range price relative to single-pack alternatives.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "On the other side, Single unit only, buy two separately for a dual-monitor desk.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "23",
     "imageUrl": "https://m.media-amazon.com/images/I/41PL86m8b8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYJ96RQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYJ96RQ6",
     "description": "The highest rating in this comparison, using a magnetic attachment system for faster daily removal than a strip or tab-based mount.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "245",
     "imageUrl": "https://m.media-amazon.com/images/I/41bBVV2-y7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXL2YK6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXL2YK6R",
     "description": "Explicitly listed as compatible with HP, Dell, Asus, Acer and Samsung monitors, though this reflects general 24 inch 16:9 fit rather than an exact model match for any one brand.\n\nThe real tradeoff against that pick: Brand compatibility reflects general 24 inch 16:9 fit, not an exact model match.\n\nOn the other side, Brand compatibility reflects general 24 inch 16:9 fit, not an exact model match.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "189",
     "imageUrl": "https://m.media-amazon.com/images/I/41JfBJ04jjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJBHHGPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJBHHGPG",
     "description": "A 2-pack at the same price point as the IPROKKO pick, a confirmed 24 inch 16:9 fit without the added brand-compatibility marketing.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/41qQgBadcwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1CTPRFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1CTPRFX",
     "description": "A strong 4.6 rating on a smaller but growing review base, at the same price tier as the Magicmoon and IPROKKO picks.\n\nSitting just under Magicmoon 2-Pack 24 Inch Computer Privacy Screen Filter for 16:9 Monitor, it costs more than Magicmoon 2-Pack 24 Inch Computer Privacy Screen Filter for 16:9 Monitor. Here's the honest tradeoff: Smaller review base than the more established picks. And here's what it gets you instead: Strong 4.6 rating on its current review base. That's the real difference between the two picks, not just a ranking number.\n\nWorth knowing before you decide: Strong 4.6 rating on its current review base. On the other side, Smaller review base than the more established picks. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "370",
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW",
     "description": "The real tradeoff against that pick: Single unit only.\n\nOn the other side, Single unit only.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -364,7 +364,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,564",
     "imageUrl": "https://m.media-amazon.com/images/I/41SBKw3J4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV",
     "description": "A well-reviewed 2-pack at the higher end of this comparison's price range, a confirmed 24 inch, 16:9 fit with a substantial review history behind it.\n\nOn the other side, Higher price than the Peslv top pick despite a similar review profile.",
     "specs": [
       "24 inch, 16:9 aspect ratio",

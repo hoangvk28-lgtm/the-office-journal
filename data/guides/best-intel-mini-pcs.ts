@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/3126EO7Hc7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHQX488K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHQX488K",
     "description": "Intel's genuine flagship Core i9-14900HX with an impressive 24-core, 32-thread configuration, competitive with top-tier AMD chips on raw multi-threaded performance.\n\nGenuine flagship Intel Core i9 with impressive 24-core, 32-thread configuration. On price, it's actually priced above GMKtec Mini PC Intel Core i7-1185G7, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Mid-to-high price relative to the guide's range.",
     "specs": [
       "Intel Core i9-14900HX, 24C/32T, 55W",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31AGwhRxIHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS31JRLG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS31JRLG",
     "description": "8GHz turbo clock speed, appropriate for buyers wanting strong single-threaded performance alongside Intel's Quick Sync encoding advantage.\n\nOn the other side, Check current reviews for sustained-load thermal performance.",
     "specs": [
       "Intel Core i7-1185G7 (up to 4.8GHz)",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41e4GJOrtML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D79439GH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D79439GH",
     "description": "The same capable Core i7-1185G7 processor with Intel Iris Xe integrated graphics, appropriate for buyers wanting Intel's stronger integrated graphics tier alongside solid processing power.\n\nOn the other side, Older chip generation than top-tier alternatives.",
     "specs": [
       "Intel Core i7-1185G7 (Turbo 4.8GHz)",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31kyLYFtmBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C96FR8YC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C96FR8YC",
     "description": "A low-cost Core i7-1185G7 configuration with a generous 1TB SSD, appropriate for buyers wanting genuine Core i7 processing power with more storage headroom at a lower price.\n\nThe real tradeoff against that pick: Fewer cores than the flagship i9 top pick.\n\nOn the other side, Older chip generation than top-tier alternatives.",
     "specs": [
       "Intel Core i7-1185G7",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41sKXJEffSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ4C9ZY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ4C9ZY1",
     "description": "A genuine Intel Core i3 processor at the most low-cost price in this guide, appropriate for buyers wanting basic Intel processing capability without demanding needs.\n\nOn the other side, Not suited for demanding multitasking or professional workloads.",
     "specs": [
       "Intel Core i3-10110U",

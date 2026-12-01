@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "This pad's listing explicitly confirms a \"Dual USB Hub\" letting you connect additional USB devices to your laptop through the cooling pad's own upstream connection. Combined with a 5-fan design and selectable fan modes, it's a dual-purpose accessory.\n\nConfirmed USB hub in the listing. On price, it comes in below ICE COOREL Gaming Laptop Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No stated data-transfer speed for the hub ports.",
     "specs": [
       "Confirmed dual USB hub",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MNLZRfO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1",
     "description": "This pad states 2 USB ports alongside 6 RGB cooling fans and an LCD screen showing fan speed, a gaming-oriented design that includes real port expansion as a secondary feature. A phone stand rounds out the practical extras.\n\nOn the other side, 6-fan design adds bulk.",
     "specs": [
       "2 USB ports",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41KMP0OA5JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0084V5FD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0084V5FD4",
     "description": "This is the most explicitly hub-focused product in this guide, its own name states \"4-Port USB Hub\" directly, the most ports of any pick here. Targus positions this as a workstation accessory, turning the cooling pad into a genuine desk hub, not just a pad with an incidental extra port.",
     "specs": [
       "4-port USB hub",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41T7TwXodLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5X1248D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5X1248D",
     "description": "0 (for accessories), more detail than most competitors provide about their hub speed. Six turbo fans deliver 1700-2400 RPM airflow.\n\nThe real tradeoff against that pick: 6-fan design adds significant bulk.\n\nOn the other side, Aluminum adds weight versus plastic alternatives.",
     "specs": [
       "4 ports: USB 3.0 and 2.0 mix",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS",
     "description": "This pad's listing explicitly describes a \"1 in 3 out USB Hub\" with its own dedicated data line, meaning the hub module works independently of the cooling fan's power draw, a more sophisticated design than a simple shared-power hub. A powerful 5000 RPM turbofan with sealed foam delivers strong cooling.\n\nOn the other side, High-performance focus means less emphasis on quiet operation.",
     "specs": [
       "3-port USB hub, independent data line",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZrDMg95uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMT1ZL5P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMT1ZL5P",
     "description": "0 and 2 USB-C ports, a genuine mixed-connector hub useful if your peripherals span both standards. Fan speeds from 600 to 2800 RPM give a wide range for balancing noise and cooling.\n\nOn the other side, Higher price than simpler hub-equipped pads.",
     "specs": [
       "4-port hub: 2x USB-A 3.0, 2x USB-C",

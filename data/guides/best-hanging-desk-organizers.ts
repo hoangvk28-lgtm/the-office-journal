@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "491",
     "imageUrl": "https://m.media-amazon.com/images/I/51NHUcgYmoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8MK52TC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8MK52TC",
     "description": "Honesty note: this is a wall-mounted organizer, requiring drilling into drywall or a stud, not a desk-edge clamp. \\n\\nEach tier is independently adjustable, letting you customize spacing for different folder or mail sizes rather than accepting a fixed-height layout.\n\nB Wall File Organizer Office Hanging Magazine Holder.",
     "specs": [
       "Wall-mounted, requires drilling",
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "415",
     "imageUrl": "https://m.media-amazon.com/images/I/61LUc7Gy89L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNT2HNS1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNT2HNS1",
     "description": "Honesty note: also wall-mounted, not desk-clamped. This is the most affordable well-reviewed pick in this comparison, doubling as a magazine holder alongside standard file storage, useful for mixed document and periodical organization.\n\nSet against the Jakyitvi Adjustable 5 Tiers Wall File Organizer Metal Hanging Holder, the tradeoff here comes down to mounting method and tier count versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Wall-mounted, requires drilling",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "366",
     "imageUrl": "https://m.media-amazon.com/images/I/51jmG3xLXjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX",
     "description": "This wall-mounted 5-tier organizer adds 5 hooks for hanging keys, small tools, or a lanyard alongside its file storage, a genuine multi-purpose addition beyond pure document organization at the lowest price of the 5-tier options here.\n\nB Wall File Organizer Office Hanging Magazine Holder, this pick leans toward a different priority, whether that's a lower price, a different attachment method, or a finish suited to a different space.\n\nHooks add genuine multi-purpose utility.",
     "specs": [
       "Wall-mounted, requires drilling",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "280",
     "imageUrl": "https://m.media-amazon.com/images/I/51XpqFad+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXCS7YBL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXCS7YBL",
     "description": "This 7-tier mesh design offers the highest tier count in this comparison, though the accessibility tradeoff of a taller vertical design means top and bottom tiers require more reach than a compact 3-4 tier alternative.\n\nCompared with the JMHUD 5 above, this pick trades some of that pick's capacity or adjustability for a different balance of price and mounting simplicity, worth weighing against your own wall or desk situation.",
     "specs": [
       "Wall-mounted mesh design",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "199",
     "imageUrl": "https://m.media-amazon.com/images/I/51Z7iBgMAJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0856Y4YZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0856Y4YZD",
     "description": "This is a different product type: a freestanding desktop organizer that sits on your desk surface rather than hanging from a wall or desk edge, with an internal hanging-file compartment built into its structure. Choose this if you'd rather not drill or clamp anything.\n\nSet against the Simple Trending Wall File Organizer, the tradeoff here comes down to mounting method and tier count versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Freestanding desktop design, no mounting required",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "405",
     "imageUrl": "https://m.media-amazon.com/images/I/51Cr5PIjCqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DPWLUU8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DPWLUU8",
     "description": "This is the genuine under-desk or desk-edge hanging organizer in this comparison, with 3 vertical mesh trays that hang from a desk edge without drilling into a wall. It's the most premium-priced pick here, reflecting Safco's established office furniture brand positioning.\n\nRelative to the Mind Reader Desktop Organizer with Hanging File Storage, this pick leans toward a different priority, whether that's a lower price, a different attachment method, or a finish suited to a different space.\n\nEstablished brand with solid reviews.",
     "specs": [
       "Desk-edge hanging, no drilling",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "54",
     "imageUrl": "https://m.media-amazon.com/images/I/51YaIGrGE4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQ8CP4RC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQ8CP4RC",
     "description": "This slides onto the underside of your desk without tools, a genuine no-drill, no-clamp attachment method distinct from both the wall-mounted picks and the Safco hanging trays above, though its small review count means less proven long-term reliability.\n\nCompared with the Safco Onyx Hanging Desktop Organizer with 3 Vertical Trays above, this pick trades some of that pick's capacity or adjustability for a different balance of price and mounting simplicity, worth weighing against your own wall or desk situation.",
     "specs": [
       "Slide-on under-desk attachment, no tools",

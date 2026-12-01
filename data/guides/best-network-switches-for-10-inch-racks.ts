@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lC+ejtY7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08QDVSWX4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08QDVSWX4",
     "description": "The GS324 scales NETGEAR's unmanaged design up to 24 Gigabit ports while staying fanless, supporting desktop, wall-mount, or full rack-mount placement, a genuine step up in flexibility from NETGEAR's smaller 5- and 8-port models.\n\nLike the rest of the GS-series, it's true zero-configuration: no software, no app, no web login. The tradeoff for that simplicity is no VLANs or port monitoring at all, appropriate for a straightforward port-count expansion, not network segmentation.",
     "specs": [
       "24 Gigabit ports, fanless",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41os9hHiVZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0779R9LJ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0779R9LJ3",
     "description": "7 inches to fit a 1U rackmount slot, while its all-metal casing improves heat dissipation and EMI protection over cheaper plastic-cased switches.\n\nIt remains a fully unmanaged, fanless design despite the port count, so it's whisper-quiet even in an enclosed rack. TP-Link backs it with the same 3-year warranty and free technical support as its smaller SG-series models.",
     "specs": [
       "24 Gigabit ports, 1U rackmount",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m3lB8222L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN",
     "description": "The TL-SG116 brings TP-Link's Gigabit unmanaged line to 16 ports in the same sturdy fanless metal case, rated for a 0 to 40 degree Celsius operating range that's wider than most desktop switches bother to publish.\n\n1p/DSCP QoS and IGMP Snooping carry over from the smaller models, giving basic multicast and voice/video prioritization without a management interface. Backed by the same 3-year warranty as the rest of the TP-Link SG line.",
     "specs": [
       "16 Gigabit ports, QoS + IGMP snooping",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vqMB5haFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A121WN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A121WN6",
     "description": "TP-Link's TL-SG108 is an 8-port fanless Gigabit switch in a sturdy shielded-port metal case, backed by TP-Link's live 24x7 technical support line, a differentiator most budget unmanaged switches skip entirely.\n\nIt is a pure Layer 1 unmanaged switch with no software or app to configure. The metal housing and shielded ports are built for the kind of daily plug/unplug abuse a desk or closet switch takes over years of use.",
     "specs": [
       "8 Gigabit ports, shielded metal housing",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419QlHf4BLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4JZ9YJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4JZ9YJW",
     "description": "This is a rack enclosure, not a switch itself, a compact 10-inch-wide, 6U-tall mini server rack with translucent side panels and top handles, built from steel with acrylic panels for a homelab or small office equipment stack.\n\nThe open-frame design ensures good airflow while the translucent panels still offer dust protection and let you monitor device status LEDs without opening the case, with a full accessory kit for shelving and mounting.",
     "specs": [
       "10-inch, 6U mini rack enclosure",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317pX2vALfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9DWKZN3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9DWKZN3",
     "description": "This is a purpose-built mounting bracket, not a switch, designed specifically to fit TP-Link's TL-SG108 into a 10-inch rack, made from 3D-printed PETG plastic with an open design for airflow.\n\n75 inches tall (1U), and 4 inches deep with the switch installed, it's a simple, affordable way to rack-mount an otherwise desktop-only 8-port switch.",
     "specs": [
       "1U rack mount for TL-SG108 specifically",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zJpPCvPDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4YRQG38?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4YRQG38",
     "description": "5G, and Easy Smart variants sharing that same physical form factor.\n\nHeavy-duty powder-coated steel construction outperforms plastic mounts on durability, with tool-free installation and the same standard 10-inch, 1U dimensions for compatibility with any 10-inch mini rack.",
     "specs": [
       "1U metal rack mount, fits TL-SG108 family",

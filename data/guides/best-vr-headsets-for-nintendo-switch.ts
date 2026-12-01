@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Wq8NvjvsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJLBVWY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJLBVWY5",
     "description": "DEVASO Upgraded VR Headset for Nintendo Switch & Switch OLED is our overall pick in this lineup. The upgraded swith vr headset is compatible with nintendo switch and nintendo switch oled version, not for switch lite vertion. The vr goggle for switch & switch oled is made of eva and polyester lycra materials, super light weight and durable, which help your skin breath and decrease the pressure when playing vr games.\n\nUpgraded VR Headset for Nintendo Switch is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Upgraded switch vr headset",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ffmJ0KA0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSSPX56G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSSPX56G",
     "description": "Upgraded VR Headset for Nintendo Switch is a strong alternative worth comparing directly against the top pick. The upgraded swith vr headset is compatible with nintendo switch and nintendo switch oled version, not for switch lite vertion. Turn on vr mode and experience super mario odyssey, breath of the wild, super smash bros, spice and wolf, captain toad, labo vr or other switch vr games, and you can also watch vr videos on youtube through switch.\n\nSet next to DEVASO Upgraded VR Headset for Nintendo Switch & Switch OLED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Upgraded switch vr headset",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uJcAzIIXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09M8VPMYD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09M8VPMYD",
     "description": "Orzly VR Headset Designed for Nintendo Switch & Switch OLED Console is a strong alternative worth comparing directly against the top pick. Designed by orzly in london vr headset with head strap and adjustable lens made for nintendo switch. Age range 8 years and suitable for adults (watch before you buy on our youtube channel).\n\nDEVASO Upgraded VR Headset for Nintendo Switch & Switch OLED lands in a similar spot overall, but the deciding factor between the two is adjustable lens and adjustable head strap and solid design.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Designed by orzly in london vr headset with head",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417SdtJsXmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJBRX94C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJBRX94C",
     "description": "DEVASO Upgraded VR Headset for Nintendo Switch & Switch OLED Model is the best-value option in this roundup, priced lowest without a real capability gap. The upgraded swith vr headset is compatible with nintendo switch and nintendo switch oled version, not for switch lite vertion. The vr goggle for switch & switch oled is made of eva and polyester lycra materials, super light weight and durable, which help your skin breath and decrease the pressure when playing vr games.\n\nSet next to DEVASO Upgraded VR Headset for Nintendo Switch & Switch OLED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Upgraded switch vr headset",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZFhqRVyRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFMD98P7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFMD98P7",
     "description": "LAPORiO VR Headset is the priciest pick in this lineup. Special virtual reality vr glasses for nintendo switch. Adjustable power high definition lens is suitable for everyone with different vision.\n\nDEVASO Upgraded VR Headset for Nintendo Switch & Switch OLED lands in a similar spot overall, but the deciding factor between the two is with heat dissipation and type c port hole, you can adjust the size to fit everyone's head.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Special virtual reality vr glasses for nintendo switch",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YpgVgxEFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFY8Z1SN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFY8Z1SN",
     "description": "VR Headset for Nintendo Switch & Switch OLED is a strong alternative worth comparing directly against the top pick. The vr headset is compatible with nintendo switch and nintendo switch oled, not for switch lite. The vr goggle for switch & switch oled is made of eva and polyester lycra materials, super light weight and durable, which help your skin breath and decrease the pressure when playing vr games.\n\nAgainst DEVASO Upgraded VR Headset for Nintendo Switch & Switch OLED, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Upgraded switch vr headset",

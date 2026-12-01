@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41phrixFEfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YN1W5W3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YN1W5W3",
     "description": "ProsourceFit Exercise Puzzle Mat 1⁄2-inch is the strongest all-around choice here. Durable, non-skid gym flooring for home gym that covers and protects your floor or carpet while creating a comfortable workout room or play mat. High-density eva foam mat provides excellent support and cushion; contains no toxic phthalates; excellent alternative to rubber gym mats; color and texture may vary slightly by production batch.\n\nHaulcove 18 Pcs EVA Foam Floor Tiles is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Protective gym floor mat",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hCsWO4bUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLQH4453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLQH4453",
     "description": "Haulcove 18 Pcs EVA Foam Floor Tiles is a strong alternative worth comparing directly against the top pick. This mat features textured top surface and textured bottom layer; dual-texture eva foam delivers balanced comfortable touch, suitable for barefoot or shoe use. Thick, high-density eva foam helps resist everyday wear, compression, cracking, and tearing; the water-resistant surface wipes clean easily after sweat, light spills, or dirt for simple maintenance.\n\nSet next to ProsourceFit Exercise Puzzle Mat 1⁄2-inch, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Dual-texture design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dgufexAQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B019DZDM3O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B019DZDM3O",
     "description": "Bemaxx Gym Mats Set is a strong alternative worth comparing directly against the top pick. The highly compressed, environmentally friendly, non-toxic eva foam with anti-slip surface is well suited as floor layering for fitness and gym spaces, under sports equipment, work spaces, garages, basements and more. Well suited if you’re a home gym owner or renter building your own workout space.\n\n40'' + edge pieces is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "#1 Protective floor mat set with 18 puzzle pieces",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xfOdKQMxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRSY2PHP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRSY2PHP",
     "description": "16 Pack 64 sqft Home Gym Mat is a strong alternative worth comparing directly against the top pick. Package includes 16 interlocking foam tiles well suited to creating a cushioned exercise or workout area. Textured surface pattern provides enhanced grip and stability during workouts while protecting your floors.\n\nProsourceFit Exercise Puzzle Mat 1⁄2-inch is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Complete set",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yV0V9EomL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD9LDTLT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD9LDTLT",
     "description": "3x6 Feet Interlocking Foam Floor Mats (18-Pack) is the best-value option in this roundup, priced lowest without a real capability gap. 4\", this set includes 18 interlocking mats that can be assembled into a 3' x 6' area, providing a sturdy and cushioned surface for your home gym. Our interlocking foam tiles shield your floors from scratches, scuffs, and dents, well suited to home gyms, garages, or play areas.\n\nProsourceFit Exercise Puzzle Mat 1⁄2-inch lands in a similar spot overall, but the deciding factor between the two is these lightweight interlocking tiles snap together in seconds, no tools needed!.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Gym flooring for home gym",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rSXOYKQeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9MWTQ9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9MWTQ9K",
     "description": "CAP Barbell Folding Exercise Mat, Durable is a strong alternative worth comparing directly against the top pick. Premium thick exercise mat engineered for superior cushioning and impact absorption; ideal for gymnastics mats for tumbling, karate practice, stretching, aerobics, yoga, and strength workouts. Convenient folding exercise mat with built-in nylon handles for easy transport and compact storage.\n\nProsourceFit Exercise Puzzle Mat 1⁄2-inch is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Premium thick exercise mat engineered for superior cushioning and impact absorption",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pNJYD9cjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZHFYK4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZHFYK4",
     "description": "SUPERJARE Gym Floor Mats is a strong alternative worth comparing directly against the top pick. Designed for yoga, stretching, dance, pilates, martial arts, and everyday home workouts, these foam floor mats help absorb impact and reduce pressure on knees, ankles, elbows, and wrists. 4\" eva foam, this gym mat provides soft, durable support for workouts, play, or daily use.\n\nProsourceFit Exercise Puzzle Mat 1⁄2-inch covers similar ground, though train early mornings or late nights with less worry about disturbing others is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Soft landing for every move",

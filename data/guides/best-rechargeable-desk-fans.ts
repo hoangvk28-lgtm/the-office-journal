@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iQxTPXRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQ39M38W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQ39M38W",
     "description": "Desk Fan, Rechargeable Battery Operated, 3 Speeds Ultra Quiet Strong Wind is the strongest all-around choice here. 8-inch desk fan from tevelecin has a dual power source: battery powered and USB! Unique upgrade blade design engineered to be 25% quieter.\n\nWeighing this against WHATOOK Small Desk Fan Personal Fans: 5000mah 25 Hours Battery Office Quiet, 180°Tilt adjustable:desktop fan with a 180-degree swivel stand that can stand or hang ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Battery & USB powered fan",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ILLheTPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPLDBZ6H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPLDBZ6H",
     "description": "WHATOOK Small Desk Fan Personal Fans: 5000mah 25 Hours Battery Office Quiet is a strong alternative worth comparing directly against the top pick. Large air volume l50-100,for outdoor camping cooling, personal travel essentials. Small desk fans can be used when charging.\n\nHeld up against Desk Fan, Rechargeable Battery Operated, 3 Speeds Ultra Quiet Strong Wind, both cover the basics equally well, what actually separates them is whatook adhering to the purpose of quality products and services.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Portable desktop fan",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lT9WEGigL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP4F63BV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP4F63BV",
     "description": "Warmco D3 10000mAh Portable Travel Fan is the priciest pick in this lineup. 10,000Mah battery powers 24h on low / 10h on high, all-day cooling without recharging: this warmco rechargeable desk fan runs a full workday on low speed and overnight camping sessions on a single charge. 89 lbs, slides into any backpack: slim and light enough to slide into any backpack ready for commutes, camping, and cruise travel.\n\nAgainst Desk Fan, Rechargeable Battery Operated, 3 Speeds Ultra Quiet Strong Wind, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "10,000Mah battery powers 24h on low / 10h on high",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515eZds8PyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTGZ3TPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTGZ3TPC",
     "description": "Otlonpe Personal Portable Desk Fan is a strong alternative worth comparing directly against the top pick. Up to 23 hours cooling time in one full charge with battery mode or USB mode for no stop working. Experience customizable cooling and comfort with the 4 speed settings of our rechargeable fan portable.\n\n3 oz, and foldable fan bracket making our small fan more easy to carry.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Small in size, big on function",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bNcM9Vv4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5GQ1ZQB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5GQ1ZQB",
     "description": "KIMMOO Rechargeable USB Desk Fan is a strong alternative worth comparing directly against the top pick. At its lowest setting (speed 1), the fan operates at just 35db, providing a whisper-quiet and comfortable breeze for undisturbed relaxation. Equipped with an ultra-high-speed motor and 200% power boost, this fan instantly circulates air throughout the room for rapid cooling.\n\nAgainst Desk Fan, Rechargeable Battery Operated, 3 Speeds Ultra Quiet Strong Wind, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "At its lowest setting (speed 1)",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419qfTVl2rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPLFBTKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPLFBTKW",
     "description": "WHATOOK Small Desk Fan Personal Fans: 5000mah 25 Hours Battery Office Quiet is the best-value option in this roundup, priced lowest without a real capability gap. Large air volume l50-100,for outdoor camping cooling, personal travel essentials. Small desk fans can be used when charging.\n\nDesk Fan, Rechargeable Battery Operated, 3 Speeds Ultra Quiet Strong Wind covers similar ground, though whatook adhering to the purpose of quality products and services is what tips the choice one way or the other.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Portable desktop fan",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PgNYtuuDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082VFZ9F3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082VFZ9F3",
     "description": "Viniper Portable Rechargeable Fan is a strong alternative worth comparing directly against the top pick. Viniper brand rechargeable small desk fan operates with 3600mah and can operate for 8-24 hours after a full charge. The viniper small desk fan has a strong and stable wind that keeps you cool.\n\nSide by side with Desk Fan, Rechargeable Battery Operated, 3 Speeds Ultra Quiet Strong Wind, the real difference worth noting is used high-quality ABS and brushless copper motor.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Viniper brand rechargeable small desk fan operates with 3600mah",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-5G9j57dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQZC1W2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQZC1W2Q",
     "description": "TriPole Desk Fan Small Quiet is a strong alternative worth comparing directly against the top pick. Tripole desk fan has 4 speeds to meet your needs from gentle breeze to strong wind. 31H long-lasting runtime: with 4000mah battery capacity, the portable fan can run for 5-31 hours without needing to recharge, this is particularly beneficial for outdoor activities.\n\nSet next to Desk Fan, Rechargeable Battery Operated, 3 Speeds Ultra Quiet Strong Wind, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Customizable comfort",

@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41OccK3d-wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN",
     "description": "AMD's most current Ryzen AI 9 HX 370 chip with strong integrated Radeon graphics and high AI processing capability.\n\nMost current-generation AMD chip in this guide. On price, it's actually priced above GEEKOM A8 MAX Gaming Mini PC AMD Ryzen 9 8945HS 32GB DDR5 & 1TB SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify the exact generation matches your expectations given AMD's naming complexity.",
     "specs": [
       "AMD Ryzen AI 9 HX 370",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41dRSelt6aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G19ZF99R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G19ZF99R",
     "description": "Ryzen 9 8945HS with strong integrated Radeon graphics, appropriate for buyers wanting AMD's characteristic graphics advantage for light gaming alongside productivity.\n\nOn the other side, Check sustained-load thermal reports for extended demanding sessions.",
     "specs": [
       "AMD Ryzen 9 8945HS",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41HfTCupHML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2C2CDR4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2C2CDR4",
     "description": "A powerful Ryzen 9 7940HS processor at a more accessible price than the top AMD picks, appropriate for buyers wanting strong AMD performance without top-tier pricing.\n\nOn the other side, Verify RAM and storage configuration matches your specific needs.",
     "specs": [
       "AMD Ryzen 9 7940HS",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/415bG0b3CeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRP316J1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRP316J1",
     "description": "Explicitly upgradable DDR5 RAM alongside a capable Ryzen 7 6800H processor, appropriate for buyers wanting AMD performance with future expandability.\n\nThe real tradeoff against that pick: Check current reviews for sustained-load thermal performance reports.\n\nOn the other side, Verify your specific software needs match this processor's capability.",
     "specs": [
       "AMD Ryzen 7 6800H",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41NGsh2eXOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7437S8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7437S8H",
     "description": "A capable 6-core, 12-thread Ryzen 5 processor, well beyond what many cheaper Celeron or Atom-based mini PCs offer.\n\nOn the other side, Older chip generation than the top picks in this guide.",
     "specs": [
       "AMD Ryzen 5 5625U, 6C/12T",

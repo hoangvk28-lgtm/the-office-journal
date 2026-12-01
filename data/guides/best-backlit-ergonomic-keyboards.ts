@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,166 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51mIgAEAexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6",
     "description": "A split, backlit keyboard connecting over wired USB, which avoids any battery-life tradeoff from the backlighting since it draws power directly from the port.\n\nNo battery-life tradeoff since it's wired. On price, it comes in below ProtoArc EK01 Plus Backlit Bluetooth Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify per-key vs zone lighting on current listing.",
     "specs": [
       "Backlit keys, wired power (no battery drain)",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "1,488 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Z1xwT6cFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ6SJF2V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ6SJF2V",
     "description": "A Bluetooth curved keyboard with backlit keys, appropriate for occasional low-light glancing rather than a genuine touch typist's daily driver. Expect somewhat shorter battery life between charges than a non-backlit wireless equivalent, since illumination draws additional power.\n\nOn the other side, Legend visibility can wash out in bright light.",
     "specs": [
       "Bluetooth wireless connectivity",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "1,488 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41q4ds4LGsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCVVBT3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCVVBT3C",
     "description": "The same backlit Bluetooth design as the white silver variant above, in a black full-size finish that suits a darker desk setup aesthetically. Backlighting on this model carries the same battery-life tradeoff on wireless charge, worth planning charging cadence accordingly.\n\nOn the other side, Legend visibility can wash out in bright light.",
     "specs": [
       "Bluetooth wireless connectivity",
@@ -284,7 +284,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "1,488 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41b1vrBnYfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ4T5M8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ4T5M8C",
     "description": "The same full-size backlit Bluetooth keyboard in a gray finish, priced slightly lower than the black and white silver variants for buyers prioritizing value over a specific color match. All three ProtoArc variants share the same backlighting and battery-life tradeoff considerations.\n\nThe real tradeoff against that pick: Backlighting shortens time between charges.\n\nOn the other side, Legend visibility can wash out in bright light.",
     "specs": [
       "Bluetooth wireless connectivity",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "132 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4111FGMHFCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6ZZ95GB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6ZZ95GB",
     "description": "A wireless keyboard offering 15 RGB backlight modes at a lower price than the ProtoArc variants in this guide, appropriate for buyers who want color customization without paying premium prices. Its RGB lighting draws power over wireless just like any backlit model, shortening time between charges relative to a non-backlit equivalent.\n\nOn the other side, Less proven long-term reliability data.",
     "specs": [
       "Wireless connectivity",
@@ -343,7 +343,7 @@ export const products: GuideProduct[] = [
     "rating": "3.4 stars from Amazon ratings",
     "reviews": "21 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kuxYbya+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXKJWH2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXKJWH2H",
     "description": "A wired backlit keyboard with an attached wrist rest, avoiding any battery-life tradeoff from illumination since it draws power directly from the USB port like the Arteck pick above.\n\nOn the other side, Limited value for genuine touch typists.",
     "specs": [
       "Backlit keys, wired power (no battery drain)",
@@ -372,7 +372,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "53 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yeJ-XPp7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F66LFC8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F66LFC8Q",
     "description": "A compact wired keyboard with LED backlighting at the lowest price in this guide, drawing power directly from the USB port so illumination carries no battery-life cost. It's a flat, standard layout rather than a curved or split ergonomic frame, so buyers specifically seeking wrist-angle relief should treat this as a budget backlit option rather than a true ergonomic pick.\n\nThe real tradeoff against that pick: Flat layout, not curved or split for ergonomic relief.\n\nOn the other side, Limited value for genuine touch typists.",
     "specs": [
       "Backlit keys, wired power (no battery drain)",

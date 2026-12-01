@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FEMKWLLKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDL5NBNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDL5NBNT",
     "description": "At 249 grams, roughly the size and weight of an A5 notebook, the Q6 is purpose-built for mobile drawing on Android phones and tablets. A built-in detachable Type-C cable stores compactly, avoiding the loose-cable problem of most portable tablets.\n\nThe vertical layout specifically aligns with how people naturally hold phones for drawing, and six shortcut keys integrate deeply with popular mobile apps like ibis Paint and Concepts. 0+, Mac, Windows, and Chrome OS.",
     "specs": [
       "6.5x4in, 249g, vertical mobile layout",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31R9cA7wiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDL6TJR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDL6TJR3",
     "description": "Four sliding switches handle seamless mode transitions, specifically adapting to over 90% of mainstream device resolutions to eliminate distortion in lines and strokes across different phone screens. Six noise-reduced shortcuts are organized for easy recall during fast-paced drawing.\n\nThe stylus mimics a real sketching pencil with 16K pressure levels and 60-degree tilt using battery-free electromagnetic technology. At 249g with a built-in detachable Type-C cable, this Q6 variant adds broader compatibility, working across Android, Linux, macOS, Windows, and Chrome OS, with IOS support specifically through the ibis app.",
     "specs": [
       "6.5x4in, 4 adjustable drawing modes",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XyiBg5lAS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092QL5HFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092QL5HFK",
     "description": "This upgraded version bumps report rate to 300 PPS for quicker, smoother lines that feel closer to a real pen. At just 7mm thick and 167g, the H420X is built for limited desktop space and easy travel.\n\nThe battery-free stylus needs no charging, with two customizable side buttons for right-click and eraser functions.",
     "specs": [
       "4.17x2.6in active area, 8192 pressure",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FbOAc2veL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7",
     "description": "The stylus here runs a genuine 16,384 pressure levels, double the 8192 still common at this price point, with 60 degrees of tilt and no battery or charging required. Eight customizable shortcut keys sit on both sides for right- and left-handed layouts.\n\n0 and above through the XPPen Tools app, which adapts to different phone aspect ratios automatically. At just 8mm thin, it packs into a bag easily, and the box includes a stand, glove, and both USB-C and USB-A cables for broad host compatibility.",
     "specs": [
       "16,384 pressure levels, 60° tilt",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cr5QigdUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078YR2MTF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078YR2MTF",
     "description": "At just 2mm thick, the StarG640 is one of the slimmest entry tablets available, built for portability over a large working area. The battery-free PN01 stylus needs no charging, and Chromebook support specifically covers Google Jamboard, Google Keep, and Google Canvas workflows.\n\nThis is a mouse-replacement tablet more than a professional illustration device, aimed at e-signatures, remote work, and light sketching rather than detailed digital art. It works across Word, PowerPoint, OneNote, and Zoom for annotation and note-taking use cases.",
     "specs": [
       "6x4in area, 2mm thick",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VNZjRAQ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX",
     "description": "41 pounds, the H640P is built specifically to travel between home, work, and class without weighing down a bag. The battery-free PW100 stylus delivers 8192 pressure levels with side buttons that switch between pen and eraser instantly.\n\nLeft-handed support is built in, making this a flexible first tablet for signing documents, note-taking, or entry-level digital art.",
     "specs": [
       "6x4in active area, 8192 pressure levels",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hEzYb5kkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2",
     "description": "25 inch working area gives real room to work in, and the battery-free PW100 stylus supports plus-or-minus 60 degrees of tilt for genuine shading gestures, not just line weight. Twelve programmable press keys plus sixteen soft keys is an unusually deep shortcut set for this price tier.\n\nThe symmetrical design supports left-handed use via a 180-degree driver rotation, and phones connect over OTG (though iPhone/iPad are not supported, and Samsung Galaxy S-series cursor display has a known limitation). Compatible with Windows, macOS, Android, and Linux via Xorg specifically, not Wayland.",
     "specs": [
       "10x6.25in area, 12+16 hot keys",

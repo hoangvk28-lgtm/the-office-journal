@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zdZlAcSuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR8RS7R6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR8RS7R6",
     "description": "2 Gen2x2 Type-C at up to 20Gbps.\n\nPlug-and-play with no drivers required for easy setup, positioned as an accessible entry point into RAID for buyers who want either speed (RAID 0) or redundancy (RAID 1) without a full workstation-class enclosure.\n\nFour RAID mode options (0/1/PM/Large) in an accessible, affordable package. On price, it comes in below MAIWO K2022R Dual-Bay RAID Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\n2 Gen2x2 host for full speed.",
     "specs": [
       "Dual bay, 20Gbps USB 3.2 Gen2x2",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41--eWaQlnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC949SF2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC949SF2",
     "description": "2 Gen2x2, with an included 20Gbps C-to-C cable plus a 10Gbps C-to-A cable for flexible host connections.\n\nMAIWO explicitly warns to back up data before setting a RAID mode, since switching modes can wipe existing data. Independent 5V/3A power adapter included since dual-bay RAID configurations draw more than bus power reliably provides.\n\nOn the other side, Requires external power, not fully bus-powered.",
     "specs": [
       "Dual bay, JMS586R chip, up to 16TB total",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41I1t8tJPaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1MD2KDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1MD2KDN",
     "description": "2 Gen2x2 interface, and RAID 0/1/PM/JBOD mode support as MAIWO's other dual-bay RAID enclosures, aimed at buyers running RAID 0 for sustained high-speed transfers where heat becomes more of a factor.\n\nMagnetic cover design makes SSD swaps tool-free without unscrewing anything. Ships with the same dual-cable setup (20Gbps C-to-C, 10Gbps C-to-A) and 5V/3A power adapter, max 16TB capacity.\n\nOn the other side, Requires external power, not bus-powered.",
     "specs": [
       "Dual bay, 20Gbps, RAID 0/1/PM/JBOD, active fan",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u6hUp3gXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQ5CYC8X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQ5CYC8X",
     "description": "Supports four modes: RAID 0 (speed), RAID 1 (redundancy), JBOD (independent drives), and a distinct offline Clone mode for direct disk duplication without a host computer, at up to 20Gbps for 8TB per slot (16TB total).\n\nThe offline Clone mode copies from the left bay (S0) to the right bay (S1), and elecacc notes the source drive's capacity must not exceed the target drive's capacity. Aluminum and ABS casing for heat dissipation and portability, tool-free cover for quick SSD swaps.\n\nThe real tradeoff against that pick: Clone mode requires the source drive capacity to be less than or equal to the target.\n\nOn the other side, Both bays must use the same protocol (NVMe or SATA) for RAID modes to work correctly.",
     "specs": [
       "Dual bay, 20Gbps, up to 16TB total",

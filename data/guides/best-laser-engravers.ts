@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kc+d-Ss0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9BZS3PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9BZS3PX",
     "description": "Creality builds this around a Class IIIa module rated for 72,000mW of input and a genuine 10W output, enough to cut a 5mm basswood board or 3mm black acrylic in a single pass rather than requiring the multiple passes cheaper diode engravers need.\n\nThe 17\" x 16\" open frame is large enough for full sign blanks and cutting boards, and it works with both LightBurn and the free LaserGRBL, so new users are not locked into paid software just to get started. An anti-UV acrylic shield filters most of the UV output during operation.",
     "specs": [
       "10W output, 72W machine power, Class IIIa",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jVS2ozdpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS242VMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS242VMG",
     "description": "Woxcker's case for this machine is safety first: a fully enclosed 360-degree cover with a lid interlock that halts the laser the moment it's opened, a flame sensor that stops the job on unusual heat, an emergency stop button, and a 15-degree tilt cutoff. That combination of physical safeguards is uncommon at this power level, where most competitors ship an open frame and leave containment to the buyer.\n\n01mm compressed focus point and a 300mm working area, rated at 20,000mm/min, roughly twice the speed of comparable open-frame machines in this lineup. It also supports Wi-Fi, USB, app, and offline TF card control, and pairs with LightBurn, LaserGRBL, and Cutlabx.",
     "specs": [
       "10W output, fully enclosed with lid interlock",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KyZzIEruL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP",
     "description": "The K15 Pro's pitch is that it removes the two biggest first-machine obstacles: software and setup. CutLabX, its free companion app, runs from a phone, tablet, or computer and can generate a design from a typed prompt or a photo, and offline batch jobs load straight from a TF card without a PC in the loop. Assembly is six screws and a claimed three minutes.\n\n58W output rather than an inflated marketing number, and pairs it with dual cooling fans aimed at cutting heat buildup on long runs. 9\" bed is A4-sized, small enough to tuck under a desk but rated to cut 12mm plywood and 8mm acrylic cleanly.",
     "specs": [
       "Verified 10.36-10.58W output, dual-fan cooling",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vi9bbmLBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5NZCF1J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5NZCF1J",
     "description": "5\" touch screen so basic jobs can run without opening a laptop.\n\nSafety features include an emergency stop, vibration-triggered motion protection, heat protection, and a hidden active cooling system, and it connects over USB, TF card, Wi-Fi, or app in addition to LightBurn and LaserGRBL support.",
     "specs": [
       "10W laser, 240MHz ESP32 controller, 3.5in touchscreen",
@@ -333,7 +333,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518TXRC1-mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZVL2WWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZVL2WWK",
     "description": "The TS1 trades cutting power for footprint and safety: a fully enclosed acrylic cover, included safety goggles, and true plug-and-play setup with no assembly beyond unboxing, aimed squarely at classrooms and family use under adult supervision. At 157mm x 157mm x 167mm and about 1kg, it's small enough to store in a drawer between projects.\n\nControl runs through the MKSLaser Bluetooth app or a wired LightBurn connection, and it takes plywood, MDF, bamboo, paper, and leather.",
     "specs": [
       "3W adjustable laser, fully enclosed, no assembly required",
@@ -361,7 +361,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413FX74lu+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3ZYYCXX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3ZYYCXX",
     "description": "2W IR module (sold separately) as a project's needs change, rather than buying a separate machine for each power level. A built-in HD camera gives a real-time preview for design alignment, and auto focus removes the manual height calibration most diode engravers still require.\n\nCreality rates it for 15,000mm/min and backs the enclosure with a Class 1 eye-safe rating plus automatic flame detection that halts the job and alerts the connected app. The portable, lightweight build is aimed at moving between rooms rather than staying fixed in one shop location.",
     "specs": [
       "5W diode (10W/1.2W IR modules available separately), Class 1 enclosed",
@@ -389,7 +389,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418htbyGRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM",
     "description": "2W infrared laser in one unibody frame, letting it cover both standard organic-material engraving and applications the IR module handles better, inside a fully enclosed Class 1 housing with auto-shutdown on tilt and enclosure detection. Atomstack markets it as the first entry-level Class 1 safety machine in its category, meaning no goggles are required for normal operation.\n\nThe bundled AtomStack software includes a 1000+ material library with automatic accessory recognition.",
     "specs": [
       "5W diode + 1.2W infrared, dual-laser unibody, Class 1 enclosed",

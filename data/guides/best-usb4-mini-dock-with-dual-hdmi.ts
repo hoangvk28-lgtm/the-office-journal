@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31L+W43WNgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLPQNBRP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLPQNBRP",
     "description": "This mini dock's Multi-Stream Transport technology specifically enables two independent 4K displays at 60Hz on compatible systems, while the listing transparently discloses that MST is not currently supported by macOS or Chrome OS, meaning connected monitors will mirror identical content on those platforms rather than extend. Its flexible refresh rate options also include Full HD at 144Hz or QHD at 120Hz for gaming-oriented setups.\n\nCompared to the Anker and UGREEN picks below, this one includes 3 high-speed USB 5Gbps ports for external SSDs, webcams, and keyboards alongside 100W PD pass-through charging. Its compact design fits easily in a bag for on-the-go productivity in the office, at home, or while traveling.\n\nBest for buyers who want independent dual 4K@60Hz displays via MST on Windows, with clear macOS limitation disclosure.",
     "specs": [
       "Dual 4K@60Hz via MST (Windows only for independent screens)",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310eew9YpkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KJJG7SZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KJJG7SZ",
     "description": "This dock's dual 4K 60Hz video output specifically uses direct GPU performance with no software or compression, a different and higher-fidelity video path than the MST-based j5create pick above. Its listing specifically documents per-chip Mac compatibility: dual display support on M1, M2, M3 Max/Pro, and M4 Pro/Max MacBooks, with single display on base M-series MacBooks and iPad Pro M1 and later.\n\nCompared to the j5create pick above, this one's attached 11-inch cable is specifically designed to provide long reach for easy setup and prevent the adapter from dangling on the host connector, reducing port strain on 2-in-1 convertibles or laptops on riser stands. Its Gigabit Ethernet with PXE boot and Wake-on-LAN support targets IT-managed enterprise deployments.\n\nBest for buyers who want native uncompressed dual 4K video with enterprise-grade IT deployment features.",
     "specs": [
       "Native uncompressed dual 4K@60Hz via direct GPU performance",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zN9m9fx8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD",
     "description": "This dock's 10-in-1 design packs dual HDMI display output alongside additional peripheral ports at a fraction of the j5create and StarTech picks' prices, making dual-monitor expansion accessible without a premium cost. Its compact form factor still qualifies as a genuine mini dock despite the higher port count than the simpler Anker pick below.\n\nCompared to the StarTech pick above, this one trades native uncompressed video and enterprise IT features for genuine budget accessibility while still covering the core dual-HDMI use case for compatible Windows laptops. UGREEN is an established brand with a wide product catalog specifically in the USB-C dock and hub category.\n\nBest for buyers who want dual HDMI output with 10 total ports at a low price.",
     "specs": [
       "Dual HDMI display output",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YYXzfjIAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3WVCW3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3WVCW3P",
     "description": "This hub is the lowest-priced pick in this comparison, still delivering dual-screen extension at 1080p@60Hz resolution alongside a blazing-fast 10Gbps data transfer port for large file transfers. Its 100W input with 85W output charging keeps high-demand laptops powered, though the listing specifically notes the wall charger itself is not included.\n\nCompared to the UGREEN pick above, this one caps display resolution at 1080p rather than 4K, a genuine tradeoff for its lower price and simpler 7-in-1 design with no Ethernet port included. Its 18-month warranty and Anker's established customer service back the compact build.\n\nBest for buyers who want the lowest possible price for basic dual-screen extension without needing 4K resolution.",
     "specs": [
       "Dual-screen extension at 1080p@60Hz",

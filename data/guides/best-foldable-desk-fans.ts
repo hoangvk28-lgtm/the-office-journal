@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wb7z5JSLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C27NGKCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C27NGKCV",
     "description": "Koonie USB Desk Fan is the top pick in this comparison. The desk fan with upgraded dc motor generates airflow up to 16ft/s. As compact as a tablet, this real space-saving desk fan can be placed on the office desk or bedroom nightstand with utmost ease to save limited space.\n\nWarmco D3 10000mAh Portable Travel Fan covers similar ground, though acoustically constructed airflow systems greatly decrease motor and fan noise down to 30db is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Optimal airflow",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lT9WEGigL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP4F63BV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP4F63BV",
     "description": "Warmco D3 10000mAh Portable Travel Fan is the priciest pick in this lineup. 10,000Mah battery powers 24h on low / 10h on high, all-day cooling without recharging: this warmco rechargeable desk fan runs a full workday on low speed and overnight camping sessions on a single charge. 89 lbs, slides into any backpack: slim and light enough to slide into any backpack ready for commutes, camping, and cruise travel.\n\nAgainst Koonie USB Desk Fan, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "10,000Mah battery powers 24h on low / 10h on high",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515eZds8PyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTGZ3TPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTGZ3TPC",
     "description": "Otlonpe Personal Portable Desk Fan is a strong alternative worth comparing directly against the top pick. Up to 23 hours cooling time in one full charge with battery mode or USB mode for no stop working. Experience customizable cooling and comfort with the 4 speed settings of our rechargeable fan portable.\n\n3 oz, and foldable fan bracket making our small fan more easy to carry, which is the main thing that distinguishes this pick from Koonie USB Desk Fan.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Small in size, big on function",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51a0XyWlVQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PYSRDD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PYSRDD",
     "description": "5 Inch is a strong alternative worth comparing directly against the top pick. Experience true cable-free freedom with our versatile personal fan. Stay cool all day and through the night.\n\nKoonie USB Desk Fan lands in a similar spot overall, but the deciding factor between the two is tailor your breeze to any moment with our 4-speed adjustable fan.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Dual-power flexibility: battery & USB operation",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+fUUqFbcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PDC3JLB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PDC3JLB",
     "description": "JISULIFE Desk Fan Battery Rechargeable is a strong alternative worth comparing directly against the top pick. 180° Foldable: equipped with a 180-degree swivel stand, this small desk fan can stand or hang. 4 Custom airflow speeds: experience the gentle breeze by selecting from this personal fan's 4 unique wind speed settings, including a natural wind mode.\n\nKoonie USB Desk Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "180° Foldable: equipped with a 180-degree swivel stand",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KYk0ymfKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7YJ191J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7YJ191J",
     "description": "Portable Foldable Rechargeable Oscillating Fan is a strong alternative worth comparing directly against the top pick. 6 inch in diameter, adjustable height - 4\" when folded and 40\" full stretched, easily meet your different needs for height. 70° Smooth oscillating fan, the remote with switch, timer, oscillation, speed levels, you can easily control your personal fan as you like, enjoy a convenient life.\n\nAgainst Koonie USB Desk Fan, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "8.6\" Portable folding fan: unique foldable design",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LWVQuqKkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T8TTVHC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T8TTVHC",
     "description": "Zuvas Desk Fan Small Rechargeable Battery Table Fans for travel Ultra Quiet is a strong alternative worth comparing directly against the top pick. Ultra quiet - the blades design has been upgraded with new technology and high quality ABS, so this small desk fan advanced the sound 25% quieter than others. 180° Vertical rotation - rotate the stand to adjust the wind angles you need, cooling at various angles and improving airflow in small rooms.\n\nKoonie USB Desk Fan covers similar ground, though 3 Speeds strong airflow - press the button to adjust the speed is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Ultra quiet - the blades design has been upgraded with new technology and high quality ABS",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41T2zJ0SZYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6KKX5K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6KKX5K",
     "description": "Gaiatop Foldable Desk Fan with Night Light is a strong alternative worth comparing directly against the top pick. 7in, making it easy to pack in a backpack or suitcase. 6000Mah rechargeable fan, up to 20 hours runtime: runs 4 to 20 hours per charge (less with light on), fully recharges in 5 hours.\n\nKoonie USB Desk Fan covers similar ground, though fan head tilts 180° and stand folds 90° for flexible airflow is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "From 10.6in to 2.7in: designed as a travel-friendly portable fan",

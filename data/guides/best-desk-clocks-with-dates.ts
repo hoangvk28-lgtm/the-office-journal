@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41p9+8vk2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4LZVF5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4LZVF5B",
     "description": "This clock is built specifically around a large, legible date and day-of-week display alongside the time, based on the listing, the clearest date-focused pick in this pool. A USB charging port on the unit adds a bit of extra convenience.\n\nClearest, largest date and day display in this pool. On price, it's actually priced above WallarGe Auto Set Digital Wall Clock Battery Operated, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Large date and day of week display",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ato69SCVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD",
     "description": "Date display here comes paired with auto DST adjustment, so the date and time stay correct through seasonal changes without manual resets, based on the listing. Temperature, humidity, and multiple time zone support round out the display.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Date display with auto DST adjustment",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tIxhZQouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH",
     "description": "Date and day display come alongside temperature, two independent alarms, and dual USB charging ports, based on the listing, a well-rounded pick if you want date information plus practical desk conveniences. Battery backup protects the date and time settings during a power outage.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Date and day of week display",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41LfoqpRSML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV",
     "description": "Date, week, temperature, and humidity all share this corded clock's display, adjustable via the included remote, based on the listing. It needs a nearby outlet since it runs on mains power rather than battery.\n\nThe real tradeoff against that pick: Requires a nearby outlet.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Date and week display",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DeMvzCZ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL",
     "description": "Date display sits alongside temperature in a clean black case, based on the listing, with an automatic brightness dimmer for day or night viewing. It's corded, so an outlet needs to be nearby.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Date and temperature readout",

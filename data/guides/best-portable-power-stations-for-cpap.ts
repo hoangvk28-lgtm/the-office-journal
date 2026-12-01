@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gapbcAKVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJD7LCY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJD7LCY4",
     "description": "5 lb frame, built as an emergency, outdoor, and camping backup battery. Eight output ports let multiple devices charge at once, with dual 110V pure sine wave AC outlets keeping the unit quieter, more efficient, and more stable while protecting sensitive electronics like laptops.\n\nTwo regulated DC outputs (12V/24V) provide stable power for DC appliances like mini-fridges or car vacuums. Three charging methods (compatible 12-25V solar panel not included, wall outlet, or 12V car socket) reach 80% in 2 hours at maximum 65W speed, backed by a battery management system with voltage and temperature control supporting over 1000 charge cycles.",
     "specs": [
       "296Wh, 300W, ETL certified, 6.5 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lUtZAkajL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CXN4TZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CXN4TZR",
     "description": "This 256Wh LiFePO4 station delivers 300W continuous power with a 600W peak surge through pure sine wave output, safe for laptops, mini fridges, CPAP machines, and drones. Six output ports include an AC outlet, dual DC5521 ports, a car cigarette lighter port, an 18W USB-A, and a 60W USB-C PD.\n\n3000 charge-discharge cycles document nearly a decade of regular use, backed by 6-layer BMS protection and pass-through charging that lets you charge the station and devices simultaneously. 5 hours, with a built-in MPPT controller optimizing solar efficiency and a 3-level LED light with SOS mode for emergencies.",
     "specs": [
       "256Wh, 300W (600W surge), 6.4 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Ey75o-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6",
     "description": "5 lbs, this is documented 17% lighter than the industry average for its class, with an integrated handle built for long hikes. Six devices connect at once across 2 AC outlets, a 100W USB-C PD port, 2 USB-A ports, and a 120W car port, with 300W rated output and 600W peak surge.\n\nPremium LiFePO4 chemistry delivers over 4000 charge cycles before dropping to 70% capacity, a documented 11-plus year service life. 5 hours, flexible for different outdoor setups.",
     "specs": [
       "292Wh, 300W (600W surge), 7.5 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H27zmeiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8HMDRYZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8HMDRYZ",
     "description": "A 110V AC inverter supports most household AC needs excluding heating appliances over 270W, and pass-through charging is documented as supported.\n\nTwo LED flashlights, one on top with two brightness levels and one on the side with three modes including SOS, add genuine emergency utility. Three recharge methods (wall outlet in 7 hours, car adapter in 9 hours, or an optional solar panel) give real flexibility for a station this compact.",
     "specs": [
       "148Wh, 200W (270W max), 3.3 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Oo8ZguiRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN38B5PS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN38B5PS",
     "description": "This 228Wh station delivers 300W (600W surge) pure sine wave power supporting laptops, tablets, CPAP machines, projectors, and mini-refrigerators under 300W. Nine devices connect simultaneously via dual USB-A, a USB-C output, dual 300W AC outlets, dual DC ports, a cigarette lighter port, and a wireless charging pad, comprehensive for this capacity.\n\nBuilt-in MPPT technology enables faster solar recharge via ENOFLO's own YT30/YT60 30W/60W panels (sold separately, about 6-7 hours), or full charge via car port (7-8 hours) or AC wall outlet (6-7 hours). A premium LED light source across the whole back panel offers bright illumination, and a clear LCD screen with BMS monitoring voltage, current, and temperature backs 12-month lifetime technical support.",
     "specs": [
       "228Wh, 300W (600W surge)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YTEqBbTsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC",
     "description": "4 lbs, this is built for grab-and-go storm prep, delivering a full 600W continuous output, twice the typical output for entry-level stations this size, with Power Lifting Mode pushing to 1500W for serious loads.\n\nEight charging modes include 380W fast wall charging (0-80% in 45 minutes, full in 70 minutes battery-safe), plus solar and car charging options. The 10ms ultra-fast UPS switch protects CPAP machines, laptops, and routers specifically during winter storms and blackouts.",
     "specs": [
       "288Wh, 600W (1500W Power Lifting)",

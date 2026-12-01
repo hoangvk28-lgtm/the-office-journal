@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415Q7qsFObL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGK8TG51?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGK8TG51",
     "description": "This chair's rugged nylon frame supports up to 330 lbs, meaningfully more than most chairs at this price, and its S-shaped spine-fitting design combines seat height, headrest, lumbar, and backrest adjustment into one package. 1 inch thick cushion accommodates a wide range of body types from 5 feet to 6 feet tall.\n\nIts recline function tilts the backrest from 90 to 135 degrees, and the adjustable headrest specifically targets neck relaxation during extended desk sessions, a feature not every budget chair includes.\n\nBest for buyers who want the highest weight capacity and most complete adjustment set in this comparison.",
     "specs": [
       "330 lb capacity, nylon frame",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J5E4HHjkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMRD2Z69?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMRD2Z69",
     "description": "This chair's lockable reclining function, adjustable from 90 to 135 degrees via a push lever, is paired with a retractable footrest, letting it double as a rest spot during breaks in a way a purely upright chair can't. Its flexible headrest adjusts both up and down and back and forth, targeting cervical pressure reduction more precisely than a fixed headrest.\n\nIts 5-point base supports up to 275 lbs, and the breathable mesh material combined with a deformation-resistant high-density cushion keeps it usable well beyond initial setup.\n\nBest for buyers who specifically want a lockable recline with footrest for breaks during the workday.",
     "specs": [
       "275 lb capacity, 5-point base",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41g7G7Hgo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKNN49QP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKNN49QP",
     "description": "This chair's SGS-certified gas lift is a genuine safety differentiator at this price point, meaning its height adjustment mechanism has passed independent third-party testing rather than relying solely on the manufacturer's own claims. Its waterfall seat design and adjustable lumbar support work together to maintain balanced comfort through long sitting sessions.\n\nFlexible armrests raise up to let you tuck the chair fully under a desk or sit cross-legged, a useful feature for smaller rooms, and the full 360-degree swivel keeps movement effortless.\n\nBest for buyers who specifically want a certified gas lift and space-saving flip-up armrests at a lower price.",
     "specs": [
       "SGS-certified gas lift",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P8569fyuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZGKNCLJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZGKNCLJ",
     "description": "At under $34, this is by far the least expensive pick in this comparison, yet it still includes a BIFMA-certified gas lift, a genuine certification match for the pricier NEO CHAIR pick despite the significant price gap. Its scientifically contoured mid-back design and lumbar support target the natural spine curve, and a small storage space at the back of the chair holds books or a tablet.\n\nIts 250 lb capacity is the lowest stated figure in this comparison, a real tradeoff for the low price, and fixed rather than flip-up armrests trade some space-saving flexibility for structural stability.\n\nBest for buyers on the tightest budget who still want a certified gas lift for safety.",
     "specs": [
       "BIFMA-certified gas lift, 250 lb capacity",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HsnK4CZ9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYV2MN4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYV2MN4P",
     "description": "DREO Portable Air Conditioner 318S is the top pick in this comparison. Increase coverage up to 14 ft. 3-in-1 versatile ac unit: you can not only choose from cool/fan/dry modes, but the portable air conditioner 318s also has three functions to control within each mode, making it well suited to all scenarios.\n\nThis self evaporating portable ac equipped with dreo's patented algorithm, sensors and pump evaporate excess water automatically eliminating the need for drainage in environments under 90% humidity, which is the main thing that distinguishes this pick from the other picks in this comparison.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Increase coverage up to 14 ft",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XoXjXBtuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYDRXDG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYDRXDG3",
     "description": "DREO Portable Air Conditioner 318S is a strong alternative worth comparing directly against the top pick. Increase coverage up to 14 ft. 3-in-1 versatile ac unit: you can not only choose from cool/fan/dry modes, but the portable air conditioner 318s also has three functions to control within each mode, making it well suited to all scenarios.\n\nThe gap between this and the other picks in this comparison isn't in the essentials, it shows up in this self evaporating portable ac equipped with dreo's patented algorithm, sensors and pump evaporate excess water automatically eliminating the need for drainage in environments under 90% humidity.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Increase coverage up to 14 ft",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KcYGzSO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F48NKGTK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F48NKGTK",
     "description": "DREO Portable Air Conditioner 516S is a strong alternative worth comparing directly against the top pick. Increase coverage up to 16 ft. 3-in-1 versatile ac unit: you can not only choose from cool/fan/dry modes this home air conditioner also has three functions to control within each mode, making it well suited to all scenario.\n\nAgainst DREO Portable Air Conditioner 318S, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Increase coverage up to 16 ft",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RDqP0XCfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3HRSN8B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3HRSN8B",
     "description": "DREO Portable Air Conditioner 515S is a strong alternative worth comparing directly against the top pick. Increase coverage up to 16 ft. Reduces the standing ac compressor and turbulence noise to just 45db, ideal for bedtime or working environments without interruptions.\n\nSide by side with DREO Portable Air Conditioner 318S, the real difference worth noting is this self evaporating portable ac equipped with dreo's patented algorithm, sensors and pump evaporate excess water automatically eliminating the need for drainage in environments under 90% humidity.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Increase coverage up to 16 ft",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31AtD2nF+7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYF65P1T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYF65P1T",
     "description": "DREO Inverter Portable Air Conditioners, High Efficiency, 14000 BTU Dual-Hose is the priciest pick in this lineup. This portable ac delivers 14k BTU ASHRAE (10k doe) cooling for rooms up to 200-300 sq. This portable ac uses patented self-evaporating tech sensors and pump evaporate excess water automatically eliminating the need for drainage in environments under 90% humidity.\n\nS to stay comfortable: this portable air conditioner supports app, remote, and alexa voice control, making it easy for kids, seniors, or anyone at home to adjust cooling anytime, anywhere with less effort ends up being the detail that matters most for most buyers.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Portable ac delivers 14k BTU ASHRAE (10k doe) cooling",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318XyhpvUuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MKPDJRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MKPDJRT",
     "description": "DREO Tower Fan for Bedroom is the most affordable pick here that still clears the capability floor for this category. Thanks to dreo's upgraded brushless dc motor combined, the tower fan achieves faster spin to deliver stronger airflow, with airflow speeds reaching up to 28ft/s and projecting up to 34ft. Featuring an algorithmic impeller design, and an upgraded dc motor, this tower fan delivers quiet operation, making it ideal for work and nighttime use.\n\nFeatured with 8 speeds settings and 4 modes(normal/natural/sleep/auto), catering to all your needs, from gentle breezes to powerful gusts across diverse scenarios, which is the main thing that distinguishes this pick from DREO Portable Air Conditioner 318S.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Thanks to dreo's upgraded brushless dc motor combined",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31J6W0MFwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F246G72Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F246G72Q",
     "description": "DREO Portable Air Conditioner 319S is a strong alternative worth comparing directly against the top pick. Increase coverage up to 14 ft. 3-in-1 versatile ac unit: you can not only choose from cool/fan/dry modes, but the portable air conditioner 319s also has three functions to control within each mode, making it well suited to all scenarios.\n\nHeld up against DREO Portable Air Conditioner 318S, both cover the basics equally well, what actually separates them is this self evaporating portable ac equipped with dreo's patented algorithm, sensors and pump evaporate excess water automatically eliminating the need for drainage in environments under 90% humidity.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Increase coverage up to 14 ft",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gdV7NF4XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN9G7NTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN9G7NTL",
     "description": "DREO TurboCool Misting Fan 765S is a strong alternative worth comparing directly against the top pick. 7 ft, these cooling fans that blows cold air delivers fast heat relief across your space. Extended runtime, effortless cleaning: this standing fan's 6l tank delivers up to 7h of turbo cooling mist or 30h on low per refill.\n\n3‐in‐1 climate control: from summer heat to winter dryness, this dreo evaporative air cooler works as a fan, misting cooler, and humidifier, a detail worth checking closely before choosing between this and DREO Portable Air Conditioner 318S.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Ultrasonic cooling, instant temp drop",

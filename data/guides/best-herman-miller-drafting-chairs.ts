@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419gla3Ux9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B9MVZ63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B9MVZ63",
     "description": "Herman Miller Aeron Drafting Stool Size B with After Market Drafting Ring is our overall pick in this lineup.\n\nHerman Miller Aeron Drafting Stool Size C with After Market Drafting Ring is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Lumbar support on a drafting chair is typically thinner and less adjustable than on a dedicated ergonomic office chair, so long seated sessions may need a cushion.",
     "specs": [
       "Herman miller aeron"
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419gla3Ux9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B9MNRVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B9MNRVP",
     "description": "Herman Miller Aeron Drafting Stool Size C with After Market Drafting Ring is the top-tier pick in this comparison.\n\nAgainst Herman Miller Aeron Drafting Stool Size B with After Market Drafting Ring, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A drafting chair's higher seat range only pays off at standing-desk height, roughly 40 to 44 inches, so measure your actual desk before assuming it fits.",
     "specs": [
       "Herman miller aeron"
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31y6A9-nnZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B41X9SMT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B41X9SMT",
     "description": "Primy Drafting Chair Tall Office Chair with Flip-up Armrests Executive is a strong alternative worth comparing directly against the top pick. This ergonomic chair has a curved backrest, which perfectly fits your body curve. The breathable mesh back of the seat and the 3 inch thick streamlined seat cushion are soft and elastic enough to reduce the discomfort caused by sitting for a long time.\n\n360°rotating chairs can facilitate communication, a detail worth checking closely before choosing between this and Herman Miller Aeron Drafting Stool Size B with After Market Drafting Ring.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Lumbar support on a drafting chair is typically thinner and less adjustable than on a dedicated ergonomic office chair, so long seated sessions may need a cushion.",
     "specs": [
       "Adjustable drafting chair",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d0CXVL0hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN32ZC9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN32ZC9K",
     "description": "HYLONE Drafting Chair Tall Office is a strong alternative worth comparing directly against the top pick. Ergonomically designed backrest and prominent lumbar support fit the natural curve of the spine, and keeps you in a good seating posture. Our drafting stools are made of softer and thicken foam to bring you more comfortable sitting experience.\n\nTo accommodate different users needs, our high office chairs choose expensive but high quality rubber wheels, a detail worth checking closely before choosing between this and Herman Miller Aeron Drafting Stool Size B with After Market Drafting Ring.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A drafting chair's higher seat range only pays off at standing-desk height, roughly 40 to 44 inches, so measure your actual desk before assuming it fits.",
     "specs": [
       "Comfortable tall office chair",
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uKWprP71L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DGI2CZ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DGI2CZ8",
     "description": "Herman Miller Classic Aeron Chair is a strong alternative worth comparing directly against the top pick. Aeron size b provides optimal support for people 5'5\" to 6'2\" and 150 to 230 pounds, posture fit supports the base of the spine for healthy posture. Patented pellicle woven suspension textile weaves together two unique materials with elastic properties to make the seat.\n\nKinematic tilt mechanism allows the chair to move with your body, pivot points align with the hips, knees and ankles for a natural recline motion, which is the main thing that distinguishes this pick from Herman Miller Aeron Drafting Stool Size B with After Market Drafting Ring.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Lumbar support on a drafting chair is typically thinner and less adjustable than on a dedicated ergonomic office chair, so long seated sessions may need a cushion.",
     "specs": [
       "Aeron size b provides optimal support for people 5'5\" to 6'2\"",
@@ -346,7 +346,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nZEDtsiZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00TXS2FR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00TXS2FR6",
     "description": "Herman Miller Aeron Executive Office Chair-Stainless Steel is a strong alternative worth comparing directly against the top pick. Tension control /fully loaded chair. Rear tilt lock/ forward tilt / lumbar lumbar.\n\n12 year warranty and 30 day money back, a detail worth checking closely before choosing between this and Herman Miller Aeron Drafting Stool Size B with After Market Drafting Ring.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A drafting chair's higher seat range only pays off at standing-desk height, roughly 40 to 44 inches, so measure your actual desk before assuming it fits.",
     "specs": [
       "Tension control /fully loaded chair",
@@ -373,7 +373,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wp+boWaGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNVMSRLJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNVMSRLJ",
     "description": "HOOBRO Height Adjustable Rolling Stool is the best-value option in this roundup, priced lowest without a real capability gap. 1\" - 24\") feature of this rolling stool enables it to serve multiple occasions. With 5 durable universal wheels at the bottom to ensure 360 degree rotation and excellent flexibility, this drafting chair can easily promote your work efficiency.\n\nThe gap between this and Herman Miller Aeron Drafting Stool Size B with After Market Drafting Ring isn't in the essentials, it shows up in the seat of this rolling stool is filled with high elastic sponge and covered with easy-to-clean pu, ideal for people who need to sit for a long time to work.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Lumbar support on a drafting chair is typically thinner and less adjustable than on a dedicated ergonomic office chair, so long seated sessions may need a cushion.",
     "specs": [
       "Suitable for various scenes",
@@ -401,7 +401,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NElNtvUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8KX7LB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8KX7LB6",
     "description": "Brick Attic Drafting Chair with Backrest, Adjustable Foot Rest Rolling Stool is a strong alternative worth comparing directly against the top pick. 6-inch five-star casters drafting chair, less prone to tipping over and more stable. 75 inches, making it suitable for users of varying heights.\n\nThe gap between this and Herman Miller Aeron Drafting Stool Size B with After Market Drafting Ring isn't in the essentials, it shows up in the pu leather backrest of this standing chair can be removed as needed.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A drafting chair's higher seat range only pays off at standing-desk height, roughly 40 to 44 inches, so measure your actual desk before assuming it fits.",
     "specs": [
       "Humanization design",

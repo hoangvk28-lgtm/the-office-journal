@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dLu9fgzgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ6P84WH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ6P84WH",
     "description": "8 lbs, this packs up for a mountain trip without weighing you down. LiFePO4 batteries rated for 3500+ cycles back a documented near-10-year lifespan, with BLUETTI's AI-BMS preventing overcharging and short circuits.\n\nTurbo Charging Mode via the app enables 580W AC input for a genuine 0-80% charge in 45 minutes, or a full charge in 6 hours via 100W solar. Six outlets include dual 700W AC outlets, a 15W USB-A, dual 65W USB-C, and a 12V/10A car port, handling almost anything needed on a trip.",
     "specs": [
       "448Wh, 700W, 14.8 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IcDd1adRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPDXQH32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPDXQH32",
     "description": "288Wh combined with 350W AC (700W surge) provides stable, clean pure sine wave power specifically safeguarding sensitive electronics like laptops, CPAP machines, and Starlink equipment. Six devices connect simultaneously via 2 AC outlets, a 45W USB-C PD port, dual 18W USB-A QC ports, and dual DC5221 ports.\n\nA 3500+ cycle LiFePO4 battery with integrated Smart BMS protects against overcharging, overheating, and short circuits. 2 inch footprint, this stays easy to transport for camping essentials.",
     "specs": [
       "288Wh, 350W (700W surge), 7.17 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zkyd-4ZBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJLRK1W6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJLRK1W6",
     "description": "9 lbs, this is documented as the most lightweight LiFePO4 station among similar specifications, with dual AC pure sine wave outlets covering laptops, cameras, mini-fridges, and small household appliances. 2 inch body with a foldable handle suits outdoor camping and emergency backup alike.\n\nA LiFePO4 battery rated for over 3500 charge-discharge cycles backs a documented 10+ year service life, with intelligent BMS preventing overcharging, overheating, and short circuits. 8 hours, and a built-in LED light provides convenient illumination at campsites or during emergencies.",
     "specs": [
       "230.4Wh, 350W (700W surge), 6.9 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MOGpMRJyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSDX8LTM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSDX8LTM",
     "description": "Built-in 10ms UPS automatically switches to battery power during outages, keeping WiFi routers and CPAP machines running without interruption from a 640Wh capacity. Industry-leading PowerRaise technology handles 1200W surge appliance startup loads that a standard 600W rating might otherwise trip.\n\n5-hour full AC charge keeps the unit ready for emergencies, and eight output ports across 4 AC outlets plus USB power up to 8 devices at once. The automotive-grade LiFePO4 battery rates for 4000+ cycles in a durable metal enclosure with better heat dissipation, and pure sine wave delivery protects laptops and medical devices, with a genuine 5-year warranty backing it. Note the unit is UL-labeled for indoor or dry outdoor use only, not rain or wet conditions.",
     "specs": [
       "640Wh, 600W (1200W surge)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YTEqBbTsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC",
     "description": "4 lbs, this is built for grab-and-go storm prep, delivering a full 600W continuous output, twice the typical output for entry-level stations this size, with Power Lifting Mode pushing to 1500W for serious loads.\n\nEight charging modes include 380W fast wall charging (0-80% in 45 minutes, full in 70 minutes battery-safe), plus solar and car charging options. The 10ms ultra-fast UPS switch protects CPAP machines, laptops, and routers specifically during winter storms and blackouts.",
     "specs": [
       "288Wh, 600W (1500W Power Lifting)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hnRsSVogL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9H8W8HP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9H8W8HP",
     "description": "48Wh (140,400mAh) station delivers 500W pure sine wave output to phones, laptops, tablets, MacBooks, TVs, projectors, small blenders, car refrigerators, drones, and CPAP machines rated under 500W, silent and fume-free. 0, a 60W USB-C PD, dual DC ports, a car port, and a wireless charger.\n\n5x faster than a universal USB-C charger. A built-in BMS protects against temperature, overvoltage, overcurrent, and short circuits, with the pure sine wave AC inverter better protecting sensitive devices. Three recharge methods (100W/200W solar panel not included in 6-9 hours, car charger in 7-8 hours, or wall outlet in 6-7 hours) give real flexibility, with a specific note to recharge at least every three months when idle.",
     "specs": [
       "519.48Wh, 500W, 10 simultaneous devices",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P2dHAe-SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPFL1CH3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPFL1CH3",
     "description": "48Wh (140,400mAh) with pure sine wave AC output safely powering virtually any device under 500W, from CPAP machines to mini-fridges and small appliances. 0, a 60W USB-C PD, dual DC ports, a car port, and a wireless charging pad.\n\n5x faster than standard charging. Three recharge paths give real flexibility: solar in 6-9 hours with a 100W+ panel (sold separately), car charging in 7-8 hours, or wall outlet overnight in 6-7 hours, with a documented BMS covering temperature, overvoltage, overcurrent, and short-circuit protection.",
     "specs": [
       "519.48Wh, 500W (1000W peak), 14.1 lbs",

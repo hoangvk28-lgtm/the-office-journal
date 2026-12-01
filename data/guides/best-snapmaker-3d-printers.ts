@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q3A3uAqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW17L5XB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW17L5XB",
     "description": "Snapmaker Artisan 3D Printer, Dual Extrusion 3D Printing, 400x400x400mm Large is our overall pick in this lineup. Artisan large 3D printer achieves complex projects with ease in 400mm x 400mm x 400mm large work area. Improve performance in printing speed and precision with the dual-extrusion 3D printing module that is equipped with 7:5:1 planetary plus dual extrusion gears.\n\nSet next to FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "To make 3-in-1 function for every passion",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a strong alternative worth comparing directly against the top pick. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nWeighing this against Snapmaker Artisan 3D Printer, Dual Extrusion 3D Printing, 400x400x400mm Large, combines a 280°c direct drive extruder with dual-fan cooling and vibration compensation ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "One-click automatic printing",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Lko3eoKhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DRSKYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DRSKYP",
     "description": "Snapmaker 3 in 1 Addons for Artisan 3D Printer Including Artisan Enclosure, 200W is a strong alternative worth comparing directly against the top pick. Premium 3-in-1 addons for snapmaker artisan include laser engraver cnc carving functions of the artisan 3-in-1 3D printer. This item only includes artisan enclosure / 200w cnc module / 40w laser module.\n\nSnapmaker Artisan 3D Printer, Dual Extrusion 3D Printing, 400x400x400mm Large is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Laser class",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-I7mYKWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B",
     "description": "FLASHFORGE AD5X Multi-Color 3D Printer is a strong alternative worth comparing directly against the top pick. Bring your creations to life with vibrant, multi-color prints. Enjoy smooth, uninterrupted prints with the advanced 1-click auto leveling feature that automatically calibrates your print bed for optimal results every time.\n\nSet next to Snapmaker Artisan 3D Printer, Dual Extrusion 3D Printing, 400x400x400mm Large, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Vivid multi-color printing",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eYK42AGiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2Q8CV5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2Q8CV5N",
     "description": "Snapmaker U1 3D Printer User Guide: A Step-by-Step Guide to Multi-Color Printing is the best-value option in this roundup, priced lowest without a real capability gap.\n\nSnapmaker Artisan 3D Printer, Dual Extrusion 3D Printing, 400x400x400mm Large is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "See full specifications on the product listing"
@@ -355,7 +355,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QJrtDu-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161",
     "description": "FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is a strong alternative worth comparing directly against the top pick. Powered by an all-metal corexy frame and 20,000mm/s2 acceleration, adventurer 5m pro reaches speeds up to 600mm/s.\n\nAgainst Snapmaker Artisan 3D Printer, Dual Extrusion 3D Printing, 400x400x400mm Large, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Powered by an all-metal corexy frame",

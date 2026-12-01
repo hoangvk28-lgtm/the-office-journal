@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pYJtHKDzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08F4457FC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08F4457FC",
     "description": "2 Pack Badge Holders and Heavy Duty Retractable Reel Clips Set is our overall pick in this lineup. The badge holder is made of premium PU leather, upgraded and reinforced construction makes it more sturdy and durable.\n\nAgainst GOVO T4 Badge Holder/Wallet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Badge holder is made of premium PU leather, upgraded",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-6tp4R85L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C2439BH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C2439BH",
     "description": "GOVO T4 Badge Holder/Wallet is a strong alternative worth comparing directly against the top pick. The holder’s body and screen are made from 2mm thick polycarbonate and secured by steel fasteners. The only badge holder equipped with steel wire spring that holds cards well, whether loaded with 1 or 4 cards.\n\nHeld up against 2 Pack Badge Holders and Heavy Duty Retractable Reel Clips Set, both cover the basics equally well, what actually separates them is clip is made from manganese steel, stronger than standard steel.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Durable and light weight",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L9PTjyOaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HQFBYRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HQFBYRJ",
     "description": "Teskyer Leather ID Badge Holder with Lanyard is a strong alternative worth comparing directly against the top pick. Soft woven nylon lanyard for id badges includes a quick-release buckle for convenient daily use, making it ideal for office employees, teachers, nurses, students and delivery professionals. Scan employee badges and cruise ship cards without removing them from the holder, while keeping your essential cards and cash secure wherever work or travel takes you.\n\nThe gap between this and 2 Pack Badge Holders and Heavy Duty Retractable Reel Clips Set isn't in the essentials, it shows up in ideal for offices, hospitals, schools, conferences, airports and cruise vacations.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Your badge holder and wallet in one",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tcWRFIq5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0769GYHV2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0769GYHV2",
     "description": "Leamekor ID Badge Holder with Neck Lanyard PU Leather ID Badge Wallet Case is a strong alternative worth comparing directly against the top pick. High quality synthetic leather, fabric lining, quality metal buckle and PVC id badge holder window.\n\nSet next to 2 Pack Badge Holders and Heavy Duty Retractable Reel Clips Set, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "High quality synthetic leather",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QF+UNgKYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBKVSTL2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBKVSTL2",
     "description": "JSHYGOUP Law Enforcement Badge Wallet is the premium option here, positioned above the rest on price. Made of drum-dyed black leather with reinforced stitching and a high-gloss leather finish, this simple, stylish, collapsible wallet holds your money and cards securely, with a window for a license or id.\n\nThe gap between this and 2 Pack Badge Holders and Heavy Duty Retractable Reel Clips Set isn't in the essentials, it shows up in this badge wallet is best suited for pin style badges and can also be used for some clip on badges.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Size specifications",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kt9-jnV2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H18JBV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H18JBV9",
     "description": "PU Leather ID Badge Holder is a strong alternative worth comparing directly against the top pick. Made from PU leather, the life-mate badge holder is more durable and comfortable than the plastic one. A credit card slot in front, which could also hold a work id/school id, and a non-full card slot in the back, which could hold a credit card and some cash.\n\nSet next to 2 Pack Badge Holders and Heavy Duty Retractable Reel Clips Set, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Product material",

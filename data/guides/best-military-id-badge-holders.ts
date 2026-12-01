@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ftbdPLWiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C6KJL4N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C6KJL4N",
     "description": "IronSeals Tactical ID Card Holder Hook & Loop Patch Badge Holder Detachable is our overall pick in this lineup. Detachable front part with a clear window for id card/name card; 3 mesh pockets for credit cards on the back (fit 2 credit cards each) and a retaining hook & loop strap to secure your credit card.\n\nOneTigris Tactical ID Card Holder Hook & Loop Patch Badge Holder Neck Lanyard covers similar ground, though 1 Elastic band for pen holder is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Durable nylon",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lYKdNbwFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MY4P2DL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MY4P2DL",
     "description": "OneTigris Tactical ID Card Holder Hook & Loop Patch Badge Holder Neck Lanyard is the premium option here, positioned above the rest on price. Features a low-profile, field-ready design with a detachable hook-and-loop front panel. Includes a rugged d-ring and lanyard for vertical or horizontal carry.\n\nEquipped with an elastic loop to secure pens, markers, or small tools, a detail worth checking closely before choosing between this and IronSeals Tactical ID Card Holder Hook & Loop Patch Badge Holder Detachable.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Features a low-profile",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Aqr6f+FIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07D7J5BD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07D7J5BD6",
     "description": "ID Stronghold - RFID Blocking Secure Badge Holder - Duolite 2 Card ID Holder is a low-cost pick that doesn't skip the essentials. 56 mhz signals to prevent electronic skimming, badge cloning, and data theft while allowing clear visibility of your id for workplace checks. Holds two iso7810 id-1 (credit card size) badges back-to-back; well suited to employees carrying building access, proximity, and smart id cards simultaneously.\n\nIronSeals Tactical ID Card Holder Hook & Loop Patch Badge Holder Detachable is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Government-compliant electromagnetically opaque sleeve shields contactless smart cards from unauthorized reads",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RlHxqCMZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79",
     "description": "MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge is a strong alternative worth comparing directly against the top pick. The set is composed of PC retractable keychain and PC badge holder, heavy-duty original design, durable and stylish! 5 inches, and the door can be opened quickly and easily without pulling out the key.\n\nIronSeals Tactical ID Card Holder Hook & Loop Patch Badge Holder Detachable is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Original design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-z6QYn0zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3VLVMYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3VLVMYQ",
     "description": "Oaridey ID Badge Holder with Metal Clip is a strong alternative worth comparing directly against the top pick. The cool and stylish oaridey carbon fiber id badge holder is built with military-spec PC and a manganese steel clip. This id card holder features embedded silicone grains that grip the card sides and an internal metal spring that locks the card itself in place.\n\nThis id badge holder is engineered for efficiency, which is the main thing that distinguishes this pick from IronSeals Tactical ID Card Holder Hook & Loop Patch Badge Holder Detachable.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Military-grade durability",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fePSjzF6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D93PJVQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D93PJVQN",
     "description": "LIUGX Badge Holder with Breakaway Lanyard is a strong alternative worth comparing directly against the top pick. 6 Card slots: the patented internal metal spring system holds 1-6 standard-sized cards securely in place, ensuring that your cards will not fall out no matter how much you move. Our lanyards are capable of one-click detachment, so you can instantly use your badge for a quick scan and then effortlessly reattach it.\n\nAgainst IronSeals Tactical ID Card Holder Hook & Loop Patch Badge Holder Detachable, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Unique design",

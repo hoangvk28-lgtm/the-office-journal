@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3",
     "description": "Dual VESA mounting holes are explicitly listed in this monitor's own feature description, molded into the metal chassis, no separate adapter plate required. 4 lb / 2kg) may not hold it steady, verify your specific arm's minimum weight rating before mounting.\n\nConfirmed native VESA holes, no adapter plate required. On price, it comes in below VisionOwl Portable Monitor for Laptop, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Pricier than budget picks.",
     "specs": [
       "16-inch 2.5K QHD, native dual VESA holes",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,044 Amazon ratings",
     "reviews": "2,044 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51+nqT75sRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH",
     "description": "Explicit 75x75mm VESA holes are listed alongside a built-in stand, giving you a genuine choice between the two rather than losing the stand once mounted. 7 lb, this is closer to the weight threshold many monitor arms are actually designed for, a more reliable arm-mounting candidate than the lightest picks in this guide.\n\n5K QHD 110% SRGB 144Hz USB-C.\n\nOn the other side, Full-size HDMI weight doesn't offset the bulkier profile.",
     "specs": [
       "18.5-inch FHD, 75x75mm VESA holes",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,185 Amazon ratings",
     "reviews": "5,185 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41GAXbxIzZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TWGBG3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TWGBG3P",
     "description": "This listing specifically discloses VESA (75x75@M4) on the back of the monitor, a genuine, confirmed spec rather than vague \"VESA compatible\" marketing. It's also the only pick in this guide with an OTG port, useful for plugging in a mouse or keyboard directly at a VESA-mounted permanent workstation.\n\nOn the other side, Cable strain routing not addressed for arm articulation.",
     "specs": [
       "15.6-inch FHD, VESA 75x75@M4",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OXc4g9NHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9",
     "description": "5 inches and a genuine 2K resolution, a sharper option among the confirmed-VESA picks in this guide. 48 lb, its weight sits in a reasonable middle ground for most monitor arms.\n\nOn the other side, VESA plate may prevent the fold-flat stand.",
     "specs": [
       "18.5-inch 2K QHD, 75x75mm VESA",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 10,899 Amazon ratings",
     "reviews": "10,899 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OlDMVIAEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ",
     "description": "The 360-degree adjustable VESA bracket here is unusually flexible for the price, a genuine step up from a fixed VESA plate. Explicit 75x75mm VESA compatibility with 4x M4x4mm screws included, removing the guesswork of sourcing hardware separately.\n\n5 Inch 2K QHD 120Hz 120% SRGB.",
     "specs": [
       "18.5-inch 120Hz, 125% SRGB, VESA 75x75mm",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,090 Amazon ratings",
     "reviews": "13,090 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "This is included specifically as an example of the gap this guide exists to address: it's the most reviewed monitor in this space, but its own feature list makes no mention of VESA holes, only a magnetic fold-out cover-stand. If you searched for a VESA-mountable monitor and landed here based on general popularity, this isn't the pick, without confirmed VESA holes, you'd need a separate adapter case or plate.\n\nOn the other side, Cover-stand only, not a permanent-desk solution.",
     "specs": [
       "15.6-inch 1080P, no VESA holes confirmed",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 11,984 Amazon ratings",
     "reviews": "11,984 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/5130Dsp2DML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "Another example of the same gap: this budget pick's own listing describes a smart cover doubling as a stand, with no VESA holes mentioned anywhere in its feature list, despite appearing in searches for VESA-compatible monitors. Don't assume any monitor supports VESA mounting just because it shows up in a relevant search.\n\n6\" 1080P Computer Monitor Screen Extender w/Cover. The real tradeoff against that pick: No confirmed VESA mounting holes.\n\nOn the other side, Cover-stand only.",
     "specs": [
       "15.6-inch FHD, 60Hz, no VESA holes confirmed",

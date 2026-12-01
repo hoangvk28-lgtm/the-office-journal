@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,026 Amazon ratings",
     "reviews": "4,026 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41BE3lVftQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY4S3HP2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY4S3HP2",
     "description": "At direct breathing-zone proximity, don't place this too close to your face, exhaust recirculation of exhaled breath is a real consideration at this range that whole-room CADR marketing doesn't address.",
     "specs": [
       "Up to 1076 sq ft rated",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,997 Amazon ratings",
     "reviews": "2,997 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Apo3YcVHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9SL7894?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9SL7894",
     "description": "Close-range noise and airflow-on-skin sensation are more perceptible at this direct breathing-zone proximity than for a room-corner-placed unit, factor this into placement decisions.\n\nThat said, close-range noise not independently verified.",
     "specs": [
       "Up to 880 sq ft rated",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,517 Amazon ratings",
     "reviews": "5,517 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414NIpA+xLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSKPNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSKPNL",
     "description": "Certified True HEPA H13 filtration in a portable design with a night light feature, appropriate for direct desktop placement.\n\nA thermal-interaction consideration applies at this close range, warm exhaust air near a nearby monitor or laptop's own ventilation intake, worth verifying isn't an issue for your specific setup.",
     "specs": [
       "True HEPA H13 filter",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 44,671 Amazon ratings",
     "reviews": "44,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ODC2Uu41L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GTRVJQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GTRVJQM",
     "description": "A smaller unit than the true desktop-tier picks in this guide, closer to the ultra-compact category, clarify which product tier you actually need before choosing based on size alone.",
     "specs": [
       "Compact design",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 44,671 Amazon ratings",
     "reviews": "44,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31e6d46ZnyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R",
     "description": "Quiet-focused engineering matters more here than for a whole-room unit, since you're sitting right next to it during focused work or calls.\n\nThe standout detail is that quiet-focused design for close breathing-zone placement. Balancing that out, limited whole-room contribution.",
     "specs": [
       "Small, quiet-focused design",

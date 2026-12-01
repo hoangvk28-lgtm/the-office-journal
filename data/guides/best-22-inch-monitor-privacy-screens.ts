@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/41k059xiB9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8",
     "description": "The highest rating among confirmed 22 inch filters, specifically sized for the 16:10 aspect ratio common on this size of monitor.\n\nHighest rating among confirmed 22 inch filters. On price, it comes in below [2-Pack] 22 Inch Monitor Privacy Screen, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Only fits 16:10 monitors, not 16:9.",
     "specs": [
       "22 inch, 16:10 aspect ratio",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "121",
     "imageUrl": "https://m.media-amazon.com/images/I/31wV89sbUrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G63738ZZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G63738ZZ",
     "description": "On the other side, Only fits 16:10 monitors, not 16:9.",
     "specs": [
       "22 inch, 16:10 aspect ratio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "30",
     "imageUrl": "https://m.media-amazon.com/images/I/41IvZd+7ebL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJLGXTWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJLGXTWY",
     "description": "On the other side, Highest price and lowest rating in this comparison.",
     "specs": [
       "21.5/22 inch, 16:9 aspect ratio",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "The real tradeoff against that pick: Will not fit a 22 inch monitor, reference comparison only.\n\nOn the other side, Will not fit a 22 inch monitor, reference comparison only.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "370",
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW",
     "description": "Also not a genuine 22 inch fit, but the cheapest well-reviewed option in the broader 22-to-24 inch range for reference.\n\nOn the other side, Will not fit a 22 inch monitor, reference comparison only.",
     "specs": [
       "24 inch, 16:9 aspect ratio",

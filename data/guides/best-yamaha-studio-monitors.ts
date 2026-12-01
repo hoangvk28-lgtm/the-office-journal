@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NB1pNiD8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075Q5T7Q1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075Q5T7Q1",
     "description": "YAMAHA HS5 Powered Studio Monitor is the top pick in this comparison. 2 way bass reflex bi amplified near field studio monitor with 5 inch cone woofer and 1 inch dome tweeter. Has monitors emphasize sonic purity without any coloring or alternation of the original sound.\n\nHeld up against YAMAHA HS5 Powered Studio Monitor (Pack of 2), both cover the basics equally well, what actually separates them is 54 hertz to 30 kilohertz frequency response; 45w LF plus 25w HF bi amp system for high-performance 70 watts power amplification.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "2 way bass reflex bi amplified",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kqM34cfXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFX4Z9K7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFX4Z9K7",
     "description": "YAMAHA HS5 Powered Studio Monitor (Pack of 2) is a strong alternative worth comparing directly against the top pick. The information below is per-pack only. 2-way bass-reflex bi-amplified nearfield studio monitor with 5\" cone woofer and 1\" dome tweeter.\n\nHeld up against YAMAHA HS5 Powered Studio Monitor, both cover the basics equally well, what actually separates them is 54hz-30khz frequency response.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Information below is per-pack only",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dRDErLySL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00KDWMCB0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00KDWMCB0",
     "description": "YAMAHA HS5 W 5-Inch Powered Studio Monitor (White is a strong alternative worth comparing directly against the top pick. 2 x yamaha hs5 w 5-inch powered studio monitor (white). Hs series nearfield reference monitors are the embodiment of this philosophy, delivering a concise sound image, high resolution, and flat response.\n\nWhen selecting studio reference monitors for mixing and music production, one consideration takes precedence above all others - accuracy, a detail worth checking closely before choosing between this and YAMAHA HS5 Powered Studio Monitor.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "2 x yamaha hs5 w 5-inch powered",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Smenz947L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CFOX420?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CFOX420",
     "description": "Yamaha HS5 Powered Studio Monitor is a strong alternative worth comparing directly against the top pick. 2-way bass-reflex bi-amplified nearfield studio monitor with 5\" cone woofer and 1\" dome tweeter.\n\nSide by side with YAMAHA HS5 Powered Studio Monitor, the real difference worth noting is plus 25w HF bi-amp system for high-performance 70w power amplification.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "2-way bass-reflex bi-amplified nearfield studio monitor",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NB1pNiD8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00II08GZK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00II08GZK",
     "description": "Yamaha HS5 Pair 2-Way bass-Reflex bi-Amplified nearfield Studio Monitors is the priciest pick in this lineup. 2 x yamaha hs5 2-way 70w bass reflex bi-amplified studio monitor. The yamaha hs5 speaker features two response controls with detailed settings that allow it to adapt to the surface acoustics of rooms of varying shapes and sizes.\n\nHeld up against YAMAHA HS5 Powered Studio Monitor, both cover the basics equally well, what actually separates them is with ultra-responsive woofers that utilize large, carefully selected magnets, this speaker produces low distortion sound with a well-defined bottom end at any output level.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "2 x yamaha hs5 2-way 70w bass",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uQkwEHG5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00ILALQZO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00ILALQZO",
     "description": "Yamaha HS5 W 5-Inch Powered Studio Monitor Speaker is the most affordable pick here that still clears the capability floor for this category. 21 l x 16 h x 16 w (inches). 2-way bass-reflex bi-amplified nearfield studio monitor with 5\" cone woofer and 1\" dome tweeter.\n\nSide by side with YAMAHA HS5 Powered Studio Monitor, the real difference worth noting is 54hz-30khz frequency response.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Package dimensions",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OQGK9VHmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKTR88Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKTR88Y7",
     "description": "Yamaha HS4 Powered Studio Monitor in Black is a strong alternative worth comparing directly against the top pick. 5\" cone woofer and 1\" dome tweeter. 60 Hz - 22 kHz frequency response (-10 DB).\n\nWeighing this against YAMAHA HS5 Powered Studio Monitor, 26 w and above 26 w output power ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "2-way bass-refiex powered speaker with 4.5\" cone",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ih5sD0w3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01LYCANBR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01LYCANBR",
     "description": "Yamaha HS5IW Powered Studio Monitor is a strong alternative worth comparing directly against the top pick. 2-way bass reflex type with 5\" woofer for LF and 1\" dome tweeter for HF. Reproduction frequency band 54hz - 30khz (-10db) / 74hz - 24khz (-3db) and covers wide band.\n\nWeighing this against YAMAHA HS5 Powered Studio Monitor, lf45w+hf25w biamp specifications ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "2-way bass reflex type with 5\" woofer",

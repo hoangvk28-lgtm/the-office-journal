@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4103weKUKkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW3V291T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW3V291T",
     "description": "Metal Balck Elephant Bookends Cute Animal Book Ends for Shelves is the strongest all-around choice here. These elephant bookends feature a charming design, adding a touch of whimsy and elegance to your bookshelf or desk. Crafted from high-quality metal, these bookends are built to last.\n\n9\" Metal Bookends, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Elephant design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YEmexgUVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWWZCP4X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWWZCP4X",
     "description": "9\" Metal Bookends is a strong alternative worth comparing directly against the top pick. 9\": our peacoblue bookends are crafted from high-quality sturdy cast iron with rust-resistant coating for long-lasting robustness. Our book ends for shelves desk office are design with anti-slip mat and round corner, it enhanced stability and increases safety, preventing any risk of cuts during use.\n\nMetal Balck Elephant Bookends Cute Animal Book Ends for Shelves is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Heavy duty with size 5.3\"x4.3\"x7.9\": our peacoblue bookends",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31n0jzQThAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8Y3VP38?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8Y3VP38",
     "description": "Chunful 2 Pcs Sliver Metal BookEnds Shelves is a strong alternative worth comparing directly against the top pick. Equipped with anti-slip rubber pads on the bottom, these bookends grip the shelf surface securelyno sliding, no shifting, even when you pull out a heavy book; protects your shelves from scratches at the same time. Crafted from heavy-duty steel with a smooth matte-black finish, these bookends resist bending and warping under daily use; strong enough to support an entire shelf of books, year after year.\n\nAgainst Metal Balck Elephant Bookends Cute Animal Book Ends for Shelves, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Minimalist design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51o0Pbfv4HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WRP1VQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WRP1VQL",
     "description": "Non Skid Book Ends to Hold Books is the priciest pick in this lineup. 9 inches, so different kinds of books, magazines, files, binder, etc. The heavy duty bookend is made of thickened steel plate, which makes it more stable.\n\nWeighing this against Metal Balck Elephant Bookends Cute Animal Book Ends for Shelves, this decorative bookend is a well suited choice for book lovers, teachers, readers, etc ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Large space book ends",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Pn85IJiXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMJ2GKPQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMJ2GKPQ",
     "description": "SiliFine 3D Printed Plant Pot Bookend Red Clay Color with Hidden Water Tray is the best-value option in this roundup, priced lowest without a real capability gap. Looking for a thoughtful planter gift?\n\nSet next to Metal Balck Elephant Bookends Cute Animal Book Ends for Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Size specifications",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51EgqFDFzeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H5Q17PN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H5Q17PN",
     "description": "NiHome Bookends Decorative Book Ends Metal Gold Bookends for Shelves is a strong alternative worth comparing directly against the top pick. 3\"), heavyweight to hold as many books as you like. The l-shaped bookends have a minimalist design with irregular arcs interlaced to create an artistic atmosphere.\n\nSet next to Metal Balck Elephant Bookends Cute Animal Book Ends for Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "High performance",

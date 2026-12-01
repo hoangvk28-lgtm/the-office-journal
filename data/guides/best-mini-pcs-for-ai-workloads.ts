@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "61 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XUgWeu2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F53QXNGH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F53QXNGH",
     "description": "A powerful 16-core, 32-thread Ryzen AI Max+ 395, appropriate for buyers running memory-bandwidth-intensive local language model inference workloads.\n\nStrong memory bandwidth well-suited to LLM inference specifically. On price, it's actually priced above GEEKOM A9 Max High AI Productivity Mini PC, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, High price reflecting the specialized capability.",
     "specs": [
       "AMD Ryzen AI Max+ 395, 16C/32T",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "397 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41OccK3d-wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN",
     "description": "A genuine 80 TOPS NPU alongside strong general processing, appropriate for buyers with mixed AI workload needs spanning inference, image generation, and transcription without specializing in just one.\n\nOn the other side, Premium price relative to lighter-workload alternatives.",
     "specs": [
       "AMD Ryzen AI 9 HX 370, 80 TOPS NPU",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31y-ElwqioL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7YVNFWZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7YVNFWZ",
     "description": "An Intel Core Ultra 5 125U with a built-in NPU, appropriate for buyers running lighter AI workloads like transcription that don't demand the heaviest memory bandwidth.\n\nOn the other side, Not appropriate for the most memory-bandwidth-intensive large model workloads.",
     "specs": [
       "Intel Core Ultra 5 125U with NPU",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "14 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XUgWeu2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKYZF9HL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKYZF9HL",
     "description": "The same powerful Ryzen AI Max+ 395 processor appropriate for buyers wanting strong performance across mixed inference and image generation workloads.\n\nOn the other side, Verify the specific RAM configuration for your intended workload.",
     "specs": [
       "AMD Ryzen AI Max+ 395",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "342 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41YwrXXqc+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLF4KRYT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLF4KRYT",
     "description": "A genuine Intel Ultra 9 185H with a built-in NPU, appropriate for buyers wanting solid performance across everyday AI-adjacent tasks at a more accessible price.\n\nOn the other side, Not appropriate for the most memory-bandwidth-intensive workloads.",
     "specs": [
       "Intel Ultra 9 185H (65W), NPU included",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gSQy7ZGNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZKB4SLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZKB4SLK",
     "description": "2 Gen 2, supporting 2230/2242/2260/2280 M-Key/B+M-Key NVMe SSDs, with an aluminum alloy ROG case and thermal pads pulling heat away from the drive.\n\nASUS Aura Sync RGB lighting synchronizes with a wider ecosystem of Aura Sync products for a coordinated gaming setup look, a differentiator most competitors don't offer. Ships with both a USB-C-to-C and USB-C-to-A cable, backed by a 1-year warranty.\n\nASUS Aura Sync RGB synchronizes with a broader ecosystem of Aura products. On price, it's actually priced above ASUS TUF Gaming A1 Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 10Gbps ceiling versus newer 40/80Gbps ASUS-adjacent options.",
     "specs": [
       "10Gbps USB-C 3.2 Gen 2",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21pS0403NWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW1XGH57?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW1XGH57",
     "description": "2 NVMe PCIe or SATA SSDs in 2242/2260/2280 sizes at up to 10Gbps (SATA capped at 6Gbps).\n\nThe exclusive Q-latch mechanism makes mounting an SSD tool-free, and it explicitly supports PS5 and Xbox console use alongside PCs and laptops, backed by a 1-year ASUS warranty.\n\nOn the other side, 1-year warranty is shorter than premium competitors.",
     "specs": [
       "10Gbps NVMe / 6Gbps SATA, dual protocol",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JaUZxyWLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRRK4NS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRRK4NS5",
     "description": "Military-grade toughness tested to MIL-STD-810H and IP68 water/dust resistance, with a protective silicone-rubber exterior. 2 Gen 2x2 at up to 20Gbps.\n\nThe Q-Latch mechanism enables screw-free SSD swaps, and the aluminum chassis plus thermal pad dissipate heat to prevent performance drops. Backed by a 1-year ASUS warranty, positioned for buyers who need genuine drop and dust resistance, not just a bare enclosure.\n\nOn the other side, 1-year warranty is shorter than OWC's or Satechi's 2-3 year coverage.",
     "specs": [
       "20Gbps USB-C 3.2 Gen 2x2",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31huAGnwnzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1DXBGGK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1DXBGGK",
     "description": "2 Gen 2x1 delivers zero-throttling 10Gbps bandwidth aimed at stable 4K ProRes recording and large-file transfers, ASUS says without the performance drops common on budget alternatives. IP55 water and dust resistance adds protection against harsh environments or spills.\n\nDual-protocol chip universally supports both NVMe and legacy SATA SSDs in 2230-2280 sizes, and the patented ASUS Q-Latch enables under-10-second, one-handed SSD swaps. Explicit cross-platform support down to iPhone 15/16/17 Pro via USB-C.\n\nThe real tradeoff against that pick: ASUS markets \"zero-throttling\" without independently verified sustained-load data.\n\nOn the other side, 1-year warranty versus longer coverage elsewhere.",
     "specs": [
       "10Gbps zero-throttling, USB-C 3.2 Gen 2x1",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21hgCHoHYTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3518B1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3518B1X",
     "description": "2 Gen 2x2, supporting both NVMe PCIe and SATA SSDs in 2242/2260/2280 sizes, with a liquid-silicone-rubber coating that's both heat-resistant and dust-sealing.\n\nThe exclusive ROG SSD Dashboard offers real-time performance monitoring through a custom UI, a software feature most competitors in this cluster don't offer. Tool-free push-to-open design plus a metal hook with fabric tag for portability.\n\n2 Gen 2x2 host to realize full speed.",
     "specs": [
       "20Gbps USB-C 3.2 Gen 2x2, dual bay",

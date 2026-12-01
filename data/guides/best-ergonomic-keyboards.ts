@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "The Ergo K860 uses a true split layout with a domed, curved center that keeps wrists in a more neutral position than a flat keyboard, paired with a built-in negative-tilt frame that drops the front edge below the back. That negative tilt is the detail most competing keyboards skip, and it is the single biggest factor in reducing wrist extension while typing.\n\nNegative tilt reduces wrist extension by design. On price, it's actually priced above Logitech Wave Keys Wireless Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Larger footprint than a compact board.",
     "specs": [
       "True split, domed layout",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "Wave Keys is a one-piece wave-shaped board rather than a true split, meaning the keys curve gently apart but the two halves stay fixed together. That makes it a much easier first step for someone who has never used an ergonomic layout, with a far shorter adjustment period than a full split keyboard.\n\nOn the other side, No adjustable tenting angle.",
     "specs": [
       "One-piece wave layout",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "The Arteck splits into two halves connected by a hinge that supports an adjustable tenting angle, letting each side tilt outward to reduce forearm pronation more than a fixed wave design can.\n\nOn the other side, Tenting hinge adds moving parts to maintain.",
     "specs": [
       "True split, hinged halves",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41t-gi6gelL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVQ99JB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVQ99JB5",
     "description": "This is the same Wave Keys design as our budget pick above, built in a lighter Sand colorway for a desk setup that leans neutral rather than graphite or black. The wave-shaped key layout and built-in cushioned palm rest carry over unchanged, so the ergonomic behavior is identical to the graphite version.\n\nThe real tradeoff against that pick: Same ergonomic limits as the standard Wave Keys.\n\nOn the other side, No adjustable tenting angle.",
     "specs": [
       "One-piece wave layout",
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "The PERIBOARD-512B is the cheapest pick in this list and the only wired option, which removes battery and pairing concerns entirely for a desk that stays in one spot. Its split, curved key field follows the same natural-typing principle as pricier wireless boards, just without the tenting hinge.\n\nOn the other side, Basic build compared to premium picks.",
     "specs": [
       "Split, curved key layout",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/515R435nUaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MFCTRZM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MFCTRZM",
     "description": "The Surface Ergonomic Keyboard uses a wave-shaped curve with a plush faux-leather palm rest and a domed number pad that keeps the mouse closer to center, reducing reach distance for the right hand. Build quality is the standout here, with a fabric-wrapped deck and a dedicated cutout for a smartphone or tablet stand.\n\nOn the other side, No adjustable tenting angle.",
     "specs": [
       "Wave-shaped layout",
@@ -378,7 +378,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41UUVLpm0DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DKMB981?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DKMB981",
     "description": "This is the business-focused edition of the Ergo K860, carrying the same true split, domed shape, and built-in negative tilt as the standard model, with added enterprise pairing and fleet management support through Logitech's business software. The core ergonomic design is unchanged.\n\nThe real tradeoff against that pick: Priced above the standard consumer K860.\n\nOn the other side, Same fixed split angle as the standard model.",
     "specs": [
       "True split, domed layout",

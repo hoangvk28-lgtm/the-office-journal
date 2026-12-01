@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "A quieter scissor-switch mechanism than a clicky mechanical board, relevant for video-call microphone pickup, combined with a negative-tilt split frame suited to full-workday sustained typing comfort.\n\nQuieter typing relevant to video-call mic pickup. On price, it's actually priced above Perixx PERIBOARD-512B Wired Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Split adjustment period for new users.",
     "specs": [
       "Quieter scissor-switch mechanism",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "Its padded wrist rest supports sustained comfort across long sessions.\n\nOn the other side, Desk surface can still amplify sound during calls.",
     "specs": [
       "Wired USB connection, no battery interruptions",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "A compact one-piece wave keyboard suited to a smaller home-office desk, applying our compact keyboard research's finding that this footprint sacrifices some split ergonomic benefit for a smaller daily-use footprint. Its quiet scissor-switch typing is also relevant for anyone on frequent video calls in a shared home space.\n\nOn the other side, Cannot be positioned shoulder-width apart.",
     "specs": [
       "One-piece wave frame, compact footprint",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "4G receiver, generally a stable connection choice for a home office with several other wireless devices competing for bandwidth. Its built-in cushioned palm rest supports full-workday comfort alongside a true split ergonomic benefit.\n\nThe real tradeoff against that pick: Fixed split angle, not tenting-adjustable. 4G connection in a busy home-office wireless environment.\n\nOn the other side, Windows-focused compatibility.",
     "specs": [
       "Split, angled key layout",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,166 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51mIgAEAexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6",
     "description": "A split, backlit keyboard connecting over wired USB, useful for a home office where evening or low-light sessions are common alongside daytime video calls. As with our quiet keyboard research, its scissor-switch mechanism keeps typing reasonably quiet for microphone pickup during calls, and the wired connection removes any battery-check interruption during a full workday.\n\nOn the other side, Limited backlighting value for touch typists.",
     "specs": [
       "Split, angled key layout",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "872 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nNQhQDCpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6DR13F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6DR13F",
     "description": "A wireless keyboard and mouse combo appropriate for a home office where sourcing a matched ergonomic pair in one purchase simplifies setup, applying our synthesis of quiet and compact research to both devices rather than just the keyboard.\n\nOn the other side, Higher price than a keyboard-only pick.",
     "specs": [
       "Wireless keyboard and mouse combo",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "541 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41M-dFoGk+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT",
     "description": "A split wireless keyboard with a cushioned wrist rest at a lower price than the Arteck picks above, supporting full-workday comfort at a home-office-friendly budget. Its scissor-switch typing keeps things reasonably quiet for microphone pickup during video calls, consistent with our quiet keyboard research findings applied here.\n\nOn the other side, Adjustment period for new split-layout users.",
     "specs": [
       "Split ergonomic layout",
@@ -398,7 +398,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "368 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51sxkeGyuJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJWMGFF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJWMGFF5",
     "description": "A rechargeable keyboard and mouse combo that avoids disposable battery waste, a genuine convenience for a home office where daily reliance on both devices makes battery maintenance a recurring consideration. Its matched design applies our compact and quiet research findings to a low-cost combo purchase.\n\nOn the other side, Verify sustained typing noise for video calls in buyer feedback.",
     "specs": [
       "Rechargeable keyboard and mouse combo",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "Reinforced solid steel wall construction with dual door locking bolts resists removal once mounted, backed by pre-drilled holes and included bolts to actually anchor it to a shelf, wall, or floor. A magnetic auto-locking door closes and secures itself immediately, removing the risk of cash sitting in an accidentally unlocked box.",
     "specs": [
       "0.2 cu ft, mountable steel security box",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3167",
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "A three-wrong-entries lockout triggers a genuine 5-minute security cooldown, a real deterrent against someone repeatedly guessing your money safe's code. Reinforced alloy steel with two enhanced bolts, pry-resistant concealed hinges, and a tamper-proof door back the physical protection.\n\nAn included waterproof and fireproof document bag doubles as extra protection for cash bundled with paper documents, and an automatic interior light helps you count or locate cash without fumbling in a dim storage spot.\n\nIncludes a separate fireproof bag for cash bundled with documents.",
     "specs": [
       "0.23 cu ft, mountable steel box",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "Two separate access codes are supported simultaneously, useful for a household or small business where two people each need independent cash access rather than sharing one code.\n\nHidden pry-resistant hinges reinforce the code system, and the package includes an anti-scratch carpet liner to protect the mounting surface plus a full manual walking through the two-code setup process.\n\nThe standout detail is that two independent codes support shared cash access without sharing credentials. Balancing that out, 4-step setup process is more involved than simpler competitors.",
     "specs": [
       "4.6L, SPCC steel, mountable design",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "71-inch steel reinforcement bolts and hidden hinges back the mounting.\n\n61 inches of usable interior for cash, jewelry, or documents.\n\nUSB-C emergency power backup avoids being locked out of cash on a dead battery.",
     "specs": [
       "0.23 cu ft, mountable steel security box",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "A removable shelf lets you split cash by denomination or purpose onto separate layers rather than piling everything into one compartment, at the largest capacity in this comparison. Two 18mm steel locking bolts back the mounting holes and two included expansion screws.\n\nThree access methods, personal code, emergency key, or Type-C emergency power, mean multiple recovery paths if you're locked out of cash you need, with a felt-lined bottom preventing bills from catching on rough edges.\n\nLargest capacity for bulk cash storage in this comparison. Both are worth keeping in mind before deciding.",
     "specs": [
       "0.6 cu ft, removable shelf for organizing",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "298",
     "imageUrl": "https://m.media-amazon.com/images/I/41iTPTu+ahL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWMHJGHP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWMHJGHP",
     "description": "An explicit warning against storing emergency keys inside the safe itself is a practical detail for a cash box specifically, since a stashed key defeats the point of locked cash storage. Two solid anti-pry bolts and a corrosion-resistant coating back the construction.\n\nPre-drilled holes with two included expansion screws make this mountable, and a full accessory bundle, keys, mounting bolts, carpet liner, and manual, matches pricier picks at a lower cost.",
     "specs": [
       "0.236 cu ft, mountable design",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "17441",
     "imageUrl": "https://m.media-amazon.com/images/I/41rUL1UQtbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DDFQHVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DDFQHVP",
     "description": "A 2-layer design specifically organizes cash better than most mountable safes here: the upper removable tray has 5 compartments for sorting coins and small bills, while the bottom space holds checks, receipts, or larger bills. Remove the tray entirely for extra room when needed.\n\nThis is a portable lockbox rather than a mountable safe, suited to petty cash for a small business, yard sale, or household use rather than large cash reserves needing anti-removal security. A built-in handle makes it easy to carry between locations.\n\nLowest price in this entire comparison by a wide margin. That said, not mountable, offers basic privacy rather than genuine theft deterrence.",
     "specs": [
       "Portable lockbox, not mountable",
@@ -374,7 +374,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "14461",
     "imageUrl": "https://m.media-amazon.com/images/I/318V-UgSmgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FD7VQWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FD7VQWH",
     "description": "A 3-digit combination lock avoids needing to carry or hide a key, useful for cash accessed by multiple people at a garage sale or small business event. 56\") organizes loose change, with the lower compartment holding folded bills.\n\nCold-rolled steel resists dents and scratches from daily bumps, though the manufacturer is direct that this isn't built for high-security, high-value storage, a genuine disclosure worth taking at face value for larger cash amounts.",
     "specs": [
       "Portable, 3-digit combination lock, 7.87×6.30×3.35 in",

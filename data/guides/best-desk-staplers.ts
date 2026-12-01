@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gbaJu-3iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001PME62K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001PME62K",
     "description": "Swingline Stapler is the top pick in this comparison. This black-and-silver stapler’s durable plastic housing protects the internal metal stapling mechanism for long-lasting, reliable stapling you can count on. Ideal for use on a desk or any flat surface.\n\nThe gap between this and Swingline Stapler Value Pack isn't in the essentials, it shows up in strong stapler fastens up to 40 sheets of paper.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Black-and-silver stapler’s durable plastic housing protects the internal metal stapling mechanism for long-lasting",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nj1G-zcaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IFKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IFKW",
     "description": "Swingline Stapler Value Pack is a strong alternative worth comparing directly against the top pick. Crafted with a modern look and feel, this easy-to-use stapler consistently delivers high quality stapling. Convenient package covers all of your stapling essentials.\n\nF, which is the main thing that distinguishes this pick from Swingline Stapler.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Crafted with a modern look and feel",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414pREt40NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B",
     "description": ", Easy one finger stapling with lever action, free of effort.\n\nSide by side with Swingline Stapler, the real difference worth noting is, 2X more than standard staplers, well suited to desktop use at work office, home, or in the classroom.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Jam resistant",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JDDoSZQiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC5GJKM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC5GJKM1",
     "description": "Metal Stapler Heavy Duty 50 Sheet Capacity with 1750 Staples and Staple Remover is a strong alternative worth comparing directly against the top pick. Our stapler heavy duty with metal structure ensures high quality no-jam stapling and long term use. Package includs a metal stapler, a staple remover, a box of 1,250 standard 1/4\" staples and a box of 500 5/16\" staples.\n\nSwingline Stapler covers similar ground, though our stapler can hold a full strip of 210 standard staples is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Durable metal stapler",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CF8EvQ7iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ",
     "description": "Bostitch Office Heavy Duty Stapler is a strong alternative worth comparing directly against the top pick. No-jam technology eliminates frustrating staple jams. Opens 180 degrees for tacking or crafting use.\n\nSwingline Stapler lands in a similar spot overall, but the deciding factor between the two is flat clinch design for flatter and neater paper stacks.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "No-jam technology eliminates frustrating staple jams",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zFTU9QpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1",
     "description": "Bostitch Office Stapler is the best-value option in this roundup, priced lowest without a real capability gap. Staple together papers with the bostitch office no-jam premium desktop stapler. No-jam technology for smooth stapling.\n\nSide by side with Swingline Stapler, the real difference worth noting is opens for bulletin board tacking.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Staple together papers with the bostitch office no-jam premium desktop stapler",

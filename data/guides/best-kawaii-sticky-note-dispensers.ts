@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nRfvROI0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1NBFFGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1NBFFGV",
     "description": "Pen- Aesthetic Sticky Notes is the top pick in this comparison. Measuring 3”x3”, these sticky notes are the well suited size for jotting down quick notes, to-do lists, or messages. The set includes 4 adorable designs featuring a cute bear kawaii theme, adding a fun and cheerful touch to your workspace or home.\n\nAgainst Post-it Note Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Measuring 3”x3”, these sticky notes are the well suited size for jotting down quick notes",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21znFH88tNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9VYV8KV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9VYV8KV",
     "description": "Post-it Note Dispenser is a strong alternative worth comparing directly against the top pick. This post-it sticky note dispenser with an owl design comes with one pad 3 in x 3 in 45 sheets of post-it super sticky notes. Refilling your dispenser is a breeze with post-it pop-up notes, designed to pop up one at a time for quick and easy access.\n\nPen- Aesthetic Sticky Notes, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Cute owl pop up sticky note dispenser",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TRwj4y00L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2DFGJS3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2DFGJS3",
     "description": "Litacimi Sticky Notes Holder Cute with Stencil is a strong alternative worth comparing directly against the top pick. Keep your workspace organized and stylish with our sticky notes holder with stencil. Our sticky notes dispenser is the nice tool for any list maker.\n\nThe gap between this and Mr.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Self-sticky notepad holder",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xEl50tE2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYJC3695?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYJC3695",
     "description": "Sticky Note Organizer with 2 Pads is a strong alternative worth comparing directly against the top pick. Holds up to 100 sheets of 3x3\" sticky notes to prevent messy stacks. Secure design keeps even the final note firmly in place, ensuring no wasted paper and easy access to every sheet, save long-term usage costs.\n\nPen- Aesthetic Sticky Notes, both cover the basics equally well, what actually separates them is slide open the top, replace pads in seconds, and snap shut.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Keep desks tidy & efficient",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aS1cc8CIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNJCZST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNJCZST",
     "description": "3x3 Inch Scalloped Acrylic Sticky Note Holder is a strong alternative worth comparing directly against the top pick. The contour of the post-it note box features a rounded corner design, ensuring that your hands and other items won't get scratched. 7 inches, which can accommodate all standard-sized 3x3 inch sticky notes, notebooks, and mini self-adhesive sticky notes.\n\nPen- Aesthetic Sticky Notes is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Scratch-resistant rounded corner design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31C-BPaAYEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1YHSXW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1YHSXW",
     "description": "3M Post-it Sticky Notes Cat Dispenser is the priciest pick in this lineup. (First in japan) heals just by looking at it. With its presence and talking design, it makes a great gift.\n\nPen- Aesthetic Sticky Notes lands in a similar spot overall, but the deciding factor between the two is pop-up type for easy one-handed access you can use it all the way to the last piece.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "(First in japan) heals just by looking",

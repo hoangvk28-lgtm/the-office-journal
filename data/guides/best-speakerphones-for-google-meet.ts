@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 68 Amazon ratings",
     "reviews": "68 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31oHJerSTwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWKTR73Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWKTR73Y",
     "description": "Explicitly certified for Google Meet, meaning it's been specifically tested against Google's audio pipeline rather than relying on general USB compatibility alone. 4 noise-cancelling mics with wideband audio improve call clarity.\n\nBoth USB-An and USB-C connections cover most laptop setups, useful if your team uses a mix of device types for Google Meet calls.",
     "specs": [
       "4 noise-cancelling mics, certified for Google Meet and Zoom",
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 5,905 Amazon ratings",
     "reviews": "5,905 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Hwa9J+9XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00AQUO5RI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00AQUO5RI",
     "description": "Portable wireless form factor moves easily between desk and meeting room.\n\nA proven, older design whose large review count reflects years of reliable Google Meet call usage.",
     "specs": [
       "Wireless Bluetooth, certified for Google Meet and Zoom",
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,801 Amazon ratings",
     "reviews": "5,801 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41x468UYHLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CV6MGJH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CV6MGJH",
     "description": "Not specifically certified for Google Meet (it's Zoom certified), but works reliably over standard USB/Bluetooth with Google Meet's browser-based audio, and 6 physical microphones improve voice isolation for a table of several people.",
     "specs": [
       "6 microphones, Zoom certified",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,596 Amazon ratings",
     "reviews": "1,596 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51zfICZQrEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVZLS5GZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVZLS5GZ",
     "description": "4 mics with 360° voice pickup at an affordable price, works with Google Meet over standard USB/Bluetooth without formal certification.\n\n360° pickup suits a small round table, verify it fits your specific meeting space shape before buying.",
     "specs": [
       "4 mics, 360° voice pickup",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 435 Amazon ratings",
     "reviews": "435 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Iv2SVmQfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WWYKP42?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WWYKP42",
     "description": "A simple USB plug-and-play design, works with Google Meet's browser-based audio without any specific setup, appropriate if you just need reliable basic call audio for occasional Meet calls.\n\nSolid rating base for the price, though it lacks the explicit platform certification of the top picks in this guide.",
     "specs": [
       "USB plug-and-play, 360° voice pickup",

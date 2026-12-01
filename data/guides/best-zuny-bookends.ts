@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KslPFGGOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3HCTX9P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3HCTX9P",
     "description": "Zuny Lion Vivi Bookend is the strongest all-around choice here. Zuny animal styling bookend can be a charming and adorable decorative bringing \"natural breeze\" in people's daily life. High quality- all zuny bookend are handmade and use synthetic leather, heavy-duty stitch construction, the pp cotton, and iron pellets inside help holding the book with ease.\n\nSide by side with Zuny Horse Shire Bookend, the real difference worth noting is reminder- avoid exposure to direct heat, unventilated, and humid environments.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Zuny animal styling bookend can be a charming",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EVSeVQitL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPQTM9MX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPQTM9MX",
     "description": "Zuny Horse Shire Bookend is a strong alternative worth comparing directly against the top pick. Zuny's 20th anniversary marks a milestone of maturity and stability. Built on exquisite craftsmanship, its minimalist lines embody the well suited balance of strength and grace.\n\nAgainst Zuny Lion Vivi Bookend, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Zuny's 20th anniversary marks a milestone of maturity and stability",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21SrfeSgZdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GFML8W1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GFML8W1",
     "description": "Zuny Polar Bear Bookend is a strong alternative worth comparing directly against the top pick. Adorable animal shaped- zuny animal styling bookend can be a charming and adorable decorative bringing 'natural breeze' in people's daily life. Wide application- ideal for organizing your books, cds, dvds, magazines or anything else you want to stand up in your shelves or linving space.\n\nWeighing this against Zuny Lion Vivi Bookend, reminder-avoid exposure to direct heat, unventilated, and humid environments ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Adorable animal shaped- zuny animal styling bookend can",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YzDWZ9s5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPKNV748?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPKNV748",
     "description": "Zuny Dinosaur Bobo Patterned Bookend is the top-tier pick in this comparison. The grid fabric, designed by sahco, features a classic checkered pattern with modern, minimalist color contrasts. Each artist edition comes with unique packaging inspired by stitching, a symbol of vitality and movement, ideal for gifting and collecting.\n\nHeld up against Zuny Lion Vivi Bookend, both cover the basics equally well, what actually separates them is dinosaur bobo is one of zuny's iconic designs.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Grid fabric, designed by sahco, features a classic checkered pattern with modern",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31446tuGmML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRP2LF4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRP2LF4M",
     "description": "Zuny Leopard Ray Bookend is a strong alternative worth comparing directly against the top pick. One of the most renowned advantages of the leopard is its \"speed, \" which is also the main design feature. One of ray’s front legs is designed to lift slightly, which mimics the demeanor when a leopard is waiting patiently for hunting.\n\nZuny Lion Vivi Bookend is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Zuny animal styling bookend can be a charming",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YKE+lvo+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NQHFFNQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NQHFFNQ",
     "description": "Zuny Elephant Bookend is a strong alternative worth comparing directly against the top pick. Adorable animal shaped- zuny animal styling bookend can be a charming and adorable decorative bringing \"natural breeze\" in people's daily life. High quality- all zuny bookends are handmade and use synthetic leather, heavy-duty stitch construction, the pp cotton, and iron pellets inside help holding the book with ease.\n\nWeighing this against Zuny Lion Vivi Bookend, reminder- avoid exposure to direct heat, unventilated, and humid environments ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Adorable animal shaped- zuny animal styling bookend can",

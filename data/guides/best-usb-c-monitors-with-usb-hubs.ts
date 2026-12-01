@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41LA4JXX5oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWHF97TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWHF97TT",
     "description": "Explicitly built as a docking monitor with an RJ45 Ethernet port alongside USB connectivity, reduces the number of separate dongles a desk setup needs.\n\nHeight-adjustable stand and integrated speakers add real desk-setup value beyond the hub functionality alone.\n\n0) on each hub port before assuming full speed.",
     "specs": [
       "24-inch IPS panel",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Du+XSAPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T",
     "description": "A dedicated docking station rather than a monitor with a built-in hub, useful for buyers who want to pair any monitor with a robust hub and switching capability.\n\n65W power delivery and gigabit Ethernet give real desk-setup consolidation beyond what most monitor-integrated hubs offer.\n\nGigabit Ethernet for reliable wired networking. That said, requires pairing with a separate monitor, not an all-in-one solution.",
     "specs": [
       "Dedicated docking station",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uYhQ+-HGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z",
     "description": "Includes downstream USB ports alongside its primary USB-C connectivity, appropriate for buyers who want basic hub functionality alongside a larger, higher-refresh-rate panel.\n\nVerify the exact USB standard on the downstream ports before assuming full-speed external drive performance through this monitor.",
     "specs": [
       "27-inch QHD panel",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4",
     "description": "A low-cost 8-in-1 hub for buyers who'd rather pair a separate hub with their monitor of choice than buy an all-in-one docking monitor.\n\nDual monitor support via 4K HDMI outputs makes this flexible for buyers wanting to drive two separate displays from one hub.\n\nDual monitor support via 4K HDMI.",
     "specs": [
       "8-in-1 USB-C hub",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KfwfvqAqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4",
     "description": "A dedicated docking station explicitly built for laptop and desktop switching with dual monitor hub support, appropriate for buyers running both a laptop and desktop from one setup.\n\nHigher price reflects the dual-monitor KVM switching capability alongside the hub functionality, verify this level of feature set matches your actual setup needs.\n\nThe standout detail is that robust hub port selection for peripherals. Balancing that out, higher price than a simple standalone hub.",
     "specs": [
       "Dual monitor KVM docking station",

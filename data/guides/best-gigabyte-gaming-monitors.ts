@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AbX+5pKZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF5HXGJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF5HXGJK",
     "description": "AOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE is our overall pick in this lineup. 27” Qhd ips display: enjoy stunning detail and vibrant color with a 2560x1440 quad HD resolution on a 27-inch ips panel, offering wide viewing angles and precise image quality. 3ms mprt for minimal blur and maximum clarity.\n\n5\" VA QHD 180Hz Curved Gaming Monitor.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27” Qhd ips display",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J2Xro4wpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKTVJQ5C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKTVJQ5C",
     "description": "5\" VA QHD 180Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. The gs32qca features a stunning 27-inch curved display for a view closer to the human eye than a flat monitor, giving you a more immersive feel. Achieve a super-fast response time and smooth motion clarity with an 180hz refresh rate and 1ms mprt response time.\n\nAgainst AOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Gs32qca features a stunning 27-inch curved display",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y2xgWfUaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKF8K19Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKF8K19Q",
     "description": "GIGABYTE MO27Q28GR 27\" W-OLED QHD AMD Freesync Premium Pro Gaming Monitor is the top-tier pick in this comparison. The mo27q28gr features a 27-inch cutting edge 4th gen woled display, offering next-level brightness and color saturation, reaching 1500 nits peak brightness. With bezels eliminated on all four sides, this borderless display delivers a sleek look and expansive viewing experience.\n\nAgainst AOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Mo27q28gr features a 27-inch cutting edge 4th gen woled display",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M0kuqWu1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKFW9GCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKFW9GCV",
     "description": "GIGABYTE MO27Q2A 27\" QD-OLED QHD AMD Freesync Premium Pro Gaming Monitor is a strong alternative worth comparing directly against the top pick. The mo27q2a features a stunning 27-inch qd-oled display, delivering uncompromising image quality and unmatched gaming performance down to every pixel. Gigabyte uses an ai-based algorithm to minimize the risks of burn-in issues and deploys it across a suite of oled protecting technologies in the mo27q2a’s background with minimal interference.\n\nSet next to AOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Mo27q2a features a stunning 27-inch qd-oled display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EB-cCLhEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV13J79D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV13J79D",
     "description": "GIGABYTE GS27F2 27\" SuperSpeed IPS FHD AMD Freesync Premium Gaming Monitor is a strong alternative worth comparing directly against the top pick. The gs27f2 features a stunning 27-inch superspeed ips display for the smoothest gaming experience ever! Achieve a super-fast response time and smooth motion clarity with an 240hz refresh rate and 1ms mprt response time.\n\nAOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Gs27f2 features a stunning 27-inch superspeed ips display for the smoothest gaming experience ever",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41t2FWO9GVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHBW3TG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHBW3TG3",
     "description": "GIGABYTE GS27QA SA 27\" SuperSpeed IPS FHD 180Hz AMD Freesync Gaming Monitor is a strong alternative worth comparing directly against the top pick. The gs27qa features a stunning 27-inch superspeed ips display for the most smooth gaming experience ever! With 1000:1 contrast ratio, 100% srgb color gamut, and 8-bit color depth, you can experience a fantastic color display and wide-gamut color coverage.\n\nSet next to AOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Gs27qa features a stunning 27-inch superspeed ips display for the most smooth gaming experience ever",

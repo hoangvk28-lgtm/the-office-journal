@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sn9jzQPHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5",
     "description": "This stand lifts the tower 1.75 inches off the floor with adjustable width and casters, for about $16 at the time of writing.\n\nFor a large tower, the problem is that the listing gives no width or length range and no load rating, so confirm your case fits before ordering.",
     "specs": [
       "Lift: 1.75\"",
@@ -64,7 +64,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318IsyAsPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC",
     "description": "This Hovadova stand adds locking wheels to the usual four 360-degree casters, which helps stop a heavy tower from rolling when bumped, with tool-free setup, for about $17 at the time of writing.\n\nThe listing does not give size range or load rating.",
     "specs": [
       "Casters: 4 x 360°, locking",
@@ -91,7 +91,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R2fUTfTqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9VHJCP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9VHJCP",
     "description": "The ZUAVIALA raises the tower to 21.34–28.3 inches, near desk height, and adds surface space.\n\nIt costs about $41 at the time of writing. The listing does not state a load rating or maximum case size, so confirm a large tower fits the shelf.",
     "specs": [
       "Height: 21.34–28.3\"",
@@ -118,7 +118,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jzOnbdAVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMFCFPY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMFCFPY1",
     "description": "The GreenForest is the one stand here built and rated for heavy towers: a full-metal frame with reinforced angle iron and a bottom crossbar, rated for 150 lb, on steel casters that GreenForest says roll over hardwood, tile and thick carpet and lock in place.\n\nIt also adds storage for gaming accessories.\n\nIt is the most expensive option here at about $95 at the time of writing and larger than a simple stand.",
     "specs": [
       "Load rating: 150 lb",
@@ -148,7 +148,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hxCzq3j0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9",
     "description": "The Liitrton is the budget pick for large cases because it states its range: 16.93 to 22.44 inches long and adjustable in width from about 9 inches, on four 360-degree casters, for about $15 at the time of writing.\n\nThe longer platform supports deep full-tower cases that overhang shorter stands.\n\nThe listing does not state a load rating.",
     "specs": [
       "Length: 16.93–22.44\" adjustable",
@@ -176,7 +176,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413pQoF8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL",
     "description": "This ZUAVIALA adds a power outlet to the desk-height cart, for about $46 at the time of writing.\n\nThe listing does not state surge protection, load rating or maximum case size.",
     "specs": [
       "Tower cart with power outlet",
@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DOiz9vjAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRDCFQ3K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRDCFQ3K",
     "description": "The VIVO large cart is sized for ATX towers, in steel on four casters, from an established brand, for about $30 at the time of writing.\n\nThe listing does not give dimensions or a load rating; check them against your case.",
     "specs": [
       "Fits: large ATX towers",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O90iJpE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7",
     "description": "The YOSE is the cheapest stand here at about $14 at the time of writing, but its listing gives almost no specifications: no size range, load rating or caster details.\n\nFor a large tower, that makes it hard to recommend over the Liitrton, which costs about the same and states its size range.",
     "specs": [
       "Specifications: not listed"

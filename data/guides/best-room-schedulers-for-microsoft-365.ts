@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DNjTiPoyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZMNM8MS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZMNM8MS",
     "description": "Yealink Roompanel E2 All-in-One Meeting Room Scheduling Panel, 1303172 is the strongest all-around choice here.\n\nJoan 6 Pro Black: Wireless Meeting Room Scheduler: 6 Inch Tablet E Ink Carta is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "See full specifications on the product listing"
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rAjinFZNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WXVWHZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WXVWHZ3",
     "description": "Joan 6 Pro Black: Wireless Meeting Room Scheduler: 6 Inch Tablet E Ink Carta is a strong alternative worth comparing directly against the top pick. Pro, an e-paper conference room booking display, seamlessly syncs with your company calendar (workspace, exchange, office 365, and icalendar). No need for complicated installations!\n\nYealink Roompanel E2 All-in-One Meeting Room Scheduling Panel, 1303172 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Seamless meeting room management",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RhZg60gLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7P6HH3M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7P6HH3M",
     "description": "1” Touchscreen Tablet is a strong alternative worth comparing directly against the top pick. Find a free meeting room fast and book in seconds. The integrated red/green lightbar is visible down the corridor, so you know if a room’s free without knocking.\n\nYealink Roompanel E2 All-in-One Meeting Room Scheduling Panel, 1303172 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Instant room booking",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11+jRpKjB0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXGWLQNB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXGWLQNB",
     "description": "1\" Touchscreen is a strong alternative worth comparing directly against the top pick. Designed for seamless integration with video conferencing systems through network connectivity for efficient meeting control. Features an intuitive touch-based control panel for easy navigation and meeting management.\n\nAgainst Yealink Roompanel E2 All-in-One Meeting Room Scheduling Panel, 1303172, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Designed for seamless integration with video conferencing systems through network connectivity for efficient meeting control",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21ouMuVflzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXN6M15V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXN6M15V",
     "description": "7H-952000085 Meeting Room Touch Controller with PoE Connectivity is a strong alternative worth comparing directly against the top pick. Professional meeting room touch controller with intuitive interface for seamless meeting management and room control. Features power over ethernet (poe) capability allowing single-cable installation for both power and network connection.\n\nThe gap between this and Yealink Roompanel E2 All-in-One Meeting Room Scheduling Panel, 1303172 isn't in the essentials, it shows up in sleek graphite finish complements modern meeting spaces while maintaining a professional appearance.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Touch controller",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21CckbbzDhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WXFDDKQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WXFDDKQ",
     "description": "Joan 6 Pro Gray: Seamless Calendar Integration is a strong alternative worth comparing directly against the top pick. Pro, an e-paper conference room booking display, seamlessly syncs with your company calendar (workspace, exchange, office 365, and icalendar). No need for complicated installations!\n\nYealink Roompanel E2 All-in-One Meeting Room Scheduling Panel, 1303172 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Seamless meeting room management",
@@ -378,7 +378,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413PD4tIWaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F3TQ6DQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F3TQ6DQ",
     "description": "Microsoft 365 Personal is the most affordable pick here that still clears the capability floor for this category. Designed for your windows and apple devices. Includes word, excel, powerpoint & outlook.\n\nSide by side with Yealink Roompanel E2 All-in-One Meeting Room Scheduling Panel, 1303172, the real difference worth noting is 1 Tb secure cloud storage.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Designed for your windows and apple devices",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IP8t5+vmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XW3XN1W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XW3XN1W",
     "description": "Black Box 7\" On-Wall in-Session Room Scheduler is the priciest pick in this lineup. View current status and availability of the room, including meeting details and room calendar. Make instant reservations, or extend and cancel existing meetings, directly from the touch panel through microsoft office 365, microsoft exchange server, or google apps for work.\n\nSide by side with Yealink Roompanel E2 All-in-One Meeting Room Scheduling Panel, 1303172, the real difference worth noting is options for mounting on any surface, including glass walls or flush with the wall.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "View current status and availability of the room",

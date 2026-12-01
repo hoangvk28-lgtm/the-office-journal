@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "18027",
     "imageUrl": "https://m.media-amazon.com/images/I/41oN5m8A2mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ",
     "description": "A tether cable secures this to a bed frame, desk, or radiator rather than requiring permanent mounting, useful for a dorm room or rental where you can't drill into a wall. A set-your-own four-digit combination avoids carrying a key that could be lost or borrowed.\n\nA dedicated ear bud or charging cable access port lets you charge a phone while it stays locked inside, and shock-absorbing foam construction is designed to be water-resistant for a bag or backpack.",
     "specs": [
       "Travel safe with tether cable",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "9964",
     "imageUrl": "https://m.media-amazon.com/images/I/31iXiZaJiIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077K1YH8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077K1YH8Z",
     "description": "Anti-pry steel construction with a foam-padded interior is explicitly rated for cash, jewelry, documents, and firearms together, a broad personal-item scope. A zinc alloy combination lock avoids managing a physical key.\n\nSmall enough to store discreetly in a closet or under a bed, and portable enough to relocate between a dorm room, apartment, or office desk drawer as your living situation changes.\n\nPortable between living situations.",
     "specs": [
       "Portable, anti-pry steel construction",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "A magnetic auto-locking door closes and secures itself the instant you shut it, useful for personal privacy since there's no risk of leaving it accidentally unlocked in a shared bedroom or apartment. Reinforced solid steel wall construction with dual door locking bolts backs the physical security.\n\n69 inches suited to a closet shelf or desk drawer.\n\nThe standout detail is that self-locking door removes the risk of accidentally leaving personal items exposed. Balancing that out, compact interior, verify your specific personal items fit.",
     "specs": [
       "0.2 cu ft, mountable steel construction",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3167",
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "An automatic interior light switches on for 30 seconds when opened via keypad, useful if this lives in a dim closet where you're accessing personal items like medication or documents without fumbling. The keypad confirms correct entries with an indicator light.\n\nAn included waterproof and fireproof document bag protects paper items like passports specifically, and a three-wrong-entries lockout adds a real deterrent if a roommate or family member tries guessing your code.\n\nLockout deters roommates or family members guessing your code.",
     "specs": [
       "0.23 cu ft, mountable steel box",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "Two separate access codes work simultaneously, useful for a personal safe that also needs occasional trusted access, a partner, roommate, or parent, without sharing your primary code.\n\nHidden pry-resistant hinges reinforce privacy, and the package includes an anti-scratch carpet liner plus a full manual walking through the two-code setup.\n\nTwo independent codes support occasional trusted access without sharing your primary code. Both are worth keeping in mind before deciding.",
     "specs": [
       "4.6L, SPCC steel, mountable design",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "298",
     "imageUrl": "https://m.media-amazon.com/images/I/41iTPTu+ahL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWMHJGHP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWMHJGHP",
     "description": "The listing carries an explicit, useful warning for personal safe use specifically: never store the emergency keys inside the box itself, a common mistake that defeats a safe's purpose. Two solid anti-pry bolts and a corrosion-resistant coating back the physical construction.\n\n7 inches for a drawer, cabinet, or nightstand.",
     "specs": [
       "0.236 cu ft, mountable design",
@@ -344,7 +344,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "A USB-C interface supporting an external power bank means you're never locked out of your own personal items over a dead battery, useful if you need something like medication urgently. 71-inch steel reinforcement bolts and hidden hinges back the mounting.\n\nPersonal password or emergency key both work for access, with pre-drilled installation holes to fix it under a closet, drawer, or table.\n\nUSB-C emergency power backup ensures reliable access to personal items like medication. That said, no confirmed usage history for this specific listing yet.",
     "specs": [
       "0.23 cu ft, mountable steel security box",
@@ -368,7 +368,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "93",
     "imageUrl": "https://m.media-amazon.com/images/I/41oAH0K-frL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7X326ZF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7X326ZF",
     "description": "75\" give a wide, flat layout suited to personal documents like a passport, checkbook, or watch without folding or stacking awkwardly. A customizable 3-8 digit code plus 2 emergency keys cover daily and backup access.\n\nA soft sponge-lined interior protects delicate personal items like jewelry or a watch from scratches, though the manufacturer directly states the thin metal casing has limits under pry tools or blunt force, worth weighing for a personal rather than high-security use case.",
     "specs": [
       "11.7×9.12×2.75 in wide flat interior",

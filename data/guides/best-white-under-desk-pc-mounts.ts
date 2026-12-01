@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 433 Amazon ratings",
     "reviews": "433 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31U1NGkx4qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQPHDBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQPHDBM",
     "description": "\\n\\NA white mount tucked under a desk in a dim space can actually be more visible than a black one against dark shadows and cables, an aesthetic tradeoff worth weighing if you specifically want this accessory to stay unnoticed rather than blend into a lighter-colored desk interior.\n\nIt leads this comparison on the strength of its balance between price and disclosed capacity, and it's worth weighing directly against the Under Desk PC Mount before deciding.\n\nOn the other side, White finish is less discreet than black in a dark under-desk space.",
     "specs": [
       "Up to 77lbs load capacity",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 36 Amazon ratings",
     "reviews": "36 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419ye650cxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQSS7YDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQSS7YDX",
     "description": "\\n\\nColor-matching motivation matters here, if your desk is already white or light-colored furniture, this mount's white finish blends in visually rather than standing out as a mismatched dark accessory against a lighter desk frame.\n\nSet against the Heavy Duty Under Desk PC Holder, Up to 77 lbs Load Capacity, the tradeoff here comes down to price versus disclosed weight capacity, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Fits 3 fixed desk leg sizes",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from 80 Amazon ratings",
     "reviews": "80 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31lQbs8TW9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHMXC54Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHMXC54Q",
     "description": "\\n\\nAvailability and price parity with the black variant was confirmed here, this white version carries the same price as the identical black product, no specialty-color premium found for this specific listing.\n\nRelative to the Under Desk PC Mount, this pick leans toward a different priority, whether that's a higher capacity rating, a lower price, or a mounting method suited to a different install situation.\n\nOn the other side, Lower average rating than the top picks in this guide.",
     "specs": [
       "50lb weight capacity",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 46 Amazon ratings",
     "reviews": "46 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31+gGe7234L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHVD4QZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHVD4QZ6",
     "description": "6 inches targets taller full-tower cases specifically, verify your case height falls within this range, this is the same product line covered in our broader no-screw mount research, confirming consistent structural quality regardless of color.\n\nCompared with the TOPSKY Under Desk PC Mount above, this pick trades some of that pick's proven track record for a different balance of price and capacity, worth weighing against your own priorities.",
     "specs": [
       "Max 66lbs weight capacity",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from 7 Amazon ratings",
     "reviews": "7 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41nnlE-s2-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX68WXL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX68WXL3",
     "description": "Set against the monTEK Under Desk PC Mount, the tradeoff here comes down to price versus disclosed weight capacity, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Clamp-on design for standing desks",

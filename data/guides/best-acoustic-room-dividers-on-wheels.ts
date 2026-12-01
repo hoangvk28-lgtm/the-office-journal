@@ -174,7 +174,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 40 Amazon ratings",
     "reviews": "40 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Fu6stedSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1GFN2YT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1GFN2YT",
     "description": "A 3-panel design balances coverage width against a manageable folded footprint, the most common configuration for a shared office needing occasional room division without permanently losing floor space to storage.\n\nSolid rating base for this product category, real-world evidence of reliable wheeled mobility and acoustic performance.",
     "specs": [
       "3 panels, wheeled",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from 4 Amazon ratings",
     "reviews": "4 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31N6zWVRQ9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2HC56SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2HC56SD",
     "description": "Explicitly heavy-duty construction at a lower price than the standard 3-panel top pick, worth considering if durability under frequent repositioning matters more than acoustic marketing claims. 72-inch height suits standing-height room division.\n\nVery limited review history so far given how new this listing is, weigh the well suited rating against the small sample size.",
     "specs": [
       "3 panels, 72in height, heavy-duty",
@@ -234,7 +234,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 40 Amazon ratings",
     "reviews": "40 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q4uedNnlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLYKSZYN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLYKSZYN",
     "description": "A 4th panel extends coverage width for dividing a larger open office space, at the real tradeoff of a bulkier folded footprint when you push it aside, plan for the extra floor space this needs even when stored.\n\nSame solid rating base as its 3-panel sibling, consistent evidence of reliable performance across this product line.",
     "specs": [
       "4 panels, wheeled",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 40 Amazon ratings",
     "reviews": "40 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415j3VjblVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPFRWSTM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPFRWSTM",
     "description": "A near-identical 3-panel design to the top pick at a marginally lower price, a reasonable alternative if this specific listing's current stock or exact panel finish suits your space better.\n\nSame solid rating base as the top pick, equivalent performance at this capacity tier.",
     "specs": [
       "3 panels, wheeled",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from 2 Amazon ratings",
     "reviews": "2 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31QuqUSZuOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2HCQN2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2HCQN2H",
     "description": "A second listing of the same heavy-duty 72-inch design, worth checking for stock availability or a slightly different panel finish if the primary listing is unavailable.\n\nEven smaller review count than its sibling listing, treat the well suited rating as a very early signal rather than a confirmed track record.\n\nLower price than the standard 3-panel top pick.",
     "specs": [
       "3 panels, 72in height, heavy-duty",

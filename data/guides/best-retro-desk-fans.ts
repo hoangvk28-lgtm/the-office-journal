@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mHhTQP3hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BQDUVMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BQDUVMQ",
     "description": "Lasko Oscillating Table Top Fan is the strongest all-around choice here. This small oscillating fan is built with a durable all-metal design, finished with oil-rubbed bronze for a vintage look and feel. Keep your cool where you need it most.\n\nVintage Air Circulator Fan, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Portable style",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NsLRIk-YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00TX79BK6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00TX79BK6",
     "description": "Vintage Air Circulator Fan is a strong alternative worth comparing directly against the top pick. This desk fan features vintage green metal construction with 2-speed settings, ideal as a dorm room fan for bedroom, office, or tabletop placement. Multi-directional tilt head allows you to direct powerful air circulation exactly where needed.\n\nSide by side with Lasko Oscillating Table Top Fan, the real difference worth noting is the vintage fan design combines nostalgic appeal with modern performance.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Desk fan features vintage green metal construction with 2-speed settings",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mdX-BP77L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14R1FNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14R1FNV",
     "description": "AMACOOL Oscillating Vintage Fan is a strong alternative worth comparing directly against the top pick. Power cord with exclusive safety fuse to shut off power if there any electrical fault, fully assembled out of box, fan grilles can be take off for easy cleaning, 12-month product service.\n\nLasko Oscillating Table Top Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Fit size & timeless design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51cCKqbAs-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6YLKBK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6YLKBK9",
     "description": "Good Housekeeping (92604) All-Metal 12\" Retro Desk Office Table Fan with Wide is a strong alternative worth comparing directly against the top pick. 70° Smooth oscillation with manual vertical tilt adjustment.\n\nWeighing this against Lasko Oscillating Table Top Fan, 3-Speed settings with read-accessed speed selector ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Durable, all-metal construction",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HrYneL0YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N39W04I?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N39W04I",
     "description": "Vornado VFANTM Mini Classic Vintage Metal Desk Fan is the best-value option in this roundup, priced lowest without a real capability gap. This mini desk fan delivers powerful personal cooling with Vornado' s signature air circulation technology. Featuring retro metal construction and classic styling, this tabletop fan combines timeless design with modern performance.\n\nLasko Oscillating Table Top Fan covers similar ground, though our standards are high, and so are your expectations is what tips the choice one way or the other.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Mini desk fan delivers powerful personal cooling with Vornado' s signature air circulation technology",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RHZ2qC2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD2HW295?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD2HW295",
     "description": "Holmes 12\" Vintage Metal Table Fan 3-Speed Brushed Copper Finish is a strong alternative worth comparing directly against the top pick. 3 Speed settings allow personalized airflow control. 4 ft/sec velocity for efficient cooling.\n\nWeighing this against Lasko Oscillating Table Top Fan, 80° Oscillation circulates cool air evenly throughout your space ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Custom comfort",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51C6AMS2-rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6YLHYV7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6YLHYV7",
     "description": "Good Housekeeping (92605) All-Metal 12\" Retro Desk Office Table Fan with Wide is a strong alternative worth comparing directly against the top pick. 70° Smooth oscillation with manual vertical tilt adjustment.\n\n3-Speed settings with read-accessed speed selector, which is the main thing that distinguishes this pick from Lasko Oscillating Table Top Fan.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Durable, all-metal construction",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IPUYpCD1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6YKK17Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6YKK17Y",
     "description": "Good Housekeeping 92603 All-Metal 12\" Retro Desk Office Table Fan with Wide is a strong alternative worth comparing directly against the top pick.\n\nLasko Oscillating Table Top Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "All metal construction",

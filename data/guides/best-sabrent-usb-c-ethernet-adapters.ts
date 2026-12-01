@@ -114,7 +114,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nkytx4vVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ9QGQYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ9QGQYR",
     "description": "5GbE, 1GbE, and 100Mbps, built around the Realtek RTL8157CG controller in a rugged aluminum housing that doubles as a heatsink.\n\n5Gbps instead, still a real jump over standard Gigabit, and gives clear driver troubleshooting steps if the link doesn't appear.",
     "specs": [
       "5GbE via RTL8157CG, 802.3bz compliant",
@@ -142,7 +142,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AAHil5qUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBLFTWW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBLFTWW",
     "description": "The aluminum housing doubles as a heatsink and runs warm during sustained transfers, which Sabrent says is normal for 10GbE. Supports Wake-on-LAN and PXE boot, with jumbo frames and receive-buffer tuning available for maximum throughput.",
     "specs": [
       "True 10GbE, requires Thunderbolt 3/4/5 or USB4",

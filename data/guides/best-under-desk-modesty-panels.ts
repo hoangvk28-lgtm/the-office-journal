@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sgDDDSimL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5892893?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5892893",
     "description": "HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D is the top pick in this comparison. 60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views, maintain personal space while hide cables. Features strong self-adhesive backing for tool-free installation.\n\nWeighing this against Tegeme 71\" Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt, specially designed to conceal messy cables under your desk ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ff7hcQQYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY1FW4XY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY1FW4XY",
     "description": "Tegeme 71\" Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt is a strong alternative worth comparing directly against the top pick.\n\nHolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "All-in-one privacy cable organization",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ff7hcQQYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHY5RBYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHY5RBYH",
     "description": "Tegeme 48\" Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt is a strong alternative worth comparing directly against the top pick.\n\nSet next to HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "All-in-one privacy cable organization",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316C4K3DpBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWYJ6HRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWYJ6HRS",
     "description": "VIVO Black Laminate 59 x 12 in Modesty Panel for Office Desk is the top-tier pick in this comparison. 8” panel attaches to your workstation for privacy below your desk, convenient cable routing, and a complete appearance for your workstation. Route your cables along the back of the panel for a clean and organized workspace that encourages concentration and boasts professionalism.\n\nSet next to HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Laminate modesty panel",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ff7hcQQYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8GQNZ6T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8GQNZ6T",
     "description": "Tegeme 60\" Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt is a strong alternative worth comparing directly against the top pick.\n\nSet next to HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "All-in-one privacy cable organization",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4167xE28jVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC6KZD9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC6KZD9H",
     "description": "2\" Felt Modesty Panel is a strong alternative worth comparing directly against the top pick. This dual-purpose panel provides leg coverage while organizing cords and power strips for a tidy, professional workspace. Features a durable mesh compartment and adjustable hook-and-loop straps to act as a desk cord organizer, securely holding all your adapters and wires in one accessible place.\n\nHolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D covers similar ground, though achieve effortless cord management under desk with our no drill setup is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Dual-purpose panel provides leg coverage while organizing cords and power strips for a tidy",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uX+nYiRzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8C8DVMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8C8DVMN",
     "description": "Tegeme 71'' Under Desk Privacy Panel Modesty Panel Desk Skirt is the most affordable pick here that still clears the capability floor for this category. Sized at about 71 x 28 inches/ 180 x 70 cm, it offers full coverage and privacy, helping you maintain focus and keep distractions at bay; please measure your desk width carefully before ordering for a nice fit.\n\nAgainst HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Enhance your workspace privacy",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AeNw1NJDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWDCV4T1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWDCV4T1",
     "description": "Tegeme 55\" Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt is a strong alternative worth comparing directly against the top pick.\n\nSet next to HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "All-in-one privacy cable organization",

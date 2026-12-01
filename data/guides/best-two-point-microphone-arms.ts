@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31UMpGL4arL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1N54NQD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1N54NQD",
     "description": "Lectronify Two-Section Broadcast Microphone Boom Arm with Internal Springs is the strongest all-around choice here. Adjustable microphone boom arm with 40” extension: this premium broadcast arm offers a 40” extension and full 360° rotation, allowing precise microphone positioning for podcasting, streaming, and broadcasting. Featuring an internally routed XLR 3-pin cable, this microphone arm eliminates messy cords and provides a sleek, professional setup.\n\n3” thick, providing a secure and stable hold, which is the main thing that distinguishes this pick from NEEWER Low Profile Mic Arm Desk Mount.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Adjustable microphone boom arm with 40” extension",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31c8aReyoaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMXNPL6H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMXNPL6H",
     "description": "NEEWER Low Profile Mic Arm Desk Mount is a strong alternative worth comparing directly against the top pick. 4-40 cm above the desk, allowing quick repositioning and a wider field of view.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "All metal desktop low profile stand",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cf8DH9d8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9",
     "description": "FIFINE BM88 Low Profile Microphone Boom Arm Stand for Gaming Streaming is a strong alternative worth comparing directly against the top pick. The all metal microphone arm stand provides stability and sturdy protection for your podcast microphone whether you're gaming, podcasting, recording or streaming. The arm stand for gaming can extend from the bottom of your computer screen.\n\nWeighing this against Lectronify Two-Section Broadcast Microphone Boom Arm with Internal Springs, the low profile microphone boom stand is equipped with cable managements in hiddenness to organize your microphone cables ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Sturdy metal",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gfSSTEAmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJV5S52N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJV5S52N",
     "description": "InnoGear Mic Arm Microphone Boom Arm Cable Management for Blue Yeti is a strong alternative worth comparing directly against the top pick. The boom arm is fully adjustable in 135° back and forth, and 180° up and down, easy to adjust in multiple directions silently. 3 inches extension riser for extra height.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Cable management channels",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41q7aa8vWsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY2XXT93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY2XXT93",
     "description": "SoloCast 2 Boom Arm is a strong alternative worth comparing directly against the top pick. Well suited effect - suspension boom arm hold your solocast 2 microphone in any position you want. Easy to adjustment and position - the solocast 2 boom arm rotates 360 degrees and a two axis swivel mount for giving you a well suited range of motion.\n\nThe gap between this and Lectronify Two-Section Broadcast Microphone Boom Arm with Internal Springs isn't in the essentials, it shows up in well suited covers - solocast 2 pop filter reduces wind noise and other unwanted background noise to improve the audio quality.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "well suited effect - suspension boom arm hold your solocast 2 microphone",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SWIDJ9teL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM26V4JZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM26V4JZ",
     "description": "QuadCast 2 Boom Arm is a strong alternative worth comparing directly against the top pick. Mic boom arm stand fit your hyperx quadcast 2, quadcast 2 s microphone. 4kg), protect your hyperx quadcast 2 s microphone from shaking, sinking and making noise.\n\nSide by side with Lectronify Two-Section Broadcast Microphone Boom Arm with Internal Springs, the real difference worth noting is uncovered microphone foam pop filter convenient for tap-to-mute sensor and check your hyperx quadcast 2 LED indicator.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Quadcast 2 boom arm",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WqNG-hKKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0845MNQXW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0845MNQXW",
     "description": "Gator Frameworks 1-to-2 Mic Mount Bar is the most affordable pick here that still clears the capability floor for this category. Holds up to two evenly spaced microphones with 5/8”-27 male threads. Fits any standard mic stand with a 5/8”-27 female thread.\n\nLectronify Two-Section Broadcast Microphone Boom Arm with Internal Springs covers similar ground, though ideal for stage performances, studio recording, podcasts, broadcasts, and press conferences is what tips the choice one way or the other.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Dual mic mounting",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318M6rOU1uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6BWJYSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6BWJYSY",
     "description": "InnoGear Low Profile Mic Arm Boom Arm Microphone Stand Desk Mount is a strong alternative worth comparing directly against the top pick. The built-in snap-on magnetic cable channel makes setup effortless: just press to lift and snap wires into place. Engineered from solid alloy steel, the upgraded innogear low-profile arm stand combines durability with functionality.\n\nHeld up against Lectronify Two-Section Broadcast Microphone Boom Arm with Internal Springs, both cover the basics equally well, what actually separates them is crafted from robust alloy, our c-style clamp ensures unwavering stability for both your mic and desk setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Lower arm sitting just 3.35 inches above the desk",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tK6ge5U3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J",
     "description": "This is a pen display, not a standalone device, requiring a Windows or Mac host to function. 6-inch IPS screen combines 72% NTSC (100% SRGB) color gamut with a pre-installed matte film that reduces glare while mimicking paper texture.\n\nThe battery-free AP50 stylus delivers 8192 pressure levels with tilt support, and eight press keys plus two pen buttons cover most shortcut needs. The box includes a pen holder, eight replacement nibs, a drawing glove, and both USB and AC adapter cables, with a 1-year warranty backing the hardware.",
     "specs": [
       "11.6in FHD IPS, 72% NTSC gamut",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y3uxz374L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK",
     "description": "The IPS panel runs 1920x1080 at 72% NTSC color gamut.\n\nTwo battery-free pens ship in the box, both delivering 16,384 pressure levels and 60-degree tilt recognition, a genuine two-pen value most single-pen tablets don't match. Single-cable USB-C setup covers modern hosts, with HDMI and USB-A-to-C cables included for older machines. The all-metal body includes 28 replacement nibs, a pen holder, glove, and cleaning cloth.",
     "specs": [
       "11.6in full-laminated screen, 16,384 pressure",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IiG1s0SSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31",
     "description": "0 brings genuine 16,384 pressure sensitivity with 2g initial activation force, and the thin nib with tilt auto-alignment specifically targets reduced parallax versus older Huion generations. 0 with nano-etching cuts glare and image noise while keeping the paper-textured surface intact.\n\n709 and 90% Adobe RGB. 7mm profile, it's portable despite the screen.",
     "specs": [
       "16,384 pressure levels, ΔE<1.5 factory calibrated",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tPtD8qqAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D813G71Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D813G71Q",
     "description": "0 stylus with 16,384 pressure levels and 2g initial activation force. 5 factory calibration with a certificate included.\n\nThe ST300 adjustable stand ships in the box, letting you work at multiple angles rather than buying a stand separately. Five programmable shortcut keys and dual dial buttons handle workflow control, and the single USB-C cable keeps the desk setup clean.",
     "specs": [
       "13.3in screen, 16,384 pressure levels",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dn+tXWiIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RXZC12J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RXZC12J",
     "description": "6-inch full-laminated screen pairs with 120% SRGB (92% AdobeRGB) color gamut and a 1000:1 contrast ratio, sharper shadow detail than budget pen displays. Six express keys plus a touch bar cover zoom, brush size, and other shortcuts without reaching for a keyboard.\n\nThe adjustable ST200 stand moves between 20 and 60 degrees, a real ergonomic range for extended sessions. The battery-free stylus delivers 60-degree tilt recognition with lag-free tracking, and a single 3-in-1 USB-C cable carries HDMI signal for a cleaner desk setup.",
     "specs": [
       "15.6in screen, 120% SRGB, 1000:1 contrast",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FTicq4AUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GNK18VJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GNK18VJ",
     "description": "6-inch IPS display runs 1920x1080 at 72% NTSC (100% SRGB) gamut with a pre-installed anti-reflective screen protector already applied. A slim touch bar handles zoom and scroll, with six side shortcut keys customizable per software.\n\nThe P06 battery-free stylus uses a hexagonal grip design with a digital eraser built into the tail end, plus eight replacement nibs included in the multi-function pen holder. XP-PEN backs it with a 1-year warranty and lifetime technical support, and registering the device unlocks discounted access to ArtRage 5 and other bundled software.",
     "specs": [
       "11.6in FHD, 72% NTSC (100% SRGB)",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bXstrX4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD",
     "description": "Full-laminated construction combines the glass and screen directly, targeting virtually no parallax, and the FHD display covers 88% NTSC (Adobe RGB ≥91%, SRGB ≥123%) across a 178-degree viewing angle. Sixty degrees of tilt support means shading adjustments happen by tilting the pen, not fighting software settings.\n\nA single red dial handles zoom, brush size, and canvas flip in one control, positioned for natural drawing posture, backed by eight customizable shortcut keys. The battery-free stylus runs 16,384 pressure levels at a low initial activation force and 220 RPS report rate, with a multifunctional case doubling as a stand and holding eight replacement nibs.",
     "specs": [
       "13.3in full-laminated, 16,384 pressure",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bkf5MpopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHGVXB59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHGVXB59",
     "description": "3 Pro, using the newer X3 Pro smart chip for smoother, more precise lines. Color accuracy steps up to 125% SRGB, 107% Adobe RGB, and 95% Display P3, wider than the original model.\n\nThe TÜV Rheinland-certified screen adds ten steps of soft-light treatment for eye comfort during long sessions. Setup instructions are specifically written for less tech-savvy users, and the included AC42 adjustable stand supports up to 90 degrees for better posture and heat dissipation.",
     "specs": [
       "V2: 90ms response, 20% better accuracy",

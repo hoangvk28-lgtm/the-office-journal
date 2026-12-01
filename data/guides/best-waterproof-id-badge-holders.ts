@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xsemsm0pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D79CRX6H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D79CRX6H",
     "description": "Transparent Clear Waterproof ID Card Badge Holder Case Waterproof Sports Case is our overall pick in this lineup. These clear badge holders allow for easy visibility of your id cards, passes, or credentials. Made from durable plastic material, these cases keep your identification safe from water, rain, and moisture.\n\nVertical ID Card Name Tag Badge Holder with Waterproof Type Resealable Zip is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Transparent design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3161sT3fy9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LB3DYX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LB3DYX9",
     "description": "Vertical ID Card Name Tag Badge Holder with Waterproof Type Resealable Zip is a strong alternative worth comparing directly against the top pick. Excellent resealable design ensures your cards stay dry and will not be damaged.\n\nTransparent Clear Waterproof ID Card Badge Holder Case Waterproof Sports Case lands in a similar spot overall, but the deciding factor between the two is simply clip the hook on the lanyard to the pre-punched center slot on the holder sleeve.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Waterproof badge holder",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417mS07AVrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HCCLWGL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HCCLWGL",
     "description": "Extra Thick Horizontal ID Card Name Tag Badge Holder with Waterproof Type is a strong alternative worth comparing directly against the top pick. Easy to unpack and assemble don't waste time punching holes, these come with 3 holes pre-punched; attach any style of string, chain, clip, hook, thread or lanyard.\n\nSet next to Transparent Clear Waterproof ID Card Badge Holder Case Waterproof Sports Case, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Inside of holder is 2.36.\" (height) x 3.74.\" (length)",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UK4gUpEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC1ZVH99?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC1ZVH99",
     "description": "6 Pack Badge Holder is a low-cost pick that doesn't skip the essentials. 8\"l, plenty of room inside for easy insertion and removal of cards. High-quality materials - our badge holder is made of premium material, durable and reliable, and not easy to wear, which plays a good role in protecting the cards.\n\nTransparent Clear Waterproof ID Card Badge Holder Case Waterproof Sports Case is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Value pack - the package contains 6 pack of badge holders",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wWSR1ultL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2SQ3HYV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2SQ3HYV",
     "description": "3 Pack Waterproof ID Badge Holder with Lanyard is a strong alternative worth comparing directly against the top pick. Our waterproof card holder case is made of PC material, which is sturdy, durable, and transparent, and will not easily break and fracture. Our lanyard id card holder cases are designed with a sealing o-ring at the opening, which can be well waterproof, dustproof and keep the items inside dry.\n\nAgainst Transparent Clear Waterproof ID Card Badge Holder Case Waterproof Sports Case, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Durable material",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kPVzM5cJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX5FJ2H1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX5FJ2H1",
     "description": "KINGSUM 2 Pack Waterproof Vertical ID Badge Holder Vertical Clear PVC Name is a strong alternative worth comparing directly against the top pick. Badge holder clips, waterproof seal on the top provide protection for your id cards and badges.\n\nWeighing this against Transparent Clear Waterproof ID Card Badge Holder Case Waterproof Sports Case, fsimply clip the hook on the lanyard to the pre-punched center slot on the holder sleeve ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Inside of vertical id holder is 2.4\" (wide) x 3.62\"",

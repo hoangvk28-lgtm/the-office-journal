@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/316j7WYjfbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYMRCQ7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYMRCQ7X",
     "description": "A high 4K@144Hz refresh rate over DisplayPort, appropriate for buyers wanting the smoothest possible motion on their dual-monitor setup.\n\nHigh 4K@144Hz refresh rate for smooth motion. On price, it comes in below UGREEN 8K@60Hz Displayport KVM Switch 2 Monitors 2 Computers, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify total throughput comfortably supports both monitors simultaneously.",
     "specs": [
       "2 monitors, 2 computers",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jfRwJIO6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF5Z23S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF5Z23S",
     "description": "A high 8K@60Hz resolution ceiling over DisplayPort across two monitors, future-proofing this switch well beyond typical current monitor needs.\n\n0 KVM Switch for 2 Computers Share.\n\nOn the other side, Higher price than a single-monitor DisplayPort switch.",
     "specs": [
       "2 monitors, 2 computers",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WJ-pVY9oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTPW6ZMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTPW6ZMN",
     "description": "A more low-cost single-monitor DisplayPort switch with the same high 8K@60Hz resolution ceiling as its dual-monitor sibling.\n\nOn the other side, No dual-monitor support if your needs grow.",
     "specs": [
       "1 monitor, 2 computers",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41r-g4mzwpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y",
     "description": "Both HDMI and DisplayPort connectivity give real flexibility for buyers with mixed-monitor setups not standardized on DisplayPort alone.\n\nThe real tradeoff against that pick: Higher price than DisplayPort-only alternatives.\n\nOn the other side, More complex setup given the mixed connector types.",
     "specs": [
       "3 monitors, 2 computers",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nIPKpmEQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRDQW4GT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRDQW4GT",
     "description": "A premium DisplayPort-focused docking station including 6 DP cables, reducing the hassle of sourcing separate certified cables for a three-monitor setup.\n\nOn the other side, Verify the total power delivery budget for your full peripheral setup.",
     "specs": [
       "3 monitors, 2 PCs",

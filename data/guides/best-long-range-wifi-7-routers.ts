@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,401 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41u8VJ6j2gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8",
     "description": "An affordable single-router option appropriate for smaller homes or apartments where a single unit realistically covers the space without needing mesh expansion.\n\nAny single router, including this one, is bound by the same regulatory transmit power limits as competitors, so treat 'long-range' claims as marketing rather than a meaningful physical advantage over similarly priced alternatives.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Dual-band, no 6GHz radio",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,324 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kg9-1bsvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y",
     "description": "Rated to cover up to 2,400 square feet, appropriate for mid-size single-floor homes, though that figure is a lab measurement worth discounting for real walls and furniture.\n\nIf your home exceeds this on paper coverage or spans multiple floors, honestly consider a mesh system instead, since no single router meaningfully outperforms transmit power regulations regardless of marketing language.\n\nRating is a lab figure, real obstructed coverage is meaningfully shorter.",
     "specs": [
       "Dual-band, no 6GHz radio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,158 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31cXnHQNtzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKVDZXSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKVDZXSN",
     "description": "A mesh system rather than a single router, included here as the honest recommendation for buyers whose homes exceed what a single router's transmit power can cover regardless of marketing claims.\n\nAdding physical nodes extends coverage in a way no single 'long-range' router can match, appropriate for larger or multi-floor homes where a single unit would leave dead zones.\n\nThat said, higher total cost than a single router purchase.",
     "specs": [
       "Dual-band mesh system",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,977 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/11+EgVZfdVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D955ZMSR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D955ZMSR",
     "description": "Rated to cover up to 6,000 square feet as a 3-pack, real placement and wall construction still matter more than the marketed figure, worth planning node placement thoughtfully rather than assuming automatic whole-home coverage.",
     "specs": [
       "Dual-band mesh, 3-pack",

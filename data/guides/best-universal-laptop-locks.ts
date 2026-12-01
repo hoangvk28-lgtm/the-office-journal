@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "164",
     "imageUrl": "https://m.media-amazon.com/images/I/31gawjeeBDS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW",
     "description": "Covers Standard, Nano, and Wedge slots with interchangeable tips tethered to the lock body so unused heads don't get lost. This is a verified multi-slot lock rather than a vague universal claim, since Kensington documents exactly which three standards it covers.\n\nVerified coverage of three named slot standards, not a vague claim. On price, it's actually priced above HOX Laptop Cable Lock for iPad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Slightly more setup than a dedicated single-slot lock.",
     "specs": [
       "Interchangeable Standard, Nano, and Wedge tips, tethered",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "22",
     "imageUrl": "https://m.media-amazon.com/images/I/416zKXHc4nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDGNR813?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDGNR813",
     "description": "The keyless combination mechanism is universal in the sense of working across device categories, not just laptop slot standards.\n\nOn the other side, No specific slot-standard verification like Standard/Nano/Wedge.",
     "specs": [
       "Universal fit across iPad, tablet, laptop, and MacBook",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "477",
     "imageUrl": "https://m.media-amazon.com/images/I/51lFoWFba1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073R3KG22?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073R3KG22",
     "description": "Solves the exact gap Kensington's 3-in-1 lock leaves open: this includes two sets of industrial-grade 3M adhesive anchor plates, so it can attach to a laptop, tablet, or phone with no dedicated slot at all.\n\nOn the other side, Keyed only, no combination version.",
     "specs": [
       "2 sets of 3M adhesive anchor plates for slotless devices",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "28",
     "imageUrl": "https://m.media-amazon.com/images/I/41ziJlR1feL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN86RJVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN86RJVL",
     "description": "Covers both Standard-slot laptops directly and slotless tablets or phones through a separate anchor plate, at a lower price than the AboveTEK pick above. The self-coiling cable stretches to 6 feet and compresses back to just 4 inches for storage, a compact design.\n\nThe real tradeoff against that pick: Thinner review history than the AboveTEK adhesive-anchor pick.\n\nOn the other side, Adhesive anchor still carries cosmetic residue risk.",
     "specs": [
       "Standard slot lock head + anchor plate for slotless devices",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "181",
     "imageUrl": "https://m.media-amazon.com/images/I/41-VA0B5cmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XFKCRQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XFKCRQC",
     "description": "23 feet with a double-lever push-button lock head for one-hand operation. It works on both Standard-slot laptops directly and slotless devices via the included adhesive plate.",
     "specs": [
       "5mm diameter cable, 30% thicker than standard braided cable",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1447",
     "imageUrl": "https://m.media-amazon.com/images/I/41uKp7JP60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W",
     "description": "On the other side, Won't help if your devices include Nano, Wedge, or slotless laptops.",
     "specs": [
       "Resettable 4-wheel dial, 10,000 combinations",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "56",
     "imageUrl": "https://m.media-amazon.com/images/I/21wh6b9wJwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L",
     "description": "The lowest-priced pick in this comparison, again not universal by design but included for buyers whose devices are entirely Standard-slot laptops. The resettable 4-wheel dial and one-handed slider attach match the mechanism of the pricier Standard-slot Kensington lock above. On the other side, Not actually universal, Standard slot only.",
     "specs": [
       "Resettable 4-wheel dial, 10,000 combinations",
@@ -373,7 +373,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "33",
     "imageUrl": "https://m.media-amazon.com/images/I/31a18CQh4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P",
     "description": "5mm jack and turning a screw to seat. This works on MacBook, Surface, Dell, Lenovo, and other laptops with a headphone jack.\n\nOn the other side, Occupies the audio port while attached.",
     "specs": [
       "Audio-port anchor, no adhesive residue risk",

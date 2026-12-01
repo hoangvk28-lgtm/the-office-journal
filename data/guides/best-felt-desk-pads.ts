@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zw8rzQFGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MVT9Y98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MVT9Y98",
     "description": "DAWNTREES Felt Desk Mat is our overall pick in this lineup. The desk pad is made of top felt cloth, which is super soft and durable. The correct product dimensions are length 36 inches x width 12 inches.\n\nThe gap between this and Nordik Felt Desk Mat isn't in the essentials, it shows up in felt naturally absorbs water and will return to normal state within no time.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "High quality",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+Gtgg8jyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQBMX7C6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQBMX7C6",
     "description": "Nordik Felt Desk Mat is a strong alternative worth comparing directly against the top pick. Crafted from premium, soft, and warm felt without stitching for a seamless look, featuring anti-slip rubber drip dots to ensure the mat stays in place, enhancing desk stability and user experience. Adorned with a sophisticated leather logo tab, available in a selection of warm, contemporary colors, meticulously designed to complement and elevate the aesthetics of both office and home workspaces.\n\nSet next to DAWNTREES Felt Desk Mat, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Crafted from premium, soft, and warm felt without stitching for a seamless look",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51J2v5kEtrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3X1RNQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3X1RNQG",
     "description": "DAWNTREES Large Felt Desk Mat is the top-tier pick in this comparison. The table mat is made of top felt fabric, which is soft. This desk mat almost covers the entire desktop, accommodates your laptop, mouse and keyboard.\n\nSet next to DAWNTREES Felt Desk Mat, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "High quality",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YcV3OQc-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MVVQKSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MVVQKSY",
     "description": "DAWNTREES Felt Desk Pad is a strong alternative worth comparing directly against the top pick. The desk pad is made of top felt cloth, which is super soft and durable. Felt based tabletop protector protects glass, wood or plastic tabletops from scratches, spills, heat and abrasions.\n\nThe gap between this and DAWNTREES Felt Desk Mat isn't in the essentials, it shows up in felt naturally absorbs water and will return to normal state within no time.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "High quality",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51z3z7yI6+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09X9YBSR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09X9YBSR5",
     "description": "Bright Stone Felt Desk Mat, Non-Slip Mouse Pad is a strong alternative worth comparing directly against the top pick. It is a very suitable office supply for smooth writing. This large desk pad is made of 3mm anti-scald and abrasion-resistant felt material.\n\nSet next to DAWNTREES Felt Desk Mat, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Preferable felt material",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418LlWYB6fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZDJ7W47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZDJ7W47",
     "description": "Large Felt Desk mat is a low-cost pick that doesn't skip the essentials. 1 Pcs felt desk mat size 40*16 inches/(100*40cm), this desk mat offers plenty of space for a laptop, making it ideal for working in the bedroom or playing video games. Felt mouse pad is made of felt, back has drip plastic anti-slip points to prevent you from sliding on the table mat.\n\nSet next to DAWNTREES Felt Desk Mat, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Quantity and size",

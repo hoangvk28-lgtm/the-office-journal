@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,463 Amazon ratings",
     "reviews": "3,463 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/516aprtQQ4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKH4MBQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKH4MBQY",
     "description": "On price, it's actually priced above Redalf 16\" Portable Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Larger panel adds more desk footprint than compact alternatives.",
     "specs": [
       "16-inch 1200P panel, 16:10 aspect ratio",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 98 Amazon ratings",
     "reviews": "98 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q6qT9ZUAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTXQ3VF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTXQ3VF5",
     "description": "A high rating with a ultra-slim profile at this 1200P 16-inch size, helping manage the desk-footprint concern that comes with a larger panel while retaining the genuine vertical-workspace benefit.\n\nOn the other side, No integrated speaker or stand mentioned in this specific listing.",
     "specs": [
       "16-inch 1200P panel",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 30 Amazon ratings",
     "reviews": "30 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/517Er4i0D8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCNP4VGX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCNP4VGX",
     "description": "1-inch size, with triple HDMI/USB-A/Type-C connectivity for maximum flexibility.\n\nOn the other side, Magnetic stand mechanism should be verified for long-term durability.",
     "specs": [
       "16.1-inch 1200P panel",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 280 Amazon ratings",
     "reviews": "280 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/516bgjlqsGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN697Y3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN697Y3C",
     "description": "1\" Portable Monitor for Laptop.\n\nOn the other side, 16-inch size best pairs with a similarly sized laptop.",
     "specs": [
       "16-inch 1200P panel",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 9 Amazon ratings",
     "reviews": "9 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51US4aiPtyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4TZK1CJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4TZK1CJ",
     "description": "A very high rating from a small sample, genuine 1200P IPS panel technology for solid color and viewing-angle quality at this 16-inch size.\n\nOn the other side, 16-inch size best pairs with a similarly sized laptop.",
     "specs": [
       "16-inch 1200P IPS panel",

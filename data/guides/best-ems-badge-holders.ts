@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wqIEaeL4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2XVWY5P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2XVWY5P",
     "description": "BAVAHA EMS Firefighter Badge Reel is the top pick in this comparison. Compact size & retractable badge reel this retractable badge reel measures about 2 inches wide and 2 inches long, with a 24-inch retractable cord for easy id scanning without bending or removing the badge holder. Funny & playful badge reel design this funny badge reel features a playful, lighthearted design that adds humor to everyday routines and helps create a more relaxed work atmosphere.\n\nAgainst MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Compact size & retractable badge reel this retractable badge reel measures about 2 inches",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RlHxqCMZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79",
     "description": "MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge is a strong alternative worth comparing directly against the top pick. The set is composed of PC retractable keychain and PC badge holder, heavy-duty original design, durable and stylish! 5 inches, and the door can be opened quickly and easily without pulling out the key.\n\nSet next to BAVAHA EMS Firefighter Badge Reel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Original design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417mS07AVrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HCCLWGL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HCCLWGL",
     "description": "Extra Thick Horizontal ID Card Name Tag Badge Holder with Waterproof Type is a low-cost pick that doesn't skip the essentials. Excellent resealable design ensures your cards stay dry and will not be damaged.\n\nSet next to BAVAHA EMS Firefighter Badge Reel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Inside of holder is 2.36.\" (height) x 3.74.\" (length)",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YFAj4kf9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5YZNQCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5YZNQCR",
     "description": "Uniclife 3 Pack Sliding Vertical Badge Holders for Office School IDs is a strong alternative worth comparing directly against the top pick. Easy to open the case by sliding the back cover up and close the case by sliding it down. Ideal for displaying your id card due to its clear front window.\n\nBAVAHA EMS Firefighter Badge Reel covers similar ground, though handy to attach it to a retractable badge reel, lanyard or flat strap through the middle slot is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "3.4\" L x 2.2\" w",

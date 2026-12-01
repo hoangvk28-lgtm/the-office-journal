@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R2fUTfTqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9VHJCP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9VHJCP",
     "description": "ZUAVIALA Computer Tower Stand is our overall pick in this lineup. Our PC stand are made of strong, sturdy frames and solid metal construction.\n\nJANE EYRE Computer Tower Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Sturdy and compact computer tower stand",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rQI+gi3lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D69W6H91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D69W6H91",
     "description": "JANE EYRE Computer Tower Stand is a strong alternative worth comparing directly against the top pick. Discover the well suited fit for your office with our 2-tier computer cpu stand for a business environment which offers ten distinct height adjustments. 5 wide, offering more space.\n\nSet next to ZUAVIALA Computer Tower Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "PC tower stands with charge station",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sn9jzQPHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5",
     "description": "Pc Stand, Adjustable Computer Tower Stand for Carpet Fits Most PC-Black is a strong alternative worth comparing directly against the top pick. The adjustable width design accommodates most computer cases. 75′′ inch), effectively protecting it from dust, liquid spills, carpet fibers, and moisture.\n\nSet next to ZUAVIALA Computer Tower Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Adjustable width",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413pQoF8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL",
     "description": "ZUAVIALA Computer Tower Stand with Power Outlet is a strong alternative worth comparing directly against the top pick. Our PC stand with power outlet are made of strong, sturdy frames and solid metal construction. This PC cart comes with all the necessary accessories and installation instructions.\n\nZUAVIALA Computer Tower Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Sturdy and compact computer tower cart",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VzBQ+jwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094QTGHNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094QTGHNZ",
     "description": "WALI Computer Monitor Stand for Desk is a strong alternative worth comparing directly against the top pick. 3 inches metal shelf that fits most flat screen displays, laptops, and printers, with a maximum support weight of up to 44 lbs (20kg). The computer stand has a large sturdy platform with vented holes, this stand will prevent overheating and keep the device running cool.\n\nSet next to ZUAVIALA Computer Tower Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Monitor stand for the desk has a large 14.6 x 9.3 inches",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jzOnbdAVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMFCFPY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMFCFPY1",
     "description": "GreenForest Heavy Duty PC Stand is a strong alternative worth comparing directly against the top pick. Built with full-metal frame, reinforced angle iron, and a bottom crossbar, this PC stand supports up to 150 lbs. Industrial-grade steel casters roll smoothly over hardwood, tile, and even plush carpet, unlike flimsy plastic wheels that snag or jam under heavy loads.\n\n4\" to fit any space.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Built like a tank",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O90iJpE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7",
     "description": "YOSE Computer Tower Stand is the best-value option in this roundup, priced lowest without a real capability gap.\n\nSet next to ZUAVIALA Computer Tower Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "See full specifications on the product listing"
@@ -404,7 +404,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CKxoxTcgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SCYSFP9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SCYSFP9",
     "description": "EUREKA ERGONOMIC PC Stand Height Adjustable Black is the priciest pick in this lineup. The computer tower cart features an efficient 2-tier design, wider and more stable. The computer stand has four 360-degree rotating mute wheels enable smooth movement on the carpet.\n\nZUAVIALA Computer Tower Stand covers similar ground, though epa tsca title vi & carb phase ii certified desktop panel with premium anti-scratch finish is what tips the choice one way or the other.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "U.s",

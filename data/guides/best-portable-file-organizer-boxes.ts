@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41Euy8HwZYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCSK78XL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCSK78XL",
     "description": "Fits both letter and legal size hanging folders with a lock, slide rails, and a soft-wrapped handle specifically designed for comfortable carrying, at a reasonable single-unit price.",
     "specs": [
       "15.5\" x 12.3\" x 10.5\"",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "23,751",
     "imageUrl": "https://m.media-amazon.com/images/I/41VG6OVaZCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHYZ32M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHYZ32M",
     "description": "We need to be direct: this is actually a reusable notebook, not a file box, and it appeared in our original data due to a mismatched product reference. We're keeping it out of our ranked recommendations and noting the correction here for transparency.",
     "specs": [
       "Not a file organizer box, data correction noted"
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41cIgVWh8zS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091TJYTBZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091TJYTBZ",
     "description": "The cheapest option in this comparison, a transparent design so you can see contents without opening the box, with a carrying handle and A4/letter capacity.",
     "specs": [
       "Transparent plastic, A4/letter capacity",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41JQsGWn0tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HXBX5RJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HXBX5RJ",
     "description": "An 8-pack from Sterilite, an established storage-products brand, working out to roughly its price per box, competitive per-unit pricing if you need multiple boxes.",
     "specs": [
       "8-pack",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/3162zeD+iXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H87NWK6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H87NWK6F",
     "description": "Explicitly includes internal organizer compartments in the lid, not just a plain box interior, with a comfort-grip handle and durable latch.",
     "specs": [
       "Letter size",

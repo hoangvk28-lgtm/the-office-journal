@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LKIzzPi8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0019QKK2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0019QKK2C",
     "description": "Boss Office Products B315-BE well suited Posture Delux Fabric Task Chair is the strongest all-around choice here. To ensure proper assembly, please follow all steps provided in the installation manual (provided in pdf below). Thick padded seat and back with built-in lumbar support.\n\nWeighing this against Reliable Ergonomic Task Chair, pneumatic seat height adjustment ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "To ensure proper assembly",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uFuYxvwCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00QZ6FU4Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00QZ6FU4Y",
     "description": "Reliable Ergonomic Task Chair is the priciest pick in this lineup. Made in canada - the sewergo 200se equips sewers with the essential ergonomic features that they require. Backrest - full cloth covered backrest like our best ergonomic chair.\n\nBoss Office Products B315-BE well suited Posture Delux Fabric Task Chair lands in a similar spot overall, but the deciding factor between the two is non-slip - working properly and safely is simple with the use of footers.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Made in canada - the sewergo 200se equips sewers",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vriPYit1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX6FRT8P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX6FRT8P",
     "description": "BLISNEST Office Chair is a strong alternative worth comparing directly against the top pick. Ditch painkillers and generic cushions! Stop damaging floors and disturbing peace!\n\nThe gap between this and Boss Office Products B315-BE well suited Posture Delux Fabric Task Chair isn't in the essentials, it shows up in why should we invest in this office chair?.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ditch painkillers and generic cushions",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+gCISXD5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK3X8GJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK3X8GJX",
     "description": "500LBS Drafting Chair is a strong alternative worth comparing directly against the top pick. Experience superior lumbar and back support with the high backrest of our 500lbs drafting chair. 3 inches, making it a well suited match for various desk heights and standing work setups.\n\nThe gap between this and Boss Office Products B315-BE well suited Posture Delux Fabric Task Chair isn't in the essentials, it shows up in this high back padded drafting chair is engineered with safety in mind.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Enhanced safety with high",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lG2unhkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00RI7EFAO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00RI7EFAO",
     "description": "Office Star Pneumatic Sculptured Office Task Chair with Thick Padded Seat is a strong alternative worth comparing directly against the top pick. Thick padded sculptured seat and back with built-in lumbar support. One-touch pneumatic seat height adjustment, back height and seat depth adjustable.\n\nBoss Office Products B315-BE well suited Posture Delux Fabric Task Chair covers similar ground, though heavy duty nylon base with dual wheel carpet casters is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Thick padded sculptured seat and back with built-in lumbar",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C9ssABHwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004P3WFME?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004P3WFME",
     "description": "Modway Edge Mesh Back and White Vinyl Seat Office Chair With Flip-Up Arms is a strong alternative worth comparing directly against the top pick. Featuring a sturdy two tone five-star nylon base with armrests that easily rotate up, edge is a versatile modern desk chair that offers reliable support for everyday use. Featuring a breathable mesh back, lumbar support, and padded waterfall leatherette seat, sit relaxed in a thoughtfully designed chair that adjusts according to your needs.\n\nHeld up against Boss Office Products B315-BE well suited Posture Delux Fabric Task Chair, both cover the basics equally well, what actually separates them is refresh your office with a compelling seating choice that makes a sleek and stylish statement.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Sturdy two tone five-star nylon base with armrests",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419xiOmJd6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL937VPJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL937VPJ",
     "description": "Executive Office Chair-Ergonomic Computer Desk Chair with Upgraded Caster is a strong alternative worth comparing directly against the top pick. Newly upgraded office chair with eye-catching outlook makes your office chair no longer ordinary and matches with office, home, study and meeting room. Adopt advanced ergonomic design and invest in materials!\n\nSet next to Boss Office Products B315-BE well suited Posture Delux Fabric Task Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Modern home office chair",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dUsZMR2PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9YL42H8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9YL42H8",
     "description": "STIL Office Chair is a strong alternative worth comparing directly against the top pick. This office chair features a large and adjustable lumbar support cushion filled with thick sponge to cradle your lower back and help you maintain a comfortable posture for long hours of work. The armrests of this desk chair can be flipped up 90° to fit different needs and save space.\n\nAgainst Boss Office Products B315-BE well suited Posture Delux Fabric Task Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Enhanced lumbar support",

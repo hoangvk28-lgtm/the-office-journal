@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KfwfvqAqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4",
     "description": "Explicitly built for switching between a laptop and desktop across dual monitors, its design specifically accommodates the asymmetric connection needs of each device type.\n\nExplicitly designed for the laptop-and-desktop asymmetric connection use case. On price, it's actually priced above AV Access iDock P10 KVM Docking Station 2 Monitors 2 PC, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify power delivery wattage against your laptop's specific charging needs.",
     "specs": [
       "Dual monitor docking station",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Du+XSAPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T",
     "description": "Explicit EDID emulation and 65W power delivery work well together for the daily dock-and-undock laptop workflow, while gigabit Ethernet benefits the permanently connected desktop.\n\nOn the other side, Requires pairing with separate monitors.",
     "specs": [
       "2 monitors, 2 PC",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41BxNjK7PrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4R958W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4R958W",
     "description": "Explicitly labeled for 1 laptop and 1 desktop, USB-C and HDMI ports directly accommodate each device's typical connection type.\n\nOn the other side, No expansion beyond two ports.",
     "specs": [
       "USB-C and HDMI ports",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41e02xrYlyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM",
     "description": "While marketed for two laptops, its dual-monitor 4K KVM switching also works well for a laptop-and-desktop combination given the flexible connectivity options.\n\nThe real tradeoff against that pick: Marketed primarily for two laptops, verify desktop graphics card compatibility.\n\nOn the other side, Verify power delivery behavior for your specific laptop.",
     "specs": [
       "2 monitors, flexible device pairing",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EdJsfqo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R",
     "description": "A purpose-built two-source switch at a low-cost price, straightforward HDMI connectivity works well for a desktop's dedicated graphics output paired with a laptop's HDMI port.\n\nOn the other side, No dual-monitor support if your needs grow.",
     "specs": [
       "HDMI connectivity",

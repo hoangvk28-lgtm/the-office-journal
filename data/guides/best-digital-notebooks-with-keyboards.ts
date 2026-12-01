@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "329",
     "imageUrl": "https://m.media-amazon.com/images/I/41StVO0JWOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP",
     "description": "This is not sold with a keyboard, but XPPen's note-taking tablets are more likely to run an open enough OS to support a paired Bluetooth keyboard than the closed Kindle Scribe or reMarkable ecosystems, verify current OS/app support before assuming typing works as expected.\n\n95\" for one main reason. Lowest price in this comparison. 95\", which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Bluetooth keyboard support should be verified on the current listing before buying for that purpose.",
     "specs": [
       "10.95 inch color display",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "180",
     "imageUrl": "https://m.media-amazon.com/images/I/31dwpvU+C7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2SHL3DH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2SHL3DH",
     "description": "Same core hardware as the pick above at a slightly higher price. Neither XPPen listing includes a keyboard; check the current listing for exact accessory bundle differences.\n\nOn the other side, No official keyboard bundled.",
     "specs": [
       "10.95 inch color display",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "Kindle's closed ecosystem does not support a general Bluetooth keyboard for note-taking the way an Android-based device might. Included here as the honest \"no\" case: if you need real typing, this is not the device, regardless of its other strengths.\n\nOn the other side, No keyboard support of any kind for note-taking.",
     "specs": [
       "64GB storage",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P",
     "description": "Same closed ecosystem and lack of keyboard support as the Colorsoft above, at a lower price without color display or extra storage.\n\nThe real tradeoff against that pick: No keyboard support, same as the Colorsoft model.\n\nOn the other side, No keyboard support, same as the Colorsoft model.",
     "specs": [
       "16GB storage",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "ReMarkable's Type Folio keyboard accessory exists for other models in their lineup, but check the current listing to confirm compatibility with this specific reMarkable 2 configuration before assuming it will work.\n\nOn the other side, Keyboard accessory sold separately, not bundled.",
     "specs": [
       "Marker Plus stylus included",

@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-TkueeUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D",
     "description": "This clock is explicitly described as a modern design, pairing a clean, minimal face with real wood construction rather than an ornate or vintage-styled dial. Its compact 4-3/8 inch size fits a contemporary, uncluttered desk aesthetic well.\n\nOn price, it's priced at an unlisted price you'll need to confirm on Amazon, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "4-3/8 inch diameter",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41i8q0Okr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC",
     "description": "Explicitly described as a modern table clock, this hand-carved marble piece pairs a polished contemporary silhouette with genuine premium material, a bolder statement than the minimalist wood pick above. The clean, carved lines avoid any vintage or ornate detailing.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Hand carved marble construction",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DeMvzCZ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL",
     "description": "Explicitly marketed as a modern desk accessory, this corded LED clock has a clean black finish and an automatic brightness dimmer that keeps the display looking sleek rather than harsh. Date and temperature readouts add function without cluttering the minimal black housing.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Corded LED display",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51VmsHegsZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A9ZJ84K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A9ZJ84K",
     "description": "This clock is built specifically around a silent, non-ticking 24-hour movement in a plain black finish, fitting a modern minimalist look without any ornate detailing or vintage cues. It works equally well mounted on a wall or set on a desk, a flexible modern accessory.\n\nThe real tradeoff against that pick: Plain design lacks decorative material variety.\n\nOn the other side, 24-hour display may not suit every buyer's habit. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "24-hour silent, non-ticking movement",

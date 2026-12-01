@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "3,153",
     "imageUrl": "https://m.media-amazon.com/images/I/41I06ihR+sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK",
     "description": "The highest rating in this comparison, with 11 distinct height settings for precise, repeatable positioning rather than a continuous gas-spring range.\n\nHighest rating in this comparison. On price, it comes in below Vari VariDesk Pro Plus 48, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "36 inch platform, 11 height settings"
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,418",
     "imageUrl": "https://m.media-amazon.com/images/I/41oOz8w2OYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8",
     "description": "The largest VariDesk platform we confirmed currently available, at 48 inches, sharing the same 11-height-setting mechanism as the Pro Plus 36.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "48 inch platform, 11 height settings"
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "351",
     "imageUrl": "https://m.media-amazon.com/images/I/41IZD0fQpmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B098TTXF4G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B098TTXF4G",
     "description": "A two-tier design separating the monitor platform from the keyboard tray, a different ergonomic approach than the single-platform Pro Plus models.",
     "specs": [
       "36 inch, two-tier design"
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "27",
     "imageUrl": "https://m.media-amazon.com/images/I/416gcQocpUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXCG8S8W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXCG8S8W",
     "description": "The real tradeoff against that pick: Small review count, treat the rating cautiously.\n\nOn the other side, Small review count, treat the rating cautiously.",
     "specs": [
       "36 inch platform, electric lift"

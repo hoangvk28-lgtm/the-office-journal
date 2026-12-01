@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 44,671 Amazon ratings",
     "reviews": "44,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ODC2Uu41L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GTRVJQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GTRVJQM",
     "description": "A modest CADR here may perform adequately in an enclosed travel space like a car or hotel room, despite being sized for a smaller home area than a full-room rating implies.\n\nBalancing that out, true kit weight includes cable/adapter, verify total travel weight.",
     "specs": [
       "Compact, portable design",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,517 Amazon ratings",
     "reviews": "5,517 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414NIpA+xLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSKPNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSKPNL",
     "description": "Explicitly marketed as portable with certified True HEPA H13 filtration and a night light, useful for a hotel room or travel setting.\n\nCheck filter access and replacement availability for ultra-compact portable units, proprietary small filters can be harder to source than room-sized purifier filters.\n\nExplicitly portable design with night light.",
     "specs": [
       "True HEPA H13 filter",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,026 Amazon ratings",
     "reviews": "4,026 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41BE3lVftQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY4S3HP2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY4S3HP2",
     "description": "This larger rated capacity means real overperformance in the smaller enclosed spaces travel actually involves, genuine headroom beyond what a modest-CADR portable unit provides.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Up to 1076 sq ft rated",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,997 Amazon ratings",
     "reviews": "2,997 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Apo3YcVHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9SL7894?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9SL7894",
     "description": "Remember that total travel-kit weight should include the cable, adapter, and any carrying case, not just this unit's own listed weight.",
     "specs": [
       "Up to 880 sq ft rated",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 44,671 Amazon ratings",
     "reviews": "44,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31e6d46ZnyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R",
     "description": "Quiet operation matters more in an enclosed travel space where you're often sleeping or working close by, this design prioritizes that consideration.\n\nQuiet-focused design for travel settings. That said, total kit weight not confirmed including accessories.",
     "specs": [
       "Small, quiet-focused design",

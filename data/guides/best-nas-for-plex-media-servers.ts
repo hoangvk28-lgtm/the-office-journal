@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31vNev8kUwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D22JRHZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D22JRHZB",
     "description": "The DXP4800 Plus pairs an Intel Pentium Gold 5-core CPU with 4 drive bays, enough horsepower to hardware-transcode a 4K stream while still serving direct play requests to other rooms at the same time. That combination is what actually separates a premium Plex NAS from a budget one, not the brand name on the case.\n\nFour bays give real capacity headroom for a growing media library, and the Intel chip means hardware transcoding is available if a Plex Pass subscription is added later. Buyers who only ever stream to direct-play-capable clients will still get full value from the extra bays for expansion.\n\n4 bays leave room for a growing library.",
     "specs": [
       "4-bay NAS enclosure",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21+Y7Nr2xAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTWWJK9V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTWWJK9V",
     "description": "QNAP's TS-264-8G ships with 8GB of RAM out of the box, a meaningful advantage for anyone running a Plex library with 5,000 or more items, since metadata indexing for large libraries is RAM-hungry. Combined with an Intel-class processor, it's built to hardware transcode without leaning on the CPU alone.\n\nTwo bays keep the footprint compact for a home office rather than a media closet, and the extra RAM headroom also helps if Plex is run alongside other containerized apps on the same box.",
     "specs": [
       "2-bay desktop NAS",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ccz6M7cCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D22HBFK1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D22HBFK1",
     "description": "The DXP2800 sits between the budget ARM boxes and the full Intel 4-bay units in this list, giving content creators enough processing headroom for a mixed workload of media editing and Plex serving without paying for 4 bays they may not fill right away.\n\nIt's a sensible middle pick for anyone who wants some transcoding capability without committing to the largest and most expensive enclosure in this roundup.\n\nEnough headroom for occasional transcoding.",
     "specs": [
       "2-bay NAS enclosure",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ejB5cFDGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHVZ53RN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHVZ53RN",
     "description": "The F2-425 is the cheapest Intel x86 quad-core NAS in this list, and that matters because an Intel chip is what actually enables hardware transcoding down the line, ARM chips simply can't do it regardless of subscription status. At 4GB RAM it's suited to a moderate library rather than a massive one.\n\n5GbE networking is also built in, which is the networking tier this guide recommends once more than one 4K stream needs to run to different rooms at the same time.\n\n5GbE networking supports multi-room 4K.",
     "specs": [
       "2-bay NAS",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21lrHwmtuBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN3YJN2F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN3YJN2F",
     "description": "265 remux typically needs 50 to 80 Mbps of sustained throughput, which a standard 1GbE connection handles fine for one stream. 5GbE switch removes the network as the bottleneck, and that's exactly what the TS-216G is built around.\n\nIt's a solid pick for a household with multiple TVs pulling from the same library at once, even if the CPU inside leans more toward direct play than heavy transcoding duty.\n\nSolid pick for multi-TV households.",
     "specs": [
       "2-bay desktop NAS",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/319qh9SJhIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTFSGBB1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTFSGBB1",
     "description": "5GbE networking still keeps it relevant for a single 4K stream without a network bottleneck.",
     "specs": [
       "2-bay NAS",
@@ -364,7 +364,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ACKzpdVoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNWHSPXF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNWHSPXF",
     "description": "The DH2300 supports up to 64TB of raw capacity across its 2 bays, giving it room for a large media library despite its entry-level price. It's a diskless enclosure, so drives are purchased separately based on how much library headroom is actually needed.\n\nLike the other ARM-based picks in this list, it's built around direct play rather than transcoding, which keeps costs down for households that don't need the CPU horsepower a Plex Pass subscription would otherwise put to use.",
     "specs": [
       "2-bay desktop NAS",
@@ -392,7 +392,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21VvdqtKHoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRNBVTJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRNBVTJK",
     "description": "The DS223 is primarily built as a backup and file-sharing hub, and Synology's DSM software layer makes running Plex alongside those duties straightforward for buyers who want one box instead of two. Its ARM processor keeps things focused on direct play rather than transcoding.\n\nFor a household that wants a single NAS to both back up computers and quietly run a Plex library for direct-play clients, this covers both jobs without added complexity.",
     "specs": [
       "2-bay NAS",

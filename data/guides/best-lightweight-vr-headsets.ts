@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vp1nAOTGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1SLN8PV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1SLN8PV",
     "description": "Pimax Crystal Super VR Headset is the strongest all-around choice here. Unmatched visual acuity with 50 ppd: aspherical lenses deliver 50 pixels per degree, eliminating the screen-door effect for true edge-to-edge sharpness. 3840X3840 per eye with local dimming.\n\nAgainst HTC Vive Focus Vision Wired Bundle, XR Headset with DisplayPort PC VR, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Unmatched visual acuity with 50 ppd",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KTYshbc+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHC2P7NB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHC2P7NB",
     "description": "HTC Vive Focus Vision Wired Bundle, XR Headset with DisplayPort PC VR is a strong alternative worth comparing directly against the top pick. The vive focus series offers standalone and PC vr experiences. Immerse yourself in low-latency viveport andsteamvr gameplay.\n\nThe gap between this and Pimax Crystal Super VR Headset isn't in the essentials, it shows up in connect in vrchat like never before.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "All-in-one vr solution",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V1T3y11ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6",
     "description": "DESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes is a strong alternative worth comparing directly against the top pick. Please check the actual vr headset experience video in the main images or a+ content before purchase to avoid returns due to unmet expectations. Ios limited to youtube app control only, full interactive vr functions require android.\n\nAgainst Pimax Crystal Super VR Headset, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Please check the actual vr headset experience video",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mpAtZwE6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YRLKC6V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YRLKC6V",
     "description": "VR Headset 3D VR Glasses Universal Virtual Reality Goggles Support 360°Panorama is the best-value option in this roundup, priced lowest without a real capability gap. Gaming and watching movies with virtual reality headsets work best when your eyes properly align with the screen box. 7-7 inch mobile phones, compatible with more types of large-screen mobile phones.\n\nThe gap between this and Pimax Crystal Super VR Headset isn't in the essentials, it shows up in this premium vr headset is the well suited present for father's day, halloween, easter, or christmas.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Support for myopia users",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I2k3NGEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN",
     "description": "TECKNET VR Headset for Phone is a strong alternative worth comparing directly against the top pick. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Enjoy all-day comfort with the tecknet vr headset.\n\nPimax Crystal Super VR Headset is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is a strong alternative worth comparing directly against the top pick. Get our best gorilla tag bundle yet with this amazon exclusive deal. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display.\n\nPimax Crystal Super VR Headset lands in a similar spot overall, but the deciding factor between the two is blend virtual objects with your physical space and experience two worlds at once in your vr headset.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",

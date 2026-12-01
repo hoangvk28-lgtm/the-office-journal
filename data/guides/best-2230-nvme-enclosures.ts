@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qzOd+y0DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D54XG52K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D54XG52K",
     "description": "2 Gen 2x1) with UASP and TRIM support, aluminum and ABS construction for ruggedness without adding bulk.\n\nThe integrated cable means one less accessory to lose while traveling, secured by an easy retention clasp for tool-free installation and removal. A focused pick if you specifically have a 2230-size drive and don't need multi-size flexibility.\n\nIntegrated cable means nothing extra to pack or lose. On price, it comes in below Satechi Mini NVMe SSD Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 10Gbps ceiling versus higher-speed 2230-capable competitors.",
     "specs": [
       "10Gbps USB 3.2 Gen 2x1, 2230 only",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FIekAH4sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJWV75PZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJWV75PZ",
     "description": "Optimized specifically for 2230mm NVMe drives at up to 10Gbps (1,250MB/s max) over USB-C Gen 2, with a write-lock switch to prevent accidental data modification or deletion, a feature most competitors lack.\n\nAn active cooling fan spins up to 10,000 RPM at 122°F/50°C, running between 40-60 decibels, with air vents for consistent thermal performance. At just 35g with a tempered-glass magnetic cover, it's built as a premium pocket accessory rather than a bulk-capacity pick, up to 2TB.\n\nOn the other side, Fan noise (40-60dB) is audible during active cooling.",
     "specs": [
       "10Gbps USB-C Gen 2, 2230 only, up to 2TB",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312zVbnkLbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB3K5ZVF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB3K5ZVF",
     "description": "The only enclosure in this cluster with a built-in HD display screen for real-time SSD health monitoring: disk life, power-on count, and remaining capacity at a glance, plus a live transfer-speed readout page to catch underperforming transfers early.\n\nSupports 3-second Power Loss Protection (PLP) to prevent write-data loss during a sudden power failure, and a read-only mode switch to lock out accidental deletion of sensitive files.\n\nOn the other side, Premium price for the display and PLP features versus basic 2230 enclosures.",
     "specs": [
       "10Gbps USB 3.2 Gen 2, 2230 only, up to 2TB",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zEBV9DzQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSPVC4FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSPVC4FW",
     "description": "The same MP88 platform, tool-free 2230 NVMe enclosure at 10Gbps with UASP acceleration, aluminum alloy construction, and thermal silicone pad for stable heat dissipation during extended operation.\n\nCompatible with M and B+M keys up to 2TB, works across a wide device range including smart TVs, PS4/PS5 (Pro), Xbox, Macs, and Android phones with OTG. Plug-and-play with no additional drivers, backed by 1-year after-sales service.\n\nThe real tradeoff against that pick: 2TB ceiling and 2230-only sizing limits flexibility.\n\nOn the other side, 1-year support versus longer warranties elsewhere in this cluster.",
     "specs": [
       "10Gbps, 2230 only, M and B+M keys, up to 2TB",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EDip4m2bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZNSMN1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZNSMN1K",
     "description": "2 Gen2x1 at up to 10Gbps, needing no separate data cable since the connector plugs directly into a USB-A port, supporting up to 4TB, double the 2TB ceiling common among other 2230-only picks.\n\nDurable aluminum alloy construction handles heat dissipation and impact protection. A simple, low-cost pick specifically for buyers whose host has USB-A ports rather than USB-C.\n\nOn the other side, 10Gbps ceiling versus enclosures aimed at higher-performance 2230 drives.",
     "specs": [
       "10Gbps USB 3.2 Gen2x1, direct USB-A connector",

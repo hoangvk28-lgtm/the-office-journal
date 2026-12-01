@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+ZaOADbhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ83PN3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ83PN3G",
     "description": "This is UL classified for 2 hours at 1850°F, a notably longer duration than the 30-minute chests in this category, and separately ETL verified for 24 hours in up to 5 inches of water. Master Lock backs this with over a century of lock-making credibility.\n\nSix 1-inch door bolts, steel construction, a pry-resistant hinge bar, and bolt-down hardware give this real physical security alongside the fire rating, at a substantial 2 cu ft capacity for a full-size home safe.",
     "specs": [
       "2.0 cu ft, UL 2hr at 1850°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BNttQkFmS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0052U3EUQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0052U3EUQ",
     "description": "01 cu ft, with a programmable digital keypad supporting two custom 5-digit codes plus a factory-set backup code that can't be changed, a real fallback if a code is forgotten.\n\nThree live-locking bolts, steel construction, a pry-resistant door, and included bolt-down hardware provide theft resistance, while a key rack and bungee organizational system keep small items from getting lost in the spacious interior.",
     "specs": [
       "6.01 cu ft, programmable 5-digit codes",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "5 and is built around fire and flood protection for essential papers:, positioning it for large for home buyers specifically.\n\nDESIGNED FOR IMPORTANT DOCUMENT STORAGE is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for large for home, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "14.3 x 15.5 x 13.5 dimensions",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CuI+Y66LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMSTHBH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMSTHBH6",
     "description": "6 Cuft Safe Box with Fireproof Waterproof Bag and is built around & this large safe offers generous storage, positioning it for large for home buyers specifically.\n\n- - Built from thickened cold-rolled steel is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for large for home, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "& This large safe offers generous storage",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "This box pairs UL fire classification with genuine ETL water-submersion verification, addressing both hazards a home emergency can bring rather than fire alone. The spacious interior specifically fits hanging file folders for passports, birth certificates, and insurance records.\n\nA durable key lock with two included keys secures the lid during a fire event, and the compact footprint is designed to slide into closets or under desks while remaining portable enough to relocate quickly.",
     "specs": [
       "UL 1/2hr fire rating, ETL water-submersion verified",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/612mey+zIsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004QWZIMI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004QWZIMI",
     "description": "61 cu ft this is larger than SentrySafe's compact chests, sized specifically to accommodate letter-size hanging files rather than just loose papers. It carries the same UL half-hour 1550°F classification and ETL digital-media verification as the brand's smaller boxes.\n\nThe flat key lock keeps the lid sealed during a fire event, and the black exterior gives it a more office-appropriate look than SentrySafe's colored chest options.",
     "specs": [
       "0.61 cu ft, fits letter-size hanging files",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WUsrhDxML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM",
     "description": "A flush-mounted lid design distinguishes this from SentrySafe's other small chests, sealing tighter against both fire and water intrusion. It's classified to protect documents, valuables, and digital media like CDs, DVDs, hard drives, and memory sticks together.\n\nThe privacy key lock and carrying handle keep this in the same portable-chest category as SentrySafe's other small units, and the dark gray finish is a genuine color alternative to the brand's more common black.",
     "specs": [
       "0.28 cu ft, flush-mounted lid design",

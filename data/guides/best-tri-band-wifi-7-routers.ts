@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "1,732 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3179Kj81G3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR",
     "description": "5G ports across the board avoid the wired-bottleneck problem that some tri-band routers create by pairing a fast radio with gigabit-only LAN, a real matched-pair advantage worth noting.\n\n1-star rating, verify recent reviews.",
     "specs": [
       "Genuine tri-band with 6GHz radio",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "472 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415NxCTrJpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8",
     "description": "5G port plus 320MHz channel width support, appropriate for buyers with faster internet plans wanting genuine multi-gig headroom.\n\nThe adjacent model number to the BE550 hides a real difference here, wider channel support and a genuine 10G port, worth the price gap for buyers who can use it.\n\n320MHz channel width for real headroom on clean spectrum.",
     "specs": [
       "Genuine tri-band with 6GHz radio",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "92 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41iU+ggyo7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCQFVDNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCQFVDNJ",
     "description": "A newer BE12000-rated tri-band router built on a newer Wi-Fi 7 chipset generation, appropriate for buyers wanting the latest hardware revision within TP-Link's tri-band lineup.\n\n3-star rating despite a smaller sample.",
     "specs": [
       "Genuine tri-band with 6GHz radio",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "503 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416sP+jL17L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4VZWTM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4VZWTM7",
     "description": "5G ports, appropriate for buyers wanting the most total capacity and wired headroom within this guide's genuine tri-band lineup.\n\n0-star rating is worth weighing against that added cost.\n\n12-stream configuration for strong total household capacity. 0-star rating, verify recent reviews.",
     "specs": [
       "Genuine tri-band with 6GHz radio",

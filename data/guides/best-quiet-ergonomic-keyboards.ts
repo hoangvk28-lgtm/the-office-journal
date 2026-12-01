@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "This scissor-switch split keyboard is generally quieter during active typing than a clicky mechanical board, while still offering more tactile feedback than a pure membrane design.\n\nQuieter typing than mechanical switches while retaining tactile feel. On price, it's actually priced above Logitech Wave Keys Wireless Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Desk surface can still amplify sound.",
     "specs": [
       "Scissor-switch mechanism, quieter than clicky mechanical",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "A one-piece wave-shaped keyboard using a quiet scissor-switch mechanism, appropriate for open-office or shared home-office use where typing noise during video calls is a real concern. Its lower price makes quieter typing more accessible than the premium split option above.\n\nOn the other side, Verify desk surface amplification before assuming total silence.",
     "specs": [
       "Quiet scissor-switch mechanism",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "A split, angled scissor-switch keyboard priced between the two Logitech picks above, offering a real split ergonomic benefit at a lower cost than the premium Ergo K860. Its quiet keypress is generally comparable to other scissor-switch designs in this guide.\n\nOn the other side, Desk surface can still amplify typing sound.",
     "specs": [
       "Quiet scissor-switch mechanism",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "924 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41E+F4HE3IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJQVD15L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJQVD15L",
     "description": "This combo advertises a specific quiet rating on both the keyboard and mouse, appropriate for buyers wanting matched quiet peripherals rather than pairing a quiet keyboard with a clicky mouse separately. Treat the specific decibel figure as manufacturer-stated rather than independently verified, and check current buyer feedback for real-world confirmation.\n\nThe real tradeoff against that pick: Manufacturer decibel claim not independently verified.\n\nOn the other side, Not a split or negative-tilt ergonomic layout.",
     "specs": [
       "Manufacturer-stated quiet rating",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "132 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4111FGMHFCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6ZZ95GB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6ZZ95GB",
     "description": "Marketed explicitly as silent, this budget wireless keyboard combines a quiet keypress with RGB backlighting, an unusual pairing since most quiet keyboards skip lighting features to keep the design simple. As with any manufacturer-stated silent claim, treat the marketing label as a starting point and check current buyer feedback for real-world noise confirmation.\n\nOn the other side, Less proven long-term reliability data.",
     "specs": [
       "Manufacturer-stated silent keypress",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418t+cQnsOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNZWYT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNZWYT5",
     "description": "The same quiet scissor-switch mechanism as the Graphite Wave Keys pick in this guide, offered in a Rose colorway for buyers who want quiet typing without the standard gray or black look. Its noise profile and tactile feel are otherwise identical to the Graphite version already covered above.\n\nOn the other side, Same tradeoffs as the Graphite colorway, choose based on aesthetics only.",
     "specs": [
       "Quiet scissor-switch mechanism",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "343 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ogsiz47VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNZSXLG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNZSXLG",
     "description": "A Mac-layout version of the quiet Wave Keys scissor-switch design, useful for Mac users who want both quiet typing and native modifier key labeling in one keyboard. Its noise profile follows the same scissor-switch quiet tier as the other Wave Keys picks in this guide.\n\nOn the other side, Less ergonomic benefit than a true split design.",
     "specs": [
       "Quiet scissor-switch mechanism",
@@ -399,7 +399,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,166 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51mIgAEAexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6",
     "description": "A split, backlit scissor-switch keyboard connecting over USB, offering the same quiet-typing tier as the wireless Arteck pick in this guide with the added convenience of backlit keys and no battery to manage. 4G variability from the noise equation entirely.\n\nOn the other side, Desk surface can still amplify typing sound.",
     "specs": [
       "Quiet scissor-switch mechanism",

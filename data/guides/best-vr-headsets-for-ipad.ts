@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V1T3y11ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6",
     "description": "DESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes is the strongest all-around choice here. Please check the actual vr headset experience video in the main images or a+ content before purchase to avoid returns due to unmet expectations. Ios limited to youtube app control only, full interactive vr functions require android.\n\nSet next to Meta Quest 3 512GB, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Please check the actual vr headset experience video",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is the priciest pick in this lineup. Get our best gorilla tag bundle yet with this amazon exclusive deal. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display.\n\nSide by side with DESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes, the real difference worth noting is blend virtual objects with your physical space and experience two worlds at once in your vr headset.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31azpEwrHiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV",
     "description": "TECKNET VR Headset for Phone is a strong alternative worth comparing directly against the top pick. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Enjoy all-day comfort with the tecknet vr headset.\n\nAgainst DESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319PFtNQZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP",
     "description": "TECKNET VR Headset for Phone with Bluetooth Controller is a strong alternative worth comparing directly against the top pick. Comes with a responsive bluetooth controller for precise operation.\n\nDESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Bluetooth controller for easy interaction",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319JwpY36BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBQR2J51?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBQR2J51",
     "description": "VR Headset for Phone is a strong alternative worth comparing directly against the top pick. Features built-in foldable bluetooth headphones for complete audio immersion while enjoying vr content. Well suited to watching 3D movies and playing virtual reality games with comfortable viewing experience for both adults and kids.\n\nDESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vr headset compatibility",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lMTS6hA2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5PRPW1R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5PRPW1R",
     "description": "COCERKET Smartphone VR Headset with Built‐in Headphones is a strong alternative worth comparing directly against the top pick. This vr headset is the latest version, offering significantly improved comfort and focus accuracy. Compared to vr goggles on the market, it is the best feature of having high quality headphones.\n\nWeighing this against DESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes, vr glasses do not require a bluetooth controller ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Vr headset is the latest version",

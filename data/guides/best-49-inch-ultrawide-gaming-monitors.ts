@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FKreRsUeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXZY18SB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXZY18SB",
     "description": "INNOCN 49\" Curved Monitor Ultrawide Gaming 5K2K 120Hz 32:9 QHD 5120 x 1440P is the strongest all-around choice here. 1800R curvature results in less eye fatigue; the curved screen allows content to be viewed at a glance while proven to limit eye strain compared to flat monitors. Equipped pip / pbp split screen technology which allowing you to configure your monitor to show content from two separate input sources.\n\nAgainst INNOCN 49\" Curved Gaming Monitor 144Hz Ultrawide 32:9 WDFHD 3840 x 1080P, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "49 Inch gaming monitor curved ultrawide",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BanbEZYEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BY199WV7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BY199WV7",
     "description": "INNOCN 49\" Curved Gaming Monitor 144Hz Ultrawide 32:9 WDFHD 3840 x 1080P is a strong alternative worth comparing directly against the top pick. 1800R curvature results in less eye fatigue; the curved screen allows content to be viewed at a glance while proven to limit eye strain compared to flat monitors. Equipped pip / pbp split screen technology which allowing you to configure your monitor to show content from two separate input sources.\n\nINNOCN 49\" Curved Monitor Ultrawide Gaming 5K2K 120Hz 32:9 QHD 5120 x 1440P is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Curved ultrawide monitor 49\" & va",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UZD2xhkwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSGJRKCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSGJRKCR",
     "description": "Samsung 49\" Odyssey OLED G9 (G91SD) Dual QHD QD-OLED Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. With qd-oled technology, enjoy a wider color spectrum & vibrant images that captivate you and take gaming to new heights; content springs to life on a dual qhd (5120 x 1440) resolution screen. Uncover every secret with infinite expression.\n\nAgainst INNOCN 49\" Curved Monitor Ultrawide Gaming 5K2K 120Hz 32:9 QHD 5120 x 1440P, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Detailed qd-oled worlds live on a wider, vibrant screen",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418NcFMPDLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4798XKX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4798XKX",
     "description": "Great voell 49 Inch Curved Gaming Monitor is the best-value option in this roundup, priced lowest without a real capability gap. Experience gaming beyond traditional displays with a 49-inch super ultrawide monitor. Dominate the competition with fluid motion and lightning-fast transitions.\n\nINNOCN 49\" Curved Monitor Ultrawide Gaming 5K2K 120Hz 32:9 QHD 5120 x 1440P is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Break through visual limits",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41U0iJccauL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP6HW894?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP6HW894",
     "description": "Samsung 49” Odyssey G9 Series DQHD 1000R Curved Gaming Monitor is the priciest pick in this lineup. Experience heart-pounding gaming with vivid scenes wrapped deeply around your field of view; the 49' 1000r curved screen with dual qhd resolution enables full peripheral vision and draws you in. Conquer every enemy with extreme speed; a 240hz refresh rate eliminates lag for ultrasmooth action; 1ms (gtg)* response time allows for blur-free frames and minimized ghosting.\n\nSet next to INNOCN 49\" Curved Monitor Ultrawide Gaming 5K2K 120Hz 32:9 QHD 5120 x 1440P, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Wrap yourself in adventure",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vt1CL+ttL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR54XBH3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR54XBH3",
     "description": "DJiEX 49 Inch Curved Ultrawide Monitor 165Hz is a strong alternative worth comparing directly against the top pick. 5120X1440 dqhd resolution provides crystal-clear visuals across the full panoramic screen. Ergonomic height, tilt, and swivel adjustment for comfortable desk setups.\n\nSet next to INNOCN 49\" Curved Monitor Ultrawide Gaming 5K2K 120Hz 32:9 QHD 5120 x 1440P, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Build your command center",

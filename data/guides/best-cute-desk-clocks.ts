@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,643",
     "imageUrl": "https://m.media-amazon.com/images/I/41HXEjNzdTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DJ5TYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DJ5TYP",
     "description": "5 Inch Small Desk Battery Clock for one main reason. 5 Inch Small Desk Battery Clock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No specific novelty character design if that's what you're picturing.",
     "specs": [
       "Slim mirror-surface design"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "68",
     "imageUrl": "https://m.media-amazon.com/images/I/41D7sGB-aQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCFGS5QJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCFGS5QJ",
     "description": "5 inches this is the smallest, most desk-friendly option here, cheap enough to not feel like a big commitment for a playful desk accent.",
     "specs": [
       "3.5 inch, battery-powered"
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6,039",
     "imageUrl": "https://m.media-amazon.com/images/I/41zup4v0gaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYST53T6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYST53T6",
     "description": "5 Inch Small Desk Battery Clock.\n\nOn the other side, Not a specifically novelty or character design.",
     "specs": [
       "Wooden body, digital display"
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "274",
     "imageUrl": "https://m.media-amazon.com/images/I/41RTGQppK1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCYBV2WX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCYBV2WX",
     "description": "A small, quiet analog clock with a classic round face, a softer aesthetic than a digital display for buyers who want cute without the harsh LED look.",
     "specs": [
       "4 inch analog dial",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "822",
     "imageUrl": "https://m.media-amazon.com/images/I/41c1kZ9IKNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN",
     "description": "On the other side, Highest price in this comparison.",
     "specs": [
       "Auto-flip mechanism, retro vintage design"

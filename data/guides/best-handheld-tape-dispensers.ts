@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XEGyOxX4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09S2B4W17?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09S2B4W17",
     "description": "FavoGift One-Handed Tape Dispenser Gun is our overall pick in this lineup. Revolutionize your workflow with this one-handed tape dispenser. Revolutionize your workflow with this one-handed tape dispenser.\n\nScotch Stainless Steel Refillable Dispenser and 2 Rolls of Scotch Magic Tape lands in a similar spot overall, but the deciding factor between the two is stop struggling with scissors or biting tape.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Effortless one-handed dispensing",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PH03Nh95L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV9GQWXV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV9GQWXV",
     "description": "Scotch Stainless Steel Refillable Dispenser and 2 Rolls of Scotch Magic Tape is a strong alternative worth comparing directly against the top pick. A more environmentally-friendly choice from the original invisible scotch magic tape. Refillable metal dispenser is built to last project after project and designed to be a chic addition to any desk or drawer.\n\nFavoGift One-Handed Tape Dispenser Gun is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Environment friendly",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dWHpgrE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01C5IHGJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01C5IHGJW",
     "description": "Scotch Magic Tape is the most affordable pick here that still clears the capability floor for this category. Rolls of scotch magic tape with dispenser mends rips and tears acquired during the holidays securely, permanently and invisibly. Use this office tape for permanent, secure paper mending, including mounting, quick fixes, project additions and repairing items like textbooks, library pages, arts and crafts projects or study materials.\n\nSet next to FavoGift One-Handed Tape Dispenser Gun, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Invisible tape",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RqPKV+jGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PK99NR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PK99NR8",
     "description": "Amazon Basics Packaging Tape Dispenser Gun is a strong alternative worth comparing directly against the top pick. Professional-quality hand-held packing tape dispenser with ergonomic handle. 88-inch tape with 3-inch inner paper core.\n\nWeighing this against FavoGift One-Handed Tape Dispenser Gun, adjustable brake knob controls tape tension and delivery for efficient sealing and low-waste ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Professional-quality hand-held packing tape dispenser with ergonomic handle",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PWB2UcANL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0017OE2D4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0017OE2D4",
     "description": "Charles Leonard Handheld Tape Dispenser is a strong alternative worth comparing directly against the top pick.\n\nAgainst FavoGift One-Handed Tape Dispenser Gun, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Two-piece plastic construction",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xZOVpfdJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B017SJH6SO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B017SJH6SO",
     "description": "Eagle Automatic Tape Dispenser is a strong alternative worth comparing directly against the top pick. Portable, convenient and no battery required. Simply press down the lever and the dispenser will automatically dispense 1\" of tape.\n\nThe gap between this and FavoGift One-Handed Tape Dispenser Gun isn't in the essentials, it shows up in concealed cutting blade, safe enough for a child to use.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Portable, convenient and no battery required",

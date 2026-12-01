@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eh8j3wCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3",
     "description": "At 26 inches, narrow enough for a shallow desk while still fitting a full-size keyboard, mouse, and single monitor.\n\nOn price, it comes in below VIVO Black 32 inch Standing Desk Riser, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Limited surface for more than a single monitor.",
     "specs": [
       "26 inch platform"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,127",
     "imageUrl": "https://m.media-amazon.com/images/I/41ci1d+OvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08B2L36HF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08B2L36HF",
     "description": "On the other side, Wider than the strictest narrow threshold.",
     "specs": [
       "32 inch platform"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "632",
     "imageUrl": "https://m.media-amazon.com/images/I/41Br1CxfavL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K",
     "description": "A single-top narrow design at 29 inches, offering a slightly wider keyboard area than the 26 inch top pick.",
     "specs": [
       "29 inch platform, single-top design"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "987",
     "imageUrl": "https://m.media-amazon.com/images/I/411ZEuCs0FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SD7YH8T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SD7YH8T",
     "description": "The real tradeoff against that pick: Similar footprint to the pricier 29 inch model.\n\nOn the other side, Similar footprint to the pricier 29 inch model.",
     "specs": [
       "28 inch platform, single-top design"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,243",
     "imageUrl": "https://m.media-amazon.com/images/I/412VP8wOKyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GKXXT22?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GKXXT22",
     "description": "On the other side, Very compact platform, limited surface for multiple devices.",
     "specs": [
       "Ultra-slim single-top compact design"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,127",
     "imageUrl": "https://m.media-amazon.com/images/I/41KPjLPGisL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8114738?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8114738",
     "description": "A well-reviewed 28 inch narrow option with a higher rating than the single-top tabletop alternative at a similar price.",
     "specs": [
       "28 inch platform"

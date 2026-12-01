@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "4,460",
     "imageUrl": "https://m.media-amazon.com/images/I/51M6nLrVD8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWQMZPJC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWQMZPJC",
     "description": "The SANSUI is the lowest-cost way into a curved 3440 x 1440 ultrawide here, and its specification is strong for the price: a 1500R VA panel at 200Hz, with stated 97% DCI-P3 and 130% sRGB coverage and 3000:1 contrast.\n\nIt also supports HDR and picture-in-picture or picture-by-picture for two sources. For someone trying a curved ultrawide for the first time, it is the lowest-risk way to find out whether you like the format.\n\nThe listing doesn't state a warranty length, and there is no USB-C.",
     "specs": [
       "Panel: 34\" VA, 1500R, 3440 x 1440",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "245",
     "imageUrl": "https://m.media-amazon.com/images/I/41HhRKN-D9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXS8J4Y5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXS8J4Y5",
     "description": "The ASUS TUF VG34VQ3B adds what the SANSUI lacks for a busy desk: four USB 3.2 ports, built-in speakers and a stated three-year warranty.\n\nThe panel is a 1500R VA at 180Hz with 90% DCI-P3. That is slightly less color coverage and a lower refresh rate than the SANSUI's figures, so the case for it is connectivity and warranty rather than picture.\n\nThere is no USB-C for laptop charging.",
     "specs": [
       "Panel: 34\" VA, 1500R, 3440 x 1440",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "21",
     "imageUrl": "https://m.media-amazon.com/images/I/41Vs0YWyaYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F237K67L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F237K67L",
     "description": "The ASUS FastIPS model is the choice if you care about color consistency: IPS-type panels tend to shift color less than VA when viewed off-center, which helps with photo work and a wide screen whose edges you see at an angle.\n\nIt is also the fastest non-OLED panel here at 250Hz, with a stated 4000:1 contrast, 95% DCI-P3 and a three-year warranty.\n\nIt costs more than the VA models at similar sizes, and it has very little buyer feedback so far.",
     "specs": [
       "Panel: 34\" FastIPS, 1500R, 3440 x 1440",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "604",
     "imageUrl": "https://m.media-amazon.com/images/I/41um0FZCuPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZL719V1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZL719V1",
     "description": "The Alienware AW3425DWM is the pick for a shared gaming setup: it is the only monitor here with a dedicated console mode.\n\nIts 1500R VA panel runs at 180Hz with a stated 1ms response, 3000:1 contrast, 95% DCI-P3 and HDR400, and it adds a height-adjustable stand and a three-year warranty, which the SANSUI and ASUS VA models don't both offer.\n\nIt is still VA, so blacks won't match the QD-OLED models, and there is no USB-C.",
     "specs": [
       "Panel: 34\" VA, 1500R, 3440 x 1440",
@@ -164,7 +164,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "467",
     "imageUrl": "https://m.media-amazon.com/images/I/41oTaXgx2fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN",
     "description": "The Dell 34 Plus is the one to choose if a laptop drives your desk: USB-C with 65W Power Delivery carries video and charging over a single cable.\n\nIts 1500R VA panel runs at 120Hz with stated 99% sRGB and 95% DCI-P3, and Dell's Premium Panel warranty covers certain pixel defects. Dell lists a 0.03ms response time; brands measure response differently, so we wouldn't compare that figure directly with the others.\n\n120Hz is the lowest refresh rate here, which is fine for office work but less suited to fast games.",
     "specs": [
       "Panel: 34\" VA, 1500R, 3440 x 1440",
@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "332",
     "imageUrl": "https://m.media-amazon.com/images/I/41ntQSLkfRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N",
     "description": "The AW3425DW is the step up to QD-OLED: per-pixel contrast (stated at 1,500,000:1), 240Hz, 99.3% DCI-P3 and HDR TrueBlack 400, with G-Sync and FreeSync Premium Pro and a three-year warranty.\n\nIts 1800R curve is gentler than the 1500R VA models, which suits sitting a little further back or work where straight lines should look straight.\n\nIt costs more than twice as much as the VA models, and like any OLED, it carries a burn-in caution with static content such as taskbars; check the warranty terms.",
     "specs": [
       "Panel: 34\" QD-OLED, 1800R, 3440 x 1440",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,230",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q8Bq+heNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDQMQQS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDQMQQS2",
     "description": "The Odyssey G93SC is the largest screen here, a 49-inch 5120 x 1440 QD-OLED, and the choice if you want the width of two monitors without a bezel down the middle.\n\nIt runs at 240Hz with stated 1,000,000:1 contrast and 99% DCI-P3, supports G-Sync and FreeSync Premium Pro, and picture-by-picture lets two sources share the width. The gentler 1800R curve suits the extra width better than a tight radius would.\n\nIt is the most expensive monitor here, it needs far more desk width and depth than a 34-inch screen, and it carries the same OLED burn-in caution as the AW3425DW.",
     "specs": [
       "Panel: 49\" QD-OLED, 1800R, 5120 x 1440",

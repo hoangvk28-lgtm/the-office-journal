@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+rKFJrdrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRMYSKQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRMYSKQL",
     "description": "ZZA 27 Inch 4K Gaming Monitor, UHD(3840x2160) 4K 144Hz Flat Monitor is our overall pick in this lineup. 27 Inch 4K 144hz gaming monitor, offering a crystal-clear uhd resolution of 3840x2160 and a remarkable contrast ratio of 4000:1, well suited to both gaming and creative projects. 4, this 27-inch flat panel display supports seamless connections to a variety of devices, making it ideal for both your PC and gaming consoles.\n\nAgainst ASUS TUF Gaming VG27UQ1A 27 Inch 4K 160Hz G-SYNC Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27 Inch 4K 144hz gaming monitor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4172aUcZvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2",
     "description": "ASUS TUF Gaming VG27UQ1A 27 Inch 4K 160Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. Features 3840 x 2160 resolution gaming monitor with ultra-fast 160hz refresh rate designed for professional gamers and immersive gameplay. Elmb sync technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nZZA 27 Inch 4K Gaming Monitor, UHD(3840x2160) 4K 144Hz Flat Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Features 3840 x 2160 resolution gaming monitor with ultra-fast",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nZZA 27 Inch 4K Gaming Monitor, UHD(3840x2160) 4K 144Hz Flat Monitor covers similar ground, though immerse yourself in breathtaking 4K visuals with in-plane switching technology is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51E91ifatgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSXXP58F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSXXP58F",
     "description": "KTC 27 Inch 4K 160Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. 27-Inch fast ips screen delivers vivid images with 4K (3840 x 2160) resolution for rich details and a fast 160hz refresh rate for PC gaming (support 144hz). Hdr400 enriches viewing angle effects and provides dynamic contrast.\n\nZZA 27 Inch 4K Gaming Monitor, UHD(3840x2160) 4K 144Hz Flat Monitor covers similar ground, though freesync and gsync compatible for tear-free, low latency gaming with crystal clear graphics is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Uhd 4K monitor",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X23xJ8IXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HCQ5RK58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HCQ5RK58",
     "description": "Acer Nitro VG270K V2biip 27\" 4K UHD 3840 x 2160 IPS Gaming Monitor is a strong alternative worth comparing directly against the top pick. The vg270k 27\" ips monitor with 3840 x 2160 uhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\nFast response time of 1ms enhanced gamers’ in-game experience, which is the main thing that distinguishes this pick from ZZA 27 Inch 4K Gaming Monitor, UHD(3840x2160) 4K 144Hz Flat Monitor.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Quality visuals",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ikKVvp0QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQQCK3VS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQQCK3VS",
     "description": "Samsung 27” Odyssey G7 (G70D) 4K UHD IPS 144Hz 1ms(GtG) Smart Gaming Monitor is the top-tier pick in this comparison. Resolution elevates your gaming with crystal-clear visuals that shine brighter, making worlds feel more real with detail. Fast ips panel delivers clear colors and clarity from any viewpoint.\n\nThe gap between this and ZZA 27 Inch 4K Gaming Monitor, UHD(3840x2160) 4K 144Hz Flat Monitor isn't in the essentials, it shows up in g-sync compatibility syncs the gpu and panel to reduce choppiness, screen lag and image tearing.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Epic visuals in vivid detail",

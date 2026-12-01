@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 77,112 Amazon ratings",
     "reviews": "77,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31QbluTUmKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6LZ8S34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6LZ8S34",
     "description": "As with every genuine budget pick, expect a short 3-minute duty cycle and standard (not confirmed hardened) steel blades. Handles credit cards alongside paper, a useful combination at this price tier. Balancing that out, short 3-minute continuous run time.",
     "specs": [
       "8-sheet cross-cut, P-4 high security",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 77,112 Amazon ratings",
     "reviews": "77,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31WGmZ4xo0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6LXGNY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6LXGNY1",
     "description": "Choose based on finish preference, the underlying value proposition is the same.",
     "specs": [
       "8-sheet cross-cut, P-4 high security",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 7,466 Amazon ratings",
     "reviews": "7,466 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31AtA7qsSwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08J2N4CS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08J2N4CS2",
     "description": "Explicitly designed to fit under a desk, with a larger 4-gallon bin than the basic Amazon Basics picks at a similar price. P-4 security and ETL certification are genuine value adds at this exact price point.\n\nA reasonable step up if bin size and under-desk fit matter more to you than the absolute lowest price.\n\nLarger 4-gallon bin than the cheapest picks. Both are worth keeping in mind before deciding.",
     "specs": [
       "8-sheet cross-cut, P-4, compact under-desk design",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,685 Amazon ratings",
     "reviews": "1,685 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/310qS+3q87L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524",
     "description": ", this is the priciest pick in this guide but delivers the longest continuous run time at 15 minutes, capable of roughly 900 sheets per cycle, a substantial duty cycle for the price ceiling. 5-gallon bin round out a strong value proposition near the top of this budget range. A reasonable choice if you're willing to spend closer to the ceiling for meaningfully more run time and capacity than the cheapest picks.",
     "specs": [
       "12-sheet cross-cut, P-4",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 17,486 Amazon ratings",
     "reviews": "17,486 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31CCjvn4JRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK73XJCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK73XJCX",
     "description": "P-4 security and manual reverse for jam clearing round out a solid mid-budget option.\n\nA reasonable choice if you want slightly more capacity than the cheapest 8-sheet picks without approaching the higher end of this price range.\n\nSlightly higher capacity than the basic 8-sheet picks. That said, same P-4 security ceiling as every pick in this guide.",
     "specs": [
       "9-sheet cross-cut, P-4",
@@ -332,7 +332,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 9,810 Amazon ratings",
     "reviews": "9,810 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31wkQYg97oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MHR4457?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MHR4457",
     "description": "5-gallon bin at just, real value at this budget tier, with 10-sheet capacity and confirmed staple/credit card handling. A sensible mid-budget pick if bin size matters more to you than run time.",
     "specs": [
       "10-sheet cross-cut, P-4",
@@ -361,7 +361,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 77,112 Amazon ratings",
     "reviews": "77,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31GNS0CdNOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6LZG69W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6LZG69W",
     "description": "P-3 security here, a step below the P-4 picks elsewhere in this guide, a real tradeoff at this specific price point. A 9-minute continuous run time is a genuine step up from the shortest budget picks, worth the modest premium over the 8-sheet options.",
     "specs": [
       "12-sheet cross-cut, P-3 security",
@@ -389,7 +389,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 8,974 Amazon ratings",
     "reviews": "8,974 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31H0gGU7jHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N991KVT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N991KVT",
     "description": "5-gallon bin, priced in the middle of this guide's range. Its short 6-minute continuous run time is typical of this price tier, plan for occasional light use rather than large bulk sessions.\n\nA reasonable, well-rated all-around choice for light home-office needs within this budget.\n\nBalancing that out, short 6-minute continuous run time typical of this price tier.",
     "specs": [
       "12-sheet cross-cut, P-4",

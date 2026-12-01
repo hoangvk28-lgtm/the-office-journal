@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31J58ZzJmlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GQZXVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GQZXVL",
     "description": "This dock's dual USB controller design specifically gives front ports their own 10Gb/s controller separate from the rear ports' controller, avoiding bottlenecks when multiple high-speed USB devices connect simultaneously across its 20 total ports. Its 330W power supply provides sustained power delivery not just to the 140W host charging port but to all remaining ports simultaneously.\n\nCompared to the IVANKY and Anker picks below, this one's macOS display support scales up to dual 6K 60Hz or dual 8K 60Hz on Macs that support those resolutions, with the listing transparently noting macOS does not support triple displays regardless of chip tier, unlike Windows Thunderbolt 5 hosts.\n\nBest for buyers who want the highest port count with dual USB controllers and genuine 10GbE networking.",
     "specs": [
       "20 total ports, dual USB controllers",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tUd3UqrmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G34RFDG8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G34RFDG8",
     "description": "This dock's aerospace-grade thermal materials draw heat through the metal frame into the full-aluminum chassis with no internal cooling fan at all, meaning silent operation with no fan noise under load. Its listing specifically states a 12-hour full-load test reached a hottest outer-frame point of only 49C (120F), well below the 60C (140F) UL touch-temperature safety limit.\n\nCompared to the CalDigit pick above, this one's display support is documented by exact Apple chip tier: M1/M2/M3/M4 Max chips support triple extended displays (dual 6K@60Hz plus single 4K@60Hz), M4/M5 base or Pro chips support dual 6K@60Hz, and M1/M2/M3 base chips support only a single 6K@60Hz display. Its listing transparently states it's restricted to one Mac and doesn't support switching between other Macs.\n\nBest for buyers who want silent fanless cooling with the most detailed per-chip-tier Mac display documentation.",
     "specs": [
       "Fanless silent cooling, max 49C (120F) under 12-hour full load",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mGW0G5I3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSVVJXK5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSVVJXK5",
     "description": "This dock's listing specifically states a 150GB file transfers in just 25 seconds through its Thunderbolt 5 port, a concrete real-world speed benchmark that's easier to relate to than a raw Gbps figure alone. Its advanced active cooling system is specifically designed for optimal performance even under full load, preventing overheating during sustained heavy use.\n\nCompared to the IVANKY pick above, this one works across both Mac and Windows systems rather than being Mac-exclusive, delivering up to 8K@60Hz for a single display or dual 8K@60Hz specifically for Thunderbolt 5 Windows laptops. 1 protocol for efficient charging alongside front-facing dual USB-C ports sharing 45W for accessories.\n\nBest for buyers who want cross-platform compatibility with a concrete, easy-to-understand large file transfer speed benchmark.",
     "specs": [
       "150GB file transfer in 25 seconds (stated)",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31trD9enlbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRM8Q873?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRM8Q873",
     "description": "2 slot supports SSDs up to 8TB for fast external storage, but its listing specifically discloses a real physical constraint: SSDs with a heatsink must be no wider than 24mm, explicitly excluding several popular SSD models like the Seagate FireCuda 530 with Heatsink and Samsung 9100 PRO with Heatsink. Its AI smart cooling with a 60mm ultra-thin fan keeps performance stable under heavy load.\n\nCompared to the CalDigit pick above, this one is the lowest price in this comparison while still delivering 120Gbps Intel-certified Thunderbolt 5 bandwidth and dual or single 8K@60Hz display support on capable systems. Its listing transparently notes the DP port doesn't support DP++, requiring an active DP-to-HDMI adapter specifically, since passive adapters won't work.\n\nBest for buyers who want built-in NVMe storage at the lowest price, provided their SSD's heatsink fits the disclosed width limit.",
     "specs": [
       "Built-in M.2 NVMe slot, up to 8TB (heatsink width 24mm max)",

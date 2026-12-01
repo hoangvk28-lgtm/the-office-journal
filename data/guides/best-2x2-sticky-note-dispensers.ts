@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-6rqK9t2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V5JNH2D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V5JNH2D",
     "description": "Sticky Notes 2x2 in is the top pick in this comparison. 2X2 in, 8 pad/pack, 100 sheets/pad, total 800 sheets. 8 Different bright colors for multiple use and easily notice.\n\nThis notes are recyclable because of it's strong stickiness for stick and re-stick, a detail worth checking closely before choosing between this and Post-it Pop-up Notes Dispenser.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "2X2 in, 8 pad/pack, 100 sheets/pad, total 800 sheets",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VpPGvj1+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00OILMU8M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00OILMU8M",
     "description": "Post-it Pop-up Notes Dispenser is a strong alternative worth comparing directly against the top pick. Post-it note dispensers, 3 in x 3 in, black base clear top. Post-it note dispensers are always there when you need to capture great ideas.\n\nNotes pop up one at a time, which is the main thing that distinguishes this pick from Sticky Notes 2x2 in.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Post-it note dispensers",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sn+f6NRFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFN1CN5R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFN1CN5R",
     "description": "Chicvilla Acacia Wood Sticky Note Holder with 3 Pen Holders is a strong alternative worth comparing directly against the top pick. Fits 3x3 inch sticky notes, memo cubes, or self-stick notes, plus 3 built-in pen holes for standard pens, markers, or pencils. Stores sticky notes, pens, and small supplies in one spot.\n\nAgainst Sticky Notes 2x2 in, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "All-in-one size with pen storage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xEl50tE2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYJC3695?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYJC3695",
     "description": "Sticky Note Organizer with 2 Pads is the top-tier pick in this comparison. Holds up to 100 sheets of 3x3\" sticky notes to prevent messy stacks. Secure design keeps even the final note firmly in place, ensuring no wasted paper and easy access to every sheet, save long-term usage costs.\n\nHeld up against Sticky Notes 2x2 in, both cover the basics equally well, what actually separates them is slide open the top, replace pads in seconds, and snap shut.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Keep desks tidy & efficient",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c4CbKTiaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ3XHRL6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ3XHRL6",
     "description": "1 Pcs Pop Up Note Dispenser, Sticky Note Holder, 3 x 3 Inch, Clear Top and Black is a strong alternative worth comparing directly against the top pick. You will receive 1 note paper dispensers, excluding note paper. 5 inches and can accommodate pop-up sticky notes of around 3 x 3 inches.\n\nSet next to Sticky Notes 2x2 in, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "The package",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vrIZLqVIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX5ZD3LT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX5ZD3LT",
     "description": "5 x 2 is a strong alternative worth comparing directly against the top pick. 5 x 2 inch mini sticky notes, 100 notes per pack. 5 x 2 or paper notes and a tidy and organized desktop it brings; you can easily keep your desktop and sticky notes organized with its help.\n\nSet next to Sticky Notes 2x2 in, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Suitable size and pack",

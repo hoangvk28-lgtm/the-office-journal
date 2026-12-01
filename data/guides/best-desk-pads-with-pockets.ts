@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21ylmYjbL-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD821N6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD821N6S",
     "description": "The AKOZLIN is the most complete pad here: a 35.4 x 15.8-inch pad with a soft PU leather surface over a harder PVC layer, and a full lip that locks over the desk's front edge.\n\nThe size fits a laptop or keyboard and mouse with room for a notebook. AKOZLIN says it ships flat, not rolled, to protect the lip, and the surface is waterproof and wipes clean.\n\nNo pocket is listed. It costs more than most plain pads here.",
     "specs": [
       "Size: 35.4 x 15.8\"",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21PkqmQyk3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD7XN8SG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD7XN8SG",
     "description": "This edge-protector mat uses a smooth TPU surface, which the seller says resists spills, scratches and wear, with a 0.6-inch curved lip along the front edge.\n\nAt 29.52 x 17.71 inches and 2.5mm thick, it is deeper than most pads here, and the textured base helps it grip.\n\nIt is narrower than the AKOZLIN and lists no pocket.",
     "specs": [
       "Size: 29.52 x 17.71\", 2.5mm",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qJgB18gRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2YSF5YT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2YSF5YT",
     "description": "The Lifup is a PU leather pad that the seller says protects against scratches, spills, heat and ink, with edge protection and a smooth surface for a mouse.\n\nThe listing does not state dimensions, so check the size options before ordering.\n\nNo pocket is listed.",
     "specs": [
       "Surface: PU leather",
@@ -128,7 +128,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VfojsS1LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095KBRRQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095KBRRQQ",
     "description": "This PU leather writing mat is the pick if you need a specific size: it comes in 60 x 40, 80 x 40, 90 x 40, 100 x 50 and 120 x 60 cm, with a full grip lip and a non-slip suede underside.\n\nThe seller describes it as water-repellent and scratch-resistant, at about $21 at the time of writing.\n\nNo pocket is listed, and the price shown may apply to one size only.",
     "specs": [
       "Sizes: 60x40 to 120x60 cm",
@@ -159,7 +159,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OS8uekWCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCDK1795?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCDK1795",
     "description": "This patterned desk mat suits anyone who wants some color: a waterproof PU leather mat with a cute pattern and a non-slip base, large enough for a laptop, keyboard and mouse according to the seller.\n\nThe listing does not give dimensions.\n\nNo pocket or edge lip is listed.",
     "specs": [
       "Surface: PU leather, patterned",
@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kd5Yn5aML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K57SBNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K57SBNT",
     "description": "The BUBM pad is similar in construction to the AKOZLIN: four layers with a soft PU surface over a harder PVC core, and a full lip that locks over the desk edge, shipped flat.\n\nAt 31.5 x 15.8 inches it is slightly narrower than the AKOZLIN.\n\nAt about $97 at the time of writing it costs much more than the near-identical AKOZLIN, which is hard to justify from the specifications. No pocket is listed.",
     "specs": [
       "Size: 31.5 x 15.8\"",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hml9Vg32L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T1FQGB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T1FQGB2",
     "description": "The Hsurbtra is the budget leather-look pad: 30 x 14 inches of coated synthetic leather with a suede back for grip and a waterproof surface.\n\nIt is large enough for a laptop and mouse.\n\nIt has no edge lip or listed pocket.",
     "specs": [
       "Size: 30 x 14\"",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SQtu5JltL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKCK2NF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKCK2NF",
     "description": "This faux leather mat is the cheapest here: a 31.5 x 11.8-inch pink floral PU pad that wipes clean and grips with a non-slip base.\n\nAt 11.8 inches deep it is shallow, better for a keyboard and mouse than a laptop plus notebook.\n\nNo lip or pocket is listed.",
     "specs": [
       "Size: 31.5 x 11.8\"",

@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 10,748 Amazon ratings",
     "reviews": "10,748 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41FCXr1akDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00IOFD08C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00IOFD08C",
     "description": "At 6 gallons holding over 400 sheets, this has the largest confirmed bin capacity in this guide, cross-cut particles pack more densely than strip-cut, so this holds more source paper than a strip-cut shredder with the same gallon rating would. Its transparent window lets you monitor fill level at a glance rather than guessing.\n\nCross-cut density packs more source sheets per gallon than strip-cut.",
     "specs": [
       "6-gallon bin, 400+ sheet capacity",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,048 Amazon ratings",
     "reviews": "1,048 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31lBbbWrCsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSJ3K6T3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSJ3K6T3",
     "description": "Also a 6-gallon bin, but paired with micro-cut particles, even more compact than cross-cut for the same original sheet count, meaning this bin can hold the most source paper per gallon in this entire guide. Sized appropriately for the 120-sheet auto-feed hopper it serves.\n\n360-degree casters help offset the real weight and footprint tradeoff of carrying this much bin capacity around a shared office.\n\nBin sized appropriately for its large auto-feed hopper. Both are worth keeping in mind before deciding.",
     "specs": [
       "6-gallon bin, micro-cut density (most compact per gallon)",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,629 Amazon ratings",
     "reviews": "1,629 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31VvTJMBXPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG2MGVMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG2MGVMV",
     "description": "2-gallon bin than the top two picks, but still sized for its 100-sheet auto-feed hopper, and priced lower than the 6-gallon alternatives. A bin-full indicator helps you catch the right moment to empty rather than overfilling.\n\nA reasonable choice if you want auto-feed convenience with a large-but-not-largest bin at a friendlier price.",
     "specs": [
       "4.2-gallon bin, micro-cut density",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 9,126 Amazon ratings",
     "reviews": "9,126 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/413GY12YKjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CX4DZ4Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CX4DZ4Z",
     "description": "LED indicators show bin-full status directly.\n\nA proven, well-trusted pick if you want a large bin without the largest footprint of the rank 1-2 picks.\n\nMicro-cut density gives strong per-gallon capacity. That said, not the absolute largest bin in this guide.",
     "specs": [
       "5-gallon bin, micro-cut density",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,685 Amazon ratings",
     "reviews": "1,685 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/310qS+3q87L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524",
     "description": "5-gallon bin at a moderate price, large for the cost, holding roughly 900 sheets per full cycle when run continuously. Cross-cut particle density here is a reasonable middle ground between the most compact micro-cut picks and looser strip-cut alternatives.\n\nA solid mid-price choice if you want meaningful bin capacity without paying premium prices.",
     "specs": [
       "5.5-gallon bin, cross-cut density",
@@ -337,7 +337,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 8,974 Amazon ratings",
     "reviews": "8,974 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31H0gGU7jHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N991KVT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N991KVT",
     "description": "5-gallon bin, matching the rank-5 pick's capacity at a lower price, but with a shorter 6-minute continuous run time, meaning you'll fill this large bin more gradually across multiple shorter sessions rather than one long run. Its compact overall footprint is a genuine plus for tight spaces despite the large bin.\n\nA reasonable budget pick for buyers who want a large bin in a compact overall unit.\n\nCompact overall footprint despite the bin size.",
     "specs": [
       "5.5-gallon bin, compact overall footprint",
@@ -366,7 +366,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 1,061 Amazon ratings",
     "reviews": "1,061 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LSE9gHSWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTKBX3D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTKBX3D9",
     "description": "3-gallon bin proportioned well against its 14-sheet capacity and 20-minute run time, capable of holding output from up to 1,400 sheets in one session before needing to empty. Casters help offset the weight of a fuller bin when moving it.\n\nLowest rating among the higher-capacity picks here, weigh that against the well-matched bin-to-capacity ratio.\n\nThe standout detail is that casters help with moving a fuller bin. Balancing that out, lowest rating among the higher-capacity picks in this guide.",
     "specs": [
       "5.3-gallon bin, casters",
@@ -396,7 +396,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 77,112 Amazon ratings",
     "reviews": "77,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31GNS0CdNOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6LZG69W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6LZG69W",
     "description": "P-3 security is a step below the P-4 picks elsewhere in this guide, worth knowing if security level matters as much as bin size to you.\n\nA reasonable, extremely well-vetted choice if bin size, price, and proven reliability at scale matter most.\n\nReasonable price for the bin size.",
     "specs": [
       "5-gallon bin, P-3 cross-cut",

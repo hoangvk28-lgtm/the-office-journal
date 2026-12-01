@@ -139,7 +139,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310l7keevAS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K4RC7X9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K4RC7X9",
     "description": "5-inch SATA bays, connected via USB Type-C for use as either standalone external storage or QNAP NAS backup expansion.\n\nQNAP is explicit about a real limitation: the TR-004's storage pool cannot be combined into a connected NAS's own pool, and drives can only migrate between TR-004 units, not to a different NAS model, a genuine gotcha worth knowing before buying it purely as NAS expansion.",
     "specs": [
       "4x 3.5in bays, hardware RAID 0/1/5/JBOD",
@@ -166,7 +166,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kWVoXPWgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXPD9J6X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXPD9J6X",
     "description": "Unlike CENMATE's non-RAID 4-bay model, this version adds a genuine hardware RAID controller (JMS567+JMB393 chip) supporting 8 modes: RAID 0/1/3/5/10, CLONE, LARGE, and NORMAL, switched via a physical toggle and reset-button sequence rather than software.\n\n0 plus an ESATA output for an alternate connection path, at up to 5Gbps. CENMATE notes macOS has no RAID software support for this unit and warns that switching RAID modes can cause data loss, back up first.",
     "specs": [
       "4-bay hardware RAID, 8 modes, up to 80TB",
@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wHCBQoDhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4QJZL6X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4QJZL6X",
     "description": "0 interface matched to SATA 6Gbps drives.\n\nA built-in 150W power supply avoids a bulky external adapter even with 4 high-consumption mechanical drives running simultaneously, and an 80mm silent cooling fan with front/rear vents handles sustained heat load. A tray-less design with an independent safety lock secures drives against accidental ejection.",
     "specs": [
       "4-bay RAID, 8 modes, up to 88TB",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QZ11oOYXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDX8PVH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDX8PVH7",
     "description": "0 transfer speed and a built-in 150W power supply for stable multi-disk operation.\n\nAn 80mm silent cooling fan with front and rear vents handles the added thermal load of a fifth drive, and the same bracket-free, independently-locked tray design carries over from ORICO's smaller RAID enclosures.",
     "specs": [
       "5-bay RAID, 8 modes, up to 110TB",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vXSYxonbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXY8C9JR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXY8C9JR",
     "description": "This ORICO 5-bay RAID station uses hardware switches (not software) to configure RAID 0, 1, 3, 5, 10, JBOD, Clone, or Clear across up to 110TB total capacity (22TB per drive), targeting large backup projects, video editing, and media libraries.\n\nThe built-in 150W power supply keeps voltage stable across 5 simultaneously-running mechanical drives without a bulky external adapter, and a rugged aluminum alloy shell with an 80mm silent fan plus honeycomb venting is engineered for 24/7 long-term operation.",
     "specs": [
       "5-bay RAID, hardware switches, up to 110TB",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21z8JFkg6dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8GCZP5K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8GCZP5K",
     "description": "In RAID 1, a damaged drive can be replaced directly and data rebuilds automatically, a real mirrored-backup workflow rather than just individual disk exposure. The tool-free Push-Lock tray and intelligent temperature-controlled fan carry over from TerraMaster's larger D-series enclosures.",
     "specs": [
       "2-bay, hardware RAID 0/1/JBOD/Single",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EpCloBGuS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVCXFMDH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVCXFMDH",
     "description": "5-inch SATA drives with hardware RAID 0, 1, JBOD, or individual disk modes, positioned as either standalone external storage or QNAP NAS backup expansion over a USB Type-C connection.\n\nLockable drive bays add physical security, and the included USB Type-C to Type-A cable covers both modern and older host ports out of the box, a compact 2-bay entry point into QNAP's DAS ecosystem.",
     "specs": [
       "2-bay hardware RAID 0/1/JBOD",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vDYVK1teL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QMZ5JGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QMZ5JGF",
     "description": "2 Gen 2 Type-C port for faster data transfer than QNAP's older TR-002 revisions.\n\nAn eject button safely disconnects the unit from a NAS or computer, and lockable hard drive trays prevent accidental removal, positioning it as a flexible optional DAS that can also serve as dedicated desktop NAS expansion depending on the buyer's workflow.",
     "specs": [
       "2-bay, USB 3.2 Gen 2 Type-C",

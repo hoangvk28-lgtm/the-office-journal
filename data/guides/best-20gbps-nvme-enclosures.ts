@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Alq1-d8qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2NHJT6T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2NHJT6T",
     "description": "Nearly identical to UGREEN's other 20Gbps model: PCIe NVMe or SATA NGFF SSD support up to 8TB in 2230/2242/2260/2280 sizes, RTL9210B chip with short-circuit and over-current protection, and a grooved aluminum case with thermal pad contact.\n\nThe silicone cover surrounding the aluminum case adds drop protection specifically, a detail not called out on UGREEN's other 20Gbps listing. Same caveat applies: Thunderbolt 4 and other non-Gen-2x2 interfaces cap at 10Gbps.\n\nSilicone cover around the aluminum case adds explicit drop protection. On price, it's actually priced above UGREEN 20Gbps NVMe/SATA Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, M-SATA not supported.",
     "specs": [
       "20Gbps USB 3.2 Gen 2x2 (10Gbps on TB4)",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HUxEOZ3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN5ZM2ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN5ZM2ZR",
     "description": "2 Gen 2x2 (20Gbps), though UGREEN flags that Thunderbolt 3/4 hosts and many MacBooks cap out at 10Gbps regardless.\n\nThe RTL9220 chip adds short-circuit and over-current protection plus UASP/TRIM support, and the aluminum case with thermal pad handles heat dissipation. Only one screw is needed to secure the SSD.\n\nOn the other side, M-SATA specifically not supported.",
     "specs": [
       "20Gbps USB 3.2 Gen 2x2 (10Gbps on TB3/4 hosts)",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518HCpVxBjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKFX8H24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKFX8H24",
     "description": "2 Gen 2x2 for up to 20Gbps (requires a genuine Gen2x2 port; other interfaces including Thunderbolt 3/4/5 run at 10Gbps), supporting M and B&M key NVMe SSDs in 2242/2260/2280 sizes with dynamic LED activity lighting.\n\nBuilt on the RTL9220 controller for stable temperature control, tool-free aluminum casing runs completely fanless for silent operation. Lightweight design aimed at commuters and frequent travelers.\n\nOn the other side, Many Thunderbolt hosts cap this at 10Gbps rather than the full 20Gbps.",
     "specs": [
       "20Gbps USB 3.2 Gen 2x2 (10Gbps on TB3/4/5)",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412jOu-lriL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1MVPHQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1MVPHQM",
     "description": "A German-engineered enclosure (Icy Box, 26 years in storage hardware) with a unusual feature: a physical write-protection switch that prevents any data changes or deletions, useful for preserving important files during transfer.\n\n2 Gen 2x2 (a compatible host is required), supporting 2230/2242/2260/2280 NVMe SSDs with a finned aluminum enclosure and thermal pad for passive cooling. Backed by a notably long 24-month warranty with lifetime expert support.\n\n2 Gen 2x2 host for the full 20Gbps.\n\nOn the other side, Premium positioning versus lower-cost 20Gbps alternatives.",
     "specs": [
       "20Gbps USB 3.2 Gen 2x2",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CYRlG8+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ4DN6MH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ4DN6MH",
     "description": "2 (10Gbps), and a UHS-I SD/TF reader at 170MB/s.\n\nA power-button lever lets you turn the Mac mini on without lifting it off the dock, and anti-slip silicone pads add stability and scratch protection. The short included 4cm cable keeps desk cable clutter to a minimum.\n\nOn the other side, Precision fit to Mac mini M4 curves means it won't suit other hosts.",
     "specs": [
       "10Gbps NVMe, up to 8TB, 2230-2280",

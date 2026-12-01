@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31C8LQtfwHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D169NFTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D169NFTB",
     "description": "Dabbsson DBS2300 Plus Portable Power Station with DBS3000B Extra Battery is the top pick in this comparison. Power up 99% appliances: from your trusty laptop to your power-hungry power tools, this battery's got you covered. Enjoy the flexibility of expanding your power capacity, link two extra batteries to get a massive 8330wh.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Power up 99% appliances",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wgUhMXy3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG8JQNS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG8JQNS4",
     "description": "OUPES Mega 1 Portable Power Station 1024Wh 2000W (4500W Surge) and is built around revolutionary fast-charging technology, positioning it for under 5000 buyers specifically.\n\nMODULAR EXPANSION CAPABILITY is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 5000, though as with any backup power purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "REVOLUTIONARY FAST-CHARGING TECHNOLOGY",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C+1aHks5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F47JVR5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F47JVR5B",
     "description": "ABOK Ark3600 Portable Power Station 3600W, 3840Wh LiFePO4 Battery and is built around high capacity & long lifespan, positioning it for under 5000 buyers specifically.\n\nStrong Output & Versatile Charging is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 5000, though as with any backup power purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "High Capacity & Long Lifespan",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RemlztFkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTHSYSGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTHSYSGT",
     "description": "AFERIY 3840Wh Portable Power Station,Expandable Solar Generator to 11520Wh and is built around up to 30% tax credit, positioning it for under 5000 buyers specifically.\n\n5kWh is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 5000, though as with any backup power purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Up to 30% Tax Credit",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417o3GKU2kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTCZLRWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTCZLRWY",
     "description": "P5000 Pro 5120Wh Portable Power Station, 3600W Solar Generator and is built around 5120wh giant capacity, 3600w power, positioning it for under 5000 buyers specifically.\n\n2 Hours is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 5000, though as with any backup power purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "5120Wh Giant Capacity, 3600W Power",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vdZYsKlEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VK6K6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VK6K6N",
     "description": "OUKITEL Portable Power Station P5000 Pro, 5120Wh Large Capacity Solar Generator, 5x3600W AC measures 5x3600W and is built around latest ultra ac charging, positioning it for under 5000 buyers specifically.\n\nLong Lasting Lifespan is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 5000, though as with any backup power purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "5x3600W dimensions",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412vu7nKT3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM5H7SPF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM5H7SPF",
     "description": "Champion Power Equipment 11,000-Watt Wireless Remote Start Home Backup Portable is the most affordable pick here that still clears the capability floor for this price tier.\n\nSet it next to Dabbsson DBS2300 Plus Portable Power Station with DBS3000B Extra Battery and the two are closely matched on the fundamentals, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nThis fits best if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "See full specifications on the product listing"
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UoRcRk+XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B72HH4S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B72HH4S7",
     "description": "Honda EU3200i 3200 Watt Inverter Generator (EU3200IAN) is a strong alternative worth comparing directly against the top pick. Protected by oil alert - protects the generator by shutting the engine off when low oil is detected. Know with a glance - front panel LED indicators provide quick, convenient viewing of fuel level, eco throttle operation, and more.\n\nCompared with Dabbsson DBS2300 Plus Portable Power Station with DBS3000B Extra Battery, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: clean, stable power for electronics - honda inverter technology provides home-outlet quality power for sensitive electronics.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Protected by oil alert - protects",

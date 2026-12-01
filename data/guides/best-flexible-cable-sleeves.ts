@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is our overall pick in this lineup. Our cord protector keeps cat from chewing cables.\n\nAGPTEK White Cable Management Sleeve is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yEf78-F9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6",
     "description": "AGPTEK White Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nSide by side with Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, the real difference worth noting is the self-closing cable sleeve is made of flame-retardant material.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Wire cover for many cables +easy to cut",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410JGTNkjqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M",
     "description": "JOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black is a strong alternative worth comparing directly against the top pick. 2\" diameter when zipped up. Form-fitting neoprene stretchy material allows for multiple cables and flexibility (each sleeve can hold up to 8-10 cables).\n\nSide by side with Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, the real difference worth noting is ideal for keeping cords organized behind the tv entertainment system, computer monitor, etc.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Set",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM",
     "description": "50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech is a strong alternative worth comparing directly against the top pick. Our cable sleeving protects and prolongs the life of wires. Cut braided sleeving with a hot knife to prevent fraying, if a hot knife is not available, make sure to melt the edges with another heat source (example: close to the flame from a lighter).\n\nSet next to Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Black",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Ur1yc6tlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F67QZ9J2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F67QZ9J2",
     "description": "Flauzmann 1/4\" - 10Ft Split Braided Cable Sleeve is a low-cost pick that doesn't skip the essentials. 1/4\" Diameter, 10 ft length, black. 58°F to 302°f; melt point: 464°f.\n\nSide by side with Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, the real difference worth noting is rohs, vw-1 flame-retardant rating.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Easy installation & secure wrap",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WcR6y0KQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08887TZH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08887TZH7",
     "description": "CrocSee Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. 25 Feet; inner diameter: 1/2 inch; can hold 3 to 4 cables at a time. Easy to wrap around wires and the cable sleeves can be cut to any desired length.\n\nSet next to Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "25 Feet; inner diameter: 1/2 inch; can hold 3 to 4 cables",

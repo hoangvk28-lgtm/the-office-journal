@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tRGLh-PdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09RX42KWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09RX42KWQ",
     "description": "2 Pack - 3 Card Badge Holder Up to Three ID Badges - Heavy Duty Vertical Rigid is the top pick in this comparison. Super popular for for aviation / pilot, faa, homeland security, TSA agents and airline / airport employees who carry multiple rfid & token cards to work each day.\n\nSet next to Brady People ID 1840-6661 B-Holder Rigid Plastic Vertical 3-Card Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Top loading three id card badge holder - top",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QdTotgGsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01F31XE76?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01F31XE76",
     "description": "Brady People ID 1840-6661 B-Holder Rigid Plastic Vertical 3-Card Holder is a strong alternative worth comparing directly against the top pick.\n\nSet next to 2 Pack - 3 Card Badge Holder Up to Three ID Badges - Heavy Duty Vertical Rigid, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "See full specifications on the product listing"
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nE4ONDOPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VZNFPZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VZNFPZS",
     "description": "Hard Plastic 3 Card Badge Holder with Retractable Reel is a strong alternative worth comparing directly against the top pick. Great for military, corporate, government, police & contractors. Frosted clear front window so your most important card is front and center - most holders can handle 1 or 2 id's but this case holds three standard id key card I'd badges.\n\n2 Pack - 3 Card Badge Holder Up to Three ID Badges - Heavy Duty Vertical Rigid lands in a similar spot overall, but the deciding factor between the two is clips wherever you need it.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Great for military, corporate, government, police & contractors",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rWKQmicIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X52C1C8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X52C1C8",
     "description": "GOVO T4 Badge Holder No-Clip Version is a strong alternative worth comparing directly against the top pick. The eyelet for connecting to lanyard or carabiner is made from manganese steel making it strong and durable. It holds cards well no matter it is loaded with 1 card or 4 cards.\n\nThe gap between this and 2 Pack - 3 Card Badge Holder Up to Three ID Badges - Heavy Duty Vertical Rigid isn't in the essentials, it shows up in the govo t4 can be used as a wallet thanks to its’ 4 cards capacity.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Of govo t4 badge holder",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h6MzWYkxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DE9EFEU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DE9EFEU",
     "description": "Super Heavy Duty Sidekick Retractable Badge and Key Reel is a strong alternative worth comparing directly against the top pick. But light-weight polycarbonate reel with three id card top load badge holder and key ring, holds 4oz, including badge holder. Mighty retraction force and the 24\" kevlar cord is extremely durable.\n\n2 Pack - 3 Card Badge Holder Up to Three ID Badges - Heavy Duty Vertical Rigid covers similar ground, though sidekick retractable key chain badge reel by our friends at key bak is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "But light-weight polycarbonate reel with three id card top load badge holder and key ring",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jjJWLuGXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B68LKV4H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B68LKV4H",
     "description": "JINEASY ID Leather ID Badge Holder Vertical Lanyard ID Card Holder Black Badge is a strong alternative worth comparing directly against the top pick. Genuine leather, thin, soft, slim and durable, feels better than ordinary PU leather. Black badge holder clear id window at front & 2 card slots at back, vertical style, fits at least 3 id badges.\n\n2 Pack - 3 Card Badge Holder Up to Three ID Badges - Heavy Duty Vertical Rigid is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Genuine leather, thin, soft, slim and durable, feels better than ordinary PU leather",

@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 3,103 Amazon ratings",
     "reviews": "3,103 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21HaugNcqfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F83KL8LV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F83KL8LV",
     "description": "A genuine plug-in outlet extender with 6 outlets, 1800 joules of surge protection, and 4 USB ports including 2 USB-C. \\n\\nThis is a plug-in strip, not an in-wall receptacle-level or whole-panel-level surge protection device, understand which category this guide's picks actually belong to before assuming broader coverage.\n\nOn the other side, Plug-in strip only, not a whole-circuit or panel-level protection device.",
     "specs": [
       "6-outlet splitter, 1800 joules",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "\\n\\nAgain, this is a plug-in strip, if you're specifically looking for a hardwired in-wall or whole-panel solution, that's a distinct product requiring professional installation.\n\nSet against the Addtam Surge Protector Outlet Extender, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Plug-in strip only, not whole-circuit protection.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 67,972 Amazon ratings",
     "reviews": "67,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41w1NL7yU4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR",
     "description": "\\n\\nAppropriate for a basic outlet-count sizing question, how many outlets do you actually need, rather than a technical deep-dive into surge specs.\n\nRelative to the Power Strip, this pick leans toward a different priority, whether that's a lower price, more outlets, or a form factor suited to a different install situation.\n\nOn the other side, Fewer outlets than the higher-capacity picks.",
     "specs": [
       "1080 joules surge protection",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,685 Amazon ratings",
     "reviews": "2,685 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31+9526RvLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXPRK65X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXPRK65X",
     "description": "8 AC outlets with a genuine 2000 joule rating from an established Anker brand, real confidence for outlet extension with meaningful surge protection. \\n\\nEstablished brand reputation gives real confidence in this plug-in extender's build quality and protection specs.\n\nCompared with the HANYCONY Surge Protector Power Strip above, this pick trades some of that pick's proven track record for a different balance of price and joule rating, worth weighing against your own equipment.\n\nOn the other side, Fewer outlets than the 12-outlet alternatives.",
     "specs": [
       "8 AC outlets, 2000 joules",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 535 Amazon ratings",
     "reviews": "535 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3148JhvbR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP",
     "description": "4000 joules, the highest disclosed rating in this guide, real headroom alongside 12 outlets for a demanding equipment combination.\n\nSet against the Anker Power Strip with 2000J Surge Protector, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "12 outlets, 4000 joules",

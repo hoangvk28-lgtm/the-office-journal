@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "This is a scissor-switch, not a mechanical-switch keyboard, included here as the highest-reviewed split ergonomic option for buyers comparing switch feel across the category. Its negative-tilt split frame delivers strong ergonomic benefit even without mechanical switches underneath.\n\nOn price, it comes in below Cloud Nine C989M Ergonomic Mechanical Keyboard for PC, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No hot-swap switch customization.",
     "specs": [
       "Scissor-switch key mechanism, not mechanical",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "675 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51J8PEUgcWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084BP8T18?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084BP8T18",
     "description": "A genuine mechanical ergonomic keyboard using Kailh tactile switches, a standard switch type that keeps replacement options open if a switch fails. Verify the current listing for hot-swap socket support before assuming you can customize switch feel without desoldering.\n\nOn the other side, Highest price among true mechanical picks.",
     "specs": [
       "Kailh tactile mechanical switches",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "28 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41QWgEXf8hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTZLXBCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTZLXBCZ",
     "description": "4G, and wired connection options in one board, useful for buyers who want mechanical switch feel without locking into a single connection type. Its lower price makes mechanical switches more accessible than the premium Cloud Nine pick.\n\nOn the other side, Exact switch specs not fully detailed.",
     "specs": [
       "Mechanical switches",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "2,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51FECyi9omL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DKQWTNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DKQWTNC",
     "description": "A retro typewriter-style mechanical keyboard using blue switches, a clicky, tactile switch type popular for typing feel rather than a curved or split ergonomic layout specifically.\n\nThe real tradeoff against that pick: Not a split or negative-tilt ergonomic layout.\n\nOn the other side, Limited wrist-positioning benefit compared to true ergonomic designs.",
     "specs": [
       "Blue clicky mechanical switches",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "11 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/412SZO4U0rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GW95B1Z8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GW95B1Z8",
     "description": "A split mechanical keyboard with wireless connectivity and RGB lighting, combining true mechanical switches with an actual two-piece ergonomic frame rather than the standard row-stagger layout of the AULA pick in this guide. That combination is less common at this price point than a one-piece mechanical board.\n\nOn the other side, Less established brand track record than Logitech or Cloud Nine.",
     "specs": [
       "Genuine mechanical switches",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "37 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41pQRggFooL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY2XRSJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY2XRSJX",
     "description": "A wireless mechanical keyboard using the Alice layout, a split design with rotated key clusters that keeps a more compact footprint than a fully separated two-piece board. It's a mechanical switch keyboard rather than the scissor-switch K860 also listed in this guide, giving buyers a true mechanical Alice-style option to compare.\n\nOn the other side, Fixed layout, not tenting-adjustable.",
     "specs": [
       "Genuine mechanical switches",

@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZMKpXsEAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G31WC68M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G31WC68M",
     "description": "A genuine ASUS ZenScreen OLED panel with a taller 16:10 aspect ratio, appropriate for buyers wanting a trusted brand's take on portable OLED with more vertical screen real estate.\n\n3\" 4K OLED Portable Monitor for one main reason. Genuine OLED panel with true blacks and per-pixel contrast. 3\" 4K OLED Portable Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, OLED panels carry a price premium over IPS equivalents.",
     "specs": [
       "15.6-inch OLED panel",
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51oy8B7ZVfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH6R7KZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH6R7KZW",
     "description": "3-inch size, appropriate for buyers wanting the sharpest possible pixel density alongside OLED's true blacks.\n\n6 Inch 16:10 USB-C OLED Portable Monitor.\n\n3-inch size for maximum portability. On the other side, 4K OLED panels carry a significant price premium.",
     "specs": [
       "13.3-inch 4K OLED panel",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ajrjG2pqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDJF17G5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDJF17G5",
     "description": "A genuine ViewSonic 16-inch 4K OLED panel from a trusted display brand, appropriate for buyers wanting the largest screen and sharpest resolution combined with OLED's true blacks.\n\n3\" 4K OLED Portable Monitor.\n\nOn the other side, Larger size sacrifices some ultimate portability.",
     "specs": [
       "16-inch 4K OLED panel",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41PqSw88poL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFVYFS3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFVYFS3S",
     "description": "A genuine 4K OLED panel with touchscreen functionality combined, appropriate for buyers wanting both OLED's true blacks and tablet-like touch interaction in one device.\n\nThe real tradeoff against that pick: Be mindful of OLED's burn-in risk with extended static content.\n\nOn the other side, Combined OLED plus touch carries a price premium over single-feature panels.",
     "specs": [
       "14-inch 4K OLED panel",

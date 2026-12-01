@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rmuqxnscL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y3WDHLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y3WDHLD",
     "description": "5-inch SATA bays gets a stable, independent connection up to 80TB total (4x20TB) over a single 10Gbps USB-C port.\n\nDrives ship empty and mount individually, JBOD-style, not hardware RAID. Tool-free trays, a locking key, a Kensington slot, and a 92mm active-cooling fan round out a build meant for 24/7 desk use, backed by a 1-year warranty extendable to 2 years.",
     "specs": [
       "4x 3.5in bays, 10Gbps USB-C",
@@ -158,7 +158,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OiiopY9QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y4F5SCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y4F5SCK",
     "description": "5-inch bays over a 10Gbps USB-C connection, with a rear USB-C port for daisy-chaining a second dock.\n\nA 120mm PWM temperature-controlled fan only ramps up as drives warm, keeping it quieter during light use while protecting drives during heavy transfers. Like the 4-bay model, it's JBOD-only DAS, not RAID and not a NAS, with a 1-year warranty extendable to 2 years.",
     "specs": [
       "5x 3.5in bays, 10Gbps USB-C",
@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21z94zz6wGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTTL9R7Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTTL9R7Z",
     "description": "2 Gen 2's 10Gbps link, and supports drives up to 30TB each for 120TB total.\n\nIt's explicitly 4 individual disks with no RAID function, using TerraMaster's tool-free Push-Lock tray design and hot-swap support. An intelligent temperature-controlled fan plus sound-absorbing panels cut noise up to 50% versus the prior generation, dropping under 21dB(A) in standby.",
     "specs": [
       "4-bay, up to 1,016MB/s combined",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310l7keevAS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K4RC7X9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K4RC7X9",
     "description": "5-inch SATA bays, connected via USB Type-C for use as either standalone external storage or QNAP NAS backup expansion.\n\nQNAP is explicit about a real limitation: the TR-004's storage pool cannot be combined into a connected NAS's own pool, and drives can only migrate between TR-004 units, not to a different NAS model, a genuine gotcha worth knowing before buying it purely as NAS expansion.",
     "specs": [
       "4x 3.5in bays, hardware RAID 0/1/5/JBOD",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VaMoSo3VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3GSSCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3GSSCX",
     "description": "0 at up to 5Gbps under UASP, with hot-swap and tool-free tray installation.\n\nThe company is upfront that its 2-inch cooling fan runs around 40-50 decibels, a real noise consideration for a desk setup, and this is explicitly a DAS unit with no RAID or NAS function, drives mount individually with a stable DC 12V power adapter.",
     "specs": [
       "4-bay, 2.5/3.5in, up to 80TB total",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31AKIUFggEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3GSZBP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3GSZBP",
     "description": "0 at up to 5Gbps, and adds a genuine daisy-chain USB host port that lets you expand storage across up to 3 chained devices for a combined 120TB.\n\nHot-swap and tool-free tray installation carry over from CENMATE's larger enclosures, along with the same 40-50 decibel fan-noise disclosure and 24-hour technical support response commitment.",
     "specs": [
       "2-bay, up to 20TB/drive",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ONkXRfq7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZHSK29B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZHSK29B",
     "description": "TerraMaster explicitly notes the D6-320 does not support RAID arrays, working only with individual disks. 2, Thunderbolt 3, and Thunderbolt 4 hosts.",
     "specs": [
       "6-bay, up to 132TB total",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21z8JFkg6dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8GCZP5K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8GCZP5K",
     "description": "In RAID 1, a damaged drive can be replaced directly and data rebuilds automatically, a real mirrored-backup workflow rather than just individual disk exposure. The tool-free Push-Lock tray and intelligent temperature-controlled fan carry over from TerraMaster's larger D-series enclosures.",
     "specs": [
       "2-bay, hardware RAID 0/1/JBOD/Single",

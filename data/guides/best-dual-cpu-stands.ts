@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zm8EM48CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR996DSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR996DSP",
     "description": "TIFFLOI Computer Tower Stand / PC Tower Stand with Wheels is our overall pick in this lineup. This PC tower stand can be used for mouse operation and as a comfortable armrest.\n\n‌ The computer tower cart adopts an efficient two-tier design, which is the main thing that distinguishes this pick from ZIIWIND Adjustable 2-Tier PC Stand.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Adjustable height PC tower stand",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316Al5a3R3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYBMV999?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYBMV999",
     "description": "ZIIWIND Adjustable 2-Tier PC Stand is a strong alternative worth comparing directly against the top pick. Adjustable PC tower stand for most computer cases: ziiwind adjustable PC stand fits most cpu towers and computer cases, keeping your desktop computer tower stable, elevated, and organized under desk or beside desk. Heavy duty cpu stand, 44 lb load capacity: this heavy duty computer case stand supports up to 44 lb and helps reduce floor contact, protecting your computer tower from dust, moisture, and accidental bumps.\n\nAgainst TIFFLOI Computer Tower Stand / PC Tower Stand with Wheels, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Adjustable PC tower stand for most computer cases",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ew2iuQ77L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078KNH4H7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078KNH4H7",
     "description": "VIVO Freestanding Dual Monitor Stand with Sleek Glass Base and Adjustable Arms is a strong alternative worth comparing directly against the top pick. Compatibility - fits 13\" to 32\" computer monitors weighing up to 10 kg each with 75x75mm or 100x100mm backside mounting holes. Strong & balanced tempered glass base - provides extra support and increases stability for dual screen setups.\n\nAgainst TIFFLOI Computer Tower Stand / PC Tower Stand with Wheels, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Compatibility - fits 13\" to 32\" computer monitors weighing up to 10 kg",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CKxoxTcgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SCYSFP9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SCYSFP9",
     "description": "EUREKA ERGONOMIC PC Stand Height Adjustable Black is a strong alternative worth comparing directly against the top pick. The computer tower cart features an efficient 2-tier design, wider and more stable. The computer stand has four 360-degree rotating mute wheels enable smooth movement on the carpet.\n\nHeld up against TIFFLOI Computer Tower Stand / PC Tower Stand with Wheels, both cover the basics equally well, what actually separates them is epa tsca title vi & carb phase ii certified desktop panel with premium anti-scratch finish.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "U.s",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411kbSMwTJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SLRF65R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SLRF65R",
     "description": "MOUNT PRO Dual Monitor Stand is a strong alternative worth comparing directly against the top pick. 1\" to easy find optimal view angle - increase productivity and comfort. Universal compatibility -the dual monitor stand widely fits most 13\" to 27\" lcd computer monitors with vesa 75x75 mm or 100x100 mm mounting holes on the back.\n\nSide by side with TIFFLOI Computer Tower Stand / PC Tower Stand with Wheels, the real difference worth noting is clutter-free desktop - raise your monitor to a demand height, freeing up your workstation.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Ergonomically designed monitor stand - it offers -90°to +70° tilt",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415ztv69sUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9YH8SDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9YH8SDG",
     "description": "HOOBRO PC Stand, 2-Tier PC Tower Stand Fits Most Computer Towers, CPU Holder is a low-cost pick that doesn't skip the essentials. This computer tower stand features a 2-tier design with 3-height adjustment options to meet your diverse storage needs, optimize office space, and create an efficient and tidy working environment for you. The PC tower stand has four 360° swivel casters for easy movement, with 2 featuring brakes for secure fixation.\n\nSide by side with TIFFLOI Computer Tower Stand / PC Tower Stand with Wheels, the real difference worth noting is the cpu stand cart is simple in structure.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Double-layer adjustable computer stand",

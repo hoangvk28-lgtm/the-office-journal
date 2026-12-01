@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is the dock to choose if you want certified performance: it is Thunderbolt 4 certified, supports dual 4K or a single 6K display, and charges at up to 100W.\n\nIt has six USB ports, an SD card slot and Ethernet, needs no drivers on Mac or Windows, and Plugable lists it for M4 and M5 MacBook Air and Pro.\n\nIt was the most expensive dock here at the time of writing, and its full bandwidth needs a Thunderbolt or USB4 port on the laptop. Like every 100W dock, it won't match the charging speed of a larger laptop's higher-wattage charger.",
     "specs": [
       "Certification: Thunderbolt 4",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime is the dock for a desk full of devices: 14 ports and 160W of total output, so a laptop and several USB devices can charge together.\n\nIt supports dual 4K displays, 10Gbps data, Ethernet and audio, and Anker lists compatibility with Dell, HP, Lenovo and other laptops.\n\nThe 160W is a total budget: standard USB-C charging to a single laptop is capped at 100W unless both sides support the newer extended power range. It is large, and costs more than most docks here.",
     "specs": [
       "Total output: 160W",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Gpx+DZnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFS34WRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFS34WRY",
     "description": "The WAVLINK uses DisplayLink to drive two external displays at up to 5K or 4K at 60Hz, which WAVLINK lists as working across M1 to M4 Macs and Windows. That matters because many base M-series Macs natively support only one external display.\n\nIt has a 130W PD rating, two HDMI and two DisplayPort outputs, Gigabit Ethernet, five USB ports and audio.\n\nDisplayLink requires driver software, adds some processor load and is less suited to color-critical work or gaming. Charging to one laptop is still subject to USB PD limits.",
     "specs": [
       "Charging: 130W PD rating",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31VkRux4RUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW",
     "description": "The Plugable triple-display dock drives three monitors while keeping 100W charging, with support for Windows, macOS and ChromeOS.\n\nRead the display split carefully: one HDMI runs 4K at 30Hz and two run 1080p at 60Hz. It has six 5Gbps USB ports.\n\nA 4K display at 30Hz feels less smooth when moving windows or scrolling, so this suits three modest monitors better than a 4K setup. The listing doesn't mention Ethernet.",
     "specs": [
       "Charging: 100W",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41HZ73O5J4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD",
     "description": "The UGREEN 10-in-1 covers the everyday essentials for about $40 at the time of writing: 100W charging, dual HDMI at 4K 60Hz or a single 8K 30Hz display, Gigabit Ethernet and an SD/TF card reader.\n\nIts USB-C and USB-A data ports run at 5Gbps.\n\nIt is not Thunderbolt certified, and dual-display output depends on your laptop supporting it over USB-C.",
     "specs": [
       "Charging: 100W",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/310OoVrsP4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM",
     "description": "The Anker Nano is two products in one: a desk dock supporting three displays via two HDMI and one DisplayPort, and a detachable 6-in-1 hub you can take with you.\n\nIt has a 10Gbps USB-C port, three USB-A ports, SD/TF reader, Ethernet and audio, with 100W charging.\n\nTriple-display support depends on your laptop and operating system, and the detachable hub is one more part to keep track of.",
     "specs": [
       "Charging: 100W",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41bDLWVyxLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6ZNG8MG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6ZNG8MG",
     "description": "The Acer 11-in-1 offers three-monitor support for about $50 at the time of writing, with an 8K DisplayPort output and 4K 60Hz HDMI, plus 100W charging.\n\nIt adds 10Gbps data, Gigabit Ethernet and an SD/TF card reader.\n\nAs with the other USB-C docks, multi-display support depends on your laptop, and it is not Thunderbolt certified.",
     "specs": [
       "Charging: 100W",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41e9eAIvbjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ",
     "description": "The UGREEN Revodok Pro is the least expensive option here, about $27 at the time of writing: a compact aluminum 7-in-1 hub with 100W passthrough charging and dual HDMI at 4K 60Hz.\n\nIts USB-A and USB-C data ports run at 10Gbps, and its size suits a small desk or travel bag.\n\nIt has the fewest ports here, with no SD reader or Ethernet.",
     "specs": [
       "Charging: 100W",

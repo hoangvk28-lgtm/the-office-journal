@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XTyTneoXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JQ753YQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JQ753YQ",
     "description": "UL Classified for a full hour at 1700°F, this safe is also ETL verified to survive a 15-foot fall during a fire and remain closed, a specific structural-integrity test beyond just heat resistance. It's separately ETL verified for 24 hours in up to 8 inches of water.\n\n05 cu ft interior organized.",
     "specs": [
       "2.05 cu ft, UL 1hr at 1700°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BauXQBkfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUH94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUH94",
     "description": "UL Classified for a full hour at 1700°F, this SentrySafe lets you set your own combination directly on the keypad rather than a factory-preset code, at a substantial 85 lb weight backed by 4 live-locking bolts and a pry-resistant hinge bar.\n\n23 cu ft interior into distinct zones, useful for separating documents from smaller items rather than one open cavity.",
     "specs": [
       "1.23 cu ft, 85 lbs, UL 1hr at 1700°F",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vwOEUg7fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005P12F2K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005P12F2K",
     "description": "23 cu ft safe uses a dial combination rather than digital keypad, avoiding battery dependency entirely.\n\nFour live-locking bolts, steel construction, a pry-resistant hinge bar, and bolt-down hardware secure the interior, and SentrySafe backs it with a genuine fire/water damage replacement warranty, a meaningful protection beyond the rating itself.",
     "specs": [
       "1.23 cu ft, 86 lbs, UL 1hr at 1700°F",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WUsrhDxML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM",
     "description": "A flush-mounted lid design distinguishes this from SentrySafe's other small chests, sealing tighter against both fire and water intrusion. It's classified to protect documents, valuables, and digital media like CDs, DVDs, hard drives, and memory sticks together.\n\nThe privacy key lock and carrying handle keep this in the same portable-chest category as SentrySafe's other small units, and the dark gray finish is a genuine color alternative to the brand's more common black.",
     "specs": [
       "0.28 cu ft, flush-mounted lid design",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "This is UL classified for 1/2 hour at 1550°F, not just a marketing claim, with a separate ETL water-verification for digital media like CDs and USB drives. A lifetime after-fire replacement guarantee backs the fire rating directly.\n\n197 cu ft usable interior it suits documents and small valuables, not bulk storage.",
     "specs": [
       "UL 1/2hr at 1550°F, ETL digital media verified",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZHOze0arL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQ8LPBV7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQ8LPBV7",
     "description": "UL Classified for a full hour at 1700°F and ETL verified for water resistance up to 5 inches for 24 hours even while bolted down, this SentrySafe model uses a dial combination lock with an override key for backup access.\n\n81 cu ft interior it's a full-featured mid-size home or office safe.",
     "specs": [
       "0.81 cu ft, 55 lbs, UL 1hr at 1700°F",

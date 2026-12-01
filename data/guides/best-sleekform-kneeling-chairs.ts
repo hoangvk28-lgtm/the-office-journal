@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ta9Lj462L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0773PMT29?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0773PMT29",
     "description": "Sleekform Austin Kneeling Chair is the strongest all-around choice here. Promotes natural posture & reduces discomfort - this ergonomic chair kneeling design positions your body at an open hip angle, promoting spinal alignment and relieving pressure on your lower back. Built for long-term comfort & support - equipped with a 4\" thick cushioned seat and supportive memory foam knee pads, this knee chair provides superior comfort.\n\nSide by side with Sleekform Alpha Adjustable Kneeling Chair, the real difference worth noting is strong, adjustable, and accommodating - with a weight capacity of up to 265 lbs (120 kg), the austin ergo kneeling chair comfortably supports users from 5'2\" to 6'6\".\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Promotes natural posture & reduces discomfort - this ergonomic",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dnbIb7G2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZS8X5S6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZS8X5S6",
     "description": "Sleekform Alpha Adjustable Kneeling Chair is the most affordable pick here that still clears the capability floor for this category. The adjustable seat and knee rest on this ergonomic kneeling desk chair let you find the ideal position for your body, promoting an open hip angle and upright posture. Sink into the plush, thick cushions crafted from 100% recycled foam.\n\nWeighing this against Sleekform Austin Kneeling Chair, whether you're tackling tasks at your desk, meditating, gaming, or pursuing creative hobbies, this ergonomic kneeling office chair adapts to your lifestyle ends up being the detail that matters most for most buyers.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Personalized comfort & posture",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BVTMPTQiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ6LRM6D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ6LRM6D",
     "description": "Sleekform East Austin Kneeling Chair with Back Rest is a strong alternative worth comparing directly against the top pick. Introducing the sleekform kneeling chair with back support, the pinnacle of ergonomic excellence. Benefit from the revolutionary design, supporting your body weight on your knees taking stress off of your beck, with this kneeling chair ergonomic for office.\n\nSleekform Austin Kneeling Chair lands in a similar spot overall, but the deciding factor between the two is the sleekform posture chair for desk goes beyond one-size-fits-all solutions.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Ergonomic comfort",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31B4MToyn2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGLTS4VS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGLTS4VS",
     "description": "Sleekform East Austin Kneeling Chair with Back Support is a strong alternative worth comparing directly against the top pick. Experience the ultimate in ergonomic design with the sleekform east austin kneeling desk chair. The ergonomic chair kneeling position encourages an open hip posture by evenly distributing your body weight.\n\nWeighing this against Sleekform Austin Kneeling Chair, this adjustable kneeling stool adapts effortlessly to your unique needs ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Experience the ultimate in ergonomic design with the sleekform",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bieg0p+kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ6T7ML5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ6T7ML5",
     "description": "Sleekform Austin Kneeling Chair is a strong alternative worth comparing directly against the top pick. The austin positions you with an open hip angle that effortlessly encourages an active upright posture. The austin features a 4” thick seat and comfy memory foam knee cushions, 3 wood cross bars instead of one; and reinforced 20 ply instead of 14 ply birchwood for strength and durability.\n\nThe other picks in this comparison lands in a similar spot overall, but the deciding factor between the two is it has a weight capacity of 120 kgs (almost 265 pounds).\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Reduce pain",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qru-50uVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGLSBJT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGLSBJT5",
     "description": "Sleekform East Austin Kneeling Chair with Back Support is the top-tier pick in this comparison. Experience the ultimate in ergonomic design with the sleekform east austin kneeling desk chair. The ergonomic chair kneeling position encourages an open hip posture by evenly distributing your body weight.\n\nSleekform Austin Kneeling Chair lands in a similar spot overall, but the deciding factor between the two is this adjustable kneeling stool adapts effortlessly to your unique needs.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Experience the ultimate in ergonomic design with the sleekform",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31g6vO67k-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2X1VVC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2X1VVC8",
     "description": "Sleekform Austin Kneeling Chair is a strong alternative worth comparing directly against the top pick. This sleekform ergo chair promotes improved posture by encouraging an open hip angle and upright spine alignment. Unlike traditional seating, our rocking office chair lets you gently rock, promoting movement that reduces stiffness and encourages circulation.\n\nVersatile use for home, office & meditation: this knee chair adapts to various needs, use it as an office chair, a kneeling desk chair, or even as a meditation seat, which is the main thing that distinguishes this pick from the other picks in this comparison.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Ergonomic support for better posture",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31oTwCI4L5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ1R94TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ1R94TB",
     "description": "Sleekform Austin Kneeling Chair (Black) is a strong alternative worth comparing directly against the top pick. Improve posture & relieve back pain - the austin ergonomic kneeling office chair promotes active sitting with an open hip angle that naturally aligns your spine, shoulders, and neck. Premium materials & support - crafted with heavy-duty 20-ply birchwood and reinforced with three crossbars (instead of one), this kneeling office chair is designed for durability.\n\nHeld up against Sleekform Austin Kneeling Chair, both cover the basics equally well, what actually separates them is strong weight capacity & height flexibility - with a weight capacity of up to 265 lbs (120 kg), this knee chair ergonomic for office use is ideal for users between 5'2\" and 6'6\".\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Improve posture & relieve back pain - the austin",

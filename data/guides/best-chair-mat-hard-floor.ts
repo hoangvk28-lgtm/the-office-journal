@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "1,484",
     "imageUrl": "https://m.media-amazon.com/images/I/511cDPpcZXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM4VCWWJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM4VCWWJ",
     "description": "The Sycoodeal is the one mat here designed to reduce rolling noise, which may matter over a downstairs room or in a shared apartment. It is made of TPR, a softer material than PVC, 0.16 inches thick.\n\nIts non-slip backing grips hard floors without adhesive, and it can be trimmed with scissors to fit an odd space. It was the lowest-priced mat here at the time of writing.\n\nThe black finish won't suit anyone wanting an invisible mat, and a soft mat gives casters more resistance than a rigid one.",
     "specs": [
       "Size: 48 x 36\"",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "2,920",
     "imageUrl": "https://m.media-amazon.com/images/I/414FROmaZML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FCDNGYB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FCDNGYB",
     "description": "The Yecaye is a simple, low-cost clear mat: 36 x 48 inches of 1.7mm PVC with rounded corners and a smooth surface.\n\nYecaye says it won't curl, bend or crack over time; that is a manufacturer claim rather than something we can confirm. It is for hard floors only.\n\nLike other clear PVC, it may discolor over time, and it is thinner than the Kuyal.",
     "specs": [
       "Size: 36 x 48\"",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "3,457",
     "imageUrl": "https://m.media-amazon.com/images/I/517k2eNhAvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SBVXQ7B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SBVXQ7B",
     "description": "The Azadx is reversible: one side is smooth for easy rolling, the other textured and matte for more traction if your chair drifts on a slick floor.\n\nIt is 0.06-inch PVC, 30 x 48 inches, and listed for wood, tile, laminate and vinyl.\n\nIt is the thinnest and narrowest mat here, so it suits a smaller desk space rather than a full swivel area.",
     "specs": [
       "Size: 30 x 48\"",
@@ -130,7 +130,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "10,646",
     "imageUrl": "https://m.media-amazon.com/images/I/51-SqFH4ZoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0893BD69B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0893BD69B",
     "description": "The Kuyal is the safest choice if you're unsure how your floor will hold a mat: its anti-slide coating is listed for wood, tile, laminate, vinyl, stone and concrete.\n\nIt is 2mm PVC, the thickest flexible PVC here, 36 x 48 inches, with a dull polish top that should show fine scratches less than a glossy one. Kuyal lists it as odorless and BPA-free, with no lead or cadmium.\n\nA coated backing is less grippy than a rubber base, so very smooth, polished floors may see some shifting.",
     "specs": [
       "Size: 36 x 48\"",
@@ -162,7 +162,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,313",
     "imageUrl": "https://m.media-amazon.com/images/I/41XIeKF3CtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ87K7RL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ87K7RL",
     "description": "The Blvornl is the mat to choose if you'd rather it look like a rug than a plastic sheet: its top has a woven rattan-like pattern.\n\nIt is 0.08-inch PVC, 36 x 48 inches, on a rubber non-slip base that needs no adhesive. Blvornl lists it as flame-retardant, waterproof, oil-resistant and heat-resistant.\n\nThe pattern is visible by design, so it won't disappear into the floor the way a clear mat does.",
     "specs": [
       "Size: 36 x 48\"",
@@ -194,7 +194,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "849",
     "imageUrl": "https://m.media-amazon.com/images/I/41PScNXF1QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCBDMRSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCBDMRSS",
     "description": "The BARoyal pairs a PVC top with a rubber backing, which should grip smooth hard floors more consistently than a coated PVC mat.\n\nIt is 36 x 48 inches, with curl-free flat edges and a water-resistant build; BARoyal says it was tested through over 10,000 durability cycles. It comes in espresso, the only brown finish here.\n\nIt costs more than the clear PVC mats, and the color will suit some floors better than others.",
     "specs": [
       "Size: 36 x 48\"",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "19,765",
     "imageUrl": "https://m.media-amazon.com/images/I/51umupvRX3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP",
     "description": "The MuArts offers rigidity without glass: its 5mm sheet lies flat and doesn't flex under a chair, and it is rated for 1,400 lb, the highest here.\n\nIt measures 54 x 32 inches, wide but shallow, works on hard floors or carpet and has a 12-month warranty.\n\nIt costs about the same as the GLSLAND glass mat at the time of writing, is heavier to move than flexible mats, and as a plastic it is likely to scratch more readily than glass.",
     "specs": [
       "Size: 54 x 32\"",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,486",
     "imageUrl": "https://m.media-amazon.com/images/I/51Dfg8DnF5S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PD3ZHJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PD3ZHJT",
     "description": "The GLSLAND is the only glass mat here, and glass avoids the discoloration and fine scratching that clear plastic mats can develop.\n\nIt is 5mm tempered glass, 36 x 46 inches, rated for 1,200 lb, with four anti-slip pads, and is listed as BPA-free and phthalate-free and for use on hard floors or carpet.\n\nIt was the most expensive mat here at the time of writing, is heavy to move, and needs careful handling during setup.",
     "specs": [
       "Size: 36 x 46\"",

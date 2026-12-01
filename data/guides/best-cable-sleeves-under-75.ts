@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sJo4hWrXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1MQ9NZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1MQ9NZ3",
     "description": "Xadnitu 1/2 Inch Flexible Reduced Wall Electrical Conduit is the top pick in this comparison. Made of iron galvanizing with rust prevention, corrosion prevention, wear resistance and high strength. The surface coating gives metal electrical conduit a safe touch and insulation resistance.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Made of iron galvanizing with rust prevention",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Q5FwZYJxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002R4XMPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002R4XMPM",
     "description": "Design Engineering Fire Wrap 3000 1\" x 24\" Heat Protection Sleeve for Wires is the top-tier pick in this comparison. Use for bundling and protecting hoses, electrical wiring, etc. Easy to install with hook & loop closure; pliable enough to shape and fit the tightest bends.\n\nWithstands 500 degrees f direct heat, which is the main thing that distinguishes this pick from Xadnitu 1/2 Inch Flexible Reduced Wall Electrical Conduit.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Use for bundling and protecting hoses, electrical wiring, etc",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zHIF8D1NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZXQ995Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZXQ995Z",
     "description": "Uxcell Insulation Cable Protector is the most affordable pick here that still clears the capability floor for this category. 3mm; working temp range:, 30°c~+600°c; working voltage: 500v~800v; flame resistance: vw-1. This heat sleeve fiberglass are for high temperature applications, also, it keeps wire neat and organized.\n\nWeighing this against Xadnitu 1/2 Inch Flexible Reduced Wall Electrical Conduit, this product is made of alkali-free fiberglass ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "3.0 Meter / 9.8 feet; inner diameter: 5mm; thickness: 0.3mm",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Si1oLIjlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8Q6X6PL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8Q6X6PL",
     "description": "25ft PET Expandable Braided Cable Sleeve 1/4inch(6mm) Pet Braided Cable Sleeve is a strong alternative worth comparing directly against the top pick. The pet braided sleeve mesh is made of pet material, which is easy to bend and can be loosened or tightened, with good elasticity and wear resist. The pet braided sleeve has good stretchability, elasticity, and is easy to bend.\n\nYou will receive a 25ft long size 1/4 inch \"(6mm) pet expandable braided cable sleeve, a detail worth checking closely before choosing between this and Xadnitu 1/2 Inch Flexible Reduced Wall Electrical Conduit.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Pet material",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21X5JPTj-HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8Q7CGD1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8Q7CGD1",
     "description": "25ft PET Expandable Braided Cable Sleeve 1/2inch(12mm) Pet Braided Cable Sleeve is a strong alternative worth comparing directly against the top pick. The pet braided sleeve mesh is made of pet material, which is easy to bend and can be loosened or tightened, with good elasticity and wear resist. The pet braided sleeve has good stretchability, elasticity, and is easy to bend.\n\nThe gap between this and Xadnitu 1/2 Inch Flexible Reduced Wall Electrical Conduit isn't in the essentials, it shows up in you will receive a 25ft long size 1/2 inch \"(12mm) pet expandable braided cable sleeve.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Pet material",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pq7Kf2daL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00QSH2IZY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00QSH2IZY",
     "description": "Electriduct 1/4\" Hook Self Closing Wrap Around Sleeve is a strong alternative worth comparing directly against the top pick. Made from lightweight, high-strength polyester with a loose, flame-retardant weave, this sleeving delivers excellent abrasion resistance and durable protection. Engineered with a 25% overlap in a self-wrapping tube, this sleeving securely encloses cables and wires, no need for cable ties, hook-and-loop straps, or heat-shrink tubing.\n\nSet next to Xadnitu 1/2 Inch Flexible Reduced Wall Electrical Conduit, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Gray",

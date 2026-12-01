@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mZs4mzS3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X",
     "description": "5 inch turbo fan rated for a 44 degree Celsius drop in 90 seconds under combined CPU and GPU load gives this pad real documented cooling power, relevant to LOQ's genuine sustained gaming heat despite its lower price tier. A reinforced chassis fits laptops from 15 to 19 inches, matching most LOQ models' compact gaming footprint.\n\nStrong documented temperature drop under load. On price, it comes in below llano V12 Gaming Laptop Cooling Pad Laptop Cooler Fan Stand, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify your LOQ model's weight against the stand's rating.",
     "specs": [
       "5.5\" turbo fan, LED display",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "5 inch turbo booster fan and sealed foam design produce a stated 44 degree Celsius reduction in 90 seconds, a meaningful figure for LOQ's real sustained heat output during longer gaming sessions. 6 to 19 inches, matching LOQ's typical size range.\n\nOn the other side, Not named specifically for LOQ in the listing.",
     "specs": [
       "5.5\" turbo booster fan",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "This pad automatically adjusts fan speed based on system temperature rather than a manual switch, using an airtight, foam-sealed pressure chamber alongside a 140mm brushless fan spinning up to 3000 RPM. Three magnetic frames adapt to different laptop sizes, covering LOQ's typical 15-16 inch range.\n\nOn the other side, Overkill for most LOQ gaming workloads.",
     "specs": [
       "Automatic smart fan speed control",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MNLZRfO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1",
     "description": "Six transparent fans with vents on the top and bottom of the case give this pad real multi-fan airflow at a price that matches LOQ's own budget-conscious positioning far better than the turbo-fan picks above. An LCD readout shows current fan speed at a glance.\n\nThe real tradeoff against that pick: Less raw airflow than the turbo-fan picks for the heaviest sessions.\n\nOn the other side, Six fans at full speed adds noticeable noise.",
     "specs": [
       "6 fans, top and bottom vents",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS",
     "description": "This pad combines an industrial-grade turbofan spinning up to 5000 RPM with sealed foam for 360 degree airflow, and the bottom air intake design is aimed at rear-exhaust gaming laptops, a layout LOQ shares with most compact gaming chassis. Infinitely variable speed from 0 to 5000 RPM lets you scale cooling to the session.\n\nOn the other side, Not named specifically for LOQ.",
     "specs": [
       "Turbofan up to 5000 RPM",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Three 110mm fans spinning at 1200 RPM give this pad a quiet, straightforward cooling profile that fits LOQ owners who mostly do everyday productivity work alongside occasional gaming rather than sustained gaming marathons. It draws power directly from the laptop's USB port, so no separate adapter is needed.\n\nOn the other side, Best suited to lighter or occasional gaming use.",
     "specs": [
       "3 fans, 110mm, 1200 RPM",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/517QNNwJNqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6LG31LV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6LG31LV",
     "description": "5 inch turbo fan reaching 2800 RPM with software-based AI temperature control that automatically adjusts between low, medium, and high cooling modes based on workload. 6 to 19 inch gaming laptops, matching most LOQ sizes.\n\nThe real tradeoff against that pick: Price is high relative to LOQ's own budget tier.\n\nOn the other side, 22°C reduction figure is lower than the non-AI llano picks' 44°C claim.",
     "specs": [
       "5.5\" turbo fan, up to 2800 RPM",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "This slim, portable pad runs three quiet fans and a metal mesh surface, priced in line with LOQ's own budget-conscious positioning. Two adjustable height settings let it double as an ergonomic stand for general use beyond gaming.\n\n7-star average on the broader listing history, worth reading reviews before buying.",
     "specs": [
       "Slim portable design",

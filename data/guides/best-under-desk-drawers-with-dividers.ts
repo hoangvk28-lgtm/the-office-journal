@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kU0WJxdsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCDJQ7MM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCDJQ7MM",
     "description": "Marbrasse Expandable Desk Drawer Organizer is our overall pick in this lineup. Marbrasse newly launched the expandable drawer organizer! Our drawer organizer features 4+1 removable dividers.\n\nSRJZMLY Under Desk Drawer Organizer No Drill Metal Under Desk Storage Drawer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Expandable drawer organizer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DlHl6bvbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPT4213X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPT4213X",
     "description": "SRJZMLY Under Desk Drawer Organizer No Drill Metal Under Desk Storage Drawer is a strong alternative worth comparing directly against the top pick. Stop worrying about drills ruining your desk or sticky residues that won't come off.\n\nHeld up against Marbrasse Expandable Desk Drawer Organizer, both cover the basics equally well, what actually separates them is simply tighten the padded clamps onto the edge of your desk for a rock-solid fit.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Stop worrying about drills ruining your desk or sticky residues that won't come off",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VirGn6CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TVVCGRX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TVVCGRX",
     "description": "Under Desk Drawer Storage Organizer is a strong alternative worth comparing directly against the top pick. The large drawer contains frequently used areas and infrequently used areas. Screw installation or double sided adhesive installation.\n\nAgainst Marbrasse Expandable Desk Drawer Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Storage and organizer",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bOrkyWZDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRMF31RD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRMF31RD",
     "description": "Rolling File Cart with 3 Storage Drawers is a strong alternative worth comparing directly against the top pick. Our filing cabinets keep files, documents, books and other office supplies organized. Our rolling carts with wheel is made of strong and durable metal frames, comes with 3 drawers.\n\nSet next to Marbrasse Expandable Desk Drawer Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Letter size or a4 storage",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YpYvY4LwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ",
     "description": "Homeify Under Desk Drawer Organizer Clamp-On is a strong alternative worth comparing directly against the top pick. Installs in minutes with no drilling required. Clear the clutter from your home and office desk with the modern hidden under desk drawer organizer.\n\nMarbrasse Expandable Desk Drawer Organizer covers similar ground, though the 2 pull out drawers were designed to fit all your office supplies in one tidy spot is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Installs in minutes with no drilling required",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LkgvtyVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5XG87S2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5XG87S2",
     "description": "GOME Large Size Under Desk Slide out Pencil Drawer with Adjustable Space is the priciest pick in this lineup. 1'' height does not affect legroom. High-quality ball sliding track make the drawer pull smoothly.\n\nAgainst Marbrasse Expandable Desk Drawer Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Ergonomic storage solutions",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61xYgyEyIVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSFGWQ5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSFGWQ5S",
     "description": "Marbrasse 2 Pack Desk Drawer Organizer is a low-cost pick that doesn't skip the essentials. Marbrasse discovered the customer's demand for drawers and quickly launched the 2-pack mesh drawer organizer! Made of sturdy black wire mesh structure with powder powder-coated surface, smooth and corrosion-resistant.\n\nSet next to Marbrasse Expandable Desk Drawer Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "2 Pack drawer organizer",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YBf9X1xfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSPKC884?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSPKC884",
     "description": "SWTYMIKI Rolling Utility Cart with Drawers is a strong alternative worth comparing directly against the top pick. Maximize every inch of your space with our uniquely designed deep-drawer cart. The top tier features a removable wooden panel with diy partitioning potential.\n\nHeld up against Marbrasse Expandable Desk Drawer Organizer, both cover the basics equally well, what actually separates them is one cart, unlimited possibilities.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "well suited to under desk & corner storage",

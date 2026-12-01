@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410-0crPJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZPV2VB8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZPV2VB8",
     "description": "Delamu 30ft - 1/2 inch Cable Sleeve Cord Protector from Pets No Chew is the top pick in this comparison. Delamu cable sleeve acts as cord protectors from pets no chew, cable protector & wire protector to tightly wrap exposed messy wires. 30Ft large capacity wire loom sleeve: the stretchable cable management sleeve is 30ft long with 1/2” inner diameter.\n\nSet next to 50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Keep cords & pets protected",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM",
     "description": "50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech is a strong alternative worth comparing directly against the top pick. Our cable sleeving protects and prolongs the life of wires.\n\nDelamu 30ft - 1/2 inch Cable Sleeve Cord Protector from Pets No Chew is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Black",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables. Our cable organizer keeps the cords organized with no more messy cables in your home and office.\n\nSet next to Delamu 30ft - 1/2 inch Cable Sleeve Cord Protector from Pets No Chew, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DcAlx3fKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091B3QGS1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091B3QGS1",
     "description": "Uxcell Black PVC Tube Wire Harness Tubing is a strong alternative worth comparing directly against the top pick. 11/32\" Inner dia, 3/8\" outer dia black PVC tubing for wire sheathing. 10Ft length wire harness tubing for electrical wire protection.\n\n221 Degrees fahrenheit (105 degrees celsius), which is the main thing that distinguishes this pick from Delamu 30ft - 1/2 inch Cable Sleeve Cord Protector from Pets No Chew.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "11/32\" Inner dia",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-jdGel8eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD9ZZF6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD9ZZF6N",
     "description": "MECCANIXITY 10m PVC Cable Sleeve Tubing is the best-value option in this roundup, priced lowest without a real capability gap. PVC tubing cable sleeve is used to protect cables, cords, wires harnesses, especially in homes, offices, audio and video equipment, cars, marine, and industrial equipment. 43 inch od wire sleeve plastic tubing, 10m/33ft length cable organizer sleeve tubing.\n\nAgainst Delamu 30ft - 1/2 inch Cable Sleeve Cord Protector from Pets No Chew, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "PVC tubing cable sleeve is used to protect cables",

@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 11,367 Amazon ratings",
     "reviews": "11,367 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415AbiHqgpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNDM2RNG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNDM2RNG",
     "description": "Explicitly features a washable pre-filter alongside the main filtration stage, reducing how quickly the main filter loads with large debris like pet hair.\n\nThe washable component captures larger particles only, the main HEPA filter itself still requires periodic replacement, this reduces some cost, it doesn't eliminate ongoing filter expense entirely.\n\nBalancing that out, main HEPA filter still requires periodic replacement.",
     "specs": [
       "Washable pre-filter, main HEPA filter",
@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "A filter indicator helps track replacement timing for the non-washable main filter stage, even if the pre-filter component here is washable.\n\nVerify which specific stage is washable on this listing (typically just a pre-filter) versus which still requires disposable replacement, don't assume the whole filtration system is washable.",
     "specs": [
       "Filter indicator, HEPA filter",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pCHKKqN2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01728NLRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01728NLRG",
     "description": "The same proven design with a filter indicator in a white finish, appropriate for a lighter aesthetic while keeping the same maintenance tracking capability.\n\nSame washable-component verification applies, understand which specific stage is washable before assuming full-system washability.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Filter indicator, HEPA filter",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 10,110 Amazon ratings",
     "reviews": "10,110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31CcBFzC6wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4",
     "description": "At this budget tier, don't assume 'washable filter' claims eliminate all ongoing filter cost, the main filtration stage typically still requires periodic disposable replacement.",
     "specs": [
       "HEPA filtration (verify washable component)",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Smart app control with large rated coverage, useful for monitoring the non-washable main filter's replacement timing separately from any washable pre-filter component.\n\nVerify manufacturer-specific cleaning-method restrictions for any washable component, some void warranty coverage if cleaned with anything beyond plain water.\n\nThat said, verify washable component and cleaning-method restrictions.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",

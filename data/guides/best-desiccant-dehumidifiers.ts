@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mRluULHoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXXDJJJ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXXDJJJ3",
     "description": "Ft Rotary Desiccant Dehumidifier is the top pick in this comparison. Choose aeocky, getting double market validation. X1-pro’s molecular sieve core absorbs water vapor and gases at room temperature, releasing them when heated.\n\n, which is the main thing that distinguishes this pick from Ivation 13-Pint Small-Area Desiccant Dehumidifier Compact and Quiet.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Choose aeocky, getting double market validation",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E7h2R3DSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B8SCPZ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B8SCPZ4",
     "description": "Ivation 13-Pint Small-Area Desiccant Dehumidifier Compact and Quiet is a strong alternative worth comparing directly against the top pick. Removes up to 13 pints of moisture per day at 60% relative humidity and 68f - covers rooms up to 270 sq ft including bathrooms, attics, crawlspaces and closets. Runs on 470w high or 280w low power at 120v-60hz - gently warms ambient air while extracting moisture, ideal for colder seasons when compressor units struggle.\n\nFt Rotary Desiccant Dehumidifier isn't in the essentials, it shows up in adjust power, fan speed, humidity target, timer and vent swing from one sleek digital display - toggle instantly between fahrenheit and celsius readings.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Removes up to 13 pints of moisture per day at 60% relative",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41diTLc5Z2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62JT6S6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62JT6S6",
     "description": "3L) Small Dehumidifier for Home Auto-Off Quiet Portable is a strong alternative worth comparing directly against the top pick. 8oz (349ml) of water in 24 hours. 3 dehumidification modes: this dehumidifier has 3 working modesmeet to meet all your needs (sleep mode, normal mode, and performance mode).\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "High efficient dehumidifiers for home",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Mbr9Br-uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000H0XFCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000H0XFCS",
     "description": "Eva-Dry Wireless Mini Dehumidifier is the most affordable pick here that still clears the capability floor for this category. This mini dehumidifier is spill and mess free. Super dry dehumidifier unit lasts 20-30 days before recharging the silica gel beads.\n\nFt Rotary Desiccant Dehumidifier, both cover the basics equally well, what actually separates them is this portable small design lets you hang or conveniently place the dehumidifier anywhere to fight pesky humidity!.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Easy to use",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GQW9OB6EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7B6QQT8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7B6QQT8",
     "description": "Dehumidifiers for Home is a strong alternative worth comparing directly against the top pick. Tired of damp air, musty odors, clothes that never seem to dry, or constantly replacing moisture absorbers? Why choose rotary technology over traditional dehumidifiers?\n\nFt Rotary Desiccant Dehumidifier lands in a similar spot overall, but the deciding factor between the two is well suited to bedrooms and quiet living spaces, the dehumidifiers for home delivers efficient moisture removal with ultra-quiet operation as 35 DB.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Tired of damp air, musty odors, clothes that never",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31z+dMFkIeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X43RGML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X43RGML",
     "description": "Ivation 19 Pint Small-Area Desiccant Dehumidifier Compact and Quiet is a strong alternative worth comparing directly against the top pick. Highly efficient desiccant rotor removes moisture, odors & mold while warming ambient air; well suited to colder seasons. Enjoy adjustable humidity control & whisper quiet operation for small spaces up to 410 sq/ft in home, rv, boat or laundry room.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Highly efficient desiccant rotor removes moisture, odors & mold",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21VrB9mnE5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLDJ1C6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLDJ1C6",
     "description": "Eva-Dry EDV-4000H Rotary Desiccant Dehumidifier is the priciest pick in this lineup. Rotary desiccant technology pulls moisture at temperatures that shut conventional compressor dehumidifiers down. & garages, up to 444 sq ft: covers 4,000 cubic feet.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Cold-rated to 34°f, works where compressors quit",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410jkR5USUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR26KDBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR26KDBG",
     "description": "Dehumidifier 1657ML 58OZ Small Dehumidifier for Home 230 FT2 Safety is a strong alternative worth comparing directly against the top pick. 1657ml larger capacity: the water tank of this dehumidifier can hold of water at most 1657ml(58 oz), you don’t need to pour water frequently and don’t worry about the water overflow or water leaking. Our dehumidifier is equipped with a defrost technology.\n\nFt Rotary Desiccant Dehumidifier isn't in the essentials, it shows up in 3 setting modes with quiet operation: there are three setting mode of this dehumidifier: sleep mode, normal mode and performance mode.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "1657ml larger capacity: the water tank of this dehumidifier",

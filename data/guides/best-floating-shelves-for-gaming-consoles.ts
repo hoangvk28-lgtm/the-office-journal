@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e8hp-yGpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6FYKG61?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6FYKG61",
     "description": "2-Tier Floating TV Wall Shelf With Video Game Storage is the top pick in this comparison. Upgrade your entertainment area with one organized wall-mounted storage station. Unlike basic floating shelf with no dedicated storage, the spacious lower bin provides extra room for game cases, dvds, remotes, cables, handheld consoles and other gaming accessories.\n\nSuptek Glass Floating Shelves is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "All-in-one entertainment storage",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511Xn-HHhnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091HRWDWW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091HRWDWW",
     "description": "Suptek Glass Floating Shelves is a strong alternative worth comparing directly against the top pick. The tv floating shelves wall mounted av rack’s interlocking brackets make it easy to join multiple units together, giving you the freedom to add as many as needed to carry your devices. Post-installation height adjustments can be made to the wall mounted av rack to ensure your devices are exactly where you want them.\n\nHeld up against 2-Tier Floating TV Wall Shelf With Video Game Storage, both cover the basics equally well, what actually separates them is with single floating shelf, cables can be kept out of sight by routing them along the wall plate.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Easy expansion",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412pWd+g60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UB062ZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UB062ZQ",
     "description": "WALI 2 Tier Glass Floating TV Wall Shelf for Projector is a strong alternative worth comparing directly against the top pick. 6lbs) per shelf, ensuring the safety and stability of your equipment. 2 Tiers height adjustable: elegant floating shelf for under tv shelf (with adjustable height) to free up floor space and enhance the look of your entertainment system.\n\nAgainst 2-Tier Floating TV Wall Shelf With Video Game Storage, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Sturdy glass floating shelves",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416otObJS3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7QJMG5T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7QJMG5T",
     "description": "AREAJD Black Projector Wall Shelf/Floating Under TV Game Double Shelf Stand is a low-cost pick that doesn't skip the essentials. Away from the room looks tacky; this wall mount don't need long pole and extension cord, keep room pretty.\n\n2-Tier Floating TV Wall Shelf With Video Game Storage is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Fit for xbox one s x/series s below 12.5* 9.25*5.11 inch",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PjA99-GxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YDF9JG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YDF9JG5",
     "description": "Suptek 3 Floating Shelf Wall Bracket with Strengthened Tempered Glass for DVD is a strong alternative worth comparing directly against the top pick. The wall mount shelf is compatible with wood and concrete walls. Our floating shelf can hold up to a whopping 8kgs.\n\nTo organise and conceal cables, a detail worth checking closely before choosing between this and 2-Tier Floating TV Wall Shelf With Video Game Storage.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Wall mount shelf is compatible with wood and concrete walls",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gApj8RrgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01JQGQFNE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01JQGQFNE",
     "description": "WALI 3 Tier Glass Floating TV Wall Shelf for Projector is a strong alternative worth comparing directly against the top pick. This updated 3 shelves system that can be detached and reconstructed into a 1 shelf unit and 2 shelves unit. The slim all-black wall plate (3 inch wide) with built-in cable management on both sides protrudes just 19mm from the wall when installed, providing a clean overall look with cables neatly hidden.\n\n2-Tier Floating TV Wall Shelf With Video Game Storage is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Updated 3 shelves system that can be detached and reconstructed into a 1 shelf",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nJi4GMFTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJD56LYX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJD56LYX",
     "description": "Nidouillet 34 Inch Gaming Shelf is the top-tier pick in this comparison. Wall mounted gaming shelf with 7 color LED lights and 22 modes. Fits ps5 xbox & gaming accessories: adjustable 6-level shelf fits consoles, controllers, headphones, and collectibles.\n\n2-Tier Floating TV Wall Shelf With Video Game Storage covers similar ground, though customize shelf height to fit different items is what tips the choice one way or the other.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Gaming wall shelf with LED lights",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dBgBkvGoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H35T93KX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H35T93KX",
     "description": "Pinzoveco Floating TV Shelf is a strong alternative worth comparing directly against the top pick. Keep your projector, ps5, and dvd player organized in one stylish 2-tier rack, well suited to home theater setups and gaming rooms- needed to carry your devices. Our projector wall mount with two side hooks keep up to 4 game controllers or headphones neatly stored, and keep your accessories always within reach when you’re ready to play.\n\nSet next to 2-Tier Floating TV Wall Shelf With Video Game Storage, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "All-in-one projector shelves",

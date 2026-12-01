@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416mGg8nzrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZK3JRZ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZK3JRZ8",
     "description": "The elago Smart Magnetic Desk Pad is designed to organize the desktop, and its standout listed feature is a place to stash papers within the mat itself. elago says its products are designed in house.\n\nThe listing summary gives few measurable details, such as size, surface material or what the magnets hold, so check the product page before buying.",
     "specs": [
       "Feature: paper storage in the mat",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UbY8P5ijL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGRBXFKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGRBXFKM",
     "description": "This magnetic mat system combines a large 80 x 40 cm surface with a wrist support, and its magnets are designed to secure cables, notes, clips and small tools. The listing describes it as waterproof and easy to clean.\n\nIt was one of the more expensive pads here at the time of writing, and the brand isn't named in the listing title.",
     "specs": [
       "Size: 80 x 40 cm",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-A9h5IKtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3SGGRLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3SGGRLY",
     "description": "The Spigen is the straightforward choice for cable control: a 35.4 x 15.7-inch vegan leather pad with an embedded magnetic plate, water-resistant and easy to clean.\n\nA rubber-padded base keeps it from sliding and protects the desk. It has no charging or organizers, which keeps it simple.",
     "specs": [
       "Size: 35.4 x 15.7\"",
@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DWDdDX2PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHJYYNH8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHJYYNH8",
     "description": "This charging mouse pad puts wireless charging into the mat: magnets align a compatible iPhone for 15W charging, and a slot charges AirPods at 5W. Its micro-woven fabric surface is designed for smooth mouse tracking.\n\nAt 27.5 x 11.8 inches it's smaller than most pads here, and it needs a power connection. Check phone compatibility on the listing.",
     "specs": [
       "Size: 27.5 x 11.8\"",
@@ -160,7 +160,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v9DX0m7VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9Y1K2N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9Y1K2N",
     "description": "The KDD set turns the desk pad into an organizer: magnetic pen holders, a card case, a cup holder and a foldable tablet stand can be placed where you want them on the 31.5 x 14-inch PU leather pad.\n\nThat suits a desk that needs organizing more than cable control. The accessories take up surface space, so a smaller desk may feel crowded.",
     "specs": [
       "Size: 31.5 x 14\"",
@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bw96L5GuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSQQJN3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSQQJN3G",
     "description": "This premium mat combines an extra-large 31.5 x 15.8-inch surface with a magnetic wireless charging stand that charges two devices at once, and an anti-slip natural rubber base.\n\nThe listing says it replaces a separate mouse pad, charging stand, earbud charger and wall adapter. It was the most expensive pad here at the time of writing.",
     "specs": [
       "Size: 31.5 x 15.8\" (800 x 400 mm)",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UJ4T4KPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WKXH5B3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WKXH5B3",
     "description": "This magnetic project mat is a different product: an 11.8 x 9.8-inch flexible, waterproof PVC mat with a grid and dry-erase marker, designed to hold screws, drill bits and small electronic parts during repairs.\n\nIt was by far the cheapest item here, but it won't cover a keyboard and mouse.",
     "specs": [
       "Size: 11.8 x 9.8\"",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DvTZrE7HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGT5GR96?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGT5GR96",
     "description": "The Promattoo is reversible, with vegan leather on one side and felt on the other, and adds a magnetic cable organizer and a file storage section.\n\nThe leather side is listed as waterproof and oil-resistant, and a non-slip bottom keeps it in place. Its size isn't stated in the listing summary.",
     "specs": [
       "Surface: vegan leather / felt (reversible)",

@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51LJJ4eL26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW",
     "description": "On price, it's actually priced above SightPro Magnetic Laptop Privacy Screen 14 Inch 16:9, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Desktop size only, not for a laptop's built-in screen.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "5,531",
     "imageUrl": "https://m.media-amazon.com/images/I/51Zlw5uLX6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7MC9QZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7MC9QZD",
     "description": "On the other side, Laptop size only, does not fit a desktop monitor.",
     "specs": [
       "14 inch, 16:9 aspect ratio",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "On the other side, Single unit only, buy two separately for a dual-monitor desk.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51T1tj+wG5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCXPSHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCXPSHM",
     "description": "The real tradeoff against that pick: Verify tab placement doesn't block a webcam or sensor near the bezel.\n\nOn the other side, Verify tab placement doesn't block a webcam or sensor near the bezel.",
     "specs": [
       "15.6 inch, 16:9 aspect ratio",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "938",
     "imageUrl": "https://m.media-amazon.com/images/I/31DjyuCBmWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP",
     "description": "6 Inch 16:9 Laptop Privacy Screen Filter.\n\nOn the other side, Larger size means a higher price than 24 inch alternatives.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "23",
     "imageUrl": "https://m.media-amazon.com/images/I/41PL86m8b8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYJ96RQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYJ96RQ6",
     "description": "The highest rating in this entire comparison, using a magnetic mount for faster removal than adhesive-strip desktop filters.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "370",
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW",
     "description": "The real tradeoff against that pick: Single unit only.\n\nOn the other side, Single unit only.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -362,7 +362,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,564",
     "imageUrl": "https://m.media-amazon.com/images/I/41SBKw3J4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV",
     "description": "A well-reviewed matched 2-pack alternative to the Peslv top pick, at a higher price but with a substantial review history of its own.\n\nOn the other side, Higher price than the top pick despite a similar review profile.",
     "specs": [
       "24 inch, 16:9 aspect ratio",

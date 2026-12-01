@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ysUzNp4uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZJLXDZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZJLXDZP",
     "description": "Two red dial wheels plus 20 customizable shortcut keys on both sides map to standard Photoshop shortcuts by default but adapt to other software, useful for designers switching tools frequently. The PA2 stylus delivers 8192 pressure levels at 220 RPS with a stable nib for consistent, lag-free performance.\n\n7 million colors, and the anti-glare film improves visibility by up to 95% in bright rooms. A 16 to 90-degree adjustable stand and standard VESA mount (100x100mm) give real mounting flexibility, and the full-featured Type-C connection skips the need for an adapter on most modern Macs and PCs.",
     "specs": [
       "21.5in FHD, 120% SRGB, 8192 pressure",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-X0foJOzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BZ729QJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BZ729QJ",
     "description": "7 million colors with a 1000:1 contrast ratio for immersive visual output. The 178-degree wide viewing angle combined with 1920x1080 resolution keeps detail crisp from multiple positions.\n\nThe PW517 battery-free stylus with a lowered magnetic core delivers a more stable pen nib, backed by 8192 pressure levels and lag-free tracking. Two USB-C ports allow connection to computer, Android phone, or tablet, plus a separate USB-A port for peripherals like a keyboard, and the grey metallic stand adjusts from 20 to 80 degrees.",
     "specs": [
       "21.5in, 120% SRGB, 1000:1 contrast",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41w9BeJHDUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08X46P868?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08X46P868",
     "description": "USB-C to USB-C connection (sold separately) lets this connect to an iMac, MacBook Pro, or Windows PC without needing an adapter. The adjustable stand changes the screen angle from 16 to 90 degrees, and a specially designed cable slot with detachable back cover keeps cabling organized.\n\nColor coverage reaches 86% NTSC (Adobe RGB ≥90%, SRGB ≥122%) with improved corner accuracy for precise cursor positioning even at the screen edges. The battery-free stylus supports up to 60 degrees of tilt with 8192 pressure sensitivity, and the box includes a pen holder with 8 nibs plus HDMI, power, and both USB cable types.",
     "specs": [
       "21.5in, 122% SRGB, 8192 pressure",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gwEMz94-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMC5DR5Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMC5DR5Z",
     "description": "A borderless 16:9 screen ratio with no buttons or slits gives a boundless, immersive canvas feel at 1920x1080 resolution. The all-new X3 Pro Smart Chip stylus delivers industry-first 16K pressure levels, double the still-common 8192 standard.\n\nColor coverage hits a wide 130% SRGB with 8-bit depth and three interchangeable color spaces (SRGB, Adobe RGB, DCI-P3), meeting demanding display needs across different scenarios. Beyond drawing, the 22-inch screen doubles as an extended display for games, videos, or remote meetings, working across Windows, macOS, Chrome OS, Android, and Linux.",
     "specs": [
       "22in borderless, 130% SRGB, 16K pressure",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51F1S8b91fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP6VPHQW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP6VPHQW",
     "description": "7 million colors, rigorous accuracy for professional photography and design work. The 2560x1440 resolution with a 33% pixel-density increase (137 PPI) over standard FHD delivers a clearer view without scrolling.\n\nAG Nano Etched Glass provides a smooth, canvas-like feel while DC dimming technology reduces eye strain during extended use. The X3 Pro smart chip stylus delivers 16K pressure with felt nibs mimicking traditional paper feel, and the ACS02 stand adjusts one-handed from 15 to 88 degrees with a VESA hole for optional height-adjustable mounting.",
     "specs": [
       "22in 2.5K (137 PPI), Calman ΔE<1",

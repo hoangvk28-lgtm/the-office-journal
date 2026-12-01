@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kYNSVwgTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXYZYPT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXYZYPT",
     "description": "5 Inch 4K UHD Gaming Monitor is our overall pick in this lineup. 03 ms (gtg) response time for a vesa clearmr 13000 rating; an elite graphene heatsink (fanless) enhances panel durability.\n\nSet next to msi MAG 272UP QD-OLED X24 27-Inch 4K UHD Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Msi mpg 321urxw qd-oled gaming monitor combines 10-bit quantum",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+EOfwbD1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTZVBX84?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTZVBX84",
     "description": "Msi MAG 272UP QD-OLED X24 27-Inch 4K UHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. 03 ms (gtg) response time for a vesa clearmr 13000 rating; an elite graphene heatsink (fanless) enhances panel durability. 0 helps prevent burn-in, ai supported software (smart crosshair), console modes & game assistance (optix scope); pip/pbb compatible; features a 4-way adjustable stand (vesa 100mm).\n\n5 Inch 4K UHD Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Msi mag 272up qd-oled x24 gaming monitor combines 10-bit",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5103QdDfRuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q",
     "description": "Msi MPG 321CURX QD-OLED is a strong alternative worth comparing directly against the top pick. With stunning image quality and fast response time. 03ms gtg response time and 240hz refresh rate.\n\n5 Inch 4K UHD Gaming Monitor, both cover the basics equally well, what actually separates them is vesa displayhdr true black 400.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning image quality and fast response time",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jMIiWPojL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV26XVMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV26XVMD",
     "description": "ASUS ROG PG32UCDM 32 Inch 4K 240Hz OLED Gaming Monitor QD-OLED is the premium option here, positioned above the rest on price. 03 ms (gtg) response time for immersive gaming. Highly efficient custom heatsink, advanced airflow design, and graphene film for better heat management to reduce the risk of burn-in.\n\n5 Inch 4K UHD Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 4K qd-oled display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415jQLy+2IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM6SHQTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM6SHQTN",
     "description": "ASUS ROG PG27UCDM 27 Inch 4K 240Hz OLED Gaming Monitor QD-OLED is a strong alternative worth comparing directly against the top pick. Latest 4th-gen qd-oled technology delivers sharper imagery and crystal-clear text, a longer lifespan over previous-gen oleds.\n\n5 Inch 4K UHD Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-performance display specifications",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ntQSLkfRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N",
     "description": "Alienware 34 240Hz QD-OLED Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Our expansive 34\" qd-oled monitor delivers seamless speed, and super smooth motion with intuitive function and connectivity. Evolve your field of view with wqhd and an 1800r curve, combined with qd-oled's color range and clarity that easily immerses you in any world.\n\n5 Inch 4K UHD Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ultrawide immersion for elite gameplay",

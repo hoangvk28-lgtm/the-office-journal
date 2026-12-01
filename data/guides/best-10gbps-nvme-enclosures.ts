@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a55TE8WML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8",
     "description": "Flip-open, tool-free design presses the aluminum lid's thermal pad directly against the SSD for better heat transfer than slide-in enclosures. 2 Gen 2), no SATA support.\n\nReinforced ABS frame with an aluminum alloy top keeps the drive protected while staying slim enough for travel. No drivers or external power needed, works across laptops, desktops, and gaming handhelds.\n\n2 NVMe Enclosure for one main reason. Thermal pad presses directly against the SSD for better cooling than slide-in designs. 2 NVMe Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 10Gbps ceiling limits it against 40/80Gbps enclosures.",
     "specs": [
       "10Gbps USB 3.2 Gen 2",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XU4Tlu8WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM",
     "description": "2 Gen 2, with a tool-free buckle design for M/B+M key NVMe SSDs in 2230/2242/2260/2280 sizes up to 8TB. Ships with an extra silicone case for added protection.\n\nBuilt-in short-circuit and over-current protection guards the SSD during transfers. 2 Gen 2 cable, and it does not support SATA NGFF or MSATA drives.\n\n2 Gen 2 cable to hit 10Gbps.",
     "specs": [
       "10Gbps USB 3.2 Gen 2, RTL9210 chip",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RShsEwrxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYLDM23M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYLDM23M",
     "description": "FIDECO says the sandwich design gives the thermal pad better contact with the SSD than slide-in designs, for a cooler running enclosure. Compact pocket-sized profile with a USB-C to USB-C cable plus an attached USB-An adapter, so one cable covers both host types while traveling.\n\nOn the other side, 10Gbps ceiling versus higher-speed competitors.",
     "specs": [
       "10Gbps USB 3.2 Gen 2, sandwich-style design",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fe58xJGJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BF9CFMCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BF9CFMCC",
     "description": "1 Gen 2 (10Gbps, Type-C).\n\nAluminum alloy shell for slim, durable heat dissipation, tool-free installation with no drivers needed. Ships with a 2-in-1 Type-C cable, works across Mac OS, Windows, and Linux.\n\nThe real tradeoff against that pick: No SATA support and no heatsink-equipped SSD compatibility.\n\nOn the other side, 10Gbps ceiling, no path to higher speeds.",
     "specs": [
       "10Gbps USB 3.1 Gen2, NVMe M-Key only",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xZ-inqQML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N48N5GR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N48N5GR",
     "description": "1 Gen 2, USB-C, USB4, Thunderbolt 3, and Thunderbolt 4 hosts at up to 10Gbps, with read/write over 900MB/s on compatible NVMe SSDs. Removable cable design plus an aluminum case with low-profile heatsink fins for heat management.\n\n2 NVMe SSDs 2230-2280 with PCIe Gen 3 and 4 drives (not SATA/AHCI/non-NVMe PCIe), works across Windows, macOS, Linux, and ChromeOS with no drivers. Backed by Plugable's 2-year coverage plus lifetime North America-based support.\n\nOn the other side, 10Gbps ceiling versus Plugable-adjacent 40Gbps options elsewhere in this cluster.",
     "specs": [
       "10Gbps across USB-C/USB4/TB3/TB4 hosts",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ErAAidH4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y",
     "description": "2 Type-C, bus-powered with no external adapter needed.\n\nThe ultra-slim aluminum case with ABS frame keeps it travel-friendly, and Sabrent rates real-world transfers up to 1000MB/s with a fast NVMe drive. A straightforward pick when you need SATA compatibility that the NVMe-only Sabrent models lack.\n\nOn the other side, 10Gbps ceiling versus Sabrent's 40Gbps options.",
     "specs": [
       "10Gbps USB 3.2, NVMe + SATA dual protocol",

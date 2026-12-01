@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R2fUTfTqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9VHJCP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9VHJCP",
     "description": "The ZUAVIALA is the pick if you want the tower within reach: a metal cart that adjusts from 21.34 to 28.3 inches high with a knob, bringing the PC close to desk height and adding surface space beside the desk.\n\nThat makes ports and power buttons easier to reach and keeps the tower away from floor dust.\n\nIt takes more floor space than a low stand, and the listing does not state a weight capacity or caster details.",
     "specs": [
       "Height: 21.34–28.3\" adjustable",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ucXl47Z0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX576YPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX576YPM",
     "description": "This mobile stand is the budget pick: adjustable width, four caster wheels and a metal and PS plastic frame designed to work on hard floors and carpet, for about $15 at the time of writing.\n\nThe listing does not give the width range or a weight capacity, so check your case size.",
     "specs": [
       "Adjustable width (range not stated)",
@@ -94,7 +94,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sn9jzQPHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5",
     "description": "This PC stand lifts the tower 1.75 inches off the floor, which the seller says protects it from dust, spills, carpet fibers and moisture, with adjustable width for most cases and casters for mobility.\n\nIt costs about $16 at the time of writing. The width range and weight rating are not stated.",
     "specs": [
       "Lift: 1.75\"",
@@ -122,7 +122,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sb0MsVmIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C89RMK9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C89RMK9B",
     "description": "This stand has protective rails on both sides to stop the case sliding off and four 360-degree wheels, for about $25 at the time of writing.\n\nIt lists no dimensions or weight capacity, and the brand is not named.",
     "specs": [
       "Side rails",
@@ -149,7 +149,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413pQoF8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL",
     "description": "This ZUAVIALA cart adds a power outlet to the desk-height tower cart design, so you can plug in the PC or accessories at the cart.\n\nIt is the most expensive option here at about $46 at the time of writing. The listing does not state surge protection, height range or weight capacity; the plain ZUAVIALA lists 21.34 to 28.3 inches.",
     "specs": [
       "Type: tower cart",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3121PRR4uFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074P76TBW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074P76TBW",
     "description": "The VIVO mid-tower cart is a low-profile steel cart on four casters, from an established desk-accessory brand, for about $25 at the time of writing.\n\nIt is sized for mid-tower cases; the listing does not give dimensions or a weight capacity.",
     "specs": [
       "Fits: mid-tower cases",
@@ -206,7 +206,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DOiz9vjAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRDCFQ3K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRDCFQ3K",
     "description": "The larger VIVO cart is the same low-profile steel design sized for larger ATX towers, for about $30 at the time of writing.\n\nThe listing does not give dimensions or capacity, so confirm your case fits.",
     "specs": [
       "Fits: large ATX towers",
@@ -234,7 +234,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A13obhQPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6G47BW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6G47BW7",
     "description": "The Hovadova is the low stand with the clearest specifications: 7.87 to 10.23 inches wide, 16.9 inches long, with side rails and a ventilated frame, for about $20 at the time of writing.\n\nThe listing does not state a weight capacity.",
     "specs": [
       "Width: 7.87–10.23\"",

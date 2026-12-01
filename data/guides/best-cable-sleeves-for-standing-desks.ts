@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sSzsY26bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQHQCBY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQHQCBY",
     "description": "Ultimate Setup Under Desk Cable Management Vertebrae is the top pick in this comparison. The cable management under desk vertebrae can be shortened and moved silently as desired. Thanks to magnetic attachments, the standing desk cable management system securely attaches to the table leg, staying in place even as the desk height is adjusted.\n\nThe gap between this and AGPTEK White Cable Management Sleeve isn't in the essentials, it shows up in the cord organizer for desk is always easily accessible.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Maximum flexibility",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yEf78-F9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6",
     "description": "AGPTEK White Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nSide by side with Ultimate Setup Under Desk Cable Management Vertebrae, the real difference worth noting is the self-closing cable sleeve is made of flame-retardant material.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Wire cover for many cables +easy to cut",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MAhLuN1AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H957KMGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H957KMGF",
     "description": "Under Desk Cable Management Spine is a strong alternative worth comparing directly against the top pick. The pre-installed magnetic mount lets you get started in minutes with zero tools, or use the included swappable screw-in mount for a deeper, more permanent hold on thicker desks, your choice of speed or strength. Includes cable clips, cable ties, velcro hook and loop straps, a cable organizer, a cable sleeve, and mounting anchors, plus a metal mounting plate and alcohol prep pad for a clean, secure install.\n\nSet next to Ultimate Setup Under Desk Cable Management Vertebrae, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "At 53 inches",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GcGTlnFXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F217D84G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F217D84G",
     "description": "Mzmaxy Cable Management is a strong alternative worth comparing directly against the top pick. The 25'' cable management provides enough space for all your cables.\n\nUltimate Setup Under Desk Cable Management Vertebrae covers similar ground, though the under desk cable management is made of sturdy metal is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "25'' Large size",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51s-oQkYb6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHFWXCKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHFWXCKN",
     "description": "Cotohim Under Desk Cable Management Tray is a strong alternative worth comparing directly against the top pick. A high-quality under-desk premium fabric cable organizer made of thickened flame-retardant oxford cloth, which effectively enhances safety. Keep your working environment neat and organized with cotohim's under-desk wire organizer, allowing you to work comfortably and with peace of mind.\n\nUltimate Setup Under Desk Cable Management Vertebrae is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "High-quality under-desk premium fabric cable organizer made of thickened flame-retardant oxford cloth",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XfsAb0YwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK13ZHNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK13ZHNJ",
     "description": "Univivi No Drill Under Desk Cable Management Tray is a strong alternative worth comparing directly against the top pick. This under desk organizer supports both no drill clamp on and screw fixing installation, it fits all table top materials such as wood table, glass table, and metal table. Make cable management much easier.\n\nUltimate Setup Under Desk Cable Management Vertebrae is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Under desk organizer supports both no drill clamp on and screw fixing installation",

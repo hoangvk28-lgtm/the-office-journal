@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+EtxwLU5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09G4VGJXP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09G4VGJXP",
     "description": "Homedics Portable Humidifier is the top pick in this comparison. The homedics portable humidifiers for travel have high-frequency technology that converts water into a fine, evenly dispersed cool mist; ideal as a bedroom humidifier, car humidifier, and for on-the-go use. The portable humidifiers for bedrooms are well suited to nighttime use with whisper-quiet operation and built-in color-changing accent light; includes 3 wicks.\n\nASAKUKI Essential Oil Diffuser for Home 300 ml Quiet is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Homedics portable humidifiers for travel have high-frequency technology that converts water into a fine",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31F+3GtxB8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LBQR3QY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LBQR3QY",
     "description": "ASAKUKI Essential Oil Diffuser for Home 300 ml Quiet is a strong alternative worth comparing directly against the top pick. Cost-effective essential oil use - uses far less oil than waterless diffusers. Humidification benefits - this 300ml aromatherapy diffuser runs continuously for 8 hours, filling your living room, kitchen, or bathroom with fine mist and a smooth fragrance.\n\nSide by side with Homedics Portable Humidifier, the real difference worth noting is whisper-quiet operation - this scent diffuser runs at below 20db, quiet as whisper.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Cost-effective essential oil use - uses far less oil than waterless diffusers",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fdgXy1oHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C28BL4RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C28BL4RK",
     "description": "SALKING Essential Oil Diffuser for Home is a strong alternative worth comparing directly against the top pick. Compact and versatile - our small oil diffuser is designed to be compact and versatile, making it suitable for various spaces and lifestyles. All-in-one button - experience convenience at its best with our ultrasonic diffuser, designed with a user-friendly one-button operation.\n\nHomedics Portable Humidifier is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Compact and versatile - our small oil diffuser is designed to be compact and versatile",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TPeyaRs5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTW5TZKG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTW5TZKG",
     "description": "Cute Flower Mini Humidifier is a strong alternative worth comparing directly against the top pick. Long summer days mean constant ac or fans blasting dry air, leaving your skin, eyes, and nose feeling parched. No need for a dedicated outlet.\n\nTwo mist modes to beat summer dryness, which is the main thing that distinguishes this pick from Homedics Portable Humidifier.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "The well suited partner for your desk fan",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WBVXqHkBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2JB4RB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2JB4RB9",
     "description": "WINBEN 600mL Mini Cool Mist Humidifier with Anti-Gravity Water Drop Display is the top-tier pick in this comparison. This 600ml plug-in ultrasonic humidifier delivers steady cool mist for desks, home offices and personal spaces around 108 sq ft. Real illuminated droplets appear to rise inside the window while steady cool mist flows from the top.\n\n6l tank runs for up to 8 hours depending on use conditions.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Mini cool mist for desks and home offices",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yMOssr+WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCD3M4PV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCD3M4PV",
     "description": "Shuielai Portable Colorful Cool Mini Humidifier is a low-cost pick that doesn't skip the essentials. This compact and lightweight humidifier is designed for easy portability and comes with a vivid cycling light feature. With ultrasonic technology, this humidifier operates quietly at only 26db, ensuring a peaceful environment while you sleep or work.\n\nThe portable USB humidifier is very easy to operate, which is the main thing that distinguishes this pick from Homedics Portable Humidifier.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Portable mini humidifier with vivid cycling light",

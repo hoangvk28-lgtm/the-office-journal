@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e5nKqMKYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY4229SL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY4229SL",
     "description": "This dock's dual Thunderbolt 5 ports deliver up to 300W of power to compatible Dell systems over a single USB-C cable, with the listing transparently disclosing 240W for non-Dell systems, a real and specifically stated difference in charging capability. 1 port support up to four 4K monitors at 120Hz or a single 8K display at 60Hz.\n\nCompared to the other picks in this comparison, this one's smart design specifically allows IT teams to update firmware over Wi-Fi without a connected PC, alongside enterprise-grade WPA3 encryption and physical security lock slots. Its complete package includes a Zoomspeed DisplayPort cable, HDMI cable, Ethernet cable, and a cleaning cloth.\n\nBest for buyers who want the highest charging wattage for Dell systems with remote firmware management and a complete cable bundle.",
     "specs": [
       "300W to Dell systems, 240W to non-Dell",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31UQfIgM7DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZFPC9TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZFPC9TL",
     "description": "This dock's display capabilities specifically support up to three 8K 60Hz displays or four monitors in configurations including two 4K 240Hz and two 4K 120Hz, flexible high-refresh combinations for demanding multi-monitor productivity work. 1 cover both fast peripheral connections and rapid laptop charging.\n\nCompared to the Dell pick above, this one's Lenovo Accessories Fleet Manager is a cloud-based solution powered by AWS, letting IT managers remotely configure, update, and diagnose entire dock fleets from anywhere, a distinct enterprise management platform. 5Gbps Ethernet and comprehensive port selection round out complete workspace expansion.\n\nBest for buyers who specifically want AWS-powered cloud fleet management for deploying docks across an organization.",
     "specs": [
       "Up to three 8K@60Hz or four mixed-refresh displays",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21iCRl120vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDC7Y2PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDC7Y2PX",
     "description": "This dock's three Thunderbolt 5 ports support up to two 8K displays or up to three 4K displays, specifically marketed toward creative professionals who need greater levels of visual detail for demanding work. 5G Ethernet and Thunderbolt 5 connectivity.\n\nCompared to the Dell and Lenovo picks above, this one's Thunderbolt Share software enables secure, fast PC-to-PC access for sharing a screen, keyboard, mouse, and storage directly between two computers at Thunderbolt speeds, a distinct collaborative feature. Its hardware-based security makes it commercially ready for enterprise deployment alongside its creative-professional-focused feature set.\n\nBest for buyers who specifically want Thunderbolt Share's PC-to-PC file sharing alongside high-resolution creative display support.",
     "specs": [
       "Up to two 8K or three 4K displays via 3x Thunderbolt 5",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21jJvRde8+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQR1Y9CR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQR1Y9CR",
     "description": "1 port, and 5 USB ports, supporting up to four displays with resolutions including single 8K@60Hz or quad 4K@120Hz configurations. 25 GB/s, a concrete throughput figure for fast file transfers.\n\nCompared to the bundled Dell pick above, this one is priced lower while still delivering the same core 300W (Dell) or 240W (non-Dell) charging capability, trading the included cable bundle for genuine cost savings. Its broad compatibility spans Windows 10/11, macOS, ChromeOS, Red Hat Enterprise Linux, and Ubuntu, the widest operating system range disclosed among these picks.\n\nBest for buyers who want the same core Dell TB5 dock capability at a lower price without the included cable bundle.",
     "specs": [
       "12 total ports, 2x Thunderbolt 5, 2x DP 2.1, HDMI 2.1",

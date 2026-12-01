@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Dv3-FqiAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4147LQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4147LQC",
     "description": "6'' is the top pick in this comparison. Newsoul newest 4K touch portable monitor delivers pixel-well suited, featuring native 3840×2160 resolution ips panel, presenting rich, true-to-life colors and ultra-fine vision details. Near-zero lag precise responsive touch sensor supports smooth multi-touch gestures including zoom in/out, drag, swipe and rotate.\n\nSamsung 32\" Flat Computer Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Newsoul newest 4K touch portable monitor delivers pixel-well suited",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OE81re+LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6CKL4HV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6CKL4HV",
     "description": "Samsung 32\" Flat Computer Monitor is a strong alternative worth comparing directly against the top pick. The three-sided borderless display brings a clean and modern aesthetic to any working environment; in a multi-monitor setup, the displays line up seamlessly for a virtually gapless view without distractions. Freesync keeps your monitor and graphics card refresh rate in sync to reduce image tearing; watch movies and play games without any interruptions; even fast scenes look seamless and smooth.\n\n6'', the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "All-expansive view",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JUWkAHU-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMF1FT5R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMF1FT5R",
     "description": "6\" UHD Laptop Monitor Portable VESA is a strong alternative worth comparing directly against the top pick. Kyy 4K portable monitor for laptop comes with a premium PU leather magnetic protective case for reliable protection during your travels.\n\n6'' is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "True 4K uhd portable monitor",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "Dell 27 Monitor S2725QC is the priciest pick in this lineup. The improved comfortview plus reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\n6'', immerse yourself in breathtaking 4K visuals with in-plane switching technology ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Low blue light",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vXoYB53wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095GG31KX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095GG31KX",
     "description": "InnoView Portable Monitor is a low-cost pick that doesn't skip the essentials. Innoview laptop screen extender is no need of app and drivers! The travel monitor for laptop provides 2 full-function type-c ports and 1 HDMI port to connect most devices.\n\n6'' lands in a similar spot overall, but the deciding factor between the two is since the output power of each device is different, the screen may flicker or restart.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Portable monitor laptop",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41elSoQm1qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD71S6FL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD71S6FL",
     "description": "6\" 4K UHD IPS HDR USB-C HDMI Monitor is a strong alternative worth comparing directly against the top pick. Compared to others, the monitor with wide color gamut - 100% RGB, high brightness - 400 nits, high contrast ratio - 1200:1 and wider viewing angle - 178°, presents you with vivid images, clear motion and details. 5mm headphone interface, widely compatible with most laptops, PC, ps4, ps5, xbox, switch, mac, etc.\n\n6'', the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K ultra HD portable monitor- portable monitor for laptop",

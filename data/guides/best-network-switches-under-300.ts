@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311mv6y46wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y",
     "description": "TP-Link TL-SG108S-M2 is the top pick in this comparison. 5-gigabit ports unlock the highest performance of your multi-gig bandwidth and devices, and provide up to 40 gbps of switching capacity. Built for lan parties, home entertainment, small and home offices, and instant transfer for workstations.\n\n5 gbps without the need to upgrade to cat6 wiring, reducing wiring costs and hassle.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "8× 2.5-gigabit ports unlock the highest performance of your",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m3lB8222L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN",
     "description": "TP-Link TL-SG116 is a strong alternative worth comparing directly against the top pick. One switch made to expand network-16× 10/100/1000mbps rj45 ports supporting auto negotiation and auto mdi/mdix. Gigabit that saves energy-latest innovative energy-efficient technology greatly expands your network capacity with much less power consumption and helps save money.\n\n3x flow control provides reliable data transfer and fanless design ensures quiet operation.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "One switch made to expand network-16× 10/100/1000mbps rj45 ports",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MZRiYMZjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD",
     "description": "NETGEAR 8-Port Gigabit Ethernet Easy Smart Managed Network Switch (GS308E) is a strong alternative worth comparing directly against the top pick. 8 x 1gbps auto-negotiating ports work the moment you plug in, full-gigabit speed over cat5e/cat6 cabling. Easy smart web gui on windows, mac or linux, no app or windows-only utility, unlike many competing switches.\n\nSet it next to TP-Link TL-SG108S-M2 and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: up to 64 vlans, qos, igmp snooping and port mirroring keep voice, video and data fast, secure and organized.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "8 x 1gbps auto-negotiating ports work the moment you plug in",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mABHEKN8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00K4DS5KU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00K4DS5KU",
     "description": "TP-Link 8 Port Gigabit Switch is the most affordable pick here that still clears the capability floor for this price tier. Expand your network with 8 high-speed ethernet ports. Manage and configure your network effortlessly via a web interface/free software.\n\nAgainst TP-Link TL-SG108S-M2, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: segment traffic with up to 32 vlans simultaneously (out of 4K vlan ids) for better security.\n\nGo with this pick if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Expand your network with 8 high-speed ethernet ports",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aol4eJAbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS4KC7Y3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS4KC7Y3",
     "description": "5Gb Base-T is a strong alternative worth comparing directly against the top pick. 5x faster network performance than traditional gigabit switches.\n\nAgainst TP-Link TL-SG108S-M2, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: easy to use and simple to set up, no software or configuration required.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The network switch includes 4 x 2.5gb ethernet ports",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312cxnpjJzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CUG8ESM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CUG8ESM",
     "description": "TP-Link TL-SG1024DE is a strong alternative worth comparing directly against the top pick. 24-gigabit ports provide instant large file transfers. 9k jumbo frame improves performance of large data transfers.\n\nSet it next to TP-Link TL-SG108S-M2 and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: effective network monitoring via port mirroring, loop prevention and cable diagnostics.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "24-gigabit ports provide instant large file transfers",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lRw0mF7sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08J9ZC6J5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08J9ZC6J5",
     "description": "TP-Link TL-SG1428PE is the priciest pick in this lineup. 3at/af) 10/100/1000 mbps rj45 ports providing up to 30w per port and total poe power budget of 250w, together w/ 2x gigabit non-poe ports and 2 sfp slot for high-speed connections. Simple setup and monitor your network with easy-to-use web-based management interface and smart configuration utility.\n\nCompared with TP-Link TL-SG108S-M2, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: abundant vlan features improve network security via traffic segmentation.\n\nThis one is the right call if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "24 x poeplus (802.3at/af) 10/100/1000 mbps rj45 ports providing",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DPYjSDQ1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MPVR50A?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MPVR50A",
     "description": "NETGEAR 8-Port Gigabit Ethernet Unmanaged Network Switch (GS108) is a strong alternative worth comparing directly against the top pick. 0gbps ethernet ports for high-speed connectivity. Simple plug-and-play setup with no software to install or configuration required.\n\nSet it next to TP-Link TL-SG108S-M2 and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: compact metal design supports desktop or wall-mount placement for versatile installation.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Features 8 x 1.0gbps ethernet ports for high-speed connectivity",

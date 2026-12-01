@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31oRYTe-c9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G13GTVGL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G13GTVGL",
     "description": "Ring Light Wall Mount with Phone Holder 19'' is the top pick in this comparison. The 19\" wall mount ring light delivers soft, even lighting with 0%-100% brightness adjustment and 2700k-6500k color temperature control. Designed for wall or ceiling installation, this ring light wall mount saves space and keeps your workspace organized.\n\n18 Inch Ring Light with Wall Mount Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "High cri & stepless dimming",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31B5xeLigOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWT2WBLJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWT2WBLJ",
     "description": "18 Inch Ring Light with Wall Mount Stand is a strong alternative worth comparing directly against the top pick. Transform your workspace with this heavy-duty wall mount stand. Features intuitive bi-color temperature control (3000k, 5800k) and stepless dimming (1%, 100%).\n\nHeld up against Ring Light Wall Mount with Phone Holder 19'', both cover the basics equally well, what actually separates them is with cri 97 and tlci 99, this ring light delivers true-to-life color reproduction.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Wall mount stand",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-U2HQFM+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G12SGM9P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G12SGM9P",
     "description": "Ring Light Wall Mount with 3 Phone Holder 19\" is a strong alternative worth comparing directly against the top pick. 19-Inch large-size ring light provides bright, soft, and glare-free light. Suitable for beauty salons, tattoo lighting, barber shops, personal studios, etc.\n\nRing Light Wall Mount with Phone Holder 19'' is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Stepless dimming & wide coverage",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QuDPRCQQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3LS7T74?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3LS7T74",
     "description": "37inch/100cm is a strong alternative worth comparing directly against the top pick. 5inch/47cm when stored, and does not occupy floor space, greatly free up space and makes your studio safer, and adds a convenience factor. 37inch/100cm to suit your different requirements.\n\nSet next to Ring Light Wall Mount with Phone Holder 19'', the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Space saver",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ivxYo+qcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D834BCFZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D834BCFZ",
     "description": "7\" Boom Arm Stand for Photography is the best-value option in this roundup, priced lowest without a real capability gap. 7\" boom arm stand is well suited to photography lighting studio setups.\n\nIdeal for various settings including photography studios, salons, tattoo parlors, and barber shops, which is the main thing that distinguishes this pick from Ring Light Wall Mount with Phone Holder 19''.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Versatile ring light wall mount",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gEEr3je1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3H539GG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3H539GG",
     "description": "37inch/100cm, 180°Flexible Rotation is a strong alternative worth comparing directly against the top pick. 5''/47cm when stored, which greatly saves your space. You can swing the ring light wall mount arm swivel up and down or side to side from 0° to 180° for various angle adjustments, or fold it flat against the wall to save space when necessary.\n\nThis item is made of aluminum alloy with a sleek black finish, sturdy and corrosion-resistant, a detail worth checking closely before choosing between this and Ring Light Wall Mount with Phone Holder 19''.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Save space",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Od+J6TFAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWSZDWF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWSZDWF5",
     "description": "18” Ring Light with Wall Mount Stand and Wireless Remote is the premium option here, positioned above the rest on price. By moving your ring light off the desktop or floor and onto the wall, you achieve a cleaner, more professional studio setup well suited to any content creator. ​ Includes 4 professional color filters (white, blue, red, green) to match your brand aesthetic or set the mood.\n\n0 fast-charging port for your phone, which is the main thing that distinguishes this pick from Ring Light Wall Mount with Phone Holder 19''.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "4 Color filters & soft diffusion",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jVa82fVGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6YHP9Q8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6YHP9Q8",
     "description": "NEEWER Ring Light Wall Mount Boom Arm is a strong alternative worth comparing directly against the top pick. Constructed of robust aluminum alloy, Neewer wb-100 ring light boom arm ensures strength and durability. For photographers who'd like to save space, this wall mount boom arm is an ideal alternative to floor light stands.\n\nSet next to Ring Light Wall Mount with Phone Holder 19'', the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Solid structure with 6.6lb/3kg load bearing",

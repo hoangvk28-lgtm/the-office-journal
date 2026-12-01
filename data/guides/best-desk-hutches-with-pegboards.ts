@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 330 Amazon ratings",
     "reviews": "330 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51y3uAmYlhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9882DJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9882DJK",
     "description": "This compounds multiple load types onto the desk itself, verify your desk surface's weight rating against the combined weight of this hutch plus loaded pegboard hooks and shelves.\n\nGenuine 4-tier shelving plus separate pegboard hook capacity. That said, verify desk surface weight rating against the full compounded load.",
     "specs": [
       "4-tier wood hutch with pegboard hooks",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 25 Amazon ratings",
     "reviews": "25 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51RvjSX0CeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWM5GS53?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWM5GS53",
     "description": "A more compact 2-tier hutch design with integrated pegboard and hooks, appropriate for a buyer wanting less compounded desk-surface load than a taller 3-4 tier alternative.\n\nA smaller hutch structure sitting atop the desk creates a less boxed-in feeling and blocks less natural light than a taller unit, a real workspace-feel consideration distinct from pure storage capacity.",
     "specs": [
       "2-tier hutch with pegboard and hook",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from 1 Amazon rating",
     "reviews": "1 rating",
     "imageUrl": "https://m.media-amazon.com/images/I/512nPAd1GYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTLWCMVB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTLWCMVB",
     "description": "3 inches, the largest width in this guide, metal construction typically offers better structural stability for a combined hutch-plus-pegboard load than wood alternatives.\n\nWith only a single review, treat this as an emerging option with very limited real-world evidence despite the well suited rating, weigh this against the more proven picks in this guide.",
     "specs": [
       "Metal-frame 3-tier hutch, black finish",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from 5 Amazon ratings",
     "reviews": "5 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OfCUt1ffL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H44STD1G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H44STD1G",
     "description": "A distinct feature here is the included drawer alongside adjustable shelves, a hutch shelving mechanism distinct from a pegboard's hook capacity, offering enclosed storage alongside open display.\n\nThis is explicitly sized for a 27-inch monitor, verify this fits your specific monitor size and doesn't create an unwanted boxed-in feeling around your screen.\n\nThe standout detail is that adjustable shelves for flexible configuration.",
     "specs": [
       "Engineered wood hutch with drawer",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from 1 Amazon rating",
     "reviews": "1 rating",
     "imageUrl": "https://m.media-amazon.com/images/I/51E62mHj2yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTLV3HDV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTLV3HDV",
     "description": "The white variant of the same metal-frame 3-tier hutch design, appropriate for a lighter desk aesthetic while retaining the same structural stability advantages of metal construction.\n\nA white hutch of this size sitting atop the desk will more visibly show dust than the black variant, per general white-finish maintenance findings, factor this into your cleaning routine.\n\nWhite finish for a lighter desk aesthetic.",
     "specs": [
       "Metal-frame 3-tier hutch, white finish",

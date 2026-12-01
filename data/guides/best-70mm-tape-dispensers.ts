@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KynzhK9YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07MFXG7HX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07MFXG7HX",
     "description": "NSA Automatic Tape Dispenser ZCUT-870 Automatic Feeding and Cutting with Motion is the strongest all-around choice here. Cuts tape and places it on carousel at the push of a button, accommodating multiple operators. 91-inches maximum outside diameter tape roll.\n\nSide by side with CURBY Water-Activated Tape, the real difference worth noting is with carousel plate for tapes cutting for high work efficiency.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Cuts tape and places it on carousel at the push of a button",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YBrr0MWFS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093KDBPL5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093KDBPL5",
     "description": "CURBY Water-Activated Tape is a strong alternative worth comparing directly against the top pick. Curbside recyclable water activated tape for use with curby mini taper machine.\n\nUltra-strong package protection with fiberglass and polyester reinforcements for secure hold, a detail worth checking closely before choosing between this and NSA Automatic Tape Dispenser ZCUT-870 Automatic Feeding and Cutting with Motion.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Curbside recyclable water activated tape for use with curby mini taper machine",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gh7ZAWRfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G",
     "description": "Scotch Magic Tape with Scotch Desktop Dispenser is a strong alternative worth comparing directly against the top pick. Rolls of scotch magic tape and tape dispenser mends rips and tears acquired during the holidays securely, permanently and invisibly. Clear tape that gives you a strong, secure and permanent seal using trusted 3m adhesive technology.\n\nAgainst NSA Automatic Tape Dispenser ZCUT-870 Automatic Feeding and Cutting with Motion, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Invisible tape",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Zp7X9-WZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPFDCR9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPFDCR9C",
     "description": "Desktop Tape Dispenser Green, Weighted Nonskid Base, Includes 6 Rolls of Tape is a strong alternative worth comparing directly against the top pick. Keep your workspace organized and stylish with this desktop tape dispenser featuring a weighted nonskid base for stability. 71 inch x 1000 inches, ensuring long-lasting use for all your adhesive needs.\n\nSet next to NSA Automatic Tape Dispenser ZCUT-870 Automatic Feeding and Cutting with Motion, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Keep your workspace organized and stylish with this desktop",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YsuU5SmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C",
     "description": "Officemate 2-in-1 Heavy Duty Tape Dispenser is a strong alternative worth comparing directly against the top pick. Accommodates standard 2-inch packing tape and 3/4-inch tape rolls. 5 lb base firmly grips the desk, allowing smooth one-hand dispensing without shifting during use.\n\nAgainst NSA Automatic Tape Dispenser ZCUT-870 Automatic Feeding and Cutting with Motion, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Fits multiple tape sizes",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419MhmfZ+QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C84DZF2N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C84DZF2N",
     "description": "Solid Iron Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. 3 Mounting options (suction cups, screws, double-sided tape) for convenient installation wherever needed.\n\nHeld up against NSA Automatic Tape Dispenser ZCUT-870 Automatic Feeding and Cutting with Motion, both cover the basics equally well, what actually separates them is extremely durable heavy-duty iron construction built to withstand intensive industrial use.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Accommodates 3-inch cores and dispenses tapes",

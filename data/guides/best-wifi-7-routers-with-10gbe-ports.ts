@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "472 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415NxCTrJpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8",
     "description": "5G port, appropriate for buyers wanting an affordable entry into 10GbE for a direct NAS-to-PC connection or a fast fiber WAN link.\n\nVerify this router's specific 10G port configuration options, since some single-10G-port routers require manually choosing WAN or LAN function rather than offering both simultaneously.\n\n320MHz channel width for real wireless headroom. Both are worth keeping in mind before deciding.",
     "specs": [
       "Genuine single 10G port + 2.5G port",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "92 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41iU+ggyo7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCQFVDNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCQFVDNJ",
     "description": "A newer Wi-Fi 7 chipset generation router appropriate for buyers wanting current hardware, verify its specific port configuration against your NAS or fast-fiber use case before purchase.\n\n3-star rating despite a smaller review sample.",
     "specs": [
       "Genuine tri-band with 6GHz radio",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "64 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31kr7811gtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ6QHTND?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ6QHTND",
     "description": "0, appropriate for buyers wanting flexible port configuration options for both a fast WAN link and a direct-attached NAS or PC.\n\n5-star rating in this guide, though with a small review sample, worth weighing that strong early signal against the larger track records of other picks here.\n\nMultiple multi-gig ports for flexible WAN and LAN configuration.",
     "specs": [
       "Multi gigabit ports including 10G",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "402 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31p9QTW8zYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D55SWRSM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D55SWRSM",
     "description": "2 Gbps combined, appropriate for buyers wanting one port dedicated to WAN and a second for a direct-attached 10GbE NAS or PC without sacrificing flexibility.\n\nMesh compatible for future expansion, and the two-port design specifically solves the single-port WAN-versus-LAN configuration tradeoff other picks in this guide require choosing between.",
     "specs": [
       "Dual genuine 10G ports",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518TXRC1-mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZVL2WWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZVL2WWK",
     "description": "Twotrees TS1 Mini 3000mW Laser Engraver doesn't just check boxes. This laser engraver leave the laptop behind!\n\nThe 3w (adjustable) laser is expertly tuned for detailed engraving and light cutting on a variety of thin materials. With a tiny footprint of 157x157x167mm and weighing only about 1 kg, the ts1 laser cutter fits perfectly on any desk, shelf, or craft table. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Start creating with confidence",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NzNWIxyZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJC2CCZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJC2CCZB",
     "description": "Twotrees TTS-55 Pro Laser Engraver 5500mW Laser Engraving Machine punches above its price tier. 5w) laser (class ii) and includes a newly added metal air-assisted nozzle and red laser shield. 46mm super fine spot focus,capable of engraving and cutting a wide range of materials including wood, leather, acrylic, paper, stainless steel, and more.\n\nEquipped with ld+fac+c-lens compression technology, the short 23mm focal length delivers stronger cutting power and sharper engraving detail. Runs on a fast dual-core 32-bit mcu, enabling engraving speeds up to 30,000mm/min. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Tts-55 pro features a powerful 5500 mw (5.5w) laser (class ii)",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TrSLJvUNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6LNZR5P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6LNZR5P",
     "description": "5w optical power, forming uniform rectangular tiny spot to deliver clear carving texture. As a practical offline laser engraver, this wood engraving machine supports 3 flexible operation ways, wi-fi wireless transmission, USB wired connection and 4gb TF card offline carving.",
     "specs": [
       "Twotrees tts-20 max desktop laser engraver adopts 450±5nm blue diode laser",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bFbnHlBqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDNCZL8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDNCZL8V",
     "description": "There's a real reason Twotrees TTS-10 Pro Laser Engraver,10000mW High Precision Laser Engraving made this list. Equipped with a 10000mw optical power and a 450nm blue light diode laser, this engraver delivers deep, fast engraving on wood, bamboo, acrylic, leather, dark glass, and coated / anodized metal. Tts-10 pro offers a 300x300mm (approx.\n\nIt doesn't stop there either. Laser engraving the mainboard adopts 32-bit dual-core mcu with various functions. Built with aluminum alloy + injection-molded parts, dual y-axis motors (42 stepper), and gt2-6mm synchronous belts. That combination alone makes it worth a second look.",
     "specs": [
       "10000mw optical power and a 450nm blue light diode laser, this",

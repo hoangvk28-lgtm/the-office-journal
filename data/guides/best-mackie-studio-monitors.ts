@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WDaxej-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083N8N7TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083N8N7TB",
     "description": "Mackie CR-X Series is the top pick in this comparison. Front-facing headphone jack auto-defeats speaker output.\n\nHeld up against Mackie CR8SBT 8\" Studio Subwoofer for CR Monitors, both cover the basics equally well, what actually separates them is flexible inputs - 1/4”, 1/8”, and RCA.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Professional studio-quality sound",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wiwArhoVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZTYJTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZTYJTJ",
     "description": "Mackie CR8SBT 8\" Studio Subwoofer for CR Monitors is a strong alternative worth comparing directly against the top pick. Effortlessly pair any bluetooth device for easy streaming. Mackie cr8sbt looks good in any room, with a sleek, understated design that matches perfectly with cr series monitors.\n\nMackie CR-X Series lands in a similar spot overall, but the deciding factor between the two is feel the bass with an 8” polypropylene woofer, custom-tuned ports for deep bass extension and an all-wood cabinet for natural resonance.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Mackie cr8sbt powered subwoofer with bluetooth combines",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KTJO+DEzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZXSG8D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZXSG8D",
     "description": "Mackie CR5BT Studio Monitors (Pair) is a strong alternative worth comparing directly against the top pick. Mackie cr5bt creative reference powered studio monitors combine studio-quality sound with a tone control and bluetooth, making cr5bt the best studio monitors, gaming speakers and party speakers, all wrapped into one. Connect cr5bt to just about anything.\n\nSide by side with Mackie CR-X Series, the real difference worth noting is use the tone knob to shape the sound, starting with the transparent response you expect from studio monitors.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Mackie cr5bt creative reference powered studio monitors",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3180Q36LZLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZZ5ZZY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZZ5ZZY",
     "description": "5 Studio Monitors (Pair) is the most affordable pick here that still clears the capability floor for this category. 5 the best studio monitors, gaming speakers and party speakers, all wrapped into one. 5 to just about anything.\n\nMackie CR-X Series lands in a similar spot overall, but the deciding factor between the two is use the tone knob to shape the sound, starting with the transparent response you expect from studio monitors.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Mackie cr3.5 creative reference powered studio monitors",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KTJO+DEzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZW2S9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZW2S9G",
     "description": "5 Studio Monitors (Pair) is a strong alternative worth comparing directly against the top pick. 5 the best studio monitors, gaming speakers and party speakers, all wrapped into one. 5 to just about anything.\n\nUse the tone knob to shape the sound, starting with the transparent response you expect from studio monitors, which is the main thing that distinguishes this pick from Mackie CR-X Series.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Mackie cr4.5 creative reference powered studio monitors",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ofxTc0xnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083N6HQHJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083N6HQHJ",
     "description": "Mackie CR-X Series is a strong alternative worth comparing directly against the top pick. Front-facing headphone jack auto-defeats speaker output.\n\nWeighing this against the other picks in this comparison, flexible inputs - 1/4”, 1/8”, and RCA ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Professional studio-quality sound",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YPwDWFRLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083NGGB2W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083NGGB2W",
     "description": "Mackie CR-X Series is a strong alternative worth comparing directly against the top pick. All-wood cabinet provides a natural sonic character.\n\nThe other picks in this comparison is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Bluetooth (pair)",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GuqkuQQuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B015U623MQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B015U623MQ",
     "description": "Mackie CR5BT CR Series 5\" Multimedia Monitors with Bluetooth (Pair) (2046563-00) is the priciest pick in this lineup. Studio-quality design, sound and performance ideal for multimedia creation and entertainment; ultra-wide frequency range well suited to full-range multimedia (60hz, 20khz) with included pro tools. Stream music from any smartphone, tablet or other bluetooth enabled device ; 50 watts of clean, articulate stereo sound ; 5″ polypropylene-coated woofer.\n\nMackie CR-X Series covers similar ground, though professional-grade components for optimized sonic performance, a choice of input for simple connection to almost any audio source (bluetooth, 1/4\", 1/8\", RCA) is what tips the choice one way or the other.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Studio-quality design, sound and performance ideal",

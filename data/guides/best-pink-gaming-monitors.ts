@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bWeok3X0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX3ZY7Q3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX3ZY7Q3",
     "description": "Pixio PXC248 Wave Pink 24 inch 200Hz Refresh Rate FHD 1080p Resolution 1500R is our overall pick in this lineup. Experience a more immersive and engaging gaming experienced with the curved panel monitor wrapping around your field of vision. Enjoy ultra-smooth, tear-free gameplay with a blazing-fast 200hz refresh rate.\n\nSet next to CUNPU 24“ Pink USBC Gaming Monitor for Laptop MacBook/Mac mini, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience a more immersive and engaging gaming experienced",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BH0cjPoPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2P1RHHX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2P1RHHX",
     "description": "CUNPU 24“ Pink USBC Gaming Monitor for Laptop MacBook/Mac mini is a strong alternative worth comparing directly against the top pick. Eye-catching wave pink design adds a playful, trendy touch to your gaming station, home office, or streaming setup. Multiple devices-one cable - seamlessly connect to external devices or charge your laptop with the convenience of USB type-c with up to 15w power delivery.\n\nSet next to Pixio PXC248 Wave Pink 24 inch 200Hz Refresh Rate FHD 1080p Resolution 1500R, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Kawaii pink aesthetic for stylish setup",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UK++nS8CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4RBWN9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4RBWN9G",
     "description": "Raywego 34 Inch Pink Curved Ultrawide Gaming Monitor is a strong alternative worth comparing directly against the top pick. Designed to elevate modern desk setups, this 34-inch pink ultrawide monitor combines style and performance in one stunning display. The 3440 × 1440 uwqhd resolution provides significantly more workspace than a standard monitor, helping you multitask efficiently across multiple windows.\n\n4 inputs ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Designed to elevate modern desk setups",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XLiDtBl1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLJ5Z3DV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLJ5Z3DV",
     "description": "SKitphrati Pink 24 inch Gaming Monitor 200Hz Refresh Rate FHD 1080p Resolution is a strong alternative worth comparing directly against the top pick. See every detail with stunning clarity. Enjoy effortless setup with multiple input options, including HDMI and displayport interfaces.\n\nAdaptive-sync for tear-free, stutter-free gaming - immerse yourself completely, a detail worth checking closely before choosing between this and Pixio PXC248 Wave Pink 24 inch 200Hz Refresh Rate FHD 1080p Resolution 1500R.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "See every detail with stunning clarity",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JheCA387L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7WVLC6D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7WVLC6D",
     "description": "DJiEX 34 Inch Pink Ultrawide Curved Gaming Monitor 165Hz is the priciest pick in this lineup. Bring personality to your desk with a stylish pink finish that complements modern gaming setups, streaming spaces, and aesthetic workstations. The 34-inch ultrawide screen with a 21:9 aspect ratio gives you more room to play, create, and work.\n\nWeighing this against Pixio PXC248 Wave Pink 24 inch 200Hz Refresh Rate FHD 1080p Resolution 1500R, stay ahead of the action with a smooth 165hz refresh rate ends up being the detail that matters most for most buyers.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stand out with a beautiful pink design",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jIrRUCUSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZGFQJCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZGFQJCT",
     "description": "Raywego 27 Inch Pink Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Transform your workspace with a 27-inch pink curved gaming monitor designed to stand out. Experience sharper details and greater clarity with qhd 2560 × 1440 resolution.\n\nAgainst Pixio PXC248 Wave Pink 24 inch 200Hz Refresh Rate FHD 1080p Resolution 1500R, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "The well suited pink monitor for your desk setup",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41k3GTPieAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y",
     "description": "This flip clock uses an internal gear system that physically flips each number card on the hour and minute, a different visual experience than a digital display or analog hands. It runs on batteries rather than needing a wall outlet, so placement is flexible on any desk or shelf.\n\nOn price, it's actually priced above WallarGe Auto Set Digital Wall Clock Battery Operated, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Auto internal gear flip mechanism",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ato69SCVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD",
     "description": "This digital clock displays temperature and humidity alongside the time and date, and it auto-adjusts for daylight saving time so you never have to manually reset it twice a year. It runs on battery power, which keeps it flexible for desk or wall placement without a cord in the way.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Digital time, date, temperature, humidity",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41i8q0Okr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC",
     "description": "Hand carved from polished marble, this clock is built as a statement piece for an executive desk or a formal shelf rather than an everyday budget pick. The weight and material give it a permanence that battery-powered plastic clocks simply cannot match.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Hand carved marble construction",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-TkueeUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D",
     "description": "Built from real wood rather than a plastic wood-look finish, this small analog clock sits at just 4-3/8 inches in diameter, small enough to tuck onto a crowded desk corner without dominating the space. The light brown tone works with most desk and shelf materials.\n\nThe real tradeoff against that pick: Small face can be harder to read from a distance.\n\nOn the other side, Verify current review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "4-3/8 inch diameter",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tIxhZQouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH",
     "description": "This digital clock is plug-powered with a battery backup, and it includes two USB charging ports, useful for keeping a phone within reach overnight without a separate charger. Large digits with a dimmer function make it easier to read for anyone with reduced vision.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Large digit display with dimmer",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KphJ99WZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH",
     "description": "5 inches it is compact enough for a shelf or desk without overwhelming either. The crystal material catches light in a way plastic or wood clocks simply cannot replicate.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Crystal material",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41yZW1xjgmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4",
     "description": "This flip clock pairs a walnut wood base with a silent electronic movement, avoiding the audible ticking some flip mechanisms produce. The black finish and wood base combination reads as more furniture-like than the plainer plastic flip clocks in this category.\n\nThe real tradeoff against that pick: Higher price than basic flip clocks.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Walnut wood base",
@@ -411,7 +411,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+mFh63FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD",
     "description": "1 inches it has real shelf or desk presence. The silent movement matters here since a decorative piece meant to be seen and lived with should not tick audibly all day.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.3 x 9.1 inch analog face",

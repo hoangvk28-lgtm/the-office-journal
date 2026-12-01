@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KARieMBbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ3H5WJD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ3H5WJD",
     "description": "Paper Holder for Typing is our overall pick in this lineup. This paper holder for typing keeps a4 papers upright so you can read, copy, or enter data with less page handling during office, study, sewing, or bank desk work. 17 lb design moves easily between desks.\n\nReadaeer Portable Book Stand Free Angle Adjustable Book Holder for Thick is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Made for desk typing",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a7ThYboqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08162661S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08162661S",
     "description": "Readaeer Portable Book Stand Free Angle Adjustable Book Holder for Thick is a strong alternative worth comparing directly against the top pick. Concentration drops if your neck is not in a proper position when reading. Our book stand is made of high-quality material PVC+ABS, can hold up to 10 lbs.\n\nHeld up against Paper Holder for Typing, both cover the basics equally well, what actually separates them is this is a light-weight and space-friendly book stand, you can carry it everywhere.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Concentration drops if your neck is not in a proper position when reading",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311tu6I1GRS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IC46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IC46",
     "description": "Fellowes Kopy-Aid Black Letter Copyholder (11053) is the premium option here, positioned above the rest on price. Places documents at eye-level to improve comfort and efficiency. Adjustable tilt customizes viewing angle to help prevent neck strain.\n\nSide by side with Paper Holder for Typing, the real difference worth noting is removable line guide magnet hold documents securely in place.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Places documents at eye-level to improve comfort and efficiency",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JwYvlwCJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XMDL3Z9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XMDL3Z9",
     "description": "Camelmother Metal Book Holder Adjustable Book Stand for Reading is the most affordable pick here that still clears the capability floor for this category. Book holder to reduce head and neck strain children can effectively correct bad reading posture. Adjust the height between the eyes and reading books or documents well.\n\nThe gap between this and Paper Holder for Typing isn't in the essentials, it shows up in thank you for your trust in camelmother book holder.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Book holder",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411R4azhBDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06X6G81YZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06X6G81YZ",
     "description": "1InTheOffice Book Stand is a strong alternative worth comparing directly against the top pick. You can enjoy hands-free reading or working in this foldable book stand, maintaining a comfortable posture and reducing strain on your neck and hands. It easily folds down for compact storage and portability in these collapsible book stand, making it ideal for use at home, in the office, or on the go.\n\nSet next to Paper Holder for Typing, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "You can enjoy hands-free reading or working in this foldable book stand",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31C9OmOXDYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076VB1YKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076VB1YKV",
     "description": "Readaeer Metal Book Stand for Desk Portable Document Holder for Cook Book is a strong alternative worth comparing directly against the top pick. The plate of this book stand is made of metal. This book stand is light-weight and can be folded easily, you can carry it everywhere.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Concentration drops if your neck is not in a proper position when reading",

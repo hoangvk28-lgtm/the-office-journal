@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QMhI-2RpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T6KYSCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T6KYSCX",
     "description": "DECOSIS Projector Stand Tripod Laptop Stands Height Adjustable is the top pick in this comparison. Projector stands add a safety latch, which avoids the danger of falling. It may take you 5-10 min to install according to attached accessories and instructions manual(no extra tool to set up).\n\nHeld up against Facilife Projector Stand Tripod, both cover the basics equally well, what actually separates them is the enlarged top tray(15\" x 11\") supports various sized devices, such as projectors, laptops, music players, and dj equipment.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "𝑼𝒑𝒈𝒓𝒂𝒅𝒆𝒅 𝑷𝒓𝒐𝒕𝒆𝒄𝒕𝒊𝒐𝒏 𝑫𝒆𝒗𝒊𝒄𝒆",
@@ -233,7 +233,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F+Qb91hnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097MNYBX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097MNYBX8",
     "description": "Facilife Projector Stand Tripod is a strong alternative worth comparing directly against the top pick. High weight bearing projector stand tall: with a maximum load capacity of 22lbs, we did a lot of experiments to increase the load capacity of the projector tripod stand. Sturdy outdoor projector stand: the new metal material makes the tall projector stand tripod lightweight and very strong and sturdy.\n\nSide by side with DECOSIS Projector Stand Tripod Laptop Stands Height Adjustable, the real difference worth noting is height adjustable tripod for projector: the height of the laptop floor stand can be adjusted from 22 inches to 47 inches.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "High weight bearing projector stand tall",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3120gpSpP1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08V4Z3948?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08V4Z3948",
     "description": "Projector Floor Stand is the most affordable pick here that still clears the capability floor for this category. The height of the tripod is adjustable from 46-102 cm (18-40 inches).\n\n360° rotatable head: 360 ° rotating head to help you get the ideal angle, which is the main thing that distinguishes this pick from DECOSIS Projector Stand Tripod Laptop Stands Height Adjustable.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Portable tripod projector stand",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BeNEr5mgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9GRF2PW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9GRF2PW",
     "description": "DECOSIS Projector Stand Tripod Laptop Stands Height Adjustable is a strong alternative worth comparing directly against the top pick. Projector stands add a safety latch, which avoids the danger of falling. It may take you 5-10 min to install according to attached accessories and instructions manual(no extra tool to set up).\n\nSide by side with the other picks in this comparison, the real difference worth noting is the enlarged top tray(15\" x 11\") supports various sized devices, such as projectors, laptops, music players, and dj equipment.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "𝑼𝒑𝒈𝒓𝒂𝒅𝒆𝒅 𝑷𝒓𝒐𝒕𝒆𝒄𝒕𝒊𝒐𝒏 𝑫𝒆𝒗𝒊𝒄𝒆",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zbt6wvtZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MYK3818?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MYK3818",
     "description": "Tossbiss Laptop Tripod on Wheels with 2 Shelves is the priciest pick in this lineup. Mobile 3-in-1 projector stand: designed with a projector tray, laptop tray, and flexible phone holder, this versatile stand keeps your essential devices organized in one convenient setup. Smooth rolling mobility with locking wheels: move your projector setup effortlessly between rooms with 3 detachable swivel wheels.\n\n𝟴'' with the top tray able to tilt up to 𝟭𝟴𝟬° conveniently and the bottom tray able to adjust in height is what tips the choice one way or the other.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Mobile 3-in-1 projector stand",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e8-CLPsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQ31WJ5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQ31WJ5S",
     "description": "Facilife Projector Stand is a strong alternative worth comparing directly against the top pick. High weight bearing projector stand tall: with a maximum load capacity of 22lbs, we did a lot of experiments to increase the load capacity of the projector tripod stand. Sturdy outdoor projector stand: the new metal material makes the tall projector stand tripod lightweight and very strong and sturdy.\n\nSide by side with DECOSIS Projector Stand Tripod Laptop Stands Height Adjustable, the real difference worth noting is height adjustable tripod for projector: the height of the laptop floor stand can be adjusted from 22 inches to 63 inches.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "High weight bearing projector stand tall",
@@ -373,7 +373,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41o3T7ecLjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GW68J6M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GW68J6M",
     "description": "Kereal Laptop Projector Tripod Stand is a strong alternative worth comparing directly against the top pick. Screwless tray design can save much time, you shouldn’t set up 4 screws of tray. The tripod stand comes with a big carrying bag for easy portability and safe storage, which can help you carry the lightweight and compact size bracket easily.\n\nThe metal tripod can be adjusted from 25 inches to 48 inches, the tray can be rotated 180°, and hold it firmly with locking knob, which is the main thing that distinguishes this pick from DECOSIS Projector Stand Tripod Laptop Stands Height Adjustable.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Screwless tray",
@@ -401,7 +401,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41D60kUNFwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFD3P8QH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFD3P8QH",
     "description": "PUTORSEN Universal Projector Stand is a strong alternative worth comparing directly against the top pick. Built from premium carbon steel with a stainless coating, this projector stand delivers solid stability for worry-free use. 75\" using secure clamp-style knobs that lock firmly in place.\n\nWeighing this against DECOSIS Projector Stand Tripod Laptop Stands Height Adjustable, sleek, minimalist l-shape design: designed to blend effortlessly into modern homes and offices ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "Stable & heavy-duty support",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NrjkgBHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS",
     "description": "Rated up to 3,900MB/s over USB4 or 2,700MB/s over Thunderbolt 3/4, with backward compatibility down to USB-C 20/10/5Gbps ports.\n\nUnlike Sabrent's fanless 10Gbps model, this one adds an integrated active cooling fan to sustain performance during large transfers. Optimized for PCIe Gen4 x4 SSDs like Sabrent's own Rocket 4 Plus line, works on both Windows and macOS with no drivers.\n\nHighest USB4 throughput (3,900MB/s) among 40Gbps picks in this cluster. On price, it's actually priced above ACASIS TBU405 Pro 40Gbps NVMe Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Fan adds some operating noise versus fanless competitors.",
     "specs": [
       "Up to 3,900MB/s USB4 / 2,700MB/s TB3-4",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yCHYDUiqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7",
     "description": "Built around the Intel JHL7440 certified chip for true USB4/Thunderbolt 4/3 compatibility with a dual-chip design, plus an integrated cooling fan and precision heat-dissipation holes to prevent thermal throttling under sustained load.\n\nACASIS tested read/write speeds up to 2,805/2,734 MB/s using a Samsung 980 Pro on a MacBook, and it supports 2230/2242/2260/2280 sizes for M1/M2/M3 Mac and PC hosts. Its compact, travel-friendly form factor targets pro users needing a genuine Thunderbolt-certified enclosure, not just a compatible one.\n\nOn the other side, Fan adds some operating noise.",
     "specs": [
       "40Gbps via Intel JHL7440, USB4/TB3/TB4",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4163oKenw5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLV3D3H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLV3D3H6",
     "description": "Adds UGREEN's PWM turbo high-speed fan on top of the same triple heat-dissipation approach (aluminum casing, silicone thermal pad) used in its fanless model, automatically adjusting fan speed to maintain temperature while staying relatively quiet.",
     "specs": [
       "40Gbps via ASM2464PD, active PWM fan",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416G7Dsl3gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VDRTS7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VDRTS7",
     "description": "A transparent PC panel shows the SSD inside, backed by a CNC-machined aluminum body, silent cooling fan, dual-end airflow vents, plus an included thermal pad AND a separate SSD heatsink.\n\nORICO flags specific incompatibilities: Crucial P3 Plus, WD Black SN750, and Samsung 970 EVO Plus aren't fully compatible, and it doesn't support SSDs that already have a heatsink attached since it includes its own. Requires Mac M1/M2 or Intel 12th-gen-or-newer hosts to hit full 40Gbps.\n\nThe real tradeoff against that pick: Explicitly incompatible with some popular SSDs (Crucial P3 Plus, WD Black SN750, Samsung 970 EVO Plus).\n\nOn the other side, Does not support SSDs with a pre-existing heatsink since it ships its own.",
     "specs": [
       "40Gbps, tested 3,700/3,100 MB/s read/write",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3181Im0e4IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FV1PNJ5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FV1PNJ5B",
     "description": "2 NVMe SSDs in 2230-2280 sizes, rated up to 3,187MB/s over the 40Gbps interface. The built-in fan and vent design support up to 4 hours of sustained full-speed operation.\n\nFeatures a transparent back plate showing internal components, and the compact RNE-01 form factor is built to fit in a pocket or bag for mobile professionals. Works across macOS and Windows, supports drives up to 8TB.\n\nOn the other side, Speed varies notably by host system and SSD per Rosewill's own disclaimer.",
     "specs": [
       "Up to 3,187MB/s via ASM2464PD",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-4HRGulQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DL5MF1NM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DL5MF1NM",
     "description": "Built-in cooling fan handles heat dissipation for a shock-resistant, drop-proof aluminum alloy body, though fanxiang notes the fan produces 30-40dB during operation, audible but not loud. Compatible across laptops, desktops, consoles, and select Android OTG phones, backed by 1-year service.\n\nOn the other side, Fan noise (30-40dB) is more audible than fanless alternatives at this speed tier.",
     "specs": [
       "10Gbps, NVMe + SATA dual protocol",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YIvwQWhcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT7GKYTF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT7GKYTF",
     "description": "A 10Gbps enclosure built on the RTL9210C chip supporting both NVMe (M-Key/B+M Key) and B+M Key SATA SSDs in 2230/2242/2260/2280 sizes, with a silent built-in cooling fan paired with an aluminum alloy shell and silicone thermal pad.\n\nSandwich-style tool-free design for quick SSD installation without tools, though it explicitly does not support SSDs with a pre-installed heatsink or B-Key-only SATA/AHCI drives. Works across Windows, macOS, and Linux.\n\nThe real tradeoff against that pick: Does not support SSDs with a pre-installed heatsink.\n\nOn the other side, No B-Key-only SATA or AHCI drive support.",
     "specs": [
       "10Gbps, RTL9210C chip, NVMe + B+M Key SATA",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sz3Zxn6lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZJNFQPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZJNFQPM",
     "description": "Ribbon Cutting Machine is the top pick in this comparison. 85 pounds, making it easy to carry and meet the packing needs in different scenarios. Press and hold the select button to activate lcon mode (continuous cutting mode) for fast, continuous ribbon cutting.\n\nAgainst Scotch Desktop Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Lightweight and portable",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is the most affordable pick here that still clears the capability floor for this category. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nWeighing this against Ribbon Cutting Machine, replaceable core hub holds up to 1 in ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Classic tape dispenser",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YsuU5SmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C",
     "description": "Officemate 2-in-1 Heavy Duty Tape Dispenser is a strong alternative worth comparing directly against the top pick. Accommodates standard 2-inch packing tape and 3/4-inch tape rolls. 5 lb base firmly grips the desk, allowing smooth one-hand dispensing without shifting during use.\n\nRibbon Cutting Machine is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Fits multiple tape sizes",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wIdQ5FIyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FU9SZTY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FU9SZTY",
     "description": "Uline H-150 2-Inch Hand-Held Industrial Side Loading Tape Dispenser is a strong alternative worth comparing directly against the top pick. The side and is very easy to use.\n\nSide by side with Ribbon Cutting Machine, the real difference worth noting is adjustable brake to control tension.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Product type",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RqPKV+jGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PK99NR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PK99NR8",
     "description": "Amazon Basics Packaging Tape Dispenser Gun is a strong alternative worth comparing directly against the top pick. Professional-quality hand-held packing tape dispenser with ergonomic handle. 88-inch tape with 3-inch inner paper core.\n\nAdjustable brake knob controls tape tension and delivery for efficient sealing and low-waste, a detail worth checking closely before choosing between this and Ribbon Cutting Machine.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Professional-quality hand-held packing tape dispenser with ergonomic handle",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VrA3+g8uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BDRZRS5K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BDRZRS5K",
     "description": "Pen- Heavy Duty Packing Tape Dispenser Gun is a strong alternative worth comparing directly against the top pick. Each tape dispenser is designed for 2-inch wide tape rolls with a smooth rolling mechanism and serrated cutting edge, allowing fast and efficient box sealing in warehouse, office, or home use. The set includes durable clear packing tape rolls that adhere strongly to cardboard and shipping materials, helping secure parcels for storage, transport, and logistics operations.\n\nSet next to Ribbon Cutting Machine, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Each tape dispenser is designed for 2-inch wide tape",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O-tILi0PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF6NYMDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF6NYMDS",
     "description": "Simple Trending 6-Tier Paper Tray Organizer is our overall pick in this lineup. 6\"h spacious design holds letter-size documents, files, books and office supplies, keeping your workspace tidy and essentials within easy reach. Built-in rubber feet prevent sliding and secure the organizer in place, while also protecting your desktop from scratches and scuffs during daily use.\n\n6 Tier Paper Organizer with Handle, Construction Teacher Desk Decor, Black is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "6-Tier large capacity storage",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yWUFp9bqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHGZPF35?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHGZPF35",
     "description": "6 Tier Paper Organizer with Handle, Construction Teacher Desk Decor, Black is a strong alternative worth comparing directly against the top pick. Our desk organizer have a variety of colors to choose from, you can pick the right color to match different office styles and make your life more exciting! Feature portable handles and multi-layer stackable slide trays.\n\nThis paper organizer for desk suits office, home, and school, which is the main thing that distinguishes this pick from Simple Trending 6-Tier Paper Tray Organizer.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Stylish supplies organizer storage",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511NqqwTQcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D97DNLRW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D97DNLRW",
     "description": "6 Tray Paper Organizer Letter Tray with Handle is the most affordable pick here that still clears the capability floor for this category. The humanized office organization owns sliding trays and protable handles which tidies up your desktop and is convenient to your office! The paper tray organizer is very suitable for storing books, magazines, letters, and a4 paper.\n\nThe gap between this and Simple Trending 6-Tier Paper Tray Organizer isn't in the essentials, it shows up in our store regard customer satisfaction as our biggest motivation.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Upgraded desk organizer",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rveKpDq9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001603YQU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001603YQU",
     "description": "Rubbermaid Regeneration Letter Tray is a strong alternative worth comparing directly against the top pick. The newest wave in plastic! Holds a4 size documents and folders.\n\nSimple Trending 6-Tier Paper Tray Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Newest wave in plastic",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61WfW0WLsqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG",
     "description": "Marbrasse 6 Tier Paper Organizer Letter Tray is a strong alternative worth comparing directly against the top pick. Unique portable handle design which makes the paper sorter organizer very convenient to move and place where you need it! 6-Tier layered design and large capacity make the paper organizer become an ideal choice for managing all kinds of letter-size letters, paper, books, bills, etc.\n\nAgainst Simple Trending 6-Tier Paper Tray Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "New upgrade design",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZbUdgRaqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNCQWRBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNCQWRBG",
     "description": "Daltack 6-Tier Paper Organizer for Desk with Handle is a strong alternative worth comparing directly against the top pick. The top of this desk file organizer is equipped with handles, and the edges of the handles have been smoothly polished, making them comfortable and convenient to use. This letter tray desk organizer is equipped with complete accessories and comes with a clear and easy-to-understand user manual.\n\nHeld up against Simple Trending 6-Tier Paper Tray Organizer, both cover the basics equally well, what actually separates them is this office desk tray organizer is widely applicable for storing various office supplies.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "6-Tier desktop file organizer",

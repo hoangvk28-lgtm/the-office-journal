@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fSmQekMLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085VYSZ8W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085VYSZ8W",
     "description": "DEXI Anti Fatigue Kitchen Floor Mat Cushioned Standing Runner 70x20 is the top pick in this comparison. 3/4\" Thick cushioning layer effectively relieves foot, knee, back, and shoulder fatigue from standing. Engineered for lasting resilience, this kitchen mat springs back instantly and holds its shape, even after hours of standing.\n\nWeighing this against HappyTrends Kitchen Mats for Floor Cushioned Anti-Fatigue Kitchen Rugs, this kitchen floor mat is waterproof and easy to clean ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Good anti-fatigue effect",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-WJl8PP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SHVJ3F9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SHVJ3F9",
     "description": "HappyTrends Kitchen Mats for Floor Cushioned Anti-Fatigue Kitchen Rugs is a strong alternative worth comparing directly against the top pick. The memory foam kitchen floor mats provide extra large areas for standing in laundry room, kitchen, office, farmhouse, in front of sink or any other high-traffic indoor or outdoor space. Nonslip PVC bottom is manufactured so that they do not move around like other mats while a slight texture on the top makes them slip resistant; rug must be placed on dry surface during use.\n\nAgainst DEXI Anti Fatigue Kitchen Floor Mat Cushioned Standing Runner 70x20, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Extra soft",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517mM+eEdTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X2RP4DG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X2RP4DG",
     "description": "FEATOL Anti Fatigue Mat for Standing Desk & Kitchen Floor is a strong alternative worth comparing directly against the top pick. This anti fatigue mat standing desk office is effective in reducing stress and pressure on feet, knees and lower back over long standing periods. Unique 9/10\" cushion thickness of the standing mat for exceptional comfort and relief from fatigue.\n\nDEXI Anti Fatigue Kitchen Floor Mat Cushioned Standing Runner 70x20 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Anti fatigue standing desk mat",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51upTz97h7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3KV4459?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3KV4459",
     "description": "Kitchen Mats and Rugs Cushioned Anti-Fatigue is a strong alternative worth comparing directly against the top pick. Designed with high-density PVC, this anti fatigue kitchen mat provides exceptional softness while evenly distributing your body weight. Safety comes first with our non-slip kitchen mat.\n\nWeighing this against DEXI Anti Fatigue Kitchen Floor Mat Cushioned Standing Runner 70x20, spills and splatters are no match for this easy clean kitchen mat ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Superior anti fatigue cushioning",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OwRnqRK-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4PNCVGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4PNCVGY",
     "description": "FEATOL Anti Fatigue Mat Industrial is a strong alternative worth comparing directly against the top pick. This anti-fatigue comfort mat is constructed from 9/10 inch advanced high-density memory foam for a superior cushioning experience. Whether you are repairing the car in the garage, working in the factory, standing at the desk, cooking in the kitchen, or washing in the laundry, you can use this kitchen mat.\n\nAgainst DEXI Anti Fatigue Kitchen Floor Mat Cushioned Standing Runner 70x20, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Anti-fatigue standing mat",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jl5+JaRNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001AS9AYI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001AS9AYI",
     "description": "Guardian Floor Protection Anti-Fatigue Mat 24030502-1 Each is the most affordable pick here that still clears the capability floor for this category.\n\nAgainst DEXI Anti Fatigue Kitchen Floor Mat Cushioned Standing Runner 70x20, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Made in united states"
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21G8naUfrnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5WPFCBZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5WPFCBZ",
     "description": "1-Inch Thick Anti-Fatigue Mat for Kitchen and Standing Desk is a strong alternative worth comparing directly against the top pick. Ultimate comfort with 1-inch extra-thick cushioning: experience all-day relaxation with tranquilmoments kitchen mats, engineered with an ultra-comfortable 1” thick cushion. Made with high-density PVC foam, this mat provides strong support and soft cushioning to ease pressure on your back, knees, and joints.\n\nStay safe on your feet with a slip-resistant bottom that grips securely to most floor surfaces, which is the main thing that distinguishes this pick from DEXI Anti Fatigue Kitchen Floor Mat Cushioned Standing Runner 70x20.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Ultimate comfort with 1-inch extra-thick cushioning: experience all-day relaxation with tranquilmoments kitchen mats",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CykymdG9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPQ5ZH5R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPQ5ZH5R",
     "description": "Nisorpa Anti Fatigue Mats Industrial 3' x 6' Ergonomic Standing Mat 15/16\" is the premium option here, positioned above the rest on price. Long-term transportation may cause creases in the anti fatigue mat, please lay the mat flat for a few days after receiving it. Antistatic anti-fatigue ground upper tier made of anti-static PVC material, the middle tier is composed of epdm foam cotton, the bottom tier is conductive rubber, 15/16 inch thick, dimensions is 3 x 6 ft.\n\nAgainst DEXI Anti Fatigue Kitchen Floor Mat Cushioned Standing Runner 70x20, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Long-term transportation may cause creases in the anti fatigue mat",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+EtxwLU5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09G4VGJXP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09G4VGJXP",
     "description": "Homedics Portable Humidifier is the top pick in this comparison. The homedics portable humidifiers for travel have high-frequency technology that converts water into a fine, evenly dispersed cool mist; ideal as a bedroom humidifier, car humidifier, and for on-the-go use. The portable humidifiers for bedrooms are well suited to nighttime use with whisper-quiet operation and built-in color-changing accent light; includes 3 wicks.\n\nTravel Humidifier is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Homedics portable humidifiers for travel have high-frequency technology that converts water into a fine",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Lxzzn-gvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4PDN1C7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4PDN1C7",
     "description": "Travel Humidifier is a low-cost pick that doesn't skip the essentials. This mini humidifier features a highly compact 12 x 11 x 4 cm profile and an innovative tankless system. Cordless 5000mah battery: equipped with a built-in 5000mah rechargeable battery, this portable humidifier provides up to 8 hours of continuous mist on a single charge.\n\nAgainst Homedics Portable Humidifier, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Tankless travel design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Wp+nV30dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFKDYVX4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFKDYVX4",
     "description": "Portable Small Humidifiers for Travel is a strong alternative worth comparing directly against the top pick. Experience superior hydration with nowflair's innovative portable humidifier. Breathe cleaner, feel better with filtered hydration: unlike standard devices, our humidifiers for bedroom feature an advanced water filter, delivering exceptionally pure and clean mist.\n\nWeighing this against Homedics Portable Humidifier, transform your space into a sanctuary of calm ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Dual mist modes for personalized comfort",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ilFHPAMmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYW9BSF1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYW9BSF1",
     "description": "Homedics Portable Ultrasonic Humidifier is a strong alternative worth comparing directly against the top pick. Compact, lightweight design makes it easy to add cool mist humidity at home, in the office, or while traveling. Choose between steady mist or intermittent mist to customize comfort based on your space and preference.\n\nHomedics Portable Humidifier is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Portable cool mist humidifier",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mF47ao4WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4LFKK2Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4LFKK2Y",
     "description": "LUMENA H3X Dual Mist Humidifier is the top-tier pick in this comparison. 4 oz/hr (160ml/hr) of mist.\n\nSet next to Homedics Portable Humidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Features a dual-nozzle system that delivers up to 5.4 oz/hr (160ml/hr) of mist"

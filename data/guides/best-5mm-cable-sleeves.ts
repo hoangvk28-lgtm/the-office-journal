@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5112E3bc+xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJLXHRGK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJLXHRGK",
     "description": "YOUBO 25ft PET Braided Cable Sleeve 3/16 inch(5mm) Wire Protector Cable wrap is our overall pick in this lineup. The pet braided sleeve is crafted from pet material and advanced precision weaving technology. The braided cable sleeve provides a quick, convenient, and time-saving solution to neatly arrange your wires.\n\nSet next to uxcell Black PVC Tube Wire Harness Tubing, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Pet material",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Np1FJooJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919ZXWLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919ZXWLY",
     "description": "Uxcell Black PVC Tube Wire Harness Tubing is a strong alternative worth comparing directly against the top pick. 3/16\" Inner dia, 1/4\" outer dia black PVC tubing for wire sheathing. 10Ft length wire harness tubing for electrical wire protection.\n\nYOUBO 25ft PET Braided Cable Sleeve 3/16 inch(5mm) Wire Protector Cable wrap lands in a similar spot overall, but the deciding factor between the two is 221 Degrees fahrenheit (105 degrees celsius).\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "3/16\" Inner dia",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the priciest pick in this lineup. Our cord protector keeps cat from chewing cables.\n\nSet next to YOUBO 25ft PET Braided Cable Sleeve 3/16 inch(5mm) Wire Protector Cable wrap, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",

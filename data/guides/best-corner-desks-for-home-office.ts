@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gkOR98iVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9Q542SF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9Q542SF",
     "description": "Huuger L Shaped Office Desk with Power Outlets & 3 Drawers is the top pick in this comparison. Our home office desk comes with 4 ac outlets, 1 USB ports, and 1 type-c port, so you can easily charge your devices, plug in your laptop, or connect your lamp without the hassle of finding an available socket. Say goodbye to clutter with 3 spacious fabric drawers.\n\nThe l-shaped design of this corner computer desk is well suited to optimizing your workspace, which is the main thing that distinguishes this pick from PRAISUN 55 Inch L Shaped Office Desk with Power Outlets and Type-C Port.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "L desk with power outlets",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LwPZ6eN8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXXWPZRD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXXWPZRD",
     "description": "PRAISUN 55 Inch L Shaped Office Desk with Power Outlets and Type-C Port is a strong alternative worth comparing directly against the top pick. Stay fully charged with 4 ac outlets, 1 USB port, and 1 type-c port, well suited to your laptop, phone, speakers, gaming console, or desk lamp. 3 Fabric drawers of the computer desk with drawers give you hidden space for notebooks, controllers, pens, and office or gaming accessories, keeping your desktop clean and focused.\n\nHuuger L Shaped Office Desk with Power Outlets & 3 Drawers is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Power up easily with built-in charging station",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A3q0YLcML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ8SSP2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ8SSP2Q",
     "description": "Lufeiya White L Shaped Computer Desk with Drawers & Storage Shelves is a strong alternative worth comparing directly against the top pick. The computer desk includes a built-in power strip with 3 power outlets & 2 USB charging ports for your computer, monitor, gaming gear, pad, phone and other electronic devices. A detailed instruction manual and tool are provided, no other tools required, quick and easy to assemble, about 20 minutes.\n\nSet next to Huuger L Shaped Office Desk with Power Outlets & 3 Drawers, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Safety multifunctional power strip",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PNTa55d1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4XW9167?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4XW9167",
     "description": "Furologee 66” L Shaped Desk with Power Outlet is a strong alternative worth comparing directly against the top pick. Equipped with 3 power outlets and 2 USB charging ports for your electronic devices, the home office desks makes it easy and convenient to charge your smartphone, gaming device or bluetooth device. 2 Movable monitor stands: the office desk features 2 movable monitor stands to meet your need to place 2 monitors in any position.\n\nHuuger L Shaped Office Desk with Power Outlets & 3 Drawers lands in a similar spot overall, but the deciding factor between the two is there are two storage shelves on the right side of the work desk.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Desk with charging station",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B+BLw9GxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42TSHHB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42TSHHB",
     "description": "PRAISUN 61\" L Shaped Desk with Power Outlets & 4 Drawers is a strong alternative worth comparing directly against the top pick. Utilize your corner space and get 2 distinct work zones with this work desk for home office that adapts to your workflow. Steel frame with thick legs and reinforced crossbars of the l shape desk for bedroom offers rock-solid stability.\n\nSet next to Huuger L Shaped Office Desk with Power Outlets & 3 Drawers, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Reversible l desk with storage",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VN9V+4ijL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXPKSPZ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXPKSPZ4",
     "description": "AODK L Shaped Desk Gaming Desk with LED Light & Power Outlet is a strong alternative worth comparing directly against the top pick. This l shaped gaming desk comes with storage shelves, power outlet, light strip, cpu stand, headphone hook and storage bag. Aodk computer desk is equipped with 3 power outlets & 2 USB charging ports for your electronic device.\n\nHuuger L Shaped Office Desk with Power Outlets & 3 Drawers is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Aodk reversible l shape desk",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418legH0hJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7Q93NRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7Q93NRT",
     "description": "PRAISUN 63 Inch L Shaped Desk with Power Outlets and USB-C Port is a strong alternative worth comparing directly against the top pick. This large office desk features a built-in power strip with 4 ac outlets, 1 USB-C port, and a USB-a port, well suited to powering your laptop, tablet, phone, or smart lamp without messy extension cords. 9-inch deep main desk and side table form a spacious l-shape, giving you spacious zones for work, study, or gaming.\n\nSide by side with Huuger L Shaped Office Desk with Power Outlets & 3 Drawers, the real difference worth noting is declutter your workspace with 2 large fabric drawers and an open shelf.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Computer desk with charging station",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MNutsBQsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSKPYGD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSKPYGD6",
     "description": "63\" Farmhouse L Shaped Desk with Drawers & Printer Shelf for Home Office is the top-tier pick in this comparison. The ergonomic monitor stand design provides more extra storage and display area which help you organize your desk and maximize the space, and it can allow for two monitors or laptops. Crafted from high-quality mdf, this l-shaped desk is scratched & dust resistant and easy to clean.\n\nAgainst Huuger L Shaped Office Desk with Power Outlets & 3 Drawers, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Multi-functional storage",

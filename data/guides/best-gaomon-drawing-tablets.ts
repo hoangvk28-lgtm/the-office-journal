@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tK6ge5U3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J",
     "description": "This is a pen display, not a standalone device, requiring a Windows or Mac host to function. 6-inch IPS screen combines 72% NTSC (100% SRGB) color gamut with a pre-installed matte film that reduces glare while mimicking paper texture.\n\nThe battery-free AP50 stylus delivers 8192 pressure levels with tilt support, and eight press keys plus two pen buttons cover most shortcut needs. The box includes a pen holder, eight replacement nibs, a drawing glove, and both USB and AC adapter cables, with a 1-year warranty backing the hardware.",
     "specs": [
       "11.6in FHD IPS, 72% NTSC gamut",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dg0u64kJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZJL6W4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZJL6W4P",
     "description": "A full-glass design with 8 touch keys eliminates the PVC frame on three sides, and the 130% SRGB (92% NTSC) full-laminated screen reduces parallax versus non-laminated displays at this size. An anti-glare film ships pre-applied at the factory to avoid bubbling.\n\nThe battery-free AP32 pen delivers 8192 pressure levels with tilt support, and eight replacement nibs live in the included pen holder. A 1000:1 contrast ratio sharpens image clarity, and the OSD menu (accessed via a 6-second menu button hold) lets you adjust color, hue, and saturation directly on the display.",
     "specs": [
       "21.5in full-laminated, 130% SRGB",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Q8tTJppTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN95RSQ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN95RSQ5",
     "description": "0 wireless connections, covering a full day of intermittent use. The AP519 battery-free pen supports industry-leading 16,384 pressure levels with tilt detection for subtle line variation.\n\nThe center dial specifically focuses on zoom, brush, and scroll functions with dual operating modes, paired with 8 customizable press keys. 45mm, close to real pen-on-paper resistance, and the drawing area ratio switches between 16:10 and 20:10 by default, adjustable further in the driver.",
     "specs": [
       "8x5in area, 16384 pressure levels",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZZ3ivNZXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07R77SNX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07R77SNX9",
     "description": "5x4 inch tablet is built for portability, with a 266 PPS report rate and 5080 LPI resolution packed into a size that fits a laptop bag easily. The battery-free pen delivers 8192 pressure levels with a 10mm pen reading height.\n\nFour rubber feet keep it from slipping during use, and four customizable express keys handle common shortcuts. 12+ support (not iPad or iPhone).",
     "specs": [
       "6.5x4in area, 8192 pressure, 266 PPS",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RIT9l5vjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HQDN7W6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HQDN7W6",
     "description": "25 inch papery-textured active area pairs with the battery-free AP31 stylus at 8192 pressure levels, and two pen-side buttons switch instantly between pen and eraser. Ten press keys cover common shortcuts, customizable per app.\n\nA dedicated touch ring specifically handles canvas zoom, brush adjustment, and page scrolling, a distinct control beyond flat shortcut keys, and it works for left-handed users too. 12+, and specific Android versions (11 through 14), working with Photoshop, Krita, MediBang, and remote-work tools like Zoom and OneNote.",
     "specs": [
       "10x6.25in area, 8192 pressure",

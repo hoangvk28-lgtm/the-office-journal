@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 11 Amazon ratings",
     "reviews": "11 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/211o7kU79XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B84JLVBZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B84JLVBZ",
     "description": "A dedicated wall-mounted design built to be installed rather than adapted from a floor unit, freeing real floor area in a small room where every square foot matters.\n\nFrees all floor area in a tight room.",
     "specs": [
       "Dedicated wall-mounted design",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 3 Amazon ratings",
     "reviews": "3 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41uGnGaebGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MF98MD2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MF98MD2",
     "description": "A more affordable wall-mounted option than the premium pick, useful for a small room on a tighter budget still wanting to free floor space.\n\nThe standout detail is that frees floor area in a small room.",
     "specs": [
       "Wall-mounted design",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "3.7 stars from 7 Amazon ratings",
     "reviews": "7 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ORfA+RcJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJVKNBGN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJVKNBGN",
     "description": "The most affordable wall-mounted option in this guide, appropriate for a very small room where a compact wall unit is sufficient rather than a full-capacity floor purifier.\n\nFrees floor space in a very small room.",
     "specs": [
       "Compact wall-mounted design",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "A compact floor unit like this can sit on a small side table or shelf, achieving some of the same floor-space benefit as wall mounting without the installation and filter-access tradeoffs.\n\nCan sit on a shelf or side table for a similar floor-space benefit. Both are worth keeping in mind before deciding.",
     "specs": [
       "True HEPA H13, 99.97% particulate removal",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 63,485 Amazon ratings",
     "reviews": "63,485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316AtkHoSdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY",
     "description": "If floor space is only a mild concern rather than a hard constraint, this proven budget option offers far more real-world evidence than any dedicated wall-mount pick in this guide.",
     "specs": [
       "True HEPA filtration",

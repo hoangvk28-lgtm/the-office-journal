@@ -166,7 +166,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CH0ulmnKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQR5GMN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQR5GMN4",
     "description": "20,000mAh with 5V, 9V, and 12V DC outputs plus USB and Type-C charging ports, and it's one of the few in this cluster that specifically calls out AVR (automatic voltage regulation) to keep output stable rather than just listing raw capacity.\n\nThe LED battery indicator shows remaining charge at a glance, useful during an extended outage when you're deciding whether to keep the router running or conserve the pack for a security camera instead. SKE markets this as a home-or-travel unit given its slim form factor, but doesn't publish a hard output-wattage ceiling the way TalentCell or CHINTE do.",
     "specs": [
       "20,000mAh with AVR regulation",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312p5-wC-LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF9QS7LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF9QS7LK",
     "description": "A larger-capacity sibling to the 10,000mAh aluminum-housed model in this lineup, this one packs 20,000mAh (74Wh) into the same aluminum-alloy shell and same five-rail layout: 5V USB, 5V DC, 9V DC, and two separate 12V DC outputs, rated for a combined 60W.\n\nHaving two independent 12V DC rails (each sharing a 5A budget) is the practical differentiator here, it's built to run a router and a modem off the same unit simultaneously rather than forcing a choice between one 12V device and the 9V rail. Like its sibling, the battery isn't sold as a standalone spare.\n\n74Wh is a genuine step up from the 37Wh entry model.",
     "specs": [
       "20,000mAh / 74Wh built-in",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31H163wUTgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2K1PL64?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2K1PL64",
     "description": "20,000mAh with six separate protection circuits (overcharge, over-discharge, overcurrent, overload, over-temperature, short-circuit) and a compatibility claim of over 95% with mainstream routers and optical modems. The listing leans on broad device compatibility rather than publishing per-rail current specs the way CHINTE or ALFOINE do.\n\nIt's built and marketed as dual-purpose, router backup at a fixed location and a portable charger for travel, which shows in the compact, bag-friendly form factor. Buyers who need documented per-port current limits for load planning should cross-check the seller listing directly before assuming any specific rail's headroom.\n\nThe standout detail is that claimed 95%+ compatibility with mainstream routers/modems. Balancing that out, no published per-rail current specs.",
     "specs": [
       "20,000mAh battery",

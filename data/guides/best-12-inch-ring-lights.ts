@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fDvi1ZJEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L5VKNWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L5VKNWR",
     "description": "UBeesize 12\" LED Ring Light with 62\" Tripod Stand is the strongest all-around choice here. Equipped with 240 high-efficiency leds, this 10w ring light delivers bright, stable and evenly diffused illumination. Adjust power, color temperature and brightness directly from the responsive touch-control panel.\n\nSet next to Weilisi 12'' Ring Light with Stand 72'' Tall & 2 Phone Holders, 38 Color Modes, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "240 high-efficiency leds",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tR6IYWY9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093128Z2F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093128Z2F",
     "description": "Weilisi 12'' Ring Light with Stand 72'' Tall & 2 Phone Holders, 38 Color Modes is the priciest pick in this lineup. Offers 38 lighting modes with adjustable brightness and speed. A 12'' ring light compatible with most smartphones, providing soft and even illumination.\n\nThe gap between this and UBeesize 12\" LED Ring Light with 62\" Tripod Stand isn't in the essentials, it shows up in patented 72'' tripod made of durable aluminum alloy for stability.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Versatile lighting",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cEHiWl5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C49GZ26V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C49GZ26V",
     "description": "PEYOU 12\" Selfie Ring Light with 73\" Extendable Tripod Stand and Phone Holder is a strong alternative worth comparing directly against the top pick. Use peyou ring light as a floor tripod light, handheld selfie stick, or desk ring light. The 12-inch LED ring light provides wider, softer lighting than standard 10-inch ring lights.\n\nSet next to UBeesize 12\" LED Ring Light with 62\" Tripod Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "3-In-1 ring light with stand",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iqt4Nw0aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083988KK3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083988KK3",
     "description": "TODI 12\" Ring Light with 63\" extendable Tripod Stand is a strong alternative worth comparing directly against the top pick. Upgrade to larger ring 12\" ring light, fits well for all mobile phones between 4''-7'' in width and most thick case. Todi 12\" ring light provides 3-color lighting modes, warm light, cool white, day light, and 10-level brightness from 10%-100%, it is the well suited extra light to take away all the unflattering shadows.\n\nUBeesize 12\" LED Ring Light with 62\" Tripod Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "12\" Large size for phone",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vaG8Y5DoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZ8CKVV8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZ8CKVV8",
     "description": "12 Inch LED Circle Lights is the most affordable pick here that still clears the capability floor for this category. LED lamp adopts lamp chips that deliver even lighting without any dark angles. Circle light features a convenient USB interface design with constant current drive for stable operation.\n\nUBeesize 12\" LED Ring Light with 62\" Tripod Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Consistent illumination quality",

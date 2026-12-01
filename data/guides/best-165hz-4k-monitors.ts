@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is our overall pick in this lineup. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nThe gap between this and LG 32GX850A-B 32\" UltraGear 4K UHD (3840 x 2160) Glossy OLED Gaming Monitor isn't in the essentials, it shows up in immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qxESorodL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQLPNNH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQLPNNH",
     "description": "LG 32GX850A-B 32\" UltraGear 4K UHD (3840 x 2160) Glossy OLED Gaming Monitor is a strong alternative worth comparing directly against the top pick. Experience ultra-sharp visuals and lifelike color on a stunning 32-inch 4K uhd (3840 x 2160) glossy oled display. This ultragear features micro lens array+ technology.\n\nSet next to Dell 27 Monitor S2725QS, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience ultra-sharp visuals and lifelike color on a stunning 32-inch 4K uhd",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AxwdEOsAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR79KXGX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR79KXGX",
     "description": "ASUS ROG XG27UCSR 27 Inch 4K 162Hz USB-C G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 27-Inch 4K (3840 x 2160) gaming monitor with versatile dual mode (4K @ 160 Hz or fhd @ 324 Hz). ) for sharp gaming visuals with high frame rates.\n\nSet next to Dell 27 Monitor S2725QS, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27-Inch 4K (3840 x 2160) gaming monitor with versatile",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zxRMQC0aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD",
     "description": "Samsung 32\" Odyssey (G55C) Series QHD 1000R Curved Gaming Monitor, is a strong alternative worth comparing directly against the top pick. Your gaming world, more lifelike than ever. Experience the next level of heart-pounding gaming; vivid scenes wrap even more tightly around you with the 1000r curved display, filling your peripheral vision and drawing you right into the character's shoes.\n\nAgainst Dell 27 Monitor S2725QS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Boost your reality",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EMp7K3EjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS3LV3WG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS3LV3WG",
     "description": "LG 37G800A-B 37-Inch Ultragear 4K UHD (3840 x 2160) Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Speed meets clarity - ultragear's 37-inch 4K uhd curved gaming monitor delivers stunning native resolution with clarity. Breathtaking uhd clarity, bold colors, and displayhdr 600 brilliance - stunning 4K uhd on a 37” display with up to 95% dci-p3 color coverage.\n\nAgainst Dell 27 Monitor S2725QS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Speed meets clarity - ultragear's 37-inch 4K uhd curved",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413An7mLv8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY",
     "description": "Sceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R is a low-cost pick that doesn't skip the essentials. Seamlessly link your devices to our two HDMI ports and two displayport providing up to 240hz refresh rate, ensuring not only versatile connectivity but also a buttery-smooth visual experience for both work and play. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free.\n\nProtect your eyes and enhance your comfort with blue-light shift technology, a detail worth checking closely before choosing between this and Dell 27 Monitor S2725QS.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Seamless connectivity & performance",

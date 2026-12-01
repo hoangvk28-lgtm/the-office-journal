@@ -174,7 +174,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from 2 Amazon ratings",
     "reviews": "2 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51TKKfxMxNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQM26FB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQM26FB",
     "description": "Felt material doubles as a modest sound-absorbing layer alongside visual privacy, and the included 4 bases with 8 mini crown clips let you configure the fold shape to your desk. Folds flat for storage when not in use.\n\nVery limited review history so far given how new this listing is, weigh the well suited early rating against the small sample size.\n\nIncluded bases and clips for flexible configuration. That said, very limited review history, small sample size.",
     "specs": [
       "16 x 48 inches, felt material",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": "3.6 stars from 7 Amazon ratings",
     "reviews": "7 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51bb1Hf-33L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8B7N5K6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8B7N5K6",
     "description": "A 6-pack of individual panels lets you configure multiple desks or a shared workspace at once, with support feet rather than a fold-hinge design for freestanding stability. Low-cost for outfitting several desks.\n\nLower rating than the other foldable picks in this guide, worth reading recent reviews carefully before buying at volume for a classroom or shared office.",
     "specs": [
       "6 panels, 24\" x 16\" each",
@@ -233,7 +233,7 @@ export const products: GuideProduct[] = [
     "rating": "4.9 stars from 10 Amazon ratings",
     "reviews": "10 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41KEH+uK0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL8CKJMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL8CKJMS",
     "description": "7 inches, more coverage than the smaller multi-panel Eorbow set for a single desk. Very strong early rating, though still on a modest review count.\n\nRetro felt board style suits a classroom or home office aesthetic, folds for storage when not needed.",
     "specs": [
       "47.3 x 15.7 inches, felt board",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 110 Amazon ratings",
     "reviews": "110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Zm-DQqOUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7R7GKQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7R7GKQS",
     "description": "The most affordable pick in this guide by a wide margin, a genuine 3-fold design built for classroom testing use, where simple visual privacy matters more than sound absorption or premium materials.\n\nBalancing that out, no acoustic/sound-absorbing material.",
     "specs": [
       "2-pack, 3-fold design",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 14 Amazon ratings",
     "reviews": "14 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31d7CVpkJCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FYPHYYRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FYPHYYRV",
     "description": "A significant step up in scale and price, this is a full mobile cubicle wall on wheels rather than a desktop panel, useful if you need a movable room-dividing partition rather than a per-desk privacy screen.\n\nStrong early rating, though this is a different product category from the smaller desk-level panels in this guide, priced and sized accordingly.",
     "specs": [
       "3-panel foldable partition, wheeled",

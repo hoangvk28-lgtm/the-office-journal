@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW86XV6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW86XV6",
     "description": "Alex Tech 25ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the top pick in this comparison. Our cord protector keeps cat from chewing cables.\n\nXHF UL Listed 1/2 Inch (13mm) 3:1 Waterproof Heat Shrink Tubing Marine Grade is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/4\"",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Em2Ix0FBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FPDBGYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FPDBGYH",
     "description": "XHF UL Listed 1/2 Inch (13mm) 3:1 Waterproof Heat Shrink Tubing Marine Grade is a strong alternative worth comparing directly against the top pick. Double wall heat shrink tube and lined with glue can better act on the wrapped objects. Shrink tube are mainly used for industrial, ship, wire links, anti-rust and anti-corrosion protection of solder joints, and audio and electrical diy.\n\nAlex Tech 25ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split lands in a similar spot overall, but the deciding factor between the two is you only need to heat it evenly with a hot air blower or a candle to make it shrink.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Better protection",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jHuCQbuQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D75T1W3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D75T1W3D",
     "description": "QWORK Trolling Motor Cable Organizer Sleeve is a strong alternative worth comparing directly against the top pick. Made from thick, flexible, and waterproof neoprene to ensure long-lasting use and superior cable protection. 5 inches; easily trimmed to meet your specific needs (width is fixed).\n\nAlex Tech 25ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split lands in a similar spot overall, but the deciding factor between the two is wraps around cables effortlessly, secured with hook and loop for quick and hassle-free organization.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Durable construction",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zM30WV97L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZPPL7W5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZPPL7W5",
     "description": "Neoprene Cable Sleeve is a strong alternative worth comparing directly against the top pick. 60\" Neoprene cable sleeve for trolling motor wire. Made of thick durable flexible waterproof neoprene material, sturdy, reliable and stable structure, protects your trolling motor cable from the environment.\n\nAlex Tech 25ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split lands in a similar spot overall, but the deciding factor between the two is easy way to protect cables without having to disconnect cables, hoses, etc.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "What you will get",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31T+2fGvShL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVTMM78Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVTMM78Y",
     "description": "CCTIVED 5Ft Neoprene Trolling Motor Cable Sleeve Compatible for Ultrex, is the priciest pick in this lineup. Premium wire shielding prevents costly transducer wires from pinching or slicing while deploying trolling motors, full wiring protection for electronics-heavy saltwater & freshwater fishermen. Prevents snagged marine wiring and bow-deck trip hazards, arranges loose boat cables neatly to form safe clear workspace for professional fishing guides and family recreational boaters.\n\nAlex Tech 25ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "5Ft neoprene trolling motor cable sleeve",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yEf78-F9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6",
     "description": "AGPTEK White Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nAlex Tech 25ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split lands in a similar spot overall, but the deciding factor between the two is the self-closing cable sleeve is made of flame-retardant material.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Wire cover for many cables +easy to cut",

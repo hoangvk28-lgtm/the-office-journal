@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wMooaklBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ45YWL2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ45YWL2",
     "description": "Hillban Acrylic Business Card Holder Wall Mount Office is our overall pick in this lineup. This acrylic business card holder wall mount vertically to a wall, helping free valuable desk and counter space while keeping cards presented at a convenient viewing height for visitors, customers, and staff.\n\nAgainst VELATYVIO Acrylic business card holder Wall mounted business card holder Clear, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Clear acrylic construction",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vhOwu4PSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8ZQTY2W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8ZQTY2W",
     "description": "VELATYVIO Acrylic business card holder Wall mounted business card holder Clear is a strong alternative worth comparing directly against the top pick. 6 x 3 x 3cm. This wall mounted business card holder is made of acrylic material, with a clear appearance, sturdy and durable, not easy to break, and can be used for a long time.\n\nAgainst Hillban Acrylic Business Card Holder Wall Mount Office, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Package contents",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M5qDFCcYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQ369NVV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQ369NVV",
     "description": "TURSTIN Business Card Holder Wall Mount Clear Sticker Display Marketing Holder is the premium option here, positioned above the rest on price. With the complete tools, the acrylic business card holder is easy to install, and it is very firm after installation and easy to disassemble when not in use, great choices for you in daily life.\n\nAgainst Hillban Acrylic Business Card Holder Wall Mount Office, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Business card holder is made of high quality acrylic material",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wKx6NZY1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTM6CPGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTM6CPGF",
     "description": "Lincia 2 Pcs Acrylic Business Card Holder is a strong alternative worth comparing directly against the top pick. Each rack card holder has 8 pieces of pockets, the business card holder measures approx. Each package comes with 2 pieces of clear business card holder, each containing 8 pieces of pockets, equipped with some self-tapping screws and expansion tubes, can satisfy your different usage needs.\n\nHillban Acrylic Business Card Holder Wall Mount Office is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Hard to break",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mMAVLJapL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DF72Z82W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DF72Z82W",
     "description": "Acrylic Business Card Holder is a strong alternative worth comparing directly against the top pick. The calling card holder adopts an angled open design, which is easy to access and convenient for putting in or fetch out cards. Using this clear business card holder can help potential customers find your contact information quickly and easily, which helps to achieve cooperation.\n\nSet next to Hillban Acrylic Business Card Holder Wall Mount Office, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Acrylic business card holder",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GYKe8CNNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDXXKWPJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDXXKWPJ",
     "description": "QWORK Acrylic Business Card Holder Wall Mount, 16 Pockets is a strong alternative worth comparing directly against the top pick. Crafted from durable acrylic material, this business card holder ensures longevity and a crystal-clear display. 75 inches, this holder provides ample space to organize and display a variety of items such as business cards, brochures, postcards, and stickers.\n\nSuitable for various scenarios including homes, classrooms, offices, and libraries, a detail worth checking closely before choosing between this and Hillban Acrylic Business Card Holder Wall Mount Office.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Crafted from durable acrylic material",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Aow3HC3OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKN2MC8X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKN2MC8X",
     "description": "MEION Coffee Mug Warmer for Desk is our overall pick in this lineup. Meion mug warmer offers 4 customizable heat settings (131°f, 149°f, 167°f, and 185°f) and a 1 to 12 hour timer with auto shut-off. Our coffee warmer features a smart gravity sensor that automatically detects the placement of the cup.\n\nSet next to Coffee Mug Warmer and Phone Charger, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Customizable mug warmer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rtYoSJBdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ3Q1LBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ3Q1LBG",
     "description": "Coffee Mug Warmer and Phone Charger is the top-tier pick in this comparison. 5w fast wireless charger and a heated cup warmer in one compact device., 55°c/65°c/75°c) to meet different heating needs.\n\nMEION Coffee Mug Warmer for Desk covers similar ground, though sleek, minimalist appearance fits any desk decor is what tips the choice one way or the other.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "2-In-1 design for dual convenience",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cMANyXNiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYNPC4LP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYNPC4LP",
     "description": "Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. The ikago coffee mug warmer with 1°f precise temperature control fine-tunes your beverage from 100°f to 175°f. Designed with a customizable 1-12 hour timer to match your routine, our desk coffee warmer plate ensures worry-free daily use.\n\nMEION Coffee Mug Warmer for Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Ikago coffee mug warmer with 1°f precise temperature control fine-tunes your beverage from 100°f to 175°f",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CppuHhFVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFTFV7NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFTFV7NV",
     "description": "Coffee Mug Warmer is the best-value option in this roundup, priced lowest without a real capability gap. The intelligent chip maintains a stable temperature of 55°c to prevent reboiling; the 8-hour automatic shutdown and timer reminder function prevent dry burning, ensuring safe use even when unattended. Customizable temperatures are available for tea, coffee, or milk.\n\nSet next to MEION Coffee Mug Warmer for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Intelligent temperature control",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jyE83InjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC3GHCSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC3GHCSH",
     "description": "Coffee Mug Warmer for Desk with 1-12 Hours Timer Auto Shutoff & 3 Temp. Is a strong alternative worth comparing directly against the top pick. Enjoy every sip with this smart coffee mug warmer featuring 3 temperature settings to keep coffee, tea, hot chocolate, milk, or water at the well suited drinking temperature. Choose from low, medium, or high heat to match your beverage preference.\n\nAgainst MEION Coffee Mug Warmer for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Enjoy every sip with this smart coffee mug warmer featuring 3 temperature",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41o33HFMUKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9",
     "description": "House Gem Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. 3 Temperature settings & fast heating: choose 130°f, 150°f, or 176°f to quickly heat coffee, tea, milk, or cocoa and keep it at your preferred temperature. The large high-temperature-resistant glass surface fits most flat-bottom ceramic, glass, and stainless-steel mugs.\n\nSet next to MEION Coffee Mug Warmer for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "3 Temperature settings & fast heating",

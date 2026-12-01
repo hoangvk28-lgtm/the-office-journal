@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "156 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31ll21hyHHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYJR7JLB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYJR7JLB",
     "description": "This clamps directly to the desktop surface itself rather than a fixed frame component, meaning it travels naturally with height adjustment on a standing desk instead of creating interference as the desktop rises and falls.\n\nThe large panel gives real hanging surface for cables and hooks, though it's worth keeping heavier hung items secured well if you adjust height frequently throughout the day.\n\nLarge panel for cables and hanging storage.",
     "specs": [
       "43 x 34 inch metal panel",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "156 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41i2tZZC1xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3TN7G3F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3TN7G3F",
     "description": "The wider version of the same desktop-clamped system, appropriate for a wide standing desk where you want full-width coverage that still moves as one unit with the desktop during height adjustment.\n\nThe extra width adds more weight for the standing desk's motor to lift with each height change, worth checking your desk's weight capacity includes room for this panel plus your usual desktop load.\n\nThe standout detail is that covers a full wide dual-monitor standing desk setup. Balancing that out, adds meaningful weight for the standing desk motor to lift.",
     "specs": [
       "59 x 34 inch metal panel",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "4 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41KLj-p7YnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6K8HR11?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6K8HR11",
     "description": "A large clamp-on panel at a lower price, appropriate for standing desk owners wanting desktop-mounted coverage without paying for a full-featured system with LED lighting.\n\nWith a small review count so far, it's worth confirming the clamp holds securely through repeated height adjustments rather than just static desk use.\n\nClamps to the moving desktop, avoiding fixed-frame interference.",
     "specs": [
       "59 x 35 inch steel panel",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "14 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51v-7P2kqkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVDSJPL5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVDSJPL5",
     "description": "A triple clamp system that grips the desktop at three points, which helps keep hung items more secure during repeated height adjustments than a single clamp would, especially with a shelf and monitor mounts loaded.\n\nBecause it clamps to the desktop itself rather than the frame, it moves as one unit with height changes, though the extra weight from the shelf and mounts should be factored into your desk's lift capacity.\n\nMoves with the desktop, no fixed-frame interference. Both are worth keeping in mind before deciding.",
     "specs": [
       "47 x 31 inch steel panel",

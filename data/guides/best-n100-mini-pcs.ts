@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41IjiC3RdaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZX5DWS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZX5DWS5",
     "description": "Explicitly branded as 0dB fanless, silent operation appropriate for buyers prioritizing quiet as much as this efficient chip's light-task performance.\n\nExplicitly 0dB fanless for silent operation. On price, it's actually priced above GMKtec Mini PC Computers Intel N95 Processor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify this specific spec level matches your actual budget target.",
     "specs": [
       "Intel N150 (upgraded N100)",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41C8DZtap0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFCMGHJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFCMGHJT",
     "description": "An N95 chip closely related to the N100 in the same efficient N-series family, appropriate for buyers wanting a very low-cost light-task machine.\n\n4GHz clock speed for reasonable everyday responsiveness. On the other side, N95 rather than true N100, verify this distinction matters to you.",
     "specs": [
       "Intel N95 (Turbo 3.4GHz)",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/511RCdDwIEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZGRLFLQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZGRLFLQ",
     "description": "Explicitly fanless with Windows 11 Pro included, a well-rounded package for buyers wanting silent operation alongside the included OS license value.\n\nOn the other side, N150 rather than true N100, verify this distinction matters to you.",
     "specs": [
       "Intel N150",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51bh0tba6dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1KCNPQV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1KCNPQV",
     "description": "A more moderately priced fanless N150 option with the same 16GB RAM, 512GB storage, and Windows 11 Pro combination as the pricier alternative above.\n\nThe real tradeoff against that pick: Not suited for video editing or heavy multitasking.\n\nOn the other side, Verify current reviews for build quality confirmation.",
     "specs": [
       "Intel N150",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WgxeHNYYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT68M444?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT68M444",
     "description": "A generous 16GB RAM and 512GB SSD combination on an N150 chip at a more low-cost price than the Windows-Pro-included alternatives.\n\nOn the other side, N150 rather than true N100, verify this distinction matters to you.",
     "specs": [
       "Intel N150 (up to 3.6GHz)",

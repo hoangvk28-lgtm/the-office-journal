@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XITkJM-BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ",
     "description": "4 is the top pick in this comparison. 2ft distance for a 80\" screen. Enhanced clarity and brightness: with 200 ANSI and an 2000:1 contrast ratio, this projector provides sufficient brightness for casual movie watching, kids' shows, or gaming.\n\nMagcubic 2026 Upgraded HY300PRO Mini Projector with WiFi and Bluetooth covers similar ground, though this mini proyector offers flexibility with ceiling mounting, table placement, tripod installation, or 180-degree rotation is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "For the best viewing experience, we recommend",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315yVlhrp8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F53F8DB3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F53F8DB3",
     "description": "Magcubic 2026 Upgraded HY300PRO Mini Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. The 2026 hy300pro projector is 30% smaller than the previous model and 60% more compact than competitors--well suited to travel, work, or outdoor movie nights. The ​portable projector with WiFi and bluetooth streams lag-free streaming from phones, laptops, and consoles.\n\n4, this smart projector offers seamless access to 1,000,000 videos with a single click, eliminating the need for an external tv stick ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Portable & powerful",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Owe4JdZ4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJC2FNVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJC2FNVP",
     "description": "4 is a strong alternative worth comparing directly against the top pick. Allwinner h726 chip and pure android 14 for wireless freedom.\n\n4 lands in a similar spot overall, but the deciding factor between the two is 400 ANSI lumens means watchable brightness, even with the lights.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Your plug-and-play smart cinema",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31G5zuFGnqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1C9FNY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1C9FNY2",
     "description": "4 is a strong alternative worth comparing directly against the top pick. Immerse in a true cinematic experience with this smart projector, featuring native 1080p resolution and robust 8k decoding support. Experience crystal-clear images with 600 ANSI of brightness, cutting through ambient light.\n\n4 lands in a similar spot overall, but the deciding factor between the two is set up your well suited screen in seconds!.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Immerse in a true cinematic experience",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MXqk2drHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G64L1ZWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G64L1ZWL",
     "description": "Magcubic 4K Smart Projector with WiFi and Bluetooth is the priciest pick in this lineup. This 4K smart projector comes with a built-in tv stick for instant access to youtube and 10,000+ streaming apps, no extra devices required. This portable projector achieves fully automatic calibration: autofocus, auto vertical/horizontal keystone correction, and auto screen alignment, all completed in seconds.\n\n4, both cover the basics equally well, what actually separates them is as a projector with WiFi and bluetooth, it delivers ultra-fast dual-band WiFi for buffer-free streaming and lag-free big-screen gaming.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Built-in 4K smart system with voice control",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410Of03A-iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G64GMYH9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G64GMYH9",
     "description": "Magcubic Mini Projector 4K 8K Support is a strong alternative worth comparing directly against the top pick. Upgrade your viewing experience with true 800 ANSI lumens of brightness. Featuring native 1080p full HD resolution, this projector produces crisp, detailed images far beyond standard 720p projectors.\n\n4, the real difference worth noting is powered by the latest smart system with 2gb ram and 16gb built-in storage, this 4K projector gives you direct access to over 8,000 built-in apps, no tv stick or extra devices needed.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Upgrade your viewing experience with true",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312YRbyu8NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTKBMWJL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTKBMWJL",
     "description": "Magcubic Mini Smart Projector 4K Support is a strong alternative worth comparing directly against the top pick. Experience native 1080p with 4K support, delivering clear details and vivid colors. Auto-focus for instant clarity: equipped with auto-focus and auto vertical keystone correction, this portable projector ensures a clear, perfectly aligned image every time.\n\n4 isn't in the essentials, it shows up in brightness for multi-occasions: with 260 ANSI and 10000:1 contrast ratio, this projector provides sufficient brightness for casual movie watching or kids' shows.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Vibrant clarity anywhere",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qvSNlCiZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP2D2238?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP2D2238",
     "description": "Magcubic Mini Projector with WiFi and Bluetooth is the most affordable pick here that still clears the capability floor for this category. It doesn't require fixed installation, allows for flexible adjustment of projection angles, can project onto the ceiling, and is not constrained by the environment offers unparalleled versatility and convenience. The 4K projector with bt connectivity, you can easily connect wireless speakers, headphones, or soundbars to the projector, enhancing the audio quality and creating a more immersive viewing experience.\n\n77bl, compact structure, easy to carry and move is what tips the choice one way or the other.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Doesn't require fixed installation, allows for flexible",

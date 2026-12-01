@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/213uw5hJhlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHGWJ2FF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHGWJ2FF",
     "description": "Its built-in AI Watchdog function automatically detects and restarts connections if data or power transmission issues occur.\n\nCompared to the EmpireTech and CENTROPOWER picks below, this one's specifically stated 6KV lightning protection and 8KV electrostatic discharge protection, combined with a wide -30C to 60C operating range, give it robust electrical protection despite its small size.\n\nBest for buyers who want a compact footprint with high-wattage support and automatic connection recovery.",
     "specs": [
       "4\"x1.3\"x0.8\" compact size, up to 60W total output",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pM3ZiYPjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0876Q888L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0876Q888L",
     "description": "This kit's listing specifically states it carries Ethernet data over just two wires, which can be a spare pair inside existing Cat5e/Cat6 cable, alarm wire, or even coax through included BNC adapters, reaching 2,624ft for data or 1,640ft while also carrying PoE power on the line. 3af/at PoE output to power a connected camera or access point.\n\nCompared to the compact multi-port picks in this comparison, this one's 123mm by 26mm by 26mm aluminum body is specifically sized to fit inside a camera housing, junction box, or pole enclosure reflecting its unique long-distance two-wire technology.\n\nBest for buyers who need to reach extreme distances over existing spare wiring with zero local power at the remote end.",
     "specs": [
       "Up to 2,624ft (data) or 1,640ft (with PoE) over 2 wires",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Ctj9HHrqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RQ569MF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RQ569MF",
     "description": "This extender's listing specifically confirms a passive design requiring no power adapter, splitting a single PoE source into two output ports for powering two PoE devices like IP cameras over one Cat5/6 cable run. Its plug-and-play design requires no configuration whatsoever.\n\nCompared to the CONETCH and 2-Wire picks above, this one's minimal feature set keeps the design and setup as simple as possible, a straightforward option for a basic two-camera splitting need without additional protection or management features.\n\nBest for buyers who want a simple, no-configuration passive splitter for two PoE devices.",
     "specs": [
       "Passive design, no power adapter required",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pufxJlr4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7FZPV3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7FZPV3S",
     "description": "This kit's listing specifically confirms daisy-chaining up to 4 extenders for a total of 400m reach, sold as a 5-pack, delivering genuine per-unit value for buyers who need to extend multiple separate camera runs at once rather than purchasing single units individually. Its auto-detection and protection feature safeguards connected PoE devices from incorrect installation.\n\n3af standard across each of the five included units.\n\nBest for buyers who need to extend multiple separate camera or device runs and want a multi-pack value.",
     "specs": [
       "5-pack, 1-channel each, daisy-chain to 400m",

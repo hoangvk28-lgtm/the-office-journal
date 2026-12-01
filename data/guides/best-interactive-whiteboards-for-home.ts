@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JwAk52DvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL",
     "description": "COOLHOOD's 65-inch board runs an octa-core (4 A73 + 4 A53) processor with Android 13 and 128GB storage, backed by 20-point multi-touch with a 6ms response time and plus-or-minus 1mm precision for smooth annotation and sketching.\n\nAn open app ecosystem with enterprise-grade security lets IT admins install whatever apps a specific deployment needs, and QR-code file sharing speeds up distributing notes without cables. The stand ships separately from the wall mount due to its size, worth planning for before installation day.",
     "specs": [
       "65in 4K, Android 13, 20-point touch",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fDIgxGn+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3MVF134?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3MVF134",
     "description": "EUNIVON's board runs Android 14 on a Cortex-A55 x8 CPU with 8GB RAM, and screencasts from Mac, Windows, IOS, and Android devices or connects via HDMI, with annotation available on top of any shared content.\n\nEnterprise-grade security with fleet management on the smart panel lets IT admins manage information securely across a deployment, and the open app ecosystem covers everything from classroom teaching to home movie watching, a dual-purpose positioning.",
     "specs": [
       "55in 4K, Android 14, Cortex-A55 x8",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O9OscQVSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN",
     "description": "JAV's board carries genuine Google EDLA certification with screen lock and USB password protection for data confidentiality, plus secure wireless file sharing via QR code that doesn't compromise security during collaboration.\n\nAndroid 14 with 8GB RAM and 128GB storage handles heavy workloads, and 4mm anti-glare tempered glass on the 4K touchscreen keeps images bright and sharp with minimal reflections even in brightly lit rooms, with a built-in camera for remote conferencing.",
     "specs": [
       "55in 4K, EDLA-certified Android 14",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5198SyrefwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5Y8W3MD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5Y8W3MD",
     "description": "JASZDOT's 55-inch board runs Android 14 with 8GB RAM and 128GB storage, a genuine 4K UHD panel at over 400 nits brightness with flicker-free eye-care technology, and 20-point infrared touch at plus-or-minus 1mm precision and 6ms response.\n\nConnectivity is unusually thorough: front ports include 2 USB, HDMI, and touch input for quick device swaps, while the rear adds a second HDMI, RS232, and a TF card slot, and the bottom panel adds LAN, VGA, and DisplayPort for a complete multimedia setup.",
     "specs": [
       "55in 4K, Android 14, 400+ nits",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L8G06liXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4",
     "description": "7 billion colors and a 1200:1 contrast ratio, running Android 14 on an A16 processor with 8GB RAM and a generous 256GB of storage, more than most rivals in this comparison.\n\n8mm and 8mm pen tip recognition, and an OPS expansion slot lets buyers add a Windows module later without replacing the whole unit. A built-in 48MP AI camera and microphone round out the collaboration hardware.",
     "specs": [
       "55in 4K, 256GB storage, 60-point touch",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IMwS-nZ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYLDWZ2G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYLDWZ2G",
     "description": "YCKJNB's board combines a 13MP built-in camera, 8-array microphones, and dual 20W speakers specifically tuned for video conferencing, alongside a 4K UHD touchscreen with stable infrared 20-point multi-touch for sensitive, precise annotation.\n\nThe open app ecosystem lets buyers install whatever software fits their use case, including using the board as a children's whiteboard or home movie display outside work hours. Wireless screen projection supports up to 4 simultaneous users with reverse touch control available.",
     "specs": [
       "65in 4K, 13MP camera, 8-mic array",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nBQQUqa7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBLBH7VW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBLBH7VW",
     "description": "The 55-inch version of YCKJNB's board shares its larger sibling's 13MP camera, 8-array microphones, and dual 20W speaker setup tuned for video conferencing, in a size better suited to smaller huddle rooms or home offices.\n\nThe same 20-point infrared multi-touch, open app ecosystem, and 4-user wireless screen projection with reverse touch control carry over from the 65-inch model, just at a smaller physical footprint.",
     "specs": [
       "55in 4K, 13MP camera, 8-mic array",

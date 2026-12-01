@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cQ9TMpGzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C274RZCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C274RZCH",
     "description": "This stand's 360 lb weight capacity is the highest structural rating in this comparison, backed by an extra wooden support base specifically engineered for long-lasting stability, giving genuine confidence for a large 65 inch TV plus additional tabletop equipment.\n\nIts two layers of display space behind glass doors, combined with height-adjustable shelves and side cabinets, provide organized storage for a larger media collection, and the waterproof surface with an exquisite sealing process addresses a durability concern glass-door furniture doesn't always account for.\n\nBest for buyers who want the highest weight capacity and a waterproof, durable glass cabinet finish.",
     "specs": [
       "Fits TVs up to 65\", 360 lb weight capacity",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ksPOEJBvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2M5G1P8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2M5G1P8",
     "description": "This is the only pick in this comparison with app-controllable LED lighting, letting you customize brightness and set the mood for game nights, movie streaming, or general ambiance directly from your phone rather than a basic remote-only control.\n\nIts vintage grid glass doors with black metal handles bring a more classic farmhouse aesthetic than the LINSY HOME pick's cleaner glass panels, and built-in cable cutouts keep wiring concealed across its two glass display cabinets.\n\nBest for buyers who specifically want app-controllable LED ambiance lighting alongside classic vintage-grid glass door styling.",
     "specs": [
       "Fits TVs up to 65\", LED lights controllable via app or remote",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S209Fev7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8T1XHYV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8T1XHYV",
     "description": "This is the only pick in this comparison rated for TVs up to a full 80 inches, with a 70 inch wide by 16 inch deep tabletop and 200 lb weight capacity that scales well beyond the 65 inch ratings on the farmhouse-style picks above.\n\nIts modern low-profile 22 inch height design specifically suits wall-mounted TVs and contemporary interiors rather than the taller farmhouse aesthetic, and a full-width platform base plus multiple cable holes keep the setup clean and stable even at this larger scale.\n\nBest for buyers with an 80 inch TV or larger living room who want a modern, low-profile design rather than a farmhouse cabinet look.",
     "specs": [
       "Fits TVs up to 80\", 200 lb weight capacity",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51u70ADyvXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKWY78GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKWY78GD",
     "description": "For buyers exploring this $200-ceiling comparison who want to save significantly, this AUXSOUL pick still supports TVs up to 80 inches at a mid-century modern aesthetic, roughly $60-80 less than the pricier picks in this guide.\n\nIts two-door cabinet design with height-adjustable shelves provides organized storage for media equipment, and pine tapered legs add a genuine mid-century design element distinct from the farmhouse or modern-block aesthetics of the other picks here.\n\nBest for buyers who want 80 inch TV compatibility at a significantly lower price than the pricier picks in this comparison, in a mid-century modern style.",
     "specs": [
       "Fits TVs up to 80\", 110 lb weight capacity",

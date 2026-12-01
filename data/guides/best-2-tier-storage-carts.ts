@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E4bxqO5HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXXFD3NJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXXFD3NJ",
     "description": "2 Tier Small Rolling Cart Metal with Wheels is our overall pick in this lineup. This versatile rolling cart is well suited to the kitchen, bathroom, office, or craft room, helping organize essentials within easy reach. Designed with deep baskets to prevent items from falling, this 2 tier storage cart maximizes storage while optimizing floor space.\n\nHeld up against 2 Tier All-Metal Rolling Cart, both cover the basics equally well, what actually separates them is built with premium steel and reinforced \"h\"-shaped dual columns, this 3 tier rolling cart offers exceptional stability with an impressive 120-lb total capacity (41 lbs per shelf).\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Versatile rolling cart is well suited to the kitchen, bathroom",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414HL9ksPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDGN9C8F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDGN9C8F",
     "description": "2 Tier All-Metal Rolling Cart is a strong alternative worth comparing directly against the top pick. This 2 tier rolling storage cart has multiple functions which can be used anywhere you want it to be such as office, bathroom, kitchen, art studio, salon, garden, garages, laundry rooms hobby and craft areas and so on. Equipped with 4 wheels (2 lockable) and handle design make it easy & convenient to keep the serving cart roll it around to anywhere you need or place in a permanent place.\n\nThe utility storage cart is made of 100% all steel, the maximum loading capacity of each shelf is 20 lbs, a detail worth checking closely before choosing between this and 2 Tier Small Rolling Cart Metal with Wheels.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Multifunctional storage",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+23XLZ71L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXZWMXCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXZWMXCC",
     "description": "2-Tier Expandable Rolling Pantry Cart with Wheels is a strong alternative worth comparing directly against the top pick. This rolling pantry organizers features a flexible expandable structure, easily adjusting to fit pantry size, from narrow pantry floors to spacious pantry floors. The can organizer for pantry comes with all the necessary parts, tools and detailed assembly instructions in the package.\n\nAgainst 2 Tier Small Rolling Cart Metal with Wheels, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Expandable design for customized pantry storage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bf6DPllqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9RRJBT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9RRJBT",
     "description": "5\" x is a strong alternative worth comparing directly against the top pick. Constructed from lightweight yet durable polypropylene that resists rust, dents, stains, and scratches, ensuring long-lasting performance in industrial and professional settings. Spacious 3\" deep shelves with integrated side rails help keep tools and equipment secure during transport, reducing spills and improving organization.\n\nWeighing this against 2 Tier Small Rolling Cart Metal with Wheels, smooth-rolling 5\" casters for easy maneuvering equipped with four non-marring casters (2 swivel, 2 fixed) for smooth, quiet movement across shop floors while protecting surfaces ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "500 Lb heavy-duty load capacity designed for demanding work",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412slmregNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXXBNH5V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXXBNH5V",
     "description": "2 Tier Small Rolling Cart Metal with Wheels is a low-cost pick that doesn't skip the essentials. This versatile rolling cart is well suited to the kitchen, bathroom, office, or craft room, helping organize essentials within easy reach. Designed with deep baskets to prevent items from falling, this 2 tier storage cart maximizes storage while optimizing floor space.\n\nThe other picks in this comparison covers similar ground, though built with premium steel and reinforced \"h\"-shaped dual columns, this 3 tier rolling cart offers exceptional stability with an impressive 120-lb total capacity (41 lbs per shelf) is what tips the choice one way or the other.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Versatile rolling cart is well suited to the kitchen, bathroom",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414tMhSd7QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7LG24T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7LG24T",
     "description": "Ufriandz 2 Tier Metal Rolling Utility Cart with Wheels Under Desk Storage Cart is a strong alternative worth comparing directly against the top pick. Ufriandz small under desk storage cart has a built-in handle + 4 side hooks, acting as a versatile rolling storage organizer for bathroom, laundry room, kitchen, pantry room and office. This small rolling cart organizer features upgraded lockable wheels (2) for 360° smooth, quiet movement, no jamming on carpets/uneven surfaces.\n\nThis 2 tiered utility cart with wheels is rigid steel (sturdier than plastic), with breathable mesh baskets to prevent falling and spoilage, ideal for damp bathroom essentials, which is the main thing that distinguishes this pick from 2 Tier Small Rolling Cart Metal with Wheels.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "2 Tier rolling cart",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319XGbdcTBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD9TB95V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD9TB95V",
     "description": "LIWNYRK 2 Tier Short Rolling Cart with Wheels for Under Desk Storage & Pantry is a strong alternative worth comparing directly against the top pick. The liwnyrk under desk rolling cart features two tiers and a large basket, offering ample storage while taking up minimal space.\n\n2 Tier Small Rolling Cart Metal with Wheels lands in a similar spot overall, but the deciding factor between the two is this 2-tier utility cart is built with rigid metal, resisting bending and warping to ensure long-term structural integrity and reliable everyday use.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Multi-functional small rolling cart with handle",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RgVdxQ+pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0199R9WH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0199R9WH6",
     "description": "5-Inch Extra Wide Service Utility Cart is the premium option here, positioned above the rest on price. Avoid rust, chips, and dents with an easy-to-clean surface for simple maintenance. 5-Inch non-marring casters provide effortless and smooth mobility without scuffing surfaces.\n\nHeld up against 2 Tier Small Rolling Cart Metal with Wheels, both cover the basics equally well, what actually separates them is convenient push handle includes a variety of smaller compartments along with a cup-holder for additional storage.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Two",

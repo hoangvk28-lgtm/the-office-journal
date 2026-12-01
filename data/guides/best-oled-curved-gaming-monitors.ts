@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ntQSLkfRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N",
     "description": "Alienware 34 240Hz QD-OLED Curved Gaming Monitor is the top pick in this comparison. Our expansive 34\" qd-oled monitor delivers seamless speed, and super smooth motion with intuitive function and connectivity. Evolve your field of view with wqhd and an 1800r curve, combined with qd-oled's color range and clarity that easily immerses you in any world.\n\nSet next to msi MAG 321CUP QD-OLED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultrawide immersion for elite gameplay",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bvldgIvYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXZP328?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXZP328",
     "description": "Msi MAG 321CUP QD-OLED is a strong alternative worth comparing directly against the top pick. 03 ms (gtg) response time for a supreme vesa clearmr 9000 motion clarity rating; an elite graphene heatsink (fanless) enhances panel durability. 0 to help prevent burn-in, ai supported software (smart crosshair), console modes & game assistance; pip/pbb compatible; features a 3-way adjustable stand (vesa 100mm).\n\nAlienware 34 240Hz QD-OLED Curved Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Msi mag 321cup qd-oled curved gaming monitor combines 10-bit",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eNywviIdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV27X9K7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV27X9K7",
     "description": "LG 34GS95QE 34-inch Ultragear OLED Curved Gaming Monitor WQHD 1440p 800R 240Hz is a strong alternative worth comparing directly against the top pick. With a large 34” display, 21:9 aspect ratio and a dramatic curved oled screen, you’ll feel like you’re actually in the game. 800R curved screen - this ultragear oled monitor's dramatic and steep 800r curve draws you in with game play by extending the periphery to feel like you're surround by the action.\n\nAlienware 34 240Hz QD-OLED Curved Gaming Monitor lands in a similar spot overall, but the deciding factor between the two is 240Hz refresh rate - gear up for smooth gameplay with an ultra-fast 240hz oled display.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Large 34” display",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413An7mLv8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY",
     "description": "Sceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R is a strong alternative worth comparing directly against the top pick. Seamlessly link your devices to our two HDMI ports and two displayport providing up to 240hz refresh rate, ensuring not only versatile connectivity but also a buttery-smooth visual experience for both work and play. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free.\n\nAlienware 34 240Hz QD-OLED Curved Gaming Monitor covers similar ground, though protect your eyes and enhance your comfort with blue-light shift technology is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Seamless connectivity & performance",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MBWdo4noL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8LFHH4D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8LFHH4D",
     "description": "5in Curved 4K 3840x2160 QD-OLED 240Hz Gaming Monitor X32 X is a strong alternative worth comparing directly against the top pick. With a display of these mammoth-like proportions, everything must look good. Boasting a dci-p3 99% color gamut and vesa displayhdr true black 400 (min.\n\nSide by side with Alienware 34 240Hz QD-OLED Curved Gaming Monitor, the real difference worth noting is for blazing-fast gameplay that defies expectations, look no further.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Oled makes all the difference",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X7rUGJQ+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDC2JBYG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDC2JBYG",
     "description": "LG 34GX900A-B 34-Inch Ultragear WQHD (3440 x 1440) OLED Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Freesync premium pro & g-sync compatible - say goodbye to screen tearing and stutter.\n\nSet next to Alienware 34 240Hz QD-OLED Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "240hz oled gaming monitor that’s ahead of the (800r)",

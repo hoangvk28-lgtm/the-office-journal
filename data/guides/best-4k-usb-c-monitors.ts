@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41f7dOeOBuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6PCXZ79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6PCXZ79",
     "description": "A genuine 3840x2160 4K IPS panel at a highly competitive price, appropriate for buyers wanting true 4K resolution without paying professional-monitor prices.\n\n4 or newer before assuming full 4K at 60Hz over the single cable.\n\nHDR support for richer contrast. 4 or newer for full 4K at 60Hz.",
     "specs": [
       "27-inch true 4K (3840x2160) IPS panel",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51BiaZGDKRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQPSX5CR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQPSX5CR",
     "description": "A true 4K UHD ProArt panel with explicit Mac compatibility focus and professional color calibration, appropriate for buyers doing color-sensitive creative work.\n\nThe premium price reflects genuine professional-grade calibration alongside 4K resolution and HDR, worth it specifically for color-critical work.\n\nProArt color accuracy for professional color work. Both are worth keeping in mind before deciding.",
     "specs": [
       "27-inch true 4K UHD IPS panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "A high 120Hz refresh rate at true 4K resolution, appropriate for buyers wanting both sharp detail and smooth motion, whether for creative work or casual gaming.\n\n4 or newer support before assuming full 4K at 120Hz.",
     "specs": [
       "27-inch true 4K UHD IPS panel",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51jrQ-g06ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4DCTPDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4DCTPDL",
     "description": "6-inch size, appropriate for buyers wanting high-resolution detail on the go.\n\n125% SRGB coverage exceeds standard color gamut, a genuine bonus for creative work while traveling.\n\n125% SRGB coverage exceeds standard color gamut. 6 inches requires significant display scaling for readable text.",
     "specs": [
       "15.6-inch true 4K portable panel",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41grMODJbhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR2222FL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR2222FL",
     "description": "A portable true 4K panel with an exceptionally wide 145% SRGB color coverage, appropriate for buyers wanting vivid color alongside sharp resolution while traveling.\n\nIntegrated speakers avoid needing separate travel audio equipment, a genuine convenience for portable creative or media use.\n\n6 inches requires significant display scaling for readable text.",
     "specs": [
       "15.6-inch true 4K UHD portable panel",

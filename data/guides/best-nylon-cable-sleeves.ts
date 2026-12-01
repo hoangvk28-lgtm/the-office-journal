@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mPu+LBWmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C53N6HGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C53N6HGF",
     "description": "5 Inch Id is our overall pick in this lineup. Our rope sleeve is mainly made of nylon, so it has the characteristics of wear resistance, flame retardant, strong, not easy to break, and can be applied for a long time. Our hydraulic hose protector is tightly woven, soft and dust resistant, which can help to prevent the hose from wear and tear, very practical, bringing you convenience.\n\nAgainst sdidzad Heat Shield Hose Sleeve, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Long time to use",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gnjuRIxfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H49JM2QK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H49JM2QK",
     "description": "Sdidzad Heat Shield Hose Sleeve is the best-value option in this roundup, priced lowest without a real capability gap. This nylon braided wire harness wrap is made from wear resistant material designed to withstand friction, abrasion, and daily exposure within engine bays and other automotive environments. This cable protection cover helps reduce damage caused by rubbing, vibration, and contact with surrounding components, supporting longer service life for wires, hoses, and fluid lines.\n\n5 Inch Id, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "25Mm protective wire harness sleeve",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC",
     "description": "Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\n5 Inch Id, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\n5 Inch Id, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/2\"",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074GM1PK1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074GM1PK1",
     "description": "100ft - 1/4 inch PET Expandable Braided Sleeving, Black, Alex Tech Braided is a strong alternative worth comparing directly against the top pick. Our cable sleeving protects and prolongs the life of wires. Cut braided sleeving with a hot knife to prevent fraying, if a hot knife is not available, make sure to melt the edges with another heat source (example: close to the flame from a lighter).\n\n5 Inch Id is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/4\"",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wVJM1foNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BYC7Q8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BYC7Q8N",
     "description": "6ft Braided Cable Sleeve Expandable Wire Sheathing(Black) is a strong alternative worth comparing directly against the top pick. 6 ft in total, comes with 120 pieces of heat shrink tubings, sufficient quantity and different sizes can meet your different demands. These braided wire loom are flexible, convenient and practical, can protect and prolong the life of wires, easy to install.\n\n5 Inch Id, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "What you will get",

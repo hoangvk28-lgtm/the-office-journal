@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M0u6MJkZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4DFL9L5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4DFL9L5",
     "description": "Funny Garbage Can Fire Pen Holder 300 Sticky Notes -Gag Gifts for Coworkers is the top pick in this comparison. Includes a funny garbage can-shaped pen holder + 300 sheets of sticky notes for notes, reminders, or doodles. Comes with a cute mini raccoon figurine peeking out of the \"trash\" for a playful touch.\n\nSide by side with Sticky Note Dispenser, the real difference worth noting is great white elephant gag gift or practical supply for coworkers, men, or women.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Funny garbage can-shaped pen holder + 300 sheets of sticky notes for notes",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31i744t4E9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT7TVPYN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT7TVPYN",
     "description": "Sticky Note Dispenser is a strong alternative worth comparing directly against the top pick. 15 inches, it’s compatible with most 3*3 inch sticky note pads. Its back is covered with a 2mm-thick magnet, allowing it to be used on refrigerators, bookshelves, desks, and any metal surface.\n\nFunny Garbage Can Fire Pen Holder 300 Sticky Notes -Gag Gifts for Coworkers is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Organize your desk space",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CGK86VdQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1B7LPQ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1B7LPQ7",
     "description": "SKYDUE Small Desk Organizer with Sticky Notes Holder, Pen Holder for Desk is a strong alternative worth comparing directly against the top pick. 3 Compartments with built-in sticky notes holder: keep your pens, pencils, scissors, paper clips, and sticky notes neatly organized. Crafted from thick, high-quality plastic with smooth matte finish.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "3 Compartments with built-in sticky notes holder",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yqSd5CluL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BG7Y7NLL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BG7Y7NLL",
     "description": "Kamehame Black Sticky Note Holder is a strong alternative worth comparing directly against the top pick. Multi purpose - kamehame sticky note organizer not only holds a large number of sticky notes, but also office stationery such as pens and rulers.\n\nSet next to Funny Garbage Can Fire Pen Holder 300 Sticky Notes -Gag Gifts for Coworkers, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "High quality material - our note box is made of silicone",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZmyREgHtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DPF5SRD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DPF5SRD",
     "description": "Bostitch Office Konnect Sticky Note Holder + Business Card Stand is the best-value option in this roundup, priced lowest without a real capability gap. Holds sticky notes, business cards + other like-shape items. Easy-grab slot makes dispensing notes or cards a breeze.\n\nWeighing this against Funny Garbage Can Fire Pen Holder 300 Sticky Notes -Gag Gifts for Coworkers, can be docked to the konnect cord management rail or used alone ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Holds sticky notes, business cards + other like-shape items",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JZpRtQn6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3CJH1MN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3CJH1MN",
     "description": "HBlife Acrylic Pen Holder for Desk is a strong alternative worth comparing directly against the top pick. Made of transparent, high-quality acrylic, this pen holder is both sturdy and easy to clean, unlike metal, it won't bend or deform. Equipped with 4 non-slip pads on the base, the pencil holder stays firmly in place and protects your desktop from scratches.\n\nAgainst Funny Garbage Can Fire Pen Holder 300 Sticky Notes -Gag Gifts for Coworkers, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Crystal-clear acrylic material",

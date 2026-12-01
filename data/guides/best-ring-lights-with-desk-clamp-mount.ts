@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Gvf-8IhNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXPJZ93B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXPJZ93B",
     "description": "Upgrade Ring Light Overhead Camera Phone Mount for Desk is the top pick in this comparison. Ultra-flexible overhead ring light with stand -this ring light delivers soft, even lighting that flatters your subject and eliminates harsh shadows. Versatile lighting for photos & videos -this overhead camera mount desk ring light features 3 color modes (warm, natural, cool) and 10 brightness levels for each, giving you 30 total options to match any setting.\n\nAgainst GARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Ultra-flexible overhead ring light with stand -this ring light delivers soft",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tPr8wi2oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLNFNCQ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLNFNCQ5",
     "description": "GARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp is the most affordable pick here that still clears the capability floor for this category. 2-inch extended LED desk lamp that lights your entire setup. No need to occupy your socket, this small lamp for desk with a long 50-inch USB power cord can be easily powered up from your computer, desktop, laptop, power bank, wall adapter, and more.\n\nAgainst Upgrade Ring Light Overhead Camera Phone Mount for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Extra-wide illumination for full desk coverage",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wHoKqPVIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDKM2YSV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDKM2YSV",
     "description": "InnoGear Overhead Phone Mount Ring Light with Stand for Desk Canvas Lamp is a strong alternative worth comparing directly against the top pick. The ring light is USB-powered. Effortless 360° phone rotation: achieve the ideal angle effortlessly with a fully rotatable overhead phone mount offering 360° horizontal rotation and 180° tilt.\n\nSide by side with Upgrade Ring Light Overhead Camera Phone Mount for Desk, the real difference worth noting is simplify your workflow with the wireless remote shutter, compatible with ios and android devices.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Ring light is USB-powered",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VeRQTGk1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G431GSRZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G431GSRZ",
     "description": "UBeesize 12’’ Overhead Ring Light for Desk with Phone Mount is a strong alternative worth comparing directly against the top pick. Capture well suited top-down videos for cooking, crafts, and tutorials without holding your phone. Bigger 12” light, better results: larger than standard 10” ring lights, providing wider, softer illumination for more professional-looking videos.\n\nSet next to Upgrade Ring Light Overhead Camera Phone Mount for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Overhead shooting made easy",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z5ZNaiB+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYT4KB4N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYT4KB4N",
     "description": "UBeesize 10\" Ring Light with Overhead Phone Mount for Content Creation is a strong alternative worth comparing directly against the top pick. The ring light, cantilever stand, phone clamp, and base can all be flexibly adjusted at various angles. Meet your lighting requirements with a selection of 3 distinct colors: cool white, warm, and daylight, each with 10 brightness levels.\n\nUpgrade Ring Light Overhead Camera Phone Mount for Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Adjustable at any angle in 1 second",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tRSTCx7ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9KZXWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9KZXWR",
     "description": "2\" Desk Ring Light with Stand is a strong alternative worth comparing directly against the top pick. 42in, this desk lighting makes your workspace or webcam setup optimal coverage. 180° Adjustable light head -ring light for laptop with lighting head can 180° adjust angle, like top-down easy to use for video recording, live streaming, reading, baking etc.\n\nHeld up against Upgrade Ring Light Overhead Camera Phone Mount for Desk, both cover the basics equally well, what actually separates them is packing list -1*ring light for desk with metal c-clamp, 1*adapter.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Soft & uniform desk lamps for office -weilisi full-screen",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PwL18mfHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X3KMYW2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X3KMYW2",
     "description": "LenTok Overhead Tripod Mount for Camera Webcam Ring Light is a strong alternative worth comparing directly against the top pick. This tripod mount is with a 1/4 inch universal thread head, super wide compatibilities. This mount accessory kit comes with a 1/4 screw ball head and a phone holder; the smartphone holder side and bottom has 1/4 inch screw hole.\n\nSet next to Upgrade Ring Light Overhead Camera Phone Mount for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "With 1/4 inch screw head",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Gv6SVxpYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8CM9DGG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8CM9DGG",
     "description": "NEEWER Extendable Camera Desk Mount with Ball Head is a strong alternative worth comparing directly against the top pick. Extendable from 17”/43cm to 40”/102cm, this 3 sections (22/25/28mm tube diameter) telescopic stand offers a wide height range for flexible gear positioning. Suitable for desks up to 2\"(5cm) in thickness, the desk mounted c clamp is a space saving tool to support the stand while keeping your desk/table clean and tidy.\n\nUpgrade Ring Light Overhead Camera Phone Mount for Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Telescopic metal stand",

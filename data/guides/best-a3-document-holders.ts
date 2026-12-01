@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pLCZPk1dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDGNKS8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDGNKS8C",
     "description": "3 Pieces A3 11 x 17 inch Expandable File Folder with Handle Expandable Folders is the strongest all-around choice here. Triple-pack convenience & crystal-clear visibility: get organized instantly with this set of 3 heavy-duty black a3 folders. Safeguard your important a3 documents, photos, and projects with tear-resistant, waterproof, thickened plastic that actively repels stains, moisture, and damaging creases.\n\n3 Pcs 11 x 17 Inch Expandable Tabloid Size Document Folder with Label A3 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Triple-pack convenience & crystal-clear visibility",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SmNqQ7fYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVW21DQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVW21DQL",
     "description": "3 Pcs 11 x 17 Inch Expandable Tabloid Size Document Folder with Label A3 is a strong alternative worth comparing directly against the top pick.\n\nSet next to 3 Pieces A3 11 x 17 inch Expandable File Folder with Handle Expandable Folders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "See full specifications on the product listing"
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+XoUW7sAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY18NHZZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY18NHZZ",
     "description": "Pendancy Dark Green Folder Bag with Handle is a strong alternative worth comparing directly against the top pick. Mesh zipper bag weight 90g. It has two compartments, mesh zipper pouch is translucent, easy to identify your items inside, no need to open the bag, saves your time.\n\nThe gap between this and 3 Pieces A3 11 x 17 inch Expandable File Folder with Handle Expandable Folders isn't in the essentials, it shows up in collapsible & soft material isn't stiff so you can easily bend or fold it for storage.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Lightweight and easy to carry",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XaXc8XtfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXWQPX3J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXWQPX3J",
     "description": "Document Holder, A3 Document Bag, Waterproof Oxford Cloth with PU Liner is a strong alternative worth comparing directly against the top pick. 52 inch), providing generous space for all your important files, documents, and papers, keeping them organized and easily accessible. Ideal for professionals, students, or anyone who needs to carry important files, this briefcase-style tote bag serves as an excellent organizer for meetings, travel, or daily commutes.\n\n3 Pieces A3 11 x 17 inch Expandable File Folder with Handle Expandable Folders is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Spacious storage",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+TN1TNltL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FC4BGDR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FC4BGDR",
     "description": "Enyuwlcm PU Leather A4 File Folder Document Holder Waterproof Portfolio is a strong alternative worth comparing directly against the top pick. This leather envelope folder surface made by PU leather which waterproof and easy to take in hand or in your backpack. 78inch expanding width which suitable for a4 paper, letter size file.\n\nSet next to 3 Pieces A3 11 x 17 inch Expandable File Folder with Handle Expandable Folders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Stylish and attractive",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vTYJ5+1LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7B6LSDD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7B6LSDD",
     "description": "6 inch is a strong alternative worth comparing directly against the top pick. Generously-sized & durable - our mesh zipper bag a3 is made from high-quality material, ensuring these large mesh bags offer long-lasting reliability. Vibrant variety - each set includes 5 zippered pouches for organization in 5 distinct colors.\n\n3 Pieces A3 11 x 17 inch Expandable File Folder with Handle Expandable Folders lands in a similar spot overall, but the deciding factor between the two is ample space for storage - need mesh zipper pouch bags large enough for bulky items?.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Generously-sized & durable - our mesh zipper bag a3 is made from high-quality material",

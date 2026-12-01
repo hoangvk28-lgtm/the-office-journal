@@ -43,7 +43,7 @@ export const products: Budget50Headphone[] = [
     battery: "60h (ANC off) / 43h (ANC on)",
     waterproof: "IPX4",
     imageUrl: `${BASE}/01-tozo-ht2-headphones.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B07KY8G9NM?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B07KY8G9NM",
     whyItWorks:
       "Hybrid ANC at $40 is the exception, not the rule; uses a genuine feedforward plus feedback microphone combination reducing ambient noise by up to 35dB; 60 hours of battery without ANC or 43 hours with ANC on; wireless charging case at this price is rare; 32-preset app EQ for tuning; memory foam ear cups with protein leather for extended wear; the clearest value play in the under-$50 over-ear category.",
     tradeoffs: [
@@ -79,7 +79,7 @@ export const products: Budget50Headphone[] = [
     battery: "57h with Speed Charge",
     waterproof: "N/A",
     imageUrl: `${BASE}/02-jbl-tune-520bt-headphones.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B0C1HGKNG7?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0C1HGKNG7",
     whyItWorks:
       "3, lightweight at 140g, folds flat; clear vocals with punchy bass tuning; USB-C charging.",
     tradeoffs: [
@@ -110,7 +110,7 @@ export const products: Budget50Headphone[] = [
     battery: "60h per charge",
     waterproof: "N/A",
     imageUrl: `${BASE}/03-soundcore-life-q10-headphones.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B085D88GVW?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B085D88GVW",
     whyItWorks:
       "5mm AUX cable so headphones still work when battery runs out; Hi-Res Audio certified 40mm drivers reproduce up to 40kHz; fast charge delivers 3 hours from 5 minutes of charging; best over-ear wireless headphone under $40 for all-day desk use without ANC.",
     tradeoffs: [
@@ -141,7 +141,7 @@ export const products: Budget50Headphone[] = [
     battery: "N/A",
     waterproof: "N/A",
     imageUrl: `${BASE}/04-audio-technica-ath-m20x-headphones.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B00HVLUR18?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B00HVLUR18",
     whyItWorks:
       "Entry-level model in Audio-Technica's professional Monitor series used in recording studios worldwide; 40mm rare earth magnet drivers produce flat neutral sound that reveals audio as recorded, not with artificial bass emphasis; closed-back design provides excellent passive isolation without any ANC; no battery to charge or die during long sessions; best-sounding headphone in this guide for desk use; for music production, podcasting, or critical listening at $49.",
     tradeoffs: [
@@ -172,7 +172,7 @@ export const products: Budget50Headphone[] = [
     battery: "60h total (11h earbuds + 49h case)",
     waterproof: "IPX5",
     imageUrl: `${BASE}/05-soundcore-p40i-earbuds.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B0CQXG17RL?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CQXG17RL",
     whyItWorks:
       "3; the meaningful step up from the Soundcore P20i at $20.",
     tradeoffs: [
@@ -203,7 +203,7 @@ export const products: Budget50Headphone[] = [
     battery: "30h per charge",
     waterproof: "N/A",
     imageUrl: `${BASE}/06-edifier-w600bt-headphones.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B099J9T6CY?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B099J9T6CY",
     whyItWorks:
       "Multipoint Bluetooth is the key differentiator; stays connected to laptop and phone simultaneously, switching automatically when a call comes in; balanced rather than bass-heavy sound signature makes it more versatile for podcasts, music, and calls; Edifier has a stronger reputation for driver quality than generic budget brands; USB-C charging; foldable design.",
     tradeoffs: [
@@ -233,7 +233,7 @@ export const products: Budget50Headphone[] = [
     battery: "36h per charge",
     waterproof: "N/A",
     imageUrl: `${BASE}/07-skullcandy-hesh-evo-headphones.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B0CBLLJTTN?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CBLLJTTN",
     whyItWorks:
       "5mm AUX cable AND an extra USB-C charging cable in the box; most competing headphones include neither; for students who lose cables or want a backup, having two cables from the factory is practical; 36h battery covers a full week of 4-hour daily use; Skullcandy build quality and brand reliability; USB-C charging; folds flat.",
     tradeoffs: [

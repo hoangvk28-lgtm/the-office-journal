@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319yaePbgIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082SN2YFL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082SN2YFL",
     "description": "Oversized Blue Light Blocking Glasses for women Square Gold Metal Frame is the strongest all-around choice here. Dollger's anti-blue light lenses can filter 90% of harmful blue light, which comes from computer / mobile / tv blue radiation. Materials-this vintage square blue light blocking glasses is made of reinforced alloy metal frame, soft silicon nose pads, durable metal hinge, all the details ensure you a well suited performance.\n\nSet next to Bossace 2 Pack Retro Small Oval Blue Light Glasses Women Slim Frame, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Blue light blocker len",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lk9euByuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5VQTPV3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5VQTPV3",
     "description": "Bossace 2 Pack Retro Small Oval Blue Light Glasses Women Slim Frame is a strong alternative worth comparing directly against the top pick. Bossace glasses transcend mere functionality; their elegant, polished design adds a touch of sophistication to any ensemble, allowing you to protect your eyes while expressing your impeccable taste.\n\nOversized Blue Light Blocking Glasses for women Square Gold Metal Frame is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Relieve eye strain & promote better sleep",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NLDBX7cLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDFYRV2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDFYRV2H",
     "description": "Breaksun Fashion Oval Glasses for Women Men Retro Round Tortoise Frame Blue is a strong alternative worth comparing directly against the top pick. Classic oval frame with side temples with metal rivets, it's a combination of modern classic style and vintage chic. The lenses of these tortoiseshell round anti-blue light glasses show some blue reflection in the light and are not completely transparent.\n\nOversized Blue Light Blocking Glasses for women Square Gold Metal Frame is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Retro round glasses",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21W1DzlTxHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSF85XQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSF85XQT",
     "description": "SODQW Office-Siren Blue Light Glasses for Women Y2K Style is the top-tier pick in this comparison. Stylish eye care - balanced blue light filtration without compromising your look. Striking design - whether you're outdoors or indoors, this y2k-inspired eyewear will turn heads.\n\nThe gap between this and Oversized Blue Light Blocking Glasses for women Square Gold Metal Frame isn't in the essentials, it shows up in premium materials - made from lightweight PC materials, these glasses are as light as a feather.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Stylish eye care - balanced blue light filtration without compromising your look",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I3SyN0wXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XL9MFZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XL9MFZQ",
     "description": "Gaoye Round Blue Light Blocking Glasses is a strong alternative worth comparing directly against the top pick. Blue light blocker with uv400 lenses help you block harmful blu ray & uva/uvb, which must have for tv, video, PC, phone or other digital screen. Extremely durable and super light, you can barely feels its presence, suitable to wear for a long time.\n\nSide by side with Oversized Blue Light Blocking Glasses for women Square Gold Metal Frame, the real difference worth noting is suitable for all face type.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Anti blue light glasses",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31z1yGAglTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PXQFLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PXQFLD",
     "description": "TIJN Olisa Blue Light Blocking Glasses for Women Men, Retro Oval Frame Bluelight is a strong alternative worth comparing directly against the top pick., Tijn blue light glasses feature upgraded lens technology that remains clear while effectively filtering harmful blue light and uv light, reducing eye strain from tvs, computers, and digital devices.\n\nOversized Blue Light Blocking Glasses for women Square Gold Metal Frame is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Lens width 49mm",

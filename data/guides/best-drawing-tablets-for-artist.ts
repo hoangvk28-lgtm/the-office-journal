@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QUDvbQX0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF",
     "description": "Wacom's EMR battery-free pen technology is the industry benchmark other brands still get measured against, and the wired Intuos Small delivers that pen-on-paper feel without needing to charge a stylus. Every purchase includes real creative software and access to Wacom's online training, a genuine value-add most budget tablets skip entirely.\n\nAs a screenless pen tablet, it maps to your existing monitor rather than adding a second display, keeping the setup simple and the price low. Wacom backs it with over 40 years in the category, which shows up in driver maturity and long-term software compatibility.",
     "specs": [
       "Wired USB, EMR battery-free pen",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ksr0Ee8BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P82FSFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P82FSFW",
     "description": "The V3 revision keeps the 10x6 inch papery-textured active area with 16384-level passive stylus technology, a more affordable pressure system that still scales line weight with pen pressure accurately. Eight customizable express keys handle eraser, zoom, and undo shortcuts.\n\n0+, Chrome OS 88+, and Linux, working with Photoshop, Illustrator, ZBrush, and other major creative software. USB to USB-C connectivity with included adapters keeps setup straightforward for laptops, desktops, Chromebooks, and tablets alike.",
     "specs": [
       "10x6in area, 16384-level passive stylus",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hEzYb5kkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2",
     "description": "25 inch working area gives real room to work in, and the battery-free PW100 stylus supports plus-or-minus 60 degrees of tilt for genuine shading gestures, not just line weight. Twelve programmable press keys plus sixteen soft keys is an unusually deep shortcut set for this price tier.\n\nThe symmetrical design supports left-handed use via a 180-degree driver rotation, and phones connect over OTG (though iPhone/iPad are not supported, and Samsung Galaxy S-series cursor display has a known limitation). Compatible with Windows, macOS, Android, and Linux via Xorg specifically, not Wayland.",
     "specs": [
       "10x6.25in area, 12+16 hot keys",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FbOAc2veL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7",
     "description": "The stylus here runs a genuine 16,384 pressure levels, double the 8192 still common at this price point, with 60 degrees of tilt and no battery or charging required. Eight customizable shortcut keys sit on both sides for right- and left-handed layouts.\n\n0 and above through the XPPen Tools app, which adapts to different phone aspect ratios automatically. At just 8mm thin, it packs into a bag easily, and the box includes a stand, glove, and both USB-C and USB-A cables for broad host compatibility.",
     "specs": [
       "16,384 pressure levels, 60° tilt",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tK6ge5U3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J",
     "description": "This is a pen display, not a standalone device, requiring a Windows or Mac host to function. 6-inch IPS screen combines 72% NTSC (100% SRGB) color gamut with a pre-installed matte film that reduces glare while mimicking paper texture.\n\nThe battery-free AP50 stylus delivers 8192 pressure levels with tilt support, and eight press keys plus two pen buttons cover most shortcut needs. The box includes a pen holder, eight replacement nibs, a drawing glove, and both USB and AC adapter cables, with a 1-year warranty backing the hardware.",
     "specs": [
       "11.6in FHD IPS, 72% NTSC gamut",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bXstrX4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD",
     "description": "Full-laminated construction combines the glass and screen directly, targeting virtually no parallax, and the FHD display covers 88% NTSC (Adobe RGB ≥91%, SRGB ≥123%) across a 178-degree viewing angle. Sixty degrees of tilt support means shading adjustments happen by tilting the pen, not fighting software settings.\n\nA single red dial handles zoom, brush size, and canvas flip in one control, positioned for natural drawing posture, backed by eight customizable shortcut keys. The battery-free stylus runs 16,384 pressure levels at a low initial activation force and 220 RPS report rate, with a multifunctional case doubling as a stand and holding eight replacement nibs.",
     "specs": [
       "13.3in full-laminated, 16,384 pressure",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IiG1s0SSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31",
     "description": "0 brings genuine 16,384 pressure sensitivity with 2g initial activation force, and the thin nib with tilt auto-alignment specifically targets reduced parallax versus older Huion generations. 0 with nano-etching cuts glare and image noise while keeping the paper-textured surface intact.\n\n709 and 90% Adobe RGB. 7mm profile, it's portable despite the screen.",
     "specs": [
       "16,384 pressure levels, ΔE<1.5 factory calibrated",

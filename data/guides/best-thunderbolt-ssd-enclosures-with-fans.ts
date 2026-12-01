@@ -142,7 +142,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yCHYDUiqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7",
     "description": "Built around the Intel JHL7440 certified chip for true USB4/Thunderbolt 4/3 compatibility with a dual-chip design, plus an integrated cooling fan and precision heat-dissipation holes to prevent thermal throttling under sustained load.\n\nACASIS tested read/write speeds up to 2,805/2,734 MB/s using a Samsung 980 Pro on a MacBook, and it supports 2230/2242/2260/2280 sizes for M1/M2/M3 Mac and PC hosts. Its compact, travel-friendly form factor targets pro users needing a genuine Thunderbolt-certified enclosure, not just a compatible one.",
     "specs": [
       "40Gbps via Intel JHL7440, USB4/TB3/TB4",
@@ -170,7 +170,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415akCu3nZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF5SV2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF5SV2L",
     "description": "4-or-higher SSD is needed to exceed 3,000MB/s). The smart cooling fan auto-starts at 55°C and stops at 40°C, with a manual override via a 1-second button hold.\n\n0, but ACASIS explicitly states it is NOT compatible with Thunderbolt 3 devices. Ships with the 80Gbps cable, silicone stoppers, an SSD size adapter, and thermal pads.",
     "specs": [
       "Up to 6,000MB/s via JHL9480, USB4 V2.0/80Gbps",
@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WJG9IpSOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS1P13VY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS1P13VY",
     "description": "0, and explicitly not compatible with Thunderbolt 3 devices. Ships with the same accessory kit: 80Gbps cable, silicone stoppers, SSD size adapter, and thermal pads.",
     "specs": [
       "Up to 6,000MB/s via JHL9480, USB4 V2.0/80Gbps",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LWoUFub-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWC16GK6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWC16GK6",
     "description": "Combines the Intel JHL9480 and RTL9210B chipset for PCIe Gen5 SSD support at up to 80Gbps, transferring 100GB in about 15 seconds, which MOKiN says is 6-7x faster than a 10Gbps reader. A unique LCD screen shows real-time temperature status (Normal/Medium/High) and fan speed.\n\nThe active fan starts at 40°C across three speed levels (Low/Medium/High) to prevent thermal throttling. 0, though 80Gbps specifically requires a Thunderbolt 5 port and cable.",
     "specs": [
       "Up to 80Gbps via JHL9480+RTL9210B, PCIe Gen5",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NrjkgBHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS",
     "description": "Rated up to 3,900MB/s over USB4 or 2,700MB/s over Thunderbolt 3/4, with backward compatibility down to USB-C 20/10/5Gbps ports.\n\nUnlike Sabrent's fanless 10Gbps model, this one adds an integrated active cooling fan to sustain performance during large transfers. Optimized for PCIe Gen4 x4 SSDs like Sabrent's own Rocket 4 Plus line, works on both Windows and macOS with no drivers.",
     "specs": [
       "Up to 3,900MB/s USB4 / 2,700MB/s TB3-4",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416G7Dsl3gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VDRTS7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VDRTS7",
     "description": "A transparent PC panel shows the SSD inside, backed by a CNC-machined aluminum body, silent cooling fan, dual-end airflow vents, plus an included thermal pad AND a separate SSD heatsink.\n\nORICO flags specific incompatibilities: Crucial P3 Plus, WD Black SN750, and Samsung 970 EVO Plus aren't fully compatible, and it doesn't support SSDs that already have a heatsink attached since it includes its own. Requires Mac M1/M2 or Intel 12th-gen-or-newer hosts to hit full 40Gbps.",
     "specs": [
       "40Gbps, tested 3,700/3,100 MB/s read/write",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mRfxzGifL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP9GYKVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP9GYKVX",
     "description": "UGREEN notes Thunderbolt 5 cables and interfaces are required to actually reach 80Gbps, and Thunderbolt 3 hosts specifically need macOS 15 or higher.\n\nAluminum body plus a built-in cooling fan (activating only above 40°C) manage heat during sustained transfers. 0 M-Key/(M&B)Key NVMe SSDs up to 8TB, explicitly not B-Key or (M&B)-Key SATA NGFF drives.",
     "specs": [
       "Up to 7,000MB/s via JHL9480, requires TB5 for full speed",

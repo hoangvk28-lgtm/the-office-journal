@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317FmTvsnKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLPZSVLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLPZSVLY",
     "description": "GE 6,000 BTU DOE Portable Air Conditioner for Small Rooms up to 250 Sq Ft is the top pick in this comparison. Cool bedrooms, offices, and studio apartments up to 250 sq ft with 6,000 BTU doe SACC cooling power. Use as a powerful portable ac unit, three-speed fan, or dehumidifier to reduce humidity and provide enhanced comfort on muggy days.\n\nHeld up against GE 8,000 BTU Portable Air Conditioner for Small Rooms up to 150 sq ft. (5,100, both cover the basics equally well, what actually separates them is an easy‐to‐read LED display and full‐function remote let you adjust temperature, mode and fan speed from anywhere in the room.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Fast, effective cooling for small rooms",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Blwjoa43L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HDQMTRC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HDQMTRC",
     "description": "GE 8,000 BTU Portable Air Conditioner for Small Rooms up to 150 sq ft. (5,100 is a strong alternative worth comparing directly against the top pick. Ge 8,000 BTU portable air conditioner is designed to efficiently cool small rooms up to 150 sq ft; easy window installation kit with no cutting required included so you can start cooling right away; 5,300 BTU SACC. Built-in air conditioning, two fan speeds, and dehumidifying capabilities provide flexible and optimal home comfort; ideal for bedroom, guest room, office or studio apartment.\n\nUnder most room conditions, the ac will evaporate any water the unit collects while cooling, so there�s no need to drain or collect excess water, a detail worth checking closely before choosing between this and GE 6,000 BTU DOE Portable Air Conditioner for Small Rooms up to 250 Sq Ft.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Ge 8,000 BTU portable air conditioner is designed",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21CD7xeJbDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HD9X1JJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HD9X1JJ",
     "description": "GE 11,000 BTU Portable Air Conditioner for Medium Rooms up to 450 sq ft. (7,800 is a strong alternative worth comparing directly against the top pick. Filter type : easy access permanent mesh. Built-in air conditioning, two fan speeds, and dehumidifying capabilities provide flexible and optimal home comfort.\n\nSide by side with GE 6,000 BTU DOE Portable Air Conditioner for Small Rooms up to 250 Sq Ft, the real difference worth noting is under most room conditions, the ac will evaporate any water the unit collects, so there�s no need to drain excess water.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Delivers 11,000 BTU (7,800 BTU SACC) cooling capacity",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-NKifmhSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRWH8C1N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRWH8C1N",
     "description": "GE 8,000 BTU Smart Portable Air Conditioner is the priciest pick in this lineup. This 8,000 BTU doe SACC portable ac unit quickly cools bedrooms, apartments, and living rooms up to 350 sq ft, with a space‐saving design that fits easily without taking up much floor space. Use as a powerful air conditioner, three-speed fan, or dehumidifier to reduce humidity and provide enhanced comfort on muggy days.\n\n3\" high, which is the main thing that distinguishes this pick from GE 6,000 BTU DOE Portable Air Conditioner for Small Rooms up to 250 Sq Ft.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "8,000 BTU doe SACC portable ac unit quickly cools",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E2RKFh16L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453",
     "description": "GrowthWing 14,000 BTU Smart WiFi Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Control your ac anytime through the app, voice commands, or the included remote.\n\nHeld up against GE 6,000 BTU DOE Portable Air Conditioner for Small Rooms up to 250 Sq Ft, both cover the basics equally well, what actually separates them is the self-evaporating system reduces the need for manual drainage, providing up to 72 hours of drainage-free cooling in most environments.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "12,000 BTU ASHRAE cooling power, an upgraded compressor",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RBo4JlWDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VSP8PJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VSP8PJ",
     "description": "BLACK+DECKER Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 8,500 BTU (5,100 BTU SACC) portable air conditioner combines an air conditioner, dehumidifier and fan for all your cooling & ventilation needs in rooms up to 350 sq. Our room air conditioners provide fast, effective cooling for up to 350 sq.\n\nGE 6,000 BTU DOE Portable Air Conditioner for Small Rooms up to 250 Sq Ft lands in a similar spot overall, but the deciding factor between the two is featuring a top-mounted control panel with LED display, this ac unit for bedroom allows you to easily manage your indoor air conditioner settings for personalized comfort.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Three-in-one ac unit",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GDG31afML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV",
     "description": "14,000 BTU Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Summer electric bills shouldn't make you sweat twice. Most portable air conditioners sound like a constant conversation in your room.\n\nHeld up against GE 6,000 BTU DOE Portable Air Conditioner for Small Rooms up to 250 Sq Ft, both cover the basics equally well, what actually separates them is start cooling before you walk through the door.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Cool the heat, not your bills",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bIDxoPUFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NWKLW8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NWKLW8N",
     "description": "Frigidaire 8,000 BTU Portable Air Conditioner is the most affordable pick here that still clears the capability floor for this category. Effortlessly cool any space with this compact and lightweight air conditioner, featuring caster wheels that allow you to easily move the unit room-to-room whenever you need it. Enjoy more cooling flexibility with custom temperature settings and two different fan speeds, ideal for spaces up to 350 sq.\n\nSleep mode gradually adjusts the temperature overnight for enhanced comfort, quiet operation, and energy savings, while dry mode removes excess moisture from the air to create a more peaceful environment, a detail worth checking closely before choosing between this and GE 6,000 BTU DOE Portable Air Conditioner for Small Rooms up to 250 Sq Ft.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Portable design",

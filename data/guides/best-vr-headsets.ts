@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/216WKbDsFSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Z7KGTVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Z7KGTVW",
     "description": "Meta Quest Pro is the strongest all-around choice here. Meta quest pro unlocks new perspectives in work, creativity, and collaboration. Multitask with ease with multiple resizable screens so you can organize tasks, work on new ideas or message with your friends.\n\nShare your true emotions and reactions with real time natural avatar expressions, which is the main thing that distinguishes this pick from HTC Vive Focus Vision, Mixed Reality and PC VR Headset + Controllers.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Meta quest pro unlocks new perspectives in work",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kGuOz+jCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDRLX7V4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDRLX7V4",
     "description": "HTC Vive Focus Vision, Mixed Reality and PC VR Headset + Controllers is a strong alternative worth comparing directly against the top pick. The vive focus series offers standalone and PC vr experiences. Immerse yourself in low-latency viveport and steamvr gameplay.\n\nHeld up against Meta Quest Pro, both cover the basics equally well, what actually separates them is connect in vrchat like never before.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "All-in-one vr solution",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KTYshbc+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHC2P7NB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHC2P7NB",
     "description": "HTC Vive Focus Vision Wired Bundle, XR Headset with DisplayPort PC VR is a strong alternative worth comparing directly against the top pick. Immerse yourself in low-latency viveport andsteamvr gameplay.\n\nSide by side with Meta Quest Pro, the real difference worth noting is 3D spatial audio: hearing is believing.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Personalize your fit",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MMPTYoYwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6YYW3PB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6YYW3PB",
     "description": "Pimax Crystal Light VR Headset for PC is a strong alternative worth comparing directly against the top pick. 6 million pixels, enjoy the pinnacle of clarity. Display, supporting local dimming and HDR, achieving high contrast and vivid colors.\n\nWeighing this against Meta Quest Pro, glass aspheric lens, providing edge-to-edge clarity and reducing distortion ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "2880 X 2880 per eye resolution and 16.6 million pixels",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319PFtNQZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP",
     "description": "TECKNET VR Headset for Phone with Bluetooth Controller is a strong alternative worth comparing directly against the top pick. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Comes with a responsive bluetooth controller for precise operation.\n\nMeta Quest Pro is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31azpEwrHiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV",
     "description": "TECKNET VR Headset for Phone is a low-cost pick that doesn't skip the essentials. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes.\n\nAgainst Meta Quest Pro, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 3D experience",

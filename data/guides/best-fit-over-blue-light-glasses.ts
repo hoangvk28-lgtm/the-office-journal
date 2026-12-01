@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OJ25lpEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FYNPFLSM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FYNPFLSM",
     "description": "ANDWOOD Fit Over Blue Light Blocking Glasses for Women Men Fitover Computer TV is our overall pick in this lineup. Gaming can lead to lots of blue-light exposure and eye strain. Relieve eye fatigue computer glasses limit your blue-light exposure and alleviate eye strain and generally tired eyes from extended use of digital devices.\n\nThe path to fewer headaches starts with less eye strain during the day, a detail worth checking closely before choosing between this and Eyekepper Blue Light Blocking Glasses for Woman Men, Amber Fit over, Blockers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Improve sleep",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hj9xB57ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DBPPTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DBPPTG2",
     "description": "Eyekepper Blue Light Blocking Glasses for Woman Men, Amber Fit over, Blockers is a strong alternative worth comparing directly against the top pick. Computers, phones, tablets, and gaming screens are part of everyday life, creating long periods of screen light exposure. Eyekepper fit over blue light blocking glasses feature oversized orange tinted amber lenses designed to provide wider coverage during screen use.\n\nAgainst ANDWOOD Fit Over Blue Light Blocking Glasses for Women Men Fitover Computer TV, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Digital screen light exposure challenge",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31o3rAtluyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZTWLHN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZTWLHN",
     "description": "99% Blue Light Glasses for Women is a strong alternative worth comparing directly against the top pick. Viewbetter uses anti-blue light lenses, which are more effective at blocking blue light than ordinary lenses. These blue light filter glasses block harmful light emitted from electronic devices, letting you enjoy reading, watching tv and other activities in bed without disrupting your sleep cycle.\n\nSet next to ANDWOOD Fit Over Blue Light Blocking Glasses for Women Men Fitover Computer TV, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Anti-blue light lenses alleviate eye strain",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31G6PC7xZfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVGHB18P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVGHB18P",
     "description": "HAOLOTA Blue Light Blocking Glasses Men Women Fit-Over Amber Lens is a strong alternative worth comparing directly against the top pick. Haolota blue light blocking glasses are crafted with premium materials at an affordable price. Engineered with targeted filtration, these lenses block 380nm, 520nm of harmful blue light and 280nm, 400nm of uva/uvb rays.\n\nANDWOOD Fit Over Blue Light Blocking Glasses for Women Men Fitover Computer TV is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Haolota blue light blocking glasses are crafted with premium materials at an affordable price",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31y02yUqblL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QYZ8J7B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QYZ8J7B",
     "description": "LVIOE Fit Over Blue Light Blocking Glasses and Computer Eyewear- Wear is a strong alternative worth comparing directly against the top pick. Our computer glasses block harmful blue light and improve eye health by reducing fatigue. No color difference, bring you a good visual experience.\n\nHeld up against ANDWOOD Fit Over Blue Light Blocking Glasses for Women Men Fitover Computer TV, both cover the basics equally well, what actually separates them is we can fully understand that it is difficult to find a pair of suitable sunglasses without trying.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Computer glasses block harmful blue light and improve eye health by reducing fatigue",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MtrLr0EbS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0983ZWQGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0983ZWQGM",
     "description": "Yogo Vision Fit Over Blue Light Blocking Glasses and Computer Eyewear Wear is a strong alternative worth comparing directly against the top pick. Our computer glasses block harmful blue light and improve eyes health by reducing fatigue. No color difference, bring you good visual experience.\n\nANDWOOD Fit Over Blue Light Blocking Glasses for Women Men Fitover Computer TV lands in a similar spot overall, but the deciding factor between the two is we can fully understand that it is difficult to find a pair of suitable sunglasses without trying.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Computer glasses block harmful blue light and improve eyes health by reducing fatigue",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,090 Amazon ratings",
     "reviews": "13,090 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "The KYY is a sensible everyday portable monitor: a 15.6-inch 1080p IPS panel, two USB-C ports and a mini-HDMI input, a cover that doubles as a stand at two fixed angles, and a 1.7 lb weight.\n\nIt was one of the lower-priced monitors here at the time of writing. The cover stand offers only two angles, and mini-HDMI needs a specific cable.",
     "specs": [
       "Panel: 15.6\" 1080p IPS",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 11,984 Amazon ratings",
     "reviews": "11,984 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/5130Dsp2DML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "The MNN is the least expensive monitor here, about $50 at the time of writing: a 15.6-inch 1080p 60Hz panel with dual USB-C, HDMI, several display modes and an HDR mode.\n\nAn HDR mode on a budget panel is unlikely to match true HDR displays, and brightness isn't stated.",
     "specs": [
       "Panel: 15.6\" 1080p, 60Hz",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 10,899 Amazon ratings",
     "reviews": "10,899 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OlDMVIAEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ",
     "description": "The EVICIV offers the largest screen here, 18.5 inches, at 120Hz with FreeSync and a listed 125% sRGB color range, plus full-size HDMI, dual USB-C, a 75mm VESA mount and a 360-degree bracket.\n\nIts size makes it less portable, closer to a compact desk monitor you can move.",
     "specs": [
       "Panel: 18.5\", 120Hz, FreeSync",
@@ -128,7 +128,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,226 Amazon ratings",
     "reviews": "1,226 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41bfhtn2lOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9XR3G4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9XR3G4",
     "description": "The ARZOPA 16-inch 2.5K is the sharpest option here with a clear resolution: 2560 x 1600 on a 16-inch 16:10 panel, rated at 350 nits and 123% sRGB, weighing 1.46 lb, with USB-C and HDMI.\n\nIts refresh rate isn't stated in the summary, so assume 60Hz unless the listing says otherwise.",
     "specs": [
       "Panel: 16\" 2560 x 1600",
@@ -160,7 +160,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,768 Amazon ratings",
     "reviews": "1,768 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/511XKdZvQQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFRQFGML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFRQFGML",
     "description": "The InnoView pairs a 16-inch panel with 120Hz and 100% sRGB, at a lower price than the other 2.5K monitors at the time of writing, with dual USB-C and HDMI and a lightweight stand.\n\nThe listing gives 2160 x 1600, an unusual figure that may be a typo for 2560 x 1600; confirm before buying. A power adapter isn't included, which you may need for HDMI use.",
     "specs": [
       "Panel: 16\", 120Hz",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31y1n0H2EtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW",
     "description": "The cocopar 15.6-inch is a straightforward 1080p 60Hz monitor with an 85% sRGB listing, full-size HDMI, dual USB-C and VESA mounting holes, useful for fixing it to an arm.\n\nIt cost about as much as the higher-spec InnoView at the time of writing, so its VESA mount and brand feedback are the reasons to choose it.",
     "specs": [
       "Panel: 15.6\" 1080p, 60Hz",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,739 Amazon ratings",
     "reviews": "2,739 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51wFOAMcM4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56",
     "description": "The ARZOPA 16.1-inch runs at 144Hz, the highest refresh among the 1080p monitors here, with 106% sRGB listed, two USB-C and mini-HDMI inputs and a built-in kickstand, under $100 at the time of writing.\n\nThe listing doesn't mention adaptive sync, which helps smooth games with varying frame rates.",
     "specs": [
       "Panel: 16.1\" 1080p, 144Hz",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3",
     "description": "The cocopar 16-inch 2.5K combines sharpness and speed: a 2.5K panel at 144Hz over USB-C or 120Hz over HDMI, 110% sRGB, a metal chassis, full-size HDMI, dual USB-C and VESA holes.\n\nIt was the most expensive monitor here at the time of writing, close to the $200 ceiling.",
     "specs": [
       "Panel: 16\" 2.5K",

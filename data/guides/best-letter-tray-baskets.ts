@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516QYGLiNaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4CWGDD3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4CWGDD3",
     "description": "AZFUNN Desk Metal Mesh Basket is our overall pick in this lineup. This is a single-tier desktop organizer designed for classroom, categorizing and managing items such as documents, mail, memos, magazines, receipts, bills, materials and more. The file basket are made of fine mesh metal, die-cast in one piece, lightweight, and structurally robust for long-lasting use, with an industrial metal style.\n\nPINXIURY Water Hyacinth Letter Tray for A4 File Desk Mail Letter-Size Paper is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Single desk tray organizer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Fvt3zKkAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM9FGL6V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM9FGL6V",
     "description": "PINXIURY Water Hyacinth Letter Tray for A4 File Desk Mail Letter-Size Paper is a strong alternative worth comparing directly against the top pick. Made from 100% hand-woven water hyacinth with a sturdy metal frame, this desk basket is designed to be durable and resilient. 8\" (l x w x h), this multifunctional desk tray easily holds letter/a4-sized paper, folders, binders, stationery, and notebooks.\n\nSide by side with AZFUNN Desk Metal Mesh Basket, the real difference worth noting is each basket is a one-of-a-kind piece with slight natural variations, adding character and charm.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Natural material & durable build",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41frtTcHFcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQMVB81W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQMVB81W",
     "description": "Seagrass Letter Tray for A4 File Woven Desk Tray Organizer for Paper Folder is a strong alternative worth comparing directly against the top pick. Made from 100% seagrass material and firm with inner sturdy metal frame. 5 x 2 inch/33 x 24 x 5cm (lx wx h), the multifunctional desk tray can provide enough capacity to hold your office supplies.\n\nThe gap between this and AZFUNN Desk Metal Mesh Basket isn't in the essentials, it shows up in natural rustic color, simple but elegant design, well suited decotation for home and office.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Made from 100% seagrass material and firm with inner sturdy metal frame",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416WF8pTwPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO",
     "description": "Fellowes Workstation 3\" Letter Desk Tray Organizer is a low-cost pick that doesn't skip the essentials. Get organized-get organized with this 3\" desk bin.\n\nWeighing this against AZFUNN Desk Metal Mesh Basket, ideal for any space you need to organize such as desk, pantry, closet, laundry room ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Get organized-get organized with this 3\" desk bin",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TdXRuM6zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQMF3GVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQMF3GVR",
     "description": "Seagrass Letter Tray is a strong alternative worth comparing directly against the top pick. The wicker letter tray is made of natural seagrass, beautiful color, good sense of touch, it can add warm and texture feeling for your home. 5 x 2 inch, please confirm in advance whether the internal dimension of the tray is what you need.\n\nAgainst AZFUNN Desk Metal Mesh Basket, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Wicker letter tray is made of natural seagrass",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qsLlZTLIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZY3XJ1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZY3XJ1X",
     "description": "AZFUNN Letter Desk Tray Organizer is a strong alternative worth comparing directly against the top pick.\n\nAgainst AZFUNN Desk Metal Mesh Basket, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Spacious divider-free design",

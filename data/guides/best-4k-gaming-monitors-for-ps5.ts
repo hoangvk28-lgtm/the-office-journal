@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51W-Il5dVAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNMYLGR2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNMYLGR2",
     "description": "Z-Edge 27-inch 4K Gaming Monitor is the top pick in this comparison. Ultimately clear 4K uhd gaming monitor: with its breathtaking 3840*2160 resolution, this 27-inch monitor delivers astonishingly sharp and lifelike images, allowing you to enjoy flawless details in every frame. 120Hz refresh rate: paired with a blazing-fast 120hz refresh rate and ultra-responsive 1ms response time, it ensures fluid motion and lightning-quick reactions.\n\nSet next to SANSUI 32-Inch Curved Gaming Monitor WQHD 2560 x 1440 180Hz Curved 1500R, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultimately clear 4K uhd gaming monitor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zGGd8kQyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWR5JVDM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWR5JVDM",
     "description": "SANSUI 32-Inch Curved Gaming Monitor WQHD 2560 x 1440 180Hz Curved 1500R is a strong alternative worth comparing directly against the top pick. 32 Inch curved 1500r wqhd (2560 x 1440) @ 180hz fast va ultrawide gaming monitor. 5°~15°(+/-2°) / Yes丨vesa compatible (100 x 100mm).\n\n5m), adapter*1, power cord*1 (1m), user manual.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "32 Inch curved 1500r wqhd (2560 x 1440) @ 180hz fast va ultrawide gaming monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51R1j3FSINL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT11T36K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT11T36K",
     "description": "CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 32Inch 4K curved display: enjoy breathtaking clarity and depth with the crua 32-inch 4K uhd curved monitor (3840x2160). 160Hz refresh rate + amd freesync: dominate every match with up to 160hz refresh rate and amd freesync support.\n\nAgainst Z-Edge 27-inch 4K Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32Inch 4K curved display",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51joCWrjgYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2FSYS5J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2FSYS5J",
     "description": "LG 32GS60QC-B Ultragear 32-inch Curved Gaming Monitor QHD (2560x1440) 180Hz 1ms is a strong alternative worth comparing directly against the top pick. Ascend your game with the speed of ultragear - experience next-level qhd gaming performance. 180Hz refresh rate & 1ms gtg - gear up for smooth gameplay at up to 180hz refresh rate and 1ms gtg.\n\nThe gap between this and Z-Edge 27-inch 4K Gaming Monitor isn't in the essentials, it shows up in amd freesync equips gamers with a fluid, virtually tear-free gaming experience.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ascend your game with the speed of ultragear - experience next-level qhd gaming performance",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JdlXAUIqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS3FHR7L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS3FHR7L",
     "description": "Acer Nitro 27in 4K 3840x2160 IPS 72Hz DFR 144Hz Gaming Monitor VG270K L1 is the most affordable pick here that still clears the capability floor for this category. The vg270k 27\" ips monitor with 3840 x 2160 uhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience, a detail worth checking closely before choosing between this and Z-Edge 27-inch 4K Gaming Monitor.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Quality visuals",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zxRMQC0aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD",
     "description": "Samsung 32\" Odyssey (G55C) Series QHD 1000R Curved Gaming Monitor, is a strong alternative worth comparing directly against the top pick. Your gaming world, more lifelike than ever. Experience the next level of heart-pounding gaming; vivid scenes wrap even more tightly around you with the 1000r curved display, filling your peripheral vision and drawing you right into the character's shoes.\n\nSet next to Z-Edge 27-inch 4K Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Boost your reality",

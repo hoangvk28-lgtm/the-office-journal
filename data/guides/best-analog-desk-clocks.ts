@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-TkueeUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D",
     "description": "This is a genuine analog clock with real wood construction and a silent tick movement, striking a strong balance between compact size and legible hands at a normal desk distance. The light brown finish keeps it neutral enough for most desk styles.\n\n1in for one main reason. Genuine analog hands on a real wood face. On price, it's priced at an unlisted price you'll need to confirm on Amazon, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "4-3/8 inch diameter",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+mFh63FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD",
     "description": "1 inches it delivers real shelf or desk presence with legible hands from across a room. The silent movement keeps it comfortable to have nearby despite the larger size.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.3 x 9.1 inch analog face",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51ZtDT4yTbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DX3JSRB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DX3JSRB",
     "description": "5 inches, this bronze-toned analog clock sits comfortably between the compact Navaris pick and the larger gold mantel clock, a reasonable middle ground for buyers who want more legibility than the smallest option without committing to a full statement piece. It is explicitly marketed as non-ticking.\n\n1in isn't directly comparable here.\n\nOn the other side, Verify current price and review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "5.5 inch analog face",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51G6Kk3l8dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073VF186Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073VF186Z",
     "description": "This compact analog travel clock is the most affordable pick in this guide, and it doubles as an alarm clock, a genuine bonus for buyers who want a functional analog face rather than a purely decorative one. Its silent movement keeps it comfortable for close desk placement.\n\nThe real tradeoff against that pick: Least decorative option here.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Compact analog travel design",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417i8Tql58L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGDCY95C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGDCY95C",
     "description": "Evopow 2 Pack Portable Charger is our overall pick in this lineup. 55-inch power bank that breaks the 10000mAh limit, weighing just 219g and only 14mm thick.\n\n5W Fast Power Bank with Built-in 2 Cables.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Smaller & slimmer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31X3agTA6JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLSNGYS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLSNGYS5",
     "description": "5W Fast Power Bank with Built-in 2 Cables is a strong alternative worth comparing directly against the top pick. E portable phone charger combines advanced pd & qc fast charging technologies. E external battery with 2 cables, no need extra cables, easy to use when going ou.\n\nAgainst Evopow 2 Pack Portable Charger, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Pd22.5w fast charging battery pack:grnoas.e portable phone charger combines advanced pd & qc fast charging technologies",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X8vS3PsrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRY2ZWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRY2ZWG",
     "description": "5W PD Portable Charger is a strong alternative worth comparing directly against the top pick. This 10000mAh portable charger with built-in type-c and lightning cords is a travel useful.\n\nAgainst Evopow 2 Pack Portable Charger, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Power bank measuring 5.3×2.7x0.55 inch and weighing only 8.1oz",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LPZs+1XpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVY26VPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVY26VPM",
     "description": "Byobyc Portable Charger is a low-cost pick that doesn't skip the essentials. 76 oz, making it as convenient to hold as a phone case. 5w pd charging, delivering a reliable and efficient power supply for your devices.\n\nEvopow 2 Pack Portable Charger is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Slim portable charger boasts a compact size of just 5.53 x",

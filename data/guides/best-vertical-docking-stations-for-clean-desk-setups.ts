@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/418ZkeU3KPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYNPJDYT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYNPJDYT",
     "description": "The PULWTOP combines a vertical laptop stand with an 11-in-1 dock, so a closed laptop stands upright and connects in one place: two HDMI outputs at 4K 60Hz, three 10Gbps USB-A/C ports, two 5Gbps USB-A, a USB 2.0 port, Ethernet and PD 3.0 charging passthrough.\n\nIt was the lowest-priced vertical dock here at the time of writing. Check that your laptop's thickness fits the stand, and on a Mac, dual HDMI may mirror rather than extend.",
     "specs": [
       "Type: vertical stand + 11-in-1 dock",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41-m9i1NVEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQXXSNW1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQXXSNW1",
     "description": "The 4URPC is a vertical stand built for MacBook Pro and Air, holding the closed laptop upright while providing two HDMI outputs at 4K 60Hz, USB 3.0, SD and microSD, Ethernet and audio, with a 100W power adapter included.\n\nWhether two HDMI displays extend on your MacBook depends on its chip; check 4URPC's notes and Apple's display support for your model.",
     "specs": [
       "Type: vertical MacBook stand + dock",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41CyL83mD6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDBV6BG7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDBV6BG7",
     "description": "The TobenONE 18-in-2 is aimed at MacBooks, connecting over two cables to support dual 4K at 60Hz, with many USB and data ports and a 150W adapter.\n\nThe listing summary doesn't confirm 2.5GbE or give exact port details.",
     "specs": [
       "Connection: 2 cables (18-in-2)",
@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31FDtj7T0ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F634PRY7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F634PRY7",
     "description": "The Baseus Spacemate is a compact 11-in-1 dock with triple display output over 4K HDMI and DisplayPort, 10Gbps USB-C and USB-A, Ethernet, audio and 100W charging, with a power adapter included.\n\nThe listing summary doesn't confirm 2.5GbE.",
     "specs": [
       "Displays: triple (4K HDMI + DP)",
@@ -160,7 +160,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Gpx+DZnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFS34WRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFS34WRY",
     "description": "The WAVLINK uses DisplayLink to drive two external displays at up to 5K or 4K at 60Hz, which WAVLINK lists as working across M1 to M4 Macs and Windows. That matters because many base M-series Macs natively support only one external display.\n\nIt has a 130W PD rating, two HDMI and two DisplayPort outputs, Gigabit Ethernet, five USB ports and audio.\n\nDisplayLink requires driver software, adds some processor load and is less suited to color-critical work or gaming. Charging to one laptop is still subject to USB PD limits.",
     "specs": [
       "Charging: 130W PD rating",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31VkRux4RUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW",
     "description": "The Plugable triple-display dock drives three monitors while keeping 100W charging, with support for Windows, macOS and ChromeOS.\n\nRead the display split carefully: one HDMI runs 4K at 30Hz and two run 1080p at 60Hz. It has six 5Gbps USB ports.\n\nA 4K display at 30Hz feels less smooth when moving windows or scrolling, so this suits three modest monitors better than a 4K setup. The listing doesn't mention Ethernet.",
     "specs": [
       "Charging: 100W",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/310OoVrsP4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM",
     "description": "The Anker Nano is two products in one: a desk dock supporting three displays via two HDMI and one DisplayPort, and a detachable 6-in-1 hub you can take with you.\n\nIt has a 10Gbps USB-C port, three USB-A ports, SD/TF reader, Ethernet and audio, with 100W charging.\n\nTriple-display support depends on your laptop and operating system, and the detachable hub is one more part to keep track of.",
     "specs": [
       "Charging: 100W",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31hyr0S1C9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7",
     "description": "The Anker Prime DL7400 drives three 4K displays at 60Hz through DisplayLink, which is uncommon, with 140W total output, a built-in cooling fan and a display status indicator.\n\nAnker lists it for Windows laptops with the latest DisplayLink driver installed. It isn't Thunderbolt certified.",
     "specs": [
       "Displays: triple 4K@60Hz via DisplayLink",

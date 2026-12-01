@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317bmhyivrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DL56J56C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DL56J56C",
     "description": "Dig into the spec sheet and ComMarker B6 60W JPT Mopa Fiber Laser Engraver holds up. Commarker b6 laser engraving machine uses 60w jpt m7 laser source with engraving speed 15,000mm/s. Commarker b6 60w mopa fiber laser engraving machine with touch screen for auto focus, compact size only 13kg.\n\nOn top of that, Fiber laser marking engraver supports lightburn and ezcad2 (we provide). This fiber laser engraving machine can engrave stainless steel (best results), aluminum, gold, silver and alloys, and mark most painted products and non-transparent plastics. A strong contender once you look past the headline spec.",
     "specs": [
       "Commarker b6 laser engraving machine uses 60w jpt m7 laser source",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kCzyc1JAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0852W96RF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0852W96RF",
     "description": "There's a real reason US Stock 60W JPT MOPA M7 Fiber Laser Marking Machine Fiber Laser Engraver Laser made this list. 0mj; repetition rate frequency : 1-4000khz; pulse duration: 2-500ns.\n\nUp to 70%; imported laser scanning system makes the marking speed up to 7m/s. Carbon steel, aluminum, stainless steel, brass, copper,gold, silver, etc. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "≤1.0mm+80mm rotary axis+ezcad2.0(compatible with lightburn) class 1 laser output power 0.39mw",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vUFNP4KOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0868JQR7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0868JQR7V",
     "description": "100W Fiber Laser Marking Machine punches above its price tier. Mopa jpt m7+; repetition rate frequency : 1-4000khz; pulse duration: 2-500ns program : ezcad stable performance and high reliability.\n\nIt doesn't stop there either. Color marking on stainless steel. Fiber laser marking machine can work on all metals such as aluminum,stainless steel, brass, copper etc. That combination alone makes it worth a second look.",
     "specs": [
       "100w, class 1 laser output power 0.39mw, laser marking area: 300×300mm.maximum",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IUVt1-gmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMQ88C92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMQ88C92",
     "description": "XTool F2 Ultra Deluxe Bundle is the pick that surprised us most in this lineup. Xtool f2 ultra 60w mopa & 40w diode dual laser engraver, auto conveyor, ra3 and safetypro ap2 smoke purifier. The 60w mopa fiber laser engraver handles diverse metal tasks, 3d embossing, deep engraving, color engraving, and cutting 2mm metal, even combined processes.\n\nBottom line: This 60w mopa laser engraving machine delivers over 100 vibrant and consistent colors on metals, thanks to its precisely calibrated structure and premium optical system. 2mm and boosting 60% precision compared to single-camera systems. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Xtool f2 ultra 60w mopa & 40w diode dual laser engraver,",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hOu4ZzPgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQ3QGHH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQ3QGHH",
     "description": "XTool F2 Ultra Single 60W MOPA Fiber Laser Engraver punches above its price tier. The 60w mopa fiber laser engraver handles diverse metal tasks, 3d embossing, deep engraving, color engraving, and cutting 2mm metal, even combined processes. This 60w mopa laser engraving machine delivers over 100 vibrant and consistent colors on metals, thanks to its precisely calibrated structure and premium optical system.\n\n2mm and boosting 60% precision compared to single-camera systems. Operating at speeds up to 15,000mm/s, the 60w mopa laser completes jobs with both speed and accuracy, reducing 3d embossing time by up to 80% compared to 20w fiber lasers. Not a bad tradeoff for what you're paying.",
     "specs": [
       "60w mopa fiber laser engraver handles diverse metal tasks, 3d embossing,",

@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pg5jD0I5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSRNYYMH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSRNYYMH",
     "description": "This dock's listing is unusually transparent about exact per-chip display limits, specifically stating that base M1/M2/M3 MacBooks support only one external display through any dock as a system limitation, while M1 Pro and M1 Max Macs support two 4K 60Hz displays. 0, and USB-C DP Alt Mode outputs give Thunderbolt 4 and 3 hosts the bandwidth for dual and triple displays.\n\nCompared to the UGREEN picks below, this one includes a complete accessory bundle: a 180W power adapter, USB Type-C cable, 4K HDMI cable, 4K DisplayPort cable, Ethernet cable, and a microfiber cleaning cloth, reducing the need to buy separate cables. Its 3-year warranty and 13 total ports and slots cover a permanent multi-monitor desk setup thoroughly.\n\nBest for buyers who want unusually transparent per-chip display disclosures and a complete cable bundle included.",
     "specs": [
       "2x DisplayPort 1.4, HDMI 2.0, dual/triple monitor support",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312QSFYlr5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5Z4C8HC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5Z4C8HC",
     "description": "This dock's Intel-certified Thunderbolt 5 ports deliver a stated 120Gbps, meaningfully more bandwidth than the Thunderbolt 4-based picks in this comparison, enabling triple 4K@144Hz, dual 6K@60Hz, or a single 8K display. Its listing specifically discloses that display output routes entirely through the Thunderbolt ports themselves, since it has no built-in HDMI or DisplayPort video connectors, an important setup detail to know before buying display cables.\n\nCompared to the Dell pick above, this one's 140W dynamic charging automatically allocates power across connected devices, and its compact 180W GaN adapter is stated to be 33% smaller than traditional power bricks. Its dual-layer aluminum chassis with internal thermal silicone is specifically engineered to prevent overheating during heavy multi-display workloads.\n\nBest for buyers who want the highest display refresh rates and bandwidth for a demanding triple-monitor setup.",
     "specs": [
       "120Gbps Thunderbolt 5, triple 4K@144Hz or dual 6K@60Hz",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iOaWJRJoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM45VH8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM45VH8N",
     "description": "This dock's 3 Thunderbolt 4 ports deliver a stated 40Gbps bandwidth for dual 4K@60Hz displays, a solid mid-tier option positioned between the value-focused and premium picks in this comparison. Its 13-in-1 port design covers the essential connectivity most dual-monitor desk setups need without the added cost of Thunderbolt 5's higher bandwidth most users won't fully utilize.\n\nCompared to the UGREEN Maxidok pick above, this one is the lowest-priced UGREEN option in this comparison while still carrying the same brand's build quality and support, appealing to buyers who specifically want dual rather than triple display support. Its 3 Thunderbolt 4 ports also support daisy-chaining additional Thunderbolt peripherals.\n\nBest for buyers who want solid dual 4K display support at the lowest price among Thunderbolt 4 docks in this comparison.",
     "specs": [
       "3x Thunderbolt 4 ports, 40Gbps bandwidth",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "This dock's 14-in-1 design and 160W total output specifically support charging up to four devices simultaneously through three USB-C ports at 100W max each plus one USB-A port, more simultaneous device charging than the dedicated dual-monitor picks above offer.\n\nCompared to the UGREEN and Dell picks above, this one's listing specifically notes it does not support a 5120x1440 ultrawide monitor and that macOS displays both mirror identically rather than extending independently, disclosures worth knowing before assuming full display flexibility. Its compatibility spans USB-C, USB4, and Thunderbolt connections across Windows 10/11 and ChromeOS.\n\nBest for buyers who want the highest simultaneous device charging capacity alongside dual monitor support.",
     "specs": [
       "14-in-1 design, 160W total output",

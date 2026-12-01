@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318TUdcwkML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTK552K2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTK552K2",
     "description": "The GS305P packs 4 PoE+ ports into a 5-port Gigabit switch with a 63W total power budget and dynamic PoE allocation that redistributes unused wattage to whichever connected device needs it most, useful when running a mix of cameras and access points with different draw.\n\nIt stays fully unmanaged and fanless despite adding power delivery, keeping setup at true plug-and-play. The compact metal housing supports desktop or wall placement for tight installs near cameras or APs.",
     "specs": [
       "5 ports, 4x PoE+ at 63W total",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kx+YQoVLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F",
     "description": "TP-Link's TL-SG1005P delivers 4 PoE+ ports at up to 30W each with a 65W total budget alongside 1 non-PoE Gigabit port, plus Port-based QoS and IGMP Snooping for prioritizing camera or VoIP traffic.\n\nThe metal shielded-port case is built for the same desktop or wall-mount flexibility as TP-Link's non-PoE models, and it carries the identical 3-year warranty and free technical support.",
     "specs": [
       "4x PoE+ ports @65W total, 1 uplink",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fYy+VFgML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWJMRTWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWJMRTWY",
     "description": "76-inch metal case, with a 65W total PoE budget and an Extend Mode button that stretches PoE transmission distance up to 820 feet for spread-out camera deployments.\n\nPoE Auto Recovery automatically reboots unresponsive PoE-powered devices without manual intervention, a real time-saver for unattended camera or AP installs. It stays fully fanless for silent operation in noise-sensitive spaces.",
     "specs": [
       "8x PoE+ ports @65W total",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nyBGJ-Y0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC",
     "description": "The GS308EP steps up from purely unmanaged with an Easy Smart web interface offering VLANs, QoS, port monitoring, and per-port PoE controls across 8 PoE+ ports with a 62W total budget, plus uninterrupted PoE that keeps power flowing during a switch reboot.\n\nIt targets small businesses that need basic network segmentation without a full managed-switch learning curve. The fanless metal design and desktop/wall-mount flexibility carry over from NETGEAR's unmanaged line.",
     "specs": [
       "8x PoE+ ports @62W, Easy Smart managed",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bdq-5P3-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHK6N2H4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHK6N2H4",
     "description": "UGREEN's 10-port switch pairs 8 PoE+ ports with 2 Gigabit uplinks and 60W of total PoE budget, with intelligent power management that cuts ports in priority order from 8 down to 1 if total draw exceeds the budget, rather than failing unpredictably.\n\nA single button toggles between Standard, Port Isolation (VLAN), and Extend modes, the latter stretching PoE transmission up to 820 feet for security camera deployments. PoE Auto Recovery restarts unresponsive devices automatically in Extend mode.",
     "specs": [
       "8x PoE+ @60W + 2 uplinks",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21cLhVGwO9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082NRZFSD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082NRZFSD",
     "description": "The USW-Pro-24-PoE is a full Layer 3 managed switch with 24 Gigabit PoE ports and a substantial PoE budget, built to integrate with Ubiquiti's UniFi controller ecosystem for centralized management across an entire network.\n\nAs a Layer 3 switch it supports inter-VLAN routing and advanced traffic management well beyond what unmanaged or even basic smart-managed switches offer, positioning it for homelab and small-business deployments running a full UniFi stack.",
     "specs": [
       "24-port Layer 3 managed",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21a0+0k7KUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08222RLCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08222RLCG",
     "description": "Ubiquiti's 48-port Layer 3 PoE switch scales the Pro series up for larger deployments, in a rack-mount chassis weighing in at over 17 pounds, a genuine enterprise-density unit rather than a desktop switch stretched to 48 ports.\n\nLike its 24-port sibling, it integrates with the UniFi controller for centralized VLAN, routing, and PoE management across a full site, making it a natural fit for growing offices or ambitious homelabs already on the UniFi platform.",
     "specs": [
       "48-port Layer 3 managed, PoE",

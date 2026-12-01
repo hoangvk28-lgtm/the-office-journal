@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R2fUTfTqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9VHJCP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9VHJCP",
     "description": "The ZUAVIALA is different from the other stands: a metal cart that raises the tower to 21.34–28.3 inches, near desk height, and adds surface space.\n\nIt costs about $41 at the time of writing, far more than the low stands. Choose it if you want the tower within reach rather than just off the floor.",
     "specs": [
       "Height: 21.34–28.3\"",
@@ -64,7 +64,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TseS21yeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH2CZHL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH2CZHL3",
     "description": "The Hmseng raises the tower 2 inches, the most lift listed among the low stands, with an open bottom that Hmseng says helps cooling and reduces dust intake.\n\nIt has adjustable width and casters, for about $18 at the time of writing. The width range is not stated.",
     "specs": [
       "Lift: 2\"",
@@ -92,7 +92,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318IsyAsPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC",
     "description": "This Hovadova stand has locking casters to keep the PC in place once positioned, with tool-free setup, for about $17 at the time of writing.\n\nThe listing does not give a size range.",
     "specs": [
       "Casters: 4 x 360°, locking",
@@ -118,7 +118,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sn9jzQPHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5",
     "description": "This stand lifts the tower 1.75 inches with adjustable width and casters, for about $16 at the time of writing. The width range is not stated.",
     "specs": [
       "Lift: 1.75\"",
@@ -144,7 +144,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O90iJpE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7",
     "description": "The YOSE is the cheapest stand here at about $14 at the time of writing, but its listing gives no size, lift or caster details. The Liitrton costs about a dollar more and states its dimensions.",
     "specs": [
       "Specifications: not listed"
@@ -168,7 +168,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hxCzq3j0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9",
     "description": "The Liitrton is the low stand with the clearest specifications: adjustable length from 16.93 to 22.44 inches and width from about 9 inches, on four 360-degree casters, for about $15 at the time of writing.\n\nThe long range suits most cases, including large towers. The lift height is not stated.",
     "specs": [
       "Length: 16.93–22.44\"",

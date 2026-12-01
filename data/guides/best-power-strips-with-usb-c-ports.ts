@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 2,666 Amazon ratings",
     "reviews": "2,666 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eRaMa6u1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F",
     "description": "12 outlets, 2 USB-C and 2 USB-A ports, and a high 4800 joule rating, real headroom for a full desk setup. 10ft cord gives real placement flexibility.\n\nHighest joule rating in this guide. On price, it comes in below Surge Protector Power Strip 15 Ft Cord, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Shared power budget across ports likely.",
     "specs": [
       "12 outlets, 2 USB-C, 2 USB-A",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,431 Amazon ratings",
     "reviews": "6,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J0Gowt80L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM",
     "description": "A long 15ft braided cord with 8 outlets and 2 USB-C ports among 4 total USB ports, useful if your desk is far from the wall outlet.\n\nOn the other side, Ultra-thin design may affect capacity.",
     "specs": [
       "8 outlets, 4 USB ports (2 USB-C)",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 283 Amazon ratings",
     "reviews": "283 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41R2pqpQJxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5LNYTR7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5LNYTR7",
     "description": "Matter compatible smart control with energy monitoring alongside genuine surge protection, a premium combination for buyers who want smart home integration plus USB charging. 6 individually controlled outlets add real per-device control.\n\nOn the other side, Verify USB-C PD wattage for laptop charging.",
     "specs": [
       "6 individually controlled outlets, 3 USB ports",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 44,144 Amazon ratings",
     "reviews": "44,144 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J41Z-k38L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47",
     "description": "8 outlets and 4 USB ports at an affordable price with real 2700 joule surge protection.\n\nThe real tradeoff against that pick: Verify USB-C port availability on this specific listing.\n\nOn the other side, No explicit PD wattage disclosed.",
     "specs": [
       "8 outlets, 4 USB ports",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "12 outlets and 4 USB ports, real capacity for a full desk setup needing both AC power and USB charging.\n\nOn the other side, Larger footprint.",
     "specs": [
       "12 outlets, 4 USB ports",

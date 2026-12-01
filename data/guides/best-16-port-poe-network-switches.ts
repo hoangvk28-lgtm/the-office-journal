@@ -114,7 +114,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21FvjIPZ7sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4X7VZV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4X7VZV9",
     "description": "The TL-SG116P delivers 16 full PoE+ ports at up to 30W each with a 120W total budget, plus an Extend Mode that stretches PoE transmission up to 250 meters for spread-out camera deployments, at the cost of dropping link speed to 10Mbps in that mode.\n\nPriority Mode on ports 1-4 guarantees bandwidth for critical video or voice traffic, while PoE Auto Recovery handles unresponsive devices automatically, all in a fanless design backed by TP-Link's 3-year warranty.",
     "specs": [
       "16x PoE+ ports @120W total",
@@ -141,7 +141,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21l0hpUvnHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0897WD95L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0897WD95L",
     "description": "The TL-SG1218MP nearly doubles PoE budget over the TL-SG116P to 250W across 16 PoE+ ports, adding 2 non-PoE Gigabit ports and 2 combo SFP slots for fiber uplink flexibility, a meaningful step up for larger camera or AP deployments.\n\nIts sturdy metal case with professional heat dissipation design is built to handle the additional thermal load of the higher power budget while staying reliable under continuous operation.",
     "specs": [
       "16x PoE+ @250W total, 2 SFP slots",
@@ -168,7 +168,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vGwHFB85S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0823HN12D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0823HN12D",
     "description": "The GS316P pairs 16 PoE+ ports with a 115W total power budget and dynamic PoE allocation that redistributes unused wattage to power-hungry devices automatically, all in NETGEAR's familiar fanless metal housing.\n\nIt stays true unmanaged with zero configuration required, appropriate for buyers who want PoE port count without touching a web interface.",
     "specs": [
       "16x PoE+ ports @115W total",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EcxHyuxZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0824HNVRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0824HNVRY",
     "description": "The GS316PP is NETGEAR's higher-power variant of the GS316P, delivering up to 30W per port from a shared 183W budget, enough headroom to run 16 higher-draw PoE+ devices like PTZ cameras without hitting the ceiling.\n\nIt carries over the same dynamic PoE allocation, fanless design, and true zero-configuration setup as its 115W sibling, just with substantially more power headroom.",
     "specs": [
       "16x PoE+ ports @183W total, up to 30W/port",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BVaYGssHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0721V1TGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0721V1TGV",
     "description": "The TL-SG1016PE pairs 8 PoE+ ports (150W budget) with 8 non-PoE Gigabit ports and Easy Smart web-based management, adding overload protection that disables lower-priority ports automatically if total draw hits the 150W ceiling.\n\nVLAN segmentation and PoE Auto Recovery round out a feature set that bridges unmanaged simplicity with real network security, backed by TP-Link's 3-year warranty and free expert support.",
     "specs": [
       "8x PoE+ @150W + 8 non-PoE ports",

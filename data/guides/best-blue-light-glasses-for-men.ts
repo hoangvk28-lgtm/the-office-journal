@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MrGYZecbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W781XWF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W781XWF",
     "description": "Livho High Tech Blue Light Glasses is the top pick in this comparison. Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses, designed to reduce eye strain and protect against harmful uv rays. Enhance your visual clarity and reduce eye fatigue with these transparent blue-light glasses, featuring a chic women's eyewear frame for added style and functionality.\n\nANYLUV Blue Light Glasses Men is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51HoFF68sLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8VZ1395?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8VZ1395",
     "description": "ANYLUV Blue Light Glasses Men is the priciest pick in this lineup. 45% Blue light blocking rate: anyluv blue light glasses can block up to 45% of harmful blue light. The womens blue light glasses are made of aluminum-magnesium alloy for excellent durability and lightness.\n\nLivho High Tech Blue Light Glasses lands in a similar spot overall, but the deciding factor between the two is the design of the blue light blocking glasses men is combined with ergonomics.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "45% Blue light blocking rate",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411roSdh6pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F94QXQ82?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F94QXQ82",
     "description": "Racico Blue Light Glasses for Men Computer is a strong alternative worth comparing directly against the top pick. Racico blue light blocking lenses elevate your screen time comfort with these stylish men's eyewear frame blue light blocking glasses, designed to reduce eye strain and protect against harmful uv rays. Blue light glasses men; fashion design, high quality frames, classic semi rimless design with anti blue light glasses lens fit various face.\n\nAgainst livho High Tech Blue Light Glasses, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Blue light glasses; anti bluelight glasses lenses",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F9DmMpvuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GC96HTPY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GC96HTPY",
     "description": "Gaoye Blue Light Blocking Glasses is a low-cost pick that doesn't skip the essentials. Designed to help reduce exposure to harmful blue light from computers, phones, tablets, and tv screens. Helps relieve digital eye strain, dry eyes, headaches, and blurred vision caused by extended device use, making work, gaming, and browsing more comfortable throughout the day.\n\nLivho High Tech Blue Light Glasses is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Designed to help reduce exposure to harmful blue light from computers",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JLnIrincL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKSZQH78?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKSZQH78",
     "description": "ANYLUV Blue Light Glasses for Men is a strong alternative worth comparing directly against the top pick. Blue light glasses for women features blue block, it can effectively filtering out harmful high-energy blue light rays from screens while still allowing beneficial blue light to pass through for optimal eye comfort. With the increasing use of digital devices, protecting your eyes from high-energy blue light is crucial.\n\nProlonged exposure to blue light can lead to fatigue and decreased productivity, which is the main thing that distinguishes this pick from livho High Tech Blue Light Glasses.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Screen protective glasses for women and men",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZlJSVX4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RGHSMGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RGHSMGF",
     "description": "ANYLUV Blue Light Blocking Glasses Men Computer Gaming Glasses Lightweight is a strong alternative worth comparing directly against the top pick. 45% - Anyluv blue light glasses protects your eyes by filtering out most of harmful high energy blue light rays while letting through the less harmful portion of the blue light spectrum. Low color distortion lens- unlike other bluelight glasses mens on the market with heavily tinted lens.\n\nSet next to livho High Tech Blue Light Glasses, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Overal blue block rate",

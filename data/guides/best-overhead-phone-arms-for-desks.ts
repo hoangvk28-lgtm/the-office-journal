@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,732",
     "imageUrl": "https://m.media-amazon.com/images/I/419C11rQcXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5YJ42CX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5YJ42CX",
     "description": "At 22 inches with double-ball clamp joints at each segment, this arm is purpose-built for overhead shooting, with an anti-deflection interface designed to stay secure even if accidentally bumped mid-recording. 5mm, fitting most desk edges, and twelve silicone contact points prevent both scratching and slippage under the sustained torque of an overhead extension.\n\nIt leads this comparison mainly on build reinforcement and how well it holds a phone steady during touch interaction, worth weighing directly against the NEEWER 22\" Magic Arm with Desk C Clamp.\n\nRated load accounts for extended-reach leverage.",
     "specs": [
       "22in double-ball-joint magic arm",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "988",
     "imageUrl": "https://m.media-amazon.com/images/I/31jBgnNJK5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN1C9RH2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN1C9RH2",
     "description": "This magic arm's anti-twist mounting pins hold the connection firm specifically under the sustained overhead torque this guide focuses on, and it swaps between a phone holder, action camera, or microphone using standard threading. It edges out the SMALLRIG pick slightly on rating.\n\nSet against the SMALLRIG 22\" Magic Arm Clamp, the tradeoff here comes down to arm reach and clamp range versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "22in magic arm with anti-twist pins",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,809",
     "imageUrl": "https://m.media-amazon.com/images/I/41Gvf-8IhNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXPJZ93B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXPJZ93B",
     "description": "\\n\\nAs a combined lighting-plus-mount product, verify the light's genuine quality independently, since the mounting arm itself is a secondary feature to the ring light here.\n\nRelative to the NEEWER 22\" Magic Arm with Desk C Clamp, this pick leans toward a different priority, whether that's a lower price, a longer reach, or a mounting style suited to a different desk edge.\n\nGood for streaming and video calls specifically.",
     "specs": [
       "10in selfie ring light integrated",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "43,079",
     "imageUrl": "https://m.media-amazon.com/images/I/31-9l0KA5YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S9JXQP2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S9JXQP2",
     "description": "This long gooseneck arm has the highest review count of any overhead-capable pick in this comparison, extending far enough to reach a genuine top-down angle from a desk-edge clamp. \\n\\nIt remains a strong budget-conscious option if your overhead use is occasional rather than a daily recording setup.\n\nCompared with the Evershop Ring Light Overhead Camera Phone Mount for Desk above, this pick trades some of that pick's reach or reinforcement for a different balance of price and simplicity, worth weighing against your own desk setup.\n\nMore affordable than magic arm alternatives.",
     "specs": [
       "Long flexible gooseneck arm",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "11,813",
     "imageUrl": "https://m.media-amazon.com/images/I/31HD++Czq5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9N41MCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9N41MCS",
     "description": "At 38 inches, this is the longest reach in this comparison, useful for centering an overhead shot over a wide desk when your only available clamp point is at the desk's edge. The nylon-braided sleeve resists the abrasion that comes from routing a long arm across desk objects.\n\nSet against the SAIJI, the tradeoff here comes down to arm reach and clamp range versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "38in nylon-braided gooseneck",

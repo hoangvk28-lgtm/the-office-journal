@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HYwMDu-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY7T11DH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY7T11DH",
     "description": "It's also the only pick here with both a USB-A and a USB-C connector built into one adapter, so it works whether your laptop still has a USB-A port or has moved to USB-C only.\n\nAgainst the UGREEN and Cable Matters picks below, the chipset and top speed are identical on paper. The real difference is that dual connector: if you're mixing an older USB-A desktop with a newer USB-C laptop, this is the only adapter here that covers both without buying two separate cables.\n\nBest for anyone who isn't fully committed to USB-C yet, or who wants a single adapter that moves between an older USB-A dock and a newer USB-C laptop.",
     "specs": [
       "Realtek RTL8156BG chipset",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WgeE6v2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHXLGC92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHXLGC92",
     "description": "5G Ethernet Controller driver installed manually rather than relying on plug-and-play. That's a level of platform detail most competitors in this price range don't bother spelling out.\n\nCompared to the Plugable pick above, this one drops the dual USB-A/USB-C connector for a USB-C-only design, but adds the braided pigtail cable and aluminum housing that Plugable also uses. The real decision point is platform: if you're running Linux or ChromeOS specifically, Cable Matters is the only listing here that documents driver behavior on those systems rather than just claiming universal compatibility.\n\nBest for Linux workstation users or ChromeOS device owners who've been burned before by an adapter that only truly plug-and-plays on Windows and macOS.",
     "specs": [
       "Realtek RTL8156BG chipset, USB-C only",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11g1HMNYHSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWPKWRS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWPKWRS4",
     "description": "This is Dell's own first-party adapter, sold and shipped as a Dell-branded accessory rather than a third-party listing. For anyone already running a Dell laptop through Dell's support and warranty ecosystem, that first-party sourcing carries real weight even though Dell's own listing is thinner on chipset and feature detail than the third-party options here.\n\nThe tradeoff against the UGREEN and Cable Matters picks is transparency: those listings spell out the exact Realtek chip, driver behavior, and OS compatibility list, while Dell's listing only confirms basic plug-and-play connectivity. 99 for less documented detail, in exchange for first-party brand assurance.\n\nBest for Dell-specific fleets or IT buyers who prioritize a matching first-party accessory over the deeper spec sheet a third-party adapter provides.",
     "specs": [
       "Dell first-party branded accessory",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OJU+YcmIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1FDKT1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1FDKT1",
     "description": "UGREEN's listing names a specific device list that goes further than most competitors here: MacBook Pro/Air, Dell XPS, iPad Pro/Air, Mac Mini, and current-generation iPhone Pro models. If you're plugging this into an iPad or iPhone rather than a laptop, that's a real distinction, since not every adapter in this tier confirms iPhone/iPad compatibility explicitly.\n\nAgainst the Plugable and Cable Matters picks, the chipset (RTL8156BG) and top speed are the same, so this comes down to the device list on the box matching your actual hardware. UGREEN also adds status indicator lights for a quick at-a-glance link check, a small but useful detail the Dell and Cable Matters listings don't call out.\n\nBest for households mixing MacBooks, iPads, and iPhones on the same desk who want one adapter confirmed to work across all three rather than guessing from a generic \"USB-C compatible\" claim.",
     "specs": [
       "Realtek RTL8156BG chipset",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wNaLEUUuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSCDGD4G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSCDGD4G",
     "description": "TP-Link builds this one around a foldable connector design specifically meant to survive being tossed in a bag rather than living permanently on a desk. It's the only adapter in this lineup that calls out foldability as a feature, which matters if this is going in a laptop sleeve or backpack pocket rather than staying plugged in at one desk.\n\nTP-Link also notes it's a signatory of CISA's Secure-by-Design pledge, a detail aimed at IT-conscious buyers rather than most home users, but worth knowing if you're procuring for an office. Compared to the UGREEN pick, the device compatibility list is nearly identical (MacBook, iPad, Dell XPS, Surface, ThinkPad), so the real differentiator here is the folding hinge and the security pledge, not raw speed or chipset.\n\nBest for commuters and business travelers who need an adapter that survives a bag rather than one optimized purely for a stationary desk setup.",
     "specs": [
       "Foldable connector for travel",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FhV4XIAyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZYSGKS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZYSGKS6",
     "description": "This is the only adapter in this price tier that adds a USB-C Power Delivery passthrough port, rated up to 100W, so it can charge a laptop and carry the ethernet connection through the same single cable. 5GbE adapters, which is a rare third-party callout for a product at this price.\n\nAgainst the base Plugable model above, this is $12 more for that PD passthrough alone, since the chipset and rated speed are otherwise the same. 100W covers most ultrabooks and 13-14\" MacBooks, but a 16\" MacBook Pro's included charger is rated higher, so check your laptop's actual charging wattage before assuming full-speed charging.\n\nBest for anyone who wants to cut down desk cable clutter by combining ethernet and charging into one USB-C run, as long as their laptop's charging needs fit within 100W.",
     "specs": [
       "100W USB-C Power Delivery passthrough",

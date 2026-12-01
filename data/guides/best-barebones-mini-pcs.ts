@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "7 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21j26jIVLGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G32PTF92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G32PTF92",
     "description": "A powerful Ryzen AI 9 HX370 barebone with 12 cores and 24 threads, appropriate for buyers wanting flagship-tier performance who don't mind adding their own RAM and storage.\n\nFlagship-tier processor performance in a barebone kit. On price, it's actually priced above Reatan X7 AI AMD Ryzen 7 255 Oculink Gaming Mini PC(Upgraded 8745HS), which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires separate OS purchase and installation.",
     "specs": [
       "AMD Ryzen AI 9 HX370, 12C/24T",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "61 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41IHm6E8uFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2BGVKSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2BGVKSL",
     "description": "A capable Ryzen 7 255 barebone with OCuLink connectivity, appropriate for buyers wanting EGPU expansion flexibility alongside a lower base price.\n\nOn the other side, OCuLink EGPU expansion adds further cost if pursued.",
     "specs": [
       "AMD Ryzen 7 255 (upgraded 8745HS)",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "63 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LlCbf8wEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX667HRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX667HRM",
     "description": "The most low-cost barebone in this guide, appropriate for buyers wanting a low entry price and willing to source their own components.\n\nOn the other side, Verify true total configured cost against complete budget systems.",
     "specs": [
       "AMD Ryzen 5 3500U (up to 3.7GHz)",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41CL4VABm1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR463LCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR463LCQ",
     "description": "A genuine Intel Core i3-10110U barebone, appropriate for buyers wanting Intel's platform benefits (like Quick Sync) in a barebone configuration.\n\nThe real tradeoff against that pick: Requires separate RAM, SSD, and OS purchase.\n\nOn the other side, Older chip generation, verify this suits your performance needs.",
     "specs": [
       "Intel Core i3-10110U",

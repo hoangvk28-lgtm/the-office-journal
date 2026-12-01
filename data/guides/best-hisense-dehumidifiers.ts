@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21OmDR-HGTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWFN8LQR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWFN8LQR",
     "description": "Is the top pick in this comparison. Three modes, auto, continuous, and manual, give you precise control over moisture removal to match the exact needs of your space. Three fan speeds, high, low, and auto, let you balance moisture removal intensity with noise preference for maximum everyday comfort.\n\nHeld up against Hisense 50-Pint Lift-Up Portable Dehumidifier with Built-In Pump, both cover the basics equally well, what actually separates them is low-temperature operation down to 38°f keeps this unit running effectively in basements and crawl spaces where moisture tends to linger.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Tackle whole-home humidity on your terms",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZENNl8L0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWFVLJF3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWFVLJF3",
     "description": "Hisense 50-Pint Lift-Up Portable Dehumidifier with Built-In Pump is a strong alternative worth comparing directly against the top pick. The built-in pump and included quick-connect hose route water directly to a sink or window for fully hands-free, unattended operation. Low-temperature operation down to 38°f keeps this unit running effectively in basements and garages where damp conditions tend to linger.\n\nSide by side with Hisense 50-Pint Portable Dehumidifier., the real difference worth noting is energy star certification means this dehumidifier removes moisture efficiently, helping keep your monthly running costs meaningfully in check.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Drain continuously without lifting a finger",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/2137YvPm2uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBWY4W7S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBWY4W7S",
     "description": "Hisense 35 Pint 3,000 sq. Portable Dehumidifier is a strong alternative worth comparing directly against the top pick. Hisense 35 pint portable dehumidifier designed for areas up to 3,000 sq. Operates efficiently at low temperatures, effective in environments as cool as 38f.\n\nThe gap between this and Hisense 50-Pint Portable Dehumidifier.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Restored product",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21lysVEcZAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWFQFXV5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWFQFXV5",
     "description": "Hisense 35-Pint Compact Dehumidifier is a strong alternative worth comparing directly against the top pick. Remove moisture across up to 3,000 sq. The slide-out bucket design makes removal and refilling quick and clean, with auto shut-off preventing overflows when capacity is reached.\n\nSide by side with Hisense 50-Pint Portable Dehumidifier., the real difference worth noting is a built-in easy-carry handle makes repositioning effortless, so you can bring the unit to wherever humidity is most persistent in your home.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Remove moisture across up to 3,000 sq",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lSZkwbUlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWFVMHZK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWFVMHZK",
     "description": "Hisense 25-Pint Compact Portable Dehumidifier is a strong alternative worth comparing directly against the top pick. Straightforward manual controls make this 25 pint dehumidifier easy for anyone to operate without a learning curve or complicated setup. Press the minus button until 'co' flashes and the unit runs uninterrupted, giving you hands-free moisture control whenever you need it.\n\nCovers similar ground, though low-temperature operation down to 38°f keeps this unit effective in basements and crawl spaces where moisture is most persistent is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Manage humidity simply and reliably",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PVrmTchaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF",
     "description": "Ft Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D is a strong alternative worth comparing directly against the top pick. Don't fall for competitors' word games. 80 pint/day in the humid mid-summer (95°f, 95%RH); 56 pint/day in the warm, damp basement (86°f, 80%RH)!\n\nThe gap between this and Hisense 50-Pint Portable Dehumidifier. Isn't in the essentials, it shows up in breaking industry barriers, one of the first brands to achieve energy star most efficient 2025.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Don't fall for competitors' word games",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21ksF1DEQHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWFQCYRW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWFQCYRW",
     "description": "Hisense 50-Pint Lift-Up Portable Dehumidifier with Built-In Pump is the priciest pick in this lineup. The top-lift design puts the 18-pint water tank within easy reach for effortless removal and replacement, no awkward maneuvering required. Four easy-roll casters make repositioning smooth and effortless, so you can bring the unit to wherever humidity is most persistent at home.\n\nHeld up against Hisense 50-Pint Portable Dehumidifier., both cover the basics equally well, what actually separates them is a low-noise system keeps background sound minimal in bedrooms, living areas, and home offices where a quiet environment matters most.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Empty the bucket without bending",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417Ro6HlE5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM",
     "description": "BEDRED Dehumidifier is the most affordable pick here that still clears the capability floor for this category. Semiconductor dehumidifiers use thermoelectric cooling to remove moisture from the air. Our home dehumidifier features intelligent auto-shutoff, automatically powering down when the water tank is full.\n\nWeighing this against Hisense 50-Pint Portable Dehumidifier., our dehumidifier features a captivating 7-color ambient light, allowing you to bathe your room in a spectrum of soothing hues ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Semiconductor dehumidifiers use thermoelectric cooling to remove moisture",

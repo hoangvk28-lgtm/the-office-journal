@@ -207,7 +207,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsgOOj+1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKVY4WKT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKVY4WKT",
     "description": "The MX Keys S pairs a low-profile, stable keyboard with the MX Master mouse line, an ergonomic sculpted mouse rather than a bare-bones bundled unit. Both halves pair through Logitech's Logi Bolt receiver or Bluetooth, and both support multi-device switching independently.\n\nMouse half is an ergonomic sculpted design. On price, it's actually priced above Logitech Wave Keys MK670 Combo Wireless Keyboard and Mouse, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Overkill for a buyer who only needs basic wireless input.",
     "specs": [
       "Low-profile keyboard + MX Master-line mouse",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31D-GAovO7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNXW6W2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNXW6W2",
     "description": "This combo pairs the wave-shaped Wave Keys keyboard, with its built-in cushioned rest, with a compact companion mouse from the same Logitech ecosystem. Both share a single USB receiver, which avoids the two-dongle problem that some mixed-ecosystem combos run into.\n\nOn the other side, No adjustable tenting.",
     "specs": [
       "Wave-shaped keyboard with cushioned rest",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31JIdOdW-aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDFZLCMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDFZLCMM",
     "description": "This is the pairing that most honestly earns the ergonomic label on both halves, the wave-shaped keyboard alongside Logitech's Lift, a true vertical mouse that angles the hand into a handshake position rather than a flat grip. That vertical angle is a meaningfully different ergonomic mechanism than a sculpted horizontal mouse.\n\nOn the other side, Keyboard is wave-style, not a true split.",
     "specs": [
       "Wave-shaped keyboard with cushioned rest",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/51M6LGEPmpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09W4X9BMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09W4X9BMV",
     "description": "The business edition of the MX Keys combo pairs the same low-profile keyboard and sculpted mouse as the standard MX Keys S, with added Logitech Bolt receiver security and fleet management support aimed at IT-managed purchases. The core hardware and ergonomic behavior carry over unchanged.\n\nThe real tradeoff against that pick: Same price as the consumer combo without added personal-use benefit.\n\nOn the other side, Keyboard is low-profile, not wave or split shaped.",
     "specs": [
       "Low-profile keyboard + sculpted mouse",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41aKiMqHXoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZCCXJJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZCCXJJ4",
     "description": "MEETION pairs a split, curved keyboard with a wrist rest and a genuine vertical mouse at a fraction of the price of premium ecosystem combos. 4GHz USB receiver, keeping setup to one port on the host machine.\n\nOn the other side, No documented left-handed version.",
     "specs": [
       "Split, curved keyboard with wrist rest",
@@ -362,7 +362,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/4119q5k3mSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D94V544S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D94V544S",
     "description": "This full-sized combo bundles a wave-curved keyboard with a memory foam wrist rest and an integrated phone holder, plus a standard-shape wireless mouse, at one of the lowest prices in this list. It's a full-size layout, useful if you rely on a dedicated number pad.\n\nOn the other side, Build quality reflects the low price point.",
     "specs": [
       "Full-sized wave keyboard",
@@ -393,7 +393,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41PN1jDkweL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX791FXY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX791FXY",
     "description": "This budget combo pairs a full-size wave keyboard with a wrist rest and a standard-shape mouse offering 3-level DPI adjustment, useful for switching between detail work and faster cursor movement.\n\nThe real tradeoff against that pick: Mouse is a standard shape, not ergonomic.\n\nOn the other side, No documented left-handed mouse option.",
     "specs": [
       "Full-size wave keyboard with wrist rest",
@@ -424,7 +424,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41JimbgbMoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWZ33NFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWZ33NFN",
     "description": "The cheapest combo in this list pairs a curved, full-size keyboard with a silent-click mouse, a useful detail for a shared office or a video call environment where mouse clicks can be picked up by a nearby microphone.\n\nOn the other side, Build quality reflects the entry-level price.",
     "specs": [
       "Curved, full-size keyboard",

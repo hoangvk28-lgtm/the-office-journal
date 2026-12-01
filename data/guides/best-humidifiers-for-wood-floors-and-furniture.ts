@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T0FVnX2WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00F1H4AKS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00F1H4AKS",
     "description": "AIRCARE Valiant Digital Whole-House Console-Style Evaporative Humidifier is the top pick in this comparison. Console-style humidifier for a whole house up to 4,000 square feet. New digital humidistat automatically maintains your desired humidity level.\n\nHeld up against AIRCARE Whole-House Console-Style Evaporative Humidifier for Coverage, both cover the basics equally well, what actually separates them is digital readout displays actual humidity level, desired humidity level or fan speed.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Console-style humidifier for a whole house",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GuJX8tyEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BG6F39WW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BG6F39WW",
     "description": "AIRCARE Whole-House Console-Style Evaporative Humidifier for Coverage is a strong alternative worth comparing directly against the top pick. Your first set is included. 3 Fan speeds; cool mist is safe for children.\n\nAgainst AIRCARE Valiant Digital Whole-House Console-Style Evaporative Humidifier, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Your first set is included",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uWhTz+1tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1D6C153?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1D6C153",
     "description": "19L/5Gal Humidifiers for Bedroom Large Room 2800 sq ft is a strong alternative worth comparing directly against the top pick. With the free \"tuya\" app, humidifying becomes smarter. Experience rapid and efficient humidification with the 3 core atomizers of this humidifier.\n\nAIRCARE Valiant Digital Whole-House Console-Style Evaporative Humidifier lands in a similar spot overall, but the deciding factor between the two is enhance your humidification experience with an innovative automatic 180° rotating mist tube.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Free \"tuya\" app, humidifying becomes smarter",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21GOeY9WeuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087KN4D8S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087KN4D8S",
     "description": "AIRCARE Space-Saver Evaporative Whole House Humidifier (2,300 sq ft) is a strong alternative worth comparing directly against the top pick.\n\nAgainst AIRCARE Valiant Digital Whole-House Console-Style Evaporative Humidifier, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Coverage area",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517W62VMOjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYN7VXSV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYN7VXSV",
     "description": "Ft is a strong alternative worth comparing directly against the top pick. You can customize the humidity level from 40% to 90%. Featuring a 12-hour timer and ultra-quiet operation, this humidifier is ideal for enhancing your sleep quality.\n\nSet next to AIRCARE Valiant Digital Whole-House Console-Style Evaporative Humidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Large capacity of over 4.2 gallons",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JkSZU-v9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002AQUK9S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002AQUK9S",
     "description": "AIRCARE MA Whole-House Console-Style Evaporative Humidifier (Mini-Console) is a strong alternative worth comparing directly against the top pick. The mini-console includes an adjustable humidistat, auto shutoff, refill indicator, and check filter indicator. Digital humidistat automatically maintains your desired humidity level with digital accuracy.\n\nSet next to AIRCARE Valiant Digital Whole-House Console-Style Evaporative Humidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Mini-console includes an adjustable humidistat",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p4NTjWGeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5K33ZYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5K33ZYR",
     "description": "Honeywell Home Whole Home Humidifier and Humidistat is the priciest pick in this lineup. The he280d whole house humidifier is easily installed on your current furnace by mounting on either the warm air supply or return air duct of forced-air furnaces to distribute moisture throughout your home. The humidifier replenishes moisture throughout the entire home to help protect wood floors and furniture from drying and cracking, and can reduce static electricity to help keep your home more comfortable.\n\nSet next to AIRCARE Valiant Digital Whole-House Console-Style Evaporative Humidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "He280d whole house humidifier is easily installed",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AUv1dr-lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG9DVTGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG9DVTGF",
     "description": "Humidifier Large Room is the most affordable pick here that still clears the capability floor for this category. Ft, ideal for bedrooms, baby nurseries, large rooms and open living areas. Set your ideal humidity from 45% to 95% and let the smart sensor auto-adjust, well suited to maintaining comfort in dry conditions.\n\nThe gap between this and AIRCARE Valiant Digital Whole-House Console-Style Evaporative Humidifier isn't in the essentials, it shows up in auto shut-off at low water and quality-tested materials ensure safety for kids, babies and pets.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Worried about dry winter air?",

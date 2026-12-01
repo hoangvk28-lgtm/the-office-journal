@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fYy+VFgML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWJMRTWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWJMRTWY",
     "description": "This switch's listing specifically states its Extend Mode button reaches up to 820ft of PoE transmission distance, specifically called out as ideal for surveillance camera deployment across large areas, while maintaining full Gigabit ports when that mode is off. Its PoE Auto Recovery feature automatically reboots dropped or unresponsive PoE-powered devices without manual intervention.\n\nCompared to the outdoor and budget picks below, this one's full Gigabit port configuration and 65W total PoE power budget across 8 ports at up to 30W each gives it the strongest baseline performance in this comparison when Extend Mode isn't active.\n\nBest for buyers who want full Gigabit speed with an Extend Mode option and automatic device recovery.",
     "specs": [
       "8x Gigabit PoE+ ports, up to 820ft with Extend Mode",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vQ+3o8OXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCZ6KR56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCZ6KR56",
     "description": "This switch's listing specifically states an IP65 outdoor protection grade with 4KV lightning protection, built to operate from -10C to 55C in harsh outdoor environments while offering a 250m extender function through its VLAN-isolated Extend Mode. Its 10 total ports include 8 PoE ports plus 2 Gigabit uplinks for connecting to a router or NVR.\n\nCompared to the TP-Link pick above, this one's specific disclosure that Extend Mode drops speed to just 10Mbps across all ports, and that only 48V PoE devices are supported, gives buyers honest documentation of real tradeoffs before enabling the feature.\n\nBest for buyers who need genuine IP65 outdoor durability with lightning protection alongside an extend mode option.",
     "specs": [
       "IP65 outdoor rating, 4KV lightning protection",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nZBCMLICL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0899NR75K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0899NR75K",
     "description": "This switch's listing specifically states remote management through a web interface, desktop software, or mobile app, letting you monitor real-time traffic, configure VLANs, and prioritize devices with QoS, a more advanced management layer than the unmanaged switches in this comparison. Its 120W total PoE budget delivers up to 30W per port across 8 PoE ports.\n\nCompared to the TP-Link and outdoor picks above, this one's dual-mode flexibility to switch between managed and unmanaged operation lets you start with zero-configuration deployment and add smart management features later as your network grows.\n\nBest for buyers who want remote management capability and the flexibility to grow from unmanaged to managed operation.",
     "specs": [
       "Managed via web, desktop, or mobile app",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m-Id+JPLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY55L6FT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY55L6FT",
     "description": "This switch's listing specifically states a built-in AI watchdog that automatically detects offline devices and restarts the corresponding port, reducing on-site troubleshooting for 24/7 monitoring systems without requiring a technician visit. 5 times longer than ordinary switches.\n\nCompared to the TP-Link, outdoor, and STEAMEMO picks above, this one's lowest price in this comparison combined with a full 120W PoE budget and AI-driven automatic port recovery delivers genuine value for a straightforward camera deployment.\n\nBest for buyers who want automatic device recovery and long extend-mode range at the lowest price in this comparison.",
     "specs": [
       "120W total PoE budget, 30W max per port",

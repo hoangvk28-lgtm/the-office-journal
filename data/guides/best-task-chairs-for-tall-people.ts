@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417QhPHF8KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR",
     "description": "Ergonomic Office Chair is the top pick in this comparison. The lumbar support of molents office chair can be adjusted up and down, forward and backward to deliver tailored support for your lower back. Molents ergonomic office chair with 3D adjustable armrests offer tailored support for your arms and shoulders, reducing strain and enhancing comfort throughout the workday.\n\nHeavy Duty Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Adjustable lumbar support",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410OGbYNUfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3V5RQG7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3V5RQG7",
     "description": "Heavy Duty Office Chair is a strong alternative worth comparing directly against the top pick. This heavy-duty office chair, made of high-quality materials, features a sturdy metal base and smooth-rolling nylon casters that can support up to 400lbs.\n\nErgonomic Office Chair covers similar ground, though stay cool and comfortable with the breathable mesh back of this office chair is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Heavy-duty office chair",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JxyVvnSYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDCQMGSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDCQMGSH",
     "description": "Big and Tall Office Chair is a strong alternative worth comparing directly against the top pick. Our big and tall office chair are made of high quality breathing PU leather. Tired of standard desk chairs that make you hunch and cause you muscle tension, discomfort, and back pains?\n\nErgonomic Office Chair covers similar ground, though are you still bothered that wheels scratch the floor? Is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Big and tall office chair",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+gCISXD5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK3X8GJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK3X8GJX",
     "description": "500LBS Drafting Chair is a strong alternative worth comparing directly against the top pick. Experience superior lumbar and back support with the high backrest of our 500lbs drafting chair. 3 inches, making it a well suited match for various desk heights and standing work setups.\n\nThe gap between this and Ergonomic Office Chair isn't in the essentials, it shows up in this high back padded drafting chair is engineered with safety in mind.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Enhanced safety with high",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41f-uAUeAVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVY2SWG7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVY2SWG7",
     "description": "600lbs Big and Tall Office Chair with Adjustable Lumbar Support, Ergonomic Heavy is a strong alternative worth comparing directly against the top pick. 1-inch thick cushion, thicker than most office chairs. This back support office chair has an ergonomic backrest with a fully adjustable lumbar system.\n\nHeavy duty 600 lbs with sgs base:this office chair for heavy people safely supports up to 600 lbs, a detail worth checking closely before choosing between this and Ergonomic Office Chair.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Extra-wide & thick seat",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411wlpMNg+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS",
     "description": "Marsail Ergonomic Office Chair: Office Desk Chair with High Back Mesh is a strong alternative worth comparing directly against the top pick. Customized chairs, featuring with an adjustable 2D headrest, backrest with 90° to 120° recline, and 3D adjustable armrests for multiple work postures at will and discover unparalleled comfort throughout the workday. 16\" up & down to precisely match your height and body shape, providing tailored comfort and promoting optimal sitting posture.\n\nErgonomic Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Fully adjustable office chair",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bSro-3NTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2M2F6Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2M2F6Y7",
     "description": "Office Chair, 400lbs Ergonomic Heavy Duty Desk Office Chair for Heavy People is a strong alternative worth comparing directly against the top pick. The s-shaped curve of the chair fits the spine of the human waist and back well, improving the sitting posture and protecting the health of the spine. 87” wide, offering generous and comfortable support, reduces pressure on hips and thighs, and suits various body types.\n\nErgonomic Office Chair covers similar ground, though stay cool and comfortable with the breathable mesh back of this office chair is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic office chair",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OxdrtCYQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQMTM6C7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQMTM6C7",
     "description": "Nexthro Leather Office Chair Swivel Lumbar Support for Short People Black is a low-cost pick that doesn't skip the essentials. The unique honeycomb-relief design adds a touch of elegance to your home and office. Our desk chair features an extra PU waist pillow for custom fit.\n\nErgonomic Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic office chair",

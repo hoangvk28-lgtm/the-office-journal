@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51SPOfvQY7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8HY5HDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8HY5HDW",
     "description": "QCSIW Split Wire Loom 1/4 Inch 100ft is our overall pick in this lineup. The split self-wrapping design lets you load wires. Keep cats, dogs, and rabbits safe from electrical hazards.\n\nAlex Tech 25ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split lands in a similar spot overall, but the deciding factor between the two is hide wires along walls or under desks.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Quick & easy split design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW86XV6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW86XV6",
     "description": "Alex Tech 25ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nQCSIW Split Wire Loom 1/4 Inch 100ft is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/4\"",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the most affordable pick here that still clears the capability floor for this category. Our cord protector keeps cat from chewing cables.\n\nSet next to QCSIW Split Wire Loom 1/4 Inch 100ft, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WcR6y0KQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08887TZH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08887TZH7",
     "description": "CrocSee Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. 25 Feet; inner diameter: 1/2 inch; can hold 3 to 4 cables at a time. Easy to wrap around wires and the cable sleeves can be cut to any desired length.\n\nQCSIW Split Wire Loom 1/4 Inch 100ft is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "25 Feet; inner diameter: 1/2 inch; can hold 3 to 4 cables",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512B4BH2bEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT8SL7KL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT8SL7KL",
     "description": "Moxita 25ft - 1/2 inch Cord Protector Cable Sleeve Split Wire Loom Tubing is a strong alternative worth comparing directly against the top pick. 1/2 Inch; length: 25 feet. Our cable protector is split, easy to insert or separate your cables.\n\nAgainst QCSIW Split Wire Loom 1/4 Inch 100ft, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2 Inch; length: 25 feet",

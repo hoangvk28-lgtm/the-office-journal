@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ntXRMq0zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZG41JXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZG41JXB",
     "description": "ENOXEN Heavy Duty 3D Printer Stand with Storage is the strongest all-around choice here. Sick of filament clutter overtaking your desk? Unlike standard desks, our heavy duty 3D printer table absorbs mechanical vibrations.\n\nSet next to Anrigeail 3D Printer Stand with Filament Storage, Heavy Duty Metal 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Sick of filament clutter overtaking your desk",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Y5XyDHi6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9JT9SKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9JT9SKV",
     "description": "Anrigeail 3D Printer Stand with Filament Storage, Heavy Duty Metal 3D Printer is a strong alternative worth comparing directly against the top pick. A complete 3D printing hub that integrates a printer table, filament warehouse, tool & stationery drawer, and dual storage compartments into one compact system. Features a built-in power strip with 2 ac outlets and 2 USB ports, allowing you to power your 3D printer, laptop, and lighting at once.\n\nAgainst ENOXEN Heavy Duty 3D Printer Stand with Storage, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "All-in-one 3D printing workstation",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UzQWm7yGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTKRGBZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTKRGBZ7",
     "description": "6\" Large Printer Stand with Power Outlet is a strong alternative worth comparing directly against the top pick. 6\"tabletop with a 200lb weight capacity, well suited to heavy printers, scanners, and other bulky machinery. Each shelf is reinforced with a sturdy steel tube underneath for enhanced stability and impressive weight capacity.\n\nSet next to ENOXEN Heavy Duty 3D Printer Stand with Storage, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Spacious storage solution",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51E+c0ESOHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZFZ64G3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZFZ64G3",
     "description": "ENOXEN 3D Printer Stand with Filament Storage is a low-cost pick that doesn't skip the essentials. It provides you with a spacious area to display our printed products and assembled parts. Features dual fabric drawers to store 3D printing tools.\n\nENOXEN Heavy Duty 3D Printer Stand with Storage is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Rock-solid & spacious workstation",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pSqgKMCXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2VLRVY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2VLRVY4",
     "description": "Belalcin Heavy Duty 3D Printer Stand with Filament Storage, 3D Printer Table is the priciest pick in this lineup.\n\nAgainst ENOXEN Heavy Duty 3D Printer Stand with Storage, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High load capacity & low vibration",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YK1u+cxnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBPLWRFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBPLWRFP",
     "description": "Heavy Duty 3D Printer Table with Filament Storage is a strong alternative worth comparing directly against the top pick. The adjustable spacing accommodates supplies of any size.\n\nAgainst ENOXEN Heavy Duty 3D Printer Stand with Storage, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Heavy-duty wobble-free base",

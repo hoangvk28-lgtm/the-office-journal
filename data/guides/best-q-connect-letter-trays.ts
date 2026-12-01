@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DhirtKgBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000NM4L9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000NM4L9G",
     "description": "Q Connect Plastic Letter Tray is the top pick in this comparison. Average 15 percent performance boost to photo indexing and other computing-intensive operations, as ll as database response time. Access, share, and sync data easily across different operating systems and device.\n\nThe gap between this and Q-Connect 3-Tier Letter Tray isn't in the essentials, it shows up in organise and stream music, video, and photo collections across all devices.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Average 15 percent performance boost to photo indexing and other computing-intensive operations",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uUk-SSbkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B006T8OEIQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B006T8OEIQ",
     "description": "Q-Connect 3-Tier Letter Tray is a strong alternative worth comparing directly against the top pick. 3 Tier letter tray for desk or mailroom organisation. Allows you to organise mail and files by importance, type, recipient or another method.\n\nQ Connect Plastic Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "3 Tier letter tray for desk or mailroom organisation",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317YdUSE7WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000NM4KA6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000NM4KA6",
     "description": "Q Connect Wide Entry Letter Tray is the premium option here, positioned above the rest on price.\n\nSet next to Q Connect Plastic Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "See full specifications on the product listing"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317uycdvCJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CJRLSEY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CJRLSEY",
     "description": "Q Connect Executive Letter Tray Risers is a strong alternative worth comparing directly against the top pick.\n\nAgainst Q Connect Plastic Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Executive letter tray"
@@ -319,7 +319,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+vfvFr9xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CJWTUJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CJWTUJ4",
     "description": "Innovative Storage Designs Stackable Letter Trays is a strong alternative worth comparing directly against the top pick. Organize your desktop in a snap. These stackable letter trays snap together easily.\n\nAgainst Q Connect Plastic Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Organize your desktop in a snap",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HEbHhJ8pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CJRLCYK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CJRLCYK",
     "description": "Q Connect Letter Tray Risers Pack of 4 KF10059 is the most affordable pick here that still clears the capability floor for this category.\n\nQ Connect Plastic Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "See full specifications on the product listing"

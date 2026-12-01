@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vi9bbmLBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5NZCF1J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5NZCF1J",
     "description": "Dig into the spec sheet and LONGER Laser Engraver Ray5 10W holds up. The longer ray5 10000mw laser engraver is equipped with a 10w output laser module and the latest 240mhz esp32 chipset. With cutting-edge dual-beam technology, the longer ray5 achieves a remarkable maximum engraving speed of 10,000mm/min.\n\nIt doesn't stop there either. The longer ray5 10000mw laser engraving machine offers a spacious 400x400mm working area, accommodating various sizes for your engraving projects. Connect to the longer ray5 10000mw laser engraving and cutting machine your way! That combination alone makes it worth a second look.",
     "specs": [
       "Longer ray5 10000mw laser engraver is equipped with a 10w output",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FmCtnlh1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9464MM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9464MM",
     "description": "LONGER Laser Engraver Ray5 5W Higher Accuracy DIY Laser Engraving Machine doesn't just check boxes. Equipped with a cutting-edge 240mhz esp32 chipset, the longer ray5 5000mw laser engraver achieves impressive speeds of up to 10,000mm/min.\n\nIt doesn't stop there either. With its spacious 400*400mm working area, the longer ray5 5w laser engraving and cutting machine accommodates projects of different sizes, ensuring versatility in engraving tasks. The longer ray5 5000mw laser engravers supports USB, TF card, WiFi, and app connections for offline use. That combination alone makes it worth a second look.",
     "specs": [
       "Cutting-edge 240mhz esp32 chipset, the longer ray5 5000mw laser engraver achieves",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mfoxuHiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD",
     "description": "Dig into the spec sheet and Longer RAY5 20W Laser Engraver holds up. Longer ray5 20w laser engraver enables faster and more efficient engraving and cutting tasks, saving customers time and costs. 1mm compressed beam laser head and precise rails.\n\n5-inch color touch screen, allowing customers to conveniently monitor engraving progress, adjust engraving speed, and execute other operations. The laser engraving machine is suitable for a wide range of materials such as cutting 25mm wood and 35mm acrylic, cutting 0. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Longer ray5 20w laser engraver enables faster and more efficient engraving",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kc+d-Ss0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9BZS3PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9BZS3PX",
     "description": "Creality Laser Engraver Machine 10W Output Power earns its spot here for one clear reason: Creality class ⅲa laser engraver machine has 72000mw machine power and 10w output power. Creality cutter and engraver machine has the anti-uv filter acrylic on the cutting laser machine module filters 97% of uv rays to protect your eyes and those around you.\n\nBottom line: Creality laser engraver can be compatible with various mature engraving software, lightburn for experirenced laser user and lasergrbl for new laser user. The creality laser engraver can usually be assembled in 10-20 minutes. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Creality class ⅲa laser engraver machine has 72000mw machine power",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Xz-SgweL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8",
     "description": "Creality Falcon 10W Laser Engraver Machine earns its spot here for one clear reason: The creality falcon 10w laser engraver and cutter machine delivers an effective power of 72w, effortlessly cutting through 12mm wood boards and 5mm black acrylic in one pass. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.\n\nThis cutter and engraver machine has an anti-uv filter acrylic on the end of the laser module, which can reduce 97% of ultraviolet rays, effectively preventing it from harming you and your eyes. The laser engraving machine compatible with lightburn (win 7 / win 8/ win 10/win xp system) and lasergrbl (window /mac /linux system). Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Creality falcon 10w laser engraver and cutter machine delivers an effective",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KyZzIEruL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP",
     "description": "Carverall K15 Pro Laser Engraver 10W-Laser Engraving Machine punches above its price tier. Truly beginner-friendly, free software, AI & offline control - hate complicated software and messy wiring? 500,000+ users, lifetime support & creative community - nervous about setup or getting stuck mid-project?\n\nBottom line: True 10w power, 300+ materials & stays cool - worried about inflated power and overheating ruining long jobs? Compact a4 workspace, no project limits - worried a laser engraver will hog your desk or limit your projects? Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Truly beginner-friendly, free software, AI & offline control - hate complicated",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jVS2ozdpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS242VMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS242VMG",
     "description": "Dig into the spec sheet and Woxcker Laser Engraver 10W 300mm Large Engraving Working Area Class 1 10000mW holds up. It is fully enclosed for eye protection(with machine cover & laser cover), and the machine automatically stops when the lid is opened to prevent accidental laser exposure. The cover on the laser engraving machine offers several key benefits.\n\n01mm square focus for high-precision engraving. The laser engraving machine delivers high efficiency with a speed of 20,000mm/min, significantly reducing engraving time. A strong contender once you look past the headline spec.",
     "specs": [
       "Is fully enclosed for eye protection(with machine cover & laser cover),",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NzNWIxyZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJC2CCZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJC2CCZB",
     "description": "There's a real reason Twotrees TTS-55 Pro Laser Engraver 5500mW Laser Engraving Machine made this list. 5w) laser (class ii) and includes a newly added metal air-assisted nozzle and red laser shield. 46mm super fine spot focus,capable of engraving and cutting a wide range of materials including wood, leather, acrylic, paper, stainless steel, and more.\n\nEquipped with ld+fac+c-lens compression technology, the short 23mm focal length delivers stronger cutting power and sharper engraving detail. Runs on a fast dual-core 32-bit mcu, enabling engraving speeds up to 30,000mm/min. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Tts-55 pro features a powerful 5500 mw (5.5w) laser (class ii)",

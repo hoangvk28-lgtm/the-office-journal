@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31F8BqUk3HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5",
     "description": "EF ECOFLOW Portable Power Station Delta 3 Classic is the strongest all-around choice here. EcoFlow delta 3 classic delivers 1800w output (3600w surge) with x-boost technology, enough for refrigerators, microwaves, laptops, and more. 80% In just 45 minutes with x-stream ac charging.\n\nEF ECOFLOW Portable Power Station RIVER 2 covers similar ground, though <10Ms ups: protect sensitive electronics like pcs, servers, and medical devices is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Power for every scenario",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31oJJr5KzCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8MXPRDB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8MXPRDB",
     "description": "EF ECOFLOW Portable Power Station RIVER 2 is the most affordable pick here that still clears the capability floor for this category. Fully recharge the electric generator using an ac outlet in only 1 hour with EcoFlow's x-stream fast charging technology. With an output of up to 600w, run 6 essential appliances simultaneously without worrying about overloading.\n\nAgainst EF ECOFLOW Portable Power Station Delta 3 Classic, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "1 Hour ac recharge",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QO9wVU+QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCBYMC9D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCBYMC9D",
     "description": "EF ECOFLOW Delta 3 Portable Power Station is a strong alternative worth comparing directly against the top pick. Flexible expansion up to 5kwh. Durable and reliable for 10 years.\n\nPower 13 appliances simultaneously, a detail worth checking closely before choosing between this and EF ECOFLOW Portable Power Station Delta 3 Classic.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Full charge in 56 min",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pVhqDjojL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1Z4GLKS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1Z4GLKS",
     "description": "EF ECOFLOW Portable Power Station 3600Wh DELTA Pro is the priciest pick in this lineup. Featuring a 3600wh lfp battery capacity, delta pro provides strong electrical storage for home battery backup power supply and outdoor camping. A single delta pro unit packs a 3600w ac output, which can be expanded up to 4500w with x-boost technology.\n\nEF ECOFLOW Portable Power Station Delta 3 Classic is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "3600wh lfp battery capacity",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xXsyUVFbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CVZQ5RN1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CVZQ5RN1",
     "description": "EF ECOFLOW Portable Power Station River 2 Max 500 is a strong alternative worth comparing directly against the top pick. With an output of up to 1000w, run 11 essential appliances simultaneously without worrying about overloading. Enjoy over 10 years of use with our lifepo4 battery cells.\n\nRiver 2 max 500 power station, ac charging cable, user manual, and 5-year service, a detail worth checking closely before choosing between this and EF ECOFLOW Portable Power Station Delta 3 Classic.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Lifepo4 long-life battery",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z1F2hQsEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9XB57XM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9XB57XM",
     "description": "EF ECOFLOW Portable Power Station Delta 2 is a strong alternative worth comparing directly against the top pick. With up to 500w of solar panel input, delta 2 is a solar generator that can be charged while camping, on an RV trip or off-grid.\n\nAgainst EF ECOFLOW Portable Power Station Delta 3 Classic, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "7 X faster charging",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31k4M4wngWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRMQPZF6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRMQPZF6",
     "description": "EF ECOFLOW Solar Generator Delta 3 Classic with 220W Solar Panel is a strong alternative worth comparing directly against the top pick. *To ensure prompt arrived, please note that the delta 3 classic solar generator and 220w solar panel will be arrived separately. 8 hours with a 220w solar panel.\n\nAgainst EF ECOFLOW Portable Power Station Delta 3 Classic, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "*To ensure prompt arrived",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kWLxC0SYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYV9FNHZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYV9FNHZ",
     "description": "EF ECOFLOW Portable Power Station RIVER 3 230,230 Wh, 550W Up to 600W is a strong alternative worth comparing directly against the top pick. Fast ac charging from 0-100% in 1 hour with x-stream technology. With an upgraded lfp battery, charge and recharge 3000+ times for 10 years of power.\n\nThe gap between this and EF ECOFLOW Portable Power Station Delta 3 Classic isn't in the essentials, it shows up in equipped with 6 outlets, charge 6 devices at once with an ac output of 300w.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Groundbreaking x-ganpower, river 3 230 revolutionizes energy efficiency, delivering",

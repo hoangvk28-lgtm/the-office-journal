@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 800+ Amazon ratings",
     "reviews": "800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51k2TKAKpxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVWQ6KZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVWQ6KZS",
     "description": "A single-screen 14-inch design with explicit Mac compatibility, appropriately sized to a MacBook Air's more limited USB-C power headroom compared to MacBook Pro's Thunderbolt ports.\n\nSingle-screen power draw appropriate for MacBook Air's limited headroom. On price, it comes in below KEFEYA Laptop Screen Extender, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 14-inch size may feel small next to a 15-inch MacBook Air.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,800+ Amazon ratings",
     "reviews": "4,800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "On the other side, 14-inch size may feel small next to a 15-inch MacBook Air.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 400+ Amazon ratings",
     "reviews": "400+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Feag3IGpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHKY6JCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHKY6JCC",
     "description": "A patented swivel attachment mechanism, explicitly Mac-compatible, appropriate for buyers wanting a premium single-screen solution that respects MacBook Air's thin, light chassis design philosophy.\n\nOn the other side, Verify current clip fit against your specific MacBook Air generation.",
     "specs": [
       "14-inch swivel attachment",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 3,200+ Amazon ratings",
     "reviews": "3,200+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41fk87-k9oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V465K93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V465K93",
     "description": "The real tradeoff against that pick: Higher price than the budget-focused top pick. 3-inch size matches a compact MacBook Air proportionally.\n\nOn the other side, USB-A connection supplies less power than USB-C.",
     "specs": [
       "13.3-inch panel",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 2,100+ Amazon ratings",
     "reviews": "2,100+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK",
     "description": "An ultra-slim design with an integrated kickstand, a lightweight profile appropriate for MacBook Air's own light-carry philosophy, functioning as a standalone screen alongside the laptop rather than a clipped-on attachment.\n\n6-inch size draws more power than the smaller single-panel picks.\n\nOn the other side, Kickstand-based use is more standalone than attached-extender.",
     "specs": [
       "15.6-inch ultra-slim IPS panel",

@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L8G06liXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4",
     "description": "7 billion colors and a 1200:1 contrast ratio, running Android 14 on an A16 processor with 8GB RAM and a generous 256GB of storage, more than most rivals in this comparison.\n\n8mm and 8mm pen tip recognition, and an OPS expansion slot lets buyers add a Windows module later without replacing the whole unit. A built-in 48MP AI camera and microphone round out the collaboration hardware.",
     "specs": [
       "55in 4K, 256GB storage, 60-point touch",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5198SyrefwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5Y8W3MD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5Y8W3MD",
     "description": "JASZDOT's 55-inch board runs Android 14 with 8GB RAM and 128GB storage, a genuine 4K UHD panel at over 400 nits brightness with flicker-free eye-care technology, and 20-point infrared touch at plus-or-minus 1mm precision and 6ms response.\n\nConnectivity is unusually thorough: front ports include 2 USB, HDMI, and touch input for quick device swaps, while the rear adds a second HDMI, RS232, and a TF card slot, and the bottom panel adds LAN, VGA, and DisplayPort for a complete multimedia setup.",
     "specs": [
       "55in 4K, Android 14, 400+ nits",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Qtw--23kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTFW13J4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTFW13J4",
     "description": "The 55-inch NewBoard 55E shares its larger siblings' genuine Google EDLA certification and Android 14 OS, but with 40-point touch supporting up to 5 simultaneous writers rather than the 50-point/10-writer ceiling of the 65E and 75E.\n\nThe 81% NTSC color gamut is slightly lower than the larger NewBoard models' 85%, and wireless casting for up to 16 devices carries over unchanged, appropriate for smaller classrooms or huddle rooms.",
     "specs": [
       "55in 4K, EDLA-certified Android 14",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RTVRC+G+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR43HLTX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR43HLTX",
     "description": "This NEWORK model emphasizes zero-latency writing on an unlimited canvas with one-click cloud saving and QR code sharing, genuine Google EDLA certification providing robust privacy protection and regular OTA updates.\n\nAn expandable OPS slot lets buyers add Windows OS later without replacing the whole unit, and multi-tasking split screen runs two apps side-by-side, useful for comparing materials while taking notes during a lesson or meeting.",
     "specs": [
       "55in, EDLA-certified",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GFRZhBw4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BC37HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BC37HB",
     "description": "The Pro version steps up JAV's line with a 48MP AI camera, 100W soundbar, and an 8-array microphone with 180-degree pickup plus AI noise suppression, voice enhancement, and echo cancellation, a serious video conferencing hardware set.\n\nAI-powered teaching aids include OCR text recognition, palm-erase technology, multi-finger zoom, and preloaded sports/creative templates for coaching scenarios. Face recognition and speaker tracking let the camera automatically frame whoever is speaking during a meeting.",
     "specs": [
       "55in 4K, 48MP AI camera, 100W soundbar",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fDIgxGn+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3MVF134?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3MVF134",
     "description": "EUNIVON's board runs Android 14 on a Cortex-A55 x8 CPU with 8GB RAM, and screencasts from Mac, Windows, IOS, and Android devices or connects via HDMI, with annotation available on top of any shared content.\n\nEnterprise-grade security with fleet management on the smart panel lets IT admins manage information securely across a deployment, and the open app ecosystem covers everything from classroom teaching to home movie watching, a dual-purpose positioning.",
     "specs": [
       "55in 4K, Android 14, Cortex-A55 x8",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cH5nX6yuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ28CG28?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ28CG28",
     "description": "QIXZOCV integrates a full computer (8GB RAM, 128GB ROM), 4K display, professional conferencing tools, and interactive software into one unit, eliminating the need for separate projectors, PCs, and conferencing gear that other setups require piecemeal.\n\nA 13MP auto-focus camera, 8-array microphone, and dual 20W speakers handle video conferencing, while wired and wireless screen sharing supports up to 4 simultaneous sources with split-screen comparison, useful for evaluating multiple student submissions or data sets side by side.",
     "specs": [
       "55in 4K, 8GB RAM, 128GB ROM",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O9OscQVSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN",
     "description": "JAV's board carries genuine Google EDLA certification with screen lock and USB password protection for data confidentiality, plus secure wireless file sharing via QR code that doesn't compromise security during collaboration.\n\nAndroid 14 with 8GB RAM and 128GB storage handles heavy workloads, and 4mm anti-glare tempered glass on the 4K touchscreen keeps images bright and sharp with minimal reflections even in brightly lit rooms, with a built-in camera for remote conferencing.",
     "specs": [
       "55in 4K, EDLA-certified Android 14",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "12,138",
     "imageUrl": "https://m.media-amazon.com/images/I/41R0aNdrj4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CBRY92M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CBRY92M",
     "description": "The SHAREWIN is the least expensive way to protect a hard floor: a 36 x 47-inch, 1.5mm PVC mat for hardwood, tile or laminate, at the lowest price here at the time of writing.\n\nIts top has an anti-slip frosted texture, the underside is smooth to keep it from shifting, and SHAREWIN lists it as BPA-free.\n\nIt is the thinnest mat here, has no stated weight rating, and is not for carpet.",
     "specs": [
       "Size: 36 x 47\"",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "54,421",
     "imageUrl": "https://m.media-amazon.com/images/I/310m+F+gY5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N99XMM2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N99XMM2",
     "description": "The HON/OFM Essentials is the pick for low-pile carpet: its anchor bars grip carpet up to 1/4 inch, and its five-year warranty is the longest stated here.\n\nIt is 2.2mm PU vinyl, 36 x 48 inches plus an extended lip, with ramped edges that let the chair roll on and off without a bump and an anti-skid top.\n\nIt is not for hard floors or carpet thicker than 1/4 inch, and a textured, cleated carpet mat rolls with more resistance than a smooth hard-floor mat.",
     "specs": [
       "Size: 36 x 48\" + lip",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "10,646",
     "imageUrl": "https://m.media-amazon.com/images/I/51-SqFH4ZoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0893BD69B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0893BD69B",
     "description": "The Kuyal is designed for easy rolling on hard floors: Kuyal says its smooth top lets both hard plastic and soft polyurethane casters roll with minimal drag.\n\nIt is 2mm PVC, 36 x 48 inches, with an anti-slide coating underneath and a dull polish finish that avoids glare. Kuyal lists it as odorless, BPA-free and free of lead and cadmium.\n\nIt costs a little more than the SHAREWIN, has no stated weight rating and isn't for carpet.",
     "specs": [
       "Size: 36 x 48\"",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,956",
     "imageUrl": "https://m.media-amazon.com/images/I/51TD21JdBYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNPBMMKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNPBMMKN",
     "description": "The GORILLA GRIP covers thicker carpet: hundreds of underside spikes grip medium or low pile up to 3/4 inch, a wider range than the HON/OFM.\n\nIt is 0.087-inch polycarbonate, 36 x 48 inches, ships flat rather than rolled and cleans with water.\n\nIts spikes make it a carpet-only mat, and it has no lip.",
     "specs": [
       "Size: 36 x 48\"",
@@ -164,7 +164,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "19,765",
     "imageUrl": "https://m.media-amazon.com/images/I/51umupvRX3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP",
     "description": "The MuArts suits mixed floors: its rigid 5mm sheet is listed for both carpet and hard floors and is rated for 1,400 lb.\n\nAt 54 x 32 inches, it is wider but shallower than most mats here, which gives more side-to-side room but less depth.\n\nThe listing doesn't give a carpet pile rating, so check it suits your carpet, and rigid mats are less forgiving to move than flexible vinyl.",
     "specs": [
       "Size: 54 x 32\"",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "325",
     "imageUrl": "https://m.media-amazon.com/images/I/51UmZw+6dgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY1SMF17?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY1SMF17",
     "description": "The MESAILUP has the highest load rating here, 1,500 lb, from a 0.12-inch polycarbonate and ceramic composite. Its beveled edge lets casters roll on and off rather than catching.\n\nMESAILUP lists 92 to 95% transparency, six anti-slip pads and use on carpet or hard floors, in a 36 x 48-inch size.\n\nIt was the most expensive mat here at the time of writing, at about the same price as the much larger Koonmi glass mat, and it has less buyer feedback than the top sellers.",
     "specs": [
       "Size: 36 x 48\"",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,486",
     "imageUrl": "https://m.media-amazon.com/images/I/51Dfg8DnF5S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PD3ZHJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PD3ZHJT",
     "description": "The GLSLAND is the least expensive glass mat here at the time of writing, at under half the Koonmi's price. Tempered glass has no texture or spikes to catch a caster, so it should roll smoothly.\n\nIt is 0.2 inches thick, 36 x 46 inches, rated for 1,200 lb, with four anti-slip pads, polished rounded corners and use on carpet or hard floors.\n\nGlass is heavy to move, and at 36 x 46 inches it is one of the smaller mats here.",
     "specs": [
       "Size: 36 x 46\"",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,085",
     "imageUrl": "https://m.media-amazon.com/images/I/41UO1C7z6QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXSFBQLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXSFBQLH",
     "description": "The Koonmi is the pick for a large working area: at 46 x 55 inches, it is the largest glass mat here, useful if you roll between a desk and a return or shift position often.\n\nIt is 0.2-inch tempered glass rated for over 1,000 lb, with polished rounded corners, a detachable anti-slip pad and use on carpet or hard floors.\n\nIt is also the heaviest to move and needs a lot of floor space, and it costs more than twice as much as the GLSLAND at the time of writing.",
     "specs": [
       "Size: 46 x 55\"",

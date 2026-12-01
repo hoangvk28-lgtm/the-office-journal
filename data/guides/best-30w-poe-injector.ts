@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31tzYFYBz9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PR9CBGL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PR9CBGL",
     "description": "6x longer lifespan alongside 4kV surge and 6kV ESD protection, a more detailed durability claim than most competitors in this comparison make. Its Gigabit pass-through at 10/100/1000Mbps specifically targets bandwidth-intensive Wi-Fi 6 access points and 4K cameras, and a speed reset button lets you re-negotiate the connection without unplugging.\n\nCompared to the Ubiquiti pick below, this one works with a broader range of devices rather than being locked to one brand's access point lineup, while still naming specific Cudy AP compatibility.\n\nBest for buyers who want Gigabit speed, documented surge protection, and a re-negotiation button without being locked into one device brand.",
     "specs": [
       "30W, 802.3at/af, Gigabit pass-through",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11Sp8anLURL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7QDZYPX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7QDZYPX",
     "description": "This injector's listing specifically names compatibility with the Ubiquiti U6-LR, U6-Lite, and U6-Pro access points, coming directly from Ubiquiti rather than a third-party manufacturer. As a first-party accessory, it avoids any guesswork about whether a generic 30W injector will properly negotiate power with Ubiquiti's specific PoE implementation.\n\nCompared to the Cudy pick above, this one costs slightly more but removes any compatibility uncertainty for the specific Ubiquiti U6 lineup it's built for.\n\nBest for buyers with a Ubiquiti U6-LR, U6-Lite, or U6-Pro access point who want a guaranteed-compatible first-party injector.",
     "specs": [
       "30W, 802.3at PoE+",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21f0joQO6OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LZZRX5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LZZRX5N",
     "description": "Its Gigabit Ethernet input and output ports match the Cudy pick above on raw speed capability.\n\nCompared to the Cudy pick above, this one's UL certification is its main differentiator, at an identical price point, giving buyers a choice between Cudy's stated surge protection details and Omada's independent safety certification.\n\nBest for buyers who specifically want UL certification alongside standard 30W Gigabit performance.",
     "specs": [
       "Up to 30W, 802.3at/af auto-detect",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Etju6FL-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089LSM4QV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089LSM4QV",
     "description": "This injector's listing specifically states an auto-sensing safety feature that actively powers off when it detects non-standard PoE equipment rather than forcing power through, a protective behavior beyond basic auto-detection. Its 100Mbps port speed is explicitly stated as not supporting Gigabit devices, the clearest tradeoff for its lowest price in this comparison.\n\nCompared to the three Gigabit picks above, this one trades network speed for roughly half the price, a reasonable tradeoff for a basic IP camera or VoIP phone that doesn't need Gigabit throughput.\n\nBest for buyers on a tight budget with a standard-definition camera or VoIP phone that doesn't need Gigabit speed.",
     "specs": [
       "30W, 802.3at/af, 100Mbps only",

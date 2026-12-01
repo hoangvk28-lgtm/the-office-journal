@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TftkdWs1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C49PMJMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C49PMJMW",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is the strongest all-around choice here. Jadens bluetooth thermal label printer supports both bluetooth and USB cable connections, allowing you to print from smartphones, tablets, and computers (mac & windows). Utilizing advanced thermal direct technology, the wireless thermal label printer prints without any expensive toner or ink, making it a cost-effective and eco-friendly option.\n\nJADENS Thermal Labels is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print from any device",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GSfJc2BiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BJ5KSMH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BJ5KSMH",
     "description": "JADENS Thermal Labels is a strong alternative worth comparing directly against the top pick. Genuine jadens 4x6 thermal labels, 500 shipping labels per roll. Compatible with rollo, idrpt, zebra, brother, munbyn, and other direct thermal printers.\n\nSide by side with JADENS Bluetooth Thermal Shipping Label Printer, the real difference worth noting is waterproof, oil-proof, easy peeling with perforated line.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Genuine jadens 4x6 thermal labels",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H8c+Ugx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN9C11CP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN9C11CP",
     "description": "JADENS Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. The shipping label printer seamlessly switch between bluetooth and USB connections. Save both money and the environment with our thermal label printer.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Dual connectivity",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZsJTGgPML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H25CM23G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H25CM23G",
     "description": "Bluetooth Thermal Shipping Label Printer with Built-in Label Bin is a strong alternative worth comparing directly against the top pick. This shipping label printer includes an integrated label holder that supports roll label installation within the printer structure. Supports printing via bluetooth from iphone, ipad, android devices, and windows computers.\n\nJADENS Bluetooth Thermal Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Shipping label printer includes an integrated label holder",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419715Lq0uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB",
     "description": "MUNBYN Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Designed as a thermal printer, it lasts up to 970,000 labels, six times more than ordinary devices. 8% of label misalignment and delivers precision for flawless packaging and shipping labels.\n\nJADENS Bluetooth Thermal Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Versatile label sizes for more uses",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J-OvMkt-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08XQSSFZ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08XQSSFZ9",
     "description": "JADENS Direct Thermal Shipping Label is the best-value option in this roundup, priced lowest without a real capability gap. Genuine jadens 4x6 thermal labels, 350 shipping labels per roll. Compatible with rollo, idrpt, zebra, brother, munbyn, and other direct thermal printers.\n\nSide by side with JADENS Bluetooth Thermal Shipping Label Printer, the real difference worth noting is waterproof, oil-proof, easy peeling with perforated line.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Genuine jadens 4x6 thermal labels",

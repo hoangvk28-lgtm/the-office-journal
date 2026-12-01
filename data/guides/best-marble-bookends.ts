@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fnG4FDOKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR2QQRW2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR2QQRW2",
     "description": "Karibiber Marble Bookends for Heavy Books is the top pick in this comparison. Metallic silver and gunmetal veins streak like lightning across a stormy sky, creating instant drama in high-contrast interiors. The heavy duty marble bookends weight 7lb and are equipped with 4 non-slip pads to effectively minimize scratches on your desktop.\n\nKoville Italian Carrara Marble Bookends for Shelves covers similar ground, though the bookends for heavy books, lightweight and beautiful books is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Marble bookends",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tzVMxMv9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNPPJN9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNPPJN9Y",
     "description": "Koville Italian Carrara Marble Bookends for Shelves is a strong alternative worth comparing directly against the top pick. Each set of koville marble book ends includes four anti-slip pads that ensure a secure grip on any surface, weighted 7lbs, preventing your books from toppling over. Drawing inspiration from the majestic arc de triomphe, these decorative book ends add a touch of elegance to your shelves, elevating your space with sophistication.\n\nAgainst Karibiber Marble Bookends for Heavy Books, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Luxury italian marble",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4113aKOsUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VBQ2JH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VBQ2JH",
     "description": "Karibiber Travertine Bookends for Heavy Books is a strong alternative worth comparing directly against the top pick. This bookends for shelves made of roman travertine, which is produced in italy. The heavy duty bookends weight 6lb and are equipped with 4 non-slip pads to effectively minimize scratches on your desktop.\n\nAgainst Karibiber Marble Bookends for Heavy Books, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Strong and durable",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GBa9D+urL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBYQ8Z9Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBYQ8Z9Z",
     "description": "Creative Co-Op Half Arch Marble Bookends is the most affordable pick here that still clears the capability floor for this category. A pair of green marble bookends, each featuring a graceful half-arch design that brings a touch of architectural elegance. An impeccable choice for modern, boho, or minimalist interiors, these bookends add a serene yet sophisticated vibe.\n\nHeld up against Karibiber Marble Bookends for Heavy Books, both cover the basics equally well, what actually separates them is ideal for keeping books aligned and beautifully displayed on shelves or desks.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Pair of green marble bookends",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H6NlU9w2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9K19GLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9K19GLK",
     "description": "Heavy Duty Book Ends for Shelves is a strong alternative worth comparing directly against the top pick. This decorative bookends set features a unique multi-layered arch design that creates a sense of depth, paired with natural rock textures that give each piece distinctive character. 5 lbs, for a total of 5 lbs per set.\n\nKaribiber Marble Bookends for Heavy Books is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Modern minimalist design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31j22ub0AeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9GNTXYX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9GNTXYX",
     "description": "Marble Book Ends White is a strong alternative worth comparing directly against the top pick. Featuring a clean white base marble that is pristine and flawless. The heavy duty bookends weigh 7lb and are equipped with 4 non-slip pads to effectively minimize scratches on your desktop.\n\nSet next to Karibiber Marble Bookends for Heavy Books, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Italian marble",

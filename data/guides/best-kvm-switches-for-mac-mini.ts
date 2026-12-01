@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41K5Wvne7oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26",
     "description": "A high 8K@60Hz resolution ceiling future-proofs this switch well beyond typical Mac Mini display needs, backed by UGREEN's reliable aluminum build that aesthetically complements a Mac Mini desk setup.\n\nVery high 8K@60Hz resolution ceiling for future-proofing. On price, it comes in below UGREEN HDMI KVM Switch 2 Monitors 2 Computers 4K@60Hz, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Single monitor only, not suited for a dual-display setup.",
     "specs": [
       "1 monitor, 2 computers",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZrB2w7oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR",
     "description": "0 ports give real confidence for peripheral switching.\n\n0 ports for reliable Mac Mini peripheral switching.\n\nOn the other side, Verify EDID emulation behavior specifically confirmed on Mac Mini.",
     "specs": [
       "2 monitors, 2 computers",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41r-g4mzwpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y",
     "description": "Supports up to three monitors, appropriate for a Mac Mini Pro or Max chip variant confirmed to support this many external displays.\n\nOn the other side, More complex cable routing behind a Mac Mini setup.",
     "specs": [
       "3 monitors, 2 computers",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ",
     "description": "A low-cost switch appropriate for Mac Mini buyers wanting to test whether a KVM switch fits their desk setup before investing in a pricier model.\n\nThe real tradeoff against that pick: Verify EDID emulation behavior specifically confirmed on Mac Mini.\n\n0 ports for reasonable peripheral switching. On the other side, Single monitor only, verify your Mac Mini's external display support.",
     "specs": [
       "1 monitor, 2 computers",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ll9M3dnWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H",
     "description": "The absolute lowest price point in this guide, appropriate for Mac Mini buyers with a simple setup wanting the most affordable reliable option.\n\n0 KVM Switch 2 Port HDMI.\n\nOn the other side, Build quality less proven than higher-priced alternatives.",
     "specs": [
       "1 monitor, 2 computers",

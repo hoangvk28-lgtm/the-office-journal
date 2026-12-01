@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6,039",
     "imageUrl": "https://m.media-amazon.com/images/I/41zup4v0gaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYST53T6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYST53T6",
     "description": "On price, it comes in below Slim LED Digital Alarm Clock on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Wooden body, not a metal silver finish, if that's specifically what you want.",
     "specs": [
       "Wooden body, digital display",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,514",
     "imageUrl": "https://m.media-amazon.com/images/I/51nkvcknNtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXCKLRCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXCKLRCQ",
     "description": "On the other side, Different aesthetic than a traditional metal desk clock.",
     "specs": [
       "Mirror-surface LED display",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,512",
     "imageUrl": "https://m.media-amazon.com/images/I/4110W9wBQYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SB6ZY4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SB6ZY4P",
     "description": "On the other side, Verify current listing color/finish specifically for silver.",
     "specs": [
       "Metal body",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "342",
     "imageUrl": "https://m.media-amazon.com/images/I/41bV8TgkNlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092D5PZ23?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092D5PZ23",
     "description": "A decorative, crystal-accented mirrored silver clock with a silent movement, more ornamental than the functional options above.",
     "specs": [
       "8x8x2 in, mirrored with crystal accents",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "12",
     "imageUrl": "https://m.media-amazon.com/images/I/318gy1dNxbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QDTMNT9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QDTMNT9",
     "description": "A genuine stainless steel clock with a marble base, the most premium material combination in this comparison, though with a much smaller review base worth checking current feedback on.\n\nOne spot below Silent Desk Clocks 8x8x2 Inch Crystal Sparkle Twinkle Bling Square Mirrored in this ranking, it costs more than Silent Desk Clocks 8x8x2 Inch Crystal Sparkle Twinkle Bling Square Mirrored. The compromise here is straightforward: Smallest review base and lowest rating in this comparison, verify current feedback before buying. What you gain in return: Genuine stainless steel and marble construction, the most premium materials here. Whether that trade is worth it depends on which side matters more to you.\n\nWorth knowing before you decide: Genuine stainless steel and marble construction, the most premium materials here. On the other side, Smallest review base and lowest rating in this comparison, verify current feedback before buying. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "Stainless steel with marble base",

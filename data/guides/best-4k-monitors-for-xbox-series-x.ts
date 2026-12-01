@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LwYtBW9zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQVFPK7B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQVFPK7B",
     "description": "ZZA 32 Inch Curved Gaming Monitor 4K 160HZ Computer Monitor UHD 3840 * 2160P VA is the top pick in this comparison. 32Inch 4K curved display: enjoy breathtaking clarity and depth with the zza 32-inch 4K uhd curved monitor (3840x2160). 32 Inch monitor 160hz refresh rate: dominate every match with up to 160hz refresh rate and amd freesync support.\n\nAgainst Acer Nitro 27in QHD 2560x1440 Curved 180Hz Gaming Monitor EDA270U Pbmiipx, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32Inch 4K curved display",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Oyz2tX33L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJVK87Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJVK87Y7",
     "description": "Acer Nitro 27in QHD 2560x1440 Curved 180Hz Gaming Monitor EDA270U Pbmiipx is a low-cost pick that doesn't skip the essentials. 27\" Wqhd (2560 x 1440) 1500r curved widescreen gaming monitor. Vesa mounting compliant (75 x 75mm).\n\n0 & 1 x audio out (display port and HDMI cable included).\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27\" Wqhd (2560 x 1440) 1500r curved widescreen gaming monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EgYs9jTyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJYNKQ5T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJYNKQ5T",
     "description": "Samsung 37” Odyssey G7 (G75F) Series 4K UHD Curved Gaming Monitor is the priciest pick in this lineup. Samsung’s 37” 4K uhd odyssey g7 curved gaming monitor provides spectacular realism. 37” 1000R curved display with 4K uhd resolution wraps around the field of vision for next-level gaming.\n\nZZA 32 Inch Curved Gaming Monitor 4K 160HZ Computer Monitor UHD 3840 * 2160P VA lands in a similar spot overall, but the deciding factor between the two is 165Hz refresh rate and near-instant 1ms response time (gtg) minimizes lag for ultra-smooth gameplay.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 37” 4K uhd odyssey g7 curved gaming monitor provides spectacular realism",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zxRMQC0aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD",
     "description": "Samsung 32\" Odyssey (G55C) Series QHD 1000R Curved Gaming Monitor, is a strong alternative worth comparing directly against the top pick. Your gaming world, more lifelike than ever. Experience the next level of heart-pounding gaming; vivid scenes wrap even more tightly around you with the 1000r curved display, filling your peripheral vision and drawing you right into the character's shoes.\n\nAgainst ZZA 32 Inch Curved Gaming Monitor 4K 160HZ Computer Monitor UHD 3840 * 2160P VA, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Boost your reality",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PNr3HS-nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5PNTBP2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5PNTBP2",
     "description": "KTC 27 Inch 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. This 27-inch 4K monitor has stunning 3840 x 2160 resolution. 160Hz refresh rate allowing you to enjoy smooth visuals in action and racing games.\n\nSet next to ZZA 32 Inch Curved Gaming Monitor 4K 160HZ Computer Monitor UHD 3840 * 2160P VA, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4K uhd gaming monitor",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AMzm70p8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FF3F5HR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FF3F5HR",
     "description": "Samsung Odyssey G5 Series 27-Inch WQHD (2560x1440) Gaming Monitor is a strong alternative worth comparing directly against the top pick. Get your head in the game with odyssey’s 1000r panel, which matches the curvature of the human eye for maximum immersion and minimal eye strain. Your gaming world, now astoundingly lifelike.\n\nExpress 144hz refresh rate: more than double your potential frame production, with the odyssey g5, which is the main thing that distinguishes this pick from ZZA 32 Inch Curved Gaming Monitor 4K 160HZ Computer Monitor UHD 3840 * 2160P VA.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Unmatched immersion",

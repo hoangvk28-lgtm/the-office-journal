@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "A generalist design like this is a strong starting point, buyers with an especially heavy odor issue may still want a thicker carbon layer pick for longer-lasting odor control.\n\nThat said, standard carbon layer thickness, not the deepest odor-control pick here.",
     "specs": [
       "Washable pre-filter for hair and dander",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 31,954 Amazon ratings",
     "reviews": "31,954 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wb8TGSnPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L",
     "description": "PlasmaWave technology adds a genuine odor-neutralizing layer beyond mechanical carbon filtration alone, a meaningful advantage for a pet owner whose primary complaint is smell rather than visible hair or dander.",
     "specs": [
       "PlasmaWave odor-neutralizing technology",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "Explicitly marketed for pet dander with a filter indicator that helps track replacement timing, useful for an allergy-sensitive household where dander control is the priority over hair or odor alone.\n\nFilter indicator helps track replacement timing.",
     "specs": [
       "HEPA filter marketed for pet dander",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,559 Amazon ratings",
     "reviews": "3,559 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31K9NLoXncL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN2MGV5H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN2MGV5H",
     "description": "HEPASilent technology moves more air than a standard design, and higher airflow matters more for pet hair specifically since hair particles are physically larger and heavier than dander or odor molecules.\n\nA heavy-shedding-breed household benefits most from this airflow advantage, buyers whose primary issue is odor or dander alone may not need this level of airflow specifically.\n\nThe standout detail is that air quality sensor for real-time monitoring. Balancing that out, highest price in this guide.",
     "specs": [
       "HEPASilent high-airflow technology",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 63,485 Amazon ratings",
     "reviews": "63,485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316AtkHoSdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY",
     "description": "A moderate single-pet load is a reasonable fit here, a multi-pet or heavy-odor household likely needs one of the specialized picks in this guide instead.",
     "specs": [
       "True HEPA filtration",

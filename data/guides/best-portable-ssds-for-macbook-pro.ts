@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "30 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Kx15NoFzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7NZJ1SK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7NZJ1SK",
     "description": "SABRENT's Rocket XTRM 5 is certified for Thunderbolt 5, rated up to 64Gbps transfer, taking real advantage of the fastest Thunderbolt 5 ports found on the newest MacBook Pro models.\n\nTakes advantage of MacBook Pro's fastest Thunderbolt 5 ports. On price, it comes in below Corsair EX400U 2TB USB4 Portable External Type-C SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Premium price reflecting the top interface tier.",
     "specs": [
       "2TB capacity",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "382 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21F-0rmbcOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86",
     "description": "Corsair's EX400U 2TB is explicitly rated for Thunderbolt 4 compatibility, the standard port spec on most current MacBook Pro models, with speed up to 4000MB/s read.\n\n1-star rating, worth checking current reviews.",
     "specs": [
       "2TB capacity",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21K3rg5MWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT",
     "description": "Corsair's EX400U Survivor 1TB offers Thunderbolt-compatible USB4 speed up to 4000MB/s at a lower price than the certified Thunderbolt 4 drive above, a genuine value option for MacBook Pro users on a budget.\n\nOn the other side, 1TB capacity may be limiting for large creative project libraries.",
     "specs": [
       "1TB capacity",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S",
     "description": "2 Gen 2 speed up to 1050MB/s, a sensible choice for MacBook Pro users whose workload is mostly photos and documents rather than large video files needing full Thunderbolt bandwidth.\n\nThe real tradeoff against that pick: Does not take advantage of MacBook Pro's Thunderbolt bandwidth.\n\nOn the other side, Not ideal for large video project files.",
     "specs": [
       "1TB capacity",

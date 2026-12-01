@@ -158,7 +158,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KphJ99WZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH",
     "description": "5 inch size suited to a desk or shelf without overwhelming either. Custom engraving comes included, positioning it as a corporate award or milestone gift piece specifically. On the other side, Verify current review data on the listing.",
     "specs": [
       "Crystal material",

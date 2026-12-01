@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ozxD+KSxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLP5WMXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLP5WMXC",
     "description": "Dangbei Atom Portable Laser Projector is the top pick in this comparison. Access 10,000+ apps from google play and enjoy a vast library of 700,000+ movies and shows from top streaming services like netflix, youtube, prime video, hulu, disney+, and more. Elevate your viewing experience with unparalleled brightness, thanks to the 1200 iso lumens powered by cutting-edge alpd laser technology.\n\n82 lbs, lighter than a standard laptop is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Built-in netflix",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31twa8tth3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D17LQ4PR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D17LQ4PR",
     "description": "Dangbei DBOX02 Laser Projector 4K GTV is a strong alternative worth comparing directly against the top pick. Ultra-bright 4K visuals: experience stunning 4K laser projection up to 200” with 2450 iso lumens and alpd (advanced laser phosphor display) technology. Ultimate smart integration with google tv: stream seamlessly with google tv on the dbox02 4K laser projector and access 10,000+ apps, including licensed netflix, youtube, prime video, and hulu.\n\nImmersive 3d entertainment: bring movies to life with blu-ray 3d visuals on the dbox02 laser projector 4K, a detail worth checking closely before choosing between this and Dangbei Atom Portable Laser Projector.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Ultra-bright 4K visuals",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31D6dw+F0jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F437SQXF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F437SQXF",
     "description": "Dangbei MP1 MAX Triple Laser Projector 4K is the priciest pick in this lineup. True 4K integration: this advanced mp1 max 4K projector combines a hybrid triple laser + LED engine with 3100 iso lumens brightness for ultra-clear daytime viewing. The dangbei mp1 max laser projector 4K is a next-generation smart projector powered by instanpro ai.\n\nSide by side with Dangbei Atom Portable Laser Projector, the real difference worth noting is flexible placement with built-in adjustable stand: unlike traditional home projectors, this all-in-one unit includes a built-in stand with 360° horizontal rotation and 135° vertical tilt.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "True 4K integration",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fw0lbCsGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7RKFBFY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7RKFBFY",
     "description": "Dangbei DBOX02 Pro 4K Projector GTV is a strong alternative worth comparing directly against the top pick. Experience stunning 4K uhd (3840x2160) clarity with dangbei's l@ser technology, delivering 2000 iso lumens for vibrant daytime viewing. Built-in google tv certification offers 700,000+ movies/shows, prime video, disney+, and 10,000+ apps.\n\nThe gap between this and Dangbei Atom Portable Laser Projector isn't in the essentials, it shows up in dangbei's instanpro ai delivers instant perfection: auto-focus provides razor-sharp images, while real-time keystone correction maintains alignment.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Experience stunning 4K uhd (3840x2160) clarity",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410Er71HAcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXDQZ7PC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXDQZ7PC",
     "description": "Dangbei N3 Max Smart Projector is a strong alternative worth comparing directly against the top pick. Built on the exclusive vidaa os, the n3 max runs like a premium smart tv, smoother and more stable through months of heavy use, with zero lag. Powered by true 1000 iso lumens and full HD 1080p resolution with hdr10/hlg support, the n3 max delivers vibrant, crisp visuals even with ambient light.\n\nSide by side with Dangbei Atom Portable Laser Projector, the real difference worth noting is unlike open designs that let dust settle into the light path over time, causing black spots, yellowing, and brightness decay, the n3 max features a fully sealed optical engine.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Built on the exclusive vidaa os",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iOMAnvyHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXV2XXN1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXV2XXN1",
     "description": "Dangbei N2 mini Projector with Wifi and Bluetooth is a strong alternative worth comparing directly against the top pick. 190° tilt freedom, zero clutter: this mini projector features a built-in gimbal stand that offers 190° tilt, allowing you to project from floor to ceiling with ease. Netflix ready, stream with a click: the n2 mini portable projector features a smart linux os, giving you access to nearly 300 apps, including licensed netflix, youtube, and prime video for endless entertainment options.\n\nDangbei Atom Portable Laser Projector lands in a similar spot overall, but the deciding factor between the two is true 1080p, up to 120\" large screen: the n2 mini projector with WiFi and bluetooth offers stunning 1080p native resolution, delivering sharp, vibrant visuals for a truly immersive viewing experience.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "190° tilt freedom, zero clutter: this mini",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31AvbLxghrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Q5J3D35?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Q5J3D35",
     "description": "Dangbei DBX3 Pro 4K Projector is a strong alternative worth comparing directly against the top pick. True 4K 3d projector: true 4K resolution (3840 x 2160p) and 1800 iso lumens, delivering ultimate color and image with support for 4K, HDR 10, and hlg. Dangbei dbx3 pro projector uses an alpd light source with a lifespan of 30000h, providing a wider color gamut, and more realistic colors.\n\nAutofocus, ±40 degrees auto keystone correction, intelligent obstacle avoidance, and intelligent screen alignment, a detail worth checking closely before choosing between this and Dangbei Atom Portable Laser Projector.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "True 4K 3d projector",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uZzRRz-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB",
     "description": "Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth is the most affordable pick here that still clears the capability floor for this category. A roku account and internet connection are required for activation (creating an account is free). A simple and fast home screen: enjoy a simple projector interface with intuitive navigation, quick search, and personalized recommendations.\n\nSide by side with Dangbei Atom Portable Laser Projector, the real difference worth noting is 1080p full HD resolution: enjoy your favorite movies and tv shows in stunning high-definition picture quality for enhanced clarity and detail.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Roku account and internet connection are required",

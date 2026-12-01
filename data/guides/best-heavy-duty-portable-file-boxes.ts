@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,935",
     "imageUrl": "https://m.media-amazon.com/images/I/31tgxXrxOrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000K3GBGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000K3GBGY",
     "description": "This is a heavy-duty design, with a reinforced dual-lock body and handle rated for its own substantial weight, the most robust construction in this comparison and priced accordingly as the most premium pick here.\n\nMost reinforced construction in this comparison. On price, it's actually priced above Vaultz File Organizer Storage Box, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Overkill for light document storage.",
     "specs": [
       "Reinforced heavy-duty construction",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,705",
     "imageUrl": "https://m.media-amazon.com/images/I/41vOA84B1YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I",
     "description": "From the same established locking-storage brand as our top pick, this box's construction is more reinforced than a standard plastic box while remaining meaningfully more affordable than the dual-lock premium option above.\n\nOn the other side, Still heavier than standard plastic boxes.",
     "specs": [
       "Reinforced metal-body construction",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "7,808",
     "imageUrl": "https://m.media-amazon.com/images/I/419pjtp0ZDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005T7XNDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005T7XNDK",
     "description": "Honesty note: this is a standard-tier plastic box, not heavy-duty construction, included here as a direct comparison point for buyers deciding whether the premium picks above justify their added price and weight over this proven, affordable alternative.\n\nOn the other side, No lock.",
     "specs": [
       "Standard plastic construction, not heavy-duty",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "5,076",
     "imageUrl": "https://m.media-amazon.com/images/I/41PdCI0nCgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T6P8LB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T6P8LB6",
     "description": "Also a standard-tier box rather than heavy-duty, this Pendaflex pick's strong review history demonstrates that standard-tier construction can hold up reliably for most buyers who don't need the premium reinforcement of a true heavy-duty design.\n\nThe real tradeoff against that pick: Not heavy-duty construction.\n\nOn the other side, No lock.",
     "specs": [
       "Standard plastic construction",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "721",
     "imageUrl": "https://m.media-amazon.com/images/I/41khvywa+7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004GXB6RI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004GXB6RI",
     "description": "Another standard-tier alternative, this 4-pack works out to a strong per-unit cost if you need multiple boxes and have decided premium heavy-duty reinforcement isn't necessary for your realistic use case.\n\nOn the other side, Higher total upfront cost for the 4-pack.",
     "specs": [
       "Standard plastic construction, 4-pack",

@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31v-kzYIP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1YRSBMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1YRSBMN",
     "description": "Runs on a 10,000mAh/37Wh built-in cell inside an aluminum-alloy shell, with four simultaneous output rails: 5V USB at 2A, 5V DC at 2A, 9V DC at 2A, and 12V DC at 2A, for a combined 60W ceiling. That's enough rails to run a router and a separate 9V or 12V device off the same unit without an adapter.\n\nAmazon doesn't list a nominal wattage badge, and the seller is explicit that no standalone lithium batteries ship separately from the unit, so factor shipping restrictions into timing if you're ordering close to an outage. The five-layer protection stack (short circuit, voltage fluctuation, overcharge, over-discharge, temperature) is standard for this category rather than a differentiator.\n\nFive-layer protection circuitry is standard across the line. That said, no published Wh figure, only 10,000mAh and an implied 37Wh.",
     "specs": [
       "10,000mAh / 37Wh built-in",
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312p5-wC-LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF9QS7LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF9QS7LK",
     "description": "A larger-capacity sibling to the 10,000mAh aluminum-housed model in this lineup, this one packs 20,000mAh (74Wh) into the same aluminum-alloy shell and same five-rail layout: 5V USB, 5V DC, 9V DC, and two separate 12V DC outputs, rated for a combined 60W.\n\nHaving two independent 12V DC rails (each sharing a 5A budget) is the practical differentiator here, it's built to run a router and a modem off the same unit simultaneously rather than forcing a choice between one 12V device and the 9V rail. Like its sibling, the battery isn't sold as a standalone spare.",
     "specs": [
       "20,000mAh / 74Wh built-in",
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pHhSDy6PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWC8GVGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWC8GVGZ",
     "description": "The PoE output can carry both power and data over a single Ethernet run for supported gear.\n\nCHINTE is explicit that total draw must stay under 36W (voltage times current), so a 12V device pulling near 2A leaves little headroom for a second load on another rail. 7in footprint meant for a desk, shelf, or cabinet.\n\nPassive PoE (15V/24V) plus full DC rail lineup.",
     "specs": [
       "16,000mAh LiFePO4 battery",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CH0ulmnKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQR5GMN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQR5GMN4",
     "description": "20,000mAh with 5V, 9V, and 12V DC outputs plus USB and Type-C charging ports, and it's one of the few in this cluster that specifically calls out AVR (automatic voltage regulation) to keep output stable rather than just listing raw capacity.\n\nThe LED battery indicator shows remaining charge at a glance, useful during an extended outage when you're deciding whether to keep the router running or conserve the pack for a security camera instead. SKE markets this as a home-or-travel unit given its slim form factor, but doesn't publish a hard output-wattage ceiling the way TalentCell or CHINTE do.\n\nThe standout detail is that 5V/9V/12V plus USB and Type-C charging in one unit. Balancing that out, no published maximum wattage ceiling.",
     "specs": [
       "20,000mAh with AVR regulation",

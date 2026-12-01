@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC",
     "description": "Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the strongest all-around choice here. Our cord protector keeps cat from chewing cables.\n\nElectriduct 1/4\" UV Rated Non-Slit Wire Loom Flexible Conduit is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Q3YkHDtNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N7MP19V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N7MP19V",
     "description": "Electriduct 1/4\" UV Rated Non-Slit Wire Loom Flexible Conduit is a strong alternative worth comparing directly against the top pick. Fully covers, bundles, and hides wires, to protect cabling making it ideal for use in outdoor elements. Made of uv resistant nylon, for providing resistance to chemicals, sunlight, and abrasion.\n\nAgainst Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "25 Feet",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nSet next to Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BX9k2NZmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX7TBNP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX7TBNP7",
     "description": "Kable Kontrol UV Resistant Flame Retardant Nylon Split Wire Loom Tubing 3/8” is a strong alternative worth comparing directly against the top pick. This split wire loom tubing is specially formulated with black nylon and includes uv inhibitor, designed to resist cracking and aging when exposed to harsh outdoor conditions making it an excellent flame retardant. Our uv rated split loom is durable that safeguards cables against abrasion, auto fluids, oils, moisture, and chemicals, ideal for automotive, marine, agricultural, telecom, and construction applications.\n\nSet next to Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "3/8” Inch",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eYQ4wLY+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJCDN4RB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJCDN4RB",
     "description": "Electriduct 3/4\" UV Rated Flame Retardant Wire Loom Split Tubing is a strong alternative worth comparing directly against the top pick. Highly flexible sleeving with a slit down the length of the tubing that allows you to install cabling without diconnecting or removing connectors.\n\nSet next to Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "0.75\" (0.669\" Id / 0.835\" od)",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eYQ4wLY+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N487Z2R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N487Z2R",
     "description": "Electriduct 3/8\" UV Rated Flame Retardant Wire Loom Split Tubing is a strong alternative worth comparing directly against the top pick. Highly flexible sleeving with a slit down the length of the tubing that allows you to install cabling without diconnecting or removing connectors.\n\nSet next to Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "0.375\" (0.335\" Id / 0.433\" od)",

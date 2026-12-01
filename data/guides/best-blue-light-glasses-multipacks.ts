@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qT0HpY4qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085XGKBDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085XGKBDT",
     "description": "Gaoye Blue Light Glasses for Women is our overall pick in this lineup. Durable, flexible and super light plycarbonate frame, suitable for long-term wearing; stylish style, puts you in the spotlight all the time. Anti reflective, non-prescription amber tint lens; high transparency, restore the true color; besides, you can remove the lens and replace it with the prescription lens you want.\n\nWINTOO Blue Light Glasses for Woman Men is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Filter blue light glasses",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411AiyP3nrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Q7TH87B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Q7TH87B",
     "description": "WINTOO Blue Light Glasses for Woman Men is a strong alternative worth comparing directly against the top pick. Engineered with precision, our blue light glasses for woman utilize a professional-grade multi-layer coating to filter up to 99% of high-energy rays. Specifically designed for 8-10 hour workdays, these computer glasses women trust help minimize screen glare and visual tension.\n\nSide by side with Gaoye Blue Light Glasses for Women, the real difference worth noting is exposure to artificial light in the evening can disrupt your natural relaxation process.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Engineered with precision",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F90W20RwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGRHV4QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGRHV4QZ",
     "description": "Oilway Blue-Light Blocking Glasses for Women Men is a strong alternative worth comparing directly against the top pick. Take care of your eyes blue light glasses for women men can help you resist harmful blue light, reducing the blue light hazard caused by tv, telephone, digital screen and reading under fluorescent light. Enjoy your digital time without worrying about eye fatigue, reduce glare, fatigue, headaches, eye fatigue and dry eye, protect eyesight and help sleep without worrying about eye fatigue, blurred vision and headaches.\n\nSet next to Gaoye Blue Light Glasses for Women, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Take care of your eyes blue light glasses",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HhA5yGRUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXNYRK2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXNYRK2X",
     "description": "Okany 3 Pack Blue Light Blocking Glasses for Women Men is a strong alternative worth comparing directly against the top pick. Crafted from germany optical quality lenses and a polycarbonate frame, our gla-sses are not only lightweight and durable but also a breeze to clean. 0 upgraded 8-layer coating HD lenses are a marvel of modern technology.\n\nGaoye Blue Light Glasses for Women is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Uncompromising quality",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510lqcKoY4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NX85S3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NX85S3T",
     "description": "IBOANN Blue Light Blocking Glasses for Women is a strong alternative worth comparing directly against the top pick. Our blue light glasses boast uv400 protection, blocking harmful blue rays from computer screens. Our bluelight glasses are engineered to reduce blurry vision or strain caused by prolonged screen time.\n\nGaoye Blue Light Glasses for Women is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Blue light blocking",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417Kps3WYFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJRW64CX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJRW64CX",
     "description": "Maylle Blue Light Glasses for Woman Fashion Square Frame Computer Glasses is the best-value option in this roundup, priced lowest without a real capability gap. Effectively filter harmful blue light and uv rays. The frame is light and flexible, fitting the contours of your face, making it feel virtually weightless even when worn all day.\n\nThe gap between this and Gaoye Blue Light Glasses for Women isn't in the essentials, it shows up in embody multifaceted charm.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Anti-blue light lenses",

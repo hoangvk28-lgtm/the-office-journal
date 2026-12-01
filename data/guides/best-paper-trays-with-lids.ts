@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414WhWOBiGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRV9VBY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRV9VBY5",
     "description": "Svartur Flat Storage Bins with Lids is the strongest all-around choice here., Sized to fit letter-size and a4 paper horizontally without folding, making these classroom storage bins ideal for worksheets, homework organization, school papers, files, and craft materials.\n\nThe gap between this and 6 Pack Turn in Bins isn't in the essentials, it shows up in, Great for teachers, classrooms, homeschool setups, and student paper organization.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Task boxes for special education",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4100TuNcyML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX8YS9N5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX8YS9N5",
     "description": "6 Pack Turn in Bins is a strong alternative worth comparing directly against the top pick. Includes one tray each in smoke blue, tan, mint green, peach, sand, clay, well suited to storing school supplies or personal items. Each tray fits standard a4 and letter size paper, handouts, and workbooks, keeping documents neatly organized and easily accessible at all times.\n\nAgainst Svartur Flat Storage Bins with Lids, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "6-Pack in 6 boho colors",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XNa8x6HQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6SYYLV4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6SYYLV4",
     "description": "Aricsen Disposable 100 Pack 9×6 Inch Takeout Lunch Box Containers with Lids is a strong alternative worth comparing directly against the top pick. 100% Compostable & eco-friendly: made from fsc-certified paper, our container are a biodegradable and eco-friendly alternative to traditional plastic container. Our containers are stronger than ordinary disposable paper or plastic containers, offering excellent oil resistance, waterproofing, and cut-resistance.\n\nSet next to Svartur Flat Storage Bins with Lids, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "100% Compostable & eco-friendly: made from fsc-certified paper",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jAk2L2lOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHQF4YKS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHQF4YKS",
     "description": "Tinlade 12 Pcs Classroom Paper Storage Bins with Lids is the priciest pick in this lineup.\n\nAgainst Svartur Flat Storage Bins with Lids, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "You will get",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oYJz0eXXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GKMFWM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GKMFWM7",
     "description": "Hipiwe Set of 2 Flat Wicker Storage Basket Bins with Lid Woven Seagrass Box is the most affordable pick here that still clears the capability floor for this category. Multipurpose baskets - the organizer baskets can hold chargers, data cable, makeups, socks, underware to place on coffee table, shelf, kitchen, bathroom vanity, tv bench, wardrobe and dresser.\n\nSvartur Flat Storage Bins with Lids is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Natural seagrass- made of seagrass which is sturdy and long lasting",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416DopbYmPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1CHDNZ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1CHDNZ5",
     "description": "Tinlade 6 Pcs Classroom Paper Storage Bins with Lids is a strong alternative worth comparing directly against the top pick. Our storage organizers with lid adopts an easy lock design to prevent items from being lost effectively; the groove on lids makes stacking simple and safety; a great teacher paper storage for daily classroom use.\n\nAgainst Svartur Flat Storage Bins with Lids, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "You will get",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a55TE8WML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8",
     "description": "Flip-open, tool-free design presses the aluminum lid's thermal pad directly against the SSD for better heat transfer than slide-in enclosures. 2 Gen 2), no SATA support.\n\nReinforced ABS frame with an aluminum alloy top keeps the drive protected while staying slim enough for travel. No drivers or external power needed, works across laptops, desktops, and gaming handhelds.\n\nThermal pad presses directly against the SSD for better cooling than slide-in designs. On price, it comes in below Sabrent EC-SNVE Tool-Free NVMe & SATA Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 10Gbps ceiling limits it against 40/80Gbps enclosures.",
     "specs": [
       "10Gbps USB 3.2 Gen 2",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ErAAidH4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y",
     "description": "2 Type-C, bus-powered with no external adapter needed.\n\nThe ultra-slim aluminum case with ABS frame keeps it travel-friendly, and Sabrent rates real-world transfers up to 1000MB/s with a fast NVMe drive. A straightforward pick when you need SATA compatibility that the NVMe-only Sabrent models lack.\n\nOn the other side, 10Gbps ceiling versus Sabrent's 40Gbps options.",
     "specs": [
       "10Gbps USB 3.2, NVMe + SATA dual protocol",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NrjkgBHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS",
     "description": "Rated up to 3,900MB/s over USB4 or 2,700MB/s over Thunderbolt 3/4, with backward compatibility down to USB-C 20/10/5Gbps ports.\n\nUnlike Sabrent's fanless 10Gbps model, this one adds an integrated active cooling fan to sustain performance during large transfers. Optimized for PCIe Gen4 x4 SSDs like Sabrent's own Rocket 4 Plus line, works on both Windows and macOS with no drivers.\n\nOn the other side, Fan adds some operating noise versus fanless competitors.",
     "specs": [
       "Up to 3,900MB/s USB4 / 2,700MB/s TB3-4",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412jGLhzaPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FT59SB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FT59SB6",
     "description": "Sabrent is explicit that it's one of the only brands fully Intel-certified for Thunderbolt 3, not merely \"compatible,\" delivering up to 1,600MB/s. The tool-free case lifts open via a knob and a pin holds the SSD in place, with a fully detachable cable for choosing the right length per task.\n\nSolid aluminum construction handles heat dissipation without a fan. Sabrent flags this is NOT compatible with plain USB-C ports; your host needs a genuine Thunderbolt 3 port or the enclosure won't work at all.\n\nThe real tradeoff against that pick: Requires a genuine Thunderbolt 3 port, will not work on plain USB-C.\n\nOn the other side, 1,600MB/s ceiling is lower than newer 40Gbps USB4 enclosures.",
     "specs": [
       "Up to 1,600MB/s, Intel-certified Thunderbolt 3",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CEgfbWyXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CVNPMR4Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CVNPMR4Q",
     "description": "2 SATA SSDs in 2230/2242/2260/2280 sizes, with tool-free aluminum construction and built-in thermal padding, backward compatible with 10Gbps and 5Gbps ports.\n\nThe distinguishing feature here is status-responsive RGB lighting that indicates power and activity, a rare inclusion in this category, plus broad host support including Steam Deck and ROG Ally.\n\n2 Gen 2x2, which many Macs don't.\n\nOn the other side, RGB lighting can't be disabled per the listing.",
     "specs": [
       "20Gbps USB 3.2 Gen 2x2",

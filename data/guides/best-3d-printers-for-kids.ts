@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eiIgTaoqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R",
     "description": "Entina TINA2C 3D Printer for Kids & Beginners is the top pick in this comparison. Tina2c mini 3D printer is designed for first-time users and kids, with guided setup through the poloprint cloud app. Powered by the poloprint cloud app, users can access ai-powered search, photo-to-print features, and 20+ creative modules.\n\nAgainst Magic Jimmy 3D Printer for Kids, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easy start, beginner friendly 3D printer",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ReQwXRkLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRNHYXW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRNHYXW",
     "description": "Magic Jimmy 3D Printer for Kids is a strong alternative worth comparing directly against the top pick. Ai craft, ai doodle, ai minime and minimakie, draw, design, customize and print your own 3D creations. The enclosed printing chamber keeps all hot components and moving parts away from children at all times.\n\nEntina TINA2C 3D Printer for Kids & Beginners is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ai-powered design tools built for kids",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a strong alternative worth comparing directly against the top pick. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nCombines a 280°c direct drive extruder with dual-fan cooling and vibration compensation, a detail worth checking closely before choosing between this and Entina TINA2C 3D Printer for Kids & Beginners.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One-click automatic printing",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i6a7JxBfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H79YS84J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H79YS84J",
     "description": "Ugee Funbox 3D Printer for Kids is a strong alternative worth comparing directly against the top pick. 12,000+ Toys with endless diy fun:​imagine a home toy factory. 360°Safeshield & UL greenguard certified:​safety and clean air you can trust.\n\nWeighing this against Entina TINA2C 3D Printer for Kids & Beginners, designed as a 3D printer for kids, so easy to use ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "12,000+ Toys with endless diy fun:​imagine a home toy factory",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411YWNsSb8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9PBKFYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9PBKFYH",
     "description": "TINA2S Fully Assembled Mini 3D Printer for Kids and Beginners is the best-value option in this roundup, priced lowest without a real capability gap. Everything is included, just bring the imagination. Unlike other 3D printers that may malfunction if not meticulously assembled correctly, our printer is designed for reliable, long-term use right out of the box.\n\nLoad and retract filament at the touch of a button, a detail worth checking closely before choosing between this and Entina TINA2C 3D Printer for Kids & Beginners.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Complete starter kit",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hHDrUhXaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY8TDRF1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY8TDRF1",
     "description": "Entina TINA2 Plus 3D Printer is a strong alternative worth comparing directly against the top pick. This tina2 plus high speed 3D printer print speeds up to 250 mm/s help reduce waiting time and support fast project turnaround. Powered by the poloprint cloud app, this WiFi-enabled 3D printer gives access to 1,500+ printable models.\n\nHigh-efficiency ceramic hotend heats up in just 40 seconds for faster start-up and less downtime, a detail worth checking closely before choosing between this and Entina TINA2C 3D Printer for Kids & Beginners.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Start printing in minutes, beginner friendly",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a5uRplKsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJYBM76N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJYBM76N",
     "description": "Poly TC10 Touch Control Panel for Room Scheduling & Meeting Controls is the strongest all-around choice here. The tc10 can be used outside the room for scheduling, or inside the room as a video and room controller. 10” Touch display: intuitive controls are easy to find and use via clear, high-resolution display.\n\nLiterally Just A Surgery Squad Scheduler Coordinator Planner Pullover Hoodie covers similar ground, though schedule and conduct zoom meetings with ease is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "versatility",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PTz6XjgfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1KCN147?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1KCN147",
     "description": "Literally Just A Surgery Squad Scheduler Coordinator Planner Pullover Hoodie is a strong alternative worth comparing directly against the top pick. A surgery squad, outfit for surgical intensive care unit nurses, surgical squad, surgical nurses, surgeon, obstetric nurses, nurse anesthetists, operating room technician, anatomy nurse. A surgery squad, for sticu nurse, general surgery nurse, surgical technologist, surgeon, surgery intensive care unit nurse, operating room nurse, cst nurse, surgery nurse graduation, surgery scheduler.\n\n5 Oz, classic fit, twill-taped neck.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Surgery squad, outfit for surgical intensive care unit nurses, surgical squad",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dmBH3pASL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0845ZTKYB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0845ZTKYB",
     "description": "CCX 600 Business POE Phone Media Ships Without Power Supply is a strong alternative worth comparing directly against the top pick. 20 L x11 h x20 w (centimeters).\n\nSet next to Poly TC10 Touch Control Panel for Room Scheduling & Meeting Controls, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Package dimensions",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CGPppOqxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1KMNKC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1KMNKC2",
     "description": "Literally Just A Surgery Squad Scheduler Coordinator Planner Zip Hoodie is a strong alternative worth comparing directly against the top pick. A surgery squad, outfit for surgical intensive care unit nurses, surgical squad, surgical nurses, surgeon, obstetric nurses, nurse anesthetists, operating room technician, anatomy nurse. A surgery squad, for sticu nurse, general surgery nurse, surgical technologist, surgeon, surgery intensive care unit nurse, operating room nurse, cst nurse, surgery nurse graduation, surgery scheduler.\n\n5 Oz, classic fit, twill-taped neck, a detail worth checking closely before choosing between this and Poly TC10 Touch Control Panel for Room Scheduling & Meeting Controls.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Surgery squad, outfit for surgical intensive care unit nurses, surgical squad",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61om-0zzYIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005HOMMHS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005HOMMHS",
     "description": "Deco 79 Traditional Wood Multi-Panel Room Divider is a strong alternative worth comparing directly against the top pick.\n\nAgainst Poly TC10 Touch Control Panel for Room Scheduling & Meeting Controls, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Included components"
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vK2a9WvwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDNJZQ38?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDNJZQ38",
     "description": "Operating Room Scheduler Powerful Black History Month Pride Pullover Hoodie is a strong alternative worth comparing directly against the top pick. Empowering black history month design celebrating operating room scheduler with strong, smart, amazing, proud, and blessed words, highlighting love and civil values through bold afro-inspired art. Relevant for operating room scheduler, family members such as mom, dad, sister, brother, aunt, or uncle during black history month and community awareness moments.\n\nAgainst Poly TC10 Touch Control Panel for Room Scheduling & Meeting Controls, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Empowering black history month design celebrating operating room scheduler with strong",
@@ -374,7 +374,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+VORPs8ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BH98TXLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BH98TXLD",
     "description": "Modern Arch Velvet Room Divider Cream 3 Panel is a strong alternative worth comparing directly against the top pick. Luxurious velvet - rich, colorful velvet fabric adds a touch of opulence to any space. Vibrant colors - immerse yourself in a world of carefully curated hues hues with this vibrant and colorful room divider.\n\nThe gap between this and Poly TC10 Touch Control Panel for Room Scheduling & Meeting Controls isn't in the essentials, it shows up in no assembly required - this screen is ready to use out of the box.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Luxurious velvet - rich",
@@ -402,7 +402,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mMh4NrPmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDPFLV3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDPFLV3D",
     "description": "Operating Room Scheduler Powerful Black History Month Pride Sweatshirt is a strong alternative worth comparing directly against the top pick. Empowering black history month design celebrating operating room scheduler with strong, smart, amazing, proud, and blessed words, highlighting love and civil values through bold afro-inspired art. Relevant for operating room scheduler, family members such as mom, dad, sister, brother, aunt, or uncle during black history month and community awareness moments.\n\n5 Oz, classic fit, twill-taped neck.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Empowering black history month design celebrating operating room scheduler with strong",

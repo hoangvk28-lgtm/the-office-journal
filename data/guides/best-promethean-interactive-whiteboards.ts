@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vDfifmyGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM8Z5C31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM8Z5C31",
     "description": "The ActivPanel LE is EDLA certified with accessible Google search, a familiar menu bar, and quick access to Google Docs, Slides, Drive, Meet, and YouTube, alongside Promethean's own Essential apps: Annotate, Explain Everything Whiteboard, Screen Share, Spinner, and Timer.\n\nIt runs independently on Android OS, pairs with any connected computer, or accepts a Promethean OPS module to switch to Chrome or Windows OS entirely, genuine flexibility across three operating modes. Setup requires no time-consuming training, backed by 3-year onsite support.",
     "specs": [
       "65in 4K, EDLA-certified",
@@ -156,7 +156,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418O4laib8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW9GCDJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW9GCDJ4",
     "description": "The V10 Premium is configurable at purchase: buyers choose panel size, operating system (i5 Windows OPS, N97 Windows OPS, Chromebox, or Android OPS), and accessories, avoiding the compromise of a fixed hardware bundle.\n\nTouch-enabled picture-in-picture lets you view and interact with two connected sources simultaneously without switching inputs, a genuine productivity feature for comparing materials or monitoring a video call while presenting, on top of a built-in soundbar and 8-array mic.",
     "specs": [
       "55in 4K, configurable OS options",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XhHxmIEZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPRHVLFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPRHVLFQ",
     "description": "A prebuilt (not diskless) 1TB USB4 40Gb/s NVMe SSD solution rated over 2x faster than Thunderbolt portable enclosures at up to 3,836MB/s real-world. OWC's patented heat-dissipating design keeps the drive cool silently for consistent top speed rather than throttling under load.\n\nBus-powered and palm-sized, works with USB4, Thunderbolt, and USB-C hosts. Backed by OWC's tiered warranty: 2 years on the enclosure, 3 years on the complete solution, with the 40Gb/s USB-C cable and screwdriver included.\n\nPrebuilt with a real NVMe SSD already installed, no separate drive purchase needed. On price, it comes in below OWC Express 1M2 2TB, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Premium price versus diskless DIY enclosures.",
     "specs": [
       "Prebuilt 1TB, up to 3,836MB/s real-world USB4",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XhHxmIEZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPR88QFJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPR88QFJ",
     "description": "The 2TB step-up in OWC's Express 1M2 prebuilt line, sharing the same 3,836MB/s real-world USB4 performance, patented heat-dissipating design, and bus-powered palm-sized form factor as the 1TB model.\n\nSame 2-year enclosure / 3-year solution warranty tiers and included accessories (40Gb/s USB-C cable, screwdriver). The extra capacity commands a real price jump, so weigh whether 1TB is enough before paying for 2TB.\n\nOn the other side, Fixed capacity, no DIY swap path.",
     "specs": [
       "Prebuilt 2TB, up to 3,836MB/s real-world USB4",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dB5wqnhqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFJWMRN2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFJWMRN2",
     "description": "A four-bay diskless enclosure rated up to 3,200MB/s real-world over USB4/Thunderbolt/USB-C, built from aircraft-grade aluminum for rugged protection and heat dissipation. Smart adaptive fans only activate under load, aiming for near-silent operation during focused work.\n\nCertain models include OWC SoftRAID for RAID 0/1/4/5/1+0(10), and it also supports Apple Disk Utility RAID, Windows Disk Management RAID, and Windows Storage Spaces. Accepts your choice of 2230, 2242, or 2280 NVMe SSDs across all four bays, backed by a 2-year OWC warranty.\n\nOn the other side, Base model does not include SoftRAID, that's the pricier variant below.",
     "specs": [
       "4-bay, up to 3,200MB/s USB4",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dB5wqnhqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFJKGCFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFJKGCFP",
     "description": "Identical hardware to OWC's base Express 4M2 (4-bay, up to 3,200MB/s, adaptive fans, aircraft-grade aluminum), but bundled with OWC SoftRAID included, the fastest and most flexible RAID 0/1/4/5/1+0(10) tool OWC offers.\n\nWorth the price premium specifically if you plan to run RAID and want OWC's own software rather than relying on Apple Disk Utility RAID or Windows Storage Spaces. Same 2-year OWC warranty and USB-C 40Gb/s cable included.\n\nThe real tradeoff against that pick: Price premium over the base model if you don't need SoftRAID specifically.\n\nOn the other side, Diskless, four SSDs purchased separately.",
     "specs": [
       "4-bay, up to 3,200MB/s USB4",

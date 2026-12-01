@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H9C3WL86L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXQ7C4Y9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXQ7C4Y9",
     "description": "Desk Fan, Small Quiet Table Fan, Digital Display, 360° Adjustable Tilt is our overall pick in this lineup. With premium motor and 7‐blade design, the desk fans small quiet delivers a strong wind that cools you down fast. 360° Adjustable tilt: the table fan features 360° free rotation to adjust airflow direction effortlessly.\n\nSet next to Amazon Basics Air Circulator Desk Fan for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Premium motor and 7‐blade design, the desk fans small",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xkPFkQlbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082MY2MX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082MY2MX3",
     "description": "Amazon Basics Air Circulator Desk Fan for Bedroom is a strong alternative worth comparing directly against the top pick. 9 inches (lxwxh) with three 7-inch blades, this fan occupies minimal space on floors or tables, well suited to various room types such as bedrooms, living rooms, home offices, and kitchens. Enjoy personalized airflow with a 90-degree variable tilt feature, allowing you to direct the airflow precisely where you need it.\n\nSave energy without sacrificing performance, a detail worth checking closely before choosing between this and Desk Fan, Small Quiet Table Fan, Digital Display, 360° Adjustable Tilt.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Compact design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jCqTEJoRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYJ2S1B6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYJ2S1B6",
     "description": "ColdSky Portable Handheld Fan is a strong alternative worth comparing directly against the top pick. Coldsky personal fan is equipped with a high-quality brushless motor and 7-blade design that will provide powerful airflow. Coldsky battery operated fan built-in 4000mah battery and energy-efficient technology.\n\nSet next to Desk Fan, Small Quiet Table Fan, Digital Display, 360° Adjustable Tilt, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "3 Seconds cooling & 5 speeds",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lT-5dMvLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001R1RXUG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001R1RXUG",
     "description": "Honeywell TurboForce Air Circulator is a strong alternative worth comparing directly against the top pick. ** it’s sized to be a table or desk fan or wall-mounted, and provides cooling in small to medium-sized rooms. Honeywell turboforce fans have an aerodynamic turbo design to maximize air movement and power for intense cooling or energy-saving air circulation.\n\nThe gap between this and Desk Fan, Small Quiet Table Fan, Digital Display, 360° Adjustable Tilt isn't in the essentials, it shows up in with 3 speeds and a 90° pivoting adjustable head, you’ll always be comfortable and cool!.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Small floor or tabletop fan",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KnE-wpqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00YU1O15U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00YU1O15U",
     "description": "Honeywell QuietSet Personal Table Fan is a strong alternative worth comparing directly against the top pick. Help improve cooling and energy savings* throughout the indoors from living room to bedroom with a Honeywell tower fan; choose from tower fans to personal portable fans and whole room fans that are all a great choice. The #1 selling tower fan* is not just a personal fan.\n\nDesk Fan, Small Quiet Table Fan, Digital Display, 360° Adjustable Tilt is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Honeywell quality",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416mBwrrx7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3V143RM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3V143RM",
     "description": "Gaiatop Desk Fan is a strong alternative worth comparing directly against the top pick. 73 lb, combines deep-pitched blades and aerodynamic design to propel air and help room fan to circulate strong cold air and cooling large areas faster. 2 m/s; the cooling fan is powerful and quiet enough to give you a comfortable working and resting environment.\n\nAgainst Desk Fan, Small Quiet Table Fan, Digital Display, 360° Adjustable Tilt, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Small desk fan is only 5.59*5.65*4.33 inch/ 0.73 lb",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dBGc46DcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBMD2FR9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBMD2FR9",
     "description": "Coolhill USB Desk Fan for Bedroom: 100 Speeds Digital Display Quiet Portable is a strong alternative worth comparing directly against the top pick. 100 Adjustable speeds & digital display - coolhill desk fan with 1 - 100 adjustable wind speeds. Powerful airflow & 120° oscillation - the desk fan delivers powerful gentle airflow through turbocharging with a max of 6m/s.\n\nDesk Fan, Small Quiet Table Fan, Digital Display, 360° Adjustable Tilt is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "100 Adjustable speeds & digital display - coolhill desk fan",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DDI+JvQoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GH7X9FGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GH7X9FGS",
     "description": "Levoit Tower Fan for Bedroom is the premium option here, positioned above the rest on price. With an efficient dc motor and vortexair technology, this fan produces high-performance airflow and a strong, focused breeze for consistent comfort. Our upgraded dc motor maintains low noise output, from 20 to 43db across all speed levels, with optional sound and display-off functions, creating a peaceful environment for work, rest, or distraction-free sleep.\n\nWith 5 fan speeds and an additional turbo speed, this fan delivers personalized comfort, a detail worth checking closely before choosing between this and Desk Fan, Small Quiet Table Fan, Digital Display, 360° Adjustable Tilt.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Comfort without compromise",

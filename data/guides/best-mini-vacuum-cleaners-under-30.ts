@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ES4+OEA1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7FS8VFY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7FS8VFY",
     "description": "Vishui Mini Desk Vacuum Cleaner is the top pick in this comparison. Mini vacuum for desk is made of high quality clear plastic and acrylic panel, it feels and looks nice, the panel is similar to glass, with a chic display, stronger and safer. Mini vacuum cordless for desk easily cleans dust from desktops, computers, keyboards, and other surfaces; thanks to its handheld size, it effectively cleans hair and dust in different hard-to-reach places.\n\nAgainst IFTHFOUR Computer Vacuum Cleaner Cordless, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Elegant construction",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Cub50j-TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7Y189CK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7Y189CK",
     "description": "IFTHFOUR Computer Vacuum Cleaner Cordless is a strong alternative worth comparing directly against the top pick. This handheld vacuum glides effortlessly for one-handed cleaning anywhere. Tackle dust, crumbs, and pet hair with adjustable suction modes (eco/max) and high-speed compressed air blowing.\n\nNot just a computer vacuum, but also an air duster and blower, a detail worth checking closely before choosing between this and Vishui Mini Desk Vacuum Cleaner.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Handheld vacuum glides effortlessly for one-handed cleaning anywhere",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41itp26llGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDNTJFFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDNTJFFB",
     "description": "LYFUHUI Car Handheld Vacuum Cordless 13000 PA Suction Power is a strong alternative worth comparing directly against the top pick. The handheld vacuum is free to move to the car, office and other scenarios, especially suitable for small spaces (such as car seat clearance). Universal type-c interface, support fast charging, compatible with mobile phone chargers/power banks, convenient for outdoor use.\n\nAgainst Vishui Mini Desk Vacuum Cleaner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Cordless and portable design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51O8Y9a7AsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06ZY896ZM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06ZY896ZM",
     "description": "ThisWorx Handheld Car Vacuum is a strong alternative worth comparing directly against the top pick. 4 lbs), and easy to use. Made for on-the-go use and to solve out-of-reach problems.\n\nVishui Mini Desk Vacuum Cleaner lands in a similar spot overall, but the deciding factor between the two is is the battery always dying when you need a car vac?.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Mini vacuum for car or truck that is compact",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a9AzMEh1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4QFS2GQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4QFS2GQ",
     "description": "Scstartx Portable Car Vacuum Cordless Mini Handheld Vacuums Cleaner is a strong alternative worth comparing directly against the top pick. The portable car vacuum adopts advanced motors, with a maximum speed of up to 50000rpm. 92 pounds, is lightweight, easy to carry and store.\n\nVishui Mini Desk Vacuum Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Portable car vacuum adopts advanced motors, with a maximum speed of up to 50000rpm",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414jIt9vOFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7VX8CHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7VX8CHM",
     "description": "KIMO Leaf Blower Cordless with Battery and Charger is the top-tier pick in this comparison. Buy kimo leaf blower cordless with battery and charger, and you'll get a leaf blower, vacuum cleaner, inflator, and deflator all in one.\n\nHeld up against Vishui Mini Desk Vacuum Cleaner, both cover the basics equally well, what actually separates them is with this upgraded brushless motor, you enjoy consistent blowing and vacuuming power.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Replaces blower, vac, pump, and deflator",

@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51sv2-6VaNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZSB1DMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZSB1DMW",
     "description": "This 14 inch extender states specific display figures most competitors leave vague, 300 nits brightness, 1000:1 contrast, and 72% NTSC color coverage, plus a full 180 degree rotation for landscape and portrait modes. It ships with every cable option needed, a Type-C cable, an HDMI cable, and a USB-C to USB-A cable, so you're covered whether your laptop has a full-featured Type-C port or only HDMI and USB-A.\n\n\" It also flags a genuine compatibility caveat directly: some older devices, including certain Surface models, may not support the required ports, worth checking before buying rather than discovering after.\n\nBest for buyers who want documented display specs to compare against, not just general marketing language, and who want every cable option included for maximum laptop compatibility.",
     "specs": [
       "14\" FHD IPS, 300 nits, 1000:1 contrast, 72% NTSC",
@@ -235,7 +235,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419LKTpSIzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCQ23LPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCQ23LPV",
     "description": "At under $80, this is the cheapest extender in this comparison with a built-out feature set rather than a stripped-down budget option, including an aircraft-grade aluminum kickstand for height, tilt, and swivel adjustment, and a silicone-padded anti-pinch design specifically meant to prevent damage to both the laptop and the extender during attachment.\n\nCompared to the pricier picks here, VueForge doesn't state specific nits or color gamut figures, describing the display more generally as \"vibrant\" and \"crisp,\" a real gap in documentation versus the ROYY pick. It does back the purchase with a 1-year warranty and 24/7 customer support, a specific commitment some cheaper competitors don't mention.\n\nBest for buyers who want the lowest price in this comparison while still getting an adjustable, protected attachment mechanism rather than a bare-bones clip.",
     "specs": [
       "14\" FHD IPS panel, 1.8 lbs",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YpwomRTsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2L4PRPJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2L4PRPJ",
     "description": "This extender offers 226 degrees of screen rotation, the widest range in this comparison, letting you turn the display fully toward a colleague during a presentation or fold it inward for privacy, beyond what the 180 degree picks here allow. It also includes a built-in speaker, an eye-care mode for reduced blue light and flicker, and states specific figures: 300 nits, 72% SRGB, and a 60Hz refresh rate.\n\n87 lbs, it's among the thinnest and lightest options here, with a mounting clamp described as attaching securely without wobbling, a specific claim addressing a common complaint about cheaper clip-on extenders. Compared to the ROYY pick's 72% NTSC figure, Miesebe's 72% SRGB uses a different color space standard, worth knowing they aren't directly the same measurement even though the numbers look similar.\n\nBest for buyers who specifically want the widest rotation range for presentations or shared viewing, along with a built-in speaker.",
     "specs": [
       "14\" FHD IPS, 300 nits, 72% SRGB, 60Hz",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51k2TKAKpxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVWQ6KZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVWQ6KZS",
     "description": "99 version also on the market, sharing the same 1080P IPS panel with 300 nits brightness and 75% SRGB, plus 180 degree rotation and built-in speakers for video calls. It ships with all three cable types (Type-C, USB-C to USB-A, and HDMI) in the box.\n\n99 price as the Miesebe pick, the choice between them mostly comes down to rotation range, 180 degrees here versus 226 on Miesebe, since the core panel specs are otherwise very close. KEFEYA's listing is explicit that using the HDMI cable requires an additional USB-A power connection, the same caveat ROYY states, a detail worth knowing before assuming HDMI alone powers the screen.\n\n99 version, and don't need Miesebe's wider rotation range.",
     "specs": [
       "14\" FHD IPS, 300 nits, 75% SRGB",

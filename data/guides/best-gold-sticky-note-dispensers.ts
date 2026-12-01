@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51cY482PQCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTF9ZZ95?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTF9ZZ95",
     "description": "Rhinestone Self Stick Note Pad Holders 4 x 4 Inches Crystal Note Holder Sticky is our overall pick in this lineup. Each bling cute note dispenser is destined in approx., and its desgin is suitable for most people to use.\n\nNatSumeBasics Gold Sticky Note Holder Memo Note Pad Holder Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Practical and delicate",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21KtlcNk+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQCGD9RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQCGD9RK",
     "description": "NatSumeBasics Gold Sticky Note Holder Memo Note Pad Holder Dispenser is a strong alternative worth comparing directly against the top pick. This gold sticky note holder features a clear acrylic body and a pure gold tone front, creating a modern and sophisticated look that will enhance the appearance of your desk. Made from high-quality acrylic material and pure gold plated stainless steel, this memo holder is durable, sturdy and has a high clarity finish with polished edges.\n\nSide by side with Rhinestone Self Stick Note Pad Holders 4 x 4 Inches Crystal Note Holder Sticky, the real difference worth noting is with its contemporary design, this memo holder is not only stylish but also practical.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Elegant design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419eJb4Ex6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM74MQM4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM74MQM4",
     "description": "BTSKY Golden Glass 3x3 Inch Sticky Note Holder with Pen Slot is the priciest pick in this lineup. Well suited fit for 3x3 inch notes: specifically designed to hold standard 3x3 inch sticky note pads perfectly. Elevate your workspace with our sophisticated sticky note holder with pen slot.\n\nRhinestone Self Stick Note Pad Holders 4 x 4 Inches Crystal Note Holder Sticky is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "well suited fit for 3x3 inch notes",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zjTavJzwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVQH4BH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVQH4BH6",
     "description": "SMART& COOL Magnetic Pop-Up Note Dispenser for 3 x 3 in Accordion-Style is a low-cost pick that doesn't skip the essentials. One magnetic pop-up note dispenser, plus 50-sheet of 3 x 3 in accordion-style sticky notes. Designed specifically for 3 x 3-inch accordion-style sticky notes, not compatible with regular sticky notes.\n\nRhinestone Self Stick Note Pad Holders 4 x 4 Inches Crystal Note Holder Sticky is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "What you get",

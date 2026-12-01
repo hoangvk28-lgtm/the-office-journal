@@ -114,7 +114,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411fuyCdRqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3FM7Z4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3FM7Z4L",
     "description": "2 Gen 2 (10Gbps) or higher on the host device to hit the full 5Gbps rate, in a rugged aluminum housing with a braided pigtail cable for durability.\n\nIt's plug-and-play on current macOS and Windows, though older systems or specific Linux kernels may need the latest Realtek RTL8157 driver, and it's explicitly not compatible with Android devices.",
     "specs": [
       "USB-C to 5Gb Ethernet",
@@ -141,7 +141,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316U1wLOFzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNSTHRGQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNSTHRGQ",
     "description": "2 Gen 2 host port to hit full speed.",
     "specs": [
       "USB-C to 5Gb Ethernet, RTL8157 chip",
@@ -168,7 +168,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ow329LAnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJ7J8DR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJ7J8DR",
     "description": "X-only ports, phones, or tablets.\n\nMacOS includes native drivers, but Windows and Linux require a manual driver install (Marvell AQtion Driver), and full 10G speed additionally requires 10G-capable broadband, router, and Cat6a or higher cabling.",
     "specs": [
       "USB4/Thunderbolt to 10G Ethernet",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tU52drFJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVDG68JX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVDG68JX",
     "description": "This variant adds 140W USB-C Power Delivery passthrough to Cable Matters' 5Gb Ethernet adapter, letting a MacBook or USB-C laptop stay powered while using wired Ethernet, ideal for compact desk setups needing one cable for both.\n\n2 Gen 2 host port requirement for full 5Gbps.",
     "specs": [
       "USB-C to 5Gb Ethernet + 140W PD passthrough",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nkytx4vVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ9QGQYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ9QGQYR",
     "description": "5Gbps, still a meaningful jump over Gigabit.\n\n5GbE, 1GbE, or 100Mbps and is driver-free on Windows 10/11 and macOS, though Linux needs a recent Realtek r8157 kernel driver. It's wired-only, not a WiFi or cellular adapter.",
     "specs": [
       "USB-C to 5Gb Ethernet (NT-C5GA)",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fiXhBRCvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1WJFR5V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1WJFR5V",
     "description": "This 10G adapter is engineered specifically to address the heat issues common in 10GbE USB adapters, using the Realtek RTL8159 controller plus a heat sink and thermal silicone for cool, reliable operation during sustained transfers.\n\n2 Gen 2x2 (20Gbps) port for best results.",
     "specs": [
       "USB-C to 10Gb Ethernet, RTL8159 chip",

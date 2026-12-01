@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hTrhg8NbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT875YG7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT875YG7",
     "description": "Both file drawers use an adjustable hanging-rail system that slides to fit Legal, Letter, or A4 folders interchangeably, so switching document sizes later does not require new hardware. 3 inch desktop is wide enough to run two pieces of equipment side by side, whether that is a printer and a scanner or a laptop and a desk lamp.\n\nA built-in outlet with two AC sockets and two USB ports can power up to four devices at once, and two open shelves above the drawers keep frequently used supplies within reach rather than buried in a drawer. The MDF and metal-frame construction includes anti-tip hardware standard, which matters more in households with kids or pets than in a closed office.",
     "specs": [
       "43.3in wide desktop, 2 file drawers",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414pk-OMVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6YK1KDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6YK1KDK",
     "description": "Two curved sliding doors flank the file drawers here, a distinct design choice from the flat cabinet doors most competitors use, and they open without needing swing clearance, useful in a tighter office layout. The two file drawers accommodate three document sizes, A4, letter, and legal, without needing separate hardware for each.\n\n7 inch desktop is on the smaller side of this cluster but still fits a printer or several smaller items comfortably. Vacuum-formed wood grain paired with metal handles and tapered legs is described as a transitional style, aiming to bridge mid-century and modern rather than committing fully to either.",
     "specs": [
       "39.4in x 15.7in desktop, 2 file drawers",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S4N750yjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H36FM377?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H36FM377",
     "description": "Each drawer here rolls on smooth wheels at the bottom for easier access, an uncommon detail among lateral file cabinets, and is individually rated to hold up to 55 lbs while fitting letter or A4 size file boxes. Five open storage cubes above the drawers include two adjustable shelves, giving a mix of visible and enclosed storage in one unit.\n\nThe finish uses eco-friendly, water-based paint certified to meet 16 CFR Part 1303 formaldehyde and lead safety standards, worth noting for anyone sensitive to off-gassing from new furniture. Gold handles against a sleek minimalist body are meant to double as either a filing cabinet or a decorative credenza depending on where it is placed.",
     "specs": [
       "2 drawers, rolling-wheel access, 55 lbs each",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aJ-30sLUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMF9BDD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMF9BDD6",
     "description": "4 inch desktop is wide enough for up to three machines running side by side. Both drawers use adjustable layouts rather than fixed dividers, so they can hold A4, letter-sized paper, or FC folders interchangeably.\n\nA sliding barn door and sleek iron accents give this a rustic-industrial look rather than a plain laminate finish, and it is backed by a 1-year manufacturer warranty, worth noting since not every cabinet in this price range includes one. Beyond file storage it is built sturdy enough to double as a TV stand, pantry cabinet, or entryway table if repurposed later.",
     "specs": [
       "46.4in desktop, 2 adjustable-layout drawers",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gKov6K5IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMF6ZJMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMF6ZJMF",
     "description": "4 inch desktop is wide enough for up to three machines running side by side. Both drawers use adjustable layouts rather than fixed dividers, so they can hold A4, letter-sized paper, or FC folders interchangeably.\n\nA sliding barn door and sleek iron accents give this a rustic-industrial look rather than a plain laminate finish, and it is backed by a 1-year manufacturer warranty, worth noting since not every cabinet in this price range includes one. Beyond file storage it is built sturdy enough to double as a TV stand, pantry cabinet, or entryway table if repurposed later.",
     "specs": [
       "46.4in desktop, 2 adjustable-layout drawers",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ajYoPd4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR",
     "description": "The desktop-integrated power strip is the standout feature here, letting you charge a phone, run a desk lamp, or plug in a laptop without ever bending down to hunt for a wall outlet. Six open compartments up top handle active folders and small supplies, while three differently sized drawers below separate letter and A4 documents from miscellaneous items.\n\nA single door cabinet at one end covers personal items you would rather not display, and the shelf height inside adjusts to fit taller binders or shorter stacks. It ships in two parcels to keep each box manageable, though that also means the two boxes can arrive on different days.",
     "specs": [
       "60in wide, 6 open compartments, 3 drawers",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413VkTgy8TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTYW893W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTYW893W",
     "description": "The bottom drawer is the one worth noting here since it includes built-in hanging file rails sized for standard A4 and Letter folders, so there is no separate hardware to buy or install before it can hold hanging files. The two drawers above it are shallower, roughly 6 inches deep, and are sized more for silverware, remotes, or notebooks than paperwork.\n\nA left-side compartment uses space-saving sliding doors that need zero clearance to open, which matters if the cabinet sits in a tight corner, and its two adjustable shelves move between three height settings. Two heavy-duty anti-tip anchors are included standard rather than sold separately, which is worth checking for on comparable pieces that treat anti-tip hardware as an add-on.",
     "specs": [
       "60.2in wide top, 3 drawers, sliding-door cabinet",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51f3RA6dABL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F29HRN9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F29HRN9M",
     "description": "Four drawers split across two different sizes give this more organizational range than a typical uniform 2-drawer file cabinet, with the larger drawers built for letter and A4 documents and the smaller ones meant for stationery and loose supplies. A lock is included, though it is worth checking exactly which drawer it secures before assuming the whole unit locks.\n\nA built-in power outlet with two AC sockets and two USB ports lets a laptop or phone charge directly at the cabinet instead of running a cord across the floor. The vintage walnut finish with black hardware accents leans mid-century, which will read as a style choice rather than a neutral fit in every office.",
     "specs": [
       "4 drawers, 2 different sizes",

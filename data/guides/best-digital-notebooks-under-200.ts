@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "329",
     "imageUrl": "https://m.media-amazon.com/images/I/41StVO0JWOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP",
     "description": "The XPPen 3 in 1 is here to show what a little more money buys: a 10.95-inch color display and 16,384 pressure levels, the most capable specification in this guide on paper.\n\nAt the time of writing it is priced well above $200, so it only fits this budget if the price drops. Check the current listing before assuming it qualifies.\n\nIf you mainly take text notes, the extra capability matters less than it does for sketching or annotating in color, and the XPPen Note Plus covers note-taking for a fraction of the price.",
     "specs": [
       "Display: 10.95\" color",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "118",
     "imageUrl": "https://m.media-amazon.com/images/I/31VzGzvO4SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKT9PNFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKT9PNFC",
     "description": "The Penstar eNote2 is the only true E Ink device here, and it is included to show the price gap: at the time of writing it costs more than twice the $200 budget.\n\nE Ink behaves more like paper than an LCD writing tablet, and it can display documents for reading and annotation. The pen is included.\n\nIf E Ink is what you want, it is worth saving for rather than compromising; if not, the LCD tablets below cover handwritten notes for much less.",
     "specs": [
       "Display: 10.3\" E Ink",
@@ -94,7 +94,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,889",
     "imageUrl": "https://m.media-amazon.com/images/I/31djMiO0-jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCDRFJQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCDRFJQG",
     "description": "The XPPen Note Plus is our pick for most people shopping under $200: the pen is included in the price, and notes sync to your phone over Bluetooth.\n\nIt is a Bluetooth writing tablet rather than an E Ink screen, so it captures your handwriting and sends it to an app rather than displaying documents. For note-taking, that is often all you need, and it keeps the cost well under the budget.\n\nIt also has by far the most buyer reviews of the products here, which gives more feedback to check before you buy.",
     "specs": [
       "Type: Bluetooth writing tablet",
@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "671",
     "imageUrl": "https://m.media-amazon.com/images/I/41PJ-F0w37L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BG2T9SGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BG2T9SGV",
     "description": "The HUION Note is the better fit if you want one device for notes and drawing: it works as a digital notebook and as a drawing tablet, and its pen is battery-free, so there is nothing to charge.\n\nIt costs a little more than the XPPen Note Plus at the time of writing. The drawing-tablet mode is the reason to choose it; for note-taking alone, the XPPen covers the same need.",
     "specs": [
       "Type: 2-in-1 notebook and drawing tablet",
@@ -153,7 +153,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "58",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM5RJPa2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C",
     "description": "The SyncPen takes a different approach: instead of a tablet, it is a smart pen that captures what you write on paper and syncs it to an app in real time.\n\nThat suits anyone who prefers the feel of paper but still wants a digital copy. It is also the least established product here, with the fewest buyer reviews, so it is worth reading recent feedback before relying on it.",
     "specs": [
       "Type: smart pen with paper",

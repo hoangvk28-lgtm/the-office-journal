@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514E8znfEBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYLCL424?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYLCL424",
     "description": "What sold us on ATOMSTACK Swift 7W Laser Engraver is simple. High precision & reliable operation the atomstack swift 7w laser cutting machine is an upgraded model, which is more powerful, intelligent and stable than others. Atomstack swift 7w laser engraving machine has a built-in screw rod and a long focal length.\n\nOn top of that, Laser cutter and engraving machine are easy and quick to assemble. & extensive accessories the metal laser engraver can be connected via type-c and USB cable. A strong contender once you look past the headline spec.",
     "specs": [
       "High precision & reliable operation the atomstack swift 7w laser cutting",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NOWZblaqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSRJGHP4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSRJGHP4",
     "description": "Artilume Foldable Laser Engraver is the pick that surprised us most in this lineup. Equipped with a high-performance 7w diode laser, delivering stronger engraving power and the ability to cut thin wood (up to 4mm basswood with multiple passes). 01mm engraving accuracy through a rigid aluminum frame and advanced stepper motor system.\n\nIt doesn't stop there either. Engraves wood, leather, kraft paper, bamboo, dark acrylic, coated metal, and many craft materials. Compact yet practical engraving space suitable for coasters, small signs, leather patches, gift tags, ornaments, and desktop diy projects. That combination alone makes it worth a second look.",
     "specs": [
       "High-performance 7w diode laser, delivering stronger engraving power and the ability",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uuDePljkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZV9QCFL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZV9QCFL",
     "description": "There's a real reason WIZMAKER Wand Laser Engraver and Cutter Machine made this list. Engrave and cut wood, bamboo, leather, felt, paper, cardboard, cork, mdf, fabric, and coated metals. Control via windows, macos, android, or ios devices.\n\n1mm repeatable positioning accuracy and up to 10,000 mm/min engraving speed. Class 4 laser with tilt detection and flame monitoring ensures safe use for beginners, families, and small business owners. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Engrave and cut wood, bamboo, leather, felt, paper, cardboard, cork, mdf,",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zbwH8YkCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD69K7HP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD69K7HP",
     "description": "Artilume Foldable Laser Engraver punches above its price tier. 7w high-power laser, smartphone app control, protective cover, and height riser module. 01mm engraving accuracy with a rigid aluminum alloy frame and precision stepper motor system.\n\nIt doesn't stop there either. Engraves wood, leather, dark acrylic, coated metal, paper, bamboo, and craft materials. The standard 200x150mm engraving space plus a height riser module for thicker materials. That combination alone makes it worth a second look.",
     "specs": [
       "7w high-power laser, smartphone app control, protective cover, and height riser module",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LrT3wD8jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTYV6LBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTYV6LBX",
     "description": "Artilume Foldable Laser Engraver earns its spot here for one clear reason: Combines high-power 7w diode laser engraving with convenient smartphone app control. 01mm engraving accuracy through a rigid aluminum alloy frame and precision stepper motors.\n\nIt doesn't stop there either. Engraves wood, leather, dark acrylic, coated metal, paper, bamboo, and many craft materials. Compact 200x150mm engraving space ideal for coasters, small signs, leather patches, personalized gifts, and desktop crafts. That combination alone makes it worth a second look.",
     "specs": [
       "Combines high-power 7w diode laser engraving with convenient smartphone app control",

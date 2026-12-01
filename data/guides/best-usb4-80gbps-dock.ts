@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BnpkMKwqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPKL911T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPKL911T",
     "description": "This hub's up to 80Gb/s bi-directional data speed scales up to 120Gb/s for higher display bandwidth needs, and its listing specifically states 100% compatibility across Thunderbolt 5, Thunderbolt 4, Thunderbolt 3, USB4, or USB-C machines, a broad compatibility claim. Its 140W charging safely powers the most demanding notebook computers while creating three separate daisy chains of devices that can be removed independently without affecting other chains.\n\nCompared to the WAVLINK and TREBLEET picks below, this one's fanless aluminum enclosure delivers quiet, cool operation without active cooling noise, backed by a 2-year OWC limited warranty and free tech support. Its support for up to three 8K displays alongside 4K, 5K, and 6K combinations gives flexible high-resolution output.\n\nBest for buyers who want broad Thunderbolt generation compatibility with fanless, quiet operation.",
     "specs": [
       "Up to 80Gb/s data, up to 120Gb/s display bandwidth",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V+EdJqj6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H79KTFZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H79KTFZ6",
     "description": "2 SSD slot supports read/write speeds up to 64Gbps, specifically marketed to let video creators store high-bitrate RAW footage directly within the dock for smooth, frame-free real-time timeline previews without needing an external drive enclosure. Its display support scales from single-screen 8K@144Hz to triple-screen 4K@144Hz for a multi-screen editing environment.\n\n0 card reader for direct camera footage copying. Its listing transparently notes triple external display requires Windows 11 specifically, while macOS is limited to dual displays.\n\nBest for buyers who specifically want built-in high-speed SSD caching for video editing and RAW footage workflows.",
     "specs": [
       "PCIe Gen 4 x4 M.2 SSD slot, up to 64Gbps",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yjaip0oTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNZS3FV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNZS3FV",
     "description": "This enclosure's officially named JH9480 controller delivers the full 80Gbps bandwidth for Thunderbolt 5 and USB4 v2 standards, specifically stated as 2x the performance of Thunderbolt 4 for ultra-smooth gaming, professional 3D rendering, and video editing. Its integrated 600W SFX power supply eliminates the need for extra power bricks while providing up to 450W of dedicated power directly to the graphics card.\n\n5L compact chassis is specifically sized to fit high-end triple-fan graphics cards up to 340 x 154 x 57mm, a genuine EGPU-focused design rather than a general connectivity hub. Its listing transparently discloses that macOS support is limited to Intel-based Macs with specific AMD GPU models, and explicitly does not support NVIDIA GPUs or Bootcamp on macOS.\n\nBest for buyers who specifically want a dedicated EGPU enclosure with built-in power supply for gaming or rendering.",
     "specs": [
       "JH9480 controller, 80Gbps bandwidth",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QoF+dPlFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2M4HJ91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2M4HJ91",
     "description": "2 2280 PCIe NVMe slots expanding storage up to 16TB total across two drives. 6-inch footprint, sitting flush above or below the Mac mini rather than sprawling across the desk.\n\nCompared to the other picks in this comparison, this one is the lowest price by a significant margin while still delivering genuine 80Gbps bandwidth and substantial dual-SSD storage expansion. Its listing specifically notes it's universally compatible with any mini PC, laptop, or desktop with a USB4 port, though non-Mac-mini users may need a separately purchased USB4 cable.\n\nBest for buyers who specifically own a Mac mini M4 Pro and want genuine 80Gbps bandwidth with dual-SSD expansion at the lowest price.",
     "specs": [
       "80Gbps (M4 Pro) or 40Gbps (M4) via single USB-C",

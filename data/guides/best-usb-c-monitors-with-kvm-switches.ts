@@ -176,7 +176,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Du+XSAPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T",
     "description": "A dedicated KVM docking station pairing with any monitor of your choosing, its EDID emulation helps with seamless switching between two PCs.\n\nEDID emulation for smoother switching between two PCs. On price, it comes in below AV Access Dual Monitor KVM Docking Station for Laptop & Desktop, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify whether audio switching is included alongside video and USB.",
     "specs": [
       "Dedicated KVM docking station",
@@ -206,7 +206,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KfwfvqAqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4",
     "description": "Explicitly built for laptop and desktop switching across dual monitors, appropriate for buyers running a hybrid setup wanting seamless KVM switching.\n\nOn the other side, More complex initial setup.",
     "specs": [
       "Dual monitor docking station",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41NY0yTE9kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3X51XS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3X51XS",
     "description": "A more low-cost docking station with 4K dual-display support and KVM switching between two laptops.\n\nOn the other side, Fewer premium features than higher-priced docks.",
     "specs": [
       "4K dual-display support",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41e02xrYlyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM",
     "description": "A premium 4K dual-monitor KVM solution for two laptops, appropriate for buyers wanting sharp resolution alongside seamless switching between devices.\n\nThe real tradeoff against that pick: Higher price than simpler single-laptop docking solutions.\n\nOn the other side, Verify audio switching is included if needed.",
     "specs": [
       "4K dual-monitor support",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41BxNjK7PrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4R958W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4R958W",
     "description": "A straightforward, low-cost single-monitor KVM switch appropriate for buyers with a simpler one-laptop-one-desktop setup who don't need dual-monitor complexity.\n\nOn the other side, Fewer premium features than higher-priced docking stations.",
     "specs": [
       "Single monitor, 2-computer switching",

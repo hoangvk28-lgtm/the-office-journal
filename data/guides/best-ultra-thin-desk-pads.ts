@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "The Aothia is a simple, low-cost PU leather pad, 23.6 x 13.7 inches, described as protecting the desk from scratches, stains, spills, heat and scuffs, with a non-slip design.\n\nIt is smaller than most pads here, enough for a compact keyboard and mouse or a laptop. Thickness isn't stated.",
     "specs": [
       "Size: 23.6 x 13.7\"",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CF62OPpgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X",
     "description": "The YSAGi Leather Office Desk Pad is a plain PU leather protector that YSAGi says guards against scratches, stains, spills, heat and scuffs, large enough to replace a separate mouse pad.\n\nIts size and thickness aren't given in the listing summary. It appears very similar to the other YSAGi listing here, which cost more at the time of writing.",
     "specs": [
       "Material: PU leather",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oQvh4OHlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B",
     "description": "This YSAGi listing uses the same description as the one above, likely in a different size or color, and cost about $4 more at the time of writing.\n\nCompare both YSAGi pages for size and finish, and buy whichever matches your desk at the lower price.",
     "specs": [
       "Material: PU leather",
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DxnTqCodL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFB3MTM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFB3MTM",
     "description": "This RGB pad adds a 15W Qi-certified wireless charger, listed for iPhone 12 to 17 and Samsung Galaxy phones, plus 11 lighting colors and 5 modes, on a 31.5 x 11.81-inch surface.\n\nAt 4mm thick with charging and lighting built in, it isn't an ultra-thin pad, and it needs a power connection.",
     "specs": [
       "Size: 31.5 x 11.81\"",
@@ -158,7 +158,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21GIiujpZ8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091D5Y2Z7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091D5Y2Z7",
     "description": "The Razer Sphex V3 is the thinnest pad with a stated figure here: 0.4mm, which Razer says is 20% thinner than before, with a hard polycarbonate surface optimized for optical sensors and an adhesive base that holds it to the desk.\n\nRazer says it is lab-tested for impact, rip and tear strength. It is a mouse mat rather than a full desk pad, so it won't sit under your keyboard.",
     "specs": [
       "Thickness: 0.4mm",
@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zw8rzQFGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MVT9Y98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MVT9Y98",
     "description": "The DAWNTREES is the felt option: 36 x 12 inches, the widest here, with a soft felt surface.\n\nThe listing calls it water-absorbing, so spills soak in rather than wipe off, and its 12-inch depth is shallow. Thickness isn't stated.",
     "specs": [
       "Size: 36 x 12\"",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eReml90uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY4NQ2K8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY4NQ2K8",
     "description": "This pad combines 15W wireless charging with a phone holder and RGB lighting in 11 static modes and 2 dynamic effects. It was the most expensive pad here at the time of writing.\n\nLike the other charging pad, it isn't an ultra-thin product, and its size and thickness aren't stated in the listing summary.",
     "specs": [
       "Charging: 15W wireless",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413kOQ8uDkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T1SJR5D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T1SJR5D",
     "description": "The Hsurbtra is a mid-size synthetic leather pad, 30 x 14 inches, large enough for a laptop, keyboard and mouse, with a buffed, coated and glazed finish.\n\nIt costs slightly more than the Aothia but covers more of the desk. Thickness isn't stated.",
     "specs": [
       "Size: 30 x 14\"",

@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-YyWMfNvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB6F58HS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB6F58HS",
     "description": "Armanza Ergonomic Joint Wrist Support Mouse Pad with Memory Foam Cushion is our overall pick in this lineup. The slope with raised massage points design conforms to ergonomic curves. Filled with super thick integrated memory foam, it is not easy to deform, super soft and rebounds slowly, providing a soothing and relaxing support for the wrist.\n\nAgainst EooCoo Mouse Pad with Gel Wrist Rest, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Wrist joint care",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hLN9-6TNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXPY5F4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXPY5F4J",
     "description": "EooCoo Mouse Pad with Gel Wrist Rest is the most affordable pick here that still clears the capability floor for this category. The best and unique feature of this mouse pads is the ergonomic concave design in the gel wrist pad.\n\nArmanza Ergonomic Joint Wrist Support Mouse Pad with Memory Foam Cushion lands in a similar spot overall, but the deciding factor between the two is the non-slip PU base prevents the pad from sliding around, offering stable operation.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Gel wrist support",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oDSJPAUML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXQ23NNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXQ23NNV",
     "description": "TECKNET Ergonomic Mouse Pad with Wrist Rest, Soft Comfortable Massage Design is a strong alternative worth comparing directly against the top pick. Stay refreshed with built-in massage beads that reduce arm fatigue and improve air circulation. Crafted with high-quality memory foam and fabric, this gaming mouse pad ensures durability, comfort, and precise cursor control.\n\nArmanza Ergonomic Joint Wrist Support Mouse Pad with Memory Foam Cushion is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Ergonomic comfort & support",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OldV+I7IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DVCGX7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DVCGX7G",
     "description": "MROCO Ergonomic Mouse Pad with Gel Wrist Rest is a strong alternative worth comparing directly against the top pick. The ergonomic wrist rest contains soft gel to provide soothing comfort and effective support, helping reduce wrist strain and the risk of repetitive motion disorders. The premium lycra cloth surface provides a silky-smooth, comfortable feel for your wrist and hand while moving the mouse.\n\nArmanza Ergonomic Joint Wrist Support Mouse Pad with Memory Foam Cushion is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Comfortable gel cushioning",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FGQsRveyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BV1RSXBY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BV1RSXBY",
     "description": "Hokafenle Ergonomic Mouse Pad Wrist Support is the premium option here, positioned above the rest on price. The ergonomic 8-degree massage slope design can improve carpal tunnel syndrome, alleviate wrist pain, and keep the wrist in the most comfortable state. Lycra fabric has a smooth surface without pilling and accurate positioning, allowing everyone to work comfortably.\n\nArmanza Ergonomic Joint Wrist Support Mouse Pad with Memory Foam Cushion lands in a similar spot overall, but the deciding factor between the two is high quality integrated molding with slow rebound memory foam, not easily deformed.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Ergonomic slop",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bhCs5lBaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1BNS1H2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1BNS1H2",
     "description": "YIWEI Ergonomic Mouse Pad with Wrist Rest for Carpal Tunnel Pain Relief is a strong alternative worth comparing directly against the top pick. Ergonomic 8° slope & massage bumps design:featuring a distinct 8-degree therapeutic slope and integrated massage bumps, this design conforms to natural wrist contours. Engineered for reliable performance, the lycra cloth surface provides a micro-textured finish for high-precision tracking.\n\nThe gap between this and Armanza Ergonomic Joint Wrist Support Mouse Pad with Memory Foam Cushion isn't in the essentials, it shows up in the yiwei pro is compatible with wired, wireless, and vertical ergonomic mice.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Ergonomic 8° slope & massage bumps design",

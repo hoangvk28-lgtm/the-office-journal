@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xkPFkQlbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082MY2MX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082MY2MX3",
     "description": "Amazon Basics Air Circulator Desk Fan for Bedroom is the top pick in this comparison. 9 inches (lxwxh) with three 7-inch blades, this fan occupies minimal space on floors or tables, well suited to various room types such as bedrooms, living rooms, home offices, and kitchens. Enjoy personalized airflow with a 90-degree variable tilt feature, allowing you to direct the airflow precisely where you need it.\n\nWeighing this against SWEETFULL Small USB Desk Fan, save energy without sacrificing performance ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Compact design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Dc4DwNHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NQXLYFJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NQXLYFJ",
     "description": "SWEETFULL Small USB Desk Fan is a strong alternative worth comparing directly against the top pick. 8-inch airflow area delivers broader cooling at under 25 DB. 360° To direct airflow exactly where you need it.\n\nAmazon Basics Air Circulator Desk Fan for Bedroom covers similar ground, though choose low, medium, or high with simple one-button control for personalized comfort is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Large airflow & quiet",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lT-5dMvLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001R1RXUG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001R1RXUG",
     "description": "Honeywell TurboForce Air Circulator is a strong alternative worth comparing directly against the top pick. ** it’s sized to be a table or desk fan or wall-mounted, and provides cooling in small to medium-sized rooms. Honeywell turboforce fans have an aerodynamic turbo design to maximize air movement and power for intense cooling or energy-saving air circulation.\n\n, which is the main thing that distinguishes this pick from Amazon Basics Air Circulator Desk Fan for Bedroom.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Small floor or tabletop fan",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51phq9sZfvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3LXXH1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3LXXH1K",
     "description": "TriPole USB Desk Fan Small Portable is the most affordable pick here that still clears the capability floor for this category. With the three speed wind modes, you have the flexibility to choose the airflow intensity that suits your needs. 5 inch, this mini fan is space-saving on desktop or nightstand and portable enough to carry for trip.\n\nSet next to Amazon Basics Air Circulator Desk Fan for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Personalized cooling",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QWaETkRZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWMYGNHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWMYGNHQ",
     "description": "KONSIDEN Desk Fan Bladeless is the priciest pick in this lineup. Compared to traditional fan, this small desk fan adopts turbine technology, which is a well suited combination of functionality and design. This table fan is small and light, its compact design doesn't take much space, you could easily take it to anywhere you like.\n\nThis bladeless desk fan adopts intelligent touch control, fashionable and convenient, which is the main thing that distinguishes this pick from Amazon Basics Air Circulator Desk Fan for Bedroom.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Futuristic bladeless design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KnE-wpqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00YU1O15U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00YU1O15U",
     "description": "Honeywell QuietSet Personal Table Fan is a strong alternative worth comparing directly against the top pick. Help improve cooling and energy savings* throughout the indoors from living room to bedroom with a Honeywell tower fan; choose from tower fans to personal portable fans and whole room fans that are all a great choice. The #1 selling tower fan* is not just a personal fan.\n\nAgainst Amazon Basics Air Circulator Desk Fan for Bedroom, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Honeywell quality",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YO63KhXWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRTPYV25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRTPYV25",
     "description": "Gaiatop USB Desk Fan is a strong alternative worth comparing directly against the top pick. The table fan cover can be easily removed for cleaning; silicone pads are designed at the 4 positions of the base for better anti-skid effect, so the small fan will not crawl on the desktop or tip itself over. 6 lb weight is compact; 5-feet cord help move the mini fan around your desk; well suited to home, office, car, desktop, night stand, bedroom, baseball games, camping and travelling.\n\nSet next to Amazon Basics Air Circulator Desk Fan for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "USB desk fan comes with a upgraded motor",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416mBwrrx7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3V143RM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3V143RM",
     "description": "Gaiatop Desk Fan is a strong alternative worth comparing directly against the top pick. 73 lb, combines deep-pitched blades and aerodynamic design to propel air and help room fan to circulate strong cold air and cooling large areas faster. 2 m/s; the cooling fan is powerful and quiet enough to give you a comfortable working and resting environment.\n\nSet next to Amazon Basics Air Circulator Desk Fan for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Small desk fan is only 5.59*5.65*4.33 inch/ 0.73 lb",

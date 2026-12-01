@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gIccZABsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG9MRJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG9MRJK",
     "description": "INNOVAR L Shaped Glass Standing Desk with Drawers is our overall pick in this lineup. Our whisper-quiet dual-motor electric height-adjustable standing desk has four height memory presets, allowing you to customize your workstation for optimal comfort and improved efficiency. The 63-inch l-shaped glass desktop of innovar's standing desk brings a sleek, upscale touch to any home office, enhancing both style and sophistication.\n\nTechni Mobili L Shaped Desk with Keyboard Tray & Tempered Glass Desktop covers similar ground, though the large l-shaped corner standing desk can be adapted to any corner of your home is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Quiet & smooth height adjustment",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BLZ-GdTSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003FSTNBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003FSTNBQ",
     "description": "Techni Mobili L Shaped Desk with Keyboard Tray & Tempered Glass Desktop is a strong alternative worth comparing directly against the top pick. Left or right interchangeable 8mm tempered safety clear glass desktop. Scratch resistant powder-coated steel frame.\n\nThe gap between this and INNOVAR L Shaped Glass Standing Desk with Drawers isn't in the essentials, it shows up in reversible on shorter side of the desk pull out keyboard tray.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Left or right interchangeable 8mm tempered safety clear glass desktop",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MDZ10pJ9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00VTQSHPE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00VTQSHPE",
     "description": "Flash Furniture Glass L-Shape Computer Desk with Silver Metal Frame is a strong alternative worth comparing directly against the top pick. Whether you're working from home, going old school with a retro gaming console or playing online with friends this corner desk gives you much needed space. Spacious corner desk with 5mm clear tempered glass top can accommodate multiple monitors, holds up to 110 lbs.\n\nHeld up against INNOVAR L Shaped Glass Standing Desk with Drawers, both cover the basics equally well, what actually separates them is open design silver powder coated frame with self-leveling floor glides.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Whether you're working from home",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RdcyXBLrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081WSFN17?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081WSFN17",
     "description": "Southern Enterprises SEI Keaton Metal/Glass Corner Desk ? Soft Gold is a low-cost pick that doesn't skip the essentials.\n\nAgainst INNOVAR L Shaped Glass Standing Desk with Drawers, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "See full specifications on the product listing"
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QvRxJFlRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZJVQCGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZJVQCGM",
     "description": "EMMA + OLIVER Black Gaming Desk and Gaming Chair is a strong alternative worth comparing directly against the top pick. Whether you're working from home, going old school with a retro gaming console or playing online with friends this corner desk gives you much needed space. Spacious corner desk with 5mm clear tempered glass top can accommodate multiple monitors, holds up to 110 lbs.\n\nWeighing this against INNOVAR L Shaped Glass Standing Desk with Drawers, open design silver powder coated frame with self-leveling floor glides ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Whether you're working from home",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mIAPXWnKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01CSJ4YNE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01CSJ4YNE",
     "description": "Tier One Designs Clear Glass Corner Computer Desk is a strong alternative worth comparing directly against the top pick. With its great design you can put this anywhere to save space.\n\nAgainst INNOVAR L Shaped Glass Standing Desk with Drawers, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Simple and classy",
@@ -376,7 +376,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sX+s8fBbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VZZC9MN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VZZC9MN",
     "description": "Flash Furniture Glass Computer Desk with Pull-Out Keyboard Tray is a strong alternative worth comparing directly against the top pick. Stage the well suited setting in your office with this stylish and affordable glass l-shaped desk. Spacious corner desk with 5mm black tempered glass top can accommodate multiple monitors.\n\nHeld up against INNOVAR L Shaped Glass Standing Desk with Drawers, both cover the basics equally well, what actually separates them is stylish cherry crisscross legs with floor glides.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Stage the well suited setting in your office with this stylish and affordable glass l-shaped desk",
@@ -404,7 +404,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31i1chG+hxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3WTQ6VT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3WTQ6VT",
     "description": "SHW Mission 55 x 60 L-Shape Home Office Computer Desk is a strong alternative worth comparing directly against the top pick. Maximize your home office layout with this 55\" x 60\" l-shaped desk, ideal for fitting into corners and optimizing limited space. Built with a powder-coated steel frame and environmentally friendly engineered wood top, ensuring stability and long-lasting use for daily tasks.\n\nCovered for long-term reliability, which is the main thing that distinguishes this pick from INNOVAR L Shaped Glass Standing Desk with Drawers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Space-saving l-shaped design",

@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cFrQFGF6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTVL7V12?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTVL7V12",
     "description": "JMGO N1S 4K Upgrade Triple Laser Projector is the top pick in this comparison. Experience 4K cinematic brilliance : jmgo n1s 4K upgrade projector brings an immersive cinematic experience straight to your home. 0 pure RGB triple laser technology, delivering industry-leading color performance.\n\nHeld up against JMGO N3 Ultimate 4K Triple Laser Projector, both cover the basics equally well, what actually separates them is flexible gimbal for instant auto focus : jmgo n1s 4K upgrade features integrated gimbal with 127° vertical rotation for easy one-handed adjustment, offering the best angle without extra brackets or mounts.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Experience 4K cinematic brilliance",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B2CbYUGOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTVRJ7RP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTVRJ7RP",
     "description": "JMGO N3 Ultimate 4K Triple Laser Projector is the priciest pick in this lineup. 3-in-1, true lossless, true freedom: get a well suited picture from anywhere. 0 triple laser 5800 iso lumens: powered by the new qualas 32 triple laser engine, this laser projector delivers 5800 iso lumens of bright visuals, making it flawless for daytime viewing.\n\n300” massive screen, 3d & dolby vision theater: turn your wall into a 300-inch 4K projector home cinema, which is the main thing that distinguishes this pick from JMGO N1S 4K Upgrade Triple Laser Projector.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "3-in-1, true lossless, true freedom",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318O1yVb06L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC62V2KD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC62V2KD",
     "description": "JMGO N1S Ultimate Triple Laser 4K Projector is a strong alternative worth comparing directly against the top pick. With an ultimate brightness of 3300 iso lumens, the jmgo 4K projector delivers exceptional image quality in a bright room or under the stars in the backyard. 3-laser-powered 4K resolution: bring the cinema home with the jmgo n1s ultimate 4K projector.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Daylight-ready brightness",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414NxrklqlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1TZHGG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1TZHGG2",
     "description": "JMGO N1S Ultra 4K Triple Laser Projector is a strong alternative worth comparing directly against the top pick. 𝐄𝐱𝐜𝐞𝐩𝐭𝐢𝐨𝐧𝐚𝐥 𝐁𝐫𝐢𝐠𝐡𝐭𝐧𝐞𝐬𝐬: boasting a remarkable 2800 iso lumens, this 4K laser projector delivers unparalleled brightness, ensuring vivid and clear visuals even in well-lit environments. 𝐕𝐢𝐛𝐫𝐚𝐧𝐭 𝟒𝐊 𝐑𝐆𝐁 𝐋𝐚𝐬𝐞𝐫: this state-of-the-art tricolor laser optics offer the market's widest color gamut, 1600:1 fofo contrast, and δe<1 color accuracy.\n\nSide by side with JMGO N1S 4K Upgrade Triple Laser Projector, the real difference worth noting is 𝐄𝐟𝐟𝐨𝐫𝐭𝐥𝐞𝐬𝐬 𝐈𝐦𝐚𝐠𝐞 𝐏𝐫𝐞𝐜𝐢𝐬𝐢𝐨𝐧: enjoy perfectly aligned and sharp images at all times.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "𝐄𝐱𝐜𝐞𝐩𝐭𝐢𝐨𝐧𝐚𝐥 𝐁𝐫𝐢𝐠𝐡𝐭𝐧𝐞𝐬𝐬: boasting a remarkable 2800 iso",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+VWGIJuiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP53C5CS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP53C5CS",
     "description": "JMGO O2S Ultra 4K Ultra Short Throw Triple Laser Projector 3600 ISO Lumen is a strong alternative worth comparing directly against the top pick. 16:1 throw ratio, the o2s ultra projects a massive, breathtaking 150-inch display from just inches away from your wall. Experience stunning 4K uhd clarity powered by advanced RGB triple laser technology.\n\nSide by side with JMGO N1S 4K Upgrade Triple Laser Projector, the real difference worth noting is transform any room into a true private cinema with support for up to 150\" displays and blu-ray 3d immersion.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Industry-leading 0.16:1 throw ratio, the o2s ultra",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WykhdhnnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC6R9SGG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC6R9SGG",
     "description": "JMGO PicoPlay 1080P Smart Mini Projector is the most affordable pick here that still clears the capability floor for this category. 3-in-1 entertainment hub: picoplay integrates a mini projector, immersive bluetooth speaker, and dynamic ambient light (with optical filter). Enjoy seamless streaming with built-in google tv, instantly access to 10,000+ apps and 800+ free live channels, providing everything you need for endless entertainment.\n\nJMGO N1S 4K Upgrade Triple Laser Projector lands in a similar spot overall, but the deciding factor between the two is enjoy a breathtaking viewing experience with 400 iso lumens brightness, 90% dci-p3 cinema-grade color, and crisp 1080p resolution.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "3-in-1 entertainment hub",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LFfEeXZIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS64TTTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS64TTTN",
     "description": "JMGO N1S 4K Smart Portable Projector is a strong alternative worth comparing directly against the top pick. Experience 4K cinematic brilliance : jmgo n1s 4K projector brings an immersive cinematic experience straight to your home. 0 pure RGB triple laser technology, delivering industry-leading color performance.\n\nFlexible gimbal for instant auto focus : jmgo n1s 4K features integrated gimbal with 127° vertical rotation for easy one-handed adjustment, offering the best angle without extra brackets or mounts, which is the main thing that distinguishes this pick from JMGO N1S 4K Upgrade Triple Laser Projector.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Experience 4K cinematic brilliance",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41miUynzLrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN4R16CM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN4R16CM",
     "description": "JMGO N1 Pro Triple Laser Projector 1300 ISO Lumens is a strong alternative worth comparing directly against the top pick. 2020 gamut coverage, HDR 10 and 1600:1 contrast ratio enhances image quality for your 150\" home cinema, even in the daytime. Unlock new perspective anywhere: 360° horizontal & 135° vertical adjustment available.\n\nWeighing this against JMGO N1S 4K Upgrade Triple Laser Projector, 3d blu-rays and memc provides immersive experiences with movie and gaming ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Native 1080p resolution: 1920 × 1080 fhd",

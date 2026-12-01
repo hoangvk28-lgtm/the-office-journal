@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Qojmc6p-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3318TCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3318TCC",
     "description": "Casaottima 63 Inch L Shaped Electric Standing Desk is the strongest all-around choice here. Designed for home office and corner setups, this electric l-shaped standing desk supports both sitting and standing work, making it suitable for users who work long hours or use multiple screens. 7\" allows you to easily switch between sitting and standing positions using the memory keypad, helping improve comfort during long work sessions.\n\nSet next to Acrolix L Shaped Electric Standing Desk, 59x40 Reversible, Rustic Brown, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Designed for home office and corner setups",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-ZznTeI+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNCQSLQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNCQSLQF",
     "description": "Acrolix L Shaped Electric Standing Desk, 59x40 Reversible, Rustic Brown is a strong alternative worth comparing directly against the top pick. The large l-shaped desktop installs with the long side on the left or right, giving flexible space for dual or triple monitors, laptop and accessories in home offices or gaming setups. Stable 176 lb capacity with quiet lift: reinforced steel frame and dual-crossbar system support heavy multi-monitor setups with minimal wobble at full height.\n\n4\", a detail worth checking closely before choosing between this and Casaottima 63 Inch L Shaped Electric Standing Desk.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Reversible l-shape fits any corner layout",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TvmvIlxoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFW9D66S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFW9D66S",
     "description": "OffiGo 55 Inch U Shaped Electric Standing Desk with Keyboard Tray is a strong alternative worth comparing directly against the top pick. This offigo u shaped standing desk features a dual corner design that provides more workspace for your essentials. 5\" by using the 3 preset electric buttons for optimal comfort.\n\nCasaottima 63 Inch L Shaped Electric Standing Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Extra usage space",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YbKjk0GML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSKJFWGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSKJFWGY",
     "description": "SEDETA Corner Electric Standing Desk with Drawer for Gaming is the most affordable pick here that still clears the capability floor for this category. Don't let its compact size fool you!\n\nThe gap between this and Casaottima 63 Inch L Shaped Electric Standing Desk isn't in the essentials, it shows up in it's your multi-functional command center!.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Fantastic corner electric standing desk features a smooth height adjustment from 28.3\"",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KC3PLIbyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09B2VDSYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09B2VDSYJ",
     "description": "VIVO Black 63 x 55 in Corner Standing Desk is the top-tier pick in this comparison. Go from sitting to standing in one smooth motion with this complete corner workstation providing comfortable viewing angles and customized user heights. L-shape with 3-part top: includes a spacious main desk and return desk, accommodating a variety of monitor and laptop setups along with important work materials, supplies, and decor.\n\nAgainst Casaottima 63 Inch L Shaped Electric Standing Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Create instant active standing",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vxN2t-szL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D22KBL9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D22KBL9Y",
     "description": "Agilestic 55 x 32 Inch Corner L Shaped Electric Standing Desk is a strong alternative worth comparing directly against the top pick. L shaped electric standing desk. The l-shaped design fits perfectly in the corner, making the most of your limited space.\n\nCasaottima 63 Inch L Shaped Electric Standing Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "L shaped electric standing desk",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41g8lw1sh+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBQ4JX85?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBQ4JX85",
     "description": "OffiGo 63 Inch L Shaped Electric Standing Desk with 4 Drawers is a strong alternative worth comparing directly against the top pick. This offigo standing desk comes with 4 fabric drawers, providing more storage space for office and study accessories and keeping your desktop more tidy and clean. The standing desk l shape fits in the corner of a room, effectively saving space for rooms with limited space.\n\nAgainst Casaottima 63 Inch L Shaped Electric Standing Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "More storage space",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vJfToWlLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGX4JQW3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGX4JQW3",
     "description": "OffiGo 55\" Reversible L Shaped Electric Standing Desk is a strong alternative worth comparing directly against the top pick. 2\", making it easy to switch between sitting and standing throughout the day. Designed as a corner standing desk, the l shaped desktop combines a main tabletop and extended side board to support multiple monitors, laptops, and office essentials.\n\nCasaottima 63 Inch L Shaped Electric Standing Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Smooth electric height adjustment & memory control",

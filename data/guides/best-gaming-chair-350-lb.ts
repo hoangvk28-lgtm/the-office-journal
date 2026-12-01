@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "10,783 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Os23u7PwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXZ69S18?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXZ69S18",
     "description": "The GTPLAYER Big and Tall Linen is the sensible default at 350 lb: breathable linen fabric over sofa-like foam, synchronized linkage armrests, a pull-out footrest and recline from 90 to 155 degrees.\n\nGTPLAYER lists a fit for users up to 6 feet 3 inches, FSC-certified wood components and a one-year warranty. It is by far the most widely reviewed chair here.\n\nLinen needs gentler cleaning than leatherette, and buyer feedback, while broad, is slightly less positive than for some newer picks.",
     "specs": [
       "Upholstery: linen fabric",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "3,278 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rfEKecDtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZHHL9LP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZHHL9LP",
     "description": "The GTPLAYER F59GT is the pick for a plush seat: memory foam latex cushioning in a wingback frame that adds support around the shoulders.\n\nIt has linkage armrests, a footrest, recline from 90 to 155 degrees, an SGS-rated gas lift and a one-year warranty, for about $100 at the time of writing, and buyer feedback is strong.\n\nFoam may compress more over time than a pocket-spring seat, and the wingback shape can feel confining to broad-shouldered users.",
     "specs": [
       "Cushion: memory foam latex",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "419 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/413jImEN9HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4TKP2M1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4TKP2M1",
     "description": "This GTPLAYER combines a pocket-spring cushion with memory foam under a breathable fabric cover, a springier seat than plain foam.\n\nIt has linkage armrests, an SGS-rated gas lift, an FSC-certified wood frame, a footrest and recline from 90 to 150 degrees.\n\nIt costs about $50 more than the Mist-Blue pocket-spring chair at the time of writing and has fewer buyer reviews. On paper, the added cost buys a deeper recline and the SGS-rated gas lift.",
     "specs": [
       "Cushion: pocket springs over memory foam",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "2,943 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41cb-2iThUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZH918XB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZH918XB",
     "description": "The GTPLAYER Mist-Blue is the lowest-priced chair here and still has a sofa-like pocket-spring cushion with a memory foam seat, linkage armrests and a pull-out footrest.\n\nThe mist-blue color is unusual for a gaming chair, buyer feedback is strong, and it has a one-year warranty.\n\nIt reclines only to 135 degrees, and the listing does not mention an SGS-rated gas lift.",
     "specs": [
       "Cushion: pocket springs, memory foam seat",
@@ -164,7 +164,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "47 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/411N9k-ynlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BQF9JF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BQF9JF9",
     "description": "The SITMOD is the chair with the most specific durability claim here: SITMOD says its SGS-rated gas lift was tested for 100,000 cycles.\n\nIt uses sweat-resistant breathable fabric (claimed at twice the airflow of standard covers) and a pocket-spring cushion that SITMOD says is 50 percent more elastic than foam, with a footrest and recline from 90 to 150 degrees.\n\nIt had very few buyer reviews at the time of writing, and the listing does not state a warranty.",
     "specs": [
       "Upholstery: breathable fabric (2x airflow claim)",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "397 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41776dEbRgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZGGF6SB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZGGF6SB",
     "description": "The naspaluro is the mesh option for larger users who run warm: double-layer breathable mesh with a 3D headrest, 3D armrests and adjustable lumbar support.\n\nA waterfall seat edge curves down at the front to ease pressure behind the knees, and it adds a pull-out footrest and a one-year warranty. Buyer feedback is strong.\n\nMesh is firmer than the foam and pocket-spring seats, and it costs about $50 more than the value fabric chairs at the time of writing.",
     "specs": [
       "Upholstery: double-layer mesh",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "304 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41l-IfescFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK5PQH4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK5PQH4J",
     "description": "The Dowinx is the only chair here with a heated massage lumbar, built into a pocket-spring cushion.\n\nA cooling breathable seat is meant to balance the heat, and reversible two-mode padding lets you flip the cushion for a different feel. It reclines from 90 to 155 degrees on an FSC-certified wood frame.\n\nIt is the most expensive chair here at the time of writing, and the listing does not state a warranty.",
     "specs": [
       "Lumbar: heated massage",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars",
     "reviews": "827 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419dFh9NkRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4KLQDZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4KLQDZ3",
     "description": "The CYKOV is a mesh recliner with the most adjustable headrest here: 4-way adjustment and rotation up to 60 degrees.\n\nIt also has 2-way adjustable lumbar, a footrest, a built-in hanger and recline from 90 to 135 degrees.\n\nBuyer feedback is the weakest here, it reclines less than several fabric chairs, and it costs about $30 more than the naspaluro at the time of writing.",
     "specs": [
       "Upholstery: breathable mesh",

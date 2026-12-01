@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RZ66D+YpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBJQRDRW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBJQRDRW",
     "description": "Oracer Coffee Mug Warmer for Desk is the strongest all-around choice here. Oracer 25w mug warmer ensures your drinks stay hot and satisfying. Our mug warmer heats up instantly, keeping your coffee hot from the first sip to the last.\n\nCoffee Mug Warmer for Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "±1°F temperature setting",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cMANyXNiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYNPC4LP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYNPC4LP",
     "description": "Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. The ikago coffee mug warmer with 1°f precise temperature control fine-tunes your beverage from 100°f to 175°f. Designed with a customizable 1-12 hour timer to match your routine, our desk coffee warmer plate ensures worry-free daily use.\n\nSet next to Oracer Coffee Mug Warmer for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Ikago coffee mug warmer with 1°f precise temperature control fine-tunes your beverage from 100°f to 175°f",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yFwmUITlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089SGRVBJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089SGRVBJ",
     "description": "Cosori Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. Keep coffee, milk, tea, and other beverages at the well suited temperature for a long time with one simple tool. Customize the heating plate temperature from 77 °f, 194 °f / 25 °c, 90 °c, and maintain a liquid temperature of up to 131 °f/55 °c.\n\nWeighing this against Oracer Coffee Mug Warmer for Desk, customize the temperature in 1 ° increments, and clearly view the temperature on the LED display ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Keep beverages warm",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xNNvPg78L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN",
     "description": "BEARWIND Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. Fast heat, 4 temps: never drink cold coffee again! Enjoy peace of mind with a smart 2 to 12 hour timer and 4-hour auto shut-off.\n\nSide by side with Oracer Coffee Mug Warmer for Desk, the real difference worth noting is the bright, intuitive display shows both heat and timer at a glance.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Fast heat, 4 temps",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SyoT0ZMxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYTZ9Q6D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYTZ9Q6D",
     "description": "Coffee Cup Warmer & iKago Mug Set is the priciest pick in this lineup. This is a complete warming system, including a smart mug warmer, 15oz ceramic mug, lid, and spoon - a smarter alternative to ordinary warmers and a safer, more affordable choice than $100+ self-heating mugs. Displays both real-time and set temperature for precise control, so you always know your drink temperature, no guessing, just well suited warmth every time.\n\nSet next to Oracer Coffee Mug Warmer for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Is a complete warming system, including a smart mug warmer",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Fg4GHcabL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JH1QY6P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JH1QY6P",
     "description": "Oracer Coffee Mug Warmer is a strong alternative worth comparing directly against the top pick. Simply plug in the cord, tap the switch and place your mug on the coffee mug warmer. 20 Watt mug warmer with two level temperature setting, maintaining your beverage temperature between 130°f-150°f (50-65°c).\n\nAutomatic turns off after 8 hours of continuous use, which is the main thing that distinguishes this pick from Oracer Coffee Mug Warmer for Desk.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Easy to use",

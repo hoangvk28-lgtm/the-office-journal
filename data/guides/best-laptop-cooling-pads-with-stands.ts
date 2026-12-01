@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51cdB-ugjML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2",
     "description": "This pad states 7 height adjustment levels, the widest stand range verified in our research pool, meaningfully more than the 2-setting norm on basic cooling pads. Six fans with independent speed control provide flexible airflow at each height.\n\n7 height settings, widest range verified. On price, it comes in below Razer Laptop Cooling Pad Adaptive Smart, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 12-17 inch range means it's not size-optimized for any single laptop class.",
     "specs": [
       "7 height settings",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "This pad's three magnetic swappable frames provide a different stand mechanism than adjustable legs, adapting to laptops from 14 to 18 inches while maintaining stability under a heavier gaming laptop's weight. Airtight pressure seals maximize cool air circulation at each configuration.\n\nOn the other side, Requires Razer Synapse software for full features.",
     "specs": [
       "3 magnetic swappable frames, 14-18in",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "This pad explicitly states 3 adjustable tilt angles (3, 12, and 15 degrees), designed specifically to alleviate neck and shoulder fatigue during long gaming or work sessions per its own listing.\n\nOn the other side, Large, heavy design.",
     "specs": [
       "3 tilt angles (3°, 12°, 15°)",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "This pad's 6 height settings offer strong ergonomic range at a much lower price than the premium picks above. Combined with selectable 1, 4, or 5-fan modes, it balances stand flexibility with genuine cooling control.\n\nThe real tradeoff against that pick: Fewer height settings than the top pick's 7.\n\nOn the other side, USB-An only.",
     "specs": [
       "6 height settings",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/412Uv1YKYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ",
     "description": "This pad also states 7 height settings, matching the top pick's range, while using a lighter aluminum construction and a simpler single-fan design. Two baffles prevent the laptop from sliding or falling off at any height.\n\nOn the other side, Fewer USB ports than higher-tier picks.",
     "specs": [
       "7 height settings",

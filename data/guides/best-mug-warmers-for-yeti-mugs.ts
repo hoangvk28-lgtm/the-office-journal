@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oyziouFPS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07G9J4745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07G9J4745",
     "description": "Cosori Coffee Mug Warmer & Mug Set is the top pick in this comparison. The stainless steel retains heat more effectively than other mugs; making it the well suited pairing to the coffee warmer. All temperature readings are accurate within 1 degree.\n\nAgainst Coffee Mug Warmer Set for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "well suited match",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4167HIfGC4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTK4K7XP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTK4K7XP",
     "description": "Coffee Mug Warmer Set for Desk is a strong alternative worth comparing directly against the top pick. Keep beverages at ideal temps with precision control (113°f/131°f/149°f/167°f). Choose preset timers (2h/4h/6h/8h) or use default 8-hour shutoff for this coffee cup warmer.\n\n5 Inch heating plate also fits for other glass cup, stainless steel cup, porcelain cup etc.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "4-Touch temperature mug warmer",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313Xw7MV4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLJ11PD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLJ11PD6",
     "description": "House Gem Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. Choose 130°f, 150°f, or 176°f for coffee, tea, milk, or cocoa. The large high-temperature-resistant glass surface fits most flat-bottom ceramic, glass, and stainless-steel mugs.\n\nSet next to Cosori Coffee Mug Warmer & Mug Set, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Temperature as you wish",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418DMXkSP8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C68YFPSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C68YFPSG",
     "description": "SWEETFULL Coffee Mug Warmer is a strong alternative worth comparing directly against the top pick. 2\" super large heating panel, which can quickly heat coffee in cups of various sizes. Designed for worry-free use, this coffee mug warmer features 4h auto shut off to help prevent overheating during extended use.\n\nSet next to Cosori Coffee Mug Warmer & Mug Set, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Updated 3 temperature settings",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VCzvLZYAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC8DS2S5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC8DS2S5",
     "description": "KitchekShop Coffee Mug Warmer-Fastest Heating & Highest Temperature is a strong alternative worth comparing directly against the top pick. Enjoy the fastest heating and highest temperature with our coffee warmer. Easily customize your drink’s warmth with four temperature settings: 131°f, 145°f, 167°f, and 185°f.\n\nSet next to Cosori Coffee Mug Warmer & Mug Set, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Unparalleled heating speed",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vQGjaNKmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9N8Y3WL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9N8Y3WL",
     "description": "HouseGem Large Candle Warmer Plate is a strong alternative worth comparing directly against the top pick. Cup coffee warmer uses v0 flame-retardant material, LED light prevent accidental touches. Just plug it in and press the button, our electric coffee cup warmer warms drinks like milk, coffee, and tea safely, allowing you to enjoy candle scents without fire worries.\n\nWeighing this against Cosori Coffee Mug Warmer & Mug Set, mug warmer better for flat-bottomed ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Safety material usage",

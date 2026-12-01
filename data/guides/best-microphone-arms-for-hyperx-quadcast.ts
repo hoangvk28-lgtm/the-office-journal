@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ANpSvHwVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PYS1YKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PYS1YKW",
     "description": "QuadCast Boom Arm is the strongest all-around choice here. Mic boom arm is dual suspension springs on each boom arm, the knobs are reinforced to keep the mic arm where you want it to be, protects the hyperx quadcast s microphone from shaking, sinking and making noise. Before you receive this mic stand for hyperx quadcast, we pre-install the silver adapter for hyperx quadcast boom arm.\n\n8cm thick is what tips the choice one way or the other.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Boom arm",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CAkB3jY5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01L3LL95O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01L3LL95O",
     "description": "InnoGear Boom Arm Microphone Mic Stand for Blue Yeti Fifine HyperX is the most affordable pick here that still clears the capability floor for this category. Unlike other microphone stands that have a knob on the arm shaft getting in the way and causing spring deformation.\n\nThe gap between this and QuadCast Boom Arm isn't in the essentials, it shows up in the desk clamp is specifically designed to securely grip squared edges up to 2 inches in thickness; please ensure your desk edge is flat and not slanted or curved for optimal functionality.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Free position mic arm",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SWIDJ9teL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM26V4JZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM26V4JZ",
     "description": "QuadCast 2 Boom Arm is a strong alternative worth comparing directly against the top pick. Mic boom arm stand fit your hyperx quadcast 2, quadcast 2 s microphone. 4kg), protect your hyperx quadcast 2 s microphone from shaking, sinking and making noise.\n\nHeld up against QuadCast Boom Arm, both cover the basics equally well, what actually separates them is uncovered microphone foam pop filter convenient for tap-to-mute sensor and check your hyperx quadcast 2 LED indicator.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Quadcast 2 boom arm",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cf8DH9d8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9",
     "description": "FIFINE BM88 Low Profile Microphone Boom Arm Stand for Gaming Streaming is a strong alternative worth comparing directly against the top pick. The all metal microphone arm stand provides stability and sturdy protection for your podcast microphone whether you're gaming, podcasting, recording or streaming. The arm stand for gaming can extend from the bottom of your computer screen.\n\nThe low profile microphone boom stand is equipped with cable managements in hiddenness to organize your microphone cables, a detail worth checking closely before choosing between this and QuadCast Boom Arm.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Sturdy metal",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XK7E52wPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT3RQ4GR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT3RQ4GR",
     "description": "Microphone Arm, Aokeo AK-55 Desk Low Profile Adjustable Mic Boom Arm is a strong alternative worth comparing directly against the top pick. The low profile design of this microphone arm allows for a lower centre of gravity of the mic arm, which dramatically improves stability. Both arms can rotate 360°.\n\nQuadCast Boom Arm covers similar ground, though the low profile shape won't stand out in your work or play area, and the stand arm extends across the bottom of your computer screen is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Extreme stability",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gfSSTEAmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJV5S52N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJV5S52N",
     "description": "InnoGear Mic Arm Microphone Boom Arm Cable Management for Blue Yeti is a strong alternative worth comparing directly against the top pick. The boom arm is fully adjustable in 135° back and forth, and 180° up and down, easy to adjust in multiple directions silently. 3 inches extension riser for extra height.\n\n5 pounds, which is the main thing that distinguishes this pick from QuadCast Boom Arm.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Cable management channels",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EeHFYdINL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5LGFQJJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5LGFQJJ",
     "description": "SUNMON HyperX QuadCast Boom Arm is the premium option here, positioned above the rest on price. Design for hyperx quadcast - the mic arm is equipped with a 3/8'' to 5/8'' adapter for compatibility with hyperx quadcast, hyperx quadcast s.\n\nFlexible and adjustable - this hyperx quadcast mic stand boasts three pivoting joints, offers unparalleled flexibility, a detail worth checking closely before choosing between this and QuadCast Boom Arm.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Design for hyperx quadcast - the mic arm",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41j5qpfO0GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F18NTV4F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F18NTV4F",
     "description": "Microphone Arm, Aokeo AK-58i Desk Low Profile Mic Boom Arm Stand, Suitable For is a strong alternative worth comparing directly against the top pick. The low profile design of this microphone arm allows for a lower centre of gravity of the mic arm, which dramatically improves stability. Both arms can rotate 360°.\n\nThe gap between this and QuadCast Boom Arm isn't in the essentials, it shows up in the low profile shape won't stand out in your work or play area, and the stand arm extends across the bottom of your computer screen.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Extreme stability",

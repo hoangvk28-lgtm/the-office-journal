@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41f7dOeOBuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6PCXZ79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6PCXZ79",
     "description": "Explicitly marketed for MacBook and Mac mini compatibility, a true 4K resolution works well with macOS's 'Looks like' scaling presets at common Mac-friendly sizes.\n\nAt a highly competitive price for true 4K, this is a strong entry point for Mac users wanting sharper resolution than most Mac-branded displays at this price.\n\nTrue 4K resolution works well with macOS scaling presets. Both are worth keeping in mind before deciding.",
     "specs": [
       "27-inch true 4K (3840x2160) IPS panel",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51BiaZGDKRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQPSX5CR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQPSX5CR",
     "description": "Explicitly positioned for Mac with professional color calibration, appropriate for Mac-based creative professionals doing color-critical design or photo work.\n\nThe premium price reflects genuine professional-grade calibration alongside true 4K resolution and HDR, worth it specifically for color-critical work on macOS's color-managed workflow.",
     "specs": [
       "27-inch true 4K UHD IPS panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jGkitNULL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LCPY1TR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LCPY1TR",
     "description": "A QHD ProArt panel appropriate for Mac users wanting professional color accuracy at a more moderate resolution than 4K, which can simplify macOS scaling.\n\nQHD resolution often maps more predictably to macOS's 'Looks like' scaling presets than an unusual resolution might.\n\nProArt color accuracy suited to Mac-based design work. That said, not true 4K, verify this matches your resolution needs.",
     "specs": [
       "27-inch QHD (1440p) IPS panel",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+NCPHB1gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K2NT2G7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K2NT2G7",
     "description": "A more low-cost ProArt panel for Mac users, standard 1080p resolution at 24 inches keeps macOS scaling straightforward without needing higher-resolution adjustments.\n\nProArt calibration credentials make this suitable for design work despite the lower resolution than the 27-inch alternatives.",
     "specs": [
       "24-inch 1080p IPS panel",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uYhQ+-HGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z",
     "description": "A QHD panel with a high 144Hz refresh rate, appropriate for Mac users wanting smoother motion for casual gaming or scrolling alongside general productivity work.\n\nVerify your specific Mac model and chip generation can actually drive 144Hz externally before assuming full refresh rate support.\n\nQHD resolution for good productivity workspace.",
     "specs": [
       "27-inch QHD (2560x1440) panel",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CrQFRmREL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1BYSYLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1BYSYLH",
     "description": "This runs without a host computer, preloaded with five creative apps for sketching, painting, and guided lessons. The fully laminated 11-inch 2K screen specifically reduces parallax and glare, paired with a 4096-level pressure-sensitive stylus. An octa-core processor with 6GB RAM and 128GB storage (expandable to 1TB) handles drawing apps and multitasking, backed by an 8000mAh-class battery. Six bonus items worth noting ship included: a Concepts app Pro upgrade, an Artixo VIP tutorial upgrade, a case, glove, power adapter, and screen protector. Certified to GMS, FCC, and CE with a 1-year warranty.",
     "specs": [
       "11in 2K laminated screen, standalone Android",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512sdD+9Z+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZHGCT5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZHGCT5S",
     "description": "This compact, travel-focused standalone tablet runs entirely without a computer, preloaded with five creative apps covering drawing, painting, animation, and guided lessons. The laminated 10-inch screen reduces glare and parallax, paired with a 4096-level pressure-sensitive stylus. Six bonus items worth noting ship included: Concepts app Pro upgrade, Artixo VIP tutorial upgrade, tablet case, drawing glove, power adapter, and screen protector. An octa-core processor with 6GB RAM and 64GB storage (expandable to 1TB) handles drawing apps and everyday multitasking without lag.",
     "specs": [
       "10in laminated screen, standalone Android",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Mq+tlYEXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9JTVRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9JTVRQ",
     "description": "As the largest model in the PicassoTab line, the X14 delivers more canvas space while staying lightweight and travel-friendly, with no computer required. The fully laminated 14-inch screen reduces parallax and glare for a paper-like feel. Six bonus items worth noting ship included: a case, drawing glove, power adapter, screen protector, plus lifetime Concepts Pro and Artixo VIP upgrades. An octa-core CPU with 6GB RAM and 128GB storage (expandable to 1TB) runs drawing apps and multitasking smoothly, backed by GMS, FCC, and CE certification with a 1-year warranty.",
     "specs": [
       "14in laminated screen, largest PicassoTab",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VfYzdK8SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BC1GN9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BC1GN9",
     "description": "A 12-inch laminated screen gives a bigger, more immersive workspace than the smaller PicassoTab models, without needing a laptop, cables, or setup. The Picasso Pen 3 delivers 4096 pressure levels with palm rejection for smooth, controlled strokes. Six bonus items worth noting ship included: a case, glove, power adapter, screen protector, and lifetime Concepts Pro and Artixo VIP upgrades. An octa-core CPU with 6GB RAM and 128GB storage (expandable to 1TB) handles drawing apps and multitasking, backed by GMS, FCC, CE certification and a 1-year warranty.",
     "specs": [
       "12in laminated screen, standalone Android",

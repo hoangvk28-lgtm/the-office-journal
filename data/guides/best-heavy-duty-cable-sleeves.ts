@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GgQFwSBEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5GZQYXP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5GZQYXP",
     "description": "Automotive Wire Loom High Temperature Braided Wire Loom is the strongest all-around choice here. The braided construction facilitates heat dissipation, mitigating the risks associated with elevated wire temperatures. Our precision-woven encryption wear-resistant split-sleeve offers discreet and durable protection for your wiring needs.\n\nNo need to return it to us, which is the main thing that distinguishes this pick from 50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Top-notch heat tolerance and heat dispersion",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM",
     "description": "50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech is a strong alternative worth comparing directly against the top pick. Our cable sleeving protects and prolongs the life of wires.\n\nAutomotive Wire Loom High Temperature Braided Wire Loom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Black",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC",
     "description": "Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables. Our cable organizer keeps the cords organized with no more messy cables in your home and office.\n\nAgainst Automotive Wire Loom High Temperature Braided Wire Loom, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3178NaDqznL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TSQMGKG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TSQMGKG",
     "description": "Electriduct 3/4\" Heavy Duty Spiral Wrap Hose Protector is a strong alternative worth comparing directly against the top pick. Wraps around your wires and hoses without disconnecting end connectors. Heavy duty sleeving made of high-density polyethylene (hdpe) to be oil resistant, uv resistant, chemical resistant, abrasion resistant and flame retardant.\n\nSide by side with Automotive Wire Loom High Temperature Braided Wire Loom, the real difference worth noting is primarily used in industrial applications, farming, mining, as well as, automotive, and marine.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "3/4\"",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vg+OYxoqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX4BG8LG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX4BG8LG",
     "description": "48inch Neoprene Trolling Motor Cable Sleeve 2'' Dia Cable Organizer is a strong alternative worth comparing directly against the top pick. Made of thick flexible neoprene, this trolling motor cable sleeve forms full zippered wrap to block seawater, rain and sun exposure; no more loose velcro gaps that let saltcorrode your motor wires. 48 Inch length with 2 inch wrapped diameter zippered rigging sleeves outboard motor cable fits most bow mount trolling motors; fit your deck layout without limiting bundle width.\n\nAutomotive Wire Loom High Temperature Braided Wire Loom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Made of thick flexible neoprene",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the most affordable pick here that still clears the capability floor for this category. Our cord protector keeps cat from chewing cables.\n\nAgainst Automotive Wire Loom High Temperature Braided Wire Loom, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/2\"",

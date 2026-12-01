@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ibCTsXCML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LGFN8Z3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LGFN8Z3",
     "description": "The Oterri clear pad is the pick if you want to protect a nice desk without hiding it: a clear PVC pad with rounded edges that is waterproof and wipes clean.\n\nA firm, smooth surface suits writing on loose paper, and you can slide notes or a calendar underneath.\n\nThe listing does not give dimensions, and PVC is firmer under the pen than leather-look pads.",
     "specs": [
       "Material: clear PVC",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31H0BvC7PLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00160251U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00160251U",
     "description": "The Doolittle is a desk pad of tear-off paper rather than a mat: 22 x 17 inches of 100 percent recycled paper for notes, doodles and phone numbers, with padded corners.\n\nIt suits people who think on paper and want a large scratch surface in front of them.\n\nIt does not protect against spills, and sheets are used up over time.",
     "specs": [
       "Size: 22 x 17\"",
@@ -94,7 +94,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "The compact Aothia is a smooth PU leather pad, 23.6 x 13.7 inches, waterproof with a non-slip back, for about $10 at the time of writing.\n\nPU gives a little cushion under a pen and wipes clean of ink.",
     "specs": [
       "Size: 23.6 x 13.7\"",
@@ -121,7 +121,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nkyjWYBQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B013SBWSSO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B013SBWSSO",
     "description": "The Nekmit is a traditional desk blotter: 17 x 12 inches of leather-look material on a non-slip felt base that Nekmit says is safe for any surface.\n\nIts compact size frames a writing area rather than covering the desk, and it also works under a mouse.\n\nIt is the most expensive pad here at about $26 at the time of writing, and it is faux leather.",
     "specs": [
       "Size: 17 x 12\"",
@@ -149,7 +149,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oQvh4OHlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B",
     "description": "The YSAGi is a PU leather desk protector that wipes clean and doubles as a mouse pad. This variant costs about $14 at the time of writing.\n\nThe listing does not state dimensions; YSAGi sells several sizes.",
     "specs": [
       "Surface: PU leather",
@@ -175,7 +175,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4167ktE912L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5",
     "description": "The larger Aothia offers the same waterproof PU surface as the compact version with more depth, about 15.7 inches, leaving room to write beside the keyboard.\n\nThe listing's width is truncated, so confirm the size.",
     "specs": [
       "Size: about 15.7\" deep",
@@ -202,7 +202,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-djupS1dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B58ZQJRF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B58ZQJRF",
     "description": "The Cossini XL is designed around appearance: a smooth desk pad with a defined border that Cossini says makes everything on it look more organized, and a surface that tools and mouse glide on.\n\nThe listing does not give dimensions or material details.",
     "specs": [
       "Size: XL (not stated)",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CF62OPpgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X",
     "description": "This YSAGi variant is the cheapest PU pad here at about $10 at the time of writing, with the same wipe-clean surface as the other YSAGi listing.\n\nCheck the size before ordering.",
     "specs": [
       "Surface: PU leather",

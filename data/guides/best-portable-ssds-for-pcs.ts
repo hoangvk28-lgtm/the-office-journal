@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "SanDisk's Extreme delivers reliable 1050MB/s USB-C speed with IP65 durability, performing consistently whether plugged into a rear motherboard port or a well-wired front-panel header.\n\nReliable speed across both front-panel and rear desktop ports. On price, it's actually priced above Crucial X10 1TB Portable SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Sustained speed can dip once cache fills.",
     "specs": [
       "2TB capacity",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "2,363 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/312gFk3+1CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3377JBN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3377JBN",
     "description": "2, taking real advantage of a desktop PC's typically faster and more consistent rear motherboard USB ports.\n\nOn the other side, Needs a fast rear port to hit rated speed.",
     "specs": [
       "1TB capacity",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21K3rg5MWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT",
     "description": "Corsair's EX400U Survivor pairs a genuine USB4 bridge rated up to 4000MB/s with IP55 rugged durability, ideal for desktop PC users whose motherboard includes a rear USB4 or Thunderbolt header.\n\nOn the other side, 1TB capacity may be limiting for very large libraries.",
     "specs": [
       "1TB capacity",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "10,968 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-T4nAAufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY",
     "description": "SanDisk's standard Portable SSD offers solid 800MB/s USB-C speed at a budget price, a reasonable external option for desktop PC users who do not need top-tier speed.\n\nThe real tradeoff against that pick: 800MB/s ceiling trails faster picks in this group.\n\n2 Gen 2 rated for solid everyday speed. On the other side, No official IP rating.",
     "specs": [
       "1TB capacity",

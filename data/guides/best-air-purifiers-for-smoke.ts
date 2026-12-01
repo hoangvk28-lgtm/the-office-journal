@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "A HEPA-only design removes visible particulate but does little for lingering smell without a substantial carbon stage, check whether persistent odor is your bigger concern than particulate.",
     "specs": [
       "True HEPA H13, marketed for smoke",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 31,954 Amazon ratings",
     "reviews": "31,954 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wb8TGSnPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L",
     "description": "PlasmaWave technology adds a genuine odor-neutralizing layer beyond mechanical carbon filtration alone, meaningful for lingering smoke smell rather than just particulate removal.\n\nActivated carbon mass, not HEPA alone, is what actually captures smoke odor at the molecular level, this unit's added PlasmaWave layer complements that mechanical carbon stage.\n\nThat said, higher price than the top pick.",
     "specs": [
       "PlasmaWave odor-neutralizing technology",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 616 Amazon ratings",
     "reviews": "616 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31CulL9tCOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K3R8QPF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K3R8QPF",
     "description": "A multi-stage design with a substantial carbon mass built for heavier smoke exposure, appropriate for a wildfire-smoke season or a heavy indoor-smoking household.\n\nThe higher price reflects more carbon mass and filtration stages than a standard HEPA-only unit, worth it for a heavier or more persistent smoke exposure scenario.",
     "specs": [
       "Multi-stage filtration with substantial carbon mass",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 63,485 Amazon ratings",
     "reviews": "63,485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316AtkHoSdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY",
     "description": "Occasional light exposure is a reasonable fit here, a heavier or more persistent smoke scenario likely needs one of the deeper-carbon picks in this guide instead.",
     "specs": [
       "True HEPA filtration",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Rated up to 1875 sq ft with smart app control, genuine headroom for a larger room affected by smoke where the smoke-specific CADR runs lower than the general dust or pollen number.\n\nSize up from a standard-capacity unit for a larger affected room, since a general CADR rating overstates real smoke-clearing speed for that specific space.\n\nThe standout detail is that smart app control for monitoring. Balancing that out, higher price than budget alternatives.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",

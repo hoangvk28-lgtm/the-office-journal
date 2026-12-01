@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BG3frrzUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRSBJ2HK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRSBJ2HK",
     "description": "TENDO Basic Line is our overall pick in this lineup. Have you ever had a sore wrist or discomfort using tape dispensers? Ergonomically curved handles minimize wrist fatigue from long-time usage.\n\nRotary Disc Tape Cutting Machine is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Have you ever had a sore wrist or discomfort using tape dispensers",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vKKf4nC1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8DG71N9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8DG71N9",
     "description": "Rotary Disc Tape Cutting Machine is a strong alternative worth comparing directly against the top pick. Just turn on the power and press the cut button. Freely adjustable within a range of 13-60mm length and 3-25mm width.\n\n5×17cm, which is the main thing that distinguishes this pick from TENDO Basic Line.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "One-touch simple operation",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4125toYXvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDPQ8F56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDPQ8F56",
     "description": "BEAMNOVA Upgraded Pink Ribbon Cutter Machine Automatic Tape Dispenser is a strong alternative worth comparing directly against the top pick. The beamnova automatic tape dispenser offers an upgraded feature of preset cutting lengths, allowing you to set and save up to 6 different lengths. Featuring innovative l and p modes, the beamnova ribbon cutting machine adapts to different materials.\n\nSet next to TENDO Basic Line, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Beamnova automatic tape dispenser offers an upgraded feature of preset cutting lengths",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LLQYI5PmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F295DGK3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F295DGK3",
     "description": "Automatic Ribbon Cutting Machine is a strong alternative worth comparing directly against the top pick. Designed to cut two different types of tape simultaneously, it supports widths from 6mm to 60mm and lengths from 5mm to 999mm, making it versatile for multiple applications. 85 pounds, this automatic tape dispenser is easy to carry and ideal for diverse packaging needs.\n\nActivate lcon mode for continuous cutting with the press of a button, a detail worth checking closely before choosing between this and TENDO Basic Line.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Dual tape capability",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ACD81ToqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSKTNTXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSKTNTXC",
     "description": "Ribbon Cutting Machine is a strong alternative worth comparing directly against the top pick. This machine holds two rolls of tape simultaneously, allowing multiple users to work at the same time. Save up to six different length presets with the smart memory function for quick and accurate cutting during repetitive tasks.\n\nAgainst TENDO Basic Line, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Efficient operation",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ygriMnPpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4QS2FTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4QS2FTN",
     "description": "Automatic Tape Dispenser, Ribbon Cutting Machine, 6-60mm Width is a strong alternative worth comparing directly against the top pick. This cutter is specifically engineered for dual-tape operation, enabling simultaneous cutting of two tapes with precise length control. 85 pounds, this tape cutter is easily transportable from warehouse shelves to craft tables.\n\nThe gap between this and TENDO Basic Line isn't in the essentials, it shows up in initiate high-speed repetitive cutting with a sustained button press.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Cutter is specifically engineered for dual-tape operation",

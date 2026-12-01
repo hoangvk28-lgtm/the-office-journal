@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3179DCZj9LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078HG8HWF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078HG8HWF",
     "description": "Steelcase Series 1 Ergonomic Office Chair is the strongest all-around choice here. The Steelcase series 1 work chair gives you essential ergonomics and quality at a great value, plus it boasts space efficiency and weight-activated controls. This chair for desks has optional 4-dimensional arm support and an adjustable headrest, plus provides additional back support for a pressure-free sit.\n\nAgainst Steelcase Series 2 Ergonomic Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic chair design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mMZ5oR-sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L8J6BYV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L8J6BYV",
     "description": "Steelcase Series 2 Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. The Steelcase series 2 chair is a high-performing task chair that you can personalize with extensive style choices. Offering air liveback technology to encourage movement and support posture, this rolling desk chair provides adjustable, flexible lumbar support.\n\nSteelcase Series 1 Ergonomic Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "High-performing office chair",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314eeoI3xsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSHVBTND?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSHVBTND",
     "description": "Steelcase Karman Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. The Steelcase Karman has weight-activated lumbar support that automatically responds to your body as you sit. Karman uses a proprietary intermix textile that goes beyond mesh to provide effortless comfort: it never sags or feels stiff.\n\nSet next to Steelcase Series 1 Ergonomic Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic, adjustable desk chair",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ENokOOTDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GBUQ14M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GBUQ14M",
     "description": "Steelcase Amia Office Chair is a strong alternative worth comparing directly against the top pick. The Steelcase Amia office chair features a hidden livelumbar system that adjusts to your movement, providing dynamic lower back support and a sleek look. This adjustable chair includes a seat with flexible edges, extra cushioning, and adjustable lumbar support, ensuring pressure-free sitting for 8-10 hours.\n\nSet next to Steelcase Series 1 Ergonomic Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Most comfortable sit",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415+nee2qOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01F7AZVTC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01F7AZVTC",
     "description": "Steelcase Amia Chair with Platinum Base & Hard Floor Casters is the top-tier pick in this comparison. Live lumbar technology flexes with movements for ergonomic comfort. Amia has a wide variety of seating adjustments and technologies, all packaged within its sleek design.\n\nWeight tested and warranted up to 400 lbs, a detail worth checking closely before choosing between this and Steelcase Series 1 Ergonomic Office Chair.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Live lumbar technology flexes with movements for ergonomic comfort",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Wek7CXpNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6936CK1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6936CK1",
     "description": "Steelcase Amia, Hard Casters, Genuine Era Onyx is a strong alternative worth comparing directly against the top pick. The Steelcase Amia office chair features a hidden livelumbar system that adjusts to your movement, providing dynamic lower back support and a sleek look. This adjustable chair includes a seat with flexible edges, extra cushioning, and adjustable lumbar support, ensuring pressure-free sitting for 8-10 hours.\n\nSet next to Steelcase Series 1 Ergonomic Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Most comfortable sit",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41l89UNnOQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NCW53HN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NCW53HN",
     "description": "Steelcase Series 2 Office Chair is a strong alternative worth comparing directly against the top pick. The Steelcase series 2 chair is a high-performing task chair that you can personalize with extensive style choices. Offering air liveback technology to encourage movement and support posture, this rolling desk chair provides adjustable, flexible lumbar support.\n\nSet next to Steelcase Series 1 Ergonomic Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "High-performing office chair",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ose2HrL-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00LFS0DMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00LFS0DMG",
     "description": "Steelcase Amia Ergonomic Office Chair with Adjustable Back Tension and Arms is a strong alternative worth comparing directly against the top pick. Connect fabric is 100% polyester.\n\nAgainst Steelcase Series 1 Ergonomic Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Connect fabric is 100% polyester",

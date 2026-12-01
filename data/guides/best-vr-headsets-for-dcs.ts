@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413MmUWtWZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GBWBBQFY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GBWBBQFY",
     "description": "CoCerKet VR Headset with Built-in Headphones is our overall pick in this lineup. This vr headset is the latest version, offering significantly improved comfort and focus accuracy. Compared to vr goggles on the market, it is the best feature of having high quality headphones.\n\nVr glasses do not require a bluetooth controller, a detail worth checking closely before choosing between this and TECKNET VR Headset for Phone with Controller.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vr headset is the latest version",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31b2ZSwIAwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX52LTQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX52LTQQ",
     "description": "TECKNET VR Headset for Phone with Controller is a strong alternative worth comparing directly against the top pick. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Comes with a responsive bluetooth controller for precise operation.\n\nAgainst CoCerKet VR Headset with Built-in Headphones, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 3D experience",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vp1nAOTGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1SLN8PV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1SLN8PV",
     "description": "Pimax Crystal Super VR Headset is the premium option here, positioned above the rest on price. Unmatched visual acuity with 50 ppd: aspherical lenses deliver 50 pixels per degree, eliminating the screen-door effect for true edge-to-edge sharpness. 3840X3840 per eye with local dimming.\n\nCoCerKet VR Headset with Built-in Headphones is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Unmatched visual acuity with 50 ppd",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MMPTYoYwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D49WRMF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D49WRMF5",
     "description": "Pimax Crystal Light VR Headset with Controllers is a strong alternative worth comparing directly against the top pick. You can play all popular vr games, such as half-life: alyx, beat saber, vr chat.... 2880×2880 Per-eye resolution with 35 ppd for razor-sharp details, even small in-game text.\n\nThe gap between this and CoCerKet VR Headset with Built-in Headphones isn't in the essentials, it shows up in large fov (close to natural human vision) enhances presence in vr.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Steam vr compatibility",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319PFtNQZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP",
     "description": "TECKNET VR Headset for Phone with Bluetooth Controller is a strong alternative worth comparing directly against the top pick. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes. Our vr headset is a well suited gift for children and friends on occasions like father's day, halloween, easter, christmas and other holidays.\n\nCoCerKet VR Headset with Built-in Headphones is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I2k3NGEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN",
     "description": "TECKNET VR Headset for Phone is a strong alternative worth comparing directly against the top pick. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Enjoy all-day comfort with the tecknet vr headset.\n\nAgainst CoCerKet VR Headset with Built-in Headphones, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 3D experience",

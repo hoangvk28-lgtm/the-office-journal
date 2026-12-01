@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ato69SCVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD",
     "description": "This clock displays temperature and humidity alongside time and date, and it auto-adjusts for daylight saving time without any manual reset. Running on battery power keeps it flexible for either a desk or a wall, unlike the corded options in this list.\n\nAuto DST removes a twice-yearly manual task. On price, it's actually priced above JALL Digital Clock with Date Day for Seniors, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Time, date, temperature, humidity display",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tIxhZQouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH",
     "description": "This is a corded clock with a battery backup, drawing primary power from a wall outlet while a battery keeps the time and alarms running through a power outage. It includes a dual USB charger, useful for charging a phone next to a desk or bed overnight.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Corded power with battery backup",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41p9+8vk2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4LZVF5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4LZVF5B",
     "description": "DreamSky prioritizes a large, clear date and day-of-week display alongside the time, aimed specifically at buyers who lose track of the day more easily than the hour. The oversized digits make this one of the more legible options in this group from across a room.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Large digital display",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41LfoqpRSML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV",
     "description": "This is a corded LED clock, it plugs into a wall outlet rather than running on batteries, so plan placement near an outlet before buying. In exchange it packs in date, week, temperature, humidity, auto DST, and a countdown timer, plus a remote control for adjusting settings without reaching the unit.\n\nThe real tradeoff against that pick: Corded only, needs a nearby outlet.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Corded power, no battery option",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DeMvzCZ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL",
     "description": "This corded LED clock leans into a modern black desk-accessory look rather than the more utilitarian styling common in this category, with date and temperature shown alongside the time. An automatic brightness dimmer adjusts the display to ambient light, useful if the clock sits on a desk that gets bright afternoon sun or a dim evening room.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Corded LED display",

@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C9QSDDCqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZYPDQFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZYPDQFN",
     "description": "This injector's listing specifically states above Level 4 surge protection (4kV on both power and RJ45 lines) and Level 3 ESD protection up to 8kV, a more detailed industrial protection spec than most competitors state. 6x lifespan are specifically built for sustained 90W loads in continuous 24/7 operation.\n\nCompared to the Omada 10G pick below, this one caps at Gigabit rather than 10Gbps, but its metal aluminum housing, grounding point, and real-time wattage LED make it an enterprise-oriented unit at less than half the Omada's price.\n\nBest for buyers running PTZ cameras, digital signage, or industrial IoT gateways who want documented industrial-grade protection without paying for 10Gbps speed they don't need.",
     "specs": [
       "90W, 802.3bt/at/af, Gigabit passthrough",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21K-kKh72LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D85VQKF8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D85VQKF8",
     "description": "5 Gbps, 1 Gbps, 100 Mbps, and 10 Mbps port speeds alongside UL certification, the only pick in this comparison offering true multi-gigabit throughput at the 90W power tier.\n\nCompared to the three Gigabit-capped picks in this comparison, this one specifically serves a 10Gbps network backbone where a Gigabit-only injector would become the actual bottleneck, justifying its higher price for that specific use case.\n\nBest for buyers on a 10Gbps network backbone who need matching injector speed rather than a Gigabit bottleneck.",
     "specs": [
       "Up to 90W, 802.3af/at/bt",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LWYbo+5LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BCV19QJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BCV19QJR",
     "description": "This injector's listing specifically states NDAA compliance alongside Level VI energy performance compliance, meaning it's engineered to reduce standby energy consumption for continuous operation, a distinct angle from the raw surge-protection focus of other picks in this comparison. Its advanced auto-detection safety feature specifically protects non-standard Ethernet terminals from expensive equipment damage.\n\n3bt 90W delivery, trading some of their stated industrial protection detail for a lower price.\n\nBest for buyers who need NDAA compliance at the 90W tier without paying Cudy or Omada's higher prices.",
     "specs": [
       "90W, 802.3af/at/bt, NDAA compliant",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mPPHuZ11L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDPW39CV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDPW39CV",
     "description": "4W) range in addition to its 90W maximum, making it a flexible single unit for a mixed-device environment. Its metal housing with good heat dissipation is rated for continuous operation between -10C and 40C.\n\n3bt compliance and metal housing durability at the lowest price in this comparison, without NDAA compliance or 10Gbps speed.\n\n3bt 90W power delivery with backward compatibility at the lowest price in this comparison.",
     "specs": [
       "90W, backward compatible with 60W/30W/15.4W",

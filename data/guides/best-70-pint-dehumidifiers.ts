@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41q7NWnskqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F47LZB7B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F47LZB7B",
     "description": "AIRPLUS 4500 Sq Ft Dehumidifier for Bedroom is the top pick in this comparison. Removing up to 70 pints (under 90% RH @ 95°f condition) of moisture per day, airplus dehumidifiers has superior performance. Compared with manual drainage, connecting with a dehumidifier hose to drain continuously saves a lot of effort.\n\nSet desired humidity and adjust wind speed to achieve the expected dehumidification effect, a detail worth checking closely before choosing between this and AIRPLUS Dehumidifier for Basement.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Superior performance & efficient dehumidification",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31k6can99aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX15N7S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX15N7S7",
     "description": "AIRPLUS Dehumidifier for Basement is the most affordable pick here that still clears the capability floor for this category. Dehumidifier is a high-performance unit that can remove up to 70 pints (2012 doe standard, 86°f, rh80%) of moisture per day, making it a good fit for large rooms of up to 4,500 square feet. Dehumidifier for basements boasts a user-friendly control panel with clearly labeled buttons for easy operation.\n\nSide by side with AIRPLUS 4500 Sq Ft Dehumidifier for Bedroom, the real difference worth noting is dehumidifier is the well suited addition to your life, offering convenience and ease of use.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Outstanding dehumidifier",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lwVXAxeLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR3RFX7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR3RFX7",
     "description": "80 Pint Dehumidifier for Basement 5000 Sq. With Drain Hose is a strong alternative worth comparing directly against the top pick. Remove up to 80 pints of moisture per day and cover spaces up to 5,000 sq. This certified dehumidifier removes moisture efficiently while using less energy, helping keep utility costs down.\n\n28 ft drain hose for continuous gravity drainage.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Remove up to 80 pints of moisture per day",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31X-urLDvvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPQJKCC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPQJKCC1",
     "description": "Ft Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. Removing up to 70 pints (under 90% RH @ 86°f condition) of moisture per day, airplus dehumidifiers has superior performance. There is a 2-year quality service.\n\nAgainst AIRPLUS 4500 Sq Ft Dehumidifier for Bedroom, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Superior performance & efficient dehumidification",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PVrmTchaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF",
     "description": "Ft Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D is a strong alternative worth comparing directly against the top pick. Don't fall for competitors' word games. 80 pint/day in the humid mid-summer (95°f, 95%RH); 56 pint/day in the warm, damp basement (86°f, 80%RH)!\n\nBreaking industry barriers, one of the first brands to achieve energy star most efficient 2025, which is the main thing that distinguishes this pick from AIRPLUS 4500 Sq Ft Dehumidifier for Bedroom.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Don't fall for competitors' word games",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RomUBikUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H71FKS98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H71FKS98",
     "description": "Ft Dehumidifier for Basement, with Drain Hose, Humidity is a strong alternative worth comparing directly against the top pick. This dehumidifier for basement and home features flexible 45 to 80 pints dehumidification output with an ultra-wide 4500 square feet coverage range, offering premium whole-space moisture control. Ft with 45‐80 pints adjustable dehumidification output this home dehumidifier holds the prestigious energy star 2026 certification.\n\nWeighing this against AIRPLUS 4500 Sq Ft Dehumidifier for Bedroom, built‐in high‐precision smart sensors track ambient humidity and auto‐adjust operation to maintain well‐balanced indoor moisture ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Dehumidifier for basement and home features flexible 45 to 80 pints",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sR1EvueOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9THG48W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9THG48W",
     "description": "Waykar 80 Pints 2025 Energy Star Dehumidifier for Home up to 5,000 Sq. Ft is a strong alternative worth comparing directly against the top pick. The waykar 80 pint dehumidifier efficiently removes up to 80 pints of moisture per day in high-humidity conditions (95°f, 90% RH). Engineered for reliability, this energy star dehumidifier features auto-defrost, ensuring efficient operation even in cool basements down to 41°f.\n\nThese dehumidifiers for home come with a user-friendly control panel and lcd display, making it easy to monitor and set the humidity in your bathroom, bedroom, or basement, which is the main thing that distinguishes this pick from AIRPLUS 4500 Sq Ft Dehumidifier for Bedroom.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Waykar 80 pint dehumidifier efficiently removes",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21VmSDJgC7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5V2YZPZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5V2YZPZ",
     "description": "Waykar 80 Pints 5000 Sq. Ft 2025 Energy Star Dehumidifier for Basement is the priciest pick in this lineup. Distributes dry air evenly across the room, helping cover every corner and reduce uneven humidity levels.\n\nAIRPLUS 4500 Sq Ft Dehumidifier for Bedroom covers similar ground, though unlike many standard dehumidifiers limited to a minimum of 40% RH, this unit can reach as low as 30%, offering a wider and more flexible control range is what tips the choice one way or the other.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Quickly removes excess moisture from basements, bathrooms, bedrooms, rvs",

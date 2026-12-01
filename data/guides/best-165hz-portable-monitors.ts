@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 386 Amazon ratings",
     "reviews": "386 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-sCOIkYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDL2VR2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDL2VR2C",
     "description": "0 won't get you there.\n\nExceeds 165Hz with real headroom. On price, it's actually priced above 16 Inch Portable Monitor for Laptop and Gaming, which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "16.1-inch 180Hz, 2.5K QHD, 107% SRGB",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 14 Amazon ratings",
     "reviews": "14 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41a-FbRwOlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3JDL4L2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3JDL4L2",
     "description": "At 450 nits with a claimed 100% SRGB gamut and genuine HDR support, this is a well-specced 165Hz panel at 1920x1200, a resolution that fits within USB-C bandwidth more comfortably than 1440p+ panels. Dual USB-C and HDMI ports cover both PC and console connections, though verify HDMI's actual refresh ceiling separately from the USB-C spec.\n\nOn the other side, Newer, less-established listing.",
     "specs": [
       "16-inch 165Hz, 1920x1200, 450 nits, 100% SRGB",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 6 Amazon ratings",
     "reviews": "6 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51bADiNA5RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5YRPXTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5YRPXTV",
     "description": "This listing is unusually transparent about the port-specific ceiling, explicitly noting the Type-C interface reaches 165Hz while the HDMI interface is limited to 144Hz, exactly the distinction most competitors bury or omit entirely. Genuine FreeSync/VRR support is claimed alongside HDR.\n\nOn the other side, Limited track record for a value-priced panel.",
     "specs": [
       "16-inch 165Hz USB-C / 144Hz HDMI, 1920x1200",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 254 Amazon ratings",
     "reviews": "254 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51BaHFxSPsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP2HD8H8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP2HD8H8",
     "description": "5 inches, explicitly disclosing USB-C hits 165Hz while Mini HDMI caps at 144Hz, the same honest per-port split as the AHXJKA pick above but at a much larger, less travel-friendly size. 42 lb, this stretches the definition of portable, more of a desk-bound secondary display than a bag-friendly travel monitor.\n\n42 lb, stretches the definition of 'portable'.\n\nOn the other side, Company itself recommends the smaller 22\" version for frequent travel.",
     "specs": [
       "24.5-inch 2K QHD, 165Hz USB-C / 144Hz Mini HDMI",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,739 Amazon ratings",
     "reviews": "2,739 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51wFOAMcM4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56",
     "description": "Included here as a value alternative for buyers who'd accept 144Hz over paying more for 165Hz, since the perceptible difference between the two is minimal unless your source device sustains well above 144fps. At 1080p, 144Hz is comfortably within both USB-C and HDMI bandwidth, more reliable across ports than the true-165Hz picks above.\n\n5\" 2K 165Hz Portable Monitor.\n\nOn the other side, 1080p, not the 1440p+ resolution of the premium 165Hz picks.",
     "specs": [
       "16.1-inch 144Hz, 1080P FHD, 106% SRGB",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3",
     "description": "5K resolution, a reasonable tradeoff if 165Hz specifically isn't a hard requirement.\n\n1'' 144Hz Portable Gaming Monitor.\n\nOn the other side, Priced similarly to some true-165Hz alternatives.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz USB-C / 120Hz HDMI",
@@ -368,7 +368,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "Another honest 144Hz (not 165Hz) alternative, included for its class-leading 470-nit brightness among the picks in this guide. 5K resolution and bandwidth considerations as the cocopar pick above.\n\n5K QHD 110% SRGB 144Hz USB-C. The real tradeoff against that pick: Doesn't reach true 165Hz.\n\nOn the other side, Similar price to true-165Hz options.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz, 470 nits",
@@ -398,7 +398,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 10,899 Amazon ratings",
     "reviews": "10,899 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OlDMVIAEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ",
     "description": "Included as the largest-screen budget option in this guide, at 120Hz rather than 165Hz, a real step down in refresh rate but a real step up in screen size and price. Genuine FreeSync support if your GPU is AMD-based.\n\nOn the other side, Not a true 165Hz option.",
     "specs": [
       "18.5-inch 120Hz, 125% SRGB, FreeSync",

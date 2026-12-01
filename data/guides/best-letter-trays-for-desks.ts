@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tv+Yp-itL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4L7TDD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4L7TDD4",
     "description": "WALI Desk File Organizer is the strongest all-around choice here. Wali multi-tier desk organizer features 2 letter trays, keeping your office supplies for desk tidy and maximizing desktop space, ideal for women and men as office desk accessories. Wali desktop file organizer is crafted from wood plastic composite, holding desk supplies steadily.\n\nFellowes Workstation 3\" Letter Desk Tray Organizer covers similar ground, though no complicated tools or tedious steps is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "All-in-one desk organizer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416WF8pTwPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO",
     "description": "Fellowes Workstation 3\" Letter Desk Tray Organizer is the most affordable pick here that still clears the capability floor for this category. Get organized-get organized with this 3\" desk bin.\n\nSide by side with WALI Desk File Organizer, the real difference worth noting is ideal for any space you need to organize such as desk, pantry, closet, laundry room.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Get organized-get organized with this 3\" desk bin",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KtIHC5sIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHH2516W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHH2516W",
     "description": "Subekyu 3 Tier Paper Letter Tray Organizer for Desk is a strong alternative worth comparing directly against the top pick. 3 - Tier sorter storage and size: the letter tray organizer features a 3 - tier design. The mesh desktop file organizer can hold various items including paper, folders, books, bills, notebooks, etc.\n\nSet next to WALI Desk File Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "3 - Tier sorter storage and size",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/218dEWezFmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWF2WD5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWF2WD5X",
     "description": "RHONZHAO Letter-Size Tray is a strong alternative worth comparing directly against the top pick. The paper tray adopts a simple and fashionable shape, without adding any decorative elements, giving a simple and sophisticated aesthetic, well suited to your workplace without being monotonous. Every tray is free-standing and stackable.\n\nSet next to WALI Desk File Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Superb quality",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5147qD6VmAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWTT3WK1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWTT3WK1",
     "description": "Gianotter Desk Organizers and Accessories with File Holder is the top-tier pick in this comparison. The office organizer fully utilizes the vertical space of the desktop, creates the largest possible storage space, accommodates various office desk accessories, and saves space. The file organizer is made of durable metal mesh and solid steel, which has better stability and durability, and the outer layer is epoxy coated, which is rust-resistant and highly durable, ensuring a long service life.\n\nAgainst WALI Desk File Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Save space",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is a strong alternative worth comparing directly against the top pick. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nAgainst WALI Desk File Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5 tier letter tray with handle pull out trays",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "4,006 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XTooEFbuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9H3PDSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9H3PDSY",
     "description": "The RESPAWN 900 is a true console recliner: it has no wheels, so it stays put in front of a TV, but it still swivels 360 degrees. Its 135-degree recline and footrest operate independently.\n\nA built-in cup holder and accessory pouch keep controllers and drinks within reach, it is rated for 275 lb, and it has a five-year warranty, tied for the longest here.\n\nIt was the most expensive chair here at the time of writing, and without wheels it won't roll to a desk.",
     "specs": [
       "Type: console recliner, no wheels",
@@ -69,7 +69,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "11,049 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41mCuWEXNlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SVTX23Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SVTX23Y",
     "description": "The RESPAWN 110 Pro suits a desk that doubles as a place to lean back: RESPAWN describes a near-infinite recline to 155 degrees, so you can stop at any angle rather than a few fixed positions, and its footrest adjusts at multiple points.\n\nIt has two layers of thick foam, an adjustable headrest, a 275 lb rating and a five-year warranty, and it has the largest base of buyer feedback here.\n\nIt costs more than the budget recliners, and its buyer feedback is somewhat less positive than theirs.",
     "specs": [
       "Recline: continuously adjustable to 155°",
@@ -102,7 +102,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "16,787 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31KvjATv0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077N51CR2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077N51CR2",
     "description": "The Homall recliner goes further than any RESPAWN here: from 90 degrees to fully flat at 180, at about $130 at the time of writing.\n\nIt has thick sponge padding, a reinforced steel footrest, wide curved armrests and four anti-scratch feet, and an extensive base of buyer feedback.\n\nIts 265 lb rating is the lowest among the desk-style chairs, and a flat recline needs plenty of room behind the chair.",
     "specs": [
       "Recline: 90–180°",
@@ -134,7 +134,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "16,787 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419J71X93EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CF54K5CZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CF54K5CZ",
     "description": "This Homall is the PU leather version of the flat-recline chair, with a dark home-theater look, the same 90- to 180-degree recline and a footrest Homall describes as thicker. It includes lumbar support and anti-scratch feet.\n\nIt was listed slightly below the fabric version at the time of writing and shares its 265 lb rating.\n\nPU leather can feel warmer than fabric, and the two Homall listings share buyer feedback, so it's hard to separate them on that basis.",
     "specs": [
       "Recline: 90–180°",
@@ -166,7 +166,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "2,278 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Sr+W5wr3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFGH7R5J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFGH7R5J",
     "description": "The Yaheetech is the least expensive recliner here at the time of writing, and it adds a USB massage lumbar pillow and a folding footrest, with very positive buyer feedback.\n\nIt reclines to 135 degrees, has a detachable headrest, SGS-certified casters and a 300 lb rating.\n\nIts 135-degree recline is well short of the Homall chairs' flat position.",
     "specs": [
       "Lumbar: USB massage",
@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "2,016 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41o72f-ElIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9YFX3QN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9YFX3QN",
     "description": "The GTPLAYER prioritizes seat feel: a pocket-spring cushion GTPLAYER compares to a sofa, under Leatheraire fabric it rates as twice as breathable as standard PU leather.\n\nIts armrests adjust with you as you recline, it is rated for 300 lb and has a one-year warranty.\n\nThe listing doesn't state a maximum recline angle, and its warranty is far shorter than the RESPAWN chairs'.",
     "specs": [
       "Seat: pocket spring",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "696 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51m3tFFslFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFPLGBH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFPLGBH6",
     "description": "The Sweetcrispy looks like home-theater furniture rather than a gaming chair: a sofa-style recliner with a 90- to 160-degree range.\n\nIt has 8 massage modes with 2 vibration intensities on a remote, and Sweetcrispy quotes about 5 minutes of assembly. It is rated for 275 lb.\n\nIt isn't designed for desk use, and it has less buyer feedback than several chairs here.",
     "specs": [
       "Type: sofa-style recliner",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars",
     "reviews": "26 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41LoiulOV5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJCTD5SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJCTD5SW",
     "description": "The Homall Big & Tall is the only chair here rated above 300 lb, at 400 lb, and it pairs that with 4D armrests and an adjustable air-pump lumbar.\n\nIt reclines from 90 to 155 degrees, has a retractable footrest and uses a wingless, breathable backrest design.\n\nIt is a new listing with very little buyer feedback, and what exists is less positive than for the other chairs here, so read recent reviews before buying.",
     "specs": [
       "Capacity: 400 lb",

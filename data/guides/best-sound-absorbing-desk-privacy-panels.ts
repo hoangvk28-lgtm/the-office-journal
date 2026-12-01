@@ -174,7 +174,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from 2 Amazon ratings",
     "reviews": "2 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51TKKfxMxNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQM26FB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQM26FB",
     "description": "Felt material absorbs some reflected sound within your immediate desk area, softening echo from typing and nearby ambient noise, though it won't stop a neighboring conversation from being audible. 4 bases and 8 mini crown clips let you shape the panel to your desk.\n\nNo tested NRC or STC rating disclosed, as expected at this product scale, treat the acoustic benefit as a modest bonus alongside visual privacy, not a soundproofing solution.\n\nFlexible configuration with included bases and clips. Both are worth keeping in mind before deciding.",
     "specs": [
       "16 x 48 inches, felt material",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": "4.9 stars from 10 Amazon ratings",
     "reviews": "10 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41KEH+uK0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL8CKJMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL8CKJMS",
     "description": "A larger felt board panel than the Poola Voidra, more surface area to absorb reflected sound within your desk area, though still a modest effect, not a soundproofing solution. Strong early rating on a modest review count.\n\nSame honest caveat applies, felt absorbs reflected sound locally, it doesn't block sound transmission from elsewhere in the room.",
     "specs": [
       "47.3 x 15.7 inches, felt board",
@@ -234,7 +234,7 @@ export const products: GuideProduct[] = [
     "rating": "3.6 stars from 7 Amazon ratings",
     "reviews": "7 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51bb1Hf-33L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8B7N5K6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8B7N5K6",
     "description": "Despite 'sound proof pad' in the listing name, this is acoustic absorption material, not genuine soundproofing, be aware of that marketing language before expecting it to block noise transmission. 6 panels let you outfit multiple desks with the same modest local sound softening.\n\nLower rating than the other picks here, worth weighing the multi-panel value against more mixed feedback.\n\nThat said, 'Sound proof' in the listing name is misleading, this is absorption, not blocking.",
     "specs": [
       "6 panels, 24\" x 16\" each",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 37 Amazon ratings",
     "reviews": "37 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3191Pvq11bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FYPJNB82?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FYPJNB82",
     "description": "Explicitly marketed around sound absorption for office use, a reasonable mid-priced option between the budget felt panels and premium picks. Same honest expectation as every panel in this guide, absorption softens your immediate area, it doesn't block sound from elsewhere.\n\nSolid rating base for a dedicated sound-focused desk panel, real-world evidence of reasonable performance for its category.",
     "specs": [
       "Sound absorbing desk panel",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 58 Amazon ratings",
     "reviews": "58 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41mXUjTJozL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDK7VFNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDK7VFNV",
     "description": "A movable partition design at 48x18 inches, useful if you want to reposition your sound-softening panel between different desk configurations.\n\nSame category-wide caveat, this softens reflected sound locally, it's not a substitute for a soundproof partition if blocking transmitted noise is your actual goal.",
     "specs": [
       "48x18 inches, movable partition",

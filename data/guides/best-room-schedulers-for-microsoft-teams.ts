@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zq8vlTaZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLHR4WDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLHR4WDG",
     "description": "Yealink ROOMPANEL E2 8 in. Android Based E2 Version Room Scheduling Panel Black is our overall pick in this lineup.\n\nSet next to PoE Texas 10-Inch PoE Meeting Room Scheduler Tablet with LED Ring, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Maximum video resolution",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OvdMQtYzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRV6DHSZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRV6DHSZ",
     "description": "PoE Texas 10-Inch PoE Meeting Room Scheduler Tablet with LED Ring is a strong alternative worth comparing directly against the top pick. This 10-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance. The pre-installed dash app syncs with all major business calendar platforms including google workspace, microsoft outlook, calendly, teamup, asana, taskworld, and apple icloud.\n\nAgainst Yealink ROOMPANEL E2 8 in. Android Based E2 Version Room Scheduling Panel Black, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "10-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DNjTiPoyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZMNM8MS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZMNM8MS",
     "description": "Yealink Roompanel E2 All-in-One Meeting Room Scheduling Panel, 1303172 is a strong alternative worth comparing directly against the top pick.\n\nSet next to Yealink ROOMPANEL E2 8 in. Android Based E2 Version Room Scheduling Panel Black, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "See full specifications on the product listing"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O7erkrvnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX1WG8N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX1WG8N7",
     "description": "PoE Texas 8\" Conference Room Scheduler with Color Changing LED Status is a strong alternative worth comparing directly against the top pick. This 8-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance. The pre-installed dash app syncs with all major business calendar platforms including zoom rooms, microsoft teams, outlook 365, google workspace, robin, skedda, and yarooms.\n\nYealink ROOMPANEL E2 8 in. Android Based E2 Version Room Scheduling Panel Black is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "8-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a5uRplKsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJYBM76N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJYBM76N",
     "description": "Poly TC10 Touch Control Panel for Room Scheduling & Meeting Controls is a strong alternative worth comparing directly against the top pick. The tc10 can be used outside the room for scheduling, or inside the room as a video and room controller. 10” Touch display: intuitive controls are easy to find and use via clear, high-resolution display.\n\nHeld up against Yealink ROOMPANEL E2 8 in. Android Based E2 Version Room Scheduling Panel Black, both cover the basics equally well, what actually separates them is schedule and conduct zoom meetings with ease.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "versatility",
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31SHMuHg0CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRV6DZ9X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRV6DZ9X",
     "description": "PoE Texas 8-Inch Touchscreen PoE Meeting Room Scheduler Tablet is a strong alternative worth comparing directly against the top pick. This 8-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance. The pre-installed dash app syncs with all major business calendar platforms including google workspace, microsoft outlook, calendly, teamup, asana, taskworld, and apple icloud.\n\n, a detail worth checking closely before choosing between this and Yealink ROOMPANEL E2 8 in. Android Based E2 Version Room Scheduling Panel Black.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "8-inch touchscreen tablet displays real-time conference room schedules and availability at your meeting room entrance",
@@ -376,7 +376,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pSqq7AYeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7X6F44P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7X6F44P",
     "description": "ROCWARE RT13 Touch Panel for Room Scheduling and Meeting Control is a strong alternative worth comparing directly against the top pick.\n\nAgainst Yealink ROOMPANEL E2 8 in. Android Based E2 Version Room Scheduling Panel Black, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "See full specifications on the product listing"
@@ -401,7 +401,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RhZg60gLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7P6HH3M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7P6HH3M",
     "description": "1” Touchscreen Tablet is a strong alternative worth comparing directly against the top pick. Find a free meeting room fast and book in seconds. The integrated red/green lightbar is visible down the corridor, so you know if a room’s free without knocking.\n\nAgainst Yealink ROOMPANEL E2 8 in. Android Based E2 Version Room Scheduling Panel Black, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Instant room booking",

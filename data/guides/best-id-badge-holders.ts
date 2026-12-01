@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V-ixgYrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYGWJP45?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYGWJP45",
     "description": "20 Pack ID Badge Holder with Double-Sided Transparent Windows is the top pick in this comparison. 12\" w, suitable for 2 standard size cards. You will receive 20 pack id card badge holders, enough for your daily use needs.\n\n2 Pack Badge Holders Retractable Badge Reel with Clear Acrylic ID Holder covers similar ground, though this badge holder is suitable for office workers, students, doctors and so on is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Plastic card protector measures approximately 4.33\" l x 2.76\" w",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q7lP6SHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1JQX3RH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1JQX3RH",
     "description": "2 Pack Badge Holders Retractable Badge Reel with Clear Acrylic ID Holder is a strong alternative worth comparing directly against the top pick. You will receive 2 pcs retractable badge reels and 2 pcs hard plastic vertical id badge holder, which is reasonable combination of products for work. This id badge holder is made of high quality acrylic, that is a clear, sturdy material that protects the cards well from distortion and folding.\n\nSet next to 20 Pack ID Badge Holder with Double-Sided Transparent Windows, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "You will receive 2 pcs retractable badge reels and 2 pcs",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518CIbAKafL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01G7W4D5C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01G7W4D5C",
     "description": "Mifflin-USA Plastic Waterproof ID Badge Holders is the top-tier pick in this comparison. Durable, heavy-duty, PVC (vinyl) badge covers are flexible, tear-resistant, and 98% transparent for convenient scanning. Zip top security sleeve to weatherproof your valuables.\n\nAgainst 20 Pack ID Badge Holder with Double-Sided Transparent Windows, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Durable, heavy-duty, PVC (vinyl) badge covers are flexible, tear-resistant, and 98% transparent",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417mS07AVrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HCCLWGL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HCCLWGL",
     "description": "Extra Thick Horizontal ID Card Name Tag Badge Holder with Waterproof Type is a strong alternative worth comparing directly against the top pick. Excellent resealable design ensures your cards stay dry and will not be damaged.\n\n20 Pack ID Badge Holder with Double-Sided Transparent Windows is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Inside of holder is 2.36.\" (height) x 3.74.\" (length)",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pfy+CzJfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GWZT21T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GWZT21T",
     "description": "Pawfly 2 Pack Vertical 2-Card Badge Holders for Office School IDs is a strong alternative worth comparing directly against the top pick. Thumb slot design allows you to slide cards up and remove easily. Top-load design is convenient to replace or attach to lanyard, badge reels, etc.\n\n20 Pack ID Badge Holder with Double-Sided Transparent Windows lands in a similar spot overall, but the deciding factor between the two is it accommodates 2 standard credit cards sized 3-3/8 h by 2-3/8 w inch vertical id badges.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Easy to access",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Foo+B2Z7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0888QJYKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0888QJYKM",
     "description": "KINGSUM Vertical ID Badge Holders Sealable Waterproof Clear Plastic Holder is the most affordable pick here that still clears the capability floor for this category.\n\nSet next to 20 Pack ID Badge Holder with Double-Sided Transparent Windows, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Waterproof, durable, reusable",

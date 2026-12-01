@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3891",
     "imageUrl": "https://m.media-amazon.com/images/I/31NRp-xRm+S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U",
     "description": "Confirmed bolt-down hardware supports floor or shelf anchoring, but this listing does not document stud-bay depth or a rough-opening size, so we're not presenting it as a true in-wall unit. 5 inches), a real physical constraint for genuine in-wall installation.\n\n78 cubic feet with the widest interior in this comparison, though explicitly not fireproof.\n\nStrongest general mountable safe in this comparison, widest interior. That said, body depth exceeds standard stud-wall cavity, physically incompatible with true in-wall installation.",
     "specs": [
       "16.9×14.6×7.1 in, exceeds standard 2x4 stud depth (~3.5 in)",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "This listing confirms mounting inside a wall cabinet specifically, a concealed placement, but wall cabinet mounting is not the same as installation within the wall cavity itself, which requires cutting into drywall and anchoring to framing. A removable shelf and felt-lined bottom organize contents at the largest capacity in this comparison.\n\nThree access methods, personal code, emergency key, or Type-C emergency power, cover recovery scenarios, a strong general option if a wall cabinet, not the wall itself, is your actual installation target.",
     "specs": [
       "Confirmed wall cabinet mounting, NOT documented for in-wall cavity installation",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "8214",
     "imageUrl": "https://m.media-amazon.com/images/I/41RK6qkncSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q",
     "description": "Confirmed mounting to wall, floor, or shelf with four included expansion bolts, genuine anchoring hardware, though this attaches to the wall surface rather than being installed flush within the wall cavity. An adjustable, removable interior shelf reconfigures the layout for what you're storing.\n\nThree operation indicator lights confirm keypad status, and a carpeted floor protects contents. Two emergency override keys back up the keypad, requiring 4 AA batteries not included, a strong surface-mounted option regardless of in-wall claims.\n\nConfirmed anchoring hardware for genuine surface-mounted anti-removal security.",
     "specs": [
       "Confirmed wall/floor/shelf surface mounting, NOT flush in-wall",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "This listing confirms wall or floor mounting with pre-drilled holes and included bolts, surface-attached rather than recessed into a wall cavity. A magnetic auto-locking door closes and secures itself the instant you shut it.\n\nReinforced solid steel construction with dual door locking bolts backs the physical security, at the lowest price in this comparison, a proven general option even without genuine in-wall installation capability.\n\nThe standout detail is that lowest price among the confirmed-mountable alternatives. Balancing that out, no documented stud-bay or rough-opening specifications for true in-wall use.",
     "specs": [
       "Confirmed wall/floor surface mounting, NOT documented for in-wall cavity",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "Pre-drilled installation holes confirm mounting under a closet, drawer, or table, surface installation rather than a true in-wall cavity mount. A USB-C interface supporting an external power bank avoids a dead-battery lockout.\n\n61 inches of usable interior, a strong compact alternative once in-wall expectations are set correctly.\n\nUSB-C emergency power backup, a genuine dead-battery solution.",
     "specs": [
       "Confirmed surface installation holes, NOT documented for in-wall cavity",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "A peg-mounting system lets you hide this on a shelf, wall, or cabinet surface, genuine concealment engineering, though again attached to the wall surface rather than recessed inside it. SPCC steel construction with 18mm dual locking bolts backs the physical security.\n\nTwo separate access codes support shared access, and hidden pry-resistant hinges reinforce the concealment approach even without genuine in-wall recessing.\n\nPeg-mounting offers genuine surface concealment as an in-wall alternative. Both are worth keeping in mind before deciding.",
     "specs": [
       "Confirmed peg-mounting for surface concealment, NOT documented for in-wall cavity",
@@ -346,7 +346,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3167",
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "This listing's features don't explicitly confirm mounting hardware, floor, wall, or otherwise, so verify directly if anchoring matters. An automatic interior light and low-battery warning support daily use in a dim installation spot.\n\nReinforced alloy steel with pry-resistant concealed hinges backs the security, and a three-wrong-entries lockout deters code guessing, worth considering as a general option once in-wall expectations are set correctly.",
     "specs": [
       "Mounting hardware NOT explicitly confirmed",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "187",
     "imageUrl": "https://m.media-amazon.com/images/I/41BeFzmCRBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F98ZD7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F98ZD7P4",
     "description": "Four pre-drilled mounting holes plus two expansion bolts confirm surface mounting at a compact footprint, though again not documented for true in-wall cavity installation. A customizable 3-8 digit password offers flexible code length.\n\nReinforced solid steel wall structure with double solid door bolts backs the security, and a magnetic lock auto-locks for convenience, with two emergency keys included as backup, a compact general alternative to a true in-wall unit.\n\nMost flexible password length in this comparison for a stronger custom code. That said, no documented stud-bay or rough-opening specifications for true in-wall use.",
     "specs": [
       "Confirmed compact surface mounting, NOT documented for in-wall cavity",

@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "48",
     "imageUrl": "https://m.media-amazon.com/images/I/41dE0fzHXVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H35JT3K8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H35JT3K8",
     "description": "The highest rating among confirmed magnetic filters, a hanging design with bundled anti-glare and blue-light filtering, sold as a matched 2-pack.\n\nHighest rating among confirmed magnetic filters. On price, it comes in below JEEETINTX Magnetic Computer Privacy Screen Filter 27 Inch, which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "136",
     "imageUrl": "https://m.media-amazon.com/images/I/41Cp4HRb8cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM9FWFKQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM9FWFKQ",
     "description": "On the other side, Single unit only.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "192",
     "imageUrl": "https://m.media-amazon.com/images/I/41IP3Vz5TqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX4W3M89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX4W3M89",
     "description": "On the other side, Higher price than the single-unit version of the same design.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "192",
     "imageUrl": "https://m.media-amazon.com/images/I/41yjxeYbc-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F995XWNM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F995XWNM",
     "description": "The same design and rating as the 2-pack GUDTEKE pick, sold as a single unit at a lower price for buyers with just one monitor.\n\nThe real tradeoff against that pick: Single unit only.\n\nOn the other side, Single unit only.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "33",
     "imageUrl": "https://m.media-amazon.com/images/I/41kU2xMrurL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSF94G99?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSF94G99",
     "description": "The only pick in this comparison explicitly designed for frameless monitors, using a hidden magnetic design where a traditional clip wouldn't have anywhere to grip.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "67",
     "imageUrl": "https://m.media-amazon.com/images/I/41myUlG2izL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX3L5WQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX3L5WQ3",
     "description": "8, a hanging mount rather than explicitly magnetic, though it shares the same fast, tool-free installation advantage.\n\nOn the other side, Hanging mount, not specifically magnetic.",
     "specs": [
       "24 inch, 16:9 aspect ratio",

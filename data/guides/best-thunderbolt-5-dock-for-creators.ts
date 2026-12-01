@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VAMpqFglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H39LYR82?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H39LYR82",
     "description": "This dock's listing specifically states three 80Gbps bidirectional Thunderbolt 5 ports with up to 120Gbps Bandwidth Boost upstream, optimized specifically for video-intensive and multi-display workflows, backing that claim with dual 8K display support. Its CNC-machined aluminum construction gives a clean, Mac-style design built for professional workspaces.\n\nCompared to the CalDigit and HyperDrive picks below, this one's fanless all-aluminum design with elevated side panels, a through-vent grille, and an internal heat spreader maintains stability during continuous Thunderbolt 5 transfers and high-speed storage access without any fan noise interrupting a recording or editing session.\n\nBest for creators who want silent fanless operation during continuous high-bandwidth transfers and multi-display work.",
     "specs": [
       "3x Thunderbolt 5 ports, dual 8K display support",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31A6WwQw03L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR6SQYNS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR6SQYNS",
     "description": "2 PCIe Gen 4x4 and Gen 3 slot supports both high-capacity NVMe SSDs and compatible PCIe-based modules like AI accelerators, a more flexible expansion path for a creator's evolving toolkit than a storage-only bay. Its listing specifically calls out being built for videographers, photographers, and engineers where performance and flexibility are non-negotiable.\n\nCompared to the Keychron pick above, this one's Thunderbolt Share feature connects two PCs to share files, devices, and control with low latency and no network required, useful for a creator collaborating on a shared edit bay or handing off footage between two workstations.\n\nBest for creators who want built-in NVMe and future PCIe module expansion for an evolving production setup.",
     "specs": [
       "Built-in M.2 PCIe Gen 4x4/Gen3 slot, AI module support",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31J58ZzJmlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GQZXVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GQZXVL",
     "description": "0 UHS-II card readers built directly into the dock for offloading footage from cameras and drones. Its Dual USB Controllers give front and rear ports independent 10Gb/s bandwidth, avoiding bottlenecks when multiple high-speed storage devices are connected simultaneously.\n\nCompared to the Keychron and HyperDrive picks above, this one's 20 total ports and 330W power supply deliver the most comprehensive connectivity in this comparison, useful for a creator running multiple external drives, capture cards, and displays from one dock simultaneously.\n\nBest for creators running multiple simultaneous external drives and capture devices who need maximum port count.",
     "specs": [
       "Built-in SD 4.0/microSD 4.0 UHS-II card readers",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EAoLV9pQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM4VGTS8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM4VGTS8",
     "description": "This dock's listing specifically states 1x SD and 1x microSD card readers supporting UHS-II speeds, useful for quickly offloading footage from cameras during a shoot, at a meaningfully lower price than the flagship picks in this comparison. Its Bandwidth Boost feature provides up to 120Gbps for video, enabling seamless multi-display setups described specifically for creative professionals.\n\nCompared to the Keychron, HyperDrive, and CalDigit picks above, this one's Thunderbolt Share feature lets two Windows 11 PCs share screens, keyboards, mice, storage, and files directly, useful for a creator collaborating closely with a co-editor on the same project.\n\nBest for budget-conscious creators who still want fast card readers and Thunderbolt Share collaboration features.",
     "specs": [
       "UHS-II SD and microSD card readers",

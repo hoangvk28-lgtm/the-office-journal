@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "454 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31S9Kd+E2aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKZJ8GP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKZJ8GP7",
     "description": "A tiny, low-cost chassis appropriate for buyers prioritizing the smallest possible footprint over raw performance.\n\nTiny chassis footprint among the smallest available. On price, it comes in below origimagic C5 Mini PC, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify the power brick size when calculating true installed footprint.",
     "specs": [
       "Intel Celeron J3355 (Up to 2.5GHz)",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "35 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41olJyWxH0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H328M6ZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H328M6ZP",
     "description": "A genuine Ryzen 5 3500U in a compact chassis, appropriate for buyers wanting more processing capability than entry-level Celeron alternatives while staying small.\n\nOn the other side, Verify the power brick size when calculating true installed footprint.",
     "specs": [
       "AMD Ryzen 5 3500U",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "608 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Rj9E-7y9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNFNXXYN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNFNXXYN",
     "description": "0-star rating, verify current reviews for reliability reports.\n\nOn the other side, Verify the power brick size when calculating true installed footprint.",
     "specs": [
       "AMD Ryzen 5 3500U",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "14 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41uayoKLXcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX69JJQZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX69JJQZ",
     "description": "A small chassis with 16GB RAM, more headroom than most compact mini PCs at this size and price point offer.\n\nOn the other side, Verify current reviews for long-term build quality reports.",
     "specs": [
       "AMD Ryzen 5 3500U, 4C/8T",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "14 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414stNz27eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRFR7TX2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRFR7TX2",
     "description": "16GB RAM and 512GB fast NVMe storage in a compact chassis, appropriate for buyers wanting the most generous specs among the small-footprint picks in this guide.\n\nOn the other side, Verify the power brick size when calculating true installed footprint.",
     "specs": [
       "AMD Ryzen 5 3500U",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qfZxwlglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3",
     "description": "Amazon Smart Air Quality Monitor is the top pick in this comparison. An alexa air quality monitor that makes it easy to understand what’s in your indoor air. 5), volatile organic compounds (vocs), carbon monoxide (co), humidity, and temperature.\n\nSet next to 16 in 1 Air Quality Monitor Indoor 7\" High-Precision Real-Time CO2 Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Alexa air quality monitor that makes it easy to understand what’s in your indoor air",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HbZ5Q6QZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCDCWKJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCDCWKJV",
     "description": "16 in 1 Air Quality Monitor Indoor 7\" High-Precision Real-Time CO2 Monitor is a strong alternative worth comparing directly against the top pick. Enjoy a 7-inch LED display for sharp, clear air quality readings. 001 units) by directly sampling the air.\n\nSwitch time format: click the “time button” to toggle between 12/24-hour format.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "16-In-1 air quality monitor indoor",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11vnhz7TLiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPGSCBT8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPGSCBT8",
     "description": "Ring Sensors: Air Quality Monitor, Instant Notifications is a strong alternative worth comparing directly against the top pick. 5) so you can act fast. Receive prompts when you may want to open a window, run a purifier, or service appliances.\n\nThis device is an air quality monitor capable of registering carbon monoxide (co) levels, a detail worth checking closely before choosing between this and Amazon Smart Air Quality Monitor.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Tracks temperature, co, humidity, particulate matter (pm 2.5) so you can act fast",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dkotKfkLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFMZL15X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFMZL15X",
     "description": "GoveeLife Smart Air Quality Monitor CO2 Detector H5140 is a low-cost pick that doesn't skip the essentials. Equipped with the scd4x co2 sensor (photoacoustic ndir principle), it ensures accuracy of ±(40ppm + 5%), a 5s refresh rate, and built-in pressure compensation for any altitude. When co2 levels, temperature, or humidity exceeds customizable thresholds, this air monitor triggers three types of warnings: a built-in buzzer, instant app notifications, and detailed email reports.\n\nSet next to Amazon Smart Air Quality Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Fast & accurate",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u0JXRgaEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1K7GNPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1K7GNPM",
     "description": "Temtop M10+ 6-in-1 CO2 Meter & Indoor Air Quality Monitor is the premium option here, positioned above the rest on price. 5, tvocs, temperature, and humidity in one compact device. Utilize the temtop app for air quality updates, historical data analysis, and convenient device calibration, all from your smartphone.\n\nSet next to Amazon Smart Air Quality Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Indoor air quality monitor with temperature & humidity tracking: monitor co2",

@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 44,144 Amazon ratings",
     "reviews": "44,144 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J41Z-k38L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47",
     "description": "A disclosed 2700 joule rating despite the slim flat-plug profile, verifying that compact form factor doesn't necessarily mean reduced surge protection. \\n\\nSince this is likely to be placed behind furniture flush to the wall, make a habit of periodically checking the indicator status despite the inconvenient location.\n\nOn the other side, Behind-furniture placement hides the indicator light.",
     "specs": [
       "8 outlets, 4 USB ports, flat plug",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,431 Amazon ratings",
     "reviews": "6,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J0Gowt80L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM",
     "description": "A long 15ft braided cord with a flat plug, useful if your behind-furniture placement is far from the wall outlet. \\n\\nThis ultra-thin design behind furniture faces the same enclosed heat/dust exposure and hidden-indicator concerns as any flat-plug surge protector, plan for periodic checks.\n\nSet against the Surge Protector Power Strip, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Indicator light hidden once placed behind furniture.",
     "specs": [
       "8 outlets, 4 USB ports (2 USB-C), flat plug",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 8,127 Amazon ratings",
     "reviews": "8,127 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM1NkEevL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC6GXZSV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC6GXZSV",
     "description": "8 outlets and 2 USB-C ports at an affordable price with a braided cord for durability behind furniture. \\n\\nAt this budget tier, verify the joule rating specifically hasn't been compromised for the compact flat-plug form factor, since surge protection quality and form factor are separate specs.\n\nRelative to the Surge Protector Power Strip 15 Ft Cord, this pick leans toward a different priority, whether that's a lower price, more outlets, or a form factor suited to a different install situation.\n\nOn the other side, Indicator light hidden once placed behind furniture.",
     "specs": [
       "8 outlets, 4 USB ports (2 USB-C), flat plug",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "Not a flat-plug design specifically, but worth considering if you need 12 outlets and 2700 joules more than the flush-wall clearance flat plugs provide. \\n\\nWithout a flat plug, this may not sit as flush behind furniture, weigh outlet count against your specific clearance needs.\n\nCompared with the Surge Protector Power Strip above, this pick trades some of that pick's proven track record for a different balance of price and joule rating, worth weighing against your own equipment.\n\nOn the other side, Not a flat-plug design.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,281 Amazon ratings",
     "reviews": "3,281 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415tn9cXV7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH",
     "description": "Includes a flat plug alongside UL listing and 3,780 joules from an established brand, real confidence for a behind-furniture installation with valuable equipment. \\n\\nGiven this placement's especially poor visual-inspection accessibility, prioritize an established brand's reliability track record like this one.\n\nSet against the Power Strip, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "12 outlets, 3780 joules, flat plug",

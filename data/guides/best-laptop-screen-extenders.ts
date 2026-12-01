@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,800+ Amazon ratings",
     "reviews": "4,800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "6\" 1080P Computer Monitor Screen Extender w/Cover for one main reason. 6\" 1080P Computer Monitor Screen Extender w/Cover, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Attachment mechanism adds some bulk versus a bare screen.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 13,000+ Amazon ratings",
     "reviews": "13,000+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "6-inch design with an included protective cover for travel, at a meaningfully lower price than most competitors.\n\nOn the other side, Larger screen size adds more carry bulk than the 14-inch pick.",
     "specs": [
       "15.6-inch 1080P panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 3,200+ Amazon ratings",
     "reviews": "3,200+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41fk87-k9oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V465K93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V465K93",
     "description": "6\" 1080P Computer Monitor Screen Extender w/Cover.\n\n3-inch screen than the larger alternatives.",
     "specs": [
       "13.3-inch panel",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 2,100+ Amazon ratings",
     "reviews": "2,100+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK",
     "description": "A ultra-slim design with an integrated kickstand, appropriate for buyers wanting a standalone-usable portable monitor that can also function as a laptop screen extender depending on your setup.\n\nThe real tradeoff against that pick: Kickstand-based use is more standalone-monitor-oriented than attached-extender-oriented.\n\nOn the other side, Verify attachment compatibility with your specific laptop if you want it mounted directly.",
     "specs": [
       "15.6-inch ultra-slim IPS panel",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 500+ Amazon ratings",
     "reviews": "500+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41uiqJCeVdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092LRR8HT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092LRR8HT",
     "description": "An updated Duex Plus variant with both USB-C and HDMI ports, from the same category-focused Mobile Pixels brand as the earlier pick, appropriate for buyers wanting the newest revision in this product line.\n\nOn the other side, Compare directly against the original Duex Plus for your specific needs.",
     "specs": [
       "13.3-inch Full HD IPS panel",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418htbyGRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM",
     "description": "ATOMSTACK P1 5W Laser Engraver Dual is the pick that surprised us most in this lineup. 2w infrared laser, laser engraver machine is the world's first entry-level class 1 safety laser engraving machine.\n\n110x110mm area and max processing height 50mm. Supported materials include wood, bamboo, paper, leather, cardboard, cork, rock, felt, fabric, mdf, coated metal, some dark opaque acrylic, etc. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Safe and easy for beginners, fda/class 1 laser safety: atomstack p1",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5123zwl-ntL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHHFHSG1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHHFHSG1",
     "description": "Creality Falcon 5W Laser Engraver Machine doesn't just check boxes. The laser engraver machine offers a larger working area of 400x415mm for you to engrave and cut larger materials in one go. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.",
     "specs": [
       "Laser engraver machine offers a larger working area of 400x415mm",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413FX74lu+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3ZYYCXX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3ZYYCXX",
     "description": "Creality Falcon A1C 5W Mini Laser Engraver is the pick that surprised us most in this lineup. Easily upgrade your creality falcon a1c with an innovative quick-swap module design that lets you change compatible laser modules in as little as 15 seconds, no complicated installation required. Achieve engraving speeds of up to 15,000 mm/min with the creality falcon a1c laser cutter and engraver machine.\n\nThis desktop laser engraver is designed for convenient everyday use. Designed with safety as a priority, this creality laser engraver machine features a fully enclosed class 1 eye-safe design that helps block laser exposure without requiring protective goggles during normal use. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Easily upgrade your creality falcon a1c with an innovative quick-swap module",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KrhT-6H8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZK3L9TG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZK3L9TG",
     "description": "There's a real reason 5,000mW Engraving Machine made this list. Ortur laser master 3 le laser engraving machine has an engraving speeds up to 15,000 mm/min, which can boost efficiency and shorten project time. Ortur lm3 le laser cutter and engraver works with lasergrbl and lightburn, supporting windows xp, 11 and mac os (lightburn), ensuring smooth operation for beginners and pros.\n\nIt doesn't stop there either. Tmc2209 silent drivers with 256-step microstepping ensure smooth, low-noise, and precise operation. That combination alone makes it worth a second look.",
     "specs": [
       "Ortur laser master 3 le laser engraving machine has an engraving",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hoWAZfgKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDKXZCTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDKXZCTB",
     "description": "Carverall 6W Laser Engraver punches above its price tier. Join 500,000+ creators who trust carverall. This 2-in-1 laser engraver and cutter delivers reliable performance for everyday use.\n\n9-inch a4 workbed covering 98% of daily projects, wooden signs, custom coasters, leather keychains, and pet tags. Cutlabx is free on computers, tablets, and phones. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Join 500,000+ creators who trust carverall",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZDYrIoMQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5WQB4KX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5WQB4KX",
     "description": "What sold us on Creality Falcon A1C 5W AI Laser Engraver is simple. Create stunning engravings in just a few clicks with falcon a1c's intelligent AI workflow.\n\n1 mm positioning accuracy, helping reduce setup time and improve engraving precision. Complete more projects in less time with engraving speeds up to 15,000 mm/min. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Create stunning engravings in just a few clicks with falcon a1c's",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tPr8wi2oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLNFNCQ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLNFNCQ5",
     "description": "GARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp is the strongest all-around choice here. 2-inch extended LED desk lamp that lights your entire setup. No need to occupy your socket, this small lamp for desk with a long 50-inch USB power cord can be easily powered up from your computer, desktop, laptop, power bank, wall adapter, and more.\n\nIZELL Desk Lamp, LED Reading Light with Clamp, Silicone Flexible Arm Book Light is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Extra-wide illumination for full desk coverage",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kabBTJ2SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBMK7RCF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBMK7RCF",
     "description": "IZELL Desk Lamp, LED Reading Light with Clamp, Silicone Flexible Arm Book Light is a strong alternative worth comparing directly against the top pick. This LED book light consumes 80% less energy compared to incandescent lamps. This dimmable reading light with 23 LED beads offers 3 color modes: warm (3000k), warm and cool (4500k) and cool (6000k).\n\n1X reading lamp with clamp, 1x USB power adapter (5v/2a), 1x user manual, 1x 24-months-warranty, which is the main thing that distinguishes this pick from GARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Energy saving eye care lamp",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31G9wc-xmBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWSS3JTZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWSS3JTZ",
     "description": "Woputne Desk Lamp Clip on Light for Bed Book Reading (Black) is a strong alternative worth comparing directly against the top pick. The USB plug-in-use design makes power more diversified. Working voltage 5v, working current 2a.\n\nGARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp covers similar ground, though this one is not included power brick, and not rechargeable is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "3 Light modes and 10 dimmable brightness",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51taeRRFx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648",
     "description": "Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference is the premium option here, positioned above the rest on price. 2025New upgraded ring light, using a new design concept. The evershop small ring light features a USB-powered design, excluding batteries, and can be used with PC/laptop/mobile power/charging plug, making it plug and play.\n\nSet next to GARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "New adjustable multifunctional stand",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cxfAIVEjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RNQVZMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RNQVZMD",
     "description": "Foneso Desk Lamp Clip on Light is a low-cost pick that doesn't skip the essentials. 30 Brightness choices: the LED clip light has 3 colours temperature: warm light (3000k), warm white light (4500k) and cool white light (6500k). Foneso eye-caring kids reading light made of high quality 48 LED lamp beads offer non-ghosting/no flickering/non-dizzy/no shadow light, the ring lamp won't make eyes fatigued even staying in the light for a long time.\n\nSet next to GARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "30 Brightness choices: the LED clip light has 3 colours temperature: warm light (3000k)",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416YRB7IyqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXGBF5JF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXGBF5JF",
     "description": "Magnetic Selfie Light, Gooseneck LED Ring Light is a strong alternative worth comparing directly against the top pick. This portable magnetic 2-in-1 LED light works as both a phone selfie light and a reading light. With 8 adjustable color temperature levels from warm 2500k to cool 6000k and 5 brightness levels (20%-40%-60%-80%-100%), this dimmable LED light adapts easily to different scenes.\n\nGARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Portable magnetic 2-in-1 LED light works as both a phone selfie light and a reading light",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rg+wglYmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F994TWWT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F994TWWT",
     "description": "Clip on Lamp, 5 Colors+10 Brightness Memory LED Desk Lamp with Clamp Light is a strong alternative worth comparing directly against the top pick. 360° Flexible adjustment+wide anti-slip clip+anti-sagging: the bed light has a thickened 15-inch gooseneck arm that bends smoothly to direct light where you need it. Reliable quality + 2-year guarantee: this clip on light and desk lamp are quality tested before shipment for stable daily lighting.\n\nHeld up against GARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp, both cover the basics equally well, what actually separates them is this clip lamp is made for bed, desk, and office tasks without taking up much surface space.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "5 Colors+10 brightness+memory function",

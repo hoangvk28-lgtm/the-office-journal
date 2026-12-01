@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uDEOcRn4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFKNXW1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFKNXW1",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with 3 Tapes is our overall pick in this lineup. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nSet next to BihaoBaozhuang-Printed Paper labels-1-1/4 x 9-3/4\" 100Pcs Water Bottle Label, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "For home and small business",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4168a96XxVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRKTMBXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRKTMBXJ",
     "description": "BihaoBaozhuang-Printed Paper labels-1-1/4 x 9-3/4\" 100Pcs Water Bottle Label is a strong alternative worth comparing directly against the top pick. 100 Water bottle labels with smooth white waterproof stickers, 1-1/4\" x 9-3/4\" can print blank surround rectangular labels, suitable for inkjet/laser printers, 80 μ m.\n\nWaterproof labels are very durable, which is the main thing that distinguishes this pick from SUPVAN T50M Pro Bluetooth Label Maker Machine with 3 Tapes.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Total label length",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PNNXQvW0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3PVP6VM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3PVP6VM",
     "description": "MUNBYN Bluetooth Thermal Label Printer is the premium option here, positioned above the rest on price. With munbyn thermal label printer, access 3,500+ elements, 2,000+ templates, and 80+ fonts.\n\nAgainst SUPVAN T50M Pro Bluetooth Label Maker Machine with 3 Tapes, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Compatible with munbyn label series including shipping (4\"x6\")",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yDTW+0xSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPQCP9R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPQCP9R7",
     "description": "NIIMBOT B1 Label Maker Came with 3 Roll White Labels(Blue) is a strong alternative worth comparing directly against the top pick. B1 label maker +3 rolls label paper, 50x30mm white label/50x80mm white label /50x50 round white label, the 50x30mm white label paper is in the paper bin of the label machine. The b1 bluetooth label printer support ios, android.\n\nMore than 30 fonts and languages, 100 borders, and 1500 symbols were supported by the app, a detail worth checking closely before choosing between this and SUPVAN T50M Pro Bluetooth Label Maker Machine with 3 Tapes.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "You will get",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eKkxyJfaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00DSYH4MM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00DSYH4MM",
     "description": "Avery Durable Waterproof Wraparound Rectangle Labels with Sure Feed Technology is a strong alternative worth comparing directly against the top pick. Brand your bottles and products with durable, waterproof and oil-resistant labels ideal for water bottle labels, product labels, mason jar labels, glass bottle labels and more. Design and print professional looking rectangle labels with our full bleed, print-to-the-edge feature that prints right to the edge of the label without a margin or outline.\n\nSUPVAN T50M Pro Bluetooth Label Maker Machine with 3 Tapes is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Brand your bottles and products with durable",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WSRxbOkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nSUPVAN T50M Pro Bluetooth Label Maker Machine with 3 Tapes is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For home and small business",

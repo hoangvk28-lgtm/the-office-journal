@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51guAQmVBSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP58Z4CP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP58Z4CP",
     "description": "5 inches on the pad itself. Fifteen high-performance fans at 2800-3200 RPM each deliver substantial airflow for the heaviest gaming laptop chassis.\n\nExplicitly and precisely stated for 18-inch laptops. On price, it comes in below Razer Laptop Cooling Pad Adaptive Smart, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, RGB lighting adds cost some buyers won't need.",
     "specs": [
       "Explicitly stated up to 18 inch, 18.5in pad diagonal",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "This pad's stated range explicitly extends up to 18 inches via its adaptive magnetic frame system, a genuine fit for this extreme size class rather than a stretch beyond a general-purpose range. Automatic fan-speed control adjusts to system temperature via Razer Synapse.\n\nOn the other side, Adaptive frame swap adds a setup step versus a fixed-size pad.",
     "specs": [
       "14-18 inch adaptive frames, explicitly covers 18-inch",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "6 to 19-inch range does extend past 18 inches, and its documented 44 degree Celsius temperature drop in 90 seconds is among the strongest cooling claims across our entire research pool, relevant for the extreme heat output of an 18-inch gaming chassis.\n\nOn the other side, Large, heavy design matches the extreme laptop size it's built for.",
     "specs": [
       "15.6-19 inch range, extends past 18 inches",

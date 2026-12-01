@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418DOIBXV0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H86YKM2J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H86YKM2J",
     "description": "JQZXHQ 3PCS Library Lantern Mini Bookshelf Lamp is the strongest all-around choice here. This library lantern mini bookshelf lamp combines a sturdy bookend with a hanging lantern to create elegant decorative bookshelf lighting. Designed with gentle warm LED illumination, this mini bookshelf lamp delivers a cozy glow without harsh glare.\n\nAgainst Library Lantern Mini Bookshelf Lamp, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Vintage library lantern decor",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JWFdkgknL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9QBQ2SN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9QBQ2SN",
     "description": "Library Lantern Mini Bookshelf Lamp is a low-cost pick that doesn't skip the essentials. Transform your ordinary book collection into an enchanting display. The LED hanging lantern casts a gentle golden aura across your books and wooden shelves.\n\nWeighing this against JQZXHQ 3PCS Library Lantern Mini Bookshelf Lamp, an elegant addition to any bedroom, office, or study ends up being the detail that matters most for most buyers.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Vintage library lantern",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B33WkBoVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HF14GWLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HF14GWLD",
     "description": "YEEUTIUL 3 PCS Library Lantern Mini Bookshelf Lamp is a strong alternative worth comparing directly against the top pick. The bookshelf light's slim design allows it to easily slide between two books without adjustment. The well suited combination of bookend and mini lantern.\n\nJQZXHQ 3PCS Library Lantern Mini Bookshelf Lamp is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Small, exquisite, and eye-catching",

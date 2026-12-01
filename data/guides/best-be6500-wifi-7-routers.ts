@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,325 Amazon ratings",
     "reviews": "1,325 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kg9-1bsvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y",
     "description": "5G ports and a quad-core CPU at a low price for this device-count rating.\n\nLow price for a 90-device rating.",
     "specs": [
       "Dual-band only, no 6GHz radio",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 124 Amazon ratings",
     "reviews": "124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41+YB6u0MUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR8TJSSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR8TJSSY",
     "description": "Also confirmed dual-band despite the BE6500 designation, this Broadcom-chipset router includes VPN client and server functionality useful for privacy-conscious buyers at this price.\n\nThe standout detail is that broadcom quad-core CPU for solid routing performance.",
     "specs": [
       "Dual-band only, no 6GHz radio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 58 Amazon ratings",
     "reviews": "58 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41---i6ECYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTTPB4MQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTTPB4MQ",
     "description": "TP-Link's own listing explicitly states 'No 6 GHz' for this gaming-focused variant, an honest disclosure worth crediting, with a dedicated gaming port and game acceleration features for a gaming-priority buyer.\n\nDedicated gaming port with game acceleration.",
     "specs": [
       "Dual-band only, explicitly 'No 6 GHz' per listing",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 361 Amazon ratings",
     "reviews": "361 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31afKNh9uUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX9C5QVJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX9C5QVJ",
     "description": "INet's router-focused brand, well known among more technical buyers for open firmware flexibility and VPN configuration options beyond typical consumer router interfaces.\n\nINet's more technical audience may find firmware documentation clarifying this more directly than mainstream brands.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Dual-band, verify 6GHz radio presence per current listing",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 39 Amazon ratings",
     "reviews": "39 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31s79KgGhCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVB76FH2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVB76FH2",
     "description": "5GbE ports is a genuine step up from the typical dual-port configuration at this tier, appropriate for a buyer with multiple wired multi-gig devices to connect.\n\nASUS lists MLO support here, but this remains dual-band, meaning MLO's structural cross-band benefit is limited the same way as other BE6500 picks in this guide, verify firmware documentation for actual MLO behavior on this specific model.",
     "specs": [
       "Dual-band only",

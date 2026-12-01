@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4149j80u+9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H85TLJML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H85TLJML",
     "description": "Samsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor is the top pick in this comparison. Samsung’s 32\" viewfinity s7 (s71h) 4K uhd monitors provide exceptional clarity for professionals across all industries. More screen space enables the creation of intricate designs, complex diagrams, and dynamic video content.\n\n8\" FHD IPS Display - 100Hz Refresh Rate is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 32\" viewfinity s7 (s71h) 4K uhd monitors provide exceptional clarity for professionals across all industries",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R1j-CWPYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPRKBD8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPRKBD8J",
     "description": "8\" FHD IPS Display - 100Hz Refresh Rate is the best-value option in this roundup, priced lowest without a real capability gap. The lenovo l24-4e monitor elevates everyday productivity by making work brighter and easier. Match your screen to your workflow with the 100hz refresh rate and zippy 4ms response time.\n\nAdjust the display to reflect your unique posture with the easy-to-assemble tilt-stand, which is the main thing that distinguishes this pick from Samsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Lenovo l24-4e monitor elevates everyday productivity by making work brighter and easier",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414TV4qP7PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLT7CJV1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLT7CJV1",
     "description": "Lenovo L32P-30 32\" Class 4K UHD LED Monitor is a strong alternative worth comparing directly against the top pick. 5 Inch viewable screen size ensures sharp, vibrant visuals for a consistently engaging and responsive viewing experience. Wled backlight technology offers visual brilliance through consistent brightness and contrast control across varying content types.\n\nAgainst Samsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "31.5 Inch viewable screen size ensures sharp",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Morac88L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN",
     "description": "Dell 32 Monitor S3225QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nImmerse yourself in 4K visuals with a va panel, which is the main thing that distinguishes this pick from Samsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TzOBCRcQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09S6KWHFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09S6KWHFQ",
     "description": "Lenovo ThinkVision P27U-20 is the premium option here, positioned above the rest on price. 4 Ms (extreme mode) / 6 ms (typical mode).\n\nSet next to Samsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4 Ms (extreme mode) / 6 ms (typical mode)",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DBZ3VX5sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9R7Q449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9R7Q449",
     "description": "LG 27US500-W Ultrafine Monitor 27-Inch 4K UHD (3840x2160) HDR10 IPS Borderless is a strong alternative worth comparing directly against the top pick. This ultrafine display with a 1000:1 contrast ratio displays deeper blacks and vivid colors in uhd clarity. Explore hdr10 content the way it was meant to be seen with up to 90% dci-p3 color gamut expression, an elevated color spectrum that brings brilliant color to life.\n\nSamsung 32\" ViewFinity S7 (S71H) 4K UHD IPS HDR10 High Resolution Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ultrafine display with a 1000:1 contrast ratio displays deeper blacks and vivid colors in uhd clarity",

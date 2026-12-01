@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xr6pmNokL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3NGC7HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3NGC7HB",
     "description": "This lap desk's cup holder measures a usable 3 inches in diameter and 1 inch deep, fitting most standard cups and glasses directly on the surface, a real convenience upgrade over designs without dedicated drink storage. 7 inch surface fits laptops up to 14 inches, and the integrated device ledge keeps your computer and papers from sliding.\n\nIts ergonomically curved front edge makes the desk comfortable to use, and the soft, microbead-filled cushion moves with you when you change positions, keeping the surface stable regardless of where you sit. A sturdy built-in carry handle makes it portable.\n\nBest for buyers who want a functional cup holder alongside a device ledge and comfortable microbead cushion.",
     "specs": [
       "17.8x13.7 in surface, fits up to 14 in laptops",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512zazJvJtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W7SZJ25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W7SZJ25",
     "description": "This lap desk's ergonomic wrist pad specifically provides extra comfort while typing, reducing hand fatigue and discomfort during extended sessions, a genuine ergonomic feature most competitors don't include. 6 inches, though full mouse space is only available with laptops 14 inches or smaller.\n\nIts anti-slip wrist pad, storage pocket, and tablet holder round out a convenient design, and the storage pocket doubles as a carrying handle for easy transport. The brown wood grain platform with gray fabric-covered foam gives it a modern, appealing look.\n\nBest for buyers who specifically want ergonomic wrist support to reduce hand fatigue during extended typing sessions.",
     "specs": [
       "16.54x12.6x3.54 in, fits up to 15.6 in laptops",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xvxHBICAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C11BXJ39?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C11BXJ39",
     "description": "5 inch device slot fits most cellphones and small tablets, keeping devices within arm's reach while you work, a useful feature for anyone who wants to glance at notifications without picking up their phone. Its ultra-thick, plush foam cushion contours to the shape of your body for added stability, constructed from lightweight, breathable fabric.\n\n8 inches it fits laptops up to 15 inches. The convenient carry top handle makes it easy to take anywhere.\n\nBest for buyers who specifically want a dedicated phone or tablet slot alongside a thick, contouring foam cushion.",
     "specs": [
       "16.5x11.8 in, fits up to 15 in laptops",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oB8LsKeSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08D6NBRCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08D6NBRCG",
     "description": "This lap desk remains a strong value pick in this comparison, crafted with premium engineered wood and plastic particle padding built to serve working, eating, and reading needs consistently over time. 7 inch desktop handles laptops, breakfast trays, novels, notes, or sketching equally well, a versatile surface for multiple daily uses.\n\nIt comes fully assembled right out of the box, requiring no assembly at all, so you can start using it immediately after unpacking, a genuine convenience over competitors requiring setup.\n\nBest for buyers who want a versatile, ready-to-use surface at the lowest price in this comparison.",
     "specs": [
       "12.6x15.7 in desktop, engineered wood construction",

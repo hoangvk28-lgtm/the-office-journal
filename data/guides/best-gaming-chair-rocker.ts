@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "11,239 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31jbM5vVc0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH239CN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH239CN5",
     "description": "The Best Choice Products floor rocker is the practical everyday pick: it swivels 360 degrees, folds flat for storage and has a machine-washable cover, which is useful in a family room.\n\nIt is rated for 300 lb and has the largest base of buyer feedback here, which is broadly positive.\n\nIt has no speakers or electronics, and it sits at floor level.",
     "specs": [
       "Type: floor rocker, 360° swivel",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "844 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41WdK6FQUKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0899BXLXD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0899BXLXD",
     "description": "The X Rocker Galaxy puts sound in the seat: 2.0 speakers in the headrest, connected over Bluetooth, which X Rocker lists as low-latency and compatible with PS5, Xbox and Switch.\n\nIt has a vegan leather shell, folds flat and is rated for 300 lb, and X Rocker describes it as suitable for teens and adults. Buyer feedback is very positive.\n\nIt is Bluetooth only, with no wired input, so check how your console handles Bluetooth audio.",
     "specs": [
       "Audio: 2.0 headrest speakers, Bluetooth",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "2,257 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31b9qXUr9rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089B17Z21?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089B17Z21",
     "description": "The X Rocker Eclipse has the same 2.0 headrest speakers as the Galaxy, adds a wired 3.5mm input alongside Bluetooth, and swaps vegan leather for breathable mesh.\n\nIt folds flat, is rated for 300 lb and has more buyer feedback than the Galaxy.\n\nIt costs a little more than the Galaxy at the time of writing.",
     "specs": [
       "Audio: 2.0 headrest speakers",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars",
     "reviews": "8,705 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416YqWwMTFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYF75L59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYF75L59",
     "description": "The GTPLAYER is the lightest and least expensive rocker here: 8.6 lb, and under $50 at the time of writing. Its adjustable angle limiter sets how far the seat rocks back.\n\nIt is a one-piece design that's easy to carry between rooms.\n\nIt doesn't fold, and its 200 lb rating is the lowest here, tied with the Crew Furniture rocker.",
     "specs": [
       "Type: one-piece floor rocker",
@@ -162,7 +162,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "8,730 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31svghcZskL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001T4XU2G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001T4XU2G",
     "description": "The Crew Furniture Classic is sized for kids and teens: a one-piece rocking frame with no folding hinges or base mechanism, and no assembly.\n\nIt uses PU leather and polyester mesh, and it has an extensive, positive base of buyer feedback. It is rated for 200 lb.\n\nIt doesn't swivel, and its sizing and rating make it less suited to adults.",
     "specs": [
       "Type: one-piece floor rocker",
@@ -194,7 +194,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "3,914 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51fgMLstK5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WCTSX7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WCTSX7G",
     "description": "The VITESSE isn't a rocker in the usual sense: it reclines from 90 to 180 degrees like a sofa and holds the angle you choose, on a steel and hardwood frame.\n\nIts waterproof PU leather wipes clean, a side bag holds a controller or remote, non-marking feet keep it in place, and VITESSE quotes about 10 minutes of assembly.\n\nIt neither rocks nor swivels, and the listing doesn't give a weight rating.",
     "specs": [
       "Recline: 90–180°",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars",
     "reviews": "931 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31VosJN1ELL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLG8H23J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLG8H23J",
     "description": "The RESPAWN 800 raises the seat off the floor: its pedestal base swivels 360 degrees and rocks back to 117 degrees, closer to normal chair height than a floor rocker.\n\nIt has flip-up armrests for getting in and out, breathable fabric with lumbar support, a heavy-duty metal frame, a 275 lb rating and a five-year warranty.\n\nIt costs about twice as much as the floor rockers at the time of writing, and buyer feedback is less positive than for most here.",
     "specs": [
       "Type: pedestal rocker, no wheels",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "4,007 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XTooEFbuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9H3PDSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9H3PDSY",
     "description": "The RESPAWN 900 is a console recliner rather than a rocker: a 360-degree swivel base, independent recline to 135 degrees and a separate pull-out footrest.\n\nIt has a cup holder and side pouch, a 275 lb rating and a five-year warranty, and buyer feedback is positive.\n\nIt was the most expensive seat here at the time of writing, and the listing doesn't describe a rocking motion.",
     "specs": [
       "Type: console recliner, swivel base",

@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,800+ Amazon ratings",
     "reviews": "4,800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "On price, it's actually priced above KEFEYA Laptop Screen Extender 14\", which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Mid-range price relative to budget alternatives.",
     "specs": [
       "14-inch FHD 1080P IPS panel",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 800+ Amazon ratings",
     "reviews": "800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51k2TKAKpxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVWQ6KZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVWQ6KZS",
     "description": "A comparable 14-inch listing with explicit Mac compatibility marketing, sharing the same core 1080P IPS panel quality and dual connectivity as the top pick at a slightly lower price.\n\nOn the other side, Same compact size as the top pick, not a workspace upgrade.",
     "specs": [
       "14-inch FHD 1080P IPS panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 400+ Amazon ratings",
     "reviews": "400+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Feag3IGpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHKY6JCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHKY6JCC",
     "description": "A patented swivel mechanism at this 14-inch size, appropriate for buyers wanting premium hinge engineering specifically proportioned to pair with a 13-14 inch laptop screen.\n\nOn the other side, Smaller workspace than larger extender options.",
     "specs": [
       "14-inch swivel attachment",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 3,823 Amazon ratings",
     "reviews": "3,823 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41+FTNYoR4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP7XRW9S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP7XRW9S",
     "description": "6 inches but included here as a nearby-size budget alternative for buyers whose priority is affordability over exact 14-inch proportional matching.\n\nOn the other side, Less proportional pairing with a compact 13-14 inch laptop.",
     "specs": [
       "15.6-inch panel (nearby size to 14-inch)",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 252 Amazon ratings",
     "reviews": "252 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kjYf1A4OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2L4PLTD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2L4PLTD",
     "description": "A genuine 14-inch panel with an integrated speaker, a real functional bonus for buyers wanting audio output from the extended screen without relying solely on the laptop's own speakers.\n\nOn the other side, Verify speaker quality expectations against dedicated audio solutions.",
     "specs": [
       "14-inch 1080P FHD panel",

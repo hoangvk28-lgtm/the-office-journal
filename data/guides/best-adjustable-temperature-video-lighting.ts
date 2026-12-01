@@ -173,7 +173,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,975 Amazon ratings",
     "reviews": "2,975 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41WMggt9RXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087CZ85GV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087CZ85GV",
     "description": "It leads this comparison mainly on review volume and clip-fit reliability across different monitor types, worth weighing directly against the Zoom Lighting for Computer.\n\n9-inch panel for even coverage.",
     "specs": [
       "2500K-6500K adjustable color temperature",
@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 719 Amazon ratings",
     "reviews": "719 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Phq+HhoVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2XMLRL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2XMLRL3",
     "description": "Set against the RALENO 9\" LED Video Light, the tradeoff here comes down to CRI rating and adjustability versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "CRI 97.8, 30 light modes",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 3,872 Amazon ratings",
     "reviews": "3,872 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41r5nA1roKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095741MZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095741MZS",
     "description": "\\n\\nSpecific Kelvin range not as prominently disclosed as the RALENO pick, but the strong review volume suggests consistent day-to-day satisfaction.\n\nRelative to the Zoom Lighting for Computer, this pick leans toward a different priority, whether that's a lower price, a wider color temperature range, or a different power source.",
     "specs": [
       "Desk ring light with stand",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 105 Amazon ratings",
     "reviews": "105 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41g7ORMo68L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4KR9R2D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4KR9R2D",
     "description": "Compared with the Desk Ring Light with Stand for Computer above, this pick trades some of that pick's proven track record for a different balance of price and features, worth weighing against your own video call setup.\n\nPhone holder for dual webcam/phone recording use.",
     "specs": [
       "10-inch full-screen LED ring light",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 6,958 Amazon ratings",
     "reviews": "6,958 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41A4zdsn9bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV",
     "description": "Set against the ALTSON 10in Zoom Lighting for Computer, the tradeoff here comes down to CRI rating and adjustability versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Ring light, clip-on",

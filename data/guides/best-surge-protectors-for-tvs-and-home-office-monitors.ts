@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 2,666 Amazon ratings",
     "reviews": "2,666 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eRaMa6u1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F",
     "description": "4800 joules, real headroom for a multi-monitor home office setup or a TV plus adjacent peripherals sharing the same budget. \\n\\NA multi-monitor setup dilutes the per-panel protection depth below what the headline joule rating implies for a single-TV living room, size accordingly if you have several displays.\n\nOn the other side, Per-panel dilution still applies with multiple displays.",
     "specs": [
       "12 outlets, 4800 joules",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 535 Amazon ratings",
     "reviews": "535 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3148JhvbR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP",
     "description": "4000 joules with 12 outlets, real capacity for a TV entertainment center or multi-monitor setup at a lower price. \\n\\nModern panel driver electronics, especially OLED and high-refresh displays, are more sensitive to voltage transients than older, simpler displays, this joule headroom helps.\n\nSet against the Surge Protector Power Strip 4800J, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "12 outlets, 4000 joules",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,281 Amazon ratings",
     "reviews": "3,281 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415tn9cXV7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH",
     "description": "UL listed with 3,780 joules from an established brand, real confidence for protecting a valuable TV or monitor setup. \\n\\nVerify any connected-equipment warranty's documentation requirements upfront, proof of purchase for both the TV and the surge protector, before assuming a straightforward claims process.\n\nRelative to the Amazon Basics 12, this pick leans toward a different priority, whether that's a lower price, more outlets, or a form factor suited to a different install situation.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "12 outlets, 3780 joules",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "\\n\\nAppropriate for a single-TV living room or a smaller two-monitor home office setup rather than a full multi-monitor workstation.\n\nCompared with the Belkin 12 above, this pick trades some of that pick's proven track record for a different balance of price and joule rating, worth weighing against your own equipment.\n\nOn the other side, Lower joule rating than the top three picks.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 67,972 Amazon ratings",
     "reviews": "67,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41w1NL7yU4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR",
     "description": "\\n\\nAppropriate for one display and basic peripherals rather than a multi-monitor home office setup that would dilute this budget across several panels.\n\nSet against the Power Strip, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Lower joule rating, best for a single display.",
     "specs": [
       "1080 joules surge protection",

@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,827 Amazon ratings",
     "reviews": "4,827 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "6\" Laptop Screen Extender New Upgraded Ultra-Thin & Light for one main reason. 6\" Laptop Screen Extender New Upgraded Ultra-Thin & Light, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify actual folded thickness against your bag.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 900+ Amazon ratings",
     "reviews": "900+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41IP6az7TyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5",
     "description": "Explicitly marketed as ultra-thin and light, built with travel weight and bulk in mind rather than as an afterthought.\n\nOn the other side, Triple-panel setup takes more bag space than a single extender.",
     "specs": [
       "15.6-inch, ultra-thin and light build",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,288 Amazon ratings",
     "reviews": "1,288 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414VyKmpPFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWQZ1HT4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWQZ1HT4",
     "description": "Explicitly branded as a travel monitor, its two-mode stand support gives real setup flexibility whether you're working from a hotel desk or a cramped seat.\n\n6\" Laptop Screen Extender New Upgraded Ultra-Thin & Light.\n\nOn the other side, Single-screen only, no triple-panel option.",
     "specs": [
       "Two-mode stand support",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 700+ Amazon ratings",
     "reviews": "700+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51v0lF1WQ5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5",
     "description": "A compact design suited to minimizing bag footprint, appropriate for buyers who travel frequently and prioritize a small packed size over maximum screen real estate.\n\nOn the other side, Build robustness under repeated travel handling less proven.",
     "specs": [
       "Compact folded footprint",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,130 Amazon ratings",
     "reviews": "5,130 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Y8l6bTK5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKXKG135?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKXKG135",
     "description": "On the other side, Driver requirement adds setup friction while traveling.",
     "specs": [
       "15.6-inch, quad-panel configuration",

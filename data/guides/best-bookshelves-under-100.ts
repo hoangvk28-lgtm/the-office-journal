@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Cp0ympEFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099DT92QY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099DT92QY",
     "description": "8 inches tall with 6 tiers, this bookcase offers the most vertical storage in this comparison for the lowest price, with strengthened screws and a tip-over resistance device providing genuine stability at this height.\n\nIts clean-lined industrial design fits a wide range of decor styles, and the durable MDF particleboard construction keeps costs down while still supporting a reasonable 22 lb per-shelf capacity across all six tiers.\n\nBest for buyers who want the tallest, most vertically spacious bookcase in this comparison at the lowest price.",
     "specs": [
       "23.8\"W x 9.3\"D x 70.8\"H, 6 tiers",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sP88CLQzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNHZCBWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNHZCBWK",
     "description": "This pick's 2nd, 4th, and 5th tiers each offer 3 distinct height options, the most granular shelf adjustability in this comparison, letting you customize the spacing for oddly-sized items like tall art books or short decorative boxes.\n\nIts H-shaped structure and slot-in back panels add genuine stability beyond a basic frame, and the open compartment design specifically embodies an easy-to-blend-in minimalism that works across different living room, dining room, or home office decor styles.\n\nBest for buyers who want the most granular shelf height adjustability for organizing items of varying sizes.",
     "specs": [
       "23.6\"W x 9.4\"D x 52.8\"H, 5 tiers",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OuUlfdpbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLB54QRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLB54QRV",
     "description": "This is the only pick in this comparison combining open shelving with genuine enclosed cabinet doors, specifically featuring 4 levels of open shelves above and 2 levels of doored cabinet below, letting you display books openly while protecting documents or clutter from dust.\n\nIts stability device behind the bookcase can be fixed during installation to prevent accidental collapse, and the modern farmhouse styling with a distinctive color combination gives it a more decorative presence than the plain industrial picks in this comparison.\n\nBest for buyers who want both open display shelving and enclosed, dust-protected cabinet storage in one unit.",
     "specs": [
       "70.9\" tall, 4 open shelves + 2-door cabinet below",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xIv4EKKXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GC5F2PBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GC5F2PBG",
     "description": "This is the only fully enclosed pick in this comparison, with 4 doors covering both an upper and lower cupboard, each featuring a shelf with 3 adjustable heights, useful if you want zero open display and prefer everything hidden behind clean cabinet fronts.\n\nIts classic Shaker-style clean lines and recessed panels give it a timeless look distinct from the industrial aesthetic of the other picks here, suiting both modern and traditional decor, and it works equally well in a kitchen, bathroom, utility room, or home office.\n\nBest for buyers who want zero open display and prefer a fully enclosed cabinet look with adjustable interior shelving.",
     "specs": [
       "42.7\" H, 4 doors, 2 cupboards with adjustable shelves",

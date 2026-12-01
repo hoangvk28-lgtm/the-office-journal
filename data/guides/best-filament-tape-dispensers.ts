@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pIPgKVIHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002KRZGDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002KRZGDW",
     "description": "3M Tartan Hand-Held Filament Tape Dispenser HB901 is the top pick in this comparison. Dispenses and buffs tape in one fluid motion for effective taping and carton sealing (tape not included). 1/2 To 1 inch (24mm) tape width capacity for carton closure, box sealing, and other taping with filament tapes.\n\nWOD Excell ET-366 Heavy Duty Metal Frame Filament Strapping Tape Dispenser lands in a similar spot overall, but the deciding factor between the two is durable plastic, hand-held dispenser is comfortable to operate and easy to control.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Dispenses and buffs tape in one fluid motion",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412vPrBhDsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CZX5MRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CZX5MRJ",
     "description": "WOD Excell ET-366 Heavy Duty Metal Frame Filament Strapping Tape Dispenser is a strong alternative worth comparing directly against the top pick. Filament tape dispenser is designed for heavy-duty use as well as for the occasional user that is moving and needs to package some boxes. 5\" on a 3\" in.\n\nSet next to 3M Tartan Hand-Held Filament Tape Dispenser HB901, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Filament tape dispenser is designed for heavy-duty use",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mq5oBmxJS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094743PHJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094743PHJ",
     "description": "Excell ET-117 Heavy Duty Steel Desk Tape Dispenser 1\" Wide 3\" Core is the priciest pick in this lineup. Safety blade cover protects you from any injuries while the device is not in use. Durable metal and weighted base with non-slip rubber pad.\n\nWe're so confident about the quality of our products, which is the main thing that distinguishes this pick from 3M Tartan Hand-Held Filament Tape Dispenser HB901.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Safety blade cover protects you from any injuries while the device is not in use",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21HxHGFaEcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000QDRRNY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000QDRRNY",
     "description": "Excell Filament Strapping Tape Dispenser is a low-cost pick that doesn't skip the essentials. Excell et-606 filament strapping tape dispenser has a metal frame and is for tape on a 3-inch diameter core. Different dispenser sizes are available for 1-inch, 2-inch and 3-inch wide tapes.\n\n3M Tartan Hand-Held Filament Tape Dispenser HB901 covers similar ground, though the maximum roll diameter the dispensers can hold is 5-1/2 inches is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Excell et-606 filament strapping tape dispenser has a metal",

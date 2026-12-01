@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kZNkKjAPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F23BB8TW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F23BB8TW",
     "description": "ASUS ROG XG32UCG 32 Inch 4K 60Hz USB-C G-SYNC UHD Gaming Monitor is our overall pick in this lineup. 32-Inch 4K (3840 x 2160) gaming monitor with versatile dual mode (4K @ 160 Hz or fhd @ 320 Hz). 3ms response time (minimum) for sharp gaming visuals with high frame rates.\n\nLG 32GS60QC-B Ultragear 32-inch Curved Gaming Monitor QHD (2560x1440) 180Hz 1ms lands in a similar spot overall, but the deciding factor between the two is displaywidget center enables easy monitor settings adjustments with a mouse.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32-Inch 4K (3840 x 2160) gaming monitor with versatile",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51joCWrjgYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2FSYS5J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2FSYS5J",
     "description": "LG 32GS60QC-B Ultragear 32-inch Curved Gaming Monitor QHD (2560x1440) 180Hz 1ms is a strong alternative worth comparing directly against the top pick. Ascend your game with the speed of ultragear - experience next-level qhd gaming performance. 180Hz refresh rate & 1ms gtg - gear up for smooth gameplay at up to 180hz refresh rate and 1ms gtg.\n\nHeld up against ASUS ROG XG32UCG 32 Inch 4K 60Hz USB-C G-SYNC UHD Gaming Monitor, both cover the basics equally well, what actually separates them is amd freesync equips gamers with a fluid, virtually tear-free gaming experience.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ascend your game with the speed of ultragear - experience next-level qhd gaming performance",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jsh07Uo1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJ2QJX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJ2QJX3",
     "description": "32\" 4K UHD IPS Monitor is a strong alternative worth comparing directly against the top pick. Designed for native 4K@60hz gameplay on ps5 and xbox series x.\n\n4 is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32-Inch 4K canvas for productivity",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JdlXAUIqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS3FHR7L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS3FHR7L",
     "description": "Acer Nitro 27in 4K 3840x2160 IPS 72Hz DFR 144Hz Gaming Monitor VG270K L1 is a strong alternative worth comparing directly against the top pick. The vg270k 27\" ips monitor with 3840 x 2160 uhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Quality visuals",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WUdBOJfhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKGHMCQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKGHMCQS",
     "description": "Gawfolk 32 Inch 4K Curved Monitor 60Hz is a strong alternative worth comparing directly against the top pick. Ultra-clear 4K uhd visuals: experience sharp and detailed images with 3840*2160 resolution. Smooth 60hz with freesync: enjoy tear-free gameplay with onboard freesync technology for casual gaming.\n\n4 ports ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultra-clear 4K uhd visuals: experience sharp and detailed images with 3840*2160 resolution",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nASUS ROG XG32UCG 32 Inch 4K 60Hz USB-C G-SYNC UHD Gaming Monitor lands in a similar spot overall, but the deciding factor between the two is immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",

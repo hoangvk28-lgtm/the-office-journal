@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is the strongest all-around choice here. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nMUNBYN Bluetooth Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419715Lq0uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB",
     "description": "MUNBYN Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Designed as a thermal printer, it lasts up to 970,000 labels, six times more than ordinary devices. 8% of label misalignment and delivers precision for flawless packaging and shipping labels.\n\nJADENS Bluetooth Thermal Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Versatile label sizes for more uses",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CfsOuNsXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01M9AR01Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01M9AR01Q",
     "description": "Rollo 4x6 Direct Thermal Shipping Labels is a strong alternative worth comparing directly against the top pick. Our 4\" x 6\" thermal printing labels are made in the usa with fsc certification and are bpa free for one the most environmentally safe thermal label paper on the market. Cheap labels are dark and are prone to scratches and smudges, but not ours!\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Authentic rollo labels",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HTgOMLXtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082183BM6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082183BM6",
     "description": "9527 Product Fanfold 4 x 6 Direct Thermal Labels White Perforated Shipping is a strong alternative worth comparing directly against the top pick. 500 Labels per stack, 1 stack. 4 Inch x 6 inch (100mm x 152mm), with perforated line.\n\nThe gap between this and JADENS Bluetooth Thermal Shipping Label Printer isn't in the essentials, it shows up in strong adhesive to corrugated boxes and envelope.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "500 Labels per stack, 1 stack",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-R5kdJ2vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071NGQC57?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071NGQC57",
     "description": "Rollo Thermal Label Holder for Label Rolls and Fan-Fold Stacks is a strong alternative worth comparing directly against the top pick. The rollo thermal label holder is designed to work seamlessly with both of fan fold (stacks) and rolls of labels. Min inner core size is 1\", max outer diameter is 6\", and max label width is 5\".\n\nHeld up against JADENS Bluetooth Thermal Shipping Label Printer, both cover the basics equally well, what actually separates them is with our label holder, you can streamline your labeling process and maximize efficiency.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Versatile compatibility",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21SNH-+i63L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NDMLGDB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NDMLGDB",
     "description": "Rollo Direct Thermal 2x1 Barcode Labels is a low-cost pick that doesn't skip the essentials. X 1: our 2\" x 1\" (51mm x 25mm) thermal barcode sticker labels are made in the usa. 2X1 thermal label roll: our 1000 pack roll of 2x1 sticker labels are ideal for ecommerce sellers and businesses and tagging inventory with upc codes, fnsku for fba labels, or for mail and postage address labels.\n\nJADENS Bluetooth Thermal Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "X 1: our 2\" x 1\" (51mm x 25mm)",

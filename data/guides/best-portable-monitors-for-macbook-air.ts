@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 11,984 Amazon ratings",
     "reviews": "11,984 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/5130Dsp2DML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "At only 60Hz and 1080p, this monitor's modest specs are actually a good match for a MacBook Air, which runs its own screen at 60Hz too, so there's no ProMotion mismatch to worry about like there is on a Pro. Its dual USB-C ports draw a light enough load that it's less likely to tip a base Air's 30W charger into a net power deficit than the higher-refresh, higher-brightness picks in this guide.\n\n5K QHD 110% SRGB 144Hz USB-C for one main reason. 60Hz panel matches Air's own screen refresh, no mismatch. 5K QHD 110% SRGB 144Hz USB-C, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No VESA mount.",
     "specs": [
       "15.6-inch FHD, 60Hz, HDR mode",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3",
     "description": "5K panel is a real step up in sharpness over the budget 1080p picks, and its 16:10 ratio matches MacBook Air's own aspect ratio for clean full-screen mirroring. Running it draws noticeably more power than the MNN pick above, worth checking against your Air's charger wattage, especially on a base 30W-adapter model trying to charge and drive the display at once.\n\n6\" FHD 60Hz Portable Monitor USB-C HDMI IPS HDR Gaming Laptop.\n\nOn the other side, Priciest pick here.",
     "specs": [
       "16-inch 2.5K QHD, 16:10 ratio",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31y1n0H2EtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW",
     "description": "This sits between the MNN budget pick and the premium cocopar 16-inch above, a 60Hz 1080p panel (an easy match for Air's own 60Hz screen) but with real VESA mounting holes the MNN pick lacks. If you want a permanent desk setup rather than a travel-only monitor, this is the more versatile budget option.\n\n5K QHD 110% SRGB 144Hz USB-C.\n\nOn the other side, Priced above the MNN budget pick.",
     "specs": [
       "15.6-inch 1080P, 60Hz, 85% SRGB",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,044 Amazon ratings",
     "reviews": "2,044 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51+nqT75sRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH",
     "description": "5 inches looks softer than the same resolution on a smaller panel. Its 100Hz refresh rate exceeds what an Air's own 60Hz screen runs at, a spec that won't hurt but also won't be perceptible in any meaningful way when your Air is the source.\n\n6 Inch 1080P FHD 60Hz 85% SRGB. 5 inches looks softer than smaller high-density panels.",
     "specs": [
       "18.5-inch FHD, 100Hz, 125% SRGB",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,044 Amazon ratings",
     "reviews": "2,044 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Vtb2coigL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMC4BYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMC4BYJ",
     "description": "This is the most color-capable panel in this guide, with a claimed 145% SRGB gamut well beyond the budget picks, useful if you occasionally do photo work on an Air. Running a 4K panel does draw more sustained power than the 1080p picks, worth checking against a base Air's smaller charger if you plan to charge and drive the display at the same time.\n\nOn the other side, 4K over HDMI caps at 30Hz, use USB-C for smooth 60Hz.",
     "specs": [
       "15.6-inch 4K UHD, 145% SRGB claimed",
@@ -343,7 +343,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 1,156 Amazon ratings",
     "reviews": "1,156 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41r1U1sCYNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT44HPT3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT44HPT3",
     "description": "5K aluminum-body panel undercuts the cocopar 16-inch pick above on price while offering similar sharpness and a 106% SRGB gamut, a reasonable middle ground for Air owners who want a sharper screen without the premium price. It ships with a full accessory kit, two USB-C cables, an HDMI cable, and a 30W PD adapter, which happens to match a base Air's own charger wattage.\n\n6 Inch 4K UHD 145% SRGB. 5K panel at a lower price than the top pick.\n\nOn the other side, 144Hz has no benefit from a 60Hz-native Air.",
     "specs": [
       "16-inch 2K QHD, 144Hz USB-C/120Hz HDMI",
@@ -372,7 +372,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,090 Amazon ratings",
     "reviews": "13,090 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "The most reviewed monitor in this guide, connecting over USB-C works natively with any MacBook Air's Thunderbolt/USB-C port, no adapter needed, though its HDMI port is mini-HDMI only. No VESA holes here, a fold-out cover-stand only.\n\nThe real tradeoff against that pick: Mini-HDMI only, no full-size HDMI.\n\nOn the other side, Basic 1080p color accuracy.",
     "specs": [
       "15.6-inch 1080P IPS",

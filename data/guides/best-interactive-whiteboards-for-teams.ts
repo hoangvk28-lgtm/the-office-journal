@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GFRZhBw4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BC37HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BC37HB",
     "description": "The Pro version steps up JAV's line with a 48MP AI camera, 100W soundbar, and an 8-array microphone with 180-degree pickup plus AI noise suppression, voice enhancement, and echo cancellation, a serious video conferencing hardware set.\n\nAI-powered teaching aids include OCR text recognition, palm-erase technology, multi-finger zoom, and preloaded sports/creative templates for coaching scenarios. Face recognition and speaker tracking let the camera automatically frame whoever is speaking during a meeting.",
     "specs": [
       "55in 4K, 48MP AI camera, 100W soundbar",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O9OscQVSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN",
     "description": "JAV's board carries genuine Google EDLA certification with screen lock and USB password protection for data confidentiality, plus secure wireless file sharing via QR code that doesn't compromise security during collaboration.\n\nAndroid 14 with 8GB RAM and 128GB storage handles heavy workloads, and 4mm anti-glare tempered glass on the 4K touchscreen keeps images bright and sharp with minimal reflections even in brightly lit rooms, with a built-in camera for remote conferencing.",
     "specs": [
       "55in 4K, EDLA-certified Android 14",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H6jjOB3ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT6BMF75",
     "description": "The NewBoard 65E is Google EDLA-certified, meaning full Google Play Store, Workspace, and Education Suite access with enterprise-grade privacy protection and regular OTA updates, not just an Android skin with app-sideloading.\n\nAndroid 14 with 8GB RAM and 64GB storage keeps multitasking smooth, and 50-point multi-touch lets up to 10 users write simultaneously, a high concurrent-user ceiling for classroom or brainstorming use. Wireless casting supports up to 16 devices at once.",
     "specs": [
       "65in 4K, EDLA-certified Android 14",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L8G06liXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4",
     "description": "7 billion colors and a 1200:1 contrast ratio, running Android 14 on an A16 processor with 8GB RAM and a generous 256GB of storage, more than most rivals in this comparison.\n\n8mm and 8mm pen tip recognition, and an OPS expansion slot lets buyers add a Windows module later without replacing the whole unit. A built-in 48MP AI camera and microphone round out the collaboration hardware.",
     "specs": [
       "55in 4K, 256GB storage, 60-point touch",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511ZCYZ7R9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTP2PRZ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTP2PRZ8",
     "description": "JYXOIHUB pairs an Android 11 system (3GB RAM, 32GB ROM) with a genuine Windows OPS computer (6th-gen i5-6300U, 4GB RAM, 128GB SSD, Windows 10), letting buyers switch between simple Android use and full Windows software compatibility.\n\nContent exports directly to Google Drive, OneDrive, Dropbox, or Box, and 20-point multi-touch supports multi-person editing in real time. The listing notes Windows doesn't come pre-activated, worth budgeting for a license separately.",
     "specs": [
       "86in 4K, dual Android + Windows OPS",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dHGy29MlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRLYC1Z7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRLYC1Z7",
     "description": "This 75-inch board runs both Android and Windows in a genuine dual-system design, letting buyers switch between platforms to suit education, business, or entertainment needs without separate hardware, backed by 8GB RAM and 128GB storage.\n\nMulti-screen split display supports up to 4 devices simultaneously for comparing lesson materials or team brainstorming, and smart touch recognition supports over 20 languages with scan-to-save and one-click sharing for a streamlined workflow.",
     "specs": [
       "75in 4K, dual Android + Windows OS",

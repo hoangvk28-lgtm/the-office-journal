@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZrB2w7oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR",
     "description": "0 ports, appropriate for buyers wanting confirmed synchronized switching across both video and peripherals.\n\nExplicit dual-monitor support with confirmed 4K@60Hz per monitor. On price, it comes in below UGREEN 8K@60Hz HDMI Displayport KVM Switch 3 Monitors 2 Computers, which is worth weighing if cost is your deciding factor between the two.\n\n0 ports for full synchronized peripheral switching. On the other side, Combined 4K bandwidth demand requires a capable HDMI cable setup.",
     "specs": [
       "2 monitors, 2 computers",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41r-g4mzwpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y",
     "description": "Supports up to three monitors, covers dual-monitor needs with room to expand to a third screen later without buying a new switch.\n\nOn the other side, More complex setup given the higher port count.",
     "specs": [
       "Up to 3 monitors, 2 computers",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41e02xrYlyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM",
     "description": "A premium docking-station-style solution specifically built for switching two laptops across dual monitors, appropriate for buyers wanting an all-in-one docking and switching solution.\n\nOn the other side, Verify EDID emulation behavior specifically for dual-monitor synchronization.",
     "specs": [
       "2 monitors, 2 laptops",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KfwfvqAqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4",
     "description": "Explicitly built for switching between a laptop and desktop across dual monitors, appropriate for buyers running a hybrid setup wanting seamless synchronized switching.\n\nThe real tradeoff against that pick: Higher price than a simpler single-PC dual-monitor switch.\n\nOn the other side, Verify EDID emulation behavior specifically for dual-monitor synchronization.",
     "specs": [
       "2 monitors, laptop and desktop switching",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/5157r3C3OmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZCW9NF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZCW9NF",
     "description": "A more ambitious switch supporting four computers across two synchronized monitors, appropriate for buyers with more than just two devices needing dual-monitor switching.\n\nOn the other side, Check exactly which USB peripherals get switched alongside video.",
     "specs": [
       "2 monitors, 4 computers",

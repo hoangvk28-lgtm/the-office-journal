@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wTXOlzn2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D495T1HY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D495T1HY",
     "description": "5'' x 11'' Rigid Magnetic Sign Holders is our overall pick in this lineup. 5 x 11 inches paper, prints, photos, or documents. These magnetic sign holders are made of high-quality PVC and soft magnetic material, ensuring a hard and sturdy construction that resists breaking, deforming, or bending.\n\nSet next to LQPAFZ Magnetic File Holder 1 Pockets File Folder Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Adequate quantity",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BtMd5n5+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYG5S39W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYG5S39W",
     "description": "LQPAFZ Magnetic File Holder 1 Pockets File Folder Organizer is a strong alternative worth comparing directly against the top pick. The magnetic file holder folder features an upgraded design with incredibly strong magnets on the back. The magnetic folder holder maximizes your desk space and declutters your kitchen countertop with this versatile organizer.\n\n5'' x 11'' Rigid Magnetic Sign Holders, our magnetic mail holder is designed for easy installation ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Strong magnetic suction",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31N6XHMiTvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLBX4K21?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLBX4K21",
     "description": "Rikyo4pcs Self-Adhesive Black Magnetic Picture Frames A4 Size is a strong alternative worth comparing directly against the top pick. You will receive 4pack magnetic frames. 75\" photos, useful for baby pictures, postcards, ticket stubs, awards, letters, and more.\n\n5 inch, PVC panels measuring 1mm thick.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Product content",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kJUotz49L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C49F6S7M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C49F6S7M",
     "description": "5 x 11 Magnetic Paper Holder is the best-value option in this roundup, priced lowest without a real capability gap. 5x11 sign holder is made of soft and durable PVC material for easy viewing, the strong magnetic border design allows you to quickly insert and replace it. Our magnetic display frame has adopted self-adhesive permanent tape on the back which is not easy to fall off.\n\n5'' x 11'' Rigid Magnetic Sign Holders, the real difference worth noting is the soft and durable PVC material protects the paper from dust, water, or moisture.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Magnetic sign holder for 8.5x11\" paper: this 8.5x11 sign",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51grhrxutoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9WGN11X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9WGN11X",
     "description": "NUITPY 25 Pack Magnetic Sign Holder is a strong alternative worth comparing directly against the top pick. Our magnetic display frame installs effortlessly using its built-in adhesive backing.\n\n5'' x 11'' Rigid Magnetic Sign Holders lands in a similar spot overall, but the deciding factor between the two is the dual-layer magnetic strips enable swift access to the frame interior for document placement.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Magnetic sign holder",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41T3V-+0GlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM6J1TMY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM6J1TMY",
     "description": "JANE EYRE Magnetic File Holder is a strong alternative worth comparing directly against the top pick. Our magnetic file organizer features double magnets that ensure a firm grip and prevent sliding. Each innovative magnetic document holder is designed to hold up to 15 pounds of weight securely.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Strong dual magnets",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QsuKGw8oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4LNGTZF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4LNGTZF",
     "description": "5 x 11 is a strong alternative worth comparing directly against the top pick. Our product contains 5 packs of magnetic sign holders. The surface of the magnetic sign holder is made of transparent PVC material, which can show the inner pages clearly.\n\n5'' x 11'' Rigid Magnetic Sign Holders, the real difference worth noting is strong magnetic strip frame holds posters in place and prevents them from slipping out.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Product specification",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OG8lav6SS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KXKF942?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KXKF942",
     "description": "Marbrasse Magnetic File Holder is a strong alternative worth comparing directly against the top pick. Securely attaches to metal surface without sliding and falling. Keep important mail, documents, bills, coupons, recipes, leaflets and papers organized and easy to access in this magnetic file holder and attach to any steel surface.\n\n5'' x 11'' Rigid Magnetic Sign Holders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Strong magnets",

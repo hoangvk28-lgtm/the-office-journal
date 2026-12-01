@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31xy1VOYHUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLBMVWK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLBMVWK2",
     "description": "The Nest Hub is a genuine 7 inch display and, unlike every Echo Show in this guide, it has no built-in camera at all, an important distinction for anyone specifically avoiding a camera on their desk. It runs Google Assistant instead of Alexa, a real difference if your calendar and reminders already live in a Google account.\n\nThe compact size and lack of camera make it well suited to a desk or nightstand where a lens pointed at you is unwelcome, though it also means it cannot do Alexa-style video calling that the Echo Show models support. It also ships in a lighter Chalk color option for buyers who prefer that finish.\n\nCompact 7 inch size fits small spaces easily.",
     "specs": [
       "7 inch display",

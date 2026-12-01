@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/410AHQcKwvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG",
     "description": "The most desk-appropriate design in our research, with a plain protective cover rather than bright cartoon casing, closer in look to a notebook than a toy.\n\nPlainest, most desk-appropriate design in this comparison. On price, it's actually priced above KOKODI LCD Writing Tablet, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "10 inch screen, PU protective cover",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41qArjcM5UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082KFTF41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082KFTF41",
     "description": "Pressure-sensitive writing gives a more natural pen-on-paper feel than a basic on/off LCD surface, useful for jotting quick notes during calls.\n\nOn the other side, Explicitly marketed as a children's product, which may look out of place on a professional desk.",
     "specs": [
       "10 inch, pressure-sensitive"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41N90PNPrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26",
     "description": "A useful memory lock feature keeps a written note or phone number visible until you deliberately clear it, functionally similar to a small whiteboard.\n\nOn the other side, No review history available yet.",
     "specs": [
       "10 inch, memory lock"
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51oJxvDqwyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085NDX8Y2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085NDX8Y2",
     "description": "Lightweight and travel-marketed, useful if the tablet needs to move between a desk, a meeting room, or a bag for commuting.\n\nThe real tradeoff against that pick: Explicitly marketed as a children's product.\n\nOn the other side, Explicitly marketed as a children's product.",
     "specs": [
       "10 inch, travel-friendly, mess-free"
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41I6o-H3--L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894NCPQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894NCPQY",
     "description": "The same design and memory lock feature as the pick above, in pink, at the same low price.\n\nOn the other side, Explicitly marketed as a children's product.",
     "specs": [
       "10 inch, memory lock",

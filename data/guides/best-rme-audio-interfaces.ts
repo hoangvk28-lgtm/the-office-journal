@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jTwtXJtJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LMRM5L7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LMRM5L7",
     "description": "RME Fireface UCX II USB Audio Interface is the top pick in this comparison.\n\nAgainst RME Babyface Pro FS USB Audio Interface, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Macos/windows/ios"
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IMP1DNPrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083Q4VK6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083Q4VK6Y",
     "description": "RME Babyface Pro FS USB Audio Interface is a strong alternative worth comparing directly against the top pick. 0 audio interface with 2 preamps.\n\nAgainst RME Fireface UCX II USB Audio Interface, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "USB 2.0 audio interface with 2 preamps",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41N01x71YrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00ZAFM3VE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00ZAFM3VE",
     "description": "RME Digiface USB Portable Digital Audio Interface is a strong alternative worth comparing directly against the top pick. 24-bit/192khz USB digital audio interface with 4 optical inputs/outputs and bus power - mac/PC.\n\nAgainst RME Fireface UCX II USB Audio Interface, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "24-bit/192khz USB digital audio interface"
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31C3O6Y5UJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081BVF3DH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081BVF3DH",
     "description": "RME Audio Interface (BABYFACEPROFS) is a strong alternative worth comparing directly against the top pick. 12 in/12 out USB audio interface with 24 total channels. 2 microphone preamps and 2 instrument preamps.\n\nWeighing this against RME Fireface UCX II USB Audio Interface, full steadyclock fs circuit as in the adi-2 pro fs for lowest jitter and highest jitter immunity ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "12 in/12 out USB audio interface",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Za0ce551L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2JCN5JM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2JCN5JM",
     "description": "0 Audio Interface is the priciest pick in this lineup.\n\nRME Fireface UCX II USB Audio Interface is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "94-in/94-out USB 3.0 audio interface",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31V1JqLqB3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JSHP7M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JSHP7M",
     "description": "Focusrite Scarlett Solo 4th Gen USB-C Audio Interface is the most affordable pick here that still clears the capability floor for this category. The new generation of the songwriter's interface: plug in your mic and guitar and let scarlett solo 4th gen bring big studio sound to wherever you make music. With a huge 120db dynamic range, the newest generation of scarlett uses the same converters as focusrite’s flagship interfaces, found in the world's biggest studios.\n\nRME Fireface UCX II USB Audio Interface covers similar ground, though scarlett 4th gen's improved air mode lifts vocals and guitars to the front of the mix, adding musical presence and rich harmonic drive to your recordings is what tips the choice one way or the other.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "The new generation of the songwriter's interface",
@@ -373,7 +373,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KiVHk3JVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FOLOEKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FOLOEKW",
     "description": "RME MADIface USB Audio Interface is a strong alternative worth comparing directly against the top pick. 0 audio interface with 2 x madi I/o (optical and coax).\n\nAgainst RME Fireface UCX II USB Audio Interface, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "USB 2.0 audio interface with 2 x",
@@ -399,7 +399,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cNvvE4kML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08129P2XY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08129P2XY",
     "description": "Motu M4 4x4 USB-C Audio Interface is a strong alternative worth comparing directly against the top pick. 4-in/4-out USB-C audio interface with 2 microphone preamps. 6+gb of free content - mac/PC/ios.\n\nSet next to RME Fireface UCX II USB Audio Interface, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "4-in/4-out USB-C audio interface with 2 microphone",

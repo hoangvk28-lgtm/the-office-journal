@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410JD1ZK8IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCS16H66?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCS16H66",
     "description": "Yaufey 70 Pints Energy Star Commercial Dehumidifier with Drain Hose for 5000 is the top pick in this comparison. 70-pint high capacity for 5000 sq. Features a standard gravity drain port for effortless, non-stop water removal.\n\nWeighing this against Airecoler 125 Pints Commercial Dehumidifier for Crawl Space & Basement, offers precise humidity control from 10% to 90% RH, exceeding the typical 30-80% range of home dehumidifiers, well suited to moisture-sensitive spaces such as server rooms, archives, and wine cellars ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "70-pint high capacity for 5000 sq",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dJGVk7DEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CVS5G92Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CVS5G92Z",
     "description": "Airecoler 125 Pints Commercial Dehumidifier for Crawl Space & Basement is a strong alternative worth comparing directly against the top pick. Incorporating an innovative r32 dehumidification system, this commercial-grade dehumidifier ensures high performance with reduced electricity consumption and eco-friendliness.\n\nYaufey 70 Pints Energy Star Commercial Dehumidifier with Drain Hose for 5000 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Enhanced commercial dehumidification",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ACLkzsQxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5MYJF7Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5MYJF7Y",
     "description": "Waykar 125 Pint Crawl Space Dehumidifier with Pump & Drain Hose for Basements is a strong alternative worth comparing directly against the top pick. 125-pint crawl space dehumidifier - this powerful 125-pint commercial dehumidifier features a high-brush motor and up to 177 cfm rated circulation, capable of extracting up to 125 pints of water per day (95°f, 90% RH). Built with a high-efficiency rotary compressor, this dehumidifier outperforms outdated piston compressors, which are prone to failures.\n\n4 ft, higher than the 10 to 13 ft standard in most models ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "125-pint crawl space dehumidifier - this powerful 125-pint commercial",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YFkO6thvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4RDNWS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4RDNWS2",
     "description": "CADPXS 80 Pints Crawl Space/Commercial Dehumidifier with Pump & Drain Hose is a strong alternative worth comparing directly against the top pick. 80 pints commercial dehumidifier: control excess moisture efficiently with the cadpxs 80-pint crawl space dehumidifier with pump. This crawlspace dehumidifier features a built-in pump for automatic water drainage, eliminating manual drainage.\n\n6 inches (l x w x h), making it well suited to tight spaces like basements, crawlspaces, and utility rooms, which is the main thing that distinguishes this pick from Yaufey 70 Pints Energy Star Commercial Dehumidifier with Drain Hose for 5000.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "80 pints commercial dehumidifier",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lFUbjJFnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC6NT1Z2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC6NT1Z2",
     "description": "Waykar 70 Pint Energy Star Crawl Space Dehumidifier with Pump & Drain Hose for is a strong alternative worth comparing directly against the top pick. This 2025 energy star dehumidifier saves up to 45% more energy than non-energy star models. 4 feet, higher than the typical 10 to 13 feet in most models.\n\nYaufey 70 Pints Energy Star Commercial Dehumidifier with Drain Hose for 5000 covers similar ground, though flexible installation & remote control - designed for convenient operation, this whole-house dehumidifier features an intuitive touchscreen panel for quick setting adjustments is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "70-pint crawl space dehumidifier - this powerful 70-pint commercial",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PkJ+WwzFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYDF8KWM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYDF8KWM",
     "description": "PRIKOD 155 Pint Commercial Dehumidifier for Crawl Space Built-in Pump is the priciest pick in this lineup. 5-ft drain hose, eliminating the frustration with gravity-drain-only units. Auto defrost down to 41°f: server rooms, cold-storage areas, and below-grade basements often drop below the temperature threshold where most units ice up and stall.\n\nProgrammable target humidity, 24-hour timer, and auto-restart after power interruption mean this unit manages itself, a detail worth checking closely before choosing between this and Yaufey 70 Pints Energy Star Commercial Dehumidifier with Drain Hose for 5000.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "155 pint/day at 95°f/90% RH: unlike specs measured under",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Obl7ypHeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSB7Y7TZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSB7Y7TZ",
     "description": "Airecoler 70 Pints Commercial Dehumidifier for Crawl Space Basement is a strong alternative worth comparing directly against the top pick. 43 pints/day (65°f, 60%RH) to control excess moisture in spaces up to 1,000 sq. This energy star certified dehumidifier delivers powerful moisture removal while using less electricity than conventional models.\n\nThe gap between this and Yaufey 70 Pints Energy Star Commercial Dehumidifier with Drain Hose for 5000 isn't in the essentials, it shows up in the detachable control panel functions as a wired remote, allowing you to monitor and adjust the dehumidifier from outside the crawl space.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Removes up to 70 pints/day (max.) and 24.43 pints/day",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Wd9q5gjRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS629KHF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS629KHF",
     "description": "Airecoler 70 Pints Commercial Dehumidifier with Pump for Crawl Space is a strong alternative worth comparing directly against the top pick. This commercial grade dehumidifier features a built-in pump for automatic water drainage, eliminating the need for manual emptying. Rugged metal housing and an upgraded refrigeration system are designed for reliable operation in crawl spaces, basements, warehouses, workshops, and other demanding environments.\n\nYaufey 70 Pints Energy Star Commercial Dehumidifier with Drain Hose for 5000 covers similar ground, though designed to support flexible installation options, including floor placement, countertop installation, or suspension between floor joists, make setup fast and convenient is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Commercial-grade durability",

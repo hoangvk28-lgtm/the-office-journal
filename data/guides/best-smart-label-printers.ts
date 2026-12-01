@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uXJhsHCaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKXQ7Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKXQ7Y",
     "description": "Seiko Instruments Smart Label Printer 650 is the top pick in this comparison. Versatile, easy to use, desktop label printer and software. Address, shipping, file folder, name badge, and more.\n\nDirect thermal - no ink, toner, or ribbons, a detail worth checking closely before choosing between this and Nelko P21 Label Maker Machine with Tape.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Versatile, easy to use, desktop label printer and software",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jXroCi2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3L93F2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3L93F2Q",
     "description": "Nelko P21 Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. 2026 New version: compared with traditional label makers, nelko p21 handheld label maker has half the weight and size, making it smaller, smarter, and ultra-portable. The p21 label maker features bpa-free direct thermal technology.\n\nSide by side with Seiko Instruments Smart Label Printer 650, the real difference worth noting is nelko label printer connects with ios & android phones via bluetooth.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "2026 New version: compared with traditional label makers",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31A78iOrCIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ6WCHGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ6WCHGF",
     "description": "NIIMBOT D110 Mini Label Maker Machine with Tape for Home School is the best-value option in this roundup, priced lowest without a real capability gap. Niimbot d110 upgraded version mini bluetooth labeler measuring just 149g. Upgraded the automatic paper rewind positioning function, and the position of the first label is automatically calibrated when the label maker is turned on.\n\nSeiko Instruments Smart Label Printer 650 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "New upgrade",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xH0Tl8K9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00C660ZSI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00C660ZSI",
     "description": "SEIKO - SKPSLP650 - Smart Label Printer 650 is the top-tier pick in this comparison.\n\nAgainst Seiko Instruments Smart Label Printer 650, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Seiko"
@@ -327,7 +327,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418T-SRI08L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75",
     "description": "SUPVAN E11 Keyboard & Bluetooth Label Maker Machine with 4 Tapes is a strong alternative worth comparing directly against the top pick. 3\"), ideal for on-the-go labeling. 2\" margin, just 1/5 the size of others; saves material while improving label efficiency.\n\nSeiko Instruments Smart Label Printer 650 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print directly via the keyboard for quick frequent labeling",
@@ -355,7 +355,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WSRxbOkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nSeiko Instruments Smart Label Printer 650 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For home and small business",

@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W+sDJCLcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7WW46KV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7WW46KV",
     "description": "LIHONG Screen 100 inch 16:9 Portable Manual Pull Up Floor Rising Projector is the top pick in this comparison. 100 inch diagonal, 16:9 aspect ratio. Immerse yourself in a broad viewing angle that accommodates larger audiences and ensures everyone enjoys a clear and vibrant picture.\n\nThe gap between this and LIHONG Screen 80 inch 16:9 Manual Floor Rising Pull Up Projector Screen isn't in the essentials, it shows up in the difference lies in the adoption of a double-point support frame, it makes the curtain more stable, less prone to tilting and curling.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Projection sceen dimension",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jtcQW78yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7WV3SHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7WV3SHQ",
     "description": "LIHONG Screen 80 inch 16:9 Manual Floor Rising Pull Up Projector Screen is the most affordable pick here that still clears the capability floor for this category. 80 inch diagonal, 16:9 aspect ratio. Immerse yourself in a broad viewing angle that accommodates larger audiences and ensures everyone enjoys a clear and vibrant picture.\n\nSide by side with LIHONG Screen 100 inch 16:9 Portable Manual Pull Up Floor Rising Projector, the real difference worth noting is the difference lies in the adoption of a double-point support frame, it makes the curtain more stable, less prone to tilting and curling.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Projection sceen dimension",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L8dMUJ7+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXJ1XBQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXJ1XBQG",
     "description": "AWOL VISION 120\" Motorized ALR Floor Rising Projector Screen for Ultra Short is the priciest pick in this lineup. Premium HD quality screen material: immerse yourself in stunning visuals with our top-tier hbsi alr screen material. Intelligent control without manual adjustments: revolutionize your viewing experience with our smart control box featuring a memory function.\n\nEnjoy convenience with our screen's ingenious projector power synchronization, a detail worth checking closely before choosing between this and LIHONG Screen 100 inch 16:9 Portable Manual Pull Up Floor Rising Projector.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Premium HD quality screen material",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YzAHtXfpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGBHC9F5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGBHC9F5",
     "description": "YODOLLA 120inch Projector Screen Motorized Floor Rising 16:9 Auto Screen is a strong alternative worth comparing directly against the top pick. The package comes with a detailed instruction-please read it carefully, and when considering whether the size is appropriate, it is necessary to first measure the size of the required environment. Built for big backyard parties, drive-ins, and commercial events.\n\nWeighing this against LIHONG Screen 100 inch 16:9 Portable Manual Pull Up Floor Rising Projector, the integrated pull-cord mechanism makes lifting this large screen smooth and requires minimal effort, locking securely at your desired height ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Package comes with a detailed instruction-please read",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31U0Ch8wbqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4QNF6SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4QNF6SW",
     "description": "100\" Fresnel ALR Floor Rising Projector Screen Motorized for Long/Standard is a strong alternative worth comparing directly against the top pick. For standard & long throw projectors only, this floor rising projection screen is designed for standard throw and long throw projectors. Motorized floor rising design, the electric floor rising structure allows the screen to rise smoothly for viewing and retract neatly after use, saving wall space while keeping your home theater setup clean and modern.\n\nThe gap between this and LIHONG Screen 100 inch 16:9 Portable Manual Pull Up Floor Rising Projector isn't in the essentials, it shows up in better viewing in ambient light, ideal for living rooms, bedrooms, media rooms, and offices, this fresnel projector screen helps maintain a vivid large-screen image even when some indoor lighting is present.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Fresnel ambient light rejecting surface, built",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419EDGKPZxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW47LHFR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW47LHFR",
     "description": "IN&VI 100\" Matte White Floor Rising Projector Screen Motorized for UST is a strong alternative worth comparing directly against the top pick. Enjoy stunning picture quality with our specialized matte white fabric. Convenient floor-rising design: simply place the unit on the floor, plug it in, and press a button.\n\nThe integrated, all-in-one design makes it incredibly easy to move and store, which is the main thing that distinguishes this pick from LIHONG Screen 100 inch 16:9 Portable Manual Pull Up Floor Rising Projector.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Solutions for the issue where the motorized",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HrhWp4fCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5WJD2QG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5WJD2QG",
     "description": "Acmejm 120\" Matte White Motorized Floor Rising Projector Screen for is a strong alternative worth comparing directly against the top pick. Expertly designed for long ultra-short throw projectors requiring precise throw distances. Space-saving motorized floor rise - disappears when not in use: effortlessly rises vertically from a sleek, low-profile floor housing with a quiet motor.\n\nLIHONG Screen 100 inch 16:9 Portable Manual Pull Up Floor Rising Projector lands in a similar spot overall, but the deciding factor between the two is crisp, wrinkle-free viewing & wide compatibility: maintains a perfectly flat, tensioned surface thanks to its robust tensioning system, ensuring sharp image fidelity across the entire screen.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Expertly designed for long ultra-short throw projectors",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uPhsLhh2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLK7ZYHV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLK7ZYHV",
     "description": "NothingProjector Motorized ALR Screen for Ultra Short Throw Projector is a strong alternative worth comparing directly against the top pick. Alr technology for stunning clarity, advanced ambient light rejection (alr) technology enhances image quality by reducing glare, making it ideal for bright rooms and home theaters. Seamless auto sync & smart control, wirelessly sync the screen with your projector to rise when it turns on and retract when it turns off.\n\nHeld up against LIHONG Screen 100 inch 16:9 Portable Manual Pull Up Floor Rising Projector, both cover the basics equally well, what actually separates them is adjustable height, zero installation, effortlessly adjust the screen to any height with a single press of the remote.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Alr technology for stunning clarity, advanced ambient",

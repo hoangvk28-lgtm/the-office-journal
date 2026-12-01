@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BAmZgaw0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NF6JQQ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NF6JQQ4",
     "description": "0 Clear SSD/HDD Enclosure (EC-OCUB) is the top pick in this comparison. Plug & play, hot-swappable with tool-free design for easy installation without any additional tools required. 0 to sata interface for fast data transfer rates up to 5 gbps.\n\n5 inch sata hard drives, optimized for ssd, and supports uasp sata iii technology.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Plug & play, hot-swappable with tool-free design for easy",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413-Q5hKS+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C73VYQCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C73VYQCW",
     "description": "5 Inch SATA to USB Tool Free External Hard Drive Enclosure is a strong alternative worth comparing directly against the top pick. 5 inch sata I/ii/iii hard drive to transfer files from one PC to another PC, laptop, ps4 or as a USB external hard drive.\n\n0 Clear SSD/HDD Enclosure (EC-OCUB) and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: design - with USB type-c/type-a plug design, provide an easy connection option to laptop/phone/pad.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Feature - benfei type-c/type-a 2.5 inch hard drive enclosure",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F9TmENGlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNXMWKSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNXMWKSY",
     "description": "5 Inch SATA to USB Tool Free External Hard Drive Enclosure (6Gbps is a strong alternative worth comparing directly against the top pick. 5 inch sata I/ii/iii hard drive to transfer files from one PC to another PC, laptop, ps4 or as a USB external hard drive. Speed - adopts advanced jms580 chipset, support up to 6 gbps data transfer rate with more stable and realiable data speed transmission compared with other solution.\n\n0 Clear SSD/HDD Enclosure (EC-OCUB), the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: design - tool free installation, plug & play, no driver needed for this sata enclosure.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Feature - benfei 2.5 inch hard drive enclosure easily hook up",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311m+ah4SDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00OJ3UJ2S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00OJ3UJ2S",
     "description": "0 Tool-Free SSD/HDD Enclosure (EC-UASP) is a strong alternative worth comparing directly against the top pick. 5″ sata and sata ii hard drives.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Tool free design, easy to install",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fe58xJGJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BF9CFMCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BF9CFMCC",
     "description": "2 NVMe SSD Enclosure is the most affordable pick here that still clears the capability floor for this price tier. 2 nvme m-key ssd, compatible with size 2230/2242/2260/2280mm solid state drivers. 1 gen2 (type-c) output interface, the theoretical speed is 10gbps, support uasp and trim.\n\n0 Clear SSD/HDD Enclosure (EC-OCUB), the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: this external hard drive reader has aluminum alloy shell, slim design, durable and excellent heat dissipation, portable and easy to carry.\n\nThis fits best if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This m.2 ssd enclosure only support m.2 nvme m-key ssd",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FFGZjaabL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07MNFH1PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07MNFH1PX",
     "description": "2 Gen2 10Gbps Adapter Reader is a strong alternative worth comparing directly against the top pick. 2 nvme recommends USB-C gen 2 10gbps or thunderbolt 3 for extreme speed performance.\n\n2 enclosure adopts aluminum alloy shell, slim design, excellent heat dissipation, be portable and easy to carry.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This m.2 ssd enclosure is for nvme pcie & sata m-key / b+m",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ErAAidH4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y",
     "description": "2 SSD Enclosure is the priciest pick in this lineup. 2 ssd into, not a drive with storage inside. 2 sata ssds in 2242, 2260 and 2280 lengths.\n\n2 type-c: up to 10gbps, and up to 1000mb/s in real transfers.\n\nGo with this pick if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This is the case you put your own m.2 ssd into",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XU4Tlu8WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM",
     "description": "2 NVMe to USB is a strong alternative worth comparing directly against the top pick. 2 enclosure can achieve a data transfer rate of 10gbps. Tool-free nvme ssd enclosure for quick and easy installation.\n\n2 nvme ssd enclosure is specially designed to support nmve protocol m/b&m keys and for 2230/ 2242/ 2260/2280 size ssds up to 8tb.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "10gbps nvme enclosure: with the latest USB 3.2 gen2",

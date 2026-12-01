@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411myQg+JWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085G47VY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085G47VY4",
     "description": "5” 2 Pair is the strongest all-around choice here. With 4 anti-slip foam pads on the bottom of each bookend to keep the bookends from sliding, they allow you to move your bookends but won’t scratching your desk.\n\nDecorative Concrete Bookends for Heavy Books covers similar ground, though the book storage adopts the unique design of the tree shadow is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Sturdy and durable",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BJ17zy8qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVYNTTQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVYNTTQN",
     "description": "Decorative Concrete Bookends for Heavy Books is a strong alternative worth comparing directly against the top pick. Kibaga’s set of 2 concrete bookends keeps your books upright and your space looking sleek. With a refined rainbow arch design and an authentic concrete finish, the decorative bookends bring a bold yet minimalist style to any space.\n\n5” 2 Pair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Kibaga’s set of 2 concrete bookends keeps your books upright and your space looking sleek",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LQfa6T3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS",
     "description": "VFINE Bookends 1 Pair is the most affordable pick here that still clears the capability floor for this category. Made of heavy gauge steel with advanced stamping processing, strong and heavy enough to keep all your books neat and upright. Our metal book end with black flat paint surface electrostatic spray prolong service life of these bookends.\n\n5” 2 Pair lands in a similar spot overall, but the deciding factor between the two is these 8 inch metal bookend is sturdy enough to hold multiple size of books.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Made of heavy gauge steel with advanced stamping processing",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HyQn3StcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCDQSQ8B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCDQSQ8B",
     "description": "DRELIFAM Walnut Book Ends Heavy Duty Handmade Bookends for Shelves Book Ends is a strong alternative worth comparing directly against the top pick. The triangular design makes the bookend more stable. There are four silicone non slip pads at the bottom to prevent sideslip.\n\n5” 2 Pair, both cover the basics equally well, what actually separates them is the heavy book stoppers are made of walnut wood, so each one has a unique natural wood grain.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Strong stability",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X-rCLbHnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JGLT7FT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JGLT7FT",
     "description": "HappyHapi 7 Pairs Book Ends is a strong alternative worth comparing directly against the top pick. T-shaped design and steel material enhance the stability and robustness of bookends. 3 Foam anti-skid pads at the bottom of the bookends, which prevent the book holder from sliding and won't scratch the shelves when you move the book stopper.\n\n5” 2 Pair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Sturdy metal bookends",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i58xXOEFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW3Q8V5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW3Q8V5F",
     "description": "Koville African Natural Marble Bookends for Shelves is a strong alternative worth comparing directly against the top pick. Namib fabtasy marble comes from the distant and mysterious african continent - namibia: the ancient mystery of the red desert, the blue sea of the quiet and distant, making it more attractive. Luxury natural marble book ends, the pure texture of namib fantasy is white and flawless, has rich white crystals, like glazed white jade, each piece is one of a kind.\n\n5” 2 Pair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Luxury africa marble",

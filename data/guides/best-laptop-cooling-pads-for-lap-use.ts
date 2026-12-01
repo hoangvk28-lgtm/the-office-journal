@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Hk-fkvyYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074473Z6T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074473Z6T",
     "description": "6 inches thick, this is the lightest and lowest-profile pick in this guide, which directly helps balance since a thinner, lighter platform sits more securely on your legs than a bulky one. Its anti-slip surface and double rubber strips on the bottom are specifically meant to grip your lap rather than slide as you shift position on a couch or chair.\n\nLightest, most balanced pick for direct lap contact. On price, it comes in below MAX SMART Laptop Lap Pad with Attached Mouse Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No wrist rest.",
     "specs": [
       "2.2 lbs, 0.6in thick, low profile for balance",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41qFs-R9Q1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01G2RL026?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01G2RL026",
     "description": "This pick pairs a detachable air-mesh cushion, specifically for lap and body comfort, with a genuine active USB cooling fan that also acts as a heat shield against your legs. The combination directly addresses both warmth and airflow concerns that lap use raises together, rather than trading one off for the other.\n\nOn the other side, Single fan, less airflow than multi-fan pads.",
     "specs": [
       "Detachable air-mesh cushion for body comfort",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41HgpVRGRnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C",
     "description": "Unlike most picks in this guide, the listing here explicitly names lap use as the primary purpose, describing a soft neoprene bottom for cushioned comfort while dual USB-powered fans handle active cooling above. This is the pick specifically designed around direct body contact rather than adapted from a desk-first design.\n\nOn the other side, No wrist rest or mouse tray.",
     "specs": [
       "Soft neoprene base, explicitly lap-focused design",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WX0LRwktL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFY69GFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFY69GFS",
     "description": "The raised metal legs that make this a strong bed-use pick also give it genuine stability on a couch cushion or chair seat, keeping the whole unit level rather than tipping as the soft cushion beneath it compresses unevenly. Its wood desktop and 80 lb-rated legs provide a rigid working surface directly above your lap rather than resting a flexible mat on your legs.\n\nThe real tradeoff against that pick: Bulkier to carry than a flat lap pad.\n\nOn the other side, Single fan, less airflow than multi-fan pads.",
     "specs": [
       "Metal legs rated to 80 lbs for couch/chair stability",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41aQ9tiORbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N9L5934?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N9L5934",
     "description": "A dual bolster cushion underneath is specifically designed for comfort and airflow together, keeping your lap cool during extended use, which is the most direct warmth-focused claim among the passive-cooling picks in this guide. An integrated cushioned wrist rest adds ergonomic support for long typing sessions, a detail that matters more on a lap where posture is harder to correct than at a desk.",
     "specs": [
       "Dual bolster cushion for comfort and passive airflow",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jbtM+PovL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK",
     "description": "The listing directly states this pad has a flat base that rests comfortably on your lap, isolating heat between the computer and your legs or knees, addressing the warmth-against-the-body concern specifically. Two adjustable 110mm fans give active airflow, and unlike a rigid platform, the flat mesh base conforms slightly to a lap's shape rather than sitting perfectly level.\n\nOn the other side, No wrist rest or mouse tray.",
     "specs": [
       "Flat base, explicitly designed for lap comfort",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41gz99dN58L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00439G59E?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00439G59E",
     "description": "The listing explicitly states this chill mat protects your lap from heat while on the go, alongside protecting office furniture, making it one of the few picks here documented for both use contexts. Dual fans generate active airflow, and rubber grips on the surface keep the laptop from sliding as you shift position on your lap.\n\nThe real tradeoff against that pick: Firmer against the legs than cushioned alternatives.\n\nOn the other side, No wrist rest or cushioning.",
     "specs": [
       "Explicit lap heat-protection claim",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-P9I-xIRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7BKZ883?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7BKZ883",
     "description": "We're including this pick specifically to flag it honestly: it is a rigid metal desk riser with foldable legs, described in its own listing for home, office, and outdoor desk use, with no lap, couch, or bed use mentioned anywhere. Its raised, angled design and hard metal edges are built to sit on a flat table, not to balance directly on your legs.\n\nOn the other side, No cushioning or lap-specific stability features.",
     "specs": [
       "Rigid metal riser, foldable legs, desk-only design",

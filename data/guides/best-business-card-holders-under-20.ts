@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VtGeuO-SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ8PCVW2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ8PCVW2",
     "description": "Hipiwe 2 Packs Crystal Business Card Holder with Gold Metal for Office Desk is the strongest all-around choice here. Made of high quality metal and handcrafted glass crystal. This business card holder inlaid shiny round crystal to the surface, shining in the light and attractive.\n\n5\"x 2\" x 2\" is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Crystal business card stand",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ERbWsWLSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091YPZJ7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091YPZJ7D",
     "description": "Feyarl Clear Gold Glass Business Card Box with Lid Name Card Display Organizer is a strong alternative worth comparing directly against the top pick. High quality clear glass surface with well finished golden edge. 46lb/ 210g (about 80pcs normal size name cards effects).\n\nHipiwe 2 Packs Crystal Business Card Holder with Gold Metal for Office Desk covers similar ground, though elegant, attractive, eye-catching on the tabletop to showcase guests is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Business card holder material",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AGM4urvxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08211P47L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08211P47L",
     "description": "Qizpcer 16 Pack Clear Desktop Business Card Holder Display is the priciest pick in this lineup. Package 16 clear acrylic desktop business card holders. Business card holders made of high quality acrylic.\n\nHeld up against Hipiwe 2 Packs Crystal Business Card Holder with Gold Metal for Office Desk, both cover the basics equally well, what actually separates them is compartment holds about 30-50 business cards.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Package 16 clear acrylic desktop business card holders",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dNAtBE1+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSYLQ2FD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSYLQ2FD",
     "description": "2 Pack Silver Metal Business Card Holder is the most affordable pick here that still clears the capability floor for this category. Featuring a sleek, open wire frame structure, this card holder adds a sense of modern simplicity to any space. Ideally sized to hold standard business cards, name tags, place cards, and even qr code prints.\n\nGreat value 2-pack: get more for less with this affordable 2-piece set, which is the main thing that distinguishes this pick from Hipiwe 2 Packs Crystal Business Card Holder with Gold Metal for Office Desk.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Minimalist wire design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZpTkfYtkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1GS3XLN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1GS3XLN",
     "description": "WATMTIN 3 Pcs Acrylic Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. The desktop business card stand is made of sturdy and durable acrylic material.\n\nSet next to Hipiwe 2 Packs Crystal Business Card Holder with Gold Metal for Office Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "You will receive 3 pcs acrylic business card stand display measuring 3.5 x",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CctBAjMhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7L2TY4V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7L2TY4V",
     "description": "MaxGear Business Card Holder is a strong alternative worth comparing directly against the top pick. 25 Business cards (depending on card thickness) or a small number of standard-sized cards. Crafted with a high-quality PU leather exterior and a durable stainless steel interior, offering a professional appearance with enhanced protection and long-lasting use.\n\nHipiwe 2 Packs Crystal Business Card Holder with Gold Metal for Office Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Slim & compact design",

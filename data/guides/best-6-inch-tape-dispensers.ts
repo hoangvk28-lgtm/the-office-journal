@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c6eAEl1PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSZHTYBV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSZHTYBV",
     "description": "A Wet Kraft Paper Tape Cutter with a Water Brush is our overall pick in this lineup. Suitable for industrial bulk carton sealing, home express packaging, office document sealing, and business shipping needs. Features a wear-resistant, deformation-resistant steel body that remains stable even with long-term high-frequency use.\n\nWeighing this against by Excell Triple Premium Extra Wide Metal Multi-Roll Desktop Tape Dispenser, weighing only 4 pounds (2 kilograms), it is lightweight and easy to carry - effortlessly moving it ends up being the detail that matters most for most buyers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Multi-scene adaptability for all needs",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sx6RrRzyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP9RZPKY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP9RZPKY",
     "description": "By Excell Triple Premium Extra Wide Metal Multi-Roll Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. High-quality multi-track tape dispenser with extra wide, anti-rust blade to reduce working time from aligning the tape end with cutting edge. Steel desktop tape dispenser that comes with suction cup feet to secure the dispenser to a work surface for a no slipping guaranteed stability.\n\nA Wet Kraft Paper Tape Cutter with a Water Brush is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "High-quality multi-track tape dispenser with extra wide",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41URppk3y6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B072R6JPV5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B072R6JPV5",
     "description": "Excell ET-600 Excell ET-LPD Table Top Label Protection Tape Dispenser: 6\" wide is a strong alternative worth comparing directly against the top pick. Excell et-lpd table top label protection tape dispensers are used to dispense label protection tape on a 3-inch diameter core, with a maximum roll width of either 4-inches (et-400) or 6-inches (et-600). The excell et-lpd dispensers are designed to work with the weight of the label protection tape roll.\n\nSet next to A Wet Kraft Paper Tape Cutter with a Water Brush, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Excell et-lpd table top label protection tape dispensers",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411O+-ms-oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000ZJMNDI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000ZJMNDI",
     "description": "BOX USA 6\" Plastic Label Protection Tape Dispenser is a strong alternative worth comparing directly against the top pick.\n\nA Wet Kraft Paper Tape Cutter with a Water Brush is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Is made from plastic",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+JoV63O1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00TZW05RM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00TZW05RM",
     "description": "Bertech KTDL6 Table Top Tape and Label Dispenser is a strong alternative worth comparing directly against the top pick. Holds multiple rolls of labels and specialty tapes totaling 6\" in width. Designed for easy loading and unloading of rolls up to 6\" in diameter.\n\nA Wet Kraft Paper Tape Cutter with a Water Brush covers similar ground, though durable with steel frame and gripper base is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Holds multiple rolls of labels and specialty tapes totaling 6\"",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41degSdmY9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z2426RR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z2426RR",
     "description": "Zuvo Heavy Duty Tape Gun and Dispenser with 6 Clear Packaging Tapes. Clear is the most affordable pick here that still clears the capability floor for this category. Zuvo tape gun and dispenserwith 6 clear packaging tapes role are sold as a set. Made with a robust material, our parcel tape is tear-resistant and withstands various temperatures.\n\nThe tape gun is so much easy to use for paking the items, which is the main thing that distinguishes this pick from A Wet Kraft Paper Tape Cutter with a Water Brush.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Full packaging set",

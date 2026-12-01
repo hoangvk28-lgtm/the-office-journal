@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ERK6rizZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C87Q4R51?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C87Q4R51",
     "description": "Samsung 30” - 100” The Freestyle 2nd Gen with Gaming Hub Smart Portable is the top pick in this comparison. Access everything; all your apps, workouts, recipes and shows in one portable smart theater*; it's got your content covered with the streaming services you love***. Pair the freestyle 2nd gen with gaming hub with your personal portable battery*****; connect a USB-C type compatible battery for instant use and charge it with a c-type charger for indoor or outdoor use.\n\nSAMSUNG 30” - 100” The Freestyle 2nd Gen with Gaming Hub Smart Portable covers similar ground, though find all your favorite shows, turn up the volume and take control of your connected devices, all by using the voice assistant that’s built in to the projector; everyday viewing isn’t just entertaining, it’s also easy is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Point & play",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ERK6rizZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV4L3561?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV4L3561",
     "description": "SAMSUNG 30” - 100” The Freestyle 2nd Gen with Gaming Hub Smart Portable is a strong alternative worth comparing directly against the top pick. This manufacturer-refurbished unit shows limited (if any) wear and has been fully tested to deliver the same reliable, like-new performance.\n\nSamsung 30” - 100” The Freestyle 2nd Gen with Gaming Hub Smart Portable is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Certified refurbished"
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wF07TRB3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H63HYHPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H63HYHPV",
     "description": "SAMSUNG 30” - 100” Class The Freestyle+ LFF3H Portable AI Smart Projector (2026 is the priciest pick in this lineup. Experience this combination of portability and brightness with a compact, yet powerful design.\n\nThe gap between this and Samsung 30” - 100” The Freestyle 2nd Gen with Gaming Hub Smart Portable isn't in the essentials, it shows up in bring the fun with you wherever you go.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Big screen anywhere, anytime",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6",
     "description": "YGSKK Mini Projector with Wifi and Bluetooth is a strong alternative worth comparing directly against the top pick. This is a projector for iphone. Ygskk projector for bedroom is equipped with three interfaces: HDMI, USB and audio (with an HDMI cable included).\n\nThis is a model featuring electric focusing function portable projector, its operation is more convenient than other manual focusing functions on the market, a detail worth checking closely before choosing between this and Samsung 30” - 100” The Freestyle 2nd Gen with Gaming Hub Smart Portable.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Projector with wi-fi and bluetooth is equipped",
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418sG9-Rv-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSQKP7RF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSQKP7RF",
     "description": "Aurzen Roku TV D1R air USB-C Powered Smart Portable Outdoor Projector White is a strong alternative worth comparing directly against the top pick. A roku account and internet connection are required for activation (creating an account is free). Portable roku tv smart projector: meet the world's 1st portable roku tv smart projector with roku tv built in.\n\nSide by side with Samsung 30” - 100” The Freestyle 2nd Gen with Gaming Hub Smart Portable, the real difference worth noting is portable gimbal design, no cable interference: this small projector is built for real room-to-room use, with a smooth-damping gimbal stand that rotates fluidly and stays steady without sinking.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Roku account and internet connection are required",
@@ -346,7 +346,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XITkJM-BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ",
     "description": "4 is the most affordable pick here that still clears the capability floor for this category. 2ft distance for a 80\" screen. Enhanced clarity and brightness: with 200 ANSI and an 2000:1 contrast ratio, this projector provides sufficient brightness for casual movie watching, kids' shows, or gaming.\n\nThis mini proyector offers flexibility with ceiling mounting, table placement, tripod installation, or 180-degree rotation, which is the main thing that distinguishes this pick from Samsung 30” - 100” The Freestyle 2nd Gen with Gaming Hub Smart Portable.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "For the best viewing experience, we recommend",
@@ -374,7 +374,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21sTwXJwRaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7NWHNQ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7NWHNQ5",
     "description": "SAMSUNG The Freestyle Battery Base for Smart Portable Projector is a strong alternative worth comparing directly against the top pick. Charge your mobile phone with the freestyle battery base while using the freestyle at the same time**.\n\nThe gap between this and Samsung 30” - 100” The Freestyle 2nd Gen with Gaming Hub Smart Portable isn't in the essentials, it shows up in built and designed for the freestyle, for a cohesive look when used together.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "High capacity battery",
@@ -401,7 +401,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411dIUwln9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9R9ZQM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9R9ZQM1",
     "description": "Samsung SP-LFF3CLAXXZA 30-100 Inch The Freestyle Gen2 Smart Projector with 2 is a strong alternative worth comparing directly against the top pick. Take it to go for all your travels, whether it is across the country or just across the yard. Work out, follow a recipe, or play a game - all from one portable smart theater.\n\nThe non-ammonia and alcohol-free screen cleaning solution doesn't damage display screens, a detail worth checking closely before choosing between this and Samsung 30” - 100” The Freestyle 2nd Gen with Gaming Hub Smart Portable.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Point and play",

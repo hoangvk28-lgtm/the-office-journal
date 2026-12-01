@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519biZzmamL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6V925LN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6V925LN",
     "description": "VINGLI Comfy Black Leather Office Desk Chair, Ergonomic High-Back Support is the strongest all-around choice here. Experience exceptional comfort with our executive comfy office chair featuring scratch-resistant PU leather and suede (brown only). Transform your workspace with flip-up armrests and dual-purpose base.\n\nAgainst No Wheels Ergonomic Executive Office Chair with Footrest, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Experience exceptional comfort with our executive comfy office chair",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FUJYG2RrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9CX2JBJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9CX2JBJ",
     "description": "No Wheels Ergonomic Executive Office Chair with Footrest is the priciest pick in this lineup. The desk chair are ergonomically designed. This sitting chair is a masterpiece of modern design.\n\nThis durable computer chair is designed for versatility and suits a variety of environments, which is the main thing that distinguishes this pick from VINGLI Comfy Black Leather Office Desk Chair, Ergonomic High-Back Support.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic seat",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JtvT0f4gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLNPH7VY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLNPH7VY",
     "description": "Simple Deluxe Office Guest Chair with Padded Arm Rest No Wheels is a strong alternative worth comparing directly against the top pick. Elevate your space with this stylish guest chair, upholstered in durable PU leather for a sophisticated look. Includes all necessary hardware and tools for simple, tool-free assembly.\n\nVINGLI Comfy Black Leather Office Desk Chair, Ergonomic High-Back Support is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Elevate your space with this stylish guest chair",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51cgd6sI54L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWMMXLXX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWMMXLXX",
     "description": "OLIXIS Criss Cross Chairs is a strong alternative worth comparing directly against the top pick. With a wide, deep seat, this criss-cross chair offers room for proper posture or cross-legged lounging. Ergonomic u-shaped cushion and padded backrest work together to support your spine and lower back, keeping you comfortable through long workdays.\n\nSet next to VINGLI Comfy Black Leather Office Desk Chair, Ergonomic High-Back Support, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Wide seat home office desk chair",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KwUSbMuVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075P2RGNR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075P2RGNR",
     "description": "Bell Glides Replacement Office Chair Stool Fixed Castors Chair Feet Stopper is the best-value option in this roundup, priced lowest without a real capability gap. 2\" Overall glide height when installed - similar height to most small chair casters. 30\" top width x 2\" overall glide height - similar to most small chair casters.\n\nSoft rubber bottom - protect your soft floor, there is no need to use felt pads, which is the main thing that distinguishes this pick from VINGLI Comfy Black Leather Office Desk Chair, Ergonomic High-Back Support.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "2\" Overall glide height when installed - similar height",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lfM1aJp0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYNSZRNS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYNSZRNS",
     "description": "DUMOS Criss Cross Chair is a strong alternative worth comparing directly against the top pick. With a wide, deep seat, this criss-cross chair offers room for proper posture or cross-legged lounging. Ergonomic u-shaped cushion and padded backrest work together to support your spine and lower back, keeping you comfortable through long workdays.\n\nVINGLI Comfy Black Leather Office Desk Chair, Ergonomic High-Back Support is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Wide seat home office desk chair",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31SWn+C5gYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQ8QS1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQ8QS1H",
     "description": "Sweetcrispy Waiting Room Chairs is a strong alternative worth comparing directly against the top pick. This waiting room chairs boasts a solid and durable metal frame, combined with a sled-base with protective pads. The lobby chair features black PU leather upholstery and a sleek metal frame.\n\nThis reception chairs is upholstered in PU leather for a sophisticated touch, which is the main thing that distinguishes this pick from VINGLI Comfy Black Leather Office Desk Chair, Ergonomic High-Back Support.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Comfort & support",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MNdHEj8+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GP33TXSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GP33TXSL",
     "description": "Swivel Desk Chair No Wheels Modern Upholstered Vanity Chairs Stationary is a strong alternative worth comparing directly against the top pick. Experience fatigue-free sitting with this white swivel accent chair with mid back. Unlike plastic options, this swivel desk chair no wheels features a metal base holding 300lbs.\n\nVINGLI Comfy Black Leather Office Desk Chair, Ergonomic High-Back Support covers similar ground, though beyond the workspace, these serve perfectly as dining chairs with mid back or chic makeup seats is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Experience fatigue-free sitting with this white swivel accent chair",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EiCn1cMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS",
     "description": "Acrylic Bookends 4 Pcs is our overall pick in this lineup. Bookends---this bookends is made of high quality transparent acrylic material, which is strong and durable, has a long service life. Pads---each bookend is equipped with 4 anti-slip pads, stick them on the bottom of the bookend, it can increase the stability and not easy to slide, and it can also protect the desktop/bookshelf from scratches.\n\n3 inch ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Bookends---this bookends is made of high quality transparent acrylic material",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410x4zybCvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY61MTWN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY61MTWN",
     "description": "Decorative Bookends is the premium option here, positioned above the rest on price. Set of 2 reading couple design figurines can be used not only as home decor but also as decorative bookends. These elegant bookends will make your desktop look great and add life to any boring bookshelf.\n\nWeighing this against Acrylic Bookends 4 Pcs, it is made of ceramic material ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Decorative bookends pair",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lrCnkYSfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G35HBRHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G35HBRHG",
     "description": "WSYDKNS Book Ends for Shelves is the best-value option in this roundup, priced lowest without a real capability gap. Crafted from premium steel with advanced stamping, these book ends firmly hold books upright without bending. Features anti-slip foam pads to prevent sliding and protect furniture from scratches.\n\n2 inches, space-saving for small books, cds, vinyl records, and notebooks, a detail worth checking closely before choosing between this and Acrylic Bookends 4 Pcs.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Sturdy metal build",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31taezMl6OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF",
     "description": "4 Pcs Acrylic Bookends is a strong alternative worth comparing directly against the top pick. Bookends---unlike other iron bookends on the market, these bookends are made of high-quality acrylic. Design---this heavy-duty bookend features a special curved corner design with smooth, flat edges to protect your fingers and books from scratches.\n\nAcrylic Bookends 4 Pcs is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends---unlike other iron bookends on the market",

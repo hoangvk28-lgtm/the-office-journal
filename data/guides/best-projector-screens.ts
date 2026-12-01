@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zUPTz-pvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBKGKYK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBKGKYK",
     "description": "AWOL Valerion 120\" Outdoor Projector Screen with Stand, 3-Min Setup is the top pick in this comparison. Ready for a movie night in just three minutes! Features a built-in rolling carry case for easy transport.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "3-minute quick setup, no tools needed",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510XAR4SvBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VFMKJ86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VFMKJ86",
     "description": "JWSIT Projector Screen 120 inch, Outdoor Projector Screen with 3-Layers PVC is a strong alternative worth comparing directly against the top pick. Jwsit 120 inch projector screen with stand is ready for quick set-up in a few minutes. Jwsit projector screen outdoor is made of lightweight but sturdy aluminum, the portable projector screen frame can be easily transported anywhere with included soft padded carrying bag and be well protected.\n\nAgainst AWOL Valerion 120\" Outdoor Projector Screen with Stand, 3-Min Setup, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: premium pvc matte makes the projector screen wrinkle-free and easy to clean.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Easy to set up",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ffFvcaSaS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0829MTNCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0829MTNCH",
     "description": "Motorized Projector Screen is a strong alternative worth comparing directly against the top pick. Energy efficient, quiet <42db motor that enhances longevity.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Size and aspect ratio",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aEbITPlHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G44NHJ5M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G44NHJ5M",
     "description": "120inch Projector Screen with Stand: Portable Projector Screen Outdoor Indoor is a strong alternative worth comparing directly against the top pick. Unshakably stable base and support: this projection screen features a sturdy base and support, extended and reinforced, effectively addressing instability issues common in screen stands. Cinema-grade viewing experience: integrated installation ensures the projection screen fits perfectly to the frame, eliminating wrinkles even at the edges.\n\nAgainst AWOL Valerion 120\" Outdoor Projector Screen with Stand, 3-Min Setup, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: portable design, easy to carry: this portable projection screen comes with a dedicated storage bag for easy transport, making it ideal for outdoor camping and similar activities.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Unshakably stable base and support",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51SF5EYIxAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS73XX8M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS73XX8M",
     "description": "ACSTAB Outdoor Projector Screen with Stand is a strong alternative worth comparing directly against the top pick. We solve the problem of wobbly projector screen with stand by upgrading the chassis and accessories. This 120 inch projector screen is made from a foldable, washable premium milk silk material that ensures a wrinkle-free experience.\n\nCompared with AWOL Valerion 120\" Outdoor Projector Screen with Stand, 3-Min Setup, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: the projection screen comes with an easy-to-follow instruction manual.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "New generation chassis and accessories",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Tix-q+A6S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FB6VW1M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FB6VW1M",
     "description": "Mdbebbron 120 inch Projector Screen 16:9 Foldable Anti-Crease Portable is the most affordable pick here that still clears the capability floor for this category. Compact one-piece, lightweight and folding design. Ideal choice for home theater movie, office, education, conference room presentation, public display, outdoor movie and more.\n\nIt sits close to AWOL Valerion 120\" Outdoor Projector Screen with Stand, 3-Min Setup on paper, so the real decision comes down to a specific detail rather than a big capability gap: made with natural polyester fabric that the projection is sharper and brighter than most other projection screens, the projecor screen are thicken and smooth, no wrinkle when folded / crushed.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Convenient to storage and carry",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LYVLgCdTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGGJ71SX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGGJ71SX",
     "description": "120 Inch Projector Screen with Stand for TOWOND Outdoor 4K Backyard Movies is a strong alternative worth comparing directly against the top pick. Experience a private cinema with our high-density polyester screen. Say goodbye to annoying creases.\n\nAgainst AWOL Valerion 120\" Outdoor Projector Screen with Stand, 3-Min Setup, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: designed specifically for outdoor environments, our kit includes an upgraded aluminum alloy stand, sandbags, professional ground stakes, and 4 high-strength rigging ropes.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Experience a private cinema with our high-density",

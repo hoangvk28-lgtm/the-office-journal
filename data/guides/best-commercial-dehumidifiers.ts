@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YCUm4lRuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PWKPSBZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PWKPSBZ",
     "description": "ALORAIR 180 PPD Commercial Dehumidifier with Pump is the top pick in this comparison. This commercial dehumidifier with pump will automatically drain the condensate out for the low-hassle operation. All you need to do is plug it in, turn it on, set the humidity.\n\nWeighing this against Airzentti 155 Pint Commercial Dehumidifier with Pump and Drain, our advanced auto-defrosting system continuously monitors the ambient temperature using built-in sensors ends up being the detail that matters most for most buyers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Commercial grade dehumidifier",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h2rgbsCOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGYBZN35?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGYBZN35",
     "description": "Airzentti 155 Pint Commercial Dehumidifier with Pump and Drain is a strong alternative worth comparing directly against the top pick. 5m) power cord, 6-inch (150mm) air duct collar diamater. This energy efficient dehumidifier is energy star certified and tuv compliant.\n\nAgainst ALORAIR 180 PPD Commercial Dehumidifier with Pump, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Multiple applications",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DvHed5WXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXML5P2M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXML5P2M",
     "description": "2026 Energy Star Dehumidifier for Basement & Large Rooms is a strong alternative worth comparing directly against the top pick. Gasbye dryprime dehumidifier pulls up to 115 pints/day at 86°f, 80% RH, 73 pints/day at 80°f, 60% RH, and 50 pints/day at 65°f, 60% RH. Gasbye dryprime 2026 uses reinforced copper tubing for improved durability and long-term reliability.\n\nALORAIR 180 PPD Commercial Dehumidifier with Pump lands in a similar spot overall, but the deciding factor between the two is gasbye dryprime dehumidifiers deliver up to 30% more energy efficiency compared to non-energy star models.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "43-pound solid build",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IXKk7zOyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DH3H3NLX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DH3H3NLX",
     "description": "ALORAIR 170 PPD Commercial Dehumidifier with Pump is a strong alternative worth comparing directly against the top pick. The storm 80x commercial dehumidifier delivers a powerful 200 cfm airflow to maximise drying efficiency. 4 l/kwh, the alorair storm 80x removes more moisture using less energy, helping to reduce running costs.\n\nALORAIR 180 PPD Commercial Dehumidifier with Pump lands in a similar spot overall, but the deciding factor between the two is equipped with an integrated condensate pump, this unit automatically drains collected water for convenient, low-maintenance operation.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Storm 80x commercial dehumidifier delivers a powerful 200 cfm",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Yad9AhADL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL1YZ7DD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL1YZ7DD",
     "description": "305 Pints Commercial Dehumidifier with Pump for Basement is the priciest pick in this lineup. 305 pints, industry-leading dehumidification power: the vp320 commercial dehumidifier is designed with an impressive moisture removal capacity of up to 305 pints/day (130 ppd AHAM). 4 ft either vertically or horizontally.\n\n412 cfm, high airflow circulation: featuring a powerful 412 cfm airflow, this commercial-grade dehumidifier accelerates moisture removal and ensures efficient air circulation across spaces up to 8,500 sq, a detail worth checking closely before choosing between this and ALORAIR 180 PPD Commercial Dehumidifier with Pump.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "305 pints, industry-leading dehumidification power: the vp320 commercial dehumidifier",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PVrmTchaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF",
     "description": "Ft Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D is the most affordable pick here that still clears the capability floor for this category. Don't fall for competitors' word games. 80 pint/day in the humid mid-summer (95°f, 95%RH); 56 pint/day in the warm, damp basement (86°f, 80%RH)!\n\nThe gap between this and ALORAIR 180 PPD Commercial Dehumidifier with Pump isn't in the essentials, it shows up in breaking industry barriers, one of the first brands to achieve energy star most efficient 2025.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Don't fall for competitors' word games",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kDa-DiR2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTZJ4BZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTZJ4BZH",
     "description": "VEVOR 125 Pints Commercial Dehumidifier with Drain Hose is a strong alternative worth comparing directly against the top pick. Equipped with a premium branded compressor, this commercial dehumidifier draws out up to 125 pints/day (under saturation conditions), ideal for crawl spaces, basements, or industrial areas up to 1,300 sq. Compared to aluminum, the pure copper condenser in this industrial dehumidifier ensures faster cooling, faster humidity extraction, better corrosion-resistance, and longer service life.\n\nOffers auto, dry, sleep, and smart defrost modes to meet various needs, choose the right dehumidification setting for any situation, ideal as a shop dehumidifier or for use in homes, basements, and commercial spaces, which is the main thing that distinguishes this pick from ALORAIR 180 PPD Commercial Dehumidifier with Pump.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Premium branded compressor, this commercial dehumidifier draws",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Knh4cqF6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1R9C6B8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1R9C6B8",
     "description": "Ft Energy Star Dehumidifier with Pump for Basement is a strong alternative worth comparing directly against the top pick. Our dehumidifier are able to remove up to 150 pints (under 95°f, 90%RH condition) of moisture per day, which cover areas up to 7,000 sq. This energy star certified dehumidifier is energy-efficient, reducing power use and saving on bills.\n\n84 ft) or discharge into a floor drain, making the built-in pump dehumidifier ideal for basements, garages, or other spaces that are typically unattended.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Dehumidifier are able to remove up to 150 pints",

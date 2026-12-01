@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QhFl9dwtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0039T13D2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0039T13D2",
     "description": "Kramer Electronics VP-728 9-Input ProScale Presentation Scaler/Switcher is the top pick in this comparison. The video fades to black and then the new input fades from black for smooth, glitch-free switching. Ultra stable picture-in-picture, picture-and-picture and split screen capability.\n\nKramer VS-411XS 4 x 1 4K HDR HDMI Intelligent Auto Switcher lands in a similar spot overall, but the deciding factor between the two is projector anywhere technology - horizontal & vertical geometry controls to compensate for off-axis projector placement.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Hqv (hollywood quality video) processing represents",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rXptaV7LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BDG8CN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BDG8CN5",
     "description": "Kramer VS-411XS 4 x 1 4K HDR HDMI Intelligent Auto Switcher is a strong alternative worth comparing directly against the top pick. Vs-411xs is an intelligent 4x1 automatic switcher for 4K HDR, HDMI video signals. Vs-411xs offers an intelligent switching experience with built-in maestro room control and the standard priority / last-connected switching function based on active video signal detection.\n\nSimple and powerful maestro room control - out-of-the-box configured room control for a typical meeting room setup, and intuitive user interface enables you to fully control your meeting room, a detail worth checking closely before choosing between this and Kramer Electronics VP-728 9-Input ProScale Presentation Scaler/Switcher.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Vs-411xs is an intelligent 4x1 automatic switcher",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31UR2xApWcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CK90VE4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CK90VE4",
     "description": "Kramer Electronics 16x1 Hdmi Switcher is the priciest pick in this lineup. The unit can store a default edid settings in non-volatile memory from the output allowing convenient and reliable connection to the source. Dual mode - PC and dvd modes selectable by input.\n\nAgainst Kramer Electronics VP-728 9-Input ProScale Presentation Scaler/Switcher, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Max data rate - 2.25gbps",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513c1YvwDxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3",
     "description": "Tenveo 4K60FPS HDMI Video Switcher Mixer is a strong alternative worth comparing directly against the top pick. Tenveo pc500 - a professional live streaming video mixer switcher, integrates video encoding, multi-channel switching, ptz/NDI camera control, multi-camera live streaming, real-time monitoring and USB recording. Tenveo pc500 supports 4ch flexible inputs - video input: 4*HDMI inputs(2*HDMI with 4k60fps), 4*SDI inputs, 1*USB input(pgm recording/video playback/file loading/uvc input, NDI.\n\n0 type-c)and ip streaming which are srt, RTMP, rtsp and NDI, a detail worth checking closely before choosing between this and Kramer Electronics VP-728 9-Input ProScale Presentation Scaler/Switcher.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "𝐓𝐞𝐧𝐯𝐞𝐨 𝐌𝐮𝐥𝐭𝐢-𝐅𝐮𝐧𝐜𝐭𝐢𝐨𝐧 𝐕𝐢𝐝𝐞𝐨 𝐌𝐢𝐱𝐞𝐫 𝐒𝐰𝐢𝐭𝐜𝐡𝐞𝐫",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Y7bs9fmZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPFR47YB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPFR47YB",
     "description": "FoMaKo 4K HDMI Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. 3 video out, 2x HDMI+1 uvc streaming. Audio mixing/delay adjustment+alc, 4 HDMI + 2 mic inputs with independent channel control (volume, mix, delay).\n\n1 plug and play streaming, a detail worth checking closely before choosing between this and Kramer Electronics VP-728 9-Input ProScale Presentation Scaler/Switcher.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Multi-signal 4K all-in-one switcher",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416ojTtXYiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V",
     "description": "Osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. The osee gostream deck video switcher comes with 4 HDMI inputs and 2 HDMI outputs, allowing you to connect four different media sources and two displays for multiview and monitoring. The osee gostream deck video switcher features various audio control buttons and adjustable knobs.\n\nSide by side with Kramer Electronics VP-728 9-Input ProScale Presentation Scaler/Switcher, the real difference worth noting is this live streaming video switcher can simultaneously stream to 3 platforms like youtube, facebook, zoom, or any RTMP server via the ethernet port.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Rich connection ports",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bMCiM-aUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC",
     "description": "Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher is a strong alternative worth comparing directly against the top pick. Includes 4-camera multiview; cut, mix, dip, wipe, and dve transitions; luma, linear, chroma, and pattern upstream keys; downstream keyer; and a built-in 6-input, 2-channel audio mixer. Multicamera live streaming to the internet or broadcast applications.\n\n5mm stereo analog audio; 1 x rj45 ethernet ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Feature rich",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B59uhOiGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRSBH11T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRSBH11T",
     "description": "Mixer Plus Compact Video Switcher 4 HDMI with 4''Built-in Screen is the most affordable pick here that still clears the capability floor for this category. The multi view (mv) feature allows users to monitor all input sources simultaneously on a single display.\n\nSet next to Kramer Electronics VP-728 9-Input ProScale Presentation Scaler/Switcher, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Ultra-compact &build in screen",

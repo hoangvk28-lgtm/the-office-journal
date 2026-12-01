@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RhZg60gLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7P6HH3M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7P6HH3M",
     "description": "1” Touchscreen Tablet is the top pick in this comparison. Find a free meeting room fast and book in seconds. The integrated red/green lightbar is visible down the corridor, so you know if a room’s free without knocking.\n\nAgainst Elite Screens ezCinema 2, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Instant room booking",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eDSeUBq8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HYJ7C6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HYJ7C6N",
     "description": "Elite Screens ezCinema 2 is a strong alternative worth comparing directly against the top pick. 95-Inch diagonal, 16:9 aspect ratio. 1 gain front projection material.\n\n1” Touchscreen Tablet, both cover the basics equally well, what actually separates them is scissor-backed permits screen to deploy and retract effortlessly.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Projection screen size",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11+jRpKjB0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXGWLQNB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXGWLQNB",
     "description": "1\" Touchscreen is a strong alternative worth comparing directly against the top pick. Designed for seamless integration with video conferencing systems through network connectivity for efficient meeting control. Features an intuitive touch-based control panel for easy navigation and meeting management.\n\n1” Touchscreen Tablet is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Designed for seamless integration with video conferencing systems through network connectivity for efficient meeting control",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31D+evmrYDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096Z3G257?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096Z3G257",
     "description": "Glory Star Nebula Glow 10\" Meeting Room Touchscreen Computer w/programmable LED is a strong alternative worth comparing directly against the top pick. 0ghz peak frequency for iot integrations. Nebula glow is equipped with a vibrant programmable LED light bar, allowing you to customize the device's appearance.\n\n1” Touchscreen Tablet is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Powered by quad core arm cortex a55@2.0ghz peak frequency for iot integrations",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21ouMuVflzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXN6M15V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXN6M15V",
     "description": "7H-952000085 Meeting Room Touch Controller with PoE Connectivity is the priciest pick in this lineup. Professional meeting room touch controller with intuitive interface for seamless meeting management and room control. Features power over ethernet (poe) capability allowing single-cable installation for both power and network connection.\n\n1” Touchscreen Tablet isn't in the essentials, it shows up in sleek graphite finish complements modern meeting spaces while maintaining a professional appearance.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Touch controller",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xj4qqfJbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096Z1DQJD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096Z1DQJD",
     "description": "Glory Star Nebula Glow Plus 10\" Meeting Room Touchscreen with programmable LED is a strong alternative worth comparing directly against the top pick. 4w power consumption, plastic ABS with black color.\n\n1” Touchscreen Tablet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Powered by android 12 and equipped with dualcore cortex-a72 up to 1.8ghz",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21CckbbzDhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WXFDDKQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WXFDDKQ",
     "description": "Joan 6 Pro Gray: Seamless Calendar Integration is a strong alternative worth comparing directly against the top pick. Pro, an e-paper conference room booking display, seamlessly syncs with your company calendar (workspace, exchange, office 365, and icalendar). No need for complicated installations!\n\n1” Touchscreen Tablet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Seamless meeting room management",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OZHD+kc3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HHM3JTX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HHM3JTX8",
     "description": "8 inch Interactive Digital Signage is a strong alternative worth comparing directly against the top pick. Advanced projected capacitive touch technology supports 10-point multi-touch with <5ms response time. Powered by the rk3588 quad‐core processor, 4gb ram, and 64gb rom, this digital signage runs android 11 smoothly.\n\n1” Touchscreen Tablet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "23.8\" Fhd display for diverse applications",

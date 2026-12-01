@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "16,995",
     "imageUrl": "https://m.media-amazon.com/images/I/31DkFSvNqcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074F1S194?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074F1S194",
     "description": "The Cubii JR1 suits a small desk setup where tracking matters: it is compact, runs on batteries so there's no cord to route, and syncs strides, distance and calories to the Cubii app over Bluetooth.\n\nIt has 8 levels of manual magnetic resistance, an 18-inch stride and an LCD display, and weighs 25.4 lb.\n\nIts limit is capacity: at 150 lb, it has the lowest maximum user weight here, well below the 250 to 300 lb ratings of most alternatives. Check that figure before anything else.",
     "specs": [
       "Resistance: magnetic, 8 levels",
@@ -69,7 +69,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "13,037",
     "imageUrl": "https://m.media-amazon.com/images/I/41nUSNrhBsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07MWV1JD7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07MWV1JD7",
     "description": "The Sunny SF-E3872 is the simplest to get going: it ships fully assembled, with 8 levels of belt-drive magnetic resistance and a monitor showing time, speed, calories and distance.\n\nSunny describes a pedal path shaped to keep knees clear of the desk. It weighs 25 lb and is rated for users up to 250 lb, a higher ceiling than the more expensive Cubii JR1.\n\nThere's no Bluetooth or app, and at the time of writing it was not quite the cheapest model here; the Stamina E1000 and LifePro FlexStride Plus were listed slightly lower.",
     "specs": [
       "Resistance: magnetic belt drive, 8 levels",
@@ -101,7 +101,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "14,492",
     "imageUrl": "https://m.media-amazon.com/images/I/41JiOhdbeAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000VICRO8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000VICRO8",
     "description": "The Stamina InMotion E1000 stands apart because it works in two positions: seated under a desk, or standing, for example at a counter. It was also the lowest-priced model here at the time of writing.\n\nIt has 8 levels of magnetic resistance, forward and reverse pedaling, an electronic monitor and müüv app support, and is rated for users up to 250 lb at 24 lb in weight.\n\nThe dual-mode design adds some bulk compared with a pure under-desk unit, and its tracking is more basic than the Cubii models' Bluetooth app.",
     "specs": [
       "Resistance: magnetic, 8 levels",
@@ -134,7 +134,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,190",
     "imageUrl": "https://m.media-amazon.com/images/I/51US1sTPFcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07MBQ19Z2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07MBQ19Z2",
     "description": "The DeskCycle Ellipse is the better fit for larger shoe sizes: its extra-large, adjustable pedals are the largest here, on a steel frame with 8 levels of magnetic resistance that DeskCycle describes as ranging from very easy to hard.\n\nIts 6-function LCD sits on a separate stand, so the display stays visible without being in the way of your feet. DeskCycle describes operation as whisper-quiet.\n\nAt 30 lb it is the heaviest model here, which makes it less convenient to move, and the display stand takes a little extra space.",
     "specs": [
       "Resistance: magnetic, 8 levels",
@@ -166,7 +166,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "4,649",
     "imageUrl": "https://m.media-amazon.com/images/I/41hebifahuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HPPBPLT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HPPBPLT",
     "description": "The LifePro FlexStride Plus offers the most for its price on paper: a 300 lb maximum user weight, Bluetooth app tracking and a two-year warranty, at under $120 at the time of writing.\n\nIts LCD shows time, distance, strides, RPM and calories, and the box includes a floor mat, a tether strap, a yoga band and wheel stoppers. It weighs 28.7 lb.\n\nIt has 8 resistance levels, fewer than the Cubii GO or Total Body V2, and you may not need every accessory.",
     "specs": [
       "Resistance: magnetic, 8 levels",
@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "455",
     "imageUrl": "https://m.media-amazon.com/images/I/41EDJQKKTML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNS5CWPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNS5CWPG",
     "description": "The Cubii GO is designed to move: built-in wheels and a double telescoping handle let you roll it between rooms, and its aluminum frame keeps it manageable.\n\nIt has 10 levels of magnetic resistance and uses what Cubii calls a ZeroGravitii flywheel, designed for quiet operation. It is rated for 300 lb and syncs to the Cubii app.\n\nIt was the most expensive model here at the time of writing, and it has less buyer feedback than the JR1. If it will stay under one desk, the LifePro offers the same weight rating for about half the price.",
     "specs": [
       "Resistance: magnetic, 10 levels",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "470",
     "imageUrl": "https://m.media-amazon.com/images/I/41TNvYE+McL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNYC5SDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNYC5SDX",
     "description": "The Cubii Total Body V2 is the only model here that adds upper-body work: a resistance-band pulley system lets you train your arms alongside the pedaling.\n\nIt has 12 levels of magnetic resistance, the widest range here, an LCD display and alloy steel construction. Cubii rates it for users up to 300 lb and up to 7 feet tall.\n\nThe pulley hardware gives it a larger footprint than pedal-only units, and it costs more than the entry models.",
     "specs": [
       "Resistance: magnetic, 12 levels",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "976",
     "imageUrl": "https://m.media-amazon.com/images/I/41-ppoSRPiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085DBBQM9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085DBBQM9",
     "description": "The Exerpeutic 2000M is a different kind of product: an electric motor moves the pedals, so the motion is passive rather than something you drive yourself.\n\nA hand-held remote on a 6-foot cord sets speed and an automatic 15-minute timer without bending down. The foldable pedals have adjustable straps and can be used for arms as well as legs, and a floor mat is included. It is rated for users up to 286 lb.\n\nPassive movement is not the same as a pedaling workout, and it needs a power outlet near your desk.",
     "specs": [
       "Drive: electric motor",

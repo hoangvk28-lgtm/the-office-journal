@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nn-LFdpML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSGQH5ST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSGQH5ST",
     "description": "AmazingSpark 2 Pcs 11 x 17 Inch Expandable Tabloid Size Document Folder is the top pick in this comparison.\n\nAgainst 30 Pack Magnetic Sign Holder 11 x 17 with Adhesive Back, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Multi-pack organization solution",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DYe7tbLtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2SJFJN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2SJFJN4",
     "description": "30 Pack Magnetic Sign Holder 11 x 17 with Adhesive Back is the top-tier pick in this comparison. Our magnetic picture frames use a strong adhesive back for a one-time application on smooth surfaces. Strong hold on smooth surfaces - our magnetic picture frame 11 x 17 sticks securely to clean, dry, flat surfaces like glass or wood.\n\nSide by side with AmazingSpark 2 Pcs 11 x 17 Inch Expandable Tabloid Size Document Folder, the real difference worth noting is durable & reusable design - built to last: no peeling or loosening.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Magnetic picture frames use a strong adhesive back for a one-time application on smooth surfaces",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414SGlBoG7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T5KCTWM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T5KCTWM",
     "description": "NIUBEE 11x17 Acrylic Sign Holder Wall Mount Clear Poster Frame 3 Pack is a strong alternative worth comparing directly against the top pick. Easy to install clear acrylic sign holder with powerful 2-sided adhesive strips. Multiuse clear wall mount frames holds signage, notice, flyer, menus, schedule, advertisement, photos, children's arts.\n\nWeighing this against AmazingSpark 2 Pcs 11 x 17 Inch Expandable Tabloid Size Document Folder, mount to any flat surface such as doors, wood, glass, walls, metal, plastic on portrait position ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Easy to install clear acrylic sign holder with powerful 2-sided adhesive strips",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gvhBef8EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CYCPVJS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CYCPVJS",
     "description": "12 Pcs Magnetic Signs Holder is a strong alternative worth comparing directly against the top pick. This magnetic sign holder made of double layer soft sturdy clear PVC, and self-adhesive and magnet backing, it is waterproof and moisture-proof. The magnetic signs backside is both self-adhesive and magnetic.\n\nSet next to AmazingSpark 2 Pcs 11 x 17 Inch Expandable Tabloid Size Document Folder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Flexible & sturdy",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41maRSATTAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWC8BVKG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWC8BVKG",
     "description": "Acrylic Sign Holder 11x17 Vertical is a strong alternative worth comparing directly against the top pick. 1⃣Two installation methods adhesive tape stick to the wall without drilling holes or hanging wall mount sign holder by using scerews. 2⃣Easy to replace no need to remove the frame from the wall, it is convenient to insert and remove the paper from our sign holders.\n\nWeighing this against AmazingSpark 2 Pcs 11 x 17 Inch Expandable Tabloid Size Document Folder, 4⃣High quality our wall sign holder is made of top-quality acrylic ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "1⃣Two installation methods adhesive tape stick to the wall",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uh6M3YhyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2SKTSR1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2SKTSR1",
     "description": "5 Pack Magnetic Sign Holder 11 x 17 with Adhesive Back is a strong alternative worth comparing directly against the top pick. Our magnetic picture frames use a strong adhesive back for a one-time application on smooth surfaces. Strong hold on smooth surfaces - our magnetic picture frame 11 x 17 sticks securely to clean, dry, flat surfaces like glass or wood.\n\nAmazingSpark 2 Pcs 11 x 17 Inch Expandable Tabloid Size Document Folder lands in a similar spot overall, but the deciding factor between the two is durable & reusable design - built to last: no peeling or loosening.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Magnetic picture frames use a strong adhesive back for a one-time application on smooth surfaces",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11iEahwUi2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FGAD53S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FGAD53S",
     "description": "Lion Design-R-Line Poly Oversized Project Envelope is the best-value option in this roundup, priced lowest without a real capability gap.\n\nAmazingSpark 2 Pcs 11 x 17 Inch Expandable Tabloid Size Document Folder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Hook and loop closure",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RfMPmcdnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2V6TTHH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2V6TTHH",
     "description": "MaxGear Magnetic Sign Holder 11 x 17 is a strong alternative worth comparing directly against the top pick. The 11 x 17 sign holder is made of soft and durable PVC material for easy viewing, the strong magnetic border design allows you to quickly insert and replace paper. Our magnetic display frame has adopted self-adhesive permanent tape on the back which is not easy to fall off.\n\nThe soft and durable PVC material protects the paper from dust, water, or moisture, a detail worth checking closely before choosing between this and AmazingSpark 2 Pcs 11 x 17 Inch Expandable Tabloid Size Document Folder.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Magnetic sign holder",

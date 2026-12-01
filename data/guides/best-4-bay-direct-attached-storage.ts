@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rmuqxnscL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y3WDHLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y3WDHLD",
     "description": "5-inch SATA bays gets a stable, independent connection up to 80TB total (4x20TB) over a single 10Gbps USB-C port.\n\nDrives ship empty and mount individually, JBOD-style, not hardware RAID. Tool-free trays, a locking key, a Kensington slot, and a 92mm active-cooling fan round out a build meant for 24/7 desk use, backed by a 1-year warranty extendable to 2 years.",
     "specs": [
       "4x 3.5in bays, 10Gbps USB-C",
@@ -158,7 +158,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21z94zz6wGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTTL9R7Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTTL9R7Z",
     "description": "2 Gen 2's 10Gbps link, and supports drives up to 30TB each for 120TB total.\n\nIt's explicitly 4 individual disks with no RAID function, using TerraMaster's tool-free Push-Lock tray design and hot-swap support. An intelligent temperature-controlled fan plus sound-absorbing panels cut noise up to 50% versus the prior generation, dropping under 21dB(A) in standby.",
     "specs": [
       "4-bay, up to 1,016MB/s combined",
@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310l7keevAS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K4RC7X9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K4RC7X9",
     "description": "5-inch SATA bays, connected via USB Type-C for use as either standalone external storage or QNAP NAS backup expansion.\n\nQNAP is explicit about a real limitation: the TR-004's storage pool cannot be combined into a connected NAS's own pool, and drives can only migrate between TR-004 units, not to a different NAS model, a genuine gotcha worth knowing before buying it purely as NAS expansion.",
     "specs": [
       "4x 3.5in bays, hardware RAID 0/1/5/JBOD",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VaMoSo3VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3GSSCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3GSSCX",
     "description": "0 at up to 5Gbps under UASP, with hot-swap and tool-free tray installation.\n\nThe company is upfront that its 2-inch cooling fan runs around 40-50 decibels, a real noise consideration for a desk setup, and this is explicitly a DAS unit with no RAID or NAS function, drives mount individually with a stable DC 12V power adapter.",
     "specs": [
       "4-bay, 2.5/3.5in, up to 80TB total",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uunv0w7TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYCJJQFL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYCJJQFL",
     "description": "2 Type-C port for daisy-chaining, on top of 4 SATA bays supporting up to 128TB total (4x32TB) over a 10Gbps USB-C connection.\n\nDual built-in fans activate automatically at 48°C, and each of the 4 bays has an independent ON/OFF power switch for hot-swapping without powering down the whole unit. WAVLINK includes phone and email support with a 12-month warranty.",
     "specs": [
       "4-bay, up to 128TB, 4K@60Hz HDMI",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kWVoXPWgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXPD9J6X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXPD9J6X",
     "description": "Unlike CENMATE's non-RAID 4-bay model, this version adds a genuine hardware RAID controller (JMS567+JMB393 chip) supporting 8 modes: RAID 0/1/3/5/10, CLONE, LARGE, and NORMAL, switched via a physical toggle and reset-button sequence rather than software.\n\n0 plus an ESATA output for an alternate connection path, at up to 5Gbps. CENMATE notes macOS has no RAID software support for this unit and warns that switching RAID modes can cause data loss, back up first.",
     "specs": [
       "4-bay hardware RAID, 8 modes, up to 80TB",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wHCBQoDhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4QJZL6X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4QJZL6X",
     "description": "0 interface matched to SATA 6Gbps drives.\n\nA built-in 150W power supply avoids a bulky external adapter even with 4 high-consumption mechanical drives running simultaneously, and an 80mm silent cooling fan with front/rear vents handles sustained heat load. A tray-less design with an independent safety lock secures drives against accidental ejection.",
     "specs": [
       "4-bay RAID, 8 modes, up to 88TB",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310Pc7YY3gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H11KXCL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H11KXCL",
     "description": "5-inch SATA drives with a useful offline drive-to-drive Clone function that works without a connected computer.\n\nLED indicators display clone progress in real time during the standalone copy process, and trayless drive insertion keeps setup tool-free when the dock is powered off, with an external power adapter for stable multi-drive operation.",
     "specs": [
       "4-bay, USB 3.0, 5Gbps",

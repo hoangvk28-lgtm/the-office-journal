@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xeZ+0INnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNRFK21L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNRFK21L",
     "description": "What sold us on LONGER RAY5 40W Laser Engraver is simple. Powerful cutting & ultra-fast engraving the longer ray5 40w features an advanced laser-enhancement 40w high-power module, delivering exceptional cutting performance. Upgraded control system & precise engraving results ray5 40w is equipped with longer’s upgraded 32-bit motherboard for faster processing, smoother performance, and greater stability during long operation.\n\nBottom line: Vivid colors & higher efficiency built-in 256-color palette brings your engraving projects to life with vibrant, detailed, and realistic results. Comprehensive safety protection equipped with multiple safety features, including protective glasses, motion protection, temperature control, and an emergency stop switch. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Powerful cutting & ultra-fast engraving the longer ray5 40w features",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Xz-SgweL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8",
     "description": "Creality Falcon 10W Laser Engraver Machine is the pick that surprised us most in this lineup. The creality falcon 10w laser engraver and cutter machine delivers an effective power of 72w, effortlessly cutting through 12mm wood boards and 5mm black acrylic in one pass. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.\n\nThis cutter and engraver machine has an anti-uv filter acrylic on the end of the laser module, which can reduce 97% of ultraviolet rays, effectively preventing it from harming you and your eyes. The laser engraving machine compatible with lightburn (win 7 / win 8/ win 10/win xp system) and lasergrbl (window /mac /linux system). Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Creality falcon 10w laser engraver and cutter machine delivers an effective",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RuPX4PQcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL",
     "description": "There's a real reason ATOMSTACK 20W Laser Engraver made this list. Powerful & precise」the atomstack a20 pro v2 laser engraver features an advanced, independently developed motherboard for enhanced power, intelligence, and stability. Easy assembly & safety」the atomstack a20 pro v2 features an integrated linear guide motion structure for quick assembly and high precision, extending the machine's lifespan.\n\nOn top of that, Easy to use」support for multifunctional human-computer interaction via type-c or USB stick enhances versatility. Exceptional service」with a lifespan of up to 10000 hours and low maintenance costs, the atomstack a20 pro v2 is backed by 24/7 customer service and lifetime technical support. A strong contender once you look past the headline spec.",
     "specs": [
       "Powerful & precise」the atomstack a20 pro v2 laser engraver features",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PpoP+4MVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW8S2D6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW8S2D6Y",
     "description": "CREALITY FALCON 10w Laser Engraver earns its spot here for one clear reason: The laser engraver provides 10000mw output power and laser class 4, which can cut a 12 mm wood board or 3mm black acrylic in one pass at a speed up to 10000mm/min. The laser engraver machine can be assembled in 10-20 minutes.\n\nIt doesn't stop there either. The creality rotary kit pro offers a range of functions, accommodating objects of various shapes with its adjustable jaws. Compatible with lasergrbl and lightburn, support a variety of systems, including windows and macos. That combination alone makes it worth a second look.",
     "specs": [
       "Laser engraver provides 10000mw output power and laser class 4, which",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jVS2ozdpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS242VMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS242VMG",
     "description": "What sold us on Woxcker Laser Engraver 10W 300mm Large Engraving Working Area Class 1 10000mW is simple. It is fully enclosed for eye protection(with machine cover & laser cover), and the machine automatically stops when the lid is opened to prevent accidental laser exposure. The cover on the laser engraving machine offers several key benefits.\n\n01mm square focus for high-precision engraving. The laser engraving machine delivers high efficiency with a speed of 20,000mm/min, significantly reducing engraving time. A strong contender once you look past the headline spec.",
     "specs": [
       "Is fully enclosed for eye protection(with machine cover & laser cover),",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415FCnZzHeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFGQPKNM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFGQPKNM",
     "description": "What sold us on CREALITY FALCON A1 White 10W Laser Engraver is simple. Ready to use straight out of the box. Unlock your creative potential with the graphic outline extraction feature.\n\nIt doesn't stop there either. The laser engraver machine, equipped with a pre-calibrated HD camera, offers you a full-frame view of the engraving area, allowing you to effortlessly lock onto the object you wish to engrave. This engraving machine utilizes a dual-door enclosed design. That combination alone makes it worth a second look.",
     "specs": [
       "Ready to use straight out of the box",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513EFBhydHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTJYHFQW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTJYHFQW",
     "description": "LONGER B1 48W Laser Cutter and Engraver punches above its price tier. Experience the power with the longer laser cutter's formidable 40000mw output. Boasting a cutting velocity of 36,000 millimeters per minute, this laser engraver stands out for its efficiency, enabling swift completion of projects and a notable boost in productivity.\n\nAdd to that Equipped with an air-assist pump managed by lightburn software, the laser b1 ensures heightened precision and quality in every cut. Unlock the full potential of your longer b1 laser engraving machine with the laserburn app. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Experience the power with the longer laser cutter's formidable 40000mw output",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mfoxuHiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD",
     "description": "What sold us on Longer RAY5 20W Laser Engraver is simple. Longer ray5 20w laser engraver enables faster and more efficient engraving and cutting tasks, saving customers time and costs. 1mm compressed beam laser head and precise rails.\n\n5-inch color touch screen, allowing customers to conveniently monitor engraving progress, adjust engraving speed, and execute other operations. The laser engraving machine is suitable for a wide range of materials such as cutting 25mm wood and 35mm acrylic, cutting 0. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Longer ray5 20w laser engraver enables faster and more efficient engraving",

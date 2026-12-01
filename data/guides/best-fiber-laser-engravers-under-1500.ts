@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416MUlW7KtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5X5HR3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5X5HR3R",
     "description": "001mm accuracy, backed by three selectable resolution options of 2K, 4K, and 8K, giving finer control over detail than a single fixed-resolution engraver would allow. Its dual red light positioning system streamlines focusing and alignment before each job, and its detachable structure lets it work beyond a traditional workbench setup.\n\nIt supports both WIFI and USB connections alongside LightBurn compatibility, and its documented ability to mark over 30 different colors on stainless steel and titanium goes beyond basic single-tone engraving.\n\nBest for buyers who want genuine high-speed precision engraving with flexible connectivity at the lowest price in this comparison.",
     "specs": [
       "20W fiber laser, up to 15000mm/s",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-RtJl7USL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPFXR74T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPFXR74T",
     "description": "Its 110x110mm working area is deliberately sized for this power level, since the listing notes an oversized area at 20W can distort engraving quality rather than improve it.\n\n5D metal engraving, deep engraving, and even light metal sheet cutting, and it's compatible with LightBurn while also including free proprietary software on a USB drive as a backup option.\n\nBest for buyers who want a compact, lighter desktop unit without giving up deep-engraving capability.",
     "specs": [
       "20W fiber laser, up to 10000mm/s",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WN1mM1JbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW8HWRBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW8HWRBX",
     "description": "This is the only pick in this comparison that functions as both a desktop and a handheld fiber laser marker, and it ships with two interchangeable lenses, 110x110mm and a much larger 200x200mm, giving it more working-area flexibility than any fixed-lens competitor. Its package bundle includes a foot switch, positioner, ruler, safety goggles, and even sample steel plates and paperboard for test engraving right out of the box.\n\nIt supports both LightBurn and the included EzCad2 software, and its automatic lifting mechanism and emergency switch add safety features the fixed desktop-only picks don't specifically call out.\n\nBest for buyers who need the flexibility to switch between desktop precision work and handheld marking on larger or awkwardly shaped items.",
     "specs": [
       "20W fiber laser, 0-15000mm/s",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xK6Q6DiyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7BZNVCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7BZNVCS",
     "description": "This upgraded G2 variant expands the working area to 150x150mm, a larger engraving surface than the standard G2's 110x110mm at the same 20W power and 15000mm per second top speed. Its electric lifting column removes the need for manual height adjustment entirely, a real convenience upgrade over a screw-adjusted focus mechanism.\n\nIt keeps the same three resolution options, dual red light positioning, and WIFI/USB/LightBurn compatibility as the standard G2, meaning the extra cost buys working area and lifting convenience specifically, not different core engraving capability.\n\nBest for buyers who need to engrave larger items or batches and don't want to reposition material as often.",
     "specs": [
       "20W fiber laser, up to 15000mm/s",

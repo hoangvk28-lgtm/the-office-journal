@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,542",
     "imageUrl": "https://m.media-amazon.com/images/I/41lX2RvlrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07R659J8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07R659J8Z",
     "description": "Both numbers give you something concrete to compare against other fans rather than relying on a vague quiet claim.\n\nSpecific CFM and DBA figures instead of vague marketing claims. On price, it's actually priced above GSCOLER X1 USB Cooling Fan, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No adjustable speed control, runs at a single rated RPM.",
     "specs": [
       "120mm x 120mm x 25mm",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "73",
     "imageUrl": "https://m.media-amazon.com/images/I/41DGdx-u6QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQMP5ZF8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQMP5ZF8",
     "description": "The listing explicitly names Mini PC among its intended devices, along with routers, PS5, and streaming boxes.\n\nOn the other side, Shock pads help but the housing is described as ABS plastic, less durable than metal-framed alternatives.",
     "specs": [
       "130mm x 130mm x 48.6mm",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.9",
     "reviews": "22",
     "imageUrl": "https://m.media-amazon.com/images/I/41B3e-6btEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJJ6P1FT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJJ6P1FT",
     "description": "This 120mm fan includes a 3-speed switch (low, medium, high), letting you dial down noise for light use and increase airflow for sustained workloads on the same device. Eight rubber shock-absorbing feet aim to reduce vibration buzz, a detail smaller fans in this list don't mention.\n\nOn the other side, No stated CFM or DBA figures to compare directly against the Wathai or GSCOLER.",
     "specs": [
       "120mm fan",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "225",
     "imageUrl": "https://m.media-amazon.com/images/I/41dzDJ+4mTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ24T3KM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ24T3KM",
     "description": "This listing includes two 120mm fans for total, useful if you want to cool both intake and exhaust sides of a Mini PC setup, or simply want a spare. Eight anti-vibration feet and a 3-speed controller are included on each unit. The real tradeoff against that pick: No specific CFM or DBA figures published.",
     "specs": [
       "120mm fan x2",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "2,005",
     "imageUrl": "https://m.media-amazon.com/images/I/41ylokGU3jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ZY7X4CR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ZY7X4CR",
     "description": "This is two 40mm fans on one USB cord, small enough to tuck into a tight gap next to a Mini PC rather than sitting as a large freestanding unit. The listing notes some audible noise at higher speeds given the small fan size, which is a fair tradeoff for the compact footprint.\n\nOn the other side, No specific CFM or DBA rating published.",
     "specs": [
       "40mm x 40mm x 25mm fans, dual",
@@ -332,7 +332,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,146",
     "imageUrl": "https://m.media-amazon.com/images/I/31OMXsv3wWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CNJ4DYX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CNJ4DYX",
     "description": "AC Infinity states specific figures for this fan, 12 CFM airflow and 18 DBA noise, at a compact 40mm size that fits in a small gap beside a Mini PC. Dual-ball bearings are rated for a 67,000 hour lifespan, notably longer than several other picks here.\n\nOn the other side, Small size limits how much heat it can move from a larger Mini PC chassis.",
     "specs": [
       "40mm x 40mm x 20mm",
@@ -361,7 +361,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,149",
     "imageUrl": "https://m.media-amazon.com/images/I/41cEKT7EI6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071JB9WYB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071JB9WYB",
     "description": "It's a reasonable low-risk way to test whether directed airflow near your Mini PC's vents makes a noticeable difference before spending more. The real tradeoff against that pick: Lowest airflow figures of any pick in this guide. On the other side, Requires care not to exceed the 5V/1A input rating.",
     "specs": [
       "40mm fan",

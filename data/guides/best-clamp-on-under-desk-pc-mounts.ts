@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "396 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31eCcCtZEoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHF5W87B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHF5W87B",
     "description": "\\n\\nLeg-clamping generally distributes the swinging load differently than a desktop-edge clamp, worth considering if you're specifically concerned about incidental bumps against a mounted tower.\n\nIt leads this comparison on the strength of its balance between price and disclosed capacity, and it's worth weighing directly against the VIVO Adjustable Clamp before deciding.\n\nOn the other side, Verify your desk leg shape and thickness are compatible.",
     "specs": [
       "Clamps to desk leg, not desktop edge",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8 stars from Amazon ratings",
     "reviews": "12 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31doCXKzW0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF95FV2V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF95FV2V",
     "description": "Set against the VIVO Adjustable Clamp, the tradeoff here comes down to price versus disclosed weight capacity, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Desktop-edge clamp, 3.5-7.8 inch range",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "83 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31MLrg3bEyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ4PF7Q7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ4PF7Q7",
     "description": "\\n\\nAt the higher price point in this guide, verify the clamp's contact points against any integrated cable trays or under-desk drawers before finalizing placement, since a wide clamp footprint can conflict with built-in desk features.\n\nRelative to the VIVO Adjustable Clamp, this pick leans toward a different priority, whether that's a higher capacity rating, a lower price, or a mounting method suited to a different install situation.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "Fits 14.5-22.4 inch tall towers",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "54 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416Qk72eERL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCY4Q147?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCY4Q147",
     "description": "\\n\\nAs a leg clamp, it's less likely to risk desk-tipping than a desktop-edge clamp on a lighter desk, since the load transfers through the leg's own structural point rather than levering against the desktop edge.\n\nCompared with the TooCust Adjustable Under Desk PC Mount above, this pick trades some of that pick's proven track record for a different balance of price and capacity, worth weighing against your own priorities.\n\nOn the other side, Verify desk leg shape and thickness compatibility.",
     "specs": [
       "Clamp-on leg design",

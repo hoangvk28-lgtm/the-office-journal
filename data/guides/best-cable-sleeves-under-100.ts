@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51cq1f1527L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVLC32X2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVLC32X2",
     "description": "Tatuo 151 ft Braided Cable Sleeve Expandable Wire Sheathing(Blue, Black) is the top pick in this comparison. 7 ft in length per roll, 151 ft in total, comes with 240 pieces of heat shrink tubings, sufficient quantity and different sizes can meet your different demands. These braided wire loom are flexible, convenient and practical, can protect and prolong the life of wires, easy to install.\n\nSet next to Klyeola 2Pcs Spiral Cable Protector, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "What you will get",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ns-GPLydL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1R91Z6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1R91Z6R",
     "description": "Klyeola 2Pcs Spiral Cable Protector is the best-value option in this roundup, priced lowest without a real capability gap. Made from flexible tpu, this spiral cable protector resists bites, bends, and daily wear, offering reliable coverage for your wires against pet chewing and friction.\n\nWeighing this against Tatuo 151 ft Braided Cable Sleeve Expandable Wire Sheathing(Blue, Black), just wind the spiral sleeve directly onto your cord, no clips, adhesives, or cutting needed ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Package including",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MuTmJBgIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GJX59XC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GJX59XC",
     "description": "Uxcell Heat Shrink Tubing is a strong alternative worth comparing directly against the top pick. 55~+105°C (-67°f~221°f) ; voltage rating: 1000v.\n\nTatuo 151 ft Braided Cable Sleeve Expandable Wire Sheathing(Blue, Black) covers similar ground, though 1Pcs x heat shrink tubing is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Before shrink dia",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YFmQhyuPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJLXR826?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJLXR826",
     "description": "YOUBO 10ft PET Braided Cable Sleeve 3/8 inch(10mm) Wire Protector Cable wrap is a strong alternative worth comparing directly against the top pick. The pet braided sleeve is crafted from pet material and advanced precision weaving technology. The braided cable sleeve provides a quick, convenient, and time-saving solution to neatly arrange your wires.\n\nAgainst Tatuo 151 ft Braided Cable Sleeve Expandable Wire Sheathing(Blue, Black), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Pet material",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qaIm7GnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DQSMVFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DQSMVFN",
     "description": "2ft White Cord Wrap is a strong alternative worth comparing directly against the top pick. 06\" gauge ldpe plastic, which provides a degree of cord protection, d-line spiral wrap also has good resistance to resistance oils/lubricants, acids & alkalis.\n\n2ft length (can be scissor cut) ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Wrap by hand - for ease-of-use d-line wire wrap",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y2z-saVqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKLT3PYZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKLT3PYZ",
     "description": "CableGeeker Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. 3 inches​​) easily cuts to your exact length with scissors. ​​ Features a reversible black/white design.\n\nThe gap between this and Tatuo 151 ft Braided Cable Sleeve Expandable Wire Sheathing(Blue, Black) isn't in the essentials, it shows up in ​​ Solve tangled cable chaos behind desks, tvs, or entertainment centers in seconds!.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Customizable size & branching",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fCAmVaroL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWMMGDFZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWMMGDFZ",
     "description": "Gasbye Dual Hose Portable Air Conditioners is the top pick in this comparison. Quiet cooling at just 45db, operating at a low noise level of around 45db, this portable air conditioner provides quiet and comfortable cooling that won’t disturb your conversations, tv time, relaxation or bedtime. Backlit remote for easy nighttime use, plus a display off feature that turns off the top panel lights for undisturbed sleep.\n\nWeighing this against Hisense 8,000 BTU DOE/SACC (10,000 ASHRAE) Portable Air Conditioner Dual Hose &, if you purchased our portable air conditioner based on a statement in our listing and feel it doesn't meet your expectations after use, you can directly contact gasbye support for a full refund or free replacement ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Powerful cooling for large rooms, this 12,000 BTU SACC (8,300 BTU",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11GnmMSKD-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9LM6CJD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9LM6CJD",
     "description": "Hisense 8,000 BTU DOE/SACC (10,000 ASHRAE) Portable Air Conditioner Dual Hose & is the most affordable pick here that still clears the capability floor for this category. 8,000 BTU doe/SACC (10,000 ASHRAE). 3-in-1 operation - enjoy cooling, dehumidifying, and fan mode with our versatile 3-in-1 portable air conditioner.\n\nDual-hose technology - dual hose technology provides faster, more efficient cooling and consistent room temperatures, which is the main thing that distinguishes this pick from Gasbye Dual Hose Portable Air Conditioners.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "8,000 BTU doe/SACC (10,000 ASHRAE)",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31v+CC4UhyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKBG6LT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKBG6LT",
     "description": "Gasbye Dual Hose Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. 6 ceer rating verified by doe, representing the pinnacle of energy efficiency in its market. Inverter mode reduces the compressor's frequency to 50% load within 2 mins, lowering noise to about 45db.\n\nGasbye Dual Hose Portable Air Conditioners covers similar ground, though a typical 10,500 BTU SACC portable ac can draw around 1,300 watts at full power is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "10,500 BTU SACC(14000 BTU ASHRAE 128) portable air conditioner",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O9kgQPtHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS9YVXH1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS9YVXH1",
     "description": "Gasbye Dual Hose Portable Air Conditioner is the priciest pick in this lineup. The package includes two 20-inch window brackets and one 10-inch window bracket. In most cases, portable acs do not require manual drainage.\n\nAgainst Gasbye Dual Hose Portable Air Conditioners, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "10,500 BTU SACC(14000 BTU ASHRAE 128) portable air conditioner",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PKBfiaAGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8F1NGN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8F1NGN5",
     "description": "Temprium 16,000 BTU Inverter Dual Hose Portable Air Conditioner for Rooms is a strong alternative worth comparing directly against the top pick. Feel the difference in minutes. Designed for light sleepers and home offices.\n\nThe gap between this and Gasbye Dual Hose Portable Air Conditioners isn't in the essentials, it shows up in traditional portable acs cycle on and off, wasting power every time they restart.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Feel the difference in minutes",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312Bvn26R4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYDZR5RX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYDZR5RX",
     "description": "Midea 13,000 BTU Dual Hose Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Dual hose portable air conditioner delivers up to 60% faster cooling than single-hose units, using separate intake and exhaust hoses to cool rooms quickly and efficiently. Maintains neutral air pressure to evenly circulate cool air while helping keep out heat, dust, and allergens for more consistent and comfortable indoor cooling.\n\nGasbye Dual Hose Portable Air Conditioners lands in a similar spot overall, but the deciding factor between the two is inverter portable ac delivers up to 53% energy savings vs.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Dual hose cooling for faster performance",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FU+A5qhZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJZKWRCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJZKWRCG",
     "description": "ZAFRO Smart Inverter Portable Air Conditioners is a strong alternative worth comparing directly against the top pick. Say goodbye to manual draining with the self evaporating condensate system. Designed for peaceful environments, this quiet portable air conditioner operates at as low as 42 decibels, quieter than normal conversation.\n\nGasbye Dual Hose Portable Air Conditioners lands in a similar spot overall, but the deciding factor between the two is take full control with smart zafro app and remote, our portable air conditioner allowing you to adjust temperature, switch modes, or set schedules from anywhere.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Zafro smart inverter portable air conditioners is powered",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412KIoonZ1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4HZGCTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4HZGCTL",
     "description": "SereneLife 12000 BTU Inverter Portable Air Conditioner with Wi-Fi is a strong alternative worth comparing directly against the top pick. This portable ac and heater delivers 12,000 BTU cooling with 3 modes: cool, fan, and dehumidifier. Ideal as an air conditioner for bedroom or office use, this unit features a dual hose exhaust system and dc inverter technology for faster cooling, improved airflow, and efficient operation.\n\nGasbye Dual Hose Portable Air Conditioners covers similar ground, though control your portable ac units for rooms remotely with the serenelife app or use the feather-touch LED panel and remote is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Portable ac and heater delivers 12,000 BTU cooling",

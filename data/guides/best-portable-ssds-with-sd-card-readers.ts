@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "SanDisk's Extreme delivers reliable 1050MB/s speed with IP65 durability, a strong standalone destination drive for photos and video offloaded from a separate SD card reader.\n\nReliable destination drive for offloaded camera media. On price, it's actually priced above Samsung T7 Portable SSD 1TB Titan Gray, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Sustained speed can dip once cache fills.",
     "specs": [
       "2TB capacity",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "Samsung's T7 offers a slim, lightweight standalone SSD well suited to a minimal field kit alongside a compact separate card reader.\n\nOn the other side, 1TB may be limiting for large video libraries.",
     "specs": [
       "1TB capacity",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "2,340 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31HBU-HAxoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M",
     "description": "Transcend's ESD310 includes both USB-C and USB-A connectors, useful flexibility when your separate card reader and computer use different connector types.\n\n2 Gen2 tier, not the fastest available.",
     "specs": [
       "1TB capacity",

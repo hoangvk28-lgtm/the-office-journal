@@ -114,7 +114,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lHCOc4OrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7M592CC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7M592CC",
     "description": "The SG2452LP is a fully managed 48-port switch integrating with TP-Link's Omada SDN platform for centralized remote configuration, AI-assisted features, and Zero Touch Provisioning across a whole network, not just this one switch.\n\nIt stays fanless despite full management capability and carries a 5-year warranty, longer than TP-Link's usual 3-year term, alongside a formal signatory commitment to CISA's Secure-by-Design cybersecurity pledge.",
     "specs": [
       "48-port Omada SDN managed",
@@ -141,7 +141,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Y8GW4ubPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092CK2366?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092CK2366",
     "description": "The TL-SG3452P delivers 48 PoE+ ports with a substantial 384W total budget, 4 SFP slots, and full L2+ management including static routing, integrating with TP-Link's Omada SDN platform for centralized network control.\n\n1X RADIUS authentication, an enterprise-grade feature set backed by a 5-year warranty.",
     "specs": [
       "48x PoE+ @384W, L2+ managed",
@@ -168,7 +168,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31encuYh-vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0823H5HLZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0823H5HLZ",
     "description": "The GS348PP delivers 380W of PoE+ budget across 48 ports (24 PoE-capable) with dynamic allocation, in the same fanless zero-configuration design as NETGEAR's smaller unmanaged switches, just scaled to 48-port density.\n\nIt's a straightforward high-density PoE expansion for buyers who don't need management features but do need serious port count and power budget for a large camera or AP fleet.",
     "specs": [
       "48 ports, 24x PoE+ @380W total",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lxC50M8UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQM8Z5WV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQM8Z5WV",
     "description": "YuanLey's largest switch delivers 48 PoE+ ports with an 800W total power budget and a 56Gbps switching capacity, plus 2 SFP uplink ports for connecting routers or NVRs at Gigabit speed, IP30-rated with an industrial fan for a wide -10°C to 55°C range.\n\nThe 8K MAC address table supports large device counts, and 4KV lightning protection guards against damage in less controlled electrical environments, all while staying plug-and-play unmanaged.",
     "specs": [
       "48x PoE+ ports @800W total, 2 SFP uplinks",

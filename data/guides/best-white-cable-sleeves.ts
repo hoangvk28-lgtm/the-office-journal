@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TfSAjlzmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GPFDL1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GPFDL1K",
     "description": "Delamu Cord Hider is the strongest all-around choice here. Delamu tv cord hider is super easy to set up. Use the delamu wall cord hider for home office essentials, a cord covers for 2-4 wires on wall that will make your house look neat, to hide and organize conspicuous cords in your home and office.\n\nWeighing this against CrocSee Cable Management Sleeve, delamu tv cord hiders are not just empty words ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Passing the ul94 v-0 rating test",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GP-c93cCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B592CMH9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B592CMH9",
     "description": "CrocSee Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. 1/2 Inch; length: 10 feet; can hold 3 to 4 cables at a time. Easy to wrap around wires and a tight curl keeps the wires from coming out; no more tangled cords and wires.\n\nAgainst Delamu Cord Hider, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/2 Inch; length: 10 feet; can hold 3 to 4 cables",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hrgP5OpVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTT4JYRK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTT4JYRK",
     "description": "Yecaye TV Cord Hider is a strong alternative worth comparing directly against the top pick. Good for length for tv walls! Easy to use in tight spaces!\n\nWeighing this against Delamu Cord Hider, large capacity for 3-4 wires! Ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Bye bye messy tv wires",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FvNTtfDYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDWHQ9F2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDWHQ9F2",
     "description": "Pangda Braided Wire Loom 1/4 is the premium option here, positioned above the rest on price. 1/4, 1/2, 3/8 Inch; total length: 300 feet; color: white; and the diameter can be enlarged by 50 percent, made from pet material, durable and sturdy. Our wire protector tubing is designed to wrap your cords to protect and prolong the life of wires, easy to use, and bring much convenience in organizing wires.\n\nSet next to Delamu Cord Hider, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/4, 1/2, 3/8 Inch; total length: 300 feet; color: white",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GBQwI3Z6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PFB4HDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PFB4HDT",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nDelamu Cord Hider is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GBQwI3Z6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PFB7334?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PFB7334",
     "description": "Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nAgainst Delamu Cord Hider, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/2\"",

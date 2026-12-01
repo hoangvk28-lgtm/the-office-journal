@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KndorRMIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGY39N1P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGY39N1P",
     "description": "ZJKXJH Desk Privacy Panel is our overall pick in this lineup. In addition to our standard options, we offer custom sizing tailored to your needs. Constructed from 2cm-thick dual-layer polyester fiberboard and finished with a wear-resistant fabric covering.\n\nSide by side with VIVO Dark Gray Clamp-on 60 x 24 in Privacy Panel, the real difference worth noting is it is a tool for boosting productivity and minimizing external distractions.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "In addition to our standard options",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MyIJ8y2rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4N5QKC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4N5QKC1",
     "description": "VIVO Dark Gray Clamp-on 60 x 24 in Privacy Panel is a strong alternative worth comparing directly against the top pick. This 60” x 24” desk privacy panel is well suited to dividing open work areas and limiting distractions, allowing you to be with your coworkers while also enjoying your own space. A great way to increase productivity is to block unnecessary distractions, and this divider has you covered.\n\n4” in thickness) for a secure, yet flexible setup ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Clamp-on/screw-in privacy panel",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oQSZfsCZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXVL2QPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXVL2QPV",
     "description": "HJLKDYM Under Desk Privacy Panel is a strong alternative worth comparing directly against the top pick. This steel under desk privacy panel fully blocks unwanted views while delivering a sleek, finished look. Crafted from high-quality, lightweight steel with a black finish, this desk modesty panel offers superior durability.\n\nThis under desk shield enables tool-friendly installation, which is the main thing that distinguishes this pick from ZJKXJH Desk Privacy Panel.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Full privacy & professional look",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51f8UJYPG6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06WRTKKD1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06WRTKKD1",
     "description": "Regency Fusion Modesty Panel for 60 in. Desk- Black is a strong alternative worth comparing directly against the top pick. Brings stability, kneespace privacy and style to fusion desks and tables. Designed to attach seamlessly to a fusion 60-inch long desk or training table.\n\nWeighing this against ZJKXJH Desk Privacy Panel, constructed of a sturdy metal with a stylish black finish to match any decor ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Brings stability, kneespace privacy and style to fusion desks and tables",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61A+SxVfnKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCSDQ3N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCSDQ3N",
     "description": "Lianart Perforated Metal Sheet is a strong alternative worth comparing directly against the top pick. 6Mm thick solid black perforated metal sheet with anti-corrosion coating for indoor and outdoor dual-use. Flexible metal panel supports cutting, splicing, and bending to match your custom size demands.\n\nZJKXJH Desk Privacy Panel is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "0.6Mm thick solid black perforated metal sheet with anti-corrosion coating for indoor and outdoor dual-use",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411MnnLIR8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06WVDMWD7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06WVDMWD7",
     "description": "Regency Fusion Modesty Panel for 66 in. Desk- Black is a strong alternative worth comparing directly against the top pick. Designed to attach seamlessly to a fusion 66-inch long desk or training table. Backed by a 10-year limited manufacturer's warranty.\n\nZJKXJH Desk Privacy Panel is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Brings stability, kneespace privacy and style to fusion desks and tables",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ff7hcQQYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY1FW4XY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY1FW4XY",
     "description": "Tegeme 71\" Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt is a strong alternative worth comparing directly against the top pick.\n\nAgainst ZJKXJH Desk Privacy Panel, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "All-in-one privacy cable organization",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AeNw1NJDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWDCV4T1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWDCV4T1",
     "description": "Tegeme 55\" Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt is the best-value option in this roundup, priced lowest without a real capability gap.\n\nSet next to ZJKXJH Desk Privacy Panel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "All-in-one privacy cable organization",

@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/316j7WYjfbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYMRCQ7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYMRCQ7X",
     "description": "Explicitly rated at 4K@144Hz, well beyond the choppier 30Hz some budget switches quietly cap out at, appropriate for buyers wanting smooth 4K motion.\n\nExplicitly rated 4K@144Hz for smooth motion, well beyond 30Hz choppiness. On price, it's actually priced above UGREEN HDMI KVM Switch 1 Monitor 2 Computers, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Use a certified cable to actually achieve the full rated performance.",
     "specs": [
       "2 monitors, 2 computers",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41K5Wvne7oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26",
     "description": "An 8K@60Hz rating means 4K performance sits comfortably within this switch's bandwidth headroom, genuine confidence 4K runs at a smooth 60Hz rather than a choppier lower refresh rate.\n\n0 KVM Switch for 2 Computers Share.\n\nOn the other side, Single monitor only, not suited for a dual-display setup.",
     "specs": [
       "1 monitor, 2 computers",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZrB2w7oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR",
     "description": "Explicitly documented 4K@60Hz across two simultaneous monitors, clear specs avoid the ambiguity some budget switches leave around actual achievable refresh rate.\n\nOn the other side, Higher price than a single-monitor switch.",
     "specs": [
       "2 monitors, 2 computers",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ",
     "description": "A low-cost switch explicitly rated at 4K@60Hz, not the choppier 30Hz some cheaper switches quietly cap out at without clear labeling.\n\nThe real tradeoff against that pick: Lower rating than higher-priced picks, verify current reviews.\n\n0 ports for reasonable peripheral switching. On the other side, Use a certified cable to actually achieve the full rated performance.",
     "specs": [
       "1 monitor, 2 computers",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ll9M3dnWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H",
     "description": "The absolute lowest price point in this guide, explicitly documented at 4K@60Hz rather than leaving refresh rate ambiguous.\n\n0 KVM Switch 2 Port HDMI.\n\n0 connectivity for peripheral switching. On the other side, Build quality less proven than higher-priced alternatives.",
     "specs": [
       "1 monitor, 2 computers",

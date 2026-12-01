@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TSw8iFcfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFXN155H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFXN155H",
     "description": "5-Gallon 2 Peak HP Portable Wet/Dry Vacuum is the top pick in this comparison. Equipped with balanced top handle to clean up small messes on the go! Easily pick up wet and dry messes at 2 peak hp, as well as blow away debris with a quick conversion.\n\n0 Peak HP Micro Wet/Dry Vac, the real difference worth noting is the tough polypropylene tank is constructed to last.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Compact and portable",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zoNIe97VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GQVKYBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GQVKYBQ",
     "description": "0 Peak HP Micro Wet/Dry Vac is a strong alternative worth comparing directly against the top pick. 0 peak hp motor under its hood. This wet vac is great for quick wet or dry pick up jobs in your home, garage, workshop or vehicle.\n\n5-Gallon 2 Peak HP Portable Wet/Dry Vacuum, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Lightweight and portable",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hwji9pb7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67",
     "description": "KMM Handheld Car Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. The electric vacuum cleaner features a built-in 4000mAh battery with a fast-charging port. With just one-click disassembly, you can easily empty the dust cup and clean the vacuum.\n\n5-Gallon 2 Peak HP Portable Wet/Dry Vacuum, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Rechargeable battery & fast charging",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41caUeZotIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BCT1CRYS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BCT1CRYS",
     "description": "Koblenz WD-2L Wet Dry Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. 0 peak hp motor on this small shop vacuum delivers 60 CFM of airflow through a 2-gallon polypropylene tank. Clean the whole car without moving the vacuum: the 10-foot cleaning reach on this car vacuum cleaner gets under seats, between cushions and into the trunk without moving the unit.\n\n5-Gallon 2 Peak HP Portable Wet/Dry Vacuum, the real difference worth noting is one machine for the kitchen, garage and car: kitchen spills.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Sucks up spills and debris without losing power",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e9V04eq6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ",
     "description": "BLACK+DECKER dustbuster Cordless Handheld Vacuum is a strong alternative worth comparing directly against the top pick. #1 Brand in hand vacuums* - tackle messes big and small with convenient solutions that make cleaning easy by design. High performance - banish dirt and debris with high-powered suction that helps optimize performance.\n\n5-Gallon 2 Peak HP Portable Wet/Dry Vacuum, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "#1 Brand in hand vacuums* - tackle messes big",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a2M5wyEZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8J6N8CV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8J6N8CV",
     "description": "BLACK+DECKER Shop Vacuum Wet and Dry is a strong alternative worth comparing directly against the top pick. 5 lb, can be easily hung on the wall, its 10 ft clean range (6 ft cord and 4 ft hose) is enough for daily use in house, workshop and garage, without unplugging the vac. 5 Peak hp vacuum motor provides powerful suction to easily clean up the wet and dry messes in daily life, relying on a steady airflow of 60 CFM.\n\n5-Gallon 2 Peak HP Portable Wet/Dry Vacuum, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Strong suction",

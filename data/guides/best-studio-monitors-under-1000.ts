@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NDVJev8DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088VSBV65?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088VSBV65",
     "description": "(2) JBL 305P MkII 5\" 2-Way Active Powered Studio Reference Monitors Speakers is the top pick in this comparison. (2) 305p mkii 5 2-way powered studio reference monitor monitoring speaker. Mkii’s patented image control waveguide delivers precise, immersive sound with a wide sweet spot, ideal for music production and podcasting.\n\nAgainst Yamaha HS4 Powered Studio Monitor in Black, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: dual 41-watt class-d amplifiers in the 305p mkii ensure dynamic range and deep bass via a 5-inch woofer and slip stream port, well suited to cinematic sound design.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "2) 305p mkii 5 2-way powered studio reference monitor monitoring",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OQGK9VHmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKTR88Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKTR88Y7",
     "description": "Yamaha HS4 Powered Studio Monitor in Black is the most affordable pick here that still clears the capability floor for this price tier. 5\" cone woofer and 1\" dome tweeter. 60 hz - 22 khz frequency response (-10 db).\n\nSet it next to (2) JBL 305P MkII 5\" 2-Way Active Powered Studio Reference Monitors Speakers and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: 26 w and above 26 w output power.\n\nThis fits best if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "2-way bass-refiex powered speaker with 4.5\" cone woofer and 1\"",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fY2ymSB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C88ZB3D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C88ZB3D9",
     "description": "5 Active Near and is built around trusted studio-quality sound, positioning it for under 1000 buyers specifically.\n\nPOWERFUL, DISTORTION-FREE SOUND is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1000, though as with any audio equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "TRUSTED STUDIO-QUALITY SOUND",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xYkt80p2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDHGHK8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDHGHK8V",
     "description": "3, White and is built around multiple inputs, positioning it for under 1000 buyers specifically.\n\nHIFI BOOKSHELF SPEAKERS is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1000, though as with any audio equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Multiple INPUTS",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O1fry8OcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KXVYGSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KXVYGSF",
     "description": "5\" Wired Studio Monitors Pair and is built around latency free wired connection - engineered, positioning it for under 1000 buyers specifically.\n\nStudio-Grade Sound - Upgrade your built-in computer is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1000, though as with any audio equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Latency Free Wired Connection - Engineered",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3180Q36LZLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZZ5ZZY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZZ5ZZY",
     "description": "5\" Woofers, Tone Knob, Black and is built around sold as a pair, sized for desks, positioning it for under 1000 buyers specifically.\n\nHear your mix or stream the way is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1000, though as with any audio equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Sold as a pair, sized for desks",

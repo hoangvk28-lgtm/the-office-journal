@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "4,006 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XTooEFbuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9H3PDSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9H3PDSY",
     "description": "The RESPAWN 900 in fabric is the most complete no-wheels recliner here: a fixed base that swivels 360 degrees, a backrest that reclines independently to 135 degrees, and a separate pull-out footrest.\n\nA cup holder and accessory pouch keep a drink and controller within reach, and the five-year warranty is among the longest here. It is also widely reviewed.\n\nIt is rated for 275 lb, lower than the BOSSIN or Dowinx, and it costs more than the fixed-base VITESSE and BOSSIN at the time of writing.",
     "specs": [
       "Base: fixed, 360° swivel",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "4,006 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41lK3VGFgWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RFNH2TX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RFNH2TX",
     "description": "This is the RESPAWN 900 with bonded leather instead of fabric: the same fixed swivel base, 135-degree independent recline, pull-out footrest, 275 lb rating and five-year warranty.\n\nThe leather-look finish suits a media room and wipes clean more easily than fabric.\n\nIt is the most expensive chair here, about $65 more than the fabric version at the time of writing, and bonded leather tends to show surface wear sooner than fabric.",
     "specs": [
       "Base: fixed, 360° swivel",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars",
     "reviews": "931 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31VosJN1ELL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLG8H23J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLG8H23J",
     "description": "The RESPAWN 800 is a simpler RESPAWN: a pedestal base that swivels and rocks back to 117 degrees, with flip-up armrests that make it easy to get in and out.\n\nIt keeps the high back, lumbar support, 275 lb rating and five-year warranty, and costs about $100 less than the 900 fabric at the time of writing.\n\nThere is no footrest or deep recline, and buyer feedback is a little weaker than for the 900.",
     "specs": [
       "Base: pedestal, 360° swivel",
@@ -130,7 +130,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "1,081 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41D2R048f6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0824S18C9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0824S18C9",
     "description": "The BOSSIN is the pick for reclining flat: a sofa-style chair on a fixed base that reclines from 90 to 180 degrees, rated for 400 lb, for about $140 at the time of writing.\n\nIt has thick PU leather, a built-in headrest and lumbar support, side storage pockets and tool-free assembly that BOSSIN says takes about eight minutes.\n\nPU leather is warmer than fabric, the sofa shape takes more floor space, and it does not swivel.",
     "specs": [
       "Base: fixed",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "3,914 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51fgMLstK5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WCTSX7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WCTSX7G",
     "description": "The VITESSE is the budget recliner: a racing-style chair on four non-marking plastic feet that reclines from 90 to 180 degrees, for about $125 at the time of writing, and it is widely reviewed.\n\nWaterproof PU leather wipes clean easily, and it includes a headrest, lumbar support and a side storage bag. VITESSE says assembly takes about 10 minutes.\n\nThe listed warranty is 120 days, far shorter than RESPAWN's five years, and there is no footrest.",
     "specs": [
       "Base: 4 non-marking feet",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "40 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-364WU9eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRQ388W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRQ388W",
     "description": "The Dowinx is the chair for the highest capacity here: 500 lb on a reinforced steel frame, with a fixed base.\n\nIt adds dual shiatsu lumbar massage, a footrest, cup holder and side pouch, a cooling leather-and-fabric blend, and recline from 90 to 135 degrees.\n\nIt had few buyer reviews at the time of writing, and buyer feedback is a little weaker than for most chairs here.",
     "specs": [
       "Base: fixed",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars",
     "reviews": "8,705 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416YqWwMTFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYF75L59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYF75L59",
     "description": "The GTPLAYER floor rocker is the lightest and cheapest option: a one-piece 8.6 lb frame that sits on the floor and rocks within a range set by a built-in angle limiter.\n\nIt is easy to carry between rooms and tuck away, and it is widely reviewed.\n\nIt sits on the floor rather than at seat height, has no footrest, and is rated for 200 lb.",
     "specs": [
       "Type: floor rocker, one-piece",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "8,730 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21V0MDbosbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001T4XU1C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001T4XU1C",
     "description": "The Crew Furniture Classic Video Rocker is sized for kids and teens: a floor chair in PU leather and mesh that needs no assembly.\n\nAt 11 lb it is light enough for a child to move, and non-marking feet help protect floors. It is widely reviewed and well rated by buyers.\n\nIt is not built for adults, and the price varies on the listing, so check it before comparing.",
     "specs": [
       "Type: floor rocker",

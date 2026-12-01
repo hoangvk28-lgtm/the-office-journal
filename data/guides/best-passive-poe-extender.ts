@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51H1OHxiP-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F82YK6P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F82YK6P",
     "description": "1mm DC jacks, a wide voltage range for transforming non-PoE devices into PoE-enabled equipment at the lowest price in this comparison. Its 5-pair package includes both DC male and female ends, ten pieces total, covering multiple device setups from a single purchase.\n\nCompared to the Coaxuhf and LUORNG picks below, this one's higher 60V maximum voltage tolerance gives it broader compatibility across different device power requirements without needing to verify a narrower voltage window.\n\nBest for buyers who want the widest voltage compatibility and the most pairs per purchase at the lowest price.",
     "specs": [
       "Up to 60V DC compatibility, 5.5x2.1mm connectors",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4151MjS9d8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3L2M32P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3L2M32P",
     "description": "This kit's listing specifically states durable ABS housing with copper-core conductors and metal connectors, supporting clear signal transmission for devices up to 5 megapixels, a more detailed build quality disclosure than the other picks in this comparison. Its documented 30-meter (98ft) maximum transmission distance gives buyers a concrete distance expectation upfront.\n\n0A targets a narrower but common device voltage window for security and network applications.\n\nBest for buyers who want documented build materials and a concrete maximum transmission distance.",
     "specs": [
       "12V-48V DC range, optimal at 12V/1.0A",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31h8hliWOsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CNKX14C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CNKX14C",
     "description": "4A output with full Gigabit 1000Mbps data transfer, purpose-built for powering micro-USB devices like a Raspberry Pi 3B+ or security cameras without needing a nearby AC outlet. 3af/at compliant source, is a notably transparent safety disclosure not found on the other picks in this comparison.\n\nCompared to the wider-voltage passive picks above, this one specifically targets 5V micro-USB devices with full Gigabit speed rather than the 10Mbps limit typical of simple DC-jack passive splitters.\n\nBest for buyers powering a Raspberry Pi or other micro-USB device who need full Gigabit speed alongside power.",
     "specs": [
       "5V/2.4A output, full Gigabit 1000Mbps",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3136GQSauYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZ74M6WD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZ74M6WD",
     "description": "This kit's listing specifically states it uses idle lines in an existing network cable to power a network camera without modifying the wiring, a practical explanation of how the passive splitter works for a single-device setup. Its ABS and copper core wire construction is specifically noted for high temperature and high pressure resistance with flame retardancy.\n\nCompared to the 5-pair kits above, this one's single-pair package at the lowest price in this comparison suits a buyer who only needs to convert one device rather than purchasing a multi-pair kit they won't fully use.\n\nBest for buyers who only need to power a single device and want the lowest price for exactly one pair.",
     "specs": [
       "12V supply voltage, 5.5x2.1mm DC connector",

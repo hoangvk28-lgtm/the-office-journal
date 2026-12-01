@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 1,732 Amazon ratings",
     "reviews": "1,732 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3179Kj81G3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR",
     "description": "The slightly lower average rating relative to review volume is worth noting, likely reflecting the broad range of home network conditions this popular model is tested against.\n\nGenuine tri-band with real 6GHz radio. That said, slightly lower average rating than smaller-sample picks.",
     "specs": [
       "Genuine tri-band with 6GHz radio",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 647 Amazon ratings",
     "reviews": "647 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21jixzpoeiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK7Q5SCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK7Q5SCN",
     "description": "Rated for 2,500 sq ft and 100 devices, a larger coverage claim than the top pick, appropriate for a bigger home or higher device-count household at this tier.\n\nNETGEAR's established Nighthawk brand track record and gaming-focused tri-band marketing back this as a solid pick, though the higher price reflects the larger coverage and device-count rating.",
     "specs": [
       "Genuine tri-band, 9.3Gbps wireless speed",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 977 Amazon ratings",
     "reviews": "977 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31aDV5B5NkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB8X43KJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB8X43KJ",
     "description": "5G ports is a genuine differentiator at this tier, appropriate for a buyer with multiple wired multi-gig devices like a NAS, workstation, or additional switch to connect.\n\nINet's more technical, VPN-focused firmware appeals to buyers wanting deeper configuration control, verify MLO implementation maturity specifically for this chipset given per-vendor variation at this tier.",
     "specs": [
       "Genuine tri-band, 5×2.5G ports",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 472 Amazon ratings",
     "reviews": "472 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415NxCTrJpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8",
     "description": "Technically a BE9700, included here as a genuine step-up option offering the full 320MHz 6GHz channel width, addressing the very channel-width cap concern that limits some BE6500/BE9300-tier products.\n\nA 10G port is a real differentiator for a buyer with 10-gigabit internet or a 10GbE NAS setup, worth the modest price premium over standard BE9300 picks if that infrastructure matters to you.\n\nThe standout detail is that 10G port for 10-gigabit internet or NAS setups. Balancing that out, technically a step above BE9300 branding.",
     "specs": [
       "Genuine tri-band, full 320MHz 6GHz channel width",

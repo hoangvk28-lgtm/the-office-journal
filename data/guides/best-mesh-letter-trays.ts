@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519UVM73B6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY",
     "description": ", Use this desk file organizer to keep letter-size paper, file folders, documents, mail, bills, forms, and notebooks neatly separated for quick access during daily work or study.\n\nAgainst Marbrasse 6 Tier Paper Organizer Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "5-Tier paper organizer with handle",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61WfW0WLsqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG",
     "description": "Marbrasse 6 Tier Paper Organizer Letter Tray is a strong alternative worth comparing directly against the top pick. Unique portable handle design which makes the paper sorter organizer very convenient to move and place where you need it! 6-Tier layered design and large capacity make the paper organizer become an ideal choice for managing all kinds of letter-size letters, paper, books, bills, etc.\n\nSet next to Supeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "New upgrade design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nn5tT2dHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01NAPWVBI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01NAPWVBI",
     "description": "1InTheOffice Stackable Letter Tray is a strong alternative worth comparing directly against the top pick. Letter tray for office organization. Flat square-rounded edges offer a sleeker design.\n\nTray feet prevents slipping and scratching when put on top of desk, a detail worth checking closely before choosing between this and Supeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Letter tray for office organization",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kiCCrE6XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4CNW5NJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4CNW5NJ",
     "description": "AZFUNN Desk Metal Mesh Basket is the best-value option in this roundup, priced lowest without a real capability gap. This is a single-tier desktop organizer designed for classroom, categorizing and managing items such as documents, mail, memos, magazines, receipts, bills, materials and more. The file basket are made of fine mesh metal, die-cast in one piece, lightweight, and structurally robust for long-lasting use, with an industrial metal style.\n\nSupeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Single desk tray organizer",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NDib5+H6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FXPZRTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FXPZRTB",
     "description": "Pen- Mesh Desk Organizer is a strong alternative worth comparing directly against the top pick. 5\" x 11\" sized paper. Durable powder coat finish helps resist chipping or scratching, while the steel mesh design promotes airflow to reduce dust buildup.\n\nSet next to Supeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Each paper file tray measures 13.4\"l x 9.8\"w x",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HOYlKGjIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NKBP6ZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NKBP6ZL",
     "description": "Mind Reader Stackable Paper Tray is a strong alternative worth comparing directly against the top pick. Metal mesh trays hold letter-size documents and enhance organization in any workspace. Stack vertically or separate across different workspaces.\n\nSide by side with Supeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders, the real difference worth noting is great for organizing paperwork, folders, schoolwork, or incoming mail at home or office.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Sleek & functional design",

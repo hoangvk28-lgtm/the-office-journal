@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414jOZtueiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LGYSZX7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LGYSZX7",
     "description": "10 Pack Plastic Art Trays: 8 Color Sensory Trays for Kids Crafts & DIY Projects is the top pick in this comparison. Rich in color and well suited to kids crafts. 2 inch/28 x 21 x 3 cm (l x w x h).\n\nSet next to Rubbermaid Regeneration Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Colorful tray",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rveKpDq9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001603YQU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001603YQU",
     "description": "Rubbermaid Regeneration Letter Tray is a strong alternative worth comparing directly against the top pick. The newest wave in plastic! Holds a4 size documents and folders.\n\nAgainst 10 Pack Plastic Art Trays: 8 Color Sensory Trays for Kids Crafts & DIY Projects, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Newest wave in plastic",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ce-bj+KqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4DHJMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4DHJMF",
     "description": "Turn in Trays Classroom is a strong alternative worth comparing directly against the top pick. 34 \", with a small internal size, it is very suitable for classrooms and offices. Texture of material - pp resin raw material, clean without impurities, thickened material, durable, simple cleaning and strong load-bearing capacity.\n\n10 Pack Plastic Art Trays: 8 Color Sensory Trays for Kids Crafts & DIY Projects lands in a similar spot overall, but the deciding factor between the two is design - large capacity, anti-skid handle, basket can be stacked, hollowed out and breathable.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Size - 13.58 \"x 10.23\" x 3.34 \"",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rQ8vqtkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0052L7KNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0052L7KNC",
     "description": "Officemate Recycled Desk Tray is a strong alternative worth comparing directly against the top pick. Stores papers and documents to keep them organized. Stackable to reduce desk clutter.\n\n10 Pack Plastic Art Trays: 8 Color Sensory Trays for Kids Crafts & DIY Projects is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Stores papers and documents to keep them organized",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416gIoISqVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT16Y1D4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT16Y1D4",
     "description": "ShineMe Plastic Paper Trays for Classroom is the priciest pick in this lineup. 6in which suit for standard a4 papers to lay flat without curling. You will receive 6 pack plastic book bins in different colors for better identification.\n\n10 Pack Plastic Art Trays: 8 Color Sensory Trays for Kids Crafts & DIY Projects is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "A4 paper lay flat size",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NmQmqbziL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S",
     "description": "4 Pack Stackable Paper Trays for Letter Documents is a strong alternative worth comparing directly against the top pick. These trays are stackable, allowing you to maximize vertical space on your desk or workspace, keeping your documents organized without taking up too much room. Made from high-quality materials, these trays are designed to withstand daily use while maintaining their shape and functionality, ensuring long-lasting organization.\n\n10 Pack Plastic Art Trays: 8 Color Sensory Trays for Kids Crafts & DIY Projects is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Space-saving design",

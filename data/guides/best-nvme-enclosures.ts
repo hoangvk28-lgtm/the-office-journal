@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a55TE8WML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8",
     "description": "Flip-open, tool-free design presses the aluminum lid's thermal pad directly against the SSD for better heat transfer than slide-in enclosures. 2 Gen 2), no SATA support.\n\nReinforced ABS frame with an aluminum alloy top keeps the drive protected while staying slim enough for travel. No drivers or external power needed, works across laptops, desktops, and gaming handhelds.\n\n2 NVMe Enclosure for one main reason. Thermal pad presses directly against the SSD for better cooling than slide-in designs. 2 NVMe Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 10Gbps ceiling limits it against 40/80Gbps enclosures.",
     "specs": [
       "10Gbps USB 3.2 Gen 2",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XU4Tlu8WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM",
     "description": "2 Gen 2, with a tool-free buckle design for M/B+M key NVMe SSDs in 2230/2242/2260/2280 sizes up to 8TB. Ships with an extra silicone case for added protection.\n\nBuilt-in short-circuit and over-current protection guards the SSD during transfers. 2 Gen 2 cable, and it does not support SATA NGFF or MSATA drives.\n\n2 Gen 2 cable to hit 10Gbps.",
     "specs": [
       "10Gbps USB 3.2 Gen 2, RTL9210 chip",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31d715Y4x5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D53K7HK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D53K7HK9",
     "description": "The budget sibling in UGREEN's 10Gbps lineup, built around the same RTL9210 chip for UASP/TRIM support, 2230/2242/2260/2280 NVMe compatibility up to 8TB, and an aluminum case with a thermal pad that maintains contact with the case for heat dissipation.\n\nNotably it explicitly does not support SSDs with a pre-installed heatsink, unlike some competitors, so check your drive before buying. Comes with an extra silicone sleeve for portability.",
     "specs": [
       "10Gbps USB 3.2 Gen 2, RTL9210 chip",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CsE0tQN9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ24GHC7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ24GHC7",
     "description": "2 SATA (5Gbps, ~450MB/s) drives in the same tool-free case, for M-Key and B+M Key SSDs up to 4TB in 2230/2242/2260/2280 sizes.\n\nShips with a professional heatsink-cooling vest plus thermal silicone for heat dissipation, and a rubber fastener holds the SSD firmly so it doesn't pop loose during travel. Does not support B-Key-only SATA/NGFF drives.\n\nThe real tradeoff against that pick: 4TB capacity ceiling is lower than NVMe-only competitors. 2 SATA drives in one enclosure.\n\nOn the other side, Does not support B-Key-only SATA drives.",
     "specs": [
       "10Gbps NVMe or 5Gbps M.2 SATA, dual protocol",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JHbCBZxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3",
     "description": "Built around the ASM2464PD chip for up to 3600MB/s over USB4/Thunderbolt 3/4 (Thunderbolt 4 cable and device required to hit the full speed), with a double-sided fin design plus a three-dimensional cooling system that UGREEN says delivers several times the heat dissipation of standard enclosures, entirely fanless.\n\nSupports 2230/2242/2260/2280 NVMe SSDs up to 8TB, but not SSDs with a pre-installed heatsink or SATA NGFF/MSATA drives. UGREEN notes some thicker SSDs may need a thinner thermal pad swapped in to fit properly.\n\nOn the other side, Some thicker SSDs need a thinner thermal pad swap to fit.",
     "specs": [
       "40Gbps via ASM2464PD, USB4/TB3/TB4",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NrjkgBHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS",
     "description": "Rated up to 3,900MB/s over USB4 or 2,700MB/s over Thunderbolt 3/4, with backward compatibility down to USB-C 20/10/5Gbps ports.\n\nUnlike Sabrent's fanless 10Gbps model, this one adds an integrated active cooling fan to sustain performance during large transfers. Optimized for PCIe Gen4 x4 SSDs like Sabrent's own Rocket 4 Plus line, works on both Windows and macOS with no drivers.\n\nOn the other side, Fan adds some operating noise versus fanless competitors.",
     "specs": [
       "Up to 3,900MB/s USB4 / 2,700MB/s TB3-4",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ErAAidH4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y",
     "description": "2 Type-C, bus-powered with no external adapter needed.\n\nThe ultra-slim aluminum case with ABS frame keeps it travel-friendly, and Sabrent rates real-world transfers up to 1000MB/s with a fast NVMe drive. A straightforward pick when you need SATA compatibility that the NVMe-only Sabrent models lack.\n\nThe real tradeoff against that pick: No 2230 size support, unlike Sabrent's NVMe-only model.\n\nOn the other side, 10Gbps ceiling versus Sabrent's 40Gbps options.",
     "specs": [
       "10Gbps USB 3.2, NVMe + SATA dual protocol",
@@ -397,7 +397,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FFGZjaabL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07MNFH1PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07MNFH1PX",
     "description": "A dual-protocol enclosure for NVMe PCIE and SATA M-Key/B+M SSDs in 2242/2260/2280 sizes, built around the RTL9210B controller for UASP/TRIM support at up to 10Gbps over USB-C, recommended specifically with USB-C Gen 2 or Thunderbolt 3 hosts for full speed.\n\nShips with two thermal pads, both USB-C and USB-A cables, and a screwdriver, plus a blue transfer-status indicator. The aluminum alloy shell handles heat dissipation while keeping the unit slim and portable.\n\nOn the other side, Bus-powered only, no active cooling for sustained heavy loads.",
     "specs": [
       "10Gbps USB-C, RTL9210B chip",

@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "6 to 19 inches, the largest explicitly confirmed upper limit in our research pool, though it stops short of a genuine 20-inch statement. Its documented 44 degree Celsius temperature drop in 90 seconds is a strong claim worth trusting for a very large, hot-running laptop.\n\nLargest explicitly stated range we found. On price, it's actually priced above AICHESON Laptop Fan Cooling Pad 15 Fans for Up to 18 inch Gaming Laptops, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, High price.",
     "specs": [
       "15.6-19 inch stated range (largest verified in our pool)",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51guAQmVBSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP58Z4CP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP58Z4CP",
     "description": "5 inches, this is a large, verified surface even though it does not reach the full 20-inch mark. Fifteen fans provide strong airflow appropriate for an extreme-sized gaming laptop.\n\nOn the other side, RGB lighting adds cost some buyers won't need.",
     "specs": [
       "Explicitly stated up to 18 inch, 18.5in pad diagonal",

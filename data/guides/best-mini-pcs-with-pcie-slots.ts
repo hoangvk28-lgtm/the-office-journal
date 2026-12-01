@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "7 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51U8oEw1c+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G39HV95T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G39HV95T",
     "description": "A genuine workstation-class chassis appropriate for buyers wanting real internal PCIe expansion capability alongside a powerful 24-core, 24-thread processor.\n\nWorkstation-class chassis designed for internal expansion. On price, it comes in below GMKtec AI Mini PC Ultra 9 285H, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Premium price reflecting the workstation-class processor and chassis.",
     "specs": [
       "Intel Core Ultra 9 285HX, 24C/24T",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "910 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41HU4lDWnjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6988Y89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6988Y89",
     "description": "On the other side, Higher price reflecting the powerful base system.",
     "specs": [
       "Intel Ultra 9 285H (Turbo 5.4GHz)",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "320 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31JqVzrFvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7F3FLDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7F3FLDN",
     "description": "A more accessible price for buyers wanting expansion-adjacent capability via OCuLink without the premium base-system pricing of the top picks.\n\nOn the other side, Verify lane count and generation for your intended use.",
     "specs": [
       "Intel Ultra 5 125U (up to 4.3GHz)",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ydc8fgeIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLJQW1RD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLJQW1RD",
     "description": "A genuine HS-class Ryzen 7640HS appropriate for buyers wanting a well-balanced base system with potential expansion capability at a more moderate price.\n\nThe real tradeoff against that pick: Verify the exact expansion interface before assuming internal PCIe slot capability.\n\nOn the other side, Verify lane count and clearance for your intended use.",
     "specs": [
       "AMD Ryzen 7640HS (HS-class)",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "7 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21j26jIVLGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G32PTF92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G32PTF92",
     "description": "A powerful barebone Ryzen AI 9 HX370 with a high review rating, appropriate for buyers wanting to fully configure their own system alongside verified expansion capability.\n\nOn the other side, Verify the exact expansion interface details for this specific listing.",
     "specs": [
       "AMD Ryzen AI 9 HX370, 12C/24T",

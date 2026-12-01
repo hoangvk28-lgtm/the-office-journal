@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gfSSTEAmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJV5S52N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJV5S52N",
     "description": "InnoGear Mic Arm Microphone Boom Arm Cable Management for Blue Yeti is the strongest all-around choice here. The boom arm is fully adjustable in 135° back and forth, and 180° up and down, easy to adjust in multiple directions silently. 3 inches extension riser for extra height.\n\n5 pounds is what tips the choice one way or the other.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Cable management channels",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31C2qzlwYlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9LZZL5R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9LZZL5R",
     "description": "BAISHUN Microphone Boom Arm is the best-value option in this roundup, priced lowest without a real capability gap. Built with high-quality aluminum alloy and advanced suspension springs, this microphone boom arm keeps your mic firmly in place. Enjoy ultimate flexibility with 210-degree rotation at the top and 135-degree rotation on each arm.\n\n16 inches thick, with non-slip pads to protect your desk from scratches, which is the main thing that distinguishes this pick from InnoGear Mic Arm Microphone Boom Arm Cable Management for Blue Yeti.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Professional-grade stability",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AGn3nj5XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9NZV938?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9NZV938",
     "description": "Frgyee Mic Boom Arm is a strong alternative worth comparing directly against the top pick. 5in/80cm high riser, well suited to overhead mic stand setups. Sturdy construction - the overhead microphone stand uses thickened, heavy duty steel for its riser and stand.\n\nWeighing this against InnoGear Mic Arm Microphone Boom Arm Cable Management for Blue Yeti, full range motion - mount this desk mic arm on your desktop edge ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Extra high extension riser - this overhead desk mic",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GCSlEfb9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS6411MB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS6411MB",
     "description": "TODI Mic Arm for Lightweight Mics is a strong alternative worth comparing directly against the top pick. With integrated all metal body and strengthened screws, this microphone stand boom arm is very sturdy, ensuring stability, no shaking. The maximum extension is 29 inches, suitable for large of office desktops.\n\nIt’s available to adjust from multiple angles, a detail worth checking closely before choosing between this and InnoGear Mic Arm Microphone Boom Arm Cable Management for Blue Yeti.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Stable& sturdy for ligt mics",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wJxBNaIFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BG7YVC58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BG7YVC58",
     "description": "CACENCAN Boom Arm is a strong alternative worth comparing directly against the top pick. 7\" Extra tall overhead design, zero desk clutter the elevated vertical pole positions your mic above your monitor, keeping your screen unobstructed and freeing up valuable desk space. 5\" maximum reach dual-articulating joints with 250° upper arm rotation, 220° joint articulation, and a 360° swivel base let you adjust your mic to the well suited angle.\n\nInnoGear Mic Arm Microphone Boom Arm Cable Management for Blue Yeti covers similar ground, though universal compatibility with all microphones comes with a standard 3/8\" screw and 3/8\" to 5/8\" adapter, fitting virtually every USB/XLR microphone on the market is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "15.7\" Extra tall overhead design, zero desk clutter",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313oNj4H6IS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081GD9LLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081GD9LLM",
     "description": "Samson MBA48 Microphone Boom Arm is the premium option here, positioned above the rest on price. Articulating microphone boom arm with durable steel construction. Internal springs for silent and effortless positioning.\n\nThe gap between this and InnoGear Mic Arm Microphone Boom Arm Cable Management for Blue Yeti isn't in the essentials, it shows up in 48\" Maximum arm reach; 5/8\"-27 mic clip threading.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Articulating microphone boom arm with durable steel construction",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ou042qalL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSZMR8J2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSZMR8J2",
     "description": "Rigych Adjustable Mic Boom Arm with Extendable Height Rod is a strong alternative worth comparing directly against the top pick. Adjustable extension rod - the mic arm comes with a removable height-adjustable extension rod to bypass your screen freely. Smooth & flexible positioning - supports 360° swivel for free angle adjustment.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Adjustable extension rod - the mic arm comes",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41j5qpfO0GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F18NTV4F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F18NTV4F",
     "description": "Microphone Arm, Aokeo AK-58i Desk Low Profile Mic Boom Arm Stand, Suitable For is a strong alternative worth comparing directly against the top pick. The low profile design of this microphone arm allows for a lower centre of gravity of the mic arm, which dramatically improves stability. Both arms can rotate 360°.\n\nThe gap between this and InnoGear Mic Arm Microphone Boom Arm Cable Management for Blue Yeti isn't in the essentials, it shows up in the low profile shape won't stand out in your work or play area, and the stand arm extends across the bottom of your computer screen.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Extreme stability",

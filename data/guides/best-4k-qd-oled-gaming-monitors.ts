@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510CBXK1xIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTSC3VS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTSC3VS4",
     "description": "Msi MPG 321URX QD-OLED is the strongest all-around choice here. 5\" Uhd (3840 x 2160) qd-oled panel.\n\n07 Billion colours (10-bit) with gamut (dci-p3 99%) & accuracy (δe 2) ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "31.5\" Uhd (3840 x 2160) qd-oled panel",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jMIiWPojL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV26XVMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV26XVMD",
     "description": "ASUS ROG PG32UCDM 32 Inch 4K 240Hz OLED Gaming Monitor QD-OLED is the top-tier pick in this comparison. 03 ms (gtg) response time for immersive gaming. Highly efficient custom heatsink, advanced airflow design, and graphene film for better heat management to reduce the risk of burn-in.\n\nAgainst msi MPG 321URX QD-OLED, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 4K qd-oled display",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ntQSLkfRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N",
     "description": "Alienware 34 240Hz QD-OLED Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Our expansive 34\" qd-oled monitor delivers seamless speed, and super smooth motion with intuitive function and connectivity. Evolve your field of view with wqhd and an 1800r curve, combined with qd-oled's color range and clarity that easily immerses you in any world.\n\nAgainst msi MPG 321URX QD-OLED, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultrawide immersion for elite gameplay",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bvldgIvYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXZP328?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXZP328",
     "description": "Msi MAG 321CUP QD-OLED is a strong alternative worth comparing directly against the top pick. 03 ms (gtg) response time for a supreme vesa clearmr 9000 motion clarity rating; an elite graphene heatsink (fanless) enhances panel durability. 0 to help prevent burn-in, ai supported software (smart crosshair), console modes & game assistance; pip/pbb compatible; features a 3-way adjustable stand (vesa 100mm).\n\nSet next to msi MPG 321URX QD-OLED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Msi mag 321cup qd-oled curved gaming monitor combines 10-bit",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+EOfwbD1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTZVBX84?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTZVBX84",
     "description": "Msi MAG 272UP QD-OLED X24 27-Inch 4K UHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. 03 ms (gtg) response time for a vesa clearmr 13000 rating; an elite graphene heatsink (fanless) enhances panel durability. 0 helps prevent burn-in, ai supported software (smart crosshair), console modes & game assistance (optix scope); pip/pbb compatible; features a 4-way adjustable stand (vesa 100mm).\n\nAgainst msi MPG 321URX QD-OLED, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Msi mag 272up qd-oled x24 gaming monitor combines 10-bit",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5103QdDfRuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q",
     "description": "Msi MPG 321CURX QD-OLED is a strong alternative worth comparing directly against the top pick. With stunning image quality and fast response time. 03ms gtg response time and 240hz refresh rate.\n\nSide by side with msi MPG 321URX QD-OLED, the real difference worth noting is vesa displayhdr true black 400.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Stunning image quality and fast response time",

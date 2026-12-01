@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kc+d-Ss0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9BZS3PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9BZS3PX",
     "description": "Creality Laser Engraver Machine 10W Output Power is the pick that surprised us most in this lineup. Creality class ⅲa laser engraver machine has 72000mw machine power and 10w output power. Creality cutter and engraver machine has the anti-uv filter acrylic on the cutting laser machine module filters 97% of uv rays to protect your eyes and those around you.\n\nCreality laser engraver can be compatible with various mature engraving software, lightburn for experirenced laser user and lasergrbl for new laser user. The creality laser engraver can usually be assembled in 10-20 minutes. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Creality class ⅲa laser engraver machine has 72000mw machine power",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jVS2ozdpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS242VMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS242VMG",
     "description": "There's a real reason Woxcker Laser Engraver 10W 300mm Large Engraving Working Area Class 1 10000mW made this list. It is fully enclosed for eye protection(with machine cover & laser cover), and the machine automatically stops when the lid is opened to prevent accidental laser exposure. The cover on the laser engraving machine offers several key benefits.\n\n01mm square focus for high-precision engraving. The laser engraving machine delivers high efficiency with a speed of 20,000mm/min, significantly reducing engraving time. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Is fully enclosed for eye protection(with machine cover & laser cover),",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Xz-SgweL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8",
     "description": "There's a real reason Creality Falcon 10W Laser Engraver Machine made this list. The creality falcon 10w laser engraver and cutter machine delivers an effective power of 72w, effortlessly cutting through 12mm wood boards and 5mm black acrylic in one pass. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.\n\nThis cutter and engraver machine has an anti-uv filter acrylic on the end of the laser module, which can reduce 97% of ultraviolet rays, effectively preventing it from harming you and your eyes. The laser engraving machine compatible with lightburn (win 7 / win 8/ win 10/win xp system) and lasergrbl (window /mac /linux system). Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Creality falcon 10w laser engraver and cutter machine delivers an effective",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PpoP+4MVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW8S2D6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW8S2D6Y",
     "description": "CREALITY FALCON 10w Laser Engraver earns its spot here for one clear reason: The laser engraver provides 10000mw output power and laser class 4, which can cut a 12 mm wood board or 3mm black acrylic in one pass at a speed up to 10000mm/min. The laser engraver machine can be assembled in 10-20 minutes.\n\nIt doesn't stop there either. The creality rotary kit pro offers a range of functions, accommodating objects of various shapes with its adjustable jaws. Compatible with lasergrbl and lightburn, support a variety of systems, including windows and macos. That combination alone makes it worth a second look.",
     "specs": [
       "Laser engraver provides 10000mw output power and laser class 4, which",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51W1Pj+YXdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDBFZL12?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDBFZL12",
     "description": "What sold us on Algolaser 10W Laser Engraver and Cutter is simple. Powered by a high-performance 10000mw laser module, this laser engraving machine delivers precise engraving and clean cutting on wood, coated metal, leather, acrylic, glass, and more. Includes a rotary roller attachment and riser base for engraving tumblers, mugs, cups, bottles, and other cylindrical objects with improved stability and precision.\n\nOn top of that, Supports WiFi, USB cable, TF card, and app control for more flexible engraving operation and convenient file transfer. Built with class 1 laser safety. A strong contender once you look past the headline spec.",
     "specs": [
       "Powered by a high-performance 10000mw laser module, this laser engraving machine",

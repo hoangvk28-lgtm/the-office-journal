@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PFgs9o70S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07G5XZVLQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07G5XZVLQ",
     "description": "This is a genuine flatbed scanner, meaning documents lie flat under a lid rather than passing through a hand-dragged wand, which delivers a more consistent, evenly lit scan for a single page at a time. Its Auto Scan Mode automatically detects what you're scanning, whether a document, a photo, or a mixed page, and adjusts settings without manual configuration.\n\nCompared to the handheld wand scanners in this comparison, it trades pocketable portability for a more reliable, hands-off scanning process, and it connects over standard USB rather than relying on batteries or a memory card for storage.\n\nBest for buyers who want a proper flatbed scan for documents and photos and don't need to carry the scanner anywhere.",
     "specs": [
       "Flatbed scanner, USB connection",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XgbfqXXFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBVQ2HN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBVQ2HN5",
     "description": "This handheld wand scanner requires no software installation at all, running instead on 2 AA batteries and saving files directly to an included 16GB micro SD card, which makes it usable on a laptop, tablet, or nothing at all beyond a memory card reader. Dragging it across a page in one pass triggers a scan, indicated by a green light that turns off automatically once complete.\n\nIt offers three selectable resolution modes, 300, 600, and 900 DPI, letting you trade file size for detail depending on whether you're archiving a receipt or a document you need to read clearly later, and it saves in either JPEG or PDF format.\n\nBest for buyers who want the lowest-cost, most portable option and don't mind a manual, hand-steadied scanning technique.",
     "specs": [
       "Handheld wand, up to 900 DPI, 3 resolution modes",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/212A1PjdNIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKLJ9BQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKLJ9BQH",
     "description": "Like the Hczrc pick above, this is a handheld wand scanner rather than a flatbed, which specifically suits scanning bound pages in a book, since a wand can be dragged across a curved or open-book page that would never lie flat under a scanner lid. It offers the same three resolution tiers of 300, 600, and 900 DPI and supports up to a 32GB micro SD card, more headroom than the Hczrc's 16GB card if you plan to scan in bulk.\n\n31 pounds it's light enough to carry in a bag alongside a laptop.\n\nBest for buyers who specifically need to digitize book pages or bound documents a flatbed scanner can't accommodate.",
     "specs": [
       "Handheld wand, up to 900 DPI, 3 resolution modes",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4111MgrmjGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07G34SDYD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07G34SDYD",
     "description": "66 lb, making it the most explicitly pocket-sized option in this comparison. It scans at up to 900 DPI in 3 to 5 seconds per page and connects via USB cable to transfer files, rather than requiring you to remove a memory card.\n\nIts maker specifically notes it won't fold or damage old photos the way a feed-based scanner might, since nothing pulls the page through rollers, which matters if you're digitizing fragile or aging prints rather than fresh documents.\n\nBest for buyers prioritizing the smallest physical footprint and safe handling of delicate or old photos.",
     "specs": [
       "Handheld wand, up to 900 DPI, 9.5 in length",

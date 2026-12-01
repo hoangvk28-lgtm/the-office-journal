@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ap0XVsgML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B79X879B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B79X879B",
     "description": "BYSTER 30 Pack 600 Pockets Business Card Sleeves Binder Sheets is the top pick in this comparison. Double-sided 10 pocket page protector-our business card pages provide double capacity that you can put total 20 cards in both sides of the sheet.\n\nAgainst Avery® Clear Business Card Organizer Pages for 3 Ring Binders, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Size and application- these business card pages are 8.6x11.4” and the slot size is 3.7x2.2”",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CXjgCHiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IC8I?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IC8I",
     "description": "Avery® Clear Business Card Organizer Pages for 3 Ring Binders is the most affordable pick here that still clears the capability floor for this category. Organize, protect and store all your 2\" x 3-1/2\" business cards with durable plastic business card page protectors. Ideal for long-term storage, non-stick polypropylene material is acid-free and won't lift print.\n\nHeld up against BYSTER 30 Pack 600 Pockets Business Card Sleeves Binder Sheets, both cover the basics equally well, what actually separates them is easily insert and remove cards from center-load pockets designed to hold cards securely.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Organize, protect and store all your 2\" x 3-1/2\"",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31M5PyyW+iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DL11Y4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DL11Y4T",
     "description": "MyLifeUNIT Business Card Book is a strong alternative worth comparing directly against the top pick. Hard pp shell with advanced three layers thicken treatment, this business card book is more durable than others in the market, and it will recover to original shape even after hard bending. The interior slots are made of clear PVC material, you can easily find the card you need.\n\nThe gap between this and BYSTER 30 Pack 600 Pockets Business Card Sleeves Binder Sheets isn't in the essentials, it shows up in any pages can be removed from the ring binder and rearranged by varied category habit.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Durable material",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419j1ideg8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X2VQH3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X2VQH3G",
     "description": "Deli Business Card Book Holder is a strong alternative worth comparing directly against the top pick. Made of solid build foam pp and PVC pocket sheets; water-proof and scratch resistant. Can hold up to 180 business cards capacity in total 30 clear pages; easy to manage and protect your name cards.\n\nBYSTER 30 Pack 600 Pockets Business Card Sleeves Binder Sheets lands in a similar spot overall, but the deciding factor between the two is elastic band design protects cards from missing and keep card in flast.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Made of solid build foam pp and PVC pocket sheets",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417dnRE01xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076ZZGWQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076ZZGWQQ",
     "description": "Business Card Holder Book Organizer is a strong alternative worth comparing directly against the top pick. This business card holder book is designed for easy organization and is compact enough to take with you wherever you go. The transparent slots in this business card organizer book make it simple to read and find information quickly.\n\nSet next to BYSTER 30 Pack 600 Pockets Business Card Sleeves Binder Sheets, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Portable & convenient",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BuP9sNfWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08C31KVQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08C31KVQQ",
     "description": "Dunwell Business Card Holder Sleeves is a strong alternative worth comparing directly against the top pick. Includes 10 clear business card holder sleeves with 10 side-loading pockets per sleeve, holding up to 200 business cards. Archive-quality, acid-free polypropylene sleeves protect cards from moisture, dirt, ink transfer, and yellowing.\n\n25\" business cards, a detail worth checking closely before choosing between this and BYSTER 30 Pack 600 Pockets Business Card Sleeves Binder Sheets.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "10 clear business card holder sleeves with 10 side-loading pockets per sleeve",

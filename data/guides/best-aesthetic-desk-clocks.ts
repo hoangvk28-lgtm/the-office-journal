@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,643",
     "imageUrl": "https://m.media-amazon.com/images/I/41A45jPnYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DNSBDD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DNSBDD",
     "description": "On price, it's actually priced above uscce Wooden Digital Alarm Clocks for Bedrooms with 0-100% Dimmable Display, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Nearly identical to another Peakeep listing at a different price, compare current listings.",
     "specs": [
       "Slim mirror-surface design"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,342",
     "imageUrl": "https://m.media-amazon.com/images/I/41C5ApXltRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHHFNGLT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHHFNGLT",
     "description": "On the other side, Nearly identical to another uscce listing, verify current price differences.",
     "specs": [
       "Wooden body",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,862",
     "imageUrl": "https://m.media-amazon.com/images/I/319M-pNc3NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPYZ68GK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPYZ68GK",
     "description": "On the other side, No dimming control, unlike the uscce alternative.",
     "specs": [
       "Wooden body, large numbers"
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6,145",
     "imageUrl": "https://m.media-amazon.com/images/I/51BRnPQhRcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYSVGS2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYSVGS2Q",
     "description": "The real tradeoff against that pick: Very similar to another DreamSky listing, verify what's actually different.\n\nOn the other side, Very similar to another DreamSky listing, verify what's actually different.",
     "specs": [
       "Wooden body, large numbers"
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,342",
     "imageUrl": "https://m.media-amazon.com/images/I/41MsObIQ3nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHJK3MB4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHJK3MB4",
     "description": "The same core dimmable wooden design as another uscce listing at the same price and review data, likely a color or minor variant.\n\nOn the other side, Identical review data to the other uscce listing, check for a color variant or other minor difference before choosing.",
     "specs": [
       "Wooden body",

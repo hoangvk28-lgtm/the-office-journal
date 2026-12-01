@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DNDSYNwEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJQ7F16T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJQ7F16T",
     "description": "UGREEN Nexode 25000mAh 145W 3-Port USB-C Power Bank for iPhone 17 Pro Max is the top pick in this comparison. 0, deliver a total of 145w fast charging.\n\n1 TFT 3-Port Power Bank.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Ultra-fast 145w charging: with pd3.1 and qc3.0, deliver a total of 145w fast charging",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HyqtMnhRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXHM5RY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXHM5RY2",
     "description": "1 TFT 3-Port Power Bank is a strong alternative worth comparing directly against the top pick. 200W total output for professionals:this power bank delivers up to 200w total output. Real-time display of battery level, remaining time, output/input power, voltage, current, and other information, showcasing the charm of technology.\n\nUGREEN Nexode 25000mAh 145W 3-Port USB-C Power Bank for iPhone 17 Pro Max is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "200W total output for professionals:this power bank delivers up to 200w total output",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JTnHOAUeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSPVDYQ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSPVDYQ9",
     "description": "UGREEN Nexode 20000mAh 45W Power Bank is a strong alternative worth comparing directly against the top pick. 45W fast charging for iphone & samsung: charge your iphone 16 pro, galaxy s26 ultra, and ipad pro quickly with up to 45w power, well suited to mobile-first users needing reliable speed throughout the day. With 1 built-in USB-C cable, 1 USB-C port, and 1 USB-a port, power three devices at once.\n\n7x for iphone 16 pro or 2x for ipad pro.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "45W fast charging for iphone & samsung",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HoegGZwZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH33F5P2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH33F5P2",
     "description": "UGREEN 10000mAh Magnetic Power Bank PD 20W USB-C for iPhone 16 Pro Max is a strong alternative worth comparing directly against the top pick. 12 Series: built with a strong 10n magnet, this magnetic power bank securely attaches to the back of your iphone 15 pro max without slipping or needing extra cables. 9 times under normal conditions.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Designed for iphone 17 to 12 series",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rhCGAdscL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXHNGDC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXHNGDC1",
     "description": "UGREEN Nexode 20000mAh 130W Portable PD Power Bank for MacBook Pro 16 is a strong alternative worth comparing directly against the top pick. UGREEN power bank adopts advanced column design to maximize the use of internal space. For optimal charging speed and stability, please use the included 5a USB-C to USB-C cable.\n\nUGREEN Nexode 25000mAh 145W 3-Port USB-C Power Bank for iPhone 17 Pro Max is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "100W fast charging: this battery pack can quickly power",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CXgItzozL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3GTMX5M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3GTMX5M",
     "description": "UGREEN Nexode 100W 20000mAh Power Bank is a strong alternative worth comparing directly against the top pick. Advanced technology allows this battery pack to shrink the battery size without compromising charging efficiency, portable and space-saving, 20% lighter than similar power banks, reducing the burden on your trip. This 100w portable charger can meet various charging needs in daily life, including most laptops, tablets, and phones, and also supports smaller devices such as airpods, fitness trackers, smartwatches, etc.\n\nUGREEN Nexode 25000mAh 145W 3-Port USB-C Power Bank for iPhone 17 Pro Max is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "3-In-1 fast charging",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YcCMcbSVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS97HMFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS97HMFN",
     "description": "UGREEN Nexode Pro 25000mAh 200W Laptop Power Bank with Retractable Cables is the premium option here, positioned above the rest on price. Powerful 200w laptop power bank: features 25000mAh capacity with 200w max output and 100w per USB-C port. 7\" retractable USB-C cable: no more tangled cables.\n\nWeighing this against UGREEN Nexode 25000mAh 145W 3-Port USB-C Power Bank for iPhone 17 Pro Max, utilizes thermalguard technology to monitor temperature 200 times per second ends up being the detail that matters most for most buyers.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Powerful 200w laptop power bank: features 25000mAh capacity",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21lQxp24xiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ1TGX6T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ1TGX6T",
     "description": "0 Compact Power Bank for iPhone 17 Galaxy S25 is the best-value option in this roundup, priced lowest without a real capability gap., small and lightweight, it fits neatly behind your iphone 16 pro without covering the camera, easy to slip into a pocket, backpack, or purse., delivers about two full charges for your iphone 16 pro, keeping you powered during commutes, road trips, or a long day on campus.\n\nAgainst UGREEN Nexode 25000mAh 145W 3-Port USB-C Power Bank for iPhone 17 Pro Max, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Easy to hold",

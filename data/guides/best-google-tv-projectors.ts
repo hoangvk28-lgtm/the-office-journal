@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YZAfiUZhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFH3WB8S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFH3WB8S",
     "description": "4K Smart Projector with WiFi and Bluetooth is the top pick in this comparison. Enjoy instant access to vast streaming content with zero setup, the ideal partner for portable projection. Powered by google tv ai, the home screen smartly organizes movies, shows, and live content based on your viewing habits, pushing tailored recommendations to your 4K proyector.\n\nWeighing this against WISHOLY Mini Projector with WiFi and Bluetooth, simply press the mic button on your home theater projector remote and speak naturally ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Enjoy instant access to vast streaming content",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qH3+mR+UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ89DT3K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ89DT3K",
     "description": "WISHOLY Mini Projector with WiFi and Bluetooth is the most affordable pick here that still clears the capability floor for this category. Enjoy instant access to thousands of apps like hulu, youtube, and prime video, no extra streaming devices required.\n\n4K Smart Projector with WiFi and Bluetooth covers similar ground, though connect your portable projector to bluetooth speakers for richer, more immersive sound, or pair it with headphones for private viewing without disturbing others is what tips the choice one way or the other.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Projector 4K with built-in google tv",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NiI6zAPpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBQX47FV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBQX47FV",
     "description": "Portable Smart Projector with WiFi and Bluetooth HDR10,Ceiling Mini Movie Short is a strong alternative worth comparing directly against the top pick. This 4K projector features native 1080p resolution with 4K decoding support, it reads 4K content and displays it at 1080p, delivering vibrant colors, deep contrast, and sharp details.\n\nEquipped with next-generation WiFi 6 technology, this bluetooth projector ensures buffer-free streaming and lag-free gaming, even for 4K content, a detail worth checking closely before choosing between this and 4K Smart Projector with WiFi and Bluetooth.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "2026 smart mini projector with WiFi",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uZzRRz-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB",
     "description": "Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. A roku account and internet connection are required for activation (creating an account is free). A simple and fast home screen: enjoy a simple projector interface with intuitive navigation, quick search, and personalized recommendations.\n\n4K Smart Projector with WiFi and Bluetooth lands in a similar spot overall, but the deciding factor between the two is 1080p full HD resolution: enjoy your favorite movies and tv shows in stunning high-definition picture quality for enhanced clarity and detail.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Roku account and internet connection are required",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vfWPWcL-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1M9GBWB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1M9GBWB",
     "description": "2000 ANSI Google TV-Licensed Projector is a strong alternative worth comparing directly against the top pick.\n\nAgainst 4K Smart Projector with WiFi and Bluetooth, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Skip messy cords and pricey external tv",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5195jTB+PPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HF4LTYH9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HF4LTYH9",
     "description": "Smart 4K Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. Get instant access to netflix, youtube, and 10,000+ apps all integrated on one simple home screen, with no external device needed, just turn on and stream. This projector features native 1080p resolution with 4K decoding support and 3000 ANSI lumens, delivering razor-sharp details, ultra-vibrant colors and deep contrast for stunning cinema-quality visuals.\n\n4K Smart Projector with WiFi and Bluetooth covers similar ground, though built-in magnetic auto lens cover blocks 98% dust and pet hair, completely safeguarding the lens against scratches, dust and smudges is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Smart streaming via google tv & voice assistant",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LfTzCkfxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1C978TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1C978TB",
     "description": "Smart Projector with WiFi and Bluetooth is the priciest pick in this lineup. Visspl 4K projector brings your favorite entertainment together, no tv stick, no extra devices, and no complicated setup. Experience a brighter, more immersive big-screen experience with this smart 4K projector.\n\nThe gap between this and 4K Smart Projector with WiFi and Bluetooth isn't in the essentials, it shows up in simply press the voice button and speak naturally.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Visspl 4K projector brings your favorite entertainment",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PO-r-YmTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDGQDZM9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDGQDZM9",
     "description": "WEMAX Google TV Smart Projector is a strong alternative worth comparing directly against the top pick. Powered by official google tv and android 14, this smart projector gives you direct access to 10,000+ apps like netflix, prime video, and youtube, no extra tv stick needed. Designed for an authentic home theater experience, this portable projector with native 1080p resolution supports advanced 4K decoding, bringing sharp details and cinematic clarity to every movie night.\n\nHeld up against 4K Smart Projector with WiFi and Bluetooth, both cover the basics equally well, what actually separates them is enjoy instant, cable-free entertainment with fast 5ghz wi-fi and built-in google cast for smooth, low-latency screen mirroring from your phone, tablet, or laptop.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Powered by official google tv and android",

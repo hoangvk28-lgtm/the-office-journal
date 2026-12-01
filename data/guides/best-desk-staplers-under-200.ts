@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519BkcwJsKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCYMXWCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCYMXWCW",
     "description": "Black Desk Organizer and Accessories is our overall pick in this lineup. Our desktop organizer with drawers has 6 individual compartments and 1 sliding drawer (7 compartments). Our black mesh desk organizer is made of strong metal material, which is strong and wear-resistant, not easy to fade, with smooth edges.\n\nZenith, 590 Black Stapler Clip 6/4-6/6, Assorted Color is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Package list",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gVqONZ19L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004ASNH08?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004ASNH08",
     "description": "Zenith, 590 Black Stapler Clip 6/4-6/6, Assorted Color is the premium option here, positioned above the rest on price. Item package dimensions (l x w x h) in mm: 222 x 136 x 90.\n\nBlack Desk Organizer and Accessories is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "6/4 And 6/6 stapler",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51s848qC2LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0013MXH72?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0013MXH72",
     "description": "Max Stapler for Handy Type No. 5 Pieces is a low-cost pick that doesn't skip the essentials. 1000 Per box (1 pack: 5,000 pieces).\n\nWeighing this against Black Desk Organizer and Accessories, HD-10fl2, 10fs, 10dfl, 10/b, 10d ends up being the detail that matters most for most buyers.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Product size (approx.): width 0.3 inches (8.4 mm)",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GSg2rllaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0964M4MG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0964M4MG5",
     "description": "Acrylic Desktop Stapler with 1000 26/6 Staples is a strong alternative worth comparing directly against the top pick. The stapler is made of clear acrylic with non-skid base, smooth polished edge construction. The acrylic stapler set is great for students, teachers, office clerks, housewife, also an ideal gift for your friends.\n\n5 inch, staples type 26/6, a detail worth checking closely before choosing between this and Black Desk Organizer and Accessories.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Stapler is made of clear acrylic with non-skid base",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314RV0W2ZEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W2BQ7S1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W2BQ7S1",
     "description": "Bostitch Office Ascend 3 in 1 Stapler is a strong alternative worth comparing directly against the top pick. Built-in staple remover and hidden staple storage.\n\nOpens 180-degrees for tacking, which is the main thing that distinguishes this pick from Black Desk Organizer and Accessories.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Sleek, metallic purple finish",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LIVJ5v-SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BTVB8DV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BTVB8DV",
     "description": "AFMAT Stapler for Desk is a strong alternative worth comparing directly against the top pick. Want efficiency in a busy office? 50% Effort reduced office stapler: if hand comfort is your priority, this desktop stapler will do the trick.\n\nThis stapler with a built-in staple remover for stapling and unstapling almost everything, a detail worth checking closely before choosing between this and Black Desk Organizer and Accessories.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "50-Sheet stapling capacity",

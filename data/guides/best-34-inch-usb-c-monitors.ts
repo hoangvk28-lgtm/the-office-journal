@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41TB04lWCrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR3YBSL4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR3YBSL4",
     "description": "A high 180Hz refresh rate at 34 inches, appropriate for buyers with adequate desk depth wanting both expansive workspace and smooth motion.\n\nA tight 1000R curve suits closer viewing distances, pairing well with a desk depth around the 30-inch minimum this size typically needs.",
     "specs": [
       "34-inch curved 21:9 ultrawide UWQHD panel",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41oTaXgx2fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN",
     "description": "Explicit eye comfort features matter more at this larger size, since buyers spending long hours at a 34-inch panel benefit meaningfully from reduced eye strain design.\n\n120Hz refresh rate and FreeSync Premium round out a solid productivity-focused 34-inch panel.\n\n120Hz refresh rate for smoother motion. That said, higher price than the Pixio alternative.",
     "specs": [
       "34-inch curved 21:9 ultrawide WQHD panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51jbyzHVvdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLT79X2G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLT79X2G",
     "description": "A premium 34-inch curved panel from Samsung's Viewfinity line, HDR10 support adds genuine contrast benefit for both productivity and media consumption on the wide canvas.\n\nSamsung's panel quality and reliability make this a strong pick for buyers wanting a premium 34-inch experience.",
     "specs": [
       "34-inch curved 21:9 ultrawide QHD panel",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "Included as a reference point for buyers whose desk depth doesn't comfortably fit a 34-inch panel's roughly 30-inch minimum requirement.\n\nA true 4K 27-inch panel offers sharp detail and a smaller footprint, worth comparing directly against a 34-inch ultrawide if desk space is limited.\n\nTrue 4K resolution with high refresh rate.",
     "specs": [
       "27-inch true 4K UHD IPS panel",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41hpKXhqKnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1VFKC84?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1VFKC84",
     "description": "Included as a reference point for buyers whose desk depth comfortably exceeds 34-inch requirements and might benefit from even more width via a 32:9 super-ultrawide.\n\nIf you have the desk space, this replaces a dual-monitor setup rather than simply being a bigger version of a 34-inch panel.\n\nThe standout detail is that 1500R curve appropriately gentler for the greater viewing distance. Balancing that out, requires substantially more desk depth and width than a 34-inch panel.",
     "specs": [
       "49-inch curved super-ultrawide panel",

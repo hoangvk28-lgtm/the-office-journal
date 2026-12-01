@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413Mmyaeo+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GNRTHPI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GNRTHPI",
     "description": "Take-a-Label 5M Manual Label Dispenser is the strongest all-around choice here.\n\nAgainst Flying Leaves Professional Golf Grip Tape 20 PCS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Manual label dispenser",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bJ3DGzGkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZCZ5T8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZCZ5T8H",
     "description": "Flying Leaves Professional Golf Grip Tape 20 PCS is the best-value option in this roundup, priced lowest without a real capability gap. Our double-sided adhesive strips provide a strong, reliable bond for golf grips, ensuring they stay securely in place during play, reducing slippage and enhancing your performance. Pre-cut 2\"x10\" strips are easy to trim and install.\n\nHeld up against Take-a-Label 5M Manual Label Dispenser, both cover the basics equally well, what actually separates them is this tape isn't just for golf clubs!.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Exceptional adhesion",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dZpN5CrmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078R48F78?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078R48F78",
     "description": "HomDSim Washi Tape Dispenser & Cutter is a strong alternative worth comparing directly against the top pick. 2Pcs dispenser brown/note: the tape dispenser is light and need two hand operation.\n\nSet next to Take-a-Label 5M Manual Label Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "2Pcs dispenser brown/note: the tape dispenser is light and need two hand operation",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pS0J-JdbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MM22B9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MM22B9W",
     "description": "GUFJUCH 800FT Flourescent Flagging Tape is a strong alternative worth comparing directly against the top pick. Bright, fade-resistant assorted bright colors help you easily identify in nearly any condition and work environment. Made of PVC, which can guards against ultraviolet ray, resistant to the harsh conditions of weather, long-lasting strength and use in outdoor location.\n\nSide by side with Take-a-Label 5M Manual Label Dispenser, the real difference worth noting is assorted color flagging tape, each roll is 200 foot long.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "High visual labeling & tagging",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BFSoieLJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYYCJ9XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYYCJ9XF",
     "description": "BOMEI PACK Metal Packing Tape Dispenser is a strong alternative worth comparing directly against the top pick. Include 2pcs orange metal packaging tape gun dispenser. Packing tape dispenser is suitable for 2inch wide tape, core is 3inch.\n\nTake-a-Label 5M Manual Label Dispenser lands in a similar spot overall, but the deciding factor between the two is tape dispenser made of all metal, heavy duty and durable, tape cuts smoothly and fastly.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Include 2pcs orange metal packaging tape gun dispenser",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-geFYeMSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1Q8HSB1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1Q8HSB1",
     "description": "BOMEI PACK Desktop Tape Dispenser (Fits 1\" & 3\" Core) with Transparent Tape is a strong alternative worth comparing directly against the top pick. It can be used to cut most tape and heat resistant tape. 10 Rolls of 3\" core transparent tape refill roll included are more cost-effective.\n\nTake-a-Label 5M Manual Label Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Desktop tape dispenser size",

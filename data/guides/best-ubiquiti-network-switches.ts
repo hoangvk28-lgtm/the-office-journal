@@ -116,7 +116,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311+x6VY4jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085TLT6Z4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085TLT6Z4",
     "description": "3af PoE ports and 8Gbps of non-blocking switching capacity, managed entirely through the UniFi application alongside your other UniFi gear.\n\nIt includes a 60W AC/DC power adapter and integrates cleanly with UniFi access points for a unified network dashboard, making it a natural starting point for a first UniFi deployment.",
     "specs": [
       "8 ports, 4x PoE (802.3af)",
@@ -143,7 +143,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/214BkPZC+oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPT3K48S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPT3K48S",
     "description": "Like the rest of the UniFi Flex series it's designed for flexible mounting and integrates into the UniFi controller ecosystem for unified network management alongside APs and other switches.",
     "specs": [
       "5x 2.5GbE ports",
@@ -170,7 +170,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21I5eP8qEJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PMDVS6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PMDVS6F",
     "description": "3at PoE+ sensing for up to 45W total PoE power, wall-mountable with an included mounting kit for out-of-the-way installs.\n\nConfiguration and monitoring happen through the UniFi network controller and mobile app, giving a graphical view of every switch feature rather than a command-line-only interface.",
     "specs": [
       "16 ports, 8x PoE+ @45W total",
@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21cLhVGwO9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082NRZFSD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082NRZFSD",
     "description": "The USW-Pro-24-PoE is a full Layer 3 managed switch with 24 Gigabit PoE ports and a substantial PoE budget, built to integrate with Ubiquiti's UniFi controller ecosystem for centralized management across an entire network.\n\nAs a Layer 3 switch it supports inter-VLAN routing and advanced traffic management well beyond what unmanaged or even basic smart-managed switches offer, positioning it for homelab and small-business deployments running a full UniFi stack.",
     "specs": [
       "24-port Layer 3 managed",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21a0+0k7KUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08222RLCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08222RLCG",
     "description": "Ubiquiti's 48-port Layer 3 PoE switch scales the Pro series up for larger deployments, in a rack-mount chassis weighing in at over 17 pounds, a genuine enterprise-density unit rather than a desktop switch stretched to 48 ports.\n\nLike its 24-port sibling, it integrates with the UniFi controller for centralized VLAN, routing, and PoE management across a full site, making it a natural fit for growing offices or ambitious homelabs already on the UniFi platform.",
     "specs": [
       "48-port Layer 3 managed, PoE",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/210Qf6wGzzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F926J46M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F926J46M",
     "description": "5GbE PoE++ ports at 64W and 12 x GbE PoE+ ports at 32W, backed by 2 x 10G SFP+ uplinks and 84Gbps of switching capacity for serious homelab or small-business fiber backbones.\n\n3-inch touchscreen shows real-time port and VLAN status without opening a laptop, and DHCP, inter-VLAN routing, and static routing round out genuine Layer 3 capability rather than just VLAN tagging.",
     "specs": [
       "16 ports, 2.5GbE PoE++ + GbE PoE+ mix",

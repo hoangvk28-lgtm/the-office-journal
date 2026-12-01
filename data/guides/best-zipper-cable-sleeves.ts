@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NXE4l0e8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0829J38T7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0829J38T7",
     "description": "StangH Flexible Cable Management Sleeve kit is our overall pick in this lineup. The cable sleeves are designed with zippers, easy to install and remove, easy to clean and reuse, and simple to replace. Our cables organizer is crafted with durable blackout fabric which can block out the light and heat to prevent wire aging.\n\nSet next to JOTO 4 Pack Cable Management Sleeve, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Cable sleeves are designed with zippers",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vhnGffB8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01ER1ASXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01ER1ASXG",
     "description": "JOTO 4 Pack Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. Set of 4, each 19 - 20\" long. Form-fitting neoprene stretchy material allows for multiple cables and flexibility (each sleeve can hold up to 8-10 cables).\n\nStangH Flexible Cable Management Sleeve kit lands in a similar spot overall, but the deciding factor between the two is ideal for keeping cords organized behind the tv entertainment system, computer monitor, etc.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Set of 4, each 19 - 20\" long",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BWkCu--WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9KXP56T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9KXP56T",
     "description": "PATIKIL Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. 5inch (l*w); packing list: 1 x cable sleeve. Durable and reusable design, made of flexible nylon with zipper for long-lasting cable management.\n\nWeighing this against StangH Flexible Cable Management Sleeve kit, please pay attention to the product size ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "500X90mm / 20x3.5inch (l*w); packing list: 1 x cable sleeve",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC",
     "description": "Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nSet next to StangH Flexible Cable Management Sleeve kit, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/2\"",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yylSO9xxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00K6NV4XI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00K6NV4XI",
     "description": "Electriduct 2\" Zipper Sleeve Braided Wrap Flexible Cable Management Wire Cover is the premium option here, positioned above the rest on price. Multiple zippers can be connected to fit wider applications. Bundle all your cables together without disconnecting them.\n\nSide by side with StangH Flexible Cable Management Sleeve kit, the real difference worth noting is used for tv, computer, office, home entertainment, power cords, monitor cables, gaming.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "2\" (Approx)",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW388KV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW388KV",
     "description": "Alex Tech 10ft - 1 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nAgainst StangH Flexible Cable Management Sleeve kit, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Operating temp (degree f.):-103",

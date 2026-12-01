@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FF4Gt-YvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2L2C99H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2L2C99H",
     "description": "2Pack Black Desk Dividers for Student is our overall pick in this lineup. This is a 2-pack of black desk dividers for students. These privacy folders for students create a private study space with 3-sided protection.\n\nThese folding privacy panels shields are ideal for creating focused zones in various settings, a detail worth checking closely before choosing between this and VIVO Steel Clamp-on 10 x 12 inch Desktop Pegboard.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "2-Pack desk dividers",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XVJduS0+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6WWPF6H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6WWPF6H",
     "description": "VIVO Steel Clamp-on 10 x 12 inch Desktop Pegboard is a strong alternative worth comparing directly against the top pick. Clamp-on steel pegboard - organize your workspace without drilling into your desk with this clamp-on pegboard. Rotating design - the innovative swivel clamp provides full 360° rotation with locking points every 90° so you can find just the right angle for your display.\n\nAgainst 2Pack Black Desk Dividers for Student, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Clamp-on steel pegboard - organize your workspace without drilling into your desk with this clamp-on pegboard",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/215Xfb0BipL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWZF9V3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWZF9V3L",
     "description": "PATIKIL Desk Dividers 24x16,2Pcs Desk Privacy Panel Pure White Style C is a strong alternative worth comparing directly against the top pick. 4 inch; color: pure white style c; packing list: 2 pcs x divider and 4 pcs x support feet. Made of polyester fiber, these acoustic desk dividers are durable and reliable, and they are not easy to fade, break, or deform.\n\nSet next to 2Pack Black Desk Dividers for Student, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "600 X 400 mm / 23.62 x 15.75 inch (l*w)",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31c0TDpsaqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8V28NCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8V28NCH",
     "description": "7\" is a strong alternative worth comparing directly against the top pick. Versatile l-shaped design & easy setup - this set of 2 l-shaped desk partitions creates an instant personal workspace. Dual-function privacy & modesty panel - maximize your desk's functionality!\n\n2Pack Black Desk Dividers for Student is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Versatile l-shaped design & easy setup - this set",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319WvQS3R0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06W9L23NC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06W9L23NC",
     "description": "Stand Up Desk Store Under Desk Cable Management Tray Black Horizontal Computer is a strong alternative worth comparing directly against the top pick. Keeps cords and power supplies organized and hidden from view. Doubles as modesty panel to help block view underneath desk.\n\n2Pack Black Desk Dividers for Student lands in a similar spot overall, but the deciding factor between the two is durable steel construction with a powder coat finish.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Keeps cords and power supplies organized and hidden from view",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MyIJ8y2rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4N5QKC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4N5QKC1",
     "description": "VIVO Dark Gray Clamp-on 60 x 24 in Privacy Panel is the top-tier pick in this comparison. This 60” x 24” desk privacy panel is well suited to dividing open work areas and limiting distractions, allowing you to be with your coworkers while also enjoying your own space. A great way to increase productivity is to block unnecessary distractions, and this divider has you covered.\n\n4” in thickness) for a secure, yet flexible setup, which is the main thing that distinguishes this pick from 2Pack Black Desk Dividers for Student.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Clamp-on/screw-in privacy panel",

@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "10,111",
     "imageUrl": "https://m.media-amazon.com/images/I/41i7KiJ9rwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X",
     "description": "Height Adjustable Standing Desk Converter for one main reason. On price, it's actually priced above Mount-It! Height Adjustable Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify your load falls within the tuned counterbalance range.",
     "specs": [
       "42 inch platform, gas-spring lift"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "282",
     "imageUrl": "https://m.media-amazon.com/images/I/41XkN4AlbTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKFL6BF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKFL6BF7",
     "description": ", a brand specifically focused on ergonomic and mounting hardware engineering.",
     "specs": [
       "30 inch platform, gas-spring lift"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "282",
     "imageUrl": "https://m.media-amazon.com/images/I/41EwRQZYUsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKGL1M7P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKGL1M7P",
     "description": "The same 30 inch gas-spring design as the pick above, listed at a notably lower price, worth checking both listings for current stock.\n\nHeight Adjustable Standing Desk Converter, it's priced lower than Mount-It! Height Adjustable Standing Desk Converter.\n\nOn the other side, Verify current stock and pricing between duplicate listings.",
     "specs": [
       "30 inch platform, gas-spring lift"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,418",
     "imageUrl": "https://m.media-amazon.com/images/I/41oOz8w2OYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8",
     "description": "Uses a gas-spring mechanism with 11 fixed detent positions rather than fully continuous adjustment, at a 48 inch platform.\n\nHeight Adjustable Standing Desk Converter, it costs more than Mount-It! Height Adjustable Standing Desk Converter. The real tradeoff against that pick: Highest price in this comparison.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "48 inch platform, gas-spring with 11 fixed settings"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "412",
     "imageUrl": "https://m.media-amazon.com/images/I/41oOz8w2OYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFPJH73M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFPJH73M",
     "description": "A separate VariDesk Pro Plus listing sharing the same gas-spring mechanism as the flagship model, at a smaller confirmed review base.\n\nOne spot below Vari VariDesk Pro Plus 48 in this ranking, it's priced lower than Vari VariDesk Pro Plus 48. The compromise here is straightforward: Smaller confirmed review base than the primary VariDesk Pro Plus 36 listing. What you gain in return: Same proven VariDesk gas-spring mechanism. Whether that trade is worth it depends on which side matters more for your setup.\n\nWorth knowing before you decide: Same proven VariDesk gas-spring mechanism. On the other side, Smaller confirmed review base than the primary VariDesk Pro Plus 36 listing. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "36 inch platform, gas-spring with fixed settings"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "3,153",
     "imageUrl": "https://m.media-amazon.com/images/I/41I06ihR+sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK",
     "description": "The highest rating among gas-spring converters in our research, with 11 fixed detent positions built on the same internal counterbalance principle.\n\nOn the other side, Premium price for this mechanism type.",
     "specs": [
       "36 inch platform, gas-spring with 11 fixed settings"

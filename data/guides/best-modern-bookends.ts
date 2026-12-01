@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dVw8Vl9yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG59WL25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG59WL25",
     "description": "VFINE 4-Piece Modern Metal Bookends for Shelves is our overall pick in this lineup. Unique tree style metal bookends help you convenient to organize books and are also a chic sight whether in home or office. These tree book ends are made of thickened quality metal, combined with plasma cutting technology, exquisite shaped, sturdy and not easy to bend, which can hold books neatly and also suitable for large books.\n\nSet next to Heavy Duty Book Ends for Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Unique tree style metal bookends help you convenient",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H6NlU9w2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9K19GLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9K19GLK",
     "description": "Heavy Duty Book Ends for Shelves is a strong alternative worth comparing directly against the top pick. This decorative bookends set features a unique multi-layered arch design that creates a sense of depth, paired with natural rock textures that give each piece distinctive character. 5 lbs, for a total of 5 lbs per set.\n\nAgainst VFINE 4-Piece Modern Metal Bookends for Shelves, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Modern minimalist design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mQ3as13IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH7BLSJL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH7BLSJL",
     "description": "Bookends Decorative for Heavy Books is a strong alternative worth comparing directly against the top pick. 4 lbs, providing sturdy support for heavy books, keeping your shelves neat and organized without toppling. Add a touch of boho home decor aesthetic to your space with these rainbow-shaped bookends, well suited to boho bookshelf or office styling.\n\nBuilt-in scratch pads prevent slipping and protect your shelves from damage, a detail worth checking closely before choosing between this and VFINE 4-Piece Modern Metal Bookends for Shelves.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Joliejulie's set of 2 concrete bookends weigh in total 6.4 lbs",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31taezMl6OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF",
     "description": "4 Pcs Acrylic Bookends is the most affordable pick here that still clears the capability floor for this category. Bookends---unlike other iron bookends on the market, these bookends are made of high-quality acrylic. Design---this heavy-duty bookend features a special curved corner design with smooth, flat edges to protect your fingers and books from scratches.\n\nVFINE 4-Piece Modern Metal Bookends for Shelves is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends---unlike other iron bookends on the market",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ubzexGPsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVQFB1W3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVQFB1W3",
     "description": "BANOMII Decorative Bookends for Heavy Books is a strong alternative worth comparing directly against the top pick. The book stoppers is not only a work of art but also a statement piece. The sturdy design can support to hold large and heavy books, making it a useful storage option.\n\nVFINE 4-Piece Modern Metal Bookends for Shelves is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Unique design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pweAS-HbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9X28MKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9X28MKV",
     "description": "PAPEROX Heavy Duty Bookends for Heavy Books is the priciest pick in this lineup. Calm facial contours and stone-like textures turn storage into display, these decorative book ends feel like art. Dense, balanced pieces act like weighted bookends, keeping oversized hardcovers upright and rows aligned.\n\nSized for tight workspaces, these book ends for desk keep go-to titles within easy reach, which is the main thing that distinguishes this pick from VFINE 4-Piece Modern Metal Bookends for Shelves.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Decorative bookends for shelves",

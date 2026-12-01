@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gGS0Qm51L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM7FS7CR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM7FS7CR",
     "description": "ArcticPro 27 Inch Monitor 120Hz is the top pick in this comparison. The arcticpro monitor features a 16:9 aspect ratio and 1920x1080 full HD resolution, delivering stunningly clear picture quality with richer colors and sharper details for an immersive viewing experience. With up to 120hz refresh rate and fast response time, it ensures fluid gaming experiences, along with vibrant video playback.\n\nAgainst SANSUI 24 Inch Curved 160Hz Gaming Monitor, 1500R Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning visuals",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bJWmY458L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL",
     "description": "SANSUI 24 Inch Curved 160Hz Gaming Monitor, 1500R Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer. Up to 160hz refresh rate, mprt 1ms response time, freesync compatibility.\n\n7m display colors, HDR, a detail worth checking closely before choosing between this and ArcticPro 27 Inch Monitor 120Hz.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uSKJw5QLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KG5FW1G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KG5FW1G",
     "description": "8in FHD 1920x1080 IPS 120Hz Office Monitor KB242Y G0BI is a strong alternative worth comparing directly against the top pick. 8\" monitor with 1920 x 1080 full HD resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Get fast refresh rates thanks to the adaptive-sync support (freesync compatible) product that matches the refresh rate of your monitor with your graphics card.\n\n: fast response time of 1ms enhances the experience.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "images",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GL8+Rm3LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDP95J7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDP95J7T",
     "description": "ArcticPro 22 Inch Gaming Monitor 144Hz is a strong alternative worth comparing directly against the top pick. Enjoy the crystal-clear image quality of arcticpro fhd computer monitor with a sharp 1920x1080p full HD resolution, providing more vivid colors and sharper details. The monitor features a maximum refresh rate of 144hz and a rapid response time, designed for both daily work and gaming.\n\nSet next to ArcticPro 27 Inch Monitor 120Hz, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Full HD resolution",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b7IGf2CkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494",
     "description": "Dell 27 240Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5ms response time provide crisp visuals and fluid movement with less input lag. Freesync premium and HDMI vrr eliminate tearing for smooth, responsive PC and console gameplay.\n\n5ms response with excellent color accuracy across wide ips viewing angles is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Smooth motion",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415fInAG51L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6LMNF7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6LMNF7G",
     "description": "5 Inch Gaming Curved Monitor 3000R 120Hz PC Screen Full HD 1080P is a strong alternative worth comparing directly against the top pick. 5-inch curved (3000r) va panel with full HD 1920x1080 resolution. 5 Inch curved computer monitor equipped with HDMI ports and vga port, easy access to your favorite devices with 1 cable solution, compatible with most laptop and PC.\n\nAgainst ArcticPro 27 Inch Monitor 120Hz, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience lifelike visuals on a 24.5-inch curved (3000r) va panel with full HD 1920x1080 resolution",

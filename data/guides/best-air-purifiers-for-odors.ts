@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 31,954 Amazon ratings",
     "reviews": "31,954 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wb8TGSnPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L",
     "description": "PlasmaWave is not an ozone generator in the EPA-flagged sense, it operates differently from ionizer designs that carry the lung-irritant tradeoff at elevated concentrations.",
     "specs": [
       "PlasmaWave odor-neutralizing technology",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "Activated carbon has a finite absorption capacity, in a small room with a strong odor source like a litter box, expect faster saturation than the standard replacement estimate assumes.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "True HEPA H13, marketed as odor eliminator",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,384 Amazon ratings",
     "reviews": "1,384 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31MxpE4keLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHW2LLSJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHW2LLSJ",
     "description": "An affordable pick appropriate for a smaller room with a moderate odor source, capable within its rated coverage rather than an intense single-source scenario.\n\nA smaller room with a strong source concentrates odor compounds faster per cubic foot, meaning the carbon layer saturates quicker than in a larger open space with the same source.",
     "specs": [
       "True HEPA PM2.5 filtration",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 63,485 Amazon ratings",
     "reviews": "63,485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316AtkHoSdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY",
     "description": "Routine background odor is a reasonable fit here, an intense single source benefits more from a dedicated odor-technology pick like the top choice in this guide.\n\nThat said, not specialized for an intense single odor source.",
     "specs": [
       "True HEPA filtration",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Rated up to 1875 sq ft with smart app control, genuine headroom for a larger space where a strong odor source (cooking, a large litter setup) would otherwise saturate a standard-capacity carbon layer faster.\n\nDilution across more air volume slows carbon saturation compared to a small standard-capacity unit facing the same intense source.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",

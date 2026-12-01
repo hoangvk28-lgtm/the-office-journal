@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DEyi2t0NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QXZ7ZRD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QXZ7ZRD",
     "description": "Brother P-Touch, PTD210, Easy-to-Use Label Maker Bundle is our overall pick in this lineup. Portable, use it on the go or at your desk. Genuine tapes from brother for the home and office.\n\nNelko P21 Label Maker Machine with Tape is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "So many uses",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dzdtgigbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHJR142G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHJR142G",
     "description": "Nelko P21 Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. 2026 New version: compared with traditional label makers, nelko p21 handheld label maker has half the weight and size, making it smaller, smarter, and ultra-portable. The p21 label maker features bpa-free direct thermal technology.\n\nSide by side with Brother P-Touch, PTD210, Easy-to-Use Label Maker Bundle, the real difference worth noting is nelko label printer connects with ios & android phones via bluetooth.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "2026 New version: compared with traditional label makers",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418T-SRI08L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKS89T75",
     "description": "SUPVAN E11 Keyboard & Bluetooth Label Maker Machine with 4 Tapes is a strong alternative worth comparing directly against the top pick. 3\"), ideal for on-the-go labeling. 2\" margin, just 1/5 the size of others; saves material while improving label efficiency.\n\nSet next to Brother P-Touch, PTD210, Easy-to-Use Label Maker Bundle, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print directly via the keyboard for quick frequent labeling",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WSRxbOkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nAgainst Brother P-Touch, PTD210, Easy-to-Use Label Maker Bundle, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For home and small business",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WIu93O2oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BCW4YMR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BCW4YMR8",
     "description": "NIIMBOT B1 Label Maker is a strong alternative worth comparing directly against the top pick. The niimbot b1 portable label printer works seamlessly with both ios and android devices. The app auto-detects label size, eliminating manual setup.\n\nThe gap between this and Brother P-Touch, PTD210, Easy-to-Use Label Maker Bundle isn't in the essentials, it shows up in charge immediately before turning on for testing.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easy bluetooth connectivity & user-friendly",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XUx6oDEXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HV3MPFD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HV3MPFD",
     "description": "Phomemo Label Maker is a strong alternative worth comparing directly against the top pick. Upgrade version -phomemo d30 bluetooth label maker supports both continuous label tapes and fixed‐length labels. Unlock endless labeling possibilities on this mini label maker through the dedicated \"print master\" app.\n\nSet next to Brother P-Touch, PTD210, Easy-to-Use Label Maker Bundle, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Upgrade version -phomemo d30 bluetooth label maker supports both continuous label tapes and fixed‐length labels",

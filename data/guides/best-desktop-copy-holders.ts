@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312KOgn392L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00C0Q0UDE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00C0Q0UDE",
     "description": "Abankey KLOUD CityBlack Metal Desktop Document Book Holder is the strongest all-around choice here. High quality metal parts and plastic parts. 7 Grooves offer 7 different viewing angles.\n\nHanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet covers similar ground, though an adjustable document clip can be placed on the side edges is what tips the choice one way or the other.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "High quality metal parts and plastic parts",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Po7KomOpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NVK1VW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NVK1VW7",
     "description": "Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet is a strong alternative worth comparing directly against the top pick. Helps to bookmark where you left off and pinch the document. E sheet music, cook book, documents, ipads, laptops, etc under all circumstances.\n\nThe gap between this and Abankey KLOUD CityBlack Metal Desktop Document Book Holder isn't in the essentials, it shows up in classy, simple but elegant design.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "A highlighting side clip",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TOCojgHaS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MTW3CSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MTW3CSG",
     "description": "MSDADA Desk Book Stand Metal Reading Rest Book Holder Adjustable is a strong alternative worth comparing directly against the top pick. The adjustable metal bookstand to reduce head and neck strain; children can effectively correct bad reading posture. Quick folding for easy storage.\n\n8in is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Adjustable metal bookstand to reduce head and neck strain; children can effectively correct bad reading posture",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31685mw+XnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q",
     "description": "3M Desktop Document Holder for Monitor is the priciest pick in this lineup. Keep your documents upright in front of you for easy viewing. Height-adjustable clip secures documents in portrait or landscape view.\n\nHolds letter or legal-sized documents and folds flat for easy storage, a detail worth checking closely before choosing between this and Abankey KLOUD CityBlack Metal Desktop Document Book Holder.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Keep your documents upright in front of you for easy viewing",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31C9OmOXDYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076VB1YKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076VB1YKV",
     "description": "Readaeer Metal Book Stand for Desk Portable Document Holder for Cook Book is a strong alternative worth comparing directly against the top pick. Concentration drops if your neck is not in a proper position when reading. The plate of this book stand is made of metal.\n\nThe gap between this and Abankey KLOUD CityBlack Metal Desktop Document Book Holder isn't in the essentials, it shows up in this book stand is light-weight and can be folded easily, you can carry it everywhere.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Concentration drops if your neck is not in a proper position when reading",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-NrkpEsmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00004Z5QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00004Z5QZ",
     "description": "Fellowes Letter Sized Non-Magnetic Copyholder is a strong alternative worth comparing directly against the top pick. Non-magnetic; made of sturdy, impact-resistant plastic. Track design allows user to re-position line guide and paper holder along the top or side.\n\nEasel back extends for height and angle adjustment, which is the main thing that distinguishes this pick from Abankey KLOUD CityBlack Metal Desktop Document Book Holder.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Non-magnetic; made of sturdy, impact-resistant plastic",

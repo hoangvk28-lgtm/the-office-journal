@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41vOA84B1YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I",
     "description": "From Vaultz, a brand specifically known for reinforced storage products, at specific dimensions with more structural presence than the plastic-only options in our other guides.\n\nFrom a brand specifically known for reinforced storage construction. On price, it's actually priced above EXLIFBAG File Organizer, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "14 x 7 x 12.19 in, letter size",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,865",
     "imageUrl": "https://m.media-amazon.com/images/I/41Gx6GHP52L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRTQ3C7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRTQ3C7G",
     "description": "On the other side, Verify the specific fire-rating certification standard on the current listing.",
     "specs": [
       "Marketed as fireproof, with lids"
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "593",
     "imageUrl": "https://m.media-amazon.com/images/I/410gBpEnZAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMDJF8R2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMDJF8R2",
     "description": "On the other side, Verify the specific fire and water rating certification on the current listing.",
     "specs": [
       "Marketed as fireproof and waterproof, with lock"
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "405",
     "imageUrl": "https://m.media-amazon.com/images/I/51chUNq-ZzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F37SXGQ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F37SXGQ5",
     "description": "The cheapest marketed-fireproof option with real review data, specifically emphasizing handle design in its listing.\n\nOn the other side, Verify fire-rating certification on current listing.",
     "specs": [
       "Marketed as fireproof, with handle emphasis"
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "82",
     "imageUrl": "https://m.media-amazon.com/images/I/41VTQqtPRTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2TTGLDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2TTGLDX",
     "description": "Dual compartments and locking storage with a smaller but positive review sample.",
     "specs": [
       "Dual compartments, locking storage"

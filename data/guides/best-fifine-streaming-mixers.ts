@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51d8QP-91yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5",
     "description": "FIFINE Gaming Audio Mixer is the top pick in this comparison. One XLR microphone input interface is set on the gaming audio mixer, which is great to up your audio quality with your XLR setup. Gaming audio mixer for one mic recording with smooth volume slider fader take your streaming recording to a whole new level with full pleasure.\n\n1ch Surround sound covers similar ground, though the front mute and monitor buttons but not at the back, make it easier to get the audio interface use is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "XLR mic input",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DCz3mzANL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS623RXF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS623RXF",
     "description": "1ch Surround sound is a strong alternative worth comparing directly against the top pick. Elevate voice precision for gaming comms, with a built-in gain of up to -50db, the audio mixer handle XLR mic with high sensitivity. 5mm aux-in enables seamless integration of background sounds.\n\n1 surround- the tactile game/chat dial lets you balance environmental sounds and team communications, emphasize approaching enemy vehicles while maintaining clear party chat.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Elevate voice precision for gaming comms",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eyij7JEWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJLM5PJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJLM5PJR",
     "description": "1ch Surround sound is a strong alternative worth comparing directly against the top pick. Upgrade mic clarity with XLR power-unlock studio-quality voice capture: the 48v phantom power XLR port supports high-sensitivity mics up to -50db gain, while the dynamic/condenser toggle adapts to any microphone type. 5mm aux-in mixes commentary audio, and USB-C pnp works instantly across PC/ps5/switch/mobile.\n\n1 immersion-dominate squad coordination: twist the dedicated game/chat knob to prioritize enemy footsteps or teammate comms.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Upgrade mic clarity with XLR power-unlock studio-quality",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51H5t1l03DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4NGRJVM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4NGRJVM",
     "description": "FIFINE Audio Mixer is a strong alternative worth comparing directly against the top pick. Featured four individual control channels, the gaming mixer can be individually adjusted different devices. Supporting XLR microphone input, the mixer improve audio performance of your microphone.\n\nFIFINE Gaming Audio Mixer covers similar ground, though with the basic usage functions, including mute button, volume adjustment and real-time monitoring, the podcast mixer gives you a quick attention on using the mixer inter to solve the problem of audio adjustment is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "4-channel design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h59zds3cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ3HKDMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ3HKDMX",
     "description": "FIFINE Gaming Equipment Bundle is a strong alternative worth comparing directly against the top pick. Using the gaming equipment bundle with XLR dynamic microphone and gaming audio mixer together enhances your gaming voice experience. Podcast equipment bundle gaming mixer with individual mute control, headphones monitoring and volume fader achieve audio control for a certain output and input channel.\n\nFIFINE Gaming Audio Mixer lands in a similar spot overall, but the deciding factor between the two is connect the XLR dynamic microphone to the PC mixer.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Complete gaming duty",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EQu5gvrhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D91JGGW5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D91JGGW5",
     "description": "FIFINE Gaming Equipment Bundle is the priciest pick in this lineup. Enhance your gaming setup with the gaming equipment bundle, which includes dynamic microphone and gaming audio mixer. The PC mixer kit with slider fader provides you with intuitive control over audio volume levels via the smooth control.\n\nHeld up against FIFINE Gaming Audio Mixer, both cover the basics equally well, what actually separates them is dynamic XLR/USB microphone bundle delivers sound reproduction, capturing the nuances of your voice with crystal clarity.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Versatile gaming set",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eg54x650L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTHPCJN2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTHPCJN2",
     "description": "FIFINE Audio Equipment Bundle for Gaming Podcast is a strong alternative worth comparing directly against the top pick. The combination of podcast equipment bundle with gaming audio mixer and XLR dynamic microphone compensates for the inability to directly control the audio. Controllable colorful RGB on the audio mixer enriches the environment of the game voice to improves the game interest interaction.\n\nThe gap between this and FIFINE Gaming Audio Mixer isn't in the essentials, it shows up in XLR dynamic microphone with SPL of 120db is easier to handle loud or screaming vocals.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Gaming audio",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41swvHU6SaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZDPKPX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZDPKPX5",
     "description": "MAONO G1 Neo Gaming Audio Mixer Audio Interface with XLR Input & 48V is the most affordable pick here that still clears the capability floor for this category. Essential kit for streaming setup: maonocaster g1 neo is the essential gear for gamers and up-and-coming streamers diving into the world of gaming streaming. Build in pro-preamp and 48v phantom power to fully unleash the potential of your XLR microphone, allowing you to quickly and easily achieve the high-quality audio typically associated with streaming setups.\n\nWeighing this against FIFINE Gaming Audio Mixer, the voice change feature allows you to bring a whole new dimension to your gaming streams, you can become the female, male, baby, or robot, creating an engaging and entertaining experience for your viewers ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Essential kit for streaming setup",

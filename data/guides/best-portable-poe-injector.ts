@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aehF6O8wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG7H3PMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG7H3PMD",
     "description": "This injector's listing specifically states compatibility with common DeWalt and Milwaukee cordless drill batteries (FlexPower, DCB200, M18), letting a field technician power a PoE device using tool batteries they likely already carry rather than a dedicated battery pack.\n\nCompared to the DC-input picks below, this one's tool-battery compatibility is a unique convenience for technicians who already carry DeWalt or Milwaukee batteries for other job site equipment.\n\nBest for field technicians who already carry DeWalt or Milwaukee cordless tool batteries and want to reuse them for PoE testing or temporary power.",
     "specs": [
       "24V/50V passive or 802.3af/at active PoE",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4199gkxbUFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZGCPPX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZGCPPX8",
     "description": "This injector's listing specifically states named compatibility with ePMP2000/3000, Force400/425, Q61, and other point-to-point radio equipment, along with an environmentally hardened -40C to 80C operating range for outdoor solar deployments.\n\nCompared to the DeWalt-compatible pick above, this one accepts a continuous DC power source like a solar panel or battery bank rather than swappable removable batteries, better suited to a permanent remote installation than a technician's mobile toolkit.\n\nBest for buyers powering point-to-point radios or PoE lighting from a solar panel or battery bank in a permanent remote installation.",
     "specs": [
       "12-48VDC input, 30W 802.3af/at output",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-3qCenr+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NP2KM3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NP2KM3R",
     "description": "This converter's listing specifically states it accepts a 12-30V DC or RJ45 PoE input and steps it up to a regulated 48V PoE output, named as working well with portable battery packs, mini-UPS systems, and vehicle power sources. Its stated named compatibility with TP-Link EAP-225 access points confirms real-world device pairing.\n\nCompared to the two pricier picks above, this one's lower 12-30V input range specifically suits a 12V vehicle electrical system or a standard portable battery pack rather than requiring a higher-voltage solar setup.\n\nBest for buyers powering a PoE access point or camera from a vehicle's 12V system or a standard portable battery pack.",
     "specs": [
       "12-30V DC or PoE input, 48V PoE output",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312OLJQuubL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRVQ4GZ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRVQ4GZ1",
     "description": "This injector's listing specifically states a 12-60V DC input range, the widest input range in this comparison, regulating down to a 30W 24V passive PoE output for remote infrastructure applications. Its diode isolation between the RJ45 power input and DC power input protects connected equipment from cross-feeding.\n\nCompared to the inline converter pick above, this one's wider 12-60V input range accommodates a broader range of battery voltages and solar panel configurations, at a few dollars more.\n\nBest for buyers who need the widest possible DC input voltage range to accommodate different battery or solar panel configurations.",
     "specs": [
       "12-60V DC input, 24V 30W passive PoE output",

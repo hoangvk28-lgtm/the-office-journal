@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "6 to 19 inches make it a genuine match for Dell's heavier gaming-oriented lines, which run hotter and weigh more than a thin ultrabook. 5-inch turbo fan and a stated 44 degree Celsius reduction target the kind of sustained thermal load a Dell gaming laptop can generate under intensive use.\n\nSize range and reinforced design suit heavier Dell gaming laptops well. On price, it's actually priced above Kootek Laptop Cooling Pad Cooler Stand with 5 Quiet Fans, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Up to 70dB at maximum fan speed.",
     "specs": [
       "Reinforced chassis, 15.6-19 inch compatibility",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "The listing explicitly names Dell among the laptop brands it's designed for, alongside HP, Alienware, and ASUS, spanning the 12 to 17 inch range that covers most mainstream Dell Inspiron and Latitude models. Five fans with selectable operation (1, 4, or all 5) and six height settings offer real flexibility to match your specific Dell laptop's vent placement and preferred angle.\n\nOn the other side, No stated maximum laptop weight capacity.",
     "specs": [
       "Explicitly names Dell as a compatible brand",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "This listing also explicitly names Dell among compatible brands, and its slim, lightweight profile suits thinner Dell laptops better than the bulkier gaming-oriented picks in this guide. Three fans at a documented 1200 RPM pull air from the bottom, a reasonable match for a slim Dell ultrabook's more modest cooling needs compared to a gaming chassis.\n\nOn the other side, Not engineered around any specific Dell chassis vent layout.",
     "specs": [
       "Explicitly names Dell as a compatible brand",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MNLZRfO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1",
     "description": "3 inch laptops, this pad's range fits many Dell gaming and workstation-oriented models, though the listing describes broad compatibility rather than Dell-specific engineering. Six RGB fans and an LCD speed readout add styling on top of genuine six-height adjustability for ergonomic comfort.\n\nThe real tradeoff against that pick: Not Dell-specific, broad universal compatibility only.\n\nOn the other side, Sized for larger laptops only, not thin ultrabooks.",
     "specs": [
       "15-17.3 inch compatibility, broad brand support",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51cdB-ugjML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2",
     "description": "3 inch range that covers nearly the entire Dell laptop lineup from thin ultrabooks to larger models. Six fans with independent speed control and seven height settings give strong flexibility for matching your specific Dell laptop's needs, at the lowest price in this guide.\n\n3 Inch with 6 RGB Fans.\n\nOn the other side, No stated DB noise rating.",
     "specs": [
       "Explicitly names Dell as a compatible brand",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "6 to 17 inch laptops, this pad suits larger Dell models with a slim, portable design and a metal mesh carrying surface for stability. Three ultra-quiet fans keep noise down, a reasonable choice if you use a larger Dell laptop in a shared workspace where fan noise matters.\n\nOn the other side, Only 2 height settings.",
     "specs": [
       "15.6-17 inch compatibility",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "Razer's three magnetic frames are sized for different laptop widths from ultra-portable 14 inch to 18 inch powerhouses, a range broad enough to cover both thinner and heavier Dell laptops, though the listing does not name Dell specifically. Adaptive smart cooling automatically manages fan speed based on system temperature, which suits a demanding Dell gaming laptop's variable thermal load well.\n\n6\"-17\" Laptop Cooler Cooling Pad. The real tradeoff against that pick: Does not name Dell specifically in its compatibility list.\n\nOn the other side, Requires Razer Synapse software for full customization.",
     "specs": [
       "3 magnetic frames, 14 to 18 inch width range",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Jqy02xExL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN",
     "description": "6 inch laptops, this pad targets Dell's smaller and thinner models specifically, with nine fans reaching up to 2600 RPM for strong airflow relative to its compact size class. Five height settings and up to a 34 degree tilt give real ergonomic range for a smaller-format pad.\n\nOn the other side, Alloy mesh surface, not a full metal chassis.",
     "specs": [
       "12-15.6 inch compatibility",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CF8EvQ7iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ",
     "description": "Bostitch Office Heavy Duty Stapler is our overall pick in this lineup. No-jam technology eliminates frustrating staple jams. Opens 180 degrees for tacking or crafting use.\n\nSide by side with Bostitch Office Executive 3 in 1 Stapler, the real difference worth noting is flat clinch design for flatter and neater paper stacks.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "No-jam technology eliminates frustrating staple jams",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vOJNfIHjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0013CBFE4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0013CBFE4",
     "description": "Bostitch Office Executive 3 in 1 Stapler is a strong alternative worth comparing directly against the top pick. One-finger stapling by paperpro requires 80% less force. No-jam technology for smooth, hassle-free stapling.\n\nHeld up against Bostitch Office Heavy Duty Stapler, both cover the basics equally well, what actually separates them is easily staples up to 20 sheets.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "One-finger stapling by paperpro requires 80% less force",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pTyRUUMcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006JNU2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006JNU2",
     "description": "Bostitch Office Electric Stapler is the top-tier pick in this comparison. Impulse drive technology lets you remove your paper stack immediately after the stapler fires, no waiting for the mechanism to retract. Electric stapling power easily secures up to 30 sheets at once, ideal for reports, presentations, and everyday office paperwork.\n\nBostitch Office Heavy Duty Stapler lands in a similar spot overall, but the deciding factor between the two is push-button magazine release ejects the staple tray instantly for fast, no-fuss reloading.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "3X faster stapling",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41f4dxNvlZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX3LM4MS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX3LM4MS",
     "description": "Bostitch Titan Heavy Duty Metal Stapler is a strong alternative worth comparing directly against the top pick. Durable, solid metal contruction stapler for high-quality stapling. Easily staples up to 50 sheets, twice as many pages as standard staples!\n\nBostitch Office Heavy Duty Stapler is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Heavy-duty performance",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zFTU9QpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1",
     "description": "Bostitch Office Stapler is the most affordable pick here that still clears the capability floor for this category. Staple together papers with the bostitch office no-jam premium desktop stapler. No-jam technology for smooth stapling.\n\nThe gap between this and Bostitch Office Heavy Duty Stapler isn't in the essentials, it shows up in opens for bulletin board tacking.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Staple together papers with the bostitch office no-jam premium desktop stapler",

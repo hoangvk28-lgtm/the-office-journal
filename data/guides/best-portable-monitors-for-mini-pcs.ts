@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OXc4g9NHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9",
     "description": "A genuine 2K panel with full-size HDMI and real VESA holes, letting you piggyback-mount it on the same arm as a Mini PC that already has its own VESA bracket, a compact-desk win most competitors never mention. 0's bandwidth at this resolution, no mismatch here.\n\n5 Inch 120Hz for one main reason. VESA piggyback-mountable alongside a Mini PC's own bracket. 5 Inch 120Hz, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, USB-C video output depends on your specific Mini PC's port capability.",
     "specs": [
       "18.5-inch 2K QHD, 120Hz, 120% SRGB",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 10,899 Amazon ratings",
     "reviews": "10,899 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OlDMVIAEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ",
     "description": "FreeSync here actually matters for a Mini PC in a way it doesn't for a MacBook, since many budget Mini PCs use AMD-integrated graphics that support variable refresh, worth checking your specific Mini PC's GPU before counting on it. Its 360-degree adjustable VESA bracket is unusually flexible for piggyback mounting alongside a Mini PC.\n\n5 Inch 2K QHD 120Hz 120% SRGB.\n\nOn the other side, 1080p, not a sharp 2K panel.",
     "specs": [
       "18.5-inch 120Hz, 125% SRGB, FreeSync",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,044 Amazon ratings",
     "reviews": "2,044 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51+nqT75sRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH",
     "description": "If you're driving three displays off one Mini PC (its own primary monitor plus two portable monitors like this one), be aware that display controller bandwidth often splits across outputs, sometimes forcing one to drop to 30Hz or reduced resolution, an interaction most multi-monitor guides never calculate. This pick's modest 1080p/100Hz spec is realistic to sustain even under that kind of bandwidth split.\n\nOn the other side, 100Hz has limited benefit if your Mini PC caps at 60Hz anyway.",
     "specs": [
       "18.5-inch FHD, 100Hz, 125% SRGB",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 1,146 Amazon ratings",
     "reviews": "1,146 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/511f4ilCSyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9GNMDX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9GNMDX3",
     "description": "5-inch alternative with a full-size HDMI port, VESA mount, and blue-light/flicker-free eye care, useful if your Mini PC setup runs long unattended sessions (a home server dashboard, for instance). At 125% SRGB it's a genuine step above the entry-level EVICIV pick, though not dramatically so.\n\nOn the other side, Higher price than EVICIV.",
     "specs": [
       "18.5-inch FHD, 125% SRGB, 100Hz",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "1 or a capable USB-C DisplayPort Alt Mode source to reach full spec, verify your specific Mini PC's HDMI version before assuming you'll hit 144Hz over that port. 0 port will still drive this at 1440p/60Hz reliably, just not the full 144Hz.\n\n5 inch FHD 125% SRGB 100Hz. 1 or capable USB-C, verify your Mini PC's port version.\n\nOn the other side, 110% SRGB, not the highest gamut available.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz, 470 nits",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3",
     "description": "A full metal chassis and dual VESA holes make this a durable pick for a Mini PC setup that stays put at one desk. Its HDMI port is explicitly rated for 120Hz, a more honest number than 144Hz-over-HDMI claims some competitors quietly cap lower, verify which port (USB-C vs. HDMI) you're actually using for the full refresh rate.\n\nOn the other side, Smaller screen than the large-format options.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz USB-C/120Hz HDMI",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51qArK7ES4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS6M3BZK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS6M3BZK",
     "description": "At 500 nits peak brightness (locked to 300 nits over USB-C alone, full brightness requires the included power adapter), this is a bright large-format option for a Mini PC desk near a window. VESA mountable for piggyback setups alongside your Mini PC's own bracket.\n\n5K QHD 110% SRGB 144Hz USB-C. The real tradeoff against that pick: Highest price in this guide.",
     "specs": [
       "18.5-inch 2K QHD, 120Hz, up to 500 nits",

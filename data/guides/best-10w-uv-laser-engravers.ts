@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41to6qwwiqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCM4PN21?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCM4PN21",
     "description": "874mw output power, fda, positioning it for 10w uv buyers specifically.\n\nHigh-precision marking is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 10w uv, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "175x175 dimensions",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tPrjnkNCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX5LSQ91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX5LSQ91",
     "description": "10W CRS UV Marking Machine, Precision Marking Engraver for Metal Plastic Glass, 175 175mm and is built around crs uv source for ultra-fine precision, positioning it for 10w uv buyers specifically.\n\n10W UV for Heat-Sensitive Materials is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 10w uv, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "CRS UV Source for Ultra-Fine Precision",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410MAX9SZKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFCM28G4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFCM28G4",
     "description": "874mw output power, fda, positioning it for 10w uv buyers specifically.\n\nLaser Source Power is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 10w uv, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "200x200 dimensions",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C5HJH16lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX8XSLBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX8XSLBM",
     "description": "10W CRS UV Marking Machine & Engraver with Electric Z-Axis, 70mm & 175mm Field Lenses, D80 and is built around crs uv source for ultra-fine precision, positioning it for 10w uv buyers specifically.\n\n10W UV for Heat-Sensitive Materials is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 10w uv, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "CRS UV Source for Ultra-Fine Precision",

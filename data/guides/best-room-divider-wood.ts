@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "7,623",
     "imageUrl": "https://m.media-amazon.com/images/I/51eN5STzThL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0135AV5XC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0135AV5XC",
     "description": "Instead of solid slats or flat panels, each section is woven from eco-friendly wood in a distinctive lattice pattern that filters light while still marking a clear visual boundary.\n\n4 lbs it's noticeably lighter than most wood dividers in this list, easy for one person to fold and reposition. Metal hinges join the panels for a fold that holds its shape without loosening over time.",
     "specs": [
       "70.5\"W x 71\"H, 4 panels",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "984",
     "imageUrl": "https://m.media-amazon.com/images/I/51lVjlsR99L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MSXEB3B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MSXEB3B",
     "description": "This Roundhill screen brings authentic Japanese shoji styling to a cherry wood frame, with rice paper panels that let natural light filter softly through rather than blocking it entirely. That translucency makes it a good fit for a room that still needs daylight to reach both sides, unlike the fully opaque bamboo or carved picks in this list.\n\nTwo-way hinges let it fold in either direction, and it ships ready to use with no assembly required.",
     "specs": [
       "72\"W x 71\"H, 4 panels",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "3,422",
     "imageUrl": "https://m.media-amazon.com/images/I/51A1yxZgtlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH34Z6F5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH34Z6F5",
     "description": "Aurra swaps traditional slats for an intricate mosaic pattern across a black-and-gold frame, the most upscale-looking design among the modern wood picks in this list. Engineered wood keeps the panels lighter than solid hardwood while the non-woven fabric backing adds opacity behind the decorative cutout pattern. 3 inches tall it's sized for a standard room split, and the hinge action moves smoothly from a flat straight line to a full zigzag fold. 6 stars it has one of the strongest review profiles in this list.",
     "specs": [
       "69.4\"W x 70.3\"H, 4 panels",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,836",
     "imageUrl": "https://m.media-amazon.com/images/I/41vmFGJDZPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086QGGYX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086QGGYX6",
     "description": "This FDW pick pairs bamboo and pine in the densest slat spacing of any bamboo divider in this list, which means it blocks light and sightlines more completely than the mesh or shoji-style picks above. If your priority is full visual privacy rather than a decorative pattern, the tight slat gaps here do that job better than any other pick.\n\n7 inches wide by 72 inches tall, and anti-slip mats on the base of every panel help keep it from sliding on smooth flooring, a detail most wood dividers in this list skip.",
     "specs": [
       "17.7\"W/panel x 72\"H, 4 panels",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,700",
     "imageUrl": "https://m.media-amazon.com/images/I/61HgXTWueOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B007KIWUIK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B007KIWUIK",
     "description": "The Rajasthan divider is hand-carved on both sides, the only pick in this list that looks equally finished from either direction, so there's no wrong side to face into a room. Mango wood over an MDF core gives it real heft, and at 80 inches wide it's also the widest hand-carved pick here. Twelve folding hinges let the panels move freely, and at 50 lbs it's the sturdiest, most substantial piece in this entire list, a genuine furniture-grade divider rather than a lightweight screen. No assembly is required despite the detailed carving. Widest hand-carved pick at 80\".",
     "specs": [
       "80\"W x 72\"H, 4 panels",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,024",
     "imageUrl": "https://m.media-amazon.com/images/I/518FUSm-OqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QQ25W3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QQ25W3P",
     "description": "Each panel is handmade by professional carpenters in a 5-medallion diamond weave pattern, giving it the most boho, rustic look of any pick here. At 63 inches wide by 72 inches tall it's on the narrower side, and two-way hinges let it fold in either direction. No assembly is required, making it an easy first wood divider to try without a big investment.",
     "specs": [
       "63\"W x 72\"H, 4 panels",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "206",
     "imageUrl": "https://m.media-amazon.com/images/I/41G-YfI6YeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GVL97G1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GVL97G1",
     "description": "HOMCOM builds this divider from paulownia, the lightest wood species used by any pick in this list, so it's easier to lift, fold, and move than a comparable divider in oak, mango, or pine. Three removable shelves are built into the panels, a rare feature among wood dividers that lets you display or stash small items right at the boundary line.\n\nThe louvered slat design allows some airflow while still creating a strong visual break, and elevated feet lift the base slightly off the floor to resist moisture damage. At 63 inches wide and 67 inches tall it's on the shorter, more compact end of this list.\n\nComes with 3 removable display shelves.",
     "specs": [
       "63\"L x 67\"H, 4 panels",
@@ -401,7 +401,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "135",
     "imageUrl": "https://m.media-amazon.com/images/I/51TPmMSeIyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSSTLF47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSSTLF47",
     "description": "JOSTYLE stretches the shoji format across 6 panels and 104 inches wide, the widest shoji-style pick in this list by a wide margin, covering more of a large room than any other translucent option here. Pine wood frames hold non-woven fabric panels rather than traditional rice paper, trading a little authenticity for extra durability.\n\nStainless steel 180-degree hinges are the most durable hinge type in this list, built to hold up to repeated folding without loosening. 9 inches tall it delivers standard privacy height across the widest span of any shoji-style divider here, and no assembly is required.",
     "specs": [
       "104\"W x 70.9\"H, 6 panels",

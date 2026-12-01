@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a55TE8WML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8",
     "description": "Flip-open, tool-free design presses the aluminum lid's thermal pad directly against the SSD for better heat transfer than slide-in enclosures. 2 Gen 2), no SATA support.\n\nReinforced ABS frame with an aluminum alloy top keeps the drive protected while staying slim enough for travel. No drivers or external power needed, works across laptops, desktops, and gaming handhelds.\n\n2 NVMe Enclosure for one main reason. Thermal pad presses directly against the SSD for better cooling than slide-in designs. 2 NVMe Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 10Gbps ceiling limits it against 40/80Gbps enclosures.",
     "specs": [
       "10Gbps USB 3.2 Gen 2",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XU4Tlu8WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM",
     "description": "2 Gen 2, with a tool-free buckle design for M/B+M key NVMe SSDs in 2230/2242/2260/2280 sizes up to 8TB. Ships with an extra silicone case for added protection.\n\nBuilt-in short-circuit and over-current protection guards the SSD during transfers. 2 Gen 2 cable, and it does not support SATA NGFF or MSATA drives.\n\n2 Gen 2 cable to hit 10Gbps.",
     "specs": [
       "10Gbps USB 3.2 Gen 2, RTL9210 chip",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ErAAidH4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y",
     "description": "2 Type-C, bus-powered with no external adapter needed.\n\nThe ultra-slim aluminum case with ABS frame keeps it travel-friendly, and Sabrent rates real-world transfers up to 1000MB/s with a fast NVMe drive. A straightforward pick when you need SATA compatibility that the NVMe-only Sabrent models lack.\n\nOn the other side, 10Gbps ceiling versus Sabrent's 40Gbps options.",
     "specs": [
       "10Gbps USB 3.2, NVMe + SATA dual protocol",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Rq3Cvdq+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G14NBCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G14NBCS",
     "description": "Built on the Realtek RTL9210 chip for UASP-accelerated transfers up to 10Gbps, with real-world read/write over 900MB/s on high-performance NVMe media. Supports NVMe M-Key SSDs only in 2230/2242/2260/2280 sizes up to 8TB, explicitly not SATA or Mac-sourced SSDs.\n\nORICO now ships an upgraded 2-in-1 USB-C-to-C-and-A cable instead of two separate cables, randomly one or the other per unit.\n\nThe real tradeoff against that pick: NVMe only, no SATA support.\n\nOn the other side, Cable type shipped is randomized between C-to-C and C-to-A.",
     "specs": [
       "10Gbps USB 3.1 Gen 2, RTL9210 chip",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FP472MV6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP85BQKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP85BQKV",
     "description": "A cable-free design: open the magnetic protective cover and plug directly into a USB-C port with no separate data cable needed, exclusively for 2230 NVMe SSDs at up to 10Gbps (1Gb file per second) via the JMS583 A3 chip.\n\nUSB-powered with no external adapter, durable aluminum construction with a free thermal compound pad included.\n\nOn the other side, Direct USB-C plug design means no cable-length flexibility for awkward port placements.",
     "specs": [
       "10Gbps, 2230 only, wire-free direct USB-C plug",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZHACplXRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP8Q5TKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP8Q5TKV",
     "description": "MAIWO explicitly lists compatibility with the Crucial P310, WD_Black SN770M, and OSCOO ON1000T drives. Full aluminum body handles heat dissipation to avoid thermal throttling, works across PCs, Macs, smartphones, and gaming consoles.\n\nOn the other side, Named compatibility list implies other drives may not seat as securely.",
     "specs": [
       "10Gbps, magnetic connector, 2230/2242",

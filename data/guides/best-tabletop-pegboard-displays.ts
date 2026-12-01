@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "243 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41xAYtEPScL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D28PWFMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D28PWFMS",
     "description": "A compact 17 by 13 inch metal display stand with 12 hooks, sized for a vendor table at a craft show rather than a home desk, and built for showcasing small items like jewelry or accessories for sale.",
     "specs": [
       "17 x 13 inch tabletop stand",
@@ -207,7 +207,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "243 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/511s8JMkbmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D28G6X4W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D28G6X4W",
     "description": "The same 17 by 13 inch metal display stand as the white version, in a black finish that suits darker or more premium-feeling product displays like jewelry or craft goods.\n\n6-star rating, the choice between this and the white version comes down entirely to which finish complements your specific products.\n\nBlack finish suits darker or premium product displays. That said, not designed for home desk cable or accessory organization.",
     "specs": [
       "17 x 13 inch tabletop stand",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "378 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51HfN7wt6vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP15DGV5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP15DGV5",
     "description": "A two-piece set with 20 hooks total specifically suited to keychain or small-item displays, giving more hanging capacity and the flexibility of two separate stands rather than one fixed unit.",
     "specs": [
       "2 stands included",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "146 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Y4wFudmPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBHJ71VB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBHJ71VB",
     "description": "A set of four 12 by 16 inch metal display panels, giving substantially more total display area than the single or double-stand options, appropriate for vendors with a larger booth or retail counter to fill.\n\nMetal build holds up to repeated booth setup and teardown.",
     "specs": [
       "4 panels, 12 x 16 inches each",

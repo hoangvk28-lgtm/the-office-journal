@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3891",
     "imageUrl": "https://m.media-amazon.com/images/I/31NRp-xRm+S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U",
     "description": "This is not TL-30 certified, no evidence in our research confirms UL 687 testing at any tier for this specific model. It is California DOJ certified as a gun safe, a genuine formal credential, but a distinct standard from burglary-resistance classification. Two live-locking bolts and steel construction provide basic theft deterrence.\n\nBolt-down hardware is included for floor anchoring, and a confirmed interior light aids visibility. 78 cubic feet with the widest interior in our broader small-safe research, this is the strongest consumer-grade alternative here, meaningfully lighter and less robust than a genuine TL-30 unit.\n\nGenuine CA DOJ gun safe certification, a real formal credential.",
     "specs": [
       "NOT TL-30 certified, CA DOJ certified gun safe instead",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "834",
     "imageUrl": "https://m.media-amazon.com/images/I/41J3CS4nopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPJHDZ2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPJHDZ2X",
     "description": "At 20 pounds, this is dramatically lighter than a TL-30 rated safe, which typically weighs hundreds of pounds and requires professional installation. 3 seconds stores up to 30 registered fingerprints.\n\nA backup 3-8 digit PIN and two emergency override keys cover recovery, and an illuminated keypad with silent mode supports discreet access, strong consumer-grade features that don't approach the physical resistance a TL-30 classification requires.",
     "specs": [
       "NOT TL-30 certified, 20 lbs (far lighter than a genuine TL-30 unit)",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "8214",
     "imageUrl": "https://m.media-amazon.com/images/I/41RK6qkncSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q",
     "description": "An adjustable, removable interior shelf reconfigures for varied storage, and confirmed mounting to wall, floor, or shelf with four included expansion bolts provides genuine anti-removal anchoring for a consumer-grade product, though this is not equivalent to a professionally installed TL-30 unit.\n\nThree operation indicator lights confirm keypad status, and two emergency override keys back up the keypad. A reasonable general safe at a fraction of what genuine TL-30 certification would cost.\n\nGenuine anchoring hardware and reconfigurable interior for consumer use.",
     "specs": [
       "NOT TL-30 certified",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "412",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ze3nZUyLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LDLRLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LDLRLW",
     "description": "4 access methods, fingerprint, numeric keypad, emergency key, and Type-C external power, offer strong consumer-grade redundancy. Two 20mm solid locking bolts and a 42mm thick door provide basic physical security, well short of TL-30-tier construction.\n\nA bright interior LED helps visibility, and this offers a lower price than comparable biometric alternatives, a strong consumer choice on its own merits, not as a TL-30 substitute.\n\nMost access-method redundancy among the non-certified alternatives here.",
     "specs": [
       "NOT TL-30 certified",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "No TL-30 certification confirmed, and at this price, genuine UL 687 testing would be essentially unheard of. A magnetic auto-locking door and reinforced solid steel construction provide basic theft deterrence, at the lowest price in this comparison.\n\nThis is honest, proven, low-cost consumer security, and we're presenting it exactly as that rather than implying a specialist certification it doesn't have and couldn't plausibly carry at this price point.",
     "specs": [
       "NOT TL-30 certified",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "This is a useful general security safe, the largest capacity among these consumer alternatives, with a removable shelf and three access methods including USB-C emergency power, but it is not certified burglary-resistant at any tier.\n\nPre-drilled mounting holes let you anchor it, a genuine anti-removal step for a consumer safe, though this remains a meaningfully different security category from a professionally installed, TL-30 certified unit.\n\nLargest capacity among the consumer-grade alternatives here.",
     "specs": [
       "NOT TL-30 certified",
@@ -338,7 +338,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "A peg-mounting system offers genuine concealment for a consumer safe, and two separate access codes support shared access. SPCC steel construction with 18mm dual locking bolts backs the physical security.\n\nConcealment is a different security strategy from certified burglary resistance, useful in its own right but not a substitute if formal TL-30 protection is your actual requirement.",
     "specs": [
       "NOT TL-30 certified",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "22264",
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "No TL-30 certification confirmed, and this pick's genuine strength lies elsewhere: UL classified for fire endurance at 1550°F for 30 minutes, a real, verifiable, and entirely different certification from burglary resistance. A lifetime after-fire replacement guarantee backs this specific claim.\n\nA privacy key lock and carrying grips support portability, the opposite design philosophy from a heavy, fixed TL-30 unit. Choose this for genuine fire protection, not as a burglary-resistance substitute.\n\nGenuine, verifiable UL fire classification, a real formal credential in a different category.",
     "specs": [
       "NOT TL-30 certified, UL fire classification instead (different standard)",

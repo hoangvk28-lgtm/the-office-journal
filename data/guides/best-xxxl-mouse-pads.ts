@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jtopxVgcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKTX5LFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKTX5LFX",
     "description": "LifeTrim Huge 46”x17” 5mm Gaming Mouse Pad Large Mouse Pad for Desk Gaming is the top pick in this comparison. The black gaming mouse pad large, offers an expansive surface area measuring 46 x 17 inches. 2 inches (5mm), this large mouse pad gaming offers a comfortable and cushioned surface for extended gaming sessions, reducing wrist fatigue.\n\nAgainst SteelSeries QcK Gaming Mouse Pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Large surface area",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11z29s4uvKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC",
     "description": "SteelSeries QcK Gaming Mouse Pad is the top-tier pick in this comparison. With over 10 million sold, the SteelSeries QcK is the does-it-all surface, empowering gamers around the world and champions on the biggest esports stages to play their best. Encompass your battlestation with a surface you can trust; empower yourself to tackle any challenge with QcK XXL coverage for your keyboard, mouse, and monitor for a clean, sleek gaming setup.\n\nAgainst LifeTrim Huge 46”x17” 5mm Gaming Mouse Pad Large Mouse Pad for Desk Gaming, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Over 10 million sold",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31faHKUPNmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08V8BNPR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08V8BNPR6",
     "description": "Large Gaming Mouse Pad is the best-value option in this roundup, priced lowest without a real capability gap. 75 inch, provides larger area to fit your keyboard and mouse and other desk items. With comfortable lycra surface and breathable material to the pads.\n\nSide by side with LifeTrim Huge 46”x17” 5mm Gaming Mouse Pad Large Mouse Pad for Desk Gaming, the real difference worth noting is effectively prevent damage from spilled drinks or other accidents.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Large and well suited size",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QDK-cSupL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGPYXCGL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGPYXCGL",
     "description": "Japanese Full Moon Large Mouse Pad, Gaming Keyboard Desk Pad, Extended Mouse Mat is a strong alternative worth comparing directly against the top pick. Lengthening and thickening will make your mouse desk pad more textured, give you a comfortable experience. Keyboard pad is a beautiful desk decoration and gift.\n\nLifeTrim Huge 46”x17” 5mm Gaming Mouse Pad Large Mouse Pad for Desk Gaming is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Big mouse pad",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ioPF4QeYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01L731DSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01L731DSQ",
     "description": "Cmhoo XXL Professional Large Mouse Pad & Computer Game Mouse Mat is a strong alternative worth comparing directly against the top pick. Large, smooth surface area allow better mouse movement. 12inches, 900mm x 400mm x 3mm) makes it provide larger area fits both for keyboard and mouse.\n\nLifeTrim Huge 46”x17” 5mm Gaming Mouse Pad Large Mouse Pad for Desk Gaming lands in a similar spot overall, but the deciding factor between the two is it is long-lasting anti-fray rugged stitching surrounds mouse pad to increase durability.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Large, smooth surface area allow better mouse movement",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yh6+a474L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMDR2B2D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMDR2B2D",
     "description": "Anime Desk Mat XXL Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. 75 inches (80 x 40 cm), enough to hold your laptop, keyboard, mouse, and other office and school supplies while giving you plenty of room to move your mouse around. The mouse mat on the desk has tightly stitched edges to make the desk pad more beautiful and deformation and decoupling, less prone to wear.\n\nSet next to LifeTrim Huge 46”x17” 5mm Gaming Mouse Pad Large Mouse Pad for Desk Gaming, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large size",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bITayGIAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQTYJW32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQTYJW32",
     "description": "HGWALP Large Gaming Mouse Pad Extended XXL Mouse Mat Long Desk Pad is a strong alternative worth comparing directly against the top pick. 7in, 90x40cm, this large mouse pad has enough space to put laptop, mouse, keyboard, no need to move it often like the traditional small mouse mat, can move mouse freely. Our giant mouse pad feature a non-slip PU base that keeps the pad firmly in place on your desk or table.\n\nSet next to LifeTrim Huge 46”x17” 5mm Gaming Mouse Pad Large Mouse Pad for Desk Gaming, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Large gaming mouse pad",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NRDsDrreL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ78RXRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ78RXRQ",
     "description": "Japanese Desk Mat Riverside Full Moon Desk Pad Black Red Large Mouse Pad Gaming is a strong alternative worth comparing directly against the top pick. The bottom base of the full desk mouse pad is made of good natural rubber, which is no harm to human heath. Double stitched edges protect the mouse mat from wear, deformation, fraying.\n\nLifeTrim Huge 46”x17” 5mm Gaming Mouse Pad Large Mouse Pad for Desk Gaming is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Extended size",

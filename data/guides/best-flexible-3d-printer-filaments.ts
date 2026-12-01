@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415hQ79ETVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VDP2S3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VDP2S3P",
     "description": "75mm is our overall pick in this lineup. Engineered for unparalleled flexibility and durability. Setting the standard for impeccable layer adhesion and delivering impressive results.\n\n75mm isn't in the essentials, it shows up in overture filaments seamlessly integrates with most consumer and industrial 3D printers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-quality tpu material",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51f3qTCjAiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XHLWVFJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XHLWVFJ",
     "description": "75mm is a strong alternative worth comparing directly against the top pick. Crafted from premium thermoplastic polyurethane (tpu) with a shore hardness of 95a±2, this filament balances exceptional elasticity and toughness. Equipped with a patented clog-free formula and 24-hour pre-drying process, it minimizes jams and bubbles from the source, ensuring consistent, smooth extrusion.\n\n75mm, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "95A high-elasticity & wear-resistant tpu material",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Pr22enmML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09V7HXGKR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09V7HXGKR",
     "description": "75 mm is a strong alternative worth comparing directly against the top pick. Flashforge flexible is more elastic than tpu and can stretch up to four times its original length. Flashforge flexible pla is beginner-friendly and works with both bowden and direct drive extruders, though bowden setups may need adjustments.\n\n75mm, the real difference worth noting is our filament is engineered for smooth, clog-free printing.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High elasticity",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sb6lPQKJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMRJN1MN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMRJN1MN",
     "description": "75mm 250g is a strong alternative worth comparing directly against the top pick. 75mm tpu filament with a shore hardness of 95a, offering rubber-like elasticity, abrasion resistance, and impact strength for durable, flexible prints.\n\n75mm is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-quality 1.75mm tpu filament with a shore hardness of 95a",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eLjc4kvhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1HSZY43?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1HSZY43",
     "description": "Frucindra Glow in the Dark TPU 95A 3D Printer Filament Bundle is a strong alternative worth comparing directly against the top pick. This glow in the dark tpu filament set includes 4 spools, 250g each with a total weight of 1kg. 95A hardness & high elasticity: crafted from premium tpu 95a base material, frucindra glow in the dark tpu filament balances firmness and softness perfectly.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Captivating glow in the dark effect",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-QhatbiaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXNWK6NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXNWK6NS",
     "description": "75mm, (1kg, Black, 95a TPU) is a strong alternative worth comparing directly against the top pick. Sunlu high speed tpu filament can print 3 times fast as ordinary tpu filaments, strikes the ideal balance between softness and resilience. Tpu filament is made of flexible thermoplastic polyurethane, featuring shore hardness of 95a, and items printed with it can easily withstand severe collisions during sports and wear and tear in daily use.\n\n03mm is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Tpu for fast printing",

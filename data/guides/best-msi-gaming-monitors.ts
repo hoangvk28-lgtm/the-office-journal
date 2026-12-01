@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oP4h0SwlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKTXF5BX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKTXF5BX",
     "description": "Msi MAG 274QRFW X32 27-inch 2560 x 1440 (QHD) Gaming Monitor is our overall pick in this lineup. ) response time, optimizes screen colors and brightness. Respond faster with smoother frames.\n\n) response time, eliminate screen tearing and choppy frame rates.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Provides 0.5ms",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ibXTpttLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H72M95QS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H72M95QS",
     "description": "Msi MAG 321UPD E14 32-inch 3840 x 2160 (UHD) Gaming Monitor is the priciest pick in this lineup. Easily switch between different resolutions and refresh rates, allowing user to adjust settings based on the game. ) response time, eliminates screen tearing and choppy frame rates.\n\nOptimized for seamless compatibility with gaming consoles like ps5 and xbox series x, a detail worth checking closely before choosing between this and msi MAG 274QRFW X32 27-inch 2560 x 1440 (QHD) Gaming Monitor.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Easily switch between different resolutions and refresh rates",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41igf5jXm8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG69TW2B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG69TW2B",
     "description": "Msi MAG 321CQF E18 32-inch 2560 x 1440 (QHD) Gaming Office Monitor is a strong alternative worth comparing directly against the top pick. ) response time, optimizes screen colors and brightness. Respond faster with smoother frames.\n\n) response time, eliminate screen tearing and choppy frame rates, a detail worth checking closely before choosing between this and msi MAG 274QRFW X32 27-inch 2560 x 1440 (QHD) Gaming Monitor.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Provides 0.5ms",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S8Sq0ia0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR4V24K2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR4V24K2",
     "description": "Msi MAG 342CQRF E20 34-inch 3440 x 1440 (UWQHD) Gaming Monitor is a strong alternative worth comparing directly against the top pick. ) response time, optimizes screen colors and brightness. Respond faster with smoother frames.\n\n) response time, eliminate screen tearing and choppy frame rates, which is the main thing that distinguishes this pick from msi MAG 274QRFW X32 27-inch 2560 x 1440 (QHD) Gaming Monitor.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Provides 0.5ms",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jPUEQ5oIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FV5F773P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FV5F773P",
     "description": "Msi PRO MP243W E14 24-inch IPS 1920 x 1080 (FHD) Computer Monitor is a strong alternative worth comparing directly against the top pick. Eliminating the ~200hz screen flicker common on standard monitors and reducing harmful blue light exposure to minimize eye strain during extended gaming or work sessions.\n\nAgainst msi MAG 274QRFW X32 27-inch 2560 x 1440 (QHD) Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Msi's 24-inch full HD ips monitor (1920×1080)",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ilxKFsg9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTZSXPLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTZSXPLY",
     "description": "Msi MAG 274CF X24 27-inch 1920 x 1080 (FHD) Gaming Monitor is a strong alternative worth comparing directly against the top pick. ) response time, optimizes screen colors and brightness. Respond faster with smoother frames.\n\n) response time, eliminate screen tearing and choppy frame rates ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Provides 0.5ms",

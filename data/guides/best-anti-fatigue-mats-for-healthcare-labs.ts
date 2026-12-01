@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41q97VkOUSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01M6YKNV8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01M6YKNV8",
     "description": "Bertech Anti Fatigue Floor Mat is the top pick in this comparison. General purpose healthcare applications, nursing station, pharmacy counter. Made of expanded polyvinyl chloride.\n\nAgainst CALPALMY 150 Sheets 24\" x 36\" Adhesive Mats, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "General purpose healthcare applications, nursing station, pharmacy counter",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JcYxsxlyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097R7Z8BQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097R7Z8BQ",
     "description": "CALPALMY 150 Sheets 24\" x 36\" Adhesive Mats is the most affordable pick here that still clears the capability floor for this category. This sticky mat can effectively remove dust and dirt from shoe treads, hand truck/trolley/dolly tires, and pet paws. The well suited-sized sticky mat for high-traffic areas including building and room entrances.\n\nBertech Anti Fatigue Floor Mat is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "24 Inches x 36 inches adhesive mats",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fTvvWKJtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KW3Q6BK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KW3Q6BK",
     "description": "SATECH Sticky/Tacky/Adhesive Mat for Cleanroom Laboratory Construction Hospital is the premium option here, positioned above the rest on price. This tacky mat is made of film coated with adhesive. The bottom corner of each tacky mat sheet shows the label 1-30# for easy replacement.\n\nThe gap between this and Bertech Anti Fatigue Floor Mat isn't in the essentials, it shows up in could stick on floors at entrances, garages, places where pets always stay, etc.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Tacky mat is made of film coated with adhesive",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OwRnqRK-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4PNCVGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4PNCVGY",
     "description": "FEATOL Anti Fatigue Mat Industrial is a strong alternative worth comparing directly against the top pick. This anti-fatigue comfort mat is constructed from 9/10 inch advanced high-density memory foam for a superior cushioning experience. Whether you are repairing the car in the garage, working in the factory, standing at the desk, cooking in the kitchen, or washing in the laundry, you can use this kitchen mat.\n\nBertech Anti Fatigue Floor Mat is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Anti-fatigue standing mat",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fTvvWKJtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KW36YSJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KW36YSJ",
     "description": "SATECH Sticky/Tacky/Adhesive Mat 24\" x 36\" Blue (Case of 4 Mats, 30 Sheets Each) is a strong alternative worth comparing directly against the top pick. This tacky mat is made of film coated with adhesive. The bottom corner of each tacky mat sheet shows the label 1-30# for easy replacement.\n\nBertech Anti Fatigue Floor Mat lands in a similar spot overall, but the deciding factor between the two is could stick on floors at entrances, garages, places where pets always stay, etc.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Tacky mat is made of film coated with adhesive",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410lJrf--yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KW4L8C9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KW4L8C9",
     "description": "SATECH Sticky/Tacky/Adhesive Mat 24\" x 36\" White is a strong alternative worth comparing directly against the top pick. This tacky mat is made of film coated with adhesive. The bottom corner of each tacky mat sheet shows the label 1-30# for easy replacement.\n\nHeld up against Bertech Anti Fatigue Floor Mat, both cover the basics equally well, what actually separates them is could stick on floors at entrances, garages, places where pets always stay, etc.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Tacky mat is made of film coated with adhesive",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31t4mdhTZ2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ74XV8W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ74XV8W",
     "description": "Guardian 24031202BY Air Step Anti-Fatigue Floor Mat is a strong alternative worth comparing directly against the top pick. 3/8\" Vinyl construction ensures higher durability and better resilience than ordinary vinyl sponge mats. Can easily be cut to any custom size with just a pair of scissors.\n\nAgainst Bertech Anti Fatigue Floor Mat, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "3/8\" Vinyl construction ensures higher durability and better resilience than ordinary vinyl sponge mats",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-WJl8PP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SHVJ3F9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SHVJ3F9",
     "description": "HappyTrends Kitchen Mats for Floor Cushioned Anti-Fatigue Kitchen Rugs is a strong alternative worth comparing directly against the top pick. The memory foam kitchen floor mats provide extra large areas for standing in laundry room, kitchen, office, farmhouse, in front of sink or any other high-traffic indoor or outdoor space. Nonslip PVC bottom is manufactured so that they do not move around like other mats while a slight texture on the top makes them slip resistant; rug must be placed on dry surface during use.\n\nBertech Anti Fatigue Floor Mat is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Extra soft",

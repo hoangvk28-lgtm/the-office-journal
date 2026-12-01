@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cyrgK+KUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS5VCMZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS5VCMZP",
     "description": "INIU 20W SnapGo Portable Charger is the top pick in this comparison. Forget stuffing bulky chargers into tight pockets. A micro rescue hub for your mobile ecosystem.\n\nEMNT Keychain Portable Charger for USB C, 2000mAh Mini Power Emergency Pod, Small covers similar ground, though tiny frame, massive efficiency is what tips the choice one way or the other.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "The keychain revolution: true grab-and-go",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+grHjGcpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNZ6NGQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNZ6NGQY",
     "description": "EMNT Keychain Portable Charger for USB C, 2000mAh Mini Power Emergency Pod, Small is a low-cost pick that doesn't skip the essentials. The emergency portable charger compatible with any type’s of andriod, the built in USB c connector can easily to charge your phone without cable.! Compatible with iphone (15/15 plus/15pro/15pro max)(16/16 plus/16pro/16pro max/16e)(17/17air/17 pro/17pro max), airpods 4,airpods pro 2, airpods max, apple pencil (USB-C).\n\nINIU 20W SnapGo Portable Charger is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Support pass-through function",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BjqsM+H3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVJ3XW9N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVJ3XW9N",
     "description": "Portable Charger 3 in 1 is a strong alternative worth comparing directly against the top pick. Fully compatible with iphone 17/16/15/14/13/12/11/xs/x/8/se (pro & pro max), iwatch ultra 1/2/3, iwatch series 11/10/9/8/7/6/se/5/4, ipad air/ipad mini/ipad pro.\n\nAgainst INIU 20W SnapGo Portable Charger, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "2X larger capacity, charges iwatch 25 times",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XE9NzkphL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM3CF17J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM3CF17J",
     "description": "RORRY CharmGo Portable Charger is a strong alternative worth comparing directly against the top pick. Rorry portable charger power bank designed for apple watch ultra 1/2/3/4/5/6/7/8/9/10/11, portable charger for iphone 17/16/15/14/13/12/11/pro/pro max and more. Portable charger power bank can charge for apple watch, iphone, airpods and android device simultaneously.\n\nAgainst INIU 20W SnapGo Portable Charger, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Designed for apple watch and iphone",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Dx0r9zOpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GH6RR2JS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GH6RR2JS",
     "description": "5W Power Bank Built-in 2 Cables Keychain is the top-tier pick in this comparison. 4 lb / 190 g. If you're looking for a power bank that covers daily use, short trips, and business travel, 10,000mAh is the well suited choice.\n\nSet next to INIU 20W SnapGo Portable Charger, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Charge 5 devices simultaneously",

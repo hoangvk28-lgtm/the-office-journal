@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415ICeWEqtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVN6TB8F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVN6TB8F",
     "description": "This stand's 30 inch electric fireplace offers 8-color flame effects and adjustable heating from 62 to 82 degrees Fahrenheit, with a built-in 1-8 hour timer for safety and energy efficiency, letting you run the flame display alone without heat during warmer months.\n\nIts fluted door design and rounded edges add a distinctive modern-meets-farmhouse look uncommon among plainer fireplace stands, and an anti-tip design plus fireplace overheat protection specifically address safety concerns worth prioritizing for a heating appliance built into furniture.\n\nBest for buyers who want a stylish fluted design with genuine flame color customization and stated anti-tip safety engineering.",
     "specs": [
       "70\" stand with 30\" electric fireplace, fits large TVs",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ShwwlAULL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKQS3JW3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKQS3JW3",
     "description": "At the lowest price in this fireplace-focused comparison, this YESHOMY pick still delivers a genuine electric fireplace insert combined with the same farmhouse styling and large storage space found in the brand's non-fireplace stands covered in our cheaper guides.\n\nIts distressed aging texture combines modern and traditional farmhouse elements, and the round cable hole design keeps power connections for both the fireplace and your TV equipment neatly organized, a detail worth noting since a fireplace stand has more cables to manage than a standard console.\n\nBest for buyers who want a genuine electric fireplace at meaningfully less than the pricier picks in this comparison.",
     "specs": [
       "58\" fireplace TV stand, fits TVs up to 65\"",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518vfDArBrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKKBGLP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKKBGLP",
     "description": "This pick pairs a larger 40 inch fireplace insert with 20 LED color combinations, more color options than the AMERLIFE pick above, plus dual heating modes (750W and 1500W) that let you choose lighter or stronger heat output depending on the room and season.\n\nIts mirrored cabinet doors add a reflective visual element distinct from the wood-finish or fluted designs elsewhere in this comparison, and stainless steel brackets reinforce the cabinet structure for supporting TVs up to 80 inches.\n\nBest for buyers who want the largest fireplace insert and the most flame color options at the lowest price in this comparison.",
     "specs": [
       "70\" stand with 40\" electric fireplace, fits TVs up to 80\"",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S209Fev7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8T1XHYV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8T1XHYV",
     "description": "For buyers exploring this fireplace-focused comparison who don't actually want the added heating element and its associated wiring, this OKD pick delivers the same 80 inch TV compatibility as the fireplace stands above without the fireplace's complexity, safety considerations, or higher electricity usage.\n\nIts 200 lb weight capacity and modern low-profile design suit buyers who want a large, sturdy stand and simply prefer a fireplace-free living room setup, whether for a warmer climate, a rental restriction, or personal preference.\n\nBest for buyers who want 80 inch TV compatibility and strong weight capacity without an electric fireplace's added complexity.",
     "specs": [
       "Fits TVs up to 80\", 200 lb weight capacity",

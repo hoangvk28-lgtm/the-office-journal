@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "SanDisk's Extreme combines reliable 1050MB/s speed with IP65 water and dust resistance, a sensible balance for photographers who want both durability and dependable long-term storage.\n\nIP65 rating adds real durability for field use. On price, it comes in below Samsung T7 Shield Portable SSD 2TB, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Should not be your only backup copy of irreplaceable photos.",
     "specs": [
       "2TB capacity",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLHR4JC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLHR4JC",
     "description": "Samsung's T7 Shield scales up to 2TB with rugged shell protection, useful headroom for photographers accumulating large RAW file libraries over years of shooting.\n\nOn the other side, Should not be your only backup copy of irreplaceable photos.",
     "specs": [
       "2TB capacity",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "Samsung's T7 offers a slim, reliable everyday option for photographers who want a straightforward backup companion without extra ruggedization bulk.\n\nOn the other side, Should not be your only backup copy of irreplaceable photos.",
     "specs": [
       "1TB capacity",
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "10,968 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-T4nAAufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY",
     "description": "SanDisk's standard Portable SSD offers a low-cost way to maintain a second copy of a photo library, rated up to 800MB/s, more than sufficient for the occasional-read pattern typical of photo archival.\n\nThe real tradeoff against that pick: 800MB/s ceiling would matter more for continuous editing than archival.\n\nOn the other side, 1TB may be limiting for large RAW file libraries.",
     "specs": [
       "1TB capacity",

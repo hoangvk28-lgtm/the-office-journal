@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dB5wqnhqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFJWMRN2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFJWMRN2",
     "description": "A four-bay diskless enclosure rated up to 3,200MB/s real-world over USB4/Thunderbolt/USB-C, built from aircraft-grade aluminum for rugged protection and heat dissipation. Smart adaptive fans only activate under load, aiming for near-silent operation during focused work.\n\nCertain models include OWC SoftRAID for RAID 0/1/4/5/1+0(10), and it also supports Apple Disk Utility RAID, Windows Disk Management RAID, and Windows Storage Spaces. Accepts your choice of 2230, 2242, or 2280 NVMe SSDs across all four bays, backed by a 2-year OWC warranty.\n\nAircraft-grade aluminum construction for durability.",
     "specs": [
       "4-bay, up to 3,200MB/s USB4",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21YIBlIqgtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BFGXK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BFGXK9",
     "description": "2 NVMe 2280 bays (8TB each). No built-in hardware RAID, but supports soft RAID via third-party tools across all four individually-presented disks.\n\nTerraMaster emphasizes near-silent operation at 19dB(A) in standby via temperature-controlled fans and four internal temperature sensors. Includes the TDAS mobile app for wireless phone backups and TPC Backupper for scheduled Windows backups, plus power-loss recovery for auto-restart after outages, positioning this as server/NAS-adjacent rather than a simple portable enclosure.",
     "specs": [
       "4-bay, up to 32TB, 3,224MB/s (4-drive) / 1,608MB/s (1-drive)",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GmWiNJ3KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9WJL218?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9WJL218",
     "description": "Supports two NVMe SSDs for up to 16TB at 2,869MB/s in RAID 0 or 8TB at 1,594MB/s in other modes, paired with dual/triple display support (dual DisplayPort at 4K@144Hz single-screen or 4K@60Hz dual-screen) alongside the Mac mini M4's own ports.\n\nThe included 30W PD adapter provides stable self-power to minimize disconnection or drive-failure risk, and ACASIS warns not to plug/unplug SSDs while powered on. Dual cooling fans (~52dB) maintain a safe 60°C even after hours of operation, molded to a 1:1 match of the Mac mini M4's shape.\n\nDual DisplayPort output alongside storage in one dock.",
     "specs": [
       "40Gbps, dual-bay NVMe, up to 16TB RAID 0",

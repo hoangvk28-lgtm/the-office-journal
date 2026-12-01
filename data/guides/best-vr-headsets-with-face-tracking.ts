@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hoQRpAMfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6D5Q5M2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6D5Q5M2",
     "description": "HTC Vive XR Elite with Deluxe Pack, Mixed Reality and PC VR Headset + is the top pick in this comparison. 0, vive deluxe strap, vive temple clips, and vive mr gasket. Bring captivating PC vr games to your all‐in‐one vr headset.\n\nHTC Vive Focus Vision Wired Bundle, XR Headset with DisplayPort PC VR lands in a similar spot overall, but the deciding factor between the two is no base stations needed with this standalone vr headset.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Includes deluxe pack vr accessories",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KTYshbc+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHC2P7NB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHC2P7NB",
     "description": "HTC Vive Focus Vision Wired Bundle, XR Headset with DisplayPort PC VR is a strong alternative worth comparing directly against the top pick. The vive focus series offers standalone and PC vr experiences. Immerse yourself in low-latency viveport andsteamvr gameplay.\n\nThe gap between this and HTC Vive XR Elite with Deluxe Pack, Mixed Reality and PC VR Headset + isn't in the essentials, it shows up in connect in vrchat like never before.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "All-in-one vr solution",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tUiZCxkjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV1SXXC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV1SXXC2",
     "description": "Pico 4E (Enterprise) VR Headset is a strong alternative worth comparing directly against the top pick.\n\nAgainst HTC Vive XR Elite with Deluxe Pack, Mixed Reality and PC VR Headset +, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Pico 4e enterprise"
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/216WKbDsFSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Z7KGTVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Z7KGTVW",
     "description": "Meta Quest Pro is a strong alternative worth comparing directly against the top pick. Meta quest pro unlocks new perspectives in work, creativity, and collaboration. Multitask with ease with multiple resizable screens so you can organize tasks, work on new ideas or message with your friends.\n\nHTC Vive XR Elite with Deluxe Pack, Mixed Reality and PC VR Headset + covers similar ground, though share your true emotions and reactions with real time natural avatar expressions is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Meta quest pro unlocks new perspectives in work",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21xVlS16VyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJJBR68Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJJBR68Z",
     "description": "HTC VIVE Facial Tracker for Focus Series Virtual Reality Headsets is the best-value option in this roundup, priced lowest without a real capability gap. Designed for vive focus vision and vive focus 3. Animate digital character faces for film, tv, and motion capture for ar and vr experiences with vive focus series facial tracker and vive focus series eye tracker.\n\nHeld up against HTC Vive XR Elite with Deluxe Pack, Mixed Reality and PC VR Headset +, both cover the basics equally well, what actually separates them is read facial expressions in real time thanks to high-fidelity tracking for lifelike interactions.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Designed for vive focus vision and vive focus",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is a strong alternative worth comparing directly against the top pick. Get our best gorilla tag bundle yet with this amazon exclusive deal. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display.\n\nHTC Vive XR Elite with Deluxe Pack, Mixed Reality and PC VR Headset + lands in a similar spot overall, but the deciding factor between the two is blend virtual objects with your physical space and experience two worlds at once in your vr headset.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FEMKWLLKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDL5NBNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDL5NBNT",
     "description": "At 249 grams, roughly the size and weight of an A5 notebook, the Q6 is purpose-built for mobile drawing on Android phones and tablets. A built-in detachable Type-C cable stores compactly, avoiding the loose-cable problem of most portable tablets.\n\nThe vertical layout specifically aligns with how people naturally hold phones for drawing, and six shortcut keys integrate deeply with popular mobile apps like ibis Paint and Concepts. 0+, Mac, Windows, and Chrome OS.",
     "specs": [
       "6.5x4in, 249g, vertical mobile layout",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31R9cA7wiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDL6TJR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDL6TJR3",
     "description": "Four sliding switches handle seamless mode transitions, specifically adapting to over 90% of mainstream device resolutions to eliminate distortion in lines and strokes across different phone screens. Six noise-reduced shortcuts are organized for easy recall during fast-paced drawing.\n\nThe stylus mimics a real sketching pencil with 16K pressure levels and 60-degree tilt using battery-free electromagnetic technology. At 249g with a built-in detachable Type-C cable, this Q6 variant adds broader compatibility, working across Android, Linux, macOS, Windows, and Chrome OS, with IOS support specifically through the ibis app.",
     "specs": [
       "6.5x4in, 4 adjustable drawing modes",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tK6ge5U3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J",
     "description": "This is a pen display, not a standalone device, requiring a Windows or Mac host to function. 6-inch IPS screen combines 72% NTSC (100% SRGB) color gamut with a pre-installed matte film that reduces glare while mimicking paper texture.\n\nThe battery-free AP50 stylus delivers 8192 pressure levels with tilt support, and eight press keys plus two pen buttons cover most shortcut needs. The box includes a pen holder, eight replacement nibs, a drawing glove, and both USB and AC adapter cables, with a 1-year warranty backing the hardware.",
     "specs": [
       "11.6in FHD IPS, 72% NTSC gamut",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y3uxz374L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK",
     "description": "The IPS panel runs 1920x1080 at 72% NTSC color gamut.\n\nTwo battery-free pens ship in the box, both delivering 16,384 pressure levels and 60-degree tilt recognition, a genuine two-pen value most single-pen tablets don't match. Single-cable USB-C setup covers modern hosts, with HDMI and USB-A-to-C cables included for older machines. The all-metal body includes 28 replacement nibs, a pen holder, glove, and cleaning cloth.",
     "specs": [
       "11.6in full-laminated screen, 16,384 pressure",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cPrr4RaJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3XGGK6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3XGGK6B",
     "description": "6-inch FHD screen targets zero-parallax drawing with 124% SRGB coverage, switchable across SRGB, Adobe RGB, and DCI-P3 color spaces. The battery-free stylus carries two programmable hot keys plus 16K-level pressure sensitivity and 60-degree tilt recognition.\n\nDual Type-C ports allow blind plug-in from either side, and a single full-featured USB-C cable connects computers, laptops, Android phones, and tablets directly.",
     "specs": [
       "11.6in FHD, 124% SRGB, zero-parallax",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dn+tXWiIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RXZC12J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RXZC12J",
     "description": "6-inch full-laminated screen pairs with 120% SRGB (92% AdobeRGB) color gamut and a 1000:1 contrast ratio, sharper shadow detail than budget pen displays. Six express keys plus a touch bar cover zoom, brush size, and other shortcuts without reaching for a keyboard.\n\nThe adjustable ST200 stand moves between 20 and 60 degrees, a real ergonomic range for extended sessions. The battery-free stylus delivers 60-degree tilt recognition with lag-free tracking, and a single 3-in-1 USB-C cable carries HDMI signal for a cleaner desk setup.",
     "specs": [
       "15.6in screen, 120% SRGB, 1000:1 contrast",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fks+8Jz4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B499BXWC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B499BXWC",
     "description": "Intercleaner Corded Vacuum Cleaner is the top pick in this comparison. Our lightweight vacuum cleaner equipped with 11 accessories that can be connected to adapt to the cleaning of any where. Latest update corded stick vacuum equipped with brushless motor provides up to 15kpa strong suction, which can quickly clean all kinds of floor and short-haired carpet.\n\nAgainst Bissell 2033M Featherweight Stick Lightweight Bagless Vacuum and Electric Broom, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "12 In 1 multifunction",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21iCdBsJHBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081HQFJWZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081HQFJWZ",
     "description": "Bissell 2033M Featherweight Stick Lightweight Bagless Vacuum and Electric Broom is a strong alternative worth comparing directly against the top pick. Easily converts from a corded stick vacuum to a hand vacuum or a stair vacuum. Weighing less than 4 pounds this compact vacuum is easy to carry from room to room.\n\nAgainst Intercleaner Corded Vacuum Cleaner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Easily converts from a corded stick vacuum to a hand vacuum or a stair vacuum",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e9V04eq6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ",
     "description": "BLACK+DECKER dustbuster Cordless Handheld Vacuum is a strong alternative worth comparing directly against the top pick. #1 Brand in hand vacuums* - tackle messes big and small with convenient solutions that make cleaning easy by design. High performance - banish dirt and debris with high-powered suction that helps optimize performance.\n\nIntercleaner Corded Vacuum Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "#1 Brand in hand vacuums* - tackle messes big",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IPFf2TmtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08THQLQP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08THQLQP3",
     "description": "Eureka Blaze Stick Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. This corded vacuum ensures continuous and stable high power to get the job done. It is a handheld vacuum cleaner or easily convert to a stick vacuum cleaner by adding the pole handle and floor nozzle.\n\nSet next to Intercleaner Corded Vacuum Cleaner, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Corded vacuum ensures continuous and stable high power to get the job done",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WtoZYBB5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B006LXOJC0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B006LXOJC0",
     "description": "Black+Decker, Dustbuster AdvancedClean Handheld Vacuum Cordless, Compact Home is a strong alternative worth comparing directly against the top pick. Cordless convenience - portable, rechargeable, lightweight for use around your home and in your vehicle. Multi-surface use removes hair, dirt, debris, and pet hair as stair vacuum for carpet, portable car vacuum, couch vacuum, furniture, and high-traffic areas.\n\nSide by side with Intercleaner Corded Vacuum Cleaner, the real difference worth noting is compact design - easy to hold when in use and easy to store until you're ready to use again.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "#1 Brand in hand vacs**",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/214M1VyL3yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06W5F2Y73?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06W5F2Y73",
     "description": "Hoover Dirt Devil Simplistik Plus 3-in-1 Vacuum is a strong alternative worth comparing directly against the top pick. The dirt devil simpli stik plus vacuum takes the chore out of cleaning, easily tackling tough messes whenever and wherever they happen. The simpli 3-in-1 stick vacuum cleaner transforms easily into a hand vacuum to quickly clean up dust, dirt and crumbs on furniture, counters, shelves, upholstery and more.\n\nSide by side with Intercleaner Corded Vacuum Cleaner, the real difference worth noting is this dirt devil vacuum cleaner is light, compact and versatile.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Lightweight, easy-to-use vacuum cleaner",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41us+ADBfQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5T7MJBN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5T7MJBN",
     "description": "SERVOMASTER Handheld Vacuum Cordless is a low-cost pick that doesn't skip the essentials. With its great motor, the car vacuum portable cordless can remove many kinds of fine particles and small debris and help you clean thoroughly. The servomaster car vacuum is cordless and therefore very portable.\n\nHeld up against Intercleaner Corded Vacuum Cleaner, both cover the basics equally well, what actually separates them is the integrated HEPA filter is removable and washable.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Great motor, the car vacuum portable cordless can remove",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41itp26llGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDNTJFFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDNTJFFB",
     "description": "LYFUHUI Car Handheld Vacuum Cordless 13000 PA Suction Power is a strong alternative worth comparing directly against the top pick. The handheld vacuum is free to move to the car, office and other scenarios, especially suitable for small spaces (such as car seat clearance). Universal type-c interface, support fast charging, compatible with mobile phone chargers/power banks, convenient for outdoor use.\n\nSet next to Intercleaner Corded Vacuum Cleaner, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Cordless and portable design",

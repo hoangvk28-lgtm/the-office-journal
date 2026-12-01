@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4163niza4TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFMNBV8P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFMNBV8P",
     "description": "Phomemo Green Gradient 5 Color Circle Labels is the top pick in this comparison. 96\" (50x50mm) with 140 labels per roll, making them well suited to decorating gift boxes, baking, candle, logo, canning, logo and small business. Note: these labels are not hand-writable and require use with a phomemo label printer.\n\nThe gap between this and SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape isn't in the essentials, it shows up in (Bisphenol a) may disrupt endocrine systems and impact health.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Product information",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WSRxbOkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nPhomemo Green Gradient 5 Color Circle Labels is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For home and small business",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41thN44Yz1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085C1S6BK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085C1S6BK",
     "description": "96\" is a strong alternative worth comparing directly against the top pick. A wide variety of label sizes are available for use in different applications. Thermal paper features- phomemo self-adhesive multi-purpose labels are water resistant, oil resistant, abrasion resistant, strong adhesion and and bpa free.\n\nPhomemo Green Gradient 5 Color Circle Labels covers similar ground, though compatible for - phomemo-m110/m100/m220/m250/m108/m221 thermal label printer is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Wide variety of label sizes are available for use in different applications",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S3Ki9RiYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KW1PRH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KW1PRH7",
     "description": "15''(50x80mm) is a strong alternative worth comparing directly against the top pick. Compatibility--this label is made for m110/m120/m200/m220/m250 label maker for monochrome printing and also applicable to phomemo shipping printer 245bt/249bt/pm246/pm24d. 15in (50mm x 80mm), pack of 3 rolls, 270 labels in the box.\n\nPhomemo Green Gradient 5 Color Circle Labels is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Compatibility--this label is made for m110/m120/m200/m220/m250 label maker",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mkPAQV1iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8JBMYF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8JBMYF7",
     "description": "NIIMBOT 3 Roll 50x50mm Round White Labels for B1/B21/B3S/B31/K3 Label Maker is a strong alternative worth comparing directly against the top pick. 150 Labels/roll, 3 roll refill label paper 2'' x 2'' (50x50mm). Thremal label compatible with niimbot b1/b21/b3s/k3 label printer.\n\nHeld up against Phomemo Green Gradient 5 Color Circle Labels, both cover the basics equally well, what actually separates them is print with thermal printing technology, clear printing, no ink or toner required.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Niimbot round white labels",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DNkRY2N5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJZLSTN9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJZLSTN9",
     "description": "96\" M100 Thermal Labels Round for Phomemo M220 M110 Labels is a strong alternative worth comparing directly against the top pick. Labels for phomemo m110 m220 m200 m120 m221 printer label refill compatible for niimbot b3s for marklife p50 for clabel 221b 220b 320b.\n\nPhomemo Green Gradient 5 Color Circle Labels lands in a similar spot overall, but the deciding factor between the two is m220 labels versatile label for price tags, barcodes, diy logos and more.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "M110 thermal labels size: 1.96\" x 1.96\" 50x50mm",

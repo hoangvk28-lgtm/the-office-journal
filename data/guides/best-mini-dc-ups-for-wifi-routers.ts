@@ -174,7 +174,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CH0ulmnKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQR5GMN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQR5GMN4",
     "description": "20,000mAh with 5V, 9V, and 12V DC outputs plus USB and Type-C charging ports, and it's one of the few in this cluster that specifically calls out AVR (automatic voltage regulation) to keep output stable rather than just listing raw capacity.\n\nThe LED battery indicator shows remaining charge at a glance, useful during an extended outage when you're deciding whether to keep the router running or conserve the pack for a security camera instead. SKE markets this as a home-or-travel unit given its slim form factor, but doesn't publish a hard output-wattage ceiling the way TalentCell or CHINTE do.\n\n5V/9V/12V plus USB and Type-C charging in one unit.",
     "specs": [
       "20,000mAh with AVR regulation",
@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yaJir8URL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WLD32RP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WLD32RP",
     "description": "2Wh, wired to four DC 12V ports, one DC 9V port, and two USB ports (one with 18W PD). TalentCell caps continuous draw at 37W and is explicit that pushing past it will drain the pack fast rather than protect the load.\n\n1mm barrel, which fits most routers but not all; TalentCell tells buyers up front to check their device's port size before ordering since a mismatched connector needs a separate cable. 6V/2A charger, no USB-C PD cable included despite the USB-C port.\n\nThe standout detail is that four separate 12V ports for multi-device setups. Balancing that out, 37W continuous limit is lower than its capacity might suggest.",
     "specs": [
       "27,000mAh / 97.2Wh (12-cell)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31v-kzYIP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1YRSBMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1YRSBMN",
     "description": "Runs on a 10,000mAh/37Wh built-in cell inside an aluminum-alloy shell, with four simultaneous output rails: 5V USB at 2A, 5V DC at 2A, 9V DC at 2A, and 12V DC at 2A, for a combined 60W ceiling. That's enough rails to run a router and a separate 9V or 12V device off the same unit without an adapter.\n\nAmazon doesn't list a nominal wattage badge, and the seller is explicit that no standalone lithium batteries ship separately from the unit, so factor shipping restrictions into timing if you're ordering close to an outage. The five-layer protection stack (short circuit, voltage fluctuation, overcharge, over-discharge, temperature) is standard for this category rather than a differentiator.\n\nFive-layer protection circuitry is standard across the line.",
     "specs": [
       "10,000mAh / 37Wh built-in",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312p5-wC-LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF9QS7LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF9QS7LK",
     "description": "A larger-capacity sibling to the 10,000mAh aluminum-housed model in this lineup, this one packs 20,000mAh (74Wh) into the same aluminum-alloy shell and same five-rail layout: 5V USB, 5V DC, 9V DC, and two separate 12V DC outputs, rated for a combined 60W.\n\nHaving two independent 12V DC rails (each sharing a 5A budget) is the practical differentiator here, it's built to run a router and a modem off the same unit simultaneously rather than forcing a choice between one 12V device and the 9V rail. Like its sibling, the battery isn't sold as a standalone spare.\n\n74Wh is a genuine step up from the 37Wh entry model. Both are worth keeping in mind before deciding.",
     "specs": [
       "20,000mAh / 74Wh built-in",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317XD3klVpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2QWNVCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2QWNVCK",
     "description": "A straightforward 13,500mAh pack with 12V, 9V, and 5V DC output ports and a power-indicator LED for checking remaining charge without connecting to an app or display. VISLONE markets it across routers, cameras, switches, ONU, and modems without a stated wattage ceiling in the listing.\n\nThe compact, lightweight build is aimed as much at portable/travel charging as at fixed router backup, so buyers who need a documented maximum continuous output for load planning should look at CHINTE or TalentCell instead, which both publish explicit wattage caps.",
     "specs": [
       "13,500mAh battery",
@@ -319,7 +319,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zzzW2SW3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCV2Q8TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCV2Q8TB",
     "description": "8A for CCTV gear, all under a 24W total ceiling. It's one of only three products here with PoE output alongside standard DC rails.\n\nThe LCD status screen is a real differentiator versus the LED-indicator competitors, it shows real-time status rather than just a rough charge level. Yuuki also designs the battery to be user-replaceable and ships an assortment of DC barrel adapters plus a 12V/3A charger in the box.\n\nPassive PoE output alongside full DC rail lineup. That said, 24W ceiling is among the lowest here.",
     "specs": [
       "10,400mAh / 38Wh battery",

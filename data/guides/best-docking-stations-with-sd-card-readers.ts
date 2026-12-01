@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4",
     "description": "The Anker 8-in-1 pairs an SD reader with two HDMI outputs, gigabit Ethernet and 85W pass-through, for about $54 at the time of writing.\n\nIts reader suits occasional card offloads. It has no microSD slot.",
     "specs": [
       "SD reader",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is the Mac-friendly Thunderbolt option with an SD reader: driverless, 100W charging, dual 4K HDMI or single 6K, six USB ports and Ethernet.\n\nThe Thunderbolt link is fast, but the listing does not state a faster card standard. It costs about $200 at the time of writing.",
     "specs": [
       "Thunderbolt 4 certified",
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31caYnrDSLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQWJNJ21?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQWJNJ21",
     "description": "The UGREEN Revodok Max 213 is the pick for photographers and videographers: a 40Gbps Thunderbolt 4 dock with an SD/TF 4.0 reader, the fastest listed standard here, plus dual 4K 60Hz or single 8K output and 2.5GbE.\n\nIt charges at 90W and costs about $240 at the time of writing, the most here.",
     "specs": [
       "Thunderbolt 4, 40Gbps",
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31AV-seE2eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088F7SY6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088F7SY6S",
     "description": "The Anker 13-in-1 adds an SD reader to a three-display dock (two HDMI and a DisplayPort), with 10Gbps USB-C, 5Gbps USB-A and 85W charging, for about $140 at the time of writing.\n\nThree displays depend on your laptop.",
     "specs": [
       "Displays: up to 3",
@@ -156,7 +156,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/5190VfU0ZEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2BW24HM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2BW24HM",
     "description": "This 14-in-1 hub offers both SD and microSD slots, two HDMI and a DisplayPort, Ethernet, six USB ports and 100W pass-through, for about $45 at the time of writing.\n\nIt is sold under a generic name.",
     "specs": [
       "SD and TF slots",
@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41HZ73O5J4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD",
     "description": "The UGREEN Revodok Pro 210 is the value choice: a compact hub with SD and microSD 3.0 slots, dual 4K or single 8K HDMI, gigabit Ethernet and 100W pass-through, for about $40 at the time of writing, the lowest here.\n\nSD 3.0 suits everyday offloads.",
     "specs": [
       "SD/TF 3.0",
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41iZIRUZlQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKP61LKH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKP61LKH",
     "description": "The Selore adds a small always-on screen showing weather and system information to a triple 4K dock with three HDMI and two DisplayPort outputs, SD/microSD, 10Gbps USB, Ethernet and 100W.\n\nIt costs about $70 at the time of writing. Three displays depend on your laptop.",
     "specs": [
       "Triple 4K (3 HDMI + 2 DP)",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41VyJOXfkbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YRP5FS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YRP5FS",
     "description": "The MOKiN matches the Selore's layout, three HDMI and two DisplayPort outputs, a smart display, SD/TF, 10Gbps USB, Ethernet and 100W, for about $10 more at the time of writing.\n\nChoose between them on price.",
     "specs": [
       "Triple display (3 HDMI + 2 DP)",

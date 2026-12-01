@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318WW755ktL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGWZM8HR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGWZM8HR",
     "description": "SAYAYO Glass Floating Shelves for Wall is the top pick in this comparison. 12”d, designed to maximize your wall space efficiently. These bathroom shelves not only offer a practical display for your essentials but also enhance your room’s décor.\n\nThe gap between this and KOCOK Glass Bathroom Shelves, Brushed Nickel Floating Shelves for Wall isn't in the essentials, it shows up in tempered glass can withstand most high-impact impacts.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Three-layer structure for space saving",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h5DyzGzPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D78RQRK3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D78RQRK3",
     "description": "KOCOK Glass Bathroom Shelves, Brushed Nickel Floating Shelves for Wall is a strong alternative worth comparing directly against the top pick. The metal bracket is made of rust-resistant stainless steel with a polished chrome-plated surface, smooth and pristine, resist daily scratches, corrosions, and discolorations. The glass shelves are wall mounted, no assembly required, only four holes need to be punched on the wall when installing.\n\nAgainst SAYAYO Glass Floating Shelves for Wall, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Quality materials",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/218195NN5OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGX8Q6QQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGX8Q6QQ",
     "description": "SAYAYO Glass Shelf for Bathroom 24 Inch is a strong alternative worth comparing directly against the top pick. 1/3 Inch thicken tempered glass: the glass bathroom shelf with 1/3 thick reinforced tempered glass which is up to five times stronger than ordinary glass and has high thermal strength.\n\nSAYAYO Glass Floating Shelves for Wall covers similar ground, though bracket is constructed of rustproof stainless steel, ensuring durability and dependability is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "1/3 Inch thicken tempered glass",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41w73Ty594L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLRW3383?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLRW3383",
     "description": "KOCOK 20 Inches Glass Shelves for Bathroom is the top-tier pick in this comparison. The metal bracket is made of rust-resistant stainless steel with a polished chrome-plated surface, smooth and pristine, resist daily scratches, corrosions, and discolorations. The glass shelves are wall mounted, no assembly required, only four holes need to be punched on the wall when installing.\n\nSet next to SAYAYO Glass Floating Shelves for Wall, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Quality materials",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yeuVB27bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09V7ZWMGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09V7ZWMGV",
     "description": "SAYAYO Floating Glass Shelves for Bathroom is a low-cost pick that doesn't skip the essentials. 2/7 Inch thicken tempered glass: the glass shelf for bathroom with 2/7 thick reinforced tempered glass which is up to five times stronger than ordinary glass and has high thermal strength. The overall dimension of glass floating shelves is 15”w x 5-1/10”d x 4/5”h.\n\nThe gap between this and SAYAYO Glass Floating Shelves for Wall isn't in the essentials, it shows up in bracket is constructed of rustproof metal, ensuring durability and dependability.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "2/7 Inch thicken tempered glass",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412pWd+g60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UB062ZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UB062ZQ",
     "description": "WALI 2 Tier Glass Floating TV Wall Shelf for Projector is a strong alternative worth comparing directly against the top pick. 6lbs) per shelf, ensuring the safety and stability of your equipment. 2 Tiers height adjustable: elegant floating shelf for under tv shelf (with adjustable height) to free up floor space and enhance the look of your entertainment system.\n\nSAYAYO Glass Floating Shelves for Wall is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Sturdy glass floating shelves",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ufJrMKPoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CK164FNS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CK164FNS",
     "description": "HOOBRO Glass Shelves for Bathroom is a strong alternative worth comparing directly against the top pick. 1\"w with tempered glass shelves to store your common items like toothbrushes and razors in a tidy manner and the towel rod to hang your towels, keeping all organized. The rounded edges of the glass wall shelves protect your hands when accessing items.\n\nSet next to SAYAYO Glass Floating Shelves for Wall, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Compact size, large capacity",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418sGz10fyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G4T9T1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G4T9T1H",
     "description": "JQK Bathroom Glass Shelf is a strong alternative worth comparing directly against the top pick. 16 X 5 inch tempered glass shelf provides extra storage space in your bathroom. Brushed stainless steel finish is corrosion and rust resistant.\n\nSAYAYO Glass Floating Shelves for Wall covers similar ground, though holds up to 11 lbs for storing bathroom essentials is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "16 X 5 inch tempered glass shelf provides extra storage space in your bathroom",

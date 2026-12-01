@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "5439",
     "imageUrl": "https://m.media-amazon.com/images/I/31f4yBhxMmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBNQ8LYX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBNQ8LYX",
     "description": "Double steel wall construction sandwiches fire-resistant insulation between two layers of steel, the current entry point into Honeywell's fire-resistant category. A dual locking system combines a secure key lock with 2 entry keys included for dependable access.\n\nA reinforced hinge specifically resists tampering, and a foam-padded floor prevents scratches on stored items, at an accessible price for the fire-resistant category.",
     "specs": [
       "Double steel wall + fire-resistant insulation",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "2317",
     "imageUrl": "https://m.media-amazon.com/images/I/31i0vOFYG3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CSMV7BE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CSMV7BE",
     "description": "The only current Honeywell listing we confirmed with mounting hardware and instructions included specifically for bolt-down installation, addressing anti-removal theft rather than fire risk. Solid steel cabinet and door construction is backed by two solid steel live lock bolts and a programmable digital lock.\n\nA scratch-resistant black powder coat finish resists the chipping that exposes bare steel to rust on cheaper alternatives, with two emergency override keys included in case the digital lock ever fails.\n\nOnly confirmed bolt-down model in Honeywell's current small-safe lineup. That said, no documented fire resistance, security-only design.",
     "specs": [
       "Bolt-down mounting hardware + pre-drilled holes included",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "2535",
     "imageUrl": "https://m.media-amazon.com/images/I/41sdhXik28L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTMU8VY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTMU8VY",
     "description": "Double steel wall construction provides the fire-resistance basis, paired with a personalized digital entry code plus 2 backup keys, Honeywell's current model built specifically for concealment. A concealed hinge helps prevent tampering, engineered for placement where the safe itself shouldn't be the first thing an intruder finds.\n\nAt the highest price among Honeywell's current fire-resistant security boxes, reflecting the combined digital-access and discreet-placement design.",
     "specs": [
       "Double steel wall + fire-resistant construction",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31tKYJCZ7GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004FORBX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004FORBX6",
     "description": "Honeywell Safes & Door Locks LHLP1103G 30 Minute Fire Safe Waterproof Safe Box Chest with and is built around durable & portable, positioning it for honeywell small buyers specifically.\n\nTOP-NOTCH FIRE SAFETY is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for honeywell small, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "DURABLE & PORTABLE",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41zMugDH0ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CIAO77W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CIAO77W",
     "description": "Honeywell Safes & Door Locks - Small Safe Box for Home - Fire Resistant Documents Lock Box and is built around maximum security with honeywell, positioning it for honeywell small buyers specifically.\n\nReliable Fire Protection is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for honeywell small, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Maximum Security with Honeywell",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31tKYJCZ7GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004FORBX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004FORBX6",
     "description": "Honeywell Safes & Door Locks LHLP1103G 30 Minute Fire Safe Waterproof Safe Box Chest with and is built around durable & portable, positioning it for honeywell small buyers specifically.\n\nTOP-NOTCH FIRE SAFETY is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for honeywell small, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "DURABLE & PORTABLE",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31tKYJCZ7GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004FORBX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004FORBX6",
     "description": "Honeywell Safes & Door Locks LHLP1103G 30 Minute Fire Safe Waterproof Safe Box Chest with and is built around durable & portable, positioning it for honeywell small buyers specifically.\n\nTOP-NOTCH FIRE SAFETY is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for honeywell small, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "DURABLE & PORTABLE",
@@ -378,7 +378,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31tKYJCZ7GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004FORBX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004FORBX6",
     "description": "Honeywell Safes & Door Locks LHLP1103G 30 Minute Fire Safe Waterproof Safe Box Chest with and is built around durable & portable, positioning it for honeywell small buyers specifically.\n\nTOP-NOTCH FIRE SAFETY is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for honeywell small, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "DURABLE & PORTABLE",

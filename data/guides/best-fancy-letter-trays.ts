@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tr-lF1toL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN",
     "description": "BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays is the strongest all-around choice here. Designed as functional stackable file trays, this set of two keeps letters, paperwork, and documents neatly sorted while maximizing vertical space on desks, tables, or shelves. Crafted from sturdy metal mesh, these trays provide long-lasting support for daily document handling while maintaining airflow and visibility for efficient desk organization.\n\nSet next to RHONZHAO Stackable Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Designed as functional stackable file trays",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Z9TKF8HZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM2DCKTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM2DCKTN",
     "description": "RHONZHAO Stackable Letter Tray is a strong alternative worth comparing directly against the top pick. The paper tray adopts a simple and fashionable shape, without adding any decorative elements, giving a simple and sophisticated aesthetic, well suited to your workplace without being monotonous. Every tray is free-standing and stackable.\n\nAgainst BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Superb quality",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OKpY1NQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG85FZMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG85FZMK",
     "description": "RHCSZ PU Leather Letter Tray is a strong alternative worth comparing directly against the top pick. The document tray is made of high-quality artificial faux leather and lined with high-quality flannel, internal structure is mdf, sturdy and anti-slip, easy to care.\n\nWeighing this against BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays, focus on solid leather office furniture and home organizer for 20 years ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Suitable size",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CM-KARXXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B3NDQ86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B3NDQ86",
     "description": "Samstar Desk File Organizer is a strong alternative worth comparing directly against the top pick. Unique 3+2 shelves design: 3 tier sliding trays are well suited to storage all your documents, file folders and other desk accessories, 2 upright section is ideal for place your other paper/letters vertically. Made of sturdy metal steel mesh with smooth edge and professional black finish, more durable and stable, strong enough to hold all your files and sundries.\n\nSet next to BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Unique 3+2 shelves design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bM5s1AmhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK",
     "description": "Wood Letter Tray is a strong alternative worth comparing directly against the top pick. The letter tray is made of acacia wood, natural material, beautiful color, good sense of touch, it can add modern and texture feeling for your home. 6 inch, please confirm in advance whether the internal dimension of the tray is what you need.\n\nBLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Letter tray is made of acacia wood",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is the most affordable pick here that still clears the capability floor for this category. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nAgainst BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5 tier letter tray with handle pull out trays",

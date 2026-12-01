@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b7IGf2CkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494",
     "description": "Dell 27 240Hz Gaming Monitor is the top pick in this comparison. 5ms response time provide crisp visuals and fluid movement with less input lag. Freesync premium and HDMI vrr eliminate tearing for smooth, responsive PC and console gameplay.\n\n5ms response with excellent color accuracy across wide ips viewing angles.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Smooth motion",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412urGQRLsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8LH2VSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8LH2VSP",
     "description": "Acer Nitro 27in QHD 2560x1440 IPS 180Hz Gaming Monitor KG271U N3bmiipx is the most affordable pick here that still clears the capability floor for this category. The kg271u 27\" ips monitor with 2560 x 1440 qhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Quality visuals",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mFvZavemL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP9MBSXW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP9MBSXW",
     "description": "Alienware 24 Gaming Monitor AW2525HM is a strong alternative worth comparing directly against the top pick. Games feel effortlessly smooth with adaptive sync technologies like nvidia g-sync compatible, amd freesync premium and vesa adaptivesync. 5Ms* grey to grey response meets a 320hz refresh rate to make high-speed objects look crisp and clear.\n\nSee game details as intended with 99% srgb color coverage, which is the main thing that distinguishes this pick from Dell 27 240Hz Gaming Monitor.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Legendary performance",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410otI10MnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP16G94B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP16G94B",
     "description": "ASUS TUF Gaming VG259QM5A 25 Inch 1080p 240Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5-Inch full HD (1920x1080) fast ips gaming monitor with 240hz refresh rate designed for professional gamers and immersive gameplay. ) for sharp gaming visuals with high frame rates.\n\nDisplaywidget center enables easy osd access and monitor settings adjustments with a mouse, which is the main thing that distinguishes this pick from Dell 27 240Hz Gaming Monitor.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-performance display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DQxpbjjEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F73CV58N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F73CV58N",
     "description": "ASUS TUF Gaming VG259QMRL5A 25 Inch 1080p 310Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5-Inch full HD (1920x1080) fast ips gaming monitor with overclock to 310hz refresh rate designed for professional gamers and immersive gameplay. Displaywidget center enables easy osd access and monitor settings adjustments with a mouse.\n\nDell 27 240Hz Gaming Monitor covers similar ground, though displayport cable, l-shaped screwdriver, power cord, quick start guide, warranty card is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Seamless gaming experience",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OZvh9ONEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH17K4K8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH17K4K8",
     "description": "1 280Hz Fast TN Gaming Monitor for Esports is a strong alternative worth comparing directly against the top pick. Compared to any other panel types, a fast tn panel provides clearer and sharper images. At the resolutions most commonly used by pro players, our fast tn panel with native fhd resolution provides better image sharpness.\n\nSet next to Dell 27 240Hz Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Compared to any other panel types",

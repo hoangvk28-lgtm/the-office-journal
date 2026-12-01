@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411myQg+JWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085G47VY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085G47VY4",
     "description": "5” 2 Pair is the strongest all-around choice here. With 4 anti-slip foam pads on the bottom of each bookend to keep the bookends from sliding, they allow you to move your bookends but won’t scratching your desk.\n\nVFINE Bookends 3 Pairs covers similar ground, though the book storage adopts the unique design of the tree shadow is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Sturdy and durable",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PpSd7yVGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPGFWGLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPGFWGLH",
     "description": "VFINE Bookends 3 Pairs is a strong alternative worth comparing directly against the top pick. Made of heavy gauge steel with advanced stamping processing, strong and heavy enough to keep all your books neat and upright. Our metal book end with black flat paint surface electrostatic spray prolong service life of these bookends.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Made of heavy gauge steel with advanced stamping processing",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lrCnkYSfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G35HBRHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G35HBRHG",
     "description": "WSYDKNS Book Ends for Shelves is the best-value option in this roundup, priced lowest without a real capability gap. Crafted from premium steel with advanced stamping, these book ends firmly hold books upright without bending. Features anti-slip foam pads to prevent sliding and protect furniture from scratches.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Sturdy metal build",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ACA6NimML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C71HCZGN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C71HCZGN",
     "description": "Boho Arched Semicircle Marble Bookends with Brass Detail is a strong alternative worth comparing directly against the top pick. This elegant set of bookends features naturally variating marble in arched, half- semicircle silhouettes, finished with complementary brass stripes. Showcase this eye-catching set of marble bookends atop a mantelpiece, console table, or bookshelf for a touch of boho sophistication.\n\n5 inches w x 7 inches h ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Elegant set of bookends features naturally variating marble in arched",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AKMp1jBhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WCX8RKP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WCX8RKP",
     "description": "HappyHapi 3 Pair Book Ends is a strong alternative worth comparing directly against the top pick. 3 Types of tree design bookends with different features. 5 inches bottom keeps books, notebooks, and folders upright effectively.\n\n5” 2 Pair, 4 Non-slip pads at the bottom prevent book holders from slipe, and will not scratch the bookshelf ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Value pack",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LQfa6T3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS",
     "description": "VFINE Bookends 1 Pair is a strong alternative worth comparing directly against the top pick. Made of heavy gauge steel with advanced stamping processing, strong and heavy enough to keep all your books neat and upright. Our metal book end with black flat paint surface electrostatic spray prolong service life of these bookends.\n\n5” 2 Pair isn't in the essentials, it shows up in these 8 inch metal bookend is sturdy enough to hold multiple size of books.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Made of heavy gauge steel with advanced stamping processing",

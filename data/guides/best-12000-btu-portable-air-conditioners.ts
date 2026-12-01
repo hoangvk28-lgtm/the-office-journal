@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wpYbEG5VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZPS1KVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZPS1KVD",
     "description": "Shinco 12,000 BTU(7,500 BTU SACC) Portable Air Conditioner is the top pick in this comparison. This portable air conditioner is designed with a 3-in-1 function that allows you to choose between cool, fan, and dry modes depending on your needs, making it a smart choice for any season. Installation is quick and easy with the included exhaust hose and window sealing kit, no extra tools are needed for assembly.\n\nHeld up against BLACK+DECKER Smart Portable Air Conditioner, both cover the basics equally well, what actually separates them is with its compact size and 4 casters, this portable air conditioner can be easily moved from room to room.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Outstanding cooling ability",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uf2eaiD6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWGW",
     "description": "BLACK+DECKER Smart Portable Air Conditioner is the priciest pick in this lineup. Our 12,000 BTU (8,350 BTU SACC) air conditioner also functions as a dehumidifier & fan. 09) in rooms up to 550 sq.\n\nShinco 12,000 BTU(7,500 BTU SACC) Portable Air Conditioner covers similar ground, though this smart air conditioner allows wi-fi connectivity and can be controlled using our mobile app available on ios and google play stores, and voice controlled by amazon alexa or google assistant is what tips the choice one way or the other.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Three-in-one unit",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318xWu5gjZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094658K7S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094658K7S",
     "description": "Is the most affordable pick here that still clears the capability floor for this category. This floor air condition cools, dehumidifies, ventilates, and sleeps over three-speed levels. Small but mighty, this mobile air conditioning can fit into smaller areas with ease.\n\nWeighing this against Shinco 12,000 BTU(7,500 BTU SACC) Portable Air Conditioner, 24 hour timer & auto cut off: the 24-hour timer allows you to set it to a specific running time, helpful for when you're going to sleep, and trying to save electricity ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Four modes",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PKBfiaAGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMG56MGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMG56MGB",
     "description": "Temprium 12,000 BTU Portable AC with Smart Control up to 600 Sq. Ft is a strong alternative worth comparing directly against the top pick. This 12000 BTU air conditioner packs a dual motor compressor with 350 cfm airflow, making it a powerful ac unit for large room cooling up to 600 sq. This quiet portable ac operates at just 41 decibels in silent mode, that's quieter than a library conversation (45 DB).\n\nHeld up against Shinco 12,000 BTU(7,500 BTU SACC) Portable Air Conditioner, both cover the basics equally well, what actually separates them is a true smart ac unit with app control: connect via temprium app to start cooling before you walk in the door.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Cool the heat, not your bills",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lLpT2Eo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HB9CMZH3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HB9CMZH3",
     "description": "Ft is a strong alternative worth comparing directly against the top pick. Cool, dehumidify, fan, sleep, sleep mode at 42db auto‐dims.\n\nWeighing this against Shinco 12,000 BTU(7,500 BTU SACC) Portable Air Conditioner, no gimmicks, just verified efficiency ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Upward air + auto‐swing eliminates direct drafts while cooling",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cAQ2DDciL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H42W34LP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H42W34LP",
     "description": "SereneLife 12,000 BTU Portable Air Conditioner with Dehumidifier & Fan is a strong alternative worth comparing directly against the top pick. This portable ac unit delivers 12,000 BTU ASHRAE cooling with 3 modes: cool, fan, and dehumidifier. Ideal as an air conditioner for bedroom spaces, offices, classrooms, and living areas.\n\nSide by side with Shinco 12,000 BTU(7,500 BTU SACC) Portable Air Conditioner, the real difference worth noting is includes a portable ac window vent kit for quick setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Portable ac unit delivers 12,000 BTU ASHRAE cooling",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31H0LORHdLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PV8FCJ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PV8FCJ6",
     "description": "12000 BTU Portable Air Conditioner for Rooms Up to 550 Sq. Ft is a strong alternative worth comparing directly against the top pick. Combines 3 energy efficient functions for all of your needs with cool, fan, & dehumidifying modes all in one machine. Our portable air conditioner comes with all the materials you need, so no additional assembly tools are required.\n\nOur 12,000 BTU SACC/cec compact portable air conditioner will keep you cool in the summer, which is the main thing that distinguishes this pick from Shinco 12,000 BTU(7,500 BTU SACC) Portable Air Conditioner.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "3-in-1 operation",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zXwQ45RdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G527HYJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G527HYJX",
     "description": "Midea 12,000 BTU ASHRAE Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Midea 12,000 BTU ASHRAE (8,000 BTU doe/SACC) portable air conditioner delivers fast, effective cooling for spaces up to 350 sq. Control your portable ac from anywhere using the smarthome app for ios and android.\n\nSide by side with Shinco 12,000 BTU(7,500 BTU SACC) Portable Air Conditioner, the real difference worth noting is enjoy the simplicity of digital controls.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Midea 12,000 BTU ASHRAE (8,000 BTU doe/SACC) portable air",

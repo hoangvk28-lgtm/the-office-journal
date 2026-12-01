@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 429 Amazon ratings",
     "reviews": "429 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51n2fiIhKCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F99S27MZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F99S27MZ",
     "description": "A claimed 145% SRGB gamut and matte screen make this a strong photo-review companion, the matte finish specifically reduces the reflection interference that can distort color judgment on a glossy panel. Remember: 145% SRGB is a coverage percentage, not a verified accuracy (Delta E) figure, this listing doesn't claim factory calibration to any specific Delta E standard.\n\nOn price, it comes in below Yodoit 4K Portable Monitor, which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "16-inch 4K, 145% SRGB, matte screen",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,460 Amazon ratings",
     "reviews": "5,460 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51rHXdw8C0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSZZHJKC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSZZHJKC",
     "description": "Explicitly marketed for on-location photo editing with a 16:10 4K panel, 145% SRGB claim, and a complete DSLR-ready cable kit including mini-HDMI. Like every portable pick in this guide, its 145% SRGB is a coverage claim, not an independently verified color accuracy figure, treat final color decisions with a grain of salt until checked against a calibrated reference display.\n\nOn the other side, Best treated as a review screen, not final color grading.",
     "specs": [
       "16-inch 4K, 3840x2400 (16:10), 145% SRGB",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 10,892 Amazon ratings",
     "reviews": "10,892 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416rIDWRz3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZT2V5HW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZT2V5HW",
     "description": "Same gamut-versus-accuracy caveat applies, this is a coverage claim, and no calibration hardware compatibility (SpyderX, i1Display) is confirmed for this panel.\n\nOn the other side, 145% SRGB is a coverage claim, not an accuracy guarantee.",
     "specs": [
       "16-inch 4K, 1200 nits, matte anti-glare",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41grMODJbhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR2222FL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR2222FL",
     "description": "Matte screen for reduced glare, and VESA mounting for a stable review station.\n\nThe real tradeoff against that pick: No verified Delta E accuracy claimed.\n\nOn the other side, 60Hz only.",
     "specs": [
       "15.6-inch 4K UHD, 145% SRGB, matte screen",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,226 Amazon ratings",
     "reviews": "1,226 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41bfhtn2lOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9XR3G4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9XR3G4",
     "description": "A lighter, cheaper alternative to the 4K picks above, still with a genuine 123% SRGB claim and 2560x1600 resolution, enough sharpness for photo culling and rough review work without the 4K price premium. No calibration hardware compatibility is confirmed here either.\n\n6 Inch 4K UHD 60Hz 145% SRGB.\n\nOn the other side, Lower rating than the premium picks.",
     "specs": [
       "16-inch 2560x1600, 123% SRGB",
@@ -337,7 +337,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "5K resolution, a solid non-4K alternative for photo review if you don't specifically need the widest gamut. 110% SRGB is a real but more modest gamut claim than the 4K picks' 145%.\n\nOn the other side, Metal chassis adds weight.",
     "specs": [
       "16-inch 2.5K QHD, 470 nits",
@@ -367,7 +367,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OXc4g9NHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9",
     "description": "5 inches with 120% SRGB, this gives photographers the most screen real estate in this guide for side-by-side before/after comparisons or a large Lightroom/Photoshop workspace. Same gamut-not-accuracy caveat as every pick here.\n\nThe real tradeoff against that pick: Heaviest pick in this guide.\n\nOn the other side, Lower gamut than the dedicated 4K picks.",
     "specs": [
       "18.5-inch 2K QHD, 120% SRGB",
@@ -396,7 +396,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 904 Amazon ratings",
     "reviews": "904 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41jGkitNULL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LCPY1TR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LCPY1TR",
     "description": "Included here as the honest reference point: this is the only monitor in this guide with Calman-verified Delta E < 2 accuracy and 100% Rec. 709 gamut, factory-calibrated to an actual industry standard rather than a coverage-percentage marketing claim. It's a 27-inch desktop monitor, not a portable one, so treat it as the answer to 'what would genuine color accuracy actually look like' rather than a travel recommendation.\n\n5 Inch 2K QHD 120Hz 120% SRGB.\n\nOn the other side, Highest price among the picks here.",
     "specs": [
       "27-inch 1440p, Calman-verified Delta E < 2",

@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OGjjUOKXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5HL7LX2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5HL7LX2",
     "description": "This station folds completely flat for travel, transforming from a desktop charger into a compact unit that fits in a bag or luggage, using magnetic alignment for the phone charging point that the listing states resists accidental bumps and minor movements.\n\nAgainst the cable-heavy bamboo organizers below, this stays wireless and Apple-specific but adds genuine portability the bulkier bamboo stations don't offer, at a lower price than either.\n\nBest for Apple device owners who travel frequently and want a wireless charging station that folds flat for packing rather than staying permanently desk-bound.",
     "specs": [
       "Foldable, travel-ready design",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-xY+wM2FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRYWJW3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRYWJW3G",
     "description": "This station states a patented design with 10 total charging ports (5 USB-C and 5 USB-A), including 2 ports rated at 65W and 3 at 30W PD fast charging, enough to simultaneously charge a MacBook Pro alongside phones and tablets from any brand.\n\nAgainst the wireless Apple-focused pick above, this trades wireless convenience for raw port count and universal cable-based compatibility, plus 8 complimentary short charging cables included covering USB-C, Lightning, and Micro-USB connectors.\n\nBest for households or family desks needing to charge many different devices simultaneously, including a laptop, without being locked to one ecosystem.",
     "specs": [
       "10 ports: 5 USB-C + 5 USB-A",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Nh04jokwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH8C747B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH8C747B",
     "description": "Unlike the cheaper bamboo organizers that ship without a power adapter, this Pezin & Hulin station includes a full 5-port USB hub power supply plus a complete set of 5 cables (2 Lightning, 1 Android, 2 USB-C), a different value proposition since nothing extra needs buying.\n\nAgainst the 320W multi-port station, this trades raw wattage and port count for the bamboo aesthetic plus a dedicated hanging dock for a smartwatch, a real physical organization feature the plastic station doesn't include.\n\nBest for buyers who want a complete, ready-to-use bamboo charging setup with power adapter and cables included, plus a dedicated watch hanging dock.",
     "specs": [
       "5-port USB hub power supply included",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DCH+jbeyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W136QTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W136QTV",
     "description": "This is the natural bamboo colorway of the same complete Pezin & Hulin system as the black pick above, stated to hold up to six devices simultaneously, the highest specific device count claim among the bamboo organizers in this comparison.\n\nAgainst the black version, the core included hardware (5-port USB hub, 5 cables, watch hanging stand) is functionally identical, so the choice between them comes down to color preference at a nearly identical price.\n\nBest for buyers who prefer the natural bamboo look over black and want the same complete 6-device charging system with everything included.",
     "specs": [
       "Holds up to 6 devices simultaneously",

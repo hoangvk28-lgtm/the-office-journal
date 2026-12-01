@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JHDGYX1cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HFGC218?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HFGC218",
     "description": "Monitor Document Holder Clip is the strongest all-around choice here. Clip documents beside your monitor so text stays in your line of sight, ideal for data entry, transcription, and proofreading without neck strain. 5\" arm swivels a full 360 degrees, letting you pull documents closer or push them back for the ideal reading distance on any desk.\n\nHAUTOCO Monitor Mount Document Clip is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Read at eye level, not desk level",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GpKCgcyML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFPPP3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFPPP3S",
     "description": "HAUTOCO Monitor Mount Document Clip is a strong alternative worth comparing directly against the top pick. Monitor paper holder ideal for live streaming as a teleprompter cue card holder, kitchen countertop recipe display, desktop file viewer, or student note stand. Adjustable 180° swing arm: flexible rotation lets you angle your documents or tablet exactly where you need them, ideal for reading scripts, following instructions, or typing hands-free.\n\nMonitor Document Holder Clip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Versatile use across any space",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eCiUJ5oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV",
     "description": "TONOS Paper Stand Document Holder is a strong alternative worth comparing directly against the top pick. This tonos document holder for desk offers 7 adjustable viewing positions for typing, reading, studying, proofreading, and transcription. Use this versatile desktop stand as a book holder, book page holder, sheet holder, clipboard stand, recipe holder, or recipe book stand.\n\nMonitor Document Holder Clip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Ergonomic 7-position viewing",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VDdSaKXxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6X1WMB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6X1WMB",
     "description": "Paper Holder for Typing is a strong alternative worth comparing directly against the top pick. Place notes, forms, printouts, or patterns where they are easier to read beside your keyboard or workspace; this paper holder for typing creates a simple hands-free reference point. The weighted base, non-slip pads, and clip help the paper stand stay in place and keep loose sheets upright during typing, copying, studying, sewing, or office tasks.\n\nMonitor Document Holder Clip is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Keep pages upright while you work",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ymri+EolL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3QQ7QSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3QQ7QSG",
     "description": "YooNotee 2 Pcs Paper Holder for Typing is the top-tier pick in this comparison. The package includes 2 pcs of mini clip on paper holder for typing, which can meet your daily office needs and make copying documents easier. The mini paper clip holder features foam padding to securely hold papers without damaging your computer screen.\n\nMonitor Document Holder Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "What you will receive",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Po7KomOpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NVK1VW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NVK1VW7",
     "description": "Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet is a strong alternative worth comparing directly against the top pick. Helps to bookmark where you left off and pinch the document. E sheet music, cook book, documents, ipads, laptops, etc under all circumstances.\n\nClassy, simple but elegant design, a detail worth checking closely before choosing between this and Mount-It!\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "A highlighting side clip",

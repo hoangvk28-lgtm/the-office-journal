@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41MOnEquH1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DCLK55V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DCLK55V",
     "description": "The WAVLINK Pro is the route to two 4K monitors on laptops that can't drive them natively: it uses DisplayLink to output dual 4K at 60Hz, and connects over USB-C or USB-A, so it works with older laptops too.\n\nDisplayLink requires installing driver software, adds some processor load and is less suited to gaming or color-critical work. The listing summary doesn't state charging wattage.",
     "specs": [
       "Displays: dual 4K@60Hz via DisplayLink",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41vRhWPsvhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQJWKBMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQJWKBMF",
     "description": "The Plugable 16-in-1 drives dual 4K displays natively over certified Thunderbolt 4, with 100W charging and 16 ports, and Plugable validates it for M4 and M5 MacBook Air and Pro as well as Thunderbolt 4 Windows laptops. It needs no drivers.\n\nIt costs considerably more than the smaller Plugable TBT-UDM at the time of writing; the extra buys ports.",
     "specs": [
       "Connection: certified Thunderbolt 4",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/313ZbpJoZ0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM2WKGLC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM2WKGLC",
     "description": "The UGREEN Revodok Max 208 is the lower-cost Thunderbolt 4 route to two 4K displays at 60Hz, or a single 8K display, and its three downstream Thunderbolt 4 ports allow daisy-chaining or Thunderbolt displays.\n\nIt has Gigabit Ethernet and 85W charging, less than the 100W docks here, which may matter for higher-power laptops.",
     "specs": [
       "Connection: Thunderbolt 4, 40Gbps",
@@ -130,7 +130,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime puts 14 ports and 160W of total output into one dock, with dual 4K display support and 10Gbps data, suited to two monitors plus drives and peripherals on one cable.\n\nThe 160W is shared across devices; standard USB-C charging to one laptop is capped at 100W. Dual display depends on your laptop's support.",
     "specs": [
       "Ports: 14",
@@ -161,7 +161,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is the more compact certified Thunderbolt 4 option: dual 4K HDMI or a single 6K display, 100W charging, six USB ports, SD reader and Ethernet, with driverless setup.\n\nIt costs less than Plugable's 16-in-1 while covering the core two-monitor setup.",
     "specs": [
       "Connection: certified Thunderbolt 4",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41mGW0G5I3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSVVJXK5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSVVJXK5",
     "description": "The Anker Prime TB5 steps up to Thunderbolt 5, which offers more bandwidth for multiple high-resolution displays alongside fast storage, with 14 ports.\n\nThe benefit depends on a Thunderbolt 5 laptop; on Thunderbolt 4 you won't see the extra bandwidth. The listing summary doesn't detail display or charging figures.",
     "specs": [
       "Connection: Thunderbolt 5",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31J58ZzJmlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GQZXVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GQZXVL",
     "description": "The CalDigit TS5 Plus is aimed at professional workstations: Thunderbolt 5 bandwidth for multiple 4K or 8K displays alongside fast storage, with a high port count, from a brand known for docks.\n\nIt was the most expensive dock here at the time of writing, and the listing summary doesn't give exact port or charging figures; check them against your needs.",
     "specs": [
       "Connection: Thunderbolt 5",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/310OoVrsP4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM",
     "description": "The Anker Nano supports three displays, two HDMI and one DisplayPort, in a compact dock with a detachable 6-in-1 hub for travel, plus 10Gbps USB-C and 100W charging.\n\nThree displays depend on your laptop and operating system supporting them; many Macs don't over a standard USB-C dock.",
     "specs": [
       "Displays: 3 (2x HDMI + 1x DP)",

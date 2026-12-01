@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "777",
     "imageUrl": "https://m.media-amazon.com/images/I/318e9NPLaXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8",
     "description": "Purpose-built for the Wedge slot on Dell and Alienware laptops from 2016 onward, with a resettable 4-wheel dial and independent torque, pull, and corrosion testing behind the claim. The tapered wedge head engages under tension for what Kensington documents as its strongest current lock-head connection.\n\nOn price, it comes in below Kensington N17 Dell Laptop Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No keyed version in this comparison for Wedge-slot Dell laptops.",
     "specs": [
       "Resettable 4-wheel dial, 10,000 combinations",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "350",
     "imageUrl": "https://m.media-amazon.com/images/I/31PZYIgSKKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N2AMAVA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N2AMAVA",
     "description": "The keyed version of the Dell Wedge-slot lock above, using a 5mm keying system with hidden-pin anti-pick technology and a pivot-and-rotate head-and-cable system built to maintain wedge engagement even as the cable shifts on a desk.\n\nOn the other side, Keyed only, no combination fallback if you lose the key.",
     "specs": [
       "Dell/Alienware Wedge slot, keyed with 5mm anti-pick pin system",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6",
     "imageUrl": "https://m.media-amazon.com/images/I/41iWHt-D9YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5N51895?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5N51895",
     "description": "6-foot cable and a ball-joint that enables 360-degree rotation plus 90-degree pivot to reduce strain on the lock slot over time. An off-center lock tip lets an ultrabook lie flat once locked, matching the design goal of the Kensington Wedge locks above.\n\nOn the other side, Keyed only, no combination version from StarTech in this comparison.",
     "specs": [
       "Noble Wedge slot, keyed, TAA compliant",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "15",
     "imageUrl": "https://m.media-amazon.com/images/I/31Pl1EL4HcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06WW492DN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06WW492DN",
     "description": "A lower-priced keyed N17-style lock for the Dell Wedge slot at roughly 40% of the cost of the Kensington equivalents above. The listing provides minimal published feature detail beyond the UPC and N17 slot designation, which is worth noting directly rather than papering over with generic marketing language.\n\nThe real tradeoff against that pick: Minimal published feature documentation versus Kensington's independently tested locks.",
     "specs": [
       "N17 Wedge slot, keyed",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "164",
     "imageUrl": "https://m.media-amazon.com/images/I/31gawjeeBDS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW",
     "description": "Covers the Wedge slot alongside Standard and Nano with interchangeable tips, useful if your household or office mixes a newer Wedge-slot Dell with older Dell laptops or non-Dell brands. The tethered spare tips prevent losing the ones not currently in use.\n\nOn the other side, Priced above the dedicated Kensington Wedge lock for buyers with a confirmed Wedge-only need.",
     "specs": [
       "Interchangeable Standard, Nano, and Wedge tips, tethered",

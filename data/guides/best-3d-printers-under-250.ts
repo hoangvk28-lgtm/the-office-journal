@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i6a7JxBfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H79YS84J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H79YS84J",
     "description": "Ugee Funbox 3D Printer for Kids is our overall pick in this lineup. 12,000+ Toys with endless diy fun:​imagine a home toy factory. 360°Safeshield & UL greenguard certified:​safety and clean air you can trust.\n\nThe gap between this and 3D Printer Tools Kit isn't in the essentials, it shows up in designed as a 3D printer for kids, so easy to use.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "12,000+ Toys with endless diy fun:​imagine a home toy factory",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51g16wz0pfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F389YZT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F389YZT2",
     "description": "3D Printer Tools Kit is a low-cost pick that doesn't skip the essentials. Designed and selected by a 15-year 3D print enthusiasts team, this kit includes all essential tools.\n\nUgee Funbox 3D Printer for Kids is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Designed and selected by a 15-year 3D print enthusiasts team",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DBfcEkUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB887MCD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB887MCD",
     "description": "ANYCUBIC Photon Mono 4 is a strong alternative worth comparing directly against the top pick. Photon mono 4 boasts an impressive 105% increase in print precision compared to mono 2. 4mm x 87mm x 165mm, you have ample print space to easily tackle your daily tasks and demanding projects.\n\nAgainst Ugee Funbox 3D Printer for Kids, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "7'' 10K high resolution",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512-5MXc8-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F38G7SDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F38G7SDT",
     "description": "68Pcs 3D Printer Tools Kit with Storage Case is a strong alternative worth comparing directly against the top pick. Designed by a team of 15-year 3D printing enthusiasts, the kit includes all essential tools. Our model polishing tools include 3 engraving knives with 9 types of blades, 5 different metal files and a 360° swivel-head deburring tool.\n\nAgainst Ugee Funbox 3D Printer for Kids, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Designed by a team of 15-year 3D printing enthusiasts",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a strong alternative worth comparing directly against the top pick. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nHeld up against Ugee Funbox 3D Printer for Kids, both cover the basics equally well, what actually separates them is combines a 280°c direct drive extruder with dual-fan cooling and vibration compensation.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One-click automatic printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eiIgTaoqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R",
     "description": "Entina TINA2C 3D Printer for Kids & Beginners is a strong alternative worth comparing directly against the top pick. Tina2c mini 3D printer is designed for first-time users and kids, with guided setup through the poloprint cloud app. Powered by the poloprint cloud app, users can access ai-powered search, photo-to-print features, and 20+ creative modules.\n\nSet next to Ugee Funbox 3D Printer for Kids, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Easy start, beginner friendly 3D printer",

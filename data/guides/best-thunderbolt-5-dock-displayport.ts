@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lwtc0cgPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2FL9RJ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2FL9RJ9",
     "description": "This dock's listing specifically states the bundle includes a premium HDMI cable, a USB-C data/video cable, and a DisplayPort cable, meaning you get everything needed out of the box rather than discovering after purchase that the DisplayPort cable is sold separately. Its 300W power delivery specifically supports a single-cable workspace transformation with power, displays, peripherals, and networking through one connection.\n\nCompared to the Kensington and StarTech picks below, this one's complete connectivity kit removes a common gotcha where buyers assume a DisplayPort-equipped dock ships with the actual DisplayPort cable, only to find it's an additional purchase.\n\nBest for buyers who want a complete out-of-box kit with HDMI, USB-C, and DisplayPort cables all included.",
     "specs": [
       "HDMI 2.1 and DisplayPort 2.1 outputs, cables included",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uaUMVRd3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY7L8KW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY7L8KW7",
     "description": "This dock's listing specifically states it's optimized for MacBook M-Series Pro, Max, and M4 chipsets, delivering up to single 8K or dual 6K displays at 60Hz through its DisplayPort and Thunderbolt 5 outputs.\n\nCompared to the Dell pick above, this one's Kensington Konnect software lets you assign dock buttons to specific functions like backing up iPhone photos directly to your MacBook or SSD, or activating a Do Not Disturb focus mode, a distinct software feature.\n\nBest for MacBook Pro owners who want DisplayPort output alongside lockable SSD storage and custom dock button functions.",
     "specs": [
       "Single 8K or dual 6K@60Hz (MacBook Pro/Max/M4)",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QzQTUWh8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS7Q5HC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS7Q5HC8",
     "description": "This dock's listing specifically states triple 4K@144Hz display support on Windows comes through HDMI, DisplayPort, and USB-C simultaneously and independently, giving flexible output options rather than forcing every monitor through the same port type. Its driverless plug-and-play design works consistently across Windows 11 and macOS 15/26 without requiring separate software installation.\n\nCompared to the Dell and Kensington picks above, this one's lower price makes it the most low-cost option in this comparison while still delivering a real DisplayPort output alongside HDMI and USB-C.\n\nBest for buyers who want flexible independent DisplayPort, HDMI, and USB-C outputs at the lowest price in this comparison.",
     "specs": [
       "DisplayPort, HDMI, and USB-C outputs (independent)",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bd+8pkPjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVPWKX3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVPWKX3C",
     "description": "This dock's listing specifically states built-in HDMI and DisplayPort outputs support up to 8K HDMI or 4K DisplayPort monitors, plus additional displays through Thunderbolt ports, and its 10GbE networking uses standard Cat6 or Cat6A cabling for ultra-fast connections to NAS systems. Its 20 total interfaces include three Thunderbolt 5 ports and nine 10Gbps USB ports.\n\nCompared to the StarTech and Kensington picks above, this one pairs its native DisplayPort output with genuine 10 Gigabit Ethernet networking, a combination aimed specifically at professional workflows that need both high-resolution displays and fast wired networking simultaneously.\n\nBest for professionals who want native DisplayPort output paired with genuine 10GbE networking.",
     "specs": [
       "Native DisplayPort output, up to 4K DisplayPort monitors",

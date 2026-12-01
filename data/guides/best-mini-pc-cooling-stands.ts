@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "3.7",
     "reviews": "43",
     "imageUrl": "https://m.media-amazon.com/images/I/31s+w6dIYpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1NFXV1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1NFXV1H",
     "description": "This stand offers a genuine dual-mode design: run it passive with the aluminum body alone, or flip a switch to add a 120mm fan for sustained workloads. The listing states a 14 to 36 degree Fahrenheit reduction under passive cooling, with the fan available for heavier loads.\n\nSwitch lets you choose passive silence or active airflow. On price, it's actually priced above Quiet 120mm USB Fan, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No documented before/after temperature test beyond the manufacturer's own figures.",
     "specs": [
       "Aluminum alloy body",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "19",
     "imageUrl": "https://m.media-amazon.com/images/I/41rvTsVvGiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJLK2894?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJLK2894",
     "description": "This stand pairs aerospace-grade aluminum with a 12025 fan rated at 2000 RPM, and the listing specifically calls out Mac mini, routers, and Mini PCs as intended devices. It states an 8 to 20 degree Celsius reduction under passive cooling alone, with the fan adding active airflow for heavier loads.\n\nOn the other side, 1 lb weight means it can shift on a slick desk without a non-slip mat.",
     "specs": [
       "Aerospace-grade aluminum",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31-TbKGv7LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4ZGPJJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4ZGPJJK",
     "description": "6 DBA, which is unusually precise for this category and lets you compare it directly against a real threshold rather than a vague quiet claim. The listing states an 8 to 20 degree Celsius reduction and lists Mac mini, Mac Studio, and Mini PCs by name as compatible devices.\n\nOn the other side, Same category as several similar-spec competitors here, hard to differentiate without independent reviews.",
     "specs": [
       "CNC anodized aluminum frame",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "42",
     "imageUrl": "https://m.media-amazon.com/images/I/31jzso+fIGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9L5D9R2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9L5D9R2",
     "description": "This is a purely passive stand, no fan, that elevates a Mac Studio or Mac mini to open up airflow beneath the chassis. Machined aluminum brackets and shock-absorbing silicone pads hold the device in place while raising it off the desk surface.\n\nThe real tradeoff against that pick: No active airflow, so gains are smaller than a fan-equipped stand.\n\nOn the other side, No documented sustained-load temperature test beyond the manufacturer's general claim.",
     "specs": [
       "Aircraft-grade aluminum brackets",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31-xO65uCCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Z2NZZBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Z2NZZBS",
     "description": "This stand is built exclusively for Intel NUC Mini PCs, with precision CNC aluminum machined to fit the NUC chassis directly and a slightly lifted vertical plate that leaves room for air intake underneath. It is compatible with 6th, 7th, 8th, 10th, and 11th generation thin-edition NUC kits specifically, and the listing is explicit that it does not fit 5th generation or earlier NUCs, nor Mini PCs from other manufacturers.\n\nOn the other side, Fully passive, no fan for sustained heavy workloads. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Premium CNC aluminum",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41qY7V4q6iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BP9SPPWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BP9SPPWG",
     "description": "Unlike the other stands here, this is a wall, under-desk, or behind-monitor mount rather than a desktop stand, aimed at buyers who want to remove the Mac mini from the desk surface entirely while adding a cooling fan. VESA compatibility (75mm and 100mm) means it can attach to a monitor arm setup as well.\n\nOn the other side, Higher price than several desktop-only stands in this list.",
     "specs": [
       "Aluminum alloy, wrap-around design",
@@ -382,7 +382,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41zsiMyPkhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DL5HKGMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DL5HKGMX",
     "description": "This acrylic stand is designed specifically for the Beelink MINI S12 Pro and MINI S12 N95, holding the device vertically to save desk space while the hollow lifted design opens up airflow beneath the chassis. It is a passive design, no fan, relying entirely on elevation and orientation for its cooling benefit.\n\nThe real tradeoff against that pick: Only fits the specific Beelink models listed, not other brands.\n\nOn the other side, Acrylic is less durable than aluminum under heavy desk traffic. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "4mm acrylic construction",

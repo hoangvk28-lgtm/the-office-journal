@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vTO1CUetL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DN1Z5L6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DN1Z5L6",
     "description": "Datavideo 2200 5100 SE 500HD 4 Channel 1080p HDMI Video Switcher is the top pick in this comparison. 4 channel 1080p HDMI video switcher. Supports up to full HD 1080p.\n\nDatavideo SE-3200 HD 12-Channel Digital Video Switcher is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "4 channel 1080p HDMI video switcher",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zbr853jGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FRRCYTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FRRCYTB",
     "description": "Datavideo SE-3200 HD 12-Channel Digital Video Switcher is the priciest pick in this lineup. Up to 12 video input interfaces.\n\n9 video outputs : 6 x SDI + 2 x HDMI + 1 x HDMI, a detail worth checking closely before choosing between this and datavideo 2200 5100 SE 500HD 4 Channel 1080p HDMI Video Switcher.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Digital video switcher",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51n5iFtosaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003UY806E?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003UY806E",
     "description": "Datavideo SE-800DV-NTSC Digital Video Switcher is a strong alternative worth comparing directly against the top pick. Digital dv model with firewire dv inputs.\n\nDatavideo 2200 5100 SE 500HD 4 Channel 1080p HDMI Video Switcher is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Case and monitors",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iBcZJUYGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GOW2WY0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GOW2WY0",
     "description": "Datavideo RMC-180 Control Unit for PTC-100 PTZ Camera is a strong alternative worth comparing directly against the top pick. Seamlessly manage datavideo's switcher tally indicators, providing clear visual cues for on-air talent and ensuring smooth production workflows. 5a power input, offering a stable and reliable power source for uninterrupted performance during critical shoots.\n\n78mm, the rmc-180 fits comfortably into any workspace, optimizing your control station without sacrificing functionality.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Seamlessly manage datavideo's switcher tally indicators, providing",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bc7c3MCHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DCIYUSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DCIYUSY",
     "description": "Datavideo SE-1200MU 6 Input HD Digital Video Switcher with SDI and HDMI Inputs is a strong alternative worth comparing directly against the top pick. 4 x HD-SDI and 2 x HDMI inputs.\n\nDatavideo 2200 5100 SE 500HD 4 Channel 1080p HDMI Video Switcher is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "6-input high definition switcher",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513c1YvwDxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3",
     "description": "Tenveo 4K60FPS HDMI Video Switcher Mixer is a strong alternative worth comparing directly against the top pick. Tenveo pc500 - a professional live streaming video mixer switcher, integrates video encoding, multi-channel switching, ptz/NDI camera control, multi-camera live streaming, real-time monitoring and USB recording. Tenveo pc500 supports 4ch flexible inputs - video input: 4*HDMI inputs(2*HDMI with 4k60fps), 4*SDI inputs, 1*USB input(pgm recording/video playback/file loading/uvc input, NDI.\n\n0 type-c)and ip streaming which are srt, RTMP, rtsp and NDI.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "𝐓𝐞𝐧𝐯𝐞𝐨 𝐌𝐮𝐥𝐭𝐢-𝐅𝐮𝐧𝐜𝐭𝐢𝐨𝐧 𝐕𝐢𝐝𝐞𝐨 𝐌𝐢𝐱𝐞𝐫 𝐒𝐰𝐢𝐭𝐜𝐡𝐞𝐫",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BWV3gYNiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008BMI18W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008BMI18W",
     "description": "Datavideo SE-500 Digital A + V Switcher is the most affordable pick here that still clears the capability floor for this category. Se-500 digital a v switcher - ac power adapter - RCA stereo cable - three bnc cables - two y/c s-video cables - component breakout cable - datavideo one year warranty. 2 composite and 1 s-video.\n\nWeighing this against datavideo 2200 5100 SE 500HD 4 Channel 1080p HDMI Video Switcher, the two composite video outputs and the monitor out may be reassigned as a component (y/r-y/b-y) output ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "This item",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319rjZ9t+NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01NBR396A?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01NBR396A",
     "description": "Datavideo SE-650 4 Input Digital Video Switcher (Unibody) Black is a strong alternative worth comparing directly against the top pick. 1 upstream pip, supports chromakey & luma key.\n\nDatavideo 2200 5100 SE 500HD 4 Channel 1080p HDMI Video Switcher is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "2 x HD-SDI, 2 x HDMI",

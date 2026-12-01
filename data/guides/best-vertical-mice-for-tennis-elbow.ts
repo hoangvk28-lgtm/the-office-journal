@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "14,970 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Ig2YzI5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT",
     "description": "A steeper tilt angle reduces forearm rotation more than a shallower design, which is a secondary, partial mitigation relevant to tennis elbow discomfort, not a treatment for the underlying tendon strain.\n\nExact click actuation force in grams isn't independently stated for this product, so we don't invent a figure here. It does include adjustable DPI, which can help avoid the larger arm movements that come from a too-low sensitivity setting.",
     "specs": [
       "Steeper, disclosed tilt angle",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "13,635 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nb5ALnDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S",
     "description": "A more compact, lighter-feeling body than the full-size premium pick, which is a genuine consideration for tennis elbow since mouse body weight is a distinct strain factor from click force.\n\nAdjustable DPI is included, letting you raise sensitivity to reduce how much your forearm has to move for a given cursor distance, a practical software-level mitigation rather than a hardware fix.\n\nAdjustable DPI helps limit forearm movement.",
     "specs": [
       "Compact, lighter body",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "15,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31rCoH07kzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC",
     "description": "A budget option offering the same general forearm-rotation reduction as pricier picks, at a much lower cost, with a mid-size body that suits a broad range of hands.\n\nAs with any vertical mouse, treat this as a secondary, partial mitigation for tennis elbow discomfort, and consult a doctor or physical therapist if elbow pain is persistent or worsening.\n\nThe standout detail is that rechargeable battery. Balancing that out, click actuation force not independently measured.",
     "specs": [
       "Mid-range tilt angle",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "269 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/310x3mOUwBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00F0Y3IIW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00F0Y3IIW",
     "description": "A design built around forearm-neutral positioning from a specialist ergonomic brand, relevant to buyers specifically seeking a reduced-rotation grip as a secondary mitigation for tennis elbow discomfort.\n\n1-star rating are worth weighing against the more mainstream, better-reviewed picks in this guide. Click actuation force is not independently stated, so verify current buyer feedback for click feel before purchasing.\n\n1-star rating than other picks in this guide.",
     "specs": [
       "Forearm-neutral ergonomic positioning",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "2,295 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31o5C5jFQAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00427TAIK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00427TAIK",
     "description": "A long-established, fixed tilt angle reducing forearm rotation as a secondary mitigation, wired rather than wireless, which eliminates battery weight for a lighter feel across long sessions.\n\nExact click actuation force in grams isn't independently stated for this product. This is not a treatment for tennis elbow, and persistent elbow pain should be evaluated by a doctor or physical therapist.\n\nNo battery weight, a genuine ergonomic upside. Both are worth keeping in mind before deciding.",
     "specs": [
       "Fixed, well-documented tilt angle",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PGrLfkUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS",
     "description": "A compact, lighter-feeling rechargeable body that reduces forearm rotation at a budget-to-mid price, relevant since mouse body weight is a distinct strain factor from click force for tennis elbow.\n\nAs with any vertical mouse, treat this as a secondary, partial mitigation for tennis elbow discomfort, and consult a doctor or physical therapist if elbow pain is persistent.",
     "specs": [
       "Compact, lighter body",
@@ -365,7 +365,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "3,694 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31vAjZuq+pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB",
     "description": "A low-cost wired option with adjustable DPI, letting you raise sensitivity to reduce forearm movement for a given cursor distance, a practical software-level mitigation at a budget price.\n\nAs with every pick here, this is a general consumer product, not a treatment for tennis elbow, and persistent elbow pain should be evaluated by a medical professional.\n\nThat said, click actuation force not independently measured.",
     "specs": [
       "Wired USB connection",
@@ -395,7 +395,7 @@ export const products: GuideProduct[] = [
     "rating": "3.4 stars from Amazon ratings",
     "reviews": "8 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/310Sf1eVbUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW38N1HQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW38N1HQ",
     "description": "A foldable ergonomic design that adjusts its vertical angle, giving buyers with tennis elbow the option to dial in a gentler or steeper tilt as symptoms change, rather than committing to one fixed angle.\n\n4-star average is meaningfully lower than the other picks in this guide, so weigh the adjustable-angle concept carefully against that limited, more mixed feedback before buying.",
     "specs": [
       "Foldable, adjustable vertical angle",

@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+jpMK9PSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4DNVG5H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4DNVG5H",
     "description": "KOORUI 24 inch Curved Gaming Monitor 180Hz FHD 1080P is the strongest all-around choice here. 180Hz smooth gameplay: experience buttery-smooth visuals with 180hz refresh rate and 1ms mprt response time, well suited to competitive fps, racing games, or fast-paced action.\n\nKOORUI 27 Inch Curved Gaming Monitor 180Hz FHD 1080P is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "1500R curved immersion: the koorui 24 inch curved gaming monitor features an 1500r curvature",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XX+YwEPSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D547L48X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D547L48X",
     "description": "KOORUI 27 Inch Curved Gaming Monitor 180Hz FHD 1080P is a strong alternative worth comparing directly against the top pick. Inch curved gaming monitor, renowned for its ultra-smooth 180hz delivers a seamlessly immersive visual experience. Experience visual brilliance like never before with 27-inch full HD (1920x1080) monitor.\n\nKOORUI 24 inch Curved Gaming Monitor 180Hz FHD 1080P is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Inch curved gaming monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51TopPfZKrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2R2GXK8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2R2GXK8",
     "description": "KOORUI 27 Inch Curved Gaming Monitor QHD 180Hz is a strong alternative worth comparing directly against the top pick. The koorui 27 inch curved gaming monitor features fast 180hz refresh rate and 1ms gtg response time, giving you the competitive edge in every frame. This 27 inch curved monitor comes with a 1500r curvature that wraps around your field of view, delivering a more immersive and comfortable viewing experience.\n\nAgainst KOORUI 24 inch Curved Gaming Monitor 180Hz FHD 1080P, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Koorui 27 inch curved gaming monitor features fast 180hz refresh rate and 1ms gtg response time",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WYweQuc4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3DS23NB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3DS23NB",
     "description": "KOORUI 27 Inch Computer Monitor 144Hz FHD 1080p VA Display for Work & Play is a strong alternative worth comparing directly against the top pick. Find your best viewing position and stay comfortable by tilting the screen up to 5 degrees forward or 15 degrees backward. The 27\" PC monitor feature three-sided slim bezels and a compact footprint, 178°wide viewing angle and ultrathin framless design maximizes the display area and enhances the overall viewing experience.\n\nAgainst KOORUI 24 inch Curved Gaming Monitor 180Hz FHD 1080P, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "True color vivid detail",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+TivVX4BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCJQ3LR2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCJQ3LR2",
     "description": "KOORUI 32 Inch Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 2 (1440p at up to 170hz), this monitor connects easily to pcs, laptops and compatible gaming consoles.\n\nAgainst KOORUI 24 inch Curved Gaming Monitor 180Hz FHD 1080P, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive qhd curved display",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51S887HUrJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7XT62XB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7XT62XB",
     "description": "KOORUI 24 Inch 1440P Gaming Monitor is a strong alternative worth comparing directly against the top pick. 180Hz refresh rate with smart adaptive sync eliminates screen tearing, while 1440p resolution delivers crisper, more vibrant pictures with clearer details. The monitor with a new-generation fast ips panel provides ultra-wide view, vibrant colors, smooth gradients for gaming & pro design.\n\nAgainst KOORUI 24 inch Curved Gaming Monitor 180Hz FHD 1080P, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Smooth & eyecare comfort",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BjIxJO-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBD9YP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBD9YP3",
     "description": "ComMarker B6 20W Fiber Laser Engraver is the top pick in this comparison. Commarker b6 laser engraving machine uses 20w jpt m7 laser source with engraving speed 15,000mm/s. Commarker b6 20w fiber laser engraving machine with touch screen for auto focus, compact size only 13kg.\n\nSet it next to OMTech K40+ 45W Desktop CO2 Laser Engraver & Cutter and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: fiber laser marking engraver supports lightburn and ezcad2 (we provide).\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Commarker b6 laser engraving machine uses 20w",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316Y8AAwBkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFM5L5MD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFM5L5MD",
     "description": "OMTech K40+ 45W Desktop CO2 Laser Engraver & Cutter is a strong alternative worth comparing directly against the top pick. Global support, local care: our 24/7 global support team delivers expert assistance, including technical guidance and local demos by appointment. 31\" (8mm) wood with ease.\n\nSet it next to ComMarker B6 20W Fiber Laser Engraver and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: high-speed engraving capability: engrave at speeds up to 300 mm/s, ideal for complex designs and bulk orders.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Global support, local care",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mIjth8adL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TQXYLZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TQXYLZX",
     "description": "LaserPecker LP2 Laser Engraver with Roller is a strong alternative worth comparing directly against the top pick. Best choice for laser engraving: laserpecker lp2 laser engraver with upgrade galvo technology for faster engraving. 360° rotary / mobile engraving: the versatile electric roller enables \"cylinder mode\" on cylindrical surfaces like tumblers and pencils.\n\nAgainst ComMarker B6 20W Fiber Laser Engraver, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: paper, cardboard, wood, leather, coating metal, brushed stainless steel, etc.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Best choice for laser engraving",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51f5Pw3VaML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9XTWMZK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9XTWMZK",
     "description": "Woxcker 20W Laser Engraver Enclosure Safety Laser Cutter Class 1 20000 MW is a strong alternative worth comparing directly against the top pick. A 20w laser module delivers significant performance upgrades over 10w and 5w models. Auto-shutdown on 15° tilt detection + emergency stop button.\n\nIt sits close to ComMarker B6 20W Fiber Laser Engraver on paper, so the real decision comes down to a specific detail rather than a big capability gap: equipped with 360° fully enclosure: the cover on the laser engrave machine offers several key benefits.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Cutting depth & speed",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5153fMtk4SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP1Y7MJ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP1Y7MJ6",
     "description": "Ortur Laser Master 3 20000mW with Air Assist Laser Engraving Machine is a strong alternative worth comparing directly against the top pick. The ortur laser master 3 20000mw laser engraving machine features a built-in air tube paired with a 50l air assist pump to greatly enhance cutting quality. Speed up to 20,000mm/min: designed for both speed and accuracy, the ortur laser master 3 20000mw lazer engraving machine supports engraving speeds of up to 20,000 mm/min.\n\nCompared with ComMarker B6 20W Fiber Laser Engraver, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: color engraving on stainless steel: with its powerful 20w laser, the ortur laser master 3 laser engraver can engrave over 380 vibrant colors on stainless steel.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "20000mw powerful cutting performance: with advanced cos",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RuPX4PQcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL",
     "description": "ATOMSTACK 20W Laser Engraver is a strong alternative worth comparing directly against the top pick. Powerful & precise」the atomstack a20 pro v2 laser engraver features an advanced, independently developed motherboard for enhanced power, intelligence, and stability. Easy assembly & safety」the atomstack a20 pro v2 features an integrated linear guide motion structure for quick assembly and high precision, extending the machine's lifespan.\n\nAgainst ComMarker B6 20W Fiber Laser Engraver, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: easy to use」support for multifunctional human-computer interaction via type-c or USB stick enhances versatility.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Powerful & precise」the atomstack a20 pro v2",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PpoP+4MVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW8S2D6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW8S2D6Y",
     "description": "CREALITY FALCON 10w Laser Engraver with Air Assist is the most affordable pick here that still clears the capability floor for this price tier. The laser engraver provides 10000mw output power and laser class 4, which can cut a 12 mm wood board or 3mm black acrylic in one pass at a speed up to 10000mm/min. The laser engraver machine can be assembled in 10-20 minutes.\n\nAgainst ComMarker B6 20W Fiber Laser Engraver, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: the creality rotary kit pro offers a range of functions, accommodating objects of various shapes with its adjustable jaws.\n\nGo with this pick if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Work higher productivity",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mfoxuHiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD",
     "description": "Longer RAY5 20W Laser Engraver is a strong alternative worth comparing directly against the top pick. Longer ray5 20w laser engraver enables faster and more efficient engraving and cutting tasks, saving customers time and costs. 1mm compressed beam laser head and precise rails.\n\nSet it next to ComMarker B6 20W Fiber Laser Engraver and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: versatility for various materials: the laser engraving machine is suitable for a wide range of materials such as cutting 25mm wood and 35mm acrylic, cutting 0.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "High power cutting capability",

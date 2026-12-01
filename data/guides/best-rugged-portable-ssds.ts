@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S",
     "description": "2 Gen 2 speed up to 1050MB/s, though it does not carry a formal IP rating number in its listing, worth confirming directly if a certified rating matters to you.\n\nGenuine drop-resistant rubberized shell design. On price, it comes in below SANDISK 2TB Extreme Portable SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Drop-test conditions are not independently standardized across brands.",
     "specs": [
       "1TB capacity",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "SanDisk's Extreme carries an explicit IP65 rating, meaning it is fully dust-tight and protected against low-pressure water jets, a higher water-resistance tier than an IP55 rating.\n\nOn the other side, Bulkier than an uncertified slim drive.",
     "specs": [
       "2TB capacity",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21K3rg5MWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT",
     "description": "Corsair's EX400U Survivor carries an explicit IP55 rating alongside a fast USB4 bridge rated up to 4000MB/s.",
     "specs": [
       "1TB capacity",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLHR4JC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLHR4JC",
     "description": "Samsung's T7 Shield 2TB scales the same rugged rubberized shell up to a larger capacity, useful for buyers who need both drop resistance and a bigger library.\n\nThe real tradeoff against that pick: No formal certified IP rating number listed.\n\nOn the other side, Premium price versus non-rugged 2TB drives.",
     "specs": [
       "2TB capacity",

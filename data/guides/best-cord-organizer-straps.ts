@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413UiUujAxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJG2VHQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJG2VHQP",
     "description": "VORTALIS 6 Inches 60 PCS Black Reusable Cable Ties, Multi-purpose is the strongest all-around choice here. 6 Inches 60 pcs: each package contains 60 pieces 6-inch black reusable cable ties. Self-fastening ties for efficient cable management, no trimming needed, ensuring a tidy and organized space.\n\n8 Pack Heavy Duty Large 13-inch Extension Cord Storage Extendable Cable Ties is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "6 Inches 60 pcs",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513-9bvzgGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LZMSCVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LZMSCVR",
     "description": "8 Pack Heavy Duty Large 13-inch Extension Cord Storage Extendable Cable Ties is the top-tier pick in this comparison. A convenient and simple solution with our cable storage strap for organizing extension cable, hoses, rope, and more in the garage, shed storage, workstation, warehouse, home, camper, vehicle, RV, or boat. Made with industrial-grade polypropylene and nylon.\n\nHeld up against VORTALIS 6 Inches 60 PCS Black Reusable Cable Ties, Multi-purpose, both cover the basics equally well, what actually separates them is each unit measure at 5 1/2 inches in length, 2 inches in width, and 1/4 inches in height.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Convenient and simple solution with our cable storage strap for organizing extension cable",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FvMs7WMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFHQVV5H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFHQVV5H",
     "description": "Nearockle 24Pcs Silicone Cable Ties is a strong alternative worth comparing directly against the top pick. Our ties are made of high-quality silicone, which is elastic, wear-resistant, easy to clean and reusable. The round hole design on the top of this cable tie can not only be fixed on the cable to prevent loss, but also the tied cable can be hung to save space.\n\nVORTALIS 6 Inches 60 PCS Black Reusable Cable Ties, Multi-purpose is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Silicone material & multifunction",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wyhfzBPUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJG65R2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJG65R2H",
     "description": "VORTALIS 200 PCS 6 Inches Black Reusable Cable Ties is a strong alternative worth comparing directly against the top pick. 6 Inches 200 pcs: each package contains 200 pieces 6-inch black reusable cable ties. Our black reusable cord ties are ideal for organizing computer/PC cords, audio cables, tv cords, electronic cables, charger cords, headset wires, phone charging cords, laptop charging cords, lamp cords, and more.\n\nVORTALIS 6 Inches 60 PCS Black Reusable Cable Ties, Multi-purpose is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "6 Inches 200 pcs: each package contains 200 pieces 6-inch black reusable cable ties",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4199qFJyuPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G9J4P626?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G9J4P626",
     "description": "100 PCS 8 Inches Reusable Cable Ties is a strong alternative worth comparing directly against the top pick. 8 Inches fit organizing most cables. The wire ties are made of durable nylon, and can be used multiple times.\n\nVORTALIS 6 Inches 60 PCS Black Reusable Cable Ties, Multi-purpose lands in a similar spot overall, but the deciding factor between the two is we specialize in hook & loop products.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "8 Inches fit organizing most cables",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51y20T1iO4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYZPH1WG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYZPH1WG",
     "description": "Cable Ties 180PCS is a strong alternative worth comparing directly against the top pick. Included are 180 pieces in 4 sizes: 60 pcs of 4-inch, 60 pcs of 6-inch, 30 pcs of 8-inch, and 30 pcs of 10-inch. These cable ties made from top quality fabric material with hook & loop attachments, they have been validated many times to ensure the strength of hook and fabric construction.\n\nCompare to plastic cable ties, our reusable cable ties are much better organizing cables, which is the main thing that distinguishes this pick from VORTALIS 6 Inches 60 PCS Black Reusable Cable Ties, Multi-purpose.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Included are 180 pieces in 4 sizes: 60 pcs of 4-inch",

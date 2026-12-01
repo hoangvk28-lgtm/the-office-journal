@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G9+UcfuAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8NHC9JZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8NHC9JZ",
     "description": "The distressed leather mat is the sensible way to get the look for little money: crazy-horse-style PU leather with a distressed pattern, which the seller says resists water, heat and dirt.\n\nIt costs about $19 at the time of writing, far less than genuine leather.\n\nIt is PU, so it will not develop the patina of real leather, and the listing does not give dimensions.",
     "specs": [
       "Surface: distressed PU leather (crazy horse style)",
@@ -64,7 +64,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jpEfH4NmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FG68RPR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FG68RPR",
     "description": "The Auhoahsil is a large printed mat rather than a leather pad: 35.4 x 15.7 inches of 3mm natural rubber, which the seller describes as recyclable and odorless, with a printed design.\n\nIt covers a full keyboard, mouse and more, and the 3mm rubber gives more cushion than thin PU.\n\nIt is a fabric-and-rubber mouse mat, so the vintage feel comes from the print, not the material.",
     "specs": [
       "Size: 35.4 x 15.7\"",
@@ -93,7 +93,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41N1ubdsrkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1T6XMKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1T6XMKM",
     "description": "The YSAGi leather mat is the premium pick: natural leather treated for a pull-up, oil-wax finish, 2mm thick, which YSAGi says is thicker than normal chrome-tanned leather and will not peel.\n\nPull-up leather lightens where it is pressed and darkens with use, which suits the vintage look.\n\nIt is the most expensive pad here at about $50 at the time of writing, and the listing does not give dimensions.",
     "specs": [
       "Material: natural leather, pull-up oil-wax finish",
@@ -121,7 +121,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MXmxgXWXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKTZGQ41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKTZGQ41",
     "description": "The Elizo set is full-grain leather at 2mm thick, in a 32 x 16-inch size that works like a traditional desk blotter, with accessories included according to the listing.\n\nIt costs about $10 less than the YSAGi at the time of writing, and it states its dimensions.",
     "specs": [
       "Size: 32 x 16\"",
@@ -149,7 +149,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sQK-rQ1ZS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N5K716Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N5K716Y",
     "description": "The Nordik is vegan PU leather with a textured finish and a feature the others lack: built-in cable management.\n\nIt costs about $23 at the time of writing.\n\nThe listing does not describe the cable feature or give dimensions, so check the photos.",
     "specs": [
       "Surface: vegan PU leather",
@@ -176,7 +176,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Lq1yIpjHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTZFXL76?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTZFXL76",
     "description": "The Dark Academia mat is the pick for a library-inspired look on a budget: a 27.5 x 11.8-inch, 2mm printed mat, the lowest-priced pad here.\n\nIt is sized for a keyboard and mouse rather than a whole desk.",
     "specs": [
       "Size: 27.5 x 11.8\", 2mm",

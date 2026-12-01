@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kg9-1bsvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y",
     "description": "5 Gbps total bandwidth figure that's higher than the other picks in this comparison, backed by Multi-Link Operation that simultaneously transfers data across both bands for lower latency.\n\n5G port, and TP-Link's stated coverage of 2,400 sq. For up to 90 devices is the largest single-router coverage claim in this comparison.\n\nBest for buyers who want the highest combined bandwidth and best wired port flexibility in this price range.",
     "specs": [
       "6-stream dual-band, 5764 Mbps (5GHz) + 688 Mbps (2.4GHz)",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u8VJ6j2gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8",
     "description": "5 Gbps ports (one WAN/LAN, one LAN) alongside three 1 Gbps LAN ports, matching the pricier BE400 pick's wired port count for significantly less money.\n\n4GHz speeds land below the BE400's figures, a real tradeoff for the lower price, and its stated 2,000 sq. Coverage for 60 devices is more modest than the BE400's larger claim, though still solid for a typical home.\n\nBest for buyers who want the same wired port flexibility as the pricier BE400 pick while saving roughly $50.",
     "specs": [
       "Dual-band, 2882 Mbps (5GHz) + 688 Mbps (2.4GHz)",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21--ly92xtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW27FNG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW27FNG3",
     "description": "5G TP-Link picks above, positioned specifically as an upgrade path for buyers coming from an older router without needing every advanced feature.\n\n6 Gbps combined speed and 2,000 sq. Coverage for 50 devices lands it as the most modest spec sheet in this comparison, but the Nighthawk app's guided setup and NETGEAR's out-of-the-box security features, including Advanced Router Protection, target buyers who want a straightforward setup experience over maximizing every spec.",
     "specs": [
       "Dual-band, up to 3.6 Gbps combined",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31k5vmPdh9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHWBS9G6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHWBS9G6",
     "description": "This ASUS router's standout feature is dual-WAN support with AI WAN detection and a USB port ready for 4G LTE or 5G mobile tethering, meaning you can maintain internet access through a backup connection if your primary ISP goes down, a feature none of the other picks in this comparison mention.\n\nIts Smart Home Master feature lets you set up to three separate SSIDs for easier IoT device management, and commercial-grade AiProtection Pro powered by Trend Micro adds a more robust security layer than the basic protections on the budget picks above.\n\nBest for buyers who want dual-WAN failover support and more granular network segmentation than the other picks in this comparison offer.",
     "specs": [
       "Dual-band, up to 3600 Mbps, 4096-QAM",

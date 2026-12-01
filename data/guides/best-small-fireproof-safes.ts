@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "5439",
     "imageUrl": "https://m.media-amazon.com/images/I/31f4yBhxMmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBNQ8LYX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBNQ8LYX",
     "description": "Double steel wall construction sandwiches fire-resistant insulation between two layers of steel, a genuine structural approach to heat protection rather than relying on a single wall with a fire coating. A dual locking system combines a secure key lock with 2 entry keys included for dependable access.\n\nA reinforced hinge specifically resists tampering, and a foam-padded floor prevents scratches on stored items. Lightweight and portable despite the fire-resistant construction, positioned for documents, passports, or a cell phone rather than bulkier storage.",
     "specs": [
       "Double steel wall + fire-resistant insulation",
@@ -156,7 +156,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "22264",
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "This is UL classified for fire endurance at 1/2 hour at 1550°F to protect documents, and separately ETL verified at the same duration and temperature specifically for digital media like CDs, DVDs, and memory sticks, two distinct certifications for two distinct content types. A lifetime after-fire replacement guarantee backs the claim directly rather than just stating a spec.\n\nA privacy key lock (2 keys included) keeps casual viewers out and specifically prevents the lid from opening during a fire event, and built-in carrying grips make the safe portable during an evacuation.",
     "specs": [
       "UL classified: 1/2 hr at 1550°F (documents)",
@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "14963",
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "UL Classified to withstand high temperatures for up to 30 minutes and separately ETL Verified to protect contents during water exposure, meaning both hazards are independently documented rather than one implied by the other. The spacious interior specifically fits hanging file folders, useful for organizing passports, birth certificates, insurance records, and legal paperwork rather than a loose pile.\n\nA durable key lock (2 keys included) prevents unauthorized access and keeps the lid securely closed during a fire event specifically, and the compact footprint fits closets or under a desk while remaining portable enough to relocate.",
     "specs": [
       "UL Classified fire rating + ETL Verified water protection",
@@ -206,7 +206,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2807",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZBhxLuCQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34",
     "description": "UL Classified to endure 1/2 hour at 1550°F for documents and valuables, and separately ETL Verified specifically to protect CDs, DVDs, and USBs from fire damage. A flat key lock design prevents the lid from opening during a fire event, with 2 keys included for backup access.\n\nBolt-down hardware is included in the box rather than sold separately, a genuine anti-removal feature many fireproof chests skip, alongside a built-in carrying handle explicitly for travel or home-to-home portability.",
     "specs": [
       "UL Classified: 1/2 hr at 1550°F",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3197",
     "imageUrl": "https://m.media-amazon.com/images/I/41WUsrhDxML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM",
     "description": "A flush-mounted lid design is specifically built to be both waterproof and fire-resistant for lasting use, classified to protect valuables, documents, and digital media including CDs, DVDs, hard drives, and memory sticks together in one rated chest. A privacy key lock keeps documents and valuables away from prying eyes.\n\nConvenient for picking up and transporting important documents when needed, at the highest price among the SentrySafe chest options here, reflecting the flush-mount waterproof engineering.",
     "specs": [
       "Flush-mounted lid, fire + water resistant",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "2535",
     "imageUrl": "https://m.media-amazon.com/images/I/41sdhXik28L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTMU8VY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTMU8VY",
     "description": "Double steel wall construction provides the fire-resistance basis, paired with a personalized digital entry code rather than a key-only design, plus 2 backup keys for added reliability if the code is forgotten. A concealed hinge specifically helps prevent tampering, engineered for discreet storage where the safe itself shouldn't be obvious.\n\nDesigned explicitly around anti-theft placement, tucked into a closet or cabinet where it isn't the first thing a casual intruder finds, at the highest price in this comparison for that combined digital-access and concealment design.",
     "specs": [
       "Double steel wall + fire-resistant construction",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "114",
     "imageUrl": "https://m.media-amazon.com/images/I/41DIhJjyfIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4CX2W7J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4CX2W7J",
     "description": "Three separate access methods cover daily use (personal code), forgotten-password recovery (2 spare keys), and dead-battery situations (external battery case).\n\nA dual alarm system activates after 3 wrong password attempts and locks for 20 seconds, with a silent mode available so accessing the safe doesn't announce your presence or wake a sleeping household.",
     "specs": [
       "1.3 cu ft, 45mm door, 3× 20mm locking bolts",

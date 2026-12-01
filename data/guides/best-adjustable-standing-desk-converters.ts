@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "On price, it comes in below Vari VariDesk Pro Plus 36, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify your desk's lowest-height fit before ordering.",
     "specs": [
       "32 inch platform, continuous gas-spring adjustment"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "3,153",
     "imageUrl": "https://m.media-amazon.com/images/I/41I06ihR+sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK",
     "description": "Offers 11 distinct fixed height settings rather than continuous adjustment, useful for finding and returning to the exact same position repeatedly.\n\nOn the other side, Highest price among top picks.",
     "specs": [
       "36 inch platform, 11 fixed height settings"
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41M1ekKczDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S",
     "description": "The most effortless adjustment mechanism in this comparison, using a motor and push-button control rather than a lever or handle.\n\nOn the other side, Requires power outlet access, price premium.",
     "specs": [
       "36 inch platform, electric push-button adjustment"

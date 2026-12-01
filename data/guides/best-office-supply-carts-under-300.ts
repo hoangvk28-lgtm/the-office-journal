@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Aix6uWuJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94",
     "description": "GYIIYUO 2 Drawer File Cabinet 24''W is the top pick in this comparison. Upgrade your workspace with our 24'' spacious tabletop, specifically designed to accommodate large office printers or dual monitor arms, while others are only 15'' and too narrow. Designed for accountants, teachers, and tax pros, our 2-drawer filing cabinet features a deep bottom drawer for a4&letter-sized folders and an open shelf for quick access.\n\nIt sits close to DEVAISE 3 Drawer Mobile File Cabinet on paper, so the real decision comes down to a specific detail rather than a big capability gap: the only file cabinet that offers dual-support (casters + leveling feet).\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Upgrade your workspace with our 24'' spacious tabletop",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NUKjDoD5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZY1SJS3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZY1SJS3",
     "description": "DEVAISE 3 Drawer Mobile File Cabinet is the most affordable pick here that still clears the capability floor for this price tier. Featuring with 3 fabric drawers, this file cabinet with shelves are designed to keep stationery, files and other home office supplies organized with ease. With a wide wood top and open storage shelves, this office cabinet can also be used as a printer stand, providing plenty of room for extra paper or files, or as a living room storage cabinet.\n\nCompared with GYIIYUO 2 Drawer File Cabinet 24''W, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: rolling on 4 wheels, including 2 lockable casters, this mobile file cabinet can fix or move around your home office freely.\n\nChoose this if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Featuring with 3 fabric drawers",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514WqRn+3yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B891FPBY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B891FPBY",
     "description": "WDT 990Lbs Capacity Heavy Duty Rolling Utility Cart is a strong alternative worth comparing directly against the top pick. 990lbs capacity & anti-rust : wdt this commercial grade rolling utility cart is constructed from high quality industrial strength metal, and equipped with 1 inch diameter poles. 360° silent casters: the 3 tier rolling cart is designed with 4 silent casters; it transports heavy loads swiftly and smoothly.\n\nAgainst GYIIYUO 2 Drawer File Cabinet 24''W, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: this mobile cart comes with a convenient handle push-bar, a ventilated basket, 3pcs shelving liners and 6 hooks.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "990lbs capacity & anti-rust : wdt this commercial grade rolling",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PC-BqyVyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMRF71PY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMRF71PY",
     "description": "Plastic Utility Carts with Wheels is a strong alternative worth comparing directly against the top pick. Thickened aluminum posts resist dents, scratches, and rust, no maintenance needed. 4 quiet tpr casters (2 lockable) roll smoothly over carpets/tiles without noise or marks.\n\nAgainst GYIIYUO 2 Drawer File Cabinet 24''W, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: includes 3 plastic shelves & 8 aluminum tubes.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Thickened polypropylene shelves with internal ribbed support",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412Uv9aLeFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XB5Z5QT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XB5Z5QT",
     "description": "ELAFROS 2-Tier Utility Rolling Cart is the priciest pick in this lineup. ：who doesn’t love products with long lifespans? Equipped with four swivel casters, two of which are lockable, this cart ensures effortless navigation even in confined spaces.\n\nCompared with GYIIYUO 2 Drawer File Cabinet 24''W, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: our service cart ergonomic push handle is molded into top shelf with a built-in storage compartment, which provides optimum hand placement and pushing height to improve control & worker safety.\n\nThis fits best if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Who doesn’t love products with long lifespans",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tGCkfZnkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLPS92YB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLPS92YB",
     "description": "Liboocare 3-Tier Rolling Utility Cart with 2 Locking Brakes is a strong alternative worth comparing directly against the top pick. Built with reinforced aluminum poles and durable polypropylene shelves, this rolling utility cart supports up to 520 lbs total. Equipped with 4 swivel casters featuring an anti-tangle design, this service cart moves smoothly around tight corners and narrow spaces while helping reduce hair and debris buildup around the wheels.\n\n5\" w x 37\" h, this 3 tier rolling cart gives you plenty of room for tools, food containers, cleaning supplies, office items, or daily essentials.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Built with reinforced aluminum poles and durable polypropylene",

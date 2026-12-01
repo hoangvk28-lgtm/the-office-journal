@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51HoFF68sLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8VZ1395?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8VZ1395",
     "description": "ANYLUV Blue Light Glasses Men is the strongest all-around choice here. 45% Blue light blocking rate: anyluv blue light glasses can block up to 45% of harmful blue light. The womens blue light glasses are made of aluminum-magnesium alloy for excellent durability and lightness.\n\nThe design of the blue light blocking glasses men is combined with ergonomics, a detail worth checking closely before choosing between this and miyya Blue Light Blocking Glasses for Women.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "45% Blue light blocking rate",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413zaOrFC-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9HRS5BT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9HRS5BT",
     "description": "Miyya Blue Light Blocking Glasses for Women is a strong alternative worth comparing directly against the top pick. Our fashion glasses boast uv400 protection, blocking harmful blue rays from computer screens. Our bluelight glasses womens are designed to reduce blurry vision or strain caused by prolonged screen time.\n\nAgainst ANYLUV Blue Light Glasses Men, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Stylish & fresh",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZlJSVX4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RGHSMGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RGHSMGF",
     "description": "ANYLUV Blue Light Blocking Glasses Men Computer Gaming Glasses Lightweight is a strong alternative worth comparing directly against the top pick. 45% - Anyluv blue light glasses protects your eyes by filtering out most of harmful high energy blue light rays while letting through the less harmful portion of the blue light spectrum. Low color distortion lens- unlike other bluelight glasses mens on the market with heavily tinted lens.\n\nSet next to ANYLUV Blue Light Glasses Men, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Overal blue block rate",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YnQeU3IES._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092QN1PTF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092QN1PTF",
     "description": "DTIUGUTAE Oversized Square Blue Light Blocking Glasses for Women Men is a strong alternative worth comparing directly against the top pick. Stylish oversized square frame creates a bold big frame look, designed to flatter most face shapes and pair easily with casual, work, or dressy outfits for women and men. Made with lightweight, flexible tr90 material, the oversized frame bends slightly with daily movement to help resist frame breakage, rubbing friction, and stiff-frame discomfort.\n\nANYLUV Blue Light Glasses Men is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Oversized square design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LExKLET8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9HSRZJ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9HSRZJ1",
     "description": "Livho High Tech Blue Light Blocking Gaming Glasses is a strong alternative worth comparing directly against the top pick. Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses, designed to reduce eye strain and protect against harmful uv rays. Enhance your visual clarity and reduce eye fatigue with these transparent blue-light glasses, featuring a chic women's eyewear frame for added style and functionality.\n\nANYLUV Blue Light Glasses Men is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kso+XUhsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWSDBG7R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWSDBG7R",
     "description": "MACJERO Oversized Square Blue Light Blocking Glasses for Women Men is a strong alternative worth comparing directly against the top pick. Made of durable & flexible tr90 frame, stylish oversized frame design, ideal for almost every kind of face, comfortable daily wear and popular among men and women. Unlike other glasses on the market with heavily tinted lenses.\n\nAgainst ANYLUV Blue Light Glasses Men, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Tr90 frame & oversized design",

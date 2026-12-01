@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41rF5t2hLUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQC2WSVJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQC2WSVJ",
     "description": "6-inch size, appropriate for buyers wanting reliable touch input alongside good color accuracy from the IPS panel.\n\n6 Inch 1080P FHD 90% Color Gamut for one main reason. Genuine IPS panel for good color accuracy and viewing angles. 6 Inch 1080P FHD 90% Color Gamut, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Touch responsiveness varies by review, check current feedback.",
     "specs": [
       "15.6-inch FHD IPS panel",
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41FDmZlP-FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4QHGL55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4QHGL55",
     "description": "A 90% color gamut rating gives real confidence for buyers wanting touchscreen functionality alongside more accurate color for creative work.\n\nOn the other side, Mid-range price higher than the most budget-focused touchscreen picks.",
     "specs": [
       "15.6-inch FHD panel",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/511Tc0CuCgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9SNYJDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9SNYJDN",
     "description": "8-inch touchscreen with a 100% SRGB rating, appropriate for buyers wanting a bigger touch canvas for drawing or presentation use.\n\n6 Inch 1080P FHD 90% Color Gamut. 8-inch touch canvas for drawing or presentations.\n\nOn the other side, VA panel viewing angles are typically narrower than IPS.",
     "specs": [
       "23.8-inch VA panel",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51jrQ-g06ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4DCTPDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4DCTPDL",
     "description": "A genuine 4K resolution touchscreen with a 125% SRGB rating, appropriate for buyers wanting the sharpest touch display in this guide for detailed creative work.\n\n8\" Portable Touchscreen Monitor 100% SRGB VA FHD 1080P. The real tradeoff against that pick: Verify your device can drive 4K resolution smoothly over USB-C.\n\nOn the other side, 4K panels draw more power than 1080P alternatives.",
     "specs": [
       "15.6-inch 4K panel",

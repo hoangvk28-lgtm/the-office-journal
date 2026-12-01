@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DgqiwzP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDP6YKSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDP6YKSS",
     "description": "FAOGO Car Vacuum Portable Cordless is the top pick in this comparison. 35,000Pa ultra-strong suction & brushless motor: clean effortlessly with 35,000pa powerful suction, removing dust, pet hair, crumbs, and debris from cars, homes, and tight spaces. This handheld car vacuum provides six functions in one compact device with 11 accessories.\n\nODISTAR Mini Desktop Vacuum Cleaner for Table Dust (White AA Battery) covers similar ground, though this cordless handheld vacuum is designed for hassle-free cleaning is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "35,000Pa ultra-strong suction & brushless motor: clean effortlessly with 35,000pa powerful suction",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ftQzG80qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q128V6W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q128V6W",
     "description": "ODISTAR Mini Desktop Vacuum Cleaner for Table Dust (White AA Battery) is a strong alternative worth comparing directly against the top pick. Switch to battery power with 2 aa batteries (not included), so you can use the mini vacuum anywhere! With 360o rotatable design, our vacuum cleaner is an ergonomic and useful solution for your cleaning needs.\n\nCapture nozzle picks up larger debris with ease unlike other manual vacuum cleaner, a detail worth checking closely before choosing between this and FAOGO Car Vacuum Portable Cordless.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Cordless convenience",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413qynouqQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGMX2MNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGMX2MNC",
     "description": "Car Vacuum Portable Cordless, 18000Pa 4in1 Portable Handheld Cleaner Vacuum is a strong alternative worth comparing directly against the top pick. Multifunctional 4-in-1 vacuum cleaner& air duster : our cordless vacuum cleaner comes with multiple accessories to meet all your different needs. Comes with a complete set of cleaning attachments (including brush heads, crevice tools, and extension tubes) to adapt to every cleaning scenario.\n\nAgainst FAOGO Car Vacuum Portable Cordless, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Multifunctional 4-in-1 vacuum cleaner& air duster",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ujJ8WB2hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVSFV8RF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVSFV8RF",
     "description": "Mini Cordless Handheld Vacuum for Car is a strong alternative worth comparing directly against the top pick. Clean up crumbs, dust, hair, and small debris from your desk, sofa, keyboard, drawers, car seats, cup holders, and other tight spaces. Compact, portable, and comfortable to hold, this small cordless vacuum is easy to pick up whenever a mess appears.\n\nThe gap between this and FAOGO Car Vacuum Portable Cordless isn't in the essentials, it shows up in the soft mint green color brings a clean, fresh look to modern homes, cars, and workspaces.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "M06 made for everyday small messes",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hwji9pb7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67",
     "description": "KMM Handheld Car Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. The electric vacuum cleaner features a built-in 4000mAh battery with a fast-charging port. With just one-click disassembly, you can easily empty the dust cup and clean the vacuum.\n\nFAOGO Car Vacuum Portable Cordless is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Rechargeable battery & fast charging",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JQndHjVWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0761JHZ27?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0761JHZ27",
     "description": "HONKYOB Mini Vacuum Cordless Vacuum Keyboard Cleaner Rechargeable, for Cleaning is a strong alternative worth comparing directly against the top pick. Mini desk vacuum built-in 2000mAh lithium battery, output power is 5w, it can work about 40 minutes continuous after full recharge, and the full recharge time is 1 hours. Mini desk vacuum built-in 2000mAh lithium battery, output power is 5w, it can work about 40 minutes continuous after full recharge, and the full recharge time is 1 hours.\n\nSet next to FAOGO Car Vacuum Portable Cordless, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Rechargeable mini vacuum",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uemu0aYVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRF6J8V8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRF6J8V8",
     "description": "Meudeen 14500 Pa Computer Vacuum Cleaner Mini & 110000RPM Compressed Air Duster is a strong alternative worth comparing directly against the top pick. It can be easily charged via a car charger, power bank, laptop, or wall outlet. The accessories of this PC cleaner have at least 6 combinations, which can be used as keyboard cleaner, car interior cleaner.\n\nAgainst FAOGO Car Vacuum Portable Cordless, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Is not only a mini computer vacuum cleaner",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Yt7rL5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQYTNNW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQYTNNW7",
     "description": "Fanttik Slim V8 APEX Cordless Car Vacuum & Air Duster is the premium option here, positioned above the rest on price. Fanttik v8 apex car vacuum cleaner cordless comes with multiple accessories to meet all your different needs. 10 Practical accessories: crevice nozzle and flexible hose can easily clean hard-to-reach corners, push-in brush for stubborn dust, multi-surface brush and pet brush suitable for picking up pet hair on fabric surfaces.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "4-In-1 multifunctional mini vacuum",

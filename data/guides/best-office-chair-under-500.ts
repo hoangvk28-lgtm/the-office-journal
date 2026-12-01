@@ -34,7 +34,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/81X9duDwN9L._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDVXF8PW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDVXF8PW",
     "description": "The ELABEST X100 is the most complete package for the money here: a suspended mesh back, dynamic lumbar support, 4D armrests, seat depth adjustment and a five-year warranty for about $350 at the time of writing.\n\nThat list matches or exceeds the adjustment on chairs costing $150 more, and the five-year warranty is longer than the SIHOO B300 Pro's three. The 17- to 21-inch seat range suits many people at a standard desk.\n\nELABEST is a less established brand than Steelcase, HON or Branch, so if long-term service and brand track record matter to you, the Steelcase Series 1 is the more conservative choice.",
     "specs": [
       "Seat height: 17–21\"",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/61dJiaUkEUL._AC_SL1254_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6LQ91V7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6LQ91V7",
     "description": "The SIHOO B300 Pro is the pick if lumbar that moves with you is the priority: SIHOO describes a full-motion dynamic lumbar system that adjusts contact across recline angles.\n\nIt also has seat depth adjustment and 4D armrests, and at about $330 at the time of writing it is the lowest-priced chair here. On paper it overlaps closely with the ELABEST X100.\n\nThe warranty is three years, shorter than the ELABEST's five, which is the main reason to spend $20 more on the ELABEST.",
     "specs": [
       "Seat height: 17.5–21.5\"",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71Ldl5FVFuL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078HFDMKD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078HFDMKD",
     "description": "The Steelcase Series 1 is the conservative choice here: an entry-level chair from an established commercial brand with a 12-year warranty, far longer than anything else under $500.\n\nSteelcase lists its LiveBack flexible back, BIFMA certification and a 15.5- to 20.5-inch seat range, which suits shorter users better than most chairs here. Arm options vary by configuration.\n\nIt costs about $500 at the time of writing, and it does not list the 4D arms or dynamic lumbar that the ELABEST and SIHOO offer for less. You are paying for the warranty and the brand.",
     "specs": [
       "Seat height: 15.5–20.5\"",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71xzimoBkjL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074SRKX9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074SRKX9H",
     "description": "The HON Sadie Big and Tall is the choice for larger users: HON lists a 350 lb capacity, an extra-wide seat and BIFMA certification.\n\nThe mesh back and 16.5- to 21-inch seat range cover the basics. The listing does not describe seat depth or 4D arm adjustment, so it offers less adjustment than the ELABEST or SIHOO.\n\nIf you do not need the extra capacity and width, the mesh chairs here give you more adjustment for less.",
     "specs": [
       "Weight capacity: 350 lb",
@@ -162,7 +162,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71sxDY0MXML._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMGZFVK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMGZFVK9",
     "description": "The Branch Pro is for buyers who want a chair that looks at home in a living space as well as a workspace, with full adjustment underneath.\n\nIt lists 4D armrests, adjustable lumbar, seat depth adjustment and a five-year warranty. The 16- to 20.5-inch seat range suits shorter to average-height users.\n\nAt about $500 at the time of writing it costs more than the ELABEST X100, which lists similar adjustment. You are paying mostly for the design.",
     "specs": [
       "Seat height: 16–20.5\"",
@@ -194,7 +194,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/710vHTC3o+L._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3QN6C1T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3QN6C1T",
     "description": "The Branch Classic keeps Branch's design at about $140 less than the Pro at the time of writing, with fewer adjustments.\n\nThe arms are 2D rather than 4D, and the listing mentions adjustable lumbar and tilt tension but not seat depth. It keeps the five-year warranty.\n\nAt this price it competes directly with the ELABEST X100, which lists more adjustment. Choose the Classic for its look and the Branch warranty.",
     "specs": [
       "Seat height: 16.5–21\"",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/81KYzn8UBXL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXQH5SP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXQH5SP3",
     "description": "The SUNNOW is the only chair here with a footrest, which makes it the pick for anyone who wants to lean back and put their feet up between tasks.\n\nIt reclines from 90 to 140 degrees, has an 18- to 22-inch seat range (the highest here) and a 300 lb rating. The upholstery is PU leather rather than genuine leather.\n\nIt is built around reclining rather than adjustment: the listing does not mention seat depth, adjustable lumbar or adjustable arms.",
     "specs": [
       "Seat height: 18–22\"",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "3.7 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71Ldl5FVFuL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00T07KHGQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00T07KHGQ",
     "description": "The Serta Jackson is the traditional executive option: a high-back bonded leather chair with Serta's SmartLayers foam, which Serta describes as borrowing from its mattress designs.\n\nIt lists padded arms, a tilt lock, a 300 lb rating and a 17.5- to 21.5-inch seat range. It suits buyers who want padding and a classic look more than adjustment.\n\nBonded leather tends to show surface wear sooner than genuine leather, and the chair lists no lumbar, arm or seat depth adjustment.",
     "specs": [
       "Seat height: 17.5–21.5\"",

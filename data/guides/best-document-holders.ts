@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VDdSaKXxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6X1WMB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6X1WMB",
     "description": "Paper Holder for Typing is our overall pick in this lineup. Place notes, forms, printouts, or patterns where they are easier to read beside your keyboard or workspace; this paper holder for typing creates a simple hands-free reference point. The weighted base, non-slip pads, and clip help the paper stand stay in place and keep loose sheets upright during typing, copying, studying, sewing, or office tasks.\n\nCamelmother Metal Book Holder Adjustable Book Stand for Reading is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Keep pages upright while you work",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JwYvlwCJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XMDL3Z9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XMDL3Z9",
     "description": "Camelmother Metal Book Holder Adjustable Book Stand for Reading is a low-cost pick that doesn't skip the essentials. Book holder to reduce head and neck strain children can effectively correct bad reading posture. Adjust the height between the eyes and reading books or documents well.\n\nHeld up against Paper Holder for Typing, both cover the basics equally well, what actually separates them is thank you for your trust in camelmother book holder.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Book holder",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JHDGYX1cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HFGC218?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HFGC218",
     "description": "Monitor Document Holder Clip is a strong alternative worth comparing directly against the top pick. Clip documents beside your monitor so text stays in your line of sight, ideal for data entry, transcription, and proofreading without neck strain. 5\" arm swivels a full 360 degrees, letting you pull documents closer or push them back for the ideal reading distance on any desk.\n\nSet next to Paper Holder for Typing, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Read at eye level, not desk level",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qVZQ4X0YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YNN93X7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YNN93X7",
     "description": "5x11 Acrylic Sign Holder 3 Pack Vertical Double-Sided Display is a strong alternative worth comparing directly against the top pick. The stand stands vertically, and the content can be displayed on both sides. Each double-sided sign stand has a 9mm thick base, which provides excellent support, so your stand can stand firmly on any flat surface.\n\nWeighing this against Paper Holder for Typing, the panel triangular structure fits perfectly with the base triangular groove and stands stably ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Stand stands vertically",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zTaS5XU2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X4V1SVN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X4V1SVN",
     "description": "MaxGear Desktop Document Holder is a strong alternative worth comparing directly against the top pick. Keeps documents upright and at eye level, making it easier to read, type, or copy text. Built with non-slip pads at the base to keep the document holder stable on your desk.\n\nPaper Holder for Typing is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Hands-free reading and typing",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eCiUJ5oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV",
     "description": "TONOS Paper Stand Document Holder is a strong alternative worth comparing directly against the top pick. This tonos document holder for desk offers 7 adjustable viewing positions for typing, reading, studying, proofreading, and transcription. Use this versatile desktop stand as a book holder, book page holder, sheet holder, clipboard stand, recipe holder, or recipe book stand.\n\nAgainst Paper Holder for Typing, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Ergonomic 7-position viewing",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515PaQrWOhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNKHZG41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNKHZG41",
     "description": "ENGPOW Accordion File Organizer is a strong alternative worth comparing directly against the top pick. A safe enough folder to keep your files. Design with a strong grab handle for carrying everything you needed easily.\n\nSet next to Paper Holder for Typing, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "High-quality materials",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PFOVzYu8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006B8N2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006B8N2",
     "description": "Kensington Document Holder for Typing for Laptops and Monitors is a strong alternative worth comparing directly against the top pick. Easy to carry and use at your desk or on the go. Copyholder clip attaches to laptop, crt or flat panel monitor.\n\nSmall, compact design is constructed of high-impact molded plastic, which is the main thing that distinguishes this pick from Paper Holder for Typing.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Easy to carry and use at your desk or on the go",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FKpIkddIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY6XTZPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY6XTZPG",
     "description": "Fifteen simultaneous devices connect across 6 AC outlets, dual USB-C, four USB-A, dual DC5521, a car port, and a solar input, comprehensive for this capacity class. Premium LiFePO4 cells deliver over 4000 rated charge cycles and up to 15 years of use with stable, safe long-term performance.\n\n01 seconds during outages, keeping sensitive electronics running without interruption. 3 hours with 1600W AC input, with up to 440W solar support.",
     "specs": [
       "2083Wh, 2400W (3000W surge), 41 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LNHxeLaRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDFRMRSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDFRMRSG",
     "description": "5 inches) with the 1190Wh, 1800W pure sine wave station, though the listing notes both ship separately. A 90-degree adjustable stand captures a documented 23% more sunlight than a flat panel, backed by a high conversion rate suited to camping, RV, and off-grid use.\n\n01-second UPS switching safeguards CPAP machines, routers, and medical devices from data loss during outages. Fourteen ports handle 10+ devices simultaneously, and EMS tech retains 90% charge after a full year of storage thanks to smart energy management with auto-sleep mode extending battery lifespan by a documented 30%.",
     "specs": [
       "1190Wh, 1200W (1800W surge), includes 120W panel",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UO-rypUVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY6H1YC3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY6H1YC3",
     "description": "01-second UPS switching protecting devices from sudden power loss. The documented 4000+ cycle LiFePO4 battery outlasts typical lithium-ion cells (rated around 500 cycles) by roughly 3x, working across an extreme -4°F to 140°F range.\n\nFourteen ports lead the class with 5 AC outlets, more than the 2-3 typical of competitors, plus dual 100W USB-C PD. UL/FCC certification with triple protection (overload, short-circuit, overheating) backs a documented zero fire risk versus lithium-ion designs. 5 hours, and under-25dB silent cooling suits bedroom CPAP use directly.",
     "specs": [
       "1200W (1800W surge), UL2743 certified",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YzN+mgoqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY6KJ5VX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY6KJ5VX",
     "description": "UDTURBO tech delivers a genuine 2200W continuous output with 3000W peak surge, powering 99% of home and outdoor appliances including refrigerators, microwaves, and power tools without overload risk. Premium A-grade LFP cells document 3000+ charge cycles while maintaining 80%+ capacity, 3-5x longer than standard batteries.\n\nUPSPRIME professional-grade UPS protects critical devices with under-10ms switchover, seamlessly transitioning to battery power during blackouts for computers, servers, and medical devices. Whisper-quiet operation, documented quieter than household appliances, suits home, RV, and campsite use alike, with intelligent BMS covering zero-power-loss standby and full temperature management.",
     "specs": [
       "2200W continuous (3000W surge)",

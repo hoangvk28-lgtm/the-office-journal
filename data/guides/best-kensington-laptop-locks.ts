@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1447",
     "imageUrl": "https://m.media-amazon.com/images/I/41uKp7JP60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W",
     "description": "This is a Standard T-Bar lock, built for HP, Lenovo, Acer, and Asus laptops with a Kensington-size security slot, and the listing is explicit that it is not compatible with Dell or Alienware, which switched to a Wedge slot on most models from 2016 onward. The resettable 4-wheel dial gives 10,000 possible code combinations with a push-button one-handed attach, and the 6-foot carbon steel cable is rated cut-resistant for anchoring to a desk or fixed structure.\n\nIndependently tested for torque, pull, and pick resistance, not just a manufacturer claim. On price, it comes in below Kensington T-Bar Standard Keyed Lock for Laptops, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Standard slot only, doesn't cover Nano-slot HP or Lenovo models.",
     "specs": [
       "Standard T-Bar slot only, not Dell/Alienware Wedge",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "338",
     "imageUrl": "https://m.media-amazon.com/images/I/31s5DAKG6ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14",
     "description": "Instead of a dial, this uses a 10mm pivoting lock head with patented hidden-pin technology to resist tubular-lock picking, a meaningfully smaller and stronger head than older Kensington keyed locks so it still seats properly on thin ultrabooks. A hinge at the cable-to-head connection eliminates the awkward locking angle that plagues rigid-head cable locks on a crowded desk.\n\nOn the other side, Same Standard-only slot restriction as the rest of the Kensington T-Bar family.",
     "specs": [
       "10mm pivoting anti-pick tubular lock head",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "777",
     "imageUrl": "https://m.media-amazon.com/images/I/318e9NPLaXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8",
     "description": "This is the Wedge-slot counterpart to the Standard T-Bar locks above, built specifically for the lock slot Dell and Alienware switched to on Inspiron, Latitude, Venue, and XPS models from 2016 onward. Kensington describes the wedge engagement as creating the strongest connection between lock head and slot in its current lineup, since the tapered head seats and locks under tension rather than just dropping into a straight-walled slot.\n\nOn the other side, No keyed version listed in this comparison for buyers who prefer a physical key on Wedge devices.",
     "specs": [
       "Dell/Alienware Wedge slot only",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "273",
     "imageUrl": "https://m.media-amazon.com/images/I/31aTmwV+A2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK",
     "description": "Built for the third Kensington slot standard, Nano, which shows up on select ultra-thin HP, Lenovo, and Asus models plus some Kensington docking stations rather than the more common Standard T-Bar slot. The slim lock head is sized specifically so the laptop can lie flat and stable once locked, and won't block adjacent ports the way a bulkier Standard-slot head sometimes does on a thin chassis.\n\nThe real tradeoff against that pick: Fits only a subset of HP, Lenovo, and Asus models, not their full lineup.\n\nOn the other side, Nano and Standard slots are easy to visually confuse, verify before ordering.",
     "specs": [
       "Nano slot only, select HP/Lenovo/Asus models + some docking stations",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "350",
     "imageUrl": "https://m.media-amazon.com/images/I/31PZYIgSKKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N2AMAVA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N2AMAVA",
     "description": "The keyed version of the Dell/Alienware Wedge-slot lock above, using a 5mm keying system with the same hidden-pin anti-pick technology found on Kensington's Standard-slot keyed model. The pivot-and-rotate head-and-cable system is built to maintain that stronger wedge-style engagement even as the cable moves around on a desk, rather than loosening the connection every time you shift position.\n\nOn the other side, Keyed only, no combination fallback if you lose the key.",
     "specs": [
       "Dell/Alienware Wedge slot, keyed with 5mm anti-pick pin system",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "164",
     "imageUrl": "https://m.media-amazon.com/images/I/31gawjeeBDS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW",
     "description": "This is the answer for buyers who don't want to identify a slot type at all: one lock body ships with interchangeable tips covering Standard, Nano, and Wedge-shaped slots, with a tether that keeps unused tips attached so they don't get lost in a bag. Kensington markets this specifically as a future-proofing purchase, useful if your household or office mixes Dell, HP, and Lenovo laptops or if you expect to upgrade devices before the lock wears out.\n\nOn the other side, Still doesn't cover slotless laptops like most MacBook Air models.",
     "specs": [
       "Interchangeable tips: Standard, Nano, and Wedge slots in one lock",
@@ -362,7 +362,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "179",
     "imageUrl": "https://m.media-amazon.com/images/I/41UwYgqbkOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XG2B9SB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XG2B9SB",
     "description": "The keyed counterpart to the NanoSaver combination lock above, built for the same subset of thin HP and Lenovo laptops using a Nano-size slot rather than the far more common Standard slot, which the listing explicitly flags most laptops still use. The pivot-and-rotate cable head gives one-handed attach and detach even with the smaller Nano head geometry.\n\nThe real tradeoff against that pick: Narrowest device compatibility in this entire comparison.\n\nOn the other side, No online recovery path if a key is lost, unlike the combination Nano lock.",
     "specs": [
       "Nano slot only, select HP/Lenovo models",
@@ -388,7 +388,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/41gr1hkG9IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRTMT316?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRTMT316",
     "description": "An updated version of the 3-in-1 universal concept, with one lock tip now covering Standard, Nano, and N17 Wedge slots and a 360-degree rotatable head that Kensington positions as an improvement over the original 3-in-1's more limited rotation, letting you lock from any angle without the cable blocking nearby ports. The listing specifically calls out Dell, HP, and Lenovo compatibility together, targeting exactly the mixed-brand office scenario this style of lock exists for.\n\nOn the other side, Minimal review history to confirm real-world reliability at time of research.",
     "specs": [
       "One tip fits Standard, Nano, and N17 Wedge slots",

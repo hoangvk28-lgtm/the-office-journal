@@ -207,7 +207,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "The Ergo K860 is the only pick in this list with a separated key layout, split into two angled halves rather than a single curved wave surface. That distinction matters because a wave keyboard still forces both hands to sit shoulder-width apart from each other on one continuous frame, while this one lets each half be positioned independently.\n\nOnly split (not just curved) layout in this list. On price, it's actually priced above Logitech Wave Keys Wireless Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No dedicated numpad.",
     "specs": [
       "True split key layout, not a wave curve",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "Wave Keys uses a curved, wave-shaped key deck rather than a true split, which is worth being clear about since wave keyboards are often loosely marketed as split even though both hands stay on one continuous frame that can't be pulled shoulder-width apart. The curve still reduces wrist bend compared to a flat board, just not to the same degree as a real split layout.\n\nOn the other side, Smaller key spacing than a full split board.",
     "specs": [
       "Wave-curved key deck, single-piece frame",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "The Perixx PERIBOARD-512B pairs a split key section with a wired USB connection, the cheapest way in this list to get a real split layout instead of a single-piece wave curve. Its firmer wrist rest is molded plastic rather than memory foam, which trades softness for a surface that won't compress or flatten over years of use.\n\nOn the other side, Shortcut row is Windows-specific.",
     "specs": [
       "Genuine split key layout",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "Arteck's split board pairs a genuine two-section key layout with a cushioned wrist and palm rest that runs noticeably deeper than the molded plastic rest on the Perixx pick. That extra depth adds real desk footprint, worth checking against your desk depth before buying if your setup is under about 24 inches deep.\n\nThe real tradeoff against that pick: Deeper wrist rest adds desk footprint.\n\nOn the other side, Windows-focused shortcut layout.",
     "specs": [
       "Genuine split key layout",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41t-gi6gelL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVQ99JB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVQ99JB5",
     "description": "This is the same Wave Keys wave-shaped design as the Graphite pick above, in a lighter Sand colorway for desk setups that lean neutral or warm-toned rather than dark. As with the Graphite version, this is a curved single-piece frame, not a true split, worth keeping in mind if you saw it marketed as split elsewhere.\n\nOn the other side, Identical feature set to the Graphite colorway, so the choice is purely visual.",
     "specs": [
       "Wave-curved key deck, single-piece frame",

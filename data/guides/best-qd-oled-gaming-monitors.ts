@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gTg0NhOcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTS1RQ6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTS1RQ6Y",
     "description": "Msi MPG 271QRX QD-OLED is the strongest all-around choice here. With stunning image quality and fast response time. 03ms gtg response time and 360hz refresh rate.\n\n5in QHD 2560x1440 QD-OLED 240Hz Gaming Monitor X27U W1, the real difference worth noting is vesa displayhdr true black 400.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning image quality and fast response time",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G1OpmOgML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5Z5N274?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5Z5N274",
     "description": "5in QHD 2560x1440 QD-OLED 240Hz Gaming Monitor X27U W1 is a strong alternative worth comparing directly against the top pick. With a display of these mammoth-like proportions, everything must look good. Say “goodbye” to stuttering and tearing.\n\nHeld up against msi MPG 271QRX QD-OLED, both cover the basics equally well, what actually separates them is if you want seamless gameplay at ridiculous levels of speed, you’ve come to the right place.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Oled makes all the difference",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BinDzzsBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7NSZRJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7NSZRJW",
     "description": "5” 1440P QD-OLED Gaming Monitor (XG27ACDNG) -QHD (2560x1440) is a strong alternative worth comparing directly against the top pick. 03 ms response time for immersive gaming. Highly efficient custom heatsink, advanced airflow design, and asus oled care+ functions to reduce the risk of burn-in.\n\nSet next to msi MPG 271QRX QD-OLED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive qhd qd-oled display",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d5LMiIXNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV155YQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV155YQM",
     "description": "GIGABYTE GO27Q24G 27\" W-OLED 240Hz QHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. The go27q24g features a 27-inch woled panel with mla+ technology, delivering 275 nits of typical brightness and up to 1300 nits peak brightness for brighter, more vivid visuals. Zero-bezel design on all four edges maximizes screen real estate, creating a seamless, distraction-free viewing experience that's well suited to multi-monitor setups.\n\nAgainst msi MPG 271QRX QD-OLED, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Go27q24g features a 27-inch woled panel with mla+ technology, delivering 275 nits",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PyW4ato0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT2JP76J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT2JP76J",
     "description": "AOC 27\" Gaming Monitor QHD 240Hz QD OLED NVIDIA G-SYNC Compatible Q27GAZDV is the most affordable pick here that still clears the capability floor for this category. Experience true blacks and infinite contrast with advanced qd-oled panel, delivering ultra-vivid colors (147% srgb / 110% dci-p3) for immersive gaming and content. 03ms response time, reducing motion blur and ghosting for competitive gaming.\n\nSet next to msi MPG 271QRX QD-OLED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience true blacks and infinite contrast with advanced qd-oled panel",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G9hXTsBgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4P697M8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4P697M8",
     "description": "Msi MAG 274QP QD-OLED X24 27-Inch WQHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. 07 billion colors (10-bit, 99% dci-p3) with extreme delta e 2 color accuracy; (1500000:1 native contrast ratio) & up to 400 nits peak brightness. 03ms (gtg) response time for a vesa clearmr 13000 rating; an elite graphene heatsink (fanless) enhances panel durability.\n\nSet next to msi MPG 271QRX QD-OLED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Msi mag 274qp qd-oled x24 gaming monitor combines 10-bit",

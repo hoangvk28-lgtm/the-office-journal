@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NsrwUXopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW5MH4PK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW5MH4PK",
     "description": "Laura Ashley Heirloom Cottage Mini Stapler, Stylish Gold & Acrylic Desk is the top pick in this comparison. Elegant floral stapler; features a gold-tone metal frame encased in a clear acrylic shell with delicate floral accents for a chic and sophisticated look. Compact & functional; measuring 5 inches, this stapler is the well suited size for office desks, home workspaces, and school stationery sets.\n\nSet next to Business Source Vertical Desktop Stapler, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Elegant floral stapler; features a gold-tone metal frame encased",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417wZ1quG7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003VNH8OO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003VNH8OO",
     "description": "Business Source Vertical Desktop Stapler is a strong alternative worth comparing directly against the top pick. Ergonomic stand-up design uses less desk space than conventional desktop staplers. Rotating anvil allows stapling and pinning.\n\nLoads a full strip of standard staples, a detail worth checking closely before choosing between this and Laura Ashley Heirloom Cottage Mini Stapler, Stylish Gold & Acrylic Desk.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Ergonomic stand-up design uses less desk space than conventional desktop staplers",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zFTU9QpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1",
     "description": "Bostitch Office Stapler is the best-value option in this roundup, priced lowest without a real capability gap. Staple together papers with the bostitch office no-jam premium desktop stapler. No-jam technology for smooth stapling.\n\nHeld up against Laura Ashley Heirloom Cottage Mini Stapler, Stylish Gold & Acrylic Desk, both cover the basics equally well, what actually separates them is opens for bulletin board tacking.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Staple together papers with the bostitch office no-jam premium desktop stapler",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414pREt40NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B",
     "description": ", Easy one finger stapling with lever action, free of effort.\n\nLaura Ashley Heirloom Cottage Mini Stapler, Stylish Gold & Acrylic Desk covers similar ground, though, 2X more than standard staplers, well suited to desktop use at work office, home, or in the classroom is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Jam resistant",

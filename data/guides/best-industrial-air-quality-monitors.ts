@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mHc1w17xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0928Z1FBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0928Z1FBG",
     "description": "Temtop Advanced Air Quality Monitor for CO2 is the strongest all-around choice here. 5, and pm10 level monitoring, essential for educational settings, homes, and businesses seeking to ensure a healthy indoor environment. Monitors crucial indicators like co2, particulate matter, and climate variables.\n\nSet next to Kidde Carbon Monoxide + Explosive Gas, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Versatile air quality monitor",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31inVdY76AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT1MS1D1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT1MS1D1",
     "description": "Kidde Carbon Monoxide + Explosive Gas is the best-value option in this roundup, priced lowest without a real capability gap. Easy installation - simply plug-in to a standard, 120v outlet in your home. 9-Volt battery backup provides protection during a power outage.\n\n85-Decibel alarm announces when carbon monoxide or explosive gas is detected, a detail worth checking closely before choosing between this and Temtop Advanced Air Quality Monitor for CO2.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Easy installation - simply plug-in to a standard",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xFHYFhxLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HCGXTZ6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HCGXTZ6J",
     "description": "16-in-1 Indoor Air Quality Monitor is a strong alternative worth comparing directly against the top pick. 5, pm10, co2, tvoc, hcho, temperature and humidity, covering 7 core ambient indicators. One button controls power on/off and °c/°f unit switching; double tap to turn off the built-in audio prompt.\n\nAgainst Temtop Advanced Air Quality Monitor for CO2, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "16-In-1 comprehensive air quality tracking",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zr1sVFVZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079B9RSF4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079B9RSF4",
     "description": "MSA 10178557 ALTAIR 4XR Multigas Detector is the priciest pick in this lineup. Equipped to measure lower explosive limit (lel), oxygen (o2), hydrogen sulfide (h2s) and carbon monoxide (co), designed for virtually no cross-channel interference. Records 500+ alarm events and 50+ hours of data (including bump and calibration records), rechargeable li-polymer battery with 24-hour run-time.\n\nAgainst Temtop Advanced Air Quality Monitor for CO2, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Multigas detection",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HbZ5Q6QZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCDCWKJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCDCWKJV",
     "description": "16 in 1 Air Quality Monitor Indoor 7\" High-Precision Real-Time CO2 Monitor is a strong alternative worth comparing directly against the top pick. Enjoy a 7-inch LED display for sharp, clear air quality readings. 001 units) by directly sampling the air.\n\nSwitch time format: click the “time button” to toggle between 12/24-hour format, a detail worth checking closely before choosing between this and Temtop Advanced Air Quality Monitor for CO2.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "16-In-1 air quality monitor indoor",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xJuTnYgmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GNQGL4NY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GNQGL4NY",
     "description": "4 Gas Monitor, Mini & Small, USA NIST Calibration, O2 is a strong alternative worth comparing directly against the top pick. High-quality nano sensors are included in this 4-gas meter to detect oxygen (o2), carbon monoxide (co), hydrogen sulfide (h2s), and combustibles (lel). Using ultra advanced nano-sensors for high fidelity and resolution.\n\nWeighing this against Temtop Advanced Air Quality Monitor for CO2, adjustable audio, visual, and vibration alarms when preset levels are reached ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "High-quality nano sensors are included in this 4-gas meter to detect oxygen (o2)",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+HA49QSFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZGHR3KF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZGHR3KF",
     "description": "16 in 1 Air Quality Monitor Indoor 12Hrs Battery 7\" Wildfire CO2 Monitor is a strong alternative worth comparing directly against the top pick. Switch between °f and °c units effortlessly by double-pressing the “power button”. Simply double-press the ‘power button’ to switch the °f/°c unit.\n\nThe gap between this and Temtop Advanced Air Quality Monitor for CO2 isn't in the essentials, it shows up in 1 Air quality monitor, 1 charging adapter, 1 USB-C cable, and 1 user manual.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "12-Hour extended battery life",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TMKJu7eKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D72WZYSX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D72WZYSX",
     "description": "Gas Detector with Pump is a strong alternative worth comparing directly against the top pick. The 4 gas monitor multi gas detector measures gases such as carbon monoxide (co), oxygen (o2), hydrogen sulfide (h2s) and combustibles (ex). Manual is easy to read and understand, the large screen that displays gas concentrations.\n\nAgainst Temtop Advanced Air Quality Monitor for CO2, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Gas detector with pump",

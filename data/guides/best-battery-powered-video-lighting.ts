@@ -173,7 +173,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 6,170 Amazon ratings",
     "reviews": "6,170 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41DFP3dJ-xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9QT91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9QT91",
     "description": "An explicit 2200mAh battery capacity, useful for objectively comparing runtime against other battery-powered lights rather than relying on a vague 'hours of use' claim alone. \\n\\nHighest rating of any pick in this guide, real evidence this holds up in practice, though expect shorter real-world runtime at full brightness than a headline figure might suggest.\n\nIt leads this comparison mainly on review volume and clip-fit reliability across different monitor types, worth weighing directly against the Cyezcor Video Conference Lighting Kit.\n\nHighest rating in this guide.",
     "specs": [
       "2200mAh rechargeable battery, explicit capacity",
@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 13,957 Amazon ratings",
     "reviews": "13,957 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41bsrlr6hiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LZKSMRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LZKSMRH",
     "description": "\\n\\nAs with every battery-powered pick, expect shorter real runtime at full brightness than any headline runtime claim suggests.\n\nSet against the ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip & Camera Tripod Adapter Rechargeable 2200mAh CRI 97+, the tradeoff here comes down to CRI rating and adjustability versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Ring light, clip-on monitor mount",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 6,958 Amazon ratings",
     "reviews": "6,958 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41A4zdsn9bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV",
     "description": "Relative to the Cyezcor Video Conference Lighting Kit, this pick leans toward a different priority, whether that's a lower price, a wider color temperature range, or a different power source.",
     "specs": [
       "Ring light, clip-on",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 152 Amazon ratings",
     "reviews": "152 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41P6ZIeAUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLPR9ZBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLPR9ZBK",
     "description": "The most affordable pick in this guide, portable design suited to cord-free use across monitor, laptop, and desktop setups.\n\nCompared with the Video Conference Lighting Kit above, this pick trades some of that pick's proven track record for a different balance of price and features, worth weighing against your own video call setup.",
     "specs": [
       "Ring light, 360° adjustable",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,469 Amazon ratings",
     "reviews": "1,469 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51taeRRFx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648",
     "description": "Set against the Anautin Ring Light for Video Conference Lighting, the tradeoff here comes down to CRI rating and adjustability versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "5-inch ring light, portable",

@@ -115,7 +115,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411fuyCdRqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3FM7Z4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3FM7Z4L",
     "description": "2 Gen 2 (10Gbps) port or higher to achieve the full 5Gbps.\n\nSupports USB-C, USB4, Thunderbolt 5, Thunderbolt 4, and Thunderbolt 3 devices, though explicitly does not support Android. Recommends the Realtek RTL8157 driver on older Windows or certain Linux kernels.",
     "specs": [
       "5000Mbps Ethernet, requires USB 3.2 Gen 2+",
@@ -143,7 +143,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316U1wLOFzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNSTHRGQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNSTHRGQ",
     "description": "2 Gen2 port rather than through a hub.",
     "specs": [
       "5Gb via RTL8157 chip",
@@ -171,7 +171,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nkytx4vVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ9QGQYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ9QGQYR",
     "description": "5GbE, 1GbE, and 100Mbps, built around the Realtek RTL8157CG controller in a rugged aluminum housing that doubles as a heatsink.\n\n5Gbps instead, still a real jump over standard Gigabit, and gives clear driver troubleshooting steps if the link doesn't appear.",
     "specs": [
       "5GbE via RTL8157CG, 802.3bz compliant",
@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tU52drFJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVDG68JX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVDG68JX",
     "description": "Combines 5Gbps Ethernet with a substantial 140W USB-C Power Delivery passthrough, ideal for desk setups and travel where you want both fast wired networking and high-wattage charging from one port.\n\n2 Gen 2 (10Gbps)+ for full speed and 5GbE network equipment. MacOS is driver-free; Windows or certain Linux kernels may need the RTL8157 driver.",
     "specs": [
       "5Gbps Ethernet + 140W PD",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ow329LAnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJ7J8DR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJ7J8DR",
     "description": "Built specifically for USB4 and Thunderbolt 3/4/5, using the AQC113-B1 chipset from Marvell (AQtion) for consistent throughput and low latency under heavy workloads, with macOS including native drivers.\n\n0, or with mobile phones or tablets. Windows and Linux require manual driver installation with instructions included.",
     "specs": [
       "10Gbps via AQC113-B1 (Marvell AQtion) chip",

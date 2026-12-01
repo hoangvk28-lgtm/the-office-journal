@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5142EkEPJjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087YRL86Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087YRL86Q",
     "description": "Lasko Portable Indoor Ceramic Space Heater is our overall pick in this lineup. High (1500w) for quick, powerful warmth, low (900w) for steady heating, or use the fan only option for year-round comfort. Adjustable thermostat lets you set and maintain the well suited heat level for your space, making it ideal as a portable space heater for small rooms or offices.\n\nCompact size fits perfectly on a tabletop or the floor for versatile placement, a detail worth checking closely before choosing between this and Lasko Electric Ceramic Space Heater for Bathroom.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Custom comfort",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519TY+OyRkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01NAQO4F1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01NAQO4F1",
     "description": "Lasko Electric Ceramic Space Heater for Bathroom is a low-cost pick that doesn't skip the essentials. Comes with an integrated alci safety plug (a device that shuts off power to the unit in a fraction of a second in the event of a short). Powered by an energy efficient 1500-watt ceramic heating element with 2 heat settings, this little heater puts out a lot of heat.\n\nAgainst Lasko Portable Indoor Ceramic Space Heater, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Approved for bathroom use",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31evKMJyKDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000TKHLA8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000TKHLA8",
     "description": "Lasko Oscillating Ceramic Tower Space Heater for Home with Overheat Protection is a strong alternative worth comparing directly against the top pick. This Lasko space heater uses a patented comfort system to project 1500 watts of fast, even heat throughout your space. Thermostat & 2 heat settings: choose from 2 quiet settings or let the thermostat maintain your desired temperature.\n\nLasko Portable Indoor Ceramic Space Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Whole-room heating",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CqeXQvLOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0045LTBJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0045LTBJG",
     "description": "Lasko Oscillating Digital Ceramic Tower Space Heater is the top-tier pick in this comparison. Experience comforting warmth with 1500 watts of power and an elongated ceramic heating element that delivers penetrating air velocity to circulate heat evenly throughout the room. Choose from 2 quiet heat settings, high and low, or select auto mode for thermostat-controlled heating that maintains your desired temperature.\n\nLasko Portable Indoor Ceramic Space Heater lands in a similar spot overall, but the deciding factor between the two is stay cozy on the couch or in bed with the multi-function remote that controls all major functions.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Experience comforting warmth with 1500 watts of power",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ciVZJFLxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000TTV2QS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000TTV2QS",
     "description": "Lasko Oscillating Digital Ceramic Tower Heater for Home is a strong alternative worth comparing directly against the top pick. 2 Quiet settings: this electric space heater features 2 quiet heat settings (high heat and low heat), plus an adjustable thermostat that will maintain the temperature in the room. Use the multi-function remote control to turn the heater on/off, set the timer, turn the oscillation on/off or adjust the thermostat.\n\nLasko Portable Indoor Ceramic Space Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "2 Quiet settings",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Nfq3SBCUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C62J73FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C62J73FW",
     "description": "Lasko Ellipse Ceramic Tower Heater for Home with Tipover Switch is a strong alternative worth comparing directly against the top pick. 120° Heat distribution: the ellipse 18\" space heater is ideal for medium sized to large rooms, it features a wider grill and widespread oscillation, allowing for 120° degree heat distribution throughout your room. Use 50% less energy: save energy with the auto eco mode.\n\nSet next to Lasko Portable Indoor Ceramic Space Heater, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Brilliantly designed",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G21hCXnhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C62HBY57?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C62HBY57",
     "description": "Lasko Ellipse Ceramic Tabletop Heater with Remote is a strong alternative worth comparing directly against the top pick. 120° Heat distribution: the ellipse 12\" space heater is ideal for medium sized rooms, it features a wider grill and widespread oscillation, allowing for 120° degree heat distribution throughout your room. Use 50% less energy: save energy with the auto eco mode; the auto eco mode automatically adjusts the heater’s output to keep a comfortable temperature while conserving energy.\n\nLasko Portable Indoor Ceramic Space Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Brilliantly designed",

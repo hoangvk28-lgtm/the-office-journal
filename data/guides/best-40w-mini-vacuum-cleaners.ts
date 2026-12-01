@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+tB-b0n-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2CFJNK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2CFJNK",
     "description": "Mecanto Car Vacuum Handheld Vacuum Cleaner is the top pick in this comparison. Mini vacuum cleaner equipped with HEPA filter, 4 suction nozzles, 2 nozzles. The vacuum cleaner is good at removing solid debris from exposed surfaces such as countertops, shelves, tiles and hardwood floors.\n\nHeld up against V06 Cordless Handheld Vacuum, both cover the basics equally well, what actually separates them is ergonomic handle, lightweight build, comfortable weight distribution, and portability.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Versatile functionality & multi-surface use",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BOIrrYkaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DKPT7G4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DKPT7G4",
     "description": "V06 Cordless Handheld Vacuum is a strong alternative worth comparing directly against the top pick. Auloea designed this cordless mini vacuum cleaner to be portable and lightweight, can be used in home and car;. Mini size and cordless; size fit in carry bag; available anytime for anywhere.\n\nThe gap between this and Mecanto Car Vacuum Handheld Vacuum Cleaner isn't in the essentials, it shows up in can reach hard-to-reach corners where larger vacuums are difficult to operate.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Small and portable",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ujJ8WB2hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVSFV8RF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVSFV8RF",
     "description": "Mini Cordless Handheld Vacuum for Car is a strong alternative worth comparing directly against the top pick. Clean up crumbs, dust, hair, and small debris from your desk, sofa, keyboard, drawers, car seats, cup holders, and other tight spaces. Compact, portable, and comfortable to hold, this small cordless vacuum is easy to pick up whenever a mess appears.\n\nThe soft mint green color brings a clean, fresh look to modern homes, cars, and workspaces, which is the main thing that distinguishes this pick from Mecanto Car Vacuum Handheld Vacuum Cleaner.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "M06 made for everyday small messes",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418mGM-01+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBWGFWPZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBWGFWPZ",
     "description": "Sycoodeal Car Vacuum Cleaner, Mini Vacuum Portable Cordless, 25000PA Powerful is a strong alternative worth comparing directly against the top pick. The mini vacuum cleaner is equipped with four functions: suction, blowing, inflation and vacuuming. With cordless and foldable designs, this car vacuum comes with an elegant case, allowing you to neatly store all the accessories in one place.\n\nAgainst Mecanto Car Vacuum Handheld Vacuum Cleaner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Strong suction power",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZGrL52HVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F32DWK2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F32DWK2T",
     "description": "Mini Handheld Vacuum for Home& Car is a strong alternative worth comparing directly against the top pick. Designed to fit seamlessly into your lifestyle, this cordless mini vacuum is lightweight and stylish, well suited to home, car, office, or anywhere you need a quick clean-up. Mini size, cord-free design, and purse-friendly.\n\nWeighing this against Mecanto Car Vacuum Handheld Vacuum Cleaner, cleans those hard-to-reach corners with ease ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Chic, compact & portable",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Yt7rL5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQYTNNW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQYTNNW7",
     "description": "Fanttik Slim V8 APEX Cordless Car Vacuum & Air Duster is the top-tier pick in this comparison. Fanttik v8 apex car vacuum cleaner cordless comes with multiple accessories to meet all your different needs. 10 Practical accessories: crevice nozzle and flexible hose can easily clean hard-to-reach corners, push-in brush for stubborn dust, multi-surface brush and pet brush suitable for picking up pet hair on fabric surfaces.\n\n5 hours ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "4-In-1 multifunctional mini vacuum",

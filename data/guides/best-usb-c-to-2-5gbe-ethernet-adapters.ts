@@ -119,7 +119,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OJU+YcmIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1FDKT1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1FDKT1",
     "description": "UGREEN's aluminum housing includes indicator lights for transmission status. A genuine step-up pick for buyers who want to future-proof beyond Gigabit without jumping straight to 5G or 10G pricing.",
     "specs": [
       "2.5Gb via RTL8156BG chip",
@@ -147,7 +147,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fMpfhy9PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2H9HVH3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2H9HVH3",
     "description": "5Gbps data transfer while consuming less power and generating less heat, positioned by uni as ideal for NAS transfers and personal cloud setups.\n\nThe longer braided nylon cable is specifically designed to reduce Bluetooth peripheral signal interference, a detail not mentioned by most competitors, backed by an 18-month warranty.",
     "specs": [
       "2.5Gbps via RTL8156B chip",
@@ -175,7 +175,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kE-WjRiRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ78YZVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ78YZVL",
     "description": "Doubles the performance of traditional Gigabit Ethernet with a sleek aluminum enclosure, tangle-free braided cable, and reinforced neck, plus Ethernet pass-through capability on PCs.\n\nSatechi lists broad compatibility across the latest MacBook Pro/Air, iPad Pro/Air, iPhone 17 series, Dell XPS, Surface Pro, and more, backed by a 2-year limited warranty.",
     "specs": [
       "2.5Gbps, Ethernet pass-through on PCs",
@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WgeE6v2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHXLGC92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHXLGC92",
     "description": "5Gbps adapter with aluminum housing and braided pigtail cable for durability, working out of the box with plug-and-play installation on most systems.\n\n5G Ethernet Controller driver on older operating systems or certain Linux kernels for best speed, and notes it does not support Android devices.",
     "specs": [
       "2.5Gbps Ethernet",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xtb5r+GfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084L4JL9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084L4JL9K",
     "description": "5Gbps-capable switches or routers, compatible with Cat 5e cabling or better.\n\nExplicitly supports IOS 17+ on iPhone 15 and 16/Pro/Pro Max alongside Windows, macOS, and ChromeOS. Backed by Plugable's 2-year coverage and lifetime North America-based support.",
     "specs": [
       "2.5Gbps, dual USB-C/USB-A connector",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wNaLEUUuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSCDGD4G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSCDGD4G",
     "description": "5Gbps adapter with reinforced connector design, aluminum construction, and built-in indicator lights, backed by TP-Link's CISA Secure-by-Design pledge.\n\n5Gb-capable routers and switches, with broad OS support across Windows, macOS, iPadOS, ChromeOS, Linux, and IOS.",
     "specs": [
       "2.5Gbps Ethernet, foldable design",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wNaLEUUuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSCDGD4G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSCDGD4G",
     "description": "5Gbps adapter with reinforced connector design, aluminum construction, and built-in indicator lights, backed by TP-Link's CISA Secure-by-Design pledge.\n\n5Gb-capable routers and switches, with broad OS support across Windows, macOS, iPadOS, ChromeOS, Linux, and IOS.",
     "specs": [
       "2.5Gbps Ethernet, foldable design",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HYwMDu-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY7T11DH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY7T11DH",
     "description": "0 and USB-C input ports on one adapter to solve port shortage on any host.\n\n0+ port, and a Cat6+ cable. Part of Plugable's low-cost Essentials series.",
     "specs": [
       "2.5Gbps via RTL8156BG chip",

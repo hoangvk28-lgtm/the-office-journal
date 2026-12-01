@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LP+3ckPAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z7NRTXV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z7NRTXV",
     "description": "IHOMECOOKER Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) is the strongest all-around choice here. It can be used to cut most tape andheat resistant tape. The tape can be cut quickly and cleanly.\n\nTape Dispenser, Heat Press Tape Dispenser, Holder Fits 1\" 3\" Core is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Desktop tape dispenser size",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EEWKPPSwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CCT5W77?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CCT5W77",
     "description": "Tape Dispenser, Heat Press Tape Dispenser, Holder Fits 1\" 3\" Core is a strong alternative worth comparing directly against the top pick. With interchangeable 1\" core and 3\" core, use them for small tapes and big tapes at any time. Allowed to do multi-task while dispensing tapes, you can easily use it with one hand while another hand holding the goods or doing other things.\n\nIHOMECOOKER Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Tape dispenser",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q2J6TNyOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09S2YRX8T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09S2YRX8T",
     "description": "SHDSL Blue Heat Tape Dispenser Sublimation is the priciest pick in this lineup. Shdsl heat tape dispenser include 1\" and 3\" diameter spool, easy to switch over by hand. Every few teeth apart on the watermill, there is a large space for finger to lift the tape, even with gloves.\n\nThis heat tape dispenser max, which is the main thing that distinguishes this pick from IHOMECOOKER Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core).\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Dual-roll cores",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HV1vlmAvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS",
     "description": "Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted is a strong alternative worth comparing directly against the top pick. 1\" Core and 3\" core fit both small tapes and also big roll tapes, our desktop tape dispenser is a handy item that can be placed anywhere. The desktop tape dispenser has a high quality blade to cut of the required length of tape easily and quickly.\n\nAgainst IHOMECOOKER Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "1\" Core and 3\" core fit both small tapes and also big roll tapes",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vuImv7rIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09872S4D7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09872S4D7",
     "description": "Red Heat Tape Dispenser is a strong alternative worth comparing directly against the top pick. 3Lb weighted tape dispenser and full non-skid pad is firm enough to have a strong grip on the surface, easy for one-handed dispensing.\n\nAgainst IHOMECOOKER Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Desktop tape dispenser",

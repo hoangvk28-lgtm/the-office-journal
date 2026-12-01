@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cfUzgnSaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ4N47M6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ4N47M6",
     "description": "8ft) drop rating, rather than vague durability language. 2 Gen 2x2, it also includes Acronis True Image backup software and a clip loop for attaching to a bag or belt.\n\nAgainst the budget picks below, this is the clear step up in both speed and documented ruggedness, backed by a 3-year limited warranty.\n\nBest for buyers who specifically want a documented, tested durability rating rather than general marketing language, and who plan to use the drive somewhere exposed to dust, water, or drops.",
     "specs": [
       "1TB capacity, up to 2000MB/s over USB 3.2 Gen 2x2",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kL-skas-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGKXX9TK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGKXX9TK",
     "description": "Health diagnostics plus adaptive TRIM, features the PNY listing doesn't specifically call out. 58 degrees F for thermal transparency most listings skip.\n\nThe tradeoff against the PNY pick is capacity, half at 500GB, and no tested IP rating for dust or water resistance, just a general aluminum alloy housing description. For buyers who don't need rugged-environment durability, this represents significantly more budget headroom within the same $150 ceiling.\n\nBest for buyers who want to stay well under the $150 ceiling and prioritize documented health monitoring over rugged-environment durability.",
     "specs": [
       "500GB capacity, up to 1050MB/s",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kL-skas-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCL9DSNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCL9DSNZ",
     "description": "1 Gen 2, roughly half the speed of the PNY and SSK picks above but at less than half their price. It's positioned as a general-purpose 500GB drive for phones, Windows, and Android devices without the specific durability or health-monitoring documentation the pricier picks provide.\n\nCompared to the SSK 500GB pick, the roughly $24 price difference buys a meaningfully faster and better-documented drive, so this option makes the most sense specifically when minimizing upfront cost matters more than any other factor. It's a reasonable entry point for buyers who mainly need basic file transfer and backup capability.\n\nBest for buyers on the tightest budget within this tier who need basic 500GB storage and don't require fast transfer speeds or documented durability testing.",
     "specs": [
       "500GB capacity, up to 500MB/s over USB 3.1 Gen 2",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kL-skas-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082VZC5JN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082VZC5JN",
     "description": "1 Gen2, with a metal housing described for durability. It targets the same general use case, PC, laptop, and phone compatibility, without a documented health-monitoring feature set.\n\nCompared to the Orlian pick, the specs are close enough that the choice mostly comes down to whichever is in stock or better priced at the time of purchase, similar to how the pricier picks in this comparison sometimes overlap on core capability. Both represent a genuine budget alternative to the faster, better-documented SSK and PNY picks above.\n\nBest for buyers who want a second budget-tier 500GB option if the Orlian pick is unavailable or priced higher at the time of purchase.",
     "specs": [
       "500GB capacity, up to 450MB/s over USB 3.1 Gen2",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41k3GTPieAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y",
     "description": "This flip clock is confirmed battery powered, letting you place it anywhere on a desk or shelf without hunting for an outlet. Its internal gear flip mechanism is a genuine visual highlight beyond just the cordless convenience.\n\nConfirmed battery powered, fully cordless. On price, it's actually priced above WallarGe Auto Set Digital Wall Clock Battery Operated, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Auto internal gear flip mechanism",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ato69SCVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD",
     "description": "This digital clock is explicitly confirmed battery operated, unlike several other digital clocks in our broader research that are corded. It displays temperature and humidity alongside time and date, and auto-adjusts for daylight saving time.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Digital time, date, temperature, humidity display",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41yZW1xjgmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4",
     "description": "This flip clock is battery powered and uses a silent electronic movement, avoiding both the outlet dependency of corded clocks and the audible click of a purely mechanical flip. The walnut wood base adds genuine material quality.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Walnut wood base",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-TkueeUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D",
     "description": "This compact real wood analog clock is confirmed battery operated, with a silent tick movement that keeps it comfortable for close desk placement. Its small size and confirmed cordless power make it easy to relocate around a room without any setup.\n\nThe real tradeoff against that pick: Small face limits visual impact from a distance.\n\nOn the other side, Verify current review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "4-3/8 inch diameter",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41c1kZ9IKNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN",
     "description": "This confirmed battery powered flip clock keeps a smaller table-clock footprint than the larger flip clocks in this list, useful if desk space is tight but you still want cordless flip-card styling. Mooas is a recognized name in this specific category.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Auto flip mechanism",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+mFh63FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD",
     "description": "This gold analog mantel clock is confirmed battery powered despite its larger, more decorative scale, giving you a genuine statement piece without any outlet dependency. Its silent movement rounds out the cordless, quiet combination.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.3 x 9.1 inch analog face",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41w5s9hs3NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVHVDSQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVHVDSQM",
     "description": "This confirmed battery powered flip clock offers the same core internal gear mechanism as the pricier flip clocks in this list at a more accessible price. It's a reasonable way to get confirmed cordless flip-clock styling without paying a premium.\n\n1in isn't directly comparable here. The real tradeoff against that pick: Audible click on each flip.\n\nOn the other side, Verify current price and review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Auto flip mechanism",
@@ -411,7 +411,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51G6Kk3l8dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073VF186Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073VF186Z",
     "description": "Explicitly confirmed battery operated, this compact travel alarm clock is the most affordable and most portable pick in this list, doubling as a functional alarm. Its silent movement keeps it comfortable for close desk or bedside placement.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Compact analog travel design",

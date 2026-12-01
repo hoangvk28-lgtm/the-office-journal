@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK",
     "description": "A portable, ultra-slim panel with a built-in kickstand, appropriate for iPad users wanting a mobile external display that packs alongside a tablet.\n\nVerify your specific iPad model supports Stage Manager for true multi-display extension rather than simple screen mirroring.\n\nBuilt-in kickstand avoids needing a separate stand.",
     "specs": [
       "15.6-inch FHD IPS panel",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ye7a0oJkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHZVYNQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHZVYNQ2",
     "description": "A low-cost 24-inch panel appropriate for iPad users wanting a larger, desk-bound external display for use with a tablet stand setup.\n\nVerify your specific iPad model's external resolution and refresh rate capability before assuming full 120Hz utilization.\n\nThe standout detail is that 24-inch size suits a desk-bound iPad workstation setup. Balancing that out, 120Hz refresh rate likely exceeds what most iPad models can drive externally.",
     "specs": [
       "24-inch 1080p IPS panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+NCPHB1gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K2NT2G7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K2NT2G7",
     "description": "A professional-grade ProArt panel appropriate for iPad Pro users doing color-sensitive creative work like digital illustration or photo editing.\n\nColor accuracy matters more for iPad-based creative apps than for general productivity use, this panel's calibration credentials add value for that specific use case.\n\nStraightforward 1080p resolution avoids scaling complications.",
     "specs": [
       "24-inch 1080p IPS panel",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3FWMPL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3FWMPL",
     "description": "Includes a protective sleeve useful for iPad users who already carry a tablet case and want matching portable display protection.\n\nBuilt-in adjustable stand gives real viewing angle flexibility for varied iPad workstation setups on the go.\n\nBuilt-in adjustable stand avoids extra accessories. Both are worth keeping in mind before deciding.",
     "specs": [
       "15.6-inch 1080P panel",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW",
     "description": "Integrated speakers add real value for iPad users wanting a bigger-screen media or video-call setup without separate desk audio equipment.\n\n85% SRGB coverage gives reasonably accurate color for casual creative work alongside media consumption.",
     "specs": [
       "15.6-inch FHD 1080P panel",

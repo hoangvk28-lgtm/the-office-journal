@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41taEPxEqVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D96M3C5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D96M3C5F",
     "description": "Water Chamber and Pap HumidAir Water Tank for ResMed AirSense 11 Tube Hose is the top pick in this comparison. Designed for the resmed airsense 11 machine, ensuring well suited fit. Made from premium materials for a longer lifespan.\n\nHeld up against ResMed 37299 Humid Air Standard Tub for AirSense 10 and AirCurve 10, both cover the basics equally well, what actually separates them is effectively prevent water leakage.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Designed for the resmed airsense 11 machine",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TieFosjbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SHVJ38F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SHVJ38F",
     "description": "ResMed 37299 Humid Air Standard Tub for AirSense 10 and AirCurve 10 is a strong alternative worth comparing directly against the top pick. Resmed 37299 humid air standard tub for airsense 10 and aircurve 10.\n\nSet next to Water Chamber and Pap HumidAir Water Tank for ResMed AirSense 11 Tube Hose, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "1 Count (pack of 1)",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+sWqQWZbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001FWXKTA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001FWXKTA",
     "description": "Vicks Warm Mist Humidifier for Small to Medium Rooms is the top-tier pick in this comparison. Maintain ideal humidity levels in your home (40-60%) with Vicks warm mist humidifier and keep your throat and nasal passages hydrated, supporting better breathing and all-day comfort, especially during illness. With a top fill, 1 gallon tank providing 24 hours of use in a small or large room up to 600 sq.\n\nWater Chamber and Pap HumidAir Water Tank for ResMed AirSense 11 Tube Hose is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Breathe better, live better",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wIeOtX+yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCF2LT73?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCF2LT73",
     "description": "Replacement Water Chamber for ResMed AirSense 10 is a strong alternative worth comparing directly against the top pick. Engineered to seamlessly replace the original chamber, this humidifier tub installs in seconds with a simple horizontal slide, no pressing needed. Say goodbye to mold and residue!\n\n, which is the main thing that distinguishes this pick from Water Chamber and Pap HumidAir Water Tank for ResMed AirSense 11 Tube Hose.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Engineered to seamlessly replace the original chamber",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-s-7yFMSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076TGDZHN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076TGDZHN",
     "description": "HUMIDX 3Pack (Standard) is a strong alternative worth comparing directly against the top pick.\n\nWater Chamber and Pap HumidAir Water Tank for ResMed AirSense 11 Tube Hose is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "3 Count (pack of 1)",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41q6JLuxN7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6BXG39F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6BXG39F",
     "description": "Water Chamber Tank for ResMed AirSense 11 Tube Hose Machine is a strong alternative worth comparing directly against the top pick. Well suited fit for airsense 11 - engineered to seamlessly replace the original chamber, this humidifier tub installs in seconds with a simple horizontal slide, no pressing needed. Premium materials - made from premium 316 stainless steel and durable PC plastic, this chamber is designed to withstand daily use while maintaining long-term stability.\n\nWater Chamber and Pap HumidAir Water Tank for ResMed AirSense 11 Tube Hose covers similar ground, though sealed design - upgraded gasket effectively prevent water leakage is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "well suited fit for airsense 11 - engineered to seamlessly replace the original chamber",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bBNQF5DQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXJ5K3V1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXJ5K3V1",
     "description": "3B Medical Luna G3 Replacement Water Chamber is a strong alternative worth comparing directly against the top pick. Official 3b medical oem replacement (model lg34510) engineered for a precise, leak‐free fit with all luna g3 CPAP, apap, and bipap devices. Restores clean, comfortable humidification designed to help reduce dryness and irritation by delivering consistent moisture throughout the night.\n\nAgainst Water Chamber and Pap HumidAir Water Tank for ResMed AirSense 11 Tube Hose, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Official 3b medical oem replacement (model lg34510) engineered",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JcFma6nnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01LDDNZY0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01LDDNZY0",
     "description": "Water Chamber Tub for Philips Respironics DreamStation Humidifier is a strong alternative worth comparing directly against the top pick. Resprionics, limite de linhas de enchimento indicam o nível de água ideal para operação segura.\n\nAgainst Water Chamber and Pap HumidAir Water Tank for ResMed AirSense 11 Tube Hose, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Resprionics",

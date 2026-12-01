@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21xJ+03Si1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJBWXM66?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJBWXM66",
     "description": "5A, 5V/2A, and USB-A/USB-C rails, with a 30W combined ceiling. 3af/at active PoE, so confirm your ONT/ONU or CPE uses passive injection before buying.\n\nIt ships with a 12V/3A adapter, a DC5521 cable, and eight interchangeable DC connector tips, which covers most US router/ONU barrel sizes without a separate purchase. 01lb, it's the most compact multi-rail unit in this cluster.\n\nShips with 8 DC connector tips covering most router/ONU barrels.",
     "specs": [
       "48Wh (9.6V/5000mAh) battery",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312p5-wC-LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF9QS7LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF9QS7LK",
     "description": "A larger-capacity sibling to the 10,000mAh aluminum-housed model in this lineup, this one packs 20,000mAh (74Wh) into the same aluminum-alloy shell and same five-rail layout: 5V USB, 5V DC, 9V DC, and two separate 12V DC outputs, rated for a combined 60W.\n\nHaving two independent 12V DC rails (each sharing a 5A budget) is the practical differentiator here, it's built to run a router and a modem off the same unit simultaneously rather than forcing a choice between one 12V device and the 9V rail. Like its sibling, the battery isn't sold as a standalone spare.\n\nThe standout detail is that 74Wh is a genuine step up from the 37Wh entry model. Balancing that out, same 60W combined ceiling as the smaller sibling despite more capacity.",
     "specs": [
       "20,000mAh / 74Wh built-in",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317XD3klVpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2QWNVCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2QWNVCK",
     "description": "A straightforward 13,500mAh pack with 12V, 9V, and 5V DC output ports and a power-indicator LED for checking remaining charge without connecting to an app or display. VISLONE markets it across routers, cameras, switches, ONU, and modems without a stated wattage ceiling in the listing.\n\nThe compact, lightweight build is aimed as much at portable/travel charging as at fixed router backup, so buyers who need a documented maximum continuous output for load planning should look at CHINTE or TalentCell instead, which both publish explicit wattage caps.\n\nCompact and portable enough for travel use.",
     "specs": [
       "13,500mAh battery",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31v-kzYIP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1YRSBMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1YRSBMN",
     "description": "Runs on a 10,000mAh/37Wh built-in cell inside an aluminum-alloy shell, with four simultaneous output rails: 5V USB at 2A, 5V DC at 2A, 9V DC at 2A, and 12V DC at 2A, for a combined 60W ceiling. That's enough rails to run a router and a separate 9V or 12V device off the same unit without an adapter.\n\nAmazon doesn't list a nominal wattage badge, and the seller is explicit that no standalone lithium batteries ship separately from the unit, so factor shipping restrictions into timing if you're ordering close to an outage. The five-layer protection stack (short circuit, voltage fluctuation, overcharge, over-discharge, temperature) is standard for this category rather than a differentiator.\n\nFive-layer protection circuitry is standard across the line. Both are worth keeping in mind before deciding.",
     "specs": [
       "10,000mAh / 37Wh built-in",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pHhSDy6PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWC8GVGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWC8GVGZ",
     "description": "The PoE output can carry both power and data over a single Ethernet run for supported gear.\n\nCHINTE is explicit that total draw must stay under 36W (voltage times current), so a 12V device pulling near 2A leaves little headroom for a second load on another rail. 7in footprint meant for a desk, shelf, or cabinet.",
     "specs": [
       "16,000mAh LiFePO4 battery",
@@ -332,7 +332,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zzzW2SW3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCV2Q8TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCV2Q8TB",
     "description": "8A for CCTV gear, all under a 24W total ceiling. It's one of only three products here with PoE output alongside standard DC rails.\n\nThe LCD status screen is a real differentiator versus the LED-indicator competitors, it shows real-time status rather than just a rough charge level. Yuuki also designs the battery to be user-replaceable and ships an assortment of DC barrel adapters plus a 12V/3A charger in the box.\n\nPassive PoE output alongside full DC rail lineup. That said, 24W ceiling is among the lowest here.",
     "specs": [
       "10,400mAh / 38Wh battery",

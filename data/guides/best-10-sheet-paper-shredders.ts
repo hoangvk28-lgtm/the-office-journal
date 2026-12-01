@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 9,810 Amazon ratings",
     "reviews": "9,810 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31wkQYg97oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MHR4457?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MHR4457",
     "description": "Handles junk mail, staples, and credit cards.\n\nA solid all-around choice at this exact capacity tier, higher security than the strip-cut alternatives at a similar price.\n\nThat said, short 4-minute continuous run time.",
     "specs": [
       "10-sheet rated cross-cut (7-8 realistic with mixed paper)",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 8,974 Amazon ratings",
     "reviews": "8,974 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31jH9nhLBBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKXGNDLT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKXGNDLT",
     "description": "5-gallon bin size as the rank-1 pick, a real security-level upgrade for a modest price difference. This is exactly the kind of matched-capacity security comparison this guide's introduction highlights.\n\nHighest rating among the 10-sheet picks here, real evidence this micro-cut mechanism performs reliably despite the tighter blade tolerances that generally come with finer cuts.",
     "specs": [
       "10-sheet rated micro-cut, P-4, 5x12mm particles",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 4,657 Amazon ratings",
     "reviews": "4,657 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31RMWoUZy7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FFJPQGD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FFJPQGD",
     "description": "This is the P-2 strip-cut alternative at the same 10-sheet nominal capacity, priced well below the P-4 picks above, exactly the security-tier spread this guide's introduction flags for this specific capacity level. Handles staples and clips without removal, and runs quietly.\n\nIf security level doesn't need to be P-4, this is a cheaper, quieter, more fastener-tolerant option at the same rated capacity.",
     "specs": [
       "10-sheet rated strip-cut, P-2 security",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 77,112 Amazon ratings",
     "reviews": "77,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31AP7IG-MYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NY9W23W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NY9W23W",
     "description": "7-inch paper entry and 6-gallon bin are genuine steps up for a moderate price increase.\n\nWorth considering if you're deciding between a true 10-sheet pick and stretching slightly for more headroom.\n\nThe standout detail is that wider paper entry and larger bin than true 10-sheet picks. Balancing that out, higher price and capacity tier than this guide's 10-sheet target.",
     "specs": [
       "15-sheet rated cross-cut, P-4, 8.7-inch entry",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,685 Amazon ratings",
     "reviews": "1,685 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/310qS+3q87L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524",
     "description": "Rated 12 sheets, just above this guide's 10-sheet target, but included since it's a close comparison point with a notably longer 15-minute continuous run time than the true 10-sheet picks above. 5-gallon bin round out a well-equipped alternative.\n\nA reasonable choice if run time matters more to you than staying exactly at the 10-sheet nominal capacity.",
     "specs": [
       "12-sheet rated cross-cut, P-4",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 77,112 Amazon ratings",
     "reviews": "77,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31GNS0CdNOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6LZG69W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6LZG69W",
     "description": "P-3 security, a step below the P-4 rank-1/2 picks.\n\nA reasonable alternative if you want proven Amazon Basics reliability with slightly more capacity headroom, accepting P-3 rather than P-4 security.\n\nLonger run time than the true 10-sheet picks. Both are worth keeping in mind before deciding.",
     "specs": [
       "12-sheet rated cross-cut, P-3 security",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 7,466 Amazon ratings",
     "reviews": "7,466 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31AtA7qsSwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08J2N4CS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08J2N4CS2",
     "description": "Rated 8 sheets, slightly below this guide's 10-sheet target, but included as a compact under-desk alternative with a larger 4-gallon bin than some true 10-sheet picks. P-4 security and ETL certification round out a solid budget-adjacent option.\n\nA reasonable choice if you want a compact footprint and don't mind slightly less capacity than the nominal 10-sheet target.",
     "specs": [
       "8-sheet rated cross-cut, P-4",
@@ -392,7 +392,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 1,061 Amazon ratings",
     "reviews": "1,061 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LSE9gHSWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTKBX3D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTKBX3D9",
     "description": "The highest-capacity comparison point in this guide at 14 sheets, well above the 10-sheet nominal target, with a proportionally longer 20-minute run time. Included as the upper reference for buyers deciding whether to stretch beyond 10 sheets entirely.\n\nLowest rating among the higher-capacity picks here, weigh that against the higher capacity and run time.\n\nLongest run time among the comparison picks. That said, lowest rating among the higher-capacity picks.",
     "specs": [
       "14-sheet rated cross-cut, P-4",

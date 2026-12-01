@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nWvL8pqlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG",
     "description": "55 inch depth range and explicitly lists Intel NUC, Chromebox, Mac Mini, small CPUs, thin clients, and USB docking stations as compatible devices, a real multi-model spread rather than a single reference device dressed up as universal.\n\nWide, stated compatibility range across several Mini PC brands. On price, it's actually priced above VIVO Adjustable Thin Client Mini PC Mount Bracket, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Bracket alone, no wall anchors included for wall mounting.",
     "specs": [
       "0.65\" to 2.55\" adjustable depth",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/419hWbxp-bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082FMHW2Q",
     "description": "VIVO's bracket lists an unusually specific set of named-compatible brands in its features: Intel NUC, Chromebox, Mac Mini, Lenovo Tiny Series, Dell OptiPlex Micro, and HP ProDesk Mini, genuine evidence of real multi-brand testing rather than a vague universal claim.\n\n1cm, check thicker Mini PCs first.\n\nOn the other side, No wall anchors included.",
     "specs": [
       "1.8cm to 7.1cm adjustable width",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31l-EL12D-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM",
     "description": "8 inches thick, wider than several purpose-built Mini PC brackets, and its features explicitly cover streaming players, Nintendo Switch, cable boxes, routers, and Mac mini alongside generic Mini PCs. Steel construction with anti-scratch EVA padding protects the device.\n\nOn the other side, No VESA-specific hardware included.",
     "specs": [
       "Up to 2.8\" device thickness",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41d9ePK-7vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V",
     "description": "8 inches spans NUC, Mac Mini, mini gaming PCs, and cable boxes per its features. A built-in pen holder and cable management channel are unusual extras for this category.\n\nThe real tradeoff against that pick: Extra features like the pen holder add bulk some buyers won't need.\n\nOn the other side, Metal construction adds weight versus lighter plastic options.",
     "specs": [
       "0.63\" to 2.8\" adjustable width",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31kNvSkfybL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2PTMHDD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2PTMHDD",
     "description": "7 inch adjustable width and lists the same core group of NUC, Chromebox, Mac Mini, Lenovo Tiny, Dell OptiPlex Micro, and HP ProDesk Mini compatibility as the VIVO pick above, at a similar price point. The open-frame design specifically calls out ventilation to reduce thermal throttling risk while mounted.\n\nOn the other side, No wall anchor hardware included.",
     "specs": [
       "0.6\" to 2.7\" adjustable width",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41hkBlNF4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJH53M9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJH53M9G",
     "description": "Rather than a fixed-width bracket, this mount uses adjustable straps supporting a device perimeter up to 17 inches, and its listing names specific compatible models across Dell OptiPlex Micro, Lenovo ThinkCentre, and HP Desktop Mini lines in detail, verified multi-brand fit rather than a marketing claim.\n\nOn the other side, Fewer mounting method options than bracket-style competitors.",
     "specs": [
       "Straps support up to 17\" device perimeter",

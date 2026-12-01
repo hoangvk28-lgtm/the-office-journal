@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HmKx54o9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7MJQL82?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7MJQL82",
     "description": "2 Gen 2 at up to 550MB/s, which sits at the faster end of what a sub $50 external SSD can realistically deliver, and it ships with both a USB-C cable and a USB-A adapter so it works across a laptop, a desktop tower, and most phones without buying a separate cable. Health monitoring and TRIM support, features that budget external drives frequently skip entirely.\n\nAgainst the other picks here, the real difference is that SSK spells out its speed-consistency mechanism (SLC caching using roughly a quarter of available capacity) rather than just quoting a top speed number, and it directly addresses the capacity-confusion question buyers hit on every SSD purchase: a 128GB drive will show closer to 116GB in Windows because of how GB is calculated differently between the drive and the operating system, a normal result of decimal versus binary math, not a shortfall in the drive itself.\n\nBest for buyers who want the fastest realistic transfer speed available at this price and plan to move the drive between a Windows PC and other devices regularly.",
     "specs": [
       "USB 3.2 Gen 2, up to 550MB/s",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31w1LEvD1xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDFT2459?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDFT2459",
     "description": "At under $30, this is the cheapest genuine external SSD in this comparison rather than a repackaged flash drive, and it is built specifically around dual connector convenience: a USB-C and USB-An end on the same cable, aimed at moving files between a phone and a computer without carrying an adapter. The listing specifically calls out iPhone 15 and newer USB-C iPhones as a target device, alongside the usual Windows, macOS, Android, and Linux support.\n\nCompared to the SSK pick above, this drive trades roughly 100MB/s of rated speed (450MB/s versus 550MB/s) for a lower price and an aluminum alloy housing the listing specifically markets for heat dissipation and shock resistance, a detail worth noting since cheap external drives often skip housing material specs entirely. It ships pre-formatted in exFAT, which is what actually enables the cross-platform claim, since exFAT is the one format both Windows and macOS can read and write natively without reformatting.\n\nBest for buyers on the tightest budget who mainly need a phone-to-computer transfer drive rather than a high-speed backup tool, backed by a stated 3-year limited warranty that most drives in this price range don't mention.",
     "specs": [
       "USB 3.2 Gen 1, up to 450MB/s",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EY34Xz3hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F23M858F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F23M858F",
     "description": "1, and it includes both a USB-C to USB-A cable and a separate USB-A to USB-C adapter, covering older USB-A-only laptops and newer USB-C-only ones from the same box.\n\nThe tradeoff against the SSK pick above is a modest 50MB/s speed difference in exchange for double the capacity, which is the more useful trade for anyone storing more than a handful of large files. 9 x 41 x 10mm size is pocket-sized rather than a marketing description that still requires a bag.\n\nBest for buyers who have outgrown a 128GB drive but don't want to spend more than $50, especially anyone who regularly works with game installs, video clips, or large photo libraries where 128GB fills up within a few sessions.",
     "specs": [
       "256GB capacity at 500MB/s USB 3.1",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qWSSb5o7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM4Z2HL7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM4Z2HL7",
     "description": "This drive lands at the same 256GB capacity and 500MB/s speed as the KEXIN pick above but at a couple dollars more, making it the closest direct alternative in this lineup rather than a distinct pick with its own angle. The listing explicitly targets photographers, gamers, video editors, and music producers as the intended use case, and specifies compatibility with Windows, macOS, and Android systems with a Type-C port, though it does not separately confirm IOS support the way the LINTYLE pick does.\n\nThe metal casing is described as making the drive more solid and durable than typical plastic-body budget drives, and it is plug-and-play with no external power supply required, standard for this class of drive. Given the near-identical specs to the KEXIN pick, the deciding factor between the two often comes down to whichever is in stock or on sale at the moment of purchase.\n\nBest for buyers who want a 256GB drive from a second brand as a comparison point or backup option if the primary 256GB pick is unavailable.",
     "specs": [
       "256GB capacity at 500MB/s, USB 3.1",

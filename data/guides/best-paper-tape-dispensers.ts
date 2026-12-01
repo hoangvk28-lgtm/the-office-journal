@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ufWf04EkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1M3C3QY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1M3C3QY",
     "description": "Water-Activated Tape Dispenser is the strongest all-around choice here. 4-Steps to install, simple and convenient, you could quickly use this water activated tape dispenser to pack your case. 15\" and tape roll diameters smaller than 7\".\n\nIf you are not satisfied with the tape cutter you get, you could ask us for help, which is the main thing that distinguishes this pick from ADHES Kraft Paper Tape with Dispenser 2 in x 55 yds.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Easy to use",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4195xwGXDuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMF1R3WD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMF1R3WD",
     "description": "ADHES Kraft Paper Tape with Dispenser 2 in x 55 yds is a strong alternative worth comparing directly against the top pick. Made from recyclable kraft paper, this biodegradable packing tape is an environmentally friendly alternative to traditional plastic packing tape. Designed with strong adhesive, this kraft packing tape sticks firmly to cartons and boxes, ensuring reliable sealing during shipping, moving, and storage.\n\nAgainst Water-Activated Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Eco-friendly kraft paper tape",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fw6+wW6DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT7S6YHS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT7S6YHS",
     "description": "Rose Romee 2 Rolls Surgical Medical Tape with Dispenser, 1 Inch x 10 Yard is a strong alternative worth comparing directly against the top pick. Sensitive skin deserves special care. From securing gauze and bandages to stabilizing iv tubing, this paper tape medical handles it all.\n\nHeld up against Water-Activated Tape Dispenser, both cover the basics equally well, what actually separates them is drop-resistant casing survives accidental impacts.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Gentle on skin, strong on hold",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OeQ-gMQLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001HT54IQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001HT54IQ",
     "description": "Better Packages 555eS Electronic Paper Tape Dispenser (BET555E) is the premium option here, positioned above the rest on price.\n\nWater-Activated Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Tape dispenser",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Xp9nSnbuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWTDYMDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWTDYMDN",
     "description": "AHHALFFY 2 Rolls Medical Paper Tape with Dispenser is a strong alternative worth comparing directly against the top pick. Comes with 2 rolls of medical paper tape and a convenient dispenser for easy, one-handed use. Microporous surgical paper tape is designed to be breathable and gentle, making it suitable for sensitive skin.\n\nEach roll measures 1 inch wide by 10 yards long, providing ample tape for dressings and wound care, a detail worth checking closely before choosing between this and Water-Activated Tape Dispenser.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Includes dispenser",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ejIoMrm8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093KB8X2B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093KB8X2B",
     "description": "IPG Curby Mini Taper is a strong alternative worth comparing directly against the top pick. Manual water activated tape dispenser with curb-side appeal. Dispenses 10-inches of tape with each push of the button.\n\nThe gap between this and Water-Activated Tape Dispenser isn't in the essentials, it shows up in desk-top size is well suited to small spaces, weighs just 6-lbs.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Manual water activated tape dispenser with curb-side appeal",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZU4lgtnIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00186HDO6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00186HDO6",
     "description": "Yamato Memoc Roll Tape is the top pick in this comparison. 25 Mm width x 10 m length: well suited to labeling, indexing, or marking small spaces in planners and notebooks. Four different 2-color sets available: make your notes easy to see and organize, helping you quickly find and categorize important information.\n\nHeld up against Scotch Desktop Tape Dispenser, both cover the basics equally well, what actually separates them is tear off exactly the length you need from this sticky note roll tape.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "25 Mm width x 10 m length",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31SEgBPMxxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0002LCRMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0002LCRMG",
     "description": "Scotch Desktop Tape Dispenser is the most affordable pick here that still clears the capability floor for this category. Deluxe two-tone silver/black desktop tape dispenser with weighted base. Sleek wave design complements any décor.\n\nWeighing this against Yamato Memoc Roll Tape, ideal for easy, one-handed dispensing ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Deluxe two-tone silver/black desktop tape dispenser with weighted base",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iNLpO+GCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K7D859H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K7D859H",
     "description": "Automatic Rotary Tape Dispenser is the top-tier pick in this comparison. A variety of tapes can be applied- scotch tape, fiber tape, acetate tape, double-sided tape, high temperature tape, masking tape. The cut tape surrounds the disc of the electric tape dispenser, which can be used by multiple people, saving time and making your work efficient!\n\nAgainst Yamato Memoc Roll Tape, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Variety of tapes can be applied- scotch tape",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zqAcxabLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT19Y18V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT19Y18V",
     "description": "Yueidung Automatic Tape Dispenser Rotary Disc Tape Cutting Machine is a strong alternative worth comparing directly against the top pick. This electric tape dispenser works seamlessly with a variety of tapes, including scotch tape, fiber tape, acetate tape, double-sided tape, high-temperature tape, and masking tape. Featuring a spacious disc design, this tape dispenser allows multiple users to work simultaneously, saving time and boosting efficiency.\n\nWeighing this against Yamato Memoc Roll Tape, simply plug in the power, turn on the switch, and press the cutting button to start ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Versatile tape compatibility",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vKKf4nC1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8DG71N9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8DG71N9",
     "description": "Rotary Disc Tape Cutting Machine is a strong alternative worth comparing directly against the top pick. Just turn on the power and press the cut button. Freely adjustable within a range of 13-60mm length and 3-25mm width.\n\n5×17cm is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "One-touch simple operation",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eET+FGCTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0030FG560?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0030FG560",
     "description": "Business Source Standard Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. Designed for standard 1/2\" or 3/4\" tape rolls with 1\" core. Made of sturdy, high-impact plastic with a weighted, nonskid base.\n\n3/4\" W x 108' l with 1\" core, which is the main thing that distinguishes this pick from Yamato Memoc Roll Tape.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Designed for standard 1/2\" or 3/4\" tape rolls with 1\" core",

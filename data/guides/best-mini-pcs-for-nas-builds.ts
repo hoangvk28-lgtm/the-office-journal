@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/21iHX+SgRtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY76RPSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY76RPSY",
     "description": "A purpose-built 5-bay NAS chassis supporting up to 174TB total storage, appropriate for buyers wanting a real multi-drive NAS array rather than a repurposed general-use mini PC.\n\n2 SSD for one main reason. Purpose-built 5-bay NAS chassis, not a repurposed general mini PC. 2 SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Drives themselves are a significant additional cost.",
     "specs": [
       "5-bay NAS chassis, up to 174TB",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "435 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41y2SJA4I2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796",
     "description": "A low-power embedded chip appropriate for buyers wanting to build a lighter NAS setup using external USB or network-attached drives rather than internal bays.\n\nOn the other side, 256GB internal SSD is modest for the OS and cache alone.",
     "specs": [
       "AMD Ryzen Embedded R2514",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "199 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51I+6dQFNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW",
     "description": "A well-reviewed general-purpose mini PC appropriate for buyers building a software-defined NAS using external drive enclosures rather than internal bays.\n\nOn the other side, Not purpose-built for NAS use specifically.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "608 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41vyA6W1KWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBYB71GJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBYB71GJ",
     "description": "The real tradeoff against that pick: No internal multi-drive bays, requires external enclosures.\n\nOn the other side, Not purpose-built for NAS use specifically.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ydc8fgeIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC",
     "description": "On the other side, Higher price than the most budget-focused picks.",
     "specs": [
       "AMD Ryzen 7640HS (HS-class)",

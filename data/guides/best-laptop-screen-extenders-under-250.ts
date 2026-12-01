@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412dJY9u5rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4RYNZCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4RYNZCX",
     "description": "6 inch triple-screen pick in our under $200 guide, without needing to scroll as often.\n\n5mm at its thinnest point. The open-frame design requires no clamps or hooks, simply placing your laptop between the two screens, the same clip-free mechanism as the under $200 ZUMWALT pick, and works with just 2 USB-C cables when your laptop has two full-featured Type-C ports.\n\nBest for buyers who specifically want the extra vertical workspace of a 16:10 panel and a premium CNC-aluminum build, and are willing to pay roughly $60 more than the standard 1080P triple-screen option.",
     "specs": [
       "Dual 16\" 1200P IPS, 1920x1200, 16:10 ratio, 350 nits",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lrzHormML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7FN2XT4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7FN2XT4",
     "description": "6 inch 1080P panels at 280 nits with your laptop, landing $60 below the S12's 1200P pick above while still delivering the core triple-screen productivity boost, extend, mirror, or portrait mode across all three displays.\n\nAgainst the pricier S12 pick, this stays at standard 1080P resolution and a conventional 16:9 aspect ratio rather than the taller 16:10 panel, a real difference for vertical workspace, but the tradeoff buys meaningful savings if 1080P sharpness is already enough for your work. It shares the same clip-free, hinge-friendly design and 2-cable USB-C setup as the pricier pick.\n\nBest for buyers who want a genuine triple-screen setup without paying the premium for 1200P resolution and the taller 16:10 aspect ratio.",
     "specs": [
       "Dual 15.6\" FHD 1080P, 280 nits, aluminum shell",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AJpiXqYUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZYRF35L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZYRF35L",
     "description": "The genuine detach mechanism lets the screen separate from its mount for standalone use, unlike a fixed clip-on design, giving you real flexibility without the added weight, cable count, or MacBook compatibility caveats that come with a two-panel triple-screen rig.\n\nBest for buyers who want one extra detachable screen and would rather save over $100 than add a third display they may not need.",
     "specs": [
       "15.6\" FHD IPS, 280 nits, 178 degree viewing angle",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-ovDIVJDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP67611C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP67611C",
     "description": "6 inch detachable panel rounds out this comparison as a low-cost alternative for buyers who want detachable flexibility with a larger internal battery reserve than the ultra-thin detachable pick above, useful for standalone use away from a power source.\n\nAgainst the two triple-screen picks in this guide, Cevaton keeps things simple with a single-panel setup, a real advantage if a two-cable, two-port triple-screen rig feels like more complexity than you need for daily use.\n\nBest for buyers who specifically value a bigger internal battery reserve for standalone detachable use over the thinnest possible profile or a triple-screen setup.",
     "specs": [
       "15.6\" FHD IPS panel, fully detachable design",

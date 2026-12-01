@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m9ybhUp+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCNZNCFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCNZNCFH",
     "description": "This dock's listing specifically discloses its 140W is dynamically allocated to charge laptops or power multiple other devices, an honest description of shared power rather than implying a fixed always-available 140W regardless of what else is connected. Its included 180W GaN adapter is specifically stated as 33% smaller than traditional power adapters, a real space-saving benefit for a crowded desk.\n\nCompared to the Plugable and OWC picks below, this one's dual-layer aluminum cooling with thermal silicone is specifically designed to prevent overheating, and its dual-sided rubber pads allow vertical or horizontal placement to save desk space.\n\nBest for buyers who want an honest disclosure of dynamic power allocation with a compact, space-saving GaN adapter.",
     "specs": [
       "140W dynamic charging, compact 180W GaN adapter",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i1BeNYuiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F96ZVSKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F96ZVSKM",
     "description": "This dock's listing specifically states it received the MacWorld Best of 2026 award and a PCWorld Editors' Choice badge, real third-party editorial recognition rather than a self-awarded claim. 0 laptops, while its three downstream Thunderbolt 5 ports each deliver up to 15W charging for connected accessories.\n\nCompared to the UGREEN pick above, this one's Thunderbolt Share feature and driverless compatibility across Thunderbolt 5, Thunderbolt 4, and full-featured USB4 ports gives it broader stated cross-generation compatibility, and its lifetime support from a North American connectivity team backs long-term reliability.\n\nBest for buyers who want third-party editorial recognition alongside driverless cross-generation Thunderbolt compatibility.",
     "specs": [
       "Up to 140W (PD 3.1) or 100W (PD 3.0) laptop charging",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BnpkMKwqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPKL911T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPKL911T",
     "description": "This hub's listing specifically states it safely delivers up to 140 watts to charge the most power-hungry notebook computer, and can create three separate daisy chains of devices, even bus-powered ones, removable from one chain without affecting the others. Its fanless aluminum enclosure keeps operation quiet and cool without active cooling components that could eventually wear out or add noise.\n\nCompared to the UGREEN and Plugable picks above, this one is the lowest price in this comparison by a wide margin while still delivering the full 140W charging spec, though it trades away an Ethernet port and higher total port count that the pricier picks include.\n\nBest for buyers who want the lowest price for genuine 140W charging without needing extensive additional ports.",
     "specs": [
       "140W charging, fanless aluminum enclosure",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NNGWOexiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GMPJYB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GMPJYB",
     "description": "This dock's 140W host charging is backed by a 240W power supply that sustains full power across all 15 ports simultaneously, a meaningfully different claim than a dynamically shared power budget since every connected device gets its allocated power regardless of what else is plugged in. Its 140W charging specifically covers demanding 16-inch M3/M4/M5 Pro and Max series MacBook Pro models.\n\nCompared to the UGREEN, Plugable, and OWC picks above, this one trades a lower price for the most comprehensive total connectivity in this comparison, with UHS-II SD and microSD card readers built directly into an aluminum heat sink chassis engineered to dissipate the heat from its substantial power delivery.\n\nBest for buyers who want a 240W power supply that sustains full 140W charging regardless of how many other devices are connected.",
     "specs": [
       "140W sustained charging backed by 240W power supply",

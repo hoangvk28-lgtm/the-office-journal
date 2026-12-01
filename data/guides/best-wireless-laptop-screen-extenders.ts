@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,827 Amazon ratings",
     "reviews": "4,827 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "6\" Laptop Screen Extender New Upgraded Ultra-Thin & Light for one main reason. 6\" Laptop Screen Extender New Upgraded Ultra-Thin & Light, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify wireless casting support before assuming it exists.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 900+ Amazon ratings",
     "reviews": "900+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41IP6az7TyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5",
     "description": "A single USB-C cable can carry both power and video signal on many laptops, reducing cable clutter closer to a near-wireless feel even without true wireless transmission.\n\nOn the other side, Higher price than simpler picks.",
     "specs": [
       "15.6-inch, ultra-thin and light build",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 700+ Amazon ratings",
     "reviews": "700+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51v0lF1WQ5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5",
     "description": "A compact, low-cost design that still uses a wired connection, appropriate for buyers who want minimal cable bulk rather than true wireless operation.\n\n6\" Laptop Screen Extender New Upgraded Ultra-Thin & Light.\n\nOn the other side, Verify exact connection type before purchase.",
     "specs": [
       "Compact wired connection",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,288 Amazon ratings",
     "reviews": "1,288 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414VyKmpPFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWQZ1HT4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWQZ1HT4",
     "description": "A two-mode design that gives flexibility in cable routing depending on your setup, though it remains a wired connection rather than true wireless video transmission.\n\nThe real tradeoff against that pick: Not wireless, requires a wired video and power connection.\n\nOn the other side, Single-screen only, no multi-panel option.",
     "specs": [
       "Two-mode stand support",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,463 Amazon ratings",
     "reviews": "3,463 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/516aprtQQ4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2",
     "description": "On the other side, Higher price than the most low-cost options.",
     "specs": [
       "16-inch 1200P panel",

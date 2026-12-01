@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yHx8lpA5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004UBUJZG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004UBUJZG",
     "description": "The TL-SG1048 packs 48 Gigabit ports into a rackmount unmanaged switch with a 96Gbps non-blocking switching capacity and an 8K MAC address table, scalability that matters for large networks rather than desk-scale deployments.\n\nIt stays fanless despite the port count, and TP-Link backs it with the same 3-year warranty as its smaller SG-series switches.",
     "specs": [
       "48 Gigabit ports, rackmount",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JWmVtLb1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071KWTT8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071KWTT8N",
     "description": "The GS348 matches TP-Link's 48-port offering with NETGEAR's own fanless, zero-configuration design, supporting desktop or rack-mount placement for buyers standardized on the NETGEAR ecosystem.\n\nLike the rest of the GS-series, it trades management features for absolute simplicity, appropriate for a pure port-count expansion at scale.",
     "specs": [
       "48 Gigabit ports, fanless",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lxC50M8UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQM8Z5WV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQM8Z5WV",
     "description": "YuanLey's largest switch delivers 48 PoE+ ports with an 800W total power budget and a 56Gbps switching capacity, plus 2 SFP uplink ports for connecting routers or NVRs at Gigabit speed, IP30-rated with an industrial fan for a wide -10°C to 55°C range.\n\nThe 8K MAC address table supports large device counts, and 4KV lightning protection guards against damage in less controlled electrical environments, all while staying plug-and-play unmanaged.",
     "specs": [
       "48x PoE+ ports @800W total, 2 SFP uplinks",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lHCOc4OrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7M592CC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7M592CC",
     "description": "The SG2452LP is a fully managed 48-port switch integrating with TP-Link's Omada SDN platform for centralized remote configuration, AI-assisted features, and Zero Touch Provisioning across a whole network, not just this one switch.\n\nIt stays fanless despite full management capability and carries a 5-year warranty, longer than TP-Link's usual 3-year term, alongside a formal signatory commitment to CISA's Secure-by-Design cybersecurity pledge.",
     "specs": [
       "48-port Omada SDN managed",

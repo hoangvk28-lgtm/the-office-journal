@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "Laser printers emit trace ozone during operation, this unit's mechanical filtration approach addresses particulate and odor without adding any additional ozone-generating technology to the room.\n\nAir quality monitor for real-time feedback. Both are worth keeping in mind before deciding.",
     "specs": [
       "HEPA filtration plus odor-control layer",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 31,954 Amazon ratings",
     "reviews": "31,954 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wb8TGSnPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L",
     "description": "PlasmaWave technology adds a genuine odor-neutralizing layer beyond mechanical carbon filtration alone, meaningful for VOCs from ink and adhesives beyond just toner particulate.\n\nToner particulate and VOCs from ink and adhesives are the other real office-odor sources beyond the printer itself, this unit's added layer targets that gas-phase component specifically.",
     "specs": [
       "PlasmaWave odor-neutralizing technology",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "A single-printer office with moderate use is a reasonable fit here, a shared print room with multiple heavy-duty printers likely needs one of the deeper-carbon picks in this guide instead.\n\nCertified True HEPA H13 filtration for toner particulate. That said, standard carbon layer, not the deepest for heavy printer use.",
     "specs": [
       "True HEPA H13 plus basic carbon layer",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 63,485 Amazon ratings",
     "reviews": "63,485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316AtkHoSdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY",
     "description": "Placement close to the printer itself helps capture toner particulate and trace ozone before it disperses through the whole room.",
     "specs": [
       "True HEPA filtration",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Rated up to 1875 sq ft with smart app control, genuine headroom for a shared print room or larger office space with multiple printers running throughout the day.\n\nMultiple printers running together compound both toner particulate and trace ozone beyond what a single-printer setup produces, this unit's coverage headroom is suited to that scenario.\n\nSmart app control for monitoring.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",

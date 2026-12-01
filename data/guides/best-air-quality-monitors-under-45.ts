@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417LEMsHhgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGX22CR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGX22CR8",
     "description": "Temtop CO2 Monitor Indoor air Quality Monitor Portable CO2 Meter is our overall pick in this lineup. Powered by a swiss-engineered co2 sensor with advanced ndir technology, this monitor delivers outstanding accuracy of ±40 ppm +5% of reading within the critical 400 to 2500 ppm range. 70 Days standby: the recently introduced photoacoustic co2 sensor has dual detection modes, a sophisticated algorithm, and a 70-day battery life!\n\nTempPro TP50 Digital Hygrometer Indoor Thermometer Room Thermometer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Multifunctional indoor thermometer & co2 monitor",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41coCq9Ty6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01H1R0K68?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01H1R0K68",
     "description": "TempPro TP50 Digital Hygrometer Indoor Thermometer Room Thermometer is a strong alternative worth comparing directly against the top pick. This humidity meter with humidity level icon indicates air conditions - dry/comfort/wet, allowing this humidity sensor to ensure you’re always aware of changes to your home/household with just a quick glance. This hygrometer digital thermometer displays high/low temperature and humidity levels to allow you to make proper comparisons using your home’s data.\n\nTemtop CO2 Monitor Indoor air Quality Monitor Portable CO2 Meter is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Wellness indicator",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411DAiclkrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HF3477J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HF3477J8",
     "description": "ZEMEOLLO Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. 5 and pm10 with an error margin of less than ±5%. The monitor is equipped with a high-definition color display screen, which presents real-time detection data in a clear and intuitive layout.\n\nTemtop CO2 Monitor Indoor air Quality Monitor Portable CO2 Meter is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Portable intelligent air quality tester delivers ultra-precise multi-gas detection, accurately monitoring co2",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AsPatGCtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BD1SK5V6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BD1SK5V6",
     "description": "Digital Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. Our co2 monitor detects co2 levels in your house to improve ventilation; highly recommended for patients with lungs or breathing issues. Made up of high-quality semiconductors and high-performance chips, it displays accurate data in real-time with quick reaction speed.\n\nSet next to Temtop CO2 Monitor Indoor air Quality Monitor Portable CO2 Meter, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Healthy air, healthy",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5z53eYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF",
     "description": "Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. This co2 detector features a high-definition color screen that displays data in real time, ensuring clear readings. This compact and portable indoor air quality monitor can measure air quality in bedrooms, living rooms, kitchens, offices, cars, schools, hotels, basements, restaurants, campsites, and other environments.\n\nSet next to Temtop CO2 Monitor Indoor air Quality Monitor Portable CO2 Meter, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Professional 10-in-1 air quality monitor",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G5Mnb5S1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLCL9HH4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLCL9HH4",
     "description": "5 Air Quality Monitor & Indoor Thermometer is a strong alternative worth comparing directly against the top pick. 5 and aqi, while also serving as a precise indoor thermometer and thermo-hygrometer for temperature and humidity.\n\nAgainst Temtop CO2 Monitor Indoor air Quality Monitor Portable CO2 Meter, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Improve your comfort & health",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ojnAKOUTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07J64TCBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07J64TCBQ",
     "description": "BTMETER BT-100 Handheld Anemometer is a strong alternative worth comparing directly against the top pick. Wind speed, wind temperature, wind chill, low battery indicator on bright backlit lcd screen.\n\nManual / auto power off optional, back light screen to let you see clear even in dark, which is the main thing that distinguishes this pick from Temtop CO2 Monitor Indoor air Quality Monitor Portable CO2 Meter.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Multifunction pro anemometer",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41erY5R6MwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDY9DF3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDY9DF3T",
     "description": "8-in-1 CO2 Carbon Dioxide Detector is a strong alternative worth comparing directly against the top pick. Monitor multiple indoor air indicators including co2, aqi, temperature, humidity, hcho (formaldehyde), and tvoc in real time. Equipped with advanced sensors, this indoor air quality tester delivers fast and reliable readings every second.\n\nSide by side with Temtop CO2 Monitor Indoor air Quality Monitor Portable CO2 Meter, the real difference worth noting is indoor air quality can directly affect comfort and daily living.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "8-In-1 comprehensive air quality monitoring",

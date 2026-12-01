@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CorzSuBXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8PJY7HW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8PJY7HW",
     "description": "QWORK 4 Pack Flexible Document Holder for Monitor is the strongest all-around choice here. Features multiple hinges on the arm for easy adjustment to various degrees. Crafted from reinforced pp material, these clips are built for stability.\n\nThis set contains 4 black double-sided clips to meet your daily needs, which is the main thing that distinguishes this pick from 2025 New Adjustable Robotic Arm Document Holder for Typing.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Flexible viewing angle",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qkbmCtdBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFH1MDYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFH1MDYP",
     "description": "2025 New Adjustable Robotic Arm Document Holder for Typing is a strong alternative worth comparing directly against the top pick. Easily position your documents at the well suited angle with the 360° rotatable robotic arm, ideal for typing, reading, or drawing! The strong clamp keeps papers, books, or art supplies firmly in place, preventing slips while you work or type.\n\nCompact and mountable design frees up workspace, helping you stay organized and efficient, which is the main thing that distinguishes this pick from QWORK 4 Pack Flexible Document Holder for Monitor.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Fully adjustable & flexible",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zTaS5XU2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X4V1SVN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X4V1SVN",
     "description": "MaxGear Desktop Document Holder is a strong alternative worth comparing directly against the top pick. Keeps documents upright and at eye level, making it easier to read, type, or copy text. Built with non-slip pads at the base to keep the document holder stable on your desk.\n\nAgainst QWORK 4 Pack Flexible Document Holder for Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Hands-free reading and typing",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21gncL4RK2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HJ64823W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HJ64823W",
     "description": "2pcs Plastic Copy Holder for Desk Typing is a strong alternative worth comparing directly against the top pick. The data entry copy holder offers adjustable angle support, functioning as a desktop copyholder for paper reading holder users to minimize eye and neck strain over long sessions, desktop note stand, typing copy stand. Acting as a reading document stand, the adjustable inclination document viewing for a healthier posture, fit for a desktop note stand during extended study or rehearsals, paper holder stand, page holder for desk.\n\nQWORK 4 Pack Flexible Document Holder for Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Flexible stand positioning",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-NrkpEsmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00004Z5QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00004Z5QZ",
     "description": "Fellowes Letter Sized Non-Magnetic Copyholder is a strong alternative worth comparing directly against the top pick. Includes a removable line guide for highlighting text. Non-magnetic; made of sturdy, impact-resistant plastic.\n\nHeld up against QWORK 4 Pack Flexible Document Holder for Monitor, both cover the basics equally well, what actually separates them is easel back extends for height and angle adjustment.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Removable line guide for highlighting text",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HLCY7+z1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074Z31QLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074Z31QLH",
     "description": "Vanki 1 pcs Paper Document Copy Folder Holder Stand Wedge for Typing is a strong alternative worth comparing directly against the top pick. Use to hold multiple sheets of letter-size and legal-size paper for easy reading. The bottom are designed to present from slipping, provides a better grip.\n\nQWORK 4 Pack Flexible Document Holder for Monitor covers similar ground, though about us, professional factory, welcome to our store for more choices with best price is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "55*92*118Mm",

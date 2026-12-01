@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lrzHormML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7FN2XT4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7FN2XT4",
     "description": "The ZUMWALT P7 is the pick for two extra screens: two 15.6-inch 1080p panels, 280 nits, that sit either side of the laptop in a frame that does not clip onto the lid.\n\nZUMWALT says it needs just two USB-C cables if your laptop has two full-featured USB-C ports, and includes a carry bag. The listing states that MacBook M1, M2 and M3 users without such ports need an additional H5-T cable (not included), plus HDMI and USB-A connections and a driver.\n\nAt 4 lb it is about twice the weight of a single-screen extender, and it costs about $190 at the time of writing.",
     "specs": [
       "Screens: 2 x 15.6\" 1080p, 280 nits",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AJpiXqYUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZYRF35L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZYRF35L",
     "description": "This 15.6-inch detachable extender is the sensible single-screen choice: a 0.27-inch-thin 1080p IPS panel, listed at 280 nits and 1000:1 contrast, that rotates from 0 to 192 degrees.\n\nIt costs about $80 less than the ZUMWALT at the time of writing and needs only one connection.\n\nThe listing does not name a brand or give a weight, and its rotation range is narrower than the 14.2-inch model's.",
     "specs": [
       "Screen: 15.6\" 1080p IPS, 280 nits, 1000:1",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-ovDIVJDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP67611C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP67611C",
     "description": "The Cevaton is another 15.6-inch single-screen extender whose panel detaches from its mount to use as a standalone portable monitor.\n\nIt costs about $15 more than the unbranded 15.6-inch detachable at the time of writing, and the listing gives fewer panel specifications.\n\nIt is bulkier when folded than the 0.27-inch model. Choose it if you prefer the named brand.",
     "specs": [
       "Screen: 15.6\" 1080p IPS",
@@ -126,7 +126,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519MD6HSVML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3X999FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3X999FY",
     "description": "The 14.2-inch extender is the lightest and cheapest option: 1.87 lb, 0.27 inches thin, with 300 nits brightness and a 226-degree rotation range, the widest here.\n\nThe listing states a one-year warranty, 30-day returns and FCC, CE and RoHS certification.\n\nIt is a fixed clip-on rather than detachable, and the screen is the smallest here.",
     "specs": [
       "Screen: 14.2\" 1080p IPS, 300 nits",

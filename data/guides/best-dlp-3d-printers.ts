@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iIO0pyQmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8HPL3Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8HPL3Q6",
     "description": "ANYCUBIC Photon Mono 4 10K Resin 3D Printer is the top pick in this comparison. 7-Inch 10k (9024 x 5120 px) HD screen of photon mono 4 delivers over twice the detail (+105%) vs. Anycubic lighturbo matrix light source system ensures ultra-stable layer curing for smoother surfaces and near-invisible layer lines.\n\nELEGOO Saturn 4 Ultra 16K Resin 3D Printer covers similar ground, though photon mono 4 resin 3D printer fully assembled, tested, and factory-calibrated is what tips the choice one way or the other.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "10K high resolution",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IzquLl2KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT8PV51T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT8PV51T",
     "description": "ELEGOO Saturn 4 Ultra 16K Resin 3D Printer is a strong alternative worth comparing directly against the top pick. Elegoo saturn 4 ultra 16k 3D resin printer features an intelligent tank heating system that continues heating the resin to keep it at a well suited 30 °c, ensuring better fluidity and layer adhesion. The ai camera offers real-time monitoring and instant alerts for empty build plates and warped models, enabling you to address them without delay.\n\nHeld up against ANYCUBIC Photon Mono 4 10K Resin 3D Printer, both cover the basics equally well, what actually separates them is achieve effortless precision with just a click.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "16K magic, precision redefined",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a strong alternative worth comparing directly against the top pick. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nCombines a 280°c direct drive extruder with dual-fan cooling and vibration compensation, a detail worth checking closely before choosing between this and ANYCUBIC Photon Mono 4 10K Resin 3D Printer.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One-click automatic printing",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R8y9cUZrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMQC8CRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMQC8CRQ",
     "description": "HeyGears Reflex RS Turbo Resin 3D Printer with Amber Screen is the top-tier pick in this comparison. Specifically engineered for high-speed resin 3D printing, our amber screen features a custom composite design that integrates a dyed polarizer film with specialized optical films. Automated pre‐processing & setup get printing in one minute with true one‐click slicing.\n\nAgainst ANYCUBIC Photon Mono 4 10K Resin 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-speed printing and exceptional detail",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xbPAz2wFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V",
     "description": "Creality K2 Combo (A) 3D Printer is a strong alternative worth comparing directly against the top pick. Multicolor 3D printing: 4 × cfs for up to 16 colors. Silent mode for a quieter printing experience.\n\nPre-assembled for plug and play, a detail worth checking closely before choosing between this and ANYCUBIC Photon Mono 4 10K Resin 3D Printer.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Multicolor 3D printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DBfcEkUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB887MCD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB887MCD",
     "description": "ANYCUBIC Photon Mono 4 is a strong alternative worth comparing directly against the top pick. Photon mono 4 boasts an impressive 105% increase in print precision compared to mono 2. 4mm x 87mm x 165mm, you have ample print space to easily tackle your daily tasks and demanding projects.\n\nANYCUBIC Photon Mono 4 10K Resin 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "7'' 10K high resolution",

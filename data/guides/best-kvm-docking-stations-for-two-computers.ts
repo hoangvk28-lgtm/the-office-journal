@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41e02xrYlyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM",
     "description": "This AV Access dock connects two laptops over USB-C and shares two monitors, keyboard, mouse and Ethernet between them, charging each at 60W. EDID emulation is intended to keep window positions and display settings stable when you switch.\n\nIt lists high-refresh support, up to 2K at 144Hz or 1080p at 240Hz, as well as 4K. 60W may be low for larger laptops.",
     "specs": [
       "Hosts: 2 laptops (USB-C)",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41NY0yTE9kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3X51XS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3X51XS",
     "description": "This AV Access model raises charging to 100W for each connected laptop, useful for larger machines, and supports two 4K monitors, 1G Ethernet and EDID emulation.\n\nIt cost less than the 60W MST model at the time of writing, though it doesn't list the same high-refresh modes.",
     "specs": [
       "Hosts: 2 laptops",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41yf74dFdZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6MTC9LR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6MTC9LR",
     "description": "This AV Access model works with laptop and desktop combinations, which suits a personal desktop alongside a work laptop, with support up to 8K resolution, two monitors and Gigabit Ethernet.\n\nIt was the most expensive dedicated KVM here at the time of writing, and the listing summary doesn't give charging figures.",
     "specs": [
       "Hosts: 2 computers (laptop or desktop)",
@@ -130,7 +130,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41zZDSI+zhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMQVLGX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMQVLGX3",
     "description": "This 13-in-1 KVM dock accepts USB-C or HDMI/DisplayPort inputs, charges at 100W and drives two monitors at 4K 60Hz or up to 4K 120Hz, in an aluminum case with the widest port selection among the KVMs here.\n\nThe brand isn't named in the listing.",
     "specs": [
       "Hosts: 2 computers (USB-C or HDMI/DP)",
@@ -161,7 +161,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41r-g4mzwpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y",
     "description": "The UGREEN is the lowest-priced option here and supports three monitors shared between two computers, with up to 8K at 60Hz or 4K at 240Hz, four USB 3.0 ports and an aluminum case.\n\nIt includes four DisplayPort and two HDMI cables, a power adapter and a controller. It's a KVM switch rather than a charging dock, so laptops need their own power.",
     "specs": [
       "Hosts: 2 computers",
@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "This is a single-computer dock, not a KVM switch; it's included as the alternative of pairing a full dock with a separate KVM switch.\n\nThe Anker Prime 14-port works from a Thunderbolt 4 port but isn't Thunderbolt certified. It offers 14 ports, 160W total output shared across devices, dual 4K, 10Gbps data, Ethernet and audio.\n\nIt costs less than the certified docks at the time of writing. It lacks certified Thunderbolt bandwidth and daisy-chaining.",
     "specs": [
       "Certification: none (USB-C/USB4-class)",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31hyr0S1C9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7",
     "description": "This is a single-computer dock, not a KVM switch; it's included as the alternative of pairing a full dock with a separate KVM switch.\n\nThe Anker Prime DL7400 drives three 4K displays at 60Hz through DisplayLink, which is uncommon, with 140W total output, a built-in cooling fan and a display status indicator.\n\nAnker lists it for Windows laptops with the latest DisplayLink driver installed. It isn't Thunderbolt certified.",
     "specs": [
       "Displays: triple 4K@60Hz via DisplayLink",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "This is a single-computer dock, not a KVM switch; it's included as the alternative of pairing a full dock with a separate KVM switch.\n\nThe Plugable TBT-UDM is the straightforward certified Thunderbolt 4 choice: 100W charging, dual 4K over HDMI or a single 6K display, six USB ports, an SD reader and Gigabit Ethernet, driverless on macOS and Windows.\n\nIt has fewer display outputs than the Dell, and dual display depends on your laptop's support.",
     "specs": [
       "Certification: Thunderbolt 4",

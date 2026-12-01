@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319GzM0EaHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DV56338?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DV56338",
     "description": "Logitech Studio Series Small Mouse Pad is our overall pick in this lineup. The studio series mouse pad features a smooth, comfortable cloth surface with a fine weave for effortless, silent gliding on any surface whether in the office or at home. The desk pad's coated surface lets you easily wipe away any accidental mishaps; wipe liquids clean with a damp cloth.\n\nAgainst JIKIOU Mouse Pad with Stitched Edge, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Move and glide effortlessly",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31boRsMwLtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L92MJSZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L92MJSZ",
     "description": "JIKIOU Mouse Pad with Stitched Edge is a strong alternative worth comparing directly against the top pick. 12inch, not too large or small, standard size is well suited to macbook bags, designed for placing it in your bag without worrying about it warping. Made of premium-textured and smooth cloth surface that the mouse glides over nicely, it is optimized for fast movement while maintaining excellent speed and control, great for daily work or gaming.\n\nLogitech Studio Series Small Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "It's time to get your money's worth!",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Eojf7glwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C3XZMC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C3XZMC6",
     "description": "JIKIOU 3 Pack Mouse Pad with Stitched Edge is a strong alternative worth comparing directly against the top pick. The mouse pad is made of natural rubber to avoid the trouble of choosing poor product quality and material, designed to provide you a great product that cares about your living. Machine washable, pure black mouse pad which has great locking-color effect.\n\nSet next to Logitech Studio Series Small Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Durable mouse pad",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bqr1s7ToL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B7LBPNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B7LBPNZ",
     "description": "MROCO Essential Office & Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. 5” x 11” letter-size mouse pad fits almost any workspace. Performance-tuned surface ensures precise and consistent tracking.\n\nLogitech Studio Series Small Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Classic black, standard size",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IM9IxH-1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078CQ311V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078CQ311V",
     "description": "MROCO 3 Pack Mouse Pad is a strong alternative worth comparing directly against the top pick. 5” x 11” letter-size mouse pads fits almost any workspace. 360° Precision stitching protects the edges against fraying and surface peeling, extending the pads’ durability.\n\nSet next to Logitech Studio Series Small Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Classic black, 3-pack standard size",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a68k3LO9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08761SNX1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08761SNX1",
     "description": "12 inches Premium-Textured Non-Slip Rubber Base Mouse Mat is a strong alternative worth comparing directly against the top pick. Made of premium-textured cloth mousepad ensures smoother mouse control and pinpoint accuracy. Non-slip rubber base keeps mouse pad firmly in place, preventing slipping.\n\nHeld up against Logitech Studio Series Small Mouse Pad, both cover the basics equally well, what actually separates them is machine washable, liquid stains can be cleaned and won't fade with repeated cleaning.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Made of premium-textured cloth mousepad ensures smoother mouse control",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31miqycytBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPYRRTND?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPYRRTND",
     "description": "Premium Square Waterproof Mouse Pad is the best-value option in this roundup, priced lowest without a real capability gap. 9X9 \"3mm thickened design to accommodate all surfaces,. Carefully printed, bright colors, do not fade, do not wrinkle,.\n\nLogitech Studio Series Small Mouse Pad covers similar ground, though the surface can be washed with water, rinse with clean water or wipe gently is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Mousepad size",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319LvDSmspL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097BZG8TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097BZG8TB",
     "description": "Dapesuom Small Mouse Pad is a strong alternative worth comparing directly against the top pick. Measure 8 x 6 inches, small size but plenty big enough for the mouse to move over the surface. The compact mouse pad has a smooth-gliding cloth surface made from natural, non-toxic material with high pressure-treated at 230of to enhanced precision and smooth tracking.\n\nSide by side with Logitech Studio Series Small Mouse Pad, the real difference worth noting is easy-cleaning surface is wipe off any dirt or debris.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Small mouse pad",

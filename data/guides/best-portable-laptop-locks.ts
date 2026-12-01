@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "232",
     "imageUrl": "https://m.media-amazon.com/images/I/41-X93oc2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YWS24QH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YWS24QH",
     "description": "Fits laptops with a 3x7mm security lock hole directly, or pairs with an anchor plate for devices without one.\n\nOn price, it comes in below I3C Laptop Cable Lock Hardware Security Cable Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Detailed model exclusion notes require checking against your exact laptop.",
     "specs": [
       "6.2 ft self-coiling cable, compresses to 4 in",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "28",
     "imageUrl": "https://m.media-amazon.com/images/I/41ziJlR1feL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN86RJVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN86RJVL",
     "description": "A self-coiling cable stretching to 6 feet and compressing to just 4 inches, paired with an anchor plate for tablets and phones alongside a Standard-slot lock head for laptops directly. The 360-degree rotating stainless steel lock head applies to both use cases.\n\nOn the other side, Anchor plate still carries cosmetic residue risk on removal.",
     "specs": [
       "Self-coiling cable, 6 ft max, 4 in compressed",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "21",
     "imageUrl": "https://m.media-amazon.com/images/I/41c3aPaoP5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3RNWG7R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3RNWG7R",
     "description": "The lowest price among the self-coiling picks in this comparison, with the same 6-foot maximum stretch and 4-inch minimum coil size as its I3C sibling above. This version ships specifically with 2 keys for backup access.\n\nOn the other side, Less broad device coverage than the anchor-plate version above.",
     "specs": [
       "Self-coiling cable, 6 ft max, 4 in compressed",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "181",
     "imageUrl": "https://m.media-amazon.com/images/I/41-VA0B5cmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XFKCRQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XFKCRQC",
     "description": "23 feet with a double-lever push-button lock head for one-hand operation while traveling. Works on both Standard-slot laptops and slotless devices via an included adhesive plate.\n\nThe real tradeoff against that pick: Thicker cable means slightly more packed bulk than the self-coiling picks.\n\nOn the other side, Adhesive anchor still carries cosmetic residue risk.",
     "specs": [
       "5mm diameter cable, 30% thicker than standard braided cable",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "33",
     "imageUrl": "https://m.media-amazon.com/images/I/31a18CQh4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P",
     "description": "5mm audio port rather than adhesive, a real advantage for a device you're traveling with regularly since there's no residue risk from repeated attachment and removal. 7-meter cable and resettable combination lock pack together as a complete kit.\n\nOn the other side, Occupies the audio port while attached.",
     "specs": [
       "Audio-port anchor, no adhesive residue risk",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "56",
     "imageUrl": "https://m.media-amazon.com/images/I/21wh6b9wJwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L",
     "description": "Not a self-coiling design, but a lightweight full-size 5-foot cable at the lowest price in this entire comparison, worth including if you don't need self-coiling compactness and just want the cheapest reasonably portable option. The 360-degree head pivot and one-handed slider attach keep setup quick.\n\nOn the other side, Not a self-coiling design like the other portable picks here.",
     "specs": [
       "5 ft anti-shearing cable, not self-coiling",

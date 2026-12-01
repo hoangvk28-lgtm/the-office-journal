@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ov8tFLmKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGMB7NPS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGMB7NPS",
     "description": "3D Printer Stand with Filament Storage, 3D Printer Table with Cabinet is the top pick in this comparison. Turn one organized 3D printer stand into the center of your printing setup. This practical 3D printer cabinet keeps printing essentials neatly organized.\n\nAgainst Belalcin Heavy Duty 3D Printer Stand with Filament Storage, 3D Printer Table, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Turn one organized 3D printer stand into the center of your printing setup",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pSqgKMCXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2VLRVY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2VLRVY4",
     "description": "Belalcin Heavy Duty 3D Printer Stand with Filament Storage, 3D Printer Table is a strong alternative worth comparing directly against the top pick.\n\nSet next to 3D Printer Stand with Filament Storage, 3D Printer Table with Cabinet, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High load capacity & low vibration",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RDQzHx2+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HF7QQ32P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HF7QQ32P",
     "description": "3D Printer Stand Cabinet with Filament Storage, 3D Printer Table Sturdy Desk is a strong alternative worth comparing directly against the top pick. Built as a 3D printer stand, this 3D printer stand with filament storage features a reinforced metal frame and shock-absorbing desktop mat. This 3D printer table includes 2 ac outlets and 2 USB ports.\n\nAgainst 3D Printer Stand with Filament Storage, 3D Printer Table with Cabinet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Built as a 3D printer stand",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vmSxWJkyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMKGC1J4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMKGC1J4",
     "description": "MASHELLY 3D Printer Stand with Filament Storage is a strong alternative worth comparing directly against the top pick. 9\"w x 59\"h, offering a large work surface compatible with most machines. Engineered for reliability, our sturdy 3D printer stand features a solid metal frame that effectively absorbs vibrations and shocks.\n\n3D Printer Stand with Filament Storage, 3D Printer Table with Cabinet is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Spacious dimensions & generous capacity",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W1cFn2JqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVWT1GHX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVWT1GHX",
     "description": "Crafit 3D Printer Cabinet with 48 Spools Filament Storage Rack is the top-tier pick in this comparison. Integrated filament hub & multi-color ready - transform your workflow.\n\nGet a well suited view of every detail, which is the main thing that distinguishes this pick from 3D Printer Stand with Filament Storage, 3D Printer Table with Cabinet.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Spacious interior & verified compatibility - designed to house",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516DHJ7ErzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZFYBD6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZFYBD6B",
     "description": "ENOXEN 3D Printer Stand with Filament Storage is the best-value option in this roundup, priced lowest without a real capability gap. Unlike standard desks, our heavy duty 3D printer table absorbs mechanical vibrations. Sick of filament clutter overtaking your desk?\n\nSet next to 3D Printer Stand with Filament Storage, 3D Printer Table with Cabinet, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Say goodbye to wobble & ghosting",

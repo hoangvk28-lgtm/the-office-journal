@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "178",
     "imageUrl": "https://m.media-amazon.com/images/I/31TYK+4VFNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6Z7TX7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6Z7TX7T",
     "description": "A three-tier interior dedicates separate space to rings, earrings, bracelets, watches, and necklaces rather than one open compartment, with 8 hidden necklace hooks and protective pockets specifically preventing tangling, real organization a steel security box doesn't offer. A refined leather-wrapped finish suits a bedroom or dressing room aesthetically.\n\nFingerprint access pairs with a backup smart password pad for emergency use, and a built-in mirror inside the lid lets you select and check jewelry before wearing it. A separate travel jewelry case and removable storage tray add genuine flexibility for home or travel use.\n\nIncludes a built-in mirror and separate travel case, genuine added utility.",
     "specs": [
       "3-tier interior, 8 hidden necklace hooks, protective pockets",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "92",
     "imageUrl": "https://m.media-amazon.com/images/I/31YIDRq965L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRCY8K2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRCY8K2",
     "description": "A slide-away drawer system with removable jewelry dividers pops open at the press of a button for the selected drawer level, flexible organization for watches, rings, or other items. This is explicitly dual-rated as both a jewelry safe and a gun safe for pistols.\n\nTriple-access entry, biometric fingerprint, a digital keypad storing up to 30 codes, and backup keys, means no single point of failure. After 5 incorrect attempts, it auto-locks for 60 seconds, and USB rechargeable power avoids a dead-battery lockout, though the 18650 lithium-ion battery isn't included.",
     "specs": [
       "Slide-away drawer system, press-button opening",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "834",
     "imageUrl": "https://m.media-amazon.com/images/I/41J3CS4nopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPJHDZ2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPJHDZ2X",
     "description": "This is a general biometric safe rather than jewelry-specific, included honestly here since it's a strong option if you don't need dedicated tiered organization. 3 seconds stores up to 30 registered fingerprints, fast daily access.\n\n7 million possible combinations plus two emergency override keys cover recovery scenarios, and an illuminated keypad with silent mode supports nighttime access without disturbing others or announcing you're accessing jewelry.\n\nFastest confirmed fingerprint access, useful for quick daily jewelry retrieval.",
     "specs": [
       "General biometric safe, no dedicated jewelry compartments",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "412",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ze3nZUyLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LDLRLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LDLRLW",
     "description": "Also a general biometric safe rather than jewelry-organized, but 4 access methods, fingerprint, numeric keypad, emergency key, and Type-C external power, give it the most access redundancy among the non-jewelry-specific picks. Two 20mm solid locking bolts and a 42mm thick door back the physical security.\n\nA bright interior LED helps you see jewelry clearly when retrieving it, and a lower price than the Grimtron pick makes this a reasonable value alternative if dedicated tiered organization isn't a requirement.\n\nLower price than comparable biometric alternatives.",
     "specs": [
       "General biometric safe, no dedicated jewelry compartments",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "A felt-lined bottom is a genuine, if basic, nod toward jewelry protection, preventing scratches on stored pieces even without dedicated compartments. A removable shelf lets you separate jewelry from documents or cash, at the largest capacity among the non-jewelry-specific picks here.\n\nThree access methods, personal code, emergency key, or Type-C emergency power, cover recovery scenarios, and pre-drilled mounting holes let you actually anchor this rather than leave jewelry in an unmounted safe.",
     "specs": [
       "Felt-lined bottom, removable shelf",
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "A magnetic auto-locking door means jewelry stored here is never accidentally left in an unlocked box, since it secures itself the instant you close it. Reinforced solid steel construction with dual door locking bolts backs the physical security at a compact footprint.\n\nPre-drilled mounting holes with included bolts let you anchor it for real theft resistance, at the lowest price among the mountable steel boxes here, though without any jewelry-specific interior organization.\n\nLowest price among the mountable steel options here.",
     "specs": [
       "No dedicated jewelry compartments, general storage",
@@ -343,7 +343,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "17441",
     "imageUrl": "https://m.media-amazon.com/images/I/41rUL1UQtbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DDFQHVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DDFQHVP",
     "description": "A removable coin tray with 5 compartments actually works reasonably well for small jewelry items like rings or earrings, sorted into distinct sections rather than jumbled together, even though this box is marketed for cash and medication. The bottom space holds larger pieces or a jewelry pouch.\n\nThis is a portable lockbox rather than a mountable safe, so weigh it as a basic-privacy, budget option rather than genuine theft deterrence, at the lowest price in this entire comparison.",
     "specs": [
       "Portable, 5-compartment removable coin tray",
@@ -368,7 +368,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5aPFQ4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH68745",
     "description": "A USB-C interface supporting an external power bank means you're never locked out of jewelry you might need urgently, like before an event, over a dead battery. 71-inch steel reinforcement bolts and hidden hinges back the mounting, though this listing has no dedicated jewelry organization.\n\n61 inches of usable interior for a modest jewelry collection alongside other valuables.\n\nUSB-C emergency power backup ensures access to jewelry when needed urgently.",
     "specs": [
       "No dedicated jewelry compartments, general storage",

@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 392 Amazon ratings",
     "reviews": "392 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MYGQyCPSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ9G6F49?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ9G6F49",
     "description": "Included accessories use standard hole-spacing hooks rather than proprietary gaming-specific mounting, a genuine compatibility advantage since you can add off-the-shelf pegboard hooks later.\n\nThis clamp-on design's weight capacity is worth testing against realistic gaming accessory weights, headset hooks and controller charging docks are meaningfully heavier than typical office pegboard items.",
     "specs": [
       "Standard hole-spacing, clamp-on mount",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 392 Amazon ratings",
     "reviews": "392 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41L0K5UFHAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ9HJGLB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ9HJGLB",
     "description": "The same proven design and standard hole-spacing as the black variant, in white for a gaming desk aesthetic matching lighter color schemes.\n\nAesthetic gaming-desk-matching should be treated as a secondary consideration distinct from functional pegboard quality, this shares identical hole-spacing and weight capacity as the higher-rated black variant.",
     "specs": [
       "Standard hole-spacing, clamp-on mount",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 251 Amazon ratings",
     "reviews": "251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41cKMuT+q0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHRMN1CK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHRMN1CK",
     "description": "Explicitly marketed for gaming setups with genuine wall-mounting flexibility, adhesive or screw mounts, appropriate for a buyer wanting a larger 33x22-inch pegboard area than the compact clamp-on options.\n\nThis larger surface area gives more room for gaming-specific accessories, headset hooks and controller mounts, verify these use standard mounting rather than a proprietary system specific to this kit.\n\nThe standout detail is that larger 33x22-inch surface area than compact alternatives. Balancing that out, lower average rating than the compact PEGZONE picks.",
     "specs": [
       "33\" x 22\", explicitly gaming-marketed",
@@ -284,7 +284,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 367 Amazon ratings",
     "reviews": "367 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4159H0T34aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHMZNFB8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHMZNFB8",
     "description": "Cross-reference this against the foundational pegboard hole-spacing and material-quality research, the modular system's individual pieces should share consistent standard spacing across the kit.",
     "specs": [
       "Modular storage system, black finish",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,790 Amazon ratings",
     "reviews": "1,790 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51q0NC8hQPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NCZ53X9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NCZ53X9",
     "description": "Plastic pegboard panels have a different weight-capacity profile than metal alternatives, verify this against realistic gaming-accessory weights specifically, heavier headsets and charging docks may need a metal-based option instead.\n\nModular and expandable system. Both are worth keeping in mind before deciding.",
     "specs": [
       "Plastic modular panels, tan brown finish",

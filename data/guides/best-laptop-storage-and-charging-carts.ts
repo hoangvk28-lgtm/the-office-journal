@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "78",
     "imageUrl": "https://m.media-amazon.com/images/I/41gKt63zFUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B57QJ8QC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B57QJ8QC",
     "description": "Ships 95% assembled, attach the wheels, cord wrap, and handle, and combines charging with enclosed storage: independently locking front and back doors rather than an open shelf. The American-style ventilated steel frame manages heat across 20 devices charging at once, and built-in power strips plus smart cable management keep 20 cords from tangling.\n\n95% pre-assembled with genuine dual-door locking. That said, door/hinge security construction not independently confirmed.",
     "specs": [
       "20-device capacity, independently locking front/back doors",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "78",
     "imageUrl": "https://m.media-amazon.com/images/I/41e3qY1K4jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8QRFCGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8QRFCGV",
     "description": "Independent front and back locks with surge and ground protection carry over from the 20-device version, along with zig-zag cable dividers and star-pattern ventilation.",
     "specs": [
       "18-device capacity, single outlet draw",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/41dtuWkM1hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXLZXVCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXLZXVCT",
     "description": "6 inches, with a confirmed physical lock and key rather than a vaguely described enclosed cabinet, the most explicit locking mechanism in this whole comparison. Built-in surge protection shields devices from power fluctuation damage, and the ventilated panel manages heat during simultaneous charging.\n\nAn integrated power strip and cable system make setup plug-and-play, and two locking casters hold it stable once loaded.\n\nBuilt-in surge protection alongside the confirmed lock.",
     "specs": [
       "16-device capacity, confirmed lock & key",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41TXf-+ZgqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9X98YLZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9X98YLZ",
     "description": "5\"H, specifically for keeping power adapters and cables separated from the 16 charging devices above, a genuine storage differentiator most competitors skip. The open layout allows instant grab-and-return access, with adjustable removable dividers for larger devices.\n\nSoft padding on the shelf and dividers protects against scratches, and two of the four 360° casters lock for stability. No review history yet in our data pull, so weigh the lowest price in this comparison against that limited buyer feedback.\n\nThe standout detail is that dedicated bottom compartment keeps adapters/cables separate from devices. Balancing that out, no review history available yet.",
     "specs": [
       "16-device capacity + separate cable/adapter compartment (25.2×15×3.5 in)",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "3",
     "imageUrl": "https://m.media-amazon.com/images/I/414IVCsREhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GM4PVW9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GM4PVW9H",
     "description": "6 inches, with integrated power strips carrying both surge and ground fault protection for safer daily charging. Zig-zag cable routing plus 32 individual cable organizers keep cords manageable at this scale, and an open rack design allows quick visibility during device distribution.\n\nFour full-swivel wheels including two locking casters ease transport, and numbered slots simplify daily organization.\n\nNumbered slots and open rack design ease large-fleet distribution.",
     "specs": [
       "32-device capacity, up to 15.6\" screens",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "11",
     "imageUrl": "https://m.media-amazon.com/images/I/41H0UWGgsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZ7K2PVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZ7K2PVL",
     "description": "The open-back design here is deliberate: it allows superior airflow across 30 charging devices and stops bulky cables from blocking the rear door, while a built-in circuit breaker and grounding protection cover unsupervised overnight storage. It ships flat-packed for compact delivery before assembly.\n\nA middle-capacity option between the 16-20 device picks and the 32-device Plugsharge cart, with two locking casters keeping it stationary during use.\n\nOpen-back design prevents overheating and cable-blocking. Both are worth keeping in mind before deciding.",
     "specs": [
       "30-device capacity, open-back cooling design",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "10",
     "imageUrl": "https://m.media-amazon.com/images/I/418aSHA0QpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMFTKZGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMFTKZGY",
     "description": "This actually charges 32 devices across 30 padded bays plus 2 bonus outlets, while securely storing and locking 30 at a time, a genuine distinction between charging capacity and storage capacity most competitors blur together. 5W inches for screens up to 13 inches, with cable management slots in the dividers and dedicated charger baskets.\n\nFull assembly is required, but front and back doors both open completely for full access to devices and cabling. At the highest rating among 30-device picks here, it's the priciest option too, reflecting the dedicated dual-purpose design.",
     "specs": [
       "30 bays + 2 bonus outlets (32 charged, 30 stored/locked)",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "7",
     "imageUrl": "https://m.media-amazon.com/images/I/41SZ+jjaMCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5Z2FNPN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5Z2FNPN",
     "description": "3 inches, using a power-line management bar to organize cords and lock-and-key front and back doors for security during storage or transit. Two fixed and two swivel wheels keep it manageable and quiet even fully loaded.\n\nLargest capacity and screen support in this comparison.",
     "specs": [
       "36-device capacity, up to 16.3\" screens",

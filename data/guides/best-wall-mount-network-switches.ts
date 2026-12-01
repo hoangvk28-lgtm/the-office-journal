@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kV5XNYXoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PFYM5MZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PFYM5MZ",
     "description": "The GS308 packs 8 auto-negotiating Gigabit ports into a fanless metal case that supports desktop or wall mounting. Auto-MDI/MDIX detection means any standard Cat5e or Cat6 cable works without crossover cables.\n\n3az Energy Efficient Ethernet cuts idle-port power draw without touching throughput. There is no web interface at all here, this is a true plug-and-play unmanaged switch with zero configuration options.",
     "specs": [
       "8 Gigabit ports, fanless metal housing",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MZRiYMZjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD",
     "description": "The GS308E scales NETGEAR's Easy Smart management to 8 ports, with a cross-platform web GUI on Windows, Mac, or Linux rather than a Windows-only utility some competing managed switches require.\n\nUp to 64 VLANs, QoS, IGMP snooping, and port mirroring keep traffic organized, while auto DoS prevention, loop detection, and broadcast storm control add real stability protections, all in a rugged fanless housing running at 0 DBA.",
     "specs": [
       "8 ports, up to 64 VLANs",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bdq-5P3-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHK6N2H4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHK6N2H4",
     "description": "UGREEN's 10-port switch pairs 8 PoE+ ports with 2 Gigabit uplinks and 60W of total PoE budget, with intelligent power management that cuts ports in priority order from 8 down to 1 if total draw exceeds the budget, rather than failing unpredictably.\n\nA single button toggles between Standard, Port Isolation (VLAN), and Extend modes, the latter stretching PoE transmission up to 820 feet for security camera deployments. PoE Auto Recovery restarts unresponsive devices automatically in Extend mode.",
     "specs": [
       "8x PoE+ @60W + 2 uplinks",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nyBGJ-Y0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC",
     "description": "The GS308EP steps up from purely unmanaged with an Easy Smart web interface offering VLANs, QoS, port monitoring, and per-port PoE controls across 8 PoE+ ports with a 62W total budget, plus uninterrupted PoE that keeps power flowing during a switch reboot.\n\nIt targets small businesses that need basic network segmentation without a full managed-switch learning curve. The fanless metal design and desktop/wall-mount flexibility carry over from NETGEAR's unmanaged line.",
     "specs": [
       "8x PoE+ ports @62W, Easy Smart managed",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EjVOSYMLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A128S24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A128S24",
     "description": "1p/DSCP QoS and IGMP Snooping baked in even though the switch itself is otherwise unmanaged, useful for prioritizing video or voice traffic without a management interface.\n\nIt ships with a 3-year warranty and free technical support, and its metal casing supports both desktop and wall-mount placement. 3X flow control keeps data transfer reliable even on a saturated small network.",
     "specs": [
       "5 Gigabit ports, QoS + IGMP snooping",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lGbvu1FGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9JBTBZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9JBTBZB",
     "description": "This basic UGREEN switch offers 5 Gigabit ports with wide OS support across Windows, macOS, Linux, Android, and IOS, positioned for schools, homes, and small offices that just need to split one Ethernet drop into several without PoE.\n\n3/u/x/ab-compliant design keeps operation silent.",
     "specs": [
       "5 Gigabit ports, no PoE",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31H1ptrWezL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001QUA6R0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001QUA6R0",
     "description": "9 inches, the TEG-S50g is one of the smallest Gigabit switches available, with embedded GREENnet technology reducing power consumption automatically with zero management requirement out of the box.\n\nTRENDnet backs it with Lifetime Manufacturer Protection and NDAA/TAA compliance, and the 10Gbps switching capacity across 5 ports keeps data flowing smoothly despite the pocket-sized housing.",
     "specs": [
       "5 Gigabit ports, pocket-sized",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m3lB8222L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN",
     "description": "The TL-SG116 brings TP-Link's Gigabit unmanaged line to 16 ports in the same sturdy fanless metal case, rated for a 0 to 40 degree Celsius operating range that's wider than most desktop switches bother to publish.\n\n1p/DSCP QoS and IGMP Snooping carry over from the smaller models, giving basic multicast and voice/video prioritization without a management interface. Backed by the same 3-year warranty as the rest of the TP-Link SG line.",
     "specs": [
       "16 Gigabit ports, QoS + IGMP snooping",

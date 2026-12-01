@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,328",
     "imageUrl": "https://m.media-amazon.com/images/I/41f-9zIZ9rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CZOKOWI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CZOKOWI",
     "description": "IRIS USA's 'WeatherPro' line name directly signals genuine weather-focused design intent, and this pick's 32-quart capacity with letter/legal compatibility, backed by a strong review count, gives real confidence in its actual weathertight performance.\n\nOn price, it's actually priced above IRIS USA WeatherPro Portable File Box Organizer, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify specific seal spec on the current listing.",
     "specs": [
       "Genuine weather-focused product line",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "278",
     "imageUrl": "https://m.media-amazon.com/images/I/31xT22Ii6RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FVM5RNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FVM5RNL",
     "description": "8) is meaningfully lower than the 32-quart alternative above, worth weighing against its more compact 19-quart size if you don't need maximum capacity.\n\nOn the other side, Verify seal quality given the comparatively lower rating.",
     "specs": [
       "Weather-focused product line",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "10,611",
     "imageUrl": "https://m.media-amazon.com/images/I/41Xk9Q8zPPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKTMLGCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKTMLGCT",
     "description": "Honesty note: this Storex box is not specifically marketed as weathertight, included as a proven, high-volume alternative for buyers whose actual need is simply a secure, well-reviewed large box rather than a specialized weather-focused design.\n\nOn the other side, Verify current listing's water resistance details before outdoor use. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Large capacity, not weather-specific",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "3,133",
     "imageUrl": "https://m.media-amazon.com/images/I/41GQ8rqDXhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L",
     "description": "Honesty note: this is a standard IRIS USA file box, not part of the WeatherPro line, included as a budget comparison point since it lacks the dedicated weather-focused design of the WeatherPro picks above.\n\nThe real tradeoff against that pick: Not part of the dedicated weather-focused product line.\n\nOn the other side, Less suited to genuine outdoor exposure.",
     "specs": [
       "Standard IRIS USA line, not WeatherPro",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "574",
     "imageUrl": "https://m.media-amazon.com/images/I/31C0AH1punL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6FGSF7Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6FGSF7Z",
     "description": "This box's latching lid is more secure than a simple friction fit, a genuine partial-weather-resistance benefit even though it's not part of the dedicated WeatherPro line, at the largest capacity of any pick in this comparison.\n\nOn the other side, Clear plastic may yellow with UV exposure.",
     "specs": [
       "Latching lid, not dedicated weathertight line",

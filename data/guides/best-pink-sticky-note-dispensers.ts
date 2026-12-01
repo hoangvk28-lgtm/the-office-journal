@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21mo855iwEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D48GNBNG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D48GNBNG",
     "description": "MultiBey Pink Sticky Notes Memo Pad Holder Dispenser is the top pick in this comparison. Our practical sticky note dispenser features elegant pink clear body and gold accent, well suited as daily desk supplies organizer for office, home and school use, keeping your workspace neat with a cute aesthetic look. 3\" h, this pink note holder can store over 300 sheets of standard sticky notes.\n\nHeld up against Pink Rhinestone Sticky Note Dispenser 4x4 Inches, both cover the basics equally well, what actually separates them is you will receive 1 x pink post it holder only (memo pad not included).\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Practical sticky note dispenser features elegant pink clear body and gold accent",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417RvyCx47L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVJF2BH1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVJF2BH1",
     "description": "Pink Rhinestone Sticky Note Dispenser 4x4 Inches is a strong alternative worth comparing directly against the top pick. Our rhinestone sticky note dispenser features a sparkling, delicate rhinestone finish that adds a touch of elegance to any desk.\n\nAgainst MultiBey Pink Sticky Notes Memo Pad Holder Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Rhinestone sticky note dispenser features a sparkling",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317K6TXDxUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00I4HV3TS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00I4HV3TS",
     "description": "Post-it Note Dispenser is a strong alternative worth comparing directly against the top pick. This post-it note dispenser for pop-up post-it notes with a cat design comes with one pad 3 in x 3 in 45 sheets of post-it super sticky notes. Refilling your dispenser is a breeze with post-it pop-up notes, designed to pop up one at a time for quick and easy access.\n\nSet next to MultiBey Pink Sticky Notes Memo Pad Holder Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Cute cat pop up sticky note dispenser",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xEl50tE2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYJC3695?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYJC3695",
     "description": "Sticky Note Organizer with 2 Pads is the top-tier pick in this comparison. Holds up to 100 sheets of 3x3\" sticky notes to prevent messy stacks. Secure design keeps even the final note firmly in place, ensuring no wasted paper and easy access to every sheet, save long-term usage costs.\n\nHeld up against MultiBey Pink Sticky Notes Memo Pad Holder Dispenser, both cover the basics equally well, what actually separates them is slide open the top, replace pads in seconds, and snap shut.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Keep desks tidy & efficient",

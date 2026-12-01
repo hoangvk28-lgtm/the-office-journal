@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "15",
     "imageUrl": "https://m.media-amazon.com/images/I/41HHzqeEc8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7NMCMRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7NMCMRJ",
     "description": "Mixed AC outlets with 4 USB-A ports means this handles nearly any device combination, e-readers, laptops, iPads, without needing separate adapters for USB-only or AC-only devices. At 17\"L x 13\"W x 16\"H, the compact open design keeps a desktop or countertop from feeling overwhelmed while still fitting 10 devices with built-in cord management.\n\nMixes AC and USB ports for mixed device compatibility.",
     "specs": [
       "10-device capacity, AC outlets + 4 USB-A ports",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "114",
     "imageUrl": "https://m.media-amazon.com/images/I/31J2ipry4SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RLX1SGX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RLX1SGX",
     "description": "This is actually a 12-device charging station, not a true 10-device cart, but it's worth the honest inclusion: a one-point locking system with 2 grommet holes lets you charge devices while they stay locked inside, a security feature none of the true 10-device picks below confirm. A French cleat system means it mounts directly to a wall, freeing floor space entirely, with mounting hardware sold separately.\n\nInterior steel dividers keep Chromebooks, laptops, and tablets properly separated, and 12 cable management clips prevent tangling across all 12 devices.\n\nThe standout detail is that only pick allowing devices to charge while locked, via grommet holes. Balancing that out, not a true 10-device cart.",
     "specs": [
       "12-device capacity, wall-mountable (French cleat)",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "6",
     "imageUrl": "https://m.media-amazon.com/images/I/41lo7iUi6AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBTY77TX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBTY77TX",
     "description": "Detachable dividers accommodate a wide range of device sizes, including durable Toughbooks alongside standard laptops and Chromebooks, which most 10-device carts don't explicitly call out. Fully swivel casters with locking brakes make mobility easy while ensuring stable parking, and a side handle designed for user convenience keeps the cart easy to push even fully loaded.\n\nManufacturers claim it's quiet enough during transport to avoid disrupting a classroom or office in session.\n\nDetachable dividers explicitly fit ruggedized Toughbooks, not just standard laptops.",
     "specs": [
       "10-slot capacity, detachable dividers (fits Toughbooks)",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "3.0",
     "reviews": "1",
     "imageUrl": "https://m.media-amazon.com/images/I/41TETkhruLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS1XWJV6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS1XWJV6",
     "description": "A 10-port power strip with removable dividers and cord management clips backs this true 10-device open cart, with full-swivel, scratch-free wheels for silent rolling and two locking casters to keep it stationary when parked. The iron frame uses corrosion-resistant painting for a longer service life than an untreated steel frame.\n\nInstallation includes both written instructions and video walkthroughs, requiring only screws and a screwdriver. Only a single review in our data pull, making it our lowest-confidence true-capacity pick, worth comparing directly against the Pearington and 10 Slot picks above.\n\nTrue 10-device capacity with scratch-free silent-rolling wheels. Both are worth keeping in mind before deciding.",
     "specs": [
       "10-device capacity, 10-port power strip",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "3.4",
     "reviews": "2",
     "imageUrl": "https://m.media-amazon.com/images/I/41XixSE0NtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQPYHC5Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQPYHC5Y",
     "description": "The bottom shelf here adds genuine extra storage for a printer or other classroom materials, beyond just the 10 charging slots, a feature the other true 10-device picks don't include. Removable dividers adjust to fit larger laptops and tablets, with air circulation through the open design keeping devices cool while charging.\n\n61 lbs, it's lightweight for repositioning, with two locking casters among the four sturdy rotating wheels.\n\n61 lbs for easy repositioning.",
     "specs": [
       "10-device capacity, bottom shelf for extra storage",
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": "1.8",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/41lbtACY5-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQSK33PZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQSK33PZ",
     "description": "The lowest rating of any pick in this entire comparison, included for completeness but not a recommended pick given the confirmed low rating.\n\nWe're disclosing this directly rather than omitting a low-rated option that appeared in our confirmed data pull.\n\nMatching feature set to other true 10-device carts on paper.",
     "specs": [
       "10-device capacity, removable dividers, cord clips",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "2",
     "imageUrl": "https://m.media-amazon.com/images/I/31JCaSXpegL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4JTTXCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4JTTXCV",
     "description": "Actually a 16-device lockable cart rather than a true 10-device unit, included honestly for buyers open to more capacity plus real security, which none of the true 10-device picks below offer. Adjustable shelves and dividers accommodate different device sizes up to 14 inches, and it's tested to meet standards with UL safety certification, a genuine credential most budget carts in this comparison lack.\n\nAll-steel construction with anti-rust treatment and ventilated panels prevents overheating, while front and back locking doors with surge protection secure devices and equipment together.",
     "specs": [
       "16-device capacity, UL safety-certified",
@@ -366,7 +366,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "2",
     "imageUrl": "https://m.media-amazon.com/images/I/31KsimnGXKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG5QJ5NG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG5QJ5NG",
     "description": "Same UL-certified 16-device build as its sibling listing above, adjustable shelves and dividers, front-and-back locking doors with surge protection, all-steel anti-rust construction, priced a bit higher. Worth comparing current pricing and shipping speed before choosing between the two near-identical listings. Same locking design and UL certification as the similar sibling listing.",
     "specs": [
       "16-device capacity, UL safety-certified",

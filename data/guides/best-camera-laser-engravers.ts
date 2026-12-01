@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TC3qYfAAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVJG6C6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVJG6C6Y",
     "description": "A1 Pro 12W Mini Laser Engraver punches above its price tier. Smart software, AI-powered & free, carverall a1 pro 12w laser engraving machine includes cutlabx, free forever on computers, tablets, and phones. Trusted by 500,000+ creators, carverall a1 pro laser engraver machine includes 1-year warranty and lifetime tech support.\n\n58w power for heavy-duty engraving and cutting. 94-inch work area, well suited to dog tags, keychains, jewelry blanks, and bookmarks. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Smart software, AI-powered & free, carverall a1 pro 12w laser engraving",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TC3qYfAAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX2VCRWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX2VCRWQ",
     "description": "Carverall A1 Pro 10W Mini Laser Engraver doesn't just check boxes. Built-in HD camera is the core advantage of this precise mini laser engraver! Flexible operation of this laser engraver anytime, anywhere!\n\nIt doesn't stop there either. This laser engraver and cutter comes with a double-sided engraving board (cutting/engraving), ready to use out of the box. 58w power (no false labeling), a 10000mw class 1 laser product. That combination alone makes it worth a second look.",
     "specs": [
       "Built-in HD camera is the core advantage of this precise mini",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZDYrIoMQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5WQB4KX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5WQB4KX",
     "description": "There's a real reason Creality Falcon A1C 5W AI Laser Engraver made this list. Create stunning engravings in just a few clicks with falcon a1c's intelligent AI workflow.\n\n1 mm positioning accuracy, helping reduce setup time and improve engraving precision. Complete more projects in less time with engraving speeds up to 15,000 mm/min. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Create stunning engravings in just a few clicks with falcon a1c's",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41T7z3EU6jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5WTQNYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5WTQNYH",
     "description": "Dig into the spec sheet and Creality Falcon A1C 10W AI Laser Engraver holds up. Create stunning engravings in just a few clicks with falcon a1c's intelligent AI workflow.\n\n1 mm positioning accuracy, helping reduce setup time and improve engraving precision. Complete more projects in less time with engraving speeds up to 15,000 mm/min. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Create stunning engravings in just a few clicks with falcon a1c's",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516Rxu2mXEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZBMJ2N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZBMJ2N",
     "description": "What sold us on Creality Falcon2 Pro 60W Laser Engraver & Cutter is simple. Switch seamlessly between 60w, 40w and 22w laser output to match different materials and applications. 6w laser enables precise positioning and fine engraving.\n\nOn top of that, Work confidently with a fully enclosed class 1 design that minimizes laser exposure while improving smoke containment. The built-in HD camera provides accurate material positioning, live preview and batch engraving alignment, reducing setup time while improving production efficiency and engraving consistency. A strong contender once you look past the headline spec.",
     "specs": [
       "Switch seamlessly between 60w, 40w and 22w laser output to match",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51SOCGw+iJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5Y1N8D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5Y1N8D8",
     "description": "Creality Falcon2 Pro 60W Laser Engraver-Desktop Diode 240000mW Output doesn't just check boxes. Creality falcon2 pro 60w laser engraver power up to 240000mw, works of utility upgraded again! Creality falcon2 pro 60w laser engraver is equipped with a flame detector, dual wire limit switch, safety lock, emergency stop button, and laser detection cover five safety features.\n\nAdd to that Falcon2 pro 60w laser engraver machine is shipped in an over unit (80% assembled), you only need to spend 10 minutes or less to install and test the machine when you receive it. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Creality falcon2 pro 60w laser engraver power up to 240000mw, works",

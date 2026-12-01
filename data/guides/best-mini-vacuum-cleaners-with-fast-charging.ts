@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WtoZYBB5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B006LXOJC0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B006LXOJC0",
     "description": "Black+Decker, Dustbuster AdvancedClean Handheld Vacuum Cordless, Compact Home is the strongest all-around choice here. Cordless convenience - portable, rechargeable, lightweight for use around your home and in your vehicle. Multi-surface use removes hair, dirt, debris, and pet hair as stair vacuum for carpet, portable car vacuum, couch vacuum, furniture, and high-traffic areas.\n\nCompletely upgraded Car Vacuum, Portable Mini Cordless Cleaner lands in a similar spot overall, but the deciding factor between the two is compact design - easy to hold when in use and easy to store until you're ready to use again.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "#1 Brand in hand vacs**",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ho5C8p1uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS8GX4ZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS8GX4ZS",
     "description": "Completely upgraded Car Vacuum, Portable Mini Cordless Cleaner is a strong alternative worth comparing directly against the top pick. This car vacuum cleaner high power helps you easily clean various small corners, suitable for car interior, kitchen, sofa, windows and so on. This handheld mini vacuum is equipped with a digital display, let you monitor power consumption at any time.\n\nSet next to Black+Decker, Dustbuster AdvancedClean Handheld Vacuum Cordless, Compact Home, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Mini vacuum has a strong suction power",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B+KMpDMPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV4LYRF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV4LYRF7",
     "description": "Ego Car Vacuum Portable Cordless is a strong alternative worth comparing directly against the top pick. This mini car vacuum supports 15w+ standard type‐c fast charging and fully charges in just 3 hours, compatible with car charging for flexible power supply. More than a vacuum, this 4-in-1 tool integrates vacuuming, blowing, inflating, and deflating functions.\n\nWeighing only 1 lb, this compact car detailing vacuum is lightweight and easy to carry, a detail worth checking closely before choosing between this and Black+Decker, Dustbuster AdvancedClean Handheld Vacuum Cordless, Compact Home.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "126,000 rpm brushless motor, this handheld car vacuum delivers 22000pa ultra-strong suction to easily lift dirt",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e9V04eq6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KG2X2GZ",
     "description": "BLACK+DECKER dustbuster Cordless Handheld Vacuum is a strong alternative worth comparing directly against the top pick. #1 Brand in hand vacuums* - tackle messes big and small with convenient solutions that make cleaning easy by design. High performance - banish dirt and debris with high-powered suction that helps optimize performance.\n\nBlack+Decker, Dustbuster AdvancedClean Handheld Vacuum Cordless, Compact Home is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "#1 Brand in hand vacuums* - tackle messes big",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BD6jYezfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8LJD1MR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8LJD1MR",
     "description": "Car Vacuum Portable Cordless Handheld Vacuum Cleaner 4-in-1 Mini Cordless is a strong alternative worth comparing directly against the top pick. This cordless car vacuum cleaner comes equipped with multiple nozzles to meet all your needs. 8kpa suction power, easily picking up fine sand, dust, and small debris.\n\nSide by side with Black+Decker, Dustbuster AdvancedClean Handheld Vacuum Cordless, Compact Home, the real difference worth noting is the main unit weighs only 1 lb (461 g), comparable to a bottle of water.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "4-In-1 multi-functional mini vacuum cleaner",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418mGM-01+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBWGFWPZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBWGFWPZ",
     "description": "Sycoodeal Car Vacuum Cleaner, Mini Vacuum Portable Cordless, 25000PA Powerful is a strong alternative worth comparing directly against the top pick. The mini vacuum cleaner is equipped with four functions: suction, blowing, inflation and vacuuming. With cordless and foldable designs, this car vacuum comes with an elegant case, allowing you to neatly store all the accessories in one place.\n\nSet next to Black+Decker, Dustbuster AdvancedClean Handheld Vacuum Cordless, Compact Home, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Strong suction power",

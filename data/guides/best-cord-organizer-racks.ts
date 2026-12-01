@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eimG1nBLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJLMKX2Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJLMKX2Z",
     "description": "2 Pack 19 Slots Wall mountable Cable Hanger and Organizer, Cable Holder, Cable is our overall pick in this lineup. No more digging and untangling from the bin and minimize space. The wall mount cable hanger made made from very heavy gauge steel, electrophoresis black to prevent rust and corrosion, sturdy enough to last a very very long time and extremely.\n\nHeld up against 19 Slots Wall mountable Cable Hanger and Organizer, Cable Holder, Cable Organizer, both cover the basics equally well, what actually separates them is if you need a cable hanger with narrow enough slots consistent with for example USB c cable.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yUIfuKM0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4XDVKR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4XDVKR5",
     "description": "19 Slots Wall mountable Cable Hanger and Organizer, Cable Holder, Cable Organizer is a strong alternative worth comparing directly against the top pick. No more digging and untangling from the bin and minimize space. The wall mount cable hanger made made from very heavy gauge steel, electrophoresis black to prevent rust and corrosion, sturdy enough to last a very very long time and extremely.\n\nIf you need a cable hanger with narrow enough slots consistent with for example USB c cable, which is the main thing that distinguishes this pick from 2 Pack 19 Slots Wall mountable Cable Hanger and Organizer, Cable Holder, Cable.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513-9bvzgGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LZMSCVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LZMSCVR",
     "description": "8 Pack Heavy Duty Large 13-inch Extension Cord Storage Extendable Cable Ties is a strong alternative worth comparing directly against the top pick. A convenient and simple solution with our cable storage strap for organizing extension cable, hoses, rope, and more in the garage, shed storage, workstation, warehouse, home, camper, vehicle, RV, or boat. Made with industrial-grade polypropylene and nylon.\n\nEach unit measure at 5 1/2 inches in length, 2 inches in width, and 1/4 inches in height, which is the main thing that distinguishes this pick from 2 Pack 19 Slots Wall mountable Cable Hanger and Organizer, Cable Holder, Cable.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Convenient and simple solution with our cable storage strap for organizing extension cable",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ItHiucHrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6",
     "description": "INCHOR Cord Organizer for Desk is the most affordable pick here that still clears the capability floor for this category. Our cord organizer are super useful for organizing cables. This phone cord holder for desk comes with a strong 3m adhesive pad that can adhere to any smooth and clean surfaces at home or office, such as glass, plastic, metal or wood tables, desks and walls.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Cable holder for car",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314VHANJbRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXPDFM3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXPDFM3D",
     "description": "QiaoYoubang Wall Mount Cable Hanger Cable Rack Organizer Holder 11 Slots is a strong alternative worth comparing directly against the top pick. Made of quality cold rolled steel with power coated finishing.\n\n2 Pack 19 Slots Wall mountable Cable Hanger and Organizer, Cable Holder, Cable lands in a similar spot overall, but the deciding factor between the two is this cable holder's slots are curved upside and can prevent your cables falling off.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Cable holder is designed to hold patch cables",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bgYVWy3IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZ3GHM8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZ3GHM8N",
     "description": "Under Desk Cable Management Tray No Drill is a strong alternative worth comparing directly against the top pick. Cable management tray can be assembled in as little as 3 minutes or less-simply. Wire organizer under desk built-in soft rubber pads on the clamp protect your desk from scratches, so you will not damage your furniture or office.\n\n2 Pack 19 Slots Wall mountable Cable Hanger and Organizer, Cable Holder, Cable lands in a similar spot overall, but the deciding factor between the two is cord management under desk is made of high-quality carbon steel and holds about 15 lbs.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "No drill mounted",

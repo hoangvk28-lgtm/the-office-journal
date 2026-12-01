@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fyho-2g3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7",
     "description": "2 NVMe SSD Enclosure with Cooling Fan is the top pick in this comparison. Upgraded 40gbps nvme enclosure with fan experience superior heat management with the tbu405 pro. Usb4 nvme enclosure equipped with the certified intel jhl7440 chip, this 40gbps ssd enclosure offers dual-chip stability.\n\n2 nvme is tailor-made for high-end hardware, supporting m1/m2/m3 pro & max macbook, ipad pro, windows, and linux.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Upgraded 40gbps nvme enclosure with fan experience superior heat",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JHbCBZxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3",
     "description": "2 NVMe Enclosure (SSD Not Included) is a strong alternative worth comparing directly against the top pick. Unique heat dissipation design: features a unique double-sided fin design and a three-dimensional cooling system that delivers several times the heat dissipation efficiency of standard structures. Supports up to 8tb drives: this enclosure is compatible with drives up to 8tb, giving you ample space for work, gaming, and video playback anytime, anywhere.\n\n2 to USB adapter, making it ideal for travelling.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Unique heat dissipation design: features a unique double-sided",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NrjkgBHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS",
     "description": "SABRENT USB4 NVMe SSD Enclosure is a strong alternative worth comparing directly against the top pick. Blazing-fast usb4 performance: transfer files at up to 3,900 mb/s with usb4 or 2,700 mb/s with thunderbolt 3/4. Quickly install any pcie nvme ssd (2230/2242/2260/2280) with no tools needed.\n\n2 NVMe SSD Enclosure with Cooling Fan and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: works with thunderbolt 3, thunderbolt 4, usb4, and USB-C ports on windows and macos systems.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Blazing-fast usb4 performance: transfer files at up to 3",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OOGrV9TOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNRZLRMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNRZLRMK",
     "description": "Dual Bay Raid SSD Enclosure: 2280 M2 Hard Drive Enclosure with Clone Mode & is the priciest pick in this lineup. Durable aluminum, compact design: the sturdy aluminum casing offers superior heat dissipation and lightweight portability, ideal for professionals on the move. With 20gbps transfer speeds, it's well suited to large file handling, backups, and data-intensive tasks.\n\n2 NVMe SSD Enclosure with Cooling Fan and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: auxiliary USB-C input for high-capacity ssds: designed for demanding dual-drive setups, including 8tb and 16tb ssds.\n\nThis one is the right call if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Durable aluminum, compact design: the sturdy aluminum casing",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cdJHwT8ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083FQFGLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083FQFGLM",
     "description": "5 Inch SATA SSD HDD is a strong alternative worth comparing directly against the top pick. 5mm sata hdd and ssd. 1 gen2 output interface, the transfer speed can reach 10gbps with raid 0 mode.\n\n2 NVMe SSD Enclosure with Cooling Fan and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: support 4 raid format: normal (pm) / raid 0 (fast) / raid 1 (mirror/safe) / large (jbod), with this dual bay raid enclosure you can easily switch disks by raid mode switch.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This 2 bay hard drive raid enclosure supports 2.5 inch 7mm 9.5mm",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h6jo6yb3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4YS18KL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4YS18KL",
     "description": "5 Inch SATA SSD/HDD with RAID is the most affordable pick here that still clears the capability floor for this price tier. 5mm sata ssds and hdds. 5 inch hard drive reader supports 4 raid modes including raid 0 (fast), raid 1 (mirror/safe), large (jbod) and normal (pm).\n\n2 NVMe SSD Enclosure with Cooling Fan and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: the dual bay sata ssd hdd case caddy requires no tool or driver for set up, simply plug and play, streamline operation and time.\n\nThis one is the right call if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This 2 bay raid enclosure supports 2.5 inch 7mm/9.5mm sata ssds",

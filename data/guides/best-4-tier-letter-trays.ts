@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kzOarW2LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN1TZZ9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN1TZZ9W",
     "description": "WALI Desk File Organizer is the strongest all-around choice here. Wali desktop file organizer is crafted from thickened steel metal wire mesh, featuring dense small mesh to hold desk supplies steadily. Documents are organized by the vertical file folder organizer.\n\nSamstar 4 Pack Stackable Letter Paper Tray covers similar ground, though no complicated tools or tedious steps is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "All-in-one desk organizer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51h5kIoGcwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091HKXZYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091HKXZYQ",
     "description": "Samstar 4 Pack Stackable Letter Paper Tray is a strong alternative worth comparing directly against the top pick. Unique 4-tier stackable letter trays, can be easily stacked, giving you enough space to manage all your desk accessories. Made of lightweight mesh metal construction, with 4 rubber pads provided, prevent it from sliding or scratching your desk, sturdy enough to hold all kinds of your frequently used staffs.\n\nWALI Desk File Organizer covers similar ground, though no extra tools needed, just easily stack each trays in 1 minutes, then enjoy it! Is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Stackable unique design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X7Uq2lFLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJV37CDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJV37CDK",
     "description": "Marbrasse 4 Tier Paper Organizer Letter Tray is a strong alternative worth comparing directly against the top pick. Unique portable handle design which makes the paper sorter organizer very convenient to move and place where you need it. 4-Tier layered design and large capacity make the paper organizer become an ideal choice for managing all kinds of letter-size letters, paper, books, bills, etc.\n\nWALI Desk File Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "New upgrade design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NJTe99OoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRFCMY5Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRFCMY5Y",
     "description": "Gianotter 4-Tier Paper Organizer With Magazine Holder is a strong alternative worth comparing directly against the top pick. This desktop organizer features multiple storage compartments and a separate magazine holder, offering a variety of storage options to expand your desktop space. The paper tray organizer for desk is designed with an ergonomic layout, allowing you to easily locate and access files on your desk, making item retrieval more efficient.\n\nAgainst WALI Desk File Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Versatile storage",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AMQCwgkeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGYN5JFM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGYN5JFM",
     "description": "Lavatino Paper Organizer for Desk is a strong alternative worth comparing directly against the top pick. The handle design allows the file organizer to be easily moved to anywhere to meet your needs. The paper tray organizer is very suitable for magazines, files books, magazines, letters, mail and more.\n\nThe gap between this and WALI Desk File Organizer isn't in the essentials, it shows up in our store regard customer satisfaction as our biggest motivation.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Upgraded handle design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kYNV4efHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0741V4Z41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0741V4Z41",
     "description": "Mind Reader 4-Tier Paper Tray is a strong alternative worth comparing directly against the top pick. Opt for vertical storage with four roomy slide-out trays, well suited to files, mail, documents, folders, bills, and letters, decluttering your desk or counter. Equipped with rubber feet for secure placement, easily slide trays out without the organizer shifting, while also protecting surfaces from scratches.\n\nSet next to WALI Desk File Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Space-saving multi-tiered design",

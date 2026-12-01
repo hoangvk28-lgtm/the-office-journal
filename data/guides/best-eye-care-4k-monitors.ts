@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is our overall pick in this lineup. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nThe gap between this and ViewSonic VX3276-4K-MHD 32 Inch 4K UHD Monitor isn't in the essentials, it shows up in immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415tQAxmxeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SRDX1Z1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SRDX1Z1",
     "description": "ViewSonic VX3276-4K-MHD 32 Inch 4K UHD Monitor is a strong alternative worth comparing directly against the top pick. Seamlessly connect your laptops, pcs, and macs with versatile input options; this monitor features HDMI, displayport, and mini displayport, providing the compatibility needed for modern hardware and 4K media devices.\n\nAgainst Dell 27 Monitor S2725QS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Stunning 4K ultra HD entertainment: elevate your home cinema with this 32 inch",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MfqjD95cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1DZNL3H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1DZNL3H",
     "description": "SAMSUNG 27-Inch ViewFinity S7 (S70D) Series 4K UHD High Resolution Monitor is a strong alternative worth comparing directly against the top pick. With near-limitless hues, view a wider gamut of colors for stunning accuracy & details; hdr10 provides true-to-life color representation with deeper contrast for darker darks and brighter brights1. Featuring HDMI, dp, USB-a, and USB-b ports, connecting your peripherals is as straightforward as it gets; simplify your setup and enhance your productivity with convenient connectivity that ensures a seamless workflow.\n\nAgainst Dell 27 Monitor S2725QS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Discover the deeper details",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nT9cSejqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D51H96GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D51H96GD",
     "description": "Philips 27\" Computer Monitor 4K UHD IPS HDR Built-in Speakers is a strong alternative worth comparing directly against the top pick. Experience crisp, detailed visuals in 4K uhd (3840 x 2160) resolution, ideal for professional and recreational use. Panel technology provides wide viewing angles and delivers rich colors with excellent accuracy.\n\nSet next to Dell 27 Monitor S2725QS, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience crisp, detailed visuals in 4K uhd (3840 x 2160)",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DHbvptcvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL9RXRVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL9RXRVX",
     "description": "ViewSonic VA2756-4K-MHD 27 Inch 4K UHD Computer Monitor is a strong alternative worth comparing directly against the top pick.\n\nSet next to Dell 27 Monitor S2725QS, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 4K ultra HD display: elevate your home office with this 27 inch",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "Dell 27 Monitor S2725QC is a strong alternative worth comparing directly against the top pick. The improved comfortview plus reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. Keep your desk organized and clutter-free with a single USB-C cable (up to 65w power delivery).\n\nDell 27 Monitor S2725QS is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Low blue light",

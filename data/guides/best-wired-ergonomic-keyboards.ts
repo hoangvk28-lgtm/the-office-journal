@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "A split, fixed-angle keyboard with a padded wrist rest, plugging in over a single USB cable with no battery to manage.\n\nNo battery to charge or replace. On price, it's actually priced above X9 Wired Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Basic build materials at this price.",
     "specs": [
       "Wired USB connection",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "1,141 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41LVGOn5JLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G1WNS6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G1WNS6F",
     "description": "A one-piece curved keyboard at a low price point, plugging in over a single standard USB cable. As a one-piece design it avoids the inter-half cable question entirely, since there's only one cable to manage on the desk.\n\nOn the other side, No wrist rest included.",
     "specs": [
       "Wired USB connection",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,166 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51mIgAEAexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6",
     "description": "A split, backlit keyboard connecting over USB, combining the wired reliability of this guide's other picks with illuminated keys. It ships with a built-in cushioned palm rest, avoiding a separate accessory purchase.\n\nOn the other side, Backlighting has limited value for touch typists.",
     "specs": [
       "Wired USB connection",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "675 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51J8PEUgcWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084BP8T18?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084BP8T18",
     "description": "A premium mechanical ergonomic keyboard using Kailh tactile switches, wired for a consistent, low-latency connection appropriate for buyers who want mechanical feel alongside an ergonomic layout.\n\nThe real tradeoff against that pick: Highest price in this guide.\n\nOn the other side, Larger desk footprint than a compact wired keyboard.",
     "specs": [
       "Wired USB connection",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "280 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419u8a5c96L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMDJB6G2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMDJB6G2",
     "description": "A low-cost wired keyboard that includes an attached wrist rest out of the box, plugging in over a single standard USB cable with no battery or pairing to configure. Its lower price puts it near the X9 pick in this guide, but the included wrist rest is a small added value the X9 doesn't offer.\n\nOn the other side, No backlighting.",
     "specs": [
       "Wired USB connection",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": "3.4 stars from Amazon ratings",
     "reviews": "21 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kuxYbya+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXKJWH2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXKJWH2H",
     "description": "A wired keyboard combining backlit keys with a built-in wrist rest at a low price point, drawing power directly from the USB port so backlighting carries no battery-life tradeoff.\n\nOn the other side, Basic build materials at this price.",
     "specs": [
       "Wired USB connection",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "53 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yeJ-XPp7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F66LFC8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F66LFC8Q",
     "description": "A compact wired membrane keyboard with RGB lighting at the lowest price in this guide, plugging in over a single USB cable. It's a standard flat layout rather than a curved or split ergonomic frame, so buyers specifically seeking wrist-angle relief should treat this as a budget compact option rather than a true ergonomic pick.\n\nThe real tradeoff against that pick: Flat layout, not curved or split for ergonomic relief.\n\nOn the other side, Membrane switches rather than mechanical.",
     "specs": [
       "Wired USB connection",

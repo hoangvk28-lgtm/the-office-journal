@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3112nuvKQbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BS5C3HY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BS5C3HY",
     "description": "This injector's listing specifically states NDAA and TAA compliance backed by 3 years of TRENDnet Manufacturer Protection, the longest stated warranty in this comparison. 5Gbps over existing Cat5e or better cabling, meaning you don't need to run new cable to gain the speed upgrade.\n\nCompared to the Cudy pick below, this one adds NDAA compliance and a longer stated warranty at a higher price, a reasonable tradeoff for institutional buyers or anyone who values the extra warranty coverage.",
     "specs": [
       "Up to 30W, 2.5Gbps over Cat5e+",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31tzYFYBz9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQHV9GTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQHV9GTV",
     "description": "This injector's listing specifically states above Level 4 surge protection (4kV on both power and RJ45 lines) and Level 3 ESD protection up to 8kV, the most detailed protection spec sheet in this comparison. 6x lifespan are specifically built for sustained loads under continuous 24/7 operation.\n\nCompared to the TRENDnet pick above, this one costs $15 less while offering more detailed documented surge and ESD protection numbers, trading NDAA compliance for that specificity.\n\n5GbE tier without paying for NDAA compliance.",
     "specs": [
       "30W, 2.5GbE (802.3bz) full passthrough",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xY4c5vbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1C1GQCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1C1GQCZ",
     "description": "Its shielded RJ45 socket streamlines installation without complex configuration.\n\nCompared to the TRENDnet and Cudy picks above, this one is a first-party accessory from a specific major networking brand rather than a third-party generic unit, useful if brand-matched sourcing is a priority.\n\n5GbE injector for a UniFi or general networking setup.",
     "specs": [
       "Up to 30W, 2.5GbE via Gigabit LAN tech",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GA3l98oGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8WLF1SZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8WLF1SZ",
     "description": "This injector's listing specifically states support for 10/100/1000/2500Mbps Ethernet speeds at the lowest price in this comparison, with built-in protection against over-voltage, over-current, short circuit, and overheating. 3af/at compliance automatically provides the appropriate power to compatible devices.\n\n5Gbps speed and 30W power tier at roughly half the cost of the mid-range options, a reasonable choice for buyers prioritizing price over documented certifications.\n\n5Gbps PoE+ performance at the lowest price in this comparison.",
     "specs": [
       "30W, 10/100/1000/2500Mbps",

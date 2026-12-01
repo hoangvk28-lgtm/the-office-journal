@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+ZaOADbhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ83PN3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ83PN3G",
     "description": "This is UL classified for 2 hours at 1850°F, a notably longer duration than the 30-minute chests in this category, and separately ETL verified for 24 hours in up to 5 inches of water. Master Lock backs this with over a century of lock-making credibility.\n\nSix 1-inch door bolts, steel construction, a pry-resistant hinge bar, and bolt-down hardware give this real physical security alongside the fire rating, at a substantial 2 cu ft capacity for a full-size home safe.",
     "specs": [
       "2.0 cu ft, UL 2hr at 1850°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nPPyA9QPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08D6JLTXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08D6JLTXJ",
     "description": "This is a soft-sided fireproof organizer, not a rigid steel chest, built from double-layered silicone-coated fiberglass rated to withstand up to 2000°F and passing the UL94-V0/5VA flame retardant test, a high temperature figure for a fabric-based product.\n\n2\"x10\" size fits both letter and legal files alongside CDs, USBs, and passports. It collapses flat for storage when not in use, a real space-saving advantage over a rigid box.",
     "specs": [
       "15.55\"x12.2\"x10\", fits letter and legal files",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q4Dj-+dCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTJWWDQZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTJWWDQZ",
     "description": "This hard-shell design is a genuine step up from soft fireproof bags, combining thickened silicone-coated fireproof insulated cotton with a rigid outer shell that passed the UL94-V0/5VA flame retardant test. The 13-pocket accordion folder inside organizes documents by category rather than leaving them loose.\n\nA built-in combination lock (no keys needed) and double metal zippers secure the contents, and the expandable 3\"-to-4\" thickness accommodates a laptop alongside standard letter and legal files.",
     "specs": [
       "15.5\"x11.5\"x3\" (expands to 4\"), hard-shell",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xzFNOAeLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK",
     "description": "This organizer's headline claim is a high 5200°F temperature tolerance across 8 fireproof layers including an aluminum foil lining that resists melting at high heat, a notably aggressive spec for a soft-sided product.\n\n1\" interior uses a multi-layer design with 8 passport mesh bags, 16 card slots, 4 USB pockets, and 7 folder layers, and a combination lock secures the waterproof-zippered exterior without requiring keys.",
     "specs": [
       "15\"x11\"x4.1\", 8 fireproof layers",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M7+ORMEuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "1 and is built around fire resistant box, positioning it for combination buyers specifically.\n\nADVANCED FIRE PROTECTION is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for combination, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "6.3 x 15.3 x 12.1 dimensions",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "5 and is built around fire and flood protection for essential papers:, positioning it for combination buyers specifically.\n\nDESIGNED FOR IMPORTANT DOCUMENT STORAGE is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for combination, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "14.3 x 15.5 x 13.5 dimensions",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413ZyU3I2ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT6VKTMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT6VKTMN",
     "description": "0 Cub Large Fireproof Safes for Home Use, Digital Security Safe Box Fireproof Waterproof and is built around fire safe box for home, positioning it for combination buyers specifically.\n\nALL STEEL STRUCTURE & THICKENED DOOR is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for combination, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "FIRE SAFE BOX FOR HOME",

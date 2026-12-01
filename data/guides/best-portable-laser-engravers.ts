@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518TXRC1-mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZVL2WWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZVL2WWK",
     "description": "At roughly 1kg and 157mm x 157mm x 167mm, the TS1 is small enough to carry in a backpack or store in a desk drawer between uses, and its fully enclosed acrylic housing means it travels without exposed laser optics that need protecting in transit. Setup is plug-and-play with no assembly beyond unboxing.\n\n1mm positioning accuracy across an 80mm x 80mm bed, tuned for detail engraving rather than cutting, and control runs through the MKSLaser Bluetooth app so a laptop isn't required on the go.",
     "specs": [
       "3W adjustable laser, ~1kg, 157x157x167mm enclosed housing",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mIjth8adL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TQXYLZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TQXYLZX",
     "description": "The LP2 is handheld, not just small: its galvo-based design lets it engrave directly on an object's surface by hand rather than requiring the object to be placed inside a fixed bed, useful for engraving items too large or oddly shaped to fit a standard machine. A rotary roller accessory extends that to cylindrical objects like tumblers, switching between cylinder, slab, and trolley modes.\n\n05mm spot at up to 2K resolution handles fine detail. It engraves paper, wood, leather, and coated metal, and cuts thin wood and paper, but explicitly cannot engrave bare or shiny metal.",
     "specs": [
       "Handheld galvo laser, 0.05mm compressed spot, 2K resolution",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41f6juQ6aoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2LKL293?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2LKL293",
     "description": "The L4Ultra runs on a plug-in battery rather than requiring a constant wall connection, making it field-portable for marking jobs done away from an outlet, a use case none of the other machines in this lineup are built for. A built-in protective shield with a safety switch and a 5\" HD touchscreen with dual red-light preview handle setup without a connected laptop.\n\nIts independent operating system targets fast, clear marking specifically, rated for a 5x speed boost on metals like cans and stainless steel compared to standard marking cycles. It supports external data import for dynamic variable marking, serial numbers, QR codes, barcodes, and date and time stamps, aimed more at product marking and traceability than craft engraving.",
     "specs": [
       "10W laser marking, plug-in battery for field use",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gUcBK6MSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHCZF4L6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHCZF4L6",
     "description": "5\" touchscreen and AlgoOS system, no computer required at all, drawing, typing, or uploading a design and engraving directly from the screen, which matters for portable use where a laptop isn't always practical. Over 160 built-in templates and step-by-step on-screen tutorials are aimed specifically at beginners working without a desktop LightBurn setup.\n\nPower (50-100%) and speed (100-300mm/s) adjust directly on the touchscreen, and it connects over USB-C, Wi-Fi, phone, or Mac and Windows if a computer connection is wanted later. It's rated across 300-plus materials and built to Class 1 safety standards with an auto-pause lid, password lock, and real-time alerts.",
     "specs": [
       "10W laser, 3.5in touchscreen, fully offline AlgoOS operation",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LrT3wD8jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTYV6LBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTYV6LBX",
     "description": "The T1's frame folds flat for storage and transport, a genuine space-saver over the rigid frames most engravers in this comparison use, while still delivering a 7W diode output strong enough to cut thin basswood across multiple passes. 01mm accuracy when unfolded and set up.\n\nSmartphone app control handles simple portable jobs directly from a phone, while LightBurn and GRBL support cover more advanced work once back at a desk. The 200mm x 150mm bed covers small signs, leather patches, and coasters, sized appropriately for its portable, foldable format.",
     "specs": [
       "7W diode, foldable aluminum alloy frame",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418htbyGRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM",
     "description": "2W infrared laser in one unibody frame, covering more material types than a single-laser portable machine. The fully enclosed Class 1 housing means no goggles are required for normal operation, useful when working in shared or unfamiliar spaces.\n\n1mm even after being packed and unpacked. The AtomStack app includes a 1000-plus material library with automatic accessory recognition.",
     "specs": [
       "5W diode + 1.2W infrared, 3kg, Class 1 enclosed",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tvvnhtgvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQBD23H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQBD23H",
     "description": "The S1 is the lightest budget option in this lineup at 2kg, built from industrial-grade aluminum alloy in a compact 250mm x 250mm x 162mm frame that arrives 99% preassembled, needing only a one-minute laser head installation before first use. That low setup friction matters for a machine meant to move between locations rather than sit permanently in a shop.\n\n01mm repeatable positioning accuracy and up to 10,000mm/min engraving speed on a 130mm x 130mm bed. It ships with the free Acmerstudio software but also supports other popular engraving programs for buyers who prefer a different workflow.",
     "specs": [
       "2500mW diode, 24W machine output, 2kg",

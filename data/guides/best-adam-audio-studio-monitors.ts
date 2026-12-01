@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iFVB0NizL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BKVY3J1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BKVY3J1",
     "description": "ADAM Audio T5V Studio Monitor is the top pick in this comparison. High resolution audio designed in berlin, the hps waveguide and u-art tweeter combine to deliver detailed sound across the high frequency spectrum. Adjustable to fit your room, a beveled cabinet with a rear-firing bass reflex port allows placement anywhere, even with limited space.\n\nADAM Audio D3V Active Desktop Studio Monitor Speakers lands in a similar spot overall, but the deciding factor between the two is plug and play it loud - multiple analog connections give you the flexibility to integrate various soundcards and home audio devices.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Transformative feedback for recording, producing, or mixing",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31h1e6dXxUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG9Z58CV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG9Z58CV",
     "description": "ADAM Audio D3V Active Desktop Studio Monitor Speakers is a strong alternative worth comparing directly against the top pick. Bring adam audio sound quality to your desk with the fully active d3v monitoring system. 5” aluminum woofers and ferrite magnet systems driven by 80 w amplifiers.\n\n5” d-art (desktop accelerated ribbon tweeter) for the same precise and unfatiguing high-frequency reproduction that adam audio’s established monitors are known for is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Bring adam audio sound quality",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313EaGC4K1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079BBF66V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079BBF66V",
     "description": "ADAM Audio T7V Studio Monitor is a strong alternative worth comparing directly against the top pick. High resolution audio designed in berlin, the hps waveguide and u-art tweeter combine to deliver detailed sound across the high frequency spectrum. Adjustable to fit your room, a beveled cabinet with a rear-firing bass reflex port allows placement anywhere, even with limited space.\n\nADAM Audio T5V Studio Monitor lands in a similar spot overall, but the deciding factor between the two is plug and play it loud - multiple analog connections give you the flexibility to integrate various soundcards and home audio devices.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Transformative feedback for recording, producing, or mixing",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gTWasRo9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGBMCJXZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGBMCJXZ",
     "description": "ADAM Audio D3V Active Desktop Studio Monitor Speakers is a strong alternative worth comparing directly against the top pick. Bring adam audio sound quality to your desk with the fully active d3v monitoring system. 5” aluminum woofers and ferrite magnet systems driven by 80 w amplifiers.\n\n5” d-art (desktop accelerated ribbon tweeter) for the same precise and unfatiguing high-frequency reproduction that adam audio’s established monitors are known for, a detail worth checking closely before choosing between this and ADAM Audio T5V Studio Monitor.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Bring adam audio sound quality",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412m+N4JLwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CZXC1PL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CZXC1PL",
     "description": "Adam Audio Professional T-Series T5V 5\" 70W 2-Way Active Nearfield Monitor is a strong alternative worth comparing directly against the top pick. Adam audio t5v (pair), power cords, quick start guide, 5-year warranty, and 2 h&a 15' XLR microphone cables for immediate studio integration. Experience pristine audio clarity with the t5v's u-art tweeter and polypropylene woofer, delivering detailed and accurate sound reproduction.\n\nSide by side with ADAM Audio T5V Studio Monitor, the real difference worth noting is hear every nuance from 45hz to 25khz, ensuring a flat and reliable response for critical mixing and mastering decisions in your studio.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Adam audio t5v (pair), power cords, quick",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vHcurgdbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087NC73NZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087NC73NZ",
     "description": "ADAM Audio T8V Studio Monitor is a strong alternative worth comparing directly against the top pick. Louder and lower - the t8v is designed around the same technology, features and build quality as its smaller siblings, the adam audio t5v and t7v, but with even more power. Extend your low end, with its bass extension that reaches 33 Hz, the t8v is well suited to bass-heavy use cases.\n\nWhether creating bass-intense music like edm, hip hop or scoring film or: the t8v with its industry-leading bass extension that reaches 33 Hz will perfectly satisfy your need for a defined bass reproduction, which is the main thing that distinguishes this pick from ADAM Audio T5V Studio Monitor.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Louder and lower - the t8v",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iIDPx6E9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XD6RKGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XD6RKGS",
     "description": "ADAM Audio A7V 7-inch Powered Studio Monitor is the priciest pick in this lineup. Powered studio monitor with 7\" LF driver.\n\nSet next to ADAM Audio T5V Studio Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Powered studio monitor with 7\" LF driver",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dq0yR6yEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXMBSVBV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXMBSVBV",
     "description": "ADAM Audio AMS-T8V T8V 8-inch Studio Monitor Black Pair Bundle with OnStage is a strong alternative worth comparing directly against the top pick. Louder and lower - the t8v is designed around the same technology, features and build quality as its smaller siblings, the adam audio t5v and t7v, but with even more power. Extend your low end, with its bass extension that reaches 33 Hz, the t8v is well suited to bass-heavy use cases.\n\nThe gap between this and ADAM Audio T5V Studio Monitor isn't in the essentials, it shows up in whether creating bass-intense music like edm, hip hop or scoring film or: the t8v with its industry-leading bass extension that reaches 33 Hz will perfectly satisfy your need for a defined bass reproduction.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Louder and lower - the t8v",

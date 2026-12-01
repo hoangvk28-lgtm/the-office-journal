@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is our overall pick in this lineup. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nThe gap between this and BenQ MA320UG 32” 4K 120Hz Nano Gloss Monitor for Mac isn't in the essentials, it shows up in immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VAvrHrSGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV56DVF1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV56DVF1",
     "description": "BenQ MA320UG 32” 4K 120Hz Nano Gloss Monitor for Mac is a strong alternative worth comparing directly against the top pick. Experience 4K at 120hz for smoother motion and faster on-screen response making everything feel more precise. Connect via thunderbolt 4 daisy chain to extend your mac workspace, and switch between two computers instantly with smart kvm for a smoother creative flow.\n\nDell 27 Monitor S2725QS is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Mac colors in fluid motion",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EKJrYFTZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT441B25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT441B25",
     "description": "BenQ PD3225U 32 Inch 4K IPS Black UHD Thunderbolt Monitor for MacBook is the premium option here, positioned above the rest on price. W 2000:1 contrast ratio: enjoy unrivaled depth and contrast with the 2000:1 ips black technology. 32\" 4K monitor features pantone validated and calman verified color accurate technology.\n\nHeld up against Dell 27 Monitor S2725QS, both cover the basics equally well, what actually separates them is sleek display management and easy brightness control right from your mac.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "W 2000:1 contrast ratio: enjoy unrivaled depth and contrast with the 2000:1 ips black technology",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nipMSKM+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NF4FVKR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NF4FVKR",
     "description": "709 & SRGB is a strong alternative worth comparing directly against the top pick. 5\" 4K uhd (3840x2160) ips display, offering exceptional image precision for designers and creative professionals, ensuring every detail is sharp and vibrant. 709 coverage, coupled with calman verified and pantone validated certifications, guaranteeing industry-standard color accuracy for your projects.\n\nAgainst Dell 27 Monitor S2725QS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience stunning detail on the 31.5\" 4K uhd (3840x2160) ips display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41REiolwg0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFD2Q8F1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFD2Q8F1",
     "description": "BenQ RD320U 32” 4K 3840x2160 Programming Monitor with 2000:1 Contrast Ratio is a strong alternative worth comparing directly against the top pick. Featuring a low reflection property to minimize distractions, delivering unparalleled clarity for peak performance. Benq's advanced coding modes deliver clear fonts and better code differentiation, reducing eye strain.\n\nDell 27 Monitor S2725QS is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Nano matte panel",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xEkLuh75L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BS4R8YDJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BS4R8YDJ",
     "description": "BenQ PD2706U Mac-Ready Monitor 27” 4K UHD is a strong alternative worth comparing directly against the top pick. 709 with delta e 3 accuracy on an ips panel, and pantone, pantone skintone validated & calman verified. With 90w USB-C to synchronizes images, videos, data seamlessly, and charge your mac devices all-in-one cable.\n\nWeighing this against Dell 27 Monitor S2725QS, benq iccsync can be done within one second through the benq display pilot ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Covers 95% p3",

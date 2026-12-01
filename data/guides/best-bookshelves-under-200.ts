@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dOsQcGbxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTT1K2SR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTT1K2SR",
     "description": "This bookshelf's stated 350 lb weight capacity, backed by a thickened base, is the highest in this comparison, engineered for a substantial book collection rather than just a taller frame with the same underlying capacity as cheaper picks.\n\nIts elegant brown-finished pattern elevates the aesthetic well beyond a purely functional industrial frame, and the waterproof, scratch-resistant MDF construction means it holds up to daily wear without the maintenance concerns of untreated wood.\n\nBest for buyers who want the highest weight capacity in this comparison for a substantial book or collectible collection.",
     "specs": [
       "31.5\"L x 11.81\"W x 74.8\"H, 6 tiers",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bN6e0GdoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN8FM2RB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN8FM2RB",
     "description": "This is the only pick in this comparison specifically designed to fit a 90-degree corner, turning unused wall space into functional storage rather than requiring a straight wall section like every other pick here.\n\nIts 4-tier open shelves above combine with a doored cabinet below for hidden storage, and the hand-finished wood grain texture with classic barn-style door details and vintage-inspired metal handles gives it a distinctive farmhouse character.\n\nBest for buyers who specifically want to utilize an unused room corner rather than requiring straight wall space.",
     "specs": [
       "74\" tall, L-shaped corner fit, 4 open shelves + doored cabinet",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ysb1NPOPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ8D3QXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ8D3QXS",
     "description": "For buyers exploring this $200-ceiling comparison who want a corner-fitting bookshelf at meaningfully less than the FINETONES pick, this IRONCK corner unit combines a 5-tier open shelf rack with 2 smooth-gliding drawers for enclosed storage.\n\nIts 90-degree corner design maximizes floor space the same way the pricier FINETONES pick does, and the semi-open modern minimalist style suits contemporary decor, though its stated 110 lb total capacity is notably lower than the straight-frame picks in this comparison.\n\nBest for buyers who want corner-fitting space efficiency with drawer storage at meaningfully less than the pricier corner pick.",
     "specs": [
       "70.87\" tall, corner design, 5-tier shelf + 2 drawers",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51iqhxKQjtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTMLWLNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTMLWLNL",
     "description": "Rounding out this comparison at the lowest price, this Loomie pick's transparent glass doors and unique dual-purpose reading nook cabinet remain the only genuine dust-free display solution here, at meaningfully less than the corner or high-capacity straight picks above.\n\nIts 80 lb per-shelf capacity actually exceeds the per-shelf rating of some pricier picks in this comparison, and the modern fluted design distinguishes it from the industrial and farmhouse aesthetics elsewhere.\n\nBest for buyers who want genuine glass-door dust protection and a unique reading nook feature at the lowest price in this comparison.",
     "specs": [
       "30.71\"W x 19.68\"D x 78.74\"H, 5 tiers with glass doors",

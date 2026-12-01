@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "329",
     "imageUrl": "https://m.media-amazon.com/images/I/41StVO0JWOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP",
     "description": "16384 pressure levels puts this well ahead of basic active-pen devices for anyone doing real sketching alongside note-taking, with the pen included in the listed price.\n\n95\" for one main reason. Highest pressure sensitivity in this comparison. 95\", which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, More expensive than the other options here.",
     "specs": [
       "16384 pressure levels",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "180",
     "imageUrl": "https://m.media-amazon.com/images/I/31dwpvU+C7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2SHL3DH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2SHL3DH",
     "description": "Same 16384-pressure-level pen included in the price, listed as a separate bundle at a higher cost, verify accessory differences on the current listing before choosing this over the cheaper option above.\n\nOn the other side, Costs more than the other XPPen listing with a slightly lower rating.",
     "specs": [
       "16384 pressure levels",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,889",
     "imageUrl": "https://m.media-amazon.com/images/I/31djMiO0-jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCDRFJQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCDRFJQG",
     "description": "On the other side, Not built for pressure-sensitive sketching the way the higher-priced XPPen options are.",
     "specs": [
       "Pen included in price",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "671",
     "imageUrl": "https://m.media-amazon.com/images/I/41PJ-F0w37L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BG2T9SGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BG2T9SGV",
     "description": "The pen here is battery-free, using electromagnetic resonance rather than an internal battery, one less thing to charge or lose track of, with the pen included in the price.\n\nThe real tradeoff against that pick: Slightly lower rating than the XPPen Note Plus.\n\nOn the other side, Slightly lower rating than the XPPen Note Plus.",
     "specs": [
       "Battery-free electromagnetic pen included",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "The highest-end device in this comparison; check the current listing carefully for exactly which pen tier is bundled, since Amazon offers multiple pen options at different price points for the Kindle Scribe lineup.\n\nOn the other side, Pen tier bundled can vary, confirm on the current listing before assuming premium pen features are included.",
     "specs": [
       "Color E Ink display",

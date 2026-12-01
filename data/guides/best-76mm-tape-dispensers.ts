@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419MhmfZ+QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C84DZF2N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C84DZF2N",
     "description": "Solid Iron Desktop Tape Dispenser is the strongest all-around choice here. 3 Mounting options (suction cups, screws, double-sided tape) for convenient installation wherever needed.\n\nSide by side with Business Source Standard Desktop Tape Dispenser, the real difference worth noting is extremely durable heavy-duty iron construction built to withstand intensive industrial use.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Accommodates 3-inch cores and dispenses tapes",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eET+FGCTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0030FG560?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0030FG560",
     "description": "Business Source Standard Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. Designed for standard 1/2\" or 3/4\" tape rolls with 1\" core. Made of sturdy, high-impact plastic with a weighted, nonskid base.\n\nSolid Iron Desktop Tape Dispenser, 3/4\" W x 108' l with 1\" core ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Designed for standard 1/2\" or 3/4\" tape rolls with 1\" core",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is the best-value option in this roundup, priced lowest without a real capability gap. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nSolid Iron Desktop Tape Dispenser.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Classic tape dispenser",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419qMkaVy6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYPDBFBH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYPDBFBH",
     "description": "Sooez Weighted Tape Dispenser is a strong alternative worth comparing directly against the top pick. No more boring industrial-style, multiple colors available to match your desk. Built-in storage compartment holds scissors, pens and other supplies to save your searching time and tidy up your desk.\n\nSolid Iron Desktop Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Add style to your workflow",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OL5GeNWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPMYJ132?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPMYJ132",
     "description": "By Excell Twin Premium Wide Metal Multi-Roll Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. Multi-track tape dispenser with extra wide, anti-rust blade to reduce working time from aligning the tape end with cutting edge. Steel desktop tape dispenser that comes with suction cup feet to secure the dispenser to a work surface for a no slipping guaranteed stability.\n\nSolid Iron Desktop Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Multi-track tape dispenser with extra wide",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sx6RrRzyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP9RZPKY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP9RZPKY",
     "description": "By Excell Triple Premium Extra Wide Metal Multi-Roll Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. High-quality multi-track tape dispenser with extra wide, anti-rust blade to reduce working time from aligning the tape end with cutting edge. Safe serrated blade used to cut the tape comes with a safety guard which can be manually pushed up to cover the blade.\n\nSolid Iron Desktop Tape Dispenser, holds 5 inches in maximum outside roll diameter so it works great for office supply tapes ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "High-quality multi-track tape dispenser with extra wide",

@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "5,076",
     "imageUrl": "https://m.media-amazon.com/images/I/41PdCI0nCgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T6P8LB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T6P8LB6",
     "description": "On price, it comes in below Vaultz File Organizer Storage Box, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Mid-range price, not the cheapest option.",
     "specs": [
       "Confirmed file rails"
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41vOA84B1YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000GP0Z6I",
     "description": "The highest price in this comparison, from Vaultz, a brand known for more structurally reinforced storage products, at specific dimensions for letter-size files.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "14 x 7 x 12.19 in, letter size",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "3,139",
     "imageUrl": "https://m.media-amazon.com/images/I/41GQ8rqDXhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L",
     "description": "On the other side, Slightly lower rating than the Pendaflex option.",
     "specs": [
       "Letter file, portable handle"
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31VVX+PgVwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D92V2XZT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D92V2XZT",
     "description": "A transparent design so you can see file contents at a glance, from an established office-supply retailer.\n\nThe real tradeoff against that pick: No review history available yet on this specific listing.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Clear plastic, letter size",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/317LJOZfFQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V",
     "description": "The cheapest option in this comparison, still supporting letter-size hanging files, from Staples.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Letter size hanging file support",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qYl-a+1US._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CHBGVF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CHBGVF7",
     "description": "Life-Mate Badge Holder is our overall pick in this lineup. 1 Clear id window (front) + 1 security button and 2 secure card slots one of them is a non-full card slot (back). The id holder is made of durable PU leather (linen finish) while the lanyard is made of durable polyester.\n\nThe gap between this and 2 Pcs Genuine Leather ID Badge Holder Vertical Double-Side Clear Card Holder isn't in the essentials, it shows up in the lanyard and the carabiner badge reel with clip can offer some ways to fasten your badge holder.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Badge holder structure",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4140Bqo2CJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2V3X69R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2V3X69R",
     "description": "2 Pcs Genuine Leather ID Badge Holder Vertical Double-Side Clear Card Holder is a strong alternative worth comparing directly against the top pick. Genuine leather material is softer and more durable, and the edges are finely stitched to protect your cards from fading, scratching, or losing. The id badge holder features a vertical layout and double-sided transparent windows that provide visibility and scalability, the card can be conveniently used without the need to remove it from the holder.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Reliable material",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oLJX2JPkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7BBTB19?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7BBTB19",
     "description": "Wisdompro ID Badge Holder and Breakaway Safety Lanyard is a strong alternative worth comparing directly against the top pick. High-quality oxford cloth & PVC badge holder with 23 inches heavy duty 6mm round cord & metal clip lanyard make it will be long-lasting. The neck lanyard with safety breakaway buckle at the end will release quickly when the lanyard is pulled or snagged by accident.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "High-quality oxford cloth & PVC badge holder",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pYJtHKDzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08F4457FC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08F4457FC",
     "description": "2 Pack Badge Holders and Heavy Duty Retractable Reel Clips Set is the best-value option in this roundup, priced lowest without a real capability gap. The badge holder is made of premium PU leather, upgraded and reinforced construction makes it more sturdy and durable.\n\nLife-Mate Badge Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Badge holder is made of premium PU leather, upgraded",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kt9-jnV2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H18JBV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H18JBV9",
     "description": "PU Leather ID Badge Holder is a strong alternative worth comparing directly against the top pick. Made from PU leather, the life-mate badge holder is more durable and comfortable than the plastic one. A credit card slot in front, which could also hold a work id/school id, and a non-full card slot in the back, which could hold a credit card and some cash.\n\nAgainst Life-Mate Badge Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Product material",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L2jfj0u8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TT4G4LT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TT4G4LT",
     "description": "Teskyer 2 Pack Double Sided Clear Badge Holder with Lanyard is a strong alternative worth comparing directly against the top pick. Package including 2 pieces of double-sided clear PU leather id holder and 2 pieces of color-matched durable nylon lanyards. The front and back of this badge holder are designed as transparent windows, the clear id window is made with 100% new PVC material, so your badge can be clearly displayed and your card can be scanned easily too.\n\nLife-Mate Badge Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "What you get",

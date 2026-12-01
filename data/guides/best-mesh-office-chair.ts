@@ -34,7 +34,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/81sLDLdB8CL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQDM23S4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQDM23S4",
     "description": "The BestOffice is the lowest-cost way to get a mesh chair with adjustable armrests and a stated 250 lb capacity.\n\nIts compact frame and 15.7- to 19.3-inch seat range suit a smaller desk or a shorter user. Lumbar support comes from a cushion rather than an adjustable mechanism, and tilt is basic.\n\nIt costs about the same as the NEO CHAIR. The BestOffice lists a weight capacity; the NEO lists BIFMA certification. Neither offers much adjustment, so treat both as budget or secondary chairs.",
     "specs": [
       "Seat height: 15.7–19.3\"",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71YwSR6jIoL._AC_SL1250_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXGB6L96?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXGB6L96",
     "description": "The NEO CHAIR stands out at its price for one listed credential: BIFMA certification, an industry standard for office furniture, which few chairs this inexpensive mention.\n\nOtherwise it is a simple compact chair: mesh back, lumbar support, adjustable armrests and tilt. Its 15.5- to 18.9-inch seat range is the lowest here, which suits shorter users but may be too low for taller people at a standard desk.\n\nThe seat is small, padding is minimal and lumbar adjustment is limited. Heavier or taller users should look further up the list.",
     "specs": [
       "Seat height: 15.5–18.9\"",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71-w+1c6JPL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GNDDNMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GNDDNMW",
     "description": "For most setups in this guide, we would start with the SIHOO M18: it adds the adjustable lumbar and headrest the budget chairs lack, with a stated three-year warranty, at a mid-range price.\n\nAdjustable lumbar is what makes mesh more supportive, because it lets you move support closer to where your lower back curves. The high back and adjustable headrest help when you lean back to read or take calls. The 17.5- to 21-inch seat range fits many people at a standard desk.\n\nThe compromise is the 2D armrests, which adjust in fewer directions than the M57's 3D arms. If you rely on armrests while typing, the M57 is worth the extra money.",
     "specs": [
       "Seat height: 17.5–21\"",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71YPWS91dmL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BDFW1Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BDFW1Y7",
     "description": "The M57 is worth the extra over the M18 mainly for its 3D armrests, which adjust in more directions and can be brought closer to your keyboard and mouse.\n\nThat helps if your keyboard sits on a tray or your screen isn't directly in front of you. SIHOO also shapes the high mesh back in an S-curve, and the chair keeps adjustable lumbar, a headrest and a three-year warranty. Its seat range is slightly higher, at 17.7 to 21.7 inches.\n\nIf you rarely use armrests, the M18 gives you most of the same chair for less.",
     "specs": [
       "Seat height: 17.7–21.7\"",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/91bA1LZMqFL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y8BXBX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y8BXBX8",
     "description": "The GABRYLLY is the mesh chair here for larger users, with a 20-inch-wide seat and a stated 280 lb capacity.\n\nThose are the most generous listed dimensions and rating among the mesh chairs in this guide. It keeps adjustable lumbar and a headrest, so the extra size doesn't cost you the core support features.\n\nThe armrests flip up rather than adjust, which helps it tuck under a desk but gives less forearm support than the SIHOO M57's 3D arms. The listing doesn't give a seat height range, so check it against your desk.",
     "specs": [
       "Seat width: 20\"",
@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71M28wdmSpL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3T865C2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3T865C2",
     "description": "The Doro C300 is for people who don't want to keep adjusting lumbar settings: SIHOO describes its backrest as auto-following, moving with posture shifts rather than being set by hand.\n\nThe specifications don't quantify how closely it follows any individual back, so treat that as design intent. What is clearly documented is seat-depth adjustment, which none of the cheaper mesh chairs here offer, along with a suspended mesh back and a 17.7- to 21.7-inch seat range.\n\nIt costs noticeably more than the M18 and M57, and its warranty is the same three years.",
     "specs": [
       "Seat height: 17.7–21.7\"",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71AmEZ0N2AL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06Y3PGPR2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06Y3PGPR2",
     "description": "The HON Ignition 2.0 makes sense if you want a chair built to commercial office standards: HON lists BIFMA certification and a commercial-grade frame, along with 4D armrests and seat-depth adjustment.\n\nThat combination of adjustment is the most complete here short of the Steelcase. The 15.5- to 20.5-inch seat range runs low, which suits shorter users.\n\nIt costs nearly as much as the Steelcase Series 1, which adds a 12-year warranty. The listing doesn't state the HON's warranty, which is worth checking before you decide between them.",
     "specs": [
       "Seat height: 15.5–20.5\"",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71elzuc7cBL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078HG8HWF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078HG8HWF",
     "description": "The Series 1 is the pick for a long-term workstation: its 12-year warranty is by far the longest in this guide, and it comes with Steelcase's LiveBack backrest, designed to flex as you move.\n\nThe 15.5- to 20.5-inch seat range suits shorter users, and Steelcase lists BIFMA certification. It is sold in several configurations, including mesh or upholstered backs and different arm options, so check that a listing is the mesh version with the arms you want.\n\nIt is the most expensive chair here. For a single chair you expect to keep for many years, the warranty is the main reason to pay more than for the SIHOO models.",
     "specs": [
       "Seat height: 15.5–20.5\"",

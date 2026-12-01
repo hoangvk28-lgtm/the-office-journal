@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317SFfkvt1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF7R7W95?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF7R7W95",
     "description": "This injector's listing specifically states a built-in digital LED display showing real-time PoE power output, the only pick in this comparison offering live wattage monitoring rather than a simple status light. 5G auto-negotiation, delivering more bandwidth than the Gigabit-capped alternatives below.\n\n5G speed and the real-time power display at a similar price, backed by a stated 3-year LINOVISION manufacturer warranty.\n\n5G speed for Wi-Fi 6 access points or PoE lighting in one unit.",
     "specs": [
       "60W, 802.3bt, 2.5G multi-gigabit",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qAN3gES8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SXSN3XT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SXSN3XT",
     "description": "3at/af/bt compliance, delivering power and data via a single Ethernet cable to areas without existing power lines. Its Gigabit input and output ports match the standard speed tier most 60W devices actually need.\n\n5G speed and a power display for UL certification at nearly the same price, a reasonable tradeoff for buyers who prioritize independent safety verification over monitoring features.\n\n5G speed they may not need.",
     "specs": [
       "Up to 60W, 802.3at/af/bt",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FJKiXWSiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VMCN87B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VMCN87B",
     "description": "This injector's listing specifically states a durable aluminum metal casing in a compact wall-mountable form factor, along with explicit surge and ESD protection to safeguard connected PoE equipment. 3af devices for reliable performance across mixed equipment.\n\n3bt 60W compliance and Gigabit speed, trading the power display or UL mark for a lower price and metal build.\n\nBest for buyers who want a durable metal-cased 60W injector at a lower price than the display-equipped or UL-certified picks.",
     "specs": [
       "60W, 802.3bt/at/af, Gigabit",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LWYbo+5LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00B4H00EO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00B4H00EO",
     "description": "This injector's listing specifically states a smart interlocking design that lets multiple units slide and lock together side by side, a useful feature for deploying several injectors in one equipment rack or closet. Its intelligent auto-detection technology specifically protects non-standard or low-power Ethernet terminals from receiving incorrect power.\n\nCompared to the three pricier picks above, this one delivers the same 60W Gigabit performance at roughly half the price, without the LINOVISION's power display, the Omada's UL mark, or the Cudy's metal housing.\n\nBest for buyers who want reliable 60W Gigabit power delivery at the lowest price in this comparison, especially when deploying multiple units together.",
     "specs": [
       "60W, 802.3af/at compliant",

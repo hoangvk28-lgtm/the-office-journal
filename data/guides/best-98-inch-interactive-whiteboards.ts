@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+8tvU1rNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKVSRV23?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKVSRV23",
     "description": "GTek's 98-inch board uses a dual OPS slot for switching between Android and Windows, large-room hardware with 40-point multi-touch supporting multiple simultaneous users across the biggest interactive surface in this comparison.\n\nGoogle EDLA-certified Android 13 with Bytello OS, Bytello DMS, and Bytello Class software gives classroom management and remote app control, backed by a long 4-year limited warranty on the whiteboard after registration.",
     "specs": [
       "98in 4K, dual OPS slot",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dKlWOHmuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5YCD65Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5YCD65Y",
     "description": "The 86-inch JASZDOT shares its 55-inch sibling's Android 14 OS with 8GB RAM and 128GB storage, true 4K UHD touchscreen at over 400 nits brightness, and 20-point infrared touch at plus-or-minus 1mm precision and 6ms response, scaled to a large-room size.\n\nThe same thorough front, rear, and bottom port layout carries over unchanged, including front USB/HDMI/touch, rear TOUCH/USB/TF/RS232, and bottom LAN/VGA/DisplayPort, giving IT departments a consistent connectivity experience across JASZDOT's size range.",
     "specs": [
       "86in 4K, Android 14, 400+ nits",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511ZCYZ7R9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTP2PRZ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTP2PRZ8",
     "description": "JYXOIHUB pairs an Android 11 system (3GB RAM, 32GB ROM) with a genuine Windows OPS computer (6th-gen i5-6300U, 4GB RAM, 128GB SSD, Windows 10), letting buyers switch between simple Android use and full Windows software compatibility.\n\nContent exports directly to Google Drive, OneDrive, Dropbox, or Box, and 20-point multi-touch supports multi-person editing in real time. The listing notes Windows doesn't come pre-activated, worth budgeting for a license separately.",
     "specs": [
       "86in 4K, dual Android + Windows OPS",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O9OscQVSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWLCT2GT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWLCT2GT",
     "description": "The 86-inch JAV board shares its 55-inch sibling's EDLA certification, screen lock and USB password protection, and Android 14 with 8GB RAM and 128GB storage, scaled to a large-room size.\n\nThe 4mm anti-glare tempered glass touchscreen and built-in camera for remote collaboration carry over unchanged, and the same open app ecosystem lets IT departments customize the deployment for education or business use.",
     "specs": [
       "86in 4K, EDLA-certified Android 14",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dHGy29MlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRLYC1Z7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRLYC1Z7",
     "description": "This 75-inch board runs both Android and Windows in a genuine dual-system design, letting buyers switch between platforms to suit education, business, or entertainment needs without separate hardware, backed by 8GB RAM and 128GB storage.\n\nMulti-screen split display supports up to 4 devices simultaneously for comparing lesson materials or team brainstorming, and smart touch recognition supports over 20 languages with scan-to-save and one-click sharing for a streamlined workflow.",
     "specs": [
       "75in 4K, dual Android + Windows OS",

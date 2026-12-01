@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510epqI9hKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5JTYPHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5JTYPHQ",
     "description": "32 Inch 4K Touch Monitor is the top pick in this comparison. Important operational guidelines & connection guide 1., traditional desktops) * power up: connect the monitor to power using the official power adapter first.\n\nAgainst XUNDEFINED 32 Inch 4K Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Important operational guidelines & connection guide",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wRALsfMiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKMQD2D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKMQD2D9",
     "description": "XUNDEFINED 32 Inch 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Immersive 4K clarity, this 32-inch 4K monitor seamlessly switches between 4K uhd at 144hz refresh rate and full HD at a blazing 288hz. With picture-in-picture, maximize your productivity with 4K uhd resolution and picture-in-picture function.\n\nFhd 288hz gaming mode, transform your gaming with fhd 288hz mode and 1ms mprt response time, which is the main thing that distinguishes this pick from 32 Inch 4K Touch Monitor.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 4K clarity",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oss8oBfDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCH86VXT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCH86VXT",
     "description": "FYHXele 32 inch 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Ultimately clear 4K uhd monitor: fyhxele’s new 32 inch gaming monitor has a uhd 3840*2160 resolution. 144Hz refresh rate and 1ms ultra-fast response time improve your gaming performance and immersive gaming experience.\n\nSet next to 32 Inch 4K Touch Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultimately clear 4K uhd monitor",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eppiVRT-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB",
     "description": "CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 4K curved monitor: this 32inch 4K uhd curved monitor with 3840×2160 resolution and 1500r curvature delivers sharp detail and a wider, more immersive field of view. Enjoy fluid visuals with a 160hz refresh rate that helps reduce blur and input lag during fast movement.\n\nSet next to 32 Inch 4K Touch Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K curved monitor",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ibXTpttLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H72M95QS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H72M95QS",
     "description": "Msi MAG 321UPD E14 32-inch 3840 x 2160 (UHD) Gaming Monitor is a strong alternative worth comparing directly against the top pick. Easily switch between different resolutions and refresh rates, allowing user to adjust settings based on the game. ) response time, eliminates screen tearing and choppy frame rates.\n\nOptimized for seamless compatibility with gaming consoles like ps5 and xbox series x, which is the main thing that distinguishes this pick from 32 Inch 4K Touch Monitor.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easily switch between different resolutions and refresh rates",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519yG3CUXUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW",
     "description": "Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant visuals for exhilarating gameplay that’s more immersive than ever before. Qhd resolution (2560 x 1440) boasts incredibly detailed, pin-sharp images.\n\n32 Inch 4K Touch Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant",

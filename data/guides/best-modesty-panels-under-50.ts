@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FF4Gt-YvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2L2C99H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2L2C99H",
     "description": "2Pack Black Desk Dividers for Student is our overall pick in this lineup. This is a 2-pack of black desk dividers for students. These privacy folders for students create a private study space with 3-sided protection.\n\nThese folding privacy panels shields are ideal for creating focused zones in various settings, a detail worth checking closely before choosing between this and Tegeme 60'' Under Desk Privacy Panel Modesty Panel Desk Skirt.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "2-Pack desk dividers",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uX+nYiRzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8C88GV8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8C88GV8",
     "description": "Tegeme 60'' Under Desk Privacy Panel Modesty Panel Desk Skirt is a strong alternative worth comparing directly against the top pick. Sized at about about 60 x 28 inches/ 152 x 70 cm, it offers full coverage and privacy, helping you maintain focus and keep distractions at bay; please measure your desk width carefully before ordering for a nice fit.\n\nSet next to 2Pack Black Desk Dividers for Student, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Enhance your workspace privacy",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XVJduS0+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6WWPF6H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6WWPF6H",
     "description": "VIVO Steel Clamp-on 10 x 12 inch Desktop Pegboard is a strong alternative worth comparing directly against the top pick. Clamp-on steel pegboard - organize your workspace without drilling into your desk with this clamp-on pegboard. Rotating design - the innovative swivel clamp provides full 360° rotation with locking points every 90° so you can find just the right angle for your display.\n\nSet next to 2Pack Black Desk Dividers for Student, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Clamp-on steel pegboard - organize your workspace without drilling into your desk with this clamp-on pegboard",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ff7hcQQYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY1FW4XY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY1FW4XY",
     "description": "Tegeme 71\" Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt is a strong alternative worth comparing directly against the top pick.\n\nSet next to 2Pack Black Desk Dividers for Student, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "All-in-one privacy cable organization",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hp0-M50QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB5LQNCM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB5LQNCM",
     "description": "4 Packs Sneeze Guard Support is a strong alternative worth comparing directly against the top pick. The support clamp made of strong aluminum alloy, secure compact construction design with corrosion-resistant and rust-proof, steady and durable for long last. These support clamp and the sneeze guard clamp bracket is polishing and plating treatment and its surface are not easy to fade and rust.\n\nAgainst 2Pack Black Desk Dividers for Student, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Heavy duty & suit",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OZhS5uhhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VB2V6VG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VB2V6VG",
     "description": "VIVO Black Clamp-on 60 inch Desk Cable Management Sleeve is the priciest pick in this lineup. Clamp-on 60\" desk skirt: provides the well suited layer of privacy to make your work area more comfortable throughout the work day. Keeps your work area clean and organized with two top slots in the screen to keep your computer cords evenly spaced and conveniently hidden.\n\nSet next to 2Pack Black Desk Dividers for Student, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Clamp-on 60\" desk skirt",

@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 326 Amazon ratings",
     "reviews": "326 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41wHhR2WCpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9B1H5VN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9B1H5VN",
     "description": "High native scan resolution at 45ppm feeds cleaner source images into the OCR text-layer process, improving searchable PDF reliability versus a lower-resolution scan. Batch searchable-PDF creation will still add processing time beyond the raw scan time on large archival projects, plan accordingly.\n\nNo PDF/An archival compliance explicitly confirmed, verify separately if you need retention-standard-compliant output for legal or government requirements.\n\nLarge feeder for batch archival projects.",
     "specs": [
       "High-resolution scanning feeds cleaner OCR source",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 5,857 Amazon ratings",
     "reviews": "5,857 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ty0waBx4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN",
     "description": "Since search reliability is bounded by OCR accuracy, use at least 300 DPI when scanning documents you specifically need to search reliably later.\n\nNo PDF/A compliance confirmed here either, a common gap across consumer-tier scanner software.\n\nConverts to editable Word/Excel beyond just searchable PDF. Both are worth keeping in mind before deciding.",
     "specs": [
       "Searchable PDF OCR via ScanSmart software",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,768 Amazon ratings",
     "reviews": "1,768 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yWYf2uT0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK",
     "description": "Auto color optimization and de-skew improve source scan quality feeding into the OCR text layer, in a compact ADF-hopper design. A reasonable middle ground for searchable PDF creation without a full desktop scanner's footprint.\n\nBatch searchable-PDF file sizes grow with the OCR text layer and image quality, plan storage accordingly for a large archival project on this or any pick.",
     "specs": [
       "Auto color optimization, de-skew for OCR source quality",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,226 Amazon ratings",
     "reviews": "1,226 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rW4JApydL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P3YVH3X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P3YVH3X",
     "description": "Highest rating in this guide, with genuine searchable PDF creation and a 50-sheet ADF suited to larger archival projects. Auto crop and blank-page removal keep batch consistency higher, indirectly supporting more reliable OCR text-layer generation across a large document set.\n\nAs with every pick here, verify PDF/A compliance separately if your retention requirements demand it.\n\n50-sheet ADF suited to large archival batches. That said, PDF/A compliance not confirmed.",
     "specs": [
       "Searchable PDF OCR, 50-sheet ADF",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 442 Amazon ratings",
     "reviews": "442 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418QNsyyrDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FPQZ6H8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FPQZ6H8",
     "description": "A genuine office-class Canon alternative with bundled OCR-to-searchable-PDF capability, if you prefer the Canon imageFORMULA line over Epson/ScanSnap. Lower review count reflects a more business-focused listing.\n\nSame OCR-accuracy-bounds-search-reliability principle applies here, use at least 300 DPI for documents you need to search reliably.",
     "specs": [
       "Office-class duplex ADF scanner",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 2,338 Amazon ratings",
     "reviews": "2,338 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/218Q14ube6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B",
     "description": "Explicitly converts documents into searchable PDF among its digital output formats, with a real 20-sheet ADF hopper for more consistent source scans than single-sheet-fed alternatives. A portable option if archival searchable-PDF creation needs to travel with you.\n\nExplicit 500 scans/day suggested volume helps you plan realistic batch archival project timelines around actual sustainable throughput.\n\nExplicit daily volume disclosure aids project planning.",
     "specs": [
       "Built-in searchable PDF conversion",
@@ -371,7 +371,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,004 Amazon ratings",
     "reviews": "1,004 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ty0waBx4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P3ZT5WH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P3ZT5WH",
     "description": "A separate ES-580W listing worth comparing on price against the rank-2 entry, same wireless duplex desktop capability and searchable PDF creation via ScanSmart software. For large multi-hundred-page archival projects, remember batch searchable-PDF creation takes meaningfully longer than the scan time alone due to OCR processing.\n\nCompare current pricing across ES-580W listings before buying, the hardware is the same.\n\nThe standout detail is that searchable PDF plus Word/Excel conversion. Balancing that out, compare pricing against the other ES-580W listing before buying.",
     "specs": [
       "Searchable PDF OCR via ScanSmart software",

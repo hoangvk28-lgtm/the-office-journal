@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 2,666 Amazon ratings",
     "reviews": "2,666 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eRaMa6u1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F",
     "description": "12 outlets, 2 USB-C ports, and a high 4800 joule rating, real headroom on the AC side alongside USB-C charging. \\n\\nVerify the specific USB-C PD wattage against your laptop's actual charging requirement, and understand this port's surge protection scope may differ from the AC-side joule rating.\n\nOn the other side, Verify USB-C PD wattage against your laptop's needs.",
     "specs": [
       "12 outlets, 2 USB-C, 2 USB-A",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,431 Amazon ratings",
     "reviews": "6,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J0Gowt80L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM",
     "description": "A long 15ft braided cord with 2 USB-C ports among 4 total, useful if your desk sits far from the wall outlet. \\n\\nHigh-wattage USB-C charging generates heat within the housing, if you're using this for sustained laptop charging, verify it's not in an enclosed, poorly ventilated location.\n\nSet against the Surge Protector Power Strip 4800J, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Verify USB-C PD wattage for laptop charging needs.",
     "specs": [
       "8 outlets, 4 USB ports (2 USB-C), flat plug",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 8,127 Amazon ratings",
     "reviews": "8,127 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM1NkEevL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC6GXZSV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC6GXZSV",
     "description": "8 outlets and 2 USB-C ports at an affordable price with a braided cord for durability. \\n\\nAt this budget tier, verify neither the AC-side joule rating nor the USB-C PD wattage has been meaningfully compromised compared to dedicated single-purpose alternatives.\n\nRelative to the Surge Protector Power Strip 15 Ft Cord, this pick leans toward a different priority, whether that's a lower price, more outlets, or a form factor suited to a different install situation.\n\nOn the other side, Verify AC-side joule rating and USB-C PD wattage aren't compromised.",
     "specs": [
       "8 outlets, 4 USB ports (2 USB-C), flat plug",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "\\n\\nVerify whether this specific listing's USB ports include USB-C, as availability can vary within a product line, before assuming laptop-charging compatibility.\n\nCompared with the Surge Protector Power Strip above, this pick trades some of that pick's proven track record for a different balance of price and joule rating, worth weighing against your own equipment.\n\nOn the other side, Verify USB-C port availability on this specific listing.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,281 Amazon ratings",
     "reviews": "3,281 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415tn9cXV7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH",
     "description": "UL listed with 3,780 joules from an established brand, though verify USB-C port inclusion on this specific listing before assuming charging compatibility. \\n\\nEstablished brand reputation gives real confidence in the AC-side protection specifically, worth pairing with a separate USB-C charger if this listing doesn't include one.\n\nSet against the Power Strip, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Verify USB-C port inclusion on this specific listing.",
     "specs": [
       "12 outlets, 3780 joules",

@@ -119,7 +119,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FhV4XIAyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZYSGKS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZYSGKS6",
     "description": "5Gbps Ethernet with 100W USB-C Power Delivery passthrough for simultaneous charging and networking.\n\nWorks with Thunderbolt, USB4, and USB-C hosts running Windows 10+, M1-M5 and Neo MacBooks with macOS 11+, and ChromeOS, plus mobile devices like iPhone 15/16 Pro/Pro Max.",
     "specs": [
       "2.5Gbps + 100W PD passthrough",
@@ -147,7 +147,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gsxkEO0sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3GHBLB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3GHBLB6",
     "description": "Combines 1000Mbps Ethernet with a 100W USB-C charging port so you don't have to choose between networking and charging on a single-port laptop.\n\nUni notes actual Ethernet speed depends on the host device, cable, and network environment, and specifically advises against using this to charge a phone. 1/8, macOS, iPadOS, Chrome OS, and Android.",
     "specs": [
       "1000Mbps Ethernet + 100W PD",
@@ -175,7 +175,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21gprZfbepL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3FRMNW5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3FRMNW5",
     "description": "A genuine 2-in-1 design letting you connect Ethernet while simultaneously charging a device at up to 100W Power Delivery, gaining a wired port without giving up your only USB-C port for charging.\n\nBelkin notes the housing is made from a minimum of 75% post-consumer recycled plastic, backed by 2-year coverage. A compact, pocket-friendly design for buyers who need both networking and charging from one adapter.",
     "specs": [
       "Gigabit Ethernet + 100W Power Delivery passthrough",
@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NOwNVG2bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3GZMN8X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3GZMN8X",
     "description": "Combines Gigabit Ethernet with 100W Power Delivery charging, backward compatible down to 100Mbps/10Mbps/1Mbps networks for maximum host flexibility.\n\nBENFEI explicitly lists Nintendo Switch and Steam Deck compatibility alongside recent iPhones and MacBooks, backed by an 18-month unconditional warranty.",
     "specs": [
       "Gigabit Ethernet + 100W PD",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419xD92DGmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8TDL49F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8TDL49F",
     "description": "Pairs full Gigabit Ethernet with a substantial 140W (28V/5A) Power Delivery passthrough, enough to charge high-performance laptops like the MacBook Pro or Dell XPS through the same port.\n\nNotably also compatible with Chromecast with Google TV (2020+) for a wired connection up to 480Mbps, a use case few competitors mention. Lightweight aluminum housing with a flexible braided pigtail cable.",
     "specs": [
       "Gigabit Ethernet + 140W PD (28V/5A)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dWhud2MGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2RHMDTP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2RHMDTP",
     "description": "A budget 2-in-1 Ethernet plus 100W PD charging adapter supporting 10/100/1000Mbps speeds, with an LED indicator for network status and a compact, lightweight design for travel.\n\nExplicitly lists Chromecast with Google TV compatibility and works across Windows, Android, macOS, and Linux, though it notes it is NOT compatible with Nintendo Switch.",
     "specs": [
       "10/100/1000Mbps + 100W PD",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WgtcXJZYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW2TLQ8S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW2TLQ8S",
     "description": "0 ports at up to 5Gbps.\n\nUGREEN notes 15W of the 100W input is reserved for hub operation, and the USB-C port itself only supports charging, not data or video. A multi-function hub rather than a single-purpose dongle.",
     "specs": [
       "6-in-1: 4K@30Hz HDMI, Gigabit Ethernet, 100W PD, 3x USB-A",

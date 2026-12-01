@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lPU1JloaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGT5JLJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGT5JLJ4",
     "description": "Interactive Whiteboard Converter Kit for Projectors (Windows Only) is the top pick in this comparison. Transform any surface into a smart whiteboard: works on nearly any light-colored hard surface, whiteboards, white walls, wooden boards, and more. Compact, portable & easy to install: small and lightweight design makes it ideal for classrooms, offices, or travel.\n\nIt sits close to Interactive Whiteboard System -Smart Whiteboard with Electronic Pen on paper, so the real decision comes down to a specific detail rather than a big capability gap: flexible projection compatibility: adjustable active area supports projectors from long-throw to ultra-short-throw models.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Transform any surface into a smart whiteboard",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zv6xv-NKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLXXGRXN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLXXGRXN",
     "description": "Interactive Whiteboard System -Smart Whiteboard with Electronic Pen is a strong alternative worth comparing directly against the top pick. This interactive whiteboard can be used on almost any surface and turns it into an interactive whiteboard, such as walls, projector screens and more. The smart whiteboard is equipped with a smart board pen that can be used on any surface as a computer cursor, drawing or writing tool.\n\nIt sits close to Interactive Whiteboard Converter Kit for Projectors (Windows Only) on paper, so the real decision comes down to a specific detail rather than a big capability gap: the digital whiteboard fits various long focus projectors and the machine can be flexibly adjusted in 360-degree.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Compatible with various surfaces",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dOIZ7eXEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14MCG58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14MCG58",
     "description": "Portable Interactive Whiteboard is a strong alternative worth comparing directly against the top pick. This interactive whiteboard is compatible with windows xp, win7, win 8, win 10 and win 11 operating systems. This interactive whiteboard system is equipped with a highly accurate smart pen.\n\nAgainst Interactive Whiteboard Converter Kit for Projectors (Windows Only), the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: the digital whiteboard features a 360-degree adjustable design, allowing for flexible adjustment to adapt to different angles.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Wide compatibility",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51HOn6oa9dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYRKVR2V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYRKVR2V",
     "description": "TouchWo 32 inch Interactive Touchscreen Monitor is a strong alternative worth comparing directly against the top pick. 10 points touch screen monitor: use multiple fingers to zoom in & out of images and make notes and notes on images or documents no driver required and no need stylus, also can work with glove and adjust the brightness. 0 os installed, rk3568, 2g (ram)+16g (rom), you can download apps from play store, such as g-mail, skype, disney+, netflix, youtube.\n\nAgainst Interactive Whiteboard Converter Kit for Projectors (Windows Only), the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: this smart board enhances interactivity and is suitable for business presentations, classroom teaching, home entertainment.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "10 points touch screen monitor",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51HOn6oa9dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYLTPDFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYLTPDFS",
     "description": "TouchWo 32 inch Interactive Touchscreen Whiteboard is the priciest pick in this lineup. 10 points touch screen monitor: use multiple fingers to zoom in & out of images and make notes and notes on images or documents no driver required and no need stylus, also can work with glove and adjust the brightness. Android 14 os installed, rk3576, 4g ram & 32g rom, you can download apps from play store, such as g-mail, skype, disney+, netflix, youtube etc.\n\nAgainst Interactive Whiteboard Converter Kit for Projectors (Windows Only), the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: this smart board enhances interactivity and is suitable for business presentations, classroom teaching, home entertainment.\n\nThis one is the right call if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "10 points touch screen monitor",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51HOn6oa9dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2BX7ZT1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2BX7ZT1",
     "description": "TouchWo 32 inch Interactive Touchscreen Whiteboard (10 points touch screen monitor) is a strong alternative worth comparing directly against the top pick. 10 points touch screen monitor: use multiple fingers to zoom in & out of images and make notes and notes on images or documents no driver required and no need stylus, also can work with glove and adjust the brightness. Android 11 os installed, rk3568, 4g ram & 32g rom, you can download apps from play store, such as g-mail, skype, disney+, netflix, youtube etc.\n\nIt sits close to Interactive Whiteboard Converter Kit for Projectors (Windows Only) on paper, so the real decision comes down to a specific detail rather than a big capability gap: this smart board enhances interactivity and is suitable for business presentations, classroom teaching, home entertainment.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "10 points touch screen monitor",

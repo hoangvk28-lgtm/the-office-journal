@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Cl7R57svL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HD9ZZG4Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HD9ZZG4Y",
     "description": "4GHz wireless receiver, and USB wired connection, more connection flexibility than the dual-mode designs at lower price tiers, letting you switch across up to 3 devices via Bluetooth alone. Its fully programmable buttons let you customize shortcuts through a companion app, and DPI adjusts instantly among 5 levels from 1000 up to 4800.\n\nIts 800mAh rechargeable cell powers up to 200 hours without RGB or 40+ hours with RGB active, and a built-in LED status screen shows battery percentage at a glance to avoid unexpected downtime. Whisper-quiet clicks under 35dB suit offices, classrooms, and libraries, backed by AOC's professional-grade reliability and support.\n\nBest for buyers who want triple-mode connectivity, fully programmable buttons, and an LED battery status display.",
     "specs": [
       "Bluetooth 5.4, 2.4GHz, and USB wired (triple-mode)",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mVqBG8GtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVNBD5KX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVNBD5KX",
     "description": "5 inches, filling a real gap for larger-handed users that most budget vertical mice at lower tiers don't specifically address. Its side-mounted horizontal scroll wheel lets you pan left and right with a gentle flick, useful for wide spreadsheets, long web pages, or expansive design canvases.\n\nIts web-based configuration tool lets you customize 6 buttons and adjust DPI levels without downloading any software, up to 7200 DPI for demanding precision tasks. 4G USB-A connectivity supports up to 3 simultaneous devices.\n\nBest for buyers with large hands who specifically want a horizontal scroll wheel for wide-canvas work.",
     "specs": [
       "Fits hands 7.5-8.5 in, horizontal scroll wheel",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31b14m4Bj3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJH937Q9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJH937Q9",
     "description": "4G wireless and Bluetooth connectivity modes switchable via a bottom-mounted mode button. Its fully rechargeable lithium battery charges via USB-C, and 4 DPI levels up to 3200 cover most standard to moderately demanding tasks.\n\nIts included removable, non-skid, anti-sweat palm rest reduces drag and improves glide across surfaces, and a dedicated Back to Desktop button triggers Windows+D or Command+D shortcuts directly, useful for quickly clearing clutter during multitasking.\n\nBest for buyers who want dual-mode connectivity and a removable palm rest at a lower price than the AOC or ProtoArc picks.",
     "specs": [
       "Medium-large hands, dual 2.4G/Bluetooth, 4 DPI levels",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nb5ALnDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S",
     "description": "This mouse has been designed, developed, tested, and approved according to criteria set out by leading ergonomists, a documented credential beyond the generic ergonomic marketing language most competitors use. Its 57-degree vertical shape and softly textured grip with a snug thumb rest are specifically tuned for small to medium right hands.\n\nIts SmartWheel provides smooth, seamless scrolling, and it connects via Bluetooth Low Energy or Logi Bolt USB across Windows, macOS, iPadOS, Chrome OS, and Linux, with up to two years of battery life. Its plastic parts include certified post-consumer recycled content, up to 70 percent in the Graphite color.\n\nBest for buyers who specifically want an ergonomist-certified design with exceptionally long battery life across the widest OS compatibility range.",
     "specs": [
       "Ergonomist-certified, 57-degree angle, small-medium hands",

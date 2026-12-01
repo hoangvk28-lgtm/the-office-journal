@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "30 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Kx15NoFzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7NZJ1SK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7NZJ1SK",
     "description": "SABRENT's Rocket XTRM 5 is certified for Thunderbolt 5, rated up to 64Gbps transfer over an 80Gbps connection, with backward compatibility to Thunderbolt 4, Thunderbolt 3, and USB4.\n\nCertified Thunderbolt 5 with broad backward compatibility. On price, it comes in below Corsair EX400U 2TB USB4 Portable External Type-C SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Premium price reflecting the top interface tier.",
     "specs": [
       "2TB capacity",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "382 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21F-0rmbcOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86",
     "description": "Corsair's EX400U 2TB is explicitly rated for Thunderbolt 4 compatibility alongside USB4, rated up to 4000MB/s read, and includes a properly certified 40Gbps cable.\n\n1-star rating, worth checking current reviews.",
     "specs": [
       "2TB capacity",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21K3rg5MWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT",
     "description": "Corsair's EX400U Survivor 1TB is rated for USB4, which is Thunderbolt-compatible but not identically certified, worth understanding as a real distinction rather than treating USB4 and Thunderbolt as interchangeable labels.",
     "specs": [
       "1TB capacity",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21K3rg5MWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMLZJ1D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMLZJ1D",
     "description": "Corsair's EX400U Survivor 2TB scales the same USB4, Thunderbolt-compatible bridge to a larger capacity, useful for buyers who want both real speed and a bigger library without the premium of certified Thunderbolt branding.\n\nThe real tradeoff against that pick: Not formally Thunderbolt-certified.",
     "specs": [
       "2TB capacity",

@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "This pad automatically adjusts fan speed based on system temperature instead of a fixed manual setting, and the listing states its 140mm brushless fan spins up to 3000 RPM inside an airtight foam-sealed chamber. Three magnetic frame sizes scale up to an 18 inch chassis, which covers Alienware's larger gaming laptop bodies.\n\nAutomatic fan speed adjustment based on temperature. On price, it's actually priced above IETS GT500 Powerful Turbo-Fan, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Frame swapping adds a setup step compared to a fixed-size pad.",
     "specs": [
       "140mm brushless fan, up to 3000 RPM",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS",
     "description": "This pad uses a single industrial-grade turbofan rated up to 5000 RPM combined with sealed foam, and its bottom air intake design is specifically built to address rear-exhaust gaming laptops, a layout many Alienware models use. The listing states its noise can reach 65 DB at full speed, which is loud but reflects high airflow output.\n\nOn the other side, Large and heavy pad relative to some other picks.",
     "specs": [
       "Industrial turbofan, 0 to 5000 RPM variable",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "5 inch turbo fan combined with sealed foam, and the listing states a 44 degree Celsius reduction in 90 seconds under a combined CPU and GPU load. 6 to 19 inches, matching Alienware's typically large gaming laptop bodies.\n\nOn the other side, RGB lighting adds cost without adding cooling.",
     "specs": [
       "5.5 inch turbo booster fan",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mZs4mzS3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X",
     "description": "5 inch turbo fan and a stated 44 degree Celsius drop in 90 seconds under combined CPU and GPU load. The listing directly names Alienware among its compatible gaming laptop brands, alongside Acer Nitro, MSI, and Lenovo Legion.\n\nThe real tradeoff against that pick: Marginal benefit for a newer, well-cooled Alienware model.\n\nOn the other side, Nearly identical to another pick in this guide, mainly a price and availability alternative.",
     "specs": [
       "5.5 inch turbo fan, 36W output",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51Tb3323xjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG",
     "description": "72 inch turbo fan with a copper motor rated up to 3500 RPM, and the listing states up to a 38 degree Celsius drop within minutes. It directly lists Alienware among compatible brands and includes extra foam inserts for smaller 13 to 14 inch laptops to improve contact and seal quality.\n\nOn the other side, Mid-tier price without the dust filter included on some other picks.",
     "specs": [
       "4.72 inch turbo fan, up to 3500 RPM",
@@ -360,7 +360,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD",
     "description": "This is a lower-RPM variant of the GT500 turbo-fan pad above, rated to 4200 RPM instead of 5000, with the same bottom air intake design built for rear-exhaust gaming laptops like most Alienware models. The listing states noise reaches 55 DB at maximum speed, noticeably quieter than the higher-RPM version.\n\nOn the other side, Large and heavy pad relative to some other picks.",
     "specs": [
       "Industrial turbofan, 0 to 4200 RPM variable",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41j-FtJD3ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMP5LX5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMP5LX5G",
     "description": "This pad uses a different approach than the turbo-fan picks above, a detachable semiconductor cooling panel using the Peltier effect combined with two quiet fans, rated at 20W for maximum cooling with a compatible adapter. 6 inches and 20 lbs, and four spring dampers help the panel conform to the laptop's base.\n\n6 inches, may not cover larger Alienware models.\n\nOn the other side, Less proven at scale than the turbo-fan designs above.",
     "specs": [
       "Detachable semiconductor (Peltier) cooling panel",
@@ -421,7 +421,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MNLZRfO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1",
     "description": "It is far less expensive than the turbo-fan picks in this guide, which makes it a reasonable entry point for testing whether external cooling helps your specific setup at all.\n\nOn the other side, RGB and LCD extras add bulk without adding raw cooling power.",
     "specs": [
       "6 transparent cooling fans",

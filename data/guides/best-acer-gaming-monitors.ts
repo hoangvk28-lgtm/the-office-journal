@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XlYgUbC7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1T35BCF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1T35BCF",
     "description": "MONITOR Acer Nitro 27in QHD 2560x1440 IPS 240Hz Gaming XV272U W2bmiiprx is the top pick in this comparison. 27\" Wqhd (2560 x 1440) widescreen ips PC gaming monitor.\n\n8in FHD 1920x1080 180Hz Gaming Monitor KG241Y Sbiip covers similar ground, though 240Hz (using display port) and 144hz (using HDMI port) is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27\" Wqhd (2560 x 1440) widescreen ips PC gaming monitor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41t-fpXCUUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6DFG1FQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6DFG1FQ",
     "description": "8in FHD 1920x1080 180Hz Gaming Monitor KG241Y Sbiip is a strong alternative worth comparing directly against the top pick. 8\" Full HD (1920 x 1080) widescreen va monitor.\n\nMONITOR Acer Nitro 27in QHD 2560x1440 IPS 240Hz Gaming XV272U W2bmiiprx is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "23.8\" Full HD (1920 x 1080) widescreen va monitor",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OfVuWST8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5BDR7YJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5BDR7YJ",
     "description": "5in FHD 1920x1080 Curved 240Hz Gaming Monitor ED320Q W0biip is a strong alternative worth comparing directly against the top pick. 5\" curved display with full HD (1920 x 1080) resolution offers the sharpest picture quality and provides a well suited picture with a broader view. Say “goodbye” to stuttering and tearing.\n\nSide by side with MONITOR Acer Nitro 27in QHD 2560x1440 IPS 240Hz Gaming XV272U W2bmiiprx, the real difference worth noting is the 240hz refresh rate speeds up the frames per second to deliver ultra-smooth 2D scenes.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vibrant images",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Oyz2tX33L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJVK87Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJVK87Y7",
     "description": "Acer Nitro 27in QHD 2560x1440 Curved 180Hz Gaming Monitor EDA270U Pbmiipx is a strong alternative worth comparing directly against the top pick. 27\" Wqhd (2560 x 1440) 1500r curved widescreen gaming monitor. Vesa mounting compliant (75 x 75mm).\n\n0 & 1 x audio out (display port and HDMI cable included) is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27\" Wqhd (2560 x 1440) 1500r curved widescreen gaming monitor",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L9hyLpt3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9JN5TDZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9JN5TDZ",
     "description": "5in FHD 1920x1080 Curved 180Hz Gaming Monitor EDA320Q Pbiipx is a strong alternative worth comparing directly against the top pick. 5\" Full HD (1920 x 1080) 1500r curved widescreen va gaming monitor.\n\nMONITOR Acer Nitro 27in QHD 2560x1440 IPS 240Hz Gaming XV272U W2bmiiprx is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "31.5\" Full HD (1920 x 1080) 1500r curved widescreen va gaming monitor",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51djiMLP1kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4Z8RFY9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4Z8RFY9",
     "description": "Acer Nitro 27in QHD 2560x1440 IPS 180Hz Gaming Monitor XV271U M3bmiiprx is a strong alternative worth comparing directly against the top pick. 27\" Wqhd (2560 x 1440) widescreen ips PC gaming monitor.\n\nMONITOR Acer Nitro 27in QHD 2560x1440 IPS 240Hz Gaming XV272U W2bmiiprx covers similar ground, though vesa mounting compliant (100 x 100mm) is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27\" Wqhd (2560 x 1440) widescreen ips PC gaming monitor",

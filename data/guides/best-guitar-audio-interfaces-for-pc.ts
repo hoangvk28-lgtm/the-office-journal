@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ty6bmUmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB",
     "description": "Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface is the top pick in this comparison. Pro performance with great pre-amps - achieve a brighter recording thanks to the high performing mic pre-amps of the scarlett 3rd gen. Get the well suited guitar and vocal take with - with two high-headroom instrument inputs to plug in your guitar or bass so that they shine through.\n\nThe gap between this and Jolgoo 2x2 USB Audio Interface isn't in the essentials, it shows up in studio quality recording for your music & podcasts - achieve pro sounding recordings with scarlett 3rd gen’s high-performance converters enabling you to record and mix at up to 24-bit/192khz.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Pro performance with great pre-amps",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NlYLDsHtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDQRW31L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDQRW31L",
     "description": "Jolgoo 2x2 USB Audio Interface is the most affordable pick here that still clears the capability floor for this category. Experience superior sound clarity with high-fidelity conversion. Connect anything from pro condenser mics to electric guitars.\n\nFocusrite Scarlett Solo 3rd Gen USB-C Audio Interface lands in a similar spot overall, but the deciding factor between the two is works out of the box with windows, macos, and ios/android devices.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Experience superior sound clarity with high-fidelity conversion",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rHd2yav5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Q1NJSBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Q1NJSBQ",
     "description": "M-AUDIO M-Track Solo USB Audio Interface is a strong alternative worth comparing directly against the top pick. Podcast, record, live stream, this portable audio interface covers it all - USB sound card for mac or PC delivers 48khz audio resolution for pristine recording every time. Record guitar, vocals or line input signals with one combo XLR / line input with phantom power and one line / instrument input.\n\nEverything you demand from an audio interface for fuss-free monitoring - 1/8\" headphone output and stereo RCA outputs for total monitoring flexibility; USB/direct switch for zero latency monitoring, a detail worth checking closely before choosing between this and Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Podcast, record, live stream, this portable audio",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-oPBX5kUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCDPXW4K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCDPXW4K",
     "description": "BOMGE mini 2 Channel USB Audio Interface for Recording is a strong alternative worth comparing directly against the top pick. Podcast, record, live stream, this portable audio interface covers it all, USB sound card for mac or PC delivers 48 kHz audio resolution for pristine recording every time. 2 in/2 out and connect more devices: the portable audio interface has 2 jacks: 2 combo XLR/mic/line inputs with phantom power for recording guitar, vocals or line-in signals.\n\nWeighing this against Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface, 48v phantom power: for reliable power, the stage audio mixer is equipped with +48v phantom power ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "USB audio interface",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31V1JqLqB3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JSHP7M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JSHP7M",
     "description": "Focusrite Scarlett Solo 4th Gen USB-C Audio Interface is the priciest pick in this lineup. The new generation of the songwriter's interface: plug in your mic and guitar and let scarlett solo 4th gen bring big studio sound to wherever you make music. With a huge 120db dynamic range, the newest generation of scarlett uses the same converters as focusrite’s flagship interfaces, found in the world's biggest studios.\n\nSide by side with Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface, the real difference worth noting is scarlett 4th gen's improved air mode lifts vocals and guitars to the front of the mix, adding musical presence and rich harmonic drive to your recordings.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "The new generation of the songwriter's interface",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZhjZT3RJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR2SHSD3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR2SHSD3",
     "description": "USB C Audio Interface for Recording Music is a strong alternative worth comparing directly against the top pick. The synido 2x2 audio interface uses a high-quality independent audio chip to reduce recording latency, support 24-bit depth and 48khz sampling rate, and ensure every detail is restored. The audio interface provides three monitoring modes to meet different needs.\n\n35mm and XLR microphones, which are compatible with various devices ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "High-fidelity sound quality, accurate sampling",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319HtqkxrsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJZYKGM3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJZYKGM3",
     "description": "IK Multimedia iRig USB Guitar Audio Interface is a strong alternative worth comparing directly against the top pick. Experience pristine audio quality with our guitar audio interface. Our interface is packed with headphone output, direct monitoring for silent practice, and a dedicated amp out to connect to your amp and pedal rig with selectable FX (processed) or thru (direct) settings.\n\nFocusrite Scarlett Solo 3rd Gen USB-C Audio Interface covers similar ground, though connectivity is a breeze with the included USB-C cable, compatible with mac, PC, ipad, even the new iphone 15 is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "High-quality sound",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fo0QEzlBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Q1V77NR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Q1V77NR",
     "description": "M-AUDIO M-Track Duo USB Audio Interface is a strong alternative worth comparing directly against the top pick. Podcast, record, live stream, this portable audio interface covers it all - USB sound card for mac or PC delivers 48khz audio resolution for pristine recording every time. Record guitar, vocals or line input signals with two combo XLR / line / instrument inputs with phantom power.\n\nThe gap between this and Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface isn't in the essentials, it shows up in everything you demand from an audio interface for fuss-free monitoring - 1/4\" headphone output and stereo 1/4\" outputs for total monitoring flexibility; USB/direct switch for zero latency monitoring.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Podcast, record, live stream, this portable audio",

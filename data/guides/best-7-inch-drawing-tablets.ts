@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QUDvbQX0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF",
     "description": "Wacom's EMR battery-free pen technology is the industry benchmark other brands still get measured against, and the wired Intuos Small delivers that pen-on-paper feel without needing to charge a stylus. Every purchase includes real creative software and access to Wacom's online training, a genuine value-add most budget tablets skip entirely.\n\nAs a screenless pen tablet, it maps to your existing monitor rather than adding a second display, keeping the setup simple and the price low. Wacom backs it with over 40 years in the category, which shows up in driver maturity and long-term software compatibility.",
     "specs": [
       "Wired USB, EMR battery-free pen",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iC8IFlaYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9XVQHG1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9XVQHG1",
     "description": "A 1200mAh battery delivers up to ten hours of continuous wireless work, with both wired and wireless connection options built in. The 16K pressure sensitivity stylus needs no charging of its own, with two built-in shortcut keys defaulting to right-click and brush/eraser toggle.\n\nSwitching to Android mode uses a specific key-combo (K3+K4 for phone, K2+K5 for tablet) to change Bluetooth pairing targets, a slightly technical but functional workflow. Six customizable shortcut keys plus a multi-function dial round out the controls, though the dial only works in computer mode, not on Android.",
     "specs": [
       "7x4in area, 1200mAh battery, 10hr wireless",

@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JwD4xkT4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ984TX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ984TX6",
     "description": "This dock's listing specifically states Windows laptops can drive three 4K displays at 144Hz or two 8K displays at 60/30Hz, while MacBook models with M4/M5 base chips or Pro/Max chipsets get two 4K@60Hz displays via HDMI, with the option to switch one display to 6K through the Thunderbolt 5 port, a detailed platform breakdown. Its KonstantCharge feature lets connected devices keep charging even when your laptop itself is undocked.\n\nCompared to the StarTech and IVANKY picks below, this one's 3-year limited warranty is the longest in this comparison, and its 100% post-consumer recycled aluminum casing delivered in FSC-certified packaging is a concrete sustainability disclosure rather than vague eco-marketing language.\n\nBest for buyers who want the longest warranty with a detailed per-platform display breakdown and sustainable materials.",
     "specs": [
       "3x 4K@144Hz or 2x 8K@60Hz (Windows); 2x 4K@60Hz (Mac)",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QzQTUWh8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS7Q5HC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS7Q5HC8",
     "description": "This dock's listing specifically documents dual 6K@60Hz on MacBook Air and entry MacBook Pro, triple 4K@144Hz on MacBook Pro with an M5 Pro chip, and quad 4K displays when daisy-chaining two Thunderbolt monitors on an M5 Max chip, a granular per-chip breakdown of Apple Silicon display support. Its driverless plug-and-play design works consistently across Windows 11 and macOS 15/26 without requiring separate software installation.\n\nCompared to the Kensington pick above, this one's triple 4K@144Hz display support on Windows via HDMI, DisplayPort, and USB-C simultaneously gives more independent video output types rather than relying primarily on HDMI ports alone.\n\nBest for buyers who want the most detailed per-chip Apple Silicon multi-monitor documentation with driverless setup.",
     "specs": [
       "Dual 6K, triple 4K@144Hz (M5 Pro), quad 4K via daisy-chain (M5 Max)",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FhX1BL6aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5W44TT9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5W44TT9",
     "description": "This dock's listing specifically breaks display support into five tiers by exact MacBook chip: quad 6K@60Hz for M5 Max, triple 6K@60Hz for M5 Pro, dual 6K@60Hz for M4/M5 base and M1 through M4 Pro/Max chips, and single 8K@60Hz or 6K@60Hz for older base chips, an unusually granular per-chip breakdown for a dock at this price. Its Bandwidth Boost technology can theoretically transfer a 21GB movie in just 2 seconds, a concrete real-world benchmark.\n\nCompared to the Kensington and StarTech picks above, this one is the lowest price in this comparison while still delivering high per-chip display counts for newer MacBook Pro models with Pro or Max chips.\n\nBest for MacBook owners who want the most granular chip-specific display breakdown at the lowest price in this comparison.",
     "specs": [
       "Quad 6K@60Hz (M5 Max) down to single display (base chips)",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NNGWOexiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GMPJYB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GMPJYB",
     "description": "This dock's dual 8K@60Hz display support is delivered through 4 Thunderbolt 5 ports with Bandwidth Boost allocating up to 120Gb/s toward displays, backed by a 240W power supply that sustains full power across all 15 ports simultaneously. Its 140W host charging specifically covers demanding 16-inch M3/M4/M5 Pro and Max series MacBook Pro models.\n\nCompared to the Kensington, StarTech, and IVANKY picks above, this one trades a lower display count ceiling for the most comprehensive total connectivity in this comparison, with UHS-II SD and microSD card readers built directly into the aluminum heat sink chassis.\n\nBest for buyers who want the most comprehensive port count alongside solid dual 8K display support.",
     "specs": [
       "Dual 8K@60Hz displays via 4x Thunderbolt 5 ports",

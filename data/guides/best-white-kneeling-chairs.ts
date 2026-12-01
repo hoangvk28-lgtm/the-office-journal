@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4175y7iMtCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XY6M923?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XY6M923",
     "description": "Predawn Ergonomic Kneeling Chair is the strongest all-around choice here. Designed for lasting comfort and dependable support, the sturdy frame supports up to 265 lbs. Customize the seat height to fit your body and workspace.\n\nNYPOT Ergonomic Kneeling Chair with Adjustable Seats lands in a similar spot overall, but the deciding factor between the two is whether you're working at your desk, studying, or meditating, the smooth rocking motion allows you to shift your sitting position naturally and stay comfortable.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Say goodbye to slouching",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cNkS0WQtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B34LSDVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B34LSDVY",
     "description": "NYPOT Ergonomic Kneeling Chair with Adjustable Seats is the premium option here, positioned above the rest on price. The ergonomic cushioned seat adjusts smoothly to fit a wide range of user heights and helps you maintain a comfortable sitting posture. This ergonomic kneeling chair encourages a more upright sitting position by helping you distribute weight between your hips and legs.\n\nThe gap between this and Predawn Ergonomic Kneeling Chair isn't in the essentials, it shows up in this kneeling office chair features a gentle rocking motion that helps shift pressure points and reduces stiffness from long sitting sessions.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Adjustable height",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uXG7Cyp5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMLQWZJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMLQWZJ",
     "description": "Cross Legged Office Chair is a strong alternative worth comparing directly against the top pick. Switch seating positions, enjoy flexibility: specifically designed for adults with adhd, yoga enthusiasts, and meditators, this chair supports cross-legged, kneeling, side-sitting, or upright postures. 360-degree swivel and retractable footrest: smooth rotation enables effortless movement, while the built-in footrest adds convenience.\n\nLuxurious comfort, premium materials: thickened high-density foam padding covered in soft pu leather delivers a firm yet supple feel, a detail worth checking closely before choosing between this and Predawn Ergonomic Kneeling Chair.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Ergonomic design, lumbar & back support",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bieg0p+kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ6T7ML5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ6T7ML5",
     "description": "Sleekform Austin Kneeling Chair is a strong alternative worth comparing directly against the top pick. The austin positions you with an open hip angle that effortlessly encourages an active upright posture. The austin features a 4” thick seat and comfy memory foam knee cushions, 3 wood cross bars instead of one; and reinforced 20 ply instead of 14 ply birchwood for strength and durability.\n\nIt has a weight capacity of 120 kgs (almost 265 pounds), a detail worth checking closely before choosing between this and Predawn Ergonomic Kneeling Chair.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Reduce pain",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c7EWAXSqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2TP52FX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2TP52FX",
     "description": "EROMMY Cross Legged Office Chair with Wheels is the best-value option in this roundup, priced lowest without a real capability gap. This adhd office chair is engineered with an innovative design that liberates users from traditional static seating. This adhd chair for adults incorporates a retractable footrest and a height-adjustment seat.\n\nPredawn Ergonomic Kneeling Chair lands in a similar spot overall, but the deciding factor between the two is this multi position office chair is equipped with a 360°swivel wide footrest, providing a versatile and comfortable lounging platform for household pets.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Dynamic sitting for deep focus",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gC-JHM0BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZNTNS8P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZNTNS8P",
     "description": "Adjustable Kneeling Chair is a strong alternative worth comparing directly against the top pick. The customizable seat cushion ensures it fits any sitting angle. Rather than the standard chair's 90° trunk/thigh angle, the kneeling chair provides a 120° trunk/thigh angle.\n\nWeighing this against Predawn Ergonomic Kneeling Chair, the unique modern design and riding style can replace any traditional seat ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Customizable kneeling chair",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bieg0p+kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KWMFDZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KWMFDZD",
     "description": "Sleekform Austin Kneeling Chair is a strong alternative worth comparing directly against the top pick. The austin positions you with an open hip angle that effortlessly encourages an active upright posture. The austin features a 4” thick seat and comfy memory foam knee cushions, 3 wood cross bars instead of one; and reinforced 20 ply instead of 14 ply birchwood for strength and durability.\n\nIt has a weight capacity of 120 kgs (almost 265 pounds), which is the main thing that distinguishes this pick from Predawn Ergonomic Kneeling Chair.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Reduce pain",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oYVqK3HrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6YGVY83?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6YGVY83",
     "description": "Waleaf Ergonomic Cross Legged Office Chair is a strong alternative worth comparing directly against the top pick. Break free from traditional chairs with this innovative design that supports cross-legged, kneeling, and side-sitting postures. The seat and back are covered with soft teddy fabric that feels soft and breathable.\n\n3 inches, and a wide seat that offers plenty of room.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Multiple sitting positions",

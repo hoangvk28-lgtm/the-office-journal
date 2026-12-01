@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+IuldE9GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6N43B52?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6N43B52",
     "description": "Extension Cord Organizer Adjustable 2 PCS with 5 Slots is our overall pick in this lineup. Our hose organizer with spaced on the main strap. The management cord is adjustable and can be adjusted to the length according to the items to be stored; our hanging extension cord has an ergonomic carrying handle allows you to carry it easily whatever outdoor or in.\n\nBayco KW-130 Cord Storage Reel with Center Spin Handle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Multiple functions",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4141uI6zxXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000BYBVT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000BYBVT",
     "description": "Bayco KW-130 Cord Storage Reel with Center Spin Handle is a strong alternative worth comparing directly against the top pick. Electric cord reels made of high-quality impact-resistant plastic materials, lightweight and durable, and can be exposed to high-intensity light. Which is very suitable for storing extension cords, holiday lights, ropes, hoses and other items that are difficult to store.\n\nAgainst Extension Cord Organizer Adjustable 2 PCS with 5 Slots, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Electric cord reels made of high-quality impact-resistant plastic materials",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513-9bvzgGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LZMSCVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LZMSCVR",
     "description": "8 Pack Heavy Duty Large 13-inch Extension Cord Storage Extendable Cable Ties is a strong alternative worth comparing directly against the top pick. A convenient and simple solution with our cable storage strap for organizing extension cable, hoses, rope, and more in the garage, shed storage, workstation, warehouse, home, camper, vehicle, RV, or boat. Made with industrial-grade polypropylene and nylon.\n\nEach unit measure at 5 1/2 inches in length, 2 inches in width, and 1/4 inches in height, which is the main thing that distinguishes this pick from Extension Cord Organizer Adjustable 2 PCS with 5 Slots.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Convenient and simple solution with our cable storage strap for organizing extension cable",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wZP9OY98L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08J49MZ13?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08J49MZ13",
     "description": "ZTSXLLIM Extension Cord Holder Organizer is a strong alternative worth comparing directly against the top pick. Extension cord organizer with triangle buckle can be hung on nails, hooks, ropes, steel wire, barbed wire and metal rings. Use extension cord hanger for garage organization and storage, also suitable for house, yard, storage shed, workshop, car, boat or RV.\n\nExtension cord holder strap constructed from 900 denier nylon material and a triangle buckle, which is the main thing that distinguishes this pick from Extension Cord Organizer Adjustable 2 PCS with 5 Slots.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Easy to hang",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eBZkM8PzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ7NSJ6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ7NSJ6K",
     "description": "5\" Plastic Cord Wrap Organizer, 4 Pack Orange Cable Organizer with Handle is a strong alternative worth comparing directly against the top pick. Prevent messy knots and tangles by keeping cords, hoses, or ropes neatly wound. Made from light-duty plastic built to withstand daily use in garages or job sites.\n\nComfortable grip for easy carrying, winding, or hanging, a detail worth checking closely before choosing between this and Extension Cord Organizer Adjustable 2 PCS with 5 Slots.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Prevent messy knots and tangles by keeping cords",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ThXVGeJ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRHPJ8H2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRHPJ8H2",
     "description": "Wowangce 2 Pcs Extension Cord Holder with 5 Slots is a strong alternative worth comparing directly against the top pick.\n\nSet next to Extension Cord Organizer Adjustable 2 PCS with 5 Slots, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Ideal package quantity",

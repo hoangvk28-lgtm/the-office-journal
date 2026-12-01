@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313BoKSjbIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC53TTHW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC53TTHW",
     "description": "Hand2mind Magnetic Dry-Erase Activity Trays is the top pick in this comparison. Enhance classroom activities, games, and more! Well suited to a variety of hands-on activities!\n\nOdoorgames Magnetic Board for Kids covers similar ground, though unique nesting design saves valuable space by allowing trays to stack for compact storage is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Activity trays for kids",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314Bt-k3F6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWWYYSTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWWYYSTQ",
     "description": "Odoorgames Magnetic Board for Kids is a strong alternative worth comparing directly against the top pick. 2\" x 10\", well suited to drawing, writing, teaching, and travel. This magnetic tray securely holds magnetic toys like letters, blocks, and sorting pieces, well suited to active play and travel, preventing spills and keeping learning fun and mess-free.\n\nSet next to hand2mind Magnetic Dry-Erase Activity Trays, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Magnetic dry erase tray",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61wo56JzPEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5NN917F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5NN917F",
     "description": "Hands-On Phonics Word Work Small Group Magnetic Set for Kids Ages 5+ is the premium option here, positioned above the rest on price. Help young learners connect sounds to letters and words through an interactive learning sequence. Includes 30 double-sided, write-on/wipe-off activity mats (6 sets of 5) covering beginning and ending sounds, sound matching, word building, blending, spelling, and more.\n\nAgainst hand2mind Magnetic Dry-Erase Activity Trays, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Build phonics foundations through hands-on learning",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OG8lav6SS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KXKF942?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KXKF942",
     "description": "Marbrasse Magnetic File Holder is a strong alternative worth comparing directly against the top pick. Securely attaches to metal surface without sliding and falling. Keep important mail, documents, bills, coupons, recipes, leaflets and papers organized and easy to access in this magnetic file holder and attach to any steel surface.\n\nSet next to hand2mind Magnetic Dry-Erase Activity Trays, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Strong magnets",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HFWNBjSqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H63CX161?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H63CX161",
     "description": "Hand2mind Alphabet Word Work Student Set is a strong alternative worth comparing directly against the top pick. Exploring early literacy with this ready-to-use, all-in-one set! Supports foundational skills with activities that build phonics, letter recognition, and beginning word-building.\n\nAgainst hand2mind Magnetic Dry-Erase Activity Trays, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Literacy manipulatives",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41luwhxByHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076213F61?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076213F61",
     "description": "Really Good Stuff MAGtivity Tins is a strong alternative worth comparing directly against the top pick. Metal trays are well suited to group work and word study activities, such as sorting, as well as managing and storing magnetic tiles.\n\nHand2mind Magnetic Dry-Erase Activity Trays is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Metal trays are well suited to group work and word study activities"

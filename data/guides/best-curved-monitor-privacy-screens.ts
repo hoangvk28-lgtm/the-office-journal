@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/41akKVWuazL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGWYZHTS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGWYZHTS",
     "description": "On price, it's actually priced above Mamol 34 Inch Curved Computer Privacy Screen Filter for 21:9 Aspect Ratio, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "34 inch, 21:9 aspect ratio, curved-compatible",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "681",
     "imageUrl": "https://m.media-amazon.com/images/I/41gkOv8rF0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5LHLQK8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5LHLQK8",
     "description": "On the other side, Single unit only.",
     "specs": [
       "34 inch, 21:9 aspect ratio, curved-compatible",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "31",
     "imageUrl": "https://m.media-amazon.com/images/I/41GurJDkLeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXM8JLXN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXM8JLXN",
     "description": "The only pick in this comparison confirmed for a curved 27 inch monitor rather than the larger 34 inch ultrawide format, using a tape-free nano-suction bezel that adapts to a gentle curve better than adhesive or clips.",
     "specs": [
       "27 inch, curved and flat compatible",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "102",
     "imageUrl": "https://m.media-amazon.com/images/I/41SFiqVpbYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092TL5SJC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092TL5SJC",
     "description": "The cheapest 34 inch curved filter in this comparison, with a listed active area of 31 1/4 by 13 3/8 inches for buyers who want to verify exact dimensions rather than relying on diagonal size alone.",
     "specs": [
       "34 inch diagonal, curved-compatible, 31 1/4 x 13 3/8 inch active area"

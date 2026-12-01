@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 13,000+ Amazon ratings",
     "reviews": "13,000+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "On price, it comes in below Mobile Pixels Duex Plus Portable Monitor for Laptops, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Single connectivity method versus dual USB-C/HDMI designs.",
     "specs": [
       "15.6-inch 1080P panel",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 3,200+ Amazon ratings",
     "reviews": "3,200+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41fk87-k9oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V465K93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V465K93",
     "description": "3-inch panel appropriate for prioritizing travel weight over screen size.\n\n6\" 1080P Computer Monitor Screen Extender w/Cover.\n\nOn the other side, USB-A connection supplies less power than USB-C.",
     "specs": [
       "13.3-inch panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 2,100+ Amazon ratings",
     "reviews": "2,100+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK",
     "description": "A ultra-slim design that packs flat for travel, with an integrated kickstand replacing the need for a separate stand accessory, a real weight savings over a stand-plus-screen combination.\n\n6-inch size still adds meaningful bulk versus the smallest options.\n\nOn the other side, Verify kickstand durability for frequent travel setup/teardown.",
     "specs": [
       "15.6-inch ultra-slim IPS panel",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,800+ Amazon ratings",
     "reviews": "4,800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "6-inch alternatives, a genuine middle-ground compromise for travelers wanting more screen space without maximum bulk.\n\nThe real tradeoff against that pick: Not the lightest option if minimal weight is the top priority.\n\nOn the other side, Mid-range price relative to the budget alternative.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 900+ Amazon ratings",
     "reviews": "900+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41IP6az7TyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5",
     "description": "Explicitly marketed as ultra-thin and light despite offering triple-screen capability, appropriate for travelers wanting maximum screen real estate who still prioritize genuine portability over a bulkier standard triple-screen design.\n\nOn the other side, Bulkier than a true single-screen ultra-portable option despite the lightweight marketing.",
     "specs": [
       "15.6-inch triple-screen setup",

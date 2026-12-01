@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R+N2t3vlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG3PS4FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG3PS4FY",
     "description": "Air Purifier and Humidifier Combo All in One for Bedroom is the strongest all-around choice here. Combines air purifier and humidifier into one space-saving unit. Set up alerts for your phone or watch when water needs to be refilled.\n\nInvisiclean is a us based company with customer support in the usa, which is the main thing that distinguishes this pick from Afloia Air Purifier and Humidifier Combo.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Dual functionality",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411e-Q5VORL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2CGWDTY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2CGWDTY",
     "description": "Afloia Air Purifier and Humidifier Combo is a strong alternative worth comparing directly against the top pick. The miropro combines an air purifier and an evaporative humidifier in one unit. With 360° airflow intake, the miropro helps circulate and refresh air efficiently in rooms up to 219 sq ft.\n\nSide by side with Air Purifier and Humidifier Combo All in One for Bedroom, the real difference worth noting is 8 Hour timer, letting you adjust airflow for different room sizes.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "2-In-1 air purifier & humidifier",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qviLWhgzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVRYVC5C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVRYVC5C",
     "description": "Goldtech Air Purifier and Humidifier Combo for Office Bedroom is a low-cost pick that doesn't skip the essentials. This air purifier and humidifier combo for bedroom purifier operates quietly and makes almost zero noise at a low 22 decibels when sleep mode is activated. The humidifier and air purifier in one indoor air quality can be displayed in real time.\n\nSet next to Air Purifier and Humidifier Combo All in One for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "High efficiency h13 HEPA filter",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SOMNz2ffL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1MVJYQK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1MVJYQK",
     "description": "Afloia Air Purifier& Humidifier Combo is a strong alternative worth comparing directly against the top pick. The miro pro seamlessly integrates an air purifier and humidifier into a single, efficient unit. Advanced 3-in-1 filtration system: featuring a sophisticated 3-stage filtration process, including a pre-filter, activated carbon filter, and a high-efficiency filter, our purifier significantly enhances air quality.\n\nHeld up against Air Purifier and Humidifier Combo All in One for Bedroom, both cover the basics equally well, what actually separates them is stay on top of maintenance with our intuitive filter replacement indicator.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Miro pro seamlessly integrates an air purifier and humidifier into a single",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31l5vEUrAoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5WKMXR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5WKMXR3",
     "description": "Afloia Humidifier and Air Purifier in One Evaporative Humidifier Combo is a strong alternative worth comparing directly against the top pick. Kilo pro - simultaneously purifies and humidifies air. Improves overall air quality and helps relieve coughing, sneezing, and allergy symptoms.\n\nWeighing this against Air Purifier and Humidifier Combo All in One for Bedroom, customize the atmosphere with 7 soothing light colors, ideal for any room ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "3-Stage filter",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TxhFvDELL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMYCHJPP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMYCHJPP",
     "description": "Afloia 1000ml/h Mist Free Humidifier and Air Purifier in One for Bedroom is a strong alternative worth comparing directly against the top pick. Enjoy naturally balanced humidity with mist-free evaporative technology. Humidifier and air purifier in one for everyday air care:combines humidification and air circulation support in one compact system.\n\nWeighing this against Air Purifier and Humidifier Combo All in One for Bedroom, refill directly from the top without removing the tank ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Mist-free comfort without white dust",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "Levoit Air Purifier for Home Pets Hair Allergens in Bedroom Quiet Purifiers is a strong alternative worth comparing directly against the top pick. (Association of home appliance manufacturers) is an ANSI-accredited organization that sets strict standards for appliance performance. A powerful 56w high-torque motor and 143 CFM CADR delivers fast, effective cleaning.\n\nAir Purifier and Humidifier Combo All in One for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Why choose AHAM verifide air purifiers",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rhU4XNIUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTHKDY14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTHKDY14",
     "description": "AIRTHEREAL 2-in-1 Air Purifier & Humidifier for Large Room Up to 1200 ft2 is a strong alternative worth comparing directly against the top pick. Aeh300 efficiently purifies the air in rooms up to 1200 ft2. We combine the functions of humidifier and air purifier in one.\n\nSet next to Air Purifier and Humidifier Combo All in One for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Air purification",

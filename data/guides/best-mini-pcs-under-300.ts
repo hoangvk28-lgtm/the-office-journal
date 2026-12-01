@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31LlCbf8wEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX667HRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX667HRM",
     "description": "A genuine Ryzen 5 3500U barebone chassis at a very low starting price, appropriate for buyers wanting to add their own RAM and storage to stay well total. Genuine Ryzen 5 processor tier at a very low barebone price. On value, it comes in below GMKtec G3 Pro Mini PC Barebone Intel Core i3-10110U, which is worth weighing if cost is your deciding factor between the two. On the other side, Requires self-installation of RAM and storage components.",
     "specs": [
       "AMD Ryzen 5 3500U, up to 3.7GHz",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41CL4VABm1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR463LCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR463LCQ",
     "description": "A genuine Intel Core i3-10110U chip at a low starting price, appropriate for buyers wanting Intel's mature driver ecosystem well. On the other side, Verify current reviews as this is a newer listing.",
     "specs": [
       "Intel Core i3-10110U",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41GIF1yaVoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD7NRS93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD7NRS93",
     "description": "A complete build including 8GB RAM at this budget tier, appropriate for buyers wanting a ready-to-use machine without sourcing separate RAM and storage.\n\nOn the other side, Verify current reviews as this is a newer listing.",
     "specs": [
       "Intel N95, Up to 3.4GHz",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41sKXJEffSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ4C9ZY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ4C9ZY1",
     "description": "A genuine Core i3 chip with 8GB RAM and 256GB SSD already included, appropriate for buyers wanting a complete Intel-based build. The real tradeoff against that pick: 10th-gen Intel is an older chip generation. On the other side, Verify current reviews before purchase.",
     "specs": [
       "Intel Core i3-10110U",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41C8DZtap0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFCMGHJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFCMGHJT",
     "description": "Another efficient N95-based complete build, appropriate for buyers comparing similarly priced entry-level options for lighter everyday tasks. On the other side, Not appropriate for demanding multitasking workflows.",
     "specs": [
       "Intel N95, Turbo 3.4GHz",

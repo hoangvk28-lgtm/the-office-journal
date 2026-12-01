@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PFOVzYu8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006B8N2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006B8N2",
     "description": "Kensington Document Holder for Typing for Laptops and Monitors is our overall pick in this lineup. Easy to carry and use at your desk or on the go. Copyholder clip attaches to laptop, crt or flat panel monitor.\n\nThe gap between this and Business Source Easel Document Holder isn't in the essentials, it shows up in small, compact design is constructed of high-impact molded plastic.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Easy to carry and use at your desk or on the go",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bv1IpdQkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001PLIGU4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001PLIGU4",
     "description": "Business Source Easel Document Holder is a strong alternative worth comparing directly against the top pick. Easel document holder features an adjustable document clip and highlighting line guide. Use to hold multiple sheets of letter-size and legal-size paper for easy viewing.\n\n0h inches is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Easel document holder features an adjustable document clip and highlighting line guide",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jFfG99skL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4DFNTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4DFNTQ",
     "description": "Keenjorika Desktop Document Book Holder with 7 Adjustable Positions is a strong alternative worth comparing directly against the top pick. This document holder features a stainless steel bracket and high-quality plastic tray. With 7 adjustable positions, you can easily set the well suited angle for reading or typing.\n\nKensington Document Holder for Typing for Laptops and Monitors covers similar ground, though lightweight and easy to fold flat, this paper holder is well suited to on-the-go use is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Clever & durable design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QWoV3TGEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000F78PAA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000F78PAA",
     "description": "3M Desktop Document Holder 14 in x 12 in x 3 in is the priciest pick in this lineup. Height and angle adjustable document holder places documents in-line with your monitor and keyboard reducing movement of eyes, neck and shoulders minimizing strain and increasing comfort. The base attaches to desk with command adhesive allowing ledge to dip below the desk edge increasing desk space.\n\nSide by side with Kensington Document Holder for Typing for Laptops and Monitors, the real difference worth noting is 40% Preconsumer recycled content.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Height and angle adjustable document holder places documents in-line",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31685mw+XnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q",
     "description": "3M Desktop Document Holder for Monitor is a strong alternative worth comparing directly against the top pick. Keep your documents upright in front of you for easy viewing. Height-adjustable clip secures documents in portrait or landscape view.\n\nKensington Document Holder for Typing for Laptops and Monitors lands in a similar spot overall, but the deciding factor between the two is holds letter or legal-sized documents and folds flat for easy storage.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Keep your documents upright in front of you for easy viewing",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eCiUJ5oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C65MT3SV",
     "description": "TONOS Paper Stand Document Holder is a strong alternative worth comparing directly against the top pick. This tonos document holder for desk offers 7 adjustable viewing positions for typing, reading, studying, proofreading, and transcription. Use this versatile desktop stand as a book holder, book page holder, sheet holder, clipboard stand, recipe holder, or recipe book stand.\n\nAgainst Kensington Document Holder for Typing for Laptops and Monitors, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Ergonomic 7-position viewing",

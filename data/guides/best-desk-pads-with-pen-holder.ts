@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v9DX0m7VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9Y1K2N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9Y1K2N",
     "description": "KDD Desk Pad Mat Set is the strongest all-around choice here. This multifunctional magnetic desktop organizer features modular storage, so you can customize the position of the fixed pen holders, card and cup holders, and tablet holders according to your own habits. 5 x 14 inch large mouse pad offers plenty of space for a laptop, mouse and keyboard.\n\nKDD Desk Pad and Magnetic Organizer Set is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Multifunctional magnetic desktop organizer features modular storage",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b6aYcAZrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F25SV6TG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F25SV6TG",
     "description": "KDD Desk Pad and Magnetic Organizer Set is a strong alternative worth comparing directly against the top pick. Kdd mouse pad storage accessories feature a flexible magnetic accessory design, allowing you to freely arrange magnetic accessories on the desk pad to suit your workflow and help you improve your efficiency. 78 inches, this large desk pad easily accommodates full-size keyboards, mice, and other desktop items.\n\nSet next to KDD Desk Pad Mat Set, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "5-In-1 desk pad organizer set- this multifunctional desk mat",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bCS14w1bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQHTNQ2V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQHTNQ2V",
     "description": "Mouse Pad with Phone Holder & Pen Holders is a strong alternative worth comparing directly against the top pick. This desk mat has built-in magnetic function to ensure stability of smartphones and other Qi devices during charging.\n\nFoldable design for easy storage and transportation, well suited to office and travel use, which is the main thing that distinguishes this pick from KDD Desk Pad Mat Set.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Multifunctional design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vR+PlpofL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHMV1TY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHMV1TY1",
     "description": "Moonster 100% Full Grain Buffalo Leather Desk Pad with Ballpoint Pen & Pen is the priciest pick in this lineup. This leather desk pads features a slip-resistant backing, refined stitching, and a generous 31\" x 16\" size, providing the well suited real leather desk pad for keyboard and mouse. The moonster desk writing pad bundle includes a large leather desk mat, a matching double pen holder, and an executive ballpoint pen, all presented in a giftable box.\n\nWe value quality, craftsmanship, and ethical practices, a detail worth checking closely before choosing between this and KDD Desk Pad Mat Set.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "100% Full grain buffalo leather: unlike synthetic options",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dEC6iqvVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D172MLJC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D172MLJC",
     "description": "SUPEASY Pen Holder Desk Organizer is a strong alternative worth comparing directly against the top pick. 3 Compartments with built-in sticky notes holder: this desk organizer features 3 compartments to keep pens, pencils, scissors, rulers, paper clips and sticky notes neatly organized in one place. Made of durable smooth metal mesh, this desk pen holder is sturdy, lightweight and long-lasting.\n\nSet next to KDD Desk Pad Mat Set, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "3 Compartments with built-in sticky notes holder",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sn+f6NRFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFN1CN5R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFN1CN5R",
     "description": "Chicvilla Acacia Wood Sticky Note Holder with 3 Pen Holders is the most affordable pick here that still clears the capability floor for this category. Fits 3x3 inch sticky notes, memo cubes, or self-stick notes, plus 3 built-in pen holes for standard pens, markers, or pencils. Stores sticky notes, pens, and small supplies in one spot.\n\nAgainst KDD Desk Pad Mat Set, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "All-in-one size with pen storage",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZaWtbdgHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY3V88GK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY3V88GK",
     "description": "Acacia Wood Sticky Note Holder with Pen Slot is a strong alternative worth comparing directly against the top pick. This sticky note holder is made from natural acacia wood. The sticky note holder stays firmly in place thanks to four silicone pads on the bottom, which prevent sliding and shifting.\n\nAgainst KDD Desk Pad Mat Set, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Sticky note holder is made from natural acacia wood",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nhoEGa-jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQV6SDMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQV6SDMM",
     "description": "Marbrasse Pen Organizer with 2 Drawer is a strong alternative worth comparing directly against the top pick. Set of 3 compartments pen holder, 1 top tray, 1 notebook holder, and 2 drawers which have enough storage to allow for office supplies organization. This storage drawer organizer is crafted from durable ABS plastic, ensuring its strength and solidity for long-term use.\n\nKDD Desk Pad Mat Set is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Enough capacity",

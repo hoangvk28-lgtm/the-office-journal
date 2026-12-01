@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/612mey+zIsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004QWZIMI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004QWZIMI",
     "description": "61 cu ft this is larger than SentrySafe's compact chests, sized specifically to accommodate letter-size hanging files rather than just loose papers. It carries the same UL half-hour 1550°F classification and ETL digital-media verification as the brand's smaller boxes.\n\nThe flat key lock keeps the lid sealed during a fire event, and the black exterior gives it a more office-appropriate look than SentrySafe's colored chest options.",
     "specs": [
       "0.61 cu ft, fits letter-size hanging files",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "This box pairs UL fire classification with genuine ETL water-submersion verification, addressing both hazards a home emergency can bring rather than fire alone. The spacious interior specifically fits hanging file folders for passports, birth certificates, and insurance records.\n\nA durable key lock with two included keys secures the lid during a fire event, and the compact footprint is designed to slide into closets or under desks while remaining portable enough to relocate quickly.",
     "specs": [
       "UL 1/2hr fire rating, ETL water-submersion verified",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WUsrhDxML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM",
     "description": "A flush-mounted lid design distinguishes this from SentrySafe's other small chests, sealing tighter against both fire and water intrusion. It's classified to protect documents, valuables, and digital media like CDs, DVDs, hard drives, and memory sticks together.\n\nThe privacy key lock and carrying handle keep this in the same portable-chest category as SentrySafe's other small units, and the dark gray finish is a genuine color alternative to the brand's more common black.",
     "specs": [
       "0.28 cu ft, flush-mounted lid design",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "This is UL classified for 1/2 hour at 1550°F, not just a marketing claim, with a separate ETL water-verification for digital media like CDs and USB drives. A lifetime after-fire replacement guarantee backs the fire rating directly.\n\n197 cu ft usable interior it suits documents and small valuables, not bulk storage.",
     "specs": [
       "UL 1/2hr at 1550°F, ETL digital media verified",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413zQ2PYMHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000GB3CBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000GB3CBC",
     "description": "First Alert documents this chest withstanding 1550°F for 30 minutes while staying waterproof enough to keep contents dry even fully submerged, addressing both hazards separately rather than a vague combined claim.\n\n62 cu ft the interior is specifically sized for standard hanging file folders, and the clamp-style latch with key lock (2 keys included) gives a simple, reliable closure mechanism without batteries.",
     "specs": [
       "0.62 cu ft, fits standard hanging file folders",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q4Dj-+dCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTJWWDQZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTJWWDQZ",
     "description": "This hard-shell design is a genuine step up from soft fireproof bags, combining thickened silicone-coated fireproof insulated cotton with a rigid outer shell that passed the UL94-V0/5VA flame retardant test. The 13-pocket accordion folder inside organizes documents by category rather than leaving them loose.\n\nA built-in combination lock (no keys needed) and double metal zippers secure the contents, and the expandable 3\"-to-4\" thickness accommodates a laptop alongside standard letter and legal files.",
     "specs": [
       "15.5\"x11.5\"x3\" (expands to 4\"), hard-shell",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PQYUL3JpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K34LMXP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K34LMXP",
     "description": "This is a fireproof bag, not a rigid safe, built from UL-certified fire-resistant heat-insulating material with fully sealed waterproof zippers rated to survive a firefighter's hose spray at full blast, a specific, real-world test claim.\n\nTwo pockets with separate zippers organize legal-size documents, passports, and cash, and a night-reflective strip helps locate the bag quickly during an evacuation, a detail purpose-built for real emergency use rather than everyday storage.",
     "specs": [
       "15\"x11\", 2-pocket design",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XFuTI3LQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYDKPJDM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYDKPJDM",
     "description": "Buqoo Walnut Wood Tape Dispenser Desk Organizer for Office Home School is the strongest all-around choice here. Made from solid walnut wood with natural grain texture and a smooth finish, this tape dispenser adds warmth and elegance to any office, home, or workspace. The solid wood construction provides excellent stability, helping prevent sliding while dispensing tape and protecting your desktop from scratches.\n\nA functional wooden desk accessory for offices, home workspaces, classrooms, and creative areas, a detail worth checking closely before choosing between this and Desktop Tape Dispenser Heavy Duty Desk Accessories Floral Office Tape Dispensers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Made from solid walnut wood with natural grain texture and a smooth finish",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vhPG65jlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YLS9G1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YLS9G1X",
     "description": "Desktop Tape Dispenser Heavy Duty Desk Accessories Floral Office Tape Dispensers is a strong alternative worth comparing directly against the top pick. Mini desktop office tape dispenser is small, easy to carry and store, does not take up too much desktop space, ideal for office, home or travel use. The comfortable design makes the user less likely to feel tired during frequent cutting operations, while saving the trouble of finding break points and pulling the tape.\n\nAgainst Buqoo Walnut Wood Tape Dispenser Desk Organizer for Office Home School, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Roseup desktop tape dispenser is usually designed with intuitive one-handed operation mechanism",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311xlGoLLDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HVL8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HVL8C",
     "description": "Scotch Desktop Tape Dispenser is the best-value option in this roundup, priced lowest without a real capability gap. Deluxe black desktop tape dispenser with weighted base. Sleek wave design complements any décor.\n\nIdeal for easy, one-handed dispensing, a detail worth checking closely before choosing between this and Buqoo Walnut Wood Tape Dispenser Desk Organizer for Office Home School.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Deluxe black desktop tape dispenser with weighted base",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31x-TBjXtgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08N6VP51J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08N6VP51J",
     "description": "Lichamp Desktop Tape Dispenser Holder with Large 3 inch Core for Masking is a strong alternative worth comparing directly against the top pick. Lichamp tape dispenser is a handy item that can be placed anywhere. This wonderful item allows you to multi-task while dispensing the required amount of tape.\n\nBuqoo Walnut Wood Tape Dispenser Desk Organizer for Office Home School is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Multi-purpose uses",

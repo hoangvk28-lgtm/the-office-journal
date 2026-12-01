@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319HxD0dThL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ935RCF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ935RCF",
     "description": "Uniclife 3 Pack Pink Horizontal Badge Holders for Office IDs is the top pick in this comparison. Easy to open the case through the slot at the top, and to close it by pressing the 2 pieces together.\n\nHighly transparent windows on both sides, presenting you with super clear visual effect, which is the main thing that distinguishes this pick from KINGSUM 6Pcs Horizontal Badge Holders Sealable Waterproof Clear Plastic Name.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Hold 2 badges: inner size: 3.5\" l x 2.2\" w",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gyvCo3TyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08V8P26KP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08V8P26KP",
     "description": "KINGSUM 6Pcs Horizontal Badge Holders Sealable Waterproof Clear Plastic Name is the best-value option in this roundup, priced lowest without a real capability gap.\n\nPurchase badge holder / lanyard sets to avoid the frustration of buying unmatched holders, a detail worth checking closely before choosing between this and Uniclife 3 Pack Pink Horizontal Badge Holders for Office IDs.\n\nChoose this if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Waterproof, durable, reusable",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DGtsFY4jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL23H6XR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL23H6XR",
     "description": "Uniclife Fashionable Sliding Badge Holder Horizontal Leopard with Reel is a strong alternative worth comparing directly against the top pick. Extremely chic leopard print pattern against a black background adds a pop of visual brightness, perfectly complementing your style on the go.\n\nHeld up against Uniclife 3 Pack Pink Horizontal Badge Holders for Office IDs, both cover the basics equally well, what actually separates them is super easy to open or close the marbling card holder by sliding its back cover up or down.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Hold 2 badges: inner size: 3.4\" l x 2.2\" w",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LwlKu570L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXG8L55Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXG8L55Z",
     "description": "100 Pcs Horizontal Badge Holders is a strong alternative worth comparing directly against the top pick. Our name tag holder is made of quality PVC material, which is durable, not easy to wear. The high transparency of the id card plastic badge holder ensures that the contents are visualized, easy to read quickly, and scan, even if multiple badge holders overlap.\n\nAgainst Uniclife 3 Pack Pink Horizontal Badge Holders for Office IDs, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Package includes 100 pcs horizontal badge holders",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512irJcbehL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZF6SNB8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZF6SNB8",
     "description": "100 Pack of 4x3 Magnetic Name Badge Holders (White Printable Inserts Included) is the top-tier pick in this comparison. This magnetic name badge all-in-one kit contains everything you need for a hundred people with 100 pcs of 4\"x3\" inch horizontal badge holders with magnets already attached & white printable inserts. Pre-attached, strong magnets keep your name badge firmly attached without damaging your clothes or requiring pins or clips.\n\nSlide your name tag into the holder and attach it with the magnetic clip, which is the main thing that distinguishes this pick from Uniclife 3 Pack Pink Horizontal Badge Holders for Office IDs.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Great value",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RrkdeB+iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01E2BSVG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01E2BSVG2",
     "description": "5 Horizontal ID Card & Name Badge Holder is a strong alternative worth comparing directly against the top pick. Mifflin is an american-owned company that owns its overseas factories and ensures safe materials; be careful, protect your users! Flexible, resealable, zip top, and heavy duty PVC is durable and tear-resistant for long-lasting use.\n\nAgainst Uniclife 3 Pack Pink Horizontal Badge Holders for Office IDs, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Trusted & safe",

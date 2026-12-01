@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DwEDE4miL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B872VF1C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B872VF1C",
     "description": "4/5 Inch Thick Kitchen Mats for Floor is our overall pick in this lineup. The steprite kitchen mat is made of 4/5 inch thick memory foam for better support and comfort when standing. Comfort floor mat provides comfort when standing.\n\nThe surface is made of premium PVC material, which is water & stain resistant, a detail worth checking closely before choosing between this and FEATOL Anti Fatigue Mat for Standing Desk & Kitchen Floor.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Thicker mat",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517mM+eEdTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X2RP4DG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X2RP4DG",
     "description": "FEATOL Anti Fatigue Mat for Standing Desk & Kitchen Floor is a strong alternative worth comparing directly against the top pick. This anti fatigue mat standing desk office is effective in reducing stress and pressure on feet, knees and lower back over long standing periods. Unique 9/10\" cushion thickness of the standing mat for exceptional comfort and relief from fatigue.\n\nSet next to 4/5 Inch Thick Kitchen Mats for Floor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Anti fatigue standing desk mat",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VMVxPp2rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5WRQM63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5WRQM63",
     "description": "1-Inch Thick Anti-Fatigue Mat for Kitchen and Standing Desk is a strong alternative worth comparing directly against the top pick. Ultimate comfort with 1-inch extra-thick cushioning: experience all-day relaxation with tranquilmoments kitchen mats, engineered with an ultra-comfortable 1” thick cushion. Made with high-density PVC foam, this mat provides strong support and soft cushioning to ease pressure on your back, knees, and joints.\n\nWeighing this against 4/5 Inch Thick Kitchen Mats for Floor, stay safe on your feet with a slip-resistant bottom that grips securely to most floor surfaces ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Ultimate comfort with 1-inch extra-thick cushioning: experience all-day relaxation with tranquilmoments kitchen mats",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OwRnqRK-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4PNCVGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4PNCVGY",
     "description": "FEATOL Anti Fatigue Mat Industrial is a strong alternative worth comparing directly against the top pick. This anti-fatigue comfort mat is constructed from 9/10 inch advanced high-density memory foam for a superior cushioning experience. Whether you are repairing the car in the garage, working in the factory, standing at the desk, cooking in the kitchen, or washing in the laundry, you can use this kitchen mat.\n\n4/5 Inch Thick Kitchen Mats for Floor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Anti-fatigue standing mat",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419Yl-oEBWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZS4PRJH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZS4PRJH",
     "description": "4/5 Inch Thick Kitchen Mat is a strong alternative worth comparing directly against the top pick. The surface of our kitchen mat is waterproof and stain resistant; if liquid is accidentally dripped on the mat, just wipe it clean with a damp cloth and use any common household cleaner to wipe away the dirt.\n\nSet next to 4/5 Inch Thick Kitchen Mats for Floor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Comfort support",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51C-Nk08dvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6Y3Q7PS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6Y3Q7PS",
     "description": "2mm PVC leather surface with a soft-touch texture, paired with a resilient, eco-friendly foam core.\n\nDelivered flat, not rolled, our mat arrives in well suited condition with no unsightly curls or creases, a detail worth checking closely before choosing between this and 4/5 Inch Thick Kitchen Mats for Floor.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Exceptional comfort & support",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jGYl-b9EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJZMQDS3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJZMQDS3",
     "description": "1\" Extra Thick Kitchen Floor Mat Anti Fatigue Rug Standing Desk Mats, Black is a strong alternative worth comparing directly against the top pick. Specially designed with a 1-inch extra-thick cushion, this standing mat offers exceptional comfort and fatigue relief. Made from high-quality polyurethane (PU) material, this mat features 140d high-pressure integrated molded foam for high density and superior rebound.\n\n4/5 Inch Thick Kitchen Mats for Floor lands in a similar spot overall, but the deciding factor between the two is well suited to standing desks, offices, kitchen counters, laundry rooms, and workbenches.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Ergonomic comfort",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417Pv96VCvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0797Q5HL7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0797Q5HL7",
     "description": "ComfiLife Anti Fatigue Floor Mat, 3/4 Inch Thick Kitchen Mats for Floor is a strong alternative worth comparing directly against the top pick. Comfilife kitchen mats for floor enhance comfort while standing. The comfilife cushioned mat core is made of 3/4 thick, high-density memory foam that reduce discomfort on feet, knees, legs, and back while standing for an extended period.\n\nSet next to 4/5 Inch Thick Kitchen Mats for Floor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Exceptional comfort anti fatigue mat",

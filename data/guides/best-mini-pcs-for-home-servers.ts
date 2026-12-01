@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "199 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51I+6dQFNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW",
     "description": "A well-reviewed Ryzen 7 7730U build with 16GB RAM and 1TB SSD, a U-class chip appropriate for the efficient, always-on power draw a home server needs.\n\n2 SSD for one main reason. 2 SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Gaming branding suggests this isn't purpose-built for server use.",
     "specs": [
       "AMD Ryzen 7 7730U (efficient U-class)",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "435 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41y2SJA4I2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796",
     "description": "A low-power Ryzen Embedded chip designed for efficient, always-on operation, appropriate for buyers prioritizing minimal 24/7 idle power draw for a home server.\n\nOn the other side, Embedded chip trades peak performance for efficiency.",
     "specs": [
       "AMD Ryzen Embedded R2514",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "965 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41mRy1hD2yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D",
     "description": "On the other side, 512GB SSD may need expansion for larger storage needs.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -284,7 +284,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "608 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41vyA6W1KWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBYB71GJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBYB71GJ",
     "description": "The same efficient Ryzen 7 7730U with 16GB RAM and 1TB PCIe SSD, appropriate for buyers wanting a straightforward home server build at a reasonable price.\n\n0-star rating, verify current reviews for reliability reports.\n\nOn the other side, Verify headless boot behavior without a monitor attached.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ydc8fgeIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC",
     "description": "A genuine HS-class Ryzen 7640HS with dual NIC networking, appropriate for buyers wanting stronger sustained performance alongside server-specific networking capability.\n\nOn the other side, Higher price than the most budget-focused server picks.",
     "specs": [
       "AMD Ryzen 7640HS (HS-class)",

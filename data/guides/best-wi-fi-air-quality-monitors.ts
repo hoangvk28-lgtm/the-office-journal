@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DBTZ2PDdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV2HQW2M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV2HQW2M",
     "description": "Temtop WiFi Air Quality Monitor M100 2nd Gen is the strongest all-around choice here. 5, pm10, co2, tvoc, temperature, humidity and aqi. 4 ghz WiFi for live data and notifications.\n\nAcuRite (17012M) Wi-Fi Indoor Air Quality Monitor for Particulate Matter is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "All-in-one air quality monitor with high precision sensors: monitor",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wkhYJ3lQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYGBD1MK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYGBD1MK",
     "description": "AcuRite (17012M) Wi-Fi Indoor Air Quality Monitor for Particulate Matter is a strong alternative worth comparing directly against the top pick. Stay on top of indoor air quality in your home, office, garage, basement, studio, or any other indoor place. 5, and pm10), formaldehyde, and total volatile organic compounds.\n\nSet next to Temtop WiFi Air Quality Monitor M100 2nd Gen, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Iaq awareness",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OLOxxBUrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HCJ1D899?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HCJ1D899",
     "description": "Air Quality Monitor is a strong alternative worth comparing directly against the top pick. 0, pm10, tvoc, hcho, real-time date, temperature and humidity. 4ghz WiFi and works with \"smart life\" and \"tuya smart\" app, letting you remotely check air indicators and battery level in real time.\n\nAgainst Temtop WiFi Air Quality Monitor M100 2nd Gen, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Smart air quality detector with all-round monitoring capabilities, professionally tracking aqi",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uaexUgyzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1CRBH9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1CRBH9K",
     "description": "Kidde Smart CO Detector + Indoor Air Quality is a strong alternative worth comparing directly against the top pick. 4 ghz wi-fi; sounds a loud 85-DB alarm when co is detected.\n\nAgainst Temtop WiFi Air Quality Monitor M100 2nd Gen, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Real-time notifications",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dkotKfkLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFMZL15X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFMZL15X",
     "description": "GoveeLife Smart Air Quality Monitor CO2 Detector H5140 is a strong alternative worth comparing directly against the top pick. Equipped with the scd4x co2 sensor (photoacoustic ndir principle), it ensures accuracy of ±(40ppm + 5%), a 5s refresh rate, and built-in pressure compensation for any altitude. When co2 levels, temperature, or humidity exceeds customizable thresholds, this air monitor triggers three types of warnings: a built-in buzzer, instant app notifications, and detailed email reports.\n\nTemtop WiFi Air Quality Monitor M100 2nd Gen is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Fast & accurate",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RG-IuWmQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRWHXJZT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRWHXJZT",
     "description": "AprilAire ZAWTHCPV Smart Indoor 5-in-1 Wi-Fi Air Quality Monitor is the top-tier pick in this comparison. Simple color scheme provides convenient status at-a-glance to guide you to know how to monitor indoor air quality. Monitor actual values and trends in your indoor air quality while receiving expert tips and education.\n\nSet next to Temtop WiFi Air Quality Monitor M100 2nd Gen, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Smart indoor 5-in-1 wi-fi air quality monitor that measures pm2.5 particulate matter (air pollution)",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qfZxwlglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3",
     "description": "Amazon Smart Air Quality Monitor is a strong alternative worth comparing directly against the top pick. An alexa air quality monitor that makes it easy to understand what’s in your indoor air. 5), volatile organic compounds (vocs), carbon monoxide (co), humidity, and temperature.\n\nTemtop WiFi Air Quality Monitor M100 2nd Gen is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Alexa air quality monitor that makes it easy to understand what’s in your indoor air",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tiHJ56nFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYP1VF99?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYP1VF99",
     "description": "AIRNERGY 12-in-1 Air Quality Monitor Indoor for Baby Nursery is a strong alternative worth comparing directly against the top pick. 0 (air pollution detector), tvoc (kitchen gases, fumes, cleaning products), pollen, noise (decibel meter), aqi, temperature, and humidity in real time. This home air quality test kit features a premium ndir (non-dispersive infrared) co2 sensor with anti‐interference and temperature compensation, plus laser pm and electrochemical hcho sensors.\n\nAgainst Temtop WiFi Air Quality Monitor M100 2nd Gen, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Accurately track co2",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nE4ONDOPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VZNFPZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VZNFPZS",
     "description": "Hard Plastic 3 Card Badge Holder with Retractable Reel is the strongest all-around choice here. Great for military, corporate, government, police & contractors. Frosted clear front window so your most important card is front and center - most holders can handle 1 or 2 id's but this case holds three standard id key card I'd badges.\n\nWeighing this against ABEYATH 10 Pack Extra Thick ID Card Name Badge Holder Heavy Duty Waterproof, clips wherever you need it ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Great for military, corporate, government, police & contractors",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418mqEb-1HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XTTWL4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XTTWL4T",
     "description": "ABEYATH 10 Pack Extra Thick ID Card Name Badge Holder Heavy Duty Waterproof is a strong alternative worth comparing directly against the top pick. 4mm or even thinner of generic items on the market. The name badge holder is made of premium PVC material, rosh certified.\n\n5\"l, can easily hold 3pcs credit card size cards, a detail worth checking closely before choosing between this and Hard Plastic 3 Card Badge Holder with Retractable Reel.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Extra thickness",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TNcN5d5YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B017TH4OPI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B017TH4OPI",
     "description": "Specialist ID Vertical Top Load Three Card Badge Holder is a strong alternative worth comparing directly against the top pick. 3 Cards - all cards load from top of sturdy rigid case (can hold 3 standard cr80 30 credit / drivers license sized badges) - spid-9070.\n\nAgainst Hard Plastic 3 Card Badge Holder with Retractable Reel, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Hard plastic vertical format I.d",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31J7lffk0-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079ZKQBMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079ZKQBMV",
     "description": "3 Pack - Slim Heavy Duty Badge Holders - Hard Plastic Clear Polycarbonate is a strong alternative worth comparing directly against the top pick. The polycarbonate lanyard slot hole on back works best with a vinyl badge strap, but holds much better than the competition when used with metal swivel hook neck lanyards. Clear with slightly frosted plastic that protects id and refracts light to prevent glare off of your photo id badge.\n\nSet next to Hard Plastic 3 Card Badge Holder with Retractable Reel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Never worry about card falling out again - vinyl",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tRGLh-PdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09RX42KWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09RX42KWQ",
     "description": "2 Pack - 3 Card Badge Holder Up to Three ID Badges - Heavy Duty Vertical Rigid is the premium option here, positioned above the rest on price. Super popular for for aviation / pilot, faa, homeland security, TSA agents and airline / airport employees who carry multiple rfid & token cards to work each day.\n\nSet next to Hard Plastic 3 Card Badge Holder with Retractable Reel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Top loading three id card badge holder - top",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fsmtHrFuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS6FKDLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS6FKDLK",
     "description": "Retractable ID Badge Holder Reel: Clear Card Case with Belt Clip is a strong alternative worth comparing directly against the top pick. Heavy-duty metal reel paired with a uhmwpe fiber cord withstands 100,000+ pulls, delivering 3x the toughness of standard reels. Features a smooth 24\" retractable tether with a stainless steel key ring.\n\nWeighing this against Hard Plastic 3 Card Badge Holder with Retractable Reel, this sturdy metal clip stays firmly attached to belts, pockets, or backpacks ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Built tough for heavy-duty use",

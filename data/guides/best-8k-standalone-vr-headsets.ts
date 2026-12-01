@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31azpEwrHiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV",
     "description": "TECKNET VR Headset for Phone is the top pick in this comparison. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Enjoy all-day comfort with the tecknet vr headset.\n\nOculus Rift S PC-Powered VR Gaming Headset is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41++jAz6BgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QLRRQB3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QLRRQB3",
     "description": "Oculus Rift S PC-Powered VR Gaming Headset is a strong alternative worth comparing directly against the top pick.\n\nAgainst TECKNET VR Headset for Phone, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Brand new in box"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qZ4hIVtbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3TFTMNK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3TFTMNK",
     "description": "Vision 8K Plus Compatible for Pimax Vision 8K+ VR Headset 8K Plus VR Headset is the priciest pick in this lineup. Adopt advanced lens optics to deliver wide panoramic viewing and sharp HD visuals, immersing users fully into vivid virtual scenarios. Ergonomically balanced frame paired with adjustable fitting design removes uncomfortable pressure spots for all-day comfortable prolonged wear.\n\nTECKNET VR Headset for Phone is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Adopt advanced lens optics to deliver wide panoramic viewing and sharp HD visuals",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MMPTYoYwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D49WRMF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D49WRMF5",
     "description": "Pimax Crystal Light VR Headset with Controllers is a strong alternative worth comparing directly against the top pick. You can play all popular vr games, such as half-life: alyx, beat saber, vr chat.... 2880×2880 Per-eye resolution with 35 ppd for razor-sharp details, even small in-game text.\n\nThe gap between this and TECKNET VR Headset for Phone isn't in the essentials, it shows up in large fov (close to natural human vision) enhances presence in vr.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Steam vr compatibility",
@@ -327,7 +327,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zOTx35AZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3V22GQB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3V22GQB",
     "description": "8KX VR Headset Virtual Reality Glasses Bundle Play Kit and Hand Tracking is a strong alternative worth comparing directly against the top pick. Adopt advanced lens optics to deliver wide panoramic viewing and sharp HD visuals, immersing users fully into vivid virtual scenarios. Ergonomically balanced frame paired with adjustable fitting design removes uncomfortable pressure spots for all-day comfortable prolonged wear.\n\nAgainst TECKNET VR Headset for Phone, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Adopt advanced lens optics to deliver wide panoramic viewing and sharp HD visuals",
@@ -355,7 +355,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311JcBAjNNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B4NLKKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B4NLKKF",
     "description": "Oculus Go Standalone Virtual Reality Headset is a strong alternative worth comparing directly against the top pick. Oculus rift s requires your facebook account to log in, making it easy to meet up with friends in vr and discover communities around the world.\n\nAgainst TECKNET VR Headset for Phone, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Personal viewing",

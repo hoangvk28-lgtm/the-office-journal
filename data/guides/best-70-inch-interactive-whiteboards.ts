@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PJwJ0WlKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3T2LRYT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3T2LRYT",
     "description": "The 75-inch COOLHOOD board shares its 65-inch sibling's octa-core processor, Android 13, 128GB storage, and 20-point multi-touch at 6ms response and plus-or-minus 1mm precision, scaled up for larger rooms.\n\nThe same open app ecosystem, QR-code file sharing, and video conferencing integration with Zoom, Meet, Teams, and Webex carry over unchanged, and the stand again ships separately from the included wall mount.",
     "specs": [
       "75in 4K, Android 13, 20-point touch",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JElj6D14L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT6PSH74?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT6PSH74",
     "description": "The 75-inch sibling to NEWORK's 65E carries identical Google EDLA certification, Android 14 with 8GB RAM and 64GB storage, and the same 50-point multi-touch supporting 10 simultaneous writers, just scaled to a larger classroom or conference room.\n\nThe 178-degree viewing angle and 85% NTSC color gamut keep the larger screen legible from wider seating angles, and wireless casting for up to 16 devices carries over unchanged from the smaller model.",
     "specs": [
       "75in 4K, EDLA-certified Android 14",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tREqASFRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQZMFVPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQZMFVPV",
     "description": "This 65-inch board runs Android 13 with 8GB RAM and 128GB ROM, a straightforward 4K UHD panel with 20-point infrared touch for accurate writing, dragging, and zooming without the premium AI camera hardware of pricier rivals.\n\nA built-in HD camera and sensitive microphone array cover video conferencing needs without extra devices, and wireless screen mirroring works across Windows, Mac, IOS, and Android with one-click projection for straightforward content sharing.",
     "specs": [
       "65in 4K, Android 13, 20-point touch",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dHGy29MlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRLYC1Z7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRLYC1Z7",
     "description": "This 75-inch board runs both Android and Windows in a genuine dual-system design, letting buyers switch between platforms to suit education, business, or entertainment needs without separate hardware, backed by 8GB RAM and 128GB storage.\n\nMulti-screen split display supports up to 4 devices simultaneously for comparing lesson materials or team brainstorming, and smart touch recognition supports over 20 languages with scan-to-save and one-click sharing for a streamlined workflow.",
     "specs": [
       "75in 4K, dual Android + Windows OS",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JwAk52DvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBSSRTL",
     "description": "COOLHOOD's 65-inch board runs an octa-core (4 A73 + 4 A53) processor with Android 13 and 128GB storage, backed by 20-point multi-touch with a 6ms response time and plus-or-minus 1mm precision for smooth annotation and sketching.\n\nAn open app ecosystem with enterprise-grade security lets IT admins install whatever apps a specific deployment needs, and QR-code file sharing speeds up distributing notes without cables. The stand ships separately from the wall mount due to its size, worth planning for before installation day.",
     "specs": [
       "65in 4K, Android 13, 20-point touch",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GFRZhBw4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BC37HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BC37HB",
     "description": "The Pro version steps up JAV's line with a 48MP AI camera, 100W soundbar, and an 8-array microphone with 180-degree pickup plus AI noise suppression, voice enhancement, and echo cancellation, a serious video conferencing hardware set.\n\nAI-powered teaching aids include OCR text recognition, palm-erase technology, multi-finger zoom, and preloaded sports/creative templates for coaching scenarios. Face recognition and speaker tracking let the camera automatically frame whoever is speaking during a meeting.",
     "specs": [
       "55in 4K, 48MP AI camera, 100W soundbar",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O9OscQVSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWLB9YQN",
     "description": "JAV's board carries genuine Google EDLA certification with screen lock and USB password protection for data confidentiality, plus secure wireless file sharing via QR code that doesn't compromise security during collaboration.\n\nAndroid 14 with 8GB RAM and 128GB storage handles heavy workloads, and 4mm anti-glare tempered glass on the 4K touchscreen keeps images bright and sharp with minimal reflections even in brightly lit rooms, with a built-in camera for remote conferencing.",
     "specs": [
       "55in 4K, EDLA-certified Android 14",

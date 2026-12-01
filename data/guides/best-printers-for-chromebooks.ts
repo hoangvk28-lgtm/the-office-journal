@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF",
     "description": "The DeskJet 4355 supports standard wireless printing that generally works with ChromeOS's driverless printing setup over IPP Everywhere, though HP's listing doesn't explicitly call out ChromeOS or Chromebook certification. It's a low-cost entry point for a household that mostly needs occasional document and photo printing from a Chromebook.\n\nBefore buying specifically for a Chromebook, check HP's current support page for this model to confirm IPP Everywhere or Google Cloud Print successor compatibility, since driver-based features some HP printers offer on Windows or Mac won't apply the same way from ChromeOS.\n\nStandard wireless generally compatible with ChromeOS driverless printing.",
     "specs": [
       "Wireless all-in-one: print, scan, copy",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415PuxvZ1wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9",
     "description": "The PIXMA TR4720 includes an auto document feeder alongside standard wireless printing, useful for a Chromebook user scanning multi-page documents through ChromeOS's built-in scanning support rather than a manufacturer's dedicated app. Its wireless setup follows the same general protocols that typically support driverless ChromeOS printing.\n\nCanon doesn't advertise explicit Chromebook certification for this model, so confirm current IPP Everywhere support on Canon's compatibility page before buying if Chromebook printing is your primary use case rather than a secondary one.",
     "specs": [
       "Auto document feeder",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31eKmxnpbkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096N8DN2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096N8DN2H",
     "description": "The ET-2800's cartridge-free ink tank system pairs with standard wireless printing that generally works with ChromeOS's driverless setup, giving Chromebook households a lower long-run ink cost without any additional Chromebook-specific consideration. As with the other picks here, Epson doesn't explicitly certify this model for ChromeOS in its listing.\n\nBefore buying, check Epson's current IPP Everywhere or driverless printing support page for this exact model, since driverless compatibility can differ even between similar EcoTank models depending on firmware version.",
     "specs": [
       "Cartridge-free ink tank system",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31G4p897b8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09P45LR5T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09P45LR5T",
     "description": "The ET-4800 adds an ADF and Ethernet on top of the same ink tank system, giving a Chromebook-based home office an option to connect over a wired network if wireless driverless printing runs into setup issues on a particular router. Its scan and copy functions work through ChromeOS's built-in tools rather than a dedicated app.\n\nAs with the ET-2800, Epson's listing doesn't explicitly certify Chromebook or IPP Everywhere compatibility, so check Epson's current support page for this model, particularly if you plan to rely on the Ethernet connection option for ChromeOS printing reliability.",
     "specs": [
       "Cartridge-free ink tank system",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41LqmhjzXHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGC43YCL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGC43YCL",
     "description": "8-inch color display makes it easier to confirm the printer's network status and IP address directly on the device, useful when troubleshooting a driverless printing connection from ChromeOS's more limited settings menu. Automatic duplex printing is included alongside standard wireless support.\n\nBrother doesn't advertise explicit Chromebook certification for this model either, so verify current IPP Everywhere support on Brother's compatibility page before buying, especially since ChromeOS's print settings won't expose the same troubleshooting detail as Windows or Mac.",
     "specs": [
       "1.8\" color display",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Pb1fcUXbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV",
     "description": "For a Chromebook household that mostly prints text documents, like school assignments or work paperwork, this monochrome laser's standard wireless support and duplex printing pair with a lower cost per page than any inkjet in this list. Alexa compatibility is a bonus for households with smart speakers already set up.\n\nAs with the other picks, Brother's listing doesn't explicitly certify ChromeOS compatibility, so confirm current driverless printing support on Brother's site, particularly since ChromeOS printing settings expose fewer options than a full driver install would on another platform.",
     "specs": [
       "Monochrome laser engine",
@@ -383,7 +383,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41QF6tPh3FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W69LJ41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W69LJ41",
     "description": "The PIXMA TS5320 explicitly advertises AirPrint support, and printers with confirmed AirPrint compatibility are generally more likely to also support IPP Everywhere, the same underlying standard ChromeOS relies on for driverless printing, since both protocols share common ground. That makes this one of the more reassuring picks in this list, though it's still not an explicit Chromebook certification.\n\nConfirm current ChromeOS compatibility on Canon's support page before buying, since AirPrint support and full IPP Everywhere driverless support, while related, aren't guaranteed to be identical across every firmware version.\n\nWireless all-in-one with scan and copy.",
     "specs": [
       "AirPrint support advertised",

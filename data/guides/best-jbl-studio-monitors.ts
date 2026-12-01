@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NDVJev8DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088VSBV65?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088VSBV65",
     "description": "(2) JBL 305P MkII 5\" 2-Way Active Powered Studio Reference Monitors Speakers is the top pick in this comparison. Mkii’s patented image control waveguide delivers precise, immersive sound with a wide sweet spot, ideal for music production and podcasting. Dual 41-watt class-d amplifiers in the 305p mkii ensure dynamic range and deep bass via a 5-inch woofer and slip stream port, well suited to cinematic sound design.\n\nSide by side with JBL Professional 305PMkII 5-Inch 2-Way Powered, the real difference worth noting is mkii’s boundary eq and HF trim adjust low and high frequencies to suit any room, ensuring accurate mixes for vloggers and producers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Crystal-clear imaging",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410xKHGPVxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077N2GQXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077N2GQXC",
     "description": "JBL Professional 305PMkII 5-Inch 2-Way Powered is a strong alternative worth comparing directly against the top pick. Updated HF and LF transducers: new design improvements result in optimized damping for superior transient response and impressive deep bass with lower harmonic distortion.\n\n(2) JBL 305P MkII 5\" 2-Way Active Powered Studio Reference Monitors Speakers lands in a similar spot overall, but the deciding factor between the two is restores neutral low frequency response when speakers are placed on the work surface and adjacent to walls.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Mkii series features next-generation jbl transducers, new",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZE3H4qTkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZR2G296?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZR2G296",
     "description": "JBL Professional 1 Series 104-BT Compact Desktop Reference Monitors with is a strong alternative worth comparing directly against the top pick. Master monitor includes electronics for the extension monitor, minimizing wiring and clutter.\n\nBluetooth, aux, RCA, TRS, all, which is the main thing that distinguishes this pick from (2) JBL 305P MkII 5\" 2-Way Active Powered Studio Reference Monitors Speakers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Proprietary coaxial driver combines 4.5-inch (118 mm)",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RuW0x4vfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHYLCLVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHYLCLVD",
     "description": "JBL 4305P Studio Monitor Powered Bookshelf Speaker Pair with Bluetooth (Aspen is the priciest pick in this lineup. The jbl 4305p studio monitor is a completely self-contained powered loudspeaker system featuring high-resolution streaming audio and prosumer connectivity. Patented jbl acoustic technologies render sound with accuracy & powerful dynamics while extensive wired and wireless connectivity open a world of possibilities for the music lover & content creator.\n\n(2) JBL 305P MkII 5\" 2-Way Active Powered Studio Reference Monitors Speakers lands in a similar spot overall, but the deciding factor between the two is the integrated streaming engine provides both wired and wireless network audio capabilities via google chromecast built-in apple airplay 2 and bluetooth audio.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Jbl 4305p studio monitor is a completely",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JrAdoxzyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C5L7NKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C5L7NKV",
     "description": "5\" Studio Monitoring Speakers (Pair) is a strong alternative worth comparing directly against the top pick. Updated HF and LF transducers: new design improvements result in optimized damping for superior transient response and impressive deep bass with lower harmonic distortion.\n\nThe gap between this and (2) JBL 305P MkII 5\" 2-Way Active Powered Studio Reference Monitors Speakers isn't in the essentials, it shows up in restores neutral low frequency response when speakers are placed on the work surface and adjacent to walls.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "This bundle",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mVLgcWIML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C54DPBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C54DPBD",
     "description": "(2) JBL 308P MkII 8\" 2-Way Active Powered Studio Reference Monitors Speakers is a strong alternative worth comparing directly against the top pick. Mkii series features next-generation jbl transducers, new boundary eq, and a sleek new design. Updated HF and LF transducers: new design improvements result in optimized damping for superior transient response and impressive deep bass with lower harmonic distortion.\n\nRestores neutral low frequency response when speakers are placed on the work surface and adjacent to walls, a detail worth checking closely before choosing between this and (2) JBL 305P MkII 5\" 2-Way Active Powered Studio Reference Monitors Speakers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Mkii series features next-generation jbl transducers, new",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-xBfITElL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GFQ3KBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GFQ3KBX",
     "description": "JBL 308P MkII Powered 8\" Two-Way Studio Monitor with Isolation Pad for Studio is a strong alternative worth comparing directly against the top pick.\n\n(2) JBL 305P MkII 5\" 2-Way Active Powered Studio Reference Monitors Speakers covers similar ground, though neodymium woven-composite tweeter: 1\" is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Bi-amplified powered reference monitor",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yi6QxCfML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZR2DPCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZR2DPCG",
     "description": "JBL Professional 1 Series 104-BT Compact Desktop Reference Monitors with is the most affordable pick here that still clears the capability floor for this category. 5\" powered studio monitors with coaxial driver design.\n\n60w class d amplification, a detail worth checking closely before choosing between this and (2) JBL 305P MkII 5\" 2-Way Active Powered Studio Reference Monitors Speakers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "4.5\" powered studio monitors with coaxial driver",

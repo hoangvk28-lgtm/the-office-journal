@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xl9SNhMKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVW6RTT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVW6RTT5",
     "description": "Well suited Fit Shield Wallets Florida and Connecticut Belt Clip Badge Holder is our overall pick in this lineup. Florida and connecticut corrections badge holder with a belt clip and metal ball neck chain. 100% Genuine leather badge holder has reinforced stitching, drum dyed leather, high quality construction, and is extra durable.\n\nSet next to Police Badge Holder Belt Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Florida and connecticut corrections badge holder with a belt clip and metal ball neck chain",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517aGRkRcgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF1R3WC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF1R3WC2",
     "description": "Police Badge Holder Belt Clip is the best-value option in this roundup, priced lowest without a real capability gap. 1 inches, suiting a wider range of badge shapes than standard round security badge holders. This police badge holder features two elongated slots on the front for easy installation and positioning, making it compatible with badges of various sizes and shapes.\n\nThis sheriff badge holder is highly versatile and of excellent quality, a detail worth checking closely before choosing between this and well suited Fit Shield Wallets Florida and Connecticut Belt Clip Badge Holder.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Size and practicality",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vC6u2D10L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W7H9FB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W7H9FB2",
     "description": "AKITSUMA Police Badge Holder is a strong alternative worth comparing directly against the top pick. Made of cowhide, black, metal clip and stainless steel chain included, heavy duty for professional use.\n\nWear around neck or on belt, for oval and eagle top style badges, which is the main thing that distinguishes this pick from well suited Fit Shield Wallets Florida and Connecticut Belt Clip Badge Holder.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Made of cowhide",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wxrkcqJ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GPJKPC3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GPJKPC3",
     "description": "Wisdompro Cowhide Leather Police Badge Holder Belt Clip with Chain is a strong alternative worth comparing directly against the top pick. 7cm), sturdy and easy to put badge on and off, good enough for government work. Selected of high quality cowhide leather, heavy duty mn-steel clasp, durable hook and loop material, well constructed, stitching and looks very professional.\n\nAgainst well suited Fit Shield Wallets Florida and Connecticut Belt Clip Badge Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Universal size that fit for most police badge 3 7/8\" x 3\"",

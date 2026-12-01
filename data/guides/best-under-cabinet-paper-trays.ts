@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31riD7s9KCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF7W67W5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF7W67W5",
     "description": "SONGWAY 5-Tier Stackable Paper Tray is the strongest all-around choice here. This stackable paper tray features a flexible modular system, stack all tiers vertically for maximum storage, or use individual/partial trays to fit your workspace. 2-inch thick high-quality PVC foam board, this desk tray is non-toxic, formaldehyde-free, and paint-free with high ignition safety.\n\nWeighing this against DALTACK 3 Tier Letter Tray Paper Organizer with Sliding Mesh Trays Black, maximize your desk’s vertical space with this compact organizer ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Modular stackable & detachable",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LrpBEmGcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0968JFXXT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0968JFXXT",
     "description": "DALTACK 3 Tier Letter Tray Paper Organizer with Sliding Mesh Trays Black is a low-cost pick that doesn't skip the essentials. Keep paperwork organized without crowding your desk. Designed for letter and a4 paper, folders, mail, bills, and notebooks, this paper organizer for desk keeps everyday documents visible and easy to reach.\n\nAgainst SONGWAY 5-Tier Stackable Paper Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Space-saving design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NmQmqbziL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S",
     "description": "4 Pack Stackable Paper Trays for Letter Documents is a strong alternative worth comparing directly against the top pick. These trays are stackable, allowing you to maximize vertical space on your desk or workspace, keeping your documents organized without taking up too much room. Made from high-quality materials, these trays are designed to withstand daily use while maintaining their shape and functionality, ensuring long-lasting organization.\n\nAgainst SONGWAY 5-Tier Stackable Paper Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Durable construction",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pkmcrLZHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5GR1D24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5GR1D24",
     "description": "MOLIGOU Under Desk Storage Shelf is a strong alternative worth comparing directly against the top pick. Crafted from metal with powder coated finish, anti-corrosion for long lasting performance and durability, sturdy to hold heavy items. Comes with a felt pad that you can peel off the sticker and put it to the base of the shelf, protect from scratches and the noise of metal scraping, creat a quiet and serene working environment.\n\nSONGWAY 5-Tier Stackable Paper Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Sturdy material",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eSz5zhClL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3MZ9BP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3MZ9BP3",
     "description": "SVNNELP Large Under Desk Table Drawer Storage Organizer A4 is a strong alternative worth comparing directly against the top pick. 8\"h inches, which can store a4 paper and other documents inside, enough to keep your office organized. The under desk drawer attachment can store notebook, pen, scissors, headphones and other small tools, make your the desktop tidy.\n\nAgainst SONGWAY 5-Tier Stackable Paper Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Large capacity",

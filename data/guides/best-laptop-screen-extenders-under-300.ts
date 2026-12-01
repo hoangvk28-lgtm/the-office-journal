@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wsTOnkUGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1NK4JXD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1NK4JXD",
     "description": "6 inch 1080P IPS panels at 300 nits of brightness, a step up from the 280 nit ZUMWALT pick covered in our under $200 and under $250 guides, with the same 178 degree viewing angle and clip-free, top-baffle-free design that reduces stress on your laptop's hinge.\n\n9 lbs total, it's actually lighter than the standard ZUMWALT P7 triple-screen pick despite the brightness upgrade, and includes a premium carrying case for transport. Like other triple-screen extenders in this niche, it requires two full-featured USB-C ports for the simplest setup, and MacBook M1/M2/M3 users without one will need an additional H5-T cable, HDMI, and USB-A connection not included in the box.\n\nBest for buyers who want the brightest 1080P triple-screen panels in this comparison at a lighter total weight than the standard-brightness alternative.",
     "specs": [
       "Dual 15.6\" FHD 1080P IPS, 300 nits, 178 degree viewing",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412dJY9u5rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4RYNZCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4RYNZCX",
     "description": "This is the same 16 inch 1200P triple-screen pick featured in our under $250 guide, included here because at $10 below the 300 nit P7 pick above, the choice between them comes down entirely to whether you value resolution and vertical workspace or raw brightness more for your specific work.\n\nIts 1920x1200 resolution and 16:10 aspect ratio show more spreadsheet rows and code lines than the 1080P panels on the other picks in this guide, and its CNC-machined aluminum build with a hollow-center cooling design is a different construction approach than the standard aluminum shells elsewhere in this comparison.\n\nBest for buyers who specifically want more vertical workspace for coding, spreadsheets, or documents over the brighter but standard-resolution 1080P alternative above.",
     "specs": [
       "Dual 16\" 1200P IPS, 1920x1200, 16:10 ratio, 350 nits",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lrzHormML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7FN2XT4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7FN2XT4",
     "description": "For buyers who want triple-screen productivity without paying near the $300 ceiling of this guide, this pick delivers the core two-panel setup at 280 nits and 1080P resolution for $60-70 less than the pricier picks above, while sharing the same clip-free, 2-cable USB-C design.\n\nAgainst both pricier picks in this comparison, it gives up either the extra brightness of the P7 300-nit pick or the vertical workspace of the S12's 1200P panels, but for buyers who don't specifically need either upgrade, the savings are substantial relative to the modest real-world difference.\n\nBest for buyers who want a genuine triple-screen setup and would rather save $60-70 than pay for incremental brightness or resolution gains.",
     "specs": [
       "Dual 15.6\" FHD 1080P, 280 nits, aluminum shell",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AJpiXqYUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZYRF35L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZYRF35L",
     "description": "Rounding out this $300-ceiling comparison, this detachable single-panel option costs less than half of any triple-screen pick above, a real option for buyers exploring this price range who ultimately decide they don't need a full triple-screen rig after all.\n\n27 inches thick with a 280 nit, 178 degree viewing panel, it delivers a detachable extra screen with none of the two-port USB-C requirements or MacBook cable caveats that come with the triple-screen picks in this guide.\n\nBest for buyers shopping in this price range who realize a single detachable screen actually covers their needs better than a triple-screen setup.",
     "specs": [
       "15.6\" FHD IPS, 280 nits, 178 degree viewing angle",

@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312XPSkRrhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QHFXPW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QHFXPW7",
     "description": "This dock's compact, durable aluminum casing is specifically designed as a mini docking station, with a stated ability to transfer a 20GB file in just 12 seconds thanks to its full 40Gbps Thunderbolt 4 bandwidth. Its 3 downstream Thunderbolt 4 ports each deliver 15W of power, letting you charge multiple connected devices simultaneously alongside the 60W upstream charging to your laptop.\n\nCompared to the Satechi and Cable Matters picks below, this one supports the widest range of display configurations in this comparison, from a single 8K@60Hz down to triple 4K displays, giving more flexibility for a travel dock that might connect to whatever monitors are available at a destination. Its included 100W power adapter means it isn't purely bus-powered, but the adapter itself is dock-specific rather than a bulky universal brick.\n\nBest for buyers who want the widest display flexibility and Thunderbolt 4 certification in a compact travel dock.",
     "specs": [
       "40Gbps Thunderbolt 4, 3x TB4 downstream ports",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21yL2cyD0uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09P1GBKYL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09P1GBKYL",
     "description": "This hub is bus-powered, requiring no separate power adapter to pack, since it draws power directly through its USB4 connection while still supporting up to 100W pass-through charging and 5K@60Hz display output. Its included audio jack port clip is specifically designed to integrate with a MacBook Pro 14 or 16-inch for a secure, no-dangle fit while traveling.\n\n5mm audio jack rounding out its essential port set. Its 2-year limited warranty against defects backs the compact aluminum build.\n\nBest for buyers who want a bus-powered hub with no separate power adapter to pack.",
     "specs": [
       "Bus-powered, no separate adapter needed",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E4KdL0-HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP9QK8MF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP9QK8MF",
     "description": "This hub's dual HDMI output is a distinct feature among the travel-focused picks in this comparison, letting you connect two external displays at a destination without needing an adapter for either port. Its 8-in-1 design specifically balances port count with a portable form factor smaller than a full desk dock.\n\nCompared to the Satechi pick above, this one prioritizes dual-display support over the smallest possible footprint, appealing to buyers who need to present or work across two screens while traveling rather than just charging and single-display output. Cable Matters is an established brand specifically known for certified cables and adapters, backing this hub's build quality.\n\nBest for buyers who specifically want dual HDMI display output in a still-portable form factor.",
     "specs": [
       "Dual HDMI output, 40Gbps USB4",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/219+ZvWkilL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7KJGYJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7KJGYJV",
     "description": "This dock's inclusion of a VGA port alongside HDMI is specifically useful for travel scenarios where you might encounter an older projector or conference room display that only accepts VGA input, a legacy connector none of the other portable picks in this comparison offer. Its 45W charging is lower than the other picks but still sufficient for lighter ultrabooks common in travel setups.\n\nCompared to the EDiMAX pick above, this one is explicitly stated as compatible with both Lenovo and Apple laptops, a broader cross-brand compatibility claim than docks marketed primarily around one ecosystem. Its 7-in-1 port set including Ethernet keeps the essentials covered in a portable package.\n\nBest for buyers who need legacy VGA compatibility for older displays while traveling.",
     "specs": [
       "HDMI + VGA display outputs",

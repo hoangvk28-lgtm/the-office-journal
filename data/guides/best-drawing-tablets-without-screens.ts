@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VNZjRAQ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX",
     "description": "41 pounds, the H640P is built specifically to travel between home, work, and class without weighing down a bag. The battery-free PW100 stylus delivers 8192 pressure levels with side buttons that switch between pen and eraser instantly.\n\nLeft-handed support is built in, making this a flexible first tablet for signing documents, note-taking, or entry-level digital art.",
     "specs": [
       "6x4in active area, 8192 pressure levels",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hEzYb5kkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2",
     "description": "25 inch working area gives real room to work in, and the battery-free PW100 stylus supports plus-or-minus 60 degrees of tilt for genuine shading gestures, not just line weight. Twelve programmable press keys plus sixteen soft keys is an unusually deep shortcut set for this price tier.\n\nThe symmetrical design supports left-handed use via a 180-degree driver rotation, and phones connect over OTG (though iPhone/iPad are not supported, and Samsung Galaxy S-series cursor display has a known limitation). Compatible with Windows, macOS, Android, and Linux via Xorg specifically, not Wayland.",
     "specs": [
       "10x6.25in area, 12+16 hot keys",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cr5QigdUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078YR2MTF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078YR2MTF",
     "description": "At just 2mm thick, the StarG640 is one of the slimmest entry tablets available, built for portability over a large working area. The battery-free PN01 stylus needs no charging, and Chromebook support specifically covers Google Jamboard, Google Keep, and Google Canvas workflows.\n\nThis is a mouse-replacement tablet more than a professional illustration device, aimed at e-signatures, remote work, and light sketching rather than detailed digital art. It works across Word, PowerPoint, OneNote, and Zoom for annotation and note-taking use cases.",
     "specs": [
       "6x4in area, 2mm thick",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QUDvbQX0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF",
     "description": "Wacom's EMR battery-free pen technology is the industry benchmark other brands still get measured against, and the wired Intuos Small delivers that pen-on-paper feel without needing to charge a stylus. Every purchase includes real creative software and access to Wacom's online training, a genuine value-add most budget tablets skip entirely.\n\nAs a screenless pen tablet, it maps to your existing monitor rather than adding a second display, keeping the setup simple and the price low. Wacom backs it with over 40 years in the category, which shows up in driver maturity and long-term software compatibility.",
     "specs": [
       "Wired USB, EMR battery-free pen",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FbOAc2veL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7",
     "description": "The stylus here runs a genuine 16,384 pressure levels, double the 8192 still common at this price point, with 60 degrees of tilt and no battery or charging required. Eight customizable shortcut keys sit on both sides for right- and left-handed layouts.\n\n0 and above through the XPPen Tools app, which adapts to different phone aspect ratios automatically. At just 8mm thin, it packs into a bag easily, and the box includes a stand, glove, and both USB-C and USB-A cables for broad host compatibility.",
     "specs": [
       "16,384 pressure levels, 60° tilt",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZZ3ivNZXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07R77SNX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07R77SNX9",
     "description": "5x4 inch tablet is built for portability, with a 266 PPS report rate and 5080 LPI resolution packed into a size that fits a laptop bag easily. The battery-free pen delivers 8192 pressure levels with a 10mm pen reading height.\n\nFour rubber feet keep it from slipping during use, and four customizable express keys handle common shortcuts. 12+ support (not iPad or iPhone).",
     "specs": [
       "6.5x4in area, 8192 pressure, 266 PPS",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RIT9l5vjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HQDN7W6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HQDN7W6",
     "description": "25 inch papery-textured active area pairs with the battery-free AP31 stylus at 8192 pressure levels, and two pen-side buttons switch instantly between pen and eraser. Ten press keys cover common shortcuts, customizable per app.\n\nA dedicated touch ring specifically handles canvas zoom, brush adjustment, and page scrolling, a distinct control beyond flat shortcut keys, and it works for left-handed users too. 12+, and specific Android versions (11 through 14), working with Photoshop, Krita, MediBang, and remote-work tools like Zoom and OneNote.",
     "specs": [
       "10x6.25in area, 8192 pressure",

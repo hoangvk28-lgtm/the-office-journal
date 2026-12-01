@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UTh51emqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1LDGCD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1LDGCD6",
     "description": "INKBIRD Multifunctional WiFi Indoor Air Quality Monitor Detector is the strongest all-around choice here. 4ghz WiFi connectivity, so you can remotely monitor every index of airborne factors in your home from the inkbird app, anytime, anywhere.\n\nAgainst INKBIRD Smart Air Quality Monitor Ndir CO2 Monitor Bluetooth with App, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "WiFi connection"
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+YFVoiwkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYNCSS3F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYNCSS3F",
     "description": "INKBIRD Smart Air Quality Monitor Ndir CO2 Monitor Bluetooth with App is a strong alternative worth comparing directly against the top pick. The iam-t2 3-in-1 indoor air quality monitor can monitor carbon dioxide concentration, temperature and humidity changes in real time through the backlit lcd screen. The co2 monitor ndir has a built-in 3000 mAh lithium battery.\n\nAgainst INKBIRD Multifunctional WiFi Indoor Air Quality Monitor Detector, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Air quality monitor",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31G1VqQiLaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2HSYB75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2HSYB75",
     "description": "INKBIRD Indoor Air Quality Monitor Ndir CO2 Detector in Home is a strong alternative worth comparing directly against the top pick. The iam-o2 3-in-1 indoor air quality monitor can monitor carbon dioxide concentration, temperature and humidity changes in real time through the backlit lcd screen. Battery powered air quality detector has a system of sound and indicator light.\n\nWeighing this against INKBIRD Multifunctional WiFi Indoor Air Quality Monitor Detector, the iam-o2 air quality monitor can be placed flat on the table or hung on the wall ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Co2 detector",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OllzsvwdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G25CGZQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G25CGZQG",
     "description": "INKBIRD WiFi Air Quality Monitor Indoor Smart NDIR Sensor Detector for CO2 is a strong alternative worth comparing directly against the top pick. We recommend that when usingair quality monitor for the first time, place air quality monitor in an open and uninhabited environment and manually calibrate it once to avoid inaccurate readings. 3-In-1 air quality monitor supports basic functions (carbon dioxide, temperature, and humidity monitoring) and also features smart capabilities.\n\nINKBIRD Multifunctional WiFi Indoor Air Quality Monitor Detector is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "We recommend that when usingair quality monitor for the first time",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5z53eYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF",
     "description": "Air Quality Monitor Indoor is a low-cost pick that doesn't skip the essentials. This co2 detector features a high-definition color screen that displays data in real time, ensuring clear readings. This compact and portable indoor air quality monitor can measure air quality in bedrooms, living rooms, kitchens, offices, cars, schools, hotels, basements, restaurants, campsites, and other environments.\n\nSet next to INKBIRD Multifunctional WiFi Indoor Air Quality Monitor Detector, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Professional 10-in-1 air quality monitor",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xFHYFhxLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HCGXTZ6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HCGXTZ6J",
     "description": "16-in-1 Indoor Air Quality Monitor is the top-tier pick in this comparison. 5, pm10, co2, tvoc, hcho, temperature and humidity, covering 7 core ambient indicators. One button controls power on/off and °c/°f unit switching; double tap to turn off the built-in audio prompt.\n\nAgainst INKBIRD Multifunctional WiFi Indoor Air Quality Monitor Detector, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "16-In-1 comprehensive air quality tracking",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ciDTiO2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB",
     "description": "BREATHE Airmonitor Plus Indoor Air Quality Monitor w/CO2 is a strong alternative worth comparing directly against the top pick. & 6-Hour battery: the latest breathe airmonitor plus gen 2 features upgraded battery performance with up to 6 hours of portable use, plus 90-day app data history and data export. 5, pm10, tvoc, formaldehyde (hcho), temperature and humidity in real time.\n\nAgainst INKBIRD Multifunctional WiFi Indoor Air Quality Monitor Detector, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "& 6-Hour battery: the latest breathe airmonitor plus gen",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uxOPkkrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7QG8D8R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7QG8D8R",
     "description": "INKBIRDPLUS 6-in-1 Indoor Air Quality Monitor is a strong alternative worth comparing directly against the top pick. 5, pm10, aqi, temperature, and humidity in the air. This air quality monitor is designed with 3 stages of aqi - normal mode (0-50), warning mode (51-100), and danger mode (101-500).\n\nAgainst INKBIRD Multifunctional WiFi Indoor Air Quality Monitor Detector, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "6-In-1 air quality monitor",

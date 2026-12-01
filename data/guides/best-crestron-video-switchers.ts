@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410TrnYtmtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWD715N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWD715N",
     "description": "CRESTRON DM-RMC-Scaler-C Digital Media is the top pick in this comparison. Rcvr & room ctrl w/scaler.\n\nSet next to Crestron DM-RMC-4K-Scaler-C, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Rcvr & room ctrl w/scaler"
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EgsPGzR2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8W8PD3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8W8PD3R",
     "description": "Crestron DM-RMC-4K-Scaler-C is a strong alternative worth comparing directly against the top pick.\n\nAgainst CRESTRON DM-RMC-Scaler-C Digital Media, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Dm-rmc-4K-scaler-c"
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WmmWVxarL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GZG1XQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GZG1XQH",
     "description": "CRESTRON DM-TX-201-C 10/100 MBPS ETHERNET is a strong alternative worth comparing directly against the top pick.\n\nCRESTRON DM-RMC-Scaler-C Digital Media is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "10/100 mbps ethernet",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ROm1iNP2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKG4MWZM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKG4MWZM",
     "description": "RGBlink Mini V3 Video Switcher with Customizable Features via TAO Cloud, 4K is the most affordable pick here that still clears the capability floor for this category. Flexible tao cloud activation, unlock premium functions via monthly or lifetime plans (not exceeding $100 total lifetime cost). Step for activation, upgrade your mini v3 to the lastest frimware before use.\n\n1\" touch screen, and professional t-bar control, making it the ideal video switcher for live streaming and multi-cam productions.\n\nChoose this if you want a capable pick without paying for headroom you won't use. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Flexible tao cloud activation, unlock premium functions",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416ojTtXYiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V",
     "description": "Osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. The osee gostream deck video switcher comes with 4 HDMI inputs and 2 HDMI outputs, allowing you to connect four different media sources and two displays for multiview and monitoring. The osee gostream deck video switcher features various audio control buttons and adjustable knobs.\n\nThe gap between this and CRESTRON DM-RMC-Scaler-C Digital Media isn't in the essentials, it shows up in this live streaming video switcher can simultaneously stream to 3 platforms like youtube, facebook, zoom, or any RTMP server via the ethernet port.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Rich connection ports",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bMCiM-aUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC",
     "description": "Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher is a strong alternative worth comparing directly against the top pick. Includes 4-camera multiview; cut, mix, dip, wipe, and dve transitions; luma, linear, chroma, and pattern upstream keys; downstream keyer; and a built-in 6-input, 2-channel audio mixer. Multicamera live streaming to the internet or broadcast applications.\n\n5mm stereo analog audio; 1 x rj45 ethernet is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Feature rich",
@@ -373,7 +373,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B59uhOiGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRSBH11T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRSBH11T",
     "description": "Mixer Plus Compact Video Switcher 4 HDMI with 4''Built-in Screen is a strong alternative worth comparing directly against the top pick. The multi view (mv) feature allows users to monitor all input sources simultaneously on a single display.\n\nAgainst CRESTRON DM-RMC-Scaler-C Digital Media, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Ultra-compact &build in screen",
@@ -401,7 +401,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513c1YvwDxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3",
     "description": "Tenveo 4K60FPS HDMI Video Switcher Mixer is the priciest pick in this lineup. Tenveo pc500 - a professional live streaming video mixer switcher, integrates video encoding, multi-channel switching, ptz/NDI camera control, multi-camera live streaming, real-time monitoring and USB recording. Tenveo pc500 supports 4ch flexible inputs - video input: 4*HDMI inputs(2*HDMI with 4k60fps), 4*SDI inputs, 1*USB input(pgm recording/video playback/file loading/uvc input, NDI.\n\n0 type-c)and ip streaming which are srt, RTMP, rtsp and NDI.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "𝐓𝐞𝐧𝐯𝐞𝐨 𝐌𝐮𝐥𝐭𝐢-𝐅𝐮𝐧𝐜𝐭𝐢𝐨𝐧 𝐕𝐢𝐝𝐞𝐨 𝐌𝐢𝐱𝐞𝐫 𝐒𝐰𝐢𝐭𝐜𝐡𝐞𝐫",

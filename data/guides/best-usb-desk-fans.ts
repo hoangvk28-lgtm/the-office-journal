@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51phq9sZfvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3LXXH1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3LXXH1K",
     "description": "TriPole USB Desk Fan Small Portable is the top pick in this comparison. With the three speed wind modes, you have the flexibility to choose the airflow intensity that suits your needs. 5 inch, this mini fan is space-saving on desktop or nightstand and portable enough to carry for trip.\n\nGaiatop USB Desk Fan is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Personalized cooling",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KABK7msbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWDBMQ1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWDBMQ1X",
     "description": "Gaiatop USB Desk Fan is a low-cost pick that doesn't skip the essentials. 9ft long cord, it's great for home, office, dorm, library. The mini fan is USB powered, you can directly connect by PC/laptop, power bank, ac adapter, car charger or other USB-enabled power supply; small fan is more energy-saving and more friendly to your electricity bill.\n\nAgainst TriPole USB Desk Fan Small Portable, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Desk fan is equipped with 3-speed airflow",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Dc4DwNHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NQXLYFJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NQXLYFJ",
     "description": "SWEETFULL Small USB Desk Fan is a strong alternative worth comparing directly against the top pick. 8-inch airflow area delivers broader cooling at under 25 DB. 360° To direct airflow exactly where you need it.\n\nWeighing this against TriPole USB Desk Fan Small Portable, choose low, medium, or high with simple one-button control for personalized comfort ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Large airflow & quiet",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310pWD8uToL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGB1DY78?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGB1DY78",
     "description": "SWEETFULL USB Small Desk Fan is a strong alternative worth comparing directly against the top pick. This small desk fan features 7 curved fan blades and a brushless motor, providing a gentle and refreshing airflow.\n\nTriPole USB Desk Fan Small Portable is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Quiet cooling airflow",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416mT83evNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H35H58ZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H35H58ZP",
     "description": "USB Desk Fan for Bedroom: 100 Speeds Digital Display Quiet Portable Fan is the premium option here, positioned above the rest on price. 100 Adjustable speeds & digital display - coolhill desk fan with 1 - 100 adjustable wind speeds. Powerful airflow & 120° oscillation - the desk fan delivers powerful gentle airflow through turbocharging with a max of 6m/s.\n\nSet next to TriPole USB Desk Fan Small Portable, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "100 Adjustable speeds & digital display - coolhill desk fan",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wb7z5JSLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C27NGKCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C27NGKCV",
     "description": "Koonie USB Desk Fan is a strong alternative worth comparing directly against the top pick. The desk fan with upgraded dc motor generates airflow up to 16ft/s. As compact as a tablet, this real space-saving desk fan can be placed on the office desk or bedroom nightstand with utmost ease to save limited space.\n\nAcoustically constructed airflow systems greatly decrease motor and fan noise down to 30db, which is the main thing that distinguishes this pick from TriPole USB Desk Fan Small Portable.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Optimal airflow",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5131awfU4KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T5GKF4Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T5GKF4Z",
     "description": "Zuvas Desk Fan Quiet Small USB Fan is a strong alternative worth comparing directly against the top pick. This is a compact mini size desk fan, the diameter of the blades is 4 inch, and the exterior frame is 6 inch. 2 Speed settings: you can press the button behind the portable fan to choose the preferred wind speed, and enjoy breeze all the summer with the company of the personal fan.\n\nAgainst TriPole USB Desk Fan Small Portable, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Compact USB fan",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dBGc46DcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBMD2FR9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBMD2FR9",
     "description": "Coolhill USB Desk Fan for Bedroom: 100 Speeds Digital Display Quiet Portable is a strong alternative worth comparing directly against the top pick. 100 Adjustable speeds & digital display - coolhill desk fan with 1 - 100 adjustable wind speeds. Powerful airflow & 120° oscillation - the desk fan delivers powerful gentle airflow through turbocharging with a max of 6m/s.\n\nAgainst TriPole USB Desk Fan Small Portable, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "100 Adjustable speeds & digital display - coolhill desk fan",

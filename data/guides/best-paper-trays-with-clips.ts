@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Jj91Fy7DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0091GANX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0091GANX8",
     "description": "Officemate Magnetic Paper Clip Dispenser is the top pick in this comparison. 77 x 3-inch magnetic clear dispenser, automatically dispenses paper clips one at a time to keep workspace organized and clutter-free. 100 Paper clips capacity: can hold up to 100 paper clips, ideal for temporarily keeping loose papers and documents grouped together.\n\nSet next to Aewill Ceramic Paper Clip Holder Ceramic Paper Clip Dispenser Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Magnetic top paper clip holder",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21O+tms94hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BV2TM4RW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BV2TM4RW",
     "description": "Aewill Ceramic Paper Clip Holder Ceramic Paper Clip Dispenser Organizer is a strong alternative worth comparing directly against the top pick. Bumpy design is complimented with a gold trim accent, never goes out of style.\n\nAgainst Officemate Magnetic Paper Clip Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Paper clip holder is crafted from high quality ceramic.durability and sturdiness",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZKhKp0ABL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H36CGSVV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H36CGSVV",
     "description": "IMengjbang Paper Clip Holder is a strong alternative worth comparing directly against the top pick. Use this gold decorative bowl as a trinket holder for earrings and rings, a paperclip holder for office supplies, or a jewelry dish for your vanity, adapting to various needs from home to workspace with ease. The small decorative bowl features a glossy electroplated surface that complements any modern decor, serving as both a desktop organizer and a stylish accent piece that maintains its shine without tarnishing over time.\n\nSet next to Officemate Magnetic Paper Clip Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Practical storage design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21KwswoYr3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BV2819QP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BV2819QP",
     "description": "Aewill Ceramic Paper Clip Holder Ceramic Paper Clip Dispenser Organizer is a strong alternative worth comparing directly against the top pick. Bumpy design is complimented with a gold trim accent, never goes out of style.\n\nOfficemate Magnetic Paper Clip Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Paper clip holder is crafted from high quality ceramic.durability and sturdiness",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FDi8jsnYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVZ2RC9Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVZ2RC9Z",
     "description": "Minimaliving Aesthetic Silicone Desk Organizer Set of 3,Modern Office Desk is the premium option here, positioned above the rest on price.\n\nAgainst Officemate Magnetic Paper Clip Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Complete 3-piece desk organizer set",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z3CRRn1gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVFC7YVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVFC7YVW",
     "description": "Jalowin Multi-Purpose Metal Mesh Desk Organizer Bowl, Paper Clip Holder is a strong alternative worth comparing directly against the top pick. Wide-mouth design allows quick access to paper clips, thumbtacks, binder clips, USB drives, earbuds, and other small desk essentials, no digging required.\n\nThe gap between this and Officemate Magnetic Paper Clip Dispenser isn't in the essentials, it shows up in also great for makeup brushes, hairpins, sewing clips, small hardware, or craft beads.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Wide-mouth design allows quick access to paper clips",

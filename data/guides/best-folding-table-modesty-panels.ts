@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k8mDIaT2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7P3QF7M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7P3QF7M",
     "description": "WAHHWF Adhesive Desk Skirt Self Stick with Track, Foldable Modesty Panel, Linen is the strongest all-around choice here. Premium linen-feel fabric - soft linen texture with natural smooth draping and minimalist outlook. Silent smooth sliding track - equipped with mute slide rail for ultra-smooth pulling.\n\nSet next to Scranton & Co 60 x 24 in Oak Flip-Top Table with Modesty Panel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Premium linen-feel fabric - soft linen texture with natural smooth draping and minimalist outlook",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qYPvDXYqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HJB5JVMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HJB5JVMS",
     "description": "Scranton & Co 60 x 24 in Oak Flip-Top Table with Modesty Panel is a strong alternative worth comparing directly against the top pick. Unlock the quick-release lever and the whole 60 by 24-inch top folds down flat, so the tables roll together and nest in a fraction of the floor space the moment a room has to be cleared. A 1-inch thick thermal fused melamine laminate gives the tabletop real weight and rigidity, and the black t edge banding wraps the rim so the edges resist the chips and peeling that ruin cheaper tables within a year.\n\nAgainst WAHHWF Adhesive Desk Skirt Self Stick with Track, Foldable Modesty Panel, Linen, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Unlock the quick-release lever and the whole 60 by 24-inch top folds down flat",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51c8IAGrgdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ3Q2GR1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ3Q2GR1",
     "description": "Modular Conference Table, Folding Training Table with Modesty Panel, 6ft is a strong alternative worth comparing directly against the top pick. Say goodbye to traditional bulky conference tables. Equipped with casters, this conference table can be moved anywhere in the room with just one person, that enable easy movement and repositioning, while secure wheel locks keep the table stable during use.\n\nSet next to WAHHWF Adhesive Desk Skirt Self Stick with Track, Foldable Modesty Panel, Linen, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Folding conference table",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VjmAhTg+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FYDLC8WB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FYDLC8WB",
     "description": "10Pack Commercial Folding Conference Room Tables, Modern Meeting Tables, Mobile is a strong alternative worth comparing directly against the top pick. This foldable conference table can be used in various places such as conference facilities, offices, schools, etc.\n\nNo technical expertise required, a detail worth checking closely before choosing between this and WAHHWF Adhesive Desk Skirt Self Stick with Track, Foldable Modesty Panel, Linen.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Suitable for various places",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wdO03oGRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGR94H6C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGR94H6C",
     "description": "Folding Conference Table with Modesty Panel is a strong alternative worth comparing directly against the top pick. Maximize your workspace with a quick flip-top folding mechanism that allows the table to fold in seconds for easy storage and flexible room management. Designed with precision-engineered edges, multiple folding conference tables connect flush together to create stable, gap-free layouts without wobbling alignment.\n\nWAHHWF Adhesive Desk Skirt Self Stick with Track, Foldable Modesty Panel, Linen is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Folding design space saving",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZPuIv+WSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXG1SKD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXG1SKD5",
     "description": "QXYXSM Folding Conference Table is a strong alternative worth comparing directly against the top pick. When not in use, it easily stacks into a corner. Our conference table rolls effortlessly on caster wheels for easy movement across conference rooms, offices and classrooms.\n\nSet next to WAHHWF Adhesive Desk Skirt Self Stick with Track, Foldable Modesty Panel, Linen, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Space saving folding design",

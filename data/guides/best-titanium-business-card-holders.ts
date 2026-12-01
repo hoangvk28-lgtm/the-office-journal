@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k7EZCCRLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DN9PSV1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DN9PSV1",
     "description": "EASTNIGHTS Credit Card Holder Stainless Steel Credit Card Case Metal ID Card is the strongest all-around choice here. Blocking signals business card holder, protect your credit card wallet from unauthorized scanning. 6 Slots, designed to hold credit card, debit card, id card, gift card, business card, atm card, cash etc.\n\nThis metal wallet is packed with individual box, it is a well suited gift for men and women, a detail worth checking closely before choosing between this and DMFLY Slim Business Card Case for Men & Women.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Rfid design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+O9A6OBTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MTGFDFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MTGFDFS",
     "description": "DMFLY Slim Business Card Case for Men & Women is a strong alternative worth comparing directly against the top pick. Our business card holder is made of high-quality stainless steel, the lid and the base are all metal, compare with other plastic cases, this card holder is enough solid. 3\"h, can hold business cards up to 20, depending on your business card thickness.\n\n, a detail worth checking closely before choosing between this and EASTNIGHTS Credit Card Holder Stainless Steel Credit Card Case Metal ID Card.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Metal card case",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311Ldr-cisL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01NCMKRR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01NCMKRR6",
     "description": "Business Card Holder is a strong alternative worth comparing directly against the top pick. Slim style design business card holder for both men and women. The well suited first impression on your customers.\n\nSide by side with EASTNIGHTS Credit Card Holder Stainless Steel Credit Card Case Metal ID Card, the real difference worth noting is stores approximately 13-18 business cards depending on thickness.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Slim style design business card holder for both men and women",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVl7wQOFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RVLV6MR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RVLV6MR",
     "description": "MaxGear Stainless Steel Business Card Holder is the most affordable pick here that still clears the capability floor for this category. Store approximately 10-20 business cards, also suitable for id cards, credit cards, gift cards, and more. The professional business appearance and feeling will help you leave a good first impression on your clients, associates, and entrepreneurs.\n\nSet next to EASTNIGHTS Credit Card Holder Stainless Steel Credit Card Case Metal ID Card, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Store approximately 10-20 business cards",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LIk0zwyzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DZ9HFXM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DZ9HFXM",
     "description": "Wisdompro Business Card Holder is a strong alternative worth comparing directly against the top pick. Holder is made of premium and durable PU leather.\n\nPerfectly sized for business cards, id cards, and metro passes, which is the main thing that distinguishes this pick from EASTNIGHTS Credit Card Holder Stainless Steel Credit Card Case Metal ID Card.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "2-Sided business card holder, fits maximum card size",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416q9ecMBHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPG46D3N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPG46D3N",
     "description": "HUAHAITGCH Business Card Holder PU Leather& Metal Business Card Case, Black1 is a strong alternative worth comparing directly against the top pick. This business card holder for purse is crafted from premium leather and polished high quality stainless steel accents. Portable business card holder case slim compact design easily fits in your pocket, purse or briefcase without extra bulk.\n\nSet next to EASTNIGHTS Credit Card Holder Stainless Steel Credit Card Case Metal ID Card, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Business card holder for purse is crafted from premium",

@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,401 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41u8VJ6j2gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8",
     "description": "An affordable router appropriate for Starlink households wanting device-capacity and feature improvements over Starlink's built-in Wi-Fi without a large purchase, once Starlink is set to bypass mode.\n\nRemember this router doesn't change Starlink's own uplink speed ceiling, its value here is future-proofing and device compatibility, not raw throughput beyond what Starlink itself delivers.",
     "specs": [
       "Dual-band, no 6GHz radio",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,324 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kg9-1bsvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y",
     "description": "5Gbps ports and stronger coverage make this a solid pick for larger Starlink households wanting more device capacity than an entry-tier router once bypass mode is properly configured.\n\nIf gaming or VPN connections drop unexpectedly after switching routers, check for double-NAT first, since this is the most common cause and is fixed by confirming Starlink is in bypass mode.",
     "specs": [
       "Dual-band, no 6GHz radio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EClf31jxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQP4DNNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQP4DNNJ",
     "description": "A 3-pack mesh system appropriate for larger Starlink homes where Starlink's built-in router leaves coverage gaps, extending Wi-Fi throughout the home once bypass mode replaces Starlink's router function.\n\nNewer Starlink hardware includes improved built-in mesh and Wi-Fi, worth checking whether your specific Starlink kit already covers your home adequately before buying a separate mesh system.\n\nThe standout detail is that wired backhaul option for reliable node-to-node connection. Balancing that out, newer Starlink hardware's own mesh may already suffice, verify before buying.",
     "specs": [
       "Dual-band mesh, 3-pack",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,158 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31cXnHQNtzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKVDZXSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKVDZXSN",
     "description": "A higher BE5000-rated Deco mesh system appropriate for larger or higher-device-count Starlink households wanting more capacity than the entry-tier Deco 7 BE23 while gaining genuine whole-home coverage.\n\nAny router paired with Starlink is still limited by Starlink's own uplink speed as the actual bottleneck, this router's real value is device capacity and coverage, not exceeding Starlink's satellite-limited throughput.",
     "specs": [
       "Dual-band mesh",

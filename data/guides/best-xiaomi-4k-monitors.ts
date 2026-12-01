@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51V+TNwg4dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08QV5HN2K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08QV5HN2K",
     "description": "Z-Edge 27-inch 4K Monitor IPS Ultra HD 3840x2160 is the top pick in this comparison. Ultimately clear 4K uhd monitor: with the gorgeous 3840*2160 resolution, the 27 inch monitor provides the exceptional stunning and lifelike images, allowing you to capture flawless details. Built in the high-end ips panel, the monitor enlarges the viewing angle to a greater extend, providing the 178°panoramic viewing angel, making it easy to share work or content.\n\nAgainst ASUS VY27UQ 27 Inch 4K UHD IPS Computer Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultimately clear 4K uhd monitor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R98Oj6zvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV1V12R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV1V12R7",
     "description": "ASUS VY27UQ 27 Inch 4K UHD IPS Computer Monitor is a strong alternative worth comparing directly against the top pick. High-resolution 4K display: 27-inch uhd (3840 x 2160) resolution display with ips 178 wide viewing angle for sharp and immersive visuals. HDR-10 support: enhances bright and dark areas, delivers lifelike viewing experience with superior contrast and color accuracy.\n\nAgainst Z-Edge 27-inch 4K Monitor IPS Ultra HD 3840x2160, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-resolution 4K display",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DBZ3VX5sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9R7Q449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9R7Q449",
     "description": "LG 27US500-W Ultrafine Monitor 27-Inch 4K UHD (3840x2160) HDR10 IPS Borderless is a strong alternative worth comparing directly against the top pick. This ultrafine display with a 1000:1 contrast ratio displays deeper blacks and vivid colors in uhd clarity. Explore hdr10 content the way it was meant to be seen with up to 90% dci-p3 color gamut expression, an elevated color spectrum that brings brilliant color to life.\n\nAgainst Z-Edge 27-inch 4K Monitor IPS Ultra HD 3840x2160, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultrafine display with a 1000:1 contrast ratio displays deeper blacks and vivid colors in uhd clarity",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nWeighing this against Z-Edge 27-inch 4K Monitor IPS Ultra HD 3840x2160, immerse yourself in breathtaking 4K visuals with in-plane switching technology ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uS+sUnuaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS2TCW9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS2TCW9L",
     "description": "LG 27UP650K-W 27-inch Ultrafine 4K UHD (3840 x 2160) IPS Computer Monitor is a strong alternative worth comparing directly against the top pick. Stunning image quality in 4K display - the 27-inch uhd 4K (3840 x 2160) ips display reproduces clear images and vibrant colors with up to 95% dci-p3 color gamut expression. Color your world - explore HDR content the way it was meant to be seen with up to 95% dci-p3 color gamut expression, an elevated color spectrum that brings brilliant color to life.\n\nHeld up against Z-Edge 27-inch 4K Monitor IPS Ultra HD 3840x2160, both cover the basics equally well, what actually separates them is never in the dark - light up your gameplay with enhanced vision.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning image quality in 4K display - the 27-inch uhd 4K",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nT9cSejqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D51H96GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D51H96GD",
     "description": "Philips 27\" Computer Monitor 4K UHD IPS HDR Built-in Speakers is a strong alternative worth comparing directly against the top pick. Experience crisp, detailed visuals in 4K uhd (3840 x 2160) resolution, ideal for professional and recreational use. Panel technology provides wide viewing angles and delivers rich colors with excellent accuracy.\n\nZ-Edge 27-inch 4K Monitor IPS Ultra HD 3840x2160 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience crisp, detailed visuals in 4K uhd (3840 x 2160)",

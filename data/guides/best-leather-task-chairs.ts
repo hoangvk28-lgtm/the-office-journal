@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51TZt0rgqxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6GC9PKH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6GC9PKH",
     "description": "YFO Home Office Desk Chair Office Rubber Casters Ergonomic Computer Chair is the top pick in this comparison. By increasing the sponge on the back of the chair.\n\nHeld up against NEO CHAIR PU Leather Office Desk Chair with Adjustable Arms, both cover the basics equally well, what actually separates them is suitable for family wood floors, carpets and marble floors.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic home office desk chair",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TCjuvei2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDFRLKPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDFRLKPV",
     "description": "NEO CHAIR PU Leather Office Desk Chair with Adjustable Arms is a strong alternative worth comparing directly against the top pick. A padded headrest and supportive wing design promote proper posture and deliver full-body comfort all day long. Lift the armrests to slide the chair under your desk easily for space-saving or enjoy sitting in any position with all-day comfort, well suited to versatile use.\n\nSet next to YFO Home Office Desk Chair Office Rubber Casters Ergonomic Computer Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Padded headrest and supportive wing design promote proper posture",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AuaPSOi9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRYF8SFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRYF8SFX",
     "description": "CLATINA Armless Home Office Chair is a strong alternative worth comparing directly against the top pick. Made from high-quality PU leather, this small office chair not only looks sleek but is also easy to clean and maintain, ensuring it remains a stylish addition to your office decor. Classic black leather small armless office chair is designed with space-saving features in mind.\n\nYFO Home Office Desk Chair Office Rubber Casters Ergonomic Computer Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Durable & stylish material",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OxdrtCYQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQMTM6C7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQMTM6C7",
     "description": "Nexthro Leather Office Chair Swivel Lumbar Support for Short People Black is a strong alternative worth comparing directly against the top pick. The unique honeycomb-relief design adds a touch of elegance to your home and office. Our desk chair features an extra PU waist pillow for custom fit.\n\nYFO Home Office Desk Chair Office Rubber Casters Ergonomic Computer Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic office chair",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Gbm69JNbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00IFHPVEU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00IFHPVEU",
     "description": "Amazon Basics Office Task Chair with Adjustable Height is a strong alternative worth comparing directly against the top pick. Mid-back office desk chair in black; ideal for home office, work station, or conference room. Height-adjustable seat with adjustable seat angle and tilt control, plus 360-degree swivel for easy multi-tasking.\n\nSet next to YFO Home Office Desk Chair Office Rubber Casters Ergonomic Computer Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Mid-back office desk chair in black; ideal for home",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sj7L-je4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFJLJZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFJLJZ2",
     "description": "DUMOS Home Office Chair is a low-cost pick that doesn't skip the essentials. This small armless office chair is designed with space-saving features in mind. This small office chair without armrest is constructed by top-notch materials to guarantee maximum comfort and longevity.\n\nHeld up against YFO Home Office Desk Chair Office Rubber Casters Ergonomic Computer Chair, both cover the basics equally well, what actually separates them is this armless office chair is ergonomically designed for optimal comfort and support.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Space saving design",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51C+MyiiCuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075ZYLZK6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075ZYLZK6",
     "description": "Roundhill Furniture Cesena Faux Leather 360 Swivel Air Lift Office Chair is a strong alternative worth comparing directly against the top pick. The curved seat and soft upholstery make comfort second only to the stylish good looks. The swivel and gas lift features allow you the well suited positioning for any surface desk or table.\n\nYFO Home Office Desk Chair Office Rubber Casters Ergonomic Computer Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Curved seat and soft upholstery make comfort second only",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b4JMojCoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ",
     "description": "Furmax Office Executive Chair High Back Adjustable Managerial Home Desk Chair is a strong alternative worth comparing directly against the top pick. Engineered for all-day comfort and rock-solid support, our executive office chair features a reinforced frame and a heavy-duty, 4-level gas lift. Smooth 360° swivel & adjustable tilt: work, relax, or refocus, all without leaving your seat.\n\nYFO Home Office Desk Chair Office Rubber Casters Ergonomic Computer Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Smooth 360° swivel & adjustable tilt: work",

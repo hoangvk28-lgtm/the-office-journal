@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b++BanzbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR9DHR8W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR9DHR8W",
     "description": "Levoit Evaporative Humidifiers for Bedroom is our overall pick in this lineup. Uses evaporative technology without white dust, just pure water vapor. The wick filter can be washed in a washing machine for repeated use, extending filter life for up to 2 years* *based on 1 wash per week.\n\nHoneywell Cool Moisture Humidifiers for Bedroom covers similar ground, though no distilled or filtered water required with an easy top-fill system for effortless refilling is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Natural humidification",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EoziLmkTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FJTVHKO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FJTVHKO",
     "description": "Honeywell Cool Moisture Humidifiers for Bedroom is a strong alternative worth comparing directly against the top pick. This Honeywell cool air humidifier effectively brings invisible moisture to your home; it utilizes uv technology and a wicking filter to help treat the water and capture minerals for a cleaner mist. For best performance with these cool mist humidifiers, use only a genuine Honeywell replacement wicking filter a; compatible humidifier filter replacements are not guaranteed to offer the same performance or efficiency.\n\nSet next to Levoit Evaporative Humidifiers for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Humidifier for bedroom",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PZkHCdBgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1SQ5C11?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1SQ5C11",
     "description": "Levoit Evaporative Humidifiers for Home Whole House is the top-tier pick in this comparison. Covers up to 3,000 ft2 with a powerful 1,500 ml/h output, quickly raise humidity from 30 to 60% for fast, even moisture throughout large rooms. Long runtime with a 6 gallon (23 l) tank: enjoy up to 72 hours of continuous humidification on low fan speed (maintaining humidity above 30%), with fewer tank refills and more consistent comfort throughout your space.\n\nLevoit Evaporative Humidifiers for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Whole-home coverage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HW4mIDRTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJM1HGX4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJM1HGX4",
     "description": "LAVIEAIR Evaporative Humidifiers for Bedroom up to 300 ft2 5L Tank Top Fill is a strong alternative worth comparing directly against the top pick. Top filling allows for easy water refilling by opening the cover and pouring water into the inlet; bottom filling enables quick large-volume refilling by removing the tank and filling it at the faucet. Dual-drive design is like having two efficient humidifiers working simultaneously, with drivers for faster, higher, and farther humidification, spreading moisture to every corner of the room.\n\nLevoit Evaporative Humidifiers for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Top-tier configuration",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L1iWL4UcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGTN887?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGTN887",
     "description": "3L Evaporative Humidifier for Bedroom is a strong alternative worth comparing directly against the top pick. Enjoy clean, natural moisture without visible mist, white dust, or wet surfaces. Refill the tank in seconds with the convenient top-fill design, no flipping, no mess.\n\nEasily adjust settings with an intuitive touch panel, which is the main thing that distinguishes this pick from Levoit Evaporative Humidifiers for Bedroom.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Mist-free 3l evaporative humidification",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mPuU9zzfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00O0WOO74?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00O0WOO74",
     "description": "Vornado EVAP40 Evaporative Humidifier is a strong alternative worth comparing directly against the top pick. Evaporative humidifier for large room coverage up to 1,000 sq ft with Vornado's signature vortex action technology that circulates no mist throughout your bedroom, living room, or home for complete humidity. Large 4-gallon dual tank system delivers up to 4 gallons of moisture output daily, providing extended runtime and fewer refills for continuous whole house humidification in large spaces and bedrooms.\n\nSide by side with Levoit Evaporative Humidifiers for Bedroom, the real difference worth noting is our standards are high, and so are your expectations.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Evaporative humidifier for large room coverage",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+JfTp1q8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLGDRRXY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLGDRRXY",
     "description": "Levoit Evaporative Humidifiers for Bedroom Baby is a strong alternative worth comparing directly against the top pick. Levoit sprout humidifier uses natural evaporation to add mist-free moisture to the air, supporting a balanced and comfortable environment for your baby. 5 microns or larger from the air intake at 99% efficiency, creating a more pleasant atmosphere.\n\nAgainst Levoit Evaporative Humidifiers for Bedroom, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Levoit sprout humidifier uses natural evaporation to add mist-free moisture to the air",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HG5+4DY0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW",
     "description": "Levoit Top Fill Humidifiers for Bedroom is a low-cost pick that doesn't skip the essentials. Levoit listened to feedback from humidifier customers and upgraded to an easy top-fill design.\n\nEasily clean the inside of the tank through its big opening, which is the main thing that distinguishes this pick from Levoit Evaporative Humidifiers for Bedroom.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Fast humidification all night",

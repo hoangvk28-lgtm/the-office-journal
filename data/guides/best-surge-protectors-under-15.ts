@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Tc3nH0fFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076JJ3N1T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076JJ3N1T",
     "description": "This wall tap converts one grounded duplex outlet into 6 grounded, three-prong outlets, and its 900 joule surge protection rating is meaningfully higher than most wall taps at this price. Its low-profile, space-saving design fits easily behind furniture, and a lighted indicator confirms surge protection is active at a glance.\n\nIts ETL safety certification is backed by a limited lifetime replacement plan and a $50,000 connected equipment policy, a genuine documented commitment beyond simply claiming surge protection exists, all rated for 125VAC, 15A, and 1875W.\n\nBest for buyers who want the highest joule rating among wall-tap designs backed by a documented equipment warranty.",
     "specs": [
       "6 outlets, 900J surge protection",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Kid4TveKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XWHPXVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XWHPXVG",
     "description": "This wall tap's 1080 joules of fireproof surge protection specifically guards against harmful power surges, and its 3 lines of protection provide a deeper safety layer than cheaper surge protectors that only protect a single line. 25 inch profile fits into tight spaces behind AV equipment or home office setups.\n\nIts signal filtering helps improve performance and lifespan for connected electronics, and UL certification is backed by a 5-year, $25,000 connected equipment warranty, with SANUS customer support available 7 days a week.\n\nBest for buyers who specifically want 3-line protection and fireproof construction in the lowest possible profile.",
     "specs": [
       "6 outlets, 1080J fireproof surge protection",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FQeG99vFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07R4PLPTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07R4PLPTJ",
     "description": "This wall tap's 6 extra-wide spaced outlets specifically accommodate bulky cell phone chargers and power adapters without blocking neighboring outlets, a genuine usability advantage over tightly packed wall taps. Its UL listing confirms a 125VAC, 15A, 1875W maximum capacity alongside automatic shutdown technology that safeguards electronics if the protection circuit fails.\n\nIts discreet appearance creates a seamless look over existing outlets, working directly with a standard grounded 3-prong, 2-outlet duplex receptacle in any room from a home office to a dorm room.\n\nBest for buyers who specifically need wide outlet spacing to accommodate bulky chargers without blocking adjacent outlets.",
     "specs": [
       "6 wide-spaced outlets, 560J surge protection",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21sqvh28s1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1T9R63P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1T9R63P",
     "description": "83 ounce package, the highest joule rating in this comparison despite its minimal size. Its 1875W maximum rating handles large appliances including televisions, monitors, refrigerators, and treadmills.\n\nIts surge protection indicator lets you quickly confirm the unit is actively safeguarding your device, and its compact size makes it easy to pack in luggage or a backpack for travel, working with both standard receptacle and decorator outlet styles.\n\nBest for buyers who want the highest joule rating in the smallest possible footprint for a single device.",
     "specs": [
       "Single outlet, 1050J surge protection",

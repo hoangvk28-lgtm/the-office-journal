@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gogMSnXRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGSQNF8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGSQNF8",
     "description": "Anycubic Kobra X Multicolor 3D Printer is our overall pick in this lineup. Why settle for one color when you can have multicolor? Stop wasting hours and filament on purging!\n\nAgainst Bambu Lab P2S Combo, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Newest level - 19-color with 4 ace 2 pro",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NfqOxbqAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT818HCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT818HCH",
     "description": "Bambu Lab P2S Combo is the priciest pick in this lineup. The bambu lab p2s 3D printer prints up to 600 mm/s while maintaining exceptional accuracy. Ready to print in 15 minutes: set up your p2s fdm 3D printer and start printing in just 15 minutes.\n\nThe ams 2 pro enables seamless multi-color/multi-material 3D printing, which is the main thing that distinguishes this pick from Anycubic Kobra X Multicolor 3D Printer.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-speed precision",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LYS97xg1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HJ8KBQRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HJ8KBQRY",
     "description": "3D Printed Latte Art Camera, One‐touch Coffee Printer Chocolate Foam Machine is the best-value option in this roundup, priced lowest without a real capability gap.\n\nAgainst Anycubic Kobra X Multicolor 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Turn lattes, cappuccinos, hot chocolate and desserts into decorative",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iURSU5R7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB",
     "description": "Bambu Lab A1 3D Printer is a strong alternative worth comparing directly against the top pick. Experience unparalleled speed and precision with the bambu lab a1 3D printer. Unlock your creativity with vibrant and multi-colored 3D prints.\n\nAnycubic Kobra X Multicolor 3D Printer lands in a similar spot overall, but the deciding factor between the two is achieve consistently smooth prints with active flow rate compensation.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Multi-color printing with ams lite",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a strong alternative worth comparing directly against the top pick. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nHeld up against Anycubic Kobra X Multicolor 3D Printer, both cover the basics equally well, what actually separates them is combines a 280°c direct drive extruder with dual-fan cooling and vibration compensation.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One-click automatic printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eiIgTaoqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R",
     "description": "Entina TINA2C 3D Printer for Kids & Beginners is a strong alternative worth comparing directly against the top pick. Tina2c mini 3D printer is designed for first-time users and kids, with guided setup through the poloprint cloud app. Powered by the poloprint cloud app, users can access ai-powered search, photo-to-print features, and 20+ creative modules.\n\nSet next to Anycubic Kobra X Multicolor 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Easy start, beginner friendly 3D printer",

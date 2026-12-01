@@ -115,7 +115,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vqMB5haFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A121WN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A121WN6",
     "description": "TP-Link's TL-SG108 is an 8-port fanless Gigabit switch in a sturdy shielded-port metal case, backed by TP-Link's live 24x7 technical support line, a differentiator most budget unmanaged switches skip entirely.\n\nIt is a pure Layer 1 unmanaged switch with no software or app to configure. The metal housing and shielded ports are built for the kind of daily plug/unplug abuse a desk or closet switch takes over years of use.",
     "specs": [
       "8 Gigabit ports, shielded metal housing",
@@ -142,7 +142,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m3lB8222L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GR9S6FN",
     "description": "The TL-SG116 brings TP-Link's Gigabit unmanaged line to 16 ports in the same sturdy fanless metal case, rated for a 0 to 40 degree Celsius operating range that's wider than most desktop switches bother to publish.\n\n1p/DSCP QoS and IGMP Snooping carry over from the smaller models, giving basic multicast and voice/video prioritization without a management interface. Backed by the same 3-year warranty as the rest of the TP-Link SG line.",
     "specs": [
       "16 Gigabit ports, QoS + IGMP snooping",
@@ -169,7 +169,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MZRiYMZjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD",
     "description": "The GS308E scales NETGEAR's Easy Smart management to 8 ports, with a cross-platform web GUI on Windows, Mac, or Linux rather than a Windows-only utility some competing managed switches require.\n\nUp to 64 VLANs, QoS, IGMP snooping, and port mirroring keep traffic organized, while auto DoS prevention, loop detection, and broadcast storm control add real stability protections, all in a rugged fanless housing running at 0 DBA.",
     "specs": [
       "8 ports, up to 64 VLANs",
@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nyBGJ-Y0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC",
     "description": "The GS308EP steps up from purely unmanaged with an Easy Smart web interface offering VLANs, QoS, port monitoring, and per-port PoE controls across 8 PoE+ ports with a 62W total budget, plus uninterrupted PoE that keeps power flowing during a switch reboot.\n\nIt targets small businesses that need basic network segmentation without a full managed-switch learning curve. The fanless metal design and desktop/wall-mount flexibility carry over from NETGEAR's unmanaged line.",
     "specs": [
       "8x PoE+ ports @62W, Easy Smart managed",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311mv6y46wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y",
     "description": "5G speeds so it drops right into a mixed-speed network without configuration.\n\n5G upgrade works over existing Cat5e cabling, no need to rewire to Cat6 first, which meaningfully lowers the real cost of a multi-gig upgrade for LAN parties, home offices, or small studios.",
     "specs": [
       "8x 2.5G ports, 40Gbps capacity",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41os9hHiVZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0779R9LJ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0779R9LJ3",
     "description": "7 inches to fit a 1U rackmount slot, while its all-metal casing improves heat dissipation and EMI protection over cheaper plastic-cased switches.\n\nIt remains a fully unmanaged, fanless design despite the port count, so it's whisper-quiet even in an enclosed rack. TP-Link backs it with the same 3-year warranty and free technical support as its smaller SG-series models.",
     "specs": [
       "24 Gigabit ports, 1U rackmount",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jdnMFnR4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LFKGP1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LFKGP1L",
     "description": "This is MikroTik's CRS305, a compact fanless switch with 4 SFP+ ports for up to 10Gbit per port, a single Gigabit copper management port, and dual DC jacks for power redundancy, all in a sleek metallic case without any moving parts.\n\nThe dual-boot RouterOS/SwOS feature lets you choose between simplified switch-only operation or full Layer 3 routing, running on an 800MHz CPU with 512MB RAM and 16MB storage.",
     "specs": [
       "4x SFP+ (10Gbit each) + 1 GbE mgmt",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YZAXp53jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPJPZS7S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPJPZS7S",
     "description": "5G for compatibility with mixed-speed devices already on the network.",
     "specs": [
       "8x 2.5G + 2x10G SFP+ uplinks",

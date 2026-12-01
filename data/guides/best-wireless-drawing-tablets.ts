@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Q8tTJppTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN95RSQ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN95RSQ5",
     "description": "0 wireless connections, covering a full day of intermittent use. The AP519 battery-free pen supports industry-leading 16,384 pressure levels with tilt detection for subtle line variation.\n\nThe center dial specifically focuses on zoom, brush, and scroll functions with dual operating modes, paired with 8 customizable press keys. 45mm, close to real pen-on-paper resistance, and the drawing area ratio switches between 16:10 and 20:10 by default, adjustable further in the driver.",
     "specs": [
       "8x5in area, 16384 pressure levels",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vBlcShbYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079NWPZTG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079NWPZTG",
     "description": "The Medium size steps up the active area over the Small Intuos while keeping the same EMR battery-free pen and genuine Bluetooth wireless option. That extra room matters for users doing more detailed illustration work rather than quick sketches or signatures.\n\nSoftware and online training ship with every registered purchase, and the wireless connection works across a desk, couch, or classroom without a tether. Wacom's decades of EMR pen refinement remain the draw here over newer competing brands.",
     "specs": [
       "Medium active area, Bluetooth or wired",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aC6dHK-oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079J2FSQ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079J2FSQ7",
     "description": "This shares the Small Intuos's EMR battery-free pen technology with the wired version, but adds genuine Bluetooth wireless connectivity alongside the USB-A cable option. That means drawing at a desk, on a sofa, or in a classroom without a tether.\n\nSoftware and training are included with every registered purchase, matching Wacom's standard Intuos value proposition. Wacom's four-decade track record in the category shows up in driver stability that newer brands still work to match.",
     "specs": [
       "Bluetooth or wired USB-A connection",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21AntKtO2xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P8N751T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P8N751T",
     "description": "0 connects without any dongle at all, giving genuine flexibility in connection method. The battery-free stylus delivers 16384 pressure levels with tilt response and smooth tracking without delays.\n\nEight customizable press keys cover common shortcuts, and USB-C to USB-C connection (with included adapter) works across most modern devices. 0+, and Chrome OS 88+, positioning this as a portable wireless option for online teaching and e-learning.",
     "specs": [
       "7x4in area, 16384 pressure levels",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dtlYXBOIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LM73Q4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LM73Q4J",
     "description": "0 wireless pairs with a spacious 10x6 inch active area, larger than most wireless competitors in this class. The X3-Smart-Chip stylus delivers 8192 pressure levels with 60-degree tilt for subtle line and shading control.\n\nBoth USB wireless receiver and wired connection options are included for reliability, and the well-balanced surface texture provides smooth, consistent drag control. 0+, and Chrome OS, working with Photoshop, SAI, Painter, Krita, and Blender 3D among others.",
     "specs": [
       "10x6in area, wireless Bluetooth 5.0",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iC8IFlaYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9XVQHG1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9XVQHG1",
     "description": "A 1200mAh battery delivers up to ten hours of continuous wireless work, with both wired and wireless connection options built in. The 16K pressure sensitivity stylus needs no charging of its own, with two built-in shortcut keys defaulting to right-click and brush/eraser toggle.\n\nSwitching to Android mode uses a specific key-combo (K3+K4 for phone, K2+K5 for tablet) to change Bluetooth pairing targets, a slightly technical but functional workflow. Six customizable shortcut keys plus a multi-function dial round out the controls, though the dial only works in computer mode, not on Android.",
     "specs": [
       "7x4in area, 1200mAh battery, 10hr wireless",

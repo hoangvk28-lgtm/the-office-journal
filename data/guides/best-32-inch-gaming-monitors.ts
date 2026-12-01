@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512wacUNj5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9CQRY22?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9CQRY22",
     "description": "Gawfolk 32 Inch Curved Gaming Monitor 240Hz is the strongest all-around choice here. Build-in amd freesync for reducing motion blur to prevent tearing and lagging for crisp video play. 7 million color gamut, a dynamic 4000:1 contrast ratio, and full coverage of the 100% srgb.\n\nSceptre New 32-inch 2K QHD 2560 x 1440 Prime Gaming Monitor up to 210Hz USB is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "240Hz curved gaming monitor - gawfolk 32 inch gaming",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p2OtaD0VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8TR5M3Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8TR5M3Z",
     "description": "Sceptre New 32-inch 2K QHD 2560 x 1440 Prime Gaming Monitor up to 210Hz USB is a strong alternative worth comparing directly against the top pick. Protect your eyes and enhance your comfort with blue-light shift technology. Elevate your gaming prowess with a 2k qhd va panel featuring lightning-fast 1ms br (blur reduction) and an ultra-smooth 210hz refresh rate.\n\nSet next to Gawfolk 32 Inch Curved Gaming Monitor 240Hz, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Easy on the eyes",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ngsis1BaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWCC54F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWCC54F7",
     "description": "5ms HDR is a strong alternative worth comparing directly against the top pick. 5ms response time (mprt) for smooth and responsive gameplay. Covers over 120% of the srgb color space and boasts an 80,000,000:1 smartcontrast ratio, delivering vibrant and lifelike images with deeper blacks and brighter colors.\n\nGawfolk 32 Inch Curved Gaming Monitor 240Hz is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive visuals",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412vDKkeuWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWKDR728?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWKDR728",
     "description": "LG 32G620B-B 32-inch Ultragear IPS QHD 200Hz 1ms G-Sync Gaming Monitor is a strong alternative worth comparing directly against the top pick. The large 32\" qhd (2560x1440) display delivers sharp detail and expanded screen space, giving you more room to track movement, manage hud elements, and stay fully locked into the action. With hdr10 support and up to 99% srgb coverage, scenes come alive with bold contrast and vivid color.\n\nSide by side with Gawfolk 32 Inch Curved Gaming Monitor 240Hz, the real difference worth noting is push the pace at 200hz - a blazing 200hz refresh rate keeps fast action sharp and controlled.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Large 32\" qhd (2560x1440) display delivers sharp detail and expanded screen space",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415D5Lo2V1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z66BHWW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z66BHWW",
     "description": "AOC C32G2ZE 32\" Curved Frameless Gaming Monitor is a strong alternative worth comparing directly against the top pick. Specific uses for product - gaming. 5ms smartresponse time (mprt) and 240hz super-high refresh rate to hit moving targets and get you ahead of the game by milliseconds.\n\nGawfolk 32 Inch Curved Gaming Monitor 240Hz is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32-Inch (31.5\" viewable) aoc gaming monitor with 1920x1080",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519yG3CUXUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW",
     "description": "Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant visuals for exhilarating gameplay that’s more immersive than ever before. Qhd resolution (2560 x 1440) boasts incredibly detailed, pin-sharp images.\n\nGawfolk 32 Inch Curved Gaming Monitor 240Hz is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant",

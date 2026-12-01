@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41btVkCnKmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002QZ11J6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002QZ11J6",
     "description": "Dr Infrared Heater DR-968 Portable Space Heater is the top pick in this comparison. Can heat up a large room with auto energy saving model with high and low feature. Dual heating systems featuring infrared quartz tube + ptc with 12-hour automatic shut-off timer.\n\nBLACK+DECKER Infrared Radiant Quartz Tower Heater lands in a similar spot overall, but the deciding factor between the two is ir remote control, high pressure low noise blower with noise level 39 DB super quiet.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Can heat up a large room with auto energy saving model with high and low",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zOk9bYrPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K1GS8LL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K1GS8LL",
     "description": "BLACK+DECKER Infrared Radiant Quartz Tower Heater is a strong alternative worth comparing directly against the top pick. Infrared radiant tower heater is compact but powerful and heats up quickly. Enjoy 2 settings on your new electric heater including low (750 watts), & high (1500 watts).\n\nSide by side with Dr Infrared Heater DR-968 Portable Space Heater, the real difference worth noting is this fantastic personal heater is portable, weighing only 5 lbs.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Infrared heat",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51M7+Nyg67L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB2S9Y6V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB2S9Y6V",
     "description": "Space Heater for Indoor Use 1500W Infrared Heater is a strong alternative worth comparing directly against the top pick. This cabinet heater with 12h timer allows you to pre-set the heater to turn on or off at a specific time, providing convenience and energy savings. Control the electric heater for large room from a distance with the included remote control.\n\nAgainst Dr Infrared Heater DR-968 Portable Space Heater, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "3 Heat settings",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uupA49UzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0821PQ1YT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0821PQ1YT",
     "description": "EdenPURE CopperPLUS Infrared Heaters for Indoor Use Portable 1000 Sq Ft is the top-tier pick in this comparison. 5 square feet of copper surface, the copperplus enhances heat transfer for reliable performance. Use zone heating for only the rooms you're using instead of the entire home, saving you hundreds on electricity.\n\nDr Infrared Heater DR-968 Portable Space Heater lands in a similar spot overall, but the deciding factor between the two is never buy replacement filters!.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Designed with over 3.5 square feet of copper surface",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41g5-WVEPoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0775PZDXM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0775PZDXM",
     "description": "INFRARED HEATER DR-998 is a strong alternative worth comparing directly against the top pick. Experience 60% more warmth than standard 1500w heaters. This unit replaces separate appliances.\n\nSet next to Dr Infrared Heater DR-968 Portable Space Heater, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Experience 60% more warmth than standard 1500w heaters",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513K8M38uxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML",
     "description": "DREO Space Heater is a low-cost pick that doesn't skip the essentials. Dreo goes beyond the unexpected to deliver peace of mind with every room heater. This portable heater handle makes it easier to carry and is equipped with multiple heating levels and modes to heat as you like (power heat, eco, fan only).\n\nDr Infrared Heater DR-968 Portable Space Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Dreo space heaters for indoor combines hyperamics 1500w",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-tLRZtYvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JW4C7BJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JW4C7BJ",
     "description": "Amazon Basics Portable Space Heater with Remote Control is a strong alternative worth comparing directly against the top pick. Includes over-heat sensor for safety.\n\nAgainst Dr Infrared Heater DR-968 Portable Space Heater, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Elegant wood finish portable space heater",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419OMmODjiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6X6SFRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6X6SFRT",
     "description": "RealSmart 1500W Infrared Space Heater for Indoor Use is a strong alternative worth comparing directly against the top pick. Powerful 1500w infrared space heater: featuring 6 upgraded quartz infrared heating tubes, this heater provides fast and efficient warmth for spaces up to 350 sq. This infrared heater for indoor use provides even warmth for large rooms.\n\nSet next to Dr Infrared Heater DR-968 Portable Space Heater, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Powerful 1500w infrared space heater: featuring 6 upgraded quartz infrared heating tubes",

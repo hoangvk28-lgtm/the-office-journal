@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416y1ZuvtkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCY91T4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCY91T4J",
     "description": "Daisyhome Rotatable Cord Organizer is the top pick in this comparison. Rotate the cable organizer smoothly to guide cords left, right, up, or down, no more tangled messes or cords popping out unexpectedly. Easy 1-hand use: just press cables into the extra-wide opening, springs snap shut securely but open easily when needed.\n\n3inch) ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Spin it any way you need",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FxcoHZxtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WMHPQZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WMHPQZH",
     "description": "Nearockle Silicone Cable Ties is a strong alternative worth comparing directly against the top pick. Our ties are made of high-quality silicone, which is elastic, wear-resistant, easy to clean and reusable. The round hole design on the top of this cable tie can not only be fixed on the cable to prevent loss, but also the tied cable can be hung to save space.\n\nDaisyhome Rotatable Cord Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Silicone material & multifunction",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PpIJOA-9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09X5GH5C1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09X5GH5C1",
     "description": "XHF 120PCS 5/8” White Adhesive Cable Wire Wall Light Clips is a strong alternative worth comparing directly against the top pick. Xhf adhesive cable clips are manufactured from strong adhesive and pa66 nylon. USB cable, ethernet cable, outdoor string lights, LED strip lights, tachograph cable, tv cable, desk and under desk cables, etc.\n\nDaisyhome Rotatable Cord Organizer covers similar ground, though base 5/8\" x 5/8\", inner diameter of buckle 1/4\" x 2/5\", 120pcs is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "High quality material",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ItHiucHrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6",
     "description": "INCHOR Cord Organizer for Desk is the most affordable pick here that still clears the capability floor for this category. Our cord organizer are super useful for organizing cables. This phone cord holder for desk comes with a strong 3m adhesive pad that can adhere to any smooth and clean surfaces at home or office, such as glass, plastic, metal or wood tables, desks and walls.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Cable holder for car",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yEf78-F9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6",
     "description": "AGPTEK White Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nThe self-closing cable sleeve is made of flame-retardant material, a detail worth checking closely before choosing between this and Daisyhome Rotatable Cord Organizer.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Wire cover for many cables +easy to cut",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MHdY3ncDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBVCL44N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBVCL44N",
     "description": "Lamicall 8 Pack Cord Organizer is a strong alternative worth comparing directly against the top pick. Our cord holder clips feature an innovative spring open-close mechanism, combine with the unique design of the spring's 60° rotation shaft and thoughtful angled opening. Unlike ordinary 3m adhesive tapes, our cable holder organizer utilizes the stronger acrylic adhesive.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "1S spring-lock design",

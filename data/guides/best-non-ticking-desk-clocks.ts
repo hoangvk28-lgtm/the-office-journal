@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51VmsHegsZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A9ZJ84K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A9ZJ84K",
     "description": "The mechanism here is a genuine sweep movement, the second hand glides continuously rather than jumping forward once per second, which is the actual physical cause of tick noise on a standard clock, based on the listing. The plain black case keeps the design unobtrusive on a desk or wall.\n\nGenuine sweep movement eliminates the physical cause of ticking. On price, it's priced at an unlisted price you'll need to confirm on Amazon, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Sweep movement mechanism",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ato69SCVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD",
     "description": "This clock sidesteps the ticking question entirely: an LED digital display has no hands and nothing mechanical to click or step, based on product specs. It adds temperature, humidity, and auto DST adjustment, extras a purely analog non-ticking clock can't offer.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "LED digital display, no moving parts",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tIxhZQouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH",
     "description": "Also a digital display with nothing mechanical to tick, this JALL model adds an adjustable dimmer, dual USB charging, and two independent alarms on top of its inherent silence, based on the listing.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "LED digital display, no moving parts",

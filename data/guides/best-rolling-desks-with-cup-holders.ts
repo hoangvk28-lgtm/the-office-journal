@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31PPBEL2O-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGGJRBYF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGGJRBYF",
     "description": "A genuine mobile standing desk with rolling casters and a built-in drawer, no cup holder included, but confirmed rolling mobility for a work-from-anywhere setup.\n\nPair this with the clip-on cup holder pick below to add drink storage, since no rolling desk in our research ships with one built in.\n\nNo review history available yet.",
     "specs": [
       "28 inch, rolling casters, storage drawer"
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31C18JJfnmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZB1M2R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZB1M2R",
     "description": "The same rolling desk design as the pick above, listed separately at a slightly higher price, worth checking both listings before ordering in case pricing or stock availability differs.\n\nAs with the pick above, no built-in cup holder, so plan to add one separately.\n\nSame proven design as the top pick.",
     "specs": [
       "28 inch, rolling casters, storage drawer"
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41S0gBOLz6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP2KDSJC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP2KDSJC",
     "description": "1 inch adjustable height range for both sitting and standing use.\n\nA rolling laptop cart design rather than a full desk, worth considering if you need a lighter-duty mobile surface rather than a full workstation.",
     "specs": [
       "Adjustable 28.3-46.1 inches, wheels"
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZTtOVSigL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9PBT5X3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9PBT5X3",
     "description": "A pneumatic adjustable rolling table with hidden swivel wheels, designed specifically for bedside or sofa-side mobile use rather than a dedicated workstation.\n\nThe pneumatic lift mechanism adjusts height without manual crank turning, a genuine convenience feature for frequent height changes.\n\nHidden wheels keep the design compact.",
     "specs": [
       "Pneumatic height adjustment, hidden swivel wheels"
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/412z4nVerUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C77Z8WMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C77Z8WMM",
     "description": "This is the actual cup holder in this comparison, a clip-on under-desk organizer that adds a rotating cup holder and headphone hanger to any of the rolling desks above.\n\nThis is the honest solution to \"rolling desk with cup holder,\" since it clamps onto most desk edges regardless of brand, rather than requiring a specific integrated model that doesn't currently exist.",
     "specs": [
       "Under-desk clamp mount, rotating cup holder, headphone hanger"

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41di25oY9rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B072XWRQC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B072XWRQC8",
     "description": "ESD Steel Body Tape Dispenser with Three 1\" Width Spools is the top pick in this comparison. Holds three rolls of 1” wide tape, or one roll of 3” tape.\n\nThe gap between this and Pckpgon Mini Desktop Tape Dispenser isn't in the essentials, it shows up in durable powder coated steel chassis.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Esd safe tape dispenser",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SpB71yKDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BP8L3HJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BP8L3HJ",
     "description": "Pckpgon Mini Desktop Tape Dispenser is a low-cost pick that doesn't skip the essentials. 92oz, making it easy to handle and maneuver during use without causing hand fatigue. 98 inches, which is easy to carry and does not occupy desktop space.\n\nSet next to ESD Steel Body Tape Dispenser with Three 1\" Width Spools, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Lightweight design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411NgQ7ejWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00P044DRC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00P044DRC",
     "description": "Scotch Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. It is an economical, reliable tape dispenser that allows for one-handed dispensing of a variety of office tapes. Weighted base and non-skid pad for one-handed dispensing.\n\nHolds 1/2\" or 3/4\" tape on a 1\" core, up to 1500\" long, a detail worth checking closely before choosing between this and ESD Steel Body Tape Dispenser with Three 1\" Width Spools.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Is an economical",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q9TJF8i9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1LTWTZZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1LTWTZZ",
     "description": "YooNotee 2 Pcs Black Dual Flagging Tape Dispenser Water Activated Tape is a strong alternative worth comparing directly against the top pick.\n\nAgainst ESD Steel Body Tape Dispenser with Three 1\" Width Spools, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Comprehensive package",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31co8AvxHFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFNH5X6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFNH5X6",
     "description": "Multibey Cherry Wood Tape Dispenser for Desk is a strong alternative worth comparing directly against the top pick. Crafted from soild cherry wood with natural grain variations. Sharp blade slices tape cleanly in one motion.\n\n7\" h (fits narrow desks).\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Solid walnut wood & anti-slip stability",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31faRNaf6jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01IPXZ5OE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01IPXZ5OE",
     "description": "LEM Products Freezer Tape Dispenser with Tape is a strong alternative worth comparing directly against the top pick. Our freezer tape dispenser will hold and dispense your freezer tape so you don't need to fumble around with a loose roll, making your meat packing process more seamless. To give you the very best user experience possible, this heavy-duty tape dispenser has a weighted, rubber bottom that won't slide or move around when using it.\n\nAgainst ESD Steel Body Tape Dispenser with Three 1\" Width Spools, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Improve your process",

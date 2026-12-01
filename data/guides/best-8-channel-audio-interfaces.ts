@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qaeL2R1JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00E87OLFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00E87OLFQ",
     "description": "Behringer ADA8200 Audiophile 8 In/8 Out ADAT Audio Interface with Midas Mic is the top pick in this comparison. 1/48khz ad/da converter with ADAT optical out.\n\n393405598 pounds, which is the main thing that distinguishes this pick from Fender Quantum LT 16.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "8-channel microphone preamplifier 24-bit 44.1/48khz ad/da converter",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414YNuwZzbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1PVQGXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1PVQGXS",
     "description": "Fender Quantum LT 16 is a strong alternative worth comparing directly against the top pick. Fully expanded I/o for hybrid studios: 16-in, 8-out USB-C audio interface with eight max-HD mic preamps and fourteen total line inputs for effortless integration of outboard gear, synths, mixers, and multi-mic setups. Unlock the complete fender amp & FX pack in the fender studio app to access a full collection of authentic fender amp models and effects for crafting inspiring guitar and bass tones.\n\nBehringer ADA8200 Audiophile 8 In/8 Out ADAT Audio Interface with Midas Mic covers similar ground, though transparent, low-noise preamps with a massive +75 DB of gain provide exceptional clarity for drums, ensembles, and demanding microphones is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Fully expanded I/o for hybrid studios",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h9gXPL-QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MIXF200?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MIXF200",
     "description": "Tascam US-16x08 Rackmount USB Audio/MIDI Interface for Recording is a strong alternative worth comparing directly against the top pick. Captures 16 mic and line inputs to your computer with clear sound quality and advanced features to manage big sessions. Eight ultra-hdda microphone preamps deliver the cleanest and quietest operation in their class while delivering up to 56db of gain.\n\nSide by side with Behringer ADA8200 Audiophile 8 In/8 Out ADAT Audio Interface with Midas Mic, the real difference worth noting is an additional eight line inputs are provided, two of them switchable to instrument level for direct guitar or bass recording.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Captures 16 mic and line inputs",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4153A1cp5lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH3PLNSX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH3PLNSX",
     "description": "Behringer Ultragain Digital ADA8200 Audiophile 8 In/8 Out ADAT Audio Interface is a strong alternative worth comparing directly against the top pick. Behringer ultragain digital ada8200 audiophile 8 in/8 out ADAT audio interface, adorama 1-year limited warranty, and 2x h&a 25' XLR m to f professional microphone cables. Experience pristine audio with midas-designed microphone preamps, ensuring exceptional clarity and detail for all your recording needs.\n\nHeld up against Behringer ADA8200 Audiophile 8 In/8 Out ADAT Audio Interface with Midas Mic, both cover the basics equally well, what actually separates them is features 8 XLR microphone inputs, 8 1/4\" TRS line inputs, and 8 XLR line outputs, providing comprehensive connectivity for diverse studio setups.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Behringer ultragain digital ada8200 audiophile 8 in/8",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lJwTei8ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01ET9GCGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01ET9GCGS",
     "description": "Behringer U-PHORIA UMC1820 Audiophile 18x20 is a strong alternative worth comparing directly against the top pick. Compatible with popular recording software including avid pro tools*, ableton live*, steinberg cubase*, etc. Compatible with recording software including avid pro tools*, ableton live*, steinberg cubase*, etc.\n\nBehringer ADA8200 Audiophile 8 In/8 Out ADAT Audio Interface with Midas Mic lands in a similar spot overall, but the deciding factor between the two is compatible with popular recording software including avid pro tools*, ableton live*, steinberg cubase*, etc.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Compatible with popular recording software including avid",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RCTgGsrPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5N8PC5K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5N8PC5K",
     "description": "Track Rig 8-XLR Audio Output Interface is a strong alternative worth comparing directly against the top pick.\n\nBehringer ADA8200 Audiophile 8 In/8 Out ADAT Audio Interface with Midas Mic is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Multitrack out audio interface"
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4112sIGvA0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPGH16LB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPGH16LB",
     "description": "Focusrite Scarlett 18i20 USB-C Audio/MIDI Interface (4th Generation) Bundle is the priciest pick in this lineup.\n\nSide by side with Behringer ADA8200 Audiophile 8 In/8 Out ADAT Audio Interface with Midas Mic, the real difference worth noting is 2 headphone out, 10 line out.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Producers and project studios",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+WIiM8ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7Y18713?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7Y18713",
     "description": "Focusrite Scarlett 18i16 4th Gen USB-C Audio Interface is a strong alternative worth comparing directly against the top pick. Scarlett 18i16 features 18 inputs and 16 outputs, including four mic preamps, hi-z, line inputs, ADAT, s/pdif, and MIDI I/o. The 4th generation preamps provide 69db of gain, with two hi-z inputs and eight line inputs for versatile connectivity.\n\nThe gap between this and Behringer ADA8200 Audiophile 8 In/8 Out ADAT Audio Interface with Midas Mic isn't in the essentials, it shows up in audio quality beyond its class: equipped with 24-bit, 192khz converters from our flapship rednet range, offering a 122db dynamic range for detailed recordings.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "The producer's interface",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jqWeIDMUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBXBMJSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBXBMJSC",
     "description": "Ottomanson Heavy Duty Rubber Floor Mat, Non-Slip is the top pick in this comparison. Open surface allows liquids to drain quickly and helps reduce fatigue during long shifts, ideal for industrial kitchens, restaurants, and commercial workstations. Durable rubber construction handles weather, spills, and mess, great for entryways, kitchens, patios, garages, or utility rooms.\n\nDurable Corporation-442S Vinyl Heavy Duty Diamond-DEK Sponge Industrial covers similar ground, though just hose off and air dry is what tips the choice one way or the other.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Open surface allows liquids to drain quickly and helps reduce fatigue during long shifts",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m42I67P-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008BMLZBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008BMLZBM",
     "description": "Durable Corporation-442S Vinyl Heavy Duty Diamond-DEK Sponge Industrial is a strong alternative worth comparing directly against the top pick. Designed with a diamond tread surface for secure footing, this anti fatigue mat is ideal for industrial environments, providing both durability and comfort. The thick sponge backing on this anti fatigue kitchen mat offers a cushioned surface, while the beveled edges and yellow borders promote safety by reducing trip hazards.\n\nHeld up against Ottomanson Heavy Duty Rubber Floor Mat, Non-Slip, both cover the basics equally well, what actually separates them is this industrial kitchen & garage mat requires minimal maintenance.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Heavy duty industrial floor mat",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AKte2YVaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWDJPVJD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWDJPVJD",
     "description": "Outside Rubber Floor Mats Anti Slip Commercial Resturant Drainage Mat is a strong alternative worth comparing directly against the top pick. Non slip mat help to prevent dangerous accidents - spend most economical money buy this best floor mat, you will never regret for your choice when you got our mat.\n\nOttomanson Heavy Duty Rubber Floor Mat, Non-Slip is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Heavy duty outdoor rubber floor mat - designed",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CykymdG9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPQ5ZH5R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPQ5ZH5R",
     "description": "Nisorpa Anti Fatigue Mats Industrial 3' x 6' Ergonomic Standing Mat 15/16\" is a strong alternative worth comparing directly against the top pick. Long-term transportation may cause creases in the anti fatigue mat, please lay the mat flat for a few days after receiving it. Antistatic anti-fatigue ground upper tier made of anti-static PVC material, the middle tier is composed of epdm foam cotton, the bottom tier is conductive rubber, 15/16 inch thick, dimensions is 3 x 6 ft.\n\nAgainst Ottomanson Heavy Duty Rubber Floor Mat, Non-Slip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Long-term transportation may cause creases in the anti fatigue mat",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CykymdG9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1LSHXJ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1LSHXJ1",
     "description": "Nisorpa Anti Fatigue Mats Industrial 2' x 6' Ergonomic Standing Mat 15/16\" is a strong alternative worth comparing directly against the top pick. Antistatic anti-fatigue ground upper tier made of anti-static PVC material, the middle tier is composed of epdm foam cotton, the bottom tier is conductive rubber, 15/16 inch thick, dimensions is 2 x 6 ft. The textured surface and smooth beveled border design help prevent slipping and tripping.\n\nSet next to Ottomanson Heavy Duty Rubber Floor Mat, Non-Slip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Anti fatigue mats",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412WKAENJWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5R5PZ7Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5R5PZ7Y",
     "description": "Industrial 3x5 Ft Anti-Fatigue Standing Mat is a strong alternative worth comparing directly against the top pick. This 3x5 anti fatigue mat delivers commercial-grade memory foam comfort, with a 15/16-inch thick sponge layer that effectively relieves pressure on feet, knees, and lower back during long shifts. Engineered with a textured anti-static PVC top, epdm foam cotton middle, and conductive rubber bottom, this anti fatigue mats industrial design ensures exceptional grip on any floor.\n\nOttomanson Heavy Duty Rubber Floor Mat, Non-Slip is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Industrial-grade cushioning & ergonomic support",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sbPMj93NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1K7FZF6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1K7FZF6",
     "description": "GOOFCXO 3 x 6 FT Anti Fatigue Mats Industrial 15/16 Inch Thick Soft Sponge is the priciest pick in this lineup. This anti fatigue mat measuring 3 x 6 feet and 15/16 inches thick. The interior of our commercial work mat for standing of advanced dense foam memory foam to ensure that they can provide superior support.\n\nAgainst Ottomanson Heavy Duty Rubber Floor Mat, Non-Slip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Product details",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51SRC4qP9UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08D9G45B5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08D9G45B5",
     "description": "4in Anti-Fatigue Mat is a strong alternative worth comparing directly against the top pick. Rubber floor mats are made of excellent water-resistant, grease-resistant rubber material; safety mats help prevent dangerous accidents, great for home, bar, kitchen, restaurant, as well as warehouse. Rubber drainage mat built with large drainage holes, large holes help to reduce the amount of slippery liquids and oils left on the floor and prevent dangerous acciden and rapid drainage.\n\nAgainst Ottomanson Heavy Duty Rubber Floor Mat, Non-Slip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Non-slip rubber mat",

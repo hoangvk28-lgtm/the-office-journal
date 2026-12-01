@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516efBj3ppL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1K4TH67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1K4TH67",
     "description": "MSI PRO MAX 271UPX12G 27-inch 3840x2160(UHD) QD OLED Monitor, 120Hz, DisplayHDR is the top pick in this comparison. Experience ultra-sharp 3840 x 2160 resolution with advanced qd-oled technology, delivering deeper blacks, vibrant colors, and exceptional contrast for professional-grade productivity and content creation. Smooth 120hz performance with adaptive-sync - enjoy fluid visuals with a 120hz refresh rate and adaptive-sync support, reducing motion blur and screen tearing for a seamless experience across work and entertainment.\n\nAgainst msi PRO MP273U, IPS 3840 x 2160 (UHD) Computer Monitor, 4K, 60 Hz, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience ultra-sharp 3840 x 2160 resolution with advanced qd-oled technology",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+bN31phNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9HWRQM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9HWRQM7",
     "description": "Msi PRO MP273U, IPS 3840 x 2160 (UHD) Computer Monitor, 4K, 60 Hz is the most affordable pick here that still clears the capability floor for this category. 95% Adobe RGB for professional photo and print work, 99% dci-p3 for cinema-accurate video production, and 139% srgb for vivid everyday content. Eliminating the ~200hz screen flicker common on standard monitors and reducing harmful blue light exposure to minimize eye strain and fatigue during extended design, editing, or multitasking sessions.\n\nMSI PRO MAX 271UPX12G 27-inch 3840x2160(UHD) QD OLED Monitor, 120Hz, DisplayHDR is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Msi's 27-inch 4K uhd ips monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5103QdDfRuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q",
     "description": "Msi MPG 321CURX QD-OLED is a strong alternative worth comparing directly against the top pick. With stunning image quality and fast response time. 03ms gtg response time and 240hz refresh rate.\n\nHeld up against MSI PRO MAX 271UPX12G 27-inch 3840x2160(UHD) QD OLED Monitor, 120Hz, DisplayHDR, both cover the basics equally well, what actually separates them is vesa displayhdr true black 400.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning image quality and fast response time",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bvldgIvYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXZP328?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXZP328",
     "description": "Msi MAG 321CUP QD-OLED is a strong alternative worth comparing directly against the top pick. 03 ms (gtg) response time for a supreme vesa clearmr 9000 motion clarity rating; an elite graphene heatsink (fanless) enhances panel durability. 0 to help prevent burn-in, ai supported software (smart crosshair), console modes & game assistance; pip/pbb compatible; features a 3-way adjustable stand (vesa 100mm).\n\nSet next to MSI PRO MAX 271UPX12G 27-inch 3840x2160(UHD) QD OLED Monitor, 120Hz, DisplayHDR, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Msi mag 321cup qd-oled curved gaming monitor combines 10-bit",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510CBXK1xIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTSC3VS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTSC3VS4",
     "description": "Msi MPG 321URX QD-OLED is a strong alternative worth comparing directly against the top pick. 5\" Uhd (3840 x 2160) qd-oled panel.\n\n07 Billion colours (10-bit) with gamut (dci-p3 99%) & accuracy (δe 2), which is the main thing that distinguishes this pick from MSI PRO MAX 271UPX12G 27-inch 3840x2160(UHD) QD OLED Monitor, 120Hz, DisplayHDR.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "31.5\" Uhd (3840 x 2160) qd-oled panel",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lxSBGh74L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZWVVTCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZWVVTCR",
     "description": "Msi MAG 346CQDF E20 34-inch 3440 x 1440 (UWQHD) Gaming Monitor is a strong alternative worth comparing directly against the top pick. Easily switch between different resolutions and refresh rates, allowing user to adjust settings based on the game. Immerse in a captivating experience with a 1500r curvature rate.\n\n5ms response time ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Easily switch between different resolutions and refresh rates",

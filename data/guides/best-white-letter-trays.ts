@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ym8rDP2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHHBY6M3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHHBY6M3",
     "description": "Samstar 3 Tier White Letter Tray Paper Organizer with Handle is the top pick in this comparison. Also the paper tray comes with 2 metal bars to reinforce, which makes it more sturdy and much easier to assemble. 3 inch, which allows you can place the papers both vertically and horizontally.\n\n8 inches for each tray, which is the main thing that distinguishes this pick from RHONZHAO Letter-Size Tray.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "New updated handle design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/218dEWezFmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWF2WD5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWF2WD5X",
     "description": "RHONZHAO Letter-Size Tray is the best-value option in this roundup, priced lowest without a real capability gap. The paper tray adopts a simple and fashionable shape, without adding any decorative elements, giving a simple and sophisticated aesthetic, well suited to your workplace without being monotonous. Every tray is free-standing and stackable.\n\nSamstar 3 Tier White Letter Tray Paper Organizer with Handle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Superb quality",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MtxZGrfLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHXHRQK7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHXHRQK7",
     "description": "ShineMe Turn in Trays Classroom is the priciest pick in this lineup. 6in which suit for standard a4 papers to lay flat without curling. You will receive 6 pack white book bins with colorful labels for better identification.\n\nAgainst Samstar 3 Tier White Letter Tray Paper Organizer with Handle, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "A4 paper lay flat size",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ssQR-YqIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFQSTZT6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFQSTZT6",
     "description": "Farini Office Chair High Back Computer Chair with Wheels Black is the top pick in this comparison. Ergonomic office chair - are you struggling with your home office chair isn't comfortable? Mesh high back and recling - this computer desk chair back can be adjusted from 90 to 135 for your comfort, you can lock in any angle you want.\n\nWeighing this against ErgoSift Ergonomic Office Chair with Adjustable Seat Depth, safe & assemble - don't worry about the safety of this home office desk chair ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic office chair - are you struggling",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RCGjnbemL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXKW2MM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXKW2MM8",
     "description": "ErgoSift Ergonomic Office Chair with Adjustable Seat Depth is a strong alternative worth comparing directly against the top pick. Supportive foam cushioning helps distribute pressure across the hips and thighs while balancing softness with resilient support. Slide the seat forward or backward to better match your leg length and maintain comfortable space behind the knees.\n\nAgainst Farini Office Chair High Back Computer Chair with Wheels Black, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Extra-thick padded seat for long workdays",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QSvMJCbpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3VLSX2F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3VLSX2F",
     "description": "Farini Office Chair Ergonomic Desk Chair is a strong alternative worth comparing directly against the top pick. Ergonomic office chair - are you struggling with your home office chair isn't comfortable? Mesh high back and recling - this computer desk chair back can be adjusted from 90 to 135 for your comfort, you can lock in any angle you want.\n\nSafe & assemble - don't worry about the safety of this home office desk chair, a detail worth checking closely before choosing between this and Farini Office Chair High Back Computer Chair with Wheels Black.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic office chair - are you struggling",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417gCD6JyGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZTGKXQ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZTGKXQ4",
     "description": "Farini Ergonomic Office Chair Desk Chair is a strong alternative worth comparing directly against the top pick. Ergonomic office chair - are you struggling with your home office chair isn't comfortable? Mesh high back and recling - this computer desk chair back can be adjusted from 90 to 135 for your comfort, you can lock in any angle you want.\n\nWeighing this against Farini Office Chair High Back Computer Chair with Wheels Black, safe & assemble - don't worry about the safety of this home office desk chair ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic office chair - are you struggling",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E7T2xPIPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXKT2VMZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXKT2VMZ",
     "description": "1-Inch Adjustable Seat Depth is the most affordable pick here that still clears the capability floor for this category. Slide the seat forward or backward to better match your leg length and improve thigh support. High-density molded foam balances cushioning and resilience while helping the seat maintain its supportive shape through extended use.\n\nSet next to Farini Office Chair High Back Computer Chair with Wheels Black, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Slide the seat forward or backward to better match",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417QhPHF8KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR",
     "description": "Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. The lumbar support of molents office chair can be adjusted up and down, forward and backward to deliver tailored support for your lower back. Molents ergonomic office chair with 3D adjustable armrests offer tailored support for your arms and shoulders, reducing strain and enhancing comfort throughout the workday.\n\nAgainst Farini Office Chair High Back Computer Chair with Wheels Black, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Adjustable lumbar support",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W4A8sd85L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDFV14T3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDFV14T3",
     "description": "ProtoArc Flexer Ergonomic Office Chair for Women is a strong alternative worth comparing directly against the top pick. Not just an ergonomic chair, a piece of home decor. Crafted with premium wintex mesh that “breathes” like fabric.\n\nHeld up against Farini Office Chair High Back Computer Chair with Wheels Black, both cover the basics equally well, what actually separates them is high-density foam (55kg/m3) wrapped in oeko-tex certified fabric, zero harmful chemicals.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Beautiful design meets all-day comfort",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411wlpMNg+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS",
     "description": "Marsail Ergonomic Office Chair: Office Desk Chair with High Back Mesh is a strong alternative worth comparing directly against the top pick. Customized chairs, featuring with an adjustable 2D headrest, backrest with 90° to 120° recline, and 3D adjustable armrests for multiple work postures at will and discover unparalleled comfort throughout the workday. 16\" up & down to precisely match your height and body shape, providing tailored comfort and promoting optimal sitting posture.\n\nSet next to Farini Office Chair High Back Computer Chair with Wheels Black, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Fully adjustable office chair",

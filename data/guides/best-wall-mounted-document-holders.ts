@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p60Rh4mQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D66DCS5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D66DCS5G",
     "description": "Suwimut 3 Pack Acrylic Brochure Holder is the top pick in this comparison. You will receive 3 pack acrylic brochure holders. The brochure holders are ideal for displaying your brochures, pamphlets, bills, literature, booklets, flyer, sign, paper and more.\n\nSamstar 6 Pack Mesh Wall Mounted File Holder Metal Wall File Pocket Mail is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "You will receive 3 pack acrylic brochure holders",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pn8rXOxGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074NSVT18?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074NSVT18",
     "description": "Samstar 6 Pack Mesh Wall Mounted File Holder Metal Wall File Pocket Mail is the top-tier pick in this comparison. Made of mesh metal material with unique label panel, more convenient to figure out what`s in the pocket and more durable and solid than normal plastic ones. 6 Pockets allow for sorting of files, reading material, tablet, plastic lids and other items.\n\n2 inch apart ends up being the detail that matters most for most buyers.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "New updated mesh design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61LUc7Gy89L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNT2HNS1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNT2HNS1",
     "description": "B Wall File Organizer Office Hanging Magazine Holder Wall File is a strong alternative worth comparing directly against the top pick. The wall file organizer with 5 vertical pockets for filing and organizing, can hold all the papers, folders, mail, magazines. Wall file holder organizer is made of high-quality metal materials, and has a strong metal construction and durable powder coat finish.\n\nAgainst Suwimut 3 Pack Acrylic Brochure Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Wall file organizer with 5 vertical pockets for filing and organizing",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dw6ChFxiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR8FR53?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR8FR53",
     "description": "5 x 11 Wall Mount with Tape is a low-cost pick that doesn't skip the essentials. Our wall mount sign holders are crafted from crystal-clear, heavy-duty acrylic that’s highly durable, scratch-resistant, and shatterproof. Our plastic sign holder features convenient side-loading slots, allowing you to insert or change paper in seconds without removing the frame from the wall.\n\nSuwimut 3 Pack Acrylic Brochure Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Easy to install",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LyCuKV9oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZTCG2HV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZTCG2HV",
     "description": "Marbrasse Wall File Holder 2-Tier Hanging Wall File Organizer is a strong alternative worth comparing directly against the top pick. The tray of this wall mail organizer is designed with grooves to make it easy for you to take and place items. This wall mounted file organizer comes with mounting screws, you only need to drill 2 holes to mount it to the wall.\n\nSuwimut 3 Pack Acrylic Brochure Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Humanized design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/211UeXcQ1OS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VZNK2LY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VZNK2LY",
     "description": "Amazon Basics Expandable Plastic Wall File Organizer is a strong alternative worth comparing directly against the top pick. Wall pocket organizer for neatly storing letter- and a4-size papers and files. Made of extra thick clear plastic for reliable strength; transparent design makes it easy to see stored items at a glance.\n\nMountable design can be hung on a wall, partition, or door (hanging brackets included), a detail worth checking closely before choosing between this and Suwimut 3 Pack Acrylic Brochure Holder.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Wall pocket organizer for neatly storing letter- and a4-size papers and files",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kAwkgIrfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CR5QSLMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CR5QSLMP",
     "description": "SUPEASY 10-Tier Wall File Organizer is a strong alternative worth comparing directly against the top pick. Wall mounted file organizer features and arched design that allows for easy access to your files, magazines, papers, letters, mails, clipboard, bills, books, folders. Supeasy wall file holder features a superior metal structure, aesthetically pleasing with an attractive mesh wire design.\n\nThe gap between this and Suwimut 3 Pack Acrylic Brochure Holder isn't in the essentials, it shows up in simplify your life with our 10 tier wall file organizer!.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Easy access to files",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NMup1tFuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4TVSPVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4TVSPVR",
     "description": "Gawerk Clear Acrylic Single Pocket is a strong alternative worth comparing directly against the top pick. 5 inches, suitable for a4 size folders, files, papers and other letter-sized paper products. These wall mounted file folders can be used individually as a single pocket or stacked together.\n\nSuwimut 3 Pack Acrylic Brochure Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Dimensions in inches",

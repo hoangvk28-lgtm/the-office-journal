@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "Rated up to 1748 sq ft with an air quality monitor, genuine headroom to account for multiple occupants generating more particulates than the room's square footage alone suggests. Auto and Eco modes, 3-year warranty.\n\nSize this occupancy-adjusted, not just to room square footage, multiple coworkers generate more airborne particulates than a single-person room the same size.\n\nThe standout detail is that real headroom for occupancy-driven particulate generation. Balancing that out, higher price than budget alternatives.",
     "specs": [
       "Up to 1748 sq ft rated (open room)",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "True HEPA H13 filtration at an affordable price.\n\nFor a shared small office with several occupants, consider whether this unit's coverage rating still holds up against occupancy-adjusted particulate generation, not just square footage.",
     "specs": [
       "True HEPA H13 filter",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 10,110 Amazon ratings",
     "reviews": "10,110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31CcBFzC6wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4",
     "description": "For a shared office, factor in a practical facilities-management question, who monitors and replaces the filter in this space, a real-world adoption barrier competitors don't address.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "HEPA filtration",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Rated up to 1875 sq ft, genuine extra headroom appropriate for a small office with several occupants generating more particulates than the room's square footage alone suggests.\n\nA shared office typically runs continuously across a full workday, this occupancy-adjusted headroom helps offset the sustained particulate generation from multiple people.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,911 Amazon ratings",
     "reviews": "1,911 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41JtWEcZKjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SKXDKF1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SKXDKF1",
     "description": "Rated for large 1700 sq ft rooms from an established Honeywell brand, genuine headroom for a busier shared office space.\n\nContinuous full-workday operation in a shared office means more relevant cumulative filter loading than intermittent home use, factor this into replacement expectations.\n\nLarge rated coverage for a shared office.",
     "specs": [
       "Up to 1700 sq ft rated",

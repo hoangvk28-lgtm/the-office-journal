@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YsuU5SmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C",
     "description": "Officemate 2-in-1 Heavy Duty Tape Dispenser is the strongest all-around choice here. Accommodates standard 2-inch packing tape and 3/4-inch tape rolls. 5 lb base firmly grips the desk, allowing smooth one-hand dispensing without shifting during use.\n\nAgainst Excell ET-117 Heavy Duty Steel Desk Tape Dispenser 1\" Wide 3\" Core, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Fits multiple tape sizes",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mq5oBmxJS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094743PHJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094743PHJ",
     "description": "Excell ET-117 Heavy Duty Steel Desk Tape Dispenser 1\" Wide 3\" Core is a strong alternative worth comparing directly against the top pick. Safety blade cover protects you from any injuries while the device is not in use. Durable metal and weighted base with non-slip rubber pad.\n\nHeld up against Officemate 2-in-1 Heavy Duty Tape Dispenser, both cover the basics equally well, what actually separates them is we're so confident about the quality of our products.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Safety blade cover protects you from any injuries while the device is not in use",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aMuXnMpTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00437DG5C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00437DG5C",
     "description": "Excell EX-17/3IN JVCC EX-17 Steel Desk Top Tape Dispenser: 3\" wide is a strong alternative worth comparing directly against the top pick. The excell ex-17 steel desktop tape dispenser is an industrial grade steel desk tape dispenser. Includes a safety guard over the serrated blade which can easily be pushed back when you’re ready to cut your tape.\n\nSide by side with Officemate 2-in-1 Heavy Duty Tape Dispenser, the real difference worth noting is this dispenser is made for 3-inch diameter core tape.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Excell ex-17 steel desktop tape dispenser is an industrial grade steel desk tape dispenser",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418SBV3cwaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H8KJJ64?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H8KJJ64",
     "description": "WOD TTD2B Industrial Grade Wide Tabletop Multi-Roll Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. Industrial grade metal tabletop dispenser - made for 3-inch diameter core tape. Multi-purpose function - the handy item that can be placed anywhere sit on its own or clamped to any surface using the included \"c\" clamp.\n\n75\" blade is able to easily cut through thick tape.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Industrial grade metal tabletop dispenser - made for 3-inch diameter core tape",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412CnLbz1dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01D1SLFMY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01D1SLFMY",
     "description": "GGR Supplies ET-13370 Blue/Grey Premium Multi-Roll Steel Desk Top Tape is the priciest pick in this lineup. The desktop tape dispenser is made from industrial-grade steel and accommodates three single rolls of 1-inch tape or one roll up to 3 inches wide, with a 3-inch diameter core. The dispenser is equipped with a sturdy, weighted rubber-lined base that can be removed for mounting directly to a surface or left on for added stability and surface protection.\n\nSet next to Officemate 2-in-1 Heavy Duty Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Desktop tape dispenser is made from industrial-grade steel",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OAXMEpJ0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMK7NB2D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMK7NB2D",
     "description": "PROSUN Blade Safety Cover 2 Inch Professional Packing Tape Dispenser Packaging is the best-value option in this roundup, priced lowest without a real capability gap. According to our customers' feedback we designed this safety blade cover to aviod cutting your fingers. This shipping tape diepenser is mainly made of metal, which has longer lifespan than plastic material.\n\nThe gap between this and Officemate 2-in-1 Heavy Duty Tape Dispenser isn't in the essentials, it shows up in handled units are great for large packages, but can be tricky for small ones.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Blade cover design",

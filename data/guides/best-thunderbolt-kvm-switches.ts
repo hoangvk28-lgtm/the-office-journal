@@ -176,7 +176,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/419nisVPE2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVMKWZRP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVMKWZRP",
     "description": "Explicit Thunderbolt 4 support gives high bandwidth headroom for demanding three-monitor docking across two laptops, the only true Thunderbolt-branded option in this guide.\n\nExplicit Thunderbolt 4 connectivity for maximum bandwidth. On price, it's actually priced above KVM Switch 3 Monitors 2 Computers 4K@120Hz Displayport and 4K@60Hz HDMI USB C KVM Switch Dock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify the total power budget against your full peripheral setup.",
     "specs": [
       "Thunderbolt 4 connectivity",
@@ -206,7 +206,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/414CqbIpl1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX1D9MCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX1D9MCB",
     "description": "A high 4K@120Hz refresh rate via DisplayPort across three monitors without requiring true Thunderbolt certification, a more accessible alternative for buyers wanting strong bandwidth.\n\nOn the other side, Verify the total power delivery budget for your full setup.",
     "specs": [
       "USB-C connectivity (verify Thunderbolt certification)",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Du+XSAPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T",
     "description": "Included as a reference point for buyers whose actual bandwidth needs don't justify Thunderbolt pricing, standard USB-C with 65W power delivery covers a two-monitor setup well.\n\nOn the other side, Verify the 65W budget is shared across charging and peripherals.",
     "specs": [
       "Standard USB-C connectivity",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41e02xrYlyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM",
     "description": "A premium 4K dual-monitor docking solution for two laptops without requiring Thunderbolt certification, appropriate for buyers wanting sharp resolution and dual-laptop switching at a lower price than true Thunderbolt.\n\nThe real tradeoff against that pick: Lower bandwidth ceiling than genuine Thunderbolt 4.\n\nOn the other side, Verify the total power budget against your full peripheral setup.",
     "specs": [
       "Standard USB-C/HDMI connectivity",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KfwfvqAqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4",
     "description": "Included as a solid alternative for buyers running a laptop-and-desktop hybrid setup whose needs don't require Thunderbolt's premium bandwidth.\n\nOn the other side, More complex initial setup than a basic switch.",
     "specs": [
       "Standard USB-C connectivity for laptop",

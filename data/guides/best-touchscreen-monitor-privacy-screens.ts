@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51LJJ4eL26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW",
     "description": "On price, it comes in below GUDTEKE 2Pack Magnetic 24 Inch Privacy Screen for Computer Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Touch compatibility not confirmed, verify with the seller before ordering for a touchscreen monitor.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "192",
     "imageUrl": "https://m.media-amazon.com/images/I/41IP3Vz5TqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX4W3M89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX4W3M89",
     "description": "A magnetic hanging mount, which at least avoids a hard-pressed adhesive layer directly against the touch panel, though touch performance itself is not addressed in the listing.\n\nOn the other side, Touch compatibility not confirmed in the listing.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "On the other side, Touch compatibility not confirmed in the listing.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/516RiyvDVlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VX98475?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VX98475",
     "description": "The real tradeoff against that pick: Touch compatibility not confirmed in the listing.\n\nOn the other side, Touch compatibility not confirmed in the listing.",
     "specs": [
       "27 inch, 16:9 aspect ratio",

@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3145NISi9BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HS4NT13?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HS4NT13",
     "description": "This splitter's listing specifically states auto-detection that provides the appropriate power output to connected devices, up to a max 24W (12V/2A), while maintaining full Gigabit 1000Mbps speed for smooth high-bandwidth video. Its multiple protection features include isolation circuit, short circuit, and overvoltage protection.\n\nCompared to the LINOVISION and Bawofu picks below, this one's full Gigabit speed at the highest amperage in this comparison delivers the strongest combination of power and bandwidth for demanding modern cameras.\n\nBest for buyers who want the highest amperage output with full Gigabit speed at a low price.",
     "specs": [
       "12V/2A (24W max), Gigabit 1000Mbps",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-OzaLEOCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1FQXY9V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1FQXY9V",
     "description": "This splitter's listing specifically states an IP55 waterproof rating with an integrated waterproof kit, operating reliably from -25C to 75C for harsh outdoor and industrial installations. Its two-pack format delivers real per-unit value for buyers needing to convert two separate devices.\n\nCompared to the Gigabit pick above, this one's specifically detailed power-matching guidance, explicitly instructing buyers to verify the splitter's output power exceeds the device's requirement before connecting, is a helpful buyer education not found on the other picks.\n\nBest for buyers who need genuine outdoor waterproofing and want two units for two separate devices.",
     "specs": [
       "IP55 waterproof, -25C to 75C operating range",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GYOZAR3TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH7YVB4Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH7YVB4Y",
     "description": "This splitter's listing specifically states 4KV surge protection to keep the splitter and connected cable safe from lightning strikes and other electrical surges, a concrete protection rating not disclosed on the other picks in this comparison. Its waterproof PoE port design with a waterproof plug is rated from -20C to 55C for reliable outdoor operation.\n\nCompared to the TIENFOKOTA pick above, this one's support for both POE Mode An and Mode B gives it broader compatibility with more PoE supply devices, and its included DC connectors accommodate devices with different DC port types.\n\nBest for buyers who want explicit 4KV surge protection alongside broad PoE Mode A/B compatibility.",
     "specs": [
       "4KV surge protection, waterproof PoE port",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UF3vhCV7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4JT5VSK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4JT5VSK",
     "description": "2A, slightly above the standard 1A rating, delivered through an all-copper cable design for real-time data transmission without jamming. Its two-pack format at the lowest price in this comparison delivers genuine value for converting two devices.\n\nCompared to the pricier picks above, this one's straightforward plug-and-play design with no configuration required keeps installation simple for buyers who don't need waterproofing or surge protection specifications.\n\nBest for buyers who want the lowest price for two units without needing waterproofing or surge protection.",
     "specs": [
       "12V/1.2A output, all-copper cable design",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41T7TwXodLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5X1248D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5X1248D",
     "description": "This is one of the few pads in this niche with a stated aircraft aluminum panel rather than a metal-look mesh top. The listing claims the aluminum surface dissipates heat three times faster than plastic, backed by six fans running 1700 to 2400 RPM across the panel.\n\nStated aluminum panel, not just a mesh top. On price, it's actually priced above ICE COOREL Aluminum Laptop Cooling Pad with 7 Height Adjustable, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Six-fan array uses more USB power than simpler pads.",
     "specs": [
       "Aircraft aluminum panel",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/412Uv1YKYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ",
     "description": "The listing states the surface is made of aluminum alloy specifically to draw heat away from the laptop, paired with a single large 160mm fan running 1000 to 1400 RPM. 35 lbs it is lighter than most metal-bodied pads in this category, which matters if you plan to carry it in a laptop bag regularly.\n\nOn the other side, No RGB or extra hub features if that matters to you.",
     "specs": [
       "Aluminum alloy surface",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "The listing describes a metal mesh carrying surface, not a full aluminum chassis, which is an important distinction worth flagging directly. The mesh gives the laptop a stable, ventilated resting surface, and three ultra-quiet fans run underneath it with an extra USB port for peripherals.\n\nOn the other side, Less structural rigidity than a full metal chassis.",
     "specs": [
       "Metal mesh carrying surface",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/410pXzOXGIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN",
     "description": "This pad's listing describes a large metal mesh surface for heat dissipation, again a mesh top rather than a stated aluminum body, combined with an unusually high fan count of 12 small units for distributed coverage. Diamond-shaped grooves in the mesh are meant to add extra dissipation surface area.\n\n6\"-17\" Laptop Cooler Cooling Pad. The real tradeoff against that pick: Frame material beyond the mesh is not specified as metal.\n\nOn the other side, RGB lighting is a styling feature, not a cooling one.",
     "specs": [
       "Large metal mesh surface, diamond groove design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "This listing does not state a metal material anywhere in its feature copy, so it should not be marketed or bought as a metal cooling pad despite fitting into general searches for the category. Three fans run at 1200 RPM pulling air from the bottom, with double USB ports and two adjustable height settings.\n\nOn the other side, Fewer height settings than several other picks here.",
     "specs": [
       "Material not stated as metal in listing",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MNLZRfO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1",
     "description": "Despite sharing a brand with our aluminum pick above, this pad's own listing does not claim a metal body, so we are not treating it as a genuine metal pad here. Six transparent RGB fans and an LCD speed readout are the headline features, with six height settings for ergonomic adjustment.\n\nOn the other side, Larger footprint than slim mesh pads.",
     "specs": [
       "Material not stated as metal in listing",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD",
     "description": "The GT500's listing focuses entirely on its industrial-grade turbofan running up to 4200 RPM and a combined sealed foam gasket, with no mention of a metal body or frame. Its cooling case is built on fan speed and a sealed-pressure design rather than a conductive metal surface.\n\n3 Inch with 6 RGB Fans. The real tradeoff against that pick: No metal-body claim, despite strong cooling performance.\n\nOn the other side, Higher price than most pads in this list.",
     "specs": [
       "Material not stated as metal in listing",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS",
     "description": "This is the higher-RPM sibling of the GT500 above, rated to 5000 RPM, again with no metal-body claim in its own feature copy. It adds a 3-port USB hub that can run independently of the cooling fan on its own data line.\n\nOn the other side, Highest price point in this list.",
     "specs": [
       "Material not stated as metal in listing",

@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "A higher-pitched hum at a lower DB can be more distracting on a video call's microphone pickup than a lower-pitched hum at a slightly higher DB, subjective in-room quietness doesn't guarantee inaudibility to call participants.",
     "specs": [
       "True HEPA H13 filter",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 44,671 Amazon ratings",
     "reviews": "44,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31e6d46ZnyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R",
     "description": "Some quiet purifiers achieve lower noise through a larger, slower-spinning fan rather than superior engineering, a compact unit's quiet claim deserves proportionally more scrutiny.\n\nQuiet-focused design at an affordable price.",
     "specs": [
       "Small, quiet-focused design",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "Noise can increase measurably over the unit's lifespan as bearings wear or the filter clogs, a longevity dimension of noise performance essentially never tested in initial reviews, worth checking recent feedback for.\n\nThe standout detail is that larger body design more credibly supports quiet-at-effective-speed claims. Balancing that out, higher price than compact alternatives.",
     "specs": [
       "Up to 1748 sq ft rated (open room)",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 10,110 Amazon ratings",
     "reviews": "10,110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31CcBFzC6wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4",
     "description": "Read recent reviews specifically for noise mentions at real operating speeds, since manufacturer-quoted DB figures rarely reflect actual working conditions.",
     "specs": [
       "HEPA filtration",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Rated up to 1875 sq ft, meaning it can run at a lower, quieter speed for a typical home office while still hitting adequate air changes, genuine headroom that helps with the noise-vs-CADR tradeoff.\n\nThis headroom is useful for the noise problem, a unit sized above your actual room need can run quieter while still delivering real air cleaning at that lower speed.\n\nSmart app control for monitoring. Both are worth keeping in mind before deciding.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",

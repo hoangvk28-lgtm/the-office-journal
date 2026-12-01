@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "5K\" specifically means 2560x1600, a 16:10 panel that gives more vertical space than the more common 2560x1440 \"2K\" label used elsewhere in this guide. At 16 inches, this resolution requires roughly 125-150% OS scaling for comfortable text, verify your commonly-used apps handle that scaling cleanly before assuming well suited results.\n\n5K QHD 110% SRGB 144Hz USB-C for one main reason. Exact resolution (2560x1600) clearly disclosed, more vertical space than 2560x1440. 5K QHD 110% SRGB 144Hz USB-C, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Pricier than the entry 1080p-adjacent picks.",
     "specs": [
       "16-inch 2560x1600 (\"2.5K\"), 144Hz, 470 nits",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3",
     "description": "This resolution stays within USB-C DisplayPort Alt Mode bandwidth without needing Display Stream Compression, a genuine technical plus over pushing 1440p+ at higher refresh rates.\n\nOn the other side, Metal chassis adds some weight.",
     "specs": [
       "16-inch 2560x1600 (\"2.5K\"), 144Hz USB-C / 120Hz HDMI",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51qArK7ES4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS6M3BZK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS6M3BZK",
     "description": "6-16 inch panel, since pixel density is lower at the larger size. That's a genuine sharpness-vs-scaling tradeoff worth understanding rather than assuming bigger is simply better.\n\n5K QHD 110% SRGB 144Hz USB-C.\n\nOn the other side, Heaviest pick in this guide.",
     "specs": [
       "18.5-inch 2K QHD, 120Hz, up to 500 nits",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OXc4g9NHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9",
     "description": "5 Inch 2K QHD 120Hz Second Screen.\n\nOn the other side, Exact pixel resolution not fully disclosed.",
     "specs": [
       "18.5-inch 2K QHD, 120Hz, 120% SRGB",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 1,156 Amazon ratings",
     "reviews": "1,156 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/511gL4ZzxdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8J9VB27?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8J9VB27",
     "description": "Explicitly disclosed as 2560x1600 with a 145% SRGB (100% DCI-P3) claim, the widest color gamut of the 2K picks in this guide, useful for photo or design work at this resolution.\n\n5 Inch 2K QHD 120Hz 120% SRGB.\n\nOn the other side, Only 120Hz over HDMI.",
     "specs": [
       "16-inch 2560x1600, 145% SRGB / 100% DCI-P3",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 1,156 Amazon ratings",
     "reviews": "1,156 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41r1U1sCYNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT44HPT3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT44HPT3",
     "description": "Same explicit 2560x1600 resolution as its sibling pick above, at a lower price with a narrower 106% SRGB gamut. Includes its own 30W PD adapter, useful if you want dedicated power rather than sharing your laptop charger's budget.\n\nOn the other side, Only 120Hz over HDMI.",
     "specs": [
       "16-inch 2560x1600, 106% SRGB",
@@ -368,7 +368,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 904 Amazon ratings",
     "reviews": "904 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41jGkitNULL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LCPY1TR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LCPY1TR",
     "description": "Included here as a reference point, not a genuine \"portable\" recommendation: this is a 27-inch desktop monitor at a true 2560x1440 resolution with Calman-verified Delta E < 2 accuracy, a level of factory calibration none of the truly portable picks in this guide claim. If color accuracy at 2K resolution matters more than portability, this is worth knowing about even though it doesn't fold into a bag.\n\nThe real tradeoff against that pick: Not a portable monitor, a 27-inch desktop display.\n\n709 gamut for video work. On the other side, Highest price among the picks here.",
     "specs": [
       "27-inch 2560x1440, Calman-verified Delta E < 2",

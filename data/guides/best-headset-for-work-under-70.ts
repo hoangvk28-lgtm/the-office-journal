@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VbzO+j8YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNMWSR5C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNMWSR5C",
     "description": "71 foot cable for room to move.\n\nBest for buyers who want ENC microphone noise cancellation and triple connectivity flexibility without needing to deal with wireless pairing or battery charging.",
     "specs": [
       "ENC microphone noise cancellation",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31AGWlMIotL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX1MG9YK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX1MG9YK",
     "description": "This headset uses a physical on/off toggle switch rather than a press-and-hold button, automatically reconnecting to your paired device the instant you flip it on, a faster and more reliable startup than fumbling with a hold-button and waiting for a blinking light.\n\nAgainst the EKSA wired pick, this goes fully wireless via a USB dongle that works even on computers without Bluetooth, and specifically states the dongle unlocks full mute control from your PC that Bluetooth alone doesn't provide.\n\nBest for buyers who want the fastest, most reliable power-on and reconnect experience for back-to-back calls throughout the day.",
     "specs": [
       "Physical on/off toggle, instant auto-reconnect",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uagQ46JjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYDMB8ZZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYDMB8ZZ",
     "description": "This is the only pick in this comparison combining both ANC (active noise cancellation, blocking sound you hear) and ENC (environmental noise cancellation, cleaning up what your mic sends), with a stated Qualcomm dongle chip for more stable, low-latency connection than standard Bluetooth.\n\nAgainst the other wireless picks, this specifically supports dual connectivity to two devices simultaneously via the dongle and Bluetooth at once, plus a physical flip-to-mute mechanism rather than a software button.\n\nBest for buyers who want both ANC and ENC combined, plus the ability to stay connected to a work laptop and phone simultaneously.",
     "specs": [
       "ANC (3 modes) plus ENC combined",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e+IoMn2uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFDWXFJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFDWXFJW",
     "description": "3 specifically, the current generation offering lower latency than older Bluetooth versions, and states a 33-foot range for moving freely during calls, the longest specifically stated range in this comparison.\n\n3 plus a USB-A dongle option for Windows PCs without Bluetooth, and supports dual pairing between a laptop and smartphone simultaneously.\n\nBest for buyers who want the longest stated wireless range for moving around during calls, plus dual pairing between a laptop and phone.",
     "specs": [
       "Bluetooth 5.3, 33ft stated range",

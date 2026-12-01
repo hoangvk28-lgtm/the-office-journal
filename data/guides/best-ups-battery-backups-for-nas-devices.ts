@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 17 Amazon ratings",
     "reviews": "17 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31ML8Ta-OHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPD6PJ92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPD6PJ92",
     "description": "Purpose-built for DC-powered NAS units and mini PCs, with explicit compatibility for Synology, Ugreen, TerraMaster, and QNAP, the exact vendor ecosystem where graceful shutdown signal configuration matters most. Remote app control adds visibility into battery status without walking over to check an LCD.\n\nRemote app control for battery status visibility.",
     "specs": [
       "150W DC output, NAS-specific design",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 4,110 Amazon ratings",
     "reviews": "4,110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pgnLVo0dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005GZRUZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005GZRUZW",
     "description": "Works with NUT (Network UPS Tools) for graceful shutdown signaling on most NAS operating systems.\n\nCritically, configure the shutdown trigger threshold with sufficient margin, the default settings may not leave enough runtime buffer for a RAID array to safely finish writes before the battery depletes.\n\nCompatible with NUT for graceful shutdown across most NAS platforms. Both are worth keeping in mind before deciding.",
     "specs": [
       "650VA/390W",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,792 Amazon ratings",
     "reviews": "3,792 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/313IpZaRpEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085JJZDFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085JJZDFK",
     "description": "Higher capacity than the BE650G1, useful headroom if your NAS is a multi-bay unit with several drives spinning, or if you're also protecting a router on the same circuit. Same NUT-compatible USB shutdown signaling applies.\n\nSame configuration caveat as every pick here, the shutdown trigger threshold needs sufficient margin configured to avoid catching a RAID array mid-write when the battery finally depletes.",
     "specs": [
       "850VA/450W",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 29,088 Amazon ratings",
     "reviews": "29,088 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41h0sXfkrSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FWAZEIU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FWAZEIU",
     "description": "Explicitly rated for computer, router, and NAS protection with standard USB shutdown signaling support.\n\nThat said, entry-level capacity, best for single-bay NAS units.",
     "specs": [
       "600VA/330W",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 896 Amazon ratings",
     "reviews": "896 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/317PvPHMHKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00429N18S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00429N18S",
     "description": "Worth considering if your NAS or mini PC uses an APFC power supply internally, pure sine wave avoids the buzzing or shutdown risk modified sine wave can trigger on that hardware during an outage. LCD display shows runtime and load in real time.\n\nStill needs the same shutdown-signal configuration attention as every NAS UPS pairing, pure sine wave solves a power-quality problem, not the graceful-shutdown-timing problem.",
     "specs": [
       "850VA, PFC sinewave",
@@ -333,7 +333,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 31 Amazon ratings",
     "reviews": "31 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21U2VNukpiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVNH9RY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVNH9RY2",
     "description": "Useful if you're already in the Ubiquiti networking ecosystem, integrating monitoring alongside UniFi network gear rather than a standalone dashboard. Higher capacity suits a small rack setup with a NAS plus networking equipment.\n\nHigher capacity for combined NAS and networking equipment.",
     "specs": [
       "1000VA/600W",

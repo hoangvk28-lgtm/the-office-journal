@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,635 Amazon ratings",
     "reviews": "13,635 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nb5ALnDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S",
     "description": "The scroll wheel on this design was engineered as part of the same overall quiet product line, worth noting since a quiet click mechanism paired with a noisy scroll wheel would undermine the whole 'silent' proposition in actual daily use.\n\nQuiet clicks without fully sacrificing tactile feedback. Both are worth keeping in mind before deciding.",
     "specs": [
       "Quiet click mechanism, retains tactile feedback",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,670 Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PGrLfkUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS",
     "description": "This is directly relevant to shared work environments, realistic active-use noise, not idle or unused noise measurement, is what actually matters when you're clicking repeatedly during a work session next to someone else.",
     "specs": [
       "Reduced-noise click mechanism",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 7,261 Amazon ratings",
     "reviews": "7,261 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316GOiA3kCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1YD86Z6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1YD86Z6",
     "description": "Silent click mechanisms sometimes trade tactile click feedback for noise reduction, this design's dampening approach should be understood as a genuine feel tradeoff, not a free upgrade, before assuming it feels identical to a standard-click mouse.\n\nThat said, tactile feedback may feel softer than a standard-click mouse, a genuine tradeoff.",
     "specs": [
       "Explicitly marketed 'Quiet Clicks'",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 12,710 Amazon ratings",
     "reviews": "12,710 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31UoLhAJ4zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG5SW7F4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG5SW7F4",
     "description": "The 12-month quoted battery life reduces how often you'll need to interact with the charging mechanism, a small but real convenience factor alongside the quiet-click focus for a buyer prioritizing low-maintenance daily use.",
     "specs": [
       "Quiet clicks, 6 buttons",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 15,431 Amazon ratings",
     "reviews": "15,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31rCoH07kzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC",
     "description": "Realistic active-use noise testing matters most here, a mouse marketed as comfortable and reduced-noise should be evaluated during actual repeated clicking in a real shared environment, not just an idle unboxing impression.\n\nComfort-grip design suits extended use sessions.",
     "specs": [
       "Comfort-grip ergonomic design",

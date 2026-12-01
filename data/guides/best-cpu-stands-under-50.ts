@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O90iJpE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7",
     "description": "The YOSE stand was the least expensive option here at the time of writing, at under $15.\n\nIts listing summary gives no specifications, so check dimensions, adjustment range and whether it has wheels on the product page before buying.",
     "specs": [
       "Specifications: see product listing"
@@ -64,7 +64,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417w+8zgeSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3JJPBP4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3JJPBP4",
     "description": "The PC Stand for Floor is the value rolling stand: it adjusts to fit ATX, micro-ATX and mini-ITX cases, rolls on four universal casters that lock, and has a ventilated base.\n\nIt was under $20 at the time of writing. The listing summary doesn't give dimensions or capacity.",
     "specs": [
       "Fit: ATX, micro-ATX, mini-ITX",
@@ -95,7 +95,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415ztv69sUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9YH8SDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9YH8SDG",
     "description": "The HOOBRO adds a second tier for storage, with three height adjustment options so you can fit a UPS, printer paper or a router below the tower.\n\nIt rolls on four 360-degree casters and fits most towers, according to HOOBRO. It costs less than the other two-tier cart here at the time of writing.",
     "specs": [
       "Design: 2-tier",
@@ -126,7 +126,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cs12dUAgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDQTPNCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDQTPNCZ",
     "description": "The PEGZONE is a sturdier-looking single platform: a steel frame, adjustable width, a ventilated base and four 360-degree casters with locks, which PEGZONE says roll on carpet, hardwood or tile.\n\nIt costs more than the basic rolling stands. Capacity isn't given in the listing summary.",
     "specs": [
       "Frame: steel",
@@ -157,7 +157,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m5-Ow5nQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRSHH8WM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRSHH8WM",
     "description": "The Bfttlity is an iron two-tier stand, with the second tier for desktop storage, which Bfttlity describes as resistant to deformation and able to move on carpet.\n\nIt costs more than the HOOBRO two-tier at the time of writing, and the listing summary doesn't mention height adjustment or give dimensions.",
     "specs": [
       "Design: 2-tier",
@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DzC4Wn1JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQR4DNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQR4DNJ",
     "description": "This under-desk holder lifts the tower off the floor entirely, and it is the only stand here with a stated capacity: 77 lb. It adjusts in height and width to fit a range of cases and the space under your desk.\n\nIt was the most expensive option here at the time of writing, just under $50, and it depends on your desk being thick and solid enough to mount to; check the listing's requirements.",
     "specs": [
       "Type: under-desk mount",

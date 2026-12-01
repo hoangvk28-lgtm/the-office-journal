@@ -49,7 +49,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "16,433",
     imageUrl: "https://m.media-amazon.com/images/I/31MxmRl745L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B07KFDS3PT?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B07KFDS3PT",
     description:
       "The PERLESMITH Universal TV Stand Legs PSTVS33 fits TVs from 24 to 60 inches and holds up to 99 pounds, with a max VESA pattern of 400x400mm, covering the vast majority of common mid-size TV mount patterns. It offers 12 total height levels, more adjustment range than any other pick in this list, and the base swivels up to 50 degrees to each side.\n\n7 stars, it's both the most reviewed and the highest rated stand here. An 8mm tempered glass base anchors the unit, and 2 included cable clips keep cords tidy. It's compatible with most major brands including Samsung, LG, and Sony, and installs without drilling into furniture. For most VESA patterns up to 400x400mm, this is the safest starting point.",
     specs: [
@@ -82,7 +82,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "18,262",
     imageUrl: "https://m.media-amazon.com/images/I/41J3pnn8IWL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B078MBL6KM?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B078MBL6KM",
     description:
       "The PERLESMITH Universal TV Stand PSTVS01 is rated for TVs from 20 to 75 inches and up to 110 pounds, with a max VESA support of 800x600mm, the largest hole-pattern range in this list. That wide range is what lets it accommodate larger, heavier TVs whose mount holes are spaced further apart than typical mid-size sets.\n\n5 stars, and it ships with 2 different mounting configurations to match whichever holes your TV actually uses within that range. A 10-year warranty backs the stand, the longest coverage among the tabletop options here. If your TV's VESA pattern runs wide, this is the pick built to reach it.\n\nHighest capacity among tabletop stands at 110 lbs.",
     specs: [
@@ -115,7 +115,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "1,968",
     imageUrl: "https://m.media-amazon.com/images/I/41IgKR8lCkL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B096M4G1H6?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B096M4G1H6",
     description:
       "The PERLESMITH Universal Swivel TV Stand PSTVS02 fits TVs from 32 to 75 inches and supports a max VESA pattern of 600x400mm, a middle ground between the two picks above. It offers 9 height levels and swivels up to 35 degrees, with a center-column design that saves more floor and tabletop space than the two-leg stands elsewhere in this list.\n\nA tempered glass base adds stability, and the compact center-post footprint makes it well suited to bedrooms, offices, and classrooms where desk space is tight. For a VESA 600x400mm pattern with strong height flexibility, this is the standout.\n\n9 height levels for fine-tuned eye-level adjustment.",
     specs: [
@@ -148,7 +148,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "11,446",
     imageUrl: "https://m.media-amazon.com/images/I/41486-cr87L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B00TFXO4Q4?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B00TFXO4Q4",
     description:
       "The VIVO Mobile TV Cart STAND-TV03E fits TVs from 32 to 83 inches and holds up to 110 pounds, with a max VESA support of 600x400mm, the largest mount-pattern range among the mobile floor stands in this list. Four locking casters let it roll between rooms and then lock firmly in place, and the frame tilts up to 15 degrees for better viewing angles.\n\nA built-in AV shelf holds a DVD player or streaming box, and the cart supports very large TVs up to 83 inches. For anyone who needs the TV to move between spaces while still matching a wide VESA pattern, this is the strongest option.",
     specs: [
@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "1,511",
     imageUrl: "https://m.media-amazon.com/images/I/31Fu+CumYsL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BYRKVRG6?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BYRKVRG6",
     description:
       "The Perlegear Floor TV Stand with Power Outlet PGFS06 fits TVs from 32 to 75 inches and holds up to 110 pounds, with a max VESA support of 600x400mm. What sets it apart from the other floor stands here is a built-in power strip with 3 AC outlets and 2 USB ports directly on the frame, so streaming boxes and consoles don't need a separate extension cord.\n\n6 stars, it has a solid track record. 7 inch range, swivels up to 30 degrees, and rests on a scratch-resistant wood base. A 22 pound capacity AV shelf holds additional gear. For a VESA-compatible floor stand with power built in, this is the strongest pick.\n\n12-18 height levels, the most range among floor stands here.",
     specs: [
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "1,845",
     imageUrl: "https://m.media-amazon.com/images/I/419IRtOt9uL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B08JV1P92F?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B08JV1P92F",
     description:
       "The YOMT Universal TV Floor Stand fits TVs from 27 to 70 inches and holds up to 88 pounds, with a max VESA support of 400x400mm. Its slim, space-saving frame tucks under a media console more easily than bulkier floor stands, while still swiveling up to 30 degrees on a tempered glass base for stability.\n\nVelcro cable ties keep wiring organized along the pole, and installation is drill-free. For anyone who wants a fixed floor stand that doesn't dominate the room visually, this is the best-looking option evaluated here.\n\n7 star rating among floor stands in this list.",
     specs: [
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "3,391",
     imageUrl: "https://m.media-amazon.com/images/I/31BecNVNatL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B08SJGQLFW?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B08SJGQLFW",
     description:
       "The Hemudu Universal Floor TV Stand HT1002B fits TVs from 27 to 65 inches and holds up to 88 pounds, with a max VESA support of 400x400mm. It offers the widest adjustment range in this list, swiveling a full 80 degrees and tilting up to 40 degrees, useful for corner placements or rooms with seating spread across a wide angle.\n\n6 stars, it has a strong, well-established track record. A 10mm tempered glass base is the thickest of any pick here, and 4 height levels allow basic eye-line adjustment. Setup takes about 15 minutes. For tight room corners where the viewing angle changes throughout the day, this is the strongest pick.\n\nWidest tilt range in this list at 40 degrees.",
     specs: [

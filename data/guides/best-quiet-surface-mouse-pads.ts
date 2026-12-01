@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11n1OjG-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHMK6B2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHMK6B2X",
     "description": "Logitech G440 Hard Gaming Mouse Pad (340x280x5) is the top pick in this comparison. The hard surface of the mousepad gives the right amount of resistance to the mouse feet for sudden starts, stops, and rapid movement in low-dpi gaming and improved cursor control. Provides optimal imagery for the sensor to translate mouse movement into cursor movement in high speed gaming.\n\nHeld up against SteelSeries QcK Medium Gaming Mousepad, Black, Non-Slip Silicone Rubber Base, both cover the basics equally well, what actually separates them is gaming mousepad made to last with a hard tracking surface and strong polymer core.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Low surface friction",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21+ncYri2CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000UEZ36W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000UEZ36W",
     "description": "SteelSeries QcK Medium Gaming Mousepad, Black, Non-Slip Silicone Rubber Base is a strong alternative worth comparing directly against the top pick. An optimal surface for mouse precision and performance, the proprietary micro-woven cloth makes the SteelSeries QcK trusted by pros around the world, with over 15 million sold. Tested by the top mouse sensor manufacturer, the high thread count and smooth surface optimize mouse tracking accuracy for both optical and laser sensors.\n\nSet next to Logitech G440 Hard Gaming Mouse Pad (340x280x5), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Optimal surface for mouse precision and performance",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fbr5QGnDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL",
     "description": "KTRIO Large Gaming Mouse Pad Desk Mat for Gamer is a strong alternative worth comparing directly against the top pick. 8 inch extended size for keyboard and mouse: this x-large mouse pad provides ample space for a gaming mouse, full-size mechanical keyboard, and desk accessories, creating a clean and organized setup. Highly durable design with anti-fray stitched edges: reinforced stitching along the edges prevents fraying and peeling over time.\n\nThe gap between this and Logitech G440 Hard Gaming Mouse Pad (340x280x5) isn't in the essentials, it shows up in spill-resistant coating causes liquids to bead up for easy cleanup with a damp cloth.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "31.5 X 11.8 inch extended size for keyboard",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21wbGWqKwML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000UVRU6G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000UVRU6G",
     "description": "SteelSeries QcK Large Gaming Mousepad, Black, Non-Slip Silicone Rubber Base is a strong alternative worth comparing directly against the top pick. The QcK series' legendary micro-woven cloth has made it the world’s best-selling surface.\n\nSet next to Logitech G440 Hard Gaming Mouse Pad (340x280x5), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Optimal surface for mouse precision and performance",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11gQ185FZmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYK8D295?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYK8D295",
     "description": "Razer Gigantus V2 Cloth Gaming Mouse Pad (XXL) is the premium option here, positioned above the rest on price. Calibrated with pixel-precise accuracy and total tracking responsiveness. Glide the mouse with ease across the mat for quick, fluid swipes with both fast and controlled playstyles.\n\nSide by side with Logitech G440 Hard Gaming Mouse Pad (340x280x5), the real difference worth noting is up to 3xl size: available in four different sizes - medium, large, XXL, 3xl.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Optimized across all mouse sensors",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319GzM0EaHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DV56338?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DV56338",
     "description": "Logitech Studio Series Small Mouse Pad is the most affordable pick here that still clears the capability floor for this category. The studio series mouse pad features a smooth, comfortable cloth surface with a fine weave for effortless, silent gliding on any surface whether in the office or at home. The desk pad's coated surface lets you easily wipe away any accidental mishaps; wipe liquids clean with a damp cloth.\n\nSet next to Logitech G440 Hard Gaming Mouse Pad (340x280x5), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Move and glide effortlessly",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21D+iCEP3RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHMLWH3Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHMLWH3Z",
     "description": "Logitech G240 Cloth Gaming Mouse Pad (340x280x1) is a strong alternative worth comparing directly against the top pick. Gaming mousepad with cloth surface gives the right amount of resistance to the mouse feet when starting or stopping a rapid or sudden movement common to low dpi gaming. Prevents bunching and slipping, keeping the cloth mouse pad in place with rapid, sweeping movements during low-dpi gaming.\n\nAgainst Logitech G440 Hard Gaming Mouse Pad (340x280x5), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Moderate surface friction",
@@ -411,7 +411,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Rx7zvpbbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087P6HQDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087P6HQDT",
     "description": "7In) Mousepad is a strong alternative worth comparing directly against the top pick. 12 inch will fit your desktop well suited, can put your mouse, gaming keyboard and other desk items. Made of high elasticity natural rubber, this mouse mat is non-toxic and has no hazardous substances, safe for use.\n\nSide by side with Logitech G440 Hard Gaming Mouse Pad (340x280x5), the real difference worth noting is effectively prevent damage from spilled drinks or other accidents.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Size of 31.5 x 15.7 x 0.12 inch will",

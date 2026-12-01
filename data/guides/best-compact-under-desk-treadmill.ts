@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "680",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZbsmaRmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVNFJJSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVNFJJSG",
     "description": "It ships with no assembly required and slides easily under a desk, bed, or sofa when it's not in use.\n\nAn LED display and remote control let you adjust speed without bending over, and built-in wheels and an anti-slip belt round out the design.\n\nAmong the thinnest profiles in this guide.",
     "specs": [
       "2.5HP motor, 0.6-4 mph speed range",
@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "486",
     "imageUrl": "https://m.media-amazon.com/images/I/51JbSk7t+uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGB9BV77?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGB9BV77",
     "description": "A carbon steel frame, 5-layer anti-slip belt, and silicone shock absorbers give it a sturdy feel for its size.\n\nNo assembly is required, and built-in wheels make it simple to move between spots. It carries a 2-year warranty, the longest coverage of any pick in this guide.",
     "specs": [
       "2.5HP motor, 0.6-4 mph speed range",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "331",
     "imageUrl": "https://m.media-amazon.com/images/I/41x4f3fulZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXLYZSGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXLYZSGB",
     "description": "1 inches thick, it matches the thinnest profile in this guide while being the lightest pick here by weight. That combination makes it especially easy to slide fully out of the way after a walking session.\n\nOmnidirectional wheels make repositioning simple in any direction, not just forward and back. It's also the cheapest pick in this entire guide.\n\nThinnest and lightest profile in this guide.",
     "specs": [
       "2.0HP vortex quiet motor, 0.6-4 mph speed range",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,226",
     "imageUrl": "https://m.media-amazon.com/images/I/41HOnI215TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGLS9NQV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGLS9NQV",
     "description": "The Viamotion is the only pick in this guide with a handlebar, giving it an edge for anyone who wants something to hold onto for balance while walking and typing. A manually adjustable incline up to 4 degrees adds a bit more intensity than the completely flat pads above.\n\n8 mph range, with a 265 lb max user weight.",
     "specs": [
       "2.5HP brushless motor, 0.6-3.8 mph speed range",

@@ -175,7 +175,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 16,442 Amazon ratings",
     "reviews": "16,442 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EOcD4mKhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083JKSSR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083JKSSR5",
     "description": "\\n\\nAs with most smart surge protectors, this adds smart outlet control, verify separately whether it offers any actual surge-diagnostics feature versus just scheduling and voice control.\n\nOn the other side, Smart features focus on outlet control, not surge-diagnostics monitoring.",
     "specs": [
       "3 individually controlled smart outlets, surge protector",
@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 283 Amazon ratings",
     "reviews": "283 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41R2pqpQJxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5LNYTR7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5LNYTR7",
     "description": "Matter compatibility future-proofs your smart control across ecosystems, with energy monitoring and genuine surge protection combined. \\n\\nEnergy monitoring here tracks power draw, not MOV degradation status specifically, understand this is smart outlet insight, not smart surge-health diagnostics.\n\nSet against the kasa smart Plug Power Strip KP303, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "6 individually controlled outlets, surge protection",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 631 Amazon ratings",
     "reviews": "631 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31XSIHgsrBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C453CLSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C453CLSY",
     "description": "6 individually controlled outlets from Amazon's own smart home ecosystem, tight Alexa integration if that's your primary platform, alongside surge protection. \\n\\nMore internal electronic complexity (WiFi radio, processor) than a basic surge protector introduces additional potential failure points beyond the MOV components alone.\n\nRelative to the Tapo Smart Wi, this pick leans toward a different priority, whether that's a lower price, more outlets, or a form factor suited to a different install situation.\n\nOn the other side, Alexa-only, not for Google Home or Apple HomeKit households.",
     "specs": [
       "6 individually controlled outlets, surge protection",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 621 Amazon ratings",
     "reviews": "621 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pcjVZGZoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYGSFFFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYGSFFFW",
     "description": "Works across Apple HomeKit, Alexa, and Google Home simultaneously, broad compatibility with surge protection built in. \\n\\nAs with most smart surge protectors, the smart features center on outlet control and charging, not MOV health monitoring specifically.\n\nCompared with the Amazon Basics Smart Plug Power Strip with 6 Individually Controlled Outlets and 3 USB Ports above, this pick trades some of that pick's proven track record for a different balance of price and joule rating, worth weighing against your own equipment.",
     "specs": [
       "3 individual smart outlets, surge protection",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,864 Amazon ratings",
     "reviews": "1,864 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41YbTChnPVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5G6MDQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5G6MDQ6",
     "description": "A useful mix of 4 smart-controlled and 4 always-on outlets with surge protection, appropriate if you want smart control for some devices while keeping critical equipment always powered. \\n\\n8 outlets total plus 4 USB ports, with the same understanding that smart features here mean outlet control, not surge-health monitoring specifically.\n\nSet against the TP, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Only half the outlets are smart-controlled.",
     "specs": [
       "4 smart outlets, 4 always-on outlets, surge protection",

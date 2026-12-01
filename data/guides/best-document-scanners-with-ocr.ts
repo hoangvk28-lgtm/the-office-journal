@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 326 Amazon ratings",
     "reviews": "326 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41wHhR2WCpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9B1H5VN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9B1H5VN",
     "description": "ScanSnap Home software automatically names and sorts files using OCR, a deeper integration than a bare scan-then-OCR-separately workflow. At its native 45ppm high-DPI capability, OCR accuracy benefits from cleaner source scans than a lower-resolution portable unit would produce.\n\nRemember OCR processing speed lags well behind scan speed on batch jobs regardless of scanner brand, a large batch will create an OCR backlog even on this fast a scanner.\n\nHigh native scan resolution supports better OCR accuracy.",
     "specs": [
       "ScanSnap Home OCR, auto-naming and sorting",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 5,857 Amazon ratings",
     "reviews": "5,857 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ty0waBx4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN",
     "description": "Accuracy still depends on your scan settings, run archival documents at 300 DPI or higher rather than a lower default for meaningfully better OCR text extraction.\n\nNo specific language pack coverage disclosed beyond default English support, verify separately for non-English document needs.\n\nSearchable PDF output built in. Both are worth keeping in mind before deciding.",
     "specs": [
       "Searchable PDF OCR via ScanSmart software",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,768 Amazon ratings",
     "reviews": "1,768 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yWYf2uT0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK",
     "description": "ScanSnap Home OCR in a compact ADF-hopper design, with auto color optimization that helps improve source scan quality (and by extension OCR accuracy) versus a flatbed scan of a low-contrast document. A reasonable middle ground between the desktop picks above and the portable picks below.\n\nSame handwriting-OCR limitation applies here as with every pick in this guide, standard OCR is optimized for printed text, not handwritten notes.",
     "specs": [
       "ScanSnap Home OCR",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,226 Amazon ratings",
     "reviews": "1,226 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rW4JApydL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P3YVH3X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P3YVH3X",
     "description": "Highest rating among the OCR-equipped picks, with searchable PDF creation plus conversion to editable Word or Excel files, useful for turning scanned forms and reports into working documents rather than just searchable images. Auto crop and blank-page removal improve batch OCR consistency.\n\nA genuine 50-sheet ADF at 300 DPI+ archival scanning gives OCR a cleaner source image to work from than a lower-resolution portable scan would.\n\nConverts scans to editable Word/Excel, not just searchable PDF. That said, no specific language pack coverage disclosed.",
     "specs": [
       "Searchable PDF OCR, Word/Excel conversion",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 442 Amazon ratings",
     "reviews": "442 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418QNsyyrDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FPQZ6H8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FPQZ6H8",
     "description": "A genuine office-class Canon scanner with bundled OCR software, a reasonable alternative to the Epson/ScanSnap picks above if you prefer Canon's imageFORMULA line specifically. Lower review count reflects a more business-focused, less consumer-marketed listing.\n\nLike every pick here, OCR accuracy depends on your scan DPI and source document quality more than the software alone.",
     "specs": [
       "Office-class duplex ADF scanner",
@@ -337,7 +337,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 6,522 Amazon ratings",
     "reviews": "6,522 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Bx7Z39uKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083R36CY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083R36CY4",
     "description": "Includes document management and OCR software bundled with the free iPrint&Scan app, a genuine budget-tier OCR option. As a single-sheet-fed compact scanner, OCR accuracy will depend heavily on how carefully you feed and align each page versus an ADF hopper's more consistent handling.",
     "specs": [
       "Bundled OCR and document management software",
@@ -365,7 +365,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 2,338 Amazon ratings",
     "reviews": "2,338 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/218Q14ube6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B",
     "description": "Converts paper documents into searchable PDFs and other digital formats via built-in software, useful for a portable scanner that travels between locations. A real 20-sheet ADF hopper gives more consistent page feeding for OCR accuracy than single-sheet-fed alternatives.\n\nExplicit 500 scans/day suggested volume is a useful, rare disclosure, plan realistic OCR batch sizes around that rather than assuming unlimited throughput.\n\nThe standout detail is that explicit daily volume disclosure. Balancing that out, lower rating than the Epson/ScanSnap OCR picks.",
     "specs": [
       "Built-in OCR-to-searchable-PDF conversion",
@@ -395,7 +395,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 37 Amazon ratings",
     "reviews": "37 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41d2vOL+ThL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJWWZ77J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJWWZ77J",
     "description": "Scans to cloud services directly with bundled OCR software, a modern office scanner option. Its small review count reflects a newer, lower-volume listing, weigh that against the genuine cloud-plus-OCR combination.\n\nDuplex scanning and easy setup round out a reasonable office-class alternative if you want cloud connectivity alongside OCR specifically.",
     "specs": [
       "Duplex scanning, scans to cloud services",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gogMSnXRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGSQNF8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGSQNF8",
     "description": "Anycubic Kobra X Multicolor 3D Printer is our overall pick in this lineup. Why settle for one color when you can have multicolor? Stop wasting hours and filament on purging!\n\nAgainst ANYCUBIC Kobra X Fast 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Newest level - 19-color with 4 ace 2 pro",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4180LQZaf1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGN9J44?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGN9J44",
     "description": "ANYCUBIC Kobra X Fast 3D Printer is a strong alternative worth comparing directly against the top pick. The kobra x arrives pre-assembled with a user-friendly modular design, allowing families to go from unboxing to the first print in 15 minutes. Native 4-color printing makes it easy to create colorful toys and holiday gifts.\n\nAnycubic Kobra X Multicolor 3D Printer covers similar ground, though technology minimizes filament waste and speeds up printing is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "15-Min setup & joy from the start",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41T6OmTT8qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWDCMGZZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWDCMGZZ",
     "description": "Anycubic Kobra S1 ACE 2 Pro Combo Multicolor 3D Printer is a strong alternative worth comparing directly against the top pick. Includes ace 2 pro for 4-color printing right out of the box; connect up to 4 ace 2 pro units to unlock 16-color printing, enabling more realistic models, creative prototypes and detailed multicolor projects. Fully enclosed corexy structure combined with kobra os delivers stable motion at speeds up to 600 mm/s; produces smooth surfaces, sharp details and reliable results for everyday printing.\n\nSide by side with Anycubic Kobra X Multicolor 3D Printer, the real difference worth noting is ace pro and ace 2 pro cannot be used simultaneously.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Built in 4-color multicolor printing",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qpKUZLCvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYP89RTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYP89RTN",
     "description": "Snapmaker U1 3D Printer, 4-Toolhead with 5s Toolchanger, Multi-Color Printing is the top-tier pick in this comparison. Unlike traditional filament-changing systems, snapmaker u1 3D printer swaps toolheads instead of repeatedly loading, unloading, and purging filaments. Snapmaker u1 3D printer combines rigid and flexible materials, water-soluble supports, and engineering materials in a single print.\n\nAnycubic Kobra X Multicolor 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Powered by the snapswap system, snapmaker u1 multi-color 3D",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41t3b5myEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGHVJBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGHVJBS",
     "description": "ANYCUBIC Kobra X 3D Printer is a strong alternative worth comparing directly against the top pick. Maximize profit margins with ace gen 2 multicolor technology. 25%, drastically reducing purge waste.\n\nPrecision is non-negotiable, which is the main thing that distinguishes this pick from Anycubic Kobra X Multicolor 3D Printer.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Native 4-color & 19-color expansion",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eiIgTaoqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R",
     "description": "Entina TINA2C 3D Printer for Kids & Beginners is a low-cost pick that doesn't skip the essentials. Tina2c mini 3D printer is designed for first-time users and kids, with guided setup through the poloprint cloud app. Powered by the poloprint cloud app, users can access ai-powered search, photo-to-print features, and 20+ creative modules.\n\nSet next to Anycubic Kobra X Multicolor 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Easy start, beginner friendly 3D printer",

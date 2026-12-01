@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41igESYFEiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1YL7C2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1YL7C2T",
     "description": "Cable Management Under Desk is the top pick in this comparison. Tired of tangled cables under your desk? The flexible segmented design allows easy adjustments without removing the entire unit, making installation hassle-free.\n\nNettbe 60 PCS 6 Inches Reusable Cable Ties is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Under-desk cable management",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOzWw76ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61",
     "description": "Nettbe 60 PCS 6 Inches Reusable Cable Ties is the best-value option in this roundup, priced lowest without a real capability gap. Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times. This cable organizer can be use in wrap all of loose cords.\n\nEasily used and removed or adjust the cable ties when you need, which is the main thing that distinguishes this pick from Cable Management Under Desk.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iX6VeiC+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL",
     "description": "Oligei 25 Pcs Silicone Cable Ties is a strong alternative worth comparing directly against the top pick. Our silicone cable ties are made of high-quality silicone material with high elasticity, abrasion resistance and reusable properties. 55 inches wide, compact and easy to carry, use them anytime and anywhere.\n\nSet next to Cable Management Under Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "High elastic silicone",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jnW29OITL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B687J37D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B687J37D",
     "description": "N NOROCME 192 PCS Cable Management Kit 4 Wire Organizer Sleeve is a strong alternative worth comparing directly against the top pick. Made of highly sturdy and quality materials the components included in this kit are built to las, ensuring clutter free organization of your cords and cables for years to come. Our wire loom is split and easy to load wires.\n\n5 inches in width, which is the main thing that distinguishes this pick from Cable Management Under Desk.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Cable management kit",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bgYVWy3IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZ3GHM8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZ3GHM8N",
     "description": "Under Desk Cable Management Tray No Drill is a strong alternative worth comparing directly against the top pick. Cable management tray can be assembled in as little as 3 minutes or less-simply. Wire organizer under desk built-in soft rubber pads on the clamp protect your desk from scratches, so you will not damage your furniture or office.\n\nCord management under desk is made of high-quality carbon steel and holds about 15 lbs, a detail worth checking closely before choosing between this and Cable Management Under Desk.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "No drill mounted",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nAgainst Cable Management Under Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "1/2\"",

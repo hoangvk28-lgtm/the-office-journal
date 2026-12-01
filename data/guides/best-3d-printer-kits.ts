@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51g16wz0pfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F389YZT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F389YZT2",
     "description": "3D Printer Tools Kit is our overall pick in this lineup. Designed and selected by a 15-year 3D print enthusiasts team, this kit includes all essential tools.\n\nSet next to 142Pcs 3D Printer Tools Kit with 4-Layer Slotted Case, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Designed and selected by a 15-year 3D print enthusiasts team",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QsX4DNieL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GK9RC65N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GK9RC65N",
     "description": "142Pcs 3D Printer Tools Kit with 4-Layer Slotted Case is a strong alternative worth comparing directly against the top pick. Tired of flimsy tools ruining your 48-hour prints? Stop molten pla, petg, tpu, ABS, and all filaments from engulfing your hotend.\n\nBanish \"elephant foot\" & tolerance hell, a detail worth checking closely before choosing between this and 3D Printer Tools Kit.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Tired of flimsy tools ruining your 48-hour prints",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51g3MSy8QmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSSBLQWN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSSBLQWN",
     "description": "124Pcs 3D Printing Accessory Tools with Tool Bag is a strong alternative worth comparing directly against the top pick.\n\nSet next to 3D Printer Tools Kit, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "All accessories in this 3D printer tool set are made of high quality materials",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51f9LZM2RkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCVCLYQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCVCLYQC",
     "description": "76pcs 3D Printer Tools Kit with Bag is a strong alternative worth comparing directly against the top pick. This kit features every tool you need for a professional 3D printing workflow and sophisticated model handling. Achieve a great print with our essential prep tools.\n\nWeighing this against 3D Printer Tools Kit, achieve damage-free removal with our dual-scraper system ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Kit features every tool you need for a professional 3D printing workflow and sophisticated model handling",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5128mYZprgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXDQ7BBB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXDQ7BBB",
     "description": "SHOWPIN 3D Printer Tools for Beginners: 64Pcs Print Removal & Finishing Kit is a strong alternative worth comparing directly against the top pick. Beginner-friendly 64-piece starter kit: a practical first toolkit for new 3D printing users and hobbyists. The deburring tool, craft knife and flush cutters help remove supports, trim rough edges and clean small imperfections after printing.\n\n3D Printer Tools Kit is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Beginner-friendly 64-piece starter kit",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CvgvOMxiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H23BDT1P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H23BDT1P",
     "description": "46-Piece 3D Printer Accessories is a strong alternative worth comparing directly against the top pick. Covers print removal, nozzle cleaning and model finishing with scrapers, precision files, tweezers, a hobby knife, flush cutters, cleaning needles, brushes, a wrench and an eva case. 3D printer scraper set for print removal: use the wide metal scraper for medium or larger models and the compact plastic scraper with replaceable blades for small parts and detailed edges.\n\n3D Printer Tools Kit is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "46-Piece 3D printer tool kit",

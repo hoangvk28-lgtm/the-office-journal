@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "Filter indicator to track replacement timing.\n\nVerify the specific carbon layer's mass and thickness for your specific odor concern, generic 'for odor' marketing doesn't specify which gas categories the media is actually effective against.\n\nMarketed explicitly for smoke and odor, not just particulates. That said, carbon layer mass and specific gas-type effectiveness not disclosed.",
     "specs": [
       "HEPA filter, marketed for smoke and odor",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pCHKKqN2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01728NLRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01728NLRG",
     "description": "The same proven combined HEPA and odor-control design in a white finish, appropriate for a lighter aesthetic while keeping the same filtration capability.\n\nBudget for this combined product's premium over a HEPA-only unit only if your environment has meaningful odor sources, cooking, smoking, pets, to justify the carbon capability.",
     "specs": [
       "HEPA filter, marketed for smoke and odor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 10,110 Amazon ratings",
     "reviews": "10,110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31CcBFzC6wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4",
     "description": "At this budget tier, a thin carbon pre-filter layer, if present, will perform far worse against strong odors than a substantial dedicated carbon stage, set expectations accordingly.",
     "specs": [
       "HEPA filtration (verify carbon layer presence)",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Smart app control with large rated coverage, useful for monitoring filter status separately if this model uses a combined HEPA and carbon cartridge design.\n\nVerify whether the HEPA and carbon components share one combined replacement cartridge or replace independently, a combined cartridge sometimes forces premature replacement of the still-good layer.\n\nThe standout detail is that large rated coverage. Balancing that out, verify combined vs.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,517 Amazon ratings",
     "reviews": "5,517 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414NIpA+xLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSKPNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSKPNL",
     "description": "Certified True HEPA H13 in a compact, affordable design, though no substantial carbon layer is confirmed on this listing specifically, understand this is a HEPA-focused pick.\n\nIf your primary need is combined HEPA and carbon capability, verify this listing includes a real carbon stage before assuming it based on general product-category expectations.\n\nPortable with a useful night light feature.",
     "specs": [
       "True HEPA H13 filter",

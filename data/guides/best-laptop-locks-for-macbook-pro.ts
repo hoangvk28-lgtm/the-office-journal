@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "40",
     "imageUrl": "https://m.media-amazon.com/images/I/51Zj2IkuZ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F388FSN3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F388FSN3",
     "description": "56 feet the longest cable in this comparison, with a rotatable housing that routes around a shared desk without blocking speakers or airflow. A soft silicone contact point at the vent protects the aluminum finish from scratches during repeated attach and detach.\n\nPurpose-built for the exact current MacBook Pro vent geometry. On price, it comes in below HyperShield MacBook Pro Cable Laptop Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Keyed only, no combination version.",
     "specs": [
       "6.56 ft cut-resistant steel cable, longest in this comparison",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "1",
     "imageUrl": "https://m.media-amazon.com/images/I/31wwk7lTRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F54QP2MP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F54QP2MP",
     "description": "Also attaches through the MacBook Pro's air vent, specifically engineered for 14 and 16-inch Apple Silicon models, with a tool-free design that needs no adhesive or screws to seat. Hyper markets this as leaving full port functionality intact, unlike locks that occupy or block a nearby port during use.\n\nOn the other side, Essentially no review history to confirm real-world reliability.",
     "specs": [
       "6.5 ft galvanized steel cable, tool-free vent attachment",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "1",
     "imageUrl": "https://m.media-amazon.com/images/I/310zWAukINL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXK64SS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXK64SS4",
     "description": "6-inch laptops and explicit compatibility with the current MacBook Pro 16-inch. The whole chassis rests in the station, so nothing attaches to a vent or port at all, and scratch-resistant bumpers line the interior to prevent cosmetic damage from repeated insertion.\n\nOn the other side, Highest price alongside the HyperShield pick.",
     "specs": [
       "Adjustable arms fit 11-16 inch laptops including MacBook Pro 16-inch",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "47",
     "imageUrl": "https://m.media-amazon.com/images/I/31dMK5dSvRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GPPTVVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GPPTVVW",
     "description": "5mm audio port and turning a screw to seat, adding a 7mm x 3mm slot that accepts any Standard T-shaped bar cable lock sold separately. The no-adhesive design avoids the cosmetic residue risk of tape-based adapters.\n\nThe real tradeoff against that pick: Requires a separately purchased Standard T-Bar cable lock.\n\nOn the other side, Occupies the audio port while installed.",
     "specs": [
       "Audio-port mount, no adhesive, 7mm x 3mm slot output",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "22",
     "imageUrl": "https://m.media-amazon.com/images/I/416zKXHc4nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDGNR813?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDGNR813",
     "description": "A universal cable lock marketed across iPads, tablets, laptops, and MacBooks broadly rather than validated to a specific MacBook Pro chassis generation, built with a keyless combination mechanism offering thousands of possible codes. On the other side, Attachment method is less precisely documented than a purpose-built vent lock.",
     "specs": [
       "Universal fit across iPad, tablet, laptop, and MacBook",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "33",
     "imageUrl": "https://m.media-amazon.com/images/I/31a18CQh4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P",
     "description": "7-meter cut-resistant steel cable and a resettable 4-digit combination lock so there's nothing else to buy separately. 5mm audio port and turning a screw.\n\nOn the other side, Occupies the audio port while attached.",
     "specs": [
       "Audio-port anchor with included 1.7m cut-resistant cable",

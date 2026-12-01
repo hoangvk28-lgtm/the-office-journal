@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HG5+4DY0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW",
     "description": "Levoit Top Fill Humidifiers for Bedroom is our overall pick in this lineup. Levoit listened to feedback from humidifier customers and upgraded to an easy top-fill design.\n\n2L Top Fill for Large Room isn't in the essentials, it shows up in easily clean the inside of the tank through its big opening.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Fast humidification all night",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PZP6LfnGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GPWP16GL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GPWP16GL",
     "description": "2L Top Fill for Large Room is a strong alternative worth comparing directly against the top pick. 8-inch mist height* to powerfully humidify your room and relieve dryness fast. Specialized detachable sink design keeps the base dry for easy cleaning.\n\nHeld up against Levoit Top Fill Humidifiers for Bedroom, both cover the basics equally well, what actually separates them is blue light-free night light with two brightness levels helps create a peaceful sleep environment.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Goodbye dry air, restore comfort",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31x-p2leEPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9MCCY1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9MCCY1K",
     "description": "ROSEKM 2L Cool Mist Humidifier for Bedroom and Plants is a strong alternative worth comparing directly against the top pick. Add moisture to dry bedroom air with the 2l tank, delivering up to 24 hours of cool mist on low or 10 hours on high for fewer refill breaks. Runs below 26 DB, with an indicator that turns off after 10 seconds of inactivity, so you can enjoy nighttime humidity without a constant bedside glow.\n\n1 in footprint leaves room on your nightstand is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Overnight comfort on one fill",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JbkBGb-2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX8V4G15?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX8V4G15",
     "description": "Lacidoll 8L Large Humidifier for Bedroom Large Room Home 800 sq ft is a strong alternative worth comparing directly against the top pick. 1-Gallon large room humidifier provides up to 48 hours of continuous use for all-night operation; leak-proof top-fill design allows easy water pouring without tilting or spills. Set your ideal humidity from 45% to 95% and let the smart sensor auto-adjust, well suited to maintaining comfort in dry conditions.\n\nLevoit Top Fill Humidifiers for Bedroom lands in a similar spot overall, but the deciding factor between the two is auto shut-off at low water and quality-tested materials ensure safety for kids, babies and pets.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Large capacity & leak-proof top filling",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ImmMV+OVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXGK76DF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXGK76DF",
     "description": "DREO 3L Humidifiers for Bedroom is a strong alternative worth comparing directly against the top pick. With a 3l tank and convenient top-fill design, Dreo humidifiers for bedroom offer up to 30 hours of long run time humidification in sleep mode, ensuring dry air is no longer an issue for your family, plants, and baby. This humidifier releases a mist at 250ml/hr, projecting up to 40 inches high with its 360° rotating nozzle.\n\nAgainst Levoit Top Fill Humidifiers for Bedroom, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Forget about constant refills",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Y-XKijvZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2R124PP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2R124PP",
     "description": "Coolfiqu 6L Warm & Cool Mist Humidifiers for Bedroom, Large Room, Plants is a strong alternative worth comparing directly against the top pick. Our ultrasonic humidifiers offers both cool and warm mist options, switchable with a single touch. Top fill humidifiers design revolutionizes refilling, letting you easily pour water directly into the tank.\n\nLevoit Top Fill Humidifiers for Bedroom lands in a similar spot overall, but the deciding factor between the two is our 6l humidifiers operates 60 hours per fill for extended use.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Warm and cool mist humidifiers",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31G3ODHEx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCVX6FSD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCVX6FSD",
     "description": "DREO Smart Humidifiers for Bedroom is a strong alternative worth comparing directly against the top pick. Designed with Dreo’s dual-intake system, this cool mist humidifier delivers significantly stronger mist output than typical humidifiers, providing faster relief from dry air. Enjoy all-night comfort, no refills & no noise: the 4l top-fill tank runs up to 36 hours, eliminating midnight refills.\n\nHeld up against Levoit Top Fill Humidifiers for Bedroom, both cover the basics equally well, what actually separates them is humidity that blankets the room evenly, not your furniture.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Designed with Dreo’s dual-intake system, this cool mist humidifier",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NzaT8-zsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4YFFN7C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4YFFN7C",
     "description": "7L Smart Humidifier for Bedroom is the premium option here, positioned above the rest on price. Our upgraded smart humidifier features both warm and cool mist modes to meet your needs all year long.\n\nSet next to Levoit Top Fill Humidifiers for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Upgraded smart humidifier features both warm and cool mist",

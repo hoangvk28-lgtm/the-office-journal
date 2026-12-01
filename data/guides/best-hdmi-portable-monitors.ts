@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,089 Amazon ratings",
     "reviews": "13,089 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "The KYY with smart cover is the sensible all-rounder: a 15.6-inch 1080p IPS panel with two USB-C ports and mini-HDMI, and a mini-HDMI-to-HDMI cable in the box. It is the most widely reviewed monitor here.\n\nAt 1.7 lb and 0.3 inches thick it travels easily, and it has built-in speakers and a headphone jack. The magnetic cover doubles as a stand with two angle positions.\n\nThe mini-HDMI port ties you to the included cable or an adapter, and on HDMI it still needs USB power.",
     "specs": [
       "Panel: 15.6\" 1080p IPS",
@@ -69,7 +69,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,300 Amazon ratings",
     "reviews": "6,300 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31y1n0H2EtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW",
     "description": "The cocopar is the step up: a full-size HDMI port with two full-featured USB-C ports, a panel listed at 85 percent sRGB, and VESA mounting holes on the back for a monitor arm. It is also the best-rated monitor here.\n\nIt weighs 1.5 lb without its case and includes a smart stand case.\n\nIt is the most expensive monitor here at the time of writing, the case adds weight (2.4 lb together), and it still needs USB power over HDMI.",
     "specs": [
       "Panel: 15.6\" 1080p IPS, 85% sRGB",
@@ -101,7 +101,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,189 Amazon ratings",
     "reviews": "5,189 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41GAXbxIzZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TWGBG3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TWGBG3P",
     "description": "The UPERFECT is the value pick for consoles, desktop graphics cards and older PCs: a standard full-size HDMI input, two USB-C ports, an OTG port for a mouse or keyboard, and a 75 x 75mm VESA mount.\n\nIt has a flicker-free backlight, built-in speakers and a lined smart cover, and it is well reviewed for its price.\n\nThe listing does not clearly confirm USB-C video (DisplayPort Alt Mode), so treat HDMI as the main video input, and it needs USB power over HDMI.",
     "specs": [
       "Panel: 15.6\" 1080p IPS, flicker-free",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 2,879 Amazon ratings",
     "reviews": "2,879 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41I0gueZ9NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPFYVPBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPFYVPBG",
     "description": "The ASUS ZenScreen MB169CK is the choice if warranty and build matter: ASUS backs it for three years, the longest here, and lists TÜV certification for low blue light and flicker-free operation.\n\nA 360-degree kickstand replaces the folding cover, it has a tripod socket, and ASUS's auto-rotate software helps with portrait use on Windows. Inputs are two USB-C ports and mini-HDMI.\n\nMini-HDMI means checking your cable, and it costs more than the KYY and UPERFECT without a large specification advantage.",
     "specs": [
       "Panel: 15.6\" 1080p IPS, anti-glare",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,042 Amazon ratings",
     "reviews": "3,042 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK",
     "description": "The ARZOPA builds its kickstand into the metal housing, so there is no cover to carry or lose. It supports duplicate, extend and second-screen modes, and ARZOPA lists compatibility with PS4, PS5, Xbox and Switch as well as computers.\n\nIt weighs 1.6 lb and is well rated by buyers.\n\nThe listing does not specify full-size or mini-HDMI, so check before buying for a console, and it has no VESA mount.",
     "specs": [
       "Panel: 15.6\" 1080p IPS",
@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,126 Amazon ratings",
     "reviews": "5,126 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51zvuRNUGoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088TLQR3K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088TLQR3K",
     "description": "This KYY is the pick if you want everything for a console in the box: it includes a mini-HDMI-to-HDMI cable, two USB-C cables and a screen protector, and adds an HDR mode with a listed 1000:1 contrast ratio.\n\nIt otherwise matches the top KYY: 1.7 lb, 0.3 inches thick, two USB-C ports, mini-HDMI and a two-angle folding cover, for the same price at the time of writing.\n\nThe port is still mini-HDMI, and it needs USB power over HDMI.",
     "specs": [
       "Panel: 15.6\" 1080p IPS, HDR mode, 1000:1",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 11,979 Amazon ratings",
     "reviews": "11,979 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/5130Dsp2DML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "The MNN is the lowest-priced monitor here at about $50 at the time of writing, with a 1080p IPS panel, an HDR mode, two full-featured USB-C ports and HDMI, and a smart cover that doubles as a stand.\n\nIt supports copy, extended and portrait modes and has a large review base for its price.\n\nBuyer feedback is a little weaker than for the other picks, the listing does not confirm full-size or mini-HDMI, and there is no VESA mount.",
     "specs": [
       "Panel: 15.6\" 1080p IPS, 60Hz, HDR mode",

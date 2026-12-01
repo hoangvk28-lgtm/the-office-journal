@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21sp8iWT99L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW1QTPXH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW1QTPXH",
     "description": "RCA 720P Home Theater Projector is the top pick in this comparison. Native resolution of 1280 x 720 (720p) with compatibility for 1080p resolution, offering crisp and clear visuals. Utilizes lcd technology for exceptional image quality and clarity.\n\nRCA 1080P Smart Streaming Mini Projector intended for Roku Express Streaming covers similar ground, though ready to use with a streaming stick for convenient access to your favorite online content is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "High definition display",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VLEANWgdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F25FX5KM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F25FX5KM",
     "description": "RCA 1080P Smart Streaming Mini Projector intended for Roku Express Streaming is a strong alternative worth comparing directly against the top pick. Powered by a roku streaming stick, this wi-fi home movie projector allows you to stream popular apps like youtube, amazon prime video, and netflix, bringing seamless access to all your favorite content. 5mm audio jack for a wide range of audio and video sources.\n\nThe gap between this and RCA 720P Home Theater Projector isn't in the essentials, it shows up in providing sharp visuals with 1080p full HD resolution, this small portable projector offers flexible screen projection from 36 to 200 inches.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Powered by a roku streaming stick, this",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qKFFwtj3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RCZDL9X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RCZDL9X",
     "description": "RCA RPJ136 Home Theater Projector is the most affordable pick here that still clears the capability floor for this category. Powered by mstar advanced color engine. It provides a watching size from 32” to 170” with the projection distance between 4.\n\nSide by side with RCA 720P Home Theater Projector, the real difference worth noting is great for playing videos, watching tv series, football matches, photos sharing etc.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Superior watching experience",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uZzRRz-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB",
     "description": "Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth is the priciest pick in this lineup. A roku account and internet connection are required for activation (creating an account is free). A simple and fast home screen: enjoy a simple projector interface with intuitive navigation, quick search, and personalized recommendations.\n\nRCA 720P Home Theater Projector lands in a similar spot overall, but the deciding factor between the two is 1080p full HD resolution: enjoy your favorite movies and tv shows in stunning high-definition picture quality for enhanced clarity and detail.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Roku account and internet connection are required",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aCvblBbKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJWLK8D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJWLK8D9",
     "description": "RCA Smart mini projector is a strong alternative worth comparing directly against the top pick. Powered by a roku streaming stick, this wi-fi home movie projector allows you to stream popular apps like youtube, amazon prime video, and netflix, bringing seamless access to all your favorite content. 5mm audio jack for a wide range of audio and video sources.\n\nRCA 720P Home Theater Projector lands in a similar spot overall, but the deciding factor between the two is providing sharp visuals with 1080p full HD resolution, this small portable projector offers flexible screen projection from 36 to 200 inches.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Powered by a roku streaming stick, this",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p06KBstpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJWKM624?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJWKM624",
     "description": "RCA 720p HD Smart WiFi Bluetooth Projector is a strong alternative worth comparing directly against the top pick. Streaming stick, this WiFi home movie projector allows you to stream popular apps like youtube, amazon prime video, and netflix, so you can watch your favorite shows and movies on the big screen. Experience high-definition picture quality with the proscan elite's native 720p resolution (1280x720 pixels), fully compatible with 1080p content.\n\nWeighing this against RCA 720P Home Theater Projector, featuring 150 ANSI lumens, this portable video projector delivers bright, clear images even in low-light environments ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Streaming stick, this WiFi home movie projector",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6",
     "description": "YGSKK Mini Projector with Wifi and Bluetooth is a strong alternative worth comparing directly against the top pick. This is a projector for iphone. Ygskk projector for bedroom is equipped with three interfaces: HDMI, USB and audio (with an HDMI cable included).\n\nThis is a model featuring electric focusing function portable projector, its operation is more convenient than other manual focusing functions on the market, which is the main thing that distinguishes this pick from RCA 720P Home Theater Projector.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Projector with wi-fi and bluetooth is equipped",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dzvj-g-QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082F13J55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082F13J55",
     "description": "TMY 1080P Mini Portable Projector is a strong alternative worth comparing directly against the top pick. No need to spend extra on a separate screen. To better meet your needs, we have upgraded this home projector with our latest LED light source.\n\nSide by side with RCA 720P Home Theater Projector, the real difference worth noting is equipped with built-in HDMI and USB ports, this projector connects seamlessly to virtually any device you own.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "No need to spend extra",

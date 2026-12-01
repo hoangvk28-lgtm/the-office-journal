@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d5LMiIXNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV155YQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV155YQM",
     "description": "GIGABYTE GO27Q24G 27\" W-OLED 240Hz QHD Gaming Monitor is our overall pick in this lineup. The go27q24g features a 27-inch woled panel with mla+ technology, delivering 275 nits of typical brightness and up to 1300 nits peak brightness for brighter, more vivid visuals. Zero-bezel design on all four edges maximizes screen real estate, creating a seamless, distraction-free viewing experience that's well suited to multi-monitor setups.\n\nSet next to ASUS ROG XG27AQDMGR 27 Inch 1440p 240Hz Glossy OLED HDR Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Go27q24g features a 27-inch woled panel with mla+ technology, delivering 275 nits",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jkgTbxBdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWHPY1GJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWHPY1GJ",
     "description": "ASUS ROG XG27AQDMGR 27 Inch 1440p 240Hz Glossy OLED HDR Gaming Monitor is a strong alternative worth comparing directly against the top pick. Asus oled care pro functions with neo proximity sensor that precisely detects when the user is away, switching to a black screen to reduce the risk of burn-in.\n\nSet next to GIGABYTE GO27Q24G 27\" W-OLED 240Hz QHD Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-performance qhd oled display",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DDphYQe9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDSC8K2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDSC8K2H",
     "description": "Samsung 27\" Odyssey OLED G6 (G61SH) QD-OLED is a strong alternative worth comparing directly against the top pick. Samsung’s 27” odyssey oled g6 gaming monitor is engineered for perfection with a qd-oled display featuring qhd resolution made to deliver high brightness and a wide range of colors for gameplay. Oled safeguard technology supports performance by actively helping to prevent burn-in with a thermal modulation system.\n\nWeighing this against GIGABYTE GO27Q24G 27\" W-OLED 240Hz QHD Gaming Monitor, the pantone validated screen accurately reproduces 2100+ lifelike colors and 110+ skin tone shades ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 27” odyssey oled g6 gaming monitor is engineered",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G1OpmOgML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5Z5N274?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5Z5N274",
     "description": "5in QHD 2560x1440 QD-OLED 240Hz Gaming Monitor X27U W1 is a strong alternative worth comparing directly against the top pick. With a display of these mammoth-like proportions, everything must look good. Say “goodbye” to stuttering and tearing.\n\nThe gap between this and GIGABYTE GO27Q24G 27\" W-OLED 240Hz QHD Gaming Monitor isn't in the essentials, it shows up in if you want seamless gameplay at ridiculous levels of speed, you’ve come to the right place.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Oled makes all the difference",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PyW4ato0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT2JP76J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT2JP76J",
     "description": "AOC 27\" Gaming Monitor QHD 240Hz QD OLED NVIDIA G-SYNC Compatible Q27GAZDV is the most affordable pick here that still clears the capability floor for this category. Experience true blacks and infinite contrast with advanced qd-oled panel, delivering ultra-vivid colors (147% srgb / 110% dci-p3) for immersive gaming and content. 03ms response time, reducing motion blur and ghosting for competitive gaming.\n\nSet next to GIGABYTE GO27Q24G 27\" W-OLED 240Hz QHD Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience true blacks and infinite contrast with advanced qd-oled panel",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Uvkpvhc2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2",
     "description": "LG 27GX704A-B 27-inch Ultragear QHD (2650x1440) OLED Gaming Monitor 240Hz is a strong alternative worth comparing directly against the top pick. 03ms response time on a glossy, bright 27” qhd oled display. The brilliant oled display brings every scene to life with jaw-dropping color and intensity.\n\nAgainst GIGABYTE GO27Q24G 27\" W-OLED 240Hz QHD Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience ultra-smooth, tear-free gameplay with up to 240hz refresh",

@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 13,000+ Amazon ratings",
     "reviews": "13,000+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "On price, it comes in below KEFEYA Laptop Screen Extender, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No HP-specific compatibility marketing.",
     "specs": [
       "15.6-inch 1080P panel",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,800+ Amazon ratings",
     "reviews": "4,800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "6\" 1080P Computer Monitor Screen Extender w/Cover.\n\nOn the other side, Verify your specific HP model's exact USB-C power delivery spec.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 3,200+ Amazon ratings",
     "reviews": "3,200+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41fk87-k9oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V465K93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V465K93",
     "description": "USB-A compatibility is useful for older HP models, particularly budget Pavilion laptops and older EliteBook generations that predate widespread USB-C adoption across HP's lineup.\n\nOn the other side, USB-A connection supplies less power than USB-C.",
     "specs": [
       "13.3-inch panel",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 2,100+ Amazon ratings",
     "reviews": "2,100+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9XW8RK",
     "description": "An ultra-slim design with an integrated kickstand, appropriate for HP's premium Spectre and Envy consumer lines with a modern USB-C port capable of strong power delivery to this dual-connectivity screen.\n\nOn the other side, Kickstand-based use is less desk-attached than clip-on alternatives.",
     "specs": [
       "15.6-inch ultra-slim IPS panel",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 400+ Amazon ratings",
     "reviews": "400+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Feag3IGpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHKY6JCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHKY6JCC",
     "description": "A patented swivel attachment mechanism marketed to fit all laptops, with USB-C or Mini HDMI power flexibility appropriate for HP's varied EliteBook, Spectre, Envy, and Pavilion chassis designs.\n\nOn the other side, Verify current clip fit against your specific HP line.",
     "specs": [
       "14-inch swivel attachment",

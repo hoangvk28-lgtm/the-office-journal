@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "273",
     "imageUrl": "https://m.media-amazon.com/images/I/31aTmwV+A2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK",
     "description": "Kensington's own NanoSaver lock, the brand that invented and documents the Nano slot standard, with a slim head keeping select thin HP, Lenovo, and Asus laptops lying flat once locked.\n\nOn price, it comes in below Kensington NanoSaver Keyed Laptop Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Priced above the budget Nano combination lock below.",
     "specs": [
       "Nano slot, HP/Lenovo/Asus named compatibility",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "179",
     "imageUrl": "https://m.media-amazon.com/images/I/41UwYgqbkOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XG2B9SB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XG2B9SB",
     "description": "The keyed counterpart to the NanoSaver combination lock, built for the same select thin HP and Lenovo laptops with a pivot-and-rotate cable head for one-handed attach despite the smaller Nano head geometry. This carries a 2-year warranty and lifetime technical support.\n\nOn the other side, Narrowest device compatibility in this entire comparison.",
     "specs": [
       "Nano slot, keyed",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "160",
     "imageUrl": "https://m.media-amazon.com/images/I/217MYhLbLfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRKGFGQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRKGFGQC",
     "description": "A 5-foot carbon steel cable with an anti-shearing plastic sleeve, sized specifically for the Nano slot at a lower price than the NanoSaver pick above. The lock head pivots 360 degrees and the cable rotates up to 90 degrees, preserving access to nearby ports on a thin laptop.\n\nOn the other side, Nano slot only, a narrow compatibility pool.",
     "specs": [
       "Nano slot, resettable 4-wheel dial",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "125",
     "imageUrl": "https://m.media-amazon.com/images/I/416y9Vcu9RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QVB4PXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QVB4PXC",
     "description": "A non-Kensington keyed lock explicitly designed for the Nano security slot and explicitly stated to not fit devices using wedge or micro security slots, direct disclosure worth crediting. Two keys are included, and the cable is documented as cut resistant.\n\nThe real tradeoff against that pick: Shorter warranty than Kensington's Nano locks (1 year vs.",
     "specs": [
       "Nano slot only, explicitly not wedge or micro compatible",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "2.9",
     "reviews": "5",
     "imageUrl": "https://m.media-amazon.com/images/I/319DB32T4JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DH6MZYMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DH6MZYMQ",
     "description": "The lowest price of any Nano-slot lock in this comparison, also explicitly stating it will not fit wedge or micro security slots. This is a combination mechanism rather than keyed, cut-resistant cable design similar to the Sendt keyed pick above.",
     "specs": [
       "Nano slot only, explicitly not wedge or micro compatible",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "164",
     "imageUrl": "https://m.media-amazon.com/images/I/31gawjeeBDS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW",
     "description": "Covers the Nano slot alongside Standard and Wedge with interchangeable tips, useful if you're unsure whether your laptop uses Nano specifically or want coverage across multiple devices. Kensington documents this multi-tip claim explicitly rather than a vague universal statement.\n\nOn the other side, Slightly more setup than a dedicated single-slot lock.",
     "specs": [
       "Interchangeable Standard, Nano, and Wedge tips, tethered",

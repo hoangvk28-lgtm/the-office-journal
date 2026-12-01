@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Gl2sOxX9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MSWMTN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MSWMTN6",
     "description": "This is a genuine MICR check printer bundle, an HP DeskJet 3755 factory-paired with VersaCheck Gold check printing software and configured for magnetic ink character recognition printing, the actual technical requirement banks rely on to process a printed check's routing and account numbers. Using regular ink instead of MICR ink is the single most common reason a home-printed check gets rejected or flagged by a bank.\n\nThe bundled VersaCheck Gold software handles check layout, account management, and compatibility with accounting workflows, which matters as much as the hardware itself for reliable check printing. This is the pick to choose if you specifically need to print checks that will clear standard bank processing without manual review.",
     "specs": [
       "True MICR-capable check printer bundle",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41PDCUzgzrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJWMNN2M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJWMNN2M",
     "description": "The VersaCheck 4155 MXQ is the second genuine MICR check printer in this list, an all-in-one color printer factory-configured for magnetic ink check printing and bundled with VersaCheck Gold software for Windows. Color output adds the option of printing logos or color-coded check designs alongside the MICR-compliant routing and account line.\n\nLike the DeskJet 3755 MX bundle above, this is a purpose-built check-printing solution rather than a general printer adapted for the task, and it carries a higher price to match that specialization. Choose between the two VersaCheck bundles based on whether you need color output or are satisfied with a simpler monochrome MICR setup.\n\nColor output for logos or check design customization.",
     "specs": [
       "True MICR-capable all-in-one check printer",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Pb1fcUXbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV",
     "description": "To be clear, this is a general-purpose monochrome laser printer, not a MICR check printer, and it does not print with magnetic ink out of the box. It can be used with third-party pre-printed check paper and check-writing software like QuickBooks if your bank or use case does not require magnetic ink verification, but it will not satisfy a bank's MICR processing requirements on its own.\n\nIf magnetic ink compliance matters for your situation, choose one of the two VersaCheck bundles above instead.",
     "specs": [
       "Monochrome laser engine, standard toner, not MICR",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31n0Y8gzpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPL7HRQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPL7HRQN",
     "description": "This is a general print-only monochrome laser printer, not a MICR check printer, and it does not include magnetic ink capability. It can work with third-party pre-printed check stock and check software if you do not need MICR bank compliance, offering toner's smudge resistance at a budget price well below the dedicated MICR bundles in this list.\n\nBe aware that using this printer for checks that require MICR verification risks bank rejection or manual review delays. It is included here honestly as a lower-cost general option, not as a substitute for a real check printer when magnetic ink compliance is required.\n\nToner resists smudging on check-related documents.",
     "specs": [
       "Monochrome laser, print only, standard toner not MICR",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/311SOXNvLIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFCYYZLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFCYYZLM",
     "description": "This is a general color laser printer, not a MICR check printer, and its toner is standard color toner rather than magnetic ink. It can print on third-party check stock alongside check-writing software for businesses that do not require magnetic ink bank verification, with the added benefit of color output for logos or letterhead-style check designs.\n\nIts 250-sheet tray and 19 PPM speed suit a business printing a moderate volume of documents including check paper, but this printer will not satisfy MICR compliance requirements on its own. Businesses that need bank-verified checks should use one of the VersaCheck MICR bundles instead.\n\nFast 19 PPM output speed.",
     "specs": [
       "Color laser engine, standard toner not MICR, up to 19 PPM",
@@ -355,7 +355,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF",
     "description": "This is a general home color inkjet all-in-one, not a check printer, and it uses standard ink rather than magnetic ink. It can be used with third-party check paper and check-writing software for personal or informal use where MICR bank verification is not required, and its low price makes it an accessible entry point for light, occasional check-related printing.\n\nDo not expect this printer to satisfy bank MICR processing requirements, since regular inkjet ink cannot be read by magnetic ink character recognition equipment the way true MICR ink or toner can. For actual bank-compliant check printing, choose one of the VersaCheck MICR bundles in this list instead.",
     "specs": [
       "Color inkjet all-in-one, standard ink not MICR",
@@ -386,7 +386,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415PuxvZ1wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9",
     "description": "This is a general budget inkjet all-in-one, not a check printer, and its ink is standard, not magnetic. An automatic document feeder adds convenience for scanning check-related paperwork, and the printer can be paired with third-party check paper and check software for use cases that do not require MICR bank compliance.\n\nAs with the other general printers in this list, using this printer for checks that require MICR verification carries a real risk of bank rejection or manual review. It belongs in this list only as a budget general-use option, not as a substitute for a true MICR check printer.\n\nADF useful for check-related document scanning.",
     "specs": [
       "Color inkjet all-in-one, standard ink not MICR",
@@ -417,7 +417,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21igSrZPOwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C",
     "description": "This is the lowest-cost general printer in this list, not a check printer, and it uses standard color inkjet ink rather than magnetic ink. It can print on third-party check stock with check-writing software for personal use where a bank does not require MICR verification, functioning as a basic entry point rather than a specialized solution.\n\nWe are including it here honestly as a budget general-use alternative, not a genuine check printer. If your bank or business requires MICR-compliant checks, the VersaCheck bundles at the top of this list are the correct choice, not this printer or any of the other general printers alongside it.",
     "specs": [
       "Color inkjet, standard ink not MICR",

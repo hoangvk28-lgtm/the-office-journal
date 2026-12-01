@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PVrmTchaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF",
     "description": "Ft Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D is the top pick in this comparison. Don't fall for competitors' word games. 80 pint/day in the humid mid-summer (95°f, 95%RH); 56 pint/day in the warm, damp basement (86°f, 80%RH)!\n\nWeighing this against AIRPLUS Dehumidifier for Basement, breaking industry barriers, one of the first brands to achieve energy star most efficient 2025 ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Don't fall for competitors' word games",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31k6can99aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX15N7S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX15N7S7",
     "description": "AIRPLUS Dehumidifier for Basement is the most affordable pick here that still clears the capability floor for this category. Dehumidifier is a high-performance unit that can remove up to 70 pints (2012 doe standard, 86°f, rh80%) of moisture per day, making it a good fit for large rooms of up to 4,500 square feet. Dehumidifier for basements boasts a user-friendly control panel with clearly labeled buttons for easy operation.\n\nFt Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D, the real difference worth noting is dehumidifier is the well suited addition to your life, offering convenience and ease of use.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Outstanding dehumidifier",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41q7NWnskqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F47LZB7B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F47LZB7B",
     "description": "AIRPLUS 4500 Sq Ft Dehumidifier for Bedroom is a strong alternative worth comparing directly against the top pick. Removing up to 70 pints (under 90% RH @ 95°f condition) of moisture per day, airplus dehumidifiers has superior performance. Compared with manual drainage, connecting with a dehumidifier hose to drain continuously saves a lot of effort.\n\nFt Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D, both cover the basics equally well, what actually separates them is set desired humidity and adjust wind speed to achieve the expected dehumidification effect.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Superior performance & efficient dehumidification",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31X-urLDvvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPQJKCC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPQJKCC1",
     "description": "Ft Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. Removing up to 70 pints (under 90% RH @ 86°f condition) of moisture per day, airplus dehumidifiers has superior performance. There is a 2-year quality service.\n\nFt Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Superior performance & efficient dehumidification",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sR1EvueOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9THG48W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9THG48W",
     "description": "Waykar 80 Pints 2025 Energy Star Dehumidifier for Home up to 5,000 Sq. Ft is a strong alternative worth comparing directly against the top pick. The waykar 80 pint dehumidifier efficiently removes up to 80 pints of moisture per day in high-humidity conditions (95°f, 90% RH). Engineered for reliability, this energy star dehumidifier features auto-defrost, ensuring efficient operation even in cool basements down to 41°f.\n\nFt Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D lands in a similar spot overall, but the deciding factor between the two is these dehumidifiers for home come with a user-friendly control panel and lcd display, making it easy to monitor and set the humidity in your bathroom, bedroom, or basement.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Waykar 80 pint dehumidifier efficiently removes",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DXcZnY5aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F28MMKJF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F28MMKJF",
     "description": "0 Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. When you choose aeocky, you get double market validation. \" terms like \"energy star 2025\" are fabricated to mislead you into thinking an \"energy star\" unit is \"energy star most efficient\" unit.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "When you choose aeocky, you get double market validation",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31riwobe2lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC2DR9GM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC2DR9GM",
     "description": "AIRPLUS 70 Pint Dehumidifier with Drain Hose is a strong alternative worth comparing directly against the top pick.\n\nFt Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Airplus multifunctional dehumidifier for hone",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410JD1ZK8IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCS16H66?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCS16H66",
     "description": "Yaufey 70 Pints Energy Star Commercial Dehumidifier with Drain Hose for 5000 is the priciest pick in this lineup. 70-pint high capacity for 5000 sq. Features a standard gravity drain port for effortless, non-stop water removal.\n\nFt Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D covers similar ground, though offers precise humidity control from 10% to 90% RH, exceeding the typical 30-80% range of home dehumidifiers, well suited to moisture-sensitive spaces such as server rooms, archives, and wine cellars is what tips the choice one way or the other.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "70-pint high capacity for 5000 sq",

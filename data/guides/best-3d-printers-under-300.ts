@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41l6ZMiVJEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HB37CFN9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HB37CFN9",
     "description": "Creality SPARKX i7 Nano Combo Multi‐Color 3D Printer for Beginners is the strongest all-around choice here. The creality sparkx i7 nano combo combines a compact desktop design with intelligent multi-color printing, making it easy to create vibrant models while saving valuable workspace. Load filament once and let the printer handle the rest.\n\n3D Printer Tools Kit is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Compact multi-color printing for every workspace",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51g16wz0pfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F389YZT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F389YZT2",
     "description": "3D Printer Tools Kit is a low-cost pick that doesn't skip the essentials. Designed and selected by a 15-year 3D print enthusiasts team, this kit includes all essential tools.\n\nCreality SPARKX i7 Nano Combo Multi‐Color 3D Printer for Beginners is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Designed and selected by a 15-year 3D print enthusiasts team",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a strong alternative worth comparing directly against the top pick. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nCombines a 280°c direct drive extruder with dual-fan cooling and vibration compensation, a detail worth checking closely before choosing between this and Creality SPARKX i7 Nano Combo Multi‐Color 3D Printer for Beginners.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One-click automatic printing",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iURSU5R7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB",
     "description": "Bambu Lab A1 3D Printer is the priciest pick in this lineup. Experience unparalleled speed and precision with the bambu lab a1 3D printer. Unlock your creativity with vibrant and multi-colored 3D prints.\n\nCreality SPARKX i7 Nano Combo Multi‐Color 3D Printer for Beginners lands in a similar spot overall, but the deciding factor between the two is achieve consistently smooth prints with active flow rate compensation.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-speed precision",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eiIgTaoqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR8RRC3R",
     "description": "Entina TINA2C 3D Printer for Kids & Beginners is a strong alternative worth comparing directly against the top pick. Tina2c mini 3D printer is designed for first-time users and kids, with guided setup through the poloprint cloud app. Powered by the poloprint cloud app, users can access ai-powered search, photo-to-print features, and 20+ creative modules.\n\nSet next to Creality SPARKX i7 Nano Combo Multi‐Color 3D Printer for Beginners, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easy start, beginner friendly 3D printer",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CPkZdKzaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQMJ8QQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQMJ8QQT",
     "description": "Bambu Lab A1 mini 3D Printer + LED Lamp Kit is a strong alternative worth comparing directly against the top pick. A1 mini + LED lamp kit for creative light projects: bring your ideas to life with the included LED lamp kit. Access makerworld’s huge library of ready-to-print models, manage prints through the bambu handy app, and enjoy a connected ecosystem designed to make 3D printing easier, smarter, and more enjoyable.\n\nAgainst Creality SPARKX i7 Nano Combo Multi‐Color 3D Printer for Beginners, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "A1 mini + LED lamp kit for creative light",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WVZetilwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKXZNN46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKXZNN46",
     "description": "BOLTNEX Decorative Book Ends for Shelves, Cute Metal Decor, Black is the top pick in this comparison. These unique metal bookends blend stylish aesthetics with practicality, adding a creative touch to your space while keeping books neatly upright. Crafted from high-quality metal, these bookends feature a solid, stable l-shaped structure that delivers long-lasting protection for your book collection.\n\nCompact yet powerful, these bookends fit perfectly on open shelves, desktops, or bedside tables, which is the main thing that distinguishes this pick from 4 Pcs Acrylic Bookends.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Decorative and functional design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31taezMl6OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVDX6CQF",
     "description": "4 Pcs Acrylic Bookends is the best-value option in this roundup, priced lowest without a real capability gap. Bookends---unlike other iron bookends on the market, these bookends are made of high-quality acrylic. Design---this heavy-duty bookend features a special curved corner design with smooth, flat edges to protect your fingers and books from scratches.\n\nSet next to BOLTNEX Decorative Book Ends for Shelves, Cute Metal Decor, Black, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends---unlike other iron bookends on the market",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jiNWjkTkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DH87TS9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DH87TS9L",
     "description": "Pen- Book Ends is a strong alternative worth comparing directly against the top pick. Made from heavy-duty metal, these bookends are designed to offer strong and stable support, keeping your books securely upright and organized. The light pink finish adds a soft, modern touch to any home or office, complementing various interior styles.\n\nSet next to BOLTNEX Decorative Book Ends for Shelves, Cute Metal Decor, Black, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Made from heavy-duty metal",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VBSKgErzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZJDJYYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZJDJYYJ",
     "description": "Cute Hug Ducks Decorative Bookends is the premium option here, positioned above the rest on price. These decorative bookends will add a unique look to your desk or shelves while keeping book organized and in place so heavy books don't easily tip. Our decorative book holders were crafted from a high quality resin material.\n\nHeld up against BOLTNEX Decorative Book Ends for Shelves, Cute Metal Decor, Black, both cover the basics equally well, what actually separates them is these cute bookends will look fantastic in your home and add life to any boring shelf.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Modern design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411myQg+JWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085G47VY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085G47VY4",
     "description": "5” 2 Pair is a strong alternative worth comparing directly against the top pick. With 4 anti-slip foam pads on the bottom of each bookend to keep the bookends from sliding, they allow you to move your bookends but won’t scratching your desk.\n\nHeld up against BOLTNEX Decorative Book Ends for Shelves, Cute Metal Decor, Black, both cover the basics equally well, what actually separates them is the book storage adopts the unique design of the tree shadow.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Sturdy and durable",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IVyS3I7NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG5QC3LX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG5QC3LX",
     "description": "Natrlart Bookends for Kids Cute Novelty Decorative Book Ends for Shelves is a strong alternative worth comparing directly against the top pick. Embrace the love for reading with our bookends. Serving as an adornment, these bookends elevate the ambiance of your study, desk, or bookshelf.\n\nSide by side with BOLTNEX Decorative Book Ends for Shelves, Cute Metal Decor, Black, the real difference worth noting is these unique bookends are not just accessories, but also a representation of a book lover's passion.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Charming character decor",

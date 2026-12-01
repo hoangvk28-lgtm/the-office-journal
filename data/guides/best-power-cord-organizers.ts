@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zoZ+MuGaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5T5MQ26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5T5MQ26",
     "description": "Lancord Cord Organizer for Appliances is the strongest all-around choice here. This is an upgraded cable organizer with increased space to organize thicker & longer cords. Appliance cord holder is made of high quality soft rubber material, environmentally friendly, non-toxic, sturdy, safe to use.\n\nThe cord holder is an essential kitchen aid that can be easily attached to a variety of surfaces, a detail worth checking closely before choosing between this and Lamicall 8 Pack Cord Organizer.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Upgraded cord organizer",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MHdY3ncDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBVCL44N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBVCL44N",
     "description": "Lamicall 8 Pack Cord Organizer is a strong alternative worth comparing directly against the top pick. Our cord holder clips feature an innovative spring open-close mechanism, combine with the unique design of the spring's 60° rotation shaft and thoughtful angled opening. Unlike ordinary 3m adhesive tapes, our cable holder organizer utilizes the stronger acrylic adhesive.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "1S spring-lock design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FvMs7WMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFHQVV5H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFHQVV5H",
     "description": "Nearockle 24Pcs Silicone Cable Ties is a low-cost pick that doesn't skip the essentials. Our ties are made of high-quality silicone, which is elastic, wear-resistant, easy to clean and reusable. The round hole design on the top of this cable tie can not only be fixed on the cable to prevent loss, but also the tied cable can be hung to save space.\n\nLancord Cord Organizer for Appliances is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Silicone material & multifunction",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bkqVa-vPS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0924H4XB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0924H4XB9",
     "description": "FYY Electronic Organizer is a strong alternative worth comparing directly against the top pick. This electronic organizer travel case made of high quality durable waterproof oxford and soft sponge inside to secure your gadgets in place and deliver a quick access whenever you want. Comes with a comfortable hand strap for easy carrying; you may carry it in your hand when heading out.\n\nAgainst Lancord Cord Organizer for Appliances, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "7.5\" X 4.3\" x 2.2\"",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k966wKO6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ",
     "description": "Lamicall 6 Pack Rotatable Cord Organizer is a strong alternative worth comparing directly against the top pick. Tired of cables getting stuck or popping out with traditional clips? Our cord holder clips are equipped with a spring open-close mechanism that combines a 60° rotation shaft and a thoughtfully angled opening.\n\nLancord Cord Organizer for Appliances covers similar ground, though tired of sticky mess and damaged surface from ordinary adhesive? Is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Tired of cables getting stuck or popping out with traditional clips",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4141uI6zxXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000BYBVT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000BYBVT",
     "description": "Bayco KW-130 Cord Storage Reel with Center Spin Handle is a strong alternative worth comparing directly against the top pick. Electric cord reels made of high-quality impact-resistant plastic materials, lightweight and durable, and can be exposed to high-intensity light. Which is very suitable for storing extension cords, holiday lights, ropes, hoses and other items that are difficult to store.\n\nAgainst Lancord Cord Organizer for Appliances, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Electric cord reels made of high-quality impact-resistant plastic materials",

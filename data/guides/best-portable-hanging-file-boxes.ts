@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "5,076",
     "imageUrl": "https://m.media-amazon.com/images/I/41PdCI0nCgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T6P8LB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T6P8LB6",
     "description": "This box's rails are explicitly named in the product title and use standard letter-size spacing compatible with generically purchased hanging folders, verified against Pendaflex's own established hanging-file product line credibility.\n\nStandard rail spacing, compatible with generic folders. On price, it comes in below samstar 2 Pack Hanging File Organizer, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No lock.",
     "specs": [
       "Genuine standard-spacing hanging file rails",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "2,531",
     "imageUrl": "https://m.media-amazon.com/images/I/513nA08nU6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082B29YKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082B29YKM",
     "description": "This mesh design's rails are visible through the wire construction, letting you verify folder placement and spacing at a glance, sold as a 2-pack for good value if you need multiple hanging-file boxes.\n\nOn the other side, Less private for sensitive documents.",
     "specs": [
       "Mesh wire construction with visible rails",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "7,808",
     "imageUrl": "https://m.media-amazon.com/images/I/419pjtp0ZDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005T7XNDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005T7XNDK",
     "description": "This box's rails accommodate both letter and legal size hanging folders explicitly, useful if your rail spacing needs vary by document type rather than being fixed to one size only.\n\nOn the other side, Standard plastic build.",
     "specs": [
       "Dual letter/legal rail spacing",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,820",
     "imageUrl": "https://m.media-amazon.com/images/I/41U02LvHAEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TQ6HY4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TQ6HY4J",
     "description": "This variant pairs the same proven Pendaflex rail design with a hinged, double-latched lid, genuine added transport security for your hanging files during repeated use over the years.\n\nThe real tradeoff against that pick: Higher price than basic single boxes.\n\nOn the other side, Hinge is a mechanical wear point over years.",
     "specs": [
       "Standard-spacing hanging file rails",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,128",
     "imageUrl": "https://m.media-amazon.com/images/I/317LJOZfFQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V",
     "description": "This box's rails are explicitly confirmed for letter size hanging files in the product name at the most affordable price in this comparison, a solid low-cost choice for standard-spacing rail compatibility.\n\nOn the other side, Standard plastic durability.",
     "specs": [
       "Confirmed letter-size hanging file rails",

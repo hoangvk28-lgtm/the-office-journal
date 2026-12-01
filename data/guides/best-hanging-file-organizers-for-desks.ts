@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "491",
     "imageUrl": "https://m.media-amazon.com/images/I/51NHUcgYmoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8MK52TC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8MK52TC",
     "description": "This adjustable 5-tier metal organizer holds the highest rating in this comparison, and its tier spacing can be customized to accommodate legal size folders in some tiers and letter size in others, a genuine flexibility advantage over fixed-spacing alternatives.",
     "specs": [
       "Wall-mounted, 5 adjustable tiers",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "366",
     "imageUrl": "https://m.media-amazon.com/images/I/51jmG3xLXjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX",
     "description": "This organizer's fixed-spacing tiers are sized for standard letter documents; if you regularly use legal size folders, verify the tier depth against your folder's exact dimensions before ordering, since fixed-spacing designs don't adjust like the Jakyitvi pick above.",
     "specs": [
       "Wall-mounted, 5 fixed tiers",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "280",
     "imageUrl": "https://m.media-amazon.com/images/I/51XpqFad+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXCS7YBL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXCS7YBL",
     "description": "The mesh construction on this 7-tier design offers better folder tab visibility than a solid-walled organizer, letting you scan labeled tabs at a glance rather than pulling folders partway out to check labels, a real filing-system usability advantage.",
     "specs": [
       "Wall-mounted mesh design",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "405",
     "imageUrl": "https://m.media-amazon.com/images/I/51Cr5PIjCqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DPWLUU8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DPWLUU8",
     "description": "This hangs from a desk edge without drilling, an established Safco office furniture design with 3 vertical mesh trays sized for standard letter documents, at the highest price in this comparison reflecting its premium brand positioning.",
     "specs": [
       "Desk-edge hanging, no drilling",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "199",
     "imageUrl": "https://m.media-amazon.com/images/I/51Z7iBgMAJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0856Y4YZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0856Y4YZD",
     "description": "This freestanding desktop organizer includes an internal hanging-file compartment explicitly listed as letter size, appropriate if you'd rather not drill or clamp anything and are comfortable with the desk-surface footprint tradeoff.",
     "specs": [
       "Freestanding desktop design",

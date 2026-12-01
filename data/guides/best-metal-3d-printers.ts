@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Wya4PaRBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8SC45DX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8SC45DX",
     "description": "FLASHFORGE Creator 5 Pro Industrial 3D Printer is our overall pick in this lineup. Break free from environmental limitations. Experience a cleaner, safer, and more reliable printing environment.\n\nAchieve true multicolor and multi-material printing without color mixing or cross-contamination, a detail worth checking closely before choosing between this and Original Prusa CORE One+ DIY Enclosed High-Speed CoreXY 3D Printer Kit.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Break free from environmental limitations",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41z6FvAzoNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GH1LMV8R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GH1LMV8R",
     "description": "Original Prusa CORE One+ DIY Enclosed High-Speed CoreXY 3D Printer Kit is a strong alternative worth comparing directly against the top pick. Master your 3D printer by building it yourself with our detailed step-by-step photographic guide. Elevate your workshop with this high-speed corexy professional 3D printer.\n\nThe gap between this and FLASHFORGE Creator 5 Pro Industrial 3D Printer isn't in the essentials, it shows up in well suited 3D printer for hobby and pros.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Rewarding diy experience",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hCi0WWGNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHDS1DMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHDS1DMC",
     "description": "Bambu Lab P1S Combo is a strong alternative worth comparing directly against the top pick. Up to 16 colors: bring your designs to life with vibrant multi-color/multi-material printing capabilities, well suited to showcasing your creativity. 500Mm/s and 20000 mm/s2 acceleration true high speed: don't wait around for your masterpieces.\n\nSet up in 15 minutes: spend more time printing and less time setting up, which is the main thing that distinguishes this pick from FLASHFORGE Creator 5 Pro Industrial 3D Printer.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Up to 16 colors",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310MKMdMPvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHDM8VVZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHDM8VVZ",
     "description": "Bambu Lab P1S 3D Printer is a strong alternative worth comparing directly against the top pick. Up to 16 colors: bring your designs to life with vibrant multi-color/multi-material printing capabilities, well suited to showcasing your creativity. 500Mm/s and 20000 mm/s2 acceleration true high speed: don't wait around for your masterpieces.\n\nWeighing this against FLASHFORGE Creator 5 Pro Industrial 3D Printer, set up in 15 minutes: spend more time printing and less time setting up ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Up to 16 colors",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R8y9cUZrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMQC8CRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMQC8CRQ",
     "description": "HeyGears Reflex RS Turbo Resin 3D Printer with Amber Screen is a strong alternative worth comparing directly against the top pick. Specifically engineered for high-speed resin 3D printing, our amber screen features a custom composite design that integrates a dyed polarizer film with specialized optical films. Automated pre‐processing & setup get printing in one minute with true one‐click slicing.\n\nSet next to FLASHFORGE Creator 5 Pro Industrial 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-speed printing and exceptional detail",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lkJQfOIML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F943NR4R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F943NR4R",
     "description": "Creality Ender 5 Max 3D Printer 400×400×400mm Large Build Volume is a strong alternative worth comparing directly against the top pick. Create significantly bigger models or batch-produce multiple parts at once with the expansive large build volume of 400 mm3. Print more in less time with the ultra-fast ender 5 max 3D printer.\n\nFLASHFORGE Creator 5 Pro Industrial 3D Printer covers similar ground, though start each project with well suited calibration on your creality ender 5 max is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Create significantly bigger models or batch-produce multiple parts",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E9W2CEyvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5XPL63J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5XPL63J",
     "description": "SMART& COOL Magnetic Pop-Up Note Dispenser for 3 x 3 in Accordion-Style is the strongest all-around choice here. The dispenser is specifically designed for 3 x 3 inches pop-up/accordion-style sticky notes and does not work with regular sticky notes. Easily attaches to magnet-attractable metal surface such as refrigerators, whiteboards, file cabinets.\n\nAgainst Monitor Memo Board with Removable Wooden Base Acrylic Portable Sticky Note, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Dispenser is specifically designed for 3 x 3 inches",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dmF+OlxTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1SGVD7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1SGVD7V",
     "description": "Monitor Memo Board with Removable Wooden Base Acrylic Portable Sticky Note is a strong alternative worth comparing directly against the top pick. No screen damage from traditional adhesive/clip-ons.\n\nWeighing this against SMART& COOL Magnetic Pop-Up Note Dispenser for 3 x 3 in Accordion-Style, dedicated areas stop messy sticky notes ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "well suited size",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JSYuPAcyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5CHW2VM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5CHW2VM",
     "description": "BTSKY 3x3 Inch Sticky Note Holder is a strong alternative worth comparing directly against the top pick. Crafted from high-quality PU leather with an elegant striped pattern, this memo holder combines durability with a stylish, minimalist aesthetic that perfectly complements any desk or home office decor. Suitable for standard 3x3 notes: perfectly sized for standard 3x3 inch sticky notes, this post it dispenser can accommodate over 400 notes at once.\n\nSMART& COOL Magnetic Pop-Up Note Dispenser for 3 x 3 in Accordion-Style is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Crafted from high-quality PU leather with an elegant striped pattern",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vUAVapPqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004YQZPVA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004YQZPVA",
     "description": "Post-it Pop-up Notes Dispenser is a strong alternative worth comparing directly against the top pick. Holds 3\" x 3\" pop-up notes; red dispenser. Bring a little fun to your desk with this apple-shaped dispenser.\n\nSide by side with SMART& COOL Magnetic Pop-Up Note Dispenser for 3 x 3 in Accordion-Style, the real difference worth noting is one-handed dispensing made easy.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Holds 3\" x 3\" pop-up notes; red dispenser",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51J-SGr2UJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4H2ZJG8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4H2ZJG8",
     "description": "4 Pcs Pop Up Sticky Note Dispenser Sticky Note Holder Pop Up Note Dispenser is the premium option here, positioned above the rest on price. 57 inches) and can accommodate 3 x 3 inches of pop-up notes. The base of this laptop stand is black, and the top is transparent.\n\nSMART& COOL Magnetic Pop-Up Note Dispenser for 3 x 3 in Accordion-Style is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Suitable size",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s0jXfczTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSZVJVYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSZVJVYC",
     "description": "Wood Sticky Note Holder is the most affordable pick here that still clears the capability floor for this category. 85\", designed to fit all standard 3x3 sticky notes, mini memo pads, and memo cubes. Equipped with four non-slip pads on the bottom, this post it note holder stays firmly in place on your desk or inside a drawer.\n\nSet next to SMART& COOL Magnetic Pop-Up Note Dispenser for 3 x 3 in Accordion-Style, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "well suited size for 3x3 notes",

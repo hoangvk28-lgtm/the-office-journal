@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DBfcEkUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB887MCD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB887MCD",
     "description": "ANYCUBIC Photon Mono 4 is the strongest all-around choice here. Photon mono 4 boasts an impressive 105% increase in print precision compared to mono 2. 4mm x 87mm x 165mm, you have ample print space to easily tackle your daily tasks and demanding projects.\n\n2inch, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "7'' 10K high resolution",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414EXjCgRZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C36WPP82?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C36WPP82",
     "description": "2inch is a strong alternative worth comparing directly against the top pick. Liquid deposition molding ceramic 3D printer, building size: 250*250*260mm;materials: clay, ceramics slurry, red porcelain and various liquid flowing materials. Newly designed screw feeding device, and replaceable adjustable synchronous feeding system.\n\nHeld up against ANYCUBIC Photon Mono 4, both cover the basics equally well, what actually separates them is dual axis metal guide rail, smooth and stable running, strong and durable.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Liquid deposition molding ceramic 3D printer",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31t7-11rPEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZMSJ9CN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZMSJ9CN",
     "description": "2inch is a strong alternative worth comparing directly against the top pick. Contain 2 packs of clay for you to print happily. We developed electric putter instead of compressed air to guarantee outstanding printing quality and stability for prints.\n\nDual axis metal guide rail, smooth and stable running, strong and durable, a detail worth checking closely before choosing between this and ANYCUBIC Photon Mono 4.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "99% Pre-installed and print right out of the box",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pv-pDxFEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPTTLWSJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPTTLWSJ",
     "description": "TRONXY Moore 2 Pro Clay 3D Printer is a strong alternative worth comparing directly against the top pick. Foldable ceramic 3D printer: building size: 250*250*260mm. Clay, ceramics slurry, red porcelain and various liquid flowing materials.\n\nDual axis metal guide rail, runs smoothly and stably, easy maintenance, which is the main thing that distinguishes this pick from ANYCUBIC Photon Mono 4.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Foldable ceramic 3D printer: building size: 250*250*260mm",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310MKMdMPvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHDM8VVZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHDM8VVZ",
     "description": "Bambu Lab P1S 3D Printer is a strong alternative worth comparing directly against the top pick. Up to 16 colors: bring your designs to life with vibrant multi-color/multi-material printing capabilities, well suited to showcasing your creativity. 500Mm/s and 20000 mm/s2 acceleration true high speed: don't wait around for your masterpieces.\n\nSet up in 15 minutes: spend more time printing and less time setting up, a detail worth checking closely before choosing between this and ANYCUBIC Photon Mono 4.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Up to 16 colors",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a strong alternative worth comparing directly against the top pick. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nCombines a 280°c direct drive extruder with dual-fan cooling and vibration compensation, which is the main thing that distinguishes this pick from ANYCUBIC Photon Mono 4.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "One-click automatic printing",

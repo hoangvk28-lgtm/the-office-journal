@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 1,061 Amazon ratings",
     "reviews": "1,061 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LSE9gHSWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTKBX3D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTKBX3D9",
     "description": "Explicitly features 360-degree smooth-rolling casters for easy repositioning around a shared workspace. 3-gallon bin will noticeably increase rolling effort versus empty, plan for that when moving it to empty rather than assuming consistent ease.\n\nNo explicit caster-locking mechanism is mentioned, worth verifying stability during operation if you're placing this on an uneven floor.",
     "specs": [
       "360° smooth-rolling casters",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,685 Amazon ratings",
     "reviews": "1,685 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/310qS+3q87L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524",
     "description": "5-gallon bin on wheels, giving good rolling utility at a reasonable price. Higher rating than the rank-1 pick, suggesting reliable real-world satisfaction with the overall unit including its mobility.\n\nCaster locking isn't explicitly confirmed here either, verify stability during operation for your specific floor type before assuming it's rock-solid while running.",
     "specs": [
       "Caster wheels, 5.5-gallon bin",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 77,112 Amazon ratings",
     "reviews": "77,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31snLzhrJGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07R3FXLLQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07R3FXLLQ",
     "description": "Casters are included for mobility, and the 6-gallon bin will be heavy to roll once full, worth expecting from a bin this size.\n\nP-3 security is a step below the P-4 picks elsewhere in this guide, worth knowing if security level matters as much as capacity and mobility.\n\nBalancing that out, p-3 security level, lower than the P-4 picks elsewhere.",
     "specs": [
       "Caster wheels, 6-gallon bin, P-3 cross-cut",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 77,112 Amazon ratings",
     "reviews": "77,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31AP7IG-MYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NY9W23W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NY9W23W",
     "description": "An automatic sleep mode after 30 minutes of idle time is a nice power-saving touch alongside its caster mobility.\n\nSame full-bin rolling-weight consideration applies here as with any 6-gallon wheeled bin.",
     "specs": [
       "Caster wheels, 6-gallon bin, P-4 cross-cut",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 77,112 Amazon ratings",
     "reviews": "77,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZVKWNs1oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WJ4NLFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WJ4NLFX",
     "description": "At 24 sheets and a 7-gallon bin, this is the highest-capacity wheeled shredder in this guide by a wide margin, meaning the fullest, heaviest bin to roll among all these picks once loaded, plan your pivot/turning clearance carefully if this lives under a desk. A 40-minute continuous run time matches the substantial capacity.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Caster wheels, 7-gallon bin, P-4 cross-cut",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 10,748 Amazon ratings",
     "reviews": "10,748 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41FCXr1akDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00IOFD08C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00IOFD08C",
     "description": "Explicitly mentions casters for convenient moving alongside its 60-minute continuous run time, the longest in this guide, and a 6-gallon bin holding 400+ sheets. A well-rounded pick that happens to also roll, rather than a wheels-first design.\n\nSame full-bin weight consideration as any large-bin wheeled shredder, expect noticeably more rolling effort once loaded.",
     "specs": [
       "Caster wheels, 6-gallon bin, 400+ sheets",
@@ -364,7 +364,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 9,126 Amazon ratings",
     "reviews": "9,126 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/413GY12YKjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CX4DZ4Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CX4DZ4Z",
     "description": "Still a well-regarded, reliable shredder at 12 sheets and a 5-gallon bin.\n\nA solid choice if overall shredder quality and track record matter more to you than maximum wheeled rolling capability.\n\nThat said, wheels/mobility aren't the primary selling point here.",
     "specs": [
       "Caster-equipped, 5-gallon bin, P-4 micro-cut",
@@ -394,7 +394,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 8,974 Amazon ratings",
     "reviews": "8,974 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31H0gGU7jHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N991KVT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N991KVT",
     "description": "A compact, low-cost pick with a portable handle rather than full caster wheels, worth noting this is closer to a carry-handle design than the rolling-caster picks elsewhere in this guide. 3 inch size makes it easy to place in a corner or under a desk regardless.\n\nA reasonable choice for buyers who want portability without necessarily needing rolling casters specifically.",
     "specs": [
       "Portable handle (not full caster wheels)",

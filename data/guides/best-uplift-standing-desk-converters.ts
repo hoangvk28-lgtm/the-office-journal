@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "26",
     "imageUrl": "https://m.media-amazon.com/images/I/41c3Ie75PRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0799RVHLN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0799RVHLN",
     "description": "The highest rating among UPLIFT's current converter listings, a compact E3 model at a much lower price than the flagship E7 electric line.\n\nHighest rating among UPLIFT's current converter listings. On price, it comes in below UPLIFT DESK Lady Bird Standing Desk Converter (Black), which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "Compact platform, black finish"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "3",
     "imageUrl": "https://m.media-amazon.com/images/I/31hJr2UT9AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WV656J1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WV656J1",
     "description": "UPLIFT's manual converter design, at a well suited rating but on a very small review sample.",
     "specs": [
       "Manual lift design, black finish"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "2",
     "imageUrl": "https://m.media-amazon.com/images/I/31IqkBYAsjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCSVRBQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCSVRBQN",
     "description": "UPLIFT's flagship E7 electric converter with a genuine bamboo worksurface option, at the premium price point of UPLIFT's top-tier line.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "Electric lift, black base, bamboo worksurface"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31QanIOVIhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TYJJXJ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TYJJXJ3",
     "description": "UPLIFT's flagship E7 electric converter with a natural rubberwood worksurface and black base, no confirmed review data available at research time.\n\nThe real tradeoff against that pick: No confirmed rating or review data available.\n\nOn the other side, No confirmed rating or review data available.",
     "specs": [
       "Electric lift, black base, natural rubberwood worksurface"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31xy7JIvkYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TWJ4W25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TWJ4W25",
     "description": "The white base variant of UPLIFT's E7 flagship electric converter, at a lower price than the black base rubberwood equivalent.\n\nOn the other side, No confirmed rating or review data available.",
     "specs": [
       "Electric lift, white base, natural rubberwood worksurface"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31WTLITRHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TXM4DT9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TXM4DT9",
     "description": "A 30 inch variant of UPLIFT's E7 electric converter platform, no confirmed review data available at research time.\n\nOn the other side, No confirmed rating or review data available.",
     "specs": [
       "30 inch platform, electric lift"

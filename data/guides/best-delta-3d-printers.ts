@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is our overall pick in this lineup. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nK280 Delta Large Size Auto- Leveling 2 in 1 Out Dual extruder the Newest 3D covers similar ground, though combines a 280°c direct drive extruder with dual-fan cooling and vibration compensation is what tips the choice one way or the other.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One-click automatic printing",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VhARA+gwS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NQ573TJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NQ573TJ",
     "description": "K280 Delta Large Size Auto- Leveling 2 in 1 Out Dual extruder the Newest 3D is a strong alternative worth comparing directly against the top pick.\n\nAgainst FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "See full specifications on the product listing"
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iURSU5R7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB",
     "description": "Bambu Lab A1 3D Printer is a strong alternative worth comparing directly against the top pick. Experience unparalleled speed and precision with the bambu lab a1 3D printer. Unlock your creativity with vibrant and multi-colored 3D prints.\n\nAchieve consistently smooth prints with active flow rate compensation, a detail worth checking closely before choosing between this and FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-speed precision",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41x4l1Jt-xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVXWCPH3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVXWCPH3",
     "description": "FLSUN V400 Max High-Speed Large 3D Printer with Massive Φ500*550mm Size is the top-tier pick in this comparison. Print 6× faster, achieve more: powered by klipper firmware, this beast hits up to 600mm/s while keeping flawless accuracy. Crafted with a full-metal frame, smart touchscreen control, and effortless setup, this machine looks as powerful as it performs.\n\nAgainst FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Go bigger",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4180LQZaf1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGN9J44?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGN9J44",
     "description": "ANYCUBIC Kobra X Fast 3D Printer is a strong alternative worth comparing directly against the top pick. The kobra x arrives pre-assembled with a user-friendly modular design, allowing families to go from unboxing to the first print in 15 minutes. Native 4-color printing makes it easy to create colorful toys and holiday gifts.\n\nFLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling lands in a similar spot overall, but the deciding factor between the two is technology minimizes filament waste and speeds up printing.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "15-Min setup & joy from the start",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NuOeL0pnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD7F2BH9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD7F2BH9",
     "description": "Creality Ender 3 V3 SE Beginner-Friendly 3D Printer with Auto Leveling is a strong alternative worth comparing directly against the top pick. 250Mm/s high-speed printing: print at speeds of up to 250mm/s with 2500mm/s2 acceleration, helping you complete prototypes, functional parts, and everyday projects more efficiently. Designed for a fast and straightforward setup, the ender 3 v3 se can be assembled in just a few simple steps.\n\nAgainst FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "250Mm/s high-speed printing: print at speeds of up to 250mm/s with 2500mm/s2 acceleration",

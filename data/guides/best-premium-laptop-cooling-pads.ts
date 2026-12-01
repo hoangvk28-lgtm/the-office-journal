@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "This is the highest priced pad in this guide, and the listing backs that price with specifics rather than vague marketing. It states preset and custom fan curves adjustable through Razer Synapse software, a 140mm brushless fan rated up to 3000 RPM, and an airtight pressure chamber design using foam seals to prevent cool air leakage.\n\nDocumented smart fan curve software, not just a manual dial. On price, it's actually priced above llano V12 Ultra Laptop Cooling Pad with Smart Software Control, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires Razer Synapse software for full fan curve customization.",
     "specs": [
       "140mm brushless fan, up to 3000 RPM",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/517QNNwJNqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6LG31LV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6LG31LV",
     "description": "5 inch turbo fan rated up to 2800 RPM. The listing states a lab-tested 22 degree Celsius reduction in CPU and GPU temperature within 90 seconds, a specific figure that can be compared directly against competing claims.\n\nOn the other side, Requires separate software download for full AI mode functionality.",
     "specs": [
       "5.5in turbo fan, up to 2800 RPM",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mZs4mzS3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X",
     "description": "5 inch large-diameter turbo fan and a stated 44 degree Celsius temperature drop across CPU and GPU combined within 90 seconds, one of the largest documented drop figures across this guide's picks. A dust filter, real-time LED fan-speed display, and touch controls round out the stated feature set.\n\nOn the other side, No stated warranty length in the listing.",
     "specs": [
       "5.5in turbo fan",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "Based on the stated features, it is essentially the same product as the llano V12 listed above at a different price point.\n\nThe real tradeoff against that pick: Priced higher than a nearly identical llano V12 listing in this guide with no clear added feature.\n\nOn the other side, No AI software modes, same limitation as the cheaper llano V12.",
     "specs": [
       "5.5in turbo fan",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS",
     "description": "This pad states an industrial-grade turbofan rated up to 5000 RPM, the highest stated fan speed in this guide, paired with combined sealed foam for what the listing describes as 360 degree undifferentiated cooling. A 3-port USB hub with its own dedicated data line is included, and the listing states infinitely variable speed control from 0 to 5000 RPM.\n\nOn the other side, No documented temperature-drop figure in degrees, unlike the llano picks.",
     "specs": [
       "Industrial turbofan, up to 5000 RPM",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD",
     "description": "This is the same IETS GT500 platform as the 5000 RPM pick above, but with the turbofan stated at up to 4200 RPM instead, and combined sealed foam for the same stated 360 degree cooling approach. The bottom air-intake design is again aimed specifically at rear-exhaust gaming laptops.\n\nOn the other side, No stated warranty length in the listing.",
     "specs": [
       "Industrial turbofan, up to 4200 RPM",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51Tb3323xjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG",
     "description": "72 inch turbo fan paired with a high-efficiency pure copper motor rated up to 3500 RPM, a build material detail not stated on the llano V12 listings above. The listing states a 38 degree Celsius temperature drop within minutes, and physical buttons rather than touch controls for fan and RGB adjustment, which the listing frames as more reliable during active use.\n\nThe real tradeoff against that pick: Lower stated temperature-drop figure (38°C) than the llano V12's stated 44°C.\n\nOn the other side, Lower stated max RPM than the IETS GT500 5000 RPM pick.",
     "specs": [
       "4.72in fan with copper motor, up to 3500 RPM",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41j-FtJD3ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMP5LX5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMP5LX5G",
     "description": "This is the only pad in this guide that uses thermoelectric Peltier cooling technology rather than fans alone, based on the listing's stated semiconductor panel design, with a detachable cooler unit that can be removed for normal use and reattached when extra cooling is needed. The listing states a noise level of 20dB or lower, the quietest stated figure across this entire guide.\n\nOn the other side, No stated warranty length in the listing.",
     "specs": [
       "Peltier semiconductor cooling panel",

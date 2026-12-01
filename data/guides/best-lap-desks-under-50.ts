@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51c15qHRSnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTTS1YLF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTTS1YLF",
     "description": "35 inches, and its large-capacity hidden drawer easily fits 17 inch laptops with ample room for pens, phones, mice, and other small accessories. Its wider table corners on both sides comfortably accommodate legs or pets sitting cross-legged underneath.\n\nIts modern textured wood grain desktop is waterproof, wear-resistant, and easy to clean, and anti-slip wedges prevent laptops and tablets from sliding down even at maximum tilt angles. 47 lbs, it folds flat for storage in bedside gaps or nightstands, backed by a genuine lifetime warranty.\n\nBest for buyers who want a hidden storage drawer, wide leg clearance, and a lifetime warranty in one package.",
     "specs": [
       "17 in laptop fit, 0-36 degrees tilt, 5 heights (9.45-13.35 in)",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dGsm5bbeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDKSFJX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDKSFJX3",
     "description": "This is the only pick in this comparison with a genuine built-in USB cooling fan, connecting directly to your laptop's USB port to actively prevent overheating during extended use, a real functional upgrade over passive heat shields. Its soft wrist rest pad provides comfort, and a retractable blocker protects your computer from falling.\n\n6 inches combined with 4 adjustable angles from 0 to 36 degrees provide genuine posture flexibility. 8 inches thick for storage.\n\nBest for buyers who want genuine active cooling and the highest stated weight capacity in this comparison.",
     "specs": [
       "USB cooling fan, 80 lb capacity, 20.5x11.8 in desktop",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GHyDAuNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFRJKFYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFRJKFYR",
     "description": "This desk includes 4 USB ports powered by a single USB cable, letting you charge your phone or other devices directly from the desk, a convenient feature not found on the other picks in this comparison. It also includes a USB-powered mini light and mini fan alongside a storage drawer, cup holder, and a dedicated slot for iPad, phone, or tablet.\n\n8 inches it fits 17 inch laptops or smaller with room for a mouse pad. Made of durable, moisture-proof, scratch-resistant wood, it requires no assembly and works right out of the box.\n\nBest for buyers who want built-in USB charging ports alongside a storage drawer and cup holder at the lowest price in this comparison.",
     "specs": [
       "4 USB ports (1 cable), mini light and fan included",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Tq9c64jPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3WDB5XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3WDB5XF",
     "description": "This desk's reinforced aluminum legs and durable ABS joints support up to 55 lbs, stable even with 2 devices loaded simultaneously, and its 120-degree infinitely adjustable desktop with movable anti-slip guards provides genuine tilt flexibility. 7 by 22 inch top remains the largest surface in this comparison, fitting laptops, tablets, and reading material with room to spare.\n\n2 inches offer generous leg space for healthier posture, and a swivel cup holder doubles as a phone stand alongside a retractable side tray for small essentials. 5 inches thick with zero assembly required.\n\nBest for buyers who want the largest overall surface area combined with strong weight capacity and adjustment range.",
     "specs": [
       "15.7x22 in surface, 55 lb capacity, 120 degrees tilt",

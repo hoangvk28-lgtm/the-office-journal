@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "2 Gen 2 speed, rated up to 1050MB/s, with IP65 water and dust resistance layered on top.\n\n2 Gen 2 speed tier behind the USB-C connector. On price, it's actually priced above Samsung T7 Portable SSD 1TB Titan Gray, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Sustained speed can dip after cache exhaustion.",
     "specs": [
       "2TB capacity",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "2 Gen 2 tier in a slim metal body.\n\n2 Gen 2 speed tier.\n\nOn the other side, Usable capacity reads below the advertised 1TB.",
     "specs": [
       "1TB capacity",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "91 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41UpTn5oveL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMWYYRQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMWYYRQL",
     "description": "SanDisk's newer Extreme model steps the USB-C implementation up to 2000MB/s, a faster tier than standard Gen 2, though it still requires a matching host port to deliver that number.\n\nOn the other side, Not every laptop's USB-C port supports this tier.",
     "specs": [
       "1TB capacity",
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "10,968 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-T4nAAufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY",
     "description": "2 Gen 2 tier rated up to 800MB/s.\n\nThe real tradeoff against that pick: Lowest speed ceiling of this group despite the same connector. 2 Gen 2 speed at a budget price.\n\nOn the other side, Best suited to everyday files, not large video work.",
     "specs": [
       "1TB capacity",

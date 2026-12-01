@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GlxjmpVvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLYMHCP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLYMHCP3",
     "description": "Sywhitta 6-Tier Plastic Rolling Utility Cart with Wheels for Storage, Black is the strongest all-around choice here. There are four wheels that can rotate 360 degrees, and two of them are lockable, and you can slide them at will. Made of plastic and iron pipe, which can be used by you for a long time.\n\n5\" Black with Wheels, this handle utility cart can be placed in the kitchen, living room, toilet, study and other places ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Easy to move",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ODO-I0FSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZMWVHY7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZMWVHY7",
     "description": "5\" Black with Wheels is a strong alternative worth comparing directly against the top pick. The sakugi heavy-duty shelving unit and storage solution features reinforced construction with thick metal tubes, side bars, and a wall-fixing kit for added safety. Made from high-quality metal with a smooth, robust finish, this storage shelf is rustproof, moisture-resistant, and scratch-resistant, ensuring long-lasting durability against everyday use.\n\nWeighing this against Sywhitta 6-Tier Plastic Rolling Utility Cart with Wheels for Storage, Black, stylish and practical, this metal shelving unit blends seamlessly into any space ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "2 Assembly options",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ud8JrYUJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5PW6GJ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5PW6GJ2",
     "description": "6 Tier Slim Rolling Storage Cart is a strong alternative worth comparing directly against the top pick. This slim storage cart is well suited to various places such as kitchen, bathroom, laundry room, living room and so on. 3\"h, designed perfectly fits between refrigerator/counter, washer/dryer, or tight bathroom corners, it can be effortlessly slides into tight spaces.\n\nHeld up against Sywhitta 6-Tier Plastic Rolling Utility Cart with Wheels for Storage, Black, both cover the basics equally well, what actually separates them is the utility cart is made of high quality metal, durable and not easy to deform, blends perfectly with modern homes.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "6-Tier large capacity",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qgAWlMj7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4281WTD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4281WTD",
     "description": "SYKIARIOL Rolling Storage Cart with Drawers is a strong alternative worth comparing directly against the top pick. Four universal wheels can swivel 360 degree and help you move it easily.\n\nAgainst Sywhitta 6-Tier Plastic Rolling Utility Cart with Wheels for Storage, Black, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "8 Drawer storage capacity",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31stRsB6CqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GS9T78W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GS9T78W",
     "description": "Pipishell 3 Tier Rolling Cart is a low-cost pick that doesn't skip the essentials. This utility cart provides 3-tier large storage space while saving you floor space to optimize space utilization. This 3-tier storage cart comes equipped with 4 wheels (2 lockable) and the handle design makes it easy & convenient to roll around to anywhere you need, or lock it in place.\n\nSywhitta 6-Tier Plastic Rolling Utility Cart with Wheels for Storage, Black lands in a similar spot overall, but the deciding factor between the two is the utility cart is made of high-quality metal materials to hold up to 22lbs per shelf.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Spacious storage capacity",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313SrL65PVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B098DH8N56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B098DH8N56",
     "description": "SPACEKEEPER 5 Tier Storage Rolling Cart is a strong alternative worth comparing directly against the top pick. 66 in design which can be used in tight spaces in your home for storage. Quick and easy snap together assembly, easy care.\n\nSywhitta 6-Tier Plastic Rolling Utility Cart with Wheels for Storage, Black lands in a similar spot overall, but the deciding factor between the two is 4 Easy-glide, durable wheels make the storage cart smooth and convenient to pull in and out.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Flexible storage cart",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oI2UW1qyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071DZHLXH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071DZHLXH",
     "description": "Amazon Basics 5-Shelf Heavy Duty Garage Shelving Storage Rack with 4\" Wheel is a strong alternative worth comparing directly against the top pick. 5 Shelf wire rack offers handy storage space and easy access to tools and supplies. Adjustable shelf height in 1-inch increments for customizing; 4 leveling feet for stability; 4-inch caster wheels for easy maneuvering.\n\nMulti-purpose versatility; use in a garage, laundry room, kitchen, playroom, or other living or work space, which is the main thing that distinguishes this pick from Sywhitta 6-Tier Plastic Rolling Utility Cart with Wheels for Storage, Black.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "5 Shelf wire rack offers handy storage space",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iyz9jWp7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT7M946D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT7M946D",
     "description": "Qiaoxuan Slim Rolling Storage Cart with Wheels is the premium option here, positioned above the rest on price. The 6 tier slim rolling cart is 6\" deep design which can be used in tight spaces in your home for storage. This storage cart on wheels has 4 easy-to-glide, durable wheels, 2 of which are lockable so you can slide it however you want.\n\nSywhitta 6-Tier Plastic Rolling Utility Cart with Wheels for Storage, Black lands in a similar spot overall, but the deciding factor between the two is made of metal, the narrow rolling cart can be used for a long time and is not easily deformed.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Rolling storage cart",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DrHm4D5FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P6K9BL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P6K9BL3",
     "description": "A raised base is the specific fix here for the wobble common on flat-base 3018-class machines, paired with an upgraded assembly process that reduces setup complexity versus the original 3018. GRBL control keeps it open-source and community-supported, with Candle handling movement and G-code.\n\nThe 300 x 180 x 45mm working area is modest but useful for signs, small parts, and PCB prototypes. An included offline controller runs basic functions and compatible G-code files without a connected computer, useful for a workshop that doesn't want a laptop tied up.",
     "specs": [
       "300 x 180 x 45mm working area",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xA1CF20FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMTJ6CZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMTJ6CZC",
     "description": "Semi-preinstalled construction with a one-piece machined aluminum spoilboard gets this running in about 35 minutes, a specific and checkable setup time. Upgraded Toshiba TB6S109 drivers with 32-bit chips replace earlier louder driver hardware for quieter operation.\n\nIt's compatible with Carveco, Fusion 360, and Easel out of the box, and the redesigned Z-axis carriage specifically targets engraving accuracy over the prior generation. SainSmart's comprehensive accessory range lets the machine grow as skills and project needs increase.",
     "specs": [
       "~35 minute setup time",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ApDnqgPNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZFD6SKP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZFD6SKP",
     "description": "Pre-assembled main parts, specifically the gantry frame and one-piece aluminum spoilboard, cut real setup time versus a full kit build, with SainSmart claiming under an hour from box to first cut. The accessory ecosystem is wide here, covering extension kits, a more powerful spindle, and offline control add-ons.\n\nIt engraves wood, plastic, acrylic, PVC, PCB, carbon fiber, and density board, plus soft metals like copper and aluminum, with the right bits. SainSmart's own Resource Center and support team back it if setup or software questions come up.",
     "specs": [
       "Pre-assembled gantry + spoilboard, sub-1hr setup",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GKkLa3pqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZTYGGTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZTYGGTJ",
     "description": "An all-aluminum frame with a linear rail Z-axis is a meaningful step up in rigidity from the plain rod-and-bearing Z-axis common on entry routers at this price. The dust-resistant controller box keeps the emergency stop and home buttons accessible without extra debris exposure.\n\nTwo spindle clamps (52mm and 65mm) cover the stock 60W and optional 300W spindle, and pre-wired, pre-assembled main parts get it running in 10 to 15 minutes. 36 in work area is expandable with an optional Y-axis extension kit.",
     "specs": [
       "15.75 x 15.75 x 2.36in work area",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SN4wI+-aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT8MWK2G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT8MWK2G",
     "description": "A 2GT belt plus V-wheel setup on X/Y axes paired with a round linear guide and TR8-2T screw on Z is a hybrid motion system, not full linear rails throughout, worth knowing before comparing it to ball-screw machines in this cluster. The 500W spindle with 52mm/65mm clamps allows an easy upgrade path.\n\nThe full accessory kit here is complete: clamps, Z-probe, test wood board, brush, wrenches, hex keys, and both USB and power cables, so nothing extra needs ordering to start cutting. GRBL plus Candle over USB gives 3D preview, origin setting, and real-time display.",
     "specs": [
       "15.7 x 15.7 x 2.9in working area",

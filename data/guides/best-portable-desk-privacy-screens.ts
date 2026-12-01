@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 223 Amazon ratings",
     "reviews": "223 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51wO7YI9JIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHPPV9J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHPPV9J",
     "description": "Small and light enough to move between desks, the clamp mechanism sets up in seconds without bases or clips to configure each time, a real advantage for someone who relocates the panel regularly.\n\nQuick clamp setup, no bases or clips to configure. On price, it's actually priced above Poola Voidra Foldable Felt Desk Privacy Panel 16 x 48 Inches, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not foldable, needs a bag or case to transport cleanly.",
     "specs": [
       "24 x 24 inch panel",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from 2 Amazon ratings",
     "reviews": "2 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51TKKfxMxNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQM26FB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQM26FB",
     "description": "Folds flat for easy transport in a bag, though setup does take a few minutes to position the included bases and mini crown clips at each new desk, be honest with yourself about whether that setup time fits your actual routine.\n\nOn the other side, Less rigid than a clamp mount at each new desk.",
     "specs": [
       "16 x 48 inches, felt material, folds flat",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 110 Amazon ratings",
     "reviews": "110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Zm-DQqOUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7R7GKQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7R7GKQS",
     "description": "The 3-fold design sets up and tears down in seconds, no bases, clips, or clamp mechanism to fuss with, a real advantage for quick, frequent relocation. Very lightweight and the most affordable pick in this guide.\n\nOn the other side, Basic construction, not built for heavy daily bumping.",
     "specs": [
       "2-pack, 3-fold design",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.9 stars from 10 Amazon ratings",
     "reviews": "10 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41KEH+uK0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL8CKJMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL8CKJMS",
     "description": "Marketed as portable with a fold design, larger coverage than the compact clamp-on pick if you need more than a 24-inch panel while still moving between spaces. Strong early rating on a modest review count.\n\nThe real tradeoff against that pick: Modest review count.\n\nOn the other side, Less rigid than a clamp mount.",
     "specs": [
       "47.3 x 15.7 inches, felt board, portable fold",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "3.6 stars from 7 Amazon ratings",
     "reviews": "7 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51bb1Hf-33L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8B7N5K6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8B7N5K6",
     "description": "Freestanding with support feet rather than any mount, the easiest style to relocate across multiple desks since there's no clamp or clip hardware to remove and reinstall. Low-cost per panel if you need several.\n\nOn the other side, Freestanding design less stable than a clamp mount.",
     "specs": [
       "6 panels, 24\" x 16\" each, freestanding",

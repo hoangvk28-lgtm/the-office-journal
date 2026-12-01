@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414pREt40NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B",
     "description": ", 2X more than standard staplers, well suited to desktop use at work office, home, or in the classroom, which is the main thing that distinguishes this pick from Swingline Stapler.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Jam resistant",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KSOLqp1pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FBQM3B2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FBQM3B2",
     "description": "Swingline Stapler is the premium option here, positioned above the rest on price. Sleek steel gray stapler with all-metal construction is designed for durability. The 747 stapler is intended for desktop use.\n\nSide by side with Leven Effortless Desktop Stapler, the real difference worth noting is unlatch the stapler and you're ready.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Sleek steel gray stapler with all-metal construction is designed for durability",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ly+cOCxuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8NC7822?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8NC7822",
     "description": "Metal Stapler with 830 Staples, Black Stapler, Staplers for Desk is a strong alternative worth comparing directly against the top pick. Metal heavy-duty stapler - forged from premium steel for extreme durability, package includes: 1x metal black stapler + 1x830 staples. High-capacity stapling & effortless operation - punches through 30 sheets effortlessly.\n\nLeven Effortless Desktop Stapler covers similar ground, though ergonomic grip & anti-slip base - contoured non-slip rubber handle + weighted steel bottom is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Metal heavy-duty stapler - forged from premium steel for extreme durability",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tQyGjUl8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC5HCRWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC5HCRWH",
     "description": "Arrow Metal Stapler is a strong alternative worth comparing directly against the top pick. Constructed with a sturdy metal design, this stapler with staples ensures long-lasting durability for daily office, home, or classroom use. The full-strip design of this office stapler allows for high-capacity stapling, reducing the frequency of reloads.\n\nSet next to Leven Effortless Desktop Stapler, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Metal body",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zFTU9QpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1",
     "description": "Bostitch Office Stapler is the most affordable pick here that still clears the capability floor for this category. Staple together papers with the bostitch office no-jam premium desktop stapler. No-jam technology for smooth stapling.\n\nThe gap between this and Leven Effortless Desktop Stapler isn't in the essentials, it shows up in opens for bulletin board tacking.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Staple together papers with the bostitch office no-jam premium desktop stapler",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kFYL6YyFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY7CGZ85?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY7CGZ85",
     "description": "Metal Stapler Heavy Duty is a strong alternative worth comparing directly against the top pick. This heavy-duty metal stapler can staple 50 sheets. The core component of this stapler is made of sturdy metal and is coated with a smooth anti-rust layer.\n\nSide by side with Leven Effortless Desktop Stapler, the real difference worth noting is by reversing the anvil, you can switch between permanent and temporary stapling.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "50 Sheets capacity",

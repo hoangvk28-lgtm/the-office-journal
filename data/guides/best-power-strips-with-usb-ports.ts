@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 44,144 Amazon ratings",
     "reviews": "44,144 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J41Z-k38L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47",
     "description": "8 outlets and 4 USB ports at 2700 joules, genuine surge protection alongside charging capability.\n\nGenuine 2700 joule surge protection alongside USB charging. On price, it's actually priced above 6Ft Power Strip Surge Protector, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No USB-C port.",
     "specs": [
       "8 outlets, 4 USB ports (5V/2.4A)",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 30,119 Amazon ratings",
     "reviews": "30,119 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419wfBM0uWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MTBCXWX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MTBCXWX",
     "description": "6 outlets and 3 USB ports at 1680 joules, a solid middle-capacity option for basic device charging.\n\nOn the other side, No USB-C port.",
     "specs": [
       "6 outlets, 3 USB ports",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 67,972 Amazon ratings",
     "reviews": "67,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41w1NL7yU4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR",
     "description": "On the other side, Compact outlet count.",
     "specs": [
       "1080 joules surge protection",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "12 outlets and 4 USB ports, real capacity for a full desk setup with multiple devices needing both AC power and USB charging simultaneously.\n\nThe real tradeoff against that pick: USB ports share a combined power budget.\n\nOn the other side, Larger footprint.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 46,274 Amazon ratings",
     "reviews": "46,274 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31xyKXex5jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00TP1C1UC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00TP1C1UC",
     "description": "An affordable 6-outlet surge protector with an LED indicator, appropriate if your USB charging needs are minimal and AC outlets are the priority.\n\nOn the other side, Would need a separate USB hub.",
     "specs": [
       "6 outlets, 790 joules",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 535 Amazon ratings",
     "reviews": "535 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3148JhvbR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP",
     "description": "4000 joules, the highest disclosed rating in this guide, real headroom for a demanding setup. 8ft cord gives more placement flexibility.\n\nOn the other side, Larger rectangular footprint.",
     "specs": [
       "12 outlets, 4000 joules",

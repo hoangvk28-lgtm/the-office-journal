@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vGE-fH3jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX9CKZFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX9CKZFW",
     "description": "Powkey 88Wh Portable Power Station and 100W PD Laptop Portable Charger is the top pick in this comparison.\n\nAgainst Portable Solar Generator with Panel, the gap isn't in the basics, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "1*88wh portable power station",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OSwyfZg2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8J39B45?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8J39B45",
     "description": "Portable Solar Generator with Panel is a strong alternative worth comparing directly against the top pick. Portable solar power kits include a 300w portable power station with a 40w solar panel and a 100w portable power pack with ac outlet for indoor outdoor tent camping. Zerokor portable outlet power bank features short circuit protection, over-current protection, over-voltage protection and overload protection,the low-noise and gas-free design make it more environmentally friendly.\n\nAgainst powkey 88Wh Portable Power Station and 100W PD Laptop Portable Charger, the gap isn't in the basics, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Portable solar power kits include a 300w",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wdArrcCeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHN15Q8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHN15Q8Z",
     "description": "Portable Solar Power Generator with Panel is a strong alternative worth comparing directly against the top pick. Solar power station kits include a 300w portable power station with a 40w solar charger and a 100w portable power bank with a power bank bag for indoor outdoor tent camping home use. Zerokor portable outlet power bank features short circuit protection, over-current protection, over-voltage protection and overload protection.\n\nCompared with powkey 88Wh Portable Power Station and 100W PD Laptop Portable Charger, the core capability is similar, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Solar power station kits include a 300w",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XqAfnHtVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CVVTTCK5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CVVTTCK5",
     "description": "ZeroKor Solar Generator with Panel is a strong alternative worth comparing directly against the top pick. Zerokor solar generator bundle includes a portable solar panel 40w and a portable power station 300w for home use camping travel emergency hunting outdoor. Zerokor portable outlet power bank features short circuit protection, over-current protection, over-voltage protection and overload protection,the low-noise and gas-free design make it more environmentally friendly.\n\nSet it next to powkey 88Wh Portable Power Station and 100W PD Laptop Portable Charger and the two are closely matched on the fundamentals, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Zerokor solar generator bundle includes a portable",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51REIG4nJoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMJT233Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMJT233Y",
     "description": "300W Portable Power Station 296Wh/80000mAh Outdoor Solar Generators Mobile is a strong alternative worth comparing directly against the top pick. 3 charging ways power supply: 1) the solar power generator can be charged with any compatible 12-25v solar panel (panel not included), built-in controller speeds up the battery recharge rate.\n\nAgainst powkey 88Wh Portable Power Station and 100W PD Laptop Portable Charger, the gap isn't in the basics, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Portable but powerful",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gPF8eEegL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1VGMFCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1VGMFCG",
     "description": "300W Solar Powered Power Bank Generator with 60W Panel is a strong alternative worth comparing directly against the top pick. Portable solar power bank generator bundle includes a 300w portable solar power station and a 65w portable power bank with 60w solar panel for indoors outdoors tent camping. Zerokor portable ac outlet power bank features short circuit protection, over-current protection, over-voltage protection and overload protection,the low-noise and gas-free design make it more environmentally friendly.\n\nSet it next to powkey 88Wh Portable Power Station and 100W PD Laptop Portable Charger and the two are closely matched on the fundamentals, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Portable solar power bank generator bundle includes",
@@ -362,7 +362,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PmIrrzg-S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HHFFL7L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HHFFL7L",
     "description": "Portable Power Station 622Wh is the priciest pick in this lineup.\n\nSet it next to powkey 88Wh Portable Power Station and 100W PD Laptop Portable Charger and the two are closely matched on the fundamentals, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nThis fits best if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "See full specifications on the product listing"
@@ -386,7 +386,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Mcyleyy9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJDNSJ17?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJDNSJ17",
     "description": "VTOMAN 600W Portable Power Station with 110W Panel is a strong alternative worth comparing directly against the top pick. Start with a robust 299wh capacity, expandable up to 939wh with an additional jump 600x extra battery (sold separately). With our 600w pure sine wave ac inverter and proprietary v-beyond technology, power devices up to 1200w.\n\nAgainst powkey 88Wh Portable Power Station and 100W PD Laptop Portable Charger, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: power up to 9 devices simultaneously with our diverse output ports - 2*110v/600w ac outlets, 2*12v/10a dc5521 outputs, 1*12v/10a car port, 3*USB-an outputs, and 1*type-c pd60w output.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Expandable capacity",

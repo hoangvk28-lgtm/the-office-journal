@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "425",
     "imageUrl": "https://m.media-amazon.com/images/I/31vXCSmH+ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4JKM1S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4JKM1S7",
     "description": "64GB of storage for its price in Like-New condition, which undercuts the new 16GB base Kindle Scribe's its price while offering four times the storage. This is the clearest value pick in the entire refurbished comparison. More storage than the new base model for meaningfully less money. On value, it's actually priced above Like-New Amazon Kindle Scribe, which is worth weighing if cost is your deciding factor between the two. On the other side, Like-New condition means light cosmetic wear is possible, check the listing's specific grading terms.",
     "specs": [
       "64GB storage",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "425",
     "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4JHQGW2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4JHQGW2",
     "description": "The cheapest Kindle Scribe in this comparison, though the price gap to the 64GB Like-New model above is small enough that most buyers should size up unless storage doesn't matter to them. On the other side, Only a modest amount cheaper than the 64GB Like-New model, which is a much better value at that small price gap.",
     "specs": [
       "32GB storage",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "3.7",
     "reviews": "26",
     "imageUrl": "https://m.media-amazon.com/images/I/31-hgq49eJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7BTHTPS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7BTHTPS",
     "description": "7) and much smaller review count (26) than the new reMarkable 2 listing, worth reading current reviews carefully before choosing this over buying new. On the other side, Worth verifying current seller and condition grading before buying.",
     "specs": [
       "10.3 inch digital paper display",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "The real tradeoff against that pick: Costs more than the refurbished option, though the gap is smaller than you might expect. On the other side, Costs more than the refurbished option, though the gap is smaller than you might expect.",
     "specs": [
       "Marker Plus stylus included",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P",
     "description": "Included as the direct new-condition comparison point: the Like-New 64GB refurbished Kindle Scribe above costs a bit less than this new 16GB base model while offering four times the storage, which is the clearest reason to consider refurbished in this entire comparison. On the other side, Costs more than the Like-New 64GB refurbished option for a quarter of the storage.",
     "specs": [
       "16GB storage",

@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B9AzYem5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHVJ9SNP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHVJ9SNP",
     "description": "This injector's listing specifically states it delivers the full 95W from a 24V input and 60W from a 12V rail, letting you size your existing cabinet power supply against the exact output you need before buying. Its named use cases include a PTZ dome with heater and blower, a Wi-Fi 6/6E access point, or a multi-radio gate controller, devices a 30W injector cannot start.\n\nCompared to the two lower-wattage TRENDnet and 2ch picks below, this one's 95W ceiling and clear voltage-to-output mapping make it the strongest choice for demanding cabinet-mounted equipment.\n\nBest for buyers powering a high-draw device like a heated PTZ camera or Wi-Fi 6E access point from an existing cabinet DC supply.",
     "specs": [
       "95W from 24V, 60W from 12V, 12-48VDC input",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XPWCa2fRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB1ZT4QP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB1ZT4QP",
     "description": "18 inch DIN-rail unit rather than installing two separate single-port injectors. Its 12-56V DC input range accepts a broad set of existing cabinet power supplies.\n\nCompared to the xoxnikior pick above, this one trades a single 95W port for two independent 90W-capable ports, a better fit if you're powering two separate high-draw devices from one cabinet location.\n\nBest for buyers powering two separate high-draw devices from a single compact DIN-rail unit in one cabinet.",
     "specs": [
       "2 ports, up to 90W each, 12-56VDC input",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rli1gI71L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01860MTNG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01860MTNG",
     "description": "This injector's listing specifically states NDAA and TAA compliance backed by 3 years of TRENDnet Manufacturer Protection, along with documented industrial EMS certifications including ESD protection up to 8kV air and surge protection up to 6kV on signal lines. Its IP50 rated housing and grounding point protect against external electrical surges in a control panel environment.\n\nCompared to the two higher-wattage picks above, this one's 30W ceiling suits standard cabinet-mounted devices rather than the highest-draw equipment, at roughly half the price.\n\nBest for buyers who need NDAA compliance and documented industrial EMS certifications for a standard 30W cabinet-mounted device.",
     "specs": [
       "30W, 802.3af/at, NDAA/TAA compliant",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vzNxiPxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D41XBXJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D41XBXJ4",
     "description": "This injector's listing specifically states support for both 11-48V DC input and 11-36V AC input, a broader power source flexibility than the DC-only picks in this comparison, boosting either to a regulated 48V PoE output. 3at PoE+, with a stated total power output of 60W combined.\n\nCompared to the 90W 2-port pick above, this one costs about $13 less for a lower per-port ceiling, a reasonable tradeoff if your two devices don't individually need more than 30W.\n\nBest for buyers who specifically need AC input flexibility alongside DC, powering two standard 30W devices from one compact unit.",
     "specs": [
       "2 ports, up to 30W each, 60W total",

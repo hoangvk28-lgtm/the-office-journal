@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qWc178oqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCZ56QNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCZ56QNL",
     "description": "INIU Portable Charger is the strongest all-around choice here. 30% Smaller, effortlessly portable: leveraging industry-first tinycell high-density battery technology, we’ve shrunk 20,000mAh into a frame 30% smaller than other power banks of the same capacity. 15 Mins faster with 45w charging: stop waiting and start exploring.\n\nWeighing this against Anker Power Bank, never forget your cable again with the built-in braided USB-C cable ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "30% Smaller, effortlessly portable",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31s+5kNtJFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXDXP8VR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXDXP8VR",
     "description": "Anker Power Bank is the premium option here, positioned above the rest on price. 87W power to share: distribute 87w across three devices, with a single device receiving up to 65w, to rapidly charge iphones, samsung phones. Utilize the built-in cable to elevate your iphone 15 pro to 58% or a macbook air to 52% in 30 minutes.\n\nSet next to INIU Portable Charger, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "87W power to share",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I0Ym5iexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9LH53B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9LH53B",
     "description": "Anker Zolo Power Bank, 20,000mAh 30W Portable Charger with Built-in USB-C is a strong alternative worth comparing directly against the top pick. 79 times, well suited to extended travel and long days. 30W two-way fast charging: charge quickly with 30w output and recharge just as fast with 20w input, keeping your devices ready in no time.\n\nSet next to INIU Portable Charger, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Go beyond",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BwswK+NvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8MWCL8T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8MWCL8T",
     "description": "45W Fast Charging Portable Charger is a strong alternative worth comparing directly against the top pick. Charge your phone 4 times: this portable charger features a new high-density polymer battery that provides 4 charges for iphone 15, freeing you from battery anxiety. 35% Smaller than devices with the same capacity: our power bank boasts a massive capacity of up to 20,000mAh, providing long-lasting power without feeling bulky at all.\n\nAgainst INIU Portable Charger, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Charges to 70% in 30 minutes",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NGDcnTEcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB86W481?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB86W481",
     "description": "INIU Laptop Power Bank is a strong alternative worth comparing directly against the top pick. Wallet-sized laptop power packs a massive 20,000mAh into a body smaller than a standard wallet. 65W triple-port charging fuel your entire setup.\n\nSide by side with INIU Portable Charger, the real difference worth noting is TSA-approved & 3-year warranty travel worldwide with confidence.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Wallet-sized laptop power packs a massive",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WC4TcBH6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G48J9RBZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G48J9RBZ",
     "description": "RONEGN Portable Charger with Built in Cable 20000mAh Fast Charging is the best-value option in this roundup, priced lowest without a real capability gap. 53lb, portability just like a lighter cell phone, easily slipped into any travel lover's pockets or bag.\n\nINIU Portable Charger is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Travel essentials portable charger with built in cables",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zOMTEIFBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9KZR2BB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9KZR2BB",
     "description": "Orfeika 20000mAh Power Bank is a strong alternative worth comparing directly against the top pick. Built-in 4 cables: includes 3 output cables and 1 input cable, letting you charge almost all devices, iphone, ipad, galaxy, other USB-C phones, tablets, and micro devices, without carrying extra cords or adapters. 73 lb, this 20000mAh portable power bank packs true long-lasting power in a compact design.\n\nAgainst INIU Portable Charger, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Double the capacity, just 35% heavier",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3117DmdGFSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2GS8ZLF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2GS8ZLF",
     "description": "5W Power Bank Built in Cable and Wall Plug is a strong alternative worth comparing directly against the top pick. This 20000mAh portable charger with foldable wall plug is essential travel gear. 5w fast charging, hitting 60% power in 30 mins on the move.\n\nSide by side with INIU Portable Charger, the real difference worth noting is compared with conventional 20000mAh power banks, our built-in battery cell pack is 30% more compact.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "20000mAh portable charger with foldable wall plug is essential travel gear",

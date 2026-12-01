@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FFGZjaabL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07MNFH1PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07MNFH1PX",
     "description": "A dual-protocol enclosure for NVMe PCIE and SATA M-Key/B+M SSDs in 2242/2260/2280 sizes, built around the RTL9210B controller for UASP/TRIM support at up to 10Gbps over USB-C, recommended specifically with USB-C Gen 2 or Thunderbolt 3 hosts for full speed.\n\nShips with two thermal pads, both USB-C and USB-A cables, and a screwdriver, plus a blue transfer-status indicator. The aluminum alloy shell handles heat dissipation while keeping the unit slim and portable.\n\nImproved RTL9210B chip for UASP and TRIM support. On price, it's actually priced above SSK NVMe/SATA Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Bus-powered only, no active cooling for sustained heavy loads.",
     "specs": [
       "10Gbps USB-C, RTL9210B chip",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Avn6nzlLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0892BK5L6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0892BK5L6",
     "description": "Aluminum alloy shell with a slim profile efficiently conducts heat away from the SSD, includes 2 thermal pads plus both USB-C and USB-A cables. A blue indicator shows transfer status clearly, bus-powered with no external adapter needed.\n\nOn the other side, No active cooling for sustained heavy workloads.",
     "specs": [
       "10Gbps NVMe / 6Gbps SATA dual protocol",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318tYLmC7cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097H7JZVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097H7JZVG",
     "description": "2 Gen 2, Thunderbolt 3 compatible.\n\nAluminum shell for heat dissipation and portability, ships with 2 thermal pads and both USB-C and USB-A cables. Tool-free, 100% no-screw SSD swaps with a blue transfer-status indicator.\n\nOn the other side, 10Gbps ceiling versus 40Gbps alternatives.",
     "specs": [
       "10Gbps USB-C 3.2 Gen 2, JMS583 chip",

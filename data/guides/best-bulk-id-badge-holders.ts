@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GduAIJk0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S95JXH4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S95JXH4",
     "description": "100 Pcs Clear Plastic Vertical Name Badge ID Card Holders is our overall pick in this lineup. 25\" (l*w); vertical style suitable for a lot id cards. Durable premium PVC material, wear-resistant and corrosion-resistant properties.\n\nSet next to 48pcs Retractable Badge Reels Multicolor Name ID Card Holder PU Leather, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "High clear transparency",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jjDCd3NBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7YY8TV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7YY8TV",
     "description": "48pcs Retractable Badge Reels Multicolor Name ID Card Holder PU Leather is a strong alternative worth comparing directly against the top pick. You will receive 48 badge holders in 12 vibrant colors. The teacher lanyard is made of high-quality PU material.\n\n100 Pcs Clear Plastic Vertical Name Badge ID Card Holders is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "You will receive 48 badge holders in 12 vibrant colors",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vw30P-cAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVR91RLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVR91RLD",
     "description": "Eaasty 40 Pcs Hard Plastic ID Badge Holder Vertical Slide Open Card Case is a strong alternative worth comparing directly against the top pick. You will receive 40 pieces of name tag holders; enough quantity can satisfy your daily needs and requirements and meet your replacement needs. Vertical badge holder is simple and easy to use, slide the back cover up to open easily, slide it down to close, easily attach or remove your badge or card.\n\n100 Pcs Clear Plastic Vertical Name Badge ID Card Holders covers similar ground, though plastic card holder is approx is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "What you will receive",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V-ixgYrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYGWJP45?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYGWJP45",
     "description": "20 Pack ID Badge Holder with Double-Sided Transparent Windows is a strong alternative worth comparing directly against the top pick. 12\" w, suitable for 2 standard size cards. You will receive 20 pack id card badge holders, enough for your daily use needs.\n\n100 Pcs Clear Plastic Vertical Name Badge ID Card Holders lands in a similar spot overall, but the deciding factor between the two is this badge holder is suitable for office workers, students, doctors and so on.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Plastic card protector measures approximately 4.33\" l x 2.76\" w",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416UhY1oG1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPLDG8D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPLDG8D9",
     "description": "300 Pack Name ID Badge Holder, Vertical Plastic Badge Holder for Lanyard is the premium option here, positioned above the rest on price. 7\" (l*w), which is suitable for most id cards. The vertical badge holder have 3 holes pre-punched that can be used for ropes/wires.\n\nThe name badge holder is made of premium PVC material, safe guaranteed, which is the main thing that distinguishes this pick from 100 Pcs Clear Plastic Vertical Name Badge ID Card Holders.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Outside dimensions 120 x 75 mm / 4.7\" x 3\"",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61XoHgYeP-S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ZMGRZ7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ZMGRZ7G",
     "description": "24 Sets Retractable Badge Reels Multicolor Name ID Card Holder is a strong alternative worth comparing directly against the top pick. You will get 24 pieces brightly colored id badge reels with card holders, 2 for each color and 12 colors in total; sufficient quantity can be shared with family and friends in addition to being applied by yourself.\n\n100 Pcs Clear Plastic Vertical Name Badge ID Card Holders is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Various colors",

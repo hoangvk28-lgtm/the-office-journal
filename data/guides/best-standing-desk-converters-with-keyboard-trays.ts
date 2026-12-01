@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "On price, it comes in below FITUEYES Height Adjustable Standing Desk 36 Inch Wide Sit to Stand Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify tray depth fits your specific keyboard and mouse combination.",
     "specs": [
       "32 inch platform, dual-tier with keyboard tray"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,550",
     "imageUrl": "https://m.media-amazon.com/images/I/51sPBSqTYXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCT6VS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCT6VS",
     "description": "A wider 36 inch two-tier design giving more room on both the monitor platform and keyboard tray levels.\n\nOn the other side, Higher price than the VIVO 32 inch top pick.",
     "specs": [
       "36 inch platform, dual-tier with keyboard tray"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41mkQi1Vv9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XVQ9YJN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XVQ9YJN",
     "description": "A larger 42 inch version of VIVO's proven two-tier design, sharing the same massive review pool for buyers who need more surface at both levels.\n\nOn the other side, Requires a larger desk footprint than the 32 inch tier.",
     "specs": [
       "42 inch platform, dual-tier with keyboard tray"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,412",
     "imageUrl": "https://m.media-amazon.com/images/I/51Z4mzo+NKS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B",
     "description": "A well-reviewed two-tier alternative at the 32 inch size, worth comparing directly against the VIVO top pick.",
     "specs": [
       "32 inch platform, dual-tier with keyboard tray"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,279",
     "imageUrl": "https://m.media-amazon.com/images/I/411LiqBlrgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTR12D3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTR12D3V",
     "description": "The only pick in this comparison with an explicitly retractable, slide-out keyboard tray rather than a fixed lower tier.\n\nOn the other side, Higher price than the fixed dual-tier alternatives.",
     "specs": [
       "45 inch platform, slide-out retractable keyboard tray"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "214",
     "imageUrl": "https://m.media-amazon.com/images/I/4145NueHmqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H3NH6W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H3NH6W",
     "description": "Combines a two-tier keyboard tray design with electric lift, useful for buyers who want both independent keyboard positioning and effortless height adjustment.\n\nOn the other side, Requires power outlet access, price premium over manual alternatives.",
     "specs": [
       "40 inch platform, dual-tier with keyboard tray, electric lift"

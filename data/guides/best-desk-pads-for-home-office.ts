@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "The Aothia 23.6 x 13.7-inch pad is the sensible starting point for a small desk: waterproof PU leather that wipes clean, with a non-slip back, for about $10 at the time of writing.\n\nIt fits a laptop and mouse, or a compact keyboard and mouse.\n\nIt is smaller than most pads here; the larger Aothia variant costs about $4 more.",
     "specs": [
       "Size: 23.6 x 13.7\"",
@@ -64,7 +64,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CF62OPpgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X",
     "description": "The YSAGi is a PU leather desk protector that also works as a large mouse pad and wipes clean.\n\nThe listing does not give dimensions; YSAGi sells several sizes and colors, three of which appear in this guide at $10 to $14, so choose by size.",
     "specs": [
       "Surface: PU leather",
@@ -91,7 +91,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4167ktE912L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5",
     "description": "The larger Aothia is the pick for a full keyboard and mouse setup: the same waterproof PU leather and non-slip back as the compact version, about 15.7 inches deep according to the listing, for about $14 at the time of writing.\n\nThe listing's width is truncated, so confirm the exact size when ordering.",
     "specs": [
       "Size: about 15.7\" deep (width not clear in listing)",
@@ -119,7 +119,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oQvh4OHlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B",
     "description": "This is another YSAGi PU leather desk protector listing with the same description, at about $14 at the time of writing, likely a different size or color.\n\nCheck the size before ordering.",
     "specs": [
       "Surface: PU leather",
@@ -145,7 +145,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zw8rzQFGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MVT9Y98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MVT9Y98",
     "description": "The DAWNTREES is the felt option: a 36 x 12-inch mat that is softer and quieter than PU leather and gives a warmer look.\n\nFelt absorbs liquids rather than repelling them, so spills need prompt attention.\n\nAt 12 inches deep it covers keyboard and mouse but not much more.",
     "specs": [
       "Size: 36 x 12\"",
@@ -172,7 +172,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fo7BZCr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFLJ1H8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFLJ1H8J",
     "description": "The iCasso floral mat is for a desk that doubles as decor: a 35.4 x 15.7-inch pink floral design with a lycra surface, large enough for keyboard, mouse and laptop.\n\nIt is the most expensive pad here at about $19 at the time of writing, and a fabric surface is less spill-resistant than PU.",
     "specs": [
       "Size: 35.4 x 15.7\"",
@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31g8oYEiMtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5H71DWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5H71DWY",
     "description": "This YSAGi listing is another variant of the same PU leather desk protector, at about $10 at the time of writing.\n\nIt duplicates the other YSAGi entries; choose whichever variant matches your size and color.",
     "specs": [
       "Surface: PU leather",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ik+melnsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ3B8Z5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ3B8Z5F",
     "description": "The Ralxion is the pick for a softer, playful look: a PU leather mat with scalloped piping around the edge, smooth enough for writing.\n\nIt costs about $14 at the time of writing. The listing describes a generous size but does not give dimensions.",
     "specs": [
       "Surface: PU leather",

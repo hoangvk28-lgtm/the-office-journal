@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WPVTUITbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1WZJX6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1WZJX6S",
     "description": "25 CHP brushless motor with Hall sensor control is rated for up to 15,000 hours of motor life, a specific durability figure none of the other picks in this comparison state. 3 inch deck provides 33% more stride space than standard walking pads, explicitly marketed for taller users.\n\nCompared to the Walking Pad 450lb pick below, this one supports slightly less weight at 400 lbs but adds a child lock safety feature and syncs with both Apple Health and Google Fit. 6 DB, louder than some picks in this tier but justified by the heavier-duty motor and frame.\n\nBest for buyers who want the most durable frame and a wider deck built for taller users.",
     "specs": [
       "400 lb capacity, 67.7 lb steel frame",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EqhydK5nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9K12HFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9K12HFP",
     "description": "This pad's steel frame supports up to 450 lbs, the highest stated weight capacity in this comparison, with a 9-level auto-incline system reaching 12% that automatically adjusts rather than requiring manual leg repositioning. 5HP motor runs whisper-quiet while pairing via Bluetooth for motivational music through a built-in speaker vent.\n\nCompared to the MERACH pick above, this one includes access to an independent FitYo App with 50+ coach-led courses and 100 scenic routes at no additional subscription cost, a comprehensive content library. A 3-year warranty backed by 24/7 real-person support exceeds the coverage typical at this tier.\n\nBest for buyers who want the highest weight capacity with automatic incline adjustment.",
     "specs": [
       "450 lb capacity, 9-level auto incline up to 12%",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jrK50+aVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6RJWDRC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6RJWDRC",
     "description": "This pad's app compatibility spans WELLFIT App, Kinomap, and Apple Health, plus voice control for adjusting speed remotely, a broader connectivity range than the other picks in this comparison. 0HP motor supports up to 350 lbs.\n\n45 inches thick for upright storage, a more compact folded profile than most picks in this tier. Its stability handlebar and non-slip belt are specifically marketed toward beginners, seniors, or anyone recovering from injury.\n\nBest for buyers who want voice control and broad app compatibility with beginner-friendly stability features.",
     "specs": [
       "350 lb capacity, 10% manual incline",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YYSPCg0IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBV9SF8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBV9SF8V",
     "description": "This pad's height-adjustable handlebar spans 35 to 43 inches, suiting users of different heights within the same household, and its 40x16 inch belt with 8 silicone shock absorbers plus 2 rubber pads provides substantial cushioning for its price. A folding desktop surface appears when the display screen is put down, adding workspace functionality.\n\nCompared to the three heavier-duty picks above, this one supports a lower 300 lb capacity, positioning it as the budget-conscious choice in this tier for buyers who don't need the highest weight ratings. 5 mph speed range with lifetime customer support backing a 1-year warranty.\n\nBest for buyers who want the lowest price in this tier with an adjustable handlebar for family use.",
     "specs": [
       "300 lb capacity, 35-43in adjustable handlebar",

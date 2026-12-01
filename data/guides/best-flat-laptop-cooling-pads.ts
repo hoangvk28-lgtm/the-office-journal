@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "45,172",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "On price, it's actually priced above TECKNET Laptop Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify exact height elevation against your typing preference.",
     "specs": [
       "Low-profile slim design"
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Explicitly marketed as slim and portable, covering a wide 12-17 inch laptop range with a low-angle profile.\n\n6\"-17\" Laptop Cooler Cooling Pad.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Explicitly slim, portable design",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/412Uv1YKYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ",
     "description": "7 height settings, including a flat/lowest position, so you can choose between a flat angle or slight elevation as needed.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Aluminum body",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51KmjcikP8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082SSJY2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082SSJY2C",
     "description": "Explicitly described as \"ultra slim\" with 6 fans, a flat profile despite the higher fan count.\n\nThe real tradeoff against that pick: No review history available yet on this specific listing.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Explicitly ultra-slim design",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41HgpVRGRnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C",
     "description": "The soft neoprene mat design is inherently flat, closer to a fabric surface than a raised plastic stand, from an established laptop-accessory brand.\n\nOn the other side, No review history available yet.",
     "specs": [
       "Soft neoprene mat, inherently flat",

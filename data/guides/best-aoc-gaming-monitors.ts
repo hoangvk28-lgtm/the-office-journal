@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m2FWmKdPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF5ZQWV6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF5ZQWV6",
     "description": "3ms 24G42HE is our overall pick in this lineup. 8′′ viewable) aoc gaming monitor delivers crisp full HD visuals. Lightning-fast 200hz refresh rate and rapid 1ms mprt response time lets you target moving opponents with precision.\n\nThe gap between this and AOC 27\" Gaming Monitor QHD 240Hz QD OLED NVIDIA G-SYNC Compatible Q27GAZDV isn't in the essentials, it shows up in this sleek gaming monitor is frameless on three sides, so you get minimal bezel distraction.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Sharp clarity",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PyW4ato0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT2JP76J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT2JP76J",
     "description": "AOC 27\" Gaming Monitor QHD 240Hz QD OLED NVIDIA G-SYNC Compatible Q27GAZDV is the priciest pick in this lineup. Experience true blacks and infinite contrast with advanced qd-oled panel, delivering ultra-vivid colors (147% srgb / 110% dci-p3) for immersive gaming and content. 03ms response time, reducing motion blur and ghosting for competitive gaming.\n\n3ms 24G42HE is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience true blacks and infinite contrast with advanced qd-oled panel",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ok7ETYiWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN5KBW87?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN5KBW87",
     "description": "3ms HDR is a strong alternative worth comparing directly against the top pick. 34\" Ultrawide wqhd curved display immerse yourself in a 34-inch ultrawide 21:9 display with sharp 3440x1440 wqhd resolution and a 1500r curved va panel for panoramic gaming and multitasking. 0, ideal for fast-paced PC gaming.\n\n3ms 24G42HE, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "34\" Ultrawide wqhd curved display immerse yourself",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WBJE89F5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5FP39MK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5FP39MK",
     "description": "3ms HDR is a strong alternative worth comparing directly against the top pick. The 27\" aoc c27g4h2 features a 1500r curvature for an immersive gaming experience, enhancing your field of vision and minimizing eye strain. 3ms (mprt) response time, this monitor delivers ultra-smooth visuals, well suited to competitive gaming and fast-paced action.\n\n3ms 24G42HE, both cover the basics equally well, what actually separates them is adjust the monitor with ease using its tilt, swivel, and height adjustment options.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Curved gaming excellence",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XgDaElikL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8ZJKPWC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8ZJKPWC",
     "description": "AOC 27 Inch Gaming Monitor QHD 180Hz Mini-LED HDR1000 is a strong alternative worth comparing directly against the top pick. Witness virtual worlds come to life on a stunning va panel equipped with state-of-the-art mini-LED backlight technology and 336 individual dimming zones that produce true blacks and brighter whites. With panel resolution 2560x1440, this monitor boasts a pixel density that delivers brilliantly sharp images with the finest details.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Witness virtual worlds come to life on a stunning",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414snkWSUpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ4QJY65?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ4QJY65",
     "description": "5ms HDR is a strong alternative worth comparing directly against the top pick. 4) and rapid 1ms mprt response time lets you target moving opponents with precision, putting you ahead of the game.\n\n3ms 24G42HE, the real difference worth noting is 1500R curved monitor wraps around your vision for an immersive gaming experience.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "24\" Aoc gaming g42 series monitor with 1920x1080",

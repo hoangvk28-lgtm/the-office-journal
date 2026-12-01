@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TACmxxIGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCBB2YTR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCBB2YTR",
     "description": "Anker Laptop Power Bank is the top pick in this comparison. 25,000mAh for long-haul power: tackle week-long trips or extended camping with 25,000mAh capacity and ultra-fast recharge speeds for the power bank when used with a 100w or higher charger. 98 ft cable that doubles as a durable carrying strap capable of enduring more than 20,000 bends.\n\nAgainst Anker Power Bank, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Triple 100w USB-C ports for multi-device charging: ideal for laptop users",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31s+5kNtJFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXDXP8VR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXDXP8VR",
     "description": "Anker Power Bank is a strong alternative worth comparing directly against the top pick. 87W power to share: distribute 87w across three devices, with a single device receiving up to 65w, to rapidly charge iphones, samsung phones. Utilize the built-in cable to elevate your iphone 15 pro to 58% or a macbook air to 52% in 30 minutes.\n\nSet next to Anker Laptop Power Bank, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "87W power to share",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qFmYH0WXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7DKJ75M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7DKJ75M",
     "description": "Anker MagGo Power Bank is a strong alternative worth comparing directly against the top pick. 09 inches, this 10,000mAh Anker power bank delivers exceptional portability without compromising power capacity. Equipped with a 15w max Qi wireless charging pad and a 30w max USB-C port, you can effortlessly charge your devices at home or on the go.\n\nAgainst Anker Laptop Power Bank, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Slim and portable",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MR83Q19kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F66LNB8D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F66LNB8D",
     "description": "Anker Prime Power Bank is the top-tier pick in this comparison. 300W total output power: offers 300w max output across two USB-C and one USB-a port, keeping two macbook pros running at full speed. 140W max fast charging: delivers up to 140w high-speed output for fast laptop charging when connected to a 5a cable.\n\nSet next to Anker Laptop Power Bank, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "300W total output power: offers 300w max output across two USB-C and one USB-a port",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HplclDEnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGKWTQQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGKWTQQC",
     "description": "Anker Nano Power Bank is a strong alternative worth comparing directly against the top pick. Features a 10,000mAh capacity, 45w max fast charging, pass-through technology, a smart display, and 24/7 battery protection for safe, efficient power.\n\nAgainst Anker Laptop Power Bank, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Your go-to power solution",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fI2LoydCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B466YTT3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B466YTT3",
     "description": "Anker 622 Magnetic Power Bank is the most affordable pick here that still clears the capability floor for this category.\n\nAnker Laptop Power Bank is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Power without the bulk",

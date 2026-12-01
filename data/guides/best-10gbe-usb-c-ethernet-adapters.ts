@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AAHil5qUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBLFTWW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBLFTWW",
     "description": "The aluminum housing doubles as a heatsink and runs warm during sustained transfers, which Sabrent says is normal for 10GbE. Supports Wake-on-LAN and PXE boot, with jumbo frames and receive-buffer tuning available for maximum throughput.",
     "specs": [
       "True 10GbE, requires Thunderbolt 3/4/5 or USB4",
@@ -152,7 +152,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fiXhBRCvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1WJFR5V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1WJFR5V",
     "description": "Built around the Realtek RTL8159 USB 10G controller specifically to address the heat concerns common with other 10GbE adapters, with an integrated thermal silicone pad and heat sink.\n\nCable Matters is transparent that real-world Windows throughput is typically ~7Gbps and macOS may report only a 5Gb link rate depending on the Mac model, rather than overselling the theoretical 10Gbps link rate.",
     "specs": [
       "10G/5G/2.5G/1G/100M auto-negotiation via RTL8159",
@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LRJYlKP9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY4RVJNM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY4RVJNM",
     "description": "Built on the same RTL8159 chipset as Cable Matters' 10G adapter for low heat and stable 10Gbps speeds, but explicitly requires a driver install on Windows to unlock full speed, without it, speed is capped at 100Mbps.\n\n1 ports cap at 5Gbps. Auto-negotiates across 5 speed tiers with a premium aluminum heatsink housing.",
     "specs": [
       "10G via RTL8159, requires driver on Windows",
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ow329LAnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJ7J8DR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJ7J8DR",
     "description": "Built specifically for USB4 and Thunderbolt 3/4/5, using the AQC113-B1 chipset from Marvell (AQtion) for consistent throughput and low latency under heavy workloads, with macOS including native drivers.\n\n0, or with mobile phones or tablets. Windows and Linux require manual driver installation with instructions included.",
     "specs": [
       "10Gbps via AQC113-B1 (Marvell AQtion) chip",

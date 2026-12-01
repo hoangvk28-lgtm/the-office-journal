@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lYKHyhWtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D35VVY13?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D35VVY13",
     "description": "Generic Pediatric Vital Signs & Developmental Milestones Horizontal Badge Card is our overall pick in this lineup. Pediatric vital signs & developmental milestones horizontal badge card. Edge-to-edge printing on standard cr-80.\n\nWeighing this against KINGSUM Vertical ID Badge Holders Sealable Waterproof Clear Plastic Holder, plastic PVC card bank card size and same material ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Pediatric vital signs & developmental milestones horizontal badge card",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Foo+B2Z7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0888QJYKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0888QJYKM",
     "description": "KINGSUM Vertical ID Badge Holders Sealable Waterproof Clear Plastic Holder is a strong alternative worth comparing directly against the top pick.\n\nSet next to Generic Pediatric Vital Signs & Developmental Milestones Horizontal Badge Card, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Waterproof, durable, reusable",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417mS07AVrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HCCLWGL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HCCLWGL",
     "description": "Extra Thick Horizontal ID Card Name Tag Badge Holder with Waterproof Type is a strong alternative worth comparing directly against the top pick. Excellent resealable design ensures your cards stay dry and will not be damaged.\n\nSet next to Generic Pediatric Vital Signs & Developmental Milestones Horizontal Badge Card, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Inside of holder is 2.36.\" (height) x 3.74.\" (length)",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YFAj4kf9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5YZNQCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5YZNQCR",
     "description": "Uniclife 3 Pack Sliding Vertical Badge Holders for Office School IDs is a strong alternative worth comparing directly against the top pick. Easy to open the case by sliding the back cover up and close the case by sliding it down. Ideal for displaying your id card due to its clear front window.\n\nGeneric Pediatric Vital Signs & Developmental Milestones Horizontal Badge Card covers similar ground, though handy to attach it to a retractable badge reel, lanyard or flat strap through the middle slot is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "3.4\" L x 2.2\" w",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pfy+CzJfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GWZT21T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GWZT21T",
     "description": "Pawfly 2 Pack Vertical 2-Card Badge Holders for Office School IDs is a strong alternative worth comparing directly against the top pick. Thumb slot design allows you to slide cards up and remove easily. Top-load design is convenient to replace or attach to lanyard, badge reels, etc.\n\nGeneric Pediatric Vital Signs & Developmental Milestones Horizontal Badge Card lands in a similar spot overall, but the deciding factor between the two is it accommodates 2 standard credit cards sized 3-3/8 h by 2-3/8 w inch vertical id badges.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Easy to access",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gyvCo3TyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08V8P26KP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08V8P26KP",
     "description": "KINGSUM 6Pcs Horizontal Badge Holders Sealable Waterproof Clear Plastic Name is a strong alternative worth comparing directly against the top pick. Easy to use lanyard (not included) to assemble: no frustration!\n\nThe gap between this and Generic Pediatric Vital Signs & Developmental Milestones Horizontal Badge Card isn't in the essentials, it shows up in purchase badge holder / lanyard sets to avoid the frustration of buying unmatched holders.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Waterproof, durable, reusable",

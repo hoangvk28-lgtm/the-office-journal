@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4131yLyXeiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Y52L628?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Y52L628",
     "description": "5 inch screen comes as a 2-pack at a very low price for buyers wanting a spare or a second location.\n\nOn price, it comes in below LCD Writing Tablet Colorful 10 Inch Electronic Graphics Doodle Board eWriter Drawing Pad with Memory Lock Kids & Adults Home School Office Handwriting Tablet Gifts, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.5 inch screen, 2-pack",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41N90PNPrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26",
     "description": "Includes a memory lock button and a colorful design suited to both kids and adults, at a very low price point for a single unit.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.5 inch colorful screen",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/418AwO5D98L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WLNFZMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WLNFZMC",
     "description": "Marketed as both a portable doodle board and an office or home whiteboard substitute, giving it flexibility across use cases at a low price.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.5 inch screen",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mW8eNlhfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08R6R26VR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08R6R26VR",
     "description": "The same TIQUS 2-pack with a memory lock button, offered here in a plain black finish for buyers who prefer a more professional look than the light blue version.\n\n5 Inch Electronic Writing Drawing Pad Portable Doodle Board Gifts for Kids Office Memo Home Whiteboard Black. The real tradeoff against that pick: Memory lock does not save content digitally.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.5 inch screen, 2-pack",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51jPUgM+wnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MM1WRBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MM1WRBC",
     "description": "5 inch LCD technology as the adult-marketed versions at a similar price point.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.5 inch screen, 2-pack",
@@ -338,7 +338,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/414azQpnahL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01NBM0YY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01NBM0YY2",
     "description": "5 inch office and kitchen memo board with a lock function, plus a lanyard for hanging in a fixed spot.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "8.5 inch office memo board design",
@@ -368,7 +368,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41rlng9T3yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01IB1HIY0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01IB1HIY0",
     "description": "5 inch NEWYES memo board design with a lock function and lanyard, offered in blue for buyers who want a different color option.\n\n5 Inches LCD Writing Tablet with Lock Function Office Whiteboard Bulletin Board Kitchen Memo Notice Fridge Board Magnetic Daily Planner Gifts for Kids isn't directly comparable here. The real tradeoff against that pick: Verify magnetic backing strength before relying on it.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "8.5 inch office memo board design",

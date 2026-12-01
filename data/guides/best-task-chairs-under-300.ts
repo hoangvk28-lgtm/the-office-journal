@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FqKKYOnUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS5S6P57?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS5S6P57",
     "description": "FLEXISPOT ErgoX Premium Ergonomic Office Chair Black FM-FT is the strongest all-around choice here. 4\"), and tilt functions to ensure a fit for users between 5'1\" and 6'2\", max weight limit 400lbs. Dynamic lumbar support, 5-level adjustable back, a 3D adjustable headrest, nap footrest and tilt provide superior back and neck support for long hours.\n\nAgainst Ergonomic Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Customizable comfort",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417QhPHF8KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR",
     "description": "Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. The lumbar support of molents office chair can be adjusted up and down, forward and backward to deliver tailored support for your lower back. Molents ergonomic office chair with 3D adjustable armrests offer tailored support for your arms and shoulders, reducing strain and enhancing comfort throughout the workday.\n\nAgainst FLEXISPOT ErgoX Premium Ergonomic Office Chair Black FM-FT, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Adjustable lumbar support",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411wlpMNg+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS",
     "description": "Marsail Ergonomic Office Chair: Office Desk Chair with High Back Mesh is a strong alternative worth comparing directly against the top pick. Customized chairs, featuring with an adjustable 2D headrest, backrest with 90° to 120° recline, and 3D adjustable armrests for multiple work postures at will and discover unparalleled comfort throughout the workday. 16\" up & down to precisely match your height and body shape, providing tailored comfort and promoting optimal sitting posture.\n\nAgainst FLEXISPOT ErgoX Premium Ergonomic Office Chair Black FM-FT, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Fully adjustable office chair",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SEZwyqJLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00OCSNMO2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00OCSNMO2",
     "description": "Staples Hyken Ergonomic Mesh Task Chair is a strong alternative worth comparing directly against the top pick. Adjust seat height, arm position, and reclining resistance, allowing you to tailor this ergonomic office chair for office to your ideal seating position for focused work or gaming. The high-back design features mesh office chair back support upholstery that promotes excellent airflow, keeping you cool and comfortable even during long work or gaming sessions.\n\nAgainst FLEXISPOT ErgoX Premium Ergonomic Office Chair Black FM-FT, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Customize your ideal seat",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b4JMojCoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ",
     "description": "Furmax Office Executive Chair High Back Adjustable Managerial Home Desk Chair is the best-value option in this roundup, priced lowest without a real capability gap. Engineered for all-day comfort and rock-solid support, our executive office chair features a reinforced frame and a heavy-duty, 4-level gas lift. Smooth 360° swivel & adjustable tilt: work, relax, or refocus, all without leaving your seat.\n\nFLEXISPOT ErgoX Premium Ergonomic Office Chair Black FM-FT is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic office chair",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vol3hLXOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH3P8KGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH3P8KGT",
     "description": "ELABEST Ergonomic Mesh Office Chair, Comfy Computer Desk Chair is a strong alternative worth comparing directly against the top pick. Unlike standard single-layer mesh that loses shape, our bionic-curve backrest mimics your spine's natural shape with an adjustable lumbar support. Specifically engineered for professionals who spend all day typing and coding, this mesh computer chair's \"golden triangle\" back structure provides stable, targeted support for your shoulders and upper back.\n\nThe gap between this and FLEXISPOT ErgoX Premium Ergonomic Office Chair Black FM-FT isn't in the essentials, it shows up in stay cool and focused with a full-mesh seat that actively prevents heat buildup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Unlike standard single-layer mesh that loses shape",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41g4u+LqoLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BD7Z94ZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BD7Z94ZQ",
     "description": "COLAMY High Back Executive Office Chair is a strong alternative worth comparing directly against the top pick. Unlike standard chairs with fixed padding that barely touches your back, this ergonomic office chair features a built-in inflatable airbag system. Stop worrying about your chair not fitting under your desk.\n\nFLEXISPOT ErgoX Premium Ergonomic Office Chair Black FM-FT covers similar ground, though don't settle for cheap PU leather that peels within months is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Customizable inflatable lumbar support",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M9tD9XrhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B66JRT4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B66JRT4T",
     "description": "STIL Office Chair is a strong alternative worth comparing directly against the top pick. This office chair features a large and adjustable lumbar support cushion filled with thick sponge to cradle your lower back and help you maintain a comfortable posture for long hours of work. The armrests of this desk chair can be flipped up 90° to fit different needs and save space.\n\nAgainst FLEXISPOT ErgoX Premium Ergonomic Office Chair Black FM-FT, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Enhanced lumbar support",

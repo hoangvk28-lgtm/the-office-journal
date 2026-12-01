@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413IXwsIORL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCNR1T1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCNR1T1L",
     "description": "This wall tap combines 4 grounded three-prong outlets with 4 polarized two-prong outlets, an 8-outlet total more than most wall taps at this price, plus 2 USB-C ports and 1 USB-A port delivering 15W/3A shared for simultaneous device charging. Its adapter-spaced, side-access outlet layout keeps bulky plugs from blocking each other.\n\nIts 1,140 joule protection rating is backed by an integrated circuit breaker with reset switch, and ETL safety certification comes with a limited-lifetime replacement plan and a substantial $100,000 connected equipment policy, the highest documented coverage in this comparison.\n\nBest for buyers who want the most outlets, built-in USB charging, and the highest documented equipment warranty in one wall tap.",
     "specs": [
       "8 outlets (4 grounded, 4 polarized), 2 USB-C + 1 USB-A",
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3148JhvbR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP",
     "description": "This corded strip's 4000 joule surge protection rating is dramatically higher than any wall tap in this comparison, a different tier of raw protection capacity for buyers with expensive electronics to safeguard. Its 12 outlets and 8-foot extension cord let it reach devices spread across a desk or entertainment center rather than clustering directly at the wall.\n\nIts 15 amp circuit breaker and PC flame-retardant material add safety margin, and safety shutters help prevent incorrect outlet use, a genuine household safety consideration if children are around. The back keyhole wall mount adds installation flexibility beyond simply setting it on a desk.\n\nBest for buyers who want the highest raw joule rating in this comparison paired with a long reach.",
     "specs": [
       "12 outlets, 4000J surge protection, 8 ft cord",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aaewOvy4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000UD4LIY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000UD4LIY",
     "description": "This strip's 900 joule surge protection is UL Certified under both UL 1363 and UL 1449, a more comprehensive documented safety standard than a single-certification competitor, and it also filters out disruptive EMI/RFI line noise that can harm sensitive electronics. Its lighted on/off switch offers one-touch control, and a 15A resettable breaker cuts power if protection ever fails.\n\nIts fire-retardant ABS housing adds durability, and the 6-foot extension cord with rear keyhole mounting slots supports placement on walls, under desks, or any flat surface. Eaton backs the purchase with a Lifetime Limited Manufacturer's Warranty and a $20,000 Ultimate Connected Equipment insurance policy.\n\nBest for buyers who want dual UL certification and a documented lifetime warranty at a lower price than the pricier picks in this comparison.",
     "specs": [
       "6 outlets, 900J surge protection, UL 1363 & 1449 certified",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lMNAGQ53L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001Q3MA76?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001Q3MA76",
     "description": "This wall tap plugs directly into a standard NEMA 5-15R outlet with no cord at all, providing 6 outlets and 540 joules of surge protection while conforming to UL 1449 safety standards. A diagnostic LED confirms protection status, and automatic shutoff cuts power to the outlets if the protection circuit is ever compromised.\n\nIts compact, cordless design triples the available outlets over a standard duplex receptacle without adding any cable clutter, making it well-suited to kitchen counters, living rooms, or home offices where floor space is limited. Eaton backs it with a Lifetime Limited Warranty and $10,000 Ultimate Lifetime Insurance.\n\nBest for buyers who want a cordless wall tap design with a documented lifetime warranty at this price.",
     "specs": [
       "6 outlets, 540J surge protection, no cord",

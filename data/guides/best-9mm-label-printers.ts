@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YvSy1QeUS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G1YLR3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G1YLR3C",
     "description": "Brother Genuine P-touch PTH111 P-Touch Pro Label Maker is our overall pick in this lineup. A total workspace labeling solution. Cable wrap, cable flag, faceplate and serialize one-touch keys simplify electrical cable labeling needs.\n\nLines and preview your labels before printing, a detail worth checking closely before choosing between this and Brother P-Touch PT-N10 Personal Handheld Label Maker.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Total workspace labeling solution",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CG+90KFwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFFNMZ1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFFNMZ1X",
     "description": "Brother P-Touch PT-N10 Personal Handheld Label Maker is a strong alternative worth comparing directly against the top pick. Portable, battery operated, user-friendly handheld label maker ideal for dorm rooms, student life and traveling; a compact solution to identify belongings, create reminders, and express yourself. Pre-loaded with 3 fonts in 6 font styles including underline and italic, 10 frames, 200 symbols; prints up to two lines of text with a combined height of 7mm.\n\nBrother Genuine P-touch PTH111 P-Touch Pro Label Maker is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Customize, organize and optimize your labeling game",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qBTda2FlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYL6ZN3Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYL6ZN3Z",
     "description": "EazeID Label Maker Embossing is the most affordable pick here that still clears the capability floor for this category. Remember those cute 3D effcet 3/8 inch 9mm embossing label tapes you used to make for everything as a kid? Embossing starter kit with 48 characters : complete eazeid manual embossing label maker starter kit includes, a-z letters, 0-9 numbers and symbols (!\n\nSet next to Brother Genuine P-touch PTH111 P-Touch Pro Label Maker, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vintage retro label maker",

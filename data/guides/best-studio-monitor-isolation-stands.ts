@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p79Ls4cCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CVXRXSPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CVXRXSPG",
     "description": "Liquid Stands Studio Monitor Sound Isolation Pads for Speakers 5\" High-Density is the top pick in this comparison. Elevate your studio monitors to the ideal listening height, ensuring accurate audio representation using this isolation pad for an angled speaker stand. Made from high-quality light black foam with a density of 50kg/m³, this speaker wedge provides stability and support for your valuable studio equipment.\n\nFeatures a non-slip surface with 5 adjustable angles(0°，-5°，10°，-10°，5°) to keep your monitors securely in place, reducing the risk of accidental displacement, a detail worth checking closely before choosing between this and Liquid Stands Studio Monitor Sound Isolation Pads for Speakers 6\"-8\".\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "Improve listening position",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ke-p36QtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CVXHK4JL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CVXHK4JL",
     "description": "Liquid Stands Studio Monitor Sound Isolation Pads for Speakers 6\"-8\" is a strong alternative worth comparing directly against the top pick. Elevate your studio monitors to the ideal listening height, ensuring accurate audio representation using this isolation pad for an angled speaker stand. Made from high-quality light black foam with a density of 50kg/m³, this speaker wedge provides stability and support for your valuable studio equipment.\n\nLiquid Stands Studio Monitor Sound Isolation Pads for Speakers 5\" High-Density covers similar ground, though features a non-slip surface with 5 adjustable angles(0°，-5°，10°，-10°，5°) to keep your monitors securely in place, reducing the risk of accidental displacement is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "Improve listening position",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318pa8b-gOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVL8Q5CR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVL8Q5CR",
     "description": "9\" Base Floor Speaker Stands is a strong alternative worth comparing directly against the top pick. The 9x9 inch top plate provides ample support for a wide range of speakers. 3\" triangular base ensures balanced weight distribution and a secure foundation for all your speakers, supporting up to 88 lbs/40 kg.\n\nOur stands include dual-purpose feet with interchangeable rubber pads and metal nails, which is the main thing that distinguishes this pick from Liquid Stands Studio Monitor Sound Isolation Pads for Speakers 5\" High-Density.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "9x9 inch top plate provides ample support",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RCFyGC6pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08J7QWJ91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08J7QWJ91",
     "description": "PERLESMITH Universal Speaker Stands for Surround Sound -Height Adjustable is a strong alternative worth comparing directly against the top pick. 5\" to 9\", making it compatible with most small bookshelf and satellite speakers up to 11 lbs. 59\" w cable hole for routing wires through the hollow poles for a clean look.\n\nMade from solid steel with a wide base and 20% deeper threaded hole connections, this surround sound speaker stand delivers a rock-solid foundation to keep your speaker secure and balanced, which is the main thing that distinguishes this pick from Liquid Stands Studio Monitor Sound Isolation Pads for Speakers 5\" High-Density.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "Wide compatibility",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RahccHBlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GBVVXPG4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GBVVXPG4",
     "description": "Vondynote Pair Studio Monitor Stands 31\"-50\" Floor Monitor Speaker Stands is the priciest pick in this lineup. 9\"x9\" top plate fits most speakers and monitors. Keep cables neatly tucked away inside the main column, no more tangles or clutter.\n\nThe gap between this and Liquid Stands Studio Monitor Sound Isolation Pads for Speakers 5\" High-Density isn't in the essentials, it shows up in choose from 4 height settings between 31\"/80 cm and 50\"/126 cm, then lock it in tight.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "9\"x9\" top plate fits most speakers",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LJ9tc4xuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CVXT7C2D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CVXT7C2D",
     "description": "5\" is the most affordable pick here that still clears the capability floor for this category. Elevate your studio monitors to the ideal listening height, ensuring accurate audio representation using this isolation pad for an angled speaker stand. Made from high-quality light black foam with a density of 50kg/m³, this speaker wedge provides stability and support for your valuable studio equipment.\n\nFeatures a non-slip surface with 5 adjustable angles(0°，-5°，10°，-10°，5°) to keep your monitors securely in place, reducing the risk of accidental displacement, a detail worth checking closely before choosing between this and Liquid Stands Studio Monitor Sound Isolation Pads for Speakers 5\" High-Density.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "Improve listening position",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aRuFszugL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0757LTZJJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0757LTZJJ",
     "description": "Sound Addicted - Studio Monitor Isolation Pads for 5 Inch Monitors is a strong alternative worth comparing directly against the top pick. Smpad 5 is made out of the highest quality acoustical foam (50kg/m^3 density). 6'' inch (w x d x h).\n\nEvery pack comes complete with two pads, one for each of your left and right speakers, a detail worth checking closely before choosing between this and Liquid Stands Studio Monitor Sound Isolation Pads for Speakers 5\" High-Density.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "Smpad 5 is made",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319RSEseLoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK15GTPY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK15GTPY",
     "description": "Heavy Duty Studio Monitor Stand Pair for Yamaha HS5/HS7/HS8 is a strong alternative worth comparing directly against the top pick. Wide fit for 5-11 in studio monitors - the studio monitor stands wiht adjustable side-clamp tray fits for studio monitors from 5\" to 11\" wide. 5 in tool-free height adjustment - the adjustable studio monitor stands can raise your speakers to a better listening position for home studio, desktop mixing, gaming or home theater setups.\n\n2\" w, help route power cords and audio cables down the stand for a cleaner setup, a detail worth checking closely before choosing between this and Liquid Stands Studio Monitor Sound Isolation Pads for Speakers 5\" High-Density.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "Wide fit for 5-11 in studio monitors",

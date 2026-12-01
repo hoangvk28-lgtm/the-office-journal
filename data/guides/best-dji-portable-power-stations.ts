@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316qDSmExmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD9Z5F3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD9Z5F3S",
     "description": "A stated 99% appliance compatibility runs kettles, cookers, projectors, and drills, and this recharges to 80% in a fast 37 minutes. Sub-nano coating and flame-retardant housing ensure safety in harsh environments with a documented 10-year lifespan, and 26dB operation is quiet enough for undisturbed RV or camper van sleep.\n\nDual 140W USB-C ports (280W total) are documented 40% more than typical dual 100W setups, useful for content creators charging multiple devices at speed. SDC Super Fast Charging supports select DJI drone batteries, enabling takeoff in 30 minutes, and a 10ms UPS switch, twice as fast as the original Power 1000, comes backed by a 5-year warranty. Note MPPT and car charging modules require a separately purchased adapter.",
     "specs": [
       "1024Wh, 37-min 80% charge",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TnNxERD0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR9WYXN1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR9WYXN1",
     "description": "This shares the same 1024Wh capacity, 37-minute 80% charge, and dual 140W USB-C ports as the standard DJI Power 1000 V2, but bundles a genuine protective storage bag, real added value for travel, camping, or outdoor use without a separate purchase. The same sub-nano coating and flame-retardant housing back a documented 10-year lifespan.\n\nThe warranty here starts at 3 years but extends to 5 years with quick registration, worth completing promptly after purchase. SDC Super Fast Charging for compatible DJI drone batteries and the same 10ms UPS switch, twice as fast as the original Power 1000, carry over from the base model, with the same MPPT/car charging adapter caveat applying.",
     "specs": [
       "1024Wh, includes protective storage bag",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41x1DfVX7VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2MFBDZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2MFBDZL",
     "description": "This variant shares the identical 1024Wh capacity, 99% appliance compatibility, and 37-minute 80% recharge as DJI's other Power 1000 V2 listings, with the same sub-nano coating and flame-retardant housing backing a documented 10-year lifespan across harsh environments. Operation stays as quiet as 26dB for undisturbed RV or camper van nights.\n\nDual 140W USB-C ports deliver a documented 40% more power than typical dual 100W setups, and the same 10ms UPS switch, twice as fast as the original Power 1000, keeps devices running through outages. This listing specifically documents up to a full 5-year warranty, and the same MPPT/car charging adapter requirement applies as with other Power 1000 V2 variants.",
     "specs": [
       "1024Wh, 37-min 80% charge, 26dB",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VnwUic6qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ5RYBWW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ5RYBWW",
     "description": "This original Power 1000 delivers a genuine 2200W max continuous output, handling high-watt appliances like outdoor camping equipment and power tools for DIY projects. 35 hours even in remote outdoor locations.\n\nAn LFP battery offers up to 4000 cycles and roughly a 10-year service life, with DJI's BMS preventing over-current, over-voltage, and over-discharge, backed by 26 SGS product test certifications. Operation stays as low as 23dB during recharging, quieter than most household refrigerators, having passed five separate SGS noise-level tests, and a 5-year warranty ships standard by default rather than requiring registration.",
     "specs": [
       "1024Wh, 2200W max continuous",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xyTUiOmSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBRD1B8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBRD1B8C",
     "description": "A documented 99% appliance compatibility covers kettles, cookers, and impact drills, and 55-minute 0-80% recharge is fast for 2048Wh. Sub-nano coating and flame-retardant housing back safety even in wet, rugged outdoor conditions, with a 30dB noise floor for undisturbed RV nights.\n\n5kWh (batteries sold separately) covers 4-6 days of essential home devices during extended outages. Fifteen ports include dual full SDC ports, and a 10ms UPS switch, twice as fast as the original Power 1000, keeps devices running through outages. Note MPPT and car charging modules require a separate compatible adapter, not built in.",
     "specs": [
       "2048Wh, expandable to 22.5kWh",

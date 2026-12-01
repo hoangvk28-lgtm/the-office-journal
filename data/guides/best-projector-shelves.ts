@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/219MKg2jszL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8ZCJTQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8ZCJTQG",
     "description": "AREAJD Black White Small Mini Projector Shelf for Wall is the top pick in this comparison. Away from the room looks tacky.\n\nSide by side with YiePhiot Mini Ceiling Wall Projector Mount Stand 175mm, the real difference worth noting is usually lower installation costs.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Fit for projectors below 11.7*7.87 inch",
@@ -233,7 +233,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RBEXTRI7S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WZM2GHH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WZM2GHH",
     "description": "YiePhiot Mini Ceiling Wall Projector Mount Stand 175mm is the most affordable pick here that still clears the capability floor for this category. J, dbpower, anker, vankyo, aaxa, jinhoo, pvo, tmy, auking and most other mini projector.\n\nSet next to AREAJD Black White Small Mini Projector Shelf for Wall, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "Projector holder compatible with qkk, dr.j, dbpower"
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412TG-dCbwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL658LST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL658LST",
     "description": "WALI 2 Tier Floating TV Wall Shelf for Projector is a strong alternative worth comparing directly against the top pick. 59 inches thick), supports max weight of up to 10kg (22 lbs). Walnut brown floating media shelf is equipped with two wire holes on both sides, facilitating organized placement and management of equipment wires.\n\nSide by side with AREAJD Black White Small Mini Projector Shelf for Wall, the real difference worth noting is elevate your entertainment system with this elegant floating shelf, featuring adjustable height options to liberate floor space and enhance the overall aesthetic.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Enhanced features",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pR4XEq9AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSDW28LV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSDW28LV",
     "description": "2\" x 11\"(L*W), Router Wall Mount Floating is a strong alternative worth comparing directly against the top pick. Make messy projector, router tidy. 3\" x 11\" (l* h * d), there is enough space to place the router, modem, power strip.\n\nMultiple routing holes，convenient to organize wires and cable, a detail worth checking closely before choosing between this and AREAJD Black White Small Mini Projector Shelf for Wall.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "Projector router,modem shelf",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Fongvi9kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D25Z7C8Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D25Z7C8Y",
     "description": "PUTORSEN Adjustable Projector Ceiling Mount, Universal Projector Shelf for is the priciest pick in this lineup. Putorsen projector ceiling mount is compatible with most manual or spectrum projector screens, also can be used to hold a video camera, laptop, or other electronic device. 65\" from the ceiling to allow ideal placement for customized viewing.\n\nAREAJD Black White Small Mini Projector Shelf for Wall covers similar ground, though step-by-step instructions and hardware are provided for smooth assembly and installation is what tips the choice one way or the other.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Versatile application",
@@ -342,7 +342,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413xDLy6fIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFB1BKDM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFB1BKDM",
     "description": "PUTORSEN Adjustable Projector Ceiling Mount is a strong alternative worth comparing directly against the top pick. Putorsen projector ceiling mount is compatible with most manual or spectrum projector screens, also can be used to hold a video camera, laptop, or other electronic device. 65\" from the ceiling to allow ideal placement for customized viewing.\n\nStep-by-step instructions and hardware are provided for smooth assembly and installation, which is the main thing that distinguishes this pick from AREAJD Black White Small Mini Projector Shelf for Wall.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "Versatile application",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31UR1T0PC8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL6335WY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL6335WY",
     "description": "WALI 1 Tier Floating TV Wall Shelf for Projector is a strong alternative worth comparing directly against the top pick. 59 inches thick), supporting an impressive maximum weight of up to 10kg (22 lbs) per shelf. Walnut brown floating media shelf is thoughtfully designed with two wire holes on both sides, providing a seamless solution for organized equipment wire placement and management.\n\nHeld up against AREAJD Black White Small Mini Projector Shelf for Wall, both cover the basics equally well, what actually separates them is elevate your space with an elegant floating shelf that comes with adjustable height options.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Weight capacity margin varies by unit, so rate it well above your projector's actual weight before trusting it overhead.",
     "specs": [
       "Each robust wooden shelf boasts ample dimensions",
@@ -398,7 +398,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41THay8KYYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTW5Y9DP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTW5Y9DP",
     "description": "No Drilling Metal Projector Mount, Projector Shelf for Sofa and Bedside is a strong alternative worth comparing directly against the top pick. Hole-free installation & wall mounting: the hole-free installation opens in seconds, securely hanging on your sofa or bedhead without drilling into walls. Projector holder made from cold-rolled steel, cabte projector mount supports up to 20kg (44 lbs) without wobbling or detaching.\n\nAREAJD Black White Small Mini Projector Shelf for Wall lands in a similar spot overall, but the deciding factor between the two is the innovative openwork structure enhances airflow, facilitating heat dissipation for extended product lifespan.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting hole spacing isn't universal, so measure your projector's own screw pattern against the mount's adjustable range first.",
     "specs": [
       "Hole-free installation & wall mounting",

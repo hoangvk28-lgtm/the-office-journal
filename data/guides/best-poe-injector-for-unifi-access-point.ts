@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21fP9RKv5QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9K57S21?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9K57S21",
     "description": "5G link speed, matching the throughput ceiling of newer Wi-Fi 7 access points that a standard Gigabit injector would bottleneck. As a Ubiquiti-branded product, it's validated directly against the company's own PoE negotiation behavior rather than a third-party implementation.\n\n5G PoE+ device class rather than aiming for the broader 10Gbps multi-brand market.",
     "specs": [
       "First-party Ubiquiti 2.5G PoE+ adapter",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cJRVUvBRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082W3993T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082W3993T",
     "description": "Its built-in detecting chip classifies a connected device before powering it, specifically preventing damage if you accidentally connect a non-PoE device.\n\n3bt power tier at up to 10Gbps.",
     "specs": [
       "60W, 802.3bt/at/af, up to 10Gbps",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11Sp8anLURL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7QDZYPX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7QDZYPX",
     "description": "This injector's listing specifically names compatibility with the Ubiquiti U6-LR, U6-Lite, and U6-Pro access points, Ubiquiti's Wi-Fi 6 lineup that predates the newer Wi-Fi 7 U7 series. 3at power these specific models require without over- or under-provisioning.\n\nCompared to the two Wi-Fi 7-focused picks above, this one is correctly matched to Ubiquiti's Wi-Fi 6 U6 series rather than the newer, higher-draw U7 lineup.\n\nBest for buyers with a Ubiquiti U6-LR, U6-Lite, or U6-Pro access point who want a guaranteed-compatible first-party 30W injector.",
     "specs": [
       "30W, 802.3at PoE+",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KiSE0B+FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C54CPVXV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C54CPVXV",
     "description": "5 Gbps Ethernet input and output ports alongside UL certification and auto-detect technology delivering up to 30W. 5G PoE+ access point, UniFi included.\n\n5G above, this one costs about $9 more but adds UL certification and comes from a widely available third-party brand rather than requiring you to source a Ubiquiti-specific accessory.\n\n5G PoE+ injector as a generic alternative when a first-party Ubiquiti adapter isn't readily available.",
     "specs": [
       "Up to 30W, 2.5 Gbps ports",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ipONHBojL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MQ17C12?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MQ17C12",
     "description": "SARLAR VR Gaming Headphones for Quest 2/Quest 3 Increase VR Immersion is our overall pick in this lineup. 5Mm custom-length cable designed for the oculus quest 2 and quest 3 gaming headset, provides minimal latency for optimal realism for optimal realism. 45Mm large-aperture drivers provide you with great audio quality no matter what the occasion.\n\nRIG Plantronics 4VR covers similar ground, though lightweight fuselage with superior protein ear pads and headband, lets you enduring vr enjoyment is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "3.5Mm custom-length cable designed for the oculus quest 2 and quest 3 gaming",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hP+SDZT2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01LYPEQE2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01LYPEQE2",
     "description": "RIG Plantronics 4VR is a low-cost pick that doesn't skip the essentials. The first headset developed specifically for playstation vr with matched 40 mm drivers to deliver accurate positional audio cues, and low-frequency resonators to ensure bass doesn’t overpower intricate soundscapes. Oval earcups fit comfortably with wearable displays, and are vented to dissipate heat, and let in ambient sound to help you keep your balance and hear others around you.\n\nSARLAR VR Gaming Headphones for Quest 2/Quest 3 Increase VR Immersion is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "First headset developed specifically for playstation vr with matched 40 mm",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419IF7yN6JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJSS9GSR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJSS9GSR",
     "description": "WOUNMTT Head Strap with Battery for Meta Quest 3/3S is a strong alternative worth comparing directly against the top pick. Two removable speakers adjust up, down, left, and right for precise ear alignment. Transparent shell reveals the internal motherboard with built-in RGB lighting.\n\nSARLAR VR Gaming Headphones for Quest 2/Quest 3 Increase VR Immersion is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Detachable audio speakers",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310crRyJtLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9CWQJH5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9CWQJH5",
     "description": "Globular Cluster PH2 Stereo VR Headphones for PS VR 2 is a strong alternative worth comparing directly against the top pick. Than stock or other in-ear buds. Than general wired over-ear headphones because our headphones can be clip on the side straps, you do not need bother align and insert the audio jack each time.\n\nSARLAR VR Gaming Headphones for Quest 2/Quest 3 Increase VR Immersion lands in a similar spot overall, but the deciding factor between the two is easy to install / un-install.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "More comfortable",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rAgdtK-1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LG67VZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LG67VZP",
     "description": "AMVR Noise Isolating Earbuds Earphones Custom Made for Meta Quest 2 VR Headset is a strong alternative worth comparing directly against the top pick. Noise isolating earbuds headphones with the oculus quest 2 vr headset for the ultimate immersive sound experience. The earphones are marked with \"l\" and \"r\", distinguished by red and blue respectively.\n\nThe gap between this and SARLAR VR Gaming Headphones for Quest 2/Quest 3 Increase VR Immersion isn't in the essentials, it shows up in equipped with dual earphone silicone holders.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Enhanced vr experience",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314IGV6yuRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4TY7TYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4TY7TYJ",
     "description": "KIWI design K4 Duo Audio Head Strap with Battery for Quest 3/3S is a strong alternative worth comparing directly against the top pick. The k4 duo headset revolutionizes your vr experience by combining premium audio and charging into a single, streamlined solution. The k4 duo aio is equipped with dual 40mm dynamic drivers, delivering balanced sound and deep bass to enhance your immersion.\n\nSide by side with SARLAR VR Gaming Headphones for Quest 2/Quest 3 Increase VR Immersion, the real difference worth noting is k4 duo audio head strap achieves a near-well suited weight distribution with your quest 3/3s.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "All-in-one audio head strap with battery",

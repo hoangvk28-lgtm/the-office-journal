@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TQFM679KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDPQ4Z4Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDPQ4Z4Z",
     "description": "This extender's listing specifically states POE switch compatibility, meaning it can draw power from a genuine Power over Ethernet switch already on your network, reducing the need for additional power adapters and simplifying installation in a way the PoC-based picks below cannot match. Its one-to-many design outputs multiple video streams through network switches for flexible, scalable video management up to 400ft.\n\nCompared to the OREI and Steetek picks below, this one's compatibility with both conventional 100M ethernet switches and dedicated PoE switches gives it genuine deployment flexibility for buyers who already have PoE infrastructure in place.\n\nBest for buyers who specifically want to power an HDMI extender from existing PoE switch infrastructure rather than a separate adapter.",
     "specs": [
       "True PoE switch compatible, one-to-many output",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41baWIXh+WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPVX4VYT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPVX4VYT",
     "description": "This extender's listing specifically states PoC (Power over Cable) rather than PoE, sending power from transmitter to receiver over the same Cat6/7 cable carrying video, a different single-cable power scheme than a PoE-switch-powered design. Its USB KVM Extension lets you control a remote PC's keyboard and mouse from the receiver end, a distinct feature among the picks in this comparison.\n\n2 compliance and HDR10/Dolby Vision support, a significantly higher resolution ceiling at the cost of not connecting to existing PoE switch infrastructure.\n\nBest for buyers who want 4K resolution with remote KVM control and don't need true PoE switch compatibility.",
     "specs": [
       "PoC (not true PoE), 4K@60Hz, HDCP 2.2",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UMFX9BItL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WFLHTKK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WFLHTKK",
     "description": "This extender's listing specifically explains its PoC technology sends power from the transmitter to the receiver through the connected Ethernet cable, so only one power adapter is required and it's included in the package, an honest and clear disclosure of exactly how the single-cable power scheme works. Its built-in EDID copy function helps establish the correct resolution automatically between source and display.\n\nCompared to the OREI and PWAY picks above, this one's lowest price in this comparison makes it accessible for a straightforward point-to-point HDMI extension without needing 4K resolution or true PoE switch compatibility.\n\nBest for buyers who want the lowest price for a straightforward point-to-point HDMI extension with reduced cable clutter.",
     "specs": [
       "PoC with single included power adapter",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41duWTFlDGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C36WM1MZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C36WM1MZ",
     "description": "This extender's listing specifically states one-to-many multi-display distribution over any standard gigabit Ethernet switch, broadcasting a single HDMI source to multiple displays for digital signage, classrooms, or conference rooms, without requiring a PoE-specific switch. Its built-in HDMI loop-out port on the transmitter allows real-time signal verification for troubleshooting during installation.\n\nCompared to the shorter-range PWAY pick above, this one extends to 500ft, the longest range in this comparison, while maintaining the same price point and gigabit switch compatibility.\n\nBest for buyers who want the longest range with one-to-many multi-display distribution for signage or classroom deployments.",
     "specs": [
       "500ft over Cat5e/Cat6, gigabit switch compatible",

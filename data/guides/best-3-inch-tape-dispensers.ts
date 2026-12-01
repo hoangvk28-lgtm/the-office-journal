@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pTJ9Jk3LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Z5PZ544?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Z5PZ544",
     "description": "PERFECTAPE 3\" Heavy Duty Packing Tape 1 Roll with 3\" Tape Gun is the strongest all-around choice here. 3\" Width: convenient and more coverage. Plastic handle fits your hand for easy, pain-free use, even during long projects.\n\nHeld up against Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted, both cover the basics equally well, what actually separates them is easy to cut through any tape cleanly.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "3\" Width",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HV1vlmAvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS",
     "description": "Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted is the best-value option in this roundup, priced lowest without a real capability gap. 1\" Core and 3\" core fit both small tapes and also big roll tapes, our desktop tape dispenser is a handy item that can be placed anywhere. The desktop tape dispenser has a high quality blade to cut of the required length of tape easily and quickly.\n\nSet next to PERFECTAPE 3\" Heavy Duty Packing Tape 1 Roll with 3\" Tape Gun, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "1\" Core and 3\" core fit both small tapes and also big roll tapes",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31UWJe2ahTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GPRR14H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GPRR14H",
     "description": "QILIMA 3 Inch Wide Packing Tape Dispenser Gun Seal Packing for Use Tape is a strong alternative worth comparing directly against the top pick. Hand-held tape dispenser, which can effectively pack shipping boxes in manufacturing, offices, shopping malls, retail stores, and supermarkets. Adjustable hub-mounted band brake allows you to control tension and conveying, and it is compact and convenient to hold to achieve the best seal and low-waste braid for box seams.\n\nAgainst PERFECTAPE 3\" Heavy Duty Packing Tape 1 Roll with 3\" Tape Gun, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Convenient and easy to operate",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G2Sy5BSxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4L4TBL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4L4TBL3",
     "description": "4 Mil x 55 Yards Heavy Duty Packaging is a strong alternative worth comparing directly against the top pick. The dimension of this packing tape measures at 3 inch width x 55 yards length. Clear packaging tape refill rolls with strong 3 inch metal dispenser, can help us work better and more convenient.\n\nAgainst PERFECTAPE 3\" Heavy Duty Packing Tape 1 Roll with 3\" Tape Gun, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Wide roll",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aMuXnMpTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00437DG5C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00437DG5C",
     "description": "Excell EX-17/3IN JVCC EX-17 Steel Desk Top Tape Dispenser: 3\" wide is a strong alternative worth comparing directly against the top pick. The excell ex-17 steel desktop tape dispenser is an industrial grade steel desk tape dispenser. Includes a safety guard over the serrated blade which can easily be pushed back when you’re ready to cut your tape.\n\nWeighing this against PERFECTAPE 3\" Heavy Duty Packing Tape 1 Roll with 3\" Tape Gun, this dispenser is made for 3-inch diameter core tape ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Excell ex-17 steel desktop tape dispenser is an industrial grade steel desk tape dispenser",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41of6SySqDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077GCV6PH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077GCV6PH",
     "description": "Tape King Packing Tape Dispenser Gun is a strong alternative worth comparing directly against the top pick. From sealing cartons to organizing supplies, this packaging tape with dispenser for packing boxes provides a reliable tool for home, office, shipping supplies and warehouse packaging tasks. This gun tape dispensers with adjustable brake for controlled tension is built for multiple packaging needs, keeping your tape aligned and ready for consistent application on boxes and cartons.\n\nAgainst PERFECTAPE 3\" Heavy Duty Packing Tape 1 Roll with 3\" Tape Gun, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Versatile packing support",

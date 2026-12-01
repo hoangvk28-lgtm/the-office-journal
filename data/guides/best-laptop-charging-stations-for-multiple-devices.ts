@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "3337",
     "imageUrl": "https://m.media-amazon.com/images/I/31ol4e40VQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT2NQ7WG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT2NQ7WG",
     "description": "Each USB-C port independently supports up to 100W when two are in simultaneous use, fast: Anker states two 14-inch MacBook Pros reach 50% charge in just 28 minutes on this station. 24 lbs, stays stable on a desk without taking up much room, though it's designed for a fixed desk, not travel.\n\nAnker's proprietary protection system continuously monitors temperature to protect connected devices, and the package includes a 5 ft AC power cord and a 24-month warranty.\n\nTwo 100W USB-C ports fast-charge MacBook Pros (50% in 28 min).",
     "specs": [
       "200W total, 6-port GaN, up to 100W per USB-C port",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "797",
     "imageUrl": "https://m.media-amazon.com/images/I/41IkY+MakyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB94HQV3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB94HQV3",
     "description": "One dedicated 65W PD port is specifically built for laptops, with the manufacturer directly calling out that many competing chargers advertise high wattage but slow down once multiple ports are in use, this one keeps that first port at full 65W regardless. Aerospace-grade aluminum construction, the same material used in MacBook casings, dissipates heat 40% faster than plastic while giving a matched aesthetic next to Apple hardware.\n\nGaN III chip technology with IceShield protection actively defends against overcharging, overheating, short circuits, and overcurrent, with real-time temperature monitoring running over 3 million checks daily. At 12 total ports (8 USB-C + 4 USB-A) and 380W, it's the most ports of any pick here at a meaningfully lower price than the Anker option.",
     "specs": [
       "380W total, 12-port (8 USB-C + 4 USB-A)",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "334",
     "imageUrl": "https://m.media-amazon.com/images/I/51OJonlIz3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2M1ZJ1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2M1ZJ1L",
     "description": "This is 5 USB-C plus 5 USB-A rather than the more common all-USB-A layout, with each USB-C port independently rated at up to 120W, real laptop charging power for MacBook Pro/Air, iPad Pro, and similar high-power devices, not just phones. The 5 USB-A ports run at 30W each for daily-carry gear like AirPods, Kindles, and controllers.\n\nA one-piece flame-retardant ABS slot design (rather than removable dividers that wobble or snap) includes two wide center bays sized for a laptop or thick-cased tablet, keeping devices upright. It ships with a full 10-cable kit and layered overcurrent, overvoltage, overload, and overheat protection, the highest confirmed total wattage of any pick here.\n\nEach USB-C port independently rated at 120W, genuine laptop-charging speed.",
     "specs": [
       "5× USB-C @ 120W each, 5× USB-A @ 30W each, 750W total",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1653",
     "imageUrl": "https://m.media-amazon.com/images/I/51Oxbp7JdaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009CFMO0S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B009CFMO0S",
     "description": "25 inches wide specifically, worth checking against your thickest laptop before assuming a fit.\n\nIt's a patented organizer design meaning it works with your existing charging blocks and hubs rather than including a power source, keeping the price down but requiring separate cable planning.",
     "specs": [
       "Fits laptops up to 1.25\" thick, tablets, 3 phone slots",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "2862",
     "imageUrl": "https://m.media-amazon.com/images/I/41R4jBez-AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BIARJRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BIARJRM",
     "description": "A built-in cord box conceals the power strip and cables entirely inside the wooden housing, so the desk or counter on top stays visually clean rather than showing a tangle of chargers, a real usability edge for a multi-device household setup. Removable dividers across the 5-port base adjust for different device shapes, and it's specifically compatible with Chromebooks and Kindles, not just phones.\n\nDock, the power source isn't included.\n\nConcealed cord box keeps the desk visually clutter-free.",
     "specs": [
       "5-port base, adjustable dividers",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "369",
     "imageUrl": "https://m.media-amazon.com/images/I/416Izak5npL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B018WJIUG6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B018WJIUG6",
     "description": "5\" x 9\" footprint, this organizes and charges up to one laptop, several tablets, and at least three smartphones simultaneously, a smaller desk footprint than the Prosumer's Choice wooden pick. A strong magnetic lid keeps the top firmly closed, preventing devices from accidentally falling out when the dock is bumped.\n\nCutouts throughout the bamboo housing allow easy cable routing, and the spacious center base hides your preferred USB power strip or multi-port adapter, though cables and power strips are sold separately across the board here.\n\nNor Prosumer's Choice pick offers.",
     "specs": [
       "10\" × 6.5\" × 9\" slim bamboo footprint",

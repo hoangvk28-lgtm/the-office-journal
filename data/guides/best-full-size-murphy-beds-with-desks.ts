@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2 Amazon ratings",
     "reviews": "2 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51uSpLhisuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLJ8MKRW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLJ8MKRW",
     "description": "This listing directly confirms a built-in desk on a full-size cabinet, and the desk depth is comparable to what queen units offer since desk panels in this product line are typically sized to the same standard, not scaled down to match the narrower full-size cabinet width. That means you are not necessarily sacrificing usable desk surface by choosing full over queen., this sits well below the price of most desk-confirmed queen picks. Desk depth comparable to queen-size units.",
     "specs": [
       "Full size cabinet with fold-down desk",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from 29 Amazon ratings",
     "reviews": "29 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51YpjGG+XyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQCRMYYK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQCRMYYK",
     "description": "This is one of the only picks in either the full or queen desk guides that ships with a mattress included, a 6 inch memory foam pad matched to the mechanism's calibration out of the box. The desk is built into the cabinet face and confirmed in the listing title. If you later want to upgrade to a thicker 10-12 inch mattress for more comfort, verify with AFI's support that the mechanism can handle the added weight before swapping, since the included 6 inch mattress is what the piston tension is set for. It is priced closer to queen desk combos despite the smaller full-size footprint, which is the resale and value tradeoff to weigh here.",
     "specs": [
       "Full size murphy bed with fold-down desk",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "1.0 stars from 1 Amazon rating",
     "reviews": "1 rating",
     "imageUrl": "https://m.media-amazon.com/images/I/41gEE2BuSDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ95QCV6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ95QCV6",
     "description": "This full-size cabinet confirms a built-in desk plus a top cabinet and storage shelves, giving it the most storage density among the desk-confirmed picks in this guide. The wooden bed frame construction matches the design language of other Merax cabinets across this guide series.\n\n0 stars, which is a meaningful red flag given how small the sample is, so treat this pick with caution and read current buyer reviews closely before ordering rather than relying on this guide's assessment alone.\n\nMost storage density among desk-confirmed full-size picks. 0 stars, a significant caution flag.",
     "specs": [
       "Full size cabinet with fold-down desk",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 4 Amazon ratings",
     "reviews": "4 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/410wj4ur4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FL6TKLRZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FL6TKLRZ",
     "description": "This is MERITLINE's grey variant with a confirmed desk plus a storage bookcase, aimed at a full-size room that also needs book or bin storage nearby. The desk panel design follows the same line as the white MERITLINE pick above, giving comparable desk depth to queen alternatives.\n\nPrice was not listed at time of research, so check the current Amazon listing directly.",
     "specs": [
       "Full size cabinet with fold-down desk",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "3.0 stars from 2 Amazon ratings",
     "reviews": "2 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51r-Qrkm99L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK9SYSVB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK9SYSVB",
     "description": "THINK 30 confirms a foldable desk built into this full-size cabinet, with a walnut and gray finish that differentiates it visually from the white and grey MERITLINE picks above. The foldable desk mechanism is a separate hinge system from the bed's own fold, which is worth understanding before ordering since it adds an extra moving part. Distinct walnut and gray finish option.",
     "specs": [
       "Full size cabinet with foldable desk",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": "3.0 stars from 9 Amazon ratings",
     "reviews": "9 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51PvlPGidGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GH134WWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GH134WWH",
     "description": "Unlike the other Merax pick in this guide, this listing title makes no desk claim at all, describing 3 cabinet shelves for storage instead. This is a bed-only full-size cabinet best paired with a separate desk placed nearby, not a genuine desk combo, despite home office marketing on the listing.\n\nSolid wood construction and a rustic finish give it a different look from the painted MERITLINE and AFI cabinets. 0 stars, feedback is limited and middling, so weigh this against the desk-confirmed picks above if desk integration matters.",
     "specs": [
       "Full size murphy bed",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,610 Amazon ratings",
     "reviews": "1,610 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51h1vyv6ZdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B017701FUE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B017701FUE",
     "description": "Flagging this honestly: this listing title explicitly says Queen Size, not full, so it does not match this guide's full-size focus despite appearing in the underlying product data. We include it here only because it is a common cross-listed hardware kit buyers encounter while shopping full-size options, not as a genuine full-size recommendation.\n\nIt is also a bare gas piston mechanism with no desk surface included, aimed at DIY builders who construct their own cabinet. If you specifically want full-size, skip this pick and choose one of the confirmed full-size products above instead.\n\nLowest price in this guide.",
     "specs": [
       "Vertical queen size mechanism (not full)",
@@ -385,7 +385,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,138 Amazon ratings",
     "reviews": "2,138 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51H6j9qVxwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CYPV29W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CYPV29W",
     "description": "Flagging this honestly as well: this is another queen-size hardware kit, not full size, appearing in this guide's underlying data because it is frequently cross-shopped with full-size searches. It should not be treated as a full-size recommendation.\n\nIf queen size fits your room better than full, this is a well-regarded mechanism, but it is not the full-size product this guide is centered on.",
     "specs": [
       "Vertical queen size mechanism (not full)",

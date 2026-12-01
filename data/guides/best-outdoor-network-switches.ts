@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MNP0sV6qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZGXQRQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZGXQRQC",
     "description": "This IP65-rated outdoor switch packs 8 PoE ports with a 120W budget into a one-piece molded, waterproof enclosure built to withstand harsh weather, with 12Gbps backplane bandwidth for useful outdoor camera or AP deployments.\n\nAll 8 ports support PoE and can serve as uplinks, and 4KV lightning protection adds real resilience for exposed outdoor installation locations prone to electrical surges.",
     "specs": [
       "8x PoE ports @120W total, IP65 rated",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21HPkB2se1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ2H55FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ2H55FY",
     "description": "3bt Type 4, passing through up to 64W across 4 output ports, extending PoE transmission distance to 200 meters for long-range camera or AP runs.\n\nIP55 weatherproofing and 4KV lightning protection handle outdoor conditions, while integration into TP-Link's Omada SDN platform adds cloud access and remote multi-site management for larger deployments.",
     "specs": [
       "1x PoE in, 4x PoE out, up to 200m range",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21m+1y3sZ+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XZJQ19?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XZJQ19",
     "description": "Intellinet's outdoor switch runs on PoE++ input (up to 90W) and outputs an 85W PoE budget across 4 ports, extending reach from 100m to 200m, in an IP65 enclosure rated for dustproof and waterproof operation.\n\n44 Mpps forwarding rate round out solid performance specs, backed by a 3-year manufacturer warranty and built-in surge/overload protection.",
     "specs": [
       "4x PoE output @85W, 1 PoE++ input",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Nf9iuserL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZH2W195?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZH2W195",
     "description": "The smaller sibling to YuanLey's 8-port outdoor switch, this 4-port unit shares the same 78W budget, IP65 waterproof rating, and one-key VLAN isolation, sized appropriately for a smaller outdoor camera or AP cluster.\n\nWall and pole mounting kits are included, and the same 4KV lightning protection carries over from the 8-port model for exposed installation locations.",
     "specs": [
       "4x PoE ports @78W total, IP65 rated",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EdYoYTZrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y5ZWBCY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y5ZWBCY",
     "description": "The TI-E50 is a 5-port Fast Ethernet industrial switch in an IP50-rated hardened housing built to withstand vibration and shock across a -40°C to 75°C range, backed by TRENDnet's Lifetime Manufacturer Protection and NDAA/TAA compliance.\n\nRedundant power inputs and an output alarm relay signal input power failure events, while a 4-pin removable terminal block simplifies field wiring compared to a standard power brick.",
     "specs": [
       "5 Fast Ethernet ports, IP50 rated",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WmdW+SsPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1HXD6BJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1HXD6BJ",
     "description": "3-inch aluminum housing rated for -40°C to 75°C operation, with 12-48V DC input that boosts to 48V output and supports redundant power.\n\nDIN-rail mounting is included for control cabinet installs, and the flexible DC input voltage range solves a real problem: it works whether your site only has 12V or 24V centralized power available.",
     "specs": [
       "8+2 Gigabit ports, industrial",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41r7v9-NIqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FJLYLLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FJLYLLY",
     "description": "18-inch aluminum housing rated -40°C to 167°F, complying with CE EN 55022 Class A standards and including surge protection for electrically noisy industrial environments.\n\nBoth DIN-rail and wall-mount hardware ship in the box, giving installers flexibility for control cabinets or direct wall placement without buying separate mounting accessories.",
     "specs": [
       "5 Gigabit ports, industrial",

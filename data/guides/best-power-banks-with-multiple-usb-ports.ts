@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4168zevSGrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDKH3DPP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDKH3DPP",
     "description": "YILANS Portable Charger 50000mAh is the top pick in this comparison. 50000mAh portable charger with built in cables: no more tangled wires! 0 intelligent fast charge technologies, our fast charging power bank powers up the iphone 17 up to 65% in just 30 minutes.\n\nWeighing this against Orfeika 20000mAh Power Bank, charge 6 devices at once: power up your squad! Ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "50000mAh portable charger with built in cables: no more tangled wires",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zOMTEIFBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9KZR2BB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9KZR2BB",
     "description": "Orfeika 20000mAh Power Bank is a strong alternative worth comparing directly against the top pick. Built-in 4 cables: includes 3 output cables and 1 input cable, letting you charge almost all devices, iphone, ipad, galaxy, other USB-C phones, tablets, and micro devices, without carrying extra cords or adapters. 73 lb, this 20000mAh portable power bank packs true long-lasting power in a compact design.\n\nYILANS Portable Charger 50000mAh is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Double the capacity, just 35% heavier",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fCXdcwwKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJM7TXYL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJM7TXYL",
     "description": "Portable Charger Power Bank 50000mAh Massive Capacity with Wall Plug Black is a strong alternative worth comparing directly against the top pick. Built-in ac plug, two easy ways to recharge: no extra wall charger to pack. Compact 3-in-1 convenience: why pack extra adapters and loose cords?\n\n5w pd and qc fast charging.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Built-in ac plug, two easy ways to recharge",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nkmLzgnOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQZKGGQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQZKGGQH",
     "description": "Portable Charger 56800mAh is a strong alternative worth comparing directly against the top pick. Built for extended use, this high-capacity power bank keeps your devices charged for days. This portable charger battery pack features 2 USB-an outputs and one two-way USB-C port, so you can charge up to 3 devices at once without waiting.\n\nAgainst YILANS Portable Charger 50000mAh, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Built for extended use",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417i8Tql58L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGDCY95C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGDCY95C",
     "description": "Evopow 2 Pack Portable Charger is a low-cost pick that doesn't skip the essentials. 55-inch power bank that breaks the 10000mAh limit, weighing just 219g and only 14mm thick.\n\nWeighing this against YILANS Portable Charger 50000mAh, fast charging fuels iphone up to 79% in just one hour ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Smaller & slimmer",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HMFAPGhUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYPZ92VM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYPZ92VM",
     "description": "Portable Charger Power Bank 10000mAh is a strong alternative worth comparing directly against the top pick. No extra adapters or cables needed. Charge up to 4 devices at once, then recharge the power bank your way.\n\n5W fast charging when time matters: need power quickly? Ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "All-in-one power in a compact body",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xmP4jX3KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHCTS7DT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHCTS7DT",
     "description": "Portable Charger 70000mAh Power Bank Fast Charging is a strong alternative worth comparing directly against the top pick. 0,featuring 2×30w USB output ports and 1×20w USB c port. Multiple charging ports 5 outputs and 2 inputs: the large power bank features 2×30w USB ports, 2×15w USB ports, 1×micro USB input, 1×20w USB-C output and 18w input.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "High capacity power bank",

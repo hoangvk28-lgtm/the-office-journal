@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Q+sonLieL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYNY73VB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYNY73VB",
     "description": "Welaxy 2pc Stackable Desk Tray Document File Paper Oatmeal Felt Storage Bin is the strongest all-around choice here. 2-Piece stackable desk drawer organizer trays for papers documental files, natural oatmeal colors storage bins. 8\" to flex and fit drawer or put on desktop.\n\nRecycled felt with comfortable touch feeling, a detail worth checking closely before choosing between this and Seagrass Letter Tray for A4 File Woven Desk Tray Organizer for Paper Folder.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Package content",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41frtTcHFcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQMVB81W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQMVB81W",
     "description": "Seagrass Letter Tray for A4 File Woven Desk Tray Organizer for Paper Folder is a strong alternative worth comparing directly against the top pick. Made from 100% seagrass material and firm with inner sturdy metal frame. 5 x 2 inch/33 x 24 x 5cm (lx wx h), the multifunctional desk tray can provide enough capacity to hold your office supplies.\n\nNatural rustic color, simple but elegant design, well suited decotation for home and office, which is the main thing that distinguishes this pick from Welaxy 2pc Stackable Desk Tray Document File Paper Oatmeal Felt Storage Bin.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Made from 100% seagrass material and firm with inner sturdy metal frame",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PayqQ1v-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3M2TJRB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3M2TJRB",
     "description": "Poppin Stackable Letter Tray is a strong alternative worth comparing directly against the top pick. Both the letter tray and the landscape letter tray each hold up to 300 sheets, making them the well suited paper holder and mail catch for offices and schools. The medium and small accessory trays are designed to stack on top of either the large accessory tray or the letter tray.\n\nAvailable in white, blush pink, dark gray, slate blue, aqua and sage, which is the main thing that distinguishes this pick from Welaxy 2pc Stackable Desk Tray Document File Paper Oatmeal Felt Storage Bin.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "High capacity letter trays",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TdXRuM6zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQMF3GVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQMF3GVR",
     "description": "Seagrass Letter Tray is the best-value option in this roundup, priced lowest without a real capability gap. The wicker letter tray is made of natural seagrass, beautiful color, good sense of touch, it can add warm and texture feeling for your home. 5 x 2 inch, please confirm in advance whether the internal dimension of the tray is what you need.\n\nWelaxy 2pc Stackable Desk Tray Document File Paper Oatmeal Felt Storage Bin is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Wicker letter tray is made of natural seagrass",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bM5s1AmhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK",
     "description": "Wood Letter Tray is a strong alternative worth comparing directly against the top pick. The letter tray is made of acacia wood, natural material, beautiful color, good sense of touch, it can add modern and texture feeling for your home. 6 inch, please confirm in advance whether the internal dimension of the tray is what you need.\n\nWelaxy 2pc Stackable Desk Tray Document File Paper Oatmeal Felt Storage Bin is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Letter tray is made of acacia wood",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RU10WkNtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FTWK914?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FTWK914",
     "description": "Bigso Oskar Canvas Fiberboard Document Letter Box is a strong alternative worth comparing directly against the top pick. Our oskar document boxes help increase your efficiency by storing and putting away all of your paperwork! This paper storage box’s clean aesthetic, upscale design and neutral color scheme works well with most home and office decor.\n\nOrganization since 1963: bigso is committed to sustainability at all levels of our operations, a detail worth checking closely before choosing between this and Welaxy 2pc Stackable Desk Tray Document File Paper Oatmeal Felt Storage Bin.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Organize in style",

@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZrB2w7oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR",
     "description": "0 speeds, not just keyboard and mouse.\n\n0 KVM Switch 2 Port HDMI for one main reason. 0 ports for genuine fast peripheral speeds. 0 KVM Switch 2 Port HDMI, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Higher price than a single-monitor switch.",
     "specs": [
       "4 USB 3.0 ports",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ",
     "description": "0 ports, appropriate for buyers wanting genuine fast peripheral speeds without paying for dual-monitor video switching they don't need.\n\nOn the other side, Fewer USB ports than the dual-monitor alternative.",
     "specs": [
       "3 USB 3.0 ports",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+oSuyEu7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWNDX4VL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWNDX4VL",
     "description": "0 peripheral switching, appropriate for buyers with more than just two sources needing fast peripheral access.\n\n0 KVM Switch 2 Port HDMI.\n\nOn the other side, No multi-monitor support.",
     "specs": [
       "3 USB ports",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ll9M3dnWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H",
     "description": "0 speeds at the most affordable price.\n\n0 KVM Switch HDMI 4K@60Hz for 4 Computers Share 1 Monitor. The real tradeoff against that pick: Fewer USB ports than pricier alternatives.\n\nOn the other side, Build quality less proven than higher-priced alternatives.",
     "specs": [
       "USB 3.0 connectivity",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EdJsfqo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R",
     "description": "0 switch for the most common two-computer, one-monitor use case, at a low-cost price.\n\n0 HDMI KVM Switch for 2 Computers 1 Monitor.\n\nOn the other side, No multi-monitor support if your needs grow.",
     "specs": [
       "USB 3.0 connectivity",

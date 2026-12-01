@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41qY7V4q6iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BP9SPPWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BP9SPPWG",
     "description": "This is the one product in this guide actually built as an external cooling accessory rather than a repurposed general fan, a wall, under-desk, or monitor-back mount for Mac mini with airflow structure built into the design. It requires no disassembly of the Mac mini itself, exactly the sealed-case use case this guide targets.\n\nPurpose-built external cooling accessory, not a repurposed general fan. On price, it's actually priced above Wathai Cooling Case Fan, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Mounted location may be less convenient to access for cleaning.",
     "specs": [
       "Aluminum alloy, wrap-around design",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,542",
     "imageUrl": "https://m.media-amazon.com/images/I/41lX2RvlrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07R659J8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07R659J8Z",
     "description": "7 CFM airflow and 23 DBA noise rating. It sits external to any chassis by design, simply placed near the vent you want to target.\n\nOn the other side, Fixed single speed, no adjustment.",
     "specs": [
       "120mm x 120mm x 25mm",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "73",
     "imageUrl": "https://m.media-amazon.com/images/I/41DGdx-u6QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQMP5ZF8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQMP5ZF8",
     "description": "With an 18dB rated noise level, this is the quietest fan in this guide on paper, useful when the Mini PC sits in a shared or quiet office and added fan noise is a real concern. It lists Mini PC explicitly among its supported devices alongside routers and streaming boxes.\n\nOn the other side, Plastic housing, less durable long-term than metal-framed picks.",
     "specs": [
       "130mm x 130mm x 48.6mm",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.9",
     "reviews": "22",
     "imageUrl": "https://m.media-amazon.com/images/I/41B3e-6btEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJJ6P1FT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJJ6P1FT",
     "description": "A 3-speed external fan that lets you scale airflow up for sustained workloads or down for quiet idle periods on the same sealed Mini PC. Eight anti-vibration feet reduce buzz, useful for a fan sitting external and freestanding next to your setup.\n\nThe real tradeoff against that pick: Very small review sample size.\n\nOn the other side, Long cable can add clutter if not routed carefully.",
     "specs": [
       "120mm fan",
@@ -304,7 +304,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "225",
     "imageUrl": "https://m.media-amazon.com/images/I/41dzDJ+4mTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ24T3KM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ24T3KM",
     "description": "Two 120mm fans in one listing, useful for external placement at both the intake and exhaust side of a sealed Mini PC simultaneously, something a single-fan pick can't do without buying twice. Each unit includes its own 3-speed controller and anti-vibration feet.\n\nOn the other side, Higher top speed likely means more noise at max setting.",
     "specs": [
       "120mm fan x2",
@@ -334,7 +334,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "2,005",
     "imageUrl": "https://m.media-amazon.com/images/I/41ylokGU3jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ZY7X4CR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ZY7X4CR",
     "description": "Two small 40mm fans on one cord, sized to tuck into a narrow external gap next to a sealed Mini PC rather than requiring open desk space like a full-size 120mm unit. The listing notes some audible noise at higher speeds given the compact fan size.\n\nOn the other side, No specific CFM or DBA rating published.",
     "specs": [
       "40mm x 40mm x 25mm fans, dual",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,146",
     "imageUrl": "https://m.media-amazon.com/images/I/31OMXsv3wWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CNJ4DYX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CNJ4DYX",
     "description": "A compact external fan with a 67,000 hour rated bearing lifespan, notably longer than most alternatives in this guide, useful if the fan will run continuously alongside an always-on Mini PC. AC Infinity states 12 CFM airflow and 18 DBA noise for this specific model.\n\nThe real tradeoff against that pick: Lower total airflow than the 120mm options here.\n\nOn the other side, Single fan versus dual-fan alternatives at a similar price.",
     "specs": [
       "40mm x 40mm x 20mm",

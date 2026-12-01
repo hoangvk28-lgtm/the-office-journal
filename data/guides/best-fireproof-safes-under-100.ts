@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZBhxLuCQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34",
     "description": "18 cu ft, 13 lbs, purpose-built for money and documents in a compact footprint.\n\nA flat key lock (2 keys included) prevents the lid opening during a fire, and included bolt-down hardware plus a built-in carrying handle give both stationary security and portability options.",
     "specs": [
       "0.18 cu ft, 13 lbs, UL 1/2hr at 1550°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "This is UL classified for 1/2 hour at 1550°F, not just a marketing claim, with a separate ETL water-verification for digital media like CDs and USB drives. A lifetime after-fire replacement guarantee backs the fire rating directly.\n\n197 cu ft usable interior it suits documents and small valuables, not bulk storage.",
     "specs": [
       "UL 1/2hr at 1550°F, ETL digital media verified",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "Reinforced alloy steel with two enhanced steel bolts and pry-resistant concealed hinges gives this genuine physical protection against forced entry, paired with a bundled waterproof and fireproof document bag for double protection of small valuables.\n\nA sensor light automatically illuminates the interior on keypad entry, and a security lockout triggers a 5-minute freeze after three wrong password attempts, a specific anti-tampering behavior worth knowing versus an instant-alarm design.",
     "specs": [
       "9\"x6.6\"x6.5\", 0.23 cu ft interior",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414LF-aE4zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88",
     "description": "The manufacturer is explicit that this is light-duty, not a heavy-duty safe, sized for personal items rather than binders or multiple books. Two 20mm locking bolts and a 42mm door give it real substance for its compact class, and it bundles a separate small fireproof bag for double protection.\n\nA 3-way access system (keypad, physical key, external battery port) and a smart alarm that locks out after three failed attempts round out the security features, with pre-drilled mounting holes for hiding it in a closet or cabinet.",
     "specs": [
       "10.63\"x6.69\"x6.69\", 0.3 cu ft",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IWuP0WvRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6HYYLT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6HYYLT",
     "description": "8 cu ft safe genuine forced-entry resistance, specifically designed to fit neatly in drawers, closets, or under the bed.\n\nThe manufacturer's shipping process uses reinforced cardboard with protective corner guards and shock-absorbing foam, and a removable shelf plus FCC certification with a 5-year warranty round out the package.",
     "specs": [
       "1.8 cu ft, 3 live steel lock bolts",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kf83JfLCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1M87HB3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1M87HB3",
     "description": "A 50mm extra-thick explosion-proof steel door with three 20mm high-strength locking bolts gives this genuine structural robustness, and it bundles a separate A4-size fireproof document bag rated to endure 30 minutes at 1700°F for extra small-item protection.\n\nA tiered alarm lockout (20 seconds after 3 wrong attempts, 5 minutes after 6) adds graduated security response, and each lock cylinder carries a unique serial number specifically for easier key replacement if lost.",
     "specs": [
       "3.2 cu ft, 50mm steel door, 27.5 lbs",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413ZyU3I2ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT6VKTMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT6VKTMN",
     "description": "2\"x13\" footprint suited to cabinets or bedside placement.\n\nA dual alarm system with silence mode and anchoring expansion screws let you secure the unit to a wall or floor, and a 120-day return/exchange service backs the purchase alongside the standard removable shelf and soft felt-lined flooring.",
     "specs": [
       "2.0 cu ft, 45mm reinforced door",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wNgBRvxlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGTW5YPX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGTW5YPX",
     "description": "This box's genuine dual-lock system lets you choose key or combination access, with the combination defaulted to 000 and user-settable to your own 3-digit code, real flexibility over a single-lock design.\n\n58\" exterior, and the manufacturer specifically advises leaving the key outside the box to avoid combination-related lockout confusion.",
     "specs": [
       "12.6\"x8.3\"x3.58\", dual lock: key + combination",

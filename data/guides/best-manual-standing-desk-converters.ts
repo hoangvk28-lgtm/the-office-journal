@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "On price, it comes in below VIVO Black 36 in Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify your desk's lowest-height fit before ordering.",
     "specs": [
       "32 inch platform, gas-spring lift"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41lRsmegvML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4T8DJW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4T8DJW7",
     "description": "A step up in platform size from the 32 inch top pick, sharing the same broad VIVO review pool, useful for a slightly larger monitor and keyboard setup.\n\nOn the other side, Modest price increase for the additional width.",
     "specs": [
       "36 inch platform, gas-spring lift"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,693",
     "imageUrl": "https://m.media-amazon.com/images/I/41sW5lDV5eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS",
     "description": "On the other side, Verify load range matches your actual monitor setup weight.",
     "specs": [
       "46 inch platform, triple-monitor mount, gas-spring"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,412",
     "imageUrl": "https://m.media-amazon.com/images/I/51Z4mzo+NKS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B",
     "description": "A well-reviewed 32 inch manual gas-spring converter, a solid alternative to the VIVO top pick at a similar price point.",
     "specs": [
       "32 inch platform, gas-spring lift"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,550",
     "imageUrl": "https://m.media-amazon.com/images/I/51sPBSqTYXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCT6VS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCT6VS",
     "description": "On the other side, Verify base footprint fits your desk depth.",
     "specs": [
       "36 inch platform, gas-spring lift"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "330",
     "imageUrl": "https://m.media-amazon.com/images/I/41CL16+db2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0747WDDMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0747WDDMC",
     "description": "A 32 by 22 inch gas-spring converter from Mount-It!, an established ergonomic-mount brand, with a solid rating on a smaller review base than the VIVO and FITUEYES picks.\n\nSitting just under FITUEYES Height Adjustable Standing Desk 36 Inch Wide Sit to Stand Converter, it costs more than FITUEYES Height Adjustable Standing Desk 36 Inch Wide Sit to Stand Converter. Here's the honest tradeoff: Higher price than similarly sized alternatives. And here's what it gets you instead: From an established ergonomic-mount brand. That's the real difference between the two picks, not just a ranking number.\n\nWorth knowing before you decide: Solid rating. On the other side, Smaller review base. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "32 x 22 inch platform, gas-spring lift"
@@ -338,7 +338,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eh8j3wCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3",
     "description": "The most compact manual converter in this comparison, at 26 inches, and also the cheapest, sharing VIVO's large K Series review pool.\n\nStanding Desk Converter 32 x 22, it's priced lower than Mount-It! Standing Desk Converter 32 x 22. The real tradeoff against that pick: Limited surface area for multi-monitor setups.\n\nOn the other side, Limited surface area for multi-monitor setups.",
     "specs": [
       "26 inch platform, gas-spring lift"

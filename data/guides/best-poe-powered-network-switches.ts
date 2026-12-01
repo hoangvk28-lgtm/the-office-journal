@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YtnQ1JuWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMGBNKS9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMGBNKS9",
     "description": "This unusual switch is itself powered by incoming PoE rather than a wall outlet, taking 1 PoE input and passing power plus data through to 3 PoE outputs, letting you install it anywhere without a nearby power receptacle, useful for extending a camera run beyond the standard 100-meter Ethernet limit.\n\nIt can extend data and PoE transmission up to an additional 100 meters on all 3 output ports, using 5W of the incoming power for itself and channeling the remaining 25W total budget (up to 25W per port) to the 3 outputs.",
     "specs": [
       "3 PoE-powered outputs, no wall power needed",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bdq-5P3-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHK6N2H4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHK6N2H4",
     "description": "UGREEN's 10-port switch pairs 8 PoE+ ports with 2 Gigabit uplinks and 60W of total PoE budget, with intelligent power management that cuts ports in priority order from 8 down to 1 if total draw exceeds the budget, rather than failing unpredictably.\n\nA single button toggles between Standard, Port Isolation (VLAN), and Extend modes, the latter stretching PoE transmission up to 820 feet for security camera deployments. PoE Auto Recovery restarts unresponsive devices automatically in Extend mode.",
     "specs": [
       "8x PoE+ @60W + 2 uplinks",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fYy+VFgML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWJMRTWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWJMRTWY",
     "description": "76-inch metal case, with a 65W total PoE budget and an Extend Mode button that stretches PoE transmission distance up to 820 feet for spread-out camera deployments.\n\nPoE Auto Recovery automatically reboots unresponsive PoE-powered devices without manual intervention, a real time-saver for unattended camera or AP installs. It stays fully fanless for silent operation in noise-sensitive spaces.",
     "specs": [
       "8x PoE+ ports @65W total",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nyBGJ-Y0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC",
     "description": "The GS308EP steps up from purely unmanaged with an Easy Smart web interface offering VLANs, QoS, port monitoring, and per-port PoE controls across 8 PoE+ ports with a 62W total budget, plus uninterrupted PoE that keeps power flowing during a switch reboot.\n\nIt targets small businesses that need basic network segmentation without a full managed-switch learning curve. The fanless metal design and desktop/wall-mount flexibility carry over from NETGEAR's unmanaged line.",
     "specs": [
       "8x PoE+ ports @62W, Easy Smart managed",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313hitd9m6S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082G2G2F8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082G2G2F8",
     "description": "The GS308PP delivers 8 PoE+ ports with an 83W total budget and dynamic PoE allocation, in NETGEAR's standard fanless unmanaged design with zero configuration required beyond plugging in devices.\n\nIt sits between NETGEAR's lower-power and higher-power 8-port PoE options, offering a reasonable middle ground for mixed camera and AP deployments without needing a managed interface.",
     "specs": [
       "8x PoE+ ports @83W total",

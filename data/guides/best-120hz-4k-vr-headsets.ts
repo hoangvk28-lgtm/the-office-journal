@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517Vejng7UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTG8P3TM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTG8P3TM",
     "description": "1 Dummy Plug edid Headless, High-Resolution Virtual is the top pick in this comparison. The 4K@120hz HDMI dummy plug allows your PC to activate the gpu and simulate a high-resolution virtual display for efficient task performance. Transform your computer into a “headless” system with a cost-effective solution that eliminates the need for expensive real monitors.\n\nHagibis 4K HDMI Dummy Plug EDID Emulator Plug Headless Ghost Display Adapter lands in a similar spot overall, but the deciding factor between the two is no drivers, software, or power required.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4K@120hz HDMI dummy plug allows your PC to activate",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31UUKwI0VTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW42WX8R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW42WX8R",
     "description": "Hagibis 4K HDMI Dummy Plug EDID Emulator Plug Headless Ghost Display Adapter is the best-value option in this roundup, priced lowest without a real capability gap. 4K@60hz: hagibis 4K@60hz HDMI dummy plug allows your PC to activate the gpu and simulate a high-resolution virtual display for efficient task performance. Hagibis edid emulator transforms your computer into a “headless” system with a cost-effective solution that eliminates the need for expensive real monitors.\n\n1 Dummy Plug edid Headless, High-Resolution Virtual, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K@60hz: hagibis 4K@60hz HDMI dummy plug allows your PC",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V1T3y11ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6",
     "description": "DESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes is a strong alternative worth comparing directly against the top pick. Please check the actual vr headset experience video in the main images or a+ content before purchase to avoid returns due to unmet expectations. Ios limited to youtube app control only, full interactive vr functions require android.\n\n1 Dummy Plug edid Headless, High-Resolution Virtual, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Please check the actual vr headset experience video",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XL5tautoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC5KR4MY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC5KR4MY",
     "description": "1 Dummy Plug, High-Resolution Virtual Display Emulator for PC is a strong alternative worth comparing directly against the top pick. HDMI dummy plug simple headless ghost display emulator plug & play - no drivers, no software, no power cables or configuration required. Applicable to any discrete graphics card, notebook with HDMI output, support PC windows, mac mini osx, linux, and other operating systems.\n\n1 Dummy Plug edid Headless, High-Resolution Virtual is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K@120hz-HDMI dummy plug can enable the PC",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414iePtkcML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX5KP85B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX5KP85B",
     "description": "1 Dummy Plug EDID Emulator, High-Resolution Virtual Display is a strong alternative worth comparing directly against the top pick. Energy-saving headless operation turn your computer into a headless system without using a physical monitor. Simple plug-and-play setup no drivers, software, or external power required.\n\n1 Dummy Plug edid Headless, High-Resolution Virtual, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Powerful gpu activation & virtual display the 4K@120hz HDMI",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416u-AxaIYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDJZW3C9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDJZW3C9",
     "description": "Meta Quest 3S 256GB is a strong alternative worth comparing directly against the top pick. Enjoy lightning-fast load times and next-gen graphics for smooth gaming powered by the snapdragontm xr2 gen 2 processor. Take gaming to a new level and blend virtual objects with your physical space to experience two worlds at once.\n\n1 Dummy Plug edid Headless, High-Resolution Virtual, the real difference worth noting is charge less, play longer and stay in the action with an improved battery that keeps up.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Break free from cords",

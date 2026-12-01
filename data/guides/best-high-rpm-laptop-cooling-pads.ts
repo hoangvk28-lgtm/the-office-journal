@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS",
     "description": "The listing documents a specific 5000 RPM top speed for its industrial-grade turbofan, the highest published figure in this guide, combined with a sealed foam design for pressure and a bottom air intake built to eliminate heat backflow on rear-exhaust gaming laptops. The speed adjustment range runs from 0 up to that maximum, so you're not locked into full speed at all times.\n\nHighest documented RPM figure in this guide. On price, it's actually priced above KLIM Everest Laptop Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Sustained max-speed use likely accelerates bearing wear versus lower RPM picks.",
     "specs": [
       "Turbofan up to 5000 RPM, 0-5000 variable",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41UxWt+tefL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Z71ZSM6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Z71ZSM6",
     "description": "KLIM documents two turbo fans rated at 4300 RPM each, moving what the listing calls very high volumes of air, with a detachable foam seal to create pressure and maximize effectiveness. Six selectable fan speeds via plus and minus buttons let you dial back from the 4300 RPM maximum for quieter use.\n\nOn the other side, Two fans rather than a single larger unit.",
     "specs": [
       "Two turbo fans, documented 4300 RPM",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD",
     "description": "This is the lower-RPM sibling of our top pick, documented at 4200 RPM with the same sealed foam and bottom air intake design targeting rear-exhaust gaming laptops specifically. The listing states noise up to 55dB at maximum speed, a full 10dB quieter than its 5000 RPM sibling, a meaningful real-world difference.\n\nOn the other side, Bottom intake requires laptop to actually vent from the rear or bottom.",
     "specs": [
       "Turbofan up to 4200 RPM, 0-4200 variable",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51aN6hnmwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLD8YSJ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLD8YSJ3",
     "description": "The GT300 documents a 4000 RPM industrial-grade turbofan combined with a concentrator nozzle, which the listing says accelerates airflow through the nozzle for more intense air pressure than a fan alone. A flexible sealing ring and replaceable air filter, meant to be swapped every 2 to 6 months, add dust protection on top of the raw fan speed.\n\nThe real tradeoff against that pick: Filter requires periodic replacement, an ongoing cost.\n\nOn the other side, Mid-to-high price point.",
     "specs": [
       "Turbofan up to 4000 RPM with concentrator nozzle",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51Tb3323xjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG",
     "description": "The V10 documents up to 3500 RPM from a high-efficiency pure copper motor, with a stated 38 degree Celsius reduction within minutes. The listing explicitly frames this as suited for high CFM airflow needs on 13 to 17 inch laptops, including support for liquid metal-cooled laptops thanks to a flat contact surface.\n\nOn the other side, Lower documented RPM than the IETS and KLIM picks above.",
     "specs": [
       "Documented up to 3500 RPM, pure copper motor",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "Razer documents a 140mm brushless fan spinning up to 3000 RPM, the lowest top-speed figure among the documented picks in this guide, but paired with adaptive smart cooling that automatically adjusts speed based on system temperature rather than running at a fixed setting. An airtight pressure chamber with foam seals is meant to make each RPM count for more airflow than an unsealed design would.\n\nOn the other side, Requires Razer Synapse software for full customization.",
     "specs": [
       "Documented up to 3000 RPM, 140mm brushless fan",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mZs4mzS3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X",
     "description": "5-inch fan a 'turbo' fan and states a 44 degree Celsius reduction in 90 seconds, but does not publish an actual RPM figure, so we're including it here with that caveat rather than ranking it against the picks with documented speeds. Judge its performance on the stated temperature drop instead of assuming 'turbo' implies a specific speed tier.\n\nThe real tradeoff against that pick: No published RPM figure despite 'turbo' branding.\n\nOn the other side, Premium price without a headline speed spec to justify it.",
     "specs": [
       "Turbo fan branding, RPM not published",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "Like its sibling above, this V12 variant describes a large-diameter turbo booster fan and a 44 degree Celsius stated reduction without publishing a specific RPM number, so we're closing this guide with it as another honest turbo-branded-but-undocumented case. Its listed noise ceiling of up to 70dB is the highest in this entire guide, documented figure or not.\n\nOn the other side, Premium price without a verifiable speed spec.",
     "specs": [
       "Turbo fan branding, RPM not published",

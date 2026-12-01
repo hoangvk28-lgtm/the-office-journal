@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z9HePn5LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXM4LSDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXM4LSDL",
     "description": "Packing Tape Dispenser Gun is our overall pick in this lineup. Versatile sealing solution - well suited to sealing cartons, organizing items, or preparing shipments, this tape dispenser set serves as a dependable tool for home, office, shipping, and warehouse packaging needs. Adaptive tension control - designed with an adjustable brake system, this heavy-duty tape dispenser maintains proper tension and alignment for consistent, tidy application on various boxes and cartons.\n\nAgainst Sooez Weighted Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Versatile sealing solution - well suited to sealing cartons",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DLFrGUewL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYPBGPNM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYPBGPNM",
     "description": "Sooez Weighted Tape Dispenser is a strong alternative worth comparing directly against the top pick. No more boring industrial-style, multiple colors available to match your desk. Built-in storage compartment holds scissors, pens and other supplies to save your searching time and tidy up your desk.\n\nSet next to Packing Tape Dispenser Gun, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Add style to your workflow",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HV1vlmAvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS",
     "description": "Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted is a low-cost pick that doesn't skip the essentials. 1\" Core and 3\" core fit both small tapes and also big roll tapes, our desktop tape dispenser is a handy item that can be placed anywhere. The desktop tape dispenser has a high quality blade to cut of the required length of tape easily and quickly.\n\nPacking Tape Dispenser Gun is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "1\" Core and 3\" core fit both small tapes and also big roll tapes",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KLdk9H+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A27YEI0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A27YEI0",
     "description": "Excell ET-12271 Extra Wide Multi-Track Multi-Rolls Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. The excell ex-17 steel desktop tape dispenser is an industrial grade steel desk tape dispenser. Includes a safety guard over the serrated blade which can easily be pushed back when you’re ready to cut your tape.\n\nThis dispenser is made for 3-inch diameter core tape, which is the main thing that distinguishes this pick from Packing Tape Dispenser Gun.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Excell ex-17 steel desktop tape dispenser is an industrial grade steel desk tape dispenser",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gTa0uK36L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01D1SLEVQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01D1SLEVQ",
     "description": "GGR Supplies ET-12270 Blue/Grey Premium Steel Desk Top Dispenser: 2 in. Wide is a strong alternative worth comparing directly against the top pick. The desktop tape dispenser is made from industrial-grade steel and accommodates two single rolls of 1-inch tape up to 3 inches wide, with a 3-inch diameter core or one 2” roll. The dispenser is equipped with a sturdy, weighted rubber-lined base that can be removed for mounting directly to a surface or left on for added stability and surface protection.\n\nSet next to Packing Tape Dispenser Gun, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Desktop tape dispenser is made from industrial-grade steel",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sx6RrRzyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP9RZPKY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP9RZPKY",
     "description": "By Excell Triple Premium Extra Wide Metal Multi-Roll Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. High-quality multi-track tape dispenser with extra wide, anti-rust blade to reduce working time from aligning the tape end with cutting edge. Steel desktop tape dispenser that comes with suction cup feet to secure the dispenser to a work surface for a no slipping guaranteed stability.\n\nPacking Tape Dispenser Gun is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "High-quality multi-track tape dispenser with extra wide",

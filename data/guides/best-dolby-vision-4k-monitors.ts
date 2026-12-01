@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is our overall pick in this lineup. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nThe gap between this and Alienware 27 4K Dual-Resolution Gaming Monitor isn't in the essentials, it shows up in immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vOE1nApbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1SDSYV6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1SDSYV6",
     "description": "Alienware 27 4K Dual-Resolution Gaming Monitor is a strong alternative worth comparing directly against the top pick. See the rich contrast between darks and brights with dolby vision and vesa displayhdr 600 certification. Experience dynamic, vivid colors with 95% dci-p3 color coverage.\n\nHeld up against Dell 27 Monitor S2725QS, both cover the basics equally well, what actually separates them is capture life-like nuances with your monitor calibrated with delta e<2 color accuracy.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Dual-resolution ips gaming monitor with native 4K and fhd",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kv9TxT8qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D23BYB66?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D23BYB66",
     "description": "ASUS ProArt PA32UCDM 32 Inch 4K 240Hz OLED Professional Monitor for Mac is the priciest pick in this lineup. 1 ms (gtg) response time for smooth rendering. 1000 Nits peak brightness with vesa displayhdr true black 400 for exceptional color contrast.\n\nDell 27 Monitor S2725QS lands in a similar spot overall, but the deciding factor between the two is true 10-bit color depth and quantum dot technology provide 100% srgb, 99% dci-p3 and bt.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-performance display panel",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4172aUcZvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2",
     "description": "ASUS TUF Gaming VG27UQ1A 27 Inch 4K 160Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. Features 3840 x 2160 resolution gaming monitor with ultra-fast 160hz refresh rate designed for professional gamers and immersive gameplay. Elmb sync technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nSet next to Dell 27 Monitor S2725QS, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Features 3840 x 2160 resolution gaming monitor with ultra-fast",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514Oee2f1YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLLGSJFT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLLGSJFT",
     "description": "LG 32UR550K-B 32-inch Ultrafine 4K UHD (3840 x 2160) Computer Monitor is a strong alternative worth comparing directly against the top pick. Master every pixel - bring every detail to life with lg’s ultrafine 32” 4K uhd HDR display. Stream in stunning detail with the lg ultrafine 4K display.\n\nDynamic action sync - don’t miss a beat, a detail worth checking closely before choosing between this and Dell 27 Monitor S2725QS.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Master every pixel - bring every detail to life",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418-EG98QgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8YZPY9D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8YZPY9D",
     "description": "Alienware AW2725Q 27\" 4K QD-OLED Gaming Monitor, 240Hz is a strong alternative worth comparing directly against the top pick. 7\" quantum dot oled panel with 3840 x 2160 resolution, 166 ppi and 99% dci-p3 color gamut. 03ms gtg response time, designed for competitive and fast-paced gaming.\n\nAgainst Dell 27 Monitor S2725QS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K qd-oled display",

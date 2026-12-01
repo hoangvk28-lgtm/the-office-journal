@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uZzRRz-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB",
     "description": "Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth is the top pick in this comparison. A roku account and internet connection are required for activation (creating an account is free). A simple and fast home screen: enjoy a simple projector interface with intuitive navigation, quick search, and personalized recommendations.\n\nAurzen Roku TV D1R air USB-C Powered Smart Portable Outdoor Projector White covers similar ground, though 1080p full HD resolution: enjoy your favorite movies and tv shows in stunning high-definition picture quality for enhanced clarity and detail is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Roku account and internet connection are required",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418sG9-Rv-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSQKP7RF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSQKP7RF",
     "description": "Aurzen Roku TV D1R air USB-C Powered Smart Portable Outdoor Projector White is a strong alternative worth comparing directly against the top pick. A roku account and internet connection are required for activation (creating an account is free). Portable roku tv smart projector: meet the world's 1st portable roku tv smart projector with roku tv built in.\n\nHeld up against Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth, both cover the basics equally well, what actually separates them is portable gimbal design, no cable interference: this small projector is built for real room-to-room use, with a smooth-damping gimbal stand that rotates fluidly and stays steady without sinking.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Roku account and internet connection are required",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bG9V-hgNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4QGWCDB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4QGWCDB",
     "description": "Boldever Roku TV 1080P FHD Mini Smart Projector with Wi-Fi and Bluetooth is a strong alternative worth comparing directly against the top pick. A roku account and internet connection are required for activation (creating an account is free). Official roku tv built in.\n\nTof real-time auto focus & auto keystone, which is the main thing that distinguishes this pick from Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Roku account and internet connection are required",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iEFxTvbeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDGLZKKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDGLZKKM",
     "description": "Aurzen Roku TV D1R Cube Smart Outdoor Projector with WiFi and Bluetooth is the priciest pick in this lineup. A roku account and internet connection are required for activation (creating an account is free). The world’s first roku tv smart projector.\n\nSide by side with Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth, the real difference worth noting is a simple and fast home screen.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Roku account and internet connection are required",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b8V4R39hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR92YNYF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR92YNYF",
     "description": "Miroir Roku TV Smart Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. Better suited for desktop placement 2.\n\nSet next to Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Better suited for desktop placement"
@@ -346,7 +346,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b6RehBNaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR8H19R2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR8H19R2",
     "description": "Miroir Roku TV Smart Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick.\n\nSet next to Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "See full specifications on the product listing"
@@ -371,7 +371,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6",
     "description": "YGSKK Mini Projector with Wifi and Bluetooth is a strong alternative worth comparing directly against the top pick. This is a projector for iphone. Ygskk projector for bedroom is equipped with three interfaces: HDMI, USB and audio (with an HDMI cable included).\n\nThis is a model featuring electric focusing function portable projector, its operation is more convenient than other manual focusing functions on the market, which is the main thing that distinguishes this pick from Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Projector with wi-fi and bluetooth is equipped",
@@ -399,7 +399,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XITkJM-BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYMNJKSQ",
     "description": "4 is the most affordable pick here that still clears the capability floor for this category. 2ft distance for a 80\" screen. Enhanced clarity and brightness: with 200 ANSI and an 2000:1 contrast ratio, this projector provides sufficient brightness for casual movie watching, kids' shows, or gaming.\n\nSide by side with Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth, the real difference worth noting is this mini proyector offers flexibility with ceiling mounting, table placement, tripod installation, or 180-degree rotation.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "For the best viewing experience, we recommend",

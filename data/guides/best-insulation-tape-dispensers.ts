@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YsuU5SmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C",
     "description": "Officemate 2-in-1 Heavy Duty Tape Dispenser is the strongest all-around choice here. Accommodates standard 2-inch packing tape and 3/4-inch tape rolls. 5 lb base firmly grips the desk, allowing smooth one-hand dispensing without shifting during use.\n\nPen- Heavy Duty Packing Tape Dispenser Gun, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Fits multiple tape sizes",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VrA3+g8uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BDRZRS5K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BDRZRS5K",
     "description": "Pen- Heavy Duty Packing Tape Dispenser Gun is a strong alternative worth comparing directly against the top pick. Each tape dispenser is designed for 2-inch wide tape rolls with a smooth rolling mechanism and serrated cutting edge, allowing fast and efficient box sealing in warehouse, office, or home use. The set includes durable clear packing tape rolls that adhere strongly to cardboard and shipping materials, helping secure parcels for storage, transport, and logistics operations.\n\nSet next to Officemate 2-in-1 Heavy Duty Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Each tape dispenser is designed for 2-inch wide tape",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RqPKV+jGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PK99NR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PK99NR8",
     "description": "Amazon Basics Packaging Tape Dispenser Gun is a strong alternative worth comparing directly against the top pick. Professional-quality hand-held packing tape dispenser with ergonomic handle. 88-inch tape with 3-inch inner paper core.\n\nOfficemate 2-in-1 Heavy Duty Tape Dispenser covers similar ground, though adjustable brake knob controls tape tension and delivery for efficient sealing and low-waste is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Professional-quality hand-held packing tape dispenser with ergonomic handle",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51b9hFRSYiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJXG8YR9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJXG8YR9",
     "description": "Duck Brand Window Kit Tape with Refillable Dispenser is a strong alternative worth comparing directly against the top pick. Quickly and easily install window insulation kits with this handheld window kit tape dispenser; features silicone pads for increased hand comfort; comes with heavy duty, double-sided window kit tape. Window kit tape dispenser is refillable and can be used for more than one application; includes 24 ft of heavy duty, double-sided window kit tape but can hold up to 54 ft of tape total.\n\nOfficemate 2-in-1 Heavy Duty Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Window kit tape dispenser",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SLvqCWTAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6HTWST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6HTWST",
     "description": "2 Pack Heavy Duty Packing Tape Dispenser Gun is a strong alternative worth comparing directly against the top pick. Includes two blue 2-inch packing tape dispenser guns for packing, shipping, moving, and storage. Fits 3-inch core tape: compatible with carton sealing tape up to 2 inches wide and a standard 3-inch core, including commonly used clear, tan, and colored packing tapes.\n\nSet next to Officemate 2-in-1 Heavy Duty Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "2-Pack packing tape dispensers",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is the best-value option in this roundup, priced lowest without a real capability gap. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nReplaceable core hub holds up to 1 in, which is the main thing that distinguishes this pick from Officemate 2-in-1 Heavy Duty Tape Dispenser.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Classic tape dispenser",

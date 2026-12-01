@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "896",
     "imageUrl": "https://m.media-amazon.com/images/I/51YpYvY4LwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ",
     "description": "This clamps to your desk underside without drilling, adding two genuine slide-out drawer compartments where none existed before, the clearest match for a buyer specifically wanting a hanging drawer unit rather than an insert tray for an existing drawer.\n\nIt leads this comparison mainly on rated capacity and build reinforcement for a loaded file collection, worth weighing directly against the INLDY Under Desk Drawer.\n\nTwo compartments for organized storage.",
     "specs": [
       "Clamp-on, no drilling",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "75",
     "imageUrl": "https://m.media-amazon.com/images/I/61-H71DCbEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJDS9JZ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJDS9JZ8",
     "description": "A more compact single-drawer alternative to the Homeify pick above, this clamp-on unit carries a higher rating despite a smaller review count, appropriate if you only need one added compartment rather than two.\n\nSet against the Homeify Under Desk Drawer Organizer Clamp, the tradeoff here comes down to mounting method and tier count versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Clamp-on, no drilling",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,000",
     "imageUrl": "https://m.media-amazon.com/images/I/51FalFi-PqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005XK3R02?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005XK3R02",
     "description": "Honesty note: this is a different product from the clamp-on picks above, an insert tray that organizes the inside of an existing desk drawer with adjustable compartments, not a hanging unit that adds a new drawer. It carries the highest rating in this comparison.\n\nRelative to the INLDY Under Desk Drawer, this pick leans toward a different priority, whether that's a lower price, a different attachment method, or a finish suited to a different space.\n\nAdjustable width fits varied drawer sizes.",
     "specs": [
       "In-drawer insert tray, not a hanging unit",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "148",
     "imageUrl": "https://m.media-amazon.com/images/I/31L34YVEzzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CRT7XZT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CRT7XZT",
     "description": "Also an in-drawer insert tray rather than a hanging unit, this 7-compartment design offers more distinct storage sections than the Officemate tray, at a lower price, for buyers organizing small supplies within an existing drawer.\n\nCompared with the Officemate Expandable Drawer Organizer Tray above, this pick trades some of that pick's capacity or adjustability for a different balance of price and mounting simplicity, worth weighing against your own wall or desk situation.",
     "specs": [
       "In-drawer insert tray, not a hanging unit",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "22",
     "imageUrl": "https://m.media-amazon.com/images/I/41AwVl4-0IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZMWPW2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZMWPW2",
     "description": "A third interpretation of this ambiguous search: a hanging file organizer rather than a general drawer, purpose-built for hanging documents under the desk. Include this if your actual need is file storage rather than a general small-supply drawer.\n\nSet against the TRU RED Expandable Plastic Drawer Organizer, the tradeoff here comes down to mounting method and tier count versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Under-desk hanging attachment, no drilling",

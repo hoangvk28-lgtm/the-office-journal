@@ -187,7 +187,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,879 Amazon ratings",
     "reviews": "3,879 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31mZFgA530L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ1G18T3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ1G18T3",
     "description": "A compact, ultra-thin design that packs easily for travel while remaining stable enough for daily desk use, a reasonable middle ground rather than an extreme compromise toward either use case.\n\nGenuine middle ground between travel-light and desk-stable. On price, it's actually priced above Travel Essentials, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not the lightest option for pure travel use.",
     "specs": [
       "Ultra-thin, small design",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 10,415 Amazon ratings",
     "reviews": "10,415 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/318aKVnZqgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMF7PJ4X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMF7PJ4X",
     "description": "5W USB output for charging on the go.\n\nOn the other side, 6ft cord longer than needed for pure travel.",
     "specs": [
       "Travel-focused design, 22.5W USB",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,060 Amazon ratings",
     "reviews": "3,060 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31iBWghoXML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKBZ28T4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKBZ28T4",
     "description": "Marketed as cruise approved, meaning it's designed without the surge-protection circuitry most cruise lines prohibit, useful if travel occasionally includes cruises alongside desk use.\n\nOn the other side, Less ideal as a primary daily desk surge protector.",
     "specs": [
       "Cruise-approved design, 4ft cord",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 7,912 Amazon ratings",
     "reviews": "7,912 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31NwD9wXW2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWY8FBFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWY8FBFP",
     "description": "Explicitly no surge protector by design for cruise compliance, at a lower price than the ORICO alternative, with 6 outlets for more capacity. ETL listed for basic electrical safety.\n\nThe real tradeoff against that pick: No surge protection at all, by design.\n\nOn the other side, Verify current cruise line policy before travel.",
     "specs": [
       "6 outlets, no surge protector, ETL listed",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 1,477 Amazon ratings",
     "reviews": "1,477 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31xcdMajEFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPKKMPBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPKKMPBD",
     "description": "8 outlets and 4 USB ports (including USB-C) with a long 10ft cord, more desk-first capacity than the travel-optimized picks in this guide, still packable if needed occasionally.\n\nOn the other side, Higher price relative to travel-only alternatives.",
     "specs": [
       "8 outlets, 4 USB ports (1 USB-C)",

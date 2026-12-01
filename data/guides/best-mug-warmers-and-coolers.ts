@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418DMXkSP8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C68YFPSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C68YFPSG",
     "description": "SWEETFULL Coffee Mug Warmer is the strongest all-around choice here. 2\" super large heating panel, which can quickly heat coffee in cups of various sizes. Designed for worry-free use, this coffee mug warmer features 4h auto shut off to help prevent overheating during extended use.\n\nSet next to Supsonic - 16oz Self Heating Coffee Mug, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Updated 3 temperature settings",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nOp-OKU+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJR21ZH2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJR21ZH2",
     "description": "Supsonic - 16oz Self Heating Coffee Mug is a strong alternative worth comparing directly against the top pick. Get barista-level temperature control at your fingertips. Supsonic heated coffee mug features a built-in battery that provides long-lasting power, enough to meet your needs for extended periods of study, work, or long-distance travel.\n\nSWEETFULL Coffee Mug Warmer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "3-Touch precision",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cMANyXNiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYNPC4LP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYNPC4LP",
     "description": "Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. The ikago coffee mug warmer with 1°f precise temperature control fine-tunes your beverage from 100°f to 175°f. Designed with a customizable 1-12 hour timer to match your routine, our desk coffee warmer plate ensures worry-free daily use.\n\nSWEETFULL Coffee Mug Warmer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Ikago coffee mug warmer with 1°f precise temperature control fine-tunes your beverage from 100°f to 175°f",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41o33HFMUKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9",
     "description": "House Gem Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. 3 Temperature settings & fast heating: choose 130°f, 150°f, or 176°f to quickly heat coffee, tea, milk, or cocoa and keep it at your preferred temperature. The large high-temperature-resistant glass surface fits most flat-bottom ceramic, glass, and stainless-steel mugs.\n\nSWEETFULL Coffee Mug Warmer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "3 Temperature settings & fast heating",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cqWO-diJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1PQZRMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1PQZRMQ",
     "description": "PALTIER Coffee Mug Warmer is the priciest pick in this lineup. Heating / cooling / charging 3-in-1: a drink/coffee cooler to bring you some refreshing when hot, a coffee heater to bring you some warmth when cold, a wireless phone charger when need. Just place your phone on the charging base directly.\n\nAgainst SWEETFULL Coffee Mug Warmer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Heating / cooling / charging 3-in-1: a drink/coffee cooler to bring you some refreshing when hot",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vHIVi6odL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSZ5V2VF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSZ5V2VF",
     "description": "VOBAGA Mug Warmer Set is a strong alternative worth comparing directly against the top pick. A 11oz ceramic mug paired with a green mug warmer, an all-in-one solution to keep coffee temperature consistent from the first to last sip. Simplify your routine with single-button operation.\n\nSWEETFULL Coffee Mug Warmer lands in a similar spot overall, but the deciding factor between the two is automatically turns off after 4 hours.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "The well suited gift set for coffee lovers",

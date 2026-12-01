@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PRqHBxowL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00M9R3VGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00M9R3VGM",
     "description": "JIC Gem Black Agate Geode Bookends Decorative Stone Book Holder Heavy Duty is the strongest all-around choice here. And back retains the natural rough crust of agate, concave and convex. Pure agate stone gives you a natural beauty; natural texture and simple fashion design, reflecting the simple and generous.\n\nKaribiber Travertine Bookends for Heavy Books is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "1 Pair",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4113aKOsUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VBQ2JH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VBQ2JH",
     "description": "Karibiber Travertine Bookends for Heavy Books is a strong alternative worth comparing directly against the top pick. This bookends for shelves made of roman travertine, which is produced in italy. The heavy duty bookends weight 6lb and are equipped with 4 non-slip pads to effectively minimize scratches on your desktop.\n\nJIC Gem Black Agate Geode Bookends Decorative Stone Book Holder Heavy Duty covers similar ground, though the bookends for heavy books, lightweight and beautiful books is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Strong and durable",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41w80L+HyEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S1M972T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S1M972T",
     "description": "Agate Geode Bookends Heavy Duty Teal Crystal Stone Book Holders Decorative is a strong alternative worth comparing directly against the top pick. 1 Pair of agate bookends (weight 2-3 lbs). Keeps books, movies, and cds vertically organized.\n\nJIC Gem Black Agate Geode Bookends Decorative Stone Book Holder Heavy Duty covers similar ground, though smooth and cool to the touch is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "1 Pair of agate bookends (weight 2-3 lbs)",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410HrNhRMhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097F3X8BP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097F3X8BP",
     "description": "Nature's Decorations Natural Agate Bookends is a strong alternative worth comparing directly against the top pick. Geode bookends - enhance your bookshelf decor with these stunning natural natural agate book ends, fitted with non-slip grips they are designed to hold your books securely and add a touch of elegance to your home. Heavy duty bookends - our book ends are designed to hold books heavy duty, ensuring your even the most heavy books stay upright.\n\nJIC Gem Black Agate Geode Bookends Decorative Stone Book Holder Heavy Duty is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Geode bookends - enhance your bookshelf decor with these stunning natural natural agate book ends",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GBa9D+urL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBYQ8Z9Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBYQ8Z9Z",
     "description": "Creative Co-Op Half Arch Marble Bookends is the best-value option in this roundup, priced lowest without a real capability gap. A pair of green marble bookends, each featuring a graceful half-arch design that brings a touch of architectural elegance. An impeccable choice for modern, boho, or minimalist interiors, these bookends add a serene yet sophisticated vibe.\n\nIdeal for keeping books aligned and beautifully displayed on shelves or desks, which is the main thing that distinguishes this pick from JIC Gem Black Agate Geode Bookends Decorative Stone Book Holder Heavy Duty.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Pair of green marble bookends",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Lvb7sYSLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTJ13S97?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTJ13S97",
     "description": "Nature's Decorations Agate Bookends is the premium option here, positioned above the rest on price. Geode bookends - enhance your bookshelf decor with these stunning natural green agate book ends, fitted with non-slip grips they are designed to hold your books securely and add a touch of elegance to your home. Us company - nature's decorations is a us-based company that only uses the highest grade geode stone, ensuring a+ quality for your home decor, office decor, and shelf decor needs.\n\nSet next to JIC Gem Black Agate Geode Bookends Decorative Stone Book Holder Heavy Duty, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Geode bookends - enhance your bookshelf decor with these stunning natural green agate book ends",

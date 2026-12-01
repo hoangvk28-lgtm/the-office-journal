@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21wYkIdxwbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085KS9L4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085KS9L4M",
     "description": "Ember Charging Coaster 2 is our overall pick in this lineup. Simply place your ember mug on the charging coaster to use it; the coaster will charge an ember mug's empty battery in approximately 2 hours; once the LED turns green your mug is 100% charged. Let the experience of ember last all day long with an extra charging coaster; enjoy the convenience of having one coaster in the kitchen and another in the office, so your ember is always ready wherever you are.\n\nMug Warmer, Portable Charger, Wireless Coffee Cup Warmer for Desk, 3 Temp is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Ember coffee mug and ember travel mug charging",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416bZwDx6KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC32ZNMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC32ZNMR",
     "description": "Mug Warmer, Portable Charger, Wireless Coffee Cup Warmer for Desk, 3 Temp is the premium option here, positioned above the rest on price. Enjoy warm drinks anytime, anywhere. Customize your warmth with 3 heat levels (113°f (45°c) / 131°f (55°c)/ 149°f (65°c)).\n\nSide by side with Ember Charging Coaster 2, the real difference worth noting is it’s also a portable power source.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Portable design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fVtIS9AIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLL67SF4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLL67SF4",
     "description": "Coffee Mug Warmer with 15W Wireless Phone Charger & 3A USB Charging Port is a strong alternative worth comparing directly against the top pick. Keep drinks hot up to 149°f: featuring three temperature settings (113°f, 131°f, and 149°f), this coffee cup warmer keeps your coffee, tea, or milk warm for hours. With the high-tech polyimide (pi) film material, the warmer delivers fast, uniform heat without hot spots.\n\nSide by side with Ember Charging Coaster 2, the real difference worth noting is safely melts wax cubes or heat scented candles without an open flame.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Keep drinks hot up to 149°f: featuring three temperature settings",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xNNvPg78L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN",
     "description": "BEARWIND Coffee Mug Warmer for Desk is the best-value option in this roundup, priced lowest without a real capability gap. Fast heat, 4 temps: never drink cold coffee again! Enjoy peace of mind with a smart 2 to 12 hour timer and 4-hour auto shut-off.\n\nSide by side with Ember Charging Coaster 2, the real difference worth noting is the bright, intuitive display shows both heat and timer at a glance.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Fast heat, 4 temps",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41z8cPy5PbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D93T2ZKH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D93T2ZKH",
     "description": "Coffee Mug Warmer for Desk with 15W Wireless Charging Pad is a strong alternative worth comparing directly against the top pick. Mug warmer (plug in) + wireless charger + night light + phone stand: all-in-one compact design coffee warmer well suited to office, home, or travel. 15W fast wireless charger + convenient phone stand: provides up to 15w wireless charging for compatible phones and devices.\n\nAgainst Ember Charging Coaster 2, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Mug warmer (plug in) + wireless charger + night",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rtYoSJBdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ3Q1LBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ3Q1LBG",
     "description": "Coffee Mug Warmer and Phone Charger is a strong alternative worth comparing directly against the top pick. 5w fast wireless charger and a heated cup warmer in one compact device., 55°c/65°c/75°c) to meet different heating needs.\n\nHeld up against Ember Charging Coaster 2, both cover the basics equally well, what actually separates them is sleek, minimalist appearance fits any desk decor.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "2-In-1 design for dual convenience",

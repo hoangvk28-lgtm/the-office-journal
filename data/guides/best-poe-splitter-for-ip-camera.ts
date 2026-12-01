@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zlK2OuOML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZSSFFYD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZSSFFYD",
     "description": "Its multiple protection features include isolation circuit, short-circuit, and overvoltage protection.\n\n5Gbps speed specifically future-proofs your camera installation for higher-resolution footage that exceeds standard Gigabit bandwidth.\n\nBest for buyers with a high-power, high-bandwidth 4K camera needing both fast Ethernet and 36W of power.",
     "specs": [
       "12V/3A (36W) with IEEE 802.3bt source",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21X6mchhQDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK92QSSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK92QSSN",
     "description": "9A, or 24V/3A via terminal blocks, letting one splitter accommodate cameras and accessories across dramatically different voltage requirements. Its intelligent LED indicator specifically shows which voltage output is currently active for easy verification.\n\nCompared to the fixed-voltage picks in this comparison, this one's specifically stated application for an outdoor PTZ camera with extra wiper or IR illuminator, sharing up to 72W total power, targets demanding multi-accessory camera installations.\n\nBest for buyers powering a PTZ camera with accessories like a wiper or IR illuminator needing multiple voltage options.",
     "specs": [
       "Switchable 5V/9V/12V/24V DC output",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PCtmYpylL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C88V9QWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C88V9QWL",
     "description": "1mm connector sizes, a useful dual-compatibility feature that removes guesswork about which exact barrel connector size your specific camera uses. 5A output automatically detects power supply from the PSE module.\n\n5A rating give it broader real-world fit across different 5V IP camera models without needing to verify the exact barrel size beforehand.\n\nBest for buyers unsure of their exact camera's DC connector size who want dual compatibility.",
     "specs": [
       "5V 2.5A output, dual 5.5x2.5mm & 5.5x2.1mm compatible",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Bc62TI82L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZH5V89T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZH5V89T",
     "description": "1mm plug is not compatible with the newer v2 revision, a useful and specific compatibility warning. 5KV isolation is specifically named for electrical safety.\n\nCompared to the dual-compatible pick above, this one's lower price and explicit device-generation warning make it a good fit specifically for buyers who've verified their exact camera or smart home device revision beforehand.\n\nBest for buyers who've confirmed their exact camera's DC connector size and want the lowest price.",
     "specs": [
       "5V 2.4A (12W max), 5.5x2.1mm DC plug only",

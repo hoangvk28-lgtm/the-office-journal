@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/411QfHzyGRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFFRG424?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFFRG424",
     "description": "This wooden clock is the clearest photo-customization option in this list, supporting an engraved image rather than text alone. Wood construction gives it a warm base material that suits a personal, sentimental image well.\n\nGenuine photo engraving, not text only. On price, it comes in below Executive Gift Shoppe | Personalized Glass Table Clock with Silver Finish Accents and Custom Engraving on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data and engraving turnaround on the listing.",
     "specs": [
       "Wood construction",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-tdoWEyKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V7CQ62G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V7CQ62G",
     "description": "This glass clock with silver finish accents represents the premium material tier of custom text engraving in this list, distinct from the wood and mahogany options elsewhere. The engraving sits on genuine glass, giving it a crisper, more formal look than a wood surface.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Glass construction",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KphJ99WZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH",
     "description": "5 inches, this crystal clock is the most compact custom-engraved piece in this list, a reasonable choice if you want genuine crystal material without a large desk footprint. Custom engraving is included in the listed price.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Crystal material",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4148wkUCCUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKH8D5CW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKH8D5CW",
     "description": "This custom-engraved clock is the only pick in this list that pairs personalization with a genuine alarm function, worth prioritizing if the person receiving it will actually use it daily rather than just display it. An included AA battery means it works immediately.\n\nThe real tradeoff against that pick: Text engraving only, no photo customization.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Desk or shelf placement",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QKi6iqlcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CK4JJ82C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CK4JJ82C",
     "description": "This arch-shaped glass clock delivers custom text engraving at a noticeably lower price than the Executive Gift Shoppe glass pick above, a solid choice if you want glass material without the premium price tag. The distinct arch shape also gives it a different silhouette than the more traditional rectangular custom clocks in this list.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Arch glass construction",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jQ2lAQT5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086VQSCQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086VQSCQN",
     "description": "This mahogany desktop clock offers custom text engraving on a traditional wood surface, a different aesthetic than the glass and crystal options elsewhere in this list, and it includes an alarm function on top of the personalization. The arched shape adds a classic, executive-desk silhouette.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Mahogany wood construction",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ToJRpm5WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08QYXQYTX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08QYXQYTX",
     "description": "This custom-engraved piece combines a digital clock with a pen cup organizer, meaning your customization sits on a multi-function desk object rather than a display-only clock. Customization is included free in the price, a real cost advantage over picks that charge separately for engraving.\n\nThe real tradeoff against that pick: Digital display less about engraving craft than material picks here.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Digital clock with pen cup organizer",

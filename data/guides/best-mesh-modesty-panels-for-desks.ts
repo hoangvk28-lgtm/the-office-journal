@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m5h6S64aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNGDRN2N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNGDRN2N",
     "description": "VIVO Black Under Desk 48 in Cable Management Sleeve is the top pick in this comparison. Lightweight 48\" side desk skirt: provides the well suited layer of privacy to make your work area more comfortable throughout the long work day. Keeps your work area clean and organized with two top slots in the screen to keep your computer cords evenly spaced and conveniently hidden.\n\nVIVO Black Clamp-on 60 inch Desk Cable Management Sleeve covers similar ground, though this desk skirt only requires two screws for a secure fit is what tips the choice one way or the other.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Lightweight 48\" side desk skirt",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OZhS5uhhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VB2V6VG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VB2V6VG",
     "description": "VIVO Black Clamp-on 60 inch Desk Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. Clamp-on 60\" desk skirt: provides the well suited layer of privacy to make your work area more comfortable throughout the work day. The c-clamps attach to your desk with no drilling required, and underside padding protects your table surface from scuffs and scratches.\n\nSet next to VIVO Black Under Desk 48 in Cable Management Sleeve, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Clamp-on 60\" desk skirt",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eHAjoSbFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089B6Y7HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089B6Y7HB",
     "description": "Under Desk Modesty Panel for Office Desks and Sit Stand Workstations is a strong alternative worth comparing directly against the top pick. Our desk modesty panel is designed to cover the sides of your desk, giving you optimal privacy and coverage. Our under desk panel features a simple cable and wire system using intuitive pockets that hold your cords in place, keeping them hidden and out of sight.\n\nVIVO Black Under Desk 48 in Cable Management Sleeve is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Sleek desk modesty",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4167xE28jVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC6KZD9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC6KZD9H",
     "description": "2\" Felt Modesty Panel is a strong alternative worth comparing directly against the top pick. This dual-purpose panel provides leg coverage while organizing cords and power strips for a tidy, professional workspace. Features a durable mesh compartment and adjustable hook-and-loop straps to act as a desk cord organizer, securely holding all your adapters and wires in one accessible place.\n\nThe gap between this and VIVO Black Under Desk 48 in Cable Management Sleeve isn't in the essentials, it shows up in achieve effortless cord management under desk with our no drill setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Dual-purpose panel provides leg coverage while organizing cords and power strips for a tidy",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316C4K3DpBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWYJ6HRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWYJ6HRS",
     "description": "VIVO Black Laminate 59 x 12 in Modesty Panel for Office Desk is the priciest pick in this lineup. 8” panel attaches to your workstation for privacy below your desk, convenient cable routing, and a complete appearance for your workstation. Route your cables along the back of the panel for a clean and organized workspace that encourages concentration and boasts professionalism.\n\nVIVO Black Under Desk 48 in Cable Management Sleeve is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Laminate modesty panel",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GzI5fQmhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ1HWXD8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ1HWXD8",
     "description": "HolyMaji 60\" Under Desk Privacy Panel Self-Adhesive Modesty Panel with Wire is a low-cost pick that doesn't skip the essentials. Our 60-inch under desk privacy panel provides dual functionality - shielding your workspace while organizing cables. Features strong self-adhesive backing for tool-free installation.\n\nSpecially designed to conceal and organize messy cables under your desk, a detail worth checking closely before choosing between this and VIVO Black Under Desk 48 in Cable Management Sleeve.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "60-inch under desk privacy panel provides dual functionality - shielding your workspace while organizing cables",

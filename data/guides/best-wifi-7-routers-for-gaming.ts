@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "192 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31eGwNO+AkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVV9KJSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVV9KJSN",
     "description": "A genuine tri-band gaming router including the 6GHz radio with 320MHz channel width support, appropriate for buyers wanting real Wi-Fi 7 capability rather than gaming-branded dual-band hardware.\n\nVerify the specific LAN port speeds against your wired gaming setup, since a wired connection remains the most reliable latency lever regardless of wireless capability.\n\n320MHz channel width support for maximum near-range throughput. 0-star rating, verify current reviews for firmware stability.",
     "specs": [
       "Tri-band with genuine 6GHz radio",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "402 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31p9QTW8zYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D55SWRSM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D55SWRSM",
     "description": "Dual 10G ports make this the strongest wired-first pick here, appropriate for serious gamers who correctly prioritize a wired Ethernet connection over wireless latency claims.\n\nMature ASUS firmware with genuine QoS and gaming prioritization tooling. Both are worth keeping in mind before deciding.",
     "specs": [
       "2x 10G Ethernet ports",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "576 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31gp8DwYtwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPQYSXCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPQYSXCW",
     "description": "ASUS's flagship ROG Rapture quad-band gaming router, appropriate for buyers with a dense device count wanting maximum total capacity alongside serious gaming features.\n\nQuad-band's real benefit is device capacity in congested environments rather than raw speed, worth understanding before paying this premium.",
     "specs": [
       "Quad-band (dual 5GHz + 2.4GHz + 6GHz)",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "58 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41---i6ECYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTTPB4MQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTTPB4MQ",
     "description": "5G ports included, appropriate for budget-conscious gamers prioritizing a solid wired connection over premium wireless features.\n\nThis is a dual-band product without the 6GHz radio, so verify that tradeoff matches your expectations for a Wi-Fi 7 gaming purchase.\n\nMore affordable entry into gaming-oriented Wi-Fi 7 firmware. That said, dual-band means no 6GHz radio, the standard's headline capability is absent.",
     "specs": [
       "Dual-band (no 6GHz radio)",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "64 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31kr7811gtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ6QHTND?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ6QHTND",
     "description": "A 10-stream configuration gives real headroom for simultaneous gaming, streaming, and household device activity.",
     "specs": [
       "Tri-band with genuine 6GHz radio",

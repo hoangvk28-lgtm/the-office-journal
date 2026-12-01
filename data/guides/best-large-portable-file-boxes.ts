@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "10,611",
     "imageUrl": "https://m.media-amazon.com/images/I/41Xk9Q8zPPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKTMLGCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKTMLGCT",
     "description": "Verify current listing dimensions and confirm handle comfort expectations honestly for a fully loaded box at this capacity tier.\n\nOverwhelmingly highest review count here. On price, it's priced at an unlisted price you'll need to confirm on Amazon, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Handle comfort should be tested with realistic loaded weight. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Large capacity",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,328",
     "imageUrl": "https://m.media-amazon.com/images/I/41f-9zIZ9rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CZOKOWI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CZOKOWI",
     "description": "At 32 quarts with dual letter/legal compatibility, this weather-protective design offers substantial capacity plus genuine moisture resistance, a real bonus for a large box that may see storage in a garage or basement.\n\nOn the other side, Verify handle comfort at full capacity.",
     "specs": [
       "32 qt capacity",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "7,808",
     "imageUrl": "https://m.media-amazon.com/images/I/415EMQdiz0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00TT1SX9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00TT1SX9Q",
     "description": "5 x 11 inch dimensions give you concrete sizing to plan around, with an XL lid that provides more clearance for a fuller load than a standard-height lid design.\n\nOn the other side, Verify handle comfort at full capacity.",
     "specs": [
       "11 x 13.5 x 11 inches, disclosed dimensions",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "137",
     "imageUrl": "https://m.media-amazon.com/images/I/3124zqaZi+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QRWT4ZF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QRWT4ZF",
     "description": "A 2-pack of large XL-lid Storex boxes, this offers a reasonable per-unit value if you need two large-capacity boxes for separate collections, at a similar rating tier to the single-unit Storex large box above.\n\nThe real tradeoff against that pick: Moderate rating and smaller review count than the top pick.\n\nOn the other side, Fully loaded weight substantial per unit.",
     "specs": [
       "2-pack, XL storage lid",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,526",
     "imageUrl": "https://m.media-amazon.com/images/I/51c1uDWDoaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5STNV6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5STNV6J",
     "description": "For buyers who honestly assess that a large fully loaded box will be too heavy to comfortably hand-carry, this pick's wheels directly address that reality, a more practical solution at this capacity tier than relying on handle comfort alone.\n\nOn the other side, Bulkier footprint given the wheeled base.",
     "specs": [
       "2-layer design with wheels",

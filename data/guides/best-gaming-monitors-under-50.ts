@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vXoYB53wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095GG31KX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095GG31KX",
     "description": "InnoView Portable Monitor is our overall pick in this lineup. Innoview laptop screen extender is no need of app and drivers! The travel monitor for laptop provides 2 full-function type-c ports and 1 HDMI port to connect most devices.\n\n6inch Portable Monitor, 1080P USB-C HDMI Second External Monitor, the real difference worth noting is since the output power of each device is different, the screen may flicker or restart.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Portable monitor laptop",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oiLqGMfnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNWWF32B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNWWF32B",
     "description": "6inch Portable Monitor, 1080P USB-C HDMI Second External Monitor is a strong alternative worth comparing directly against the top pick. Extensive compatibility - forhelp portable monitor features 2 full-featured type-c ports and 1 mini HDMI port. Able to balance work and play - with multiple display modes copy mode/extension mode/second screen mode.\n\nAgainst InnoView Portable Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Extensive compatibility - forhelp portable monitor features 2 full-featured type-c ports and 1 mini",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511ScqoY5JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTSFVMLV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTSFVMLV",
     "description": "6\" FHD IPS USB-C HDMI Portable Monitor is a strong alternative worth comparing directly against the top pick. Get the ultimate viewing experience with the vilva professional portable monitor! Lets you connect your laptop, PC, mac, tablet, phone, xbox, ps3/ps4/ps5, switches, and more via USB-C or HDMI port-- deliver a stable connection and steady data transmission.\n\nInnoView Portable Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience unrivaled visuals",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51TjQP7SdQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYKMFN6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYKMFN6R",
     "description": "AYY Portable Monitor for Laptop 15 Inch is a strong alternative worth comparing directly against the top pick. True one-cable simplicity & universal compatibility: ayy portable monitor allows you experience the ultimate plug-and-play convenience! Vivid fhd ips display with 100% srgb & eye-safe tech: immerse yourself in stunning clarity.\n\nWeighing this against InnoView Portable Monitor, multi flexible modes to supercharge your productivity & entertainment: go beyond mirroring ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "True one-cable simplicity & universal compatibility",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XSgUKTrFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "6\" FHD 60Hz Portable Monitor USB-C HDMI IPS HDR Gaming Laptop is the top-tier pick in this comparison. Double type-c port -for plug & play, the mnn monitor provides 2 full feature type-c ports. Lightweight ultra slim for travel - as a portable external monitor, mnn portable laptop monitor easily accommodate to every suitcase and backpack and stress-free when you are holding it for a long time.\n\nInnoView Portable Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Full HD portable monitor - mnn 15.6inch portable laptop monitor with 1920*1080 resolution",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gfzBVDo8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9Y9ZXR4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9Y9ZXR4",
     "description": "6 Inch 1080P 60Hz IPS HDR Ultra-Slim Travel Monitor is a strong alternative worth comparing directly against the top pick. Featuring a 1920*1080p resolution, 178°full viewing angle, HDR, and low blue light super clear ips a-grade screen, this portable screen for laptop enhanced visual experience, reduces eye strain and fatigue. Double type-c port -for plug & play - portable monitor features 2 full-featured type-c ports and 1 mini HDMI port.\n\nWide compatibility - enjoy hassle-free plug-and-play functionality with the portable monitor, a detail worth checking closely before choosing between this and InnoView Portable Monitor.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "1920*1080p resolution, 178°full viewing angle, HDR, and low blue light super clear ips a-grade screen",

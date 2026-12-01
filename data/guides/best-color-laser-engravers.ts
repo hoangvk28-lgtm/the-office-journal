@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317bmhyivrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DL56J56C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DL56J56C",
     "description": "Dig into the spec sheet and ComMarker B6 60W JPT Mopa Fiber Laser Engraver holds up. Commarker b6 laser engraving machine uses 60w jpt m7 laser source with engraving speed 15,000mm/s. Commarker b6 60w mopa fiber laser engraving machine with touch screen for auto focus, compact size only 13kg.\n\nOn top of that, Fiber laser marking engraver supports lightburn and ezcad2 (we provide). This fiber laser engraving machine can engrave stainless steel (best results), aluminum, gold, silver and alloys, and mark most painted products and non-transparent plastics. A strong contender once you look past the headline spec.",
     "specs": [
       "Commarker b6 laser engraving machine uses 60w jpt m7 laser source",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CW6VcS-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK1HVN69?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK1HVN69",
     "description": "Dig into the spec sheet and LaserPecker LP5 20W Fiber & Diode Dual Laser Engraver holds up. Start engraving during customer wait times, well suited to mall kiosks. 02kg): half the weight of similar engravers.\n\nLds system creates depth-controlled coins/relief art, turn scrap into $50+ jewelry; 80% less test runs with material test array. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Start engraving during customer wait times, well suited to mall kiosks",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BjIxJO-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBD9YP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBD9YP3",
     "description": "What sold us on ComMarker B6 20W Fiber Laser Engraver is simple. Commarker b6 laser engraving machine uses 20w jpt m7 laser source with engraving speed 15,000mm/s. Commarker b6 20w fiber laser engraving machine with touch screen for auto focus, compact size only 13kg.\n\nAdd to that Fiber laser marking engraver supports lightburn and ezcad2 (we provide). This fiber laser engraving machine can engrave stainless steel (best results), aluminum, gold, silver and alloys, and mark most painted products and non-transparent plastics. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Commarker b6 laser engraving machine uses 20w jpt m7 laser source",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kCzyc1JAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0852W96RF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0852W96RF",
     "description": "0mj; repetition rate frequency : 1-4000khz; pulse duration: 2-500ns.\n\nUp to 70%; imported laser scanning system makes the marking speed up to 7m/s. Carbon steel, aluminum, stainless steel, brass, copper,gold, silver, etc. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "≤1.0mm+80mm rotary axis+ezcad2.0(compatible with lightburn) class 1 laser output power 0.39mw",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vUFNP4KOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0868JQR7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0868JQR7V",
     "description": "What sold us on 100W Fiber Laser Marking Machine is simple. Mopa jpt m7+; repetition rate frequency : 1-4000khz; pulse duration: 2-500ns program : ezcad stable performance and high reliability.\n\nIt doesn't stop there either. Color marking on stainless steel. Fiber laser marking machine can work on all metals such as aluminum,stainless steel, brass, copper etc. That combination alone makes it worth a second look.",
     "specs": [
       "100w, class 1 laser output power 0.39mw, laser marking area: 300×300mm.maximum",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FlBcJdX7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083XKPLVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083XKPLVP",
     "description": "There's a real reason US Stock 50W JPT Fiber Laser Engraver Machine Fiber Laser Marking Machine made this list. Jpt lp+ series; repetition rate frequency: 1-600khz; pulse duration: 200ns.\n\nAdd to that Fiber laser marking machine can work on all metals such as aluminum,stainless steel, brass, copper etc. 002mm; high-rate of electrical-optical conversion: up to 70%. Not a bad tradeoff for what you're paying.",
     "specs": [
       "50w fiber laser marking machine equipped jpt laser source and dia.80mm",

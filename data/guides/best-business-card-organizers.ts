@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GK-0s-MXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073VD1QLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073VD1QLK",
     "description": "MaxGear Business Card Organizer Book is the strongest all-around choice here. 2\", suitable for business cards, id cards, and credit cards. 7\", the slim book-style format fits easily into briefcases, backpacks, or desk drawers, ideal for meetings, events, and office use.\n\nSet next to deli Business Card Book Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Ample storage for everyday organization",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419j1ideg8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X2VQH3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X2VQH3G",
     "description": "Deli Business Card Book Holder is a strong alternative worth comparing directly against the top pick. Made of solid build foam pp and PVC pocket sheets; water-proof and scratch resistant. Can hold up to 180 business cards capacity in total 30 clear pages; easy to manage and protect your name cards.\n\nWeighing this against MaxGear Business Card Organizer Book, elastic band design protects cards from missing and keep card in flast ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Made of solid build foam pp and PVC pocket sheets",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417dnRE01xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076ZZGWQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076ZZGWQQ",
     "description": "Business Card Holder Book Organizer is a strong alternative worth comparing directly against the top pick. This business card holder book is designed for easy organization and is compact enough to take with you wherever you go. The transparent slots in this business card organizer book make it simple to read and find information quickly.\n\nAgainst MaxGear Business Card Organizer Book, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Portable & convenient",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-yPVd0FDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06X93CYKK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06X93CYKK",
     "description": "MaxGear Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. Great business card storage box with expandable design, the transparent lid can be opened easily for you to access your business cards at any moment; and the whole box can be easily taken apart for cleaning.\n\nThis large business card case is well suited to storing and organizing business cards, which is the main thing that distinguishes this pick from MaxGear Business Card Organizer Book.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Excellent design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ixqOB00lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071X6K9D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071X6K9D3",
     "description": "MaxGear Acrylic Business Card Holder is the best-value option in this roundup, priced lowest without a real capability gap. Designed with 8 individual pockets, this acrylic business card holder can store a large number of standard-size business cards. 8\" h and sits securely on desks, counters, or reception tables.\n\nWeighing this against MaxGear Business Card Organizer Book, suitable for offices, reception desks, retail counters, and exhibitions ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "High-capacity card storage",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vpc4CzZdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5R7F74N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5R7F74N",
     "description": "Sooez Leather Professional Business Card Book Holder Organizer for 240 Card is a strong alternative worth comparing directly against the top pick. This book-style business card organizer can hold up to 240 business cards, two cards back-to-back in each pouch. Name card holder is made from high-quality PU leather cover and PVC pocket sheets.\n\nSet next to MaxGear Business Card Organizer Book, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Large capacity business card storage",

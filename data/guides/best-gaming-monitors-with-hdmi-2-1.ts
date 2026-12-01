@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VEzdkmr3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVS7RQG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVS7RQG3",
     "description": "Hikers 27 Inch Curved Monitor 170Hz 144Hz is our overall pick in this lineup. 1 fast va panel 4000:1 contrast ratio with ai crosshair, ai bluelight and ai picture quality. 2K resolution - with wqhd 2560×1440 and fast va panel, this gaming monitor delivers ultra-clear visuals, revealing every detail with precision.\n\nLG 27GR83Q-B 27-inch Ultragear QHD (2560x1440) IPS Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Hikers 27 inch wqhd 2560×1440 2k 170hz 144hz curved gaming monitor HDMI 2.1 fast",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PBQ39mxuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C63HDHPR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C63HDHPR",
     "description": "LG 27GR83Q-B 27-inch Ultragear QHD (2560x1440) IPS Gaming Monitor is a strong alternative worth comparing directly against the top pick. Re-imagine every scene with vivid, responsive ips.\n\nHeld up against Hikers 27 Inch Curved Monitor 170Hz 144Hz, both cover the basics equally well, what actually separates them is officially validated by nvidia as g-sync compatible.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Enjoy smoother, vivid colors and high-resolution graphics thanks to HDMI 2.1",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Y0wvU7ZtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWDGTR9N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWDGTR9N",
     "description": "Hoowel 27 Inch 280Hz 240Hz Curved Gaming Monitor WQHD Curved Monitor is a strong alternative worth comparing directly against the top pick. 1 with vrr for ps5/xbox/PC gaming. Super fast and smooth - 2k wqhd resolution fast va panel with 280hz refresh rate; 1ms mprt response time; freesync technology.\n\nHikers 27 Inch Curved Monitor 170Hz 144Hz is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Hoowel 27 inch curved gaming monitor 280hz 240hz refresh",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ddmMRFBWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5CYF8FP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5CYF8FP",
     "description": "Acer Nitro 27in QHD 2560x1440 IPS 275Hz Gaming Monitor KG271U Z2bmiipx is a strong alternative worth comparing directly against the top pick. The kg271u 27\" ips monitor with 2560 x 1440 wqhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Quality visuals",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4172aUcZvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2",
     "description": "ASUS TUF Gaming VG27UQ1A 27 Inch 4K 160Hz G-SYNC Gaming Monitor is the premium option here, positioned above the rest on price. Features 3840 x 2160 resolution gaming monitor with ultra-fast 160hz refresh rate designed for professional gamers and immersive gameplay. Elmb sync technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nSet next to Hikers 27 Inch Curved Monitor 170Hz 144Hz, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Features 3840 x 2160 resolution gaming monitor with ultra-fast",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512Gw7Jb8JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9NQTCLX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9NQTCLX",
     "description": "CUNPU 24 Inch 240Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. Tailored for gaming enthusiasts, this monitor features an 240hz refresh rate and a max 1ms mprt response time. Featuring next-gen va panel technology, this monitor delivers exceptional performance for both gaming and work.\n\nHikers 27 Inch Curved Monitor 170Hz 144Hz is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Born for gamers",

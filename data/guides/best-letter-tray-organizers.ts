@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514gh6zAZHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CF5D4Z1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CF5D4Z1V",
     "description": "LEKETREE Desk Organizers and Accessories is our overall pick in this lineup. The leketree desk organizer has 5 sliding trays and side file shelves, which can help you quickly distinguish between files and items in each compartment, making accessing items more efficient. The vertical spatial structure design can accommodate more items, save desktop space, and facilitate office work.\n\nSet next to Subekyu 3 Tier Paper Letter Tray Organizer for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Improve your work efficiency",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KtIHC5sIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHH2516W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHH2516W",
     "description": "Subekyu 3 Tier Paper Letter Tray Organizer for Desk is a strong alternative worth comparing directly against the top pick. 3 - Tier sorter storage and size: the letter tray organizer features a 3 - tier design. The mesh desktop file organizer can hold various items including paper, folders, books, bills, notebooks, etc.\n\nAgainst LEKETREE Desk Organizers and Accessories, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "3 - Tier sorter storage and size",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51S4xSPgfiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSK67F8X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSK67F8X",
     "description": "DALTACK 3 Tier Paper Organizer for Desk is the most affordable pick here that still clears the capability floor for this category. The built-in top handle makes this paper organizer for desk easy to lift and reposition from one area to another. Designed to hold a4 paper, folders, mail, bills, notebooks, and more, this letter tray helps keep frequently used documents neatly arranged.\n\nLEKETREE Desk Organizers and Accessories is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Easy to carry",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xtMjCtjxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJY77MR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJY77MR8",
     "description": "OUTWOLF 10 Tier Paper Organizer is the top-tier pick in this comparison. Our desk organizer has a large capacity for all your office supplies and desk accessories. The paper tray allows you to customize your office organization, if you need more space, simply slide out one of the trays to create more room for personal use.\n\nAgainst LEKETREE Desk Organizers and Accessories, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "10 Tier paper organizer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fxHlhhtSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4",
     "description": "FANXIYQ 4-Tier Acrylic Paper Tray Organizer is a strong alternative worth comparing directly against the top pick. 4 Spacious tiers let users organize homework, lesson plans, art supplies, office documents, and stationary. Made from 5mm industrial-grade acrylic, these trays resist warping and support heavy stacks of textbooks, documents, and craft materials.\n\nLEKETREE Desk Organizers and Accessories covers similar ground, though simply stack the trays and start organizing instantly is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "4 Spacious tiers let users organize homework",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is a strong alternative worth comparing directly against the top pick. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nAgainst LEKETREE Desk Organizers and Accessories, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5 tier letter tray with handle pull out trays",

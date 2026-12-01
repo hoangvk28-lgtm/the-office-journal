@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sZIZnj3TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3FZZ5QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3FZZ5QZ",
     "description": "Dyson Purifier Cool PC1 is our overall pick in this lineup.\n\n8 ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Fully sealed filter system combines an activated carbon filter",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RO4tIxb7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F468V6BW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F468V6BW",
     "description": "Dyson Purifier Hot+Cool HP1 is a strong alternative worth comparing directly against the top pick.\n\n5 ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Control and monitor air quality from anywhere using the mydyson app",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cjLj0A5qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN5B7PXR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN5B7PXR",
     "description": "Dyson HushJet Mini Bladeless Personal Fan (Stone/Blush) is a strong alternative worth comparing directly against the top pick. Dyson hushjet mini personal fan engineered with hushjet technology for powerful, fast evaporative cooling. Delivers airflow speeds up to 25 m/s (55 mph)1 with a high-speed 65,000 rpm motor for quick relief even on the hottest days.\n\nSet next to Dyson Purifier Cool PC1, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Dyson hushjet mini personal fan engineered with hushjet technology for powerful",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gF5cjlsAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3G1TG5J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3G1TG5J",
     "description": "Dyson Purifier Cool PC2 De-NOx is the premium option here, positioned above the rest on price.\n\n9, a detail worth checking closely before choosing between this and Dyson Purifier Cool PC1.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Advanced air purification automatically captures 50% more no2.8",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/213JScbrrHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHYMGR7S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHYMGR7S",
     "description": "Dyson Cool AM07 Air Multiplier Bladeless Tower Fan is a strong alternative worth comparing directly against the top pick. Air multiplier technology amplifies the surrounding air, giving an uninterrupted stream of smooth airflow. With 10 precise airflow settings.\n\nDyson Purifier Cool PC1 covers similar ground, though the remote control is curved and magnetized to store neatly on your Dyson cool tower fan is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Air multiplier technology amplifies the surrounding air, giving an uninterrupted stream of smooth airflow",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21zQibXZzLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR1DC5KM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR1DC5KM",
     "description": "Dyson Hot+CoolTM HF1 Rapid React heater fan (White/Silver) is a strong alternative worth comparing directly against the top pick. Dyson's quietest, most powerful heater and cooling fan for all season comfort. 1 increases your whole room temperature by one degree in as little as 3 minutes.\n\nSide by side with Dyson Purifier Cool PC1, the real difference worth noting is safe for you, your family and your pets.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Dyson's quietest, most powerful heater and cooling fan for all season comfort",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Sry1K69fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN3X8VDJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN3X8VDJ",
     "description": "Dyson HushJet Mini Bladeless Personal Fan (Ink/Cobalt) is a low-cost pick that doesn't skip the essentials. Up to 6 hours runtime2: enjoy long-lasting battery life that keeps cooling all day, no matter where life takes you. 5 oz, designed for effortless travel and everyday carry.\n\nWeighing this against Dyson Purifier Cool PC1, choose from 5 speeds and boost mode to suit your comfort ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Up to 6 hours runtime2: enjoy long-lasting battery life that keeps cooling all day",

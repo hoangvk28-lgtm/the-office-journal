@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lsuHnSKpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3CTCP86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3CTCP86",
     "description": "This floral 4-in-1 set pairs an XXL gaming-style desk mat with a wrist rest, for about $18 at the time of writing.\n\nThe listing gives almost no specifications: no dimensions, rest height or material. Check the product photos, or compare with the MOSISO or QiyI sets, which list their sizes.",
     "specs": [
       "Type: 4-in-1 set with wrist rest",
@@ -63,7 +63,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21h7H56e7wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGT1KP2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGT1KP2X",
     "description": "The MOSISO set is the budget complete kit: a 35.43 x 15.75-inch desk pad, a 17.12 x 2.95-inch keyboard wrist rest, a 9.65 x 7.09-inch mouse pad with built-in rest and a coaster, in breathable neoprene cloth with silicone lining.\n\nIt costs about $18 at the time of writing and lists all its dimensions.\n\nThe listing does not give the rests' height.",
     "specs": [
       "Desk pad: 35.43 x 15.75\"",
@@ -94,7 +94,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZIAd-KksL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BLK1JSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BLK1JSC",
     "description": "The ENHANCE XXL is the one-piece option: a 31.5 x 13.78-inch mat with a 1-inch memory foam strip along the front, which supports the wrists for both typing and mousing without separate rests to arrange.\n\nIt is the most expensive product here at about $50 at the time of writing.\n\nA fixed foam edge suits a keyboard and mouse sitting side by side at the front; it is less flexible than separate rests.",
     "specs": [
       "Size: 31.5 x 13.78 x 1\"",
@@ -121,7 +121,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5156y-jLERL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G65H7TCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G65H7TCZ",
     "description": "The QiyI set is the wipe-clean option: a 31.5 x 15.7-inch PU leather pad with a 17.3 x 3.3-inch keyboard rest, a 5.3 x 3.3-inch mouse rest and a coaster.\n\nQiyI lists the rests as 0.79 inches thick with dual-layer slow-rebound memory foam.\n\nIt costs about $26 at the time of writing, more than the cloth sets.",
     "specs": [
       "Desk pad: 31.5 x 15.7\", PU leather",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FOqMpGpNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1RJS5S8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1RJS5S8",
     "description": "This set has a 35.4 x 15.75-inch pad with a waterproof coating, a 17.32 x 3.15 x 0.98-inch keyboard rest, a 5.4 x 3.15 x 0.98-inch mouse rest and a coaster, for about $19 at the time of writing.\n\nThe 0.98-inch rests are slightly taller than the QiyI's. The brand is not named in the listing.",
     "specs": [
       "Desk pad: 35.4 x 15.75\", waterproof coating",
@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C38bIKV+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7Y1LVXX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7Y1LVXX",
     "description": "The MIBITRI set has curved keyboard and mouse wrist rests and stitched edges, which MIBITRI says resist wear and peeling.\n\nThe listing does not give dimensions or say whether a large desk pad is included, so check before ordering.",
     "specs": [
       "Curved keyboard and mouse wrist rests",
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ckd3mm-yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCVVZ6CT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCVVZ6CT",
     "description": "This MOSISO set is the cheapest way to add wrist rests to an existing desk: a 17.32 x 3.15-inch keyboard rest, a 9.65 x 8.66-inch curved mouse pad with rest and a coaster, with a non-slip base.\n\nIt does not include a large desk pad, so it suits a desk that already has one.",
     "specs": [
       "Keyboard rest: 17.32 x 3.15\"",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41f3AqjZwzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F383DTDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F383DTDK",
     "description": "The Vaydeer is a keyboard stand rather than a desk pad: it tilts the keyboard at 12.5 or 3 degrees and includes a wrist rest that stays aligned with it, addressing rests that slide out of place.\n\nPositive keyboard tilt is a matter of preference, and many ergonomics guides favor a flat or slightly negative angle, so the 3-degree setting may suit more people than 12.5.\n\nIt costs about $25 at the time of writing and does not cover the desk.",
     "specs": [
       "Type: keyboard stand with wrist rest",

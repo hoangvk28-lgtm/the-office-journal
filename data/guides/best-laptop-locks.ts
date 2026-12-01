@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1447",
     "imageUrl": "https://m.media-amazon.com/images/I/41uKp7JP60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W",
     "description": "Built for HP, Lenovo, Acer, and Asus laptops using a Standard security slot, this resettable 4-wheel dial lock gives 10,000 possible code combinations and a push-button one-handed attach. The listing is direct that it will not fit Dell or Alienware laptops from 2016 onward, which switched to a Wedge-type slot instead.\n\nOn price, it comes in below Kensington T-Bar Standard Keyed Lock for Laptops, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Standard slot only, not Nano or slotless devices.",
     "specs": [
       "Standard T-Bar slot only",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "338",
     "imageUrl": "https://m.media-amazon.com/images/I/31s5DAKG6ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14",
     "description": "A 10mm pivoting lock head with hidden-pin anti-pick technology replaces the dial found on most picks in this list, giving a smaller and stronger head that still seats on thin ultrabooks. A hinge between the cable and the head prevents the awkward locking angle that plagues rigid-head cable locks on a crowded desk.\n\nOn the other side, Standard slot only.",
     "specs": [
       "10mm pivoting anti-pick tubular lock head",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "777",
     "imageUrl": "https://m.media-amazon.com/images/I/318e9NPLaXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8",
     "description": "Purpose-built for the Wedge slot Dell and Alienware moved to on Inspiron, Latitude, Venue, and XPS models starting in 2016, this uses the same resettable 4-wheel, 10,000-combination dial as the Standard-slot picks here, engaging under tension for what Kensington markets as its strongest current lock-head connection. This is not a repurposed Standard lock, the wedge geometry is a different hardware fit.\n\nOn the other side, No keyed version in this comparison for Wedge-slot devices.",
     "specs": [
       "Dell/Alienware Wedge slot only",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "164",
     "imageUrl": "https://m.media-amazon.com/images/I/31gawjeeBDS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW",
     "description": "One lock body ships with interchangeable tips covering Standard, Nano, and Wedge slots, tethered so spare tips stay with the lock instead of getting lost in a bag. This is the pick for households or offices with mixed laptop brands, or anyone who hasn't confirmed their exact slot type before buying.\n\nThe real tradeoff against that pick: Doesn't cover slotless laptops.\n\nOn the other side, Slightly more setup than a dedicated single-slot lock.",
     "specs": [
       "Interchangeable Standard, Nano, and Wedge tips",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "56",
     "imageUrl": "https://m.media-amazon.com/images/I/21wh6b9wJwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L",
     "description": "The lowest-priced Standard-slot lock in this comparison, with a 5-foot carbon steel cable wrapped in an anti-shearing plastic sleeve to protect desk and table surfaces where it anchors. The lock head pivots a full 360 degrees and the cable rotates up to 90 degrees, preserving access to nearby ports without needing to unlock and reposition the whole unit.",
     "specs": [
       "Standard slot, resettable 4-wheel dial",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "33",
     "imageUrl": "https://m.media-amazon.com/images/I/31a18CQh4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P",
     "description": "5mm audio port instead, with an adapter that plugs into the headphone jack and seats with a turn of a screw. A separate resettable 4-digit combination lock attaches to that anchor point, extending real cut-resistant security to devices the rest of this list simply can't secure.\n\nOn the other side, Occupies the audio port while attached.",
     "specs": [
       "Anchors via 3.5mm audio port, no security slot needed",
@@ -361,7 +361,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "487",
     "imageUrl": "https://m.media-amazon.com/images/I/41UJt+GGlkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CCJPWH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CCJPWH7",
     "description": "Two full 6-foot locks in one purchase, each with a galvanized wire rope and hardened stainless steel cable rated for 3x7mm keyholes, at the lowest per-unit price in this entire comparison. The listing includes a documented compatibility warning naming specific incompatible models: several Lenovo Ideapad and Flex3 laptops, the Acer Aspire V Nitro and Chromebook R13, several square-keyhole Dell XPS and Alienware models, and Apple MacBook Pro units released after 2014.\n\nThe real tradeoff against that pick: Explicit incompatibility list includes several Lenovo, Acer, and Dell models.\n\nOn the other side, Lowest independent rating among the higher-review-count picks.",
     "specs": [
       "2x 6 ft locks, galvanized wire rope, hardened stainless steel",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "487",
     "imageUrl": "https://m.media-amazon.com/images/I/417eI4numZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076JDD954?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076JDD954",
     "description": "The keyed counterpart to the combination 2-pack above, at the same price point and with the same galvanized wire rope and hardened stainless steel construction rated for 3x7mm keyholes. Each of the two locks ships with two keys, a total of four keys across the pack, a meaningful backup buffer against losing one.\n\nOn the other side, No code-reset flexibility, keyed only.",
     "specs": [
       "2x 6 ft locks, keyed with 2 keys each (4 total)",

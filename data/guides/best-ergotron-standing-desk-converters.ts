@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "10,111",
     "imageUrl": "https://m.media-amazon.com/images/I/41i7KiJ9rwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X",
     "description": "On price, it comes in below Vari VariDesk Pro Plus 36, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not an Ergotron product.",
     "specs": [
       "42 inch platform"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "3,153",
     "imageUrl": "https://m.media-amazon.com/images/I/41I06ihR+sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JI6NCCK",
     "description": "Not an Ergotron product, but a comparable premium-tier alternative from another established ergonomic brand with a verified, highly-rated track record.\n\nOn the other side, Not an Ergotron product.",
     "specs": [
       "36 inch platform, 11 height settings"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eh8j3wCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3",
     "description": "On the other side, Not an Ergotron product.",
     "specs": [
       "26 inch platform, compact"

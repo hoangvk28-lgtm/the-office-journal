@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iJKYxROtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVFGL38H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVFGL38H",
     "description": "A documented 9W standby draw powers a dual-door fridge for up to 32 hours, extending to 64 hours with an optional expansion battery reaching 4kWh total capacity. Six recharge methods reach a genuine 100% charge in 58 minutes, among the fastest full-charge times documented in this capacity class.\n\n2400W rated output with 4000W peak easily runs multiple appliances including most window and RV air conditioners simultaneously. 1 inches, this is documented 25% lighter and 29% smaller than similar products.",
     "specs": [
       "2048Wh (expandable to 4kWh), 2400W (4000W peak)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LPWKTY8CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L",
     "description": "HyperFlash tech delivers a genuine 49-minute full recharge at 1600W once enabled in the Anker app, and 2000W output across 10 ports covers most home and RV backup scenarios. At 14% smaller and 11% lighter than similar models, it's a real improvement in portability for the capacity class.\n\nThe battery retains at least 80% capacity after 4000 cycles for a documented 10-year lifespan. Under-10ms UPS switchover keeps CPAP machines and laptops running through outages, and TOU mode via the app helps avoid peak utility charges for remote work setups.",
     "specs": [
       "1024Wh, 2000W output, 10 ports",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31F8BqUk3HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5",
     "description": "X-Boost technology pushes rated 1800W output to a documented 3600W surge, expandable to 2600W continuous with X-Boost for heavier loads like refrigerators and microwaves. X-Stream AC charging hits 0-80% in a genuine 45 minutes.\n\nUnder-10ms UPS switchover protects PCs and medical devices from data loss during outages, and LiFePO4 cells rated for 10+ years pair with EV-grade CTC design for durability. 5 hours, and the EcoFlow app adds Storm Alert and Self-Powered Mode for proactive outage prep.",
     "specs": [
       "1024Wh, 1800W (3600W X-Boost surge)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RMFsLYB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG",
     "description": "1800W rated output (2700W with Power Lifting) covers 90% of everyday appliances across 11 ports, and 1200W TurboBoost AC charging or up to 1000W solar input delivers a documented 70-minute full recharge, the fastest solar charge rate BLUETTI states for this capacity class.\n\nSilent mode runs at just 30dB, 50% quieter than typical 1kWh stations, suited to overnight camping or indoor use. At only 25 lbs in a compact 17L design with a hidden one-handed handle, it's built for effortless portability, and the LiFePO4 cells offer over 4000 cycles to 80% for a documented 10-year lifespan.",
     "specs": [
       "1024Wh, 1800W (2700W Power Lifting)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C+1aHks5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F47JVR5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F47JVR5B",
     "description": "Residential Clean Energy Credit on qualified solar costs, worth verifying with a tax professional before buying. A 3840Wh capacity, expandable to 11,520Wh, pairs with EV-grade LiFePO4 cells rated for over 4000 cycles and up to a 10-year lifespan.\n\n29 hours, or 3 hours via AC alone. Fifteen output ports handle a wide device range, and an extendable telescoping handle with durable wheels makes this large-scale unit realistically transportable, with integrated Bluetooth app monitoring for remote adjustments.",
     "specs": [
       "3840Wh (expandable to 11,520Wh), 3600W",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MOGpMRJyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSDX8LTM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSDX8LTM",
     "description": "Built-in 10ms UPS automatically switches to battery power during outages, keeping WiFi routers and CPAP machines running without interruption from a 640Wh capacity. Industry-leading PowerRaise technology handles 1200W surge appliance startup loads that a standard 600W rating might otherwise trip.\n\n5-hour full AC charge keeps the unit ready for emergencies, and eight output ports across 4 AC outlets plus USB power up to 8 devices at once. The automotive-grade LiFePO4 battery rates for 4000+ cycles in a durable metal enclosure with better heat dissipation, and pure sine wave delivery protects laptops and medical devices, with a genuine 5-year warranty backing it. Note the unit is UL-labeled for indoor or dry outdoor use only, not rain or wet conditions.",
     "specs": [
       "640Wh, 600W (1200W surge)",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FKpIkddIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY6XTZPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY6XTZPG",
     "description": "Fifteen simultaneous devices connect across 6 AC outlets, dual USB-C, four USB-A, dual DC5521, a car port, and a solar input, comprehensive for this capacity class. Premium LiFePO4 cells deliver over 4000 rated charge cycles and up to 15 years of use with stable, safe long-term performance.\n\n01 seconds during outages, keeping sensitive electronics running without interruption. 3 hours with 1600W AC input, with up to 440W solar support.",
     "specs": [
       "2083Wh, 2400W (3000W surge), 41 lbs",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QV+on-oxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV",
     "description": "A 2400W inverter (4800W surge) exclusively uses pure sine wave for both input and output, delivering power identical to standard wall outlet quality for genuine sensitive-electronics safety. A server-level under-10ms UPS response instantaneously activates battery backup during outages.\n\nSixteen ports support up to 16 simultaneous devices, including six 20Ah AC outlets, dual USB, four USB-C (20W and 100W), dual DC5521, a car port, and an XT60 port. Silent operation stays under 30dB at full load and just 16dB at normal load, quiet enough not to disturb sleep, and the AFERIY app manages energy consumption remotely. 5 lbs, 20% lighter than typical for this capacity.",
     "specs": [
       "2048Wh, 2400W (4800W surge), 48.5 lbs",

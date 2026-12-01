@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O90iJpE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7",
     "description": "The YOSE stand was the least expensive option here at the time of writing, at under $15.\n\nIts listing summary gives no specifications, so check dimensions, adjustment range and whether it has wheels on the product page before buying.",
     "specs": [
       "Specifications: see product listing"
@@ -64,7 +64,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ywKqvAx6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4T4R1NN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4T4R1NN",
     "description": "The Hovadova adjustable stand adds locking wheels to the basics: four 360-degree casters, two of which lock, with tool-free setup. Hovadova says it lifts the tower away from dust, spills, carpet fibers and moisture.\n\nIt was under $17 at the time of writing. Dimensions aren't given in the listing summary.",
     "specs": [
       "Casters: 4, 360°, locking",
@@ -94,7 +94,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413u6H16yJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C89JQV8Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C89JQV8Y",
     "description": "The Hovadova Extra Large suits bigger towers, with protective rails on both sides to keep the case from slipping off and four 360-degree wheels.\n\nIt costs more than Hovadova's standard stand at the time of writing, and dimensions aren't given in the listing summary.",
     "specs": [
       "Size: extra large (check listing)",
@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TVmLwLO0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B072P29CMJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B072P29CMJ",
     "description": "The Mount-It! fits narrower cases than most, adjusting from 4.87 to 8.5 inches wide, with lockable wheels and a ventilated design intended to improve airflow and reduce dust.\n\nIts 8.5-inch maximum width rules out many larger gaming cases.",
     "specs": [
       "Width: 4.87–8.5\" adjustable",
@@ -154,7 +154,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Cb5I502SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH8S496M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH8S496M",
     "description": "The ZIIWIND is a two-tier PC cart rather than a low stand: 16.9 x 11.4 inches, with height adjustable from 19.7 to 31.5 inches, and a built-in charging station for your devices.\n\nLifting the tower well above the carpet keeps it clear of the pile. It was the most expensive option here at the time of writing and takes more space than a low stand.",
     "specs": [
       "Size: 16.9\"W x 11.4\"D",
@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EMFjgitpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL78HHPF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL78HHPF",
     "description": "The FLEXISPOT holder mounts under a standing desk so the tower rises and lowers with it, and it adjusts from 5.63 to 9.53 inches wide and 11.81 to 20.47 inches long for small to mid-size towers, with tool-free setup.\n\nFLEXISPOT states it is for dual-crossbeam standing desks only, so confirm your desk frame before ordering. It was the most expensive option here at the time of writing.",
     "specs": [
       "Type: under-desk mount",

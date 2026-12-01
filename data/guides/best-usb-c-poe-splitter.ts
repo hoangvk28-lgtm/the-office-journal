@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NiaG1-I+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V35DH5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V35DH5F",
     "description": "5A maximum, positioning it as an enhanced alternative for power-hungry Raspberry Pi 4 applications running multiple demanding tasks simultaneously. 3at PoE switch or injector for the larger power budget needed to reach the full 4A.\n\nCompared to the other picks in this comparison, this one's specific framing around running multiple Pi units without individual wall chargers cluttering a power strip addresses a common multi-device pain point.",
     "specs": [
       "5V/4A output, exceeds official PoE HAT's 2.5A",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u7i-no8bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWMBK9QF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWMBK9QF",
     "description": "5A output, described as 16% more current than older 3A versions, engineered for power-hungry non-PD devices like Raspberry Pi 4, Pi 5, and Jetson Nano. 5KV isolation with short-circuit, overvoltage, and surge protection is built for 24/7 continuous industrial-grade operation.\n\nBest for buyers who want high amperage close to the top pick's output at a significantly lower price.",
     "specs": [
       "5V/3.5A output (802.3at required for full rating)",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31D6O6WggWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087F4QCTR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087F4QCTR",
     "description": "3af compliance, explicitly directing power-hungry applications to a different model (B07V35DH5F) instead, an honest disclosure of its power ceiling rather than overstating capability. Its documented range extends up to 300 feet from the power source, longer than the standard 100m PoE limit.",
     "specs": [
       "5V/2.4A output on standard 802.3af",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310k-uYAJ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HS6NDM2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HS6NDM2",
     "description": "4A), while maintaining full Gigabit 1000Mbps speed at the lowest price in this comparison. Its multiple protection features include isolation circuit, short-circuit, and overvoltage protection.\n\n4A pick above, this one delivers the same amperage ceiling for a lower price while still supporting Gigabit speed, a straightforward budget choice for standard USB-C 5V devices like iPads, Dropcam, and Raspberry Pi.",
     "specs": [
       "5V/2.4A, 12W max, Gigabit 1000Mbps",

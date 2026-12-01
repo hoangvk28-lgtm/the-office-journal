@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v6XFjdsrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQBH74HL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQBH74HL",
     "description": "DREO TurboCool Misting Fan 516 is our overall pick in this lineup. The Dreo misting fan achieve 5 °f cooling, boosts airflow to 26 ft/s and 512 CFM, delivering instant relief and lasting comfort even on the hottest days. 7 mhz ultrasonic tech, this cooling fans that blows cold air offer a cool, refreshing breeze without adding moisture to you or your surroundings.\n\nAgainst 2026 Portable Cooling Misting Desk Fan with 4000mAh Rechargeable Battery, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Immediate cooldown",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FQbUnRLfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2LYMJBH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2LYMJBH",
     "description": "2026 Portable Cooling Misting Desk Fan with 4000mAh Rechargeable Battery is a strong alternative worth comparing directly against the top pick. This portable atomizing fan is equipped with a 180ml capacity water storage tank. This portable fan is fitted with a 6-blade fan, delivering a more powerful yet quiet breeze.\n\nSet next to DREO TurboCool Misting Fan 516, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Cool misting fan",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41So0Ggpw0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2Y3S4NQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2Y3S4NQ",
     "description": "Otlonpe Handheld Misting Fan Portable is a strong alternative worth comparing directly against the top pick. Experience 50% enhanced mist with our handheld water spray fan, delivering instant cooling relief in 1 second during scorching days. Dominate summer heat with portable misting fan hurricane-grade wind power!\n\nAgainst DREO TurboCool Misting Fan 516, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Enhanced mist cooling in seconds",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412ToDUBsLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXTYXT3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXTYXT3P",
     "description": "Otlonpe Portable Desk Misting Fan is a strong alternative worth comparing directly against the top pick. Strong airflow + ultrafine mist rapidly lowers body surface temperature by 20°f, delivering a personal ac feel. 5 hours per charge (varies by fan speed).\n\nDREO TurboCool Misting Fan 516 lands in a similar spot overall, but the deciding factor between the two is feel the fine mist cooling your skin while adding moisture.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Instant cooling, up to 20°f temperature drop",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41id6OWCs0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDXKTKYV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDXKTKYV",
     "description": "Rechargeable Misting Fan Portable, Desk Cooling Air Conditioner Fan 5°F is a strong alternative worth comparing directly against the top pick. Give summer a reason to break free from charging cables. This small cooling fans for bedroom features an imported high-performance motor paired with 7 curved blades for stronger, more focused airflow that reaches farther.\n\nAgainst DREO TurboCool Misting Fan 516, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Dual-mode mist",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418xbzwiGSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTDRTDVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTDRTDVW",
     "description": "Otlonpe Mini Handheld Misting Fan Portable is a low-cost pick that doesn't skip the essentials. High‐pressure atomization creates an ultra‐fine mist that evaporates instantly on your skin, fast cooling without wetness or sticky residue. Don’t let the slim size fool you.\n\nDREO TurboCool Misting Fan 516 lands in a similar spot overall, but the deciding factor between the two is the LED display shows battery level and fan speed at a glance.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "High‐pressure atomization creates an ultra‐fine mist that evaporates instantly on your skin",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dHXJKQDNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6J13Z9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6J13Z9W",
     "description": "Etholzon 40000mAh Misting Fans for Outside is the priciest pick in this lineup. Tired of small, flimsy water spray fans running dry just when the game gets intense? Need reliable cooling where wall outlets are unavailable?\n\nDREO TurboCool Misting Fan 516 lands in a similar spot overall, but the deciding factor between the two is different outdoor moments require different levels of relief.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "All-day cooling without constant refills",

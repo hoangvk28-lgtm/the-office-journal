@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H27zmeiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8HMDRYZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8HMDRYZ",
     "description": "A 110V AC inverter supports most household AC needs excluding heating appliances over 270W, and pass-through charging is documented as supported.\n\nTwo LED flashlights, one on top with two brightness levels and one on the side with three modes including SOS, add genuine emergency utility. Three recharge methods (wall outlet in 7 hours, car adapter in 9 hours, or an optional solar panel) give real flexibility for a station this compact.",
     "specs": [
       "148Wh, 200W (270W max), 3.3 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZtLxeqjXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJHNCZ8T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJHNCZ8T",
     "description": "6 lb cuboid frame that fits in a backpack. 0, dual standard USB-A, a USB-C port, and a DC output.\n\nTwo LED flashlights cover top and side lighting with combined steady, strobe, and SOS modes. Updated recharging cuts wall-outlet charge time to 6 hours and car adapter to 8 hours, and the BMS specifically monitors voltage and temperature with cooling vents to prevent internal heat damage, auto-shutting off during short circuits or overload.",
     "specs": [
       "237Wh, 300W (375W max), 4.6 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Rfqfec41L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZDX262N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZDX262N",
     "description": "5% conversion efficiency, better than most budget panels. 0, USB-A, USB-C PD, and a DC output.\n\nThe listing is direct that devices exceeding 300W, particularly those with heating elements, can damage the unit. A three-mode LED flashlight (flashlight, strobe, SOS) adds genuine emergency utility, and the panel's smart chip recognizes connected devices to optimize charging speed while guarding against overcharging.",
     "specs": [
       "237Wh, includes 60W solar panel (21.5-23.5% eff.)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XtyaHeTjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLJRW2FC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLJRW2FC",
     "description": "MARBERO publishes a genuine runtime calculator (155Wh divided by device wattage) rather than vague claims, specifically noting AC port use carries a real 15% conversion loss versus USB-C/DC ports. At 155Wh, this documents charging a smartphone 8-10 times or a tablet 4-5 times, concrete numbers most budget stations skip.\n\n0 USB-A, standard USB-A, USB-C, DC outputs, and a car port. 08 inches, it's built for backpacking and RV use where weight matters.",
     "specs": [
       "155Wh, 100W, 3.74 lbs",

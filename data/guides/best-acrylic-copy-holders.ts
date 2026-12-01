@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qVZQ4X0YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YNN93X7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YNN93X7",
     "description": "5x11 Acrylic Sign Holder 3 Pack Vertical Double-Sided Display is the top pick in this comparison. The stand stands vertically, and the content can be displayed on both sides. Each double-sided sign stand has a 9mm thick base, which provides excellent support, so your stand can stand firmly on any flat surface.\n\n5 x 11 Inches isn't in the essentials, it shows up in the panel triangular structure fits perfectly with the base triangular groove and stands stably.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Stand stands vertically",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41U88TYE19L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7SFJY17?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7SFJY17",
     "description": "5 x 11 Inches is a strong alternative worth comparing directly against the top pick. Stand---our sign holder is made of transparent and high-quality acrylic. Holder---the base of our flyer stand is a widened and thickened upgraded version, which is stable and durable and will not tip over.\n\n5x11 Acrylic Sign Holder 3 Pack Vertical Double-Sided Display, stand---simply insert the acrylic panel into the base to display your sign ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Stand---our sign holder is made of transparent and high-quality acrylic",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MWahKG6HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D83BBP9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D83BBP9Y",
     "description": "5x11 Inches 2 Pack T Shape Desktop Display Stand is a strong alternative worth comparing directly against the top pick. T-shaped sign holder, double-sided vertical display clearly, effectively display the content of the poster. The stand is made of high quality clear acrylic that provides a high-definition display and is durable.\n\n5x11 Acrylic Sign Holder 3 Pack Vertical Double-Sided Display covers similar ground, though pay attention to peel the protective film on the surface of the acrylic sign is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Double sided display stand",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tYvLnN9AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H3QL185?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H3QL185",
     "description": "MaxGear Acrylic Sign Holder is a strong alternative worth comparing directly against the top pick. Our acrylic sign holder is made of premium clear acrylic material to supply long-lasting strength and use. 5 x 11 inch acrylic sign holders.\n\n5x11 Acrylic Sign Holder 3 Pack Vertical Double-Sided Display.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Clear and solid acrylic",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E4ymaI7aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01EUU7TZE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01EUU7TZE",
     "description": "Azar Displays 252378 is a strong alternative worth comparing directly against the top pick. 5\" x 11\" marketing materials. This brochure holder is made from the highest quality, durable acrylic.\n\n5x11 Acrylic Sign Holder 3 Pack Vertical Double-Sided Display, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Multi-size brochure holder",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416z+dE8QlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077Z6NP5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077Z6NP5F",
     "description": "5 x 11 is a strong alternative worth comparing directly against the top pick. 5 x 11 brochure holder resists scratches and surface wear. The slanted back support on this flyer holder promotes easy access and upright positioning.\n\n5x11 Acrylic Sign Holder 3 Pack Vertical Double-Sided Display, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Professional look that lasts",

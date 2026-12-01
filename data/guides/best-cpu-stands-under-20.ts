@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O90iJpE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7",
     "description": "YOSE Computer Tower Stand is our overall pick in this lineup.\n\nHovadova Computer Tower Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "See full specifications on the product listing"
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JnfcdsdFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C89XD915?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C89XD915",
     "description": "Hovadova Computer Tower Stand is a strong alternative worth comparing directly against the top pick. Four 360°rotating universal wheels can move the computer tower to the position you want, making it easy for you to move to clean the ground. 5 inches, which can support most computer towers on the market.\n\nAgainst YOSE Computer Tower Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Easy movement",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31d-EhMi0tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBMH6CK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBMH6CK2",
     "description": "BYMECOST Adjustable PC Stand for Carpet is a strong alternative worth comparing directly against the top pick. 75 inches, which can support most computer towers on the market. This computer tower adopts a hollow design at the bottom to increase airflow and maintain a sufficient distance between the tower and the floor, allowing for rapid heat dissipation.\n\nAgainst YOSE Computer Tower Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Adjustable width",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318IsyAsPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC",
     "description": "Adjustable Computer Tower Stand is a strong alternative worth comparing directly against the top pick. Hovadova computer tower stand elevates your PC off the floor, protecting your PC from dust, spills, carpet fibers and moisture. This PC stand features four 360° smooth-rolling casters for effortless movement of your computer tower!\n\nAgainst YOSE Computer Tower Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Safe & practical design",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ywKqvAx6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4T4R1NN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4T4R1NN",
     "description": "Hovadova Adjustable Computer Tower Stand is a strong alternative worth comparing directly against the top pick. Hovadova computer tower stand elevates your PC off the floor, protecting your PC from dust, spills, carpet fibers and moisture. This PC stand features four 360° smooth-rolling casters for effortless movement of your computer tower!\n\nAgainst YOSE Computer Tower Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Safe & practical design",
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fhZCJk82L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W965K7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W965K7D",
     "description": "AGPTEK CPU Stand is the top-tier pick in this comparison. This cpu stand is designed to enhance and support the vast majority of computers for easy operation. The cpu steel rolling stand is equipped with four wheels.\n\nYOSE Computer Tower Stand covers similar ground, though it is capable of bearing the weight of 22 pounds because it is made from fine quality steel is what tips the choice one way or the other.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Portable cpu stand",

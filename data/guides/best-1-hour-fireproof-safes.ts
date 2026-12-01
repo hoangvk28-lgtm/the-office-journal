@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WUsrhDxML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM",
     "description": "A flush-mounted lid design distinguishes this from SentrySafe's other small chests, sealing tighter against both fire and water intrusion. It's classified to protect documents, valuables, and digital media like CDs, DVDs, hard drives, and memory sticks together.\n\nThe privacy key lock and carrying handle keep this in the same portable-chest category as SentrySafe's other small units, and the dark gray finish is a genuine color alternative to the brand's more common black.",
     "specs": [
       "0.28 cu ft, flush-mounted lid design",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/612mey+zIsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004QWZIMI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004QWZIMI",
     "description": "61 cu ft this is larger than SentrySafe's compact chests, sized specifically to accommodate letter-size hanging files rather than just loose papers. It carries the same UL half-hour 1550°F classification and ETL digital-media verification as the brand's smaller boxes.\n\nThe flat key lock keeps the lid sealed during a fire event, and the black exterior gives it a more office-appropriate look than SentrySafe's colored chest options.",
     "specs": [
       "0.61 cu ft, fits letter-size hanging files",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "This box pairs UL fire classification with genuine ETL water-submersion verification, addressing both hazards a home emergency can bring rather than fire alone. The spacious interior specifically fits hanging file folders for passports, birth certificates, and insurance records.\n\nA durable key lock with two included keys secures the lid during a fire event, and the compact footprint is designed to slide into closets or under desks while remaining portable enough to relocate quickly.",
     "specs": [
       "UL 1/2hr fire rating, ETL water-submersion verified",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413zQ2PYMHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000GB3CBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000GB3CBC",
     "description": "First Alert documents this chest withstanding 1550°F for 30 minutes while staying waterproof enough to keep contents dry even fully submerged, addressing both hazards separately rather than a vague combined claim.\n\n62 cu ft the interior is specifically sized for standard hanging file folders, and the clamp-style latch with key lock (2 keys included) gives a simple, reliable closure mechanism without batteries.",
     "specs": [
       "0.62 cu ft, fits standard hanging file folders",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bga8Z6v2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004FORBWW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004FORBWW",
     "description": "Built from strong ABS plastic rather than steel, this Honeywell chest is rated for 30 minutes at 1550°F and separately verified for 24-hour waterproofing to a full meter underwater, a deep submersion claim for a box this size.\n\n15 cu ft interior it's sized specifically for folded letter documents, not flat files, and the carry handle makes it easy to grab in an emergency evacuation.",
     "specs": [
       "0.15 cu ft, fits folded letter documents",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31tKYJCZ7GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004FORBX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004FORBX6",
     "description": "This Honeywell chest documents a 30-minute UL rating at 1550°F alongside a long 100-hour waterproof seal verified to 39 inches submersion, longer duration than many comparable chests claim.\n\n24 cu ft capacity keep it in the portable-chest category for home, office, or dorm use.",
     "specs": [
       "0.24 cu ft, fits flat letter/A4 documents",

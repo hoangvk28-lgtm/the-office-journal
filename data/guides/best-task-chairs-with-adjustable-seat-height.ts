@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+gCISXD5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK3X8GJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK3X8GJX",
     "description": "500LBS Drafting Chair is the strongest all-around choice here. Experience superior lumbar and back support with the high backrest of our 500lbs drafting chair. 3 inches, making it a well suited match for various desk heights and standing work setups.\n\nErgonomic Office Chair lands in a similar spot overall, but the deciding factor between the two is this high back padded drafting chair is engineered with safety in mind.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Enhanced safety with high",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417QhPHF8KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR",
     "description": "Ergonomic Office Chair is the premium option here, positioned above the rest on price. The lumbar support of molents office chair can be adjusted up and down, forward and backward to deliver tailored support for your lower back. Molents ergonomic office chair with 3D adjustable armrests offer tailored support for your arms and shoulders, reducing strain and enhancing comfort throughout the workday.\n\nAgainst 500LBS Drafting Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Adjustable lumbar support",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kzeN8hDQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMTQQ69N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMTQQ69N",
     "description": "Alera Ashdale Ergonomic Swivel Office Chair is a strong alternative worth comparing directly against the top pick. Task chair with adjustable height for comfortable office work. Features a mesh back and fabric seat.\n\nHeld up against 500LBS Drafting Chair, both cover the basics equally well, what actually separates them is synchro-tilt mechanism with tilt tension knob and variable position tilt lock.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Task chair with adjustable height for comfortable office work",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418932zO4hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRY78N5V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRY78N5V",
     "description": "Luckyear Office Chair Ergonomic Desk Chair-400lbs Big and Tall Heavy Duty is a strong alternative worth comparing directly against the top pick. 400Lbs heavy duty office chair & easy to install -the office chair, featuring a heavy-duty and durable base, can support up to 400 pounds for adults. 2-inch thick sponge cushion that is both widened and molded for added comfort.\n\nAgainst 500LBS Drafting Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "400Lbs heavy duty office chair & easy to install",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WH3kGUDcS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B098Q9LL98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B098Q9LL98",
     "description": "Armless Drafting Chair Tall Office Chair Adjustable Height High Back Ergonomic is a strong alternative worth comparing directly against the top pick. The ergonomic designed back of the tall office chair can fit your body curve well to provides full back support. Armless mesh drafting chair allows your body closer to the desk while in use, while not in use you can easily slip the high desk chair under the desk for space saving.\n\nHeld up against 500LBS Drafting Chair, both cover the basics equally well, what actually separates them is the seat board made of fsc-certified wood.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Multi functions",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UEOQWfIEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46",
     "description": "Sweetcrispy Computer Desk Chair is a low-cost pick that doesn't skip the essentials. The ergonomically designed backrest of our ergonomic office chair has prominent lumbar support to fit the natural curvature of the spine. Ergonomic features an all-elastic premium mesh back and a high-density sponge seat making the mesh office chair for all-day comfortable office seating.\n\nWeighing this against 500LBS Drafting Chair, flip-up armrests are available and won't be in your way when not in use ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic lumbar support",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+NW94MQbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR2HL6J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR2HL6J8",
     "description": "Synorla Ergonomic Tall Drafting Chair-Mesh Desk Chair with Flip-Up Arms is a strong alternative worth comparing directly against the top pick. The ergonomic design adapts seamlessly to high drafting tables and standard office desks. Featuring adjustable seat height (max 9 in), flip-up armrests, and a repositionable footrest, this tall office chair offers precise customization for both drafting tasks and everyday office use.\n\n500LBS Drafting Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic drafting chair",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511Yuqg4LrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHXVNPMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHXVNPMD",
     "description": "Drafting Chair, Executive Tall Office Chair Flip-up Armrests for Counter Height is a strong alternative worth comparing directly against the top pick. The drafting chair that gets you! Posture perfection with a poof of air!\n\nHeld up against 500LBS Drafting Chair, both cover the basics equally well, what actually separates them is stretch your legs on the spin-to-win foot ring working at height?.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Meet your new work buddy",

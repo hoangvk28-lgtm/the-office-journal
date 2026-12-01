@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ImmMV+OVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXGK76DF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXGK76DF",
     "description": "DREO 3L Humidifiers for Bedroom is our overall pick in this lineup. With a 3l tank and convenient top-fill design, Dreo humidifiers for bedroom offer up to 30 hours of long run time humidification in sleep mode, ensuring dry air is no longer an issue for your family, plants, and baby. This humidifier releases a mist at 250ml/hr, projecting up to 40 inches high with its 360° rotating nozzle.\n\nAgainst Homvana Top-Fill Cool Mist Humidifiers for Bedroom, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Forget about constant refills",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eZYxMuX5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LM1588Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LM1588Z",
     "description": "Homvana Top-Fill Cool Mist Humidifiers for Bedroom is a strong alternative worth comparing directly against the top pick. Cool mist humidifier+aromatherapy+mood light, purchase for once to satisfy all you expect! The humidifier applies the display-off sleep mode and the exclusive silentspray tech to ensure noise less than 23db.\n\n, which is the main thing that distinguishes this pick from DREO 3L Humidifiers for Bedroom.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "3-In-1 humidifier meets all you expect",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21AixQoUOhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCY6VG8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCY6VG8Z",
     "description": "DREO 4L Humidifiers for Bedroom is a strong alternative worth comparing directly against the top pick. Thanks to its high-frequency atomization process, Dreo humidifiers for bedroom releases 5μm ultrafine mist and lighter mist particles, allowing humidity to spread evenly across the room without wetting surfaces. This air humidifier allows you to fill up without having to flip the tank or spill water on the floor.\n\nDREO 3L Humidifiers for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "4L large tank for continuous comfort",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dUlrxR6JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHBSGS89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHBSGS89",
     "description": "Pure Enrichment PureBaby Ultrasonic Cool Mist Humidifier is a strong alternative worth comparing directly against the top pick. Help your children breathe easier throughout the night with this 2-in-1 cool mist humidifier and night light. 5l tank quietly moisturizes rooms for up to 25 hours on low and 12 hours on high to create ideal humidity levels that help ease congestion, cold symptoms, dry skin, coughs, and encourage better sleep.\n\nDREO 3L Humidifiers for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "A useful for parents",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HG5+4DY0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW",
     "description": "Levoit Top Fill Humidifiers for Bedroom is a low-cost pick that doesn't skip the essentials. Levoit listened to feedback from humidifier customers and upgraded to an easy top-fill design.\n\nEasily clean the inside of the tank through its big opening, a detail worth checking closely before choosing between this and DREO 3L Humidifiers for Bedroom.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Fast humidification all night",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HI4EAWzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW2SMY6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW2SMY6R",
     "description": "Clarston Humidifiers for Bedroom is a strong alternative worth comparing directly against the top pick. The 2l tank provides 25 hours of continuous mist on low. Advanced ultrasonic tech emits a superfine 5μm mist for even distribution.\n\nOperates at a near-silent 24db with a total light-off feature, a detail worth checking closely before choosing between this and DREO 3L Humidifiers for Bedroom.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "25H runtime & rapid relief",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411g+83q-LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9PS5DVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9PS5DVW",
     "description": "5L Top Fill Humidifier for Bedroom, 28dB Ultra-Quiet is a strong alternative worth comparing directly against the top pick. Choose from adjustable mist levels to dial in your ideal humidity with high, medium, or low output for personalized comfort in larger spaces. 5l water tank and high quality bpa-free plastic design, this top fill humidifier ensures lasting performance without messy leaks.\n\nDREO 3L Humidifiers for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Custom mist levels at your fingertips",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PZP6LfnGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GPWP16GL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GPWP16GL",
     "description": "2L Top Fill for Large Room is the priciest pick in this lineup. 8-inch mist height* to powerfully humidify your room and relieve dryness fast. Specialized detachable sink design keeps the base dry for easy cleaning.\n\nBlue light-free night light with two brightness levels helps create a peaceful sleep environment, a detail worth checking closely before choosing between this and DREO 3L Humidifiers for Bedroom.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Goodbye dry air, restore comfort",

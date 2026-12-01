@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "29,253",
     "imageUrl": "https://m.media-amazon.com/images/I/31xwXNHjTaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNC6N1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNC6N1L",
     "description": "On price, it comes in below DreamSky Small Digital Alarm Clock for Bedroom with Large Big Numbers on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Basic illumination rather than color-changing or decorative effects.",
     "specs": [
       "Large illuminated numbers"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "29,253",
     "imageUrl": "https://m.media-amazon.com/images/I/41i7MvhMMXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FN8HL5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FN8HL5S",
     "description": "The same design and review data as the pick above at a slightly higher price, check the current listing for any color or minor variant differences.\n\nOn the other side, Higher price than the near-identical listing above, verify any real difference before paying more.",
     "specs": [
       "Large illuminated numbers"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,135",
     "imageUrl": "https://m.media-amazon.com/images/I/41sN4ULsF+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCP3X135?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCP3X135",
     "description": "The only color-changing option in this comparison, with 10 selectable colors, useful for buyers who want illumination as a mood feature alongside practical readability.\n\nOn the other side, Higher price than the basic single-color DreamSky options.",
     "specs": [
       "10 color-changing LED options"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "4,308",
     "imageUrl": "https://m.media-amazon.com/images/I/413MwWCnaXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1VFGSQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1VFGSQH",
     "description": "The real tradeoff against that pick: No color-changing feature, unlike the CCP3X135 pick.\n\nOn the other side, No color-changing feature, unlike the CCP3X135 pick.",
     "specs": [
       "Designed for across-the-room visibility"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,005",
     "imageUrl": "https://m.media-amazon.com/images/I/31LrvBuzvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCM2SX6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCM2SX6N",
     "description": "On the other side, Smaller display than the pure large-number options.",
     "specs": [
       "Compact 3-in-1 design"

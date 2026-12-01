@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3179Kj81G3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR",
     "description": "4GHz, a real upgrade over the dual-band-only picks under $150 for buyers in WiFi-congested apartments or neighborhoods.\n\n5G ports (one WAN, four LAN) is the most generous multi-gig port configuration in this comparison, and it includes a dedicated private IoT network feature using HomeShield and WPA3 encryption, isolating smart home devices from your main network for better security.\n\nBest for buyers who specifically want a 6GHz band to avoid congestion, plus the most generous multi-gig wired port configuration in this comparison.",
     "specs": [
       "Tri-band, 5760/2880/574 Mbps across 6GHz/5GHz/2.4GHz",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OLuwX+PJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKVDMPT9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKVDMPT9",
     "description": "Unlike the single-router picks in this comparison, this is a genuine mesh system that spreads coverage across multiple units, stated to cover up to 4,600 sq. For over 150 devices, with the explicit option to add another Deco unit later if you need even more coverage.\n\n5G Ethernet between Deco units, balances traffic for more stable whole-home coverage than a single router can achieve regardless of its own specs, and AI-Roaming technology automatically keeps you connected to the strongest access point as you move through your home.\n\nBest for buyers in larger or multi-story homes who need genuine multi-room coverage rather than a single powerful router.",
     "specs": [
       "Dual-band mesh, 4324 Mbps (5GHz) + 688 Mbps (2.4GHz)",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21GHx0H0jRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ9H4W76?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ9H4W76",
     "description": "5 Gig WAN port design.\n\nCoverage for 80 devices is a moderate improvement over the RS90, positioning it as a direct speed and capacity upgrade for buyers who liked the RS90's simplicity but want more headroom for a growing number of connected devices.\n\nBest for buyers who want NETGEAR's simple setup experience with meaningfully more speed and device capacity than the entry-level RS90.",
     "specs": [
       "Dual-band, up to 5 Gbps combined",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31s79KgGhCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVB76FH2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVB76FH2",
     "description": "ASUS built this router specifically around gaming, with a dedicated Gaming Port that keeps a connected device at the front of the traffic queue, one-tap mobile game packet prioritization, and Open NAT that simplifies multiplayer port forwarding into a 3-step process rather than manual router configuration.\n\n5G port configuration (one WAN, three LAN, all prioritized) matches the wired flexibility of the pricier TP-Link Archer BE550, and ASUS states the router underwent verified durability testing for stable long-term operation, a specific claim none of the other picks in this comparison make.\n\nBest for gamers who want dedicated traffic prioritization and simplified port forwarding rather than general-purpose networking features.",
     "specs": [
       "Dual-band, up to 6500 Mbps, 4096-QAM",

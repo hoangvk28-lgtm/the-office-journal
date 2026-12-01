@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 44,671 Amazon ratings",
     "reviews": "44,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ODC2Uu41L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GTRVJQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GTRVJQM",
     "description": "Check for dead zones in small rooms with poor air circulation, closed doors and minimal HVAC airflow can create corners this unit's effective range doesn't fully reach.",
     "specs": [
       "Compact small-room design",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 44,671 Amazon ratings",
     "reviews": "44,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31e6d46ZnyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LMF648R",
     "description": "A small room's proportionally higher occupant-to-volume ratio makes hitting a real air-changes-per-hour target more meaningful here, appropriately sized capacity like this helps achieve that without excess noise.\n\nQuiet-focused design appropriate for small spaces.",
     "specs": [
       "Small-room, quiet-focused design",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,026 Amazon ratings",
     "reviews": "4,026 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41BE3lVftQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY4S3HP2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY4S3HP2",
     "description": "For a small room, you can run this at a lower speed than its rated maximum, getting quieter operation while still meeting your actual air-changes-per-hour need.\n\nBalancing that out, oversized capacity for a truly small room if run at full speed.",
     "specs": [
       "Up to 1076 sq ft rated",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,517 Amazon ratings",
     "reviews": "5,517 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414NIpA+xLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSKPNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSKPNL",
     "description": "True HEPA H13 filtration in a portable, small design with a night light feature, appropriately scaled for a small room rather than an oversized unit.\n\nA small room's higher occupant-to-volume ratio makes actual air changes more perceptibly meaningful, this appropriately-sized unit is designed for that scale specifically.\n\nPortable design with a useful night light feature.",
     "specs": [
       "True HEPA H13 filter",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,997 Amazon ratings",
     "reviews": "2,997 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Apo3YcVHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9SL7894?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9SL7894",
     "description": "Rated up to 880 sq ft, still meaningfully larger than a truly small room, meaning genuine headroom to run at a lower, quieter speed for your actual small space.\n\nRunning this below its rated maximum speed for a small room gets you quieter operation while still meeting your real ACH need.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Up to 880 sq ft rated",

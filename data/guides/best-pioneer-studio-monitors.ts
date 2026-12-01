@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dCFFYydML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B23RTNBN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B23RTNBN",
     "description": "Pioneer DJ DM-40D 4-inch Active Desktop Monitor Speakers is the top pick in this comparison. Compact 4-inch active monitors that fit a home dj or production desk with room to spare. DSP tuning delivers clear, balanced sound for mixing, producing, and monitoring your sets.\n\nThe gap between this and Pioneer DJ DM-50D-BT 5-inch Active Monitor Speakers isn't in the essentials, it shows up in voiced by the dj audio team for punchy, defined low end even at desktop size.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Made for desks",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VY5YwUNZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B241XZKD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B241XZKD",
     "description": "Pioneer DJ DM-50D-BT 5-inch Active Monitor Speakers is a strong alternative worth comparing directly against the top pick. 5-inch active monitors with bluetooth for accurate dj monitoring and wireless listening. The larger driver brings extra bass weight for desktops and small rooms.\n\nDSP tuning delivers clear, balanced audio for mixing and producing, a detail worth checking closely before choosing between this and Pioneer DJ DM-40D 4-inch Active Desktop Monitor Speakers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Monitor and stream",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+6zNdORuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B23G2QN3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B23G2QN3",
     "description": "Pioneer DJ DM-40D 4-inch Active Desktop Monitor Speakers is the most affordable pick here that still clears the capability floor for this category. Two way sound mode for djing and music production - with the flip of a switch, artists can choose either dj mode or production mode and the DSP settings optimize for the task.\n\nAgainst the other picks in this comparison, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Easy to use",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417gVmrBRPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B23LR92Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B23LR92Z",
     "description": "Pioneer DJ DM-50D-BT 5-inch Active Monitors is a strong alternative worth comparing directly against the top pick. 5-inch active monitors with bluetooth for accurate dj monitoring and wireless listening. The larger driver brings extra bass weight for desktops and small rooms.\n\nDSP tuning delivers clear, balanced audio for mixing and producing, which is the main thing that distinguishes this pick from Pioneer DJ DM-40D 4-inch Active Desktop Monitor Speakers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Monitor and stream",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41asG1qrfXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B23G4TTS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B23G4TTS",
     "description": "Pioneer DJ DM-40D-BT 4-inch Active Monitor Speakers is a strong alternative worth comparing directly against the top pick. 4-inch active monitors with bluetooth for dj monitoring and everyday wireless listening. DSP tuning gives clear, balanced audio for mixing, producing, and enjoying music.\n\nVoiced by the dj audio team for punchy, defined bass at desktop size, which is the main thing that distinguishes this pick from Pioneer DJ DM-40D 4-inch Active Desktop Monitor Speakers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Monitor and stream",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gUlYB0aKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0918HRYXH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0918HRYXH",
     "description": "Pioneer DJ VM-80 8-inch Active Studio Monitor Speaker is the priciest pick in this lineup. Deep, powerful bass: an 8-inch active monitor delivers authoritative low end for larger studios and rooms. DSP and a class d amplifier keep sound clear and balanced from quiet to loud.\n\nPioneer DJ DM-40D 4-inch Active Desktop Monitor Speakers covers similar ground, though tuned so your mixes translate from the studio to the club system is what tips the choice one way or the other.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Deep, powerful bass",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dqvBLGSlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000DZC1TA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000DZC1TA",
     "description": "Pioneer DJ VM-70 6-inch Active Studio Monitor Speaker is a strong alternative worth comparing directly against the top pick. More room, more bass: a 6-inch active monitor with fuller low end for larger rooms and studios. DSP and a class d amplifier deliver clear, balanced sound whether quiet or loud.\n\nPioneer DJ DM-40D 4-inch Active Desktop Monitor Speakers covers similar ground, though tuned so your production and monitoring match the sound you feel in the club is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "More room, more bass",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O4XtguLiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KZ61V6G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KZ61V6G",
     "description": "Pioneer DJ DM-50D 5-inch Active Desktop Monitor Speakers is a strong alternative worth comparing directly against the top pick. More low end for the room: 5-inch active monitors deliver fuller bass for desktops and small rooms. DSP tuning gives clear, balanced sound for mixing, producing, and dj sets.\n\nSide by side with Pioneer DJ DM-40D 4-inch Active Desktop Monitor Speakers, the real difference worth noting is voiced by the dj audio team for punchy, defined low frequencies.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "More low end for the room",

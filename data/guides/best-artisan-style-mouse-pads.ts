@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31py1mLxTOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FBRRP8G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FBRRP8G",
     "description": "ARTISAN Zero Gaming mouse pad is the top pick in this comparison. 490(W) x 420(l) x 4(h) mm.\n\nJapanese Mouse Pad covers similar ground, though 4Mm single foamed foam of special structure is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "490(W) x 420(l) x 4(h) mm",
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mENyzyFFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4XVVP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4XVVP7",
     "description": "Japanese Mouse Pad is a strong alternative worth comparing directly against the top pick. This large mouse pad adopts superfine lycra cloth on cover, which will make your mice glide on its surface smoothly. 8 inches, big enough to accommodate your computer, laptop, keyboard, and other desk items, and still leave plenty of space for your mouse to move all around.\n\nAgainst ARTISAN Zero Gaming mouse pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large mouse pad adopts superfine lycra cloth on cover",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XJhAwxgxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX9NSYWM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX9NSYWM",
     "description": "FLY SPRAY Gaming Mouse Pad, Large Mousepad, XXL Keyboard Mat, Desk Protector is a strong alternative worth comparing directly against the top pick. & Stable gaming experience built with a high-quality natural rubber anti-slip base, the desk mat stays firmly in place during intense gaming sessions or daily work. & Reinforced stitching crafted with advanced thermal transfer printing technology, the minimalist japanese cherry mouse pads feature vibrant, fade-resistant artwork that maintains its premium look over time.\n\nSet next to ARTISAN Zero Gaming mouse pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "& Precision tracking fly spray gaming mouse pad adopts",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21cQWa1MIvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NAQ46XI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NAQ46XI",
     "description": "ARTISAN Gaming Mouse pad Zero MID(Hard) Small ZR-NMID(Hard)-BK-S Color: Black is a strong alternative worth comparing directly against the top pick.\n\nARTISAN Zero Gaming mouse pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "250 X 210 x 3 mm",
@@ -326,7 +326,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+lnDkIPrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJVC1KX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJVC1KX6",
     "description": "Black and White Japanese Wave Dragon Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. 12 inches that covers most of the desk. With comfortable lycra surface and breathable material to the pads.\n\nARTISAN Zero Gaming mouse pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Extended mouse pad size",
@@ -354,7 +354,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CukW-tz6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWYC1BSM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWYC1BSM",
     "description": "Niniubye Mouse Pad is the best-value option in this roundup, priced lowest without a real capability gap. 2 inch, the standard size meets all needs of daily work and games. Made of premium textured and smooth cloth surface that the mouse glides over nicely, it is optimized for fast movement while maintaining excellent speed and control.\n\nSide by side with ARTISAN Zero Gaming mouse pad, the real difference worth noting is anti-fray, anti-fading and heat resisting, with stitched edges built for last.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Pro thick mouse pad",
@@ -382,7 +382,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YGfuybuSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F5TFPSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F5TFPSQ",
     "description": "Artisan Mouse Pad Ninja FX Hien XSoft L Black (Japan Import) is a strong alternative worth comparing directly against the top pick. 4Mm single foamed foam of special structure.\n\nARTISAN Zero Gaming mouse pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "42W) x 33(l) x 4(h) mm",
@@ -410,7 +410,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61f6ynyUYAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N01I77Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N01I77Z",
     "description": "DealzEpic - Art Mouse Pad - Natural Rubber Mousepad Printed with Japan Art is a strong alternative worth comparing directly against the top pick. The mouse pad is printed with the famous art of the great wave by japanese artist hokusai. Made from high quality natural rubber material.\n\nHeld up against ARTISAN Zero Gaming mouse pad, both cover the basics equally well, what actually separates them is stitched border prevents the mouse pad edge from warping or fraying.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Mouse pad is printed with the famous art",

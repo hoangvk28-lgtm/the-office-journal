@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nz5xFGarL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV45RBM2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV45RBM2",
     "description": "Midea Duo 14,000 BTU Portable Air Conditioner is the top pick in this comparison. Midea's industry-first dual hose-in-hose design enables the unit to intake and exhaust air outdoors. Engineered with the variable-speed inverter technology, midea duo inverter portable ac cools more with considerably less electricity than traditional portable units.\n\nHeld up against Midea Duo 12,000 BTU Portable Air Conditioner, both cover the basics equally well, what actually separates them is empowerd by the duo hose design and an optimized air duct system, midea duo can lock and maximize cooling indoors.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Midea's industry-first dual hose-in-hose design enables the unit",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nz5xFGarL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV3XFJPX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV3XFJPX",
     "description": "Midea Duo 12,000 BTU Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Midea's industry-first dual hose-in-hose design enables the unit to intake and exhaust air outdoors. Engineered with the variable-speed inverter technology, midea duo inverter portable ac cools more with considerably less electricity than traditional portable units.\n\nMidea Duo 14,000 BTU Portable Air Conditioner lands in a similar spot overall, but the deciding factor between the two is empowerd by the duo hose design and an optimized air duct system, midea duo can lock and maximize cooling indoors.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Midea's industry-first dual hose-in-hose design enables the unit",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jH14QaWyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2SGGF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2SGGF9",
     "description": "Midea Duo 14,000 BTU Portable Air Conditioner with Heat is the priciest pick in this lineup. Midea duo 14,000 BTU portable ac with heat offers superior and efficient heating in addition to cooling for optimal comfort in any season. This unit comes smart control with app connectivity and voice control options.\n\nHeld up against Midea Duo 14,000 BTU Portable Air Conditioner, both cover the basics equally well, what actually separates them is the remote control requires 2 aaa alkaline batteries in order to operate.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Multi season comfort",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314l32eptYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDBYD47T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDBYD47T",
     "description": "Midea Duo 14,000 BTU(12,000 BTU SACC) High Efficiency Inverter is a strong alternative worth comparing directly against the top pick. Midea's industry-first dual hose-in-hose design enables the unit to intake and exhaust air outdoors. Engineered with the variable-speed inverter technology, midea duo inverter portable ac cools more with considerably less electricity than traditional portable units.\n\nMidea Duo 14,000 BTU Portable Air Conditioner lands in a similar spot overall, but the deciding factor between the two is empowerd by the duo hose design and an optimized air duct system, midea duo can lock and maximize cooling indoors.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Midea's industry-first dual hose-in-hose design enables the unit",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nz5xFGarL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091CHK173?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091CHK173",
     "description": "Midea Duo 12,000 BTU (10,000 BTU SACC) High Efficiency Inverter is a strong alternative worth comparing directly against the top pick. Midea's industry-first hose-in-hose design enables the unit to intake and exhaust air outdoors. Engineered with the variable-speed inverter technology, midea duo inverter portable air conditioner cools more with considerably less electricity than traditional portable units.\n\nMidea Duo 14,000 BTU Portable Air Conditioner covers similar ground, though the sound level of midea duo is as low as 42db when cooling is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Midea's industry-first hose-in-hose design enables the unit to intake",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NTecSYRgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQW6R81R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQW6R81R",
     "description": "Midea 8,500 BTU ASHRAE Portable Air Conditioner is the most affordable pick here that still clears the capability floor for this category. Midea 8,500 BTU ASHRAE (5,000 BTU SACC) portable air conditioner delivers fast, effective cooling for spaces up to 150 sq. Control your portable ac from anywhere using the smarthome app for ios and android.\n\nWeighing this against Midea Duo 14,000 BTU Portable Air Conditioner, enjoy the simplicity and comfort of digital controls ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Midea 8,500 BTU ASHRAE (5,000 BTU SACC) portable air",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312Bvn26R4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYDZR5RX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYDZR5RX",
     "description": "Midea 13,000 BTU Dual Hose Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Dual hose portable air conditioner delivers up to 60% faster cooling than single-hose units, using separate intake and exhaust hoses to cool rooms quickly and efficiently. Maintains neutral air pressure to evenly circulate cool air while helping keep out heat, dust, and allergens for more consistent and comfortable indoor cooling.\n\nHeld up against Midea Duo 14,000 BTU Portable Air Conditioner, both cover the basics equally well, what actually separates them is inverter portable ac delivers up to 53% energy savings vs.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Dual hose cooling for faster performance",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E2RKFh16L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453",
     "description": "GrowthWing 14,000 BTU Smart WiFi Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Control your ac anytime through the app, voice commands, or the included remote.\n\nSide by side with Midea Duo 14,000 BTU Portable Air Conditioner, the real difference worth noting is the self-evaporating system reduces the need for manual drainage, providing up to 72 hours of drainage-free cooling in most environments.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "12,000 BTU ASHRAE cooling power, an upgraded compressor",

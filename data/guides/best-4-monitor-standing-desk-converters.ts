@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41brvuY+FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG7HG8L1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG7HG8L1",
     "description": "Not a dedicated four-monitor mount, but the largest confirmed open platform in our broader research, potentially accommodating four smaller thin-bezel monitors with careful arrangement and separate stands.\n\nOn price, it comes in below Rocelco 46 inch Large Height Adjustable Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not a dedicated four-monitor mount, requires careful measurement for this specific use.",
     "specs": [
       "48 inch open platform"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,693",
     "imageUrl": "https://m.media-amazon.com/images/I/41sW5lDV5eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS",
     "description": "Purpose-built for three monitors, included here as the strongest large-format specialist option, though it's rated for three rather than four displays.\n\nOn the other side, Rated for three monitors, not four.",
     "specs": [
       "46 inch platform, triple-monitor mount"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41jeNZ2uiSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1",
     "description": "Not a dedicated four-monitor mount, an electric open platform included for buyers who might fit four small monitors with electric lift handling the heavier combined weight.\n\nOn the other side, Not a dedicated four-monitor mount, open platform requires your own stands.",
     "specs": [
       "40 inch open platform, electric lift"

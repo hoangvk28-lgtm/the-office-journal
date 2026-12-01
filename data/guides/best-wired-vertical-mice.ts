@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "2,295 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31o5C5jFQAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00427TAIK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00427TAIK",
     "description": "One of the longest-standing designs in the vertical mouse category, with a solid, consistent review rating across a meaningful sample size for a wired-only pick.\n\nEliminating battery weight entirely gives a lighter overall feel despite the premium price, and the body's angle is a fixed, well-established design rather than a newer untested one. Check the current listing for cable length before buying if your desk is unusually deep.",
     "specs": [
       "Wired USB connection",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "3,694 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31vAjZuq+pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB",
     "description": "A much lower price than the premium wired pick in this guide, with a solid review rating across a reasonable sample size for a budget option.\n\nAs with any wired vertical mouse, cable drag pulling the body out of its resting angle is worth checking in buyer feedback, and the cable type here is a standard rather than braided cord, which may move less freely than a braided alternative.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Wired USB connection",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,039 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41h3oxMYtPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FPAVUHC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FPAVUHC",
     "description": "No battery weight is a genuine ergonomic upside over wireless alternatives, and the larger review sample gives a more reliable signal on real-world comfort and durability than a smaller sample would.",
     "specs": [
       "Wired USB connection",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "181 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ebwPVvIjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14D4P98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14D4P98",
     "description": "6-star rating, though on a smaller review sample than the more established picks in this guide.\n\nAs with any wired vertical mouse, check buyer feedback for cable stiffness and whether it interferes with the resting tilt angle during use.\n\nThat said, smaller review sample than the top wired picks.",
     "specs": [
       "Wired USB connection",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "181 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41VQ8m4r1iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4JNS3PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4JNS3PX",
     "description": "The lowest price in this guide for a wired vertical mouse, with adjustable DPI included even at this budget tier, useful for buyers who mainly want to try the wired vertical grip cheaply.\n\n1-star rating is more moderate than the other picks here, so weigh the very low price against a smaller review sample and less established brand track record.\n\n1-star rating than other wired picks.",
     "specs": [
       "Wired USB connection",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "247 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31fim6uc3BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894QX7SK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894QX7SK",
     "description": "An unusual wired pick with a built-in joystick control and 11 programmable buttons, plus a 10000 DPI sensor that far exceeds the other wired picks in this guide, though it leans more gaming-oriented than purely ergonomic.\n\nCheck the current listing for actual vertical tilt angle, since this model's ergonomic shaping is less documented than the dedicated ergonomic wired picks above.\n\nJoystick control is a unique input option.",
     "specs": [
       "Wired USB connection",

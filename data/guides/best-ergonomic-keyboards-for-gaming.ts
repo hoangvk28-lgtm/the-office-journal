@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "675 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51J8PEUgcWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084BP8T18?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084BP8T18",
     "description": "A curved, not fully split, ergonomic mechanical keyboard that keeps the WASD cluster intact for simultaneous multi-key gaming combos, using genuine Kailh tactile mechanical switches for responsive feel. This semi-split approach is generally the gaming-friendlier choice compared to a fully separated split layout.\n\nWASD cluster stays intact for gaming muscle memory. On price, it's actually priced above X9 Performance Wireless Mechanical Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "Curved layout, WASD cluster intact",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "28 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41QWgEXf8hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTZLXBCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTZLXBCZ",
     "description": "4G, and Bluetooth connection modes, useful for competitive gaming where wired latency matters as well as casual use where wireless convenience is preferred. Its curved, not fully split, layout keeps WASD combos intact.\n\nOn the other side, Limited macro key availability.",
     "specs": [
       "Mechanical switches, WASD cluster intact",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "2,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51FECyi9omL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DKQWTNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DKQWTNC",
     "description": "Marketed explicitly as a gaming keyboard, so verify N-key rollover specs directly on the listing rather than assuming it from the ergonomic keyboards in this guide.\n\nOn the other side, Verify N-key rollover specs directly rather than assuming.",
     "specs": [
       "Blue clicky mechanical switches",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "37 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41pQRggFooL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY2XRSJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY2XRSJX",
     "description": "A split Alice-layout mechanical keyboard, included for gamers specifically interested in the larger ergonomic benefit of a true split despite the WASD-cluster disruption that comes with it. Muscle memory built on a standard board will need real re-adjustment time here, more so than with the semi-split picks above.\n\nThe real tradeoff against that pick: WASD cluster is physically split, disrupting muscle memory.\n\nOn the other side, Longer adjustment period than semi-split alternatives.",
     "specs": [
       "split Alice mechanical layout",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "11 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/412SZO4U0rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GW95B1Z8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GW95B1Z8",
     "description": "A split mechanical keyboard with RGB lighting and wireless connectivity, appropriate for gamers who want the full ergonomic benefit of a split layout with the visual customization typically found on dedicated gaming boards. As with the Royal Kludge Alice pick above, expect a real WASD-cluster adjustment period since this is a true split, not a semi-split design.\n\nOn the other side, Verify N-key rollover on current listing before competitive use.",
     "specs": [
       "Genuine mechanical switches",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "53 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yeJ-XPp7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F66LFC8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F66LFC8Q",
     "description": "A compact wired gaming keyboard with RGB lighting at the lowest price in this guide, keeping the full WASD cluster intact on a standard layout rather than any split or curved ergonomic frame. It's a membrane keyboard rather than mechanical, so buyers expecting mechanical tactile feedback should compare it against the Cloud Nine or AULA picks above.\n\nOn the other side, Verify N-key rollover on current listing before competitive use.",
     "specs": [
       "Wired USB connection",

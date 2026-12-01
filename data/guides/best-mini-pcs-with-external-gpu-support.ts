@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "218 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41IFcTAasUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPGYKH7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPGYKH7G",
     "description": "A capable EGPU dock explicitly rated for high-end cards like the RTX 4090 and RX 7900 XTX, appropriate for buyers wanting maximum flexibility to install their own powerful GPU.\n\nExplicitly rated for high-end GPUs like RTX 4090 and RX 7900 XTX. On price, it comes in below MINISFORUM MGA1 External GPU Docking Station, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires its own power supply for the installed GPU.",
     "specs": [
       "EGPU docking station",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "341 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31BN7ez2xzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP5ZTRZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP5ZTRZN",
     "description": "A bundled EGPU enclosure with an AMD Radeon 7600M XT already installed, appropriate for buyers wanting a ready-to-use external GPU solution without sourcing a separate card.\n\nOn the other side, Fixed GPU choice, no flexibility to upgrade later.",
     "specs": [
       "Bundled EGPU with AMD Radeon 7600M XT installed",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "892 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31AkudVya0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2MW96PT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2MW96PT",
     "description": "A bundled Radeon RX 7600M XT with 8GB GDDR6 dedicated VRAM, appropriate for buyers wanting a powerful bundled EGPU option for demanding gaming or creative work.\n\nOn the other side, Fixed GPU choice, no flexibility to upgrade later.",
     "specs": [
       "Bundled Radeon RX 7600M XT, 8GB GDDR6",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "910 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41HU4lDWnjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6988Y89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6988Y89",
     "description": "A powerful Intel Ultra 9 285H base system appropriate for buyers planning to pair this with a separate EGPU enclosure and card of their choice.\n\nThe real tradeoff against that pick: Requires a separate EGPU enclosure and card purchase for dedicated graphics.\n\nOn the other side, Total system cost adds up significantly once the EGPU path is included.",
     "specs": [
       "Intel Ultra 9 285H (Turbo 5.4GHz)",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "7 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51U8oEw1c+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G39HV95T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G39HV95T",
     "description": "A genuine workstation-class 24-core, 24-thread Intel Core Ultra 9 285HX, appropriate for buyers wanting maximum processing power alongside potential GPU expansion capability.\n\nOn the other side, Verify actual GPU expansion interface details for this specific chassis.",
     "specs": [
       "Intel Core Ultra 9 285HX, 24C/24T",

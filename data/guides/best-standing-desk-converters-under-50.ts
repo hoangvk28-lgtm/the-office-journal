@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MwzhSlgQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBDDL51W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBDDL51W",
     "description": "Omhuzsyo 24 in Height Adjustable Standing Desk Converter Stand Up Riser is the top pick in this comparison. The vertical desk converter can transform a traditional sitting desk into a standing desk. Our vertical desk converter helps alleviate physical discomfort and fatigue caused by long-term sitting, reducing pressure on the neck, back, and waist.\n\n6 Inch, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: simply open the packaging and you can use it directly.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The vertical desk converter can transform a traditional sitting",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OLtAETVkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8DF12DC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8DF12DC",
     "description": "6 Inch is a strong alternative worth comparing directly against the top pick. 38 inches, plenty of room for a laptop or monitor. No assembly required standing workstation, just open it up and use it.\n\n6 inches, a well suited addition to your office and desk space.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Compact and simply designed style with a desktop size of 23.62",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418VudppzfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C9LBN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C9LBN5",
     "description": "Aconcept Extra-Slim 24 x 14 inch Black Lift Standing Desk Converter is a strong alternative worth comparing directly against the top pick. Easily switch between sitting and standing positions with this desk converter, promoting a healthier and more productive work routine. 4 inch surface provides plenty of space for your computer, monitor, keyboard, and other essentials to keep your workstation organized and efficient.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Easily switch between sitting and standing positions with this",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KtJwtMsYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8JS4L73?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8JS4L73",
     "description": "6 Inch Black is a strong alternative worth comparing directly against the top pick. Non-slip base paired with a heavy-duty scissor-lift mechanism ensures stability and longevity, providing reliable support for your laptop, keyboard, and mouse.\n\nAgainst Omhuzsyo 24 in Height Adjustable Standing Desk Converter Stand Up Riser, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: manual lift rod design operates exceptionally smoothly, effortlessly switching between seated (fits standard desk height) and standing(ergonomic comfort height) positions.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "13.3 x 23.6-inch desktop dimensions",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41azPSHnDnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4FN3SNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4FN3SNT",
     "description": "6 Inch Black is a strong alternative worth comparing directly against the top pick. 3” desktop provides plenty of space for your monitor, laptop, keyboard and other office essentials. This standing desk converter can easily adjust the height.\n\nSet it next to Omhuzsyo 24 in Height Adjustable Standing Desk Converter Stand Up Riser and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: this is a manually operated elevated standing desk converter.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The 23.6“ x 13.3” desktop provides plenty of space for your",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416IcAKg17L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JGJ3VMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JGJ3VMS",
     "description": "SAIJI Laptop Bed Tray Table is the most affordable pick here that still clears the capability floor for this price tier. 8\" thick,easy to carry and storage. 24 hours customer service - any question about saiji laptop table tray, please contact us via e-mail first time.\n\nAgainst Omhuzsyo 24 in Height Adjustable Standing Desk Converter Stand Up Riser, the gap isn't in the basics, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nChoose this if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Foldable and portable laptop desk for bed: saiji laptop desk for",

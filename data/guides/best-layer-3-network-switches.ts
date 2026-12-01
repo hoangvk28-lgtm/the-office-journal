@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DNUG4c5xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSCS1DZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSCS1DZX",
     "description": "5G/1000M/100M, supporting IPv4/IPv6 routing, ARP, and loopback interfaces alongside Layer 2 features like VLAN, ACL, and QoS.\n\n1X authentication, DoS anti-attack, dynamic ARP inspection, and DHCP Snooping, an enterprise-grade feature set packed into a desktop or wall-mountable industrial-grade fan-cooled metal case.",
     "specs": [
       "5x 10G auto-adaptive ports, L3 managed",
@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21xbdWvB+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVSNKX62?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVSNKX62",
     "description": "This 8-port SFP+ switch offers Layer 3 web management supporting VLAN, QoS, LACP, ACL, OSPF, RIP, and BGP through an intuitive interface that doesn't require CLI knowledge, targeting IT admins and prosumers who want real routing without command-line complexity.\n\n5G modules for backward compatibility, letting you reuse existing SFP optics while gradually upgrading a network to full 10G, with a console port included for deeper troubleshooting when the web UI isn't enough.",
     "specs": [
       "8x 10G SFP+, L3 managed via web UI",

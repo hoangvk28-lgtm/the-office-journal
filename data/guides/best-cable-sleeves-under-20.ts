@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Y+Jiu-JGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091B37LRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091B37LRR",
     "description": "Uxcell Black PVC Tube Wire Harness Tubing is the top pick in this comparison. 3/8\"(10Mm) inner dia, 7/16\" outer dia black PVC tubing for wire sheathing. 23Ft length wire harness tubing for electrical wire protection.\n\n221 Degrees fahrenheit (105 degrees celsius), a detail worth checking closely before choosing between this and X AUTOHAUX 10ft 8MM 5/16\" Fiberglass Heat Wire Shield Sleeve Black.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "3/8\"(10Mm) inner dia",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mfJ2SpkwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09L1188PN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09L1188PN",
     "description": "X AUTOHAUX 10ft 8MM 5/16\" Fiberglass Heat Wire Shield Sleeve Black is a strong alternative worth comparing directly against the top pick. You will find it is affordable reliable and built to last, at least you can use it for a long time. Fiberglass sleeves are specially woven and can be expanded and shrunk by fittings, cables, terminals, etc.\n\nHeld up against uxcell Black PVC Tube Wire Harness Tubing, both cover the basics equally well, what actually separates them is heat wire shield sleeve look good, not easy to catch fire and extend the life of the wire.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Good quality",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WBn9VD4eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6VYX66N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6VYX66N",
     "description": "DRIVUU 311Pcs Cable Management Organizer Kit 4 Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. The sleeve is made from pet material, sturdy, flexible, and self-wrapping.\n\nUxcell Black PVC Tube Wire Harness Tubing is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Cable management kit",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Q3YkHDtNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N7MP19V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N7MP19V",
     "description": "Electriduct 1/4\" UV Rated Non-Slit Wire Loom Flexible Conduit is the premium option here, positioned above the rest on price. Fully covers, bundles, and hides wires, to protect cabling making it ideal for use in outdoor elements. Made of uv resistant nylon, for providing resistance to chemicals, sunlight, and abrasion.\n\nUxcell Black PVC Tube Wire Harness Tubing is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "25 Feet",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318x5tbUZgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004M8SSW8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004M8SSW8",
     "description": "OmniMount OECMS Neoprene Cable Management is a low-cost pick that doesn't skip the essentials. Form-fitting neoprene material allows for multiple cables and flexibility. Double-sided adhesive at the top sticks to desks, walls, a/v units and more.\n\nThe gap between this and uxcell Black PVC Tube Wire Harness Tubing isn't in the essentials, it shows up in black/white reversible colors fit seamlessly.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Form-fitting neoprene material allows for multiple cables and flexibility",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VgTbjo-JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHX85N36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHX85N36",
     "description": "Nilight Cable Sleeve, 10ft-1/4inch Cord Management Sleeves White Wire Loom is a strong alternative worth comparing directly against the top pick. The braided cable sleeving has good abrasion resistance, helps protect cables from pets chewing and scratching, and makes a safer work environment. Made of professional polyester material, the sleeving provides excellent heat dissipation performance and high-temperature resistance.\n\nUxcell Black PVC Tube Wire Harness Tubing is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Protection against pet-chewing",

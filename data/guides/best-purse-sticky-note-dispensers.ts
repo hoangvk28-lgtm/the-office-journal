@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zyo0igAcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1C8VTF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1C8VTF5",
     "description": "Pop up Sticky Note Dispenser, Rhinestone Self Sticky Note Holder, 3×3inches, Post is the top pick in this comparison. 46 inches/ 105 x 103 x 37 mm, not too big or small, compatible with pop-up 3\"×3\" sticky note, post it note holder for desk. The base of our sticky note holder is white, which looks better than the previous black one and is very suitable for purple desktop decoration.\n\nPost-it Note Dispenser covers similar ground, though this post it note dispenser is suitable for purple desk decor and purple office supplies is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Size details",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317K6TXDxUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00I4HV3TS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00I4HV3TS",
     "description": "Post-it Note Dispenser is a strong alternative worth comparing directly against the top pick. This post-it note dispenser for pop-up post-it notes with a cat design comes with one pad 3 in x 3 in 45 sheets of post-it super sticky notes. Refilling your dispenser is a breeze with post-it pop-up notes, designed to pop up one at a time for quick and easy access.\n\nAgainst Pop up Sticky Note Dispenser, Rhinestone Self Sticky Note Holder, 3×3inches, Post, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Cute cat pop up sticky note dispenser",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k0k90ZmjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H7NJQC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H7NJQC2",
     "description": "Pen Pop Up Sticky Note Dispenser is a strong alternative worth comparing directly against the top pick. This pop-up sticky note dispenser is made of quality acrylic material, polished with smooth surfaces and without pointed corners and edges. When you need to jot down important information and ideas, the sticky note holder will make your life much easier by popping up note pads for quick access.\n\nPop up Sticky Note Dispenser, Rhinestone Self Sticky Note Holder, 3×3inches, Post is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Pop-up sticky note dispenser is made of quality acrylic material",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417RvyCx47L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVJF2BH1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVJF2BH1",
     "description": "Pink Rhinestone Sticky Note Dispenser 4x4 Inches is a strong alternative worth comparing directly against the top pick. Our rhinestone sticky note dispenser features a sparkling, delicate rhinestone finish that adds a touch of elegance to any desk.\n\nPop up Sticky Note Dispenser, Rhinestone Self Sticky Note Holder, 3×3inches, Post is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Rhinestone sticky note dispenser features a sparkling",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410SRGFFElL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBRXS16T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBRXS16T",
     "description": "Pen- Pop Up Sticky Notes 3x3 Refills is the most affordable pick here that still clears the capability floor for this category. Each pad is made from high-quality paper with a reliable self-adhesive backing that sticks securely while allowing clean removal without residue. Each sticky note measures 3 x 3 inches, providing ample space for clear and readable messages.\n\nPop up Sticky Note Dispenser, Rhinestone Self Sticky Note Holder, 3×3inches, Post is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Each pad is made from high-quality paper",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513OO8Jd-SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY3MZVRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY3MZVRT",
     "description": "Sabary 4 Pack Back to School Pop up Sticky Note Dispenser is the premium option here, positioned above the rest on price.\n\nSet next to Pop up Sticky Note Dispenser, Rhinestone Self Sticky Note Holder, 3×3inches, Post, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Exercise book style",

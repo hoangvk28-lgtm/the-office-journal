@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AfO6DfakL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKR4HQGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKR4HQGZ",
     "description": "NIIMBOT B1 Label Maker is our overall pick in this lineup. It is incompatible with ipad. B1 portable label maker comes with 1500 mAh lithium battery for convenient & fast printing.\n\n18 inch (50x30 mm), a detail worth checking closely before choosing between this and NIIMBOT M2 Thermal Transfer Label Maker.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easy to use",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G6okUFLPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZHLS3LW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZHLS3LW",
     "description": "NIIMBOT M2 Thermal Transfer Label Maker is a strong alternative worth comparing directly against the top pick. Bluetooth label printer adopts thermal transfer upgrade technology. With its 300 dpi upgraded resolution, m2 portable label printer let you create clearer words, images.\n\nSet next to NIIMBOT B1 Label Maker, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Niimbot m2 label maker",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3124SQwB3HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9GYNDXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9GYNDXG",
     "description": "NIIMBOT D110 Upgraded Version Mini Label Maker Machine with 3 Tapes is a strong alternative worth comparing directly against the top pick. Niimbot d110 upgraded version mini bluetooth labeler set. Upgraded the automatic paper rewind positioning function, and the position of the first label is automatically calibrated when the label maker is turned on.\n\nNIIMBOT B1 Label Maker is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "New upgrade",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kNekPt7WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1CBDFP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1CBDFP3",
     "description": "NIIMBOT D110 Upgrade Mini Label Maker is a strong alternative worth comparing directly against the top pick. This household organization label maker is the 2026 new version d110 label machine, smaller but better, offering superior print clarity resulting, smooth printing effects and fast processing. Label makers with bpa-free direct thermal technology.\n\nNIIMBOT B1 Label Maker is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Household organization label maker is the 2026 new version d110 label machine",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TS63BGGYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBGGY4B5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBGGY4B5",
     "description": "NIIMBOT M3 Label Maker Machine with Tape is the top-tier pick in this comparison. The m3 label maker supports label rolls from 20mm to 78mm wide (note: not compatible with 4x6 shipping labels). The m3 label maker features 300dpi print resolution, delivering sharp and legible qr codes, barcodes, and small text.\n\nAgainst NIIMBOT B1 Label Maker, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Upgraded printing width for more organizing scenarios",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DG9v7mp7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5PRTWVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5PRTWVY",
     "description": "NIIMBOT B21 Label Maker is a strong alternative worth comparing directly against the top pick. Our upgraded niimbot app delivers precise image analysis, resulting in high-resolution, clearer output.\n\nNIIMBOT B1 Label Maker is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Niimbot b21 label maker",

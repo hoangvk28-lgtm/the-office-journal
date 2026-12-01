@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31w6TBTm9xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV3WDM8G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV3WDM8G",
     "description": "EF ECOFLOW WAVE 3 Portable Air Conditioner with Drain Pipe is the top pick in this comparison. Ecoflow wave 3 portable air conditioner uses 1024wh lfp battery delivers 8hrs cordless operation. Compact 20\" luggage size with ergonomic handle fits effortlessly in suvs/overlanders/semitrucks.\n\nEF ECOFLOW WAVE 3 Portable Air Conditioner with Battery and Drain Pipe covers similar ground, though app remote controls temp/mode/timer with water&power alerts is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Cordless freedom anywhere",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3144-ZH+HaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4KVGW59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4KVGW59",
     "description": "EF ECOFLOW WAVE 3 Portable Air Conditioner with Battery and Drain Pipe is the priciest pick in this lineup. 1800w cooling (20% more BTU than competitors) drops 15°f in 15mins under extreme heat. Ecoflow wave 3 portable air conditioner use 1024wh lfp battery delivers 8hrs cordless operation.\n\nR290 refrigerant reduces 4500lbs co2 emissions per unit(equal to 130 trees) in 10 years, which is the main thing that distinguishes this pick from EF ECOFLOW WAVE 3 Portable Air Conditioner with Drain Pipe.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Hyperspeed climate control",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3144-ZH+HaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTYTZMYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTYTZMYQ",
     "description": "EF ECOFLOW WAVE 3 Portable Air Conditioner with Add-on Battery & Drain Pipe is a strong alternative worth comparing directly against the top pick. Ecoflow wave 3 portable air conditioner uses 1024wh lfp battery delivers 8hrs cordless operation. Compact 20\" luggage size with ergonomic handle fits effortlessly in suvs/overlanders/semitrucks.\n\nThe gap between this and EF ECOFLOW WAVE 3 Portable Air Conditioner with Drain Pipe isn't in the essentials, it shows up in app remote controls temp/mode/timer with water&power alerts.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Cordless freedom anywhere",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FwaUK2I2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYN6WZV2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYN6WZV2",
     "description": "GOUKA Portable Ac 6100 BTU Cooling Camping Air Conditioner App Control No is a strong alternative worth comparing directly against the top pick. Powerful inverter cooling & heating stay comfy year-round with 6100 BTU cooling and 3000 BTU heating. Smart app & 6 versatile modes control your climate from anywhere via the smart app!\n\nWeighing this against EF ECOFLOW WAVE 3 Portable Air Conditioner with Drain Pipe, maintenance-free no-drain system forget the hassle of emptying water tanks ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Powerful inverter cooling & heating stay comfy year-round with 6100 BTU",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31F8BqUk3HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5",
     "description": "EF ECOFLOW Portable Power Station Delta 3 Classic is a strong alternative worth comparing directly against the top pick. Ecoflow delta 3 classic delivers 1800w output (3600w surge) with x-boost technology, enough for refrigerators, microwaves, laptops, and more. Go from 0 to 80% in just 45 minutes with x-stream ac charging.\n\nHeld up against EF ECOFLOW WAVE 3 Portable Air Conditioner with Drain Pipe, both cover the basics equally well, what actually separates them is <10ms ups: protect sensitive electronics like pcs, servers, and medical devices.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Power for every scenario",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414sBEqBljL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMKN82GQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMKN82GQ",
     "description": "Cybertake S2 Pro Portable Camping Air Conditioner is a strong alternative worth comparing directly against the top pick. For your tent, rv, or cabin.\n\nHeld up against EF ECOFLOW WAVE 3 Portable Air Conditioner with Drain Pipe, both cover the basics equally well, what actually separates them is forget complicated installations and ready in 30 seconds.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Is true independence",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RfhylHEpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVRYWTSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVRYWTSG",
     "description": "Outohome Portable Camping Air Conditioner is the most affordable pick here that still clears the capability floor for this category. Equipped with premium gmcc compressor, this portable camping air conditioner delivers strong 5200 BTU cooling power. 8 inches and weighs merely 31lbs.\n\nWeighing this against EF ECOFLOW WAVE 3 Portable Air Conditioner with Drain Pipe, 4 functional modes: this portable air conditioner supports cooling, dehumidifying, sleep and fan modes, all controllable via remote ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Fast cooling performance",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GDG31afML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV",
     "description": "14,000 BTU Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Summer electric bills shouldn't make you sweat twice. Most portable air conditioners sound like a constant conversation in your room.\n\nStart cooling before you walk through the door, which is the main thing that distinguishes this pick from EF ECOFLOW WAVE 3 Portable Air Conditioner with Drain Pipe.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Cool the heat, not your bills",

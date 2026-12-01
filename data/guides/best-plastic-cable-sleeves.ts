@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW388KV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW388KV",
     "description": "Alex Tech 10ft - 1 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is our overall pick in this lineup. Our cord protector keeps cat from chewing cables.\n\nAlex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Operating temp (degree f.):-103",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC",
     "description": "Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the priciest pick in this lineup. Our cord protector keeps cat from chewing cables.\n\nAlex Tech 10ft - 1 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/2\"",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515yksLiSnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1L6GKCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1L6GKCC",
     "description": "8ft Split Wire Loom Tubing Cable Management Conduit Flexible Covers is a strong alternative worth comparing directly against the top pick. The wire harness sleeve is made from 100% brand-new premium polyethylene material.\n\nAlex Tech 10ft - 1 inch Cord Protector Wire Loom Tubing Cable Sleeve Split lands in a similar spot overall, but the deciding factor between the two is resists abrasion, corrosion, oil, and various harmful chemicals.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Inner diameter 3/8 inch, length 32.8 feet, color black",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hUJNvp5rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CDCQQ18?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CDCQQ18",
     "description": "White Cable Organizer Cord Wire Cover Hider Sleeve Management 2 PCS is a strong alternative worth comparing directly against the top pick. Viwieu cable organizer comes with individual openings, you can easily get your phone cables, USB wires on the desktop. Cable wrap cover solutions with the clip tool, you can cut them to the lengths you need.\n\nAlex Tech 10ft - 1 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "No more searching cables under desks",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OFEjp6k8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09P7YWJCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09P7YWJCQ",
     "description": "Fanoshon PC Cable Management Sleeve Tube Desk Cord Organizer 2 PCS Black is a strong alternative worth comparing directly against the top pick. 7/8 Inch diameter cable cover allows you to organize 2 power cables and 4 USB /HDMI cables into the tube, well hiding your unsightly computer cables under desk, keeping your room tidy and clean. Our cable cover is made of high quality pe, anti-tear, anti-wear, insulation and heat resistance, easy to cut and remove.\n\nAgainst Alex Tech 10ft - 1 inch Cord Protector Wire Loom Tubing Cable Sleeve Split, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "7/8 Inch diameter cable cover allows you to organize 2 power",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QGUnQuk-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3R5NL5W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3R5NL5W",
     "description": "Spiral Cable Wrap is the most affordable pick here that still clears the capability floor for this category. Advantage-the spiral cable wrap is made from premium pe materials, wear-resistant, corrosion-resistant, good smooth, and gloss. Widely application-for bundling charging cable, desk cable, phone cable, tv cable organizer, computer cable, etc, widely used for tv, theater, computers.\n\nAlex Tech 10ft - 1 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Size-total length (approx.) : 33 ft outside diameter",

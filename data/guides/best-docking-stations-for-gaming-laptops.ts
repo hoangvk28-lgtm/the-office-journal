@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21XHCPikLOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKB3GQBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKB3GQBM",
     "description": "The Razer USB4 Dock is the one here designed around gaming: it drives two monitors at up to 4K 120Hz natively over USB4, which suits high-refresh displays, with 14 ports including HDMI, DisplayPort, Ethernet, SD and a 3.5mm jack.\n\nIt fast-charges a laptop and phone, but gaming laptops often need more power than USB-C provides under load, so keep the laptop's own charger connected while gaming. High-refresh output requires a USB4 or Thunderbolt port.",
     "specs": [
       "Connection: USB4",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31hyr0S1C9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7",
     "description": "The Anker DL7400 drives three 4K displays at 60Hz via DisplayLink, with 140W output and a cooling fan. That suits a gaming laptop's work setup, but DisplayLink compresses video in software and isn't suited to games; connect your gaming monitor directly to the laptop.\n\nIt lists Windows laptops and requires the DisplayLink driver.",
     "specs": [
       "Displays: triple 4K@60Hz via DisplayLink",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is the dock to choose if you want certified performance: it is Thunderbolt 4 certified, supports dual 4K or a single 6K display, and charges at up to 100W.\n\nIt has six USB ports, an SD card slot and Ethernet, needs no drivers on Mac or Windows, and Plugable lists it for M4 and M5 MacBook Air and Pro.\n\nIt was the most expensive dock here at the time of writing, and its full bandwidth needs a Thunderbolt or USB4 port on the laptop. Like every 100W dock, it won't match the charging speed of a larger laptop's higher-wattage charger.",
     "specs": [
       "Certification: Thunderbolt 4",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Gpx+DZnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFS34WRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFS34WRY",
     "description": "The WAVLINK uses DisplayLink to drive two external displays at up to 5K or 4K at 60Hz, which WAVLINK lists as working across M1 to M4 Macs and Windows. That matters because many base M-series Macs natively support only one external display.\n\nIt has a 130W PD rating, two HDMI and two DisplayPort outputs, Gigabit Ethernet, five USB ports and audio.\n\nDisplayLink requires driver software, adds some processor load and is less suited to color-critical work or gaming. Charging to one laptop is still subject to USB PD limits.",
     "specs": [
       "Charging: 130W PD rating",
@@ -164,7 +164,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/416CtEXAO2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9NQGRR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9NQGRR3",
     "description": "The TobenONE 18-in-1 offers the most ports here: eight USB ports up to 10Gbps, triple 4K output across HDMI, DisplayPort and USB-C, and a 150W adapter with a 20W fast-charge port. It lists Windows and ChromeOS compatibility.\n\nThe listing summary doesn't confirm 2.5GbE, so check the Ethernet speed.",
     "specs": [
       "Displays: triple 4K (HDMI/DP/USB-C)",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41VyJOXfkbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YRP5FS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YRP5FS",
     "description": "The MOKiN offers triple display output across three HDMI and two DisplayPort connections, with 100W charging, 10Gbps USB-A/C, Gigabit Ethernet and a small status display, at under $80 at the time of writing.\n\nThe listing summary doesn't say how the three displays are driven or at what refresh rate; triple display depends on your laptop.",
     "specs": [
       "Displays: triple (3x HDMI, 2x DP)",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41iZIRUZlQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKP61LKH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKP61LKH",
     "description": "The Selore closely matches the MOKiN's outputs, triple 4K across three HDMI and two DisplayPort, 100W, 10Gbps USB and Gigabit Ethernet, and adds an SD/microSD reader, at the lowest price here.\n\nAs with the MOKiN, the listing doesn't detail how the displays are driven or their refresh rate.",
     "specs": [
       "Displays: triple 4K (3x HDMI, 2x DP)",

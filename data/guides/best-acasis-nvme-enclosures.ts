@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yCHYDUiqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7",
     "description": "Built around the Intel JHL7440 certified chip for true USB4/Thunderbolt 4/3 compatibility with a dual-chip design, plus an integrated cooling fan and precision heat-dissipation holes to prevent thermal throttling under sustained load.\n\nACASIS tested read/write speeds up to 2,805/2,734 MB/s using a Samsung 980 Pro on a MacBook, and it supports 2230/2242/2260/2280 sizes for M1/M2/M3 Mac and PC hosts. Its compact, travel-friendly form factor targets pro users needing a genuine Thunderbolt-certified enclosure, not just a compatible one.\n\nIntel JHL7440 is a certified Thunderbolt chip, not just compatible hardware. On price, it comes in below ACASIS TBU406 Pro Fanless 40Gbps Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Fan adds some operating noise.",
     "specs": [
       "40Gbps via Intel JHL7440, USB4/TB3/TB4",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZghIdQFvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCMSYS6Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCMSYS6Z",
     "description": "A fanless alternative to ACASIS's fan-cooled TBU405 Pro, using dual-sided aluminum fins for silent passive cooling with zero moving parts and no fan-failure risk, aimed at recording studios and quiet offices.\n\nBuilt on the certified Intel JHL7440 chip for genuine Thunderbolt 5/4/3 and USB4 compatibility, with tested read/write speeds up to 2,805/2,734 MB/s using a Samsung 980 Pro on MacBook, identical performance to ACASIS's fan-cooled model.\n\nOn the other side, No active cooling override for extreme workloads.",
     "specs": [
       "40Gbps via Intel JHL7440, fanless",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415akCu3nZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF5SV2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF5SV2L",
     "description": "4-or-higher SSD is needed to exceed 3,000MB/s). The smart cooling fan auto-starts at 55°C and stops at 40°C, with a manual override via a 1-second button hold.\n\n0, but ACASIS explicitly states it is NOT compatible with Thunderbolt 3 devices. Ships with the 80Gbps cable, silicone stoppers, an SSD size adapter, and thermal pads.\n\n4+ SSD to exceed 3,000MB/s.",
     "specs": [
       "Up to 6,000MB/s via JHL9480, USB4 V2.0/80Gbps",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WJG9IpSOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS1P13VY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS1P13VY",
     "description": "0, and explicitly not compatible with Thunderbolt 3 devices. Ships with the same accessory kit: 80Gbps cable, silicone stoppers, SSD size adapter, and thermal pads.\n\nThe real tradeoff against that pick: Explicitly incompatible with Thunderbolt 3 hosts.\n\nOn the other side, Priced close to its ACASIS sibling with no major spec difference.",
     "specs": [
       "Up to 6,000MB/s via JHL9480, USB4 V2.0/80Gbps",

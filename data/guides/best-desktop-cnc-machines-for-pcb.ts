@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pCr4H7f0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLXMJF32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLXMJF32",
     "description": "This ships pre-assembled rather than as a kit, aimed specifically at getting a first-time buyer from unboxing to a first cut faster than a traditional CNC build. The enclosure pauses operation automatically when opened, a real safety interlock rather than just a dust cover.\n\nAuto Z-probing reads material thickness and sets tool height automatically, and a separate surface-mapping feature measures multiple points across the bed to compensate for height variation, useful specifically for PCB trace milling. 1mm, and control runs through the Genmitsu App, WiFi, PC software, or fully offline.",
     "specs": [
       "Pre-assembled, enclosed, ±0.1mm accuracy",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eRrDFIYaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H15BPXMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H15BPXMF",
     "description": "Factory-assembled construction means real setup time savings for a first CNC purchase, with compatibility across the Genmitsu App, Fusion 360, Candle, Easel, and Carveco covering most common workflows. Auto Z-probing and surface mapping support PCB milling specifically, though proper calibration and a conductive probe connection are required for accurate results.\n\nA one-piece reinforced integrated frame targets stability during carving and engraving, and the enclosure's cover-open stop function pauses the machine automatically when opened, a genuine safety feature rather than just a dust cover. It's suited to wood, acrylic, PCB, plastics, and select soft metals with the right tooling.",
     "specs": [
       "Factory-assembled, one-piece frame",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KqrSi7A7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KTV13TY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KTV13TY",
     "description": "A robust 4040 Y-axis profile paired with a one-piece machined aluminum spoilboard and measurement scale builds on the original frame with a more stable dual steel X-axis guide rail and new backplate. The integrated molded Z-axis C-mount improves stability and simplifies future spindle upgrades versus the prior design.\n\nThe power supply mounts conveniently on the X-axis backplate to maximize workspace, and pre-assembled XZ gantry and base modules with pre-organized wiring cut real setup time.",
     "specs": [
       "11.8 x 8.1 x 3.1in working area",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ApDnqgPNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZFD6SKP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZFD6SKP",
     "description": "Pre-assembled main parts, specifically the gantry frame and one-piece aluminum spoilboard, cut real setup time versus a full kit build, with SainSmart claiming under an hour from box to first cut. The accessory ecosystem is wide here, covering extension kits, a more powerful spindle, and offline control add-ons.\n\nIt engraves wood, plastic, acrylic, PVC, PCB, carbon fiber, and density board, plus soft metals like copper and aluminum, with the right bits. SainSmart's own Resource Center and support team back it if setup or software questions come up.",
     "specs": [
       "Pre-assembled gantry + spoilboard, sub-1hr setup",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DrHm4D5FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P6K9BL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P6K9BL3",
     "description": "A raised base is the specific fix here for the wobble common on flat-base 3018-class machines, paired with an upgraded assembly process that reduces setup complexity versus the original 3018. GRBL control keeps it open-source and community-supported, with Candle handling movement and G-code.\n\nThe 300 x 180 x 45mm working area is modest but useful for signs, small parts, and PCB prototypes. An included offline controller runs basic functions and compatible G-code files without a connected computer, useful for a workshop that doesn't want a laptop tied up.",
     "specs": [
       "300 x 180 x 45mm working area",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K0w8BPrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F18TC7QL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F18TC7QL",
     "description": "5mm deep into aluminum in a single pass, a specific capability figure rather than a vague metal-cutting claim. All-metal construction includes dual linear rails on X and 10mm/12mm polished rods on Z and Y.\n\nThe enclosed mold materials and reinforced X-axis backplate are built specifically for stability under that cutting load. A Φ65mm spindle holder plus Φ52mm adapter cover spindle and laser swaps, and it's also compatible with Φ69mm brackets for further upgrades.",
     "specs": [
       "710W spindle, 6500-30000 RPM, 7.3 Nm torque",

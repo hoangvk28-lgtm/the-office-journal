@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517qKc1ue6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWTPH7L1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWTPH7L1",
     "description": "Gianotter Metal Mesh Desk Organizers and Accessories with File Holder is the strongest all-around choice here. The just-right size of the desk organizer expands more space for your desk, easily accommodates various office documents, frees up more desktop area for you, and provides more storage space. After reading the installation manual, you can quickly assemble the desktop organization tray within 3 minutes without using tools, the steps are super simple!\n\nSamstar 3 Tier Letter Tray Paper Organizer with Handle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Liberate your desk",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ONeZhygTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2TTBZTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2TTBZTV",
     "description": "Samstar 3 Tier Letter Tray Paper Organizer with Handle is the most affordable pick here that still clears the capability floor for this category. Also the paper tray comes with 2 metal bars to reinforce, which makes it more sturdy and much easier to assemble. 3 inch, which allows you can place the papers both vertically and horizontally.\n\n8 inches for each tray.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "New updated handle design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51q7ROwGXgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFQX4397?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFQX4397",
     "description": "AfoCrei 4 Tier Stackable Acrylic Paper Organizer Letter Tray for Desk is a strong alternative worth comparing directly against the top pick. Stackable letter tray organizer features four spacious tiers to sort and store papers, files, and documents efficiently. Transparent material allows you to quickly identify and access your documents without removing items from each tray.\n\nGianotter Metal Mesh Desk Organizers and Accessories with File Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "4-Tier design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NJTe99OoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRFCMY5Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRFCMY5Y",
     "description": "Gianotter 4-Tier Paper Organizer With Magazine Holder is a strong alternative worth comparing directly against the top pick. This desktop organizer features multiple storage compartments and a separate magazine holder, offering a variety of storage options to expand your desktop space. The paper tray organizer for desk is designed with an ergonomic layout, allowing you to easily locate and access files on your desk, making item retrieval more efficient.\n\nAgainst gianotter Metal Mesh Desk Organizers and Accessories with File Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Versatile storage",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519UVM73B6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY",
     "description": ", Use this desk file organizer to keep letter-size paper, file folders, documents, mail, bills, forms, and notebooks neatly separated for quick access during daily work or study.\n\nAgainst gianotter Metal Mesh Desk Organizers and Accessories with File Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "5-Tier paper organizer with handle",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51h5kIoGcwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091HKXZYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091HKXZYQ",
     "description": "Samstar 4 Pack Stackable Letter Paper Tray is the premium option here, positioned above the rest on price. Unique 4-tier stackable letter trays, can be easily stacked, giving you enough space to manage all your desk accessories. Made of lightweight mesh metal construction, with 4 rubber pads provided, prevent it from sliding or scratching your desk, sturdy enough to hold all kinds of your frequently used staffs.\n\nHeld up against gianotter Metal Mesh Desk Organizers and Accessories with File Holder, both cover the basics equally well, what actually separates them is no extra tools needed, just easily stack each trays in 1 minutes, then enjoy it!.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Stackable unique design",

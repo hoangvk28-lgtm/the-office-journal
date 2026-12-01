@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XTDGJsmiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2GB6156?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2GB6156",
     "description": "VidaMount White Enclosure and Fixed VESA Slim Wall Mount Compatible is the strongest all-around choice here. Includes enclosure with compatible vesa 100 fixed wall mount - covered home button also covers front camera - exposed rear camera also exposes front camera / home button.\n\nWeighing this against Programming Languages and Systems: 28th European Symposium on Programming, block power button access by default ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Enclosure with compatible vesa 100 fixed wall mount",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vQ4pZ5iAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QDFLYJ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QDFLYJ3",
     "description": "Programming Languages and Systems: 28th European Symposium on Programming is the best-value option in this roundup, priced lowest without a real capability gap.\n\nVidaMount White Enclosure and Fixed VESA Slim Wall Mount Compatible is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "See full specifications on the product listing"
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WhK-kfk-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT1KDK4Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT1KDK4Q",
     "description": "Promethean ActivPanel D-Series 75\" 4K Digital Sign w/Radix Content License is a strong alternative worth comparing directly against the top pick. Promethean activpaneld is a 75-inch non-touch commercial grade display built for digital signage, announcements, alerts, schedules, directories, and information sharing in professional environments. Use this 4K digital signage screen in lobbies, reception areas, conference rooms, school hallways, waiting areas, and retail spaces to communicate clearly with employees, students, visitors, and customers.\n\nSide by side with VidaMount White Enclosure and Fixed VESA Slim Wall Mount Compatible, the real difference worth noting is onboard, update, and remotely manage your screens and streaming devices.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "75-Inch commercial digital display",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Vb5VXXKxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B38MJ75Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B38MJ75Y",
     "description": "Daily Schedule Pocket Chart Kit, 40 Bright Attractive Double-Sided Reusable is a strong alternative worth comparing directly against the top pick. Comes with 2 over-door hangers, hook the hanger to chart grommets then put it over the door, no need for other tools, just use them to customize your day and plan by adding digital and time to each calendar.\n\nAgainst VidaMount White Enclosure and Fixed VESA Slim Wall Mount Compatible, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Durable daily schedule pocket chart",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IP8t5+vmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XW3XN1W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XW3XN1W",
     "description": "Black Box 7\" On-Wall in-Session Room Scheduler is the priciest pick in this lineup. View current status and availability of the room, including meeting details and room calendar. Make instant reservations, or extend and cancel existing meetings, directly from the touch panel through microsoft office 365, microsoft exchange server, or google apps for work.\n\nHeld up against VidaMount White Enclosure and Fixed VESA Slim Wall Mount Compatible, both cover the basics equally well, what actually separates them is options for mounting on any surface, including glass walls or flush with the wall.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "View current status and availability of the room",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ffzSPpZHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXZFLMBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXZFLMBQ",
     "description": "Meeting Minutes Note Taking Professional Notebook is a strong alternative worth comparing directly against the top pick. Capture key meeting information such as the topic and meeting objective. Make a note of who did and did not attend.\n\nThe gap between this and VidaMount White Enclosure and Fixed VESA Slim Wall Mount Compatible isn't in the essentials, it shows up in undated so you can record notes whenever you need to.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Capture key meeting information such as the topic and meeting objective",
@@ -378,7 +378,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oTsYz5iVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3DY6FS8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3DY6FS8",
     "description": "2 Pack Conference Room Office Door Signs Do Not Disturb is a strong alternative worth comparing directly against the top pick. The brushed silver finish imparts a sophisticated and luxurious look to your door, enhancing its overall aesthetic appeal. 2 Package door sign choose from \"conference room, \" \"wellness room, \" \"mother's room, \" and \"bathroom\" to suit the specific requirements of your environment, providing clear guidance for visitors and occupants.\n\nAgainst VidaMount White Enclosure and Fixed VESA Slim Wall Mount Compatible, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Elegant metal material",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lZaobmaYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZJ5N487?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZJ5N487",
     "description": "Zero-Cost Setup: The Complete Guide to MRBS Room Booking System: A Step-by-Step is a strong alternative worth comparing directly against the top pick.\n\nAgainst VidaMount White Enclosure and Fixed VESA Slim Wall Mount Compatible, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "See full specifications on the product listing"

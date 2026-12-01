@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+EtxwLU5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09G4VGJXP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09G4VGJXP",
     "description": "Homedics Portable Humidifier is the top pick in this comparison. The homedics portable humidifiers for travel have high-frequency technology that converts water into a fine, evenly dispersed cool mist; ideal as a bedroom humidifier, car humidifier, and for on-the-go use. The portable humidifiers for bedrooms are well suited to nighttime use with whisper-quiet operation and built-in color-changing accent light; includes 3 wicks.\n\nROSEKM 2L Cool Mist Humidifier for Bedroom and Plants is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Homedics portable humidifiers for travel have high-frequency technology that converts water into a fine",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31x-p2leEPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9MCCY1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9MCCY1K",
     "description": "ROSEKM 2L Cool Mist Humidifier for Bedroom and Plants is a strong alternative worth comparing directly against the top pick. Add moisture to dry bedroom air with the 2l tank, delivering up to 24 hours of cool mist on low or 10 hours on high for fewer refill breaks. Runs below 26 DB, with an indicator that turns off after 10 seconds of inactivity, so you can enjoy nighttime humidity without a constant bedside glow.\n\n1 in footprint leaves room on your nightstand.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Overnight comfort on one fill",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HG5+4DY0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW",
     "description": "Levoit Top Fill Humidifiers for Bedroom is the priciest pick in this lineup. Levoit listened to feedback from humidifier customers and upgraded to an easy top-fill design.\n\nHomedics Portable Humidifier covers similar ground, though easily clean the inside of the tank through its big opening is what tips the choice one way or the other.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Fast humidification all night",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TPeyaRs5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTW5TZKG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTW5TZKG",
     "description": "Cute Flower Mini Humidifier is a low-cost pick that doesn't skip the essentials. Long summer days mean constant ac or fans blasting dry air, leaving your skin, eyes, and nose feeling parched. No need for a dedicated outlet.\n\nTwo mist modes to beat summer dryness, which is the main thing that distinguishes this pick from Homedics Portable Humidifier.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "The well suited partner for your desk fan",

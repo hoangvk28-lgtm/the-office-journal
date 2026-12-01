@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rQ8vqtkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0052L7KNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0052L7KNC",
     "description": "Officemate Recycled Desk Tray is our overall pick in this lineup. Stores papers and documents to keep them organized. Stackable to reduce desk clutter.\n\nAgainst TRU RED Side-Load Stackable Metal Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Stores papers and documents to keep them organized",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ABDx6qSBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CR7ZYD8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CR7ZYD8",
     "description": "TRU RED Side-Load Stackable Metal Letter Tray is a strong alternative worth comparing directly against the top pick. Stackable side-load letter tray helps keep your desk and papers organized. 5\" x 11\" sized paper.\n\nSet next to Officemate Recycled Desk Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Stackable side-load letter tray helps keep your desk and papers organized",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ASjcURlhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002MCZA36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002MCZA36",
     "description": "Officemate 26054 Recycled Desk Tray is a strong alternative worth comparing directly against the top pick. Legal size trays accommodate both letter and legal papers. Made from 30% post-consumer recycled plastic.\n\nWeighing this against Officemate Recycled Desk Tray, ribbed base for ease in handling papers ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Legal size trays accommodate both letter and legal papers",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jWZWV0l1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM2HBF3H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM2HBF3H",
     "description": "Marbrasse 2 Tier Paper Organizer Letter Tray is a low-cost pick that doesn't skip the essentials. Unique portable handle design which makes the paper sorter organizer very convenient to move and place where you need it! 2-Tier layered design and large capacity make the paper organizer become an ideal choice for managing all kinds of letter-size letters, paper, books, bills, etc.\n\nAgainst Officemate Recycled Desk Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "New upgrade design",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DvvR6gF6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TQKKVNN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TQKKVNN",
     "description": "1inTheOffice Stackable Paper Tray is the priciest pick in this lineup. With its modern and innovative design, this side load plastic desktop file organizer can be stacked. It can be used on any desk or inside cabinets, and is well suited to offices, clinics, schools, homes, and much more.\n\nHeld up against Officemate Recycled Desk Tray, both cover the basics equally well, what actually separates them is desk trays stack securely to form an attractive convenient method of desktop organization.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Modern and innovative design, this side load plastic desktop file organizer can be stacked",

@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "436 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31a33qlUGuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLV9GG54?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLV9GG54",
     "description": "The KingSpec Z5 packs a small 512GB footprint with a rated 2100MB/s speed, though that compact zinc alloy case has limited surface area for heat dissipation under sustained transfers. On value, which is worth weighing if cost is your deciding factor between the two. On the other side, 512GB may be limiting for larger libraries.",
     "specs": [
       "512GB capacity",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "30,738 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316Its027kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BJYXMDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BJYXMDW",
     "description": "Seagate's Storage Expansion Card is a small internal NVMe card designed to fit inside the PS5's expansion slot, where the console's own internal cooling helps offset the card's own limited surface area.\n\nOn the other side, Requires opening the PS5 case to install.",
     "specs": [
       "2TB capacity",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "2,340 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31HBU-HAxoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M",
     "description": "Transcend's ESD310 stays compact while offering both USB-C and USB-A connectors, useful if you want a small drive that skips carrying a separate adapter.\n\nOn the other side, Compact size still carries the same thermal throttling risk as other ultra-compact drives.",
     "specs": [
       "1TB capacity",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "The real tradeoff against that pick: Not the absolute smallest option in this category.\n\nOn the other side, Sustained speed can dip once cache fills.",
     "specs": [
       "2TB capacity",

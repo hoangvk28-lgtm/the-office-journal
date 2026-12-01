@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lPpYUJF5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PBP21RW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PBP21RW",
     "description": "GABRYLLY Ergonomic Office Chair is our overall pick in this lineup. The ergonomic chair provides 4 supporting points(head/ back/ hips/ hands) and a proper lumbar support. The office mesh chair is larger than other chairs, and it could accommodate different body build.\n\nHYEJDRV Heavy Duty 500LBs Office Chair Tilt Control Mechanism Replacement Parts lands in a similar spot overall, but the deciding factor between the two is all tools and user instructions are included, quick & easy to assemble(15-20 min).\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic office chair",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yz5E4c0UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C53PZ7H1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C53PZ7H1",
     "description": "HYEJDRV Heavy Duty 500LBs Office Chair Tilt Control Mechanism Replacement Parts is a low-cost pick that doesn't skip the essentials. 2\" long screw mounting hole center distance. 500Lbs- this seat mechanism with one lever for locking and seat height adjustment.\n\nGABRYLLY Ergonomic Office Chair lands in a similar spot overall, but the deciding factor between the two is adjustment tilt seat control mechanism - pushing lever in to lock tilt, pulling out to unlock tilt.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Tilt mechanism for chair - heavy duty replacement office",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41D+rDM3GhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H25BZ1L5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H25BZ1L5",
     "description": "MALOL Ergonomic Mesh Office Chair with Footrest is a strong alternative worth comparing directly against the top pick. Crafted with premium elastic knitted mesh, the office chair with foot rest promotes continuous airflow to prevent heat buildup during long sitting hours. Experience targeted back relief with a 3-zone lumbar system designed to support your waist exactly where it matters most.\n\nGABRYLLY Ergonomic Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Designed to support long hours of sitting",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H+RtLMRPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQQ1K9Q3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQQ1K9Q3",
     "description": "Armless Office Chair is a strong alternative worth comparing directly against the top pick. Our ergonomic chair is suitable for everyone's daily life and work conditions. The backrest is made of breathable mesh, and the seat cushion is made of highly elastic mesh.\n\nSet next to GABRYLLY Ergonomic Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Adjustable drafting chair",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V0i160vFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGK4LBX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGK4LBX9",
     "description": "Office Chair, Ergonomic Desk Chairs 330LBS Capacity High Back Mesh Computer is a strong alternative worth comparing directly against the top pick. The reliable office chair is purpose-built to encourage good posture. Easily tuck the chair under your desk with 90° flip-up armrests, ideal for small spaces.\n\nGABRYLLY Ergonomic Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic work chair",

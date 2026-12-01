@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BWCnPchYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GM1425HZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GM1425HZ",
     "description": "6 inch wide unit, offering three distinct storage styles in one piece of furniture.\n\nIts substantial triple-wide layout maximizes storage capacity without requiring the same vertical height as the single-column picks in cheaper tiers, and the reinforced base plus built-in anti-tip device provide stability appropriate for a unit this large and heavily loaded.\n\nBest for buyers who want maximum storage variety, open display, drawers, and cabinets, all in one substantial unit.",
     "specs": [
       "71\"H x 58.6\"W x 11.4\"D, triple-wide layout",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+6JgGbf9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLPGP84C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLPGP84C",
     "description": "This pick's flip-up glass doors across all 4 tiers create a genuine curio-cabinet display experience, keeping collections dust-free while showing them off, a more comprehensive glass-door approach than picks with only partial glass coverage.\n\nIts white aluminum alloy and tempered glass construction gives it a sleek, contemporary platform distinct from the wood-finish picks in this comparison, and the water-resistant, scratch-resistant surface addresses everyday durability directly.\n\nBest for buyers who want a genuine curio-style display cabinet with flip-up glass doors across every tier.",
     "specs": [
       "31.5\"W x 13.7\"D x 63\"H, 4-tier glass display",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dOsQcGbxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTT1K2SR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTT1K2SR",
     "description": "For buyers exploring this $300-ceiling comparison who want meaningful savings without sacrificing weight capacity, this Tribesigns pick's 350 lb total capacity actually exceeds the stated ratings of both pricier picks above, at $40-50 less.\n\nIts elegant patterned finish and waterproof, scratch-resistant MDF construction deliver genuine durability, though it stays a single straight-column design without the triple-wide layout or glass display doors of the pricier picks in this comparison.\n\nBest for buyers who want the highest weight capacity in this comparison while saving significantly versus the triple-wide and glass-curio picks.",
     "specs": [
       "31.5\"L x 11.81\"W x 74.8\"H, 6 tiers",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bN6e0GdoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN8FM2RB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN8FM2RB",
     "description": "Rounding out this comparison at the lowest price, this FINETONES corner-fitting pick remains the only option here specifically designed to utilize a 90-degree room corner, a different space-solving approach than the straight-wall or triple-wide picks above.\n\nIts combination of 4 open display shelves and a doored cabinet below provides organized storage variety in a much smaller footprint than the HOSTACK triple-wide pick, ideal for a room where a wide straight-wall unit simply wouldn't fit.\n\nBest for buyers who want to utilize an unused room corner rather than requiring wide straight wall space, at the lowest price in this comparison.",
     "specs": [
       "74\" tall, L-shaped corner fit, 4 open shelves + doored cabinet",

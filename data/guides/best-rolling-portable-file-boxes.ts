@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "3",
     "imageUrl": "https://m.media-amazon.com/images/I/41MRJ+Td0jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY8TFHMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY8TFHMG",
     "description": "Honesty note: this aluminum alloy rolling case's well suited rating comes from a very small review count (just 3), so treat it as unproven despite its premium-sounding construction and integrated lock, at the highest price in this comparison.\n\nOn price, it's actually priced above DocSafe Fireproof Document Box with Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify wheel and rolling quality directly given limited reviews.",
     "specs": [
       "Aluminum alloy construction",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,526",
     "imageUrl": "https://m.media-amazon.com/images/I/51c1uDWDoaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5STNV6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5STNV6J",
     "description": "This carries a substantially stronger review count than the aluminum pick above, real evidence of proven rolling reliability, combining wheels with a 2-layer design, lock, and fireproof marketing.\n\nOn the other side, Lower price point suggests less premium materials than the aluminum pick.",
     "specs": [
       "Wheeled base, 2-layer design",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,935",
     "imageUrl": "https://m.media-amazon.com/images/I/31tgxXrxOrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000K3GBGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000K3GBGY",
     "description": "Honesty note: this is a hand-carried box, not wheeled at all, included here as a direct comparison point for buyers deciding whether they actually need rolling mobility or would be equally well served by this premium hand-carried, dual-lock alternative.\n\nOn the other side, Included only for scale/mobility comparison.",
     "specs": [
       "Hand-carried, not wheeled",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "3,133",
     "imageUrl": "https://m.media-amazon.com/images/I/41GQ8rqDXhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L",
     "description": "Also without wheels, this affordable IRIS USA box is a strong comparison point for buyers who decide their box is light enough to hand-carry, without paying the added cost and bulk of a rolling mechanism.\n\nThe real tradeoff against that pick: Not wheeled at all.\n\nOn the other side, No lock.",
     "specs": [
       "Hand-carried, no wheels",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "721",
     "imageUrl": "https://m.media-amazon.com/images/I/41khvywa+7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004GXB6RI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004GXB6RI",
     "description": "If your actual need is several separate lighter boxes rather than one large rolling unit, this 4-pack offers a strong per-unit value without any of the added cost and complexity of rolling wheels.\n\nOn the other side, Higher total upfront cost for the 4-pack.",
     "specs": [
       "4-pack, no wheels",

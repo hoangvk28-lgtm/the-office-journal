@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31y1n0H2EtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW",
     "description": "This connects to Surface Pro's USB-C port (never the Surface Connect port, which carries no video signal), and its real VESA mounting holes let you skip stacking a second stand behind Surface Pro's own kickstand entirely by mounting it on an arm instead. That sidesteps the desk-depth conflict a fold-out cover-stand would create.\n\nVESA mount avoids stacking a stand behind Surface Pro's kickstand. On price, it comes in below VisionOwl Portable Monitor for Laptop, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Cover-stand version, if used instead of VESA, adds desk depth.",
     "specs": [
       "15.6-inch 1080P, 60Hz, 85% SRGB",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,044 Amazon ratings",
     "reviews": "2,044 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51+nqT75sRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH",
     "description": "6-inch picks, and its 75x75mm VESA holes again let you skip the stand-stacking problem by mounting on an arm. Connects via USB-C, leaving Surface Connect free for charging.\n\n6 Inch 1080P FHD 60Hz 85% SRGB.\n\n5 inches looks softer than smaller high-density panels.",
     "specs": [
       "18.5-inch FHD, 100Hz, 125% SRGB",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3",
     "description": "A genuine step up in sharpness over the 1080p picks here, with a metal chassis and dual VESA holes for a clean arm-mounted setup that avoids competing with Surface Pro's own kickstand for desk depth. Note that Surface Pro X and Surface Pro 9 5G run Windows on ARM, and some portable monitor touch/driver utilities have historically had incomplete ARM64 support, this panel doesn't require any driver utility, so it's unaffected either way.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,090 Amazon ratings",
     "reviews": "13,090 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "The cheapest and most reviewed pick here, connecting over USB-C to Surface Pro's one full-function port while Surface Connect handles power. It has no VESA holes, only a fold-out cover-stand, which stacked behind Surface Pro's own kickstand can push past a small desk's usable depth, measure your desk before assuming it fits.\n\n5K QHD 110% SRGB 144Hz USB-C. The real tradeoff against that pick: No VESA mount, cover-stand only.\n\nOn the other side, Mini-HDMI only.",
     "specs": [
       "15.6-inch 1080P IPS",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 1,156 Amazon ratings",
     "reviews": "1,156 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41r1U1sCYNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT44HPT3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT44HPT3",
     "description": "A sharper alternative to the cocopar 16-inch pick at a lower price, with the same VESA-mount advantage for avoiding a Surface Pro desk-depth conflict. Includes a full accessory kit and a 30W PD adapter for standalone charging if you'd rather not rely on Surface Connect at your desk.\n\n6\" 1080P Computer Monitor Screen Extender w/Cover. 5K panel.\n\nOn the other side, Not the cheapest option.",
     "specs": [
       "16-inch 2K QHD, 144Hz USB-C/120Hz HDMI",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,044 Amazon ratings",
     "reviews": "2,044 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Vtb2coigL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMC4BYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMC4BYJ",
     "description": "The most color-capable panel in this guide, useful if you use Surface Pro with a stylus for design or photo work and want an accurate secondary display. VESA mountable, sidestepping the kickstand-depth conflict other cover-stand picks create.\n\nOn the other side, Overkill for basic document/browsing use.",
     "specs": [
       "15.6-inch 4K UHD, 145% SRGB claimed",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OXc4g9NHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9",
     "description": "5 inches rather than 1080p stretched over the same size. VESA mountable, again avoiding the stand-stacking desk-depth issue.\n\n6 Inch 4K UHD 145% SRGB. The real tradeoff against that pick: Heaviest pick in this guide.\n\nOn the other side, Overkill if you mainly need a basic second screen.",
     "specs": [
       "18.5-inch 2K QHD, 120Hz, 120% SRGB",

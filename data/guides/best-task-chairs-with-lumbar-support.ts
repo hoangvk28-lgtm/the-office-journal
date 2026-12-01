@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UEOQWfIEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46",
     "description": "Sweetcrispy Computer Desk Chair is the top pick in this comparison. The ergonomically designed backrest of our ergonomic office chair has prominent lumbar support to fit the natural curvature of the spine. Ergonomic features an all-elastic premium mesh back and a high-density sponge seat making the mesh office chair for all-day comfortable office seating.\n\nHeld up against Marsail Ergonomic Office Chair: Office Desk Chair with High Back Mesh, both cover the basics equally well, what actually separates them is flip-up armrests are available and won't be in your way when not in use.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic lumbar support",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411wlpMNg+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS",
     "description": "Marsail Ergonomic Office Chair: Office Desk Chair with High Back Mesh is a strong alternative worth comparing directly against the top pick. Customized chairs, featuring with an adjustable 2D headrest, backrest with 90° to 120° recline, and 3D adjustable armrests for multiple work postures at will and discover unparalleled comfort throughout the workday. 16\" up & down to precisely match your height and body shape, providing tailored comfort and promoting optimal sitting posture.\n\nSweetcrispy Computer Desk Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Fully adjustable office chair",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412WYSRjpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQD3K8PJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQD3K8PJ",
     "description": "TRALT Office Chair is a strong alternative worth comparing directly against the top pick. Won’t flatten after 1 year, instead of budget foam that hardens and sags within months, the seat is built with high-density, high-resilience molded foam that bounces back day after day. Unlike flimsy plastic supports that crack or lose tension, this chair features a durable lumbar mechanism that adjusts depth to match your spine’s natural curve.\n\nNo peeling, no heat buildup, say goodbye to flaking faux leather, which is the main thing that distinguishes this pick from Sweetcrispy Computer Desk Chair.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Won’t flatten after 1 year",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417QhPHF8KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR",
     "description": "Ergonomic Office Chair is the priciest pick in this lineup. The lumbar support of molents office chair can be adjusted up and down, forward and backward to deliver tailored support for your lower back. Molents ergonomic office chair with 3D adjustable armrests offer tailored support for your arms and shoulders, reducing strain and enhancing comfort throughout the workday.\n\nSweetcrispy Computer Desk Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Adjustable lumbar support",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516-TD+J1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7VKYTV5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7VKYTV5",
     "description": "DUMOS Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick.\n\nAgainst Sweetcrispy Computer Desk Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Height adjustable",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AKO+PNB7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQN62VY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQN62VY2",
     "description": "Nexthro Ergonomic Office Chair Desk Chair with Adjustable Lumbar Support is a strong alternative worth comparing directly against the top pick. The nexthro ergonomic office chair is designed to alleviate back pain, offering a comfortable seating experience. 15\" up and down, perfectly conforming to the natural curve of the lower back and spine.\n\nSweetcrispy Computer Desk Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic office chair",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tzbvyly7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D33BXHL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D33BXHL",
     "description": "Office Chair Ergonomic Desk Chair is a strong alternative worth comparing directly against the top pick. The thickened sponge seat cushion is quite soft and highly resilient, making it suitable for sedentary lifestyle. The s-shaped curve of the chair fits the spine of the human waist and back well, improving the sitting posture and protecting the health of the spine.\n\nSweetcrispy Computer Desk Chair lands in a similar spot overall, but the deciding factor between the two is this chair passed sgs certification and bifma test, maximum capacity is up to 300 lbs.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Super comfortable office chair",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XTkKkI2lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD6J7ZXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD6J7ZXS",
     "description": "Mimoglad Office Chair is a strong alternative worth comparing directly against the top pick. Designed to maintain a natural s-curve in your spine, reducing back pain and fatigue. Choose sufficient padding and breathable material.\n\nThe reinforced nylon frame and heavy-duty metal base support up to 300 lbs, which is the main thing that distinguishes this pick from Sweetcrispy Computer Desk Chair.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic office chair that supports you!",

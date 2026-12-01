@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31i5Z+6K1FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081RG8JYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081RG8JYR",
     "description": "Waykar 34 Pints 2000 Sq. 2025 Energy Star Dehumidifier for Home is the top pick in this comparison. Removes up to 34 pints of moisture per day (95°f, 90% RH), ideal for basements, whole homes, garages, and commercial spaces. This unit features a manual 90° airflow adjustment that allows you to direct dry air where it’s needed most.\n\nFt Max 32 Pints Dehumidifier for Basement with Drain Hose.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Removes up to 34 pints of moisture per day (95°f, 90%",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Q0jyVN7yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJRMRZZ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJRMRZZ5",
     "description": "Ft Max 32 Pints Dehumidifier for Basement with Drain Hose is a strong alternative worth comparing directly against the top pick. High airflow, low noise - we understand how deeply noise can affect your quality of life. 2 drainage options - manual or continuous, you can maintain a dry and comfortable room by selecting the drainage option that best suits your needs.\n\nWaykar 34 Pints 2000 Sq. 2025 Energy Star Dehumidifier for Home lands in a similar spot overall, but the deciding factor between the two is easy to move & smart design - easily move it anywhere with 360° wheels with handle.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "2500 sq",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3123ifeA9IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G58HX972?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G58HX972",
     "description": "Ft is a strong alternative worth comparing directly against the top pick. Ft with doors and windows closed. Versatile operating modes - this dehumidifier for basement features 3 adaptive modes tailored for different indoor environments.\n\n5-gallon tank to hold collected moisture between manual empties, 30-pint daily dehumidifiers for home cuts power and sounds a buzz alert when full, which is the main thing that distinguishes this pick from Waykar 34 Pints 2000 Sq. 2025 Energy Star Dehumidifier for Home.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "High capacity coverage - this 30-pints dehumidifier effectively collects",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jGT9IfHjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2CKK4VH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2CKK4VH",
     "description": "Dehumidifiers for Home is a strong alternative worth comparing directly against the top pick. Each mode optimizes the compressor and fan cycles for its specific task. Choose between 2 fan speeds: low speed for ultra-quiet sleep, ideal for bedrooms and nurseries, and high speed for maximum moisture extraction.\n\n5l water tank that auto-shuts off when full, plus a 2m drain hose for continuous, unattended operation, ideal for basements, a detail worth checking closely before choosing between this and Waykar 34 Pints 2000 Sq. 2025 Energy Star Dehumidifier for Home.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "High-capacity dehumidifier removes up to 30 pints per day (95°f, 90%",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417Ro6HlE5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM",
     "description": "BEDRED Dehumidifier is the most affordable pick here that still clears the capability floor for this category. Semiconductor dehumidifiers use thermoelectric cooling to remove moisture from the air. Our home dehumidifier features intelligent auto-shutoff, automatically powering down when the water tank is full.\n\nThe gap between this and Waykar 34 Pints 2000 Sq. 2025 Energy Star Dehumidifier for Home isn't in the essentials, it shows up in our dehumidifier features a captivating 7-color ambient light, allowing you to bathe your room in a spectrum of soothing hues.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Semiconductor dehumidifiers use thermoelectric cooling to remove moisture",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E05WenPcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFX4GYVV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFX4GYVV",
     "description": "Uhome 30 Pint Dehumidifier is a strong alternative worth comparing directly against the top pick. Ft dehumidifier for basement removes 30 pints per day (90°f, 90% RH) depending on moisture condition and adjust humidity from 80% to 30%. You can adjust the dehumidifier to the ideal humidity setting and let it run continuously for 24 hours until the tank is full.\n\nNew batch adds \"child lock\" and \"sleep mode\" for worry-free use, which is the main thing that distinguishes this pick from Waykar 34 Pints 2000 Sq. 2025 Energy Star Dehumidifier for Home.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Activated carbon filter and 30 pint powerful moisture removal",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sHaE6wi0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT9WCDWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT9WCDWK",
     "description": "Waykar 34 Pints 2025 Most Efficient Energy Star Dehumidifier for Home & Basement is the priciest pick in this lineup. The upgraded 2025 waykar dehumidifier features cutting-edge rotary compressor technology.\n\nThis versatile unit offers dehumidifying, drying, and continuous modes to handle various moisture levels, a detail worth checking closely before choosing between this and Waykar 34 Pints 2000 Sq. 2025 Energy Star Dehumidifier for Home.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Compact size, big efficiency",

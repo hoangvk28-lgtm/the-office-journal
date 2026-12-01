@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416jRu-tqTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CK3TG7P6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CK3TG7P6",
     "description": "Dell 24 Monitor AW2524HF is the strongest all-around choice here. 500Hz (oc)/480hz (native) refresh rate: delivers new category of speed and motion clarity​, making even fast-paced games look supremely fluid​. 5 ms gray-to-gray response time, minimizing blurring and ghosting, even in fast-paced games, while offering wide viewing angles that are superior to competing tn panel technology.\n\nMsi MPG 271QR QD-OLED X50 27-Inch WQHD QD-OLED Monitor lands in a similar spot overall, but the deciding factor between the two is srgb 99 percent color coverage: enables accurate, consistent colors that bring images to life.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "500Hz (oc)/480hz (native) refresh rate: delivers new category of speed and motion clarity​",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5113INvKnwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4P3ZNKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4P3ZNKN",
     "description": "Msi MPG 271QR QD-OLED X50 27-Inch WQHD QD-OLED Monitor is a strong alternative worth comparing directly against the top pick. 03 ms (gtg) response time for a vesa clearmr 21000 rating; an elite graphene heatsink (fanless) enhances panel durability.\n\nSet next to Dell 24 Monitor AW2524HF, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Msi mpg 271qr qd-oled x50 gaming monitor combines 10-bit",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LX9SP2rRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKVWSLS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKVWSLS6",
     "description": "Msi, MAG 272QP QD-OLED X50, 27-Inch, WQHD, 2560x1440, Gaming Monitor, Quantum is a strong alternative worth comparing directly against the top pick. 03ms (gtg) response time for a vesa clearmr 21000 rating; an elite graphene heatsink (fanless) enhances panel durability. 0 to help prevent burn-in, ai supported software (ai crosshair), console modes & game assistance; features a 4-way adjustable stand (vesa 100mm).\n\nDell 24 Monitor AW2524HF is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Msi mag 272qp qd-oled x50 gaming monitor combines 10-bit",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OUshMO6eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJYRV9TK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJYRV9TK",
     "description": "Samsung 27” Odyssey OLED G6 (G60SF) QHD QD-OLED Gaming Monitor is a strong alternative worth comparing directly against the top pick. Qd-oled offers enhanced brightness and a wide range of colors for vibrant scenes in qhd resolution.\n\nDell 24 Monitor AW2524HF is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 27” odyssey g6 qhd gaming monitor",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51u8qjM0l5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKFSV2FT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKFSV2FT",
     "description": "5 Inch 400Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. 400Hz ultra-high refresh rate: 400hz monitor, faster than 360hz & 280hz, with 1ms response time. HDR 400 combined with srgb 128% color coverage: it breathes life into images, presenting accurate and consistent colors with vividness and vibrancy.\n\nAgainst Dell 24 Monitor AW2524HF, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "400Hz ultra-high refresh rate: 400hz monitor, faster than 360hz & 280hz",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KwB18WvhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5FNKCG7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5FNKCG7",
     "description": "Alienware AW2524H Gaming Monitor is a strong alternative worth comparing directly against the top pick. 500Hz (oc) / 480hz (native) refresh rate delivers new category of speed and motion clarity, making even fast-paced games look supremely fluid. Fast ips panel features srgb 99% color coverage for consistent, accurate colors and wide viewing angles.\n\n5Ms min** gtg (gray-to-gray) response time eliminates ghosting and blurring.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "500Hz (oc) / 480hz (native) refresh rate delivers new category of speed and motion clarity",

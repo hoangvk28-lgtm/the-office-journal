@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MYPVh-7RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08WYWSXKT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08WYWSXKT",
     "description": "HumanCentric Under Desk Storage Shelf is the strongest all-around choice here. Add additional under desk storage to your desk with this add-on storage shelf for office, gaming, and sit stand desks. Mount the under desk organizer with the included vhb adhesive strips or four wood mounting screws.\n\nFITUEYES Wooden Monitor Stand Riser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Under desk storage",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mnGO2zgkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN5HJBW8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN5HJBW8",
     "description": "FITUEYES Wooden Monitor Stand Riser is a strong alternative worth comparing directly against the top pick. 5 inch so that your eyes are at screen level. The monitor stand comes with pre-drilled holes, screw the base together and mount the 2 side parts to the middle section.\n\nWeighing this against HumanCentric Under Desk Storage Shelf, the laptop monitor stand is made of 15mm mdf for a beautiful appearance and easy to keep clean ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Avoiding shoulder pain at work",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d9vker24L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4R8KHF4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4R8KHF4",
     "description": "OUTIOE 2-Tier Desk Shelf is a strong alternative worth comparing directly against the top pick. This double-tier desk shelf instantly expands your usable workspace, helping you conquer clutter and maintain a clean, efficient work area. The desk shelf (for desk top) offers two installation methods.\n\nHeld up against HumanCentric Under Desk Storage Shelf, both cover the basics equally well, what actually separates them is secure your desk shelf instantly!.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Maximize & organize your desktop",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rRflnkHpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK5FWXQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK5FWXQC",
     "description": "Gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders is the priciest pick in this lineup. The dual monitor stand features two magnetic pen holders and a drawer, allowing you to easily organize your desk accessories and office supplies, keeping your workspace clear and tidy for easier access. The gianotter monitor stand for desk can adjust the monitor height to eye level, reducing neck and eye strain, improving posture, and enhancing focus and work efficiency.\n\nSet next to HumanCentric Under Desk Storage Shelf, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Ample storage space",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iKu2IOCtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4LNVHFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4LNVHFC",
     "description": "Furinno Classic 2-Tier Monitor Riser is a low-cost pick that doesn't skip the essentials. A small desk gets crowded fast, especially when bottles, notebooks, and daily supplies start a takeover.\n\nSet next to HumanCentric Under Desk Storage Shelf, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Desktop space saver",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gHwmKHjyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9T9P5C7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9T9P5C7",
     "description": "QIYUNI 2 Pieces TV Top Shelf Screen Monitor Top Storage Bracket Computer Screen is a strong alternative worth comparing directly against the top pick. Using high-quality and durable ABS resin, strong, can be hung on the lcd screen. Anyone can simply install it.\n\nSet next to HumanCentric Under Desk Storage Shelf, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Part of the shelf plate and bracket on the tv is angle adjustable design",

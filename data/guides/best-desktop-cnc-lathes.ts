@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417uXoYfwYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FDVMYXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FDVMYXS",
     "description": "78 in center distance covers small to medium turning projects. Rotational speed adjusts from 50 to 2500 RPM with digital display monitoring, a real upgrade over analog dial readouts.\n\nMetal gears replace the nylon gears common on budget lathes, extending service life, and an automatic power-off protection switch adds a genuine safety feature. A 4-way quick-change tool post holds four standard turning tools simultaneously, with scaled adjustors for precise forward/backward positioning.\n\nDigital display gives precise speed readout, not a dial guess.",
     "specs": [
       "7.09in swing, 13.78in center distance",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51a8mnmfGtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDP186D5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDP186D5",
     "description": "Multiple dedicated safety switches, an emergency stop, overload protection, chuck cover interlock, pulley housing interlock, and a main panel switch, go well beyond the single e-stop common on budget lathes. Two-speed gearing (50-1250 and 100-2500 RPM) with a digital display gives real range and readout precision.\n\nA 750W brushless motor avoids brush replacement entirely, and HT200 cast iron construction with wear-resistant metal gears is built for longevity over the aluminum-gear alternatives. 5 in, it handles 24 thread pitches across 14 metric and 10 imperial standards.",
     "specs": [
       "8.3 x 29.5in capacity, 750W brushless motor",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c7Lov7gcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1D8FHTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1D8FHTT",
     "description": "This is positioned specifically as a beginner and small-model lathe rather than a precision metal-turning tool, with a 96W motor and 7-speed regulation that supports future upgrading. Wide voltage input (AC 100V-240V) means it works across regions without a separate transformer.\n\nProfessional lathe cutter tools use hardened wear-resistant steel (HSS) for durability, and the multi-purpose chuck handles wood fixing specifically. It's rated for wood, ceramics, metal sanding, pens, and beads, a different capability tier than a full metal lathe.\n\nHSS cutter tools resist wear better than basic steel.",
     "specs": [
       "96W motor, 7-speed regulation",

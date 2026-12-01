@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "14,970 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Ig2YzI5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNJB8TT",
     "description": "The largest body among the picks in this guide, built to support a full palm rest rather than being only marginally bigger than a standard vertical mouse.\n\nThe taller vertical body height reduces finger stretch to reach the primary buttons for larger hands using a palm grip, though claw-grip users may find the height less suited to their style.",
     "specs": [
       "Full-size body with full-palm support",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "2,295 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31o5C5jFQAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00427TAIK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00427TAIK",
     "description": "One of the longest-standing full-size vertical mouse designs in the category, with a body built for larger hands rather than a recent, untested size claim.\n\nThe wired connection eliminates battery weight, and the established design has a long track record of buyer feedback specifically addressing fit for larger hands.\n\nNo battery weight adds to the lighter overall feel. That said, premium price for a wired-only mouse.",
     "specs": [
       "Full-size established body design",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "15,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31rCoH07kzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC",
     "description": "A mid-size body that buyer feedback suggests works reasonably well for larger hands even though it isn't marketed as a large-hand-specific design, at a much lower price than the full-size premium picks.\n\nIf your hands are on the larger end but not extreme, this is a lower-cost option worth trying before committing to a premium full-size pick.",
     "specs": [
       "Mid-size body",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "3,694 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31vAjZuq+pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB",
     "description": "Check current listing dimensions and buyer feedback before assuming this fully accommodates very large hands, since it isn't explicitly marketed as a large-hand-specific design.",
     "specs": [
       "Wired USB connection",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "461 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41DVlxxe4WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVD5RTZ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVD5RTZ5",
     "description": "A 6-button vertical body with a wireless connection, offering more programmable options for larger hands that have room to comfortably reach extra side buttons without an overextended grip.\n\n0-star rating are worth weighing against the premium price and extra button count before choosing this over the better-reviewed picks above.\n\nThe standout detail is that rechargeable battery.",
     "specs": [
       "6 programmable buttons",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PGrLfkUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS",
     "description": "Check current listing dimensions and buyer feedback specifically from larger-handed users before assuming this fully accommodates a large palm, since it leans more compact than the dedicated full-size picks above.",
     "specs": [
       "Rechargeable built-in battery",
@@ -364,7 +364,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "269 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/310x3mOUwBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00F0Y3IIW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00F0Y3IIW",
     "description": "A specialist ergonomic design built around adjustable positioning, relevant to larger-handed buyers who want to fine-tune hand placement rather than accept one fixed body shape.\n\n1-star rating than other picks in this guide. Both are worth keeping in mind before deciding.",
     "specs": [
       "Adjustable ergonomic positioning",
@@ -393,7 +393,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "247 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31fim6uc3BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894QX7SK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894QX7SK",
     "description": "A wired pick with a built-in joystick and 11 programmable buttons, giving larger hands room to spread across more inputs than a typical vertical mouse offers.\n\nIts vertical tilt angle is less documented than the dedicated ergonomic picks in this guide, so it leans more toward a gaming mouse with vertical-leaning shape than a full ergonomic large-hand design.",
     "specs": [
       "Built-in joystick control",

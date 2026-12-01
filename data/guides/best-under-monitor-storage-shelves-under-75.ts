@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mnGO2zgkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN5HJBW8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN5HJBW8",
     "description": "FITUEYES Wooden Monitor Stand Riser is our overall pick in this lineup. 5 inch so that your eyes are at screen level. The monitor stand comes with pre-drilled holes, screw the base together and mount the 2 side parts to the middle section.\n\nOUTIOE 2-Tier Desk Shelf covers similar ground, though the laptop monitor stand is made of 15mm mdf for a beautiful appearance and easy to keep clean is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Avoiding shoulder pain at work",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d9vker24L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4R8KHF4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4R8KHF4",
     "description": "OUTIOE 2-Tier Desk Shelf is a strong alternative worth comparing directly against the top pick. This double-tier desk shelf instantly expands your usable workspace, helping you conquer clutter and maintain a clean, efficient work area. The desk shelf (for desk top) offers two installation methods.\n\nFITUEYES Wooden Monitor Stand Riser lands in a similar spot overall, but the deciding factor between the two is secure your desk shelf instantly!.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Maximize & organize your desktop",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rRflnkHpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK5FWXQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK5FWXQC",
     "description": "Gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders is the top-tier pick in this comparison. The dual monitor stand features two magnetic pen holders and a drawer, allowing you to easily organize your desk accessories and office supplies, keeping your workspace clear and tidy for easier access. The gianotter monitor stand for desk can adjust the monitor height to eye level, reducing neck and eye strain, improving posture, and enhancing focus and work efficiency.\n\nAgainst FITUEYES Wooden Monitor Stand Riser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Ample storage space",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fu8AZQsKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09JMW6M9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09JMW6M9K",
     "description": "2 park TV Top Shelf apple tv mount Monitor Shelf Screen Storage Shelf floating is a low-cost pick that doesn't skip the essentials. Tv shelf / dvd shelf can be used at the top of the screen monitor/tv. No screws, no holes, no other tools required, adjustable support feet, just adjust to the appropriate angle, and place it on a tv or computer screen to complete the installation immediately.\n\nAgainst FITUEYES Wooden Monitor Stand Riser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Screen/monitor/tv space saver",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gjdWmyp+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4QG6C59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4QG6C59",
     "description": "OPNICE Adjustable Monitor Stand Riser for Desk is a strong alternative worth comparing directly against the top pick. Customize your ideal viewing height with 4 adjustable levels, easily raising your monitor or laptop to a comfortable eye level. Designed with a durable wooden top, this monitor stand brings a natural and modern touch to your workspace.\n\nSet next to FITUEYES Wooden Monitor Stand Riser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "4-Level ergonomic height adjustment",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+RrvhDwzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXL4CK4S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXL4CK4S",
     "description": "OPNICE Desk Organizers and Accessories is a strong alternative worth comparing directly against the top pick. Opnice newly releases the monitor stand for desk organizer! This desktop organizer features a modern minimalist design that blends seamlessly with any office decor.\n\nFITUEYES Wooden Monitor Stand Riser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Ergonomic design",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311xlGoLLDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HVL8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HVL8C",
     "description": "Scotch Desktop Tape Dispenser is the strongest all-around choice here. Deluxe black desktop tape dispenser with weighted base. Sleek wave design complements any décor.\n\nBusiness Source Standard Desktop Tape Dispenser covers similar ground, though ideal for easy, one-handed dispensing is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Deluxe black desktop tape dispenser with weighted base",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eET+FGCTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0030FG560?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0030FG560",
     "description": "Business Source Standard Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick. Designed for standard 1/2\" or 3/4\" tape rolls with 1\" core. Made of sturdy, high-impact plastic with a weighted, nonskid base.\n\nWeighing this against Scotch Desktop Tape Dispenser, 3/4\" W x 108' l with 1\" core ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Designed for standard 1/2\" or 3/4\" tape rolls with 1\" core",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YsuU5SmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C",
     "description": "Officemate 2-in-1 Heavy Duty Tape Dispenser is a strong alternative worth comparing directly against the top pick. Accommodates standard 2-inch packing tape and 3/4-inch tape rolls. 5 lb base firmly grips the desk, allowing smooth one-hand dispensing without shifting during use.\n\nScotch Desktop Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Fits multiple tape sizes",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51E+vvoXH5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TR78FZF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TR78FZF",
     "description": "Lanties 10 Pack Desktop Tape Dispensers Non Slip Base Bulk Set, Black is the priciest pick in this lineup.\n\nScotch Desktop Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Enjoy the convenience",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cTZIbfBWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NEVYVOI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NEVYVOI",
     "description": "Duck HD Clear Packing Tape Dispenser Heavy Duty Packaging Tape Gun for Packing is a strong alternative worth comparing directly against the top pick. Clear packaging tape is made with an adhesive bond that strengthens over time for a long-lasting hold; great for all your storage, packing and shipping needs. Clear offers wide temperature performance and will stick well in hot or cold temperatures; ideal for any application like shipping, parcel mailing, moving, storing and organizing.\n\nThis tape not only holds great but looks great too, which is the main thing that distinguishes this pick from Scotch Desktop Tape Dispenser.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Heavy duty packing tape with strong adhesion",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315uWTPQSgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08129RF7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08129RF7G",
     "description": "1InTheOffice Desk Tape Dispenser is a strong alternative worth comparing directly against the top pick. Permanent, easy load tape core. Non-slip, padded base won't scratch surfaces.\n\nWeighing this against Scotch Desktop Tape Dispenser, dispenses standard tape with 1\" core ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Permanent, easy load tape core",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vTeeG5oML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3WRT9QP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3WRT9QP",
     "description": "Uxcell PET Expandable Sleeving 10ft 1/2\" Green Cable Management Sleeve Cord is the top pick in this comparison. 7 mm / 1/2 inch. With good electrical insulation, good elasticity, wear resistance and temperature resistance of -50 to 150°c.\n\nThe gap between this and Spiral Cable Wrap isn't in the essentials, it shows up in it is used to wrap and protect various wires and cables.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Length ( approx.): 3 m / 10ft ; diameter:12.7 mm / 1/2 inch",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i9AVJl3DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5FH2JRN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5FH2JRN",
     "description": "Spiral Cable Wrap is the top-tier pick in this comparison. Our cable organizer come in various styles. The core of the cable sleeve is made of high-quality pp material, which is wear-resistant and corrosion-resistant.\n\nThe gap between this and uxcell PET Expandable Sleeving 10ft 1/2\" Green Cable Management Sleeve Cord isn't in the essentials, it shows up in the wire management adopts a spiral design, making manual installation convenient and easy.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "More colors and sizes",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SKPbwIN2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P2WBM6W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P2WBM6W",
     "description": "30ft PET Expandable Sleeving Wire Cable Sleeve (1/2\", Green& Black) is a strong alternative worth comparing directly against the top pick. Made from pet anti-stretch, anti-friction, fire-resistant, flexible, not reflected with gasoline, chemical or cleaning. 3\" diameter expands up to 150%.\n\nSide by side with uxcell PET Expandable Sleeving 10ft 1/2\" Green Cable Management Sleeve Cord, the real difference worth noting is good protection of various cables, data cables and hoses.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Made from pet anti-stretch",

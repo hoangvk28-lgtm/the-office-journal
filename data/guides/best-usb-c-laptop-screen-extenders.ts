@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,800+ Amazon ratings",
     "reviews": "4,800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "On price, it comes in below KYY Laptop Screen Extender Driver Need, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Mid-range price relative to the budget alternative.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,600+ Amazon ratings",
     "reviews": "4,600+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Y8l6bTK5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKXKG135?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKXKG135",
     "description": "On the other side, Higher power draw requires confirming your laptop's USB-C wattage output.",
     "specs": [
       "15.6-inch quad-configuration panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 13,000+ Amazon ratings",
     "reviews": "13,000+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "On the other side, Verify power delivery against your specific laptop's USB-C wattage.",
     "specs": [
       "15.6-inch 1080P panel",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 900+ Amazon ratings",
     "reviews": "900+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/519MD6HSVML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3X999FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3X999FY",
     "description": "87-pound weight, a useful concrete USB-C-connected extender spec for buyers comparing true portability across products, appropriate for daily USB-C-based travel use.\n\n6\" 1080P Computer Monitor Screen Extender w/Cover.\n\nOn the other side, Verify your laptop's USB-C port supports video output via DisplayPort Alt Mode.",
     "specs": [
       "14.2-inch panel, disclosed 1.87 lbs weight",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 150+ Amazon ratings",
     "reviews": "150+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41SZxhKteFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GK6VF7WH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GK6VF7WH",
     "description": "0-pound total weight, appropriate for buyers wanting maximum USB-C-connected workspace with a real weight spec to compare against.\n\n87lbs Ultra-Portable & Ultra Slim.\n\nOn the other side, Verify your laptop's USB-C port supports this heavier power load.",
     "specs": [
       "14-inch panels, disclosed 3.0 lbs total weight",

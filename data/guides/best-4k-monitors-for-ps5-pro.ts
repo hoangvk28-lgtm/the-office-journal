@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EMp7K3EjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS3LV3WG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS3LV3WG",
     "description": "LG 37G800A-B 37-Inch Ultragear 4K UHD (3840 x 2160) Curved Gaming Monitor is the strongest all-around choice here. Speed meets clarity - ultragear's 37-inch 4K uhd curved gaming monitor delivers stunning native resolution with clarity. Breathtaking uhd clarity, bold colors, and displayhdr 600 brilliance - stunning 4K uhd on a 37” display with up to 95% dci-p3 color coverage.\n\n6 inch 4K UHD 3840X2160 145% SRGB IPS HDR HDMI, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Speed meets clarity - ultragear's 37-inch 4K uhd curved",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rXeQMmiqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFN1WWXR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFN1WWXR",
     "description": "6 inch 4K UHD 3840X2160 145% SRGB IPS HDR HDMI is a strong alternative worth comparing directly against the top pick. 6 inch portable monitor, featuring an ultra-clear 3840*2160 4K resolution and 16:9 aspect ratio. This portable display is equipped with two USB-C ports and one HDMI port, making it easy to connect to a wide range of major devices, including macbook, surface, laptops, pcs, xbox, ps4/5, and more.\n\nSet next to LG 37G800A-B 37-Inch Ultragear 4K UHD (3840 x 2160) Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Stunning 4K uhd display & vivid color performance",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51W-Il5dVAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNMYLGR2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNMYLGR2",
     "description": "Z-Edge 27-inch 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Ultimately clear 4K uhd gaming monitor: with its breathtaking 3840*2160 resolution, this 27-inch monitor delivers astonishingly sharp and lifelike images, allowing you to enjoy flawless details in every frame. 120Hz refresh rate: paired with a blazing-fast 120hz refresh rate and ultra-responsive 1ms response time, it ensures fluid motion and lightning-quick reactions.\n\nAgainst LG 37G800A-B 37-Inch Ultragear 4K UHD (3840 x 2160) Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultimately clear 4K uhd gaming monitor",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zxRMQC0aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD",
     "description": "Samsung 32\" Odyssey (G55C) Series QHD 1000R Curved Gaming Monitor, is a strong alternative worth comparing directly against the top pick. Your gaming world, more lifelike than ever. Experience the next level of heart-pounding gaming; vivid scenes wrap even more tightly around you with the 1000r curved display, filling your peripheral vision and drawing you right into the character's shoes.\n\nAgainst LG 37G800A-B 37-Inch Ultragear 4K UHD (3840 x 2160) Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Boost your reality",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jsh07Uo1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJ2QJX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJ2QJX3",
     "description": "32\" 4K UHD IPS Monitor is a strong alternative worth comparing directly against the top pick. Designed for native 4K@60hz gameplay on ps5 and xbox series x.\n\n4, a detail worth checking closely before choosing between this and LG 37G800A-B 37-Inch Ultragear 4K UHD (3840 x 2160) Curved Gaming Monitor.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32-Inch 4K canvas for productivity",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Tk-F0OccL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXX8Z6SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXX8Z6SW",
     "description": "SANSUI 27\" 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Sanui 27\" dual mode (4K 160hz/144hz or fhd 1080p 320hz/240hz) PC monitor for gaming & office. Mprt 1ms response time丨freesync premium丨ai crosshair丨sniper scope丨night vision丨racing/rts game mode.\n\n5mm audio jack丨speakers built-in is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Sanui 27\" dual mode (4K 160hz/144hz or fhd 1080p 320hz/240hz) PC monitor for gaming & office",

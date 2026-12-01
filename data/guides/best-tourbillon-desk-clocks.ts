@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "1,329",
     "imageUrl": "https://m.media-amazon.com/images/I/41PeCofUgxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LGTWHKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LGTWHKF",
     "description": "On price, it's actually priced above MagicTech 3D Printing Making Tourbillon Imitation Movement Model Escapement, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires assembly, not a ready-made display piece.",
     "specs": [
       "3D wooden puzzle build",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "3",
     "imageUrl": "https://m.media-amazon.com/images/I/516EanREgQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS26J419?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS26J419",
     "description": "Being direct about the labeling here: this is described as an imitation movement model, so verify current listing language on mechanism authenticity before assuming genuine escapement function.",
     "specs": [
       "3D-printed build",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "15",
     "imageUrl": "https://m.media-amazon.com/images/I/41WBbpK+7sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BX9FKDCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BX9FKDCC",
     "description": "The cheapest entry point in this comparison, also labeled as an imitation structure, verify mechanism authenticity on the current listing before purchase.\n\nOn the other side, Labeled as \"imitation\" structure, verify actual mechanism function on current listing.",
     "specs": [
       "3D-printed build",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "257",
     "imageUrl": "https://m.media-amazon.com/images/I/41ookx2nhgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Q7PZ9QV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Q7PZ9QV",
     "description": "Not a tourbillon mechanism specifically, but a genuine rotating crystal display under glass, a ready-made alternative for buyers who want visible rotating motion without assembly.\n\nThe real tradeoff against that pick: Not a genuine tourbillon mechanism, a rotating anniversary-clock display instead.\n\nOn the other side, Not a genuine tourbillon mechanism, a rotating anniversary-clock display instead.",
     "specs": [
       "9 inch glass dome",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "57",
     "imageUrl": "https://m.media-amazon.com/images/I/41HYB7M0qKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000BUNKLU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000BUNKLU",
     "description": "The most premium ready-made piece here, though again not a genuine tourbillon mechanism, included as a high-end statement-piece alternative to the mechanical puzzle builds.\n\nOn the other side, Not a genuine tourbillon mechanism at all, a standard premium mantel clock.",
     "specs": [
       "Dark mahogany finish",

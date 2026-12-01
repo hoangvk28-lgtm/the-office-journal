@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415jQLy+2IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM6SHQTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM6SHQTN",
     "description": "ASUS ROG PG27UCDM 27 Inch 4K 240Hz OLED Gaming Monitor QD-OLED is our overall pick in this lineup. Latest 4th-gen qd-oled technology delivers sharper imagery and crystal-clear text, a longer lifespan over previous-gen oleds.\n\n1, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-performance display specifications",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zpb6gt3IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BCQ6FQ33?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BCQ6FQ33",
     "description": "1 is the most affordable pick here that still clears the capability floor for this category. 0 supports high resolutions 16k (15360*8640)@60hz with dsc, 8k@120hz, 4K@240hz/165hz/120hz/144hz, 2k@360hz. Silkland 16k displayport cable supports all popular graphics cards and monitors.\n\nSlikland dp cable port with no buckle design+groove design, a detail worth checking closely before choosing between this and ASUS ROG PG27UCDM 27 Inch 4K 240Hz OLED Gaming Monitor QD-OLED.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Silkland 16k displayport cable 2.1/2.0 supports high resolutions 16k (15360*8640)@60hz with dsc",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZU3eQbhEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ7KY639?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ7KY639",
     "description": "6FT/2M is a strong alternative worth comparing directly against the top pick. 1 cable is the first vesa-certified dp80 cable on amazon. 16K displayport cable is tailored for high-end gamers.\n\n0 cable is compatible with all devices featuring dp ports is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vesa certified dp80 cable 2m",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fEMcXIkpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F765XFX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F765XFX8",
     "description": "Acer Nitro 27in 4K 3840x2160 IPS 160Hz DFR 320Hz Gaming Monitor VG270K V4 is a strong alternative worth comparing directly against the top pick. The vg270k 27\" ips monitor with 3840 x 2160 uhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Quality visuals",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bvldgIvYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXZP328?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXZP328",
     "description": "Msi MAG 321CUP QD-OLED is a strong alternative worth comparing directly against the top pick. 03 ms (gtg) response time for a supreme vesa clearmr 9000 motion clarity rating; an elite graphene heatsink (fanless) enhances panel durability. 0 to help prevent burn-in, ai supported software (smart crosshair), console modes & game assistance; pip/pbb compatible; features a 3-way adjustable stand (vesa 100mm).\n\nASUS ROG PG27UCDM 27 Inch 4K 240Hz OLED Gaming Monitor QD-OLED is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Msi mag 321cup qd-oled curved gaming monitor combines 10-bit",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41updv75mML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ7MFQVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ7MFQVC",
     "description": "1 10FT/3M is a strong alternative worth comparing directly against the top pick. 1 cable delivers 80gbps bandwidth, supporting uncompressed 4K@240hz, 8k@60hz and 2k@540hz resolution. 16K displayport cable is tailored for high-end gamers.\n\n0 cable is compatible with all devices featuring dp ports.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "80Gbps 16k displayport cable 2.1 3m",

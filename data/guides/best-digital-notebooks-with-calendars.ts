@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "26,593",
     "imageUrl": "https://m.media-amazon.com/images/I/41DUQEUXetL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK",
     "description": "Because it's undated, you can start using the calendar pages any time of year.\n\nBy far the most proven product in this category. On price, it's actually priced above Rocketbook Fusion Hybrid Reusable Planner Notebook, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Full letter size, not compact.",
     "specs": [
       "Letter size, undated calendar templates",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "23,751",
     "imageUrl": "https://m.media-amazon.com/images/I/41VG6OVaZCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHYZ32M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHYZ32M",
     "description": "The same calendar-template concept in a smaller, bag-friendly size, with a nearly identical scale of review evidence to the letter-size pick above.\n\nOn the other side, Smaller calendar grid means less room per day/week entry.",
     "specs": [
       "6 x 8.8 in",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3,200",
     "imageUrl": "https://m.media-amazon.com/images/I/416XcHl7ssL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLPPZZJL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLPPZZJL",
     "description": "On the other side, Costs slightly more for the template update.",
     "specs": [
       "6 x 8.8 in",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "11,065",
     "imageUrl": "https://m.media-amazon.com/images/I/41E9SFRPDeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CZF628C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CZF628C",
     "description": "Being fully transparent: this is a Core-line product with plain dot-grid pages, not Fusion's calendar templates. Included as the honest budget alternative if you're willing to draw your own calendar grid rather than pay for pre-printed ones.\n\nThe real tradeoff against that pick: No pre-printed calendar template, you'd draw your own grid.\n\nOn the other side, No pre-printed calendar template, you'd draw your own grid.",
     "specs": [
       "Mini spiral-bound",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "100",
     "imageUrl": "https://m.media-amazon.com/images/I/41RhAqe3azL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JMP14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JMP14",
     "description": "Same honest disclosure as above: this is the Core line, plain dot-grid pages without a built-in calendar template, at full letter size for more room to hand-draw your own grid.\n\nOn the other side, Much smaller review count than the Fusion line at time of writing.",
     "specs": [
       "8.5 x 11 in",

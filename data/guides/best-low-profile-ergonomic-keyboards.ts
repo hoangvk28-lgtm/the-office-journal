@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from 60 Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51yI4NqNkGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLZPLWX4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLZPLWX4",
     "description": "This explicitly discloses 'low-profile red linear switches' in its title, clarifying that low-profile refers to switch height specifically rather than an ambiguous overall case description, a genuine transparency advantage over vaguer marketing.\n\nExplicitly disclosed switch type and profile, not vague marketing. On price, it comes in below Arteck Split Ergonomic Keyboard with Palm Rest, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Split/tenting adjustability not included in this compact design.",
     "specs": [
       "Explicitly disclosed low-profile red linear switches",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,624 Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "On the other side, Verify low-profile switch hot-swappability isn't applicable since this uses membrane keys.",
     "specs": [
       "Low-profile case with split key layout",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,166 Amazon ratings",
     "reviews": "1,166 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51mIgAEAexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6",
     "description": "On the other side, Tenting adjustability more limited than a taller split keyboard.",
     "specs": [
       "Low-profile case with split key layout",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 147 Amazon ratings",
     "reviews": "147 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41AHyk+btpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGTKJV5M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGTKJV5M",
     "description": "Explicitly disclosed as low-profile with a useful integrated phone holder, this full-size layout suits buyers wanting complete key coverage rather than a compact form factor alongside their thin case design.\n\nOn the other side, No split or tenting adjustability in this full-size layout.",
     "specs": [
       "Explicitly low-profile, full-size layout",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 7,992 Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "On the other side, The added tenting mechanism trades against the thinnest possible case.",
     "specs": [
       "Genuine tenting adjustability",

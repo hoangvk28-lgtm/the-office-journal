@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KT5uu8PkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8TH2VMH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8TH2VMH",
     "description": "Lenovo Legion 27-2c, Gaming Monitor, 27\" Curved FHD Display with Fast VA is the top pick in this comparison. Step into your favorite games that play smoother and more vibrant than ever before with the lenovo legion 27-2c monitor. Leap head-first into the action on the 1500r curved 27” fhd fast va display.\n\nAgainst Lenovo Legion Y27QF-30 Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Step into your favorite games that play smoother",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EBx-qsL6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQVJF9GM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQVJF9GM",
     "description": "Lenovo Legion Y27QF-30 Gaming Monitor is a strong alternative worth comparing directly against the top pick. Triumph over your opponents on the 27” ips qhd display. With lenovo's artery software, you can customize the display and sharpen your game with tools that include virtual crosshairs, a timer, and a fps counter to optimize performance.\n\nSet next to Lenovo Legion 27-2c, Gaming Monitor, 27\" Curved FHD Display with Fast VA, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Triumph over your opponents on the 27” ips qhd display",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DlWBTTYoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTVC78FT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTVC78FT",
     "description": "Lenovo Legion 27QD-10 Gaming Monitor is a strong alternative worth comparing directly against the top pick. The lenovo legion 27qd-10 gaming monitor renders your favorite games in stunning detail with its 27” qhd ips display, zippy refresh rate, and powerful sync technologies. The 99% srgb and 90% dci-p3 color gamut brings game worlds to life with vibrant, lifelike color and stunning visual depth.\n\nSet next to Lenovo Legion 27-2c, Gaming Monitor, 27\" Curved FHD Display with Fast VA, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Lenovo legion 27qd-10 gaming monitor renders your favorite games",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Th64SSSPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZQV216S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZQV216S",
     "description": "Lenovo Legion LOQ 27-10 Gaming Monitor is a strong alternative worth comparing directly against the top pick. Expand your gaming arena with the lenovo loq 27-10 monitor. The 27” ips display features sharp details to launch you headfirst into the action.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Expand your gaming arena with the lenovo loq 27-10 monitor",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zWk9s6lKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZQND3TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZQND3TT",
     "description": "Lenovo Legion LOQ 32Q-10 Gaming Monitor is a strong alternative worth comparing directly against the top pick. The loq 32q-10 gaming display is the ultimate flex for the aspiring gamer.\n\nLenovo Legion 27-2c, Gaming Monitor, 27\" Curved FHD Display with Fast VA is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Loq 32q-10 gaming display is the ultimate flex for the aspiring gamer",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HzHJsfclL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYZZ8GB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYZZ8GB9",
     "description": "8\" FHD IPS Gaming Monitor is a strong alternative worth comparing directly against the top pick. 8-Inch 3-side nearedgeless ips display with 1920 x 1080 fhd resolution and 200hz refresh rate. 5 ms mprt and up to 1 ms level 4 response time; supports amd freesync premium and vesa adaptive sync.\n\nAgainst Lenovo Legion 27-2c, Gaming Monitor, 27\" Curved FHD Display with Fast VA, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "23.8-Inch 3-side nearedgeless ips display with 1920 x 1080 fhd resolution and 200hz refresh rate",

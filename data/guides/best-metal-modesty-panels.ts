@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ltR8tupvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZQ4J6L2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZQ4J6L2",
     "description": "OBEX Polycarbonate Table Mounted Modesty Panel Easy Install Privacy Shields is our overall pick in this lineup. Our modesty panels provide users with more privacy, so they can complete their tasks comfortably and relaxed. Our desk and table-mount privacy shield can be installed in 10 minutes or less.\n\nAgainst VIVO Black Laminate 59 x 12 in Modesty Panel for Office Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Privacy and structural support",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316C4K3DpBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWYJ6HRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWYJ6HRS",
     "description": "VIVO Black Laminate 59 x 12 in Modesty Panel for Office Desk is the priciest pick in this lineup. 8” panel attaches to your workstation for privacy below your desk, convenient cable routing, and a complete appearance for your workstation. Route your cables along the back of the panel for a clean and organized workspace that encourages concentration and boasts professionalism.\n\nAgainst OBEX Polycarbonate Table Mounted Modesty Panel Easy Install Privacy Shields, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Laminate modesty panel",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21B4bH476lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW49DLB8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW49DLB8",
     "description": "Sauder Bergen Circle Engineered Wood & Metal Modesty Panel in Kiln Acacia Brown is a strong alternative worth comparing directly against the top pick. Attaches to 72\" table desks 426297 and 426298. 5 for safety, durability, and structural performance.\n\nFinished on all sides for a complete look, a detail worth checking closely before choosing between this and OBEX Polycarbonate Table Mounted Modesty Panel Easy Install Privacy Shields.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Engineered wood, metal",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sgDDDSimL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5892893?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5892893",
     "description": "HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D is the most affordable pick here that still clears the capability floor for this category. 60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views, maintain personal space while hide cables. Features strong self-adhesive backing for tool-free installation.\n\nHeld up against OBEX Polycarbonate Table Mounted Modesty Panel Easy Install Privacy Shields, both cover the basics equally well, what actually separates them is specially designed to conceal messy cables under your desk.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51f8UJYPG6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06WRTKKD1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06WRTKKD1",
     "description": "Regency Fusion Modesty Panel for 60 in. Desk- Black is a strong alternative worth comparing directly against the top pick. Brings stability, kneespace privacy and style to fusion desks and tables. Designed to attach seamlessly to a fusion 60-inch long desk or training table.\n\nConstructed of a sturdy metal with a stylish black finish to match any decor, a detail worth checking closely before choosing between this and OBEX Polycarbonate Table Mounted Modesty Panel Easy Install Privacy Shields.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Brings stability, kneespace privacy and style to fusion desks and tables",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m5h6S64aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNGDRN2N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNGDRN2N",
     "description": "VIVO Black Under Desk 48 in Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. Lightweight 48\" side desk skirt: provides the well suited layer of privacy to make your work area more comfortable throughout the long work day. Keeps your work area clean and organized with two top slots in the screen to keep your computer cords evenly spaced and conveniently hidden.\n\nThis desk skirt only requires two screws for a secure fit, which is the main thing that distinguishes this pick from OBEX Polycarbonate Table Mounted Modesty Panel Easy Install Privacy Shields.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Lightweight 48\" side desk skirt",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cCK060ipL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYL49DHB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYL49DHB",
     "description": "OBEX Table Mounted Modesty Panel Acrylic Desk Privacy Panel & Barrier is a strong alternative worth comparing directly against the top pick. Add some privacy and a barrier beneath your workspace with the obex modesty panel. Made with high-quality 1/4\" thick acrylic and anodized aluminum brackets, the modesty panel is constructed to fit any desk and not only provide privacy but also hide pesky chords and improve productivity.\n\nSide by side with OBEX Polycarbonate Table Mounted Modesty Panel Easy Install Privacy Shields, the real difference worth noting is don't worry about a difficult setup with the privacy shields.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Privacy modesty panel",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4167xE28jVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC6KZD9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC6KZD9H",
     "description": "2\" Felt Modesty Panel is a strong alternative worth comparing directly against the top pick. This dual-purpose panel provides leg coverage while organizing cords and power strips for a tidy, professional workspace. Features a durable mesh compartment and adjustable hook-and-loop straps to act as a desk cord organizer, securely holding all your adapters and wires in one accessible place.\n\nAchieve effortless cord management under desk with our no drill setup, a detail worth checking closely before choosing between this and OBEX Polycarbonate Table Mounted Modesty Panel Easy Install Privacy Shields.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Dual-purpose panel provides leg coverage while organizing cords and power strips for a tidy",

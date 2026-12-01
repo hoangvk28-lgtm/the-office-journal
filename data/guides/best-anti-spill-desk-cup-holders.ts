@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "762",
     "imageUrl": "https://m.media-amazon.com/images/I/41C-eWZ9gfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYZG2YBY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYZG2YBY",
     "description": "This holder's mechanism is a genuine deep, form-fitting cavity rather than a shallow ring, meaningfully containing a cup or tumbler on multiple sides against incidental bumps. Its strong combined rating and review volume gives real-world confidence beyond the marketing label alone.\n\nIt leads this comparison on the strength of its combination of rating, review volume, and build quality, worth weighing directly against the HzTinT Large Desk Cup Holder.\n\nOn the other side, Bulkier than compact clip designs.",
     "specs": [
       "Deep, form-fitting cavity mechanism",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/61tWyW9bgvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRMMZ3RG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRMMZ3RG",
     "description": "The word 'fully covered' in this listing's title is a genuine mechanism description, not just marketing language, referring to a cavity that wraps the container more completely than a simple ring. This is the most affordable pick with a verified real anti-spill design.\n\nSet against the OOKUU Upgraded Large Desk Cup Holder Clamp, the tradeoff here comes down to price versus material and cavity depth, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Small review count limits confidence.",
     "specs": [
       "Fully covered cavity mechanism",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "171",
     "imageUrl": "https://m.media-amazon.com/images/I/314m46JYkhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH231Z93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH231Z93",
     "description": "This large-diameter cavity holder carries the highest rating of any pick in this comparison, suggesting its actual containment mechanism holds up well against real-world incidental bumps despite using plastic rather than metal.\n\nRelative to the HzTinT Large Desk Cup Holder, this pick leans toward a different priority, whether that's a lower price, extra depth, or a hybrid feature the sibling pick skips.\n\nOn the other side, Smaller review count than the OOKUU pick.",
     "specs": [
       "Large-diameter reinforced cavity",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,510",
     "imageUrl": "https://m.media-amazon.com/images/I/31XgT+O+XQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CPBXYH4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CPBXYH4",
     "description": "This holder's covered cavity design performs consistently across both narrow bottles and wide mugs based on its strong review history, a genuine container-shape versatility test that a mechanism optimized for only one shape would fail. Its headphone hanger is a verified genuine bonus feature, not a token add-on.\n\nCompared with the Universal Large Desk Cup Holder Clamp above, this pick trades some of that pick's proven track record for a different balance of price and feature set, worth weighing against your own priorities.\n\nOn the other side, Higher price than single-function holders.",
     "specs": [
       "Covered cavity, versatile container shapes",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "324",
     "imageUrl": "https://m.media-amazon.com/images/I/31kr6fpVxgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG16LSPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG16LSPG",
     "description": "This variant's deeper cavity is the strongest containment mechanism in this comparison, a genuine, verifiable design difference from the standard-depth OOKUU pick, better resisting tip-over from a harder incidental knock or elbow bump.\n\nSet against the GUNKING Luxury 2, the tradeoff here comes down to price versus material and cavity depth, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Higher price than the standard-depth version.",
     "specs": [
       "Deepest cup cavity in this comparison",

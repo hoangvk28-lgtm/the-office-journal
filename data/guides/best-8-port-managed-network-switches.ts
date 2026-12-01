@@ -105,7 +105,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nyBGJ-Y0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MBFLMDC",
     "description": "The GS308EP steps up from purely unmanaged with an Easy Smart web interface offering VLANs, QoS, port monitoring, and per-port PoE controls across 8 PoE+ ports with a 62W total budget, plus uninterrupted PoE that keeps power flowing during a switch reboot.\n\nIt targets small businesses that need basic network segmentation without a full managed-switch learning curve. The fanless metal design and desktop/wall-mount flexibility carry over from NETGEAR's unmanaged line.",
     "specs": [
       "8x PoE+ ports @62W, Easy Smart managed",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mABHEKN8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00K4DS5KU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00K4DS5KU",
     "description": "The TL-SG108E brings TP-Link's Easy Smart management to 8 ports, supporting up to 32 simultaneous VLANs (out of 4K VLAN IDs), port mirroring, loop prevention, and cable diagnostics through a free web-based configuration utility.\n\nLayer 2 features like Link Aggregation add real throughput and redundancy options rarely found this low in the product line, backed by TP-Link's standard 3-year warranty.",
     "specs": [
       "8 ports, 32 simultaneous VLANs",
@@ -159,7 +159,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZzxjjdjnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D953VG1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D953VG1X",
     "description": "The GS108E is NETGEAR's classic 8-port Easy Smart managed switch, offering VLAN configuration, QoS, port monitoring, and network security tools through an intuitive interface at 8 ports, a common sweet spot for small office deployments.\n\nIt shares the fanless, energy-efficient design of NETGEAR's unmanaged line while adding just enough management capability for basic network segmentation.",
     "specs": [
       "8 ports, Easy Smart managed",
@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MZRiYMZjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD",
     "description": "The GS308E scales NETGEAR's Easy Smart management to 8 ports, with a cross-platform web GUI on Windows, Mac, or Linux rather than a Windows-only utility some competing managed switches require.\n\nUp to 64 VLANs, QoS, IGMP snooping, and port mirroring keep traffic organized, while auto DoS prevention, loop detection, and broadcast storm control add real stability protections, all in a rugged fanless housing running at 0 DBA.",
     "specs": [
       "8 ports, up to 64 VLANs",
@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kV5XNYXoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PFYM5MZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PFYM5MZ",
     "description": "The GS308 packs 8 auto-negotiating Gigabit ports into a fanless metal case that supports desktop or wall mounting. Auto-MDI/MDIX detection means any standard Cat5e or Cat6 cable works without crossover cables.\n\n3az Energy Efficient Ethernet cuts idle-port power draw without touching throughput. There is no web interface at all here, this is a true plug-and-play unmanaged switch with zero configuration options.",
     "specs": [
       "8 Gigabit ports, fanless metal housing",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/212R6N2YEVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2JLGLWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2JLGLWQ",
     "description": "The GS724TP steps up to Smart Managed with 24 PoE+ ports (190W budget), 2 SFP ports for fiber expansion, and a useful year of NETGEAR Insight included for remote network management from anywhere.\n\nSNMP support via NMS 300 rounds out a feature set aimed at small businesses that need real visibility into a growing PoE deployment without jumping to a full Layer 3 enterprise switch.",
     "specs": [
       "24x PoE+ @190W + 2 SFP, smart managed",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ysw6x4w3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PPXXHG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PPXXHG5",
     "description": "The GS110TP pairs 8 PoE+ ports (55W budget) with 2 SFP fiber ports, smart-managed with a year of NETGEAR Insight included for remote configuration, an unusual combination of PoE and fiber flexibility at a modest 10-port count.\n\nThe intuitive management interface offers secure setup, access control, and SNMP support through NMS 300, giving small businesses real visibility without a steep managed-switch learning curve.",
     "specs": [
       "8x PoE+ @55W + 2 SFP, smart managed",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lRw0mF7sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08J9ZC6J5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08J9ZC6J5",
     "description": "The TL-SG1428PE packs 24 PoE+ ports into a 28-port switch with a 250W total budget, 2 non-PoE Gigabit ports, and 2 SFP slots, managed through TP-Link's Easy Smart web interface for VLAN segmentation and traffic control.\n\nPoE Auto Recovery automatically restarts dropped devices without manual intervention, a genuine time-saver for a 24-camera or AP deployment where checking every port manually isn't practical.",
     "specs": [
       "24x PoE+ @250W total, 2 SFP slots",

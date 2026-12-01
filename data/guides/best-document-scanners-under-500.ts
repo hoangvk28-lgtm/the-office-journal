@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wHhR2WCpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9B1H5VN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9B1H5VN",
     "description": "Positioned by its maker as their most advanced ScanSnap model, this scanner pairs a large touchscreen with fast 45ppm duplex scanning and a 100-sheet automatic document feeder, meaningfully more capacity than the 60-sheet Canon R40II at the lower price tier. Built-in Wi-Fi 6 delivers a faster, more secure wireless connection than older Wi-Fi standards, and a USB-C connection remains available as a wired alternative.\n\nIts brake roller system and multi-feed sensor work together to prevent paper jams and detect pages accidentally stuck together, while skew detection catches misaligned pages before they damage the document or produce a bad scan.\n\nBest for buyers who want the most capable all-around desktop scanner in this comparison, combining speed, feeder size, and modern wireless.",
     "specs": [
       "Duplex, 100-sheet ADF, up to 45ppm",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ty0waBx4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P3ZT5WH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P3ZT5WH",
     "description": "3 inch touchscreen and wireless connectivity send scans straight to a smartphone, tablet, computer, or cloud storage account, and its 100-sheet automatic document feeder matches the ScanSnap iX2500's capacity at a slightly lower price. It digitizes documents at up to 35 pages per minute using Single-Step Technology to capture both sides in one pass.\n\nIts standout feature is that it needs no computer at all, saving scanned documents directly to USB, email, or cloud services like Dropbox, Evernote, Google Drive, and OneDrive, and its Ultrasonic Double Feed Detection prevents both missed pages and staple damage.\n\nBest for buyers who want a fully computer-independent scanning workflow with a large feeder at a slightly lower price than the top pick.",
     "specs": [
       "Duplex, 100-sheet ADF, up to 35ppm",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d2vOL+ThL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJWWZ77J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJWWZ77J",
     "description": "At over $100 less than the two picks above, this desktop scanner still delivers a fast 45ppm duplex scan speed matching the ScanSnap iX2500, backed by a 60-sheet automatic feeder and simple one-touch operation with a monochrome LCD display. Its USB-C connection keeps setup straightforward for anyone who doesn't need wireless scanning.\n\nIts real tradeoffs against the pricier wireless picks are a smaller 60-sheet feeder rather than 100 sheets, no wireless connectivity, and exclusive reliance on Canon's CaptureOnTouch software rather than TWAIN or ISIS drivers.\n\nBest for buyers who want top-tier duplex speed without paying for wireless connectivity or the largest feeder capacity.",
     "specs": [
       "Duplex, 60-sheet ADF, up to 45ppm color",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VnXqJ86dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FX5SRQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FX5SRQT",
     "description": "This is the most compact pick in this comparison, with a space-saving design that keeps desk footprint minimal even while actively scanning, and it offers genuine Wi-Fi connectivity alongside USB at the lowest price of any wireless pick here. It scans up to 30ppm duplex with automatic de-skew, color optimization, and blank page removal handled without manual cleanup.\n\nIts smaller footprint and lower feeder capacity trade some raw throughput for desk space efficiency, and its exclusive Quick Menu lets you drag-and-drop scans directly into favorite computer apps without extra steps.\n\nBest for buyers with limited desk space who still want genuine wireless duplex scanning at the lowest price in this tier.",
     "specs": [
       "Duplex, up to 30ppm, Wi-Fi and USB connectivity",

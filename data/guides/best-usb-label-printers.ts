@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p5K6MV+EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3",
     "description": "HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is the strongest all-around choice here. N40 thermal label printer features automatic calibration, smart paper ejection to prevent jams and waste. This shipping label printer ensures seamless USB connectivity with windows (7 and above), macos, linux.\n\nWeighing this against Brother QL-600 Desktop Monochrome Label Printer, this thermal printer is designed for both commercial and home use ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Wireless bluetooth connectivity",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NHEKVyUCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085D3BZQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085D3BZQL",
     "description": "Brother QL-600 Desktop Monochrome Label Printer is a strong alternative worth comparing directly against the top pick. The brother ql-600 label printer fits easily into small spaces, delivering high-res printing and big power to print a variety of paper and film labels; an automatic cutter lets you create banners up to 3 feet long. Convenient label printing; brother genuine dk drop-in rolls use no ink or toner; choose continuous tapes, film labels, and pre-sized paper labels up to 2.\n\nSet next to HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Brother ql-600 label printer fits easily into small spaces",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FPHmqZLIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRBY6888",
     "description": "Nelko Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Download the \"nelko\"app to print via bluetooth on your nelko bluetooth thermal label printer for ios and android. For windows (7 and later), mac os, chrome os, you can connect the desktop label printer via USB cable.\n\nHKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Go wireless by bluetooth",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419CWIk4HpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9V8R5X9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9V8R5X9",
     "description": "Omezizy Bluetooth Shipping Label Printer with Built-in Label Bin is a strong alternative worth comparing directly against the top pick. The d450bt bluetooth shipping label printer boasts reliable bluetooth, pairing instantly with android/ios, windows/macos/linux, and chromeos. 6 inch widths, well suited to shipping, mailing, barcode labels and more.\n\nHKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "compact thermal printer",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+ONy0DNTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5",
     "description": "Rollo USB Shipping Label Printer is the top-tier pick in this comparison. Our complimentary shipping app provides a streamlined and cost saving way to mail packages; connect any ecommerce platform and gain access to exclusive shipping rates without needing another shipping platform.\n\nSet next to HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Rollo printer",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WvnLOCzVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TMG88RP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TMG88RP",
     "description": "DYMO LabelWriter 550 Turbo Label Printer is a strong alternative worth comparing directly against the top pick. High-speed direct thermal printing delivers fast, professional-quality label printing without the need for ink or toner, reducing operational costs and maintenance requirements. Automatic label recognition instantly recognizes label size, type, and number of labels remaining, eliminating manual settings and reducing printing errors.\n\nHKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-speed direct thermal printing delivers fast",

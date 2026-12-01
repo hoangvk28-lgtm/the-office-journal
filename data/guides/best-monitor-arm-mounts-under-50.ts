@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wd1NwAowL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQM6QB48?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQM6QB48",
     "description": "The ErGear is one of the two least expensive arms in this guide, and it adds two useful touches for the price: a tool-free VESA plate and a built-in cable channel.\n\nIt is rated for 13- to 34-inch monitors up to 19.8 lb, with a maximum VESA of 100 x 100 mm, which suits many 24- and 27-inch office monitors once the stand is removed. The clamp uses a plastic thumbscrew, so tighten it gradually on a hollow-core or composite desktop.\n\nThe WALI costs about the same and carries a higher 26.4 lb rating; choose the ErGear if tool-free setup and cable routing matter more than capacity.",
     "specs": [
       "Screen size: 13–34\"",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41muNp04WgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGPZR6P1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGPZR6P1",
     "description": "The WALI's reason to be here is capacity: at about the same price as the ErGear, it is rated for 26.4 lb, the most of any single arm in this guide.\n\nThat margin is useful if your monitor is on the heavier side or you can't confirm its weight without the stand. WALI lists support for 13- to 34-inch screens, with standard flat screens up to 32 inches, on 75 or 100 mm VESA plates.\n\nCable management is minimal, and the listing doesn't mention a grommet base, so it needs a clampable desk edge.",
     "specs": [
       "Screen size: 13–34\" (flat screens up to 32\")",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41--azXaNzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GK7FVTR4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GK7FVTR4",
     "description": "The FlowLift Pro is the most flexible single arm here to install: its VESA plate is tool-free, and it ships with both a C-clamp and a grommet base.\n\nHUANUO describes its MechaSpring mechanism as offering smoother adjustment than basic arms; that is a manufacturer claim rather than a measured result. It is rated for 13- to 32-inch monitors up to 19.8 lb.\n\nThat covers many 24- and 27-inch monitors, but not heavy ultrawides. For more weight margin at a lower price, the WALI is rated higher.",
     "specs": [
       "Screen size: 13–32\"",
@@ -130,7 +130,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41n18T7NMSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G523STF2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G523STF2",
     "description": "The SmooVex suits a small desk: NB lists a compact base footprint, a mechanical spring mount and VESA 75 and 100 mm support for monitors up to 32 inches.\n\nIts main weakness is documentation. The listing doesn't state a weight capacity, so check the manufacturer's specifications against your monitor's bare weight before relying on it. Cable management is limited to basic clips.\n\nIf you can't confirm the weight rating, the WALI or FlowLift Pro costs about the same and states its limits clearly.",
     "specs": [
       "Screen size: up to 32\"",
@@ -162,7 +162,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41FAEzhc2PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T3KCQ94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T3KCQ94",
     "description": "The standard FlowLift covers the same ground as the Pro: 13- to 32-inch monitors, a 19.8 lb maximum, and both clamp and grommet bases, with full tilt, swivel and rotation.\n\nIts listing adds a stated 4.4 lb minimum, which is worth checking if your monitor is very light, since a spring arm can push a monitor below its range upward.\n\nAt the time of writing it costs slightly more than the FlowLift Pro, which adds tool-free VESA mounting. Unless you find it cheaper, the Pro is the better fit.",
     "specs": [
       "Screen size: 13–32\"",
@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41t32WYz36L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009S750LA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B009S750LA",
     "description": "The VIVO is the low-cost way to mount two monitors from one base: it holds two screens up to 30 inches and 22 lb each, and includes both a C-clamp and a grommet base.\n\nThe frame is steel, and the 22 lb per-monitor rating is higher than the 19.8 lb per arm on the HUANUO dual mounts. Mounting both screens from one point frees more desk space than two separate stands.\n\nAdjustment is less refined than on the pricier dual mount, and cable management is basic. Check that your desk edge is solid enough for two monitors on a single clamp.",
     "specs": [
       "Monitors: 2, up to 30\" each",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41T9ePShJ2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GK6DT5SF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GK6DT5SF",
     "description": "The FlowLift Pro Dual brings the single Pro's tool-free VESA plates to a two-monitor mount, with independent tilt, swivel and rotation on each arm, while staying under $50 at the time of writing.\n\nEach arm is rated for 13- to 32-inch screens up to 19.8 lb, a little lower than the VIVO's 22 lb. The practical advantages are setup and the MechaSpring mechanism, which HUANUO says adjusts more smoothly.\n\nBoth arms share one base, so it needs a solid desk edge.",
     "specs": [
       "Monitors: 2, 13–32\" each",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Mr-S3C6XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T5SY43L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T5SY43L",
     "description": "The FlowLift Dual Stand is included as the step just past this guide's budget: at the time of writing it costs slightly more than $50.\n\nIt holds two 13- to 32-inch monitors at 4.4 to 19.8 lb per arm, supports VESA 75 and 100 mm, offers full-motion adjustment and includes both a C-clamp and a grommet base.\n\nOn paper, its capacity matches the cheaper FlowLift Pro Dual, so it mainly makes sense if you find it at a similar price or prefer its stand design.",
     "specs": [
       "Monitors: 2, 13–32\" each",

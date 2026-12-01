@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KphJ99WZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH",
     "description": "Crystal is a uncommon material for a desk clock compared to plastic, metal, or even wood, and this compact piece leads this list because rarity of material is exactly what we're prioritizing here. The custom engraving option adds a further layer of one-of-a-kind personalization on top of an already uncommon base material.\n\nRare material for a desk clock category. On price, it comes in below Luxurious Marble Desk Clock on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Crystal material",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41i8q0Okr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC",
     "description": "Hand-carved marble is a rare material choice at true statement-piece scale, few desk clocks commit to real stone rather than a stone-look finish. It's the largest, most visually confident rarity pick in this list.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Hand carved marble construction",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41k3GTPieAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y",
     "description": "A gear-driven flip mechanism is a uncommon way to display time compared to the overwhelming majority of clocks that use either hands or an LED display, which is why it makes this list despite ranking below the two material picks above. The mechanism itself is the rarity here, not the base material.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Auto internal gear flip mechanism",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/11bo03J0rOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00EZANSR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00EZANSR8",
     "description": "This round black marble clock offers the same rare stone material as the higher-ranked marble pick, at a lower price and a distinct round silhouette that's itself less common than the rectangular shape typical of most desk clocks. Two layers of rarity here, material and shape.\n\nThe real tradeoff against that pick: Less premium finish than the hand-carved marble pick.\n\nOn the other side, Static object, rarity is material not mechanism. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Round black marble construction",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41yZW1xjgmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4",
     "description": "This flip clock combines an uncommon mechanism with an uncommon combination of materials, a wood base paired with a silent electronic flip display, a pairing you don't see often. It rounds out this list as a mechanism pick with a quieter, more refined execution than the top mechanism entry.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Walnut wood base",

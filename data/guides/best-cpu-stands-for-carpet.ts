@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A13obhQPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6G47BW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6G47BW7",
     "description": "The Hovadova is the simple, low-cost choice: a metal stand whose width adjusts from 7.87 to 10.23 inches, 16.9 inches long, with protective rails on both sides, a ventilated base and wheels.\n\nIts 16.9-inch length is shorter than some stands here, so check it against a deeper full-tower case.",
     "specs": [
       "Width: 7.87–10.23\" adjustable",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O90iJpE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7",
     "description": "The YOSE stand was the least expensive option here at the time of writing, at under $15.\n\nIts listing summary gives no specifications, so check dimensions, adjustment range and whether it has wheels on the product page before buying.",
     "specs": [
       "Specifications: see product listing"
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sn9jzQPHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5",
     "description": "This stand raises the tower 1.75 inches off the floor, enough to clear carpet pile, with an adjustable width for most cases and free-rolling wheels.\n\nThe brand isn't named, and locking and capacity aren't stated in the listing summary.",
     "specs": [
       "Lift: 1.75\"",
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sb0MsVmIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C89RMK9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C89RMK9B",
     "description": "This stand covers the basics: side rails to keep the case from slipping off and four 360-degree wheels so you can roll the tower out to clean.\n\nThe listing summary doesn't give its width range or dimensions, so check them against your case before buying.",
     "specs": [
       "Side rails: yes",
@@ -157,7 +157,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Cb5I502SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH8S496M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH8S496M",
     "description": "The ZIIWIND is a two-tier PC cart rather than a low stand: 16.9 x 11.4 inches, with height adjustable from 19.7 to 31.5 inches, and a built-in charging station for your devices.\n\nLifting the tower well above the carpet keeps it clear of the pile. It was the most expensive option here at the time of writing and takes more space than a low stand.",
     "specs": [
       "Size: 16.9\"W x 11.4\"D",
@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31d-EhMi0tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBMH6CK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBMH6CK2",
     "description": "The BYMECOST fits wider cases than the Hovadova, adjusting from 7.87 to 11.81 inches wide with a 15.75-inch length, and has a ventilated base, at under $15 at the time of writing.\n\nIts 15.75-inch length is on the short side for deep full towers, and wheel and lock details aren't in the listing summary.",
     "specs": [
       "Width: 7.87–11.81\" adjustable",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tK6ge5U3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J",
     "description": "This is a pen display, not a standalone device, requiring a Windows or Mac host to function. 6-inch IPS screen combines 72% NTSC (100% SRGB) color gamut with a pre-installed matte film that reduces glare while mimicking paper texture.\n\nThe battery-free AP50 stylus delivers 8192 pressure levels with tilt support, and eight press keys plus two pen buttons cover most shortcut needs. The box includes a pen holder, eight replacement nibs, a drawing glove, and both USB and AC adapter cables, with a 1-year warranty backing the hardware.",
     "specs": [
       "11.6in FHD IPS, 72% NTSC gamut",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y3uxz374L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK",
     "description": "The IPS panel runs 1920x1080 at 72% NTSC color gamut.\n\nTwo battery-free pens ship in the box, both delivering 16,384 pressure levels and 60-degree tilt recognition, a genuine two-pen value most single-pen tablets don't match. Single-cable USB-C setup covers modern hosts, with HDMI and USB-A-to-C cables included for older machines. The all-metal body includes 28 replacement nibs, a pen holder, glove, and cleaning cloth.",
     "specs": [
       "11.6in full-laminated screen, 16,384 pressure",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FTicq4AUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GNK18VJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GNK18VJ",
     "description": "6-inch IPS display runs 1920x1080 at 72% NTSC (100% SRGB) gamut with a pre-installed anti-reflective screen protector already applied. A slim touch bar handles zoom and scroll, with six side shortcut keys customizable per software.\n\nThe P06 battery-free stylus uses a hexagonal grip design with a digital eraser built into the tail end, plus eight replacement nibs included in the multi-function pen holder. XP-PEN backs it with a 1-year warranty and lifetime technical support, and registering the device unlocks discounted access to ArtRage 5 and other bundled software.",
     "specs": [
       "11.6in FHD, 72% NTSC (100% SRGB)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cPrr4RaJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3XGGK6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3XGGK6B",
     "description": "6-inch FHD screen targets zero-parallax drawing with 124% SRGB coverage, switchable across SRGB, Adobe RGB, and DCI-P3 color spaces. The battery-free stylus carries two programmable hot keys plus 16K-level pressure sensitivity and 60-degree tilt recognition.\n\nDual Type-C ports allow blind plug-in from either side, and a single full-featured USB-C cable connects computers, laptops, Android phones, and tablets directly.",
     "specs": [
       "11.6in FHD, 124% SRGB, zero-parallax",

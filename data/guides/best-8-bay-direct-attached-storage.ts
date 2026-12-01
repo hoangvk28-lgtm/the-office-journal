@@ -112,7 +112,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41my4UJmQ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC6BW78H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC6BW78H",
     "description": "9-inch fans and a DC 12V/20A power adapter sized for the higher combined draw of 8 simultaneously-spinning drives.\n\nCENMATE includes a specific troubleshooting note for this model: if one of the 8 drives is faulty, load and power on drives one at a time to isolate which bay has the problem, since a single failure can otherwise hide among 7 working drives. Daisy-chaining scales to a stated 480TB across 3 units.",
     "specs": [
       "8-bay, up to 160TB total",
@@ -139,7 +139,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KaheudN3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07MD2LNYX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07MD2LNYX",
     "description": "0 connection with UASP support, explicitly stating it does not support RAID or NAS functionality, individual disks only.\n\nA smart fan with a built-in thermal sensor runs in auto or manual mode across 3 speed levels, and independent power switches per drive let you power bays off individually. Steel housing helps dissipate heat efficiently while keeping the fan quiet.",
     "specs": [
       "8-bay, 2.5/3.5in, up to 24TB/drive",
@@ -166,7 +166,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41my4UJmQ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRTBGCCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRTBGCCR",
     "description": "9-inch fans, and 20A power adapter as the 5Gbps version.\n\nThe same single-drive-isolation troubleshooting method applies here for locating a faulty drive among 8, and the daisy-chain feature scales to the same stated 480TB across 3 chained units, with Thunderbolt 3/4 host compatibility via the USB Type-C interface.",
     "specs": [
       "8-bay, up to 10Gbps, 160TB total",
@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gqmu0HwSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHSPQGK8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHSPQGK8",
     "description": "5-inch SATA drives up to 24TB each with removable trays and independent per-drive power buttons.\n\nIt explicitly does not support RAID or NAS functionality, individual disks only, but a smart fan with a built-in thermal sensor runs across 3 auto/manual speed levels to keep 8 simultaneously-active drives cool.",
     "specs": [
       "8-bay, up to 40Gbps USB4",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31tqzxU-VlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3VYZDFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3VYZDFH",
     "description": "5-inch SATA 6Gb/s drives, positioned as plug-and-play DAS expansion for QNAP NAS units as well as Windows, macOS, and Ubuntu/Linux workstations.\n\nThe free QNAP JBOD Manager utility (or QTS/QuTS hero's Storage & Snapshots app when attached to a QNAP NAS) monitors drive health and manages JBOD configurations, giving genuine software-level visibility that generic third-party enclosures lack.",
     "specs": [
       "8-bay desktop, up to 10Gbps",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rmuqxnscL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y3WDHLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y3WDHLD",
     "description": "5-inch SATA bays gets a stable, independent connection up to 80TB total (4x20TB) over a single 10Gbps USB-C port.\n\nDrives ship empty and mount individually, JBOD-style, not hardware RAID. Tool-free trays, a locking key, a Kensington slot, and a 92mm active-cooling fan round out a build meant for 24/7 desk use, backed by a 1-year warranty extendable to 2 years.",
     "specs": [
       "4x 3.5in bays, 10Gbps USB-C",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ONkXRfq7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZHSK29B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZHSK29B",
     "description": "TerraMaster explicitly notes the D6-320 does not support RAID arrays, working only with individual disks. 2, Thunderbolt 3, and Thunderbolt 4 hosts.",
     "specs": [
       "6-bay, up to 132TB total",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wHCBQoDhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4QJZL6X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4QJZL6X",
     "description": "0 interface matched to SATA 6Gbps drives.\n\nA built-in 150W power supply avoids a bulky external adapter even with 4 high-consumption mechanical drives running simultaneously, and an 80mm silent cooling fan with front/rear vents handles sustained heat load. A tray-less design with an independent safety lock secures drives against accidental ejection.",
     "specs": [
       "4-bay RAID, 8 modes, up to 88TB",

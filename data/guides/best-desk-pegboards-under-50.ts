@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Jrc0iPkcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHVFZZXL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHVFZZXL",
     "description": "This kit's panels are made of high-quality steel with a powder-coated finish that resists scratches and cleans easily, a genuine durability upgrade over plastic panels at lower price tiers. Each 12 by 12 inch panel with 1/4 inch holes can combine up to 6 panels into a 72 by 12 inch or 36 by 24 inch pegboard wall, offering real scalability for a larger organization project.\n\nIts wide range of included accessories covers pegboard cups, boxes, and various hooks, and standard 1/8 inch and 1/4 inch hole compatibility with 1 inch spacing means any existing hooks and fittings you already own will work directly with this system.\n\nBest for buyers who want steel construction and standard hole compatibility for a scalable, expandable pegboard wall.",
     "specs": [
       "Steel, powder-coated, 12x12 in panels (scalable to 72x12 or 36x24)",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DgvkJawPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4YVR3YK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4YVR3YK",
     "description": "6 inches, bigger than the standard 11 by 11 inch panels found on many competitors, and it includes 20 accessories, more cost-effective than the maker's own earlier 16-accessory version. Its accessory package covers 4 containers, 2 shelves, a letter holder, 4 long hooks, 5 standard hooks, and 4 clips, a comprehensive mix.\n\nIts updated installation frame offers different mounting ways to suit various wall types, and the pegboard is rated to support a maximum load of 20 lbs when properly distributed across the panel.\n\nBest for buyers who want the largest individual panel size combined with the widest variety of included accessories.",
     "specs": [
       "4 panels, 12.6x12.6 in each, 20 accessories included",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4159H0T34aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHMZNFB8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHMZNFB8",
     "description": "8 inches come with a comprehensive accessory set including 10 small hooks, 4 large hooks, 2 long storage racks, 2 small square storage racks, and 2 photo clips, specifically designed with gamers in mind while remaining versatile for crafts, office supplies, or kitchen use. Made from durable ABS/HIPS material, it's built to withstand regular use.\n\nIts versatile application spans gaming setups, craft organization, and general office storage, making it a multi-purpose system despite its gaming-focused marketing, and it's specifically noted as a popular gift option for housewarmings or special occasions.\n\nBest for buyers who want a gaming-oriented accessory set that remains flexible enough for general office or craft use.",
     "specs": [
       "4 panels, 11.8x11.8 in each, ABS/HIPS material",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MYGQyCPSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ9G6F49?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ9G6F49",
     "description": "This remains a strong clamp-on option at this tier, attaching directly to a desk edge without damaging the surface or requiring any wall interaction. Its sturdy steel construction with a powder-coated finish provides strong load-bearing capacity, and included accessories cover a storage shelf, pin magnets, hooks, pen holders, and a headphone hook.\n\nBest for buyers who specifically want steel construction with clamp-on desk mounting rather than a wall-mounted kit.",
     "specs": [
       "Clamp-on desk mount, 16.5x12.6 in, steel construction",

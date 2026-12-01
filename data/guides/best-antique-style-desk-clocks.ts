@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+mFh63FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD",
     "description": "We're including this with a caveat upfront, it is marketed and styled as vintage rather than a true antique reproduction, but its gold finish and traditional analog mantel-clock shape are the closest old-world aesthetic match we found in verified listings. 1 inches it has real desk or shelf presence.\n\nWarmest, most old-world toned finish available in this research. On price, it comes in below Luxurious Marble Desk Clock on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.3 x 9.1 inch analog face",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41i8q0Okr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC",
     "description": "This hand-carved marble clock is explicitly described as a modern design, not an antique one, but its material and formal presence echo the kind of clock you'd find on a classic executive desk. We're including it as the closest material match to an antique-adjacent formal look rather than a literal styling match.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Hand carved marble construction",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/11bo03J0rOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00EZANSR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00EZANSR8",
     "description": "A rich black marble mantel clock in a round form, this piece leans into a classic, formal desk-clock silhouette that has more in common with a traditional mantel clock shape than a modern minimalist design. Like the pick above, it is not marketed as antique-styled, but the mantel-clock form itself reads more old-world than a flat digital or flip-clock face.\n\nOn the other side, Smaller research pool means limited alternatives to compare against. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Round black marble construction",

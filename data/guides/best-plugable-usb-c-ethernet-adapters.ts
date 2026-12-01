@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tsdq8yCLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B011DDXGVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B011DDXGVC",
     "description": "Positioned by Plugable as faster and more stable than most Wi-Fi networks, with straightforward setup requiring no downloads or installations.",
     "specs": [
       "Gigabit Ethernet, plug-and-play",
@@ -155,7 +155,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xtb5r+GfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084L4JL9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084L4JL9K",
     "description": "5Gbps-capable switches or routers, compatible with Cat 5e cabling or better.\n\nExplicitly supports IOS 17+ on iPhone 15 and 16/Pro/Pro Max alongside Windows, macOS, and ChromeOS. Backed by Plugable's 2-year coverage and lifetime North America-based support.",
     "specs": [
       "2.5Gbps, dual USB-C/USB-A connector",
@@ -183,7 +183,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FhV4XIAyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZYSGKS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZYSGKS6",
     "description": "5Gbps Ethernet with 100W USB-C Power Delivery passthrough for simultaneous charging and networking.\n\nWorks with Thunderbolt, USB4, and USB-C hosts running Windows 10+, M1-M5 and Neo MacBooks with macOS 11+, and ChromeOS, plus mobile devices like iPhone 15/16 Pro/Pro Max.",
     "specs": [
       "2.5Gbps + 100W PD passthrough",
@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HYwMDu-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY7T11DH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY7T11DH",
     "description": "0 and USB-C input ports on one adapter to solve port shortage on any host.\n\n0+ port, and a Cat6+ cable. Part of Plugable's low-cost Essentials series.",
     "specs": [
       "2.5Gbps via RTL8156BG chip",

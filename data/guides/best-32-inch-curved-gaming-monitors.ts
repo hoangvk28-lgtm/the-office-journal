@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VsKcYK+cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFBC2J25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFBC2J25",
     "description": "Samsung 32\" S3 (S39GD) Series FHD 100Hz Curved Monitor is our overall pick in this lineup. A truly immersive viewing experience. 1 the 100hz refresh rate reduces lag and motion blur so you don’t miss a thing in fast-paced moments.\n\nSet next to SANSUI 32 Inch Curved 240Hz Gaming Monitor High Refresh Rate, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Curved for enriched engagement",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LnKZhJNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH",
     "description": "SANSUI 32 Inch Curved 240Hz Gaming Monitor High Refresh Rate is the priciest pick in this lineup. 32 Inch curved 1500r gaming monitor, 240hz high refresh rate for gameplay. 240Hz refresh rate, full HD 1920*1080p resolution, 1ms mprt response time, built-in freesync technology, anti-flicker, low blue light.\n\n4 up to 240hz, earphone jack, no speakers built-in ends up being the detail that matters most for most buyers.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "32 Inch curved 1500r gaming monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tealiDUTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMC2FZFD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMC2FZFD",
     "description": "LG 32MR50C-B Curved Monitor 32-Inch FHD 100Hz AMD FreeSync OnScreen Control is a strong alternative worth comparing directly against the top pick. At 1920x1080 resolution, lg's curved full HD monitor features vibrant color and clarity. 100Hz refresh rate - the quick 100hz refresh rate assures streaming and even casual game play displays smoothly with reduced stuttering and motion blur.\n\nEasy viewing, comfortable reading - watch your monitor for longer periods of time, a detail worth checking closely before choosing between this and Samsung 32\" S3 (S39GD) Series FHD 100Hz Curved Monitor.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "At 1920x1080 resolution",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zxRMQC0aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD",
     "description": "Samsung 32\" Odyssey (G55C) Series QHD 1000R Curved Gaming Monitor, is a strong alternative worth comparing directly against the top pick. Your gaming world, more lifelike than ever. Experience the next level of heart-pounding gaming; vivid scenes wrap even more tightly around you with the 1000r curved display, filling your peripheral vision and drawing you right into the character's shoes.\n\nAgainst Samsung 32\" S3 (S39GD) Series FHD 100Hz Curved Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Boost your reality",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415D5Lo2V1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z66BHWW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z66BHWW",
     "description": "AOC C32G2ZE 32\" Curved Frameless Gaming Monitor is a strong alternative worth comparing directly against the top pick. Specific uses for product - gaming. 5ms smartresponse time (mprt) and 240hz super-high refresh rate to hit moving targets and get you ahead of the game by milliseconds.\n\nSamsung 32\" S3 (S39GD) Series FHD 100Hz Curved Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32-Inch (31.5\" viewable) aoc gaming monitor with 1920x1080",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ngsis1BaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWCC54F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWCC54F7",
     "description": "5ms HDR is a strong alternative worth comparing directly against the top pick. 5ms response time (mprt) for smooth and responsive gameplay. Covers over 120% of the srgb color space and boasts an 80,000,000:1 smartcontrast ratio, delivering vibrant and lifelike images with deeper blacks and brighter colors.\n\nSamsung 32\" S3 (S39GD) Series FHD 100Hz Curved Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive visuals",

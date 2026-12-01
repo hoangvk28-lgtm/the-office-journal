@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bXstrX4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD",
     "description": "Full-laminated construction combines the glass and screen directly, targeting virtually no parallax, and the FHD display covers 88% NTSC (Adobe RGB ≥91%, SRGB ≥123%) across a 178-degree viewing angle. Sixty degrees of tilt support means shading adjustments happen by tilting the pen, not fighting software settings.\n\nA single red dial handles zoom, brush size, and canvas flip in one control, positioned for natural drawing posture, backed by eight customizable shortcut keys. The battery-free stylus runs 16,384 pressure levels at a low initial activation force and 220 RPS report rate, with a multifunctional case doubling as a stand and holding eight replacement nibs.",
     "specs": [
       "13.3in full-laminated, 16,384 pressure",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RI5FTKpOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB1GCGXT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB1GCGXT",
     "description": "The 16-inch display uses a genuine 2560x1600 QHD resolution at a 16:10 aspect ratio with full lamination and anti-glare etched glass across a wide 178-degree angle.\n\nThe X3 Pro smart chip stylus delivers industry-first 16K pressure levels, doubling the still-common 8192 standard. A built-in foldable stand adjusts working posture directly, paired with a wireless shortcut remote and an X-Edge wrist rest specifically designed to reduce tension during long sessions.",
     "specs": [
       "16in QHD (2560x1600), 159% SRGB",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LyICuap1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJMJZTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJMJZTG2",
     "description": "5K WQXGA resolution (2560x1600) delivers sharp, detailed visuals backed by Wacom's mature Cintiq engineering. Pro Pen 3 offers 8192 pressure levels with tilt support, three shortcut keys, and a holder that mounts to either side of the display.\n\n99% DCI-P3 and 100% SRGB coverage at 8-bit color depth gives a wide, cinema-relevant gamut for digital art and design work. Built-in fold-out legs provide a 20-degree working angle out of the box, and USB-C connects to computers with DisplayPort Alt Mode or Thunderbolt 3/4 input directly.",
     "specs": [
       "16in QHD (2560x1600), Pro Pen 3",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Be1HsWNkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHQB6LH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHQB6LH6",
     "description": "3mm retraction, eliminating pen wobble and lag most users notice on cheaper stylus chips. A built-in magnetic design keeps the pen attached to the tablet, preventing loss.\n\n4-inch FHD display minimizing parallax to near zero. Two independent scroll wheels plus 8 shortcut keys handle brush size, zoom, and layer scrolling without reaching for a keyboard, and the S20 foldable stand ships included for ergonomic support.",
     "specs": [
       "15.4in FHD, 16,384 pressure, 2g activation",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412+PPmmfgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHN8GB51?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHN8GB51",
     "description": "0 delivers 16,384 pressure levels and 5080 LPI resolution for capturing the finest detail, backed by three side keys and a dust-proof grip. 709) across 178-degree viewing angles.\n\nA recessed Type-C port, deeper than standard, locks the cable securely and prevents accidental disconnects, a practical detail.",
     "specs": [
       "15.6in full-laminated, 120% SRGB",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Dchs-BVBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVXDN6F1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVXDN6F1",
     "description": "07 billion colors with strong color-space coverage across common standards, reducing the need for display calibration. Super AG Etching technology cuts screen reflections without the sparkle effect some anti-glare coatings introduce.\n\nThe seamless, button-free display keeps wrist movement natural in either landscape or portrait orientation, and a fanless metal backing dissipates heat silently. 67 pounds, single USB-C cable connectivity keeps setup simple, with an included protective case for the display and accessories.",
     "specs": [
       "16in 4K OLED, 1.07 billion colors",

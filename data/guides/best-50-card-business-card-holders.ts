@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MTJ2PzMfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T425CNW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T425CNW",
     "description": "Outus 2 Pcs Business Card Holder PU Leather is the top pick in this comparison. Business card holder can hold about 25-30 business cards ( according to the thickness of your cards) or other universal cards, large capacity to meet your need. With flip-top design, it also includes a built-in magnetic clasp that provides magnetic force to prevent cards from falling out.\n\nAgainst Uniclife 4 Pack Acrylic Business Card Holder for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Quality design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-WR1eRFaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZGVMN8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZGVMN8N",
     "description": "Uniclife 4 Pack Acrylic Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. 5 mm thick acrylic, the business card holder for desk combines sleek transparency with exceptional sturdiness. 6\" wide slot, the business card stand accommodates up to 50 standard business cards.\n\nOutus 2 Pcs Business Card Holder PU Leather lands in a similar spot overall, but the deciding factor between the two is from office to home and beyond, this business card organizer instantly elevates any tabletop.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Clear & robust acrylic",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wRXH7q7TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XCD4SHR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XCD4SHR",
     "description": "Wisdompro Business Card Organizer Book with 64 Card Slots is a strong alternative worth comparing directly against the top pick. Two more pages 14 small card cells for memory card like cf cards, tf cards - no need extra memory card case! Magnetic shut holder design, ensure the cards stay within the case will be completely protective.\n\nHeld up against Outus 2 Pcs Business Card Holder PU Leather, both cover the basics equally well, what actually separates them is holder is made of premium durable PU leather and heavy duty PVC.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Unique design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51utYL6KA-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074TZ9TS1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074TZ9TS1",
     "description": "MaxGear Business Card Holder Case is a strong alternative worth comparing directly against the top pick. Upgraded stitched construction for long-lasting use: unlike glued card holders that crack or split over time, maxgear business card holder features reinforced stitching for a tighter, more durable build. 7 inches stores business cards, id cards, and more.\n\nThis slim business card carrier fits comfortably in a shirt pocket, jacket, or handbag, which is the main thing that distinguishes this pick from Outus 2 Pcs Business Card Holder PU Leather.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Upgraded stitched construction for long-lasting use",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X+-c9NwML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8",
     "description": "MaxGear Business Card Holder is a strong alternative worth comparing directly against the top pick. 25 Business cards (depending on card thickness) or a small number of standard-sized cards. Crafted with a high-quality PU leather exterior and a durable stainless steel interior, offering a professional appearance with enhanced protection and long-lasting use.\n\nSet next to Outus 2 Pcs Business Card Holder PU Leather, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Slim & compact design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ffnrnxkKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Y1SPGVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Y1SPGVC",
     "description": "HSYMQ Acrylic Business Card Holder for Desk is the best-value option in this roundup, priced lowest without a real capability gap. Each business card holder can fit 40-50 cards, clear business card holder is ideal for creating an organized and professional desktop or countertop. For desk has extensive use.\n\nOutus 2 Pcs Business Card Holder PU Leather lands in a similar spot overall, but the deciding factor between the two is light weight, simple and elegant design.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Each business card holder can fit 40-50 cards",

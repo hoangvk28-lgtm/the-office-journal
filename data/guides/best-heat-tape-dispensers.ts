@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vuImv7rIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09872S4D7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09872S4D7",
     "description": "Red Heat Tape Dispenser is the strongest all-around choice here. With interchangeable 1\" core and 3\" core, use them for small tapes and big tapes at any time.\n\nAgainst LonXFan Large Heat Tape Dispenser Heavy Duty Heat Transfer Tape Dispense, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Desktop tape dispenser",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ofPdKK5OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3C1H5WZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3C1H5WZ",
     "description": "LonXFan Large Heat Tape Dispenser Heavy Duty Heat Transfer Tape Dispense is the priciest pick in this lineup. This set large heat tape dispenser including one heat tape dispenser for sublimation tapes, tape dispenser and 3pcs of 10mm x 33m (107ft) transparent blue heat tapes.\n\nSet next to Red Heat Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Package included",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EEWKPPSwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CCT5W77?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CCT5W77",
     "description": "Tape Dispenser, Heat Press Tape Dispenser, Holder Fits 1\" 3\" Core is a strong alternative worth comparing directly against the top pick. Allowed to do multi-task while dispensing tapes, you can easily use it with one hand while another hand holding the goods or doing other things. Weighted tape dispenser and full non-skid pad is firm enough to have a strong grip on the surface to allow you to cut off the tape safely and easily on desktop from different angles.\n\nAgainst Red Heat Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Tape dispenser",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HV1vlmAvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS",
     "description": "Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted is a strong alternative worth comparing directly against the top pick. 1\" Core and 3\" core fit both small tapes and also big roll tapes, our desktop tape dispenser is a handy item that can be placed anywhere. The desktop tape dispenser has a high quality blade to cut of the required length of tape easily and quickly.\n\nAgainst Red Heat Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "1\" Core and 3\" core fit both small tapes and also big roll tapes",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LP+3ckPAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z7NRTXV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z7NRTXV",
     "description": "IHOMECOOKER Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) is a low-cost pick that doesn't skip the essentials. It can be used to cut most tape andheat resistant tape. The tape can be cut quickly and cleanly.\n\nRed Heat Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Desktop tape dispenser size",

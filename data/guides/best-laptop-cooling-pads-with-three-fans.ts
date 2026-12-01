@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "This pad uses three fans described as ultra-quiet, paired with a metal mesh surface that gives the laptop a stable carrying surface as well as an airflow path. 6 to 17 inch laptops, which puts it a size class above most of the two-fan pads in this category.\n\nThree fans confirmed in the listing's own feature text. On price, it's actually priced above TECKNET Laptop Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\n6 to 17 inch laptops. On the other side, No stated DBA figure, only a general quiet claim.",
     "specs": [
       "Three ultra-quiet fans",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "This pad's own listing calls out a triple fan design with 3 powerful 110mm fans running at a stated 1200 RPM, pulling cool air in from the bottom. It is powered directly by the laptop's USB port with no external adapter needed, and a dedicated on/off switch controls the fans.\n\n6\"-17\" Laptop Cooler Cooling Pad.\n\nOn the other side, No stated DBA figure.",
     "specs": [
       "Three 110mm fans, 1200 RPM stated",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51rnNYYdEHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9P7NDJY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9P7NDJY",
     "description": "This pad's listing states three large, ultra-silent fans with a maximum fan noise around 40dB, a specific figure that is unusual in this category and lets you compare it directly against a real threshold. A simple wheel switch controls fan speed without needing to navigate multiple buttons.\n\nOn the other side, Sturdy ABS build is a step below the metal-frame pads in this category.",
     "specs": [
       "Three large ultra-silent fans, ~40dB stated",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vL4Y5ybYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3PZDLZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3PZDLZC",
     "description": "MUNBYN Bluetooth Thermal Label Printer is the strongest all-around choice here. Print ultra-clear at 72 pages/min, reducing errors and waste.\n\nWith munbyn thermal label printer, access 3,500+ elements, 2,000+ templates, and 80+ fonts, which is the main thing that distinguishes this pick from MUNBYN RealWriter 941 Bluetooth USB 4x6 Shipping Thermal Label Printer.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Save wisely with munbyn realwriter series",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WyIBuh94L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S48NHYS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S48NHYS",
     "description": "MUNBYN RealWriter 941 Bluetooth USB 4x6 Shipping Thermal Label Printer is the top-tier pick in this comparison. One minute to set up, money and time saver: 203dpi thermal label printer realwriter 941 is easy to work with windows, macos. Munbyn 4x6 label printer auto analyze and learn your label, bringing more convenience to your business.\n\nMUNBYN Bluetooth Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "One minute to set up, money and time saver",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OhIdJDqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD6YP7Y2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD6YP7Y2",
     "description": "MUNBYN 4x6 Thermal Printer Labels is a strong alternative worth comparing directly against the top pick. 4mm), thermal labels include 220 labels in a secure kraft carton. Ensure reliable delivery with munbyn 4x6 thermal labels: enjoy anti-jam and anti-wrinkle printing for clear barcodes, qr codes, and text, reducing the risk of misdelivery.\n\nMUNBYN Bluetooth Thermal Label Printer covers similar ground, though bpa (bisphenol a) is an industrial chemical is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Munbyn generic shipping series labels (gr)",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gWFoxSQfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08M3B6FXH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08M3B6FXH",
     "description": "MUNBYN 4\"x6\" Thermal Printer Label is a low-cost pick that doesn't skip the essentials. 15\"/80mm, shipping labels are waterproof, oil-proof, and scratch-proof, ensuring your packages arrive in condition, 220 labels/roll. Shipping labels 4x6 compatible with munbyn 130b, 941bp, 129b, 941u, 941ap, rw401ap, rw403b, rollo, jadens, nelko, pedoolo, 450, 5xl, or extra-large lw 1744907 1755120 1951462 and most thermal printers.\n\nMUNBYN Bluetooth Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4\" X 6\" (103 mm x 159 mm)",

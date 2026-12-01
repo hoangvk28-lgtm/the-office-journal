@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3121PRR4uFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074P76TBW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074P76TBW",
     "description": "VIVO Computer Mid-Tower Case is the top pick in this comparison. This cart features four caster wheels for smooth motion and convenient placement. High grade steel material makes the cart durable and keeps your computer secure.\n\nAgainst Liitrton Mobile CPU Stand Adjustable Computer Tower Stand Fits Most PC, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Easy mobility",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hxCzq3j0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9",
     "description": "Liitrton Mobile CPU Stand Adjustable Computer Tower Stand Fits Most PC is a strong alternative worth comparing directly against the top pick. The PC stand has four casters that can rotate 360 ​​degrees.\n\nAgainst VIVO Computer Mid-Tower Case, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Mobile cpu stand",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413pQoF8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL",
     "description": "ZUAVIALA Computer Tower Stand with Power Outlet is a strong alternative worth comparing directly against the top pick. Our PC stand with power outlet are made of strong, sturdy frames and solid metal construction.\n\nSet next to VIVO Computer Mid-Tower Case, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Sturdy and compact computer tower cart",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O90iJpE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919X8SZ7",
     "description": "YOSE Computer Tower Stand is the best-value option in this roundup, priced lowest without a real capability gap.\n\nVIVO Computer Mid-Tower Case is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "See full specifications on the product listing"
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DOiz9vjAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRDCFQ3K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRDCFQ3K",
     "description": "VIVO Large Computer Tower Desktop ATX-Case is a strong alternative worth comparing directly against the top pick. This cart features four caster wheels for smooth motion and convenient placement. High grade steel material makes the cart durable and keeps your computer secure.\n\nSet next to VIVO Computer Mid-Tower Case, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Easy mobility",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rQI+gi3lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D69W6H91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D69W6H91",
     "description": "JANE EYRE Computer Tower Stand is a strong alternative worth comparing directly against the top pick. Discover the well suited fit for your office with our 2-tier computer cpu stand for a business environment which offers ten distinct height adjustments. 5 wide, offering more space.\n\nSet next to VIVO Computer Mid-Tower Case, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "PC tower stands with charge station",

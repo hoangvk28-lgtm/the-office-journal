@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GmGFsDXtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085PQV5RW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085PQV5RW",
     "description": "The EX3300-24P is a renewed enterprise Juniper switch with 24 Gigabit PoE+ ports, representative of the kind of hardware most Juniper buyers on Amazon encounter, since new-in-box Juniper switches are rarely sold through this channel.\n\nBuyers should factor in that renewed enterprise gear typically requires Juniper's Junos licensing and support contracts to unlock full functionality and receive security patches, a real consideration beyond the hardware price.",
     "specs": [
       "24 Gigabit PoE+ ports, renewed",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31H-VoSWsxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085PN1SNB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085PN1SNB",
     "description": "The compact EX2300-C-12P packs 12 PoE+ ports plus SFP+ uplinks into Juniper's smaller EX2300 chassis, a renewed unit suited to smaller branch offices or homelab environments wanting genuine Junos OS capability without full rack-scale hardware.\n\nNo mounting kit is included with this listing, so buyers need to source their own rack ears or shelf if rack installation is required.",
     "specs": [
       "12 PoE+ ports + SFP+ uplinks, renewed",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qha9lhNKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09R3RDRGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09R3RDRGR",
     "description": "This renewed EX2300-48P scales Juniper's EX2300 line to 48 PoE ports, professionally inspected, tested, and cleaned by Amazon-qualified vendors before resale, with accessories that may not be original but are confirmed compatible.\n\nIt's positioned for larger branch or campus deployments already standardized on Junos OS, where the renewed price point makes expanding PoE port count meaningfully more affordable than buying new.",
     "specs": [
       "48 PoE ports, renewed",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PcOAIEEmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SN193Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SN193Q6",
     "description": "The EX4300-48P steps up to Juniper's EX4300 line with dual power supplies for redundancy, a real reliability feature for buyers running critical infrastructure where a single PSU failure shouldn't take the switch offline.\n\n2 pounds it's a substantial rack-mount unit, renewed and refurbished, aimed at data closets and small data centers rather than desk or home use.",
     "specs": [
       "48 PoE ports, dual PSU, renewed",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PNv+ns5VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGKJDPDH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGKJDPDH",
     "description": "The SRX320 is technically a security services gateway rather than a pure switch, combining 8 ports with firewall, VPN, and routing capability in a compact metal case, useful for buyers who need edge security alongside basic switching.\n\nAs a renewed unit it inherits Juniper's SRX-series software stack, meaning it needs the same licensing awareness as other renewed Juniper gear before assuming full feature access out of the box.",
     "specs": [
       "8-port security gateway, renewed",

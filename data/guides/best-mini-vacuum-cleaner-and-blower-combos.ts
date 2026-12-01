@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ALDoWmkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQ7Y5ZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQ7Y5ZC",
     "description": "Vacuum/Air Duster Super Power Mini Car Vacuum Cleaner 4-in-1 air Blower Gun is our overall pick in this lineup. Vacuum/air duster with 3 sets of suction tips and 3 sets of spray tips is well suited to cleaning electronics like pcs and keyboards, as well as for home, car, and outdoor use. Vacuum/air duste features cutting-edge brushless motor technology, reaching up to 80,000rpm and delivering 21,000pa of suction power.\n\nSide by side with 4 in 1 Cordless Handheld Car Vacuum, the real difference worth noting is this mini vacuum/air duste is compact and portable, and comfortable to hold.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Vacuum/air duster",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MPjgCu1wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HF1HSKKG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HF1HSKKG",
     "description": "4 in 1 Cordless Handheld Car Vacuum is a low-cost pick that doesn't skip the essentials. We're not just a portable vacuum cleaner but also a 4-in-1 multitool. Powerful motor of the hand held vacuum cleaner provides up to 15000pa of suction power.\n\nVacuum/Air Duster Super Power Mini Car Vacuum Cleaner 4-in-1 air Blower Gun is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "4-In-1 multifunctional car vacuum",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31L1MvmW6iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4LWWS3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4LWWS3L",
     "description": "Glowsky Compressed Air Duster& Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. The glowsky dual-purpose cleaning tool combines blowing and vacuuming functions as a cordless mini blower & vacuum cleaner. One dedicated to air blowing and another for vacuum suction.\n\nVacuum/Air Duster Super Power Mini Car Vacuum Cleaner 4-in-1 air Blower Gun is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Glowsky dual-purpose cleaning tool combines blowing and vacuuming functions",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kFr1WWgsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1N2Y3NR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1N2Y3NR",
     "description": "Handheld Vacuum Cleaner, 22000PA Powerful Suction Car Mini Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. An integrated digital screen shows the selected operating mode live, enabling straightforward adjustment to suit immediate cleaning requirements. This design offers improved longevity over standard filters while trapping fine particles.\n\nVacuum/Air Duster Super Power Mini Car Vacuum Cleaner 4-in-1 air Blower Gun is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "High-performance suction",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+tB-b0n-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2CFJNK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2CFJNK",
     "description": "Mecanto Car Vacuum Handheld Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. Mini vacuum cleaner equipped with HEPA filter, 4 suction nozzles, 2 nozzles. The vacuum cleaner is good at removing solid debris from exposed surfaces such as countertops, shelves, tiles and hardwood floors.\n\nVacuum/Air Duster Super Power Mini Car Vacuum Cleaner 4-in-1 air Blower Gun covers similar ground, though ergonomic handle, lightweight build, comfortable weight distribution, and portability is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Versatile functionality & multi-surface use",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dyzUQUgBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS82JZFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS82JZFQ",
     "description": "Yomile Mini Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. This mini car vacuum has a dual mode of blowing and sucking. This cordless car vacuum cleaner features an upgraded high-speed motor, providing powerful performance.\n\nSet next to Vacuum/Air Duster Super Power Mini Car Vacuum Cleaner 4-in-1 air Blower Gun, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "2-In-1 multifunctional mini vacuum cleaner",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Yt7rL5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQYTNNW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQYTNNW7",
     "description": "Fanttik Slim V8 APEX Cordless Car Vacuum & Air Duster is the priciest pick in this lineup. Fanttik v8 apex car vacuum cleaner cordless comes with multiple accessories to meet all your different needs. 10 Practical accessories: crevice nozzle and flexible hose can easily clean hard-to-reach corners, push-in brush for stubborn dust, multi-surface brush and pet brush suitable for picking up pet hair on fabric surfaces.\n\n5 hours, a detail worth checking closely before choosing between this and Vacuum/Air Duster Super Power Mini Car Vacuum Cleaner 4-in-1 air Blower Gun.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "4-In-1 multifunctional mini vacuum",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FatK-ZwfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWQMPP4C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWQMPP4C",
     "description": "KMM Handheld Car Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. The handheld car vacuum has a suction of 10,000pa and a high speed of 84,000rpm. The cordless hand held vacuum has both suction and blowing capabilities, not only to remove dust and debris, but also to inflate items.\n\nSet next to Vacuum/Air Duster Super Power Mini Car Vacuum Cleaner 4-in-1 air Blower Gun, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Handheld car vacuum has a suction",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ym8rDP2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHHBY6M3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHHBY6M3",
     "description": "Samstar 3 Tier White Letter Tray Paper Organizer with Handle is the top pick in this comparison. Also the paper tray comes with 2 metal bars to reinforce, which makes it more sturdy and much easier to assemble. 3 inch, which allows you can place the papers both vertically and horizontally.\n\n8 inches for each tray, which is the main thing that distinguishes this pick from Ballucci Paper Organizer.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "New updated handle design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ljvi64i5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D67X1X63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D67X1X63",
     "description": "Ballucci Paper Organizer is a strong alternative worth comparing directly against the top pick. Use this white paper organizer as a monitor riser or printer stand and utilize its 3 trays to sort your mail, papers, folders, letters, documents, card stock and more. Adjustable front loading shelves of this file organizer for desk can be removed to allow for storage of larger items likes books.\n\nHeld up against Samstar 3 Tier White Letter Tray Paper Organizer with Handle, both cover the basics equally well, what actually separates them is this office desk organizer is stackable.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Use this white paper organizer as a monitor riser",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eZXw635fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2939ZTG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2939ZTG",
     "description": "Lavatino 3-Tier Letter Tray Desk Organizer is a strong alternative worth comparing directly against the top pick. Maximize your desk space with lavatino’s vertical stacking design. Includes 2-piece adjustable slide tray with smooth glide mechanisms for one-handed operation.\n\nSamstar 3 Tier White Letter Tray Paper Organizer with Handle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Maximize your desk space with lavatino’s vertical stacking design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LrpBEmGcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0968JFXXT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0968JFXXT",
     "description": "DALTACK 3 Tier Letter Tray Paper Organizer with Sliding Mesh Trays Black is a strong alternative worth comparing directly against the top pick. Keep paperwork organized without crowding your desk. Designed for letter and a4 paper, folders, mail, bills, and notebooks, this paper organizer for desk keeps everyday documents visible and easy to reach.\n\nSamstar 3 Tier White Letter Tray Paper Organizer with Handle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Space-saving design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KtIHC5sIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHH2516W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHH2516W",
     "description": "Subekyu 3 Tier Paper Letter Tray Organizer for Desk is a strong alternative worth comparing directly against the top pick. 3 - Tier sorter storage and size: the letter tray organizer features a 3 - tier design. The mesh desktop file organizer can hold various items including paper, folders, books, bills, notebooks, etc.\n\nSamstar 3 Tier White Letter Tray Paper Organizer with Handle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "3 - Tier sorter storage and size",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51S4xSPgfiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSK67F8X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSK67F8X",
     "description": "DALTACK 3 Tier Paper Organizer for Desk is the most affordable pick here that still clears the capability floor for this category. The built-in top handle makes this paper organizer for desk easy to lift and reposition from one area to another. Designed to hold a4 paper, folders, mail, bills, notebooks, and more, this letter tray helps keep frequently used documents neatly arranged.\n\nSamstar 3 Tier White Letter Tray Paper Organizer with Handle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Easy to carry",

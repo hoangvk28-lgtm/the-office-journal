@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FO3FenTyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FDXDB3W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FDXDB3W",
     "description": "BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones is the top pick in this comparison. With over 10 years of experience in solar power banks, blavor has already gained the favor and trust of millions of global users. Leading USB c input output tech and wireless: the latest upgrade includes a USB-C output with 20w fast charging capability, which can charge your iphone 15 to 65% in just 30 minutes, and zero damage to your devices.\n\nSide by side with SOARAISE Solar Power Bank 48000mAh Wireless Portable Charger with 4 Cables, the real difference worth noting is the outer case is made of flame-retardant ABS and PC materials.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Brand-oriented and outdoor charger pro",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514lHXeH4+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4DLKXJB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4DLKXJB",
     "description": "SOARAISE Solar Power Bank 48000mAh Wireless Portable Charger with 4 Cables is a strong alternative worth comparing directly against the top pick. Upgraded high-efficiency 4 solar panels: equipped with 4 premium solar panels, this solar panel charger charges up to 5 times faster than standard single-panel chargers. No need for cumbersome cables, simply place your phone in the wireless charging pad and it gets quick charged immediately.\n\nBLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Upgraded high-efficiency 4 solar panels",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YPKn-mzoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1B4V2WL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1B4V2WL",
     "description": "Solar Power Bank 20000mAh with 4 Panels is a strong alternative worth comparing directly against the top pick. Equipped with a high-capacity 20000mAh lithium-polymer battery, this solar power bank can fully charge an iphone 17 over 4 times, an ipad pro 1-2 times, or a galaxy multiple times. Supports charging up to 5 devices at once.\n\nWith its ip67 rating, this power bank is fully waterproof, dustproof, and shockproof, a detail worth checking closely before choosing between this and BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "High-capacity 20000mAh lithium-polymer battery",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aTxJgUWWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3ZDV3BS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3ZDV3BS",
     "description": "BLASOUL Solar Power Bank, 49800mAh Wireless Portable Phone Charger is a strong alternative worth comparing directly against the top pick. 4 Built-in cables:solar power bank has 3 built-in output cables (ios, type-c, micro ) and 1 built-in input cable (USB-a). 49800mAh large capacity:equipped with 49800mAh high-quality, high-density lithium polymer battery, this solar power bank can charge your devices multiple times.\n\nSet next to BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "4 Built-in cables",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Ey75o-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6",
     "description": "Jackery Explorer 300 Portable Power Station, 292Wh is a strong alternative worth comparing directly against the top pick. 5 lbs, the explorer 300 delivers a robust 292wh capacity while remaining 17% lighter than the industry average. Versatile power for 6 devices: equipped with 2 ac outlets, a 100w USB-C pd port, 2 USB-a ports, and a 120w car port.\n\nBLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "At only 7.5 lbs",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K-32GkXhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH1RRFYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH1RRFYQ",
     "description": "Solar Charger Power Bank 20000mAh Portable Charger with 4 Built-in Cables is the most affordable pick here that still clears the capability floor for this category. This 20000mAh solar power bank uses an advanced aviation-grade smart chip to help protect battery health and support 1,500+ recharge cycles, while UL, fcc, ce, and rohs certifications add trusted safety. With ip65 waterproof, dustproof, and shockproof protection, this portable solar charger is built to handle rain, dirt, bumps, and active outdoor use.\n\nAgainst BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Durable power for everyday and outdoor use",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZqNckzWKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1WDZW7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1WDZW7G",
     "description": "Solar Charger Power Bank is a strong alternative worth comparing directly against the top pick. Built with a high-capacity li-polymer battery, this solar charger power bank keeps phones, tablets, earbuds, and other daily devices powered through camping, travel, road trips, and power outages. 0 fast charging up to help reduce waiting time, while the built-in wireless charger pad powers Qi-enabled phones without plugging in.\n\nSide by side with BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones, the real difference worth noting is share power with family, friends, or your own gear.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Built with a high-capacity li-polymer battery",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CDmOkUI6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2VDS45G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2VDS45G",
     "description": "0 Fast Charging Portable Charger is a strong alternative worth comparing directly against the top pick. Built with a high-density lithium polymer battery, this 36800mAh solar charger power bank provides dependable backup power for smartphones, tablets, earbuds and other USB devices. 1a output, this solar power bank helps compatible devices recharge faster and reduces waiting time.\n\nRecharge the portable solar charger through a USB power source for reliable everyday use, which is the main thing that distinguishes this pick from BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Built with a high-density lithium polymer battery",

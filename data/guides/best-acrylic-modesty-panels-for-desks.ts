@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Clo9cgEyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F2QXCQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F2QXCQP",
     "description": "Vari Acrylic Modesty Panel 60 is our overall pick in this lineup. Can be configured to provide privacy below or above the desktop. Easily add privacy to your standing desk or help define your workstation in an open office space.\n\n8 Inch Counter Desk Acrylic is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Flexible partition",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IFHiG1ZyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2KSWVXF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2KSWVXF",
     "description": "8 Inch Counter Desk Acrylic is a strong alternative worth comparing directly against the top pick. 8 \"w and carry the corresponding number of accessories. This privacy panels can effectively reduce noise, while the frosted design also transmits light, keeping the space bright and increasing its aesthetics without affecting privacy.\n\nAgainst Vari Acrylic Modesty Panel 60, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Set combination",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cCK060ipL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYL3PYZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYL3PYZS",
     "description": "OBEX Table Mounted Modesty Panel Acrylic Desk Privacy Panel & Barrier is a strong alternative worth comparing directly against the top pick. Add some privacy and a barrier beneath your workspace with the obex modesty panel. Made with high-quality 1/4\" thick acrylic and anodized aluminum brackets, the modesty panel is constructed to fit any desk and not only provide privacy but also hide pesky chords and improve productivity.\n\nVari Acrylic Modesty Panel 60 lands in a similar spot overall, but the deciding factor between the two is don't worry about a difficult setup with the privacy shields.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Privacy modesty panel",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21QyG-SUpQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRXWY79T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRXWY79T",
     "description": "Dual Frosted Acrylic Desk Privacy Panels 24x18 inch is a strong alternative worth comparing directly against the top pick. This pack of 2 frosted acrylic desk dividers (24x18 inches each) creates visual privacy in shared workspaces. Students can use these desk privacy panels to create personal study carrels during tests or focused study sessions.\n\nWeighing this against Vari Acrylic Modesty Panel 60, place panels on both sides of your workstation or double them up as a single 48-inch back divider ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "For open office & cubicle workers",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21sKnkyXg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQTK8LN3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQTK8LN3",
     "description": "8W'' Office Partitions is a strong alternative worth comparing directly against the top pick. The clamps can be firmly attached to a tabletop with a thickness of 1/2 \"(12mm) -2\" (52mm). Our acrylic desktop partitions are made of high-quality frosted acrylic, and the clamps are made of high-strength alloy steel.\n\nAgainst Vari Acrylic Modesty Panel 60, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Desk divider set",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KisknYPqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2KWV5V9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2KWV5V9",
     "description": "Nisorpa 4Pcs Acrylic Desk Divider Privacy Panels is a strong alternative worth comparing directly against the top pick. 4 panels can be easily installed and removed. This white desktop screen material is frosted acrylic.\n\nVari Acrylic Modesty Panel 60 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "24\"Lx 16 \"h",

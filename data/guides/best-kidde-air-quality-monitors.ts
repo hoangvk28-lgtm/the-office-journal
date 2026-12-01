@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XmNQrN3GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C44DF63C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C44DF63C",
     "description": "Kidde Smart Smoke Detector & Indoor Air is our overall pick in this lineup. 2-In-1 detection - smoke detector & indoor air quality monitor combo alerts you to both smoke & indoor air quality hazards, in a single device. Monitors harmful chemicals known as total volatile organic compounds (tvocs) that come from cleaning products & paint, also monitors humidity.\n\nWeighing this against Kidde Carbon Monoxide Detector, compatible with amazon alexa, google home, iphone, & android smart devices ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Industry first",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ilgd8pPKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1C86M5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1C86M5S",
     "description": "Kidde Carbon Monoxide Detector is the most affordable pick here that still clears the capability floor for this category. Detector plug-in operates on 120v ac with 2 aa backup batteries (included) for detection during outages; rotating plug fits vertical or horizontal outlets; includes power surge immunity to help maintain performance. Compact carbon monoxide detector is suitable for use at home or for travel; lightweight design allows you to take it on the go to use in hotels or vacation rentals when detection is needed away from home.\n\nKidde Smart Smoke Detector & Indoor Air is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Detects carbon monoxide",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31inVdY76AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT1MS1D1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT1MS1D1",
     "description": "Kidde Carbon Monoxide + Explosive Gas is a strong alternative worth comparing directly against the top pick. Easy installation - simply plug-in to a standard, 120v outlet in your home. 9-Volt battery backup provides protection during a power outage.\n\nKidde Smart Smoke Detector & Indoor Air lands in a similar spot overall, but the deciding factor between the two is 85-Decibel alarm announces when carbon monoxide or explosive gas is detected.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Easy installation - simply plug-in to a standard",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qfZxwlglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3",
     "description": "Amazon Smart Air Quality Monitor is a strong alternative worth comparing directly against the top pick. An alexa air quality monitor that makes it easy to understand what’s in your indoor air. 5), volatile organic compounds (vocs), carbon monoxide (co), humidity, and temperature.\n\nAgainst Kidde Smart Smoke Detector & Indoor Air, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Alexa air quality monitor that makes it easy to understand what’s in your indoor air",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jwjC7n3xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7JVW1TZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7JVW1TZ",
     "description": "Kidde Hardwired Kidde App Enabled Smart Smoke and Carbon Monoxide Detector is a strong alternative worth comparing directly against the top pick. Alerts you to both smoke & co. Enhanced sensing technology reduces false alarms often caused by cooking*.\n\nGet mobile alerts for every hardwired alarm in your home by adding just one kidde smart alarm**, a detail worth checking closely before choosing between this and Kidde Smart Smoke Detector & Indoor Air.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Double the detection",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cuTF2tiBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP3MM8W4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP3MM8W4",
     "description": "Kidde Smart Smoke & CO Detector with Ring is a strong alternative worth comparing directly against the top pick. Alerts you to both smoke and carbon monoxide (co). Home or away, get smoke, co or low battery warnings (no subscription required).\n\nOptional ring subscription (sold separately) with 24/7 smoke and co monitoring for $5/month, which is the main thing that distinguishes this pick from Kidde Smart Smoke Detector & Indoor Air.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Real-time ring app notifications",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uaexUgyzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1CRBH9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1CRBH9K",
     "description": "Kidde Smart CO Detector + Indoor Air Quality is a strong alternative worth comparing directly against the top pick. 4 ghz wi-fi; sounds a loud 85-DB alarm when co is detected.\n\nKidde Smart Smoke Detector & Indoor Air is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Air quality insights",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ufVWEcG9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZQFGG64?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZQFGG64",
     "description": "Kidde Smart Carbon Monoxide Detector & Indoor Air Quality Monitor is a strong alternative worth comparing directly against the top pick. 2-In-1 detection - carbon monoxide detector & indoor air quality monitor combo alerts you to both co & indoor air quality hazards, in a single device. Voice alarm announces the hazard type when detected: “warning carbon monoxide” = co gas, or \"replace alarm\" when the unit has come to its end of life span.\n\nThe gap between this and Kidde Smart Smoke Detector & Indoor Air isn't in the essentials, it shows up in download the kidde app, scan the qr code on the back of the co alarm, & plug into a standard outlet.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Industry first",

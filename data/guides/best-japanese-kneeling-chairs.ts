@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XrKY3QGdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSYPT8NR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSYPT8NR",
     "description": "Easyego Kneeling Chair Ergonomic Posture Chair is the strongest all-around choice here. It can be tailored to individual height is indeed beneficial for providing personalized comfort and support. The obtuse angle of the seat on kneeling chair ergonomic for office encourages a more natural and open posture.\n\nNYPOT Ergonomic Kneeling Chair with Adjustable Seats covers similar ground, though it engagement of the core muscles helps to relieve pressure, also promotes better stability is what tips the choice one way or the other.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Angle adjustment",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cNkS0WQtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B34LSDVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B34LSDVY",
     "description": "NYPOT Ergonomic Kneeling Chair with Adjustable Seats is the premium option here, positioned above the rest on price. The ergonomic cushioned seat adjusts smoothly to fit a wide range of user heights and helps you maintain a comfortable sitting posture. This ergonomic kneeling chair encourages a more upright sitting position by helping you distribute weight between your hips and legs.\n\nThe gap between this and Easyego Kneeling Chair Ergonomic Posture Chair isn't in the essentials, it shows up in this kneeling office chair features a gentle rocking motion that helps shift pressure points and reduces stiffness from long sitting sessions.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Adjustable height",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QPpbgar7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CF452XL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CF452XL",
     "description": "Florensi Folding Bamboo Meditation Chair 18 x 7 x 6 in Grey Kneeling Bench is a strong alternative worth comparing directly against the top pick. Elevate your meditation experience with the florensi bamboo folding meditation bench. Enhance your posture and muscle strength with this kneeling meditation bench.\n\nEasyego Kneeling Chair Ergonomic Posture Chair covers similar ground, though easily fit this portable kneel on bench into any travel bag for meditation on the go is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Elevate your meditation experience with the florensi bamboo folding",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X+W5t-qpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVFCXKBB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVFCXKBB",
     "description": "TinyHaven Ergonomic Kneeling Chair with Wooden Frame is a strong alternative worth comparing directly against the top pick. This kneeling chair with 24 adjustable angle combinations, which can be customized to individual height, offering personalized comfort and support. The ergonomic kneeling chair’s obtuse seat angle promotes a natural, open posture.\n\nEasyego Kneeling Chair Ergonomic Posture Chair covers similar ground, though built for durability and comfort, this ergonomic office chair features a sturdy solid wood frame, supports up to 250 lbs, and is easy to assemble is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Multiple angle adjustment",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QQMRRiOoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXWHXBT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXWHXBT5",
     "description": "Estleys Bamboo Meditation Bench is a low-cost pick that doesn't skip the essentials. Natural bamboo & 2in thick cushion: now with a plush 5cm/2in thick cushion for enhanced comfort, this meditation bench is built from 100% sustainable bamboo and protected by a machine-washable velvet cover case. Crafted with a focus on comfort, our kneeling meditation bench follows an ergonomic angle (approximately 5° forward) to naturally align your spine and ease pressure on your legs.\n\nNewly reinforced upgraded hinges bid farewell to breakage; folding meditation bench is stable without wobbling, heavy-duty and reassuring, a detail worth checking closely before choosing between this and Easyego Kneeling Chair Ergonomic Posture Chair.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Natural bamboo & 2in thick cushion",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jg6uIesaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RWVWCZG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RWVWCZG",
     "description": "Mindful Modern Folding Meditation Bench is a strong alternative worth comparing directly against the top pick. Sitting on our folding meditation bench helps reduce your body stress, and align the pelvis and spine. Sturdy construction of the meditation chair and secure locking magnetic hinges provide a stable bench.\n\nThis yoga stool is made of 100% sustainable bamboo with a durable, machine-washable cotton case for extra protection, which is the main thing that distinguishes this pick from Easyego Kneeling Chair Ergonomic Posture Chair.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Sitting on our folding meditation bench helps",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gC-JHM0BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZNTNS8P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZNTNS8P",
     "description": "Adjustable Kneeling Chair is a strong alternative worth comparing directly against the top pick. The customizable seat cushion ensures it fits any sitting angle. Rather than the standard chair's 90° trunk/thigh angle, the kneeling chair provides a 120° trunk/thigh angle.\n\nThe unique modern design and riding style can replace any traditional seat, a detail worth checking closely before choosing between this and Easyego Kneeling Chair Ergonomic Posture Chair.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Customizable kneeling chair",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n31uMv+8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089K5ZVVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089K5ZVVR",
     "description": "Luxton Home Ergonomic Kneeling Chair with Extra Padding is a strong alternative worth comparing directly against the top pick. Struggling with back pain and poor posture? Boasting a durable build, this knee chair can be used for working, studying, gaming or reading for many years to come.\n\nEasyego Kneeling Chair Ergonomic Posture Chair lands in a similar spot overall, but the deciding factor between the two is love the soothing effect of rocking chairs?.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Struggling with back pain and poor posture",

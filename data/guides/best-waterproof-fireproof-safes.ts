@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XTyTneoXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JQ753YQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JQ753YQ",
     "description": "UL Classified for a full hour at 1700°F, this safe is also ETL verified to survive a 15-foot fall during a fire and remain closed, a specific structural-integrity test beyond just heat resistance. It's separately ETL verified for 24 hours in up to 8 inches of water.\n\n05 cu ft interior organized.",
     "specs": [
       "2.05 cu ft, UL 1hr at 1700°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WUsrhDxML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM",
     "description": "A flush-mounted lid design distinguishes this from SentrySafe's other small chests, sealing tighter against both fire and water intrusion. It's classified to protect documents, valuables, and digital media like CDs, DVDs, hard drives, and memory sticks together.\n\nThe privacy key lock and carrying handle keep this in the same portable-chest category as SentrySafe's other small units, and the dark gray finish is a genuine color alternative to the brand's more common black.",
     "specs": [
       "0.28 cu ft, flush-mounted lid design",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "This box pairs UL fire classification with genuine ETL water-submersion verification, addressing both hazards a home emergency can bring rather than fire alone. The spacious interior specifically fits hanging file folders for passports, birth certificates, and insurance records.\n\nA durable key lock with two included keys secures the lid during a fire event, and the compact footprint is designed to slide into closets or under desks while remaining portable enough to relocate quickly.",
     "specs": [
       "UL 1/2hr fire rating, ETL water-submersion verified",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gfxh9Tn1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLLZ9Q21?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLLZ9Q21",
     "description": "2\" diameter) gives this genuine pry resistance, backed by a separate bundled fireproof/waterproof document bag for double protection of small items.\n\nA dual alarm system triggers a 70-decibel alert after three wrong passcode attempts or a forceful breach, and 2 removable shelves plus built-in hooks organize the interior, with an LED sensor light and custom carpet lining for scratch protection.",
     "specs": [
       "2.0 cu ft, 4x 1.2in live-locking bolts",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZHOze0arL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQ8LPBV7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQ8LPBV7",
     "description": "UL Classified for a full hour at 1700°F and ETL verified for water resistance up to 5 inches for 24 hours even while bolted down, this SentrySafe model uses a dial combination lock with an override key for backup access.\n\n81 cu ft interior it's a full-featured mid-size home or office safe.",
     "specs": [
       "0.81 cu ft, 55 lbs, UL 1hr at 1700°F",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4184snfls2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078F5YFC5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078F5YFC5",
     "description": "UL classified for 30 minutes at 1550°F with separate ETL water-submersion verification extending to a notably long 72 hours, this SentrySafe is specifically designed for documents and hanging file folders rather than general valuables.\n\nA programmable digital lock adds personalization over a fixed-code design, and the charcoal gray finish is a distinct color option from SentrySafe's more common black and medium-gray models.",
     "specs": [
       "30-min UL rating at 1550°F",

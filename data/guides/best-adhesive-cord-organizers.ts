@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O2vlYWoLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNSYPZBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNSYPZBQ",
     "description": "Flezoo 12PCS Black Adhesive Cable Clips Cord Organizer for Wire Management is our overall pick in this lineup. The product includes a total of 12 packs of black cable clips. Our adhesive cable clips are well-designed and can firmly adhere to various surfaces such as wood, wall, plastic, glass, metal, or rubber.\n\nWeighing this against OHill 16PCS Black Cable Clips, simply peel off the protective film from the cable holder and apply it to the desired surface ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Packaging instructions",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ujmUjpxzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071FXZBMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071FXZBMV",
     "description": "OHill 16PCS Black Cable Clips is a strong alternative worth comparing directly against the top pick. Our cable clips work as a multi-purpose cord organizer and wire holder for desk, nightstand, car, and kitchen cable management. These cable holders for cords feature premium self-adhesive backing that sticks firmly as desk cord holders or wall wire clips without leaving residue.\n\nAgainst Flezoo 12PCS Black Adhesive Cable Clips Cord Organizer for Wire Management, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Versatile cord organizer",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41igESYFEiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1YL7C2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1YL7C2T",
     "description": "Cable Management Under Desk is a strong alternative worth comparing directly against the top pick. Tired of tangled cables under your desk? The flexible segmented design allows easy adjustments without removing the entire unit, making installation hassle-free.\n\nSet next to Flezoo 12PCS Black Adhesive Cable Clips Cord Organizer for Wire Management, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Under-desk cable management",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fia1skfnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7XN9JJ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7XN9JJ7",
     "description": "Daisyhome 6PCS Cord Organizer for Appliances is a strong alternative worth comparing directly against the top pick. Our appliance cord organizer features a 70% wider adhesive area with nano tape for super stickiness. This cord wrapper for appliances is well suited to organizing the messy wires of small kitchen appliances.\n\nFlezoo 12PCS Black Adhesive Cable Clips Cord Organizer for Wire Management lands in a similar spot overall, but the deciding factor between the two is this cord holder for appliances is easy to use.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Double-upgraded design for maximum hold",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MHdY3ncDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBVCL44N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBVCL44N",
     "description": "Lamicall 8 Pack Cord Organizer is a strong alternative worth comparing directly against the top pick. Our cord holder clips feature an innovative spring open-close mechanism, combine with the unique design of the spring's 60° rotation shaft and thoughtful angled opening. Unlike ordinary 3m adhesive tapes, our cable holder organizer utilizes the stronger acrylic adhesive.\n\n55\", 3g, a detail worth checking closely before choosing between this and Flezoo 12PCS Black Adhesive Cable Clips Cord Organizer for Wire Management.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "1S spring-lock design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dUxv8gQhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7",
     "description": "9 Pack Cord Organizer Magnetic Cable Clips Adhesive Wire Management 1s Lock is a strong alternative worth comparing directly against the top pick. Secure magnetic grasp opening and closing allow easy cord in, and powerful magnetic lock the organizer firmly to hold any charging head without falling off, more convenient to pull the cables out for smoothly using. Please clean the desired surface with rubbing alcohol (not household cleaners) before sticking, keep pressing for 30 seconds to enhance the adhesion of the sticky pad.\n\nSet next to Flezoo 12PCS Black Adhesive Cable Clips Cord Organizer for Wire Management, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Keeping all cords organized",

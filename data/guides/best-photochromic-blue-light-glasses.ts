@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HY55jpV+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5M578YT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5M578YT",
     "description": "ANDWOOD Photochromic Sunglasses for Men Women UV Protection Blue Light Blocking is our overall pick in this lineup. Andwood blue light photochromic glasses for men alleviates visual fatigue and discomfort from long periods of web surfing, gaming and working under fluorescent lights. This men's photochromism blue blocker glasses is made light weight plastic frame with anti-blue light polycarbonate lenslens, spring hinge provide you comfort fit.\n\nSet next to Joopin Grey Square Photochromic Glasses Anti Blue Light & UV Protection, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Andwood photochromic sunglasses lens will change from clear",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-ml8SMQYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DX8SLQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DX8SLQ",
     "description": "Joopin Grey Square Photochromic Glasses Anti Blue Light & UV Protection is a strong alternative worth comparing directly against the top pick. No more squinting: you step out of the subway and the sun hits you like a flashbang. Your eyes are begging for this: let's be real - you're glued to a monitor all day, plus your phone, plus your ipad.\n\nLightweight PC lenses and a featherlight frame - you'll forget you're wearing them, a detail worth checking closely before choosing between this and ANDWOOD Photochromic Sunglasses for Men Women UV Protection Blue Light Blocking.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "No more squinting: you step out of the subway",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31biyXogGeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DGJHLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DGJHLY",
     "description": "Joopin Black Square Photochromic Glasses Blue Light Blocking UV Protection is a strong alternative worth comparing directly against the top pick. No more squinting: you step out of the subway and the sun hits you like a flashbang. Your eyes are begging for this: let's be real - you're glued to a monitor all day, plus your phone, plus your ipad.\n\nHeld up against ANDWOOD Photochromic Sunglasses for Men Women UV Protection Blue Light Blocking, both cover the basics equally well, what actually separates them is lightweight PC lenses and a featherlight frame - you'll forget you're wearing them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "No more squinting: you step out of the subway",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Th66k1a0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLLH8PVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLLH8PVX",
     "description": "ANDWOOD Photochromic Sunglasses for Women Men UV Protection Blue Light Blocking is a strong alternative worth comparing directly against the top pick. Andwood blue light photochromic glasses for women men alleviates visual fatigue and discomfort from long periods of web surfing, gaming and working under fluorescent lights. This women's photochromism blue blocker glasses is made light weight plastic frame with anti-blue light polycarbonate lens, spring hinge provide you comfort fit.\n\nSet next to ANDWOOD Photochromic Sunglasses for Men Women UV Protection Blue Light Blocking, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Andwood photochromic sunglasses lens will change from clear",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318lwKuRVqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZSFGQ5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZSFGQ5Q",
     "description": "MIRYEA Blue Light Blocking Computer Glasses Photochromic Polarized UV is the priciest pick in this lineup. Anti-blue light glasses which block harsh blue light anti harmful blue ray, provide all-day protection, against the detrimental effect high energy visible blue light and uv400. This magical photochromic lens automatically sense the intensity of light changes, absorbs the ultraviolet rays, the stronger the light, the darker the color of the lens is.\n\nAgainst ANDWOOD Photochromic Sunglasses for Men Women UV Protection Blue Light Blocking, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "More health & professional blue light glasses",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+58z2+boL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT2R9GP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT2R9GP7",
     "description": "FEISEDY Photochromic Blue Light Blocking Glasses Fashion Women Men B1238 is a strong alternative worth comparing directly against the top pick. Photochromic glasses auto-darken in sunlight, revert clear indoors, adapting to sunny or cloudy weather. Blue light blocking glasses are ideal for people who spend lots of time on screens, helping to improve your entire screen-viewing experience.\n\nSet next to ANDWOOD Photochromic Sunglasses for Men Women UV Protection Blue Light Blocking, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Dual-purpose transition lenses",

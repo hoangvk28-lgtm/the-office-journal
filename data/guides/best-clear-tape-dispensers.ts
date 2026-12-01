@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SJVxiPUsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRN4H1T9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRN4H1T9",
     "description": "BOMEI PACK Tape Dispensers Desk is the top pick in this comparison. 16inch in height, core is 1inch. Small size desk tape dispensers save desk area, easy to carry and use.\n\n6 YDs Heavy Duty Packing Tape with Dispenser, total 1pack desktop tape dispenser plus 12rolls clear tape refills rolls ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Transparent tape holder size is 4.72inch in length",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ozlL5DakL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGZNL6PC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGZNL6PC",
     "description": "6 YDs Heavy Duty Packing Tape with Dispenser is a strong alternative worth comparing directly against the top pick. Made of thick and strong bopp material, the clear tape roll with high-tensile strength unwinds easily and smoothly without silvering or splitting. Cristal clear packing tape gives your package a neat and professional look and allows you to read the barcodes or other information on the boxes.\n\nSet next to BOMEI PACK Tape Dispensers Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Strong & durable bond for securely sealed",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rJ7nItp3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCV47QMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCV47QMX",
     "description": "JEFURE Transparent Acrylic Tape Dispenser is a strong alternative worth comparing directly against the top pick. 44 inches, which fits standard 1 inch tape refill rolls. Acrylic desktop tape dispenser features fixed small sharp serrated blade, which is easy to cut tape, no rusting, and safe.\n\n47 oz is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Standard size",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RqHtoHETL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFGGNLC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFGGNLC8",
     "description": "JEFURE 24 Pcs Transparent Tape with Dispenser is the premium option here, positioned above the rest on price. Shape cutting blade lasts for years and tape dispenser won't be damaged or corroded.\n\nHeld up against BOMEI PACK Tape Dispensers Desk, both cover the basics equally well, what actually separates them is clear tape is smooth, tear resistance, which is easily handled and applied.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Valuable packing",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gh7ZAWRfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G",
     "description": "Scotch Magic Tape with Scotch Desktop Dispenser is a strong alternative worth comparing directly against the top pick. Rolls of scotch magic tape and tape dispenser mends rips and tears acquired during the holidays securely, permanently and invisibly. Clear tape that gives you a strong, secure and permanent seal using trusted 3m adhesive technology.\n\nBOMEI PACK Tape Dispensers Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Invisible tape",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is the best-value option in this roundup, priced lowest without a real capability gap. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nReplaceable core hub holds up to 1 in, which is the main thing that distinguishes this pick from BOMEI PACK Tape Dispensers Desk.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Classic tape dispenser",

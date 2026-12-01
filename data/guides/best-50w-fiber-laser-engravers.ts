@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FlBcJdX7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083XKPLVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083XKPLVP",
     "description": "Jpt lp+ series; repetition rate frequency: 1-600khz; pulse duration: 200ns.\n\nIt doesn't stop there either. Fiber laser marking machine can work on all metals such as aluminum,stainless steel, brass, copper etc. 002mm; high-rate of electrical-optical conversion: up to 70%. That combination alone makes it worth a second look.",
     "specs": [
       "50w fiber laser marking machine equipped jpt laser source and dia.80mm",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kCzyc1JAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084GHKWT6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084GHKWT6",
     "description": "What sold us on US Stock 50W JPT Fiber Laser Marking Machine Fiber Laser Engraver is simple.\n\nIt doesn't stop there either. Output power adjustment range 10%-100%; high-rate of electrical-optical conversion: up to 70%; imported laser scanning system makes the marking speed up to 7m/s. That combination alone makes it worth a second look.",
     "specs": [
       "Class 1 laser output power 0.39mw; model number: sfx-50gs; power: 50w+marking",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dzy1ealFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW8HMPR7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW8HMPR7",
     "description": "Dig into the spec sheet and ComMarker B4 50W Fiber Laser Engraver,LightBurn Compatible Laser Engraving holds up. 110v，50w max laser source,2 in 1 desktop and handheld fiber laser marking machine,support lightburn and ezcad2(we provide), support rotary. Commarker fiber laser engraver can engrave stainless steel, aluminum, gold, silver, alloy，copper，metal, jewelry, pen,tag,tumblers,etc.\n\nIt doesn't stop there either. That combination alone makes it worth a second look.",
     "specs": [
       "110v，50w max laser source,2 in 1 desktop and handheld fiber laser",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VG51E28pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4VJY2RB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4VJY2RB",
     "description": "What sold us on WTTTOOLS Fiber Laser Engraver 50W PRO Laser Marking Machine Battery/AC Handheld is simple. Wtttools 50w pro handheld laser engraver features an od4+ protective cover, built-in fan, and optional distance-sensing or electromagnetic models for safer, high-precision marking. The upgraded handheld laser engraver features a strong magnetic base that firmly to metal surfaces for stable, low-vibration marking.\n\nOn top of that, The pro protective cover of the laser marking machine provides od4+ laser protection to shield your eyes. The handheld laser marker features an 8-inch touchscreen that allows easy editing and quick parameter adjustment, making operation more intuitive and efficient. A strong contender once you look past the headline spec.",
     "specs": [
       "Wtttools 50w pro handheld laser engraver features an od4+ protective cover,",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CsDfbUjxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWMWDCF3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWMWDCF3",
     "description": "39mW) Laser Marking Machine doesn't just check boxes. Wtttools handheld laser engraver, with high quality max laser source and smart design which is convenient for marking. This laser engraver is embed with a 216wh removable battery which can be used cordless and engrave from various angles.\n\n05m³, and there is a host handle at the machine which is easy to carry and do not limit by the space. Wide applications-the handheld laser marker machine engrave many materials, including metal and non-metal materials, such as gold, silver, copper steel, paper, plastic, leather, etc. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Wtttools handheld laser engraver, with high quality max laser source",

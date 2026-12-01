@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM",
     "description": "50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech is our overall pick in this lineup. Our cable sleeving protects and prolongs the life of wires.\n\nSet next to 25ft - 1 inch PET Expandable Braided Sleeving, Black, Alex Tech Braided Cable, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Black",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073YLYBJF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073YLYBJF",
     "description": "25ft - 1 inch PET Expandable Braided Sleeving, Black, Alex Tech Braided Cable is a strong alternative worth comparing directly against the top pick. Our cable sleeving protects and prolongs the life of wires.\n\nAgainst 50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Operating temp (degree f.):-103",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kTYIOIYBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K1X2XKC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K1X2XKC",
     "description": "Keco 100ft, 1 inch PET Expandable Braided Cable Sleeve, Wire Sleeving is a strong alternative worth comparing directly against the top pick. Our braided cable sleeve greatly protects and prolongs the life of wires. Cut wire sleeving with a hot knife to prevent fraying, if a hot knife is not available, make sure to sear the edges with another heat source (for example: use the flame from a lighter).\n\n50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Braided cable sleeve greatly protects and prolongs the life of wires",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074GPHW6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074GPHW6B",
     "description": "100ft - 1 inch PET Expandable Braided Sleeving, Black, Alex Tech Braided is a strong alternative worth comparing directly against the top pick. Our cable sleeving protects and prolongs the life of wires.\n\nAgainst 50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Operating temp (degree f.):-103",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SKPbwIN2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P2WBM6W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P2WBM6W",
     "description": "30ft PET Expandable Sleeving Wire Cable Sleeve (1/2\", Green& Black) is the most affordable pick here that still clears the capability floor for this category. Made from pet anti-stretch, anti-friction, fire-resistant, flexible, not reflected with gasoline, chemical or cleaning. 3\" diameter expands up to 150%.\n\nWeighing this against 50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech, good protection of various cables, data cables and hoses ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Made from pet anti-stretch",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51m+I3a2zXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6YLMR18?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6YLMR18",
     "description": "132 ft Expandable Braided Cable Sleeve Wire Loom PET Wiring Sleeving is the priciest pick in this lineup. Includes 4 popular sizes in one convenient set (1/4\", 3/8\", 1/2\", 3/4\") to handle everything from small cables to heavy-duty automotive wiring. Our automotive wire loom is made of premium pet material, which offers excellent abrasion resistance and durability.\n\nThe gap between this and 50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech isn't in the essentials, it shows up in for best results, we recommend cutting the split wire loom with a hot knife to prevent fraying.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "4-In-1 multi-size wire loom kit",

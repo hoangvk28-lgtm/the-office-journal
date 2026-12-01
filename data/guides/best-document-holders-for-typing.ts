@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312KOgn392L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00C0Q0UDE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00C0Q0UDE",
     "description": "Abankey KLOUD CityBlack Metal Desktop Document Book Holder is the strongest all-around choice here. High quality metal parts and plastic parts. 7 Grooves offer 7 different viewing angles.\n\nHanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet covers similar ground, though an adjustable document clip can be placed on the side edges is what tips the choice one way or the other.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "High quality metal parts and plastic parts",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Po7KomOpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NVK1VW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NVK1VW7",
     "description": "Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet is a strong alternative worth comparing directly against the top pick. Helps to bookmark where you left off and pinch the document. E sheet music, cook book, documents, ipads, laptops, etc under all circumstances.\n\nThe gap between this and Abankey KLOUD CityBlack Metal Desktop Document Book Holder isn't in the essentials, it shows up in classy, simple but elegant design.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "A highlighting side clip",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31685mw+XnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q",
     "description": "3M Desktop Document Holder for Monitor is the top-tier pick in this comparison. Keep your documents upright in front of you for easy viewing. Height-adjustable clip secures documents in portrait or landscape view.\n\nWeighing this against Abankey KLOUD CityBlack Metal Desktop Document Book Holder, holds letter or legal-sized documents and folds flat for easy storage ends up being the detail that matters most for most buyers.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Keep your documents upright in front of you for easy viewing",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VDdSaKXxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6X1WMB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6X1WMB",
     "description": "Paper Holder for Typing is a strong alternative worth comparing directly against the top pick. Place notes, forms, printouts, or patterns where they are easier to read beside your keyboard or workspace; this paper holder for typing creates a simple hands-free reference point. The weighted base, non-slip pads, and clip help the paper stand stay in place and keep loose sheets upright during typing, copying, studying, sewing, or office tasks.\n\nAbankey KLOUD CityBlack Metal Desktop Document Book Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Keep pages upright while you work",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PYwsHK14L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NP8J83T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NP8J83T",
     "description": "Barelove Document Holder Paper Stand with 7 Adjustable Positions is a strong alternative worth comparing directly against the top pick. Meets personalized reading needs, the document holder is designed with seven adjustable angles to accommodate various reading postures and reduce visual fatigue. Made of high-quality metal and ABS, with a polished and baked-on finish, ensuring stand for desk is stable and durable for efficiently use.\n\nAgainst Abankey KLOUD CityBlack Metal Desktop Document Book Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Great for body health",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JHDGYX1cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HFGC218?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HFGC218",
     "description": "Monitor Document Holder Clip is a strong alternative worth comparing directly against the top pick. Clip documents beside your monitor so text stays in your line of sight, ideal for data entry, transcription, and proofreading without neck strain. 5\" arm swivels a full 360 degrees, letting you pull documents closer or push them back for the ideal reading distance on any desk.\n\nAgainst Abankey KLOUD CityBlack Metal Desktop Document Book Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Read at eye level, not desk level",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nOMbOXMGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7L95GVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7L95GVC",
     "description": "Document Holder for Typing is a strong alternative worth comparing directly against the top pick. The paper clamp stand can perfectly hold document to help you read and type at the same time easier, provides better view for saving your eyes and neck. We add weight inside the document holder to prevent the holder from tipping over, stably stand on the desktop and be able to hold up to 20 sheets of paper.\n\nAgainst Abankey KLOUD CityBlack Metal Desktop Document Book Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Functional paper holder",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zTaS5XU2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X4V1SVN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X4V1SVN",
     "description": "MaxGear Desktop Document Holder is a strong alternative worth comparing directly against the top pick. Keeps documents upright and at eye level, making it easier to read, type, or copy text. Built with non-slip pads at the base to keep the document holder stable on your desk.\n\nSet next to Abankey KLOUD CityBlack Metal Desktop Document Book Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Hands-free reading and typing",

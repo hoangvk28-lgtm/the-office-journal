@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rBD9TgsKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003R324WY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003R324WY",
     "description": "StoreSMART - Clear Folding Business Card Holders - 10 Pack - Polypropylene is our overall pick in this lineup. Keep your cards neat and organized. Keep your cards neat and organized.\n\nWeighing this against STORE SMART - Folding Business Card Holders - 2 Pack - Polypropylene Plastic, durable polypropylene archival plastic withstands the test of time! Ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Keep your cards neat and organized",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415mRXgPpBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GZDMGVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GZDMGVR",
     "description": "STORE SMART - Folding Business Card Holders - 2 Pack - Polypropylene Plastic is the most affordable pick here that still clears the capability floor for this category. Keep your cards neat and organized. Durable polypropylene archival plastic withstands the test of time!\n\nAgainst StoreSMART - Clear Folding Business Card Holders - 10 Pack - Polypropylene, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Made in the usa",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LIk0zwyzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DZ9HFXM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DZ9HFXM",
     "description": "Wisdompro Business Card Holder is a strong alternative worth comparing directly against the top pick. Holder is made of premium and durable PU leather.\n\nStoreSMART - Clear Folding Business Card Holders - 10 Pack - Polypropylene lands in a similar spot overall, but the deciding factor between the two is perfectly sized for business cards, id cards, and metro passes.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "2-Sided business card holder, fits maximum card size",

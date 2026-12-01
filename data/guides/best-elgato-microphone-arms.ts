@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uBXDHIaUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097376LKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097376LKF",
     "description": "Elgato Wave Mic Arm Low Profile Microphone Boom Arm is the strongest all-around choice here. Sits below the shoulder line for an unobstructed view.\n\nSide by side with Elgato Wave Mic Arm Pro, the real difference worth noting is magnetic covers hide cables and provide easy access.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "All-metal, anti-torsion construction",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21eV1FgPOtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQMDKH3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQMDKH3",
     "description": "Elgato Wave Mic Arm Pro is the top-tier pick in this comparison. Smooth, silent adjustments without loosening screws.\n\nStrong magnetic covers keep cables out of sight, which is the main thing that distinguishes this pick from Elgato Wave Mic Arm Low Profile Microphone Boom Arm.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "High load capacity",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cfc3NSRmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQLRZ3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQLRZ3G",
     "description": "2 is a strong alternative worth comparing directly against the top pick. Rise above tall monitors or stay below shoulder level. Angle and rotate your mic in virtually any direction.\n\nWeighing this against Elgato Wave Mic Arm Low Profile Microphone Boom Arm, maneuver with just a touch in complete quiet ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Rise above tall monitors or stay below shoulder level",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21logGvSnaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQMDS2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQMDS2H",
     "description": "Elgato Wave Mic Arm Pro White is a strong alternative worth comparing directly against the top pick. Smooth, silent adjustments without loosening screws.\n\nThe gap between this and Elgato Wave Mic Arm Low Profile Microphone Boom Arm isn't in the essentials, it shows up in strong magnetic covers keep cables out of sight.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Low profile",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cf8DH9d8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C45H4WG9",
     "description": "FIFINE BM88 Low Profile Microphone Boom Arm Stand for Gaming Streaming is a strong alternative worth comparing directly against the top pick. The all metal microphone arm stand provides stability and sturdy protection for your podcast microphone whether you're gaming, podcasting, recording or streaming. The arm stand for gaming can extend from the bottom of your computer screen.\n\nElgato Wave Mic Arm Low Profile Microphone Boom Arm lands in a similar spot overall, but the deciding factor between the two is the low profile microphone boom stand is equipped with cable managements in hiddenness to organize your microphone cables.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Sturdy metal",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qt-wZpP1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBHMYMN9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBHMYMN9",
     "description": "Elgato Wave Mic Arm LP White is a strong alternative worth comparing directly against the top pick. Sits below the shoulder line for an unobstructed view.\n\nWeighing this against Elgato Wave Mic Arm Low Profile Microphone Boom Arm, magnetic covers hide cables and provide easy access ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "All-metal, anti-torsion construction",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318M6rOU1uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6BWJYSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6BWJYSY",
     "description": "InnoGear Low Profile Mic Arm Boom Arm Microphone Stand Desk Mount is a strong alternative worth comparing directly against the top pick. The built-in snap-on magnetic cable channel makes setup effortless: just press to lift and snap wires into place. Engineered from solid alloy steel, the upgraded innogear low-profile arm stand combines durability with functionality.\n\nElgato Wave Mic Arm Low Profile Microphone Boom Arm lands in a similar spot overall, but the deciding factor between the two is crafted from robust alloy, our c-style clamp ensures unwavering stability for both your mic and desk setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most clamps handle roughly 15 to 60mm of desk thickness, so measure your desk's edge before assuming any arm's included clamp will actually fit.",
     "specs": [
       "Lower arm sitting just 3.35 inches above the desk",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gfSSTEAmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJV5S52N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJV5S52N",
     "description": "InnoGear Mic Arm Microphone Boom Arm Cable Management for Blue Yeti is the most affordable pick here that still clears the capability floor for this category. The boom arm is fully adjustable in 135° back and forth, and 180° up and down, easy to adjust in multiple directions silently. 3 inches extension riser for extra height.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A cheaper internal spring can sag under a heavier microphone over time, so check that the arm's rated weight limit exceeds your mic's actual weight by a real margin, not just barely clears it.",
     "specs": [
       "Cable management channels",

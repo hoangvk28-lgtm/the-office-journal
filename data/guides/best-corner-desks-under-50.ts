@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NeLcQzu1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9FY7P8M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9FY7P8M",
     "description": "OLIXIS 39 Inch L Shaped Desk is the top pick in this comparison. This corner desk features 2 reversible shelves, easily installed on the left or right to fit any room layout. Enjoy a spacious l-shaped desktop for multiple monitors and work essentials.\n\nQuick and straightforward setup with clear instructions and all tools provided, which is the main thing that distinguishes this pick from DUMOS 50-Inch Reversible L Shaped Desk with CPU Shelf.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Reversible & space-saving l-shape design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KiOCMrnrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2LXG14D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2LXG14D",
     "description": "DUMOS 50-Inch Reversible L Shaped Desk with CPU Shelf is a strong alternative worth comparing directly against the top pick. Dominate your game with this 50-inch l-shaped gaming desk. No more wobbles or worries.\n\nMaximize your bedroom or home office, which is the main thing that distinguishes this pick from OLIXIS 39 Inch L Shaped Desk.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Your gaming command center",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s11DosWAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG1F8MJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG1F8MJP",
     "description": "XXkseh 51\" L Shaped Gaming Desk is a low-cost pick that doesn't skip the essentials.\n\nOLIXIS 39 Inch L Shaped Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "『Scientific structural design』our gaming desk uses a scientific z-shape",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416DMQQzfFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVXMDM4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVXMDM4L",
     "description": "Pamray 40 Inch L Shaped Computer Desk with Reversible Side Storage Shelves is a strong alternative worth comparing directly against the top pick. The l-shaped design enlarges the desktop space that provides spacious workstation for printers and other items, meeting your needs for home office, writing, studying, gaming, etc. The side shelf of the computer desk can be installed on the left or right side according to your space layout.\n\nOLIXIS 39 Inch L Shaped Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Ample desktop space",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4109wYUI7BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN5W923S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN5W923S",
     "description": "PayLessHere 39 Inch L-Shaped Computer Desk, Gaming Desk with Durable Metal is a strong alternative worth comparing directly against the top pick. The l-shaped desk is crafted to optimize corner space, making it well suited to both small and large rooms. Constructed with a strong metal frame and high-quality carb p2 particleboard, this desk ensures lasting durability.\n\nThe gap between this and OLIXIS 39 Inch L Shaped Desk isn't in the essentials, it shows up in this desk is adaptable to various needs.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "L-shaped design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516cCjSAaVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMXTR1VT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMXTR1VT",
     "description": "YATINEY L-Shaped Small Computer Desk with Power Outlets is a strong alternative worth comparing directly against the top pick. 7\"h, our computer desk offers a storage solution for compact spaces. 9-foot power cord) that can be installed on either side.\n\nWeighing this against OLIXIS 39 Inch L Shaped Desk, the computer desk boasts a simple structure ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Integrated charging station",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419813zgLhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K31KX86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K31KX86",
     "description": "Furinno Abbott L-Shape Computer Desk with Bookshelf is a strong alternative worth comparing directly against the top pick. This l-shaped desk is designed to fit in any corner of small spaces, dorm, home offices, study rooms, or gaming setups. The gaming desk features spacious l-shaped desk top provides ample workstation for working, studying, writing and other activities.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Modern compact design",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ea7fRyDhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVLD1MYL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVLD1MYL",
     "description": "7 Inch Small Gaming Desk Table with LED Lights & Power Outlets is the top-tier pick in this comparison. 6ft power cord, making it easy to charge your PC, monitor, phone, or gaming gear. Enjoy a customized setup with the built-in RGB LED strip featuring 7 color options and 20 dynamic modes.\n\nSet next to OLIXIS 39 Inch L Shaped Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Built-in power strip",

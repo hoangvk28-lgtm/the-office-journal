@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "5,076",
     "imageUrl": "https://m.media-amazon.com/images/I/41PdCI0nCgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T6P8LB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T6P8LB6",
     "description": "This box's handle is molded directly into the body rather than a separate hinged piece, meaning it can't loosen or wear at a hinge point over years of use, a genuine durability advantage for the integrated design.\n\nMolded handle can't loosen at a hinge. On price, it comes in below Vaultz Portable File Box with Handle, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Standard plastic construction.",
     "specs": [
       "Integrated molded handle",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,935",
     "imageUrl": "https://m.media-amazon.com/images/I/31tgxXrxOrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000K3GBGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000K3GBGY",
     "description": "This premium Vaultz box's reinforced handle is built for its heavier overall construction, tested for a fully loaded box given the box's own substantial weight even before documents are added.\n\nOn the other side, Overkill for light document storage.",
     "specs": [
       "Reinforced heavy-duty handle",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,820",
     "imageUrl": "https://m.media-amazon.com/images/I/41U02LvHAEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TQ6HY4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TQ6HY4J",
     "description": "This variant pairs a sturdy molded handle with a hinged, double-latched lid, giving genuine confidence that both the handle and lid hold up under realistic loaded-weight transport.\n\nOn the other side, Hinge is a mechanical wear point over years.",
     "specs": [
       "Molded handle",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "721",
     "imageUrl": "https://m.media-amazon.com/images/I/41khvywa+7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004GXB6RI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004GXB6RI",
     "description": "Each box in this 4-pack includes a molded carrying handle proportioned for the box's letter-size capacity, a proven, comfortable design at a strong per-unit value if you need multiple boxes.\n\nThe real tradeoff against that pick: Unnecessary if you only need one box.\n\nOn the other side, Higher total upfront cost.",
     "specs": [
       "Molded carrying handle",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,128",
     "imageUrl": "https://m.media-amazon.com/images/I/317LJOZfFQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8CNX88V",
     "description": "This tote-style handle design provides a wider grip surface than a slim molded handle, spreading the loaded weight across your palm more comfortably at the most affordable price in this comparison.\n\nOn the other side, Standard plastic durability.",
     "specs": [
       "Tote-style wide-grip handle",

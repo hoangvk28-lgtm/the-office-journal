@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XOe8jjWiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7HL7SH3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7HL7SH3",
     "description": "A distinctive triple-door design lets you set different codes and use different keys for each door panel, an ideal setup for a family, apartment, or office sharing one large safe with separate private compartments.\n\nReinforced low-carbon alloy steel with 5 solid living bolts backs the security, and the bottom door includes an adjustable and removable shelf, while a front deposit slot lets money go in without opening the door.",
     "specs": [
       "8.0 cu ft, triple-door independent design",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4140+VSHjcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYNXWQ3N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYNXWQ3N",
     "description": "6 cu ft safe flexible organization into up to four compartments or open space, and a concealed bottom lock box adds a hidden extra layer of protection for passports or sensitive files.\n\nSeven solid lock bolts and a 65mm alloy steel door provide substantial forced-entry resistance, and the listing specifically highlights dual-authentication (password plus physical key) for business cash-management scenarios like hotels or retail.",
     "specs": [
       "8.6 cu ft, dual-door design, 2 shelves",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41boFV9SjbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBVT8RKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBVT8RKJ",
     "description": "8 cu ft, this is one of the largest capacities in this comparison, combining fingerprint recognition with a traditional key backup for dual access reliability. Eight locking bolts total (5 living bolts on the door, 3 dead bolts behind it) give substantial forced-entry resistance.\n\nA seamless door panel and thick metal body with fireproof plaster address fire risk, while a sealed construction independently handles water damage, and the extra-large cabinet-style design suits business assets alongside personal valuables.",
     "specs": [
       "9.8 cu ft, 124 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ftm-p2UuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4QKX548?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4QKX548",
     "description": "This safe documents a specific 35 minutes at 1800°F rating and uses advanced semiconductor fingerprint technology recognizing authorized users in under 1 second, storing up to 29 fingerprints, notably fast biometric performance.\n\nAt 85 lbs with reinforced cold-rolled steel and a thick pry-resistant door, the manufacturer specifically notes no pre-drilled mounting holes are included to preserve fire-resistant construction, a deliberate design tradeoff worth knowing before planning to anchor it.",
     "specs": [
       "85 lbs, 35 min at 1800°F",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uzP3dmX6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GC2X5PF4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GC2X5PF4",
     "description": "2 cu ft safe, with three heavy-duty 20mm locking bolts and a substantial 42mm thick door panel giving real anti-pry, drill, and collision resistance.\n\n6 lbs it's notably light for this capacity, ready to use out of the box with no assembly required.",
     "specs": [
       "6.2 cu ft, 42mm thick door, 39.6 lbs",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Mr0GrruXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSKF7P7F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSKF7P7F",
     "description": "0 cu ft safe real structural robustness, and it bundles a separate A4-size fireproof document bag rated for 30 minutes at 1700°F.\n\nThree removable steel shelves organize a large interior fitting a 14-inch laptop alongside documents and firearms, with a tiered alarm lockout and unique lock-cylinder serial numbers for traceable key replacement.",
     "specs": [
       "5.0 cu ft, 50mm steel door, 38.8 lbs",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GbjH3CE0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F45C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F45C",
     "description": "This model is explicitly built and tested to Underwriters Laboratories standards with SGS-certified materials, withstanding 1700°F for 35 minutes, a documented independent testing claim rather than a vague marketing figure.\n\n98\" locking bolts with concealed anti-pry hinges back the 45 lb steel construction. A dual fire-and-theft design includes pre-drilled anchoring holes with included fireproof plugs to seal unused openings and preserve fire resistance.",
     "specs": [
       "23.4\"H, UL standard, SGS-certified, 35min at 1700°F",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41U7ziyVB1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSDMDX4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSDMDX4M",
     "description": "A useful double-door design lets each door open and operate independently, and a dedicated front deposit slot lets you drop cash or coins in without opening the main door at all, a real convenience for frequent small deposits.\n\nReinforced low-carbon alloy steel with a thickened pry-resistant door and 4 solid living bolts back the security, and a dual alarm system with backlit keypad and mute function round out a feature-complete large safe.",
     "specs": [
       "5.0 cu ft, double-door independent design",

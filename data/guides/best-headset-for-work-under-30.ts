@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tQ5sTffkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT9B8KLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT9B8KLD",
     "description": "AOC states a specific 90-degree adjustable boom mic angle and 40mm audio drivers directly in the listing, plus both USB-An and USB-C compatibility, covering a wider range of computers than USB-A-only competitors.\n\nAgainst the Logitech H390 below, AOC is the cheapest pick in this comparison while matching its named driver size, with the added benefit of USB-C compatibility for newer laptops that have dropped USB-A ports entirely.\n\nBest for buyers who want both USB-An and USB-C compatibility at the lowest price in this comparison, with a stated driver size to compare against competitors.",
     "specs": [
       "40mm audio drivers",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31v50XjDQ+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XQLFVJ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XQLFVJ3",
     "description": "Logitech's H390 uses a rotating boom mic that can be tucked completely out of the way when not on a call, a different mechanism from the fixed boom on the AOC pick, useful if you switch between calls and just listening to music or videos throughout the day.\n\nAgainst AOC, Logitech is a more recognized headset brand name and adds in-line volume and mute controls directly on the cable, though it's USB-An only without the C-compatibility AOC offers.\n\nBest for buyers who want a mic that physically tucks away when not needed and value Logitech's recognized brand name in this price range.",
     "specs": [
       "Rotating, tuck-away noise-cancelling mic",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xiZQHVI3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000UXZQ42?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000UXZQ42",
     "description": "This is the black colorway of the identical Logitech H390 above, same rotating tuck-away mic and in-line controls, at roughly a dollar more than the rose version.\n\nAgainst the rose H390, there's no functional difference, so the choice comes down to which color better matches your desk setup or personal preference.\n\nBest for buyers who want the standard black colorway of Logitech's H390 with identical function to the rose version.",
     "specs": [
       "Rotating, tuck-away noise-cancelling mic",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zj63c49dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09B9PCYSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09B9PCYSS",
     "description": "5mm connectivity for devices without a USB port, plus the ability to wear the mic on either ear.\n\n5mm connectivity and wider mic rotation range are genuine functional additions for flexibility across different devices and ear preferences.\n\n5mm connectivity for flexibility across devices, plus the widest mic rotation range in this comparison.",
     "specs": [
       "270° unidirectional boom mic",

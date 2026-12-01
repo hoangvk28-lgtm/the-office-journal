@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DZxrtctzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRCVKNHR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRCVKNHR",
     "description": "Documented enough to run power tools, portable fridges, and pellet grills, this delivers 600W AC power with 1000W surge capability from a 677Wh capacity. Upgraded LiFePO4 battery technology backs 4000+ rated cycles for over 10 years of daily use.\n\nHigh-speed charging mode gets a forgotten-to-charge Yeti ready in about 2 hours, convenient before a last-minute trip. This compact station passes both particulate testing and UL2743 requirements with an IPX4 water-resistance rating handling extreme temperatures, and a dedicated solar charging port turns it into a genuine off-grid renewable energy source.",
     "specs": [
       "677Wh, 600W (1000W surge)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-FpfEmNSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ92B5SQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ92B5SQ",
     "description": "1500W pure sine wave AC output effortlessly powers refrigerators, power tools, and medical equipment from a 960Wh capacity documented to run a small refrigerator for a full day. Ten output ports include four 1500W AC outlets, dual USB-C (33W and 100W), a DC 5525 port, a cigar port, and dual USB-A, plus a 5W LED light for camping nights.\n\n4 hours, and the included AC charger achieves 1000W charging for a full charge in just 70 minutes. App control sets the unit to operate at a quiet 25dB, ideal for indoor office or bedroom use, and under-20ms UPS keeps computers, WiFi, and fish tanks running through blackouts. 4 inch frame, it's portable for RV or trunk storage.",
     "specs": [
       "960Wh, 1500W AC, 23.9 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kdaoQl9LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR",
     "description": "1000W continuous power (2000W peak) through pure sine wave AC outlets safely powers laptops, CPAP devices, mini-fridges, and rice cookers. Ten devices connect simultaneously across dual AC outlets, USB-C PD 60W, three USB-A QC ports, a wireless pad, a car port, and dual DC outputs, with individual switches controlling each module independently.\n\nTriple MPPT charging technology accepts AC wall power, 800W MPPT solar panels, or a 12V car port, with pass-through charging enabling simultaneous charge and discharge. The automotive-grade battery is rated for over 2000 charge cycles, and at 17 pounds with an ergonomic handle, it's built for one-handed transport with a 24-month warranty backing it.",
     "specs": [
       "999Wh, 1000W (2000W peak), 17 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W9wae+RPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W",
     "description": "1000W pure sine wave output (2000W surge) supports up to ten simultaneous devices across AC, USB QC, USB-C PD, DC, and wireless charging ports. The battery management system stops charging automatically when full and applies the same overcurrent protection to solar input, guarding against fried circuits on both ends.\n\nBuilt-in MPPT specifically extracts maximum power from variable solar input, and dual silent cooling fans keep the unit from overheating during extended use. Three recharge paths (AC, solar, car) give genuine flexibility, and GRECELL includes a cable storage bag alongside all three charging cable types in the box.",
     "specs": [
       "999Wh, 1000W (2000W surge)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jdbfzr4fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8T2C8DB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8T2C8DB",
     "description": "A large 1500W AC input port delivers a full 0-100% recharge within 1 hour, and combining 400W solar plus 200W DC input drops that to just 45 minutes. SuperSafe LIFEBMS protection covers up to 10 kinds of safety monitoring, from over-charge to short-circuit protection, backed by a 3000+ cycle LiFePO4 battery.\n\nV-Beyond Technology boosts the AC inverter's capability, letting the station output a constant 1500W even when powering appliances rated above that, rather than shutting off, useful for water heaters or ovens in a pinch. Twelve output ports support pass-through charging throughout, and the capacity expands to 3096Wh with an optional extra battery, with a flat-top stackable design keeping cables organized in a built-in storage box.",
     "specs": [
       "1548Wh (expandable to 3096Wh), 3000W peak",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cNGHbilqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPJWNPMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPJWNPMG",
     "description": "Twelve output ports charge up to 12 devices simultaneously including 3 AC outlets, dual DC5521, a car port, four USB-A, and dual 100W USB-C, comprehensive for this capacity. All three DC output ports run at regulated 12V voltage, specifically suited for car refrigerators, CPAP machines, and tire inflators that need stable DC power.\n\nSuperSafe LIFEBMS battery management provides up to 10 charging protections, and the 1548Wh LiFePO4 battery expands to 3096Wh with an optional extra battery.",
     "specs": [
       "1548Wh (expandable to 3096Wh), 1800W constant",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MOGpMRJyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSDX8LTM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSDX8LTM",
     "description": "Built-in 10ms UPS automatically switches to battery power during outages, keeping WiFi routers and CPAP machines running without interruption from a 640Wh capacity. Industry-leading PowerRaise technology handles 1200W surge appliance startup loads that a standard 600W rating might otherwise trip.\n\n5-hour full AC charge keeps the unit ready for emergencies, and eight output ports across 4 AC outlets plus USB power up to 8 devices at once. The automotive-grade LiFePO4 battery rates for 4000+ cycles in a durable metal enclosure with better heat dissipation, and pure sine wave delivery protects laptops and medical devices, with a genuine 5-year warranty backing it. Note the unit is UL-labeled for indoor or dry outdoor use only, not rain or wet conditions.",
     "specs": [
       "640Wh, 600W (1200W surge)",

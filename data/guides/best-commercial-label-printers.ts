@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PNNXQvW0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3PVP6VM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3PVP6VM",
     "description": "MUNBYN Bluetooth Thermal Label Printer is the strongest all-around choice here. With munbyn thermal label printer, access 3,500+ elements, 2,000+ templates, and 80+ fonts.\n\nSet next to Rollo USB Shipping Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Compatible with munbyn label series including shipping (4\"x6\")",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+ONy0DNTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5",
     "description": "Rollo USB Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Our complimentary shipping app provides a streamlined and cost saving way to mail packages; connect any ecommerce platform and gain access to exclusive shipping rates without needing another shipping platform.\n\nMUNBYN Bluetooth Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Rollo printer",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41biwFco7ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MTYE0X6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MTYE0X6",
     "description": "Brother QL-820NWB Professional is a strong alternative worth comparing directly against the top pick. Also offers a USB host interface for use with a peripheral such as a scanner.\n\nWeighing this against MUNBYN Bluetooth Thermal Label Printer, ultra fast, up to 110 standard address labels per minute with black text at 300dpi ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Flexible connectivity the ql 820nwb network label printer features bluetooth wireless technology",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nMUNBYN Bluetooth Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31z71o0R+AS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B072N3S7LV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B072N3S7LV",
     "description": "Arkscan 2054A Shipping Label Printer for Windows Mac Chromebook Android is a strong alternative worth comparing directly against the top pick. A multi-functional printer to print shipping label, product label, barcode label, labels for other purpose.\n\nSet next to MUNBYN Bluetooth Thermal Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print shipping labels for amz seller merchant fulfillment",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zsmO4VVBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VF4Z2WQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VF4Z2WQ",
     "description": "Rollo Wireless Shipping Label Printer is the top-tier pick in this comparison. Our thermal printer heads have a printing life of about 650,000 shipping labels (327,360 feet) which is 4x more than others; easy to set up with a wide range of computer compatibility.\n\nMUNBYN Bluetooth Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Wireless WiFi shipping",

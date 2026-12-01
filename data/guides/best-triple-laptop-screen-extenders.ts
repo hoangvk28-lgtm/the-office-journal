@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 300+ Amazon ratings",
     "reviews": "300+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51CxCTdyRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBLP5K9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBLP5K9G",
     "description": "The highest average rating among genuine triple-configuration extenders in this guide, explicitly detachable with 235-degree rotation on each panel, a real hinge quality signal given the mechanical stress two attached panels place on the attachment mechanism.\n\nHighest average rating among genuine triple-configuration extenders. On price, it's actually priced above Vixtan 14\" Triple Laptop Screen Extender, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify laptop USB-C power delivery can support this heavier load.",
     "specs": [
       "15.6-inch, adds two panels for triple setup",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 250+ Amazon ratings",
     "reviews": "250+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41SZxhKteFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2",
     "description": "0-pound total weight, a useful concrete spec most triple-screen competitors don't publish clearly, addressing the real bulk concern this heavier configuration typically carries.\n\n0-pound total weight for genuine comparison.\n\nOn the other side, Verify current price against the top pick's feature set.",
     "specs": [
       "14-inch panels, disclosed 3.0 lbs total weight",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 80+ Amazon ratings",
     "reviews": "80+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41TADlz3duL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZGP489?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZGP489",
     "description": "The highest average rating in this entire guide, using a genuine two-cable USB-C/HDMI approach to distribute the power and video load across two connections rather than one, directly addressing the higher power demand of a triple-screen configuration.\n\nOn the other side, Two-cable setup adds a small amount of cable management complexity.",
     "specs": [
       "15.6-inch, two-cable USB-C/HDMI design",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 150+ Amazon ratings",
     "reviews": "150+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41SZxhKteFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GK6VF7WH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GK6VF7WH",
     "description": "0-pound weight and core design as the second-ranked pick, appropriate for buyers comparing current pricing and availability between similar listings before purchase.\n\nThe real tradeoff against that pick: Very similar to another listing in this guide, compare pricing carefully. 0-pound total weight for genuine comparison.\n\nOn the other side, Still meaningfully heavier than a single-screen extender.",
     "specs": [
       "14-inch panels, disclosed 3.0 lbs total weight",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 120+ Amazon ratings",
     "reviews": "120+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41TADlz3duL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7FFB6P1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7FFB6P1",
     "description": "A comparable VueForge listing with explicit MacBook compatibility emphasis, sharing the same two-cable USB-C/HDMI power-distribution design as the third-ranked pick.\n\nOn the other side, Verify current reviews for your exact MacBook model.",
     "specs": [
       "15.6-inch, two-cable USB-C/HDMI design",

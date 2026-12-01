@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Np1FJooJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0919ZXWLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0919ZXWLY",
     "description": "Uxcell Black PVC Tube Wire Harness Tubing is the top pick in this comparison. 3/16\" Inner dia, 1/4\" outer dia black PVC tubing for wire sheathing. 10Ft length wire harness tubing for electrical wire protection.\n\n221 Degrees fahrenheit (105 degrees celsius), a detail worth checking closely before choosing between this and AOOTOOSPORT 137PCS Cable Management Kit 4 Cable Sleeve Split 100 Cable Zip Ties.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "3/16\" Inner dia",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PCX6Cg8xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS1QTW77?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS1QTW77",
     "description": "AOOTOOSPORT 137PCS Cable Management Kit 4 Cable Sleeve Split 100 Cable Zip Ties is a strong alternative worth comparing directly against the top pick. This all-inclusive kit features 2 durable cable sleeves, 15 adhesive clips, 10 reusable ties, 10 cable clips, 10 cable zip tie and 100 zip ties for a clutter-free space. High-quality pet material for cable sleeves, sturdy and self-wrapping.\n\nVarious sizes for easy cord management, preventing tangles on desks, walls, and more, which is the main thing that distinguishes this pick from uxcell Black PVC Tube Wire Harness Tubing.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "All-inclusive kit features 2 durable cable sleeves",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uYE5LdRZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082S34KPX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082S34KPX",
     "description": "16 Inch-5m/16 Feet White is the premium option here, positioned above the rest on price. 3mm; working temp range:, 30°c~+600°c; working voltage: 500v~800v; flame resistance: vw-1. This heat sleeve fiberglass are for high temperature applications, also, it keeps wire neat and organized.\n\nThis product is made of alkali-free fiberglass, which is the main thing that distinguishes this pick from uxcell Black PVC Tube Wire Harness Tubing.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "5 Meter / 16.4 feet; inner diameter: 4mm; thickness: 0.3mm",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fX0f-+KeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096KGVDH1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096KGVDH1",
     "description": "VizGiz 7 Pack Earbuds Cable Protector Pet Proof Cord Protectors Saver Non-Chew is the best-value option in this roundup, priced lowest without a real capability gap. 7* Data line protection rope ( random color ). This item could well protect your cell phone data sync line charging cable.\n\nUxcell Black PVC Tube Wire Harness Tubing covers similar ground, though more color combinations are more fashionable is what tips the choice one way or the other.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Package included",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LsYCrLEQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN3XR4YP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN3XR4YP",
     "description": "Spiral Cable Wrap is a strong alternative worth comparing directly against the top pick. 1/2\"( 12Mm ), 20ft, wrapping range: 9mm-65mm. The cable wraps cord wire organizer is made from premium pe materials, it is durable, wear-resistant, flame-retardant, and safe to use.\n\nWeighing this against uxcell Black PVC Tube Wire Harness Tubing, fix one end with a safety belt first, then circle the wires clockwise to tighten them ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"( 12Mm ), 20ft, wrapping range: 9mm-65mm",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SKPbwIN2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P5BRSJY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P5BRSJY",
     "description": "30ft PET Expandable Sleeving Wire Cable Sleeve (1/4\", Green& Black) is a strong alternative worth comparing directly against the top pick. Made from pet anti-stretch, anti-friction, fire-resistant, flexible, not reflected with gasoline, chemical or cleaning. 15\" diameter expands up to 150%.\n\nUxcell Black PVC Tube Wire Harness Tubing covers similar ground, though good protection of various cables, data cables and hoses is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Made from pet anti-stretch",

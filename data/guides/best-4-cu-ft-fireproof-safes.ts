@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LmTELedNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH1NW9RG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH1NW9RG",
     "description": "0 cu ft, this includes 2 dedicated fireproof drawers within the larger cabinet, a genuine organizational detail beyond a single open interior. One-piece bending and precision laser-cutting construction backs the 20mm anti-pry door lock bolt.\n\nA distinctive Type-C charging port lets you power the keypad externally if batteries die, alongside the standard emergency-key backup, and green/yellow/red status lights communicate unlock success, wrong password, or low battery at a glance.",
     "specs": [
       "4.0 cu ft, 56.11 lbs, 2 fireproof drawers",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HxoYhVCwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGJ2BGSZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGJ2BGSZ",
     "description": "This is a next-generation biometric system storing up to 25 fingerprints for multiple-user access, eliminating shared codes or keys entirely for daily use. 2\" live-locking bolts and pry-resistant door construction back the security.\n\nA bundled fireproof/waterproof bag adds double protection for small items, and a dual 70-decibel alarm system triggers on unauthorized access attempts, with removable shelves and interior sensor lighting rounding out usability.",
     "specs": [
       "4.0 cu ft, biometric (25 fingerprints)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XjUrJ0dJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHWPFH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHWPFH7",
     "description": "The Pro version steps up from DAYI's 70 Plus+ with a patented 5-star safety lock bolt mechanism and second-generation biometric fingerprint technology, plus adds a privacy locking drawer and door organizer for more granular interior organization.",
     "specs": [
       "4.0 cu ft, 2nd-gen biometric (25 fingerprints)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ftm-p2UuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4QKX548?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4QKX548",
     "description": "5''H Large Fireproof Waterproof Safe for Home Office and is built around 35 minutes at 1800 f, positioning it for 4 cu ft buyers specifically.\n\n85 LB Heavy-Duty Security Safe is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 4 cu ft, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "35 Minutes at 1800 F",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jt-xTGAWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT",
     "description": "0 Cuft Fireproof Safe Box for Home,Digital Keypad,35-Min Fire Protection and is built around 35min fire protection, positioning it for 4 cu ft buyers specifically.\n\nLarge Capacity & Adjustable Interior is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 4 cu ft, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "35Min Fire Protection",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WYas9EHPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3F9R7HS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3F9R7HS",
     "description": "2\" diameter) for more forced-entry resistance at the bigger capacity, still bundled with a separate fireproof/waterproof document bag.\n\nThe same dual 70-decibel alarm system, 2 removable shelves with hooks, LED sensor light, and custom carpet interior lining carry over from the smaller D-45, scaled to fit more storage.",
     "specs": [
       "3.0 cu ft, 6x 1.2in live-locking bolts",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VId-zRUDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQRV82F3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQRV82F3",
     "description": "3 cu ft with a removable shelf, this safe is explicitly positioned for firearms, ammunition, and documents together, backed by 2 enhanced live steel locking bolts and seamless forming construction with pry-resistant concealed hinges.\n\nThree ways to open (personal code, emergency keys, or external battery box) prevent lockout, and the manufacturer backs it with a notably long 5-year return/exchange warranty plus lifetime technical support and free replacement parts.",
     "specs": [
       "3.3 cu ft, 34.17 lbs",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41f8-MNbAGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5DGQRCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5DGQRCG",
     "description": "This safe combines a personal/master code keypad with emergency key backup and explicitly targets firearm and ammunition storage alongside general valuables, backed by 8-gauge steel housing and a welded pry-proof body.\n\nTwo enhanced live steel locking bolts and pry-resistant concealed hinges with a recessed door provide forced-entry resistance, and hidden settings buttons behind pre-drilled holes specifically prevent password tampering.",
     "specs": [
       "3.4 cu ft, 8-gauge steel housing",

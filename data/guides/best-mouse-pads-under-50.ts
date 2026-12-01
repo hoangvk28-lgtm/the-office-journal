@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11z29s4uvKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC",
     "description": "SteelSeries QcK Gaming Mouse Pad is our overall pick in this lineup. With over 10 million sold, the SteelSeries QcK is the does-it-all surface, empowering gamers around the world and champions on the biggest esports stages to play their best. Encompass your battlestation with a surface you can trust; empower yourself to tackle any challenge with QcK XXL coverage for your keyboard, mouse, and monitor for a clean, sleek gaming setup.\n\nMROCO Ergonomic Mouse Pad with Gel Wrist Rest is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Over 10 million sold",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OldV+I7IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DVCGX7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DVCGX7G",
     "description": "MROCO Ergonomic Mouse Pad with Gel Wrist Rest is a strong alternative worth comparing directly against the top pick. The ergonomic wrist rest contains soft gel to provide soothing comfort and effective support, helping reduce wrist strain and the risk of repetitive motion disorders. The premium lycra cloth surface provides a silky-smooth, comfortable feel for your wrist and hand while moving the mouse.\n\nSet next to SteelSeries QcK Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Comfortable gel cushioning",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IzMHyYlDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G717LM2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G717LM2Q",
     "description": "Large Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. We areylo gaming mouse pad features a soft and smooth cloth surface that allows the mouse to glide smoothly. Reinforced stitching along the edges prevents fraying and peeling over time.\n\nAgainst SteelSeries QcK Gaming Mouse Pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Smooth surface and anti-slip base",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VfX7hyxyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085XRMSTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085XRMSTT",
     "description": "EooCoo Ergonomic Mouse Pad with Wrist Rest is a strong alternative worth comparing directly against the top pick. Mouse pad with wrist support made from memory foam to relieve the pressure and fatigue of the wrist. Texture is denser to make the pad track the mouse more accurately during working and gaming.\n\nSet next to SteelSeries QcK Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Wrist rest",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fbr5QGnDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL",
     "description": "KTRIO Large Gaming Mouse Pad Desk Mat for Gamer is a strong alternative worth comparing directly against the top pick. 8 inch extended size for keyboard and mouse: this x-large mouse pad provides ample space for a gaming mouse, full-size mechanical keyboard, and desk accessories, creating a clean and organized setup. Highly durable design with anti-fray stitched edges: reinforced stitching along the edges prevents fraying and peeling over time.\n\nSteelSeries QcK Gaming Mouse Pad covers similar ground, though spill-resistant coating causes liquids to bead up for easy cleanup with a damp cloth is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "31.5 X 11.8 inch extended size for keyboard",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pjQLa1-uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMK7FBWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMK7FBWP",
     "description": "JYWYBF Ergonomic Mouse Pad with Wrist Rest is the most affordable pick here that still clears the capability floor for this category. This is a wrist support mouse pad with a unique comfort gel padded cushion that moulds to the wrist for maximum comfort and support. The bottom of the computer mouse pad is made of non-slip PU material, even when operating the mouse in the most intense and frequent games, our ergonomic mouse pad can firmly grasp the desktop is not easy to slide.\n\nSet next to SteelSeries QcK Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Effective relief of wrist strain",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Ki3TjK+kS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06X3W3TM4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06X3W3TM4",
     "description": "Amazon Basics Ergonomic Mouse Pad with Wrist Support for Pain Relief is a strong alternative worth comparing directly against the top pick. Black mouse pad with wrist rest features unique comfort gel-filled cushion that conforms to your wrists for maximum comfort and support during extended use. Excellent tracking surface provides smooth and precise mouse tracking for accurate cursor control and productivity.\n\nAgainst SteelSeries QcK Gaming Mouse Pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Ergonomic wrist support",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aeR+M7uyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFZHSBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFZHSBQ",
     "description": "Mouse Pad Gaming is a strong alternative worth comparing directly against the top pick. The keyboard pad adopts advanced printing technology, the beautiful and vivid pattern is clearly printed on the gaming mousepad, even after many times of washing can keep the pattern clear and bright.\n\nSet next to SteelSeries QcK Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Comfortable and durable",

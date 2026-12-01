@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XTyTneoXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JQ753YQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JQ753YQ",
     "description": "UL Classified for a full hour at 1700°F, this safe is also ETL verified to survive a 15-foot fall during a fire and remain closed, a specific structural-integrity test beyond just heat resistance. It's separately ETL verified for 24 hours in up to 8 inches of water.\n\n05 cu ft interior organized.",
     "specs": [
       "2.05 cu ft, UL 1hr at 1700°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gfxh9Tn1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLLZ9Q21?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLLZ9Q21",
     "description": "2\" diameter) gives this genuine pry resistance, backed by a separate bundled fireproof/waterproof document bag for double protection of small items.\n\nA dual alarm system triggers a 70-decibel alert after three wrong passcode attempts or a forceful breach, and 2 removable shelves plus built-in hooks organize the interior, with an LED sensor light and custom carpet lining for scratch protection.",
     "specs": [
       "2.0 cu ft, 4x 1.2in live-locking bolts",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v+2qgCkGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1LWZ1X6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1LWZ1X6",
     "description": "4 cu ft capacity, sized specifically for documents, passports, cash, jewelry, and digital media together.\n\nThree ways to unlock (programmable keypad, 2 emergency keys, or external battery box) prevent lockout scenarios, and an alarm system with silent mode plus wall/floor anchoring holes round out the security features.",
     "specs": [
       "3.4 cu ft, 53mm reinforced door",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UiRbCGaxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSJQPSTX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSJQPSTX",
     "description": "3 cu ft safe real forced-entry resistance despite its small footprint, designed to hide in drawers, cabinets, or bedside tables.\n\nTwo unlocking methods (digital keypad or spare key) with an external battery option avoid lockout, and an anti-tampering alarm with mute mode plus wall/floor mounting holes round out the feature set for a small, hideable safe.",
     "specs": [
       "1.3 cu ft, 3x 25mm live steel bolts",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xOvU3ByLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C333ZHLF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C333ZHLF",
     "description": "A specific 30-minute rating at 1400°F is documented here via a fireproof plaster layer and alloy steel latch, with a heat-activated door seal that expands specifically to block heat and smoke intrusion during a fire.\n\nA 240° oversized door-opening angle is a genuine convenience most safes in this category don't offer, and the alarm system locks out for 3 minutes after 5 incorrect password attempts, a specific documented lockout behavior.",
     "specs": [
       "1.2 cu ft, 30 min at 1400°F",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VId-zRUDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQRV82F3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQRV82F3",
     "description": "3 cu ft with a removable shelf, this safe is explicitly positioned for firearms, ammunition, and documents together, backed by 2 enhanced live steel locking bolts and seamless forming construction with pry-resistant concealed hinges.\n\nThree ways to open (personal code, emergency keys, or external battery box) prevent lockout, and the manufacturer backs it with a notably long 5-year return/exchange warranty plus lifetime technical support and free replacement parts.",
     "specs": [
       "3.3 cu ft, 34.17 lbs",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kf83JfLCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1M87HB3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1M87HB3",
     "description": "A 50mm extra-thick explosion-proof steel door with three 20mm high-strength locking bolts gives this genuine structural robustness, and it bundles a separate A4-size fireproof document bag rated to endure 30 minutes at 1700°F for extra small-item protection.\n\nA tiered alarm lockout (20 seconds after 3 wrong attempts, 5 minutes after 6) adds graduated security response, and each lock cylinder carries a unique serial number specifically for easier key replacement if lost.",
     "specs": [
       "3.2 cu ft, 50mm steel door, 27.5 lbs",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ItN3EwBpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XX2NNHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XX2NNHQ",
     "description": "Budley - Tangle-Free Earphone/Earbud Case is the strongest all-around choice here. Tangle-free storage for standard size earbuds, earphones, headphones, power cords and other cables. The lightweight and compact design allows it easily fit in your pocket, purse, backpack or carry-on luggage so it is always available when you need it.\n\nWeighing this against CAILLU Leather Cord Organizer, Cable Ties for Earbuds, Cord Keeper for Travel, first, simply insert your earbuds into the interior pocket ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Tangle-free storage for standard size earbuds",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vi3i4rtTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01LYZIJAP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01LYZIJAP",
     "description": "CAILLU Leather Cord Organizer, Cable Ties for Earbuds, Cord Keeper for Travel is a strong alternative worth comparing directly against the top pick. Each pack includes 5 rustic leather cord organizer wraps that instantly tame tangled earpods headphones wires for USB charge cable. Leather cord organizer small enough to measuring precisely to fit earbuds, USB-C, and charging cables up to 4-6 feet long.\n\nAgainst Budley - Tangle-Free Earphone/Earbud Case, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Each pack includes 5 rustic leather cord organizer wraps",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KGGejukEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RVHN25Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RVHN25Y",
     "description": "ELFRhino Cord Organizer Earbuds Holder Earphone Wrap Earphones Organizer is a strong alternative worth comparing directly against the top pick. Earphone orgenizer made of high quality silicone material for durable use. Reusable, durable and multipurpose, the metallic snap design allows easy opening and closing, release your earphone cord untangled within seconds.\n\nBudley - Tangle-Free Earphone/Earbud Case lands in a similar spot overall, but the deciding factor between the two is a well suited solution for organizing earphone cords, cables, wire, and more.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Earphone orgenizer made of high quality silicone material for durable use",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EFTYylN5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0773HJVMB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0773HJVMB",
     "description": "ELFRhino Headphone Case Cord Organizer Earbuds Holder Earphones Case Wrap is a strong alternative worth comparing directly against the top pick. High quality silicone material for durable use, natural color. The metallic snap for easy opening and closing, easily winds all kinds of cables and cords within seconds.\n\nBudley - Tangle-Free Earphone/Earbud Case lands in a similar spot overall, but the deciding factor between the two is compact and classic design, fashion and practical, soft and flexible, convenient to carry.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "High quality silicone material for durable use, natural color",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iX6VeiC+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL",
     "description": "Oligei 25 Pcs Silicone Cable Ties is the best-value option in this roundup, priced lowest without a real capability gap. Our silicone cable ties are made of high-quality silicone material with high elasticity, abrasion resistance and reusable properties. 55 inches wide, compact and easy to carry, use them anytime and anywhere.\n\nAgainst Budley - Tangle-Free Earphone/Earbud Case, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "High elastic silicone",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h6FK8THrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JLG9PLJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JLG9PLJ",
     "description": "ELFRhino Cord Organizer Earbuds Holder Earphone Wrap Earphones Organizer is a strong alternative worth comparing directly against the top pick. Earphone orgenizer made of high quality silicone material for durable use. Reusable, durable and multipurpose, the metallic snap design allows easy opening and closing, release your earphone cord untangled within seconds.\n\nThe gap between this and Budley - Tangle-Free Earphone/Earbud Case isn't in the essentials, it shows up in a well suited solution for organizing earphone cords, cables, wire, and more.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Earphone orgenizer made of high quality silicone material for durable use",

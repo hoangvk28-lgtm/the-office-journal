@@ -104,7 +104,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "124",
     "imageUrl": "https://m.media-amazon.com/images/I/41wEeIwx-TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFMNCYT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFMNCYT2",
     "description": "This is the only product in this comparison with a genuine electronic LCD screen and battery — an erase-with-one-button digital writing pad, not a dry-erase glass board. Two included, at the lowest price here.",
     "specs": [
       "16 inch LCD screen",
@@ -130,7 +130,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "1,524",
     "imageUrl": "https://m.media-amazon.com/images/I/41aTFk156tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8",
     "description": "A standard glass dry-erase board with no electronic component, included here because it's what most results for this search actually are, with the highest rating in this comparison.",
     "specs": [
       "Glass surface, no electronic component"
@@ -152,7 +152,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "2,500",
     "imageUrl": "https://m.media-amazon.com/images/I/41+-w5AGGrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN",
     "description": "Also a standard glass dry-erase board, not electronic, with the largest review base in this entire comparison and a slightly lower price than the pick above.",
     "specs": [
       "Glass surface, no electronic component"
@@ -174,7 +174,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "2,486",
     "imageUrl": "https://m.media-amazon.com/images/I/41caJzrXfNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RT4LWYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RT4LWYY",
     "description": "A large, magnetic dry-erase board, not electronic, with a review base and rating nearly matching the top glass picks at a lower price.",
     "specs": [
       "16 x 12 in, magnetic, double-sided"
@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,356",
     "imageUrl": "https://m.media-amazon.com/images/I/41FLEFa9xDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS",
     "description": "A similarly sized magnetic dry-erase board to the Tankee pick above, at a lower price, still not electronic.",
     "specs": [
       "16 x 12 in, magnetic, double-sided"

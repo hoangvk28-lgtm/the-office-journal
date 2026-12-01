@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "162",
     "imageUrl": "https://m.media-amazon.com/images/I/31OtaZ4ayYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000031XCM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000031XCM",
     "description": "5-foot galvanized steel cable resists cutting, and the lock is built for Kensington T-bar slots.\n\nOn price, it comes in below Targus DEFCON T-Lock Keyed Cable Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Standard T-bar slot only.",
     "specs": [
       "Resettable 4-digit code, 10,000 combinations",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "15",
     "imageUrl": "https://m.media-amazon.com/images/I/41quBqc4UML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0077755UE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0077755UE",
     "description": "The keyed alternative to the resettable combination lock above, using the same 6-foot galvanized steel cable and T-bar slot compatibility, with two identical backup keys shipped in the box. Choose this over the combination version if you'd rather manage a physical key than remember or reset a code.\n\nOn the other side, Priced above the resettable combination version.",
     "specs": [
       "6 ft galvanized steel cable, T-bar slot",
@@ -235,7 +235,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31CtUOykU6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09W8S8R1C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09W8S8R1C",
     "description": "Targus markets this as compatible with most major lock slot formats, including oversized wedge slots, eliminating the need for interchangeable heads the way Kensington's universal locks require. The user-resettable 4-digit code offers the same 10,000-combination range as the other Targus resettable picks.\n\nOn the other side, Base plate and anchor sold separately, unlike the bundled T-Lock pick.",
     "specs": [
       "Compatible with most major lock slot formats including oversized wedge",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "50",
     "imageUrl": "https://m.media-amazon.com/images/I/41G8mW4PKdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006B90H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006B90H",
     "description": "Unlike the resettable T-Lock above, this ships with a permanent preset combination you cannot change, and Targus explicitly documents a secure environment to retrieve a lost combination code by serial number. This trades resettability for a documented recovery path if you forget the fixed code.\n\nThe real tradeoff against that pick: Cannot change the preset combination once received.",
     "specs": [
       "Permanent, non-resettable preset combination",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "3.4",
     "reviews": "13",
     "imageUrl": "https://m.media-amazon.com/images/I/51b7beFtcBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07427J76M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07427J76M",
     "description": "The lowest price of any Targus lock in this comparison, built for the trapezoid mini-slot standard on some newer 2-in-1s and tablets rather than the classic T-Bar slot. Targus is direct about checking your hardware specification first, since this is not the same slot as the T-Lock picks above.\n\nOn the other side, Different slot standard than the other four picks here.",
     "specs": [
       "Trapezoid mini-slot standard, not T-Bar",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415s12kBJ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C42Y5TPD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C42Y5TPD",
     "description": "0L is our overall pick in this lineup. 0l diesel engines in seconds with its peak current reaching 4000 amps. This car battery jump starter has integrated the force start function in the jumper clamps, which delivers powerful performance to bring your vehicle back to life even if the vehicle has a completely dead battery at 0v.\n\nOXILAM Jump Starter 6000A for All Gas/12L Diesel is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Et03 car battery jump starter can easily jump-start all",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CgWsd43KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4JDNSCF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4JDNSCF",
     "description": "OXILAM Jump Starter 6000A for All Gas/12L Diesel is a strong alternative worth comparing directly against the top pick. The oxilam car jump starter delivers a powerful peak current of 6000a, capable of quickly reviving a dead car battery in just seconds, even in extreme temperatures. The oxilam car battery jump starter features an integrated battery and intelligent clamps design, equipped with 10 intelligent safety protections to guard against short circuits, reverse polarity, sparks, and so forth.\n\n0L, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Oxilam car jump starter delivers a powerful peak current of 6000a",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Sjps7hklL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMRV8DK7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMRV8DK7",
     "description": "8000A 160PSI Jump Starter with Air Compressor is a strong alternative worth comparing directly against the top pick. Don’t get stranded with a dead battery! Integrates practical smart functions with tire pressure detection, automatic memory, intelligent presets and precision auto-shutoff.\n\n0L, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Don’t get stranded with a dead battery",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411lhwlDaWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01D42TYFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01D42TYFC",
     "description": "DBPOWER Peak 3000A 18000mAh Portable Car Jump Starter is a strong alternative worth comparing directly against the top pick. 0l diesel engine) up to 30 times with peak 3000 amps of peak current and heavy-duty clamps and cables. With 18000mAh capacity and a smart USB port, it can fully charge your smartphones, tablets and other devices at the fastest speed possible.\n\n0L, the real difference worth noting is the new-added lcd screen can exactly show the remaining power.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Jump start your vehicle",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51f29qJCHPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMD8Z8K2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMD8Z8K2",
     "description": "JOLTEKON Car Battery Jump Starter with Air Compressor 4500A 150PSI is a strong alternative worth comparing directly against the top pick. This 12v jump box highlights highly integrated advanced functions but is more portable, transcending general battery booster. The jump starter power pack has 4500a and force start function as dual safeguard, can instantly start the most stranded vehicles including completely drained or low-voltag batteries even at -20°c~60°c.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "8-In-1 car battery jump starter",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pCyZ1USKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLDDT1M2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLDDT1M2",
     "description": "Jump Starter Battery Jumper Starter Portable Car Battery Jump Starter 5000A is a low-cost pick that doesn't skip the essentials. ) up to 40 times on a single full charge. More than just a jump starter, it integrates 8 essential tools: 3-mode LED torch (flashlight, strobe, sos), a compass, a service card, insulated gloves, a portable power bank, and fast charging.\n\n9 Lbs), it’s roughly the same size as a standard power bank.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Dead battery jump starting",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tG01E7pML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQSKBTFJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQSKBTFJ",
     "description": "M1 7000A Car Battery Jump Starter with Air Compressor 150PSI is a strong alternative worth comparing directly against the top pick. Tire pressure detection and inflating function---this portable car jump starter built-in air compressor, equipped with lcd smart screen and tire pressure detection function. 5a), which can be used to charge cell phones, tablets, kindle or digital cameras.\n\n0L is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Car battery jump starter provides up to 7000a peak",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41x0e0kVzeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZP6HCVS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZP6HCVS",
     "description": "AstroAI S8 Car Battery Jump Starter 1500A is a strong alternative worth comparing directly against the top pick. The smart boost mode automatically detects the battery's voltage. The safety metal clamps and smart jumper cable better protect the s8 car battery jump starter from excessive heat damage, loose ports, battery bulging, battery expansion, and more.\n\n0L, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Car jumper starter portable pack has a 45c high-rate",

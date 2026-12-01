@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418iJtY-ufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLN1VPS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLN1VPS6",
     "description": "SKYDUE Blue Office Desk Accessories is our overall pick in this lineup. Blue desk accessories include a variety of essential office supplies, such as staplers, tape dispensers, scissors, stapler removers, clips, paper clips, offering your needed for an organized workspace. The stapler and tape dispenser set are made from durable, high-quality plastic and metal materials, ensuring long-lasting use.\n\nAgainst 13-in-1 Office Desk Organizer Set for Back to School Supplies Accessories, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Blue desk accessories include a variety of essential office supplies",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51u0hab5tJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRJJ1CSK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRJJ1CSK",
     "description": "13-in-1 Office Desk Organizer Set for Back to School Supplies Accessories is a strong alternative worth comparing directly against the top pick. The included desk organizer features a sleek, modern design with multiple compartments to store pens, scissors, staplers, and other small items. Crafted from premium materials, the desk organizer and accessories are built to last.\n\nEvery item in this set is designed with user comfort in mind, a detail worth checking closely before choosing between this and SKYDUE Blue Office Desk Accessories.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Set includes 13 useful office tools: 1 desk organizer",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is the best-value option in this roundup, priced lowest without a real capability gap. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nReplaceable core hub holds up to 1 in, a detail worth checking closely before choosing between this and SKYDUE Blue Office Desk Accessories.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Classic tape dispenser",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oPYGtWzGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSN623R1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSN623R1",
     "description": "Hiceeden Acrylic Gold Stapler and Tape Dispenser Set is a strong alternative worth comparing directly against the top pick. Crafted from high-quality acrylic material, this gold stapler and tape dispenser set exudes sophistication and modernity, ensuring durability and long-lasting use. The stapler features a smooth operation for effortless stapling, while the tape dispenser seat allows for easy access to tape whenever you need it.\n\nSKYDUE Blue Office Desk Accessories lands in a similar spot overall, but the deciding factor between the two is the hiceeden gold stapler set is the well suited addition to your office supplies collection.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Convenient set",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XpmiPiZBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F22FSZV7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F22FSZV7",
     "description": "Aesthetic Desk Accessories Set for Women is a strong alternative worth comparing directly against the top pick. Keep your workspace neat with kibaga’s office supplies for a desk! Stay on top of your tasks with the aesthetic office desk supplies for women!\n\nAgainst SKYDUE Blue Office Desk Accessories, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Complete office organization",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qxv9vA2lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2W58QQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2W58QQP",
     "description": "SKYDUE Black Office Supplies with Pencil Holder, Desk Accessories 11PCS is a strong alternative worth comparing directly against the top pick. Skydue office supplies are made from high-quality materials including metal, plastic, and acrylic. The office desk accessories sets are designed to be both elegant and functional.\n\nSKYDUE Blue Office Desk Accessories is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Desk organizers and accessories set",

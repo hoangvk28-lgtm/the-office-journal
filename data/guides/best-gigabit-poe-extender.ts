@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31G1v++yaZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX3K1CBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX3K1CBS",
     "description": "This extender's listing specifically states a maximum speed of 1000Mbps for fast and stable data transmission, ensuring smooth video streaming across its 1 in 3 out design that powers three devices from a single PoE source. Its compact size fits into tight installation spaces while supporting both wall and DIN-rail mounting.\n\nCompared to the Davuaz and TRENDnet picks below, this one's ability to power three separate devices at full Gigabit speed from one unit, rather than just one or two, delivers meaningfully more Gigabit-rated connectivity per dollar for a multi-device installation.\n\nBest for buyers who want full Gigabit speed across three powered devices at the lowest price in this comparison.",
     "specs": [
       "1 in 3 out, full 1000Mbps Gigabit speed",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GfAV5CwzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFTLQLVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFTLQLVR",
     "description": "This extender's listing specifically states a 90W total input power split across four output ports at full 1000Mbps Gigabit speed, with port 2 reaching a dedicated 60W and ports 3 through 5 delivering 30W each, letting it power one higher-wattage device alongside three standard ones at Gigabit speed throughout. Its worry-free guarantee specifically promises a hassle-free refund or replacement within 24 hours if any problem arises.\n\nCompared to the VIMIN pick above, this one's dedicated 60W high-power port makes it better suited for a PTZ camera or similar demanding device that needs more than standard PoE wattage, all while maintaining full Gigabit throughput.\n\nBest for buyers who need to power one higher-wattage device alongside standard ones, all at full Gigabit speed.",
     "specs": [
       "1 in 4 out, one 60W port + three 30W ports, all Gigabit",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GFMHoRuTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00SDFF6S0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00SDFF6S0",
     "description": "Its NDAA compliance specifically enables use in US and Canada government networking deployments.\n\nCompared to the VIMIN and Davuaz picks above, this one's 3-unit daisy chain reaching a total of 1312ft, combined with its established brand warranty, targets buyers who want a more institutionally-trusted Gigabit extender rather than the lowest possible price.\n\nBest for buyers who want the longest warranty and established brand support for a Gigabit extender.",
     "specs": [
       "Gigabit PoE+, 3-year TRENDnet warranty",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31M4KL1mDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWMSPLLF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWMSPLLF",
     "description": "This switch's listing specifically states it's powered entirely by the PoE network with no AC power supply required, maintaining full Gigabit 1000Mbps speed across its 1 in 3 out configuration with LED port status indicators for quick troubleshooting. Its 3-level cascading support extends PoE coverage across multiple hops without ever needing a local power connection.\n\nCompared to the VIMIN, Davuaz, and TRENDnet picks above, this one's combination of zero local power requirement and full Gigabit speed makes it a strong fit for installations where no nearby electrical outlet exists but full network speed still matters.\n\nBest for buyers who need zero local power at any point in the chain while maintaining full Gigabit speed.",
     "specs": [
       "No local power required, full Gigabit 1000Mbps",

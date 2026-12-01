@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 1,004 Amazon ratings",
     "reviews": "1,004 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ja9BAK1RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5PPDTVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5PPDTVR",
     "description": "The highest average rating in this guide with a matte black finish, a genuine metal base construction rather than color-specific engineering, this shelf's core structure matches the general metal-shelf category already covered elsewhere.\n\nHighest average rating of any pick in this guide. On price, it comes in below gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Basic design without additional accessory storage.",
     "specs": [
       "Matte black finish",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,096 Amazon ratings",
     "reviews": "3,096 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41gO3CCIg1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T",
     "description": "On the other side, Basic design without premium finish options.",
     "specs": [
       "Black powder-coated metal finish",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 330 Amazon ratings",
     "reviews": "330 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51y3uAmYlhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9882DJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9882DJK",
     "description": "A wood-based black-stained finish rather than a metal powder coating, this shelf's underlying construction matches the wood-shelf material category with a black stain applied over the base wood.\n\nOn the other side, Verify chip/wear resistance for a wood-stained black finish specifically.",
     "specs": [
       "Black-stained wood construction",
@@ -284,7 +284,7 @@ export const products: GuideProduct[] = [
     "rating": "3.7 stars from 5 Amazon ratings",
     "reviews": "5 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51yJX2JrnlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G722M14P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G722M14P",
     "description": "On the other side, Limited real-world evidence of black-finish durability.",
     "specs": [
       "Black finish, desktop bookshelf design",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 54 Amazon ratings",
     "reviews": "54 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41oUaLqsLtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4R17HMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4R17HMV",
     "description": "A different mounting style, clamp-on rather than freestanding, this black metal design shares the same powder-coating durability profile as other metal picks in this guide.\n\nOn the other side, Verify chip resistance for the specific clamp mechanism's black coating.",
     "specs": [
       "Clamp-on mounting, black metal finish",

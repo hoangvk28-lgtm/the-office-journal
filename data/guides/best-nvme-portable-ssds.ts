@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S",
     "description": "2 Gen 2 bridge, which caps real-world transfer speed at around 1050MB/s even though the NAND itself is capable of more.\n\nGenuine NVMe durability and random-access benefit. On price, it's actually priced above Samsung T7 Portable SSD 1TB Titan Gray, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Bulkier than the standard T7.",
     "specs": [
       "1TB capacity",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "2 Gen 2 bridge as the Shield, in a slimmer non-armored body.\n\n2 Gen 2 bridge ceiling as the Shield.\n\nOn the other side, Not suited for buyers chasing peak sequential numbers.",
     "specs": [
       "1TB capacity",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "2,363 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/312gFk3+1CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3377JBN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3377JBN",
     "description": "2 connectivity rated up to 2100MB/s, a genuine step up over Gen 2 only bridges.",
     "specs": [
       "1TB capacity",
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21K3rg5MWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT",
     "description": "Corsair's EX400U Survivor pairs an internal NVMe drive with an actual USB4 bridge rated up to 4000MB/s, which meaningfully narrows the gap to native NVMe speed.\n\nThe real tradeoff against that pick: Requires a USB4 or Thunderbolt-capable host port to matter.\n\nOn the other side, Premium price versus Gen 2 bridge drives.",
     "specs": [
       "1TB capacity",

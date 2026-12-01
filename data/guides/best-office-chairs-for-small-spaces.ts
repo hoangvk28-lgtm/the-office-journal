@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 64,003 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-office-chairs-for-small-spaces/bestoffice-mid-back.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQDM23S4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQDM23S4",
     "description": "This mid-back task chair keeps a standard 5-star base, which lands around 24 to 26 inches in diameter, one of the smaller footprints a chair with armrests can offer. The mesh backrest and sponge seat are basic but breathable, and the huge review count gives more confidence than most budget chairs at this price.\n\nBecause it lacks adjustable lumbar depth and only offers height adjustment, treat it as a chair for shorter daily sessions rather than all-day use. The rolling wheels make it easy to tuck under a small desk when not in use.",
     "specs": [
       "Mid-back mesh",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 68,389 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-office-chairs-for-small-spaces/furmax-mid-back.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B7K7N3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B7K7N3P",
     "description": "Furmax's mid-back mesh chair matches the BestOffice pick on price and base size, with a standard 5-star swivel base that keeps the floor footprint compact. Fixed armrests add roughly 24 to 26 inches to the total width, which is worth measuring against your desk apron height since fixed arms can't be lowered if they hit the underside of a low desk.\n\nWith the largest review count in this guide, it's a well-proven budget option for a small room. Lumbar support is a fixed contour rather than adjustable, so buyers with lower back sensitivity may want to add a cushion.",
     "specs": [
       "Mid-back mesh",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 537 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-office-chairs-for-small-spaces/sweetcrispy-managerial.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H294B67V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H294B67V",
     "description": "Sweetcrispy markets this chair for bedrooms and study nooks, which fits a small-space brief well since it keeps a 360-degree swivel on a compact standard base. The mid-back mesh design and comfy armrests are aimed at shorter sessions rather than a full workday.\n\nAt this size class, arms are typically fixed, adding to the effective footprint when pushed under a desk. If your desk has a low apron, measure clearance before buying since the armrests can prevent the chair from tucking fully underneath.",
     "specs": [
       "Mid-back mesh",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 3,442 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-office-chairs-for-small-spaces/neo-chair-cushion-seat.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXGB6L96?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXGB6L96",
     "description": "This NEO CHAIR model keeps the same compact 5-star base as the rest of this guide but skips built-in armrests entirely, which trims the total width by several inches, useful in the tightest rooms. The cushioned mesh seat and lumbar support are adjustable for height.\n\nDropping armrests reduces shoulder and neck support on long sessions, so this is a better fit for buyers who type for under two hours at a stretch or who don't rest their forearms on armrests anyway. It rolls easily and swivels on a standard base.",
     "specs": [
       "Mesh cushion seat",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 2,568 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-office-chairs-for-small-spaces/neo-chair-high-back-flip.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKNN49QP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKNN49QP",
     "description": "This high-back NEO CHAIR adds flip-up armrests, which let you fold the arms out of the way to slide the chair fully under a low desk apron, solving the clearance problem that fixed-arm chairs run into in small rooms. The standard 5-star base keeps the swivel footprint compact.\n\nThe high-back design adds height rather than width, so it doesn't affect floor footprint, but it does mean the chair sits taller when pushed in, worth checking against low shelving behind the desk. Lumbar and height are both adjustable.",
     "specs": [
       "High-back mesh",
@@ -342,7 +342,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 4,362 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-office-chairs-for-small-spaces/tralt-adjustable-lumbar.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQD3K8PJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQD3K8PJ",
     "description": "TRALT's executive-style mesh chair steps up in price but adds an adjustable lumbar support rather than a fixed contour, which matters for longer sessions in a small home office. It keeps a standard swivel base so the footprint stays in line with the other picks here.\n\nThe recline mechanism on this chair adds 10 to 15 inches of depth behind the chair at a 20 to 30 degree recline, which is worth checking against wall distance in a small room before reclining fully back.",
     "specs": [
       "Mesh executive style",
@@ -372,7 +372,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 6,155 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-office-chairs-for-small-spaces/tralt-mesh-wheels.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG6V2XGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG6V2XGS",
     "description": "This TRALT model carries a 330 lb rating and a sturdier frame than the budget-tier chairs in this guide, which tend to run 2 to 3 years before showing wear versus a longer lifespan on more reinforced frames. It keeps the same compact standard base footprint. At this price it sits above most compact-chair budgets, so it's best considered when you plan to keep the chair for years rather than a short-term dorm or apartment stay.",
     "specs": [
       "Mesh",
@@ -402,7 +402,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing, not yet rated",
     "reviews": "No Amazon ratings yet",
     "imageUrl": "/images/guides/best-office-chairs-for-small-spaces/marsail-headrest.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS",
     "description": "Marsail's high-back chair adds a headrest and 3D armrests to the standard compact-base formula, aimed at buyers who want more upper-body support without a bulky executive frame. The high back adds height, not floor footprint, so it still fits the small-space brief.\n\nAs a newer listing without an established review history, treat this as a pick worth watching rather than a proven long-term option. If the headrest and 3D arms matter to you, it's worth checking current reviews before ordering since the listing had no rating data at the time of research.",
     "specs": [
       "High back mesh",

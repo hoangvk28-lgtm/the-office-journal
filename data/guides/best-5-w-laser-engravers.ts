@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5123zwl-ntL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHHFHSG1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHHFHSG1",
     "description": "What sold us on Creality Falcon 5W Laser Engraver Machine is simple. The laser engraver machine offers a larger working area of 400x415mm for you to engrave and cut larger materials in one go. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.",
     "specs": [
       "Laser engraver machine offers a larger working area of 400x415mm",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413FX74lu+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3ZYYCXX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3ZYYCXX",
     "description": "Dig into the spec sheet and Creality Falcon A1C 5W Mini Laser Engraver holds up. Easily upgrade your creality falcon a1c with an innovative quick-swap module design that lets you change compatible laser modules in as little as 15 seconds, no complicated installation required. Achieve engraving speeds of up to 15,000 mm/min with the creality falcon a1c laser cutter and engraver machine.\n\nThis desktop laser engraver is designed for convenient everyday use. Designed with safety as a priority, this creality laser engraver machine features a fully enclosed class 1 eye-safe design that helps block laser exposure without requiring protective goggles during normal use. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Easily upgrade your creality falcon a1c with an innovative quick-swap module",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418htbyGRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM",
     "description": "ATOMSTACK P1 5W Laser Engraver Dual punches above its price tier. 2w infrared laser, laser engraver machine is the world's first entry-level class 1 safety laser engraving machine.\n\nBottom line: 110x110mm area and max processing height 50mm. Supported materials include wood, bamboo, paper, leather, cardboard, cork, rock, felt, fabric, mdf, coated metal, some dark opaque acrylic, etc. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Safe and easy for beginners, fda/class 1 laser safety: atomstack p1",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518gyUs8q8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQCWBPH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQCWBPH",
     "description": "Dig into the spec sheet and ACMER S1 Laser Engraver Machine holds up. Hate complicated software, confusing settings, or messy workflows? Acmer s1 laser engraver machine with 3500mw diode laser power, 36w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nOn top of that, Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. A strong contender once you look past the headline spec.",
     "specs": [
       "Hate complicated software, confusing settings, or messy workflows",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vSerbd03L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5N9RJVQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5N9RJVQ",
     "description": "04mm Laser Cutter and Engraving is simple. The longer engraving machine offers a 2500mw laser output and a class 4 laser for safe operation. 5\", ideal for most engraving tasks.\n\nOn top of that, The longer laser engraving tool is well suited to beginners, no installation required. The laser engraver machine supports wi-fi and USB connections. A strong contender once you look past the headline spec.",
     "specs": [
       "Longer engraving machine offers a 2500mw laser output and a class",

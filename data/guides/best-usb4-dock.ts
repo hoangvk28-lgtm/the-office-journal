@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ScAG+srFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX7NZJD7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX7NZJD7",
     "description": "This dock is specifically built as driverless, meaning it works with true plug-and-play performance across both macOS and Windows without installing manufacturer software first, a detail that matters directly if you switch between a work laptop and a personal Mac. 5GbE networking and 100W laptop charging through one USB4, Thunderbolt 4, or Thunderbolt 5 host connection.\n\nCompared to the Lenovo ThinkPad pick below, this one is brand-agnostic rather than tuned specifically for one laptop ecosystem, and its integrated lock slot plus VESA mounting options are aimed at shared or hot-desking office environments rather than a single dedicated desk. StarTech states the dock was tested across more than 100 monitors and major laptop brands before release.\n\nBest for buyers who want cross-platform driverless compatibility with dual high-refresh 4K support.",
     "specs": [
       "Dual 4K 144Hz or single 8K 60Hz, 2.5GbE",
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31N7lZpZwjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDB5J3VP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDB5J3VP",
     "description": "2 Gen 2 performance, a concrete throughput comparison rather than a vague speed claim, and it supports either one 8K 60Hz display or two 4K 144Hz monitors from a single connection. 1 power delivery supports up to 100W charging, enough to power most ThinkPad and other USB-C laptop models without a separate charger.\n\nCompared to the StarTech pick above, this one is specifically branded and tuned for the ThinkPad ecosystem while Lenovo states it works seamlessly across different operating systems, giving it broader compatibility than its ThinkPad-first branding suggests. Its universal compatibility claim extends the dock's practical use beyond just Lenovo hardware.\n\nBest for buyers who want a Lenovo-optimized dock with a stated 40Gbps bandwidth figure and broad OS compatibility.",
     "specs": [
       "40Gbps bandwidth, 8K 60Hz or dual 4K 144Hz",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21XHCPikLOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKB3GQBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKB3GQBM",
     "description": "This dock's 14-port design is specifically aimed at consolidating external hard drives, displays, speakers, and other peripherals through a single USB-C connection, more physical ports than either the StarTech or Lenovo picks in this comparison. Its included 180W power adapter delivers 100W of charging to the host laptop while still powering every connected peripheral simultaneously.\n\nCompared to the Lenovo pick above, this one prioritizes maximum port count and an all-metal durable casing over brand-specific optimization, appealing to buyers who connect many peripherals rather than just displays and a charger. Its dedicated power button lets you fully power down the dock for energy efficiency when not in use, a physical control the other picks in this comparison don't offer.\n\nBest for buyers who want the maximum port count for connecting many peripherals simultaneously.",
     "specs": [
       "14 total ports, all-metal casing",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fwO9-jZrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4QMP2Z3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4QMP2Z3",
     "description": "2 PCIe NVMe SSD enclosure, expandable up to 8TB with stated read speeds up to 2004MB/s, is a distinct feature none of the other three picks in this comparison offer, letting you add fast internal storage directly into the dock rather than connecting a separate external drive. 2 Gen 2x2 at up to 20Gbps for additional high-speed peripherals.\n\nCompared to the Razer pick above, this one targets creative professionals specifically, with single 8K 60Hz or triple 4K 144Hz display support aimed at design, video editing, and photography workflows. Its 130W input with 100W direct laptop charging is backed by a stated 2-year warranty, and the fan-based cooling activates only under full load.\n\nBest for buyers who specifically want built-in NVMe storage expansion alongside multi-display support.",
     "specs": [
       "Built-in M.2 NVMe enclosure, up to 8TB",

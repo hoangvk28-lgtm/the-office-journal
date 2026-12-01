@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,768 Amazon ratings",
     "reviews": "1,768 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yWYf2uT0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK",
     "description": "Connects via home-network Wi-Fi and can send scans to Mac, PC, mobile devices, and cloud services, standalone operation for cloud destinations without needing a computer on. For large batch or high-DPI color jobs, expect real latency versus a wired connection, this is a genuine tradeoff of the wireless convenience.\n\nCan also scan to a Chromebook via the mobile app, a real plus for Chromebook-based households or classrooms.\n\nChromebook support via mobile app.",
     "specs": [
       "Home-network Wi-Fi + USB",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,768 Amazon ratings",
     "reviews": "1,768 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41VnXqJ86dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FX5SRQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FX5SRQT",
     "description": "Identical home-network Wi-Fi capability to the rank-1 pick in a black finish, same standalone cloud-scanning and Chromebook support, same real-world caveat about large batch/high-DPI jobs running slower over Wi-Fi than a wired connection.",
     "specs": [
       "Home-network Wi-Fi + USB",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 326 Amazon ratings",
     "reviews": "326 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41wHhR2WCpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9B1H5VN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9B1H5VN",
     "description": "Built-in Wi-Fi 6, a genuine step up over basic Wi-Fi for connection speed and reliability in a crowded wireless environment, plus USB-C for wired use when large batch jobs need it. The touchscreen lets you select personalized scan profiles and destinations directly on the device.\n\nHighest rating among the wireless picks in this guide, though its smaller review count reflects a newer listing.\n\nThe standout detail is that touchscreen for on-device profile/destination selection. Balancing that out, smaller review count than the iX1300 picks.",
     "specs": [
       "Wi-Fi 6 + USB-C",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 132 Amazon ratings",
     "reviews": "132 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41m9omvtbvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9B1PMTS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9B1PMTS",
     "description": "The same Wi-Fi 6 plus USB-C iX2500 under a separate listing with a smaller review count. Compare current pricing between this and the rank-3 listing before buying, the hardware and wireless capability are identical.",
     "specs": [
       "Wi-Fi 6 + USB-C",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 5,857 Amazon ratings",
     "reviews": "5,857 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ty0waBx4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN",
     "description": "Real-world evidence this wireless connection holds up reliably, though the same large-batch/high-DPI slowdown caveat applies as with any wireless scanner.\n\nA solid choice if you want desktop-class throughput with wireless as the default connection.\n\nDesktop-class throughput with wireless connectivity.",
     "specs": [
       "Wireless + USB desktop scanner",
@@ -337,7 +337,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 2,294 Amazon ratings",
     "reviews": "2,294 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415ddFXTF8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083R3XYQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083R3XYQN",
     "description": "Included as an honest reference: this is a USB-powered, wired-only scanner, not a wireless option, despite surfacing in general scanner searches that touch on this topic. If wireless connectivity specifically is your requirement, look to the ScanSnap or Epson picks above instead.\n\nStill a strong duplex compact scanner if you decide wired USB actually suits your workflow better than wireless, avoiding the batch/high-DPI slowdown wireless connections introduce entirely.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "USB-powered only, no wireless",
@@ -367,7 +367,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 2,338 Amazon ratings",
     "reviews": "2,338 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/218Q14ube6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B",
     "description": "Another honest wired reference: USB-powered with no wireless connectivity, included for buyers who want a portable scanner and are comfortable with wired-only operation. A real 20-sheet ADF hopper and explicit 500 scans/day rating are genuine pluses independent of the wireless question.\n\nIf you specifically need wireless, this isn't your pick, but it's a solid portable option if wired USB is fine for your use case.",
     "specs": [
       "USB-powered only, no wireless",

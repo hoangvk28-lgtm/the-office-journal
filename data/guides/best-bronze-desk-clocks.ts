@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "46",
     "imageUrl": "https://m.media-amazon.com/images/I/41KKs7gB4tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSK1PRGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSK1PRGV",
     "description": "A confirmed bronze finish with a genuine revolving pendulum mechanism, the most substantial mantel-style piece in this comparison.\n\nConfirmed bronze finish with genuine pendulum mechanism. On price, it's actually priced above NIKKY HOME Vintage Bronze Small Table Clock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price of the confirmed-bronze options here.",
     "specs": [
       "9 inch mantel clock, bronze finish",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "6",
     "imageUrl": "https://m.media-amazon.com/images/I/41EgSE7MtOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G785C5D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G785C5D9",
     "description": "A bronze-labeled small table clock with a silent movement, though with a very small review sample worth noting.",
     "specs": [
       "Small table clock, bronze finish",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "62",
     "imageUrl": "https://m.media-amazon.com/images/I/51vOzTtxG9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFDWS9R8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFDWS9R8",
     "description": "On the other side, Verify current listing for exact bronze vs.",
     "specs": [
       "Mantel-style, vintage design",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "447",
     "imageUrl": "https://m.media-amazon.com/images/I/41n3D2P5IpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CMPGYN9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CMPGYN9",
     "description": "The real tradeoff against that pick: If you want an alarm-free clock, this isn't it.\n\nOn the other side, If you want an alarm-free clock, this isn't it.",
     "specs": [
       "Mantel style, bronze-toned finish",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3,530",
     "imageUrl": "https://m.media-amazon.com/images/I/41QEWuh36ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XRXN7QT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XRXN7QT",
     "description": "On the other side, Verify current listing for exact bronze tone versus general vintage finish.",
     "specs": [
       "Vintage analog design"

@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 67,972 Amazon ratings",
     "reviews": "67,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41w1NL7yU4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR",
     "description": "\\n\\nAppropriate for light-duty electronics, a lamp, a router, basic peripherals, this tier's budget can be depleted faster than a higher-joule pick by a handful of moderate fluctuations.\n\nOn the other side, Best scoped to light-duty use, not a full desk setup.",
     "specs": [
       "1080 joules surge protection",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 10,417 Amazon ratings",
     "reviews": "10,417 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41DQteekppL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NP57YRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NP57YRG",
     "description": "A 2-pack at 1080 joules each with a long 12ft cord, useful for reaching distant light-duty outlet needs in two locations. \\n\\nAt this joule tier, verify UL 1449 specifically rather than assuming any UL marking covers real surge-suppression performance, since budget units at this tier have the most incentive to skip that additional testing cost.\n\nSet against the HANYCONY Surge Protector Power Strip, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, No USB ports.",
     "specs": [
       "12ft cord, 2-pack",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 12,978 Amazon ratings",
     "reviews": "12,978 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31mmZ8+YtxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKJKL5DF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKJKL5DF",
     "description": "\\n\\nDon't repurpose this from a drawer for new sensitive-equipment protection without knowing its history, a secondhand unit may already have absorbed surges from prior use.\n\nRelative to the Mifaso 2 Pack Power Strip, this pick leans toward a different priority, whether that's a lower price, more outlets, or a form factor suited to a different install situation.\n\nOn the other side, Only suitable if your device sits very close to the outlet.",
     "specs": [
       "1ft short cord, flat plug",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 6,466 Amazon ratings",
     "reviews": "6,466 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31ovehM96AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006B81E?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006B81E",
     "description": "600 joules dedicated to a single device, below the 1000-joule tier but undiluted for one piece of light-duty equipment. \\\n\\\nSingle-device dedication at this tier means no shared-load depletion across multiple devices, a real advantage even at a lower absolute joule number. Compared with the One Beat Power Strip Surge Protector above, this pick trades some of that pick's proven track record for a different balance of price and joule rating, worth weighing against your own equipment. On the other side, Below the standard 1000-joule tier.",
     "specs": [
       "Single outlet, 600 joules",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 2,241 Amazon ratings",
     "reviews": "2,241 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31e0JpMEJvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NP7VSNK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NP7VSNK",
     "description": "1350 joules, a genuine step above the strict 1000-joule tier, dedicated to a single device at an affordable price. \\n\\NA good option if you want a bit more headroom above the entry tier without stepping all the way up to a 2000-joule multi-outlet strip.\n\nSet against the Eaton Tripp Lite SPIKECUBE Single Outlet Surge Protector Power Strip, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Single outlet only.",
     "specs": [
       "Single outlet, 1350 joules",

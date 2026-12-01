@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z7bU82FDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A128S24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A128S24",
     "description": "TP-Link TL-SG105 is the top pick in this comparison. 5× 10/100/1000mbps rj45 ports supporting auto negotiation and auto mdi/mdix. Latest innovative energy-efficient technology greatly expands your network capacity with much less power consumption and helps save money.\n\nAgainst NETGEAR 5-Port Gigabit Ethernet Unmanaged Network Switch (GS105NA), the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: flow control provides reliable data transfer and fanless design ensures quiet operation.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "5× 10/100/1000mbps rj45 ports supporting auto negotiation and",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PCBXubr5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000BVYT3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000BVYT3",
     "description": "NETGEAR 5-Port Gigabit Ethernet Unmanaged Network Switch (GS105NA) is a strong alternative worth comparing directly against the top pick. 0gbps ethernet ports for high-speed connectivity. Simple plug-and-play setup with no software to install or configuration required.\n\nAgainst TP-Link TL-SG105, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: compact metal design supports desktop or wall-mount placement for versatile installation.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Features 5 x 1.0gbps ethernet ports for high-speed connectivity",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fJIwOGPRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00N0OHEMA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00N0OHEMA",
     "description": "TP-Link 5-Port Gigabit Ethernet Easy Smart Switch| Plug and Play is a strong alternative worth comparing directly against the top pick.\n\nCompared with TP-Link TL-SG105, the core capability is similar, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "See full specifications on the product listing"
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3170T4eTHNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMXXPTVH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMXXPTVH",
     "description": "TP-Link TL-SG105S-M2 is a strong alternative worth comparing directly against the top pick. 5-gigabit ports unlock the highest performance of your multi-gig bandwidth and devices, and provide up to 25 gbps of switching capacity. Built for lan parties, home entertainment, small and home offices, and instant transfer for workstations.\n\n5 gbps without the need to upgrade to cat6 wiring, reducing wiring costs and hassle.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "5× 2.5-gigabit ports unlock the highest performance of your",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vqMB5haFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A121WN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A121WN6",
     "description": "TP-Link 8 Port Gigabit Ethernet Network Switch is a strong alternative worth comparing directly against the top pick. Tp-link live 24x7 technical support.\n\nAgainst TP-Link TL-SG105, the gap isn't in the basics, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Tp-link live 24x7 technical support"
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DPYjSDQ1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MPVR50A?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MPVR50A",
     "description": "NETGEAR 8-Port Gigabit Ethernet Unmanaged Network Switch (GS108) is the priciest pick in this lineup. 0gbps ethernet ports for high-speed connectivity. Simple plug-and-play setup with no software to install or configuration required.\n\nIt sits close to TP-Link TL-SG105 on paper, so the real decision comes down to a specific detail rather than a big capability gap: compact metal design supports desktop or wall-mount placement for versatile installation.\n\nGo with this pick if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Features 8 x 1.0gbps ethernet ports for high-speed connectivity",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MZRiYMZjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9W9YNWD",
     "description": "NETGEAR 8-Port Gigabit Ethernet Easy Smart Managed Network Switch (GS308E) is a strong alternative worth comparing directly against the top pick. 8 x 1gbps auto-negotiating ports work the moment you plug in, full-gigabit speed over cat5e/cat6 cabling. Easy smart web gui on windows, mac or linux, no app or windows-only utility, unlike many competing switches.\n\nSet it next to TP-Link TL-SG105 and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: up to 64 vlans, qos, igmp snooping and port mirroring keep voice, video and data fast, secure and organized.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "8 x 1gbps auto-negotiating ports work the moment you plug in",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mABHEKN8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00K4DS5KU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00K4DS5KU",
     "description": "TP-Link 8 Port Gigabit Switch is a strong alternative worth comparing directly against the top pick. Expand your network with 8 high-speed ethernet ports. Manage and configure your network effortlessly via a web interface/free software.\n\nAgainst TP-Link TL-SG105, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: segment traffic with up to 32 vlans simultaneously (out of 4K vlan ids) for better security.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Expand your network with 8 high-speed ethernet ports",

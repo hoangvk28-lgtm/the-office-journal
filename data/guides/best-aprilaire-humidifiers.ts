@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311apQC+n2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00R3GEJ6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00R3GEJ6K",
     "description": "AprilAire 500M Whole-House Humidifier is the top pick in this comparison. This humidifier was designed and manufactured in the usa by Aprilaire, the inventor of the whole home evaporative humidifier, and the leader in indoor air quality solutions. Up to 3,600 square feet in tightly built homes with a capacity of 12 gallons per day.\n\nAgainst AprilAire 800 Whole-House Steam Humidifier, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Humidifier was designed and manufactured in the usa by Aprilaire",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31tF3s8I39L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM85KV9F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM85KV9F",
     "description": "AprilAire 800 Whole-House Steam Humidifier is the top-tier pick in this comparison. This high output steam humidifier was designed with electrode technology and manufactured in the u. Up to 10,300 square feet in tightly built homes.\n\nSide by side with AprilAire 500M Whole-House Humidifier, the real difference worth noting is electrode technology requires impurities in the water to promote the transfer of electricity.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "High output steam humidifier was designed with electrode technology and manufactured in the u",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41odC8UnKUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C95B9GN2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C95B9GN2",
     "description": "Whole-House Small Bypass Evaporative Humidifier is a strong alternative worth comparing directly against the top pick. Help minimize the formation of bacteria, viruses, fungi, and dust mites that thrive in low humidity and help preserve wood floors, cabinetry, furnishings, and other items susceptible to dry air. Deliver 12 gallons of moisture per day in homes up to 3,600 sq.\n\nSide by side with AprilAire 500M Whole-House Humidifier, the real difference worth noting is no need to find the parts yourself.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Help minimize the formation of bacteria",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31p+qHjkElL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00DJVISBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00DJVISBK",
     "description": "AprilAire 700M Whole-House Fan Powered Humidifier is a strong alternative worth comparing directly against the top pick. Up to 5,300 square feet in tightly built homes with a capacity of 18 gallons per day. Pulls heated air directly from the furnace through the humidifier.\n\nAgainst AprilAire 500M Whole-House Humidifier, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Humidifier was designed and manufactured in the usa by Aprilaire",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ft+7ztM3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000PY1IQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000PY1IQ6",
     "description": "AprilAire 600M Whole-House Humidifier is a strong alternative worth comparing directly against the top pick. This humidifier was designed and manufactured in the usa by Aprilaire, the inventor of the whole home evaporative humidifier, and the leader in indoor air quality solutions. Up to 5,000 square feet in tightly built homes with a capacity of 17 gallons per day.\n\nSet next to AprilAire 500M Whole-House Humidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Humidifier was designed and manufactured in the usa by Aprilaire",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Qf9aPL8iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCD95GVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCD95GVR",
     "description": "AprilAire 720AKZ Whole-House Fan-Powered Evaporative Humidifier, 21 GPD is a strong alternative worth comparing directly against the top pick. Delivers 21 gallons per day of humidification and balances humidity quicker than ever to satisfy larger homes. Built with superior sustainability in mind.\n\nAprilAire 500M Whole-House Humidifier is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Delivers 21 gallons per day of humidification and balances",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412AqmzzrHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00R3FY6KA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00R3FY6KA",
     "description": "AprilAire 700 Whole-House Humidifier is a strong alternative worth comparing directly against the top pick. This humidifier was designed and manufactured in the usa by Aprilaire, the inventor of the whole home evaporative humidifier, and the leader in indoor air quality solutions. Up to 5,300 square feet in tightly built homes with a capacity of 18 gallons per day.\n\nAprilAire 500M Whole-House Humidifier lands in a similar spot overall, but the deciding factor between the two is pulls heated air directly from the furnace through the humidifier.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Humidifier was designed and manufactured in the usa by Aprilaire",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518k0fSuXfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCDPGQ18?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCDPGQ18",
     "description": "AprilAire 720MKZ Whole-House Fan-Powered Evaporative Humidifier, 21 GPD is a strong alternative worth comparing directly against the top pick. The included manual control is duct or wall mount compatible, provides a dry-contact closure and conveniently measures changes in humidity. The 720mkz humidifier features a hybrid fan that maximizes even distribution of air across the panel for increased output and efficiency **on high speed vs.\n\nAgainst AprilAire 500M Whole-House Humidifier, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Included manual control is duct or wall mount compatible",

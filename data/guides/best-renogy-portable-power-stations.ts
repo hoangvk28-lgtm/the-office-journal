@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310VNHl7SFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8Y379GQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8Y379GQ",
     "description": "This runs a stated 99% of appliances at 2400W output with 3600W surge, reliably handling fridges, coffee makers, and off-grid solar systems. A built-in under-20ms UPS reduces sudden shutdowns during unexpected outages, keeping essential devices powered through interruptions.\n\nFive charging options (AC, solar, AC+solar hybrid, gas generator, car) reach 0-80% in just 1 hour, genuine flexibility whether at home, on the road, or fully off-grid. At just 25dB, it operates quietly enough for peaceful camp or home use, with app monitoring available remotely. A built-in TT-30 outlet plugs directly into RV systems, and durable cells rated for 3000+ cycles back years of dependable long-term use.",
     "specs": [
       "2048Wh, 2400W (3600W surge)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gqxATXvhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9L7WPXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9L7WPXJ",
     "description": "Note an MC4-to-XT60 cable is needed separately to connect the two.\n\n97 inch backpack-sized package with a magnetic closure instead of traditional snaps or Velcro. Three device ports (USB-C PD 45W, dual USB-A) charge devices directly from the panel, and four adjustable kickstands with a 3-angle (40/50/60 degree) range optimize solar capture in the field.",
     "specs": [
       "2048Wh, includes 200W E.Flex panel (25% eff.)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CvFaQf-fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNPHD4VY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNPHD4VY",
     "description": "5%, meaningfully more power from the same sunlight especially in limited space or cloudy conditions. 89 lbs, it's documented the lightest in its class with a magnetic closure folding design.\n\nThree device ports charge phones, tablets, laptops, and cameras directly via USB-C PD (45W) and dual USB-A, while an MC4 output connects to power stations or 12V battery systems including AGM, LiFePO4, and deep cycle types. IP65 dust and splash protection plus UL 61730 safety certification with CE, RoHS, and FCC compliance back genuine outdoor reliability, covered by a 2-year warranty.",
     "specs": [
       "200W, 25% efficiency, 13.89 lbs",

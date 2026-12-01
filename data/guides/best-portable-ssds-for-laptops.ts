@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "SanDisk's Extreme balances 1050MB/s USB-C speed with IP65 water and dust resistance, a dependable everyday laptop companion that performs consistently across most modern laptop USB-C ports.\n\nReliable everyday speed across most modern laptop USB-C ports. On price, it's actually priced above Samsung T7 Portable SSD 1TB Titan Gray, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Sustained speed can dip once cache fills.",
     "specs": [
       "2TB capacity",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "On the other side, 1050MB/s ceiling is not the fastest tier available.",
     "specs": [
       "1TB capacity",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "2,363 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/312gFk3+1CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3377JBN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3377JBN",
     "description": "2, a genuine step up for laptop users with a newer, faster USB-C port.\n\nOn the other side, Not every laptop's USB-C port supports this tier.",
     "specs": [
       "1TB capacity",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S",
     "description": "Samsung's T7 Shield adds a rugged rubberized shell to reliable 1050MB/s speed, a sensible pairing for a laptop that travels frequently in a bag alongside other gear.\n\nThe real tradeoff against that pick: Bulkier than the non-shielded T7.\n\nOn the other side, Sustained speed can dip once cache fills.",
     "specs": [
       "1TB capacity",

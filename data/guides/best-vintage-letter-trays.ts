@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cscKCkiNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XYCKJ35?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XYCKJ35",
     "description": "MyGift Whitewashed Wood Letter Tray is the strongest all-around choice here. Multipurpose whitewashed wood desktop tray with a burnished metal label holder well suited to organizing supplies in your home or office. Rectangular storage tray is great for keeping papers, file folders, notebooks, magazines and more.\n\nAgainst Snughome Vintage Wood File Organizer Desktop, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Multipurpose whitewashed wood desktop tray with a burnished metal",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Y4zAsoooS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093G9FKPX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093G9FKPX",
     "description": "Snughome Vintage Wood File Organizer Desktop is a strong alternative worth comparing directly against the top pick. Features 4 open storage spaces designed to adjust each shelf based on your desired needs as an option for longer items like books, magazines, mails, letters, larger folders, sticky notes and more. Crafted from particleboard with a rustic finish and streamlined silhouette, it’s well suited to mixing a little minimalist modern style into any space.\n\nAgainst MyGift Whitewashed Wood Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Mutiple storage spaces",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413XWhsCQFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1148Z1W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1148Z1W",
     "description": "Yeaqee 4 Pcs Stackable Organizer Tray Wood Desk Organizer is a strong alternative worth comparing directly against the top pick. With 4 trays included in the package, this vintage paper tray organizer ensures that you have ample storage space to keep your workspace organized and clutter free. The stackable paper tray organizer is crafted with quality wood that exudes vintage sophistication and rustic elegance, making it the ideal addition to any workspace.\n\nSet next to MyGift Whitewashed Wood Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Efficient storage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51piRzlyzJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY734LC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY734LC4",
     "description": "Simple Trending 4-Tier Desk File Organizer is a strong alternative worth comparing directly against the top pick. The structure of the organizer is simple and comes with easy-to-understand installation instructions, you can easily complete the assembly within 5 minutes.\n\nMyGift Whitewashed Wood Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "4 tier organizer size:15.2\" d x 10.75\" w x 11.8\" h",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IjHonBDDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H2N13TZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H2N13TZ",
     "description": "KIRIGEN Wood Paper Tray Set of 2 is a strong alternative worth comparing directly against the top pick. Built from wood with mortise-and-tenon style joints and metal label holders, this desk organizer adds warm texture while helping sort papers, mail, files and small office items on a desktop or counter.\n\nAgainst MyGift Whitewashed Wood Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Wood construction",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nzQgT-gJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB5V8PQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB5V8PQ6",
     "description": "DAOUTIME 3-Tier Paper Letter Tray is a strong alternative worth comparing directly against the top pick. This letter tray organizer is suitable for children's homework, school supplies, and books. Great for organizing printer paper.\n\nAgainst MyGift Whitewashed Wood Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Business office desk organizer",

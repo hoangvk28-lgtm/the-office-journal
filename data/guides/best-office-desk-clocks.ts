@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41i8q0Okr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC",
     "description": "This hand-carved marble clock has genuine executive-desk presence, the kind of material and finish appropriate for a corner office or a client-facing reception desk. Its polished modern design avoids anything novelty or casual. Genuine executive-level material and presence. On value, which is worth weighing if cost is your deciding factor between the two. On the other side, Verify current review data on the listing.",
     "specs": [
       "Hand carved marble construction",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51VmsHegsZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A9ZJ84K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A9ZJ84K",
     "description": "In an open office, a ticking clock is a genuine distraction shared by everyone nearby, and this clock's non-ticking, silent 24-hour movement solves that directly. The plain black finish is unobtrusive, exactly what you want in a shared professional space.\n\nOn the other side, 24-hour format may need adjustment for some staff. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "24-hour silent, non-ticking movement",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-tdoWEyKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V7CQ62G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V7CQ62G",
     "description": "This glass table clock with silver accents has a formal, polished look appropriate for a reception desk or a shared conference table, and its optional custom engraving can add a company name or department if you want that touch. Executive Gift Shoppe specializes in this exact formal desk category.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Glass construction",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-TkueeUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D",
     "description": "For a personal desk rather than a shared or client-facing space, this compact wood clock offers a professional, understated look without the investment-piece price of marble or glass. Its silent tick movement suits close-range desk placement.\n\nThe real tradeoff against that pick: Less visual statement for a shared or client-facing space.\n\nOn the other side, Verify current review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "4-3/8 inch diameter",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DeMvzCZ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL",
     "description": "If your office desk needs a digital display with date and temperature, this corded LED clock keeps a clean black professional look with an automatic brightness dimmer, useful in an office with variable lighting throughout the day. It is inherently silent, no ticking at all.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Corded LED display",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+mFh63FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD",
     "description": "For an office with warmer wood-toned furniture, this gold analog mantel clock is a professional-looking, silent-movement pick that avoids the colder black and white finishes elsewhere in this guide. 1 inch face is legible across a shared desk or small meeting room.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.3 x 9.1 inch analog face",

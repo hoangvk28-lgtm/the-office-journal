@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EkMWbwMtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLV9PML4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLV9PML4",
     "description": "Samsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor is the strongest all-around choice here. 7 times the pixel density of full HD for incredibly detailed pinsharp images. Hdr10 provides brighter highlights and nuanced shadow for added depth - making every scene feel more vivid and realistic.\n\nThe 180hz refresh rate minimizes lag for gameplay with ultra-smooth action, which is the main thing that distinguishes this pick from Acer Nitro 27in 4K 3840x2160 IPS 72Hz DFR 144Hz Gaming Monitor VG270K L1.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Qhd resolution (2560 x 1440) has 1.7 times",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JdlXAUIqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS3FHR7L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS3FHR7L",
     "description": "Acer Nitro 27in 4K 3840x2160 IPS 72Hz DFR 144Hz Gaming Monitor VG270K L1 is a strong alternative worth comparing directly against the top pick. The vg270k 27\" ips monitor with 3840 x 2160 uhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Quality visuals",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4172aUcZvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG1GTG2",
     "description": "ASUS TUF Gaming VG27UQ1A 27 Inch 4K 160Hz G-SYNC Gaming Monitor is the top-tier pick in this comparison. Features 3840 x 2160 resolution gaming monitor with ultra-fast 160hz refresh rate designed for professional gamers and immersive gameplay. Elmb sync technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nAgainst Samsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Features 3840 x 2160 resolution gaming monitor with ultra-fast",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+rKFJrdrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRMYSKQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRMYSKQL",
     "description": "ZZA 27 Inch 4K Gaming Monitor, UHD(3840x2160) 4K 144Hz Flat Monitor is a strong alternative worth comparing directly against the top pick. 27 Inch 4K 144hz gaming monitor, offering a crystal-clear uhd resolution of 3840x2160 and a remarkable contrast ratio of 4000:1, well suited to both gaming and creative projects. 4, this 27-inch flat panel display supports seamless connections to a variety of devices, making it ideal for both your PC and gaming consoles.\n\nSamsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27 Inch 4K 144hz gaming monitor",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eppiVRT-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZQV1MB",
     "description": "CRUA 32\" 4K UHD 160Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. 4K curved monitor: this 32inch 4K uhd curved monitor with 3840×2160 resolution and 1500r curvature delivers sharp detail and a wider, more immersive field of view. Enjoy fluid visuals with a 160hz refresh rate that helps reduce blur and input lag during fast movement.\n\nSamsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4K curved monitor",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Tk-F0OccL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXX8Z6SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXX8Z6SW",
     "description": "SANSUI 27\" 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Sanui 27\" dual mode (4K 160hz/144hz or fhd 1080p 320hz/240hz) PC monitor for gaming & office. Mprt 1ms response time丨freesync premium丨ai crosshair丨sniper scope丨night vision丨racing/rts game mode.\n\n5mm audio jack丨speakers built-in is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Sanui 27\" dual mode (4K 160hz/144hz or fhd 1080p 320hz/240hz) PC monitor for gaming & office",

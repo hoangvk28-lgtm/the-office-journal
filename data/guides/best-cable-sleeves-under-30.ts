@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KKbbEjE9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5G3D56X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5G3D56X",
     "description": "Spiral Cable Wrap is our overall pick in this lineup. Our cable organizer come in various styles. The core of the cable sleeve is made of high-quality pp material, which is wear-resistant and corrosion-resistant.\n\nThe wire management adopts a spiral design, making manual installation convenient and easy, which is the main thing that distinguishes this pick from Fanoshon PC Cable Management Sleeve Tube Desk Cord Organizer 2 PCS Black.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "More colors and sizes",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OFEjp6k8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09P7YWJCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09P7YWJCQ",
     "description": "Fanoshon PC Cable Management Sleeve Tube Desk Cord Organizer 2 PCS Black is a strong alternative worth comparing directly against the top pick. 7/8 Inch diameter cable cover allows you to organize 2 power cables and 4 USB /HDMI cables into the tube, well hiding your unsightly computer cables under desk, keeping your room tidy and clean. Our cable cover is made of high quality pe, anti-tear, anti-wear, insulation and heat resistance, easy to cut and remove.\n\nSet next to Spiral Cable Wrap, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "7/8 Inch diameter cable cover allows you to organize 2 power",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uW3pw+ZxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8NWHVWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8NWHVWL",
     "description": "60\" Trolling Motor Cable Sleeve is a strong alternative worth comparing directly against the top pick. Installing the cable sleeve cover is quick and effortless. 5\", this cable sleeve can be easily trimmed.\n\nThe gap between this and Spiral Cable Wrap isn't in the essentials, it shows up in this trolling motor wire wrap cover acts like a protective jacket.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Durable and waterproof material",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IogL+eTkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00QQXQ4GE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00QQXQ4GE",
     "description": "Electriduct 2\" PET Expandable Braid Sleeving Flame Retardant Flexible Wire Mesh is a strong alternative worth comparing directly against the top pick. Constructed of durable expandable pet material for resistance to abrasion, chemicals, and more. Used in many applications including home, theater, office, marine, automotive and industrial.\n\nAgainst Spiral Cable Wrap, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "3.14\"",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3MKGH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3MKGH",
     "description": "Alex Tech 25ft - 1 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the premium option here, positioned above the rest on price. Our cord protector keeps cat from chewing cables.\n\nSet next to Spiral Cable Wrap, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Operating temp (degree f.):-103",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-+M1nSkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWZ8RTNQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWZ8RTNQ",
     "description": "Mxlvst 26ft-1/2 inch Expandable Braided Cable Sleeving Black is the best-value option in this roundup, priced lowest without a real capability gap. Made of grade pet polyester, this expandable braided cable sleeve features great flexibility and stretchability. 3ft (8m) long sleeving, you can cut cable sleeve freely to your needed length with scissors.\n\nSide by side with Spiral Cable Wrap, the real difference worth noting is this pet wiring sleeve adopts tight woven build to block pet gnawing, grime and abrasion.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Flexible expandable design",

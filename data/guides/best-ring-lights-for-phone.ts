@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DFP3dJ-xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9QT91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9QT91",
     "description": "ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip is the top pick in this comparison. The selfie light has 3 light modes (white, natural, warm) from 2500k-6500k color temperature adjustable to meet all your needs, allowing you to be charming in any surroundings.\n\nUBeesize 12\" LED Ring Light with 62\" Tripod Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Best light effect cri 97+",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fDvi1ZJEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L5VKNWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L5VKNWR",
     "description": "UBeesize 12\" LED Ring Light with 62\" Tripod Stand is the priciest pick in this lineup. Equipped with 240 high-efficiency leds, this 10w ring light delivers bright, stable and evenly diffused illumination. Adjust power, color temperature and brightness directly from the responsive touch-control panel.\n\nALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "240 high-efficiency leds",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ukTz1xxYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZB58CY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZB58CY",
     "description": "Portable Selfie Light for iPhone: Rechargeable Phone Fill Lights is a strong alternative worth comparing directly against the top pick. Cri 97+ best light effect: this selfie light emits soft and even light, naturally grinding the skin and capturing good skin even without makeup. This ring light weighs only 60 grams and can fit into any pocket or bag, making it the preferred portable lighting for selfies, live streaming, phone light for video recording, and travel content creation.\n\nAgainst ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Cri 97+ best light effect",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hLOYHG5nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JPCSDMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JPCSDMP",
     "description": "Weilisi 10\" Ring Light with Stand 72'' Tall & Phone Holder, 38 Color Modes is a strong alternative worth comparing directly against the top pick. New RGB dynamic modes and 3 normal colors: selfie ring light has warm light, white light, daylight, red, yellow, green, sky blue, blue, purple, RGB light provide 39 dynamic, breathing and illusory color mode. Our light ring features exclusive stepless speed regulation and dimming.\n\nWeighing this against ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip, this tripod for the ring light reaches a maximum height of 62\" and an overall height of up to 72\" ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "New RGB dynamic modes and 3 normal colors",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kFDjToliL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08B3X7NXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08B3X7NXC",
     "description": "SENSYNE Ring Light with Stand is a strong alternative worth comparing directly against the top pick. 3 Color modes (warm, natural, cool) with 10 brightness levels let you easily create soft, even lighting for tiktok, zoom calls, makeup, and video recording. 7\" to 50\", well suited to desk use, standing filming, or full-body shots.\n\nSet next to ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "well suited lighting for video, makeup & streaming",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41udz7DZW1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ79NKXK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ79NKXK",
     "description": "TELESIN C03 Magnetic Selfie Light is a strong alternative worth comparing directly against the top pick. Telesin 3-in-1 magnetic beauty selfie light for phones - fill light compatible with magsafe, level up your photography and works as a reliable partner for photos, selfies, video shooting, vloggings, and makeup sessions. Imagine every selfie radiating that red-carpet glamour!\n\nALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Instant magnetic attachment",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZT-dMyjbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHJ1HQQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHJ1HQQP",
     "description": "Selfie Light, Rechargeable Phone Light Clip with Digital Display is the best-value option in this roundup, priced lowest without a real capability gap. Enhance your selfies, tiktok videos, and zoom calls with this powerful clip-on selfie light. Attach the light in seconds with the simple plug-and-play clip design, no screws or adjustments needed.\n\nALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip covers similar ground, though the flexible clip securely fits phones, laptops, tablets, mirrors, without blocking the screen is what tips the choice one way or the other.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "High-brightness LED phone light with 3 color modes",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d9dXlgfIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097SS6K9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097SS6K9M",
     "description": "Clip on Ring Light is a strong alternative worth comparing directly against the top pick. Do you feel annoyed about the blurry photos s caused by the poor light? Cold, natural and warm, which can help you easily adjust the color, and take well suited picture under different ambient lighting condition.\n\nWeighing this against ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip, the photo will be not clear, if the light source is too dark ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Do you feel annoyed about the blurry photos s caused by the poor light",

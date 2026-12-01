@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41boFV9SjbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBVT8RKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBVT8RKJ",
     "description": "8 cu ft, this is one of the largest capacities in this comparison, combining fingerprint recognition with a traditional key backup for dual access reliability. Eight locking bolts total (5 living bolts on the door, 3 dead bolts behind it) give substantial forced-entry resistance.\n\nA seamless door panel and thick metal body with fireproof plaster address fire risk, while a sealed construction independently handles water damage, and the extra-large cabinet-style design suits business assets alongside personal valuables.",
     "specs": [
       "9.8 cu ft, 124 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ftm-p2UuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4QKX548?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4QKX548",
     "description": "This safe documents a specific 35 minutes at 1800°F rating and uses advanced semiconductor fingerprint technology recognizing authorized users in under 1 second, storing up to 29 fingerprints, notably fast biometric performance.\n\nAt 85 lbs with reinforced cold-rolled steel and a thick pry-resistant door, the manufacturer specifically notes no pre-drilled mounting holes are included to preserve fire-resistant construction, a deliberate design tradeoff worth knowing before planning to anchor it.",
     "specs": [
       "85 lbs, 35 min at 1800°F",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XOe8jjWiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7HL7SH3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7HL7SH3",
     "description": "A distinctive triple-door design lets you set different codes and use different keys for each door panel, an ideal setup for a family, apartment, or office sharing one large safe with separate private compartments.\n\nReinforced low-carbon alloy steel with 5 solid living bolts backs the security, and the bottom door includes an adjustable and removable shelf, while a front deposit slot lets money go in without opening the door.",
     "specs": [
       "8.0 cu ft, triple-door independent design",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4140+VSHjcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYNXWQ3N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYNXWQ3N",
     "description": "6 cu ft safe flexible organization into up to four compartments or open space, and a concealed bottom lock box adds a hidden extra layer of protection for passports or sensitive files.\n\nSeven solid lock bolts and a 65mm alloy steel door provide substantial forced-entry resistance, and the listing specifically highlights dual-authentication (password plus physical key) for business cash-management scenarios like hotels or retail.",
     "specs": [
       "8.6 cu ft, dual-door design, 2 shelves",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VlfIIUXkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58",
     "description": "77-inch door and four 1-inch live-locking bolts.\n\nAn external hinge design keeps hinge hardware outside the storage chamber while a recessed inner hinge-side structure keeps the door secured even if the outer hinge is attacked, a specific dual-layer hinge security approach. TIGERKING backs it with a 1-year warranty and fire-damage replacement support.",
     "specs": [
       "3.47 cu ft, 81.9 lbs, UL 72 standard tested",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-pqdzkxAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLGL8XSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLGL8XSY",
     "description": "Tested to 1800°F for a genuine 60 minutes, this safe uses a traditional mechanical key lock with no batteries, passcodes, or electronic components at all, a deliberate simplicity choice for buyers wanting zero digital dependency.\n\nA soft patented interior lining protects delicate items from scratches and light moisture, and three removable shelves organize the substantial interior, with factory-drilled mounting holes and included fire-resistant hole covers for unused openings.",
     "specs": [
       "60 min at 1800°F, mechanical key lock only",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+ZaOADbhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ83PN3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ83PN3G",
     "description": "This is UL classified for 2 hours at 1850°F, a notably longer duration than the 30-minute chests in this category, and separately ETL verified for 24 hours in up to 5 inches of water. Master Lock backs this with over a century of lock-making credibility.\n\nSix 1-inch door bolts, steel construction, a pry-resistant hinge bar, and bolt-down hardware give this real physical security alongside the fire rating, at a substantial 2 cu ft capacity for a full-size home safe.",
     "specs": [
       "2.0 cu ft, UL 2hr at 1850°F",

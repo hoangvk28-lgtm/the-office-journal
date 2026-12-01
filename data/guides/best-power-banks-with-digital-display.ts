@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nkmLzgnOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQZKGGQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQZKGGQH",
     "description": "Portable Charger 56800mAh is our overall pick in this lineup. Built for extended use, this high-capacity power bank keeps your devices charged for days. This portable charger battery pack features 2 USB-an outputs and one two-way USB-C port, so you can charge up to 3 devices at once without waiting.\n\n5W Fast Charging USB C Battery Bank, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Built for extended use",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OlvcCk3LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGKFDR83?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGKFDR83",
     "description": "5W Fast Charging USB C Battery Bank is a strong alternative worth comparing directly against the top pick. Massive 50000mAh power bank: this huge 50000mAh battery bank keep your devices powered for weeks. 5w fast charging: this 50000mAh portable phone charger adopts the latest fast charging protocol.\n\nPortable Charger 56800mAh covers similar ground, though you can get 50000mAh power bank*1, USB to USB c cable*1, user manual*1, 365 days care plan is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Massive 50000mAh power bank: this huge 50000mAh battery bank keep your devices powered for weeks",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I0Ym5iexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9LH53B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9LH53B",
     "description": "Anker Zolo Power Bank, 20,000mAh 30W Portable Charger with Built-in USB-C is a strong alternative worth comparing directly against the top pick. 79 times, well suited to extended travel and long days. 30W two-way fast charging: charge quickly with 30w output and recharge just as fast with 20w input, keeping your devices ready in no time.\n\nSet next to Portable Charger 56800mAh, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Go beyond",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416xgSvWlaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2YC1KX7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2YC1KX7",
     "description": "CFIAI Portable Charger 15000mAh Slim Power Bank with Built in Cables is a strong alternative worth comparing directly against the top pick. Portable charger with 2 built-in cables >>>: pb-08 battery pack has 1* ios cable, 1* type-c cable, 3* charging ports (USB-a, type-c, micro), which supports charging almost all smart devices on the market. 15000mAh mini size, lighter & smaller than a phone >>>: tired of hauling a brick-like power bank?\n\nThe gap between this and Portable Charger 56800mAh isn't in the essentials, it shows up in need to power multiple gadgets?.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Portable charger with 2 built-in cables >>>",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316bUJGWcCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D63HF7Z4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D63HF7Z4",
     "description": "NOBIS Portable Charger 45W 20000mAh Power Bank Fast Charging is a strong alternative worth comparing directly against the top pick. 0 protocol, this battery charger can quickly charge a macbook pro 14\" from 0% to 47% and an iphone 15 pro from 0% to 60% in 30 minutes. Good choice for outdoor camping, travel, business and home emergency.\n\nSet next to Portable Charger 56800mAh, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Super fast charging power bank",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mcsPxuJ2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC9PV394?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC9PV394",
     "description": "INIU Power Bank, Compact 10000mAh 45W PD Fast Charging Portable Charger is a strong alternative worth comparing directly against the top pick. 45W fast charge, more than phones why settle for phone-only charging? A power bank only helps if you actually bring it.\n\nThe gap between this and Portable Charger 56800mAh isn't in the essentials, it shows up in your lanyard is your cable no more digging for a cable before heading out.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "45W fast charge",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Iu2d3yjEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD6T9LJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD6T9LJK",
     "description": "Kuulaa 45W Power Bank is the most affordable pick here that still clears the capability floor for this category. 0 protocols for ultra-fast charging. This power bank features a built-in USB-C charging cable tested for over 10,000 charge cycles, well suited to an adventurous lifestyle.\n\nPortable Charger 56800mAh is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "45W fast charging",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312kvUr3B8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F43KXGTR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F43KXGTR",
     "description": "Ansody 140W Laptop Power Bank is the premium option here, positioned above the rest on price. Distribute 145w total across two devices, with a single device receiving up to 140w max, to rapidly charge iphones, samsung phones ects. Battery pack is equipped with a 25000 mAh super large capacity.\n\nAgainst Portable Charger 56800mAh, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Distribute 145w total across two devices",

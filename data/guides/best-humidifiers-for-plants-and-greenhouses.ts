@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eUklvjXZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTCHJKW9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTCHJKW9",
     "description": "3L No Leak Plant Humidifiers for Grow Tent Greenhouse and Grow Room is the top pick in this comparison. Blerema's compact, ultrasonic, cool mist humidifying fogger is specifically designed for grow tents, grow rooms, and greenhouses. The unibody water tank is expertly crafted as a single seamless piece, eliminating the need for adhesives.\n\nNo need to move or flip the water tank, just need one step to refill the water from the top, which is the main thing that distinguishes this pick from VIVOSUN AeroStream H09 Intelligent Wi-Fi Humidifier.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Humidifier for grow tent",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bHftvDO5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJV658NX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJV658NX",
     "description": "VIVOSUN AeroStream H09 Intelligent Wi-Fi Humidifier is a strong alternative worth comparing directly against the top pick. Phantom mode disables the screen during operation, avoiding light interference that could disrupt plant growth; the opaque water tank prevents unwanted buildup inside, ensuring clean vapor for your plants.\n\nSet next to 3L No Leak Plant Humidifiers for Grow Tent Greenhouse and Grow Room, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Superior humidity control",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Xic0NAZnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H797SMS1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H797SMS1",
     "description": "Grow Tent Humidifier 3L with Optional Single/Dual Extendable Hoses is a strong alternative worth comparing directly against the top pick. Choose between single or dual mist outlets to match your setup. High-frequency ultrasonic technology creates a 5μm ultra‐fine, cool mist that gently penetrates foliage for optimal absorption.\n\nSet next to 3L No Leak Plant Humidifiers for Grow Tent Greenhouse and Grow Room, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Optional single/dual hose output",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+LnxvVxiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBFMHZY6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBFMHZY6",
     "description": "MARS HYDRO 2026 New Plant Humidifier 6L with Adjustable Humidity is a strong alternative worth comparing directly against the top pick. The built-in 12-hour timer function offers 1-4 levels for adjusting the mist output, and the humidity can be set from 35% to 95%. Monitor temperature and humidity accurately with the included sensor probe.\n\nHeld up against 3L No Leak Plant Humidifiers for Grow Tent Greenhouse and Grow Room, both cover the basics equally well, what actually separates them is seamless integration with ihub pro and controllers for effortless remote control via the mobile app.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Time-controlled constant humidification",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZrOCJrzYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM3LV1RJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM3LV1RJ",
     "description": "Ft Large Room Bedroom is a strong alternative worth comparing directly against the top pick. Nice service - we attach great importance to our customer experience. Multi extendable hoses splicing - multiple flexible hoses can effectively spread mist over a more wider range and provide targeted humidify for plants.\n\nSet next to 3L No Leak Plant Humidifiers for Grow Tent Greenhouse and Grow Room, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Nice service - we attach great importance to our customer experience",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WDjUIbv2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZRDKLP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZRDKLP",
     "description": "93Gal Large Humidifier, 10 atomizers for 4000mL/h output, White is the premium option here, positioned above the rest on price. 93gal large humidifier features 10 stainless steel atomizers for high-efficiency mist output. 90%, Adjustable in 5% increments with just a touch.\n\nSet next to 3L No Leak Plant Humidifiers for Grow Tent Greenhouse and Grow Room, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Commercial humidifier with 10-core atomizer",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HG5+4DY0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW",
     "description": "Levoit Top Fill Humidifiers for Bedroom is the best-value option in this roundup, priced lowest without a real capability gap. Levoit listened to feedback from humidifier customers and upgraded to an easy top-fill design.\n\nHeld up against 3L No Leak Plant Humidifiers for Grow Tent Greenhouse and Grow Room, both cover the basics equally well, what actually separates them is easily clean the inside of the tank through its big opening.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Fast humidification all night",

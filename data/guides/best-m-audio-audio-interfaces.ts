@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fo0QEzlBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Q1V77NR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Q1V77NR",
     "description": "M-AUDIO M-Track Duo USB Audio Interface is the top pick in this comparison. Podcast, record, live stream, this portable audio interface covers it all - USB sound card for mac or PC delivers 48khz audio resolution for pristine recording every time. Record guitar, vocals or line input signals with two combo XLR / line / instrument inputs with phantom power.\n\nSide by side with M-AUDIO M-Track Solo USB Audio Interface, the real difference worth noting is everything you demand from an audio interface for fuss-free monitoring - 1/4\" headphone output and stereo 1/4\" outputs for total monitoring flexibility; USB/direct switch for zero latency monitoring.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Podcast, record, live stream, this portable audio",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rHd2yav5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Q1NJSBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Q1NJSBQ",
     "description": "M-AUDIO M-Track Solo USB Audio Interface is the most affordable pick here that still clears the capability floor for this category. Podcast, record, live stream, this portable audio interface covers it all - USB sound card for mac or PC delivers 48khz audio resolution for pristine recording every time. Record guitar, vocals or line input signals with one combo XLR / line input with phantom power and one line / instrument input.\n\nWeighing this against M-AUDIO M-Track Duo USB Audio Interface, everything you demand from an audio interface for fuss-free monitoring - 1/8\" headphone output and stereo RCA outputs for total monitoring flexibility; USB/direct switch for zero latency monitoring ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Podcast, record, live stream, this portable audio",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qWjW6hmjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GCSBJL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GCSBJL",
     "description": "M-AUDIO M-Track Duo HD USB-C Audio Interface is a strong alternative worth comparing directly against the top pick. Podcast, record, live stream - m-track duo HD is a powerful 2-in/2-out USB-C audio interface for creating and recording studio-quality sound with any modern DAW or ios/android device. Convenient connectivity - 2 combo inputs for mic, guitar, bass, or line-level; headphone output with independent level control; USB-C with direct/USB monitor switch to tailor your monitoring output.\n\nPro-grade quality - 24-bit/192khz audio resolution with zero-latency monitoring captures every nuance of recorded sound; equally suited for beginner producers, session musicians and pro podcasters, which is the main thing that distinguishes this pick from M-AUDIO M-Track Duo USB Audio Interface.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Podcast, record, live stream - m-track duo",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31l6iuCWZaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2GCQ844?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2GCQ844",
     "description": "M-AUDIO M-Track Duo HD Recording Studio Pack is a strong alternative worth comparing directly against the top pick. Podcast, record, live stream - a powerful m-audio combo of 2-in/2-out USB-C m-track duo HD audio interface with hdh41 over-ear studio monitoring headphones and a pro-grade m100 condenser microphone. Convenient connectivity - 2 combo inputs for mic, guitar, bass, or line-level; headphone output with independent level control; USB-C with direct/USB monitor switch to tailor your monitoring output.\n\nM-AUDIO M-Track Duo USB Audio Interface lands in a similar spot overall, but the deciding factor between the two is pro-grade quality - 24-bit/192khz audio resolution with zero-latency monitoring captures every nuance of recorded sound; equally suited for beginner producers, session musicians and pro podcasters.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Podcast, record, live stream - a powerful",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ty6bmUmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB",
     "description": "Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface is a strong alternative worth comparing directly against the top pick. Pro performance with great pre-amps - achieve a brighter recording thanks to the high performing mic pre-amps of the scarlett 3rd gen. Get the well suited guitar and vocal take with - with two high-headroom instrument inputs to plug in your guitar or bass so that they shine through.\n\nStudio quality recording for your music & podcasts - achieve pro sounding recordings with scarlett 3rd gen’s high-performance converters enabling you to record and mix at up to 24-bit/192khz, a detail worth checking closely before choosing between this and M-AUDIO M-Track Duo USB Audio Interface.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Pro performance with great pre-amps",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31V1JqLqB3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JSHP7M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JSHP7M",
     "description": "Focusrite Scarlett Solo 4th Gen USB-C Audio Interface is a strong alternative worth comparing directly against the top pick. The new generation of the songwriter's interface: plug in your mic and guitar and let scarlett solo 4th gen bring big studio sound to wherever you make music. With a huge 120db dynamic range, the newest generation of scarlett uses the same converters as focusrite’s flagship interfaces, found in the world's biggest studios.\n\nM-AUDIO M-Track Duo USB Audio Interface covers similar ground, though scarlett 4th gen's improved air mode lifts vocals and guitars to the front of the mix, adding musical presence and rich harmonic drive to your recordings is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "The new generation of the songwriter's interface",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yOj705ruL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YZLM3DN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YZLM3DN",
     "description": "M-AUDIO AIR 192x14 USB-C Audio Interface for Studio Recording with 8 In and 4 is the priciest pick in this lineup. Capture every detail - premium component selection and 24-bit/192khz resolution for professional recording and monitoring to your mac/ PC;. Low latency - hi-speed USB/ USB-C circuitry gives you the fastest connection, with a class-leading round trip latency of only 2.\n\nWeighing this against M-AUDIO M-Track Duo USB Audio Interface, pristine studio grade capture - transparent crystal preamps and ultra-pristine ad converters for unsurpassed audio recording quality ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Capture every detail - premium component selection",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21gVPbaunLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JRTS3Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JRTS3Y",
     "description": "Focusrite Scarlett 2i2 4th Gen USB-C Audio Interface is a strong alternative worth comparing directly against the top pick. The new generation of the artist's interface: connect your mic to scarlett's 4th gen mic pres. With a huge 120db dynamic range, the newest generation of scarlett uses the same converters as focusrite’s flagship interfaces, found in the world's biggest studios.\n\nNever lose a great take: scarlett 4th gen's auto gain sets the well suited level for your mic or guitar, and clip safe prevents clipping, so you can focus on the music, a detail worth checking closely before choosing between this and M-AUDIO M-Track Duo USB Audio Interface.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "The new generation of the artist's interface",

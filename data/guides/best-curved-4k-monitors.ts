@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413An7mLv8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY",
     "description": "Sceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R is the top pick in this comparison. Seamlessly link your devices to our two HDMI ports and two displayport providing up to 240hz refresh rate, ensuring not only versatile connectivity but also a buttery-smooth visual experience for both work and play. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free.\n\nProtect your eyes and enhance your comfort with blue-light shift technology, which is the main thing that distinguishes this pick from ZZA 34 Inch Ultrawide Curved Monitor Built in Speakers 4K Gaming Computer.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Seamless connectivity & performance",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414ZncCtM8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQSX3QDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQSX3QDL",
     "description": "ZZA 34 Inch Ultrawide Curved Monitor Built in Speakers 4K Gaming Computer is a strong alternative worth comparing directly against the top pick. 34-Inch ultra-wide curved monitor with 3800r curvature and wqhd 3440x1440 resolution delivers stunning visuals and an expansive viewing experience for gaming and productivity. 100Hz refresh rate ensures fluid motion and reduced screen tearing, providing a competitive edge in fast-paced gaming scenarios.\n\nSceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive curved display",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yCtXVm2xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H21FBL5Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H21FBL5Y",
     "description": "Gawfolk 32 Inch 4K UHD Curved PC Monitor is a strong alternative worth comparing directly against the top pick. The 32-inch large screen paired with 1500r ergonomic golden curvature fits the natural field of view of the human eye, reducing visual fatigue and edge distortion. 3840×2160 4K uhd resolution, which is 4 times clearer than 1080p.\n\nSceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32-inch large screen paired with 1500r ergonomic golden curvature",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517lW1FDSOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H29QJXLG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H29QJXLG",
     "description": "ZZA 32 Inch 4K Curved Gaming Monitor 165Hz is a strong alternative worth comparing directly against the top pick. 32 Inch 1500r curved screen featuring a 4K uhd (3840×2160) va panel, with a 120% srgb wide color gamut, 300 cd/m2 brightness, and a 3000:1 high contrast ratio. 160Hz high refresh rate combined with amd freesync technology effectively eliminates screen tearing, stuttering, and motion blur, ensuring smoother gameplay during fast-paced battles and in large-scale games.\n\nSceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R lands in a similar spot overall, but the deciding factor between the two is ​ We are committed to your complete satisfaction.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "32 Inch 1500r curved screen featuring a 4K uhd (3840×2160) va panel",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41332WBf4dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTK1C533?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTK1C533",
     "description": "Sceptre 34-Inch Curved Ultrawide WQHD Monitor (3440 × 1440) is a strong alternative worth comparing directly against the top pick. 1Ms mprt: colors fade and illuminate instantly with a 1ms response time, eliminating ghosting and piecing together precise imagery during action-packed scenes and gaming. A colorful LED light illuminates the back cover of the monitor, delivering a uniquely modern design.\n\nSceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R, 21:9 Ultrawide: see more and do more with an ultrawide monitor ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "1Ms mprt",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412EHbbO6RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJYNVR3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJYNVR3R",
     "description": "Samsung 40” Odyssey G7 (G75F) Series WUHD Curved Gaming Monitor is the priciest pick in this lineup. Samsung’s 40” odyssey g7 g75 wuhd 180hz curved gaming monitor provides breathtaking realism for epic gameplay. 40” 1000R curved display with a 21:9 screen and brilliant ultrawide 4K resolution wraps around the field of vision for next-level gaming.\n\nSceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R, both cover the basics equally well, what actually separates them is 180Hz refresh rate and near-instant 1ms response time (gtg) minimizes lag for ultra-smooth gameplay.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 40” odyssey g7 g75 wuhd 180hz curved gaming monitor provides breathtaking realism for epic gameplay",

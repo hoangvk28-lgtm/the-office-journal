@@ -184,7 +184,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41i8q0Okr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC",
     "description": "This is a hand-carved marble piece, confirmed real stone construction rather than a marble-look finish, with a polished modern design that gives it real weight and presence. It's the clear premium choice between our two verified marble picks. On value, which is worth weighing if cost is your deciding factor between the two. On the other side, Verify current review data on the listing.",
     "specs": [
       "Hand carved marble construction",
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/11bo03J0rOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00EZANSR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00EZANSR8",
     "description": "This round black marble mantel clock is the more accessible of our two verified genuine marble picks, offering real stone material in a classic mantel-clock silhouette. The round shape distinguishes it from the more common rectangular marble clock designs.\n\nOn the other side, Narrower selection since this category has few verified options. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Round black marble construction",

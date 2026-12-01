@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q1zGapUDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNCTDD8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNCTDD8Q",
     "description": "XGIMI HORIZON 20 4K RGB Triple Laser Home Projector is the top pick in this comparison. Powered by RGB triple laser: the x-master RGB triple laser engine delivers 3200 iso lumens and a 100,000:1 contrast ratio for vivid, accurate colors and exceptional image depth, well suited to immersive viewing anytime. Imax enhanced, dolby vision, hdr10+, and filmmaker mode combine to deliver stunning visuals and true-to-intent playback, bringing the theater home.\n\nXGIMI Elfin Flip 4K Portable Projector with wifi and bluetooth covers similar ground, though from powerful harman kardon speakers to built-in google tv and an integrated stand, everything you need is already inside, no extra setup, no compromises is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Powered by RGB triple laser",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31c6SvNoaOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYP5F5VL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYP5F5VL",
     "description": "XGIMI Elfin Flip 4K Portable Projector with wifi and bluetooth is a strong alternative worth comparing directly against the top pick. Ultimate 4K cinematic immersion, redefine your home theater with breathtaking 4K uhd clarity. RGB triple laser brilliance & precision, experience professional-grade color with the high-performance RGB triple laser light source.\n\n3:1 optical zoom allows you to adjust the screen size perfectly to fit your space without any loss of quality.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Ultimate 4K cinematic immersion, redefine your home",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+KpH8yRZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDFK44KN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDFK44KN",
     "description": "XGIMI Elfin Flip Plus Portable Projector is a strong alternative worth comparing directly against the top pick. Google tv with licensed netflix: enjoy the latest blockbusters and must-watch shows on your elfin flip plus. 709 color for lifelike detail.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Google tv with licensed netflix",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416Jcg-AbsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7WG453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7WG453",
     "description": "XGIMI HORIZON 20 Max 4K Projector Triple Laser Home Theater 5700 ISO Lumens is the priciest pick in this lineup. Flexible lens shift and optical zoom give you more freedom in setup, without sacrificing clarity. Game on a massive 300\" screen with lightning-fast 1ms input lag, ultra-smooth 240hz motion, and visuals calibrated for HDR gaming, designed for total immersion and control.\n\nHeld up against XGIMI HORIZON 20 4K RGB Triple Laser Home Projector, both cover the basics equally well, what actually separates them is google, fully integrated: with google tv and google home built in, enjoy instant access to streaming apps and hands-free voice control, no extra devices or remotes required.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Lossless optics",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HRqrQOdpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK4S3H29?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK4S3H29",
     "description": "XGIMI MoGo 2 Pro (New) 1080P Portable Projector is a strong alternative worth comparing directly against the top pick.\n\nXGIMI HORIZON 20 4K RGB Triple Laser Home Projector is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Multi-angle rotation"
@@ -346,7 +346,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DRccXl+QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7TPNSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7TPNSG",
     "description": "XGIMI HORIZON 20 Pro 4K RGB Triple Laser Home Projector is a strong alternative worth comparing directly against the top pick. Dive into color-rich, lifelike visuals with the x-master RGB triple laser engine. Play big with 200\" visuals, 1ms response, 240hz fluidity, plus vrr and allm for seamless sync and ultra-low latency.\n\nFlexible lens shift and optical zoom give you more freedom in setup, without sacrificing clarity, a detail worth checking closely before choosing between this and XGIMI HORIZON 20 4K RGB Triple Laser Home Projector.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "RGB triple laser brilliance",
@@ -374,7 +374,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416uGB8iahL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJ1RFDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJ1RFDN",
     "description": "XGIMI Vibe One Battery Powered 1080P Smart Portable Projector (Cloud Ash) is the most affordable pick here that still clears the capability floor for this category. Stylish, eye-catching design: the modern design of vibe one (battery powered) adds personality and style to any space. 2 hours of video playtime and 4 hours of music playtime on a single charge, vibe one (battery powered) goes wherever you do.\n\nXGIMI HORIZON 20 4K RGB Triple Laser Home Projector lands in a similar spot overall, but the deciding factor between the two is more than just a smart portable projector - dual 3w speakers powerfully play your favorite tunes, while ambient light mode sets the well suited mood.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Stylish, eye-catching design",
@@ -402,7 +402,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m8hkvoAjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4WW648G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4WW648G",
     "description": "XGIMI MoGo 4 Portable Projector with PowerBase Stand is a strong alternative worth comparing directly against the top pick. 360° 𝑨𝒅𝒋𝒖𝒔𝒕𝒂𝒃𝒍𝒆 𝑺𝒕𝒂𝒏𝒅: project from wall to ceiling with ease. 𝑷𝒐𝒘𝒆𝒓𝒇𝒖𝒍 𝑺𝒐𝒖𝒏𝒅 𝑴𝒆𝒆𝒕𝒔 𝑺𝒖𝒏𝒔𝒆𝒕 𝑮𝒍𝒐𝒘: enjoy deep, cinematic audio from 12w harman kardon speakers.\n\n𝑮𝒐𝒐𝒈𝒍𝒆 𝑻𝑽 𝒘𝒊𝒕𝒉 𝑳𝒊𝒄𝒆𝒏𝒔𝒆𝒅 𝑵𝒆𝒕𝒇𝒍𝒊𝒙 & 450 𝑰𝑺𝑶 𝑳𝒖𝒎𝒆𝒏𝒔: enjoy sharp 1080p clarity and vibrant visuals with 450 iso lumens of brightness, which is the main thing that distinguishes this pick from XGIMI HORIZON 20 4K RGB Triple Laser Home Projector.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "𝑬𝒙𝒕𝒆𝒏𝒅𝒆𝒅 𝑩𝒂𝒕𝒕𝒆𝒓𝒚 𝑳𝒊𝒇𝒆 𝒘𝒊𝒕𝒉 𝑷𝒐𝒘𝒆𝒓𝑩𝒂𝒔𝒆 𝑺𝒕𝒂𝒏𝒅: includes",

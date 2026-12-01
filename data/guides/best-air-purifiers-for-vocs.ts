@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "HEPA filters trap particulate, not gas-phase VOC molecules, this unit's dedicated carbon stage is what actually addresses VOCs from paint, new furniture, or cleaning products.\n\nAir quality monitor for real-time feedback.",
     "specs": [
       "Multi-stage with dedicated carbon layer",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 616 Amazon ratings",
     "reviews": "616 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31CulL9tCOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K3R8QPF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K3R8QPF",
     "description": "A 5-stage design with a substantial carbon mass built for a heavier VOC scenario, appropriate for fresh paint, new furniture off-gassing, or a recent renovation.\n\nThe amount of carbon correlates with real VOC-capture capacity far more than a marketing label alone, this unit's multi-stage depth reflects more carbon mass than a standard single-stage design.\n\nSmart app control for monitoring. Both are worth keeping in mind before deciding.",
     "specs": [
       "5-stage filtration with substantial carbon mass",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "A HEPA-only unit does essentially nothing for VOCs, this unit's added carbon layer addresses gas-phase compounds, though it carries less mass than the dedicated multi-stage pick in this guide.",
     "specs": [
       "True HEPA H13 plus carbon layer",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,559 Amazon ratings",
     "reviews": "3,559 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31K9NLoXncL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN2MGV5H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN2MGV5H",
     "description": "HEPASilent technology moves more air through the carbon stage than a standard design, which helps cycle gas-phase compounds through the filter media faster.\n\nAn air quality sensor gives real-time feedback on ambient conditions, though it typically detects general particulate and general air quality rather than VOC concentration specifically.\n\nAir quality sensor for real-time monitoring. That said, higher price than budget alternatives.",
     "specs": [
       "HEPASilent high-airflow technology",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 63,485 Amazon ratings",
     "reviews": "63,485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316AtkHoSdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY",
     "description": "A small room with low-level exposure is a reasonable fit here, a larger space or a heavier VOC source benefits more from one of the higher-capacity picks in this guide.",
     "specs": [
       "True HEPA filtration with carbon component",

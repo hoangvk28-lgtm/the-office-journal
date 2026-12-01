@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BRZ4TjcjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3G991BD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3G991BD",
     "description": "Dyson Purifier Humidify+Cool PH2 De-NOx​ is the top pick in this comparison.\n\n3, which is the main thing that distinguishes this pick from Dyson Purifier Humidify+Cool PH03.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Advanced air purification automatically captures 50% more no2.8",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417dyBOKveL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRLBCT9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRLBCT9G",
     "description": "Dyson Purifier Humidify+Cool PH03 is the top-tier pick in this comparison. Automatically purifies and hygienically humidifies for a healthier environment. 2 it's not just the filter that's fully sealed, it's the whole purifier humidifier.\n\nWeighing this against Dyson Purifier Humidify+Cool PH2 De-NOx​, air multiplier technology mixes and circulates purified, humidified air throughout the whole room1 ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Automatically purifies and hygienically humidifies for a healthier environment",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RO4tIxb7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F468V6BW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F468V6BW",
     "description": "Dyson Purifier Hot+Cool HP1 is a strong alternative worth comparing directly against the top pick.\n\n8, a detail worth checking closely before choosing between this and Dyson Purifier Humidify+Cool PH2 De-NOx​.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Fully sealed filter system combines an activated carbon filter",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rQKQVK9kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3F749ZJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3F749ZJ",
     "description": "Dyson Purifier Humidify+Cool FormaldehydeTM PH04 is a strong alternative worth comparing directly against the top pick. Low maintenance easily-to-replace filters; both with built-in notifications when they require maintenance; activate the machine's monthly hassle-free deep clean cycle at the touch of a button. Control your machine with simple, spoken instructions; works with amazon alexa and apple siri; automatically senses and reacts to changes in air quality and humidity - then reports them in real time on Dyson app.\n\nSet next to Dyson Purifier Humidify+Cool PH2 De-NOx​, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Hassle-free deep clean cycle",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sZIZnj3TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3FZZ5QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3FZZ5QZ",
     "description": "Dyson Purifier Cool PC1 is a low-cost pick that doesn't skip the essentials.\n\n5, which is the main thing that distinguishes this pick from Dyson Purifier Humidify+Cool PH2 De-NOx​.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Control and monitor air quality from anywhere using the mydyson app",

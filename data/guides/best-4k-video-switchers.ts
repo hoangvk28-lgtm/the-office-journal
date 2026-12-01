@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Y7bs9fmZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPFR47YB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPFR47YB",
     "description": "FoMaKo 4K HDMI Video Mixer Switcher is the top pick in this comparison. 3 video out, 2x HDMI+1 uvc streaming. Audio mixing/delay adjustment+alc, 4 HDMI + 2 mic inputs with independent channel control (volume, mix, delay).\n\n1 plug and play streaming.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Multi-signal 4K all-in-one switcher",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ojzbvXqAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F28ZL6F2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F28ZL6F2",
     "description": "Osee GoStream Duet 8 ISO Live Streaming Video Switcher is the priciest pick in this lineup. Features 4x 4K-HDMI and 4x SDI physical inputs, allowing you to seamlessly mix various professional cameras and sources without external converters or adapters. Records clean individual feeds from all 8 input channels independently to external ssds or sd cards, providing exceptional workflow flexibility and reliable post-production recovery.\n\nFoMaKo 4K HDMI Video Mixer Switcher is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Features 4x 4K-HDMI and 4x SDI physical",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BugAp1cDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3P386KM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3P386KM",
     "description": "FoMaKo KC800 4K 60FPS HDMI Multi-Cam Streaming Video Mixer Switcher, Built-in 4D is a strong alternative worth comparing directly against the top pick. Seamlessly control up to 4 ptz cameras via visca/visca-over-ip with the integrated 4d joystick. 5mm mic/line in, 1x line out, and dedicated headphone monitoring.\n\n7 million hues for cinema-grade accuracy is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Hybrid video switcher & ptz controller",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513c1YvwDxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3",
     "description": "Tenveo 4K60FPS HDMI Video Switcher Mixer is a strong alternative worth comparing directly against the top pick. Tenveo pc500 - a professional live streaming video mixer switcher, integrates video encoding, multi-channel switching, ptz/NDI camera control, multi-camera live streaming, real-time monitoring and USB recording. Tenveo pc500 supports 4ch flexible inputs - video input: 4*HDMI inputs(2*HDMI with 4k60fps), 4*SDI inputs, 1*USB input(pgm recording/video playback/file loading/uvc input, NDI.\n\n0 type-c)and ip streaming which are srt, RTMP, rtsp and NDI, a detail worth checking closely before choosing between this and FoMaKo 4K HDMI Video Mixer Switcher.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "𝐓𝐞𝐧𝐯𝐞𝐨 𝐌𝐮𝐥𝐭𝐢-𝐅𝐮𝐧𝐜𝐭𝐢𝐨𝐧 𝐕𝐢𝐝𝐞𝐨 𝐌𝐢𝐱𝐞𝐫 𝐒𝐰𝐢𝐭𝐜𝐡𝐞𝐫",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-f4YaUZBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3X78HNL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3X78HNL",
     "description": "FoMaKo 4K HDMI Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. Fomako kc602 delivers 4k60fps input/4K loop-through output and 1080p60fps output, featuring ultra-low latency through advanced signal processing. Fomako kc602 controls up to 4 ptz cameras via t-bar lever and backlit keypad, save and recall 9 presets for instant angle switching.\n\n) and records 1080p 60fps footage directly to USB drives or other portable hard drive, a detail worth checking closely before choosing between this and the other picks in this comparison.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Fomako kc602 delivers 4k60fps input/4K loop-through output",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aXpEMzY6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTJ14DMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTJ14DMR",
     "description": "Video Switcher for Live Streaming is the most affordable pick here that still clears the capability floor for this category. Dual 4k60 input & 1080p output: the vixlw capture card is equipped with two 4k60 HDMI input ports, enabling you to connect two different signal sources simultaneously, such as cameras or gaming devices. 5mm microphone as well as audio input/output ports.\n\nChoose this if you want a capable pick without paying for headroom you won't use. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Dual 4k60 input & 1080p output",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416ojTtXYiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V",
     "description": "Osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. The osee gostream deck video switcher comes with 4 HDMI inputs and 2 HDMI outputs, allowing you to connect four different media sources and two displays for multiview and monitoring. The osee gostream deck video switcher features various audio control buttons and adjustable knobs.\n\nFoMaKo 4K HDMI Video Mixer Switcher covers similar ground, though this live streaming video switcher can simultaneously stream to 3 platforms like youtube, facebook, zoom, or any RTMP server via the ethernet port is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Rich connection ports",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51EUzqE0ArL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPG2DCN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPG2DCN6",
     "description": "FoMaKo 4K HDMI Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. Achieve professional-grade results with multiple output options, including HDMI pgm, and HDMI aux outputs. Capture every moment with the dual-card (USB and sd card) high-definition recording and playback feature.\n\n8-layer graphics processing with 30 transitions and features like luma key, chroma key, pip and logo overlays enable professional and dynamic content creation, which is the main thing that distinguishes this pick from the other picks in this comparison.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Live streaming powerhouse",

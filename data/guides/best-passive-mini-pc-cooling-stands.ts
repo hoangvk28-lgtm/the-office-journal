@@ -169,7 +169,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "42",
     "imageUrl": "https://m.media-amazon.com/images/I/31jzso+fIGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9L5D9R2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9L5D9R2",
     "description": "Machined aluminum brackets and shock-absorbing silicone pads hold a Mac Studio or Mac mini in place while elevating it off the desk surface, opening up airflow underneath. Since there's no fan, its cooling benefit depends entirely on whether restricted under-chassis airflow was actually your Mini PC's bottleneck. Completely silent, no fan to add noise. On value, which is worth weighing if cost is your deciding factor between the two. On the other side, No documented sustained-load temperature test.",
     "specs": [
       "Aircraft-grade aluminum brackets",
@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31-xO65uCCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Z2NZZBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Z2NZZBS",
     "description": "Precision CNC aluminum machined to mount directly to an Intel NUC's own VESA holes, holding the chassis vertically with a slightly lifted plate that leaves room for air intake underneath. It's compatible with 6th, 7th, 8th, 10th, and 11th generation thin-edition NUC kits specifically, and explicitly does not fit 5th generation or earlier, nor other manufacturers' Mini PCs.\n\nOn the other side, No active airflow for sustained heavy workloads. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Premium CNC aluminum",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41zsiMyPkhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DL5HKGMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DL5HKGMX",
     "description": "Designed specifically for the Beelink MINI S12 Pro and MINI S12 N95, this acrylic stand holds the device vertically while its hollow lifted design opens up airflow beneath the chassis. Like the other picks here, it's a pure elevation-and-orientation cooling approach with no fan.\n\nOn the other side, Acrylic is less durable than aluminum under heavy desk traffic. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "4mm acrylic construction",

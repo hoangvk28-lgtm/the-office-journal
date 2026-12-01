@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/218Mo-ag9yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MQGYPH8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MQGYPH8",
     "description": "Carrier RMAM-ST Air Monitor is the strongest all-around choice here. 5), which are associated with allergies and asthma.\n\nBREATHE Airmonitor Plus Indoor Air Quality Monitor w/CO2 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Detects fine particles (pm2.5)",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ciDTiO2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB",
     "description": "BREATHE Airmonitor Plus Indoor Air Quality Monitor w/CO2 is a strong alternative worth comparing directly against the top pick. & 6-Hour battery: the latest breathe airmonitor plus gen 2 features upgraded battery performance with up to 6 hours of portable use, plus 90-day app data history and data export. 5, pm10, tvoc, formaldehyde (hcho), temperature and humidity in real time.\n\nCarrier RMAM-ST Air Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "& 6-Hour battery: the latest breathe airmonitor plus gen",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418WtJFElXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BMNRTDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BMNRTDL",
     "description": "Oxygen Detector by Forensics is a strong alternative worth comparing directly against the top pick. Adjustable audio, visual, and vibration alarms alert when preset levels are reached.\n\nShock proof, water proof, dust proof and explosion proof with belt clip, a detail worth checking closely before choosing between this and Carrier RMAM-ST Air Monitor.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Professional and accurate oxygen (o2) gas detector",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HbZ5Q6QZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCDCWKJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCDCWKJV",
     "description": "16 in 1 Air Quality Monitor Indoor 7\" High-Precision Real-Time CO2 Monitor is a strong alternative worth comparing directly against the top pick. Enjoy a 7-inch LED display for sharp, clear air quality readings. 001 units) by directly sampling the air.\n\nSwitch time format: click the “time button” to toggle between 12/24-hour format ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "16-In-1 air quality monitor indoor",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZOOpQndqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00N9SXUH0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00N9SXUH0",
     "description": "BW Technologies MCXL-XWHM-Y-NA GasAlertMicroClip XL 4 Gas Detector is a strong alternative worth comparing directly against the top pick. Four-gas detector for surveying levels of h2s, oxygen (o2), carbon monoxide (co), and combustibles in natural and industrial environments, and in other personal safety, training, research. Easy and comfortable to wear; thin and lightweight, ambient air monitoring applications.\n\nSide by side with Carrier RMAM-ST Air Monitor, the real difference worth noting is easy operation and straightforward training with one-button simplicity.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Four-gas detector for surveying levels of h2s",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GJqXia4+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHTLW9H7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHTLW9H7",
     "description": "LifeBasis Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. 5, pm10, particles, hcho, tvoc, temperature and humidity, dual alert system-visual and audible. The color of the icon corresponding to a single gas changes according to the gas concentration, which are good (green), moderate pollution (yellow), poor (orange), abnormal (red) four grades.\n\nCarrier RMAM-ST Air Monitor covers similar ground, though equipped with a 2500mAh battery and type-c charging port, easy to use and portable is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Multifunction monitoring",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nEGFLobhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKD8919?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKD8919",
     "description": "ZYKYCX Portable Ozone Detector is a strong alternative worth comparing directly against the top pick. As a rechargeable ozone meter, built-in a 2500 mAh high-capacity battery.\n\nAgainst Carrier RMAM-ST Air Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "High precision ozone monitoring",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xzPQ9da8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZV1XG6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZV1XG6Y",
     "description": "5 H5106 is the most affordable pick here that still clears the capability floor for this category.\n\nSet your target air quality and link with your other goveehome smart appliances, a detail worth checking closely before choosing between this and Carrier RMAM-ST Air Monitor.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "High accuracy & fast refresh data",

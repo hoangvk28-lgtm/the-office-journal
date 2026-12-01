@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41PP1beSBsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ",
     "description": "Explicitly rechargeable via USB Type-C, confirmed in the product title, this 12 inch bezel-free screen avoids the need to keep spare coin-cell batteries on hand entirely. 5 Inch LCD Writing Tablet for one main reason. Confirmed rechargeable via Type-C. On value, which is worth weighing if cost is your deciding factor between the two. On the other side, Larger size less pocketable.",
     "specs": [
       "12 inch bezel-free screen",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41HqMZpdACL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K4136SF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K4136SF",
     "description": "5 inch rechargeable LCD notepad combined with a basic calculator, confirmed rechargeable directly in the product title.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "6.5 inch rechargeable LCD screen",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KwOsD-UBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3F5MKGC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3F5MKGC",
     "description": "FQDGTFA Succulent Business Card Holders for Desk is our overall pick in this lineup. Stand out in the office with our exquisitely succulent business card holders, these resin card holders offer a unique and eye-catching look, well suited to showcasing your unique taste with style. Crafted with quality resin and each succulent business card organizer is handmade, ensuring that every piece is unique.\n\nSet next to CTW Vintage Pressed Metal Business Card Holder Off White, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Unique design business card holder",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ey7pSYIPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C2FNMWX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C2FNMWX",
     "description": "CTW Vintage Pressed Metal Business Card Holder Off White is a strong alternative worth comparing directly against the top pick. Eye catching design is great for adding a decorative touch to your desk or at a craft fair to proudly display your business cards. Metal construction with embossed detailing and a distressed finish.\n\nAgainst FQDGTFA Succulent Business Card Holders for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Eye catching design is great for adding a decorative",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GrDgUldzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D548TLQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D548TLQN",
     "description": "Hipiwe Business Card Holder Stand for Desk is a strong alternative worth comparing directly against the top pick. Quality material - our terrazzo business card holder is made of cement, processed to have excellent wear resistance, will be a sturdy bracket on your desk. Multiple occasions - it can be used in various occasions such as reception, exhibition, business etiquette, conference venues, and other.\n\nAgainst FQDGTFA Succulent Business Card Holders for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Unique design - this concrete business card holder features the natural grain of stone",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hfxEJwjTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01HAQLRIK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01HAQLRIK",
     "description": "Craftsman Stoneworks White Carrara Marble Card Holder, Square is the priciest pick in this lineup. Craftsman stoneworks business card holder is made with superior italian carrara marble, business card display made by expert craftsman in the usa. Our business card holder is handcrafted using recycled marble from countertop remnants.\n\nAgainst FQDGTFA Succulent Business Card Holders for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Craftsman stoneworks business card holder is made with superior italian carrara marble",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419Ye0BrwaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCD95ZYX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCD95ZYX",
     "description": "Muso wood Cherry Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. Holds up to 75 business cards depending on their thickness. Ideal for offices, business parties, trade shows, business meetings and places where business cards or other cards with business cards need to be displayed.\n\nSet next to FQDGTFA Succulent Business Card Holders for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Business card holder is made of a combination of cherry and high-quality brass",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AJFzJsj8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F99SD8VL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F99SD8VL",
     "description": "ZMZKKLL Acacia Wood Business Card Holder for Desk is a low-cost pick that doesn't skip the essentials. Holds up to 80 business cards depending on their thickness. The wood business card holder features a farmhouse and elegant design, making it a stylish desk accessory that enhances any workspace while efficiently displaying your business cards.\n\nFQDGTFA Succulent Business Card Holders for Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "well suited size",

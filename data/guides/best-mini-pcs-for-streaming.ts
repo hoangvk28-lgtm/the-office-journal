@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "668 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41lJzHZCByL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSXDC7NR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSXDC7NR",
     "description": "A low-cost Ryzen 5 3500U with 1TB SSD, appropriate for buyers primarily wanting media playback and casual home streaming server duties rather than live-stream production.\n\nLow-cost price for media playback and light server use. On price, it's actually priced above GMKtec G3S Mini PC Intel N95 Processor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Older chip generation than the top picks in this guide.",
     "specs": [
       "AMD Ryzen 5 3500U",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "435 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41GIF1yaVoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD7NRS93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD7NRS93",
     "description": "An efficient Intel N95 chip appropriate for buyers wanting a low-power, low-cost media playback and light Plex serving setup rather than demanding live production.\n\nOn the other side, 256GB storage is modest for a large local media library.",
     "specs": [
       "Intel N95 (Up to 3.4GHz)",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "435 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41y2SJA4I2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796",
     "description": "A low-power embedded chip appropriate for buyers wanting an always-on home media streaming server rather than live-stream production.\n\nOn the other side, 256GB storage may need expansion for a larger media library.",
     "specs": [
       "AMD Ryzen Embedded R2514",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "422 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41C5eN3lttL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMCRSBNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMCRSBNT",
     "description": "Windows 11 Pro included at a budget price, appropriate for buyers wanting a Windows-based media streaming setup without a separate OS license purchase.\n\nThe real tradeoff against that pick: Not suited for live-stream production with simultaneous encoding.\n\nOn the other side, Not purpose-built for demanding media transcoding workloads.",
     "specs": [
       "AMD Ryzen R2544",
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "965 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41mRy1hD2yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D",
     "description": "32GB RAM and dual NIC networking make this appropriate for buyers wanting to combine media serving duties with lighter live-stream production needs on the same machine.\n\nOn the other side, 512GB SSD may need expansion for larger media libraries.",
     "specs": [
       "AMD Ryzen 7 7730U",

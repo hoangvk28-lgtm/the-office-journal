@@ -184,7 +184,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 12,520 Amazon ratings",
     "reviews": "12,520 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41vcM-QMtVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z2ZKVXX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z2ZKVXX",
     "description": "2100 joules with 22 outlets and 6 USB ports, real capacity though shared across a potentially very large device count. \\n\\nWith this many outlets, the per-device protection depth is diluted, calculate your realistic device count against this shared budget rather than assuming 2100 joules protects each device fully.\n\nOn the other side, Per-device protection depth is diluted across many outlets.",
     "specs": [
       "22 AC outlets, 6 USB ports",
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,685 Amazon ratings",
     "reviews": "2,685 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31+9526RvLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXPRK65X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXPRK65X",
     "description": "\\n\\nConsider whether two lower-joule single-outlet units protecting your two most valuable devices independently might offer better risk distribution than this shared 8-outlet budget.\n\nSet against the SUPERDANNY Power Strip Surge Protector, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Fewer outlets than the 22-outlet alternative.",
     "specs": [
       "8 AC outlets, 2000 joules",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 19,608 Amazon ratings",
     "reviews": "19,608 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eIUhRPqpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SG2Q23M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SG2Q23M",
     "description": "\\n\\nCalculate your realistic device combination against this shared budget, this middle outlet count offers a genuine balance between capacity and per-device dilution.\n\nRelative to the Anker Power Strip with 2000J Surge Protector, this pick leans toward a different priority, whether that's a lower price, more outlets, or a form factor suited to a different install situation.\n\nOn the other side, No USB ports.",
     "specs": [
       "12 AC outlets, 2100 joules",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 535 Amazon ratings",
     "reviews": "535 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3148JhvbR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP",
     "description": "4000 joules, above the 2000-joule tier, real extra headroom if 2000 joules feels marginal for your specific realistic device combination. \\n\\nDoubling from 2000 to 4000 joules doesn't linearly double protection duration, the actual benefit depends on your typical local surge event size.\n\nCompared with the Anker Power Strip with 2100J Surge Protector above, this pick trades some of that pick's proven track record for a different balance of price and joule rating, worth weighing against your own equipment.",
     "specs": [
       "12 outlets, 4000 joules",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 4,600 Amazon ratings",
     "reviews": "4,600 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3197O4VZHDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKR7B9T9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKR7B9T9",
     "description": "\\n\\nIf your realistic use case is closer to a single or two-device setup, a lower-joule dedicated pick may actually offer better per-device protection depth than sharing a large 2000-joule budget across many outlets.\n\nSet against the Amazon Basics 12, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Well below the 2000-joule tier this guide focuses on.",
     "specs": [
       "6 AC outlets, 300 joules",

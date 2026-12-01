@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31SnRYG4qNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FV3DW9Q1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FV3DW9Q1",
     "description": "EasyPAG Scrapbook Paper Storage Organizer for Craft Room is the strongest all-around choice here. 18 inches high each layer. The scrapbook paper rack is a space-saving storage solution, ideal for craft rooms, home offices, or any area with limited space.\n\nAgainst SONGWAY Scrapbook Paper Organizer 12x12-7 Tier File Organizer for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Ample storage space",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wcCYqLwNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C694W44D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C694W44D",
     "description": "SONGWAY Scrapbook Paper Organizer 12x12-7 Tier File Organizer for Desk is a strong alternative worth comparing directly against the top pick. The file holder organizer is made of 5mm thick PVC foam board, it is a high-tech, novel environment-friendly material.\n\nHeld up against EasyPAG Scrapbook Paper Storage Organizer for Craft Room, both cover the basics equally well, what actually separates them is the 12\" x 12\" scrapbook paper holder is easy to assemble and disassemble.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Sutiable dimensions",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pyZ9t6vkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSSRHVRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSSRHVRM",
     "description": "6 Inch Stackable Paper is a strong alternative worth comparing directly against the top pick.\n\nEasyPAG Scrapbook Paper Storage Organizer for Craft Room is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Elegant and practical design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NmQmqbziL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S",
     "description": "4 Pack Stackable Paper Trays for Letter Documents is a strong alternative worth comparing directly against the top pick. These trays are stackable, allowing you to maximize vertical space on your desk or workspace, keeping your documents organized without taking up too much room. Made from high-quality materials, these trays are designed to withstand daily use while maintaining their shape and functionality, ensuring long-lasting organization.\n\nSet next to EasyPAG Scrapbook Paper Storage Organizer for Craft Room, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Durable construction",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310ep3v0-PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F52R553P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F52R553P",
     "description": "Yumkfoi 12x18 Construction Paper Organizer is the top-tier pick in this comparison. 8 inches each, this organizer helps you keep various types of paper and office supplies neatly arranged. The shelves can be easily adjusted to fit your specific needs, simplifying assembly.\n\n, which is the main thing that distinguishes this pick from EasyPAG Scrapbook Paper Storage Organizer for Craft Room.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Efficient space saving",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Aw61aMChL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLBDVC4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLBDVC4L",
     "description": "12 Tier Scrapbook Paper Organizer, 13\"x13\" Scrapbook Paper Organizer Storage is a strong alternative worth comparing directly against the top pick. 2 inch thick PVC composite board, with a sturdy and stable structure.\n\nEasyPAG Scrapbook Paper Storage Organizer for Craft Room is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Adjustable shelves & tier height",

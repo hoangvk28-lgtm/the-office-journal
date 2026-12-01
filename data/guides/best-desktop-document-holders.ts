@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Po7KomOpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NVK1VW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NVK1VW7",
     "description": "Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet is the top pick in this comparison. Helps to bookmark where you left off and pinch the document. E sheet music, cook book, documents, ipads, laptops, etc under all circumstances.\n\n5x11 Acrylic Sign Holder, T-Shape Double-Sided Menu Stand, 2 Pack.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "A highlighting side clip",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415l033KBIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDK47LFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDK47LFW",
     "description": "5x11 Acrylic Sign Holder, T-Shape Double-Sided Menu Stand, 2 Pack is a strong alternative worth comparing directly against the top pick. 5 x 11 sign holder has protective film on both panels to prevent scratches during shipping. Made from high-transparency plastic material, this clear sign holder provides a professional way to display menus, advertisements, certificates, photos, brochures, and documents.\n\nSet next to Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Remove protective film before use",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J2GbcbbqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QNPCJBH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QNPCJBH",
     "description": "Lawei 2 Pack Desktop Document Holder with Adjustable Clip and Line Guide is a strong alternative worth comparing directly against the top pick. 2 h inches when set up and folds flat for easy storage and carry. The metal backplate, easily supports your documents.\n\nWeighing this against Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet, the size of this paper holder is well suited to hold legal, letter, and a4 documents ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Value pack",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gKPVUo0jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY29GJGN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY29GJGN",
     "description": "5 x 11 is the top-tier pick in this comparison. 5 x 11'': made from crystal clear acrylic sheets for exceptional clarity and durability, providing pristine visibility for your signage. Each sign holder comes with a protective film on both sides to safeguard against scratches during transportation and handling.\n\nSide by side with Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet, the real difference worth noting is 12 Pack acrylic sign holders: well suited to bulk purchases or multi-location displays.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "solid build acrylic sign holder 8.5 x 11''",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31grDZSbafL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7SQPRT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7SQPRT5",
     "description": "Rodarola Desktop Document Holder for Typing Clipboard is a strong alternative worth comparing directly against the top pick. Fast typing & comfortable viewing-this paper stand for desk when typing clipboard can be closed into a regular clipboard or opened into a standing clipboard. Has many uses-in addition to being used as a regular clipboard, this clipboard can also hold files for easy reading during video conferencing, recipes while cooking, sheet music while playing, files while typing, etc.\n\nSet next to Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Ergonomic standing clipboard-the back of this clipboard opens freely",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41U88TYE19L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7SFJY17?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7SFJY17",
     "description": "5 x 11 Inches is a strong alternative worth comparing directly against the top pick. Stand---our sign holder is made of transparent and high-quality acrylic. Holder---the base of our flyer stand is a widened and thickened upgraded version, which is stable and durable and will not tip over.\n\nStand---simply insert the acrylic panel into the base to display your sign, which is the main thing that distinguishes this pick from Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Stand---our sign holder is made of transparent and high-quality acrylic",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PFOVzYu8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006B8N2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006B8N2",
     "description": "Kensington Document Holder for Typing for Laptops and Monitors is a strong alternative worth comparing directly against the top pick. Easy to carry and use at your desk or on the go. Copyholder clip attaches to laptop, crt or flat panel monitor.\n\nHeld up against Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet, both cover the basics equally well, what actually separates them is small, compact design is constructed of high-impact molded plastic.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Easy to carry and use at your desk or on the go",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312KOgn392L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00C0Q0UDE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00C0Q0UDE",
     "description": "Abankey KLOUD CityBlack Metal Desktop Document Book Holder is a strong alternative worth comparing directly against the top pick. High quality metal parts and plastic parts. 7 Grooves offer 7 different viewing angles.\n\nSide by side with Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet, the real difference worth noting is an adjustable document clip can be placed on the side edges.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "High quality metal parts and plastic parts",

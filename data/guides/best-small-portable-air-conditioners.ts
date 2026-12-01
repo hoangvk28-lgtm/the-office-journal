@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NTecSYRgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN25CTXP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN25CTXP",
     "description": "Midea 9,000 BTU ASHRAE Portable Air Conditioner is the top pick in this comparison. Midea 9,000 BTU ASHRAE (6,000 BTU SACC) portable air conditioner delivers fast, effective cooling for spaces up to 250 sq. Control your portable ac from anywhere using the smarthome app for ios and android.\n\nMidea 8,500 BTU ASHRAE Portable Air Conditioner covers similar ground, though enjoy the simplicity and comfort of digital controls is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Midea 9,000 BTU ASHRAE (6,000 BTU SACC) portable air",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NTecSYRgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQW6R81R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQW6R81R",
     "description": "Midea 8,500 BTU ASHRAE Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Midea 8,500 BTU ASHRAE (5,000 BTU SACC) portable air conditioner delivers fast, effective cooling for spaces up to 150 sq. To provide clean cool air, we designed a removable and reusable air filter to protect your family and living space from dust and pet hairs.\n\nMidea 9,000 BTU ASHRAE Portable Air Conditioner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Midea 8,500 BTU ASHRAE (5,000 BTU SACC) portable air",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21CRaJ8i4EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC87RR3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC87RR3V",
     "description": "LG Portable Air Conditioner LP0621WSR White (Renewed) is a strong alternative worth comparing directly against the top pick. Caster wheels and an included window venting kit let the unit relocate easily instead of staying fixed in one place. Delivers 6,000 BTU of cooling power, comfortably conditioning rooms up to 250 square feet in size across most typical home layouts.\n\nThe gap between this and Midea 9,000 BTU ASHRAE Portable Air Conditioner isn't in the essentials, it shows up in a lcd remote adjusts temperature and fan speed remotely, while a 24 hour timer runs cooling on an automatic daily schedule.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Genuine room to room portability",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21+EB4OSs3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY9LK3V3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY9LK3V3",
     "description": "LG 6,000 BTU (DOE) / 8,000 BTU (ASHRAE) Portable AC with Fan and Remote is a strong alternative worth comparing directly against the top pick. Cools rooms up to 250 sq ft: this 6,000 BTU portable air conditioner is designed for smaller rooms, making it a solid pick for bedrooms, garages, and home offices. Get the portable ac up and running in no time; just wheel it into place with its built-in rolling caster wheels and use the included window installation kit to keep everything secure and start cooling.\n\nMidea 9,000 BTU ASHRAE Portable Air Conditioner lands in a similar spot overall, but the deciding factor between the two is use either of the portable ac unit’s 2 fan speeds to help improve air flow and circulation through your space.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Cools rooms up to 250 sq ft: this 6,000",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317FmTvsnKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLPZSVLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLPZSVLY",
     "description": "GE 6,000 BTU DOE Portable Air Conditioner for Small Rooms up to 250 Sq Ft is the priciest pick in this lineup. Cool bedrooms, offices, and studio apartments up to 250 sq ft with 6,000 BTU doe SACC cooling power. Use as a powerful portable ac unit, three-speed fan, or dehumidifier to reduce humidity and provide enhanced comfort on muggy days.\n\nMidea 9,000 BTU ASHRAE Portable Air Conditioner covers similar ground, though an easy‐to‐read LED display and full‐function remote let you adjust temperature, mode and fan speed from anywhere in the room is what tips the choice one way or the other.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Fast, effective cooling for small rooms",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21WdF8Efm4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPJFB4DW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPJFB4DW",
     "description": "Mora Mora by Hisense 6,000 BTU (DOE) is a strong alternative worth comparing directly against the top pick. Hassle-free, no-drain operation, designed for convenience, our unit automatically evaporates and expels condensation, eliminating the need for manual draining, even in humid conditions. Quick & easy setup, get up and running in no time with a straightforward installation process, no complex tools or professional assistance required.\n\nThe gap between this and Midea 9,000 BTU ASHRAE Portable Air Conditioner isn't in the essentials, it shows up in intuitive controls for effortless comfort, easily adjust temperature, fan speed, and modes using the user-friendly control panel or the handy remote control, putting customized comfort at your fingertips.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Versatile 3-in-1 comfort, enjoy ultimate flexibility with three tailored",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JR2l1mwrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWG2",
     "description": "BLACK+DECKER Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 10,000 BTU (5,550 doe) air conditioner also functions as a dehumidifier & fan. 8\") in rooms up to 450 sq.\n\nHeld up against Midea 9,000 BTU ASHRAE Portable Air Conditioner, both cover the basics equally well, what actually separates them is our portable ac unit comes with a full function remote control that features a follow me function, which allows the remote to act as a thermostat for precise temperature control.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Three-in-one unit",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31r3+8ccyXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BSGZG4RM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BSGZG4RM",
     "description": "TURBRO Finnmark 10,000 BTU Portable Air Conditioner is the most affordable pick here that still clears the capability floor for this category. Turbro 10,000 BTU (6,000 BTU 2017 new doe) air conditioner provides powerful cooling for up to 400 square feet of bedrooms, dorms, offices, garages, etc. This 3-in-1 unit delivers powerful relief from the summer heat, removes moisture and humidity in damp conditions (up to 73 pints/day), or creates a draft of fresh air using the 2-speed fan mode.\n\nSide by side with Midea 9,000 BTU ASHRAE Portable Air Conditioner, the real difference worth noting is roll this ac across the floor to any room in your house instead of turning on your expensive central air.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Fast cooling",

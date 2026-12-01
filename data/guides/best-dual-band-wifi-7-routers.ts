@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,401 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41u8VJ6j2gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8",
     "description": "4GHz and 5GHz radios, skipping 6GHz entirely, appropriate for buyers wanting improved modulation efficiency over Wi-Fi 6 without paying for a radio they may not use.\n\n4GHz instead, though buyers specifically wanting 6GHz should look elsewhere in this guide's tri-band alternatives.\n\n4GHz for older IoT and smart-home compatibility.",
     "specs": [
       "2.4GHz + 5GHz dual-band (no 6GHz)",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,324 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kg9-1bsvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y",
     "description": "5Gbps ports, appropriate for buyers wanting more headroom than entry-tier dual-band routers while still skipping the 6GHz radio and its price premium.\n\nCovering up to 2,400 square feet on paper, real coverage still depends on wall construction more than the marketed figure, and the dual-band design means the same MLO limitation applies as any 6GHz-less Wi-Fi 7 router.",
     "specs": [
       "2.4GHz + 5GHz dual-band (no 6GHz)",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,373 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21--ly92xtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW27FNG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW27FNG3",
     "description": "A router-only Nighthawk BE3600-class unit for buyers preferring NETGEAR's app and firmware ecosystem over TP-Link at a similarly affordable dual-band price point.\n\nAs with any dual-band Wi-Fi 7 router, verify which two bands are actually paired before buying, since losing 6GHz means losing the standard's headline capability even though the Wi-Fi 7 label still applies.\n\nBalancing that out, no 6GHz radio, effectively Wi-Fi 7 in name only for cross-band features.",
     "specs": [
       "2.4GHz + 5GHz dual-band (no 6GHz)",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "356 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21NuupEXJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F114274T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F114274T",
     "description": "A higher BE5000-rated Nighthawk dual-band router for buyers wanting more total capacity within the NETGEAR ecosystem than the entry-tier RS90 while still skipping 6GHz.",
     "specs": [
       "2.4GHz + 5GHz dual-band (no 6GHz)",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ITJR+zynL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0812B26TN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0812B26TN",
     "description": "MOTU M2 USB-C Audio Interface is the top pick in this comparison. 6+gb of free content - macos/windows/ios. USB-C audio interface with 2 preamps.\n\nAgainst Motu M4 4x4 USB-C Audio Interface, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "6+gb of free content - macos/windows/ios",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cNvvE4kML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08129P2XY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08129P2XY",
     "description": "Motu M4 4x4 USB-C Audio Interface is a strong alternative worth comparing directly against the top pick. 4-in/4-out USB-C audio interface with 2 microphone preamps. 6+gb of free content - mac/PC/ios.\n\nMOTU M2 USB-C Audio Interface is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "4-in/4-out USB-C audio interface with 2 microphone",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HRwsN+EeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087QL8SLN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087QL8SLN",
     "description": "Motu M2 2x2 USB-C Audio Interface with XLR-XLR Cable Bundle is a strong alternative worth comparing directly against the top pick. Ess sabre32 ultra dac technology for superb analog sound. The same converter technology used in audio interfaces costing thousands.\n\nHeld up against MOTU M2 USB-C Audio Interface, both cover the basics equally well, what actually separates them is measured 120 DB dynamic range on outputs.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Ess sabre32 ultra dac technology for superb",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21MqzLk68fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00M08XFAC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00M08XFAC",
     "description": "MOTU 828 28x32 USB3 audio interface for Mac is the priciest pick in this lineup. Next-gen 28 x 32 usb3 audio interface, builds on 22 years of proven success as an industry-leading audio interface brand. Superb analog audio quality and high-end converters, renowned ess sabre32 dac technology delivers 125 DB dynamic range.\n\nMOTU M2 USB-C Audio Interface covers similar ground, though ultra-low latency and proven, high-performance motu drivers, round-trip latency (rtl) performance as low as 2 ms at 96khz with high-performance DAW hosts is what tips the choice one way or the other.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Next-gen 28 x 32 usb3 audio interface",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZuR8X+XVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091V1VWNB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091V1VWNB",
     "description": "MOTU UltraLite-mk5 18x22 USB Audio Interface 3 for Mac is a strong alternative worth comparing directly against the top pick. 18 x 22 USB audio interface, 2 combo XLR/TRS mic/line/hi-z guitar inputs, 6 analog ins, 10 analog outs, headphone out, s/pdif digital I/o and 8-channel optical I/o for 40 simultaneous audio channels. Superb analog quality with ultra-low latency, analog outputs deliver 125 DB dynamic range.\n\nSide by side with MOTU M2 USB-C Audio Interface, the real difference worth noting is DSP-driven monitor mixing, mix live inputs to any analog output pair.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "18 x 22 USB audio interface",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ty6bmUmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB",
     "description": "Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface is the most affordable pick here that still clears the capability floor for this category. Pro performance with great pre-amps - achieve a brighter recording thanks to the high performing mic pre-amps of the scarlett 3rd gen. Get the well suited guitar and vocal take with - with two high-headroom instrument inputs to plug in your guitar or bass so that they shine through.\n\nMOTU M2 USB-C Audio Interface lands in a similar spot overall, but the deciding factor between the two is studio quality recording for your music & podcasts - achieve pro sounding recordings with scarlett 3rd gen’s high-performance converters enabling you to record and mix at up to 24-bit/192khz.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Pro performance with great pre-amps",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Px+ysF+UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKR3YMB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKR3YMB9",
     "description": "MOTU M6 6x4 USB-C Audio Interface with Studio-Quality Sound is a strong alternative worth comparing directly against the top pick. Audio quality, equipped with the same ess sabre32 ultra dac technology found in audio interfaces costing thousands, the m6 delivers an astonishing 120 DB dynamic range on its line outputs. Metering, when recording and mixing, nothing is more critical than achieving optimum levels.\n\nUnique a/b monitor switch, the m6 is the only audio interface in its class to offer a/b monitor switching, which is the main thing that distinguishes this pick from MOTU M2 USB-C Audio Interface.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "audio quality, equipped with the same",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Pjhqd1BfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQX2JG9T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQX2JG9T",
     "description": "MOTU M6 Desktop 6x4 USB-C Audio-MIDI Interface Bundle with XLR-XLR Cable and is a strong alternative worth comparing directly against the top pick. 4 mic/line/instrument preamps, 2 line in.\n\nThe gap between this and MOTU M2 USB-C Audio Interface isn't in the essentials, it shows up in high-performance 24-bit / 192 kHz audio.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Musicians, podcasters & producers",

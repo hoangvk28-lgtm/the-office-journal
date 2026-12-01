@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3179DCZj9LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078HG8HWF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078HG8HWF",
     "description": "This chair comes from Steelcase, one of the most established names in commercial office furniture, and its weight-activated controls automatically adjust recline resistance based on the sitter's body weight without manual tension knobs to fiddle with. Its optional 4-dimensional arm support and adjustable headrest add customization depth backed by Steelcase's own ergonomic research rather than a generic manufacturer's design.\n\nIts flexible edges and adaptive bolstering in the forearm area provide a pressure-free sit, and assembly requires no tools at all, taking under 2 minutes according to the listing, a fast setup compared to the 15-to-30-minute assembly times common across the other picks in this comparison.\n\nBest for buyers who want a chair from an established commercial furniture brand with weight-activated, tool-free simplicity.",
     "specs": [
       "Weight-activated controls, no tension knob needed",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31e1GcSOLbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMGZFVK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMGZFVK9",
     "description": "This chair offers 14 distinct points of adjustment, more individually named customization options than any other pick in this comparison, letting it adapt seamlessly to a wide range of body types and postures. Its padded two-way lumbar cushion adjusts vertically for targeted back support, and 5-way adjustable armrests move in height, width, depth, pivot, and pad position for comprehensive arm customization.\n\nIts smooth tilt tension and forward tilt seat cushion support active sitting and posture shifts throughout the day, and the molded high-density foam is specifically designed to maintain its shape over time rather than compressing unevenly with extended use.\n\nBest for buyers who want the single most comprehensive adjustment system in this comparison, with 5-way armrests and true 14-point customization.",
     "specs": [
       "14 points of adjustment total",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FaZq-AVxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPHLWNBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPHLWNBG",
     "description": "This chair's Dynamic Spinal Alignment System uses force-sensitive springs to mimic natural spine curvature, developed through collaboration with California-based orthopedic specialists rather than a standard in-house ergonomic team, and its 17-point micro-adjustment system is the most granular in this comparison. 6 inches of depth with auto-tracking, plus 2 inches of height and 15 degrees of rotation.\n\nIts 18 inch extendable footrest with 2-position angle adjustment and 5D flip-up armrests with 27 percent denser EVA foam padding round out a thorough feature set, and the BIFMA-certified structure supports up to 300 lbs with a 5-year satisfaction care commitment.\n\nBest for buyers who specifically want orthopedic-collaborated spinal engineering paired with a genuine footrest at a lower price than the top two picks.",
     "specs": [
       "17-point micro-adjustment, orthopedic-collaborated design",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E+VUupUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTPZLV7K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTPZLV7K",
     "description": "At $200 less than the Steelcase or Branch picks, this chair remains a genuine ergonomic-brand option in this comparison, with a dual-backrest X-frame design that naturally supports both upper and lower back simultaneously. Its adaptive airflow mesh flexes with movement rather than staying rigid, and full adjustability across seat height, tilt tension, seat depth, and 3D armrests covers the fundamentals.\n\nIts reinforced nylon frame supports up to 242 lbs, and the 2-year warranty with a 30-day return policy provides reasonable assurance without matching the 5-year commitments of the pricier ELABEST pick.\n\nBest for buyers who want a recognized ergonomic brand's distinct design approach without paying flagship pricing.",
     "specs": [
       "Dual-backrest X-frame, adaptive airflow mesh",

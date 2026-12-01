@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21X4MyfKrwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1SHVZZF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1SHVZZF",
     "description": "SteelSeries Mouse Bungee is the top pick in this comparison. Extra weight and rubber feet for stability. Eliminates cable drag for faster response.\n\nHeld up against Pulsar Gaming Gears Micro Bungee ES, both cover the basics equally well, what actually separates them is rubber clip for holding different cable sizes.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mouse bungee's base weight is what keeps it anchored during fast flick shots, a light plastic base can slide or tip under aggressive movement, so check the actual weight spec rather than assuming any bungee holds firm.",
     "specs": [
       "Extra weight and rubber feet for stability",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41N3NS+riiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C81FSVCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C81FSVCC",
     "description": "Pulsar Gaming Gears Micro Bungee ES is a low-cost pick that doesn't skip the essentials. Eliminate tangles and eliminate drag of your cable. 360 Free motion - experience unrestricted movement, free from tangled cables and limited range.\n\nSet next to SteelSeries Mouse Bungee, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Clearance height that's too low still lets the cable drag against the mousepad during use, while too high adds noticeable sway and tension on the USB connector, so the ideal range sits around 12 to 18 cm.",
     "specs": [
       "Eliminate tangles and eliminate drag of your cable",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31W4VW7uouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01ASXL0PW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01ASXL0PW",
     "description": "AOBOR AOZCBOR Flexible Mouse Bungee Mouse Cord Management Fixer Holder (Black) is a strong alternative worth comparing directly against the top pick. It works with any corded mouse. 1 X mouse cord management (mouse is not include).\n\nWell suited accessory while playing games, especially for cf, cs, a detail worth checking closely before choosing between this and SteelSeries Mouse Bungee.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mouse bungee's base weight is what keeps it anchored during fast flick shots, a light plastic base can slide or tip under aggressive movement, so check the actual weight spec rather than assuming any bungee holds firm.",
     "specs": [
       "Flexible mouse material",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dEVyDs9dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H6B3QS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H6B3QS2",
     "description": "Hotline Games Mouse Bungee Mouse Cord Clip Cord Management System Fixer Holder is a strong alternative worth comparing directly against the top pick. Works with almost corded mouse. This mouse bungee has a bendable construction and specially-designed rubber clip for easily and firmly holding all types of mouse cable and allows users to select a comfortable angle and height.\n\nSteelSeries Mouse Bungee covers similar ground, though especially suitable for fps games! Is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Clearance height that's too low still lets the cable drag against the mousepad during use, while too high adds noticeable sway and tension on the USB connector, so the ideal range sits around 12 to 18 cm.",
     "specs": [
       "Works with almost corded mouse",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31n7LXyep2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JYTRZMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JYTRZMX",
     "description": "HOTLINEGAMES Mouse Bungee Mouse Cord Clip Cord Management System Fixer Holder is a strong alternative worth comparing directly against the top pick. Works with almost corded mouse. This mouse bungee has a bendable construction and specially-designed rubber clip for easily and firmly holding all types of mouse cable and allows users to select a comfortable angle and height.\n\nSide by side with SteelSeries Mouse Bungee, the real difference worth noting is especially suitable for fps games!.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mouse bungee's base weight is what keeps it anchored during fast flick shots, a light plastic base can slide or tip under aggressive movement, so check the actual weight spec rather than assuming any bungee holds firm.",
     "specs": [
       "Works with almost corded mouse",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mHf6iK8qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HCF3W5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HCF3W5Q",
     "description": "Razer Gaming Mouse Bungee V3 Chroma is the top-tier pick in this comparison. An adjustable spring allows for the mouse cord to be threaded in the best angle to eliminate tangles during play.\n\nFit different types of mouse cables (rubber, braided, paracord) from major brands, which is the main thing that distinguishes this pick from SteelSeries Mouse Bungee.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Clearance height that's too low still lets the cable drag against the mousepad during use, while too high adds noticeable sway and tension on the USB connector, so the ideal range sits around 12 to 18 cm.",
     "specs": [
       "Wireless-like experience",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fSnr7r6AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TPMV7M9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TPMV7M9",
     "description": "Sisyphy Gaming Mouse Bungee is a strong alternative worth comparing directly against the top pick. Eliminates cable drag and snag to increase consistency and comfort while decreasing rng in gameplay. Extension of up to 3 inches allows the mouse wire to be held at the ideal height.\n\nAccommodates a wide range of cord sizes and safely secures the cord in 3 different locations, a detail worth checking closely before choosing between this and SteelSeries Mouse Bungee.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mouse bungee's base weight is what keeps it anchored during fast flick shots, a light plastic base can slide or tip under aggressive movement, so check the actual weight spec rather than assuming any bungee holds firm.",
     "specs": [
       "Drag-free mouse movement",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NnpR5v8IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4LNJKZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4LNJKZH",
     "description": "Lamicall 6Pack Cord Organizer is a strong alternative worth comparing directly against the top pick. Our cord holder clips feature an innovative spring open-close mechanism, combine with the unique design of the spring's 60° rotation shaft and thoughtful angled opening. Unlike ordinary 3m adhesive tapes, our cable holder organizer utilizes the acrylic adhesive that is stronger and leaves no residue when removed.\n\n55\", 3g ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Clearance height that's too low still lets the cable drag against the mousepad during use, while too high adds noticeable sway and tension on the USB connector, so the ideal range sits around 12 to 18 cm.",
     "specs": [
       "Spring locking design",

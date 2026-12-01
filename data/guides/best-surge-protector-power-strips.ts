@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "ETL listed for basic electrical safety verification.\n\nExplicit 2700 joule rating disclosed. On price, it's actually priced above HANYCONY Surge Protector Power Strip, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No USB-C port.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 67,972 Amazon ratings",
     "reviews": "67,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41w1NL7yU4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR",
     "description": "On the other side, No USB ports.",
     "specs": [
       "1080 joules surge protection",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 2,666 Amazon ratings",
     "reviews": "2,666 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eRaMa6u1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F",
     "description": "4800 joules, the highest disclosed rating in this guide, real cumulative capacity headroom before meaningful degradation from moderate surge events. 12 outlets and USB-C charging.\n\nOn the other side, Larger footprint.",
     "specs": [
       "12 outlets, 4800 joules",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 46,274 Amazon ratings",
     "reviews": "46,274 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31xyKXex5jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00TP1C1UC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00TP1C1UC",
     "description": "An affordable 790 joule surge protector with an LED indicator and circuit breaker, appropriate for light-duty electronics rather than a full demanding setup.\n\nThe real tradeoff against that pick: Lower joule rating, best for light-duty use only.\n\nOn the other side, Indicator only shows complete failure, not degradation.",
     "specs": [
       "6 outlets, 790 joules",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,281 Amazon ratings",
     "reviews": "3,281 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415tn9cXV7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH",
     "description": "Explicit UL listing from an established brand, 3,780 joules, and 12 outlets, real build-quality reputation alongside genuine surge capacity. 8ft cord for placement flexibility.\n\nOn the other side, Larger footprint.",
     "specs": [
       "12 outlets, 3780 joules",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 44,144 Amazon ratings",
     "reviews": "44,144 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J41Z-k38L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47",
     "description": "8 outlets and 4 USB ports at 2700 joules, genuine surge protection with charging capability combined.\n\nOn the other side, Shared USB power budget.",
     "specs": [
       "8 outlets, 4 USB ports, flat plug",

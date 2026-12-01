@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ato69SCVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD",
     "description": "This model pairs a large LED readout with temperature and humidity display and an auto-set feature that adjusts for daylight saving time on its own, based on product specs from the listing. It runs on batteries, so it works on any desk without needing an outlet nearby.\n\nAutomatic DST adjustment saves manual resets. On price, it's actually priced above JALL Digital Clock with Date Day for Seniors, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "LED digital display",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tIxhZQouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH",
     "description": "The JALL clock adds two independent alarms, a dimmer for the LED panel, and two USB ports for charging a phone or earbuds, based on product specs. Battery backup keeps the display and time correct through a power blip, a detail seniors and light sleepers often care about.\n\nOn the other side, No temperature calibration option mentioned.",
     "specs": [
       "LED digital display with dimmer",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41p9+8vk2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4LZVF5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4LZVF5B",
     "description": "DreamSky built this clock around a large, high-contrast display showing date and day of the week alongside the time, based on the listing details. It includes a USB charging port on the unit, useful for topping off a phone without a separate charger cluttering the desk.\n\nOn the other side, No stated battery backup.",
     "specs": [
       "Large LED digital display",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41LfoqpRSML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2B45PNV",
     "description": "This is a corded, mains powered LED clock, not a battery or USB powered device, worth noting before you buy since it needs an outlet near your desk. It packs in date, day, temperature, humidity, auto DST, and a countdown timer, based on the listing, and includes a remote so you don't have to reach the unit to adjust settings.\n\nThe real tradeoff against that pick: Requires a nearby outlet, not battery or USB powered.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Corded, mains powered LED display",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DeMvzCZ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091FHJGDL",
     "description": "This is also a corded, mains powered clock rather than battery or USB powered, so plan for an outlet near where it sits. The black finish and clean digit layout give it a more modern desk-accessory look than clocks with busy button clusters, based on the listing photos and description.\n\nOn the other side, No remote control included.",
     "specs": [
       "Corded, mains powered LED display",

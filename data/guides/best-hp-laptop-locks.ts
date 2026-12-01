@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1447",
     "imageUrl": "https://m.media-amazon.com/images/I/41uKp7JP60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W",
     "description": "Explicitly listed as compatible with HP laptops using a Standard-size Kensington slot, which covers most mainstream HP models. A resettable 4-wheel dial gives 10,000 possible codes with independent torque and pull testing behind the claim.\n\nOn price, it comes in below Kensington NanoSaver Combination Laptop Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Standard slot only.",
     "specs": [
       "Resettable 4-wheel dial, 10,000 combinations",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "273",
     "imageUrl": "https://m.media-amazon.com/images/I/31aTmwV+A2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK",
     "description": "Built specifically for select HP laptops using Kensington's Nano slot, a smaller standard than the more common Standard T-Bar. Kensington's own listing names HP by brand for Nano compatibility, and the slim head keeps thin HP ultrabooks lying flat once locked.\n\nOn the other side, Priced above the equivalent Standard-slot lock.",
     "specs": [
       "Nano slot, HP-named compatibility per Kensington",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "338",
     "imageUrl": "https://m.media-amazon.com/images/I/31s5DAKG6ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14",
     "description": "A 10mm pivoting lock head with hidden-pin anti-pick technology, built for the Standard slot most HP laptops use, giving the highest rating among Standard-slot picks in this comparison. The hinged cable-to-head connection avoids the awkward locking angle a rigid connection forces on a crowded desk.\n\nOn the other side, Standard slot only, not compatible with Nano-slot HP models.",
     "specs": [
       "10mm pivoting anti-pick tubular lock head",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "160",
     "imageUrl": "https://m.media-amazon.com/images/I/217MYhLbLfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRKGFGQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRKGFGQC",
     "description": "A 5-foot carbon steel cable with an anti-shearing plastic sleeve, sized for Kensington's Nano slot at a lower price than the NanoSaver pick above. The lock head pivots 360 degrees and the cable rotates up to 90 degrees, preserving access to nearby ports on a thin HP laptop.\n\nThe real tradeoff against that pick: No online code recovery unlike the pricier NanoSaver lock.\n\nOn the other side, Nano slot only, a narrower compatibility pool.",
     "specs": [
       "Nano slot, resettable 4-wheel dial",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/41gr1hkG9IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRTMT316?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRTMT316",
     "description": "Covers Standard and Nano slots in one lock body with interchangeable tips, solving the exact HP compatibility question this article is built around: you don't have to identify your HP model's specific slot standard before buying. A full 360-degree rotatable head adds flexible cable routing.\n\nOn the other side, Minimal review history at time of research.",
     "specs": [
       "Interchangeable Standard and Nano tips (plus Wedge for non-HP use)",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "179",
     "imageUrl": "https://m.media-amazon.com/images/I/41UwYgqbkOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XG2B9SB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XG2B9SB",
     "description": "The keyed counterpart to the NanoSaver combination lock, built for the same subset of thin HP laptops using a Nano slot, with Kensington explicitly naming HP among supported brands. The pivot-and-rotate cable head gives one-handed attach even with the smaller Nano head geometry.\n\nOn the other side, No online recovery path if a key is lost, unlike the combination Nano lock.",
     "specs": [
       "Nano slot, HP-named compatibility per Kensington",
@@ -355,7 +355,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "56",
     "imageUrl": "https://m.media-amazon.com/images/I/21wh6b9wJwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L",
     "description": "The lowest-priced Standard-slot lock in this comparison, with a 5-foot anti-shearing cable and one-handed slider attachment for quick locking on an HP laptop without needing a free hand to steady the head. The resettable 4-wheel dial matches the mechanism of the pricier Standard-slot picks here.\n\nOn the other side, Standard slot only, not compatible with Nano-slot HP models.",
     "specs": [
       "Standard slot, resettable 4-wheel dial",

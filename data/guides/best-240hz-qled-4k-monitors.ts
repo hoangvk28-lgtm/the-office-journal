@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Uvkpvhc2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2",
     "description": "LG 27GX704A-B 27-inch Ultragear QHD (2650x1440) OLED Gaming Monitor 240Hz is the strongest all-around choice here. 03ms response time on a glossy, bright 27” qhd oled display. The brilliant oled display brings every scene to life with jaw-dropping color and intensity.\n\nSamsung 32” Odyssey QD-OLED G8 (G81SF) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience ultra-smooth, tear-free gameplay with up to 240hz refresh",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YRK4ZarCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY2YQ439?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY2YQ439",
     "description": "Samsung 32” Odyssey QD-OLED G8 (G81SF) is a strong alternative worth comparing directly against the top pick. Small details make a big difference. 1 glare free technology makes your screen 54% less glossy than conventional anti-reflection film, keeping it clear of reflections from external light sources.\n\nWeighing this against LG 27GX704A-B 27-inch Ultragear QHD (2650x1440) OLED Gaming Monitor 240Hz, g-sync compatibility syncs the gpu and panel to reduce choppiness, screen lag and image tearing ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience a brighter, more detailed world",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51j8jzDF+kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXZTQL5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXZTQL5Q",
     "description": "CRUA 32\" 4K UHD 240Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Gain the decisive edge in fast-paced fps titles and high-speed racing simulators with a blistering 240hz refresh rate, that‘s four times faster than standard 60hz displays. Immerse yourself in stunningly realistic visuals.\n\nStreamline your workflow without the clutter of a second monitor, which is the main thing that distinguishes this pick from LG 27GX704A-B 27-inch Ultragear QHD (2650x1440) OLED Gaming Monitor 240Hz.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Gain the decisive edge in fast-paced fps titles",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZWmO8hxjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXZNPZ4N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXZNPZ4N",
     "description": "Gawfolk 32 Inch 4K 240Hz Curved Gaming Monitor is a low-cost pick that doesn't skip the essentials. 7 million rich color gradients, matched with 85% ntsc wide color gamut and 300cd/m2 peak brightness. This versatile 4K curved monitor comes with standard 75*75mm vesa mounting holes, allowing you to attach it to monitor arms, wall brackets or multi-screen stands freely to save desktop space.\n\nAgainst LG 27GX704A-B 27-inch Ultragear QHD (2650x1440) OLED Gaming Monitor 240Hz, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 32 inch curved 4K screen",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ntQSLkfRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6724X5N",
     "description": "Alienware 34 240Hz QD-OLED Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Our expansive 34\" qd-oled monitor delivers seamless speed, and super smooth motion with intuitive function and connectivity. Evolve your field of view with wqhd and an 1800r curve, combined with qd-oled's color range and clarity that easily immerses you in any world.\n\nLG 27GX704A-B 27-inch Ultragear QHD (2650x1440) OLED Gaming Monitor 240Hz is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultrawide immersion for elite gameplay",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jMIiWPojL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV26XVMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV26XVMD",
     "description": "ASUS ROG PG32UCDM 32 Inch 4K 240Hz OLED Gaming Monitor QD-OLED is the priciest pick in this lineup. 03 ms (gtg) response time for immersive gaming. Highly efficient custom heatsink, advanced airflow design, and graphene film for better heat management to reduce the risk of burn-in.\n\nAgainst LG 27GX704A-B 27-inch Ultragear QHD (2650x1440) OLED Gaming Monitor 240Hz, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 4K qd-oled display",

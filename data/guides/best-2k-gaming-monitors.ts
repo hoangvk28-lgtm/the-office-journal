@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519yG3CUXUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW",
     "description": "Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor is our overall pick in this lineup. Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant visuals for exhilarating gameplay that’s more immersive than ever before. Qhd resolution (2560 x 1440) boasts incredibly detailed, pin-sharp images.\n\nSet next to Acer Nitro 27in QHD 2560x1440 IPS 180Hz Gaming Monitor KG271U N3bmiipx, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412urGQRLsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8LH2VSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8LH2VSP",
     "description": "Acer Nitro 27in QHD 2560x1440 IPS 180Hz Gaming Monitor KG271U N3bmiipx is a strong alternative worth comparing directly against the top pick. The kg271u 27\" ips monitor with 2560 x 1440 qhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Quality visuals",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oGGth+d+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2T9J4GY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2T9J4GY",
     "description": "SANSUI 27 Inch WQHD 2560X1440 Curved Gaming Monitor 200Hz MPRT 1ms is a strong alternative worth comparing directly against the top pick. 27 Inch wqhd 2k 2560x1440 curved gaming monitor, fast refresh rate 200hz freesync for game and entertainment. 5000:1 Contrast ratio丨90% dci-p3 & 120% srgb color gamut丨300nits brightness丨HDR.\n\nSamsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor lands in a similar spot overall, but the deciding factor between the two is 5°~15°(+/-2°) / Yes丨vesa compatible (100 x 100mm).\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27 Inch wqhd 2k 2560x1440 curved gaming monitor",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lt0+PGqDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZR9TMBJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZR9TMBJ",
     "description": "ASUS TUF Gaming VG27AQ3A 27 Inch 1440p 180Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 27-Inch qhd (2560 x 1440) gaming monitor with 180hz refresh rate designed for professional gamers and immersive gameplay. Elmb sync technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nSet next to Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-resolution qhd gaming display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414GzNO0-SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPHW5JQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPHW5JQY",
     "description": "AOC 27 Inch Gaming Monitor 2K QHD 180Hz VA 1ms HDR is a strong alternative worth comparing directly against the top pick. With 2k qhd (2560x1440) resolution, this monitor boasts a pixel density that delivers brilliantly sharp images with the finest details. 4) refresh rate and rapid 1ms gtg response time lets you target moving opponents with precision, putting you ahead of the game.\n\nSide by side with Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor, the real difference worth noting is expand your view with multiple monitor set-up.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "2k qhd (2560x1440) resolution",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51A3vteoYkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2TB1KNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2TB1KNV",
     "description": "SANSUI 34 Inch Curved Monitor 240Hz UWQHD 3440×1440 Gaming Monitor is the premium option here, positioned above the rest on price. 34 Inch curved 240hz uwqhd (3440*1440) fast va ultrawide 21:9 hdr400 gaming monitor with ai crosshair and ai bluelight. 1*2 (up to 2k 240hz).\n\nSet next to Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "34 Inch curved 240hz uwqhd (3440*1440) fast va ultrawide",

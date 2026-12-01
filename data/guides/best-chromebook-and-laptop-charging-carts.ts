@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "9",
     "imageUrl": "https://m.media-amazon.com/images/I/41eKX9IVyVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCYJL44Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCYJL44Z",
     "description": "5 inches thick, the clearest mixed-fleet match in this comparison. Front and rear locks each ship with 2 keys, and both doors are fully removable for complete wire-management access, not just openable.\n\nA detachable zig-zag cable frame handles the 30-cord tangle problem, and numbered bays speed up daily identification.\n\nNumbered bays and dual-key locks for daily management.",
     "specs": [
       "30-device capacity, up to 14\", 1.5\" thick",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "11",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZTQuX5bIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ4KYS5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ4KYS5B",
     "description": "Heavy-duty steel construction with fully enclosed locking front and rear doors (keys included) protects electronics, and a chain hook at the bottom lets you anchor the entire cart in public spaces. A built-in 20-outlet power strip with surge protection pairs with removable dividers and zig-zag cable organizers.\n\nExplicitly names iPad and Chromebook compatibility at this smaller 20-device scale, with flow-through ventilation on all sides. A reasonable middle-capacity choice for classrooms not needing the full 30-device scale.\n\nChain hook anchor point secures the cart itself, not just devices. Both are worth keeping in mind before deciding.",
     "specs": [
       "20-device capacity, explicit iPad/Chromebook compatibility",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "11",
     "imageUrl": "https://m.media-amazon.com/images/I/41H0UWGgsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZ7K2PVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZ7K2PVL",
     "description": "The open-back design here allows superior airflow across 30 devices and prevents bulky cables from blocking the rear door, a detail that matters when a mixed Chromebook fleet is charging overnight. A built-in circuit breaker plus grounding protection covers unsupervised charging, and it ships flat-packed for compact delivery.\n\nDoesn't name Chromebook specifically in the title, but the 14-inch screen limit and K-12 orientation strongly suggest Chromebook-scale compatibility. Two of four casters lock for stability once positioned.",
     "specs": [
       "30-device capacity, 14\" screens, open-back design",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "78",
     "imageUrl": "https://m.media-amazon.com/images/I/41gKt63zFUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B57QJ8QC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B57QJ8QC",
     "description": "Ships 95% assembled with independently locking front and back doors and a ventilated American-style steel frame, though the listing doesn't explicitly name Chromebook and laptop compatibility together the way the POCHAR picks do.\n\nA proven general-purpose cart worth considering if you don't specifically need explicit mixed-fleet documentation, just reliable 20-device charging.\n\n95% pre-assembled, minimal setup delay. That said, no explicit mixed Chromebook/laptop claim in the listing.",
     "specs": [
       "95% pre-assembled, black finish",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "78",
     "imageUrl": "https://m.media-amazon.com/images/I/4188oO9P-qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B57TXK61?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B57TXK61",
     "description": "Same 95%-assembled build, same independently locking doors, same ventilated steel frame as the black Meteteel pick, in gray, and the same lack of explicit Chromebook/laptop naming in the listing. A color alternative at the same proven 78-review quality level.",
     "specs": [
       "95% pre-assembled, gray finish",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "60",
     "imageUrl": "https://m.media-amazon.com/images/I/413fo+9kWvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073GSXHLJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073GSXHLJ",
     "description": "18 padded bays plus an extra shelf reach 20-device capacity, explicitly naming Chromebook compatibility alongside iPads, with slots rated for screens up to 17 inches. Padded bays deter damage, ventilated panels prevent overheating, and a key locking system on both doors plus 2 locking casters add security.",
     "specs": [
       "18 bays + 1 shelf = 20-device capacity, up to 17\" screens",
@@ -344,7 +344,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "10",
     "imageUrl": "https://m.media-amazon.com/images/I/418aSHA0QpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMFTKZGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMFTKZGY",
     "description": "This actually charges 32 devices across 30 padded bays plus 2 bonus outlets, while securely locking 30 at a time, explicitly naming iPad, tablet, and laptop compatibility though not Chromebook specifically by name. 5W inches with cable management slots in the dividers.\n\nFull assembly is required, but front and back doors both open completely for full access. The highest rating among the 30-device options here, at the highest price in this comparison.\n\n32 simultaneous charging outlets while only 30 occupy locked storage.",
     "specs": [
       "30 bays + 2 bonus outlets (32 charged, 30 stored/locked)",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "3",
     "imageUrl": "https://m.media-amazon.com/images/I/414IVCsREhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GM4PVW9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GM4PVW9H",
     "description": "6-inch screens, with integrated power strips carrying both surge and ground fault protection. Zig-zag cable routing plus 32 individual cable organizers keep cords manageable at this scale.\n\nAn open rack design allows quick visibility during device distribution, with numbered slots for daily organization.\n\nThe standout detail is that open rack design and numbered slots ease large-fleet distribution.",
     "specs": [
       "32-device capacity, up to 15.6\" screens, explicit Chromebook naming",

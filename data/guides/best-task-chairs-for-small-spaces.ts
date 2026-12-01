@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CsZWpddTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H35RQ6ZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H35RQ6ZQ",
     "description": "OLIXIS Armless Home Office Chair is the strongest all-around choice here. To match your spine's curve, the y-shaped backrest distributes pressure evenly. This high-density foam seat delivers exceptional comfort and support.\n\nHeld up against DUMOS Home Office Chair, both cover the basics equally well, what actually separates them is the reinforced base passed strict bifma safety standards for long-term reliability.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic y-shaped mesh backrest",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sj7L-je4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFJLJZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFJLJZ2",
     "description": "DUMOS Home Office Chair is a strong alternative worth comparing directly against the top pick. This small armless office chair is designed with space-saving features in mind. This small office chair without armrest is constructed by top-notch materials to guarantee maximum comfort and longevity.\n\nOLIXIS Armless Home Office Chair covers similar ground, though this armless office chair is ergonomically designed for optimal comfort and support is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Space saving design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kjB3lYMRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F99FR3NW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F99FR3NW",
     "description": "Sweetcrispy Office Desk Chair is a strong alternative worth comparing directly against the top pick. This office swivel chair has a high-density foam cushion on the seat and backrest, which is not only comfortable, but also has excellent flexibility. This compact low-back cute computer desk chair is designed to be flexible and maximize the functionality of your workspace.\n\nSide by side with OLIXIS Armless Home Office Chair, the real difference worth noting is this armless office chair is built to last with a sturdy base and u-shaped lumbar support system.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Wide and thick cushion",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UEOQWfIEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46",
     "description": "Sweetcrispy Computer Desk Chair is a strong alternative worth comparing directly against the top pick. The ergonomically designed backrest of our ergonomic office chair has prominent lumbar support to fit the natural curvature of the spine. Ergonomic features an all-elastic premium mesh back and a high-density sponge seat making the mesh office chair for all-day comfortable office seating.\n\nSide by side with OLIXIS Armless Home Office Chair, the real difference worth noting is flip-up armrests are available and won't be in your way when not in use.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic lumbar support",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Cb5xeBI7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H79CXGNX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H79CXGNX",
     "description": "Sweetcrispy Small Armless Desk Chair is a strong alternative worth comparing directly against the top pick. The armless office chair with a y-shaped mesh backrest fits the curve of your lower back, and reduces unnecessary pressure on the spine, avoiding back pain. Small desk chair with thick foam cushion, durable chair base, sturdy gas lift, and PU silent casters; suitable for hard floors, carpets, and other floorings.\n\nOLIXIS Armless Home Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Y-shaped backrest ergonomics",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417PPZPZz1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSQMXXTP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSQMXXTP",
     "description": "VATROS Vanity Chair with Wheels is the premium option here, positioned above the rest on price. This armless desk chair easily tucks under desks, vanities, and study tables to save space. Designed with clean lines and soft fabric upholstery, this vanity chair with wheels brings a simple, modern look to your room.\n\n1\" with the sgs-certified gas lift to fit your desk or vanity ends up being the detail that matters most for most buyers.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "well suited to small spaces",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KB8cHCpWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F137WNWX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F137WNWX",
     "description": "POWERSTONE Small Home Office Desk Chair is a strong alternative worth comparing directly against the top pick. The home computer chair adopts arm less design, which is convenient for sit down at any time.\n\n5\", and supporting 360 degree rotation, which is the main thing that distinguishes this pick from OLIXIS Armless Home Office Chair.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "16 \" X15.5\" x 29.5 \" to 34\" (l",

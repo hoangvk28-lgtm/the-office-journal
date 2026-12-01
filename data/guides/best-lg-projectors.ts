@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iraJ4aO+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN63G1QG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN63G1QG",
     "description": "LG CineBeam S PU615U 4K UHD Ultra Short Throw Smart Projector is the top pick in this comparison. Ultra-short throw display for a 4K cinematic experience - get big-screen, 4K entertainment in small spaces with this ultra-short throw projector. 4K clarity with color that pops - experience 4K uhd resolution with stunning clarity and sharp detail, even on a 100\" screen.\n\nScenes explode with stunning color - bring every scene to life with vibrant, bold color, a detail worth checking closely before choosing between this and LG CineBeam Q PU600U 4K UHD Smart Portable Projector 2026.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Ultra-short throw display for a 4K cinematic",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vef52UluL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFPWMLKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFPWMLKJ",
     "description": "LG CineBeam Q PU600U 4K UHD Smart Portable Projector 2026 is a strong alternative worth comparing directly against the top pick. Big screen cinema in 4K - details astound in brilliant 4K, with 4x the pixel density of full HD. 600 lumens of bright and vivid effortless viewing - with 600 ANSI lumens of brightness, cinebeam q delivers bright, vibrant images.\n\nLG CineBeam S PU615U 4K UHD Ultra Short Throw Smart Projector covers similar ground, though powered by a 3-channel RGB laser, experience stunning detail and rich, vibrant color with up to 154% dci-p3 color gamut coverage is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Place, point, and play with auto screen",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BzD1vop3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TTTR2G1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TTTR2G1",
     "description": "LG HU85LA 120” 4K UHD Resolution (3840 x 2160) Laser Smart Home Theater is a strong alternative worth comparing directly against the top pick. Laser projector (class 1 laser).\n\nThe gap between this and LG CineBeam S PU615U 4K UHD Ultra Short Throw Smart Projector isn't in the essentials, it shows up in display a 120” screen from just 7.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "(3840x2160) display.hdcp 2.2.hdcp 2.2",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+DhrBMpNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWSKYGBF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWSKYGBF",
     "description": "LG CineBeam Q HU710PB 4K Smart Portable Projector with Auto Screen Adjustment is a strong alternative worth comparing directly against the top pick. Auto screen adjustment - with auto screen adjustment, the cinebeam q automatically adjusts screen alignment to remove image distortion and optimize with auto focus when it's placed on a surface. Portability - a portable design makes it easy to transport the 3lb projector anywhere with a power source.\n\nThe gap between this and LG CineBeam S PU615U 4K UHD Ultra Short Throw Smart Projector isn't in the essentials, it shows up in enjoy sharp contrast and impeccable color with brilliant 4K resolution and a big 120\" screen.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Auto screen adjustment - with auto screen",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pwWXyWX2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T4BW2CB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T4BW2CB",
     "description": "LG HU810PW 4K 300” UHD (3840 x 2160) Smart Dual Laser CineBeam Projector with is the priciest pick in this lineup. 0, airplay, miracast, bluetooth - white. 97% dci-p3 with dual laser.\n\n2700 ANSI lumens brightness and 2,000,000:1 contrast, a detail worth checking closely before choosing between this and LG CineBeam S PU615U 4K UHD Ultra Short Throw Smart Projector.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Projector 300\" 4K uhd (3840 x 2160)",
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21zqEkoAO1S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093L75CRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093L75CRG",
     "description": "LG Electronics PH30N Portable CineBeam Projector with connectivity Bluetooth is the most affordable pick here that still clears the capability floor for this category. HD resolution (1280 x 720).\n\nSide by side with LG CineBeam S PU615U 4K UHD Ultra Short Throw Smart Projector, the real difference worth noting is screen share (with miracast supporting devices).\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "HD resolution (1280 x 720)",
@@ -376,7 +376,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317kH1oFqhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VJKZZTZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VJKZZTZ",
     "description": "LG CineBeam UHD 4K Projector HU70LA is a strong alternative worth comparing directly against the top pick. 3 million pixels (3840 x 2160), four times the resolution of full HD.\n\nHDR 10 with dynamic tone mapping delivers optimized picture quality frame by frame, which is the main thing that distinguishes this pick from LG CineBeam S PU615U 4K UHD Ultra Short Throw Smart Projector.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Breathtaking screen size",
@@ -404,7 +404,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uZzRRz-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB",
     "description": "Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. A roku account and internet connection are required for activation (creating an account is free). A simple and fast home screen: enjoy a simple projector interface with intuitive navigation, quick search, and personalized recommendations.\n\nSide by side with LG CineBeam S PU615U 4K UHD Ultra Short Throw Smart Projector, the real difference worth noting is 1080p full HD resolution: enjoy your favorite movies and tv shows in stunning high-definition picture quality for enhanced clarity and detail.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Roku account and internet connection are required",

@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,827 Amazon ratings",
     "reviews": "4,827 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "On price, it's actually priced above Portable Monitor Laptop Screen Extender, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Mid-range price relative to budget picks.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 700+ Amazon ratings",
     "reviews": "700+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51v0lF1WQ5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6K5TXD5",
     "description": "A compact clip-on design, its lighter panel weight is well-suited to a clip mechanism's typically lower maximum weight tolerance.\n\nOn the other side, Build robustness of the clip less proven long-term.",
     "specs": [
       "Compact clip mechanism",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,288 Amazon ratings",
     "reviews": "1,288 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414VyKmpPFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWQZ1HT4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWQZ1HT4",
     "description": "A two-mode design giving you the option of an independent stand rather than depending solely on clip tension for support.\n\nOn the other side, Single-screen only, no multi-panel option.",
     "specs": [
       "Two-mode: clip-on or independent stand",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 900+ Amazon ratings",
     "reviews": "900+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41IP6az7TyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY2V4TG5",
     "description": "Its ultra-thin, light build reduces the load a clip mechanism has to support, appropriate for buyers wanting a triple-screen setup without overloading a clip's typical weight tolerance.\n\nThe real tradeoff against that pick: Higher price than simpler single-panel clip picks.\n\nOn the other side, Verify clip tension reviews specifically for the triple-panel configuration.",
     "specs": [
       "15.6-inch, ultra-thin and light build",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,463 Amazon ratings",
     "reviews": "3,463 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/516aprtQQ4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHXZX2J2",
     "description": "6\" Laptop Screen Extender New Upgraded Ultra-Thin & Light.\n\nOn the other side, Verify clip fit on your specific lid before relying on it for extra support.",
     "specs": [
       "16-inch 1200P panel",

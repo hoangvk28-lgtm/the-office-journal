@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gXzIZH5vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5HBZZQ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5HBZZQ9",
     "description": "Odorkle Cordless Space Heater 200W 360° Rotatable not included battery is the strongest all-around choice here. This battery powered heater has two temperature settings(first level nature wind, second temperature 55-85°c), which can meet your different comfort needs. This rechargeable heater features a prevent tipping safety design.\n\nDREO Space Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Battery powered",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513K8M38uxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6FCKQML",
     "description": "DREO Space Heater is a strong alternative worth comparing directly against the top pick. Dreo goes beyond the unexpected to deliver peace of mind with every room heater. This portable heater handle makes it easier to carry and is equipped with multiple heating levels and modes to heat as you like (power heat, eco, fan only).\n\nSet next to Odorkle Cordless Space Heater 200W 360° Rotatable not included battery, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Dreo space heaters for indoor combines hyperamics 1500w",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n754IfZbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002G51BZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002G51BZU",
     "description": "Heater 9,000 BTU Portable Buddy Radiant Propane Heater is the top-tier pick in this comparison. Emits 4,000 or 9,000 BTU/hr radiant heat. Designed and approved for indoor and outdoor use.\n\nOdorkle Cordless Space Heater 200W 360° Rotatable not included battery lands in a similar spot overall, but the deciding factor between the two is heats up to approximately 225 square feet.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Emits 4,000 or 9,000 BTU/hr radiant heat",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kcwsiE0zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W4SN7N7",
     "description": "GiveBest Space Heater is a strong alternative worth comparing directly against the top pick. 2 In 1 heater fan: this ceramic heater offers dual heating modes (1500w/750w) plus a cool air fan, making it ideal for both winter and summer. These heaters are made of v0 flame retardant material avoiding any fire hazard.\n\nUpgrade ABS material applied, which is more flame resident, a detail worth checking closely before choosing between this and Odorkle Cordless Space Heater 200W 360° Rotatable not included battery.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "2 In 1 heater fan",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31h71+aAjuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07573FKSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07573FKSG",
     "description": "Safety Energy-saving Heater Mini Portable Electric Fan Heater Air Warmer is a strong alternative worth comparing directly against the top pick. Immediately heating and silence working. Resist to deformation in high temperature.\n\nSafe disconnect-type power supply, a detail worth checking closely before choosing between this and Odorkle Cordless Space Heater 200W 360° Rotatable not included battery.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Immediately heating and silence working",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vedQRvSEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG8DX1J1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG8DX1J1",
     "description": "ASNUG Space Heater is the most affordable pick here that still clears the capability floor for this category. This space heater for indoor use is designed with a silent mode and energy efficiency, operating with minimal noise to ensure it doesn’t disturb your rest, making it ideal for the bedroom. Our small space heater is crafted from high-temperature resistant, flame-retardant materials.\n\nJust press to start or stop, which is the main thing that distinguishes this pick from Odorkle Cordless Space Heater 200W 360° Rotatable not included battery.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Efficient & quiet heating",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WZB-QvgQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V6M3PDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V6M3PDX",
     "description": "Amazon Basics Ceramic Space Heater is a strong alternative worth comparing directly against the top pick. Choose from three settings to suit your needs - high (1500w), low (900w), or fan only for air circulation without heat. 5“h, this space heater is easy to move and well suited to your home, office.\n\nSide by side with Odorkle Cordless Space Heater 200W 360° Rotatable not included battery, the real difference worth noting is built-in tip-over protection, overheat protection, and a power indicator light for safe operation.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Customizable heating options",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P7raTXyrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFBD1MDM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFBD1MDM",
     "description": "JIBUFI Portable Space Heater for Indoor Use with 70° Oscillation and Remote is a strong alternative worth comparing directly against the top pick. This space heater delivers 1500w power for quick and warmth. Etl certified with features like tip-over and protection, along with an enhanced safety plug.\n\nSet next to Odorkle Cordless Space Heater 200W 360° Rotatable not included battery, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Rapid heating",

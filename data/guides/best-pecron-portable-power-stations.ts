@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-FpfEmNSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ92B5SQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ92B5SQ",
     "description": "1500W pure sine wave AC output effortlessly powers refrigerators, power tools, and medical equipment from a 960Wh capacity documented to run a small refrigerator for a full day. Ten output ports include four 1500W AC outlets, dual USB-C (33W and 100W), a DC 5525 port, a cigar port, and dual USB-A, plus a 5W LED light for camping nights.\n\n4 hours, and the included AC charger achieves 1000W charging for a full charge in just 70 minutes. App control sets the unit to operate at a quiet 25dB, ideal for indoor office or bedroom use, and under-20ms UPS keeps computers, WiFi, and fish tanks running through blackouts. 4 inch frame, it's portable for RV or trunk storage.",
     "specs": [
       "960Wh, 1500W AC, 23.9 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MyGmNjEFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6YCRKTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6YCRKTJ",
     "description": "Thirteen simultaneous devices connect via 3600W pure sine wave output, supporting heavy-duty appliances like refrigerators, air conditioners, and power tools from a 3072Wh capacity documented for 2-3 days of home essentials. AC charging at 1800W max completes a full 0-100% recharge in fast 2 hours, 30% faster than competitors per PECRON's own comparison.\n\nTriple charging options (AC, solar up to 1600W, and car) give real flexibility for different scenarios, and thirteen ports include 6 AC outlets plus dual 100W USB-C PD for laptop charging. Instant UPS mode switches in 8-20ms to protect computers and medical devices, and app-based real-time monitoring helps manage electricity usage smarter, all backed by a 2+3 year worry-free warranty.",
     "specs": [
       "3072Wh (expandable to 10,752Wh), 3600W",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b1QdWQKaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D83QYRDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D83QYRDS",
     "description": "Sixteen output options lead this capacity class, including four AC outlets, a TT30-R RV connector, four USB-A, dual 100W USB-C, an XT60-F output, a cigar port, and a DC5525 output, covering essentially every device type at once. 43kWh maximum, real headroom for extended off-grid stays.\n\n5 hours using eight 300W solar panels combined. Built-in BMS handles short circuits, overload, and overheating self-protection, and the 2+3 year worry-free warranty backs the whole kit including two AC cable types, solar cables, and a slotted screwdriver for setup.",
     "specs": [
       "3072Wh (expandable to 18.43kWh), 3600W",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IUAdFX91L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7RL92D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7RL92D",
     "description": "Twelve output ports handle a wide range of equipment with 1800W of power, including five AC outlets, dual USB-C, dual USB-A, an XT60 output, a cigar port, and a DC 5525 output, well suited for emergencies, camping, RV trips, and home use. A fast 78-minute charge minimizes downtime between trips.\n\nExpandable capacity scales up to 4096Wh, real flexibility for handling longer outdoor adventures or unexpected extended outages. The 1024Wh LiFePO4 battery ensures safe, long-lasting power supply, and the package includes a 2+1 year worry-free warranty alongside AC, solar, and car charging cables plus an accessory bag.",
     "specs": [
       "1024Wh (expandable to 4096Wh), 1800W",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KIGgJyozL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFNB199Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFNB199Y",
     "description": "3500+ cycle UL-certified automotive-grade LiFePO4 cells retain 80% capacity after full discharge-charge cycles, durable for 10 years of home backup, camping, or RV off-grid living. 76kWh maximum, supports high-power devices up to 4200W AC.\n\nFourteen output ports include four 4200W AC outlets plus a TT30-R RV-ready outlet delivering genuine 100V-120V pure sine wave power. 4 hours at 3200W), solar (up to 3000W input), and car charging, with 8-20ms UPS instant protection for computers and telecom equipment, plus LCD touchscreen and WiFi/Bluetooth app control for remote monitoring.",
     "specs": [
       "3840Wh (expandable to 53.76kWh), 4200W",

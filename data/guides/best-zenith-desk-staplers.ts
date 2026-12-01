@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wr6NWHKAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKMFC4RS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKMFC4RS",
     "description": "Marsrock Heavy Duty Stapler for Desk with 40-50 Sheet is the top pick in this comparison. 80% Less effort: this heavy duty stapler features a dual-lever design that lets you staple up to 40 to 50 sheets with just 1 finger, twice the capacity of standard staplers, while reducing effort by up to 80%. Say goodbye to paper jams with this cute stapler, an all-metal and heavy-duty stapler design built for durability and long-lasting performance.\n\nSleek and professional design, seamlessly fitting into any modern office environment, a detail worth checking closely before choosing between this and Leven Effortless Desktop Stapler.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "80% Less effort",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414pREt40NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B",
     "description": ", Easy one finger stapling with lever action, free of effort.\n\nThe gap between this and Marsrock Heavy Duty Stapler for Desk with 40-50 Sheet isn't in the essentials, it shows up in, 2X more than standard staplers, well suited to desktop use at work office, home, or in the classroom.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Jam resistant",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hQXaX7BvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00B9BGLYI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00B9BGLYI",
     "description": "ZENITH 590 Fun Stapler Colour Transparent Blue is the priciest pick in this lineup. Lightweight and easy to handle, well suited to any situation, at home, school or office. Made of metal with transparent colored cap in ABS shockproof, painted with lead-free enamels with high characteristics of resistance to wear and corrosion.\n\nWeighing this against Marsrock Heavy Duty Stapler for Desk with 40-50 Sheet, 200 Points (with point loading system from the top, without pusher) ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Lightweight and easy to handle",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kFYL6YyFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY7CGZ85?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY7CGZ85",
     "description": "Metal Stapler Heavy Duty is a strong alternative worth comparing directly against the top pick. This heavy-duty metal stapler can staple 50 sheets. The core component of this stapler is made of sturdy metal and is coated with a smooth anti-rust layer.\n\nBy reversing the anvil, you can switch between permanent and temporary stapling, which is the main thing that distinguishes this pick from Marsrock Heavy Duty Stapler for Desk with 40-50 Sheet.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "50 Sheets capacity",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JDDoSZQiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC5GJKM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC5GJKM1",
     "description": "Metal Stapler Heavy Duty 50 Sheet Capacity with 1750 Staples and Staple Remover is a strong alternative worth comparing directly against the top pick. Our stapler heavy duty with metal structure ensures high quality no-jam stapling and long term use. Package includs a metal stapler, a staple remover, a box of 1,250 standard 1/4\" staples and a box of 500 5/16\" staples.\n\nWeighing this against Marsrock Heavy Duty Stapler for Desk with 40-50 Sheet, our stapler can hold a full strip of 210 standard staples ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Value package",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zFTU9QpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1",
     "description": "Bostitch Office Stapler is the best-value option in this roundup, priced lowest without a real capability gap. Staple together papers with the bostitch office no-jam premium desktop stapler. No-jam technology for smooth stapling.\n\nSide by side with Marsrock Heavy Duty Stapler for Desk with 40-50 Sheet, the real difference worth noting is opens for bulletin board tacking.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Staple together papers with the bostitch office no-jam premium desktop stapler",

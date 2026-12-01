@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41qiWKr6LML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KFSMGJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KFSMGJ8",
     "description": "A large 34-inch curved UWQHD panel with explicit USB-C power delivery branding, appropriate for buyers wanting a big single-cable productivity setup.\n\nVerify the exact PD wattage against your laptop's charging requirement in the fine print, since curved ultrawide monitors in this class often support high but not universal wattage.",
     "specs": [
       "34-inch curved UWQHD panel",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uYhQ+-HGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z",
     "description": "Dell's monitor line typically documents power delivery wattage clearly in its spec sheets, a genuine convenience when comparing against your laptop's charging needs.\n\n144Hz refresh rate at QHD resolution adds real value for buyers who also want smooth motion alongside single-cable charging.\n\n144Hz refresh rate alongside QHD resolution.",
     "specs": [
       "27-inch QHD (2560x1440) panel",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "A true 4K UHD panel with a high 120Hz refresh rate, appropriate for buyers wanting the sharpest resolution in this guide alongside single-cable USB-C charging.\n\n99% SRGB coverage gives strong color accuracy for buyers who also do color-sensitive work on this display.\n\nThe standout detail is that 99% SRGB coverage for strong color accuracy. Balancing that out, verify PD wattage against your laptop's specific charging requirement.",
     "specs": [
       "27-inch 4K UHD IPS panel",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DSJsc4qKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BXXWT6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BXXWT6K",
     "description": "A more low-cost QHD option with built-in speakers, appropriate for buyers who don't need the highest refresh rate but still want reliable single-cable power delivery.\n\nBuilt-in speakers avoid needing separate desk audio equipment, a genuine convenience for video calls.\n\nBuilt-in speakers avoid separate audio equipment.",
     "specs": [
       "27-inch WQHD (2560x1440) panel",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41z0BPiXo6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNQDB6JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNQDB6JY",
     "description": "A genuine 34-inch curved ultrawide WQHD panel at 100Hz, appropriate for buyers wanting maximum horizontal workspace alongside single-cable USB-C power delivery.\n\nIPS panel technology gives more consistent viewing angles than a VA alternative, worth the trade-off for buyers prioritizing color consistency across the wide curve.\n\nIPS panel for consistent viewing angles across the curve. Both are worth keeping in mind before deciding.",
     "specs": [
       "34-inch curved ultrawide WQHD panel",

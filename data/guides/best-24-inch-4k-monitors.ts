@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413O-8FGZoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD2Y4DBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD2Y4DBK",
     "description": "ViewSonic VP2488-4K 24 Inch 4K UHD IPS Monitor is our overall pick in this lineup. Create with confidence using a pantone validated display certified for pinpoint color fidelity; this monitor is capable of reproducing the pantone matching system colors essential for professional-tier creative outputs. Achieve the well suited viewing angle and reduce neck strain with a fully adjustable stand; enjoy personalized comfort with precision tilt, swivel, rotate, and height adjustment for a healthier creative workspace.\n\nSet next to Viewedge 24 inch 4K 60Hz Computer Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Professional 4K uhd mac-ready monitor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413NUDRFayL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRN3MW2M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRN3MW2M",
     "description": "Viewedge 24 inch 4K 60Hz Computer Monitor is a strong alternative worth comparing directly against the top pick. Viewedge 24 inch 60hz 2160p professional monitor utilizes an ips panel with contrast ratio of millions: 1, 178-degree viewing angle, HDR 10, and 5 ms responsive time. Enjoy crystal-clear visuals with 4K uhd (3840x2160) resolution, delivering exceptional detail.\n\nAgainst ViewSonic VP2488-4K 24 Inch 4K UHD IPS Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "24\" Uhd 60hz monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nViewSonic VP2488-4K 24 Inch 4K UHD IPS Monitor covers similar ground, though immerse yourself in breathtaking 4K visuals with in-plane switching technology is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improved comfortview",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wptDtPw1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVSRJYYT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVSRJYYT",
     "description": "AG Neovo EM2451 24 Inch 4K Monitor is a strong alternative worth comparing directly against the top pick. 8'' Viewable) 4K uhd monitor with stunning 3840 x 2160 resolution and impressive 185 ppi brings every detail to life. 10-Bit color depth plus 100% srgb and 93% dci-p3 coverage deliver rich, accurate colors for breathtaking creative work.\n\nSet next to ViewSonic VP2488-4K 24 Inch 4K UHD IPS Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "24'' (23.8'' Viewable) 4K uhd monitor with stunning 3840 x 2160 resolution",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DBZ3VX5sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9R7Q449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9R7Q449",
     "description": "LG 27US500-W Ultrafine Monitor 27-Inch 4K UHD (3840x2160) HDR10 IPS Borderless is a strong alternative worth comparing directly against the top pick. This ultrafine display with a 1000:1 contrast ratio displays deeper blacks and vivid colors in uhd clarity. Explore hdr10 content the way it was meant to be seen with up to 90% dci-p3 color gamut expression, an elevated color spectrum that brings brilliant color to life.\n\nSet next to ViewSonic VP2488-4K 24 Inch 4K UHD IPS Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ultrafine display with a 1000:1 contrast ratio displays deeper blacks and vivid colors in uhd clarity",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eoozxwGFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ61BN6Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ61BN6Z",
     "description": "Samsung 27\" ViewFinity S7 (S70H) High-Resolution Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 27\" viewfinity s7 (s70h) high-resolution monitor: delivers exceptional productivity. Reveals greater levels of detail.\n\nViewSonic VP2488-4K 24 Inch 4K UHD IPS Monitor lands in a similar spot overall, but the deciding factor between the two is with HDMI and dp ports for a convenient interface.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 27\" viewfinity s7 (s70h) high-resolution monitor",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is the strongest all-around choice here. Get our best gorilla tag bundle yet with this amazon exclusive deal. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display.\n\nThe gap between this and Pimax Crystal Super VR Headset isn't in the essentials, it shows up in blend virtual objects with your physical space and experience two worlds at once in your vr headset.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vp1nAOTGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1SLN8PV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1SLN8PV",
     "description": "Pimax Crystal Super VR Headset is the priciest pick in this lineup. Unmatched visual acuity with 50 ppd: aspherical lenses deliver 50 pixels per degree, eliminating the screen-door effect for true edge-to-edge sharpness. 3840X3840 per eye with local dimming.\n\nSet next to Meta Quest 3 512GB, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Unmatched visual acuity with 50 ppd",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316T8LboDYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM2SBTKK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM2SBTKK",
     "description": "Meta Quest Pro Headset with Virtual Reality Field Trips 1-Month Subscription is a strong alternative worth comparing directly against the top pick. Your purchase of this item includes a new meta quest pro 256 gb vr headset and a 12-month subscription to optima academy online (oao) field trips. Optima academy online (oao) harnesses the power of virtual reality to make previously impossible learning opportunities just a few clicks away.\n\nShare your true emotions and reactions with real time natural avatar expressions, which is the main thing that distinguishes this pick from Meta Quest 3 512GB.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Your purchase of this item includes a new meta quest pro 256 gb",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kUHxrsnAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PTMKYS7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PTMKYS7",
     "description": "Oculus Rift S PC-Powered VR Gaming Headset is a strong alternative worth comparing directly against the top pick. Blast, slash and soar your way through the top library in vr gaming. Stare down the competition with next-generation lenses and a sharper display.\n\nHeld up against Meta Quest 3 512GB, both cover the basics equally well, what actually separates them is arm yourself with our updated oculus touch controllers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Top vr gaming library",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kGuOz+jCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDRLX7V4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDRLX7V4",
     "description": "HTC Vive Focus Vision, Mixed Reality and PC VR Headset + Controllers is a strong alternative worth comparing directly against the top pick. The vive focus series offers standalone and PC vr experiences. Immerse yourself in low-latency viveport and steamvr gameplay.\n\nSide by side with Meta Quest 3 512GB, the real difference worth noting is connect in vrchat like never before.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "All-in-one vr solution",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Pgyw9itKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRM949PC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRM949PC",
     "description": "JBL Quantum 100M2 Wired Gaming Headset is a strong alternative worth comparing directly against the top pick. From the faintest footsteps to the loudest explosion, this wired gaming headset puts you at the center of every scene, immersive, accurate audio that turns every match into a competitive edge. Rally your squad without repeating yourself.\n\nWeighing this against Meta Quest 3 512GB, hear exactly where sound is coming from ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Jbl quantumsound signature",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518uwTbwysL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078Y42TPB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078Y42TPB",
     "description": "Hipiwe 2Pcs Acrylic Business Card Holder 8-Slot Desktop Card Display Stand is our overall pick in this lineup. Convenient and effective design-- 1. With this 8 pockets desktop clear acrylic business card holder, you can prevent losing your business cards anywhere.\n\nSet next to Sizikato Wooden Business Card Holder for Desk, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Convenient and effective design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XplSU6KvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091Y23FPD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091Y23FPD",
     "description": "Sizikato Wooden Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. Exquisite and beautiful, sturdy and durable, easy to use.\n\nHipiwe 2Pcs Acrylic Business Card Holder 8-Slot Desktop Card Display Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Walnut wood",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kSjjGYzKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPM8CCT1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPM8CCT1",
     "description": "Xydstay Acrylic 4-Tier Business Card Holder for Desk with 8 Pockets is a strong alternative worth comparing directly against the top pick. This business card holder features eight spacious pockets, each capable of holding up to 50 standard-size cards (depending on thickness). 3” and sits securely on any surface.\n\nHipiwe 2Pcs Acrylic Business Card Holder 8-Slot Desktop Card Display Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "High capacity design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QDpL1D0aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PJSCGWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PJSCGWQ",
     "description": "Hipiwe 2 Packs 4-Tier Acrylic Business Card Holder Desktop Index Card Stand is a strong alternative worth comparing directly against the top pick. With this 4 pockets desktop clear acrylic business card holder, you can prevent losing your business cards anywhere. ), this 4 pockets acrylic business card stand can nearly hold 480 cards.\n\nHipiwe 2Pcs Acrylic Business Card Holder 8-Slot Desktop Card Display Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Convenient and effective design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418+zy+M+PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QYSJYPB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QYSJYPB",
     "description": "Onwon 2 Pieces Clear Business Card Holder 2 Tiers Plastic Card Stand Organizer is a strong alternative worth comparing directly against the top pick. Each business card holder has an angled open design for easily access, convenient to put in or fetch out cards, and the clear color make you see the cards inside easily, convenient for business time. Each compartment of card holder can hold approx.\n\nHipiwe 2Pcs Acrylic Business Card Holder 8-Slot Desktop Card Display Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Practical to use",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ixqOB00lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071X6K9D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071X6K9D3",
     "description": "MaxGear Acrylic Business Card Holder is a strong alternative worth comparing directly against the top pick. Designed with 8 individual pockets, this acrylic business card holder can store a large number of standard-size business cards. 8\" h and sits securely on desks, counters, or reception tables.\n\nSuitable for offices, reception desks, retail counters, and exhibitions, a detail worth checking closely before choosing between this and Hipiwe 2Pcs Acrylic Business Card Holder 8-Slot Desktop Card Display Stand.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "High-capacity card storage",

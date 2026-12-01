@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21rWQnplIkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC8ZMR1P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC8ZMR1P",
     "description": "7 inch smart display offers 15 percent more viewing area than the previous Echo Show 8 generation, powered by a new AZ3 Pro chip for faster performance and Omnisense technology that personalizes routines based on temperature, presence, or visual ID detection. Its spatial audio delivers up to 2x the bass of the prior generation with a wider sound stage and crisper vocals.\n\n3x zoom and noise reduction technology. With Alexa+, it can find recipes based on foods you love, make reservations, and order groceries directly from the display.\n\nBest for buyers who want the newest generation Echo Show with the fastest chip and most advanced smart home automation features.",
     "specs": [
       "8.7 in HD touchscreen, AZ3 Pro chip, spatial audio",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-YKya2zpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLS8J6ZZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLS8J6ZZ",
     "description": "This certified refurbished previous-generation Echo Show 8 still delivers an 8 inch HD touchscreen with spatial audio and a built-in smart home hub supporting Zigbee, Matter, and Thread, at roughly $65 less than the newest model above. Its 13 MP auto-framing camera and noise reduction technology still handle video calls capably, even without the newest generation's upgraded AZ3 Pro chip.\n\nAdaptive Content lets you glance at your calendar from across the room or see more detail up close, and Amazon Photos turns the home screen into a digital frame for favorite memories. Being certified refurbished, it carries the same limited warranty as a new device.\n\nBest for buyers who want the larger 8-inch screen and smart home hub without paying for the newest chip generation.",
     "specs": [
       "8 in HD touchscreen, spatial audio, built-in smart home hub",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mgMfeuthL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZXT6R57?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZXT6R57",
     "description": "This bundle pairs the compact Echo Show 5 with an adjustable stand featuring USB-C charging, letting you angle the display for optimal viewing from a bed, desk, or kitchen counter, a genuine usability upgrade over a fixed flat base. 5 inch display still supports smart home control, video calling with a 2 MP camera, and streaming from Amazon Music, Spotify, and Prime Video.\n\nIts privacy controls include a mic/camera off button and built-in camera shutter, and the sustainable design uses 100 percent post-consumer recycled polyester fabric and recycled aluminum, matching the standalone Echo Show 5's environmental commitment.\n\nBest for buyers who want the compact Echo Show 5 with an adjustable stand for flexible viewing angles included in one purchase.",
     "specs": [
       "5.5 in display, adjustable stand with USB-C charging",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TaeVD2OfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6H2CC12?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6H2CC12",
     "description": "This is the only genuine Google Assistant pick in this comparison, offering the same 7 inch smart display experience as the standard retail version, just packaged in bulk packaging rather than standard retail box, which typically reflects a savings passed to the buyer. Its hands-free help covers smart home control, entertainment, and daily organization through Google Assistant.\n\nIts compatibility spans compatible smart lights, cameras, thermostats, plugs, and speakers, and the compact 7 inch display design suits kitchens, bedrooms, desks, offices, counters, and nightstands equally well.\n\nBest for buyers already using Google Assistant devices who want a genuine Nest Hub without paying full retail packaging costs.",
     "specs": [
       "7 in touchscreen, Google Assistant built-in",

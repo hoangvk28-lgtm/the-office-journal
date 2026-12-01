@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,373 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-rolling-filing-cabinets/letaya-3-drawer-mobile.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7",
     "description": "Letaya labels this a mobile cabinet and it ships with caster wheels, letting you roll it away from a desk for full drawer access and back again when you're done. Three lockable drawers give solid capacity for a rolling design, and it arrives fully assembled.\n\nThe casters here are the standard small plastic type, which move smoothly on hardwood or tile but can feel less stable on thick carpet or rug edges. For carpet-heavy rooms, check the caster stability guidance below before relying on it as your primary storage on soft flooring.",
     "specs": [
       "3 drawers",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,681 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-rolling-filing-cabinets/devaise-2-drawer-metal.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G53L8B5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G53L8B5",
     "description": "Being upfront here: this DEVAISE cabinet's listing does not mention casters or a mobile design, so unlike most other picks in this guide it should be treated as a stationary cabinet rather than a rolling one. We're including it because it's a strong under-desk pick that pairs well with an add-on caster kit if mobility matters to you.\n\nIf you do want to make it mobile, look for a universal furniture caster kit rated for the cabinet's loaded weight, roughly 60 to 100 lbs for a filled 2-drawer cabinet, and confirm the base has a flat mounting surface before buying casters separately.",
     "specs": [
       "2 drawers",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,425 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-rolling-filing-cabinets/gyiiyuo-2-drawer-desktop.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94",
     "description": "GYIIYUO explicitly markets this as a rolling file cabinet, and the lighter fabric-drawer construction actually makes it easier to roll than heavier all-metal cabinets once loaded. The included 24-inch top doubles as a printer stand next to a small desk.\n\nBecause the frame is lighter and the drawers are fabric rather than metal, this isn't the cabinet to load down with the heaviest legal-size document volume; it's better suited to lighter daily files where rolling ease matters more than maximum capacity.",
     "specs": [
       "2 drawers",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,671 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-rolling-filing-cabinets/letaya-2-drawer-lateral.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTNJY2HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTNJY2HB",
     "description": "Flagging this honestly: this Letaya lateral model's listing describes it as a fixed cabinet, not a mobile one, unlike the Letaya 3 Drawer pick above. It earns a spot here as a stationary alternative for buyers who want the lateral, side-opening layout and don't need to roll it around.\n\nIf mobility matters more than the lateral layout, the 3 Drawer Mobile pick from the same brand is the better choice. This cabinet locks and opens sideways, which some buyers prefer for narrow-depth rooms regardless of caster availability.",
     "specs": [
       "2 drawers",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 2,444 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-rolling-filing-cabinets/devaise-3-drawer-mobile-lateral.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0989HLF81?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0989HLF81",
     "description": "DEVAISE explicitly labels this a mobile lateral cabinet, and it carries the most storage capacity among the rolling picks in this guide. The tradeoff of a rolling 3-drawer cabinet is weight: a fully loaded unit like this commonly reaches 80 to 100 lbs, which puts real strain on standard casters.\n\nBecause of that loaded weight, this is the pick where caster quality matters most. On carpet especially, plan to roll it into position before fully loading the drawers rather than trying to move it once it's full.",
     "specs": [
       "3 drawers",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 7,901 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-rolling-filing-cabinets/vasagle-custos-small-rolling.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQJ5WL24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQJ5WL24",
     "description": "VASAGLE's small rolling cabinet has the highest verified review count of any rolling pick in this guide, which gives more confidence in real-world caster durability than newer or lower-volume listings. Its lighter, more compact build also means less loaded weight riding on the wheels compared to a full 3-drawer cabinet.\n\n6 inches it's easy to roll one-handed even loaded, and its small size makes it a natural fit next to a desk where it needs to move in and out of a tight gap regularly.",
     "specs": [
       "2 drawers",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from 1,303 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-rolling-filing-cabinets/bynsoe-2-drawer-vertical.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9XYD75W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9XYD75W",
     "description": "To be transparent: BYNSOE's listing describes assembly requirements and a steel body but does not mention casters, so this is a stationary cabinet, not a rolling one. It's included here as a budget-priced backup for buyers who decide a fixed cabinet is fine after all, or who plan to add their own caster kit.\n\nIf mobility is a firm requirement, choose one of the confirmed rolling picks above instead, such as the VASAGLE CUSTOS or Letaya 3 Drawer Mobile cabinet.",
     "specs": [
       "2 drawers",
@@ -399,7 +399,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 66 Amazon ratings",
     "reviews": "Amazon verified ratings",
     "imageUrl": "/images/guides/best-rolling-filing-cabinets/fluted-mobile-oak.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJZPVMG8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJZPVMG8",
     "description": "This is the only wood-finish rolling cabinet in this guide, explicitly listed as a mobile file cabinet with a printer stand top, giving it a different look than the black and brown metal options above. The fluted front panel and oak finish suit a home office that wants furniture styling over a purely industrial look.\n\nWith a smaller review count than the more established picks, it's worth checking the current listing for recent buyer feedback on caster durability before committing, especially if you expect to move it frequently.",
     "specs": [
       "3 drawers",

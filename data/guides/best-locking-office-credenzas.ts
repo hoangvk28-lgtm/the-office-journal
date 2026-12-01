@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cqkZKhvuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ",
     "description": "18 inch thick top rated to 300 lbs is what separates this from a typical laminate file cabinet, since that load figure is enough to safely carry a printer, an aquarium, or a flat-screen TV up to 73 inches. 5 inch deep top gives real working room for printers and media gear rather than just decorative space.\n\nBoth full-extension drawers glide on silent rails and accept Letter, Legal, and A4 files without needing a separate insert, and the bottom drawer locks for anything you want kept private. Two AC outlets and two USB ports built into the case mean you are not routing an extension cord across the room to power what sits on top.",
     "specs": [
       "300 lb top load rating, 1.18in thick top",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51f3RA6dABL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F29HRN9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F29HRN9M",
     "description": "Four drawers split across two different sizes give this more organizational range than a typical uniform 2-drawer file cabinet, with the larger drawers built for letter and A4 documents and the smaller ones meant for stationery and loose supplies. A lock is included, though it is worth checking exactly which drawer it secures before assuming the whole unit locks.\n\nA built-in power outlet with two AC sockets and two USB ports lets a laptop or phone charge directly at the cabinet instead of running a cord across the floor. The vintage walnut finish with black hardware accents leans mid-century, which will read as a style choice rather than a neutral fit in every office.",
     "specs": [
       "4 drawers, 2 different sizes",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51cvgn9KfpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ66CFH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ66CFH6",
     "description": "The flexible hanging rods here handle four different file-size combinations, Legal plus Letter, Letter plus A4, Letter plus Letter, or A4 plus A4, which is more configurable than the fixed single-size rails on most competing cabinets. A pair of acrylic cabinet doors gives a clear view of what is stored behind them while still keeping dust off, and an integrated LED light adds visibility inside the display area.\n\nOnly the top drawer locks, which is worth planning around if you need more than one secured space. The 59 inch desktop is large enough for three machines running at once, and a built-in power strip with two outlets and two USB ports keeps them charged without extra cords crossing the floor.",
     "specs": [
       "59in desktop, 2 lockable drawers",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OssqYJ3mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMXLYNLC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMXLYNLC",
     "description": "Four industrial casters give this genuine mobility, rated to a maximum load of 350 lbs even while rolling, a notably high figure for a cabinet with wheels. Two of the four casters include a closing device specifically for stability once the unit is positioned where it needs to be.\n\nBoth file drawers accept three sizes, legal, letter, and A4, with a single lock securing the drawer that holds sensitive papers. Six storage shelves plus four hooks round out the interior, giving space for briefcases, mugs, or umbrellas beyond just document storage, and the desktop is wide enough to run two machines simultaneously.",
     "specs": [
       "4 industrial casters, 350 lb rated load",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lRETxNYRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT8BHGVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT8BHGVP",
     "description": "Both drawers use an updated hanging-rail system built specifically for Legal, Letter, and A4 folders, and unlike some of its siblings in this line, both drawers here include a built-in lock and key rather than securing only one. The fully extendable bottom drawer is worth noting since it reaches items at the very back without the rail binding, a detail that trips up cheaper full-extension designs.\n\nFour open shelves above the drawers, more than the two shelves on similarly sized competitors, keep frequently used supplies and equipment visible and within reach. 5 inch desktop supports two devices running side by side, and anti-tip hardware ships standard with the MDF and metal-frame construction.",
     "specs": [
       "43.5in desktop, 2 lockable drawers",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hTrhg8NbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT875YG7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT875YG7",
     "description": "Both file drawers use an adjustable hanging-rail system that slides to fit Legal, Letter, or A4 folders interchangeably, so switching document sizes later does not require new hardware. 3 inch desktop is wide enough to run two pieces of equipment side by side, whether that is a printer and a scanner or a laptop and a desk lamp.\n\nA built-in outlet with two AC sockets and two USB ports can power up to four devices at once, and two open shelves above the drawers keep frequently used supplies within reach rather than buried in a drawer. The MDF and metal-frame construction includes anti-tip hardware standard, which matters more in households with kids or pets than in a closed office.",
     "specs": [
       "43.3in wide desktop, 2 file drawers",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513mdI-yGzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBLKWH2M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBLKWH2M",
     "description": "A printer- and scanner-ready top pairs with a built-in power strip offering three outlets and two USB ports, enough to charge several devices while equipment sits directly on the desktop. Two-tier open shelves combine with an integrated drawer cabinet below, mixing visible and enclosed storage in one unit.\n\nThe top drawer includes file bars sized specifically for letter-size folders, secured with one lock and two included keys, while the bottom cabinet handles general supplies without a lock. Particleboard and steel construction is built specifically for stability under load, and adjustable footpads correct for uneven flooring while protecting it from scratches.",
     "specs": [
       "2-tier open shelves + drawer cabinet",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aNzos3g0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTTYNWH9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTTYNWH9",
     "description": "A two-tier layout splits storage between a top shelf and an opening middle shelf, giving distinct zones for different item types rather than one uniform space. Two drawers handle the rest, one smaller drawer for odds and ends and a second sized specifically for letter documents, though notably not legal or A4.\n\nA locking cabinet door secures confidential files and personal items separately from the open shelving above. Four rolling casters on the base let it move freely around a home office, and the particle board plus sturdy metal frame construction is built specifically to hold that mobile design together over repeated use.",
     "specs": [
       "2-tier open shelving + 2 drawers",

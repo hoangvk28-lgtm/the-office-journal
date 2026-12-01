@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21P5bH3iQ+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ63ZJBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ63ZJBC",
     "description": "Solrot White Floating Shelves for Wall Decor is the strongest all-around choice here. Elevate room aesthetics - boasting a unique design and elegant silhouette, these wall shelves become the focal point, upgrading any room's decor. Neatly crafted edges - with a wall-mounted design and well-made edges, these display shelves keep bathroom items like shampoo and picture frames in place.\n\n7in, floating shelves set - the 2-pack shelves are a start ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Elevate room aesthetics - boasting a unique design and elegant silhouette",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413RLu5+CPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQHV84H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQHV84H6",
     "description": "7in is a strong alternative worth comparing directly against the top pick. The hidden bracket design gives a clean, floating look that works beautifully as home decor wall shelves in modern, farmhouse, rustic, or industrial decor styles. Built with enhanced steel brackets, these floating shelves provide rock-solid support for everyday items.\n\nSide by side with Solrot White Floating Shelves for Wall Decor, the real difference worth noting is a detailed instruction guide and a free level tool are included for quick setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Modern & versatile style",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y7ZtNXmNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8917GJ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8917GJ5",
     "description": "Fixwal Small Floating Shelves for Wall (Dark Carbonized, Set of 4, 5Inch) is a strong alternative worth comparing directly against the top pick. These small wall mounted shelves can be mounted in room, including the bathroom, kitchen, or bedroom, and can be used to store mini frames, plants, collectibles and other items.\n\nSolrot White Floating Shelves for Wall Decor covers similar ground, though the small shelf with solid wood texture can be well suited to small accessories is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Small floating shelves",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-7jq8CXHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9MD4CWT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9MD4CWT",
     "description": "Danpoo 8 inch Small Floating Shelf for Wall Organizer & Storage is a strong alternative worth comparing directly against the top pick. Use a matching set as bedroom decor or mix sizes for smart bathroom storage, pairing one near the sink with another as a shower organizer so towels, toiletries, and perfumes stay close at hand yet off crowded counters.\n\nSolrot White Floating Shelves for Wall Decor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Rugged all-metal reliability",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VzTEYJghL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1Q4SP9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1Q4SP9H",
     "description": "SRIWATANA Black Mini Floating Shelves is a strong alternative worth comparing directly against the top pick. Small floating shelves in black wood, retro painted finish and square shape, classic design and mini style, wood small wall mounted shelves. 57\"h, compact small floating shelf for small items, small floating shelves mini shelves for wall display.\n\nSet next to Solrot White Floating Shelves for Wall Decor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Paulownia wood",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51urwA-NrmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T66W5D1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T66W5D1",
     "description": "7\") is a strong alternative worth comparing directly against the top pick. 5° upward angle keeps items steady and sag-free.\n\nThe gap between this and Solrot White Floating Shelves for Wall Decor isn't in the essentials, it shows up in farmhouse vibe fill in empty wall space above a desk, fireplace, entryway, vanity, between windows.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Medium density fiberboard",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OiyQD3+dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YV7B6YW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YV7B6YW",
     "description": "Upsimples 4 Pcs 15\" Acrylic Shelves for Wall Storage and Organizer is the most affordable pick here that still clears the capability floor for this category. 4 Pack acrylic shelves for wall provide multi-layer storage, allowing you to utilize wall space more efficiently. Invisible display shelves for bedroom, living room, bathroom, kitchen can not only display your items, but also add decor to your room.\n\nAgainst Solrot White Floating Shelves for Wall Decor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Space saving & look neater",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31j8WwUznqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY1GY619?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY1GY619",
     "description": "MKO 8\" Small Floating Shelves for Wall is a strong alternative worth comparing directly against the top pick. Made of high-strength aluminum alloy, it is both light and stable. Slim design & 2-pack set: each shelf measures 8\" l x 5\" w, space-saving profile with dual shelves for versatile arrangements.\n\nSuitable for home, bathroom, office, bedroom and other corners, which is the main thing that distinguishes this pick from Solrot White Floating Shelves for Wall Decor.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Lightweight and durable",

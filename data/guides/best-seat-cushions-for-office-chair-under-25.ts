@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UNac+JBJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHNRT1JM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHNRT1JM",
     "description": "CushZone names \"high-density\" memory foam directly in the listing, specifically calling out that this density is what lets the cushion retain its shape over time rather than compressing flat after a few months of daily use.\n\nAgainst the pricier TushGuard pick below, CushZone uses a breathable mesh cover rather than a standard fabric cover, aimed at keeping you cooler during long sitting sessions, at the lowest price in this comparison.\n\nBest for buyers who want a documented high-density foam core and breathable mesh cover at the lowest price available in this tier.",
     "specs": [
       "High-density memory foam",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Sb566UvHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5SW6381?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5SW6381",
     "description": "TushGuard specifically markets its large size across the widest range of seating types in this comparison, from office and car seats to airplane seats, gaming chairs, bleachers, and wheelchairs, plus a built-in carry handle most competitors don't include.\n\nAgainst the CushZone pick above, TushGuard adds that handle for easier transport between locations, useful if you're moving the cushion between a desk, a car, and travel rather than leaving it on one chair permanently.\n\nBest for buyers who move their cushion between multiple locations regularly and want a built-in handle for easier carrying.",
     "specs": [
       "100% pure memory foam",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41t0FAOf33L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW8MRTC7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW8MRTC7",
     "description": "This CushZone model specifically states an extended tailbone support design meant for sitting more than 8 hours at a stretch, with a larger overall size than the base CushZone pick above to accommodate a wider range of body shapes.\n\nAgainst the base CushZone cushion, this uses slow-rebound foam specifically described as reducing sciatic nerve pressure, a more targeted claim than the general \"high-density\" language on the cheaper model.\n\nBest for buyers who regularly sit for 8+ hour stretches and want a cushion sized and designed specifically around that extended use case.",
     "specs": [
       "Slow-rebound high-density foam",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DsCssjwZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZCJRJML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZCJRJML",
     "description": "3 inches directly in the listing, a specific, comparable measurement none of the cheaper picks in this comparison provide, alongside a premium soft velvet cover rather than standard fabric.\n\n3-inch thickness gives you a concrete number to compare against other cushions rather than relying on vague \"thick\" or \"supportive\" language.\n\nBest for buyers who want a specific, stated thickness measurement to compare directly against other cushions, plus a premium velvet cover texture.",
     "specs": [
       "3.3\" stated center thickness",

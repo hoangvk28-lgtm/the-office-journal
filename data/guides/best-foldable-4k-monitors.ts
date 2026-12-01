@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41grMODJbhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR2222FL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR2222FL",
     "description": "6 Inch 4K UHD 60Hz 145% SRGB Travel Monitor is our overall pick in this lineup. Sharp 4K visuals with high color accuracy: experience stunning detail with a 4K uhd portable monitor featuring 145% srgb, 1064m colors, and a 1500:1 contrast ratio. Built with a premium metal chassis for durability and a high-end feel while remaining ultra-portable.\n\nSet next to Dell 27 Monitor S2725QS, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Sharp 4K visuals with high color accuracy",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\n6 Inch 4K UHD 60Hz 145% SRGB Travel Monitor, the real difference worth noting is immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BgdGu6dzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F294G3JX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F294G3JX",
     "description": "6 inch 4K UHD 3840X2160 144% SRGB 60Hz HDR HDMI is a strong alternative worth comparing directly against the top pick. 6 inch upperizon portable monitor features an ips panel, boasting 4K uhd resolution (3840 x 2160), 144% srgb color gamut, 1064m colors, 1500:1 contrast ratio, and 380 nits brightness. This portable display is equipped with two USB-C ports and one HDMI port, making it easy to connect to a wide range of major devices, including macbook, surface, laptops, pcs, xbox, ps4/5, and more.\n\n96 lb is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4K portable monitor",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51M0gOD5J6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGD37YM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGD37YM1",
     "description": "8\" 3840x2160P 4K 100% SRGB 315°Adjustable is the premium option here, positioned above the rest on price. Dual monitor 4K deliver doubled workspace instantly! Both screens feature 100% srgb wide color gamut + uhd 3840×2160 resolution!\n\n6 Inch 4K UHD 60Hz 145% SRGB Travel Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Dual monitor 4K deliver doubled workspace instantly",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Dq9tppdJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNWCZTZT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNWCZTZT",
     "description": "6\" 3840x2160P 4K 100% SRGB is a strong alternative worth comparing directly against the top pick. 6-inch 4K uhd (3840x2160) monitor. Protect your eyes during long work sessions with advanced ai blue light reduction technology.\n\n6 Inch 4K UHD 60Hz 145% SRGB Travel Monitor, both cover the basics equally well, what actually separates them is effortlessly transform your laptop into a powerful dual-screen workstation.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immerse yourself in breathtaking visuals on the 15.6-inch 4K uhd (3840x2160) monitor",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51sftYz-VVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5WCVSJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5WCVSJT",
     "description": "5\" Dual Portable Monitor 2K 200Hz 100% SRGB is a strong alternative worth comparing directly against the top pick., windows + mac) for simultaneous connection and independent operation of two devices. 5‐inch 2k (2560×1440) ultra-clear display delivers grain‐free precision for professional design and immersive entertainment.\n\n6 Inch 4K UHD 60Hz 145% SRGB Travel Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Dual-device same-screen collaboration",

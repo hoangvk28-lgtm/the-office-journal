@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31M1ek-vGgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XWCB86Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XWCB86Z",
     "description": "Eagle Automatic Tape Dispenser is the top pick in this comparison. Effortlessly dispense and cut tape with a single press to get 1” of tape and released to the desired length! 4 lbs) make it ideal for home, office, or classroom use.\n\nScotch Desktop Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "One-handed automatic tape dispenser",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RnVEyngdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BW44HKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BW44HKM",
     "description": "Scotch Desktop Dispenser is the best-value option in this roundup, priced lowest without a real capability gap. Ideal choice for easy, one-handed dispensing when you need it. A reliable, classic design from scotch brand for your home, office or school.\n\nSide by side with Eagle Automatic Tape Dispenser, the real difference worth noting is high-quality cutting blade lasts for years.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Ideal choice for easy",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312UAdU5pdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8VHTVRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8VHTVRY",
     "description": "Ergonomic Handheld Tape Dispenser is a strong alternative worth comparing directly against the top pick. Designed for ease and convenience, this ergonomic handheld tape dispenser allows you to cut and apply tape with one hand, making it a well suited gift wrapping tool. 98 inches), this tape dispenser is ideal for packing, gift wrapping and crafting projects.\n\nAgainst Eagle Automatic Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "One-handed operation",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XEGyOxX4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09S2B4W17?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09S2B4W17",
     "description": "FavoGift One-Handed Tape Dispenser Gun is a strong alternative worth comparing directly against the top pick. Revolutionize your workflow with this one-handed tape dispenser. Revolutionize your workflow with this one-handed tape dispenser.\n\nThe gap between this and Eagle Automatic Tape Dispenser isn't in the essentials, it shows up in stop struggling with scissors or biting tape.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Effortless one-handed dispensing",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m-2BamWzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YNHMM7R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YNHMM7R",
     "description": "Scotch Desktop Tape Dispenser is a strong alternative worth comparing directly against the top pick.\n\nHeld up against Eagle Automatic Tape Dispenser, both cover the basics equally well, what actually separates them is 180-Degree vertical rotation.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Clips to surfaces up to 1.25\" thick",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/2174u6P7NCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2ZS1W32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2ZS1W32",
     "description": "Scotch Tape Dispenser is a strong alternative worth comparing directly against the top pick. Ideal choice for easy, one-handed dispensing when you need it. A reliable, classic design from scotch brand for your home, office or school.\n\nAgainst Eagle Automatic Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Ideal choice for easy",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NrjkgBHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS",
     "description": "SABRENT USB4 NVMe SSD Enclosure is the top pick in this comparison. Blazing-fast usb4 performance: transfer files at up to 3,900 mb/s with usb4 or 2,700 mb/s with thunderbolt 3/4. Quickly install any pcie nvme ssd (2230/2242/2260/2280) with no tools needed.\n\n2 NVMe SSD Enclosure with Cooling Fan on paper, so the real decision comes down to a specific detail rather than a big capability gap: works with thunderbolt 3, thunderbolt 4, usb4, and USB-C ports on windows and macos systems.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Blazing-fast usb4 performance: transfer files at up to 3",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fyho-2g3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7",
     "description": "2 NVMe SSD Enclosure with Cooling Fan is a strong alternative worth comparing directly against the top pick. Upgraded 40gbps nvme enclosure with fan experience superior heat management with the tbu405 pro. Usb4 nvme enclosure equipped with the certified intel jhl7440 chip, this 40gbps ssd enclosure offers dual-chip stability.\n\n2 nvme is tailor-made for high-end hardware, supporting m1/m2/m3 pro & max macbook, ipad pro, windows, and linux.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Upgraded 40gbps nvme enclosure with fan experience superior heat",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JHbCBZxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3",
     "description": "2 NVMe Enclosure (SSD Not Included) is the most affordable pick here that still clears the capability floor for this price tier. Unique heat dissipation design: features a unique double-sided fin design and a three-dimensional cooling system that delivers several times the heat dissipation efficiency of standard structures. Supports up to 8tb drives: this enclosure is compatible with drives up to 8tb, giving you ample space for work, gaming, and video playback anytime, anywhere.\n\n2 to USB adapter, making it ideal for travelling.\n\nGo with this pick if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Unique heat dissipation design: features a unique double-sided",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415akCu3nZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF5SV2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF5SV2L",
     "description": "2 NVMe SSD Enclosure is the priciest pick in this lineup. 0 ssds and most laptops, delivering fast, stable, and future-proof performance. Enjoy read and write speeds up to 6000 mb/s.\n\nAgainst SABRENT USB4 NVMe SSD Enclosure, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: the built-in fan auto-starts at 55°c and stops at 40°c to keep your ssd stable and extend its life.\n\nThis one is the right call if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Powered by the advanced jhl9480 chip",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a55TE8WML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8",
     "description": "2 PCIe SSD, 10Gbps (EC-PNVO) and is built around flip-open tool-free design, positioning it for under 500 buyers specifically.\n\nCooler 10Gbps Performance is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 500, though as with any purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Flip-Open Tool-Free Design",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XU4Tlu8WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM",
     "description": "2 NVMe to USB and is built around 10gbps nvme enclosure: with the latest usb, positioning it for under 500 buyers specifically.\n\nTool-free SSD Enclosure is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 500, though as with any purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "10Gbps NVMe Enclosure: With the latest USB",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RShsEwrxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYLDM23M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYLDM23M",
     "description": "2 Gen 2 (10Gbps) SSD Reader and is built around supported ssd, positioning it for under 500 buyers specifically.\n\nSuper Fast Transfer Speed is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 500, though as with any purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Supported SSD",

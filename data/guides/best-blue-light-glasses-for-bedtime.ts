@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31au1imp3IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBR76LJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBR76LJ",
     "description": "Bloomoak-99% Blue Light Blocking Glasses is our overall pick in this lineup. More and more people are facing the screen for a long time, causing a lot of blue light absorption, eye fatigue and migraine headaches. The anti-blue light frame adopts an ultra lightweight tr90 frame (only 23 g) and spring legs.\n\nTIJN Sleep Glasses with Blue Green Light Blocking is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Blocking blue light for better sleep",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311skahWbaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHGMBZ36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHGMBZ36",
     "description": "TIJN Sleep Glasses with Blue Green Light Blocking is a strong alternative worth comparing directly against the top pick. Advanced red lenses reduce a wide range of blue green light from digital screens, helping create a softer, more comfortable viewing tone. Timeless unisex design pairs easily with any style, from casual setups to gaming stations, making it versatile for everyday wear.\n\nAgainst Bloomoak-99% Blue Light Blocking Glasses, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Advanced red lenses reduce a wide range of blue green light from digital screens",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318W1iNVyYS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01GSFTX08?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01GSFTX08",
     "description": "9 Percent Effective is a strong alternative worth comparing directly against the top pick. 9+% of light in the critical 450-510nm range, the most disruptive wavelength of light at night. Durable tr90 thermoplastic frames offer a lightweight, flexible, and comfortable fit suitable for a wide range of head sizes and shapes.\n\nAgainst Bloomoak-99% Blue Light Blocking Glasses, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Blocks 99.9+% of light in the critical 450-510nm range",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416QH91LLjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9VBTGS3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9VBTGS3",
     "description": "7% Blue Light Blocking is a low-cost pick that doesn't skip the essentials. Crafted from high-quality tr90 material, vbewo glasses are lightweight, durable, and comfortable to wear all day; the ergonomic frame design fits your face perfectly, reducing pressure even during extended use. A bold, retro square frame pairs beautifully with the striking amber lenses for a powerful visual contrast that is sure to turn heads; well suited to both men and women, vbewo glasses come ready to impress.\n\nBloomoak-99% Blue Light Blocking Glasses is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Reduce eye strain & improve sleep",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311iqNrfL7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BP7GQZ3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BP7GQZ3S",
     "description": ", The frames are lightweight stylish and versatile.\n\nSet next to Bloomoak-99% Blue Light Blocking Glasses, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Best gaming glasses for men women",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31q6aVZleVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD2P93CY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD2P93CY",
     "description": "9% Anti Blue is a strong alternative worth comparing directly against the top pick. Numerous studies have shown that prolonged exposure to blue light can slow or stop the production of melatonin, blue light exposure before going to bed will reduce the quality of sleep recovery. Anti blue light glasses - feisedy blue light blocking glasses can protect your eyes by effectively blocking harmful blue light, effectively protect your eyes while enhancing color contrast.\n\nSet next to Bloomoak-99% Blue Light Blocking Glasses, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Numerous studies have shown that prolonged exposure to blue",

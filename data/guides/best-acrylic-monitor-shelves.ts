@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "603 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41iqiC3V+BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHNVC7HN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHNVC7HN",
     "description": "For buyers wanting a sturdy acrylic option sized for a larger screen Built with an acrylic platform rated to 22 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn price, it's actually priced above AMT Premium Acrylic Clear Monitor Riser for Home Office, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "22 lbs rated capacity (evenly distributed)",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "2,613 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31U1QumsMxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083JYX48S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083JYX48S",
     "description": "For buyers wanting an affordable acrylic option for home office use Built with an acrylic platform rated to 20 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "20 lbs rated capacity (evenly distributed)",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "1,492 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41nX4A5DLHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KPQQ8B2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KPQQ8B2",
     "description": "For buyers wanting acrylic aesthetics plus a second storage tier Built with an acrylic platform rated to 22 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "22 lbs rated capacity (evenly distributed)",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "603 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41iqiC3V+BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHNVC7HN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHNVC7HN",
     "description": "For buyers who want the shelf to visually disappear on the desk Built with an acrylic platform rated to 22 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nThe real tradeoff against that pick: Rated capacity assumes evenly distributed weight, not a single point load.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "22 lbs rated capacity (evenly distributed)",

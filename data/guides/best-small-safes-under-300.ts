@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M-djRVFPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGSJQCXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGSJQCXG",
     "description": "54\" Tall Large Fire proof Safe Box with Fireproof Waterproof Bag is the top pick in this comparison. This office safe is designed with a combination lock keypad and spare key, which is more flexible and convenient to use. This wall-mounted lockbox safe features pre-drilled holes at the bottom, which makes it easy to install.\n\n2 Cub Large Fireproof Safes for Home Use on paper, so the real decision comes down to a specific detail rather than a big capability gap: the LED light in the closet safe ensures immediate visibility upon unlocking with a passcode, allowing you to quickly locate your belongings without searching in the dark, thus saving time and reducing frustration.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This office safe is designed with a combination lock keypad and",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qyr9zOddL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTL48PX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTL48PX9",
     "description": "2 Cub Large Fireproof Safes for Home Use is a strong alternative worth comparing directly against the top pick. Our large-capacity digital safe is engineered to be the reliable, silent guardian of your home, office, or dorm room. The security safe is made of solid steel, features 4 round 20mm locking bolts, a 67mm reinforced, pry-resistant embedded door, and internal concealed hinges provide physical protection against forced entry.\n\n54\" Tall Large Fire proof Safe Box with Fireproof Waterproof Bag, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: our safe equipped with three ways of unlocking.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Our large-capacity digital safe is engineered to be the reliable",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oIWzJJM3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTLBDRHK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTLBDRHK",
     "description": "1 Cuft Large Home Safes Water and Fireproof with Digital Keypad & Key Lock is a strong alternative worth comparing directly against the top pick. It was double boxed with plenty of padding surrounding the safe for enhanced durability during transportation. 2\"d, this safe offers ample storage space for cash, jewelry, passports, tablets, and important documents while still fitting discreetly in most home and office.\n\n54\" Tall Large Fire proof Safe Box with Fireproof Waterproof Bag, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: the safe features both a digital keypad and emergency key access for maximum reliability.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "It was double boxed with plenty of padding surrounding the safe",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ato9cq+CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXBYLCTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXBYLCTT",
     "description": "56\"H Steel Safe Box is a strong alternative worth comparing directly against the top pick. The security safe is made of sturdy cold-rolled steel, which has good rust resistance and high temperature resistance, making it strong and durable.\n\n54\" Tall Large Fire proof Safe Box with Fireproof Waterproof Bag, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: this anti-theft safe is equipped with an intelligent alarm system to prevent unauthorised access.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This safe box has a large enough storage space",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aycia3vYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSQ73M7F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSQ73M7F",
     "description": "𝐔𝐩𝐠𝐫𝐞𝐝𝐞𝐝 2026 Fireproof Safes for Home| 1700°F 35-Min Protection is a strong alternative worth comparing directly against the top pick. Ul-certified to withstand 1700°f external heat for 35 minutes while keeping internal temp below 350°f. Design】built with thickened cold-rolled steel weighing 30 lbs for substantial stability.\n\n54\" Tall Large Fire proof Safe Box with Fireproof Waterproof Bag, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: built-in alarm triggers after 3 consecutive incorrect attempts, deterring unauthorized access.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Ul-certified to withstand 1700°f external heat for 35 minutes",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jt-xTGAWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT",
     "description": "0 Cuft Fireproof Safe Box for Home,Digital Keypad,35-Min Fire Protection is a strong alternative worth comparing directly against the top pick. Built to meet underwriters laboratories standards and tested by sgs materials, this fireproof safe withstands 1700°f (927°c) for 35 minutes, hotter than most home fires. 3\"h includes a removable shelf to organize passports, legal files, jewelry, cash, and hard drives.\n\n54\" Tall Large Fire proof Safe Box with Fireproof Waterproof Bag and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: 27 lbs of solid protection.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Built to meet underwriters laboratories standards and tested by",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WYas9EHPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3F9R7HS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3F9R7HS",
     "description": "0 Cubic Feet Home Safes with Fireproof Waterproof Bag, is the priciest pick in this lineup. The fireproof & waterproof bag keeps all your irreplaceable documents, cash, and small valuables in one place, saving crucial time in emergency situations.\n\n54\" Tall Large Fire proof Safe Box with Fireproof Waterproof Bag, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: this battery-powered digital locking system uses a programmable 1-8 digit code.\n\nThis one is the right call if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The dayi safe box is crafted with cutting-edge one-piece bending",

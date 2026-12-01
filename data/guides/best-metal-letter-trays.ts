@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51h5kIoGcwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091HKXZYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091HKXZYQ",
     "description": "Samstar 4 Pack Stackable Letter Paper Tray is the strongest all-around choice here. Unique 4-tier stackable letter trays, can be easily stacked, giving you enough space to manage all your desk accessories. Made of lightweight mesh metal construction, with 4 rubber pads provided, prevent it from sliding or scratching your desk, sturdy enough to hold all kinds of your frequently used staffs.\n\nSide by side with SETTFRFE 4 Tier Metal Letter Tray Desk Organizer-Stackable Paper Tray, Black, the real difference worth noting is no extra tools needed, just easily stack each trays in 1 minutes, then enjoy it!.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Stackable unique design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Kto+zrKuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Q2PG8ZF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Q2PG8ZF",
     "description": "SETTFRFE 4 Tier Metal Letter Tray Desk Organizer-Stackable Paper Tray, Black is the premium option here, positioned above the rest on price. Crafted with black-coated steel mesh and reinforced edges, this organizer withstands daily wear while allowing airflow to prevent paper curling.\n\n7\" tray holds a4 or letter-size documents, folders, or binders.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Tool-free assembly, instant setup",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S2SvZ31RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H288V5B3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H288V5B3",
     "description": "AZFUNN Metal Paper Tray is a strong alternative worth comparing directly against the top pick. Stand out from basic mesh organizers with our decorative metal desk tray. Unlike flimsy plastic paper trays, our black metal desk tray is crafted from thick, rust-resistant metal.\n\nSamstar 4 Pack Stackable Letter Paper Tray covers similar ground, though this decorative desk tray isn’t just for office files! Is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Stylish cutout design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416WF8pTwPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000DBMMO",
     "description": "Fellowes Workstation 3\" Letter Desk Tray Organizer is a low-cost pick that doesn't skip the essentials. Get organized-get organized with this 3\" desk bin.\n\nWeighing this against Samstar 4 Pack Stackable Letter Paper Tray, ideal for any space you need to organize such as desk, pantry, closet, laundry room ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Get organized-get organized with this 3\" desk bin",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qdjCnVsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G64M1FJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G64M1FJ8",
     "description": "A4 Letter Magazine Desk File Storage Tray Organizer Bin (3 Pack) is a strong alternative worth comparing directly against the top pick. The paper tray features smooth rounded edges paired with rubber pads. This paper basket is highly versatile and suitable for diverse scenarios.\n\nSamstar 4 Pack Stackable Letter Paper Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Rounded-edge design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HOYlKGjIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NKBP6ZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NKBP6ZL",
     "description": "Mind Reader Stackable Paper Tray is a strong alternative worth comparing directly against the top pick. Metal mesh trays hold letter-size documents and enhance organization in any workspace. Stack vertically or separate across different workspaces.\n\nSide by side with Samstar 4 Pack Stackable Letter Paper Tray, the real difference worth noting is great for organizing paperwork, folders, schoolwork, or incoming mail at home or office.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Sleek & functional design",

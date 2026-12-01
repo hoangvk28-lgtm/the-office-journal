@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kdaoQl9LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR",
     "description": "1000W continuous power (2000W peak) through pure sine wave AC outlets safely powers laptops, CPAP devices, mini-fridges, and rice cookers. Ten devices connect simultaneously across dual AC outlets, USB-C PD 60W, three USB-A QC ports, a wireless pad, a car port, and dual DC outputs, with individual switches controlling each module independently.\n\nTriple MPPT charging technology accepts AC wall power, 800W MPPT solar panels, or a 12V car port, with pass-through charging enabling simultaneous charge and discharge. The automotive-grade battery is rated for over 2000 charge cycles, and at 17 pounds with an ergonomic handle, it's built for one-handed transport with a 24-month warranty backing it.",
     "specs": [
       "999Wh, 1000W (2000W peak), 17 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W9wae+RPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W",
     "description": "1000W pure sine wave output (2000W surge) supports up to ten simultaneous devices across AC, USB QC, USB-C PD, DC, and wireless charging ports. The battery management system stops charging automatically when full and applies the same overcurrent protection to solar input, guarding against fried circuits on both ends.\n\nBuilt-in MPPT specifically extracts maximum power from variable solar input, and dual silent cooling fans keep the unit from overheating during extended use. Three recharge paths (AC, solar, car) give genuine flexibility, and GRECELL includes a cable storage bag alongside all three charging cable types in the box.",
     "specs": [
       "999Wh, 1000W (2000W surge)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e-RCp3goL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX3RQJPR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX3RQJPR",
     "description": "300W pure sine wave AC output (600W surge) from a 256Wh LiFePO4 battery covers laptops, CPAP machines, mini refrigerators, and drones without noise, fumes, or fuel. A genuine 2-hour 0-100% AC fast charge pairs with up to 110W MPPT solar charging and car charging support for flexible recharging on the road.\n\nFive devices connect at once across a pure sine wave AC outlet, 100W USB-C PD, dual USB-A fast charging, and a 12V car socket. 87 lb frame backed by a genuine 6-year warranty.",
     "specs": [
       "256Wh, 300W (600W surge), 7.87 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RMFsLYB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG",
     "description": "1800W rated output (2700W with Power Lifting) covers 90% of everyday appliances across 11 ports, and 1200W TurboBoost AC charging or up to 1000W solar input delivers a documented 70-minute full recharge, the fastest solar charge rate BLUETTI states for this capacity class.\n\nSilent mode runs at just 30dB, 50% quieter than typical 1kWh stations, suited to overnight camping or indoor use. At only 25 lbs in a compact 17L design with a hidden one-handed handle, it's built for effortless portability, and the LiFePO4 cells offer over 4000 cycles to 80% for a documented 10-year lifespan.",
     "specs": [
       "1024Wh, 1800W (2700W Power Lifting)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31F8BqUk3HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5",
     "description": "X-Boost technology pushes rated 1800W output to a documented 3600W surge, expandable to 2600W continuous with X-Boost for heavier loads like refrigerators and microwaves. X-Stream AC charging hits 0-80% in a genuine 45 minutes.\n\nUnder-10ms UPS switchover protects PCs and medical devices from data loss during outages, and LiFePO4 cells rated for 10+ years pair with EV-grade CTC design for durability. 5 hours, and the EcoFlow app adds Storm Alert and Self-Powered Mode for proactive outage prep.",
     "specs": [
       "1024Wh, 1800W (3600W X-Boost surge)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+D1tNXreL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F",
     "description": "8 lbs with a foldable handle it stays liftable for camping trips.\n\nThe LFP battery retains over 70% capacity after 4000 cycles, a documented decade-plus lifespan. Three pure sine wave AC ports, two USB-C, one USB-A, and a DC car port cover most devices at once, and the app's 30dB quiet overnight mode is a genuine option for light sleepers.",
     "specs": [
       "1070Wh, 1500W AC, 3000W surge",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-FpfEmNSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ92B5SQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ92B5SQ",
     "description": "1500W pure sine wave AC output effortlessly powers refrigerators, power tools, and medical equipment from a 960Wh capacity documented to run a small refrigerator for a full day. Ten output ports include four 1500W AC outlets, dual USB-C (33W and 100W), a DC 5525 port, a cigar port, and dual USB-A, plus a 5W LED light for camping nights.\n\n4 hours, and the included AC charger achieves 1000W charging for a full charge in just 70 minutes. App control sets the unit to operate at a quiet 25dB, ideal for indoor office or bedroom use, and under-20ms UPS keeps computers, WiFi, and fish tanks running through blackouts. 4 inch frame, it's portable for RV or trunk storage.",
     "specs": [
       "960Wh, 1500W AC, 23.9 lbs",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QV+on-oxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV",
     "description": "A 2400W inverter (4800W surge) exclusively uses pure sine wave for both input and output, delivering power identical to standard wall outlet quality for genuine sensitive-electronics safety. A server-level under-10ms UPS response instantaneously activates battery backup during outages.\n\nSixteen ports support up to 16 simultaneous devices, including six 20Ah AC outlets, dual USB, four USB-C (20W and 100W), dual DC5521, a car port, and an XT60 port. Silent operation stays under 30dB at full load and just 16dB at normal load, quiet enough not to disturb sleep, and the AFERIY app manages energy consumption remotely. 5 lbs, 20% lighter than typical for this capacity.",
     "specs": [
       "2048Wh, 2400W (4800W surge), 48.5 lbs",

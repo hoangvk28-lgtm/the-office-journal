@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fo7BZCr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFLJ1H8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFLJ1H8J",
     "description": "The iCasso is the largest pad here at 35.4 x 15.7 inches, with a pink floral print on a lycra cloth surface over a stable rubber base, and it rolls up for transport.\n\nThe cloth surface is comfortable for a mouse but will show spills more than a PU leather pad.",
     "specs": [
       "Size: 35.4 x 15.7\"",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41erhE3l4XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4J24PK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4J24PK",
     "description": "The Scalloped Desk Mat pairs a checkered pattern and scalloped edge with a wipe-clean PU leather surface, 31.5 x 15.7 inches, on a soft velvet non-slip base.\n\nThe listing describes it as waterproof and spill-resistant. Leather-style surfaces can feel slicker for some mice than cloth.",
     "specs": [
       "Size: 31.5 x 15.7\"",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31x2y3DtMwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGT9MQGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGT9MQGP",
     "description": "The YSAGi is a plain PU leather desk protector at about $10 at the time of writing, which YSAGi says protects against scratches, stains, spills, heat and scuffs, and is waterproof and easy to clean.\n\nIt is more practical than decorative, and its size isn't stated in the listing summary; check that it fits your desk.",
     "specs": [
       "Surface: PU leather",
@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515kp2qEtdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1YFNYFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1YFNYFC",
     "description": "The Cute Frog pad is the kawaii pick: an original frog design on heat-resistant polyester cloth with thick padding designed for smooth mouse control.\n\nIts size isn't stated in the listing summary, so confirm it covers your keyboard as well as your mouse.",
     "specs": [
       "Surface: polyester cloth, thick padding",
@@ -159,7 +159,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yKPBklJaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXKJ33R9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXKJ33R9",
     "description": "The Aesthetic Desk Mat is the lowest-priced pad here: 31.5 x 11.8 inches of dense foam rubber with a waterproof surface and non-slip base, described as soft and odor-free.\n\nAt 11.8 inches deep it is shallower than most pads here, so it may not reach under both keyboard and wrists.",
     "specs": [
       "Size: 31.5 x 11.8\"",
@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eWYecZO5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1BWQPNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1BWQPNV",
     "description": "The ohisxiacy beige gingham pad has a scalloped stitched edge, which is less likely to fray than a raw cut, on a lycra cloth surface over natural rubber. It measures 31 x 15.7 inches.\n\nIt's the soft-surface counterpart to the PU leather Scalloped Desk Mat.",
     "specs": [
       "Size: 31 x 15.7\"",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412V0ykScFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1BWMH7R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1BWMH7R",
     "description": "This is the ohisxiacy scalloped pad in green checkered: the same 31 x 15.7-inch lycra surface, natural rubber base and stitched scalloped edge, at the same price at the time of writing.\n\nChoose between the two on color.",
     "specs": [
       "Size: 31 x 15.7\"",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4165b4PimxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JLW4KWN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JLW4KWN",
     "description": "The QiyI offers the most pattern and color choice in a wipe-clean pad: 80 x 40 cm (31.5 x 15.7 inches) of water-resistant PU leather with a smooth surface designed for fast mouse movement.\n\nIt was one of the lower-priced pads here at the time of writing. Leather-style surfaces can feel slicker than cloth.",
     "specs": [
       "Size: 31.5 x 15.7\" (80 x 40 cm)",

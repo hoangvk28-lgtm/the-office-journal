@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51LJJ4eL26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW",
     "description": "On price, it's actually priced above SightPro 24 Inch 16:9 Computer Privacy Screen Filter for Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Blue-light reduction claim is not independently verified.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "On the other side, Single unit only, blue-light claim not independently verified.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,564",
     "imageUrl": "https://m.media-amazon.com/images/I/41SBKw3J4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV",
     "description": "A well-reviewed matched 2-pack that bundles anti-glare alongside blue-light filtering, at a higher price than the Peslv top pick but with substantial review history.\n\nOn the other side, Higher price than the Peslv top pick despite a similar review profile.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "938",
     "imageUrl": "https://m.media-amazon.com/images/I/31DjyuCBmWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP",
     "description": "The real tradeoff against that pick: Blue-light reduction claim not independently verified.\n\nOn the other side, Blue-light reduction claim not independently verified.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "681",
     "imageUrl": "https://m.media-amazon.com/images/I/41gkOv8rF0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5LHLQK8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5LHLQK8",
     "description": "On the other side, Higher price reflecting the larger curved size.",
     "specs": [
       "34 inch, 21:9 aspect ratio, curved-compatible",
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "370",
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3VJ95C5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3VJ95C5",
     "description": "On the other side, Single unit only.",
     "specs": [
       "21.5 inch, 16:9 aspect ratio",

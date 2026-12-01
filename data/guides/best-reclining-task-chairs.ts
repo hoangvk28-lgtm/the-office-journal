@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Tn35AUskL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHNM2KP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHNM2KP7",
     "description": "Dowinx Big and Tall Office Chair with Pocket Spring Cushion, High Back Computer is the strongest all-around choice here. This big and tall office chair features a dual-layer backrest design with a soft cushioning layer and a supportive layer, offering enhanced comfort and ergonomic support even during extended periods of sitting. The seat cushion is composed of pocket springs, a type of spring commonly used in sofas.\n\nAgainst CYKOV Ergonomic Office Chair with Footrest, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Double-layered thickened backrest",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419dFh9NkRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4KLQDZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4KLQDZ3",
     "description": "CYKOV Ergonomic Office Chair with Footrest is a strong alternative worth comparing directly against the top pick. Features a professional-grade, retractable footrest for effortless switching between work and relaxation modes. Including seat height, 2-way lumbar support, 4-way headrest, and armrests, ensures a well suited ergonomic posture for users from 5'1\" to 6'2\".\n\nThe footrest surface is crafted from a body-friendly, shock-absorbing material, a detail worth checking closely before choosing between this and Dowinx Big and Tall Office Chair with Pocket Spring Cushion, High Back Computer.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Say goodbye to leg fatigue and swelling",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417QhPHF8KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR",
     "description": "Ergonomic Office Chair is the top-tier pick in this comparison. The lumbar support of molents office chair can be adjusted up and down, forward and backward to deliver tailored support for your lower back. Molents ergonomic office chair with 3D adjustable armrests offer tailored support for your arms and shoulders, reducing strain and enhancing comfort throughout the workday.\n\nSet next to Dowinx Big and Tall Office Chair with Pocket Spring Cushion, High Back Computer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Adjustable lumbar support",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411wlpMNg+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS",
     "description": "Marsail Ergonomic Office Chair: Office Desk Chair with High Back Mesh is a strong alternative worth comparing directly against the top pick. Customized chairs, featuring with an adjustable 2D headrest, backrest with 90° to 120° recline, and 3D adjustable armrests for multiple work postures at will and discover unparalleled comfort throughout the workday. 16\" up & down to precisely match your height and body shape, providing tailored comfort and promoting optimal sitting posture.\n\nAgainst Dowinx Big and Tall Office Chair with Pocket Spring Cushion, High Back Computer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Fully adjustable office chair",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416VOIxYixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWLV3G96?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWLV3G96",
     "description": "Desk Chair with Foot Rest is the most affordable pick here that still clears the capability floor for this category. This reclining gaming chair features a retractable footrest for total relaxation. Built on a reinforced metal frame with a robust 5-point base, this home office desk chair supports up to 275 lbs for reliable everyday use.\n\nSide by side with Dowinx Big and Tall Office Chair with Pocket Spring Cushion, High Back Computer, the real difference worth noting is tailor your seating with ease using the smooth, silent pneumatic height adjustment.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Comfortable seating experience",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b4JMojCoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T291QPJ",
     "description": "Furmax Office Executive Chair High Back Adjustable Managerial Home Desk Chair is a strong alternative worth comparing directly against the top pick. Engineered for all-day comfort and rock-solid support, our executive office chair features a reinforced frame and a heavy-duty, 4-level gas lift. Smooth 360° swivel & adjustable tilt: work, relax, or refocus, all without leaving your seat.\n\nAgainst Dowinx Big and Tall Office Chair with Pocket Spring Cushion, High Back Computer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic office chair",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41D-L3hSPJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HCCV5PS9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HCCV5PS9",
     "description": "400lbs Reclining Office Chair with Ergonomic Lumbar Support is a strong alternative worth comparing directly against the top pick. 160° Reclining backrest with retractable footrest: the backrest reclines smoothly from 90° to 160° and locks securely at multiple angles for personalized comfort. Featuring an ergonomic spring lumbar support system, this chair automatically adjusts to the natural curve of your lower back for continuous support.\n\nSet next to Dowinx Big and Tall Office Chair with Pocket Spring Cushion, High Back Computer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "160° Reclining backrest with retractable footrest: the backrest reclines",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kjWwHWayL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7SNQS4Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7SNQS4Q",
     "description": "REFICCER Reclining Ergonomic Office Chair with Footrest is a strong alternative worth comparing directly against the top pick. The backrest of this reclining office chair can be reclined and locked at various angles from 90° to 140°, which means you'll have more options for resting positions. This ergonomic reclining office chair also have additional built-in back cushion supports your posture when sitting for long hours, and also make your napping time more pleasant and enjoyable.\n\nDowinx Big and Tall Office Chair with Pocket Spring Cushion, High Back Computer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Reclining office chair with footrest",

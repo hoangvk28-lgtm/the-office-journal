@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41KVUYtCF9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G9C4S2MG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G9C4S2MG",
     "description": "Explicitly compatible with Dell Micro OptiPlex, Lenovo ThinkCentre, and HP Desktop Mini in a single 1U rack shelf, with RJ45 CAT6 and HDMI port cutouts for cleaner cable routing, the most brand-flexible option in this comparison.\n\nWidest confirmed brand compatibility in this comparison. On price, it's actually priced above SplashNColor 10\" 1U Rack Mount for Mac mini 2010-2023, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "1U, 10 inch rack shelf",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/21CpF7UUF1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1BBN6FK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1BBN6FK",
     "description": "Purpose-built for Mac mini models spanning 2010 to 2023, secure screw-in installation, fits standard 19-inch racks as well via adapter, a specific fit for a wide range of Mac mini generations.\n\nOn the other side, No review history yet.",
     "specs": [
       "1U, 10 inch rack mount",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31qkrJ347eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTWYJTR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTWYJTR8",
     "description": "A half-width shelf bracket, useful for a rack setup where you want to leave room for another device alongside the mini PC in the same rack unit.\n\nOn the other side, Half-width sizing may not suit larger mini PC chassis.",
     "specs": [
       "Half-width, 10 inch rack shelf",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31th3R8aMzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY5V935K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY5V935K",
     "description": "A contour-matched panel specifically for M1 and M2 Mac mini models, designed to keep the front I/O ports accessible after mounting, useful if you need regular front-panel access in your rack.\n\nThe real tradeoff against that pick: M1/M2 Mac mini specific, not suited to Intel-based or other brands.\n\nOn the other side, M1/M2 Mac mini specific, not suited to Intel-based or other brands. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "10 inch rack bracket",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31mtZrZsgiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2Y8B6J3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2Y8B6J3",
     "description": "Not a true rack-mount product, a wall-mounted shelf alternative for buyers who don't have or want a dedicated 10-inch rack but still need mini PC and router placement off the desk.\n\nOn the other side, Not a genuine 10-inch rack product, different mounting category entirely.",
     "specs": [
       "Adjustable wall mount shelf",

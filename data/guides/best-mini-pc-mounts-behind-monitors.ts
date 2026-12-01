@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "702",
     "imageUrl": "https://m.media-amazon.com/images/I/41nWvL8pqlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG",
     "description": "On price, it's actually priced above VIVO Behind Monitor Mini PC VESA Mount Designed for Dell OptiPlex Micro, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Higher price than the budget options.",
     "specs": [
       "Fits 0.65-2.55 in device depth",
@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eo1z7YlBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKWP592F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKWP592F",
     "description": "From VIVO, an established mounting-hardware brand, explicitly designed for Dell OptiPlex Micro CPU behind-monitor placement, with the highest rating in this comparison.",
     "specs": [
       "Designed for Dell OptiPlex Micro",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "190",
     "imageUrl": "https://m.media-amazon.com/images/I/31l-EL12D-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM",
     "description": "Tied for the highest rating in this comparison, with the flexibility to mount either directly to a wall or behind the monitor via VESA, useful if you're unsure which approach fits your setup.\n\nOn the other side, Not brand-specific like the VIVO Dell option.",
     "specs": [
       "Wall mount or VESA behind-monitor mount"
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,131",
     "imageUrl": "https://m.media-amazon.com/images/I/41TsuHcXczL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KB4YWQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KB4YWQS",
     "description": "The real tradeoff against that pick: Intel NUC-specific, not a universal fit for other brands.\n\nOn the other side, Intel NUC-specific, not a universal fit for other brands.",
     "specs": [
       "75x75mm VESA, designed for Intel NUC"
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "40",
     "imageUrl": "https://m.media-amazon.com/images/I/41d9ePK-7vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V",
     "description": "Supports under-desk, wall, and monitor-arm mounting alongside behind-monitor placement, a flexible general-purpose option at a moderate price.",
     "specs": [
       "Under-desk, wall, monitor-arm, or behind-monitor mount"

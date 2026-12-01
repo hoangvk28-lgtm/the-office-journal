@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JHbCBZxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3",
     "description": "Built around the ASM2464PD chip for up to 3600MB/s over USB4/Thunderbolt 3/4 (Thunderbolt 4 cable and device required to hit the full speed), with a double-sided fin design plus a three-dimensional cooling system that UGREEN says delivers several times the heat dissipation of standard enclosures, entirely fanless.\n\nSupports 2230/2242/2260/2280 NVMe SSDs up to 8TB, but not SSDs with a pre-installed heatsink or SATA NGFF/MSATA drives. UGREEN notes some thicker SSDs may need a thinner thermal pad swapped in to fit properly.\n\nFanless double-sided fin design avoids fan noise entirely. On price, it's actually priced above Plugable Tool-Free 10Gbps Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Some thicker SSDs need a thinner thermal pad swap to fit.",
     "specs": [
       "40Gbps via ASM2464PD, USB4/TB3/TB4",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xZ-inqQML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N48N5GR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N48N5GR",
     "description": "1 Gen 2, USB-C, USB4, Thunderbolt 3, and Thunderbolt 4 hosts at up to 10Gbps, with read/write over 900MB/s on compatible NVMe SSDs. Removable cable design plus an aluminum case with low-profile heatsink fins for heat management.\n\n2 NVMe SSDs 2230-2280 with PCIe Gen 3 and 4 drives (not SATA/AHCI/non-NVMe PCIe), works across Windows, macOS, Linux, and ChromeOS with no drivers. Backed by Plugable's 2-year coverage plus lifetime North America-based support.\n\nOn the other side, 10Gbps ceiling versus Plugable-adjacent 40Gbps options elsewhere in this cluster.",
     "specs": [
       "10Gbps across USB-C/USB4/TB3/TB4 hosts",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NrjkgBHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS",
     "description": "Rated up to 3,900MB/s over USB4 or 2,700MB/s over Thunderbolt 3/4, with backward compatibility down to USB-C 20/10/5Gbps ports.\n\nUnlike Sabrent's fanless 10Gbps model, this one adds an integrated active cooling fan to sustain performance during large transfers. Optimized for PCIe Gen4 x4 SSDs like Sabrent's own Rocket 4 Plus line, works on both Windows and macOS with no drivers.\n\nOn the other side, Fan adds some operating noise versus fanless competitors.",
     "specs": [
       "Up to 3,900MB/s USB4 / 2,700MB/s TB3-4",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a55TE8WML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8",
     "description": "Flip-open, tool-free design presses the aluminum lid's thermal pad directly against the SSD for better heat transfer than slide-in enclosures. 2 Gen 2), no SATA support.\n\nReinforced ABS frame with an aluminum alloy top keeps the drive protected while staying slim enough for travel. No drivers or external power needed, works across laptops, desktops, and gaming handhelds.\n\nOn the other side, 10Gbps ceiling limits it against 40/80Gbps enclosures.",
     "specs": [
       "10Gbps USB 3.2 Gen 2",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4163oKenw5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLV3D3H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLV3D3H6",
     "description": "Adds UGREEN's PWM turbo high-speed fan on top of the same triple heat-dissipation approach (aluminum casing, silicone thermal pad) used in its fanless model, automatically adjusting fan speed to maintain temperature while staying relatively quiet.",
     "specs": [
       "40Gbps via ASM2464PD, active PWM fan",

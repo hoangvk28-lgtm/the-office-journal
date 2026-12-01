@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kLaqFbwvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G83VQCWN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G83VQCWN",
     "description": "BLUEAIR Premium Smart Humidifier for Large Rooms is the top pick in this comparison. 3 Key features: sleep soundly with blueair's smart, mist-free evaporative humidifier. Enjoy advanced humidification with blueair’s 360° invisiblemist technology, delivering clean, balanced moisture without stickiness, residue, or white dust.\n\nAgainst AIRCARE Valiant Digital Whole-House Console-Style Evaporative Humidifier, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "3 Key",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T0FVnX2WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00F1H4AKS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00F1H4AKS",
     "description": "AIRCARE Valiant Digital Whole-House Console-Style Evaporative Humidifier is the premium option here, positioned above the rest on price. Console-style humidifier for a whole house up to 4,000 square feet. New digital humidistat automatically maintains your desired humidity level.\n\nDigital readout displays actual humidity level, desired humidity level or fan speed, which is the main thing that distinguishes this pick from BLUEAIR Premium Smart Humidifier for Large Rooms.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Console-style humidifier for a whole house",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41blzAZABiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000D8EJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000D8EJV",
     "description": "AIRCARE Digital Whole-House Console-Style Evaporative Humidifier (Copper Night) is a strong alternative worth comparing directly against the top pick. The h12-400hb uses one 1045 super wick and the (optional) 1051 air filter. 9 gallons of output per day.\n\nAgainst BLUEAIR Premium Smart Humidifier for Large Rooms, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "H12-400hb uses one 1045 super wick and the (optional) 1051 air",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GuJX8tyEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BG6F39WW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BG6F39WW",
     "description": "AIRCARE Whole-House Console-Style Evaporative Humidifier for Coverage is a strong alternative worth comparing directly against the top pick. Your first set is included. 3 Fan speeds; cool mist is safe for children.\n\nBLUEAIR Premium Smart Humidifier for Large Rooms is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Your first set is included",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411+GUm1qlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00LJV1L0W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00LJV1L0W",
     "description": "Essick Air AIRCARE Digital Whole House Console Style Evaporative Humidifier is a strong alternative worth comparing directly against the top pick. Console-style humidifier for a whole house up to 2, 400 square feet. Electronic controls allows you to monitor your speed and humidity level simultaneously.\n\nAgainst BLUEAIR Premium Smart Humidifier for Large Rooms, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Console-style humidifier for a whole house",

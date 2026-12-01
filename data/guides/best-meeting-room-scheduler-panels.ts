@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31B7CXFmTGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HJ33RKSK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HJ33RKSK",
     "description": "1\" Touchscreen for Teams Rooms is our overall pick in this lineup. Designed specifically for hub use, providing centralized management. Meets trade agreements act requirements for government and institutional use.\n\nOptimized for us standards, ensuring seamless compatibility, which is the main thing that distinguishes this pick from 7H-952000085 Meeting Room Touch Controller with PoE Connectivity.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Control panel",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21ouMuVflzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXN6M15V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXN6M15V",
     "description": "7H-952000085 Meeting Room Touch Controller with PoE Connectivity is a strong alternative worth comparing directly against the top pick. Professional meeting room touch controller with intuitive interface for seamless meeting management and room control. Features power over ethernet (poe) capability allowing single-cable installation for both power and network connection.\n\n1\" Touchscreen for Teams Rooms lands in a similar spot overall, but the deciding factor between the two is sleek graphite finish complements modern meeting spaces while maintaining a professional appearance.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Touch controller",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pSqq7AYeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7X6F44P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7X6F44P",
     "description": "ROCWARE RT13 Touch Panel for Room Scheduling and Meeting Control is a strong alternative worth comparing directly against the top pick.\n\n1\" Touchscreen for Teams Rooms, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "See full specifications on the product listing"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hJswFo8dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4HKG36L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4HKG36L",
     "description": "1 Inch Android 14 PoE Tablet is a strong alternative worth comparing directly against the top pick. No built-in battery, designed for 24/7 use: this raypodo android panel PC is built without an internal battery and is designed for stable fixed commercial operation.\n\n1\" Touchscreen for Teams Rooms is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Android 14 poe tablet with rk3576s: raypodo 10.1 inch",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rAlRQUNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6BHTQ85?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6BHTQ85",
     "description": "1IN Multi-Touch All-in-ONE Display is a strong alternative worth comparing directly against the top pick.\n\n1\" Touchscreen for Teams Rooms is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "See full specifications on the product listing"
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hn5ek8BVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D17HTHG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D17HTHG5",
     "description": "RAYPODO Meeting Room Scheduler Tablet is a strong alternative worth comparing directly against the top pick. The 10-inch touchscreen and LED ring light ensure meeting room availability is clearly displayed for effortless scheduling from down the hall or across the office. As a plug and play poe device, the touchscreen meeting room scheduler syncs with your existing business calendar and email with no complex configuration.\n\n1\" Touchscreen for Teams Rooms, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Bright and visible",
@@ -375,7 +375,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P+64Rxj2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2G558DT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2G558DT",
     "description": "VidaMount Black Enclosure and Fixed Removable Glass Mount Compatible is a strong alternative worth comparing directly against the top pick. Includes enclosure with compatible vesa 100/75 removable glass mount. Converts your tablet into a removable fixed touch display.\n\n1\" Touchscreen for Teams Rooms, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Enclosure with compatible vesa 100/75 removable glass mount",
@@ -403,7 +403,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IPIeDP+hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2FXVZF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2FXVZF7",
     "description": "VidaMount White Enclosure and Fixed Permanent Glass Mount Compatible is the most affordable pick here that still clears the capability floor for this category. Includes enclosure with compatible vesa 100/75 permanent glass mount. Converts your tablet into a secure, yet removable fixed touch display.\n\n1\" Touchscreen for Teams Rooms, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Enclosure with compatible vesa 100/75 permanent glass mount",

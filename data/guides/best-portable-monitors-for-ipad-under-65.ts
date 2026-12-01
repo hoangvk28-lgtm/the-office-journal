@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511ScqoY5JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTSFVMLV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTSFVMLV",
     "description": "VILVA is the cheapest pick in this comparison and still covers both USB-C and HDMI connections, a genuine fallback path if your specific iPad's USB-C port doesn't support DisplayPort Alt Mode video output, since you can connect via HDMI from a compatible adapter instead.\n\nAgainst the pricier picks, VILVA uses a metal body rather than aluminum alloy, giving it a different build feel, plus built-in dual stereo speakers most competitors also include but VILVA highlights specifically alongside its magnetic smart cover.\n\nBest for buyers on the tightest budget who want the flexibility of both USB-C and HDMI connection options in case their iPad's port doesn't support direct video-out.",
     "specs": [
       "USB-C and HDMI dual connection",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XSgUKTrFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "1 Type-C DP Alt Mode support on the connected device.\n\nAgainst the VILVA pick, MNN skips HDMI entirely in favor of dual USB-C, a real tradeoff if your specific iPad doesn't support DP Alt Mode, since you'd have no HDMI fallback path with this monitor.\n\nBest for buyers with a confirmed DP Alt Mode-capable iPad (typically iPad Pro or iPad Air with an M-series chip) who want the simplicity of single-cable USB-C power and video.",
     "specs": [
       "Dual full-feature USB-C ports",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oiLqGMfnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNWWF32B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNWWF32B",
     "description": "3 inch ultra-thin profile, combining 2 USB-C ports with a Mini HDMI port for a genuine fallback connection option, similar in spirit to VILVA but with a thinner, lighter overall build.\n\nAgainst the MNN pick, ForHelp adds that HDMI fallback the dual-USB-C-only MNN lacks, while matching its 178-degree viewing angle and eye-care low blue light display technology.\n\nBest for buyers who want the lightest, thinnest build in this comparison plus an HDMI fallback option for iPads that don't support USB-C video-out.",
     "specs": [
       "Aluminum alloy body, 1.52 lbs, 0.3\" thin",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P2640OZGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3MMK1J4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3MMK1J4",
     "description": "6 inch standard used by every other pick in this comparison, at the same price point as several of the smaller competitors.\n\nAgainst the ForHelp and MNN picks, AOC's wider 170-degree viewing angle is marginally narrower on paper than the 178-degree spec others state, though this difference is unlikely to be noticeable in typical single-viewer desk use.\n\nBest for buyers who specifically want the largest screen size in this comparison from a recognized monitor brand, at no price premium over the smaller competitors.",
     "specs": [
       "16\" panel, larger than competitors",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vXoYB53wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095GG31KX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095GG31KX",
     "description": "InnoView specifically states support for power pass-through reverse charging, meaning the monitor itself can help charge your connected device through the same USB-C connection, a detail most competitors in this comparison don't call out explicitly.\n\nAgainst the cheaper picks, InnoView adds this reverse-charging capability alongside 2 USB-C ports and 1 HDMI port for connection flexibility, at a price roughly $10-15 above the base tier here.\n\nBest for buyers who want the added convenience of reverse charging their iPad through the monitor connection, on top of standard USB-C and HDMI flexibility.",
     "specs": [
       "Power pass-through reverse charging",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "5mm audio input alongside its 2 built-in stereo speakers, a genuine audio flexibility upgrade letting you route sound from a separate source through the monitor's speakers if needed.\n\n5mm audio input is the real differentiator, alongside the same 2 USB-C plus Mini-HDMI port configuration.\n\n5mm audio input option alongside the monitor's built-in speakers, on top of standard USB-C and Mini-HDMI connectivity.",
     "specs": [
       "3.5mm audio input plus 2 stereo speakers",

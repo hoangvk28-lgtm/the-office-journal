@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from Amazon ratings",
     "reviews": "3 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51F4SpyR+4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1V7B63Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1V7B63Z",
     "description": "A fanless, passively cooled design named explicitly in the product's branding, appropriate for buyers wanting guaranteed silence for video calls and focused work.\n\nFanless design guarantees silent operation under any load. On price, it comes in below MeLE Quieter4C N150 Fanless Mini PC with Win-11-Pro 16GB RAM, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Passive cooling means less sustained performance headroom under heavy load.",
     "specs": [
       "fanless, passive cooling",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/511RCdDwIEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZGRLFLQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZGRLFLQ",
     "description": "The same fanless architecture as MeLE's other Quieter models, with 16GB RAM for buyers wanting more multitasking headroom without sacrificing silent operation.\n\nOn the other side, Higher price than the entry-level fanless option.",
     "specs": [
       "fanless, passive cooling",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51bh0tba6dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1KCNPQV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1KCNPQV",
     "description": "Another fanless MeLE model, with 512GB storage giving real headroom for a large document library and installed applications.\n\nOn the other side, Higher price than the entry-level fanless option.",
     "specs": [
       "fanless, passive cooling",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41IjiC3RdaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZX5DWS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZX5DWS5",
     "description": "Explicitly named '0dB' with a fanless design, appropriate for buyers who want the strongest possible silence guarantee in their product research.\n\nThe real tradeoff against that pick: Verify current reviews as this is a newer listing.\n\nOn the other side, Entry-level processor tier suits lighter office workflows.",
     "specs": [
       "fanless, 0dB design",

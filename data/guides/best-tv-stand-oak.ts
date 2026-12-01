@@ -49,7 +49,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "157",
     imageUrl: "https://m.media-amazon.com/images/I/41rnAJOsBYL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FQV27LCS?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FQV27LCS",
     description:
       "The OKD 70 inch Mid Century Modern Fluted TV Stand pairs a curved mid-century profile with fluted panel detail on a natural oak finish, fitting TVs up to 75 inches. Two soft-close doors hide storage on either side, and adjustable shelves inside let you configure the space for media boxes, gaming consoles, or decor.\n\nThe fluted detailing is one of the more on-trend looks for 2026 living rooms. Between the design, the soft-close hardware, and the top rating here, this is the strongest overall pick for most buyers.",
     specs: [
@@ -82,7 +82,7 @@ export const products: GuideProduct[] = [
     rating: "4.4",
     reviews: "35",
     imageUrl: "https://m.media-amazon.com/images/I/41pDgQnVzsL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0GJL3VF4M?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GJL3VF4M",
     description:
       "The T4TREAM 70 inch Modern Fluted TV Stand fits TVs up to 80 inches, the widest fit among the fluted designs in this list. It combines a natural oak finish with gold-toned handles for a more upscale look than the plainer hardware found on some competitors, and rounded corners reduce sharp edges around the piece.\n\nStorage is split between 2 enclosed cabinets and an open shelf section. The frame uses premium MDF with reinforced construction, and spare parts are included in the box.",
     specs: [
@@ -115,7 +115,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "123",
     imageUrl: "https://m.media-amazon.com/images/I/51qjaJxmqhL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0F2MT2FYR?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0F2MT2FYR",
     description:
       "The AMADA HOMEFURNISHING 59 inch Fluted TV Stand is sized for TVs up to 65 inches, the smallest fit among the fluted designs in this list, and holds up to 220 pounds. It includes 3 smooth-glide drawers alongside 3 open shelves, giving a balance of concealed and display storage in a compact footprint. Wide metal handles add a modern contrast against the fluted oak finish.\n\nIntegrated rear cable routing keeps wiring out of view, and the surface is treated to resist water and general wear. For living rooms or bedrooms with a smaller TV that still want the fluted look, this is the sized-right option.\n\n3 smooth-glide drawers for concealed storage.",
     specs: [
@@ -148,7 +148,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "102",
     imageUrl: "https://m.media-amazon.com/images/I/41EYulSSMtL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FWD7QH7C?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FWD7QH7C",
     description:
       "The IFGET 70 inch Curved TV Stand fits TVs up to 80 inches and stands 30 inches tall, noticeably taller than every other stand in this list. That extra height puts the screen closer to a more comfortable eye line when viewed from a sofa, rather than sitting low to the floor. The unit includes 4 door cabinets alongside 2 adjustable interior shelves, with a 100 lb weight capacity.\n\nThe surface is easy to clean, and the curved profile softens the edges of the piece. For anyone whose sofa sits unusually high or who simply prefers a taller stand, this is the tallest option evaluated here.\n\nMore comfortable eye-level viewing height from a sofa.",
     specs: [
@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "3,358",
     imageUrl: "https://m.media-amazon.com/images/I/5145xFEr1jL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DXPQT1ZF?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DXPQT1ZF",
     description:
       "The VASAGLE 58 inch Honey Brown TV Stand fits TVs up to 65 inches and pairs 2 enclosed cabinets with 2 open compartments for a mix of hidden and display storage. 9 inches off the floor, enough clearance for a robot vacuum to pass underneath, and the tabletop surface supports up to 137 pounds. 5 stars, it is by far the most reviewed stand in this list. Six cable management holes route wiring, and adjustable feet compensate for uneven flooring., it is the most affordable oak-toned option here and the pick with the largest track record of buyer feedback.",
     specs: [
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "5",
     imageUrl: "https://m.media-amazon.com/images/I/51q8o2JPVKL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0H1R5JBHD?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H1R5JBHD",
     description:
       "The Hizyrina 70 inch Fluted Sliding Door TV Stand fits TVs up to 75 inches and uses whisper-quiet fluted sliding doors instead of swing-open cabinet doors, which saves floor and furniture clearance space in tighter room layouts. Behind the doors sit 6 hidden compartments, plus 2 open center shelves for items you want visible, like a streaming box.\n\nFour cable management holes keep wiring organized, and reinforced pine cross-brace legs are built in to prevent the frame from sagging over time. For anyone tight on clearance in front of the stand, the sliding door format is the differentiator here.\n\n6 hidden compartments plus open display shelves.",
     specs: [
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "1,010",
     imageUrl: "https://m.media-amazon.com/images/I/41Wc4UcBmZL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FP16T67B?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FP16T67B",
     description:
       "The LINSY HOME 66 inch Farmhouse TV Stand fits TVs up to 75 inches and carries a 360 pound weight capacity, the highest of any stand in this list. Two glass cabinet doors reveal what's stored inside while still concealing it behind a barrier, blending farmhouse styling with an oak wood grain finish.\n\nThree height-adjustable shelves let you reconfigure the interior layout, and 2-tier cable management routes wiring at multiple points along the back. The surface is water resistant. For anyone who wants to stack heavier equipment, a large TV, and additional media gear on top, the 360 lb rating gives the most margin in this list.",
     specs: [

@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Oc6UQyaeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4BJL2XT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4BJL2XT",
     "description": "Formovie Theater Ultra Short Throw 4K Laser Projector is the top pick in this comparison. As 1st place winner & judge's pick at both the 2022 and 2023 laser tv showdown, among other accolades, the formovie theater 4K ust projector is truly best in its class. 1800 iso lumens, crisp and clear anytime vibrant and bright colors can be accessed easily during daylight or even with ambient lights on with 1800 iso lumens.\n\nWeighing this against Formovie Cinema Edge 4K UHD Ultra Short Throw Projector, powered by dolby vision equipped with extremely high 4K uhd resolution, 3000:1 fofo contrast ratio and the HDR 10+ decoding, and support dolby vision, theater has well suited support for contents with high dynamic range ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Award-winning projection",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KYJEVucyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF5DY7QF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF5DY7QF",
     "description": "Formovie Cinema Edge 4K UHD Ultra Short Throw Projector is a strong alternative worth comparing directly against the top pick. Empowered with alpd laser technology, the 4K uhd cinema edge delivers a screen free of speckles. As a short throw laser projector, cinema edge is designed for space efficiency, sitting close to the wall while delivering a massive screen experience.\n\nFormovie Theater Ultra Short Throw 4K Laser Projector lands in a similar spot overall, but the deciding factor between the two is & 3d experience: the dual 15w built-in speakers are dolby audio and dts-HD certified to deliver a sound experience as captivating as the visuals.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Certified google tv & netflix",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316VCOH7LbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08F4QNCHX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08F4QNCHX",
     "description": "Formovie Theater Premium Laser 4K Ultra Short Throw Projector is the priciest pick in this lineup. 0 triple laser technology outperforms standard RGB lasers with vivid, accurate colors that enhance every scene. Dolby vision expanded content support - theater premium still boasts dolby vision tm, but it's now upgraded to a higher level.\n\nHeld up against Formovie Theater Ultra Short Throw 4K Laser Projector, both cover the basics equally well, what actually separates them is theater premium boosts brightness to 2200 iso lumens while maintaining high contrast and color accuracy.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Triple color laser technology - developed",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31s2XMQJPRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CR13MB4F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CR13MB4F",
     "description": "AWOL VISION LTV-3000 Pro 4K 3D Ultra Short Throw Triple Laser Projector is a strong alternative worth comparing directly against the top pick. World’s first ust projector with built-in center channel speaker: innovative center speaker mapping delivers crystal-clear dialogue directly from the screen without extra speakers. All-scene 4K 3d triple laser projector: triple laser (no color wheel) + 4K uhd + dolby vision + hdr10+ + 3d support deliver sharp, vibrant images day or night.\n\nFormovie Theater Ultra Short Throw 4K Laser Projector lands in a similar spot overall, but the deciding factor between the two is smart home & cinema integration: supports pj link ip control for seamless integration with home automation systems like control4.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "World’s first ust projector with built-in center",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wxQxfBMQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBQ7XP2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBQ7XP2H",
     "description": "NEBULA Cosmos 4K SE Portable Projector is a strong alternative worth comparing directly against the top pick. 4K dolby vision, huge 200″ screen: enjoy stunning 4K visuals, 40× higher brightness, 50× better contrast, and true-to-life colors with dolby vision. Experience true-to-life colors in every frame, enhanced contrast, optimized grayscale, and smoother visuals.\n\nHeld up against Formovie Theater Ultra Short Throw 4K Laser Projector, both cover the basics equally well, what actually separates them is google tv with 4K netflix: enjoy a personalized selection of content tailored just for you, and experience netflix in 4K with google tv, no external dongles needed.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "4K dolby vision, huge 200″ screen: enjoy",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21rUI0-dXNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGHZ1C8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGHZ1C8V",
     "description": "Hisense PX3-PRO Ultra Short Throw Triple Laser Projector is a strong alternative worth comparing directly against the top pick. Experience the most advanced pure triple laser light source (red, blue, and green), crafted by hisense lpu technology. Px3-pro supports 80 to 150 inch screen sizes with ultra short throw setup.\n\nSide by side with Formovie Theater Ultra Short Throw 4K Laser Projector, the real difference worth noting is px3-pro uses ultra short throw technology to project up to 150 inches from just inches away.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Lpu technology (trichroma)",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5195jTB+PPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HF4LTYH9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HF4LTYH9",
     "description": "Smart 4K Projector with WiFi and Bluetooth is the most affordable pick here that still clears the capability floor for this category. Get instant access to netflix, youtube, and 10,000+ apps all integrated on one simple home screen, with no external device needed, just turn on and stream. This projector features native 1080p resolution with 4K decoding support and 3000 ANSI lumens, delivering razor-sharp details, ultra-vibrant colors and deep contrast for stunning cinema-quality visuals.\n\nWeighing this against Formovie Theater Ultra Short Throw 4K Laser Projector, built-in magnetic auto lens cover blocks 98% dust and pet hair, completely safeguarding the lens against scratches, dust and smudges ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Smart streaming via google tv & voice assistant",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51H3v1q5xyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFGBL72C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFGBL72C",
     "description": "Smart Outdoor Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. Building on the reliability and low return rate of the classic p62, the p62 pro compatible with prime video, youtube, and other popular smart apps built in. Seamlessly browse online videos through the app store, open browser, or my app without an external device.\n\nFormovie Theater Ultra Short Throw 4K Laser Projector lands in a similar spot overall, but the deciding factor between the two is native 1080p with 4K support, hdr10 and real 600ansi ensures every frame pops with rich colors, deep shadows, and brilliant highlights.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Upgraded classic, p62 pro movie projector",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OxBRt-FFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGNBV1L8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGNBV1L8",
     "description": "UNICRAFTALE Wood Desk Organizer Tray Rectangle Letter Tray for Office Desktop is the top pick in this comparison. Wooden paper trays can help you organize your office essentials, making them easy to access and store, convenient to find, maintain cleanliness and accessibility, reduce clutter, and improve work efficiency. Ensuring long-lasting use for organizing small items on desks.\n\nAgainst Simple Trending 5-Tier Paper Tray Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Rectangular tray is about 9.44\"x6.69\"x1.9 inch/24x17x4.9cm",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41giX6TbFBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF6768TF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF6768TF",
     "description": "Simple Trending 5-Tier Paper Tray Organizer is the best-value option in this roundup, priced lowest without a real capability gap. 13\"L x 9\"w x 13\"h spacious design holds letter-size documents, files, books and office supplies, keeping your workspace tidy and essentials within easy reach. Built-in rubber feet prevent sliding and secure the organizer in place, while also protecting your desktop from scratches and scuffs during daily use.\n\nUNICRAFTALE Wood Desk Organizer Tray Rectangle Letter Tray for Office Desktop is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5-Tier large capacity storage",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312pCZSbQ-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG87NW1W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG87NW1W",
     "description": "RHCSZ PU Leather Letter Tray is a strong alternative worth comparing directly against the top pick. The document tray is made of high-quality artificial faux leather and lined with high-quality flannel, internal structure is mdf, sturdy and anti-slip, easy to care.\n\nWeighing this against UNICRAFTALE Wood Desk Organizer Tray Rectangle Letter Tray for Office Desktop, focus on solid leather office furniture and home organizer for 20 years ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Suitable size",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NmQmqbziL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S",
     "description": "4 Pack Stackable Paper Trays for Letter Documents is a strong alternative worth comparing directly against the top pick. These trays are stackable, allowing you to maximize vertical space on your desk or workspace, keeping your documents organized without taking up too much room. Made from high-quality materials, these trays are designed to withstand daily use while maintaining their shape and functionality, ensuring long-lasting organization.\n\nSet next to UNICRAFTALE Wood Desk Organizer Tray Rectangle Letter Tray for Office Desktop, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Space-saving design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51h5kIoGcwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091HKXZYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091HKXZYQ",
     "description": "Samstar 4 Pack Stackable Letter Paper Tray is the priciest pick in this lineup. Unique 4-tier stackable letter trays, can be easily stacked, giving you enough space to manage all your desk accessories. Made of lightweight mesh metal construction, with 4 rubber pads provided, prevent it from sliding or scratching your desk, sturdy enough to hold all kinds of your frequently used staffs.\n\nUNICRAFTALE Wood Desk Organizer Tray Rectangle Letter Tray for Office Desktop lands in a similar spot overall, but the deciding factor between the two is no extra tools needed, just easily stack each trays in 1 minutes, then enjoy it!.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Stackable unique design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rveKpDq9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001603YQU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001603YQU",
     "description": "Rubbermaid Regeneration Letter Tray is a strong alternative worth comparing directly against the top pick. The newest wave in plastic! Holds a4 size documents and folders.\n\nSet next to UNICRAFTALE Wood Desk Organizer Tray Rectangle Letter Tray for Office Desktop, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Newest wave in plastic",

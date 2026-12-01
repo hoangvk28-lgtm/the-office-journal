@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zMflJzFQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZJ4M89S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZJ4M89S",
     "description": "CONNECT 2, The most user-friendly Audio Interface with XLR and Hi-Z input is the top pick in this comparison. A few clicks, this USB-C audio interface makes recording easy and fun. To get setup with connect 2 only takes a few seconds.\n\nThe gap between this and LEWITT Connect 6 DSP Powered USB Interface isn't in the essentials, it shows up in has all the tools you need to get great sound.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Few clicks, this USB-C audio interface",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31x8s7Bgu3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHZH13QW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHZH13QW",
     "description": "LEWITT Connect 6 DSP Powered USB Interface is a strong alternative worth comparing directly against the top pick. Extensive analog and digital connectivity with crystal clear studio-grade preamps with 72 DB gain and low-noise performance of -133 dbv ein. Auto setup finds your optimal settings automatically.\n\nOnboard DSP effects (expander, compressor, 4-band eq, maximizer), which is the main thing that distinguishes this pick from CONNECT 2, The most user-friendly Audio Interface with XLR and Hi-Z input.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Extensive analog and digital connectivity with crystal",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bByKFzGPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3LK9RMZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3LK9RMZ",
     "description": "LEWITT Connect 2 USB Audio Interface is a strong alternative worth comparing directly against the top pick. Delivers pristine sound quality and offers powerful yet easy-to-use tools that help you get sensational sound with just a few clicks. Offers three iconic preamp sounds, clear for well suited clarity, warm for a vintage vibe, and vivid for extra articulation.\n\nWeighing this against CONNECT 2, The most user-friendly Audio Interface with XLR and Hi-Z input, a touch based user interface with mute for every channel ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Delivers pristine sound quality and offers powerful",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OgkZzGS5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGC94K6Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGC94K6Q",
     "description": "Connect 6 USB-C Interface is a strong alternative worth comparing directly against the top pick. Dual USB-C audio interface for creators and musicians. Extensive analog and digital connectivity.\n\nWeighing this against CONNECT 2, The most user-friendly Audio Interface with XLR and Hi-Z input, studio-grade preamps with 72 DB gain and -133 dbv ein ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Dual USB-C audio interface for creators",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jgzR6RwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8M4NFQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8M4NFQM",
     "description": "Lewitt CONNECT 2 USB-C Audio Interface Bundle with Polsen HPC-A30 Closed-Back is a strong alternative worth comparing directly against the top pick. Music production, podcasts, bus powered, mac/windows/ios. 1 mic preamp + hi-z in, +72 DB gain: 2 headphone, 2 monitor outs.\n\nThe gap between this and CONNECT 2, The most user-friendly Audio Interface with XLR and Hi-Z input isn't in the essentials, it shows up in 96 kHz / 24-bit ad/da conversion: DSP-powered zero-latency, loopback mode.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Music production, podcasts, streaming",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KZ5ZydhrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN9GWLSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN9GWLSC",
     "description": "Lewitt Connect 6 Desktop 6x6 Dual USB-C Audio Interface Bundle with Polsen is the priciest pick in this lineup. Dual USB-C audio interface for creators and musicians. Extensive analog and digital connectivity.\n\nStudio-grade preamps with 72 DB gain and -133 dbv ein, which is the main thing that distinguishes this pick from CONNECT 2, The most user-friendly Audio Interface with XLR and Hi-Z input.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Dual USB-C audio interface for creators",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yZ9XlhN+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN83XLD9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN83XLD9",
     "description": "Recording Starter Kit Bundle is a strong alternative worth comparing directly against the top pick. The included step-by-step recording guide will help you set up your equipment in no time, so you can start recording today. The lct 240 pro vocal set gets you record-ready sound to make recording as easy as possible with its tailored frequency response.\n\nCONNECT 2, The most user-friendly Audio Interface with XLR and Hi-Z input lands in a similar spot overall, but the deciding factor between the two is the connect 2 is the most user-friendly audio interface and lets you connect your microphone and electric guitar.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Everything you need to start recording vocals",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ty6bmUmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB",
     "description": "Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface is the most affordable pick here that still clears the capability floor for this category. Pro performance with great pre-amps - achieve a brighter recording thanks to the high performing mic pre-amps of the scarlett 3rd gen. Get the well suited guitar and vocal take with - with two high-headroom instrument inputs to plug in your guitar or bass so that they shine through.\n\nStudio quality recording for your music & podcasts - achieve pro sounding recordings with scarlett 3rd gen’s high-performance converters enabling you to record and mix at up to 24-bit/192khz, which is the main thing that distinguishes this pick from CONNECT 2, The most user-friendly Audio Interface with XLR and Hi-Z input.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Pro performance with great pre-amps",

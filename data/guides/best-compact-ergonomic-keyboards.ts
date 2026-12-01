@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "A one-piece wave keyboard with a more compact footprint than a fully split design, though it sacrifices the split's larger ergonomic benefit since the frame can't be positioned shoulder-width apart.\n\nOn price, it comes in below Logitech Wave Keys Wireless Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Cannot be positioned shoulder-width apart.",
     "specs": [
       "One-piece wave frame, compact footprint",
@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418t+cQnsOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNZWYT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNZWYT5",
     "description": "The identical Wave Keys hardware as the Graphite pick above, in a Rose colorway for buyers who want the same compact footprint in a different finish. The same tradeoffs apply, compact one-piece design over full split ergonomic benefit.\n\nOn the other side, Cannot be positioned shoulder-width apart.",
     "specs": [
       "One-piece wave frame, compact footprint",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "A split keyboard that still keeps a relatively compact combined footprint compared to full-size split alternatives, retaining more real ergonomic benefit than the one-piece wave picks above. Its built-in cushioned palm rest avoids a separate accessory purchase.\n\nOn the other side, Verify arrow key and Fn-layer usability on current listing.",
     "specs": [
       "Split, angled key layout, compact combined footprint",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3120zwwhcDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMQMKVKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMQMKVKF",
     "description": "A 2-in-1 compact keyboard design, high-rated though with a smaller review count, worth weighing that sample size against the larger-review picks above. Its compact footprint is purpose-built for small-desk use, verify the current listing for exactly what's integrated into the 2-in-1 design.\n\nThe real tradeoff against that pick: Smaller review sample size, verify current feedback.\n\nOn the other side, Higher price than some compact alternatives.",
     "specs": [
       "2-in-1 compact ergonomic design",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "541 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41M-dFoGk+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1TLPDWT",
     "description": "A split keyboard with a relatively compact combined footprint and a dedicated cushioned wrist rest, retaining real split ergonomic benefit at a lower price than the Arteck split pick above. Verify current listings for number pad and navigation cluster presence separately from its ergonomic layout, since it makes its own tradeoffs there.\n\nOn the other side, Verify number pad/nav cluster inclusion on current listing.",
     "specs": [
       "Split layout, compact combined footprint",
@@ -327,7 +327,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "69 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ersIiDGuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPR2GR6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPR2GR6F",
     "description": "A cushioned-palm-rest keyboard with multi-device pairing support, appropriate for compact-desk buyers who switch between a laptop and desktop. Its curved layout is compact but not a true split, worth comparing against the Arteck split pick above if genuine split ergonomic benefit matters more than multi-device switching.\n\nOn the other side, Verify number pad/nav cluster inclusion on current listing.",
     "specs": [
       "Cushioned wrist palm rest",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "489 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Qw9A3JiYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3HG7XZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3HG7XZL",
     "description": "A foldable keyboard that shrinks even further than the other compact picks in this guide when folded, appropriate for buyers whose small desk doubles as a travel or tablet-use setup.\n\nThe real tradeoff against that pick: Verify true split ergonomic benefit versus folding compactness.\n\nOn the other side, Verify number pad/nav cluster inclusion on current listing.",
     "specs": [
       "Foldable design for iPad, iPhone, tablet, and laptop",

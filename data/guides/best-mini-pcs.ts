@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/415bG0b3CeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRP316J1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRP316J1",
     "description": "Explicitly upgradable DDR5 RAM alongside a capable Ryzen 7 6800H processor, a strong balance of current performance and future expandability.\n\nExplicitly upgradable RAM avoids the soldered-memory limitation. On price, it comes in below GEEKOM [2026 Edition Multitasking Mini PC A7 MAX with AMD Ryzen 9 7940HS, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify your specific software needs match this processor's capability.",
     "specs": [
       "AMD Ryzen 7 6800H",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41HfTCupHML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2C2CDR4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2C2CDR4",
     "description": "A powerful Ryzen 9 7940HS processor, appropriate for buyers wanting desktop-class multitasking performance in a mini PC form factor.\n\nOn the other side, Overkill for buyers with lighter everyday computing needs.",
     "specs": [
       "AMD Ryzen 9 7940HS",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51wdKUl+ERL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPC1J2L3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPC1J2L3",
     "description": "0 SSD, a well-specced combination for demanding multitasking.\n\nOn the other side, Mid-range price relative to budget alternatives.",
     "specs": [
       "AMD Ryzen 9 6900HX",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/312DTHCV2TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWSLBS9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWSLBS9B",
     "description": "A massive 64GB DDR5 RAM configuration, appropriate for buyers with heavy multitasking, virtualization, or professional workload needs.\n\nThe real tradeoff against that pick: Highest price in this guide by a significant margin.\n\nOn the other side, Verify sustained-load thermal performance through current reviews.",
     "specs": [
       "AMD Ryzen 7 H255, 8C/16T",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41C5eN3lttL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMCRSBNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMCRSBNT",
     "description": "A low-cost mini PC with Windows 11 Pro included and a low 28W power draw, appropriate for buyers wanting an affordable everyday computing solution.\n\nOn the other side, Not suited for demanding multitasking or professional workloads.",
     "specs": [
       "AMD Ryzen R2544",

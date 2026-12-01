@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "13,752 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51I1QfNfgIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088NHGC48?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088NHGC48",
     "description": "The Simple Trending two-tier stand is the straightforward pick for a single monitor: a metal riser with a drawer underneath, rated for 44 lb evenly distributed, for about $20 at the time of writing.\n\nMetal construction and a widely reviewed listing make it a low-risk choice. The rating assumes the weight is spread across the platform, so a heavy monitor stand concentrated in the middle is a different load.\n\nThe listing does not give a drawer weight rating or describe the slide mechanism. If you want pen holders built in, the OPNICE costs the same.",
     "specs": [
       "Platform rating: 44 lb (evenly distributed)",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "3,082 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51iOtKHzvCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB8F7GDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB8F7GDN",
     "description": "The OPNICE is the pick if you want desk organizers built in: a two-tier wood and metal riser with a drawer and two pen holders, for the same price as the Simple Trending at the time of writing.\n\nIt carries the same 44 lb evenly distributed rating. The wood top may suit a warmer desk style than all-metal stands.\n\nThe drawer uses a simple sliding design rather than metal rails, which suits light, everyday items.",
     "specs": [
       "Platform rating: 44 lb (evenly distributed)",
@@ -94,7 +94,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "235 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51YEL4BLDcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCC5S4SX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCC5S4SX",
     "description": "The Simple Trending dual stand is the most capable here: a metal platform wide enough for two monitors, rated for 50 lb, with two drawers and a built-in USB port.\n\nTwo drawers make it easier to separate cables from stationery, and the USB port puts a connection at the front of the desk. Check the listing for what the port does, whether charging, data or both.\n\nIt costs about twice as much as the single-width stands at the time of writing and has fewer buyer reviews. The gianotter is a cheaper dual-width option without USB.",
     "specs": [
       "Platform rating: 50 lb (evenly distributed)",
@@ -126,7 +126,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "3,096 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41gO3CCIg1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T",
     "description": "The gianotter is the budget way to lift two monitors: a wide wood and metal riser with a drawer and two pen holders, for about $26 at the time of writing.\n\nIt is rated for 44 lb evenly distributed, which should cover many pairs of standard monitors on their stands, but check your monitors' combined weight including stands.\n\nIt lacks the USB port and second drawer of the Simple Trending dual stand, and its rating is a little lower.",
     "specs": [
       "Platform rating: 44 lb (evenly distributed)",

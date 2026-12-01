@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/215lFQ8LN6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD73QQ4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD73QQ4M",
     "description": "Ft Dehumidifier is the top pick in this comparison. Say goodbye to muggy basements, damp storage rooms, and bathrooms that stay wet for hours. Dehumidifiers often run for months during humid seasons, making energy efficiency just as important as performance.\n\nHeld up against Dehumidifier for Basement, both cover the basics equally well, what actually separates them is stop checking and emptying the water tank every day.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Goodbye dampness, hello fresher-feeling air",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vEbEURPSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNDG66TP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNDG66TP",
     "description": "Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. Powerful 140-pint dehumidification for up to 6,000 sq. 65 gal water tank for manual emptying.\n\nFt Dehumidifier lands in a similar spot overall, but the deciding factor between the two is smart humidity control for long-term unattended use: set your target humidity and let the dehumidifier automatically maintain a comfortable moisture level.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Most efficient 2025 for lower-cost daily use:designed for powerful",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21MwLzRM9xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B58PV28R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B58PV28R",
     "description": "Ft Dehumidifier is a strong alternative worth comparing directly against the top pick. Join thousands of smart households choosing high-efficiency comfort with no compromises. While some dehumidifiers may seem cheaper upfront, they often come with hidden costs, especially in electricity use.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Join thousands of smart households choosing high-efficiency comfort",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZeelPiFsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9B4W4XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9B4W4XF",
     "description": "5000 Sq Ft ENERGY STAR Most Efficient Dehumidifier with Pump for Basement is a strong alternative worth comparing directly against the top pick. Our dehumidifier, with its 2024 energy star \"most efficient\" certification, quietly changes all of that. Invest a little more today and save big on energy costs tomorrow!\n\nFt Dehumidifier covers similar ground, though drytank dehumidifier features a high-efficiency rotary compressor and a “3+2” evaporator/condenser system with pure copper tubes and hydrophilic aluminum fins is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Humidity sneaks in quietly and damages floors, furniture",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C7mvwsJdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQH44HJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQH44HJR",
     "description": "6000 Sq Ft ENERGY STAR Most Efficient Dehumidifier with Pump for Basement is the priciest pick in this lineup. Our dehumidifier, with its 2025 energy star \"most efficient\" certification, quietly changes all of that. Tired of high electricity bills?\n\nFt Dehumidifier covers similar ground, though drytank pro delivers professional-grade performance in a sleek home-ready design is what tips the choice one way or the other.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Less energy, more dry, energy-efficient choice",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FlzUEgCML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CST3VBVB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CST3VBVB",
     "description": "Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. Designed for basements, large rooms, garages, laundry rooms, storage rooms and humid homes up to 6,000 sq ft. Most efficient 2025: in damp seasons, large basements, big rooms and humid homes may require a dehumidifier to run for hours every day.\n\n56 ft drain hose for continuous gravity drainage.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Designed for basements, large rooms, garages, laundry rooms, storage",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PVrmTchaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF",
     "description": "Ft Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D is a strong alternative worth comparing directly against the top pick. Don't fall for competitors' word games. 80 pint/day in the humid mid-summer (95°f, 95%RH); 56 pint/day in the warm, damp basement (86°f, 80%RH)!\n\nFt Dehumidifier, the real difference worth noting is breaking industry barriers, one of the first brands to achieve energy star most efficient 2025.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Don't fall for competitors' word games",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31N3hNxG5QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYJCD46Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYJCD46Z",
     "description": "Ft Dehumidifier for Basement Quilt Compressor Dehumidifiers for Home is the most affordable pick here that still clears the capability floor for this category. Massive capacity + wide coverage. At just 40 DB, quieter than a library, this unit lets you work, rest, or sleep without distraction.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Reduce humidity - enhance comfort",

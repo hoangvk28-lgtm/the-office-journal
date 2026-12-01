@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vxU+oUOJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZSF5RC5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZSF5RC5",
     "description": "DOQAUS Digital Hygrometer Indoor Thermometer Humidity Meter is the strongest all-around choice here. Built-in smart temperature humidity sensor, the indoor thermometer is accurate to ±1°f while humidity is ±5%RH. Doqaus humidity meter features 3 different face icons to indicate dry/comfort/wet air condition.\n\nWeighing this against Air Quality Monitor Indoor, just press °f/°c switchable button, then you can choose celsius or fahrenheit temperature unit ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "High accuracy & 5s fast refresh",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5z53eYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF",
     "description": "Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. This co2 detector features a high-definition color screen that displays data in real time, ensuring clear readings. This compact and portable indoor air quality monitor can measure air quality in bedrooms, living rooms, kitchens, offices, cars, schools, hotels, basements, restaurants, campsites, and other environments.\n\nSet next to DOQAUS Digital Hygrometer Indoor Thermometer Humidity Meter, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Professional 10-in-1 air quality monitor",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G5Mnb5S1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLCL9HH4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLCL9HH4",
     "description": "5 Air Quality Monitor & Indoor Thermometer is a strong alternative worth comparing directly against the top pick. 5 and aqi, while also serving as a precise indoor thermometer and thermo-hygrometer for temperature and humidity.\n\nSet next to DOQAUS Digital Hygrometer Indoor Thermometer Humidity Meter, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Improve your comfort & health",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417LEMsHhgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGX22CR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGX22CR8",
     "description": "Temtop CO2 Monitor Indoor air Quality Monitor Portable CO2 Meter is a strong alternative worth comparing directly against the top pick. Powered by a swiss-engineered co2 sensor with advanced ndir technology, this monitor delivers outstanding accuracy of ±40 ppm +5% of reading within the critical 400 to 2500 ppm range. 70 Days standby: the recently introduced photoacoustic co2 sensor has dual detection modes, a sophisticated algorithm, and a 70-day battery life!\n\nSet next to DOQAUS Digital Hygrometer Indoor Thermometer Humidity Meter, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Multifunctional indoor thermometer & co2 monitor",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41coCq9Ty6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01H1R0K68?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01H1R0K68",
     "description": "TempPro TP50 Digital Hygrometer Indoor Thermometer Room Thermometer is a strong alternative worth comparing directly against the top pick. This humidity meter with humidity level icon indicates air conditions - dry/comfort/wet, allowing this humidity sensor to ensure you’re always aware of changes to your home/household with just a quick glance. This hygrometer digital thermometer displays high/low temperature and humidity levels to allow you to make proper comparisons using your home’s data.\n\nSet next to DOQAUS Digital Hygrometer Indoor Thermometer Humidity Meter, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Wellness indicator",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411DAiclkrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HF3477J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HF3477J8",
     "description": "ZEMEOLLO Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. 5 and pm10 with an error margin of less than ±5%. The monitor is equipped with a high-definition color display screen, which presents real-time detection data in a clear and intuitive layout.\n\nSet next to DOQAUS Digital Hygrometer Indoor Thermometer Humidity Meter, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Portable intelligent air quality tester delivers ultra-precise multi-gas detection, accurately monitoring co2",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GJqXia4+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHTLW9H7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHTLW9H7",
     "description": "LifeBasis Air Quality Monitor Indoor is the priciest pick in this lineup. 5, pm10, particles, hcho, tvoc, temperature and humidity, dual alert system-visual and audible. The color of the icon corresponding to a single gas changes according to the gas concentration, which are good (green), moderate pollution (yellow), poor (orange), abnormal (red) four grades.\n\nWeighing this against DOQAUS Digital Hygrometer Indoor Thermometer Humidity Meter, equipped with a 2500mAh battery and type-c charging port, easy to use and portable ends up being the detail that matters most for most buyers.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Multifunction monitoring",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AsPatGCtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BD1SK5V6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BD1SK5V6",
     "description": "Digital Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. Our co2 monitor detects co2 levels in your house to improve ventilation; highly recommended for patients with lungs or breathing issues. Made up of high-quality semiconductors and high-performance chips, it displays accurate data in real-time with quick reaction speed.\n\nSet next to DOQAUS Digital Hygrometer Indoor Thermometer Humidity Meter, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Healthy air, healthy",

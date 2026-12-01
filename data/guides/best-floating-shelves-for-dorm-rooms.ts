@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MJF+Wg4yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C65GW38C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C65GW38C",
     "description": "Boswillon Floating Shelves Set of 2 is the top pick in this comparison. Enhanced lip protection - these floating wall shelves feature a carefully designed front lip, offering additional protection to prevent your items from slipping or falling off. Sturdy wall storage - crafted from high-quality engineered wood, these shelves are designed to hold up to 20 lbs of art pieces.\n\nWeighing this against Command Display Ledges, effortless wall mounting - say goodbye to the hassle of complicated installations! Ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Enhanced lip protection - these floating wall shelves feature a carefully designed front lip",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m96oEZsTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071CKQ4FB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071CKQ4FB",
     "description": "Command Display Ledges is a strong alternative worth comparing directly against the top pick. 2 Slate display ledges, 8 medium strips; 1 display ledge holds 2 lbs. Dress up your blank walls with clean and simple ledges to display your small décor.\n\nHang mementos and more to personalize the living room, bedroom, kids room or office, which is the main thing that distinguishes this pick from Boswillon Floating Shelves Set of 2.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "2 Slate display ledges",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41shZ8VT4DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S7LM9KJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S7LM9KJ",
     "description": "OAPRIRE Acrylic Floating Wall Shelves White is a strong alternative worth comparing directly against the top pick. The white floating shelves are made of high-quality acrylic with sturdy double-sided tape that is very reliable to hold up to 8 pounds. A variety of combinations to achieve space expansion of various scenes, easy and undamaged placement of smart speaker, action figures, and other items.\n\nBoswillon Floating Shelves Set of 2 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Professional quality",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QHszlC7dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN11479K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN11479K",
     "description": "CHENYAOAI Bedside Shelf Accessories Organizer is a low-cost pick that doesn't skip the essentials. This shelf organizer is made of high quality plastic, makes it very sturdy and stable.\n\nFast and no drilling installation, zero harm to the wall, a detail worth checking closely before choosing between this and Boswillon Floating Shelves Set of 2.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Bedside shelf organizer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uzEGP0HRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SBQRSH3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SBQRSH3",
     "description": "OAPRIRE Acrylic Floating Wall Shelves Black is a strong alternative worth comparing directly against the top pick. The floating shelves are made of high-quality acrylic with sturdy double-sided tape that is very reliable to hold up to 8 pounds. Transforms the wasted space on the wall into a spacious storage area, helps you to keep everything neatly organized within arms reach.\n\nBoswillon Floating Shelves Set of 2 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Professional quality",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eivzmfGlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ32CJW2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ32CJW2",
     "description": "Metal Bedside Wall Shelf is the priciest pick in this lineup. Keep your phone, remote, glasses, earbuds, cosmetics, small book, or other bedside items within easy reach. Designed as a space-saving floating bedside shelf, it helps replace a bulky nightstand where floor space is limited.\n\nSet next to Boswillon Floating Shelves Set of 2, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Bedside wall organizer for daily essentials",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418yeK2xxiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYVQ8LLT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYVQ8LLT",
     "description": "WallShelfie Bedside Wall Organizer & Dorm Decor for Dorm Room is a strong alternative worth comparing directly against the top pick. No tools, no holes, no hassle. This all-in-one bedside wall organizer combines smart storage with stylish decor.\n\nWeighing this against Boswillon Floating Shelves Set of 2, wallshelfie shelves, designed in los angeles, blend modern style with lasting quality ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "No tools, no holes, no hassle",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410AGci-WtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTY984T1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTY984T1",
     "description": "Floating Bedside Wall Shelf is a strong alternative worth comparing directly against the top pick. This bedside wall organizer is made of thickened cold-rolled steel, far sturdier and more durable than flimsy plastic organizers. Our bedside shelf wall mount comes with an upgraded widened and deepened metal cup holder, which is more stable and practical than narrow, shallow plastic cup holders that easily cause tipping or spilling.\n\nBoswillon Floating Shelves Set of 2 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Bedside wall organizer is made of thickened cold-rolled steel",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ua3RJQA0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP9GJBMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP9GJBMV",
     "description": "The Lamicall is the sensible pick for a desk: a weighted metal base and alloy steel arm that Lamicall designs to resist tipping, for devices from 4.7 to 13 inches.\n\nIts widened hooks accept a device and case up to 0.75 inches thick, the most here, so you likely will not need to remove the case. It rotates 360 degrees and folds to 0.59 inches thick.\n\nA weighted base is heavier to carry than the UGREEN or VOVIGGOL.",
     "specs": [
       "Device size: 4.7–13\"",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Qc5HRR5DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNK31PFT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNK31PFT",
     "description": "The Tonmom is the pick if you want to raise the screen higher: two rotating shafts adjust both height and angle, which can bring a tablet closer to eye level. It fits devices from 4 to 16 inches, the widest range here.\n\nA heavy-duty metal base with rubber and silicone pads resists sliding, and it includes a tool for adjusting the shafts.\n\nThe listing does not state a maximum case thickness.",
     "specs": [
       "Device size: 4–16\"",
@@ -93,7 +93,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311Xfyq9JaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CG71KQ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CG71KQ1",
     "description": "The UGREEN is the travel choice: it folds to 4.7 x 4.2 inches, the smallest here, and adjusts from 15 to 100 degrees.\n\nIt fits 4- to 11-inch devices up to 0.55 inches thick with a case.\n\nIt is not listed for 12.9- or 13-inch tablets, and a light stand may be less steady when you tap a large screen.",
     "specs": [
       "Device size: 4–11\"",
@@ -122,7 +122,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RYPfekUqS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RNBRCSV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RNBRCSV",
     "description": "The VOVIGGOL is the cheapest stand here: a 3.1-ounce metal frame with rubber-covered hooks, adjusting from 0 to 180 degrees, for 5.5- to 12.9-inch devices.\n\nIts very light weight makes it easy to carry.\n\nIt lacks a weighted base, so it may be less stable than the Lamicall with a large tablet, and the listing does not state case thickness.",
     "specs": [
       "Device size: 5.5–12.9\"",

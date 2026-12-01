@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/410Ppc6zuZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4K6VT83?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4K6VT83",
     "description": "This is a large (L) size enclosed pod from a generic, private-label manufacturer, marketed for privacy and productivity rather than a specific occupancy count or use case. Amazon's listing does not include a star rating or review count, so there is no independent buyer feedback to weigh against the marketing copy.\n\nThe listing does not disclose ventilation specs, STC or NRC sound ratings, or interior versus exterior dimensions, gaps that are common across this category and worth asking the seller about directly before ordering. As with any large enclosed structure, plan for freight delivery and multi-person assembly.\n\nStraightforward, single-purpose enclosed privacy design.",
     "specs": [
       "Large (L) size enclosed pod",
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31pJxaKyuAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3W1S3ST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3W1S3ST",
     "description": "A single-person soundproof pod booth with acoustic panels, sized for one occupant at H92in W43in D40in exterior dimensions. Amazon's listing does not include a star rating or review count, so buyers are working from the manufacturer's own description rather than verified feedback.\n\nSince acoustic-insulating wall thickness eats into interior space, the usable footprint inside will be meaningfully smaller than the 43in by 40in exterior dimensions suggest, plan a physical mockup or ask the seller for interior clearances before ordering. No formal STC or NRC test data is disclosed for the acoustic claim.\n\nAcoustic panel construction for a single-occupant workspace. Both are worth keeping in mind before deciding.",
     "specs": [
       "Single-person workspace",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DQC0oZUHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBLCYZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBLCYZX",
     "description": "A solo, single-occupant pod on wheels and feet, with a built-in table, LED lighting, and USB ports, positioned as the most mobile option in this pool. Its listing is one of the few in this category that mentions ventilation at all, describing it as \"Silent Ventilation,\" though no airflow rate, CFM figure, or independent test data backs that claim.\n\nAmazon's listing does not include a star rating or review count. The wheels make repositioning within a room realistic, but this is still a heavy, large structure that needs freight delivery and real floor-loading consideration, wheels do not substitute for verifying weight limits on an upper-floor apartment or shared office.",
     "specs": [
       "Solo (single-occupant) pod",

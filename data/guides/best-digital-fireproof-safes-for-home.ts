@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XTyTneoXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00JQ753YQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00JQ753YQ",
     "description": "UL Classified for a full hour at 1700°F, this safe is also ETL verified to survive a 15-foot fall during a fire and remain closed, a specific structural-integrity test beyond just heat resistance. It's separately ETL verified for 24 hours in up to 8 inches of water.\n\n05 cu ft interior organized.",
     "specs": [
       "2.05 cu ft, UL 1hr at 1700°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gfxh9Tn1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLLZ9Q21?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLLZ9Q21",
     "description": "2\" diameter) gives this genuine pry resistance, backed by a separate bundled fireproof/waterproof document bag for double protection of small items.\n\nA dual alarm system triggers a 70-decibel alert after three wrong passcode attempts or a forceful breach, and 2 removable shelves plus built-in hooks organize the interior, with an LED sensor light and custom carpet lining for scratch protection.",
     "specs": [
       "2.0 cu ft, 4x 1.2in live-locking bolts",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jt-xTGAWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT",
     "description": "98\" locking bolts and concealed anti-pry hinges backing a 27 lb steel body.\n\nThree unlock methods (keypad, 2 backup keys, external battery box) prevent lockout, and pre-drilled anchoring holes with included fireproof sealing plugs let you mount it while preserving fire-resistant performance when not anchored.",
     "specs": [
       "2.0 cu ft, UL standard, SGS-certified",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BauXQBkfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUH94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUH94",
     "description": "UL Classified for a full hour at 1700°F, this SentrySafe lets you set your own combination directly on the keypad rather than a factory-preset code, at a substantial 85 lb weight backed by 4 live-locking bolts and a pry-resistant hinge bar.\n\n23 cu ft interior into distinct zones, useful for separating documents from smaller items rather than one open cavity.",
     "specs": [
       "1.23 cu ft, 85 lbs, UL 1hr at 1700°F",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411NpzQsvxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00LALPS50?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00LALPS50",
     "description": "The waterproof sibling to SentrySafe's SF123ES, this model adds genuine water protection to the same UL 1-hour 1700°F rating and 4 live-locking bolt security, at a slightly heavier 87 lbs.\n\nOrganization trays go a step further than a basic shelf and door pocket, giving more structured small-item storage, and the same user-programmable keypad combination carries over from the fire-only model.",
     "specs": [
       "1.23 cu ft, 87 lbs, UL 1hr at 1700°F",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+ZaOADbhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ83PN3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ83PN3G",
     "description": "This is UL classified for 2 hours at 1850°F, a notably longer duration than the 30-minute chests in this category, and separately ETL verified for 24 hours in up to 5 inches of water. Master Lock backs this with over a century of lock-making credibility.\n\nSix 1-inch door bolts, steel construction, a pry-resistant hinge bar, and bolt-down hardware give this real physical security alongside the fire rating, at a substantial 2 cu ft capacity for a full-size home safe.",
     "specs": [
       "2.0 cu ft, UL 2hr at 1850°F",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yJvo-CDPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBNFTDZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBNFTDZX",
     "description": "The digital keypad and steel construction carry the same design language as Master Lock's larger safes, just scaled down for smaller rooms or closets needing genuine 2-hour protection.",
     "specs": [
       "1.2 cu ft, UL 2hr at 1850°F",

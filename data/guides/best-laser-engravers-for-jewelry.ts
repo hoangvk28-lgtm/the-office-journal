@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KyZzIEruL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP",
     "description": "What sold us on Carverall K15 Pro Laser Engraver 10W-Laser Engraving Machine is simple. Truly beginner-friendly, free software, AI & offline control - hate complicated software and messy wiring? 500,000+ users, lifetime support & creative community - nervous about setup or getting stuck mid-project?\n\nTrue 10w power, 300+ materials & stays cool - worried about inflated power and overheating ruining long jobs? Compact a4 workspace, no project limits - worried a laser engraver will hog your desk or limit your projects? Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Truly beginner-friendly, free software, AI & offline control - hate complicated",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zwsP2qi8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2TKLC5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2TKLC5L",
     "description": "What sold us on AlgoLaser 1064nm Infrared Laser Engraver Machine is simple. Powered by a 1064nm infrared laser, pixi is designed for precise surface marking on stainless steel, aluminum, coated metal, jewelry, metal tags, and select dark plastics. Create personalized jewelry, nameplates, keychains, metal cards, pet tags, qr tags, and custom gifts with fine surface marking detail.\n\nIt doesn't stop there either. Designed for desktop use, the compact pixi laser marking machine fits easily into home studios, craft rooms, workshops, and small business workspaces. Pixi 1064nm is designed for fine surface marking on metal and selected materials, not for wood cutting, deep engraving, or large-scale cutting applications like high-power diode laser machines. That combination alone makes it worth a second look.",
     "specs": [
       "Powered by a 1064nm infrared laser, pixi is designed for precise",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418htbyGRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM",
     "description": "ATOMSTACK P1 5W Laser Engraver Dual punches above its price tier. 2w infrared laser, laser engraver machine is the world's first entry-level class 1 safety laser engraving machine.\n\nBottom line: 110x110mm area and max processing height 50mm. Supported materials include wood, bamboo, paper, leather, cardboard, cork, rock, felt, fabric, mdf, coated metal, some dark opaque acrylic, etc. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Safe and easy for beginners, fda/class 1 laser safety: atomstack p1",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mIjth8adL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TQXYLZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TQXYLZX",
     "description": "Dig into the spec sheet and LaserPecker LP2 Laser Engraver holds up. Laserpecker lp2 laser engraver with upgrade galvo technology for faster engraving. The versatile electric roller enables \"cylinder mode\" on cylindrical surfaces like tumblers and pencils.\n\nPaper, cardboard, wood, leather, coating metal, brushed stainless steel, etc. Plug and play laser engraving machine with innovative handle design for hand-held engraving. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Laserpecker lp2 laser engraver with upgrade galvo technology for faster engraving",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51O05TmfaRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRSYH6F6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRSYH6F6",
     "description": "2W IR & 12W Diode Dual Laser Engraver holds up. Complies with strict fda/class 1 laser safety standards. 2w infrared laser for marking metal, glass, and plastic, covering 90% of daily crafting materials.\n\nOn top of that, No complicated assembly required-unbox and use in 5 minutes. Powered by a 32-bit high-speed motherboard, it achieves 10000mm/min engraving speed. A strong contender once you look past the headline spec.",
     "specs": [
       "Complies with strict fda/class 1 laser safety standards",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OfOUHtYqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZZ42CBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZZ42CBD",
     "description": "2W IR Dual Laser Engraver Machine is simple. Equipped with quick-release module design to easily upgrade your sculpfun icube ultra laser engraver machine. 01mm positioning accuracy, the sculpfun icube ultra laser engraver comes with a rigid frame and ultra-fine laser spot.\n\nAdd to that Featured with intelligent auto focus, the sculpfun icube ultra laser cutter and engraver machine auto-adjusts laser height for various materials, no manual calibration required. No installation require and comes with detailed manuals, tutorial videos, and recommended engraving settings for common materials. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Quick-release module design to easily upgrade your sculpfun icube ultra laser",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UPOB6X8+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFB8C7J5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFB8C7J5",
     "description": "LaserPecker LP4 Dual Laser Engraver punches above its price tier. Engrave virtually anything you can imagine thanks to seamless switching between laser sources.\n\nAdd to that Powered by high-speed galvanometer scanning, laserpecker reaches engraving speeds of up to 2000 mm/s. Switching between laser sources has never been easier. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Laserpecker delivers groundbreaking engraving precision at an 8k resolution, achieving",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tvvnhtgvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQBD23H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQBD23H",
     "description": "ACMER S1 Laser Engraver Machine earns its spot here for one clear reason: The engraver is fully optimized for acmerstudio, our self-developed engraving software, which is free to use and ready right out of the box. Acmer s1 laser engraver machine with 2500mw diode laser power, 24w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nIt doesn't stop there either. Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. That combination alone makes it worth a second look.",
     "specs": [
       "Engraver is fully optimized for acmerstudio, our self-developed engraving software, which",

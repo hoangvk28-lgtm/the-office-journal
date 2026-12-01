@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,418",
     "imageUrl": "https://m.media-amazon.com/images/I/41oOz8w2OYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8",
     "description": "On price, it's actually priced above Rocelco 46 inch Large Height Adjustable Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "48 inch platform"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,693",
     "imageUrl": "https://m.media-amazon.com/images/I/41sW5lDV5eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS",
     "description": "A very large 46 inch platform built for triple-monitor mounting, adaptable to a two-monitor plus laptop setup with room to spare.\n\nOn the other side, Requires a large desk to accommodate the full footprint.",
     "specs": [
       "46 inch platform, triple-monitor mount"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "10,111",
     "imageUrl": "https://m.media-amazon.com/images/I/41i7KiJ9rwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X",
     "description": "On the other side, Tighter arrangement than the 46-48 inch options.",
     "specs": [
       "42 inch platform"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41jeNZ2uiSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1",
     "description": "A wide 40 inch electric platform, useful given the meaningful combined weight of two monitors and a laptop.\n\nThe real tradeoff against that pick: Requires power outlet access, price premium.\n\nOn the other side, Requires power outlet access, price premium.",
     "specs": [
       "40 inch platform, electric push-button lift"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,872",
     "imageUrl": "https://m.media-amazon.com/images/I/41cvTPf-cXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RHKKX6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RHKKX6K",
     "description": "By mounting both monitors on independent arms rather than open platform space, this frees the full 32 inch surface for a laptop and keyboard.\n\nOn the other side, Rated monitor size range caps at 30 inches.",
     "specs": [
       "32 inch platform, integrated dual 13-30 inch monitor stand"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "298",
     "imageUrl": "https://m.media-amazon.com/images/I/41K6Ey3-RSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5SC49BN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5SC49BN",
     "description": "Combines an integrated dual-monitor arm with electric lift and an extra-large platform, freeing surface space for the laptop while offering effortless adjustment.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "X-Large platform, integrated dual monitor arm, electric lift"

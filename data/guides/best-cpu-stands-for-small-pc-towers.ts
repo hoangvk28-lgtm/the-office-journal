@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318IsyAsPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC",
     "description": "Adjustable Computer Tower Stand is the strongest all-around choice here. Hovadova computer tower stand elevates your PC off the floor, protecting your PC from dust, spills, carpet fibers and moisture. This PC stand features four 360° smooth-rolling casters for effortless movement of your computer tower!\n\nAgainst Liitrton Mobile CPU Stand Adjustable Computer Tower Stand Fits Most PC, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Safe & practical design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hxCzq3j0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9",
     "description": "Liitrton Mobile CPU Stand Adjustable Computer Tower Stand Fits Most PC is a strong alternative worth comparing directly against the top pick. The PC stand has four casters that can rotate 360 ​​degrees.\n\nAgainst Adjustable Computer Tower Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Mobile cpu stand",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sn9jzQPHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5",
     "description": "Pc Stand, Adjustable Computer Tower Stand for Carpet Fits Most PC-Black is a strong alternative worth comparing directly against the top pick. The adjustable width design accommodates most computer cases. 75′′ inch), effectively protecting it from dust, liquid spills, carpet fibers, and moisture.\n\nSet next to Adjustable Computer Tower Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Adjustable width",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mTs7aFOUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB8VGXYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB8VGXYC",
     "description": "FAZXFAZ Vertical Stand Base for HP mini PC HP Prodesk 400 G2 G3 G4 G5 G6 G8 is a strong alternative worth comparing directly against the top pick. 160 X 115mm/ net weight: 58g. Simple setup, no tools required, makes this stand base an effortless addition to your mini PC setup.\n\nThe gap between this and Adjustable Computer Tower Stand isn't in the essentials, it shows up in 1X vertical tower stand for hp desktop mini PC (black).\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "160 X 115mm/ net weight: 58g",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31j4-i9EjqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H4DMLVH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H4DMLVH",
     "description": "HUANUO Monitor Stand is the most affordable pick here that still clears the capability floor for this category. 09” storage space underneath the platform to organize office supplies.\n\nWeighing this against Adjustable Computer Tower Stand, tools are not required for the monitor stand assembly ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A caddy's width adjustment range is what actually determines fit, not the product photo, so measure your tower's real width and check the stated min/max range before buying rather than assuming a 'universal' claim covers your case.",
     "specs": [
       "Ergonomic height adjustment",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GSeSoVtQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDW1L6YR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDW1L6YR",
     "description": "Bylitco Adjustable Desktop Stand for Laptop is a strong alternative worth comparing directly against the top pick. Fits laptops, mac mini m1/m2/m4, routers, switch, mini pcs, keyboards, and more (adjustable width: 13mm, 54mm). Soft silicone pads prevent scratches and keep devices secure.\n\nHeld up against Adjustable Computer Tower Stand, both cover the basics equally well, what actually separates them is elevates devices to free up desk space and improve airflow.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Caster wheels make repositioning easy but can drift on carpet or uneven flooring without a locking mechanism, so check for lockable wheels specifically if the stand needs to stay put once positioned.",
     "specs": [
       "Scratch-proof protection",

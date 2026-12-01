@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "No independent HIPAA certification exists, verify current encryption and BAA availability directly with reMarkable before deploying it for protected health information.\n\nCan be used entirely offline, avoiding cloud data-handling questions. On price, it's actually priced above reMarkable Paper Pure with Marker, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Cloud sync features, if used, require independent BAA verification.",
     "specs": [
       "Marker Plus stylus included",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "18",
     "imageUrl": "https://m.media-amazon.com/images/I/31KAykcDD+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVKBLJK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVKBLJK2",
     "description": "On the other side, No HIPAA certification.",
     "specs": [
       "Marker stylus included",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P",
     "description": "Kindle Scribe integrates with Amazon's broader cloud ecosystem by default, which means data handling for sensitive notes should be reviewed against Amazon's current consumer terms of service, these are not written for healthcare compliance use cases and do not include a consumer BAA.\n\nOn the other side, No BAA available at the consumer product level.",
     "specs": [
       "16GB storage",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "Same Amazon consumer ecosystem and lack of a consumer BAA as the base Kindle Scribe, with color display and more storage at a significantly higher price.\n\nThe real tradeoff against that pick: Same compliance caveats as the base model, at a higher price.\n\nOn the other side, Same compliance caveats as the base model, at a higher price.",
     "specs": [
       "64GB storage",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "329",
     "imageUrl": "https://m.media-amazon.com/images/I/41StVO0JWOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP",
     "description": "As a more open, Android-adjacent device, this potentially allows more direct control over where data is stored versus a closed cloud-first ecosystem, though this also means you bear more responsibility for securing that data appropriately. No HIPAA certification exists for this device either.\n\nOn the other side, Open ecosystem also means more responsibility falls on you to secure it properly.",
     "specs": [
       "10.95 inch color display",

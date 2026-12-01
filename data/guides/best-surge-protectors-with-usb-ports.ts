@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 44,144 Amazon ratings",
     "reviews": "44,144 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J41Z-k38L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47",
     "description": "\\n\\nVerify whether the USB ports specifically carry any surge protection or rely solely on the AC-side MOV circuitry, a scope distinction most combined units don't clarify.\n\nOn the other side, USB-side surge protection scope not explicitly disclosed.",
     "specs": [
       "8 outlets, 4 USB ports, flat plug",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "\\n\\nAs with any combined unit, the UL/ETL listing here likely covers the AC-outlet performance specifically, not necessarily the USB-side charging circuitry.\n\nSet against the Surge Protector Power Strip, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, USB-side protection scope not explicitly disclosed.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 8,127 Amazon ratings",
     "reviews": "8,127 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM1NkEevL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC6GXZSV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC6GXZSV",
     "description": "8 outlets and 2 USB-C ports among 4 total, at an affordable price with a braided cord for durability. \\n\\nBudget combined units are more likely to cut corners on either the AC-side joule rating or USB-side protection specifically, verify this listing's specific joule number before assuming full coverage.\n\nRelative to the Power Strip, this pick leans toward a different priority, whether that's a lower price, more outlets, or a form factor suited to a different install situation.\n\nOn the other side, Verify the specific AC-side joule rating for this listing.",
     "specs": [
       "8 outlets, 4 USB ports (2 USB-C), flat plug",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,431 Amazon ratings",
     "reviews": "6,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J0Gowt80L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHMG5XHM",
     "description": "A long 15ft braided cord with 8 outlets and 2 USB-C ports among 4 total, useful if your desk sits far from the wall outlet. \\n\\nThe added cost of USB-C circuitry alongside a long cord and surge protection may mean tradeoffs elsewhere, verify the specific AC-side joule rating for this listing.\n\nCompared with the Surge Protector Power Strip above, this pick trades some of that pick's proven track record for a different balance of price and joule rating, worth weighing against your own equipment.\n\nOn the other side, Verify specific AC-side joule rating.",
     "specs": [
       "8 outlets, 4 USB ports (2 USB-C), flat plug",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,281 Amazon ratings",
     "reviews": "3,281 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415tn9cXV7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH",
     "description": "\\n\\nEstablished brand reputation gives more confidence that any USB circuitry included meets a reasonable quality bar, even without explicit USB-side protection disclosure.\n\nSet against the Surge Protector Power Strip 15 Ft Cord, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Verify USB port inclusion on this specific listing.",
     "specs": [
       "12 outlets, 3780 joules",

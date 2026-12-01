@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "126",
     "imageUrl": "https://m.media-amazon.com/images/I/41Gv3FYbiKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTRXCNV8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTRXCNV8",
     "description": "The MSI MPG 491CQP is the least expensive way into a 49-inch QD-OLED in this guide, with OLED contrast and 0.03ms response at 144Hz.\n\nIt adds USB-C, FreeSync Premium Pro and a tilt- and height-adjustable stand, which matters on a screen this wide. The warranty is two years, shorter than the three years Samsung and Dell list.\n\nOLED panels can be susceptible to burn-in with static content, which makes warranty length worth weighing. The Samsung G93SC adds 240Hz and a three-year warranty for about $100 more at the time of writing.",
     "specs": [
       "Panel: 49\" QD-OLED, 5120 x 1440",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,230",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q8Bq+heNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDQMQQS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDQMQQS2",
     "description": "The Samsung Odyssey G93SC is the well-rounded 49-inch QD-OLED: 240Hz, a 1800R curve, 99 percent DCI-P3 and support for both G-Sync and FreeSync Premium Pro.\n\nPicture-by-picture lets you run two sources side by side, which is useful for splitting work and gaming across the width, and the warranty is three years. It is also the most widely reviewed monitor here.\n\nIt costs about $100 more than the MSI at the time of writing. Burn-in care applies as with any OLED.",
     "specs": [
       "Panel: 49\" QD-OLED, 1800R, 5120 x 1440",
@@ -101,7 +101,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "204",
     "imageUrl": "https://m.media-amazon.com/images/I/41UZD2xhkwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSGJRKCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSGJRKCR",
     "description": "The Samsung Odyssey G91SD is the QD-OLED to consider if a console will share the screen: it lists HDMI 2.1 alongside USB-C, FreeSync Premium Pro and G-Sync compatibility.\n\nSamsung describes a metal design, and it includes picture-by-picture and a three-year warranty. It runs at 144Hz.\n\nIt costs more than the G93SC at the time of writing while listing a lower refresh rate, so unless HDMI 2.1 matters to you, the G93SC is the better value.",
     "specs": [
       "Panel: 49\" QD-OLED, 5120 x 1440",
@@ -133,7 +133,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "163",
     "imageUrl": "https://m.media-amazon.com/images/I/41elejKxHUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWT9XN4D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWT9XN4D",
     "description": "The Samsung Odyssey G91F is the VA alternative to OLED: a 1000R curved panel at 144Hz with DisplayHDR 600 and no burn-in concerns.\n\nThe tighter 1000R curve is designed for closer viewing, and Auto Source Switch+ changes input when a connected device wakes, which helps on a desk with several sources.\n\nVA contrast is far below OLED, and it runs at 144Hz. At about $1,000 at the time of writing it costs more than the faster G95C VA model, so check what each is selling for before choosing.",
     "specs": [
       "Panel: 49\" VA, 1000R, 5120 x 1440",
@@ -166,7 +166,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "332",
     "imageUrl": "https://m.media-amazon.com/images/I/41c6EaTR9CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHJBWY52?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHJBWY52",
     "description": "The Samsung Odyssey G95C is the brightest monitor here, with a listed 1000-nit peak, and it runs at 240Hz on a 1000R VA panel.\n\nHigh peak brightness helps HDR highlights and makes the screen easier to use in a bright room. It costs less than most of the QD-OLED models at the time of writing.\n\nVA response and contrast still trail OLED, and the listing does not mention HDMI 2.1.",
     "specs": [
       "Panel: 49\" VA, 1000R, 5120 x 1440",
@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "123",
     "imageUrl": "https://m.media-amazon.com/images/I/41BjzB7UK1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHJ7VBJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHJ7VBJ4",
     "description": "The Samsung Odyssey G95SD is the OLED to consider if a window or bright overhead light would wash out a glossy screen: it is the only monitor here with Samsung's Glare-Free coating.\n\nIt also includes Wi-Fi, SmartThings and Samsung's Gaming Hub for streaming games without a PC, plus 240Hz and a three-year warranty.\n\nIt is the most expensive Samsung here at the time of writing, and buyer feedback on this model has been weaker than on the other picks. If you do not need the coating or smart features, the G93SC offers the same refresh rate for less.",
     "specs": [
       "Panel: 49\" QD-OLED, 5120 x 1440, Glare-Free coating",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "90",
     "imageUrl": "https://m.media-amazon.com/images/I/41A7PYEypCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6QRTBHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6QRTBHM",
     "description": "The Dell UltraSharp U4924DW is built for work rather than games: a 60Hz IPS Black panel with an automatic KVM switch, 90W USB-C power delivery, 2.5GbE Ethernet and 11 USB ports.\n\nThat makes it a practical hub for a desk with a work laptop and a personal computer: one keyboard and mouse, one cable to charge the laptop, and wired networking through the monitor. Dell lists 100 percent sRGB and dual 9W speakers.\n\n60Hz rules it out for fast gaming, and it is the most expensive monitor here at the time of writing. The Samsung S95UA offers KVM and USB-C for less.",
     "specs": [
       "Panel: 49\" IPS Black, 5120 x 1440",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "225",
     "imageUrl": "https://m.media-amazon.com/images/I/31jJEMNYH7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRGJF7WL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRGJF7WL",
     "description": "The Samsung Business S95UA is the lower-cost route to a 49-inch office hub: a 1000R VA panel at 120Hz with a built-in KVM switch, Ethernet and 90W USB-C.\n\nIt costs several hundred dollars less than the Dell at the time of writing, and 120Hz makes scrolling smoother than the Dell's 60Hz. Built-in speakers and DisplayHDR 400 round it out, with a three-year business warranty.\n\nIt has fewer USB ports than the Dell and does not list 2.5GbE, and a VA panel is less suited to color-critical work than IPS.",
     "specs": [
       "Panel: 49\" VA, 1000R, 5120 x 1440",

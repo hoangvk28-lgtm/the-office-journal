@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars",
     "reviews": "32 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tfWLRqSLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPQML7T1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPQML7T1",
     "description": "The HOFFREE RGB is the full gaming-chair experience scaled for ages 8 to 15: 338 RGB lighting modes, a recline from 90 to 155 degrees, a pull-out footrest, and headrest and lumbar pillows.\n\nIt has 2D armrests, an SGS-rated gas lift HOFFREE rates for 100,000 cycles, a 350 lb weight rating and an 18-month warranty, and buyer feedback is very positive.\n\nThe lighting uses a power connection, so keep the cable tidy and out of reach of younger siblings. It is not sized for children under 8.",
     "specs": [
       "Listed age: 8–15",
@@ -69,7 +69,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "21 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41vyqFQ9nhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLVBYS8R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLVBYS8R",
     "description": "The HOFFREE Bunny covers a wider age range, 5 to 15, with a character design and a vibrating bunny lumbar pillow.\n\nIt has a pocket-spring cushion, a recline to 135 degrees, a headrest that adjusts by 5 cm, a fold-out footrest and a 300 lb rating.\n\nIts recline is shallower than the HOFFREE RGB's, and it has less buyer feedback than most chairs here.",
     "specs": [
       "Listed age: 5–15",
@@ -102,7 +102,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars",
     "reviews": "413 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J6gH5uEyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3LMM35?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3LMM35",
     "description": "The PUKAMI suits shorter teens: its seat adjusts from 13.8 to 17.7 inches, lower than typical adult chairs, which helps feet reach the floor.\n\nIt has a removable cat-ear headrest, a paw-shaped lumbar pillow, a footrest, a recline from 90 to 135 degrees and an SGS-rated steel frame, and buyer feedback is positive.\n\nThe styling is specific, and the recline is moderate.",
     "specs": [
       "Seat height: 13.8–17.7\"",
@@ -134,7 +134,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars",
     "reviews": "534 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kdVcOX8eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9B3H7ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9B3H7ZR",
     "description": "The MEENICE offers the deepest recline among the themed chairs here, 145 degrees, with a spring cushion, footrest and breathable fabric over a reinforced steel frame rated to 300 lb.\n\nIts cat ears and paw pillow give it a similar look to the PUKAMI, and its armrests are linked to move with the backrest.\n\nIt was the most expensive themed chair here at the time of writing, and linked armrests adjust less independently.",
     "specs": [
       "Recline: up to 145°",
@@ -167,7 +167,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "381 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51fovC1Mm7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8PTW1HV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8PTW1HV",
     "description": "The BOSMILLER is a proper child-sized recliner for ages 3 to 12, not a scaled-down gaming chair: a wood frame, a push-back recline from 90 to 130 degrees and a folding footrest.\n\nIt has two side cup holders and a storage pocket, and it is rated for 120 lb.\n\nThat 120 lb rating and child sizing mean it will be outgrown, and it has no swivel or height adjustment.",
     "specs": [
       "Listed age: 3–12",
@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars",
     "reviews": "214 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41VRjC2Hs5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZRPRY7N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZRPRY7N",
     "description": "The MINPINSER is the pick if the chair is mainly for homework: it is an upright mesh desk chair rather than a recliner, with an adjustable footrest for children whose feet don't reach the floor.\n\nIts seat adjusts from 17.3 to 21.3 inches, the armrests fold away, it swivels 360 degrees and it is rated for 260 lb.\n\nIt doesn't recline and doesn't look like a gaming chair, which may matter to the child using it.",
     "specs": [
       "Upholstery: mesh",
@@ -233,7 +233,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars",
     "reviews": "8,705 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416YqWwMTFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYF75L59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYF75L59",
     "description": "The GTPLAYER Floor Rocker is the simplest option: a one-piece floor chair that rocks rather than reclines, weighing 8.6 lb so a child can move it without help.\n\nIt needs no power or assembly, stores compactly and was the lowest-priced chair here at the time of writing. It is rated for 200 lb.\n\nIt sits on the floor, so it suits TV and console gaming, not a desk.",
     "specs": [
       "Type: floor rocker",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "11,239 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41bXp+ka1bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FCSNPV3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FCSNPV3",
     "description": "The Best Choice Products floor chair is the more versatile floor seat: it swivels 360 degrees, adjusts to 6 positions, and has a machine-washable cover, useful with children.\n\nIt needs no assembly, folds flat and is rated for 300 lb, so adults can use it too. Buyer feedback is extensive and positive.\n\nIt has no gaming styling and, like any floor chair, won't work at a desk.",
     "specs": [
       "Type: swivel floor chair",

@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 7,992 Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "On price, it's actually priced above Perixx PERIBOARD-335RD Wired Ergonomic Mechanical Compact Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Larger footprint than a compact keyboard due to the split, tented design.",
     "specs": [
       "Dome-shaped split ergonomic layout",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from 60 Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51yI4NqNkGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLZPLWX4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLZPLWX4",
     "description": "Genuine programmable macro keys are directly relevant for this professional audience specifically, letting a programmer assign IDE-specific shortcuts, build, debug, run commands, to dedicated keys rather than reaching for multi-key combinations throughout the workday.\n\nOn the other side, Lower RSI-prevention emphasis than the dedicated ergonomic top pick.",
     "specs": [
       "Genuine programmable macro keys for IDE shortcuts",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 9,553 Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "On the other side, Wired-only, no wireless flexibility for buyers wanting that.",
     "specs": [
       "Split layout for RSI prevention",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 219 Amazon ratings",
     "reviews": "219 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41nJBsy2cuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3PCSK8B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3PCSK8B",
     "description": "A solid rating with a cushioned wrist rest, relevant to this profession's multi-monitor and multi-device workflow common among programmers switching between a laptop and desktop, or multiple monitors, throughout the workday.\n\nOn the other side, No programmable macro keys for IDE-specific shortcuts.",
     "specs": [
       "Split layout with cushioned wrist rest",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,047 Amazon ratings",
     "reviews": "1,047 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31hUfgJWI9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z7J4KV3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z7J4KV3",
     "description": "The highest average rating in this guide, this mechanical TKL keyboard offers consistent tactile feedback well suited to a programmer's high daily volume of rapid, repetitive keystrokes across a full workday.\n\nOn the other side, No programmable macro keys for IDE-specific shortcuts.",
     "specs": [
       "Genuine mechanical switches, TKL layout",

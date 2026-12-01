@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "Dell 27 Monitor S2725QC is the top pick in this comparison. The improved comfortview plus reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nThe gap between this and Dell UltraSharp U2725QE 27-Inch 4K UHD IPS Black Monitor isn't in the essentials, it shows up in immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Low blue light",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412S4A7Rd0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F18Q2GPN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F18Q2GPN",
     "description": "Dell UltraSharp U2725QE 27-Inch 4K UHD IPS Black Monitor is a strong alternative worth comparing directly against the top pick. 5 for professional color accuracy. 120Hz refresh rate and 5ms response time: smooth, fluid motion with reduced blur for fast-paced workflows and seamless multitasking across multiple applications.\n\nAgainst Dell 27 Monitor S2725QC, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K uhd ips black display with factory calibration",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+tO6rTBBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD1LMWH3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD1LMWH3",
     "description": "Dell 27 Plus QHD Monitor is a strong alternative worth comparing directly against the top pick. The qhd resolution and 1500:1 contrast ratio bring astounding depth and vivid detail, while a 144hz refresh rate and 1ms moving picture response time (mprt) deliver a smooth, tear-free viewing experience. Immerse yourself in sound with integrated dual 3w speakers delivering a wider range of frequencies.\n\nThe gap between this and Dell 27 Monitor S2725QC isn't in the essentials, it shows up in prioritize visual comfort with this 4-star tüv-certified display.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Qhd resolution and 1500:1 contrast ratio bring astounding depth and vivid detail",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oTaXgx2fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1H325FN",
     "description": "Dell 34 Monitor S3425DW is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. Enjoy vibrant, true-to-life colors with 99% srgb and 95% dci-p3 coverage.\n\nDell 27 Monitor S2725QC is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+t0btLpwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDCLPZC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDCLPZC6",
     "description": "5-Inch 16:9 Black LED HDR Monitor is a strong alternative worth comparing directly against the top pick. Experience stunning clarity on the 32\" 4K uhd (3840 x 2160) LED display, bringing your content to life with detail and vibrant colors for enhanced productivity. Benefit from the integrated thunderbolt hub, offering versatile connectivity options for peripherals and devices, streamlining your workspace and boosting efficiency.\n\nDell 27 Monitor S2725QC is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience stunning clarity on the 32\" 4K uhd (3840 x 2160) LED",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SbxAKmfsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8SR4C9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8SR4C9M",
     "description": "Dell UltraSharp 32 Thunderbolt Hub Monitor is the priciest pick in this lineup. See your ideas exactly as you imagined. Spread your code, terminal, and browser across a crisp 4K workspace, and switch between two machines, like a personal laptop and a work device, using a single keyboard and mouse with built-in kvm.\n\nHeld up against Dell 27 Monitor S2725QC, both cover the basics equally well, what actually separates them is a refined light ash finish and a near-borderless screen bring a clean, premium look to any space.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For creators",

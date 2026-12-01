@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412StMz8aqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2LK5L7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2LK5L7T",
     "description": "Fan for Bedroom, Desk Fans, Air Circulator Fan with Remote is the top pick in this comparison. 2 m/s for an exceptionally strong blowing effect. 100 Adjustable speed levels for diverse needs.\n\nPREPARE Oscillating Air Circulator Fan for Bedroom with Remote, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "High-power airflow & omnidirectional oscillation",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DvHBLaMrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4MG3497?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4MG3497",
     "description": "PREPARE Oscillating Air Circulator Fan for Bedroom with Remote is a strong alternative worth comparing directly against the top pick. Features include 3-speed normal mode (low/medium/high), sleep mode, 12h timer, 70° oscillation, 100° adjustable tilt, child lock, light on/off, and beep on/off.\n\nHeld up against Fan for Bedroom, Desk Fans, Air Circulator Fan with Remote, both cover the basics equally well, what actually separates them is 70° Auto-oscillation with 100° adjustable vertical tilt for better whole-room airflow.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Deep-pitch blades and an efficient comfortdrive dc motor deliver up to 900 CFM",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OuIx1R20L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRD3SJP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRD3SJP3",
     "description": "DREO Fan for Bedroom is a strong alternative worth comparing directly against the top pick. Powered by turbosilent and a unique airfoil design, this air circulator fan blasts cool air up to 65ft away with a strong 750 CFM airflow, delivering cool air for your whole room, regardless of the size. Enjoy uninterrupted refreshing air in every indoor corner, from your bedroom to your office.\n\nSet next to Fan for Bedroom, Desk Fans, Air Circulator Fan with Remote, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Cool anywhere you go",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41viiTi37qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJS2P64K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJS2P64K",
     "description": "Incihic Desk Fan Air Circulator Fan Powerful Airflow 100-Speed Digital Display is a strong alternative worth comparing directly against the top pick. Experience true customization with 100 precise speed settings, from a silent whisper to a powerful jet stream. Built-in rechargeable battery provides up to 10 hours of continuous use on a single charge (low speed).\n\nAgainst Fan for Bedroom, Desk Fans, Air Circulator Fan with Remote, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Experience true customization with 100 precise speed settings",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DDI+JvQoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GH7X9FGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GH7X9FGS",
     "description": "Levoit Tower Fan for Bedroom is a strong alternative worth comparing directly against the top pick. With an efficient dc motor and vortexair technology, this fan produces high-performance airflow and a strong, focused breeze for consistent comfort. Our upgraded dc motor maintains low noise output, from 20 to 43db across all speed levels, with optional sound and display-off functions, creating a peaceful environment for work, rest, or distraction-free sleep.\n\nSide by side with Fan for Bedroom, Desk Fans, Air Circulator Fan with Remote, the real difference worth noting is with 5 fan speeds and an additional turbo speed, this fan delivers personalized comfort.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Comfort without compromise",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Gwt09iinL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4MPDLT3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4MPDLT3",
     "description": "DREO Smart Fan for Bedroom is the top-tier pick in this comparison. Turbowind tech ensures whole-room circulation, delivers up to 950 CFM airflow and sends air up to 85 ft, cooling room in 1 min, ideal for home or office(turbopolytm table fan 565s). 3D auto oscillation: featuring 90° vertical & horizontal oscillation, this fan circulates air throughout the whole-room, leaving no-heat spots, only cool comfort.\n\nChoose from 6 airflow modes and 9 speed settings to match any season and personalize comfort, which is the main thing that distinguishes this pick from Fan for Bedroom, Desk Fans, Air Circulator Fan with Remote.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Whole-room airflow power",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vRptokl1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2KH62V1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2KH62V1",
     "description": "Small Desk Fan, VEMONT USB Table Fan, 5000mAh Rechargeable Battery Fan, 180°Tilt is the best-value option in this roundup, priced lowest without a real capability gap. The stand of this fan for desk is 180 ° adjustable, not only on the desktop, but also can be used as a hanging fan, you can adjust to any suitable angle you want. This rechargeable fan with built-in upgraded 5000mah battery, long working time for 4-11hours, best fan for outdoor activities such as camping and traveling.\n\nFan for Bedroom, Desk Fans, Air Circulator Fan with Remote is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Stand of this fan for desk is 180 °",

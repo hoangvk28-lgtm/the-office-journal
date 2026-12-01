@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "436 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31a33qlUGuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLV9GG54?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLV9GG54",
     "description": "2 Gen2x2, a fast rating for a compact budget drive.\n\nThe only verified 512GB drive in our research pool. On price, it comes in below SSK Portable SSD 1TB External Solid State Hard Drive USB C Up to 1050MB/s, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 512GB may feel tight for larger media libraries.",
     "specs": [
       "512GB capacity (verified)",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "3,542 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PngdJb7FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8",
     "description": "SSK's Portable SSD is actually 1TB rather than 512GB, included here as a direct price comparison point, rated up to 1050MB/s over USB-C.\n\n2 Gen 2 speed rating. On the other side, No official IP rating.",
     "specs": [
       "1TB capacity (not 512GB, included for comparison)",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "10,968 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-T4nAAufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY",
     "description": "On the other side, No official IP rating.",
     "specs": [
       "1TB capacity (not 512GB, included for comparison)",

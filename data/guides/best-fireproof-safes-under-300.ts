@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vwOEUg7fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005P12F2K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005P12F2K",
     "description": "23 cu ft safe uses a dial combination rather than digital keypad, avoiding battery dependency entirely.\n\nFour live-locking bolts, steel construction, a pry-resistant hinge bar, and bolt-down hardware secure the interior, and SentrySafe backs it with a genuine fire/water damage replacement warranty, a meaningful protection beyond the rating itself.",
     "specs": [
       "1.23 cu ft, 86 lbs, UL 1hr at 1700°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BauXQBkfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUH94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUH94",
     "description": "UL Classified for a full hour at 1700°F, this SentrySafe lets you set your own combination directly on the keypad rather than a factory-preset code, at a substantial 85 lb weight backed by 4 live-locking bolts and a pry-resistant hinge bar.\n\n23 cu ft interior into distinct zones, useful for separating documents from smaller items rather than one open cavity.",
     "specs": [
       "1.23 cu ft, 85 lbs, UL 1hr at 1700°F",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gfxh9Tn1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLLZ9Q21?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLLZ9Q21",
     "description": "2\" diameter) gives this genuine pry resistance, backed by a separate bundled fireproof/waterproof document bag for double protection of small items.\n\nA dual alarm system triggers a 70-decibel alert after three wrong passcode attempts or a forceful breach, and 2 removable shelves plus built-in hooks organize the interior, with an LED sensor light and custom carpet lining for scratch protection.",
     "specs": [
       "2.0 cu ft, 4x 1.2in live-locking bolts",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jt-xTGAWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT",
     "description": "98\" locking bolts and concealed anti-pry hinges backing a 27 lb steel body.\n\nThree unlock methods (keypad, 2 backup keys, external battery box) prevent lockout, and pre-drilled anchoring holes with included fireproof sealing plugs let you mount it while preserving fire-resistant performance when not anchored.",
     "specs": [
       "2.0 cu ft, UL standard, SGS-certified",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VlfIIUXkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58",
     "description": "77-inch door and four 1-inch live-locking bolts.\n\nAn external hinge design keeps hinge hardware outside the storage chamber while a recessed inner hinge-side structure keeps the door secured even if the outer hinge is attacked, a specific dual-layer hinge security approach. TIGERKING backs it with a 1-year warranty and fire-damage replacement support.",
     "specs": [
       "3.47 cu ft, 81.9 lbs, UL 72 standard tested",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v+2qgCkGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1LWZ1X6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1LWZ1X6",
     "description": "4 cu ft capacity, sized specifically for documents, passports, cash, jewelry, and digital media together.\n\nThree ways to unlock (programmable keypad, 2 emergency keys, or external battery box) prevent lockout scenarios, and an alarm system with silent mode plus wall/floor anchoring holes round out the security features.",
     "specs": [
       "3.4 cu ft, 53mm reinforced door",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-pqdzkxAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLGL8XSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLGL8XSY",
     "description": "Tested to 1800°F for a genuine 60 minutes, this safe uses a traditional mechanical key lock with no batteries, passcodes, or electronic components at all, a deliberate simplicity choice for buyers wanting zero digital dependency.\n\nA soft patented interior lining protects delicate items from scratches and light moisture, and three removable shelves organize the substantial interior, with factory-drilled mounting holes and included fire-resistant hole covers for unused openings.",
     "specs": [
       "60 min at 1800°F, mechanical key lock only",

@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BFsQhCixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDXRKXCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDXRKXCN",
     "description": "This box's lockable lid is specifically designed with families in mind, keeping sensitive files, medical records, or homework safe from little hands and curious pets, a genuine safety consideration the picks in lower price tiers don't specifically address. Its BPA-free, formaldehyde-free plastic construction means zero chemical smell, making it safe for nurseries and bedrooms.\n\nIts rounded corners prevent accidental bumps and scrapes, and tool-free assembly takes just seconds by snapping interlocking panels together, no screws or drills required. The stackable design lets you build a modular storage tower without consuming extra floor space, and it's available in classic black, white, clear, or blush pink to match different decor styles.\n\nBest for buyers who specifically want a family-safe lockable design with rounded corners and tool-free setup.",
     "specs": [
       "Lockable lid, BPA-free formaldehyde-free plastic",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xiANpUwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTWYT23D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTWYT23D",
     "description": "50 per unit when split across the pair. Each box features a hinged lid, built-in rails for hanging file folders, and an organizer tray in the lid for small supplies.\n\n7 inches per unit, the sizing matches the single-unit Staples Portable Storage Tote from the lower price tier, just doubled in quantity.\n\nBest for buyers who need two file boxes, whether for two workstations or as a backup, at a lower combined cost than buying two separately.",
     "specs": [
       "2 complete totes included, hinged lid each",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B-HMGRDtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077FL72GQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077FL72GQ",
     "description": "This box's durable plastic construction specifically features reinforced corners for added strength, a genuine durability upgrade over a standard uniform-thickness plastic shell, from Bankers Box, a name with long-standing recognition in the office storage category. Its modular design offers easy stackability, and built-in hanging rails keep both letter and legal size files organized and accessible.\n\nIts comfortable handle eases lifting even when fully loaded, and the latching lid ensures secure transport without contents shifting or spilling, backed by TAA compliance for institutional or government purchasing requirements.\n\nBest for buyers who want reinforced corner durability from a recognized office storage brand.",
     "specs": [
       "Reinforced corners, letter and legal compatible",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nhcXutOOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001P5GFNK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001P5GFNK",
     "description": "This box remains the budget anchor in this comparison, with a supply compartment built into its snap-tight lid for easy access to small items without opening the main compartment. Its lid design accepts a padlock for those who want added security without paying for a fully engineered lockable lid mechanism.\n\nIts large handle makes carrying easy, and the design specifically emphasizes easy transport from place to place, whether between rooms at home or between office locations, at the lowest price in this comparison.\n\nBest for buyers who want basic padlock compatibility and a supply compartment at the lowest price in this comparison.",
     "specs": [
       "Supply compartment in snap-tight lid",

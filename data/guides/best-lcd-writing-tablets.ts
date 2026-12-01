@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/410AHQcKwvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG",
     "description": "A 10 inch screen with a PU protective cover, sized well for everyday notes, reminders, and quick sketches at a desk without taking up much space.\n\n5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday for one main reason. Practical 10 inch size for everyday notes and sketches. 5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Cover adds slight bulk versus a bare screen.",
     "specs": [
       "10 inch LCD screen",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41t9uG0evoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6",
     "description": "5 inch full-screen design with a Hall switch, larger than most adult-marketed models in this pool and appropriate for longer to-do lists or basic sketching.\n\n5 inch screen for more writing room.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "11.5 inch full-screen display",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nX4myeBUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O",
     "description": "Built-in magnets and a kickstand make this the rare model that mounts to a fridge or metal surface and stands upright on a desk without extra accessories.\n\n5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday.\n\nOn the other side, Pink color option may not suit all buyers.",
     "specs": [
       "8.5 inch LCD screen",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41sZmZ8Lh2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMD367HJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMD367HJ",
     "description": "5 inches this is the smallest screen in this roundup, pocketable for jotting a quick reminder or phone number rather than sustained writing.\n\nThe real tradeoff against that pick: Limited writing space for longer notes.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "6.5 inch mini screen",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41O05nK72nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNKJ4SL8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNKJ4SL8",
     "description": "5 inch options, a reasonable middle ground for most desk use.\n\n5 Inch Full Screen Mini Digital Notepad Reusable Small Writing Pad with Hall Switch and Cover Case Portable Use for Office Study Teaching.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "9.5 inch LCD screen",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41PP1beSBsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ",
     "description": "A 12 inch bezel-free screen that charges over USB Type-C rather than relying on a replaceable coin-cell battery, a genuine convenience for buyers who prefer not to keep spare batteries around.\n\nOn the other side, Larger size is less pocketable.",
     "specs": [
       "12 inch bezel-free screen",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41wEeIwx-TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFMNCYT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFMNCYT2",
     "description": "A 16 inch screen, among the largest available in this category, sold as a 2-pack that works well for a household wanting one for the kitchen and one for a home office.\n\nThe real tradeoff against that pick: Takes up significant desk or wall space.\n\nOn the other side, Less portable than smaller screens.",
     "specs": [
       "16 inch large LCD screen",

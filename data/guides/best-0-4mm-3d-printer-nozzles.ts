@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FgkhnLKwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9LYZSKC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9LYZSKC",
     "description": "4MM is the strongest all-around choice here. It is convenient for you to replace them in time to achieve high-quality printing. 4 mm brass nozzles*25, nozzle cleaning needles*10, hexagon wrench*1, stainless steel tweezers*1, and a storage box.\n\n4mm is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "solid build - 25 pcs high-quality brass nozzles, good abrasion resistance",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a7hf62CLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D227ZWBZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D227ZWBZ",
     "description": "4mm is a strong alternative worth comparing directly against the top pick.\n\n4MM is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "16Pcs 3D printer nozzles mk8 extruder nozzles 0.4mm",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5105jLZORFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089ZY11DD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089ZY11DD",
     "description": "4mm MK8 3D Printer Nozzles is a strong alternative worth comparing directly against the top pick. 75 mm 3D printer filaments, but also can print filaments of carbon fiber, fiberglass, etc. 02 mm, provide you an accurate and smooth extrusion.\n\n4MM is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Durable material",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IzOKzHsvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHBQKLV8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHBQKLV8",
     "description": "4mm A1 Mini/A1/A2L Hotend Kit Hardened Steel Nozzle for Bambu Lab is the top-tier pick in this comparison. Engineered with a precision-machined nozzle, this a1 mini hot end ensures ultra-smooth and stable filament extrusion. Made from premium hardened steel, this a2l nozzle is built to withstand the most abrasive filaments.\n\n4MM, both cover the basics equally well, what actually separates them is the a1 mini hotend operates reliably at high extrusion temperatures (up to 350°c).\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Precision & consistency",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bedwO54eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLKY3SQ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLKY3SQ9",
     "description": "4MM, 20Pcs Brass Hotend Nozzles with 16Pcs 3D Printer Nozzle is a strong alternative worth comparing directly against the top pick.\n\n4MM, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "solid build - 20 pcs 0.4 mm 3D printer nozzles are made of high-quality brass material",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bDpJK49jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDQV336V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDQV336V",
     "description": "40Pcs 3D Printer Nozzle Cleaning Kit is a strong alternative worth comparing directly against the top pick. Includes 40 premium 3D printer nozzle cleaning needles neatly stored in 2 bottles (20 per bottle), offering organized storage for easy access and long-term use. 02\") 3D printer nozzle cleaner needles ensure wide compatibility with most 3D printers, effectively clearing nozzles of small printers for improved printing quality​.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Bulk 40-piece kit",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-6tp4R85L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C2439BH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C2439BH",
     "description": "GOVO T4 Badge Holder/Wallet is our overall pick in this lineup. The holder’s body and screen are made from 2mm thick polycarbonate and secured by steel fasteners. The only badge holder equipped with steel wire spring that holds cards well, whether loaded with 1 or 4 cards.\n\nAluminum Badge Holder with Detachable Neck Lanyard/Strap for ID Card lands in a similar spot overall, but the deciding factor between the two is clip is made from manganese steel, stronger than standard steel.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Durable and light weight",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31etI4eyV4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDB32FH4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDB32FH4",
     "description": "Aluminum Badge Holder with Detachable Neck Lanyard/Strap for ID Card is a strong alternative worth comparing directly against the top pick. Vertical aluminum alloy badge holder, 2 PVC slices and 1 nylon neck lanyard with connection clip. 43\" inch full round length.\n\nSet next to GOVO T4 Badge Holder/Wallet, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Vertical aluminum alloy badge holder",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51x3oZ7+faL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBK97GZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBK97GZS",
     "description": "30Pcs Metal Badge Clips with Clear PVC Straps is the most affordable pick here that still clears the capability floor for this category. Made of high quality metal and PVC material. Metal clips measure 1\" x 3/8\" (l x w) and straps are 2 3/4\" x 1/2\" (l x w).\n\nGOVO T4 Badge Holder/Wallet covers similar ground, though tight springs, durable PVC straps, and a stable button disc keep fingers safe is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "High quality materials",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410kFfMpkWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LGB1GYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LGB1GYJ",
     "description": "Aluminum GOVO Badge Holder/Wallet_ Durable ID Card Holder with Metal Clip is a strong alternative worth comparing directly against the top pick. The holder’s main body is milled from one piece of aluminum making it durable, light weight, water resistant and sweat resistant. The first and only badge holder with a metal clip allow you to carry your id on your belt, pocket, key chain, backpack or a lanyard.\n\nHeld up against GOVO T4 Badge Holder/Wallet, both cover the basics equally well, what actually separates them is it holds cards well no matter it is loaded with 1 card or 4 cards.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Holder’s main body is milled from one piece of aluminum making it durable",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-z6QYn0zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3VLVMYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3VLVMYQ",
     "description": "Oaridey ID Badge Holder with Metal Clip is a strong alternative worth comparing directly against the top pick. The cool and stylish oaridey carbon fiber id badge holder is built with military-spec PC and a manganese steel clip. This id card holder features embedded silicone grains that grip the card sides and an internal metal spring that locks the card itself in place.\n\nThis id badge holder is engineered for efficiency, which is the main thing that distinguishes this pick from GOVO T4 Badge Holder/Wallet.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Military-grade durability",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rWKQmicIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X52C1C8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X52C1C8",
     "description": "GOVO T4 Badge Holder No-Clip Version is a strong alternative worth comparing directly against the top pick. The eyelet for connecting to lanyard or carabiner is made from manganese steel making it strong and durable. It holds cards well no matter it is loaded with 1 card or 4 cards.\n\nGOVO T4 Badge Holder/Wallet covers similar ground, though the govo t4 can be used as a wallet thanks to its’ 4 cards capacity is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Of govo t4 badge holder",

@@ -49,7 +49,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "2,413",
     imageUrl: "https://m.media-amazon.com/images/I/41dA5efQgvL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DDXPGY2V?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DDXPGY2V",
     description:
       "The Furnulem pairs a 2-tier bookshelf headboard with app or remote-controlled RGB LED lighting spanning over 60,000 colors, plus 2 AC outlets and 2 USB ports built right into the frame. 16 inches of underbed clearance, roomy enough for a robot vacuum to pass through.\n\n2-tier bookshelf plus built-in LED and charging.",
     specs: [
@@ -81,7 +81,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "3,031",
     imageUrl: "https://m.media-amazon.com/images/I/51+E7+NGexL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0D9Q5JRHP?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0D9Q5JRHP",
     description:
       "This second Furnulem model adds 2 underbed drawers to the same 2-tier bookshelf headboard formula, giving you enclosed storage in addition to open shelf space, all at a lower price than the LED-only version above. RGB LED lighting still covers 60,000+ colors with music or microphone sync modes, and a mute sponge bar keeps the drawers gliding open and closed nearly silently.\n\nWith the most reviews of any pick in this list at over 3,000, it's a heavily proven option. 6 inches of clearance under the drawers.",
     specs: [
@@ -113,7 +113,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "9,601",
     imageUrl: "https://m.media-amazon.com/images/I/51kC6dvWYLL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0B9XM2N74?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0B9XM2N74",
     description:
       "The LIKIMIO is a King-size vintage wood shelf headboard paired with a grey upholstered lower panel, standing out visually with distinctive angle-iron legs instead of the boxier metal frames on most other picks here. Built-in charging includes 2 AC outlets and a USB port, and the frame includes integrated cable management to keep cords tidy.\n\n4-inch underbed clearance works well for flat storage bins.",
     specs: [
@@ -145,7 +145,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "355",
     imageUrl: "https://m.media-amazon.com/images/I/41e2P1GnluL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FYQJJZ3Z?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FYQJJZ3Z",
     description:
       "The OLEVS packs the most charging ports of any King-size pick in this list, 2 USB-A ports, 1 USB-C port, and 2 AC outlets, effectively turning the headboard into a bedroom command center. It's also rated to hold 1,000 lbs, well above the 700-800 lb range typical of most Queen frames here.\n\nA 2-tier upholstered shelf headboard with app-controlled RGB LED lighting rounds out the feature set, and commercial-grade metal slats are built to handle the added weight and width of a King mattress without sagging over time.",
     specs: [
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     rating: "4.1",
     reviews: "4,710",
     imageUrl: "https://m.media-amazon.com/images/I/41YZCzk7GxL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CKQSJ333?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CKQSJ333",
     description:
       "The Lifezone is the most full-featured pick in this list, combining a 2-tier bookshelf headboard with 4 sliding underbed drawers, giving you more distinct storage zones than any other bed frame here. App or remote-controlled RGB LED lighting runs along the frame, and charging covers 2 AC outlets, 1 USB port, and 1 Type-C port.\n\nEleven metal support rods back the mattress instead of standard wood slats for added durability, and the industrial vintage brown finish, held up by 9 sturdy metal legs, stands out from the more neutral tones on other picks in this guide.\n\nBuilt-in charging and RGB LED lighting.",
     specs: [
@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     rating: "Check current rating on Amazon",
     reviews: "New listing, check reviews on Amazon",
     imageUrl: "https://m.media-amazon.com/images/I/41ulDfV6t3L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0GT178F5J?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GT178F5J",
     description:
       "The AMERLIFE stands out visually with a farmhouse bookcase headboard paired with sliding barn doors over part of the shelving, a distressed dark oak finish, and a tall footboard that gives it more presence than any other frame in this list. Charging includes 1 USB port, 1 Type-C port, and 2 ETL-certified AC outlets built into the headboard.\n\nRated to hold between 800 and 1,000 lbs depending on configuration, it's built for durability alongside its statement design. As a newer listing, it doesn't yet have an established review history, so it's worth checking current ratings on Amazon before buying.",
     specs: [
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "681",
     imageUrl: "https://m.media-amazon.com/images/I/41VHQEnGazL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DT9RMG8N?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DT9RMG8N",
     description:
       "The Yaheetech leans upscale with a velvet tufted wingback bookshelf headboard featuring vertical tufted stripe detailing, a noticeably softer and more furniture-like look than the metal-frame storage beds elsewhere in this list. It still includes 2 AC outlets and 2 USB ports for charging, plus an open shelf built into the headboard for books or a lamp.\n\nAn 800 lb weight capacity platform rests on 12 slats and 8 legs, with 6 inches of underbed clearance that leaves enough room for a robot vacuum to pass through. For anyone who wants a bookshelf bed frame that reads more like a boutique hotel headboard than a utilitarian storage unit, this is the pick.\n\nVelvet tufted wingback with vertical stripe detailing.",
     specs: [
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     rating: "4.8",
     reviews: "47",
     imageUrl: "https://m.media-amazon.com/images/I/41qodPOxrxL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0H4LFRLMK?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0H4LFRLMK",
     description:
       "8 stars, pairing a headboard storage shelf with 2 silent-caster underbed drawers, quieter than the drawers on most other picks here. App or remote-controlled RGB LED lighting spans over 60,000 colors, and charging covers 2 AC outlets, 2 USB ports, and 1 USB-C port, tied for the most in this guide.\n\nThe 800 lb capacity platform runs on metal slats with 10 inches of underbed clearance, and the grey upholstered finish gives it a softer look than the metal-frame-only picks. With a smaller review sample so far, it's a newer but very well-reviewed option.",
     specs: [

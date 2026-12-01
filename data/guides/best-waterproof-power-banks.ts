@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gULKnEAAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BX364B54?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BX364B54",
     "description": "NESTOUT Rugged Power Bank is the top pick in this comparison. Our nestout outdoor series won the prestigious if design gold award, given to the products that exemplifies innovation, coherent design, and keen attention to detail. All nestout batteries come equipped with fast-charging USB-C ports with USB power delivery to quickly charge electronic devices like phones, earbuds, tablets, and more.\n\nAgainst aswayke 20,000mAh Rugged Power Bank with Fast Charge USB-C PD, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Nestout outdoor series won the prestigious if design gold award",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Mhy3H+o-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX35TL2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX35TL2X",
     "description": "Aswayke 20,000mAh Rugged Power Bank with Fast Charge USB-C PD is a strong alternative worth comparing directly against the top pick. Aswayke 20,000mAh rugged power bank, a reliable battery pack, delivers 5 full charges for iphone or other small devices effortlessly. See remaining battery % (0-100%), input current (ma while charging), and output current (ma when powering devices).\n\nAgainst NESTOUT Rugged Power Bank, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Aswayke 20,000mAh rugged power bank, a reliable battery pack",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K-32GkXhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH1RRFYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH1RRFYQ",
     "description": "Solar Charger Power Bank 20000mAh Portable Charger with 4 Built-in Cables is the most affordable pick here that still clears the capability floor for this category. This 20000mAh solar power bank uses an advanced aviation-grade smart chip to help protect battery health and support 1,500+ recharge cycles, while UL, fcc, ce, and rohs certifications add trusted safety. With ip65 waterproof, dustproof, and shockproof protection, this portable solar charger is built to handle rain, dirt, bumps, and active outdoor use.\n\nSet next to NESTOUT Rugged Power Bank, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Durable power for everyday and outdoor use",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FO3FenTyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FDXDB3W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FDXDB3W",
     "description": "BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones is a strong alternative worth comparing directly against the top pick. With over 10 years of experience in solar power banks, blavor has already gained the favor and trust of millions of global users. Leading USB c input output tech and wireless: the latest upgrade includes a USB-C output with 20w fast charging capability, which can charge your iphone 15 to 65% in just 30 minutes, and zero damage to your devices.\n\nThe outer case is made of flame-retardant ABS and PC materials, a detail worth checking closely before choosing between this and NESTOUT Rugged Power Bank.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Brand-oriented and outdoor charger pro",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wxAbiFjzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZKC271F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZKC271F",
     "description": "BLAVOR Portable Power Bank 15000mAh is a strong alternative worth comparing directly against the top pick. Durable lifepo4 battery for long-lasting use: blavor rugged power bank features advanced lifepo4 (lfp) batteries with 3,500+ charge cycles, 3x the lifespan of standard lithium-ion batteries. This compact charger cleverly integrates a USB-C to USB-C cable into its lanyard.\n\nSet next to NESTOUT Rugged Power Bank, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Durable lifepo4 battery for long-lasting use",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51z+744Is-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMK4GR8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMK4GR8Z",
     "description": "Nitecore NB Plus 10000mAh Power Bank IPX7 Waterproof Lightweight is a strong alternative worth comparing directly against the top pick. The nb plus features a built-in 10,000mAh high density and high capacity li-ion battery with a high energy density of up to 300mwh/g.\n\nHeld up against NESTOUT Rugged Power Bank, both cover the basics equally well, what actually separates them is the nb plus is ipx7 rated.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Nb plus, waterproof competition-grade energy bar, provides a capacity of 10000mAh with a max 22.5w output",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GzG-D9AsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GBWR19SB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GBWR19SB",
     "description": "FLEXTAILGEAR 10000mAh Power Bank is a strong alternative worth comparing directly against the top pick. 39in thin, this ultralight power bank is smaller than most smartphones. More than a basic power bank 10000mAh, it features two intelligent modes.\n\nSet next to NESTOUT Rugged Power Bank, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Ultra-light 22.5w fast charging: weighing just 5.1oz and only 0.39in thin",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-cH+IrGmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4Z7VJ43?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4Z7VJ43",
     "description": "BLAVOR Solar Power Bank 20000mAh is a strong alternative worth comparing directly against the top pick. Simultaneously charge 6 devices: the blavor solar charger is your ultimate charging solution! Say goodbye to low battery anxiety!\n\nYour device's safety is our top priority, a detail worth checking closely before choosing between this and NESTOUT Rugged Power Bank.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Simultaneously charge 6 devices",

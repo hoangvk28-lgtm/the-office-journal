@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51taeRRFx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648",
     "description": "Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference is the strongest all-around choice here. 2025New upgraded ring light, using a new design concept. The evershop small ring light features a USB-powered design, excluding batteries, and can be used with PC/laptop/mobile power/charging plug, making it plug and play.\n\n2\" Desk Ring Light with Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "New adjustable multifunctional stand",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tRSTCx7ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9KZXWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9KZXWR",
     "description": "2\" Desk Ring Light with Stand is a strong alternative worth comparing directly against the top pick. 42in, this desk lighting makes your workspace or webcam setup optimal coverage. 180° Adjustable light head -ring light for laptop with lighting head can 180° adjust angle, like top-down easy to use for video recording, live streaming, reading, baking etc.\n\nEvershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference covers similar ground, though packing list -1*ring light for desk with metal c-clamp, 1*adapter is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Soft & uniform desk lamps for office -weilisi full-screen",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A4zdsn9bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV",
     "description": "Video Conference Lighting Kit is a strong alternative worth comparing directly against the top pick. Acmezing video conference light has 5 color temperature: warm warm, warm white, natural white, daylight, cold white, adjustable range is 3200k to 6500k. The zoom light adopts ring design to produce a soft, pleasing light that helps to smooth shadows and hide skin imperfections.\n\nThe USB charging cable brings us more power options, a detail worth checking closely before choosing between this and Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Acmezing video conference light has 5 color temperature: warm warm",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41otloNJCyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCSHSSFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCSHSSFF",
     "description": "NEEWER Basic 5\" Ring Light for Video Conference Lighting is a strong alternative worth comparing directly against the top pick. These products offer basic functions and designs that meet the essential needs of most customers, while avoiding the high costs associated with over-design and the use of premium materials. 5m, 3000k-6000k color temperature, cri>97.\n\nEvershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference lands in a similar spot overall, but the deciding factor between the two is the LED ring light with the clip (not recommended used on smartphones) offers 170° tilt.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Neewer basics series",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zZNaGvk2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGXYDNR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGXYDNR5",
     "description": "LitONES Ring Light for Laptop is a strong alternative worth comparing directly against the top pick. Tired of looking washed out or shiny on video calls? 50 Easy combinations: no more guessing.\n\nEvershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Tired of looking washed out or shiny on video calls",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tPr8wi2oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLNFNCQ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLNFNCQ5",
     "description": "GARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp is the best-value option in this roundup, priced lowest without a real capability gap. 2-inch extended LED desk lamp that lights your entire setup. No need to occupy your socket, this small lamp for desk with a long 50-inch USB power cord can be easily powered up from your computer, desktop, laptop, power bank, wall adapter, and more.\n\nAgainst Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Extra-wide illumination for full desk coverage",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21ZCgx+xmkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097QZGRCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097QZGRCQ",
     "description": "Logitech for Creators Litra Glow Premium LED Streaming Light is the priciest pick in this lineup. Logitech’s truesoft technology delivers balanced, full-spectrum LED light with cinematic color accuracy and optimal lighting for video conferencing or zoom meetings. Litra glow's frameless diffuser radiates wide, soft light that flatters the subject and eliminates harsh shadows in any setting, providing flawless webcam lighting.\n\nEvershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Natural skin tones, radiant look",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419qsmuWFCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LK1GRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LK1GRQ",
     "description": "InnoGear Ring Light with Stand for Desk Computer 60 LED Streaming Lighting is a strong alternative worth comparing directly against the top pick. For optimal and consistent performance, power this USB selfie ring light with a 5v/2a+ adapter or power bank - not a laptop USB port (typically 5v/1a). Unlike rigid ring lights, this on-camera light offers unmatched flexibility with 170° tilt and 360° rotation.\n\nEvershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "For optimal and consistent performance",

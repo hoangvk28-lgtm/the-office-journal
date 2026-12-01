@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51m8DcjqrzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QXJN1RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QXJN1RK",
     "description": "\"Slim\" appears directly in this product's own name, and its 2-fan design keeps the profile thin for laptop bag storage. Blue LED fans and a metal mesh surface handle cooling without adding meaningful bulk.\n\nOn price, it comes in below TECKNET Laptop Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, USB-An only.",
     "specs": [
       "Explicitly slim design",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Also explicitly named slim, this pad's 3-fan design offers a middle ground, more airflow than the 2-fan Coolertek pick while still maintaining a thin profile. USB-only power avoids carrying a separate adapter.\n\nOn the other side, USB-A cable, Type-C needs an adapter.",
     "specs": [
       "Explicitly slim design",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jbtM+PovL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK",
     "description": "This pad's listing describes itself as thin, portable, and lightweight, and it offers a dual USB-C and USB-A port design, useful for buyers with newer USB-C-only laptops who want a slim option without needing an adapter. Two 110mm fans with an internal channel design concentrate airflow toward the center of the laptop.\n\nOn the other side, Adjustable fan speed via a side switch, not fully automatic.",
     "specs": [
       "Thin, portable design per listing",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51rnNYYdEHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9P7NDJY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9P7NDJY",
     "description": "While not explicitly branded slim, this pad's ABS body and stainless steel mesh keep it reasonably lightweight for its 3-fan, 5-height-setting feature set, a broader range of ergonomic adjustment than the truly slimmest picks offer. Fan noise stays under 40dB per the listing.\n\nThe real tradeoff against that pick: Not explicitly marketed as slim, somewhat bulkier than the top picks.\n\nOn the other side, 12-17 inch range covers a wide size class, less size-specific.",
     "specs": [
       "3 fans, under 40dB stated",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51AWvoaxv7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q34QC74?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q34QC74",
     "description": "This is a color variant of the established havit HV-F2056 line, explicitly stated as slim and portable in its own name. Three ultra-quiet fans handle cooling, and a built-in dual-USB hub lets you connect extra peripherals without occupying your laptop's own ports.\n\n6-17 inch range, not for smaller laptops.",
     "specs": [
       "Explicitly slim portable design",

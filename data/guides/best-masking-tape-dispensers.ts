@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VIVjqabuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N4JHXDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N4JHXDT",
     "description": "ScotchBlue Painters Tape Applicator with 1 Starter Roll (TA3-SB-ESF) is the top pick in this comparison. 41 inch wide x 20 yards), the go-to tool for faster, easier precision paint prep. Painters tape applicator applies painter's tape in one continuous strip, and the sharp blade provides a straight cut.\n\nAgainst Lichamp Desk Tape Dispenser 3in Core for Masking/Painters Tapes, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Scotchblue original multi-surface painter's tape applicator and starter roll",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41inREbpSsS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09231398J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09231398J",
     "description": "Lichamp Desk Tape Dispenser 3in Core for Masking/Painters Tapes is a strong alternative worth comparing directly against the top pick. Lichamp tape dispenser is a handy item that can be placed anywhere. This wonderful item allows you to multi-task while dispensing the required amount of tape.\n\nSet next to ScotchBlue Painters Tape Applicator with 1 Starter Roll (TA3-SB-ESF), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Multi-purpose uses",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LP+3ckPAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z7NRTXV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z7NRTXV",
     "description": "IHOMECOOKER Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) is the most affordable pick here that still clears the capability floor for this category. It can be used to cut most tape andheat resistant tape. The tape can be cut quickly and cleanly.\n\nAgainst ScotchBlue Painters Tape Applicator with 1 Starter Roll (TA3-SB-ESF), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Desktop tape dispenser size",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vuImv7rIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09872S4D7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09872S4D7",
     "description": "Red Heat Tape Dispenser is a strong alternative worth comparing directly against the top pick. With interchangeable 1\" core and 3\" core, use them for small tapes and big tapes at any time.\n\nScotchBlue Painters Tape Applicator with 1 Starter Roll (TA3-SB-ESF) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Desktop tape dispenser",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HV1vlmAvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL1S85KS",
     "description": "Desktop Tape Dispenser Adhesive Roll Holder (Fits 1\" & 3\" Core) with Weighted is a strong alternative worth comparing directly against the top pick. 1\" Core and 3\" core fit both small tapes and also big roll tapes, our desktop tape dispenser is a handy item that can be placed anywhere. The desktop tape dispenser has a high quality blade to cut of the required length of tape easily and quickly.\n\nAgainst ScotchBlue Painters Tape Applicator with 1 Starter Roll (TA3-SB-ESF), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "1\" Core and 3\" core fit both small tapes and also big roll tapes",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31x-TBjXtgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08N6VP51J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08N6VP51J",
     "description": "Lichamp Desktop Tape Dispenser Holder with Large 3 inch Core for Masking is a strong alternative worth comparing directly against the top pick. Lichamp tape dispenser is a handy item that can be placed anywhere. This wonderful item allows you to multi-task while dispensing the required amount of tape.\n\nSet next to ScotchBlue Painters Tape Applicator with 1 Starter Roll (TA3-SB-ESF), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Multi-purpose uses",

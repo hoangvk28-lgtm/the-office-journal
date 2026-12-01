@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31437qSRhOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ4LMLY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ4LMLY8",
     "description": "ViewSonic PA503HD 4000 Lumens 1080p Full HD DLP Projector is the top pick in this comparison. 6 throw ratio; providing professional-grade clarity for any space including offices and classrooms. Clear performance in ambient light: maintain vibrant images with 4,000 ANSI lumens; ensuring presentations and instructional content stay visible in meeting rooms with moderate ambient lighting.\n\nOptoma HD30LV 1080p Full HD Home Projector lands in a similar spot overall, but the deciding factor between the two is designed for fast-paced content: experience smooth action with a 120hz refresh rate and low 16ms input latency; well suited to fluid video playback and high-speed multimedia presentations with minimal delay.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "High-performance full HD projector",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GnmnR3HrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9R2YS44?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9R2YS44",
     "description": "Optoma HD30LV 1080p Full HD Home Projector is a strong alternative worth comparing directly against the top pick. 4,500 lumens for lights on viewing.\n\nViewSonic PA503HD 4000 Lumens 1080p Full HD DLP Projector is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "4,500 lumens for lights on viewing",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zk6XtMYlS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093Q2V436?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093Q2V436",
     "description": "Native 1080P Projector with WiFi 6 and Two-Way Bluetooth is a strong alternative worth comparing directly against the top pick. It supports the ios and android systems. The 2026 upgraded dxyiitoo projector is native 1920x1080p resolution, compatible with 4K.\n\nSide by side with ViewSonic PA503HD 4000 Lumens 1080p Full HD DLP Projector, the real difference worth noting is efficient heat dissipation system of the projector, which greatly reduces fan noise.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "2.4g/5g WiFi & airplay & screen mirroring",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uZzRRz-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMHPCCB",
     "description": "Aurzen Roku TV D1R Smart Portable Outdoor Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. A roku account and internet connection are required for activation (creating an account is free). A simple and fast home screen: enjoy a simple projector interface with intuitive navigation, quick search, and personalized recommendations.\n\nViewSonic PA503HD 4000 Lumens 1080p Full HD DLP Projector lands in a similar spot overall, but the deciding factor between the two is 1080p full HD resolution: enjoy your favorite movies and tv shows in stunning high-definition picture quality for enhanced clarity and detail.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Roku account and internet connection are required",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NwM20d1aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDG3JKQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDG3JKQP",
     "description": "ViewSonic LS740HD 1080P Laser Projector is the priciest pick in this lineup. Instant power and productivity: start your sessions immediately with instant power on and off functionality ; removing the frustration of wait times in fast-paced commercial environments where every minute counts. Optimize your theater or professional setup with secure ceiling mounting; fully compatible with the viewsonic pj-wmk-007 mount for a sleek, stable, and professional finish in any space.\n\nSet next to ViewSonic PA503HD 4000 Lumens 1080p Full HD DLP Projector, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "High brightness fhd laser projector",
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7RR3YC6",
     "description": "YGSKK Mini Projector with Wifi and Bluetooth is the most affordable pick here that still clears the capability floor for this category. This is a projector for iphone. Ygskk projector for bedroom is equipped with three interfaces: HDMI, USB and audio (with an HDMI cable included).\n\nHeld up against ViewSonic PA503HD 4000 Lumens 1080p Full HD DLP Projector, both cover the basics equally well, what actually separates them is this is a model featuring electric focusing function portable projector, its operation is more convenient than other manual focusing functions on the market.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Projector with wi-fi and bluetooth is equipped",
@@ -376,7 +376,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CMLolz7QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0842QPR1Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0842QPR1Z",
     "description": "Optoma HD146X 1080P Full HD Vibrant Home Theater Projector is a strong alternative worth comparing directly against the top pick.\n\nAgainst ViewSonic PA503HD 4000 Lumens 1080p Full HD DLP Projector, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Home cinema experience",
@@ -403,7 +403,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Db8v8cfVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHTFTDCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHTFTDCH",
     "description": "Epson Pro EX9270 Wireless 1080p 3-Chip 3LCD Business Projector is a strong alternative worth comparing directly against the top pick. Image size reaches up to 300 in, 4x the size of a 75 in flat panel; color projector with speaker allows you to level up your zoom video conferencing experience with stunning full HD 1080p resolution. 4,100 lumens of color brightness (idms rated) and 4,100 lumens of white brightness (iso rated)¹; wall projector allows you to display group presentations, spreadsheets and videos, even in well-lit rooms.\n\nThe gap between this and ViewSonic PA503HD 4000 Lumens 1080p Full HD DLP Projector isn't in the essentials, it shows up in epson projector with WiFi allows you to wirelessly stream videos, music, photos and presentations to your projector from your iphone, ipad, or mac², plus screen mirroring with miracast to stream from your windows pc³.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Image size reaches",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31j5yeNAFYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPQ5Y3SP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPQ5Y3SP",
     "description": "Monitoring plus TRIM support, features not every 2TB drive in this range specifies. It's also upfront about the same decimal-versus-binary capacity display gap SSK notes on its smaller drives, stating a 2TB drive typically shows around 1863GB on Windows.\n\nAgainst the fanxiang pick below, the tradeoff is speed, roughly a quarter of fanxiang's rated 2000MB/s, in exchange for a meaningfully lower price at the same 2TB capacity. For buyers whose workflow doesn't require the fastest possible large-file transfers, this represents the best capacity-per-dollar option in this comparison.\n\nBest for buyers who want 2TB of documented, health-monitored storage at the lowest price in this comparison and don't need top-tier transfer speeds.",
     "specs": [
       "2TB capacity, up to 550MB/s",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PUPJ4-ZWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM8VY1RQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM8VY1RQ",
     "description": "2 Gen 2x2, nearly four times the SSK's rated speed for a $7 difference. 6 ounces, with a 2-in-1 data cable covering both Type C-to-C and Type C-to-A connections.\n\nThe listing backs this with a stated 5-year service commitment or 1024TBW (terabytes written) rating, a specific longevity figure most competing listings in this comparison don't provide. For buyers regularly moving large 4K or RAW files, the nearly 4x speed advantage over the SSK pick at essentially the same price makes this the stronger overall value if your files are large enough to benefit.\n\nBest for buyers who regularly transfer large video or RAW photo files and want meaningfully faster real-world speed without paying significantly more than the budget 2TB option.",
     "specs": [
       "2TB capacity, up to 2000MB/s over USB 3.2 Gen 2x2",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-T4nAAufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JNWF58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JNWF58",
     "description": "95, rated at up to 800MB/s with a stated 2-meter drop protection figure and a tough rubber hook for securing it to a belt loop or backpack, a physical carry feature the other picks here don't mention. Sandisk positions it around professional photographer use specifically.\n\nCompared to both the SSK and fanxiang picks, this costs meaningfully more for a rated speed that sits between the two, slower than fanxiang but faster than SSK, making the brand name itself the main differentiator rather than a clear specs advantage in either direction. For buyers specifically wanting Sandisk's track record at 2TB, this is the option, though it isn't the strongest value on paper within this comparison.\n\nBest for buyers who specifically want Sandisk's established brand name at the 2TB tier and value the physical carry hook for attaching to a bag.",
     "specs": [
       "2TB capacity, up to 800MB/s read",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21tLuKTwQpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMJ8Y9WT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMJ8Y9WT",
     "description": "This is the priciest pick in this comparison at the very top of the tier, rated at up to 1050MB/s, slower than the fanxiang pick at a higher price, but it carries the same 256-bit AES encryption software as Lexar's 1TB model, a feature none of the other 2TB picks here include. 5mm, 42g body remains the thinnest and lightest in this comparison even at 2TB.\n\nFor buyers specifically wanting encryption software on a 2TB drive, this is the only option in this comparison that offers it, making the higher price a genuine tradeoff for a specific feature rather than a pure premium on brand name alone.\n\nBest for buyers who specifically need built-in encryption software on a 2TB drive and are willing to pay the top of this tier for that feature.",
     "specs": [
       "2TB capacity, up to 1050MB/s read",

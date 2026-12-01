@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-uaL8x3lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBBB56VS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBBB56VS",
     "description": "Pink Bling Rhinestone Sticky Note Pad Holder is our overall pick in this lineup. Covered in sparkling pink rhinestones, this memo holder adds a glamorous touch to any office or home desk. At 4x4 inches, this sticky note dispenser fits neatly on your desk without taking up too much space.\n\n(18 Pads) Pop Up Sticky Notes 3x3in with 9 Bright Colors for Office is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Bling rhinestone design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415+2KOwH4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBDJRMRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBDJRMRR",
     "description": "(18 Pads) Pop Up Sticky Notes 3x3in with 9 Bright Colors for Office is a strong alternative worth comparing directly against the top pick. 3 In x 3 in, 18 pads/pack, 56 sheets/pad, bulk set. Ultra sticking power, suitable for almost any surface and stick securely and remove cleanly.\n\nWeighing this against Pink Bling Rhinestone Sticky Note Pad Holder, tough sticky notes of 80gsm do not tearing, edge curl and ink bleed ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Original size",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hCKCosuoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPBC4WTG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPBC4WTG",
     "description": "BOSSCASA Acrylic Sticky Note Holder is a strong alternative worth comparing directly against the top pick. With square-shaped design and inside dimensions of l*w*h, it's wide enough to hold all kinds of 3-by-3-inch pad of paper, such as post notes, colorful sticky notes, cube paper or pads. Well suited addition to home, office, school classroom, the acrylic memo holder allows you to find paper fast when needing to capture ideas, exchange info, or write down deadlines.\n\nSet next to Pink Bling Rhinestone Sticky Note Pad Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Self-stick note pad holder",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41asKAHqV1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001TQC0ZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001TQC0ZW",
     "description": "Post-it Super Sticky Dispenser Notes is a strong alternative worth comparing directly against the top pick. Each pack includes 10 pads of 3 in. Post-it super sticky notes offer twice the sticking power of basic sticky notes, ensuring they stay put in your dorm or classroom.\n\nPink Bling Rhinestone Sticky Note Pad Holder covers similar ground, though available in different sizes, with or without lines, to suit all your school and office needs is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Value-packed convenience",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Ou9WOGtkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZBN6J51?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZBN6J51",
     "description": "Eaasty 6 Pcs Teacher Appreciation Gifts Sticky Note Dispenser Bulk is the priciest pick in this lineup.\n\nAgainst Pink Bling Rhinestone Sticky Note Pad Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Value package",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vYTNR51UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1QW9HJL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1QW9HJL",
     "description": "Joyberg 3PCS Monitor Memo Board is the best-value option in this roundup, priced lowest without a real capability gap. 1、Higher quality: our products are made of clear acrylic. 07 inches and fits most computer monitors.\n\nAgainst Pink Bling Rhinestone Sticky Note Pad Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "1、Higher quality",

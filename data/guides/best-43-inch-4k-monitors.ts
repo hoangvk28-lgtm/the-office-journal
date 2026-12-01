@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KEdNyhpdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW1VM62Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW1VM62Y",
     "description": "SAMSUNG 43\" Odyssey Neo G7 Series 4K UHD Smart Gaming Monitor is the strongest all-around choice here. Enjoy your favorite shows and movies through the smart tv apps; take a break from marathon gaming sessions and catch up on must-see streaming content with just a simple wi-fi connection**. 144Hz refresh rate eliminates lag for gameplay with ultra-smooth action; identify enemies with elite precision with a 1ms (mprt) response time, precise mouse movements, and blur-free frames with minimized ghosting*.\n\nAgainst Samsung 43-Inch Class M70H Series, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Quantum matrix technology w/ quantum mini leds create controlled",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ea8qlC-XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GP9FFRMB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GP9FFRMB",
     "description": "Samsung 43-Inch Class M70H Series is a strong alternative worth comparing directly against the top pick. Our advanced processor delivers brighter highlights and deeper blacks, * bringing every detail to life with stunning clarity. Delivers one billion true-to-life colors, powered by advanced color technology and miniled precision.\n\nSAMSUNG 43\" Odyssey Neo G7 Series 4K UHD Smart Gaming Monitor lands in a similar spot overall, but the deciding factor between the two is watch 2,700+ free streaming options, including 750+ subscription-free channels on samsung tv plus.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Mini LED processor 4K",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fTZj5jvEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHL66FPY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHL66FPY",
     "description": "Hisense 43\" E6 Cinema Series Hi-QLED 4K UHD Smart Fire TV (43E6QF) is a low-cost pick that doesn't skip the essentials. Experience a visual treat with hi-qled color. See every basket and goal in all its glory.\n\nSide by side with SAMSUNG 43\" Odyssey Neo G7 Series 4K UHD Smart Gaming Monitor, the real difference worth noting is just press and ask alexa to find, launch, and control your content.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Hi-qled color",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41quqCNXTcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZHQ93VJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZHQ93VJ",
     "description": "Samsung 43\" M70B Series 4K UHD USB-C Smart Monitor & Streaming TV is a strong alternative worth comparing directly against the top pick. Everything you need is right in your screen.\n\nSet next to SAMSUNG 43\" Odyssey Neo G7 Series 4K UHD Smart Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Watch, play, live in style",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51j6GjzCQ8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNM56PF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNM56PF5",
     "description": "INNOCN 43 Inch 4K Ultrawide Gaming Monitor 144Hz USB Type C PC Desktop AMD is a strong alternative worth comparing directly against the top pick. USB type c power delivery.\n\nSAMSUNG 43\" Odyssey Neo G7 Series 4K UHD Smart Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "43 Inch 4K 144hz",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414LK9zuroL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BR8X8D5Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BR8X8D5Z",
     "description": "Dell U4323QE UltraSharp 43 4K USB-C Hub Monitor is the premium option here, positioned above the rest on price. 5'' monitor featuring multi-PC connectivity, 4 unique fhd partitions via imst, comfortview plus and wired ethernet. Meet the monitor designed for more.\n\nWeighing this against SAMSUNG 43\" Odyssey Neo G7 Series 4K UHD Smart Gaming Monitor, improved dell display manager ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Multiply your productivity with this 42.5'' monitor featuring multi-PC connectivity",

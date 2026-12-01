@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M2oCnoCKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ7DYZJQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ7DYZJQ",
     "description": "AAwipes Sticky Mat Tacky Pads Adhesive 24\" x 36\" 5 Packs is our overall pick in this lineup. Our tacky adhesive mats are designed with multiple layers of high-quality polyethylene film and a durable, high-viscosity coating. Aawipes sticky mats are crafted from adhesive-coated polyethylene (ldpe) film, featuring a protective 4-layer design.\n\nApplying these mats is simple, which is the main thing that distinguishes this pick from CALPALMY 150 Sheets 24\" x 36\" Adhesive Mats.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Keep rooms clean",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JcYxsxlyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097R7Z8BQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097R7Z8BQ",
     "description": "CALPALMY 150 Sheets 24\" x 36\" Adhesive Mats is a strong alternative worth comparing directly against the top pick. This sticky mat can effectively remove dust and dirt from shoe treads, hand truck/trolley/dolly tires, and pet paws. The well suited-sized sticky mat for high-traffic areas including building and room entrances.\n\nAAwipes Sticky Mat Tacky Pads Adhesive 24\" x 36\" 5 Packs is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "24 Inches x 36 inches adhesive mats",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418TVUVze-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHQRDF5P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHQRDF5P",
     "description": "2 Pack 2 x 3 FT Industrial Anti Fatigue Mats is a strong alternative worth comparing directly against the top pick. This anti-fatigue mat minimizes physical discomfort during prolonged standing while boosting workplace productivity and overall comfort. Featuring advanced high-density memory foam core for optimal support paired with anti-static rubber surface for enhanced durability under continuous heavy-duty use.\n\nAgainst AAwipes Sticky Mat Tacky Pads Adhesive 24\" x 36\" 5 Packs, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Product specifications",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31t4mdhTZ2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ74XV8W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ74XV8W",
     "description": "Guardian 24031202BY Air Step Anti-Fatigue Floor Mat is a strong alternative worth comparing directly against the top pick. 3/8\" Vinyl construction ensures higher durability and better resilience than ordinary vinyl sponge mats. Can easily be cut to any custom size with just a pair of scissors.\n\nSet next to AAwipes Sticky Mat Tacky Pads Adhesive 24\" x 36\" 5 Packs, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "3/8\" Vinyl construction ensures higher durability and better resilience than ordinary vinyl sponge mats",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fTvvWKJtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KW3Q6BK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KW3Q6BK",
     "description": "SATECH Sticky/Tacky/Adhesive Mat for Cleanroom Laboratory Construction Hospital is a strong alternative worth comparing directly against the top pick. This tacky mat is made of film coated with adhesive. The bottom corner of each tacky mat sheet shows the label 1-30# for easy replacement.\n\nAAwipes Sticky Mat Tacky Pads Adhesive 24\" x 36\" 5 Packs covers similar ground, though could stick on floors at entrances, garages, places where pets always stay, etc is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Tacky mat is made of film coated with adhesive",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mckU6FeML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR9HZS4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR9HZS4T",
     "description": "SeaDek 20mm Dual Density Boat Helm Pad is the top-tier pick in this comparison. Made from seadek’s high-density eva foam, these helm pads reduce fatigue and joint stress during long days on the water, providing cushioned support at your boat’s helm station. Reliable 3m adhesive backing: easy peel-and-stick installation with genuine 3m pressure-sensitive adhesive ensures a secure, long-lasting bond to your deck, no hardware or messy glues required.\n\nAAwipes Sticky Mat Tacky Pads Adhesive 24\" x 36\" 5 Packs is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Made from seadek’s high-density eva foam",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dBoLUMOaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Y5PHLT8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Y5PHLT8",
     "description": "HappyTrends 2 PCS Kitchen Mat Cushioned Anti-Fatigue Floor Mat is the best-value option in this roundup, priced lowest without a real capability gap. The non-slip kitchen floor mat can be applied to a variety of surfaces such as wood, ceramic, laminate, marble, and concrete.\n\nSet next to AAwipes Sticky Mat Tacky Pads Adhesive 24\" x 36\" 5 Packs, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Package includes 2 packs of kitchen carpets (17.3\"x28\"+17.3\"x28\")",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-WJl8PP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SHVJ3F9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SHVJ3F9",
     "description": "HappyTrends Kitchen Mats for Floor Cushioned Anti-Fatigue Kitchen Rugs is a strong alternative worth comparing directly against the top pick. The memory foam kitchen floor mats provide extra large areas for standing in laundry room, kitchen, office, farmhouse, in front of sink or any other high-traffic indoor or outdoor space. Nonslip PVC bottom is manufactured so that they do not move around like other mats while a slight texture on the top makes them slip resistant; rug must be placed on dry surface during use.\n\nAAwipes Sticky Mat Tacky Pads Adhesive 24\" x 36\" 5 Packs is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Extra soft",

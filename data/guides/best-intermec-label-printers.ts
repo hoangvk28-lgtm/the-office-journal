@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ATM2ZOVXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1KZJXPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1KZJXPG",
     "description": "Brother P-Touch PT-D610BT Business Professional Connected Label Maker is our overall pick in this lineup. Seamlessly create and print labels through bluetooth or USB connection, enabling multiple users to design custom labels from computers or mobile devices, well suited to dynamic business environments. Features 17 fonts, 17 styles, 160 frames, and 900 symbols for creating eye-catching labels up to 1 in wide, with high-resolution printing capability for crystal-clear barcodes and logos.\n\nJADENS Bluetooth Thermal Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Seamlessly create and print labels through bluetooth or USB connection",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nAgainst Brother P-Touch PT-D610BT Business Professional Connected Label Maker, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PNNXQvW0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3PVP6VM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3PVP6VM",
     "description": "MUNBYN Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. With munbyn thermal label printer, access 3,500+ elements, 2,000+ templates, and 80+ fonts.\n\nAgainst Brother P-Touch PT-D610BT Business Professional Connected Label Maker, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Compatible with munbyn label series including shipping (4\"x6\")",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YAK3GyOUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHJQRRVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHJQRRVX",
     "description": "Nelko P21 Label Maker Machine with Tape is a low-cost pick that doesn't skip the essentials. 2026 New version: compared with traditional label makers, nelko p21 handheld label maker has half the weight and size, making it smaller, smarter, and ultra-portable. The p21 label maker features bpa-free direct thermal technology.\n\nWeighing this against Brother P-Touch PT-D610BT Business Professional Connected Label Maker, nelko label printer connects with ios & android phones via bluetooth ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "2026 New version: compared with traditional label makers",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+ONy0DNTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MA3EYC5",
     "description": "Rollo USB Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Our complimentary shipping app provides a streamlined and cost saving way to mail packages; connect any ecommerce platform and gain access to exclusive shipping rates without needing another shipping platform.\n\nSet next to Brother P-Touch PT-D610BT Business Professional Connected Label Maker, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Rollo printer",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51q9IAWxDjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XXB2MXN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XXB2MXN",
     "description": "Phomemo M110 Label Makers is a strong alternative worth comparing directly against the top pick. Easy use label maker printer- mini bluetooth wireless thermal portable label printer, connect your mobile phone easily. M110 bluetooth label maker machine with multiple label templates and can set up your own templates.\n\nStable bluetooth connection - one-click connection and printing, which is the main thing that distinguishes this pick from Brother P-Touch PT-D610BT Business Professional Connected Label Maker.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Easy use label maker printer- mini bluetooth wireless thermal portable label printer",

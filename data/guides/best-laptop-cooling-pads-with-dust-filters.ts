@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "This listing describes a high-density, removable dust filter specifically meant to protect the laptop's internal fans by capturing hair and debris before it reaches the vents, framed directly as extending laptop lifespan and reducing the need for professional cleaning. This is the most explicit, purpose-stated dust filtration claim in this entire guide.\n\nMost explicit, purpose-stated dust filtration claim in this guide. On price, it's actually priced above llano V12 Laptop Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Up to 70dB at maximum fan speed.",
     "specs": [
       "High-density removable dust filter",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mZs4mzS3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X",
     "description": "This variant includes both a dust filter and an extra spare filter in the box, a useful detail since it means you can swap in a clean filter immediately rather than waiting to clean the original. The listing frames this as advanced dust protection working alongside a specially designed structure to shield the laptop from intrusion.\n\nOn the other side, Filter still requires periodic cleaning even with a spare.",
     "specs": [
       "Dust filter plus one extra spare filter included",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51Tb3323xjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG",
     "description": "This pad includes a removable dust filter alongside its documented up to 3500 RPM copper-motor fan and stated 38 degree Celsius reduction, combining verified filtration with strong cooling specs at a somewhat lower price than the two V12 variants above. Dual USB-An and USB-C ports add connector flexibility on top.\n\nOn the other side, Lower documented RPM than the highest-speed picks in other guides.",
     "specs": [
       "Removable dust filter",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51aN6hnmwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLD8YSJ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLD8YSJ3",
     "description": "This is the only pick in this guide with a fully replaceable, rather than washable, air filter, and the listing specifies a clear maintenance schedule, swap it every 2 to 6 months, giving you a concrete routine rather than a vague 'clean as needed' instruction. A flexible sealing ring works alongside the filter to direct airflow through it rather than around it.\n\nThe real tradeoff against that pick: Replaceable filter is an ongoing consumable cost, unlike wash-and-reuse designs.\n\nOn the other side, Mid-to-high price point.",
     "specs": [
       "Replaceable air filter (swap every 2-6 months)",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD",
     "description": "We're including this pad honestly despite its listing not describing any dust filter component, since its combined sealed foam is a pressure gasket for airflow, not a filtration layer for debris. Don't assume the word 'sealed' implies dust protection here, the two features are unrelated on this specific product.\n\nOn the other side, No RGB or hub extras.",
     "specs": [
       "No documented dust filter",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS",
     "description": "Like its 4200 RPM sibling, this pad's listing does not describe a dust filter, only the same combined sealed foam pressure design used for directing airflow rather than filtering it. We include it here as another honest example of sealed design not implying filtration.\n\nOn the other side, Highest price point here.",
     "specs": [
       "No documented dust filter",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41UxWt+tefL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Z71ZSM6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Z71ZSM6",
     "description": "KLIM's detachable foam is explicitly described as a pressure seal to maximize cooling effectiveness, not as a dust filter, and the listing does not mention any filtration component. The detachable design does make it easy to clean dust off the foam itself periodically, even though it isn't functioning as an intake filter.\n\nThe real tradeoff against that pick: No documented dust filter.\n\nOn the other side, Not compatible with laptops lacking underside ventilation, per the listing.",
     "specs": [
       "No documented dust filter",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "Razer's airtight pressure chamber and foam seals are engineered entirely around directing airflow, with no dust filter mentioned anywhere in the listing, closing out this guide as the clearest premium example of sealed engineering without filtration. The adaptive smart cooling and long-lifespan brushless fan remain strong features on their own terms.\n\nOn the other side, Requires Razer Synapse software for full customization.",
     "specs": [
       "No documented dust filter",

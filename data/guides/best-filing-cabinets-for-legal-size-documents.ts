@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,373 Amazon ratings",
     "reviews": "1,373 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Nz-Myx-1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7",
     "description": "This three-drawer cabinet is one of the few in this price range that lists letter, legal, and A4 compatibility directly in its title, a stronger signal than the vaguer general-purpose listings competitors often carry. It ships fully assembled, which matters for legal-size units since misaligned rails from a rushed home assembly job are a common complaint on cabinets that require buyer setup.\n\nThe internal drawer width is not stated to the inch in the listing, so if you have an existing set of legal hanging folders, it is worth measuring your current cabinet's rail spacing and comparing before assuming a drop-in fit.",
     "specs": [
       "3 drawers, fully assembled",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,681 Amazon ratings",
     "reviews": "1,681 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31wnmQx3CxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G53L8B5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G53L8B5",
     "description": "DEVAISE states letter, legal, and A4 fit directly, and its all-metal fully assembled build is a reasonable proxy for sturdier hanging rails than the fabric-drawer cabinets that sometimes appear in general filing searches. 5-star average, it matches the top pick's feedback strength while carrying a higher price.\n\nHeavier legal-size loads benefit from full-extension drawer slides rated for the added paper weight, and this listing does not specify slide load capacity, so treat 'metal construction' as a partial signal rather than a guarantee against sag under a fully loaded legal drawer.",
     "specs": [
       "2 drawers, fully assembled",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,671 Amazon ratings",
     "reviews": "1,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31ukHwAN+yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTNJY2HB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTNJY2HB",
     "description": "Lateral cabinets are a rarely suggested but often better option for legal-size storage, since the wider drawer body gives hanging files more side-to-side room without needing extra front-to-back depth. 35 inches it needs more side clearance than a vertical cabinet of similar capacity.\n\n2 stars, feedback is solid though slightly below the top two picks. Confirm your hanging files will orient correctly in a lateral drawer, since not every lateral cabinet supports both front-to-back and side-to-side rail configurations for legal-size folders.\n\nThe standout detail is that lateral design suits legal-size files needing side-to-side room. Balancing that out, needs more side clearance than vertical cabinets.",
     "specs": [
       "2 drawers, lateral orientation",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 616 Amazon ratings",
     "reviews": "616 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31cXnfFFSML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQL795FX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQL795FX",
     "description": "This is the lowest-priced pick in this list and one of the narrower vertical cabinets, listing letter, A4, and legal compatibility together. 25 inches of internal drawer width regardless of how compact the outer shell looks.\n\nEasy assembly is noted in the listing, so factor in a short setup step, and verify hanging rail spacing once assembled if you plan to load it exclusively with legal folders.\n\nLowest price in this list.",
     "specs": [
       "2 drawers, narrow vertical design",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,425 Amazon ratings",
     "reviews": "1,425 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Aix6uWuJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94",
     "description": "Honesty check: this listing only confirms A4 and letter size fit, not legal, so it is included here as a lower-cost alternative rather than a verified legal-size pick. The 24-inch extended desktop on top adds a useful printer stand surface, and its fabric drawer fronts trade some durability for lighter overall weight compared to the all-metal picks above. Both are worth keeping in mind before deciding.",
     "specs": [
       "2 drawers, fabric drawer fronts",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from 1,303 Amazon ratings",
     "reviews": "1,303 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31VM3xK++PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9XYD75W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9XYD75W",
     "description": "Honesty check: this cabinet's listing states letter size only, with no legal-size claim, so treat it as a letter-focused steel cabinet rather than a legal-size pick. It does explicitly call out steel body construction, a more direct build-quality claim than several vaguer 'metal' listings, and requires assembly rather than arriving ready to use.",
     "specs": [
       "2 drawers, vertical orientation",

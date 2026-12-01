@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xQiXcx3iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP6L947Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP6L947Z",
     "description": "BKBKAAK Soccer Badge Holder with Lanyard is our overall pick in this lineup. 7 inches), 1 lanyard (19 inches) and it can hold 2 cards for all the needs of work and daily life. The lanyard with id bagde holder pattern has a variety of design styles, cute, cool, fashion, there is always one you will like.\n\nWeighing this against Koorito 3 Pack Clear ID Badge Holder with Lanyard, applicable to car keys, phones, cards, wallets, etc ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "What do you get",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51sJNCuYtaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLHX4YGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLHX4YGT",
     "description": "Koorito 3 Pack Clear ID Badge Holder with Lanyard is the best-value option in this roundup, priced lowest without a real capability gap. 54 inches, fit for id card, credit card, office id name tags, bus card and etc. Name tag badge holder is easy to use and can be easily opened and closed with an excellent resealable zipper closure.\n\nSet next to BKBKAAK Soccer Badge Holder with Lanyard, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "17.3 Inches, inner size of clear id badge holder: 2.36×3.54 inches",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IHsQC1KhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3J3LSNS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3J3LSNS",
     "description": "Anime Id Badge Holder with Lanyard, Retractable Badge Holders Reels, Colorful is the top-tier pick in this comparison. 1X breakaway lanyard, 1x badge holder, 1x retractable badge reel. This badge holder is made of durable ABS material, which is durable, strong, lightweight, waterproof and dustproof.\n\nIt can be used for holding keys, phones, id badges, and other accessories, a detail worth checking closely before choosing between this and BKBKAAK Soccer Badge Holder with Lanyard.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "1X breakaway lanyard",

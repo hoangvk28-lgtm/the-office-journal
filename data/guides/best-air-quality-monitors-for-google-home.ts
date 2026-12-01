@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qfZxwlglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3",
     "description": "Amazon Smart Air Quality Monitor is the top pick in this comparison. An alexa air quality monitor that makes it easy to understand what’s in your indoor air. 5), volatile organic compounds (vocs), carbon monoxide (co), humidity, and temperature.\n\nSet next to Air Quality Monitor Indoor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Alexa air quality monitor that makes it easy to understand what’s in your indoor air",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5z53eYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF",
     "description": "Air Quality Monitor Indoor is a low-cost pick that doesn't skip the essentials. This co2 detector features a high-definition color screen that displays data in real time, ensuring clear readings. This compact and portable indoor air quality monitor can measure air quality in bedrooms, living rooms, kitchens, offices, cars, schools, hotels, basements, restaurants, campsites, and other environments.\n\nSet next to Amazon Smart Air Quality Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Professional 10-in-1 air quality monitor",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xzPQ9da8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZV1XG6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZV1XG6Y",
     "description": "5 H5106 is a strong alternative worth comparing directly against the top pick.\n\nSet your target air quality and link with your other goveehome smart appliances, which is the main thing that distinguishes this pick from Amazon Smart Air Quality Monitor.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "High accuracy & fast refresh data",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uaexUgyzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1CRBH9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1CRBH9K",
     "description": "Kidde Smart CO Detector + Indoor Air Quality is a strong alternative worth comparing directly against the top pick. 4 ghz wi-fi; sounds a loud 85-DB alarm when co is detected.\n\nAgainst Amazon Smart Air Quality Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Real-time notifications",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dkotKfkLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFMZL15X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFMZL15X",
     "description": "GoveeLife Smart Air Quality Monitor CO2 Detector H5140 is a strong alternative worth comparing directly against the top pick. Equipped with the scd4x co2 sensor (photoacoustic ndir principle), it ensures accuracy of ±(40ppm + 5%), a 5s refresh rate, and built-in pressure compensation for any altitude. When co2 levels, temperature, or humidity exceeds customizable thresholds, this air monitor triggers three types of warnings: a built-in buzzer, instant app notifications, and detailed email reports.\n\nAmazon Smart Air Quality Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Fast & accurate",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11vnhz7TLiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPGSCBT8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPGSCBT8",
     "description": "Ring Sensors: Air Quality Monitor, Instant Notifications is a strong alternative worth comparing directly against the top pick. 5) so you can act fast. Receive prompts when you may want to open a window, run a purifier, or service appliances.\n\nThis device is an air quality monitor capable of registering carbon monoxide (co) levels, which is the main thing that distinguishes this pick from Amazon Smart Air Quality Monitor.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Tracks temperature, co, humidity, particulate matter (pm 2.5) so you can act fast",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ciDTiO2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB",
     "description": "BREATHE Airmonitor Plus Indoor Air Quality Monitor w/CO2 is a strong alternative worth comparing directly against the top pick. & 6-Hour battery: the latest breathe airmonitor plus gen 2 features upgraded battery performance with up to 6 hours of portable use, plus 90-day app data history and data export. 5, pm10, tvoc, formaldehyde (hcho), temperature and humidity in real time.\n\nAgainst Amazon Smart Air Quality Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "& 6-Hour battery: the latest breathe airmonitor plus gen",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NVFTKR+hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1R7PBQF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1R7PBQF",
     "description": "Sainlogic Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. This air quality detector operates without the need for app installations or WiFi connections, simply power it on and it begins working immediately.\n\nAgainst Amazon Smart Air Quality Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Easy operation and portable design",

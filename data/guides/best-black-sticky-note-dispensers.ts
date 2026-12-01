@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VpPGvj1+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00OILMU8M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00OILMU8M",
     "description": "Post-it Pop-up Notes Dispenser is our overall pick in this lineup. Post-it note dispensers, 3 in x 3 in, black base clear top. Post-it note dispensers are always there when you need to capture great ideas.\n\nHeld up against 1 Pcs Pop Up Note Dispenser, Sticky Note Holder, 3 x 3 Inch, Clear Top and Black, both cover the basics equally well, what actually separates them is notes pop up one at a time.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Post-it note dispensers",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c4CbKTiaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ3XHRL6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ3XHRL6",
     "description": "1 Pcs Pop Up Note Dispenser, Sticky Note Holder, 3 x 3 Inch, Clear Top and Black is a strong alternative worth comparing directly against the top pick. You will receive 1 note paper dispensers, excluding note paper. 5 inches and can accommodate pop-up sticky notes of around 3 x 3 inches.\n\nPost-it Pop-up Notes Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "The package",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-GcAw6e6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4H2M39B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4H2M39B",
     "description": "1 Pcs Pop Up Sticky Note Dispenser Sticky Note Holder Pop Up Note Dispenser is a strong alternative worth comparing directly against the top pick. 57 inches) and can accommodate 3 x 3 inches of pop-up notes. The base of this laptop stand is black, and the top is transparent.\n\nSet next to Post-it Pop-up Notes Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Sturdy material",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XCotTXNOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLWDYPRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLWDYPRT",
     "description": "Uaimvie Black Acrylic Sticky Note Holder is the most affordable pick here that still clears the capability floor for this category. Crafted from industrial-grade shatter-resistant acrylic, this sticky note holder masterfully combines combines sturdy and durable practical utility with an elegant aesthetic appeal. Well suited fit for 3x3 notes: designed for 3x3 inch sticky notes, mini memo pads, and post-it cubes.\n\nSide by side with Post-it Pop-up Notes Dispenser, the real difference worth noting is four silicone pads on the base prevent sliding, protecting desks and drawers from scratches.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "High-quality acrylic",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415sncS6zVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBQ943WC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBQ943WC",
     "description": "WERJOURU 3x3 Inches Pop Up Sticky Note Dispenser is a strong alternative worth comparing directly against the top pick. 5 inches, designed specifically for 3x3 inch pop-up sticky notes and not suitable for regular sticky notes. This sticky note holder is suitable for various occasions, such as home, kitchen, office, library, and meetings, and is very suitable for recording appointments, to-do lists, etc.\n\nPost-it Pop-up Notes Dispenser covers similar ground, though simply remove the lid of the sticky note holder and put the sticky note inside is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Sticky note holder is suitable for various occasions",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k0k90ZmjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H7NJQC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H7NJQC2",
     "description": "Pen Pop Up Sticky Note Dispenser is a strong alternative worth comparing directly against the top pick. This pop-up sticky note dispenser is made of quality acrylic material, polished with smooth surfaces and without pointed corners and edges. When you need to jot down important information and ideas, the sticky note holder will make your life much easier by popping up note pads for quick access.\n\nSet next to Post-it Pop-up Notes Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Pop-up sticky note dispenser is made of quality acrylic material",

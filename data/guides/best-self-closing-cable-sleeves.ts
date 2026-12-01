@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WcR6y0KQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08887TZH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08887TZH7",
     "description": "CrocSee Cable Management Sleeve is the top pick in this comparison. 25 Feet; inner diameter: 1/2 inch; can hold 3 to 4 cables at a time. Easy to wrap around wires and the cable sleeves can be cut to any desired length.\n\nAgainst Braided Cable Sleeve White, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "25 Feet; inner diameter: 1/2 inch; can hold 3 to 4 cables",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DCDwVCN6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9X8V987?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9X8V987",
     "description": "Braided Cable Sleeve White is the best-value option in this roundup, priced lowest without a real capability gap. This braided cable sleeve opens along the side, letting you wrap connected wires without unplugging devices. 10 Ft continuous roll, cut to fit: trim the wire sleeve to the length needed for a desk, computer, tv, gaming setup, home theater, or office.\n\nWeighing this against CrocSee Cable Management Sleeve, 1/2 Inch nominal size: this is the sleeve's nominal diameter, not guaranteed cable-bundle capacity ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Side-opening, self-closing design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51px9r3-ZqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLVVJNJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLVVJNJ8",
     "description": "Split Braided Sleeve Cable Management Wire Loom Cord Covers is a strong alternative worth comparing directly against the top pick. If you want a clean professional solution to keep cables tidy, look no further. We will highly recommend you to purchase this wire loom if you have any pets who love wires, stop them from chewing on your cables, braided cable management sleeve help you solve a big trouble, right?\n\nSet next to CrocSee Cable Management Sleeve, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "If you want a clean professional solution to keep cables tidy",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ej+AWwhkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00QSH0TDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00QSH0TDC",
     "description": "Electriduct 1/2\" Hook Self Closing Wrap Around Sleeve is a strong alternative worth comparing directly against the top pick. Made from lightweight, high-strength polyester with a loose, flame-retardant weave, this sleeving delivers excellent abrasion resistance and durable protection. Engineered with a 25% overlap in a self-wrapping tube, this sleeving securely encloses cables and wires, no need for cable ties, hook-and-loop straps, or heat-shrink tubing.\n\nCrocSee Cable Management Sleeve is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Black",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yEf78-F9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3CHHD6",
     "description": "AGPTEK White Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. They can hold different sizes of cables for you. Agptek cable sleeve, pets dog cat cord protectors, pet-friendly and non-toxic, safe for pets and children.\n\nThe self-closing cable sleeve is made of flame-retardant material, a detail worth checking closely before choosing between this and CrocSee Cable Management Sleeve.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Wire cover for many cables +easy to cut",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pq7Kf2daL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00QSH2IZY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00QSH2IZY",
     "description": "Electriduct 1/4\" Hook Self Closing Wrap Around Sleeve is a strong alternative worth comparing directly against the top pick. Made from lightweight, high-strength polyester with a loose, flame-retardant weave, this sleeving delivers excellent abrasion resistance and durable protection. Engineered with a 25% overlap in a self-wrapping tube, this sleeving securely encloses cables and wires, no need for cable ties, hook-and-loop straps, or heat-shrink tubing.\n\nSet next to CrocSee Cable Management Sleeve, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Gray",

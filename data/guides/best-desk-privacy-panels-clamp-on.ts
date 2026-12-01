@@ -174,7 +174,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 223 Amazon ratings",
     "reviews": "223 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41aNszeDMHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHP4N5T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHP4N5T",
     "description": "60 x 24 inches covers a standard desk width for real visual privacy from neighboring desks, and VIVO's clamp mechanism mounts securely without drilling. Verify your desk edge's thickness fits the clamp's stated range before ordering.\n\nSolid, consistent rating base across VIVO's whole clamp-on panel line, real evidence of reliable mounting hardware.\n\nSecure clamp mount, no drilling or adhesive.",
     "specs": [
       "60 x 24 inch panel",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 223 Amazon ratings",
     "reviews": "223 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Bt+sW01IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ5PSVDP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ5PSVDP",
     "description": "The widest clamp-on option in this guide at 71 inches, necessary coverage for a larger desk or an L-shaped setup where the standard 60-inch panel would leave a visible gap.\n\nSame reliable clamp mechanism as the rest of VIVO's line, verify your desk edge thickness fits before ordering.\n\nThe standout detail is that same reliable clamp mount as the standard-width model. Balancing that out, higher price for the extra width.",
     "specs": [
       "71 x 24 inch panel",
@@ -234,7 +234,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 223 Amazon ratings",
     "reviews": "223 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MyIJ8y2rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4N5QKC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4N5QKC1",
     "description": "Identical dimensions and clamp mechanism to the standard gray 60-inch panel, in a dark gray finish that blends better with darker desk setups or office decor.\n\nSame desk-thickness compatibility consideration applies, verify your desk edge before ordering.",
     "specs": [
       "60 x 24 inch panel, dark gray finish",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 223 Amazon ratings",
     "reviews": "223 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51wO7YI9JIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHPPV9J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHPPV9J",
     "description": "A much smaller 24 x 24 inch panel at a notably lower price, appropriate if you only need a targeted privacy screen at one section of your desk rather than full-width coverage.\n\nSame secure clamp mounting as the larger VIVO panels, just at a fraction of the size and cost.\n\nSame reliable clamp mechanism as larger VIVO models. Both are worth keeping in mind before deciding.",
     "specs": [
       "24 x 24 inch panel",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 58 Amazon ratings",
     "reviews": "58 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41mXUjTJozL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDK7VFNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDK7VFNV",
     "description": "A movable rather than fixed-clamp design, useful if you want to reposition the panel or remove it entirely without unclamping hardware. 48x18 inches suits a mid-size desk section.",
     "specs": [
       "48x18 inch panel, movable partition",

@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 73 Amazon ratings",
     "reviews": "73 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41c8RfrvyLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077QZ3T93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077QZ3T93",
     "description": "Explicitly hardware encryption via a physical keypad, meaningfully more secure and enforced at the hardware level, blocking access regardless of connected OS rather than a software prompt alone.\n\n0 256-bit AES XTS Hardware Encrypted Portable External Hard Drive for one main reason. Genuine hardware-level encryption enforcement, not just a software prompt. 0 256-bit AES XTS Hardware Encrypted Portable External Hard Drive, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Overkill for casual personal file encryption needs.",
     "specs": [
       "Hardware AES-256 encryption via physical keypad",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 539 Amazon ratings",
     "reviews": "539 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31TvKWrDUOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B007JGB0EI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B007JGB0EI",
     "description": "Explicitly disclosed 256-bit AES XTS hardware encryption at a far more accessible price than the enterprise-grade top pick, a genuine hardware encryption option for a typical privacy-conscious buyer.\n\nOn the other side, Password recovery risk applies here too, no forgotten-password path.",
     "specs": [
       "256-bit AES XTS hardware encryption",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 8,952 Amazon ratings",
     "reviews": "8,952 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414q6k88+IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08F1VVBL9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08F1VVBL9",
     "description": "0 256-bit AES XTS Hardware Encrypted Portable External Hard Drive.\n\nOn the other side, Encryption overhead's speed impact not independently verified here.",
     "specs": [
       "Hardware encryption with password protection",
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 91 Amazon ratings",
     "reviews": "91 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41UpTn5oveL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMWYYRQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMWYYRQL",
     "description": "SanDisk's Extreme line typically includes software-based 256-bit AES encryption via bundled software rather than hardware-level encryption, verify this distinction if hardware-level security matters to you specifically.\n\nThe real tradeoff against that pick: Software-based encryption is a lesser security tier than hardware encryption.",
     "specs": [
       "Software-based 256-bit AES encryption (typical for this line)",

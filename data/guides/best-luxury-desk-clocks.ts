@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41i8q0Okr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC",
     "description": "At the top of the price range in this guide, this hand-carved marble clock delivers genuine premium material and weight that justifies its position as the top pick. It's the kind of object that reads as a deliberate investment rather than a functional purchase.\n\nOn price, it's actually priced above Executive Gift Shoppe | Personalized Glass Table Clock with Silver Finish Accents and Custom Engraving, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Hand carved marble construction",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-tdoWEyKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V7CQ62G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V7CQ62G",
     "description": "This glass table clock with silver finish accents comes from a retailer specializing in formal, higher-end desk gifts, and the material and finish reflect that focus. Optional custom engraving adds a further premium, personalized layer.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Glass construction",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4148wkUCCUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKH8D5CW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKH8D5CW",
     "description": "This personalized clock sits at a premium price point for a piece that also includes real function, an alarm and an included battery, alongside its gift-oriented customization. It's positioned as a milestone gift specifically, which suits the luxury framing well.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Desk or shelf placement",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KphJ99WZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH",
     "description": "Crystal is a premium material, and this compact clock delivers it at the most accessible price point in this luxury-focused list, a reasonable entry into premium material without the higher cost of the marble or glass pieces above.\n\nThe real tradeoff against that pick: Smaller scale than the marble and glass picks above.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Crystal material",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jQ2lAQT5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086VQSCQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086VQSCQN",
     "description": "Mahogany is a traditional premium wood choice, and this arched desktop alarm clock pairs that material with real function and optional custom engraving, from a retailer specializing in this exact formal gift category. It reads as classic luxury rather than modern minimalist luxury.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Mahogany wood construction",

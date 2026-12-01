@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bV509zc1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BQX0U96?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BQX0U96",
     "description": "STEELMASTER by BankSupplies 10-Inch Heavy Duty Bookends is our overall pick in this lineup. These 10-inch bookends are functional with attractive style that is well suited to housing binders, magazines, and thicker manuals for use in the office or even at home. Constructed of sturdy, heavy gauge material, these black bookends are designed to stand up to daily use.\n\nMuso Wood Handmade Walnut Non-Skid Book Ends is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Versatile metal bookends",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uksy2zuJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PTWF1DF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PTWF1DF",
     "description": "Muso Wood Handmade Walnut Non-Skid Book Ends is a strong alternative worth comparing directly against the top pick. Made of premium american walnut wood, heavy sturdy metal on the bottom. The non-slip foam pads on the bottom prevent the bookends from sliding.\n\nSTEELMASTER by BankSupplies 10-Inch Heavy Duty Bookends covers similar ground, though solid wood and iron combine to increase natural style is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends support",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31228Y7qyZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F23SJ4YH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F23SJ4YH",
     "description": "Book Ends, 2 Pieces Metal Bookend for Shelves, Bookends for Heavy Books is the most affordable pick here that still clears the capability floor for this category. The book end is made of high-quality iron, strong and heavy enough to keep all your books neat and upright, sturdy and long-lasting all-metal construction with one-piece molding without solder joints. The bottom of the bookend is equipped with multiple anti-slip pads, providing added stability to keep your books upright and in place, effectively preventing the desktop from being worn out.\n\nHeld up against STEELMASTER by BankSupplies 10-Inch Heavy Duty Bookends, both cover the basics equally well, what actually separates them is our metal bookends are not just limited to holding books.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Metal bookends",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EiCn1cMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS",
     "description": "Acrylic Bookends 4 Pcs is a strong alternative worth comparing directly against the top pick. Bookends---this bookends is made of high quality transparent acrylic material, which is strong and durable, has a long service life. Pads---each bookend is equipped with 4 anti-slip pads, stick them on the bottom of the bookend, it can increase the stability and not easy to slide, and it can also protect the desktop/bookshelf from scratches.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Bookends---this bookends is made of high quality transparent acrylic material",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LQfa6T3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS",
     "description": "VFINE Bookends 1 Pair is a strong alternative worth comparing directly against the top pick. Made of heavy gauge steel with advanced stamping processing, strong and heavy enough to keep all your books neat and upright. Our metal book end with black flat paint surface electrostatic spray prolong service life of these bookends.\n\nThese 8 inch metal bookend is sturdy enough to hold multiple size of books, which is the main thing that distinguishes this pick from STEELMASTER by BankSupplies 10-Inch Heavy Duty Bookends.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Made of heavy gauge steel with advanced stamping processing",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OWkSU-8GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQG795J1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQG795J1",
     "description": "RUILALIFE Vinyl Record Storage Holder is a strong alternative worth comparing directly against the top pick. Expandable vinyl record storage rack is made of wood and metal: sturdy, not easy to break or deform, ensure the long use. 83 inch, according to the holding record to make rack full without falling.\n\nWeighing this against STEELMASTER by BankSupplies 10-Inch Heavy Duty Bookends, with our vinyl record storage rack, you can effortlessly access your collection ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Sturdy construction with handle",

@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kQCWZJbnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4JB6QJD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4JB6QJD",
     "description": "This 3-unit tri-band mesh system covers up to 8,000 sq. For up to 100 devices, with speeds up to 11 Gbps and Enhanced Backhaul technology that keeps every connected device fast simultaneously across the whole system, a genuine step up from the Orbi 370 covered in our under $300 guide.\n\nEach additional Orbi 770 satellite adds up to 2,750 sq. Of further coverage if your home exceeds even this system's substantial included footprint, and NETGEAR Armor's 30-day free trial adds enhanced protection against hackers and malware on top of the security features already enabled out of the box.\n\nBest for buyers with very large homes who want a complete, expandable tri-band mesh system with the highest speeds available from NETGEAR's current Orbi lineup at this price.",
     "specs": [
       "Tri-band mesh, up to 11 Gbps, 3-pack included",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gp8DwYtwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPQYSXCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPQYSXCW",
     "description": "This is a genuine quad-band router, adding a fourth radio band beyond the tri-band Orbi 770's architecture, delivering speeds up to 30 Gbps using 320MHz channels in the 6GHz band and 4096-QAM, the highest combined speed figure in this entire comparison packed into a single unit.\n\n5G ports give it the most extensive high-speed wired connectivity here, and Triple-Level Game Acceleration specifically optimizes gaming traffic from your PC's gaming port all the way to the game server, a level of gaming-specific engineering well beyond the ASUS TUF Gaming pick in our under $200 guide.\n\nBest for buyers who want the single fastest router available in this comparison, particularly serious gamers who want dedicated multi-hop traffic optimization.",
     "specs": [
       "Quad-band, up to 30 Gbps, 320MHz channels, 4096-QAM",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31snx2ybZ2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D398ZNSM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D398ZNSM",
     "description": "This single-unit quad-band router covers up to 4,000 sq. On its own and is specifically designed as an AiMesh-extendable foundation, meaning you can add matching or compatible ASUS units later to scale up to 8,000 sq. Rather than buying a fixed multi-unit pack upfront.\n\nTwelve internal antennas and sixteen high-power front-end modules aim to eliminate dead zones in all directions, and Smart Home Master lets you set up to three separate SSIDs for IoT device management, while commercial-grade AiProtection Pro powered by Trend Micro adds enterprise-level security scanning.\n\nBest for buyers who want to start with one powerful quad-band unit and expand their mesh system unit by unit as their coverage needs grow.",
     "specs": [
       "Quad-band, up to 30,000 Mbps, single unit covers 4,000 sq. ft.",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hsjP9+bQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN8QLS4K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN8QLS4K",
     "description": "For buyers exploring this price range who don't need quad-band architecture or an 8,000 sq. Coverage claim, this tri-band mesh system delivers up to 7,600 sq. Coverage for over 200 devices at roughly $200-285 less than the other picks in this comparison.\n\n5G WAN/LAN ports across the system match the wired capability of the pricier quad-band picks above, and its higher stated device capacity (200+ versus the Orbi 770's 100) suits larger households with many simultaneous connections even without the top-tier speed figures.\n\nBest for buyers who want most of the coverage and device capacity of the pricier picks here while saving significantly.",
     "specs": [
       "Tri-band mesh, BE10000, 3-pack included",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fDvi1ZJEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L5VKNWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L5VKNWR",
     "description": "UBeesize 12\" LED Ring Light with 62\" Tripod Stand is the strongest all-around choice here. Equipped with 240 high-efficiency leds, this 10w ring light delivers bright, stable and evenly diffused illumination. Adjust power, color temperature and brightness directly from the responsive touch-control panel.\n\nSet next to Magnetic 6000mAh Selfie Ring Light for iPhone 448LED RGB Light with Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "240 high-efficiency leds",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G9oGeH8GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGDB8NHK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGDB8NHK",
     "description": "Magnetic 6000mAh Selfie Ring Light for iPhone 448LED RGB Light with Stand is a strong alternative worth comparing directly against the top pick. This ring light features a dual-sided magnetic phone mount, allowing you to attach your phone on either side for different shooting needs. 6000 mAh rechargeable battery:powered by a high-capacity 6000mAh battery, this selfie light for iphone provides ultra-long runtime, up to 900 minutes (15 hours) at the lowest brightness setting.\n\nSet next to UBeesize 12\" LED Ring Light with 62\" Tripod Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Double-sided magnetic phone holder",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FuYi++BaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3LM6Q73?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3LM6Q73",
     "description": "2\" Ring Light with 69\" Tripod Stand and Phone Holder Kit is a strong alternative worth comparing directly against the top pick. The phone tripod with light kits is equipped with 10-level brightness from 10%-100% & 3 color temperatures from 3000-6000k (warm, natural and cold ), ensuring you can get proper brightness anytime anywhere. Adjustable tripod for iphone with light is made of high-quality aluminum, extending from 39 to 69 inches (to the top of the light head) to meet your various height needs.\n\nAgainst UBeesize 12\" LED Ring Light with 62\" Tripod Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Newest full screen design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kFDjToliL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08B3X7NXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08B3X7NXC",
     "description": "SENSYNE Ring Light with Stand is a strong alternative worth comparing directly against the top pick. 3 Color modes (warm, natural, cool) with 10 brightness levels let you easily create soft, even lighting for tiktok, zoom calls, makeup, and video recording. 7\" to 50\", well suited to desk use, standing filming, or full-body shots.\n\nSet next to UBeesize 12\" LED Ring Light with 62\" Tripod Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "well suited lighting for video, makeup & streaming",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hLOYHG5nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JPCSDMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JPCSDMP",
     "description": "Weilisi 10\" Ring Light with Stand 72'' Tall & Phone Holder, 38 Color Modes is a strong alternative worth comparing directly against the top pick. New RGB dynamic modes and 3 normal colors: selfie ring light has warm light, white light, daylight, red, yellow, green, sky blue, blue, purple, RGB light provide 39 dynamic, breathing and illusory color mode. Our light ring features exclusive stepless speed regulation and dimming.\n\nThis tripod for the ring light reaches a maximum height of 62\" and an overall height of up to 72\", a detail worth checking closely before choosing between this and UBeesize 12\" LED Ring Light with 62\" Tripod Stand.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "New RGB dynamic modes and 3 normal colors",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411b-RrcpqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC4RQ5YL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC4RQ5YL",
     "description": "EMART 10\" Ring Light with 55\" Extendable Tripod Stands and Phone Holder is the most affordable pick here that still clears the capability floor for this category. Our 10 inch ring light with stand has 3 colour temperature (white, warm white and yellow white) and 10 brightness levels, a variety of options fill light for your video recording and picture. Our ringlight tripod stand can be adjust from 20\" to 51\" that applies to desktop or floor.\n\nSet next to UBeesize 12\" LED Ring Light with 62\" Tripod Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Dimmable LED fill light",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311mDtMo3TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP3XCSRX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP3XCSRX",
     "description": "Ring Light with Stand Tripod for iPhone, Evershop 10” Overhead Camera Mount is the top-tier pick in this comparison. This phone tripod with light combines the flexibility of an overhead light with the stability of a floor stand. The ultra-flexible arm on this overhead phone mount with light tilts, swivels, and extends in just 1 second, offering wider lighting coverage than standard stands.\n\nSide by side with UBeesize 12\" LED Ring Light with 62\" Tripod Stand, the real difference worth noting is the 1/4” screw fits phones, gopros, webcams, and more (not for heavy cameras).\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "All-in-one ring light for any space",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51taeRRFx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648",
     "description": "Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference is a strong alternative worth comparing directly against the top pick. 2025New upgraded ring light, using a new design concept. The evershop small ring light features a USB-powered design, excluding batteries, and can be used with PC/laptop/mobile power/charging plug, making it plug and play.\n\nUBeesize 12\" LED Ring Light with 62\" Tripod Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "New adjustable multifunctional stand",

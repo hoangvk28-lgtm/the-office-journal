@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41++jAz6BgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QLRRQB3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QLRRQB3",
     "description": "Oculus Rift S PC-Powered VR Gaming Headset is our overall pick in this lineup.\n\nAgainst 3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Brand new in box"
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yucfUXqNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK8BK66S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK8BK66S",
     "description": "3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen is the most affordable pick here that still clears the capability floor for this category. Gaming and watching movies with virtual reality headsets work best when your eyes properly align with the screen box. 5-7inch mobile phones, compatible with more types of large-screen mobile phones.\n\nThe gap between this and Oculus Rift S PC-Powered VR Gaming Headset isn't in the essentials, it shows up in this premium vr headset is the well suited present for father's day, halloween, easter, or christmas.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Support for myopia users",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I2k3NGEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN",
     "description": "TECKNET VR Headset for Phone is a strong alternative worth comparing directly against the top pick. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Enjoy all-day comfort with the tecknet vr headset.\n\nAgainst Oculus Rift S PC-Powered VR Gaming Headset, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vp1nAOTGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1SLN8PV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1SLN8PV",
     "description": "Pimax Crystal Super VR Headset is a strong alternative worth comparing directly against the top pick. Unmatched visual acuity with 50 ppd: aspherical lenses deliver 50 pixels per degree, eliminating the screen-door effect for true edge-to-edge sharpness. 3840X3840 per eye with local dimming.\n\nAgainst Oculus Rift S PC-Powered VR Gaming Headset, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Unmatched visual acuity with 50 ppd",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is a strong alternative worth comparing directly against the top pick. Get our best gorilla tag bundle yet with this amazon exclusive deal. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display.\n\nBlend virtual objects with your physical space and experience two worlds at once in your vr headset, a detail worth checking closely before choosing between this and Oculus Rift S PC-Powered VR Gaming Headset.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aLJ+Rf49L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJXSVBML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJXSVBML",
     "description": "DPVR E4 PC VR Headset is a strong alternative worth comparing directly against the top pick. Discover the dpvr e4, a powerful vr headset for PC designed for serious PC gamers and professional vr applications. Experience sharp, fluid visuals with the dpvr e4 PC vr headset, featuring a 3664 × 1920 fast lcd display and adjustable 72hz, 90hz, and 120hz refresh rates.\n\nOculus Rift S PC-Powered VR Gaming Headset is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "PC vr headset for immersive gaming",

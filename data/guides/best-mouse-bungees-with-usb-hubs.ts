@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41N3NS+riiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C81FSVCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C81FSVCC",
     "description": "Pulsar Gaming Gears Micro Bungee ES is our overall pick in this lineup. Eliminate tangles and eliminate drag of your cable. 360 Free motion - experience unrestricted movement, free from tangled cables and limited range.\n\nAgainst Ajazz Games Mouse Bungee Mouse Cord Clip Cord Management System Flexible, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mouse bungee's base weight is what keeps it anchored during fast flick shots, a light plastic base can slide or tip under aggressive movement, so check the actual weight spec rather than assuming any bungee holds firm.",
     "specs": [
       "Eliminate tangles and eliminate drag of your cable",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eMhPxWaeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CYPTS1T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CYPTS1T",
     "description": "Ajazz Games Mouse Bungee Mouse Cord Clip Cord Management System Flexible is a strong alternative worth comparing directly against the top pick. The special design of the three-section silicone clip can easily fix all types of mouse cables, can also prevent the cable from being worn during use. ABS non-slip silicone pad has strong self-adhesiveness, and the base material has a solid counterweight.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Clearance height that's too low still lets the cable drag against the mousepad during use, while too high adds noticeable sway and tension on the USB connector, so the ideal range sits around 12 to 18 cm.",
     "specs": [
       "Maximum flexibility",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vh2AEk0pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074XKRKL1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074XKRKL1",
     "description": "Enhance Pro Gaming Mouse Bungee Cable Holder 4 Port USB Hub with 7 LED Color is a strong alternative worth comparing directly against the top pick. Offers unparalleled mouse motion response, LED ambient lighting, & USB ports for hot-swapping gaming mice, keyboards, and headsets. Responds to mouse motion with fluid support in all directions for an easier time lining up accurate shots or making small mouse adjustments.\n\nPulsar Gaming Gears Micro Bungee ES is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mouse bungee's base weight is what keeps it anchored during fast flick shots, a light plastic base can slide or tip under aggressive movement, so check the actual weight spec rather than assuming any bungee holds firm.",
     "specs": [
       "Pro gaming mouse bungee",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mHf6iK8qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HCF3W5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HCF3W5Q",
     "description": "Razer Gaming Mouse Bungee V3 Chroma is the priciest pick in this lineup. An adjustable spring allows for the mouse cord to be threaded in the best angle to eliminate tangles during play.\n\nPulsar Gaming Gears Micro Bungee ES lands in a similar spot overall, but the deciding factor between the two is fit different types of mouse cables (rubber, braided, paracord) from major brands.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Clearance height that's too low still lets the cable drag against the mousepad during use, while too high adds noticeable sway and tension on the USB connector, so the ideal range sits around 12 to 18 cm.",
     "specs": [
       "Wireless-like experience",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Pzgd4wH4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8C9QVT9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8C9QVT9",
     "description": "KIWIFOTOS Mouse Bungee RGB Gaming Mouse Cord Holder Controller is a strong alternative worth comparing directly against the top pick. The mouse cord holder is shaped like a spider, the bottom is a certain distance from the desktop, the four corners of the bottom of the mouse cord bungee with silicone pads, non-slip, anti-wear, and easy to clean. The USB hub and type-c ports are easy to connect and tight enough that they won't disconnect during use.\n\nPulsar Gaming Gears Micro Bungee ES is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mouse bungee's base weight is what keeps it anchored during fast flick shots, a light plastic base can slide or tip under aggressive movement, so check the actual weight spec rather than assuming any bungee holds firm.",
     "specs": [
       "Flexible silicone bungee arm",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OEqGM5VXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K88TDFD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K88TDFD",
     "description": "LOKI Gaming Mouse Bungee Stand is a strong alternative worth comparing directly against the top pick. Flexible silicone bungee arm holds braided and non-braided mouse cables suspended to eliminate drag and pull the mouse cord during the game. 0 ports on the bungee's base can be used to charge the power devices and peripherals according to your requirements.\n\nSide by side with Pulsar Gaming Gears Micro Bungee ES, the real difference worth noting is impressive RGB lighting to match your tower, mouse, headset, and keyboard's lighting effects.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Clearance height that's too low still lets the cable drag against the mousepad during use, while too high adds noticeable sway and tension on the USB connector, so the ideal range sits around 12 to 18 cm.",
     "specs": [
       "Flexible silicone bungee arm holds braided and non-braided mouse",

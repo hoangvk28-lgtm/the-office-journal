@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Cce61eyIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYNKQ39G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYNKQ39G",
     "description": "GOOVIS G3 MAX Carry Bundle is our overall pick in this lineup. 120Hz smooth gaming & true blu-ray 3dsupports up to 120hz refresh rate for ultra-smooth, low-blur aaa gaming. 0D with digital feedback and 58 to 74mm mechanical ipd adjustment.\n\nDPVR E4 PC VR Headset is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Imax-grade 1000\" virtual screen visualspowered by goovis exclusive asph",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aLJ+Rf49L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJXSVBML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJXSVBML",
     "description": "DPVR E4 PC VR Headset is a strong alternative worth comparing directly against the top pick. Discover the dpvr e4, a powerful vr headset for PC designed for serious PC gamers and professional vr applications. Experience sharp, fluid visuals with the dpvr e4 PC vr headset, featuring a 3664 × 1920 fast lcd display and adjustable 72hz, 90hz, and 120hz refresh rates.\n\nGOOVIS G3 MAX Carry Bundle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "PC vr headset for immersive gaming",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EZjiXAZTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095P8M51L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095P8M51L",
     "description": "The Earphones of DMAS for Pimax Vision 5K is a strong alternative worth comparing directly against the top pick. Experience superior sound performance that surpasses competitors, providing an immersive gaming experience like never before. Enjoy the comfort reminiscent of the g2 headset, allowing you to stay connected with family members while indulging in your favorite games without sacrificing comfort.\n\nGOOVIS G3 MAX Carry Bundle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Audio quality",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QhYSb3gKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y5NNP2B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y5NNP2B",
     "description": "HTC Vive Pro Focus Plus 6DOF VR Headset in Almond White Bundle Including VR is a strong alternative worth comparing directly against the top pick.\n\nGOOVIS G3 MAX Carry Bundle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "See full specifications on the product listing"
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31azpEwrHiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DHG4SV",
     "description": "TECKNET VR Headset for Phone is the best-value option in this roundup, priced lowest without a real capability gap. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Enjoy all-day comfort with the tecknet vr headset.\n\nGOOVIS G3 MAX Carry Bundle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -355,7 +355,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pMr4jRWsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2WDLQQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2WDLQQP",
     "description": "Sony Playstation VR Marvel's Iron Man Bundle is a strong alternative worth comparing directly against the top pick. Become iron man with the sony playstation vr marvel's iron man vr bundle. Pop in the included marvel's iron man vr game disc into your playstation 4 console and put on the vr headset to become iron man.\n\nGOOVIS G3 MAX Carry Bundle covers similar ground, though don the playstation vr headset to suit up as the armored avenger in an original iron man adventure! Is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Become iron man with the sony playstation vr marvel's iron man vr bundle",

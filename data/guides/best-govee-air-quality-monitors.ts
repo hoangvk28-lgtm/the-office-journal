@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u0JXRgaEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1K7GNPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1K7GNPM",
     "description": "Temtop M10+ 6-in-1 CO2 Meter & Indoor Air Quality Monitor is the top pick in this comparison. 5, tvocs, temperature, and humidity in one compact device. Utilize the temtop app for air quality updates, historical data analysis, and convenient device calibration, all from your smartphone.\n\nAgainst Govee Indoor Hygrometer Thermometer 2Pack H5075 with Bluetooth App Control, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Indoor air quality monitor with temperature & humidity tracking: monitor co2",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41g8YBK+u4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0872X4H4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0872X4H4J",
     "description": "Govee Indoor Hygrometer Thermometer 2Pack H5075 with Bluetooth App Control is a strong alternative worth comparing directly against the top pick. Simply download the govee home app, search for and select h5075, and pair the room thermometer hygrometer successfully within minutes. 54°f while humidity is ±3%RH.\n\nTemtop M10+ 6-in-1 CO2 Meter & Indoor Air Quality Monitor lands in a similar spot overall, but the deciding factor between the two is you'll receive a notification alert once the temperature or humidity is out of preset range.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Easy to use",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xzPQ9da8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZV1XG6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZV1XG6Y",
     "description": "5 H5106 is a strong alternative worth comparing directly against the top pick.\n\nSet your target air quality and link with your other goveehome smart appliances, which is the main thing that distinguishes this pick from Temtop M10+ 6-in-1 CO2 Meter & Indoor Air Quality Monitor.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "High accuracy & fast refresh data",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dkotKfkLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFMZL15X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFMZL15X",
     "description": "GoveeLife Smart Air Quality Monitor CO2 Detector H5140 is a strong alternative worth comparing directly against the top pick. Equipped with the scd4x co2 sensor (photoacoustic ndir principle), it ensures accuracy of ±(40ppm + 5%), a 5s refresh rate, and built-in pressure compensation for any altitude. When co2 levels, temperature, or humidity exceeds customizable thresholds, this air monitor triggers three types of warnings: a built-in buzzer, instant app notifications, and detailed email reports.\n\nSet next to Temtop M10+ 6-in-1 CO2 Meter & Indoor Air Quality Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Fast & accurate",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qfZxwlglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3",
     "description": "Amazon Smart Air Quality Monitor is a strong alternative worth comparing directly against the top pick. An alexa air quality monitor that makes it easy to understand what’s in your indoor air. 5), volatile organic compounds (vocs), carbon monoxide (co), humidity, and temperature.\n\nSet next to Temtop M10+ 6-in-1 CO2 Meter & Indoor Air Quality Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Alexa air quality monitor that makes it easy to understand what’s in your indoor air",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ciDTiO2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB",
     "description": "BREATHE Airmonitor Plus Indoor Air Quality Monitor w/CO2 is a strong alternative worth comparing directly against the top pick. & 6-Hour battery: the latest breathe airmonitor plus gen 2 features upgraded battery performance with up to 6 hours of portable use, plus 90-day app data history and data export. 5, pm10, tvoc, formaldehyde (hcho), temperature and humidity in real time.\n\nTemtop M10+ 6-in-1 CO2 Meter & Indoor Air Quality Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "& 6-Hour battery: the latest breathe airmonitor plus gen",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41APRBVaWTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQ6P8JLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQ6P8JLD",
     "description": "Govee Indoor Hygrometer Thermometer 3Pack H5075 with Bluetooth App Control is a strong alternative worth comparing directly against the top pick. Download the govee home app, search for and select h5075, and pair the room thermometer hygrometer successfully in one minute. This room humidity gauge is easy to read with the 3-inch bright lcd screen.\n\nWeighing this against Temtop M10+ 6-in-1 CO2 Meter & Indoor Air Quality Monitor, you'll receive a notification alert once the temperature or humidity is out of the preset range ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Large display",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516COKKwOXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y36FWTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y36FWTT",
     "description": "Govee Indoor Hygrometer Thermometer H5075 with Bluetooth App Control is the best-value option in this roundup, priced lowest without a real capability gap. The govee wireless thermometer hygrometer supports all basic functions as well as smart functions such as remote monitoring and temp humidity graphs. This room humidity gauge is easy to read due with a 3-inch bright lcd screen with large numbers.\n\nThe gap between this and Temtop M10+ 6-in-1 CO2 Meter & Indoor Air Quality Monitor isn't in the essentials, it shows up in you'll receive an instant alert once the temperature or humidity is out of its preset range.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Govee wireless thermometer hygrometer supports all basic functions",

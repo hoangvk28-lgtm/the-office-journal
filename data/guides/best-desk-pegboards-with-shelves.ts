@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "14 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51v-7P2kqkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVDSJPL5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVDSJPL5",
     "description": "A full pegboard system with a steel storage shelf included, mounted with three clamp points rather than one, which meaningfully helps offset the extra forward leverage the shelf adds once loaded.\n\nIt's worth checking the shelf's own weight rating separately from the board's general hook capacity, since the two aren't automatically the same number even on a well-built system like this.\n\nThe standout detail is that steel shelf construction holds up to real daily use. Balancing that out, small review count so far.",
     "specs": [
       "47 x 31 inch steel panel",
@@ -207,7 +207,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "54 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41oUaLqsLtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4R17HMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4R17HMV",
     "description": "A compact clamp-on metal shelf with a small pegboard section and pencil holder, a lighter-weight option for buyers who want shelf storage without a full desk-back panel.\n\nBecause the shelf itself is the main feature here rather than an add-on to a larger board, its forward leverage on a single clamp is worth checking against your desk edge stability before loading it heavily.\n\nMetal build holds up better than a plastic shelf.",
     "specs": [
       "Metal clamp-on shelf",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "4.9 stars from Amazon ratings",
     "reviews": "66 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31h2QOu6ArL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJ21TD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJ21TD4",
     "description": "A tray-style shelf mounted under the desk rather than on the back edge, which changes the leverage profile entirely since the load hangs below the desk rather than projecting forward at height.\n\nUnder-desk mounting avoids the forward-leverage tipping risk of a back shelf. Both are worth keeping in mind before deciding.",
     "specs": [
       "30.2 inch tray length",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "744 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XfsAb0YwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK13ZHNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK13ZHNJ",
     "description": "Like the PEGZONE tray, this mounts horizontally under the desk, which keeps its tipping-leverage profile lower than a vertically mounted shelf would carry.",
     "specs": [
       "36 inch tray length",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P+OzLibcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WZCD5J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WZCD5J8",
     "description": "Brady M211 Portable Bluetooth Label Printer Kit (M211-KIT) is the strongest all-around choice here. Use the m211 label printer, express labels mobile app, and a phone to create and print labels. Attachable magnet for hands-free label creation.\n\nHeld up against Brady M510 Portable Industrial Label Printer Kit with Carrying Case, both cover the basics equally well, what actually separates them is hard case protects and stores printer, labels and accessories.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Use the m211 label printer",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UAMSHy-LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DL72WMKQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DL72WMKQ",
     "description": "Brady M510 Portable Industrial Label Printer Kit with Carrying Case is a strong alternative worth comparing directly against the top pick. 5\" labels with edge-to-edge printing and a wide range of text sizes. 5\" per second to get work done faster.\n\nThe gap between this and Brady M211 Portable Bluetooth Label Printer Kit (M211-KIT) isn't in the essentials, it shows up in backlit full-color lcd graphics display for easier labeling in low-lit areas.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Create large 1.5\" labels with edge-to-edge printing and a wide range of text sizes",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oUj0GXeCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFM94L6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFM94L6S",
     "description": "Brady M511 Portable Wireless Industrial Label Printer is a strong alternative worth comparing directly against the top pick. Go edge to edge with text, graphics and barcodes. 8+ Hours of work; 1,000 labels on a single charge.\n\nWeighing this against Brady M211 Portable Bluetooth Label Printer Kit (M211-KIT), resists 6’ drops, shocks, 250-pound crushes and blowing sand and dust (mil-std-810g) ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print up to 1.5” labels",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mrYwucufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DL6LNZL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DL6LNZL3",
     "description": "Brady M410 Handheld Portable Label Printer Kit with Carrying Case is a strong alternative worth comparing directly against the top pick. Print pre-sized or continuous labels up to 1\" wide with edge-to-edge printing. 110+ Hassle-free drop-in cartridges with 12+ purpose-built materials to take on whatever your work demands.\n\nBrady M211 Portable Bluetooth Label Printer Kit (M211-KIT) covers similar ground, though the intuitive qwerty kepad or a PC is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print pre-sized or continuous labels up to 1\" wide with edge-to-edge printing",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519pHc02JyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYFZ32KY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYFZ32KY",
     "description": "Brady M610 Handheld Label Maker with Hard Case (M610-KIT). Durability Meets is a strong alternative worth comparing directly against the top pick. Design and print labels using a keypad or desktop software. Print 4,500 labels on a full charge.\n\nSide by side with Brady M211 Portable Bluetooth Label Printer Kit (M211-KIT), the real difference worth noting is print labels at 2” per second print speed.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Design and print labels using a keypad or desktop software",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51txhDUP1jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYFDQW2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYFDQW2P",
     "description": "Brady M710 Bluetooth & Wi-Fi Portable Label Printer with Hard Case is a strong alternative worth comparing directly against the top pick. Stay connected wherever your work happens with enhanced bluetooth and wi-fi. 3” Per second, plus cut labels automatically.\n\nSide by side with Brady M211 Portable Bluetooth Label Printer Kit (M211-KIT), the real difference worth noting is print 4,500 labels on a full battery charge.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Stay connected wherever your work happens with enhanced bluetooth and wi-fi",

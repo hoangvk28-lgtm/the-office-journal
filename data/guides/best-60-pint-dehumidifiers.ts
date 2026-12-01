@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lwVXAxeLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR3RFX7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR3RFX7",
     "description": "80 Pint Dehumidifier for Basement 5000 Sq. With Drain Hose is the top pick in this comparison. Remove up to 80 pints of moisture per day and cover spaces up to 5,000 sq. This certified dehumidifier removes moisture efficiently while using less energy, helping keep utility costs down.\n\n28 ft drain hose for continuous gravity drainage ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Remove up to 80 pints of moisture per day",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fB9xzclvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42TW3MS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42TW3MS",
     "description": "Arecovas 52 Pints Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. Discover the benefits of arecovas powerful dehumidifier, which efficiently removes up to 52 pints of moisture each day at 95°f and 90% humidity! Get ready to experience the 2025 energy star dehumidifier!\n\nArecovas dehumidifier featuring three custom modes: dehu (maintains ideal humidity), dry (accelerates clothes drying), and cont (continuous dehumidification), all accessible with a single touch, a detail worth checking closely before choosing between this and 80 Pint Dehumidifier for Basement 5000 Sq.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Discover the benefits of arecovas powerful dehumidifier",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21VXFjxyg0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMPQGMDR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMPQGMDR",
     "description": "Ft with Auto Shut Off is the most affordable pick here that still clears the capability floor for this category. Ft, this 60 pints dehumidifier helps reduce excess moisture in basements, bedrooms, bathrooms and living areas. Built with an energy star certified design, this home dehumidifier delivers efficient moisture removal with a low-noise compressor for less disruption to your daily routine.\n\nSide by side with 80 Pint Dehumidifier for Basement 5000 Sq. With Drain Hose, the real difference worth noting is use the clear control panel to choose a target humidity setting from 30% to 80%, select from 3 fan speeds, or programme the 24-hour timer around your schedule.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "High-capacity moisture control",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vK226ZxpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ2PXG1R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ2PXG1R",
     "description": "Midea 60 Pint Dehumidifier with Pump is the priciest pick in this lineup. Ft efficient large dehumidifier: this dehumidifier for basement improves functionality. 3 drainage options: this dehumidifier with drain hose and built-in pump, allowing drains vertically or horizontally into a sink or out of a window.\n\nHeld up against 80 Pint Dehumidifier for Basement 5000 Sq. With Drain Hose, both cover the basics equally well, what actually separates them is this smart dehumidifier is wi-fi enabled and can be controlled from anywhere through the cloud using the smarthome app on ios or android.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "5500 sq.ft efficient large dehumidifier: this dehumidifier for basement",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PVrmTchaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF",
     "description": "Ft Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D is a strong alternative worth comparing directly against the top pick. Don't fall for competitors' word games. 80 pint/day in the humid mid-summer (95°f, 95%RH); 56 pint/day in the warm, damp basement (86°f, 80%RH)!\n\nBreaking industry barriers, one of the first brands to achieve energy star most efficient 2025, which is the main thing that distinguishes this pick from 80 Pint Dehumidifier for Basement 5000 Sq.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Don't fall for competitors' word games",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41q7NWnskqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F47LZB7B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F47LZB7B",
     "description": "AIRPLUS 4500 Sq Ft Dehumidifier for Bedroom is a strong alternative worth comparing directly against the top pick. Removing up to 70 pints (under 90% RH @ 95°f condition) of moisture per day, airplus dehumidifiers has superior performance. Compared with manual drainage, connecting with a dehumidifier hose to drain continuously saves a lot of effort.\n\nSide by side with 80 Pint Dehumidifier for Basement 5000 Sq. With Drain Hose, the real difference worth noting is set desired humidity and adjust wind speed to achieve the expected dehumidification effect.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Superior performance & efficient dehumidification",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/2125jn-3fwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP1L6W89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP1L6W89",
     "description": "Frigidaire 50 Pint Dehumidifier w/Wifi is a strong alternative worth comparing directly against the top pick. Capture dust from the air and keep your dehumidifier working efficiently with our easy-to-clean washable filter. Maximize your comfort with customized control over the amount of humidity in your room.\n\nCapture dust from the air and keep your dehumidifier working efficiently with our easy-to-clean washable filter, which is the main thing that distinguishes this pick from 80 Pint Dehumidifier for Basement 5000 Sq.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Easy to clean washable filter",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RomUBikUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H71FKS98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H71FKS98",
     "description": "Ft Dehumidifier for Basement, with Drain Hose, Humidity is a strong alternative worth comparing directly against the top pick. This dehumidifier for basement and home features flexible 45 to 80 pints dehumidification output with an ultra-wide 4500 square feet coverage range, offering premium whole-space moisture control. Ft with 45‐80 pints adjustable dehumidification output this home dehumidifier holds the prestigious energy star 2026 certification.\n\n80 Pint Dehumidifier for Basement 5000 Sq. With Drain Hose lands in a similar spot overall, but the deciding factor between the two is built‐in high‐precision smart sensors track ambient humidity and auto‐adjust operation to maintain well‐balanced indoor moisture.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Dehumidifier for basement and home features flexible 45 to 80 pints",

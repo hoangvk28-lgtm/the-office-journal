@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "The newest, highest-capacity Kindle Scribe with handwriting-to-text conversion included in the ecosystem, plus a color display for reviewing marked-up notes and documents.\n\nHighest storage and color display of any pick here. On price, it's actually priced above Amazon Kindle Scribe, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "64GB storage",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P",
     "description": "Same handwriting-to-text feature set as the Colorsoft above without the color display or extra storage, at roughly 40% less cost.\n\nOn the other side, No color display for reviewing notes.",
     "specs": [
       "16GB storage",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "329",
     "imageUrl": "https://m.media-amazon.com/images/I/41StVO0JWOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP",
     "description": "Cheaper than the Kindle Scribe options and includes handwriting recognition alongside a full 16384-level pressure-sensitive stylus for sketching, a combination the Kindle and reMarkable lineups don't offer in the same device.",
     "specs": [
       "10.95 inch color display",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "180",
     "imageUrl": "https://m.media-amazon.com/images/I/31dwpvU+C7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2SHL3DH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2SHL3DH",
     "description": "The same core XPPen hardware and AI handwriting features as the pick above, listed as a separate bundle at a slightly higher price, compare the current listings for exact accessory differences before choosing between the two.\n\nThe real tradeoff against that pick: Costs more than the other XPPen listing with a slightly lower rating, verify what's actually different in the current bundle.\n\nOn the other side, Costs more than the other XPPen listing with a slightly lower rating, verify what's actually different in the current bundle.",
     "specs": [
       "10.95 inch color display",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "Handwriting conversion is available, but advanced AI note-organization features require the paid reMarkable Connect subscription.\n\nOn the other side, Full AI note-organization feature set requires a paid subscription.",
     "specs": [
       "Marker Plus stylus included",

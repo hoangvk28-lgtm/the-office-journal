@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tK6ge5U3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J",
     "description": "This is a pen display, not a standalone device, requiring a Windows or Mac host to function. 6-inch IPS screen combines 72% NTSC (100% SRGB) color gamut with a pre-installed matte film that reduces glare while mimicking paper texture.\n\nThe battery-free AP50 stylus delivers 8192 pressure levels with tilt support, and eight press keys plus two pen buttons cover most shortcut needs. The box includes a pen holder, eight replacement nibs, a drawing glove, and both USB and AC adapter cables, with a 1-year warranty backing the hardware.",
     "specs": [
       "11.6in FHD IPS, 72% NTSC gamut",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RI5FTKpOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB1GCGXT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB1GCGXT",
     "description": "The 16-inch display uses a genuine 2560x1600 QHD resolution at a 16:10 aspect ratio with full lamination and anti-glare etched glass across a wide 178-degree angle.\n\nThe X3 Pro smart chip stylus delivers industry-first 16K pressure levels, doubling the still-common 8192 standard. A built-in foldable stand adjusts working posture directly, paired with a wireless shortcut remote and an X-Edge wrist rest specifically designed to reduce tension during long sessions.",
     "specs": [
       "16in QHD (2560x1600), 159% SRGB",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LyICuap1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJMJZTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJMJZTG2",
     "description": "5K WQXGA resolution (2560x1600) delivers sharp, detailed visuals backed by Wacom's mature Cintiq engineering. Pro Pen 3 offers 8192 pressure levels with tilt support, three shortcut keys, and a holder that mounts to either side of the display.\n\n99% DCI-P3 and 100% SRGB coverage at 8-bit color depth gives a wide, cinema-relevant gamut for digital art and design work. Built-in fold-out legs provide a 20-degree working angle out of the box, and USB-C connects to computers with DisplayPort Alt Mode or Thunderbolt 3/4 input directly.",
     "specs": [
       "16in QHD (2560x1600), Pro Pen 3",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IiG1s0SSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31",
     "description": "0 brings genuine 16,384 pressure sensitivity with 2g initial activation force, and the thin nib with tilt auto-alignment specifically targets reduced parallax versus older Huion generations. 0 with nano-etching cuts glare and image noise while keeping the paper-textured surface intact.\n\n709 and 90% Adobe RGB. 7mm profile, it's portable despite the screen.",
     "specs": [
       "16,384 pressure levels, ΔE<1.5 factory calibrated",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bkf5MpopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHGVXB59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHGVXB59",
     "description": "3 Pro, using the newer X3 Pro smart chip for smoother, more precise lines. Color accuracy steps up to 125% SRGB, 107% Adobe RGB, and 95% Display P3, wider than the original model.\n\nThe TÜV Rheinland-certified screen adds ten steps of soft-light treatment for eye comfort during long sessions. Setup instructions are specifically written for less tech-savvy users, and the included AC42 adjustable stand supports up to 90 degrees for better posture and heat dissipation.",
     "specs": [
       "V2: 90ms response, 20% better accuracy",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cPrr4RaJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3XGGK6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3XGGK6B",
     "description": "6-inch FHD screen targets zero-parallax drawing with 124% SRGB coverage, switchable across SRGB, Adobe RGB, and DCI-P3 color spaces. The battery-free stylus carries two programmable hot keys plus 16K-level pressure sensitivity and 60-degree tilt recognition.\n\nDual Type-C ports allow blind plug-in from either side, and a single full-featured USB-C cable connects computers, laptops, Android phones, and tablets directly.",
     "specs": [
       "11.6in FHD, 124% SRGB, zero-parallax",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412+PPmmfgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHN8GB51?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHN8GB51",
     "description": "0 delivers 16,384 pressure levels and 5080 LPI resolution for capturing the finest detail, backed by three side keys and a dust-proof grip. 709) across 178-degree viewing angles.\n\nA recessed Type-C port, deeper than standard, locks the cable securely and prevents accidental disconnects, a practical detail.",
     "specs": [
       "15.6in full-laminated, 120% SRGB",

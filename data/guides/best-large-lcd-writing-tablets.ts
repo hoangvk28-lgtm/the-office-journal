@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41wEeIwx-TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFMNCYT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFMNCYT2",
     "description": "At 16 inches, this is tied for the largest screen size available in this category, sold as a 2-pack for strong per-unit value. The largest available screen size. On value, which is worth weighing if cost is your deciding factor between the two. On the other side, Less portable than any smaller size.",
     "specs": [
       "16 inch screen, 2-pack",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41rU8EmVKML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4ZYY238?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4ZYY238",
     "description": "A single genuine 16 inch screen with two pens included, appropriate for a shared household board where more than one person might write at the same time.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "16 inch screen",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41wUVCcvDNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0765SHPK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0765SHPK9",
     "description": "At 15 inches, just below the 16 inch tier, this is explicitly marketed as an office working display board, appropriate for a shared team space needing team-visible notes.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "15 inch large screen",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41t9uG0evoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6",
     "description": "5 and 10 inch screens, without the desk-space demands of the 15 and 16 inch options above.\n\nThe real tradeoff against that pick: Not the absolute largest size available.\n\nOn the other side, Higher price than compact alternatives.",
     "specs": [
       "11.5 inch full-screen display",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ax4yAz9qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01IUIJS42?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01IUIJS42",
     "description": "5 Pack - Heavy Duty Magnetic Badge Holders - Fold Over Shirt Pocket or Belt is our overall pick in this lineup. Strong magnets - great for shirt or suit pocket or fold over belt placement - securely clips to any breast pocket, from wool coats to fancy dress shirts to nurse scrubs. Shielded magnet pocket card protector does not interfere with info from swipe cards - simple plastic vinyl holders for everyday use.\n\nWeighing this against Wisdompro Leather ID Badge Holder Lanyard with Zipper Pocket, magnetic backing - no pin or clip to make holes in shirts or suit pockets while displaying name tag ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Strong magnets - great for shirt or suit pocket",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WFpDzvbgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N8T3MAK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N8T3MAK",
     "description": "Wisdompro Leather ID Badge Holder Lanyard with Zipper Pocket is a strong alternative worth comparing directly against the top pick. Front id window with clear cover features visibility and side zipper pocket for cash, keys and other small stuff; non-full 3 card sized back and 1 card sized front card slot for easy management and access.\n\nAgainst 5 Pack - Heavy Duty Magnetic Badge Holders - Fold Over Shirt Pocket or Belt, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Front id window with clear cover features visibility and side zipper pocket for cash",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418EyCfi1KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BR7Y4D62?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BR7Y4D62",
     "description": "TaoBary 3 Pcs Magnetic Badge Holder for Shirt Pocket Badge Holder Belt is a strong alternative worth comparing directly against the top pick. You will receive 3 pieces of magnetic badge holders in black color, black color gives people a simple and stable feeling, suitable for formal or daily occasions, sufficient quantity can meet your use and share needs. Badge covers have transparent pockets on the front and back to hold more cards and to protect the card effectively, the clear appearance allows you to see the contents clearly.\n\nSet next to 5 Pack - Heavy Duty Magnetic Badge Holders - Fold Over Shirt Pocket or Belt, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Magnetic badge holders",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kt9-jnV2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H18JBV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H18JBV9",
     "description": "PU Leather ID Badge Holder is a strong alternative worth comparing directly against the top pick. Made from PU leather, the life-mate badge holder is more durable and comfortable than the plastic one. A credit card slot in front, which could also hold a work id/school id, and a non-full card slot in the back, which could hold a credit card and some cash.\n\n5 Pack - Heavy Duty Magnetic Badge Holders - Fold Over Shirt Pocket or Belt is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Product material",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L2jfj0u8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TT4G4LT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TT4G4LT",
     "description": "Teskyer 2 Pack Double Sided Clear Badge Holder with Lanyard is a strong alternative worth comparing directly against the top pick. Package including 2 pieces of double-sided clear PU leather id holder and 2 pieces of color-matched durable nylon lanyards. The front and back of this badge holder are designed as transparent windows, the clear id window is made with 100% new PVC material, so your badge can be clearly displayed and your card can be scanned easily too.\n\nSet next to 5 Pack - Heavy Duty Magnetic Badge Holders - Fold Over Shirt Pocket or Belt, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "What you get",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lYKdNbwFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MY4P2DL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MY4P2DL",
     "description": "OneTigris Tactical ID Card Holder Hook & Loop Patch Badge Holder Neck Lanyard is the top-tier pick in this comparison. Features a low-profile, field-ready design with a detachable hook-and-loop front panel. Includes a rugged d-ring and lanyard for vertical or horizontal carry.\n\nThe gap between this and 5 Pack - Heavy Duty Magnetic Badge Holders - Fold Over Shirt Pocket or Belt isn't in the essentials, it shows up in equipped with an elastic loop to secure pens, markers, or small tools.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Features a low-profile",

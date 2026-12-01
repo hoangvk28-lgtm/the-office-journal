@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime is the most complete non-Thunderbolt dock here: 14 ports, up to 160W total output, 10Gbps data and dual 4K display support, listed for Dell, HP, Lenovo and other Windows laptops.\n\nIt suits a permanent desk with many peripherals and a laptop that should charge through the dock.\n\nIt costs about $170 at the time of writing, close to the Thunderbolt docks.",
     "specs": [
       "Ports: 14",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4",
     "description": "The Anker 8-in-1 is the budget pick if you need wired networking: two HDMI outputs listed for dual 4K, gigabit Ethernet, 85W power pass-through and an SD slot, for about $54 at the time of writing.\n\nDual displays depend on your laptop, and you need your own charger for pass-through.",
     "specs": [
       "Outputs: 2 x HDMI (dual 4K listed)",
@@ -94,7 +94,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41e9eAIvbjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ",
     "description": "The UGREEN 7-in-1 is the lowest-priced option here at about $27 at the time of writing, with two HDMI outputs listed for 4K 60Hz, 10Gbps USB-A and USB-C data, and 100W pass-through in an aluminum body.\n\nIt has no Ethernet or card reader.",
     "specs": [
       "Outputs: 2 x HDMI 4K 60Hz",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/310OoVrsP4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM",
     "description": "The Anker Nano 13-in-1 supports three displays (two HDMI and one DisplayPort), with 10Gbps USB-C, three USB-A ports and up to 100W power delivery.\n\nIts detachable 6-in-1 module can travel with you while the main dock stays on the desk.\n\nThree displays depend on your laptop, and it costs about $120 at the time of writing.",
     "specs": [
       "Displays: up to 3 (2 x HDMI, 1 x DP)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Zt6JO09EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW85W3FV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW85W3FV",
     "description": "The Acer 9-in-1 offers two HDMI ports for about $35 at the time of writing.\n\nThe listing gives few other details: no power delivery, data speed or Ethernet information. Check the full listing before buying.",
     "specs": [
       "Ports: 9-in-1",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415StnCe4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWH4ZZ7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWH4ZZ7T",
     "description": "The Anker Nano 8-in-1 is the compact option: 4K 60Hz HDMI, a 10Gbps USB-C port, two USB-A ports, an SD/TF reader and 85W pass-through, for about $30 at the time of writing.\n\nIt suits travel as well as the desk.",
     "specs": [
       "HDMI: 4K 60Hz",
@@ -206,7 +206,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is Thunderbolt 4 certified, which means it has passed Intel's certification for compatibility with Thunderbolt laptops. It is driverless, charges at 100W, and supports dual 4K HDMI displays or a single 6K display, with six USB ports, SD and Ethernet.\n\nIt costs about $200 at the time of writing, the most here.",
     "specs": [
       "Thunderbolt 4 certified",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/313ZbpJoZ0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CM2WKGLC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CM2WKGLC",
     "description": "The UGREEN Revodok Max 208 is a Thunderbolt 4 certified dock at 40Gbps with three Thunderbolt 4 ports, supporting dual 4K 60Hz or a single 8K display, 85W charging, gigabit Ethernet and three USB-A ports.\n\nUGREEN lists compatibility with Macs from M1 to M4 Pro and Max. It costs about $25 less than the Plugable at the time of writing, with less charging power.",
     "specs": [
       "Thunderbolt 4 certified, 40Gbps",

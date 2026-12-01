@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "7,504",
     "imageUrl": "https://m.media-amazon.com/images/I/41qKWKeFzUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYCC4YLN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYCC4YLN",
     "description": "On price, it comes in below La Crosse Technology 513-1419BLv4-INT Backlight Atomic Full Calendar Clock on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current WWVB signal compatibility for your specific region.",
     "specs": [
       "Self-setting atomic sync",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "2,327",
     "imageUrl": "https://m.media-amazon.com/images/I/41Yl3UVTsiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01EZ3C7L2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01EZ3C7L2",
     "description": "From La Crosse Technology, a well-established brand specifically known for atomic clocks, with a backlit full calendar display alongside the time.\n\nOn the other side, Higher price than the basic atomic options.",
     "specs": [
       "Atomic sync, backlit display",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "3,295",
     "imageUrl": "https://m.media-amazon.com/images/I/41gO7GRycsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D97SZPC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D97SZPC9",
     "description": "The highest rating in this comparison, a large-display clock with date and day-of-week information, at a reasonable price.\n\nOn the other side, Verify explicit atomic/radio-sync confirmation on current listing versus a standard digital clock.",
     "specs": [
       "Large display with date/day"
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "289",
     "imageUrl": "https://m.media-amazon.com/images/I/413aK8nsTNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDBR17LL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDBR17LL",
     "description": "Explicitly designed with accessibility for seniors in mind, with 2 USB charging ports built in, a genuine functional addition to the core atomic-sync feature.",
     "specs": [
       "Atomic sync",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "72",
     "imageUrl": "https://m.media-amazon.com/images/I/413bqHe5D7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NBNTRND?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NBNTRND",
     "description": "A big-screen atomic clock for maximum readability, with a smaller review base than the top picks worth noting.\n\nOne spot below Geevon Digital Atomic Alarm Clocks with 2 USB Ports for Seniors Elderly in this ranking, it's priced lower than Geevon Digital Atomic Alarm Clocks with 2 USB Ports for Seniors Elderly. The compromise here is straightforward: Smallest review base and lowest rating in this comparison. What you gain in return: Large screen for strong readability. Whether that trade is worth it depends on which side matters more to you.\n\nWorth knowing before you decide: Large screen for strong readability. On the other side, Smallest review base and lowest rating in this comparison. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "Big screen display",

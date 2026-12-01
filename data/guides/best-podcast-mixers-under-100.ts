@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41swvHU6SaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZDPKPX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZDPKPX5",
     "description": "MAONO G1 Neo Gaming Audio Mixer Audio Interface with XLR Input & 48V is the top pick in this comparison. Essential kit for streaming setup: maonocaster g1 neo is the essential gear for gamers and up-and-coming streamers diving into the world of gaming streaming. Build in pro-preamp and 48v phantom power to fully unleash the potential of your xlr microphone, allowing you to quickly and easily achieve the high-quality audio typically associated with streaming setups.\n\n5mm Mic for Streaming on paper, so the real decision comes down to a specific detail rather than a big capability gap: the voice change feature allows you to bring a whole new dimension to your gaming streams, you can become the female, male, baby, or robot, creating an engaging and entertaining experience for your viewers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Essential kit for streaming setup: maonocaster g1 neo is the",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GchBOqPuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NPCY5P3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NPCY5P3",
     "description": "5mm Mic for Streaming is a strong alternative worth comparing directly against the top pick. Works as an audio mixer station. Four user recordable, eight built-in special audio effects, and various adjustments available for your creation.\n\nAgainst MAONO G1 Neo Gaming Audio Mixer Audio Interface with XLR Input & 48V, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: podcast equipment soundboard supports up to 2 people, 4 devices, and 4 platforms to stream simultaneously.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Works as an audio mixer station",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BTiZvf8PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ13Q47W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ13Q47W",
     "description": "MAONO E2 Gen2 Podcast Equipment Bundle Audio Interface Mixer is a strong alternative worth comparing directly against the top pick. Upgraded podcast equipment bundle: elevate your podcasting, streaming, and studio recording with the e2 gen2 podcast equipment bundle. Crystal-clear audio with xlr interface: the e2 gen2 podcast interface has two premium and low-noise preamps, delivering up to 60db of gain.\n\nSet it next to MAONO G1 Neo Gaming Audio Mixer Audio Interface with XLR Input & 48V and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: add personality with 8 custom sound effects: bring your content to life with the e2 gen2's 8 customizable sound effect buttons.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Upgraded podcast equipment bundle: elevate your podcasting",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ty+oT8IcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLD7FK7C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLD7FK7C",
     "description": "TENLAMP G10 Creator Audio Mixer Bundle with Microphone for Streaming is the priciest pick in this lineup. Capture clean, natural sound with reduced background noise. Well suited to live singing, tiktok streams, and online performances.\n\nSwitch between different voice styles and trigger sound effects like applause or laughter to enhance engagement during streaming or recording sessions.\n\nGo with this pick if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Enhanced vocal clarity with built-in noise reduction.capture",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51HZ3xAKnFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ7C15FC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ7C15FC",
     "description": "Kaschun 4-Channel DJ Audio Mixer is the most affordable pick here that still clears the capability floor for this price tier. 35mm jack, with a+48v phantom power button for microphone/line/guitar/bass/keyboard input. The sound mixer has fixed issues such as insufficient compatibility of old audio mixers on the market and inability to output audio from laptops.\n\nCompared with MAONO G1 Neo Gaming Audio Mixer Audio Interface with XLR Input & 48V, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: includes mixer board*1, ac-adapter*1, type-c powercable*1,user manual*1.\n\nChoose this if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The 4 channel audio mixer is features USB audio interface, xlr",

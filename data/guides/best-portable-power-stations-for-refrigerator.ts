@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313vRlcda7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX1GHYMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX1GHYMM",
     "description": "5 hours more) than competitors at the same capacity. Expansion to 8064Wh with BlueCell 200 batteries keeps a fridge running up to 4 days during extended outages.\n\n65% of kitchen gaps, mounting behind the fridge, on a wall, or in a side cabinet with zero floor space lost, DIY-mountable in 5 minutes. DualGuard UPS switches in 10ms with four intelligent modes (Standard, PV Priority, Time of Use, Customized), and Storm Alert push notifications plus Alexa and Google Home voice control let you check battery status hands-free.",
     "specs": [
       "2016Wh (expandable to 8064Wh), 1800W",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xyTUiOmSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBRD1B8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBRD1B8C",
     "description": "A documented 99% appliance compatibility covers kettles, cookers, and impact drills, and 55-minute 0-80% recharge is fast for 2048Wh. Sub-nano coating and flame-retardant housing back safety even in wet, rugged outdoor conditions, with a 30dB noise floor for undisturbed RV nights.\n\n5kWh (batteries sold separately) covers 4-6 days of essential home devices during extended outages. Fifteen ports include dual full SDC ports, and a 10ms UPS switch, twice as fast as the original Power 1000, keeps devices running through outages. Note MPPT and car charging modules require a separate compatible adapter, not built in.",
     "specs": [
       "2048Wh, expandable to 22.5kWh",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LPWKTY8CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L",
     "description": "HyperFlash tech delivers a genuine 49-minute full recharge at 1600W once enabled in the Anker app, and 2000W output across 10 ports covers most home and RV backup scenarios. At 14% smaller and 11% lighter than similar models, it's a real improvement in portability for the capacity class.\n\nThe battery retains at least 80% capacity after 4000 cycles for a documented 10-year lifespan. Under-10ms UPS switchover keeps CPAP machines and laptops running through outages, and TOU mode via the app helps avoid peak utility charges for remote work setups.",
     "specs": [
       "1024Wh, 2000W output, 10 ports",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8",
     "description": "A documented 6W idle power draw combined with 10% higher efficiency delivers a real 35-hour fridge backup, 20% longer than other 2kWh systems per Anker's own comparison. The 314Ah LFP cells are rated for 10,000 charge cycles, a genuine 15-year lifespan claim.\n\n7 lbs, this is documented 30% smaller and 25% lighter than the industry average for 2kWh stations. Six recharge methods include up to 400W solar input, and 8 outlets split front and rear specifically to separate everyday devices from always-on appliances for a cleaner setup.",
     "specs": [
       "2010Wh, 3000W peak, 35.7 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RMFsLYB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG",
     "description": "1800W rated output (2700W with Power Lifting) covers 90% of everyday appliances across 11 ports, and 1200W TurboBoost AC charging or up to 1000W solar input delivers a documented 70-minute full recharge, the fastest solar charge rate BLUETTI states for this capacity class.\n\nSilent mode runs at just 30dB, 50% quieter than typical 1kWh stations, suited to overnight camping or indoor use. At only 25 lbs in a compact 17L design with a hidden one-handed handle, it's built for effortless portability, and the LiFePO4 cells offer over 4000 cycles to 80% for a documented 10-year lifespan.",
     "specs": [
       "1024Wh, 1800W (2700W Power Lifting)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+D1tNXreL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F",
     "description": "8 lbs with a foldable handle it stays liftable for camping trips.\n\nThe LFP battery retains over 70% capacity after 4000 cycles, a documented decade-plus lifespan. Three pure sine wave AC ports, two USB-C, one USB-A, and a DC car port cover most devices at once, and the app's 30dB quiet overnight mode is a genuine option for light sleepers.",
     "specs": [
       "1070Wh, 1500W AC, 3000W surge",

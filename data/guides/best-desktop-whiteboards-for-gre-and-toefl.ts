@@ -104,7 +104,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "1,524",
     "imageUrl": "https://m.media-amazon.com/images/I/41aTFk156tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8",
     "description": "Compact enough to sit within camera view during an at-home exam, with fast erasing and the highest rating in this comparison.",
     "specs": [
       "Glass surface, compact size"
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "2,500",
     "imageUrl": "https://m.media-amazon.com/images/I/41+-w5AGGrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN",
     "description": "The largest review base in this entire comparison, similarly compact and slightly cheaper than the top pick.",
     "specs": [
       "Glass surface, compact size"
@@ -149,7 +149,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "2,486",
     "imageUrl": "https://m.media-amazon.com/images/I/41caJzrXfNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RT4LWYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RT4LWYY",
     "description": "The largest writing area in this comparison, useful for quantitative scratch work that needs more room than a compact glass board offers, double-sided for extended sessions.",
     "specs": [
       "16 x 12 in, double-sided, magnetic"
@@ -172,7 +172,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,191",
     "imageUrl": "https://m.media-amazon.com/images/I/4180Al3c9zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MZ5ZD4N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MZ5ZD4N",
     "description": "At 8x6 inches this is one of the smallest options here, cheaper than the larger glass boards, ideal for minimizing desk clutter during a proctored exam.",
     "specs": [
       "8 x 6 in, glass surface"
@@ -194,7 +194,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,356",
     "imageUrl": "https://m.media-amazon.com/images/I/41FLEFa9xDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS",
     "description": "Similar large writing area to the Tankee pick above at a lower price, useful for scratch-heavy sections without the higher cost.",
     "specs": [
       "16 x 12 in, double-sided, magnetic"

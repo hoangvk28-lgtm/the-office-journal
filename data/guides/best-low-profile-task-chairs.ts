@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-YxOZmS9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00XBC3J84?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00XBC3J84",
     "description": "Amazon Basics Low-Back Armless Office Desk Chair with Back Support is the top pick in this comparison. Office chair no arms design ideal for office, conference room, or other work space; fabric upholstery for a professional look.\n\nSet next to Amazon Basics Low Back Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Versatile task chair",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31s1S-ZhVQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01D7P5BFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01D7P5BFS",
     "description": "Amazon Basics Low Back Office Chair is a strong alternative worth comparing directly against the top pick. Experience lasting comfort with this mesh back rolling desk chair that provides support and airflow. Sit comfortably in this computer chair with pneumatic seat-height adjustment.\n\nAmazon Basics Low-Back Armless Office Desk Chair with Back Support lands in a similar spot overall, but the deciding factor between the two is effortlessly navigate your space in this swivel office chair with smooth rolling caster wheels.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CsZWpddTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H35RQ6ZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H35RQ6ZQ",
     "description": "OLIXIS Armless Home Office Chair is the best-value option in this roundup, priced lowest without a real capability gap. To match your spine's curve, the y-shaped backrest distributes pressure evenly. This high-density foam seat delivers exceptional comfort and support.\n\nThe gap between this and Amazon Basics Low-Back Armless Office Desk Chair with Back Support isn't in the essentials, it shows up in the reinforced base passed strict bifma safety standards for long-term reliability.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic y-shaped mesh backrest",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UEOQWfIEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46",
     "description": "Sweetcrispy Computer Desk Chair is a strong alternative worth comparing directly against the top pick. The ergonomically designed backrest of our ergonomic office chair has prominent lumbar support to fit the natural curvature of the spine. Ergonomic features an all-elastic premium mesh back and a high-density sponge seat making the mesh office chair for all-day comfortable office seating.\n\nSide by side with Amazon Basics Low-Back Armless Office Desk Chair with Back Support, the real difference worth noting is flip-up armrests are available and won't be in your way when not in use.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic lumbar support",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AuaPSOi9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRYF8SFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRYF8SFX",
     "description": "CLATINA Armless Home Office Chair is a strong alternative worth comparing directly against the top pick. Made from high-quality PU leather, this small office chair not only looks sleek but is also easy to clean and maintain, ensuring it remains a stylish addition to your office decor. Classic black leather small armless office chair is designed with space-saving features in mind.\n\nAgainst Amazon Basics Low-Back Armless Office Desk Chair with Back Support, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Durable & stylish material",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ks4amS-TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002FB6Z2O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002FB6Z2O",
     "description": "Boss Office Products Posture Task Chair Without Arms in Black is a strong alternative worth comparing directly against the top pick. Waterfall seat reduces stress on your legs; the thick padded seat and back with built-in lumbar support provides extra comfort throughout your day. The five-star nylon base allows for smooth movement and stability; hooded double wheel casters make it easy to move and shift directions.\n\nAmazon Basics Low-Back Armless Office Desk Chair with Back Support is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Adjustable back depth that can be easily customized",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sj7L-je4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFJLJZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFJLJZ2",
     "description": "DUMOS Home Office Chair is a strong alternative worth comparing directly against the top pick. This small armless office chair is designed with space-saving features in mind. This small office chair without armrest is constructed by top-notch materials to guarantee maximum comfort and longevity.\n\nThis armless office chair is ergonomically designed for optimal comfort and support, which is the main thing that distinguishes this pick from Amazon Basics Low-Back Armless Office Desk Chair with Back Support.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Space saving design",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21VyLbJ1gzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0046TR4IW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0046TR4IW",
     "description": "HON ValueTask Low Back Ergonomic Office Chair is the top-tier pick in this comparison. Low back mesh design promotes airflow; armless profile saves space; designed for computer work, studying, communication, meetings, planning, administration, documentation, and productivity focused environments. Armless configuration slides easily beneath desks; standard tilt supports movement; ideal for apartments, dorm rooms, home offices, shared workstations, learning environments, and compact workplace layouts.\n\nAmazon Basics Low-Back Armless Office Desk Chair with Back Support is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Compact office chair",

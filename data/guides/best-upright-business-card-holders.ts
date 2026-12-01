@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L0VC6H24L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2HL14DQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2HL14DQ",
     "description": "Memorywuu 4 Pack Vertical Business Card Holder for Desk 2 Slots Clear Acrylic is the top pick in this comparison. 1 cm, to make it a lightweight, portable choice for your counter or table.\n\nYUXUN Acrylic Business Card Holder for Desk Vertical Business Card Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Package included",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q1v4mD2uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZM2T2VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZM2T2VZ",
     "description": "YUXUN Acrylic Business Card Holder for Desk Vertical Business Card Holder is a strong alternative worth comparing directly against the top pick. Business card holder is made of high-quality thickened clear acrylic. Featuring exceptional light transmission far better than inferior plastic, this acrylic business card holder offers crystal-clear view of all stored business cards.\n\nMemorywuu 4 Pack Vertical Business Card Holder for Desk 2 Slots Clear Acrylic is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Business card holder is made of high-quality thickened clear acrylic",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Tj0Xnh06L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXLX4D9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXLX4D9B",
     "description": "75\" Vertical Acrylic Business Card Holder is the priciest pick in this lineup. 75\" d, each pocket can hold approximately 50 standard business cards or 30 thicker gift cards; this ensures a tidy and orderly presentation on any desk or counter.\n\nAgainst Memorywuu 4 Pack Vertical Business Card Holder for Desk 2 Slots Clear Acrylic, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Clear acrylic construction",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LCG8BIWhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DS2ZY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DS2ZY37",
     "description": "SANRUI Acrylic Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. The acrylic business card holder features a modern and elegant design, making it a stylish desk accessory that enhances any workspace while efficiently displaying your business cards.\n\nSet next to Memorywuu 4 Pack Vertical Business Card Holder for Desk 2 Slots Clear Acrylic, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Sleek design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AJFzJsj8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F99SD8VL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F99SD8VL",
     "description": "ZMZKKLL Acacia Wood Business Card Holder for Desk is the best-value option in this roundup, priced lowest without a real capability gap. Holds up to 80 business cards depending on their thickness. The wood business card holder features a farmhouse and elegant design, making it a stylish desk accessory that enhances any workspace while efficiently displaying your business cards.\n\nSet next to Memorywuu 4 Pack Vertical Business Card Holder for Desk 2 Slots Clear Acrylic, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "well suited size",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-0eRL943L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Q31XRC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Q31XRC1",
     "description": "SANRUI Vertical Business Card Holder Desk is a strong alternative worth comparing directly against the top pick. 2 Slot design business card holder. A useful item for fashionable business people.\n\nSet next to Memorywuu 4 Pack Vertical Business Card Holder for Desk 2 Slots Clear Acrylic, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "2 Slot design business card holder",

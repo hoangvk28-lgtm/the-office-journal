@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yucfUXqNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK8BK66S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK8BK66S",
     "description": "3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen is the strongest all-around choice here. Gaming and watching movies with virtual reality headsets work best when your eyes properly align with the screen box. 5-7inch mobile phones, compatible with more types of large-screen mobile phones.\n\nThis premium vr headset is the well suited present for father's day, halloween, easter, or christmas, which is the main thing that distinguishes this pick from Meta Quest 3S 256GB.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Support for myopia users",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416u-AxaIYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDJZW3C9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDJZW3C9",
     "description": "Meta Quest 3S 256GB is a strong alternative worth comparing directly against the top pick. Enjoy lightning-fast load times and next-gen graphics for smooth gaming powered by the snapdragontm xr2 gen 2 processor. Take gaming to a new level and blend virtual objects with your physical space to experience two worlds at once.\n\n3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen lands in a similar spot overall, but the deciding factor between the two is charge less, play longer and stay in the action with an improved battery that keeps up.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Break free from cords",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is the premium option here, positioned above the rest on price. Get our best gorilla tag bundle yet with this amazon exclusive deal. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display.\n\n3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen covers similar ground, though blend virtual objects with your physical space and experience two worlds at once in your vr headset is what tips the choice one way or the other.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vURwA+kVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQQPS5XC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQQPS5XC",
     "description": "XARONF Virtual Reality Glasses is a strong alternative worth comparing directly against the top pick. High definition lens, which is 30% better than ordinary lens, and the restoration of the image is more real, so that your vr experience exceeds similar products. Depending on the structure of the face, this is a natural fit, a comfortable experience, conforming to facial engineering and comfortable to wear.\n\nWeighing this against 3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen, vr glasses with HD optimisation and 3D game support, you can enter the game via games, movies, etc ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High definition lens",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V1T3y11ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HGV4QMS6",
     "description": "DESTEK V5 VR Headset for Phones & Kids, Fits All Smartphone Sizes is a strong alternative worth comparing directly against the top pick. Please check the actual vr headset experience video in the main images or a+ content before purchase to avoid returns due to unmet expectations. Ios limited to youtube app control only, full interactive vr functions require android.\n\nSet next to 3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Please check the actual vr headset experience video",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ECJtaXKCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GG9W3P1W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GG9W3P1W",
     "description": "Virtual Reality Goggles is a strong alternative worth comparing directly against the top pick. Double spherical optical lens, restore the real image, more high-definition. Full-screen vr rejects the black box effect.\n\nWeighing this against 3D VR Glasses VR Virtual Reality Headset Support 360°Panorama Large Screen, with a 100 degree wide-angle lens, the immersion is better ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "HD wide angle lens",

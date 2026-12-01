@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51W1Pj+YXdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDBFZL12?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDBFZL12",
     "description": "Algolaser 10W Laser Engraver and Cutter is the pick that surprised us most in this lineup. Powered by a high-performance 10000mw laser module, this laser engraving machine delivers precise engraving and clean cutting on wood, coated metal, leather, acrylic, glass, and more. Includes a rotary roller attachment and riser base for engraving tumblers, mugs, cups, bottles, and other cylindrical objects with improved stability and precision.\n\nOn top of that, Supports WiFi, USB cable, TF card, and app control for more flexible engraving operation and convenient file transfer. Built with class 1 laser safety. A strong contender once you look past the headline spec.",
     "specs": [
       "Powered by a high-performance 10000mw laser module, this laser engraving machine",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fCDTkSGsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY18DW2K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY18DW2K",
     "description": "Pixi 10W Laser Engraver doesn't just check boxes. Start engraving tumblers, cups, bottles, mugs, and other cylindrical objects right out of the box with the integrated rotary roller kit. 5'' smart touchscreen allow users to create, edit, preview, and engrave directly on the machine without relying on a computer.\n\nSupports a wide 2 to 150mm engraving diameter range with 4 adjustable gear positions for different object sizes. Supports offline engraving plus flexible connectivity through USB-C, WiFi, smartphone, tablet, windows, and mac devices. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Start engraving tumblers, cups, bottles, mugs, and other cylindrical objects right",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J3PHiPfBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY2XPXTD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY2XPXTD",
     "description": "Dig into the spec sheet and AlgoLaser Pixi 10W Laser Engraver Machine holds up. Pixi is designed to reduce the learning curve without limiting your creativity.\n\nAdd to that Whether you're creating branded drinkware for events or offering custom gifts, the pixi 10w rotary roller bundle helps expand your product range without investing in a larger machine. Pixi combines professional mini laser engraver capability with a compact desktop footprint that fits naturally into homes, studios, classrooms and workshops. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Unlike traditional lazer engraver machines that require constant computer connection",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PpoP+4MVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW8S2D6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW8S2D6Y",
     "description": "CREALITY FALCON 10w Laser Engraver earns its spot here for one clear reason: The laser engraver provides 10000mw output power and laser class 4, which can cut a 12 mm wood board or 3mm black acrylic in one pass at a speed up to 10000mm/min. The laser engraver machine can be assembled in 10-20 minutes.\n\nIt doesn't stop there either. The creality rotary kit pro offers a range of functions, accommodating objects of various shapes with its adjustable jaws. Compatible with lasergrbl and lightburn, support a variety of systems, including windows and macos. That combination alone makes it worth a second look.",
     "specs": [
       "Laser engraver provides 10000mw output power and laser class 4, which",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mIjth8adL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TQXYLZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TQXYLZX",
     "description": "LaserPecker LP2 Laser Engraver is the pick that surprised us most in this lineup. Laserpecker lp2 laser engraver with upgrade galvo technology for faster engraving. The versatile electric roller enables \"cylinder mode\" on cylindrical surfaces like tumblers and pencils.\n\nPaper, cardboard, wood, leather, coating metal, brushed stainless steel, etc. Plug and play laser engraving machine with innovative handle design for hand-held engraving. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Laserpecker lp2 laser engraver with upgrade galvo technology for faster engraving",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413Nt8KgftL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNMSJT8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNMSJT8J",
     "description": "What sold us on TOOCAA NOVA 10W Smart Laser Engraver,5MP AI Camera Positioning is simple. Toocaa honeycomb panel adopts durable iron material honeycomb and steel structural beams, which is more sturdy and durable, ensuring a firm structure without loosening. Not only does the honey comb absorb and deflect the laser and debris, it also prevents over burn.\n\nOn top of that, Fast heat dissipation：our honeycomb laser bed has uniform honeycomb holes design accelerates smoke and solves the problem of wood and other materials blackening due to smoke. A strong contender once you look past the headline spec.",
     "specs": [
       "Toocaa honeycomb panel adopts durable iron material honeycomb and steel structural",

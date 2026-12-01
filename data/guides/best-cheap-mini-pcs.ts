@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41sKXJEffSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ4C9ZY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ4C9ZY1",
     "description": "The lowest price in this guide while still offering a genuine Intel Core i3 processor, the trade-off here is 8GB RAM rather than a lower-tier chip.\n\nGenuine Core i3 processor tier at the lowest price in this guide. On price, it comes in below GMKtec Mini PC Computers Intel N95 Processor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not suited for demanding multitasking.",
     "specs": [
       "Intel Core i3-10110U",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41C8DZtap0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFCMGHJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFCMGHJT",
     "description": "A very cheap entry-level N95 processor tier, appropriate specifically for basic web browsing, streaming, or a simple home server rather than any demanding workload.\n\n4GHz clock speed gives reasonable responsiveness for light tasks. On the other side, Only appropriate for light use cases.",
     "specs": [
       "Intel N95 (Turbo 3.4GHz)",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41C5eN3lttL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMCRSBNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMCRSBNT",
     "description": "Slightly higher than the cheapest picks here, but the included Windows 11 Pro license and 16GB RAM represent a different trade-off, more upfront cost for less to configure separately.\n\nOn the other side, Not suited for demanding multitasking or professional workloads.",
     "specs": [
       "AMD Ryzen R2544",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41NGsh2eXOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7437S8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7437S8H",
     "description": "The trade-off here is a slightly higher price than the absolute cheapest picks for more processing capability via a 6-core, 12-thread Ryzen 5 chip.\n\nThe real tradeoff against that pick: Higher price than the absolute cheapest picks in this guide.\n\nOn the other side, Check whether RAM and storage are user-upgradable.",
     "specs": [
       "AMD Ryzen 5 5625U, 6C/12T",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WgxeHNYYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT68M444?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT68M444",
     "description": "The trade-off here is giving up the absolute lowest price for a more generous 512GB SSD and 16GB RAM combination, appropriate for buyers who need more storage than the cheapest picks offer.\n\nOn the other side, Verify whether RAM and storage are user-upgradable.",
     "specs": [
       "Intel N150 (up to 3.6GHz)",

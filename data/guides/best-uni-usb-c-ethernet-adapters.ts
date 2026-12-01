@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414juUaWOEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077KXY71Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077KXY71Q",
     "description": "A driver-free 1Gbps adapter with a non-slip design for easier plugging, braided nylon cable, and premium aluminum casing for heat dissipation, explicitly designed not to block adjacent USB-C ports.\n\nLists extensive device compatibility including iPhone 15/16 Pro/Max and multiple MacBook generations, but is explicit it does NOT work with Nintendo Switch. Comes with an 18-month warranty and 24/7 customer service.",
     "specs": [
       "1Gbps, driver-free on most OSes",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gsxkEO0sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3GHBLB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3GHBLB6",
     "description": "Combines 1000Mbps Ethernet with a 100W USB-C charging port so you don't have to choose between networking and charging on a single-port laptop.\n\nUni notes actual Ethernet speed depends on the host device, cable, and network environment, and specifically advises against using this to charge a phone. 1/8, macOS, iPadOS, Chrome OS, and Android.",
     "specs": [
       "1000Mbps Ethernet + 100W PD",
@@ -179,7 +179,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31F1rf2b2HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0871ZL9TG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0871ZL9TG",
     "description": "Combines a 1Gbps Ethernet port with 3 extra USB-A ports at up to 5Gbps (625MB/s theoretical), letting you connect a hard drive, keyboard, and mouse simultaneously alongside wired networking.\n\nTwo status indicators are built in for connection status and problem diagnosis, and the braided nylon cable adds durability. Note a driver is required specifically on Windows 11.",
     "specs": [
       "1Gbps Ethernet + 3x USB-A up to 5Gbps",
@@ -207,7 +207,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fMpfhy9PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2H9HVH3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2H9HVH3",
     "description": "5Gbps data transfer while consuming less power and generating less heat, positioned by uni as ideal for NAS transfers and personal cloud setups.\n\nThe longer braided nylon cable is specifically designed to reduce Bluetooth peripheral signal interference, a detail not mentioned by most competitors, backed by an 18-month warranty.",
     "specs": [
       "2.5Gbps via RTL8156B chip",

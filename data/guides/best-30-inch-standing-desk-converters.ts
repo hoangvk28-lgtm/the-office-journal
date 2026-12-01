@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,127",
     "imageUrl": "https://m.media-amazon.com/images/I/41ci1d+OvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08B2L36HF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08B2L36HF",
     "description": "On price, it's actually priced above VIVO 28 inch Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify exact width against your specific desk needs.",
     "specs": [
       "Confirmed near 30 inch platform"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41Hmx57N1yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGYGTSR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGYGTSR5",
     "description": "Close to the 30 inch tier at 28 inches, sharing VIVO's massive K Series review pool, at a lower price than the standard 32 inch model.\n\nOn the other side, Slightly smaller than a strict 30 inch platform.",
     "specs": [
       "28 inch platform, dual-monitor support"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,127",
     "imageUrl": "https://m.media-amazon.com/images/I/41KPjLPGisL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8114738?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8114738",
     "description": "A well-reviewed 28 inch alternative, with a solid rating close to the top pick's review level. On the other side, Smaller than a strict 30 inch platform.",
     "specs": [
       "28 inch platform"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,347",
     "imageUrl": "https://m.media-amazon.com/images/I/415w+aB6IqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VZ4CQG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VZ4CQG9",
     "description": "The real tradeoff against that pick: Larger than a strict 30 inch platform.\n\nOn the other side, Larger than a strict 30 inch platform.",
     "specs": [
       "32 inch platform, quick sit-to-stand design"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "265",
     "imageUrl": "https://m.media-amazon.com/images/I/415w+aB6IqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC5LS9F2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC5LS9F2",
     "description": "On the other side, Current price and exact dimensions not confirmed, verify on listing.",
     "specs": [
       "Near 30 inch platform, verify exact dimensions"

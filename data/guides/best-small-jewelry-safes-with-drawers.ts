@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "92",
     "imageUrl": "https://m.media-amazon.com/images/I/31YIDRq965L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRCY8K2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRCY8K2",
     "description": "A genuine slide-away drawer system pops open at the press of a button for the selected drawer level, real mechanical drawer functionality rather than a static shelf. Removable jewelry dividers customize each drawer's layout for watches, rings, or other items.\n\nTriple-access entry, biometric fingerprint, a digital keypad storing up to 30 codes, and backup keys, means multiple recovery paths. This is also explicitly dual-rated as a gun safe for pistols, and USB rechargeable power with a screw-secured external battery compartment avoids a dead-battery lockout, though the 18650 lithium-ion battery isn't included.\n\nDual-rated for jewelry and firearm storage.",
     "specs": [
       "True slide-away drawer system, press-button opening",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "178",
     "imageUrl": "https://m.media-amazon.com/images/I/31TYK+4VFNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6Z7TX7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6Z7TX7T",
     "description": "We're disclosing this honestly: the three-tier interior here is dedicated jewelry organization, but it's a fixed tiered layout rather than a sliding drawer mechanism like the top pick. Eight hidden necklace hooks and protective pockets specifically prevent tangling across the tiers.\n\nFingerprint access pairs with a backup smart password pad for emergency use, and a built-in mirror inside the lid lets you check jewelry before wearing it. A separate travel jewelry case with a removable storage tray adds genuine flexibility, though this specific tray, not the main safe, is what's truly removable.",
     "specs": [
       "3-tier fixed layout, NOT a sliding drawer mechanism",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3891",
     "imageUrl": "https://m.media-amazon.com/images/I/31NRp-xRm+S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U",
     "description": "This is a general shelf safe, not a dedicated jewelry safe with drawers, disclosed here for buyers who need the widest available interior for a larger jewelry collection alongside other valuables. 9\" H, this is the roomiest interior in this comparison.\n\nA confirmed interior light helps you see individual pieces clearly, and digital keypad access with two override keys covers recovery. California DOJ certified as a gun safe, this is explicitly not a fireproof safe.\n\nConfirmed interior light for clear visibility.",
     "specs": [
       "16.8×11.6×6.9 in, widest interior here, general shelf (no drawer)",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "834",
     "imageUrl": "https://m.media-amazon.com/images/I/41J3CS4nopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPJHDZ2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPJHDZ2X",
     "description": "No drawer or tiered organization here, a general biometric safe included honestly for buyers prioritizing access speed over jewelry-specific storage. 3 seconds stores up to 30 registered fingerprints, the fastest confirmed access in this comparison.\n\nA backup 3-8 digit PIN and two emergency override keys cover recovery, and an illuminated keypad with silent mode supports nighttime access without disturbing anyone.",
     "specs": [
       "No drawer or dedicated jewelry compartments",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "412",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ze3nZUyLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LDLRLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LDLRLW",
     "description": "Also no drawer here, but 4 access methods, fingerprint, numeric keypad, emergency key, and Type-C external power, give it the most redundancy among the non-drawer alternatives. Two 20mm solid locking bolts and a 42mm thick door back the physical security.\n\nA bright interior LED helps you see jewelry clearly despite the lack of dedicated tiers, and this offers a lower price than the Grimtron pick if access speed matters less than overall access-method flexibility.\n\n4 independent access methods including USB-C dead-battery backup.",
     "specs": [
       "No drawer or dedicated jewelry compartments",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "2876",
     "imageUrl": "https://m.media-amazon.com/images/I/41MIp-c2i2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078WPCQWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078WPCQWK",
     "description": "This is built to fit inside an existing desk or dresser drawer, not to contain its own internal drawer mechanism, an important distinction we're disclosing directly. A programmable electronic keypad pairs with an included emergency backup key.\n\nA small handle on the door allows quick access, and 2 live-door bolts with pry-resistant concealed hinges back the security. Pre-drilled mounting holes let you fix it inside the drawer itself, useful for a jewelry collection stored within existing furniture.\n\nFits and mounts inside existing furniture drawers, a different placement approach.",
     "specs": [
       "Slim profile, fits INSIDE a drawer (not an internal drawer itself)",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "We're disclosing this honestly: the removable shelf here is exactly that, removable, not a sliding drawer, though it does let you split jewelry from other valuables onto separate layers. A felt-lined bottom protects jewelry from scratching, a genuine (if basic) jewelry-relevant detail.\n\nThree access methods, personal code, emergency key, or Type-C emergency power, mean multiple recovery paths, at the largest capacity among the non-drawer alternatives here.",
     "specs": [
       "Removable shelf, NOT a sliding drawer mechanism",

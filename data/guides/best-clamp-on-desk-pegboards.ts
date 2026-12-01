@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "4 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41KLj-p7YnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6K8HR11?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6K8HR11",
     "description": "A large steel panel that clamps directly onto a standard desk edge with no drilling, appropriate for buyers wanting maximum hanging surface at a lower price than most full-size systems.\n\nBecause this is a single clamp point holding up a tall vertical panel, it's worth checking your desk edge thickness against the listing before ordering and not loading the far top corners too heavily.\n\nNo drilling required for installation. Both are worth keeping in mind before deciding.",
     "specs": [
       "59 x 35 inch steel panel",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.9 stars from Amazon ratings",
     "reviews": "66 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31h2QOu6ArL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJ21TD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJ21TD4",
     "description": "A C-clamp mounted tray designed for horizontal, under-desk use rather than vertical hanging, meaningfully lower leverage stress on the clamp than a vertical pegboard carries.",
     "specs": [
       "30.2 inch tray length",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "54 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41oUaLqsLtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4R17HMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4R17HMV",
     "description": "A clamp-on metal shelf with a small pegboard section and pencil holder, appropriate for buyers wanting compact desk-edge storage rather than a full vertical panel.\n\nA shelf clamped to the desk edge projects weight outward rather than upward, which is a different leverage profile than a tall vertical pegboard, still worth checking the clamp's rated capacity before loading it heavily.\n\nCombines shelf storage with a small pegboard section. That said, much smaller hanging surface than a full pegboard.",
     "specs": [
       "Metal clamp-on shelf",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "14 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51v-7P2kqkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVDSJPL5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVDSJPL5",
     "description": "Three clamp points spread the leverage stress of a vertical panel across more of the desk edge than a single clamp, meaningfully reducing the risk of one clamp bearing the full load.\n\nThis matters more once monitor mounts and a shelf are added, since each adds its own forward or upward leverage, worth verifying the desk edge has room for all three clamp points before ordering.",
     "specs": [
       "47 x 31 inch steel panel",

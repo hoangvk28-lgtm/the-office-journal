@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41eopoolt1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBXD383M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBXD383M",
     "description": "This SD25TB4 configuration is the top Dell option: a Thunderbolt 4 Smart Dock bundled with a 180W adapter, supporting 8K output, with HDMI, DisplayPort and Thunderbolt cables included and a three-year warranty.\n\nThe 180W adapter suits higher-power Dell laptops. It is the most expensive dock here at about $279 at the time of writing.",
     "specs": [
       "Thunderbolt 4",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21-k4dyJK1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7SFQM2Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7SFQM2Y",
     "description": "The 130W SD25TB4 is the sensible default for most Dell business laptops: Thunderbolt 4, up to four displays through two DisplayPort 1.4 and HDMI 2.1, and built-in 2.5GbE and Wi-Fi.\n\nIt costs about $225 at the time of writing.",
     "specs": [
       "Thunderbolt 4",
@@ -95,7 +95,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31HeDuEyhoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B13Y2QVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B13Y2QVW",
     "description": "The WD22TB4 is Dell's previous-generation Thunderbolt 4 dock with 130W charging and multiple display outputs, for about $185 at the time of writing.\n\nIt lacks the SD25TB4's built-in Wi-Fi and 2.5GbE but covers most Dell setups for less.",
     "specs": [
       "Thunderbolt 4",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21BjU0gArXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0916F5DTM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0916F5DTM",
     "description": "The WD19TBS is the cheapest Dell dock here: a Thunderbolt 3 dock with 130W charging and multiple USB and display ports, for about $122 at the time of writing.\n\nIt is an older Thunderbolt 3 design, but it works with many Dell laptops and keeps Dell's charging behavior.",
     "specs": [
       "Thunderbolt 3",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is the choice if a Mac or non-Dell laptop also uses the dock: certified Thunderbolt 4, driverless, 100W charging, dual 4K HDMI or single 6K, six USB ports, SD and Ethernet.\n\nAt 100W it may charge high-power Dell laptops more slowly than Dell's 130W docks.",
     "specs": [
       "Thunderbolt 4 certified",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime is a 14-port USB-C dock with up to 160W total output, dual 4K and 10Gbps data, marketed for Dell, HP and Lenovo laptops, with a status display for troubleshooting.\n\nIt costs about $170 at the time of writing.",
     "specs": [
       "Ports: 14",
@@ -207,7 +207,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31VkRux4RUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DDH5CPW",
     "description": "This Plugable dock adds three displays through DisplayLink: one 4K at 30Hz and two 1080p at 60Hz, with 100W charging and six 5Gbps USB ports.\n\nThe 4K output at 30Hz feels less smooth, and DisplayLink needs a driver. It costs about $160 at the time of writing.",
     "specs": [
       "Displays: 1 x 4K 30Hz + 2 x 1080p 60Hz (DisplayLink)",
@@ -235,7 +235,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31RkQ3P6p3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TQPTPCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TQPTPCK",
     "description": "The HP G5 is the cheapest dock here at about $98 at the time of writing: an 11-in-1 business dock listed for USB-C and Thunderbolt laptops, including Dell machines.\n\nIt will not use Dell's charging protocol, and its wattage is not listed here, so check it against your Dell charger.",
     "specs": [
       "Ports: 11-in-1",

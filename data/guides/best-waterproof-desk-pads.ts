@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse is the strongest all-around choice here. Made of durable PU leather material, which protects your desk from scratches, stains, spills, heat and scuffs. 7 inch size is large enough to accommodate your laptop, mouse and keyboard.\n\nHeld up against YSAGi Leather Office Desk Pad Protector, both cover the basics equally well, what actually separates them is we are dedicated to providing our customers with high quality products and superior service.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Protect your desk",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CF62OPpgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X",
     "description": "YSAGi Leather Office Desk Pad Protector is a strong alternative worth comparing directly against the top pick. Durable PU leather material adapted, which can protect your desk from scratches, stains, spills, heat and scuffs. With our large desk pad, say goodbye to small extra mouse pad.\n\nThe gap between this and Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse isn't in the essentials, it shows up in waterproof leather desk pad.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Desk protector",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31x8mtQH+qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKMFL9CC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKMFL9CC",
     "description": "7\" Waterproof Fabric Desk Pad Large Mouse Pad Office Game is a strong alternative worth comparing directly against the top pick. 7 inches, providing ample space to hold your keyboard, mouse, phone, coffee mug, and notebook all on one smooth surface. The fabric top is engineered with a smooth yet non-slippery texture, allowing your mouse to glide across with minimal resistance and reducing wrist fatigue during long gaming sessions or workdays.\n\nAothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse covers similar ground, though the bottom layer is made of natural rubber, which grips your desk surface firmly to prevent sliding is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Full desk coverage, not just a mouse pad",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4167ktE912L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5",
     "description": "Aothia Leather Office Desk Pad Protector is a strong alternative worth comparing directly against the top pick. 7 inch size is large enough to accommodate your laptop, mouse and keyboard. We are dedicated to providing our customers with high quality products and superior service..\n\nAgainst Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Protect your desk",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oQvh4OHlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B",
     "description": "YSAGi Leather Desk Protector is a strong alternative worth comparing directly against the top pick. Durable PU leather material adapted, which can protect your desk from scratches, stains, spills, heat and scuffs. With our large desk pad, say goodbye to small extra mouse pad.\n\nHeld up against Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse, both cover the basics equally well, what actually separates them is waterproof leather desk pad.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Desk protector",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IzMHyYlDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G717LM2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G717LM2Q",
     "description": "Large Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. We areylo gaming mouse pad features a soft and smooth cloth surface that allows the mouse to glide smoothly. Reinforced stitching along the edges prevents fraying and peeling over time.\n\nAgainst Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Smooth surface and anti-slip base",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bcOkzyvzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSDP89FR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSDP89FR",
     "description": "Non-Slip Desk Pad, Mouse Pad, Waterproof PU Leather Desk Protector, Ultra Thin is a low-cost pick that doesn't skip the essentials. Crafted with suede material for a non-slip back, this pad stays put. 6\" x 13\", it accommodates your laptop, mouse, and keyboard.\n\nAothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse covers similar ground, though waterproof, oil-proof, protect your glass/wooden desktop from scratches, stains, and spills is what tips the choice one way or the other.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Anti-slip back side",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XfPupbdRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LG8GW47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LG8GW47",
     "description": "Oterri Clear Writing Desk Pad is the priciest pick in this lineup. Our desk pad is made of PVC material, protects your desk from scratches, scuffs, stains. Easy to clean, you can use a dishcloth to wipe stains or clean the plastic desk pad with water.\n\nThe gap between this and Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse isn't in the essentials, it shows up in the round edge design also protect your hands from scratches.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Protect your desks",

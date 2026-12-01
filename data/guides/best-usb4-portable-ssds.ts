@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 60 Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21K3rg5MWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMGFPHT",
     "description": "The highest average rating in this guide with a genuine up-to-4000MB/s USB4 spec and IP55 rugged rating, a real dual advantage of speed and durability at a reasonable 1TB price.\n\nHighest average rating in this guide. On price, it comes in below Corsair EX400U Survivor 2TB USB4 External SSD, Up to 4000 MB/s, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Cable used matters for achieving full bandwidth.",
     "specs": [
       "Up to 4000MB/s USB4 (host-dependent)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 60 Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21K3rg5MWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMLZJ1D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMLZJ1D",
     "description": "The same proven rugged USB4 design as the 1TB variant, doubled to 2TB for buyers needing more storage headroom without sacrificing the speed or durability rating.\n\nOn the other side, Full speed still depends on host device USB4 implementation.",
     "specs": [
       "Up to 4000MB/s USB4 (host-dependent)",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 382 Amazon ratings",
     "reviews": "382 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21F-0rmbcOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86",
     "description": "Explicit Thunderbolt 4 cross-compatibility and an included certified 40Gbps cable directly address two of the biggest USB4 verification gaps, cable requirements and cross-ecosystem compatibility.\n\n2 Gen2 2x2 fallback mode should be understood for non-USB4 hosts.",
     "specs": [
       "Up to 4000MB/s read, 3600MB/s write",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 30 Amazon ratings",
     "reviews": "30 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Kx15NoFzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7NZJ1SK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7NZJ1SK",
     "description": "2 speed tiers, real backward compatibility disclosure rather than a single interface claim.\n\nOn the other side, Premium price reflecting the broad compatibility and native TB5 speed.",
     "specs": [
       "Thunderbolt 5 native, up to 80Gbps connection",
@@ -319,7 +319,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,363 Amazon ratings",
     "reviews": "2,363 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/312gFk3+1CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3377JBN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3377JBN",
     "description": "2 drive rather than genuine USB4, included as an honest value alternative for buyers whose host device doesn't have USB4 anyway.\n\nOn the other side, Included only as an honest value comparison, not a USB4 substitute.",
     "specs": [
       "USB 3.2 (not USB4), up to 2,100MB/s",

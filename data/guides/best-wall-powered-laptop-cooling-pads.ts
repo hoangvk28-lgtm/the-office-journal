@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "45,172",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "On price, it's actually priced above Kootek Laptop Cooling Pad Cooler Stand with 5 Quiet Fans for 12\"-17\" Laptop, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No dedicated AC adapter, requires your own USB wall charger for wall power.",
     "specs": [
       "USB powered (not dedicated AC)"
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "14,981",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "6\"-17\" Laptop Cooler Cooling Pad.\n\nOn the other side, No dedicated AC adapter.",
     "specs": [
       "USB powered",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51KmjcikP8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082SSJY2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082SSJY2C",
     "description": "Explicitly USB powered, 6 fans in an ultra-slim design, works with any USB wall charger for wall placement.\n\nOn the other side, No dedicated AC adapter.",
     "specs": [
       "USB powered",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41T6SH91WcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JJTMR7R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JJTMR7R",
     "description": "USB powered with 3-speed adjustment, working from a USB wall charger just as well as a laptop USB port, with multi-device flexibility.\n\nThe real tradeoff against that pick: No dedicated AC adapter.\n\nOn the other side, No review history available yet.",
     "specs": [
       "USB powered",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/419DmulGkeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016RBRLWA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016RBRLWA",
     "description": "5 fans rated at 2630 RPM, USB powered with dual USB ports for pass-through charging, the highest price in this comparison.\n\nOn the other side, No dedicated AC adapter.",
     "specs": [
       "USB powered",

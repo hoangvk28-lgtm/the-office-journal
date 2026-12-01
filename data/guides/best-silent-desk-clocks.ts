@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51VmsHegsZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A9ZJ84K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A9ZJ84K",
     "description": "This is the only clock in our verified pool explicitly marketed as non-ticking, using a sweep movement second hand that moves smoothly rather than in audible steps, based on the listing. The simple black design works equally well as a desk clock or mounted on a wall nearby.\n\nSilent sweep movement, explicitly marketed as non-ticking. On price, it's priced at an unlisted price you'll need to confirm on Amazon, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Sweep movement, non-ticking mechanism",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ato69SCVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD",
     "description": "This clock wasn't marketed with the word \"silent,\" but LED digital clocks have no moving hands at all, so there's no ticking mechanism to worry about in the first place. It adds temperature, humidity, and auto DST adjustment on top of that inherent quiet, based on product specs.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "LED digital display, no moving parts",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tIxhZQouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH",
     "description": "Another digital pick that's quiet purely because it's electronic, with an adjustable dimmer letting you reduce the display brightness for nighttime desk use without any ticking noise to manage in the first place, based on the listing.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "LED digital display, no moving parts",

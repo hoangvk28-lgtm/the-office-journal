@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WBJE89F5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5FP39MK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5FP39MK",
     "description": "3ms HDR is the strongest all-around choice here. The 27\" aoc c27g4h2 features a 1500r curvature for an immersive gaming experience, enhancing your field of vision and minimizing eye strain. 3ms (mprt) response time, this monitor delivers ultra-smooth visuals, well suited to competitive gaming and fast-paced action.\n\nWeighing this against SANSUI 27 Inch Curved 160Hz Gaming Monitor 144Hz FHD 1080P Computer Monitor, adjust the monitor with ease using its tilt, swivel, and height adjustment options ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Curved gaming excellence",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512QcNLm+5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2T7WLFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2T7WLFK",
     "description": "SANSUI 27 Inch Curved 160Hz Gaming Monitor 144Hz FHD 1080P Computer Monitor is a strong alternative worth comparing directly against the top pick. 27\" 1500R 160hz curved gaming monitor fhd 1920x1080p 1ms (mprt) for gaming, movie, working. Game assistant (black level adjustment (shadow booster), crosshair, timer, counter).\n\n4 (160hz max), audio jack (no speakers).\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27\" 1500R 160hz curved gaming monitor fhd 1920x1080p 1ms (mprt) for gaming",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41curYKjAHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JM3NQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JM3NQG",
     "description": "Sceptre Curved 27-inch Prime Gaming Monitor 1500R 100Hz HDMI X2 DisplayPort 1ms is the best-value option in this roundup, priced lowest without a real capability gap. Elevate your gaming prowess with a lightning-fast 1ms br (blur reduction) and a silky-smooth 100hz refresh rate. Protect your eyes and enhance your comfort with blue-light shift technology.\n\n3ms HDR, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Enhanced gaming experience",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G4MW-AEML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2T7QWQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2T7QWQN",
     "description": "SANSUI 27 Inch Curved 240Hz Gaming Monitor FHD 1080P is a strong alternative worth comparing directly against the top pick. 27” 240Hz 1500r curved fhd 1080p gaming monitor for game play. Up to 240hz high refresh rate, more immersive 1500r curvature, freesync, mprt 1ms response time, black level adjustment (shadow booster), game modes preset, crosshair.\n\n3ms HDR, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27” 240Hz 1500r curved fhd 1080p gaming monitor for game play",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Ywcy6aXRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D685N3NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D685N3NV",
     "description": "3ms HDR is a strong alternative worth comparing directly against the top pick. 3ms response time, delivering unparalleled smoothness and precision. The 1500r curvature provides a more engaging and immersive viewing experience, well suited to gaming and multimedia.\n\n3ms HDR is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience gaming at a new level with a 280hz refresh rate and 0.3ms response time",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Oyz2tX33L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJVK87Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJVK87Y7",
     "description": "Acer Nitro 27in QHD 2560x1440 Curved 180Hz Gaming Monitor EDA270U Pbmiipx is the priciest pick in this lineup. 27\" Wqhd (2560 x 1440) 1500r curved widescreen gaming monitor. Vesa mounting compliant (75 x 75mm).\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27\" Wqhd (2560 x 1440) 1500r curved widescreen gaming monitor",

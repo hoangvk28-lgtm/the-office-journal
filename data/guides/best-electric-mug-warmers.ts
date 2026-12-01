@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316muR8i60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YCVYCQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YCVYCQ2",
     "description": "ASAWASA Candle Warmer for Large Jar is the top pick in this comparison. It has 17w power, the maximum temperature of the surface iron sheet can reach 130-150 °c. Made with grs‐certified recycled material.\n\nAgainst Mug Warmer Upgraded, Coffee Mug Warmer for Desk LEDs Light 3 Temp Settings, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Enjoy fragrance and warmth",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ealH+AeOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2SZ14HK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2SZ14HK",
     "description": "Mug Warmer Upgraded, Coffee Mug Warmer for Desk LEDs Light 3 Temp Settings is a strong alternative worth comparing directly against the top pick. Timer function of the coffee warmer allows to customize the shut-off time in the range of 1-12 hours. 2In heating panel is perfectly fits most sizes of mugs, which can be used to warm coffee, tea, milk, cocoa, also can as candle warmer.\n\nHeld up against ASAWASA Candle Warmer for Large Jar, both cover the basics equally well, what actually separates them is coffee cup warmer is the ideal choice for giving to parents, friends and lovers, etc.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Mug warmer with lights",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31U22eyFdoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9N7HW86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9N7HW86",
     "description": "HouseGem Large Candle Warmer Plate is a strong alternative worth comparing directly against the top pick. Cup coffee warmer uses v0 flame-retardant material, LED light prevent accidental touches. Just plug it in and press the button, our electric coffee cup warmer warms drinks like milk, coffee, and tea safely, allowing you to enjoy candle scents without fire worries.\n\nThe gap between this and ASAWASA Candle Warmer for Large Jar isn't in the essentials, it shows up in mug warmer better for flat-bottomed.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Safety material usage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414rNIPnviL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF4Q1GWZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF4Q1GWZ",
     "description": "Coffee Mug Warmer Set Electric Heated Beverage Tea Cup Warmer for Desk is a strong alternative worth comparing directly against the top pick. Coffee cup warmer keeps beverages at ideal temps with precision control (113°f/131°f/149°f/167°f). Choose preset timers (2h/4h/6h/8h) or use default 8-hour shutoff for this coffee warmer.\n\n5 Inch heating plate also fits for other glass cup, stainless steel cup, porcelain cup etc.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "4-Touch temperature mug warmer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UX-XzfjpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDBC748B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDBC748B",
     "description": "Gaiatop Coffee Mug Warmer is the most affordable pick here that still clears the capability floor for this category. Keeps your coffee or beverage warm. 5 Temperature settings with memory function : the corded mug warmer features 5 temperature : 95°f, 113°f, 131°f, 149°f, 167°f.\n\nSet next to ASAWASA Candle Warmer for Large Jar, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Fast heating, good insulation effect",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41o33HFMUKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9",
     "description": "House Gem Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. 3 Temperature settings & fast heating: choose 130°f, 150°f, or 176°f to quickly heat coffee, tea, milk, or cocoa and keep it at your preferred temperature. The large high-temperature-resistant glass surface fits most flat-bottom ceramic, glass, and stainless-steel mugs.\n\nSet next to ASAWASA Candle Warmer for Large Jar, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "3 Temperature settings & fast heating",

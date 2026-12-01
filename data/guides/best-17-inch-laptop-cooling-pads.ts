@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41HgpVRGRnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C",
     "description": "Purpose-named and stated for 17-inch laptops specifically, this pad's soft neoprene underside makes it comfortable for both desk and lap use. Dual USB-powered fans provide the core cooling, and rubber stops keep the laptop secure.\n\n6\"-17\" Laptop Cooler for one main reason. Explicitly sized and named for 17-inch laptops. 6\"-17\" Laptop Cooler, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Less airflow for sustained gaming loads.",
     "specs": [
       "Purpose-stated for 17 inch",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "This pad's stated range reaches exactly to 17 inches, a genuine size match, and it's one of the most established products in this research pool by review volume. Three ultra-quiet fans and a metal mesh surface handle cooling.\n\nOn the other side, USB-A cable, Type-C needs an adapter.",
     "specs": [
       "15.6-17 inch range",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "This pad's 14-18 inch adaptive frame system covers 17-inch gaming laptops, and its automatic fan-speed control via Razer Synapse adjusts to system temperature, useful for the variable heat output typical of gaming workloads. A 140mm fan spins up to 3000 RPM.\n\nOn the other side, Overkill for lighter, non-gaming 17-inch laptops.",
     "specs": [
       "14-18 inch adaptive frames",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41famjBML2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449",
     "description": "3 inch range comfortably covers 17-inch laptops, and its 9-fan layout with vents at both top and bottom of the case offers substantially more airflow than a simple dual-fan pad, relevant for a 17-inch gaming laptop under sustained load.\n\nThe real tradeoff against that pick: Higher price than simple 2-3 fan pads.\n\nOn the other side, RGB may be unnecessary for non-gaming use.",
     "specs": [
       "15.6-19.3 inch range",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "6 to 19 inch range, this is the strongest documented cooling claim among the picks in this guide, relevant for a 17-inch gaming laptop generating heavy sustained heat. A removable dust filter protects internal fans long-term.\n\nOn the other side, Larger, heavier design.",
     "specs": [
       "15.6-19 inch range",

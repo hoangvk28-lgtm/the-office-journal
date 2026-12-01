@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AxwdEOsAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR79KXGX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR79KXGX",
     "description": "ASUS ROG XG27UCSR 27 Inch 4K 162Hz USB-C G-SYNC Gaming Monitor is the strongest all-around choice here. 27-Inch 4K (3840 x 2160) gaming monitor with versatile dual mode (4K @ 160 Hz or fhd @ 324 Hz). ) for sharp gaming visuals with high frame rates.\n\nAgainst KOORUI 27\" 4K Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27-Inch 4K (3840 x 2160) gaming monitor with versatile",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JeLOpieVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB9BVH47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB9BVH47",
     "description": "KOORUI 27\" 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Switch between 4K uhd 160hz for immersive aaa games and fhd 320hz for ultra-fast esports & fps gameplay, one monitor built for both worlds. Ultra-fast 320hz performance: designed for competitive gamers, the 320hz refresh rate delivers smoother motion and reduced input lag, ideal for fps titles like fast-paced shooters and esports games.\n\nSet next to ASUS ROG XG27UCSR 27 Inch 4K 162Hz USB-C G-SYNC Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Dual mode for every game style",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-+SmTCYfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZ8M3TWB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZ8M3TWB",
     "description": "KTC 27 Inch Gaming Monitor 4K is a strong alternative worth comparing directly against the top pick. 4K gaming monitor dual mode: immerse yourself in stunning 4K @160hz or switch to lightning-fast 1080p @ 320hz for the competitive edge on the ktc 27 inch gaming monitor 4K. Monitor with pd 90w type c: the integrated pd 90w type-c port allows you to connect to your laptop, charge it at full speed, and transmit stunning video and audio, all through a single cable.\n\nThe gap between this and ASUS ROG XG27UCSR 27 Inch 4K 162Hz USB-C G-SYNC Gaming Monitor isn't in the essentials, it shows up in capture life-like nuances with your monitor calibrated with delta e<2 color accuracy.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4K gaming monitor dual mode",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Tk-F0OccL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXX8Z6SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXX8Z6SW",
     "description": "SANSUI 27\" 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. Sanui 27\" dual mode (4K 160hz/144hz or fhd 1080p 320hz/240hz) PC monitor for gaming & office. Mprt 1ms response time丨freesync premium丨ai crosshair丨sniper scope丨night vision丨racing/rts game mode.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Sanui 27\" dual mode (4K 160hz/144hz or fhd 1080p 320hz/240hz) PC monitor for gaming & office",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OeWF1LSdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR6V2YDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR6V2YDC",
     "description": "ASUS TUF Gaming VG27UQEL5A 27 Inch 4K 80Hz, 1080P is a strong alternative worth comparing directly against the top pick. Features uhd resolution (3840 x 2160) with versatile dual mode capability allowing switch between 4K at 80hz or fhd at 310hz via hotkey for esports performance. ) response time delivers smooth gameplay, and asus extreme low motion blur (elmb) technology further reduces ghosting and motion blur.\n\nASUS ROG XG27UCSR 27 Inch 4K 162Hz USB-C G-SYNC Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27-Inch 4K display with dual mode performance",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wOjjuP33L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX9K673B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX9K673B",
     "description": "InnoView 27 Inch Monitor Dual Mode 4K UHD 120Hz/FHD 288Hz Larger Monitor is a strong alternative worth comparing directly against the top pick. The innoview 27-inch portable monitor supports seamless switching between uhd and fhd modes. The portable computer monitor featuring an adjustable stand, this monitor allows you to easily customize your viewing angle and can be set up in seconds.\n\nASUS ROG XG27UCSR 27 Inch 4K 162Hz USB-C G-SYNC Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27-Inch dual-mode display",

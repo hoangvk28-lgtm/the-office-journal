@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is our overall pick in this lineup. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nBundle Anycubic Kobra 3 Max Combo 3D Printer covers similar ground, though combines a 280°c direct drive extruder with dual-fan cooling and vibration compensation is what tips the choice one way or the other.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One-click automatic printing",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p2+HRwhiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1Y299NN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1Y299NN",
     "description": "Bundle Anycubic Kobra 3 Max Combo 3D Printer is a strong alternative worth comparing directly against the top pick. Achieve professional-grade precision even at blazing 600mm/s speeds and 20,000mm/s2 acceleration, powered by g-sensor vibration compensation to eliminate layer shifts on complex models. Print life-size prototypes, furniture components, or multiple parts simultaneously on this extra-large 3D printer, ideal for engineers, makers, and small businesses.\n\nSet next to FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Achieve professional-grade precision even at blazing 600mm/s speeds",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5111uJSeLhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFMTF3QT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFMTF3QT",
     "description": "AOSEED AI 3D Printer for Kids is a strong alternative worth comparing directly against the top pick. The aoseed x-maker ai+ 3D printer turns your home into a mini toy factory, helping families skip frequent toy store trips by creating toys at home. This ai 3D printer uses ai doodle to generate 3D models from voice, text, or images.\n\nWeighing this against FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, this printer’s fully enclosed build protects hands from moving parts and the hot nozzle ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Home toy factory & stem creative play",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QJrtDu-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161",
     "description": "FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is a strong alternative worth comparing directly against the top pick. Powered by an all-metal corexy frame and 20,000mm/s2 acceleration, adventurer 5m pro reaches speeds up to 600mm/s.\n\nSet next to FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Powered by an all-metal corexy frame",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-I7mYKWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B",
     "description": "FLASHFORGE AD5X Multi-Color 3D Printer is a strong alternative worth comparing directly against the top pick. Bring your creations to life with vibrant, multi-color prints. Enjoy smooth, uninterrupted prints with the advanced 1-click auto leveling feature that automatically calibrates your print bed for optimal results every time.\n\nFLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vivid multi-color printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YIRMQ39aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDGBWZ58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDGBWZ58",
     "description": "Creality K2 Pro Combo (A) 3D Printer is a strong alternative worth comparing directly against the top pick. Creality k2 pro combo 3D printer works seamlessly with the cfs smart filament system, enabling up to 16-color and multi-material printing. 300×300×300Mm large build volume: creality k2 pro 3D printer offers a 300x300x300mm large build volume, ideal for printing big prototypes or multiple small parts in one batch.\n\nFLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Smarter multicolor printing with cfs",

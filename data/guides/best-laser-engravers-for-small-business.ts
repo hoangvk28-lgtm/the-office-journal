@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KyZzIEruL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP",
     "description": "What sold us on Carverall K15 Pro Laser Engraver 10W-Laser Engraving Machine is simple. Truly beginner-friendly, free software, AI & offline control - hate complicated software and messy wiring? 500,000+ users, lifetime support & creative community - nervous about setup or getting stuck mid-project?\n\nTrue 10w power, 300+ materials & stays cool - worried about inflated power and overheating ruining long jobs? Compact a4 workspace, no project limits - worried a laser engraver will hog your desk or limit your projects? Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Truly beginner-friendly, free software, AI & offline control - hate complicated",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Xz-SgweL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8",
     "description": "Creality Falcon 10W Laser Engraver Machine is the pick that surprised us most in this lineup. The creality falcon 10w laser engraver and cutter machine delivers an effective power of 72w, effortlessly cutting through 12mm wood boards and 5mm black acrylic in one pass. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.\n\nThis cutter and engraver machine has an anti-uv filter acrylic on the end of the laser module, which can reduce 97% of ultraviolet rays, effectively preventing it from harming you and your eyes. The laser engraving machine compatible with lightburn (win 7 / win 8/ win 10/win xp system) and lasergrbl (window /mac /linux system). Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Creality falcon 10w laser engraver and cutter machine delivers an effective",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RuPX4PQcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL",
     "description": "There's a real reason ATOMSTACK 20W Laser Engraver made this list. Powerful & precise」the atomstack a20 pro v2 laser engraver features an advanced, independently developed motherboard for enhanced power, intelligence, and stability. Easy assembly & safety」the atomstack a20 pro v2 features an integrated linear guide motion structure for quick assembly and high precision, extending the machine's lifespan.\n\nOn top of that, Easy to use」support for multifunctional human-computer interaction via type-c or USB stick enhances versatility. Exceptional service」with a lifespan of up to 10000 hours and low maintenance costs, the atomstack a20 pro v2 is backed by 24/7 customer service and lifetime technical support. A strong contender once you look past the headline spec.",
     "specs": [
       "Powerful & precise」the atomstack a20 pro v2 laser engraver features",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gUcBK6MSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHCZF4L6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHCZF4L6",
     "description": "AlgoLaser Pixi 10W Laser Engraver Machine is the pick that surprised us most in this lineup. 5\" touchscreen or connects through USB-C, WiFi (ip-based), phones, tablets, windows, and mac computers.\n\nAdd to that The algolaser pixi 10w laser engraver supports wood, leather, metal, glass, acrylic, paper, fabric, bamboo, cork, slate, stone, and more. Fully enclosed class 1 laser system with auto-pause safety lid, password lock, and real-time alerts. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Fine-tune power (50 to 100%) and speed (100 to 300 mm/s)",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NOWZblaqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSRJGHP4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSRJGHP4",
     "description": "Artilume Foldable Laser Engraver earns its spot here for one clear reason: Equipped with a high-performance 7w diode laser, delivering stronger engraving power and the ability to cut thin wood (up to 4mm basswood with multiple passes). 01mm engraving accuracy through a rigid aluminum frame and advanced stepper motor system.\n\nIt doesn't stop there either. Engraves wood, leather, kraft paper, bamboo, dark acrylic, coated metal, and many craft materials. Compact yet practical engraving space suitable for coasters, small signs, leather patches, gift tags, ornaments, and desktop diy projects. That combination alone makes it worth a second look.",
     "specs": [
       "High-performance 7w diode laser, delivering stronger engraving power and the ability",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ca8dfQbTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX13G61Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX13G61Z",
     "description": "LASER TREE 20W Laser Engraver & Cutter punches above its price tier. 400x800mm large working area for mass productio - adopting an expanded 400x800mm ultra-large working space, this laser engraver outperforms ordinary small engraving machines in processing range. 10000mm/min ultra-high engraving speed - engineered for efficiency, this cnc laser machine reaches a maximum engraving speed of 10000mm/min, significantly reducing processing time.\n\nIt doesn't stop there either. Wide compatibility & user-friendly for beginners - this laser engraving machine is fully compatible with mainstream lightburn and lasergrbl software, supporting windows and mac systems. Multi-material versatile application for daily & commercial use - this all-in-one laser cutter supports engraving and cutting on wood, acrylic, leather, fabric, and cardboard. That combination alone makes it worth a second look.",
     "specs": [
       "400x800mm large working area for mass productio - adopting an expanded",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316Y8AAwBkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFM5L5MD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFM5L5MD",
     "description": "What sold us on OMTech K40+ 45W Desktop CO2 Laser Engraver & Cutter is simple. Our 24/7 global support team delivers expert assistance, including technical guidance and local demos by appointment. 31\" (8mm) wood with ease.\n\nIt doesn't stop there either. Engrave at speeds up to 300 mm/s, ideal for complex designs and bulk orders. A compact 12\"×8\" workspace supports both standard and irregular materials. That combination alone makes it worth a second look.",
     "specs": [
       "24/7 global support team delivers expert assistance, including technical guidance",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iWK1OMKWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWJBWZ3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWJBWZ3L",
     "description": "Monport 70W Desktop CO2 Laser Engraver & Cutter(28\" X 14\") is the pick that surprised us most in this lineup. Enhanced laser cutting performance supports cutting up to 20mm acrylic and 18mm basswood boards. 5-inch focusing lens, supporting up to 1000 dpi.\n\nAdd to that Better interior design enhanced airflow design optimizes cutting edge quality while boosting cutting performance. 5-minute alignment quickly achieve precise focus, just remove the secondary mirror components, then align the optical path with a low-power visible laser and target for fast, safe calibration. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Enhanced laser cutting performance supports cutting up to 20mm acrylic",

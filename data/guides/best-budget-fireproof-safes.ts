@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZBhxLuCQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34",
     "description": "18 cu ft, 13 lbs, purpose-built for money and documents in a compact footprint.\n\nA flat key lock (2 keys included) prevents the lid opening during a fire, and included bolt-down hardware plus a built-in carrying handle give both stationary security and portability options.",
     "specs": [
       "0.18 cu ft, 13 lbs, UL 1/2hr at 1550°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "This is UL classified for 1/2 hour at 1550°F, not just a marketing claim, with a separate ETL water-verification for digital media like CDs and USB drives. A lifetime after-fire replacement guarantee backs the fire rating directly.\n\n197 cu ft usable interior it suits documents and small valuables, not bulk storage.",
     "specs": [
       "UL 1/2hr at 1550°F, ETL digital media verified",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "Reinforced alloy steel with two enhanced steel bolts and pry-resistant concealed hinges gives this genuine physical protection against forced entry, paired with a bundled waterproof and fireproof document bag for double protection of small valuables.\n\nA sensor light automatically illuminates the interior on keypad entry, and a security lockout triggers a 5-minute freeze after three wrong password attempts, a specific anti-tampering behavior worth knowing versus an instant-alarm design.",
     "specs": [
       "9\"x6.6\"x6.5\", 0.23 cu ft interior",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414LF-aE4zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62VKH88",
     "description": "The manufacturer is explicit that this is light-duty, not a heavy-duty safe, sized for personal items rather than binders or multiple books. Two 20mm locking bolts and a 42mm door give it real substance for its compact class, and it bundles a separate small fireproof bag for double protection.\n\nA 3-way access system (keypad, physical key, external battery port) and a smart alarm that locks out after three failed attempts round out the security features, with pre-drilled mounting holes for hiding it in a closet or cabinet.",
     "specs": [
       "10.63\"x6.69\"x6.69\", 0.3 cu ft",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "This box pairs UL fire classification with genuine ETL water-submersion verification, addressing both hazards a home emergency can bring rather than fire alone. The spacious interior specifically fits hanging file folders for passports, birth certificates, and insurance records.\n\nA durable key lock with two included keys secures the lid during a fire event, and the compact footprint is designed to slide into closets or under desks while remaining portable enough to relocate quickly.",
     "specs": [
       "UL 1/2hr fire rating, ETL water-submersion verified",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xzFNOAeLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK",
     "description": "This organizer's headline claim is a high 5200°F temperature tolerance across 8 fireproof layers including an aluminum foil lining that resists melting at high heat, a notably aggressive spec for a soft-sided product.\n\n1\" interior uses a multi-layer design with 8 passport mesh bags, 16 card slots, 4 USB pockets, and 7 folder layers, and a combination lock secures the waterproof-zippered exterior without requiring keys.",
     "specs": [
       "15\"x11\"x4.1\", 8 fireproof layers",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q4Dj-+dCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTJWWDQZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTJWWDQZ",
     "description": "This hard-shell design is a genuine step up from soft fireproof bags, combining thickened silicone-coated fireproof insulated cotton with a rigid outer shell that passed the UL94-V0/5VA flame retardant test. The 13-pocket accordion folder inside organizes documents by category rather than leaving them loose.\n\nA built-in combination lock (no keys needed) and double metal zippers secure the contents, and the expandable 3\"-to-4\" thickness accommodates a laptop alongside standard letter and legal files.",
     "specs": [
       "15.5\"x11.5\"x3\" (expands to 4\"), hard-shell",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41upVMgbu2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLGCDTWM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLGCDTWM",
     "description": "A digital keypad with 2 backup keys handles access, requiring the buyer to supply 4 AA batteries separately, worth noting before purchase. 43\" interior is sized for documents and jewelry in a low-profile format.\n\nA smooth, flush, low-profile exterior is specifically designed to fit discreetly in drawers or under desks, a design priority over maximizing raw capacity.",
     "specs": [
       "12.01\"x9.84\"x3.43\" interior",

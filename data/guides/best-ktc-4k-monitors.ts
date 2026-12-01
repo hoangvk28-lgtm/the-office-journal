@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414R+PQN54L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJZSNL4C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJZSNL4C",
     "description": "KTC 32 Inch 4K UHD Monitor is the strongest all-around choice here. With 3840x2160 resolution, this 32-inch 4K display delivers four times the detail of 1080p, razor-sharp text, richly textured images, and truly immersive visuals. 07 billion colors, and 3000:1 contrast, this 32\" monitor delivers rich, accurate color.\n\nKTC 27 Inch 4K Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "3840x2160 resolution, this 32-inch 4K display delivers four times the detail of 1080p",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PNr3HS-nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5PNTBP2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5PNTBP2",
     "description": "KTC 27 Inch 4K Gaming Monitor is a strong alternative worth comparing directly against the top pick. This 27-inch 4K monitor has stunning 3840 x 2160 resolution. 160Hz refresh rate allowing you to enjoy smooth visuals in action and racing games.\n\nKTC 32 Inch 4K UHD Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K uhd gaming monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41irq0OmhUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG911449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG911449",
     "description": "KTC 27 Inch 4K UHD(3840 * 2160) Computer Monitor is the most affordable pick here that still clears the capability floor for this category. Immerse yourself deeply in stunning visuals with the ktc 27 inch 4K monitor, which boasts an impressive uhd resolution of 3840*2160 pixels. Experience a breathtaking array of vibrant colors and impressive image accuracy with innovative ips panel.\n\nKTC 32 Inch 4K UHD Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning 4K visuals",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-+SmTCYfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZ8M3TWB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZ8M3TWB",
     "description": "KTC 27 Inch Gaming Monitor 4K is a strong alternative worth comparing directly against the top pick. 4K gaming monitor dual mode: immerse yourself in stunning 4K @160hz or switch to lightning-fast 1080p @ 320hz for the competitive edge on the ktc 27 inch gaming monitor 4K. Monitor with pd 90w type c: the integrated pd 90w type-c port allows you to connect to your laptop, charge it at full speed, and transmit stunning video and audio, all through a single cable.\n\nSide by side with KTC 32 Inch 4K UHD Monitor, the real difference worth noting is capture life-like nuances with your monitor calibrated with delta e<2 color accuracy.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K gaming monitor dual mode",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zoKemxX5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJZK591V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJZK591V",
     "description": "KTC 32 Inch 4K UHD White Computer Monitor is a strong alternative worth comparing directly against the top pick. 3000:1 Contrast ratio and 99% srgb wide color gamut, ktc computer monitor realizes deep black levels and bright. The fully adjustable stand supports height adjustment, tilt and swivel rotation, letting you tailor your viewing posture to ease neck strain during extended use.\n\nKTC 32 Inch 4K UHD Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32-Inch 4K uhd monitor",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+DSKk04BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMV9QJWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMV9QJWR",
     "description": "KTC MEGAPAD 32\" 4K UHD Smart Portable TV is the priciest pick in this lineup. Ready to transform your entertainment experience? 0 and boasting full google certification, this tablet tv grants you access to over 100,000 apps on the google play store.\n\nSet next to KTC 32 Inch 4K UHD Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Unlock convenience and fun",

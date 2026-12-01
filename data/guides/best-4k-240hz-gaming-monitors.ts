@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AbX+5pKZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF5HXGJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF5HXGJK",
     "description": "AOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE is our overall pick in this lineup. 27” Qhd ips display: enjoy stunning detail and vibrant color with a 2560x1440 quad HD resolution on a 27-inch ips panel, offering wide viewing angles and precise image quality. 3ms mprt for minimal blur and maximum clarity.\n\nCustomize your setup with -3° to +21° tilt range for ergonomic positioning, which is the main thing that distinguishes this pick from msi MAG 272UP QD-OLED X24 27-Inch 4K UHD Gaming Monitor.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27” Qhd ips display",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+EOfwbD1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTZVBX84?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTZVBX84",
     "description": "Msi MAG 272UP QD-OLED X24 27-Inch 4K UHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. 03 ms (gtg) response time for a vesa clearmr 13000 rating; an elite graphene heatsink (fanless) enhances panel durability. 0 helps prevent burn-in, ai supported software (smart crosshair), console modes & game assistance (optix scope); pip/pbb compatible; features a 4-way adjustable stand (vesa 100mm).\n\nSet next to AOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Msi mag 272up qd-oled x24 gaming monitor combines 10-bit",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5103QdDfRuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPXZ6X7Q",
     "description": "Msi MPG 321CURX QD-OLED is a strong alternative worth comparing directly against the top pick. With stunning image quality and fast response time. 03ms gtg response time and 240hz refresh rate.\n\nHeld up against AOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE, both cover the basics equally well, what actually separates them is vesa displayhdr true black 400.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Stunning image quality and fast response time",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413An7mLv8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY",
     "description": "Sceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R is a strong alternative worth comparing directly against the top pick. Seamlessly link your devices to our two HDMI ports and two displayport providing up to 240hz refresh rate, ensuring not only versatile connectivity but also a buttery-smooth visual experience for both work and play. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free.\n\nAOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE covers similar ground, though protect your eyes and enhance your comfort with blue-light shift technology is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Seamless connectivity & performance",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51A3vteoYkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2TB1KNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2TB1KNV",
     "description": "SANSUI 34 Inch Curved Monitor 240Hz UWQHD 3440×1440 Gaming Monitor is a strong alternative worth comparing directly against the top pick. 34 Inch curved 240hz uwqhd (3440*1440) fast va ultrawide 21:9 hdr400 gaming monitor with ai crosshair and ai bluelight. 1*2 (up to 2k 240hz).\n\nAgainst AOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "34 Inch curved 240hz uwqhd (3440*1440) fast va ultrawide",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51j8jzDF+kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXZTQL5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXZTQL5Q",
     "description": "CRUA 32\" 4K UHD 240Hz Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Gain the decisive edge in fast-paced fps titles and high-speed racing simulators with a blistering 240hz refresh rate, that‘s four times faster than standard 60hz displays. Immerse yourself in stunningly realistic visuals.\n\nAOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE covers similar ground, though streamline your workflow without the clutter of a second monitor is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Gain the decisive edge in fast-paced fps titles",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RMFsLYB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG",
     "description": "1800W rated output (2700W with Power Lifting) covers 90% of everyday appliances across 11 ports, and 1200W TurboBoost AC charging or up to 1000W solar input delivers a documented 70-minute full recharge, the fastest solar charge rate BLUETTI states for this capacity class.\n\nSilent mode runs at just 30dB, 50% quieter than typical 1kWh stations, suited to overnight camping or indoor use. At only 25 lbs in a compact 17L design with a hidden one-handed handle, it's built for effortless portability, and the LiFePO4 cells offer over 4000 cycles to 80% for a documented 10-year lifespan.",
     "specs": [
       "1024Wh, 1800W (2700W Power Lifting)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YTEqBbTsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC",
     "description": "4 lbs, this is built for grab-and-go storm prep, delivering a full 600W continuous output, twice the typical output for entry-level stations this size, with Power Lifting Mode pushing to 1500W for serious loads.\n\nEight charging modes include 380W fast wall charging (0-80% in 45 minutes, full in 70 minutes battery-safe), plus solar and car charging options. The 10ms ultra-fast UPS switch protects CPAP machines, laptops, and routers specifically during winter storms and blackouts.",
     "specs": [
       "288Wh, 600W (1500W Power Lifting)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jpH1mooIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCJV9LTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCJV9LTB",
     "description": "HyperWatt tech delivers a genuine 2600W continuous output with an industry-leading 3900W in power lifting mode, running high-demand appliances like hair dryers and coffee makers across 9 devices at once. Standby consumption is documented at just 10W, three times lower than similar stations, translating to real longer runtimes under identical loads.\n\nThe CNAS-certified automotive-grade LiFePO4 battery passed 33 testing standards for a documented 17-year lifespan, over 6000 cycles. Three smart charging modes (Turbo/Standard/Silent) via the app let you trade speed for noise, with Turbo hitting 0-80% in 1 hour and Silent running at just 16-30dB.",
     "specs": [
       "2073.6Wh, 2600W (3900W power lifting)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Bklv+8yZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1SMJTDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1SMJTDT",
     "description": "A genuine 1-hour full charge is possible at 1440W AC input, and the app-boosted 2700W output handles higher demands than the base 1800W rating when needed. 3 hours on solar alone, or in 1 hour combined with AC.\n\nBeyond outdoor use, the AC180 doubles as a rugged home battery backup with 20ms emergency power delivery. BLUETTI backs it with a genuine 5-year warranty and documented friendly customer service, longer coverage than many competitors at this capacity.",
     "specs": [
       "1152Wh, 1800W (2700W app-boosted)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415Ex6a1IZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKRTX336?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKRTX336",
     "description": "Verified by Frost & Sullivan as the world's smallest 3kWh portable power station, this packs 3014Wh into a design documented nearly 59% smaller than traditional large stations. A TT-30 RV port and high-current 12V/30A DC output are specifically built for RV appliances like 12V fridges and diesel heaters.\n\nWith 2400W output and a 4800W surge, it keeps refrigerators, routers, and CPAP machines running through outages, backed by a 10ms UPS switch. Charging from 0-80% takes as fast as 78 minutes, and the BLUETTI app handles power monitoring and flexible recharging via AC, solar, or car charger.",
     "specs": [
       "3014.4Wh, 2400W (4800W surge)",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xOvU3ByLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C333ZHLF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C333ZHLF",
     "description": "A specific 30-minute rating at 1400°F is documented here via a fireproof plaster layer and alloy steel latch, with a heat-activated door seal that expands specifically to block heat and smoke intrusion during a fire.\n\nA 240° oversized door-opening angle is a genuine convenience most safes in this category don't offer, and the alarm system locks out for 3 minutes after 5 incorrect password attempts, a specific documented lockout behavior.",
     "specs": [
       "1.2 cu ft, 30 min at 1400°F",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yJvo-CDPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBNFTDZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBNFTDZX",
     "description": "The digital keypad and steel construction carry the same design language as Master Lock's larger safes, just scaled down for smaller rooms or closets needing genuine 2-hour protection.",
     "specs": [
       "1.2 cu ft, UL 2hr at 1850°F",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vwOEUg7fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005P12F2K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005P12F2K",
     "description": "23 cu ft safe uses a dial combination rather than digital keypad, avoiding battery dependency entirely.\n\nFour live-locking bolts, steel construction, a pry-resistant hinge bar, and bolt-down hardware secure the interior, and SentrySafe backs it with a genuine fire/water damage replacement warranty, a meaningful protection beyond the rating itself.",
     "specs": [
       "1.23 cu ft, 86 lbs, UL 1hr at 1700°F",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BauXQBkfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUH94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUH94",
     "description": "UL Classified for a full hour at 1700°F, this SentrySafe lets you set your own combination directly on the keypad rather than a factory-preset code, at a substantial 85 lb weight backed by 4 live-locking bolts and a pry-resistant hinge bar.\n\n23 cu ft interior into distinct zones, useful for separating documents from smaller items rather than one open cavity.",
     "specs": [
       "1.23 cu ft, 85 lbs, UL 1hr at 1700°F",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZHOze0arL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQ8LPBV7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQ8LPBV7",
     "description": "UL Classified for a full hour at 1700°F and ETL verified for water resistance up to 5 inches for 24 hours even while bolted down, this SentrySafe model uses a dial combination lock with an override key for backup access.\n\n81 cu ft interior it's a full-featured mid-size home or office safe.",
     "specs": [
       "0.81 cu ft, 55 lbs, UL 1hr at 1700°F",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fb5orKobL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F143XL1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F143XL1K",
     "description": "3 cu ft safe real structural durability, and a Type-C cable lets you charge the lock externally, avoiding the common dead-battery-lockout scenario entirely.\n\nCompact and lightweight, it's specifically designed to conceal in a drawer, closet, or under the bed, and FCC certification plus a notably long 5-year return/exchange warranty with lifetime technical support back the purchase.",
     "specs": [
       "9.84\"x13.78\"x9.84\", SPCC steel, 3x 20mm bolts",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vfVzMAhrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6KGXYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6KGXYJ",
     "description": "2 Cubic Feet Small Fire Safe Box for Home, Fireproof Lock Box, Security Money Safe with and is built around personal small safe for home, positioning it for 1 2 cubic feet buyers specifically.\n\nANTI-THEFT ALARM & ANCHORING DESIGN is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for 1 2 cubic feet, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "PERSONAL SMALL SAFE FOR HOME",

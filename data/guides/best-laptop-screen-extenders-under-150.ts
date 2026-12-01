@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-ovDIVJDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP67611C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP67611C",
     "description": "The Cevaton is the one to choose if you want more than a lid accessory: its 15.6-inch 1080p IPS panel detaches from the mounting arm, so it can also sit on the desk as a portable monitor.\n\nThe larger screen gives more room for spreadsheets and side-by-side documents than the 14-inch models here.\n\nIt is heavier and bulkier folded than the 14-inch extenders, and standalone use may need a stand or support that isn't included; check the listing for what comes in the box.",
     "specs": [
       "Panel: 15.6\" 1080p IPS",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51k2TKAKpxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "The KEFEYA Premium is the brand's upgraded 14-inch 1080p IPS extender: KEFEYA says it improves the hinge mechanism and panel uniformity over its $89.99 base model.\n\nIt stays a thin clip-on design, lighter to carry than the Cevaton.\n\nThe extra cost buys refinement rather than new features, and it costs about $30 more than the ROYY or Miesebe, which offer the same screen size.",
     "specs": [
       "Panel: 14\" 1080p IPS",
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51sv2-6VaNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZSB1DMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZSB1DMW",
     "description": "The ROYY offers the most documented specifications for the money: a 14-inch 1080p IPS panel listed at 300 nits, 1000:1 contrast and 72% NTSC color, with 180-degree rotation and all cable types in the box, at the lowest price here at the time of writing.\n\nIt is a clip-on design without detachment.\n\nIts 180-degree rotation is narrower than the Miesebe's 226 degrees.",
     "specs": [
       "Panel: 14\" 1080p IPS",
@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YpwomRTsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2L4PRPJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2L4PRPJ",
     "description": "The Miesebe is the lightest and thinnest option here, 0.27 inches thick and 1.87 lb, and it rotates 226 degrees, useful for turning the screen toward someone across the table.\n\nIt has a 14-inch 1080p IPS panel at 300 nits, 72% sRGB and 60Hz, a built-in speaker and an eye-care mode.\n\nIts color figure is quoted in sRGB, so it isn't directly comparable with the ROYY's NTSC figure, and a small built-in speaker is a convenience rather than a replacement for headphones.",
     "specs": [
       "Panel: 14\" 1080p IPS, 60Hz",

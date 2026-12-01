@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uYhQ+-HGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD21577Z",
     "description": "Dell's business monitor line typically documents MST support clearly, a genuine convenience for buyers specifically planning a daisy-chained multi-monitor setup.\n\nVerify current specs and reviews confirm MST support specifically, since not every port labeled DisplayPort automatically means chaining capability.",
     "specs": [
       "27-inch QHD (2560x1440) panel",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41DSJsc4qKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BXXWT6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BXXWT6K",
     "description": "A more low-cost QHD option appropriate for buyers building a multi-monitor chain who don't need the highest refresh rate on each linked panel.\n\nSince chained bandwidth is shared, a lower per-monitor refresh rate target can actually make more sense across a multi-monitor chain.\n\n75Hz refresh rate is a realistic target given shared chained bandwidth. That said, verify MST support specifically before buying multiple units for chaining.",
     "specs": [
       "27-inch WQHD (2560x1440) panel",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+NCPHB1gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08K2NT2G7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08K2NT2G7",
     "description": "ProArt's professional calibration credentials matter for buyers chaining multiple monitors who need consistent color across every panel in the chain.\n\nA 24-inch 1080p resolution reduces per-monitor bandwidth demand, helpful when splitting available bandwidth across a chain.",
     "specs": [
       "24-inch 1080p IPS panel",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ye7a0oJkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHZVYNQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHZVYNQ2",
     "description": "A low-cost 24-inch panel for buyers wanting to test whether a daisy-chained setup suits their workflow before committing to pricier monitors.\n\nVerify MST support explicitly through the manual or manufacturer specs before buying multiple units expecting chaining to work.\n\n120Hz refresh rate at this price point.",
     "specs": [
       "24-inch 1080p IPS panel",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "A true 4K panel for buyers wanting the sharpest resolution across a chained setup, aware this puts real demand on shared chain bandwidth.\n\nBe realistic that chaining multiple 4K panels at full 120Hz simultaneously is unlikely, verify actual achievable refresh rate across your intended chain length.\n\nThe standout detail is that 99% SRGB coverage for strong color accuracy. Balancing that out, high per-monitor bandwidth demand limits realistic chain length at full spec.",
     "specs": [
       "27-inch true 4K UHD IPS panel",

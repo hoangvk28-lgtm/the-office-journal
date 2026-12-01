@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/213mNm11-tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7CLT4P2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7CLT4P2",
     "description": "3af/at/bt PoE chipset following a PD Detection, Classification Type, and Power On procedure to prevent standard PD devices from damage, a more rigorous approach than software-emulated PoE found on some cheaper extenders. Its 90W BT-rated input splits into an 80W total output budget across 4 Gigabit ports.\n\nCompared to the MokerLink and VIMIN picks below, this one's specifically stated 6KV surge protection and lifetime 24/7 US local and global technical support give it the most comprehensive protection and support package in this comparison.\n\nBest for buyers who want hardware-based PoE chip safety with surge protection and lifetime technical support.",
     "specs": [
       "4 Gigabit ports, 90W PoE++ input, 80W output budget",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Swq+LVvSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCLCBTQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCLCBTQ2",
     "description": "This extender's listing specifically states a rugged IP40-rated enclosure operating across a wide -40F to 167F temperature range, built for harsh industrial environments beyond typical indoor or moderate outdoor conditions. Its 90W BT input splits across 4 ports at up to 30W each, with 3-level cascade support reaching 1312ft total.\n\nCompared to the LINOVISION pick above, this one's specifically stated 6KV surge protection matches that level of electrical safeguarding at a meaningfully lower price, though without the same lifetime support commitment.\n\nBest for buyers who need genuine industrial-grade temperature tolerance and surge protection at a lower price than the top pick.",
     "specs": [
       "IP40-rated, -40F to 167F operating range",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yPZm7aJfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX3G8SQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX3G8SQS",
     "description": "This extender's listing specifically states an IP65 waterproof rating alongside full Gigabit 1000Mbps speed, powering three devices from a single input at up to 30W max, an outdoor-capable 4-port option at a meaningfully lower price than the industrial-grade picks above. Its compact, durable construction is built to withstand tight installation spaces.\n\nCompared to the LINOVISION and industrial picks above, this one trades surge protection and extreme temperature tolerance for a much lower price while still offering real outdoor water resistance and full Gigabit throughput.\n\nBest for buyers who want genuine outdoor waterproofing and Gigabit speed.",
     "specs": [
       "IP65 waterproof, full Gigabit 1000Mbps",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YMZnLyzhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5QWT3R1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5QWT3R1",
     "description": "This extender's listing specifically states an unmanaged plug-and-play design with automatic power detection, requiring no configuration and no additional power adapter since it draws entirely from the PoE network. Its 3-level cascading support increases PoE coverage at a low cost for a basic multi-device installation.\n\nCompared to the LINOVISION, industrial, and VIMIN picks above, this one's lowest price in this comparison makes it the most accessible entry point for a simple indoor 4-port PoE extension need without industrial or outdoor requirements.\n\nBest for buyers who want the lowest possible price for a basic indoor 4-port PoE extension.",
     "specs": [
       "1 PoE in, 3 PoE out, 100Mbps speed",

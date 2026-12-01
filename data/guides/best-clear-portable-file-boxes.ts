@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "574",
     "imageUrl": "https://m.media-amazon.com/images/I/31C0AH1punL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6FGSF7Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6FGSF7Z",
     "description": "This clear 35-quart box offers the largest capacity and a latching lid for security, useful content visibility for a box this size where finding a specific document without opening saves real time.\n\nLargest capacity in this comparison. On price, it comes in below Staples File Box Portable Storage Tote, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Bulkier than standard-size boxes.",
     "specs": [
       "Clear construction",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "258",
     "imageUrl": "https://m.media-amazon.com/images/I/31VVX+PgVwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D92V2XZT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D92V2XZT",
     "description": "A more compact clear alternative to the IRIS USA 35-quart box, this Staples pick offers content visibility without the bulk of a maximum-capacity design, suited to buyers who don't need the largest clear box available.\n\nLetter/Legal File Box with Latching Lid in this ranking, it costs more than IRIS USA 35 Qt. Letter/Legal File Box with Latching Lid.\n\nOn the other side, Standard latch, not double-locking.",
     "specs": [
       "Clear plastic construction",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "1,128",
     "imageUrl": "https://m.media-amazon.com/images/I/31k-MjMGnsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTWW1Z9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTWW1Z9Q",
     "description": "This clear Storex box supports both letter and legal size documents at an affordable price, with a stronger review count than the compact Staples alternative, real evidence of proven reliability at this price tier.\n\nOn the other side, Standard capacity, not maximum.",
     "specs": [
       "Clear construction",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "933",
     "imageUrl": "https://m.media-amazon.com/images/I/51qCZHhqU3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BS9R6WN2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BS9R6WN2",
     "description": "This pick combines decorative styling with clear elements for partial content visibility, a genuine middle-ground option if you want some aesthetic appeal without a fully transparent, contents-visible design.\n\nThe real tradeoff against that pick: Not fully transparent like the dedicated clear picks.\n\nOn the other side, May cost more than a basic clear box. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Decorative styling with clear accents",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "132",
     "imageUrl": "https://m.media-amazon.com/images/I/31ENgn42OyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2HMKRLR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2HMKRLR",
     "description": "This is the most compact clear pick in this comparison, appropriate for a modest document collection where you want to quickly see contents without needing large capacity.\n\nOn the other side, Basic latch closure. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Compact clear construction",

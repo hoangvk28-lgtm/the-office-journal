@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51cS0307IuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0719BC5FS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0719BC5FS",
     "description": "Pyle 8 Channel DJ Audio Mixer is the top pick in this comparison. Hassle and cable-free audio streaming ability directly to the console unit. Supporting XLR and unbalanced 1/4\" plug with +48v phantom button, highly accurate LED peak level indicator and ultra-musical 3-band eq on all channels.\n\nWeighing this against Yamnweo GF8PRO Professional 8-Channel DJ Console, with sealed rotary controls to resist dust and grime, this compact dj mixer will provide total dynamic control ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Bluetooth wireless streaming",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512XidrKQOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9LV86XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9LV86XF",
     "description": "Yamnweo GF8PRO Professional 8-Channel DJ Console is a strong alternative worth comparing directly against the top pick. Built in 99 preset digital signal processing effects, fast scene switching, meeting diverse performance needs, suitable for: professional stage performances, live performances, dj mixing, karaoke, and party events.\n\nPyle 8 Channel DJ Audio Mixer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Dynamic spectrum display accurately displays the peak",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PlB7MCtGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N3H7F4W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N3H7F4W",
     "description": "FULUODE Audio Mixer 8 Channel is the most affordable pick here that still clears the capability floor for this category. Mixer audio dj echo 8 -channel monocular input, 3 segments per channel, 48v phantom power supply. 57 inches of ultra-thin design.\n\n0 bluetooth wireless connection, with song name display, LED display ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Mixer audio dj echo 8 -channel monocular",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZhVwJ+EuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00ND1KGEI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00ND1KGEI",
     "description": "Mackie Mix Series MIX8 8-Channel Mixer is a strong alternative worth comparing directly against the top pick. 8-channel compact mixer with proven high-headroom, low-noise performance. 2 mic/line inputs with studio-level audio quality, pan, level and overload indication and phantom power for studio condenser mics.\n\nHeld up against Pyle 8 Channel DJ Audio Mixer, both cover the basics equally well, what actually separates them is 2 stereo 1/4\" line inputs.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "8-channel compact mixer with proven high-headroom, low-noise",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51amkwmL8rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00IBIVL42?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00IBIVL42",
     "description": "YAMAHA MG10XU 10-Input Stereo Mixer with Effects is the priciest pick in this lineup. 10 channel mixer with USB and spx digital effects. Featuring studio grade discrete class a d pre amps with inverted darlington circuit providing fat, natural sounding bass and smooth, soaring highs.\n\nPyle 8 Channel DJ Audio Mixer lands in a similar spot overall, but the deciding factor between the two is 3 band eq and high pass filters give you maximum control and eliminate unwanted noise, resulting in a cleaner mix.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "10 channel mixer with USB and spx",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51HzzQF0RTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYLBGWNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYLBGWNC",
     "description": "K-mxerpro 8 Channel Professional Audio Mixer Console Sound Board with 48V is a strong alternative worth comparing directly against the top pick. This 8-channel mixer is excellent for connecting multiple devices. This digital mixer can connect to a computer, PC, flash drive, mobile phone, tablet, or external USB device to mix and record or play music.\n\nHighly accurate LED peak level indicator, a detail worth checking closely before choosing between this and Pyle 8 Channel DJ Audio Mixer.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "8 channel audio mixer",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pY3Ctu4UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSSC53P2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSSC53P2",
     "description": "Pyle 8 Channel Bluetooth Studio Mixer is a strong alternative worth comparing directly against the top pick. This audio mixer delivers balanced sound with gain, high, mid, low and FX/send control, so vocals, instruments and playback stay polished. 0 with 15+ ft range plus USB and direct-to-computer recording make this bluetooth mixer a true USB mixer for playlists, practice and sessions.\n\nPyle 8 Channel DJ Audio Mixer lands in a similar spot overall, but the deciding factor between the two is this 8 channel mixer handles mics, instruments and media with 4 XLR/1/4 combo inputs, RCA, mono and stereo channels, plus +48v phantom power.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Audio mixer delivers balanced sound with gain",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512wKCpclwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8XXHDCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8XXHDCX",
     "description": "Kaschun 8-Channel Audio Mixer is a strong alternative worth comparing directly against the top pick. Professional 8 channel audio mixer: featuring 8 XLR and 1/4\" inputs, this audio mixer lets you connect microphones, instruments, and audio devices with ease. 0, and also supports USB devices for audio playback and recording.\n\nPyle 8 Channel DJ Audio Mixer covers similar ground, though 48v phantom power & 3-band eq: this mixer board features built-in +48v phantom power to support condenser microphones for studio recording, podcasting, and vocal performances is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Professional 8 channel audio mixer",

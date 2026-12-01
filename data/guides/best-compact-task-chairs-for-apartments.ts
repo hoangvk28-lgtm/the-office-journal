@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415SkgWoI+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2G5K587?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2G5K587",
     "description": "VINGLI Compact Small Desk Chair is the top pick in this comparison. 8 inches to accommodate users of all statures. This swivel computer chair features a durable metal base with 5 silent-roll casters, offering smooth 360° rotation.\n\nSet next to Click365 Ergonomic Office Chair with Lumbar Support, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Adjustable height",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i8ggPQ6TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS7WQSSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS7WQSSC",
     "description": "Click365 Ergonomic Office Chair with Lumbar Support is a strong alternative worth comparing directly against the top pick. Mid-back mesh backrest promotes airflow, while the built-in lumbar contour supports your lower back for computer work, reading, or gaming. High-density foam padded seat supports hips and thighs during extended desk time, from typing and video calls to study sessions in your desk chair.\n\nSet next to VINGLI Compact Small Desk Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Breathable mesh back + lumbar support",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+nkrfpHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T1NLN8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T1NLN8V",
     "description": "FDW Office Chair is the most affordable pick here that still clears the capability floor for this category. The cushion of office chair, accord with human body engineering design, let your body and mesh chair well suited fit, suit long time use, and built-in lumbar support and back support, with the height adjustable seat! Our chair comes with all the hardware and necessary tools.\n\nVINGLI Compact Small Desk Chair lands in a similar spot overall, but the deciding factor between the two is the padded mesh seat is thick and resilient.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fypOMD-yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY19ZB47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY19ZB47",
     "description": "Misolant Vanity Chair with Back is the premium option here, positioned above the rest on price. Our vanity chair is crafted with precision to offer the ultimate ergonomic experience. The small desk chair seat cushion and backrest are generously padded with soft natural sponge, ensuring a plush and comfortable sitting experience.\n\nAgainst VINGLI Compact Small Desk Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Wrap-around ergonomic design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AIUI0D2wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4TW8X3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4TW8X3P",
     "description": "Folding Office Chair with Ergonomic Mesh Back is a strong alternative worth comparing directly against the top pick. This foldable office chair features a curved mesh back that follows your spine’s natural curve. As one of the most practical foldable chairs, it folds flat and stacks neatly when not in use.\n\nHeld up against VINGLI Compact Small Desk Chair, both cover the basics equally well, what actually separates them is glide quietly across hard floors or carpet with 360° PU wheels.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Foldable office chair features a curved mesh",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31k7Mi-NSCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09C3P3CG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09C3P3CG9",
     "description": "FDW Home Office Chair Mid Back Mesh Desk Chair Armless Computer Ergonomic Task is a strong alternative worth comparing directly against the top pick. The cushion of office chair, accord with human body engineering design, let your body and mesh chair well suited fit, suit long time use, and built-in lumbar support and back support, with the height adjustable seat! Our chair comes with all the hardware and necessary tools.\n\nVINGLI Compact Small Desk Chair lands in a similar spot overall, but the deciding factor between the two is the padded mesh seat is thick and resilient.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic design",

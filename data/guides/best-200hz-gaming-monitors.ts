@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KQy0+YcmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D97HDVT3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D97HDVT3",
     "description": "SANSUI 24 Inch Gaming Monitor 200Hz 1Ms FreeSync HDR 110% SRGB FHD 1080P is our overall pick in this lineup. 24’’ 200Hz gaming monitor fast 1ms freesync for gaming, business, entertainment. Mprt 1ms, freesync tech, 110%srgb color gamut, contrast ratio 4000:1, brightness 300nits, HDR, over drive, anti-flicker, low blue light, anti-glare.\n\n4 ports (up to 200hz), 1 HDMI cable included, audio jack (no built-in speakers) ends up being the detail that matters most for most buyers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "24’’ 200Hz gaming monitor fast 1ms freesync for gaming",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51o43uSbFyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBKCCMDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBKCCMDL",
     "description": "SANSUI 27 Inch Curved Gaming Monitor 200Hz 1ms with Speakers FHD 1080P Computer is a strong alternative worth comparing directly against the top pick. 27\" 200Hz 1500r curved fast va full HD gaming monitor 1ms for gaming, business, entertainment. 2 (up to 200hz)& HDMI (up to 200hz), 2x2w speakers built-in, audio jack (1 HDMI cable included).\n\nSet next to SANSUI 24 Inch Gaming Monitor 200Hz 1Ms FreeSync HDR 110% SRGB FHD 1080P, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27\" 200Hz 1500r curved fast va full HD gaming monitor 1ms for gaming",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v-gwpa15L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4M14B9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4M14B9L",
     "description": "3ms is a strong alternative worth comparing directly against the top pick. This 27′′ aoc gaming monitor delivers crisp full HD visuals. Lightning-fast 200hz refresh rate and rapid 1ms mprt response time lets you target moving opponents with precision.\n\nSANSUI 24 Inch Gaming Monitor 200Hz 1Ms FreeSync HDR 110% SRGB FHD 1080P covers similar ground, though this sleek gaming monitor is frameless on three sides, so you get minimal bezel distraction is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Sharp clarity",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oGGth+d+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2T9J4GY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2T9J4GY",
     "description": "SANSUI 27 Inch WQHD 2560X1440 Curved Gaming Monitor 200Hz MPRT 1ms is the top-tier pick in this comparison. 27 Inch wqhd 2k 2560x1440 curved gaming monitor, fast refresh rate 200hz freesync for game and entertainment. 5000:1 Contrast ratio丨90% dci-p3 & 120% srgb color gamut丨300nits brightness丨HDR.\n\nHeld up against SANSUI 24 Inch Gaming Monitor 200Hz 1Ms FreeSync HDR 110% SRGB FHD 1080P, both cover the basics equally well, what actually separates them is 5°~15°(+/-2°) / Yes丨vesa compatible (100 x 100mm).\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27 Inch wqhd 2k 2560x1440 curved gaming monitor",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VRud7R44L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP99651G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP99651G",
     "description": "Amzfast 24 Inch Gaming Monitor 200Hz FHD 1080p Computer Monitor is a strong alternative worth comparing directly against the top pick. Amzfast 24 inch gaming monitor features a fast va panel, offering 178°v/h viewing angle. The metal stand provides sufficient stability and improves desktop utilization.\n\nSet next to SANSUI 24 Inch Gaming Monitor 200Hz 1Ms FreeSync HDR 110% SRGB FHD 1080P, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "24 Inch gaming monitor with fast va screen",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411UpVtJQVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFDH7KRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFDH7KRV",
     "description": "24 Inch 200Hz Gaming Monitor is the most affordable pick here that still clears the capability floor for this category. Built for fast play, this 24 inch gaming monitor combines a 200hz refresh rate, 1ms mprt and fhd 1080p clarity to reduce motion blur and ghosting. Freesync synchronizes compatible gpu output with the high refresh rate display to help reduce screen tearing, stuttering and frame interruption.\n\nWeighing this against SANSUI 24 Inch Gaming Monitor 200Hz 1Ms FreeSync HDR 110% SRGB FHD 1080P, HDMI and displayport inputs connect a gaming PC, work laptop or compatible console ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Built for fast play",

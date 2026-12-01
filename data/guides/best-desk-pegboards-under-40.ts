@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MYGQyCPSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ9G6F49?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ9G6F49",
     "description": "This pegboard's clamp mount attaches directly to a desk edge without damaging the surface, a different mounting approach from the wall-panel kits at lower price tiers, and installation requires only a few screws to tighten. Its sturdy steel construction with a powder-coated finish provides strong load-bearing capacity that won't crack easily.\n\nIts included accessories cover a storage shelf, pin magnets, hooks, pen holders, and a headphone hook, and it's available in black, white, or green to match different desk aesthetics. You can install it horizontally or vertically depending on your desk layout.\n\nBest for buyers who want a clamp-on desk mount that avoids wall drilling entirely, with steel construction and a complete accessory set.",
     "specs": [
       "Clamp-on desk mount, 16.5x12.6 in, steel construction",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jt5+MGzBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMYGYT8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMYGYT8Z",
     "description": "This kit includes 4 peg boards along with an all-in-one accessory set of 10 small hooks, 2 large hooks, 2 shelves, 2 storage bins, and 2 photo clips, a comprehensive package for turning a desk pegboard into a functional gaming or office workspace organizer. Made from high-quality PP plastic, it's sturdy enough to hold tools, decor, and supplies securely.\n\nIts mounting flexibility includes fastening strips for smooth walls or nails for textured surfaces, and the modular design adapts to office, kitchen, or gaming room use, whether you need to organize controllers, headsets, or craft supplies.\n\nBest for buyers who specifically want a comprehensive accessory package geared toward gaming setup organization.",
     "specs": [
       "4 panels, PP plastic, all-in-one accessory set",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JwyzWhr8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JZJ4ZTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JZJ4ZTQ",
     "description": "This is the only pick in this comparison made from genuine plywood and beech wood, an eco-friendly and odorless material choice that avoids the plastic or metal construction of every other pick here. Its modular tiling design lets you match and grow your storage system as needed, adjustable to fit most space requirements.\n\nIts multipurpose design suits storing small vases, photo albums, hats, keys, crafts, cosmetics, and more, well beyond typical office supplies, and the package includes 2 pegboard panels, 2 shelves, and 8 wooden sticks with step-by-step assembly instructions.\n\nBest for buyers who specifically want a natural wood aesthetic and eco-friendly material over plastic or metal alternatives.",
     "specs": [
       "2 panels, plywood/beech wood construction",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jHySbH7iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG72V37Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG72V37Z",
     "description": "This kit's 4 panels, each 12 by 12 inches, arrange vertically or horizontally to fit small walls, desk areas, craft corners, or entryway spaces, offering genuine layout flexibility. Its lightweight ABS plastic construction keeps small everyday items visible and easy to reach, suited to craft supplies, desk accessories, cables, and keys.\n\nIts two installation options include self-adhesive Velcro for smooth surfaces like tile or marble, or an included screw kit for painted or uneven walls, and the ready-to-start kit comes with 13 accessories including hooks and cups for immediate use out of the box.\n\nBest for buyers who want a clean, ready-to-use 4-panel kit with flexible mounting for different wall surfaces.",
     "specs": [
       "4 panels, 12x12 in each, ABS plastic",

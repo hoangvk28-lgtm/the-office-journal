@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41mkQi1Vv9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XVQ9YJN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XVQ9YJN",
     "description": "On price, it comes in below VIVO White 42 in Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, None significant at this price and review level.",
     "specs": [
       "42 inch platform, manual lift"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/218ugZvMiSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8BDLQ8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8BDLQ8H",
     "description": "The same proven design and review pool as the black top pick, confirmed in white for buyers who want that specific finish.\n\nOn the other side, Modest price increase over the black version.",
     "specs": [
       "42 inch platform, confirmed white finish, manual lift"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "73",
     "imageUrl": "https://m.media-amazon.com/images/I/41jps08I7XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5JSLCSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5JSLCSL",
     "description": "A lower price than the VIVO options at this size, from FlexiSpot, an established standing-desk brand.",
     "specs": [
       "42 inch platform, manual lift"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "214",
     "imageUrl": "https://m.media-amazon.com/images/I/416Vd3ngfML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H2PZ5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H2PZ5X",
     "description": "The real tradeoff against that pick: Requires power outlet access, price premium over manual.\n\nOn the other side, Requires power outlet access, price premium over manual.",
     "specs": [
       "42 inch platform, electric motorized lift"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "241",
     "imageUrl": "https://m.media-amazon.com/images/I/41XNBWjje9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6R2Z2F8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6R2Z2F8",
     "description": "VIVO's electric line at 42 inches, a lower price than the FlexiSpot electric alternative.",
     "specs": [
       "42 inch platform, electric lift"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,204",
     "imageUrl": "https://m.media-amazon.com/images/I/51ql3SmLQXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09G9L9X8B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09G9L9X8B",
     "description": "The only confirmed MDF wood-construction option at 42 inches, with a solid review base from TechOrbits.\n\nSitting just under VIVO Black 42 inch Electric Desk Converter, it's priced lower than VIVO Black 42 inch Electric Desk Converter. Here's the honest tradeoff: Smaller review base than the VIVO manual options. And here's what it gets you instead: Only confirmed genuine MDF wood construction at this size. That's the real difference between the two picks, not just a ranking number.\n\nWorth knowing before you decide: Only confirmed genuine MDF wood construction at this size. On the other side, Smaller review base than the VIVO manual options. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "42 inch platform, confirmed MDF wood construction, manual lift"

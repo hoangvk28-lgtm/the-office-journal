@@ -43,7 +43,7 @@ export const products: GuideProduct[] = [
     rating: "New listing",
     reviews: "Not yet rated",
     imageUrl: "https://m.media-amazon.com/images/I/31-J6rY9HEL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B07Q8TJ2KL?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B07Q8TJ2KL",
     summary:
       "An established gas-spring arm with a 7–25 lb range that covers most single monitors up to 34 inches.",
     description:
@@ -79,7 +79,7 @@ export const products: GuideProduct[] = [
     rating: "New listing",
     reviews: "Not yet rated",
     imageUrl: "https://m.media-amazon.com/images/I/314R591Wn2L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DSJN4XSX?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DSJN4XSX",
     summary:
       "Ergotron's newer version of the LX, rated for lighter monitors and sold in a white finish.",
     description:
@@ -115,7 +115,7 @@ export const products: GuideProduct[] = [
     rating: "New listing",
     reviews: "Not yet rated",
     imageUrl: "https://m.media-amazon.com/images/I/41FAEzhc2PL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B07T3KCQ94?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B07T3KCQ94",
     summary:
       "An inexpensive arm that ships with both a C-clamp and a grommet base for 13- to 32-inch screens.",
     description:
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     rating: "New listing",
     reviews: "Not yet rated",
     imageUrl: "https://m.media-amazon.com/images/I/41--azXaNzL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0GK7FVTR4?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GK7FVTR4",
     summary:
       "A low-cost arm with tool-free VESA mounting and both clamp and grommet bases included.",
     description:
@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     rating: "New listing",
     reviews: "Not yet rated",
     imageUrl: "https://m.media-amazon.com/images/I/41Wd1NwAowL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FQM6QB48?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FQM6QB48",
     summary:
       "Tied for the lowest price here, with tool-free VESA mounting and built-in cable clips.",
     description:
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     rating: "New listing",
     reviews: "Not yet rated",
     imageUrl: "https://m.media-amazon.com/images/I/41muNp04WgL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DGPZR6P1?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DGPZR6P1",
     summary:
       "The highest weight rating among the low-cost arms, at 26.4 lb.",
     description:
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     rating: "New listing",
     reviews: "Not yet rated",
     imageUrl: "https://m.media-amazon.com/images/I/419F+Cl-4lL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DQ19YC9H?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DQ19YC9H",
     summary:
       "The only arm here rated for screens up to 49 inches and 44 lb.",
     description:
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     rating: "New listing",
     reviews: "Not yet rated",
     imageUrl: "https://m.media-amazon.com/images/I/41n18T7NMSL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0G523STF2?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0G523STF2",
     summary:
       "A simple mechanical-spring arm with a compact footprint for monitors up to 32 inches.",
     description:

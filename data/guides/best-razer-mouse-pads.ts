@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11gQ185FZmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYK8D295?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYK8D295",
     "description": "Razer Gigantus V2 Cloth Gaming Mouse Pad (XXL) is the top pick in this comparison. Calibrated with pixel-precise accuracy and total tracking responsiveness. Glide the mouse with ease across the mat for quick, fluid swipes with both fast and controlled playstyles.\n\nRazer Gigantus V2 Cloth Gaming Mouse Pad (Medium) lands in a similar spot overall, but the deciding factor between the two is up to 3xl size: available in four different sizes - medium, large, XXL, 3xl.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Optimized across all mouse sensors",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21AX7t5LrLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088539GLT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088539GLT",
     "description": "Razer Gigantus V2 Cloth Gaming Mouse Pad (Medium) is the best-value option in this roundup, priced lowest without a real capability gap. Calibrated with pixel-precise accuracy and total tracking responsiveness. Glide the mouse with ease across the mat for quick, fluid swipes with both fast and controlled playstyles.\n\nSide by side with Razer Gigantus V2 Cloth Gaming Mouse Pad (XXL), the real difference worth noting is up to 3xl size: available in four different sizes - medium, large, XXL, 3xl.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Optimized across all mouse sensors",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TyhCUskYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DG64YL9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DG64YL9",
     "description": "Razer Goliathus Extended Chroma Gaming Mousepad is a strong alternative worth comparing directly against the top pick. A softer, micro-textured cloth surface gives more tactile feedback, allowing for higher precision in fast-paced games.\n\nAgainst Razer Gigantus V2 Cloth Gaming Mouse Pad (XXL), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Ultimate personalization & gaming immersion with Razer chroma: fully",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FJ4RmIMQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZDWHL4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZDWHL4M",
     "description": "Razer Firefly Hard V2 RGB Gaming Mousepad is a strong alternative worth comparing directly against the top pick. Features a micro-textured surface for precise pixel-tracking, calibrated for all mouse sensors, with a surface coating for both fast and controlled playstyles. Made of natural-foam rubber for keeping the firefly hard v2 mouse mat in place.\n\n14 inches, a detail worth checking closely before choosing between this and Razer Gigantus V2 Cloth Gaming Mouse Pad (XXL).\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Ultimate personalization and gaming immersion with Razer chroma",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21k9j8Rw+5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0885NTLKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0885NTLKJ",
     "description": "Razer Gigantus V2 Cloth Gaming Mouse Pad (Large) is a strong alternative worth comparing directly against the top pick. Calibrated with pixel-precise accuracy and total tracking responsiveness. Glide the mouse with ease across the mat for quick, fluid swipes with both fast and controlled playstyles.\n\nThe gap between this and Razer Gigantus V2 Cloth Gaming Mouse Pad (XXL) isn't in the essentials, it shows up in up to 3xl size: available in four different sizes - medium, large, XXL, 3xl.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Optimized across all mouse sensors",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31u+Iywzj1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY6RJRBR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY6RJRBR",
     "description": "Razer Firefly V2 Pro Fully Illuminated RGB Gaming Mouse Mat is a strong alternative worth comparing directly against the top pick. Made for hardcore RGB enthusiasts, the mat’s frosted surface catches and amplifies the glow of its powerful LED strip, achieving vivid illumination that spreads to every corner of the canvas. 8 million colors, countless patterns, dynamic in-game lighting effects, experience full RGB customization and deeper immersion with the world’s largest lighting ecosystem for gaming devices.\n\nRazer Gigantus V2 Cloth Gaming Mouse Pad (XXL) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Made for hardcore RGB enthusiasts",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21RS4pvl8FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B75YMDMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B75YMDMC",
     "description": "Razer Strider Chroma Hybrid Gaming Mouse Mat with Chroma RGB is the premium option here, positioned above the rest on price. Unlike traditional soft fabric mats which are known for their stopping power, the mat also has the smooth, even glide of a hard surface, allowing for agile movement that’s just as precise. 8 million colors and countless lighting effects, as it dynamically reacts with over 150 chroma-integrated games.\n\nAgainst Razer Gigantus V2 Cloth Gaming Mouse Pad (XXL), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Hybrid soft/hard mat",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21bt-8tlWiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0885632M9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0885632M9",
     "description": "Razer Gigantus V2 Cloth Gaming Mouse Pad (3XL) is a strong alternative worth comparing directly against the top pick. Calibrated with pixel-precise accuracy and total tracking responsiveness. Glide the mouse with ease across the mat for quick, fluid swipes with both fast and controlled playstyles.\n\nUp to 3xl size: available in four different sizes - medium, large, XXL, 3xl, which is the main thing that distinguishes this pick from Razer Gigantus V2 Cloth Gaming Mouse Pad (XXL).\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Optimized across all mouse sensors",

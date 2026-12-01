@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "3,517 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416C7AvAoJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4Q7M3VC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4Q7M3VC",
     "description": "The Homall White covers the most for the money: a USB massage lumbar pillow, a pull-out footrest, a BIFMA-certified base and a 330 lb rating, at one of the lower prices here at the time of writing.\n\nIt reclines to 135 degrees, uses high-density foam and a Class 3 gas lift. Homall describes assembly as simple.\n\nThe 135-degree recline is shallower than the Homall Black's 160 degrees or the LEMBERI's 155, and white upholstery is less forgiving of marks than black.",
     "specs": [
       "Capacity: 330 lb",
@@ -69,7 +69,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "6,203 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31lPfyAUonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZVKCPZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZVKCPZN",
     "description": "The Homall Black is the pick for lying back between sessions: its 90- to 160-degree recline is the widest range here.\n\nIt keeps the massage lumbar pillow and pull-out footrest of the White model, on a five-star steel base with 360-degree swivel.\n\nIts 300 lb rating is lower than the White's 330 lb, and the listing doesn't mention the BIFMA-certified base the White and Dark Black models list.",
     "specs": [
       "Capacity: 300 lb",
@@ -101,7 +101,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "3,517 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yasuwFb+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFWG7D4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFWG7D4M",
     "description": "The Dark Black is Homall's upgraded version of its classic chair, listing a BIFMA-certified base and a Class 3 gas lift alongside the massage lumbar pillow and pull-out footrest.\n\nIt reclines to 135 degrees and is rated for 300 lb.\n\nOn paper, it is hard to separate from the cheaper Homall White, which lists the same certified base, gas lift class and recline with a higher 330 lb rating. We would choose it mainly if you prefer the dark finish.",
     "specs": [
       "Capacity: 300 lb",
@@ -134,7 +134,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "10,743 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rkQ70Jb6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09B3FJHHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09B3FJHHT",
     "description": "The LEMBERI is the chair to choose if capacity matters: its 400 lb rating is the highest here by a wide margin, and LEMBERI lists a reinforced footrest to match.\n\nIt adds memory foam, linkage armrests that move with the backrest, a recline to 155 degrees, a massage lumbar pillow and casters LEMBERI rates for 1,000 miles.\n\nThe big-and-tall frame is bulkier than the others, the red finish won't suit every room, and it sits right at the $100 ceiling at the time of writing.",
     "specs": [
       "Capacity: 400 lb",
@@ -167,7 +167,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "2,943 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41cb-2iThUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZH918XB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZH918XB",
     "description": "The GTPLAYER Mist-Blue is the pick if seat softness matters most: it uses a pocket-spring cushion layered with memory foam, which should feel closer to a sofa than the flat foam of the Homall chairs.\n\nIt is upholstered in breathable fabric rather than PU leather, reclines to 135 degrees, has a pull-out footrest and is rated for 350 lb, with a one-year warranty.\n\nThe recline is shallower than the Homall Black or LEMBERI, and light-colored fabric shows stains more readily than dark upholstery.",
     "specs": [
       "Capacity: 350 lb",
@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "581 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41fC1Jf3TBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG2LWB5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG2LWB5N",
     "description": "The GTPLAYER Black suits warm rooms: GTPLAYER says its mesh fabric is twice as breathable as PU leather, which is used on most chairs here.\n\nIt layers a 45D pocket-spring cushion with 30D memory foam, reclines to 135 degrees, has a pull-out footrest, and is rated for 350 lb with a one-year warranty.\n\nIt is essentially the dark counterpart of the Mist-Blue, priced within a few cents at the time of writing, and it has less buyer feedback than most chairs here.",
     "specs": [
       "Capacity: 350 lb",
@@ -233,7 +233,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "20 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41LT1VDTr5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZS637BF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZS637BF",
     "description": "The Yaheetech is the only chair here with a built-in storage pocket, useful for a controller, remote or phone, and it adds linkage armrests and a USB massage lumbar.\n\nIt uses ventilated PU leather and an SGS-rated gas lift, reclines to 135 degrees and is rated for 300 lb.\n\nIt is a newer listing with very little buyer feedback so far, so there is less to go on than for the Homall or LEMBERI chairs.",
     "specs": [
       "Capacity: 300 lb",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars",
     "reviews": "8,705 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41T4HDG0aiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYDTT3K8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYDTT3K8",
     "description": "The GTPLAYER Floor Rocker is not a desk chair: it sits on the floor and rocks, which suits console gaming in front of a TV.\n\nAt 8.6 lb, it is easy to move, needs no power, and was the lowest-priced seat here at the time of writing, at under half the price of the desk chairs.\n\nIts 200 lb rating is the lowest here, and it won't work at a desk.",
     "specs": [
       "Type: floor rocker",

@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319BI3TUmCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4YPS3HD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4YPS3HD",
     "description": "This injector's listing specifically states industrial EMS certifications including ESD protection up to 8kV air and surge protection up to 6kV on signal lines, a more detailed compliance spec sheet than most competitors in this comparison provide.\n\nCompared to the Intellinet pick below, this one adds NDAA and TAA compliance and a higher stated 95W power ceiling, though its power supply is sold separately, an added cost to factor into the total price.\n\nBest for buyers who need NDAA compliance, the highest power ceiling in this comparison, and documented industrial EMS certifications.",
     "specs": [
       "Up to 95W, 802.3af/at/bt, IP67",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+j+EantBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SQ5T8BD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SQ5T8BD",
     "description": "This injector's listing specifically states an IK10 vandal-resistance rating alongside IP67 dust and waterproof protection, the only pick in this comparison combining both certifications explicitly. Its included mounting kit, earthing kit, and three IP67-rated cable glands create a sealed installation out of the box.\n\n3bt tier rather than the TRENDnet's higher 95W ceiling, and includes more mounting accessories in the box.\n\nBest for buyers installing in a location exposed to vandalism or physical impact who want a sealed, complete installation kit.",
     "specs": [
       "60W, 802.3af/at/bt, IP67 + IK10",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31U6PP3SfiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ZSPL8GL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ZSPL8GL",
     "description": "This injector's listing specifically states a 12-55V DC input with voltage boosting, making it possible to power from a solar application, a different power source flexibility than the AC-only picks above. 5G, 5G, and full 10Gbps data speeds is the highest stated speed ceiling in this comparison.\n\nCompared to the TRENDnet and Intellinet picks above, this one's DC input flexibility and 10GbE speed target a different use case, PTZ AI cameras and mmWave bridges on solar or remote power, rather than a standard grid-powered installation.\n\nBest for buyers powering an outdoor PTZ camera or wireless bridge from a solar or variable DC power source who need up to 10Gbps speed.",
     "specs": [
       "30W, 10GbE up to 10Gbps",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310Vo+ngs5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJXW3J41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJXW3J41",
     "description": "This injector's listing specifically states a built-in power supply accepting 100-240V AC input directly, meaning no external power adapter is needed unlike the TRENDnet pick's separately sold supply. Its aluminum IK10 vandal-proof metal housing and IP67 waterproof rating operate across a -25C to 60C range.\n\n3bt power tier and IK10 vandal resistance with a built-in power supply, at a similar overall total cost once the TRENDnet's separate power supply is factored in.",
     "specs": [
       "60W, 802.3af/at/bt, IP67 + IK10",

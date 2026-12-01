@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HmFZOSoML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9HRSR11?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9HRSR11",
     "description": "Gaoye Blue Light Blocking Glasses is the strongest all-around choice here. Our blue light glasses for women boast uv400 protection, blocking harmful blue rays from computer screens. Our blue light glasses are engineered to reduce blurry vision or strain caused by prolonged screen time.\n\nNelisylux Blue Light Glasses for Men and Women is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Blue light blocking glasses",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31r1KroxRnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7M2B1NK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7M2B1NK",
     "description": "Nelisylux Blue Light Glasses for Men and Women is a strong alternative worth comparing directly against the top pick. This product contains non-prescription lenses and no medical or therapeutic claims are associated with this product. Suitable for everyday screen activities such as working on computers, browsing on smartphones, gaming, or watching videos at home or in the office.\n\nWeighing this against Gaoye Blue Light Blocking Glasses, it is suitable for daily wear at home, in the office, and in casual environments ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Product is marketed as a general consumer eyewear product",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316HCrftHjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7RJJX9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7RJJX9M",
     "description": "Gleyemor Blue Light Glasses for Men Women Trendy Square Frame Blue Light is a strong alternative worth comparing directly against the top pick. Anti harmful blue light, 100%uv protection, reduce visual fatigue and headache from long time of working or gaming on computers, without getting that harsh yellow found in other glasses.\n\nHeld up against Gaoye Blue Light Blocking Glasses, both cover the basics equally well, what actually separates them is define your unmistakable identity in these vintage looking men’s women’s anti blue ray glasses.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Product dimension - lens width",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iIppRSlOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08R1T1GTK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08R1T1GTK",
     "description": "Okany Blue Light Blocking Glasses for Women Men Woman Black Computer Screen is a strong alternative worth comparing directly against the top pick. Fashionable design with all-day comfort - featuring a lightweight polycarbonate frame with ergonomic nose pads, these glasses provide a comfortable fit for long hours of wear. Dual anti-reflective coatings (ar) - these lenses offer 100% uv400 protection, blocking harmful uva/uvb/uvc rays to prevent eye aging, macular degeneration, and cataracts.\n\nSet next to Gaoye Blue Light Blocking Glasses, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "High quality for extended use - our glasses are crafted with high-quality german optical lenses",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QkZaCpALL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG6BWMCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG6BWMCX",
     "description": "Minlen Blue Light Blocking Glasses for Women or Men, Fashion UV Ray Filter is the most affordable pick here that still clears the capability floor for this category. Anti blue ray glasses can effectively obstruct injurious blue ray, electromagnetic wave radiation, and ultraviolet rays. Fashion design-the oversized blue light glasses are bold, comfortable and durable, square eye glasses suitable for both women and man, can fit well both wide face and small face.\n\nHeld up against Gaoye Blue Light Blocking Glasses, both cover the basics equally well, what actually separates them is this stylish and cute frame puts no stress on your nose ensuring comfort for long periods of time.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Anti blue ray glasses can effectively obstruct injurious blue ray",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qT0HpY4qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085XGKBDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085XGKBDT",
     "description": "Gaoye Blue Light Glasses for Women is a strong alternative worth comparing directly against the top pick. Durable, flexible and super light plycarbonate frame, suitable for long-term wearing; stylish style, puts you in the spotlight all the time. Anti reflective, non-prescription amber tint lens; high transparency, restore the true color; besides, you can remove the lens and replace it with the prescription lens you want.\n\nAgainst Gaoye Blue Light Blocking Glasses, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Filter blue light glasses",

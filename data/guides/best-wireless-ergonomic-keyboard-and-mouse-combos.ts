@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "306 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31JIdOdW-aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDFZLCMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDFZLCMM",
     "description": "A matched wave keyboard and Lift vertical mouse combo from the same manufacturer lineup, worth verifying on the current listing whether both devices pair through a single unifying receiver or require two separate dongles despite the combo packaging. A genuine single-dongle setup saves a USB port and reduces interference, a real practical benefit over two separate receivers.\n\nMatched keyboard and mouse from one product line. On price, it comes in below Logitech Wave Keys Keyboard and Lift Mouse Ergonomic Combo, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Vertical mouse has its own adjustment period.",
     "specs": [
       "Wave keyboard and Lift vertical mouse combo",
@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "306 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Fp-GA0peL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDG2RQTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDG2RQTL",
     "description": "The same Wave Keys and Lift mouse combo as the Graphite variant above, offered in a Rose colorway for buyers who want the same wireless architecture in a different finish. The single-dongle-versus-dual-dongle question applies identically here, verify on the current listing before assuming a unified connection.\n\nOn the other side, Vertical mouse has its own adjustment period.",
     "specs": [
       "Wave keyboard and Lift vertical mouse combo",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "872 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nNQhQDCpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6DR13F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6DR13F",
     "description": "Check the current listing specifically for whether it uses one shared receiver for both devices or two separate dongles, since 'combo' packaging doesn't guarantee a unified connection.\n\nOn the other side, Less brand ecosystem consistency than a single-manufacturer pair.",
     "specs": [
       "Wireless ergonomic keyboard and mouse combo",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "46 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tPXfJxdzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ95XNQX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ95XNQX",
     "description": "This combo carries the highest rating of any pick in this guide, though its review count is smaller, worth weighing that against the larger-sample picks above. Verify the current listing for single-dongle versus dual-dongle wireless architecture before assuming a unified connection based on the 'combo' name alone.\n\nThe real tradeoff against that pick: Smaller review sample size than other picks here.\n\nOn the other side, Verify battery replacement scheduling in buyer feedback.",
     "specs": [
       "Wireless ergonomic keyboard and mouse combo",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "1,552 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41aKiMqHXoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZCCXJJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZCCXJJ4",
     "description": "A split keyboard paired with a vertical mouse, offering a stronger ergonomic benefit on the keyboard side than the wave-style combos above.\n\nOn the other side, Longer combined adjustment period for both devices.",
     "specs": [
       "Split keyboard with vertical mouse combo",
@@ -327,7 +327,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "368 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51sxkeGyuJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJWMGFF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJWMGFF5",
     "description": "A rechargeable wireless combo that avoids disposable battery waste entirely, a distinct maintenance approach compared to the other combos in this guide which may use replaceable batteries. Verify the current listing for single-dongle versus dual-dongle wireless architecture before assuming a unified connection based on the combo packaging alone.",
     "specs": [
       "Rechargeable keyboard and mouse combo",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "924 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41E+F4HE3IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJQVD15L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJQVD15L",
     "description": "This combo advertises a specific quiet decibel rating on both the keyboard and mouse, appropriate for buyers wanting matched quiet peripherals for shared spaces or video calls rather than a single quiet device paired with a clicky counterpart. Treat the specific decibel figure as manufacturer-stated rather than independently verified, and check current buyer feedback for confirmation.\n\nThe real tradeoff against that pick: Manufacturer decibel claim not independently verified.\n\nOn the other side, Verify battery replacement scheduling in buyer feedback.",
     "specs": [
       "Manufacturer-stated quiet rating",
@@ -385,7 +385,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "2,121 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PN1jDkweL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX791FXY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX791FXY",
     "description": "4G receiver rather than Bluetooth. 4G combos aren't automatically single-dongle by design.\n\nOn the other side, Basic build materials at this price.",
     "specs": [
       "Wave-shaped ergonomic keyboard and mouse combo",

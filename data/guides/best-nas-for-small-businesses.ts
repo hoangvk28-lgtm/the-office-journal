@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31xSdRsBUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8S7SF4B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8S7SF4B",
     "description": "The DS925+ is Synology's current 4-bay business-tier NAS, built to handle a small team's shared files, backups, and growing storage needs in one unit. As a Plus-tier model, it's positioned for the enterprise support add-on and longer warranty coverage that Synology's Value-tier models don't offer.\n\n5GbE or faster network switch rather than plain gigabit, since several people transferring large files at once on a 1GbE connection quickly becomes the bottleneck, not the NAS itself.\n\nPlus-tier warranty and enterprise support option.",
     "specs": [
       "4-bay, diskless (drives sold separately)",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31vNev8kUwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D22JRHZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D22JRHZB",
     "description": "UGREEN's DXP4800 Plus pairs an Intel Pentium Gold 8505 5-core CPU with 4 bays, giving it enough processing headroom to run business apps and backup jobs alongside file sharing without stalling. It undercuts the Synology DS925+ by a moderate amount while still offering 4 bays of expansion room. As with any device holding your business's only copy of critical files, plan for the NAS itself to be backed up, cloud backup integration for the NAS is a genuine requirement given rising ransomware activity targeting NAS devices specifically, not an optional extra.",
     "specs": [
       "4-bay, diskless (drives sold separately)",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ccz6M7cCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D22HBFK1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D22HBFK1",
     "description": "The DXP2800 is a 2-bay NAS aimed at content creators and small teams that don't yet need 4 bays of storage. It's the cheapest 2-bay pick in this list and a reasonable entry point for a business just starting to centralize file storage.\n\nFor teams under 5 people on a standard gigabit network, this is usually adequate throughput for document and small-file work. Once the team grows past that, plan for either a network upgrade or a move to a 4-bay unit with faster networking.\n\nSolid entry point for a small, growing team.",
     "specs": [
       "2-bay, diskless (drives sold separately)",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21nJ2B4QOLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBTVMMLB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBTVMMLB",
     "description": "The DS725+ starts at 2 bays but is built as an expandable private cloud platform, letting a business grow storage capacity without replacing the whole unit later. It's positioned for home and small business use, with Synology's Plus-tier support and warranty options.\n\nAs the business scales past 5 or so regular users, most small businesses eventually migrate from individual NAS logins to centralized directory sync, and that integration is complex enough that it typically needs IT help to set up correctly the first time.",
     "specs": [
       "2-bay, expandable, diskless",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21KH+uw1QfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB7KQLR1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB7KQLR1",
     "description": "The DS225+ includes an Intel CPU built for hardware transcoding, useful for a small business that streams or shares video content internally, marketing teams, agencies, or any office regularly reviewing media files together. It also covers general photo backup and file sharing duties.\n\nSince it's a Value-tier model rather than Synology's higher business tier, expect a shorter warranty and no enterprise support add-on, a real tradeoff to weigh if this NAS will hold business-critical data rather than just media files.\n\nSolid photo backup and sharing features.",
     "specs": [
       "2-bay, diskless",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41CoDmrFUGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BY7LGMNP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BY7LGMNP",
     "description": "The DS423 is a Value-tier 4-bay NAS built around secure file sharing, photo vault duties, and video surveillance storage, a solid fit for a small business that wants a security camera backend alongside general file backup. Four bays at this price make it the most affordable 4-bay pick in this list.\n\nBecause this NAS is likely to become the single copy of both surveillance footage and business backups, treat it as a device that itself needs backing up, cloud backup integration for the NAS's own data protects against both hardware failure and the rising rate of ransomware attacks targeting NAS devices.",
     "specs": [
       "4-bay, diskless",
@@ -376,7 +376,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21+Y7Nr2xAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTWWJK9V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTWWJK9V",
     "description": "The TS-264 gives small businesses that prefer QNAP's software ecosystem over Synology's DSM a 2-bay option with 8GB of RAM included, more memory out of the box than most 2-bay competitors in this list. That extra RAM helps when running multiple business apps or virtualization features alongside file sharing.\n\nQNAP's own directory and backup tools cover similar ground to Synology's, centralized directory sync and cloud backup of the NAS itself are both available, but the interface and setup flow differ enough that IT staff already trained on one ecosystem should account for the learning curve switching to the other.\n\nSolid alternative for businesses preferring QNAP's software.",
     "specs": [
       "2-bay desktop NAS",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/4155kjpaFaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMQ6SK7W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMQ6SK7W",
     "description": "5-inch hard drive, not an enclosure, built specifically for NAS use with CMR recording and a 256MB cache rated for continuous multi-bay operation. Every diskless NAS in this list needs drives like this one purchased separately to actually function.\n\nAt 5640 RPM and SATA 6 Gb/s, it's built for the always-on, multi-drive vibration environment inside a business NAS rather than a single external drive, which matters for long-term reliability once several of these are running together in a RAID array.",
     "specs": [
       "8TB capacity",

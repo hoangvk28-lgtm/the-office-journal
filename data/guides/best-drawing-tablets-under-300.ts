@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bXstrX4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD",
     "description": "Full-laminated construction combines the glass and screen directly, targeting virtually no parallax, and the FHD display covers 88% NTSC (Adobe RGB ≥91%, SRGB ≥123%) across a 178-degree viewing angle. Sixty degrees of tilt support means shading adjustments happen by tilting the pen, not fighting software settings.\n\nA single red dial handles zoom, brush size, and canvas flip in one control, positioned for natural drawing posture, backed by eight customizable shortcut keys. The battery-free stylus runs 16,384 pressure levels at a low initial activation force and 220 RPS report rate, with a multifunctional case doubling as a stand and holding eight replacement nibs.",
     "specs": [
       "13.3in full-laminated, 16,384 pressure",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bkf5MpopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHGVXB59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHGVXB59",
     "description": "3 Pro, using the newer X3 Pro smart chip for smoother, more precise lines. Color accuracy steps up to 125% SRGB, 107% Adobe RGB, and 95% Display P3, wider than the original model.\n\nThe TÜV Rheinland-certified screen adds ten steps of soft-light treatment for eye comfort during long sessions. Setup instructions are specifically written for less tech-savvy users, and the included AC42 adjustable stand supports up to 90 degrees for better posture and heat dissipation.",
     "specs": [
       "V2: 90ms response, 20% better accuracy",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FTicq4AUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GNK18VJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GNK18VJ",
     "description": "6-inch IPS display runs 1920x1080 at 72% NTSC (100% SRGB) gamut with a pre-installed anti-reflective screen protector already applied. A slim touch bar handles zoom and scroll, with six side shortcut keys customizable per software.\n\nThe P06 battery-free stylus uses a hexagonal grip design with a digital eraser built into the tail end, plus eight replacement nibs included in the multi-function pen holder. XP-PEN backs it with a 1-year warranty and lifetime technical support, and registering the device unlocks discounted access to ArtRage 5 and other bundled software.",
     "specs": [
       "11.6in FHD, 72% NTSC (100% SRGB)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IiG1s0SSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31",
     "description": "0 brings genuine 16,384 pressure sensitivity with 2g initial activation force, and the thin nib with tilt auto-alignment specifically targets reduced parallax versus older Huion generations. 0 with nano-etching cuts glare and image noise while keeping the paper-textured surface intact.\n\n709 and 90% Adobe RGB. 7mm profile, it's portable despite the screen.",
     "specs": [
       "16,384 pressure levels, ΔE<1.5 factory calibrated",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iWrdhcq+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09C8LSYBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09C8LSYBM",
     "description": "Co-designed with input from industry-leading creatives, the active area holds a true 16:9 aspect ratio specifically matching industry-standard displays. Two digital pens with different diameters and button counts ship in the box, both delivering 8192 pressure levels and 5080 LPI resolution.\n\nAt just 8mm thick, this is thinner than many competing tablets, with three nested buttons centrally placed for minimal clutter. 5 hours of charging delivers up to 16 hours of full-time drawing, and the elegant pen-and-accessory case keeps everything organized.",
     "specs": [
       "6.93x3.89in, true 16:9 aspect ratio",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SNgdgYK9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQJDRFFG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQJDRFFG",
     "description": "58 pounds with a 33% narrower bezel than prior generations, the Artist 12 3rd maximizes drawing area for its footprint. Dual X-Dial wheels adjust brush size and canvas zoom simultaneously, claimed to save 40% operation time over single-dial designs.\n\nThe X4 chip pen delivers 16,384 pressure levels with 2g initial pressure and a claimed 50% faster response than prior generations, including 10 replacement nibs with magnetic attachment to prevent loss.",
     "specs": [
       "11.9in screen, 16,384 pressure, 1.58 lbs",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RI5FTKpOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB1GCGXT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB1GCGXT",
     "description": "The 16-inch display uses a genuine 2560x1600 QHD resolution at a 16:10 aspect ratio with full lamination and anti-glare etched glass across a wide 178-degree angle.\n\nThe X3 Pro smart chip stylus delivers industry-first 16K pressure levels, doubling the still-common 8192 standard. A built-in foldable stand adjusts working posture directly, paired with a wireless shortcut remote and an X-Edge wrist rest specifically designed to reduce tension during long sessions.",
     "specs": [
       "16in QHD (2560x1600), 159% SRGB",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LyICuap1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJMJZTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJMJZTG2",
     "description": "5K WQXGA resolution (2560x1600) delivers sharp, detailed visuals backed by Wacom's mature Cintiq engineering. Pro Pen 3 offers 8192 pressure levels with tilt support, three shortcut keys, and a holder that mounts to either side of the display.\n\n99% DCI-P3 and 100% SRGB coverage at 8-bit color depth gives a wide, cinema-relevant gamut for digital art and design work. Built-in fold-out legs provide a 20-degree working angle out of the box, and USB-C connects to computers with DisplayPort Alt Mode or Thunderbolt 3/4 input directly.",
     "specs": [
       "16in QHD (2560x1600), Pro Pen 3",

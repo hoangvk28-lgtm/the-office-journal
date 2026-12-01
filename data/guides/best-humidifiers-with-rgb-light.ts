@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NBT53znkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BT93MJ4G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BT93MJ4G",
     "description": "GoveeLife Smart Humidifiers for Bedroom is the strongest all-around choice here. With the powerful system, you can easily set your smart humidifier anytime, anywhere. Pair with the thermo-hygrometer to active auto mode: pairing with the thermo-hygrometer, the baby humidifier automatically adjusts the air humidity to a comfortable range without manual adjustment.\n\nSet next to DREO Smart Humidifiers for Bedroom Baby, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Powerful system, you can easily set your smart humidifier anytime",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21OXdE4fHkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKTLDY1P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKTLDY1P",
     "description": "DREO Smart Humidifiers for Bedroom Baby is a strong alternative worth comparing directly against the top pick. Fast & even cool mist for instant comfort: this cool mist humidifier for bedroom releases a powerful 40-inch mist with ultra-fine 5μm particles, quickly raising humidity to the ideal 45 to 55%. With a 3l top-fill water tank, this bedroom humidifier runs up to 30 hours on a single fill.\n\nGoveeLife Smart Humidifiers for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Fast & even cool mist for instant comfort",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P5gFImpSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY4Q753D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY4Q753D",
     "description": "PIZAY Essential Oil Diffuser is a strong alternative worth comparing directly against the top pick. Experience upgraded flame diffuser ambiance with 7 vivid colors and flame options, well suited air humidifer for bedroom, home, office, or gym settings. Enjoy a delightful blend of colorful LED lights from the essential oil diffuser, and soothing fragrances to unwind and fully embrace life.\n\nHeld up against GoveeLife Smart Humidifiers for Bedroom, both cover the basics equally well, what actually separates them is our flame air diffuser operates at a whisper-quiet 30db for a serene atmosphere.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Flame look diffuser",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Y15-VEFyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4LSXBMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4LSXBMS",
     "description": "Humidifiers for Bedroom Large Room is a strong alternative worth comparing directly against the top pick. 1 gallon water tank and a powerful ultrasonic mist system. Designed to enhance your home atmosphere, this humidifier includes a dedicated essential oil tray for aromatherapy benefits.\n\nAgainst GoveeLife Smart Humidifiers for Bedroom, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "High-performance cool mist humidifier delivers long-lasting moisture for large rooms",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xya6xT0KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHRD584W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHRD584W",
     "description": "GoveeLife Smart Humidifiers for Bedroom Large Room is a strong alternative worth comparing directly against the top pick. Through app, you can easily achieve remote control and enjoy a variety of convenient control options. Built-in high-precision sensor combined with auto mode allows you to set and maintain the bedroom in the ideal humidity range, keeping you comfortable all winter.\n\nGoveeLife Smart Humidifiers for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Through app, you can easily achieve remote control and enjoy a variety of convenient control options",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CEvTgVfRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVHSRF3Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVHSRF3Q",
     "description": "Mipow X Miffy Cool Mist Humidifier is a strong alternative worth comparing directly against the top pick. This cool-mist humidifier uses the latest ultrasonic technology and does not make any noise, placing this humidifier in your bedroom will allow you to sleep better and breathe better. 380Ml large water tank, 2 working modes: intermittent misting (3 seconds on / 3 seconds off) and continuous misting.\n\nFive preset color and effect scenes are built in, which is the main thing that distinguishes this pick from GoveeLife Smart Humidifiers for Bedroom.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Mini cute humidifiers",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sABZ+Ak6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZHH54YX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZHH54YX",
     "description": "Ebooine Smart Aromatherapy Diffuser & Humidifier, 350ML is a strong alternative worth comparing directly against the top pick. Seamlessly integrate diffuser into your smart home. Features 16 million soothing colors with adjustable brightness.\n\nWeighing this against GoveeLife Smart Humidifiers for Bedroom, whisper-quiet under 30db: engineered for near-silent operation below 30db, quieter than a whisper ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Seamlessly integrate diffuser into your smart home",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YiCnr9wSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX59W78Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX59W78Q",
     "description": "0 Humidifier is the most affordable pick here that still clears the capability floor for this category. For better mist output of the humidifier, please remove the cotton core strip and soak it in water for 2-3 minutes or simply wet it directly before using. Dual nozzle & adjustable spray modesequipped with dual fine spray nozzles to deliver fine mist.\n\nSide by side with GoveeLife Smart Humidifiers for Bedroom, the real difference worth noting is large capacity & easy maintenance 450ml removable water tank for easy filling and thorough cleaning.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Warm tip",

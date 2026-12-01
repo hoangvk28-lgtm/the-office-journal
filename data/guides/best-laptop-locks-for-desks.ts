@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1447",
     "imageUrl": "https://m.media-amazon.com/images/I/41uKp7JP60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W",
     "description": "A full 6-foot cable gives real reach to a desk anchor a few feet from where the laptop sits.\n\nOn price, it's actually priced above Kensington Desk Mount Anchor Accessory for Cable Locks, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Cable alone doesn't solve a weak or missing desk anchor point.",
     "specs": [
       "6 ft cut-resistant cable, resettable 4-wheel dial",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "542",
     "imageUrl": "https://m.media-amazon.com/images/I/31RrzM5JhwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0036RHAFM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0036RHAFM",
     "description": "A dedicated anchor point for any work surface, sold separately from the laptop lock itself, solving the exact problem this guide is built around: a desk with no closed structural loop. Two one-way security screws and full steel construction resist cutting or removal.\n\nOn the other side, Anchor only, doesn't include a cable lock.",
     "specs": [
       "Built-in Kensington Security Slot for cable-lock attachment",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "187",
     "imageUrl": "https://m.media-amazon.com/images/I/41UpI4+FUqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0824Q1ZQJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0824Q1ZQJ",
     "description": "Documents resisting up to 88 pounds of force, a specific pull-resistance figure the Kensington anchor above doesn't publish, at a slightly lower price. Full steel construction and the same two-screw tamper-resistant design apply here.\n\nOn the other side, Sold separately from the laptop lock itself.",
     "specs": [
       "Documented 88 lbs force resistance",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "64",
     "imageUrl": "https://m.media-amazon.com/images/I/41pnT1+YVLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09V7WYSKD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09V7WYSKD",
     "description": "Four anchor base plates for its price, the lowest per-unit price of any dedicated anchor in this comparison, useful for equipping multiple desks in a home office or shared workspace at once. Each ships with mounting screws and the same 88 lbs force resistance the single-pack anchors document. The real tradeoff against that pick: Sold separately from any laptop lock. On the other side, Overkill if you only need to anchor one desk.",
     "specs": [
       "4 anchor base plates + 4 mounting screws included",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "338",
     "imageUrl": "https://m.media-amazon.com/images/I/31s5DAKG6ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14",
     "description": "A hinged cable-to-head connection specifically eliminates the awkward locking angle that a rigid cable-to-head design forces on a crowded desk, a real detail that matters once you're routing a cable to a specific anchor point rather than a nearby standard slot.\n\nOn the other side, Keyed only, no combination backup.",
     "specs": [
       "Hinged cable-to-head junction reduces strain on crowded desks",
@@ -327,7 +327,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "64",
     "imageUrl": "https://m.media-amazon.com/images/I/417T+aP81oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJVG6YRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJVG6YRR",
     "description": "Ten anchor base plates plus 20 mounting screws for its price, built for classrooms, offices, or computer labs anchoring many desks at once rather than a single home workstation. Each anchor carries the same 88 lbs documented force resistance as the smaller QWORK pack. On the other side, Sold separately from any laptop lock.",
     "specs": [
       "10 anchor base plates + 20 mounting screws included",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "164",
     "imageUrl": "https://m.media-amazon.com/images/I/31gawjeeBDS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW",
     "description": "Covers Standard, Nano, and Wedge slots with interchangeable tips, useful if a shared desk sees different laptop brands over time. The full 6-foot cable pairs well with any of the dedicated desk anchors in this comparison for a complete security chain.\n\nThe real tradeoff against that pick: Slightly more setup than a dedicated single-slot lock.\n\nOn the other side, Doesn't help slotless laptops like most MacBook Air models.",
     "specs": [
       "Interchangeable Standard, Nano, and Wedge tips",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "162",
     "imageUrl": "https://m.media-amazon.com/images/I/31OtaZ4ayYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000031XCM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000031XCM",
     "description": "The only cable lock in this comparison that bundles its own desk anchor base plate (PA400P) in the box, removing the need to buy the cable and the anchor as two separate purchases. A user-resettable 4-digit code gives 10,000 possible combinations.\n\nOn the other side, Bundled anchor may not suit every desk material as well as the dedicated anchor options.",
     "specs": [
       "Includes bundled PA400P security base plate",

@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xppXgfTmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY1NVQ6T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY1NVQ6T",
     "description": "UGREEN's 6-port switch delivers 4 PoE+ ports at up to 30W each with a 60W total budget and 2 Gigabit uplinks, sharing the same intelligent priority-order power cutoff and one-touch mode switching as UGREEN's larger 10-port model.\n\nExtend mode stretches PoE up to 820 feet for security deployments, and the plug-and-play design automatically detects whether a connected device supports PoE before supplying power.",
     "specs": [
       "4x PoE+ @60W total + 2 uplinks",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+vXJastpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087QQ46K4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087QQ46K4",
     "description": "3af/at compliant devices so non-PoE equipment isn't accidentally powered.\n\nThe compact metal housing includes a built-in power supply and Green Technology energy efficiency, requiring zero software or network configuration for a straightforward plug-and-play PoE deployment.",
     "specs": [
       "4x PoE+ ports @60W total + 2 uplinks",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wH7LRhPJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJMTT9DF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJMTT9DF",
     "description": "3ae compliant, backed by TRENDnet's Lifetime Manufacturer Protection and NDAA/TAA compliance.\n\n5G and 10G as more devices support it.",
     "specs": [
       "4x 2.5G + 2x 10G SFP+ ports",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kx+YQoVLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F",
     "description": "TP-Link's TL-SG1005P delivers 4 PoE+ ports at up to 30W each with a 65W total budget alongside 1 non-PoE Gigabit port, plus Port-based QoS and IGMP Snooping for prioritizing camera or VoIP traffic.\n\nThe metal shielded-port case is built for the same desktop or wall-mount flexibility as TP-Link's non-PoE models, and it carries the identical 3-year warranty and free technical support.",
     "specs": [
       "4x PoE+ ports @65W total, 1 uplink",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PErQNSufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082KM3PWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082KM3PWY",
     "description": "YuanLey's 5-port switch includes 4 Gigabit PoE ports with a 78W total budget and one-key VLAN isolation that separates all PoE ports from each other to prevent network storms, a useful security feature for a budget unmanaged switch.\n\nIt auto-detects PoE and non-PoE devices without configuration, and the compact durable metal design with bilateral heat dissipation keeps it running cool across security monitoring, office, or home network deployments.",
     "specs": [
       "4x PoE ports @78W total",

@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "7,485",
     "imageUrl": "https://m.media-amazon.com/images/I/51WRR0ZSLKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H82MBZ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H82MBZ4",
     "description": "This is a genuine accordion-style expanding file, not a rigid box, with 26 individual pockets, the highest pocket count in this comparison, and a strong combined rating and review volume giving real confidence in its labeling and pocket durability.\n\nMost pockets in this comparison for maximum category separation. On price, it's actually priced above Sooez Accordion File Organizer, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Bulkier when fully expanded.",
     "specs": [
       "Genuine accordion-style design",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "3,842",
     "imageUrl": "https://m.media-amazon.com/images/I/41Yt43Rxi2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09S9JD5G5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09S9JD5G5",
     "description": "This 13-pocket design offers a more compact category count than the 26-pocket top pick, at a notably lower price, and explicitly confirms both letter and A4 compatibility, a genuine dual-standard sizing benefit.\n\nOn the other side, Not hanging-rail compatible.",
     "specs": [
       "13 pockets",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,270",
     "imageUrl": "https://m.media-amazon.com/images/I/51qEP38LdsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS2ZZ8LH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS2ZZ8LH",
     "description": "This variant carries the highest rating of any pick in this comparison, a slightly different letter-only sizing than its A4-compatible sibling above, worth choosing if you don't need A4 compatibility and want the top-rated option.\n\nOn the other side, Fewer pockets than the 26-pocket top pick.",
     "specs": [
       "13 pockets",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "3,356",
     "imageUrl": "https://m.media-amazon.com/images/I/41ezwydgtmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08221QMF2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08221QMF2",
     "description": "With 24 pockets, this is nearly as high-capacity as the top pick, at a notably higher price point, worth considering if the ABC life pick above is unavailable or if you prefer this specific brand's construction quality.\n\nThe real tradeoff against that pick: Higher price than other accordion picks in this comparison.\n\nOn the other side, Not hanging-rail compatible.",
     "specs": [
       "24 pockets",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,143",
     "imageUrl": "https://m.media-amazon.com/images/I/31HNh-plIeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00256FXQI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00256FXQI",
     "description": "From Pendaflex, the same established brand behind several of our top picks across other file box guides, this 19-pocket case includes an assorted color option, a genuine visual organization aid beyond just pocket count.\n\nOn the other side, Soft-sided, less structural protection.",
     "specs": [
       "19 pockets",

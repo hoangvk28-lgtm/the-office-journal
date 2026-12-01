@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lDh0FabsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN79LVVH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN79LVVH",
     "description": "Hagibis 21 inch Ring Light with Stand Outer 55W 5600k Dimmable LED Light is the strongest all-around choice here. Our light ring has brightness and color temperature adjustment functions, and 416 smd leds emit excellent light. You can directly use the wireless selfie bluetooth controller to take pictures.\n\nSide by side with 21 inch LED Ring Light with Tripod Stand, the real difference worth noting is the light ring tripod is made of aluminum alloy and is sturdy and durable.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Ring light with stand",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51estuRaqNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5XNJ39C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5XNJ39C",
     "description": "21 inch LED Ring Light with Tripod Stand is the premium option here, positioned above the rest on price. The LED ring light equipped with touch panel. You can take photos and videos directly with the wireless selfie bluetooth controller!\n\nSet next to Hagibis 21 inch Ring Light with Stand Outer 55W 5600k Dimmable LED Light, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "21 Inch large ring light",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gWP4RifrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6YT63LP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6YT63LP",
     "description": "GWO 21 inch LED Ring Light with Tripod Stand 6000K Dimmable Makeup Selfie Light is a strong alternative worth comparing directly against the top pick. 21 Inch large ring light & sturdy tripod stand:ring light tripod made of aluminium alloy to stabilize make-up ring lights. The ring light is available in warm, white and nature.\n\nHagibis 21 inch Ring Light with Stand Outer 55W 5600k Dimmable LED Light is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "21 Inch large ring light & sturdy tripod stand",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415kZY4BPGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ8RBX5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ8RBX5N",
     "description": "UBeesize 22'' Ring Light with 72'' Stand is a strong alternative worth comparing directly against the top pick. The ring light uses high-quality lens beads to diffuse light evenly, minimizing shadows and hotspots. The manual adjustment dial of the big ring light allows for fine-tuning of brightness and color temperature, while the light remote control enables operation from a distance.\n\nHagibis 21 inch Ring Light with Stand Outer 55W 5600k Dimmable LED Light is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Professional lighting effects",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C8FekuMLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLGJLRL8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLGJLRL8",
     "description": "Weilisi Large Ring Light with 79\" Stand is a strong alternative worth comparing directly against the top pick. Ring light with stand built on new upgraded technology, low power consumption and higher brightness, full-screen could cover a wider range, be more uniform, and not dazzling. Up to 6500k LED big ring light with stand, wide dimming range from 1%-100%, 3 colors modes without change the color filter, optional any brightness.\n\nSet next to Hagibis 21 inch Ring Light with Stand Outer 55W 5600k Dimmable LED Light, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Ring light with stand built on new upgraded technology, low power consumption and higher brightness",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418KEUG8TqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBVRCSBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBVRCSBD",
     "description": "MACTREM Professional 22\" Ring Light with Stand is a low-cost pick that doesn't skip the essentials. 50W high-power & true-color illumination; experience studio-quality lighting with 512 high-density smd LED beads (cri>90), delivering vibrant, true-to-life colors. Capture well suited shots from any angle with the mactrem phone stand with ring light!\n\nHeld up against Hagibis 21 inch Ring Light with Stand Outer 55W 5600k Dimmable LED Light, both cover the basics equally well, what actually separates them is soft, uniform light & zero harmful rays.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "22 Inch large ring light",

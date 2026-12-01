@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319GEWRepNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNWFYWYL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNWFYWYL",
     "description": "HOOBRO Height Adjustable Rolling Stool is the top pick in this comparison. Made from a high-quality metal frame and robust materials, this chair boasts a strong structure that supports up to 220lb while maintaining stability and ample legroom, ensuring long-lasting use without deformation. Each part is clearly numbered for easy identification, accompanied by a detailed instruction manual and the required tools, allowing for a hassle-free assembly process that saves you time and effort.\n\nSet it next to FNZIR PU Leather Rolling Stool with Back Support Height Adjustable Swivel Stool and the two are closely matched on the fundamentals, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Made from a high-quality metal frame and robust materials",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OFxNQ6BCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR59MKYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR59MKYC",
     "description": "FNZIR PU Leather Rolling Stool with Back Support Height Adjustable Swivel Stool is the priciest pick in this lineup. Rolling stools with back hold up to 250 lbs,.\n\nSet it next to HOOBRO Height Adjustable Rolling Stool and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: pu leather office chair waterproof and easy clean.\n\nThis one is the right call if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Height adjustable nail tech chair from 19.6inch to 25.5 inch and",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-gYhcnccL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082LWWQHP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082LWWQHP",
     "description": "KKTONER PU Leather Modern Rolling Stool with Low Back Height Adjustable Work is the most affordable pick here that still clears the capability floor for this price tier. The salon stool equipped with a modern turbo round cushioned seat, low backrest for better back support.\n\nIt sits close to HOOBRO Height Adjustable Rolling Stool on paper, so the real decision comes down to a specific detail rather than a big capability gap: easy to roll on hard floor, safe for soft floor.\n\nChoose this if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Small chair height adjusts from 18.8\" to 25.2\"",

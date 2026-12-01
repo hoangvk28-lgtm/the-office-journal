@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319b+KH4yOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B15GL16J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B15GL16J",
     "description": "PATIKIL Business Card Holder is the strongest all-around choice here. Slim body design, easy to carry.\n\nOpen the flip cover through the buckle, then put your business card inside it, which is the main thing that distinguishes this pick from Business Card Holder.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "93Mmx60mmx8mm / 3.66\"x2.36\"x0.32\"; material: aluminum alloy",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311Ldr-cisL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01NCMKRR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01NCMKRR6",
     "description": "Business Card Holder is a strong alternative worth comparing directly against the top pick. Slim style design business card holder for both men and women. The well suited first impression on your customers.\n\nThe gap between this and PATIKIL Business Card Holder isn't in the essentials, it shows up in stores approximately 13-18 business cards depending on thickness.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Slim style design business card holder for both men and women",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LXxUnTdqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBNZ7TJ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBNZ7TJ2",
     "description": "YOYAI Wooden Business Card Holder is a strong alternative worth comparing directly against the top pick. Crafted from natural north american black walnut, each case features unique wood grain and a smooth wood wax oil finish for a warm, refined appearance. 5 inches and holds approximately 12 to 15 standard business cards, depending on card thickness.\n\nPATIKIL Business Card Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Natural black walnut",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ug8s8a4gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F1LN41S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F1LN41S",
     "description": "Padike Business Card Holder is a strong alternative worth comparing directly against the top pick. Business card holder is made of high quality PU leather and stainless steel. Lightweight, high quality, elegant design.\n\nPATIKIL Business Card Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Business card holder is made of high quality PU leather and stainless steel",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kygiO7jHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0734P7V55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0734P7V55",
     "description": "Caramel Personalized Leatherette Business Card Holder with Engraving Black is a strong alternative worth comparing directly against the top pick. Made of premium stainless steel & leather ;. Impress and personalize the business card holder to make it even more thoughtful and special.\n\nWeighing this against PATIKIL Business Card Holder, simply throw in your bag or briefcase to keep your business cards handy whenever ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Made of premium stainless steel & leather",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41moU5WruXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08VHTZ374?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08VHTZ374",
     "description": "DMFLY Business Card Holder is a strong alternative worth comparing directly against the top pick. Well suited purse size and classy looking, let you feel confident pulling it out of your pocket and handing somebody a card. Our business card holder made of luxury PU leather and high quality stainless steel.\n\nSet next to PATIKIL Business Card Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "well suited purse size and classy looking",

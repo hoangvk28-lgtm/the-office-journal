@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qWnFxWYaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CK9X9Z8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CK9X9Z8",
     "description": "A 1Gbps USB-C to Ethernet adapter with a sleek aluminum exterior and braided nylon cable, at just over half an inch thick and roughly the weight of an AA battery.\n\nBacked by Anker's 18-month warranty and customer service. 0 devices, a straightforward pick when you want a name-brand adapter without extra features.",
     "specs": [
       "1Gbps, USB-C 3.0",
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414juUaWOEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077KXY71Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077KXY71Q",
     "description": "A driver-free 1Gbps adapter with a non-slip design for easier plugging, braided nylon cable, and premium aluminum casing for heat dissipation, explicitly designed not to block adjacent USB-C ports.\n\nLists extensive device compatibility including iPhone 15/16 Pro/Max and multiple MacBook generations, but is explicit it does NOT work with Nintendo Switch. Comes with an 18-month warranty and 24/7 customer service.",
     "specs": [
       "1Gbps, driver-free on most OSes",
@@ -155,7 +155,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dlards86L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082K62S48?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082K62S48",
     "description": "1/8, macOS, Chrome OS, Android need no driver; Windows XP/7/Vista and Linux need one) with an aluminum alloy case for heat dissipation and an LED status indicator.\n\nUGREEN explicitly lists compatibility with Nintendo Switch and Steam Deck alongside standard laptops and phones, a notable differentiator since several competitors in this cluster exclude Switch support.",
     "specs": [
       "1Gbps, driver-free on most OSes",
@@ -183,7 +183,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21mcicfhKHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HQBC678?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HQBC678",
     "description": "1/8/7, macOS, Chrome OS, and Linux (Ubuntu), backed by TP-Link's status as a signatory of CISA's Secure-by-Design pledge.\n\nExplicitly lists compatibility with Dell XPS 13/15, Surface Laptop 3, Google Pixelbook, Lenovo ThinkPad X1 Carbon and Yoga models. The foldable design is a genuine space-saver for a laptop bag compared to rigid competitors.",
     "specs": [
       "1Gbps, driver-free including Linux",
@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DQZgg+g2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XTGKP5M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XTGKP5M",
     "description": "A 1Gbps Thunderbolt 3/4 compatible adapter with braided nylon cable and aluminum casing for heat insulation, backed by BENFEI's 18-month unconditional warranty.\n\nLike the uni adapter, BENFEI is explicit that this does NOT work with Nintendo Switch, despite otherwise broad compatibility with recent iPhones, MacBooks, and Samsung devices.",
     "specs": [
       "1Gbps, Thunderbolt 3/4 compatible",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gsxkEO0sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3GHBLB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3GHBLB6",
     "description": "Combines 1000Mbps Ethernet with a 100W USB-C charging port so you don't have to choose between networking and charging on a single-port laptop.\n\nUni notes actual Ethernet speed depends on the host device, cable, and network environment, and specifically advises against using this to charge a phone. 1/8, macOS, iPadOS, Chrome OS, and Android.",
     "specs": [
       "1000Mbps Ethernet + 100W PD",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WgtcXJZYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW2TLQ8S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW2TLQ8S",
     "description": "0 ports at up to 5Gbps.\n\nUGREEN notes 15W of the 100W input is reserved for hub operation, and the USB-C port itself only supports charging, not data or video. A multi-function hub rather than a single-purpose dongle.",
     "specs": [
       "6-in-1: 4K@30Hz HDMI, Gigabit Ethernet, 100W PD, 3x USB-A",

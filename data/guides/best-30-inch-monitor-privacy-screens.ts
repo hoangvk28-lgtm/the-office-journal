@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "55",
     "imageUrl": "https://m.media-amazon.com/images/I/411NsnC-QvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCS8XFM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCS8XFM8",
     "description": "Specifically built for 30 inch, 21:9 curved ultrawide monitors, bundling anti-glare, blue-light filtering, UV protection, and an anti-scratch surface.\n\nMost bundled features among the confirmed 30 inch options. On price, it comes in below APeiSi 30 Inch Privacy Screen Filter for 21:9 Curved Ultrawide Gaming Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Only fits curved 21:9 ultrawide monitors, not flat 16:10.",
     "specs": [
       "30 inch, 21:9, curved-compatible",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "187",
     "imageUrl": "https://m.media-amazon.com/images/I/41lO-lCK1HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8QGHFQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8QGHFQ3",
     "description": "On the other side, Only fits curved 21:9 ultrawide monitors, not flat 16:10.",
     "specs": [
       "30 inch, 21:9, curved-compatible, gaming-oriented",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "1",
     "imageUrl": "https://m.media-amazon.com/images/I/31vKmXz2xrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D912438K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D912438K",
     "description": "The only confirmed option for a flat 16:10, 30 inch monitor rather than a curved 21:9 ultrawide, a different shape from the other two picks here.\n\nOn the other side, Higher price than the curved options.",
     "specs": [
       "30 inch, 16:10, flat monitor"

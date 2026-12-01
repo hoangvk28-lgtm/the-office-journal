@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "2862",
     "imageUrl": "https://m.media-amazon.com/images/I/41R4jBez-AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BIARJRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BIARJRM",
     "description": "This is built specifically for the tangled-cord problem every family desk eventually has: a built-in cord box conceals the actual power strip and cables inside the wooden housing, so the counter or desk on top stays visually clean instead of showing a rat's nest of chargers. Removable dividers across the 5-port base adjust to fit different device shapes, from a compact phone to a thicker tablet, and it's compatible with Chromebooks and Kindles specifically, not just phones.\n\nNote it doesn't include the actual power source, you'll need your own charging blocks and cords, which does keep the price down but is worth planning for.\n\nConcealed cord box keeps a family desk visually clutter-free.",
     "specs": [
       "5-port base, adjustable dividers",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1653",
     "imageUrl": "https://m.media-amazon.com/images/I/51Oxbp7JdaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009CFMO0S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B009CFMO0S",
     "description": "25 inches wide, so it's worth checking your laptop's actual thickness against that number before assuming it fits, some ultrabooks with cases can run thicker than expected.\n\nLike the Prosumer's Choice pick, this doesn't include a power source, it's a patented organizer design meant to work with your existing charging blocks and hubs rather than bundling its own, which keeps the price down but means budgeting separately for cables. It doubles as a home-office or entryway organizer just as easily as a bedside dock.",
     "specs": [
       "Fits laptops up to 1.25\" thick, tablets, 3 phone slots",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "334",
     "imageUrl": "https://m.media-amazon.com/images/I/51OJonlIz3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2M1ZJ1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2M1ZJ1L",
     "description": "This is 5 USB-C plus 5 USB-An in one dock, and each USB-C port is independently rated at up to 120W, enough to fast-charge a MacBook Pro or Air rather than just topping off a phone. The 5 USB-A ports run at 30W each for phones, earbuds, and other daily-carry gear, so a household doesn't have to fight over which cable goes where.\n\nA one-piece flame-retardant ABS slot design (rather than removable dividers that can wobble or snap) includes two wider center bays specifically sized for a laptop or a thick-cased tablet, keeping them upright while charging. It ships with a full cable kit, a 100W USB-C to C cable plus 5 shorter USB-C cables and 4 phone-specific cables, plus layered overcurrent, overvoltage, overload, and overheat protection.\n\nIncludes a full cable kit rather than requiring separate purchases.",
     "specs": [
       "5× USB-C @ 120W each, 5× USB-A @ 30W each, 750W total",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "185",
     "imageUrl": "https://m.media-amazon.com/images/I/51vnVR4eOdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQ4ZN9FZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQ4ZN9FZ",
     "description": "The per-port allocation here is smarter than a flat power split: each port independently delivers its optimal wattage, 100W on the dedicated USB-C laptop port, 65W on USB-C ports meant for tablets and phones, and 30W on USB-A ports for wearables, rather than dividing 510W evenly regardless of what's plugged in. That means a laptop still gets meaningful charging speed even with other devices connected.\n\nLike the higher-wattage Zobirez pick, it uses a solid one-piece flame-retardant ABS build rather than removable dividers, with layered protection against overcurrent, overvoltage, overheating, and short circuits. It ships with 8 short mixed cables covering iPhone/iPad, Type-C, and Micro USB, and at a meaningfully lower price than the 750W option if your household doesn't actually need that much headroom.\n\nLower price than the 750W option at the same 10-port count.",
     "specs": [
       "100W dedicated USB-C laptop port, 65W USB-C, 30W USB-A, 510W total",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "26",
     "imageUrl": "https://m.media-amazon.com/images/I/41SfLDTX6zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRD9KVN1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRD9KVN1",
     "description": "The mixed AC-plus-USB design solves a real household problem the pure-USB stations above don't: many laptops still ship with a traditional AC power brick, not a USB-C charger, and this is the only pick here with 6 actual AC outlets alongside 4 USB ports. A vertical open-slot layout means no cabinet doors or fiddly access points, just insert and go, which the manufacturer positions for shared spaces like a reception area as much as a home office. A pre-installed surge-protected power strip rated for 110V/10A backs the whole system, and built-in cable routing keeps 10 devices worth of cords from turning into clutter on a desk or countertop. It's priced above the pure organizer docks, reflecting the higher device capacity and the AC-outlet flexibility neither of the cheaper picks offers.",
     "specs": [
       "6 AC outlets + 4 USB ports, 10-device capacity",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "3.6",
     "reviews": "9",
     "imageUrl": "https://m.media-amazon.com/images/I/41Di0QullmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRFJ4D58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRFJ4D58",
     "description": "This is a small institutional-style cart, not a desktop dock, worth including only for a home with a large multi-device fleet like a homeschool co-op. All-steel frame construction avoids the wobble a lighter cart might have with 12 devices loaded, and the open-frame design allows natural airflow for heat dissipation during extended charging while still enabling quick grab-and-go access.\n\nA 2-layer design adds real household value beyond just charging: a rear cable organizer slot for chargers plus a large lower shelf for books, power strips, or teaching materials, useful for a homeschool setup that needs both device charging and general storage in one footprint.\n\nLower shelf doubles as general homeschool material storage, not just charging.",
     "specs": [
       "12-device capacity, all-steel frame",
@@ -343,7 +343,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/41dtuWkM1hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXLZXVCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXLZXVCT",
     "description": "6 inches, and built-in surge protection shields devices from power fluctuation damage, useful in an older home with less consistent household wiring. The ventilated panel design manages heat across 16 simultaneously charging devices, and the lockable design is the real household differentiator here: siblings or roommates sharing a charging setup can lock devices away between uses.\n\nAn integrated power strip and cable management system means setup is plug-and-play, no separate power strip purchase needed like the desktop organizer docks above require. Two locking casters keep it stable once positioned, even fully loaded with 16 devices.",
     "specs": [
       "16-device capacity, up to 15.6\" screens",
@@ -368,7 +368,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41xwCoGaZ0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBX6FTT8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBX6FTT8",
     "description": "Built-in UL-listed power strips are a genuine safety detail even at this budget price point, and the open design here is deliberately built for the quick access a busy household with multiple kids' devices actually needs, no doors or locks to fumble with during a morning rush. Padded shelves protect up to 16 devices from scratches, with removable plastic dividers to fit larger tablets or Chromebooks alongside slimmer devices.\n\n3-inch non-marring casters and a side handle make it movable between rooms, and rear cable clips on each shelf keep charging cords organized despite the open layout. No confirmed rating or review history yet, so weigh the price advantage against that lack of buyer feedback for a household purchase.\n\nCheapest cart-style option in this comparison, with UL-listed power strips despite the low price.",
     "specs": [
       "16-bay capacity, UL-listed power strips",

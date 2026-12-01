@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51q9IAWxDjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XXB2MXN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XXB2MXN",
     "description": "Phomemo M110 Label Makers is our overall pick in this lineup. Easy use label maker printer- mini bluetooth wireless thermal portable label printer, connect your mobile phone easily. M110 bluetooth label maker machine with multiple label templates and can set up your own templates.\n\nRollo Direct Thermal 2x1 Barcode Labels covers similar ground, though stable bluetooth connection - one-click connection and printing is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easy use label maker printer- mini bluetooth wireless thermal portable label printer",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21SNH-+i63L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NDMLGDB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NDMLGDB",
     "description": "Rollo Direct Thermal 2x1 Barcode Labels is the best-value option in this roundup, priced lowest without a real capability gap. X 1: our 2\" x 1\" (51mm x 25mm) thermal barcode sticker labels are made in the usa. 2X1 thermal label roll: our 1000 pack roll of 2x1 sticker labels are ideal for ecommerce sellers and businesses and tagging inventory with upc codes, fnsku for fba labels, or for mail and postage address labels.\n\nPhomemo M110 Label Makers is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "X 1: our 2\" x 1\" (51mm x 25mm)",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41syLnkXzLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1HNHBRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1HNHBRJ",
     "description": "CLABEL 2 Inch Desktop Bluetooth Barcode Label Printer for Small Business is a strong alternative worth comparing directly against the top pick. Tired of being locked into pricey proprietary rolls? Retail price tags, clothing hang tags, barcode stickers, return address labels, jewelry labels, bakery freshness dates, file folders, shelf/bin labels, ingredient tags, gift tags, and party favor stickers.\n\nPhomemo M110 Label Makers is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Cut costs, not options",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UuXj2ChIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F12CNQKP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F12CNQKP",
     "description": "CLABEL 221B 2\" Bluetooth Thermal Label Printer with 3 Label Rolls is a strong alternative worth comparing directly against the top pick. No rfid chips, no brand lock-in.\n\nHeld up against Phomemo M110 Label Makers, both cover the basics equally well, what actually separates them is our matched thermal labels are waterproof, oil-proof, and highly resistant to friction or scratches.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "No brand lock-in",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sdwyefI-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR7VCR58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR7VCR58",
     "description": "MUNBYN 2x2 Thermal Labels is a strong alternative worth comparing directly against the top pick. 8mm) thermal labels come in rolls of 750 labels. 2X2 inch thermal labels have a strong adhesive to ensure they stick securely to various surfaces including packaging, making them ideal for small business sellers.\n\nTested to contain no harmful chemicals like bpa and bps, ensuring that they are non-polluting, a detail worth checking closely before choosing between this and Phomemo M110 Label Makers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Munbyn generic rectangle series labels (gr)",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41I0UDCi7hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ46NGQV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ46NGQV",
     "description": "GX420D Zebra Direct Thermal Label is the premium option here, positioned above the rest on price. Utilizes direct thermal technology, eliminating the necessity for thermal ribbon.\n\nPhomemo M110 Label Makers lands in a similar spot overall, but the deciding factor between the two is gx420d sets the bar with rapid printing and energy efficiency.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "User-friendly connectivity",

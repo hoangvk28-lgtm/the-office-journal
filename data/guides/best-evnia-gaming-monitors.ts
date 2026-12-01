@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dB3dH36vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG5XLWNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG5XLWNV",
     "description": "Msi PRO MP243L E14 24-inch IPS 1920 x 1080 (FHD) Gaming Office Monitor is the strongest all-around choice here. Eliminating the ~200hz screen flicker common on standard monitors and reducing harmful blue light exposure to minimize eye strain during extended gaming or work sessions. Free sync dynamically matches the monitor's refresh rate to your gpu's frame output, eliminating screen tearing, stuttering, and input lag for consistently smooth, tear-free gameplay across the full frame rate range.\n\nASUS TUF VG279QM5A 27 Inch 1080p 240Hz Fast IPS G-SYNC Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Msi's 23.8-inch full HD ips gaming monitor (1920×1080)",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mbktHibYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2348Q9Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2348Q9Z",
     "description": "ASUS TUF VG279QM5A 27 Inch 1080p 240Hz Fast IPS G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. Features a 1920 x 1080 resolution fast ips panel with 240hz refresh rate for fast paced gameplay. 3ms (min) response time for sharp gaming visuals with high frame rates.\n\nMsi PRO MP243L E14 24-inch IPS 1920 x 1080 (FHD) Gaming Office Monitor covers similar ground, though displaywidget center enables easy osd access and monitor settings adjustments with a mouse is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27-Inch full HD fast ips display",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XnNbvgBjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJS4MBHK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJS4MBHK",
     "description": "Acer Nitro 27in QHD 2560x1440 IPS 320Hz Gaming Monitor KG271U F3bmiipx is a strong alternative worth comparing directly against the top pick. The kg271u 27\" ips monitor with 2560 x 1440 wqhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\nThe 320hz refresh rate speeds up the frames per second to deliver an ultra-smooth 2D motion scene, a detail worth checking closely before choosing between this and msi PRO MP243L E14 24-inch IPS 1920 x 1080 (FHD) Gaming Office Monitor.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Quality visuals",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ugbZJdfzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTKJFRDV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTKJFRDV",
     "description": "5-inch Prime Gaming Monitor up to 240Hz 1080p R1500 1ms is a strong alternative worth comparing directly against the top pick. Specific uses for product - gaming. 1Ms response time: colors fade and illuminate instantly with a 1ms response time, eliminating ghosting and piecing together precise imagery during action-packed scenes and gaming.\n\nSet next to msi PRO MP243L E14 24-inch IPS 1920 x 1080 (FHD) Gaming Office Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "240Hz refresh rate: stay above the pack with 240hz",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bIHU+djcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F234D8G9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F234D8G9",
     "description": "8” viewable) 1080P Monitor (VG249QE5A) is a strong alternative worth comparing directly against the top pick. 8-Inch full HD (1920x1080) gaming monitor with 146hz (oc) refresh rate designed for professional gamers and immersive gameplay. Asus extreme low motion blur sync (elmb sync) technology enables elmb and variable-refresh-rate technologies to work simultaneously to eliminate ghosting and tearing for sharp gaming visuals with high frame rates.\n\nMsi PRO MP243L E14 24-inch IPS 1920 x 1080 (FHD) Gaming Office Monitor covers similar ground, though displaywidget center enables easy monitor settings adjustments with a mouse is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "23.8-Inch full HD (1920x1080) gaming monitor with 146hz (oc)",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ix08cE18L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG4DSWGX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG4DSWGX",
     "description": "Philips Evnia 27\" Gaming Monitor QHD 360Hz QD OLED True Black 400 27M2N8500 is a strong alternative worth comparing directly against the top pick. The philips 27m2n8500 features cutting-edge qd oled technology that combines quantum dot and oled for superior color accuracy, vibrant images, and deep blacks. 03ms response time deliver ultra-smooth visuals, well suited to fast-paced competitive gaming.\n\nAgainst msi PRO MP243L E14 24-inch IPS 1920 x 1080 (FHD) Gaming Office Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Philips 27m2n8500 features cutting-edge qd oled technology that combines",

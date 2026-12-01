@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "SanDisk's Extreme line pairs a rated 1050MB/s transfer speed with IP65 water and dust resistance, a useful combination for buyers who want one drive that works reliably both at a desk and on the move.\n\nIP65 rating adds real everyday durability. On price, it's actually priced above Samsung T7 Shield Portable SSD 1TB, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Older model, verify current firmware on arrival.",
     "specs": [
       "2TB capacity",
@@ -233,7 +233,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S",
     "description": "On the other side, Sustained large transfers can hit the SLC cache limit.",
     "specs": [
       "1TB capacity",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "2 Gen 2 performance in a slimmer, lighter metal body without the T7 Shield's rubber armor.\n\nOn the other side, No official IP rating.",
     "specs": [
       "1TB capacity",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "10,968 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-T4nAAufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY",
     "description": "SanDisk's standard Portable SSD trades some peak speed, rated up to 800MB/s, for a noticeably lower price than the Extreme or T7 lines.\n\nThe real tradeoff against that pick: 800MB/s ceiling trails the other picks here.\n\n2 Gen 2 rated for solid everyday speed. On the other side, Best suited to everyday files rather than large video work.",
     "specs": [
       "1TB capacity",

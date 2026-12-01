@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41HZ73O5J4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD",
     "description": "The UGREEN Revodok Pro 210 is the sensible all-rounder for travel and home: a compact 10-in-1 hub with HDMI (listed for dual 4K 60Hz or a single 8K 30Hz display), 100W power pass-through, gigabit Ethernet, 5Gbps USB-C and USB-A, and an SD/TF reader.\n\nIt needs no power brick of its own, so it is light for a daily bag, and wired Ethernet is useful where hotel or café Wi-Fi is unreliable.\n\nTo charge the laptop you plug your own charger into its pass-through port. Dual-display support depends on your laptop.",
     "specs": [
       "Ports: 10-in-1, bus-powered",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime is the pick for a fixed home or co-working desk: a 14-port dock with its own 160W power supply, so it can charge the laptop while running two 4K displays and peripherals.\n\nIt adds 10Gbps data, audio and Ethernet ports, and a small display showing real-time status.\n\nIt is the most expensive dock here at the time of writing and too bulky for daily carrying.",
     "specs": [
       "Ports: 14",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31RkQ3P6p3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TQPTPCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TQPTPCK",
     "description": "The HP USB-C Dock G5 is the choice if you work on a company-issued laptop: a powered 11-in-1 business dock that HP lists for both USB-C and Thunderbolt laptops, with charging, networking and data in one unit.\n\nHP designs it with managed business environments in mind, and a business-brand dock may be easier to get approved by an IT department. Check with IT before buying any dock for a managed laptop.\n\nIt needs an outlet and costs more than the travel hubs.",
     "specs": [
       "Ports: 11-in-1",
@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41e9eAIvbjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ",
     "description": "The UGREEN Revodok Pro 7-in-1 is the lowest-priced hub here: an aluminum 7-in-1 with HDMI listed for dual 4K 60Hz, 10Gbps USB-A and USB-C data, and 100W power pass-through.\n\nAluminum should shed heat better than plastic, and it is small enough to live in a laptop bag.\n\nIt has no SD reader or Ethernet, and dual-display support depends on your laptop.",
     "specs": [
       "Ports: 7-in-1, bus-powered",
@@ -160,7 +160,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415StnCe4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWH4ZZ7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWH4ZZ7T",
     "description": "The Anker Nano is the smallest hub here, for minimalist travel: 4K 60Hz HDMI, a 10Gbps USB-C port, two USB-A ports, an SD/TF reader and 85W pass-through.\n\nIt is small enough to pocket.\n\nIt supports a single external display, and 85W pass-through may not keep up with higher-power laptops.",
     "specs": [
       "Ports: 8-in-1, nano form",
@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31AV-seE2eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088F7SY6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088F7SY6S",
     "description": "The Anker 13-in-1 is the dock for a multi-monitor setup: two HDMI ports and a DisplayPort for up to three displays, plus 10Gbps USB-C, 5Gbps USB-A, Ethernet, audio and an SD reader, with 85W charging.\n\nAnker lists compatibility with Dell, HP and Lenovo laptops. Triple display depends on your laptop supporting it.\n\nIt is bulkier than the travel hubs. If you connect to a hotel TV, protected streaming content may not play over any dock, depending on the TV and app.",
     "specs": [
       "Ports: 13-in-1",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4",
     "description": "The Anker 8-in-1 sits between the travel hubs and the larger docks: two HDMI outputs, gigabit Ethernet, 85W power delivery and an SD reader in a compact shell.\n\nWired Ethernet helps with video calls on unreliable Wi-Fi.\n\nA charger is not included, the listing does not state USB-A speed (check it if you use a 4K webcam), and dual display depends on your laptop.",
     "specs": [
       "Ports: 8-in-1",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/5190VfU0ZEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2BW24HM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2BW24HM",
     "description": "This 14-in-1 adapter packs the most ports into a hub without its own power supply: two HDMI ports and a DisplayPort, gigabit Ethernet, four USB-A and two USB-C ports, a 100W pass-through port, an SD/TF reader and audio.\n\nIt is a full desk setup that still fits in a bag.\n\nTo charge the laptop you need to plug a charger into it; without one, everything runs from the laptop's battery. It is bulkier than the nano hubs.",
     "specs": [
       "Ports: 14-in-1, bus-powered",

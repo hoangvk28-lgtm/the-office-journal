@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tK6ge5U3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YFG742J",
     "description": "This is a pen display, not a standalone device, requiring a Windows or Mac host to function. 6-inch IPS screen combines 72% NTSC (100% SRGB) color gamut with a pre-installed matte film that reduces glare while mimicking paper texture.\n\nThe battery-free AP50 stylus delivers 8192 pressure levels with tilt support, and eight press keys plus two pen buttons cover most shortcut needs. The box includes a pen holder, eight replacement nibs, a drawing glove, and both USB and AC adapter cables, with a 1-year warranty backing the hardware.",
     "specs": [
       "11.6in FHD IPS, 72% NTSC gamut",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y3uxz374L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK",
     "description": "The IPS panel runs 1920x1080 at 72% NTSC color gamut.\n\nTwo battery-free pens ship in the box, both delivering 16,384 pressure levels and 60-degree tilt recognition, a genuine two-pen value most single-pen tablets don't match. Single-cable USB-C setup covers modern hosts, with HDMI and USB-A-to-C cables included for older machines. The all-metal body includes 28 replacement nibs, a pen holder, glove, and cleaning cloth.",
     "specs": [
       "11.6in full-laminated screen, 16,384 pressure",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jrCEMdx2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F13L4PHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F13L4PHQ",
     "description": "95-inch FHD+ (1920x1200) screen at 207 PPI with a 90Hz refresh rate, a real upgrade over the 60Hz standard on most tablets. Full-lamination and nano-etched anti-fingerprint coating minimize parallax and glare together.\n\nThe H-Pencil uses Huion's line-drawing algorithms to prevent offset, delivering 4096 pressure levels and 60-degree tilt. An 8-core CPU, 8GB RAM, and 128GB storage (expandable to 1TB) handle multitasking, backed by an 8000mAh battery and dual cameras. Clip Studio Paint and ibisPaint X ship pre-installed with up to three months of free membership.",
     "specs": [
       "10.95in FHD+, 90Hz refresh rate",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CrQFRmREL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1BYSYLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1BYSYLH",
     "description": "This runs without a host computer, preloaded with five creative apps for sketching, painting, and guided lessons. The fully laminated 11-inch 2K screen specifically reduces parallax and glare, paired with a 4096-level pressure-sensitive stylus. An octa-core processor with 6GB RAM and 128GB storage (expandable to 1TB) handles drawing apps and multitasking, backed by an 8000mAh-class battery. Six bonus items worth noting ship included: a Concepts app Pro upgrade, an Artixo VIP tutorial upgrade, a case, glove, power adapter, and screen protector. Certified to GMS, FCC, and CE with a 1-year warranty.",
     "specs": [
       "11in 2K laminated screen, standalone Android",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312XWR9NlnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3R3JVBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3R3JVBD",
     "description": "0, a USB wireless receiver, or a wired connection all work here, with the tablet supporting two paired devices switching with a single click, convenient for anyone splitting time between a laptop and desktop. 7V battery delivers over 10 hours of use.\n\nThe X3 Pro batteryless stylus with eraser delivers 16K pressure levels and 60-degree tilt, and the one-paper design gives a working area matching standard A3 paper size. A metal back plate helps the tablet run cooler, and the ACK05-style wireless shortcut remote adds 10 keys with 4 customizable shortcut sets.",
     "specs": [
       "A3-size active area, 16K pressure",

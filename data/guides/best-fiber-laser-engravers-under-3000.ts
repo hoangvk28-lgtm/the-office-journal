@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mXdZnKE5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQTFPXGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQTFPXGB",
     "description": "001mm accuracy, and its comprehensive upgrades in deep engraving and metal cutting capability let it handle high-precision deep engraving jobs the lower-wattage picks in earlier tiers can't match. Its 150x150mm working area with an electric lift column removes manual focus adjustment entirely.\n\nIt marks over 90 different colors on stainless steel and titanium, more than the 30-color range quoted on the entry-level 20W machines, and its detachable design keeps portable, handheld-style engraving possible beyond a fixed workbench.\n\nBest for buyers who want the most complete combination of speed, depth, color range, and working area at this price tier.",
     "specs": [
       "50W fiber laser, up to 15000mm/s, 8K resolution",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ol43PXs-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZXWYX6V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZXWYX6V",
     "description": "This is a genuine MOPA fiber laser, meaning its adjustable pulse frequency and width specifically enable a rainbow of colorful designs on metal that a standard, non-MOPA fiber laser struggles to reproduce consistently. Its autofocus feature adjusts focal length automatically at the press of a button with plus-or-minus 1mm accuracy, removing a manual calibration step every other pick in this comparison still requires.\n\n9 inch engraving area, grid dots for alignment, and 10,000mm per second speed suit detailed custom jewelry and serial number work, and it's rated to operate silently, an advantage in a shared workshop or home office space.\n\nBest for buyers whose primary goal is genuine, reliable color marking on metal rather than pure engraving depth or speed.",
     "specs": [
       "20W MOPA fiber laser, autofocus, +/-1mm accuracy",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-3Rz7UZBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT8W1VC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT8W1VC4",
     "description": "01mm spot diameter with an air-spaced field lens design and anti-reflective coating, providing under 1 percent throughput distortion at speeds up to 10,000mm per second, a genuine precision-engineering detail the other picks in this comparison don't specifically quote. Its rotary axis support adds the ability to engrave cylindrical items like tumblers and bottles, a capability the flat-bed-only picks lack.\n\nIts bundled LightBurn and EzCad2 software runs on both 32-bit and 64-bit Windows 7, 8, and 10, and OMTech backs it with 2 years of support plus a 24-hour, multi-region customer service team.\n\nBest for buyers who specifically need rotary axis support for cylindrical items alongside solid deep-engraving power.",
     "specs": [
       "50W fiber laser, 0.01mm spot diameter, up to 10,000mm/s",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dZ6KC8GpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCFS5X2V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCFS5X2V",
     "description": "This MOPA machine combines an adjustable frequency range of 1 to 4000 kHz with a customizable pulse width of 2 to 500 nanoseconds, giving it more granular tuning control across different material types and thicknesses than a fixed-parameter fiber laser offers. It also includes rotary axis support like the OMTech 50W above, letting it handle cylindrical items despite its lower 20W power rating.\n\n01mm precision and over 100,000 hours of rated service life match the higher-wattage picks in this comparison, and its dual red dot locators speed up calibration for both large and small projects.\n\nBest for buyers who want MOPA-level tuning flexibility and rotary axis support without paying for the full 50W power tier.",
     "specs": [
       "20W MOPA fiber laser, adjustable 1-4000 kHz frequency",

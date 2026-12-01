@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,243",
     "imageUrl": "https://m.media-amazon.com/images/I/412VP8wOKyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GKXXT22?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GKXXT22",
     "description": "Standing Desk Converter 32 x 22 for one main reason. On price, it comes in below Mount-It! Standing Desk Converter 32 x 22, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Compact platform, limited surface for multiple devices.",
     "specs": [
       "Ultra-slim single-top compact design"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "330",
     "imageUrl": "https://m.media-amazon.com/images/I/41CL16+db2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0747WDDMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0747WDDMC",
     "description": "On the other side, Higher price than the compact ultra-slim options.",
     "specs": [
       "32 x 22 inch platform, gas-spring lift"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "64",
     "imageUrl": "https://m.media-amazon.com/images/I/418VudppzfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C9LBN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C9LBN5",
     "description": "Explicitly marketed as extra-slim, the cheapest option in this comparison at the smallest platform size.\n\nStanding Desk Converter 32 x 22, it's priced lower than Mount-It! Standing Desk Converter 32 x 22.",
     "specs": [
       "24 x 14 inch platform, extra-slim design"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "64",
     "imageUrl": "https://m.media-amazon.com/images/I/41r8Q+lVJdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1CGBX89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1CGBX89",
     "description": "The same extra-slim design and price as the black alternative, confirmed in white for buyers who want that specific finish.",
     "specs": [
       "24 x 14 inch platform, extra-slim design, confirmed white"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "632",
     "imageUrl": "https://m.media-amazon.com/images/I/41Br1CxfavL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K",
     "description": "Not explicitly marketed as slim, but a genuine single-top design that generally has a thinner profile than dual-tier alternatives.\n\nOn the other side, Not explicitly marketed as slim, verify exact dimensions.",
     "specs": [
       "29 inch platform, single-top design"

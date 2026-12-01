@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415+8Y1WozL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNWMM9XN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNWMM9XN",
     "description": "The PUTORSEN stand is the pick if height matters: it adjusts from 5.2 to 11.9 inches, which PUTORSEN suggests can match a sit-stand desk setup, and it needs no drilling.\n\nIt is steel and designed for most mid-tower cases.\n\nThe listing does not state a weight capacity or width range, so check your case size and weight against PUTORSEN's full specifications, especially for a large or heavy tower.",
     "specs": [
       "Height: 5.2–11.9\" adjustable",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317CEfgWSsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS5WYM5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS5WYM5G",
     "description": "The Hovadova adjustable stand is the only stand here with a stated load rating: 176 lb, well above what typical towers weigh. It is steel, adjusts from 7.87 to 10.24 inches wide and is 16.93 inches long.\n\nAn open, ventilated design lets air reach the case's underside, and it costs about $25 at the time of writing.\n\nCheck that your case fits the width range and length; very large full towers may exceed them.",
     "specs": [
       "Width: 7.87–10.24\" adjustable",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sf7YBwzFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D53MPF7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D53MPF7X",
     "description": "The AGPTEK is the most adjustable stand here, adjusting from 6.3 to 11.8 inches wide and 15.7 to 20 inches long, which suits larger cases, on four 360-degree casters.\n\nIt costs about $33 at the time of writing.\n\nThe listing does not state a weight capacity, so check with AGPTEK for a heavy full tower.",
     "specs": [
       "Width: 6.3–11.8\" adjustable",
@@ -126,7 +126,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sb0MsVmIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C89RMK9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C89RMK9B",
     "description": "This unbranded stand has protective rails on both sides to stop the case sliding off and four 360-degree wheels for moving the PC to clean underneath.\n\nIt costs about $25 at the time of writing.\n\nThe listing gives no dimensions or weight rating, which makes it harder to match to a heavy tower.",
     "specs": [
       "Side rails",
@@ -155,7 +155,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A13obhQPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6G47BW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6G47BW7",
     "description": "The cheaper Hovadova stand adjusts from 7.87 to 10.23 inches wide, is 16.9 inches long, and adds side rails to keep the case in place, for about $20 at the time of writing.\n\nIt is ventilated and designed to move easily.\n\nUnlike the other Hovadova, this listing does not state a weight capacity.",
     "specs": [
       "Width: 7.87–10.23\" adjustable",
@@ -184,7 +184,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416BZh71CtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HH9KNCD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HH9KNCD6",
     "description": "The Korfile is a 54-inch computer desk rather than a CPU stand. It is included here because it offers a place for a tower along with storage, a built-in power hub and customizable RGB lighting.\n\nIt costs about $85 at the time of writing. If you only need to lift a tower off the floor, any of the stands above is simpler.\n\nThe listing does not detail its tower shelf size or weight rating.",
     "specs": [
       "Type: 54\" computer desk",

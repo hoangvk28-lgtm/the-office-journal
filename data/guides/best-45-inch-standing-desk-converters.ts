@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,279",
     "imageUrl": "https://m.media-amazon.com/images/I/411LiqBlrgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTR12D3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTR12D3V",
     "description": "On price, it's actually priced above VIVO Black 48 in Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Fewer alternative 45 inch options to compare against.",
     "specs": [
       "45 inch platform, slide-out retractable keyboard tray"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41brvuY+FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG7HG8L1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG7HG8L1",
     "description": "On the other side, Confirmed at 48 inches, not 45.",
     "specs": [
       "48 inch platform, not exactly 45"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "743",
     "imageUrl": "https://m.media-amazon.com/images/I/41ljwbh0mjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XKLMMNM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XKLMMNM",
     "description": ", an ergonomic-focused brand, included for buyers comparing nearby sizes.\n\nOn the other side, Confirmed at 48 inches, not 45.",
     "specs": [
       "48 inch platform, not exactly 45"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,204",
     "imageUrl": "https://m.media-amazon.com/images/I/51ql3SmLQXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09G9L9X8B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09G9L9X8B",
     "description": "Standing Desk Converter 48 Wide Sit Stand Extra Large Desk Riser, it's priced lower than Mount-It! Standing Desk Converter 48 Wide Sit Stand Extra Large Desk Riser. The real tradeoff against that pick: Confirmed at 42 inches, not 45.\n\nOn the other side, Confirmed at 42 inches, not 45.",
     "specs": [
       "42 inch platform, confirmed MDF wood construction, not exactly 45"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41jeNZ2uiSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1",
     "description": "Not exactly 45 inches, a confirmed 40 inch electric alternative for buyers who want push-button adjustment near this size range.\n\nOn the other side, Confirmed at 40 inches, not 45.",
     "specs": [
       "40 inch platform, electric push-button lift, not exactly 45"

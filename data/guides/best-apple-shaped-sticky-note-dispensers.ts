@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ox3cyfdCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000UHGJTO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000UHGJTO",
     "description": "Post-it Note & Flag Dispenser is the top pick in this comparison. 7 in post-it flags (100 flags total). Refilling your dispenser is a breeze with post-it pop-up notes, designed to pop up one at a time for quick and easy access.\n\nPen Pop Up Sticky Note Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Pop-up sticky note and flag dispenser",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k0k90ZmjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H7NJQC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H7NJQC2",
     "description": "Pen Pop Up Sticky Note Dispenser is the best-value option in this roundup, priced lowest without a real capability gap. This pop-up sticky note dispenser is made of quality acrylic material, polished with smooth surfaces and without pointed corners and edges. When you need to jot down important information and ideas, the sticky note holder will make your life much easier by popping up note pads for quick access.\n\nSet next to Post-it Note & Flag Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Pop-up sticky note dispenser is made of quality acrylic material",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417RvyCx47L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVJF2BH1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVJF2BH1",
     "description": "Pink Rhinestone Sticky Note Dispenser 4x4 Inches is a strong alternative worth comparing directly against the top pick. Our rhinestone sticky note dispenser features a sparkling, delicate rhinestone finish that adds a touch of elegance to any desk.\n\nSet next to Post-it Note & Flag Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Rhinestone sticky note dispenser features a sparkling",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aS1cc8CIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNJCZST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNJCZST",
     "description": "3x3 Inch Scalloped Acrylic Sticky Note Holder is a strong alternative worth comparing directly against the top pick. The contour of the post-it note box features a rounded corner design, ensuring that your hands and other items won't get scratched. 7 inches, which can accommodate all standard-sized 3x3 inch sticky notes, notebooks, and mini self-adhesive sticky notes.\n\nPost-it Note & Flag Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Scratch-resistant rounded corner design",

@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,401 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41u8VJ6j2gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC99N2T8",
     "description": "An affordable entry point appropriate for typical households whose internet plan and device count don't come close to exhausting a mid-tier router's real capacity.",
     "specs": [
       "Dual-band, no 6GHz radio",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,324 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kg9-1bsvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVBP5L6Y",
     "description": "5Gbps ports make this a solid pick for a home office needing a reliable wired desk connection for video calls, appropriate for buyers who work from home and want connection stability beyond Wi-Fi alone.\n\nCovering up to 2,400 square feet on paper, real coverage in a concrete or steel apartment building will be meaningfully shorter, worth planning your router's placement relative to your desk accordingly.\n\nBalancing that out, no 6GHz radio limits full Wi-Fi 7 feature set.",
     "specs": [
       "Dual-band, no 6GHz radio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,977 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/11+EgVZfdVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D955ZMSR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D955ZMSR",
     "description": "For households in a home with concrete or steel construction reducing single-router range room to room, a mesh 3-pack places coverage where a single unit's 6GHz signal can't reliably reach.\n\nMature app-based parental controls and guest network management make this a strong fit for typical family home use, though it does require an ongoing eero app account for basic configuration.\n\nMature parental controls and guest network for typical family use.",
     "specs": [
       "Dual-band mesh, 3-pack",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EClf31jxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQP4DNNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQP4DNNJ",
     "description": "An affordable mesh 3-pack with wired backhaul support for households with existing in-wall wiring, appropriate for buyers wanting whole-home coverage without the eero ecosystem's higher price point.\n\nA good option for households wanting to segment older, legacy smart-home IoT devices onto a separate network from newer Wi-Fi 7 clients, worth checking the Deco app's guest and IoT network options against your specific device list.\n\nWired backhaul option avoids wireless bandwidth tradeoffs. Both are worth keeping in mind before deciding.",
     "specs": [
       "Dual-band mesh, 3-pack",

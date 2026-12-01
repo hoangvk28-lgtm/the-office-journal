@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "491",
     "imageUrl": "https://m.media-amazon.com/images/I/51NHUcgYmoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8MK52TC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8MK52TC",
     "description": "This metal 5-tier organizer carries the highest rating in this comparison and its adjustable tier spacing lets you customize the layout for your specific document mix. Mounting to a stud rather than drywall alone will support the heaviest realistic fully-loaded weight.\n\nB Wall File Organizer Office Hanging Magazine Holder.",
     "specs": [
       "Wall-mounted metal design",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "415",
     "imageUrl": "https://m.media-amazon.com/images/I/61LUc7Gy89L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNT2HNS1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNT2HNS1",
     "description": "This is the most affordable well-reviewed wall-mounted pick, lighter in overall build than the 5-tier metal options and appropriate for drywall-anchor mounting given its more modest realistic loaded weight.\n\nSet against the Jakyitvi Adjustable 5 Tiers Wall File Organizer Metal Hanging Holder, the tradeoff here comes down to mounting method and tier count versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Wall-mounted design",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "366",
     "imageUrl": "https://m.media-amazon.com/images/I/51jmG3xLXjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX",
     "description": "This wall-mounted organizer adds 5 hooks for keys or small tools alongside its 5-tier file storage, at the lowest price of the 5-tier options in this comparison. Confirm your anchor supports the combined weight of files plus hung items.\n\nB Wall File Organizer Office Hanging Magazine Holder, this pick leans toward a different priority, whether that's a lower price, a different attachment method, or a finish suited to a different space.\n\nHooks add genuine multi-purpose utility.",
     "specs": [
       "Wall-mounted, 5 tiers plus 5 hooks",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "280",
     "imageUrl": "https://m.media-amazon.com/images/I/51XpqFad+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXCS7YBL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXCS7YBL",
     "description": "This 7-tier mesh design has the highest tier count in this comparison, and its taller vertical footprint means the mounting point should be secured to a stud to safely bear the fully-loaded weight distributed across all seven tiers.\n\nCompared with the JMHUD 5 above, this pick trades some of that pick's capacity or adjustability for a different balance of price and mounting simplicity, worth weighing against your own wall or desk situation.",
     "specs": [
       "Wall-mounted mesh design",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "366",
     "imageUrl": "https://m.media-amazon.com/images/I/51jmG3xLXjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX",
     "description": "Included again here specifically for its relatively light unloaded weight among the 5-tier options, an easier drywall-anchor mount for renters who accept the wall-patching tradeoff of any wall-mounted organizer over a completely no-drill alternative.\n\nSet against the Simple Trending Wall File Organizer, the tradeoff here comes down to mounting method and tier count versus price, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "Wall-mounted, lighter unloaded weight",

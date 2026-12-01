@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cy6l1WIYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08QFB5KVS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08QFB5KVS",
     "description": "RGB Mousepad Led Mouse Pad is our overall pick in this lineup. This gaming mouse pad features 14 lighting modes: including colorful, dynamic breathing lighting mode and monochrome static lighting mode, making your gaming atmosphere warmer and more atmospheric. 3 inch mouse pad fits your desktop perfectly and provides a lot of space for movement.\n\nIt is made of rubber material, which is stable and not easy to move, which is the main thing that distinguishes this pick from TIDALSOIL RGB Gaming Mouse Pad.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "14Lighting modes",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kHT5ErI+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBRG22KM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBRG22KM",
     "description": "TIDALSOIL RGB Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. 8 inches, this mouse pad provides plenty of space for both your keyboard and mouse. Built with a durable touch button switch to easily turn the lights on and off, reducing unnecessary power consumption.\n\nWeighing this against RGB Mousepad Led Mouse Pad, simply connect the mouse pad to your PC or laptop via USB, no software or drivers needed ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "12 Stunning RGB light modes",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C2HZQKX8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLYLLPZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLYLLPZ3",
     "description": "HUADO RGB Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. Featuring 14 lighting effects, including static solid colors and dynamic gradient modes. 16 inch thickness, providing enough space for your full-size keyboard, mouse, headset, and other small desktop accessories.\n\nAgainst RGB Mousepad Led Mouse Pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Customizable RGB lighting modes",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WXcNSvgiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TP5RG9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TP5RG9L",
     "description": "Gimars RGB Mouse Pad with Wrist Rest Support is a strong alternative worth comparing directly against the top pick. Slow-rebound memory foam turns this mouse pad with wrist rest into an ergonomic mouse pad, supporting your wrist’s natural angle and helping relieve pressure for gamers, typists and creators during long sessions. Ultra-smooth lycra lets any mouse glide and track precisely on this LED mouse pad, while the textured non-slip rubber base grips the desk so your mouse pad stays put even in fast-paced games.\n\nSet next to RGB Mousepad Led Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "10 RGB lighting modes & easy control",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316QjpMJPuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZRLSB57?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZRLSB57",
     "description": "5x12 Inch-Grey is a strong alternative worth comparing directly against the top pick. Measuring 800 x 300 mm/ 31. Blade hawks RGB mouse pad provides 7 static modes and 3 dynamic modes will give you the options you are looking for.\n\nMicro-textured cloth surface, for extremely precise mouse control and a smooth movement, which is the main thing that distinguishes this pick from RGB Mousepad Led Mouse Pad.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Large size",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31G-fZuK9lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2JNHD1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2JNHD1Q",
     "description": "TARKARI Mouse Pad Gaming Wireless Charging is the premium option here, positioned above the rest on price. 5w/10w/15w output to match your device's optimal charging speed. High-density woven fabric surface - built for precision control: the surface features high-density woven fabric, tuned for optical and laser gaming sensors.\n\nSet next to RGB Mousepad Led Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "15W multi-level fast wireless charging with 6 safety protections",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XH6I0ccUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSYVXFY9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSYVXFY9",
     "description": "ZHLHPER RGB Gaming Mouse Pad, 13 Colors Led Light RGB PC Large Gaming Desk Mat is the most affordable pick here that still clears the capability floor for this category. This RGB gaming mouse pad offers 13 different light modes to choose from, allowing you to customize the lighting to match your gaming setup or mood. This extended computer mouse pad has a button to control the lighting.\n\nRGB Mousepad Led Mouse Pad covers similar ground, though micro-textured cloth surface, extremely precise mouse control, smooth movement is what tips the choice one way or the other.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "13 Light modes",
@@ -411,7 +411,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NrQ4ZQpnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C494J22T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C494J22T",
     "description": "Gaming Laptop Mouse Pad, Sea Wave Big Mice Pads PC Keyboard Waterproof is a strong alternative worth comparing directly against the top pick. Plug and play, no driver required.\n\nRGB Mousepad Led Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "31.5 X 11.9 inches big mouse pad",

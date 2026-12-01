@@ -49,7 +49,7 @@ export const products: GuideProduct[] = [
     rating: "4.8",
     reviews: "1,430",
     imageUrl: "https://m.media-amazon.com/images/I/41Qjs1SwnfL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CDFTGTHC?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CDFTGTHC",
     description:
       "An X-frame with cross bars and a backboard keeps it rigid despite the compact size.\n\n7 inches wide and rated for 50 lbs total, it's small but sturdy, and its low profile doubles as an end table or nightstand rather than just being marketed that way.\n\n6\" profile fits the foot of a bed or sofa side.",
     specs: [
@@ -81,7 +81,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "2,632",
     imageUrl: "https://m.media-amazon.com/images/I/41XOY1tL9iL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0B6P3G41R?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0B6P3G41R",
     description:
       "The Homeiju carries the highest total weight capacity in this list at 220 lbs, an impressive figure for a bookshelf this compact, thanks to a genuine carbon steel frame reinforced with an X-wire and side tube. Rust-proof and scratch-resistant coatings help it hold up in busy households.\n\n56 inches tall, it keeps the same low, space-saving profile as our top pick while pushing capacity noticeably higher, making it the sturdiest small bookshelf in this entire list.",
     specs: [
@@ -113,7 +113,7 @@ export const products: GuideProduct[] = [
     rating: "4.4",
     reviews: "26,421",
     imageUrl: "https://m.media-amazon.com/images/I/415vIfh-KPL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B074NHRZQX?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B074NHRZQX",
     description:
       "FSC-certified composite wood is E1 certified for low emissions, and a closed back panel adds a bit of extra rigidity most open-back cube shelves lack. At just 13 lbs, it's light enough to move around easily, and its tiny footprint makes it the easiest pick here to squeeze into the tightest corner or a narrow gap between furniture.",
     specs: [
@@ -145,7 +145,7 @@ export const products: GuideProduct[] = [
     rating: "4.4",
     reviews: "26,980",
     imageUrl: "https://m.media-amazon.com/images/I/41rhhKsDC1L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B08XX3XYBB?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B08XX3XYBB",
     description:
       "FSC-certified composite wood forms 3 open shelves backed by a solid panel, rated for 80 lbs total.\n\n7 inches across, it sits nicely under a window or along a low wall in a small room, offering more shelf surface area than the narrower LUDER pick while keeping the same compact height.\n\n5\" profile fits under a window.",
     specs: [
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "508",
     imageUrl: "https://m.media-amazon.com/images/I/41lZ7UpCqQL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0F47V5VCW?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0F47V5VCW",
     description:
       "The HOOBRO stands out with 3 different installation methods, giving you more flexibility in how it fits your space than any other small bookshelf in this list. Engineered wood shelves on a metal frame carry a 40 lb per-shelf rating, the highest per-shelf capacity among small bookshelves here, and a back panel adds stability. An anti-tip kit and adjustable feet come standard, and assembly is quick thanks to the straightforward frame design, all point.",
     specs: [
@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     rating: "4.4",
     reviews: "3,341",
     imageUrl: "https://m.media-amazon.com/images/I/416JTTfKnzL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CB3BJYX6?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CB3BJYX6",
     description:
       "6 inches deep, delivering more storage per square foot than any other pick in this list. Engineered wood and metal construction is backed by a backboard for stability, and the drawer gives you a spot for smaller items you'd rather keep hidden.\n\n46 lbs, it's easy to move if you need to rearrange, and rated for 30 lbs per shelf, 150 lbs total, it handles a genuine mix of books and decor across its 5 tiers.\n\nMost storage per square foot in this list.",
     specs: [
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "2,846",
     imageUrl: "https://m.media-amazon.com/images/I/41Ed-X-hfmL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0C88XTSMM?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0C88XTSMM",
     description:
       "9 inches wide, a tree-style design with 6 open tiers plus 2 joinable cabinets built right in. That sliver of a footprint makes it uniquely suited to tucking behind a sofa, beside a bed, or into a gap most other bookshelves couldn't fit.\n\nMDF construction includes a backboard for stability and an anti-tip kit for wall anchoring, and despite the narrow build it still manages to fit 6 tiers plus enclosed drawer storage in a single unit.\n\n6 tiers plus 2 drawers in a tiny footprint.",
     specs: [
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     rating: "4.5",
     reviews: "633",
     imageUrl: "https://m.media-amazon.com/images/I/417aNG95H8L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DQTL7Z2P?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DQTL7Z2P",
     description:
       "The Casaottima is the only pick in this list with built-in lighting, offering 16-plus RGB color options through an adjustable switch, turning it into a genuine decor accent rather than just storage. 1 inches deep, the thinnest depth in this list, it slides neatly behind a sofa or beside a cabinet without protruding into the room.\n\nEngineered wood and metal construction includes an anti-tip kit and non-slip pads, and the vintage-toned finish pairs well with the ambient glow of the LEDs for a standout look in a living room or bedroom.",
     specs: [

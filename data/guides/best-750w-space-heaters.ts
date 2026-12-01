@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/317T4cCpG9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005Q1APZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005Q1APZS",
     "description": "Lasko MyHeat Personal Space Heater is the strongest all-around choice here. At 200-watts and 682 btus, this low wattage mini space heater is ideal for use under the desk to keep your feet and legs warm. At 6 inches tall with a 4” x 4” footprint, this cute, small electric heater takes up minimal desktop space and is intended to heat up your immediate space at home or the office.\n\nGiveBest Portable Electric Space Heaters for Indoor Use is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Keeps you warm at work",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51D-ToD0J4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XRQ7GHJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XRQ7GHJ",
     "description": "GiveBest Portable Electric Space Heaters for Indoor Use is a strong alternative worth comparing directly against the top pick. 2 In 1 heater fan: this ceramic heater provides two heat levels, 1500w or 750w and one cool air fan, you can use it both for winter and summer. These heaters are made of flame retardant material avoiding any fire hazard.\n\nHeld up against Lasko MyHeat Personal Space Heater, both cover the basics equally well, what actually separates them is upgrade ABS material applied, which is more flame-retardant.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "2 In 1 heater fan",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C42R96QEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8361KZG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8361KZG",
     "description": "Performance Tool W5011 250W Personal Space Heater is a strong alternative worth comparing directly against the top pick.\n\nSet next to Lasko MyHeat Personal Space Heater, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "250-Watt personal space heater"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51swBXVNTRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJRJJHTH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJRJJHTH",
     "description": "Lerat Mini Space Heater is a low-cost pick that doesn't skip the essentials. 75\", this mini space heater is engineered for tight personal spaces. 30Db whisper-quiet operation: enjoy a warm environment without the noise.\n\nLasko MyHeat Personal Space Heater covers similar ground, though your safety is our top priority is what tips the choice one way or the other.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Space-saving design for desk",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vedQRvSEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG8DX1J1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG8DX1J1",
     "description": "ASNUG Space Heater is a strong alternative worth comparing directly against the top pick. This space heater for indoor use is designed with a silent mode and energy efficiency, operating with minimal noise to ensure it doesn’t disturb your rest, making it ideal for the bedroom. Our small space heater is crafted from high-temperature resistant, flame-retardant materials.\n\nHeld up against Lasko MyHeat Personal Space Heater, both cover the basics equally well, what actually separates them is just press to start or stop.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Efficient & quiet heating",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Rj3FcklyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5XBP782?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5XBP782",
     "description": "Lasko 400W MyHeat Mini Personal Ceramic Space Heater is a strong alternative worth comparing directly against the top pick. This personal space heater uses only 400 watts of power so you can conserve energy while keeping warm. Heat you, not the room with this personal eclectic heater.\n\nAgainst Lasko MyHeat Personal Space Heater, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Energy efficient",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dlmaYuoxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB97CFF1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB97CFF1",
     "description": "Brightown 800W Plug in Heater with Remote is a strong alternative worth comparing directly against the top pick. 180° Rotating plug design : brightown plug in heater features a unique 180° rotating plug design for flexible positioning around any standard wall outlet, whether upright or inverted. Energy-saving 800w low wattage: the plug in heater efficiently heats up to 100 sq ft rooms using only 800 watts.\n\nHeld up against Lasko MyHeat Personal Space Heater, both cover the basics equally well, what actually separates them is quickly warms small spaces effectively and quietly (under 40 DB).\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "180° Rotating plug design : brightown plug in heater",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318vRkbxPUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009L40S0S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B009L40S0S",
     "description": "NewAir Portable Space Heater for Indoor Use is the top-tier pick in this comparison. Slim, space-saving design for any room - this portable space heater for indoor use delivers targeted warmth where you need it most. Whisper-quiet, fan-free heat for focused work - unlike noisy fan heaters, this quiet desk heater uses advanced diathermic oil technology for silent, even heat.\n\nEnergy efficient heating that saves money - cut down on energy costs without sacrificing warmth, which is the main thing that distinguishes this pick from Lasko MyHeat Personal Space Heater.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Slim, space-saving design for any room - this portable",

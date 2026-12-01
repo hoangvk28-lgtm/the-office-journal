@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 551 Amazon ratings",
     "reviews": "551 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418wmGky6tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078JXC9X8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078JXC9X8",
     "description": "It leads this comparison on the strength of its balance between price and disclosed capacity, and it's worth weighing directly against the VIVO Universal UPS before deciding.\n\nOn the other side, Universal sizing may need verification against unusually narrow or wide towers.",
     "specs": [
       "Complete solution: steel bracket plus adjustable strap",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 190 Amazon ratings",
     "reviews": "190 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Oai8VYjuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DDK44TY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DDK44TY",
     "description": "\\n\\nThis bracket's adjustable design accommodates the notably different proportions of a mini ITX or SFF build versus a full tower, verify your specific device's dimensions against the listed adjustable range before assuming universal compatibility extends to every device shape.\n\nSet against the VIVO Under, the tradeoff here comes down to price versus disclosed weight capacity, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Higher price than the basic strap-and-bracket pick.",
     "specs": [
       "Universal bracket for UPS, mini PC, PS5",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 55 Amazon ratings",
     "reviews": "55 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yEZ7bQp4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD9XCYM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD9XCYM7",
     "description": "3 inches) targets specifically the flatter, compact form factor of devices like the Mac mini rather than a taller tower, this metal CPU holder's positioning template is a useful inclusion for precise installation.\n\nRelative to the VIVO Universal UPS, this pick leans toward a different priority, whether that's a higher capacity rating, a lower price, or a mounting method suited to a different install situation.\n\nOn the other side, Requires drilling since screws are included as the attachment method.",
     "specs": [
       "5-level height adjustable, 1.8-3.3 inches",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 38 Amazon ratings",
     "reviews": "38 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41d9ePK-7vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V",
     "description": "\\n\\nExplicitly compatible with NUC-style computers, thin clients, Wi-Fi routers, and cable boxes beyond just a Mac mini, this bracket's broad small-device compatibility list is worth checking against your exact device dimensions since 'small CPU' compatibility varies meaningfully by exact model.\n\nCompared with the Under Desk Mini PC Mount Bracket, 5 above, this pick trades some of that pick's proven track record for a different balance of price and capacity, worth weighing against your own priorities.",
     "specs": [
       "VESA, under-desk, and wall mount compatible",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 8 Amazon ratings",
     "reviews": "8 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41clyyUZ2lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZW651J5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZW651J5",
     "description": "Set against the Adjustable Thin Client Mini PC Mount Bracket, the tradeoff here comes down to price versus disclosed weight capacity, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "6-level height adjustable, 1.8-3.3 inches",

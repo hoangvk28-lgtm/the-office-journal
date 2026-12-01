@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VNZjRAQ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX",
     "description": "41 pounds, the H640P is built specifically to travel between home, work, and class without weighing down a bag. The battery-free PW100 stylus delivers 8192 pressure levels with side buttons that switch between pen and eraser instantly.\n\nLeft-handed support is built in, making this a flexible first tablet for signing documents, note-taking, or entry-level digital art.",
     "specs": [
       "6x4in active area, 8192 pressure levels",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hEzYb5kkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FTE9HS2",
     "description": "25 inch working area gives real room to work in, and the battery-free PW100 stylus supports plus-or-minus 60 degrees of tilt for genuine shading gestures, not just line weight. Twelve programmable press keys plus sixteen soft keys is an unusually deep shortcut set for this price tier.\n\nThe symmetrical design supports left-handed use via a 180-degree driver rotation, and phones connect over OTG (though iPhone/iPad are not supported, and Samsung Galaxy S-series cursor display has a known limitation). Compatible with Windows, macOS, Android, and Linux via Xorg specifically, not Wayland.",
     "specs": [
       "10x6.25in area, 12+16 hot keys",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dn+tXWiIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RXZC12J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RXZC12J",
     "description": "6-inch full-laminated screen pairs with 120% SRGB (92% AdobeRGB) color gamut and a 1000:1 contrast ratio, sharper shadow detail than budget pen displays. Six express keys plus a touch bar cover zoom, brush size, and other shortcuts without reaching for a keyboard.\n\nThe adjustable ST200 stand moves between 20 and 60 degrees, a real ergonomic range for extended sessions. The battery-free stylus delivers 60-degree tilt recognition with lag-free tracking, and a single 3-in-1 USB-C cable carries HDMI signal for a cleaner desk setup.",
     "specs": [
       "15.6in screen, 120% SRGB, 1000:1 contrast",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IiG1s0SSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31",
     "description": "0 brings genuine 16,384 pressure sensitivity with 2g initial activation force, and the thin nib with tilt auto-alignment specifically targets reduced parallax versus older Huion generations. 0 with nano-etching cuts glare and image noise while keeping the paper-textured surface intact.\n\n709 and 90% Adobe RGB. 7mm profile, it's portable despite the screen.",
     "specs": [
       "16,384 pressure levels, ΔE<1.5 factory calibrated",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tPtD8qqAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D813G71Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D813G71Q",
     "description": "0 stylus with 16,384 pressure levels and 2g initial activation force. 5 factory calibration with a certificate included.\n\nThe ST300 adjustable stand ships in the box, letting you work at multiple angles rather than buying a stand separately. Five programmable shortcut keys and dual dial buttons handle workflow control, and the single USB-C cable keeps the desk setup clean.",
     "specs": [
       "13.3in screen, 16,384 pressure levels",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jrCEMdx2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F13L4PHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F13L4PHQ",
     "description": "95-inch FHD+ (1920x1200) screen at 207 PPI with a 90Hz refresh rate, a real upgrade over the 60Hz standard on most tablets. Full-lamination and nano-etched anti-fingerprint coating minimize parallax and glare together.\n\nThe H-Pencil uses Huion's line-drawing algorithms to prevent offset, delivering 4096 pressure levels and 60-degree tilt. An 8-core CPU, 8GB RAM, and 128GB storage (expandable to 1TB) handle multitasking, backed by an 8000mAh battery and dual cameras. Clip Studio Paint and ibisPaint X ship pre-installed with up to three months of free membership.",
     "specs": [
       "10.95in FHD+, 90Hz refresh rate",

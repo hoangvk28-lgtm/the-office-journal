@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FzRhDebOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2BTT3DX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2BTT3DX",
     "description": "Behringer XENYX 802S Premium Analog 8-Input Mixer with USB Streaming Interface is the top pick in this comparison. Analog mixing and equalization for pure sound. Direct mixing of PC/gaming sounds into the streaming output.\n\nHeld up against Behringer Xenyx 1202SFX 12-channel Analog Streaming Mixer, both cover the basics equally well, what actually separates them is ultra-low noise analog mixer for streaming, podcasting and recording.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Analog mixing and equalization for pure sound",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rzzrvD9YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBX1JGB1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBX1JGB1",
     "description": "Behringer Xenyx 1202SFX 12-channel Analog Streaming Mixer is a strong alternative worth comparing directly against the top pick. 12-channel analog mixer with 4 mic preamps.\n\nSet next to Behringer XENYX 802S Premium Analog 8-Input Mixer with USB Streaming Interface, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "12-channel analog mixer with 4 mic preamps",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eXxfivkfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0039PPW60?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0039PPW60",
     "description": "Behringer XENYX X1204USB Premium 12-Input 2/2-Bus Mixer with XENYX Mic Preamps is a strong alternative worth comparing directly against the top pick. Premium ultra-low noise, high headroom analog mixer. 4 state-of-the-art xenyx, phantom-powered mic preamps comparable to stand-alone boutique preamps.\n\nSide by side with Behringer XENYX 802S Premium Analog 8-Input Mixer with USB Streaming Interface, the real difference worth noting is 4 studio-grade compressors with super-easy \"one-knob\" functionality and control LED for professional vocal and instrumental sound.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Premium ultra-low noise, high headroom analog mixer",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XmkniIfvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBWZWNBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBWZWNBM",
     "description": "Behringer Xenyx 1002SFX 10-channel Analog Streaming Mixer is a strong alternative worth comparing directly against the top pick. 10-channel analog mixer with 2 mic preamps.\n\nBehringer XENYX 802S Premium Analog 8-Input Mixer with USB Streaming Interface is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "10-channel analog mixer with 2 mic preamps",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dd3J2H7wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00871VO5Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00871VO5Y",
     "description": "Behringer XENYX 1204USB Premium 12-Input 2/2-Bus Mixer with XENYX Mic Preamps is a strong alternative worth comparing directly against the top pick. Premium ultra-low noise, high headroom analog mixer. Neo-classic \"british\" 3-band eqs for warm and musical sound.\n\nBehringer XENYX 802S Premium Analog 8-Input Mixer with USB Streaming Interface is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Premium ultra-low noise, high headroom analog mixer",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510LXSPmLhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091FY5Z3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091FY5Z3T",
     "description": "Behringer XENYX 502S Premium Analog 5-Input Mixer with USB Streaming Interface is the most affordable pick here that still clears the capability floor for this category. Ultra-low noise analog mixer for streaming, podcasting and recording. Award winning xenyx microphone preamp for warm and musical sound.\n\nBehringer XENYX 802S Premium Analog 8-Input Mixer with USB Streaming Interface lands in a similar spot overall, but the deciding factor between the two is stereo USB audio interface to connect your computer or mobile device.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Ultra-low noise analog mixer for streaming, podcasting",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bCLqacPiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NDBQM5W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NDBQM5W",
     "description": "Behringer FLOW 8 8-Input Digital Mixer with Bluetooth Audio and App Control is a strong alternative worth comparing directly against the top pick. Ultra-low noise, high headroom digital mixer with wireless remote control. Flow app for bluetooth remote control from ios/android mobile phones or tablets.\n\n60 mm channel faders and master rotary control with LED collar, a detail worth checking closely before choosing between this and Behringer XENYX 802S Premium Analog 8-Input Mixer with USB Streaming Interface.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Ultra-low noise, high headroom digital mixer",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NHiILJyjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01JMYNDN0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01JMYNDN0",
     "description": "Behringer X AIR XR18 18-Channel is the priciest pick in this lineup. Ipad/android tablet controlled 18-input digital mixer for studio and live application. 16 award-winning midas-designed, fully programmable mic preamps for audiophile sound quality.\n\nBehringer XENYX 802S Premium Analog 8-Input Mixer with USB Streaming Interface covers similar ground, though built-in tri-mode wi-fi router for direct operation-no need for external routers is what tips the choice one way or the other.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Ipad/android tablet controlled 18-input digital mixer",

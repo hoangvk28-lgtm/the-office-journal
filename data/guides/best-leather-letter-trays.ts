@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uXBIGREJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFX5L7Q9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFX5L7Q9",
     "description": "Leather Letter Tray is the top pick in this comparison. Drawer- covered by high quality PU leather, interior is exquisite and soft flannel+mdf, very sturdy and with delicate stitching, nice texture, dustproof, moistureproof and durable. Front-loading with curved opening for easy access, the document holder is more elegant than a wire or plastic item and show off your fashions style.\n\n4 inches each is what tips the choice one way or the other.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Drawer- covered by high quality PU leather",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512SDs3CAAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079LG1GRC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079LG1GRC",
     "description": "3 Tier Leather Magazine File Holder is a strong alternative worth comparing directly against the top pick. Sturdy structure, metal screws fixed support. We provide all the tools for assembly, including screws, screwdrivers and installation drawings, you can complete assembly easily.\n\nLeather Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "High quality",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41awYhp7CyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0012G85HG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0012G85HG",
     "description": "DACASSO Leather Desktop Letter Tray is the top-tier pick in this comparison. Our expertly crafted letter holder features a top-grain leather accent to add professional style to your work space. The bottom of each of our desk accessories and workplace organizers is lined with a protective velveteen backing to ensure the surface of your desk stays scratch and scuff free.\n\n125, a detail worth checking closely before choosing between this and Leather Letter Tray.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Luxury addition to the office settings",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oQ--eweZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C49TJHN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C49TJHN4",
     "description": "XNONE Leather Desk Organizer, 2-Tier Stackable Letter Tray Holder, Office is a strong alternative worth comparing directly against the top pick. 2-Layer office letter holder file cabinet organizerdesign, which can be disassembled and assembled, and has a large space. The letter sorting machine can easily organize your office supplies, printer paper, notebooks, magazines, and documents.\n\n6 inches, a detail worth checking closely before choosing between this and Leather Letter Tray.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "well suited design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OKpY1NQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG85FZMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG85FZMK",
     "description": "RHCSZ PU Leather Letter Tray is a low-cost pick that doesn't skip the essentials. The document tray is made of high-quality artificial faux leather and lined with high-quality flannel, internal structure is mdf, sturdy and anti-slip, easy to care.\n\nLeather Letter Tray lands in a similar spot overall, but the deciding factor between the two is focus on solid leather office furniture and home organizer for 20 years.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Suitable size",

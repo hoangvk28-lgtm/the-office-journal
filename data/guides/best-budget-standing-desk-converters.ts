@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eh8j3wCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3",
     "description": "On price, it comes in below FITUEYES Height Adjustable Standing Desk 32 Inch Wide Sit to Stand Converter, which is worth weighing if cost is your deciding factor between the two.\n\n6 rating at a low price. On the other side, Compact platform, limited for multi-monitor setups.",
     "specs": [
       "26 inch platform"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,412",
     "imageUrl": "https://m.media-amazon.com/images/I/51Z4mzo+NKS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B",
     "description": "A larger 32 inch platform than the top pick, still at a genuinely affordable price with a solid review base.\n\nOne spot below VIVO Black 26 in Standing Desk Converter in this ranking, it costs more than VIVO Black 26 in Standing Desk Converter. The compromise here is straightforward: Smaller review base than the VIVO top pick. What you gain in return: Larger platform than the compact top pick, still affordable. Whether that trade is worth it depends on which side matters more for your setup.\n\nWorth knowing before you decide: Larger platform than the compact top pick, still affordable. On the other side, Smaller review base than the VIVO top pick. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "32 inch platform"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "224",
     "imageUrl": "https://m.media-amazon.com/images/I/41e-fWH+dQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0747733JH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0747733JH",
     "description": "On the other side, Highest price and lowest review count in this comparison.",
     "specs": [
       "Compact platform, gas-spring lift"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "381",
     "imageUrl": "https://m.media-amazon.com/images/I/41e-fWH+dQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0765BQ7RN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0765BQ7RN",
     "description": "Budget pick, with a better rating, though current price wasn't confirmed in our data.\n\nCompact Standing Desk Riser, it's priced lower than Mount-It! The real tradeoff against that pick: Current price not confirmed, verify on listing.\n\nOn the other side, Current price not confirmed, verify on listing.",
     "specs": [
       "Compact design, gas-spring lift"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "715",
     "imageUrl": "https://m.media-amazon.com/images/I/41pKou67Z0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B44LD4S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B44LD4S",
     "description": "Standing Desk Converter in this ranking, pricing between it and Mount-It! Standing Desk Converter isn't directly comparable here.\n\nOn the other side, Only fits desks with a genuine corner return.",
     "specs": [
       "38 inch corner platform"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "64",
     "imageUrl": "https://m.media-amazon.com/images/I/41r8Q+lVJdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1CGBX89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1CGBX89",
     "description": "1 rating threshold, a small compact platform.",
     "specs": [
       "24 x 14 inch platform"

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51txJS9PS7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2DGR5RN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2DGR5RN",
     "description": "EAQ Custom Business Card Holder Personalized Leather Business Card Holder is the top pick in this comparison. Custom business card holder features a classical design with an exterior made of PU leather and a stainless steel frame. Unisex, lightweight design makes it easy to carry in your pocket or purse.\n\nThe gap between this and HJX Custom Business Card Holder for Desk isn't in the essentials, it shows up in suitable for business people, a nice way to display business cards and extraordinary style.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Custom business card holder features a classical design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4135V8MM0IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKFJF8H4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKFJF8H4",
     "description": "HJX Custom Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. You can personalize the name and text of your career information in front of the business card holder;you can also customize the logo or choose patterns with text by yourself. The wooden business card display is crafted with quality walnut and beech wood and metal materials;the meticulous craftsmanship and elegant finish make it a reliable choice for everyday use.\n\nEAQ Custom Business Card Holder Personalized Leather Business Card Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Wood and metal material",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41601upR0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D94LG5XK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D94LG5XK",
     "description": "Newppy Personalized Business Card Holder, Custom Business Card Holder is a strong alternative worth comparing directly against the top pick. Crafted with a high-quality PU leather exterior and a durable stainless steel interior, offering a professional appearance with enhanced protection and long-lasting use.\n\nEAQ Custom Business Card Holder Personalized Leather Business Card Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Stainless steel& PU leather"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KfxC+N2zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0078LKOPA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0078LKOPA",
     "description": "Executive Gift Shoppe is the top-tier pick in this comparison. This card case would be well suited to professionals looking to make a sophisticated impression with their business cards. Made from polished silver chrome, offering a shiny, professional appearance with durability.\n\nAgainst EAQ Custom Business Card Holder Personalized Leather Business Card Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Card case would be well suited to professionals looking",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XUW+6POKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F1X78P2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F1X78P2",
     "description": "Padike Business Card Holder/ Case Professional PU Leather & Stainless Steel is a strong alternative worth comparing directly against the top pick. Business card holder is made of high quality PU leather and stainless steel. Lightweight, high quality, elegant design.\n\nAgainst EAQ Custom Business Card Holder Personalized Leather Business Card Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Business card holder is made of high quality PU leather and stainless steel",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-b7NgdvAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6DBWZNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6DBWZNZ",
     "description": "Yakify Custom Business Card Holder Personalized Leather Business Card Case is a strong alternative worth comparing directly against the top pick. Crafted from high-quality leather and reinforced with stitched edges, these holders offer an exquisite appearance and durability. Stylish and lightweight, this card holder easily fits in any pocket or bag.\n\nEAQ Custom Business Card Holder Personalized Leather Business Card Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Custom business card holder",

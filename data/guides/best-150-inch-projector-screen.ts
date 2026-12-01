@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tgyGfPVzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z35TJRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z35TJRJ",
     "description": "AAJK 150inch Outdoor Projector Screen Anti Crease Portable Movie Screen is the top pick in this comparison. Made from white, soft-touch material, our thickened, smooth projector screen is crease-free and nontransparent, delivering brighter colors. The unique projector screen is 150 inches in 16:9 screen format, 160° wide viewing angle, provides a 132\"×72\" viewing area.\n\nTOWOND Projector Screen and Stand covers similar ground, though the screen can be fastened easily with hooks, brackets, nails, double side tape from left to right, and the wall/mount pull down the white projector screen ties is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Movie screen fabric",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CXA9MeMCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F6KMWG1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F6KMWG1",
     "description": "TOWOND Projector Screen and Stand is a strong alternative worth comparing directly against the top pick.\n\nSet next to AAJK 150inch Outdoor Projector Screen Anti Crease Portable Movie Screen, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Projector screen with stand",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eXW8xBMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNKFRQF2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNKFRQF2",
     "description": "YODOLLA Projector Screen Motorized Auto Pull Down Screens(150'' 16:9 White) is a strong alternative worth comparing directly against the top pick. Please read the dimensions carefully and measure the size corresponding to the desired scene before confirming. 59lbs, it can be easily lifted and installed.\n\n2 gain, 3d/4K/1080p available, giving you a protagonist-like visual experience, which is the main thing that distinguishes this pick from AAJK 150inch Outdoor Projector Screen Anti Crease Portable Movie Screen.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Watch before buying",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51E4Q8HCuWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G636BN1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G636BN1V",
     "description": "150 Inch Projector Screen Motorized Electric Rising Projector Screen Black is a strong alternative worth comparing directly against the top pick. 150 inch: the 150 inch projector screen has a 16:9 aspect ratio. You can conveniently control the motorized projector screen's up and down movement from a distance using either wireless or wired control.\n\n4 layer anti-wrinkle fabric: the retractable projector screen is made of a premium polyester fabric that consists of four layers, which is the main thing that distinguishes this pick from AAJK 150inch Outdoor Projector Screen Anti Crease Portable Movie Screen.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "150 inch: the 150 inch projector screen",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517OnkaA9wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0878RVTKX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0878RVTKX",
     "description": "Mdbebbron 150 inch Projection Screen 16:9 Foldable Anti-Crease Portable is the most affordable pick here that still clears the capability floor for this category. Compact one-piece, lightweight and folding design. Ideal choice for home theater movie, office, education, conference room presentation, public display, outdoor movie and more.\n\nMade with natural polyester fabric that the projection is sharper and brighter than most other projection screens, the projecor screen are thicken and smooth, no wrinkle when folded / crushed, which is the main thing that distinguishes this pick from AAJK 150inch Outdoor Projector Screen Anti Crease Portable Movie Screen.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Convenient to storage and carry",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wPn43BR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000BFW6RO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000BFW6RO",
     "description": "Elite Screens Manual Series is a strong alternative worth comparing directly against the top pick. *** not compatible with short-throw / ultra short-throw projectors ***.\n\nAAJK 150inch Outdoor Projector Screen Anti Crease Portable Movie Screen lands in a similar spot overall, but the deciding factor between the two is and greenguard gold certified for safe/clean indoor use.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Diagonal, 16:9 aspect ratio",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aaVmqwiPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00I4WRVVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00I4WRVVC",
     "description": "Silver Ticket Products STR Series 6 Piece Home Theater Fixed Frame 4K / 8K is the priciest pick in this lineup. 75\" wide) no option for legs or stands with this product. 1 gain white screen surface with an exceptionally wide viewing angle at 160 degrees with no resolution loss at any viewing angle.\n\nThe gap between this and AAJK 150inch Outdoor Projector Screen Anti Crease Portable Movie Screen isn't in the essentials, it shows up in 2 3/8\" heavy duty beveled aluminum frame wrapped in light-absorbing black velvet material for a beautifully crisp viewing image; enjoy beautiful movies, pictures, and games in full HD, 4K / 8k and active 3d.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Wall mounted fixed frame projection screen (overall",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kaEWHTy7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HFRKNZK4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HFRKNZK4",
     "description": "150 inch Projector Screen with Stand is a strong alternative worth comparing directly against the top pick. Custom ambient LED light design for immersive viewing: comes with customized surrounding LED light strips with soft and uniform lighting, which greatly upgrades the nighttime viewing atmosphere. Tool-free quick assembly & ultra-portable design: featured with a splicable integrated metal frame structure, this projector screen requires no extra tools or complicated installation steps.\n\nAgainst AAJK 150inch Outdoor Projector Screen Anti Crease Portable Movie Screen, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Reinforced windproof & stable overall structure",

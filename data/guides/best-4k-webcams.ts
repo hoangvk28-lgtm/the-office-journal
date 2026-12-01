@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31MO34WBGhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFJ4CRKD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFJ4CRKD",
     "description": "The MX Brio is built for collaboration and streaming with genuine 4K capture and auto light correction that adapts to a bright window or a dim home office. It's the most well-rounded pick here for anyone who actually records or streams in 4K rather than just taking 1080p video calls. Remember that most meeting platforms cap at 1080p regardless of the camera, so the 4K capability mainly shows up when you're recording locally or streaming to a platform that supports higher resolution. It includes a privacy shutter, an important feature that's easy to overlook when comparing specs.",
     "specs": [
       "True 4K UHD capture",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21JK5gzEnYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NBWWP79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NBWWP79",
     "description": "The Brio Ultra targets streamers and meeting hosts who want true 4K resolution without stepping up to the MX Brio's price. It captures well across a range of lighting conditions and works reliably with OBS and other streaming software.\n\nA 4K stream needs solid upload bandwidth to avoid the webcam auto-downscaling mid-stream, worth checking your connection before assuming you'll get full resolution output. Sharing a USB hub with an external SSD or capture card can also cause bandwidth conflicts that show up as dropped frames.\n\nReliable OBS and streaming software compatibility.",
     "specs": [
       "True 4K resolution",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41OnE1PPPbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJHZ92P6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJHZ92P6",
     "description": "The C960 brings a 4K CMOS sensor with PDAF autofocus and dual omnidirectional mics to a budget price point, well under half of most other 4K webcams in this list. It includes auto light correction and a 73 degree field of view for typical desk video calls.\n\nAt this price the sensor is smaller than the premium picks, so expect noticeably softer detail and weaker low-light performance than the Logitech or Razer options above, even though the resolution number matches. It's a reasonable entry point if you want to try 4K without committing to a premium price.",
     "specs": [
       "4K UHD CMOS sensor",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/413NnHzV0CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT6FFK4R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT6FFK4R",
     "description": "The Kiyo Pro Ultra is built around a large sensor, the spec that actually drives low-light performance and natural depth of field, more than resolution alone. It includes a built-in microphone and shutter, and DSLR-style manual controls for buyers who want to fine-tune exposure and focus themselves. It's the most expensive pick in this list, positioned for serious content creators and streamers rather than everyday video calls. Its large sensor is the clearest example in this guide of why sensor size deserves more attention than the resolution number alone. DSLR-style manual controls for serious content creators.",
     "specs": [
       "4K resolution with large sensor",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41fLjPsHwJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHWGNW4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHWGNW4P",
     "description": "The Facecam Pro supports true 4K at 60fps, a demanding spec for both the camera and your USB bandwidth, plus advanced light correction and DSLR-style controls. Buying it renewed brings a premium 4K60 webcam down from its full retail price.\n\n0 port without bandwidth-sharing devices, or the camera will auto-downscale mid-session. As with any renewed electronics, confirm the seller's return window before committing.\n\nDSLR-style controls for fine-tuned image quality.",
     "specs": [
       "True 4K60 resolution",
@@ -355,7 +355,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31hcqWMUPCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09C1BT8W3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09C1BT8W3",
     "description": "This renewed Logitech 4K Pro captures 4K at 30fps with autofocus, a 90 degree diagonal field of view, and RightLight 3 HDR for handling mixed lighting, all at a noticeably lower price than the newer MX Brio. Five times digital zoom adds some framing flexibility without moving the camera itself.\n\nAs with any renewed device, check the seller's return window before purchasing. This is a reasonable middle ground for buyers who want genuine 4K and HDR handling without the premium MX Brio or Kiyo Pro Ultra price tags.",
     "specs": [
       "4K resolution at 30fps",
@@ -386,7 +386,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/413c3lWANvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K986YLL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K986YLL",
     "description": "To be upfront, the C920S captures at 1080p, not 4K, and it's included here as an honest budget alternative because most video calls cap at 1080p by default anyway. If your actual use case is Zoom or Teams meetings rather than 4K recording or streaming, this camera delivers clear stereo audio and reliable 30fps video at a fraction of a true 4K webcam's price.\n\nIt includes a built-in privacy shutter and stereo microphones, and its long track record makes it a low-risk pick for anyone who realizes, after reading the specs above, that they don't actually need 4K.\n\n1080p is enough for the vast majority of video call platforms.",
     "specs": [
       "1080p resolution at 30fps",
@@ -417,7 +417,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31b9CoD+YcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086GHDRX4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086GHDRX4",
     "description": "This 4K webcam ships with a magnetic mount purpose-built for the Apple Pro Display XDR, avoiding the wobbly clip-on mounting that a heavier 4K webcam can suffer on a thin laptop lid or curved monitor edge. Genuine mounting stability matters more than most buyers expect once a camera has real weight to it.\n\nIf you don't own a Pro Display XDR, this magnetic mount won't attach the same way, so this pick is specifically for that display rather than a general-purpose 4K webcam. For Apple Pro Display XDR owners, it solves a mounting problem none of the clip-on picks in this list address.",
     "specs": [
       "4K resolution",

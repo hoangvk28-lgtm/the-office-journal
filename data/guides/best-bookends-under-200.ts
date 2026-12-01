@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411+cVtBzuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHC8Y59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHC8Y59",
     "description": "ENCIMART People Bookends Decorative Cute Metal Book Ends for Shelves is the strongest all-around choice here. Embrace the love for reading with our novelty bookends.\n\n3\" Metal Bookends is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Charming character decor",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413L0TQNVIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6W1411?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6W1411",
     "description": "3\" Metal Bookends is a strong alternative worth comparing directly against the top pick. 3\": our peacoblue bookends are crafted from high-quality sturdy cast iron with rust-resistant coating for long-lasting robustness. Our book ends for shelves desk office are design with anti-slip mat and round corner, it enhanced stability and increases safety, preventing any risk of cuts during use.\n\nSet next to ENCIMART People Bookends Decorative Cute Metal Book Ends for Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Heavy duty with size 5.3\"x4.3\"x7.3\": our peacoblue bookends",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XOP7vFKLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PFNQCPK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PFNQCPK",
     "description": "Yulejo 16 Pcs Clear Acrylic Book Ends for Shelves Heavy Duty L Shaped is a strong alternative worth comparing directly against the top pick.\n\nSet next to ENCIMART People Bookends Decorative Cute Metal Book Ends for Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Stable, smooth and flat",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410HrNhRMhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097F3X8BP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097F3X8BP",
     "description": "Nature's Decorations Natural Agate Bookends is a strong alternative worth comparing directly against the top pick. Geode bookends - enhance your bookshelf decor with these stunning natural natural agate book ends, fitted with non-slip grips they are designed to hold your books securely and add a touch of elegance to your home. Heavy duty bookends - our book ends are designed to hold books heavy duty, ensuring your even the most heavy books stay upright.\n\nENCIMART People Bookends Decorative Cute Metal Book Ends for Shelves is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Geode bookends - enhance your bookshelf decor with these stunning natural natural agate book ends",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Y7URq4dYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRCYN6JN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRCYN6JN",
     "description": "Kakizzy Book Ends for Shelves is a strong alternative worth comparing directly against the top pick. 7 Inches, good size and beautiful, so the kakizzy bird bookends can be used to decorate your bookshelf or desktop. 2 Pieces of standing big-eyed owl figures, cute and classic, can be used as modern home and office decor.\n\nSet next to ENCIMART People Bookends Decorative Cute Metal Book Ends for Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Resin",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51SzgHiEUjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5HF7BB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5HF7BB9",
     "description": "BOIHEGU 7 Inch Vintage Dragon Decorative Bookends Pair is a strong alternative worth comparing directly against the top pick. Inspired by classic western dragons, this pair features detailed scales, spread wings, sharp horns and expressive faces. Ideal for bookshelves, home libraries, office desks, study rooms, gaming rooms, bookstores and fantasy themed interiors.\n\nThe gap between this and ENCIMART People Bookends Decorative Cute Metal Book Ends for Shelves isn't in the essentials, it shows up in the vintage finish highlights carved scales, wings and decorative european style base patterns.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Inspired by classic western dragons",

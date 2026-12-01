@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Oez+b87iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXHBVZCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXHBVZCB",
     "description": "MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar is the top pick in this comparison. Dual USB ports with mfi-certified connectivity connect your computer and phone or ipad simultaneously. 56db dual XLR audio interface compatible with most condenser and dynamic microphones.\n\nBuilt for podcasters, streamers, and musician creators, a detail worth checking closely before choosing between this and MAONO G3 Gaming Audio Mixer with Map Any Audio Sources for PC Streaming.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Hybrid connectivity",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QPVRLcByL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSQVBFXP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSQVBFXP",
     "description": "MAONO G3 Gaming Audio Mixer with Map Any Audio Sources for PC Streaming is a strong alternative worth comparing directly against the top pick. Map any source to 4 faders: when you are in the middle of a match, live stream or audience interaction, fast audio adjustment matters more than deep menu diving. 3 submixes for different listeners: with three submixes, you can build separate audio experiences for yourself, your audience, and your teammates.\n\nHeld up against MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar, both cover the basics equally well, what actually separates them is XLR input for creator voice upgrades: with XLR input, 48v phantom power, up to 57 DB low-noise preamp, direct monitoring and ai noise reduction support.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "All-in-one PC streaming control",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51d8QP-91yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5",
     "description": "FIFINE Gaming Audio Mixer is a strong alternative worth comparing directly against the top pick. One XLR microphone input interface is set on the gaming audio mixer, which is great to up your audio quality with your XLR setup. Gaming audio mixer for one mic recording with smooth volume slider fader take your streaming recording to a whole new level with full pleasure.\n\nThe front mute and monitor buttons but not at the back, make it easier to get the audio interface use, a detail worth checking closely before choosing between this and MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "XLR mic input",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rSTkX28ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H36F7JM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H36F7JM7",
     "description": "MAONO G3 Gaming Audio Mixer with Map Any Audio Sources for PC Streaming is a strong alternative worth comparing directly against the top pick. Map any source to 4 faders: when you are in the middle of a match, live stream or audience interaction, fast audio adjustment matters more than deep menu diving. 3 submixes for different listeners: with three submixes, you can build separate audio experiences for yourself, your audience, and your teammates.\n\nThe gap between this and MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar isn't in the essentials, it shows up in XLR input for creator voice upgrades: with XLR input, 48v phantom power, up to 57 DB low-noise preamp, direct monitoring and ai noise reduction support.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "All-in-one PC streaming control",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21fOBX1SNYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG485C77?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG485C77",
     "description": "BEACN Studio (Dark) is the priciest pick in this lineup. Premium XLR to USB-C connection. On-board DSP including eq, compression, expander/gate, noise suppression, low frequency enhancement and more.\n\nSide by side with MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar, the real difference worth noting is quickly and easily manage where your audio comes from and goes to.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Microphone interface",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hZNFvXawL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJCBZ45Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJCBZ45Y",
     "description": "HyperX Audio Mixer is a strong alternative worth comparing directly against the top pick. Professional mixing with simple controls: the hyperx audio mixer gives you the ability to mix multiple audio inputs with intuitive controls that won’t interrupt the flow of your content. Capture accurate, low-noise recordings with the studio-level 24-bit/96khz bit depth and sampling rate.\n\nMAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar lands in a similar spot overall, but the deciding factor between the two is compatible with most XLR microphones: provides 48v of phantom power to support the hyperx procast and most XLR microphones.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Professional mixing with simple controls",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rDOJt4ekL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYYWJ45K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYYWJ45K",
     "description": "PUPGSIS Gaming Audio Mixer For Streaming is the most affordable pick here that still clears the capability floor for this category. This sound card is not compatible with 48v dynamic microphones or USB microphones. All-in-one audio interface for streaming, this mixer works as a complete audio hub for live streaming, podcasting, and gaming.\n\nSide by side with MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar, the real difference worth noting is effective noise cancellation, equipped with advanced noise reduction technology, the pupgsis mixer filters out background hum, fan noise, and other unwanted sounds.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Sound card is not compatible with 48v",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MYmHwdEtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX5BBYNN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX5BBYNN",
     "description": ", two matched condenser microphones capture warm, rich, and balanced audio simultaneously.\n\nBuilt-in follow singing (bgm) mode lets you hear the original track in your headphones while your audience only hears the accompaniment + your voice, which is the main thing that distinguishes this pick from MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "well suited dual microphone setup for two creators",

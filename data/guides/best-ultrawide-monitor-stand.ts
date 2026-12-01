@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "3,756",
     "imageUrl": "https://m.media-amazon.com/images/I/51oe+oiyh9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QWC568X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QWC568X",
     "description": "The WESTREE is the riser to choose for a heavy ultrawide: a 35.8 x 10.2-inch steel-and-wood platform rated for 150 lb, the highest capacity here, with room underneath for a keyboard.\n\nNo VESA mount is needed, and WESTREE says it assembles in about two minutes. A non-slip surface keeps the monitor's stand in place.\n\nHeight is fixed, and there is no tilt or rotation. Check that your monitor's stand fits within the 10.2-inch depth.",
     "specs": [
       "Platform: 35.8 x 10.2\"",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,588",
     "imageUrl": "https://m.media-amazon.com/images/I/41Hhe877YCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYCNPTQQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYCNPTQQ",
     "description": "The Across-Star is the lowest-priced option here and the only riser with adjustable length: its modular three-piece platform extends from 32 to 40 inches, so it can be sized to your desk and monitor.\n\nIt is metal and wood, rated for 80 lb, with storage space underneath, and needs no VESA mount.\n\nThe 80 lb rating is lower than the WESTREE's, though well above most single monitors, and height is fixed.",
     "specs": [
       "Length: adjustable, 32–40\"",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "5,275",
     "imageUrl": "https://m.media-amazon.com/images/I/311ibCGy9SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FE2BCR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FE2BCR8",
     "description": "The VIVO freestanding stand is for desks you cannot clamp to, such as rentals, glass tops or shared offices: it holds the monitor by its VESA mount on a weighted steel base.\n\nVIVO lists support for ultrawides up to 38 inches with VESA 75 or 100mm, 18 inches of lift, 360-degree rotation and 15 degrees of tilt either way.\n\nThe base takes desk space, and the listing does not state a weight limit, so check your monitor's weight against VIVO's full specifications.",
     "specs": [
       "Mount: freestanding base",
@@ -130,7 +130,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "20,268",
     "imageUrl": "https://m.media-amazon.com/images/I/31EFNd8CvRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BO42XK0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BO42XK0",
     "description": "The VIVO extra-tall mount is the pick for standing desks or tall users: its 39-inch pole is the tallest here, leaving room to position the screen high.\n\nIt supports ultrawides up to 38 inches and 22 lb, tilts 90 degrees either way and rotates 360 degrees, and mounts with a C-clamp or through a grommet. It is the most widely reviewed stand here.\n\nThe 22 lb limit rules out many heavier curved ultrawides, so check your panel's weight without its stand.",
     "specs": [
       "Pole: 39\"",
@@ -161,7 +161,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,642",
     "imageUrl": "https://m.media-amazon.com/images/I/413JaG+o7sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00DGTP57A?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00DGTP57A",
     "description": "The VIVO stacked stand is for a specific layout: two ultrawides, up to 34 inches each, one above the other, which saves desk width compared with two screens side by side.\n\nEach arm is rated for 22 lb on a 28.5-inch pole and tilts and rotates independently. It is steel and aluminum and mounts with a C-clamp or grommet.\n\nIt does not suit 49-inch screens, and the 22 lb per-arm limit rules out heavier panels.",
     "specs": [
       "Layout: two monitors stacked",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "121",
     "imageUrl": "https://m.media-amazon.com/images/I/4171Hc38M7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09B3LFDXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09B3LFDXJ",
     "description": "The OImaster is the riser to choose if you want more than a shelf: it has three height settings (16.5, 18.5 and 20.5 inches as listed), a built-in USB 3.0 hub and USB-C port, a storage drawer and a phone holder.\n\nIt is ABS and metal, rated for 50 to 55 lb, and folds flat for storage.\n\nIt has fewer buyer reviews than the other risers, its capacity is lower, and height adjusts only in fixed steps. Check whether its platform width suits a wide monitor stand.",
     "specs": [
       "Height settings: 3 (as listed)",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "406",
     "imageUrl": "https://m.media-amazon.com/images/I/419F+Cl-4lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ19YC9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ19YC9H",
     "description": "The HUANUO TitanLift is the only arm here rated for 49-inch super-ultrawides: HUANUO lists screens up to 49 inches and 44 lb, with an arm it says is 20 percent thicker and a base 30 percent wider than its standard model.\n\nHUANUO states it has been tested through 50,000 movement cycles and backs it with a five-year warranty, the longest here. It uses a dual C-clamp.\n\nIt is the most expensive option here at the time of writing, needs a VESA-compatible monitor and a desk edge the clamp can grip.",
     "specs": [
       "Screen size: up to 49\"",

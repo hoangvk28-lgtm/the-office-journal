@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OldV+I7IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DVCGX7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DVCGX7G",
     "description": "MROCO Ergonomic Mouse Pad with Gel Wrist Rest is the strongest all-around choice here. The ergonomic wrist rest contains soft gel to provide soothing comfort and effective support, helping reduce wrist strain and the risk of repetitive motion disorders. The premium lycra cloth surface provides a silky-smooth, comfortable feel for your wrist and hand while moving the mouse.\n\nAgainst EooCoo Ergonomic Mouse Pad with Wrist Rest, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Comfortable gel cushioning",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VfX7hyxyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085XRMSTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085XRMSTT",
     "description": "EooCoo Ergonomic Mouse Pad with Wrist Rest is a strong alternative worth comparing directly against the top pick. Mouse pad with wrist support made from memory foam to relieve the pressure and fatigue of the wrist. Texture is denser to make the pad track the mouse more accurately during working and gaming.\n\nMROCO Ergonomic Mouse Pad with Gel Wrist Rest is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Wrist rest",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pjQLa1-uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMK7FBWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMK7FBWP",
     "description": "JYWYBF Ergonomic Mouse Pad with Wrist Rest is the most affordable pick here that still clears the capability floor for this category. This is a wrist support mouse pad with a unique comfort gel padded cushion that moulds to the wrist for maximum comfort and support. The bottom of the computer mouse pad is made of non-slip PU material, even when operating the mouse in the most intense and frequent games, our ergonomic mouse pad can firmly grasp the desktop is not easy to slide.\n\nMROCO Ergonomic Mouse Pad with Gel Wrist Rest is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Effective relief of wrist strain",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Ki3TjK+kS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06X3W3TM4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06X3W3TM4",
     "description": "Amazon Basics Ergonomic Mouse Pad with Wrist Support for Pain Relief is a strong alternative worth comparing directly against the top pick. Black mouse pad with wrist rest features unique comfort gel-filled cushion that conforms to your wrists for maximum comfort and support during extended use. Excellent tracking surface provides smooth and precise mouse tracking for accurate cursor control and productivity.\n\nSet next to MROCO Ergonomic Mouse Pad with Gel Wrist Rest, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Ergonomic wrist support",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ckd3mm-yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCVVZ6CT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCVVZ6CT",
     "description": "MOSISO Wrist Rest Support for Mouse Pad& Keyboard Set is a strong alternative worth comparing directly against the top pick. This mouse pad with wrist rest is ergonomically designed with breathable neoprene cloth and silicone lining.\n\nWeighing this against MROCO Ergonomic Mouse Pad with Gel Wrist Rest, non-slip base can firmly grasp the desk to prevent sliding or any unintentional movement ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Dimension of keyboard wrist rest",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31g34q6FfML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3RDFHZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3RDFHZH",
     "description": "DEMON CHEST ErgoComfort Gel Wrist Rest Mouse Pad-Ergonomic Office Mousepad is a strong alternative worth comparing directly against the top pick. Enhanced ergonomic support experience unparalleled comfort with our ergocomfort gel wrist rest mouse pad, designed to conform precisely to the natural curve of your wrist and hand for optimal ergonomics. Superior glide surface our mouse pad features a - premium lycra surface -, renowned for its smooth, low-friction characteristics that ensure - seamless and precise - mouse movements.\n\nSet next to MROCO Ergonomic Mouse Pad with Gel Wrist Rest, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Enhanced ergonomic support experience unparalleled comfort with our ergocomfort",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418wFWI7+jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YW5GFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YW5GFN",
     "description": "ZapDesk Ergonomic Mouse Pad with Wrist Rest is a strong alternative worth comparing directly against the top pick. This mouse pad with wrist rest features a contoured wrist cushion designed to follow the natural curve of your wrist. The supportive gel cushion gently conforms to your wrist and returns to its original shape after use.\n\nSet next to MROCO Ergonomic Mouse Pad with Gel Wrist Rest, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Soft gel cushion",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31u+N5RopyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK4GRHXM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK4GRHXM",
     "description": "ErgoComfort Gel Wrist Rest Mouse Pad-Ergonomic Office Mousepad with Wrist is the top-tier pick in this comparison. Enhanced ergonomic support experience unparalleled comfort with our ergocomfort gel wrist rest mouse pad, designed to conform precisely to the natural curve of your wrist and hand for optimal ergonomics. Superior glide surface our mouse pad features a - premium lycra surface -, renowned for its smooth, low-friction characteristics that ensure - seamless and precise - mouse movements.\n\nAgainst MROCO Ergonomic Mouse Pad with Gel Wrist Rest, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Enhanced ergonomic support experience unparalleled comfort with our ergocomfort",

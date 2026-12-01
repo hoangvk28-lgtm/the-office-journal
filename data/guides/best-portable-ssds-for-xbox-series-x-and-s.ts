@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 30,738 Amazon ratings",
     "reviews": "30,738 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316Its027kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BJYXMDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BJYXMDW",
     "description": "0 for one main reason. Officially Microsoft-licensed for guaranteed compatibility. 0, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires Xbox's proprietary expansion slot.",
     "specs": [
       "Microsoft-licensed NVMe expansion card",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 20,657 Amazon ratings",
     "reviews": "20,657 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31+UCQHBazL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Y1Q2KSZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Y1Q2KSZ",
     "description": "0 drive is appropriate for storing and backing up games rather than direct current-gen play.\n\nOn the other side, Slower than the proprietary NVMe expansion card option.",
     "specs": [
       "USB 3.0 external drive",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 1,598 Amazon ratings",
     "reviews": "1,598 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31szhVvwXYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZRD38D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZRD38D8",
     "description": "A cross-platform drive compatible with both Xbox and PlayStation, appropriate for a household with both consoles rather than an Xbox-exclusive purchase.\n\nOn the other side, No Quick Resume like the proprietary expansion card.",
     "specs": [
       "Up to 2,000MB/s",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 8,952 Amazon ratings",
     "reviews": "8,952 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414q6k88+IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08F1VVBL9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08F1VVBL9",
     "description": "The real tradeoff against that pick: Highest price among USB drives in this guide.\n\nOn the other side, Encryption overhead may modestly affect real-world transfer speed.",
     "specs": [
       "Password protection with hardware encryption",

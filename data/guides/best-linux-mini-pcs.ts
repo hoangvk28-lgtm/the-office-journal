@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from Amazon ratings",
     "reviews": "608 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EVo3RKAZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D22PLNJZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D22PLNJZ",
     "description": "Explicitly marketed and positioned as a Linux mini PC, a reassuring signal that the manufacturer has considered Linux compatibility rather than treating it as an afterthought. Explicitly marketed as a Linux mini PC, a genuine compatibility signal. On value, which is worth weighing if cost is your deciding factor between the two. 5G LAN for networking and server workloads. On the other side, AMD chips can have less mature Linux driver support than Intel in some cases.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from Amazon ratings",
     "reviews": "1 rating",
     "imageUrl": "https://m.media-amazon.com/images/I/414OWV1GwbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNZGFNWV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNZGFNWV",
     "description": "Explicitly branded and sold as an Ubuntu Linux mini PC, appropriate for buyers specifically wanting Ubuntu pre-configured or well-supported hardware.\n\nOn the other side, Verify Secure Boot and firmware update behavior specifically.",
     "specs": [
       "Intel N100 (up to 3.4GHz)",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from Amazon ratings",
     "reviews": "3 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51F4SpyR+4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1V7B63Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1V7B63Z",
     "description": "5GbE LAN gives well-supported Linux networking, Intel's networking chipsets generally have mature, well-maintained Linux drivers.\n\nOn the other side, 256GB storage is modest for larger Linux server deployments.",
     "specs": [
       "Intel N150",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from Amazon ratings",
     "reviews": "2 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31lG2ExWmHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT77MR53?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT77MR53",
     "description": "Explicitly pre-installed with Proxmox, a Debian Linux-based virtualization platform, reassuring for buyers wanting proven Linux compatibility out of the box.\n\nOn the other side, Verify support and update cadence for the preinstalled software.",
     "specs": [
       "AMD Ryzen R2514, 4C/8T",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "632 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41HfTCupHML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2C2CDR4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2C2CDR4",
     "description": "A powerful Ryzen 9 7940HS appropriate for buyers wanting a demanding Linux workstation build for development or compute work.\n\nIo TK Node Mini PC.\n\nOn the other side, Higher price than the explicitly Linux-focused picks.",
     "specs": [
       "AMD Ryzen 9 7940HS",

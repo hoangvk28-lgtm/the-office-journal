@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CvOYsLlwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKBLCML1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKBLCML1",
     "description": "Vandebiao Desk Privacy Panel is the strongest all-around choice here. Blocks lines of sight across desks and monitors to separate individual workstations in home offices, open offices, coworking spaces, and study areas. Install the panel in either direction to place more coverage above or below the desktop.\n\nAttaches securely to compatible desk edges without drilling or permanent modifications, which is the main thing that distinguishes this pick from AceOrbit 3 Pcs Clamp-on Desk Divider.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Blocks lines of sight across desks and monitors to separate individual workstations in home offices",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JVuhdIqJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMKQZ9X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMKQZ9X",
     "description": "AceOrbit 3 Pcs Clamp-on Desk Divider is a strong alternative worth comparing directly against the top pick. 41 inches thick; they can be flexibly combined to cover multiple directions of the desk to create a private space. Just loosen a little screw, put in the desk privacy panel, tighten it, and then fix it to the edge of the table to complete the assembly!\n\nVandebiao Desk Privacy Panel is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Packaging details",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ff7hcQQYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHY5RBYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHY5RBYH",
     "description": "Tegeme 48\" Under Desk Privacy Panel Self Adhesive Desk Curtain Skirt is a low-cost pick that doesn't skip the essentials.\n\nSet next to Vandebiao Desk Privacy Panel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "All-in-one privacy cable organization",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wO7YI9JIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHPPV9J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHPPV9J",
     "description": "VIVO Gray Clamp-on 24 x 24 in Privacy Panel is the top-tier pick in this comparison. This 24” x 24” desk privacy panel is well suited to dividing open work areas and limiting distractions, allowing you to be with your coworkers while also enjoying your own space. A great way to increase productivity is to block unnecessary distractions, and this divider has you covered.\n\n4” in thickness) for a secure, yet flexible setup, which is the main thing that distinguishes this pick from Vandebiao Desk Privacy Panel.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Clamp-on/screw-in privacy panel",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tgZoW6BtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD7PZXJZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD7PZXJZ",
     "description": "Sturion Felt Desk Divider is a strong alternative worth comparing directly against the top pick. Improve desk privacy - create a more focused workspace with these felt desk privacy panels. Sound absorbing felt material - made from dense acoustic felt, these desk dividers help absorb surrounding noise and soften sound reflections.\n\nVandebiao Desk Privacy Panel is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Improve desk privacy - create a more focused workspace with these felt desk privacy panels",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OZhS5uhhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VB2V6VG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VB2V6VG",
     "description": "VIVO Black Clamp-on 60 inch Desk Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. Clamp-on 60\" desk skirt: provides the well suited layer of privacy to make your work area more comfortable throughout the work day. Keeps your work area clean and organized with two top slots in the screen to keep your computer cords evenly spaced and conveniently hidden.\n\nSet next to Vandebiao Desk Privacy Panel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Clamp-on 60\" desk skirt",

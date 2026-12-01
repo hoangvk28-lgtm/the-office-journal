@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vdWALzGXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4LZ1D63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4LZ1D63",
     "description": "Creality Laser Engraver Falcon T1 UV 5W earns its spot here for one clear reason: This is creality falcon t1 with 5w uv laser. Swap between five laser modules in seconds, no extra machines, no wasted workspace.\n\nAdd to that The creality t1 uv laser turns glass and crystal into your premium canvas. The 5w uv source handles nearly every material you can think of, especially the tricky ones: transparent acrylic, heat-sensitive plastics, fragile ceramics, glass, crystal, and more. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Is creality falcon t1 with 5w uv laser",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410eVkUNgXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5C321FC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5C321FC",
     "description": "Creality Falcon T1 5W UV Laser Engraver doesn't just check boxes. Control your projects via an intuitive touchscreen or mobile app, with built-in AI tools for auto-calibration, visual alignment, and real-time progress tracking. Smart camera- the falcon t1’s camera ensures what you see is what you engrave.\n\nBottom line: Fully enclosed, radiation-blocking design with class 1 laser safety certification for eye-safe operation in any workspace. Easier to use- the t1 is compatible with software such as falcon design space, lightburn, and grbl. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Control your projects via an intuitive touchscreen or mobile app,",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E9688ykjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSV2B8G4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSV2B8G4",
     "description": "XTool F2 Ultra UV Laser Engraver + RA3 Rotary earns its spot here for one clear reason: Xtool f2 ultra uv laser engraver machine delivers the simplest solution for 3d engraving inside glass and crystal with flawless results. The 5w uv laser source processes nearly all materials, specifically identifying transparent, heat-sensitive, and fragile ones, such as crystal, glass, acrylic, ceramics, plastic, and more.\n\nBottom line: Featuring a uv spot size smaller than 10μm, this laser engraving machine achieves micron-level accuracy that exceeds standard co2 lasers. F2 ultra uv portable laser engraver equipped with dual 48mp cameras for next-level auto-focus and alignment. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Xtool f2 ultra uv laser engraver machine delivers the simplest solution",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410MAX9SZKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFCM28G4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFCM28G4",
     "description": "874mw output power, fda, positioning it for uv for glass buyers specifically.\n\nLaser Source Power is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for uv for glass, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "200x200 dimensions",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TC3qYfAAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVJG6C6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVJG6C6Y",
     "description": "A1 Pro 12W Mini Laser Engraver with Camera, App Control, Portable Laser Engraver and Cutter and is built around hd camera, 4k precision, memory & offline, positioning it for uv for glass buyers specifically.\n\nSmart Software, AI-Powered & Free Carverall is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for uv for glass, though as with any equipment purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "HD Camera, 4K Precision, Memory & Offline",

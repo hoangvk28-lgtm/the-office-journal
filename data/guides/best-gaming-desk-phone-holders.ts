@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "80,616",
     "imageUrl": "https://m.media-amazon.com/images/I/31OR4pkm28L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F8S18D5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F8S18D5",
     "description": "This is a static folding stand, not an articulating arm, but its dual-folding aluminum hinge and low-profile footprint make it a good fit next to a gaming keyboard and mouse where desk space is tight. It has by far the highest review count in this comparison.\n\nThere is no gaming-specific feature here beyond the compact size, an honest tradeoff for the very low price and strong reliability track record.",
     "specs": [
       "Full aluminum folding stand",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "71,226",
     "imageUrl": "https://m.media-amazon.com/images/I/41O6vIuvY5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Z82895W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Z82895W",
     "description": "This is the only pick in this comparison explicitly marketed for gaming use, specifically dual compatibility with phones and the Nintendo Switch. It remains a static stand rather than an arm, holding the device at a fixed adjustable angle for tabletop-mode Switch gaming or mobile gaming on a desk.",
     "specs": [
       "Fixed stand, dual phone/Switch compatible",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "2,652",
     "imageUrl": "https://m.media-amazon.com/images/I/41MFNPQ2hAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP42G526?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP42G526",
     "description": "The cheapest pick in this comparison, this Lamicall stand rotates 360 degrees on its base, useful for switching between portrait and landscape viewing without repositioning the whole stand. It carries the highest star rating here, though with a much smaller review count than the top two picks.",
     "specs": [
       "360° rotating base",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "4,299",
     "imageUrl": "https://m.media-amazon.com/images/I/417vAC5YHAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLKRZYSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLKRZYSQ",
     "description": "Its metal base rotates for angle adjustment similar to the Lamicall pick.",
     "specs": [
       "Foldable, portable design",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "590",
     "imageUrl": "https://m.media-amazon.com/images/I/41xaBwnZk1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZTSXN5D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZTSXN5D",
     "description": "Honesty note: this is a novelty item shaped like a miniature gaming chair, and its actual holding capacity is limited to devices up to about 19cm tall, more suited to a Kindle or small phone than a large modern smartphone. It has the smallest review count of any pick here.\n\nWe include it only because it is the single gaming-themed product this research turned up, appropriate as a desk decoration and light-duty holder rather than a primary phone stand.",
     "specs": [
       "Miniature gaming-chair-shaped stand",

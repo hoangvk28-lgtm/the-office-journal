@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41shZ8VT4DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S7LM9KJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S7LM9KJ",
     "description": "OAPRIRE Acrylic Floating Wall Shelves White is the strongest all-around choice here. The white floating shelves are made of high-quality acrylic with sturdy double-sided tape that is very reliable to hold up to 8 pounds. A variety of combinations to achieve space expansion of various scenes, easy and undamaged placement of smart speaker, action figures, and other items.\n\nSet next to Command Display Ledges, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Professional quality",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41r8VC4ztPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06ZYH411W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06ZYH411W",
     "description": "Command Display Ledges is a low-cost pick that doesn't skip the essentials. 2 Display ledges, 8 medium strips; 1 display ledge holds 2 lbs. Dress up your blank walls with clean and simple ledges to display your small décor.\n\nHang mementos and more to personalize the living room, bedroom, kids room or office, which is the main thing that distinguishes this pick from OAPRIRE Acrylic Floating Wall Shelves White.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "2 Display ledges",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41udOCvzLzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CHC662D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CHC662D",
     "description": "MITIME Floating Wall Shelves is a strong alternative worth comparing directly against the top pick. These 3 pack floating shelves offer adequate space to help clear the clutters, organize and display collectibles, decor items, books, small plants, bottles, bathing products and more. We handcraft each rustic storage shelves from paulownia wood, with metallic wire brackets, so every set tells its own little story behind.\n\nYou can install simple traceless nails to fix the lighter items.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Functional and decorative shelves",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zmSBgNNzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHDM3WN7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHDM3WN7",
     "description": "HNVNER Adhesive Bathroom Shelves 2 Pack is a strong alternative worth comparing directly against the top pick. Bathroom shelves are made of high-quality space aluminum, which is durable, waterproof and rustproof, and has smooth edges that will not scratch items. Our bathroom shelves are made of high-quality space aluminum, which is waterproof, rust-proof and corrosion-resistant, making it ideal for humid environments such as bathroom kitchens.\n\nWeighing this against OAPRIRE Acrylic Floating Wall Shelves White, our floating shelves will be the well suited choice for you ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "High quality shower csddy",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uzEGP0HRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SBQRSH3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SBQRSH3",
     "description": "OAPRIRE Acrylic Floating Wall Shelves Black is a strong alternative worth comparing directly against the top pick. The floating shelves are made of high-quality acrylic with sturdy double-sided tape that is very reliable to hold up to 8 pounds. Transforms the wasted space on the wall into a spacious storage area, helps you to keep everything neatly organized within arms reach.\n\nOAPRIRE Acrylic Floating Wall Shelves White is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Professional quality",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Lp9zRqkbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094FPRBQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094FPRBQ6",
     "description": "7\") is a strong alternative worth comparing directly against the top pick. 5° upward angle keeps items steady and sag-free.\n\nSide by side with OAPRIRE Acrylic Floating Wall Shelves White, the real difference worth noting is bring farmhouse charm to unused wall areas above toilet, desks, fireplaces, or vanities.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Medium density fiberboard (mdf)",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pzw1zqhkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC2GK9TH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC2GK9TH",
     "description": "PAVSTINE Acrylic Wall Floating Shelves Set of 2 is the premium option here, positioned above the rest on price. The shelves are made of acrylic so you don't have to worry about rust and peeling paint.\n\nOAPRIRE Acrylic Floating Wall Shelves White lands in a similar spot overall, but the deciding factor between the two is the shelf is white in color and blends unobtrusively into all environments.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Shelves are made of acrylic so you don't have to worry about rust and peeling paint",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zIvqBrhuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BD4NL5WX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BD4NL5WX",
     "description": "Luium 9 Inch Acrylic Floating Shelf No Drill Adhesive Wall Shelf Set is a strong alternative worth comparing directly against the top pick. 0lb if installed by tapes. The mini shelf for wall is made of new acrylic material, which does not fade, yellowing or corroded.\n\nAgainst OAPRIRE Acrylic Floating Wall Shelves White, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Professional design",

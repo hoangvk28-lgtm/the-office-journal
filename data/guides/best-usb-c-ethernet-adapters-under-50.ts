@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dlards86L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082K62S48?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082K62S48",
     "description": "UGREEN USB C to Ethernet Adapter is the top pick in this comparison. USB-C meets 1000mbps ethernet in seconds：ugreen USB c to ethernet adapter supports fast speeds up to 1000mbps and is backward compatible with 100/10mbps network. Extend an ethernet port for your device：this ethernet to USB c adds a gigabit rj45 port to your device.\n\n1/8, macos, chrome os, and android.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "USB-C meets 1000mbps ethernet in seconds：ugreen USB c to ethernet",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZXf5Spt1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLY983XP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLY983XP",
     "description": "5Gb USB C to Ethernet Adapter Plug & Play for Laptop is a strong alternative worth comparing directly against the top pick. Simply plug the ethernet adapter into a USB-C or thunderbolt port on your laptop or ipad to get instant internet access.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "2.5 gbps ultra-fast ethernet speed: upgrade your laptops, ipads",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21mcicfhKHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HQBC678?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HQBC678",
     "description": "TP-Link USB C to Ethernet Adapter(UE300C) is a strong alternative worth comparing directly against the top pick. Instantly transform your laptop or tablet’s USB-C port into a reliable wired connection with a 10/100/1000 mbps rj45 ethernet port. 0 port and elevate your browsing experience to transfer files, play games, video chat, and stream HD videos seamlessly.\n\n6 inches, the ue300c slips easily into your laptop bag or pocket.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Instantly transform your laptop or tablet’s USB-C port into a",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HYwMDu-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY7T11DH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY7T11DH",
     "description": "5Gbps USB C to Ethernet Adapter is a strong alternative worth comparing directly against the top pick. 5 times faster than traditional gigabit network adapters. 0 and USB-C input ports, this all-in-one adapter effectively solves the core troubles of insufficient ethernet ports on ultra-thin laptops, desktops and tablets, without extra adapter.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Plugable USB-a&USB-C to ethernet adapter delivers up to 2.5gbps",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Jy+LR2lgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYSG85CF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYSG85CF",
     "description": "5Gb is a strong alternative worth comparing directly against the top pick. 5gbs USB ethernet adapter delivering up to 2500mbps wired networking. 5gbe data transmission with low power consumption and improved heat control.\n\nAgainst UGREEN USB C to Ethernet Adapter, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: designed for USB-C devices including macbook air, macbook pro, dell xps, ipad pro, ipad air and compatible laptops, tablets and phones.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Upgrade your USB-C laptop, tablet or phone with a 2.5gbs USB",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11g1HMNYHSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWPKWRS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWPKWRS4",
     "description": "5G Ethernet is a strong alternative worth comparing directly against the top pick. Network adapter enables quick and easy connections for efficient networking. USB-C adapter offers quick replacement for hassle-free connectivity.\n\nSet it next to UGREEN USB C to Ethernet Adapter and the two are closely matched on the fundamentals, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Network adapter enables quick and easy connections for efficient",
@@ -361,7 +361,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WgtcXJZYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW2TLQ8S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW2TLQ8S",
     "description": "UGREEN Revodok 6 in 1 USB C Hub Gigabit Ethernet Adapter with 4K HDMI is a strong alternative worth comparing directly against the top pick. Stable gigabit ethernet connection: USB c hub comes with gigabit rj45 ethernet port that supports 1000mbps with faster, more reliable connection, enjoy a smoother online gaming or working experience.\n\nAgainst UGREEN USB C to Ethernet Adapter, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: USB c dock is equipped with a 4K@30hz HDMI port.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "6 in 1 USB-C hub: this USB c ethernent hub turns a single USB-C",
@@ -388,7 +388,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wNaLEUUuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSCDGD4G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSCDGD4G",
     "description": "TP-Link USB C to Ethernet Adapter is the priciest pick in this lineup. Instantly bring blazing-fast wired connectivity to your USB type-c laptops, desktops, tablets, and smartphones. Works seamlessly with USB-C and thunderbolt 3/4 laptops, tablets, and smartphones, including macbook pro, macbook air, ipad pro, dell xps, surface, chromebook, lenovo thinkpad, and many more.\n\nAgainst UGREEN USB C to Ethernet Adapter, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: well suited to future-proofing your home or office network.\n\nThis fits best if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Instantly bring blazing-fast wired connectivity to your USB",

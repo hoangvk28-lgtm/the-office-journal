@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BAmZgaw0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NF6JQQ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NF6JQQ4",
     "description": "0 Clear SSD/HDD Enclosure (EC-OCUB) is the top pick in this comparison. Plug & play, hot-swappable with tool-free design for easy installation without any additional tools required. 0 to sata interface for fast data transfer rates up to 5 gbps.\n\n5 inch sata hard drives, optimized for ssd, and supports uasp sata iii technology.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Plug & play, hot-swappable with tool-free design for easy",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413-Q5hKS+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C73VYQCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C73VYQCW",
     "description": "5 Inch SATA to USB Tool Free External Hard Drive Enclosure is the most affordable pick here that still clears the capability floor for this price tier. 5 inch sata I/ii/iii hard drive to transfer files from one PC to another PC, laptop, ps4 or as a USB external hard drive.\n\n0 Clear SSD/HDD Enclosure (EC-OCUB) and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: design - with USB type-c/type-a plug design, provide an easy connection option to laptop/phone/pad.\n\nGo with this pick if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Feature - benfei type-c/type-a 2.5 inch hard drive enclosure",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XU4Tlu8WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM",
     "description": "2 NVMe to USB is a strong alternative worth comparing directly against the top pick. 2 enclosure can achieve a data transfer rate of 10gbps. Tool-free nvme ssd enclosure for quick and easy installation.\n\n2 nvme ssd enclosure is specially designed to support nmve protocol m/b&m keys and for 2230/ 2242/ 2260/2280 size ssds up to 8tb.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "10gbps nvme enclosure: with the latest USB 3.2 gen2",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ErAAidH4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RVC6F9Y",
     "description": "2 SSD Enclosure is a strong alternative worth comparing directly against the top pick. 2 ssd into, not a drive with storage inside. 2 sata ssds in 2242, 2260 and 2280 lengths.\n\n2 type-c: up to 10gbps, and up to 1000mb/s in real transfers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This is the case you put your own m.2 ssd into",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a55TE8WML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8",
     "description": "SABRENT USB-C NVMe Enclosure & Reader is a strong alternative worth comparing directly against the top pick. Open the cover, insert your nvme ssd, lock it in place, and close, no screws or tools required. Cooler 10gbps performance: the aluminum enclosure presses the thermal pad directly against your ssd for better heat transfer and more stable 10gbps speeds than slide-in enclosures.\n\n2 nvme ssds in sizes 2230, 2242, 2260, and 2280 up to at least 8tb.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Open the cover, insert your nvme ssd, lock it in place, and close",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fyho-2g3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7",
     "description": "2 NVMe SSD Enclosure with Cooling Fan is a strong alternative worth comparing directly against the top pick. Upgraded 40gbps nvme enclosure with fan experience superior heat management with the tbu405 pro. Usb4 nvme enclosure equipped with the certified intel jhl7440 chip, this 40gbps ssd enclosure offers dual-chip stability.\n\n2 nvme is tailor-made for high-end hardware, supporting m1/m2/m3 pro & max macbook, ipad pro, windows, and linux.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Upgraded 40gbps nvme enclosure with fan experience superior heat",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OOGrV9TOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNRZLRMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNRZLRMK",
     "description": "Dual Bay Raid SSD Enclosure: 2280 M2 Hard Drive Enclosure with Clone Mode & is the priciest pick in this lineup. Durable aluminum, compact design: the sturdy aluminum casing offers superior heat dissipation and lightweight portability, ideal for professionals on the move. With 20gbps transfer speeds, it's well suited to large file handling, backups, and data-intensive tasks.\n\n0 Clear SSD/HDD Enclosure (EC-OCUB), the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: auxiliary USB-C input for high-capacity ssds: designed for demanding dual-drive setups, including 8tb and 16tb ssds.\n\nThis one is the right call if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Durable aluminum, compact design: the sturdy aluminum casing",

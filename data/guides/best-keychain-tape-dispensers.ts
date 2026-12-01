@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xZOVpfdJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B017SJH6SO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B017SJH6SO",
     "description": "Eagle Automatic Tape Dispenser is the top pick in this comparison. Portable, convenient and no battery required. Simply press down the lever and the dispenser will automatically dispense 1\" of tape.\n\nWeighing this against Scotch Desktop Tape Dispenser, concealed cutting blade, safe enough for a child to use ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Portable, convenient and no battery required",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m-2BamWzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YNHMM7R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YNHMM7R",
     "description": "Scotch Desktop Tape Dispenser is the most affordable pick here that still clears the capability floor for this category.\n\nWeighing this against Eagle Automatic Tape Dispenser, 180-Degree vertical rotation ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Clips to surfaces up to 1.25\" thick",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316rUrGseJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ8F7YXM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ8F7YXM",
     "description": "4 Pack Invisible Tape with Mini Dispenser Set is a strong alternative worth comparing directly against the top pick. Comes with 4 packs of mini tape cutters and invisible writable tape sets. Tape dispenser with small serrated teeth makes it easy to cut the tape by attaching it to the cutter.\n\nEagle Automatic Tape Dispenser lands in a similar spot overall, but the deciding factor between the two is invisible tape can easily repair torn pages and restore paper.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "4 Cute dispenser with tape set",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vSyot9S5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQDK43PL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQDK43PL",
     "description": "FJYXCHENXM Mini Tape Cutter Portable Tape Dispenser is a strong alternative worth comparing directly against the top pick. Crafted from high-quality plastic using exquisite techniques, our product boasts a sturdy construction, dependability, resilience to wear, and a lifespan designed for extended use. 81 inches x 1 inch), ample to fulfill all your requirements.\n\nAgainst Eagle Automatic Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Crafted from high-quality plastic using exquisite techniques",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31u57bijfGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJX8K8K7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJX8K8K7",
     "description": "NIIIYTYB 4 Packs Mini Tape Dispenser with Compact Portable Design Small is a strong alternative worth comparing directly against the top pick. This 4-pack of mini tape dispensers comes in bright, cheerful colors, green, blue, pink, and dark pink, paired with matching rolls of writable invisible tape. Each small tape dispenser features precision serrated blades, ensuring effortless and clean cuts, reducing tape waste while enhancing efficiency.\n\nEagle Automatic Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Convenient compact set",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312UAdU5pdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8VHTVRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8VHTVRY",
     "description": "Ergonomic Handheld Tape Dispenser is a strong alternative worth comparing directly against the top pick. Designed for ease and convenience, this ergonomic handheld tape dispenser allows you to cut and apply tape with one hand, making it a well suited gift wrapping tool. 98 inches), this tape dispenser is ideal for packing, gift wrapping and crafting projects.\n\nEagle Automatic Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "One-handed operation",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61ultSzEvUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00P1FFTGE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00P1FFTGE",
     "description": "Manual Pak Weatherproof Document Holder is our overall pick in this lineup. Protects manuals from rain, dust & harsh environments. Double wall polyethylene construction is durable & recyclable.\n\nPaper Holder for Typing covers similar ground, though molded-in mounting holes for quick installation is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Protects manuals from rain, dust & harsh environments",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VDdSaKXxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6X1WMB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6X1WMB",
     "description": "Paper Holder for Typing is a low-cost pick that doesn't skip the essentials. Place notes, forms, printouts, or patterns where they are easier to read beside your keyboard or workspace; this paper holder for typing creates a simple hands-free reference point. The weighted base, non-slip pads, and clip help the paper stand stay in place and keep loose sheets upright during typing, copying, studying, sewing, or office tasks.\n\nAgainst Manual Pak Weatherproof Document Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Keep pages upright while you work",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31685mw+XnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q",
     "description": "3M Desktop Document Holder for Monitor is a strong alternative worth comparing directly against the top pick. Keep your documents upright in front of you for easy viewing. Height-adjustable clip secures documents in portrait or landscape view.\n\nWeighing this against Manual Pak Weatherproof Document Holder, holds letter or legal-sized documents and folds flat for easy storage ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Keep your documents upright in front of you for easy viewing",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PFOVzYu8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006B8N2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006B8N2",
     "description": "Kensington Document Holder for Typing for Laptops and Monitors is a strong alternative worth comparing directly against the top pick. Easy to carry and use at your desk or on the go. Copyholder clip attaches to laptop, crt or flat panel monitor.\n\nWeighing this against Manual Pak Weatherproof Document Holder, small, compact design is constructed of high-impact molded plastic ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Easy to carry and use at your desk or on the go",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+rNRtyzML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RY5MS76?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RY5MS76",
     "description": "The Folio® Important Document Organizer by Savor is the premium option here, positioned above the rest on price. A document organizer designed to protect papers from getting lost. Folders with pockets and a table of contents help track where documents live, while 33 hand-illustrated labels show what to save.\n\nSet next to Manual Pak Weatherproof Document Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Keep important documents safe",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J2GbcbbqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QNPCJBH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QNPCJBH",
     "description": "Lawei 2 Pack Desktop Document Holder with Adjustable Clip and Line Guide is a strong alternative worth comparing directly against the top pick. 2 h inches when set up and folds flat for easy storage and carry. The metal backplate, easily supports your documents.\n\nHeld up against Manual Pak Weatherproof Document Holder, both cover the basics equally well, what actually separates them is the size of this paper holder is well suited to hold legal, letter, and a4 documents.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Value pack",

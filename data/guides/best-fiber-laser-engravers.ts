@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FqJRS8cZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX8JNXNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX8JNXNC",
     "description": "Carve S4-30W Fiber Laser Marking Machine punches above its price tier. S4 comes with two replaceable lenses, 110mm and 200mm, to accommodate diverse engraving needs.\n\nAdd to that It employs dual red laser alignment. S4 incorporates multiple safety features. Not a bad tradeoff for what you're paying.",
     "specs": [
       "S4 comes with two replaceable lenses, 110mm and 200mm, to accommodate",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dzy1ealFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW8HMPR7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW8HMPR7",
     "description": "ComMarker B4 50W Fiber Laser Engraver,LightBurn Compatible Laser Engraving doesn't just check boxes. 110v，50w max laser source,2 in 1 desktop and handheld fiber laser marking machine,support lightburn and ezcad2(we provide), support rotary. Commarker fiber laser engraver can engrave stainless steel, aluminum, gold, silver, alloy，copper，metal, jewelry, pen,tag,tumblers,etc.\n\nIt doesn't stop there either. That combination alone makes it worth a second look.",
     "specs": [
       "110v，50w max laser source,2 in 1 desktop and handheld fiber laser",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CW6VcS-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK1HVN69?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK1HVN69",
     "description": "LaserPecker LP5 20W Fiber & Diode Dual Laser Engraver is the pick that surprised us most in this lineup. Start engraving during customer wait times, well suited to mall kiosks. 02kg): half the weight of similar engravers.\n\nLds system creates depth-controlled coins/relief art, turn scrap into $50+ jewelry; 80% less test runs with material test array. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Start engraving during customer wait times, well suited to mall kiosks",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mIjth8adL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TQXYLZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TQXYLZX",
     "description": "Dig into the spec sheet and LaserPecker LP2 Laser Engraver holds up. Laserpecker lp2 laser engraver with upgrade galvo technology for faster engraving. The versatile electric roller enables \"cylinder mode\" on cylindrical surfaces like tumblers and pencils.\n\nPaper, cardboard, wood, leather, coating metal, brushed stainless steel, etc. Plug and play laser engraving machine with innovative handle design for hand-held engraving. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Laserpecker lp2 laser engraver with upgrade galvo technology for faster engraving",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314VHANJbRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXPDFM3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXPDFM3D",
     "description": "QiaoYoubang Wall Mount Cable Hanger Cable Rack Organizer Holder 11 Slots is the strongest all-around choice here. Made of quality cold rolled steel with power coated finishing.\n\nSide by side with Nettbe 60 PCS 6 Inches Reusable Cable Ties, the real difference worth noting is this cable holder's slots are curved upside and can prevent your cables falling off.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Cable holder is designed to hold patch cables",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOzWw76ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61",
     "description": "Nettbe 60 PCS 6 Inches Reusable Cable Ties is the best-value option in this roundup, priced lowest without a real capability gap. Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times. This cable organizer can be use in wrap all of loose cords.\n\nEasily used and removed or adjust the cable ties when you need, which is the main thing that distinguishes this pick from QiaoYoubang Wall Mount Cable Hanger Cable Rack Organizer Holder 11 Slots.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yUIfuKM0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4XDVKR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4XDVKR5",
     "description": "19 Slots Wall mountable Cable Hanger and Organizer, Cable Holder, Cable Organizer is a strong alternative worth comparing directly against the top pick. No more digging and untangling from the bin and minimize space. The wall mount cable hanger made made from very heavy gauge steel, electrophoresis black to prevent rust and corrosion, sturdy enough to last a very very long time and extremely.\n\nThe gap between this and QiaoYoubang Wall Mount Cable Hanger Cable Rack Organizer Holder 11 Slots isn't in the essentials, it shows up in if you need a cable hanger with narrow enough slots consistent with for example USB c cable.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51y20T1iO4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYZPH1WG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYZPH1WG",
     "description": "Cable Ties 180PCS is a strong alternative worth comparing directly against the top pick. Included are 180 pieces in 4 sizes: 60 pcs of 4-inch, 60 pcs of 6-inch, 30 pcs of 8-inch, and 30 pcs of 10-inch. These cable ties made from top quality fabric material with hook & loop attachments, they have been validated many times to ensure the strength of hook and fabric construction.\n\nQiaoYoubang Wall Mount Cable Hanger Cable Rack Organizer Holder 11 Slots lands in a similar spot overall, but the deciding factor between the two is compare to plastic cable ties, our reusable cable ties are much better organizing cables.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Included are 180 pieces in 4 sizes: 60 pcs of 4-inch",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SOLZ65BSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF4DRHZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF4DRHZB",
     "description": "2-Pack Wall Mountable Cable Hanger and Organizer is the priciest pick in this lineup. 5mm), fits XLR, USB, guitar & audio cables. Made of electrophoresis-coated steel, resists corrosion & lasts years.\n\n4\") mounts easily with included screws.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Organize up to 19 cables (slots width: 5.5-9.5mm)",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wyhfzBPUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJG65R2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJG65R2H",
     "description": "VORTALIS 200 PCS 6 Inches Black Reusable Cable Ties is a strong alternative worth comparing directly against the top pick. 6 Inches 200 pcs: each package contains 200 pieces 6-inch black reusable cable ties. Self-fastening ties for efficient cable management, no trimming needed, ensuring a tidy and organized space.\n\nSet next to QiaoYoubang Wall Mount Cable Hanger Cable Rack Organizer Holder 11 Slots, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "6 Inches 200 pcs: each package contains 200 pieces 6-inch black reusable cable ties",

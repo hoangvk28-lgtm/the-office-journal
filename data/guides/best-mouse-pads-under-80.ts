@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21D455bl6oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00WAA2704?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00WAA2704",
     "description": "SteelSeries QcK Gaming Mouse Pad is our overall pick in this lineup. The top choice of esports pros for nearly 20 years. Exclusive QcK micro woven cloth optimized for low and high dpi tracking movements.\n\nExtra thick non slip rubber base eliminates unwanted movement, which is the main thing that distinguishes this pick from Glass Gaming Mouse Pad.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Top choice of esports pros for nearly 20 years",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21N2nrrUHUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPLHQB5T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPLHQB5T",
     "description": "Glass Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. With double protection of pearl cotton in order to ensure that the product will be delivered to you without any damage to the customer, it will be possible to avoid any collisions in transit. Specially treated to ensure mouse swipes are quieter than typical mats for minimal distractions, this mouse pad provides a seamless gaming experience that keeps you focused and in the zone.\n\nSet next to SteelSeries QcK Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Accurate mouse control",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11gQ185FZmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYK8D295?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYK8D295",
     "description": "Razer Gigantus V2 Cloth Gaming Mouse Pad (XXL) is a strong alternative worth comparing directly against the top pick. Calibrated with pixel-precise accuracy and total tracking responsiveness. Glide the mouse with ease across the mat for quick, fluid swipes with both fast and controlled playstyles.\n\nUp to 3xl size: available in four different sizes - medium, large, XXL, 3xl, which is the main thing that distinguishes this pick from SteelSeries QcK Gaming Mouse Pad.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Optimized across all mouse sensors",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21MbpAklSlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN6WTYFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN6WTYFB",
     "description": "Gogofree Black Glass Mousepad for Gaming is a strong alternative worth comparing directly against the top pick. Gogofree gaming mouse pad is crafted from 3 mm tempered glass for exceptional durability, the frosted surface faces up for precise control, while the smooth back uses the included anti-slip stickers to stay put. The glass surface delivers exceptional mouse tracking for ultra-smooth, pinpoint-accurate glides while giving you satisfying audible feedback as you move the mouse.\n\nSet next to SteelSeries QcK Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Accurate mouse control",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jtopxVgcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKTX5LFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKTX5LFX",
     "description": "LifeTrim Huge 46”x17” 5mm Gaming Mouse Pad Large Mouse Pad for Desk Gaming is a strong alternative worth comparing directly against the top pick. The black gaming mouse pad large, offers an expansive surface area measuring 46 x 17 inches. 2 inches (5mm), this large mouse pad gaming offers a comfortable and cushioned surface for extended gaming sessions, reducing wrist fatigue.\n\nAgainst SteelSeries QcK Gaming Mouse Pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Large surface area",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411n83C0GfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ6ZB7N7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ6ZB7N7",
     "description": "XVX Glass Gaming Mousepad is a strong alternative worth comparing directly against the top pick. The glass mousepad made of impact and scratch-resistant tempered glass with maximum tensile strength and milled with rounded edges. 1 Pack glass mouse pad(410*310mm)+1 set non-slip foot stickers.\n\nSteelSeries QcK Gaming Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Exceptional durability",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IzMHyYlDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G717LM2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G717LM2Q",
     "description": "Large Gaming Mouse Pad is a low-cost pick that doesn't skip the essentials. We areylo gaming mouse pad features a soft and smooth cloth surface that allows the mouse to glide smoothly. Reinforced stitching along the edges prevents fraying and peeling over time.\n\nAgainst SteelSeries QcK Gaming Mouse Pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Smooth surface and anti-slip base",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/219oR1J7G5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN6W59V4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN6W59V4",
     "description": "Gogofree White Glass Mousepad for Gaming is a strong alternative worth comparing directly against the top pick. Gogofree gaming mouse pad is crafted from 3 mm tempered glass for exceptional durability, the frosted surface faces up for precise control, while the smooth back uses the included anti-slip stickers to stay put. The glass surface delivers exceptional mouse tracking for ultra-smooth, pinpoint-accurate glides while giving you satisfying audible feedback as you move the mouse.\n\nSet next to SteelSeries QcK Gaming Mouse Pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Accurate mouse control",

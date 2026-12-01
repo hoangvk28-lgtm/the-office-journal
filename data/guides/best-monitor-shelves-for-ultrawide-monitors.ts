@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "3,764 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51oe+oiyh9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QWC568X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QWC568X",
     "description": "For buyers with a heavy ultrawide monitor needing genuine center point-load capacity Built with a wood platform rated to 66 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn price, it comes in below Fenge Dual Monitor Stand Riser, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "66 lbs rated capacity (evenly distributed)",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "764 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/411WQcE8coL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFQ5Y7SY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFQ5Y7SY",
     "description": "For buyers wanting ultrawide support plus cable and accessory storage underneath Built with a wood platform rated to 50 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "50 lbs rated capacity (evenly distributed)",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "552 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41WOjLmyBIS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NPKVRD9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NPKVRD9",
     "description": "For buyers with an especially large ultrawide monitor or a triple-monitor spread Built with a wood platform rated to 60 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "60 lbs rated capacity (evenly distributed)",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "1,039 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kGJBcPXkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C131DL82?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C131DL82",
     "description": "For buyers with one large ultrawide monitor wanting a dedicated wide wooden platform Built with a wood platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nThe real tradeoff against that pick: Rated capacity assumes evenly distributed weight, not a single point load.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",

@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41e4GJOrtML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D79439GH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D79439GH",
     "description": "8GHz turbo clock, appropriate for buyers wanting strong single-thread responsiveness for everyday home office productivity tasks.\n\nGenuine Core i7 chip for strong everyday responsiveness. On price, it's actually priced above BOSGAME P4 Ultra Mini PC Gaming, which is worth weighing if cost is your deciding factor between the two.\n\n8GHz turbo clock for snappy single-thread office tasks. On the other side, Confirm RAM configuration matches your multitasking needs.",
     "specs": [
       "Intel Core i7-1185G7, Turbo 4.8GHz",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "199 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51I+6dQFNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW",
     "description": "7-star rating, appropriate for buyers wanting proven everyday reliability for home office work.\n\nOn the other side, Confirm output ports match your peripherals.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41GIF1yaVoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD7NRS93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD7NRS93",
     "description": "An efficient Intel N95 processor, appropriate for buyers with lighter home office needs like email, browsing, and document editing.\n\nOn the other side, Not appropriate for demanding, RAM-heavy home office tasks.",
     "specs": [
       "Intel N95, Up to 3.4GHz",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41sKXJEffSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ4C9ZY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ4C9ZY1",
     "description": "A genuine Core i3 chip, appropriate for buyers wanting Intel's mature driver ecosystem on a tighter home office budget.\n\nThe real tradeoff against that pick: 8GB RAM suits only lighter multitasking workflows.\n\nOn the other side, Verify current reviews before purchase.",
     "specs": [
       "Intel Core i3-10110U",

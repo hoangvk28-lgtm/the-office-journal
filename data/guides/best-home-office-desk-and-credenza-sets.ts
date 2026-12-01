@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ypQtAMMJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS8ZZPDJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS8ZZPDJ",
     "description": "This ships as two freestanding pieces, a 63 inch desk and a separate 32 inch lateral filing cabinet, that can be arranged together as an L-shaped setup or placed apart for a different layout, more configuration flexibility than a fixed one-piece credenza offers. The cabinet includes a smaller drawer for general supplies plus a larger drawer built for hanging letter-size folders, along with a lockable compartment specifically meant for important items.\n\n2 inch thick compressed board is built for durability, and a wide storage shelf beneath the desktop adds space for books or supplies beyond the drawers. The vintage color combination with black accents is a deliberate style choice that will read differently depending on the rest of the room's palette.",
     "specs": [
       "63in desk + 32in filing cabinet, 2-piece set",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GZ-ciSmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWX83HLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWX83HLW",
     "description": "The mobile filing cabinet here rolls on four 360-degree swivel casters, with the front two lockable, so it can be repositioned freely around the office and then locked firmly in place, a genuine mobility advantage over a fixed lateral cabinet. 7 inches and holds letter, legal, or A4 folders in the same drawer.\n\n1 inch desktop is large enough for dual monitors plus a printer, and the frame carries a documented 450 lb load-bearing capacity, a high figure compared to most desks in this cluster. Thick MDF with a vintage spliced finish and a deliberate black-and-light-brown color contrast is styled as a statement piece rather than a plain neutral desk.\n\nCabinet rolls freely, then locks firmly in place.",
     "specs": [
       "62.2in x 31.1in desktop, 450 lb load rating",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51u2j0f0+UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4KBYWGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4KBYWGW",
     "description": "7 inches, covering both sitting and standing positions, and memory buttons store your preferred heights so switching between them does not require re-measuring each time. A cold-rolled steel frame drives a motor tested for 50,000 lift cycles, a specific durability figure rather than a vague longevity claim, rated to support up to 176 lbs.\n\nThe cabinet portion includes multiple open storage shelves plus a mobile 3-drawer file cabinet, giving both fixed and repositionable storage in the same system. Given its size, it ships in five separate parcels, more than most single-piece credenzas, so expect deliveries to potentially arrive across several days.\n\nMemory buttons make height changes instant.",
     "specs": [
       "Height adjustable 27.9in to 45.7in, memory buttons",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511CoRjAwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKJN5YZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKJN5YZQ",
     "description": "7 inches with memory buttons for consistent sitting and standing positions, and unlike some standing desks that leave storage as an afterthought, it includes three genuine drawers, one specifically for hanging files. Storage space inside the lifting column itself adds a location for files and supplies that a standard fixed-leg desk simply does not have.\n\nA privacy panel mounted at the front of the desk is a specific detail for anyone working in an open or shared space who wants a visual buffer. The cold-rolled steel frame carries the same 50,000 lift-cycle motor rating and 176 lb support figure as its sibling model, both concrete numbers rather than vague durability claims.",
     "specs": [
       "Height adjustable 27.9in to 45.7in, memory buttons",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wyJZtWbZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLMFYF2D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLMFYF2D",
     "description": "7 inch desktop is one of the larger surfaces in this cluster, with enough room for files, a computer, and a printer simultaneously. Three drawers pair with a separate storage cabinet, and one drawer specifically handles letter, A4, and legal size files in the same space.\n\nEach drawer runs on a sliding rail rated for tens of thousands of uses, a specific durability claim rather than a vague smooth-glide description, and a built-in charging station with two USB ports and four AC outlets keeps a phone or laptop charged at the desk itself. The vintage farmhouse wood-grain finish leans into a distressed, cozy look rather than a clean modern aesthetic.\n\nDesktop fits files, a computer, and a printer at once.",
     "specs": [
       "70.9\"L x 21.7\"W desktop, 3 drawers + cabinet",
@@ -332,7 +332,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ajYoPd4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR",
     "description": "The desktop-integrated power strip is the standout feature here, letting you charge a phone, run a desk lamp, or plug in a laptop without ever bending down to hunt for a wall outlet. Six open compartments up top handle active folders and small supplies, while three differently sized drawers below separate letter and A4 documents from miscellaneous items.\n\nA single door cabinet at one end covers personal items you would rather not display, and the shelf height inside adjusts to fit taller binders or shorter stacks. It ships in two parcels to keep each box manageable, though that also means the two boxes can arrive on different days.",
     "specs": [
       "60in wide, 6 open compartments, 3 drawers",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cqkZKhvuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ",
     "description": "18 inch thick top rated to 300 lbs is what separates this from a typical laminate file cabinet, since that load figure is enough to safely carry a printer, an aquarium, or a flat-screen TV up to 73 inches. 5 inch deep top gives real working room for printers and media gear rather than just decorative space.\n\nBoth full-extension drawers glide on silent rails and accept Letter, Legal, and A4 files without needing a separate insert, and the bottom drawer locks for anything you want kept private. Two AC outlets and two USB ports built into the case mean you are not routing an extension cord across the room to power what sits on top.\n\nFull-extension drawers reach all the way to the back.",
     "specs": [
       "300 lb top load rating, 1.18in thick top",
@@ -386,7 +386,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413VkTgy8TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTYW893W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTYW893W",
     "description": "The bottom drawer is the one worth noting here since it includes built-in hanging file rails sized for standard A4 and Letter folders, so there is no separate hardware to buy or install before it can hold hanging files. The two drawers above it are shallower, roughly 6 inches deep, and are sized more for silverware, remotes, or notebooks than paperwork.\n\nA left-side compartment uses space-saving sliding doors that need zero clearance to open, which matters if the cabinet sits in a tight corner, and its two adjustable shelves move between three height settings. Two heavy-duty anti-tip anchors are included standard rather than sold separately, which is worth checking for on comparable pieces that treat anti-tip hardware as an add-on.\n\nSliding doors need zero clearance to open.",
     "specs": [
       "60.2in wide top, 3 drawers, sliding-door cabinet",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vP6NjkqjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MFCSKZ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MFCSKZ1",
     "description": "DELSWIN Heavy Duty Retractable Lanyard is the top pick in this comparison. To be a good retractable lanyard, a strong pull cord is particularly important! With delswin retractable keychain, you’ll never have to fumble through your pockets for what you need!\n\n25Pcs Clear Plastic Horizontal Name Tags Badge ID Card Holders and 25Pcs Flat covers similar ground, though it accommodates 2 standard credit cards sized 3-3/8 h by 2-1/8 w inch vertical id badges is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Non-breakable cord",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RoeFCV+AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SYNP5WZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SYNP5WZ",
     "description": "25Pcs Clear Plastic Horizontal Name Tags Badge ID Card Holders and 25Pcs Flat is the premium option here, positioned above the rest on price. 2\" (l*w), horizontal style suitable for a lot of id cards. The id badge holders protect name tag or card from water and dirt.\n\nAgainst DELSWIN Heavy Duty Retractable Lanyard, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "100 X 85mm/ 3.9\" x 3.3\" (l*w)",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fePSjzF6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D93PJVQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D93PJVQN",
     "description": "LIUGX Badge Holder with Breakaway Lanyard is a strong alternative worth comparing directly against the top pick. 6 Card slots: the patented internal metal spring system holds 1-6 standard-sized cards securely in place, ensuring that your cards will not fall out no matter how much you move. Our lanyards are capable of one-click detachment, so you can instantly use your badge for a quick scan and then effortlessly reattach it.\n\nAgainst DELSWIN Heavy Duty Retractable Lanyard, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Unique design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51sJNCuYtaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLHX4YGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLHX4YGT",
     "description": "Koorito 3 Pack Clear ID Badge Holder with Lanyard is the most affordable pick here that still clears the capability floor for this category. 54 inches, fit for id card, credit card, office id name tags, bus card and etc. Name tag badge holder is easy to use and can be easily opened and closed with an excellent resealable zipper closure.\n\nDELSWIN Heavy Duty Retractable Lanyard is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "17.3 Inches, inner size of clear id badge holder: 2.36×3.54 inches",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZogRMHSpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7G12YMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7G12YMQ",
     "description": "Retractable ID Badge Holder with Breakaway Lanyard, Heavy Duty Badge is a strong alternative worth comparing directly against the top pick. Includs lanyard, carabiner badge reels and hard badge covers. 3\"h, just press the back and slide it lightly up to open it easily;it holds one or two credit cards together;it works for scanning, you can see identification clearly from it.\n\nDELSWIN Heavy Duty Retractable Lanyard is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Includs lanyard, carabiner badge reels and hard badge covers",

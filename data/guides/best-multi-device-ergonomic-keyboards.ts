@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 7,992 Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "On price, it's actually priced above Perixx PERIBOARD-512B Wired Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Equal feature support across all paired devices not explicitly guaranteed.",
     "specs": [
       "Connected-body split, synchronized device switching",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 9,553 Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "On the other side, Not appropriate for buyers wanting instant wireless device switching.",
     "specs": [
       "Wired multi-device via cable swapping",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 69 Amazon ratings",
     "reviews": "69 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ersIiDGuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPR2GR6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPR2GR6F",
     "description": "Explicitly marketed as multi-device with both USB-An and USB-C receiver options included, addressing the pairing-slot compatibility concern directly for buyers with a mix of older and newer devices needing different connector types.\n\nOn the other side, Split-half synchronization behavior not explicitly confirmed.",
     "specs": [
       "Explicitly multi-device, USB-An and USB-C receivers",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 872 Amazon ratings",
     "reviews": "872 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nNQhQDCpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6DR13F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6DR13F",
     "description": "The real tradeoff against that pick: Equal feature support across all paired devices for both peripherals not explicitly guaranteed.\n\nOn the other side, Split-half synchronization behavior not applicable, this is a single-body design.",
     "specs": [
       "Keyboard and mouse combo, multi-device",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 46 Amazon ratings",
     "reviews": "46 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tPXfJxdzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ95XNQX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ95XNQX",
     "description": "The highest average rating of any pick in this guide, this wave-shaped ergonomic combo pairs a matched keyboard and mouse for a coordinated multi-device experience across both peripherals simultaneously.\n\nOn the other side, Higher price reflecting the bundled mouse.",
     "specs": [
       "Wave-shaped ergonomic combo, multi-device",

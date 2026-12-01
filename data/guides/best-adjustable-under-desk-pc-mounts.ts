@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,617 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41GmNtILiJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MEDE9WO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MEDE9WO",
     "description": "\\n\\nTool-free adjustment is a genuine convenience, though verify whether repositioning is realistic with the PC already installed, since empty-adjustment ease doesn't always translate to loaded repositioning.\n\nIt leads this comparison on the strength of its balance between price and disclosed capacity, and it's worth weighing directly against the VIVO Heavy Duty Adjustable Under before deciding.\n\nOn the other side, Adjustability is primarily width-based, not tilt or depth.",
     "specs": [
       "Width-adjustable design",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "222 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31t8nBX+HEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBB2W47P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBB2W47P",
     "description": "\\n\\nThe locking design is a real advantage for loaded repositioning, since a mount that only holds well when empty isn't much use once a heavy tower is actually installed.\n\nSet against the VIVO Black Under Desk and Wall Office PC Mount, the tradeoff here comes down to price versus disclosed weight capacity, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Higher price than the most basic adjustable picks.",
     "specs": [
       "Height-adjustable with locking",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "49 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41uzdCGRrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6YWLKQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6YWLKQH",
     "description": "\\n\\nAs with any adjustable mount, verify the specific dimension it adjusts, height here rather than depth or tilt, before assuming it solves a positioning need outside that range.\n\nRelative to the VIVO Heavy Duty Adjustable Under, this pick leans toward a different priority, whether that's a higher capacity rating, a lower price, or a mounting method suited to a different install situation.",
     "specs": [
       "Height adjustable",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "28 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41n5BLsmv7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLYK9NPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLYK9NPM",
     "description": "Compared with the Heavy Duty Under Desk PC Mount above, this pick trades some of that pick's proven track record for a different balance of price and capacity, worth weighing against your own priorities.",
     "specs": [
       "Width-adjustable, no-drill",

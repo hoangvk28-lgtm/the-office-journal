@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417eXf3WJAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5H6VNHX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5H6VNHX",
     "description": "65 inches), covering everything from the slimmest ultrabooks to noticeably thick gaming laptops, and specifically calls out matching MacBook's own sandblasted and anodized surface treatment.\n\n47-1 inch range, Psitek's wider maximum thickness specifically accommodates bulkier laptops the UGREEN models might not fit.\n\nBest for buyers with an unusually thick laptop (gaming or workstation-class) who need the widest confirmed slot range in this comparison.",
     "specs": [
       "12-42mm (0.5-1.65\") adjustable slot",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VcGU+e8sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078W4XP77?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078W4XP77",
     "description": "65 inch) width range per slot and protective non-toxic silicone mats lining each slot specifically to prevent scratches.\n\nAgainst the single-slot Psitek pick, OMOTON's dual capacity at a similar per-slot width range makes it the clear choice if you actually need to store two laptops rather than paying for two separate single-slot stands.\n\nBest for buyers who need to store two laptops upright and want a nearly identical width range to the single-slot Psitek pick, doubled into two slots.",
     "specs": [
       "Dual slots, 14-42mm (0.55-1.65\") each",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ChRjK+uAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091B4SWR7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091B4SWR7",
     "description": "3 inches, giving a directly checkable compatibility list the Psitek and OMOTON listings don't provide as explicitly.\n\n47-1 inch width range is narrower on the thick end, meaning an unusually bulky laptop might fit Psitek or OMOTON but not this UGREEN model.\n\nBest for buyers with a standard-thickness laptop from a named compatible brand who want explicit brand confirmation before buying.",
     "specs": [
       "0.47-1\" adjustable width, up to 17.3\"",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414B5m6gs9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBJLM51J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBJLM51J",
     "description": "3-inch maximum, at $3 more than the gray version.\n\nAgainst the gray UGREEN pick, there's no functional difference here, so the extra cost buys color preference specifically rather than any added capability.\n\nBest for buyers who specifically want the black colorway to match a darker desk setup, with identical function to the cheaper gray version.",
     "specs": [
       "0.47-1\" adjustable width, up to 17.3\"",

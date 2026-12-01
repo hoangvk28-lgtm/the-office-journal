@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tqJnA68CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK46JV64?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK46JV64",
     "description": "A compact 22-inch essential Samsung panel, appropriate for the smallest desk setups needing a reliable secondary or primary display without a large footprint.\n\nA tilt-only stand keeps the design simple and low-cost, straightforward scaling at standard resolution avoids any tiny-text concerns.\n\nThe standout detail is that low-cost Samsung build quality. Balancing that out, tilt-only stand offers less ergonomic adjustability.",
     "specs": [
       "22-inch IPS panel",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51jrQ-g06ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4DCTPDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4DCTPDL",
     "description": "6-inch panel running true 4K resolution, plan for significant display scaling adjustments to avoid tiny, hard-to-read text at this pixel density.\n\nTouchscreen input and 125% SRGB coverage add real value for buyers wanting detail and color accuracy in a small, portable package.\n\nTouchscreen input for direct interaction.",
     "specs": [
       "15.6-inch true 4K portable panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP7XRW9S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP7XRW9S",
     "description": "6-inch panel, appropriate for buyers wanting a compact secondary display for reference material or chat.\n\nStandard resolution at this size avoids the aggressive scaling adjustments a small 4K panel requires.\n\nStandard resolution avoids aggressive scaling adjustments. Both are worth keeping in mind before deciding.",
     "specs": [
       "15.6-inch panel",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09K3FWMPL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09K3FWMPL",
     "description": "Includes a protective sleeve and built-in adjustable stand, useful extras for a small monitor intended as a secondary or travel-friendly display.\n\n1080P resolution at this size avoids scaling complications while still offering a meaningful resolution bump for reference material.",
     "specs": [
       "15.6-inch 1080P panel",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51qgAD7WZSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "The most low-cost small monitor option in this guide, appropriate for buyers wanting to test whether a compact secondary display fits their workflow before investing more.\n\nHDR support and IPS panel technology give reasonably good picture quality despite the low price point.\n\nHDR support and IPS panel for reasonable picture quality. That said, lower rating than other picks in this guide, verify current reviews.",
     "specs": [
       "15.6-inch FHD IPS panel",

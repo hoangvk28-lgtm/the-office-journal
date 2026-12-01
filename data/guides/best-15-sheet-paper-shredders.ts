@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,517 Amazon ratings",
     "reviews": "1,517 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31sWapqhQCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR7KXJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR7KXJX",
     "description": "Explicitly marketed as 25% more capacity than typical 12-sheet models, with durable alloy cutters confirmed for staples, clips, cards, and CDs/DVDs, genuine engineering detail at this capacity tier. A 10-minute continuous run time, twice as long as typical home shredders per its own marketing, backs up the higher capacity claim with real duty-cycle substance.\n\n5-gallon bin with a safety interlock rounds out a well-equipped, capable pick at this tier.",
     "specs": [
       "15-sheet rated cross-cut, P-4, durable alloy cutters",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 77,112 Amazon ratings",
     "reviews": "77,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31AP7IG-MYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NY9W23W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NY9W23W",
     "description": "A 20-minute continuous run time is the longest confirmed at this tier in this guide.\n\nAuto sleep mode after 30 minutes of idle time is a genuine power-saving touch not every competitor includes.",
     "specs": [
       "15-sheet rated cross-cut, P-4, 8.7-inch entry",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,629 Amazon ratings",
     "reviews": "1,629 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31VvTJMBXPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG2MGVMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG2MGVMV",
     "description": "The auto-feed hopper (100 sheets) exceeds the manual-feed 15-sheet-per-pass tier entirely, exactly the auto-feed-versus-manual bifurcation this guide's introduction flags at this capacity level, even though it's not a direct 15-sheet manual comparison. Its 30-minute duty cycle and mixed-paper caveats apply just as much as they do at every lower auto-feed tier, higher capacity doesn't solve those underlying constraints.\n\nA genuine option if hands-free hopper operation matters more to you than a strict 15-sheet-per-pass manual comparison.\n\nThe standout detail is that anti-jam auto-reverse. Balancing that out, same duty-cycle and mixed-paper caveats as lower auto-feed tiers apply here too.",
     "specs": [
       "100-sheet auto-feed hopper (exceeds 15-sheet manual tier)",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,685 Amazon ratings",
     "reviews": "1,685 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/310qS+3q87L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524",
     "description": "Rated 12 sheets, just below this guide's 15-sheet target, but a long 15-minute continuous run time capable of ~900 sheets per cycle makes this a worthwhile comparison point at a similar price to the true 15-sheet rank-1 pick. 5-gallon bin round out a solid alternative.\n\nA reasonable choice if run time and price matter more to you than hitting the exact 15-sheet nominal capacity.\n\nSimilar price to the true 15-sheet pick.",
     "specs": [
       "12-sheet rated cross-cut, P-4",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 9,126 Amazon ratings",
     "reviews": "9,126 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/413GY12YKjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CX4DZ4Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CX4DZ4Z",
     "description": "Destroys CDs and credit cards too.\n\nWorth considering if overall proven quality and long run time matter more to you than the exact 15-sheet nominal capacity.\n\nLongest continuous run time of any pick here. Both are worth keeping in mind before deciding.",
     "specs": [
       "12-sheet rated micro-cut, P-4",
@@ -334,7 +334,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 10,748 Amazon ratings",
     "reviews": "10,748 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41FCXr1akDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00IOFD08C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00IOFD08C",
     "description": "Rated above the 15-sheet target at 18 sheets, included as the upper-capacity reference for buyers deciding whether to stretch beyond this tier entirely. Its 60-minute run time and 6-gallon bin are substantial upgrades over the true 15-sheet picks, at a real price premium.",
     "specs": [
       "18-sheet rated cross-cut, P-4",
@@ -362,7 +362,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 1,061 Amazon ratings",
     "reviews": "1,061 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LSE9gHSWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTKBX3D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTKBX3D9",
     "description": "At 14 sheets, this is the closest manual-feed match to this guide's 15-sheet nominal target among the remaining picks, with a long 20-minute continuous run capable of up to 1,400 sheets per session. Casters and ETL listing round out a solid near-tier option.\n\nLowest rating among the higher-capacity picks here, weigh that against the close capacity match and long run time.\n\nLong 20-minute continuous run time. That said, lowest rating among the higher-capacity picks in this guide.",
     "specs": [
       "14-sheet rated cross-cut, P-4",
@@ -392,7 +392,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,048 Amazon ratings",
     "reviews": "1,048 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31lBbbWrCsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSJ3K6T3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSJ3K6T3",
     "description": "The largest auto-feed hopper in this comparison set at 120 sheets, again exceeding the manual 15-sheet-per-pass tier this guide targets, included as the hands-free alternative for buyers with large one-time purges. Same duty-cycle and mixed-paper caveats apply as with any auto-feed hopper regardless of size.\n\nA reasonable choice if minimizing hands-on feeding effort matters more to you than matching this guide's specific 15-sheet manual target.",
     "specs": [
       "120-sheet auto-feed hopper (exceeds 15-sheet manual tier)",

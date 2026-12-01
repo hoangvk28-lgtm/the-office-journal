@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 7,992 Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "On price, it's actually priced above Perixx PERIBOARD-512B Wired Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Larger footprint than a standard flat keyboard due to the split, tented design.",
     "specs": [
       "Dome-shaped split ergonomic layout",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 9,553 Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "On the other side, No tenting adjustability like the premium top pick.",
     "specs": [
       "Split layout, explicitly marketed for natural typing",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,624 Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "On the other side, Battery management adds a small maintenance task over a wired design.",
     "specs": [
       "Split layout with proportioned palm rest",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from 60 Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51yI4NqNkGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLZPLWX4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLZPLWX4",
     "description": "A genuine mechanical switch keyboard included here for buyers who prioritize consistent, tactile-free keystroke feedback for sustained prose typing over a split ergonomic layout specifically, the linear switch's smooth actuation avoids the small bump some typists find fatiguing over thousands of keystrokes.\n\nOn the other side, Not explicitly marketed for the 'natural typing' use case specifically.",
     "specs": [
       "Genuine mechanical low-profile switches",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 219 Amazon ratings",
     "reviews": "219 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41nJBsy2cuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3PCSK8B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3PCSK8B",
     "description": "A solid rating with a cushioned wrist rest, appropriate for buyers whose primary typing discomfort centers on wrist pressure during extended document work rather than finger travel or key spacing specifically.\n\nOn the other side, Membrane rather than mechanical switches.",
     "specs": [
       "Split layout with cushioned wrist rest",

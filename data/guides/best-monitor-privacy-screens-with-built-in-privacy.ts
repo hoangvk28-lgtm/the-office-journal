@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "10",
     "imageUrl": "https://m.media-amazon.com/images/I/413Z8s4CqJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YCTYQC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YCTYQC1",
     "description": "The only standalone monitor we confirmed with a built-in, toggleable privacy filter, an IPS panel with HDMI, DisplayPort and USB connections plus a 40-degree tilt range.\n\nNo separate accessory to install, remove, clean, or lose; the privacy function toggles as part of the monitor's own controls, a fundamentally different experience than a physical filter you attach and detach.",
     "specs": [
       "24 inch IPS, 1080p, built-in toggleable privacy filter",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "23",
     "imageUrl": "https://m.media-amazon.com/images/I/41PL86m8b8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYJ96RQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYJ96RQ6",
     "description": "If you already own a monitor and don't want to replace it, a magnetic attachable filter is the closest practical substitute to a built-in toggle, since it removes and reattaches faster than an adhesive strip.\n\nThe highest rating in our broader 24 inch filter research; a genuine accessory rather than a monitor replacement.\n\nFar cheaper than replacing your monitor.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "18",
     "imageUrl": "https://m.media-amazon.com/images/I/41APxhhP6iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2XH9RM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2XH9RM1",
     "description": "A tool-free hanging magnetic design specifically built for frameless monitors, where a standard clip-mount filter wouldn't have anywhere to grip.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "21",
     "imageUrl": "https://m.media-amazon.com/images/I/418D3Lr-PvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SB2BTVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SB2BTVP",
     "description": "A genuine 3M attachable filter, included as the established-brand option for buyers who want a physical filter from a manufacturer with decades of privacy-technology history rather than a built-in electronic panel.\n\nStill requires manual attachment and removal, unlike the ViewSonic's built-in toggle.",
     "specs": [
       "24 inch, 16:9 aspect ratio",

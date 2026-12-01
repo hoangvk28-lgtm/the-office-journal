@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FQ+m0Lt2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9M6X8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9M6X8Q",
     "description": "Anker Power Bank, 10,000mAh 30W with USB-C Travel Essential Portable Charger is the top pick in this comparison. Speedy 30w charging: experience cutting-edge 30w fast charging technology, twice as fast as 5v/3a chargers. 4-inch built-in USB-C cable is tested to endure over 10,000 bends, ensuring it stands up to the rigors of everyday use.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Speedy 30w charging",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GzEENvuwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB1FW5FC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB1FW5FC",
     "description": "INIU 10000mAh 45W Fast Charging Portable Charger is a strong alternative worth comparing directly against the top pick. 45W pro speed portable phone charger: this 45w fast charger boosts an iphone 17 pro max to 76%, a galaxy s25 ultra to 84%, or an ipad pro to 60% in just 30 minutes (charging from 20%). 4ft detachable braided USB-C cable can be swapped anytime to save your investment.\n\nAgainst Anker Power Bank, 10,000mAh 30W with USB-C Travel Essential Portable Charger, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "40% Smaller & lighter portable charger",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Nj43I11FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F43Z98VS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F43Z98VS",
     "description": "5W Battery Pack is a strong alternative worth comparing directly against the top pick. Without extra worry about low phone battery. 5w output) ports, 1 USB-C (18w input/22w output) port and 1, and it can charge three devices at the same time.\n\nAnker Power Bank, 10,000mAh 30W with USB-C Travel Essential Portable Charger is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Huge capacity 50000mAh portable charger - the 50000mAh power",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I0Ym5iexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9LH53B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9LH53B",
     "description": "Anker Zolo Power Bank, 20,000mAh 30W Portable Charger with Built-in USB-C is a strong alternative worth comparing directly against the top pick. 79 times, well suited to extended travel and long days. 30W two-way fast charging: charge quickly with 30w output and recharge just as fast with 20w input, keeping your devices ready in no time.\n\nAnker Power Bank, 10,000mAh 30W with USB-C Travel Essential Portable Charger is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Go beyond",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TACmxxIGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCBB2YTR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCBB2YTR",
     "description": "Anker Laptop Power Bank is the premium option here, positioned above the rest on price. 25,000mAh for long-haul power: tackle week-long trips or extended camping with 25,000mAh capacity and ultra-fast recharge speeds for the power bank when used with a 100w or higher charger. 98 ft cable that doubles as a durable carrying strap capable of enduring more than 20,000 bends.\n\nSet next to Anker Power Bank, 10,000mAh 30W with USB-C Travel Essential Portable Charger, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Triple 100w USB-C ports for multi-device charging: ideal for laptop users",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qs75jTl8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6XK77HJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6XK77HJ",
     "description": "Anker Nano Power Bank, 5,000mAh Portable Charger is a strong alternative worth comparing directly against the top pick. 5w output, ensuring your iphone 15 is ready to go when you are. Experience the convenience of a foldable USB-C connector design that keeps your iphone 15 charging cable neat and organized, well suited to those who value efficiency and order.\n\nSet next to Anker Power Bank, 10,000mAh 30W with USB-C Travel Essential Portable Charger, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Power up your iphone 15 swiftly",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X8vS3PsrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRY2ZWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRY2ZWG",
     "description": "5W PD Portable Charger is the most affordable pick here that still clears the capability floor for this category. This 10000mAh portable charger with built-in type-c and lightning cords is a travel useful.\n\nAgainst Anker Power Bank, 10,000mAh 30W with USB-C Travel Essential Portable Charger, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Airlines cap carry-on power banks at 100 watt-hours without prior approval, and 160Wh is the hard ceiling even with permission, so check the Wh rating, not just the mAh number, before flying with one.",
     "specs": [
       "Power bank measuring 5.3×2.7x0.55 inch and weighing only 8.1oz",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DNDSYNwEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJQ7F16T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJQ7F16T",
     "description": "UGREEN Nexode 25000mAh 145W 3-Port USB-C Power Bank for iPhone 17 Pro Max is a strong alternative worth comparing directly against the top pick. 0, deliver a total of 145w fast charging.\n\nHeld up against Anker Power Bank, 10,000mAh 30W with USB-C Travel Essential Portable Charger, both cover the basics equally well, what actually separates them is recharge the battery pack in just 2 hours using a 65w pd charger (not included).\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The mAh figure on the box is measured at the battery's internal voltage, not the 5V your phone actually charges at, so the real usable charge is meaningfully lower than the advertised number suggests.",
     "specs": [
       "Ultra-fast 145w charging: with pd3.1 and qc3.0, deliver a total of 145w fast charging",

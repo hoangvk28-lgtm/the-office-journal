@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416hfwjZW2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSKDXSL5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSKDXSL5",
     "description": "YOOPAI Large Resin 3D Printer Enclosure with Ventilation Kit & LED Light is the strongest all-around choice here. 2 Times wider, can accommodate your resin printer and curing machine, to avoid odor leakage. Say hello to a clean and hassle-free resin printing experience with our resin 3D printer enclosure!\n\nSet next to SKOUPHY Double Space Resin 3D Enclosure with Ventilation Kit LED Light, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Double space, accommodating two resin printers",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41o7hnHdztL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMQSYF5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMQSYF5Q",
     "description": "SKOUPHY Double Space Resin 3D Enclosure with Ventilation Kit LED Light is a strong alternative worth comparing directly against the top pick. Powerful odor eliminate effect, ventilation duct kit effectively absorbs and emits odors.\n\nNoise reduction, dustproof, waterproof and fire prevention, a detail worth checking closely before choosing between this and YOOPAI Large Resin 3D Printer Enclosure with Ventilation Kit & LED Light.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Double the space, make resin 3D printing easier",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MD5mWlR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY8CYDG7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY8CYDG7",
     "description": "YOOPAI Multifunctional Resin 3D Printer Enclosure with Ventilation Filter is a strong alternative worth comparing directly against the top pick. Internal heat insulation design effectively enhanced warming affect, allowing you to print at a relatively constant temperature, allowing for better resin flow and printing stablely. Compatible with elegoo photon mono / saturn/ mars / halot series lcd sla DLP 3D printers.\n\nSet next to YOOPAI Large Resin 3D Printer Enclosure with Ventilation Kit & LED Light, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Say hello to a clean and hassle-free resin printing experience with our resin 3D printer enclosure",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ri+g35IFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CR6CGJVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CR6CGJVC",
     "description": "YOOPAI 3D Printer Enclosure is a low-cost pick that doesn't skip the essentials. Provides a stable and controlled environment for your prints, maintaining a consistent temperature during printing ensures that you produce high-quality prints while avoiding print failures and material wastage. Designed with durable, fire-resistant materials and a sturdy structure, the enclosure helps protect your 3D printer during operation.\n\nSet next to YOOPAI Large Resin 3D Printer Enclosure with Ventilation Kit & LED Light, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Dust-resistant design, added protection",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Y+uClljFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2P8ZHLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2P8ZHLD",
     "description": "Multifunctional 3D Printer Enclosure Ventilation Eliminate Odors Tent Cover is a strong alternative worth comparing directly against the top pick. The enclosure is designed with a uv block window, which protects the resin prints from harmful uv rays while allowing you to monitor the printing progress and quality. This resin 3D printer enclosure is equipped with ventilation to extract smoke and maintain a safe working environment.\n\n1Set 3D printer enclosure with 3-layers filter adjustable speed ventilation kit, a detail worth checking closely before choosing between this and YOOPAI Large Resin 3D Printer Enclosure with Ventilation Kit & LED Light.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Uv sheet block window",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VkDKa30wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0995VTBLS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0995VTBLS",
     "description": "Creality 3D Printer Enclosure Fireproof and Dustproof Tent Constant Temperature is a strong alternative worth comparing directly against the top pick. The interior uses pure aluminum film and flame retardant appearance material.\n\nThe gap between this and YOOPAI Large Resin 3D Printer Enclosure with Ventilation Kit & LED Light isn't in the essentials, it shows up in folding storage, easy to carry.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Storage size",

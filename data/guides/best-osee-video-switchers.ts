@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416ojTtXYiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V",
     "description": "Osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher is the top pick in this comparison. The osee gostream deck video switcher comes with 4 HDMI inputs and 2 HDMI outputs, allowing you to connect four different media sources and two displays for multiview and monitoring. The osee gostream deck video switcher features various audio control buttons and adjustable knobs.\n\nThis live streaming video switcher can simultaneously stream to 3 platforms like youtube, facebook, zoom, or any RTMP server via the ethernet port, a detail worth checking closely before choosing between this and Osee GoStream Duet Multiple Camera SDI and HDMI Live Stream Video Mixer Switcher.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Rich connection ports",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wjrd9aanL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ98YVY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ98YVY3",
     "description": "Osee GoStream Duet Multiple Camera SDI and HDMI Live Stream Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. Unlimited inputs select from 4*SDI, 4*HDMI and USB-type c, NDI HX source and sd/ssd playback. Control your live event via gostream built-in gui & gostream computer software (both for mac and win) & bitfocus companion.\n\nWeighing this against osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher, rich key effects and transitions: multisource, luam key, chroma key, pattern key, pip, dsk ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Enriched inputs selection",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ojzbvXqAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F28ZL6F2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F28ZL6F2",
     "description": "Osee GoStream Duet 8 ISO Live Streaming Video Switcher is a strong alternative worth comparing directly against the top pick. Features 4x 4K-HDMI and 4x SDI physical inputs, allowing you to seamlessly mix various professional cameras and sources without external converters or adapters. Records clean individual feeds from all 8 input channels independently to external ssds or sd cards, providing exceptional workflow flexibility and reliable post-production recovery.\n\nAgainst osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Features 4x 4K-HDMI and 4x SDI physical",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DgFYE2UqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQBQDXHF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQBQDXHF",
     "description": "Osee GoStream Duet Kit All in One Pro Live Streaming Multi-Camera Video Mixer is a strong alternative worth comparing directly against the top pick. Includes a gostream duet switcher, a 14'' 1080*1920 screen, a slient fan, 3 cheese plates with 1/4'' & 3/8'' threads. Gostream duet kit weighs about 5kg.\n\nOsee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher covers similar ground, though with 4 HDMI/SDI inputs, 2 HDMI outputs and 2 USB ports, it provides great flexibility to have pgm out while retaining the multiview to monitor is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "All in one package",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417oNGbLD1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBP925KT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBP925KT",
     "description": "Osee GoStream Deck Pro 4-Ch HDMI Live Streaming Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. Record high-bitrate mp4 video directly to a sd card while outputting via USB to streaming software such as obs, zoom, or teams. Built-in hardware encoder allows live streaming via ethernet to up to 3 platforms simultaneously without requiring an external computer.\n\nConnect up to 4 HDMI sources plus an extra USB camera input to seamlessly mix cameras, laptops, and webcams, a detail worth checking closely before choosing between this and osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Sd card recording & USB streaming",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H0wGUbSzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4472V2Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4472V2Z",
     "description": "Osee GoStream Omni 12 ISO Video Switcher is the priciest pick in this lineup. Connect 8 cameras directly via HDMI (up to 4k60) or 3g-SDI (1080p60). Say goodbye to monitoring cpu usage, lag, dropped frames, and crashes.\n\nWeighing this against osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher, record pgm & 8 ISO channels to ssd/cfexpress with zero dropped frames, and stream to 3 platforms ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Unmatched 12ch input flexibility",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Osm0c9+FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7MFWJSZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7MFWJSZ",
     "description": "Osee GoStream M2 Capture Card is the most affordable pick here that still clears the capability floor for this category. Two 4k60 HDMI inputs to connect with two different streaming source, such as camera, gaming device. 0, thus you could record the most smoothly game video and audio.\n\nThe gap between this and osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher isn't in the essentials, it shows up in no need to install any drivers, no need to provide external power, the 4K capture card is plug and play.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Two 4k60 HDMI inputs to connect",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511iJcHrATL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHYCPFV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHYCPFV9",
     "description": "Osee GoStream Duet 8 ISO Kit All in One Pro Live Streaming Multi-Camera Video is a strong alternative worth comparing directly against the top pick. Includes a powerful gostream duet 8 ISO switcher, a 14'' 1080*1920 screen, a slient fan, 3 cheese plates with 1/4'' & 3/8'' threads. 0 webcams, 4x NDI-HX, 2x mp4 player, 4x srt or RTMP.\n\nGostream duet 8 ISO kit video switcher can be powered by ac in, dc in(v-mount), or a USB power bank, a detail worth checking closely before choosing between this and osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "All in one package solution",

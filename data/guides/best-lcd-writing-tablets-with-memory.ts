@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4131yLyXeiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Y52L628?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Y52L628",
     "description": "A memory lock button prevents the screen from accidentally erasing, useful for keeping a note or drawing visible for a while, sold as a 2-pack at a very low price.\n\nVery low price for two screens with lock protection. On price, it comes in below LCD Writing Tablet Colorful 10 Inch Electronic Graphics Doodle Board eWriter Drawing Pad with Memory Lock Kids & Adults Home School Office Handwriting Tablet Gifts, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.5 inch screen, 2-pack",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41N90PNPrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26",
     "description": "A larger 10 inch screen with the same memory lock functionality, protecting currently displayed writing from accidental erasing at a similarly low price.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "10 inch colorful screen",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mW8eNlhfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08R6R26VR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08R6R26VR",
     "description": "The same TIQUS memory lock 2-pack in a plain black finish, appropriate for buyers wanting the accidental-erase protection in a more professional-looking screen.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.5 inch screen, 2-pack",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31EkRVyVyBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00E8CIGCA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00E8CIGCA",
     "description": "If a memory lock feature isn't what you actually need, and you want genuine data retention, this is the model that delivers it, syncing handwritten notes to an app over Bluetooth before you erase.\n\nThe real tradeoff against that pick: Higher price reflecting the added sync technology.\n\nOn the other side, Verify current price and app compatibility.",
     "specs": [
       "Bluetooth sync for note saving",

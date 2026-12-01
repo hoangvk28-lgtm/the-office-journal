@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21lO76dEODL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0777L5YN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0777L5YN6",
     "description": "41 oz) while still including dual Ethernet ports, OpenWrt firmware, and OpenVPN/WireGuard client and server support, a rare combination of genuine pocket size and real feature depth. Its flexible power options, laptop USB, power bank, or 5V/2A DC adapter, mean you're not tied to a specific charger.\n\nCompared to the TP-Link Nano pick below, this one adds OpenWrt customization and VPN server capability at nearly the same ultra-light weight, a meaningfully more capable option for the same portability tradeoff.\n\nBest for buyers who want genuine pocket-sized portability without sacrificing OpenWrt customization or VPN server capability.",
     "specs": [
       "39g weight, dual Ethernet ports",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318sQdwKTxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073TSK26W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073TSK26W",
     "description": "This router's listing specifically states the same 39g weight as the AR300M16 above at a lower price, with OpenVPN client pre-installed and dual Ethernet ports for wired connectivity options. Its intuitive mobile app and web admin panel are specifically called out for quick, accessible setup.\n\n4GHz only rather than dual-band.\n\nBest for budget-conscious buyers who want the same ultra-light 39g size with basic OpenVPN support at a lower price.",
     "specs": [
       "39g weight, dual Ethernet ports",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31C-MpogboL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00TQEX8BO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00TQEX8BO",
     "description": "This router's listing specifically states support for 5 distinct operation modes, Router, AP, Client, Repeater, and WISP, more mode flexibility than most compact travel routers in this comparison offer. Its industry-leading 2-year warranty with unlimited 24/7 technical support backs a pocket-sized nano design.\n\nINet picks above, this one skips OpenWrt and VPN client software entirely in favor of a simpler, mode-based setup with more operational flexibility for different network scenarios.\n\nBest for buyers who want maximum flexibility across different network scenarios (repeater, WISP, client) without needing OpenWrt or VPN features.",
     "specs": [
       "300Mbps, 2.4GHz, 5 operation modes",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IIa0Z010L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N5RCZQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N5RCZQH",
     "description": "This router's listing specifically states it creates a Wi-Fi network via Ethernet, a design purpose built for hotel rooms or rentals that only provide a wired internet jack with no Wi-Fi. Its AC750 dual-band speed and one-switch mode selector for home, hotel, or on-the-road use simplify switching contexts.\n\nBest for buyers who frequently stay in properties with only a wired Ethernet jack and no Wi-Fi available.",
     "specs": [
       "AC750 dual-band Wi-Fi",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is the dock for a newer Air that can drive displays natively: a Thunderbolt 4-certified dock that Plugable lists for M4 and M5 MacBooks, supporting two 4K HDMI monitors or a single 6K display without drivers.\n\nIt adds 100W charging, which is far more than an Air needs but leaves headroom for other devices, plus six USB ports, an SD slot and Ethernet.\n\nOn an M1 or M2 Air it will still drive only one external display, and it costs about $200 at the time of writing.",
     "specs": [
       "Thunderbolt 4 certified, 40Gbps",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31+9spHrv7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7C8Q9FX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7C8Q9FX",
     "description": "The TobenONE 18-in-2 is the pick for M1, M2 or M3 Air owners who want two monitors with the lid open: it uses DisplayLink to add a second 4K 60Hz display beyond the chip's native limit.\n\nIt includes a 150W power adapter, 2.5G Ethernet, 10Gbps USB-C, seven USB ports and an SD 4.0 reader, which makes it a full desk hub.\n\nDisplayLink needs a driver, adds some processor load, and is less suited to color-critical editing. It is bulkier than a single-cable hub.",
     "specs": [
       "Displays: dual 4K 60Hz (DisplayLink)",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415xnkJZznL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLXBNVJ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLXBNVJ5",
     "description": "The PULWTOP is the budget route to two monitors on an older Air: dual HDMI outputs at 4K 60Hz via DisplayLink, for about $70 at the time of writing.\n\nIt adds 10Gbps USB-A and USB-C, an SD/TF slot, Ethernet and power pass-through.\n\nIt has fewer ports than the TobenONE docks, a plastic build, and the usual DisplayLink trade-offs.",
     "specs": [
       "Displays: dual HDMI 4K 60Hz (DisplayLink)",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41aaaej1RPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF7XFTWQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF7XFTWQ",
     "description": "The TobenONE 17-in-2 is a close sibling of the 18-in-2, listed for Macs from M1 to M5, which suits a shared desk where different MacBooks connect.\n\nIt includes a 150W charger, seven USB ports at up to 10Gbps and 2.5G Ethernet, with dual 4K displays via DisplayLink.\n\nIt costs about $10 more than the 18-in-2 at the time of writing and is close in price to the Thunderbolt Plugable. The DisplayLink trade-offs apply.",
     "specs": [
       "Displays: dual 4K (DisplayLink)",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31+VC96D8wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XH3PD25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XH3PD25",
     "description": "The Anker DL6350 is the only dock here for three external monitors, which no MacBook Air can drive natively; it does this through DisplayLink.\n\nIt offers two HDMI outputs and a DisplayPort, 10 ports in total, and works with Windows as well as macOS. Anker is an established name for DisplayLink docks.\n\nIt is the most expensive dock here at the time of writing, three DisplayLink displays add more processor load, and the output is not ideal for color-critical work.",
     "specs": [
       "Displays: 3 (DisplayLink)",
@@ -194,7 +194,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4",
     "description": "The Anker 8-in-1 is an inexpensive hub with two HDMI outputs, 85W power pass-through, gigabit Ethernet and an SD reader, for about $54 at the time of writing.\n\nThe listing does not state that it uses DisplayLink. Without DisplayLink, a MacBook Air generally cannot show different content on two monitors through a hub like this, so on macOS treat it as a one-monitor hub unless Anker confirms otherwise.\n\nThe power adapter is sold separately.",
     "specs": [
       "Outputs: 2 x HDMI (4K)",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Gpx+DZnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFS34WRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFS34WRY",
     "description": "The WAVLINK 13-in-1 is the DisplayLink dock for sharper monitors: it lists dual displays up to 5K, with two HDMI and two DisplayPort outputs so you can match your monitors' inputs.\n\nIt adds 130W power delivery, five USB ports and audio, and is listed for M1 to M4 Macs and Windows.\n\nDisplayLink trade-offs apply, and it costs more than the budget dual-display docks.",
     "specs": [
       "Displays: dual up to 5K (DisplayLink)",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41HZ73O5J4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD",
     "description": "The UGREEN Revodok Pro 210 is the small, inexpensive choice for a single external monitor: a 10-in-1 USB-C hub with HDMI, 100W power pass-through, 5Gbps data, gigabit Ethernet and an SD/TF reader.\n\nIt is easy to carry and suits travel or a minimal desk.\n\nUGREEN lists dual HDMI, but it is a USB-C hub rather than a DisplayLink or Thunderbolt dock, so on a MacBook Air expect one extended display; a second screen will generally mirror the first.",
     "specs": [
       "Display: HDMI up to 4K 60Hz (one extended display on Macs)",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Tm0295azL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC67K432?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC67K432",
     "description": "8pcs Wall Shelf Brackets Heavy Duty Floating Shelf Bracket Hidden, Invisible is our overall pick in this lineup. Note: the board thickness we refer to is the actual (not nominal) size. Say goodbye to bulky l shaped or pipe brackets.\n\n12 Pack - 10 inch Black Hidden L Shelf Bracket (1/5 Inch Thicked) Iron Floating is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Bracket has a 1\" backplate and is designed for use with boards 1.5\" thick",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Jx7hSTo6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZDRQCQ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZDRQCQ9",
     "description": "12 Pack - 10 inch Black Hidden L Shelf Bracket (1/5 Inch Thicked) Iron Floating is a strong alternative worth comparing directly against the top pick. Heavy duty design, maxium support weight of 100lb for a pair of this l bracket. Made from steel, these shelf angle supports offer a strong bearing force, our corner brace joints are well suited to hanging in a garage, living room or office.\n\n8pcs Wall Shelf Brackets Heavy Duty Floating Shelf Bracket Hidden, Invisible lands in a similar spot overall, but the deciding factor between the two is all screws included - black screws needed to install your new shelf brackets are included.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Heavy duty design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61tUqVPcK-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB34NW5Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB34NW5Z",
     "description": "Goovilla Shelf Bracket is a strong alternative worth comparing directly against the top pick. In order to ensure that each shelf bracket can be at 90° to the maximum extent possible, we add a rigorous picking process before the shelf brackets are packaged. Our floating shelf hardware is made of thick, heavy-duty iron, stamped and bent in one piece, no welds are not easy to break with better toughness.\n\nWe provided 6in, 8in, 10inch and 12inch brackets for floating shelves, a detail worth checking closely before choosing between this and 8pcs Wall Shelf Brackets Heavy Duty Floating Shelf Bracket Hidden, Invisible.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Standard 90° bending",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nT8wBybLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DSZ3LFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DSZ3LFW",
     "description": "Starunder 6 Inch Floating Shelf Brackets, 6 Pack L‐Shape Shelf Supports is the most affordable pick here that still clears the capability floor for this category. Features a thick black matte surface coating that delivers enhanced water resistance and effective anti‐rust performance for long‐term daily use. Invisible floating shelf brackets create a clean, modern look with no visible hardware.\n\nSide by side with 8pcs Wall Shelf Brackets Heavy Duty Floating Shelf Bracket Hidden, Invisible, the real difference worth noting is ideal for floating shelves in living room, bedroom, kitchen, bathroom, garage, or office.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "High-quality metal materials",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FapGxVrFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C55HHLNY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C55HHLNY",
     "description": "Heavy Duty Shelf Brackets 10 Inch is a strong alternative worth comparing directly against the top pick. This set of steel metal shelf brackets is 5mm thick and very strong and durable. 5\" and fit 1\" x 12\" and 2\" x 12\" boards.\n\n8pcs Wall Shelf Brackets Heavy Duty Floating Shelf Bracket Hidden, Invisible covers similar ground, though heavy duty screws and drywall anchors needed to install shelf brackets are included is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Heavy duty shelf brackets",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316S81KdpxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBV53K6P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBV53K6P",
     "description": "2pcs Floating Shelf Bracket Heavy Duty Floating Mantel Bracket Black Metal is the top-tier pick in this comparison. This heavy duty floating mounting brackets compatible with most wood boards from 1\" to 4\", including oak, walnut, maple, cherry, ash, hickory, pine, cedar, etc.\n\n8pcs Wall Shelf Brackets Heavy Duty Floating Shelf Bracket Hidden, Invisible covers similar ground, though the black shelf bracket made from thick galvanized steel with die-casting and stamping process is what tips the choice one way or the other.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Skip the complex woodwork",

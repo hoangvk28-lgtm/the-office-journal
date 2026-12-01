@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TE5MEFVFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PG5PGG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PG5PGG2",
     "description": "Candle Warmer Plate Safely Releases Scents Without a Flame- Used as Candle Jar is our overall pick in this lineup. This electric jar warmer allows you to safely enjoy the beautiful smells of your favorite candles without ever having to see or worry about a flame. This reliable desk and kitchen top warmer will ensure your favorite coffee/tea and soups will be maintained at well suited temperature.\n\nHeld up against BEARWIND Coffee Mug Warmer for Desk, both cover the basics equally well, what actually separates them is you can place the warmer on almost any flat surface.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Safely release candle scent",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xNNvPg78L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN",
     "description": "BEARWIND Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. Fast heat, 4 temps: never drink cold coffee again! Enjoy peace of mind with a smart 2 to 12 hour timer and 4-hour auto shut-off.\n\nThe bright, intuitive display shows both heat and timer at a glance, which is the main thing that distinguishes this pick from Candle Warmer Plate Safely Releases Scents Without a Flame- Used as Candle Jar.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Fast heat, 4 temps",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3145vMYOnuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9N7K3V9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9N7K3V9",
     "description": "HouseGem Large Candle Warmer Plate is a strong alternative worth comparing directly against the top pick. Cup coffee warmer uses v0 flame-retardant material, LED light prevent accidental touches. Just plug it in and press the button, our electric coffee cup warmer warms drinks like milk, coffee, and tea safely, allowing you to enjoy candle scents without fire worries.\n\nThe gap between this and Candle Warmer Plate Safely Releases Scents Without a Flame- Used as Candle Jar isn't in the essentials, it shows up in mug warmer better for flat-bottomed.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Safety material usage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VCzvLZYAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC8DS2S5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC8DS2S5",
     "description": "KitchekShop Coffee Mug Warmer-Fastest Heating & Highest Temperature is a strong alternative worth comparing directly against the top pick. Enjoy the fastest heating and highest temperature with our coffee warmer. Easily customize your drink’s warmth with four temperature settings: 131°f, 145°f, 167°f, and 185°f.\n\nAgainst Candle Warmer Plate Safely Releases Scents Without a Flame- Used as Candle Jar, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Unparalleled heating speed",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416Exp+5oSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZFGTCLR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZFGTCLR",
     "description": "Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women is a strong alternative worth comparing directly against the top pick. Unlike traditional candles, our candle lamp warmer uses light source to melt the candle evenly. Our controller features four brightness settings and a timer function, and comes with an ETL-certified switch for added peace of mind.\n\n, a detail worth checking closely before choosing between this and Candle Warmer Plate Safely Releases Scents Without a Flame- Used as Candle Jar.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Flame-free & eco-safe candle warmer",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xRTk3BzpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDB91RGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDB91RGV",
     "description": "Gaiatop Coffee Mug Warmer is a strong alternative worth comparing directly against the top pick. Keeps your coffee or beverage warm. 5 Temperature settings with memory function : the tea warmer remembers your last temperature.\n\nCandle Warmer Plate Safely Releases Scents Without a Flame- Used as Candle Jar is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Fast heating, good insulation effect",

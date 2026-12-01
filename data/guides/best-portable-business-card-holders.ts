@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+O9A6OBTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MTGFDFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MTGFDFS",
     "description": "DMFLY Slim Business Card Case for Men & Women is the top pick in this comparison. Our business card holder is made of high-quality stainless steel, the lid and the base are all metal, compare with other plastic cases, this card holder is enough solid. 3\"h, can hold business cards up to 20, depending on your business card thickness.\n\nWeighing this against Outus 2 Pcs Business Card Holder Wallet PU, Black and Coffee, Classic, why choose our stainless steel card case? Ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Metal card case",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MrpCT1ZAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T679B9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T679B9G",
     "description": "Outus 2 Pcs Business Card Holder Wallet PU, Black and Coffee, Classic is the top-tier pick in this comparison. You will receive 2 pieces business card holder in multiple colors, 1 black and 1 coffee, nice quality for long time to use. This business card holder is made of of PU leather with vertical version design, built-in magnetic closure provides quality magnetic force, convenient to use.\n\nDMFLY Slim Business Card Case for Men & Women is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Package quantity",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Z7Le6j2YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1WXT773?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1WXT773",
     "description": "Xiviers Business Card Holder, PU Leather Business Card Case Color Printing is a strong alternative worth comparing directly against the top pick. Stylish and unique printing pattern leather business card case, with a variety of marble, floral, bohemian, ripple pattern options, adding a different color to your office, life. 8 inches, suitable for business cards, credit cards, business cards, id cards, id cards and other cards, depending on the thickness of different cards, can hold about 10-25.\n\nDMFLY Slim Business Card Case for Men & Women is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "High-quality materials",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416q9ecMBHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPG46D3N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPG46D3N",
     "description": "HUAHAITGCH Business Card Holder PU Leather& Metal Business Card Case, Black1 is a strong alternative worth comparing directly against the top pick. This business card holder for purse is crafted from premium leather and polished high quality stainless steel accents. Portable business card holder case slim compact design easily fits in your pocket, purse or briefcase without extra bulk.\n\nAgainst DMFLY Slim Business Card Case for Men & Women, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Business card holder for purse is crafted from premium",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XUW+6POKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F1X78P2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F1X78P2",
     "description": "Padike Business Card Holder/ Case Professional PU Leather & Stainless Steel is a strong alternative worth comparing directly against the top pick. Business card holder is made of high quality PU leather and stainless steel. Lightweight, high quality, elegant design.\n\nAgainst DMFLY Slim Business Card Case for Men & Women, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Business card holder is made of high quality PU leather and stainless steel",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51utYL6KA-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074TZ9TS1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074TZ9TS1",
     "description": "MaxGear Business Card Holder Case is a strong alternative worth comparing directly against the top pick. Upgraded stitched construction for long-lasting use: unlike glued card holders that crack or split over time, maxgear business card holder features reinforced stitching for a tighter, more durable build. 7 inches stores business cards, id cards, and more.\n\nSide by side with DMFLY Slim Business Card Case for Men & Women, the real difference worth noting is this slim business card carrier fits comfortably in a shirt pocket, jacket, or handbag.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Upgraded stitched construction for long-lasting use",

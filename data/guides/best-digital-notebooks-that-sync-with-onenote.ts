@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "The Kindle Scribe Colorsoft is the pick if color matters in your notes: its color E Ink display means highlights and colored ink can be preserved when you export a notebook or annotated PDF for OneNote.\n\nIt has 64GB of storage. Getting notes into OneNote is still a two-step process: export from Kindle, then import into OneNote.\n\nIt was the most expensive option here at the time of writing, and there is no automatic sync.",
     "specs": [
       "Display: color E Ink",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P",
     "description": "The standard Kindle Scribe offers the same export-then-import route into OneNote as the Colorsoft, without color, at a considerably lower price at the time of writing.\n\nIt has a monochrome E Ink display and 16GB of storage.\n\nExported notes are black and white, and, like every device here, there's no automatic sync.",
     "specs": [
       "Display: monochrome E Ink",
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "The reMarkable 2 is the most established writing tablet here, with the largest base of buyer feedback among the E Ink devices, and it comes bundled with the Marker Plus stylus.\n\nIt exports pages to PDF for manual import into OneNote. reMarkable gates its full cloud features behind the paid Connect subscription, so check which features you need are included without it.\n\nIt costs more than the standard Kindle Scribe at the time of writing, and there's no native OneNote sync.",
     "specs": [
       "Stylus: Marker Plus included",
@@ -126,7 +126,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "329",
     "imageUrl": "https://m.media-amazon.com/images/I/41StVO0JWOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP",
     "description": "The XPPen 3-in-1 may make file transfer more direct: its app environment is more open than the Kindle or reMarkable ecosystems, which may let you move exports into OneNote with fewer steps. Confirm what apps it supports before relying on that.\n\nIt has a 10.95-inch color display and exports PDFs or images, and it was the lowest-priced tablet here at the time of writing.\n\nIt has less buyer feedback than the Kindle Scribe or reMarkable.",
     "specs": [
       "Display: 10.95\" color",
@@ -156,7 +156,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "26,593",
     "imageUrl": "https://m.media-amazon.com/images/I/41DUQEUXetL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK",
     "description": "The Rocketbook Fusion is the low-cost alternative: you write on reusable paper pages, scan them with the Rocketbook phone app, and send the scans to cloud services, from which they can go into OneNote.\n\nIt is a letter-size undated productivity planner with extensive, positive buyer feedback, and it costs a small fraction of any tablet here.\n\nIt is a different workflow entirely: there's no screen, and each page needs scanning. Check the Rocketbook app's current list of destinations, as OneNote support may make the transfer simpler.",
     "specs": [
       "Format: reusable paper planner, letter size",

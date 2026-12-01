@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LOQncqszL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSWK727K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSWK727K",
     "description": "02mm are documented figures that put this ahead of AnoleX's own 3030-Evo Max on precision. HGH-15 dual linear rails with dual-bearing 1204 ball screws on every axis specifically target vibration reduction and stepper motor longevity.\n\n2 N/m torque) give more headroom than the Nema17 motors common on this class of machine, with closed-loop interfaces for plug-and-play upgrades later. 3a firmware on the ESP32 board supports 4th-axis rotation, coolant control, and closed-loop stepper motors out of the box.",
     "specs": [
       "±0.005mm repeatability, ±0.02mm on 6061 aluminum",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xCOD7Am4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3KQ3HTK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3KQ3HTK",
     "description": "5kW water-cooled spindle kit that ships pre-wired, with the inverter enclosed and parameters preset, so there's no VFD programming required before first use. The spindle's real-time digital display replaces guesswork about overheating or underpowering.\n\nThe water cooling system automatically activates when the spindle starts, giving better heat dissipation and quieter operation than an air-cooled equivalent, particularly useful for longer machining runs.",
     "specs": [
       "1.5kW water-cooled spindle, pre-wired",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qT8visyJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9VQGNMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9VQGNMM",
     "description": "A longer Y-axis table gives a 300 x 600mm bed and a large 300 x 600 x 73mm effective processing area, meant specifically for projects needing large or multiple pieces machined at once. 5kW spindle kit as its 3030 and 4030 siblings in this lineup.\n\nMGN-15 dual linear guides and T8 lead screws on every axis handle metal cutting loads, and a 650mN·m stepper motor gives real torque advantage over the 420mN·m common on standard Nema17 setups. 3a firmware on the ESP32 board adds 4th-axis rotation and closed-loop stepper support, and major components arrive pre-assembled with clear cable management.",
     "specs": [
       "300 x 600mm bed, 73mm effective depth",

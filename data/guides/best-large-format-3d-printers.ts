@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QJrtDu-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161",
     "description": "FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is the strongest all-around choice here. Powered by an all-metal corexy frame and 20,000mm/s2 acceleration, adventurer 5m pro reaches speeds up to 600mm/s.\n\nSnapmaker U1 3D Printer, 4-Toolhead with 5s Toolchanger, Multi-Color Printing is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Powered by an all-metal corexy frame",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qpKUZLCvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYP89RTN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYP89RTN",
     "description": "Snapmaker U1 3D Printer, 4-Toolhead with 5s Toolchanger, Multi-Color Printing is a strong alternative worth comparing directly against the top pick. Unlike traditional filament-changing systems, snapmaker u1 3D printer swaps toolheads instead of repeatedly loading, unloading, and purging filaments. Snapmaker u1 3D printer combines rigid and flexible materials, water-soluble supports, and engineering materials in a single print.\n\nAgainst FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Powered by the snapswap system, snapmaker u1 multi-color 3D",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y7nD73xRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF7YZ36Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF7YZ36Q",
     "description": "QIDI MAX4 3D Printer is a strong alternative worth comparing directly against the top pick. The max4 series does not come with the polar cooler.\n\nAgainst FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Qidi max4 has a 390×390×340mm printing area",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VOIMGRbCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSMWMS8R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSMWMS8R",
     "description": "Anycubic Kobra S1 Max Combo 3D Printer is a strong alternative worth comparing directly against the top pick. Built with a solid all-metal frame that stays rock-steady even at top speed. Delivers up to 600mm/s print speed and 20,000mm/s2 acceleration, finishing a standard benchy in just 15 minutes.\n\nFLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Anycubic kobra s1 max combo has extra-large 350x350x350mm3 workspace",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kk5nwoVWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9XZLSBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9XZLSBM",
     "description": "LONGER New LK10 Plus 3D Printer, 320×320×400mm Large Printer Volume is the most affordable pick here that still clears the capability floor for this category. Longer new lk10 plus 3D printer, 320×320×400mm large printer volume.\n\nFLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Longer new lk10 plus 3D printer"
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tFDFhE7gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK9NR69S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK9NR69S",
     "description": "Sovol SV08 MAX CoreXY 3D Printer is a strong alternative worth comparing directly against the top pick. Sovol sv08 max redefines true large-format printing, slashing print times by up to 50%. With compact design, minimal moving mass, and optimized motion path, the corexy system enables sovol sv08max faster acceleration, reduced vibration, and unmatched print precision.\n\nSet next to FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Go big without slowing",

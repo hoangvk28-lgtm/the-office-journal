@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GKkLa3pqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZTYGGTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZTYGGTJ",
     "description": "An all-aluminum frame with a linear rail Z-axis is a meaningful step up in rigidity from the plain rod-and-bearing Z-axis common on entry routers at this price. The dust-resistant controller box keeps the emergency stop and home buttons accessible without extra debris exposure.\n\nTwo spindle clamps (52mm and 65mm) cover the stock 60W and optional 300W spindle, and pre-wired, pre-assembled main parts get it running in 10 to 15 minutes. 36 in work area is expandable with an optional Y-axis extension kit.",
     "specs": [
       "15.75 x 15.75 x 2.36in work area",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C+HNGur7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6RC2RFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6RC2RFF",
     "description": "2 Nm of torque, reaching rapid moves up to 10,000mm/min, both specific and checkable figures. Built-in support for a 4th-axis rotary module (sold separately) unlocks 360-degree engraving on cylindrical items like mugs and chess pieces.\n\n74 in work area expands further with a separate X-axis extension kit.",
     "specs": [
       "NEMA23 closed-loop steppers, 2.2 Nm torque",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HN3TwYcHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHQXSBXH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHQXSBXH",
     "description": "16mm XY and 12mm Z ball screws paired with HG-15 linear rails on a heavy-duty aluminum frame deliver industrial-grade rigidity for a desktop machine. 6 N·m of torque with intelligent stall and step-loss protection, supporting speeds up to 5,000mm/min.\n\n5kW VFD spindle, or 20W/40W/80W engraving modules, all via the included 65mm clamp, genuine flexibility rather than a locked-in spindle. 5ms on every axis, and a reserved 4th-axis port leaves room to expand later.",
     "specs": [
       "17.3 x 17.3 x 4.72in active area",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410-4WIl2RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPXB29SN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPXB29SN",
     "description": "5kW VFD spindle upgrade kit already installed, using the included 65mm clamp for a proper fit rather than an aftermarket adapter. 72 in workspace is large-format among desktop CNC routers.\n\n6 N·m closed-loop NEMA23 stepper motor drives the frame, and the integrated VFD controller requires no complex wiring to set up, a real time-saver over a separate VFD purchase. The compact VFD system runs with low noise and immediate heat dissipation during carving, and includes a 1/4 inch collet with ER11 collet compatibility for other sizes.",
     "specs": [
       "33 x 33 x 4.72in work area",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wmQeNJjxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2W3W9F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2W3W9F7",
     "description": "A 500W brushless spindle is purpose-built for continuous, heavy-duty engraving, running quieter and more efficiently than brushed alternatives while lasting longer under marathon sessions. The 600 x 600mm active work area and 100mm Z-axis pass height are both large figures for a hobby-class machine.\n\nA strengthened X-axis aluminum extrusion specifically reduces high-speed vibration, and the redesigned FoxAlien Dual-Motion Board allows a future upgrade to closed-loop steppers without replacing the whole control system. A dedicated 4th-axis port means switching to rotary engraving doesn't require unplugging the Y-axis, unlike traditional setups.",
     "specs": [
       "600x600mm work area, 100mm Z-height",

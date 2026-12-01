@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wM3LKpVAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L9SM2DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L9SM2DK",
     "description": "ViewSonic PX701-4K UHD Projector is the top pick in this comparison. True 4K uhd home theater projector: elevate your viewing with stunning 4K (3840x2160p) resolution and 3,200 ANSI lumens; well suited to delivering sharp, detailed images in gaming dens and media rooms with ambient light. 2ms input lag; well suited to competitive gaming where every millisecond counts.\n\nSide by side with 4K-Projector with WiFi and Bluetooth, the real difference worth noting is vibrant colors and HDR support: experience enhanced visual depth and a wide color gamut with HDR/hlg compatibility and supercolor technology; bringing cinematic realism to your favorite movies and modern games.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "True 4K uhd home theater projector",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51F5hjVx-3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5D3XTSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5D3XTSF",
     "description": "4K-Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. Stunning visual feast, full decoding 4K & ai-powered color enhancement: with the powerful mtk9660 chipset and a robust 2+8gb memory configuration, the native 1080p outdoor projector delivers true 4K decoding. Effortless setup, auto focus & 6d keystone correction: setting up your home theater has never been easier!\n\nViewSonic PX701-4K UHD Projector covers similar ground, though seamless connection, wi-fi 6 & bluetooth support: equipped with wi-fi 6, the kogata projector with WiFi and bluetooth ensures smooth, lag-free streaming and screen mirroring from your ios or android devices is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Unlimited streaming, compatible with netflix & dolby",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51R8227Xr5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXV4XTK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXV4XTK2",
     "description": "Outdoor-Projector-4K with WiFi6 and Bluetooth Compatible with Netflix is a strong alternative worth comparing directly against the top pick. The upgraded x9 pro 4K projector builds on the classic x9 proyector with superior speakers, higher brightness, and the exclusive vidaa os, designed to feel like a smart tv but perform even smoother. This smart projector delivers buttery‑smooth playback with popular streaming pre‑loaded, compatible with netflix, youtube, and prime video are ready with one tap.\n\nHeld up against ViewSonic PX701-4K UHD Projector, both cover the basics equally well, what actually separates them is delivering a real 920 ANSI lumens (iso‑standard), the 4K projector outperforms many that inflate their \"3500 brightness\" claims.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Upgraded x9 pro 4K projector builds",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31c6SvNoaOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYP5F5VL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYP5F5VL",
     "description": "XGIMI Elfin Flip 4K Portable Projector with wifi and bluetooth is a strong alternative worth comparing directly against the top pick. Ultimate 4K cinematic immersion, redefine your home theater with breathtaking 4K uhd clarity. RGB triple laser brilliance & precision, experience professional-grade color with the high-performance RGB triple laser light source.\n\n3:1 optical zoom allows you to adjust the screen size perfectly to fit your space without any loss of quality, which is the main thing that distinguishes this pick from ViewSonic PX701-4K UHD Projector.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Ultimate 4K cinematic immersion, redefine your home",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DKnsukIaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRBQ3ZHH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRBQ3ZHH",
     "description": "BenQ LK936ST 4K Ultra HD Short-Throw Laser DLP Projector is the priciest pick in this lineup. Experience vibrant visuals with 5100 ANSI lumens, ensuring clear and bright images even in well-lit environments, well suited to impactful presentations and immersive viewing. Immerse yourself in stunning detail with native 4K uhd (3840 x 2160) resolution, delivering exceptional clarity and sharpness for professional presentations and home theater.\n\nHeld up against ViewSonic PX701-4K UHD Projector, both cover the basics equally well, what actually separates them is benefit from a reliable laser light source with a lifespan of up to 20,000 hours in normal mode, reducing maintenance and ensuring consistent performance for years to come.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Experience vibrant visuals with 5100 ANSI lumens",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51y7-+r9jKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSR7HHTW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSR7HHTW",
     "description": "GTBOX C2000 Mini Projector with 5G WiFi and Bluetooth is the most affordable pick here that still clears the capability floor for this category. Advanced DLP technology & stunning visuals: experience superior image quality with texas instruments ti DLP technology. Instant auto-focus & keystone correction: say goodbye to blurry images.\n\nHeld up against ViewSonic PX701-4K UHD Projector, both cover the basics equally well, what actually separates them is truly portable with 8000mah battery: designed for life on the go.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Advanced DLP technology & stunning visuals",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O8hZe-3hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB3P6H48?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB3P6H48",
     "description": "ONOAYO Outdoor-Projector-4K with AI Auto Focus, 50WDolby Audio, Built-in Apps is a strong alternative worth comparing directly against the top pick. 0 outdoor projector brings the world’s top streaming platforms to your fingertips, no extra devices needed.\n\n0 4K projector delivers high brightness performance and 4K video decoding to unlock the pinnacle of visual performance.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Ono3pro 2.0 outdoor projector brings the world’s",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CMLolz7QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0842QPR1Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0842QPR1Z",
     "description": "Optoma HD146X 1080P Full HD Vibrant Home Theater Projector is a strong alternative worth comparing directly against the top pick.\n\nSet next to ViewSonic PX701-4K UHD Projector, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Home cinema experience",

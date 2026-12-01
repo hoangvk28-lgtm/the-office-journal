@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aaKA6+2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8HQ64P2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8HQ64P2",
     "description": "5 inch tablets that dominate this price range, while still including the lock button that keeps handwriting visible until you're ready to erase it.\n\nTIQUS specifically markets this as an upgraded version over their older tablets, with a brighter screen and thicker line rendering that makes handwriting easier to read at a glance, and the listing notes finger-writing works in addition to the included stylus, a small but useful flexibility.\n\nBest for buyers who want the largest screen size available at this price point along with reliable lock-button protection.",
     "specs": [
       "9.25\" LCD screen, 2-pack included",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J16a7QGhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PTRZB2S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PTRZB2S",
     "description": "This pack's standout feature is two built-in magnets on the back of each tablet, letting you stick it directly onto a refrigerator or any other iron surface, a genuine convenience for a family message board or grocery list that none of the other picks in this comparison specifically offer.\n\n6cm thick, it's among the thinnest options here, and the listing specifically notes the writing feel is designed to mimic real pen-on-paper resistance rather than feeling slick or unresponsive, a detail worth knowing if you've been disappointed by cheaper tablets before.\n\nBest for buyers who specifically want to mount a writing tablet on a fridge or other magnetic surface for family notes and reminders.",
     "specs": [
       "8.5\" LCD screen, 2-pack included",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ACP2gkV1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWPQ3X2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWPQ3X2H",
     "description": "33 per tablet, making it a practical choice if you want to place a writing tablet in multiple rooms or share them among family members.\n\nLike the other TIQUS picks in this comparison, it includes a lock button to preserve handwriting and works with either the included stylus or a bare finger, keeping the core functionality consistent across TIQUS's different pack sizes and configurations.\n\nBest for buyers who want the lowest per-unit cost and plan to use multiple tablets across different rooms or family members.",
     "specs": [
       "8.5\" LCD screen, 3-pack included",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418AwO5D98L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WLNFZMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WLNFZMC",
     "description": "At the lowest total price in this comparison for a single tablet, this Mafiti pick's stylus doubles as a kickstand, propping the tablet up to display a written message to family or coworkers without needing to hold it, a specific feature the multi-pack TIQUS options don't include.\n\nIts battery is a user-replaceable CR2016 coin cell rated for over 100,000 writes and erases, and the listing specifically states the update version includes thicker writing lines than earlier Mafiti tablets for easier readability at a glance.\n\nBest for buyers who want the single lowest price here and specifically like the idea of propping up a written note for others to see.",
     "specs": [
       "8.5\" LCD screen, single tablet",

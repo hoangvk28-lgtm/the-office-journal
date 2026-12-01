@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CrQFRmREL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1BYSYLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1BYSYLH",
     "description": "This runs without a host computer, preloaded with five creative apps for sketching, painting, and guided lessons. The fully laminated 11-inch 2K screen specifically reduces parallax and glare, paired with a 4096-level pressure-sensitive stylus. An octa-core processor with 6GB RAM and 128GB storage (expandable to 1TB) handles drawing apps and multitasking, backed by an 8000mAh-class battery. Six bonus items worth noting ship included: a Concepts app Pro upgrade, an Artixo VIP tutorial upgrade, a case, glove, power adapter, and screen protector. Certified to GMS, FCC, and CE with a 1-year warranty.",
     "specs": [
       "11in 2K laminated screen, standalone Android",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DnpMGVhTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRD6J83V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRD6J83V",
     "description": "The X3 Pro slim stylus here delivers genuine industry-first 16K pressure levels, double what competing standalone tablets typically offer, with 60-degree tilt recognition and no charging or pairing required. 2-inch screen uses AG-etched technology at 2160x1440 resolution in a 3:2 aspect ratio with 115% SRGB coverage.\n\nThe screen is TÜV Rheinland certified with ten steps of soft-light treatment specifically for eye comfort during long sessions. 9mm, 599g body that slips into a bag easily.",
     "specs": [
       "12.2in screen, 16,384 pressure levels",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UVvpKJLPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F76C5BXN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F76C5BXN",
     "description": "This is a genuine all-in-one Android 14 tablet with 8GB RAM and 128GB storage, no computer required, running the slim barrel version of Wacom's Pro Pen 3 with 8192 pressure levels and three buttons. Tapping the pen on screen instantly launches Wacom Canvas, mimicking the instant-access feel of opening a physical sketchbook.\n\nThe matte etched glass surface reduces glare and fingerprints while adding paper-like texture. 3 pounds, it's lighter than most laptops, and it ships with two years of CLIP STUDIO PAINT DEBUT plus trial access to Ibis Paint and other apps, a real software value beyond the hardware.",
     "specs": [
       "Android 14, 8GB RAM, 128GB storage",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jrCEMdx2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F13L4PHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F13L4PHQ",
     "description": "95-inch FHD+ (1920x1200) screen at 207 PPI with a 90Hz refresh rate, a real upgrade over the 60Hz standard on most tablets. Full-lamination and nano-etched anti-fingerprint coating minimize parallax and glare together.\n\nThe H-Pencil uses Huion's line-drawing algorithms to prevent offset, delivering 4096 pressure levels and 60-degree tilt. An 8-core CPU, 8GB RAM, and 128GB storage (expandable to 1TB) handle multitasking, backed by an 8000mAh battery and dual cameras. Clip Studio Paint and ibisPaint X ship pre-installed with up to three months of free membership.",
     "specs": [
       "10.95in FHD+, 90Hz refresh rate",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514i6-JOy3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G1B3H5V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G1B3H5V",
     "description": "1-inch Full HD IPS screen (1920x1200) and no external device required to operate. A built-in 5800mAh battery delivers up to five hours of continuous use, with USB-C charging and mobile power bank compatibility for extending sessions while traveling.\n\nThe high-sensitivity pressure pen needs no battery and supports multi-touch for zooming and panning. It ships with a suite of pre-installed drawing apps plus an adjustable stand case for both desktop and travel use, and it's certified to GMS, FCC, and CE standards with a 12-month warranty.",
     "specs": [
       "10.1in FHD IPS, standalone Android",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512sdD+9Z+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZHGCT5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZHGCT5S",
     "description": "This compact, travel-focused standalone tablet runs entirely without a computer, preloaded with five creative apps covering drawing, painting, animation, and guided lessons. The laminated 10-inch screen reduces glare and parallax, paired with a 4096-level pressure-sensitive stylus. Six bonus items worth noting ship included: Concepts app Pro upgrade, Artixo VIP tutorial upgrade, tablet case, drawing glove, power adapter, and screen protector. An octa-core processor with 6GB RAM and 64GB storage (expandable to 1TB) handles drawing apps and everyday multitasking without lag.",
     "specs": [
       "10in laminated screen, standalone Android",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+WaZphQ5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHRQDNDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHRQDNDT",
     "description": "Running Android 13 on a 1200x800 display, this is a portable canvas built for artists who want to work unchained from a desk. An MTK quad-core CPU with 4GB RAM and 64GB storage (expandable to 256GB) handles demanding design apps.\n\nA 4000mAh battery delivers up to 20 hours of drawing time, a long runway for extended sessions. Full Android integration means real access to SketchBook, ArtFlow, and ibis Paint X, with pre-installed drawing apps and tutorials aimed specifically at beginners and students getting started.",
     "specs": [
       "8in display, Android 13, standalone",

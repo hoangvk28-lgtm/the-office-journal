@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "762",
     "imageUrl": "https://m.media-amazon.com/images/I/41C-eWZ9gfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYZG2YBY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYZG2YBY",
     "description": "No RGB or gaming branding here, just the strongest bump resistance in this comparison from a deep, form-fitting cavity, the priority we weighted most heavily for a gaming desk surrounded by expensive peripherals. This remains the most proven pick across our entire cup holder research by combined rating and review volume.\n\nIt leads this comparison on the strength of its combination of rating, review volume, and build quality, worth weighing directly against the 360° Rotating Desk Cup Holder.\n\nOn the other side, No RGB or gaming-themed styling.",
     "specs": [
       "Deep form-fitting cavity",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "107",
     "imageUrl": "https://m.media-amazon.com/images/I/41O6g1jvklL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8M2JYP1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8M2JYP1",
     "description": "The 360-degree rotation lets you swing the cup away from your keyboard, mouse, and graphics card during intense gameplay moments where accidental bumps are more likely, an extra safety margin worth having on a crowded gaming setup.\n\nSet against the OOKUU Upgraded Large Desk Cup Holder Clamp, the tradeoff here comes down to price versus material and cavity depth, not a straightforward upgrade or downgrade either way.\n\nOn the other side, No gaming-specific styling.",
     "specs": [
       "360° rotating clamp base",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "162",
     "imageUrl": "https://m.media-amazon.com/images/I/41z6n2eEheL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLLCWTR4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLLCWTR4",
     "description": "This is explicitly marketed for gaming desks in its title, though the gaming relevance is mainly the large 40oz capacity common among gamers' oversized tumblers, not RGB or aesthetic features. It combines the cup holder with headphone and accessory hanging points on one clamp.\n\nRelative to the 360° Rotating Desk Cup Holder, this pick leans toward a different priority, whether that's a lower price, extra depth, or a hybrid feature the sibling pick skips.\n\nOn the other side, Gaming relevance is capacity, not aesthetic features.",
     "specs": [
       "Metal clip attachment",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "897",
     "imageUrl": "https://m.media-amazon.com/images/I/41IGPpikgiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9VBM6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9VBM6R",
     "description": "Its name references controller storage specifically, a genuine relevance to gaming setups with a spare gamepad or headset needing a home, combined with a rotating cup holder and headphone hanger on one clamp base.\n\nCompared with the 4 in 1 Metal Clip On Cup Holder Attachment for Gaming Desk above, this pick trades some of that pick's proven track record for a different balance of price and feature set, worth weighing against your own priorities.\n\nOn the other side, Each individual feature more compact than a dedicated holder.",
     "specs": [
       "5-in-1 combined clamp base",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/61tWyW9bgvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRMMZ3RG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRMMZ3RG",
     "description": "The most affordable pick still uses a fully covered cavity, real spill protection at a budget price for gamers who don't need the higher capacity or combined features of the pricier picks above.\n\nSet against the KDD 5, the tradeoff here comes down to price versus material and cavity depth, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Small review count limits confidence.",
     "specs": [
       "Fully covered cavity",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uPyXeBQVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNQC7JVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNQC7JVD",
     "description": "Maestri House ETL Listed Coffee Mug Warmer (Silver) is our overall pick in this lineup. Enjoy your drink just the way you like it with 4 precise temperature settings, 104°f, 131°f, 149°f, and 176°f. This coffee cup warmer maintains a consistent and precise temperature, preserving the flavor and aroma of your favorite coffee for a delightful experience with every sip.\n\nAgainst HouseGem Large Candle Warmer Plate, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Customizable temperature control",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3145vMYOnuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9N7K3V9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9N7K3V9",
     "description": "HouseGem Large Candle Warmer Plate is a strong alternative worth comparing directly against the top pick. Cup coffee warmer uses v0 flame-retardant material, LED light prevent accidental touches. Just plug it in and press the button, our electric coffee cup warmer warms drinks like milk, coffee, and tea safely, allowing you to enjoy candle scents without fire worries.\n\nMug warmer better for flat-bottomed, which is the main thing that distinguishes this pick from Maestri House ETL Listed Coffee Mug Warmer (Silver).\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Safety material usage",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316muR8i60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YCVYCQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YCVYCQ2",
     "description": "ASAWASA Candle Warmer for Large Jar is a low-cost pick that doesn't skip the essentials. It has 17w power, the maximum temperature of the surface iron sheet can reach 130-150 °c. Made with grs‐certified recycled material.\n\nSet next to Maestri House ETL Listed Coffee Mug Warmer (Silver), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Enjoy fragrance and warmth",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418DMXkSP8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C68YFPSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C68YFPSG",
     "description": "SWEETFULL Coffee Mug Warmer is a strong alternative worth comparing directly against the top pick. 2\" super large heating panel, which can quickly heat coffee in cups of various sizes. Designed for worry-free use, this coffee mug warmer features 4h auto shut off to help prevent overheating during extended use.\n\nSet next to Maestri House ETL Listed Coffee Mug Warmer (Silver), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Updated 3 temperature settings",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xNNvPg78L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN",
     "description": "BEARWIND Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. Fast heat, 4 temps: never drink cold coffee again! Enjoy peace of mind with a smart 2 to 12 hour timer and 4-hour auto shut-off.\n\nMaestri House ETL Listed Coffee Mug Warmer (Silver) covers similar ground, though the bright, intuitive display shows both heat and timer at a glance is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Fast heat, 4 temps",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oriSCkd1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FL5V5N0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FL5V5N0",
     "description": "Home-X Mug Warmer is a strong alternative worth comparing directly against the top pick. Heated plate keeps mugs and beverages warm. Keep the morning coffee hot at your desk while you work, or keep a cup of hot tea steamy while you relax on the couch.\n\nHome-x is a registered trademark of simply home solutions, which is the main thing that distinguishes this pick from Maestri House ETL Listed Coffee Mug Warmer (Silver).\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Heated plate keeps mugs and beverages warm",

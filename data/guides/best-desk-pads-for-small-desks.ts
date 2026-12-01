@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21NnLPUiwgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKLRPKD8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKLRPKD8",
     "description": "The Smead is the sensible pick for a small desk: a thin vegan leather pad bonded to a faux suede underside that Smead says will not slide on wood, glass or laminate, and a surface where spills bead up and wipe away.\n\nIt works as both a mouse surface and a writing pad, from an established office-supply brand, for about $7 at the time of writing.\n\nThe listing does not give dimensions, so confirm the size.",
     "specs": [
       "Surface: vegan leather",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "The Aothia is a 23.6 x 13.7-inch waterproof PU pad with a non-slip back, for about $10 at the time of writing, sized for a laptop and mouse.",
     "specs": [
       "Size: 23.6 x 13.7\"",
@@ -92,7 +92,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WcT-+T-kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YFBYSQ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YFBYSQ4",
     "description": "This YSAGi has a PVC leather top that wipes clean and a suede back for slip resistance, for about $10 at the time of writing.\n\nThe listing does not state dimensions.",
     "specs": [
       "Surface: PVC leather",
@@ -119,7 +119,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CF62OPpgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X",
     "description": "This YSAGi PU desk protector doubles as a mouse pad and wipes clean, for about $10 at the time of writing. The listing does not state dimensions; YSAGi sells several sizes.",
     "specs": [
       "Surface: PU leather",
@@ -145,7 +145,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aoSrfEj3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNX4MTB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNX4MTB9",
     "description": "This unbranded 23.6 x 13.7-inch black PU pad matches the Aothia in size, with a non-slip design, for about $7 at the time of writing.",
     "specs": [
       "Size: 23.6 x 13.7\"",
@@ -172,7 +172,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319GzM0EaHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DV56338?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DV56338",
     "description": "The Logitech Studio Series small pad is a cloth mouse pad rather than a desk pad: a fine-weave surface for quiet gliding with a spill-repellent coating that wipes clean.\n\nIt suits a very small desk where only the mouse needs a surface.\n\nIt will not sit under a keyboard or laptop.",
     "specs": [
       "Type: small mouse pad",
@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tDuGOSlBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4QFN15?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4QFN15",
     "description": "The scalloped desk mat adds style to a small desk: 23.6 x 11.8 inches of waterproof PU with a checkered pattern and scalloped edges.\n\nAt 11.8 inches deep it is shallower than the other compact pads, which suits a narrow desk.",
     "specs": [
       "Size: 23.6 x 11.8\"",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uFPncc29L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJZDSSKC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJZDSSKC",
     "description": "This faux leather pad is 23.6 x 13.8 inches (60 x 35 cm), water-resistant, with a non-slip underside, for about $10 at the time of writing.\n\nIt is another near-identical compact pad; choose it if you prefer its color.",
     "specs": [
       "Size: 23.6 x 13.8\" (60 x 35 cm)",

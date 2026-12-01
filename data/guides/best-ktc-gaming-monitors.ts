@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417lcWdbsNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRP9VST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRP9VST",
     "description": "KTC 32 Inch 280Hz 240Hz Curved Gaming Monitor is the top pick in this comparison. 5 inch curved gaming monitor features a native 240hz refresh rate and up to 280hz. Curved monitor enhance immersion during gaming and video streaming.\n\nSet next to KTC 27 Inch Gaming Monitor 220Hz, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ktc 31.5 inch curved gaming monitor features a native 240hz refresh rate and up to 280hz",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LRkpwiSmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7R8NMFM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7R8NMFM",
     "description": "KTC 27 Inch Gaming Monitor 220Hz is a strong alternative worth comparing directly against the top pick. 5 times faster than 60hz, making dynamic images more coherent and avoiding blurring and trailing during rapid movement. 0 (144hz), and feature 100mm x 100mm wall mount install compatibility, this monitor with displayport allows for flexible connecting and setup.\n\nSet next to KTC 32 Inch 280Hz 240Hz Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Up to 220hz gaming monitor:220 frames per second update",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZPRTRWieL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5QP2LXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5QP2LXS",
     "description": "KTC 32 inch 240Hz Curved Gaming Monitor is the top-tier pick in this comparison. Protect your eyes with the curved monitor 32 inch 's anti-bluelight feature, reducing harmful blue light exposure.\n\nSet next to KTC 32 Inch 280Hz 240Hz Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vivid visuals for enhanced viewing",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516mPPUdjDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3P78F36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3P78F36",
     "description": "5 Inch 240Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. With a blazing 240hz refresh rate, motion stays fluid and blur‐free, so you can track enemies faster, react quicker, and stay ahead in every firefight. Whether you're gaming, working, or streaming, enjoy crisp visuals with vivid, true-to-life colors.\n\nSet next to KTC 32 Inch 280Hz 240Hz Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Blazing 240hz refresh rate",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nPzS+bsfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZG2D4YY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZG2D4YY",
     "description": "KTC 24 Inch Curved 240Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. 7 million colors and 106% srgb color gamut area on this curve monitor gaming. Low blue light, flicker-free and anti-glare tech work together to actively reduce eye strain and visual discomfort for enhanced comfort during extended screen use.\n\nAgainst KTC 32 Inch 280Hz 240Hz Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Fhd 24 inch PC monitor",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GtPFwyU5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSK7XB46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSK7XB46",
     "description": "KTC 24 Inch 180Hz/190Hz FHD Gaming Monitor is the most affordable pick here that still clears the capability floor for this category. This flicker-free gaming monitor offers a 180hz/190hz refresh rate and delivers smooth, detailed visuals without causing eye fatigue. This 24“ computer monitor combines a modern design with a -5° to 15° tilt.\n\nSet next to KTC 32 Inch 280Hz 240Hz Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-performance gaming monitor",

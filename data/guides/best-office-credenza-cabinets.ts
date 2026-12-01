@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cqkZKhvuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ",
     "description": "18 inch thick top rated to 300 lbs is what separates this from a typical laminate file cabinet, since that load figure is enough to safely carry a printer, an aquarium, or a flat-screen TV up to 73 inches. 5 inch deep top gives real working room for printers and media gear rather than just decorative space.\n\nBoth full-extension drawers glide on silent rails and accept Letter, Legal, and A4 files without needing a separate insert, and the bottom drawer locks for anything you want kept private. Two AC outlets and two USB ports built into the case mean you are not routing an extension cord across the room to power what sits on top.",
     "specs": [
       "300 lb top load rating, 1.18in thick top",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ajYoPd4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR",
     "description": "The desktop-integrated power strip is the standout feature here, letting you charge a phone, run a desk lamp, or plug in a laptop without ever bending down to hunt for a wall outlet. Six open compartments up top handle active folders and small supplies, while three differently sized drawers below separate letter and A4 documents from miscellaneous items.\n\nA single door cabinet at one end covers personal items you would rather not display, and the shelf height inside adjusts to fit taller binders or shorter stacks. It ships in two parcels to keep each box manageable, though that also means the two boxes can arrive on different days.",
     "specs": [
       "60in wide, 6 open compartments, 3 drawers",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413VkTgy8TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTYW893W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTYW893W",
     "description": "The bottom drawer is the one worth noting here since it includes built-in hanging file rails sized for standard A4 and Letter folders, so there is no separate hardware to buy or install before it can hold hanging files. The two drawers above it are shallower, roughly 6 inches deep, and are sized more for silverware, remotes, or notebooks than paperwork.\n\nA left-side compartment uses space-saving sliding doors that need zero clearance to open, which matters if the cabinet sits in a tight corner, and its two adjustable shelves move between three height settings. Two heavy-duty anti-tip anchors are included standard rather than sold separately, which is worth checking for on comparable pieces that treat anti-tip hardware as an add-on.",
     "specs": [
       "60.2in wide top, 3 drawers, sliding-door cabinet",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51cvgn9KfpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ66CFH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ66CFH6",
     "description": "The flexible hanging rods here handle four different file-size combinations, Legal plus Letter, Letter plus A4, Letter plus Letter, or A4 plus A4, which is more configurable than the fixed single-size rails on most competing cabinets. A pair of acrylic cabinet doors gives a clear view of what is stored behind them while still keeping dust off, and an integrated LED light adds visibility inside the display area.\n\nOnly the top drawer locks, which is worth planning around if you need more than one secured space. The 59 inch desktop is large enough for three machines running at once, and a built-in power strip with two outlets and two USB ports keeps them charged without extra cords crossing the floor.",
     "specs": [
       "59in desktop, 2 lockable drawers",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OM-iMvd5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5CNQH1C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5CNQH1C",
     "description": "Built from 15mm MDF, this is rated strong enough to support a microwave, mixer, or coffee machine directly on top, a higher load claim than typical decorative cabinets make. 3 inches, it is one of the more compact pieces in this cluster, better suited to a tight corner than a full-width credenza role.\n\nMetal soft-close hinges and polished gold handles are called out specifically for scratch and wear resistance rather than just style. Two internal shelves carry a documented weight split, 45 lbs on the middle shelf and 45 lbs on the bottom, with a combined top capacity of 100 lbs, giving real numbers rather than a vague strength claim.",
     "specs": [
       "30.3\"L x 14.6\"D x 31.3\"H, 15mm MDF",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512EPlEhyZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQKDJVBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQKDJVBK",
     "description": "The line-groove door design is a distinct manufacturing detail, described as a special production process rather than a simple surface pattern, paired with a walnut wood finish and gold handles that lean mid-century. Internal dividers adjust across three different heights, giving real flexibility for taller or shorter items rather than one fixed shelf position.\n\nThick, high-quality MDF construction is built to be scratch and water resistant, and the manufacturer notes it has passed multiple load-bearing and material tests rather than just claiming general durability. Two units can be purchased and combined for additional total storage if one alone is not enough.",
     "specs": [
       "Line-groove door design, walnut finish",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XR7nTc5bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6Y5KF4Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6Y5KF4Y",
     "description": "This uses solid acacia wood paired with anti-warp MDF panels rather than an all-engineered-wood build, which is a meaningfully different construction than most of the laminate file cabinets in this category. The geometric door pattern is hand-finished, so grain and detail will vary slightly piece to piece, a tradeoff of genuine solid-wood construction rather than a defect.\n\nTwo doors and three drawers combine with detachable, adjustable shelves for a layout that can shift between file storage and general sideboard duty. Assembly is unusually fast for a cabinet this size, arriving 90 percent pre-built so only the four legs need attaching.",
     "specs": [
       "61in wide, solid acacia wood + anti-warp MDF",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516oemPg6rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2XFK3NM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2XFK3NM",
     "description": "2 inches wide this sits on the smaller end of the credenza-style cabinets in this cluster, with four large compartments and two adjustable shelves providing flexible storage rather than fixed dividers. Grille-striped doors are the defining visual detail, giving it a distinct texture compared to plain flat-panel doors.\n\nFSC-certified wood framing paired with a waterproof, scratch-proof, and wear-proof surface targets genuine daily durability rather than just an appearance claim. Robust metal legs add stability beyond what an all-wood base typically provides, and assembly is stated at roughly 20 minutes, faster than most comparable pieces in this cluster.",
     "specs": [
       "47.2in wide, 4 compartments, 2 adjustable shelves",

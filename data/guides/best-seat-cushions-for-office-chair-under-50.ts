@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412noLbmfXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HD8B9SP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HD8B9SP",
     "description": ", a specific and checkable credential rather than a generic \"doctor recommended\" claim.\n\nAgainst the doctor-recommended picks further down this list, 5 STARS UNITED names the exact endorsing body directly, letting you verify the claim independently rather than taking a vague endorsement at face value, at a lower price than either.\n\nBest for buyers who specifically want a verifiable, named medical endorsement rather than generic \"doctor recommended\" language, at the lowest price in this comparison.",
     "specs": [
       "ACA (American Chiropractic Association) endorsed",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VlEcDpOTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5SXF6PD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5SXF6PD",
     "description": "This is the black colorway of the same large TushGuard design found in the cheaper tier, with the same 100% pure memory foam, U-shaped hollow cutout, and built-in carry handle, at a meaningfully higher price than the grey version in the under-$25 comparison.\n\nAgainst the cheaper grey TushGuard, the underlying product appears functionally identical, so the extra cost here reflects color and possibly a different specific listing rather than a functional upgrade.\n\nBest for buyers who specifically want the black colorway of TushGuard's proven design and don't mind paying more than the functionally similar grey version.",
     "specs": [
       "100% pure memory foam, U-shaped cutout",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fpqxjyyQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HPQVJMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HPQVJMW",
     "description": "ComfiLife is the only cushion in this comparison with a stated cool-off gel layer sitting on top of the memory foam specifically, a genuine feature difference from the plain memory foam cushions elsewhere in this comparison, aimed at reducing heat buildup during long sitting.\n\nAgainst 5 STARS UNITED's named chiropractic endorsement, ComfiLife's \"doctor recommended\" language doesn't name a specific organization, making it a less independently verifiable claim, though the gel layer itself is a concrete, checkable feature.\n\nBest for buyers who specifically want a cooling gel layer on top of memory foam and don't need a named, verifiable medical endorsement to feel confident in the purchase.",
     "specs": [
       "Cool-off gel layer over memory foam",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BG9kQRj3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01EBDV9BU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01EBDV9BU",
     "description": "Everlasting Comfort is the priciest pick in this comparison, positioning itself with a video-based expert endorsement referenced directly in the listing, alongside a large size specifically built for extended workday use in an office chair or car seat.\n\nAgainst the ComfiLife gel-layer pick, this uses standard memory foam without a gel layer, so the extra cost over ComfiLife reflects brand positioning and size rather than an additional cooling feature.\n\nBest for buyers specifically drawn to Everlasting Comfort's brand and video-endorsement content who want a large-size cushion for extended office or car use, without needing a gel cooling layer.",
     "specs": [
       "Large size for extended workday use",

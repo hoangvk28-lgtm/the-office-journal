@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mrdpYMuGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXR4VFJ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXR4VFJ6",
     "description": "Leemeexaa Meditation Bench,Adjustable Metal Kneeling Chair,Non-Slip Meditation is the top pick in this comparison. Crafted from pu leather with extra-thick sponge filling, this meditation stool is stylish and durable, soft and comfortable, waterproof and easy to clean. With a lightweight and compact size design, the kneeling stool is portable and easy to storage, making it well suited to travel, retreats, or simply moving between rooms, ensuring you have a comfortable seating option.\n\nIt sits close to SiliFine Meditation Bench with Carrying Bag on paper, so the real decision comes down to a specific detail rather than a big capability gap: whether you're meditating, praying, relaxing, or practicing yoga, the prayer bench enhances comfort across different environments while adding a touch of elegance to your space.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Crafted from pu leather with extra-thick sponge filling",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GkV59mLgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZQ8CSPN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZQ8CSPN",
     "description": "SiliFine Meditation Bench with Carrying Bag is a strong alternative worth comparing directly against the top pick.\n\nSet it next to Leemeexaa Meditation Bench,Adjustable Metal Kneeling Chair,Non-Slip Meditation and the two are closely matched on the fundamentals, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "See full specifications on the product listing"
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vQLCs+ERL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKF5VBYK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKF5VBYK",
     "description": "Suttqke Meditation Bench is the most affordable pick here that still clears the capability floor for this price tier. The stool features an innovative multi-level height adjustment system, allowing users to customize their seating position based on body type and posture. Crafted from high-density pu leather with extra-thick foam padding, the stool offers a cloud-like softness while being waterproof and easy to clean.\n\nIt sits close to Leemeexaa Meditation Bench,Adjustable Metal Kneeling Chair,Non-Slip Meditation on paper, so the real decision comes down to a specific detail rather than a big capability gap: equipped with silicone anti-slip sleeves and metal spikes, the stool firmly grips carpets, hardwood floors, and yoga mats.\n\nGo with this pick if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The stool features an innovative multi-level height adjustment",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ULVWlAqJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GC1VWFDM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GC1VWFDM",
     "description": "Adjustable Meditation Bench is a strong alternative worth comparing directly against the top pick. This kneeling meditation stool features adjustable height for personalized comfort. Crafted with a sturdy metal frame and extra-thick sponge filling, this prayer stool offers long-lasting durability.\n\nAgainst Leemeexaa Meditation Bench,Adjustable Metal Kneeling Chair,Non-Slip Meditation, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: stay focused without slipping.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This kneeling meditation stool features adjustable height for",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X654f0qQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW7MWJD7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW7MWJD7",
     "description": "Bestier Cross Legged Office Chair with Wheels is the priciest pick in this lineup. Ergonomic design & modern aesthetics: elevate your workspace with this stylish ergonomic criss cross office chair, featuring a sleek pu leather finish and a gracefully curved backrest. Ultimate flexibility for active sitters: embrace the freedom to move with our unique 2-layer design.\n\nSet it next to Leemeexaa Meditation Bench,Adjustable Metal Kneeling Chair,Non-Slip Meditation and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: smooth mobility for dynamic workspaces: stay productive without being tethered to one spot.\n\nGo with this pick if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Ergonomic design & modern aesthetics: elevate your workspace with",
@@ -332,7 +332,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rqAquo+CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJM9TWC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJM9TWC9",
     "description": "GIANTEX Ergonomic Kneeling Chair for Office, Knee Stool Chair w/Adjustable Height and Seat and is built around ergonomic seating option, positioning it for under 90 buyers specifically.\n\nFlexible Height Adjustment is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 90, though as with any ergonomic furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Ergonomic Seating Option",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hMpjmt9ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7HZ6SBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7HZ6SBD",
     "description": "Cross Legged Office Chair, Ergonomic Cloud Criss Cross Desk Chair, Meditation Chair and is built around transform your sitting experience, positioning it for under 90 buyers specifically.\n\nLeg-Friendly Design is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 90, though as with any ergonomic furniture purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Transform Your Sitting Experience",

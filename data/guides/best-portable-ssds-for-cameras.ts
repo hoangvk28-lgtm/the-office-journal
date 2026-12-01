@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 91,365 Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "On price, it's actually priced above Samsung T7 Shield Portable SSD 1TB, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Power draw specifics not independently benchmarked here.",
     "specs": [
       "Rated IP65 water and dust resistance",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 16,380 Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLK9W3S",
     "description": "On the other side, IP65 water-resistant, not full submersion rated.",
     "specs": [
       "Rated IP65 protection, shock-resistant design",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 21,124 Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "On the other side, Not the most rugged option in this guide.",
     "specs": [
       "Up to 1,050MB/s",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,542 Amazon ratings",
     "reviews": "3,542 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PngdJb7FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8",
     "description": "The real tradeoff against that pick: No specific IP rating for outdoor/nature photography conditions.\n\nOn the other side, Verify direct-record camera compatibility separately.",
     "specs": [
       "Up to 1,050MB/s",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 91 Amazon ratings",
     "reviews": "91 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41UpTn5oveL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMWYYRQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMWYYRQL",
     "description": "A newer model variant from SanDisk's proven Extreme line, up to 2000MB/s, nearly double the older model's rated speed, useful for faster in-field offload of large RAW image files.\n\nOn the other side, Priced close to the far more proven older model.",
     "specs": [
       "Up to 2000MB/s (newer model)",

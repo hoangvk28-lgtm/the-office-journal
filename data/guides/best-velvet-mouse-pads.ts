@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Eojf7glwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C3XZMC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C3XZMC6",
     "description": "JIKIOU 3 Pack Mouse Pad with Stitched Edge is our overall pick in this lineup. The mouse pad is made of natural rubber to avoid the trouble of choosing poor product quality and material, designed to provide you a great product that cares about your living. It's time to get your money's worth!\n\nSteelSeries QcK Cloth Gaming Mouse Pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Durable mouse pad",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21O1BjXLlWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJHGFYMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJHGFYMX",
     "description": "SteelSeries QcK Cloth Gaming Mouse Pad is the premium option here, positioned above the rest on price. With over 10 million sold, the SteelSeries QcK is the pinnacle of surface performance and innovation. Tested by the top mouse sensor manufacturer, the high thread count and smooth surface optimizes mouse tracking accuracy for both optical and laser sensors.\n\nSet next to JIKIOU 3 Pack Mouse Pad with Stitched Edge, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Over 10 million sold",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21D+iCEP3RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHMLWH3Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHMLWH3Z",
     "description": "Logitech G240 Cloth Gaming Mouse Pad (340x280x1) is a strong alternative worth comparing directly against the top pick. Gaming mousepad with cloth surface gives the right amount of resistance to the mouse feet when starting or stopping a rapid or sudden movement common to low dpi gaming. Provides optimal imagery for the sensor to translate mouse movement into cursor movement in high speed gaming.\n\nAgainst JIKIOU 3 Pack Mouse Pad with Stitched Edge, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Moderate surface friction",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319GzM0EaHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DV56338?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DV56338",
     "description": "Logitech Studio Series Small Mouse Pad is a strong alternative worth comparing directly against the top pick. The studio series mouse pad features a smooth, comfortable cloth surface with a fine weave for effortless, silent gliding on any surface whether in the office or at home. The desk pad's coated surface lets you easily wipe away any accidental mishaps; wipe liquids clean with a damp cloth.\n\nJIKIOU 3 Pack Mouse Pad with Stitched Edge is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Move and glide effortlessly",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a68k3LO9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08761SNX1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08761SNX1",
     "description": "12 inches Premium-Textured Non-Slip Rubber Base Mouse Mat is the most affordable pick here that still clears the capability floor for this category. Made of premium-textured cloth mousepad ensures smoother mouse control and pinpoint accuracy. Non-slip rubber base keeps mouse pad firmly in place, preventing slipping.\n\nJIKIOU 3 Pack Mouse Pad with Stitched Edge lands in a similar spot overall, but the deciding factor between the two is machine washable, liquid stains can be cleaned and won't fade with repeated cleaning.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Made of premium-textured cloth mousepad ensures smoother mouse control",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hg0R3spSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087P7QBM9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087P7QBM9",
     "description": "7 in is a strong alternative worth comparing directly against the top pick. It mskes your mouse to move without taking up too much space, the use of an area sufficient to meet the usual work and surf the internet. With waterproof coating, can be easily cleaned with a damp cloth.\n\nSide by side with JIKIOU 3 Pack Mouse Pad with Stitched Edge, the real difference worth noting is available for all types of mouse, laser & optical.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Suitable design",
@@ -383,7 +383,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3170Szrj8ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTMZGHWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTMZGHWD",
     "description": "Soarig 2 Pack Mouse Pad is a strong alternative worth comparing directly against the top pick. This mouse pad is crafted from high-quality natural rubber, offering a reliable alternative to inferior options. 12 inches, this mouse pad strikes the well suited balance, compact enough to fit in laptop bags without bending, yet spacious enough for smooth mouse movement.\n\nAgainst JIKIOU 3 Pack Mouse Pad with Stitched Edge, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Mouse pad is crafted from high-quality natural rubber",
@@ -411,7 +411,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31L65L2aFSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BX37VWK6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BX37VWK6",
     "description": "Niniubye Mouse Pad is a strong alternative worth comparing directly against the top pick. 2 inch, the standard size meets all needs of daily work and games. Made of premium textured and smooth cloth surface that the mouse glides over nicely, it is optimized for fast movement while maintaining excellent speed and control.\n\nWeighing this against JIKIOU 3 Pack Mouse Pad with Stitched Edge, anti-fray, anti-fading and heat resisting, with stitched edges built for last ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Pro thick mouse pad",

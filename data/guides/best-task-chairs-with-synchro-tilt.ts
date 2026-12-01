@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rswSm8rRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002YD8RN8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002YD8RN8",
     "description": "EQA Home CoolMesh Synchro-Tilt Mid-Back Ergonomic Task Chair with Arms is our overall pick in this lineup. The chair's contemporary style and black color blend easily with most office decor. Full swivel, tilt and tension control allow you to customize your seat to your own preferences.\n\nSide by side with Ergonomic Office Chair, the real difference worth noting is ratchet back height adjustment for added comfort and back support.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Chair's contemporary style and black color blend easily",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417QhPHF8KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR",
     "description": "Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. The lumbar support of molents office chair can be adjusted up and down, forward and backward to deliver tailored support for your lower back. Molents ergonomic office chair with 3D adjustable armrests offer tailored support for your arms and shoulders, reducing strain and enhancing comfort throughout the workday.\n\nAgainst EQA Home CoolMesh Synchro-Tilt Mid-Back Ergonomic Task Chair with Arms, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Adjustable lumbar support",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FSEXxZIFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0854GGP6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0854GGP6R",
     "description": "Flash Furniture Mesh Executive Office Chair is a strong alternative worth comparing directly against the top pick. Feel the difference in comfort on this ergonomic office chair fusing style and function effortlessly. Modern executive office chair with curved back provides lumbar support.\n\nPivot headrest is height adjustable, padded arms pivot inward and outward, which is the main thing that distinguishes this pick from EQA Home CoolMesh Synchro-Tilt Mid-Back Ergonomic Task Chair with Arms.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Feel the difference in comfort on this ergonomic office",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UeEuXJYRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL9NK1TC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL9NK1TC",
     "description": "BOSS Ergonomic Mesh Task Chair with Adjustable Arms & Synchro-Tilt is a strong alternative worth comparing directly against the top pick. Breathable mesh back promotes airflow to help keep you cool and comfortable during long work sessions. Seat and back recline together with adjustable tension, supporting natural movement and posture throughout the day.\n\nEQA Home CoolMesh Synchro-Tilt Mid-Back Ergonomic Task Chair with Arms lands in a similar spot overall, but the deciding factor between the two is sturdy 5-star base with smooth-rolling dual-wheel casters designed for daily office use.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Breathable mesh back promotes airflow to help keep",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vol3hLXOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH3P8KGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH3P8KGT",
     "description": "ELABEST Ergonomic Mesh Office Chair, Comfy Computer Desk Chair is a strong alternative worth comparing directly against the top pick. Unlike standard single-layer mesh that loses shape, our bionic-curve backrest mimics your spine's natural shape with an adjustable lumbar support. Specifically engineered for professionals who spend all day typing and coding, this mesh computer chair's \"golden triangle\" back structure provides stable, targeted support for your shoulders and upper back.\n\nStay cool and focused with a full-mesh seat that actively prevents heat buildup, which is the main thing that distinguishes this pick from EQA Home CoolMesh Synchro-Tilt Mid-Back Ergonomic Task Chair with Arms.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Unlike standard single-layer mesh that loses shape",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41g4u+LqoLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BD7Z94ZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BD7Z94ZQ",
     "description": "COLAMY High Back Executive Office Chair is the most affordable pick here that still clears the capability floor for this category. Unlike standard chairs with fixed padding that barely touches your back, this ergonomic office chair features a built-in inflatable airbag system. Stop worrying about your chair not fitting under your desk.\n\nSide by side with EQA Home CoolMesh Synchro-Tilt Mid-Back Ergonomic Task Chair with Arms, the real difference worth noting is don't settle for cheap PU leather that peels within months.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Customizable inflatable lumbar support",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WN4n2ZOkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y8BXBX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y8BXBX8",
     "description": "GABRYLLY Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. The ergonomic chair provides 4 supporting points(head/ back/ hips/ hands) and a proper lumbar support. The office chair is larger than other chairs, and it could accommodate different body build.\n\nSet next to EQA Home CoolMesh Synchro-Tilt Mid-Back Ergonomic Task Chair with Arms, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic office chair",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zt+jm6mFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKT1NR68?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKT1NR68",
     "description": "Ergonomic Mesh Office Chair, Comfy Computer Desk Chair is a strong alternative worth comparing directly against the top pick. Experience all-day comfort with our breathable mesh backrest, engineered with a bionic curve that mimics the spine's natural shape to promote healthy sitting posture. Specifically designed to support your upper body, the mesh computer chair incorporates a \"golden triangle\" structural design at the back.\n\nFind your well suited fit with premium 3D adjustable armrests, a detail worth checking closely before choosing between this and EQA Home CoolMesh Synchro-Tilt Mid-Back Ergonomic Task Chair with Arms.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic back support for long hours",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xZCdOa22L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNS3CTH8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNS3CTH8",
     "description": "This is the cheapest pick in this entire comparison, an ABS plastic 3-in-1 design that adjusts to hold a single laptop upright in the most basic version of this product category.\n\nAgainst the pricier Vaydeer and TECKNET picks below, Ahonnpely uses ABS plastic rather than aluminum, a lighter but less premium material that still handles the core function of holding a closed laptop securely at this price.\n\nBest for buyers who want the absolute lowest price for basic single-laptop vertical storage and don't need a premium metal finish.",
     "specs": [
       "ABS plastic construction",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CNFZ05D7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089SZGBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089SZGBKJ",
     "description": "3 inches, more explicit brand coverage than the base Ahonnpely pick states.\n\n3 inches, useful confirmation if you own a larger laptop.\n\n3 inches) is covered before buying.",
     "specs": [
       "Named compatibility: MacBook, HP, Dell, Surface, Lenovo",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412ygddnqYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L32HFH4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L32HFH4",
     "description": "This is the only pick in this comparison with dual slots, letting you store two laptops upright side by side rather than just one, expanding Vaydeer's single-slot design into a different storage capacity.\n\nAgainst the single-slot Vaydeer pick above, this costs less than a dollar more while doubling storage capacity, a clear value upgrade if you actually own or need to store two laptops.\n\nBest for buyers who specifically need to store two laptops upright, such as a personal laptop and a separate work laptop, in the same footprint.",
     "specs": [
       "Dual slots for two laptops",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41r+qQfGYFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMFDB2BL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMFDB2BL",
     "description": "TECKNET is the only pick in this comparison built from aluminum rather than ABS plastic, at nearly the same price as the plastic Vaydeer picks, adding non-slip and scratch-resistant silicone grips specifically to protect your laptop's finish while it sits in the stand.\n\nAgainst the plastic picks above, aluminum construction generally feels sturdier and more premium, while the silicone grips address a real concern plastic-only stands can overlook: scratching a laptop's edge over repeated use.\n\nBest for buyers who want an aluminum build and silicone protective grips at essentially the same price as the plastic alternatives in this comparison.",
     "specs": [
       "Aluminum construction",

@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3112Px8MwxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TDM5G88?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TDM5G88",
     "description": "This mount lists an extensive range of specific Dell OptiPlex Micro model numbers and explicitly names comparable part numbers like 482-BBBP and 452-BDEQ, letting IT buyers cross-reference against Dell's own procurement documentation rather than guessing at compatibility. It supports VESA behind a monitor, wall mounting, or under-desk installation, all using the same hardware kit.\n\nIts two Velcro straps secure the OptiPlex power adapter below the mount, keeping cable management consistent across every installation scenario, and the listing is explicit that VESA mounting will occupy those same holes a monitor arm would otherwise use.\n\nBest for buyers or IT purchasers who want cross-referenced part-number compatibility for Dell OptiPlex Micro deployments.",
     "specs": [
       "Extensive Dell OptiPlex Micro model list, cross-referenced part numbers",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iGsw8VeRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H14JN289?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H14JN289",
     "description": "This listing includes two complete mounting brackets rather than one, a genuine value proposition for anyone outfitting two workstations or wanting a spare on hand, at roughly $19 per unit when split across the pair. 7 inches in width, supports up to 11 lbs, and offers the same three mounting options, monitor pole clip, VESA, or under desk, as premium single-unit mounts.\n\nIts rust-proof coating and adjustable shoulder straps with rubber padding protect mounted devices from both corrosion and scratches, and the maker backs it with 24/7 technical support despite the lower per-unit price point.\n\nBest for buyers outfitting two workstations or wanting a backup mount without paying for two separate full-price purchases.",
     "specs": [
       "2 complete brackets included, 0.6-2.7 in width each",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R4USRxgSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQP5HTYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQP5HTYH",
     "description": "This bracket specifically lists NAS and DVD drives alongside typical mini PCs and docking stations in its compatibility, a broader device category than mounts built purely around thin clients or Mac Mini form factors. 0 inches offers considerably more vertical range than the 5 or 6-level brackets found at lower price tiers.\n\nRated to support up to 22 lbs, roughly double the capacity of the 11 lb universal brackets in this comparison, it's built for heavier equipment, and its complete installation kit includes a positioning template for precise drilling.\n\nBest for buyers specifically mounting a NAS enclosure or other heavier device beyond a standard lightweight mini PC.",
     "specs": [
       "9-level height adjustment, 4.2-8.0 in range",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TsuHcXczL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG",
     "description": "This bracket remains the most compact and low-cost option in this specific tier, built as a straightforward universal thin client mount without the heavier-duty weight capacity or multi-pack value of the pricier picks above. It supports standard VESA mounting under a desk or behind a monitor, covering the core use case most mini PC owners actually need.\n\nCompared to the NAS-rated PUTORSEN bracket, it trades weight capacity for a lighter, more compact design suited specifically to typical thin clients and small form factor PCs rather than heavier peripherals.\n\nBest for buyers who want a simple, reliable universal mount without paying for NAS-level weight capacity they won't use.",
     "specs": [
       "Universal thin client mount, standard VESA compatibility",

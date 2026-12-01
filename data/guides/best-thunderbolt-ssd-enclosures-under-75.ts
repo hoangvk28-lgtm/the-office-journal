@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fyho-2g3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7",
     "description": "This enclosure's certified Intel JHL7440 chip provides dual-chip stability for true USB4 support, a different chip choice from the ASM2464PD used in the lower tier, specifically engineered for reliable Thunderbolt 4 and Thunderbolt 3 compatibility. Its built-in cooling fan with precision-engineered heat dissipation holes is specifically designed to prevent thermal throttling during heavy workloads.\n\nCompared to the ICY BOX pick below, this one delivers tested read and write speeds up to 2805/2734 MB/s verified with a Samsung 980 Pro on MacBook, giving you a real-world benchmark rather than just a theoretical maximum. Its compact, rugged design specifically targets professional users needing high-capacity drives like the Samsung 990 Pro 4TB for demanding workstation use.\n\nBest for buyers who want an Intel-certified chip with active cooling for professional workloads.",
     "specs": [
       "40Gbps, Intel JHL7440 chip, active fan cooling",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410oCxpOnqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1THCT9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1THCT9G",
     "description": "This enclosure comes from ICY BOX, a brand with a stated 26-year German engineering history in storage products, backed by a 24-month warranty with lifetime expert support. Its heatsink-style aluminum body paired with a thermal pad transfers heat away from the SSD during heavy use, keeping temperatures stable during long transfers.\n\n2 NVMe SSD sizes from 2230 to 2280. It transfers 10GB in under 7 seconds, a specific benchmark figure that gives you a concrete performance expectation.\n\nBest for buyers who want an established German engineering brand with silent fanless operation.",
     "specs": [
       "40Gbps, ASM2464PD chip, fanless design",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZghIdQFvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCMSYS6Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCMSYS6Z",
     "description": "This enclosure's dual-sided aluminum fins provide silent passive cooling with zero moving parts and no fan failure risk, making it specifically well suited for recording studios, quiet offices, and overnight backups where noise matters. It uses the same certified Intel JHL7440 chip as the pricier ACASIS pick above, delivering the same real-world performance in a fanless design.\n\nCompared to the ICY BOX pick, this one is compatible with Thunderbolt 5 in addition to Thunderbolt 4/3 and USB4, future-proofing your purchase against newer Thunderbolt 5 hosts as they become more common. Its compact, pocket-sized design fits easily in a laptop bag for travel-friendly professional use.\n\nBest for buyers who want the same Intel-certified chip as the pricier ACASIS pick with zero fan noise.",
     "specs": [
       "40Gbps, Intel JHL7440 chip, fanless aluminum fins",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JHbCBZxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3",
     "description": "This enclosure's unique double-sided fin design paired with a three-dimensional cooling system delivers several times the heat dissipation efficiency of standard structures, ensuring quiet operation without fan noise or lifespan concerns. Its ASM2464PD chip reaches a maximum speed of 3600MB/s when paired with a genuine Thunderbolt 4 cable and device.\n\nCompared to the ICY BOX and Aluminum Fins ACASIS picks, this one is the cheapest in this tier while still supporting drives up to 8TB across the standard 2230-2280 size range. Its ultra-slim, portable aluminum design makes it easy to carry alongside a laptop for travel.\n\nBest for buyers who want efficient passive cooling and high-speed transfers at the lowest price in this tier.",
     "specs": [
       "40Gbps, ASM2464PD chip, double-sided fin cooling",

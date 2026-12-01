@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DFP3dJ-xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9QT91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9QT91",
     "description": "ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip is the top pick in this comparison. The selfie light has 3 light modes (white, natural, warm) from 2500k-6500k color temperature adjustable to meet all your needs, allowing you to be charming in any surroundings.\n\nGARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Best light effect cri 97+",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tPr8wi2oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLNFNCQ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLNFNCQ5",
     "description": "GARMESE LED Desk Lamp Clip on Light with 3 Color Modes 10 Brightness Ring/Clamp is a strong alternative worth comparing directly against the top pick. 2-inch extended LED desk lamp that lights your entire setup. No need to occupy your socket, this small lamp for desk with a long 50-inch USB power cord can be easily powered up from your computer, desktop, laptop, power bank, wall adapter, and more.\n\nAgainst ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Extra-wide illumination for full desk coverage",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A4zdsn9bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV",
     "description": "Video Conference Lighting Kit is a strong alternative worth comparing directly against the top pick. Acmezing video conference light has 5 color temperature: warm warm, warm white, natural white, daylight, cold white, adjustable range is 3200k to 6500k. The zoom light adopts ring design to produce a soft, pleasing light that helps to smooth shadows and hide skin imperfections.\n\nThe USB charging cable brings us more power options, a detail worth checking closely before choosing between this and ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Acmezing video conference light has 5 color temperature: warm warm",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ukTz1xxYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZB58CY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZB58CY",
     "description": "Portable Selfie Light for iPhone: Rechargeable Phone Fill Lights is a strong alternative worth comparing directly against the top pick. Cri 97+ best light effect: this selfie light emits soft and even light, naturally grinding the skin and capturing good skin even without makeup. This ring light weighs only 60 grams and can fit into any pocket or bag, making it the preferred portable lighting for selfies, live streaming, phone light for video recording, and travel content creation.\n\nSet next to ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Cri 97+ best light effect",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZT-dMyjbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHJ1HQQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHJ1HQQP",
     "description": "Selfie Light, Rechargeable Phone Light Clip with Digital Display is a low-cost pick that doesn't skip the essentials. Enhance your selfies, tiktok videos, and zoom calls with this powerful clip-on selfie light. Attach the light in seconds with the simple plug-and-play clip design, no screws or adjustments needed.\n\nThe gap between this and ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip isn't in the essentials, it shows up in the flexible clip securely fits phones, laptops, tablets, mirrors, without blocking the screen.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "High-brightness LED phone light with 3 color modes",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41otloNJCyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCSHSSFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCSHSSFF",
     "description": "NEEWER Basic 5\" Ring Light for Video Conference Lighting is a strong alternative worth comparing directly against the top pick. These products offer basic functions and designs that meet the essential needs of most customers, while avoiding the high costs associated with over-design and the use of premium materials. 5m, 3000k-6000k color temperature, cri>97.\n\nThe LED ring light with the clip (not recommended used on smartphones) offers 170° tilt, which is the main thing that distinguishes this pick from ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Neewer basics series",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P6ZIeAUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLPR9ZBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLPR9ZBK",
     "description": "Anautin Ring Light for Video Conference Lighting, 360°Adjustable, Portable LED is a strong alternative worth comparing directly against the top pick. 98in) thick, well suited to laptops and desktop monitors. The light for video recording easily rotate 360° sideways and tilt 170° up/down to adjust the lighting angle.\n\nALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Ring light for computer can attach smoothly to screens 2.5cm (0.98in) thick",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d9dXlgfIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097SS6K9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097SS6K9M",
     "description": "Clip on Ring Light is a strong alternative worth comparing directly against the top pick. Do you feel annoyed about the blurry photos s caused by the poor light? Cold, natural and warm, which can help you easily adjust the color, and take well suited picture under different ambient lighting condition.\n\nWeighing this against ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip, the photo will be not clear, if the light source is too dark ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Do you feel annoyed about the blurry photos s caused by the poor light",

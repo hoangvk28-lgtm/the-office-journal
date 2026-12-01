@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vrfVSsCBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F449QJVZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F449QJVZ",
     "description": "OTTOCAST Mini Cable Management Clip Kit with Adhesive is our overall pick in this lineup.\n\nFlezoo 12PCS Black Adhesive Cable Clips Cord Organizer for Wire Management is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "See full specifications on the product listing"
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O2vlYWoLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNSYPZBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNSYPZBQ",
     "description": "Flezoo 12PCS Black Adhesive Cable Clips Cord Organizer for Wire Management is a strong alternative worth comparing directly against the top pick. The product includes a total of 12 packs of black cable clips. Our adhesive cable clips are well-designed and can firmly adhere to various surfaces such as wood, wall, plastic, glass, metal, or rubber.\n\nSimply peel off the protective film from the cable holder and apply it to the desired surface, a detail worth checking closely before choosing between this and OTTOCAST Mini Cable Management Clip Kit with Adhesive.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Packaging instructions",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ujmUjpxzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071FXZBMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071FXZBMV",
     "description": "OHill 16PCS Black Cable Clips is a strong alternative worth comparing directly against the top pick. Our cable clips work as a multi-purpose cord organizer and wire holder for desk, nightstand, car, and kitchen cable management. These cable holders for cords feature premium self-adhesive backing that sticks firmly as desk cord holders or wall wire clips without leaving residue.\n\nAgainst OTTOCAST Mini Cable Management Clip Kit with Adhesive, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Versatile cord organizer",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dUxv8gQhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7",
     "description": "9 Pack Cord Organizer Magnetic Cable Clips Adhesive Wire Management 1s Lock is a strong alternative worth comparing directly against the top pick. Secure magnetic grasp opening and closing allow easy cord in, and powerful magnetic lock the organizer firmly to hold any charging head without falling off, more convenient to pull the cables out for smoothly using. Please clean the desired surface with rubbing alcohol (not household cleaners) before sticking, keep pressing for 30 seconds to enhance the adhesion of the sticky pad.\n\nAgainst OTTOCAST Mini Cable Management Clip Kit with Adhesive, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Keeping all cords organized",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iX6VeiC+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL",
     "description": "Oligei 25 Pcs Silicone Cable Ties is a strong alternative worth comparing directly against the top pick. Our silicone cable ties are made of high-quality silicone material with high elasticity, abrasion resistance and reusable properties. 55 inches wide, compact and easy to carry, use them anytime and anywhere.\n\nAgainst OTTOCAST Mini Cable Management Clip Kit with Adhesive, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "High elastic silicone",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KIwzjCXZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09X5FTR5C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09X5FTR5C",
     "description": "XHF 120PCS 5/8” Black Adhesive Cable Wire Wall Light Clips is a strong alternative worth comparing directly against the top pick. Xhf adhesive cable clips are manufactured from strong adhesive and pa66 nylon. USB cable, ethernet cable, outdoor string lights, LED strip lights, tachograph cable, tv cable, desk and under desk cables, etc.\n\nWeighing this against OTTOCAST Mini Cable Management Clip Kit with Adhesive, base 5/8\" x 5/8\", inner diameter of buckle 1/4\" x 2/5\", 120pcs ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "High quality material",

@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nbiFWBkyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGTCXHZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGTCXHZX",
     "description": "This dock's listing includes an unusually transparent note that for MacBook, the number of displays connectable through the dock is up to two external displays based on Kensington's own current testing, a real-world tested figure rather than a purely theoretical chip specification claim. Its material composition is specifically 100% post-consumer recycled aluminum, delivered in Forest Stewardship Council certified packaging.\n\nCompared to the WAVLINK picks below, this one's 3-year manufacturer warranty with lifetime technical support exceeds the 2-year coverage typical of competing budget-tier docks. Its zero-footprint mounting option with a separately sold mounting bracket lets you maximize desktop space by mounting the dock out of the way entirely.\n\nBest for buyers who want a transparently tested Mac display disclosure with sustainable materials and the longest warranty in this comparison.",
     "specs": [
       "Dual 6K@60Hz on most Mac chips (tested), 3-year warranty",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319cRp-xxlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVWYJ54W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVWYJ54W",
     "description": "This dock's Intel EVO certification is the lowest price in this comparison while still delivering a stated 120Gbps maximum transfer bandwidth in boost mode and 140W Power Delivery to your laptop. Its single 8K@144Hz or dual 8K@60Hz display support gives cinema-grade visual clarity at this low-cost price point.\n\nCompared to the Kensington pick above, this one's listing specifically notes that Windows 11 users can unlock triple 4K@144Hz external displays while macOS supports dual external displays, a transparent platform-specific disclosure. Its four non-slip pads and built-in Kensington lock slot add physical stability and security at this price.\n\nBest for buyers who want the lowest price for Intel EVO-certified Thunderbolt 5 performance with 8K display support.",
     "specs": [
       "120Gbps boost mode, 140W Power Delivery",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zGhujEE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRG475YC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRG475YC",
     "description": "5mm audio/mic jack, a comprehensive port set at this price. Its listing specifically states triple 4K@144Hz display support requires a Windows 11 PC with a Thunderbolt 5 port, while macOS supports dual external displays.\n\nCompared to the WAVLINK EVO pick above, this one adds slightly more USB-A ports and a dedicated Kensington lock slot alongside its 2-year warranty and responsive customer service commitment. Its four anti-slip pads specifically prevent accidental movement during daily use.\n\nBest for buyers who want the most comprehensive port count with triple 4K display support on Windows.",
     "specs": [
       "12-in-1 design: 4x Thunderbolt 5, 4x USB-A, SD 4.0",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21cZ2b28ywL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC7L89C2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC7L89C2",
     "description": "This dock's ability to create three separate daisy chains of devices, even bus-powered ones, lets you remove devices from one chain without affecting the other chains, a flexible expansion approach among these budget-tier picks. Its fanless aluminum enclosure delivers quiet, cool operation without active cooling noise.\n\n5x faster networking than standard Ethernet, ideal for remote collaboration, cloud services, NAS file transfers, and online gaming. Its up to three 8K display support and 2-year OWC limited warranty round out a well-rounded, if pricier, budget-tier option.\n\nBest for buyers who want flexible independent daisy-chaining across three separate device chains with quiet fanless operation.",
     "specs": [
       "Three independent daisy chains, even bus-powered",

@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lBd-aYAsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BK4W8TQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BK4W8TQ",
     "description": "This injector's listing specifically states full duplex 2Gbps Ethernet speeds alongside NDAA and TAA compliance, backed by 3 years of TRENDnet Manufacturer Protection, a longer stated warranty than any budget alternative offers.\n\nCompared to the TPE-114GI below, this one adds LED indicators for confirming PoE connectivity at a glance, a small but useful diagnostic feature during installation, for a few dollars more.\n\nBest for buyers who want NDAA compliance, a 3-year warranty, and visual connectivity confirmation in one unit.",
     "specs": [
       "Full duplex 2Gbps Gigabit speed",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RdntpvDuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNYC41NC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNYC41NC",
     "description": "This injector's listing specifically states a sturdy metal enclosure alongside NDAA and TAA compliance and 3 years of TRENDnet Manufacturer Protection, at $5 less than the TPE-115GI above. 4W and 30W depending on the connected device.\n\nCompared to the TPE-115GI above, this one trades the LED connectivity indicators for a lower price while keeping the same NDAA compliance, 3-year warranty, and Gigabit PoE+ power range.\n\nBest for buyers who want the same institutional compliance and warranty as the top pick without paying for LED indicators.",
     "specs": [
       "Gigabit PoE+ port, 15.4W or 30W auto-sensing",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313a8YoIi1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JCB5XWF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JCB5XWF",
     "description": "3af/at standard used by the TRENDnet picks above. Its Gigabit speed support and convenient wall-mounting design keep the plug-and-play simplicity common across this comparison.\n\n3af/at standard, a different device category rather than a lower-tier alternative.",
     "specs": [
       "48V passive PoE, up to 24W",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315vjT7RKlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V24C4M8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V24C4M8",
     "description": "This injector's listing specifically states an explicit usage note that it only supports PoE devices and PoE cameras, not cameras with separate data and power supply lines, a clarification that helps avoid a real compatibility mismatch before purchase. 4W or 30W depending on the connected device over a Gigabit connection.\n\nCompared to the two NDAA-compliant TRENDnet picks above, this one lacks that institutional compliance but matches the same 30W Gigabit power delivery for buyers who don't need it.\n\nBest for consumer buyers who don't need NDAA compliance and want straightforward 30W Gigabit PoE+ power.",
     "specs": [
       "Gigabit input, PoE+ Gigabit output",

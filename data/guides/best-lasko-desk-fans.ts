@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516zhQ7f9IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001V96G6Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001V96G6Q",
     "description": "Lasko 12\" Oscillating Table Fan for Home is the strongest all-around choice here. Electric fan with 3 quiet speeds for cooling comfort.\n\nHeld up against Lasko Oscillating Table Top Fan, both cover the basics equally well, what actually separates them is tilt-back fan head to direct airflow where needed.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Electric fan with 3 quiet speeds for cooling comfort",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mHhTQP3hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BQDUVMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BQDUVMQ",
     "description": "Lasko Oscillating Table Top Fan is the priciest pick in this lineup. This small oscillating fan is built with a durable all-metal design, finished with oil-rubbed bronze for a vintage look and feel. Keep your cool where you need it most.\n\nSet next to Lasko 12\" Oscillating Table Fan for Home, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Portable style",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C1fR157eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BP2SY1XP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BP2SY1XP",
     "description": "Lasko Whirlwind Air Circulator Table Fan is a strong alternative worth comparing directly against the top pick. Designed to oscillate vertically and horizontally or both simultaneously for maximum room coverage, features a 60° horizontal swing, 90° by 60° orbital motion or 90° vertical lift. 1 times per hour in medium sized rooms.\n\nAgainst Lasko 12\" Oscillating Table Fan for Home, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Orbital motion",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3175OKqp5jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0073CQ8OU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0073CQ8OU",
     "description": "Lasko 12\" Twist-TopTM 3-Speed Portable Tower Table Fan Widespread Oscillation is a strong alternative worth comparing directly against the top pick. Includes patented fused safety plug. Pivoting top module for precision air delivery.\n\nLasko 12\" Oscillating Table Fan for Home is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Patented fused safety plug",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312Vcp5pz4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B010N9AP5M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B010N9AP5M",
     "description": "Lasko Oscillating Pedestal Fan is a strong alternative worth comparing directly against the top pick.\n\nSet next to Lasko 12\" Oscillating Table Fan for Home, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Tilt-back",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51uy6uOiiHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000LF7YGC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000LF7YGC",
     "description": "Lasko 505 Small Desk Fan with10-Inch Pivoting Head is a strong alternative worth comparing directly against the top pick. This personal fan creates excellent air flow to help you beat the heat at home and work. Powered by 2 speed settings, this electric plug-in fan is strong enough to move some air and quiet enough not to bother everyone else around you.\n\nLasko 12\" Oscillating Table Fan for Home lands in a similar spot overall, but the deciding factor between the two is if you need white noise to sleep, this little fan is the well suited companion for getting some rest.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Personal fan creates excellent air flow to help you beat the heat at home and work",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415jiv2NopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YKXF9VC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YKXF9VC",
     "description": "Lasko Pivoting High Velocity Portable Utility Fan is a strong alternative worth comparing directly against the top pick. Moves serious air, wherever you need it. Pivot and aim airflow exactly where it counts.\n\nAgainst Lasko 12\" Oscillating Table Fan for Home, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Moves serious air, wherever you need",

@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kuwLUmhUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G52FPP63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G52FPP63",
     "description": "This dock's built-in 5-inch HD display at 1280x720 resolution and roughly 290 PPI is a unique feature among Mac mini docks, useful for quick notifications, monitoring apps, or displaying a digital clock or photo frame. 2 NVMe SSD enclosure and active cooling fan.\n\n4 or higher SSD paired with the included Thunderbolt 5 certified cable, since the 80Gbps rating alone doesn't guarantee that real-world speed. 1 output supports single-display resolutions up to 8K@60Hz for content creators.\n\nBest for buyers who want a unique retro-styled dock with a built-in display and transparent real-speed requirements disclosed upfront.",
     "specs": [
       "Built-in 5-inch 1280x720 HD display",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GICqD+BAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DV6WJ88D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DV6WJ88D",
     "description": "This dock's optimized cooling design specifically uses heat-dissipating bottom vents and a recessed top to ensure proper airflow without obstructing the Mac mini's own internal fan, a thoughtfully engineered thermal approach. Its listing transparently discloses that SSDs with heatsinks or double-sided drives are incompatible, a specific physical limitation worth checking before purchasing an SSD.\n\nCompared to the pricier Wokyis pick above, this one's industry-grade aluminum build is 61% smaller in packaging than the previous Satechi model, backed by a 2-year limited warranty against manufacturing defects. Its 5-in-1 front-facing ports specifically note that USB-A ports don't support CD readers, Apple SuperDrive, or iPad charging, a transparent functional disclosure.\n\nBest for buyers who want established build quality with a 2-year warranty and thoughtful cooling engineering.",
     "specs": [
       "Up to 4TB NVMe SSD, 10Gbps transfer",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HzNl-ieML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRFKDD13?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRFKDD13",
     "description": "This dock's dual-bay design supports 2 NVMe SSDs simultaneously, delivering up to 16TB at 917MB/s in RAID 0 mode or 8TB at 474MB/s in other configurations, more total storage capacity and flexibility than the single-bay picks in this comparison. Its included 30W PD adapter provides stable self-power specifically to minimize the risk of disconnection, display issues, or drive failure.\n\nCompared to the Satechi pick above, this one's dual silent cooling fans specifically activate automatically and maintain a safe 60C even after hours of operation, according to the manufacturer's own disclosed testing. Its 1:1 original Mac mini M4 mold with anti-slip sponge padding ensures a precise, stable physical fit.\n\nBest for buyers who want the highest storage capacity through dual-SSD RAID support.",
     "specs": [
       "Dual NVMe bays, up to 16TB in RAID 0",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CYRlG8+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ4DN6MH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ4DN6MH",
     "description": "2 ports at 10Gbps, comprehensive connectivity at the lowest price in this comparison. Its power button lever specifically lets you turn on your Mac mini without physically lifting it off the dock, a small but practical convenience detail.\n\nCompared to the other picks above, this one's precision engineering is specifically designed to match the Mac mini's curves for a seamless visual blend, while its included 4cm short cable keeps desk cable clutter to a minimum. Its flexible power options let you draw power directly from the Mac mini or use an external adapter, recommended specifically for multi-device setups.\n\nBest for buyers who want comprehensive 11-in-1 connectivity and NVMe storage expansion at the lowest price.",
     "specs": [
       "Up to 8TB M.2 NVMe storage, 10Gbps transfer",

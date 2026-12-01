@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3",
     "description": "This is one of the few listings in this guide that discloses per-port refresh honestly: 144Hz over USB-C, 120Hz over HDMI, a useful distinction since many competing listings quote only the higher USB-C number without clarifying the HDMI ceiling. At 2560x1600, this is comfortably within USB-C DisplayPort Alt Mode bandwidth for 144Hz without needing Display Stream Compression.\n\n5K QHD 144Hz for one main reason. Honest, explicit per-port refresh rate disclosure. 5K QHD 144Hz, which is worth weighing if cost is your deciding factor between the two.\n\n5K resolution stays within USB-C bandwidth for full 144Hz. On the other side, Higher price than 1080p-only 144Hz picks.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz USB-C / 120Hz HDMI",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "At 470 nits, this is the brightest 144Hz-rated panel in this guide, useful if you're gaming near a window. Same 2560x1600 resolution as the top pick, comfortably within USB-C bandwidth for full 144Hz without DSC.\n\n5K QHD 110% SRGB 144Hz USB-C.\n\n5K resolution within USB-C bandwidth for full rate. On the other side, Pricier than budget 1080p 144Hz picks.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz, 470 nits",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,739 Amazon ratings",
     "reviews": "2,739 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51wFOAMcM4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56",
     "description": "5K picks above where the HDMI port drops to 120Hz. This is the more straightforward 144Hz guarantee across ports in this guide, provided your source device itself can output 144Hz.",
     "specs": [
       "16.1-inch 144Hz, 1080P FHD, 106% SRGB",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 1,156 Amazon ratings",
     "reviews": "1,156 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/511gL4ZzxdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8J9VB27?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8J9VB27",
     "description": "This 145% SRGB (100% DCI-P3) claim is the widest gamut among the 144Hz picks in this guide, useful if you split time between gaming and color-sensitive creative work. Same honest 144Hz-USB-C/120Hz-HDMI split as the top pick.\n\n1'' 144Hz Portable Gaming Monitor.\n\nOn the other side, Pricier than the ARZOPA budget pick.",
     "specs": [
       "16-inch 2K QHD, 145% SRGB / 100% DCI-P3",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 1,156 Amazon ratings",
     "reviews": "1,156 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41r1U1sCYNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT44HPT3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT44HPT3",
     "description": "A close sibling to the rank-4 pick at a lower price and slightly narrower 106% SRGB gamut. Includes a 30W PD adapter in the box, useful if your laptop's own charger is on the lighter side and you'd rather not share power budget with the display.\n\nOn the other side, Still only 120Hz over HDMI.",
     "specs": [
       "16-inch 2K QHD, 106% SRGB",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 9 Amazon ratings",
     "reviews": "9 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yp2kKcd9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6VHTMGX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6VHTMGX",
     "description": "Technically rated 165Hz, this Acer panel is included here because it comfortably covers the 144Hz tier too, and it's the only pick in this guide with genuine AMD FreeSync certification, a real benefit if your source GPU is AMD-based. At 1080p, bandwidth isn't a concern at either 144Hz or 165Hz.\n\nOn the other side, 6ms GtG is slower than dedicated esports monitors.",
     "specs": [
       "15.6-inch FHD, 165Hz, AMD FreeSync",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 386 Amazon ratings",
     "reviews": "386 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-sCOIkYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDL2VR2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDL2VR2C",
     "description": "Rated above 144Hz at 180Hz, this panel gives headroom if your PC GPU can actually sustain frame rates that high, though remember the jump from 144Hz to 180Hz is imperceptible unless your source consistently renders well above 144fps. Mini-HDMI here, requiring an adapter cable for console/older-device use.\n\n6\" FHD 165Hz AMD FreeSync. The real tradeoff against that pick: 144-to-180Hz jump is imperceptible without a source sustaining 150+fps.",
     "specs": [
       "16.1-inch 180Hz, 2.5K QHD, 107% SRGB",

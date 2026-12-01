@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is the strongest all-around choice here. Get our best gorilla tag bundle yet with this amazon exclusive deal. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display.\n\nThe gap between this and DPVR E4 PC VR Headset isn't in the essentials, it shows up in blend virtual objects with your physical space and experience two worlds at once in your vr headset.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pM7vE0OhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMF5GF5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMF5GF5F",
     "description": "DPVR E4 PC VR Headset is a strong alternative worth comparing directly against the top pick. Discover the dpvr e4, a powerful vr headset for PC designed for serious PC gamers and professional vr applications. Experience sharp, fluid visuals with the dpvr e4 PC vr headset, featuring a 3664 × 1920 fast lcd display and adjustable 72hz, 90hz, and 120hz refresh rates.\n\nMeta Quest 3 512GB is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "PC vr headset for immersive gaming",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kGuOz+jCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDRLX7V4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDRLX7V4",
     "description": "HTC Vive Focus Vision, Mixed Reality and PC VR Headset + Controllers is a strong alternative worth comparing directly against the top pick. The vive focus series offers standalone and PC vr experiences. Immerse yourself in low-latency viveport and steamvr gameplay.\n\nConnect in vrchat like never before, which is the main thing that distinguishes this pick from Meta Quest 3 512GB.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "All-in-one vr solution",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qZ4hIVtbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3TFTMNK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3TFTMNK",
     "description": "Vision 8K Plus Compatible for Pimax Vision 8K+ VR Headset 8K Plus VR Headset is the premium option here, positioned above the rest on price. Adopt advanced lens optics to deliver wide panoramic viewing and sharp HD visuals, immersing users fully into vivid virtual scenarios. Ergonomically balanced frame paired with adjustable fitting design removes uncomfortable pressure spots for all-day comfortable prolonged wear.\n\nAgainst Meta Quest 3 512GB, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Adopt advanced lens optics to deliver wide panoramic viewing and sharp HD visuals",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312kRnLNrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VPRVBFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VPRVBFF",
     "description": "Valve Index VR Full Kit is a strong alternative worth comparing directly against the top pick. Ergonomic adjustments - head size, eye relief (fov), ipd, speaker positions.\n\n58Mm - 70mm range physical adjustment, a detail worth checking closely before choosing between this and Meta Quest 3 512GB.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Displays - dual 1440 x 1600 lcds",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rkxOqhC6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TTD2NG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TTD2NG2",
     "description": "Valve Index VR Headset is a strong alternative worth comparing directly against the top pick. Controllers and base station purchased seperately. 5X improvement over first-generation PC vr hmds.\n\nSet next to Meta Quest 3 512GB, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Controllers and base station purchased seperately",

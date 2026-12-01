@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NzNWIxyZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJC2CCZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJC2CCZB",
     "description": "7mm leather, specific depth figures rather than a vague power claim. A newly added metal air-assist nozzle and red laser shield are genuine safety and performance upgrades over the base model.\n\n1mm engraving accuracy, and the dual-core 32-bit MCU supports engraving speeds up to 30,000mm/min. Both online and offline TF card control are supported, plus built-in WiFi for mobile app control across the 300 x 300mm work area.",
     "specs": [
       "5500mW laser, 300x300mm work area",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516cwP88gtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP97TWWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP97TWWH",
     "description": "A 72000mW output figure describes optical input power rather than cutting-equivalent wattage, worth understanding before comparing directly to other 10W-class machines. 06mm spot for fine detail work.\n\nSafety features are more complete than typical entry lasers: an emergency stop button, a laser protection cover, and a safety lock design work together rather than relying on one interlock. Offline mode reduces control to a single button for preview, start, pause, or stop, and built-in air assist keeps cuts clean without a separate accessory purchase.",
     "specs": [
       "10W laser, 72000mW output rating",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PjF1hHeRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQTGDJDJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQTGDJDJ",
     "description": "A Class 1 safety rating is the meaningful distinction here, meaning the enclosure itself filters harmful radiation rather than relying solely on user-worn eye protection. Smart sensors trigger an automatic stop if the machine tilts or the lid opens, a genuine safety layer beyond a basic interlock.\n\n01mm ultra-fine accuracy across 200-plus materials covers wood, leather, glass, and coated metal, and the bundled starter kit includes a protective enclosure, tool kit, 13 engraving materials, and a honeycomb bed that improves airflow and protects the work surface. It's compatible with LightBurn, LaserGRBL, and CutLabX across Windows, macOS, IOS, and Android.",
     "specs": [
       "10W laser, Class 1 safety rated",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KyZzIEruL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP",
     "description": "58W output figure is a real, tested number rather than a marketing round-up, and the dual-fan module cuts heat buildup by roughly 50% for extended batch jobs. It cleanly cuts 12mm plywood and 8mm acrylic, both specific, checkable claims.\n\n9 in A4-sized workbed is compact enough to fit under a desk while still covering 98% of typical projects according to the company, and four heightening columns let it handle taller items like gift boxes without extra accessories. An optional 1W IR laser head adds bare-metal engraving later without buying a whole new machine.",
     "specs": [
       "Verified 10.36-10.58W output",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512a9VPD4nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G138YL1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G138YL1H",
     "description": "05mm stainless steel, and 8mm acrylic, with multi-pass cuts reaching 25mm wood and 35mm acrylic, specific depth figures across materials.\n\nThe 400 x 365mm work area is among the larger options in this laser cluster, and the ESP32 multi-core architecture lets one controller run multiple engraving machines simultaneously for studio use. 5-inch touchscreen handles real-time monitoring, and the protective shield filters over 95% of laser radiation alongside a full enclosure and safety goggles.",
     "specs": [
       "20W laser, 400x365mm work area",

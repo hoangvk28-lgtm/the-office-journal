@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51S0z9UrxbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9SLC7DF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9SLC7DF",
     "description": "5 cu ft with 3 removable shelves, this is a large-capacity safe from Mitlvge's line, built to Underwriters Laboratories standards with SGS-certified materials for 1700°F over 35 minutes.\n\nNotably, this model ships without pre-drilled mounting holes specifically to maximize fire protection, meaning drilling isn't required out of the box, though it also means anchoring requires more deliberate planning if desired.",
     "specs": [
       "7.5 cu ft, 64 lbs, UL standard, SGS-certified",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51S0z9UrxbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRV7WC3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRV7WC3R",
     "description": "98\" locking bolts, more bolts than many competitors at similar capacity.\n\nLike its Mitlvge siblings, this model deliberately omits pre-drilled mounting holes to maximize fireproof performance, and unique lock-cylinder serial numbers support traceable key replacement.",
     "specs": [
       "7.5 cu ft, 64 lbs, UL standard, SGS-certified",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nFtYOnMfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GV3R89NC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GV3R89NC",
     "description": "0 cu ft safe carries the same UL-standard, SGS-certified 1700°F/35-minute rating and 64 lb weight, but is specifically noted as designed without pre-drilled mounting holes to maximize fireproof performance.\n\nThree removable shelves and the same three-way unlock system (keypad, backup keys, external battery box) carry over, giving consistent features across this manufacturer's size range.",
     "specs": [
       "7.0 cu ft, 64 lbs, UL standard, SGS-certified",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Mr0GrruXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSKF7P7F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSKF7P7F",
     "description": "0 cu ft safe real structural robustness, and it bundles a separate A4-size fireproof document bag rated for 30 minutes at 1700°F.\n\nThree removable steel shelves organize a large interior fitting a 14-inch laptop alongside documents and firearms, with a tiered alarm lockout and unique lock-cylinder serial numbers for traceable key replacement.",
     "specs": [
       "5.0 cu ft, 50mm steel door, 38.8 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GbjH3CE0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F45C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F45C",
     "description": "This model is explicitly built and tested to Underwriters Laboratories standards with SGS-certified materials, withstanding 1700°F for 35 minutes, a documented independent testing claim rather than a vague marketing figure.\n\n98\" locking bolts with concealed anti-pry hinges back the 45 lb steel construction. A dual fire-and-theft design includes pre-drilled anchoring holes with included fireproof plugs to seal unused openings and preserve fire resistance.",
     "specs": [
       "23.4\"H, UL standard, SGS-certified, 35min at 1700°F",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41U7ziyVB1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSDMDX4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSDMDX4M",
     "description": "A useful double-door design lets each door open and operate independently, and a dedicated front deposit slot lets you drop cash or coins in without opening the main door at all, a real convenience for frequent small deposits.\n\nReinforced low-carbon alloy steel with a thickened pry-resistant door and 4 solid living bolts back the security, and a dual alarm system with backlit keypad and mute function round out a feature-complete large safe.",
     "specs": [
       "5.0 cu ft, double-door independent design",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LmTELedNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH1NW9RG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH1NW9RG",
     "description": "0 cu ft, this includes 2 dedicated fireproof drawers within the larger cabinet, a genuine organizational detail beyond a single open interior. One-piece bending and precision laser-cutting construction backs the 20mm anti-pry door lock bolt.\n\nA distinctive Type-C charging port lets you power the keypad externally if batteries die, alongside the standard emergency-key backup, and green/yellow/red status lights communicate unlock success, wrong password, or low battery at a glance.",
     "specs": [
       "4.0 cu ft, 56.11 lbs, 2 fireproof drawers",

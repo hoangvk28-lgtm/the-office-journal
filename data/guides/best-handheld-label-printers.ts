@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417qMXjsL2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QXYND6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QXYND6S",
     "description": "Brother P-Touch, PTH110BP, Easy Portable Label Maker Bundle is the strongest all-around choice here. Transform your organization with this brother p-touch label maker machine, featuring an intuitive qwerty keyboard and preview display for well suited, professional-looking labels every time. Your brother p-touch label maker delivers 3 professional fonts, 14 decorative frames, and over 250 symbols - well suited to small business organization, storage bins, file folders, and cable management.\n\nAgainst DYMO LetraTag 100H Plus Handheld Label Maker, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Professional performance",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F0WxS5q4S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000II09IM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000II09IM",
     "description": "DYMO LetraTag 100H Plus Handheld Label Maker is a strong alternative worth comparing directly against the top pick. Compact and lightweight for portability, making it easy to label just about anything, anywhere. Choose from 5 font sizes, 7 print styles and 8 box styles.\n\nSee font effects on screen before you print with a graphical display, a detail worth checking closely before choosing between this and Brother P-Touch, PTH110BP, Easy Portable Label Maker Bundle.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Portable label maker",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F3jTy9wOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BD6DRI6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BD6DRI6",
     "description": "DYMO Label Maker Machine with 3 Tapes is a strong alternative worth comparing directly against the top pick. As a handheld label maker, this device stands out with its lightweight and compact nature, making labeling a convenient task in any location. This unique handheld label maker offers an array of styles, with 5 font sizes, 7 print styles, and 8 box styles.\n\nBrother P-Touch, PTH110BP, Easy Portable Label Maker Bundle is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Compact & lightweight",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WSRxbOkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nAgainst Brother P-Touch, PTH110BP, Easy Portable Label Maker Bundle, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For home and small business",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4147GMHgP4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00M4L3KLO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00M4L3KLO",
     "description": "DYMO LetraTag 100H Silver Handheld Label Maker & LT Label Tapes is the best-value option in this roundup, priced lowest without a real capability gap. Compact and lightweight for portability, making it easy to label just about anything, anywhere. Choose from 5 font sizes, 7 print styles and 8 box styles.\n\nBrother P-Touch, PTH110BP, Easy Portable Label Maker Bundle lands in a similar spot overall, but the deciding factor between the two is see font effects on screen before you print with a graphical display.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Portable label maker",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pJXSm0WrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WZBQWN1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WZBQWN1",
     "description": "BRADY M210 HANDHELD LABEL MAKER is the top-tier pick in this comparison.\n\nAgainst Brother P-Touch, PTH110BP, Easy Portable Label Maker Bundle, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "See full specifications on the product listing"

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KXDzC4fSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHC1Y3FG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHC1Y3FG",
     "description": "BoxWave Screen Protector Compatible With Evoko Liso is our overall pick in this lineup. Boxwave screen protector compatible with evoko liso. Not only is the cleartouch impactshield strong, we've infused a thin tpu layer to absorb any shock and vibration that may happen throughout your day to further protect the screen of your beloved device.\n\nThe gap between this and BoxWave Stylus Pouch Compatible with Evoko LISO isn't in the essentials, it shows up in providing 99% visibility with super clear material so you won't even notice it's there!.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "9H hardness rating",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pVKB2djnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHX6HZMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHX6HZMS",
     "description": "BoxWave Stylus Pouch Compatible with Evoko LISO is the best-value option in this roundup, priced lowest without a real capability gap. Boxwave stylus pouch compatible with evoko liso. Simply peel off the backing and stick the self-adhesive sleeve onto any clean surface.\n\nThe gap between this and BoxWave Screen Protector Compatible With Evoko Liso isn't in the essentials, it shows up in at only 2mm thickness, the stylus portapouch will stay out of your way while protecting your stylus.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Boxwave stylus pouch compatible with evoko liso",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hzWOQeTFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08WL6K1LN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08WL6K1LN",
     "description": "Evoko Naso Room Manager is the top-tier pick in this comparison.\n\nAgainst BoxWave Screen Protector Compatible With Evoko Liso, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "See full specifications on the product listing"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CcWTrdL1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01J3EY3VK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01J3EY3VK",
     "description": "Evoko ERM2001 LISO Space Booking System Digital Door Sign is a strong alternative worth comparing directly against the top pick. Ac-dc adapter 12v dc by dc female. 12V dc power, 300mm cable.\n\nBoxWave Screen Protector Compatible With Evoko Liso is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Display size",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31u89oSZ6dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00SU10LX2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00SU10LX2",
     "description": "Evoko Room Manager is a strong alternative worth comparing directly against the top pick.\n\nBoxWave Screen Protector Compatible With Evoko Liso is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "See full specifications on the product listing"
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21elBG3Yd4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W47X885?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W47X885",
     "description": "Evoko LISO Tilt GlassWall Mount. Kit is a strong alternative worth comparing directly against the top pick.\n\nAgainst BoxWave Screen Protector Compatible With Evoko Liso, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "See full specifications on the product listing"
@@ -372,7 +372,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/01A4leLe7bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PSWBRKP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PSWBRKP",
     "description": "Evoko LISO - Freestand Mount is a strong alternative worth comparing directly against the top pick.\n\nAgainst BoxWave Screen Protector Compatible With Evoko Liso, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "See full specifications on the product listing"
@@ -397,7 +397,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31M5gcuJ62L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N1OJ91N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N1OJ91N",
     "description": "EVOKO Power Supply For EVOKO Liso is a strong alternative worth comparing directly against the top pick.\n\nSet next to BoxWave Screen Protector Compatible With Evoko Liso, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "See full specifications on the product listing"

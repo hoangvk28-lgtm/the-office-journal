@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/410AHQcKwvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG",
     "description": "The most adult/office-oriented design in our current research, with a PU protective cover included, a listing sold in black, so verify current color variant availability including red before ordering.\n\nOn price, it's actually priced above TEKFUN LCD Writing Tablet for Kids, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Confirmed in black, verify red is a current color option.",
     "specs": [
       "10 inch, PU protective cover",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51oJxvDqwyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085NDX8Y2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085NDX8Y2",
     "description": "Explicitly marketed as travel-friendly, sold in pink in our confirmed data, verify red availability on the current listing.\n\nOn the other side, No review history available yet.",
     "specs": [
       "10 inch, travel-friendly design"
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41qArjcM5UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082KFTF41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082KFTF41",
     "description": "A reasonably priced option with pressure-sensitive drawing technology, worth checking for red as one of its color variants.\n\nOn the other side, Confirmed color not verified as red in our data, check current listing.",
     "specs": [
       "10 inch, pressure-sensitive"
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41N90PNPrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26",
     "description": "The cheapest option in our entire LCD writing tablet research, with a memory lock function, sold in blue in our confirmed data, check for a red variant.\n\nThe real tradeoff against that pick: Confirmed in blue, verify red is a current color option.\n\nOn the other side, Confirmed in blue, verify red is a current color option.",
     "specs": [
       "10 inch, memory lock function"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41I6o-H3--L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894NCPQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894NCPQY",
     "description": "The same design and price as the pick above, confirmed available in pink, this demonstrates the listing offers multiple colors, so red may be available as a separate variant worth checking.\n\nOn the other side, This specific listing is pink, not red, check the product page for a red option.",
     "specs": [
       "10 inch, memory lock function",

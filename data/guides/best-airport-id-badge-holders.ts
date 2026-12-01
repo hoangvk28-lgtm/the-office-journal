@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G2xwm5j-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TR4B31B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TR4B31B",
     "description": "Teskyer Hard Plastic ID Badge Holder is the top pick in this comparison. Heavy-duty polycarbonate construction resists cracks, scratches and yellowing, making it ideal for teachers, nurses, office staff, security personnel and event workers who wear id badges every day. Designed to hold two standard-size cards tightly, keeping work ids, access cards, cac cards or credit cards securely in place without slipping out.\n\nAgainst Retractable ID Badge Holder with Breakaway Lanyard, Heavy Duty Badge, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Built for daily use",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZogRMHSpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7G12YMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7G12YMQ",
     "description": "Retractable ID Badge Holder with Breakaway Lanyard, Heavy Duty Badge is a strong alternative worth comparing directly against the top pick. Includs lanyard, carabiner badge reels and hard badge covers. 3\"h, just press the back and slide it lightly up to open it easily;it holds one or two credit cards together;it works for scanning, you can see identification clearly from it.\n\nAgainst Teskyer Hard Plastic ID Badge Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Includs lanyard, carabiner badge reels and hard badge covers",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q7lP6SHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1JQX3RH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1JQX3RH",
     "description": "2 Pack Badge Holders Retractable Badge Reel with Clear Acrylic ID Holder is a strong alternative worth comparing directly against the top pick. You will receive 2 pcs retractable badge reels and 2 pcs hard plastic vertical id badge holder, which is reasonable combination of products for work. This id badge holder is made of high quality acrylic, that is a clear, sturdy material that protects the cards well from distortion and folding.\n\nSet next to Teskyer Hard Plastic ID Badge Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "You will receive 2 pcs retractable badge reels and 2 pcs",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kPVzM5cJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX5FJ2H1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX5FJ2H1",
     "description": "KINGSUM 2 Pack Waterproof Vertical ID Badge Holder Vertical Clear PVC Name is a low-cost pick that doesn't skip the essentials. Badge holder clips, waterproof seal on the top provide protection for your id cards and badges.\n\nSide by side with Teskyer Hard Plastic ID Badge Holder, the real difference worth noting is fsimply clip the hook on the lanyard to the pre-punched center slot on the holder sleeve.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Inside of vertical id holder is 2.4\" (wide) x 3.62\"",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nO-lZ1zdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMLNGL61?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMLNGL61",
     "description": "2 Pcs Arm Badge Holder for Men ID Card Armband is a strong alternative worth comparing directly against the top pick. Crafted from genuine leather, this arm badge holder is tear-resistant, deformation-proof, and waterproof for long-term daily use. Features a flexible elastic strap plus secure hook-and-loop closure; easily adjust tightness to fit small to large arms for both men and women; can be worn over t-shirts, uniforms, or coats, stays snug without slipping.\n\nTeskyer Hard Plastic ID Badge Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Crafted from genuine leather",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vP6NjkqjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MFCSKZ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MFCSKZ1",
     "description": "DELSWIN Heavy Duty Retractable Lanyard is the premium option here, positioned above the rest on price. To be a good retractable lanyard, a strong pull cord is particularly important! With delswin retractable keychain, you’ll never have to fumble through your pockets for what you need!\n\nIt accommodates 2 standard credit cards sized 3-3/8 h by 2-1/8 w inch vertical id badges, which is the main thing that distinguishes this pick from Teskyer Hard Plastic ID Badge Holder.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Non-breakable cord",

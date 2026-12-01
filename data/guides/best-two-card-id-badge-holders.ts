@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pfy+CzJfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GWZT21T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GWZT21T",
     "description": "Pawfly 2 Pack Vertical 2-Card Badge Holders for Office School IDs is our overall pick in this lineup. Thumb slot design allows you to slide cards up and remove easily. Top-load design is convenient to replace or attach to lanyard, badge reels, etc.\n\nSide by side with Heavy Duty Dual Sided Badge Holder, the real difference worth noting is it accommodates 2 standard credit cards sized 3-3/8 h by 2-3/8 w inch vertical id badges.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Easy to access",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yQ2CScotL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001R3OJYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001R3OJYC",
     "description": "Heavy Duty Dual Sided Badge Holder is a strong alternative worth comparing directly against the top pick. Well suited fit for cac, rfid, dod, piv & twic smart cards - a popular choice for TSA, faa, dhl security at airports & government facilities. Holds up to 2 cards firmly in place, with center dividers for added security and thumb notches for quick removal when needed - keep work, student id, credit, debit, parking card easily accessible.\n\nPawfly 2 Pack Vertical 2-Card Badge Holders for Office School IDs lands in a similar spot overall, but the deciding factor between the two is slot on back of holder is well suited to clip any retractable badge reel or lanyard or vinyl id strap.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "well suited fit for cac",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Aqr6f+FIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07D7J5BD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07D7J5BD6",
     "description": "ID Stronghold - RFID Blocking Secure Badge Holder - Duolite 2 Card ID Holder is a strong alternative worth comparing directly against the top pick. 56 mhz signals to prevent electronic skimming, badge cloning, and data theft while allowing clear visibility of your id for workplace checks. Holds two iso7810 id-1 (credit card size) badges back-to-back; well suited to employees carrying building access, proximity, and smart id cards simultaneously.\n\nPawfly 2 Pack Vertical 2-Card Badge Holders for Office School IDs is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Government-compliant electromagnetically opaque sleeve shields contactless smart cards from unauthorized reads",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TAdxgf8vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCXGFDBY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCXGFDBY",
     "description": "Uniclife 5 Pack Vertical 2-Card Badge Holder Hard Frosted Plastic Case is a strong alternative worth comparing directly against the top pick. Practical thumb slots allow you to slide cards in/out effortlessly with just one finger. Made of light but sturdy plastic which is resistant to scratching, heat, wear or breakage.\n\nPawfly 2 Pack Vertical 2-Card Badge Holders for Office School IDs lands in a similar spot overall, but the deciding factor between the two is frosted finish can hopefully block uv rays for better protection.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "3.6\" L x 2.3\" w",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G2xwm5j-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TR4B31B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TR4B31B",
     "description": "Teskyer Hard Plastic ID Badge Holder is the best-value option in this roundup, priced lowest without a real capability gap. Heavy-duty polycarbonate construction resists cracks, scratches and yellowing, making it ideal for teachers, nurses, office staff, security personnel and event workers who wear id badges every day. Designed to hold two standard-size cards tightly, keeping work ids, access cards, cac cards or credit cards securely in place without slipping out.\n\nAgainst Pawfly 2 Pack Vertical 2-Card Badge Holders for Office School IDs, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Built for daily use",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419lqSPKn3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09RX4P4TM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09RX4P4TM",
     "description": "2 Pack - 3 Card Badge Holder Up to Three ID Badges - Heavy Duty Vertical Rigid is a strong alternative worth comparing directly against the top pick. Super popular for for aviation / pilot, faa, homeland security, TSA agents and airline / airport employees who carry multiple rfid & token cards to work each day.\n\nPawfly 2 Pack Vertical 2-Card Badge Holders for Office School IDs is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Top loading three id card badge holder - top",

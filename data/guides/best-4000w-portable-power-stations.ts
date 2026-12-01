@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nSROQ3MsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14FMFZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14FMFZD",
     "description": "120V/240V voltage support with 4000W output (6000W with X-Boost, scalable to 12000W) powers a 3-ton central AC unit or a 1 HP water pump, covering nearly all essential home appliances. Expandable to 48kWh with extra batteries or smart generators, and seven unique plus eighteen combo charging methods (AC, solar, gas generator, EV charging piles, or EcoFlow's smart home panel) give real flexibility for whole-home backup.\n\nX-Quiet technology keeps operation at a peaceful 30dB, quiet enough beside a bed, and plug-and-play setup needs no installation or maintenance, controllable remotely via the EcoFlow app. Under-10ms switchover protects NAS systems, servers, and entertainment devices, and automotive-grade LFP cells with IP65-rated CTC battery pack technology back a genuine 5-year warranty.",
     "specs": [
       "4096Wh (expandable to 48kWh), 4000W (12000W max)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iJKYxROtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVFGL38H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVFGL38H",
     "description": "A documented 9W standby draw powers a dual-door fridge for up to 32 hours, extending to 64 hours with an optional expansion battery reaching 4kWh total capacity. Six recharge methods reach a genuine 100% charge in 58 minutes, among the fastest full-charge times documented in this capacity class.\n\n2400W rated output with 4000W peak easily runs multiple appliances including most window and RV air conditioners simultaneously. 1 inches, this is documented 25% lighter and 29% smaller than similar products.",
     "specs": [
       "2048Wh (expandable to 4kWh), 2400W (4000W peak)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RemlztFkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTHSYSGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTHSYSGT",
     "description": "Residential Clean Energy Credit on qualified solar purchases, worth checking with a tax professional before buying. 5kWh with additional battery packs.\n\nUnder-10ms UPS transfer time helps keep computers, security cameras, and medical freezers running through storms, with documented runtime estimates of about 17 hours for common household essentials or 1-2 days for a refrigerator specifically. 5 hours to full under supported conditions, and fifteen ports plus app control cover AC, USB-A, USB-C, DC5521, XT60, and a 12V car socket, backed by UL Listing and a 7-year support period.",
     "specs": [
       "3840Wh (expandable to 11.5kWh), 3600W",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FEOGNT1bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWK74W5M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWK74W5M",
     "description": "1800W AC input plus 1200W PV input combine for a genuine 38-minute 0-80% charge, among the fastest documented in this capacity class. 24kWh with extra batteries, and dual PV inputs let you add multi-channel DC solar input without extra MPPT management hardware.\n\nA server-level under-10ms UPS response handles power fluxes instantly, and the inverter uses pure sine wave exclusively for both input and output, matching standard wall outlet power quality. A NEMA TT-30 industrial outlet on the 2800W output specifically supports high-wattage appliances, backed by a documented 4000+ cycle, 10-year LFP battery.",
     "specs": [
       "2048Wh (expandable to 10.24kWh), 2800W",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C+1aHks5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F47JVR5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F47JVR5B",
     "description": "Residential Clean Energy Credit on qualified solar costs, worth verifying with a tax professional before buying. A 3840Wh capacity, expandable to 11,520Wh, pairs with EV-grade LiFePO4 cells rated for over 4000 cycles and up to a 10-year lifespan.\n\n29 hours, or 3 hours via AC alone. Fifteen output ports handle a wide device range, and an extendable telescoping handle with durable wheels makes this large-scale unit realistically transportable, with integrated Bluetooth app monitoring for remote adjustments.",
     "specs": [
       "3840Wh (expandable to 11,520Wh), 3600W",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417o3GKU2kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTCZLRWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTCZLRWY",
     "description": "A massive 5120Wh capacity with a 3600W pure sine wave inverter runs heavy-duty appliances like microwaves, refrigerators, and power tools for multiple nights, positioned specifically for extended emergencies or off-grid camping. At 112 lbs, this is documented 39% smaller and lighter than competitors at this capacity, with a heavy-duty pull handle and durable wheels for genuine mobility despite the scale.\n\n5 hours via standard AC alone, with a documented 23% solar conversion rate. 01-second EPS switchover protects desktop PCs and networking gear, with fifteen outlets and full app control for remote monitoring.",
     "specs": [
       "5120Wh, 3600W, 112 lbs (39% lighter class)",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QV+on-oxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV",
     "description": "A 2400W inverter (4800W surge) exclusively uses pure sine wave for both input and output, delivering power identical to standard wall outlet quality for genuine sensitive-electronics safety. A server-level under-10ms UPS response instantaneously activates battery backup during outages.\n\nSixteen ports support up to 16 simultaneous devices, including six 20Ah AC outlets, dual USB, four USB-C (20W and 100W), dual DC5521, a car port, and an XT60 port. Silent operation stays under 30dB at full load and just 16dB at normal load, quiet enough not to disturb sleep, and the AFERIY app manages energy consumption remotely. 5 lbs, 20% lighter than typical for this capacity.",
     "specs": [
       "2048Wh, 2400W (4800W surge), 48.5 lbs",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qvIqkSgSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F313G9PV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F313G9PV",
     "description": "Thirteen simultaneous devices connect across 4 AC outlets, dual 100W USB-C, four USB-A fast charging ports, and DC ports, one more than leading competitors per ALLPOWERS' own comparison. 3-hour full charge is documented 24% faster than other 2kWh-class models, with optional 1000W solar input for off-grid use.\n\n2500W continuous output (4000W surge) runs a microwave, coffee maker, or refrigerator individually, and under-15ms UPS keeps desktop PCs, routers, and CPAP machines running through outages with pure sine wave clean power. Automotive-grade LiFePO4 cells deliver 3500 cycles to 80% capacity, a documented 10 years of daily use, backed by a genuine 6-year warranty.",
     "specs": [
       "1920Wh, 2500W (5000W surge)",

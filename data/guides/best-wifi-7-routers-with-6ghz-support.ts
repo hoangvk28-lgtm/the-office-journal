@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "1,732 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3179Kj81G3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR",
     "description": "5G ports avoid a wired bottleneck against the 6GHz radio's speed, and MLO's cross-band benefit still requires a Wi-Fi 7 MLO-capable client device even with this genuine 6GHz support.\n\n1-star rating, verify recent reviews.",
     "specs": [
       "Genuine 6GHz radio, tri-band",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "472 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415NxCTrJpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F76PQ2T8",
     "description": "320MHz channel width support on the 6GHz band gives this router genuine wide-channel headroom, appropriate for buyers in less-dense environments wanting maximum 6GHz throughput.\n\nWide 6GHz channels perform best in standalone houses with cleaner spectrum, worth knowing that dense apartment settings may not fully realize this headroom regardless of the router's capability.\n\nGenuine 10G port pairs well with high 6GHz throughput. That said, 320MHz channel width is less reliably usable in dense apartment settings.",
     "specs": [
       "Genuine 6GHz radio, 320MHz channel width",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "92 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41iU+ggyo7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCQFVDNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCQFVDNJ",
     "description": "A newer Wi-Fi 7 chipset generation with genuine 6GHz radio support, appropriate for buyers wanting the latest 6GHz implementation within TP-Link's tri-band lineup.\n\n3-star rating despite a smaller review sample.",
     "specs": [
       "Genuine 6GHz radio, tri-band",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "1,077 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31hsjP9+bQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN8QLS4K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN8QLS4K",
     "description": "A genuine tri-band mesh system carrying the 6GHz radio across whole-home coverage, appropriate for buyers wanting full 6GHz capability throughout a larger home rather than a single router's more limited 6GHz range.\n\n6GHz's shorter range makes mesh a good pairing for this band specifically, since multiple nodes compensate for the range 6GHz alone would struggle to cover in a larger home.",
     "specs": [
       "Genuine 6GHz radio, tri-band mesh",

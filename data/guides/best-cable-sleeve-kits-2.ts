@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KMmg7VGpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGG222H5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGG222H5",
     "description": "Cable Management Kit is the top pick in this comparison. 11 Types cable clips: you will get the 67pcs adhesive cord clips in various sizes and designs. 4 Split cable sleeves & 3 styles cable straps: this set includes 4 sturdy, flexible pet cord sleeves to neatly bundle multiple cables.\n\nTopavatop cable sleeves is made from high-quality pet material, sturdy, flexible, and self-wrapping, which is the main thing that distinguishes this pick from CELYND Cable Railing Protector Sleeves.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "11 Types cable clips",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410Q7H5uuQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4N65DKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4N65DKL",
     "description": "CELYND Cable Railing Protector Sleeves is a strong alternative worth comparing directly against the top pick. Polished black finish and compact design conceal drill holes, these cable railing hardware kit delivering a clean, modern look for decks, balconies, staircases, cable fencing, and other residential or commercial spaces.\n\nAgainst Cable Management Kit, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "T316 marine-grade stainless steel: crafted from corrosion-resistant t316 stainless steel",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512SXmz6sjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6VXCGN3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6VXCGN3",
     "description": "DRIVUU White Cable Management Organizer Kit 4 Cable Sleeve Split 311Pcs is a strong alternative worth comparing directly against the top pick. The sleeve is made from high-quality pet material, durable, flexible, and self-wrapping.\n\nSet next to Cable Management Kit, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Cable management kit",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wu4jRWgmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8KBX6F2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8KBX6F2",
     "description": "BLIKA 120 Pack 1/8\" Black Stainless Steel Protector Sleeves is a strong alternative worth comparing directly against the top pick. This black stainless steel protector sleeves for 1/8\" cable railing. The black stainless protector sleeve is suitable for 1/8\" deck cable railing.\n\nHeld up against Cable Management Kit, both cover the basics equally well, what actually separates them is this high quality metal is built to withstand extreme coastal and corrosive environments.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Black stainless steel protector sleeves for 1/8\" cable railing",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WBn9VD4eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6VYX66N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6VYX66N",
     "description": "DRIVUU 311Pcs Cable Management Organizer Kit 4 Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. The sleeve is made from pet material, sturdy, flexible, and self-wrapping.\n\nAgainst Cable Management Kit, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Sleeve is made from pet material",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wVJM1foNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BYC7Q8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BYC7Q8N",
     "description": "6ft Braided Cable Sleeve Expandable Wire Sheathing(Black) is a strong alternative worth comparing directly against the top pick. 6 ft in total, comes with 120 pieces of heat shrink tubings, sufficient quantity and different sizes can meet your different demands. These braided wire loom are flexible, convenient and practical, can protect and prolong the life of wires, easy to install.\n\nSet next to Cable Management Kit, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "What you will get",

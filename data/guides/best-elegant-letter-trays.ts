@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OKpY1NQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG85FZMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG85FZMK",
     "description": "RHCSZ PU Leather Letter Tray is our overall pick in this lineup. The document tray is made of high-quality artificial faux leather and lined with high-quality flannel, internal structure is mdf, sturdy and anti-slip, easy to care.\n\nSide by side with Leather Letter Tray, the real difference worth noting is focus on solid leather office furniture and home organizer for 20 years.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Suitable size",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hOJzYSoZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T767BYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T767BYP",
     "description": "Leather Letter Tray is a strong alternative worth comparing directly against the top pick. Covered by high quality PU leather, interior is exquisite and soft flannel, dustproof, moistureproof and durable. Front-loading with curved opening for easy access, the document holder is more elegant than a wire or plastic item.\n\n4 inches each ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Covered by high quality PU leather",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tr-lF1toL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086VPGCFN",
     "description": "BLU MONACO, Paper Tray Stackable Gold Mesh Set of 2, Stackable File Trays is the premium option here, positioned above the rest on price. Designed as functional stackable file trays, this set of two keeps letters, paperwork, and documents neatly sorted while maximizing vertical space on desks, tables, or shelves. Crafted from sturdy metal mesh, these trays provide long-lasting support for daily document handling while maintaining airflow and visibility for efficient desk organization.\n\nAgainst RHCSZ PU Leather Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Designed as functional stackable file trays",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVpFLDqtS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091PRWKJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091PRWKJR",
     "description": "BTSKY Multipurpose A4 File Tray Wire Desk Tray Organizer is the best-value option in this roundup, priced lowest without a real capability gap. This tray designed for home or office storage. 8\"(lx wx h), the multifunctional basket tray can provide enough capacity to hold your documents and other desk supplies, while does not take too much room.\n\nNice gift choice - say goodbye to the clutter of life, a detail worth checking closely before choosing between this and RHCSZ PU Leather Letter Tray.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Desktop organizer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41frtTcHFcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQMVB81W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQMVB81W",
     "description": "Seagrass Letter Tray for A4 File Woven Desk Tray Organizer for Paper Folder is a strong alternative worth comparing directly against the top pick. Made from 100% seagrass material and firm with inner sturdy metal frame. 5 x 2 inch/33 x 24 x 5cm (lx wx h), the multifunctional desk tray can provide enough capacity to hold your office supplies.\n\nRHCSZ PU Leather Letter Tray covers similar ground, though natural rustic color, simple but elegant design, well suited decotation for home and office is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Made from 100% seagrass material and firm with inner sturdy metal frame",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Fvt3zKkAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM9FGL6V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM9FGL6V",
     "description": "PINXIURY Water Hyacinth Letter Tray for A4 File Desk Mail Letter-Size Paper is a strong alternative worth comparing directly against the top pick. Made from 100% hand-woven water hyacinth with a sturdy metal frame, this desk basket is designed to be durable and resilient. 8\" (l x w x h), this multifunctional desk tray easily holds letter/a4-sized paper, folders, binders, stationery, and notebooks.\n\nRHCSZ PU Leather Letter Tray lands in a similar spot overall, but the deciding factor between the two is each basket is a one-of-a-kind piece with slight natural variations, adding character and charm.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Natural material & durable build",

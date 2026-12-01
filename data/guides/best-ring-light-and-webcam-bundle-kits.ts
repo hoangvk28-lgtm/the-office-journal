@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51taeRRFx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648",
     "description": "Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference is the strongest all-around choice here. 2025New upgraded ring light, using a new design concept. The evershop small ring light features a USB-powered design, excluding batteries, and can be used with PC/laptop/mobile power/charging plug, making it plug and play.\n\nLogitech for Creators Litra Glow Premium LED Streaming Light is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "New adjustable multifunctional stand",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21ZCgx+xmkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097QZGRCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097QZGRCQ",
     "description": "Logitech for Creators Litra Glow Premium LED Streaming Light is the premium option here, positioned above the rest on price. Logitech’s truesoft technology delivers balanced, full-spectrum LED light with cinematic color accuracy and optimal lighting for video conferencing or zoom meetings. Litra glow's frameless diffuser radiates wide, soft light that flatters the subject and eliminates harsh shadows in any setting, providing flawless webcam lighting.\n\nSet next to Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Natural skin tones, radiant look",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A4zdsn9bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV",
     "description": "Video Conference Lighting Kit is a strong alternative worth comparing directly against the top pick. Acmezing video conference light has 5 color temperature: warm warm, warm white, natural white, daylight, cold white, adjustable range is 3200k to 6500k. The zoom light adopts ring design to produce a soft, pleasing light that helps to smooth shadows and hide skin imperfections.\n\nThe USB charging cable brings us more power options, a detail worth checking closely before choosing between this and Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Acmezing video conference light has 5 color temperature: warm warm",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DFP3dJ-xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9QT91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9QT91",
     "description": "ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip is a strong alternative worth comparing directly against the top pick. The selfie light has 3 light modes (white, natural, warm) from 2500k-6500k color temperature adjustable to meet all your needs, allowing you to be charming in any surroundings.\n\nSet next to Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Best light effect cri 97+",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P6ZIeAUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLPR9ZBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLPR9ZBK",
     "description": "Anautin Ring Light for Video Conference Lighting, 360°Adjustable, Portable LED is a strong alternative worth comparing directly against the top pick. 98in) thick, well suited to laptops and desktop monitors. The light for video recording easily rotate 360° sideways and tilt 170° up/down to adjust the lighting angle.\n\nAgainst Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Ring light for computer can attach smoothly to screens 2.5cm (0.98in) thick",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ukwo2Y5vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KWX2GFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KWX2GFN",
     "description": "Webcam Light, Ring Light for Logitech Webcam C920,C922X, C930E, Brio 4K, C925E, MX is a strong alternative worth comparing directly against the top pick. Webcam light is 10” LED ring light: the LED light design with 10 adjustable brightness for your choose, meet all your needs in different circumstances. 2 inches, like iphone/samsung/lg/google/motorola, ect.\n\nSet next to Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Webcam light is 10” LED ring light",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zZNaGvk2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGXYDNR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGXYDNR5",
     "description": "LitONES Ring Light for Laptop is a strong alternative worth comparing directly against the top pick. Tired of looking washed out or shiny on video calls? 50 Easy combinations: no more guessing.\n\nSet next to Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Tired of looking washed out or shiny on video calls",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Di0Pz9hEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GK18J865?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GK18J865",
     "description": "Yolulaya Video Conference Light is a low-cost pick that doesn't skip the essentials. The compact 6 in webcam ring light adds front lighting for zoom, teams, google meet, remote work, online classes and interviews. 100 Lighting combinations: choose from 10 color temperatures between warm 3200k and cool 6500k, plus 10 brightness levels.\n\nSet next to Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Computer light for video calls",

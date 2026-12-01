@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p5K6MV+EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWD6F3X3",
     "description": "HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is the strongest all-around choice here. N40 thermal label printer features automatic calibration, smart paper ejection to prevent jams and waste. This shipping label printer ensures seamless USB connectivity with windows (7 and above), macos, linux.\n\nWeighing this against NIIMBOT B1 Label Maker, this thermal printer is designed for both commercial and home use ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Wireless bluetooth connectivity",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WIu93O2oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BCW4YMR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BCW4YMR8",
     "description": "NIIMBOT B1 Label Maker is a strong alternative worth comparing directly against the top pick. The niimbot b1 portable label printer works seamlessly with both ios and android devices. The app auto-detects label size, eliminating manual setup.\n\nHKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer lands in a similar spot overall, but the deciding factor between the two is charge immediately before turning on for testing.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Easy bluetooth connectivity & user-friendly",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3164DlAFJmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZHH4BM6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZHH4BM6",
     "description": "LLIKED 2\"x4\" Printable White Label Stickers 300 Labels 30 Sheets is the best-value option in this roundup, priced lowest without a real capability gap. 30 Sheets, 300 labels 2\" x 4\" shipping label stickers, sheet size: 8-1/2\" x 11\", 10 labels per sheet. Strong self-adhesive labels that sticks firmly to cardboard, envelope paper, carton, glass, metal and more.\n\nHKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer lands in a similar spot overall, but the deciding factor between the two is white matte 10up label stickers clear printing, easy to read.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Package including",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412iFfi1BkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRM56YY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRM56YY1",
     "description": "Brother QL-1100c Wide Format Label Printer is the top-tier pick in this comparison. Wide format printing; prints on wide format labels up to 4\" wide; capable of printing shipping postage labels for packages. Automatic crop function; lets online sellers easily print product and other barcode labels from a4/letter size label sheet templates (windows only).\n\nHKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Wide format printing; prints on wide format labels up to 4\"",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516JTpeV2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX6RVJF7",
     "description": "Thermal Shipping Label Printer 4x6 Bluetooth Label Maker for Small Business is a strong alternative worth comparing directly against the top pick. The nulltonex shipping label printer uses direct thermal technology, eliminating the need for ink or toner and reducing maintenance and replacement costs. Connect seamlessly to your phone, laptop or PC via bluetooth or USB.\n\nSet next to HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High‐quality, energy‐efficient thermal printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZuCzq4JxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTYD7H28?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTYD7H28",
     "description": "Phomemo Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Phomemo bluetooth shipping label printer supports wireless printing through bluetooth connection. For PC, windows, mac os, chrome os, and linux systems.\n\nPhone and tablet start print - step 1: download the app 'labelife', a detail worth checking closely before choosing between this and HKHKPI Bluetooth Thermal Label Printer, 4x6 Shipping Label Printer.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print wirelessly",

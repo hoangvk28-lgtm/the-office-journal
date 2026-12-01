@@ -119,7 +119,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EjVOSYMLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A128S24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A128S24",
     "description": "1p/DSCP QoS and IGMP Snooping baked in even though the switch itself is otherwise unmanaged, useful for prioritizing video or voice traffic without a management interface.\n\nIt ships with a 3-year warranty and free technical support, and its metal casing supports both desktop and wall-mount placement. 3X flow control keeps data transfer reliable even on a saturated small network.",
     "specs": [
       "5 Gigabit ports, QoS + IGMP snooping",
@@ -146,7 +146,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JUxKEND6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S98YLHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S98YLHM",
     "description": "3az energy efficiency as the rest of the GS line, just scaled down to the smallest practical port count.\n\nIt's true zero-configuration hardware with no software or web interface, aimed at buyers who just need to split one Ethernet drop into several without any setup step at all.",
     "specs": [
       "5 Gigabit ports, fanless",
@@ -173,7 +173,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PCBXubr5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000BVYT3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000BVYT3",
     "description": "The GS105NA is NETGEAR's long-running 5-port Gigabit unmanaged switch, one of the few in this category to carry NETGEAR's Lifetime Warranty rather than a standard 3-year term, reflecting its status as a mature, proven design.\n\nIt shares the same fanless metal housing and zero-configuration setup as the rest of NETGEAR's GS line, appropriate for buyers who want the simplest possible expansion of a home or small office network.",
     "specs": [
       "5 Gigabit ports, fanless",
@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21-Yq6W1ekL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0863M7C1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0863M7C1L",
     "description": "8-ounce switch built purely to split one Ethernet drop into four output ports plus an uplink, with none of the QoS extras of the SG-series.\n\nIt's the cheapest way into TP-Link's Gigabit lineup and small enough to tuck completely out of sight behind a desk or monitor, trading features for size and price.",
     "specs": [
       "5 ports (1 uplink + 4 output)",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kx+YQoVLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F",
     "description": "TP-Link's TL-SG1005P delivers 4 PoE+ ports at up to 30W each with a 65W total budget alongside 1 non-PoE Gigabit port, plus Port-based QoS and IGMP Snooping for prioritizing camera or VoIP traffic.\n\nThe metal shielded-port case is built for the same desktop or wall-mount flexibility as TP-Link's non-PoE models, and it carries the identical 3-year warranty and free technical support.",
     "specs": [
       "4x PoE+ ports @65W total, 1 uplink",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318TUdcwkML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTK552K2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTK552K2",
     "description": "The GS305P packs 4 PoE+ ports into a 5-port Gigabit switch with a 63W total power budget and dynamic PoE allocation that redistributes unused wattage to whichever connected device needs it most, useful when running a mix of cameras and access points with different draw.\n\nIt stays fully unmanaged and fanless despite adding power delivery, keeping setup at true plug-and-play. The compact metal housing supports desktop or wall placement for tight installs near cameras or APs.",
     "specs": [
       "5 ports, 4x PoE+ at 63W total",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3170T4eTHNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMXXPTVH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMXXPTVH",
     "description": "5G switch mirrors the TL-SG108S-M2's Cat5e-compatible multi-gig upgrade path in a smaller form factor, delivering 25Gbps of switching capacity across 5 ports.",
     "specs": [
       "5x 2.5G ports, 25Gbps capacity",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pn44ZZbtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CYNHL4S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CYNHL4S",
     "description": "5G/5G/10G) so it works with everything from a legacy Gigabit NAS to a fresh 10G NIC without configuration.\n\nAt 100Gbps of total switching capacity it's positioned for creators, gamers, and small offices upgrading past Gigabit incrementally rather than all at once. Like TP-Link's Gigabit line, it's fanless and backed by a 3-year warranty.",
     "specs": [
       "5x 10G ports, 100Gbps switching capacity",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41w3JBz9pHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2R4NR2F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2R4NR2F",
     "description": "Oilway Blue-Light Blocking Glasses Computer Reading/Gaming/TV/Phones Glasses is our overall pick in this lineup. Anti blue light glasses can effectively help you block harmful blue light from computer/phone/tv screen, filter harmful light waves and reduce glare, protect your eyes from the harmful effects of blue light. Reduces eye strain, headache, blurred vision from prolonged exposure to blue light, allowing you to enjoy a peaceful deep sleep.\n\nHeld up against Horus X • Blue Light Glasses Men Women, both cover the basics equally well, what actually separates them is our blue light blocking glasses are ergonomically designed.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Anti-glare blue light glasses",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311SupF-McL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077QDGWX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077QDGWX8",
     "description": "Horus X • Blue Light Glasses Men Women is the priciest pick in this lineup. Reduce eye strain & improve sleep with blue light blocking glasses our blue light blocking glasses help reduce harmful blue light emitted by digital screens. Ultra-light comfort engineered as professional-grade blue light glasses, these computer glasses combine anti-reflective lenses, uv400 protection, and an ultra-light 27 g polycarbonate frame.\n\nSet next to Oilway Blue-Light Blocking Glasses Computer Reading/Gaming/TV/Phones Glasses, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Reduce eye strain & improve sleep with blue light",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZlJSVX4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RGHSMGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RGHSMGF",
     "description": "ANYLUV Blue Light Blocking Glasses Men Computer Gaming Glasses Lightweight is a strong alternative worth comparing directly against the top pick. 45% - Anyluv blue light glasses protects your eyes by filtering out most of harmful high energy blue light rays while letting through the less harmful portion of the blue light spectrum. Low color distortion lens- unlike other bluelight glasses mens on the market with heavily tinted lens.\n\nSet next to Oilway Blue-Light Blocking Glasses Computer Reading/Gaming/TV/Phones Glasses, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Overal blue block rate",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xp3aZv2RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086WQ1CL8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086WQ1CL8",
     "description": "Sleep ZM Blue Light Blocking Glasses for Sleep is a strong alternative worth comparing directly against the top pick. Blue light after dark suppresses melatonin and delays your body's wind-down signal. Sleep zm has been designing lenses for specific lighting situations since 2019.\n\nAgainst Oilway Blue-Light Blocking Glasses Computer Reading/Gaming/TV/Phones Glasses, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Blue light after dark suppresses melatonin and delays your body's wind-down signal",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FlaRl+ZfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Z8PHTSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Z8PHTSS",
     "description": "AOMASTE Blue Light Blocking Glasses Anti Eyestrain Computer Gaming Glasses is a strong alternative worth comparing directly against the top pick. Square anti blue light eyeglasses can reduce blue light, relieve eye fatigue, dryness and decreased vision, protect your eyes from daily life and electronic products. Our anti eye strain glasses use high quality composite, classic half frame design fit various face.\n\nAgainst Oilway Blue-Light Blocking Glasses Computer Reading/Gaming/TV/Phones Glasses, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Anti blue light lens",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F9DmMpvuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GC96HTPY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GC96HTPY",
     "description": "Gaoye Blue Light Blocking Glasses is the best-value option in this roundup, priced lowest without a real capability gap. Designed to help reduce exposure to harmful blue light from computers, phones, tablets, and tv screens. Helps relieve digital eye strain, dry eyes, headaches, and blurred vision caused by extended device use, making work, gaming, and browsing more comfortable throughout the day.\n\nAgainst Oilway Blue-Light Blocking Glasses Computer Reading/Gaming/TV/Phones Glasses, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Designed to help reduce exposure to harmful blue light from computers",

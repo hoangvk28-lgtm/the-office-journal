@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "3",
     "imageUrl": "https://m.media-amazon.com/images/I/414IVCsREhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GM4PVW9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GM4PVW9H",
     "description": "6 inches, with integrated power strips carrying both surge and ground fault protection. Zig-zag cable routing plus 32 individual cable organizers keep cords manageable at this scale.\n\nFour full-swivel wheels including two locking casters ease transport, with an open rack design for quick visibility during distribution.\n\nOnly true wheeled cart in this comparison at institutional scale.",
     "specs": [
       "32-device capacity, up to 15.6\" screens",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/41dtuWkM1hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXLZXVCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXLZXVCT",
     "description": "A second genuine mobile cart, smaller at 16 devices, with a confirmed lock and key that the true 32-device pick doesn't explicitly confirm.\n\nA lower price and locking security tradeoff against the higher-capacity Plugsharge pick.\n\nThe standout detail is that true wheeled cart with confirmed lock and key. Balancing that out, lower capacity than the Plugsharge 32-device pick.",
     "specs": [
       "16-device capacity, wheeled, lock & key included"
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "3337",
     "imageUrl": "https://m.media-amazon.com/images/I/31ol4e40VQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT2NQ7WG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT2NQ7WG",
     "description": "This is a fixed desktop USB-C station, not a wheeled cart, included honestly here since it's by far the most proven USB-C charging product in our broader research.\n\nBest suited to a home office or small department desk, not a mobile classroom deployment.",
     "specs": [
       "200W total, 6-port GaN, desktop (not mobile)"
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "334",
     "imageUrl": "https://m.media-amazon.com/images/I/51OJonlIz3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2M1ZJ1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2M1ZJ1L",
     "description": "A fixed desktop station, not a cart, with the highest confirmed total wattage of any USB-C product in our research at 750W across 10 ports.\n\nRelevant for a home lab or small office desk charging several laptops at once, not a mobile deployment.\n\nHighest confirmed total wattage in this comparison. Both are worth keeping in mind before deciding.",
     "specs": [
       "750W total, 10-port, desktop (not mobile)"
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "797",
     "imageUrl": "https://m.media-amazon.com/images/I/41IkY+MakyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB94HQV3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB94HQV3",
     "description": "The lowest price and most ports of any desktop station in this comparison, at 12 ports, also not a mobile cart.",
     "specs": [
       "380W total, 12-port, desktop (not mobile)"
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1648",
     "imageUrl": "https://m.media-amazon.com/images/I/511nXOiqvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZD8724H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZD8724H",
     "description": "Confirms dual 100W ports specifically, generally sufficient for genuine laptop-level USB-C PD charging on 2 devices simultaneously, unlike an unspecified per-port wattage claim.\n\nA fixed desktop station, not a cart, with included USB cables as a bundled convenience.\n\nConfirmed 100W per-port tier for genuine laptop PD speed. That said, fixed desktop design, not an actual cart.",
     "specs": [
       "380W total, dual 100W ports confirmed, desktop (not mobile)"
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "185",
     "imageUrl": "https://m.media-amazon.com/images/I/51vnVR4eOdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQ4ZN9FZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQ4ZN9FZ",
     "description": "A lower-priced 10-port desktop alternative to the Zobirez 750W station, still fixed rather than mobile.\n\nA reasonable middle ground for desk-based charging without paying for the highest wattage tier.",
     "specs": [
       "510W total, 10-port, desktop (not mobile)"

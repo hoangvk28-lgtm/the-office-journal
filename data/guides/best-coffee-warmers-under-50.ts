@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316muR8i60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YCVYCQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YCVYCQ2",
     "description": "ASAWASA Candle Warmer for Large Jar is the top pick in this comparison. It has 17w power, the maximum temperature of the surface iron sheet can reach 130-150 °c. Made with grs‐certified recycled material.\n\nAgainst Tomotato Coffee Mug Warmer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Enjoy fragrance and warmth",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41egkxAeXvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCJWL5P1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCJWL5P1",
     "description": "Tomotato Coffee Mug Warmer is a strong alternative worth comparing directly against the top pick. The smart cup warmer keeps your coffee, tea and beverages at a constant temperature of 131°f (55°c) all day long, ready for you to enjoy. The cup warmer is USB powered and can be easily connected to your computer, mobile power or other adapters for easy and reliable use.\n\nASAWASA Candle Warmer for Large Jar is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Smart cup warmer keeps your coffee, tea and beverages",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Lih9TcINL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS1SRD89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS1SRD89",
     "description": "Mug Warmer Cordless is a strong alternative worth comparing directly against the top pick. Efficient 3-level heat control: customize your beverage temperature with three adjustable heat settings, ensuring your coffee, tea, or milk stays perfectly warm throughout the day. Equipped with a clear temperature display and constant-heat function to maintain your drink at the ideal warmth, enhancing your drinking experience.\n\nSet next to ASAWASA Candle Warmer for Large Jar, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Efficient 3-level heat control",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zPI+pKM8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSJHQJK6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSJHQJK6",
     "description": "Fast Heating Mug Warmer is a strong alternative worth comparing directly against the top pick. Whether you're working or busy with chores, our coffee mug warmer keeps your drink just the right temperature (131°f, 145°f, 167°f, 185°f). No matter how busy you are, 12-hour timer of coffee mug warmer allows you to set it and forget it.\n\nAgainst ASAWASA Candle Warmer for Large Jar, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Enjoy ideal temperature anytime",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zhIxV0aZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9WHGGDY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9WHGGDY",
     "description": "VOBAGA Coffee Mug Warmer & Mug Set for Desk is a strong alternative worth comparing directly against the top pick. A stylish 15oz coffee mug paired with a smart mug warmer, an all-in-one solution to keep coffee hot. Simplify your routine with single-button operation.\n\nAutomatically turns off after 4 hours, which is the main thing that distinguishes this pick from ASAWASA Candle Warmer for Large Jar.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Stylish 15oz coffee mug paired with a smart mug warmer",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31O-4OIjHCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB5LKGS7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB5LKGS7",
     "description": "TQS CAFE Dual Coffee Pot Warmer Plate is the top-tier pick in this comparison. Two independent warming plates help keep two coffee decanters warm at the same time for offices, cafés, restaurants, and events. Ideal for beverage stations, breakrooms, catering setups, diners, hotels, conference rooms, and other high-traffic serving areas.\n\nAgainst ASAWASA Candle Warmer for Large Jar, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Dual coffee warmer",

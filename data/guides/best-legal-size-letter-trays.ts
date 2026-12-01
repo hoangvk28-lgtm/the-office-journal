@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ASjcURlhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002MCZA36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002MCZA36",
     "description": "Officemate 26054 Recycled Desk Tray is our overall pick in this lineup. Legal size trays accommodate both letter and legal papers. Made from 30% post-consumer recycled plastic.\n\nSide by side with 1InTheOffice Desk Trays Stackable Legal Tray, the real difference worth noting is ribbed base for ease in handling papers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Legal size trays accommodate both letter and legal papers",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Rd6HMMH7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4R62YSD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4R62YSD",
     "description": "1InTheOffice Desk Trays Stackable Legal Tray is a strong alternative worth comparing directly against the top pick. Desk tray for office organization. 5\" x 14\" sized paper.\n\nThe gap between this and Officemate 26054 Recycled Desk Tray isn't in the essentials, it shows up in tray feet prevents slipping and scratching when put on top of desk.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Desk tray for office organization",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Q4yTDIH0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXFSK554?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXFSK554",
     "description": "6'' Black is a strong alternative worth comparing directly against the top pick. The document tray is made of medium density fiberboard with black faux leather lining, firm and non-slip, easy to maintain; its smooth surface and matte leather texture add elegance to your desk. This black letter tray adopts a front curved opening design for easy file checking and taking; it is stackable and can nest firmly, with a maximum stacking capacity of 5 pieces.\n\nSet next to Officemate 26054 Recycled Desk Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Sturdy and exquisite appearance",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NAcTv5t8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000GAVJVI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000GAVJVI",
     "description": "Officemate 2200 Series Executive Legal Tray is a strong alternative worth comparing directly against the top pick.\n\nSide by side with Officemate 26054 Recycled Desk Tray, the real difference worth noting is polished heavyweight plastic.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Stackable, front-loading design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51K2+O7ODjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D62XLSB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D62XLSB5",
     "description": "Legal/A4 5 Tier Paper Organizer, Paper Tray Holder for Desk, Letter Size File is a strong alternative worth comparing directly against the top pick. Legal size, a4, letter size are applicable to this paper organizer, generally, other similar files organizer in the market can't use legal size. ) will not be taken out along with things when they are taken out.\n\nSide by side with Officemate 26054 Recycled Desk Tray, the real difference worth noting is sturdy metal mesh panel, leak proof, solid steel frame, stable and more strength.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Applicable range",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415-fihIIBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRC13GBL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRC13GBL",
     "description": "11 x 17 Paper Tray Organizer Legal Size Desk Tray Wooden Paper Tray Organizer is a strong alternative worth comparing directly against the top pick. This 11x17 file storage tray has a sleek look with curved openings for easy viewing and access to files, and side label frames for easy identification of each tray, making it the well suited addition to your office. Well suited to daily organization and storage of files, magazines and office stationery, big enough to hold ledger size paper, simple appearance, helps keep the office organized, looks professional and elegant.\n\nAgainst Officemate 26054 Recycled Desk Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Legal documents tray",

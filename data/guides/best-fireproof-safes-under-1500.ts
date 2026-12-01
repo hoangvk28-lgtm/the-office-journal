@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VlfIIUXkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58",
     "description": "47 Cu Ft Fireproof Safe for Home Office is the top pick in this comparison. House fires do not give you time to search every drawer. 9 lb, giving it a more solid, substantial feel than lightweight safes in this size range.\n\nSet it next to SentrySafe Fireproof and Waterproof Large Safe with Digital Keypad and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: fire-resistant plaster insulation helps reduce heat transfer inside the safe, giving important papers and valuables added protection during a fire emergency.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Built for the things you’d hate to lose",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yA1IxsMmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQCLBM9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQCLBM9L",
     "description": "SentrySafe Fireproof and Waterproof Large Safe with Digital Keypad is the most affordable pick here that still clears the capability floor for this price tier. Safe is ul classified to protect your valuables in a fire for 1 hour in up to 1700°f (927°c), giving emergency crews ample time to respond. Safe box is also etl verified for water resistance in up to 5 inches of water for up to 24 hours.\n\n47 Cu Ft Fireproof Safe for Home Office on paper, so the real decision comes down to a specific detail rather than a big capability gap: the fire safe box for home has a black exterior finish.\n\nThis one is the right call if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Safe is ul classified to protect your",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Uemk50cNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCYF6453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCYF6453",
     "description": "DAYI Fireproof Safe is the priciest pick in this lineup. Our fireproof safe, built from thick alloy steel and featuring a fire-resistant liner, offers superior fire protection. 8-inch diameter), a solid steel build, and pry-resistant hinge bars.\n\n47 Cu Ft Fireproof Safe for Home Office, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: the biometric safe is equipped with cutting-edge fingerprint recognition technology.\n\nThis one is the right call if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Fireproof safe, built from thick alloy steel",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M7+ORMEuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "1 and is built around fire resistant box, positioning it for under 1500 buyers specifically.\n\nADVANCED FIRE PROTECTION is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1500, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "6.3 x 15.3 x 12.1 dimensions",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": ", Black and is built around security safe box with intelligent sensor light, positioning it for under 1500 buyers specifically.\n\n[Cash Safe Box & Fireproof Bag is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1500, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Security Safe Box with Intelligent Sensor Light",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4184snfls2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078F5YFC5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078F5YFC5",
     "description": "8 and is built around heavy duty fireproof safe box, positioning it for under 1500 buyers specifically.\n\nDIGITAL MEDIA PROTECTION is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1500, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "14.1 x 16.6 x 13.8 dimensions",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413ZyU3I2ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT6VKTMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT6VKTMN",
     "description": "0 Cub Large Fireproof Safes for Home Use, Digital Security Safe Box Fireproof Waterproof and is built around fire safe box for home, positioning it for under 1500 buyers specifically.\n\nALL STEEL STRUCTURE & THICKENED DOOR is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1500, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "FIRE SAFE BOX FOR HOME",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GAfPZ22NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2M81MD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2M81MD",
     "description": "Dalmbox Fire Resistant Document Lock Box Safe Digital Keypad, Black and is built around high security, positioning it for under 1500 buyers specifically.\n\nCONVENIENT TO USE is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for under 1500, though as with any security purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "HIGH SECURITY",

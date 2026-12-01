@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "199 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51I+6dQFNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW",
     "description": "2 SSD for one main reason. 2 SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current reviews specifically for license legitimacy reports.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "435 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41y2SJA4I2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796",
     "description": "A low-cost Windows 11 build with an efficient embedded chip, appropriate for buyers wanting reliable everyday Windows 11 use without premium pricing.\n\n0 and Secure Boot support explicitly for future update compatibility.\n\nOn the other side, Embedded chip trades peak performance for efficiency.",
     "specs": [
       "AMD Ryzen Embedded R2514",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "965 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41mRy1hD2yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D",
     "description": "32GB RAM gives real headroom for heavier Windows 11 multitasking, appropriate for buyers wanting a well-specced Windows 11 setup for demanding everyday use.\n\n0 and Secure Boot support explicitly for future update compatibility.\n\nOn the other side, Gaming branding suggests general productivity rather than professional Windows use.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -284,7 +284,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ydc8fgeIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC",
     "description": "A genuine HS-class Ryzen 7640HS with fast DDR5 RAM and NVMe storage, appropriate for buyers wanting a responsive Windows 11 experience.\n\n0 and Secure Boot support explicitly for future update compatibility.\n\nOn the other side, Verify current reviews for license legitimacy reports.",
     "specs": [
       "AMD Ryzen 7640HS (HS-class)",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "138 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Z2U-w95FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGYB66SN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGYB66SN",
     "description": "Windows 11 Pro explicitly included with a genuine Intel Core 14450HX flagship-tier processor, appropriate for buyers wanting professional Windows features alongside strong performance.",
     "specs": [
       "Intel Core 14450HX",

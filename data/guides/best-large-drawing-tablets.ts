@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ysUzNp4uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZJLXDZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZJLXDZP",
     "description": "Two red dial wheels plus 20 customizable shortcut keys on both sides map to standard Photoshop shortcuts by default but adapt to other software, useful for designers switching tools frequently. The PA2 stylus delivers 8192 pressure levels at 220 RPS with a stable nib for consistent, lag-free performance.\n\n7 million colors, and the anti-glare film improves visibility by up to 95% in bright rooms. A 16 to 90-degree adjustable stand and standard VESA mount (100x100mm) give real mounting flexibility, and the full-featured Type-C connection skips the need for an adapter on most modern Macs and PCs.",
     "specs": [
       "21.5in FHD, 120% SRGB, 8192 pressure",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bXstrX4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD",
     "description": "Full-laminated construction combines the glass and screen directly, targeting virtually no parallax, and the FHD display covers 88% NTSC (Adobe RGB ≥91%, SRGB ≥123%) across a 178-degree viewing angle. Sixty degrees of tilt support means shading adjustments happen by tilting the pen, not fighting software settings.\n\nA single red dial handles zoom, brush size, and canvas flip in one control, positioned for natural drawing posture, backed by eight customizable shortcut keys. The battery-free stylus runs 16,384 pressure levels at a low initial activation force and 220 RPS report rate, with a multifunctional case doubling as a stand and holding eight replacement nibs.",
     "specs": [
       "13.3in full-laminated, 16,384 pressure",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v-W5h6PHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TVR3BHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TVR3BHG",
     "description": "Two quick dials switch between four functions each, paired with 8 customizable shortcut keys.\n\nTwo P05 battery-free pens ship in the box alongside 28 extra nibs, delivering 16384 pressure levels, 60-degree tilt, and a 290 PPS report rate. At just 17mm thick with dual USB-C to C ports for plug-and-play connectivity, the adjustable stand tilts from 15 to 85 degrees for a wide comfort range.",
     "specs": [
       "21.5in full-laminated, 16384 pressure",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21inhePN3KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTLWRG2J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTLWRG2J",
     "description": "0, delivering noticeably less lag and wobble for a more standard-pen-like feel. The redesigned PW110 stylus uses a slimmer body with soft silicone grip and accessible side buttons for improved ergonomics.\n\nA programmable scroll wheel plus three separate sets of 8 press keys (24 total shortcuts) is deep customization for a screenless tablet. 0+ phones and tablets in addition to Mac, PC, and Linux, and the slim, compact design is easy to pack for travel between home, work, and school.",
     "specs": [
       "Large active area, PenTech 3.0",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LkwvviOUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHKJRW6M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHKJRW6M",
     "description": "6-inch full-laminated anti-glare screen delivers vivid, accurate colors for graphic design and photo editing. The anti-fingerprint coating cuts down on cleaning interruptions during long sessions.\n\nTwo pens ship in the box, one slim and one thicker, specifically sized for different hand grips, both delivering 16384 pressure levels and 60-degree tilt recognition. Five shortcut keys plus one Quick Dial cover common controls, and the S100 stand offers three height settings to reduce neck and shoulder strain during extended work.",
     "specs": [
       "15.6in full-laminated, 125% SRGB",

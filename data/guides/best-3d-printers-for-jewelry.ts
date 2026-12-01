@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IzquLl2KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT8PV51T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT8PV51T",
     "description": "ELEGOO Saturn 4 Ultra 16K Resin 3D Printer is our overall pick in this lineup. Elegoo saturn 4 ultra 16k 3D resin printer features an intelligent tank heating system that continues heating the resin to keep it at a well suited 30 °c, ensuring better fluidity and layer adhesion. The ai camera offers real-time monitoring and instant alerts for empty build plates and warped models, enabling you to address them without delay.\n\nELEGOO Mars 5 Ultra Resin 3D Printer lands in a similar spot overall, but the deciding factor between the two is achieve effortless precision with just a click.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "16K magic, precision redefined",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cjMBeXEML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3TMS8DF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3TMS8DF",
     "description": "ELEGOO Mars 5 Ultra Resin 3D Printer is a strong alternative worth comparing directly against the top pick. Boasting a blazing fast speed of up to 150 mm/h, elegoo mars 5 ultra resin 3D printer leaves competitors in the dust. Say goodbye to costly failures and wasted time as the ai camera detects errors in real-time, guiding you to flawless results.\n\nSet next to ELEGOO Saturn 4 Ultra 16K Resin 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "9K high precision mono lcd",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DBfcEkUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB887MCD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB887MCD",
     "description": "ANYCUBIC Photon Mono 4 is a strong alternative worth comparing directly against the top pick. Photon mono 4 boasts an impressive 105% increase in print precision compared to mono 2. 4mm x 87mm x 165mm, you have ample print space to easily tackle your daily tasks and demanding projects.\n\nAgainst ELEGOO Saturn 4 Ultra 16K Resin 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "7'' 10K high resolution",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a strong alternative worth comparing directly against the top pick. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nELEGOO Saturn 4 Ultra 16K Resin 3D Printer lands in a similar spot overall, but the deciding factor between the two is combines a 280°c direct drive extruder with dual-fan cooling and vibration compensation.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "One-click automatic printing",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YVFXAavvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLZHVWBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLZHVWBG",
     "description": "FLASHFORGE AD5M 3D Printer Fully Auto Calibration Print with 1-Click Max is a strong alternative worth comparing directly against the top pick. The well suited companion for beginners and experts alike. The ad5m is equipped with a fully automatic one-click leveling system that precisely measures the nozzle-to-build plate distance to set accurate offsets.\n\nSet next to ELEGOO Saturn 4 Ultra 16K Resin 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Unleash your creativity",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PHto3CWIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TVRK2T5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TVRK2T5",
     "description": "5\" 2K LCD Curing Screen is a strong alternative worth comparing directly against the top pick. 5-inch lcd screen with a resolution of 2560x1440, which can better restore 3D printing models and realize high-precision printing, presenting exquisite details and textures, making models come to life. Mini resin 3D printer has a printing size of 115x65x110 mm, which can be calibrated and run in one click.\n\nELEGOO Saturn 4 Ultra 16K Resin 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Entry-level resin 3D printer",

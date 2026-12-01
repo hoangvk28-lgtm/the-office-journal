@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41NY0yTE9kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3X51XS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3X51XS",
     "description": "Explicitly built for two-laptop switching with 4K dual-display support, a low-cost docking station appropriate for buyers with exactly this use case.\n\nExplicitly designed for the common two-laptop use case. On price, it comes in below AV Access KVM Switch Dock 2 Monitors 2 Laptops, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires separate monitors, not all-in-one.",
     "specs": [
       "2 laptops, 2 monitors",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41e02xrYlyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM",
     "description": "A premium 4K dual-monitor docking solution explicitly for two laptops, appropriate for buyers wanting sharper resolution and more robust switching than budget alternatives.\n\nOn the other side, Verify power delivery behavior for charging both laptops.",
     "specs": [
       "2 laptops, 2 monitors",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/419nisVPE2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVMKWZRP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVMKWZRP",
     "description": "Thunderbolt 4 connectivity gives high bandwidth headroom for two laptops sharing up to three monitors, appropriate for buyers with Thunderbolt-capable laptops wanting maximum performance.\n\nOn the other side, Verify the total power budget against your full peripheral setup.",
     "specs": [
       "2 laptops, up to 3 monitors",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41BxNjK7PrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4R958W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4R958W",
     "description": "A low-cost single-monitor switch with USB-C and HDMI connectivity, appropriate for buyers with two laptops who only need to switch one shared monitor rather than a full dual-display setup.\n\nThe real tradeoff against that pick: Single monitor only, not suited for buyers wanting dual displays.\n\nOn the other side, No expansion beyond two ports.",
     "specs": [
       "USB-C and HDMI ports",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EdJsfqo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R",
     "description": "A purpose-built two-source switch at a low-cost price, appropriate for buyers with two laptops using HDMI connectivity rather than USB-C for video.\n\nOn the other side, No dual-monitor support if your needs grow.",
     "specs": [
       "HDMI connectivity",

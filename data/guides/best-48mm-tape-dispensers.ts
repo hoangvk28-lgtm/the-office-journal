@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KLdk9H+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A27YEI0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A27YEI0",
     "description": "Excell ET-12271 Extra Wide Multi-Track Multi-Rolls Desktop Tape Dispenser is the strongest all-around choice here. The excell ex-17 steel desktop tape dispenser is an industrial grade steel desk tape dispenser. Includes a safety guard over the serrated blade which can easily be pushed back when you’re ready to cut your tape.\n\nThis dispenser is made for 3-inch diameter core tape, a detail worth checking closely before choosing between this and Haphii Packing Tape with Dispenser.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Excell ex-17 steel desktop tape dispenser is an industrial grade steel desk tape dispenser",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VEbBuTxLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMDD4DGH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMDD4DGH",
     "description": "Haphii Packing Tape with Dispenser is a strong alternative worth comparing directly against the top pick. Each set includes clear packaging tape rolls and two dispensers. Made from durable bopp material with a strong pressure-sensitive adhesive.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Packing tape with dispenser",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41degSdmY9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z2426RR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z2426RR",
     "description": "Zuvo Heavy Duty Tape Gun and Dispenser with 6 Clear Packaging Tapes. Clear is a strong alternative worth comparing directly against the top pick. Zuvo tape gun and dispenserwith 6 clear packaging tapes role are sold as a set. Made with a robust material, our parcel tape is tear-resistant and withstands various temperatures.\n\nThe tape gun is so much easy to use for paking the items, a detail worth checking closely before choosing between this and Excell ET-12271 Extra Wide Multi-Track Multi-Rolls Desktop Tape Dispenser.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Full packaging set",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z+MMlZ02L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4B15KJ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4B15KJ7",
     "description": "Heavy Duty 2-Inch Desktop Tape Dispenser is the priciest pick in this lineup. Crafted with thick, heavy duty metal for long-lasting durability, this heavy duty tape dispenser ensures reliable performance. A sharp, sturdy blade cleanly cuts tape strips to the desired length with each pull, preventing frayed or uneven edges.\n\nSide by side with Excell ET-12271 Extra Wide Multi-Track Multi-Rolls Desktop Tape Dispenser, the real difference worth noting is ideal for office, warehouse, home, and painter's applications.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Heavy-duty build",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YsuU5SmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001A3Y32C",
     "description": "Officemate 2-in-1 Heavy Duty Tape Dispenser is a strong alternative worth comparing directly against the top pick. Accommodates standard 2-inch packing tape and 3/4-inch tape rolls. 5 lb base firmly grips the desk, allowing smooth one-hand dispensing without shifting during use.\n\nAgainst Excell ET-12271 Extra Wide Multi-Track Multi-Rolls Desktop Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Fits multiple tape sizes",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is the best-value option in this roundup, priced lowest without a real capability gap. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nReplaceable core hub holds up to 1 in, which is the main thing that distinguishes this pick from Excell ET-12271 Extra Wide Multi-Track Multi-Rolls Desktop Tape Dispenser.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Classic tape dispenser",

@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,693",
     "imageUrl": "https://m.media-amazon.com/images/I/41sW5lDV5eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS",
     "description": "On price, it comes in below VERSADESK PowerPro 36 Inch Electric Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify your desk's own weight capacity separately.",
     "specs": [
       "46 inch platform, triple-monitor mount"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41M1ekKczDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S",
     "description": "Electric lift generally handles heavier loads more predictably than manual gas-spring mechanisms, which are tuned for a specific weight range.\n\nOn the other side, Requires power outlet access, price premium.",
     "specs": [
       "36 inch platform, electric push-button lift"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41jeNZ2uiSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1",
     "description": "A larger electric platform sharing the same review pool as the 36 inch model, more surface area for a heavier multi-monitor load.\n\nOn the other side, Requires power outlet access, price premium.",
     "specs": [
       "40 inch platform, electric push-button lift"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "22",
     "imageUrl": "https://m.media-amazon.com/images/I/41J+LChTT-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV298XR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV298XR3",
     "description": "A dedicated triple-monitor mount kit at a large 48 inch platform, though with a small review base and below-average rating for VIVO.\n\nRanked just behind VERSADESK PowerPro 40 Inch Electric Standing Desk Converter, it's priced lower than VERSADESK PowerPro 40 Inch Electric Standing Desk Converter. The real tradeoff against that pick: Small review base and below-average rating for VIVO. In exchange, it offers this instead: Genuine heavy-duty triple-monitor mount capability. That's the swap that decides whether this pick or the one above it is the better fit for your desk.\n\nWorth knowing before you decide: Genuine heavy-duty triple-monitor mount capability. On the other side, Small review base and below-average rating for VIVO. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "48 inch platform, triple-monitor mount kit"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "743",
     "imageUrl": "https://m.media-amazon.com/images/I/41ljwbh0mjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XKLMMNM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XKLMMNM",
     "description": "On the other side, Higher price than the VIVO K Series 48 inch alternative.",
     "specs": [
       "48 inch platform, extra large desk riser"

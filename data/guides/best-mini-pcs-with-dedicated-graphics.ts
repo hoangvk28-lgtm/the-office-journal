@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "632 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41HfTCupHML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2C2CDR4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2C2CDR4",
     "description": "A strong integrated Radeon 780M graphics tier paired with the Ryzen 9 7940HS, appropriate for buyers wanting the strongest integrated-graphics performance before stepping up to a discrete GPU.\n\nStrong integrated graphics tier, among the best available without a discrete GPU. On price, it comes in below GEEKOM A9 Max High AI Productivity Mini PC, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not suited for buyers specifically wanting discrete GPU performance.",
     "specs": [
       "AMD Ryzen 9 7940HS",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "397 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41OccK3d-wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN",
     "description": "A top-tier integrated Radeon 890M graphics tier alongside the Ryzen AI 9 HX 370, appropriate for buyers wanting the most capable integrated graphics available in this guide.\n\nOn the other side, AI processing capability is unnecessary expense if you only need graphics.",
     "specs": [
       "AMD Ryzen AI 9 HX 370",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "910 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41HU4lDWnjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6988Y89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6988Y89",
     "description": "A powerful Intel Ultra 9 285H processor with 32GB DDR5 RAM, appropriate for buyers whose actual dedicated graphics need is better served by pairing this with an external GPU enclosure rather than a built-in discrete mobile GPU.\n\nOn the other side, Verify external GPU port availability on this specific chassis.",
     "specs": [
       "Intel Ultra 9 285H (Turbo 5.4GHz)",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "199 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51wdKUl+ERL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPC1J2L3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPC1J2L3",
     "description": "A Ryzen 9 6900HX with a solid integrated Radeon 680M graphics tier at a more accessible price than the premium picks in this guide.\n\nThe real tradeoff against that pick: Integrated graphics, not a genuine discrete GPU with dedicated VRAM.\n\nOn the other side, Not suited for buyers specifically wanting discrete GPU performance.",
     "specs": [
       "AMD Ryzen 9 6900HX",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31Y4EihkDZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6JJL7HZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6JJL7HZ",
     "description": "A barebone Ryzen 9 8945HS with strong Radeon 780M integrated graphics at a low price, appropriate for buyers wanting to add their own RAM and storage.\n\nOn the other side, Integrated graphics, not a genuine discrete GPU.",
     "specs": [
       "AMD Ryzen 9 8945HS, 8C/16T",

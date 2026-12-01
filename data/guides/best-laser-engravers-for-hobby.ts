@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-9jM3Y4SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS299FDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS299FDK",
     "description": "Dig into the spec sheet and SCULPFUN iCube Ultra 12000mW Laser Engraver & Cutter holds up. The icube ultra laser engraving machine is built with an all-new 32-bit high-speed motherboard, boasting a maximum engraving speed of 10000 mm/min.\n\nOn top of that, The icube ultra laser cutter supports both smartphone and computer control. The icube ultra laser cutting machine features a built-in smoke filter and exhaust hose, effectively filtering most engraving/cutting fumes without an extra exhaust enclosure. A strong contender once you look past the headline spec.",
     "specs": [
       "Icube ultra laser engraver is equipped with a 12000mw diode laser,",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OVwwpoSgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQS5NGPP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQS5NGPP",
     "description": "SCULPFUN iCube Pro Laser Engraver doesn't just check boxes. 06mm laser focus, which delivers exceptional cutting penetration and engraving precision. Incredibly fast working speed】the icube laser engraving machine features an all-new 32-bit high-speed engraving motherboard, enabling a maximum engraving speed of 10000 mm/min.\n\nIt doesn't stop there either. Diversified operation methods】the icube pro laser cutter supports both smartphone and computer connection. Reinforced safety protection】firstly, the detachable laser filter encoslure allows you and people around to directly observe the laser without wearing goggles. That combination alone makes it worth a second look.",
     "specs": [
       "All-in-one engraving and cutting】the icube pro laser engraver adopts a 5000mw",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51E8rFyKI8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F845GHPS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F845GHPS",
     "description": "C1 is one of the smallest portable laser engravers on the market.\n\nOn top of that, Equipped with limit switches on the x-axis and y-axis to ensure safety and provide an easy reset option, which realize precise positioning for complex and detailed projects. It can be used with professional laser engraving software lightburn and lasergrbl, and is easy set up with windows and macos systems, allowing you to work smoothly. A strong contender once you look past the headline spec.",
     "specs": [
       "Sculpfun c1 uses the 3w diode laser with 0.04mm ultra-fine laser focus",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RRzcmVerL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLQF1MDF",
     "description": "Dig into the spec sheet and ACMER S1 Laser Engraver Machine holds up. Hate complicated software, confusing settings, or messy workflows? Acmer s1 laser engraver machine with 6000mw diode laser power, 48w machine output, 455±5nm wavelength, and 2mm focal length for ultra-fine accuracy.\n\nOn top of that, Dual-function laser cutter and engraver supports engraving on wood, bamboo, leather, plastic, pcb, aluminum oxide, ceramics, and more. Arrives 99% preassembled with just 1-minute laser head installation, no complex setup required. A strong contender once you look past the headline spec.",
     "specs": [
       "Hate complicated software, confusing settings, or messy workflows",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KyZzIEruL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP",
     "description": "There's a real reason Carverall K15 Pro Laser Engraver 10W-Laser Engraving Machine made this list. Truly beginner-friendly, free software, AI & offline control - hate complicated software and messy wiring? 500,000+ users, lifetime support & creative community - nervous about setup or getting stuck mid-project?\n\nBottom line: True 10w power, 300+ materials & stays cool - worried about inflated power and overheating ruining long jobs? Compact a4 workspace, no project limits - worried a laser engraver will hog your desk or limit your projects? Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Truly beginner-friendly, free software, AI & offline control - hate complicated",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hoWAZfgKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDKXZCTB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDKXZCTB",
     "description": "Carverall 6W Laser Engraver earns its spot here for one clear reason: Join 500,000+ creators who trust carverall. This 2-in-1 laser engraver and cutter delivers reliable performance for everyday use.\n\n9-inch a4 workbed covering 98% of daily projects, wooden signs, custom coasters, leather keychains, and pet tags. Cutlabx is free on computers, tablets, and phones. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Join 500,000+ creators who trust carverall",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XsCu4cnjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3W7BH3M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3W7BH3M",
     "description": "AlgoLaser 3W Mini Laser Engraver Machine earns its spot here for one clear reason: Professional laser engraver for diy & business turn your ideas into reality with the t150 pro laser engraver machine. Portable & space-saving desktop design unlike bulky engraving machines, the compact and lightweight t150 pro is designed for home creators, classrooms, and workshops.\n\nIt doesn't stop there either. Large workspace, high speed & full compatibility enjoy a 150×150mm engraving area,engrave at up to 8000mm/min with unmatched precision. Quick setup with built-in safety features start creating in minutes with a 90% pre-assembled design, no complicated installation required. That combination alone makes it worth a second look.",
     "specs": [
       "Professional laser engraver for diy & business turn your ideas into",

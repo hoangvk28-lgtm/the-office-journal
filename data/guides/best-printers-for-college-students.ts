@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF",
     "description": "For students without a highly specialized major, the DeskJet 4355 covers print, scan, and copy needs in one compact wireless unit with a 3-month Instant Ink trial included. It's a sensible default when your printing is a general mix of essays, worksheets, and the occasional form rather than anything major-specific.\n\nAfter the included trial, run your own semester page estimate, a typical student prints somewhere in the 200-400 page range per semester, before deciding whether to keep the Instant Ink subscription or switch to buying cartridges as needed.",
     "specs": [
       "Wireless color inkjet all-in-one",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21igSrZPOwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C",
     "description": "Art and design students printing color portfolios, storyboards, or presentation boards need a photo-capable color inkjet more than they need speed or volume, and the PIXMA TS4320's color output handles that better than a monochrome laser ever could. Duplex printing helps when a project calls for printing both sides of thicker paper stock.\n\nColor inkjet cost-per-page runs noticeably higher than a monochrome laser, so this pick fits students whose printing is color-heavy rather than students defaulting to color for convenience.\n\nDuplex printing for double-sided project pages.",
     "specs": [
       "Wireless color inkjet all-in-one",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31n0Y8gzpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPL7HRQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPL7HRQN",
     "description": "Law and business students who print hundreds of pages of case text, readings, or contracts a semester get the biggest cost benefit from a monochrome laser like the HL-L2405W, since laser toner has a dramatically lower cost-per-page than inkjet ink at high volume. Toner also doesn't dry out over breaks, unlike inkjet cartridges.\n\nAt a 200-400 page semester volume, the higher upfront price of a laser printer pays for itself faster than most students expect, especially compared to running an inkjet at the same page count.",
     "specs": [
       "Wireless compact monochrome laser printer",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31nVDhGd67L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CDXC13T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CDXC13T",
     "description": "When a professor wants a scanned multi-page handwritten problem set or a signed multi-page form, an auto document feeder like the one on the TR4720 saves real time over feeding pages one at a time on a flatbed. This is a common assignment type in STEM and law coursework that most student printer guides never mention as a purchase factor.\n\nMobile printing support adds flexibility for a student without steady laptop access, and built-in fax covers the rare case a program still requires it for official documents.\n\nMobile printing from a phone.",
     "specs": [
       "Wireless all-in-one with auto document feeder",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31-ZgpCGxiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1DV6FV5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1DV6FV5",
     "description": "The PIXMA TS3720 is the cheapest full all-in-one in this list, covering basic print, scan, and copy needs without the extras that drive up price on other picks. For a student on a tight budget whose printing is mostly short essays and worksheets, it's the lowest financial commitment that still covers the basics.\n\nIt lacks a document feeder and higher-volume features, so it fits a lighter semester print load better than a heavy-reading major's volume.\n\nCompact and easy to fit on a small desk.",
     "specs": [
       "Wireless all-in-one color inkjet",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31BXOlNqjZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B010A7TZ76?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B010A7TZ76",
     "description": "Students issued a school Chromebook or a locked-down Windows build often can't install traditional printer drivers, and the MG3620's mobile and tablet printing support, including Google Cloud Print-style workflows, is built around exactly that kind of device-restricted printing. It's worth checking your specific device's print support before assuming any printer will pair cleanly with a school-managed laptop.\n\nBeyond device compatibility, it covers standard print, scan, and copy needs in a black finish that hides fingerprints better than white models common in this list.",
     "specs": [
       "Wireless color inkjet all-in-one",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/51zPjelEtML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZC56ZH4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZC56ZH4",
     "description": "5x11-inch Letter and A4 paper without any ink cartridge, which makes it a useful backup for a student who mostly relies on library printing but occasionally needs a page in a pinch. It works directly from a phone, which sidesteps device-compatibility questions entirely.\n\nThermal prints are black-and-white and fade over time, so this is not a realistic primary printer for a full course load, more a lightweight supplement for a student with minimal printing needs.\n\nWorks directly from a phone over Bluetooth.",
     "specs": [
       "Bluetooth inkless thermal printer",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/314c84l3lcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FDZZK3H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FDZZK3H",
     "description": "The TS6420 sits at the top of this list's price range with the fullest feature set, a black finish, and Canon's more complete control layout. It suits a group project team or an apartment full of roommates who want one shared printer capable of handling everyone's volume without becoming a bottleneck.\n\nAt this price, it makes the most financial sense split across multiple people rather than bought by a single student with light printing needs.",
     "specs": [
       "Wireless all-in-one color inkjet",

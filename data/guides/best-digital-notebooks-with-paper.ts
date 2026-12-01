@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "No real paper here, a textured E Ink screen and friction-tip stylus simulate the paper feel.\n\nMost proven paper-feel E Ink device here. On price, it's actually priced above Rocketbook Fusion Reusable Undated Productivity Planner, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not actual paper, verify this matches what you're looking for.",
     "specs": [
       "Textured E Ink display, no real paper",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "26,593",
     "imageUrl": "https://m.media-amazon.com/images/I/41DUQEUXetL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK",
     "description": "On the other side, Requires scanning each page before erasing, no live digital sync.",
     "specs": [
       "Real paper pages",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "18",
     "imageUrl": "https://m.media-amazon.com/images/I/31KAykcDD+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVKBLJK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVKBLJK2",
     "description": "Same paper-feel E Ink technology as the reMarkable 2 without real paper, in a distraction-free device, with a smaller review base as a newer entry.\n\nSitting just under Rocketbook Fusion Reusable Undated Productivity Planner, it costs more than Rocketbook Fusion Reusable Undated Productivity Planner. Here's the honest tradeoff: Much smaller review base than the reMarkable 2. And here's what it gets you instead: Distraction-free device, no app-store clutter. That's the real difference between the two picks, not just a ranking number.\n\nWorth knowing before you decide: Distraction-free device, no app-store clutter. On the other side, Much smaller review base than the reMarkable 2. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "Textured E Ink display, no real paper",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "100",
     "imageUrl": "https://m.media-amazon.com/images/I/41RhAqe3azL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JMP14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JMP14",
     "description": "Real paper, plain dot-grid pages, at a fraction of the cost of the E Ink tablets in this comparison.\n\nThe real tradeoff against that pick: No pre-built planning templates.\n\nOn the other side, Smaller review count than the Fusion line.",
     "specs": [
       "Real paper pages",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "540",
     "imageUrl": "https://m.media-amazon.com/images/I/41yKUd9lhbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGBDR2PM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGBDR2PM",
     "description": "The flagship of the paper-feel E Ink lineup, with color display and bundled accessories, at nearly double the price of the base reMarkable 2.\n\nOn the other side, Significantly more expensive than the base reMarkable 2 for a color upgrade.",
     "specs": [
       "Color E Ink display, no real paper",

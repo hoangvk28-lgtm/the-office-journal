@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LPWKTY8CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L",
     "description": "HyperFlash tech delivers a genuine 49-minute full recharge at 1600W once enabled in the Anker app, and 2000W output across 10 ports covers most home and RV backup scenarios. At 14% smaller and 11% lighter than similar models, it's a real improvement in portability for the capacity class.\n\nThe battery retains at least 80% capacity after 4000 cycles for a documented 10-year lifespan. Under-10ms UPS switchover keeps CPAP machines and laptops running through outages, and TOU mode via the app helps avoid peak utility charges for remote work setups.",
     "specs": [
       "1024Wh, 2000W output, 10 ports",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Mdcn81faL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5C89QKZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5C89QKZ",
     "description": "UltraFast recharging hits 80% in a documented 43 minutes and full charge in under an hour, useful for last-minute outage prep. SurgePad technology delivers a real 2400W output through 11 ports, covering a stated 99% of appliances for RV and outdoor camping use.\n\nAt 15% smaller than comparable 1kWh units, real-time power tracking through the Anker app lets you customize charging speeds on the fly.",
     "specs": [
       "1056Wh, 1800W (2400W SurgePad)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8",
     "description": "A documented 6W idle power draw combined with 10% higher efficiency delivers a real 35-hour fridge backup, 20% longer than other 2kWh systems per Anker's own comparison. The 314Ah LFP cells are rated for 10,000 charge cycles, a genuine 15-year lifespan claim.\n\n7 lbs, this is documented 30% smaller and 25% lighter than the industry average for 2kWh stations. Six recharge methods include up to 400W solar input, and 8 outlets split front and rear specifically to separate everyday devices from always-on appliances for a cleaner setup.",
     "specs": [
       "2010Wh, 3000W peak, 35.7 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31F-9fr3TnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D62GMQ3F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D62GMQ3F",
     "description": "At just 15% smaller than similar designs, the C300 packs 8 charging ports including two 140W USB-C ports for fast two-way device charging alongside 3 AC outlets and a 120W car socket. LiFePO4 batteries rated for 3000 cycles back a documented decade of use, with smart temperature control and impact resistance.\n\nRecharging to 80% takes just 50 minutes via wall outlet, or the unit works with a 100W or 60W Anker Solar Panel specifically (not compatible with older PS30/PS200/PS400 panels). 3 feet away, it's documented quiet for nature use, backed by a 5-year warranty.",
     "specs": [
       "288Wh, 300W (600W surge)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wLIbniB5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D62PMB3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D62PMB3R",
     "description": "This DC-focused variant of the C300 is documented 30% smaller than similar power stations, dropping to 7 device ports while keeping the same 288Wh, 300W core and dual 140W USB-C fast charging. First-time activation specifically requires an 18W+ USB-C charger, and only the USB-C2 and USB-C3 ports work for that initial charge.\n\nThe LiFePO4 battery carries a 3-year guarantee with smart temperature control and impact-resistant design. 1 USB-C ports, and the same 100W or 60W Anker Solar Panel compatibility applies (not compatible with older PS30/PS200/PS400 panels).",
     "specs": [
       "288Wh, 300W, 30% smaller variant",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411tJ1u58zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JK56W1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JK56W1",
     "description": "ELEGOO Saturn 3 MSLA 12K 3D Printer is the strongest all-around choice here. 84 inches, you can try to print larger models and more ambitious projects for greater flexibility and versatility. The build plate with a laser-carved surface provides excellent adhesion, ensuring that your prints stick to the build plate for a higher printing success rate.\n\nSet next to ELEGOO Mars 5 Ultra Resin 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "10-Inch 12k mono lcd",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cjMBeXEML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3TMS8DF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3TMS8DF",
     "description": "ELEGOO Mars 5 Ultra Resin 3D Printer is a strong alternative worth comparing directly against the top pick. Boasting a blazing fast speed of up to 150 mm/h, elegoo mars 5 ultra resin 3D printer leaves competitors in the dust. Say goodbye to costly failures and wasted time as the ai camera detects errors in real-time, guiding you to flawless results.\n\nSet next to ELEGOO Saturn 3 MSLA 12K 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "9K high precision mono lcd",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wYotJQD-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4YW7DL1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4YW7DL1",
     "description": "ELEGOO Mars 5 MSLA Resin 3D Printer is a strong alternative worth comparing directly against the top pick. Elegoo mars 5 3D printer features a built-in intelligent mechanical sensor that detects printing issues like low resin, foreign objects, release film replacement, and overheating. Elegoo mars 5 msla 3D printer features a built-in intelligent sensor and spring for automatic leveling.\n\nSet next to ELEGOO Saturn 3 MSLA 12K 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Intelligent mechanical sensor",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R8y9cUZrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMQC8CRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMQC8CRQ",
     "description": "HeyGears Reflex RS Turbo Resin 3D Printer with Amber Screen is a strong alternative worth comparing directly against the top pick. Specifically engineered for high-speed resin 3D printing, our amber screen features a custom composite design that integrates a dyed polarizer film with specialized optical films. Automated pre‐processing & setup get printing in one minute with true one‐click slicing.\n\nAgainst ELEGOO Saturn 3 MSLA 12K 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-speed printing and exceptional detail",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ssK-4UpGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBCZPB7P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBCZPB7P",
     "description": "ANYCUBIC 10K Resin 3D Printer is a strong alternative worth comparing directly against the top pick. Anycubic photon mono 4 is equipped with a 7'' 10k mono lcd screen with a resolution of 9024x5120, xy axes pixel of 17x17um, 105% increase in print precision compared to its predecessor. Every mono 4 printer was assembled, calibrated, tuned, and tested before shipment.\n\nAgainst ELEGOO Saturn 3 MSLA 12K 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "7'' 10K HD mono lcd",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UKpVQ8Z9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFCQRMH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFCQRMH6",
     "description": "ANYCUBIC Photon P1 14K Resin 3D Printer with Auto-Leveling is a strong alternative worth comparing directly against the top pick. Anycubic photon p1 employs stable ball screws and precision guide rails, combined with a precision-engineered print platform, to create a stable printing structure. The wave release technology generates micro-airflow during plate lifting, reducing release force by 60%.\n\nELEGOO Saturn 3 MSLA 12K 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Sturdy structure, no wobble",

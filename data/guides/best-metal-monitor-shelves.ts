@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "15,803 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31VzBQ+jwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094QTGHNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094QTGHNZ",
     "description": "For buyers wanting a dependable high-capacity metal build Built with a metal platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn price, it comes in below HUANUO Monitor Riser for Desk, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "15,385 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kQEYuq+KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073VKC134?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073VKC134",
     "description": "For budget buyers wanting metal durability without a premium price Built with a metal platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "888 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41D8O6S4MBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP1L1KS9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP1L1KS9",
     "description": "For buyers wanting a metal build with an integrated accessory surface Built with a metal platform rated to 44 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "44 lbs rated capacity (evenly distributed)",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "9,032 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31-LBzENQIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q79ZZJ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q79ZZJ6",
     "description": "For buyers with a heavy monitor who need genuine high-capacity metal support Built with a metal platform rated to 77 lbs under evenly distributed weight, this pick suits buyers focused on that specific need rather than a generic all-purpose shelf.\n\nThe real tradeoff against that pick: Rated capacity assumes evenly distributed weight, not a single point load.\n\nOn the other side, Verify current buyer feedback before assuming fit for an edge-case desk.",
     "specs": [
       "77 lbs rated capacity (evenly distributed)",

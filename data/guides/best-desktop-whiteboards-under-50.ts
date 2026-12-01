@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41q01n5PytL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08QRYMHPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08QRYMHPV",
     "description": "This board's 4mm thick tempered glass with reinforced steel backing is meaningfully sturdier than the thinner glass panels on smaller desktop boards, shatter-resistant and heatproof rather than just marketed as durable.\n\nIts frameless modern design with rounded, polished edges adds both aesthetic appeal and safety, and the included template sheet simplifies mounting by letting you mark drilling points without lifting the heavier glass panel into place first.\n\nBest for buyers who want the sturdiest, most durable glass construction at the top of this comparison.",
     "specs": [
       "24\" x 18\" tempered glass, 4mm thick",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vA2Ch7FeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PF3RP6P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PF3RP6P",
     "description": "This board's triangular stable structure and anti-slip design let you adjust to a comfortable writing angle and then tighten the bracket to stay firmly in place, stable stand engineering rather than a stand that wobbles or slides during use.\n\nBacked by a stated 15-year warranty, the longest coverage in this comparison, its frameless tempered glass design maximizes writing space without a border eating into the usable surface, and it includes a detachable pen tray plus corner protectors for added safety.\n\nBest for buyers who specifically want a stable, adjustable easel stand backed by the longest warranty in this comparison, and are comfortable stretching slightly past this guide's ceiling.",
     "specs": [
       "16\" x 12\" frameless tempered glass, adjustable easel stand",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+-w5AGGrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN",
     "description": "For buyers exploring this $50-ceiling comparison who want meaningful savings, this TSJ pick still delivers a genuine tempered glass surface with hidden drawer storage, at roughly $9-29 less than the pricier picks above.\n\nIts angled design specifically fits between a keyboard and monitor, and the included accessory tray plus phone/tablet tray provide genuine desk organization beyond just a writing surface, covering the core use case most buyers actually need.\n\nBest for buyers who want genuine glass quality with drawer storage while saving significantly versus the larger, pricier picks in this comparison.",
     "specs": [
       "15.8\" x 7.1\" x 1.9\" tempered glass board",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VnOD6kxZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S454R96?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S454R96",
     "description": "Quartet's board carries a GREENGUARD Gold Certification for low emissions, a specific independently verified credential the other picks in this comparison don't mention, plus a contemporary black glass finish that stands out against the standard white boards elsewhere.\n\nIts pull-out drawer and accessory channel keep markers organized in a compact 18x6 inch footprint, well-suited to sitting directly between a keyboard and monitor without taking up excessive desk space.\n\nBest for buyers who specifically want GREENGUARD Gold Certified materials in a compact, contemporary black glass design.",
     "specs": [
       "18\" x 6\" black tempered glass board",

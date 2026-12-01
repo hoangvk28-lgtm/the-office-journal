@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PyW4ato0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT2JP76J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT2JP76J",
     "description": "AOC 27\" Gaming Monitor QHD 240Hz QD OLED NVIDIA G-SYNC Compatible Q27GAZDV is the strongest all-around choice here. Experience true blacks and infinite contrast with advanced qd-oled panel, delivering ultra-vivid colors (147% srgb / 110% dci-p3) for immersive gaming and content. 03ms response time, reducing motion blur and ghosting for competitive gaming.\n\nSet next to LG 27GX704A-B 27-inch Ultragear QHD (2650x1440) OLED Gaming Monitor 240Hz, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Experience true blacks and infinite contrast with advanced qd-oled panel",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Uvkpvhc2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNQ4B2Z2",
     "description": "LG 27GX704A-B 27-inch Ultragear QHD (2650x1440) OLED Gaming Monitor 240Hz is a strong alternative worth comparing directly against the top pick. 03ms response time on a glossy, bright 27” qhd oled display. The brilliant oled display brings every scene to life with jaw-dropping color and intensity.\n\nAgainst AOC 27\" Gaming Monitor QHD 240Hz QD OLED NVIDIA G-SYNC Compatible Q27GAZDV, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience ultra-smooth, tear-free gameplay with up to 240hz refresh",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G9hXTsBgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4P697M8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4P697M8",
     "description": "Msi MAG 274QP QD-OLED X24 27-Inch WQHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. 07 billion colors (10-bit, 99% dci-p3) with extreme delta e 2 color accuracy; (1500000:1 native contrast ratio) & up to 400 nits peak brightness. 03ms (gtg) response time for a vesa clearmr 13000 rating; an elite graphene heatsink (fanless) enhances panel durability.\n\nAOC 27\" Gaming Monitor QHD 240Hz QD OLED NVIDIA G-SYNC Compatible Q27GAZDV is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Msi mag 274qp qd-oled x24 gaming monitor combines 10-bit",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jkgTbxBdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWHPY1GJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWHPY1GJ",
     "description": "ASUS ROG XG27AQDMGR 27 Inch 1440p 240Hz Glossy OLED HDR Gaming Monitor is a strong alternative worth comparing directly against the top pick. Asus oled care pro functions with neo proximity sensor that precisely detects when the user is away, switching to a black screen to reduce the risk of burn-in.\n\nAOC 27\" Gaming Monitor QHD 240Hz QD OLED NVIDIA G-SYNC Compatible Q27GAZDV is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-performance qhd oled display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G1OpmOgML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5Z5N274?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5Z5N274",
     "description": "5in QHD 2560x1440 QD-OLED 240Hz Gaming Monitor X27U W1 is a strong alternative worth comparing directly against the top pick. With a display of these mammoth-like proportions, everything must look good. Say “goodbye” to stuttering and tearing.\n\nSide by side with AOC 27\" Gaming Monitor QHD 240Hz QD OLED NVIDIA G-SYNC Compatible Q27GAZDV, the real difference worth noting is if you want seamless gameplay at ridiculous levels of speed, you’ve come to the right place.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Oled makes all the difference",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DDphYQe9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDSC8K2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDSC8K2H",
     "description": "Samsung 27\" Odyssey OLED G6 (G61SH) QD-OLED is a strong alternative worth comparing directly against the top pick. Samsung’s 27” odyssey oled g6 gaming monitor is engineered for perfection with a qd-oled display featuring qhd resolution made to deliver high brightness and a wide range of colors for gameplay. Oled safeguard technology supports performance by actively helping to prevent burn-in with a thermal modulation system.\n\nHeld up against AOC 27\" Gaming Monitor QHD 240Hz QD OLED NVIDIA G-SYNC Compatible Q27GAZDV, both cover the basics equally well, what actually separates them is the pantone validated screen accurately reproduces 2100+ lifelike colors and 110+ skin tone shades.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 27” odyssey oled g6 gaming monitor is engineered",

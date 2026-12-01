@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "329",
     "imageUrl": "https://m.media-amazon.com/images/I/41StVO0JWOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP",
     "description": "16384 pressure levels and full color, at a lower price than the E Ink options, purpose-built for drawing rather than adapted from a reading device.\n\n95\" for one main reason. Highest pressure sensitivity in this comparison. 95\", which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "16384 pressure levels",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "180",
     "imageUrl": "https://m.media-amazon.com/images/I/31dwpvU+C7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2SHL3DH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2SHL3DH",
     "description": "Same pressure-sensitive drawing hardware as the pick above at a higher price, verify accessory differences on the current listing.\n\nOn the other side, Costs more with a slightly lower rating.",
     "specs": [
       "16384 pressure levels",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "310",
     "imageUrl": "https://m.media-amazon.com/images/I/41BunSeRP3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4KXMKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4KXMKF",
     "description": "The only genuine color E Ink option for sketching in this comparison, though color E Ink still looks less saturated than the XPPen's LCD-based color display.\n\nOn the other side, More expensive than the XPPen options.",
     "specs": [
       "Color E Ink display",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "540",
     "imageUrl": "https://m.media-amazon.com/images/I/41yKUd9lhbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGBDR2PM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGBDR2PM",
     "description": "ReMarkable's flagship color device, bundling an upgraded pen and folio, at the highest price in this comparison.\n\nThe real tradeoff against that pick: Highest price in this comparison, nearly double the XPPen options.\n\nOn the other side, Highest price in this comparison, nearly double the XPPen options.",
     "specs": [
       "Color E Ink display",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "On the other side, No color at all, a real limitation for many sketching use cases.",
     "specs": [
       "Monochrome E Ink display",

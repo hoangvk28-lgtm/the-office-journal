@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416euQVZ2XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JKNG4NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JKNG4NV",
     "description": "TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer is the top pick in this comparison. Motorized faders let you control mic, game, music, chat, and more for the well suited broadcast mix. Make your XLR mic sound great with 48v phantom power, equalizer, compressor, limiter, de-esser, and gate.\n\nWeighing this against TC Helicon GoXLR MINI Online Broadcast Mixer with USB/Audio Interface and Midas, record samples on-the-fly or load your own audio files to engage and entertain your community ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Multi-channel mixer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BKeybzhiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XH41DLN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XH41DLN",
     "description": "TC Helicon GoXLR MINI Online Broadcast Mixer with USB/Audio Interface and Midas is a strong alternative worth comparing directly against the top pick. “go live” desktop rig for online broadcasters gives you instant control over your audio. Flexible and intuitive USB-based mixing for all of your audio - simple, easy-to-use controls get you up and running quickly.\n\nStudio quality midas preamp with eq, compression, and gating to help your voice sound its best, a detail worth checking closely before choosing between this and TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "“go live” desktop rig for online broadcasters",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gY6Fwc8ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6X11HH4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6X11HH4",
     "description": "TC Helicon GoXLR-WH Revolutionary Online Broadcaster Platform with 4-Channel is the priciest pick in this lineup. All-in-one killer desktop rig for online broadcasters. 4-channel mixer for super-fast USB audio mixing for all your audio sources.\n\nCustomizable motorized faders with lcd scribble strips give you ultimate control, which is the main thing that distinguishes this pick from TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "All-in-one killer desktop rig for online broadcasters",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AJUDWehqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6WY2HR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6WY2HR3",
     "description": "TC HELICON GoXLR MINI-WH Online Broadcast Mixer with USB/Audio Interface and is a strong alternative worth comparing directly against the top pick. “go live” desktop rig for online broadcasters gives you instant control over your audio. Flexible and intuitive USB based mixing for all of your audio sources.\n\nHeld up against TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer, both cover the basics equally well, what actually separates them is award-winning, ultra-low noise midas mic preamp for professional broadcast quality.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "“go live” desktop rig for online broadcasters",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uPxvp+BiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081D78PG6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081D78PG6",
     "description": "TC-Helicon GO XLR Desk Stand is the most affordable pick here that still clears the capability floor for this category. Robust desk stand for goxlr conveniently tilts to suit your placement needs. Solid metal design ensures that the stand stays where you put it.\n\nFour discrete angle settings let you optimize positioning, a detail worth checking closely before choosing between this and TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Robust desk stand for goxlr conveniently tilts",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51d8QP-91yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5",
     "description": "FIFINE Gaming Audio Mixer is a strong alternative worth comparing directly against the top pick. One XLR microphone input interface is set on the gaming audio mixer, which is great to up your audio quality with your XLR setup. Gaming audio mixer for one mic recording with smooth volume slider fader take your streaming recording to a whole new level with full pleasure.\n\nThe front mute and monitor buttons but not at the back, make it easier to get the audio interface use, which is the main thing that distinguishes this pick from TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "XLR mic input",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JZ6acTZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096795PMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096795PMM",
     "description": "TC-Helicon DJ Mixer (Go XLR Mini) & Amazon Basics XLR Male to Female Microphone is a strong alternative worth comparing directly against the top pick. Product 1: “go live” desktop rig for online broadcasters gives you instant control over your audio. Product 1: flexible and intuitive USB-based mixing for all of your audio - simple, easy-to-use controls get you up and running quickly.\n\nWeighing this against TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer, product 1: studio quality eq, compression and gating help your voice sound its best ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Product 1: “go live” desktop rig",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mnVRCjX4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHJTRJSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHJTRJSF",
     "description": "G10 Podcast Equipment Bundle with Audio Mixer & Mic for Streaming&Recording is a strong alternative worth comparing directly against the top pick. 5mm condenser microphone with a boom arm and the sound board.\n\n5mm streaming microphone is designed for clear, reliable sound capture, a detail worth checking closely before choosing between this and TC-Helicon GoXLR Revolutionary Online Broadcaster Platform with 4-Channel Mixer.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Podcast equipment bundle",

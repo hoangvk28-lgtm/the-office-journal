@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JT3kGfdfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8Q1QQTC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8Q1QQTC",
     "description": "NDYIN N12 Label Maker Machine with 1 Tape Bluetooth Label Printer is the strongest all-around choice here. With bpa-free direct thermal technology, the n12 bluetooth label maker can print without the need for ink, toner, or ribbons. The n12 label printer, equipped with bluetooth wireless technology, allows you to create personalized labels easily via the free “nada print” app.\n\nHeld up against SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape, both cover the basics equally well, what actually separates them is this label maker machine is well suited to home, office, and school use.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Save costs",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WSRxbOkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYMWV5X",
     "description": "SUPVAN T50M Pro Bluetooth Label Maker Machine with Tape is a strong alternative worth comparing directly against the top pick. Easily add images from your phone, tablet or PC; customize your labels with 30+ fonts, 50+ frames, and 660+ icons; all free to use. The app delivers precise image processing capabilities, resulting in a high-resolution and clear output; enhanced aesthetic appeal, formality, and richness.\n\nNDYIN N12 Label Maker Machine with 1 Tape Bluetooth Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "For home and small business",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412GOWawq7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2",
     "description": "KNAON Shipping Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Knaon y41bt bluetooth shipping label printer enables wireless printing. This printer ensures seamless USB connectivity with macos, windows (7 and above), chromeos, and linux.\n\nAgainst NDYIN N12 Label Maker Machine with 1 Tape Bluetooth Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Bluetooth wireless connection",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XUx6oDEXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HV3MPFD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HV3MPFD",
     "description": "Phomemo Label Maker is a strong alternative worth comparing directly against the top pick. Upgrade version -phomemo d30 bluetooth label maker supports both continuous label tapes and fixed‐length labels. Unlock endless labeling possibilities on this mini label maker through the dedicated \"print master\" app.\n\nAgainst NDYIN N12 Label Maker Machine with 1 Tape Bluetooth Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Upgrade version -phomemo d30 bluetooth label maker supports both continuous label tapes and fixed‐length labels",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A66EmLsOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1L3BL1G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1L3BL1G",
     "description": "Brother P-Touch PTD220 Home/Office Everyday Label Maker is a strong alternative worth comparing directly against the top pick. Ideal for small office, home office, and home organization: a mobile label maker to keep homes, small offices, and workspaces tidy and organized. Create labels that are approximately 1/2 inch (12mm) wide.\n\nAgainst NDYIN N12 Label Maker Machine with 1 Tape Bluetooth Label Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ideal for small office, home office, and home organization",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yDTW+0xSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPQCP9R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPQCP9R7",
     "description": "NIIMBOT B1 Label Maker Came with 3 Roll White Labels(Blue) is a strong alternative worth comparing directly against the top pick. B1 label maker +3 rolls label paper, 50x30mm white label/50x80mm white label /50x50 round white label, the 50x30mm white label paper is in the paper bin of the label machine. The b1 bluetooth label printer support ios, android.\n\nHeld up against NDYIN N12 Label Maker Machine with 1 Tape Bluetooth Label Printer, both cover the basics equally well, what actually separates them is more than 30 fonts and languages, 100 borders, and 1500 symbols were supported by the app.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "You will get",

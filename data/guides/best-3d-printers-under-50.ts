@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51g16wz0pfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F389YZT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F389YZT2",
     "description": "3D Printer Tools Kit is our overall pick in this lineup. Designed and selected by a 15-year 3D print enthusiasts team, this kit includes all essential tools.\n\nSet next to TOPCUBE 3D Printer Enclosure for Bambu Lab A1 with LED Light Grey, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Designed and selected by a 15-year 3D print enthusiasts team",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SjMt4qNjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDWQH82L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDWQH82L",
     "description": "TOPCUBE 3D Printer Enclosure for Bambu Lab A1 with LED Light Grey is the top-tier pick in this comparison. Improve print quality with consistent temperature control: the topcube enclosure creates a stable temperature and humidity environment, enhancing printing quality and minimizing the risk of warping and breakage. Designed for bambu lab a1 combo: specifically designed with ams lite for bambu lab a1 users.\n\nHeld up against 3D Printer Tools Kit, both cover the basics equally well, what actually separates them is safeguard your 3D printer with fire-resistant materials and a robust structure to prevent accidents.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improve print quality with consistent temperature control",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ri+g35IFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CR6CGJVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CR6CGJVC",
     "description": "YOOPAI 3D Printer Enclosure is a strong alternative worth comparing directly against the top pick. Provides a stable and controlled environment for your prints, maintaining a consistent temperature during printing ensures that you produce high-quality prints while avoiding print failures and material wastage. Designed with durable, fire-resistant materials and a sturdy structure, the enclosure helps protect your 3D printer during operation.\n\nSet next to 3D Printer Tools Kit, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improve print quality with constant temperature",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512-5MXc8-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F38G7SDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F38G7SDT",
     "description": "68Pcs 3D Printer Tools Kit with Storage Case is a strong alternative worth comparing directly against the top pick. Designed by a team of 15-year 3D printing enthusiasts, the kit includes all essential tools. Our model polishing tools include 3 engraving knives with 9 types of blades, 5 different metal files and a 360° swivel-head deburring tool.\n\nAgainst 3D Printer Tools Kit, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Designed by a team of 15-year 3D printing enthusiasts",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CvgvOMxiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H23BDT1P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H23BDT1P",
     "description": "46-Piece 3D Printer Accessories is the most affordable pick here that still clears the capability floor for this category. Covers print removal, nozzle cleaning and model finishing with scrapers, precision files, tweezers, a hobby knife, flush cutters, cleaning needles, brushes, a wrench and an eva case. 3D printer scraper set for print removal: use the wide metal scraper for medium or larger models and the compact plastic scraper with replaceable blades for small parts and detailed edges.\n\nSet next to 3D Printer Tools Kit, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "46-Piece 3D printer tool kit",

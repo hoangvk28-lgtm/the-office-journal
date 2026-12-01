@@ -206,7 +206,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 2,617 Amazon ratings",
     "reviews": "2,617 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31uhG0Am6qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082FNNX49?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082FNNX49",
     "description": "8 inch width range covers most mid-tower cases without needing a separate bracket purchase, and the swivel function lets you rotate the case out for cable access without fully detaching the mount, a genuine convenience most single-position clamps lack.\n\nIt leads this comparison on the strength of its balance between price and disclosed capacity, and it's worth weighing directly against the VIVO Under before deciding.\n\nOn the other side, Clamp mechanism still requires a desk edge or surface with adequate clamping depth.",
     "specs": [
       "Swivel-and-lock clamp mechanism",
@@ -234,7 +234,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 551 Amazon ratings",
     "reviews": "551 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418wmGky6tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078JXC9X8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078JXC9X8",
     "description": "\\n\\nThis strap-and-bracket approach distributes weight differently than a side-clamp design, appropriate for a lighter or more irregularly shaped tower where a side clamp might not seat evenly, though verify the steel bracket's own mounting method still avoids drilling into your specific desk.\n\n5, the tradeoff here comes down to price versus disclosed weight capacity, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Strap mechanism may need periodic tightness checks over time for sustained holding reliability.",
     "specs": [
       "Strap-and-steel-bracket mechanism",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 46 Amazon ratings",
     "reviews": "46 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31+gGe7234L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHVD4QZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHVD4QZ6",
     "description": "6 inches targets taller full-tower cases specifically rather than compact or mid-tower builds, verify your case height falls within this range before assuming universal compatibility.\n\nRelative to the VIVO Under, this pick leans toward a different priority, whether that's a higher capacity rating, a lower price, or a mounting method suited to a different install situation.",
     "specs": [
       "Max 66lbs weight capacity",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from 80 Amazon ratings",
     "reviews": "80 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415erSK8FIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWCHJBFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWCHJBFN",
     "description": "\\n\\nThe lower average rating here relative to the top picks is worth weighing against the smaller review sample, this suggests genuine renter-friendliness benefit should be verified through current reviews before assuming it matches the top picks' proven reliability.\n\nCompared with the monTEK Under Desk PC Mount above, this pick trades some of that pick's proven track record for a different balance of price and capacity, worth weighing against your own priorities.\n\nOn the other side, Lower average rating than the top picks in this guide.",
     "specs": [
       "50lb weight capacity",
@@ -319,7 +319,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28 Amazon ratings",
     "reviews": "28 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41n5BLsmv7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLYK9NPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLYK9NPM",
     "description": "\\n\\nStanding desk use adds a real stress factor screw-free mounts don't always account for, repeated height changes mean the mount experiences more movement-related strain over time than a fixed-height desk mount would.\n\nSet against the TOPSKY Under Desk PC Mount No Drill CPU Holder 50 lb Capacity, the tradeoff here comes down to price versus disclosed weight capacity, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "No-drill design for standing desks",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TU0laOOsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3242PDD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3242PDD",
     "description": "KALI AUDIO in-8 V2 8-inch Powered Studio Monitor is the top pick in this comparison. 8\" 3-way studio monitor with coaxial 1\" textile-dome tweeter 4\" optimized-profile midrange driver.\n\nKali Audio IN-5 5-Inch Studio Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "8\" 3-way studio monitor with coaxial 1\"",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mQoecMUmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08VS6WW4Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08VS6WW4Q",
     "description": "Kali Audio IN-5 5-Inch Studio Monitor is a strong alternative worth comparing directly against the top pick. Precision 3-way imaging - with its coaxial midrange and tweeter, it's a true point-source studio monitor delivering hyper-realistic imaging, accurate sound placement, and a detailed 3d soundstage. Tri-amplified power - the 160w tri-amped system of the in-5 5 inch studio monitors powers each driver independently, reducing distortion and improving clarity across lows, mids, and highs.\n\nKALI AUDIO in-8 V2 8-inch Powered Studio Monitor covers similar ground, though accurate mixing, reliable translation - engineered for neutral frequency response, the in-5 studio speakers ensure mixes translate consistently across headphones, cars, and consumer systems is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Precision 3-way imaging - with its coaxial",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eM2H7h+oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XD9HSH5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XD9HSH5",
     "description": "ADAM Audio A8H-R 8-inch 3-Way Powered Studio Monitor (Right) is the priciest pick in this lineup. 3-way powered studio monitor with 8\" LF driver.\n\nSet next to KALI AUDIO in-8 V2 8-inch Powered Studio Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "3-way powered studio monitor with 8\" LF",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bvADm0mpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0993GXV54?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0993GXV54",
     "description": "Kali Audio in-8 V2 8-inch Powered Studio Monitor is a strong alternative worth comparing directly against the top pick. 3-way coaxial reference accuracy - the in-8 v2 3-way coaxial studio speakers integrate a 1\" tweeter and 4\" midrange with an 8\" woofer for point-source accuracy, precise imaging, phase coherence, and flat response. Extended low-end - the 8\" woofer with low-noise port tube delivers extended low-frequency response and punchy bass while maintaining clarity and ensuring balanced full-range monitoring.\n\nHigh power tri-amplified performance - the 140w tri-amplified system powers each driver independently, providing high headroom, low distortion, and consistent output levels for accurate monitoring at higher volumes, a detail worth checking closely before choosing between this and KALI AUDIO in-8 V2 8-inch Powered Studio Monitor.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "3-way coaxial reference accuracy - the in-8",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y5C9TSiEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY63RTRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY63RTRR",
     "description": "Edifier R2750DB MKII 3-Way Powered Bookshelf Speakers is a strong alternative worth comparing directly against the top pick. 5″ mid-range, and 1″ silk-dome tweeter powered by quad class-d amps for balanced sound, well suited to desktop, PC, and monitor setups. Features active crossover and dynamic range control for accurate sound staging and smooth frequency response in music production and entertainment.\n\nSide by side with KALI AUDIO in-8 V2 8-inch Powered Studio Monitor, the real difference worth noting is delivers studio-grade sound quality, certified by both hi-res audio and hi-res audio wireless via ldac bluetooth for authentic, detailed audio from any source.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Features a 7″ woofer, 4.5″ mid-range",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414su+8mmlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKTSZJCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKTSZJCV",
     "description": "Yamaha HS3 Powered Studio Monitor in Black is a strong alternative worth comparing directly against the top pick. 70 Hz - 22 kHz frequency response (-10 DB).\n\nWeighing this against KALI AUDIO in-8 V2 8-inch Powered Studio Monitor, 26 w and above 26 w output power ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "2-way bass-refiex powered speaker with 3.5\" cone",
@@ -378,7 +378,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m1L9e9qAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5B73RGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5B73RGT",
     "description": "0 Studio Monitor Bookshelf Speakers is a strong alternative worth comparing directly against the top pick. 75\" mid driver, and 1\" silk dome tweeter for accurate, detailed audio reproduction (46hz, 40khz frequency response). Supports 24-bit/96khz wired and wireless (ldac) audio for crystal-clear, high-resolution sound.\n\nThe gap between this and KALI AUDIO in-8 V2 8-inch Powered Studio Monitor isn't in the essentials, it shows up in tailor the sound to your space using physical rear knobs for high/low frequeney adjustments or the edifier connex app for advanced room compensation (low cut-off, desktop control, and acoustic space presets).\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Studio-grade sound",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-0EMsyYIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKY6SW5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKY6SW5L",
     "description": "KRK Kreate 3 Powered Studio Monitors Pair is the most affordable pick here that still clears the capability floor for this category. Textile dome tweeter for pristine highs. Lightweight, woven glass fi­ber composite woofer delivers clear midrange and tight bass.\n\n5” glass aramid woofer with 1\" textile dome tweeter is what tips the choice one way or the other.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Textile dome tweeter for pristine highs",

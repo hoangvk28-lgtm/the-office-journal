@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nIt8F0o1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFSLG3WZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFSLG3WZ",
     "description": "A robust 3600W output (7200W surge) from 3072Wh capacity provides reliable backup power for fridges, fans, WiFi routers, and lights, powering a household for up to 15 hours or a refrigerator for 1-2 days. UL-certified UPS switches seamlessly within 20ms or less, keeping security cameras, medical refrigerators, and Zoom calls running through hurricane or storm outages.\n\nDual 100W PD ports fast-charge phones, tablets, and drones, with a built-in TT-30 RV port for plug-and-play RV power. 2 hours via AC alone, and paired with two SolarSaga 200W panels, solar charges to 80% in 9 hours. As the world's first 3kWh station with CTB technology, it's documented 47% smaller and 43% lighter than comparable models with a honeycomb-style bottom shell for added strength.",
     "specs": [
       "3072Wh, 3600W (7200W surge)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xyTUiOmSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBRD1B8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBRD1B8C",
     "description": "A documented 99% appliance compatibility covers kettles, cookers, and impact drills, and 55-minute 0-80% recharge is fast for 2048Wh. Sub-nano coating and flame-retardant housing back safety even in wet, rugged outdoor conditions, with a 30dB noise floor for undisturbed RV nights.\n\n5kWh (batteries sold separately) covers 4-6 days of essential home devices during extended outages. Fifteen ports include dual full SDC ports, and a 10ms UPS switch, twice as fast as the original Power 1000, keeps devices running through outages. Note MPPT and car charging modules require a separate compatible adapter, not built in.",
     "specs": [
       "2048Wh, expandable to 22.5kWh",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FEOGNT1bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWK74W5M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWK74W5M",
     "description": "1800W AC input plus 1200W PV input combine for a genuine 38-minute 0-80% charge, among the fastest documented in this capacity class. 24kWh with extra batteries, and dual PV inputs let you add multi-channel DC solar input without extra MPPT management hardware.\n\nA server-level under-10ms UPS response handles power fluxes instantly, and the inverter uses pure sine wave exclusively for both input and output, matching standard wall outlet power quality. A NEMA TT-30 industrial outlet on the 2800W output specifically supports high-wattage appliances, backed by a documented 4000+ cycle, 10-year LFP battery.",
     "specs": [
       "2048Wh (expandable to 10.24kWh), 2800W",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LPWKTY8CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L",
     "description": "HyperFlash tech delivers a genuine 49-minute full recharge at 1600W once enabled in the Anker app, and 2000W output across 10 ports covers most home and RV backup scenarios. At 14% smaller and 11% lighter than similar models, it's a real improvement in portability for the capacity class.\n\nThe battery retains at least 80% capacity after 4000 cycles for a documented 10-year lifespan. Under-10ms UPS switchover keeps CPAP machines and laptops running through outages, and TOU mode via the app helps avoid peak utility charges for remote work setups.",
     "specs": [
       "1024Wh, 2000W output, 10 ports",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8",
     "description": "A documented 6W idle power draw combined with 10% higher efficiency delivers a real 35-hour fridge backup, 20% longer than other 2kWh systems per Anker's own comparison. The 314Ah LFP cells are rated for 10,000 charge cycles, a genuine 15-year lifespan claim.\n\n7 lbs, this is documented 30% smaller and 25% lighter than the industry average for 2kWh stations. Six recharge methods include up to 400W solar input, and 8 outlets split front and rear specifically to separate everyday devices from always-on appliances for a cleaner setup.",
     "specs": [
       "2010Wh, 3000W peak, 35.7 lbs",

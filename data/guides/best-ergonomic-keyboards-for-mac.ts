@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "343 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ogsiz47VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNZSXLG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNZSXLG",
     "description": "A dedicated Mac-layout variant of the Wave Keys design with Command and Option keys printed correctly out of the box, distinct from the standard Windows-oriented version. This avoids the manual remapping many general ergonomic keyboards require when used with a Mac.\n\nCorrect Command and Option labeling out of the box. On price, it comes in below Logitech Ergo K860 Wireless Ergonomic Split Keyboard with Wrist Rest, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Less ergonomic benefit than a true split design.",
     "specs": [
       "Dedicated Mac keycap legends and layout",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "This split keyboard is sold primarily in a Windows-oriented layout, so verify current listings for whether a dedicated Mac variant exists before assuming out-of-box Command and Option labeling. Many Mac users successfully remap modifier keys through System Settings, but that's a manual step, not automatic compatibility.\n\nOn the other side, Highest price in this guide.",
     "specs": [
       "Bluetooth or USB receiver connectivity",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "The standard Windows-oriented Wave Keys, priced lower than the dedicated Mac variant above, usable with a Mac after manually remapping Command and Option through System Settings. If budget matters more than out-of-box Mac labeling, this is a lower-cost path to the same wave ergonomic design.\n\nOn the other side, Verify macOS media key support before buying.",
     "specs": [
       "Standard Windows-oriented keycap layout",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "1,033 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/515R435nUaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MFCTRZM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MFCTRZM",
     "description": "A premium curved ergonomic keyboard designed primarily for Windows, requiring the same manual Command and Option remapping approach as any general-purpose keyboard when paired with a Mac. Its premium build and cushioned palm rest are the draw here rather than any native Mac-specific design.\n\nThe real tradeoff against that pick: No dedicated Mac keycap legends.\n\nOn the other side, Highest price in this guide, without Mac-native design to match.",
     "specs": [
       "Standard Windows-oriented keycap layout",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "1,488 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41q4ds4LGsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCVVBT3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCVVBT3C",
     "description": "A Windows-oriented full-size backlit keyboard, usable on a Mac over Bluetooth after manually remapping Command and Option through System Settings like the Ergo K860 and Wave Keys Graphite above. Its backlit keys and number pad add functionality not covered by the dedicated Mac-layout Wave Keys, at the cost of native modifier labeling.\n\nOn the other side, Verify macOS media key support before buying.",
     "specs": [
       "Standard Windows-oriented keycap layout",
@@ -326,7 +326,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "1,488 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41b1vrBnYfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ4T5M8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ4T5M8C",
     "description": "The gray colorway of the full-size EK01 Plus, priced slightly below its black counterpart above and usable with a Mac through the same manual remapping process. It's a reasonable value pick for Mac users who want backlighting and a number pad without paying the dedicated Mac-layout Wave Keys premium.\n\nOn the other side, Verify macOS media key support before buying.",
     "specs": [
       "Standard Windows-oriented keycap layout",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418t+cQnsOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNZWYT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNZWYT5",
     "description": "The Rose colorway of the standard Windows-oriented Wave Keys, priced the same as the Graphite version above and requiring the same manual Command and Option remapping for Mac use. Choose this over Graphite purely on color preference, since the underlying remapping requirement and ergonomic design are identical.\n\nThe real tradeoff against that pick: Requires manual Command/Option remapping for Mac use.\n\nOn the other side, Verify macOS media key support before buying.",
     "specs": [
       "Standard Windows-oriented keycap layout",
@@ -385,7 +385,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "46 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tPXfJxdzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ95XNQX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ95XNQX",
     "description": "A wave-style keyboard and mouse combo carrying the highest rating in this guide, usable on a Mac over Bluetooth after remapping modifier keys the same way as the other Windows-oriented picks above. Buying keyboard and mouse together avoids sourcing a separate ergonomic mouse for Mac use.\n\nOn the other side, Requires manual Command/Option remapping.",
     "specs": [
       "Standard Windows-oriented keycap layout",

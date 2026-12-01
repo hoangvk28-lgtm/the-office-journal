@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CF8EvQ7iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ",
     "description": "Bostitch Office Heavy Duty Stapler is our overall pick in this lineup. No-jam technology eliminates frustrating staple jams. Opens 180 degrees for tacking or crafting use.\n\nSide by side with Leven Effortless Desktop Stapler, the real difference worth noting is flat clinch design for flatter and neater paper stacks.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "No-jam technology eliminates frustrating staple jams",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414pREt40NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B",
     "description": ", Easy one finger stapling with lever action, free of effort.\n\nThe gap between this and Bostitch Office Heavy Duty Stapler isn't in the essentials, it shows up in, 2X more than standard staplers, well suited to desktop use at work office, home, or in the classroom.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Jam resistant",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wr6NWHKAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKMFC4RS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKMFC4RS",
     "description": "Marsrock Heavy Duty Stapler for Desk with 40-50 Sheet is a strong alternative worth comparing directly against the top pick. 80% Less effort: this heavy duty stapler features a dual-lever design that lets you staple up to 40 to 50 sheets with just 1 finger, twice the capacity of standard staplers, while reducing effort by up to 80%. Say goodbye to paper jams with this cute stapler, an all-metal and heavy-duty stapler design built for durability and long-lasting performance.\n\nHeld up against Bostitch Office Heavy Duty Stapler, both cover the basics equally well, what actually separates them is sleek and professional design, seamlessly fitting into any modern office environment.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "80% Less effort",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pTyRUUMcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006JNU2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006JNU2",
     "description": "Bostitch Office Electric Stapler is the priciest pick in this lineup. Impulse drive technology lets you remove your paper stack immediately after the stapler fires, no waiting for the mechanism to retract. Electric stapling power easily secures up to 30 sheets at once, ideal for reports, presentations, and everyday office paperwork.\n\nHeld up against Bostitch Office Heavy Duty Stapler, both cover the basics equally well, what actually separates them is push-button magazine release ejects the staple tray instantly for fast, no-fuss reloading.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "3X faster stapling",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nj1G-zcaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IFKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IFKW",
     "description": "Swingline Stapler Value Pack is a strong alternative worth comparing directly against the top pick. Crafted with a modern look and feel, this easy-to-use stapler consistently delivers high quality stapling. Convenient package covers all of your stapling essentials.\n\nF is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Crafted with a modern look and feel",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315CTpdMxnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HUQ9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HUQ9M",
     "description": "Swingline 747 Classic Stapler is a strong alternative worth comparing directly against the top pick. A performance driven stapling mechanism and inner rail always delivers jam-resistant, accurate stapling. This all-metal stapler is made for even your biggest jobs.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Performance driven stapling mechanism and inner rail always delivers jam-resistant",

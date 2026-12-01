@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413zaOrFC-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9HRS5BT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9HRS5BT",
     "description": "Miyya Blue Light Blocking Glasses for Women is the strongest all-around choice here. Our fashion glasses boast uv400 protection, blocking harmful blue rays from computer screens. Our bluelight glasses womens are designed to reduce blurry vision or strain caused by prolonged screen time.\n\nAgainst hunsquer Blue Light Glasses for Woman/Men, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Stylish & fresh",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ReeFk7V3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09M3R2PNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09M3R2PNT",
     "description": "Hunsquer Blue Light Glasses for Woman/Men is a strong alternative worth comparing directly against the top pick. Enjoy your digital time, helps you block blue light. We always offer the best products for our customers.\n\nWeighing this against miyya Blue Light Blocking Glasses for Women, anti reflective, clear lens is with no color difference and restore the true color ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Filter blue light glasses for woman/men",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MrGYZecbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07W781XWF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07W781XWF",
     "description": "Livho High Tech Blue Light Glasses is the top-tier pick in this comparison. Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses, designed to reduce eye strain and protect against harmful uv rays. Enhance your visual clarity and reduce eye fatigue with these transparent blue-light glasses, featuring a chic women's eyewear frame for added style and functionality.\n\nSet next to miyya Blue Light Blocking Glasses for Women, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Elevate your screen time comfort with these stylish women's/men's eyewear frame blue light blocking glasses",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qKJelCHuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWSGPYW5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWSGPYW5",
     "description": "MACJERO Oversized Square Blue Light Blocking Glasses for Women Men is a strong alternative worth comparing directly against the top pick. Made of durable & flexible tr90 frame, stylish oversized frame design, ideal for almost every kind of face, comfortable daily wear and popular among men and women. Unlike other glasses on the market with heavily tinted lenses.\n\nSet next to miyya Blue Light Blocking Glasses for Women, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Tr90 frame & oversized design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qT0HpY4qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085XGKBDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085XGKBDT",
     "description": "Gaoye Blue Light Glasses for Women is a low-cost pick that doesn't skip the essentials. Durable, flexible and super light plycarbonate frame, suitable for long-term wearing; stylish style, puts you in the spotlight all the time. Anti reflective, non-prescription amber tint lens; high transparency, restore the true color; besides, you can remove the lens and replace it with the prescription lens you want.\n\nMiyya Blue Light Blocking Glasses for Women is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Filter blue light glasses",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lklf3+SOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0895HQLGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0895HQLGR",
     "description": "PANNER Oversized Square Blue Light Blocking Glasses for Women Men Anti Glare is a strong alternative worth comparing directly against the top pick. Trendy large-frame blue light blocking glasses for men & women. Effectively filters harmful blue light from computer, phone and tv screens.\n\nWeighing this against miyya Blue Light Blocking Glasses for Women, clear anti glare lenses designed for long screen time ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Oversized square frame",

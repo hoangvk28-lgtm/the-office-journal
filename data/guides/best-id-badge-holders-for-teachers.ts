@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515vs5Uox-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC9HXS6L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC9HXS6L",
     "description": "Mcapirivo Teacher Lanyard is the top pick in this comparison. The lanyard for id badge is designed with rainbow pencil with a word teacherlife. This cute id card holder is made of plastic.\n\nBlack Inspirational Quote Work Retractable Badge Reel with ID Holder School covers similar ground, though they are colorful and stylish, fit for many outfits is what tips the choice one way or the other.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Funny design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41D0KCa5fZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2XXLRZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2XXLRZN",
     "description": "Black Inspirational Quote Work Retractable Badge Reel with ID Holder School is a strong alternative worth comparing directly against the top pick. Durable aesthetic retractable keychain & plastic hard case: you will get 1 retractable badge reel clip with carabiner belt clip and 1 cute or cool vertical card holder for lanyard, id card badge, name tag or work card. Heavy duty cute retractable reel with id badge holder: the retractable reel can extend to 29 in so just stretch the reel without removing the card or keys when you need to open the door or scan the card.\n\nThe reel clip is made of quality that is stronger and more durable, a detail worth checking closely before choosing between this and Mcapirivo Teacher Lanyard.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Durable aesthetic retractable keychain & plastic hard case",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZRWb8esjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJGR3J58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJGR3J58",
     "description": "3 Set Heavy Duty Badge Holder with Retractable Reel, ID Badge Holder Key Card is a strong alternative worth comparing directly against the top pick. The retractable badge reel is made of ultra-high molecular weight polyethylene fiber thread, 5 times stronger than ordinary badge reel nylon thread, you can extend it up to 30 inches (75 cm).\n\nMcapirivo Teacher Lanyard is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Beautifully designed badge holder",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dNTvAi5DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKF92BCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKF92BCQ",
     "description": "YAVVOZH Retractable Teacher Lanyard with Id Holder for Id Badges and Keys is a strong alternative worth comparing directly against the top pick. Our teacher lanyards now feature no more holes in book and extended length. Crafted from natural wood, badge lanyard ensures long-lasting durability and unique grain patterns for an elegant touch.\n\nMcapirivo Teacher Lanyard is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Hole-free upgrade",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5132epPXd2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1RH3ZXL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1RH3ZXL",
     "description": "Teacher Lanyard 6 Pack ID Badge Holder is the premium option here, positioned above the rest on price. Includes 6 unique teacher-inspired badge holders featuring composition notebook, pencil, crayon, apple, and colorful classroom elements that add personality and fun to everyday work outfits. Each badge holder comes with a matching lanyard for convenient hands-free carrying, well suited to teachers, school staff, nurses, office employees, and volunteers.\n\nAgainst Mcapirivo Teacher Lanyard, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Adorable teacher-themed designs",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51j99Bw-B7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBQFXYYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBQFXYYP",
     "description": "Giancomics Cute Teacher Lanyard for ID Badges Holder Retractable Badge Reel is a strong alternative worth comparing directly against the top pick. It's time to throw away the dull badge holders and badge reels. The retractable badge reel is made of premium plastic and steel, sturdy and light-weight.\n\nSide by side with Mcapirivo Teacher Lanyard, the real difference worth noting is the cute id holder is made of resistant plastics, which is resistant, strong, lightweight.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Novelty design",

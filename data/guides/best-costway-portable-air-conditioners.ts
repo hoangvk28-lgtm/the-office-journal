@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411l64T-HpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1P8TWWM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1P8TWWM",
     "description": "COSTWAY Portable Air Conditioners is the top pick in this comparison. This 4-in-1 air conditioning machine features four modes, including ventilating, drying, air cooling and sleep mode. Operation panel and remote control both offer great convenience to operate.\n\n8°f/1°c per hour to prevent getting a cold ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "4-in-1 air conditioning machine features four modes, including ventilating",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GJO5k72jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VT9DDYF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VT9DDYF",
     "description": "COSTWAY Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. This 10000btu air conditioner features four modes----cool, dry, fan and sleep mode to meet your different needs. Ft with 330 m3/h airflow.\n\nSide by side with COSTWAY Portable Air Conditioners, the real difference worth noting is you can set the machine simply by pressing the control panel with fingertips.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Multi-function air conditioner",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s+Y3MxUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VT6QHHK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VT6QHHK",
     "description": "COSTWAY Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. This 4-in-1 air conditioning machine features four modes, including ventilating, drying, air cooling and sleep mode. Operation panel and remote control both offer great convenience to operate.\n\n8°f/1°c per hour to prevent getting a cold is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "4-in-1 air conditioning machine features four modes, including ventilating",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Fy5ECFHwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2GQNP1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2GQNP1H",
     "description": "COSTWAY Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. This portable air conditioner offers four modes (fan, cool, dry, and sleep) and two fan speeds (high/low) to provide optimal cooling for any time of day or night, year-round. Ft, making it ideal for use in living rooms, bedrooms, offices, and more.\n\n8°f/h before automatically shutting off after 12 hours ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "4-in-1 portable ac with multiple",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xoaAA6nXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075ZLZHYG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075ZLZHYG",
     "description": "COSTWAY Portable Air Conditioners is a strong alternative worth comparing directly against the top pick. The 8,000 BTU cooling capacity portable air conditioner can quickly cool down an area of 230 sq. There are 3 modes for you to choose: fan, dehumidifying and cooling.\n\nThe sleep mode and low operation noise (less than 56db) ensure no interference at night, offering you a peaceful and comfortable sleeping environment, which is the main thing that distinguishes this pick from the other picks in this comparison.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Efficient cooling & wide oscillation",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n7k2C5vDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VT8N3ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VT8N3ZR",
     "description": "COSTWAY Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. This 4-in-1 air conditioning machine features four modes, including ventilating, drying, air cooling and sleep mode. Operation panel and remote control both offer great convenience to operate.\n\n8°f/1°c per hour to prevent getting a cold.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "4-in-1 air conditioning machine features four modes, including ventilating",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413kfkxNUuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CH38TXY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CH38TXY",
     "description": "COSTWAY Portable Air Conditioner 10000BTU is the most affordable pick here that still clears the capability floor for this category. This air conditioner will be your well suited cooling solution as well as a premium fan and dehumidifier. This 10000btu air fan will bring well suited cooling feelings to you.\n\nCOSTWAY Portable Air Conditioners covers similar ground, though if you want to take a nap or sleep, this air conditioner will work in an ultra-quiet way with noise produced no more than 55dbs is what tips the choice one way or the other.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "3-in-1 multifunctional design",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RBo4JlWDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VSP8PJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VSP8PJ",
     "description": "BLACK+DECKER Portable Air Conditioner is the priciest pick in this lineup. Our 8,500 BTU (5,100 BTU SACC) portable air conditioner combines an air conditioner, dehumidifier and fan for all your cooling & ventilation needs in rooms up to 350 sq. Our room air conditioners provide fast, effective cooling for up to 350 sq.\n\nFeaturing a top-mounted control panel with LED display, this ac unit for bedroom allows you to easily manage your indoor air conditioner settings for personalized comfort, which is the main thing that distinguishes this pick from COSTWAY Portable Air Conditioners.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Three-in-one ac unit",

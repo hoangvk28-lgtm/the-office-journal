@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "The Aothia is a simple, clearly sized protector: 23.6 x 13.7 inches of waterproof PU leather, described as guarding against scratches, stains, spills, heat and scuffs, with a non-slip design.\n\nThat size suits a laptop or compact keyboard and mouse rather than a full desk.",
     "specs": [
       "Size: 23.6 x 13.7\"",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CF62OPpgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTPC44X",
     "description": "The YSAGi Leather Office Desk Pad Protector is a PU leather pad YSAGi says protects against scratches, stains, spills, heat and scuffs.\n\nThe listing summary doesn't state size. YSAGi has three listings here with the same description, so compare sizes and colors across them.",
     "specs": [
       "Material: PU leather",
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aoSrfEj3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNX4MTB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNX4MTB9",
     "description": "This unbranded protector matches the Aothia's 23.6 x 13.7-inch size in black PU leather with a non-slip design, at about $7 at the time of writing, the lowest price here.\n\nThe brand isn't named in the listing.",
     "specs": [
       "Size: 23.6 x 13.7\"",
@@ -126,7 +126,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+8BA7OsUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D98Q9HXK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D98Q9HXK",
     "description": "The AFIING lists a dedicated non-slip backing, the feature this guide is about, on a 23.6 x 13.7-inch waterproof PU leather pad with a smooth surface, for under $9 at the time of writing.\n\nIt's compact, suited to a laptop or compact keyboard and mouse.",
     "specs": [
       "Size: 23.6 x 13.7\"",
@@ -156,7 +156,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31g8oYEiMtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5H71DWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5H71DWY",
     "description": "The third YSAGi listing uses the same description at about $10 at the time of writing.\n\nAs with the others, check the size and color it covers before buying.",
     "specs": [
       "Material: PU leather",
@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oQvh4OHlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B",
     "description": "This YSAGi listing shares the same description as the other two and cost about $4 more at the time of writing, which likely reflects a larger size or different color.\n\nConfirm what the extra cost buys on the listing.",
     "specs": [
       "Material: PU leather",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4167ktE912L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5",
     "description": "This Aothia listing is a larger version, 15.7 inches deep, which Aothia says fits a laptop, mouse and keyboard.\n\nThe full width isn't given in the listing summary; it cost about $4 more than the compact Aothia at the time of writing.",
     "specs": [
       "Depth: 15.7\" (width: check listing)",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4165b4PimxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JLW4KWN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JLW4KWN",
     "description": "The QiyI is the largest pad here, 31.5 x 15.7 inches, in water-resistant PU leather that QiyI describes as dense and non-slip, with many colors and patterns.\n\nIt covers a keyboard, mouse and laptop together. The listing doesn't describe a separate backing layer.",
     "specs": [
       "Size: 31.5 x 15.7\" (80 x 40 cm)",

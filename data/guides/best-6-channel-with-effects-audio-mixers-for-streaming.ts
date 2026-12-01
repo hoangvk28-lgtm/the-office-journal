@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i3oGFT-dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XC3BHTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XC3BHTL",
     "description": "Mackie ProFX6v3 6-Channel Professional Analog Mixer with USB is the top pick in this comparison. Designed for maximum versatility making it well suited to live sound, home recording, content creation, and live streaming with the musician collection of 23 plugins and instruments. Equipped with 2 onyx mic press offering up to 60db of gain and ultra-low noise performance.\n\nWeighing this against Pyle 6 Channel Studio Mixer, lay down your tracks in 24-bit/ 192khz quality for the cleanest recordings possible ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Designed for maximum versatility making it well suited",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+0Bh0RtSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQJMQJX4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQJMQJX4",
     "description": "Pyle 6 Channel Studio Mixer is a strong alternative worth comparing directly against the top pick. Choose from multiple DSP effect presets including reverb and delay without any external gear. & more - built for musicians, content creators, houses of worship, small venues, and home studio users who need more inputs and control than a 4-channel mixer provides.\n\nAgainst Mackie ProFX6v3 6-Channel Professional Analog Mixer with USB, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "6 channel mixer with bluetooth, USB audio",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MR4EZnJOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00I2J4WJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00I2J4WJG",
     "description": "Yamaha MG06 6-Input Compact Stereo Mixer is the priciest pick in this lineup. 6 channel standalone mixer (no USB). Featuring studio grade discrete class a d pre preamps with inverted darlington circuit: providing fat, natural sounding bass and smooth, soaring highs.\n\nMackie ProFX6v3 6-Channel Professional Analog Mixer with USB lands in a similar spot overall, but the deciding factor between the two is 3 band eq and high pass filters give you maximum control and eliminate unwanted noise, resulting in a cleaner mix.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "6 channel standalone mixer (no USB)",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MB2AimvCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BY2241Z7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BY2241Z7",
     "description": "6 Channel Audio Interface Sound Board Mixing Console 16-Bit DSP DJ Mixer Audio is a strong alternative worth comparing directly against the top pick. The 6-channel bluetooth mixer, built-in wireless bluetooth, DSP reverberation effect, 3-band equalization adjustment, comes with USB interface, support u disk playback function.\n\n*this bluetooth mixer enables users to wirelessly stream music from ipad/smartphone, which is the main thing that distinguishes this pick from Mackie ProFX6v3 6-Channel Professional Analog Mixer with USB.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Music mixer board",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51L0dBvj4qS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B072HSWWK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B072HSWWK2",
     "description": "Pyle Professional 6 Channel Audio Mixer with Bluetooth is a strong alternative worth comparing directly against the top pick. Connect your external USB, computer PC, flash drive or bluetooth device to mix & record. Hassle and cable-free audio streaming ability directly to the console unit.\n\nThe gap between this and Mackie ProFX6v3 6-Channel Professional Analog Mixer with USB isn't in the essentials, it shows up in supporting XLR and unbalanced 1/4\" plug with +48v phantom button, highly accurate LED peak level indicator and ultra-musical 3-band eq on all channels.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Connect your external USB, computer PC, flash",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51o2SVMMNDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF5XDSR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF5XDSR",
     "description": "6-Channel Professional Audio Mixer is a strong alternative worth comparing directly against the top pick. Dejasound FX series 6-channel professional mixer is designed for advanced mixers, distinguishing it from beginner versions. Each dejasound FX series 6-channel professional mixer includes one mixer, one power cable, and one user manual.\n\nHeld up against Mackie ProFX6v3 6-Channel Professional Analog Mixer with USB, both cover the basics equally well, what actually separates them is the dejasound FX series 6-channel mixer is equipped with 48v phantom power, bluetooth functionality, and a USB interface, making it easier to connect external devices and wirelessly transmit audio.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Advanced mixing experience",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hozaC87KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL22GF49?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL22GF49",
     "description": "6-Channel Audio Mixer for Beginners with Bluetooth USB/MP3 Sound Card is the most affordable pick here that still clears the capability floor for this category. 6-channel audio control: features 6 input channels for microphones, instruments, and line sources with independent gain, eq, and volume adjustment, providing flexible sound mixing for any performance or recording setup. Bluetooth & USB/mp3 playback: stream music wirelessly from your phone or connect via USB/mp3 input to play background tracks or mix along with pre-recorded music, ideal for djs and live events.\n\nIncludes digital reverb, delay, and echo effects for enhancing vocals and instruments, giving your audio a professional studio-quality sound during karaoke, podcasts, or live shows, a detail worth checking closely before choosing between this and Mackie ProFX6v3 6-Channel Professional Analog Mixer with USB.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "6-channel audio control",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZNDInFjiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093L51ZQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093L51ZQH",
     "description": "Depusheng DX6 Professional Mixer Sound Board Console 6 Channel Desk System is a strong alternative worth comparing directly against the top pick. USB/flash reader /mp3 or bluetooth device are very easy to connect this mixer to mix & record; built in built in controls provide friendly experience to play/pause, skip tracks and switch between modes. Bluetooth wireless audio streaming : cable free music streaming ability directly to the consoles; mix all kinds of devices as smart phone to this audio mixer.\n\nWith thin design, sealed rotary controls to resist dust, great experience of touching to use this mixer, a detail worth checking closely before choosing between this and Mackie ProFX6v3 6-Channel Professional Analog Mixer with USB.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Multi devices compatibility",

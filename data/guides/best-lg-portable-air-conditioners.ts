@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JkFR39OZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ7SD7PF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ7SD7PF",
     "description": "LG 10000 BTU SACC(14000 ASHRAE) Portable Air Conditioners [2023 New is the top pick in this comparison. Cooling coverage up to 450 square ft. Lg inverter portable air conditioners are up to 40% more power savings than non-inverter models.\n\nHeld up against LG 5,000 BTU SACC (8,500 BTU ASHRAE) Portable Air Conditioner, both cover the basics equally well, what actually separates them is lg portable air conditioners operate at sound levels as low as 44db (sleep mode).\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Maximum cooling",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31j-uVzvZBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR1FHQ8Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR1FHQ8Y",
     "description": "LG 5,000 BTU SACC (8,500 BTU ASHRAE) Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Cooling coverage up to 150 square ft. Use cool mode for powerful cooling and dehumidifying on hot days.\n\nLG 10000 BTU SACC(14000 ASHRAE) Portable Air Conditioners [2023 New lands in a similar spot overall, but the deciding factor between the two is the simple remote control & top-mounted LED display with 24-hour timer allows you to precisely control the air temperature.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Multipurpose 3 in 1 function",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kP0QwORwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5K1Q1MG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5K1Q1MG",
     "description": "LG 8000 BTU (DOE) / (11000 ASHRAE) Portable Air Conditioner Cools 350 Sqft Easy is a strong alternative worth comparing directly against the top pick. Cooling coverage up to 350 square ft. The simple remote control & top-mounted display with 24-hour timer allows you to precisely control the air temperature.\n\nLG 10000 BTU SACC(14000 ASHRAE) Portable Air Conditioners [2023 New lands in a similar spot overall, but the deciding factor between the two is the installation kit and hose make it easy and convenient to install and store, while saving space.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Maximum cooling",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21CRaJ8i4EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC87RR3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC87RR3V",
     "description": "LG Portable Air Conditioner LP0621WSR White (Renewed) is the most affordable pick here that still clears the capability floor for this category. Caster wheels and an included window venting kit let the unit relocate easily instead of staying fixed in one place. Delivers 6,000 BTU of cooling power, comfortably conditioning rooms up to 250 square feet in size across most typical home layouts.\n\nSide by side with LG 10000 BTU SACC(14000 ASHRAE) Portable Air Conditioners [2023 New, the real difference worth noting is a lcd remote adjusts temperature and fan speed remotely, while a 24 hour timer runs cooling on an automatic daily schedule.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Genuine room to room portability",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uf2eaiD6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ",
     "description": "BLACK+DECKER Smart Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 14,000 BTU ASHRAE (10,200 BTU SACC) air conditioner also functions as a dehumidifier & fan. 09) in rooms up to 700 sq.\n\nLG 10000 BTU SACC(14000 ASHRAE) Portable Air Conditioners [2023 New lands in a similar spot overall, but the deciding factor between the two is this smart air conditioner allows wi-fi connectivity and can be controlled using our mobile app available on ios and google play stores, and voice controlled by amazon alexa or google assistant.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Three-in-one unit",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GDG31afML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV",
     "description": "14,000 BTU Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Summer electric bills shouldn't make you sweat twice. Most portable air conditioners sound like a constant conversation in your room.\n\nLG 10000 BTU SACC(14000 ASHRAE) Portable Air Conditioners [2023 New lands in a similar spot overall, but the deciding factor between the two is start cooling before you walk through the door.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Cool the heat, not your bills",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JR2l1mwrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWG2",
     "description": "BLACK+DECKER Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 10,000 BTU (5,550 doe) air conditioner also functions as a dehumidifier & fan. 8\") in rooms up to 450 sq.\n\nHeld up against LG 10000 BTU SACC(14000 ASHRAE) Portable Air Conditioners [2023 New, both cover the basics equally well, what actually separates them is thanks to casters on the bottom and side handles on both sides of the small air conditioner, this air cooler can be moved from room to room without any hassle.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Three-in-one unit",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E2RKFh16L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453",
     "description": "GrowthWing 14,000 BTU Smart WiFi Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Control your ac anytime through the app, voice commands, or the included remote.\n\nSide by side with LG 10000 BTU SACC(14000 ASHRAE) Portable Air Conditioners [2023 New, the real difference worth noting is the self-evaporating system reduces the need for manual drainage, providing up to 72 hours of drainage-free cooling in most environments.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "12,000 BTU ASHRAE cooling power, an upgraded compressor",

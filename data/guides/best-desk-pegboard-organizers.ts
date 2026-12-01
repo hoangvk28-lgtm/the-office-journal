@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "428 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tGKIBolqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTQND9BL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTQND9BL",
     "description": "2 inches thick, appropriate for buyers wanting a standalone accessory panel rather than relying on an existing pegboard's hole compatibility.",
     "specs": [
       "Fits flat edge 0.4 to 2.2 inches",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "428 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZCA5+OPYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTQ8NWTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTQ8NWTQ",
     "description": "The same clamp-on desk-side organizer in black, appropriate for buyers who want the identical fit and function but a darker finish to match a black desk setup.\n\nAs with the white version, this is a self-contained system rather than a kit meant to be matched to a separately purchased pegboard, which removes the hole-spacing compatibility question entirely.\n\nBalancing that out, fixed system, not expandable with generic third-party hooks.",
     "specs": [
       "Fits flat edge 0.4 to 2.2 inches",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "54 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41oUaLqsLtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4R17HMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4R17HMV",
     "description": "A clamp-on metal shelf that includes a small pegboard section and dedicated pencil holder, useful for buyers wanting a compact organizer with a genuine mix of open shelf and hanging storage.\n\nThe metal build should hold up better under repeated hook use than a plastic accessory kit, though the pegboard section here is small enough that hole-spacing compatibility with third-party hooks is worth double-checking before adding extras.\n\nCombines shelf, pegboard, and pencil holder in one accessory.",
     "specs": [
       "Metal clamp-on shelf",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "134 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41KnBv2BIKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLWM7K88?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLWM7K88",
     "description": "An articulating monitor mount built specifically to attach to an existing pegboard, this is the clearest example in this list of an accessory whose compatibility depends entirely on matching the host board's 1-inch hole spacing.\n\nUseful for buyers who already own a compatible pegboard and want to add a real monitor arm without drilling into the desk directly, but it will not work on a board using a proprietary hook system.\n\nFits a wide range of screen sizes up to 32 inches. Both are worth keeping in mind before deciding.",
     "specs": [
       "Fits pegboards up to 0.25 inch thick",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+RrvhDwzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXL4CK4S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXL4CK4S",
     "description": "OPNICE Desk Organizers and Accessories is the strongest all-around choice here. Opnice newly releases the monitor stand for desk organizer! This desktop organizer features a modern minimalist design that blends seamlessly with any office decor.\n\nSet next to gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Ergonomic design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rRflnkHpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK5FWXQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK5FWXQC",
     "description": "Gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders is a strong alternative worth comparing directly against the top pick. The dual monitor stand features two magnetic pen holders and a drawer, allowing you to easily organize your desk accessories and office supplies, keeping your workspace clear and tidy for easier access. The gianotter monitor stand for desk can adjust the monitor height to eye level, reducing neck and eye strain, improving posture, and enhancing focus and work efficiency.\n\nAgainst OPNICE Desk Organizers and Accessories, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Ample storage space",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gHwmKHjyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9T9P5C7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9T9P5C7",
     "description": "QIYUNI 2 Pieces TV Top Shelf Screen Monitor Top Storage Bracket Computer Screen is a strong alternative worth comparing directly against the top pick. Using high-quality and durable ABS resin, strong, can be hung on the lcd screen. Anyone can simply install it.\n\nSet next to OPNICE Desk Organizers and Accessories, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Part of the shelf plate and bracket on the tv is angle adjustable design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51iOtKHzvCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB8F7GDN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB8F7GDN",
     "description": "OPNICE Desk Organizer and Accessories is a strong alternative worth comparing directly against the top pick. Opnice newly releases the monitor stand for desk organizer! This desktop organizer features a modern minimalist design that blends seamlessly with any office decor.\n\nSet next to OPNICE Desk Organizers and Accessories, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Ergonomic design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fu8AZQsKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09JMW6M9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09JMW6M9K",
     "description": "2 park TV Top Shelf apple tv mount Monitor Shelf Screen Storage Shelf floating is the most affordable pick here that still clears the capability floor for this category. Tv shelf / dvd shelf can be used at the top of the screen monitor/tv. No screws, no holes, no other tools required, adjustable support feet, just adjust to the appropriate angle, and place it on a tv or computer screen to complete the installation immediately.\n\nSet next to OPNICE Desk Organizers and Accessories, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Screen/monitor/tv space saver",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MyB9XxNwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2P5R8M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2P5R8M",
     "description": "Spacrea Computer Monitor Stand with Drawer and 2 Pen Holders is a strong alternative worth comparing directly against the top pick. This monitor stand makes full use of the open space underneath to maximize storage capacity.\n\nThe gap between this and OPNICE Desk Organizers and Accessories isn't in the essentials, it shows up in this desktop stand is a practical and versatile addition to your home office.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Space saving",

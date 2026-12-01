@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ysw6x4w3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PPXXHG5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PPXXHG5",
     "description": "The GS110TP pairs 8 PoE+ ports (55W budget) with 2 SFP fiber ports, smart-managed with a year of NETGEAR Insight included for remote configuration, an unusual combination of PoE and fiber flexibility at a modest 10-port count.\n\nThe intuitive management interface offers secure setup, access control, and SNMP support through NMS 300, giving small businesses real visibility without a steep managed-switch learning curve.",
     "specs": [
       "8x PoE+ @55W + 2 SFP, smart managed",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bdq-5P3-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHK6N2H4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHK6N2H4",
     "description": "UGREEN's 10-port switch pairs 8 PoE+ ports with 2 Gigabit uplinks and 60W of total PoE budget, with intelligent power management that cuts ports in priority order from 8 down to 1 if total draw exceeds the budget, rather than failing unpredictably.\n\nA single button toggles between Standard, Port Isolation (VLAN), and Extend modes, the latter stretching PoE transmission up to 820 feet for security camera deployments. PoE Auto Recovery restarts unresponsive devices automatically in Extend mode.",
     "specs": [
       "8x PoE+ @60W + 2 uplinks",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311mv6y46wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y",
     "description": "5G speeds so it drops right into a mixed-speed network without configuration.\n\n5G upgrade works over existing Cat5e cabling, no need to rewire to Cat6 first, which meaningfully lowers the real cost of a multi-gig upgrade for LAN parties, home offices, or small studios.",
     "specs": [
       "8x 2.5G ports, 40Gbps capacity",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PcO1+huEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6CWFVB8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6CWFVB8",
     "description": "5GbE ports with 2 x 10GbE ports for fast home office or NAS networking, supporting 12KB jumbo frames and an 80Gbps switching capacity for non-blocking data transmission under load.\n\nThe fanless metal design supports both desktop and wall mounting, and clear LED indicators for power, link, and speed status make at-a-glance diagnostics easy without opening a management console.",
     "specs": [
       "8x 2.5GbE + 2x 10GbE ports",

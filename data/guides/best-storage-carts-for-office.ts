@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51x5VD3KJTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQQ3XQC3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQQ3XQC3",
     "description": "Feyejade 6-Tier Rolling File Cart Multi Mobile Drawer Cabinet Black is the top pick in this comparison. This rolling file cart features smooth three hundred and sixty degree swivel wheels for easy mobility; two wheels include built in brakes to ensure secure and stable placement when needed.\n\nRolling Cart with Drawers lands in a similar spot overall, but the deciding factor between the two is the spacious lower drawer is designed to accommodate letter size hanging file folders or office essentials; supports up to a twenty five lb weight capacity for secure document organization.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Rolling file cart features smooth three hundred and sixty",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41f5SO4ZrBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDB1RTVS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDB1RTVS",
     "description": "Rolling Cart with Drawers is a strong alternative worth comparing directly against the top pick. This metal rolling cart is built with a reinforced metal frame and wooden top, holding up to 150 lbs. Designed as a storage cart on wheels, this utility cart with drawers comes with 360° swivel casters for smooth movement.\n\nEach drawer slides in and out effortlessly on premium tracks, which is the main thing that distinguishes this pick from Feyejade 6-Tier Rolling File Cart Multi Mobile Drawer Cabinet Black.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Metal rolling cart is built with a reinforced metal",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ri7QTtJoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q4FHWV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q4FHWV9",
     "description": "IRIS USA 4-Drawer Rolling Storage Cart with Organizer Top is a strong alternative worth comparing directly against the top pick. Keep lesson materials, craft supplies, worksheets, markers, notebooks, and other classroom essentials neatly organized and within easy reach for daily use. Removable wheels let you roll the cart between classrooms, desks, and activity stations, or remove them for stable placement in one location.\n\nBuilt-in drawer stops help prevent drawers from falling out during use, which is the main thing that distinguishes this pick from Feyejade 6-Tier Rolling File Cart Multi Mobile Drawer Cabinet Black.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "X 12.05\"w x 26.44\"h",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ztqQul3-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9DGWWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9DGWWY",
     "description": "YASONIC 3 Tier Metal Rolling Cart is a strong alternative worth comparing directly against the top pick. Our patent-pending frame geometry combines optimized weight distribution with premium materials to ensure the rolling metal cart moves easily without wobbling when loaded up to 110 lbs. Featuring 3 spacious metal baskets, 2 hanging cups, and 3 hooks, this three tier rolling carts with wheels offers extra storage for any occasion.\n\nFeyejade 6-Tier Rolling File Cart Multi Mobile Drawer Cabinet Black lands in a similar spot overall, but the deciding factor between the two is elevate your space with the rolling storage cart on wheels that masters both style and substance.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Patent-pending frame geometry combines optimized weight distribution with premium",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LvcSn9A3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09R1V45Y6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09R1V45Y6",
     "description": "Sywhitta 3-Tier Plastic Rolling Utility Cart with Wheels for Storage, Black is a low-cost pick that doesn't skip the essentials. There are four wheels that can rotate 360 degrees, and two of them are lockable, and you can slide them at will. Made of plastic and iron pipe, which can be used by you for a long time.\n\nThis handle utility cart can be placed in the kitchen, living room, toilet, study and other places, a detail worth checking closely before choosing between this and Feyejade 6-Tier Rolling File Cart Multi Mobile Drawer Cabinet Black.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Easy to move",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E0AvqYlFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F373KBDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F373KBDG",
     "description": "YASONIC 3 Tier Metal Rolling Cart is a strong alternative worth comparing directly against the top pick. Our patent-pending frame geometry combines optimized weight distribution with premium materials to ensure the rolling metal cart moves easily without wobbling when loaded up to 110 lbs. Elevate your space with the rolling storage cart on wheels that masters both style and substance.\n\nWith 2in heavy-duty wheels paired with sturdy frame, the metal rolling cart with wheels glides smoothly and stays stable on carpet or hardwood, which is the main thing that distinguishes this pick from Feyejade 6-Tier Rolling File Cart Multi Mobile Drawer Cabinet Black.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Patent-pending frame geometry combines optimized weight distribution with premium",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51e-wJrocqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTK7W24V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTK7W24V",
     "description": "SYKIARIOL Rolling Cart with Drawers, Craft Organizers and Storage is the premium option here, positioned above the rest on price. Four universal wheels can swivel 360 degree and help you move it easily.\n\nFeyejade 6-Tier Rolling File Cart Multi Mobile Drawer Cabinet Black is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "8 Drawer storage capacity",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Hm2UAL1GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNF65DK1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNF65DK1",
     "description": "Goovilla 3 Tier Rolling Utility Cart Organizer with Removable Drawer is a strong alternative worth comparing directly against the top pick. Our rolling cart is designed with a removable drawer on the top level. Our rolling carts with wheels is set up with safety protection features.\n\nOur 3 tier rolling cart can hold up to 124 lbs for daily use, a detail worth checking closely before choosing between this and Feyejade 6-Tier Rolling File Cart Multi Mobile Drawer Cabinet Black.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Removable drawer",

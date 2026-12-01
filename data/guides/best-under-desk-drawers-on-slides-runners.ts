@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NpfhkGCaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G11RC98X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G11RC98X",
     "description": "Cedilis Under Desk Drawer Organizer Slide Out is the top pick in this comparison. Crafted from robust high-carbon steel, this under-desk drawer is built to last and sturdy enough to reliably hold all your typical desk accessories like pens, pencils, notepads, and small tools. This 2-tier under table drawer feature a 3-cell organizer for tiny essentials plus a spacious a4-sized tray for books and notepads.\n\nSet next to VIVO Black Clamp-on 27 x 11 in Keyboard Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Durable & sturdy material",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DR7qY1naL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HFDJCSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HFDJCSL",
     "description": "VIVO Black Clamp-on 27 x 11 in Keyboard Tray is the premium option here, positioned above the rest on price. 5\" including clamps) x 11” under-desk keyboard tray holds your keyboard, mouse, and other small accessories below the desktop for added work space --patent pending--. Easily slide the tray in and out and enjoy ergonomic typing angles that relieve stress on your wrists and shoulders.\n\nCedilis Under Desk Drawer Organizer Slide Out is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Saves desk space",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411n64r8kAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCFZV2GP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCFZV2GP",
     "description": "AX WABER Keyboard Tray Under Desk Pull Out with Extra Sturdy Adjustable C Clamp is a strong alternative worth comparing directly against the top pick. Comfortable typing angles - easily slide the tray in and out and enjoy ergonomic typing angles that relieve stress on your wrists and shoulders. Easy installation - all necessary hardware and instructions are provided for assembly, and mounting your keyboard tray to the desk is an easy process with the adjustable clamps.\n\nSet next to Cedilis Under Desk Drawer Organizer Slide Out, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Comfortable typing angles - easily slide the tray",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51frZ6eM4pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS34Q297?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS34Q297",
     "description": "TooCust 2 Pack Under Desk Storage Drawers Slide Out-Drill-On is a strong alternative worth comparing directly against the top pick. Self-adhesive or drilling assembly under desk drawer slide out - screws included! 2 Pack clear under desk drawers of different sizes.\n\nCedilis Under Desk Drawer Organizer Slide Out lands in a similar spot overall, but the deciding factor between the two is special phone storage space, large enough for all phones from 4\" to 7\".\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Self-adhesive or drilling assembly under desk drawer slide out - screws included",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DlHl6bvbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPT4213X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPT4213X",
     "description": "SRJZMLY Under Desk Drawer Organizer No Drill Metal Under Desk Storage Drawer is a strong alternative worth comparing directly against the top pick. Stop worrying about drills ruining your desk or sticky residues that won't come off.\n\nSide by side with Cedilis Under Desk Drawer Organizer Slide Out, the real difference worth noting is simply tighten the padded clamps onto the edge of your desk for a rock-solid fit.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Stop worrying about drills ruining your desk or sticky residues that won't come off",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UeDnFewoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMB5RGJC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMB5RGJC",
     "description": "SVNNELP Under Desk Table Drawer Storage Organizer Slide Out is the best-value option in this roundup, priced lowest without a real capability gap. 3 inches, which is enough to keep your small items in order. This under desk storage drawers is suitable for dormitory/office/home/kitchen.\n\nCedilis Under Desk Drawer Organizer Slide Out is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Large capacity",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511VoBIjCnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNKSDXFG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNKSDXFG",
     "description": "SVNNELP Under Desk Table Drawer Storage Organizer, 2 Pack Large & Medium Slide is a strong alternative worth comparing directly against the top pick. 7 inches, which is enough to keep your small items in order. This under desk storage drawers is suitable for dormitory/office/home/kitchen.\n\nSet next to Cedilis Under Desk Drawer Organizer Slide Out, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Reliable quality material",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61YapOsBIYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7MKZVW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7MKZVW7",
     "description": "2Pcs Under Desk Storage Drawers Slide Out, Large& Medium is a strong alternative worth comparing directly against the top pick. Clear under desk drawer slide out 2 pack: the slide-out under desk drawers can be safely installed under your desk, making your desktop more neat and clean., except for tables with framed bottoms.\n\nWeighing this against Cedilis Under Desk Drawer Organizer Slide Out, the strong self-adhesive tapes stick onto clean surfaces firmly and will not drop off ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Clear under desk drawer slide out 2 pack",

@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tIxhZQouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH",
     "description": "This clock has two USB charging ports built in, based on the listing, letting you charge a phone and a second device without a separate charger cluttering the desk. Its primary power source is mains power with battery backup, the USB ports exist purely for charging your own devices, not for powering the clock itself.\n\nTwo USB ports reduce desk cable clutter. On price, it comes in below DreamSky Large Digital Clock with Date and Day of Week for Seniors on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "2 USB charging ports for your devices",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41p9+8vk2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4LZVF5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4LZVF5B",
     "description": "DreamSky includes a single USB charging port on this large-display clock, based on the listing, useful for topping off a phone overnight or during a work session without a dedicated charger nearby. As with the JALL pick, the clock's own power comes from its primary source, the USB port is a charging convenience, not the clock's power supply.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "1 USB charging port for your devices",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61WfW0WLsqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG",
     "description": "Marbrasse 6 Tier Paper Organizer Letter Tray is our overall pick in this lineup. Unique portable handle design which makes the paper sorter organizer very convenient to move and place where you need it! 6-Tier layered design and large capacity make the paper organizer become an ideal choice for managing all kinds of letter-size letters, paper, books, bills, etc.\n\nAgainst Shanshanshop 4 Pieces Turn in Trays for Classroom, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "New upgrade design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510k76UJWvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZXD2L8K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZXD2L8K",
     "description": "Shanshanshop 4 Pieces Turn in Trays for Classroom is a strong alternative worth comparing directly against the top pick. The turn in trays classroom set includes 4pcs designed specifically to streamline paper submission and organization in both classroom and office environments. Made from high-quality, sturdy plastic, our turn in trays are built to withstand daily use, ensuring longevity and reliability for all your classroom needs.\n\nAgainst Marbrasse 6 Tier Paper Organizer Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Efficient organization",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516X+ZQ5NNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C74TRFG6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C74TRFG6",
     "description": "25\" is a strong alternative worth comparing directly against the top pick. These durable plastic storage baskets in bulk are great for organizing school supplies and papers in the classroom.\n\nAgainst Marbrasse 6 Tier Paper Organizer Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "These durable plastic storage baskets in bulk",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is the best-value option in this roundup, priced lowest without a real capability gap. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nMarbrasse 6 Tier Paper Organizer Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5 tier letter tray with handle pull out trays",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416gIoISqVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT16Y1D4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT16Y1D4",
     "description": "ShineMe Plastic Paper Trays for Classroom is the priciest pick in this lineup. 6in which suit for standard a4 papers to lay flat without curling. You will receive 6 pack plastic book bins in different colors for better identification.\n\nMarbrasse 6 Tier Paper Organizer Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "A4 paper lay flat size",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51SftaujzqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7N2DDRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7N2DDRT",
     "description": "4E's Novelty 6 Colorful Plastic Trays for Teachers is a strong alternative worth comparing directly against the top pick. You'll receive 6 stackable letter trays in a range of vibrant primary colors - red, orange, yellow, green, blue, and purple. The durable plastic trays can be neatly stacked for compact storage and easy access.\n\nAgainst Marbrasse 6 Tier Paper Organizer Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "You'll receive 6 stackable letter trays in a range of vibrant primary colors - red",

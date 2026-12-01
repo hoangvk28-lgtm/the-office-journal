@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1447",
     "imageUrl": "https://m.media-amazon.com/images/I/41uKp7JP60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W",
     "description": "A full 6-foot carbon steel cable, the longest length in this comparison alongside a handful of other picks, giving genuine reach to anchor points that aren't right next to your desk, a floor-mounted bracket a few feet away, for example, rather than only a nearby table leg. The cable is independently tested for torque and pull resistance rather than just rated cut-resistant on the packaging alone.\n\nFull 6-foot reach, among the longest cables in this comparison. On price, it comes in below Kensington T-Bar Standard Keyed Lock for Laptops, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Bulkier to coil for travel than the shorter picks here.",
     "specs": [
       "6 ft carbon steel cable, plastic sheath",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "338",
     "imageUrl": "https://m.media-amazon.com/images/I/31s5DAKG6ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14",
     "description": "The same 6-foot carbon steel cable length as the combination version above, but paired with a special hinge at the cable-to-head junction specifically engineered to eliminate the awkward locking angle that a rigid cable-to-head connection forces on a crowded desk. In practice this means less strain on the cable itself over repeated use, since it isn't being bent at a fixed sharp angle every time you lock up.\n\nOn the other side, Keyed, no combination backup if both keys are lost.",
     "specs": [
       "6 ft carbon steel cable, hinged cable-to-head junction",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "777",
     "imageUrl": "https://m.media-amazon.com/images/I/318e9NPLaXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8",
     "description": "The same 6-foot cut-resistant carbon steel cable length and independent torque/pull testing as the Standard-slot Kensington picks, built instead for the Wedge slot on 2016-and-newer Dell and Alienware laptops. The cable itself is materially identical across Kensington's Standard and Wedge product lines, the differentiation happens entirely at the lock head.\n\nOn the other side, No keyed version in this comparison for Wedge-slot owners.",
     "specs": [
       "6 ft cut-resistant carbon steel cable",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "160",
     "imageUrl": "https://m.media-amazon.com/images/I/217MYhLbLfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRKGFGQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRKGFGQC",
     "description": "A 5-foot carbon steel cable, shorter than the 6-foot Standard and Wedge picks above, but with a rotating anchor that turns up to 90 degrees independent of the 360-degree pivoting lock head, giving more effective flexibility for a given length than a purely straight, non-rotating cable would. An anti-shearing plastic sleeve on the cable protects the desk or table surface at the anchor point.\n\nThe real tradeoff against that pick: 5 ft length is shorter than the Standard and Wedge picks in this comparison.\n\nOn the other side, Nano slot only, a narrower compatibility pool.",
     "specs": [
       "5 ft carbon steel cable, anti-shearing plastic sleeve",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "56",
     "imageUrl": "https://m.media-amazon.com/images/I/21wh6b9wJwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L",
     "description": "The same 5-foot anti-shearing cable and 360-degree head pivot, 90-degree cable rotation design as the Nano-slot pick above, but built for the more common Standard slot at the lowest price of any Kensington cable in this comparison. A one-handed slider attachment lets you lock the cable to the laptop without needing a second free hand to hold the head steady.\n\nOn the other side, 5 ft length is shorter than the top Standard-slot pick.",
     "specs": [
       "5 ft anti-shearing carbon steel cable",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "273",
     "imageUrl": "https://m.media-amazon.com/images/I/31aTmwV+A2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK",
     "description": "A 6-foot carbon steel cable with a plastic sheath, matching the length of the top Standard-slot picks despite being built for the narrower Nano slot, which is a genuine differentiator among the Nano-compatible cables in this comparison, most of which top out at 5 feet. Kensington states this cable delivers the same cut and theft resistance tier as its thicker Standard-slot cables despite the slimmer Nano-compatible head.\n\nOn the other side, Priced above the shorter Nano-slot alternative.",
     "specs": [
       "6 ft carbon steel cable, plastic sheath, Nano slot",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "164",
     "imageUrl": "https://m.media-amazon.com/images/I/31gawjeeBDS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW",
     "description": "A 6-foot carbon steel cable paired with interchangeable Standard, Nano, and Wedge lock-head tips, which means this is the one cable in this comparison that keeps its full length advantage no matter which of the three main slot standards your laptop uses. The tips are tethered to the lock body so you always have the right one on hand without hunting through a drawer.\n\nThe real tradeoff against that pick: Doesn't help slotless laptops like most MacBook Air models.\n\nOn the other side, Slightly more setup than a dedicated single-tip lock.",
     "specs": [
       "6 ft carbon steel cable across all three slot tips",
@@ -382,7 +382,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "40",
     "imageUrl": "https://m.media-amazon.com/images/I/51Zj2IkuZ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F388FSN3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F388FSN3",
     "description": "56 feet, this is the longest cable in this entire comparison, and it locks to the MacBook Pro 14/16-inch (2021-2024) bottom-side vent slot rather than a Kensington-style security slot, since MacBook Pro has no built-in lock slot either. A rotatable lock housing and the extra half-foot of cable length make it noticeably easier to route around a shared desk or tight coworking space than the 6-foot Kensington cables above.\n\nOn the other side, Keyed only, no combination version in this listing.",
     "specs": [
       "6.56 ft cut-resistant steel cable, longest in this comparison",

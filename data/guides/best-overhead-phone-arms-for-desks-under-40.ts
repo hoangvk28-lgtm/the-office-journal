@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515BergNltL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKYS81T4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKYS81T4",
     "description": "Even against pricier picks in this wider $40 tier, LISEN's steel body and per-joint tension knobs remain the strongest phone-specific option for less than half the price of the magic-arm rigs further down this list.\n\nThe tradeoff against those magic arm picks is load capacity and versatility: LISEN is built and tested around typical phone weights only, not the small cameras, ring lights, or microphones a true magic arm can also support.\n\nBest for buyers who only need to mount a phone and don't need the extra load capacity or accessory versatility a camera-style magic arm provides.",
     "specs": [
       "Steel body, bi-directional adjustable base",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HD++Czq5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9N41MCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9N41MCS",
     "description": "4 inch model, using a nylon-braided wrap over an aluminum alloy core plus a 360-degree ball swivel joint at the phone clamp for small angle adjustments without re-bending the whole arm.\n\nAgainst the LISEN pick above, you're paying $5 more specifically for that extra reach and the ball-swivel joint's finer angle control, still within phone-specific gooseneck territory rather than crossing into magic-arm rig territory.\n\nBest for buyers who specifically need extra reach, mounting from a bed frame or desk edge to a position well overhead, and who want fine angle adjustment without rebending the entire arm.",
     "specs": [
       "38\" overall length, nylon-braided arm",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Gvf-8IhNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXPJZ93B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXPJZ93B",
     "description": "This is the only pick in this comparison that bundles a 10 inch ring light with 3 color modes and 10 brightness levels (30 total combinations) directly onto the overhead arm, aimed specifically at video creators doing cooking tutorials, craft demos, or livestreams who need even lighting on top of a stable overhead mount.\n\nBest for content creators specifically who need overhead lighting and phone mounting combined into one purchase rather than buying a ring light and an arm separately.",
     "specs": [
       "10\" ring light, 30 color/brightness combos",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419C11rQcXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5YJ42CX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5YJ42CX",
     "description": "SMALLRIG is a genuine camera-gear magic arm rather than a phone-specific gooseneck, rated for a stated 600g (21oz) load capacity, well beyond what any phone weighs, with double-ball clamps at each joint for independent angle adjustment rather than one continuous bend.\n\nAgainst the phone-only Lamicall and LISEN picks, SMALLRIG uses a standard 1/4\"-20 mounting interface, meaning it can hold a small camera, microphone, or light in addition to the included phone clamp, a genuine versatility upgrade if you shoot with more than just a phone.\n\nBest for buyers who want a mounting arm that can also hold a small camera, light, or microphone later, not just a phone, and who value the stated 21oz load rating over a phone-specific arm with no stated capacity.",
     "specs": [
       "600g (21oz) rated load capacity",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jBgnNJK5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN1C9RH2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN1C9RH2",
     "description": "2 inch phone clamp range, positioning this as a shared mounting point for switching between a phone and an action camera on the same desk setup.\n\nAgainst the SMALLRIG pick at nearly the same price, NEEWER adds anti-twist pins at each mounting interface specifically to prevent the arm from rotating unexpectedly under a mounted device's weight, a stability detail SMALLRIG doesn't call out as explicitly.\n\nBest for buyers who switch between a phone and an action camera on the same overhead mount and want a documented anti-twist connection at each joint.",
     "specs": [
       "Anti-twist pin at each mounting interface",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-9l0KA5YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S9JXQP2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S9JXQP2",
     "description": "Carried forward from the lower price tier, this remains a solid entry point in the wider $40 comparison: an aluminum-magnesium alloy core built explicitly to resist the sagging cheaper gooseneck arms develop, at less than the price of any magic-arm-style pick here.\n\nAgainst the pricier magic arm picks, this stays purely phone-specific with no stated load capacity for other accessories, but that's exactly the tradeoff for buyers who only need overhead phone mounting and nothing more.\n\nBest for buyers who want a proven, sag-resistant core material without paying for magic-arm versatility they won't use.",
     "specs": [
       "Aluminum-magnesium alloy core, 33.4\" arm",

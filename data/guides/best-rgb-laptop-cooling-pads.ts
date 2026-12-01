@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "This pad leads with genuine cooling engineering, an airtight pressure chamber and a 140mm fan up to 3000 RPM, with Razer Chroma RGB lighting layered on as a remappable button function rather than the main selling point. Because it integrates with the wider Razer Chroma ecosystem via Razer Synapse, the lighting can sync with other Chroma peripherals if you already own them.\n\nRGB integrates with the broader Razer Chroma ecosystem. On price, it's actually priced above llano V12 Gaming Laptop Cooling Pad Laptop Cooler, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, RGB and smart control both add to the pad's power draw.",
     "specs": [
       "Razer Chroma RGB via remappable buttons",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "A configured memory function means your lighting choice persists across power cycles instead of resetting.\n\nOn the other side, RGB modes are simpler than software-controlled competitors.",
     "specs": [
       "10 RGB modes, 4 color options, touch-mute control",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41T7TwXodLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5X1248D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5X1248D",
     "description": "This pad's 10 RGB modes come with a memory function and an LCD screen for controlling both fan speed and lighting directly, no separate app or software required. Six fans running 1700 to 2400 RPM handle the actual cooling job, rated at 18dB, quieter than most RGB competitors here.\n\nOn the other side, No smartphone app for remote lighting control.",
     "specs": [
       "10 RGB modes with memory, LCD control panel",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZrDMg95uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMT1ZL5P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMT1ZL5P",
     "description": "This pad offers 10 vivid RGB lighting modes alongside a fan speed range of 600 to 2800 RPM, giving you a wide window to balance cooling power against noise before even touching the lighting. A built-in phone holder keeps notifications visible, a practical extra layered on top of the RGB styling.\n\nThe real tradeoff against that pick: Hub ports are data-only, not for charging devices.\n\nOn the other side, No stated DB rating to compare noise directly against competitors.",
     "specs": [
       "10 RGB lighting modes",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41xCxkMFWpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7VQCCG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7VQCCG9",
     "description": "this is the most affordable RGB pad in this guide, with 13 fans (3 large plus 10 small) and 10 RGB modes that auto-save your last setting via memory function. An LCD screen shows cooling status directly so you're not guessing at fan speed behind the lighting.",
     "specs": [
       "10 RGB modes with memory, one-touch control",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MNLZRfO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1",
     "description": "Six transparent RGB fans double as both cooling and lighting elements here, with seven RGB light modes controlled through touch buttons alongside an LCD readout for fan speed. The transparent fan housings let the lighting show through more visibly than opaque fan designs.\n\nOn the other side, Fewer RGB modes than some competitors here.",
     "specs": [
       "7 RGB light modes, transparent fan housings",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/418xcU95Z9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN434Q85?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN434Q85",
     "description": "This is a smaller, foldable RGB pad built around just 2 fans with 3-speed adjustable cooling, a lighter footprint than the multi-fan RGB picks above. The aluminum alloy build adds some genuine conductive cooling on top of the fans, a rare combination of metal construction and RGB in this category.\n\n3 Inch with 6 RGB Fans. The real tradeoff against that pick: Only 2 fans, less airflow than multi-fan picks in this guide.\n\nOn the other side, Fewer stated RGB modes than software-driven competitors.",
     "specs": [
       "RGB lighting, 3-speed adjustable cooling",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41famjBML2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449",
     "description": "Nine fans across top and bottom vents give this pad broad coverage, paired with 10 RGB light modes controlled by a simple press-and-hold button rather than software. The LCD readout shows current fan speed directly, useful for judging actual cooling status independent of how the lighting looks.",
     "specs": [
       "10 RGB light modes, press-and-hold control",

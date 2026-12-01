@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,226 Amazon ratings",
     "reviews": "1,226 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rW4JApydL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P3YVH3X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P3YVH3X",
     "description": "5x14) ADF path support isn't explicitly confirmed for the full batch feeder here, verify with Epson before assuming standard-speed batch scanning of legal-size documents.\n\nRemember: this scanner does not redact sensitive information, and any 'Bates numbering' capability for your workflow comes from separate legal document management software, not this hardware.\n\nThe standout detail is that TWAIN driver compatible with legal DMS software (verify ISIS separately). Balancing that out, legal-size batch ADF path speed not explicitly confirmed.",
     "specs": [
       "50-sheet ADF, duplex",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 991 Amazon ratings",
     "reviews": "991 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41LZ7HiXsPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWGTB3S3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWGTB3S3",
     "description": "A 100-sheet feeder at up to 45 ppm, well-suited to a busier firm's document intake volume. Wired USB avoids wireless dropout risk during large litigation-support batch sessions.\n\nSame critical caveats as every pick here: no built-in redaction, and Bates numbering (if your DMS supports it) is a software feature applied after scanning, not something this hardware does natively.\n\nWired USB avoids wireless reliability risk.",
     "specs": [
       "100-sheet feeder, up to 45 ppm",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,004 Amazon ratings",
     "reviews": "1,004 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ty0waBx4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P3ZT5WH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P3ZT5WH",
     "description": "Wireless connectivity built in, useful for a firm layout where running USB cables to every attorney's desk isn't practical. If scanning privileged documents over Wi-Fi, verify an actual encryption standard with the manufacturer rather than relying on generic 'secure scanning' language.\n\nSearchable PDF OCR is included, useful for e-discovery workflows, though PDF/An archival compliance for retention rules isn't confirmed.\n\nSearchable PDF OCR aids e-discovery workflows. Both are worth keeping in mind before deciding.",
     "specs": [
       "Wireless + USB duplex desktop scanner",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,768 Amazon ratings",
     "reviews": "1,768 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yWYf2uT0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK",
     "description": "A compact ADF-hopper scanner suited to a smaller firm or solo attorney's desk, with standalone scan-to-cloud filing. As with any wireless scanning of privileged documents, verify actual encryption standards rather than assuming 'secure' marketing language covers it.\n\nSame redaction and Bates numbering caveats apply: neither is a hardware feature of this scanner.",
     "specs": [
       "Compact ADF hopper, 30ppm duplex",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 37 Amazon ratings",
     "reviews": "37 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41d2vOL+ThL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJWWZ77J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJWWZ77J",
     "description": "Direct cloud service scanning without needing a dedicated network folder, a real setup-simplicity win for a smaller practice managing its own document workflow. Duplex scanning and easy setup round out an office-focused design.\n\nSame critical legal caveats apply: no built-in redaction, no confirmed encryption standard for privileged document transmission, verify both separately for your specific compliance needs.\n\nThat said, smallest review count in this guide.",
     "specs": [
       "Direct cloud service scanning",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 442 Amazon ratings",
     "reviews": "442 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418QNsyyrDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FPQZ6H8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FPQZ6H8",
     "description": "A genuine office-class Canon scanner suited to a law firm's document volume, with bundled OCR for basic searchable-PDF creation useful in discovery document review. A reasonable alternative if you prefer Canon's line specifically.\n\nAs with every pick here, redaction, Bates numbering, and chain-of-custody metadata are software features you'll need to source separately, not scanner hardware capabilities.",
     "specs": [
       "Office-class duplex ADF scanner",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 2,338 Amazon ratings",
     "reviews": "2,338 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/218Q14ube6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B",
     "description": "Portable with a real 20-sheet ADF hopper, useful for an attorney who needs to digitize documents at a client site or off-site deposition location. Explicit 500 scans/day rating helps plan realistic document-review session volume.\n\nSame legal-specific caveats apply, no redaction, and no chain-of-custody metadata confirmed for this consumer-tier device.\n\nExplicit daily volume disclosure for planning.",
     "specs": [
       "20-sheet ADF hopper, duplex",
@@ -399,7 +399,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 350 Amazon ratings",
     "reviews": "350 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31j5kwbaiFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWNTNGN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWNTNGN5",
     "description": "Explicit plug-and-scan capability with no software installation required, useful for a legal office without dedicated IT support managing driver installs across multiple attorney and paralegal workstations. Auto document feeder and duplex scanning round out the design.\n\nSame legal-compliance caveats apply as every pick in this guide, verify redaction and encryption needs through separate specialized software.\n\nThe standout detail is that auto document feeder with duplex. Balancing that out, smaller review count than the Epson/ScanSnap picks.",
     "specs": [
       "Plug-and-scan, no software installation required",

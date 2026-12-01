@@ -172,7 +172,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 283 Amazon ratings",
     "reviews": "283 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41R2pqpQJxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5LNYTR7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5LNYTR7",
     "description": "Explicitly advertised energy monitoring alongside 6 individually controlled outlets, useful for identifying which specific device drives your energy costs rather than just a whole-strip total. Matter compatible for broad smart home integration.\n\nExplicit energy monitoring feature disclosed. On price, it's actually priced above kasa smart Plug Power Strip KP303, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify per-outlet vs.",
     "specs": [
       "Energy monitoring, 6 individually controlled outlets",
@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 16,442 Amazon ratings",
     "reviews": "16,442 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EOcD4mKhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083JKSSR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083JKSSR5",
     "description": "Works with Alexa and Google Home without a separate hub.\n\nOn the other side, No Matter compatibility confirmed.",
     "specs": [
       "3 individually controlled smart outlets",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 631 Amazon ratings",
     "reviews": "631 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31XSIHgsrBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C453CLSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C453CLSY",
     "description": "6 individually controlled outlets from Amazon's own smart home ecosystem, tight Alexa integration if that's your primary smart home platform. Includes a USB-C port among 3 total USB ports.\n\nOn the other side, Energy monitoring specifics not explicitly disclosed.",
     "specs": [
       "6 individually controlled outlets",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 621 Amazon ratings",
     "reviews": "621 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pcjVZGZoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYGSFFFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYGSFFFW",
     "description": "Works across Apple HomeKit, Alexa, and Google Home simultaneously, broad compatibility for households with mixed smart home ecosystems. 3 individual smart outlets with 18W fast USB-C charging.\n\nOn the other side, Fewer outlets than larger smart strips.",
     "specs": [
       "3 individual smart outlets",
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,864 Amazon ratings",
     "reviews": "1,864 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41YbTChnPVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5G6MDQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5G6MDQ6",
     "description": "A useful mix of 4 smart-controlled and 4 always-on outlets, appropriate if you want monitoring insight on some devices while keeping critical equipment always powered without accidental app-triggered shutoff. Works with Alexa and Google Home.\n\nOn the other side, Verify per-outlet vs.",
     "specs": [
       "4 smart outlets, 4 always-on outlets",

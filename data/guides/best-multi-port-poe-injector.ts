@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412m832tgvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B015S8397E?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B015S8397E",
     "description": "Its full Gigabit speed across all 4 ports avoids the throughput bottleneck a Fast Ethernet-only multi-port unit would introduce.\n\nCompared to the 8-port pick below, this one suits a smaller installation, like a single office or small retail location with just a handful of cameras or phones, without paying for unused port capacity.\n\nBest for buyers with 4 or fewer devices needing PoE who want Gigabit speed without paying for a larger port count.",
     "specs": [
       "4 ports, 48V 48W total budget",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ouNRuflfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0086SQDMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0086SQDMM",
     "description": "Its included power supply is bundled into the price, unlike some larger units in this comparison that separate the two costs.\n\nCompared to the 4-port pick above, this one doubles the port count for just $7 more, a strong value if you're at or near 8 devices, though it steps down to 10/100Mbps rather than full Gigabit.\n\nBest for buyers with up to 8 devices who want the best port-count-to-price ratio in this comparison.",
     "specs": [
       "8 ports, 48V 60W total budget",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fdqpceM-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00ENUHQEQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00ENUHQEQ",
     "description": "This injector's listing specifically states 12 Gigabit data-in ports paired with 12 Gigabit PoE data-out ports and transparent VLAN passthrough, sharing an included UL-approved 48V 120W power supply. Its Mode An or Mode B compatibility, with other power supply bundles available from the same manufacturer, offers more flexibility for matching different device requirements.\n\nCompared to the 24-port pick below, this one suits a mid-size deployment, like a single-floor office or a mid-size retail location, at roughly 60% of the larger unit's price.\n\nBest for buyers with up to 12 devices in a mid-size installation who need Gigabit speed and VLAN passthrough.",
     "specs": [
       "12 ports, 48V 120W total budget",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KZpU9e1vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081595YV3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081595YV3",
     "description": "This injector's listing specifically states two included 56V 120W power supplies for a combined 240W total budget across 24 Gigabit ports, letting you power up to 24 IP cameras, phones, or access points from a single rack-mounted unit rather than a dedicated PoE switch. Its rack-mount form factor is built specifically for a server closet or equipment rack installation.\n\nCompared to the 12-port pick above, this one doubles the port count for roughly 70% more cost, a reasonable scaling ratio for a large deployment like a full office floor or a large retail location.\n\nBest for buyers with up to 24 devices in a large installation who want to avoid the cost of a full 24-port PoE switch.",
     "specs": [
       "24 ports, 56V 240W total budget",

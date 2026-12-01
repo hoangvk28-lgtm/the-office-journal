@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417lcWdbsNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRP9VST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRP9VST",
     "description": "KTC 32 Inch 280Hz 240Hz Curved Gaming Monitor is the top pick in this comparison. 5 inch curved gaming monitor features a native 240hz refresh rate and up to 280hz. Curved monitor enhance immersion during gaming and video streaming.\n\n5in FHD 1920x1080 Curved 240Hz Gaming Monitor ED320Q W0biip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ktc 31.5 inch curved gaming monitor features a native 240hz refresh rate and up to 280hz",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OfVuWST8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5BDR7YJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5BDR7YJ",
     "description": "5in FHD 1920x1080 Curved 240Hz Gaming Monitor ED320Q W0biip is a strong alternative worth comparing directly against the top pick. 5\" curved display with full HD (1920 x 1080) resolution offers the sharpest picture quality and provides a well suited picture with a broader view. Say “goodbye” to stuttering and tearing.\n\nThe gap between this and KTC 32 Inch 280Hz 240Hz Curved Gaming Monitor isn't in the essentials, it shows up in the 240hz refresh rate speeds up the frames per second to deliver ultra-smooth 2D scenes.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Vibrant images",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LnKZhJNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH",
     "description": "SANSUI 32 Inch Curved 240Hz Gaming Monitor High Refresh Rate is the premium option here, positioned above the rest on price. 32 Inch curved 1500r gaming monitor, 240hz high refresh rate for gameplay. 240Hz refresh rate, full HD 1920*1080p resolution, 1ms mprt response time, built-in freesync technology, anti-flicker, low blue light.\n\n4 up to 240hz, earphone jack, no speakers built-in, a detail worth checking closely before choosing between this and KTC 32 Inch 280Hz 240Hz Curved Gaming Monitor.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32 Inch curved 1500r gaming monitor",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510-5I+b24L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP95S9XK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP95S9XK",
     "description": "Amzfast 27 inch 240Hz Curved Monitor is a strong alternative worth comparing directly against the top pick. 27'' 240Hz fhd 1080p gaming monitor for gameplay. Built-in two upgraded 2w speakers, compared with the speakers on the market, the sound quality has been upgraded and the sound experience is better.\n\n7 Million colors (8-bit), 130% srgb, HDR 10,300 nits brightness and 4000:1 contrast ratio.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27'' 240Hz fhd 1080p gaming monitor for gameplay",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G4MW-AEML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2T7QWQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2T7QWQN",
     "description": "SANSUI 27 Inch Curved 240Hz Gaming Monitor FHD 1080P is a strong alternative worth comparing directly against the top pick. 27” 240Hz 1500r curved fhd 1080p gaming monitor for game play. Up to 240hz high refresh rate, more immersive 1500r curvature, freesync, mprt 1ms response time, black level adjustment (shadow booster), game modes preset, crosshair.\n\nKTC 32 Inch 280Hz 240Hz Curved Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27” 240Hz 1500r curved fhd 1080p gaming monitor for game play",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413An7mLv8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5MGRZLY",
     "description": "Sceptre Curved 34-inch Prime Gaming Monitor 3440 x 1440 up to 240Hz 1500R is a strong alternative worth comparing directly against the top pick. Seamlessly link your devices to our two HDMI ports and two displayport providing up to 240hz refresh rate, ensuring not only versatile connectivity but also a buttery-smooth visual experience for both work and play. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free.\n\nProtect your eyes and enhance your comfort with blue-light shift technology, a detail worth checking closely before choosing between this and KTC 32 Inch 280Hz 240Hz Curved Gaming Monitor.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Seamless connectivity & performance",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Tdee5hSXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHLRXJ1W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHLRXJ1W",
     "description": "SNC-289 Low Noise Carton Sealing Packaging Tape Dispenser with Safety Blade is our overall pick in this lineup. Safety blade cover protects you from any injuries while the device is not in use.\n\n6 YDs Heavy Duty Packing Tape with Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Patented mousetrap low-noise operation",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ozlL5DakL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGZNL6PC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGZNL6PC",
     "description": "6 YDs Heavy Duty Packing Tape with Dispenser is the best-value option in this roundup, priced lowest without a real capability gap. Made of thick and strong bopp material, the clear tape roll with high-tensile strength unwinds easily and smoothly without silvering or splitting. Cristal clear packing tape gives your package a neat and professional look and allows you to read the barcodes or other information on the boxes.\n\nSet next to SNC-289 Low Noise Carton Sealing Packaging Tape Dispenser with Safety Blade, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Strong & durable bond for securely sealed",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-NPAGoR0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08VS5QCZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08VS5QCZP",
     "description": "Excell RTS-82891 Low Noise Tape Dispenser is a strong alternative worth comparing directly against the top pick. Special construction design reduces the noise. For shipping, mailing, storing, wall taping, carton sealing, our tape dispenser make your packaging easier.\n\nWeighing this against SNC-289 Low Noise Carton Sealing Packaging Tape Dispenser with Safety Blade, we're so confident about the quality of our products ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Special construction design reduces the noise",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CagoP8amL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004MPRLEM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004MPRLEM",
     "description": "3M Scotch Low Noise Tape Dispenser H153 is the priciest pick in this lineup. Making it usable in noise sensitive places. Allows for easy one-hand operation.\n\nThe gap between this and SNC-289 Low Noise Carton Sealing Packaging Tape Dispenser with Safety Blade isn't in the essentials, it shows up in with rolls up to 3-inches (72 mm) wide.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Operates smoothly and quietly",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RqPKV+jGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PK99NR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PK99NR8",
     "description": "Amazon Basics Packaging Tape Dispenser Gun is a strong alternative worth comparing directly against the top pick. Professional-quality hand-held packing tape dispenser with ergonomic handle. 88-inch tape with 3-inch inner paper core.\n\nAdjustable brake knob controls tape tension and delivery for efficient sealing and low-waste, a detail worth checking closely before choosing between this and SNC-289 Low Noise Carton Sealing Packaging Tape Dispenser with Safety Blade.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Professional-quality hand-held packing tape dispenser with ergonomic handle",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eNAlzEvlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4S71YZM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4S71YZM",
     "description": "LDS Industry 2 Pcs Rapid-Replace Packing Tape Dispenser Guns with Extra Blade is a strong alternative worth comparing directly against the top pick. Low noise design, for use in noise-sensitive environments. The well suited, professional solution for quick and easy packing and sealing of boxes, packages, cartons or wall taping before painting.\n\n2 Tape guns + 2 extra free blades: extra sharp and durable stainless steel blade is included, which is the main thing that distinguishes this pick from SNC-289 Low Noise Carton Sealing Packaging Tape Dispenser with Safety Blade.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Adaptive tape dispenser gun",

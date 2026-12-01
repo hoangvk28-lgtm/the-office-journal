@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wvdzgA0dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HNCGK49?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HNCGK49",
     "description": "12 Pack Breakaway Lanyards with ID Badge Holder& Breakaway Clasp Neck Strap is the top pick in this comparison. The lanyards are made of good polyester material with transparent waterproof PVC badge holder.\n\nSet next to DELSWIN Heavy Duty Retractable Lanyard, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Strap width",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vP6NjkqjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MFCSKZ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MFCSKZ1",
     "description": "DELSWIN Heavy Duty Retractable Lanyard is a strong alternative worth comparing directly against the top pick. To be a good retractable lanyard, a strong pull cord is particularly important! With delswin retractable keychain, you’ll never have to fumble through your pockets for what you need!\n\nWeighing this against 12 Pack Breakaway Lanyards with ID Badge Holder& Breakaway Clasp Neck Strap, it accommodates 2 standard credit cards sized 3-3/8 h by 2-1/8 w inch vertical id badges ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Non-breakable cord",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DJRH1O3XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082WVZK3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082WVZK3S",
     "description": "Retractable Breakaway Lanyard with ID Badge Holder is a strong alternative worth comparing directly against the top pick. 2-In-1 safety clasp breakaway lanyard and badge reel with waterproof id holder. Display id badge well suited height, also allow for adjustment and disassembly.\n\nLightweight, breathable, and comfortable to wear, a detail worth checking closely before choosing between this and 12 Pack Breakaway Lanyards with ID Badge Holder& Breakaway Clasp Neck Strap.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "2-In-1 safety clasp breakaway lanyard and badge reel with waterproof id holder",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qnjATweAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYDPPQ8R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYDPPQ8R",
     "description": "3 Pack Breakaway Lanyards for ID Badges Black Lanyard Retractable Reel is the best-value option in this roundup, priced lowest without a real capability gap. Black badge lanyard adopts breakaway design. 5 inches, and you can easily scan your id card or card without getting close to the scanner.\n\nBreakaway lanyard adopts hook and badge reel design, a detail worth checking closely before choosing between this and 12 Pack Breakaway Lanyards with ID Badge Holder& Breakaway Clasp Neck Strap.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Black badge lanyard adopts breakaway design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fePSjzF6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D93PJVQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D93PJVQN",
     "description": "LIUGX Badge Holder with Breakaway Lanyard is a strong alternative worth comparing directly against the top pick. 6 Card slots: the patented internal metal spring system holds 1-6 standard-sized cards securely in place, ensuring that your cards will not fall out no matter how much you move. Our lanyards are capable of one-click detachment, so you can instantly use your badge for a quick scan and then effortlessly reattach it.\n\n12 Pack Breakaway Lanyards with ID Badge Holder& Breakaway Clasp Neck Strap is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Unique design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SRU2aCkkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4VCJCWC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4VCJCWC",
     "description": "Oaridey ID Badge Holder with Lanyard is a strong alternative worth comparing directly against the top pick. Complete 2-in-1 set: the stylish oaridey carbon fiber id badge holder with lanyard combines a breakaway safety lanyard and a durable card holder. This id card holder features embedded silicone grains that grip the card sides and an internal metal spring that locks the card itself in place.\n\nSet next to 12 Pack Breakaway Lanyards with ID Badge Holder& Breakaway Clasp Neck Strap, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Complete 2-in-1 set",

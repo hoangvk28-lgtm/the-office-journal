@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "23",
     "imageUrl": "https://m.media-amazon.com/images/I/41PL86m8b8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYJ96RQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYJ96RQ6",
     "description": "The only pick in this comparison that explicitly lists Dell among its stated compatible brands, alongside HP, Lenovo, Asus, LG, Acer and Samsung, at a confirmed 24 inch, 16:9 fit.\n\nExplicitly lists Dell among stated compatible brands. On price, it's actually priced above Peslv [2-Pack] 24 Inch Privacy Screen for Computer Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51LJJ4eL26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW",
     "description": "Doesn't name Dell specifically, but this is the most reviewed 24 inch 16:9 filter in our broader research, and Dell's most common 24 inch business monitors use this standard aspect ratio.\n\nOn the other side, Does not specifically name Dell, verify your model's dimensions directly.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51tNp24VKxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9LCQMFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9LCQMFW",
     "description": "On the other side, Does not specifically name Dell, verify your model's dimensions directly.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/516RiyvDVlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VX98475?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VX98475",
     "description": "The real tradeoff against that pick: Single unit only, buy two separately for a dual-monitor desk.\n\nOn the other side, Single unit only, buy two separately for a dual-monitor desk.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "938",
     "imageUrl": "https://m.media-amazon.com/images/I/31DjyuCBmWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP",
     "description": "For 27 inch Dell monitors, bundles genuine privacy with blue-light filtering at roughly two-thirds the price of the Peslv 27 inch pick.\n\nOn the other side, Does not specifically name Dell.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -318,7 +318,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/41k059xiB9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8",
     "description": "Some of Dell's smaller and older business monitors use a 16:10 aspect ratio rather than 16:9, and this pick is specifically sized for that ratio at 22 inches.\n\nOn the other side, Only fits 16:10 monitors, confirm your Dell model's exact aspect ratio first.",
     "specs": [
       "22 inch, 16:10 aspect ratio",
@@ -342,7 +342,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "370",
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW",
     "description": "The lowest price for a 24 inch 16:9 filter across our research, a reasonable choice if you're testing whether a privacy filter is worth it before buying a pricier option.\n\nThe real tradeoff against that pick: Single unit only.\n\nOn the other side, Does not specifically name Dell.",
     "specs": [
       "24 inch, 16:9 aspect ratio",

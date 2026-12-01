@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21eXLaTvX-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HL4GZF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HL4GZF9",
     "description": "Arturia MiniFuse USB Audio & MIDI Interface is the top pick in this comparison. 5-year warranty - from careful selection of components through to manufacture & testing, the minifuse range is engineered to last. Designed to make your sound happen - minifuse is a compact USB recording interface that lets you record your voice, your guitar, your synths, and everything in between!\n\nSide by side with the other picks in this comparison, the real difference worth noting is high-quality sound for well suited guitar or vocal take - whether you’re a guitarist, vocalist, or budding content creator, enjoy the sharpest sound quality with audio specs and easy-to-use features.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "5-year warranty - from careful selection",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21y1plqlnpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HL5WPP6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HL5WPP6",
     "description": "Arturia MiniFuse USB Audio & MIDI Interface is a strong alternative worth comparing directly against the top pick. 5-year warranty - from careful selection of components through to manufacture & testing, the minifuse range is engineered to last. Designed to make your sound happen - minifuse is a compact USB recording interface that lets you record your voice, your guitar, your synths, and everything in between!\n\nThe other picks in this comparison covers similar ground, though high-quality sound for well suited guitar or vocal take - whether you’re a guitarist, vocalist, or budding content creator, enjoy the sharpest sound quality with audio specs and easy-to-use features is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "5-year warranty - from careful selection",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Gtv+CfLDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HL4T36F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HL4T36F",
     "description": "Arturia MiniFuse USB Audio & MIDI Interface is a strong alternative worth comparing directly against the top pick. 5-year warranty - from careful selection of components through to manufacture & testing, the minifuse range is engineered to last. Designed to make your sound happen - minifuse is a compact USB recording interface that lets you record your voice, your guitar, your synths, and everything in between!\n\nWeighing this against the other picks in this comparison, high-quality sound for well suited guitar or vocal take - whether you’re a guitarist, vocalist, or budding content creator, enjoy the sharpest sound quality with audio specs and easy-to-use features ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "5-year warranty - from careful selection",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21hTziE6qwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHCNWTMZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHCNWTMZ",
     "description": "Arturia MiniFuse USB Audio & MIDI Interface is a strong alternative worth comparing directly against the top pick. 5-year warranty - from careful selection of components through to manufacture & testing, the minifuse range is engineered to last. Designed to make your sound happen - minifuse is a compact USB recording interface that lets you record your voice, your guitar, your synths, and everything in between!\n\nHigh-quality sound for well suited guitar or vocal take - whether you’re a guitarist, vocalist, or budding content creator, enjoy the sharpest sound quality with audio specs and easy-to-use features, a detail worth checking closely before choosing between this and the other picks in this comparison.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "5-year warranty - from careful selection",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ROdLiop5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD3WQLRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD3WQLRV",
     "description": "Arturia MiniFuse USB Audio & MIDI Interface is a strong alternative worth comparing directly against the top pick. This complete audio solution includes an interface, a microphone, headphones, an XLR cable, and premium recording software. Minifuse is a compact USB recording interface that lets you record your voice, your guitar, your synths, and everything in between!\n\nThe other picks in this comparison lands in a similar spot overall, but the deciding factor between the two is whether you’re a guitarist, vocalist, or budding content creator, enjoy crystal-clear audio and a seamless recording workflow that’ll deliver the goods, whatever your project.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Everything you need for audio creation",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31AtvRujmTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G51NM793?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G51NM793",
     "description": "Arturia MiniFuse USB Audio & MIDI Interface is a strong alternative worth comparing directly against the top pick. Capture, create, route audio between multiple devices and external hardware with ease. Do more with dual USB: record or playback with a mobile device, stream & record with dual USB, record instruments or mics, share audio between two computers, mix with headphones, and monitor speaker outputs.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Capture, create, stream",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bHimpcWBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CVNPFPR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CVNPFPR5",
     "description": "Arturia MiniFuse 1 USB-C Audio Interface Bundle w/XLR Cable is the most affordable pick here that still clears the capability floor for this category. Arturia minifuse 1 portable USB-C audio interface, white, along with a pig hog phm10 8mm XLR microphone cable and a liquid audio polishing cloth. The arturia minifuse 1 portable USB-C audio interface in black is your ideal companion for on-the-go music creation and recording, offering a compact and lightweight design.\n\nHeld up against Arturia MiniFuse USB Audio & MIDI Interface, both cover the basics equally well, what actually separates them is enjoy the highest sound quality with minifuse 1, featuring a 110db dynamic range and exceptional -129db equivalent input noise for studio-grade recordings.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Arturia minifuse 1 portable USB-C audio interface",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NMXDG3W1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD3TMJFT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD3TMJFT",
     "description": "Arturia MiniFuse USB Audio & MIDI Interface is the priciest pick in this lineup. Recording starter pack with 2-in/2-out minifuse 2 audio/MIDI recording interface.\n\nSet next to the other picks in this comparison, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Recording starter pack with 2-in/2-out minifuse",

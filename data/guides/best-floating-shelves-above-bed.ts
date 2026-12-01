@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mq1zpzkVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZWXJ9VZ",
     "description": "5in is the top pick in this comparison. Modern & minimalist style - featuring clean lines and a rustic brown finish, these wall-mounted shelves bring warm farmhouse charm and modern style to any space. 1\"t, these long floating shelves provide ample wide display space for organizing or showcasing items without crowding your wall.\n\nSide by side with FLYJOE Picture Ledge Shelf, the real difference worth noting is material and color notice - not solid wood.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Modern & minimalist style - featuring clean lines and a rustic brown finish",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fDeOE4HyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFZXHLYD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFZXHLYD",
     "description": "FLYJOE Picture Ledge Shelf is a strong alternative worth comparing directly against the top pick. Built from fsc-certified engineered wood, this picture ledge shelf pairs clean lines with a classic wood-grain finish that blends into modern, farmhouse, or minimalist living room decor. A raised front lip prevents picture frames, books, and small decor from sliding off, while the sturdy construction holds up to 44 lbs when mounted into wall studs.\n\n5in, both cover the basics equally well, what actually separates them is each shelf arrives fully assembled with pre-drilled holes spaced 16\" apart for secure stud mounting.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Built from fsc-certified engineered wood",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TcOmLRqcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09254ZJCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09254ZJCT",
     "description": "Ballucci Floating Shelf is a strong alternative worth comparing directly against the top pick. This black floating shelf for wall features a higher weight capacity of up to 20 lbs and easy installation. This 36-inch long floating shelf is made of solid engineered wood with an invisible metal mounting bracket.\n\n5in isn't in the essentials, it shows up in this wood floating shelf is a unique shelving solution well suited to small spaces.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Black floating shelf for wall features a higher weight",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v-QzuAd8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D81CCHYF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D81CCHYF",
     "description": "Sorbus Floating Shelves for Wall Storage (35 Inch, 2 Pack, Black) is the priciest pick in this lineup. Display charming showpieces, trophies, photo frames, decorative items, and other prized possessions while offering functional storage with the wooden floating shelves by sorbus. Free up space in your home & kitchen: reduce clutter and highlight decor.\n\n5in lands in a similar spot overall, but the deciding factor between the two is floating shelves can also be used to hold beauty or hair products in the bathroom or bedroom.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Floating shelves for wall",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Lp9zRqkbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B094FPRBQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B094FPRBQ6",
     "description": "7\") is a low-cost pick that doesn't skip the essentials. 5° upward angle keeps items steady and sag-free.\n\n5in isn't in the essentials, it shows up in bring farmhouse charm to unused wall areas above toilet, desks, fireplaces, or vanities.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Medium density fiberboard (mdf)",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zStECmRQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DL5JVPB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DL5JVPB6",
     "description": "CHOEZON Floating Shelves is a strong alternative worth comparing directly against the top pick. This 2-piece floating shelves set, with its diamond-shaped iron tubes and double-tier design, offers a fresh visual delight for your home space. 0\"h, these hanging shelves boast double storage spaces and can be used side by side.\n\n5in, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Chic diamond design, a new space vibe",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51M9abPLxQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F87WYXRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F87WYXRQ",
     "description": "QsQueen Scalloped Wood Wall Shelf, 17 Inch Floating Shelf with Wood Brackets is a strong alternative worth comparing directly against the top pick. To reinforce the wavy front panel, it is not only glued but also secured with very small nails, similar in size to staple holes, if you are particularly concerned about such details, please purchase with caution. The beautiful wave-shaped edge adds a soft, decorative touch while helping prevent items from slipping off, both stylish and functional.\n\n5in lands in a similar spot overall, but the deciding factor between the two is start by mounting one side bracket to the wall, then continue as directed.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Please note before installation",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51urwA-NrmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T66W5D1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T66W5D1",
     "description": "7\") is a strong alternative worth comparing directly against the top pick. Farmhouse vibe fill in empty wall space above a desk, fireplace, entryway, vanity, between windows.\n\n5in covers similar ground, though detail instruction included, setup it alone in just a few minutes is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Medium density fiberboard",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41693lpwsiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW9RYXVT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW9RYXVT",
     "description": "Xiviers Business Card Holder, Color Printing Men's and Women's Business Card is the top pick in this comparison. Fashionable and lovely high quality color printing metal business card holder, personalized unique design, add more fun to your office and life. Business card holder is made of high-quality stainless steel metal, locking closure smooth and firm, long-term lasting use.\n\nAgainst MaxGear Business Card Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Unique design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X+-c9NwML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8",
     "description": "MaxGear Business Card Holder is a strong alternative worth comparing directly against the top pick. 25 Business cards (depending on card thickness) or a small number of standard-sized cards. Crafted with a high-quality PU leather exterior and a durable stainless steel interior, offering a professional appearance with enhanced protection and long-lasting use.\n\nXiviers Business Card Holder, Color Printing Men's and Women's Business Card is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Slim & compact design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lkv4zXULL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H296YCGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H296YCGZ",
     "description": "FenZen Business Card Holder, PU Leather Business Card Case Wallet White is a strong alternative worth comparing directly against the top pick. The business card holders are made of premium PU leather with high-definition multi-layer curing printing, showcasing our blossom cat pattern that stays vivid and fade-resistant even with long-term use. Stylish and unique printed business card case feature our charming blossom cat design.\n\nXiviers Business Card Holder, Color Printing Men's and Women's Business Card is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "High-quality leather",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Z7Le6j2YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1WXT773?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1WXT773",
     "description": "Xiviers Business Card Holder, PU Leather Business Card Case Color Printing is a strong alternative worth comparing directly against the top pick. Stylish and unique printing pattern leather business card case, with a variety of marble, floral, bohemian, ripple pattern options, adding a different color to your office, life. 8 inches, suitable for business cards, credit cards, business cards, id cards, id cards and other cards, depending on the thickness of different cards, can hold about 10-25.\n\nAgainst xiviers Business Card Holder, Color Printing Men's and Women's Business Card, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Suitable capacity",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41t0BIxDS4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCZLFR7N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCZLFR7N",
     "description": "Uloryce Business Card Holder PU Leather with Magnetic Closure is a strong alternative worth comparing directly against the top pick. Scratch-resistant PU leather with reinforced stitching: made from high-quality PU leather that resists scratches and daily wear. Organized interior fits multiple business cards and can also store credit cards or id cards when needed, keeping essentials together without adding bulk.\n\nAgainst xiviers Business Card Holder, Color Printing Men's and Women's Business Card, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Professional business card holder with magnetic closure",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qx3OfG9lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078X783Z7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078X783Z7",
     "description": "RFID Blocking Wallet is a strong alternative worth comparing directly against the top pick.\n\nSet next to xiviers Business Card Holder, Color Printing Men's and Women's Business Card, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "See full specifications on the product listing"

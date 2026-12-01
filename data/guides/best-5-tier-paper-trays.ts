@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-xQBfPwhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5M5HK13?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5M5HK13",
     "description": "5-Tier Metal Office Desk Organizer, Paper Tray Organizer for Desk, Black is the strongest all-around choice here. This 5 tier mesh paper holder provides ample compartments for neatly storing office supplies, files, documents, and more. Crafted from durable metal, this file holder is built to withstand daily use and maintain its shape over time.\n\nAgainst Supeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Organized storage",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519UVM73B6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY",
     "description": ", Use this desk file organizer to keep letter-size paper, file folders, documents, mail, bills, forms, and notebooks neatly separated for quick access during daily work or study.\n\nSet next to 5-Tier Metal Office Desk Organizer, Paper Tray Organizer for Desk, Black, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5-Tier paper organizer with handle",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/618ZuTpD7yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHGSWFF4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHGSWFF4",
     "description": "Cawukege 5 Tier Paper Organizer with Handle is a strong alternative worth comparing directly against the top pick. Keep your desk tidy and clutter-free with our 5-tier paper organizer with handle. You could lift this file organizer easily with smooth handles.\n\nThis desk file organizer is crafted from premium metal mesh, which is the main thing that distinguishes this pick from 5-Tier Metal Office Desk Organizer, Paper Tray Organizer for Desk, Black.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Efficient desk organizer",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51I3Ghq+ETL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0741XP8NK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0741XP8NK",
     "description": "Mind Reader 5-Tier Paper Tray Organizer is a strong alternative worth comparing directly against the top pick. Organize letter-size documents folders notebooks and mail with five vertical trays. Rubber feet prevent sliding and protect surfaces from scratches.\n\nHeld up against 5-Tier Metal Office Desk Organizer, Paper Tray Organizer for Desk, Black, both cover the basics equally well, what actually separates them is ideal for offices classrooms dorms kitchens and craft areas.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Five-tier storage",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61WfW0WLsqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PBFKGJG",
     "description": "Marbrasse 6 Tier Paper Organizer Letter Tray is a strong alternative worth comparing directly against the top pick. Unique portable handle design which makes the paper sorter organizer very convenient to move and place where you need it! 6-Tier layered design and large capacity make the paper organizer become an ideal choice for managing all kinds of letter-size letters, paper, books, bills, etc.\n\nAgainst 5-Tier Metal Office Desk Organizer, Paper Tray Organizer for Desk, Black, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "New upgrade design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cXrbsIWDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8MWRWS3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8MWRWS3",
     "description": "LEKETREE Desk Organizers and Accessories is a strong alternative worth comparing directly against the top pick. The leketree desk organizer has 5 sliding trays and side file shelves, which can help you quickly distinguish between files and items in each compartment, making accessing items more efficient. The vertical spatial structure design can accommodate more items, save desktop space, and facilitate office work.\n\n5-Tier Metal Office Desk Organizer, Paper Tray Organizer for Desk, Black is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Improve your work efficiency",

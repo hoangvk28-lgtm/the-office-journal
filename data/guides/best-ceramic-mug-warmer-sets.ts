@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WJu5YirsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXPFT689?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXPFT689",
     "description": "PUSEE Coffee Mug Warmer & Cute Cat Mug Set is our overall pick in this lineup. Smart coffee warmer features an 8-hour auto shut off timer. The cute cat mug is made of ceramic with a special frosted bottom design, the bottom fits perfectly into the heating plate of the mug warmer for quick heating, no waiting, enjoy hot coffee anytime.\n\nBEARWIND Coffee Mug Warmer for Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "3-Temp settings",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xNNvPg78L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN",
     "description": "BEARWIND Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. Fast heat, 4 temps: never drink cold coffee again! Enjoy peace of mind with a smart 2 to 12 hour timer and 4-hour auto shut-off.\n\nThe bright, intuitive display shows both heat and timer at a glance, which is the main thing that distinguishes this pick from PUSEE Coffee Mug Warmer & Cute Cat Mug Set.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Fast heat, 4 temps",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414rNIPnviL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF4Q1GWZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF4Q1GWZ",
     "description": "Coffee Mug Warmer Set Electric Heated Beverage Tea Cup Warmer for Desk is a strong alternative worth comparing directly against the top pick. Coffee cup warmer keeps beverages at ideal temps with precision control (113°f/131°f/149°f/167°f). Choose preset timers (2h/4h/6h/8h) or use default 8-hour shutoff for this coffee warmer.\n\n5 Inch heating plate also fits for other glass cup, stainless steel cup, porcelain cup etc.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "4-Touch temperature mug warmer",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412p51mvzYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB33CF5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB33CF5S",
     "description": "VOBAGA Mug Warmer Set is a strong alternative worth comparing directly against the top pick. A 11oz ceramic mug paired with a green mug warmer, an all-in-one solution to keep coffee temperature consistent from the first to last sip. Simplify your routine with single-button operation.\n\nWeighing this against PUSEE Coffee Mug Warmer & Cute Cat Mug Set, automatically turns off after 4 hours ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "The well suited gift set for coffee lovers",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xOAafBSHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF4NT9PC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF4NT9PC",
     "description": "Coffee Mug Warmer Set Smart Electric Heated Cup Beverage Tea Candle Plate is a strong alternative worth comparing directly against the top pick. Coffee cup warmer keeps beverages at ideal temps with precision control (113°f/131°f/149°f/167°f). Choose preset timers (2h/4h/6h/8h) or use default 8-hour shutoff for this coffee warmer.\n\n5 Inch heating plate also fits for other glass cup, stainless steel cup, porcelain cup etc.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "4-Touch temperature mug warmer",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WweD4pQvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBJLLV8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBJLLV8C",
     "description": "AZFUNN Coffee Cup Warmer & Ceramic Mug Set with Gift Box is a strong alternative worth comparing directly against the top pick. Upgraded to a metal heating panel, the use of excellent heating aluminum plate, with better heat uniformity, faster heating speed, better heat conduction compared to other panels, durable. One-button start, convenient and quick.\n\nHeld up against PUSEE Coffee Mug Warmer & Cute Cat Mug Set, both cover the basics equally well, what actually separates them is the electric mug warmer can not heat water up to boiling.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Automation heated",

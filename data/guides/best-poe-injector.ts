@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21f0joQO6OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LZZRX5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LZZRX5N",
     "description": "3af devices, letting one unit serve both device categories without manual configuration. Its Gigabit input and output ports avoid the throughput bottleneck that a 100Mbps-only injector would introduce on a modern network.\n\nCompared to the budget picks below, this one's UL certification and auto-sensing power delivery justify its position at the top of this comparison, since it removes the guesswork of matching wattage to a specific device.\n\n3at devices without manual switches.",
     "specs": [
       "Up to 30W, 802.3at/af auto-detect",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eFf8xQbEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH2SP1LR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH2SP1LR",
     "description": "Compared to the Omada pick above, this one matches the same 30W power budget and Gigabit speed at an identical price, differing mainly in its explicit flame retardant housing claim and named device compatibility list rather than a UL certification.\n\nBest for buyers who want the same 30W Gigabit performance as the top pick with a broader named compatibility list.",
     "specs": [
       "Up to 30W, 802.3af/at compliant",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WkdRRgsIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01LXR08YK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01LXR08YK",
     "description": "3af power budget with multiple protections including over current, over load, over voltage, and anti-interference protection, a more detailed safety feature list than the basic budget pick below. Its Gigabit input and output ports specifically state up to 2Gbps full duplex Ethernet speed.\n\n4W budget suits standard IP cameras and VoIP phones that don't draw PoE+ power, at a lower price than either 30W option.\n\nBest for buyers with standard IP cameras or VoIP phones that don't need PoE+ power levels.",
     "specs": [
       "15.4W, 802.3af compliant",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jAkl9Y6eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9XBG8RT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9XBG8RT",
     "description": "This injector's listing specifically states an included 3ft Cat 6 Gigabit Ethernet cable, the only pick in this comparison bundling a cable rather than requiring you to supply your own. Its compact, lightweight form factor is specifically called out as suited to tight spaces or network closets.\n\nCompared to the picks above, this one's lowest price in the comparison and included cable make it a reasonable starting point for a single basic device, though its listing states fewer explicit electrical protections than the TL-POE150S-compatible pick.\n\nBest for buyers who want the lowest price and don't want to source a separate Ethernet cable.",
     "specs": [
       "802.3at/af compliant, 10/100/1000Mbps",

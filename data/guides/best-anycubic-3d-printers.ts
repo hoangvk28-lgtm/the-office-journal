@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VOIMGRbCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSMWMS8R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSMWMS8R",
     "description": "Anycubic Kobra S1 Max Combo 3D Printer is the top pick in this comparison. Built with a solid all-metal frame that stays rock-steady even at top speed. Delivers up to 600mm/s print speed and 20,000mm/s2 acceleration, finishing a standard benchy in just 15 minutes.\n\nAgainst ANYCUBIC Kobra X 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Anycubic kobra s1 max combo has extra-large 350x350x350mm3 workspace",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41t3b5myEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGHVJBS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGHVJBS",
     "description": "ANYCUBIC Kobra X 3D Printer is a strong alternative worth comparing directly against the top pick. Maximize profit margins with ace gen 2 multicolor technology. 25%, drastically reducing purge waste.\n\nPrecision is non-negotiable, a detail worth checking closely before choosing between this and Anycubic Kobra S1 Max Combo 3D Printer.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Native 4-color & 19-color expansion",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41803i-S8jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBDTW2RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBDTW2RK",
     "description": "Anycubic Kobra S1 Combo Multicolor 3D Printer is a strong alternative worth comparing directly against the top pick. Anycubic kobra s1 combo handles 4-color printing right out of the box. Experience blazing-fast 3D printing with 20,000 mm/s2 acceleration and speeds up to 600mm/s.\n\nWeighing this against Anycubic Kobra S1 Max Combo 3D Printer, the anycubic kobra os automatically calibrates filament flow for precise extrusion ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Multi-color 3D printing made easy",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+ydo2OXzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB8BF7R3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB8BF7R3",
     "description": "ANYCUBIC Photon Mono M7 MAX Resin 3D Printer is a strong alternative worth comparing directly against the top pick. 0 combines a cob light source and fresnel lens and factory calibrate technology can reach the light angle within 3°, and light uniformity is more than 90%.\n\nAnycubic Kobra S1 Max Combo 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Huge build volume",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iIO0pyQmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8HPL3Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8HPL3Q6",
     "description": "ANYCUBIC Photon Mono 4 10K Resin 3D Printer is a strong alternative worth comparing directly against the top pick. 7-Inch 10k (9024 x 5120 px) HD screen of photon mono 4 delivers over twice the detail (+105%) vs. Anycubic lighturbo matrix light source system ensures ultra-stable layer curing for smoother surfaces and near-invisible layer lines.\n\nHeld up against Anycubic Kobra S1 Max Combo 3D Printer, both cover the basics equally well, what actually separates them is photon mono 4 resin 3D printer fully assembled, tested, and factory-calibrated.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "10K high resolution",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512OYVHFHQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX1WR6ZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX1WR6ZS",
     "description": "ANYCUBIC Photon Mono M7 PRO 14K Resin 3D Printer is a strong alternative worth comparing directly against the top pick. 1mm layer thickness test using high-speed resin. The cob light source system, combined with fresnel lenses and front-facing reflectors can reach the light angle within 3°, and light uniformity is more than 90%.\n\nAnycubic Kobra S1 Max Combo 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Anycubic photon mono m7 pro achieves a high speed",

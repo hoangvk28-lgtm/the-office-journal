@@ -104,7 +104,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qWnFxWYaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CK9X9Z8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CK9X9Z8",
     "description": "A 1Gbps USB-C to Ethernet adapter with a sleek aluminum exterior and braided nylon cable, at just over half an inch thick and roughly the weight of an AA battery.\n\nBacked by Anker's 18-month warranty and customer service. 0 devices, a straightforward pick when you want a name-brand adapter without extra features.",
     "specs": [
       "1Gbps, USB-C 3.0",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414juUaWOEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077KXY71Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077KXY71Q",
     "description": "A driver-free 1Gbps adapter with a non-slip design for easier plugging, braided nylon cable, and premium aluminum casing for heat dissipation, explicitly designed not to block adjacent USB-C ports.\n\nLists extensive device compatibility including iPhone 15/16 Pro/Max and multiple MacBook generations, but is explicit it does NOT work with Nintendo Switch. Comes with an 18-month warranty and 24/7 customer service.",
     "specs": [
       "1Gbps, driver-free on most OSes",
@@ -160,7 +160,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21mcicfhKHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HQBC678?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HQBC678",
     "description": "1/8/7, macOS, Chrome OS, and Linux (Ubuntu), backed by TP-Link's status as a signatory of CISA's Secure-by-Design pledge.\n\nExplicitly lists compatibility with Dell XPS 13/15, Surface Laptop 3, Google Pixelbook, Lenovo ThinkPad X1 Carbon and Yoga models. The foldable design is a genuine space-saver for a laptop bag compared to rigid competitors.",
     "specs": [
       "1Gbps, driver-free including Linux",
@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21gprZfbepL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3FRMNW5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3FRMNW5",
     "description": "A genuine 2-in-1 design letting you connect Ethernet while simultaneously charging a device at up to 100W Power Delivery, gaining a wired port without giving up your only USB-C port for charging.\n\nBelkin notes the housing is made from a minimum of 75% post-consumer recycled plastic, backed by 2-year coverage. A compact, pocket-friendly design for buyers who need both networking and charging from one adapter.",
     "specs": [
       "Gigabit Ethernet + 100W Power Delivery passthrough",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419xD92DGmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8TDL49F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8TDL49F",
     "description": "Pairs full Gigabit Ethernet with a substantial 140W (28V/5A) Power Delivery passthrough, enough to charge high-performance laptops like the MacBook Pro or Dell XPS through the same port.\n\nNotably also compatible with Chromecast with Google TV (2020+) for a wired connection up to 480Mbps, a use case few competitors mention. Lightweight aluminum housing with a flexible braided pigtail cable.",
     "specs": [
       "Gigabit Ethernet + 140W PD (28V/5A)",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31X2AumqSSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRFL14KV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRFL14KV",
     "description": "0 port, positioned specifically for Microsoft Surface devices alongside MacBook Pro/Air, iPad Pro, and Chromebook.\n\nIncludes an indicator light to confirm active data transfer. A minimal listing overall, so verify exact chipset and driver requirements are acceptable for your specific Surface model before buying.",
     "specs": [
       "Up to 1Gbps Ethernet + USB 3.0",

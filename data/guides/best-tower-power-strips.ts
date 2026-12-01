@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 12,520 Amazon ratings",
     "reviews": "12,520 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41vcM-QMtVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z2ZKVXX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z2ZKVXX",
     "description": "22 AC outlets and 6 USB ports, the highest outlet density in this guide, in a low-profile horizontal design rather than a vertical tower, avoiding the tip-over risk a tall tower with this many outlets would carry. Explicit 1875W/15A rating for real capacity verification.\n\nHighest outlet density in this guide without tower tip-over risk. On price, it's actually priced above Surge Protector Power Strip 4800J, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No USB-C port.",
     "specs": [
       "22 AC outlets, 6 USB ports",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 2,666 Amazon ratings",
     "reviews": "2,666 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eRaMa6u1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F",
     "description": "12 outlets and 4800 joules, real capacity for many simultaneously plugged-in devices, in a flat, wall-mountable design that avoids vertical tip-over risk. Wall mounting option secures it in place if desk stability is a concern.\n\nOn the other side, Larger footprint if not wall-mounted.",
     "specs": [
       "12 outlets, 4800 joules",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "On the other side, No USB-C port.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 535 Amazon ratings",
     "reviews": "535 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3148JhvbR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP",
     "description": "4000 joules and 12 outlets in a rectangular horizontal form factor, genuine capacity for a gaming room or office with many devices, without vertical stability concerns. 8ft cord for placement flexibility.\n\nOn the other side, No USB ports.",
     "specs": [
       "12 outlets, 4000 joules",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,281 Amazon ratings",
     "reviews": "3,281 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415tn9cXV7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH",
     "description": "An established Belkin design with 12 outlets, 3,780 joules, and UL listing, genuine premium build quality for a high-outlet-count need without vertical tip-over risk.\n\nOn the other side, Not a true vertical tower if that's your specific need.",
     "specs": [
       "12 outlets, 3780 joules",

@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "382 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21F-0rmbcOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR381N86",
     "description": "Corsair's EX400U 2TB remains the fastest verified high-capacity option available now, rated up to 4000MB/s over a USB4 and Thunderbolt 4 compatible bridge.\n\nFastest verified high-capacity option available now. On price, it's actually priced above Samsung T7 Shield Portable SSD 2TB, which is worth weighing if cost is your deciding factor between the two.\n\n1-star rating, worth checking current reviews.",
     "specs": [
       "2TB capacity (highest verified, available now)",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "16,380 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21mARCvUWxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VLHR4JC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VLHR4JC",
     "description": "Samsung's T7 Shield 2TB is the most heavily reviewed high-capacity option we could verify as available now, backed by a rugged shell and consistent track record.",
     "specs": [
       "2TB capacity (highest verified, available now)",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "20,657 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31+UCQHBazL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Y1Q2KSZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Y1Q2KSZ",
     "description": "Seagate's Game Drive 2TB is the most affordable way to reach the highest verified capacity available right now.\n\nOn the other side, Bulkier design than slim ultraportables.",
     "specs": [
       "2TB capacity (highest verified, available now)",

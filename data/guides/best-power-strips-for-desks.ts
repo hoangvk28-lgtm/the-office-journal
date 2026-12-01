@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "Genuine surge protection at 2700 joules, explicitly disclosed rather than left ambiguous, alongside 12 outlets and 4 USB ports for a full desk setup.\n\nExplicit surge protection, not just a bare power strip. On price, it's actually priced above HANYCONY Surge Protector Power Strip, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No individual outlet switches.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 67,972 Amazon ratings",
     "reviews": "67,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41w1NL7yU4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR",
     "description": "1080 joules of explicit surge protection with a braided, more durable cord.\n\nOn the other side, Compact size means less spacing flexibility.",
     "specs": [
       "1080 joules surge protection",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 19,608 Amazon ratings",
     "reviews": "19,608 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eIUhRPqpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SG2Q23M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SG2Q23M",
     "description": "12 AC outlets with 2100 joules of genuine surge protection from an established brand, a solid balance of capacity and build quality for a full desk setup.\n\nOn the other side, Larger footprint.",
     "specs": [
       "12 AC outlets, 2100 joules",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 46,274 Amazon ratings",
     "reviews": "46,274 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31xyKXex5jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00TP1C1UC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00TP1C1UC",
     "description": "An affordable 6-outlet surge protector with an LED protection indicator and circuit breaker, appropriate for a standard desk setup without needing 12 outlets.\n\nThe real tradeoff against that pick: Lower joule rating than higher-capacity picks.\n\nOn the other side, 6 outlets may be tight for a full desk setup.",
     "specs": [
       "6 outlets, 790 joules",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 44,144 Amazon ratings",
     "reviews": "44,144 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J41Z-k38L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47",
     "description": "Flat plug design lets the cord exit close to the wall, useful if your desk sits close to a wall outlet, paired with a genuine 2700 joule rating and 4 USB ports.\n\nOn the other side, Standard capacity, not the highest in this guide.",
     "specs": [
       "8 outlets, 4 USB ports, flat plug",
@@ -337,7 +337,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 30,119 Amazon ratings",
     "reviews": "30,119 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419wfBM0uWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08MTBCXWX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08MTBCXWX",
     "description": "6 AC outlets and 3 USB ports at 1680 joules, a solid middle-capacity option suited to a standard desk with a PC, monitor, and a couple of USB devices.\n\nOn the other side, Standard cord length.",
     "specs": [
       "6 outlets, 3 USB ports",
@@ -366,7 +366,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 51,769 Amazon ratings",
     "reviews": "51,769 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31fQ7Cc85sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PDLBFKY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PDLBFKY",
     "description": "Wall-mountable design with widely spaced outlets specifically to accommodate wide adapters, addressing the adjacent-outlet-blocking problem most strips don't design around.\n\nThe real tradeoff against that pick: Lowest rating of the picks in this guide.\n\nOn the other side, Basic build quality at this price.",
     "specs": [
       "8 widely-spaced outlets, 4 USB ports",
@@ -395,7 +395,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 535 Amazon ratings",
     "reviews": "535 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3148JhvbR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP",
     "description": "4000 joules, the highest disclosed rating in this guide, real headroom for a demanding full desk setup with a PC, multiple monitors, and peripherals. 8ft cord gives more placement flexibility than the standard 6ft options.\n\nOn the other side, No USB ports.",
     "specs": [
       "12 outlets, 4000 joules",

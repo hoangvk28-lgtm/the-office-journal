@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-jjMqOkOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGRLXDBJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGRLXDBJ",
     "description": "Its named compatibility with enterprise-grade Wi-Fi 6/6E and 7 access points confirms real-world validation for demanding modern hardware.\n\nCompared to the iCreatin pick below, this one costs more but adds documented Level-4 ESD protection and jumbo frame support, worth it for a business installation where electrical protection quality matters.\n\nBest for buyers powering two enterprise-grade access points or cameras who want the highest documented ESD protection in this comparison.",
     "specs": [
       "30W max, 2 ports, 802.3af/at",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411mco8y-9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BJ37HDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BJ37HDS",
     "description": "3af devices, a slightly higher per-port ceiling than the StarTech pick above. Its full duplex 2Gbps Ethernet speed across 2 Gigabit input and output ports matches the StarTech pick's speed capability at a fraction of the price.\n\nCompared to the StarTech pick above, this one costs about $41 less while delivering comparable core Gigabit PoE+ performance, trading the documented ESD rating for a lower price.\n\nBest for buyers who want solid Gigabit PoE+ performance for two devices at a significantly lower price than the enterprise-grade StarTech pick.",
     "specs": [
       "Up to 35W per port, 2 ports",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313XSQVL+PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095S6RW9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095S6RW9L",
     "description": "This injector's listing specifically states 12-48V DC input support, boosting an existing 12V or 24V centralized cabinet supply up to a regulated 48V PoE output across 2 ports supporting up to 60W total. Its industrial grade aluminum housing operates across a -40C to 75C range with included DIN-rail and wall mount accessories.\n\nCompared to the two standard AC-powered picks above, this one specifically serves a cabinet or industrial installation where DC power is already present, avoiding the need for a separate AC power run.\n\nBest for buyers powering two devices from an existing 12V or 24V DC cabinet supply in an industrial installation.",
     "specs": [
       "12-48V DC input, 60W total across 2 ports",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41f5plDeXYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074ZHN88J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074ZHN88J",
     "description": "This injector's listing specifically states a parallel slide-in design for easy multiple-unit installation alongside always-on passive PoE delivering 24 watts average per port from a shared 48V 48W total budget. Its stated protections include short circuit, over current, and over voltage protection at the lowest price in this comparison.\n\nCompared to the three pricier Gigabit picks above, this one caps at 10/100Mbps rather than Gigabit, a real tradeoff for its significantly lower price for two basic devices like standard IP cameras or VoIP phones.\n\nBest for buyers on a tight budget powering two basic 10/100Mbps devices like standard cameras or VoIP phones.",
     "specs": [
       "48V 48W total, 2 ports, 24W average per port",

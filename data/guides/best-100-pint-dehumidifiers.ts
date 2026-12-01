@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XsPY9CrHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9DQ889B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9DQ889B",
     "description": "Ft Dehumidifier is the top pick in this comparison. Enjoy a drier, fresher, and more comfortable home by reducing excess humidity in basements, garages, laundry rooms, and other damp spaces., making it ideal for basements, garages, crawl spaces, storage rooms, and laundry rooms.\n\nFt Energy Star Dehumidifier for Basement & Home, both cover the basics equally well, what actually separates them is recognized as energy star most efficient 2024, one of the highest energy-efficiency standards available, deciuu delivers powerful humidity control while using less electricity.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Enjoy a drier, fresher, and more comfortable home",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MuukAqUPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBLKHJC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBLKHJC1",
     "description": "Ft Energy Star Dehumidifier for Basement & Home is a strong alternative worth comparing directly against the top pick. Effectively extracts up to 120 pints of humidity per day (under 95°f, 90% RH), making it ideal for damp basements, humid homes, bedrooms, laundry areas, storage rooms, and bathrooms. This dehumidifier meets 2025 energy star standards, using 40% less electricity than comparable models, without compromising performance.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Effectively extracts up to 120 pints of humidity per day (under 95°f, 90%",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CdrxQ04WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8GZKR6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8GZKR6N",
     "description": "Basement Dehumidifier is the most affordable pick here that still clears the capability floor for this category. Sijipt 100pint dehumidifier for basement is wi-fi enabled, which allows you to control your dehumidifier from anywhere and anytime. 100 pints powerful dehumidification: instead of smaller dehumidifiers, our large dehumidifier works throughout the home, leaving you with less worry.\n\nFt Dehumidifier lands in a similar spot overall, but the deciding factor between the two is flexible 2-way drainage options: our basement dehumidifier offers two drainage methods.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Sijipt 100pint dehumidifier for basement is wi-fi enabled",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ktjs2ckkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C299N8PC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C299N8PC",
     "description": "AprilAire E100 Pro Dehumidifier Bundle is the priciest pick in this lineup. There is no messy water tray to empty and set up is simple. 5 gallons) of moisture per day in homes up to 5,500 sq.\n\nFt Dehumidifier, with corrosion-resistant aluminum coils, aprilaire whole-house dehumidifiers efficiently remove excess humidity from the air ends up being the detail that matters most for most buyers.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Aprilaire dehumidifier bundle",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lwVXAxeLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR1GVYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR1GVYR",
     "description": "120 Pint Dehumidifier for Basement 6000 Sq. Ft with Drain Hose is a strong alternative worth comparing directly against the top pick. 120-pint/day dehumidifier for large spaces up to 6,000 sq. The yaufey dehumidifier is up to 30% more efficient than non-energy star models, helping you cut electricity costs without sacrificing performance.\n\nFt Dehumidifier, the real difference worth noting is 2 drainage options for easy use: unlike standard dehumidifiers that offer just one drainage method, the yaufey dehumidifier with drain hose provides both manual and continuous drainage options.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "120-pint/day dehumidifier for large spaces up to 6,000 sq",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lwVXAxeLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR3RFX7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR3RFX7",
     "description": "80 Pint Dehumidifier for Basement 5000 Sq. With Drain Hose is a strong alternative worth comparing directly against the top pick. Remove up to 80 pints of moisture per day and cover spaces up to 5,000 sq. This certified dehumidifier removes moisture efficiently while using less energy, helping keep utility costs down.\n\n28 ft drain hose for continuous gravity drainage.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Remove up to 80 pints of moisture per day",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+I+VL1FqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYJV5D18?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYJV5D18",
     "description": "Hogarlabs 100 Pint Dehumidifier for Basement & Bedroom is a strong alternative worth comparing directly against the top pick. Hogarlabs dehumidifier removes up to 100 pints (under 95°f, 90%RH condition) of moisture per day, and you can adjust the humidity level according to your preference, with a range of 30% to 80%.\n\nFt Dehumidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Hogarlabs dehumidifier removes up to 100 pints (under 95°f",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h2rgbsCOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGYBZN35?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGYBZN35",
     "description": "Airzentti 155 Pint Commercial Dehumidifier with Pump and Drain is a strong alternative worth comparing directly against the top pick. 5m) power cord, 6-inch (150mm) air duct collar diamater. This energy efficient dehumidifier is energy star certified and tuv compliant.\n\nFt Dehumidifier is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Commercial grade dehumidifier",

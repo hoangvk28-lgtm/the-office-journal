@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ljr+5IVXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7G5LD57?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7G5LD57",
     "description": "TikTok Scrolling Ring Remote Control is our overall pick in this lineup. It supports remote page turning and scrolling on e-book apps (such as kindle app, google play books, apple books, and kobo app) on ipad/iphone and android devices. Camera remote ring supports the native camera, beauty camera, and short video camera, supporting remote shooting, burst shooting, front and rear camera switching, and focus functions.\n\n2\" Ring Light with 69\" Tripod Stand and Phone Holder Kit is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Tiktok scrolling ring",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FuYi++BaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3LM6Q73?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3LM6Q73",
     "description": "2\" Ring Light with 69\" Tripod Stand and Phone Holder Kit is a strong alternative worth comparing directly against the top pick. The phone tripod with light kits is equipped with 10-level brightness from 10%-100% & 3 color temperatures from 3000-6000k (warm, natural and cold ), ensuring you can get proper brightness anytime anywhere. Adjustable tripod for iphone with light is made of high-quality aluminum, extending from 39 to 69 inches (to the top of the light head) to meet your various height needs.\n\nTikTok Scrolling Ring Remote Control is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Newest full screen design",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61MZnhU8FSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BK95X9KB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BK95X9KB",
     "description": "Beatto Adjustable RGBW 14-18inch 2-Rows Wheel Ring Lights kit is the premium option here, positioned above the rest on price. Our wheel lights are designed with double rows of LED light beads, containing 624 LED light beads, which is brighter than ordinary single circle wheel lights. LED wheel ring lights contain a large number of colors, including pure white, bright enough to be used as lighting effect.\n\nSet next to TikTok Scrolling Ring Remote Control, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "New upgrade",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IfuDe2jBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT3HQHPX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT3HQHPX",
     "description": "2\" Ring Light with Stand and Phone Holder is a strong alternative worth comparing directly against the top pick. Ring light tripod for iphone is made of high-quality aluminum alloy and equipped with a weighted tripod base for added stability.\n\nTikTok Scrolling Ring Remote Control lands in a similar spot overall, but the deciding factor between the two is LED ring light with 360° tripod head for tilt and swivel motion.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "3 Cct modes & 96 color modes",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51v9RTc02uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BD48JK7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BD48JK7Q",
     "description": "Christmas Tree String Lights with Ring is the most affordable pick here that still clears the capability floor for this category. The christmas tree light supports the use of app control.\n\nSet next to TikTok Scrolling Ring Remote Control, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "One minute quick installation",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414P59+A4NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPFZ4617?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPFZ4617",
     "description": "18 Inch Ring Light Kit is a strong alternative worth comparing directly against the top pick.\n\nTikTok Scrolling Ring Remote Control is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Advantages of lighting and operation",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Exgbut92L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCVCZ1CF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCVCZ1CF",
     "description": "3\" Selfie Ring Light with Stand and Phone Holder is a strong alternative worth comparing directly against the top pick. Warm light (2700k), daylight (4500k), cool white (6500k), and 12 brightness levels are available. 96 RGB lighting modes: with RGB LED features, you can set the ringlight in static colors such as red, green, yellow, blue, purple, and other dynamic color changing lighting modes.\n\nTikTok Scrolling Ring Remote Control covers similar ground, though no more selfies or videos that start and end with your arm reaching out to the cellphone! Is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Three regular lighting modes",

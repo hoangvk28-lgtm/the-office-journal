@@ -142,7 +142,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GmWiNJ3KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9WJL218?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9WJL218",
     "description": "Supports two NVMe SSDs for up to 16TB at 2,869MB/s in RAID 0 or 8TB at 1,594MB/s in other modes, paired with dual/triple display support (dual DisplayPort at 4K@144Hz single-screen or 4K@60Hz dual-screen) alongside the Mac mini M4's own ports.\n\nThe included 30W PD adapter provides stable self-power to minimize disconnection or drive-failure risk, and ACASIS warns not to plug/unplug SSDs while powered on. Dual cooling fans (~52dB) maintain a safe 60°C even after hours of operation, molded to a 1:1 match of the Mac mini M4's shape.",
     "specs": [
       "40Gbps, dual-bay NVMe, up to 16TB RAID 0",
@@ -170,7 +170,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GICqD+BAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DV6WJ88D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DV6WJ88D",
     "description": "0, and a UHS-II SD card reader (up to 312MB/s), all in one stand.\n\nHeat-dissipating bottom vents and a recessed top ensure proper airflow without blocking the Mac mini's own fan, in an aluminum build 61% smaller in packaging than Satechi's previous-generation model. Note the USB-A ports don't support CD readers, Apple SuperDrive, or iPad charging, and only one bus-powered device at a time.",
     "specs": [
       "10Gbps NVMe, up to 4TB, 2230-2280",
@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CYRlG8+GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ4DN6MH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ4DN6MH",
     "description": "2 (10Gbps), and a UHS-I SD/TF reader at 170MB/s.\n\nA power-button lever lets you turn the Mac mini on without lifting it off the dock, and anti-slip silicone pads add stability and scratch protection. The short included 4cm cable keeps desk cable clutter to a minimum.",
     "specs": [
       "10Gbps NVMe, up to 8TB, 2230-2280",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rUZDtNUNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ42B4WQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ42B4WQ",
     "description": "Adds a DisplayPort output (4K@144Hz on M4, 4K@240Hz on M4 Pro) to UGREEN's Mac mini dock-plus-NVMe formula, alongside the same 8TB NVMe enclosure (2230-2280) and 10Gbps USB-A/C data ports plus SD/TF and audio.\n\nFor multi-screen setups, UGREEN suggests combining the dock's DP port with the Mac's own Thunderbolt port for a second display. Same precision fit to Mac mini M4's curves with a power-button lever and anti-slip silicone pads.",
     "specs": [
       "10Gbps NVMe, up to 8TB, 2230-2280",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yCHYDUiqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7",
     "description": "Built around the Intel JHL7440 certified chip for true USB4/Thunderbolt 4/3 compatibility with a dual-chip design, plus an integrated cooling fan and precision heat-dissipation holes to prevent thermal throttling under sustained load.\n\nACASIS tested read/write speeds up to 2,805/2,734 MB/s using a Samsung 980 Pro on a MacBook, and it supports 2230/2242/2260/2280 sizes for M1/M2/M3 Mac and PC hosts. Its compact, travel-friendly form factor targets pro users needing a genuine Thunderbolt-certified enclosure, not just a compatible one.",
     "specs": [
       "40Gbps via Intel JHL7440, USB4/TB3/TB4",

@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31mp3hJnkrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0798J37V7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0798J37V7",
     "description": "A genuine collapsible rolling crate from dbest Products, an established rolling-cart brand, useful for hauling files plus other supplies at once.",
     "specs": [
       "Collapsible rolling crate",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31TrnNtNTmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074T8WDJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074T8WDJV",
     "description": "The same dbest Products rolling crate design as the pick above in black, at a slightly lower price.",
     "specs": [
       "Collapsible rolling crate",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "683",
     "imageUrl": "https://m.media-amazon.com/images/I/41NLaHUn3NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFDCLJ3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFDCLJ3G",
     "description": "A more compact rolling crate variant with real review data, cheaper than the standard-size dbest options above.",
     "specs": [
       "Compact collapsible rolling crate"
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41+l9E6emcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DDSWXH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DDSWXH",
     "description": "6 inch laptop together, useful for buyers who need one rolling bag for their entire workday kit.",
     "specs": [
       "Rolling bag with wheels",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "3.5",
     "reviews": "586",
     "imageUrl": "https://m.media-amazon.com/images/I/41a1aVHqNOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009JY00YE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B009JY00YE",
     "description": "Being direct here: this has the lowest rating in this comparison at 3.5 stars despite a real review base, worth reading current feedback carefully for common complaints before choosing it over the higher-rated dbest options.",
     "specs": [
       "15 x 16 x 14.25 in",

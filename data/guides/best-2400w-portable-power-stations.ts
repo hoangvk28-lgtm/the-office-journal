@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YqWYDXx4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF6KRFY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF6KRFY1",
     "description": "2Wh LiFePO battery delivers 2400W continuous AC power for most household and office equipment including TVs, kitchen appliances, and electric heaters. 8x11 inches, sized for jobsite workflow and home backup alike.\n\nTen output ports span a 10W wireless charging pad, 4 AC ports, dual USB-A, dual USB-C, dual DC, and a car charger. Overcharge, temperature, and low-battery protection shield both devices and the station itself, and the optional 200-watt solar panel adds a genuine eco-conscious charging path to cut grid reliance.",
     "specs": [
       "1843.2Wh, 2400W, 55 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412K+HcVtlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD1BBVS8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD1BBVS8",
     "description": "2Wh LiFePO4 capacity core, running a stated 99% of household appliances from refrigerators to microwaves with genuine pure sine wave utility-quality power. 1 seconds, preventing data loss on desktop computers and network servers.\n\n8 hours combining 800W MPPT solar with AC. Twelve output ports include four 2400W AC outlets and dual 100W USB-C PD ports, and automotive-grade LiFePO4 cells rate for 3500+ cycles with smart cooling fans boosting heat dissipation 30%.",
     "specs": [
       "1843.2Wh, 2400W, 0.1s UPS switch",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Rscin7aaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQZT4SP8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQZT4SP8",
     "description": "2Wh, 2400W core built for off-grid outdoor use and home emergency backup, running everything from drones and laptops to electric kettles and coffee makers. Twelve simultaneous device connections span 4 AC ports, dual USB-A, dual fast-charging USB-C, a car port, dual DC ports, and a wireless charging panel.\n\n1 seconds, protecting computers and file devices from data loss, with a clear display showing battery and working status instantly. Outdoor-specific lithium iron phosphate cells document over 3500 charge-discharge cycles and a 10+ year service life, 4-7 times longer than ordinary batteries, with dual-side handles for transport.",
     "specs": [
       "1843.2Wh, 2400W, 12 device ports",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FKpIkddIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY6XTZPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY6XTZPG",
     "description": "Fifteen simultaneous devices connect across 6 AC outlets, dual USB-C, four USB-A, dual DC5521, a car port, and a solar input, comprehensive for this capacity class. Premium LiFePO4 cells deliver over 4000 rated charge cycles and up to 15 years of use with stable, safe long-term performance.\n\n01 seconds during outages, keeping sensitive electronics running without interruption. 3 hours with 1600W AC input, with up to 440W solar support.",
     "specs": [
       "2083Wh, 2400W (3000W surge), 41 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41I3GEkEdkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3H2MQZT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3H2MQZT",
     "description": "8 hours combining solar and AC, with MPPT solar mode enabling up to 40% faster solar charging.\n\nEleven devices connect simultaneously including four 2400W AC outlets, dual 100W USB-C PD ports, and a 5W LED light. UPS mode double-protects with automatic 10ms switchover during blackouts, and the durable 32130 LiFePO4 cell chemistry documents a 3500+ cycle life with a real-time LCD showing current, voltage, power, and temperature.",
     "specs": [
       "1843.2Wh, 2400W (4800W surge)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uuwwMhZgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLGZB3L6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLGZB3L6",
     "description": "As the upgraded successor to the AC200MAX, this delivers a genuine 200W more output at 2400W, and expansion batteries scale capacity up to a real 8192Wh maximum. Four different expansion battery types (B300K, B210, B300, B230) offer flexible ways to meet different power needs rather than locking into one option.\n\nEleven ports include a 30A RV port and a 48V/8A DC port, and the D40 voltage regulator specifically enables efficient RV battery charging alongside standard AC, USB, and car port outputs.",
     "specs": [
       "2048Wh (expandable to 8192Wh), 2400W",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qvIqkSgSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F313G9PV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F313G9PV",
     "description": "Thirteen simultaneous devices connect across 4 AC outlets, dual 100W USB-C, four USB-A fast charging ports, and DC ports, one more than leading competitors per ALLPOWERS' own comparison. 3-hour full charge is documented 24% faster than other 2kWh-class models, with optional 1000W solar input for off-grid use.\n\n2500W continuous output (4000W surge) runs a microwave, coffee maker, or refrigerator individually, and under-15ms UPS keeps desktop PCs, routers, and CPAP machines running through outages with pure sine wave clean power. Automotive-grade LiFePO4 cells deliver 3500 cycles to 80% capacity, a documented 10 years of daily use, backed by a genuine 6-year warranty.",
     "specs": [
       "1920Wh, 2500W (5000W surge)",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n3bp7Z-nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT8R6BPL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT8R6BPL",
     "description": "5x faster than standard panels via highly efficient monocrystalline cells. The panel carries an IP68 waterproof rating, rain-safe unlike many budget panel options.\n\nA 1-hour full AC charge keeps the unit ready for the next outage or trip, and under-15ms UPS switchover protects computers and networking gear during grid failures. Thirteen output ports handle everything from RV mini-fridges to job-site power tools, and the bundle ships with the main unit, AC charging cable, and full documentation backed by a 5-year warranty.",
     "specs": [
       "1920Wh, 2500W, includes 100W solar panel (25% eff.)",

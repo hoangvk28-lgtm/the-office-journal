@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ll9M3dnWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5D4FK1H",
     "description": "0-only switch would be bottlenecked regardless of the switch's video capability. 2, which the cheaper switches in this lineup don't mention, meaning it can pass through protected 4K streaming content without interruption.\n\nAgainst the two budget picks below, the real difference is USB generation and switching flexibility: this unit offers both a physical button and a wired remote control, letting you tuck the switch itself out of sight and keep only the small remote within reach, while cheaper HDMI-only switches typically offer just the one physical button.\n\n0 bandwidth and HDCP compliance the cheaper picks don't offer.",
     "specs": [
       "4 USB 3.0 ports (3x USB-A, 1x USB-C), up to 5Gbps",
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MSbxLFeHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T19V4L1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T19V4L1",
     "description": "This is the VGA option in this comparison, built for older monitors and computers that predate widespread HDMI adoption rather than competing on 4K resolution. It supports up to 1920x1440 with DDC, and is USB-powered directly from the connected computer, so there's no separate power adapter to manage.\n\nThe listing is explicit about two real limitations worth knowing before buying: it does not support mechanical keyboards or mice, and it does not work with docking stations, both common failure points buyers report on generic KVM switches without that disclosure. The included cable is 4ft, with a separate longer cable sold under a different ASIN if your setup needs more reach.\n\nBest for buyers connecting two older computers or a computer and a legacy device to a single VGA monitor, where 4K resolution isn't a factor and keeping cost minimal matters more than modern connector support.",
     "specs": [
       "VGA connector, up to 1920x1440 with DDC",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PO-8Fq8mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3ZT7H2Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3ZT7H2Z",
     "description": "DisplayPort carries more native bandwidth than HDMI at the same price tier, and this switch is built specifically around that connector, supporting 4K at 60Hz with the listing noting backward compatibility down to 1080p@60Hz for older monitors. 0 ports for peripheral sharing, matching the Hearvo pick above on USB generation while using DisplayPort instead of HDMI for video.\n\nThe listing is upfront about a real limitation: each computer needs both a DisplayPort cable and a USB-A cable, and it explicitly does not work through docking stations, USB hubs, or adapters, meaning a laptop with only USB-C and no native DisplayPort output isn't a good match without checking first. It also calls out that many macOS computers lack a DisplayPort output entirely, a compatibility gap worth checking before buying if one of your two computers is a Mac.\n\nBest for buyers with two desktop or laptop computers that both have native DisplayPort outputs and want reliable 4K@60Hz without paying for a separate scaler or adapter.",
     "specs": [
       "DisplayPort, 4K@60Hz with 1080p@60Hz fallback",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aorZe7k+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SCSKV1R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SCSKV1R",
     "description": "This is the simplest switch in this lineup: one button, two HDMI inputs, one shared monitor and set of peripherals, with everything needed (2 USB cables, 2 HDMI cables) included in the box rather than sold separately. It supports 4K@60Hz along with 3D and 1080p fallback, and works driver-free across Windows, Mac, Linux, and Chrome OS.\n\n0 ports, just the basics needed to share one monitor, keyboard, and mouse between two computers or game consoles. The listing specifically calls out PS4, PS3, Xbox One, and Nintendo Switch as supported input sources alongside PCs, which the other picks in this comparison don't mention, making it a reasonable fit for a mixed PC and console setup, not just a two-computer office setup.\n\nBest for buyers who just need a straightforward two-source switch for a monitor and basic peripherals, including anyone sharing a display between a computer and a game console.",
     "specs": [
       "2 HDMI ports, 4K@60Hz with 3D and 1080p fallback",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-dxMA6WJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5BKH7NN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5BKH7NN",
     "description": "This is the cheapest HDMI switch in this comparison, tied with the VGA pick above, and it includes a small desktop controller so the switch itself can be hidden behind a monitor or under a desk while only the compact remote stays within reach. 0 ports for a keyboard and mouse.\n\n3 feet can cause unstable or flickering video, detail most competing budget listings leave out entirely. It's also explicit that this unit does not support hotkey switching, only the physical button or the included remote.\n\nBest for buyers on a tight budget who specifically want the hidden-switch, visible-remote setup and are using two Windows PCs rather than a Mac.",
     "specs": [
       "2 USB 2.0 ports for keyboard and mouse",

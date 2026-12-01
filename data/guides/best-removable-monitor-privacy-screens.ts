@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51LJJ4eL26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW",
     "description": "On price, it comes in below [2-Pack] 24 Inch Privacy Screen for Computer Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Tab clips need a bezel edge to grip.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "67",
     "imageUrl": "https://m.media-amazon.com/images/I/41myUlG2izL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX3L5WQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX3L5WQ3",
     "description": "8 rating for a hanging-hook design, which hooks over the top of the monitor rather than clipping to the sides, generally faster to install than a tab-clip mount.\n\nOn the other side, Not compatible with fully frameless monitors that have nothing to hang from.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "On the other side, Single unit only, buy two separately for a dual-monitor desk.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/41k059xiB9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8",
     "description": "The highest rating among these removable options, specifically sized for 22 inch, 16:10 monitors, using a standard clip mount.\n\nThe real tradeoff against that pick: Only fits 22 inch, 16:10 monitors.\n\nOn the other side, Only fits 22 inch, 16:10 monitors.",
     "specs": [
       "22 inch, 16:10 aspect ratio",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,564",
     "imageUrl": "https://m.media-amazon.com/images/I/41SBKw3J4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV",
     "description": "A well-reviewed matched 2-pack alternative to the Peslv top pick, using the same traditional tab-clip mount at a higher price but with substantial review history of its own.\n\nOn the other side, Higher price than the Peslv top pick despite a similar review profile.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,564",
     "imageUrl": "https://m.media-amazon.com/images/I/41mudFdaBvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR6B93B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR6B93B",
     "description": "For 27 inch monitors, a matched 2-pack tab-clip design with a substantial review history, one of the few removable options confirmed at this larger size.\n\nOn the other side, Higher price than 24 inch alternatives.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -338,7 +338,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "42",
     "imageUrl": "https://m.media-amazon.com/images/I/41BCrQCP+uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMCXH1S6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMCXH1S6",
     "description": "One of the larger removable options in this comparison, confirmed 32 inch 16:9, with bundled anti-glare and blue-light filtering.",
     "specs": [
       "32 inch, 16:9 aspect ratio",
@@ -361,7 +361,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "352",
     "imageUrl": "https://m.media-amazon.com/images/I/41HaHUkplPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42MR51Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42MR51Y",
     "description": "On the other side, Single unit only.",
     "specs": [
       "32 inch, anti-glare filter",

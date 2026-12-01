@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "On price, it comes in below VIVO Black 48 in Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Mid-size platform, verify against your device count.",
     "specs": [
       "32 inch platform, dual-monitor support"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41brvuY+FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG7HG8L1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG7HG8L1",
     "description": "VIVO's largest confirmed standard platform, at 48 inches, sharing the same broad review pool as the smaller K Series models.\n\nOn the other side, Requires a large desk to accommodate the full footprint.",
     "specs": [
       "48 inch platform"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "241",
     "imageUrl": "https://m.media-amazon.com/images/I/41XNBWjje9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6R2Z2F8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6R2Z2F8",
     "description": "VIVO's electric line, distinct from the massive manual K Series review pool, offering push-button adjustment at a 42 inch platform.",
     "specs": [
       "42 inch platform, electric lift"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "715",
     "imageUrl": "https://m.media-amazon.com/images/I/41pKou67Z0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B44LD4S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B44LD4S",
     "description": "The real tradeoff against that pick: Only fits L-shaped desk corners, verify your desk's return depth.\n\nOn the other side, Only fits L-shaped desk corners, verify your desk's return depth.",
     "specs": [
       "38 inch corner platform"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,872",
     "imageUrl": "https://m.media-amazon.com/images/I/41cvTPf-cXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RHKKX6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RHKKX6K",
     "description": "On the other side, Rated monitor size range caps at 30 inches.",
     "specs": [
       "32 inch platform, integrated dual 13-30 inch monitor stand"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "159",
     "imageUrl": "https://m.media-amazon.com/images/I/41Cnso48ORL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LBBZR7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LBBZR7V",
     "description": "Combines VIVO's corner design with electric lift, the only pick in this comparison offering both, at the highest rating among VIVO's electric options.",
     "specs": [
       "43 inch corner platform, electric lift"
@@ -338,7 +338,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "892",
     "imageUrl": "https://m.media-amazon.com/images/I/31p0Yglw5jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7SCRXMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7SCRXMX",
     "description": "Explicitly confirmed real bamboo construction rather than a bamboo-look laminate finish, at the same 32 inch platform size as VIVO's most popular model.",
     "specs": [
       "32 inch platform, real bamboo construction"
@@ -360,7 +360,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eh8j3wCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3",
     "description": "VIVO's most compact standard converter, at 26 inches, sharing the same massive review pool as the 32 inch top pick.\n\nOn the other side, Limited surface area for multi-monitor setups.",
     "specs": [
       "26 inch platform, compact"

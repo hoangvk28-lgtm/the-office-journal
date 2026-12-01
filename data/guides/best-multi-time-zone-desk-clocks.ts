@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/418-cTWi9gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX4MPQ3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX4MPQ3L",
     "description": "Built specifically to show multiple time zones at once, based on the listing, this clock is a practical desk reference for anyone coordinating across several regions regularly. It works equally well mounted on a wall near a desk or set on the desk itself. Purpose-built for tracking multiple zones at a glance. On value, which is worth weighing if cost is your deciding factor between the two. On the other side, Verify current review data on the listing.",
     "specs": [
       "Multiple time zone display",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41V4HtaDtjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001NQZ1GS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001NQZ1GS",
     "description": "This is a genuine desktop design rather than a wall-first clock, showing three time zones per the listing, a reasonable fit if you regularly track a small, fixed set of locations rather than needing many zones at once. It's compact enough to sit directly on a desk without crowding other items.\n\nOn the other side, Verify current review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "3 time zone display",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419gg9oxI9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSQYFQ5C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSQYFQ5C",
     "description": "Keter Stack N Rolling Tool Box Modular Storage System 3 Piece is the top pick in this comparison. Durable and lightweight construction makes this modular tool storage system well suited to home use. The system is an interlocking, customizable, mobile workshop that includes a cart, toolbox and organizer.\n\nSide by side with Garden Tool Organizer, the real difference worth noting is snaps close wit audible latches that confirm your contents are secure.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Durable and lightweight construction makes this modular tool storage",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RMAP-kPaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01HJON6Y6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01HJON6Y6",
     "description": "Garden Tool Organizer is the most affordable pick here that still clears the capability floor for this category. This stalwart rolling garage storage rack will help you de-clutter your shed. A variety of different storage slots and hooks ensures there’s a spot for anything you need to store.\n\nKeter Stack N Rolling Tool Box Modular Storage System 3 Piece covers similar ground, though this garage tool rack and shed organizer is constructed from durable plastic that’s sturdy enough to withstand indoor or outdoor use is what tips the choice one way or the other.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Stalwart rolling garage storage rack will help you de-clutter",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vowlb7K6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GBYN7GDH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GBYN7GDH",
     "description": "SAMRELAX Garden Tool Organizer is a strong alternative worth comparing directly against the top pick. 6 inches, designed for small spaces! The garage garden tool organizer, paired with height adjustable floor mats, can adapt to various uneven surfaces such as potholed garages, courtyard tiles, and flower house cement floors, reducing shaking.\n\nKeter Stack N Rolling Tool Box Modular Storage System 3 Piece covers similar ground, though this garden storage is suitable for flower rooms, garages, cleaning rooms, utility rooms, and even entryways, and can store various items such as gardening tools, cleaning supplies, hardware accessories, etc is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Generous storage capacity",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gSdN9Aq2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZW7QZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZW7QZN",
     "description": "SOYEEZE Garden Tool Organizer with Lockable Wheels is a strong alternative worth comparing directly against the top pick. The uniquely designed larger base provides extra space for yard tool organizer for garage, allowing more long-handled gardening tools to be securely placed. Featuring 35 individual grids designed to securely hold long-handled gardening tools, this garden tool organizer for garage solution offers ample space for organization.\n\nEquipped with four 360° swivel wheels at the bottom, this garage corner tool tower rack offers smooth and effortless movement, which is the main thing that distinguishes this pick from Keter Stack N Rolling Tool Box Modular Storage System 3 Piece.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Larger base for enhanced stability",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413+BD1kN3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZS5MMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZS5MMM",
     "description": "SOYEEZE Garden Tool Organizer with Large Wheels is a strong alternative worth comparing directly against the top pick. The soyeeze shovel rack boasts an impressive capacity, simultaneously holding up to 35 straight-handled tools and 4 triangular-handled tools. This garden tool holder features an array of accessory storage options on both sides, including angled hooks and multiple slots, greatly expanding its storage capabilities.\n\nHeld up against Keter Stack N Rolling Tool Box Modular Storage System 3 Piece, both cover the basics equally well, what actually separates them is detail-oriented design elements set the soyeeze outdoor tool storage apart.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Spacious capacity",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qP9+1ApdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNMNTMWT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNMNTMWT",
     "description": "Garden Tool Organizer with Wheels for Garage and Shed is a strong alternative worth comparing directly against the top pick. Our tool organizer features several tiers and side hooks, providing ample space for rakes, shovels, brooms, and more. Equipped with wheels, this rolling garage organizer allows you to move tools effortlessly around your garage, garden, or yard.\n\nKeter Stack N Rolling Tool Box Modular Storage System 3 Piece lands in a similar spot overall, but the deciding factor between the two is designed for convenience, this yard tool organizer enables quick access to tools from every angle.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Spacious storage with multi-tier design",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DPIAF2KIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CS39GL1D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CS39GL1D",
     "description": "Pelnuies 3 Tier Rolling Tool Cart with Drawers is a strong alternative worth comparing directly against the top pick. Pelnuies rolling work cart on wheels is designed to include three trays and a sliding drawer for easy carrying of small parts and storage of screwdrivers, pliers and other repair tools. This tool cart with drawers can help you easily store or transport tools, boxes, supplies, heavy items and more, very suitable for auto repair, warehouse, garage.\n\nIn order to protect the product from shipping damage, tool storage cart is not fully assembled, a detail worth checking closely before choosing between this and Keter Stack N Rolling Tool Box Modular Storage System 3 Piece.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Strong & durable",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HiIC3sbKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2MPLZFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2MPLZFF",
     "description": "VEVOR 4-Tier Tool Cart with Wheels is a strong alternative worth comparing directly against the top pick. 5 inches) includes 3 large trays and a lockable drawer with smooth slides. The drawer with smooth slides locks to keep tools secure, with eva padding to avoid damage.\n\nEquipped with 2 swivel and 2 fixed wheels, this rolling tool cart moves easily in tight spaces, which is the main thing that distinguishes this pick from Keter Stack N Rolling Tool Box Modular Storage System 3 Piece.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Large capacity storage",

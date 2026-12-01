@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RylBY-f0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2J3599B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2J3599B",
     "description": "This fiber-focused switch pairs 4 optical SFP ports with 2 electrical RJ45 ports, hot-swappable to extend fiber distance up to a remarkable 120km depending on the SFP module used, with 9K jumbo frame support for large data transfers.\n\n3x flow control and QoS support ensure efficient network operation, and the metal housing rated for 0-60°C operation with LED status indicators simplifies monitoring a long-haul fiber link.",
     "specs": [
       "4 SFP + 2 RJ45 ports, up to 120km range",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pJ-4AAY+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJVVTFP4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJVVTFP4",
     "description": "This compact TRENDnet switch pairs 2 Gigabit RJ45 ports with 2 Gigabit SFP ports for a small hybrid copper/fiber setup, with an 8Gbps switching capacity and 9KB jumbo frame support for larger transfers.\n\nThe fanless, compact, lightweight metal housing prioritizes installation flexibility, wall-mountable for tight spaces where a full-size switch doesn't fit.",
     "specs": [
       "2 Gigabit RJ45 + 2 Gigabit SFP",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wH7LRhPJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJMTT9DF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJMTT9DF",
     "description": "3ae compliant, backed by TRENDnet's Lifetime Manufacturer Protection and NDAA/TAA compliance.\n\n5G and 10G as more devices support it.",
     "specs": [
       "4x 2.5G + 2x 10G SFP+ ports",

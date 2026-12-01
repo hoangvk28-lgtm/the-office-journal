@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "938",
     "imageUrl": "https://m.media-amazon.com/images/I/31pZEquBNoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDWBXDJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDWBXDJW",
     "description": "On price, it's actually priced above Vxaop [2-Pack] 25 Inch Computer Privacy Screen Filter (16:9 Aspect Ratio), which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Smaller selection than more common sizes like 24 inch.",
     "specs": [
       "25 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/4113KWbVP1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZVQK62P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZVQK62P",
     "description": "The highest rating among confirmed 25 inch filters, at nearly the same price as the top pick, though on a smaller review base.\n\nOne spot below [2 Pack] 25 Inch Computer Monitor Privacy Screen in this ranking, it's priced lower than [2 Pack] 25 Inch Computer Monitor Privacy Screen. The compromise here is straightforward: Smaller review base than the top pick. What you gain in return: Highest rating among confirmed 25 inch filters. Whether that trade is worth it depends on which side matters more for your setup.\n\nWorth knowing before you decide: Highest rating among confirmed 25 inch filters. On the other side, Smaller review base than the top pick. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "25 inch, 16:9 aspect ratio",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "121",
     "imageUrl": "https://m.media-amazon.com/images/I/31Qwyj7-6bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C76Y36KZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C76Y36KZ",
     "description": "The cheapest of the three confirmed 25 inch options, also bundling anti-glare and blue-light filtering, at a smaller review base than the top pick.\n\nSitting just under Vxaop [2-Pack] 25 Inch Computer Privacy Screen Filter (16:9 Aspect Ratio), it's priced lower than Vxaop [2-Pack] 25 Inch Computer Privacy Screen Filter (16:9 Aspect Ratio). Here's the honest tradeoff: Smaller review base than the top pick. And here's what it gets you instead: Lowest price among the confirmed 25 inch options. That's the real difference between the two picks, not just a ranking number.\n\nWorth knowing before you decide: Lowest price among the confirmed 25 inch options. On the other side, Smaller review base than the top pick. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "25 inch, 16:9 aspect ratio",

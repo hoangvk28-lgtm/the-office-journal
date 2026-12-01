@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JgorojNWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KYGQL7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KYGQL7D",
     "description": "BANTEX 100553688 Desk Trays Pack of 6 Transparent Anthracite is the strongest all-around choice here. The specially profiled front prevents documents from falling out.\n\nVertical and step connection possible, a detail worth checking closely before choosing between this and BANTEX 100553684 Desk Trays Pack of 6 Transparent Green.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Specially profiled front prevents documents from falling",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31453JxzyWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KYH3Q9T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KYH3Q9T",
     "description": "BANTEX 100553684 Desk Trays Pack of 6 Transparent Green is a strong alternative worth comparing directly against the top pick. The specially profiled front prevents documents from falling out.\n\nBANTEX 100553688 Desk Trays Pack of 6 Transparent Anthracite lands in a similar spot overall, but the deciding factor between the two is vertical and step connection possible.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Specially profiled front prevents documents from falling",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21wCLIa25jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KYGPP67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KYGPP67",
     "description": "BANTEX 100553686 Desk Trays Pack of 6 Transparent is a strong alternative worth comparing directly against the top pick. The specially profiled front prevents documents from falling out.\n\nWeighing this against BANTEX 100553688 Desk Trays Pack of 6 Transparent Anthracite, vertical and step connection possible ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Specially profiled front prevents documents from falling",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31AILlI4RWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KYH5FVS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KYH5FVS",
     "description": "BANTEX 400050169 Desk Tray Colors is a strong alternative worth comparing directly against the top pick. The specially profiled front prevents documents from falling out.\n\nThe gap between this and BANTEX 100553688 Desk Trays Pack of 6 Transparent Anthracite isn't in the essentials, it shows up in vertical and step connection possible.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Specially profiled front prevents documents from falling",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QR3vpcOGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY68JHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY68JHT",
     "description": "BANTEX 100553683 Desk Trays Pack of 6 Transparent Blue is a strong alternative worth comparing directly against the top pick. The specially profiled front prevents documents from falling out.\n\nBANTEX 100553688 Desk Trays Pack of 6 Transparent Anthracite covers similar ground, though vertical and step connection possible is what tips the choice one way or the other.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Specially profiled front prevents documents from falling",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qNZ3qlrML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRFN3469?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRFN3469",
     "description": "Paper Junkie 6 Pack Stackable Letter Trays is a strong alternative worth comparing directly against the top pick. Keep paperwork separated and organized with 6 stackable trays designed to save desk and shelf space while keeping each level easy to access. 2 x 3 inches and is sized for standard letter-size papers, folders, worksheets, notebooks, and documents.\n\nAgainst BANTEX 100553688 Desk Trays Pack of 6 Transparent Anthracite, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Stackable letter trays",

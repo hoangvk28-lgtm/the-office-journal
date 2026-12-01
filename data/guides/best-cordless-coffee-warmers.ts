@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VCzvLZYAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC8DS2S5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC8DS2S5",
     "description": "KitchekShop Coffee Mug Warmer-Fastest Heating & Highest Temperature is the top pick in this comparison. Enjoy the fastest heating and highest temperature with our coffee warmer. Easily customize your drink’s warmth with four temperature settings: 131°f, 145°f, 167°f, and 185°f.\n\nSet next to Mug Warmer, Portable Charger, Wireless Coffee Cup Warmer for Desk, 3 Temp, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "Unparalleled heating speed",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416bZwDx6KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC32ZNMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC32ZNMR",
     "description": "Mug Warmer, Portable Charger, Wireless Coffee Cup Warmer for Desk, 3 Temp is the premium option here, positioned above the rest on price. Enjoy warm drinks anytime, anywhere. Customize your warmth with 3 heat levels (113°f (45°c) / 131°f (55°c)/ 149°f (65°c)).\n\nSide by side with KitchekShop Coffee Mug Warmer-Fastest Heating & Highest Temperature, the real difference worth noting is it’s also a portable power source.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Portable design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41o33HFMUKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9",
     "description": "House Gem Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. 3 Temperature settings & fast heating: choose 130°f, 150°f, or 176°f to quickly heat coffee, tea, milk, or cocoa and keep it at your preferred temperature. The large high-temperature-resistant glass surface fits most flat-bottom ceramic, glass, and stainless-steel mugs.\n\nSet next to KitchekShop Coffee Mug Warmer-Fastest Heating & Highest Temperature, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "3 Temperature settings & fast heating",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314OLI5LhsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1HPW9GG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1HPW9GG",
     "description": "Coffee Mug Warmer with Touch Control is a strong alternative worth comparing directly against the top pick. Plug-and-play USB-C powered makes this mug warmer convenient for home, office, or travel use. Sensitive touchscreen allows precise temperature adjustment across 3 heat settings, preserving the natural flavor of your coffee, tea, or cocoa.\n\nSet next to KitchekShop Coffee Mug Warmer-Fastest Heating & Highest Temperature, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "USB-C power & portable",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JA2BvJA2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCHXQYTC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCHXQYTC",
     "description": "Coffee Mug Warmer is a strong alternative worth comparing directly against the top pick. Well suited to use in offices, bedrooms, outdoor camping, dorms, and family living spaces, providing warmth and convenience wherever you are. With its portable size and detachable power cord, this mug warmer is easy to transport, ensuring that warmth is always within reach.\n\nKitchekShop Coffee Mug Warmer-Fastest Heating & Highest Temperature is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A coffee warmer's base plate size needs to actually match your mug's bottom diameter, and insulated or double-walled mugs are built to resist heat transfer, so they won't warm effectively on any plate regardless of wattage.",
     "specs": [
       "well suited to use in offices",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ealH+AeOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2SZ14HK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2SZ14HK",
     "description": "Mug Warmer Upgraded, Coffee Mug Warmer for Desk LEDs Light 3 Temp Settings is a strong alternative worth comparing directly against the top pick. Timer function of the coffee warmer allows to customize the shut-off time in the range of 1-12 hours. 2In heating panel is perfectly fits most sizes of mugs, which can be used to warm coffee, tea, milk, cocoa, also can as candle warmer.\n\nKitchekShop Coffee Mug Warmer-Fastest Heating & Highest Temperature covers similar ground, though coffee cup warmer is the ideal choice for giving to parents, friends and lovers, etc is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered coffee warmers are convenient for a desk with no free outlet but run at lower wattage than wall-powered models, so real heating strength is weaker for a large or already-cold mug.",
     "specs": [
       "Mug warmer with lights",

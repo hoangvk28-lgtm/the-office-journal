@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C1YH6eGeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGPYV8GQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGPYV8GQ",
     "description": "This pad prints a blue-and-red honeycomb pattern on a 31.5 x 11.8-inch cloth surface, 3mm thick, enough to cover a keyboard and mouse.\n\nIts 11.8-inch depth is shallower than the XXL pads here, so it won't reach under a monitor.",
     "specs": [
       "Size: 31.5 x 11.8\" (800 x 300 mm)",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41p+6h-iDcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G9KJX4RX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G9KJX4RX",
     "description": "The blue XXL honeycomb pad covers more of the desk, 35.4 x 15.7 inches, with a superfine cloth surface, a waterproof coating that wipes clean and a non-slip rubber base.\n\nIt's the same design as the red XXL pad at the same price; choose by color.",
     "specs": [
       "Size: 35.4 x 15.7\"",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413ybvZkP6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRB1KFPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRB1KFPV",
     "description": "The gold honeycomb pad is the least expensive here, under $10 at the time of writing: 31.5 x 11.8 inches, 3mm thick, with a gold hexagon print.\n\nLike the other 31.5-inch pad, it's shallow and covers keyboard and mouse only.",
     "specs": [
       "Size: 31.5 x 11.8\"",
@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UUbKxd3ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G9LJ2CWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G9LJ2CWD",
     "description": "This is the red counterpart of the blue XXL pad: 35.4 x 15.7 inches, superfine cloth with a waterproof coating, and a non-slip rubber base, at the same price at the time of writing.",
     "specs": [
       "Size: 35.4 x 15.7\"",
@@ -160,7 +160,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GrFq6AhLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5MCYVKD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5MCYVKD",
     "description": "This pad offers a different red honeycomb design at 35.4 x 15.7 inches, with a smooth, soft surface and printing the maker describes as high-definition.\n\nIt was the most expensive pad here at the time of writing, by a dollar. The listing summary doesn't mention a waterproof coating or base type.",
     "specs": [
       "Size: 35.4 x 15.7\"",

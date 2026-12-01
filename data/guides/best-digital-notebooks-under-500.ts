@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "The reMarkable 2 is the choice if you want to stop scanning pages altogether: it is a standalone e-ink tablet you write on directly, with notes stored and synced digitally, and the Marker Plus stylus is included.\n\nreMarkable describes battery life in weeks, and the device is designed as a distraction-free writing tool rather than a general tablet. The display is black and white.\n\nIt costs many times more than a Rocketbook, and some cloud and conversion features may depend on a subscription; check reMarkable's current terms before buying.",
     "specs": [
       "Type: e-ink tablet",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-39oI5gtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK",
     "description": "The Rocketbook Core is the low-cost default: a letter-size reusable notebook with dotted pages that you write on, scan with the Rocketbook app, and wipe clean.\n\nThe full 8.5 x 11-inch page gives plenty of room, and Rocketbook's app is well established. It needs a compatible erasable pen, and notes only become digital when you scan them.\n\nIf you want structured planner pages, the Fusion adds them for a few dollars more.",
     "specs": [
       "Type: reusable paper notebook",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31PNIC3U3AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B33BQL8X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B33BQL8X",
     "description": "The Rocketbook Flip in teal suits anyone who switches between lined notes and dot-grid sketches or lists: it combines both page styles in a flip-over notepad format.\n\nIt works the same way as the Core: write with a compatible erasable pen, scan with the app, wipe clean. The listing gives 16 sheets.\n\nThe listing gives an 8.5 x 11-inch size but the product is described as a notepad; check the current listing for the actual page size before ordering.",
     "specs": [
       "Type: reusable paper notepad",
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41dnaLOfVqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JPMDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JPMDC",
     "description": "The executive-size Rocketbook Flip is the more portable version: 6 x 8.8 inches, easier to carry than a letter-size notebook but with more room than a pocket pad.\n\nIt uses the same write, scan and wipe routine and needs a compatible erasable pen. At the time of writing it is the lowest-priced Rocketbook here.\n\nThe Flip bundle is the same size and adds a pen and cleaning cloth for about a dollar more, which is likely the better buy if you do not already have a pen.",
     "specs": [
       "Type: reusable paper notepad",
@@ -155,7 +155,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41oSOgieC8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087QN42VM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087QN42VM",
     "description": "The Rocketbook Flip bundle is the easiest place to start: it includes the compatible pen and a cleaning cloth with a 6 x 8.8-inch notepad of dotted and lined pages.\n\nThat saves a separate purchase, and at the time of writing it costs only slightly more than the Flip without a pen.\n\nLike the other Rocketbooks, notes become digital only when you scan them.",
     "specs": [
       "Type: reusable paper notepad",
@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Rr5sOXeTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RSH69HC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RSH69HC",
     "description": "The Rocketbook Fusion is for people who want their schedule and notes in one place: it combines structured planner pages with regular notebook pages in an executive 6 x 8.8-inch size.\n\nThe planner layout suits weekly agendas and task lists, and because the pages wipe clean, it can be reused from week to week.\n\nThe structured pages leave less room for free-form notes, and it needs a compatible erasable pen.",
     "specs": [
       "Type: reusable paper notebook",
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM5RJPa2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5P2186C",
     "description": "The SyncPen set is the lower-cost way to get notes onto your phone as you write: the Bluetooth pen works with dot-pattern paper and syncs to an app in real time.\n\nThe listing also mentions handwriting recognition (OCR) and audio recording, which removes the scanning step of a Rocketbook. The pen needs periodic charging.\n\nThe listing does not give an OCR accuracy figure, and SyncPen is a smaller brand, so we would read recent buyer feedback on recognition before relying on it.",
     "specs": [
       "Type: smart pen and paper set",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/411Fba5TlmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM3WLT2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM3WLT2H",
     "description": "The Ophayapen set is the alternative to the SyncPen, with a compact pen and notebook combination that syncs to a phone in real time.\n\nIt costs about $20 more than the SyncPen at the time of writing, and the listing does not describe OCR or audio recording, so on paper the SyncPen offers more for less. The pen needs periodic charging.\n\nOphayapen is a smaller brand, so recent buyer feedback is worth checking.",
     "specs": [
       "Type: smart pen and paper set",

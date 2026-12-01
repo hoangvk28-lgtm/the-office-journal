@@ -187,7 +187,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 6,242 Amazon ratings",
     "reviews": "6,242 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21HCB-DymBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ1SWDNB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ1SWDNB",
     "description": "A compact 3-sided design with 6 outlets and 3 USB ports (including 1 USB-C), a solid balance of small footprint and real capacity. Flat plug for tight wall clearance on a small desk.\n\n3-sided design fits wider adapters despite compact size. On price, it comes in below TESSAN Small Flat Plug Power Strip, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Flat plug still requires strip-body placement space.",
     "specs": [
       "6 outlets, 3 USB ports (1 USB-C)",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,879 Amazon ratings",
     "reviews": "3,879 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31mZFgA530L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ1G18T3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ1G18T3",
     "description": "A ultra-thin, small design for the tightest desk corners or beside a monitor stand, with a strong rating base. Flat plug for wall clearance.\n\nOn the other side, Verify outlet count matches your actual device needs.",
     "specs": [
       "Ultra-thin, small design",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 12,978 Amazon ratings",
     "reviews": "12,978 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31mmZ8+YtxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKJKL5DF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKJKL5DF",
     "description": "A short 1ft cord, ideal if your small desk sits directly against or very close to a wall outlet, avoiding excess cord to manage in a tight space.\n\nOn the other side, No USB ports confirmed.",
     "specs": [
       "1ft short cord, flat plug",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 28,893 Amazon ratings",
     "reviews": "28,893 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41KswK3B2OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V32PJ59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V32PJ59",
     "description": "The real tradeoff against that pick: Only 3 AC outlets.\n\nOn the other side, Shared USB power budget across 4 ports.",
     "specs": [
       "3 outlets, 4 USB ports (incl. USB-C)",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 8,127 Amazon ratings",
     "reviews": "8,127 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eM1NkEevL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC6GXZSV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC6GXZSV",
     "description": "8 outlets and 4 USB ports (2 USB-C) at a low price, more capacity than the truly compact picks in this guide if you're willing to accept a slightly larger footprint.\n\nOn the other side, Not the smallest option here.",
     "specs": [
       "8 outlets, 4 USB ports (2 USB-C)",

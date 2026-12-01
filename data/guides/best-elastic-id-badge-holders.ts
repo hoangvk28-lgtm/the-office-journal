@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ku4cDxp0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLL846RB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLL846RB",
     "description": "2 Pack Retractable Name Badge Holder Reel with Belt Clip is our overall pick in this lineup. Belt clip on the back of retractable badge holder reel clip can easily clips onto belts, pockets, necklines, backpack, or your current lanyards, preventing the badge reel holder from falling off. Retractable badge reel is made of high quality ABS plastic and stainless steel, which is strong and durable.\n\nKcgani 1 Pcs Arm ID Badge Holders for Men Clear Window Leather ID Armband is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Sturdy belt clip",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31w+8xATZpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F938CZ6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F938CZ6R",
     "description": "Kcgani 1 Pcs Arm ID Badge Holders for Men Clear Window Leather ID Armband is a strong alternative worth comparing directly against the top pick. The leather badge holder is made of leather material with transparent windows, lightweight and tough. The wristband wallet features a clear front window for easy access to ids, and is equipped with display window for quick and secure entry into locked doors and scanners.\n\n2 Pack Retractable Name Badge Holder Reel with Belt Clip covers similar ground, though the id holder is easy to carry id cards, work permits, photos, tickets and so on is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Sturdy arm id badge holder",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xo7f+9TCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL22BZM3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL22BZM3",
     "description": "Uniclife 5 Pack Arm Badge Holders for Work Gym Running is a strong alternative worth comparing directly against the top pick. Made of thick, sturdy PVC that resists tearing, wear, and scratches for long-term use. Ultra-elastic arm band stretches for a snug, comfortable fit on any uniform or clothing.\n\nHeld up against 2 Pack Retractable Name Badge Holder Reel with Belt Clip, both cover the basics equally well, what actually separates them is coordinate seamlessly with any uniform or outfit!.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "4.4\" L x 2.7\" w",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412vTdSd23L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN34CHLS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN34CHLS",
     "description": "4Pcs Waterproof Armband ID Card Holder is a strong alternative worth comparing directly against the top pick. Get 4 high-quality armbands in one convenient pack. Features a strong, elastic strap that stretches to fit most arm sizes comfortably and securely.\n\nSide by side with 2 Pack Retractable Name Badge Holder Reel with Belt Clip, the real difference worth noting is the transparent PVC sleeve is entirely waterproof, sweatproof, and resistant to light scratches.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "4-Pack universal value",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RlHxqCMZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79",
     "description": "MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge is a strong alternative worth comparing directly against the top pick. The set is composed of PC retractable keychain and PC badge holder, heavy-duty original design, durable and stylish! 5 inches, and the door can be opened quickly and easily without pulling out the key.\n\nAgainst 2 Pack Retractable Name Badge Holder Reel with Belt Clip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Original design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415+s5MKxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BPXKWMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BPXKWMW",
     "description": "Retractable Badge Reel with Claw Clasp and Clip for Id Card Holders (2Pack) is the most affordable pick here that still clears the capability floor for this category. These retractable badge reels are especially useful for active work or sporting environments.\n\nHeld up against 2 Pack Retractable Name Badge Holder Reel with Belt Clip, both cover the basics equally well, what actually separates them is 2×Black retractable reel carabiner.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Size and weight",

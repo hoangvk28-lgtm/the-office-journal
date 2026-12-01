@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TP6JigMgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFGPD2FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFGPD2FW",
     "description": "2 Pack Wooden Small Dog Tape Dispenser Desk(Black and Brown) is the strongest all-around choice here. Includes 2 cute tape dispensers (black & brown shiba inu designs) to match your mood or share with friends. Well suited to home, office, or school desks.\n\nScotch Magic Tape with Scotch Desktop Dispenser covers similar ground, though lightweight (easy to carry) and fun for kids, students, or coworkers is what tips the choice one way or the other.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "2 cute tape dispensers",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gh7ZAWRfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G",
     "description": "Scotch Magic Tape with Scotch Desktop Dispenser is the priciest pick in this lineup. Rolls of scotch magic tape and tape dispenser mends rips and tears acquired during the holidays securely, permanently and invisibly. Clear tape that gives you a strong, secure and permanent seal using trusted 3m adhesive technology.\n\n2 Pack Wooden Small Dog Tape Dispenser Desk(Black and Brown) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Invisible tape",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vhPG65jlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YLS9G1X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YLS9G1X",
     "description": "Desktop Tape Dispenser Heavy Duty Desk Accessories Floral Office Tape Dispensers is a strong alternative worth comparing directly against the top pick. Mini desktop office tape dispenser is small, easy to carry and store, does not take up too much desktop space, ideal for office, home or travel use. The comfortable design makes the user less likely to feel tired during frequent cutting operations, while saving the trouble of finding break points and pulling the tape.\n\nAgainst 2 Pack Wooden Small Dog Tape Dispenser Desk(Black and Brown), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Roseup desktop tape dispenser is usually designed with intuitive one-handed operation mechanism",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hCnCKNh5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRCXFJ7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRCXFJ7G",
     "description": "Aacehlh Desktop Tape Dispenser, 1 Pack Green Tape Dispensers with 12Rolls is a strong alternative worth comparing directly against the top pick. Includes 1 pack green tape dispensers and 12 rolls clear tapes. The tape dispenser measures approx.\n\nFashionable appearance, non-slip base, can be used anywhere, which is the main thing that distinguishes this pick from 2 Pack Wooden Small Dog Tape Dispenser Desk(Black and Brown).\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "1 pack green tape dispensers and 12 rolls clear tapes",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is the most affordable pick here that still clears the capability floor for this category. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nHeld up against 2 Pack Wooden Small Dog Tape Dispenser Desk(Black and Brown), both cover the basics equally well, what actually separates them is replaceable core hub holds up to 1 in.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Classic tape dispenser",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GY7RTMHiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPFF8H1C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPFF8H1C",
     "description": "Desktop Tape Dispenser Pink, Weighted Nonskid Base, Includes 6 Rolls of Tape is a strong alternative worth comparing directly against the top pick. Keep your workspace organized and stylish with this desktop tape dispenser featuring a weighted nonskid base for stability. 71 inch x 1000 inches, ensuring long-lasting use for all your adhesive needs.\n\n2 Pack Wooden Small Dog Tape Dispenser Desk(Black and Brown) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Keep your workspace organized and stylish with this desktop",

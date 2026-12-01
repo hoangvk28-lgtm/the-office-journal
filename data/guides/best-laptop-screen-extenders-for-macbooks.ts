@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 800+ Amazon ratings",
     "reviews": "800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51k2TKAKpxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVWQ6KZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVWQ6KZS",
     "description": "Explicit Mac compatibility marketing with a fit range covering 13-17 inch laptops, appropriate across MacBook Air and MacBook Pro sizes, dual USB-C/HDMI connectivity avoids driver-dependency concerns entirely.\n\nExplicit Mac compatibility marketing and driver-free design. On price, it comes in below KEFEYA Laptop Screen Extender, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 14-inch size may feel small next to a 16-inch MacBook Pro.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,800+ Amazon ratings",
     "reviews": "4,800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "On the other side, 14-inch size may feel small next to larger MacBook Pro screens.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 400+ Amazon ratings",
     "reviews": "400+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Feag3IGpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHKY6JCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHKY6JCC",
     "description": "A patented swivel attachment mechanism with explicit Mac compatibility, appropriate for buyers wanting a premium, precision-engineered clip specifically designed to accommodate varied laptop lid geometries across the MacBook range.\n\nOn the other side, Verify current fit against your specific MacBook generation.",
     "specs": [
       "14-inch swivel attachment",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 80+ Amazon ratings",
     "reviews": "80+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41TADlz3duL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZGP489?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZGP489",
     "description": "3 inch range covering most MacBook Air and Pro sizes.\n\nOn the other side, Higher price than the budget-tier KEFEYA options.",
     "specs": [
       "15.6-inch, two-cable USB-C/HDMI",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 300+ Amazon ratings",
     "reviews": "300+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414dkL7KxQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZVD25G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZVD25G",
     "description": "6-inch sibling of the SideTrak swivel design, appropriate for buyers with a 16-inch MacBook Pro wanting a proportionally sized attached screen rather than a smaller 14-inch panel.\n\n6-inch size proportional to bigger 16-inch MacBooks.\n\nOn the other side, Verify current clip fit against your specific MacBook generation.",
     "specs": [
       "15.6-inch swivel attachment",

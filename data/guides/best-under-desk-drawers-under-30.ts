@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31N3ejChRtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1579M7W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1579M7W",
     "description": "Yuntop 1 Pcs Under Desk Drawer is the top pick in this comparison. No need to punch holes for installation. 1inch; the large capacity can store items of various sizes, such as pens, erasers, calculators, earphones and remote controls, etc.\n\nSet next to Under Desktop Drawer Storage Box, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Under desk drawer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21z2SApgvsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQX4JNHB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQX4JNHB",
     "description": "Under Desktop Drawer Storage Box is the most affordable pick here that still clears the capability floor for this category. Double faced adhesive tape and drawer style design, include 8 pcs screws and 2 pcs double-sided tape for mounted.\n\nSide by side with yuntop 1 Pcs Under Desk Drawer, the real difference worth noting is under mirror cabinet organizer, under the large drawer for classification.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "2 Pcs white",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21tnrYJqBcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGRLQHBT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGRLQHBT",
     "description": "2pcs Under Desk Drawers is a strong alternative worth comparing directly against the top pick. No drilling, no nails, can be used directly. The drawers for under desk adopt a pull-out sliding design, which is smooth and not stuck, and can be firmly installed under your table without taking up your desktop space, so that your desktop is no longer messy.\n\nYuntop 1 Pcs Under Desk Drawer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Exquisite material",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414u0pEO3NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHKPWPZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHKPWPZD",
     "description": "YOUEON 3 Pack Under Desk Drawer Slide Out is a strong alternative worth comparing directly against the top pick. The under desk organizer is made of thickened high quality pp, sturdy and wear-resistant.\n\nYuntop 1 Pcs Under Desk Drawer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Youeon under desk storage drawers come in three sizes",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MyB9XxNwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2P5R8M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2P5R8M",
     "description": "Spacrea Desk Organizers and Accessories is a strong alternative worth comparing directly against the top pick. This small printer stand fully utilizes the open space beneath your printer to maximize storage capacity.\n\nHeld up against yuntop 1 Pcs Under Desk Drawer, both cover the basics equally well, what actually separates them is this desktop stand is a practical and versatile addition to your home office.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Space saving",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YpYvY4LwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ",
     "description": "Homeify Under Desk Drawer Organizer Clamp-On is the premium option here, positioned above the rest on price. Installs in minutes with no drilling required. Clear the clutter from your home and office desk with the modern hidden under desk drawer organizer.\n\nWeighing this against yuntop 1 Pcs Under Desk Drawer, the 2 pull out drawers were designed to fit all your office supplies in one tidy spot ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Installs in minutes with no drilling required",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kBzfziBgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMVG51FV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMVG51FV",
     "description": "Homfanseec 2 Pack Under Desk Drawer Organizer, Under Desk Drawer, Under Desk is a strong alternative worth comparing directly against the top pick. 18 inches, to meet your different storage needs. We provide enhanced traceless tape.\n\nYuntop 1 Pcs Under Desk Drawer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Package content",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51O1JE8ApgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Q5T51S9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Q5T51S9",
     "description": "FRETONBA Under Desk Drawer for Stationery is a strong alternative worth comparing directly against the top pick. This under desk drawer makes full use of under-table space to gather small items for easy access. 6 kg) weight capacity for reliable everyday use.\n\nComplete with strong self-adhesive strips, this drawer installs easily without drilling or tools, a detail worth checking closely before choosing between this and yuntop 1 Pcs Under Desk Drawer.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Hidden storage & organization",

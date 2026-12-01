@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zm98jymPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B007I8R97O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B007I8R97O",
     "description": "MimioTeach is Boxlight's legacy portable conversion hardware, a sensor bar that pairs with a projector and existing whiteboard surface to add interactivity, positioned as budget conversion hardware rather than an all-in-one panel.\n\nAs a legacy product, buyers should verify current software and driver support before purchase, since Boxlight's newer interactive panel lines have largely superseded this hardware for fresh classroom deployments.",
     "specs": [
       "Portable sensor-bar conversion system",
@@ -136,7 +136,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/1107hZL5PoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000G1E79S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000G1E79S",
     "description": "Mimio Interactive activates any suitable whiteboard surface into an interactive area up to 8 feet by 4 feet (107-inch diagonal), a large interactive canvas for a fraction of the price of a fixed flat-panel system.\n\nLightweight and portable, it installs permanently or temporarily depending on the room, and a rich template and content gallery library lets teachers create and share their own materials rather than starting from a blank slate every session.",
     "specs": [
       "Portable sensor bar, up to 8ft x 4ft area",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XwL44tfoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MZXDGZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MZXDGZ2",
     "description": "The IPEVO IW2 turns any flat surface into an interactive whiteboard using an included Interactive Pen with no Wi-Fi required, at a fraction of the price of a fixed flat-panel system, portable conversion hardware rather than an all-in-one display.\n\nFree IPEVO Annotator software handles drawing and annotation for remote teaching, and the pen doubles as a mouse-cursor remote for online conferencing, letting you sketch and share ideas through any video conferencing software while collaborating across distance.",
     "specs": [
       "Portable pen-based conversion system",
@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dOIZ7eXEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14MCG58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14MCG58",
     "description": "This portable system connects to a computer via USB and a projector via HDMI/VGA, turning nearly any wall or projection surface into an interactive whiteboard, compatible across Windows XP through Windows 11 for broad legacy compatibility.\n\nA 360-degree adjustable design plus automatic calibration means setup after moving rooms is fast without manual recalibration steps, and the high-precision smart pen supports multiple simultaneous users writing on surfaces up to 90 inches.",
     "specs": [
       "Portable sensor + pen system, up to 90in surface",

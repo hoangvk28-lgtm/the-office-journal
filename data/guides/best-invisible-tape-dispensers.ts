@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31se2nxJixL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IF79",
     "description": "Scotch Desktop Tape Dispenser is the strongest all-around choice here. Scotch classic desktop tape dispenser that works with a wide variety of scotch office tape products. Economical dispenser has a weighted base that allows for one-hand dispensing and a sharp cutting blade that will last for years.\n\nScotch Magic Tape with Scotch Desktop Dispenser covers similar ground, though replaceable core hub holds up to 1 in is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Classic tape dispenser",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gh7ZAWRfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Y52D5G",
     "description": "Scotch Magic Tape with Scotch Desktop Dispenser is the priciest pick in this lineup. Rolls of scotch magic tape and tape dispenser mends rips and tears acquired during the holidays securely, permanently and invisibly. Clear tape that gives you a strong, secure and permanent seal using trusted 3m adhesive technology.\n\nScotch Desktop Tape Dispenser is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Invisible tape",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dWHpgrE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01C5IHGJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01C5IHGJW",
     "description": "Scotch Magic Tape is a strong alternative worth comparing directly against the top pick. Rolls of scotch magic tape with dispenser mends rips and tears acquired during the holidays securely, permanently and invisibly. Use this office tape for permanent, secure paper mending, including mounting, quick fixes, project additions and repairing items like textbooks, library pages, arts and crafts projects or study materials.\n\nSet next to Scotch Desktop Tape Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Invisible tape",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4187l+feCBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000DH8HT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000DH8HT",
     "description": "Scotch Magic Tape is a strong alternative worth comparing directly against the top pick. Rolls of scotch magic tape mends rips and tears acquired during the holidays securely, permanently and invisibly. Tape glides off easy-to-use scotch tape dispensers (sold separately) smoothly and cuts easily.\n\n75 in ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Refill tape",

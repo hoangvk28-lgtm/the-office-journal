@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51EYmeAgokL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPL49B23?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPL49B23",
     "description": "This 111Wh (30,000mAh) station documents specific real-world runtimes: 6+ phone charges, 3+ tablet charges, about 2 hours running a 40W CPAP, and about 10+ hours for a small fan, concrete numbers rather than vague claims. The included 21W foldable panel reaches full charge outdoors in 6-7 hours with a genuine 23% conversion efficiency and 10 different DC connector sizes for wide compatibility.\n\n92 lbs) are backpack-portable. A 3-level LED flashlight and a separate 2-level light panel both include SOS mode, and an AC charger reaches full charge in about 6 hours, positioning this specifically for hiking, off-grid, and power-outage emergency kits.",
     "specs": [
       "111Wh, includes 21W solar panel (23% eff.)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-iEbY4HJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHK5HYTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHK5HYTJ",
     "description": "8Wh station charges from 0-80% in 2 hours via the included AC charger, with the bundled foldable 21W panel reaching 80% in 5-7 hours of harnessed sunlight. 0 USB, standard USB, USB-C PD, and a 12V DC port.\n\nThe listing is direct that devices over 80W (peak 120W) can damage the unit, worth confirming appliance wattage before use. Built-in LED flashlight with SOS mode and a light panel add genuine emergency utility, and this positions specifically for beach parties, RV travel, and home emergencies where 80W-class devices cover the need.",
     "specs": [
       "88.8Wh, 80W (120W peak), 2.29 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ab5fPKhaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNR7HQSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNR7HQSQ",
     "description": "Eight output ports cover 2x 80W/110V AC outlets and multiple USB types, powering portable TVs, laptops, radios, mini fridges, and CPAP devices all within the 80W limit.\n\nThree recharge methods (included AC adapter about 4-5 hours, 19V car charger not included, or direct solar via 15-25V panels not included) give real flexibility for those wanting to source their own solar setup. The listing specifically warns this cannot power an air mattress and shouldn't be used in confined, high-temperature, damp, or dusty environments, and a 3-level LED flashlight with SOS mode rounds out the emergency features.",
     "specs": [
       "88.8Wh, 80W (120W peak), 2.29 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XOx4JZfAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP9HF69W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP9HF69W",
     "description": "The included 40W foldable panel at 23% conversion efficiency reaches 80% charge outdoors in 6-7 hours, and the included AC charger reaches 80% in just 4 hours.\n\n0 USB, and a Type-C port, with a light panel offering reading and SOS modes for genuine nighttime safety. 87 lb panel, this is heavier than Takki's smaller models but scales the capability for extended camping trips and home emergency use.",
     "specs": [
       "222Wh, 250W, includes 40W solar panel",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mcucuXm1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NTXWX7S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NTXWX7S",
     "description": "9” Exhaust Hose is the top pick in this comparison. This window kit keeps your room cool for longer and save electricity charges. This window sealing kit is made of pvc, which does not deteriorate easily and can be used year after year.\n\nFits for sliding window or sliding door, embed the plates into the window track and supplement with window seal strip to achieve a good sealing effect, a detail worth checking closely before choosing between this and 14,000 BTU Portable Air Conditioner.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Good sealing",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GDG31afML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV",
     "description": "14,000 BTU Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Summer electric bills shouldn't make you sweat twice. Most portable air conditioners sound like a constant conversation in your room.\n\n9” Exhaust Hose, the real difference worth noting is start cooling before you walk through the door.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Cool the heat, not your bills",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E2RKFh16L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453",
     "description": "GrowthWing 14,000 BTU Smart WiFi Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Control your ac anytime through the app, voice commands, or the included remote.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "12,000 BTU ASHRAE cooling power, an upgraded compressor",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11GnmMSKD-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9LM6CJD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9LM6CJD",
     "description": "Hisense 8,000 BTU DOE/SACC (10,000 ASHRAE) Portable Air Conditioner Dual Hose & is a strong alternative worth comparing directly against the top pick. 8,000 BTU doe/SACC (10,000 ASHRAE). 3-in-1 operation - enjoy cooling, dehumidifying, and fan mode with our versatile 3-in-1 portable air conditioner.\n\n9” Exhaust Hose, the real difference worth noting is dual-hose technology - dual hose technology provides faster, more efficient cooling and consistent room temperatures.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "8,000 BTU doe/SACC (10,000 ASHRAE)",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uf2eaiD6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ",
     "description": "BLACK+DECKER Smart Portable Air Conditioner is the priciest pick in this lineup. Our 14,000 BTU ASHRAE (10,200 BTU SACC) air conditioner also functions as a dehumidifier & fan. 09) in rooms up to 700 sq.\n\n9” Exhaust Hose lands in a similar spot overall, but the deciding factor between the two is this smart air conditioner allows wi-fi connectivity and can be controlled using our mobile app available on ios and google play stores, and voice controlled by amazon alexa or google assistant.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Three-in-one unit",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k8i3+EmEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0951MYZ8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0951MYZ8J",
     "description": "LEZIFU Portable Air Conditioner Kit with Hose is a strong alternative worth comparing directly against the top pick. This window kit keeps your room cool for longer and save electricity charges. This window seal kit is made of high-quality pvc, which anti-extrusion, anti-aging, and can be used year after year.\n\n9” Exhaust Hose, the real difference worth noting is it is suitable for most vertical and horizontal sliding windows and can be freely stretched and adjusted in length.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Strengthen sealing",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m-z7iHpEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWL2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWL2",
     "description": "BLACK+DECKER Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 9000 BTU (5,300 BTU SACC) air conditioner also functions as a dehumidifier & fan. 8”) in rooms up to 400 sq.\n\n9” Exhaust Hose, both cover the basics equally well, what actually separates them is thanks to casters on the bottom and side handles on both sides of the small air conditioner, this air cooler can be moved from room to room without any hassle.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Three-in-one unit",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-hvOw3JQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQLZ14QH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQLZ14QH",
     "description": "14,000 BTU Portable Air Conditioner with WiFi & Remote Control is a strong alternative worth comparing directly against the top pick. 14,000 BTU cooling with an enlarged 77° air outlet, using eco-friendly r32 refrigerant for faster, greener cooling. Designed for light sleepers, our noise-reduction technology keeps sound levels as low as 48db, quieter than a library conversation.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "14,000 BTU cooling with an enlarged 77° air outlet",

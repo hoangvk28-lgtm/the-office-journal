@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MOGpMRJyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSDX8LTM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSDX8LTM",
     "description": "Built-in 10ms UPS automatically switches to battery power during outages, keeping WiFi routers and CPAP machines running without interruption from a 640Wh capacity. Industry-leading PowerRaise technology handles 1200W surge appliance startup loads that a standard 600W rating might otherwise trip.\n\n5-hour full AC charge keeps the unit ready for emergencies, and eight output ports across 4 AC outlets plus USB power up to 8 devices at once. The automotive-grade LiFePO4 battery rates for 4000+ cycles in a durable metal enclosure with better heat dissipation, and pure sine wave delivery protects laptops and medical devices, with a genuine 5-year warranty backing it. Note the unit is UL-labeled for indoor or dry outdoor use only, not rain or wet conditions.",
     "specs": [
       "640Wh, 600W (1200W surge)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+D1tNXreL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F",
     "description": "8 lbs with a foldable handle it stays liftable for camping trips.\n\nThe LFP battery retains over 70% capacity after 4000 cycles, a documented decade-plus lifespan. Three pure sine wave AC ports, two USB-C, one USB-A, and a DC car port cover most devices at once, and the app's 30dB quiet overnight mode is a genuine option for light sleepers.",
     "specs": [
       "1070Wh, 1500W AC, 3000W surge",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-FpfEmNSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ92B5SQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ92B5SQ",
     "description": "1500W pure sine wave AC output effortlessly powers refrigerators, power tools, and medical equipment from a 960Wh capacity documented to run a small refrigerator for a full day. Ten output ports include four 1500W AC outlets, dual USB-C (33W and 100W), a DC 5525 port, a cigar port, and dual USB-A, plus a 5W LED light for camping nights.\n\n4 hours, and the included AC charger achieves 1000W charging for a full charge in just 70 minutes. App control sets the unit to operate at a quiet 25dB, ideal for indoor office or bedroom use, and under-20ms UPS keeps computers, WiFi, and fish tanks running through blackouts. 4 inch frame, it's portable for RV or trunk storage.",
     "specs": [
       "960Wh, 1500W AC, 23.9 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kdaoQl9LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR",
     "description": "1000W continuous power (2000W peak) through pure sine wave AC outlets safely powers laptops, CPAP devices, mini-fridges, and rice cookers. Ten devices connect simultaneously across dual AC outlets, USB-C PD 60W, three USB-A QC ports, a wireless pad, a car port, and dual DC outputs, with individual switches controlling each module independently.\n\nTriple MPPT charging technology accepts AC wall power, 800W MPPT solar panels, or a 12V car port, with pass-through charging enabling simultaneous charge and discharge. The automotive-grade battery is rated for over 2000 charge cycles, and at 17 pounds with an ergonomic handle, it's built for one-handed transport with a 24-month warranty backing it.",
     "specs": [
       "999Wh, 1000W (2000W peak), 17 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W9wae+RPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W",
     "description": "1000W pure sine wave output (2000W surge) supports up to ten simultaneous devices across AC, USB QC, USB-C PD, DC, and wireless charging ports. The battery management system stops charging automatically when full and applies the same overcurrent protection to solar input, guarding against fried circuits on both ends.\n\nBuilt-in MPPT specifically extracts maximum power from variable solar input, and dual silent cooling fans keep the unit from overheating during extended use. Three recharge paths (AC, solar, car) give genuine flexibility, and GRECELL includes a cable storage bag alongside all three charging cable types in the box.",
     "specs": [
       "999Wh, 1000W (2000W surge)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YTEqBbTsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC",
     "description": "4 lbs, this is built for grab-and-go storm prep, delivering a full 600W continuous output, twice the typical output for entry-level stations this size, with Power Lifting Mode pushing to 1500W for serious loads.\n\nEight charging modes include 380W fast wall charging (0-80% in 45 minutes, full in 70 minutes battery-safe), plus solar and car charging options. The 10ms ultra-fast UPS switch protects CPAP machines, laptops, and routers specifically during winter storms and blackouts.",
     "specs": [
       "288Wh, 600W (1500W Power Lifting)",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IS1FdQH+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C85LBCWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C85LBCWP",
     "description": "Dual wireless charging pads let two phones charge cordlessly at the same time, a distinct feature among the eight total ports here spanning AC outlets, USB-A, USB-C, and 12V DC. The 296Wh lithium-ion battery (80,000mAh) powers devices under 600W including mini fridges, cooling fans, drones, and projectors.\n\nPure sine wave 110V AC output at 600W protects sensitive electronics better than modified sine wave designs, and the flexible handle eases carrying to an RV, campsite, or blackout scenario. Three recharge paths include wall socket, car cigarette lighter, and solar panel (13-24V, 100W+ recommended, not included), with a specific tip to recharge every 3 months and keep the battery above 30%.",
     "specs": [
       "296Wh, 600W, dual wireless charging pads",

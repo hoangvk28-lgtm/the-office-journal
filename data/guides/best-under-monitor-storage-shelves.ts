@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gO3CCIg1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T",
     "description": "Gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders is the top pick in this comparison. The dual monitor stand features two magnetic pen holders and a drawer, allowing you to easily organize your desk accessories and office supplies, keeping your workspace clear and tidy for easier access. The gianotter monitor stand for desk can adjust the monitor height to eye level, reducing neck and eye strain, improving posture, and enhancing focus and work efficiency.\n\nOPNICE Desk Organizers and Accessories is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Ample storage space",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ja9BAK1RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5PPDTVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5PPDTVR",
     "description": "OPNICE Desk Organizers and Accessories is a strong alternative worth comparing directly against the top pick. Easily adjust your monitor or laptop screen height using the ergonomic desk shelf for top of desk.\n\nRaise your monitor height with this monitor riser to free up space underneath, a detail worth checking closely before choosing between this and gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Clear workspace clutter effortlessly",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fQGd7gfYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS98T287?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS98T287",
     "description": "ECOLOVI Adjustable Wood Computer Monitor Stand Riser is a strong alternative worth comparing directly against the top pick. 10\") so you can raise your screen to the ideal eye level. 00\" storage area underneath, this monitor riser creates extra room for keyboards, notebooks, office supplies, and accessories.\n\nAgainst gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Ergonomic height adjustment",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kXsB4wAcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F29JLVRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F29JLVRH",
     "description": "Gugsey Computer Monitor Stand for Desk is a strong alternative worth comparing directly against the top pick. 9inches for small space like dormitory and samll desk. { High-quality material } the monitor riser is made of metal, which ensures the stability and durability of the product for a long-lasting use.\n\nSet next to gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "{ Compact size } this computer monitor stand riser",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-DqZBGPOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2RTY746?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2RTY746",
     "description": "WALI Computer Monitor Stand for Desk is the best-value option in this roundup, priced lowest without a real capability gap. 3 inches plastic shelf that fits most flat screen displays, laptops, and printers, with a maximum support weight of up to 44 lbs (20kg). The computer stand has a large sturdy platform with vented holes, this stand will prevent overheating and keep the device running cool.\n\nWeighing this against gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders, tools are not required for assembly of this computer accessories ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. An under-monitor shelf's clearance is specific to your own monitor stand height, measure the actual gap before buying rather than trusting a generic size listing.",
     "specs": [
       "Monitor stand for the desk has a large 14.6 x 9.3 inches",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YEL4BLDcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCC5S4SX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCC5S4SX",
     "description": "Simple Trending 2-Tier Metal Dual Monitor Stand with USB & 2 Drawers is the priciest pick in this lineup. Raises screens to eye level (7\"). 5\"W x 10\"d bottom tier accommodates large gaming keyboards, xbox consoles, cable boxes, and printers.\n\nFits dual monitors, laptops, printers, and tvs, which is the main thing that distinguishes this pick from gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A deep shelf that looks like more storage can crowd the keyboard and mouse space you use daily, check the footprint against your desk's real usable depth.",
     "specs": [
       "Ergonomic 7\" height + mesh cooling",

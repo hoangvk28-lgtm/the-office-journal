@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41M1ekKczDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S",
     "description": "On price, it's actually priced above FLEXISPOT 42 Inch Electric Motor Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires power outlet access, price premium over manual.",
     "specs": [
       "36 inch platform, motorized push-button lift"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "214",
     "imageUrl": "https://m.media-amazon.com/images/I/416Vd3ngfML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H2PZ5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H2PZ5X",
     "description": "A large 42 inch motorized platform at a lower price than the VERSADESK option, from FlexiSpot.",
     "specs": [
       "42 inch platform, motorized lift"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "241",
     "imageUrl": "https://m.media-amazon.com/images/I/41XNBWjje9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6R2Z2F8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6R2Z2F8",
     "description": "VIVO's motorized converter line, distinct from their much larger manual K Series review pool, at a 42 inch platform.",
     "specs": [
       "42 inch platform, motorized lift"

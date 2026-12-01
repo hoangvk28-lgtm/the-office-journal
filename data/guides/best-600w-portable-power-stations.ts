@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YTEqBbTsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC",
     "description": "4 lbs, this is built for grab-and-go storm prep, delivering a full 600W continuous output, twice the typical output for entry-level stations this size, with Power Lifting Mode pushing to 1500W for serious loads.\n\nEight charging modes include 380W fast wall charging (0-80% in 45 minutes, full in 70 minutes battery-safe), plus solar and car charging options. The 10ms ultra-fast UPS switch protects CPAP machines, laptops, and routers specifically during winter storms and blackouts.",
     "specs": [
       "288Wh, 600W (1500W Power Lifting)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MOGpMRJyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSDX8LTM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSDX8LTM",
     "description": "Built-in 10ms UPS automatically switches to battery power during outages, keeping WiFi routers and CPAP machines running without interruption from a 640Wh capacity. Industry-leading PowerRaise technology handles 1200W surge appliance startup loads that a standard 600W rating might otherwise trip.\n\n5-hour full AC charge keeps the unit ready for emergencies, and eight output ports across 4 AC outlets plus USB power up to 8 devices at once. The automotive-grade LiFePO4 battery rates for 4000+ cycles in a durable metal enclosure with better heat dissipation, and pure sine wave delivery protects laptops and medical devices, with a genuine 5-year warranty backing it. Note the unit is UL-labeled for indoor or dry outdoor use only, not rain or wet conditions.",
     "specs": [
       "640Wh, 600W (1200W surge)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IS1FdQH+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C85LBCWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C85LBCWP",
     "description": "Dual wireless charging pads let two phones charge cordlessly at the same time, a distinct feature among the eight total ports here spanning AC outlets, USB-A, USB-C, and 12V DC. The 296Wh lithium-ion battery (80,000mAh) powers devices under 600W including mini fridges, cooling fans, drones, and projectors.\n\nPure sine wave 110V AC output at 600W protects sensitive electronics better than modified sine wave designs, and the flexible handle eases carrying to an RV, campsite, or blackout scenario. Three recharge paths include wall socket, car cigarette lighter, and solar panel (13-24V, 100W+ recommended, not included), with a specific tip to recharge every 3 months and keep the battery above 30%.",
     "specs": [
       "296Wh, 600W, dual wireless charging pads",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cFJ7+6p3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F247MPFL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F247MPFL",
     "description": "600W output with 1200W surge runs car refrigerators and CPAP machines, suited to outdoor adventures, RVs, and home use during storms within its rated capacity. Recharging to 80% takes just 2 hours via AC cable, faster still combining solar and AC (car cable and solar panel sold separately).\n\nThe 3500+ cycle LiFePO4 battery pairs with 12 documented safety protections and BMS monitoring, and a digital display shows real-time status alongside an integrated LED light with SOS mode for emergency lighting during hurricanes or outages. Six ports cover 2 AC outlets, a 60W PD USB-C, dual 18W USB-A, and DC input/output, with the AC port auto-shutting off at 10% charge specifically to prevent battery damage.",
     "specs": [
       "288Wh, 600W (1200W surge)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Ey75o-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6",
     "description": "5 lbs, this is documented 17% lighter than the industry average for its class, with an integrated handle built for long hikes. Six devices connect at once across 2 AC outlets, a 100W USB-C PD port, 2 USB-A ports, and a 120W car port, with 300W rated output and 600W peak surge.\n\nPremium LiFePO4 chemistry delivers over 4000 charge cycles before dropping to 70% capacity, a documented 11-plus year service life. 5 hours, flexible for different outdoor setups.",
     "specs": [
       "292Wh, 300W (600W surge), 7.5 lbs",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e-RCp3goL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX3RQJPR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX3RQJPR",
     "description": "300W pure sine wave AC output (600W surge) from a 256Wh LiFePO4 battery covers laptops, CPAP machines, mini refrigerators, and drones without noise, fumes, or fuel. A genuine 2-hour 0-100% AC fast charge pairs with up to 110W MPPT solar charging and car charging support for flexible recharging on the road.\n\nFive devices connect at once across a pure sine wave AC outlet, 100W USB-C PD, dual USB-A fast charging, and a 12V car socket. 87 lb frame backed by a genuine 6-year warranty.",
     "specs": [
       "256Wh, 300W (600W surge), 7.87 lbs",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41x6adFhCqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B286D2V7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B286D2V7",
     "description": "88Wh capacity supports laptops, tablets, CPAP devices, and mini-refrigerators safely. GRECELL specifically states its commitment to quality lithium batteries over lower-quality alternatives that pose real safety risk, backed by an upgraded BMS with overload, overcharge, and short-circuit protection.\n\nSix devices connect at once via AC outlet, dual USB-C PD (60W and 18W), dual USB-A QC, and a car port, with PD60W fast charging documented more than twice as fast as standard USB-C output. Dual built-in silent cooling fans keep station temperature safe, and built-in MPPT maximizes solar energy extraction across three flexible recharge sources.",
     "specs": [
       "230.88Wh, 330W (600W surge)",

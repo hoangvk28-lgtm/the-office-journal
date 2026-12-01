@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EkMWbwMtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLV9PML4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLV9PML4",
     "description": "Samsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor is the strongest all-around choice here. 7 times the pixel density of full HD for incredibly detailed pinsharp images. Hdr10 provides brighter highlights and nuanced shadow for added depth - making every scene feel more vivid and realistic.\n\nThe 180hz refresh rate minimizes lag for gameplay with ultra-smooth action, which is the main thing that distinguishes this pick from Samsung 27” Odyssey G5 (G50F) Series QHD Gaming Monitor.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Qhd resolution (2560 x 1440) has 1.7 times",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51iyj81O+ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1DZ7WN8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1DZ7WN8",
     "description": "Samsung 27” Odyssey G5 (G50F) Series QHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 27” odyssey g5 qhd gaming monitor delivers brilliant visuals for exhilarating gameplay that’s more immersive than ever before. Qhd resolution (2560 x 1440) boasts incredibly detailed, pin-sharp images.\n\nSamsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 27” odyssey g5 qhd gaming monitor delivers brilliant",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XEW43TVIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5ZZ9G26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5ZZ9G26",
     "description": "Samsung 24\" Odyssey G3 (G30D) Series FHD Gaming Monitor is the best-value option in this roundup, priced lowest without a real capability gap. 180Hz refresh rate eliminates lag for exhilarating gameplay with ultrasmooth action; 1ms response time (mprt) provides frames with minimal blur, allowing you to jump on enemies right when you see them1. Radeon freesync keeps your monitor and graphics card refresh rate in sync to reduce image tearing; watch movies and play games without interruptions; even the fastest scenes look seamless and smooth2.\n\nSamsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "React in real time",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519yG3CUXUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1DZM5QW",
     "description": "Samsung 32” Odyssey G5 (G50F) Series QHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant visuals for exhilarating gameplay that’s more immersive than ever before. Hdr10 provides brighter highlights and nuanced shadows for added depth.\n\nAgainst Samsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 32” odyssey g5 qhd gaming monitor delivers brilliant",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KA1X8ic3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5ZKSR9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5ZKSR9C",
     "description": "Samsung 27\" Odyssey G3 (G30D) Series FHD Gaming Monitor is a strong alternative worth comparing directly against the top pick. Eye saver mode minimizes blue light to help keep your eyes relaxed and comfortable when gaming for extended periods; the odyssey g3 also reduces irritating and frustrating screen flicker, so you can focus longer2. Reach the height of winning; swivel, tilt, pivot and adjust your monitor height until all enemies are in well suited view; your ergonomic stand can be moved freely so you can find total gaming comfort.\n\nSamsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Fresh eyes win",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zxRMQC0aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRGJC5ZD",
     "description": "Samsung 32\" Odyssey (G55C) Series QHD 1000R Curved Gaming Monitor, is a strong alternative worth comparing directly against the top pick. Your gaming world, more lifelike than ever. Experience the next level of heart-pounding gaming; vivid scenes wrap even more tightly around you with the 1000r curved display, filling your peripheral vision and drawing you right into the character's shoes.\n\nSet next to Samsung 27\" Odyssey G5 (G51F) Series QHD (1440P) Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Boost your reality",

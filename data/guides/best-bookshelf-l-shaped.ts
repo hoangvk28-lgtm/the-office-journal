@@ -49,7 +49,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "346",
     imageUrl: "https://m.media-amazon.com/images/I/41h2uXZF6hL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CYLG2LCK?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CYLG2LCK",
     description:
       "The HOOBRO stands out for genuine layout flexibility, it can be built as a true corner-hugging L-shape or reconfigured into two parallel straight units if your room layout changes down the line. Particleboard shelves on a metal frame handle 66 lbs per shelf, and a twist-on quick assembly system gets it built without a full toolbox.\n\n66 lb/shelf capacity handles a heavy book collection.",
     specs: [
@@ -82,7 +82,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "346",
     imageUrl: "https://m.media-amazon.com/images/I/41m+GnF3MKL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DLVXXHST?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DLVXXHST",
     description:
       "This is the same flexible 2-configuration HOOBRO design as our top pick, just finished in matte black and priced a real lower. It's built from engineered wood and metal, still twist-on to assemble, and still ships with adjustable feet and an anti-tip kit for wall anchoring. Per-shelf capacity drops to 44 lbs compared to the rustic brown version's 66, a fair tradeoff given the lower price, and the matte black frame reads more modern than the rustic finish if that suits your room better.",
     specs: [
@@ -115,7 +115,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "388",
     imageUrl: "https://m.media-amazon.com/images/I/41y9WuFtfCL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DZNJZVM5?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DZNJZVM5",
     description:
       "The Armocity is built with safety details most corner bookcases skip: a built-in bookend on every shelf keeps books from sliding, and every corner is rounded rather than sharp, a genuine plus if you have young kids running around the house. A 90-degree angled back keeps the whole unit snug against the wall corner.\n\nParts arrive pre-sorted and labeled, and the brand claims roughly 30 minutes for full assembly, the fastest of any pick in this list. The clean white finish also gives it the brightest, most minimalist look here.",
     specs: [
@@ -148,7 +148,7 @@ export const products: GuideProduct[] = [
     rating: "4.7",
     reviews: "394",
     imageUrl: "https://m.media-amazon.com/images/I/51eoRWUlXuL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0CFQGMHDT?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0CFQGMHDT",
     description:
       "4 inches on the other, with 12 total shelves split across both sides. 8-inch baffles along the shelf edges stop items from sliding off. MDF construction sits inside an iron frame with metal sidebar reinforcement for extra rigidity, making this the pick to reach for if you're filling both legs with a heavy book collection.",
     specs: [
@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     rating: "4.3",
     reviews: "283",
     imageUrl: "https://m.media-amazon.com/images/I/51sCJJi6aOL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FKMDRKR9?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FKMDRKR9",
     description:
       "This Shintenchi etagere carries the highest total weight rating in this entire list at 750 lbs, backed by 75 lbs per individual shelf. 7 inches on each leg and stands over 71 inches tall. Adjustable feet and an included anti-tip kit help keep it stable once loaded up, and it delivers serious capacity for anyone building out a genuine home library across both legs of the L. Largest etagere-style footprint for a serious library.",
     specs: [
@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     rating: "4.6",
     reviews: "396",
     imageUrl: "https://m.media-amazon.com/images/I/41YCyk+KRYL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FBG8J59M?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FBG8J59M",
     description:
       "The Huuger is built from FSC-certified wood, meeting sustainable sourcing standards, and pairs it with an X-bar metal frame across 10 open shelves. 4-inch-wide line, making it the most flexible layout option in this list alongside the HOOBRO.\n\nAdjustable feet keep it level, and with 10 total shelves split across a large footprint, it offers plenty of room for books, decor, and storage bins alike.\n\n10 open shelves across a large footprint.",
     specs: [
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     rating: "4.4",
     reviews: "114",
     imageUrl: "https://m.media-amazon.com/images/I/51X78fYVrbL._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FD3GW2M3?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FD3GW2M3",
     description:
       "This IRONCK is the only pick in this list built with enclosed storage, combining 10 open shelves with 2 storage drawers at the base for items you'd rather keep out of sight. Adjustable shelving lets you customize spacing for taller books or decor pieces, and the corner-fit L-shape design makes efficient use of a wall junction.\n\n37 inches tall, giving it a commanding presence in a home office or living room corner, and the blend of open display plus hidden drawer storage makes it the most complete storage solution here.",
     specs: [
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     rating: "4.2",
     reviews: "12",
     imageUrl: "https://m.media-amazon.com/images/I/51V7xU1pv2L._SL500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0GPW4YCFB?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0GPW4YCFB",
     description:
       "The FACBOTALL leans into a clean, modern minimalist look with a matte white finish and simple lines that fit a Nordic-inspired home office or living room. 5 inches to maximize vertical storage in a corner.\n\nTool-free assembly is a nice touch for a unit this size, though it's the newest pick in this list with a limited review sample so far.",
     specs: [

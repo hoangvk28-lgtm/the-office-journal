@@ -47,7 +47,7 @@ export const products: GuideProduct[] = [
     rating: "4.3 stars",
     reviews: "Verified ratings",
     imageUrl: "https://m.media-amazon.com/images/I/81sLDLdB8CL._AC_SL1500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0FQDM23S4?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0FQDM23S4",
     summary:
       "The least expensive chair here, with a mesh back, a lumbar cushion and a stated 250 lb capacity.",
     description:
@@ -84,7 +84,7 @@ export const products: GuideProduct[] = [
     rating: "4.3 stars",
     reviews: "Verified ratings",
     imageUrl: "https://m.media-amazon.com/images/I/81lCJOQwKVL._AC_SL1500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0BGWZKVPX?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0BGWZKVPX",
     summary:
       "Flip-up armrests let the chair slide fully under a compact desk when you're not using it.",
     description:
@@ -120,7 +120,7 @@ export const products: GuideProduct[] = [
     rating: "4.0 stars",
     reviews: "Verified ratings",
     imageUrl: "https://m.media-amazon.com/images/I/71h3GAsF7ML._AC_SL1500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B085XQRBC5?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B085XQRBC5",
     summary:
       "A high-back mesh chair with a retractable footrest and a recline of up to 155 degrees.",
     description:
@@ -157,7 +157,7 @@ export const products: GuideProduct[] = [
     rating: "4.4 stars",
     reviews: "Verified ratings",
     imageUrl: "https://m.media-amazon.com/images/I/71-w+1c6JPL._AC_SL1500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B07GNDDNMW?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B07GNDDNMW",
     summary:
       "Adjustable lumbar, an adjustable headrest and a three-year warranty at a mid-range price.",
     description:
@@ -194,7 +194,7 @@ export const products: GuideProduct[] = [
     rating: "4.4 stars",
     reviews: "Verified ratings",
     imageUrl: "https://m.media-amazon.com/images/I/71nLBIhG+0L._AC_SL1500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B08XXNQT2Y?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B08XXNQT2Y",
     summary:
       "SIHOO's step up from the M18, adding 3D armrests and an S-curve back.",
     description:
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     rating: "4.0 stars",
     reviews: "Verified ratings",
     imageUrl: "https://m.media-amazon.com/images/I/81rJG1VNeLL._AC_SL1500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0DKP341VM?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0DKP341VM",
     summary:
       "A lumbar system Marsail says adapts to your posture, plus 3D arms and a 300 lb capacity.",
     description:
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     rating: "4.2 stars",
     reviews: "Verified ratings",
     imageUrl: "https://m.media-amazon.com/images/I/71crI8HDP9L._AC_SL1500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B0797HZ8W1?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B0797HZ8W1",
     summary:
       "Lumbar support that adjusts in both height and depth, for precise placement.",
     description:
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     rating: "4.4 stars",
     reviews: "Verified ratings",
     imageUrl: "https://m.media-amazon.com/images/I/91bA1LZMqFL._AC_SL1500_.jpg",
-    amazonUrl: "https://www.amazon.com/dp/B07Y8BXBX8?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B07Y8BXBX8",
     summary:
       "The highest seat range here, up to 22 inches, on a wider mesh back rated for 280 lb.",
     description:

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fDvi1ZJEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L5VKNWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L5VKNWR",
     "description": "UBeesize 12\" LED Ring Light with 62\" Tripod Stand is the strongest all-around choice here. Equipped with 240 high-efficiency leds, this 10w ring light delivers bright, stable and evenly diffused illumination. Adjust power, color temperature and brightness directly from the responsive touch-control panel.\n\nSet next to SENSYNE Ring Light with Stand, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "240 high-efficiency leds",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kFDjToliL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08B3X7NXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08B3X7NXC",
     "description": "SENSYNE Ring Light with Stand is a strong alternative worth comparing directly against the top pick. 3 Color modes (warm, natural, cool) with 10 brightness levels let you easily create soft, even lighting for tiktok, zoom calls, makeup, and video recording. 7\" to 50\", well suited to desk use, standing filming, or full-body shots.\n\nUBeesize 12\" LED Ring Light with 62\" Tripod Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "well suited lighting for video, makeup & streaming",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411b-RrcpqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC4RQ5YL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC4RQ5YL",
     "description": "EMART 10\" Ring Light with 55\" Extendable Tripod Stands and Phone Holder is the most affordable pick here that still clears the capability floor for this category. Our 10 inch ring light with stand has 3 colour temperature (white, warm white and yellow white) and 10 brightness levels, a variety of options fill light for your video recording and picture. Our ringlight tripod stand can be adjust from 20\" to 51\" that applies to desktop or floor.\n\nUBeesize 12\" LED Ring Light with 62\" Tripod Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Dimmable LED fill light",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sxcuoiljL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01LXDNNBW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01LXDNNBW",
     "description": "NEEWER Ring Light 18inch Kit: 55W 5600K Professional LED with Stand and Phone is a strong alternative worth comparing directly against the top pick. Dimmable 18\"/45cm outer 55w 5600k 240 pieces LED bulbs with a wide dimming range from 0-100%. 61\"/155Cm light stand is crafted of aluminum alloy, giving this camera & photography gear exceptional strength; the soft tube makes the light rotate freely for the optimal position.\n\nAgainst UBeesize 12\" LED Ring Light with 62\" Tripod Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Dimmable 18\"/45cm outer 55w 5600k 240 pieces LED bulbs with a wide dimming range from 0-100%",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MWQAc2QJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1MYB5KK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1MYB5KK",
     "description": "Torjim Softbox Photography Lighting Kit is a strong alternative worth comparing directly against the top pick. Torjim softbox lighting kit is made of high-quality pet fabric and a foldable nylon cover, which has high reflectivity, softer and even light, and a wider range of illumination. This studio softbox is equipped with a tripods with independent locking knobs, made of high quality aluminum alloy, and the sturdy locking system ensures that your items are not affected by any wobble during use.\n\nUBeesize 12\" LED Ring Light with 62\" Tripod Stand covers similar ground, though 1 X softbox, 1 x remote, 1 x LED bulb, 1 x 60in tripod stand and 1 x soft diffuser is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Illuminate your creativity",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FuYi++BaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3LM6Q73?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3LM6Q73",
     "description": "2\" Ring Light with 69\" Tripod Stand and Phone Holder Kit is a strong alternative worth comparing directly against the top pick. The phone tripod with light kits is equipped with 10-level brightness from 10%-100% & 3 color temperatures from 3000-6000k (warm, natural and cold ), ensuring you can get proper brightness anytime anywhere. Adjustable tripod for iphone with light is made of high-quality aluminum, extending from 39 to 69 inches (to the top of the light head) to meet your various height needs.\n\nUBeesize 12\" LED Ring Light with 62\" Tripod Stand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Newest full screen design",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hLOYHG5nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JPCSDMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JPCSDMP",
     "description": "Weilisi 10\" Ring Light with Stand 72'' Tall & Phone Holder, 38 Color Modes is a strong alternative worth comparing directly against the top pick. New RGB dynamic modes and 3 normal colors: selfie ring light has warm light, white light, daylight, red, yellow, green, sky blue, blue, purple, RGB light provide 39 dynamic, breathing and illusory color mode. Our light ring features exclusive stepless speed regulation and dimming.\n\nHeld up against UBeesize 12\" LED Ring Light with 62\" Tripod Stand, both cover the basics equally well, what actually separates them is this tripod for the ring light reaches a maximum height of 62\" and an overall height of up to 72\".\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "New RGB dynamic modes and 3 normal colors",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Mq6f554L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PPKVNJJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PPKVNJJ",
     "description": "Pixel Ring Light is the priciest pick in this lineup. Bi-color temperature ring light variables from a warm 3000k to a white 5800k freely without change color filter. Built-in rear lcd display shows clear brightness and color temperature readings, let you operate easily and work more effectively.\n\nUBeesize 12\" LED Ring Light with 62\" Tripod Stand covers similar ground, though a standard 1⁄4 inch cold shoe adapter for most dslr cameras+smartphone holder for most smartphones is what tips the choice one way or the other.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Bi-color temperature ring light variables from a warm 3000k",

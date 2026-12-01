@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 429 Amazon ratings",
     "reviews": "429 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51n2fiIhKCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F99S27MZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F99S27MZ",
     "description": "A true 4K panel is useful for reviewing full-resolution footage without scaling artifacts, and this listing's FreeSync support helps smooth scrubbing if your GPU supports it. \"HDR\" here means basic signal support, not a certified DisplayHDR tier with local dimming, treat any HDR preview on this panel as approximate, not a grading reference.\n\nTrue 4K resolution for full-detail timeline review. On price, it comes in below EVICIV Portable Monitor 4K 1200 Nits 16\", which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "16-inch 4K, 1200 nits, FreeSync",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 10,892 Amazon ratings",
     "reviews": "10,892 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416rIDWRz3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZT2V5HW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZT2V5HW",
     "description": "Same HDR caveat applies, this is signal-level HDR support, not a certified grading reference, and no color-space emulation mode (Rec.\n\nOn the other side, Best treated as a preview screen, not a grading reference.",
     "specs": [
       "16-inch 4K, 1200 nits, matte anti-glare",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 5,460 Amazon ratings",
     "reviews": "5,460 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51rHXdw8C0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSZZHJKC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSZZHJKC",
     "description": "Explicitly marketed as a field monitor for DSLR/mirrorless cameras via HDMI and a video color-grading reference, though again, no certified HDR tier is claimed. Its explicit power-cable disclosure for sustained peak brightness at 4K is useful if you're running long field-review sessions.\n\nOn the other side, No color-space emulation mode confirmed.",
     "specs": [
       "16-inch 4K, 3840x2400 (16:10), 1200 nits",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41grMODJbhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR2222FL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR2222FL",
     "description": "Metal build and matte screen round out a well-suited editing companion.\n\nThe real tradeoff against that pick: No certified HDR tier or color-space emulation.\n\nOn the other side, No confirmed FreeSync for scrubbing smoothness.",
     "specs": [
       "15.6-inch 4K UHD, 60Hz, 145% SRGB",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "Highest rating in this guide, but its 144Hz spec is entirely unused for video editing workflows, don't pay a premium expecting it to help timeline scrubbing. 5K panel is a reasonable, lighter alternative to the 4K picks above.\n\n6 Inch 4K UHD 60Hz 145% SRGB.\n\nOn the other side, No certified color accuracy or HDR.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz (unused for editing), 470 nits",
@@ -337,7 +337,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OXc4g9NHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9",
     "description": "5 inches, this gives the most horizontal timeline real estate in this guide, useful for seeing more of a multi-track edit at once. Same unused-refresh-rate caveat applies at 120Hz for editing specifically.\n\nOn the other side, Lower resolution than the true 4K picks.",
     "specs": [
       "18.5-inch 2K QHD, 120Hz, 120% SRGB",
@@ -366,7 +366,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 386 Amazon ratings",
     "reviews": "386 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-sCOIkYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDL2VR2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDL2VR2C",
     "description": "5K resolution is a step down from the true 4K picks above at a similar price tier. If you're buying based on refresh-rate marketing for an editing use case, this is the pattern to avoid.\n\n5 Inch 2K QHD 120Hz 120% SRGB. The real tradeoff against that pick: 180Hz refresh rate is entirely wasted spec spend for editing.\n\nOn the other side, Mini-HDMI only.",
     "specs": [
       "16.1-inch 180Hz, 2.5K QHD, 107% SRGB",
@@ -396,7 +396,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 904 Amazon ratings",
     "reviews": "904 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41jGkitNULL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LCPY1TR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LCPY1TR",
     "description": "Included as the honest answer for genuine grading reference needs: 100% Rec. 709 gamut with Calman-verified accuracy is exactly the color-space standard broadcast SDR video work requires, something none of the portable picks in this guide claim. It's a 27-inch desktop monitor, not portable, so treat it as the reference point for what real grading accuracy looks like, not a field-editing recommendation.\n\nOn the other side, Highest price among the picks here.",
     "specs": [
       "27-inch 1440p, 100% Rec. 709 gamut, Calman-verified",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "This pad's listing explicitly names HP among its compatible brands, and its 12 to 17 inch range covers everything from a compact HP Spectre to a larger HP Pavilion or Omen model. Five fans with selectable modes let you match cooling to your specific HP laptop's typical heat output.\n\n6\"-17\" Laptop Cooler for one main reason. Named HP compatibility in the listing. 6\"-17\" Laptop Cooler, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, USB-An only.",
     "specs": [
       "12-17 inch range, HP named compatible",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "6 to 17 inches, appropriate for HP's larger Pavilion, EliteBook, and Omen models. Three ultra-quiet fans and a metal mesh surface provide solid, proven cooling.\n\nOn the other side, USB-A cable, Type-C needs an adapter.",
     "specs": [
       "15.6-17 inch range",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jbtM+PovL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK",
     "description": "This pad explicitly lists HP among its compatible brands and offers both USB-An and USB-C ports, relevant since several HP Spectre and Envy models rely primarily on USB-C. 6 inch range suits HP's thinner ultrabook lines well.\n\nOn the other side, Fewer fans than higher-airflow alternatives.",
     "specs": [
       "12-15.6 inch range, HP named compatible",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Jqy02xExL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN",
     "description": "This pad states a documented under-40dB noise level, useful if your HP laptop is used in a shared office or quiet home environment.\n\nThe real tradeoff against that pick: Not sized for larger HP Omen gaming laptops.\n\nOn the other side, Higher price than simpler alternatives.",
     "specs": [
       "12-15.6 inch range",
@@ -319,7 +319,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51uaAp0-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV",
     "description": "6 inch footprint, appropriate for HP's mainstream Pavilion and thinner business laptop lines. A metal bar elevation mechanism with 5 height settings adds ergonomic range.\n\nOn the other side, No USB-C option.",
     "specs": [
       "12-15.6 inch range, HP named compatible",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/410pXzOXGIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN",
     "description": "3 inch range, relevant for HP's higher-heat-output Omen gaming laptops specifically. Five height settings and non-slip baffles add stability.\n\nOn the other side, Higher price than simpler pads.",
     "specs": [
       "12-17.3 inch range, HP named compatible",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "34,164 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41lDR7qjYlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS",
     "description": "The GTRACING Big and Tall is the well-rounded choice: 4D armrests, dual-spring lumbar, a 3D saddle-shaped cushion, a footrest and recline to 150 degrees, rated for 400 lb.\n\nIt is the most widely reviewed chair here, which gives more buyer feedback to go on than the newer listings, and it costs well under half the price of a Secretlab at the time of writing.\n\nThe big-and-tall frame is bulky and may not suit smaller users, and the lumbar is a spring cushion rather than a dial-adjusted mechanism.",
     "specs": [
       "Armrests: 4D",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "2,016 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41o72f-ElIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9YFX3QN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9YFX3QN",
     "description": "The GTPLAYER Pocket Spring is the budget choice here: linkage armrests that move with you, a pocket-spring cushion GTPLAYER describes as sofa-like, and a footrest, for about $110 at the time of writing.\n\nGTPLAYER says its Leatheraire fabric is twice as breathable as standard PU leather.\n\nLumbar support comes from the backrest shape rather than an adjustable mechanism, and the 300 lb rating is lower than the big-and-tall chairs.",
     "specs": [
       "Armrests: linkage",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "1,342 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yzPz0cKLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VPSQM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VPSQM7",
     "description": "The CAPOT has the finest lumbar adjustment here: an 8-level micro-adjustable system. It is a mesh chair rather than a racing-style one.\n\nIt adds a 3D headrest, 4D flip-up arms, a three-angle backrest lock, BIFMA X5.1 certification according to the listing, a 400 lb rating and a five-year warranty.\n\nThe mesh is firmer than padded leatherette, and CAPOT is a less established brand than Secretlab or Razer.",
     "specs": [
       "Lumbar: 8-level micro-adjustable",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "4.9 stars",
     "reviews": "34 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Gky3URVZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G8JK325C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G8JK325C",
     "description": "The HUANUO FlowLift is the most adjustable chair here for fit: it lists seat depth adjustment, height-adjustable lumbar and 6D armrests that rotate 360 degrees.\n\nSeat depth adjustment is rare on gaming-style chairs and helps both shorter and taller users. A 3D headrest, four-angle recline lock, non-marking casters for hard floors and a five-year warranty round it out.\n\nIt had few buyer reviews at the time of writing, so there is little long-term feedback yet, and it is rated for 330 lb.",
     "specs": [
       "Seat depth adjustment",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "420 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31AWZq4SytL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3RHCV9R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3RHCV9R",
     "description": "The Secretlab Titan Evo in leatherette is the premium pick: built-in 4-way adjustable lumbar, 4D armrests, a magnetic memory foam head pillow and the deepest recline here at 165 degrees, with a five-year warranty.\n\nThe magnetic pillow attaches without straps, and Secretlab's brand support is a factor for some buyers.\n\nIt costs several times more than the GTRACING or CAPOT at the time of writing, does not list seat depth adjustment, and the regular size is rated for 285 lb.",
     "specs": [
       "Lumbar: built-in, 4-way",
@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "391 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4101jYACXcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3RH59X8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3RH59X8",
     "description": "The Titan Evo in SoftWeave fabric is the same chair as the leatherette version, with Secretlab's fabric instead, which Secretlab describes as softer and more breathable. That suits warmer rooms.\n\nIt keeps the 4-way lumbar, 4D arms, magnetic pillow, 165-degree recline and five-year warranty.\n\nIt costs about $20 more than the leatherette version at the time of writing, and fabric needs different cleaning from leatherette.",
     "specs": [
       "Upholstery: SoftWeave fabric",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars",
     "reviews": "59 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31tKzyPay-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFPWZ82H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFPWZ82H",
     "description": "The Razer Iskur V2 X takes a different approach to lumbar support: it is shaped into the backrest rather than provided by a cushion or dial, so there is nothing to adjust or reposition.\n\nRazer says its Gen-2 EPU CoolTouch leather is 13 times more durable than standard PU leather, and it uses cold-cure foam on an ultra-wide seat, with a steel frame and three-year warranty.\n\nThe arms are 2D, the lumbar cannot be adjusted, and buyer feedback so far is limited and more mixed than for most chairs here.",
     "specs": [
       "Lumbar: integrated shape",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "2 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31vd8JF1BmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FYMVT8NH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FYMVT8NH",
     "description": "The Anda Seat Kaiser 3E lists the widest fit range here, 5 feet 1 inch to 6 feet 11 inches, for the large size, with a built-in lumbar system on a CNC steel frame.\n\nIt adds breathable linen fabric, 4D locking armrests, recline to 155 degrees, a 15-degree rocking function and an SGS class 4 gas lift, with a two-year warranty.\n\nIt was a new listing with almost no buyer reviews at the time of writing, and the two-year warranty is shorter than most here.",
     "specs": [
       "Listed fit: 5'1\"–6'11\" (L)",

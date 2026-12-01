@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41HZ73O5J4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXDQS4BD",
     "description": "The UGREEN Revodok Pro 210 is the sensible choice for a small desk: a compact 10-in-1 hub with two HDMI outputs listed for 4K 60Hz, gigabit Ethernet, an SD/TF reader, 5Gbps USB and 100W pass-through, for about $40 at the time of writing.\n\nIt is small enough to sit beside the laptop. Dual extended displays depend on your laptop.",
     "specs": [
       "Ports: 10-in-1",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41e9eAIvbjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ",
     "description": "The UGREEN 7-in-1 is the slimmest option, thin enough to slide under a laptop stand, with two HDMI outputs listed for 4K 60Hz, 10Gbps USB and 100W pass-through, for about $27 at the time of writing.\n\nIt drops Ethernet and the card reader.",
     "specs": [
       "Ports: 7-in-1",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/310OoVrsP4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCLC1RMM",
     "description": "The Anker Nano 13-in-1 splits into a compact core and a detachable 6-in-1 hub, so you can keep only what you use on the desk. It supports up to three displays (two HDMI and a DisplayPort), with 10Gbps USB-C, three USB-A, SD/TF, Ethernet and up to 100W power delivery.\n\nIt costs about $120 at the time of writing, and three displays depend on your laptop.",
     "specs": [
       "13-in-1 with detachable 6-in-1",
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31RkQ3P6p3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TQPTPCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TQPTPCK",
     "description": "The HP G5 is a compact business dock with front-facing ports for everyday connections, listed for USB-C and Thunderbolt laptops, with remote management features for IT, for about $98 at the time of writing.\n\nIt uses its own power supply, which takes a little extra space.",
     "specs": [
       "Ports: 11-in-1",
@@ -155,7 +155,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415xnkJZznL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLXBNVJ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLXBNVJ5",
     "description": "The PULWTOP is aimed at MacBook Pro and Air owners who want two monitors: dual HDMI at 4K 60Hz, 10Gbps USB, Ethernet, SD/TF and power delivery, for about $70 at the time of writing.\n\nIt uses DisplayLink to add a second display on MacBooks with a one-display limit, so the DisplayLink driver is required.",
     "specs": [
       "Outputs: 2 x HDMI 4K 60Hz (DisplayLink)",
@@ -183,7 +183,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4",
     "description": "The Anker 8-in-1 is a compact bar-shaped hub with two HDMI outputs, gigabit Ethernet, an SD reader and 85W pass-through, for about $54 at the time of writing.\n\nThe UGREEN 10-in-1 lists similar features for less.",
     "specs": [
       "Outputs: 2 x HDMI",
@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41bDLWVyxLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6ZNG8MG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6ZNG8MG",
     "description": "The Acer 11-in-1 lists three monitor outputs, a DisplayPort rated up to 8K and HDMI at 4K 60Hz, with 10Gbps data, 100W power delivery, SD/TF and gigabit Ethernet, for about $50 at the time of writing.\n\nThree extended displays depend on your laptop supporting them; Macs generally will not extend across multiple outputs of a hub like this.",
     "specs": [
       "Displays: 3 (DP up to 8K, HDMI 4K 60Hz)",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31+9spHrv7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7C8Q9FX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7C8Q9FX",
     "description": "The TobenONE 18-in-2 is the fuller Mac dock: a 150W power adapter, dual 4K 60Hz via DisplayLink, 2.5G Ethernet, seven USB ports and an SD 4.0 reader, for about $150 at the time of writing.\n\nIt is larger than the hubs and needs its adapter, which takes more space on a small desk.",
     "specs": [
       "Dual 4K 60Hz (DisplayLink)",

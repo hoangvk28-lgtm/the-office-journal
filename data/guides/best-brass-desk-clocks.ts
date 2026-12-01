@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,700",
     "imageUrl": "https://m.media-amazon.com/images/I/51Ee1NBJrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WMVHP2J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WMVHP2J",
     "description": "On price, it comes in below HZDHCLH Vintage Table Clock Battery Operated on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current listing for exact brass vs.",
     "specs": [
       "Metal body, gold/brass-toned finish",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "62",
     "imageUrl": "https://m.media-amazon.com/images/I/51vOzTtxG9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFDWS9R8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFDWS9R8",
     "description": "A mantel-style vintage clock with brass-tone detailing, battery operated, at a higher price than the basic table clocks in this comparison but with a smaller review base.\n\nOne spot below Maxspace Metal Golden Table Clock in this ranking, it costs more than Maxspace Metal Golden Table Clock. The compromise here is straightforward: Much smaller review base than the top pick. What you gain in return: More substantial mantel-style design than basic table clocks. Whether that trade is worth it depends on which side matters more to you.\n\nWorth knowing before you decide: More substantial mantel-style design than basic table clocks. On the other side, Much smaller review base than the top pick. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "Mantel-style, vintage design",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,512",
     "imageUrl": "https://m.media-amazon.com/images/I/4110W9wBQYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SB6ZY4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SB6ZY4P",
     "description": "On the other side, Basic design compared to the mantel-style options.",
     "specs": [
       "Metal body",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "63",
     "imageUrl": "https://m.media-amazon.com/images/I/41+mFh63FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD",
     "description": "The largest, most premium option in this comparison, a mantel-style clock with a silent movement, at the highest price and a smaller review base.\n\nRanked just behind rjuwurv Metal Desk Clock, it costs more than rjuwurv Metal Desk Clock. The real tradeoff against that pick: Highest price and smallest review base. In exchange, it offers this instead: Largest, most substantial piece in this comparison. That's the swap that decides whether this pick or the one above it is the better fit for a given buyer.\n\nWorth knowing before you decide: Silent movement. On the other side, Highest price and smallest review base. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "8.3 x 9.1 in, mantel style",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "822",
     "imageUrl": "https://m.media-amazon.com/images/I/41c1kZ9IKNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN",
     "description": "On the other side, Same price tier as the mantel-style option above without the same substantial size.",
     "specs": [
       "Auto-flip mechanism",

@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dtU6gyroL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K79CMNS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K79CMNS",
     "description": "Jetec 12 Pcs Charging Cable Protector Silicone Spiral Charger Cable Saver is the top pick in this comparison. Protect wires and power cords from dirt, frays, bending, ripping, twist, wear and knots; reduce the risk of fraying and breaking, double them up and you'll get stronger protection. The charger cable saver will help to prolong the life of your cable even the cable has been broken.\n\n3\", Classic Colors, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Protect cables",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51HzDHYvkZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092ZVFLKY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092ZVFLKY",
     "description": "3\", Classic Colors is a strong alternative worth comparing directly against the top pick. Wrap the charger cord protector around a compatible cable to add a sacrificial outer layer against everyday rubbing, dust, bending, and light pet contact, offering peace of mind while safeguarding your electronics. The cord protector for phone charger is made from good wear resistant and smooth PVC that effectively protects your phone cables from bending, tangling, breaking, and fraying, and extends their useful life.\n\nJetec 12 Pcs Charging Cable Protector Silicone Spiral Charger Cable Saver is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Classic 10 piece assortment",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GBQwI3Z6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PFB4HDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PFB4HDT",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the priciest pick in this lineup. Our cord protector keeps cat from chewing cables.\n\nSet next to Jetec 12 Pcs Charging Cable Protector Silicone Spiral Charger Cable Saver, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",

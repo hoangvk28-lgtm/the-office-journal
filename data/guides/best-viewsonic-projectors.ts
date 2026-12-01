@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31J9MSRwZXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0749NTSCD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0749NTSCD",
     "description": "ViewSonic PA503W 4000 Lumens WXGA DLP Projector is the top pick in this comparison. 7 throw ratio; ideal for professional presentations and collaborative tasks in any workspace. Clear images with ambient lighting: maintain visibility in classrooms and meeting rooms with 4,000 ANSI lumens; ensuring content remains sharp and readable even with moderate ambient light.\n\nExperience stunningly beautiful images powered by proprietary supercolor technology; providing a wide color gamut for lifelike visuals in business or education settings, which is the main thing that distinguishes this pick from ViewSonic PA503S SVGA Projector 4000 Lumens HDMI Business Presentations.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "High brightness DLP lamp projector",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NAAC1JbxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071G5H5Q1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071G5H5Q1",
     "description": "ViewSonic PA503S SVGA Projector 4000 Lumens HDMI Business Presentations is the most affordable pick here that still clears the capability floor for this category. 1 throw ratio; providing a dependable solution for basic classroom and office needs. Clear performance in ambient light: maintain visibility in meeting rooms and workspaces with 4,000 ANSI lumens; ensuring that text and simple graphics remain sharp even with moderate ambient lighting.\n\nViewSonic PA503W 4000 Lumens WXGA DLP Projector lands in a similar spot overall, but the deciding factor between the two is experience engaging visuals powered by proprietary supercolor technology; providing a wide color gamut that delivers lifelike colors for all your professional content.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "High brightness DLP lamp projector",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NwM20d1aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDG3JKQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDG3JKQP",
     "description": "ViewSonic LS740HD 1080P Laser Projector is the priciest pick in this lineup. Instant power and productivity: start your sessions immediately with instant power on and off functionality ; removing the frustration of wait times in fast-paced commercial environments where every minute counts. Optimize your theater or professional setup with secure ceiling mounting; fully compatible with the viewsonic pj-wmk-007 mount for a sleek, stable, and professional finish in any space.\n\nAgainst ViewSonic PA503W 4000 Lumens WXGA DLP Projector, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "High brightness fhd laser projector",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31437qSRhOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ4LMLY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ4LMLY8",
     "description": "ViewSonic PA503HD 4000 Lumens 1080p Full HD DLP Projector is a strong alternative worth comparing directly against the top pick. 6 throw ratio; providing professional-grade clarity for any space including offices and classrooms. Clear performance in ambient light: maintain vibrant images with 4,000 ANSI lumens; ensuring presentations and instructional content stay visible in meeting rooms with moderate ambient lighting.\n\nThe gap between this and ViewSonic PA503W 4000 Lumens WXGA DLP Projector isn't in the essentials, it shows up in designed for fast-paced content: experience smooth action with a 120hz refresh rate and low 16ms input latency; well suited to fluid video playback and high-speed multimedia presentations with minimal delay.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "High-performance full HD projector",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LVZOh+FSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BY93ZD4C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BY93ZD4C",
     "description": "ViewSonic PS502W WXGA Short Throw Projector 4000 Lumens is a strong alternative worth comparing directly against the top pick. 5 throw ratio; ideal for projecting large, clear images in classrooms or small meeting rooms without shadows. Clear performance in ambient light: deliver punchy images with 4,000 ANSI lumens that hold up against moderate ambient lighting; ensuring presentations stay visible and detailed during daytime sessions.\n\nThe gap between this and ViewSonic PA503W 4000 Lumens WXGA DLP Projector isn't in the essentials, it shows up in enjoy stunningly beautiful images powered by proprietary supercolor technology; providing a wide color gamut for lifelike visuals in educational or professional settings.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Short throw wxga projector",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wM3LKpVAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L9SM2DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L9SM2DK",
     "description": "ViewSonic PX701-4K UHD Projector is a strong alternative worth comparing directly against the top pick. True 4K uhd home theater projector: elevate your viewing with stunning 4K (3840x2160p) resolution and 3,200 ANSI lumens; well suited to delivering sharp, detailed images in gaming dens and media rooms with ambient light. 2ms input lag; well suited to competitive gaming where every millisecond counts.\n\nHeld up against ViewSonic PA503W 4000 Lumens WXGA DLP Projector, both cover the basics equally well, what actually separates them is vibrant colors and HDR support: experience enhanced visual depth and a wide color gamut with HDR/hlg compatibility and supercolor technology; bringing cinematic realism to your favorite movies and modern games.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "True 4K uhd home theater projector",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ABD-Wa+xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDQ3C46W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDQ3C46W",
     "description": "ViewSonic PX700HDH 3700 Lumens 1080p Projector is a strong alternative worth comparing directly against the top pick. Designed for fast-paced content: enjoy smooth, blur-free action for sports and movies with a 120hz refresh rate and a low 16ms input latency; ensuring minimal delay during high-speed entertainment. 8 feet away for a true big-screen feel.\n\n1x optical zoom and vertical keystone correction; allowing for quick and precise image alignment on various projection surfaces, a detail worth checking closely before choosing between this and ViewSonic PA503W 4000 Lumens WXGA DLP Projector.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Full HD home theater performance",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Dufk9sBuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071WPR7XK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071WPR7XK",
     "description": "ViewSonic PA503X 4000 Lumens XGA Projector is a strong alternative worth comparing directly against the top pick. 1 throw ratio; well suited to standard business presentations and classroom instruction. Clear images with ambient lighting: ensure visuals remain sharp in conference rooms with moderate light thanks to 4,000 ANSI lumens; preventing presentations from washing out during daytime sessions.\n\nThe gap between this and ViewSonic PA503W 4000 Lumens WXGA DLP Projector isn't in the essentials, it shows up in experience stunningly beautiful images powered by proprietary supercolor technology; providing a wide color gamut for lifelike visuals in any professional setting.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "High brightness DLP lamp projector",

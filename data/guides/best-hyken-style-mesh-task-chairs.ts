@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VMzTDcLDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SSFXSQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SSFXSQN",
     "description": "Realspace® Lenzer Mesh High-Back Task Office Chair is our overall pick in this lineup. Enjoy all-day support for your head and back with this realspace lenzer task chair. Adjustable height for easy customization.\n\nELABEST Ergonomic Mesh Office Chair, Comfy Computer Desk Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Enjoy all-day support for your head",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vol3hLXOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH3P8KGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH3P8KGT",
     "description": "ELABEST Ergonomic Mesh Office Chair, Comfy Computer Desk Chair is the premium option here, positioned above the rest on price. Unlike standard single-layer mesh that loses shape, our bionic-curve backrest mimics your spine's natural shape with an adjustable lumbar support. Specifically engineered for professionals who spend all day typing and coding, this mesh computer chair's \"golden triangle\" back structure provides stable, targeted support for your shoulders and upper back.\n\nStay cool and focused with a full-mesh seat that actively prevents heat buildup, a detail worth checking closely before choosing between this and Realspace® Lenzer Mesh High-Back Task Office Chair.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Unlike standard single-layer mesh that loses shape",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WN4n2ZOkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y8BXBX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y8BXBX8",
     "description": "GABRYLLY Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. The ergonomic chair provides 4 supporting points(head/ back/ hips/ hands) and a proper lumbar support. The office chair is larger than other chairs, and it could accommodate different body build.\n\nSet next to Realspace® Lenzer Mesh High-Back Task Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic office chair",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417QhPHF8KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR",
     "description": "Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. The lumbar support of molents office chair can be adjusted up and down, forward and backward to deliver tailored support for your lower back. Molents ergonomic office chair with 3D adjustable armrests offer tailored support for your arms and shoulders, reducing strain and enhancing comfort throughout the workday.\n\nRealspace® Lenzer Mesh High-Back Task Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Adjustable lumbar support",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411wlpMNg+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS",
     "description": "Marsail Ergonomic Office Chair: Office Desk Chair with High Back Mesh is a strong alternative worth comparing directly against the top pick. Customized chairs, featuring with an adjustable 2D headrest, backrest with 90° to 120° recline, and 3D adjustable armrests for multiple work postures at will and discover unparalleled comfort throughout the workday. 16\" up & down to precisely match your height and body shape, providing tailored comfort and promoting optimal sitting posture.\n\nSet next to Realspace® Lenzer Mesh High-Back Task Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Fully adjustable office chair",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UEOQWfIEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3JK9Y46",
     "description": "Sweetcrispy Computer Desk Chair is a low-cost pick that doesn't skip the essentials. The ergonomically designed backrest of our ergonomic office chair has prominent lumbar support to fit the natural curvature of the spine. Ergonomic features an all-elastic premium mesh back and a high-density sponge seat making the mesh office chair for all-day comfortable office seating.\n\nWeighing this against Realspace® Lenzer Mesh High-Back Task Office Chair, flip-up armrests are available and won't be in your way when not in use ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic lumbar support",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GWwO+WLSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q3SWZ2D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q3SWZ2D",
     "description": "Staples Kroy Ergonomic Mesh Task Chair is a strong alternative worth comparing directly against the top pick. Task chair is a smart addition to any office space. Black mesh seat with breathable mesh back for comfort.\n\n7\"d, a detail worth checking closely before choosing between this and Realspace® Lenzer Mesh High-Back Task Office Chair.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Task chair is a smart addition to any office",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41T2pJ-jDlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BG1H99FB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BG1H99FB",
     "description": "FelixKing Office Chair is a strong alternative worth comparing directly against the top pick. Our home desk chairs can flexibly adjust different heights and tilt angles. The comfortable office chair uses silent PU casters to protect the floor effectively.\n\nSet next to Realspace® Lenzer Mesh High-Back Task Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic design--relax yourself",

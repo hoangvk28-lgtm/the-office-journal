@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tvTyCrPmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHRHL3XD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHRHL3XD",
     "description": "Blomoba Folding Wagon Cart with Wheels is the strongest all-around choice here. Our foldable wagon has 220lbs load capacity. 360° Wheels & flexible handle: equipped with 360° rotatable wheels, this collapsible wagon ensures easy and smooth control.\n\nMade with a high-strength carbon steel frame and high-quality 300d oxford fabric, this portable wagon is built to last and is water-resistant and scratch-resistant, a detail worth checking closely before choosing between this and ROSONG Collapsible Wagon Cart with Wheels Foldable.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Heavy duty & large storage",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hqOEMm-GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLVG52J3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLVG52J3",
     "description": "ROSONG Collapsible Wagon Cart with Wheels Foldable is a strong alternative worth comparing directly against the top pick. 5''), maximizing space for your journey. 360° Rotating front wheels and an ergonomic extendable handle offer smooth control, even when fully loaded.\n\n2mm thick steel frame and 600d oxford fabric withstand significant weight and all-weather use ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Space-saving design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IgFYbXTkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRN926L5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRN926L5",
     "description": "Sekey Lightweight Collapsible Wagon is a strong alternative worth comparing directly against the top pick. Built with heavy duty carbon steel frame, this wagon can handle up to 220lbs with ease. Weighing only 10lbs, this wagon is 50% easier to carry than traditional carts.\n\nEquipped with 360-degree rotating front wheels, this wagon moves effortlessly on any surface, grass, sand, gravel, or pavement, a detail worth checking closely before choosing between this and Blomoba Folding Wagon Cart with Wheels.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Heavy-duty & spacious",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JJS8zq7eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMDMLBCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMDMLBCV",
     "description": "SUNALLY 3 Tier Rolling Cart with Drawer is a low-cost pick that doesn't skip the essentials. This rolling cart is easily organize small items with removable drawers that allow you to access your belongings quickly and efficiently. This utility cart is designed with lockable wheels, this cart moves smoothly across various surfaces, including carpets, while the locks ensure stability when stationary for added security.\n\nWeighing this against Blomoba Folding Wagon Cart with Wheels, extra hooks & cup holders for added convenience: the storage cart organizer includes bonus hooks and cup holders, offering additional storage space for hanging items like cleaning tools, keys ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Removable drawers for convenient storage",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lDyPHxLWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNJDR42X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNJDR42X",
     "description": "Voipvvii Folding Hand Truck 500lbs is a strong alternative worth comparing directly against the top pick. **Enhanced 6 wheels design**: crafted from tough tpe material, ensuring resistance to wear and tear. 5lbs, voipvvii hand truck is lightweight and foldable, ensuring effortless storage and transport.\n\nWhether you're at home, in the office/warehouse, on the go, or outdoors, it's well suited to moving, transporting, traveling, and carrying items of various sizes and shapes, a detail worth checking closely before choosing between this and Blomoba Folding Wagon Cart with Wheels.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Enhanced 6 wheels design**",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Oqqi7ImgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09R1TMP83?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09R1TMP83",
     "description": "Sywhitta 3-Tier Plastic Rolling Utility Cart with Wheels for Storage, White is a strong alternative worth comparing directly against the top pick. There are four wheels that can rotate 360 degrees, and two of them are lockable, and you can slide them at will. Made of plastic and iron pipe, which can be used by you for a long time.\n\nWeighing this against Blomoba Folding Wagon Cart with Wheels, this handle utility cart can be placed in the kitchen, living room, toilet, study and other places ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Easy to move",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E0AvqYlFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F373KBDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F373KBDG",
     "description": "YASONIC 3 Tier Metal Rolling Cart is a strong alternative worth comparing directly against the top pick. Our patent-pending frame geometry combines optimized weight distribution with premium materials to ensure the rolling metal cart moves easily without wobbling when loaded up to 110 lbs. Elevate your space with the rolling storage cart on wheels that masters both style and substance.\n\nThe gap between this and Blomoba Folding Wagon Cart with Wheels isn't in the essentials, it shows up in with 2in heavy-duty wheels paired with sturdy frame, the metal rolling cart with wheels glides smoothly and stays stable on carpet or hardwood.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Patent-pending frame geometry combines optimized weight distribution with premium",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BEpG+nf1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NIXNULM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NIXNULM",
     "description": "Dbest products Trolley Dolly Black Foldable Shopping cart for Groceries with is the premium option here, positioned above the rest on price. Oversize beefy wheels can easily go over any terrain. Large handle with a rubberized grip offers comfy use.\n\n; weights less than 4 lb.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Oversize beefy wheels can easily go over any terrain",

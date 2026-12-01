@@ -174,7 +174,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,467 Amazon ratings",
     "reviews": "3,467 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31rIE-toOYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GRY1W93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GRY1W93",
     "description": "Uses the widely available APCRBC163 replacement battery, a standard part sold directly by APC and third parties, meaning genuine long-term cost savings rather than a proprietary cell that erodes the replaceable-battery value proposition. Front USB ports let you charge devices without tapping a protected outlet.\n\nAs a lead-acid design, budget for battery replacement roughly every 3-5 years regardless of how often outages actually occur, this is normal wear, not a defect.",
     "specs": [
       "1500VA/900W, pure sine wave",
@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 13,112 Amazon ratings",
     "reviews": "13,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31p-5+FvTgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06VY6FXMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06VY6FXMM",
     "description": "Still a lead-acid design, so plan on a replacement cell every 3-5 years as normal wear, the standard part pricing makes that recurring cost predictable rather than punishing.\n\nStandard, affordable replacement battery cartridge.",
     "specs": [
       "1500VA/900W",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,697 Amazon ratings",
     "reviews": "2,697 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31VPmugfqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06VY12HW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06VY12HW4",
     "description": "Same standard, widely available replacement battery approach as its 1500VA sibling, at a lower capacity appropriate for a single-PC setup. Genuine long-term cost predictability rather than a proprietary lock-in cell.\n\nAs with every lead-acid pick in this guide, expect to budget for a replacement cell roughly every 3-5 years as normal age-related wear.\n\nThe standout detail is that appropriately sized for a single-PC setup. Balancing that out, lower capacity than the 1500VA picks.",
     "specs": [
       "1000VA/600W",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 796 Amazon ratings",
     "reviews": "796 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31xnh5VoQ4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06WP9Q8ZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06WP9Q8ZN",
     "description": "A compact, lower-capacity option that still uses APC's standard replaceable battery cartridge design, a lower upfront price without sacrificing the long-term replacement-cost predictability that makes replaceable-battery UPS units worth choosing over sealed alternatives.\n\nAppropriately sized for a modest single-device setup rather than a full desktop with multiple peripherals.",
     "specs": [
       "850VA/510W",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 4,110 Amazon ratings",
     "reviews": "4,110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pgnLVo0dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005GZRUZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005GZRUZW",
     "description": "Appropriately sized for a PC or small NAS device rather than a full desktop setup, the tradeoff for the lower capacity and price.\n\nAffordable while keeping a standard replaceable battery. Both are worth keeping in mind before deciding.",
     "specs": [
       "650VA/390W",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 29,088 Amazon ratings",
     "reviews": "29,088 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41h0sXfkrSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FWAZEIU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FWAZEIU",
     "description": "Still built around a standard replaceable battery, keeping long-term ownership cost predictable.\n\nEntry-level capacity, suited to a computer, router, or NAS rather than a full desktop with multiple peripherals.",
     "specs": [
       "600VA/330W",

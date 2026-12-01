@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517ljLqU5bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8NT6M1M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8NT6M1M",
     "description": "Clear PETG Filament is the top pick in this comparison. Our petg combines the benefits of pla and ABS to reach eco-friendly and odorless performance. Our petg filament choose durable and strong material that delivers excellent clarity, light transmission, and a glossy finish.\n\n75mm, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Excellent clear petg",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yY-GZ6PIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSFVS7J6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSFVS7J6",
     "description": "75mm is the most affordable pick here that still clears the capability floor for this category. 75mm combines the advantages of both pla and ABS 3D printer filament. High transparency and gloss--petg filament choose durable and strong material that delivers excellent clarity, light transmission, and a glossy finish adding a professional touch to your finished prints.\n\nSet next to Clear PETG Filament, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Exceptional toughness--petg filament 1.75mm combines the advantages of both pla and ABS 3D printer filament",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513NlxhciRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GDY464DD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GDY464DD",
     "description": "75mm is a strong alternative worth comparing directly against the top pick. Full automatic spooling & strict manual examination to make sure neat wiring and no any tangling issues.\n\nClear PETG Filament covers similar ground, though you are always the first for us is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easy to use",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H-YA7ULEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LVFJY3H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LVFJY3H",
     "description": "75mm for 3D Printer is a strong alternative worth comparing directly against the top pick. Petg is a recyclable and environmentally friendly material with no smell.\n\nClear PETG Filament covers similar ground, though clog-free, less tangle, bubble-free, ensuring smooth feeding and stable printing is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Petg filament specification",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516SM5imMJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08F9KHXXD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08F9KHXXD",
     "description": "75mm Transparent is a strong alternative worth comparing directly against the top pick. Full automatic spooling & strict manual examination to make sure neat wiring and no any tangling issues.\n\nSet next to Clear PETG Filament, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Durable & easy to use",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pdzIGAJ9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC6V2ZX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC6V2ZX5",
     "description": "75mm is a strong alternative worth comparing directly against the top pick. Multiple compact 250g mini spools provide practical amounts of different colors for small prints, multicolor models, accent parts, and test prints. The translucent finish allows light to pass through while gently diffusing harsh hotspots, creating a soft frosted glow rather than a glass-clear appearance.\n\nSet next to Clear PETG Filament, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "More colors for more projects",

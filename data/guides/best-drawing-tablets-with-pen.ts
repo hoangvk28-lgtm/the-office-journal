@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QUDvbQX0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF",
     "description": "Wacom's EMR battery-free pen technology is the industry benchmark other brands still get measured against, and the wired Intuos Small delivers that pen-on-paper feel without needing to charge a stylus. Every purchase includes real creative software and access to Wacom's online training, a genuine value-add most budget tablets skip entirely.\n\nAs a screenless pen tablet, it maps to your existing monitor rather than adding a second display, keeping the setup simple and the price low. Wacom backs it with over 40 years in the category, which shows up in driver maturity and long-term software compatibility.",
     "specs": [
       "Wired USB, EMR battery-free pen",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vBlcShbYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079NWPZTG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079NWPZTG",
     "description": "The Medium size steps up the active area over the Small Intuos while keeping the same EMR battery-free pen and genuine Bluetooth wireless option. That extra room matters for users doing more detailed illustration work rather than quick sketches or signatures.\n\nSoftware and online training ship with every registered purchase, and the wireless connection works across a desk, couch, or classroom without a tether. Wacom's decades of EMR pen refinement remain the draw here over newer competing brands.",
     "specs": [
       "Medium active area, Bluetooth or wired",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QtH0-MH3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZ2ZRPQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZ2ZRPQ",
     "description": "Pro Pen 3 is a genuine step up from standard Intuos pens, with 8192 pressure levels, tilt support, and lag-free tracking, plus swappable slim, straight, or flared grips to match hand preference. Ten customizable ExpressKeys and two mechanical dials sit right by the keyboard for fast access.\n\nThe 16:9 format specifically suits modern wide monitors and multi-monitor setups, and at 4mm thin with a magnesium body, it feels professional-grade on a desk. Bluetooth lets it switch between multiple computers with a simple toggle, no re-pairing dance required.",
     "specs": [
       "Pro Pen 3, 8192 pressure levels, tilt",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FbOAc2veL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7",
     "description": "The stylus here runs a genuine 16,384 pressure levels, double the 8192 still common at this price point, with 60 degrees of tilt and no battery or charging required. Eight customizable shortcut keys sit on both sides for right- and left-handed layouts.\n\n0 and above through the XPPen Tools app, which adapts to different phone aspect ratios automatically. At just 8mm thin, it packs into a bag easily, and the box includes a stand, glove, and both USB-C and USB-A cables for broad host compatibility.",
     "specs": [
       "16,384 pressure levels, 60° tilt",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FTicq4AUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GNK18VJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GNK18VJ",
     "description": "6-inch IPS display runs 1920x1080 at 72% NTSC (100% SRGB) gamut with a pre-installed anti-reflective screen protector already applied. A slim touch bar handles zoom and scroll, with six side shortcut keys customizable per software.\n\nThe P06 battery-free stylus uses a hexagonal grip design with a digital eraser built into the tail end, plus eight replacement nibs included in the multi-function pen holder. XP-PEN backs it with a 1-year warranty and lifetime technical support, and registering the device unlocks discounted access to ArtRage 5 and other bundled software.",
     "specs": [
       "11.6in FHD, 72% NTSC (100% SRGB)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IiG1s0SSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F13T9H31",
     "description": "0 brings genuine 16,384 pressure sensitivity with 2g initial activation force, and the thin nib with tilt auto-alignment specifically targets reduced parallax versus older Huion generations. 0 with nano-etching cuts glare and image noise while keeping the paper-textured surface intact.\n\n709 and 90% Adobe RGB. 7mm profile, it's portable despite the screen.",
     "specs": [
       "16,384 pressure levels, ΔE<1.5 factory calibrated",

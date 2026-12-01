@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5178gyIH+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJKLJQ4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJKLJQ4J",
     "description": "BOTLOG 4-Drawer Chest is the strongest all-around choice here. The office base file folder made of high-quality particle board, strong enough to bear 110 lbs, the matte wear-resistant surface requires no care, it is very suitable to be a necessity for your office. 4 Casters: 4-drawer chest dresser provides mobile storage for home office, can be easily moved under the desk or anywhere you want, 2 lockable casters to ensure your safety.\n\nOLIXIS 5 Drawer File Cabinet with Wheels is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "4 Drawers, 1 large top",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VVJNWXoYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7BJ58FC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7BJ58FC",
     "description": "OLIXIS 5 Drawer File Cabinet with Wheels is a strong alternative worth comparing directly against the top pick. Organize effortlessly with our 5-drawer file cabinet, offering large capacity to declutter your space. Enjoy noiseless drawer movement thanks to steel ball-bearing slides, ensuring a quiet environment.\n\nSet next to BOTLOG 4-Drawer Chest, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Spacious & versatile storage",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TF-TDcNRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00P2RFYPW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00P2RFYPW",
     "description": "Lorell LYS 26-1/2\" Mobile Storage Cabinet is the top-tier pick in this comparison. Secure valuables in top locking drawers. Drawers can hold letter/legal-size paper.\n\nWeighing this against BOTLOG 4-Drawer Chest, smooth-glide suspension for easy opening and closing ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Secure valuables in top locking drawers",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qvZlXSKzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDCVY7M9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDCVY7M9",
     "description": "Oekaafvi 4 Drawer Mobile File Cabinet Steel Under Desk Storage with Lock is a strong alternative worth comparing directly against the top pick. 02 lbs, letting you place documents and supplies steadily. This under desk storage drawers has 4 compartments to arrange office supplies and documents tidily.\n\nAgainst BOTLOG 4-Drawer Chest, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Durable file cabinet with long‐lasting build",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JWgy9Fw8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH54WVNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH54WVNV",
     "description": "5 Drawer Rolling Storage Cabinet is a strong alternative worth comparing directly against the top pick. Organize effortlessly with our 7-drawer file cabinet, offering large capacity to declutter your space. Equipped with 4 smooth-rolling casters (2 with brakes), enjoy noiseless drawer movement thanks to steel ball-bearing slides, ensuring a quiet environment.\n\nWeighing this against BOTLOG 4-Drawer Chest, we highly recommend two-person installation for speed and ease ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Spacious & versatile storage",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wc3nTJveL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH54GTM3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH54GTM3",
     "description": "5 Drawer File Cabinet with Wheels is a strong alternative worth comparing directly against the top pick. Organize effortlessly with our 7-drawer file cabinet, offering large capacity to declutter your space. Equipped with 4 smooth-rolling casters (2 with brakes), enjoy noiseless drawer movement thanks to steel ball-bearing slides, ensuring a quiet environment.\n\nHeld up against BOTLOG 4-Drawer Chest, both cover the basics equally well, what actually separates them is we highly recommend two-person installation for speed and ease.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Spacious & versatile storage",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cj8vl-CvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF4S6NHB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF4S6NHB",
     "description": "JanflyHome Under Desk Storage is a strong alternative worth comparing directly against the top pick. Smooth-glide drawers - 4 drawers keep clothes, accessories, and small items neatly organized in one spot. Drawer dividers & metal sliders - bottom-mounted metal sliders ensure drawers slide in/out effortlessly.\n\nThe gap between this and BOTLOG 4-Drawer Chest isn't in the essentials, it shows up in sturdy & multi-purpose - made with high-quality, durable materials to stand up to daily use.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Assemble size",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31majMy95BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY7B2WYG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY7B2WYG",
     "description": "VASAGLE File Cabinet is a strong alternative worth comparing directly against the top pick. The custos collection showcases sharp, clean right‐angled silhouettes that blend effortlessly into your living environment. Snap the slide rails directly onto the cabinet without any extra tools.\n\nAgainst BOTLOG 4-Drawer Chest, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Simply modern for seamless home integration",

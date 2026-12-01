@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WwVZ7v5AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08JGJNTYD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08JGJNTYD",
     "description": "DEWENWILS Extension Cord Storage Reel is our overall pick in this lineup. The metal stand of this cord reel provides upright stability and the grip handle enhances portability and convenience for both job site and garage usage; ETL listed ensures quality and safety.\n\nCopkim 9 Pcs Winder Retractable Charging Cord Winder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Easily wind and unwind",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417v9tlBlUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGV3Z387?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGV3Z387",
     "description": "Copkim 9 Pcs Winder Retractable Charging Cord Winder is a strong alternative worth comparing directly against the top pick. Only need 3 easy steps to complete the operation, firstly clip the wire into the cord winder, then put the lid back on, rotate the middle notch, finally adjust the length you need. 67 inch plastic box, this charger cord organizer is very light, very suitable for home, office and travel use.\n\nDEWENWILS Extension Cord Storage Reel is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Wide usage",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51baTxQw9ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXG62LTZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXG62LTZ",
     "description": "4Pcs ABS Heavy Duty Extension Cord Storage Reel 100ft Cord Organizer is a strong alternative worth comparing directly against the top pick. This extension cord wrap is constructed with a seamless one piece molding structure that effectively reduces breakage risks for enhanced durability. Featuring a functional h shaped structure with convenient handles and secure clips on both ends, this extension cord reel offers effortless carrying and efficient cable management.\n\nAgainst DEWENWILS Extension Cord Storage Reel, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Durable material construction",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jTaltTbTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3ZPDWJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3ZPDWJG",
     "description": "Harrier Hardware Trotline Winder Black Cord Organizer is the best-value option in this roundup, priced lowest without a real capability gap. Harrier hardware's black reel prevents tangles!\n\nSide by side with DEWENWILS Extension Cord Storage Reel, the real difference worth noting is harrier hardware black reel organizes cords!.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Trotline winder",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4141uI6zxXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0000BYBVT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0000BYBVT",
     "description": "Bayco KW-130 Cord Storage Reel with Center Spin Handle is a strong alternative worth comparing directly against the top pick. Electric cord reels made of high-quality impact-resistant plastic materials, lightweight and durable, and can be exposed to high-intensity light. Which is very suitable for storing extension cords, holiday lights, ropes, hoses and other items that are difficult to store.\n\nDEWENWILS Extension Cord Storage Reel is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Electric cord reels made of high-quality impact-resistant plastic materials",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yvD-Y4LpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX273XQ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX273XQ4",
     "description": "Amazon Basics Extension Cord Reel is a strong alternative worth comparing directly against the top pick. Extension cord reel accommodates up to 150-foot 16/3 sjt cord, plus holiday lights, ropes, or hoses for organized, tangle-free storage. This heavy-duty extension cord reel is made of impact-resistant plastic for long-lasting strength and reliable performance.\n\nDEWENWILS Extension Cord Storage Reel is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Tangle-free storage",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tFFRThURL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB217D82?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB217D82",
     "description": "The AFIING 55 x 24-inch mat is the one to choose if you want to cover most of the desk: PU leather large enough to sit under both monitor stands, keyboard and mouse, with a suede back for grip.\n\nPU leather wipes clean and resists spills, which suits a work desk. It costs about $28 at the time of writing.\n\nMeasure first: at 55 inches wide it will not fit smaller desks.",
     "specs": [
       "Size: 55 x 24\"",
@@ -64,7 +64,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ioPF4QeYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01L731DSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01L731DSQ",
     "description": "The Cmhoo XXL is the budget option: a 35.4 x 15.7-inch, 3mm cloth mouse mat that covers keyboard and mouse, for about $13 at the time of writing.\n\nIt will not reach under monitors on a dual setup, but it gives the mouse room to travel.",
     "specs": [
       "Size: 35.4 x 15.7\", 3mm",
@@ -91,7 +91,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jtopxVgcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKTX5LFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKTX5LFX",
     "description": "The LifeTrim is the thickest mat here at 5mm, with a 46 x 17-inch surface, which may feel softer under the wrists during long sessions.\n\nIt is wide enough for keyboard, mouse and more on a dual-monitor desk.\n\nThe thicker mat raises the keyboard slightly, and a cloth top absorbs spills.",
     "specs": [
       "Size: 46 x 17\"",
@@ -119,7 +119,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11z29s4uvKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC",
     "description": "The SteelSeries QcK is a well-known cloth gaming surface; the XXL version is designed to cover keyboard, mouse and more.\n\nSteelSeries says more than 10 million QcK pads have been sold.\n\nThe listing here does not state the exact dimensions, so confirm the size you are ordering. It costs about $30 at the time of writing.",
     "specs": [
       "Surface: cloth (QcK)",
@@ -146,7 +146,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21vQwbaH9vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FDDSLR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FDDSLR3",
     "description": "The Black Shark is the large cloth option: 47.2 x 23.6 inches and 3mm thick, deep enough to reach under a monitor stand as well as keyboard and mouse.\n\nIt is the most expensive pad here at about $36 at the time of writing, and the cloth surface is less spill-resistant than PU.",
     "specs": [
       "Size: 47.2 x 23.6\", 3mm",
@@ -173,7 +173,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QEEnkGx9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYDZQY2K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYDZQY2K",
     "description": "This AFIING mat pairs vegan PU leather with a natural cork base, a warmer look than suede-backed pads, and wipes clean of liquids and grease according to AFIING.\n\nThe listing does not state dimensions, so check the size options. It costs about $25 at the time of writing.",
     "specs": [
       "Surface: vegan PU leather",
@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41htv5EqAjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSWBYFKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSWBYFKV",
     "description": "This 35.4 x 15.7-inch mat has a cloth surface with a nano coating that the seller says resists spills and sweat stains, a compromise between cloth feel and easier cleaning.\n\nIt covers keyboard and mouse but not monitors.",
     "specs": [
       "Size: 35.4 x 15.7\"",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bbY-ObYYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5H5TWVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5H5TWVP",
     "description": "The YSAGi is an inexpensive PU leather desk protector that doubles as a large mouse pad and wipes clean.\n\nThe listing does not state dimensions, so check that the variant is large enough for a dual-monitor desk.",
     "specs": [
       "Surface: PU leather",

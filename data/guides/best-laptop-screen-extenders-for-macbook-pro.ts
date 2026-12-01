@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 800+ Amazon ratings",
     "reviews": "800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51k2TKAKpxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVWQ6KZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVWQ6KZS",
     "description": "Explicit Mac compatibility marketing and driver-free plug-and-play design. On price, it comes in below SideTrak Swivel 14\" Patented Attachable Portable Monitor for Laptop, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 14-inch size may feel small next to a 16-inch MacBook Pro screen.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 400+ Amazon ratings",
     "reviews": "400+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Feag3IGpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHKY6JCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHKY6JCC",
     "description": "A patented swivel attachment mechanism explicitly marketed for Mac compatibility, appropriate for buyers wanting a more premium, precision-engineered clip solution specifically for a MacBook Pro's lid geometry.\n\nOn the other side, Verify current clip fit against your specific MacBook Pro year/generation.",
     "specs": [
       "14-inch swivel attachment",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 80+ Amazon ratings",
     "reviews": "80+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41TADlz3duL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZGP489?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZGP489",
     "description": "Explicit macOS compatibility listed directly in the product name, the highest average rating in this guide, with a two-cable USB-C/HDMI design splitting power and video load appropriately for MacBook Pro's Thunderbolt capability.\n\nOn the other side, Higher price than the budget-tier KEFEYA option.",
     "specs": [
       "15.6-inch, two-cable USB-C/HDMI",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 4,800+ Amazon ratings",
     "reviews": "4,800+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51gIeQBXonL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFKLK9JY",
     "description": "The real tradeoff against that pick: Not exclusively marketed for MacBook Pro like the swivel or two-cable picks.\n\nOn the other side, Verify clip compatibility with your specific MacBook Pro generation.",
     "specs": [
       "14-inch FHD IPS panel",
@@ -311,7 +311,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 300+ Amazon ratings",
     "reviews": "300+ ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414dkL7KxQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFZVD25G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFZVD25G",
     "description": "6-inch sibling of the SideTrak swivel design, appropriate for buyers with a 16-inch MacBook Pro wanting a proportionally sized attached screen rather than a smaller 14-inch panel.\n\n6-inch size proportional to bigger MacBook Pro screens.\n\nOn the other side, Verify current clip fit against your specific MacBook Pro generation.",
     "specs": [
       "15.6-inch swivel attachment",

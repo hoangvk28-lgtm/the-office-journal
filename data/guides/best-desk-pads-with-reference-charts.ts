@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ju+Cq82hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLPNDP8T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLPNDP8T",
     "description": "This calendar pad combines planning and desk protection: an 18-month paper calendar from July 2026 to December 2027, 22 x 17 inches, on a reusable double-layer PU leather backboard.\n\nWhen the calendar runs out, the backboard can carry a new pad. Paper pages don't suit a mouse, so plan to keep your mouse to one side.",
     "specs": [
       "Size: 22 x 17\"",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MXmxgXWXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKTZGQ41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKTZGQ41",
     "description": "The Elizo set is a real leather option: a full-grain leather desk mat, 32 x 16 inches and 2mm thick, with matching desk accessories including a leather tray coaster.\n\nIt has no printed charts or calendar; it's here as a durable base for your own reference sheets.",
     "specs": [
       "Size: 32 x 16\"",
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Hq1rYzi0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWDYQBHX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWDYQBHX",
     "description": "The Taja calendar is the least expensive option here: a 17 x 12-inch 2027 calendar with 2.3 x 2.3-inch daily squares on 120gsm paper.\n\nIt's smaller than a full desk pad, so it sits beside the keyboard rather than under it.",
     "specs": [
       "Size: 17 x 12\"",
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OodagX1OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QT81VRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QT81VRS",
     "description": "The Gallaway is a stitched PU leather desk mat with a non-slip felt base that Gallaway says stops it sliding on glass or wooden desks.\n\nIt has no printed content, and its size isn't given in the listing summary.",
     "specs": [
       "Material: PU leather, stitched edges",
@@ -157,7 +157,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hLTxuy2ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVGSF9WV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVGSF9WV",
     "description": "The AT-A-GLANCE pad is the closest thing here to a reference chart: its 2027 monthly pages include Julian dates, useful in logistics, manufacturing and scheduling, with ruled daily blocks.\n\nAT-A-GLANCE says its paper resists ink bleed. It covers January to December 2027.",
     "specs": [
       "Dates: January–December 2027",
@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4167ktE912L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082F5ZLS5",
     "description": "The Aothia is a simple PU leather protector described as guarding against scratches, stains, spills, heat and scuffs, large enough for a laptop, keyboard and mouse, with a non-slip design.\n\nIt has no printed content; it's a low-cost base surface.",
     "specs": [
       "Material: PU leather",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XSshKtErL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3M2YT2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3M2YT2P",
     "description": "The YSAGi Genuine Leather mat uses cow leather, which YSAGi says is handcrafted, on a rubber base with anti-slip lines. It is described as large and thick.\n\nIt was the most expensive pad here at the time of writing and has no printed content.",
     "specs": [
       "Material: genuine cow leather",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xMdjEIPZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQT9L1RZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQT9L1RZ",
     "description": "The Aesthetic calendar runs from June 2026 to December 2027 in a minimalist black-and-white design, and can be used on a desk or a wall.\n\nIts size isn't stated in the listing summary, so check whether it fits under your keyboard.",
     "specs": [
       "Dates: June 2026–December 2027",

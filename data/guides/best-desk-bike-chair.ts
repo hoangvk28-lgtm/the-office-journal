@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "2,465",
     "imageUrl": "https://m.media-amazon.com/images/I/51RK8V634HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XYHXP8W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XYHXP8W",
     "description": "The FitDesk FDX 3.0 includes the most in the box: a padded seat with a backrest, a laptop tray, a tablet holder, a storage drawer, resistance bands and a massage roller, on a bike with 8 levels of magnetic resistance.\n\nIt folds with a quick-lock frame and rolls on wheels for storage, FitDesk lists a user height range of about 4 ft 10 in to over 6 ft, and it is rated for 300 lb.\n\nIts monitor runs on batteries, and its work surface is a laptop tray rather than a full desktop. Buyer feedback is less positive than for the FLEXISPOT bikes.",
     "specs": [
       "Resistance: magnetic, 8 levels",
@@ -69,7 +69,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,439",
     "imageUrl": "https://m.media-amazon.com/images/I/315FE6Y32HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079P5DJ3H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079P5DJ3H",
     "description": "The FLEXISPOT Deskcise Pro V9 is the all-in-one we would look at first: its desktop adjusts in two directions independently of the seat, it is TÜV SÜD certified, and it has a three-year frame and one-year mechanism warranty, the longest stated here.\n\nIt uses 8 levels of magnetic resistance, is rated for 300 lb, rolls on wheels and, according to FLEXISPOT, assembles in about 10 minutes. It fits users from about 5 ft 1 in to 6 ft 2 in.\n\nThat height range is narrower than the FitDesk's, and it costs more.",
     "specs": [
       "Resistance: magnetic, 8 levels",
@@ -102,7 +102,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,439",
     "imageUrl": "https://m.media-amazon.com/images/I/31jo4AAqY3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTZXPS1T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTZXPS1T",
     "description": "This is the Deskcise Pro V9 in white: the same 8-level magnetic resistance, TÜV SÜD certification, 300 lb seat rating and 50 lb desktop limit, at the same price at the time of writing.\n\nFLEXISPOT lists a footprint of roughly 5 square feet.\n\nChoose between this and the standard color on finish alone; white may show scuffs more readily.",
     "specs": [
       "Resistance: magnetic, 8 levels",
@@ -134,7 +134,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Limited",
     "imageUrl": "https://m.media-amazon.com/images/I/31N9QQHVzHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5646DSX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5646DSX",
     "description": "The FLEXISPOT 3-in-1 combines a standing desk, a seat and an exercise bike in one piece, with an engineered wood desktop over 8 levels of magnetic resistance and four wheels to move it.\n\nIt is TÜV SÜD certified, rated for 300 lb on the seat and 50 lb on the desktop, fits users from about 5 ft 1 in to 6 ft 2 in, and FLEXISPOT quotes about 15 minutes of assembly.\n\nIt is a newer listing with very little buyer feedback, it takes more floor space than the Deskcise Pro V9, and it was the most expensive option here at the time of writing.",
     "specs": [
       "Format: standing desk + seat + bike",
@@ -167,7 +167,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Limited",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsIlFYf3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G564WX3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G564WX3G",
     "description": "This is the FLEXISPOT 3-in-1 in black, with the same 8-level resistance, 300 lb seat and 50 lb desktop ratings, four wheels and TÜV SÜD certification, at the same price at the time of writing.\n\nLike the white version, it is a newer listing with very little buyer feedback.\n\nChoose between the two on finish; a darker finish may hide scuffs better.",
     "specs": [
       "Format: standing desk + seat + bike",
@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "24",
     "imageUrl": "https://m.media-amazon.com/images/I/51Fda3llM5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYVWTS7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYVWTS7X",
     "description": "The FLEXISPOT Multi-Task chair is designed to replace your office chair at a desk you already own: it has an alloy steel armless frame, low-back lumbar support and an enlarged ventilated seat.\n\nSeat height and back support adjust, it rolls on wheels, it is rated for 300 lb and FLEXISPOT lists a footprint of about 5 square feet. It was cheaper than any of the all-in-one units at the time of writing.\n\nYou need a desk tall enough for your knees while pedaling, and its buyer feedback, though positive, comes from a small number of reviews. It has no arms.",
     "specs": [
       "Frame: alloy steel, armless",
@@ -233,7 +233,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "36",
     "imageUrl": "https://m.media-amazon.com/images/I/41hZwhjJuOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSD4QC2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSD4QC2C",
     "description": "The HitGo offers the most seat adjustment of the chair-style bikes: 9 seat-height positions from 24.4 to 33.8 inches, plus 4-way movement up, down, forward and back. It is also rated for 330 lb, the highest here.\n\nIt has a carbon steel frame, 8 levels of magnetic resistance and rolling wheels. HitGo rates it under 30dB and quotes under 20 minutes of assembly.\n\nLike the FLEXISPOT Multi-Task, it needs a desk of suitable height, and it has limited buyer feedback so far.",
     "specs": [
       "Frame: carbon steel",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "434",
     "imageUrl": "https://m.media-amazon.com/images/I/41Au8rKfXZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L45F72S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L45F72S",
     "description": "The KOM Cycling desk is not a bike: it is a height-adjustable aluminum tripod stand that sits over a spin bike or indoor trainer you already own, and it was the lowest-priced option here at the time of writing.\n\nIt has a non-slip rubber surface and two water bottle slots, weighs 9.2 lb, needs no assembly, and KOM lists compatibility with Zwift, TrainerRoad and Wahoo setups.\n\nIt only makes sense if you have a bike, and it offers no seating or storage of its own.",
     "specs": [
       "Type: tripod desk stand (no bike)",

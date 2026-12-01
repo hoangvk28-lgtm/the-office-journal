@@ -174,7 +174,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31xy1VOYHUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLBMVWK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLBMVWK2",
     "description": "The Nest Hub is a genuine 7 inch display and, unlike every Echo Show in this guide, it has no built-in camera at all, an important distinction for anyone specifically avoiding a camera on their desk. It runs Google Assistant instead of Alexa, a real difference if your calendar and reminders already live in a Google account.\n\nThe compact size and lack of camera make it well suited to a desk or nightstand where a lens pointed at you is unwelcome, though it also means it cannot do Alexa-style video calling that the Echo Show models support. It also ships in a lighter Chalk color option for buyers who prefer that finish.\n\nThe standout detail is that compact 7 inch size fits small spaces easily. Balancing that out, no camera means no built-in video calling.",
     "specs": [
       "7 inch display",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31gjXvcGopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VHZ41L8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VHZ41L8",
     "description": "1 inch HD screen with a motorized base that physically rotates to follow you around a room, a distinctive feature none of the other displays in this guide offer. Premium front-firing speakers make it a strong pick for background music or video calls at a desk, not just glanceable information.\n\nThe motion tracking uses a camera, so buyers with privacy concerns should check the physical camera shutter and motion settings in the Alexa app before relying on it near a desk. It is also the largest 10 inch class display here, taking noticeably more desk space than the Echo Show 5 or Nest Hub.\n\nPremium sound quality for a smart display.",
     "specs": [
       "10.1 inch HD display",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "The Perixx PERIBOARD-512B is the straightforward way to try a split layout without spending much: a wired keyboard with a fixed split angle and a padded wrist rest for about $45 at the time of writing.\n\nBeing wired, it has no batteries or receiver to manage. The split angle is fixed and the listing does not mention tenting, so you cannot fine-tune the geometry.\n\nIf you want a wireless split board, the Arteck 2.4G model costs about $10 more.",
     "specs": [
       "Layout: split, fixed angle",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "The Logitech Wave Keys is the pick for someone who wants a more comfortable shape without relearning a split layout: a one-piece wave-shaped keyboard with an attached cushioned palm rest and wireless connection.\n\nBecause the keys stay in a familiar arrangement, it should take less getting used to than the split boards. Logitech supports multi-device wireless use.\n\nIt does less to change hand position than a split keyboard, since your hands cannot be spread apart, and it costs more than the Perixx.",
     "specs": [
       "Layout: one-piece wave shape",
@@ -94,7 +94,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "The Arteck 2.4G is the choice for a split layout without the cable: it connects through a USB receiver and includes a built-in cushioned palm rest.\n\nLike the Perixx, it uses a fixed split angle with no tenting listed. A 2.4GHz receiver is generally a steadier connection than Bluetooth but occupies a USB port.\n\nIt costs about $10 more than the wired Perixx at the time of writing.",
     "specs": [
       "Layout: split, fixed angle",
@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,166 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51mIgAEAexL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGL8X4H6",
     "description": "The Arteck wired backlit model is the split keyboard to choose if you work in dim light: it adds backlit keys and, being wired, never needs charging for them.\n\nIt shares the fixed split angle and built-in palm rest of the wireless Arteck and costs about the same at the time of writing.\n\nIf you do not need backlighting, the Perixx is a cheaper wired split option.",
     "specs": [
       "Layout: split, fixed angle",
@@ -154,7 +154,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "872 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nNQhQDCpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6DR13F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6DR13F",
     "description": "The ProtoArc EKM01 Plus is the pick if you want to replace keyboard and mouse together: it pairs a wireless ergonomic keyboard with an ergonomic mouse for about $77 at the time of writing.\n\nThat is the highest price here, but it covers two devices. The listing does not make clear whether both share a single receiver, so check the current listing if USB ports are scarce.\n\nIf you already have a mouse you like, one of the keyboards alone costs less.",
     "specs": [
       "Includes keyboard and mouse",
@@ -183,7 +183,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "1,141 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41LVGOn5JLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G1WNS6F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G1WNS6F",
     "description": "The X9 is the low-cost way to try a curved one-piece keyboard: a full-size, wired board for about $30 at the time of writing.\n\nA curved layout needs little adjustment compared with a split board, and there are no batteries to manage. It does less than a split design to change hand position.\n\nThe RECCAZR costs about the same and includes an attached wrist rest; the listing for the X9 does not mention one.",
     "specs": [
       "Layout: one-piece curved, full-size",
@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "280 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419u8a5c96L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMDJB6G2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMDJB6G2",
     "description": "The RECCAZR is the X9's direct alternative: a wired curved keyboard at the same price at the time of writing, with an attached wrist rest.\n\nIf you would otherwise buy a wrist rest separately, that makes it the better value of the two. It is still a one-piece design, so it changes hand position less than a split keyboard.\n\nIt has fewer buyer reviews than the other picks here.",
     "specs": [
       "Layout: one-piece curved",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "53 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yeJ-XPp7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F66LFC8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F66LFC8Q",
     "description": "This compact RGB membrane keyboard is the cheapest option here, but it is not an ergonomic keyboard in layout: it has a flat, standard key arrangement rather than a split or curved frame.\n\nWhat it offers is a small footprint, which keeps the mouse closer to the keyboard, plus RGB backlighting and a wired connection.\n\nIf wrist angle is your reason for shopping, one of the split or curved keyboards above is the better fit.",
     "specs": [
       "Layout: compact, flat",

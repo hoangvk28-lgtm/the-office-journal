@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51G6Kk3l8dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073VF186Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073VF186Z",
     "description": "Built specifically as a travel alarm clock, this is the most pocketable option in this roundup, designed to be tossed in a bag rather than sit as a permanent fixture. Its silent movement and low price make it an easy pick if compactness and function outweigh decorative concerns. Most pocketable design in this pool. On value, which is worth weighing if cost is your deciding factor between the two. On the other side, Verify current review data on the listing.",
     "specs": [
       "Compact travel-clock design",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-TkueeUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093WGR49D",
     "description": "At 4-3/8 inches, this real wood clock is nearly as compact as the Peakeep travel clock above but designed to stay permanently on a desk or shelf rather than travel in a bag. The material quality is higher than a typical mini clock, giving it more staying power as a desk fixture.\n\nOn the other side, Verify current review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "4-3/8 inch diameter",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51ZtDT4yTbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DX3JSRB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DX3JSRB",
     "description": "5 inches this is the largest of the mini-classified clocks here, right at the edge of what still qualifies as mini rather than simply small. The bronze finish and non-ticking movement give it more visual character than the purely functional travel clock.\n\nOn the other side, Verify current price and review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "5.5 inch analog face",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+mFh63FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD",
     "description": "1 inches, it stretches the definition of mini more than any other pick here, it belongs more accurately in our small or vintage desk clocks guides. We include it only for buyers comparing across our clock guides who want to see the upper size boundary of what still gets called mini in some listings.\n\nThe real tradeoff against that pick: Largest clock in this guide by a wide margin.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "8.3 x 9.1 inch analog face",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tgZoW6BtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD7PZXJZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD7PZXJZ",
     "description": "Sturion Felt Desk Divider is our overall pick in this lineup. Improve desk privacy - create a more focused workspace with these felt desk privacy panels. Sound absorbing felt material - made from dense acoustic felt, these desk dividers help absorb surrounding noise and soften sound reflections.\n\nVIVO Black Clamp-on 60 inch Desk Cable Management Sleeve is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Improve desk privacy - create a more focused workspace with these felt desk privacy panels",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OZhS5uhhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VB2V6VG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VB2V6VG",
     "description": "VIVO Black Clamp-on 60 inch Desk Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. Clamp-on 60\" desk skirt: provides the well suited layer of privacy to make your work area more comfortable throughout the work day. Keeps your work area clean and organized with two top slots in the screen to keep your computer cords evenly spaced and conveniently hidden.\n\nSet next to sturion Felt Desk Divider, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Clamp-on 60\" desk skirt",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JVuhdIqJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMKQZ9X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMKQZ9X",
     "description": "AceOrbit 3 Pcs Clamp-on Desk Divider is a strong alternative worth comparing directly against the top pick. 41 inches thick; they can be flexibly combined to cover multiple directions of the desk to create a private space. Just loosen a little screw, put in the desk privacy panel, tighten it, and then fix it to the edge of the table to complete the assembly!\n\nAgainst sturion Felt Desk Divider, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Packaging details",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CvOYsLlwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKBLCML1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKBLCML1",
     "description": "Vandebiao Desk Privacy Panel is a low-cost pick that doesn't skip the essentials. Blocks lines of sight across desks and monitors to separate individual workstations in home offices, open offices, coworking spaces, and study areas. Install the panel in either direction to place more coverage above or below the desktop.\n\nSturion Felt Desk Divider covers similar ground, though attaches securely to compatible desk edges without drilling or permanent modifications is what tips the choice one way or the other.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Blocks lines of sight across desks and monitors to separate individual workstations in home offices",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311UVhcP7GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07B8NQXRQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07B8NQXRQ",
     "description": "ApexDesk Artsonic 54-Inch Dual-Use Modesty Vanity Panel Divider is a strong alternative worth comparing directly against the top pick. Acoustic style panel - enhance privacy and reduce noise while helping foster safe separation and boost productivity. Easy installation - clamp-on, height-adjustable design, lightweight panels, and sturdy steel hardware make it easy to set up no damage to desk.\n\nAgainst sturion Felt Desk Divider, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Acoustic style panel - enhance privacy and reduce noise",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bUyhyCG8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRNSQ32G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRNSQ32G",
     "description": "7\" is the priciest pick in this lineup. Versatile l-shaped design & easy setup - this set of 2 l-shaped desk partitions creates an instant personal workspace. Dual-function privacy & modesty panel - maximize your desk's functionality!\n\nSet next to sturion Felt Desk Divider, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Versatile l-shaped design & easy setup - this set",

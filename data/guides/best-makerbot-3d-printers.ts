@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ToNAA6cCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMSHD23Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMSHD23Z",
     "description": "MakerBot Sketch 3D Printer with Fused Deposition Modelling Print Technology is the top pick in this comparison. The makerbot sketch large 3D printer allows you to explore 3D printing on a bigger stage, enable students to design bigger and unhindered on an easy-to-use printer. From digital model to 3D print: tap into a 3D printing software with built in features that make 3D printing in the classroom easier than ever before.\n\nAgainst Bambu Lab P2S Combo, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Print bigger and bolder",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NfqOxbqAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT818HCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT818HCH",
     "description": "Bambu Lab P2S Combo is a strong alternative worth comparing directly against the top pick. The bambu lab p2s 3D printer prints up to 600 mm/s while maintaining exceptional accuracy. Ready to print in 15 minutes: set up your p2s fdm 3D printer and start printing in just 15 minutes.\n\nThe ams 2 pro enables seamless multi-color/multi-material 3D printing, which is the main thing that distinguishes this pick from MakerBot Sketch 3D Printer with Fused Deposition Modelling Print Technology.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-speed precision",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rcVBNBUgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJTFBBPW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJTFBBPW",
     "description": "MakerBot Sketch Classroom Printer Setup Bundle (Black) is the top-tier pick in this comparison.\n\nAgainst MakerBot Sketch 3D Printer with Fused Deposition Modelling Print Technology, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "See full specifications on the product listing"
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LohHrfLiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H94B2NCD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H94B2NCD",
     "description": "AOSEED AI 3D Printer for Kids is a strong alternative worth comparing directly against the top pick. Pla comes in multiple colors, but this printer supports single-color printing only. A home toy factory with endless diy fun: this mini 3D printer brings a toy factory home, helping families make new toys without extra store trips.\n\nDesigned as a 3D printer for kids, it makes every project simple, a detail worth checking closely before choosing between this and MakerBot Sketch 3D Printer with Fused Deposition Modelling Print Technology.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Pla comes in multiple colors",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a low-cost pick that doesn't skip the essentials. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nHeld up against MakerBot Sketch 3D Printer with Fused Deposition Modelling Print Technology, both cover the basics equally well, what actually separates them is combines a 280°c direct drive extruder with dual-fan cooling and vibration compensation.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One-click automatic printing",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QJrtDu-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161",
     "description": "FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is a strong alternative worth comparing directly against the top pick. Powered by an all-metal corexy frame and 20,000mm/s2 acceleration, adventurer 5m pro reaches speeds up to 600mm/s.\n\nAgainst MakerBot Sketch 3D Printer with Fused Deposition Modelling Print Technology, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Powered by an all-metal corexy frame",

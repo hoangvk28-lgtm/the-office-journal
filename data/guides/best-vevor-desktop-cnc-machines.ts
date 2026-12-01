@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418M9Hbf6VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDW779Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDW779Q6",
     "description": "4-inch touchscreen offline controller with a physical knob makes spindle speed adjustment more tactile than pure software control. Aluminum alloy construction with surface oxidation treatment keeps weight down while resisting deformation.\n\nOver 70% of parts arrive pre-assembled, needing only the offline controller, gantry frame, and base combined before plugging in. It's rated for bamboo, wood, leather, plastic, foam, and vinyl, though the listing explicitly notes that CNC programming knowledge and separate programming software are required, this is not a full out-of-box solution.",
     "specs": [
       "15.74 x 15.7 x 2.95in engraving area",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515uOVQ17sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G75SLP62?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G75SLP62",
     "description": "06mm repeatable positioning accuracy backs the 500W spindle here, and the 80mm Z-axis stroke with a 12mm reinforced linear optical axis is long for stable deep cutting and high-relief engraving on thick stock. The 300 x 180 x 80mm work area expands to 400mm on the Y-axis.\n\nCurrent detection protection on the spindle extends service life to a documented 5000 hours, and six limit switches plus an emergency stop and XYZ handwheels back up precise manual operation. 1 software including Candle, Easel, and LightBurn.",
     "specs": [
       "≤0.06mm accuracy, 80mm Z-axis stroke",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yqNaTd-DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G75BR7K5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G75BR7K5",
     "description": "07mm repeat positioning accuracy from the 32-bit control board. This is entry-tier within VEVOR's own lineup, with a 60W spindle well below the 500W sibling model.\n\n57 in work area expands to 400mm on the Y-axis, and a rotary knob gives tactile spindle speed control rather than pure software adjustment. 1 compatible software including Candle, Easel, LaserGRBL, and LightBurn.",
     "specs": [
       "11.81 x 7.08 x 1.57in work area",

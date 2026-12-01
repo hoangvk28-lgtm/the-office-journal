@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VN9V+4ijL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXPKSPZ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXPKSPZ4",
     "description": "AODK L Shaped Desk Gaming Desk with LED Light & Power Outlet is the strongest all-around choice here. This l shaped gaming desk comes with storage shelves, power outlet, light strip, cpu stand, headphone hook and storage bag. Aodk computer desk is equipped with 3 power outlets & 2 USB charging ports for your electronic device.\n\nSet next to Armocity Corner Desk Small Desk with Outlets Corner Table for Small Space, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Aodk reversible l shape desk",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516e-euu-oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z8721Z5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z8721Z5",
     "description": "Armocity Corner Desk Small Desk with Outlets Corner Table for Small Space is a strong alternative worth comparing directly against the top pick. This corner desk with outlets and USB ports features an integrated power strip with 2 ac outlets and 3 USB ports, making it easy to charge a laptop, phone, tablet, desk lamp, or printer without an extra power strip. Designed as a triangle corner desk, this compact table fits neatly into bedroom corners, living rooms, or home offices.\n\nAgainst AODK L Shaped Desk Gaming Desk with LED Light & Power Outlet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Corner desk with outlets and USB ports",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LwPZ6eN8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXXWPZRD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXXWPZRD",
     "description": "PRAISUN 55 Inch L Shaped Office Desk with Power Outlets and Type-C Port is a strong alternative worth comparing directly against the top pick. Stay fully charged with 4 ac outlets, 1 USB port, and 1 type-c port, well suited to your laptop, phone, speakers, gaming console, or desk lamp. 3 Fabric drawers of the computer desk with drawers give you hidden space for notebooks, controllers, pens, and office or gaming accessories, keeping your desktop clean and focused.\n\nAgainst AODK L Shaped Desk Gaming Desk with LED Light & Power Outlet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Power up easily with built-in charging station",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hcrt5qu9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZWPVRWT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZWPVRWT",
     "description": "95 Inch Thicker Desktop is a strong alternative worth comparing directly against the top pick. No more crawling under your desk for outlets! This reversible l desk can be tucked neatly into a corner or reversed to fit your setup with large legroom.\n\nNobody likes a complicated assembly process, a detail worth checking closely before choosing between this and AODK L Shaped Desk Gaming Desk with LED Light & Power Outlet.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Built-in power outlets",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416DMQQzfFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVXMDM4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVXMDM4L",
     "description": "Pamray 40 Inch L Shaped Computer Desk with Reversible Side Storage Shelves is a low-cost pick that doesn't skip the essentials. The l-shaped design enlarges the desktop space that provides spacious workstation for printers and other items, meeting your needs for home office, writing, studying, gaming, etc. The side shelf of the computer desk can be installed on the left or right side according to your space layout.\n\nAgainst AODK L Shaped Desk Gaming Desk with LED Light & Power Outlet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Ample desktop space",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QZwjhP3tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6LKDYMJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6LKDYMJ",
     "description": "SEDETA 39\" Spacious Corner Desk with Hutch is a strong alternative worth comparing directly against the top pick. Finally stretch out at your corner desk no more knee-knocking against clunky drawers. Shelves, tray, bag & hook included printer, textbooks, headset, coffee mug, this corner desk with storage shelves has a home for everything.\n\nAgainst AODK L Shaped Desk Gaming Desk with LED Light & Power Outlet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Finally stretch out at your corner desk no more knee-knocking against clunky drawers",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418qaKSTV4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJNNF81W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJNNF81W",
     "description": "SHW 55 x 60 Commercial-Grade L-Shape Corner Office Computer Desk is the premium option here, positioned above the rest on price. Ideal for offices, corporate environments, and team settings requiring dependable, professional-grade furniture. Built with a powder-coated steel frame and environmentally certified particle board, designed to withstand daily operational use.\n\nCovered for long-term reliability, a detail worth checking closely before choosing between this and AODK L Shaped Desk Gaming Desk with LED Light & Power Outlet.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Engineered for demanding workspaces",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yIUDDxUrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GTM8ZLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GTM8ZLW",
     "description": "Armocity Corner Small Desk with Outlets Corner Table for Small Space Industrial is a strong alternative worth comparing directly against the top pick. This corner desk with outlets and USB ports features an integrated power strip with 2 ac outlets and 3 USB ports, making it easy to charge a laptop, phone, tablet, desk lamp, or printer without an extra power strip. Designed as a triangle corner desk, this compact table fits neatly into bedroom corners, living rooms, or home offices.\n\nAgainst AODK L Shaped Desk Gaming Desk with LED Light & Power Outlet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Corner desk with outlets and USB ports",

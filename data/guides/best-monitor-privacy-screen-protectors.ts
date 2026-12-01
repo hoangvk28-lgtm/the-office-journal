@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51LJJ4eL26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW",
     "description": "On price, it comes in below infoWall 2-Pack 27 Inch Computer Privacy Screen Filter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Desktop size only, not for a laptop's built-in screen.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "31",
     "imageUrl": "https://m.media-amazon.com/images/I/41GurJDkLeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXM8JLXN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXM8JLXN",
     "description": "Uses a nano-suction bezel rather than tape or adhesive, meaning installation and removal leave no residue and don't require repositioning tabs.",
     "specs": [
       "27 inch, 16:9, curved and flat compatible",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "5,531",
     "imageUrl": "https://m.media-amazon.com/images/I/51Zlw5uLX6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7MC9QZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7MC9QZD",
     "description": "A genuine side-angle privacy filter for laptops, not a scratch protector, using a magnetic mount for fast daily removal before closing the lid.\n\nOn the other side, Laptop size only, does not fit a desktop monitor.",
     "specs": [
       "14 inch, 16:9 aspect ratio",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "The real tradeoff against that pick: Single unit only, buy two separately for a dual-monitor desk.\n\nOn the other side, Single unit only, buy two separately for a dual-monitor desk.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "938",
     "imageUrl": "https://m.media-amazon.com/images/I/31DjyuCBmWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP",
     "description": "Combines genuine side-angle privacy with blue-light filtering, a confirmed 27 inch, 16:9 fit sold as a matched 2-pack.\n\nOn the other side, Larger size means a higher price than 24 inch alternatives.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "189",
     "imageUrl": "https://m.media-amazon.com/images/I/41JfBJ04jjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJBHHGPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJBHHGPG",
     "description": "A genuine side-angle privacy filter at a competitive 2-pack price, a confirmed 24 inch, 16:9 fit without added features like blue-light filtering.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/41qQgBadcwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1CTPRFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1CTPRFX",
     "description": "A genuine privacy filter with a strong 4.6 rating on a smaller but growing review base, at the same price tier as the Magicmoon pick.\n\nRanked just behind Magicmoon 2-Pack 24 Inch Computer Privacy Screen Filter for 16:9 Monitor, it costs more than Magicmoon 2-Pack 24 Inch Computer Privacy Screen Filter for 16:9 Monitor. The real tradeoff against that pick: Smaller review base than the more established picks. In exchange, it offers this instead: Strong 4.6 rating on its current review base. That's the swap that decides whether this pick or the one above it is the better fit for your screen.\n\nWorth knowing before you decide: Strong 4.6 rating on its current review base. On the other side, Smaller review base than the more established picks. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "370",
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW",
     "description": "On the other side, Single unit only, no bundled features.",
     "specs": [
       "24 inch, 16:9 aspect ratio",

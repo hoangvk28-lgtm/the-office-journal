@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+23XLZ71L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXZWMXCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXZWMXCC",
     "description": "2-Tier Expandable Rolling Pantry Cart with Wheels is the strongest all-around choice here. This rolling pantry organizers features a flexible expandable structure, easily adjusting to fit pantry size, from narrow pantry floors to spacious pantry floors. The can organizer for pantry comes with all the necessary parts, tools and detailed assembly instructions in the package.\n\nSet next to OKZEST 3-Tier Rolling Pantry Floor Organizers and Storage Cart with Wheels, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Expandable design for customized pantry storage",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kauOxUTQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SHL9C63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SHL9C63",
     "description": "OKZEST 3-Tier Rolling Pantry Floor Organizers and Storage Cart with Wheels is a strong alternative worth comparing directly against the top pick. Looking for more pantry space in your pantry? Well suited to organizing the space under your pantry shelves, the rolling pantry cart helps you sort and group similar items for easy access.\n\nOur pantry floor organizer is made of reinforced alloy steel with a baking paint finish, ensuring durability and strength, which is the main thing that distinguishes this pick from 2-Tier Expandable Rolling Pantry Cart with Wheels.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Large capacity",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vuPxeFfmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1SQ48S5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1SQ48S5",
     "description": "3IngSeagulls 2-Tier Expandable Rolling Pantry Floor Organizer is a strong alternative worth comparing directly against the top pick. This vegetable organizer for kitchen features a flexible expandable structure, easily adjusting to fit pantry size, from narrow pantry floors to spacious pantry floors. Spacious 2-tier capacity for pantry essentials: this pantry floor organizer boasts generous 2-tier space to hold fruits, vegetables, snacks, bottled drinks, and canned goods, ideal for maximizing pantry organization.\n\n2-Tier Expandable Rolling Pantry Cart with Wheels lands in a similar spot overall, but the deciding factor between the two is smooth-rolling wheels let you pull the rolling pantry storage cart out effortlessly from under storage room shelves, no more reaching into tight, hard-to-access gaps.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "4 Detachable open-side mesh baskets for versatile use",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZFFWcJoML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF275YDY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF275YDY",
     "description": "2-Tier Expandable Rolling Pantry Cart with Wheels is a strong alternative worth comparing directly against the top pick. This rolling pantry organizers features a flexible expandable structure, easily adjusting to fit pantry size, from narrow pantry floors to spacious pantry floors. The can organizer for pantry comes with all the necessary parts, tools and detailed assembly instructions in the package.\n\nAgainst the other picks in this comparison, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Expandable design for customized pantry storage",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51o9sIR8HfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG816Z89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG816Z89",
     "description": "Miyawell 3-Tier Rolling Pantry Cart with Wheels is a low-cost pick that doesn't skip the essentials. Solve pantry clutter with our 3-tier rolling storage cart. Use with lockable wheels as a rolling pantry cart, or non-slip feet for a stable countertop organizer.\n\nDetachable and stackable wire baskets let you customize this organizer to fit your space, a detail worth checking closely before choosing between this and 2-Tier Expandable Rolling Pantry Cart with Wheels.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Large capacity pantry cart",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LqUJZpZGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBQT2846?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBQT2846",
     "description": "Fruit and Vegetable Storage is a strong alternative worth comparing directly against the top pick. The fruit basket features 360° smooth-rolling castors, making it easy to move even when fully loaded. Onion storage create the well suited organizer for your space.\n\nSide by side with 2-Tier Expandable Rolling Pantry Cart with Wheels, the real difference worth noting is the top shelf of this rolling cart features a wooden surface, which is ideal for holding kitchen appliances such as rice cookers and microwaves, as well as fruit baskets, coffee.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Flexible mobility",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+eGlVV70L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYNTDL7Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYNTDL7Z",
     "description": "1 Pack 2-Tier Expandable Pantry Floor Organizer Cart is a strong alternative worth comparing directly against the top pick. This 2-tier rolling storage cart features an expandable structure that flexibly adapts to your pantry, kitchen, or narrow gaps. Generous 2-tier storage capacity: designed with two large-capacity tiers, this pantry floor organizer provides plenty of room for snacks, canned food, drinks, fruits, vegetables, and other pantry items.\n\nWeighing this against 2-Tier Expandable Rolling Pantry Cart with Wheels, made of high-quality metal plates for enhanced durability and stability ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Expandable & space-saving design",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51S9qgoBsSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BP4N9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BP4N9W",
     "description": "Cinati 4-Tier Snack Cart with Wheels is the top-tier pick in this comparison. Our 4-tier rolling pantry storage cart features 10 baskets (3+3+2+2), offering more storage than single-column carts. This kitchen cart features 10 removable baskets with easy-to-grip handles, allowing you to effortlessly carry fruits and vegetables to the sink for washing.\n\nWeighing this against 2-Tier Expandable Rolling Pantry Cart with Wheels, this kitchen cart with storage is engineered for everyday use ends up being the detail that matters most for most buyers.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Storage space expanded",

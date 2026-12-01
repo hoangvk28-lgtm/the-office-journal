@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IMYRb0zAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQV69295?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQV69295",
     "description": "ACROSSXD The Must Have 3D Printing Tool 3D Printer Extruder Throat Cleaning is the strongest all-around choice here. Turn a half-hour repair into a 3-second push! The arrow tip of acrossxd is designed to match the end shape of the nozzle.\n\nWeighing this against Creality 3D Printer Extruder Kit, injection molded handle for easy grip ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Turn a half-hour repair into a 3-second push",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YtQVex7OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZD88452?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZD88452",
     "description": "Creality 3D Printer Extruder Kit is a strong alternative worth comparing directly against the top pick. By tunring tightness of the extrusion clamp, the gear force of metal extruder can be adjusted, which prevent from meshing too loose. Metal extruder made of aluminum alloy, has oxidized sanblasted surface, feeding in stably.\n\nACROSSXD The Must Have 3D Printing Tool 3D Printer Extruder Throat Cleaning is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Adjustable extrusion force",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wtdB3uJiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX3ZP7ZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX3ZP7ZX",
     "description": "0 Extruder Phaetus Version Double Gear Direct Drive Full kit is the priciest pick in this lineup. 0 extruder provides superior filament control, ensuring smooth and consistent material extrusion for high-quality prints. Equipped with dual drive gears, this extruder offers exceptional grip and traction on filament, minimizing the risk of slipping or grinding.\n\nSet next to ACROSSXD The Must Have 3D Printing Tool 3D Printer Extruder Throat Cleaning, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Enhanced filament control",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aKJI80XtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WKTVNCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WKTVNCW",
     "description": "Upgraded Ender 3 v2 Ender 3 All Metal Extruder Aluminum MK8 Bowden Extruder is the most affordable pick here that still clears the capability floor for this category. The gray metal extruder is an original upgrade replacement part for ender 3, ender 3 pro, ender 5,cr-10, cr-10s, cr-10 s4, cr-10 s5, cr-10 mini, cr-10s, cr-10 plus. Works better than original plastic stock extruder, make loading filament much easier.\n\n75mm filament very smoothy ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Gray metal extruder is an original upgrade replacement part for ender",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vZgNZs6xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8NSBKY7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8NSBKY7",
     "description": "ELEGOO 3D Printer Extruder for Neptune 3 Pro/3 Plus/3 Max 3D Printer is a strong alternative worth comparing directly against the top pick. Fully assembled extruder for neptune 3 pro/3 plus/3 max only. All extruders are tested before shipping, so some test filament may remain inside.\n\nACROSSXD The Must Have 3D Printing Tool 3D Printer Extruder Throat Cleaning lands in a similar spot overall, but the deciding factor between the two is elegoo official 3D printer accessories.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Fully assembled extruder for neptune 3 pro/3 plus/3 max only",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413QM8m-sJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHRXZC8C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHRXZC8C",
     "description": "4MM Upgraded Integrated Hotend Kit Hardened Steel Nozzle is a strong alternative worth comparing directly against the top pick. 4mm hotend extruder replacement is compatible with bambu lab p1p/p1s fdm 3D printers, not for other 3D printer models. 4mm hotend hot end with all-metal throat and cartridge heater design makes the print head heated evenly and the filament flows smoothly in the throat nozzle to support high speed printing.\n\nAgainst ACROSSXD The Must Have 3D Printing Tool 3D Printer Extruder Throat Cleaning, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Compatible 3D printers",

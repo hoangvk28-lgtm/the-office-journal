@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Szlhl10ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYPVNBTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYPVNBTQ",
     "description": "PCI-E Gen 4x4 support with read/write speeds up to 3,840MB/s, supporting SSDs up to a notably high 16TB capacity (2230/2260/2242/2280). Polycarbonate casing manages heat dissipation to keep both host and SSD within standard operating temperatures.\n\nCES award-winning design with a silicone pin for tool-free installation, includes a thermal pad, clear case, and a short 15cm USB4 cable, backed by Satechi's 2-year warranty. Satechi notes the included cable may be too short for some setups and recommends its longer USB4 Pro Cable separately.\n\nRated for up to 16TB, the highest capacity ceiling in this cluster. On price, it's actually priced above Satechi USB4 Slim NVMe Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Polycarbonate casing offers less rugged heat dissipation than aluminum competitors.",
     "specs": [
       "Up to 3,840MB/s, PCI-E Gen 4x4",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316gfKYLRIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBBH35P8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBBH35P8",
     "description": "0, supporting 2230/2242/2260/2280 SSDs up to 8TB with a design inspired by the Apple USB SuperDrive.\n\nA hidden cable compartment keeps the braided cable tidy when not in use, at an ultra-slim 16mm profile meant to sit alongside a Mac mini M4. Satechi notes the included 15cm cable may be too short for some setups and recommends its separate USB4 Pro Cable for better reach.\n\nOn the other side, Slim design trades off some passive cooling surface area versus bulkier enclosures.",
     "specs": [
       "Up to 3,840/3,200 MB/s USB4, tested",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21UIVxpkJeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWKN9BGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWKN9BGT",
     "description": "Delivers up to 80Gbps over USB4 V2, described by Satechi as comparable to next-generation Thunderbolt-class performance for 8K video and professional workflows, with active thermal cooling to prevent throttling during long transfers. The precision-milled aluminum housing is built desk-first rather than pocket-first, supporting 2280 NVMe SSDs up to 8TB. Ships with a Thunderbolt 5 cable, screwdriver and 4 screws, and a thermal pad, backed by Satechi's 2-year limited warranty. On the other side, Priced at the top of this cluster.",
     "specs": [
       "Up to 80Gbps USB4 V2",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31oFAEKQFoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWKJJXTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWKJJXTL",
     "description": "Identical hardware and performance to Satechi's Space Black DotDisk: up to 80Gbps over USB4 V2, active thermal cooling, precision-milled aluminum housing, and support for 2280 SSDs up to 8TB.\n\nSame accessory bundle (Thunderbolt 5 cable, screwdriver and 4 screws, thermal pad) and 2-year Satechi warranty, just in a Silver finish for buyers who prefer it over Space Black.\n\nOn the other side, Same top-of-cluster pricing as the Space Black version.",
     "specs": [
       "Up to 80Gbps USB4 V2",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FIekAH4sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJWV75PZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJWV75PZ",
     "description": "Optimized specifically for 2230mm NVMe drives at up to 10Gbps (1,250MB/s max) over USB-C Gen 2, with a write-lock switch to prevent accidental data modification or deletion, a feature most competitors lack.\n\nAn active cooling fan spins up to 10,000 RPM at 122°F/50°C, running between 40-60 decibels, with air vents for consistent thermal performance. At just 35g with a tempered-glass magnetic cover, it's built as a premium pocket accessory rather than a bulk-capacity pick, up to 2TB.\n\nOn the other side, Fan noise (40-60dB) is audible during active cooling.",
     "specs": [
       "10Gbps USB-C Gen 2, 2230 only, up to 2TB",

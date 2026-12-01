@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/218Q14ube6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B",
     "description": "This is the first duplex-capable scanner in this comparison, scanning both sides of a document simultaneously in color or black-and-white at up to 12 pages per minute with a 20-sheet automatic document feeder, a real functional leap over the simplex, single-sheet designs at lower price tiers. 5W or less, and its built-in scanning software requires no separate installation.\n\nIt handles receipts, business cards, plastic or embossed cards, reports, and legal documents, and Canon rates it ENERGY STAR certified with a suggested daily volume of 500 scans, a figure aimed at light office use rather than heavy commercial throughput.\n\nBest for buyers who specifically need duplex scanning in a portable, USB-powered body.",
     "specs": [
       "Duplex, 20-sheet ADF, up to 12ppm",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21YnTPRESJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN",
     "description": "5 by 72 inches, useful for receipts as well as unusually long pages. It's fully USB-powered with no batteries or external adapter needed, and its automatic feeding mode combines multiple single-sheet scans into one file.\n\nIncluded Epson ScanSmart software and Nuance OCR create searchable PDFs and editable Word or Excel files, and a TWAIN driver adds compatibility with most other imaging software.\n\nBest for buyers who want the lightest, most pocketable scanner and don't need duplex or automatic sheet feeding.",
     "specs": [
       "Single-sheet-fed, scans a page in 5.5 seconds",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Bx7Z39uKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083R36CY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083R36CY4",
     "description": "It undercuts both the Canon and Epson picks above on price while remaining pocketable.\n\nIts free iPrint&Scan software supports scanning to PC, network, cloud services, email, or OCR across Windows, Mac, and Linux, the broadest operating system coverage in this comparison.\n\nBest for buyers who want the lowest price in this tier and don't specifically need duplex scanning or an automatic feeder.",
     "specs": [
       "Sheet-fed, up to 16ppm color and mono",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4143ozv-CML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6NL3HFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6NL3HFX",
     "description": "5 by 14 inches, covering everything from small cards to legal-length pages. Its free HP WorkScan software adds auto-crop, size detection, and background cleanup.\n\nCompared to the Canon R10's duplex capability, it remains simplex only, but it costs roughly $44 less while still offering automatic sheet feeding rather than a fully manual process.\n\nBest for buyers who want automatic feeding and wide paper size support without paying for duplex capability.",
     "specs": [
       "Sheet-fed, 15ppm, up to 1200 DPI",

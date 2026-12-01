@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "At 2560x1600 on 16 inches, this delivers meaningfully higher pixel density than the 1080p picks in this guide, sharper for reading small text in an IDE for hours. The 144Hz spec is a bonus you won't use for coding specifically, but the panel's brightness and metal build are real quality-of-life wins for a display you'll stare at all day.\n\n5K QHD 110% SRGB 144Hz USB-C for one main reason. Highest pixel density in this guide for sharper code text. 5K QHD 110% SRGB 144Hz USB-C, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Pricier than basic 1080p picks.",
     "specs": [
       "16-inch 2560x1600, higher PPI than 1080p",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3",
     "description": "Its 16:10 aspect ratio gives more vertical lines of code visible than a 16:9 panel at the same width, a genuine productivity win for reading long files without scrolling as often.\n\nOn the other side, Metal chassis adds some weight.",
     "specs": [
       "16-inch 2560x1600, 16:10 ratio",
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,226 Amazon ratings",
     "reviews": "1,226 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41bfhtn2lOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9XR3G4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9XR3G4",
     "description": "ARZOPA explicitly markets this panel's Eye Care technology alongside its 16:10 QHD resolution, a relevant combination for developers spending hours reading code. 46 lb weight and built-in stand make it a practical daily-carry secondary screen.\n\n5K QHD 110% SRGB 144Hz USB-C.",
     "specs": [
       "16-inch 2560x1600, 123% SRGB",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,768 Amazon ratings",
     "reviews": "1,768 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/511XKdZvQQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFRQFGML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFRQFGML",
     "description": "A new, lightweight stand design reduces bulk versus older cocopar/VisionOwl designs, useful if you're carrying this daily between a desk and a coffee shop for coding sessions. 100% SRGB is a solid, if unremarkable, color spec for a coding-focused monitor where color accuracy matters less than text sharpness.\n\nThe real tradeoff against that pick: Lower rating than the premium picks.\n\nOn the other side, No specific eye-care or PWM disclosure.",
     "specs": [
       "16-inch 2160x1600, 120Hz, 100% SRGB",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 10,899 Amazon ratings",
     "reviews": "10,899 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OlDMVIAEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ",
     "description": "5 inches, this gives more horizontal room for split-pane editors, terminal windows, and documentation side by side than the 16-inch picks above, a genuine multi-window coding benefit if screen size matters more to your workflow than pixel density. FreeSync is unused for coding, don't pay extra for it specifically for this use case.\n\n5K QHD 2160x1600 100% SRGB.\n\nOn the other side, Heaviest pick here.",
     "specs": [
       "18.5-inch 120Hz, 125% SRGB, FreeSync",
@@ -338,7 +338,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31y1n0H2EtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZLY26FW",
     "description": "5K picks above but still perfectly readable code text at a lower price. VESA mountable for a fixed coding station.\n\n5K picks in this guide. 6-inch size for a portable coding setup.\n\nOn the other side, Basic 85% SRGB color accuracy.",
     "specs": [
       "15.6-inch 1080P, 60Hz, 85% SRGB",
@@ -366,7 +366,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,090 Amazon ratings",
     "reviews": "13,090 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "The cheapest and most reviewed pick in this guide, a basic 1080p panel that gets the job done for reading code and documentation without any premium features. Portrait mode is supported by the cover-stand, though with only two fixed angle grooves rather than a smooth rotating hinge.\n\n6 Inch 1080P FHD 60Hz 85% SRGB. The real tradeoff against that pick: Lowest pixel density in this guide.\n\nOn the other side, No eye-care or PWM disclosure.",
     "specs": [
       "15.6-inch 1080P IPS",
@@ -395,7 +395,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,739 Amazon ratings",
     "reviews": "2,739 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51wFOAMcM4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56",
     "description": "5K picks above at a similar or higher price point. If you found this searching for a 'best for coding' list built from repurposed gaming content, this is exactly that pattern.\n\n6\" 1080P Computer Monitor Screen Extender w/Cover.\n\nOn the other side, Mini-HDMI only.",
     "specs": [
       "16.1-inch 144Hz, 1080P FHD, 106% SRGB",

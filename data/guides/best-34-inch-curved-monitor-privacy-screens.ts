@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/41akKVWuazL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGWYZHTS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGWYZHTS",
     "description": "On price, it's actually priced above Mamol 34 Inch Curved Computer Privacy Screen Filter for 21:9 Aspect Ratio, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "34 inch, 21:9 aspect ratio, curved-compatible",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "681",
     "imageUrl": "https://m.media-amazon.com/images/I/41gkOv8rF0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5LHLQK8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5LHLQK8",
     "description": "On the other side, Single unit only.",
     "specs": [
       "34 inch, 21:9 aspect ratio, curved-compatible",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "147",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wilje5HvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDGKNZZH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDGKNZZH",
     "description": "A matched 2-pack at roughly 60 percent of the top pick's price, with a solid 4.3 rating on a meaningful review base of 147.\n\nSitting just under Mamol 34 Inch Curved Computer Privacy Screen Filter for 21:9 Aspect Ratio, it costs more than Mamol 34 Inch Curved Computer Privacy Screen Filter for 21:9 Aspect Ratio. Here's the honest tradeoff: Smaller review base than the top pick. And here's what it gets you instead: Lower price than the top pick for a matched 2-pack. That's the real difference between the two picks, not just a ranking number.\n\nWorth knowing before you decide: Solid rating on a meaningful review base. On the other side, Smaller review base than the top pick. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "34 inch, 21:9 aspect ratio, curved-compatible",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "84",
     "imageUrl": "https://m.media-amazon.com/images/I/41FkIFE+WqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXVBB89X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXVBB89X",
     "description": "A newer single-unit listing at a similar price to the Mamol pick, bundling anti-glare and blue-light filtering with a growing review base.\n\nRanked just behind 34 Inch Curved Computer Privacy Screen Shield 2 Pack for 21:9 Widescreen, it's priced lower than 34 Inch Curved Computer Privacy Screen Shield 2 Pack for 21:9 Widescreen. The real tradeoff against that pick: Smaller review base than the Mamol alternative. In exchange, it offers this instead: Similar bundled features to the Mamol pick at a comparable price. That's the swap that decides whether this pick or the one above it is the better fit for your screen.\n\nWorth knowing before you decide: Similar bundled features to the Mamol pick at a comparable price. On the other side, Smaller review base than the Mamol alternative. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "34 inch, 21:9 aspect ratio, curved-compatible",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "2",
     "imageUrl": "https://m.media-amazon.com/images/I/51BEHDbEjPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G22NQ3HW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G22NQ3HW",
     "description": "The cheapest curved 34 inch filter in this comparison, from SightPro, a brand with strong review histories at other sizes, but this specific listing has only 2 reviews so far.\n\nOne spot below [2026 New] 34 Inch Curved Computer Privacy Screen Protector for 21:9 Aspect Ratio in this ranking, it's priced lower than [2026 New] 34 Inch Curved Computer Privacy Screen Protector for 21:9 Aspect Ratio. The compromise here is straightforward: Only 2 reviews on this specific listing, far too few for a confident rating. What you gain in return: Cheapest option in this comparison. Whether that trade is worth it depends on which side matters more for your setup.\n\nWorth knowing before you decide: From a brand with strong review histories at other sizes. On the other side, Only 2 reviews on this specific listing, far too few for a confident rating. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "34 inch, 21:9 aspect ratio, curved-compatible",

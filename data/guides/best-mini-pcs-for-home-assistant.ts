@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from Amazon ratings",
     "reviews": "2 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31lG2ExWmHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT77MR53?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT77MR53",
     "description": "Explicitly pre-installed with both Proxmox and Home Assistant, saving setup time for buyers wanting a ready-to-use smart home hub with virtualization flexibility.\n\nIo TK Node Mini PC for one main reason. Proxmox plus Home Assistant preinstalled saves setup time. Io TK Node Mini PC, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify update cadence and support for the preinstalled software.",
     "specs": [
       "AMD Ryzen R2514, 4C/8T",
@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "3 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31lG2ExWmHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY1N6LJD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY1N6LJD",
     "description": "Home Assistant preinstalled without the added Proxmox layer, appropriate for buyers wanting a simpler dedicated smart home hub without virtualization complexity.\n\nIo TK Node Mini PC.\n\nOn the other side, Ties you to this vendor's specific preinstalled configuration.",
     "specs": [
       "AMD Ryzen R2514, 4C/8T",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "3 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31lG2ExWmHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQXR6FX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQXR6FX5",
     "description": "Another Home Assistant preinstalled configuration from the same vendor line, appropriate for buyers comparing specific storage or accessory variants within this product family.\n\nIo TK Node Mini PC.\n\nOn the other side, Ties you to this vendor's specific preinstalled configuration.",
     "specs": [
       "AMD Ryzen R2514, 4C/8T",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from Amazon ratings",
     "reviews": "1 rating",
     "imageUrl": "https://m.media-amazon.com/images/I/31lG2ExWmHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQXR6FXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQXR6FXG",
     "description": "The most low-cost preinstalled Home Assistant option, appropriate for buyers with a smaller smart home setup and fewer integrations needing less RAM headroom.\n\nIo TK Node Mini PC.\n\nOn the other side, Ties you to this vendor's specific preinstalled configuration.",
     "specs": [
       "AMD Ryzen R2314, 4C/4T",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "3 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31lG2ExWmHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS3ST7XT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS3ST7XT",
     "description": "A middle-ground preinstalled configuration with 8GB RAM and the more capable 8-thread Ryzen R2514, appropriate for buyers wanting some extra processing headroom without paying for the 16GB variant.\n\nIo TK Node Mini PC.\n\nOn the other side, Ties you to this vendor's specific preinstalled configuration.",
     "specs": [
       "AMD Ryzen R2514, 4C/8T",

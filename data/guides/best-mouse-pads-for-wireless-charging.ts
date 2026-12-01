@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sONLEyqsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DMDBLZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DMDBLZP",
     "description": "15W Wireless Charging Mouse Pad with Wrist Support is our overall pick in this lineup. This viviya multi-functional mouse pad with wireless charger uses 15w fast wireless charging and supports all qi standard wireless charging devices, making your work and life more convenient and simpler. This is not a simple mouse pad, but an ergonomic design that gives enough support to the wrist, which can effectively reduce the pressure on the wrist and prevent the deformation of the bones of the wrist.\n\nSet next to XXL Mouse Pad with Phone Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "15W qi wireless charger",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mbC3sNteL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F262KKSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F262KKSG",
     "description": "XXL Mouse Pad with Phone Holder is a strong alternative worth comparing directly against the top pick. Gaming mouse pad has built-in 15w fast wireless charging function, which can conveniently charge your compatible devices without extra cables interfering with your desktop. 2 Dynamic modes and 11 static lighting modes; RGB gaming mouse pad allows you to personalize your gaming setup.\n\nThe gap between this and 15W Wireless Charging Mouse Pad with Wrist Support isn't in the essentials, it shows up in extended mouse pad is powered by USB and no driver required.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Fast charging mouse pad with phone holder",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G1j0O6wJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1DT2Z5V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1DT2Z5V",
     "description": "Wireless Charging RGB Mouse Pad with Phone Stand is a strong alternative worth comparing directly against the top pick. Keep everyday devices powered while working, streaming or gaming. Raise a compatible smartphone into a convenient viewing position for video calls, livestreams, messages, tutorials or entertainment.\n\n15W Wireless Charging Mouse Pad with Wrist Support is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Dual wireless charging desk mat",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DxnTqCodL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFB3MTM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFB3MTM",
     "description": "Wireless Charging Mouse Pad is a low-cost pick that doesn't skip the essentials. Built-in qi-certified wireless charger (compatible with iphone 12/13/14/15/16/17/, samsung galaxy) offers hassle-free charging. 81 inch oversized mouse pad featuring 11 RGB colors and 5 modes: static, breathing, rainbow, wave, and off.\n\nWeighing this against 15W Wireless Charging Mouse Pad with Wrist Support, protects desks from scratches and spills while organizing gaming gear, keyboards, and monitors ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Wireless charging mouse pad (15w fast charge)",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mSX57BeJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG828417?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG828417",
     "description": "VOVIPO 3 in 1 Wireless Charging Mouse Pad is a strong alternative worth comparing directly against the top pick. This wireless charing mouse pad only for mobile phone/device which support wireless charing.\n\nSet next to 15W Wireless Charging Mouse Pad with Wrist Support, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "3-In-1 wireless charging mouse pad",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sf5eU6lCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2SLVG55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2SLVG55",
     "description": "Wireless Charging Mouse Pad with Foldable Phone Holder is a strong alternative worth comparing directly against the top pick. 8\" extra large mouse pad with 15w fast charging for phone, 5w charging for airpods, built-in phone stand & tangle-free design for work/gaming. Charge your phone and airpods simultaneously.\n\nSet next to 15W Wireless Charging Mouse Pad with Wrist Support, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "4-In-1 wireless charging desk mat",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21vlUtSS-xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMCZKQCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMCZKQCW",
     "description": "Logitech G POWERPLAY 2 Wireless Charging Mouse Pad is the top-tier pick in this comparison. The powerplay 2 gaming mouse pad features exclusive technology that continuously powers your compatible mouse while in motion and at rest, ensuring uninterrupted gaming. Connect the wireless charging system via USB-a cable to PC or power adapter, insert the coin into your gaming mouse, and you're forever untethered and ready for action.\n\nSet next to 15W Wireless Charging Mouse Pad with Wrist Support, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Non-stop wireless charging",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31G-fZuK9lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2JNHD1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2JNHD1Q",
     "description": "TARKARI Mouse Pad Gaming Wireless Charging is a strong alternative worth comparing directly against the top pick. 5w/10w/15w output to match your device's optimal charging speed. High-density woven fabric surface - built for precision control: the surface features high-density woven fabric, tuned for optical and laser gaming sensors.\n\nAgainst 15W Wireless Charging Mouse Pad with Wrist Support, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "15W multi-level fast wireless charging with 6 safety protections",

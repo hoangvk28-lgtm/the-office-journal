@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310MWWdutZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00AFPR684?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00AFPR684",
     "description": "Boogie Board holds the patent on the LCD writing technology used across this entire product category, and this Basics model has been extensively tested for durability and long-lasting use, with UV protection specifically preventing the screen from fading in sunlight, a detail none of the generic-brand picks in our cheaper guides mention.\n\nIt works with the included stylus or any scratch-free stylus you already own, requiring no special pen, and the battery lasts for years on a single charge without needing to be replaced regularly like the coin-cell batteries common on cheaper tablets.\n\nBest for buyers who specifically want the original, patent-holding brand behind this technology, with stated UV protection and years of battery life.",
     "specs": [
       "LCD screen with patented Boogie Board technology",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410kL8wgFeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09L7WRJH8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09L7WRJH8",
     "description": "5 inch Boogie Board model adds built-in magnets and a kickstand feature using the included stylus pen, letting you hang it on any magnetic surface or prop it up hands-free, useful additions over the larger Basics pick above for buyers who want the same trusted brand in a more compact size.\n\nBoogie Board specifically states this product is designed and developed in the USA with rigorous safety testing, and its crisp, clear writing quality is stated not to bleed or become illegible over time, addressing a specific quality complaint sometimes seen with cheaper generic tablets.\n\nBest for buyers who want the trusted Boogie Board brand in a more compact, magnetic-mountable size than the larger Basics model.",
     "specs": [
       "8.5\" LCD screen with magnets and kickstand",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411z-tNe34L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVDTZZSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVDTZZSQ",
     "description": "At 22 inches, this is by far the largest screen across this entire budget-tier series, described as 120% larger than a standard 10 inch pad, positioning it as either a giant doodle board for multiple kids sharing playtime or a genuine desktop whiteboard substitute for office presentations and mind mapping.\n\nIts Type-C rechargeable battery provides months of daily use per charge, matching the convenience upgrade seen in our under $30 guide's rechargeable pick, now on a screen more than four times larger, and the smart screen lock prevents accidental erasure of a large, detailed drawing or diagram.\n\nBest for buyers who specifically want the largest possible screen for shared use, presentations, or genuine whiteboard-replacement purposes.",
     "specs": [
       "22\" LCD screen, 120% larger than standard 10\" pads",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41w-by5FJ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4LMG3LS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4LMG3LS",
     "description": "3 inch writing surface, larger than standard 8-10 inch tablets, collapse down small enough to slip into a bag or backpack, solving the size-versus-portability tradeoff that forces a choice on every other pick here.\n\nIts single-color green trace on a dark background gives it a clean, professional look distinct from the colorful designs on kids' tablets, and the recessed cleaning button design specifically prevents accidental screen wipes, a detail addressing a real annoyance with exposed erase buttons on cheaper tablets.\n\nBest for buyers who specifically want a large writing surface that still folds down small enough for daily bag or backpack carrying.",
     "specs": [
       "14.3\" foldable LCD screen, collapses for portability",

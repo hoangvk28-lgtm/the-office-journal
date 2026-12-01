@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zTaS5XU2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X4V1SVN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X4V1SVN",
     "description": "MaxGear Desktop Document Holder is our overall pick in this lineup. Keeps documents upright and at eye level, making it easier to read, type, or copy text. Built with non-slip pads at the base to keep the document holder stable on your desk.\n\nFellowes 21103 Non-Magnetic Desktop Copyholder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Hands-free reading and typing",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pN2n5G8EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B007W2H444?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B007W2H444",
     "description": "Fellowes 21103 Non-Magnetic Desktop Copyholder is a strong alternative worth comparing directly against the top pick. Fellowes 21103 non-magnetic desktop copyholder, plastic, 125 sheet capacity, platinum.\n\nSet next to MaxGear Desktop Document Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Fellowes 21103 non-magnetic desktop copyholder"
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31685mw+XnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q",
     "description": "3M Desktop Document Holder for Monitor is a strong alternative worth comparing directly against the top pick. Keep your documents upright in front of you for easy viewing. Height-adjustable clip secures documents in portrait or landscape view.\n\nWeighing this against MaxGear Desktop Document Holder, holds letter or legal-sized documents and folds flat for easy storage ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Keep your documents upright in front of you for easy viewing",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YlcLOB3aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076HGDDHV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076HGDDHV",
     "description": "Adjustable Copy Holder Clip, Flexiable Docments Holder is a strong alternative worth comparing directly against the top pick. Our handy artist supplies holder is crafted with professional grade ABS material. Our bidirectional copy holder clip is not just designed for your art pursuits like drawing or painting, but it also serves as an efficient assistant for office work, ensuring multitasking capability.\n\nSet next to MaxGear Desktop Document Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Superior quality",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21P3llFPw8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000WUYQDU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000WUYQDU",
     "description": "Durable Transparent Punched Pocket A3 Landscape is the premium option here, positioned above the rest on price. 06mm to provide optimum protection of unpunched documents. Each pocket is glass clear on the front and back of the pocket making it well suited to organising and storing of important documents and papers.\n\nSet next to MaxGear Desktop Document Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Extra strong",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O03Za2zWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5M7VYCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5M7VYCW",
     "description": "TreochtFUN Adjustable Paper Holder Copy Holder, Flexible Rotating Clips is a strong alternative worth comparing directly against the top pick. Ergonomic document holder for typing - professional ABS plastic construction provides durability and stability. 360° Rotatable paper copy holder - features innovative three-joint, four-segment design (superior to standard two-joint clips) allowing adjustable positioning at multiple angles.\n\nMaxGear Desktop Document Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Ergonomic document holder for typing - professional ABS plastic construction provides durability and stability",

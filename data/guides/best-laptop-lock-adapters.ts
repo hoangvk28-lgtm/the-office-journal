@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "47",
     "imageUrl": "https://m.media-amazon.com/images/I/31dMK5dSvRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GPPTVVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GPPTVVW",
     "description": "5mm audio port and turns a screw to seat, adding a documented 7mm x 3mm slot that accepts any Standard T-shaped bar cable lock sold separately. Multplx markets the no-adhesive design specifically as avoiding damage or altering the laptop's body, unlike tape-based adapters.\n\nOn price, it's actually priced above Kensington Computer Lock Adapter Kit, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Occupies the audio port while installed.",
     "specs": [
       "Audio-port mount, no adhesive, 7mm x 3mm slot output",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "10",
     "imageUrl": "https://m.media-amazon.com/images/I/31gR7UW3SIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3W9WKH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3W9WKH",
     "description": "A complete kit rather than an adapter-only product, bundling the anchor plate with a NanoSaver cable lock so there's nothing else to buy separately. Kensington documents 3M double-sided adhesive tape, tested for its ability to stay attached, rather than an unspecified generic adhesive.",
     "specs": [
       "3M double-sided adhesive, tested for attachment reliability",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "477",
     "imageUrl": "https://m.media-amazon.com/images/I/51lFoWFba1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073R3KG22?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073R3KG22",
     "description": "Includes two full sets of adhesive sticker and anchor plate, using industrial-grade 3M adhesive that Amazon buyers have validated at the largest review scale of any adapter in this comparison at 477 confirmed reviews. This is a complete cable-and-adapter kit rather than an adapter-only product.\n\nOn the other side, Keyed only, no combination version.",
     "specs": [
       "2 sets of 3M adhesive anchor plates included",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "N/A",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/312Y7xZjYjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQTHPXKR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQTHPXKR",
     "description": "The only adapter in this comparison purpose-built for the Mac Studio desktop, designed to complement its shape without blocking ports and using any nano security lock for the actual cable connection. No tools are required and no modifications are made to the Mac Studio chassis.\n\nThe real tradeoff against that pick: No confirmed review count for this specific listing yet.\n\nOn the other side, Not applicable to laptops, desktop-specific.",
     "specs": [
       "Purpose-built for Mac Studio desktop, not a laptop",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "28",
     "imageUrl": "https://m.media-amazon.com/images/I/41ziJlR1feL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN86RJVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN86RJVL",
     "description": "Includes both a Standard-slot lock head and a strong-adhesive anchor plate for slotless tablets and phones, at a lower price than the AboveTEK and Kensington kits above. The self-coiling cable stretches to 6 feet and compresses to just 4 inches for compact storage.\n\nOn the other side, Adhesive anchor still carries cosmetic residue risk.",
     "specs": [
       "Anchor plate for slotless devices + Standard slot lock head",
@@ -326,7 +326,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "420",
     "imageUrl": "https://m.media-amazon.com/images/I/413AVH2+RbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01C6T36EY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01C6T36EY",
     "description": "Explicitly names MacBook, Microsoft Surface, iPad, Kindle, Samsung, and Android tablets as compatible via the included anchor plate, alongside laptops with a Standard slot.\n\nOn the other side, Listing itself warns some models require the separate adhesive plate.",
     "specs": [
       "Anchor plate for tablets, Surface, Kindle, plus Standard slot laptop head",

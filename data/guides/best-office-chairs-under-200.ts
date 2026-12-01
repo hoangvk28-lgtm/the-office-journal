@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yzPz0cKLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VPSQM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VPSQM7",
     "description": "1 certification confirms its robust, durable structure through independent testing, and its lumbar micro-adjust system offers 2 inches of support across 8 distinct levels, aligning precisely with the L1 through L5 lumbar spine to reduce lower back pressure by a stated 50 percent. Its 400 lb weight capacity is the highest in this comparison, backed by a durable stainless steel base.\n\n3 by 20 inches and is engineered to enhance support by 30 percent and reduce pelvic pressure by 20 percent compared to standard mesh, and the backrest locks at 90, 110, or 125 degrees for changing focus needs throughout the day.\n\nBest for buyers who want the highest weight capacity, most granular lumbar adjustment, and longest warranty in this comparison.",
     "specs": [
       "BIFMA X5.1 certified, 400 lb capacity",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411wlpMNg+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS",
     "description": "16 inches up and down to match individual spine shapes. Its 2D headrest and fully 3D adjustable armrests support multiple distinct work postures throughout the day.\n\n14 inch thick high-density foam seat and 330 lb weight capacity provide solid durability for the price, and independently moving armrests that swivel left or right add precision the flip-up-only designs at lower tiers don't offer.\n\nBest for buyers who want precisely adjustable 3D armrests and lumbar support at a meaningfully lower price than the top pick.",
     "specs": [
       "3D armrests: forward/back and swivel adjustment",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51a98NB4vsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQ4LCBY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQ4LCBY5",
     "description": "Its 300 lb weight capacity comfortably covers most users.\n\n96 inches and swivel 15 degrees, and the breathable mesh backrest keeps airflow moving during extended sitting sessions, matching the ergonomic fundamentals of the pricier picks in this comparison.\n\nBest for buyers who want documented SGS certification and precise 3D adjustment at the lowest price in this comparison.",
     "specs": [
       "SGS certified, 300 lb capacity",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fNLUFpOeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BG1NBFFT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BG1NBFFT",
     "description": "This chair provides 5 distinct supporting points, head, shoulder, back, hips, and hands, a comprehensive pressure-distribution design that addresses more zones than a chair focused primarily on lumbar and armrest adjustment alone. Its widened curved foam headrest and three-stage air rod with an explosion-proof base plate keep both comfort and safety in view.\n\nIts FSC-certified wood frame discloses environmentally responsible sourcing, a detail worth weighing if sustainability factors into your purchase, and the breathable mesh fabric maintains airflow across long working sessions.\n\nBest for buyers who want the most complete 5-point support system alongside FSC-certified sourcing.",
     "specs": [
       "5 supporting points: head, shoulder, back, hips, hands",

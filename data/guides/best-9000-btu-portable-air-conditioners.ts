@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m-z7iHpEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWL2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWL2",
     "description": "BLACK+DECKER Portable Air Conditioner is the top pick in this comparison. Our 9000 BTU (5,300 BTU SACC) air conditioner also functions as a dehumidifier & fan. 8”) in rooms up to 400 sq.\n\nThe gap between this and Midea 9,000 BTU ASHRAE Portable Air Conditioner isn't in the essentials, it shows up in our portable ac unit comes with a full function remote control that features a follow me function, which allows the remote to act as a thermostat for precise temperature control.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Three-in-one unit",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NTecSYRgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN25CTXP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN25CTXP",
     "description": "Midea 9,000 BTU ASHRAE Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Midea 9,000 BTU ASHRAE (6,000 BTU SACC) portable air conditioner delivers fast, effective cooling for spaces up to 250 sq. Control your portable ac from anywhere using the smarthome app for ios and android.\n\nWeighing this against BLACK+DECKER Portable Air Conditioner, enjoy the simplicity and comfort of digital controls ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Midea 9,000 BTU ASHRAE (6,000 BTU SACC) portable air",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ogFibFBQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C28KWJJN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C28KWJJN",
     "description": "COSTWAY Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Ft with 61°f~88°f adjustable temperature range, suitable for living room, kitchen, bedroom, office, etc. The touch panel is equipped with LED display of temperature, timer setting and wind speed.\n\n8°f every hour under the sleep mode, which helps to improve sleep quality and health is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "High efficient cooling & easy mobility",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E2RKFh16L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453",
     "description": "GrowthWing 14,000 BTU Smart WiFi Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Control your ac anytime through the app, voice commands, or the included remote.\n\nBLACK+DECKER Portable Air Conditioner lands in a similar spot overall, but the deciding factor between the two is the self-evaporating system reduces the need for manual drainage, providing up to 72 hours of drainage-free cooling in most environments.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "12,000 BTU ASHRAE cooling power, an upgraded compressor",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JR2l1mwrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWG2",
     "description": "BLACK+DECKER Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 10,000 BTU (5,550 doe) air conditioner also functions as a dehumidifier & fan. 8\") in rooms up to 450 sq.\n\nWhen it comes to fans that blow cold air, this indoor ac unit includes an easy-to-install window kit, a detail worth checking closely before choosing between this and the other picks in this comparison.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Three-in-one unit",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IYlPJTKPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B072B8SGKY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B072B8SGKY",
     "description": "BLACK+DECKER Smart Portable Air Conditioner with Heat is the priciest pick in this lineup. Our 12,000 BTU (8,350 BTU SACC) air conditioner also offers 10,500 BTU heat for cold winter months. 09) in rooms up to 550 sq.\n\nThis smart air conditioner allows wi-fi connectivity and can be controlled using our mobile app available on ios and google play stores, and voice controlled by amazon alexa or google assistant, a detail worth checking closely before choosing between this and BLACK+DECKER Portable Air Conditioner.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Four-in-one unit",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Eg806IkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJBSC2JT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJBSC2JT",
     "description": "SereneLife Portable Air Conditioner 8,000 BTU with Built-in Dehumidifier is the most affordable pick here that still clears the capability floor for this category. Stay cool and comfortable with our 8000 BTU portable a/c unit. Ac cooling, dehumidifier and fan, this standing portable ac adapts to your needs.\n\nMade from durable high impact polystyrene (hips), this portable ac unit operates at 115v with a power output of 1140w, a detail worth checking closely before choosing between this and BLACK+DECKER Portable Air Conditioner.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Stay cool and comfortable with our 8000 BTU portable",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uf2eaiD6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWGW",
     "description": "BLACK+DECKER Smart Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 12,000 BTU (8,350 BTU SACC) air conditioner also functions as a dehumidifier & fan. 09) in rooms up to 550 sq.\n\nThe gap between this and BLACK+DECKER Portable Air Conditioner isn't in the essentials, it shows up in this smart air conditioner allows wi-fi connectivity and can be controlled using our mobile app available on ios and google play stores, and voice controlled by amazon alexa or google assistant.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Three-in-one unit",

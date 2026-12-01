@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Z44oz0BOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01JPIJC9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01JPIJC9W",
     "description": "10 Pack - Vertical Oversized 4X6 Vinyl ID Badge Holder - for Extra Large is our overall pick in this lineup. Clear on both sides - well suited to any 4x6 badge.\n\nHeld up against Mositear Vertical Card Holders 4x6 100 Pack, both cover the basics equally well, what actually separates them is credential or ticket slips in from the top.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Maximum insert dimensions",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41626duOCxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DPYJGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DPYJGS",
     "description": "Mositear Vertical Card Holders 4x6 100 Pack is a strong alternative worth comparing directly against the top pick. 1 inches, fitting 4x 6 paper inserts perfectly. Designed without zippers, these 4 x 6 inch name badge holders allow for rapid name tag loading, saving time and effort, and are ideal for work, conferences, trade shows, and more.\n\nAgainst 10 Pack - Vertical Oversized 4X6 Vinyl ID Badge Holder - for Extra Large, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Optimal size",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Xpe-0P6XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09128L9PB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09128L9PB",
     "description": "Claev Flexible and Tear Resistant Vertical 4x6 Passport & Card Holders is a strong alternative worth comparing directly against the top pick. 25\" x 6\"; the ideal choice for safely holding badges, ids, credit cards, or driver's licenses. These no zipper identification holders make it easy to quickly insert or remove passports, boarding passes, medical cards, etc.\n\nSet next to 10 Pack - Vertical Oversized 4X6 Vinyl ID Badge Holder - for Extra Large, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Made from trusted durable",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41z2rdiurzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P9D8YL6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P9D8YL6",
     "description": "WTQ 10 Pcs Waterproof Name Badge Holders (XXL, Fit 4\"x6\" Insert), Vertical VIP is a strong alternative worth comparing directly against the top pick. Made of transparent, flexible, heavy duty vinyl plastic which is durable, waterproof, dust-proof and tear-resistant, non-toxic and almost odorless. Holder for your 4x6 or smaller name tag, events ticket, photo badge, vip pass and more.\n\n10 Pack - Vertical Oversized 4X6 Vinyl ID Badge Holder - for Extra Large is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Made of transparent",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qtRR8pU1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09P4QZDQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09P4QZDQC",
     "description": "Claev Fast Seal Vertical 4x6 Passport & Card Holders is the priciest pick in this lineup. 25\" x 6\"; the ideal choice for safely holding badges, ids, credit cards, or driver's licenses. The sealable slide zipper helps securely hold all cards and ids in place while preventing water and moisture from seeping in, giving you further peace of mind that what you hold dear is in good hands.\n\nAgainst 10 Pack - Vertical Oversized 4X6 Vinyl ID Badge Holder - for Extra Large, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Exterior dimensions measure 4.65 x 7 inch; interior dimensions measure 4.45 x",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sRMk3jsBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D48T6F1C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D48T6F1C",
     "description": "Mositear Vertical ID Badge Holders Waterproof Name Badge Holder is a strong alternative worth comparing directly against the top pick. 1 inches, fitting 4 x 6 paper inserts perfectly. The sealable zipper design provides easy access and secure closure, while pre-punched holes on both sides accommodate lanyards, badge clips, or retractable carabiner reel clips.\n\nAgainst 10 Pack - Vertical Oversized 4X6 Vinyl ID Badge Holder - for Extra Large, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Each pack contains 50 clear horizontal badge holders with outer dimensions of 4.64 x",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qBJ8vHbOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5M86CXW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5M86CXW",
     "description": "IEager M110 Thermal Labels is the strongest all-around choice here. 15\" (50 x 80 mm) thermal label, 90 labels/roll-3 roll. The thermal label sticker is made of high quality materials, make it has water and oil resistant surface.\n\nThe 50 x 80 mm label is suitable for a multitude of dpi thermal printers, which is the main thing that distinguishes this pick from TYPONOS PM240 Label Maker Machine with 3 Tapes.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ieager 1.97\"x3.15\" (50 x 80 mm) thermal label",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vDh7uqloL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTNXB1X3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTNXB1X3",
     "description": "TYPONOS PM240 Label Maker Machine with 3 Tapes is a strong alternative worth comparing directly against the top pick. The labelnize app for the pm240 label maker includes 2500+ icons, 3800+ templates, and 430 fonts. The pm240 bluetooth label maker is compatible with ios, android and PC.\n\nThe gap between this and iEager M110 Thermal Labels isn't in the essentials, it shows up in bluetooth and USB can't be connected at the same time.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-definition printing",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uDG4iPJNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6M7HNWD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6M7HNWD",
     "description": "LABEL CT327D 3 Inch Thermal Label Printer is the top-tier pick in this comparison., Print up to 152mm/s in 203 dpi for sharp text, clean graphics and easy-to-scan barcodes.\n\nIEager M110 Thermal Labels is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One printer, more label sizes",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S3Ki9RiYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KW1PRH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KW1PRH7",
     "description": "15''(50x80mm) is a strong alternative worth comparing directly against the top pick. Compatibility--this label is made for m110/m120/m200/m220/m250 label maker for monochrome printing and also applicable to phomemo shipping printer 245bt/249bt/pm246/pm24d. 15in (50mm x 80mm), pack of 3 rolls, 270 labels in the box.\n\nIEager M110 Thermal Labels is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Compatibility--this label is made for m110/m120/m200/m220/m250 label maker",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mOSU2xcgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQVZ7S4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQVZ7S4M",
     "description": "NIIMBOT 3 Roll Set Labels is a strong alternative worth comparing directly against the top pick. 15\" (50x80mm) white label for niimbot b1 b21 b3s label maker, 95 labels/roll, black on white. By using direct thermal printing technology which delivers clear letters without the need for ink or toner.\n\nThe sticker on the side of the roll contains a printing sensor chip, a detail worth checking closely before choosing between this and iEager M110 Thermal Labels.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Three rolls set 1.97\" x 3.15\" (50x80mm) white label for niimbot b1 b21 b3s label maker",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AK80SsIuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XX81NG9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XX81NG9",
     "description": "Phomemo Thermal Labels is the most affordable pick here that still clears the capability floor for this category. 15\"); color: black on white; labels per roll:100. Multipurpose- a wide variety of label sizes are available for use in different applications.\n\nSide by side with iEager M110 Thermal Labels, the real difference worth noting is compatible for- phomemo m110/m221/m220/m120/m200/m110s mini thermal label printer.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Label size- 50x80mm (1.97\"x3.15\"); color: black on white; labels per roll:100",

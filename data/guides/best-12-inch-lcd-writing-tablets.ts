@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41PP1beSBsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ",
     "description": "A bezel-free 12 inch screen that charges over USB Type-C rather than relying on a replaceable coin-cell battery, a genuine convenience for buyers who don't want to keep spare batteries on hand.\n\nRechargeable via Type-C, no battery swaps. On price, it's actually priced above Mafiti LCD Writing Tablet 12 Inch Electronic Writing Drawing Pads Doodle Board for Kids Birthday Gifts Toys for Boys Girls Age 3 4 5 6 7 8 Year Old Red, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Takes up more desk space than smaller sizes.",
     "specs": [
       "12 inch bezel-free screen",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41x7C4S9goL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CXQZ57R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CXQZ57R",
     "description": "A genuine 12 inch screen at a much lower price than the rechargeable option, marketed as a kids' birthday gift but using the same core LCD writing technology found across this category.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "12 inch screen",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41xhxzR3XBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBLBYSG4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBLBYSG4",
     "description": "An anti-lost stylus attachment is a useful feature for a 12 inch pad that will travel in a car or bag, reducing the chance of losing the pen separately.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "12 inch screen",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51-zSC1eMrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YQ1ZP5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YQ1ZP5F",
     "description": "The only 2-pack available at the 12 inch size in this pool, offering two large screens in blue and pink for a household with more than one child.\n\nThe real tradeoff against that pick: Bright kids' styling not suited to office use.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "12 inch screen, 2-pack",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51oSnCcMrrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSJRLRXW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSJRLRXW",
     "description": "Marketed specifically around gift-giving occasions like Christmas and birthdays, this 12 inch screen suits parents shopping with a specific gift moment in mind.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "12 inch screen",

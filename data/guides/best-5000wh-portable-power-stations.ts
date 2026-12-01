@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417o3GKU2kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTCZLRWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTCZLRWY",
     "description": "A massive 5120Wh capacity with a 3600W pure sine wave inverter runs heavy-duty appliances like microwaves, refrigerators, and power tools for multiple nights, positioned specifically for extended emergencies or off-grid camping. At 112 lbs, this is documented 39% smaller and lighter than competitors at this capacity, with a heavy-duty pull handle and durable wheels for genuine mobility despite the scale.\n\n5 hours via standard AC alone, with a documented 23% solar conversion rate. 01-second EPS switchover protects desktop PCs and networking gear, with fifteen outlets and full app control for remote monitoring.",
     "specs": [
       "5120Wh, 3600W, 112 lbs (39% lighter class)",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nSROQ3MsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14FMFZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14FMFZD",
     "description": "120V/240V voltage support with 4000W output (6000W with X-Boost, scalable to 12000W) powers a 3-ton central AC unit or a 1 HP water pump, covering nearly all essential home appliances. Expandable to 48kWh with extra batteries or smart generators, and seven unique plus eighteen combo charging methods (AC, solar, gas generator, EV charging piles, or EcoFlow's smart home panel) give real flexibility for whole-home backup.\n\nX-Quiet technology keeps operation at a peaceful 30dB, quiet enough beside a bed, and plug-and-play setup needs no installation or maintenance, controllable remotely via the EcoFlow app. Under-10ms switchover protects NAS systems, servers, and entertainment devices, and automotive-grade LFP cells with IP65-rated CTC battery pack technology back a genuine 5-year warranty.",
     "specs": [
       "4096Wh (expandable to 48kWh), 4000W (12000W max)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RemlztFkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTHSYSGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTHSYSGT",
     "description": "Residential Clean Energy Credit on qualified solar purchases, worth checking with a tax professional before buying. 5kWh with additional battery packs.\n\nUnder-10ms UPS transfer time helps keep computers, security cameras, and medical freezers running through storms, with documented runtime estimates of about 17 hours for common household essentials or 1-2 days for a refrigerator specifically. 5 hours to full under supported conditions, and fifteen ports plus app control cover AC, USB-A, USB-C, DC5521, XT60, and a 12V car socket, backed by UL Listing and a 7-year support period.",
     "specs": [
       "3840Wh (expandable to 11.5kWh), 3600W",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WSeWikP7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G38Z8Q1N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G38Z8Q1N",
     "description": "Dual 120V/240V voltage capability delivers a genuine 6000W continuous output (7200W boost, 9000W surge), running everything from sensitive electronics to heavy-duty tools. Direct connection to standard transfer switches or inlet boxes turns this into whole-house backup in seconds, no electrician required.\n\nCombined 240V AC and solar input reaches a full recharge from empty in just 64 minutes, documented 5x faster than comparable stations. Expandable from 4608Wh to 41,472Wh with optional battery packs, and 3600W solar input capacity across a wide 12-175V range suits remote cabins and mobile living. Note that pass-through charging behavior differs by input type per the listing.",
     "specs": [
       "4608Wh (expandable to 41,472Wh), 6000W",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MKjmDYAXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM8653F1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM8653F1",
     "description": "Dual voltage (120V and 240V in parallel) delivers 3600W output, doubling to 7200W when paired, enough to run pumps, heaters, and dryers. High-temp resistant ceramic membrane cells tested at 302°F specifically prevent thermal runaway, backed by 6000 rated cycles and a 10-year lifespan claim documented down to -4°F operation.\n\nExpandable from 3584Wh to 21kWh per unit (43kWh with multiple units), Jackery states this can power a 3-person household for over 2 weeks. The plug-and-play design paired with MTS needs no complex installation, and the luggage-style design with wheels and a telescopic handle makes rolling it between rooms practical despite the scale.",
     "specs": [
       "3584Wh (expandable to 21kWh), 3600W",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fx1NkLgqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB44S62B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB44S62B",
     "description": "This bundles two PECRON E3600LFP units with a 240V Double Voltage Hub, enabling true 240V output by pairing two 3072Wh, 3600W stations together rather than relying on a single-unit boost mode. Expansion to a documented 15,360Wh maximum is possible with EP3000-48V battery packs.\n\n5 hours using eight 300W solar panels combined, quick even for this dual-unit scale. Sixteen output options per unit (doubled with two units) cover AC, TT30-R, USB-A, USB-C, XT60-F, cigar port, and DC5525 outputs, and the bundle ships with two full sets of cables, screwdrivers, and accessory pouches, backed by the standard 2+3 year PECRON warranty.",
     "specs": [
       "3072Wh x2 units, 240V hub included",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KIGgJyozL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFNB199Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFNB199Y",
     "description": "3500+ cycle UL-certified automotive-grade LiFePO4 cells retain 80% capacity after full discharge-charge cycles, durable for 10 years of home backup, camping, or RV off-grid living. 76kWh maximum, supports high-power devices up to 4200W AC.\n\nFourteen output ports include four 4200W AC outlets plus a TT30-R RV-ready outlet delivering genuine 100V-120V pure sine wave power. 4 hours at 3200W), solar (up to 3000W input), and car charging, with 8-20ms UPS instant protection for computers and telecom equipment, plus LCD touchscreen and WiFi/Bluetooth app control for remote monitoring.",
     "specs": [
       "3840Wh (expandable to 53.76kWh), 4200W",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415i1uvAWBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42JY551?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42JY551",
     "description": "This starts at 2765Wh and expands with B300K or B500K batteries as needs grow, letting you avoid paying for capacity you don't need on day one. Switching between 120V and 240V through the app or onboard controls covers both everyday appliances and heavier home or RV loads in one system.\n\nAdding Hub D1 enables RV 12V DC loads, Charger 1/2 enables fast alternator charging while driving, and SolarX 4K adds high solar input, a modular ecosystem most competitors don't offer. Zero-millisecond UPS keeps essentials running during outages, with app alerts helping you prepare before storms hit, and EV-grade LiFePO4 battery technology backs long-term daily reliability.",
     "specs": [
       "2764.8Wh (expandable via B300K/B500K)",

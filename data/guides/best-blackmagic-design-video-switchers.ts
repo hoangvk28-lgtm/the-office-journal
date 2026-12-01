@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bMCiM-aUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC",
     "description": "Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher is the top pick in this comparison. Includes 4-camera multiview; cut, mix, dip, wipe, and dve transitions; luma, linear, chroma, and pattern upstream keys; downstream keyer; and a built-in 6-input, 2-channel audio mixer. Multicamera live streaming to the internet or broadcast applications.\n\n5mm stereo analog audio; 1 x rj45 ethernet.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Feature rich",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uAKwUwxVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SMP5RPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SMP5RPV",
     "description": "Blackmagic Design ATEM Mini Pro ISO HDMI Live Stream Switcher Bundle with 6’ is a strong alternative worth comparing directly against the top pick. Multicamera live streaming to the internet or broadcast applications. 5mm stereo analog audio; 1 x rj45 ethernet.\n\n1 gen 1 (webcam out, panel connection external drive recording).\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Feature rich",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zrBsQKPJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08WWXFZ5W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08WWXFZ5W",
     "description": "Blackmagic Design ATEM Mini Extreme HDMI Switcher is a strong alternative worth comparing directly against the top pick., 2 channel embedded audio. Frame rate and format converters: on all 8 HDMI inputs.\n\nSet next to Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Total video inputs",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QEK5fajjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NCLXMSB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NCLXMSB",
     "description": "Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher Bundle with 6’ HDMI is a strong alternative worth comparing directly against the top pick. Camera multiview; includes cut, mix, dip, wipe, dve transitions; luma, linear, chroma, pattern upstream keys; downstream keyer; built-in 6-input 2-channel audio mixer. Multicamera live streaming to the internet or broadcast applications.\n\n5mm stereo analog audio; 1 x rj45 ethernet, which is the main thing that distinguishes this pick from Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Feature rich",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bWjRulzkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08F16FVCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08F16FVCR",
     "description": "Blackmagic Design ATEM Mini Pro ISO HDMI Switcher is a strong alternative worth comparing directly against the top pick. Multicamera live streaming to the internet or broadcast applications. 5mm stereo analog audio; 1 x rj45 ethernet.\n\n1 gen 1 (webcam out, panel connection external drive recording).\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Feature rich",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41157E0RoFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B778GH27?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B778GH27",
     "description": "Blackmagic Design ATEM SDI Live Production Switcher (SWATEMMXEP) is a strong alternative worth comparing directly against the top pick. Experience pristine broadcast visuals with 4 x 3g-SDI inputs, each supporting 10-bit HD, ensuring seamless switching and professional-grade clarity for your live productions. Benefit from robust ethernet control, enabling effortless software updates, direct panel connections, and network panel integration for uninterrupted, dependable performance.\n\n0 interface for instant webcam output, simplifying setup and ensuring compatibility with various platforms for hassle-free live streaming.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Experience pristine broadcast visuals with 4 x",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518LfETB9YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBXSS8GX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBXSS8GX",
     "description": "Blackmagic Design ATEM SDI Extreme ISO Live Stream Switcher Bundle with 8’ is the priciest pick in this lineup. 264 video streams in real time! Multicamera live streaming to the internet or broadcast applications.\n\n1 gen 1 for external drive recording, webcam out, software control and panel connection.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Feature rich",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mwY2Lj+JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B776W3XR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B776W3XR",
     "description": "Blackmagic Design ATEM SDI Pro ISO Live Stream Switcher (SWATEMMXEPBPRISO) is a strong alternative worth comparing directly against the top pick. Experience pristine broadcasts with 4 x 3g-SDI inputs, each featuring frame rate and format converters for seamless integration of diverse HD sources, ensuring professional-grade visuals. Stream directly via ethernet or utilize a shared mobile internet connection through USB-C, supporting RTMP for uninterrupted live broadcasts, ensuring your content reaches your audience flawlessly.\n\nManage your production effortlessly with the built-in control panel or the included atem software control panel, compatible with mac and windows, offering intuitive command over every aspect, which is the main thing that distinguishes this pick from Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Experience pristine broadcasts with 4 x 3g-SDI",

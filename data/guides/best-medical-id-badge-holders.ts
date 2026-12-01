@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415+s5MKxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BPXKWMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BPXKWMW",
     "description": "Retractable Badge Reel with Claw Clasp and Clip for Id Card Holders (2Pack) is our overall pick in this lineup. These retractable badge reels are especially useful for active work or sporting environments.\n\nSide by side with Zonon 8 Pcs Nurse Badge Reel Retractable Felt Clip, the real difference worth noting is 2×Black retractable reel carabiner.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Size and weight",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mJ3FXlmuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09P8GL2KZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09P8GL2KZ",
     "description": "Zonon 8 Pcs Nurse Badge Reel Retractable Felt Clip is a strong alternative worth comparing directly against the top pick. The package comes with 8 pieces of badge reels, enough quantity to meet your daily use and replacement needs in life and work, and you can also share some with your family, friends and other people around you. These retractable badge reels are designed into 8 different shapes and patterns, including heart, brain, recording paper, pill and so on, which will be cute and charming.\n\nRetractable Badge Reel with Claw Clasp and Clip for Id Card Holders (2Pack) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Package quantity",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kA8UfgC8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH15RTYN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH15RTYN",
     "description": "KINGSUM 2 Pack Waterproof Horizontal ID Badge Holder Horizontal Clear PVC Name is a low-cost pick that doesn't skip the essentials.\n\nThe gap between this and Retractable Badge Reel with Claw Clasp and Clip for Id Card Holders (2Pack) isn't in the essentials, it shows up in the double holes badge clips made by high quality steel and after chrome plating treatment.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Holder is 2.1 (height) x 3.5 (length)",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410wjegE5PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ1XNTV2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ1XNTV2",
     "description": "Funny Turtle Nurse Badge Reel is a strong alternative worth comparing directly against the top pick. Introducing our delightful turtle badge reel, the purr-fect accessory to brighten up your workday! The badge reel is made of strong acrylic material overall with sturdy metal alligator clips.\n\nRetractable Badge Reel with Claw Clasp and Clip for Id Card Holders (2Pack) is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Introducing our delightful turtle badge reel",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fsmtHrFuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS6FKDLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS6FKDLK",
     "description": "Retractable ID Badge Holder Reel: Clear Card Case with Belt Clip is a strong alternative worth comparing directly against the top pick. Heavy-duty metal reel paired with a uhmwpe fiber cord withstands 100,000+ pulls, delivering 3x the toughness of standard reels. Features a smooth 24\" retractable tether with a stainless steel key ring.\n\nRetractable Badge Reel with Claw Clasp and Clip for Id Card Holders (2Pack) covers similar ground, though this sturdy metal clip stays firmly attached to belts, pockets, or backpacks is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Built tough for heavy-duty use",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516Y+gSrahL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSBCSW8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSBCSW8V",
     "description": "Nurse Lanyards for ID Badges is the priciest pick in this lineup. This nurse lanyard features a reliable breakaway safety clasp that quickly releases under pressure, helping prevent choking or accidents. Made from lightweight, skin-friendly fabric, this neck lanyard provides all-day comfort without irritating your skin.\n\nYou will receive the lanyard set shown in the picture, which is the main thing that distinguishes this pick from Retractable Badge Reel with Claw Clasp and Clip for Id Card Holders (2Pack).\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Safety breakaway design, protect your neck",

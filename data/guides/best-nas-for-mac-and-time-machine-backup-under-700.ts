@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21KH+uw1QfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB7KQLR1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB7KQLR1",
     "description": "Synology names an Intel CPU directly in this listing specifically for hardware video transcoding, useful if you're also using this NAS to stream media around your home alongside running Time Machine backups in the background.\n\nAgainst the cheaper DS223 in the lower price tier, the DS225+ steps up to that transcoding-capable Intel chip, a real functional upgrade if streaming media matters to you, while staying in the same 2-bay form factor and DSM software experience.\n\nBest for buyers who want Synology's polished Time Machine setup flow plus real hardware transcoding for home media streaming, without stepping up to a 4-bay unit.",
     "specs": [
       "Intel CPU, hardware transcoding",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ccz6M7cCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D22HBFK1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D22HBFK1",
     "description": "UGREEN specifically positions this listing toward content creators and enthusiasts rather than general home backup, at nearly the same price as the Synology DS225+ above, targeting buyers who need fast storage for active video editing projects on top of standard Time Machine backup duty.\n\nAgainst the Synology pick, UGREEN's own NAS OS is newer and less established, the same tradeoff noted in the cheaper tier, but the hardware itself is positioned specifically for the heavier read/write demands of active creative work rather than just backup storage.\n\nBest for content creators specifically who need a 2-bay NAS that can handle active video editing project storage in addition to Time Machine backup duty.",
     "specs": [
       "2-bay design for active project storage",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LwADnr-0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5MB5MTS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5MB5MTS",
     "description": "2 NVMe SSD slots for read/write caching, a combination none of the other 2-bay picks here match.\n\n2 NVMe cache slots are the standout difference, letting you dramatically speed up random read/write performance for both Time Machine's incremental backups and any other workload without touching the main hard drive bays.\n\nBest for buyers who want the most detailed, comparable spec sheet at this price and specifically value NVMe caching to speed up both Time Machine and general NAS performance.",
     "specs": [
       "Intel quad-core 2.0GHz, 4GB DDR4 RAM",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lHPxvOiEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F895RV3K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F895RV3K",
     "description": "This is the entry point into 4-bay storage in this comparison, doubling the drive bays of every pick above it while keeping Synology's same polished DSM software and native Time Machine setup flow.\n\nAgainst the 2-bay Asustor pick, you lose the dedicated NVMe cache slots but gain two additional drive bays, meaning you can dedicate two drives specifically to Time Machine's RAID 1 mirror and use the other two for a completely separate storage pool.\n\nBest for buyers who want to separate Time Machine backup storage from other NAS uses entirely, using dedicated drive bays for each rather than sharing a single 2-bay pool.",
     "specs": [
       "4-bay diskless design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vNev8kUwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D22JRHZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D22JRHZB",
     "description": "UGREEN names a specific, powerful CPU here, an Intel Pentium Gold 8505 with 5 cores, a notably stronger processor than any other pick in this comparison states directly, useful if you plan to run multiple simultaneous workloads (Time Machine backup, media transcoding, and file sharing) at once.\n\nAgainst the Synology DS425+ at a similar price, UGREEN trades DSM's established software polish for that stronger named CPU, a real tradeoff between raw processing power and software ecosystem maturity.\n\nBest for buyers who specifically want the strongest named CPU in this comparison for running multiple simultaneous NAS workloads, and who don't mind UGREEN's newer software platform.",
     "specs": [
       "Intel Pentium Gold 8505, 5-core CPU",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xSdRsBUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8S7SF4B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8S7SF4B",
     "description": "At exactly the top of this price tier, the DS925+ is Synology's current flagship 4-bay consumer NAS, carrying the same DSM software and native Time Machine integration as the cheaper DS425+ but positioned as the more current, longer-support-window model in Synology's lineup.\n\nAgainst the UGREEN DXP4800 Plus, you're paying a premium specifically for Synology's brand, software polish, and typically longer official support lifecycle rather than a dramatically different core spec.\n\nBest for buyers who specifically want Synology's newest 4-bay flagship and the longest expected official support window in this comparison, and who value that over UGREEN's stronger named CPU.",
     "specs": [
       "4-bay diskless, current Synology flagship",

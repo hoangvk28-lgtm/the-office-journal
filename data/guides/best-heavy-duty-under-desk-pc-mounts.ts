@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "49 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41uzdCGRrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6YWLKQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6YWLKQH",
     "description": "It leads this comparison on the strength of its balance between price and disclosed capacity, and it's worth weighing directly against the VIVO Heavy Duty Adjustable Under before deciding.",
     "specs": [
       "Max 66 lbs capacity",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "222 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31t8nBX+HEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBB2W47P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBB2W47P",
     "description": "\\n\\nAs with any heavy-duty mount, check your desk's own structural rating too, since this hardware is built to hold real weight and a lighter-duty desk can be stressed by the combined load even if the mount itself holds securely.\n\nSet against the Heavy Duty Under Desk PC Mount, the tradeoff here comes down to price versus disclosed weight capacity, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Higher price than the most basic heavy-duty picks.",
     "specs": [
       "Up to 66 lbs capacity",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "433 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31DzC4Wn1JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQR4DNJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQR4DNJ",
     "description": "\\n\\nAt this weight class, double-check your desk's own structural rating specifically, a heavy tower stresses the desk itself through the mount's anchor points, not just the mount hardware.\n\nRelative to the VIVO Heavy Duty Adjustable Under, this pick leans toward a different priority, whether that's a higher capacity rating, a lower price, or a mounting method suited to a different install situation.\n\nOn the other side, At this weight class, your desk's own structural capacity matters as much as the mount's rating.",
     "specs": [
       "Up to 77 lbs capacity",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "44 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41H5F8LUWzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWGZCWWX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWGZCWWX",
     "description": "Compared with the Heavy Duty Under Desk PC Holder above, this pick trades some of that pick's proven track record for a different balance of price and capacity, worth weighing against your own priorities.",
     "specs": [
       "Up to 77 lbs capacity",

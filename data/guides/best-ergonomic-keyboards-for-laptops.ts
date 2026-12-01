@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "A wireless one-piece wave keyboard well suited to pairing with a laptop set on a stand or riser, since its Bluetooth connection and single-battery design keep the desk setup simple alongside an elevated laptop screen. This is a complete-setup pick, not a portability-only one, plan for a laptop stand alongside it.\n\nBluetooth avoids using a scarce USB-A port. On price, it's actually priced above Arteck Split Ergonomic Keyboard with Palm Rest, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Additional mouse purchase needed to complete the setup.",
     "specs": [
       "Bluetooth wireless, no USB-A port used",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "4G USB receiver, delivering stronger ergonomic benefit than a one-piece wave design for a complete laptop pairing setup. Its single small receiver uses only one USB-A port, worth checking against your laptop's total port count if you're also connecting a mouse and a stand-related accessory.\n\nOn the other side, Uses a small removable receiver that can be misplaced.",
     "specs": [
       "2.4G USB wireless receiver, single port used",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "232 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415vm4OOObL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWKPLHLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWKPLHLH",
     "description": "A folding keyboard and mouse combo appropriate for laptop users who want both pieces of a complete ergonomic setup in one purchase rather than sourcing them separately. Combined with a laptop stand, this covers the keyboard, mouse, and screen-height pieces of a genuine ergonomic laptop setup.\n\nOn the other side, Verify true ergonomic split benefit versus folding compactness.",
     "specs": [
       "Folding keyboard and mouse combo",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,553 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41MgdS5CMFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075GZVD4T",
     "description": "Being wired removes battery management from the equation entirely for a laptop-based setup.\n\nThe real tradeoff against that pick: Uses a USB-A port some ultra-thin laptops have few of.\n\nOn the other side, Basic build materials at this price.",
     "specs": [
       "Wired USB connection",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "489 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Qw9A3JiYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3HG7XZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3HG7XZL",
     "description": "A foldable keyboard built for switching between a laptop and tablet devices, useful for buyers whose full setup includes both rather than a laptop alone.\n\nOn the other side, Case bundling should be verified on current listing.",
     "specs": [
       "Foldable design for iPad, iPhone, tablet, and laptop",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3120zwwhcDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMQMKVKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMQMKVKF",
     "description": "A compact 2-in-1 wireless keyboard that combines the keyboard and a built-in pointing surface, reducing the number of separate accessories needed to pair with a laptop. This can simplify a laptop setup somewhat compared to sourcing a keyboard and a separate mouse individually.\n\nOn the other side, Less split ergonomic benefit than a true split keyboard.",
     "specs": [
       "Compact 2-in-1 wireless design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from Amazon ratings",
     "reviews": "46 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41tPXfJxdzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ95XNQX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ95XNQX",
     "description": "A wave-style keyboard and mouse combo carrying the highest rating in this guide, providing both pieces of a laptop-pairing setup in a single purchase similar to the ProtoArc XKM03 combo above but in a one-piece wave layout instead of a fold-and-split design. Its Bluetooth connection avoids using a scarce USB-A port on an ultra-thin laptop.\n\nOn the other side, Less proven long-term track record.",
     "specs": [
       "Bluetooth wireless keyboard and mouse combo",

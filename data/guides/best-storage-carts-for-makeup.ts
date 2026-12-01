@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51j+MLSDkAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX884F3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX884F3D",
     "description": "Goovilla Rolling Makeup Organizer Cart with Removable Drawer is our overall pick in this lineup. 05\" tall drawer, and a flat top surface. The drawer not only keeps dust out and organize belongings, but can also be removed to increase vertical space within the cart.\n\nThe makeup storage cart is equipped with 4 360° swivel casters for easy movement in different direction, which is the main thing that distinguishes this pick from Hongtamoya Makeup Cart Organizer with 4 Drawers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Practical makeup cart",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51v9TM7OsPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBX78JL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBX78JL",
     "description": "Hongtamoya Makeup Cart Organizer with 4 Drawers is a strong alternative worth comparing directly against the top pick. This makeup cart with wheels is designed as open space and four storage drawers. The rolling makeup cart has a drawers with dividers can be categorized to store lipsticks, perfumes, and nail polishes.\n\nGoovilla Rolling Makeup Organizer Cart with Removable Drawer lands in a similar spot overall, but the deciding factor between the two is rolling on four 360° swivel casters, this skin care organizer can be moved freely.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Large capacity",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31oBVUFH0ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS1ZGQ7R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS1ZGQ7R",
     "description": "Makeup Organizer Cart with Drawers Make Up Organizers for Vanity is the premium option here, positioned above the rest on price. This makeup organizer with open spaces and 3-tier storage drawers is designed to keep the skin care products, cosmetics, makeup accessories, hair tools, bags organized. The make up organizers for vanity middle open shelf is well suited to storing full-sized cleansers, toners, lotions, makeup removers, and other bottle products, with quick and easy access.\n\nGoovilla Rolling Makeup Organizer Cart with Removable Drawer covers similar ground, though the bottom of the makeup storage features three fabric drawers to store creams, masks, cotton pads, sunglasses, hair accessories, jewelry, and watches, keeping everything neatly organized is what tips the choice one way or the other.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Newest floor makeup organizer",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Hm2UAL1GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNF65DK1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNF65DK1",
     "description": "Goovilla 3 Tier Rolling Utility Cart Organizer with Removable Drawer is a strong alternative worth comparing directly against the top pick. Our rolling cart is designed with a removable drawer on the top level. Our rolling carts with wheels is set up with safety protection features.\n\nThe gap between this and Goovilla Rolling Makeup Organizer Cart with Removable Drawer isn't in the essentials, it shows up in our 3 tier rolling cart can hold up to 124 lbs for daily use.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Removable drawer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GsvrTS7iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMXCN9XT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMXCN9XT",
     "description": "ZQUYAJ Rolling Makeup Organizer Cart with 3 Drawers Under Desk Storage is a strong alternative worth comparing directly against the top pick. Fits perfectly under most vanities, desks, or bathroom sinks. Each drawer is designed for smooth gliding, dust prevention, and aesthetic makeup storage organizer.\n\nGoovilla Rolling Makeup Organizer Cart with Removable Drawer lands in a similar spot overall, but the deciding factor between the two is move your makeup cart with drawers from bathroom to bedroom with ease using 360-degree swivel wheels.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Top divisional cosmetic display cases",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c1OxwIMSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMXY1P8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMXY1P8H",
     "description": "SWTYMIKI Rolling Makeup Organizer Cart is a strong alternative worth comparing directly against the top pick. This makeup organizer cart is designed with 4 independent sections, meet all your makeup storage needs. This rolling makeup cart comes with four large drawers, offering ample room to store everything from palettes to nail kits and hair tools.\n\nThe gap between this and Goovilla Rolling Makeup Organizer Cart with Removable Drawer isn't in the essentials, it shows up in the minimalist white finish with gold-tone handles elevates your space with a chic touch.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "3 Spacious drawers for easy categorization",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YSRVdgw2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX4V1NK4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX4V1NK4",
     "description": "SUNALLY Makeup Cart Organizer with Drawer, 3 Tier Rolling Makeup Cart is the most affordable pick here that still clears the capability floor for this category. This makeup organizer features one slide-out drawer for sorting lipsticks, polishes, sponges & mini accessories, you never waste time hunting for the small stuff. This cosmetic organizer is equipped with smooth-rolling wheels, allowing you to move it effortlessly anywhere, while the built-in brakes keep it securely locked in place.\n\nGoovilla Rolling Makeup Organizer Cart with Removable Drawer lands in a similar spot overall, but the deciding factor between the two is this skin care organizer easily splits, slide the full unit under your vanity or pop off the top to create a two-tier organizer that sits perfectly on any countertop.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Large capacity & classified storage",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41E0AvqYlFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F373KBDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F373KBDG",
     "description": "YASONIC 3 Tier Metal Rolling Cart is a strong alternative worth comparing directly against the top pick. Our patent-pending frame geometry combines optimized weight distribution with premium materials to ensure the rolling metal cart moves easily without wobbling when loaded up to 110 lbs. Elevate your space with the rolling storage cart on wheels that masters both style and substance.\n\nSide by side with Goovilla Rolling Makeup Organizer Cart with Removable Drawer, the real difference worth noting is with 2in heavy-duty wheels paired with sturdy frame, the metal rolling cart with wheels glides smoothly and stays stable on carpet or hardwood.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Patent-pending frame geometry combines optimized weight distribution with premium",

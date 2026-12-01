@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417QhPHF8KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR",
     "description": "Ergonomic Office Chair is the top pick in this comparison. The lumbar support of molents office chair can be adjusted up and down, forward and backward to deliver tailored support for your lower back. Molents ergonomic office chair with 3D adjustable armrests offer tailored support for your arms and shoulders, reducing strain and enhancing comfort throughout the workday.\n\nMarsail Ergonomic Office Chair: Office Desk Chair with High Back Mesh is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Adjustable lumbar support",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411wlpMNg+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS",
     "description": "Marsail Ergonomic Office Chair: Office Desk Chair with High Back Mesh is a strong alternative worth comparing directly against the top pick. Customized chairs, featuring with an adjustable 2D headrest, backrest with 90° to 120° recline, and 3D adjustable armrests for multiple work postures at will and discover unparalleled comfort throughout the workday. 16\" up & down to precisely match your height and body shape, providing tailored comfort and promoting optimal sitting posture.\n\nErgonomic Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Fully adjustable office chair",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WN4n2ZOkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y8BXBX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y8BXBX8",
     "description": "GABRYLLY Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. The ergonomic chair provides 4 supporting points(head/ back/ hips/ hands) and a proper lumbar support. The office chair is larger than other chairs, and it could accommodate different body build.\n\nSet next to Ergonomic Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic office chair",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V0i160vFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGK4LBX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGK4LBX9",
     "description": "Office Chair, Ergonomic Desk Chairs 330LBS Capacity High Back Mesh Computer is a strong alternative worth comparing directly against the top pick. The reliable office chair is purpose-built to encourage good posture. Easily tuck the chair under your desk with 90° flip-up armrests, ideal for small spaces.\n\nSet next to Ergonomic Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic work chair",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AKO+PNB7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQN62VY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQN62VY2",
     "description": "Nexthro Ergonomic Office Chair Desk Chair with Adjustable Lumbar Support is a strong alternative worth comparing directly against the top pick. The nexthro ergonomic office chair is designed to alleviate back pain, offering a comfortable seating experience. 15\" up and down, perfectly conforming to the natural curve of the lower back and spine.\n\nSet next to Ergonomic Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Office chairs feature a 3.2\" thick high-density foam seat",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Y0KWY2jTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9MHLDFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9MHLDFQ",
     "description": "Ergonomic Office Chair: Mesh Desk Chair Comfy with Headrest& Lumbar Support is a strong alternative worth comparing directly against the top pick. 2 ft, providing comprehensive back and lumbar support. Personalize your posture with a 3D headrest and 90° flip-up armrests.\n\nWeighing this against Ergonomic Office Chair, relax into the newly upgraded, thicker cushion on this supportive mesh office chair with headrest ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Ergonomic design for all-day comfort",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tHTu50pVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D14XML3B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D14XML3B",
     "description": "Lexeme X Large Memory Foam Seat Cushion Lumbar Support Pillow for Sciatica is a strong alternative worth comparing directly against the top pick. Our seat cushion and lumbar support pillow set are designed to provide comfortable seating for sedentary people, allowing you to focus on your work without discomfort. This memory foam seat cushions for office chairs is designed to provide great support with its high-density memory foam, while its highly elastic material ensures that it's hard to deform, even after prolonged use.\n\nSet next to Ergonomic Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Unique design and extra large size",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MAjPo+h-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074C9F45S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074C9F45S",
     "description": "Lumbar Support Pillow for Office Chair is a low-cost pick that doesn't skip the essentials. For convenience and durability, we upgraded and lengthened the straps to fit more chairs instead of adding extra extension straps. If you spend a lot of time sitting on office chair, gaming chair and driving in car, this lumbar pillow will perfectly help you.\n\nErgonomic Office Chair lands in a similar spot overall, but the deciding factor between the two is gifts for dad, mom, seniors, coworkers & bosses.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "For convenience and durability",

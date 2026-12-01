@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jZBxRiY7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2SKX4WC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2SKX4WC",
     "description": "This stand's 36 inch crystal fireplace delivers 5,000 BTU of heating power, rated to warm up to 1,000 square feet, a genuine room-heating capability well beyond the ambiance-focused fireplaces at cheaper tiers, with a quiet fan-forced system for fast, even heating.\n\nIts 300 lb tabletop capacity across a spacious 70 inch by 16 inch surface supports TVs up to 80 inches alongside additional equipment, and 7 flame colors plus 7 ember bed colors let you customize the display extensively, with the option to run the display with or without heat for year-round use.\n\nBest for buyers who want genuine large-room heating capability alongside extensive flame and ember color customization.",
     "specs": [
       "70\" stand with 36\" crystal fireplace, fits TVs up to 80\"",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ChuRclQ4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLP7VSHG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLP7VSHG",
     "description": "At the same price as the OKD pick, this PRAISUN stand includes the largest fireplace insert in this comparison at 42 inches, plus 3 smooth-gliding storage drawers, a different organization approach than the open cabinets and shelves on the other picks here.\n\n6 inch top panel provide sturdy support for the same 300 lb weight capacity as the OKD pick.\n\nBest for buyers who want the largest fireplace insert available plus drawer storage for remotes, chargers, and small items.",
     "specs": [
       "70\" stand with 42\" electric fireplace, fits TVs up to 75\"",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415ICeWEqtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVN6TB8F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVN6TB8F",
     "description": "For buyers exploring this $500-ceiling comparison who want meaningful savings, this AMERLIFE pick delivers a genuine 30 inch fireplace with 8-color flame effects and anti-tip safety design for $150 less than the OKD and PRAISUN picks above.\n\nIts adjustable heating between 62 and 82 degrees Fahrenheit plus a 1-8 hour timer covers the core fireplace functionality most buyers actually use, without the higher BTU output or largest-insert size that come at a premium on the pricier picks.\n\nBest for buyers who want genuine fireplace functionality and safety features while saving significantly versus the largest, highest-BTU picks in this comparison.",
     "specs": [
       "70\" stand with 30\" electric fireplace, fits large TVs",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ShwwlAULL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKQS3JW3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKQS3JW3",
     "description": "Rounding out this comparison at the lowest price, this YESHOMY pick still delivers a genuine electric fireplace insert with farmhouse styling, a reasonable entry point for buyers who want fireplace ambiance without paying for the highest BTU output or largest insert size.\n\nIts distressed aging texture and round cable hole design keep the setup organized, and while it lacks the extensive flame customization and weight capacity of the pricier picks, it covers the core fireplace-plus-storage functionality most buyers actually need.\n\nBest for buyers who want a genuine fireplace TV stand at meaningfully less than the specialized large-room and drawer-equipped picks in this comparison.",
     "specs": [
       "58\" fireplace TV stand, fits TVs up to 65\"",

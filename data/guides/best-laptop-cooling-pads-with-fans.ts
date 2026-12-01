@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "76 inch corner fans, run through two switches that step between 1, 4, or 5 fans active, real staged control rather than a single on/off toggle. That staging is the differentiator here, most competitors offer one fixed speed or a single dial, not distinct fan-count modes.\n\nTrue staged fan-count control, not just a single speed dial. On price, it comes in below TECKNET Laptop Cooling Pad with Phone Stand, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Broad size range means fan alignment varies by laptop.",
     "specs": [
       "5 fans, staged 1/4/5-fan control",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Jqy02xExL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN",
     "description": "Nine fans with stepless speed control up to 2600 RPM aim for genuine 360 degree airflow rather than a single directional stream, and the listing states a specific noise ceiling under 40dB at that fan count, a figure worth comparing against vaguer 'quiet' claims elsewhere. LED brightness automatically syncs to the current fan speed, giving a visual readout without needing to guess from a dial position.\n\n6 inch range excludes larger laptops.",
     "specs": [
       "9 fans, stepless speed to 2600 RPM",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "5 inch turbo fan, larger and more concentrated than the multi-fan designs elsewhere in this guide, is paired with sealed foam to reduce air leakage around the edges. The listing backs this with a documented figure, a 44 degree Celsius CPU and GPU reduction within 90 seconds under 4K rendering or heavy gaming, the strongest evidence-based claim in this comparison.\n\nOn the other side, Requires external power adapter, an extra cable.",
     "specs": [
       "1 large 5.5\" turbo fan",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51uaAp0-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV",
     "description": "This pad mixes fan sizes deliberately, one small central fan flanked by four larger fans, five total, aiming to concentrate airflow at the center where CPUs tend to run hottest while still covering the wider chassis. A rear switch wheel turns fans on and off, and a honeycomb-style metal mesh surface supports airflow through the platform itself rather than just around it.\n\nThe real tradeoff against that pick: No documented sustained-load temperature figure.\n\nOn the other side, Switch wheel offers less granular control than a stepless dial.",
     "specs": [
       "5 fans, mixed sizing (1 small, 4 large)",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/410pXzOXGIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN",
     "description": "Twelve fans is the highest count in this guide, spreading airflow across a wider surface area than any single or five-fan design here. Five height settings with additional heightening pads for thicker laptops give real adjustment range, and two non-slip baffles keep the laptop from sliding during use.\n\nOn the other side, RGB lighting is cosmetic, unrelated to cooling performance.",
     "specs": [
       "12 fans",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51cdB-ugjML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2",
     "description": "Six fans can run together as one group or as two independent 3-fan zones, each with its own speed switch from off to maximum, a different control layout than most pads that treat all fans as a single unit. That independent zone control lets you concentrate airflow toward one side of the laptop if that's where your device runs hottest.\n\nOn the other side, 6 fans move less total air than the 9 or 12-fan picks here.",
     "specs": [
       "6 fans, 2 independent 3-fan zones",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PnGsS758L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G446GD3M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G446GD3M",
     "description": "Aecooly Mini Portable USB Desk Fan is the strongest all-around choice here. This aecooly mini USB desk fan is designed with a compact and lightweight build that makes it even smaller and easier to carry than a typical USB desk fan. Small portable fan achieves a peak airflow of 18 ft/s, providing a robust cooling effect with a clean and consistent stream.\n\nAgainst WHATOOK Small Desk Fan Personal Fans: 5000mah 25 Hours Battery Office Quiet, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Small enough to hold",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ILLheTPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPLDBZ6H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPLDBZ6H",
     "description": "WHATOOK Small Desk Fan Personal Fans: 5000mah 25 Hours Battery Office Quiet is a strong alternative worth comparing directly against the top pick. Large air volume l50-100,for outdoor camping cooling, personal travel essentials. Small desk fans can be used when charging.\n\nHeld up against Aecooly Mini Portable USB Desk Fan, both cover the basics equally well, what actually separates them is whatook adhering to the purpose of quality products and services.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Portable desktop fan",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KApgMbWBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LQN6815?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LQN6815",
     "description": "Gaiatop USB Desk Fan is the most affordable pick here that still clears the capability floor for this category. Classic design and more compact, less than 8 ounces, take up small space; it's very suitable for home, car, office, outside or traveling. The fan is very strong and the noise is less than 50db even when a strong wind is provided; at work and rest, this is a good friend who is quiet and comfortable for you.\n\nSet next to Aecooly Mini Portable USB Desk Fan, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Classic design & small size",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51phq9sZfvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3LXXH1K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3LXXH1K",
     "description": "TriPole USB Desk Fan Small Portable is a strong alternative worth comparing directly against the top pick. With the three speed wind modes, you have the flexibility to choose the airflow intensity that suits your needs. 5 inch, this mini fan is space-saving on desktop or nightstand and portable enough to carry for trip.\n\nSet next to Aecooly Mini Portable USB Desk Fan, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Personalized cooling",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419qfTVl2rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPLFBTKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPLFBTKW",
     "description": "WHATOOK Small Desk Fan Personal Fans: 5000mah 25 Hours Battery Office Quiet is a strong alternative worth comparing directly against the top pick. Large air volume l50-100,for outdoor camping cooling, personal travel essentials. Small desk fans can be used when charging.\n\nSide by side with Aecooly Mini Portable USB Desk Fan, the real difference worth noting is whatook adhering to the purpose of quality products and services.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Portable desktop fan",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bNcM9Vv4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5GQ1ZQB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5GQ1ZQB",
     "description": "KIMMOO Rechargeable USB Desk Fan is the top-tier pick in this comparison. At its lowest setting (speed 1), the fan operates at just 35db, providing a whisper-quiet and comfortable breeze for undisturbed relaxation. Equipped with an ultra-high-speed motor and 200% power boost, this fan instantly circulates air throughout the room for rapid cooling.\n\nSet next to Aecooly Mini Portable USB Desk Fan, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "At its lowest setting (speed 1)",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515eZds8PyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTGZ3TPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTGZ3TPC",
     "description": "Otlonpe Personal Portable Desk Fan is a strong alternative worth comparing directly against the top pick. Up to 23 hours cooling time in one full charge with battery mode or USB mode for no stop working. Experience customizable cooling and comfort with the 4 speed settings of our rechargeable fan portable.\n\n3 oz, and foldable fan bracket making our small fan more easy to carry ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Small in size, big on function",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uTuUTnF2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3X3272N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3X3272N",
     "description": "DIGIX Portable Desk Fan for Bedroom is a strong alternative worth comparing directly against the top pick. Experience strong, refreshing airflow for personal cooling wherever you are.\n\nWeighing this against Aecooly Mini Portable USB Desk Fan, silent operation for sleeping & working ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Experience strong, refreshing airflow for personal cooling wherever",

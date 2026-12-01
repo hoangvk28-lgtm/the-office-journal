@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jAk2L2lOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHQF4YKS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHQF4YKS",
     "description": "Tinlade 12 Pcs Classroom Paper Storage Bins with Lids is the top pick in this comparison.\n\nAgainst Tinlade 6 Pcs Classroom Paper Storage Bins with Lids, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "You will get",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OMb7MoerL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1CDDKFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1CDDKFH",
     "description": "Tinlade 6 Pcs Classroom Paper Storage Bins with Lids is a strong alternative worth comparing directly against the top pick. Our storage organizers with lid adopts an easy lock design to prevent items from being lost effectively; the groove on lids makes stacking simple and safety; a great teacher paper storage for daily classroom use.\n\nAgainst Tinlade 12 Pcs Classroom Paper Storage Bins with Lids, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "You will get",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4100TuNcyML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX8YS9N5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX8YS9N5",
     "description": "6 Pack Turn in Bins is a strong alternative worth comparing directly against the top pick. Includes one tray each in smoke blue, tan, mint green, peach, sand, clay, well suited to storing school supplies or personal items. Each tray fits standard a4 and letter size paper, handouts, and workbooks, keeping documents neatly organized and easily accessible at all times.\n\nSet next to Tinlade 12 Pcs Classroom Paper Storage Bins with Lids, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "6-Pack in 6 boho colors",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SlQ19OkPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1MFXYMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1MFXYMS",
     "description": "Gisgfim 12 Pack Flat Storage Paper Tray with Clear Latching Lids is a strong alternative worth comparing directly against the top pick. Each plastic latching box for classroom features an easy lock lid to keep items secure. Made from durable plastic, these plastic organizer trays are sturdy, reusable, and easy to clean.\n\nIdeal for organizing a4 and letter papers, handouts, worksheets, or puzzles, which is the main thing that distinguishes this pick from Tinlade 12 Pcs Classroom Paper Storage Bins with Lids.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Secure latches design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414WhWOBiGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRV9VBY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRV9VBY5",
     "description": "Svartur Flat Storage Bins with Lids is a strong alternative worth comparing directly against the top pick., Great for teachers, classrooms, homeschool setups, and student paper organization, a detail worth checking closely before choosing between this and Tinlade 12 Pcs Classroom Paper Storage Bins with Lids.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Task boxes for special education",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oYJz0eXXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GKMFWM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GKMFWM7",
     "description": "Hipiwe Set of 2 Flat Wicker Storage Basket Bins with Lid Woven Seagrass Box is a strong alternative worth comparing directly against the top pick. Multipurpose baskets - the organizer baskets can hold chargers, data cable, makeups, socks, underware to place on coffee table, shelf, kitchen, bathroom vanity, tv bench, wardrobe and dresser.\n\nAgainst Tinlade 12 Pcs Classroom Paper Storage Bins with Lids, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Natural seagrass- made of seagrass which is sturdy and long lasting",

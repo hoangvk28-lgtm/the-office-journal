@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41e02xrYlyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM",
     "description": "This AV Access KVM dock connects two laptops through USB-C MST inputs to dual HDMI 4K monitors, sharing keyboard and mouse, with gigabit Ethernet and EDID emulation to keep displays detected when switching.\n\nEach laptop gets 60W, enough for many ultrabooks but not for higher-power laptops. It costs about $208 at the time of writing, more than the 100W AV Access model.",
     "specs": [
       "Inputs: 2 x USB-C (MST)",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41NY0yTE9kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3X51XS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3X51XS",
     "description": "The 100W AV Access KVM dock is the sensible default: it shares two 4K monitors, keyboard and mouse between two laptops and supplies up to 100W to each, with gigabit Ethernet and EDID emulation.\n\nIt costs about $170 at the time of writing, less than the 60W MST model.",
     "specs": [
       "2 laptop inputs, dual-monitor KVM",
@@ -94,7 +94,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41yf74dFdZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6MTC9LR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6MTC9LR",
     "description": "This AV Access KVM suits a laptop and a desktop tower sharing one monitor setup, keyboard and mouse, with 8K-capable signal support, Gigabit Ethernet and hotkey switching.\n\nThe listing does not state charging wattage for the laptop, and it costs about $213 at the time of writing.",
     "specs": [
       "2-computer KVM (laptop or desktop)",
@@ -122,7 +122,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41zZDSI+zhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMQVLGX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMQVLGX3",
     "description": "This 13-in-1 KVM dock is the lowest-priced all-in-one option at about $160 at the time of writing, listing 100W, dual 4K 60Hz or single 4K 120Hz output, and USB-C plus HDMI and DisplayPort inputs for mixed machines.\n\nThe aluminum case is plug-and-play. The brand is not named in the listing.",
     "specs": [
       "13-in-1, aluminum",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31ptzq7E2JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW9249DK",
     "description": "The Anker Prime is a single-laptop dock, not a KVM: 14 ports, 160W, dual 4K and 10Gbps data. It is included for setups that pair a full-featured dock with a separate KVM switch, or give one laptop its own dock.\n\nIt costs about $170 at the time of writing, before the cost of a switch.",
     "specs": [
       "Single-host dock",
@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31hyr0S1C9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTSZC5Y7",
     "description": "The Anker Prime DL7400 is a single-laptop DisplayLink dock for three 4K 60Hz monitors with 140W output and a cooling fan. It does not switch between laptops.\n\nIt suits a desk where the main laptop needs three monitors and a second laptop is connected separately. It costs about $228 at the time of writing.",
     "specs": [
       "Single-host DisplayLink dock",
@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31mqa4FsYcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGFW5FVD",
     "description": "The Plugable TBT-UDM is a single-laptop Thunderbolt 4 dock: driverless, 100W charging, dual 4K or single 6K, six USB ports, SD and Ethernet.\n\nIn a two-laptop setup it can serve as one machine's dock, typically a MacBook, while the other uses its own. It is not a KVM.",
     "specs": [
       "Single-host Thunderbolt 4",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21-k4dyJK1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7SFQM2Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7SFQM2Y",
     "description": "The Dell SD25TB4 is a single-laptop Thunderbolt 4 dock with up to four displays, 130W charging (full rate on Dell laptops), 2.5GbE, Wi-Fi and two Thunderbolt 4 ports.\n\nIt suits the Dell work laptop in a two-laptop desk; it is not a KVM.",
     "specs": [
       "Single-host Thunderbolt 4",

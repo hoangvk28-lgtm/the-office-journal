@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qrV7hoWCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJZC3WBW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJZC3WBW",
     "description": "California JOS 60 PCS 6 Inches Reusable Cable Ties is our overall pick in this lineup. Reusable and durable cable ties made from high-quality nylon microfiber cloth with hook & loop. It is much better to organize cables than plastic ties.\n\nAgainst OHill 16PCS White Self Adhesive Cable Clips, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Reusable and durable cable ties made from high-quality nylon microfiber cloth with hook & loop",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OT6b-EArL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07143JVVN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07143JVVN",
     "description": "OHill 16PCS White Self Adhesive Cable Clips is a strong alternative worth comparing directly against the top pick. Our cable clips work as a multi-purpose cord organizer and wire holder for desk, nightstand, car, and kitchen cable management. These cable holders for cords feature premium self-adhesive backing that sticks firmly as desk cord holders or wall wire clips without leaving residue.\n\nSet next to California JOS 60 PCS 6 Inches Reusable Cable Ties, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Versatile cord organizer",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513-9bvzgGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LZMSCVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LZMSCVR",
     "description": "8 Pack Heavy Duty Large 13-inch Extension Cord Storage Extendable Cable Ties is a strong alternative worth comparing directly against the top pick. A convenient and simple solution with our cable storage strap for organizing extension cable, hoses, rope, and more in the garage, shed storage, workstation, warehouse, home, camper, vehicle, RV, or boat. Made with industrial-grade polypropylene and nylon.\n\nEach unit measure at 5 1/2 inches in length, 2 inches in width, and 1/4 inches in height, which is the main thing that distinguishes this pick from California JOS 60 PCS 6 Inches Reusable Cable Ties.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Convenient and simple solution with our cable storage strap for organizing extension cable",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vvuXyVS8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N1HF6X8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N1HF6X8",
     "description": "Flutesan 9 Pcs Retractable Cable Winder Cord Organizer USB Reel is a strong alternative worth comparing directly against the top pick. This charging cable organizer is suitable for organizing and shortening cords or cables quickly and easily, such as computer cords, printer cables, USB charging cables, headphone cords and other accessories. Only need 3 easy steps to complete the operation, firstly clip the wire into the cord winder, then put the lid back on, rotate the middle notch, finally adjust the length you need.\n\nSet next to California JOS 60 PCS 6 Inches Reusable Cable Ties, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Cable organizer",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51s2p-kGhjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B017SKRWL4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B017SKRWL4",
     "description": "BAGSMART Large Electronic Organizer Travel Case for Tech Accessories is a strong alternative worth comparing directly against the top pick. This electronics organizer bag features 2 zippered mesh pockets fits phones, standard power banks, 4 elastic loop pouches for small items, 2 elastic loop pouches for wireless headphones and small chargers. 2\" h, compact but substantial size fits your intended bag or space.\n\nAgainst California JOS 60 PCS 6 Inches Reusable Cable Ties, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Compatible space",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51A4i4wwJCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09478CKG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09478CKG2",
     "description": "Cord Management Organizer Kit 4 Cable Sleeve split 192PCS Cable Management is a strong alternative worth comparing directly against the top pick. Made of highly sturdy and quality materials the components included in this kit are built to las, ensuring clutter free organization of your cords and cables for years to come. Our wire loom is split and easy to load wires.\n\nSide by side with California JOS 60 PCS 6 Inches Reusable Cable Ties, the real difference worth noting is including10pcs and 2 roll self adhesive ties.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Cable management organizer kit",

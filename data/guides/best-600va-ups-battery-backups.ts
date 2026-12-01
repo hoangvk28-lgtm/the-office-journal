@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 29,088 Amazon ratings",
     "reviews": "29,088 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41h0sXfkrSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01FWAZEIU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01FWAZEIU",
     "description": "330W real capacity is enough for a computer, router, or NAS, but not a full desktop with a monitor.\n\nStandard replaceable battery keeps long-term cost predictable once the lead-acid cell ages out on its normal 3-5 year cycle.\n\nThe standout detail is that most affordable pick here. Balancing that out, 330W real capacity, not for a full desktop with monitor.",
     "specs": [
       "600VA/330W real capacity",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,296 Amazon ratings",
     "reviews": "2,296 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41oXxtOnuAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00DBAAJQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00DBAAJQ6",
     "description": "CyberPower's 'Ecologic' line focuses on reduced standby power draw, worth considering if you're optimizing for 24/7 energy cost at this capacity tier rather than just upfront price. LCD display shows load and runtime.\n\nSame realistic capacity expectation as every 600VA pick here, enough for a single low-power device, not a full desktop.",
     "specs": [
       "600VA class, Ecologic reduced standby draw",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,824 Amazon ratings",
     "reviews": "1,824 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41JHxO-mGhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0010DF6UK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0010DF6UK",
     "description": "10 outlets at the 600VA tier, notably more than most competitors offer at this capacity, useful if you have several low-draw peripherals to plug in. The 3-year warranty with $100,000 connected-equipment insurance adds real peace of mind. 325W real capacity, in line with the typical power factor math for this VA class, size accordingly. 3-year warranty with substantial connected-equipment insurance. Both are worth keeping in mind before deciding.",
     "specs": [
       "600VA/325W",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,712 Amazon ratings",
     "reviews": "2,712 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41RpdrMTUFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GZR9DSK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GZR9DSK",
     "description": "An affordable standby-topology option at this capacity, appropriate if your only need is basic outage protection for a router or single low-power device rather than a PC with any real headroom.\n\nStandby topology means it switches to battery on any sag rather than correcting voltage in-line, a real limitation to understand at this budget tier.",
     "specs": [
       "625VA class, standby topology",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 164 Amazon ratings",
     "reviews": "164 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41LNvUtwb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000BMBT4I?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000BMBT4I",
     "description": "AVR included at this budget capacity tier, correcting minor brownouts in-line without draining the battery, useful over the ST625U's basic standby-only design. 8 outlets and dataline protection round out a well-equipped budget pick.\n\n8 outlets, dataline protection included.",
     "specs": [
       "550VA class, AVR included",

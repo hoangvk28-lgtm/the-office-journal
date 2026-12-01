@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41I9RBaxbLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2H8FJD1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2H8FJD1",
     "description": "0-based picks in this comparison, letting a Steam Deck or ROG Ally output lag-free high-refresh gameplay to a compatible TV or monitor. 5Gb Ethernet specifically supports stable streaming through Moonlight and GeForce NOW for cloud gaming scenarios.\n\nCompared to the Razer pick below, this one's 2-in-1 stand design flips down to place the handheld flat on a TV stand or flips up to save desk space in a compact vertical position. Its aluminum alloy shell is specifically designed to prevent performance crashes from overheating during extended gaming sessions.\n\nBest for buyers who want the highest HDMI refresh rate ceiling for lag-free high-refresh gameplay.",
     "specs": [
       "HDMI 2.1, up to 4K@120Hz or 1080p@360Hz",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+SwWBT0HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTTRXJVB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTTRXJVB",
     "description": "This dock specifically states it fully supports named Turbo Modes across multiple handheld brands: ROG Ally and Ally X's 30W Turbo Mode, ROG Xbox Ally series' 25W and 35W Turbo Modes, and full-speed charging for Legion Go, Steam Deck, and MSI Claw, a level of named performance-mode compatibility disclosure none of the other picks in this comparison match. Its widened, raised base is specifically designed to accommodate handhelds with protruding grips.\n\nCompared to the pricier BenQ pick above, this one is the lowest price in this comparison by a wide margin while still delivering 4K@60Hz or 2K@120Hz HDMI output and 100W charging. Its listing explicitly notes it is not compatible with the Nintendo Switch 2.\n\nBest for buyers who want charging specifically matched to named Turbo Mode wattages at the lowest price.",
     "specs": [
       "4K@60Hz or 2K@120Hz HDMI output",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312E+LPq3WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS4GDVW2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS4GDVW2",
     "description": "This dock's collapsible design is specifically built for gamers on the go, with a solid aluminum chassis geared to withstand travel wear and tear while remaining lightweight and portable, a different design priority than the more permanent desk-oriented docks in this comparison. Its adjustable hinge lets you use the dock as a display stand for a smartphone or tablet as well, adjustable between 45 and 75 degree viewing angles.",
     "specs": [
       "6-port design: HDMI 2.0, 3x USB-A, Ethernet",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417TOIGlZxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CR6FVLJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CR6FVLJG",
     "description": "This dock's dual 5cm diameter fans are specifically larger than the standard 2cm fans typical of competing docks, delivering more airflow to prevent thermal throttling and extend battery lifespan during intense gaming sessions, with a rear switch to disable the fans in cooler environments. 0, Gigabit Ethernet, and 100W PD charging with 40Gbps data transfer.\n\nCompared to the other picks in this comparison, this one specifically includes a sacrificial Type-C adapter designed to absorb wear and tear instead of your handheld's original port, a distinct protective feature. Its listing also specifically discloses Nintendo Switch 1 and 2 compatibility with the caveat that data ports are limited by Nintendo's own manufacturer design.\n\nBest for buyers who want the most active cooling to prevent thermal throttling during intense sessions.",
     "specs": [
       "Dual 5cm cooling fans with rear on/off switch",

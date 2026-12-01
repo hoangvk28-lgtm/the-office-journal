@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EjVOSYMLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A128S24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A128S24",
     "description": "1p/DSCP QoS and IGMP Snooping baked in even though the switch itself is otherwise unmanaged, useful for prioritizing video or voice traffic without a management interface.\n\nIt ships with a 3-year warranty and free technical support, and its metal casing supports both desktop and wall-mount placement. 3X flow control keeps data transfer reliable even on a saturated small network.",
     "specs": [
       "5 Gigabit ports, QoS + IGMP snooping",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JUxKEND6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S98YLHM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S98YLHM",
     "description": "3az energy efficiency as the rest of the GS line, just scaled down to the smallest practical port count.\n\nIt's true zero-configuration hardware with no software or web interface, aimed at buyers who just need to split one Ethernet drop into several without any setup step at all.",
     "specs": [
       "5 Gigabit ports, fanless",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21-Yq6W1ekL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0863M7C1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0863M7C1L",
     "description": "8-ounce switch built purely to split one Ethernet drop into four output ports plus an uplink, with none of the QoS extras of the SG-series.\n\nIt's the cheapest way into TP-Link's Gigabit lineup and small enough to tuck completely out of sight behind a desk or monitor, trading features for size and price.",
     "specs": [
       "5 ports (1 uplink + 4 output)",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WBkBB448L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PJ7XZ7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PJ7XZ7X",
     "description": "The GS305E adds NETGEAR's Easy Smart Managed layer to the standard 5-port Gigabit form factor, offering VLAN configuration, QoS traffic prioritization, port monitoring, and basic network security tools through an intuitive software interface.\n\nIt keeps the same fanless metal housing and desktop/wall-mount flexibility as NETGEAR's unmanaged models while adding just enough management for a small business network without a steep learning curve.",
     "specs": [
       "5 ports, Easy Smart managed",

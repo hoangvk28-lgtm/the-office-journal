@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318AC3HtH0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076DDXB2W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076DDXB2W",
     "description": "Unlike most Meraki listings on Amazon, this MS120-24P bundle includes a 5-year Meraki license, meaning the cloud dashboard, automatic firmware updates, and remote packet capture tools work immediately without a separate licensing purchase.\n\n1X authentication for enterprise-grade access control, positioned as the rare Amazon Meraki listing that's actually plug-and-manage rather than hardware-only.",
     "specs": [
       "24-port PoE+, 5-year license included",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Wti4IpSuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079J6NWX1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079J6NWX1",
     "description": "The MS210-48FP is a 48-port Gigabit PoE switch with 4 Gigabit SFP uplinks and stacking support for up to 8 units at 80Gbps of physical stacking bandwidth, managed entirely through the Meraki cloud dashboard with zero-touch provisioning.\n\nThis listing is hardware only, buyers need an active Meraki license to unlock dashboard management, remote troubleshooting, and per-client usage stats, a licensing requirement that's easy to overlook when comparing sticker prices against unmanaged switches.",
     "specs": [
       "48 Gigabit PoE ports, 740W (FP model)",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316EeYP8ZIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH8NLKLF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH8NLKLF",
     "description": "This renewed MS225-48LP is explicitly listed as unclaimed with no license, meaning the 48-port PoE+ switch's cloud management features are inactive until a buyer purchases and activates a separate Meraki license through Cisco.\n\nBuyers should treat this purely as discounted Meraki hardware, not a functioning managed switch out of the box, and budget for licensing costs before assuming it will work like a plug-and-play PoE switch.",
     "specs": [
       "48-port PoE+ switch hardware",
@@ -176,7 +176,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318AC3HtH0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CB1KKNK8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CB1KKNK8",
     "description": "Like the MS225-48LP renewed listing, this MS120-24P is sold unclaimed with no license attached, a 24-port PoE+ switch that requires a separate Meraki license purchase before its cloud dashboard, VLAN tagging, or PoE monitoring will function.\n\nIt's meaningfully cheaper than the 5-year-licensed MS120-24P bundle, but only makes sense for buyers who already have or plan to buy a Meraki license separately.",
     "specs": [
       "24-port PoE+ switch hardware",
@@ -202,7 +202,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FTBzO5TxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMY2GT1G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMY2GT1G",
     "description": "This Arista switch delivers 32 ports of 40GB QSFP+ connectivity plus 4 x 10GB SFP+ ports, a data-center-class unit with back-to-front airflow designed for hot-aisle/cold-aisle rack environments rather than office use.\n\nRenewed Arista hardware at this scale is aimed squarely at homelab enthusiasts running serious 40G workloads or small businesses repurposing decommissioned data center gear, not typical SMB network buyers.",
     "specs": [
       "32x 40GB QSFP+ + 4x 10GB SFP+, renewed",

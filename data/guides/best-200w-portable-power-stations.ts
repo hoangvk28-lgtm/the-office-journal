@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Eg7EkHYHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLYDTZHZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLYDTZHZ",
     "description": "5 inches, this compact 192Wh (60,000mAh) station handles laptops, switches, smartphones, tablets, mini refrigerators, cameras, and CPAP devices. Three recharge paths (solar not included, wall outlet, or car 12V socket with cable included) give real flexibility for different scenarios.\n\nA dual-white-light LED flashlight offers three brightness levels and three lighting modes (steady, strobe, SOS), useful as both general lighting and a camping lantern. Six device ports span an AC outlet, dual USB, a USB-C port, and dual DC outputs, and an advanced BMS with voltage and temperature control protects against short circuits, overcharging, and overload with a documented over-3000-cycle LiFePO4 battery.",
     "specs": [
       "192Wh, 200W, 4.7 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H27zmeiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8HMDRYZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8HMDRYZ",
     "description": "A 110V AC inverter supports most household AC needs excluding heating appliances over 270W, and pass-through charging is documented as supported.\n\nTwo LED flashlights, one on top with two brightness levels and one on the side with three modes including SOS, add genuine emergency utility. Three recharge methods (wall outlet in 7 hours, car adapter in 9 hours, or an optional solar panel) give real flexibility for a station this compact.",
     "specs": [
       "148Wh, 200W (270W max), 3.3 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a0xhn+KaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1SN5YD8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1SN5YD8",
     "description": "This 146Wh (39,600mAh) station delivers 200W max output for cell phones, iPads, laptops, mini speakers, cameras, drones, fans, lamps, and mini fridges, with seven versatile ports covering dual AC outlets, four USB outlets, and a DC outlet, all limited to devices under 200W total. Pure sine wave AC output delivers cleaner, more stable current than modified sine wave designs, reducing fan noise and crash risk in sensitive electronics.\n\nThree recharge options (wall AC, solar panel not included, or car charger) typically take 5-9 hours to fully recharge, tracked via four built-in mini LED indicators. 71 inch frame with a dedicated carrying handbag, this is built for travel and RV use, backed by CE, FCC, RoHS, UL, and ISO9001 certification plus a 30-day money-back guarantee.",
     "specs": [
       "146Wh, 200W max, 3.0 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jaOhajS1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T48L6CF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T48L6CF",
     "description": "0 USB, and one auto-sensing USB port. 07 lbs with a soft handle, it's easy to store in a backpack or car.\n\nA user-friendly LCD display with separate AC/DC control buttons simplifies operation, clearly showing remaining power and charge status even in low-light camping conditions. 5 hours, car charger in 5 hours, or Flashfish's compatible 60W solar panel sold separately in 5-6 hours) give genuine flexibility, backed by a BMS with voltage control and short-circuit protection plus a 12-month warranty.",
     "specs": [
       "151Wh, 200W, 4.07 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41g+Q1gnCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYLQY3TN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYLQY3TN",
     "description": "6x4x3 inches, positioned for home use, camping, office, and emergency backup. 0 USB, a standard USB port, and dual DC ports.\n\nThree recharge methods (AC adapter included, solar panel 15-24V not included, or car charger) give genuine flexibility, backed by a rated 1500+ cycle lifespan. A 3-level brightness LED flashlight with steady, flashing, and international SOS frequency modes adds real emergency utility, and BMS voltage/temperature control with automatic overheating shutoff protects the internal electronics.",
     "specs": [
       "88Wh, 120W (240W peak), 2.3 lbs",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RqhJSR3sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR",
     "description": "54 lbs, this is pocketable with an ergonomic soft handle. 6Wh LiFePO4 (not NCM) battery include 2 AC sockets (100W), dual USB-C (45W/15W), dual USB-A (18W/15W), and DC5521 ports, with a clear LED display showing status.\n\n5 hours, with AC and DC charging simultaneously supported. Fanless, silent operation with an accidental-touch-proof long-press activation design suits sleeping, working, or camping, backed by a documented 3500+ cycle LiFePO4 battery with 12 layers of BMS safety protection.",
     "specs": [
       "89.6Wh, 100W (200W peak), 2.54 lbs",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P2dHAe-SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPFL1CH3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPFL1CH3",
     "description": "48Wh (140,400mAh) with pure sine wave AC output safely powering virtually any device under 500W, from CPAP machines to mini-fridges and small appliances. 0, a 60W USB-C PD, dual DC ports, a car port, and a wireless charging pad.\n\n5x faster than standard charging. Three recharge paths give real flexibility: solar in 6-9 hours with a 100W+ panel (sold separately), car charging in 7-8 hours, or wall outlet overnight in 6-7 hours, with a documented BMS covering temperature, overvoltage, overcurrent, and short-circuit protection.",
     "specs": [
       "519.48Wh, 500W (1000W peak), 14.1 lbs",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lUtZAkajL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CXN4TZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CXN4TZR",
     "description": "This 256Wh LiFePO4 station delivers 300W continuous power with a 600W peak surge through pure sine wave output, safe for laptops, mini fridges, CPAP machines, and drones. Six output ports include an AC outlet, dual DC5521 ports, a car cigarette lighter port, an 18W USB-A, and a 60W USB-C PD.\n\n3000 charge-discharge cycles document nearly a decade of regular use, backed by 6-layer BMS protection and pass-through charging that lets you charge the station and devices simultaneously. 5 hours, with a built-in MPPT controller optimizing solar efficiency and a 3-level LED light with SOS mode for emergencies.",
     "specs": [
       "256Wh, 300W (600W surge), 6.4 lbs",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Jqy02xExL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN",
     "description": "This is the strongest pick in this guide because it pairs a specific stated noise ceiling, under 40dB, with real cooling capacity, nine fans running stepless speed control up to 2600 RPM for 360 degree airflow. That combination is exactly what a useful silent pad should offer, a documented figure rather than a vague claim, without sacrificing the fan count that actually moves air.\n\n6\"-17\" Laptop Cooler Cooling Pad for one main reason. Specific documented noise figure, not a vague claim. 6\"-17\" Laptop Cooler Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Stepless dial lacks marked presets.",
     "specs": [
       "9 fans, stepless speed to 2600 RPM",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "Three fans are explicitly marketed as ultra-quiet, and while the listing doesn't provide a specific DBA figure, the design intent, fewer fans at a moderate speed rather than a high-count, high-RPM setup, is consistent with lower noise output. A metal mesh surface gives a stable, scratch-resistant platform.\n\nOn the other side, Only 2 height settings.",
     "specs": [
       "3 ultra-quiet fans",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Three 110mm fans run at a fixed, moderate 1200 RPM, which the listing describes as operating quietly, though again without a specific DBA figure. A single USB power draw with no external adapter keeps the design simple, and a pass-through port avoids losing a connection.\n\n6\"-17\" Laptop Cooler Cooling Pad.\n\nOn the other side, Fixed speed with no adjustment.",
     "specs": [
       "3 fans, 1200 RPM",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51uaAp0-YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL7FZ5NV",
     "description": "Five low-noise fans, mixed in size with one small central fan and four larger ones, are marketed as quiet without a specific DBA figure, but the mixed-size approach lets the design use lower individual fan speeds while still moving meaningful air. A switch wheel controls power, and five height settings give real ergonomic range.\n\nThe real tradeoff against that pick: No specific DBA figure stated.\n\nOn the other side, Switch wheel offers less granular control than a stepless dial.",
     "specs": [
       "5 fans, mixed sizing",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51cdB-ugjML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2",
     "description": "Independent control over two 3-fan zones lets you run only the fans you actually need, a practical way to keep noise down without disabling cooling entirely. Marketed as quiet without a specific DBA figure, the independent zone control is a genuine noise-management feature rather than just a marketing word.\n\nOn the other side, Two-zone control requires understanding your laptop's heat pattern to use effectively.",
     "specs": [
       "6 fans, 2 independent 3-fan zones",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51m8DcjqrzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QXJN1RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QXJN1RK",
     "description": "Two fans is the lowest count in this guide, which naturally keeps output and noise both minimal, marketed as ultra-quiet without a stated DBA figure. This is the tradeoff explicitly worth naming, the quietest-feeling design here also has the least cooling ceiling, so it suits light workloads rather than sustained heavy use.\n\nOn the other side, Only 2 height settings.",
     "specs": [
       "2 blue LED fans",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513HSIEL1qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGZSDWFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGZSDWFW",
     "description": "Okllen 3 Pack Stackable Paper Trays is the strongest all-around choice here. Okllen set of 3 stackable bamboo paper trays are a great addition to any workspace. These letter tray are constructed using high-quality bamboo, a sustainable and renewable resource, organizational solution for your workspace, while also providing durability and strength.\n\nAgainst KIRIGEN Wooden Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Okllen set of 3 stackable bamboo paper trays are a great addition to any workspace",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cgJskgm6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083P3NHQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083P3NHQY",
     "description": "KIRIGEN Wooden Letter Tray is a strong alternative worth comparing directly against the top pick. Made from lightweight paulownia wood with visible grain and an oil finish, this single-tier letter tray adds a warm wood look to desks, counters, printer stands, reception areas, and home office spaces.\n\nSet next to Okllen 3 Pack Stackable Paper Trays, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Wooden design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UhURIYUEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6991JX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6991JX5",
     "description": "Yeaqee 4 Pcs Stackable Organizer Tray Wood Desk Organizer is a strong alternative worth comparing directly against the top pick. With 4 trays included in the package, this stackable letter organizer ensures that you have ample storage space to keep your workspace organized and clutter free. The document tray is crafted with quality wood that exudes sophistication and elegance, making it the ideal addition to any workspace.\n\nSet next to Okllen 3 Pack Stackable Paper Trays, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Efficient storage",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bM5s1AmhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQM676DK",
     "description": "Wood Letter Tray is a strong alternative worth comparing directly against the top pick. The letter tray is made of acacia wood, natural material, beautiful color, good sense of touch, it can add modern and texture feeling for your home. 6 inch, please confirm in advance whether the internal dimension of the tray is what you need.\n\nSet next to Okllen 3 Pack Stackable Paper Trays, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Letter tray is made of acacia wood",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kpYGD4sTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZQ6YQF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZQ6YQF9",
     "description": "Mind Reader Paper Tray is the most affordable pick here that still clears the capability floor for this category. The open-ended structure adds modern glamour to your office decor and desk setup. Neatly organize papers, folders, bills, and notebooks within easy reach.\n\nHeld up against Okllen 3 Pack Stackable Paper Trays, both cover the basics equally well, what actually separates them is pair with other mind reader rayon from bamboo items for a sophisticated, unified workspace.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Contemporary design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PdagvlTEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBYHG1R5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBYHG1R5",
     "description": "Snughome Vintage Wood File Organizer Desktop is a strong alternative worth comparing directly against the top pick. Features 4 open storage spaces designed to adjust each shelf based on your desired needs as an option for longer items like books, magazines, mails, letters, larger folders, sticky notes and more. Crafted from particleboard with a rustic finish and streamlined silhouette, it’s well suited to mixing a little minimalist modern style into any space.\n\nAgainst Okllen 3 Pack Stackable Paper Trays, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Mutiple storage spaces",

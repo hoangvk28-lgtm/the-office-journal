@@ -172,7 +172,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 1,864 Amazon ratings",
     "reviews": "1,864 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41YbTChnPVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5G6MDQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5G6MDQ6",
     "description": "4 individually smart-controlled outlets alongside 4 always-on outlets, useful for turning off specific devices without cutting power to everything, like a router you want always powered. Works with Alexa and Google Home.\n\nGenuine mix of individually controlled and always-on outlets. On price, it's actually priced above kasa smart Plug Power Strip KP303, which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "4 individually controlled outlets, 4 always-on",
@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 16,442 Amazon ratings",
     "reviews": "16,442 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EOcD4mKhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083JKSSR5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083JKSSR5",
     "description": "Works with Alexa and Google Home without a separate hub.\n\nOn the other side, No USB-C port.",
     "specs": [
       "3 fully independent smart outlets",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 631 Amazon ratings",
     "reviews": "631 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31XSIHgsrBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C453CLSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C453CLSY",
     "description": "6 individually controlled outlets, more than the 3-outlet alternatives, from an established brand. Includes a USB-C port among 3 total USB ports.\n\nOn the other side, Standby power for smart circuitry persists regardless of switch states.",
     "specs": [
       "6 individually controlled outlets",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 621 Amazon ratings",
     "reviews": "621 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31pcjVZGZoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYGSFFFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYGSFFFW",
     "description": "3 individually controlled smart outlets with broad compatibility across Apple HomeKit, Alexa, and Google Home, useful if your household uses a mix of ecosystems. 18W fast USB-C charging included.\n\nThe real tradeoff against that pick: Fewer outlets than the 6-outlet alternatives.\n\nOn the other side, Standby power still draws for smart circuitry.",
     "specs": [
       "3 individual smart outlets",
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 283 Amazon ratings",
     "reviews": "283 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41R2pqpQJxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5LNYTR7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5LNYTR7",
     "description": "6 individually controlled outlets with Matter compatibility, future-proofing your individual switch control across multiple smart home ecosystems. Energy monitoring lets you see draw per switched outlet.\n\nOn the other side, Standby power for smart circuitry persists regardless.",
     "specs": [
       "6 individually controlled outlets",

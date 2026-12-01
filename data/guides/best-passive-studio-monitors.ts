@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GdMofa9xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01NCUZ32O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01NCUZ32O",
     "description": "Mackie Big Knob Passive Monitor Controller (2x2) is the top pick in this comparison. Choose between two sources and two monitor pairs.\n\nBehringer MONITOR1 Premium Passive Stereo Monitor and Volume Controller is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Mono/mute/dim buttons",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311w3mvs4oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0752XXRQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0752XXRQH",
     "description": "Behringer MONITOR1 Premium Passive Stereo Monitor and Volume Controller is a strong alternative worth comparing directly against the top pick. Premium passive stereo volume controller and attenuator. Active-free circuitry guarantees purest signal path.\n\nLarge volume knob for extremely precise level adjustments, a detail worth checking closely before choosing between this and Mackie Big Knob Passive Monitor Controller (2x2).\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Premium passive stereo volume controller and attenuator",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31k4u3AmsXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076M1528Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076M1528Y",
     "description": "ESI MoCo, Passive Monitor Controller with 2 Stereo I/O is a strong alternative worth comparing directly against the top pick. Moco is a fully passive monitor controller, no external power required. Features a smooth, oversized knob for fast and precise volume adjustment.\n\nMackie Big Knob Passive Monitor Controller (2x2) covers similar ground, though includes two stereo inputs (1/4\" TRS and RCA/1/8\" ts) and two stereo outputs (XLR and 1/4\" TRS/1/8\" ts) for flexible connectivity is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Easy setup",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iVUNjpiWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT16GRZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT16GRZP",
     "description": "StudioMan MV4 Passive Monitor Controller is the most affordable pick here that still clears the capability floor for this category. Equipped with professional 1/4\" unbalanced audio jacks, supports free switching of 2 audio sources input and 4 outputs. Pure passive audio control solution with no external power supply or built-in battery.\n\nMackie Big Knob Passive Monitor Controller (2x2) covers similar ground, though smooth damped volume knob for precise adjustment from 0 to full gain, paired with an independent one-click mute button is what tips the choice one way or the other.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Professional 1/4\" unbalanced audio jacks, supports free",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21AiDOiXlHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TFHNMV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TFHNMV9",
     "description": "SOLUPEAK Stereo RCA Analog Signal Volume Controller HiFi Audio Line Volume is a strong alternative worth comparing directly against the top pick. Hifi RCA analog audio volume controller, allow you adjust sound level directly. Mechanical vol control box, no need power supply.\n\nMackie Big Knob Passive Monitor Controller (2x2) lands in a similar spot overall, but the deciding factor between the two is 2x RCA inputs / 2x RCA outputs.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Hifi RCA analog audio volume controller",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41l77YGTkEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GBW9KQ6G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GBW9KQ6G",
     "description": "Passive Monitor Volume Controller is a strong alternative worth comparing directly against the top pick. Enjoy crystal clear sound with the shielded design of this passive volume controller, eliminating sound distortion and preventing sound dropouts for a superior listening experience. Crafted with accuracy from metal materials, the all metal casing of this passive volume controller features gold plated interfaces for interference resistant, rustproof, and long lasting durability.\n\nMackie Big Knob Passive Monitor Controller (2x2) lands in a similar spot overall, but the deciding factor between the two is features balanced XLR/TRS input jacks and XLR output.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Clear sound output",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416E2QwcetL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N9QNWRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N9QNWRY",
     "description": "Mackie Big Knob Series is the priciest pick in this lineup. Flexible 2x2 USB recording interface with high-resolution 192khz / 24-bit recording and playback, two boutique-quality onyx mic preamps and phantom power for condenser microphones. Professional source and monitor selection to choose between 3 sources and 2 monitor pairs with classic big knob volume control.\n\nThe gap between this and Mackie Big Knob Passive Monitor Controller (2x2) isn't in the essentials, it shows up in comprehensive feature set for professional studios with flexible source connections including convenient 1/8” input for your smartphone and dual headphone outs with independent level control.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Flexible 2x2 USB recording interface with high-resolution",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31a-cxqPHkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSZXX9NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSZXX9NV",
     "description": "StudioMan M04 Passive Monitor Controller is a strong alternative worth comparing directly against the top pick. Equipped with professional 1/4\" unbalanced audio jacks, supports free switching of 2 audio sources input and 4 outputs. Pure passive audio control solution with no external power supply or built-in battery.\n\nSmooth damped volume knob for precise adjustment from 0 to full gain, paired with an independent one-click mute button, a detail worth checking closely before choosing between this and Mackie Big Knob Passive Monitor Controller (2x2).\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Professional 1/4\" unbalanced audio jacks, supports free",

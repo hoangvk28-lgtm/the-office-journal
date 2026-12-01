@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zTaS5XU2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X4V1SVN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X4V1SVN",
     "description": "MaxGear Desktop Document Holder is our overall pick in this lineup. Keeps documents upright and at eye level, making it easier to read, type, or copy text. Built with non-slip pads at the base to keep the document holder stable on your desk.\n\nSaunders Recycled Aluminum Snapak Form Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Hands-free reading and typing",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CXXvzMewL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HV11E?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HV11E",
     "description": "Saunders Recycled Aluminum Snapak Form Holder is a strong alternative worth comparing directly against the top pick. The side-opening book-style cover shields patient charts and citations from view the moment you close it, helping nurses and officers keep sensitive paperwork confidential during rounds or roadside stops. Made in the usa from recycled aluminum, the rigid shell resists dents and warping better than plastic holders, so it survives being tossed in a nursing bag, cruiser, or truck cab shift after shift.\n\nAgainst MaxGear Desktop Document Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Instant privacy when you need",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Po7KomOpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NVK1VW7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NVK1VW7",
     "description": "Hanghs Desktop Document Holder/Paper Stand/Clipboard for Sheet is a strong alternative worth comparing directly against the top pick. Helps to bookmark where you left off and pinch the document. E sheet music, cook book, documents, ipads, laptops, etc under all circumstances.\n\nSide by side with MaxGear Desktop Document Holder, the real difference worth noting is classy, simple but elegant design.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "A highlighting side clip",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lMoEjjiXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KBQCJBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KBQCJBX",
     "description": "ROCOFF Metal Clipboard is a strong alternative worth comparing directly against the top pick. This aluminum foldable clipboard is made of durable and solid aluminum with the characteristics of water resistant, stainless, high hardness. This metal clipboard dealt with matte-finished anodized which provides a smooth and flat writing experience for the user, and the corners of this clipboard are rounded and smooth.\n\nThe gap between this and MaxGear Desktop Document Holder isn't in the essentials, it shows up in the clip is featured with sturdy, three coils, steel spring mechanism.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Sturdy & durable clipboard",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b7mvuFu-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GS7SNCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GS7SNCG",
     "description": "Amazon Basics Metal Clipboard with 2 Storage Compartments is a strong alternative worth comparing directly against the top pick. Durable aluminum clipboard with 2 interior storage compartments for on-the-go professionals who need organized document access. 5 x 11 inches; self-closing latch keeps contents secure.\n\nWeighing this against MaxGear Desktop Document Holder, wipes clean easily to maintain appearance and functionality ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Metal clipboard",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gJ-7BkXUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F71XRF2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F71XRF2",
     "description": "ZCZN Recycled Aluminum Storage Clipboard is a strong alternative worth comparing directly against the top pick. The clipboard shell is made of high quality recycled aluminum. Stylish design, occupy a small space, you can easily put a backpack, large wallet, briefcase or other small space.\n\nWeighing this against MaxGear Desktop Document Holder, smooth, unobstructed surface, smooth writing, and large clasps to prevent file loss ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Durable material",

@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6,039",
     "imageUrl": "https://m.media-amazon.com/images/I/41zup4v0gaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYST53T6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYST53T6",
     "description": "On price, it's actually priced above AMIR Digital Alarm Clock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Wooden body is slightly larger than the most minimal picks.",
     "specs": [
       "Digital display, large numbers"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "11,246",
     "imageUrl": "https://m.media-amazon.com/images/I/31lCkRe812L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093FJ45JJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093FJ45JJ",
     "description": "On the other side, Noticeably lower rating than the other picks, check current reviews for specific complaints.",
     "specs": [
       "LED digital display",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "274",
     "imageUrl": "https://m.media-amazon.com/images/I/41RTGQppK1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCYBV2WX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCYBV2WX",
     "description": "Not strictly digital, an analog dial, but included as the honest compact/quiet alternative for buyers who assumed \"digital\" but would actually prefer a silent analog face at this small size.\n\nOn the other side, Analog, not digital, verify this matches what you're picturing.",
     "specs": [
       "4 inch analog dial",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "68",
     "imageUrl": "https://m.media-amazon.com/images/I/41D7sGB-aQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCFGS5QJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCFGS5QJ",
     "description": "At 3.5 inches this is the smallest true footprint in this comparison, battery-powered, at a strong rating despite the smaller review base.\n\nRanked just behind JALL Analog Alarm Clock, it's priced lower than JALL Analog Alarm Clock. The real tradeoff against that pick: Smaller review base than the top picks. In exchange, it offers this instead: Smallest footprint in this comparison. That's the swap that decides whether this pick or the one above it is the better fit for a given buyer.\n\nWorth knowing before you decide: Strong rating despite smaller review base. On the other side, Smaller review base than the top picks. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "3.5 inch, battery-powered"
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,643",
     "imageUrl": "https://m.media-amazon.com/images/I/41HXEjNzdTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DJ5TYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DJ5TYP",
     "description": "5 Inch Small Desk Battery Clock.\n\nOn the other side, Mirror finish may not suit every desk aesthetic.",
     "specs": [
       "Slim mirror-surface design"

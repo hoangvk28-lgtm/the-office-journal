@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K0w8BPrbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F18TC7QL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F18TC7QL",
     "description": "5mm deep into aluminum in a single pass, a specific capability figure rather than a vague metal-cutting claim. All-metal construction includes dual linear rails on X and 10mm/12mm polished rods on Z and Y.\n\nThe enclosed mold materials and reinforced X-axis backplate are built specifically for stability under that cutting load. A Φ65mm spindle holder plus Φ52mm adapter cover spindle and laser swaps, and it's also compatible with Φ69mm brackets for further upgrades.",
     "specs": [
       "710W spindle, 6500-30000 RPM, 7.3 Nm torque",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HN7RIek0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSRVWDSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSRVWDSL",
     "description": "05mm are documented figures for a machine positioned as light-duty rather than industrial. 5kW spindle kit using the same 65mm mount, a real upgrade path rather than a dead end.\n\nMGN-15 dual linear guides and T8 lead screws on every axis handle metal cutting loads, and a 650mN·m stepper motor (versus 420mN·m on common NEMA17 units) specifically targets metal machining capability. 3a firmware on the ESP32 board supports 4th-axis rotation and closed-loop stepper upgrades.",
     "specs": [
       "±0.01mm repeatability, ±0.05mm on 6061 aluminum",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51r2nM8HY9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4MDB99Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4MDB99Q",
     "description": "05mm accuracy figure rather than a vague precision claim. Max movement speed reaches 5000mm/min.\n\nThe 800W spindle runs 6,000 to 30,000 RPM across six speed settings with constant torque control, and the all-metal frame is built for solid wood through metal and acrylic. It ships fully assembled with wiring pre-connected, needing only the Z-axis module installed before first use.",
     "specs": [
       "±0.05mm accuracy, 5000mm/min max speed",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eu4kiynCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKSJJS34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKSJJS34",
     "description": "A reinforced hybrid spoilboard with a center aluminum support bar is the specific fix here for bed sag, a common failure point on cheaper 4040-class machines that lets cutting depth drift across a larger project. Dual 16mm steel tubes per axis plus lead-screw drives back that up with a rigid motion system.\n\nThe 435 x 400 x 80mm work area gives real room for signs and reliefs, and pre-assembled modules get it built in about 15 minutes. The Z-axis carriage supports both 65mm and 69mm spindle mounts, so upgrading later doesn't mean replacing the carriage.",
     "specs": [
       "435 x 400 x 80mm work area",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51THjuQNEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHM481NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHM481NS",
     "description": "An 80mm Z-axis height paired with the 500W spindle and upgraded HGH15 linear guide on the X-axis specifically targets metal engraving on brass, copper, and 6061 aluminum, an upgrade from the base 3018 Pro Max's Z-axis stability issues. 2040 X-axis and 4040 Y-axis profiles back that up structurally.\n\nA one-piece machined aluminum platform with an integrated measurement scale helps with material positioning, and two T-track mini hold-down clamps are included standard. An integrated switching power supply design cuts wiring time during setup versus a separate power box.",
     "specs": [
       "80mm Z-axis height, 500W spindle",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fZipzDhAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LJ66BW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LJ66BW",
     "description": "1 in work area, with automatic tool changing that swaps bits in about 10 seconds instead of stopping the job to swap manually. Auto probing and surface leveling calibrate the workpiece before each cut, which matters more than raw spindle speed on uneven stock.\n\n0002 in are real, documented figures rather than a vague accuracy claim. Makera's own CAM software runs on Mac and Windows, and the controller also works across IOS, Android, and Linux, with Fusion 360 and VCarve Pro support for anyone who outgrows the bundled app.",
     "specs": [
       "11.8 x 7.9 x 5.1 in work area, enclosed",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O57KT7Z8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC144Y7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC144Y7Q",
     "description": "9 in rotary work area for true simultaneous 4-axis machining, not just an indexed add-on. The same quick tool changer and auto probing carry over from the base Carvera Air.\n\n01mm, and the included PCB fabrication pack means it's ready for circuit board milling out of the box rather than needing a separate accessory order later.",
     "specs": [
       "4th axis: 3.6in dia x 7.9in rotary work area",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GKkLa3pqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZTYGGTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZTYGGTJ",
     "description": "An all-aluminum frame with a linear rail Z-axis is a meaningful step up in rigidity from the plain rod-and-bearing Z-axis common on entry routers at this price. The dust-resistant controller box keeps the emergency stop and home buttons accessible without extra debris exposure.\n\nTwo spindle clamps (52mm and 65mm) cover the stock 60W and optional 300W spindle, and pre-wired, pre-assembled main parts get it running in 10 to 15 minutes. 36 in work area is expandable with an optional Y-axis extension kit.",
     "specs": [
       "15.75 x 15.75 x 2.36in work area",

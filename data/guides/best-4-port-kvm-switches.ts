@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+oSuyEu7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWNDX4VL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWNDX4VL",
     "description": "Purpose-built for four computers sharing one monitor, its explicit 3 USB ports give reasonable peripheral switching capability across whichever computer is active.\n\nPurpose-built for the genuine four-computer use case. On price, it comes in below 2 Monitors 4 Computers KVM Switch Laptop and Desktop 4 Port Hybrid USB-C Docking & Dual Display, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No multi-monitor support.",
     "specs": [
       "4 computers, 1 monitor",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/5157r3C3OmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZCW9NF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZCW9NF",
     "description": "A more ambitious switch supporting four computers across two synchronized monitors, appropriate for buyers wanting more than a single shared display.\n\n0 KVM Switch HDMI 4K@60Hz for 4 Computers Share 1 Monitor.\n\nOn the other side, Verify EDID emulation behavior specifically for four-source dual-monitor synchronization.",
     "specs": [
       "4 computers, 2 monitors",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EdJsfqo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R",
     "description": "Included as a reference point for buyers reconsidering whether they truly need four ports versus a simpler two-port switch for their most frequently used computers.\n\nOn the other side, No expansion beyond two ports.",
     "specs": [
       "2 computers, 1 monitor",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ",
     "description": "Another two-port reference option for buyers who realize their actual daily workflow only needs two switchable sources despite owning four computers.\n\n0 HDMI KVM Switch 1 Monitors 2 Computers 4K60Hz KVM Switches 2 Ports for 2 PC 1 Monitor. The real tradeoff against that pick: Only supports two computers, not four.\n\n0 ports for reasonable peripheral switching. On the other side, No expansion beyond two ports.",
     "specs": [
       "2 computers, 1 monitor",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/5157r3C3OmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZCW9NF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZCW9NF",
     "description": "Listed again here as the strongest genuine four-port, dual-monitor option in this guide for buyers with a demanding mix of laptops and desktops needing full switching capability.\n\n0 KVM Switch 2 Port HDMI.\n\nOn the other side, Verify EDID emulation behavior specifically for four-source dual-monitor synchronization.",
     "specs": [
       "4 computers, 2 monitors",

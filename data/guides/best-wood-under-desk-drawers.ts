@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VNov-Q7EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GK9N4RZ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GK9N4RZ5",
     "description": "Gaxomo Under Desk Drawer is the top pick in this comparison. Slides--built with high-quality ball bearing sliding tracks, this under-desk drawer glides effortlessly and stands up to tens of thousands of opening and closing cycles. & Integrated handle--the drawer front features a solid walnut wood panel that adds a premium, professional look to any workspace.\n\nThe gap between this and Under Desk Drawer Storage Organizer isn't in the essentials, it shows up in no complex setup required.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Slides--built with high-quality ball bearing sliding tracks",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417KyAioTKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZQKJY5D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZQKJY5D",
     "description": "Under Desk Drawer Storage Organizer is a strong alternative worth comparing directly against the top pick. Our hanging slide drawers glide effortlessly on quiet and smooth slide rails, allowing you to easily slide drawers in and out for everyday use, helping you maintain a neat and professional workspace. These under desk drawer organizers are larger than most standard drawers, providing plenty of room for numerous office supplies.\n\nGaxomo Under Desk Drawer covers similar ground, though our slide hideaway under desk drawers are made of high quality solid wood with smooth gliding rails is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Hanging slide drawers glide effortlessly on quiet and smooth slide rails",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ii9VHI6IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKR64ZG3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKR64ZG3",
     "description": "Solid Walnut Wood Under Desk Drawer Attachment is a strong alternative worth comparing directly against the top pick. Our drawer is made from durable walnut wood, known for its strength and design. 5”h, this under-desk drawer features two compartments.\n\nOur desk drawers come with (x4) 1” screws for quick installation under desks up to 1” thick, which is the main thing that distinguishes this pick from Gaxomo Under Desk Drawer.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Under desk storage drawer",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aoyw2pwfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXTJD7RK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXTJD7RK",
     "description": "Under Desk Bamboo Drawer with U-Shaped Hollow Panel to Pull Out is a strong alternative worth comparing directly against the top pick. This drawer provides an extra storage space for office supplies, writing utensils, electronic devices, and other items. The metal brackets is made of high-quality cold-rolled steel, which is strong and durable.\n\nAgainst Gaxomo Under Desk Drawer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Adjustable storage space",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lJ5FxnbFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMX98YW2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMX98YW2",
     "description": "Solid Oak Wood Under Desk Drawer Attachment is the priciest pick in this lineup. Our drawer is made from durable ash wood, known for its strength and design. Made of solid ash wood face and sides, high-quality metal brackets, our desk storage supports up to 20 lbs of evenly distributed weight.\n\nGaxomo Under Desk Drawer lands in a similar spot overall, but the deciding factor between the two is our desk drawers come with (x4) 1” screws for quick installation under desks up to 1” thick.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Under desk storage drawer",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yyXVz2ipL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WT6LS79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WT6LS79",
     "description": "UPLIFT DESK Bamboo Under Desk Drawer, Desktop Storage with 17 lb Capacity is a strong alternative worth comparing directly against the top pick. Crafted from durable bamboo, this under desk drawer organizer provides sturdy and practical storage beneath your workspace. Built specifically for sit-stand setups, this under desk storage drawer installs without interfering with frame movement.\n\nSet next to Gaxomo Under Desk Drawer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Natural solid bamboo",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31oSqtayeEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVHVLCX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVHVLCX",
     "description": "Leadigol Under Desk Drawer Wood is a low-cost pick that doesn't skip the essentials. As a hidden storage drawer, it does not occupy any desktop space and effectively expands your storage space. Our drawers have handles to easy pull out and in.\n\nAgainst Gaxomo Under Desk Drawer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Space saver",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Njr4eNEkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093BR4GKZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093BR4GKZ",
     "description": "HOOBRO 3-Drawer File Cabinet is a strong alternative worth comparing directly against the top pick. 6\"h, the 3-drawer storage office cabinet with industrial-style look that can be the little extra you needed in your office space. This file cabinet organizer has 3 spacious drawers.\n\nAgainst Gaxomo Under Desk Drawer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Space-saving and versatile",

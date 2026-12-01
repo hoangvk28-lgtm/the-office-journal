@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW",
     "description": "Computer Privacy Screen Filter for 24 Inch 16:9 Aspect Ratio Monitor is the top pick in this comparison. If the visible area of your display has the following dimension: width x height (exclude frame/arrow 1 to 3 mm errors): 20 15/16\" x 11 13/16\" (532 mm x 299 mm), then this filter is good for you. Not block visibility directly behind you, regardless of distance.\n\nSet it next to Computer Privacy Screen Filter for 27 Inch 16:9 Aspect Ratio Monitor and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: it's a reversible privacy screen filter, giving you the flexibility to choose glossy or matte finish.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "If the visible area of your display has the following dimension:",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZL9YCLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZL9YCLY",
     "description": "Computer Privacy Screen Filter for 27 Inch 16:9 Aspect Ratio Monitor is a strong alternative worth comparing directly against the top pick. If the visible area of your display has the following dimension: width x height (exclude frame/arrow 1 to 3 mm errors): 23 9/16\" x 13 1/4\" (598 mm x 337 mm), then this filter is good for you. Not block visibility directly behind you, regardless of distance.\n\nSet it next to Computer Privacy Screen Filter for 24 Inch 16:9 Aspect Ratio Monitor and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: it's a reversible privacy screen filter, giving you the flexibility to choose glossy or matte finish.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "If the visible area of your display has the following dimension:",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JfBJ04jjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJBHHGPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJBHHGPG",
     "description": "Magicmoon 2-Pack 24 Inch Computer Privacy Screen Filter for 16:9 Monitor is a strong alternative worth comparing directly against the top pick. Magicmoon brand filter only for 24 inch -diagonally measured - widescreen monitor - aspect ratio 16:9 - filter size: width: 20 15/16\", 11 13/16\" (531mm x 298mm). The computer privacy filter makes the screen appear dark when looking at it from an angle (the angle is about 30 to 60 degree), but bright when looking directly at it.\n\nAgainst Computer Privacy Screen Filter for 24 Inch 16:9 Aspect Ratio Monitor, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: great for maintaining screen privacy in open work spaces.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Magicmoon brand filter only for 24 inch -diagonally measured -",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410NNUupR0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC1BHWP6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC1BHWP6",
     "description": "6 Inch 16:9 is a strong alternative worth comparing directly against the top pick. Easy-peasy installation and enchanting magnetism: get ready to be wowed by the pys detachable laptop privacy screen, it practically pops onto your screen like magic!\n\nIt sits close to Computer Privacy Screen Filter for 24 Inch 16:9 Aspect Ratio Monitor on paper, so the real decision comes down to a specific detail rather than a big capability gap: banish glare, embrace comfort: introducing the pys magnetic privacy screen, your passport to a glare-free universe.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Not optimized for touchscreens.]",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q9gFWaewL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXDGV89Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXDGV89Z",
     "description": "[2-Pack] 24 Inch Computer Privacy Screen 16:9 Aspect Ratio Widescreen Monitor is the priciest pick in this lineup. 6mm), 20 15/16\" (532mm), 11 13/16\" (299mm). Syhauifei 24 inch privacy screen adopts upgraded micro-louver optical tech with ±26° strict viewing angle limit.\n\nIt sits close to Computer Privacy Screen Filter for 24 Inch 16:9 Aspect Ratio Monitor on paper, so the real decision comes down to a specific detail rather than a big capability gap: 24 inch monitor privacy screen comes with 2 simple mounting methods (fits bezel & bezel-less monitors).\n\nThis fits best if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "24\" (609.6mm), 20 15/16\" (532mm), 11 13/16\" (299mm)",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dauneEHqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVRHCMM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVRHCMM1",
     "description": "Vxaop [2-Pack] 27 Inch Computer Privacy Screen Filter (16:9 Aspect Ratio) is a strong alternative worth comparing directly against the top pick. 60° privacy protection, restricts the viewing angle to 60° to help prevent coworkers or bystanders from viewing sensitive information in offices and public spaces. Anti-glare matte coating, eliminates distracting reflections and glare from overhead lights or sunlight while maintaining crisp, clear screen visibility.\n\nSet it next to Computer Privacy Screen Filter for 24 Inch 16:9 Aspect Ratio Monitor and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: 95% blue light reduction‌, advanced filter technology helps reduce blue light exposure to minimize eye strain and visual fatigue during extended computer use.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "60° privacy protection, restricts the viewing angle to 60° to",
@@ -362,7 +362,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RhurG26LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMVMMCMD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMVMMCMD",
     "description": "[2 Pack] Computer Privacy Screen 27 Inch for 16:9 Widescreen Monitor is a strong alternative worth comparing directly against the top pick. Protescreen 27 inch privacy screen filter after 200 times updates,use revolutionary micro-louver technology. You can get 2pcs 27 inch computer monitor privacy screen filter for a better price!\n\nSet it next to Computer Privacy Screen Filter for 24 Inch 16:9 Aspect Ratio Monitor and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: our privacy screen protector for computer 27 inch monitor protects your eyes by blocking 95% of reflected light.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Protescreen 27 inch privacy screen filter after 200 times updates",

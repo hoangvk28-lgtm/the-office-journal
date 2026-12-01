@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aNG9422hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTLBXMXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTLBXMXJ",
     "description": "Swingline Stapler is the top pick in this comparison. Stapler fastens up to 20 sheets of paper. Premium metal construction with textured powder coat finish that stands up to daily wear and tear.\n\nThe gap between this and deli Stapler, 45 Sheet Capacity, Pink isn't in the essentials, it shows up in stapler swings open to tack documents to a vertical surface.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Small but mighty",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qXLI9Kj3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK1B1YSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK1B1YSG",
     "description": "Deli Stapler, 45 Sheet Capacity, Pink is a strong alternative worth comparing directly against the top pick. 40 Sheet capacity-stapler holds up to 120 staples and offers a 40-sheet stapling capacity. Flat clinch design-flat clinch design for flatter and neater paper stacks.\n\nWeighing this against Swingline Stapler, just press the button, quick popping out loading chamber makes reloading more convenient ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "40 Sheet capacity-stapler holds up to 120 staples and offers a 40-sheet stapling capacity",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416Ak1YKHbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNRH4FVF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNRH4FVF",
     "description": "M& G Small Stapler with Staples & Remover is a strong alternative worth comparing directly against the top pick. Includes a 50-staple strip and a staple remover, so you can start stapling the moment it arrives - no extra purchase, no waiting. Rotate the anvil to switch between permanent stapling (secure hold) and temporary pinning (easy to remove, ideal for drafts and reworks).\n\nSide by side with Swingline Stapler, the real difference worth noting is a soft tpe foot grips your desk and keeps the stapler put while you press.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Ready to use out of the box",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m-TGi4kbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2MYYP3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2MYYP3V",
     "description": "Pink Office Stapler is a strong alternative worth comparing directly against the top pick. This cute stapler set of pink office desk accessories can meet your daily work and study needs. Our staplers for desk can flip the anvil for temporary pinning, and open the stapler to nail the paper onto the bulletin board.\n\nAgainst Swingline Stapler, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Value package",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CF8EvQ7iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ",
     "description": "Bostitch Office Heavy Duty Stapler is the top-tier pick in this comparison. No-jam technology eliminates frustrating staple jams. Opens 180 degrees for tacking or crafting use.\n\nSwingline Stapler lands in a similar spot overall, but the deciding factor between the two is flat clinch design for flatter and neater paper stacks.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "No-jam technology eliminates frustrating staple jams",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e4oXwjxDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008DQY89M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008DQY89M",
     "description": "Swingline Tot Mini Stapler is the best-value option in this roundup, priced lowest without a real capability gap.\n\nSet next to Swingline Stapler, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Classic mini stapler",

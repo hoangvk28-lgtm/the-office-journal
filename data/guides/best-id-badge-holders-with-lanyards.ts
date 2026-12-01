@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UpXddA+XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYD9VRXR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYD9VRXR",
     "description": "4x3 Name Tags Badge Holder with Lanyard 50 Pack Waterproof Horizontal ID Badge is the strongest all-around choice here. 5 inches hanging on the body. 2 inches; fits 3x4 inch nametag.\n\n100 Sets Lanyards for ID Badges and Vertical Name Badge ID Card Holders is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Lanyards length",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516+bZMT05L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2LNVH6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2LNVH6N",
     "description": "100 Sets Lanyards for ID Badges and Vertical Name Badge ID Card Holders is a strong alternative worth comparing directly against the top pick. Each lanyard for id badges measures 18 inch/ 45cm long in length. Each neck lanyard has a sturdy steel swivel hook that is easy to attach, and can be rotated 360 degrees.\n\nWeighing this against 4x3 Name Tags Badge Holder with Lanyard 50 Pack Waterproof Horizontal ID Badge, these id badge holder are well suited to factory workers, students, and office workers ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Common size",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KnElqAkJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGZ3H183?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGZ3H183",
     "description": "2 Pack Lanyards with ID Badge Holders is a strong alternative worth comparing directly against the top pick. The smooth pull reel extends for easy scanning so you don’t need to take off the lanyard every time you use your ship card. Clear PVC card sleeve keeps your id key card or cash safe from splashes rain and spills on deck or at the pool.\n\n4x3 Name Tags Badge Holder with Lanyard 50 Pack Waterproof Horizontal ID Badge is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "2 Pack value set",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZogRMHSpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7G12YMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7G12YMQ",
     "description": "Retractable ID Badge Holder with Breakaway Lanyard, Heavy Duty Badge is a strong alternative worth comparing directly against the top pick. Includs lanyard, carabiner badge reels and hard badge covers. 3\"h, just press the back and slide it lightly up to open it easily;it holds one or two credit cards together;it works for scanning, you can see identification clearly from it.\n\nSet next to 4x3 Name Tags Badge Holder with Lanyard 50 Pack Waterproof Horizontal ID Badge, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Includs lanyard, carabiner badge reels and hard badge covers",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kbObE2aUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B368PRPT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B368PRPT",
     "description": "100Pcs Black Lanyards for ID Badges with Name Tags Badge ID Card Holders is a strong alternative worth comparing directly against the top pick. Includes 100 clear id card holders and 100 flat neck lanyards in assorted bright colors. The flat lanyard measures approximately18 inches in length.\n\n4x3 Name Tags Badge Holder with Lanyard 50 Pack Waterproof Horizontal ID Badge is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Complete value pack",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51sJNCuYtaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLHX4YGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLHX4YGT",
     "description": "Koorito 3 Pack Clear ID Badge Holder with Lanyard is a low-cost pick that doesn't skip the essentials. 54 inches, fit for id card, credit card, office id name tags, bus card and etc. Name tag badge holder is easy to use and can be easily opened and closed with an excellent resealable zipper closure.\n\nSet next to 4x3 Name Tags Badge Holder with Lanyard 50 Pack Waterproof Horizontal ID Badge, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "17.3 Inches, inner size of clear id badge holder: 2.36×3.54 inches",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RuPX4PQcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL",
     "description": "Dig into the spec sheet and ATOMSTACK 20W Laser Engraver holds up. Powerful & precise」the atomstack a20 pro v2 laser engraver features an advanced, independently developed motherboard for enhanced power, intelligence, and stability. Easy assembly & safety」the atomstack a20 pro v2 features an integrated linear guide motion structure for quick assembly and high precision, extending the machine's lifespan.\n\nOn top of that, Easy to use」support for multifunctional human-computer interaction via type-c or USB stick enhances versatility. Exceptional service」with a lifespan of up to 10000 hours and low maintenance costs, the atomstack a20 pro v2 is backed by 24/7 customer service and lifetime technical support. A strong contender once you look past the headline spec.",
     "specs": [
       "Powerful & precise」the atomstack a20 pro v2 laser engraver features",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mfoxuHiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7VT6ZZD",
     "description": "Longer RAY5 20W Laser Engraver doesn't just check boxes. Longer ray5 20w laser engraver enables faster and more efficient engraving and cutting tasks, saving customers time and costs. 1mm compressed beam laser head and precise rails.\n\n5-inch color touch screen, allowing customers to conveniently monitor engraving progress, adjust engraving speed, and execute other operations. The laser engraving machine is suitable for a wide range of materials such as cutting 25mm wood and 35mm acrylic, cutting 0. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Longer ray5 20w laser engraver enables faster and more efficient engraving",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TrSLJvUNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6LNZR5P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6LNZR5P",
     "description": "5w optical power, forming uniform rectangular tiny spot to deliver clear carving texture. As a practical offline laser engraver, this wood engraving machine supports 3 flexible operation ways, wi-fi wireless transmission, USB wired connection and 4gb TF card offline carving.",
     "specs": [
       "Twotrees tts-20 max desktop laser engraver adopts 450±5nm blue diode laser",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yypbcXsyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2F9BDGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2F9BDGR",
     "description": "Acmer S2 20W Laser Engraver doesn't just check boxes. Equipped with a true 20w (20000mw) diode laser module at 455±5nm, this engraver delivers strong cutting and engraving performance on wood, acrylic, leather, paper, bamboo, pcb board, ceramic, and more. 01mm, this high-precision laser engraver produces clean lines, sharp details, and smooth gradients.\n\nIt doesn't stop there either. Includes a 25l/min air assist pump to reduce burn marks and improve cutting edge quality. Includes a 25l/min air assist pump to reduce burn marks and improve cutting edge quality. That combination alone makes it worth a second look.",
     "specs": [
       "True 20w (20000mw) diode laser module at 455±5nm, this engraver delivers",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51cPLxcKWzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6Z4T5MG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6Z4T5MG",
     "description": "Gluwphy Laser Engraver Machine 20000mW(20W) Enclosed Diode Laser Cutter doesn't just check boxes. The laser engraver machine combines laser engraving and laser cutting in one. The gluwphy engraver has a precise auto focus feature.\n\nOn top of that, The gluwphy aim laser engraving and cutting machine is equipped with intelligent air assists. The enclosed laser engraver meets class 1 laser device safety requirements. A strong contender once you look past the headline spec.",
     "specs": [
       "Laser engraver machine combines laser engraving and laser cutting in one",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5151NDDbY4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVDZXVFG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVDZXVFG",
     "description": "ATOMSTACK 20W A20 PRO V2 Laser Engraver doesn't just check boxes. With a blistering engraving speed of up to 400mm/s (24,000mm/min), this machine slashes processing times by 50% compared to standard models. Featuring an integrated linear guide motion system and an aluminum alloy modular frame, the a20 pro v2 ensures smooth laser movement and extended machine lifespan.\n\n1° precision: this all-in-one system combines roller, chuck, sphere, and ring modules to cover 95% of cylindrical engraving needs, from delicate 12mm rings to massive 200mm tumblers and wine glasses. Engineered to deliver a high-velocity 60l/min airflow, this pump effectively removes smoke and lowers surface temperatures to prevent charring and wood discoloration for smooth, professional edges. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Blistering engraving speed of up to 400mm/s (24,000mm/min), this machine slashes",

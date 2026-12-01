@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xmdHxlzYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGN6MTG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGN6MTG2",
     "description": "This cabinet's charging station includes two power outlets, one USB port, and one Type-C charging port, the most diverse charging port selection in this comparison, letting you quickly charge a printer, scanner, smartphone, and tablet simultaneously. Its 3 differently sized drawers include two bottom file drawers for letter or A4 documents and a small drawer for office essentials.\n\nIts pull-out shelf is specifically designed for easy access and can hold a printer or other devices, while open shelves store books or display decorative items, and the spacious countertop supports printers, scanners, and other equipment. Its modern vertical slat design in a distinctive black walnut finish adds depth, texture, and elegance suited to contemporary or Scandinavian-style interiors.\n\nBest for buyers who want the most diverse charging port selection combined with a genuine pull-out equipment shelf.",
     "specs": [
       "3 drawers, 2 outlets + USB + Type-C ports",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JJR5hDrKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGZ2Z1R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGZ2Z1R",
     "description": "This is the identical Perledesign design in a white finish rather than black walnut, offering the same charging station with two power outlets, one USB port, and one Type-C charging port at a slightly lower price. Its 3 differently sized drawers and pull-out shelf function identically to the black walnut variant.\n\nIts modern vertical slat design in white delivers the same depth, texture, and elegance but in a lighter color palette, better suited to brighter, more minimalist room aesthetics than the darker black walnut finish.\n\nBest for buyers who want the identical feature set as the black walnut Perledesign pick but prefer a lighter white finish.",
     "specs": [
       "3 drawers, 2 outlets + USB + Type-C ports",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QwjEx4+ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZQPQQSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZQPQQSH",
     "description": "For buyers who prioritize security and mechanical safety over charging features, this cabinet's built-in interlock system specifically prevents all drawers from opening simultaneously, maintaining a stable center of gravity that the wood-construction picks in this comparison don't offer. Its folding key lock is convenient to carry, and ball-bearing full suspension drawers open and close easily and quietly.\n\nIts deep, spacious 40 by 36 by 16 inch drawers accommodate A4, letter, or legal-size hanging file folders, and thick, high-strength cold-rolled all-steel material with powder-coated construction resists corrosion and rust for long-term use.\n\nBest for buyers who want genuine lock security and mechanical tip-prevention rather than charging features.",
     "specs": [
       "3 drawers, 40x36x16 in, interlock safety system",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zntOixwpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GW3TFNVQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GW3TFNVQ",
     "description": "At the lowest price in this comparison, this cabinet still offers 4 sockets and 2 USB ports powering up to 6 devices, plus 4 total drawers, more than the 3-drawer Perledesign or Letaya picks. Its flexible hanging rods accommodate multiple file size combinations, and the 33 inch desktop runs 2 machines simultaneously.\n\nCompared to the pricier Perledesign picks, it trades a pull-out shelf and Type-C charging port for a larger drawer count and lower price, while maintaining the same farmhouse-inspired styling appeal.\n\nBest for buyers who want the most drawers and solid charging capability at the lowest price in this comparison.",
     "specs": [
       "4 drawers, 4 outlets + 2 USB ports (6 devices)",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314wKKUiIfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6GVLFR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6GVLFR3",
     "description": ", This industrial barcode printer supports both thermal transfer thermal printing methods, giving you the flexibility to choose the right media for your application.\n\nAgainst Honeywell PC45D Desktop Direct Thermal Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Industrial-grade print speed & precision",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nGW4eN6YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H958ZQGC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H958ZQGC",
     "description": "Honeywell PC45D Desktop Direct Thermal Printer is a strong alternative worth comparing directly against the top pick. 5-inch color touchscreen, USB connectivity, ethernet, and a us power cord. Prints clear barcodes, shipping labels, inventory labels, receipts, tags, and product identification labels at speeds from 2 to 8 inches per second.\n\nProduces labels on compatible heat-sensitive media without ink, toner, or thermal-transfer ribbons, which is the main thing that distinguishes this pick from Honeywell PM45A Industrial Thermal Transfer Printer PM45A00000000201.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Model pc45d000000201 is a 4-inch direct thermal desktop printer equipped with a 203 dpi",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is the best-value option in this roundup, priced lowest without a real capability gap. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nSet next to Honeywell PM45A Industrial Thermal Transfer Printer PM45A00000000201, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419715Lq0uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1FKH6LB",
     "description": "MUNBYN Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Designed as a thermal printer, it lasts up to 970,000 labels, six times more than ordinary devices. 8% of label misalignment and delivers precision for flawless packaging and shipping labels.\n\nSet next to Honeywell PM45A Industrial Thermal Transfer Printer PM45A00000000201, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Versatile label sizes for more uses",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ATM2ZOVXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1KZJXPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1KZJXPG",
     "description": "Brother P-Touch PT-D610BT Business Professional Connected Label Maker is a strong alternative worth comparing directly against the top pick. Seamlessly create and print labels through bluetooth or USB connection, enabling multiple users to design custom labels from computers or mobile devices, well suited to dynamic business environments. Features 17 fonts, 17 styles, 160 frames, and 900 symbols for creating eye-catching labels up to 1 in wide, with high-resolution printing capability for crystal-clear barcodes and logos.\n\nHoneywell PM45A Industrial Thermal Transfer Printer PM45A00000000201 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Seamlessly create and print labels through bluetooth or USB connection",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+v+3kByoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1NKZWKR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1NKZWKR",
     "description": "Honeywell PM43A PM43A11000040201 PM43 Industrial Thermal Transfer Label Printer is a strong alternative worth comparing directly against the top pick. Engineered for demanding environments requiring reliable, high-speed label printing. Rugged all-metal chassis withstands heavy use in warehouses and manufacturing lines.\n\nEquipped with ethernet, USB, and serial interfaces for easy system integration, which is the main thing that distinguishes this pick from Honeywell PM45A Industrial Thermal Transfer Printer PM45A00000000201.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Engineered for demanding environments requiring reliable, high-speed label printing",

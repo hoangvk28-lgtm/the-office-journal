@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "2,500",
     "imageUrl": "https://m.media-amazon.com/images/I/41+-w5AGGrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN",
     "description": "A compact keyboard-adjacent glass board with the largest review base in this comparison, fitting a small home-office desk without dominating it.",
     "specs": [
       "Glass surface, keyboard-adjacent stand"
@@ -153,7 +153,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "723",
     "imageUrl": "https://m.media-amazon.com/images/I/31W4Q2LBraL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PHHT8DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PHHT8DM",
     "description": "Combines whiteboard and organizer storage in a single footprint, useful for a home-office desk that needs to serve double duty.",
     "specs": [
       "Glass surface with organizer"
@@ -175,7 +175,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "279",
     "imageUrl": "https://m.media-amazon.com/images/I/313bG76j1CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMZYK585?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMZYK585",
     "description": "The cheapest organizer-equipped board here, from a well-established general retail brand, good value for a budget home-office setup.",
     "specs": [
       "Dry erase surface with organizer accessories"
@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,356",
     "imageUrl": "https://m.media-amazon.com/images/I/41FLEFa9xDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS",
     "description": "For home offices with more desk depth to work with, this offers the most writing area in this comparison at a reasonable price.",
     "specs": [
       "16 x 12 in, double-sided, magnetic"
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "307",
     "imageUrl": "https://m.media-amazon.com/images/I/41sEyXE5tML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091Y79CXZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091Y79CXZ",
     "description": "The cheapest board in this comparison, portable and magnetic, suited to the smallest home-office corners where every inch of desk matters.",
     "specs": [
       "10 x 10 in, portable, magnetic"

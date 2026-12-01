@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MDp+9xHqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNZ98XCP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNZ98XCP",
     "description": "Lacdo Cord Organizer Travel is the strongest all-around choice here. This travel cord organizer pouch bag is made of high-quality canvas fabric. This cable organizer pouch is lightweight with sturdy ergonomic handle that easy for carrying, allowing you to hang or carry it around with ease.\n\nSet next to SOULWIT 3 Pcs Silicone USB Cable Holder Clips, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "A whole of 6-layer cable compartments",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51omCdJ-stL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07T72KRVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07T72KRVX",
     "description": "SOULWIT 3 Pcs Silicone USB Cable Holder Clips is a strong alternative worth comparing directly against the top pick. The package comes with 3 cable holders, good enough to keep all your messy cables organized and accessible in the positions you require. The cable clips are made of soft material, which is non-magnetic, anti-static, and flexible.\n\nLacdo Cord Organizer Travel is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Package comes with 3 cable holders",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ItHiucHrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BZJY7R6",
     "description": "INCHOR Cord Organizer for Desk is a low-cost pick that doesn't skip the essentials. Our cord organizer are super useful for organizing cables. This phone cord holder for desk comes with a strong 3m adhesive pad that can adhere to any smooth and clean surfaces at home or office, such as glass, plastic, metal or wood tables, desks and walls.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Cable holder for car",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iX6VeiC+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CT39QKWL",
     "description": "Oligei 25 Pcs Silicone Cable Ties is a strong alternative worth comparing directly against the top pick. Our silicone cable ties are made of high-quality silicone material with high elasticity, abrasion resistance and reusable properties. 55 inches wide, compact and easy to carry, use them anytime and anywhere.\n\nLacdo Cord Organizer Travel is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "High elastic silicone",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eWfL9zq5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQTQ6V5J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQTQ6V5J",
     "description": "Keqeeo 7 Case Cable Storage Box with Cable Straps and Label Stickers is a strong alternative worth comparing directly against the top pick. Alouxop & keqeeo complete cable organization kit​ includes 7 clear mini cases, 7 reusable cable straps, and 1 label sticker sheet to keep your charging cables, USB wires, and earphones neatly organized and tangle-free. ​ Each cable has its own transparent case, making it easy to find what you need at a glance.\n\nAgainst Lacdo Cord Organizer Travel, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Alouxop & keqeeo complete cable organization kit​ includes 7 clear mini cases",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k966wKO6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP4FV7QZ",
     "description": "Lamicall 6 Pack Rotatable Cord Organizer is a strong alternative worth comparing directly against the top pick. Tired of cables getting stuck or popping out with traditional clips? Our cord holder clips are equipped with a spring open-close mechanism that combines a 60° rotation shaft and a thoughtfully angled opening.\n\nWeighing this against Lacdo Cord Organizer Travel, tired of sticky mess and damaged surface from ordinary adhesive? Ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Tired of cables getting stuck or popping out with traditional clips",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/410AHQcKwvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG",
     "description": "The least kid-styled option in our research, with a plain protective cover rather than cartoon branding, and a full 10 inch writing surface for larger handwriting.\n\nPlainer, less cartoon-styled design than the alternatives. On price, it's actually priced above KOKODI LCD Writing Tablet, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Touch sensitivity not independently verified for reduced hand pressure.",
     "specs": [
       "10 inch screen, PU protective cover",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41qArjcM5UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082KFTF41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082KFTF41",
     "description": "Marketed as a kids' doodle board, but the 10 inch screen and pressure-sensitive writing work equally well for a bedside memo pad or reminder note, once you look past the branding.\n\nOn the other side, Explicitly marketed as a children's product, which may not suit every senior user's preference.",
     "specs": [
       "10 inch, pressure-sensitive",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51oJxvDqwyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085NDX8Y2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085NDX8Y2",
     "description": "Explicitly marketed for kids and travel, but lightweight enough to move easily between rooms, useful if the tablet needs to travel with the user around the house or to appointments.\n\nOn the other side, Explicitly marketed as a children's product.",
     "specs": [
       "10 inch, travel-friendly, mess-free"
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41N90PNPrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26",
     "description": "The lowest-cost option, with a memory lock function that keeps a written note visible until deliberately erased, useful for leaving a reminder in view.\n\nThe real tradeoff against that pick: Explicitly marketed as a children's product.\n\nOn the other side, No review history available yet.",
     "specs": [
       "10 inch, memory lock"
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41I6o-H3--L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894NCPQY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894NCPQY",
     "description": "The same design and memory lock feature as the pick above, in a pink casing, at the same low price.\n\nOn the other side, Explicitly marketed as a children's product.",
     "specs": [
       "10 inch, memory lock",

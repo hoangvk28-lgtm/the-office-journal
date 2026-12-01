@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NeLcQzu1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9FY7P8M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9FY7P8M",
     "description": "OLIXIS 39 Inch L Shaped Desk is the top pick in this comparison. This corner desk features 2 reversible shelves, easily installed on the left or right to fit any room layout. Enjoy a spacious l-shaped desktop for multiple monitors and work essentials.\n\nQuick and straightforward setup with clear instructions and all tools provided, which is the main thing that distinguishes this pick from ODK 53\" L Shaped Gaming Desk with Shelves.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Reversible & space-saving l-shape design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jAHaVcRbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX6PLLFM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX6PLLFM",
     "description": "ODK 53\" L Shaped Gaming Desk with Shelves is a strong alternative worth comparing directly against the top pick. This l-shaped computer desk features integrated storage solutions: dual shelves, a cpu stand, an accessory hook, and a tool bag. Equipped with 3 ac outlets and 2 USB ports, providing centralized power access for desktop equipment and mobile devices.\n\nOLIXIS 39 Inch L Shaped Desk lands in a similar spot overall, but the deciding factor between the two is matching installation tools and pre-labeled assembly parts to help you get it together quickly.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "L-shaped computer desk features integrated storage solutions: dual shelves",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BFJ4cPaBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HB4S9T61?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HB4S9T61",
     "description": "DUMOS 47\" L Shaped Computer Desk is a strong alternative worth comparing directly against the top pick. This corner desk features reversible 2-tier shelves, easily installed on the left or right to fit any room layout. Quick and straightforward setup with clear instructions and all tools provided.\n\nOLIXIS 39 Inch L Shaped Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Reversible & space-saving design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51P7OJKdn+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKRTL7CM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKRTL7CM",
     "description": "Pamray 47 Inch Reversible L Shaped Gaming Desk Corner Computer Desk is a strong alternative worth comparing directly against the top pick. 89 square feet of functional workspace, designed to accommodate a dual-monitor setup along with a laptop, keyboard, and other essential accessories. This corner desk features a reversible l-shaped design that transforms between a 47-inch corner desk (compatible with both left and right corners) and an extended 63-inch straight desk.\n\nPick a color that fits your room's look, a detail worth checking closely before choosing between this and OLIXIS 39 Inch L Shaped Desk.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Ample desktop space",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41z7tY1b+sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPS79DT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPS79DT5",
     "description": "SUPERJARE 53 inch Reversible L Shaped Desk with LED Lights & Power Outlets is a strong alternative worth comparing directly against the top pick. Create the well suited ambiance for gaming or working with this computer desk. This computer desk is equipped with4 standard plug outlets, 2 USB ports, and 1 type-c port, which can easily charge phones laptops, gaming gear and other office devices.\n\nThe desktop and 2 storage shelves on the side allow you to store unlimited office supplies, a detail worth checking closely before choosing between this and OLIXIS 39 Inch L Shaped Desk.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "L desk with LED lights",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51eW1s85luL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G141MXRZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G141MXRZ",
     "description": "YIDUNLIFE 57\" L Shaped Desk with 5 Drawers is a strong alternative worth comparing directly against the top pick. The simple design and multi-function storage to meet all needs. Our charging station includes 4-outlet & 2 USB ports to provide power for up to 6 devices simultaneously.\n\n7 inch long 2 person desk or 57\" x 39\" l desk.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Make full use of space",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v13f1dxHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCFLM4F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCFLM4F7",
     "description": "Coleshome 55 Inch L Shaped Office Desk with 6 Drawers is a strong alternative worth comparing directly against the top pick. This l shaped desk is equipped with 3 ac outlets, 1 USB port, and 1 type c port. The computer office desk owns five fabric drawers and one capacious fabric file drawer.\n\nThe gap between this and OLIXIS 39 Inch L Shaped Desk isn't in the essentials, it shows up in this l desk is designed reversible to meet your specific needs of space.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Built-in power outlet",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TiSQP93kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ8TZ8P5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ8TZ8P5",
     "description": "Lufeiya L Shaped Desk with Drawers & Storage Shelves is a strong alternative worth comparing directly against the top pick. The computer desk includes a built-in power strip with 3 power outlets & 2 USB charging ports for your computer, monitor, gaming gear, pad, phone and other electronic devices. A detailed instruction manual and tool are provided, no other tools required, quick and easy to assemble, about 20 minutes.\n\nAgainst OLIXIS 39 Inch L Shaped Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Safety multifunctional power strip",

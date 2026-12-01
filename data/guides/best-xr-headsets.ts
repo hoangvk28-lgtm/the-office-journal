@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WOvw3SYGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDXJM12V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDXJM12V",
     "description": "2 Pack Wired Headphones for iPhone 14 13 12 Pro Max is the top pick in this comparison. You need to first open blue tooth on your iphone, then insert the iphone 14 headphones wired into the iphone, a pop-up window will appear in a few seconds, you need to click \"connect with icloud\". Ergonomic noise reduction in-ear headphones, using high-quality materials, minimize the noise in the surrounding environment, and bring you a better music experience.\n\nVirtual Reality Headset for Phone with Controller is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Compatibility for iphone devices",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JNxYQZLkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYNWB269?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYNWB269",
     "description": "Virtual Reality Headset for Phone with Controller is a strong alternative worth comparing directly against the top pick. Let your smartphone become a virtual reality viewer, immerse yourself in a magical world of virtual reality and enjoy the latest vr games, movies and videos on high-resolution 3D effects.\n\nSet next to 2 Pack Wired Headphones for iPhone 14 13 12 Pro Max, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "3D vr headset view",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21zykEkYwnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8XPLP33?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8XPLP33",
     "description": "Wired Headphones for iPhone In-Ear Earbuds with Lighning Plug Earphones is a strong alternative worth comparing directly against the top pick. Convenient inline controls in-ear earbuds built-in microphone and remote control make answering calls, skipping tracks, and adjusting volume effortless. These for iphone 14 pro headphones are designed for maximum comfort with an ergonomic in-ear fit, ensuring a secure and comfortable experience even during extended use.\n\n2 Pack Wired Headphones for iPhone 14 13 12 Pro Max is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Mitb lighning jack headphones with microphone compatible with iphone",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mpAtZwE6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YRLKC6V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YRLKC6V",
     "description": "VR Headset 3D VR Glasses Universal Virtual Reality Goggles Support 360°Panorama is a strong alternative worth comparing directly against the top pick. Gaming and watching movies with virtual reality headsets work best when your eyes properly align with the screen box. 7-7 inch mobile phones, compatible with more types of large-screen mobile phones.\n\nThe gap between this and 2 Pack Wired Headphones for iPhone 14 13 12 Pro Max isn't in the essentials, it shows up in this premium vr headset is the well suited present for father's day, halloween, easter, or christmas.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Support for myopia users",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fzLbwKLrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4LYB4QJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4LYB4QJ",
     "description": "ACANDYA MFi-Certified Wired Headphones for Apple iPhone 14 13 Pro XR Purple is a strong alternative worth comparing directly against the top pick. Plug-in earbuds for iphone with microphone offer better calls without having to pick up the phone. In-ear wired headphones for iphone help minimize ambient noise for a smoother experience that can make our ears more comfortable.\n\nHeld up against 2 Pack Wired Headphones for iPhone 14 13 12 Pro Max, both cover the basics equally well, what actually separates them is the wired earphones for iphone are well suited to playing games without delay.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Plug and play for iphone",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I2k3NGEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN",
     "description": "TECKNET VR Headset for Phone is a strong alternative worth comparing directly against the top pick. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Enjoy all-day comfort with the tecknet vr headset.\n\nAgainst 2 Pack Wired Headphones for iPhone 14 13 12 Pro Max, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 3D experience",

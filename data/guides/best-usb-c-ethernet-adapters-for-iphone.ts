@@ -112,7 +112,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qWnFxWYaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CK9X9Z8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CK9X9Z8",
     "description": "A 1Gbps USB-C to Ethernet adapter with a sleek aluminum exterior and braided nylon cable, at just over half an inch thick and roughly the weight of an AA battery.\n\nBacked by Anker's 18-month warranty and customer service. 0 devices, a straightforward pick when you want a name-brand adapter without extra features.",
     "specs": [
       "1Gbps, USB-C 3.0",
@@ -140,7 +140,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414juUaWOEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077KXY71Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077KXY71Q",
     "description": "A driver-free 1Gbps adapter with a non-slip design for easier plugging, braided nylon cable, and premium aluminum casing for heat dissipation, explicitly designed not to block adjacent USB-C ports.\n\nLists extensive device compatibility including iPhone 15/16 Pro/Max and multiple MacBook generations, but is explicit it does NOT work with Nintendo Switch. Comes with an 18-month warranty and 24/7 customer service.",
     "specs": [
       "1Gbps, driver-free on most OSes",
@@ -168,7 +168,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dlards86L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082K62S48?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082K62S48",
     "description": "1/8, macOS, Chrome OS, Android need no driver; Windows XP/7/Vista and Linux need one) with an aluminum alloy case for heat dissipation and an LED status indicator.\n\nUGREEN explicitly lists compatibility with Nintendo Switch and Steam Deck alongside standard laptops and phones, a notable differentiator since several competitors in this cluster exclude Switch support.",
     "specs": [
       "1Gbps, driver-free on most OSes",
@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xtb5r+GfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084L4JL9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084L4JL9K",
     "description": "5Gbps-capable switches or routers, compatible with Cat 5e cabling or better.\n\nExplicitly supports IOS 17+ on iPhone 15 and 16/Pro/Pro Max alongside Windows, macOS, and ChromeOS. Backed by Plugable's 2-year coverage and lifetime North America-based support.",
     "specs": [
       "2.5Gbps, dual USB-C/USB-A connector",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OJU+YcmIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1FDKT1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1FDKT1",
     "description": "UGREEN's aluminum housing includes indicator lights for transmission status. A genuine step-up pick for buyers who want to future-proof beyond Gigabit without jumping straight to 5G or 10G pricing.",
     "specs": [
       "2.5Gb via RTL8156BG chip",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aQRRfZnzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSSV26P5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSSV26P5",
     "description": "A dual-connector adapter supporting both Lightning and USB-C devices with a 100Mbps Ethernet port plus simultaneous charging, aimed at buyers with a mix of older Lightning and newer USB-C Apple devices.\n\nCompact and lightweight for easy plug-and-unplug use, with premium casing for heat insulation. Positioned as an inexpensive way to add or replace wired networking on devices with a failed or missing network port.",
     "specs": [
       "100Mbps Ethernet, Lightning + USB-C compatible",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31izgUYyEUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR52N7WG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR52N7WG",
     "description": "An MFi-certified adapter combining a 10/100Mbps Ethernet port with 60W USB-C PD charging, aimed specifically at iPhone/iPad and Type-C device users who want wired networking plus power.\n\nThe Ethernet and charging ports can be used independently or simultaneously, with a blue LED indicating active connection. A low-cost, portable option for lower-bandwidth wired needs.",
     "specs": [
       "10/100Mbps Ethernet + 60W PD charging",

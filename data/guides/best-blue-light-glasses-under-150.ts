@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BtULC3EGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G64NDX6G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G64NDX6G",
     "description": "KUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style is the top pick in this comparison. Nostalgic 90s & y2k aesthetic: retro oval small-frame design captures the iconic 90s and y2k vibe, adding a vintage-chic touch to any women’s outfit. Specialized lenses filter harmful blue light from tvs, phones, laptops, and digital screens, safeguarding eyes from long-term damage.\n\nSet next to Bossace 2 Pack Retro Small Oval Blue Light Glasses Women Slim Frame, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Nostalgic 90s & y2k aesthetic",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lk9euByuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5VQTPV3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5VQTPV3",
     "description": "Bossace 2 Pack Retro Small Oval Blue Light Glasses Women Slim Frame is a strong alternative worth comparing directly against the top pick. Bossace glasses transcend mere functionality; their elegant, polished design adds a touch of sophistication to any ensemble, allowing you to protect your eyes while expressing your impeccable taste.\n\nKUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Relieve eye strain & promote better sleep",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jYgCy-uGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FY68WK64?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FY68WK64",
     "description": "PANNER Blue Light Blocking Glasses Women Bluelight Blocker Computer Cateye is a strong alternative worth comparing directly against the top pick. Stylish cat eye blue light glasses designed to flatter most face shapes. Lightweight tr90 frame: high-quality tr90 material is ultra-light, flexible and durable.\n\nSet next to KUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Fashion cat eye design",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vD00Gr5mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NC6Y832?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NC6Y832",
     "description": "MIGSIR 6 Pack Blue Light Blocking Glasses for Women Men, Stylish Computer is a strong alternative worth comparing directly against the top pick. Our blue light glasses effectively block harmful blue light emitted from various electronic screens. These non-prescription glasses are ideal for those who spend long hours in front of computer or phone screens.\n\nWeighing this against KUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style, the frames of these blue-light glasses are made of extremely durable and lightweight materials ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Anti glare blue ray glasses",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HQZVSXwnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZTZWKC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZTZWKC1",
     "description": "5 Women is a strong alternative worth comparing directly against the top pick. These readers feature a signature wide-frame cat-eye design. Built with durable flexible spring hinges, the temples can gently adapt to different head sizes for a more secure and custom fit.\n\nAgainst KUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Wide-frame retro cat-eye design",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51w1GUAgnZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CXTZ3Y8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CXTZ3Y8",
     "description": "5 Blue Light Blocking Reading Glasses for Women & Men is the premium option here, positioned above the rest on price. 50) - the path to fewer headaches starts with less eye strain during the day; your blue light glasses help reduce harsh light similar to fl-41 glasses or light sensitivity glasses.\n\nKUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Orange blue light blocking reading glasses for women",

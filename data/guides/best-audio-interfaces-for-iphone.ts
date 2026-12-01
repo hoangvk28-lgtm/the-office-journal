@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HenTcws+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00T631UTC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00T631UTC",
     "description": "IK Multimedia iRig 2 portable guitar audio interface is the top pick in this comparison. Adjustable gain dial, which works with its built-in 1/8\"\" trrs output connector to give you a true plug-and-play experience with your iphone, ipad, ipod touch or mac. Irig 2's new 1/4” output jack lets you use irig 2 with an amplifier as a part of your live rig without the use of an adaptor.\n\n5mm headphone jack adapter to ensure compatibility with newer ios devices, easily record high-quality audio right to your mobile device.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Plug and play simplicity on every device",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Rf69pHa1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Z6GWZPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Z6GWZPV",
     "description": "IK Multimedia iRig Stream stereo audio interface for iPhone is a strong alternative worth comparing directly against the top pick. This 24-bit, 96 kHz audio interface provides stereo RCA inputs to connect to iphone, ipad, mac and PC for recording, live-streaming, podcasting and more. Use irig stream to connect mixers, keyboards, audio players, and more.\n\nIK Multimedia iRig 2 portable guitar audio interface lands in a similar spot overall, but the deciding factor between the two is connect your earbuds directly to the headphone output to monitor your sound in real-time, with no latency or echo.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Stream with serious audio",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319HtqkxrsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJZYKGM3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJZYKGM3",
     "description": "IK Multimedia iRig USB Guitar Audio Interface is a strong alternative worth comparing directly against the top pick. Experience pristine audio quality with our guitar audio interface. Our interface is packed with headphone output, direct monitoring for silent practice, and a dedicated amp out to connect to your amp and pedal rig with selectable FX (processed) or thru (direct) settings.\n\nHeld up against IK Multimedia iRig 2 portable guitar audio interface, both cover the basics equally well, what actually separates them is connectivity is a breeze with the included USB-C cable, compatible with mac, PC, ipad, even the new iphone 15.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "High-quality sound",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XjR96RDlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8P7SXYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8P7SXYJ",
     "description": "Ueteto Audio Interface for Guitar is a strong alternative worth comparing directly against the top pick. Plug and play guitar interface for live streaming: no driver needed. Compatible with iphones, ipads and android phones with USB-C cable and lightning converter included.\n\nThe gap between this and IK Multimedia iRig 2 portable guitar audio interface isn't in the essentials, it shows up in the audio interface for guitar comes in very compact size and easy to carry around in pocket.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Plug and play guitar interface for live streaming",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kLYdZMOxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XZGBGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XZGBGZ",
     "description": "KYXAIN Guitar Audio Interface Pocket Internal Recording Sound Card with Type-C is a strong alternative worth comparing directly against the top pick. Mini audio interface sound card, 24bit/48khz high quality internal recording sound card, connects to smartphones, laptops and electric guitars and basses for live streaming. Low latency digital audio processing solution can be synchronized with video.\n\nSide by side with IK Multimedia iRig 2 portable guitar audio interface, the real difference worth noting is type-c USB for android smartphone or laptop.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "High sound quality",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iVptTPC4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD288P3Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD288P3Q",
     "description": "JOYO Guitar Audio Interface for Phone is the most affordable pick here that still clears the capability floor for this category. The momix cab is a direct monitoring audio interface, your guitar's clean signal is passed straight to the headphone output with zero latency while simultaneously sending to phone for recording. 5mm jack), and start recording.\n\nWeighing this against IK Multimedia iRig 2 portable guitar audio interface, smaller than a key, the momix cab clips securely to your pocket, belt, or guitar strap for truly mobile recording ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Momix cab is a direct monitoring audio",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WBRCLMBvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXHQ8WV2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXHQ8WV2",
     "description": "MAONO P1 USB Audio Interface with 70dB Gain for PC is the priciest pick in this lineup. Dual USB ports with mfi-certified connectivity connect your computer and phone or ipad simultaneously. Up to 70db gain drives hungry-gain dynamic microphones flawlessly, no external booster.\n\nIK Multimedia iRig 2 portable guitar audio interface lands in a similar spot overall, but the deciding factor between the two is built for podcasters, streamers, and musician creators.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Hybrid connectivity",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Bjaw2BMtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQJVZG2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQJVZG2L",
     "description": "Portable Audio Interface is a strong alternative worth comparing directly against the top pick. Streaming audio interface with dual independent volume control : input and output, perform real-time monitoring and adjust volume, provide your audiences the best listening. Iphone audio interface with USB c charging port, no worries about power die when broadcasting, you can live for as long as you want.\n\nThe gap between this and IK Multimedia iRig 2 portable guitar audio interface isn't in the essentials, it shows up in guitar interface captures each note and signal, suitable for electric guitar, electric bass, electoronic organ and other electronic equipments recording.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Hi-fi audio, no delay",

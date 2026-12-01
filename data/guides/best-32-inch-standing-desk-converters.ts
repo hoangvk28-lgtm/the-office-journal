@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "On price, it comes in below FITUEYES Height Adjustable Standing Desk 32 Inch Wide Sit to Stand Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, None significant given this proven track record.",
     "specs": [
       "32 inch platform"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,412",
     "imageUrl": "https://m.media-amazon.com/images/I/51Z4mzo+NKS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LCCJD6B",
     "description": "A well-reviewed 32 inch alternative at a similar price to the VIVO top pick, worth comparing directly.",
     "specs": [
       "32 inch platform"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,412",
     "imageUrl": "https://m.media-amazon.com/images/I/514KmaaLSgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087PB5X7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087PB5X7X",
     "description": "The same FITUEYES design and review pool as the pick above, at a slightly lower price.\n\nOn the other side, Duplicate of the other FITUEYES listing, check stock.",
     "specs": [
       "32 inch platform"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,847",
     "imageUrl": "https://m.media-amazon.com/images/I/51rafiFi9aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077Z3GCDL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077Z3GCDL",
     "description": "The real tradeoff against that pick: Slightly lower rating than the VIVO and FITUEYES metal-frame options.\n\nOn the other side, Slightly lower rating than the VIVO and FITUEYES metal-frame options.",
     "specs": [
       "32 inch platform, confirmed MDF wood construction"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "892",
     "imageUrl": "https://m.media-amazon.com/images/I/31p0Yglw5jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7SCRXMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7SCRXMX",
     "description": "On the other side, Modest price premium over VIVO's standard black finish.",
     "specs": [
       "32 inch platform, confirmed real bamboo construction"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "282",
     "imageUrl": "https://m.media-amazon.com/images/I/41XkN4AlbTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKFL6BF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKFL6BF7",
     "description": ", an ergonomic-focused brand, included for buyers comparing this size tier's alternatives.\n\nOn the other side, Confirmed slightly narrower at 30 inches, higher price than VIVO/FITUEYES.",
     "specs": [
       "30 inch platform (verify against exact 32 inch requirement)"

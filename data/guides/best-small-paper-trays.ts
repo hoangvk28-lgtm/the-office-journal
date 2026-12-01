@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MsGSI9zML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDTF4D7S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDTF4D7S",
     "description": "JOLLY CHEF 250 Pack 1/4 Lb Paper Food Trays is the strongest all-around choice here. Paper food trays have a maximum capacity of 1/4 lb. Small paper food boat are suitable for a variety of food items, including popcorn, desserts, tacos, nachos, small cakes, french fries, chips, salads, fruits, cupcakes, candies, sauces and more.\n\nRHONZHAO Letter-Size Tray covers similar ground, though 250 Pack food holder trays are recyclable and ideal for a wide range of events and settings is what tips the choice one way or the other.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Product size",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/218dEWezFmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWF2WD5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWF2WD5X",
     "description": "RHONZHAO Letter-Size Tray is the best-value option in this roundup, priced lowest without a real capability gap. The paper tray adopts a simple and fashionable shape, without adding any decorative elements, giving a simple and sophisticated aesthetic, well suited to your workplace without being monotonous. Every tray is free-standing and stackable.\n\nJOLLY CHEF 250 Pack 1/4 Lb Paper Food Trays is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Superb quality",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TdXRuM6zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQMF3GVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQMF3GVR",
     "description": "Seagrass Letter Tray is a strong alternative worth comparing directly against the top pick. The wicker letter tray is made of natural seagrass, beautiful color, good sense of touch, it can add warm and texture feeling for your home. 5 x 2 inch, please confirm in advance whether the internal dimension of the tray is what you need.\n\nJOLLY CHEF 250 Pack 1/4 Lb Paper Food Trays is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Wicker letter tray is made of natural seagrass",

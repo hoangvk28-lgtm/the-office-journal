@@ -176,7 +176,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41BxNjK7PrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4R958W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4R958W",
     "description": "Explicitly built for a laptop-and-desktop pairing with USB-C video input alongside HDMI, appropriate for buyers wanting single-cable laptop connectivity through the switch.\n\nUSB-C port explicitly supports video for single-cable laptop connectivity. On price, it comes in below KVM Switch 3 Monitors 2 Computers 4K@120Hz Displayport and 4K@60Hz HDMI USB C KVM Switch Dock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No expansion beyond two ports.",
     "specs": [
       "USB-C and HDMI ports",
@@ -206,7 +206,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/414CqbIpl1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX1D9MCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX1D9MCB",
     "description": "USB-C docking functionality alongside high-refresh DisplayPort and HDMI switching, combines a docking station's convenience with full KVM switching capability.\n\nOn the other side, More complex setup given the higher feature count.",
     "specs": [
       "USB-C docking functionality",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/419nisVPE2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVMKWZRP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVMKWZRP",
     "description": "Thunderbolt 4 over USB-C gives high bandwidth headroom for demanding three-monitor docking, appropriate for buyers with Thunderbolt-capable laptops.\n\nOn the other side, Verify the total power budget against your full peripheral setup.",
     "specs": [
       "Thunderbolt 4 over USB-C",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Du+XSAPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T",
     "description": "Explicit 65W power delivery over USB-C alongside gigabit Ethernet and EDID emulation, a well-rounded feature set at a more moderate price than the Thunderbolt alternative.\n\nThe real tradeoff against that pick: Lower bandwidth ceiling than the Thunderbolt 4 alternative.\n\nOn the other side, Verify the 65W budget is shared across charging and peripherals for your setup.",
     "specs": [
       "65W power delivery over USB-C",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KfwfvqAqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4",
     "description": "Explicitly built for switching between a laptop and desktop across dual monitors, appropriate for buyers wanting USB-C connectivity for the laptop side of a hybrid setup.\n\nOn the other side, More complex initial setup.",
     "specs": [
       "USB-C connectivity for laptop",

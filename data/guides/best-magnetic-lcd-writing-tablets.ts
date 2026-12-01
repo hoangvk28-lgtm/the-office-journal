@@ -149,7 +149,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nX4myeBUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O",
     "description": "The only product in this research with 'magnets' explicitly stated in its title, confirming genuine magnetic mounting rather than an inferred or ambiguous claim.\n\nConfirmed magnetic mounting, stated explicitly in the title.\n\nOn the other side, Pink color option may not suit all settings.",
     "specs": [
       "8.5 inch LCD screen",

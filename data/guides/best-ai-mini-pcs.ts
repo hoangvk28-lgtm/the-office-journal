@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "397 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41OccK3d-wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN",
     "description": "A genuine 80 TOPS NPU rating, a real and verifiable AI processing capability rather than just marketing language, appropriate for buyers wanting genuine local AI acceleration.\n\nGenuine 80 TOPS NPU rating, verifiable rather than just marketing. On price, it comes in below GMKtec EVO-X2 AI Mini PC Ryzen Al Max+ 395, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, RAM configuration should be checked against your intended model size.",
     "specs": [
       "AMD Ryzen AI 9 HX 370, 80 TOPS NPU",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "82 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41KAnDNP-2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F53MLYQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F53MLYQ6",
     "description": "A massive 128GB LPDDR5 memory configuration, appropriate for buyers wanting to run large local AI models that a typical 16-32GB configuration simply can't load.\n\nOn the other side, Verify current reviews for real-world large-model performance reports.",
     "specs": [
       "AMD Ryzen AI Max+ 395",
@@ -256,7 +256,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "14 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XUgWeu2EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKYZF9HL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKYZF9HL",
     "description": "The same powerful Ryzen AI Max+ 395 processor at a lower memory configuration and price than the top pick, appropriate for buyers wanting strong AI performance without the maximum RAM tier.\n\nOn the other side, Still a premium price relative to general mini PCs.",
     "specs": [
       "AMD Ryzen AI Max+ 395",
@@ -284,7 +284,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31y-ElwqioL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7YVNFWZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7YVNFWZ",
     "description": "An Intel Core Ultra 5 125U with a built-in NPU and 48GB DDR5 RAM, appropriate for buyers wanting Intel's AI platform alongside genuine OCuLink expansion capability.\n\nThe real tradeoff against that pick: Lower NPU TOPS rating than the AMD Ryzen AI 9 flagship picks.\n\nOn the other side, OCuLink expansion adds further cost if pursued.",
     "specs": [
       "Intel Core Ultra 5 125U with NPU",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "342 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41YwrXXqc+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLF4KRYT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLF4KRYT",
     "description": "A genuine Intel Ultra 9 185H with a built-in NPU, appropriate for buyers wanting Intel's flagship mobile AI platform at a more accessible price than the AMD flagship picks.\n\nOn the other side, Verify your intended software runtime supports Intel's NPU.",
     "specs": [
       "Intel Ultra 9 185H (65W), NPU included",

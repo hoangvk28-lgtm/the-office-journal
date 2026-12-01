@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Oez+b87iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXHBVZCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXHBVZCB",
     "description": "MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar is the top pick in this comparison. Dual USB ports with mfi-certified connectivity connect your computer and phone or ipad simultaneously. 56db dual XLR audio interface compatible with most condenser and dynamic microphones.\n\nIt sits close to MAONO E2 GEN2 Podcast Equipment Bundle Audio Interface Mixer on paper, so the real decision comes down to a specific detail rather than a big capability gap: built for podcasters, streamers, and musician creators.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Hybrid connectivity",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BTiZvf8PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ13Q47W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ13Q47W",
     "description": "MAONO E2 GEN2 Podcast Equipment Bundle Audio Interface Mixer is a strong alternative worth comparing directly against the top pick. Upgraded podcast equipment bundle: elevate your podcasting, streaming, and studio recording with the e2 gen2 podcast equipment bundle. Crystal-clear audio with XLR interface: the e2 gen2 podcast interface has two premium and low-noise preamps, delivering up to 60db of gain.\n\nAgainst MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: add personality with 8 custom sound effects: bring your content to life with the e2 gen2's 8 customizable sound effect buttons.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Upgraded podcast equipment bundle",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51o2SVMMNDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF5XDSR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF5XDSR",
     "description": "6-Channel Professional Audio Mixer is a strong alternative worth comparing directly against the top pick. Dejasound FX series 6-channel professional mixer is designed for advanced mixers, distinguishing it from beginner versions. Each dejasound FX series 6-channel professional mixer includes one mixer, one power cable, and one user manual.\n\nCompared with MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: the dejasound FX series 6-channel mixer is equipped with 48v phantom power, bluetooth functionality, and a USB interface, making it easier to connect external devices and wirelessly transmit audio.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Advanced mixing experience",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51kBfD4jjLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5R3CB1P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5R3CB1P",
     "description": "4-Channel Bluetooth Audio Mixer, Recording PC Mixer with XLR USB Interface is a strong alternative worth comparing directly against the top pick. 4-channel audio mixer: compact 4-channel audio mixer with USB audio interface, bluetooth streaming, 99 DSP effects, 7-band eq and +48v phantom power. Bluetooth streaming & USB audio: this bluetooth mixer lets you wirelessly stream music from your phone, tablet or laptop, or connect to your PC for recording and live streaming.\n\nCompared with MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: 99 DSP effects for richer vocals: this mixer board delivers a comprehensive library of 99 DSP effects, including hall/room reverbs, delays, chorus, flange, and more.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "4-channel audio mixer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31U9xyqHFGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGYXY67H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGYXY67H",
     "description": "2 USB Audio Interface and DSP Mixer is the priciest pick in this lineup. 80db gain for any XLR mic: drive any XLR microphone with a massive 80db gain; enjoy loud, clear amplification for any headphones with powerful amp output. Experience ultra-low-latency monitoring like never before; hear what your audience hears with 24bit, 48khz audio resolution.\n\nIt sits close to MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar on paper, so the real decision comes down to a specific detail rather than a big capability gap: enhance your voice with built-in voice enhancer, compressor, eq, and more; wave FX processor unifies DSP effects and vst plugins in one signal chain.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "80db gain for any XLR mic",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-oPBX5kUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCDPXW4K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCDPXW4K",
     "description": "BOMGE mini 2 Channel USB Audio Interface for Recording is the most affordable pick here that still clears the capability floor for this category. Podcast, record, live stream, this portable audio interface covers it all, USB sound card for mac or PC delivers 48 kHz audio resolution for pristine recording every time. 2 in/2 out and connect more devices: the portable audio interface has 2 jacks: 2 combo XLR/mic/line inputs with phantom power for recording guitar, vocals or line-in signals.\n\nAgainst MAONO P2 Hybrid USB Audio Interface Dual XLR for PC Phone iPad Guitar, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: 48v phantom power: for reliable power, the stage audio mixer is equipped with +48v phantom power.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "USB audio interface",

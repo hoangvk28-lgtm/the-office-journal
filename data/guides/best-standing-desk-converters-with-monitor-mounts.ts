@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,872",
     "imageUrl": "https://m.media-amazon.com/images/I/41cvTPf-cXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RHKKX6K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RHKKX6K",
     "description": "On price, it comes in below VIVO Height Adjustable 32 inch Standing Desk Converter with Dual Monitor Stand (Alt Listing), which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Rated monitor size range caps at 30 inches.",
     "specs": [
       "32 inch platform, integrated dual 13-30 inch monitor stand"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,872",
     "imageUrl": "https://m.media-amazon.com/images/I/31C5pHLfGNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ4R6FPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ4R6FPV",
     "description": "The same design and review pool as the top pick, listed separately at a slightly higher price.\n\nOn the other side, Slightly higher price than the primary listing.",
     "specs": [
       "32 inch platform, integrated dual 13-30 inch monitor stand"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "743",
     "imageUrl": "https://m.media-amazon.com/images/I/41ue0-15IEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGQTS2QP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGQTS2QP",
     "description": "The 36 inch version of VIVO's integrated dual-monitor mount design, more platform space than the 32 inch model for keyboard and mouse.",
     "specs": [
       "36 inch platform, integrated dual 13-30 inch monitor stand"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "612",
     "imageUrl": "https://m.media-amazon.com/images/I/41KTE2pi9QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZZB1ZRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZZB1ZRY",
     "description": "A single-monitor mount rather than dual, useful if you only run one display and want maximum remaining platform space for other items.\n\nThe real tradeoff against that pick: Only supports one mounted monitor.\n\nOn the other side, Only supports one mounted monitor.",
     "specs": [
       "32 inch platform, single monitor mount"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "298",
     "imageUrl": "https://m.media-amazon.com/images/I/41K6Ey3-RSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5SC49BN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5SC49BN",
     "description": "Combines an integrated dual-monitor arm with electric lift and an extra-large platform, the only pick in this comparison offering both electric adjustment and integrated mounts.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "X-Large platform, integrated dual monitor arm, electric lift"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,038",
     "imageUrl": "https://m.media-amazon.com/images/I/414XZnNA-lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N383I0J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N383I0J",
     "description": "Electric Standing Desk Converter with Dual Monitor Arm, it's priced lower than Mount-It! Electric Standing Desk Converter with Dual Monitor Arm.\n\nOn the other side, Higher price than the VIVO integrated mount alternatives.",
     "specs": [
       "Platform with integrated dual monitor mount"

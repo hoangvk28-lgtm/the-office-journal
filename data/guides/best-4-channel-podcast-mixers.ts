@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JXUVBU4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BD6BC55?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BD6BC55",
     "description": "TASCAM Mixcast 4 Podcast Streaming Mixer is the top pick in this comparison. Mixcast 4 makes professional content creation easy. Stress-free touch panel control: equipped with four mic inputs and four individual headphones outputs, the mixcast 4 is always ready for podcast production without complicated settings.\n\nEnhance content with real-time sound effects: the mixcast 4 comes with eight banks of fully customizable, illuminated sound pads which can be triggered during a podcast production or live broadcast, a detail worth checking closely before choosing between this and TKLBLS 4 Channel Podcast Audio Mixer.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Mixcast 4 makes professional content creation easy",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-rqW2VOlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXD5QHKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXD5QHKM",
     "description": "TKLBLS 4 Channel Podcast Audio Mixer is a strong alternative worth comparing directly against the top pick. Equipped with a 48v phantom power switch to support condenser microphones, ensuring stable power delivery and clear, detailed audio capture for recording and streaming. Pad function reduces input signal by up to -26db to handle high-output sources and prevent distortion.\n\nHeld up against TASCAM Mixcast 4 Podcast Streaming Mixer, both cover the basics equally well, what actually separates them is includes 2 XLR inputs for microphones supporting balanced and unbalanced signals, plus stereo line inputs for audio devices.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "48v phantom power for condenser microphones",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VNGOkjoqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CK8YXWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CK8YXWK",
     "description": "Pyle 4-Channel Bluetooth Studio Audio Mixer-DJ Sound Controller Interface with is a strong alternative worth comparing directly against the top pick. This personal mixer has a USB soundcard and audio interface to record and connect to mac or PC and it has universal digital audio file compatibility. This portable 4-channel dj sound controller has bluetooth for wireless streaming and use it as an input to mix signal with other input channels.\n\nTASCAM Mixcast 4 Podcast Streaming Mixer lands in a similar spot overall, but the deciding factor between the two is the device caters multiple device connectivity because it has 4 channels.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "Record and connect to PC",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51HZ3xAKnFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ7C15FC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ7C15FC",
     "description": "Kaschun 4-Channel DJ Audio Mixer is a strong alternative worth comparing directly against the top pick. 35mm jack, with a+48v phantom power button for microphone/line/guitar/bass/keyboard input. The sound mixer has fixed issues such as insufficient compatibility of old audio mixers on the market and inability to output audio from laptops.\n\nHeld up against TASCAM Mixcast 4 Podcast Streaming Mixer, both cover the basics equally well, what actually separates them is includes mixer board*1, ac-adapter*1, type-c powercable*1,user manual*1.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "Audio device connection",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nMB7DJSWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08F8HL7T7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08F8HL7T7",
     "description": "Zoom PodTrak P4 Podcast Recorder with 4 XLR Mic Inputs is a strong alternative worth comparing directly against the top pick. 4 high quality microphone inputs with phantom power. 4 headphone outputs with individual volume control.\n\n4 programable sound pads + multi-track recording for all inputs and sound pads, which is the main thing that distinguishes this pick from TASCAM Mixcast 4 Podcast Streaming Mixer.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "4 high quality microphone inputs with phantom",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xpnBqDe5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD9TYR59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD9TYR59",
     "description": "W IN-MIX 4 Channel Audio Mixer with Bluetooth is a strong alternative worth comparing directly against the top pick. 4 versatile channels + 256 DSP effects, no external processors needed:stop buying separate effect units.\n\n48v phantom power for pro condenser mics:get broadcast-quality vocals without an external preamp, which is the main thing that distinguishes this pick from TASCAM Mixcast 4 Podcast Streaming Mixer.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "4 versatile channels + 256 DSP effects",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uPO9WofoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKGKGJ8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKGKGJ8V",
     "description": "SQWRWY 4-Channel Microphone Mixer is the most affordable pick here that still clears the capability floor for this category. This device merges signals from up to four microphones, instruments, or line-level sources into a single balanced output. Each of the four input channels features a combo jack that accepts both standard 3-pin XLR and balanced 1/4\" TRS connectors.\n\nWeighing this against TASCAM Mixcast 4 Podcast Streaming Mixer, operating without external power, it uses a high-quality parallel connection design with transformer isolation to sum signals cleanly ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. More channels than you actually need just adds desk clutter and unused knobs, so match the channel count to your real guest count.",
     "specs": [
       "4-in-1 passive audio combiner",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xM9gI5IHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00EDRUQXC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00EDRUQXC",
     "description": "Mackie 402VLZ4, 4-channel Ultra Compact Mixer with High Quality Onyx Preamps is a strong alternative worth comparing directly against the top pick. 4-channel mixer featuring mackie signature high-headroom/low-noise design. 2 boutique-quality onyx mic preamps.\n\nTASCAM Mixcast 4 Podcast Streaming Mixer lands in a similar spot overall, but the deciding factor between the two is improved rf rejection well suited to broadcast applications.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Gain staging takes some practice to get right, so budget a little setup time before your first real recording.",
     "specs": [
       "4-channel mixer featuring mackie signature high-headroom/low-noise design",

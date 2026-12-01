@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sko6c9NQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RLXZ88F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RLXZ88F",
     "description": "KODAK Luma 150 Mini Projector is the top pick in this comparison. Pocket projector produces bright, vivid video & imaging up to 150” for home entertainment; watch movies plugging in an external device, view pictures or give presentations anywhere a wall is available! Versatile device comes w/ HDMI & micro USB cables for hookup to camera, storage drive, pc, laptop & other compatible devices.\n\nCompared with AKASO WT50 Mini Projector with WiFi and Bluetooth, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: includes built-in speaker & sleek illuminated onboard controls so you can watch & listen on demand.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Real-world battery runtime at full brightness usually falls short of the marketed figure, so weigh that in before buying.",
     "specs": [
       "Pocket projector produces bright, vivid video",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aNUq2oIrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RJM3N9T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RJM3N9T",
     "description": "AKASO WT50 Mini Projector with WiFi and Bluetooth is the priciest pick in this lineup. 64lbs) design, this projector can be easily packed and taken with you on the go. It supports various wireless screen mirroring options, allowing smartphones to connect via airplay, WiFi display (miracast), eshare, or dlna.\n\n0 system, supporting installation and use of over 3 million apps from the google play store.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Lumens on ultra-compact units are often optimistic, so confirm ANSI lumens specifically rather than a peak brightness claim.",
     "specs": [
       "Super portable projector",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413twvhUDIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HNX276T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HNX276T",
     "description": "AKASO Mini Projector is a strong alternative worth comparing directly against the top pick. For projection needs from cookie decorating to movies: pocket projector produces clear and bright video/imaging for entertainment/office and creative use. Multiple wired & wireless connectivity methods: pico projector built-in type c/HDMI/av/micro sd port and come with HDMI cables, easy to hookup to camera, storage drive, pc, laptop & other compatible devices.\n\nAgainst KODAK Luma 150 Mini Projector, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: focus projector boasts 50 ANSI lumen brightness LED lamp which have a super service-life of up to 30,000 hours, supports 1080p resolution & 1000:1 contrast ratio for stunning clear widescreen imaging.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Real-world battery runtime at full brightness usually falls short of the marketed figure, so weigh that in before buying.",
     "specs": [
       "For projection needs from cookie decorating to movies",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510w5i4rLGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H38T2XY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H38T2XY8",
     "description": "Mini Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. Take your travel projector off the grid. See every detail in stunning clarity.\n\nCompared with KODAK Luma 150 Mini Projector, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: say goodbye to lag and buffering.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Lumens on ultra-compact units are often optimistic, so confirm ANSI lumens specifically rather than a peak brightness claim.",
     "specs": [
       "Take your travel projector off the grid",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315yVlhrp8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F53F8DB3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F53F8DB3",
     "description": "Magcubic 2026 Upgraded HY300PRO Mini Projector with WiFi and Bluetooth is the most affordable pick here that still clears the capability floor for this category. The 2026 hy300pro projector is 30% smaller than the previous model and 60% more compact than competitors--well suited to travel, work, or outdoor movie nights. The ​portable projector with WiFi and bluetooth streams lag-free streaming from phones, laptops, and consoles.\n\nSet it next to KODAK Luma 150 Mini Projector and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: this smart projector offers seamless access to 1,000,000 videos with a single click, eliminating the need for an external tv stick.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Real-world battery runtime at full brightness usually falls short of the marketed figure, so weigh that in before buying.",
     "specs": [
       "Portable & powerful",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fecPEtwuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8SDXMCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8SDXMCC",
     "description": "Mini Projector with Wifi and Bluetooth is a strong alternative worth comparing directly against the top pick. This smart projector comes with a built-in android os, allowing you to stream movies directly from pre-installed apps without an external tv stick. Designed as the ultimate portable mini projector for life on the go, this compact device features a built-in adjustable stand with 270° rotation.\n\nAgainst KODAK Luma 150 Mini Projector, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: say goodbye to complicated setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Lumens on ultra-compact units are often optimistic, so confirm ANSI lumens specifically rather than a peak brightness claim.",
     "specs": [
       "Smart projector comes with a built-in android",

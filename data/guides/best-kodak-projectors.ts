@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sko6c9NQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RLXZ88F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RLXZ88F",
     "description": "KODAK Luma 150 Mini Projector is the top pick in this comparison. Pocket projector produces bright, vivid video & imaging up to 150” for home entertainment; watch movies plugging in an external device, view pictures or give presentations anywhere a wall is available! Versatile device comes w/ HDMI & micro USB cables for hookup to camera, storage drive, pc, laptop & other compatible devices.\n\nIncludes built-in speaker & sleek illuminated onboard controls so you can watch & listen on demand, which is the main thing that distinguishes this pick from KODAK Luma 150 Portable Mini Projector.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Pocket projector produces bright, vivid video",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31SscMEPxpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9WPTQ4K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9WPTQ4K",
     "description": "KODAK Luma 150 Portable Mini Projector is the most affordable pick here that still clears the capability floor for this category. 5 hours on a single charge. 5 oz, this pocket projector is designed for easy travel, fitting effortlessly into any bag for business trips, meetings, or camping adventures.\n\nKODAK Luma 150 Mini Projector lands in a similar spot overall, but the deciding factor between the two is effortlessly mirror your screen with miracast and airplay, connecting compatible devices like iphone, android, and windows without the need for cables.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Portable power",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qVYtmoC0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMGY2K6L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMGY2K6L",
     "description": "KODAK Luma 150 Type 4 Pocket DLP Pico Projector Kit is a strong alternative worth comparing directly against the top pick. Effortlessly share media from your compatible android, ios, or windows devices without cables using the kodak luma 150 pocket DLP pico projector. Instantly set up your entertainment or presentation space with the included carrying case, tripod, and 60-inch screen.\n\nKODAK Luma 150 Mini Projector lands in a similar spot overall, but the deciding factor between the two is transform your viewing space with a screen size of up to 120 inches for immersive movies, gaming, or professional presentations.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Seamless wireless streaming",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31k1SdBIa9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RB7P439?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RB7P439",
     "description": "KODAK Luma 350 Portable Smart Projector is a strong alternative worth comparing directly against the top pick. Discover cinema-quality imaging with the kodak luma 350, a portable smart projector that brings crystal-clear visuals to life with its advanced DLP technology. Effortlessly connect your smart devices through wi-fi, bluetooth, HDMI, and USB for a seamless multimedia experience.\n\nBuilt-in speakers deliver powerful sound, allowing you to enjoy your favorite movies and games without the need for external equipment, which is the main thing that distinguishes this pick from KODAK Luma 150 Mini Projector.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Revolutionary projection",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414z7k7kOGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FTT4NJXQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FTT4NJXQ",
     "description": "KODAK Luma 150 Kit 2 Mini Projector is a strong alternative worth comparing directly against the top pick. The kodak luma 150 pocket projector enables cable-free screen sharing via miracast and airplay, allowing streaming from compatible devices. Designed for those on the move, this compact pocket projector ensures easy transport and setup, fitting seamlessly in your bag as a mini projector for iphone.\n\nWeighing this against KODAK Luma 150 Mini Projector, transform any space with a 120-inch display for an enhanced movie, gaming, or presentation experience ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Wireless sharing simplified",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51y1eGYinyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMGX3GKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMGX3GKJ",
     "description": "KODAK Portable Mini Projector with Screen is a strong alternative worth comparing directly against the top pick. The kodak luma 150 projector provides a setup with a 60-inch foldable screen, suitable for immediate use. Effortlessly stream from compatible devices using miracast or airplay, eliminating the hassle of cables.\n\n5 hours of use, enjoy uninterrupted viewing sessions anywhere.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Complete projection kit",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31SeGPhCcZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6DTBVXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6DTBVXS",
     "description": "KODAK Luma 500 Mini Projector is a strong alternative worth comparing directly against the top pick. The kodak luma 500 mini projector transforms any space into a home theater with its native 1080p resolution and support for 4K input. 0 os, enjoy seamless streaming of your favorite shows without needing external devices.\n\nHeld up against KODAK Luma 150 Mini Projector, both cover the basics equally well, what actually separates them is featuring a built-in 2-hour eco-mode battery, this mini projector facilitates cinema-quality projections anywhere, no external power needed.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Cinematic projection power",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bLHE2eLSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6DW2P4Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6DW2P4Q",
     "description": "KODAK Luma 500 Mini Projector with WiFi and Bluetooth is the priciest pick in this lineup. Access netflix effortlessly with the kodak luma 500, a netflix certified tv projector providing straightforward app access.\n\nWeighing this against KODAK Luma 150 Mini Projector, enjoy up to 2 hours of movie viewing with the kodak luma 500’s eco-mode battery, well suited to outdoor use ends up being the detail that matters most for most buyers.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Google tv streaming",

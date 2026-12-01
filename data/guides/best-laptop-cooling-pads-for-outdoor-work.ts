@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,140",
     "imageUrl": "https://m.media-amazon.com/images/I/41qFs-R9Q1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01G2RL026?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01G2RL026",
     "description": "Purpose-built for extended sessions away from a desk, with a cushion for comfort, an attached mouse pad for full workstation function, and active cooling.\n\nCushion adds comfort for extended outdoor work sessions. On price, it's actually priced above LIANGSTAR Laptop Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "Cushioned lap pad",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,775",
     "imageUrl": "https://m.media-amazon.com/images/I/513ogekjTDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H5FBRD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H5FBRD4",
     "description": "The cheapest active-cooling option in this comparison, suited to outdoor work on a stable table surface like a picnic bench or patio table.\n\nOn the other side, Standard raised stand, needs a stable surface rather than lap or uneven placement.",
     "specs": [
       "2 large fans"
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Explicitly slim and portable, useful for carrying to an outdoor work location like a park, patio, or co-working outdoor space.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Explicitly slim, portable design",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "45,172",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "The real tradeoff against that pick: Raised stand design, best on a stable table surface outdoors.\n\nOn the other side, Raised stand design, best on a stable table surface outdoors.",
     "specs": [
       "Slim, portable design"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "10,756",
     "imageUrl": "https://m.media-amazon.com/images/I/41aQ9tiORbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N9L5934?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N9L5934",
     "description": "The highest rating in this comparison, a lap-desk design that works well for outdoor seating without a table, like a park bench or blanket.\n\n6\"-17\" Laptop Cooler Cooling Pad.\n\nOn the other side, Verify whether this includes an active cooling fan or relies on passive airflow.",
     "specs": [
       "Lap desk design"

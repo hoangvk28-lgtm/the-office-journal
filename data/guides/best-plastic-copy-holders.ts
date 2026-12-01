@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-NrkpEsmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00004Z5QZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00004Z5QZ",
     "description": "Fellowes Letter Sized Non-Magnetic Copyholder is the top pick in this comparison. Includes a removable line guide for highlighting text. Non-magnetic; made of sturdy, impact-resistant plastic.\n\n5 x 11 Inches covers similar ground, though easel back extends for height and angle adjustment is what tips the choice one way or the other.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Removable line guide for highlighting text",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41U88TYE19L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7SFJY17?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7SFJY17",
     "description": "5 x 11 Inches is a strong alternative worth comparing directly against the top pick. Stand---our sign holder is made of transparent and high-quality acrylic. Holder---the base of our flyer stand is a widened and thickened upgraded version, which is stable and durable and will not tip over.\n\nWeighing this against Fellowes Letter Sized Non-Magnetic Copyholder, stand---simply insert the acrylic panel into the base to display your sign ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Stand---our sign holder is made of transparent and high-quality acrylic",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311tu6I1GRS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006IC46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006IC46",
     "description": "Fellowes Kopy-Aid Black Letter Copyholder (11053) is a strong alternative worth comparing directly against the top pick. Places documents at eye-level to improve comfort and efficiency. Adjustable tilt customizes viewing angle to help prevent neck strain.\n\nSide by side with Fellowes Letter Sized Non-Magnetic Copyholder, the real difference worth noting is removable line guide magnet hold documents securely in place.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Places documents at eye-level to improve comfort and efficiency",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MWahKG6HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D83BBP9Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D83BBP9Y",
     "description": "5x11 Inches 2 Pack T Shape Desktop Display Stand is a strong alternative worth comparing directly against the top pick. T-shaped sign holder, double-sided vertical display clearly, effectively display the content of the poster. The stand is made of high quality clear acrylic that provides a high-definition display and is durable.\n\nWeighing this against Fellowes Letter Sized Non-Magnetic Copyholder, pay attention to peel the protective film on the surface of the acrylic sign ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Double sided display stand",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c1Yx5zHJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0002LD1HG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0002LD1HG",
     "description": "Fellowes Office Suites Desktop Copyholder with Memo Board is a strong alternative worth comparing directly against the top pick. Three-in-one copyholder/document holder, memo board and clipboard. Adjustable tilt customizes viewing angle by up to 45 degrees.\n\nLine guide glides up or down and swings out of the way when not in use, a detail worth checking closely before choosing between this and Fellowes Letter Sized Non-Magnetic Copyholder.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A copy holder loaded with a thick stack of papers puts real weight above the base, and a narrow or light base can tip forward on a desk that gets bumped often, so check the base footprint if you'll load it heavily.",
     "specs": [
       "Three-in-one copyholder/document holder, memo board and clipboard",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415l033KBIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDK47LFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDK47LFW",
     "description": "5x11 Acrylic Sign Holder, T-Shape Double-Sided Menu Stand, 2 Pack is the best-value option in this roundup, priced lowest without a real capability gap. 5 x 11 sign holder has protective film on both panels to prevent scratches during shipping. Made from high-transparency plastic material, this clear sign holder provides a professional way to display menus, advertisements, certificates, photos, brochures, and documents.\n\nSet next to Fellowes Letter Sized Non-Magnetic Copyholder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A copy holder that clips onto a monitor bezel needs the bezel to fall within its stated compatible thickness range, an ultra-thin modern bezel can be too narrow for some clip designs to grip securely.",
     "specs": [
       "Remove protective film before use",

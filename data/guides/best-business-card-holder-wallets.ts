@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XUW+6POKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07F1X78P2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07F1X78P2",
     "description": "Padike Business Card Holder/ Case Professional PU Leather & Stainless Steel is the top pick in this comparison. Business card holder is made of high quality PU leather and stainless steel. Lightweight, high quality, elegant design.\n\nAgainst MaxGear Business Card Holder Case, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Business card holder is made of high quality PU leather and stainless steel",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51utYL6KA-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074TZ9TS1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074TZ9TS1",
     "description": "MaxGear Business Card Holder Case is a strong alternative worth comparing directly against the top pick. Upgraded stitched construction for long-lasting use: unlike glued card holders that crack or split over time, maxgear business card holder features reinforced stitching for a tighter, more durable build. 7 inches stores business cards, id cards, and more.\n\nPadike Business Card Holder/ Case Professional PU Leather & Stainless Steel lands in a similar spot overall, but the deciding factor between the two is this slim business card carrier fits comfortably in a shirt pocket, jacket, or handbag.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Upgraded stitched construction for long-lasting use",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DHm+IZ-+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S15LNWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S15LNWH",
     "description": "Ocadux Cofee Leather Business Card Holder Case for Men or Women Pocket Business is a strong alternative worth comparing directly against the top pick. Approximately holds up to 25 business cards, credit cards and id cards. The PU leather business card holder is endowed with fine texture and comfortable tactile impression for refined PU leather.\n\nPadike Business Card Holder/ Case Professional PU Leather & Stainless Steel covers similar ground, though stylish design and sturdy construction, interior pockets hold business cards, or credit cards is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "High capacity",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415Ey+R-oxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCRZ5P2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCRZ5P2H",
     "description": "Wallet for Men, Mens Minimalist Wallet 9-13 Cards, Slim Compact RFID Wallet is the priciest pick in this lineup. Unlike traditional leather wallet, this mens slim wallet is equipped with the ejection mechanism. This mens minimalist wallet holds up to 12+ cards.\n\nThe gap between this and Padike Business Card Holder/ Case Professional PU Leather & Stainless Steel isn't in the essentials, it shows up in this leather wallet is packaged in a beautiful premium box and it is great choice for men.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Quick access",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311Ldr-cisL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01NCMKRR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01NCMKRR6",
     "description": "Business Card Holder is a strong alternative worth comparing directly against the top pick. Slim style design business card holder for both men and women. The well suited first impression on your customers.\n\nWeighing this against Padike Business Card Holder/ Case Professional PU Leather & Stainless Steel, stores approximately 13-18 business cards depending on thickness ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Slim style design business card holder for both men and women",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qx3OfG9lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078X783Z7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078X783Z7",
     "description": "RFID Blocking Wallet is a strong alternative worth comparing directly against the top pick.\n\nSet next to Padike Business Card Holder/ Case Professional PU Leather & Stainless Steel, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "See full specifications on the product listing"

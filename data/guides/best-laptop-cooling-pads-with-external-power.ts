@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "The box contents explicitly list a 36W power adapter alongside the cooler itself, confirming genuine external power rather than reliance on your laptop's own USB port. This means the fan and hub can run at full power without drawing from your laptop's battery or competing with other USB-powered accessories.\n\nConfirmed external power adapter included in the box. On price, it's actually priced above llano V12 Laptop Cooling Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Adds one more cable and adapter to manage.",
     "specs": [
       "36W power adapter included",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mZs4mzS3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYC7T38X",
     "description": "This variant's box contents also explicitly list a 36W AC power adapter, matching its sibling above with confirmed external power, and adds a spare dust filter on top for immediate swapping. A real-time LED display shows fan speed directly, useful feedback when running at full power independent of your laptop's own port.\n\nOn the other side, Adds one more cable and adapter to manage.",
     "specs": [
       "36W AC power adapter included",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41j-FtJD3ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMP5LX5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMP5LX5G",
     "description": "This pad's thermoelectric Peltier cooling can reach its stated maximum 20W performance only with a compatible 20W USB adapter, which the listing is explicit is sold separately, not included in the box. Connected to a laptop or a standard 5W adapter, it still delivers a documented 5W of cooling performance, a real but reduced capability without the extra adapter purchase.\n\nOn the other side, Different mechanism than fan-based external power picks.",
     "specs": [
       "Compatible with 20W adapter (sold separately) for max power",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51aN6hnmwWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLD8YSJ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLD8YSJ3",
     "description": "The listing states USB power delivery is compatible with either a direct laptop connection or an adapter, language that suggests some external power flexibility without confirming a specific adapter is included in the box or specifying its wattage. Treat this as ambiguous rather than confirmed external power until you verify directly with the seller if this distinction matters to your purchase decision.\n\nThe real tradeoff against that pick: Adapter compatibility is not clearly confirmed as included.\n\nOn the other side, Mid-to-high price point without a confirmed external power benefit.",
     "specs": [
       "USB power, stated compatible with an adapter (unspecified wattage, not confirmed included)",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D6J56NS",
     "description": "We're including this pad honestly as USB-powered only, with no external adapter mentioned anywhere in its listing, despite its premium price and top-tier documented 5000 RPM fan speed. Its 3-port USB hub runs on an independent data line, but that's separate from the fan's own power source, which remains your laptop's USB port.\n\nOn the other side, Highest price in this guide despite lacking external power.",
     "specs": [
       "USB-powered only, no external adapter",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EAHvL+KZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BMYW2JD",
     "description": "Like its higher-RPM sibling, this pad's listing does not mention any external power adapter, relying entirely on your laptop's USB port for power. It documents a 4200 RPM turbofan and the same sealed foam and bottom intake design targeting rear-exhaust laptops.\n\nOn the other side, No RGB or hub extras.",
     "specs": [
       "USB-powered only, no external adapter",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51Tb3323xjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DS24TG",
     "description": "Despite sharing a brand with our two confirmed external-power picks above, this V10 model's listing does not mention an included power adapter, relying on its dual USB-An and USB-C ports for power instead. This is a reminder that external power is not consistent across an entire product line even from the same manufacturer.\n\nThe real tradeoff against that pick: No external power adapter, unlike its V12 siblings.\n\nOn the other side, No stated DB figure.",
     "specs": [
       "USB-powered only, no external adapter mentioned",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "Despite being the most expensive pad in this entire research pool, Razer's listing does not describe an external power adapter, meaning it draws entirely from your laptop's USB port like most competitors here. Its airtight pressure chamber, adaptive smart cooling, and long-lifespan brushless fan are strong engineering features, just not on the external power axis this guide covers.\n\nOn the other side, Requires Razer Synapse software for full customization.",
     "specs": [
       "USB-powered only, no external adapter",

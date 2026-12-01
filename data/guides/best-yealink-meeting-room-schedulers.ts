@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Wu0LTo6nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GP93LSPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GP93LSPG",
     "description": "Yealink Mount Kits for RoomPanel-E2 is our overall pick in this lineup. Designed specifically for yealink roompanel-e2 touch panel devices for secure and professional installation. Includes multiple mounting kit configurations to accommodate various installation preferences and room layouts.\n\nAgainst Yealink Mount Kits for RoomPanel Plus, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Compatible device",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21lr3wEHObL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GP91TFGY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GP91TFGY",
     "description": "Yealink Mount Kits for RoomPanel Plus is the best-value option in this roundup, priced lowest without a real capability gap. Designed specifically for yealink roompanel plus-e2 video conferencing touch panels. Includes multiple mounting kit configurations for flexible installation on walls or other surfaces.\n\nYealink Mount Kits for RoomPanel-E2 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Compatible device",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qIKRq8F8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBFJZRD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBFJZRD5",
     "description": "Yealink A10-020 All-in-One Video Conferencing System with CTP18 Touch Panel is the priciest pick in this lineup. The meetingbar a10 integrates a 4K camera, 8 mems microphones, speaker, computing unit, android os, wi-fi, and bluetooth into one compact device for home offices and small meeting rooms. Includes the ctp18 8-inch touch panel for seamless meeting control, supporting native microsoft teams and zoom experiences.\n\nYealink Mount Kits for RoomPanel-E2 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "All-in-one video bar",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21X4kCp6nxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FV15GB63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FV15GB63",
     "description": "Yealink Roomcast E2 Wireless Presentation & Collaboration System is a strong alternative worth comparing directly against the top pick.\n\nYealink Mount Kits for RoomPanel-E2 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Manufacturer number",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41++U6zBIxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNQRQHRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNQRQHRH",
     "description": "Yealink RoomPanel Plus E2 is a strong alternative worth comparing directly against the top pick. Now you can enjoy smoother collaboration and hardware-backed security to safeguard your data. The roompanel plus e2 is designed for easy viewing and smooth usability in modern workspaces.\n\nChecking meeting room availability is now effortless with high-visibility, full-RGB LED bars, a detail worth checking closely before choosing between this and Yealink Mount Kits for RoomPanel-E2.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Now you can enjoy smoother collaboration and hardware-backed security to safeguard your data",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YXGcnIAFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD3CHNCP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD3CHNCP",
     "description": "Yealink Bluetooth Speakerphone SP96 Support Daisy-Chain 26H Talk Time Teams is a strong alternative worth comparing directly against the top pick. 65Mm speaker to maximize coverage of sound, ultra-wideband calling technology ensures that every detail is conveyed clearly, making conversations more vivid and realistic. Yealink's self-developed ai noise reduction algorithm effectively eliminates ambient noise, filtering out over 1,000 sounds (such as keyboard taps or ac hum), ensuring accurate speech reproduction.\n\nThe gap between this and Yealink Mount Kits for RoomPanel-E2 isn't in the essentials, it shows up in connect one device to your PC as the host via USB cable.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Outstanding audio quality",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zq8vlTaZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLHR4WDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLHR4WDG",
     "description": "Yealink ROOMPANEL E2 8 in. Android Based E2 Version Room Scheduling Panel Black is a strong alternative worth comparing directly against the top pick.\n\nAgainst Yealink Mount Kits for RoomPanel-E2, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Maximum video resolution",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DNjTiPoyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZMNM8MS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZMNM8MS",
     "description": "Yealink Roompanel E2 All-in-One Meeting Room Scheduling Panel, 1303172 is a strong alternative worth comparing directly against the top pick.\n\nYealink Mount Kits for RoomPanel-E2 is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "See full specifications on the product listing"

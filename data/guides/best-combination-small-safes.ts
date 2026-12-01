@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "18027",
     "imageUrl": "https://m.media-amazon.com/images/I/41oN5m8A2mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005K6JQXQ",
     "description": "This is a genuine mechanical combination, set-your-own four-digit combination with no batteries required, from Master Lock, a brand specializing in mechanical locking hardware. A tether cable secures it to a fixed object rather than mounting hardware.\n\nA dedicated ear bud or charging cable access port lets you charge devices while locked inside, and shock-absorbing foam construction is designed to be water-resistant, useful for travel where a dead battery would otherwise be a real risk.\n\nTether cable specifically fits travel and dorm settings.",
     "specs": [
       "True mechanical 4-digit combination, no batteries",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "9964",
     "imageUrl": "https://m.media-amazon.com/images/I/31iXiZaJiIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077K1YH8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077K1YH8Z",
     "description": "A zinc alloy combination lock provides the second genuine mechanical, no-battery locking mechanism in this comparison, paired with anti-pry steel construction and a foam-padded interior. Explicitly rated for cash, jewelry, documents, and firearms together.\n\nSmall enough to store discreetly and portable for travel, this trades mounting capability for the ability to relocate the safe easily between homes or living situations, with no battery to ever run out.\n\nExplicitly rated for a broad range of items including firearms. Both are worth keeping in mind before deciding.",
     "specs": [
       "True mechanical zinc alloy combination lock, no batteries",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "2541",
     "imageUrl": "https://m.media-amazon.com/images/I/317kzwqRXbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004LAMJVI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004LAMJVI",
     "description": "A resettable three-digit mechanical combination provides keyless, battery-free convenience, our third genuine mechanical pick, and a tethering cable secures it to a fixed object for campus, coffee shop, or office use. Solid steel construction backs the physical protection.\n\n6\" interior), this is best suited to compact items like keys, cash, credit cards, and USB drives rather than bulkier valuables.",
     "specs": [
       "True mechanical 3-digit combination, no batteries",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "We're including this honestly as a digital keypad design, not a true mechanical combination, since it functions similarly (entering a numeric code) but requires batteries rather than a mechanical dial. A magnetic auto-locking door and reinforced solid steel construction with dual door locking bolts back the physical security.\n\nPre-drilled mounting holes let you anchor it, and two emergency keys back up the keypad if the code is forgotten or batteries die, at the lowest price among the mountable steel options here.\n\nLowest price among the mountable steel options here. That said, digital keypad requires batteries, not a true no-battery mechanical combination.",
     "specs": [
       "Digital keypad (battery-powered), not mechanical",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3167",
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "Also a digital keypad design rather than a true mechanical combination, but with useful electronic-specific features a mechanical lock can't offer: an automatic interior light and a low-battery warning light before the batteries actually die. A three-wrong-entries lockout adds a real deterrent.\n\nReinforced alloy steel with pry-resistant concealed hinges backs the security, and an included waterproof/fireproof document bag adds protection for cash or paper items bundled inside.",
     "specs": [
       "Digital keypad (battery-powered), not mechanical",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "A digital keypad design, not mechanical, but it supports two separate access codes simultaneously, useful if two people need independent access rather than sharing one combination. SPCC steel construction with 18mm dual locking bolts backs the physical security.\n\nHidden pry-resistant hinges reinforce the code system, and the package includes an anti-scratch carpet liner plus a full manual walking through the two-code setup.\n\nSupports two independent codes, a feature mechanical combination locks don't typically offer.",
     "specs": [
       "Digital keypad (battery-powered), not mechanical",
@@ -344,7 +344,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "298",
     "imageUrl": "https://m.media-amazon.com/images/I/41L5x2i66HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX2969Y8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX2969Y8",
     "description": "Digital keypad access, not mechanical, but with a useful shared-living-space feature: a wrong password entered 3 times triggers a 60-second alarm with a mute mode available for discreet use. Two steel lock bolts and embedded doors provide physical protection, and reserved anchoring holes let you secure it in a cabinet or wall.\n\nThree unlocking ways, keypad, key, and external battery case, prevent a full lockout, though the listing directly states this is NOT fireproof despite including a separate fireproof bag for documents.\n\nThe standout detail is that alarm deterrent with mute mode specifically addresses shared-living-space privacy. Balancing that out, digital keypad requires batteries, not a true no-battery mechanical combination.",
     "specs": [
       "Digital keypad (battery-powered), not mechanical",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "187",
     "imageUrl": "https://m.media-amazon.com/images/I/41BeFzmCRBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F98ZD7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F98ZD7P4",
     "description": "A digital keypad design, not mechanical, with a customizable 3-8 digit password for flexible code length rather than a fixed 3-4 digit format. Reinforced solid steel wall structure with double solid door bolts and pry-proof steel doors backs the security.\n\nTwo expansion bolts and four pre-drilled mounting holes make this mountable, and a magnetic lock auto-locks for convenience, at the smallest confirmed footprint among the digital keypad picks here.\n\nCustomizable 3-8 digit code length, more flexible than fixed-length competitors.",
     "specs": [
       "Digital keypad (battery-powered), 3-8 digit customizable code",

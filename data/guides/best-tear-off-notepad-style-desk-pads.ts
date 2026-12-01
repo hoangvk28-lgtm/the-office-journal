@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CRSkxfDLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BS2L4Z3F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BS2L4Z3F",
     "description": "This Weekly Planner Pad is the sensible default for task lists: it is split into multiple sections, so you can separate priorities, calls and errands rather than keeping one long list.\n\nThe seller says the paper resists bleed-through from pens and markers, and a sturdy backing lets you write on it away from the desk. The design is minimal, which suits a shared or professional workspace.\n\nThe listing does not give dimensions or sheet count, so check both before ordering.",
     "specs": [
       "Layout: to-do list with multiple sections",
@@ -64,7 +64,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tSvjh5-rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PTWYL23?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PTWYL23",
     "description": "The Yoment pad is the pick if you want the planner to brighten the desk: 52 undated weekly sheets with hand-drawn artwork in blue.\n\nUndated sheets mean you can start any week of the year without wasting pages, and the layout includes space for a shopping or to-do list.\n\nThe decorative style may feel busy on a minimal desk, and the listing does not state dimensions or paper weight.",
     "specs": [
       "Sheets: 52, undated, weekly",
@@ -92,7 +92,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419we1QYXjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB2Z6V3S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB2Z6V3S",
     "description": "The CDXHOME pad is the one to choose if you plan by the month: an undated monthly planner with 52 sheets, 100gsm paper and a sturdy cardboard backing.\n\nA monthly grid gives a better view of deadlines and appointments than a weekly sheet, and heavier paper should reduce bleed-through.\n\nThe listing describes it as A4-sized and also as 8 x 11 inches, which do not match exactly; check the current listing if size matters.",
     "specs": [
       "Layout: monthly, undated",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51N2uxMO+NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVXHFWQ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVXHFWQ1",
     "description": "The zicoto weekly planner is the lowest-priced pad here and one of the more structured: each of its 52 sheets has daily sections, priority spaces and a built-in habit tracker.\n\nIt uses 100gsm paper, which should handle most pens without bleeding through.\n\nThe colorful design is bold, and the extra sections leave less free space for notes. The listing does not give dimensions.",
     "specs": [
       "Layout: weekly, daily sections, priorities, habit tracker",
@@ -153,7 +153,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41j3yyiW3TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08XLWVF9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08XLWVF9W",
     "description": "The Weekly Planning Pad is a straightforward day-by-day planner: an undated weekly spread with a notes section, enough sheets for a year, on 100gsm paper that the seller says reduces ink bleed.\n\nIt suits people who plan each day of the week separately rather than keeping one list.\n\nIts listing is almost identical to the Weekly Planner Notepad further down, so compare the current prices and choose the cheaper one if the designs look the same to you.",
     "specs": [
       "Layout: weekly day spread with notes",
@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BQnZr++BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0921LD54S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0921LD54S",
     "description": "The Clear Mind Concepts planner is the pick if you want the week to be impossible to miss: at 11.3 x 16.5 inches it is the largest pad here, big enough to sit in front of the keyboard as a working surface.\n\nIt has 52 undated tear-off sheets with space for schedule, goals, priorities and daily planning, and Clear Mind Concepts says the paper resists bleed-through from pens, markers and highlighters.\n\nIt costs about twice as much as the other pads at the time of writing and needs a clear stretch of desk.",
     "specs": [
       "Size: 11.3 x 16.5\"",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21Gg2xxljyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RYP1SRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RYP1SRV",
     "description": "The Notsu pad is a weekly planner aimed at office workers who want to replace sticky notes and scattered reminders with one sheet on the desk.\n\nThe listing focuses on the idea rather than the product: it does not give sheet count, dimensions, paper weight or a clear layout description.\n\nCheck the product images before buying; the other pads here are better documented at similar prices.",
     "specs": [
       "Layout: weekly (details not listed)"
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uaynWipxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P58NVTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P58NVTV",
     "description": "This Weekly Planner Notepad appears to be a near-twin of the Weekly Planning Pad above: an undated weekly day spread with a notes section on 100gsm paper.\n\nThe seller also markets it as a gift, which suits a pad bought for someone else.\n\nIf the two look the same to you, choose whichever is cheaper at the time you buy.",
     "specs": [
       "Layout: weekly day spread with notes",

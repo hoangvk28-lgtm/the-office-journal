@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "307",
     "imageUrl": "https://m.media-amazon.com/images/I/41sEyXE5tML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091Y79CXZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091Y79CXZ",
     "description": "The cheapest board in this comparison, portable and magnetic, ideal for a tight student budget and dorm-desk footprint.",
     "specs": [
       "10 x 10 in, portable, magnetic"
@@ -154,7 +154,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,356",
     "imageUrl": "https://m.media-amazon.com/images/I/41FLEFa9xDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVM9YJCS",
     "description": "The largest writing area in this comparison for study notes and practice problems, with a substantial review base backing its durability.",
     "specs": [
       "16 x 12 in, double-sided, magnetic"
@@ -176,7 +176,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,055",
     "imageUrl": "https://m.media-amazon.com/images/I/41+fn-v10QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRZZ26FS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRZZ26FS",
     "description": "Same 16x12 footprint as the AMUSIGHT pick above at a slightly lower price and marginally higher rating.",
     "specs": [
       "16 x 12 in, magnetic"
@@ -198,7 +198,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "723",
     "imageUrl": "https://m.media-amazon.com/images/I/31W4Q2LBraL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PHHT8DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PHHT8DM",
     "description": "Combines whiteboard and storage, useful for keeping pens, notes, and small study materials organized on a limited dorm desk.",
     "specs": [
       "Glass surface with organizer"
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "279",
     "imageUrl": "https://m.media-amazon.com/images/I/313bG76j1CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMZYK585?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMZYK585",
     "description": "Organizer functionality at a lower price than the Varhomax option, a reasonable middle ground for budget-conscious students.",
     "specs": [
       "Dry erase surface with organizer accessories"

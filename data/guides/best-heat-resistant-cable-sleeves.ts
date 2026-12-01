@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51px9r3-ZqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLVVJNJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLVVJNJ8",
     "description": "Split Braided Sleeve Cable Management Wire Loom Cord Covers is the strongest all-around choice here. If you want a clean professional solution to keep cables tidy, look no further. We will highly recommend you to purchase this wire loom if you have any pets who love wires, stop them from chewing on your cables, braided cable management sleeve help you solve a big trouble, right?\n\nLiBull Split Wire Loom Automotive is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "If you want a clean professional solution to keep cables tidy",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AeC8TnHkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYQX3GKS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYQX3GKS",
     "description": "LiBull Split Wire Loom Automotive is a strong alternative worth comparing directly against the top pick. This split wire loom is available in 1/2\"(or 1/4\", 3/8\", 3/4\", 1\") inner diameter, and 10ft (or 25ft, 60ft, 120ft) length, multiple specifications to choose from. Upgraded with high-grade polypropylene (pp), this automotive wire loom is self-extinguishing within 30 seconds.\n\nSplit Braided Sleeve Cable Management Wire Loom Cord Covers lands in a similar spot overall, but the deciding factor between the two is no need to disconnect plugs or cut connectors!.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Multi-cable management",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51C1Wd1Fm0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFMLVWHR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFMLVWHR",
     "description": "2:1 Heat Shrink Wire Loom Braided Cable Sleeves, Heat Resistant Fabric Woven is a strong alternative worth comparing directly against the top pick. Clean, professional finish with no slipping or frayed ends. Well suited to engine bays, under the hood, and near motors.\n\nAgainst Split Braided Sleeve Cable Management Wire Loom Cord Covers, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Tight & durable fit",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GpISM0mIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CRSJP9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CRSJP9W",
     "description": "Heat Shroud Sleeve Aluminized Sleeving Express Aluminized Hose and Silver Hose is a strong alternative worth comparing directly against the top pick. Pliable for tight bends, you can trim to desired length, very easy to intall and use it. Titanium wrap is engineered to be stronger than most wraps and more for improved thermal performance and reliability.\n\nSet next to Split Braided Sleeve Cable Management Wire Loom Cord Covers, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Width is 3.8 inch (95mm)",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zFysGBf0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZXSYW44?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZXSYW44",
     "description": "Uxcell Insulation Cable Protector is a strong alternative worth comparing directly against the top pick. 3mm; working temp range:, 30°c~+600°c; working voltage: 500v~800v; flame resistance: vw-1. This heat sleeve fiberglass are for high temperature applications, also, it keeps wire neat and organized.\n\nSplit Braided Sleeve Cable Management Wire Loom Cord Covers lands in a similar spot overall, but the deciding factor between the two is this product is made of alkali-free fiberglass.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "5.0 Meter / 16.4 feet; inner diameter: 6mm; thickness: 0.3mm",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WU75IWs0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSRK2L9P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSRK2L9P",
     "description": "YoRise Fiberglass Heat Shield Sleeve is the most affordable pick here that still clears the capability floor for this category. This wire heat shield sleeve is made of high-quality fiberglass, elastic, with excellent toughness and insulation. This fiberglass sleeve is specially designed for wire protection.\n\nSplit Braided Sleeve Cable Management Wire Loom Cord Covers covers similar ground, though this wire heat shield sleeve can withstand a temperature range from 572°f to 932°f is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "High-quality material",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51mENyzyFFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4XVVP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4XVVP7",
     "description": "This Japanese-style pad uses a superfine lycra surface designed for smooth mouse movement, 31.5 x 11.8 inches, and is listed as waterproof and easy to clean.\n\nIts shallow depth covers keyboard and mouse but not much else.",
     "specs": [
       "Size: 31.5 x 11.8\"",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gkU-NECWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6F1NLF6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6F1NLF6",
     "description": "The One Piece mat is 31.5 x 13.8 inches, slightly deeper than the standard strips, with a non-slip rubber base and a smooth surface. It's marketed for teens.\n\nIt costs more than the unlicensed designs at the time of writing.",
     "specs": [
       "Size: 31.5 x 13.8\"",
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NgFvaxkcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDVDWS3Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDVDWS3Y",
     "description": "This low-cost pad features a bold crimson sun design at 31.5 x 11.8 inches, under $10 at the time of writing, and is described as easy to clean.\n\nThe listing gives little construction detail.",
     "specs": [
       "Size: 31.5 x 11.8\"",
@@ -126,7 +126,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M-DzEIbIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKC41B9Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKC41B9Z",
     "description": "The Jujutsu Kaisen mat is 31 x 15 inches, deeper than most here, and the listing says it doubles as a writing surface as well as a mouse pad.\n\nIt was the most expensive pad here at the time of writing.",
     "specs": [
       "Size: 31 x 15\"",
@@ -156,7 +156,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CxSJT3zfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVDT5WXM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVDT5WXM",
     "description": "The FreeNook combines Japanese Ukiyo-e waves with sports cars on a white background, under $10 at the time of writing, and is described as large and easy to clean.\n\nIts exact dimensions aren't given in the listing summary.",
     "specs": [
       "Design: Ukiyo-e waves and cars, white",
@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nx6Ohpz0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFTFQ25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFTFQ25",
     "description": "This low-cost pad's listing emphasizes printing that stays clear and bright after repeated washing, useful for a cloth pad that will need cleaning. It's 31.5 inches wide.\n\nIts depth and design details aren't fully stated in the listing summary.",
     "specs": [
       "Width: 31.5\"",
@@ -215,7 +215,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+eUTIvcFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6DX394S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6DX394S",
     "description": "The SEIFUD is the largest and best-specified pad here: 35.4 x 15.7 inches, with a waterproof coating and reinforced stitched edges, in an artistic anime-style design.\n\nIt was under $20 at the time of writing.",
     "specs": [
       "Size: 35.4 x 15.7\"",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511QYx3A7WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKBY9G7L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKBY9G7L",
     "description": "The Dragon Ball Z mat matches the Jujutsu Kaisen mat's format: 31 x 15 inches, usable as a mouse pad or writing surface, at a lower price at the time of writing.",
     "specs": [
       "Size: 31 x 15\"",

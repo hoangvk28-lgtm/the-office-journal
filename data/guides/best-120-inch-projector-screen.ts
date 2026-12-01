@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aEbITPlHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G44NHJ5M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G44NHJ5M",
     "description": "120inch Projector Screen with Stand: Portable Projector Screen Outdoor Indoor is the top pick in this comparison. Unshakably stable base and support: this projection screen features a sturdy base and support, extended and reinforced, effectively addressing instability issues common in screen stands. Cinema-grade viewing experience: integrated installation ensures the projection screen fits perfectly to the frame, eliminating wrinkles even at the edges.\n\nHeld up against Mdbebbron 120 inch Projector Screen 16:9 Foldable Anti-Crease Portable, both cover the basics equally well, what actually separates them is portable design, easy to carry: this portable projection screen comes with a dedicated storage bag for easy transport, making it ideal for outdoor camping and similar activities.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Unshakably stable base and support",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Tix-q+A6S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FB6VW1M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FB6VW1M",
     "description": "Mdbebbron 120 inch Projector Screen 16:9 Foldable Anti-Crease Portable is the most affordable pick here that still clears the capability floor for this category. Compact one-piece, lightweight and folding design. Ideal choice for home theater movie, office, education, conference room presentation, public display, outdoor movie and more.\n\nMade with natural polyester fabric that the projection is sharper and brighter than most other projection screens, the projecor screen are thicken and smooth, no wrinkle when folded / crushed, a detail worth checking closely before choosing between this and 120inch Projector Screen with Stand: Portable Projector Screen Outdoor Indoor.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Convenient to storage and carry",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510XAR4SvBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VFMKJ86?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VFMKJ86",
     "description": "JWSIT Projector Screen 120 inch, Outdoor Projector Screen with 3-Layers PVC is a strong alternative worth comparing directly against the top pick. Jwsit 120 inch projector screen with stand is ready for quick set-up in a few minutes. Jwsit projector screen outdoor is made of lightweight but sturdy aluminum, the portable projector screen frame can be easily transported anywhere with included soft padded carrying bag and be well protected.\n\nHeld up against 120inch Projector Screen with Stand: Portable Projector Screen Outdoor Indoor, both cover the basics equally well, what actually separates them is premium pvc matte makes the projector screen wrinkle-free and easy to clean.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Easy to set up",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TJ2SZi3CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGBXPKMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGBXPKMW",
     "description": "STWUI Outdoor-Projector-Screen-with-Stand is a strong alternative worth comparing directly against the top pick.\n\nAgainst 120inch Projector Screen with Stand: Portable Projector Screen Outdoor Indoor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "New generation chassis and accessories",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AHDTfCL5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H96ZW6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H96ZW6Y",
     "description": "VEVOR Projector Screen 120inch Outdoor Projector Screen 16:9 Movie Screen Fixed is a strong alternative worth comparing directly against the top pick. 9\"; viewing angle: 120°; display: 16:9 HD. Advanced nm-level optical coated pvc screen, brighter & softer images produced high color reproduction, don't feel fatigue after long watching.\n\nHeld up against 120inch Projector Screen with Stand: Portable Projector Screen Outdoor Indoor, both cover the basics equally well, what actually separates them is fast & easy assemble with tension rod system, secure top & bottom mounting brackets and wall mounted, suitable for any type of wall.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Viewing area size",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ks9llxlpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F21G4YZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F21G4YZP",
     "description": "120'' Projector Screen Manual Pull Down with Auto Locking is the priciest pick in this lineup. This projector screen is made of matte white pvc material with a four-layer composite structure.\n\nSet next to 120inch Projector Screen with Stand: Portable Projector Screen Outdoor Indoor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Premium meterials",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J0gqfvlIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHVN9Q1Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHVN9Q1Z",
     "description": "DINAH 120 Inch Electric Projector Screen with Remote is a strong alternative worth comparing directly against the top pick. With an automatic air indoor projector screen, you can easily control the screen with the included remote control, making it easy to lower or retract the screen at the touch of a button. The screen is designed for 4K 3d HD projection, ensuring that your movies, videos, and presentations are displayed with stunning clarity and vivid colors.\n\nWeighing this against 120inch Projector Screen with Stand: Portable Projector Screen Outdoor Indoor, with a drop-down projector screen that pulls down from the ceiling or wall, you can maximize your space and create a sleek, professional look in your home theater, office, or classroom ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Screen gain and material claims are manufacturer-stated, so it's worth checking them against your actual ambient light before buying.",
     "specs": [
       "Large 120-inch screen: the dinah electric projector",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41q-YVRtmPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GSMTWGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GSMTWGP",
     "description": "VIVOHOME 120 Inch 1:1 Pull Down Projector Screen is a strong alternative worth comparing directly against the top pick. Tired of complex assembly with tiny parts? This movie screen supports 3d, 1080p, 4K, 8k, and full HD images; matte white surface with 160° viewing angle delivers bright, uniform images while minimizing glare and ambient light for an immersive theater experience.\n\nAgainst 120inch Projector Screen with Stand: Portable Projector Screen Outdoor Indoor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Frame and stand quality vary between units, so check whether wind or weather resistance is actually rated for your setup.",
     "specs": [
       "Vivohome manual projector screen provides a 120-inch",

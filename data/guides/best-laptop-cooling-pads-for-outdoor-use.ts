@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "2,140",
     "imageUrl": "https://m.media-amazon.com/images/I/41qFs-R9Q1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01G2RL026?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01G2RL026",
     "description": "A genuine lap pad with an attached cushion, mouse pad, and cooling fan, purpose-built for lap and non-desk use rather than a rigid table stand.\n\nPurpose-built for lap use on uneven surfaces. On price, it's actually priced above LAPGEAR Home Office Pro Lap Desk, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "Cushioned lap pad",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "10,756",
     "imageUrl": "https://m.media-amazon.com/images/I/41aQ9tiORbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N9L5934?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N9L5934",
     "description": "On the other side, Verify whether this includes an active cooling fan or relies on passive airflow.",
     "specs": [
       "Lap desk design",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,775",
     "imageUrl": "https://m.media-amazon.com/images/I/513ogekjTDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H5FBRD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H5FBRD4",
     "description": "The cheapest option in this comparison with active fan cooling, though as a standard raised stand it's less suited to uneven outdoor surfaces than the lap-specific picks above.\n\nOn the other side, Standard raised stand, less stable on uneven outdoor surfaces than lap-specific designs.",
     "specs": [
       "2 large fans"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "45,172",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "The real tradeoff against that pick: Raised stand design, best on a stable table surface outdoors.\n\nOn the other side, Raised stand design, best on a stable table surface outdoors.",
     "specs": [
       "Slim, portable design"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Explicitly slim and portable, a good pick for buyers who need to pack a cooling pad for outdoor work sessions without adding bulk.\n\n6\"-17\" Laptop Cooler Cooling Pad.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Explicitly slim, portable design",

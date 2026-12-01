@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zBzV8aJfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XDW8ZXW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XDW8ZXW",
     "description": "Shintop 6pcs Cord Holder for Nightstand is the strongest all-around choice here. Come with 6 pcs black cord holders, cord clip can hold a variety of sizes of cables/chargers/cords. Cord keepers are made of strong adhesion tape which holds them securely.\n\nWeighing this against ZENBAGTH Cord Organizer Travel, the adhesive pad at the back of the cable drop allows you to stick it anywhere you want ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Package and material",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516r0hYbVbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4JZ9HQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4JZ9HQ",
     "description": "ZENBAGTH Cord Organizer Travel is a strong alternative worth comparing directly against the top pick. Stop wasting time untangling messy cables. Multiple elastic bands, one zippered mesh pocket, and elasticized segments hold power banks, USB cables, chargers, flash drives, earphones, and even a phone.\n\nHeld up against Shintop 6pcs Cord Holder for Nightstand, both cover the basics equally well, what actually separates them is high-density woven nylon with strong stitching and tear-resistant construction.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "For travelers & commuters, no more tangled cords",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fupffInjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07JPG2672?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07JPG2672",
     "description": "20Ft XHF 1/2\" Spiral Cable Wrap 12mm(Wrapping Range:9mm-65mm) Cord for Computer is a strong alternative worth comparing directly against the top pick. Made from premium pe materials, it is durable, wear-resistant, flame-retardant and safe to use. Fix one end with safety safety belt first, then circle the wires clockwise to make them tighen.\n\nAgainst Shintop 6pcs Cord Holder for Nightstand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Made from premium pe materials, it is durable, wear-resistant, flame-retardant and safe to use",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51i8NRtrPAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0744M8DMT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0744M8DMT",
     "description": "UT Wire Binditz for Home Attachable Silicon Cable Wrap Kitchen Small Appliances is a strong alternative worth comparing directly against the top pick. Cord wrap that hangs on your cable and always ready to wrap. Binditz are durable cable wrap that are stay in place.\n\nThe gap between this and Shintop 6pcs Cord Holder for Nightstand isn't in the essentials, it shows up in binditz can expand to be used for multiple cord types and sizes.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Cord wrap that hangs on your cable and always ready to wrap",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411gtqBVG2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BCX3KPYM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BCX3KPYM",
     "description": "Cord Organizer for Appliances is a strong alternative worth comparing directly against the top pick. Cord organizer be made of powerful and standard 3m glue, with stronger stickiness. Kitchen organization made with food -grade tpr silicone, healthy and safely, non -toxic, bpa free, durable, and not easy to deform.\n\nCompatible with surface of glass, ceramics, wooden board, plastic, metal, tiles, wallpaper, leather, which is the main thing that distinguishes this pick from Shintop 6pcs Cord Holder for Nightstand.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Cord organizer be made of powerful and standard 3m glue",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pVibf-gIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C58V4Z1G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C58V4Z1G",
     "description": "Yocice 40Pack Large Cable Clips is a strong alternative worth comparing directly against the top pick. Wide 10mm clip holds power cords, extension cables, HDMI, and ethernet wires, no squeezing or forcing. Industrial-grade adhesive bonds to wood, glass, tile, and metal, press for 30 seconds, wait 24 hours before loading.\n\nShintop 6pcs Cord Holder for Nightstand is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Large opening design",

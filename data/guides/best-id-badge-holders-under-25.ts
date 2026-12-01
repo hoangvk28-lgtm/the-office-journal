@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MdEZHCPZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP59WN3K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP59WN3K",
     "description": "3 Pcs Black Glitter ID Badge Holder with Clear Window is the strongest all-around choice here.\n\nAgainst 100 Sets Lanyards for ID Badges and Vertical Name Badge ID Card Holders, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Durable material",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516+bZMT05L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2LNVH6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2LNVH6N",
     "description": "100 Sets Lanyards for ID Badges and Vertical Name Badge ID Card Holders is the top-tier pick in this comparison. Each lanyard for id badges measures 18 inch/ 45cm long in length. Each neck lanyard has a sturdy steel swivel hook that is easy to attach, and can be rotated 360 degrees.\n\nWeighing this against 3 Pcs Black Glitter ID Badge Holder with Clear Window, these id badge holder are well suited to factory workers, students, and office workers ends up being the detail that matters most for most buyers.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Common size",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SGg6XvtKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8NLK6RB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8NLK6RB",
     "description": "Uniclife 2 Pcs Retractable Badge Reel Keychain Clip for Badge Holder Pink is the most affordable pick here that still clears the capability floor for this category. Reliable built-in stainless steel spring coils with strong retraction force. The well-braided nylon rope is able to stretch up to 24 inches, making it easy to open the door without removing the badge or key.\n\nHeld up against 3 Pcs Black Glitter ID Badge Holder with Clear Window, both cover the basics equally well, what actually separates them is come with a polished metal key ring and a sturdy plastic strap.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Retractable badge reel",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419ONSJrdOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK6Q6DYW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK6Q6DYW",
     "description": "Yeokliin PU Leather Badge Holder with Lanyard is a strong alternative worth comparing directly against the top pick. According to wearing needs, you can wear lanyards for id badges, or wear it with retractable badge clip on the pocket. On multiple card slots of id holder, snap is newly designed.\n\n3 Pcs Black Glitter ID Badge Holder with Clear Window covers similar ground, though lanyard with id holder is made of premium materials is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Multiple wearing methods",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NtsiW8+eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRSSDV1R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRSSDV1R",
     "description": "8'' Bling Crystal Neck Lanyard ID Badge Reel, Rhinestone is a strong alternative worth comparing directly against the top pick. The crystal lanyard comes in a sparkle blingbling design that is lovely and cute. The bling badge holder is fully decorated with a grade glass crystal, making it special and shiny to show your unique taste and help you stand out among millions.\n\nSet next to 3 Pcs Black Glitter ID Badge Holder with Clear Window, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Sparkle blingbling design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51j99Bw-B7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBQFXYYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBQFXYYP",
     "description": "Giancomics Cute Teacher Lanyard for ID Badges Holder Retractable Badge Reel is a strong alternative worth comparing directly against the top pick. It's time to throw away the dull badge holders and badge reels. The retractable badge reel is made of premium plastic and steel, sturdy and light-weight.\n\nSide by side with 3 Pcs Black Glitter ID Badge Holder with Clear Window, the real difference worth noting is the cute id holder is made of resistant plastics, which is resistant, strong, lightweight.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Novelty design",

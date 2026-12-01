@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rCoH07kzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC",
     "description": "This mouse's built-in rechargeable battery delivers over 150 hours of continuous use on a single charge, eliminating the need to buy replacement batteries entirely, a genuine long-term cost savings over AAA-powered competitors. Its plug-and-play nano USB receiver requires no Bluetooth pairing or drivers, and 3 DPI levels (800/1200/1600) cover standard sensitivity needs.\n\n5 inches it's specifically sized for medium or large hands. Backed by an industry-leading 36-month manufacturer's warranty, the longest warranty in this comparison.\n\nBest for buyers who want the longest battery life per charge and the longest warranty in this comparison.",
     "specs": [
       "150+ hours per charge, 800/1200/1600 DPI",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PGrLfkUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS",
     "description": "5 inches, a useful sizing guideline most competitors don't provide, helping smaller-handed users find a more precisely fitted ergonomic mouse. 4G USB-A connectivity modes let you connect up to 3 different devices simultaneously, switching between them as needed.\n\nIts built-in 500mAh Li-Ion battery recharges via the included Type-C cable, and 1000/1600/2400 DPI levels provide adjustable sensitivity for precise optical tracking. Silent left and right click buttons help you focus without distracting noise.\n\nBest for buyers with smaller hands who want genuine multi-device Bluetooth connectivity.",
     "specs": [
       "Fits hands under 7.5 in, Bluetooth + 2.4G, 3-device",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31b14m4Bj3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJH937Q9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJH937Q9",
     "description": "4G wireless and Bluetooth connectivity modes switchable via a mode button at the bottom. Its fully rechargeable built-in lithium battery charges via USB-C, and 4 DPI levels (800/1200/1600/3200) provide the widest sensitivity range in this comparison.\n\nIts included removable palm rest is non-skid and anti-sweat, reducing drag and improving glide across different surfaces, a genuine comfort feature not every competitor includes. A dedicated Back to Desktop button triggers Windows+D or Command+D shortcuts directly.\n\nBest for buyers with medium to large hands who want the widest DPI range and a removable palm rest.",
     "specs": [
       "Medium-large hands, dual 2.4G/Bluetooth, 4 DPI levels",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316GOiA3kCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1YD86Z6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1YD86Z6",
     "description": "5 hours of charging, an efficient charge-to-runtime ratio. Its silent click technology reduces noise by a stated 99 percent, and 6 adjustable DPI levels from 800 to 4800 provide the widest range in this specific comparison alongside genuine precision for photo editing or gaming.\n\n4G connectivity lets it pair across desktops, laptops, and tablets. Built to withstand 6 million clicks, it's backed by 36 months of support for registered users.\n\nBest for buyers who want the lowest price for genuine Bluetooth connectivity with an efficient charge-to-runtime ratio.",
     "specs": [
       "600mAh battery, 2 months per 1.5hr charge",

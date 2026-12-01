@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xwXNHjTaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNC6N1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNC6N1L",
     "description": "This clock's 2 inch jumbo illuminated LED digits are easy to see even for those with impaired vision, and the brightness dimmer lets you adjust the exact intensity rather than being stuck with one fixed setting.\n\nIts adjustable alarm sound ranges from 30-90 decibels, letting you set a volume that wakes you without frightening you awake, and the convenient USB charging port lets you charge a phone overnight without a separate charger cluttering the nightstand.\n\nBest for buyers who want large, easy-to-read numbers plus a USB charging port for overnight phone charging.",
     "specs": [
       "2\" jumbo LED digits, brightness dimmer",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HXEjNzdTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DJ5TYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DJ5TYP",
     "description": "This is the most design-forward pick in this comparison, with a sleek golden casing and mirror-like clock face that adds genuine visual elegance to a desk or bedroom, distinct from the purely functional plastic designs elsewhere.\n\nIts 6 adjustable brightness dimmers, more granular than the DreamSky pick's single dimmer control, and 5 alarm volume options from 55-100 decibels give you fine control over both visual and audio settings, while the large 6 by 3 inch display keeps legibility strong despite the decorative design.\n\nBest for buyers who want a decorative, aesthetic clock design without sacrificing readability or alarm functionality.",
     "specs": [
       "6\" x 3\" mirror-face display, golden casing",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sN4ULsF+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCP3X135?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCP3X135",
     "description": "This is the only pick in this comparison with genuine ambient color lighting, offering 10 different color options at the base for a warm, customizable glow, plus 11 number color choices for the display itself, well beyond simple time display functionality.\n\nIts large 7 inch display with 2 inch super-large numbers stays easy to read, and dual USB-An and USB-C output ports let you charge two different devices simultaneously, more charging flexibility than the single-port DreamSky pick above.\n\nBest for buyers who want genuine ambient mood lighting alongside dual-device USB charging capability.",
     "specs": [
       "7\" display, 2\" numbers, 11 color options",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41053nSwnnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FV8GDSQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FV8GDSQ2",
     "description": "This is the only fully cordless pick in this comparison, running entirely on 4 AA batteries for true placement freedom, with a key lock function specifically preventing accidental button presses that could disrupt your saved settings.\n\nIts auto-dimmer adjusts brightness based on ambient light automatically, supplemented by 4 manual dimmer settings for full control, and 5 adjustable volume levels plus a 9-minute snooze cover the core alarm functionality most buyers need.\n\nBest for buyers who want a fully cordless clock with genuine automatic ambient light adjustment and a settings lock feature.",
     "specs": [
       "5.4\" x 1.2\" x 2.2\", fully battery-operated",

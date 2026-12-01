@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 8,024 Amazon ratings",
     "reviews": "8,024 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51MyIIIO4eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4SZ286V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4SZ286V",
     "description": "If the laptop is meant to be used as a second screen while the monitor sits above, cable routing and viewing angle for this dual-device setup should be tested, this design's swivel angle helps with laptop screen visibility from a lower position.\n\nVerified simultaneous laptop and monitor support.",
     "specs": [
       "Adjustable length and swivel angle",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,764 Amazon ratings",
     "reviews": "3,764 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51oe+oiyh9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QWC568X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QWC568X",
     "description": "Distinguish this combined product from simply buying a separate monitor riser plus a separate laptop stand, this unit's wood-and-steel surface area accommodates both device types side by side rather than one on top of the other.",
     "specs": [
       "Wood and steel construction",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,827 Amazon ratings",
     "reviews": "3,827 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414y-gW406L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DJRLCFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DJRLCFP",
     "description": "Combined weight of a laptop plus monitor on the same structural piece should be verified against the point-load concerns established throughout monitor shelf research, verify the specific weight rating for your device combination.",
     "specs": [
       "Dual monitor support with desk space below",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,039 Amazon ratings",
     "reviews": "1,039 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41kGJBcPXkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C131DL82?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C131DL82",
     "description": "At 39 inches, the widest pick in this guide, explicitly marketed for computer, laptop, and TV use in a wooden desktop organizer shelf design.\n\nThis width helps accommodate a monitor and laptop side by side rather than forcing a stacked arrangement, verify this width suits your specific desk dimensions before buying.",
     "specs": [
       "39-inch width, widest in this guide",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 316 Amazon ratings",
     "reviews": "316 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41TLppPs1WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRHCKDVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRHCKDVW",
     "description": "The honest value comparison here is against buying a separate monitor riser and a separate laptop stand independently, this unit's added drawer storage is a genuine reason to choose the combined product over two separate purchases.\n\nFrosted drawer adds genuine concealed storage value.",
     "specs": [
       "Oak finish, frosted storage drawer",

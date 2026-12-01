@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zFTU9QpfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2JBKYM1",
     "description": "Bostitch Office Stapler is the strongest all-around choice here. Staple together papers with the bostitch office no-jam premium desktop stapler. No-jam technology for smooth stapling.\n\nOpens for bulletin board tacking, a detail worth checking closely before choosing between this and Business Source Vertical Desktop Stapler.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Staple together papers with the bostitch office no-jam premium desktop stapler",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417wZ1quG7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003VNH8OO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003VNH8OO",
     "description": "Business Source Vertical Desktop Stapler is a strong alternative worth comparing directly against the top pick. Ergonomic stand-up design uses less desk space than conventional desktop staplers. Rotating anvil allows stapling and pinning.\n\nLoads a full strip of standard staples, a detail worth checking closely before choosing between this and Bostitch Office Stapler.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Ergonomic stand-up design uses less desk space than conventional desktop staplers",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CF8EvQ7iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07994LRXJ",
     "description": "Bostitch Office Heavy Duty Stapler is a strong alternative worth comparing directly against the top pick. No-jam technology eliminates frustrating staple jams. Opens 180 degrees for tacking or crafting use.\n\nWeighing this against Bostitch Office Stapler, flat clinch design for flatter and neater paper stacks ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "No-jam technology eliminates frustrating staple jams",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414pREt40NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083RSW52B",
     "description": ", Easy one finger stapling with lever action, free of effort.\n\nBostitch Office Stapler covers similar ground, though, 2X more than standard staplers, well suited to desktop use at work office, home, or in the classroom is what tips the choice one way or the other.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Jam resistant",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wr6NWHKAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKMFC4RS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKMFC4RS",
     "description": "Marsrock Heavy Duty Stapler for Desk with 40-50 Sheet is a strong alternative worth comparing directly against the top pick. 80% Less effort: this heavy duty stapler features a dual-lever design that lets you staple up to 40 to 50 sheets with just 1 finger, twice the capacity of standard staplers, while reducing effort by up to 80%. Say goodbye to paper jams with this cute stapler, an all-metal and heavy-duty stapler design built for durability and long-lasting performance.\n\nThe gap between this and Bostitch Office Stapler isn't in the essentials, it shows up in sleek and professional design, seamlessly fitting into any modern office environment.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "80% Less effort",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zrgI9w05L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2B3VDY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2B3VDY8",
     "description": "Swingline Stapler is a strong alternative worth comparing directly against the top pick. Crafted with a modern look and feel, this easy-to-use stapler consistently delivers high quality stapling. Ideal for use on a desk or any flat surface.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Crafted with a modern look and feel",

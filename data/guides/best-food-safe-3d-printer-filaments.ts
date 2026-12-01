@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iBaKy1SML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8PPXCJ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8PPXCJ5",
     "description": "Certified Food Grade PLA+ 3D Printer Filament is our overall pick in this lineup. This product complies with all domestic regulatory requirements. Extruded from revode110 polylactic acid resin.\n\n75mm isn't in the essentials, it shows up in most pla filaments are not safe for contact with food.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Product complies with all domestic regulatory requirements",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Pmt1Bl7uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWHT6FSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWHT6FSQ",
     "description": "75mm is a strong alternative worth comparing directly against the top pick. This pla filament has passed the fda certification and meets the requirements for food contact. Made with clean ingredients and sourced from natural corn starch, this 3D filament uses food-grade pigments commonly found in tableware, making it safe and reliable.\n\nCertified Food Grade PLA+ 3D Printer Filament covers similar ground, though ovv3d is committed to delivering innovative, high-quality 3D printing filaments is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Food grade filament",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gNZukBHxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBBGNDCY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBBGNDCY",
     "description": "Certified Food Grade & ISO 10993 Biocompatible Skin Safe PETG 3D Printer is the top-tier pick in this comparison. Extruded from eastman gn071 copolyester. Most petg filaments are not safe for contact with food.\n\nSide by side with Certified Food Grade PLA+ 3D Printer Filament, the real difference worth noting is eastman gn071 copolyester is one of the easiest resins to extrude and thermoform.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Smooth printing",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IYXE+kjzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8QNGKC3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8QNGKC3",
     "description": "75mm 1kg Blue is a strong alternative worth comparing directly against the top pick. Rigorously tested to pass strict extractive safety standards. Food safe pla 3D printer filament boasts a fracture toughness up to five times that of standard plaf or superior heat resistance, surface quality, and mechanical performance.\n\nCertified Food Grade PLA+ 3D Printer Filament is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Rigorously tested to pass strict extractive safety standards",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51n+0kLCWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5WPVTJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5WPVTJR",
     "description": "75mm 1kg for Matte Black is a strong alternative worth comparing directly against the top pick. Rigorously tested to pass strict extractive safety standards. Food safe pla 3D printer filament boasts a fracture toughness up to five times that of standard plaf or superior heat resistance, surface quality, and mechanical performance.\n\nCertified Food Grade PLA+ 3D Printer Filament is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Rigorously tested to pass strict extractive safety standards",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31k3zjcmU5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H35L9D2R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H35L9D2R",
     "description": "Bamboo PLA Pure 3D Printing Filament Food-Grade Matte Finish with RFID is a strong alternative worth comparing directly against the top pick. Bamboo original pla pure for bambu 3D printers is made with just five ingredients, and every single one, from base material to pigment, are food-safety standard. 75mm reach the recognized standard for 3D printer emissions.\n\nCertified Food Grade PLA+ 3D Printer Filament covers similar ground, though 1Kg pla pure bamboo is designed for models that are touched, held, and played with is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Pure formula, full food-contact safety",

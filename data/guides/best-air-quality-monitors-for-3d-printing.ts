@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oAO1CXldL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDWVP16J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDWVP16J",
     "description": "TOPCUBE 3D Printer Enclosure for Bambu Lab A1 Mini with LED Light Grey is our overall pick in this lineup. Improve print quality with consistent temperature control: the topcube enclosure creates a stable temperature and humidity environment, enhancing printing quality and minimizing the risk of warping and breakage. The fully enclosed 3D printer cover effectively blocks printing noise transmission on all sides.\n\n16-in-1 Indoor Air Quality Monitor covers similar ground, though safeguard your 3D printer with fire-resistant materials and a robust structure to prevent accidents is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Improve print quality with consistent temperature control",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xFHYFhxLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HCGXTZ6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HCGXTZ6J",
     "description": "16-in-1 Indoor Air Quality Monitor is a strong alternative worth comparing directly against the top pick. 5, pm10, co2, tvoc, hcho, temperature and humidity, covering 7 core ambient indicators. One button controls power on/off and °c/°f unit switching; double tap to turn off the built-in audio prompt.\n\nTOPCUBE 3D Printer Enclosure for Bambu Lab A1 Mini with LED Light Grey is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "16-In-1 comprehensive air quality tracking",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tvn1KxrLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8NDL229?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8NDL229",
     "description": "Hephi3d TINA2 Plus 3D Printer for Beginners is a strong alternative worth comparing directly against the top pick. Auto bed leveling fast 3D printing for beginners, tina2 plus is an entry-level mini 3D printer, fully assembled, no complicated installation and setting as other larger 3D printers, out-of-the-box. Tina2plus beginner 3D printer provides access 3,000+ online models ready to print, 20+ degsin modules for your easy customizing.\n\nTOPCUBE 3D Printer Enclosure for Bambu Lab A1 Mini with LED Light Grey is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Fully assembly",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ciDTiO2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB",
     "description": "BREATHE Airmonitor Plus Indoor Air Quality Monitor w/CO2 is a strong alternative worth comparing directly against the top pick. & 6-Hour battery: the latest breathe airmonitor plus gen 2 features upgraded battery performance with up to 6 hours of portable use, plus 90-day app data history and data export. 5, pm10, tvoc, formaldehyde (hcho), temperature and humidity in real time.\n\nSet next to TOPCUBE 3D Printer Enclosure for Bambu Lab A1 Mini with LED Light Grey, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "& 6-Hour battery: the latest breathe airmonitor plus gen",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y7EW0Tp5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGM85LR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGM85LR",
     "description": "Anycubic Kobra X Multicolor 3D Printer is the top-tier pick in this comparison. Don't let slow speeds limit your creativity.\n\nWeighing this against TOPCUBE 3D Printer Enclosure for Bambu Lab A1 Mini with LED Light Grey, start your first project in as little as 15 minutes ends up being the detail that matters most for most buyers.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Vivid 19-color and versatile materials",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sEJ06Z7dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H32NSCYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H32NSCYC",
     "description": "5 is the best-value option in this roundup, priced lowest without a real capability gap. Since clean air means a lot to everyone. A hanging hole is designed on the back of this portable air quality detector so that you can hang it up to the wall for easy viewing.\n\nAgainst TOPCUBE 3D Printer Enclosure for Bambu Lab A1 Mini with LED Light Grey, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "High accuracy & fast refresh data",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GJqXia4+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHTLW9H7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHTLW9H7",
     "description": "LifeBasis Air Quality Monitor Indoor is a strong alternative worth comparing directly against the top pick. 5, pm10, particles, hcho, tvoc, temperature and humidity, dual alert system-visual and audible. The color of the icon corresponding to a single gas changes according to the gas concentration, which are good (green), moderate pollution (yellow), poor (orange), abnormal (red) four grades.\n\nWeighing this against TOPCUBE 3D Printer Enclosure for Bambu Lab A1 Mini with LED Light Grey, equipped with a 2500mAh battery and type-c charging port, easy to use and portable ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Multifunction monitoring",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51s5piBCpZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9L7695L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9L7695L",
     "description": "16 in 1 Air Quality Monitor Indoor High-Precision CO2 Monitor & HD Screen is a strong alternative worth comparing directly against the top pick. 001 units) by directly sampling the air. 0, pm10, hcho, tvoc, temperature, humidity, and aqi, with 7 distinct alert functions.\n\nSwitch time format: click the “time button” to toggle between 12/24-hour format.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Professional 16-in-1 indoor air quality monitor",

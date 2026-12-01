@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yuUOBFa3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQLJYSBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQLJYSBX",
     "description": "RØDE RØDECaster Duo Compact Audio Production Studio is the top pick in this comparison. All-in-one production studio that features everything you need to record podcasts, make music, stream and create content with audio. 5dbv ein, 76db gain) for pristine audio.\n\nWeighing this against RØDE RØDECaster Pro II All-in-One Audio Production Studio, four broadcast-quality faders, a high-resolution touchscreen with haptic feedback and six smart pads with bank switching ends up being the detail that matters most for most buyers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "All-in-one production studio that features everything",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yYJUrJRVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B17V8NGX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B17V8NGX",
     "description": "RØDE RØDECaster Pro II All-in-One Audio Production Studio is a strong alternative worth comparing directly against the top pick. Headphone output power : 250mw. It offers studio-quality audio and revolutionary features for creators and professionals while being incredibly easy to use to minimise fuss and maximise creativity.\n\nHeld up against RØDE RØDECaster Duo Compact Audio Production Studio, both cover the basics equally well, what actually separates them is eight fully customisable smart pads for triggering sounds, on-the-fly voice effects, MIDI commands and mixer actions, with eight banks available for a total of 64 user-actions available at the touch of a button.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Rødecaster pro ii is the world's",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hVoL0dxIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPSF5J6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPSF5J6",
     "description": "RØDE RØDECaster Duo Compact Audio Production Studio is a strong alternative worth comparing directly against the top pick. 5dbv ein, 76db gain) for pristine audio. Four broadcast-quality faders, a high-resolution touchscreen with haptic feedback and six smart pads with bank switching.\n\nThe other picks in this comparison lands in a similar spot overall, but the deciding factor between the two is studio-grade effects and powerful aphex processing, including the legendary aural exciter and big bottom effects.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Two high-quality neutrik combo jacks for connecting",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X0Jz-GVEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKQM4FWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKQM4FWR",
     "description": "RODE RODECaster Pro II + 2x Headphones + 2x Podcast Microphone + 64GB Micro SD is a strong alternative worth comparing directly against the top pick. Rode rodecaster pro ii + 2x headphones + 2x podcast microphone + 64gb micro sd memory card + 2x mic arm stand + 2x 10 foot XLR + 2x USB-C + 2x 1/4 TRS + cable ties + mic cleaner + headphone cleaner + microfiber cloth. Unlock studio-grade sound in an all-in-one console built for creators, well suited to podcasting, livestreaming, gaming, and music.\n\nWeighing this against RØDE RØDECaster Duo Compact Audio Production Studio, connect up to four microphones (XLR, instrument, or wireless) using high-end neutrik combo jacks with 76 DB of ultra-clean gain ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Bundle items",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EYLrNVkRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07M5LQ1YZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07M5LQ1YZ",
     "description": "RØDE RØDECaster Pro All-in-One Production Solution for Podcasting is a strong alternative worth comparing directly against the top pick. The rødecaster pro is the world's most powerful all-in-one solution for podcasting and live streaming. It offers superb audio quality and expansive features while being incredibly easy to use, making it the ultimate tool for beginners and professionals alike.\n\nWeighing this against RØDE RØDECaster Duo Compact Audio Production Studio, includes four microphone inputs with studio-grade preamps for recording crystal-clear audio, as well as smartphone, USB, and bluetooth channels for seamlessly integrating remote guests into your podcast or live stream ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Rødecaster pro is the world's most powerful",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lEJNghdfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J9745ZZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J9745ZZ",
     "description": "Rode RODECaster Pro 2 Podcast Mixer Bundle, 4x PodMic Mics is the priciest pick in this lineup. Includes rode rodecaster pro 2 podcast mixer, 4x rode podmic broadcast microphones, 4x psa1+ professional boom arms, 4x streameye cans50 over-ear headphones, 4x XLR cables, and 32gb sd card. The rodecaster pro 2 features ultra-low-noise revolution preamps and built-in aphex audio processing including aural exciter, compressor, and noise gate.\n\nDual USB interfaces allow simultaneous local recording and live streaming from two devices at once, a detail worth checking closely before choosing between this and RØDE RØDECaster Duo Compact Audio Production Studio.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Complete 4-person podcast studio kit",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510gF8BrlAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX5HGT62?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX5HGT62",
     "description": "RODE RODECaster Duo Integrated Audio Production Studio is a strong alternative worth comparing directly against the top pick. Rode rodecaster duo integrated audio production studio (black), 32gb microsdhc ultra uhs-I card, cable ties, microfiber cloth, 10 foot XLR cable. The rodecaster duo is a compact all-in-one audio production console that combines the power of the rodecaster pro ii with a smaller, portable form factor.\n\n5 dbv), the duo captures clean, detailed audio without the need for mic boosters.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Bundle items",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51d8QP-91yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZP95YB5",
     "description": "FIFINE Gaming Audio Mixer is the most affordable pick here that still clears the capability floor for this category. One XLR microphone input interface is set on the gaming audio mixer, which is great to up your audio quality with your XLR setup. Gaming audio mixer for one mic recording with smooth volume slider fader take your streaming recording to a whole new level with full pleasure.\n\nSide by side with RØDE RØDECaster Duo Compact Audio Production Studio, the real difference worth noting is the front mute and monitor buttons but not at the back, make it easier to get the audio interface use.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "XLR mic input",

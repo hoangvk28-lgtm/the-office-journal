@@ -180,7 +180,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 888 Amazon ratings",
     "reviews": "888 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41D8O6S4MBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP1L1KS9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP1L1KS9",
     "description": "On price, it comes in below gianotter Dual Monitor Stand Riser With Drawer and 2 Pen Holders, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Basic design without dedicated cable management for gaming peripherals.",
     "specs": [
       "Solid metal construction, no gaming branding",
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,098 Amazon ratings",
     "reviews": "3,098 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41gO3CCIg1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJKSMV2T",
     "description": "On the other side, Cable channels aren't specifically designed for controller charging cables.",
     "specs": [
       "Storage drawer plus 2 pen holders",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 8,024 Amazon ratings",
     "reviews": "8,024 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51MyIIIO4eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4SZ286V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4SZ286V",
     "description": "On the other side, No RGB or explicitly gaming-branded styling.",
     "specs": [
       "Adjustable length and swivel angle",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,098 Amazon ratings",
     "reviews": "3,098 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51t9olm2s2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZ9NYTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZ9NYTL",
     "description": "The real tradeoff against that pick: Similar to the sibling variant at a different price point.\n\nOn the other side, Verify sizing against ultrawide monitor dimensions if applicable.",
     "specs": [
       "Storage drawer plus 2 pen holders",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 3,827 Amazon ratings",
     "reviews": "3,827 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414y-gW406L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DJRLCFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DJRLCFP",
     "description": "On the other side, No dedicated storage drawer or accessory organization.",
     "specs": [
       "Dual monitor support",

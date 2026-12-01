@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xwcf8fMTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9KCQ6C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9KCQ6C",
     "description": "4 times stronger than the earlier 300W generation, with a real-time digital display removing the guesswork around overheating or underpowering. All-metal chassis construction paired with high-torque stepper motors targets wobble and vibration specifically.\n\n03mm precision is backed by HG15 dual linear rails and 1204 ball screws on every axis, with dust protection on the X/Y axes and hidden cabling. The Genmitsu App handles remote control and troubleshooting, and it ships as two pre-assembled modules that cut assembly effort by roughly 80%, with setup claimed at around 10 minutes.",
     "specs": [
       "710W spindle, ±0.03mm precision",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aMwUcqnxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8DH7B9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8DH7B9K",
     "description": "8-inch controllers common on comparable machines. HG15 dual linear rails and 1204 ball screws carry over from the base model.\n\nTrue offline operation lets G-code run directly from the controller, keeping a laptop out of the dusty workshop environment entirely rather than just supplementing PC control. The controller also supports 4-axis operation, worth confirming against your specific rotary accessory before assuming full compatibility.",
     "specs": [
       "7in IPS touchscreen, 1024x600 resolution",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tbx3B9sLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6W7TX1P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6W7TX1P",
     "description": "03mm precision 3030-PROVer Ultra frame with a 360 x 300 x 12mm MDF grid spoilboard rather than requiring it as a separate purchase later. The spoilboard is explicitly a disposable protective layer, meant to be replaced rather than repaired.\n\nHG15 dual linear rails and 1204 ball screws carry over from the base machine, and the same all-metal chassis targets wobble and vibration under load. Installation is a genuine 2-step process, attach the spoilboard using pre-drilled holes and screws, with no additional configuration required.",
     "specs": [
       "MDF grid spoilboard, 360x300x12mm, included",

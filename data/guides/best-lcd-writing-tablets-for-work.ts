@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41t9uG0evoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYH6VXZ6",
     "description": "5 inch screen suits jotting down call notes or a running task list during a work day, with a durable Hall switch handling frequent erase cycles.\n\nLarge screen for real work notes and task lists. On price, it comes in below Boogie Board Jot Reusable Writing Tablet, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Larger footprint on a desk.",
     "specs": [
       "11.5 inch full-screen display",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41nX4myeBUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B010HWCE0O",
     "description": "The built-in kickstand stands the screen upright on a desk like a small reminder display, useful for keeping a visible to-do note in view during a work day.\n\n5 inch Full Screen Drawing Tablet Reusable Erasable Digital Notepad with Hall Switch and Tablet Case for Gift Birthday.\n\nOn the other side, Pink color may not fit all office aesthetics.",
     "specs": [
       "8.5 inch LCD screen",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/414azQpnahL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01NBM0YY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01NBM0YY2",
     "description": "Explicitly marketed as an office whiteboard and bulletin board replacement, with a lock function to keep a message displayed without accidental erasing.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "8.5 inch office memo board design",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41wUVCcvDNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0765SHPK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0765SHPK9",
     "description": "At 15 inches, this is one of the largest screens available and explicitly marketed as an office working display board, appropriate for shared spaces where multiple people need to read a posted note from a short distance.\n\n5 Inches LCD Writing Tablet with Lock Function Office Whiteboard Bulletin Board Kitchen Memo Notice Fridge Board Magnetic Daily Planner Gifts for Kids isn't directly comparable here. The real tradeoff against that pick: Takes up significant desk or wall space.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "15 inch large office display",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41rlng9T3yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01IB1HIY0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01IB1HIY0",
     "description": "A low-cost office notice board with a lock function, similar in design intent to the pink NEWYES model but offered in a blue color option.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "8.5 inch office notice board design",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31EkRVyVyBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00E8CIGCA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00E8CIGCA",
     "description": "The only note-saving option in this list, syncing handwritten notes to an app over Bluetooth before you erase the screen, appropriate for buyers who take meeting notes they actually need to keep.\n\n5in LCD Writing Tablet isn't directly comparable here.\n\nOn the other side, Verify current price and compatibility.",
     "specs": [
       "Bluetooth sync for note saving",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41sZmZ8Lh2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMD367HJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMD367HJ",
     "description": "5 inch pad slips into a bag for meetings while still offering a Hall switch and cover case for durability.\n\nThe real tradeoff against that pick: Limited writing space for longer notes.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "6.5 inch mini screen",

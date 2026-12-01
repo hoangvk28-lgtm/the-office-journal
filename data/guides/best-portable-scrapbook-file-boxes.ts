@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/413N-zNM2KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08V21RXFY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08V21RXFY",
     "description": "Confirmed genuine 12x12 inch compatibility, made in the USA, in a 6-pack of clear cases, the most directly matched product to the true scrapbook-storage use case.\n\nConfirmed genuine 12x12 scrapbook paper compatibility. On price, it's actually priced above Citylife 3 PCS Plastic Storage Bins with Latching Lids Portable Project Case, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Confirmed 12x12 in compatibility",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31-lyBAM93L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VJSH9F9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VJSH9F9",
     "description": "A 3-pack of clear project cases with latching lids, useful for organizing scrapbook supplies and smaller crafting materials into separate secure containers.\n\nOn the other side, Verify 12x12 compatibility directly, as this may be sized for smaller materials.",
     "specs": [
       "3-pack, latching lids, clear",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "5,076",
     "imageUrl": "https://m.media-amazon.com/images/I/41PdCI0nCgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T6P8LB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T6P8LB6",
     "description": "On the other side, Letter size, not confirmed 12x12 scrapbook compatible.",
     "specs": [
       "Letter size, file rails"
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31wbmOtAjWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN6G2DJ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN6G2DJ6",
     "description": "A 6-pack of A4-sized clear project cases, useful for organizing smaller scrapbook embellishments and supplies rather than full 12x12 pages.\n\nThe real tradeoff against that pick: A4 size, not confirmed for full 12x12 scrapbook pages.\n\nOn the other side, A4 size, not confirmed for full 12x12 scrapbook pages.",
     "specs": [
       "6-pack, A4 size, clear plastic"
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31VVX+PgVwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D92V2XZT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D92V2XZT",
     "description": "A transparent letter-size tote from an established office-supply retailer, suited to smaller-format scrapbook materials or general craft supply storage.\n\nOn the other side, No review history available yet.",
     "specs": [
       "Letter size, clear plastic"

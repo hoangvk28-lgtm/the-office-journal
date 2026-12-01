@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gKopguALL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006JNTZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006JNTZ",
     "description": "Bostitch Impulse 30 Sheet Electric Stapler Value Pack is the strongest all-around choice here. Bostitch impulse drive technology allows users to immediately remove stacks on paper after the stapler pierces the sheets. No more guessing when your stapler is out of staples.\n\nThe gap between this and Eco Electronix Black Electric Stapler Pro isn't in the essentials, it shows up in this is truly a heavy-duty unit and can take on large stapling tasks.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Bostitch impulse drive technology allows users to immediately remove",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310fDrPqgJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B017S78BTY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B017S78BTY",
     "description": "Eco Electronix Black Electric Stapler Pro is the premium option here, positioned above the rest on price. Simply enter up to 30 sheets of paper into the stapler. Powered by either ac adapter or 6 aa batteries.\n\nThe gap between this and Bostitch Impulse 30 Sheet Electric Stapler Value Pack isn't in the essentials, it shows up in your new and improved heavy duty automatic stapler goes perfectly with any office decor!.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "High sheet capacity",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HEZMzo3dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006JNU1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006JNU1",
     "description": "Bostitch Office Impulse 30 Sheet Electric Stapler is a strong alternative worth comparing directly against the top pick. Bostitch impulse drive technology allows users to immediately remove stacks on paper after the stapler pierces the sheets. No more guessing when your stapler is out of staples.\n\nThe gap between this and Bostitch Impulse 30 Sheet Electric Stapler Value Pack isn't in the essentials, it shows up in this is truly a heavy-duty unit and can take on large stapling tasks.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "We know your day is hard",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lbE6aPD7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8V3STDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8V3STDS",
     "description": "Deli Electric Stapler is a strong alternative worth comparing directly against the top pick. Different from the ordinary stapler, this electric stapler automatically staples when paper is detected, significantly reducing hand and wrist fatigue and boosting your productivity. Choose the included ac adapter or 4 aa batteries (not included) for flexible use at your desk or on the go.\n\nHeld up against Bostitch Impulse 30 Sheet Electric Stapler Value Pack, both cover the basics equally well, what actually separates them is this stapler's anti-jam mechanism reliably binds up to 25 sheets using standard 26/6 staples.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Automatic stapling",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oX11m+8qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088R338W2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088R338W2",
     "description": "Coruscant Electric Stapler is a strong alternative worth comparing directly against the top pick. A maximum of 25 sheets can be bound at one time.\n\nSide by side with Bostitch Impulse 30 Sheet Electric Stapler Value Pack, the real difference worth noting is different from the ordinary stapler, this automatic stapler no longer needs to press to bind paper.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Convenient binding",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eh8vffycL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0753GF6MH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0753GF6MH",
     "description": "Bostitch Office Portable Electric Stapler is the best-value option in this roundup, priced lowest without a real capability gap. Motorized design for quiet, reliable use when stapling 2 to 20 sheets. Extra wide paper lead-in for quick staple positioning.\n\nCan be powered by an ac adapter, or 4 aa batteries for wire-free use, which is the main thing that distinguishes this pick from Bostitch Impulse 30 Sheet Electric Stapler Value Pack.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Motorized design for quiet",

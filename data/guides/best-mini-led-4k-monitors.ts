@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aGMYKpSYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT2HRS9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT2HRS9C",
     "description": "AOC 27\" Gaming Monitor 4K Mini-LED Dual Mode 320Hz NVIDIA G-SYNC U27G4XM is our overall pick in this lineup. 27\" 4K uhd mini-LED display experience exceptional detail with a 27-inch 4K uhd 3840x2160 resolution and mini-LED backlight featuring 1152 local dimming zones for deeper contrast and vivid HDR visuals.\n\nAgainst TITAN ARMY P275MV Plus 27\" Dual Mode Mini LED Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27\" 4K uhd mini-LED display experience exceptional detail",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zDOQgGMRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H33P21VY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H33P21VY",
     "description": "TITAN ARMY P275MV Plus 27\" Dual Mode Mini LED Gaming Monitor is a strong alternative worth comparing directly against the top pick.\n\nAOC 27\" Gaming Monitor 4K Mini-LED Dual Mode 320Hz NVIDIA G-SYNC U27G4XM is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Versatile connectivity with 65w type-c pd",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BygM30hXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPX9LFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPX9LFN",
     "description": "Msi MPG 274URDFW E16M 27-inch 3840 x 2160 (UHD) Gaming Monitor is a strong alternative worth comparing directly against the top pick. Improves HDR with full-array local dimming and 1,152 zones for deeper blacks and brighter highlights. Auto-adjusts to the optimal refresh rate when changing resolution for smooth transitions, no manual setup needed.\n\n) response time, eliminates screen tearing and choppy frame rates, which is the main thing that distinguishes this pick from AOC 27\" Gaming Monitor 4K Mini-LED Dual Mode 320Hz NVIDIA G-SYNC U27G4XM.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Improves HDR with full-array local dimming",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yPX0TyTuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRRDK6D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRRDK6D",
     "description": "KTC 27 Inch 4K QD-Mini LED White Gaming Monitor Dual Mode M27U6 is a strong alternative worth comparing directly against the top pick. 4K dual mode monitor: this 27-inch miniled monitor features dual modes of 4K uhd 72hz & fhd 1080p 144hz switching. This white gaming monitor adopts advanced mini LED backlight with 1152 dimming zones and quantum dot technology, enabling precise brightness and contrast control across the entire screen.\n\nAOC 27\" Gaming Monitor 4K Mini-LED Dual Mode 320Hz NVIDIA G-SYNC U27G4XM is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "4K dual mode monitor",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ks-3Tu1VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMNJSQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMNJSQT",
     "description": "5 4K 3840x2160 MiniLED 160Hz DFR 320Hz Gaming Monitor XV325QK is a strong alternative worth comparing directly against the top pick. Mini LED will ruin all other monitors for you. Say “goodbye” to stuttering and tearing.\n\n5ms gtg (gray to gray) response time enhanced gamers’ in-game experience, which is the main thing that distinguishes this pick from AOC 27\" Gaming Monitor 4K Mini-LED Dual Mode 320Hz NVIDIA G-SYNC U27G4XM.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Miniled will change",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41go8bsd+mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LR12VW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LR12VW",
     "description": "KTC 27 Inch Dual Mode Mini LED Monitor is a strong alternative worth comparing directly against the top pick. 160Hz 4K gaming monitor or 320hz 1080p monitor for your choice. Equiped with freesync and g-sync compatibility, the monitor 4K gaming exsures tear-free and stutter-free gameplay, making it ideal for competitive gaming.\n\nSet next to AOC 27\" Gaming Monitor 4K Mini-LED Dual Mode 320Hz NVIDIA G-SYNC U27G4XM, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Dual mode monitor",

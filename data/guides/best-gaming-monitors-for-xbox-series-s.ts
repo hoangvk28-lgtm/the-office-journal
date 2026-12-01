@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G4MW-AEML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2T7QWQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2T7QWQN",
     "description": "SANSUI 27 Inch Curved 240Hz Gaming Monitor FHD 1080P is our overall pick in this lineup. 27” 240Hz 1500r curved fhd 1080p gaming monitor for game play. Up to 240hz high refresh rate, more immersive 1500r curvature, freesync, mprt 1ms response time, black level adjustment (shadow booster), game modes preset, crosshair.\n\n5-inch Prime Gaming Monitor up to 240Hz 1080p R1500 1ms, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27” 240Hz 1500r curved fhd 1080p gaming monitor for game play",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ugbZJdfzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTKJFRDV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTKJFRDV",
     "description": "5-inch Prime Gaming Monitor up to 240Hz 1080p R1500 1ms is a strong alternative worth comparing directly against the top pick. Specific uses for product - gaming. 1Ms response time: colors fade and illuminate instantly with a 1ms response time, eliminating ghosting and piecing together precise imagery during action-packed scenes and gaming.\n\nSANSUI 27 Inch Curved 240Hz Gaming Monitor FHD 1080P is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "240Hz refresh rate: stay above the pack with 240hz",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KmdmGh26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHHSFMRL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHHSFMRL",
     "description": "Sceptre 27-inch Prime Gaming Monitor 100Hz 1ms DisplayPort HDMI x2 100% SRGB is a strong alternative worth comparing directly against the top pick. Two HDMI ports and one displayport port provide up to 100hz refresh rate, refining picture clarity in all action-packed gaming sequences and graphic design projects. Blue light shift reduces blue light, allowing you to comfortably work, watch, or play applications without straining your eyes.\n\nFps and rts are sceptre's custom set display settings built for an enhanced gaming experience, a detail worth checking closely before choosing between this and SANSUI 27 Inch Curved 240Hz Gaming Monitor FHD 1080P.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "100% Srgb color gamut: with 100% srgb",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tHrGT2pfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW474SMH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW474SMH",
     "description": "ArcticPro 22 Inch Monitor 144Hz 120Hz is a strong alternative worth comparing directly against the top pick. Enjoy the crystal-clear image quality of arcticpro monitor with a sharp 1920x1080p full HD resolution, providing more vivid colors and sharper details for an immersive viewing experience. With a 144hz refresh rate, fast response time and low blue light, arcticpro monitor delivers smooth and better gaming experience.\n\nSet next to SANSUI 27 Inch Curved 240Hz Gaming Monitor FHD 1080P, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Full HD resolution",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H9HrxDK5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBCQ82P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBCQ82P",
     "description": "5\" 1080P Portable Gaming Monitor for Xbox Series S is a strong alternative worth comparing directly against the top pick. The portable monitor is specially designed for xbox series s, it’s totally integrated with xbox series s, which makes the monitor super portable and you can carry it everywhere together with your xbox series s. G-story portable monitor has fhd1080p (1920*1080) native resolution.\n\nAgainst SANSUI 27 Inch Curved 240Hz Gaming Monitor FHD 1080P, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Totally integrated with xbox series s",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xBCwqqU2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5FG8TL2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5FG8TL2",
     "description": "Sceptre 27-inch Prime Gaming Monitor DisplayPort x2 180Hz HDMI x2 180Hz is a strong alternative worth comparing directly against the top pick. Seamlessly link your devices to our two HDMI ports and two displayport providing up to 180hz refresh rate, ensuring not only versatile connectivity but also a buttery-smooth visual experience for both work and play. Protect your eyes and enhance your comfort with blue-light shift technology.\n\nSANSUI 27 Inch Curved 240Hz Gaming Monitor FHD 1080P is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Seamless connectivity & performance",

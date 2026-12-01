@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51u0hab5tJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRJJ1CSK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRJJ1CSK",
     "description": "13-in-1 Office Desk Organizer Set for Back to School Supplies Accessories is the top pick in this comparison. The included desk organizer features a sleek, modern design with multiple compartments to store pens, scissors, staplers, and other small items. Crafted from premium materials, the desk organizer and accessories are built to last.\n\nWeighing this against COMFYROOM Desk Accessories with Pen Holder, every item in this set is designed with user comfort in mind ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Set includes 13 useful office tools: 1 desk organizer",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aojZAjJ5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F32KZ3DQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F32KZ3DQ",
     "description": "COMFYROOM Desk Accessories with Pen Holder is a strong alternative worth comparing directly against the top pick. This desk organizer and accessories is well suited to home office, business, school, college dormitory, or anywhere you need to keep supplies organized and readily accessible, it's the best choice for your own use or gift.\n\nAgainst 13-in-1 Office Desk Organizer Set for Back to School Supplies Accessories, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Complete set",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XpmiPiZBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F22FSZV7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F22FSZV7",
     "description": "Aesthetic Desk Accessories Set for Women is a strong alternative worth comparing directly against the top pick. Keep your workspace neat with kibaga’s office supplies for a desk! Stay on top of your tasks with the aesthetic office desk supplies for women!\n\nSet next to 13-in-1 Office Desk Organizer Set for Back to School Supplies Accessories, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Complete office organization",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416iaAtdTZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CDKPNFY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CDKPNFY",
     "description": "Deli Office Supplies Set is a strong alternative worth comparing directly against the top pick. This desktop organizer can be turned up to 360 degree rotation to you can allow for easy access to all your supplies. The special round design of the organizer was designed is to maximize space, features a 1 tall storage cup in the center surrounded by 6 different size compartments.\n\n13-in-1 Office Desk Organizer Set for Back to School Supplies Accessories is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Office desktop organizer pencil holder includes 1x desktop organizer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519BkcwJsKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCYMXWCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCYMXWCW",
     "description": "Black Desk Organizer and Accessories is a strong alternative worth comparing directly against the top pick. Our desktop organizer with drawers has 6 individual compartments and 1 sliding drawer (7 compartments). Our black mesh desk organizer is made of strong metal material, which is strong and wear-resistant, not easy to fade, with smooth edges.\n\n13-in-1 Office Desk Organizer Set for Back to School Supplies Accessories is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Package list",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qxv9vA2lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2W58QQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2W58QQP",
     "description": "SKYDUE Black Office Supplies with Pencil Holder, Desk Accessories 11PCS is a strong alternative worth comparing directly against the top pick. Skydue office supplies are made from high-quality materials including metal, plastic, and acrylic. The office desk accessories sets are designed to be both elegant and functional.\n\n13-in-1 Office Desk Organizer Set for Back to School Supplies Accessories is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Desk organizers and accessories set",

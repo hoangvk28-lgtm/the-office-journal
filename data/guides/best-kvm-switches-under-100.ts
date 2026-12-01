@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZrB2w7oOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXF66SWR",
     "description": "0 ports (3 USB-A, 1 USB-C) cover both modern and legacy peripherals without needing an adapter.\n\nUGREEN's listing is specific and transparent about setup requirements, each computer needs 2 HDMI cables plus 1 USB-A cable connected to work properly, and the two monitors can only show one computer's output at a time, details that help set accurate expectations before purchase.\n\nBest for buyers who want genuine dual-monitor extend mode with broad USB-An and USB-C compatibility.",
     "specs": [
       "2-port HDMI KVM, 2 monitors per computer, 4K@60Hz",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41avZKBjK8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5BMR7BW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5BMR7BW",
     "description": "0 port configuration, positioning it as a genuine budget alternative for buyers who want dual-monitor KVM switching without paying the full UGREEN price.\n\n2 compatibility for protected content playback.\n\nBest for buyers who want dual-monitor KVM switching with adaptive EDID stability at a lower price than the UGREEN pick.",
     "specs": [
       "2-port HDMI KVM, 2 monitors per computer, 4K@60Hz",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nMOYBCZpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT1GC5J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT1GC5J8",
     "description": "This is the only pick in this comparison that scales to four separate computers rather than two, sharing one keyboard, one mouse, and two monitors across all four sources, with support up to 8K@60Hz on the HDMI side and 4K@144Hz on the DisplayPort side.\n\nIts combination of HDMI and DisplayPort inputs gives more flexibility for connecting a mix of computer types than an HDMI-only switch, and both button and wired controller switching methods let you choose between quick desk access and a hidden, tidy setup.\n\nBest for buyers who specifically need to manage four separate computers from one shared keyboard, mouse, and dual-monitor setup.",
     "specs": [
       "4-computer, 2-monitor KVM, 8K@60Hz (HDMI) / 4K@144Hz (DisplayPort)",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QnsJxP8rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2ZSZPY2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2ZSZPY2",
     "description": "For buyers exploring this $100-ceiling comparison who don't actually need dual-monitor or 4-computer support, this established IOGEAR pick delivers reliable single-monitor, 2-computer switching at less than half the price of the dual-monitor picks above.\n\nIts molded-in cables and travel-friendly compact design suit a simpler single-monitor desk setup or an IT professional who needs to carry a switch between locations, without the added cable complexity that dual-monitor and 4-computer switches require.\n\nBest for buyers who want a simple, reliable single-monitor switch and don't need dual-monitor or multi-computer scaling.",
     "specs": [
       "2-port HDMI KVM, up to 1920x1200 resolution",

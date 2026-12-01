@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ho4yftX6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL7QLD49?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL7QLD49",
     "description": "Midea Cube 35 Pint Dehumidifier for Basement is the top pick in this comparison. Midea dehumidifier with drain hose is able to collect 35 pint (similar to 50 pt-2012 doe) of water a day and adjust humidity from 35% to 85%, well suited to use in basement, bathroom, bedroom, or crawlspace. Up to 3x larger water tank allows the midea cube dehumidifier to operate up to 3x longer than a conventional dehumidifier.\n\nHeld up against Waykar 34 Pints 2000 Sq. 2025 Energy Star Dehumidifier for Home, both cover the basics equally well, what actually separates them is versatile, no-bucket option provides more flexibility to remove moisture.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Midea dehumidifier with drain hose is able to collect 35 pint",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31i5Z+6K1FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081RG8JYR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081RG8JYR",
     "description": "Waykar 34 Pints 2000 Sq. 2025 Energy Star Dehumidifier for Home is a strong alternative worth comparing directly against the top pick. Removes up to 34 pints of moisture per day (95°f, 90% RH), ideal for basements, whole homes, garages, and commercial spaces. This unit features a manual 90° airflow adjustment that allows you to direct dry air where it’s needed most.\n\nThe gap between this and Midea Cube 35 Pint Dehumidifier for Basement isn't in the essentials, it shows up in unlike standard units limited to 40% RH minimum, this dehumidifier offers a wider 30%, 80% humidity range.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Removes up to 34 pints of moisture per day (95°f, 90%",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wDgVZfXXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GL7JSFYF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GL7JSFYF",
     "description": "Midea 35 Pint Dehumidifier for Basement is the priciest pick in this lineup. This model has quiet operation as 49 dba(low mode). This dehumidifier is wi-fi enabled and can be controlled from anywhere through the cloud using the smarthome app on ios or android.\n\nMidea Cube 35 Pint Dehumidifier for Basement lands in a similar spot overall, but the deciding factor between the two is simply empty the water tank when it is full or connect a standard hose (not included) to the built-in socket for continuous draining.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "3,000 sq",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Q0jyVN7yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJRMRZZ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJRMRZZ5",
     "description": "Ft Max 32 Pints Dehumidifier for Basement with Drain Hose is a strong alternative worth comparing directly against the top pick. High airflow, low noise - we understand how deeply noise can affect your quality of life. 2 drainage options - manual or continuous, you can maintain a dry and comfortable room by selecting the drainage option that best suits your needs.\n\nEasy to move & smart design - easily move it anywhere with 360° wheels with handle, which is the main thing that distinguishes this pick from Midea Cube 35 Pint Dehumidifier for Basement.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "2500 sq",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310ukGEpaGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYCD2QPR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYCD2QPR",
     "description": "Ludatido Max 35 Pints Dehumidifier is a strong alternative worth comparing directly against the top pick. 56gal large-capacity water tank, built-in high-capacity water tank reduces frequent water pouring. Intelligent humidity control, built-in sensitive humidity sensor automatically monitors and adjusts indoor humidity in real time, keeping room humidity at a healthy and comfortable range.\n\nQuiet & energy-saving operation, optimized internal structure reduces operating noise, providing quiet dehumidification without disturbing daily work and sleep, a detail worth checking closely before choosing between this and Midea Cube 35 Pint Dehumidifier for Basement.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "2026 upgraded 2500 sq.ft coverage, adopting upgraded dehumidification technology",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sHaE6wi0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT9WCDWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT9WCDWK",
     "description": "Waykar 34 Pints 2025 Most Efficient Energy Star Dehumidifier for Home & Basement is a strong alternative worth comparing directly against the top pick. The upgraded 2025 waykar dehumidifier features cutting-edge rotary compressor technology.\n\nWeighing this against Midea Cube 35 Pint Dehumidifier for Basement, this versatile unit offers dehumidifying, drying, and continuous modes to handle various moisture levels ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Compact size, big efficiency",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21jqYJyNskL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMNK3LW5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMNK3LW5",
     "description": "56ft Drain Hose is a strong alternative worth comparing directly against the top pick. Frost-free tech & 1-min auto defrost, airvip dehumidifier for basement features soundproof panel for ultra-quiet operation, frost-free tech, and 1-minute auto defrost. Energy efficient 34 pint dehumidifier - 20% higher efficiency, high-efficiency compressor removes max 34 pints daily (95°f/95% RH), it can remove 25 pints in 86°f, 80%RH, 20% more efficient than other dehumidifiers.\n\nHeld up against Midea Cube 35 Pint Dehumidifier for Basement, both cover the basics equally well, what actually separates them is smart 3-in-1 control for small spaces, continuous mode (<3% RH, ideal for laundry rooms, basements, garages).\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Frost-free tech & 1-min auto defrost, airvip dehumidifier",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417Ro6HlE5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM",
     "description": "BEDRED Dehumidifier is the most affordable pick here that still clears the capability floor for this category. Semiconductor dehumidifiers use thermoelectric cooling to remove moisture from the air. Our home dehumidifier features intelligent auto-shutoff, automatically powering down when the water tank is full.\n\nWeighing this against Midea Cube 35 Pint Dehumidifier for Basement, our dehumidifier features a captivating 7-color ambient light, allowing you to bathe your room in a spectrum of soothing hues ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Semiconductor dehumidifiers use thermoelectric cooling to remove moisture",

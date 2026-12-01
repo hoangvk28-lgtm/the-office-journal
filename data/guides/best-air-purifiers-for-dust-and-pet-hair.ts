@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "Explicitly marketed for pets and dust together, with a washable pre-filter that catches hair before it reaches the HEPA layer, extending true filter life between replacements when cleaned regularly.\n\nHair strands trap dust particles and accelerate pre-filter saturation compared to either issue alone, plan to clean the pre-filter on a set schedule rather than waiting for a change indicator.",
     "specs": [
       "Washable pre-filter catches hair before HEPA layer",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9 stars from 197 Amazon ratings",
     "reviews": "197 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51SEA4kds4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GQ9BQB4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GQ9BQB4",
     "description": "1 microns, a genuine headroom pick for a home combining higher dust and pet-hair load.\n\nSolid coverage for a larger room.",
     "specs": [
       "99.9% removal to 0.1 microns",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 31,954 Amazon ratings",
     "reviews": "31,954 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wb8TGSnPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L",
     "description": "PlasmaWave technology is an added odor-neutralizing layer, not a replacement for the mechanical pre-filter cleaning that combined dust-and-hair loads still require on a regular schedule.",
     "specs": [
       "PlasmaWave odor-neutralizing technology",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 63,485 Amazon ratings",
     "reviews": "63,485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316AtkHoSdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY",
     "description": "A moderate combined load is a reasonable fit for this unit's capacity, a multi-pet or larger-home load likely needs one of the higher-coverage picks in this guide instead.",
     "specs": [
       "True HEPA filtration",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Rated up to 1875 sq ft with smart app control, genuine headroom for a multi-pet household combined with a dustier home, where the combined load saturates a standard-capacity unit faster.\n\nA multi-pet, heavier-dust household benefits from this extra coverage headroom, since combined loads shorten real filter and pre-filter cleaning intervals below a single-issue estimate.\n\nThe standout detail is that smart app control for monitoring filter status. Balancing that out, higher price than budget alternatives.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",

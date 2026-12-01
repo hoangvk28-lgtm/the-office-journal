@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XCJJp2eLS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XF2G9WT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XF2G9WT",
     "description": "Epson Home Cinema 3800 4K PRO-UHD 3-Chip 3LCD Projector with HDR Technology is the top pick in this comparison. (1) projection technology, a new type of 4K home theater experience, utilizing advanced technologies for resolution enhancement, color and image processing. True 3-chip projector design, advanced 3LCD technology displays 100 percent of the RGB color signal for every frame without any “rainbow effect” or color brightness issues.\n\n4K resolution processing, pixel-shifting technology precisely controls three individual, high-definition lcd chips to parallel process millions of pixels, which is the main thing that distinguishes this pick from Epson Home Cinema 980 3-Chip 3LCD 1080p Movie Projector.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "(1) projection technology, a new type",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3162s6ee-QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHT7MZW2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHT7MZW2",
     "description": "Epson Home Cinema 980 3-Chip 3LCD 1080p Movie Projector is the most affordable pick here that still clears the capability floor for this category. 4,000 lumens of color brightness (idms rated) and 4,000 lumens of white brightness (iso rated)¹; wall projector for tv and movies delivers clear and crisp images in a variety of lighting conditions. Advanced 3LCD technology displays 100% of RGB color signal for every frame, providing precision color accuracy while maintaining vivid color brightness, without distracting \"rainbowing\" or \"color brightness\" issues.\n\nSide by side with Epson Home Cinema 3800 4K PRO-UHD 3-Chip 3LCD Projector with HDR Technology, the real difference worth noting is the built-in speaker means you can start using this projector immediately; easy setup for video and audio right out of the box; portable projector with speaker can also be easily repositioned.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Bring your entertainment experience to the next",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312wUjWDHNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BDR8THMJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BDR8THMJ",
     "description": "Epson Home Cinema 2350 4K PRO-UHD Smart Streaming Projector with Android TV is a strong alternative worth comparing directly against the top pick. Bright picture, 2,800 lumens of color and white brightness (6) deliver a bright, vivid picture in a variety of lighting conditions. Input lag time under 20 ms, low latency mode allows for responsive gaming with the latest generation of gaming consoles.\n\nAgainst Epson Home Cinema 3800 4K PRO-UHD 3-Chip 3LCD Projector with HDR Technology, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "(1), an 4K experience utilizing advanced",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eLq9kT9tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TS2M1ZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TS2M1ZS",
     "description": "Epson Home Cinema LS11000 4K PRO-UHD Laser Projector is the priciest pick in this lineup. (1), advanced pixel-shifting technology works in parallel with three individual high-definition lcd chips without sacrificing picture brightness. Epson picture processor, powerful video processing technology, the proprietary epson picture processor handles real-time color, contrast, HDR (2), frame interpolation and resolution enhancement.\n\nSide by side with Epson Home Cinema 3800 4K PRO-UHD 3-Chip 3LCD Projector with HDR Technology, the real difference worth noting is laser array light source, true multi-array laser diodes are the optimum light source to power the unique 3-chip 3LCD projector engine for picture brightness, black contrast and color accuracy.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "(1), advanced pixel-shifting technology works in parallel",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kgRNzPpaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P7Y3D6G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P7Y3D6G",
     "description": "Epson Home Cinema 5050UB 4K PRO-UHD 3-Chip 3LCD Projector with HDR is a strong alternative worth comparing directly against the top pick. (1) projection technology, a new type of 4K home theater experience utilizing advanced processing for resolution enhancement, color and image processing, resulting in an exceptional 4K home theater experience. True 3-chip projector design, advanced 3LCD technology displays 100% of the RGB color signal for every frame.\n\nSide by side with Epson Home Cinema 3800 4K PRO-UHD 3-Chip 3LCD Projector with HDR Technology, the real difference worth noting is pixel-shift processor, advanced pixel-shifting processor precisely controls three high-definition lcd chips to parallel process millions of pixels of information.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "(1) projection technology, a new type",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MOGJlxSrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ3FFY5J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ3FFY5J",
     "description": "Epson Home Cinema 2350 4K PRO-UHD Smart Streaming Projector with Android TV is a strong alternative worth comparing directly against the top pick. Item package quantity - 1. Product type - video projector.\n\nEpson Home Cinema 3800 4K PRO-UHD 3-Chip 3LCD Projector with HDR Technology is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Item package quantity -",
@@ -375,7 +375,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dtzhrVFTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08J3FN112?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08J3FN112",
     "description": "Epson Home Cinema 3800 4K PRO-UHD 3-Chip Projector with HDR is a strong alternative worth comparing directly against the top pick. Epson certified-refurbished product - epson’s quality-assurance team reviews each refurbished product. (1) projection technology, a new type of 4K home theater experience, utilizing advanced technologies for resolution enhancement, color and image processing.\n\nWeighing this against Epson Home Cinema 3800 4K PRO-UHD 3-Chip 3LCD Projector with HDR Technology, true 3-chip projector design, advanced 3LCD technology displays 100 percent of the RGB color signal for every frame without any “rainbow effect” or color brightness issues ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Epson certified-refurbished product - epson’s quality-assurance team",
@@ -403,7 +403,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ENKyqGa8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHT14HQ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHT14HQ1",
     "description": "Epson Home Cinema 1100 3-Chip 3LCD 1080p Home Theater Projector is a strong alternative worth comparing directly against the top pick. Exceptional picture quality, provides stunning, detailed 1080p images and fast data processing that’s optimized for fast-action sports, gaming and more. Ultra bright images, 3,400 lumens of color brightness (idms rated) and 3,400 lumens of white brightness (iso rated)¹ deliver outstanding-quality images in a variety of lighting conditions.\n\nEpson Home Cinema 3800 4K PRO-UHD 3-Chip 3LCD Projector with HDR Technology covers similar ground, though outstanding picture brightness, advanced 3LCD technology displays 100% of the RGB color signal for every frame is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Exceptional picture quality, provides stunning, detailed 1080p",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RZBlPHB4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW6B4685?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW6B4685",
     "description": "Hicarer 4 Pcs Black Metal Letter Tray Stackable Desk Tray Single Wire Mesh is the strongest all-around choice here. You will get 4 pieces of paper holders for desk, letting you double the elegance and productivity on your workspace, saving your desk space, making them an ideal organizational solution. The grid design of our stackable letter tray promotes sufficient airflow which reduces dust accumulation, ensuring your desk stays clean and your important documents breathable and dry.\n\nAgainst RHCSZ PU Leather Letter Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Double the elegance",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312pCZSbQ-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG87NW1W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG87NW1W",
     "description": "RHCSZ PU Leather Letter Tray is a strong alternative worth comparing directly against the top pick. The document tray is made of high-quality artificial faux leather and lined with high-quality flannel, internal structure is mdf, sturdy and anti-slip, easy to care.\n\nHicarer 4 Pcs Black Metal Letter Tray Stackable Desk Tray Single Wire Mesh covers similar ground, though focus on solid leather office furniture and home organizer for 20 years is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Suitable size",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41osAszI9hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083XL1C7M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083XL1C7M",
     "description": "Staples Front-Loading Letter Tray is the best-value option in this roundup, priced lowest without a real capability gap. Save space around your desk with front-loading letter trays. Black in color and made of steel.\n\n5\" x 11\") documents and folders ends up being the detail that matters most for most buyers.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Save space around your desk with front-loading letter trays",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fxHlhhtSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4",
     "description": "FANXIYQ 4-Tier Acrylic Paper Tray Organizer is a strong alternative worth comparing directly against the top pick. 4 Spacious tiers let users organize homework, lesson plans, art supplies, office documents, and stationary. Made from 5mm industrial-grade acrylic, these trays resist warping and support heavy stacks of textbooks, documents, and craft materials.\n\nSide by side with Hicarer 4 Pcs Black Metal Letter Tray Stackable Desk Tray Single Wire Mesh, the real difference worth noting is simply stack the trays and start organizing instantly.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "4 Spacious tiers let users organize homework",

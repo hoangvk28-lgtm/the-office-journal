@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "612",
     "imageUrl": "https://m.media-amazon.com/images/I/51iNMIzAY4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRH4R471?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRH4R471",
     "description": "Durable SPCC steel with a pry-resistant door and hidden hinges keeps unwanted viewers out, and a classic flat-key design is simple to use, insert, turn, done, with no code to remember or batteries to replace. The listing directly advises storing the spare key in a separate location from the safe itself.\n\n61\" interior), pre-drilled installation holes on the back and bottom let you mount it under a closet, drawer, or table for genuine anti-removal security.\n\nSimple flat-key design with no code or batteries to manage. Both are worth keeping in mind before deciding.",
     "specs": [
       "0.23 cu ft, mountable, flat-key lock design",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "389",
     "imageUrl": "https://m.media-amazon.com/images/I/31MabNsZGWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2931WMQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2931WMQ",
     "description": "The listing directly recommends locking the door promptly after storing items, a small but practical reminder for a key-only design where there's no auto-lock feature to fall back on. High-strength steel with scratch-resistant, stain-resistant powder coating protects against damage and rust.\n\n3\" interior), versatile for either fixed or portable use.",
     "specs": [
       "0.23 cu ft, wall/floor/cabinet mountable OR portable",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "17441",
     "imageUrl": "https://m.media-amazon.com/images/I/41rUL1UQtbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DDFQHVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DDFQHVP",
     "description": "A 2-layer design specifically organizes what you're storing: the upper removable tray has 5 compartments for sorting coins and small bills, while the bottom space holds checks, receipts, or larger bills. Remove the tray entirely for extra room when needed.\n\n2 keys ship included for backup use so losing one isn't catastrophic, and a built-in handle makes this a portable box rather than a fixed installation, at the lowest price in this entire comparison.\n\nLowest price in this comparison by a wide margin. That said, portable design, not mountable for anti-removal security.",
     "specs": [
       "Portable, 2-layer design with removable 5-compartment coin tray",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "22264",
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "This key lock serves a distinct purpose beyond theft deterrence: it specifically prevents the lid from opening in the event of a fire, working alongside a UL classification for 30-minute fire endurance at 1550°F. A separate ETL verification covers digital media like CDs and USB drives.\n\nTwo keys are included, and a lifetime after-fire replacement guarantee backs the safe directly. Built-in carrying grips assist portability, useful if you need to grab this safe during an evacuation.",
     "specs": [
       "Key lock specifically prevents lid opening during fire",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2807",
     "imageUrl": "https://m.media-amazon.com/images/I/41ZBhxLuCQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34",
     "description": "A flat key lock design specifically prevents the lid from opening during a fire event, with the same UL classification and ETL digital-media verification as SentrySafe's other chest safes.\n\nBolt-down hardware ships in the box for at-home anchoring, and a built-in carrying handle explicitly supports travel use, letting the key-locked safe move between a home and a trip while keeping the same physical key access throughout.\n\nBolt-down hardware plus travel handle covers both fixed and portable key-lock use.",
     "specs": [
       "Flat key lock, UL Classified: 1/2 hr at 1550°F",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "14963",
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "A durable key lock keeps the lid securely closed during a fire event specifically, on a safe whose interior is organized for hanging file folders, a real organizational advantage over the more basic key-lock chests here. UL Classified fire protection pairs with separate ETL water-resistance verification.\n\nTwo keys are included, and the compact footprint fits a closet or under a desk while remaining portable enough to relocate, at the highest price among the key-lock picks in this comparison.\n\nThe standout detail is that independently documented fire AND water protection. Balancing that out, highest price among the key-lock picks here.",
     "specs": [
       "Hanging file folder capacity, key lock",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "312",
     "imageUrl": "https://m.media-amazon.com/images/I/51xzFNOAeLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRR524VK",
     "description": "We're disclosing this honestly: this actually uses a combination password lock rather than a physical key, included here since document-organizer searches surface it alongside key-lock options. Made of thickened silicone-coated fireproof cotton with 8 layers, claimed to withstand up to 5200°F.\n\nThe soft-bag interior includes 8 passport mesh bags, 16 card slots, 4 USB drive pockets, and 7 folder layers, extensive organization no key-lock steel box here matches, closed with waterproof zippers rated for a high-speed fire hose spray.\n\nExtensive document organization unmatched by the key-lock steel boxes here.",
     "specs": [
       "Combination lock, NOT a physical key",
@@ -373,7 +373,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "2541",
     "imageUrl": "https://m.media-amazon.com/images/I/317kzwqRXbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004LAMJVI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004LAMJVI",
     "description": "Also honestly disclosed: this uses a resettable three-digit mechanical combination, not a physical key, though it shares the key-free reliability advantage of no batteries needed. A tethering cable secures it to a fixed object for campus, coffee shop, or office use.\n\n0\" D exterior, best suited to compact items like keys, cash, credit cards, and USB drives.\n\nNo-battery mechanical reliability, similar advantage to a key-only design. Both are worth keeping in mind before deciding.",
     "specs": [
       "Resettable 3-digit combination, NOT a physical key",

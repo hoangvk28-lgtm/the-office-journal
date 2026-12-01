@@ -38,7 +38,7 @@ export const products: LateralCabinet[] = [
     finish: "White Oak Veneer",
     rating: "Check Amazon",
     imageUrl: `${BASE}/bush-key-west-white-oak.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B081ZP7MLY?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B081ZP7MLY",
     whyItWorks:
       "At around $130, it is also the most affordable entry in this lateral guide, making it a strong value for shoppers who want a lateral design without moving far above the budget tier. The Pure White Oak finish is clean and light, working well in modern, coastal-inspired, or casual home offices. Lateral drawers open wide for full file access without digging through a deep stack. Full-extension drawer slides and a lock are included. Meets CARB standards for low chemical emissions. The wider, lower profile looks more like furniture and less like office equipment.",
     tradeoffs: [
@@ -70,7 +70,7 @@ export const products: LateralCabinet[] = [
     finish: "Vintage Oak",
     rating: "Check Amazon",
     imageUrl: `${BASE}/sauder-palladia-vintage-oak.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B01MR4Q0WA?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B01MR4Q0WA",
     whyItWorks:
       "The Vintage Oak finish has a warm, slightly aged tone that pairs naturally with traditional and transitional home office furniture. Sauder's patented T-slot assembly system is easier than standard cam-lock methods, which many buyers in the reviews specifically call out as a positive. Cord management opening on the rear panel keeps the work surface tidy. Decorative base molding gives it a furniture-grade appearance rather than office-equipment look. 5 inches wide, the flat top surface is large enough to serve as a printer stand or display shelf.",
     tradeoffs: [
@@ -103,7 +103,7 @@ export const products: LateralCabinet[] = [
     finish: "Classic Cherry",
     rating: "Check Amazon",
     imageUrl: `${BASE}/sauder-heritage-hill-cherry.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B00006IBAX?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B00006IBAX",
     whyItWorks:
       "1 stars - a track record that reflects consistent buyer satisfaction over time rather than a recent popularity surge. Classic Cherry is a traditional reddish-brown tone that pairs well with cherry or mahogany-toned desks in formal or executive home offices. A flip-down front panel on one drawer adds flexible storage beyond hanging files. Decorative hardware in brushed nickel completes the formal look. The lateral format means files are accessible from the side without pulling out a deep drawer - practical in tight office corners.",
     tradeoffs: [
@@ -135,7 +135,7 @@ export const products: LateralCabinet[] = [
     finish: "Estate Black",
     rating: "Check Amazon",
     imageUrl: `${BASE}/sauder-edge-water-black.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B002ZJ9IJI?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B002ZJ9IJI",
     whyItWorks:
       "The dark finish works well in minimalist desk setups or offices that mix black metal accents with wood furniture. The Estate Black laminate has a subtle wood-grain texture, giving it more visual warmth than a plain painted metal surface - it reads as wood furniture rather than office equipment. At around $205, it is priced accessibly for a dark-finish lateral cabinet. T-slot assembly system applies here as with other Sauder products.",
     tradeoffs: [
@@ -167,7 +167,7 @@ export const products: LateralCabinet[] = [
     finish: "Harvest Cherry",
     rating: "Check Amazon",
     imageUrl: `${BASE}/bush-cabot-harvest-cherry.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B00E24N48K?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B00E24N48K",
     whyItWorks:
       "Harvest Cherry is a slightly lighter and warmer tone than Classic Cherry, which makes it more versatile across traditional and transitional office styles. Full-extension ball-bearing drawer slides provide smooth access all the way to the back of the drawer. Part of the broader Bush Home Cabot collection, so it coordinates with matching desks and bookcases for a unified office setup. Meets CARB and TSCA Title VI standards for chemical emissions.",
     tradeoffs: [
@@ -200,7 +200,7 @@ export const products: LateralCabinet[] = [
     finish: "Grand Walnut",
     rating: "Check Amazon",
     imageUrl: `${BASE}/sauder-clifford-place-walnut.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B07C659WC3?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B07C659WC3",
     whyItWorks:
       "Grand Walnut is one of the most sought-after finishes in home office furniture and the Sauder Clifford Place is the only option in this guide offering it. The deep, cool-toned brown finish pairs well with mid-century modern or transitional office styles. At around $303, walnut-finish lateral cabinets at this price are relatively rare - most walnut options cost significantly more. 0-star rating should be read with that context. If the Grand Walnut finish is what your office needs, this is the most accessible option in the market.",
     tradeoffs: [
@@ -231,7 +231,7 @@ export const products: LateralCabinet[] = [
     finish: "Oxford Oak",
     rating: "Check Amazon",
     imageUrl: `${BASE}/martin-huntington-oxford-oak.webp`,
-    amazonUrl: "https://www.amazon.com/dp/B002N1BMGA?tag=theofficejournal-20",
+    amazonUrl: "https://www.amazon.com/dp/B002N1BMGA",
     whyItWorks:
       "Martin Furniture positions the Huntington toward buyers who want a step up in construction quality without reaching solid hardwood pricing. The Huntington Oxford uses select hardwood veneer over a composite core - a higher-quality surface finish than the laminate used by Bush Home and Sauder in this guide, though it is not solid hardwood throughout. Ships partially assembled, which reduces setup time compared to flat-pack options. Traditional Oxford styling with decorative hardware suits formal executive home offices. At around $499, it sits at the top of this guide's price range.",
     tradeoffs: [

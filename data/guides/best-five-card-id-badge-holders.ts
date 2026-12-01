@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lI0ZPEYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWWTQ2S2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWWTQ2S2",
     "description": "Autonomier Heavy Duty Badge Holder with Adjustable Lanyard is the top pick in this comparison. Vertical badge holder can hold 4-5 cards batch, while the elastic tabs firmly press down on the cards to prevent them from slipping out and getting lost. The front clear window can fully display your id card and the black back has a cool tactical id card holder design.\n\nOaridey Retractable Badge Holders covers similar ground, though you can adjust the length according to your needs with the adjustable clasp is what tips the choice one way or the other.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Unique elastic clip design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h9xXmIo+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6JQ32YN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6JQ32YN",
     "description": "Oaridey Retractable Badge Holders is a strong alternative worth comparing directly against the top pick. The oaridey retractable badge holder features an innovative silicone particle embedding design that securely holds your cards in place. Constructed with tough PC material, the oaridey badge holder with a transparent window is exceptionally sturdy and durable.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Silicone particle embedding design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u+73e4r3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XB33PQX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XB33PQX",
     "description": "ID Stronghold - Pack of 5 - RFID Blocking Secure Badge Holder - Duolite 2 Card is the premium option here, positioned above the rest on price. Fips 201 approved products list (apl). This badge holder can hold two cards.\n\nThe gap between this and Autonomier Heavy Duty Badge Holder with Adjustable Lanyard isn't in the essentials, it shows up in blocks rfid chips in cards from being read without permission.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Fips 201 approved products list (apl)",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gcRu99BGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFTF6RJQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFTF6RJQ",
     "description": "LIUGX Carbon Fiber Badge Holder is a strong alternative worth comparing directly against the top pick. No-clip version - this is the lightweight no-clip version of badge holder for everyday use. Carbon fiber back cover - the innovative addition of carbon fiber material on the back makes the id badge holder more sturdy and cool.\n\nAutonomier Heavy Duty Badge Holder with Adjustable Lanyard lands in a similar spot overall, but the deciding factor between the two is 6 Cards slot - the patented internal metal spring system can securely hold 1-6 standard size cards.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "No-clip version - this is the lightweight no-clip version of badge holder for everyday use",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-z6QYn0zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3VLVMYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3VLVMYQ",
     "description": "Oaridey ID Badge Holder with Metal Clip is a strong alternative worth comparing directly against the top pick. The cool and stylish oaridey carbon fiber id badge holder is built with military-spec PC and a manganese steel clip. This id card holder features embedded silicone grains that grip the card sides and an internal metal spring that locks the card itself in place.\n\nThis id badge holder is engineered for efficiency, which is the main thing that distinguishes this pick from Autonomier Heavy Duty Badge Holder with Adjustable Lanyard.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Military-grade durability",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RlHxqCMZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79",
     "description": "MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge is a strong alternative worth comparing directly against the top pick. The set is composed of PC retractable keychain and PC badge holder, heavy-duty original design, durable and stylish! 5 inches, and the door can be opened quickly and easily without pulling out the key.\n\nSet next to Autonomier Heavy Duty Badge Holder with Adjustable Lanyard, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Original design",

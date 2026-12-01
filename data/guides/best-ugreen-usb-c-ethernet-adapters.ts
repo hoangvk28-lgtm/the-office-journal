@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dlards86L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082K62S48?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082K62S48",
     "description": "1/8, macOS, Chrome OS, Android need no driver; Windows XP/7/Vista and Linux need one) with an aluminum alloy case for heat dissipation and an LED status indicator.\n\nUGREEN explicitly lists compatibility with Nintendo Switch and Steam Deck alongside standard laptops and phones, a notable differentiator since several competitors in this cluster exclude Switch support.",
     "specs": [
       "1Gbps, driver-free on most OSes",
@@ -160,7 +160,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OJU+YcmIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1FDKT1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1FDKT1",
     "description": "UGREEN's aluminum housing includes indicator lights for transmission status. A genuine step-up pick for buyers who want to future-proof beyond Gigabit without jumping straight to 5G or 10G pricing.",
     "specs": [
       "2.5Gb via RTL8156BG chip",
@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316U1wLOFzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNSTHRGQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNSTHRGQ",
     "description": "2 Gen2 port rather than through a hub.",
     "specs": [
       "5Gb via RTL8157 chip",
@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WgtcXJZYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW2TLQ8S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW2TLQ8S",
     "description": "0 ports at up to 5Gbps.\n\nUGREEN notes 15W of the 100W input is reserved for hub operation, and the USB-C port itself only supports charging, not data or video. A multi-function hub rather than a single-purpose dongle.",
     "specs": [
       "6-in-1: 4K@30Hz HDMI, Gigabit Ethernet, 100W PD, 3x USB-A",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419vECwVvFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY15GFNG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY15GFNG",
     "description": "Turns one USB-C port into 9: 4K@60Hz HDMI, Gigabit Ethernet, 100W PD charging, SD/TF card reader, and both USB-An and USB-C data ports at up to 10Gbps.\n\nA genuine step up from UGREEN's 6-in-1 Revodok with faster data transfer (10Gbps vs 5Gbps) and 4K@60Hz instead of 30Hz HDMI, at a comparable price point.",
     "specs": [
       "9-in-1: 4K@60Hz HDMI, Gigabit Ethernet, 100W PD, SD/TF, 10Gbps USB",

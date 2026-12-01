@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VnuorWJfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2XMLRL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2XMLRL3",
     "description": "Zoom Lighting for Computer is the strongest all-around choice here. 8, delivering high-quality, soft illumination that renders vibrant, true-to-life colors on video. This stylish 7-inch full-screen webcam light features a sturdy metal base to ensure durability.\n\nVideo Conference Lighting Kit is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Uniform and soft illumination",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A4zdsn9bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV",
     "description": "Video Conference Lighting Kit is a strong alternative worth comparing directly against the top pick. Acmezing video conference light has 5 color temperature: warm warm, warm white, natural white, daylight, cold white, adjustable range is 3200k to 6500k. The zoom light adopts ring design to produce a soft, pleasing light that helps to smooth shadows and hide skin imperfections.\n\nWeighing this against Zoom Lighting for Computer, the USB charging cable brings us more power options ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Acmezing video conference light has 5 color temperature: warm warm",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51taeRRFx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648",
     "description": "Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference is a strong alternative worth comparing directly against the top pick. 2025New upgraded ring light, using a new design concept. The evershop small ring light features a USB-powered design, excluding batteries, and can be used with PC/laptop/mobile power/charging plug, making it plug and play.\n\nSet next to Zoom Lighting for Computer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "New adjustable multifunctional stand",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21ZCgx+xmkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097QZGRCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097QZGRCQ",
     "description": "Logitech for Creators Litra Glow Premium LED Streaming Light is the priciest pick in this lineup. Logitech’s truesoft technology delivers balanced, full-spectrum LED light with cinematic color accuracy and optimal lighting for video conferencing or zoom meetings. Litra glow's frameless diffuser radiates wide, soft light that flatters the subject and eliminates harsh shadows in any setting, providing flawless webcam lighting.\n\nAgainst Zoom Lighting for Computer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Natural skin tones, radiant look",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41r5nA1roKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095741MZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095741MZS",
     "description": "Desk Ring Light with Stand for Computer is a strong alternative worth comparing directly against the top pick. 5\" lamp head with 120 pieces LED, and its impressively curved design sets it apart from other flat lamp shades. This halo light with stand features a dimmable function with 3 color temperatures and 10 brightness levels (3000k-6500k), allowing you to customize the lighting to your specific needs.\n\nSet next to Zoom Lighting for Computer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Brighter and softer",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+KIebtOLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBWW3YLR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBWW3YLR",
     "description": "Video Conference Lighting for Zoom with Stand is a strong alternative worth comparing directly against the top pick. Tired of harsh glare and eye strain during video calls? Studio-grade cri>98 lighting: equipped with high-quality LED beads with cri>98, following the core principle that \"the higher the cri, the closer it is to natural light\".\n\nWeighing this against Zoom Lighting for Computer, flexible and multi-functional design, unlocking a new desktop lighting experience! Ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "We care your eyes",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fDvi1ZJEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L5VKNWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L5VKNWR",
     "description": "UBeesize 12\" LED Ring Light with 62\" Tripod Stand is a strong alternative worth comparing directly against the top pick. Equipped with 240 high-efficiency leds, this 10w ring light delivers bright, stable and evenly diffused illumination. Adjust power, color temperature and brightness directly from the responsive touch-control panel.\n\nAgainst Zoom Lighting for Computer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "240 high-efficiency leds",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41x3uevYqTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMXH59KN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMXH59KN",
     "description": "LitONES Ring Light for Computer is a strong alternative worth comparing directly against the top pick. 8 ensures true-to-life color reproduction in your videos, so you never look washed out on camera again.\n\nSet next to Zoom Lighting for Computer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "200% Softer, litones features a 4-layer optical soft panel",

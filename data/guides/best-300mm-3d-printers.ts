@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xbPAz2wFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V",
     "description": "Creality K2 Combo (A) 3D Printer is the strongest all-around choice here. Multicolor 3D printing: 4 × cfs for up to 16 colors. Silent mode for a quieter printing experience.\n\nThe gap between this and ANYCUBIC Kobra X Fast 3D Printer isn't in the essentials, it shows up in pre-assembled for plug and play.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Multicolor 3D printing",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4180LQZaf1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGN9J44?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGN9J44",
     "description": "ANYCUBIC Kobra X Fast 3D Printer is a strong alternative worth comparing directly against the top pick. The kobra x arrives pre-assembled with a user-friendly modular design, allowing families to go from unboxing to the first print in 15 minutes. Native 4-color printing makes it easy to create colorful toys and holiday gifts.\n\nCreality K2 Combo (A) 3D Printer covers similar ground, though technology minimizes filament waste and speeds up printing is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "15-Min setup & joy from the start",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-I7mYKWlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DN68QV3B",
     "description": "FLASHFORGE AD5X Multi-Color 3D Printer is a strong alternative worth comparing directly against the top pick. Bring your creations to life with vibrant, multi-color prints. Enjoy smooth, uninterrupted prints with the advanced 1-click auto leveling feature that automatically calibrates your print bed for optimal results every time.\n\nAgainst Creality K2 Combo (A) 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Vivid multi-color printing",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kgL8-aydL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5BSHSP6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5BSHSP6",
     "description": "QIDI PLUS5 Combo Multi-Color 3D Printer is the priciest pick in this lineup. Ready to print out of the box in just 10 minutes; cloud-based slicing lets you prepare models remotely and send print jobs to your printer with one tap; intuitive RGB status light provides clear visual feedback.\n\nCreality K2 Combo (A) 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Massive build volume for large-scale 3D printing",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K3t5Cmu1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5BMC2JQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5BMC2JQ",
     "description": "QIDI PLUS5 3D Printer is a strong alternative worth comparing directly against the top pick. Ready to print out of the box in just 10 minutes; cloud-based slicing lets you prepare models remotely and send print jobs to your printer with one tap; intuitive RGB status light provides clear visual feedback.\n\nAgainst Creality K2 Combo (A) 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Massive build volume for large-scale 3D printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is the most affordable pick here that still clears the capability floor for this category. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nCombines a 280°c direct drive extruder with dual-fan cooling and vibration compensation, which is the main thing that distinguishes this pick from Creality K2 Combo (A) 3D Printer.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "One-click automatic printing",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B59uhOiGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRSBH11T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRSBH11T",
     "description": "Mixer Plus Compact Video Switcher 4 HDMI with 4''Built-in Screen is the top pick in this comparison. The multi view (mv) feature allows users to monitor all input sources simultaneously on a single display.\n\nCompared with Osee GoStream Deck Pro 4-Ch HDMI Live Streaming Video Mixer Switcher, the core capability is similar, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The multi view (mv) feature allows users to monitor all input"
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417oNGbLD1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBP925KT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBP925KT",
     "description": "Osee GoStream Deck Pro 4-Ch HDMI Live Streaming Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. Record high-bitrate mp4 video directly to a sd card while outputting via USB to streaming software such as obs, zoom, or teams. Built-in hardware encoder allows live streaming via ethernet to up to 3 platforms simultaneously without requiring an external computer.\n\nAgainst Mixer Plus Compact Video Switcher 4 HDMI with 4''Built-in Screen, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: connect up to 4 HDMI sources plus an extra USB camera input to seamlessly mix cameras, laptops, and webcams.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Record high-bitrate mp4 video directly to a sd card while",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bMCiM-aUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC",
     "description": "Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher is a strong alternative worth comparing directly against the top pick. Includes 4-camera multiview; cut, mix, dip, wipe, and dve transitions; luma, linear, chroma, and pattern upstream keys; downstream keyer; and a built-in 6-input, 2-channel audio mixer. Multicamera live streaming to the internet or broadcast applications.\n\n5mm stereo analog audio; 1 x rj45 ethernet.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Includes 4-camera multiview; cut, mix, dip, wipe",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wjrd9aanL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ98YVY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ98YVY3",
     "description": "Osee GoStream Duet Multiple Camera SDI and HDMI Live Stream Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. Unlimited inputs select from 4*sdi, 4*HDMI and USB-type c, ndi hx source and sd/ssd playback. Control your live event via gostream built-in gui & gostream computer software (both for mac and win) & bitfocus companion.\n\nAgainst Mixer Plus Compact Video Switcher 4 HDMI with 4''Built-in Screen, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: rich key effects and transitions: multisource, luam key, chroma key, pattern key, pip, dsk.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Unlimited inputs select from 4*sdi, 4*HDMI and USB-type c",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51EcHckZSbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVYK4GC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVYK4GC9",
     "description": "5-Inch LCD is a strong alternative worth comparing directly against the top pick. Monitor all four HDMI inputs, program, preview, resolution status, and audio levels directly on the integrated screen. Connect and switch between up to four HDMI video sources with 30 adjustable transition effects, including mix and dip.\n\nCompared with Mixer Plus Compact Video Switcher 4 HDMI with 4''Built-in Screen, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: control up to four compatible ptz cameras through visca over ip, with four position presets available for each camera.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Monitor all four HDMI inputs, program, preview, resolution status",
@@ -333,7 +333,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bWjRulzkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08F16FVCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08F16FVCR",
     "description": "Blackmagic Design ATEM Mini Pro ISO HDMI Switcher is the priciest pick in this lineup. Multicamera live streaming to the internet or broadcast applications. 5mm stereo analog audio; 1 x rj45 ethernet.\n\n1 gen 1 (webcam out, panel connection external drive recording).\n\nGo with this pick if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Multicamera live streaming to the internet or broadcast",

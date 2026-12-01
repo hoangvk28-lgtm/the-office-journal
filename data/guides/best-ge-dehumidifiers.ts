@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21GAv-uFTcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNPM17YY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNPM17YY",
     "description": "GE Dehumidifier 35 Pint Basement Bedroom Bathroom Drain 3000 Sq is the top pick in this comparison. Remove up to 35 pints of moisture per day with this dehumidifier, well suited to bedrooms, basements, garages, and other humid spaces. Smart dry automatically adjusts fan speed based on room humidity for efficient moisture removal without over‐drying, helping save electricity compared to running the dehumidifier on constant high‐speed settings.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Remove up to 35 pints of moisture per day",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21GAv-uFTcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNQJ2LJS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNQJ2LJS",
     "description": "GE Dehumidifier with Pump & Hose is a strong alternative worth comparing directly against the top pick. This large basement dehumidifier with drain hose and pump moves water up to 15 vertical feet to a sink or drain when gravity won't work. Choose continuous drainage with the built‐in pump and 16 ft hose, or use the easy‐to‐empty 15 pint bucket.\n\nThis large dehumidifier removes excess moisture in areas up to 5,000 sq ft, helping keep large basements, garages, bedrooms and living spaces dry and comfortable, a detail worth checking closely before choosing between this and GE Dehumidifier 35 Pint Basement Bedroom Bathroom Drain 3000 Sq.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Built‐in pump for below‐grade basements",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21GAv-uFTcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNQ2J6Q3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNQ2J6Q3",
     "description": "GE Small Dehumidifier 25 Pint Basement Bedroom Bathroom Drain 1500 Sq Ft is a strong alternative worth comparing directly against the top pick. This small dehumidifier for bedroom, bathroom, basement use removes up to 25 pints of moisture per day. Move effortlessly between rooms with pocket handles and easy-roll wheels, while digital LED controls make adjustments simple.\n\nGE Dehumidifier 35 Pint Basement Bedroom Bathroom Drain 3000 Sq covers similar ground, though easy to clean removable and washable slide-out filter is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Small dehumidifier for bedroom, bathroom, basement use removes up to 25 pints",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21GAv-uFTcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNPXC4X1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNPXC4X1",
     "description": "GE 50-Pint WiFi Smart Dehumidifier for Basements up to 5000 Sq Ft is the priciest pick in this lineup. Effectively removes up to 50 pints of moisture daily, well suited to whole home moisture control including basements, garages, bedrooms, bathrooms, and high-humidity spaces up to 5000 sq ft. The water level control switch shuts off the dehumidifier when the bucket is full, or when the bucket is removed and/or not replaced in the proper position.\n\nThe gap between this and GE Dehumidifier 35 Pint Basement Bedroom Bathroom Drain 3000 Sq isn't in the essentials, it shows up in automatically restarts with your previous settings after a power outage.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Large dehumidifier",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ANMHIIIWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC39BJ6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC39BJ6N",
     "description": "Ft Dehumidifier for Basement is a strong alternative worth comparing directly against the top pick. Designed for spaces up to 2,500 sq. Choose between continuous drainage and manual tank drainage to suit different spaces and daily needs.\n\nWeighing this against GE Dehumidifier 35 Pint Basement Bedroom Bathroom Drain 3000 Sq, the banabie dehumidifier uses a built-in humidity sensor to monitor room humidity and adjust operation based on your selected settings ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Designed for spaces up to 2,500 sq",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PVrmTchaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C6HWFF",
     "description": "Ft Energy Star Most Efficient 2025 Dehumidifier Max 80Pint/D is a strong alternative worth comparing directly against the top pick. Don't fall for competitors' word games. 80 pint/day in the humid mid-summer (95°f, 95%RH); 56 pint/day in the warm, damp basement (86°f, 80%RH)!\n\nThe gap between this and GE Dehumidifier 35 Pint Basement Bedroom Bathroom Drain 3000 Sq isn't in the essentials, it shows up in breaking industry barriers, one of the first brands to achieve energy star most efficient 2025.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Don't fall for competitors' word games",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/2125jn-3fwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP1L6W89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP1L6W89",
     "description": "Frigidaire 50 Pint Dehumidifier w/Wifi is a strong alternative worth comparing directly against the top pick. Capture dust from the air and keep your dehumidifier working efficiently with our easy-to-clean washable filter. Maximize your comfort with customized control over the amount of humidity in your room.\n\nCapture dust from the air and keep your dehumidifier working efficiently with our easy-to-clean washable filter, which is the main thing that distinguishes this pick from GE Dehumidifier 35 Pint Basement Bedroom Bathroom Drain 3000 Sq.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Easy to clean washable filter",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417Ro6HlE5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM",
     "description": "BEDRED Dehumidifier is the most affordable pick here that still clears the capability floor for this category. Semiconductor dehumidifiers use thermoelectric cooling to remove moisture from the air. Our home dehumidifier features intelligent auto-shutoff, automatically powering down when the water tank is full.\n\nWeighing this against GE Dehumidifier 35 Pint Basement Bedroom Bathroom Drain 3000 Sq, our dehumidifier features a captivating 7-color ambient light, allowing you to bathe your room in a spectrum of soothing hues ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Semiconductor dehumidifiers use thermoelectric cooling to remove moisture",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "34,164 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41lDR7qjYlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXTWTCWS",
     "description": "This big and tall chair is the established choice here, with an extensive and positive base of buyer feedback. Its high wingback extends further up the back than a standard high-back chair, and it pairs a dual-spring lumbar with a 3D saddle cushion designed to spread weight.\n\nIt reclines from 90 to 150 degrees, has height-adjustable armrests and a pull-out footrest, and is rated for 400 lb.\n\nThe listing doesn't give a backrest height, so compare it directly with the chairs that do, and the big-and-tall frame is bulkier than a tall user of average build may need.",
     "specs": [
       "Backrest: high wingback (height not stated)",
@@ -69,7 +69,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "77,842 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eBv4NHyWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MRZ02TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MRZ02TL",
     "description": "The Homall gives a 47.8-inch backrest for the lowest price here at the time of writing, and it is one of the most widely bought gaming chairs.\n\nIt has a 1.8mm steel frame, a 90- to 155-degree recline, and removable headrest and lumbar pillows you can position yourself. Homall rates its casters for 1,000 miles, and the chair for 300 lb.\n\nIt is PU leather, which can feel warm, and it has no footrest listed.",
     "specs": [
       "Backrest: 47.8\"",
@@ -102,7 +102,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "10,743 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rkQ70Jb6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09B3FJHHT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09B3FJHHT",
     "description": "The LEMBERI has the tallest backrest in this guide, 52.9 inches, about five inches more than the Homall, which makes it the first chair to check if your head clears the top of standard chairs.\n\nIt has a massage lumbar pillow, headrest, linkage armrests, a 90- to 155-degree recline, a footrest and a Class 4 gas lift, and is rated for 400 lb. It was under $100 at the time of writing.\n\nThe red finish won't suit every room, and the massage pillow adds a cable.",
     "specs": [
       "Backrest: 52.9\"",
@@ -135,7 +135,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "3,803 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418u8mAj3QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLX92FFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLX92FFH",
     "description": "The N-GEN High Back gives tall users a footrest and a 46.5-inch back at a low price, with a stainless steel frame and SGS-rated gas lift. Buyer feedback is very positive.\n\nIts detachable headrest and lower-back pillow can be positioned to suit you, and it is rated for 300 lb.\n\nAt 46.5 inches, its back is among the shorter here, so very tall users may prefer the LEMBERI or GTPLAYER Leatheraire.",
     "specs": [
       "Backrest: 46.5\"",
@@ -168,7 +168,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "2,016 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41o72f-ElIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9YFX3QN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9YFX3QN",
     "description": "The GTPLAYER Leatheraire pairs a 51-inch back, second only to the LEMBERI, with fabric GTPLAYER rates as twice as breathable as standard PU, which may help with a full-length backrest in a warm room.\n\nIt has a pocket-spring cushion, self-adjusting linkage armrests, an FSC-certified frame and butterfly embroidery, and is rated for 300 lb.\n\nIt has no footrest.",
     "specs": [
       "Backrest: 51\"",
@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "52 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41QaOa1TIgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H262PKQ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H262PKQ1",
     "description": "The N-GEN Big & Tall combines a 400 lb rating with a 46.06-inch back, a pocket-spring cushion, linked armrests and a footrest, under $100 at the time of writing.\n\nIt uses reinforced steel.\n\nIts back is the shortest here, its 135-degree recline is the shallowest, and buyer feedback is limited so far. The LEMBERI offers a taller back and a 400 lb rating for a similar price.",
     "specs": [
       "Backrest: 46.06\"",
@@ -234,7 +234,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "346 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415nHHgHI3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DH2BKGRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DH2BKGRR",
     "description": "The VITESSE focuses on neck support: its oversized memory foam headrest is larger than the pillows on most chairs here, paired with a memory foam lumbar cushion, on a 47.44-inch back.\n\nIt has linkage armrests, a 90- to 155-degree recline, a footrest, an FSC steel frame and SGS-rated gas lift, and is rated for 400 lb.\n\nIt costs more than the LEMBERI, which has a taller back, at the time of writing.",
     "specs": [
       "Backrest: 47.44\"",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "1,108 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/413959p7qkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF3GMW36?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF3GMW36",
     "description": "The HOMRELEXA pairs a 48.3-inch back with flip-up armrests that widen the usable seat area from 22.8 to 38.6 inches, useful if you like to shift position or sit cross-legged.\n\nIt has soft teddy fabric over a coil layer, two recline modes HOMRELEXA calls Focus and Chill, a footrest and a 400 lb rating.\n\nIt was the most expensive chair here at the time of writing, and the width is a comfort feature rather than a height-fit one.",
     "specs": [
       "Backrest: 48.3\"",

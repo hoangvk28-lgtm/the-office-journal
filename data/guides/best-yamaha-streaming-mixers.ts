@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411IWEHjckL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BSLVRRV8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BSLVRRV8",
     "description": "Yamaha AG08 Black 8-Channel USB-C Audio Interface and Live Streaming Mixer is the top pick in this comparison.\n\nYamaha AG08 White 8-Channel USB-C Audio Interface and Live Streaming Mixer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "Demo 8-ch mixer/USB interface"
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BYSVsfPzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BSLV2TYC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BSLV2TYC",
     "description": "Yamaha AG08 White 8-Channel USB-C Audio Interface and Live Streaming Mixer is the priciest pick in this lineup. Two +48v phantom-powered XLR inputs support condenser microphones for studio-quality vocals, while dual headphone outputs let two people monitor independently during streaming, podcasting, or recording. Three assignable faders let you independently control line and USB audio sources, making it easy to balance microphones, game audio, music, and voice chat across multiple applications.\n\nYamaha AG08 Black 8-Channel USB-C Audio Interface and Live Streaming Mixer lands in a similar spot overall, but the deciding factor between the two is four assignable FX preset buttons provide quick access to your preferred voice settings, while the dedicated hi-z input on ch2 lets you connect a guitar or bass directly without additional equipment.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Dual mic inputs for collaboration",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GlJWB7ApL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VTK9PLQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VTK9PLQ",
     "description": "Yamaha AG06MK2 Black 6-Channel Live Streaming Loopback Mixer/USB Interface with is a strong alternative worth comparing directly against the top pick. 6-channel live streaming mixer with a USB audio interface. DSP effects, loopback function and a mute buttton designed for live streaming.\n\nWeighing this against Yamaha AG08 Black 8-Channel USB-C Audio Interface and Live Streaming Mixer, two phantom powered mic inputs for consnder microphones ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "6-channel live streaming mixer with a USB",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51pY3Ctu4UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSSC53P2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSSC53P2",
     "description": "Pyle 8 Channel Bluetooth Studio Mixer is the most affordable pick here that still clears the capability floor for this category. This audio mixer delivers balanced sound with gain, high, mid, low and FX/send control, so vocals, instruments and playback stay polished. 0 with 15+ ft range plus USB and direct-to-computer recording make this bluetooth mixer a true USB mixer for playlists, practice and sessions.\n\nYamaha AG08 Black 8-Channel USB-C Audio Interface and Live Streaming Mixer covers similar ground, though this 8 channel mixer handles mics, instruments and media with 4 XLR/1/4 combo inputs, RCA, mono and stereo channels, plus +48v phantom power is what tips the choice one way or the other.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "Audio mixer delivers balanced sound with gain",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aiAaqxuFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VTKC91H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VTKC91H",
     "description": "Yamaha AG03MK2 Black 6-Channel Live Streaming Loopback Mixer/USB Interface with is a strong alternative worth comparing directly against the top pick. 3-channel live streaming mixer with a USB audio interface. DSP effects, loopback function and a mute buttton designed for live streaming.\n\nThe gap between this and Yamaha AG08 Black 8-Channel USB-C Audio Interface and Live Streaming Mixer isn't in the essentials, it shows up in ag controller for windows/mac and ios allow intuitive and precise control of onboard DSP.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "3-channel live streaming mixer with a USB",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51amkwmL8rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00IBIVL42?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00IBIVL42",
     "description": "YAMAHA MG10XU 10-Input Stereo Mixer with Effects is a strong alternative worth comparing directly against the top pick. 10 channel mixer with USB and spx digital effects. Featuring studio grade discrete class a d pre amps with inverted darlington circuit providing fat, natural sounding bass and smooth, soaring highs.\n\nHeld up against Yamaha AG08 Black 8-Channel USB-C Audio Interface and Live Streaming Mixer, both cover the basics equally well, what actually separates them is 3 band eq and high pass filters give you maximum control and eliminate unwanted noise, resulting in a cleaner mix.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "10 channel mixer with USB and spx",
@@ -378,7 +378,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MR4EZnJOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00I2J4WJG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00I2J4WJG",
     "description": "Yamaha MG06 6-Input Compact Stereo Mixer is a strong alternative worth comparing directly against the top pick. 6 channel standalone mixer (no USB). Featuring studio grade discrete class a d pre preamps with inverted darlington circuit: providing fat, natural sounding bass and smooth, soaring highs.\n\nSide by side with Yamaha AG08 Black 8-Channel USB-C Audio Interface and Live Streaming Mixer, the real difference worth noting is 3 band eq and high pass filters give you maximum control and eliminate unwanted noise, resulting in a cleaner mix.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Onboard DSP effects help but can't substitute for real gain staging skill, so learn the basics rather than relying on presets alone.",
     "specs": [
       "6 channel standalone mixer (no USB)",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+W1xheDPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1VZR99C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1VZR99C",
     "description": "Yamaha MG10XU 10-Channel Analog Mixer is a strong alternative worth comparing directly against the top pick. D-pre mic preamps deliver clean, transparent, and natural sound. 3-band eq on all mono channels offers immediate sound-shaping.\n\n0 enables recording and playback with computers and tablets.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Routing a dual-PC setup takes real configuration time, so budget for that setup process rather than expecting instant plug-and-play.",
     "specs": [
       "D-pre mic preamps deliver clean, transparent",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ofl2XONaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XRSRF2J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XRSRF2J",
     "description": "Romanoff Products 3\" Stowaway Letter Tray is our overall pick in this lineup. Our 3'' stowaway letter box is an ideal way to protect and store your stationery, or important documents you need to save safely. Choose from the number of great colors we offer, and stock them atop each other to save space!\n\nAgainst Supeasy 5 Trays Paper Organizer Letter Tray with Handle-Mesh Desk File Holders, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "3'' stowaway letter box is an ideal way to protect and store your stationery",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519UVM73B6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09QKDY1YY",
     "description": ", Use this desk file organizer to keep letter-size paper, file folders, documents, mail, bills, forms, and notebooks neatly separated for quick access during daily work or study.\n\nSet next to Romanoff Products 3\" Stowaway Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5-Tier paper organizer with handle",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NMup1tFuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4TVSPVR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4TVSPVR",
     "description": "Gawerk Clear Acrylic Single Pocket is a strong alternative worth comparing directly against the top pick. 5 inches, suitable for a4 size folders, files, papers and other letter-sized paper products. These wall mounted file folders can be used individually as a single pocket or stacked together.\n\nSet next to Romanoff Products 3\" Stowaway Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Dimensions in inches",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21wCLIa25jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KYGPP67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KYGPP67",
     "description": "BANTEX 100553686 Desk Trays Pack of 6 Transparent is a strong alternative worth comparing directly against the top pick. The specially profiled front prevents documents from falling out.\n\nVertical and step connection possible, a detail worth checking closely before choosing between this and Romanoff Products 3\" Stowaway Letter Tray.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Specially profiled front prevents documents from falling",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31riD7s9KCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF7W67W5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF7W67W5",
     "description": "SONGWAY 5-Tier Stackable Paper Tray is a strong alternative worth comparing directly against the top pick. This stackable paper tray features a flexible modular system, stack all tiers vertically for maximum storage, or use individual/partial trays to fit your workspace. 2-inch thick high-quality PVC foam board, this desk tray is non-toxic, formaldehyde-free, and paint-free with high ignition safety.\n\nMaximize your desk’s vertical space with this compact organizer, which is the main thing that distinguishes this pick from Romanoff Products 3\" Stowaway Letter Tray.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Modular stackable & detachable",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513HSIEL1qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGZSDWFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGZSDWFW",
     "description": "Okllen 3 Pack Stackable Paper Trays is the premium option here, positioned above the rest on price. Okllen set of 3 stackable bamboo paper trays are a great addition to any workspace. These letter tray are constructed using high-quality bamboo, a sustainable and renewable resource, organizational solution for your workspace, while also providing durability and strength.\n\nSet next to Romanoff Products 3\" Stowaway Letter Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Okllen set of 3 stackable bamboo paper trays are a great addition to any workspace",

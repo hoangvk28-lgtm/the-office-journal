@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/3126EO7Hc7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHQX488K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHQX488K",
     "description": "The highest core count in this guide at 24 cores and 32 threads, powerful for parallel workloads like compilation, video encoding, or heavy multitasking.\n\nHighest core and thread count in this guide for genuine parallel workload power. On price, it comes in below GEEKOM A9 Max High AI Productivity Mini PC, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Mid-to-high price relative to the guide's range.",
     "specs": [
       "Intel Core i9-14900HX, 24C/32T, 55W",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41OccK3d-wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN",
     "description": "A powerful Ryzen AI 9 HX 370 with high AI processing capability alongside strong general multi-threaded performance.\n\nOn the other side, Check sustained-load thermal reports for extended demanding use.",
     "specs": [
       "AMD Ryzen AI 9 HX 370",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41dRSelt6aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G19ZF99R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G19ZF99R",
     "description": "A powerful Ryzen 9 8945HS processor with 32GB DDR5 RAM, strong for both demanding multi-threaded productivity and integrated graphics gaming.\n\nOn the other side, Check sustained-load thermal reports for extended demanding sessions.",
     "specs": [
       "AMD Ryzen 9 8945HS",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/312DTHCV2TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWSLBS9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWSLBS9B",
     "description": "An 8-core, 16-thread processor paired with massive 64GB DDR5 RAM, powerful for buyers whose demanding workload is bottlenecked by memory rather than raw core count.\n\nThe real tradeoff against that pick: Fewer cores than the top pick, prioritizes RAM capacity instead.\n\nOn the other side, Check sustained-load thermal reports for extended demanding sessions.",
     "specs": [
       "AMD Ryzen 7 H255, 8C/16T",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51wdKUl+ERL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPC1J2L3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPC1J2L3",
     "description": "A powerful Ryzen 9 6900HX processor with fast 4800MT/s RAM, appropriate for buyers wanting strong multi-threaded performance at a more accessible price than the top picks.\n\nOn the other side, Not the highest raw power in this guide.",
     "specs": [
       "AMD Ryzen 9 6900HX",

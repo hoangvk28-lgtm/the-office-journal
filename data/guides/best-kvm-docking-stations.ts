@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Du+XSAPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T",
     "description": "Explicit gigabit Ethernet, EDID emulation, and 65W power delivery all documented together, a well-rounded feature set for buyers wanting a complete docking solution.\n\nDual monitor and dual PC support round out a robust station for demanding multi-device workflows.",
     "specs": [
       "2 monitors, 2 PC",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KfwfvqAqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4",
     "description": "A dedicated docking station explicitly built for switching between a laptop and desktop across dual monitors, appropriate for buyers running a hybrid setup.\n\nKVM switching capability adds genuine value for buyers who don't want to physically swap cables when switching between devices.\n\nDual monitor support for a robust hybrid setup.",
     "specs": [
       "Dual monitor docking station",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41NY0yTE9kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3X51XS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3X51XS",
     "description": "A more low-cost docking station with 4K dual-display support, appropriate for buyers switching between two laptops rather than a laptop-and-desktop combination.\n\nCheck current reviews for reports on EDID emulation behavior specifically, since this feature isn't always explicitly documented in every listing.\n\nThe standout detail is that KVM switching between two laptops. Balancing that out, verify EDID emulation behavior through current reviews.",
     "specs": [
       "4K dual-display support",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/419nisVPE2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVMKWZRP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVMKWZRP",
     "description": "Thunderbolt 4 connectivity gives high bandwidth headroom for demanding three-monitor docking, appropriate for buyers with Thunderbolt-capable laptops wanting maximum performance.\n\nDisplayLink technology adds real flexibility for buyers whose laptops don't natively support driving three external monitors.\n\nSupports three monitors across two laptops.",
     "specs": [
       "3 monitors, 2 laptops",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41e02xrYlyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM",
     "description": "A premium 4K dual-monitor docking solution for two laptops, appropriate for buyers wanting the sharpest resolution alongside seamless KVM switching between devices.\n\nHigher price reflects the combination of 4K support, dual monitor output, and KVM switching, verify this feature set matches your actual setup needs.\n\nKVM switching between two laptops without cable swapping. Both are worth keeping in mind before deciding.",
     "specs": [
       "4K dual-monitor support",

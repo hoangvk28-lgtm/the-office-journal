@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uA1B1K8HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YCY8JWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YCY8JWY",
     "description": "SUPERJARE Drafting Chair with Backrest is the strongest all-around choice here. 6\" height stroke and a 360-degree rotating seat. Comes with a detachable backrest and an adjustable circular metal footrest.\n\nArmless Drafting Chair Tall Office Chair Adjustable Height High Back Ergonomic lands in a similar spot overall, but the deciding factor between the two is &300 Lbs weight capacity: built with a reinforced chrome metal base and industrial-grade casters.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "360° Swivel & adjustable height for counters: equipped",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WH3kGUDcS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B098Q9LL98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B098Q9LL98",
     "description": "Armless Drafting Chair Tall Office Chair Adjustable Height High Back Ergonomic is a strong alternative worth comparing directly against the top pick. The ergonomic designed back of the tall office chair can fit your body curve well to provides full back support. Armless mesh drafting chair allows your body closer to the desk while in use, while not in use you can easily slip the high desk chair under the desk for space saving.\n\nWeighing this against SUPERJARE Drafting Chair with Backrest, the seat board made of fsc-certified wood ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Multi functions",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FcfOAMPhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5B3Q83L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5B3Q83L",
     "description": "Lorell Millenia Series Adjustable Task Stool with Back is the priciest pick in this lineup. Adjustable height (22 to 32\") fits multiple work surfaces. Contoured backrest offers ergonomic support.\n\nSUPERJARE Drafting Chair with Backrest lands in a similar spot overall, but the deciding factor between the two is durable vinyl seat resists wear and cleans easily.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Adjustable height (22 to 32\") fits multiple work surfaces",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NElNtvUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8KX7LB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8KX7LB6",
     "description": "Brick Attic Drafting Chair with Backrest, Adjustable Foot Rest Rolling Stool is a strong alternative worth comparing directly against the top pick. 6-inch five-star casters drafting chair, less prone to tipping over and more stable. 75 inches, making it suitable for users of varying heights.\n\nThe PU leather backrest of this standing chair can be removed as needed, a detail worth checking closely before choosing between this and SUPERJARE Drafting Chair with Backrest.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Humanization design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HJ-wt6zUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09B1ZWPTX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09B1ZWPTX",
     "description": "CoVibrant Lockable Stool with Back and Foot Rest Ergonomic Rolling Hydraulic is a strong alternative worth comparing directly against the top pick. Well padded contoured backrest of the rolling stool offers strong and comfortable support to your lower back. The stool chair's rubber castors roll quietly and easily across wood/carpet/tile floors without scratches.\n\nThe gap between this and SUPERJARE Drafting Chair with Backrest isn't in the essentials, it shows up in contrast chrome foot ring of the shop stool gives good feet relaxation and durability.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Well padded contoured backrest of the rolling stool",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31t74BkdtYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q2GQ3RJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q2GQ3RJ",
     "description": "KKTONER PU Leather Round Rolling Stool with Back Rest Height Adjustable Swivel is the most affordable pick here that still clears the capability floor for this category.\n\nSide by side with SUPERJARE Drafting Chair with Backrest, the real difference worth noting is cushion made of high quality PU leather with sponge, hold up 300lb.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "360 Swivel stools:360 degree rotation with 5 rolling caster",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mNBth0AqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN3BJ4ZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN3BJ4ZQ",
     "description": "WKWKER Drafting Chair with Back Footrest Adjustable Office Chair (Black) is a strong alternative worth comparing directly against the top pick. Armless drafting chair for work bench area provides sufficient give for comfort without fatigue during extended sitting periods. 360 Swivel and detachable backrest: the chair has detachable backrest with curved inner to make it more efficient when use, that is, a back support desk chair or a compact rolling stool.\n\nAll accessories and screws come with the package, which is the main thing that distinguishes this pick from SUPERJARE Drafting Chair with Backrest.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Ergonomic drafting chair design",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K2o3JPikL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR5L9DQW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR5L9DQW",
     "description": "Drafting Chair with Back Support is a strong alternative worth comparing directly against the top pick. Sgs-certified gas lift enables smooth height adjustment to match standing desks and workbenches; 360-degree swivel design allows easy multitasking without frequent standing up for maximum efficiency. Ergonomic curved backrest delivers reliable lumbar support to ease fatigue; detachable structure lets you switch seating styles quickly; height-adjustable footrest ring reduces leg pressure for extended sitting comfort.\n\nAgainst SUPERJARE Drafting Chair with Backrest, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Sgs-certified gas lift enables smooth height adjustment to match",

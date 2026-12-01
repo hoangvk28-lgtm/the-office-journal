@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "702",
     "imageUrl": "https://m.media-amazon.com/images/I/41nWvL8pqlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG",
     "description": "Widest device depth range in this comparison. On price, it's actually priced above Yimaut Adjustable Mini PC Vesa Mount Bracket Behind Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Higher price than the budget options.",
     "specs": [
       "Fits 0.65-2.55 in device depth",
@@ -211,7 +211,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31L4FiZcVdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZBPR859?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZBPR859",
     "description": "8 inches wide, supports up to 12 lbs, and is explicitly compatible with HP, Dell, KAMRUI, Mac Mini, and GMKtec devices, plus routers and cable boxes, a wide brand-compatibility claim worth verifying against your specific device dimensions.\n\nOn the other side, No review history available yet to verify real-world reliability.",
     "specs": [
       "Fits 0.63-2.8 in device width",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "40",
     "imageUrl": "https://m.media-amazon.com/images/I/41d9ePK-7vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V",
     "description": "Supports under-desk, wall, and monitor-arm mounting in one bracket, at a lower price than the HumanCentric pick, with a solid rating despite a smaller review base.\n\nSitting just under Yimaut Adjustable Mini PC Vesa Mount Bracket Behind Monitor, it's priced lower than Yimaut Adjustable Mini PC Vesa Mount Bracket Behind Monitor. Here's the honest tradeoff: Smaller review base than the HumanCentric option. And here's what it gets you instead: Multiple mounting locations in one bracket. That's the real difference between the two picks, not just a ranking number.\n\nWorth knowing before you decide: Lower price than the top pick. On the other side, Smaller review base than the HumanCentric option. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "Under-desk, wall, or monitor-arm mount"
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41yUqhBzwzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BR8M9RLF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BR8M9RLF",
     "description": "The cheapest option in this comparison, uniquely able to work as a freestanding desk holder in addition to behind-monitor or monitor-arm mounting, from an established mounting-hardware brand.\n\nThe real tradeoff against that pick: No review history available yet on this specific listing.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "75x75mm and 100x100mm VESA",
@@ -284,7 +284,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ohj6NQqpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076N6B6GQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076N6B6GQ",
     "description": "From StarTech, a well-established computer-hardware brand, with a wide device depth range and multiple installation options (behind-monitor, pole, or under-desk), at the highest price in this comparison.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Fits 0.7-2.8 in device depth",

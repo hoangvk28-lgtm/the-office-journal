@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/412Uv1YKYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ",
     "description": "A single 160mm fan running 1000 to 1400 RPM draws less from your laptop's USB port than the multi-fan pads in this guide, a real advantage if you run this on battery power regularly. 0 ports total, one to power the fan and one free for a peripheral.\n\nSingle fan means lower power draw than multi-fan competitors. On price, it comes in below Targus 17 Inch Dual Fan Lap Chill Mat, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No stated wattage figure to compare precisely.",
     "specs": [
       "USB-A connector",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41HgpVRGRnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C",
     "description": "Two fans powered through a standard USB-A connection give you more coverage than a single-fan pad while still staying well below the power draw of the 5-to-13-fan pads in this guide. It can also be connected to a separate USB power source rather than your laptop directly, if you have a USB wall adapter or powered hub handy.\n\nOn the other side, No extra USB pass-through port for peripherals.",
     "specs": [
       "USB-A connector, can use a separate USB power source",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41gz99dN58L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00439G59E?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00439G59E",
     "description": "This pad's listing is explicit that it draws power directly from your laptop's own USB-A port with no separate adapter option, meaning all of its power comes from whatever battery or wall power your laptop currently has. Dual fans and rubber grips protect both laptop and surface from heat transfer.\n\nOn the other side, No stated wattage figure.",
     "specs": [
       "USB-A connector, laptop power only, no adapter option",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jbtM+PovL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014F4SBMK",
     "description": "Two 110mm fans with adjustable speed mean you can dial down power draw intentionally by running at lower speeds, unlike fixed-speed pads that always pull the same amount. It offers both a USB-C port and a USB-A port, giving you a choice of connector depending on your laptop, covered in more detail in our USB-C guide.\n\nThe real tradeoff against that pick: Powering an accessory through the second port adds to total draw.\n\nOn the other side, Smaller laptop size range than larger pads.",
     "specs": [
       "USB-C and USB-A ports",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/410pXzOXGIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN",
     "description": "Twelve fans plus an LED light strip make this the highest fan count in this guide, and while the listing doesn't publish a wattage figure, more fans running simultaneously generally means more total power drawn from your laptop's USB port than the single or dual-fan picks above. 0 ports let you power the pad and connect a second device.\n\nOn the other side, Best suited to plugged-in use given the likely draw.",
     "specs": [
       "USB 2.0 connector",
@@ -354,7 +354,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Three fans at a documented 1200 RPM give a clear, moderate power profile, positioned between the single-fan picks above and the higher-count pads later in this guide. The listing states the included cable is USB-A to USB-A, so budget for an adapter if your laptop is Type-C only.\n\nOn the other side, Fewer height settings than premium picks.",
     "specs": [
       "USB-A to USB-A connector",
@@ -385,7 +385,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "Two switches let you choose 1, 4, or all 5 fans running at once, which is a direct and unusually flexible way to manage power draw compared to most pads that only offer an on/off toggle. Running just the single central fan for light workloads keeps draw closer to our lowest-draw picks, while switching on all 5 for heavier loads increases it accordingly.\n\nThe real tradeoff against that pick: USB-An only, adapter needed for Type-C laptops.\n\nOn the other side, No stated wattage figure.",
     "specs": [
       "USB-to-USB (USB-A) connector",
@@ -415,7 +415,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "Three ultra-quiet fans draw a standard, moderate amount of power through a USB-to-USB connection, with the listing explicit that Type-C devices need a separate adapter. An extra USB port with its own power switch lets you connect a peripheral without it staying powered when you don't need it.\n\nOn the other side, Fewer height settings than higher-end picks.",
     "specs": [
       "USB-to-USB (USB-A) connector",

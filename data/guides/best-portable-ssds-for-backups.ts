@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 91,365 Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "On price, it's actually priced above Crucial X10 1TB Portable SSD, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Bundled backup software quality should be verified separately.",
     "specs": [
       "Up to 1050MB/s",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,363 Amazon ratings",
     "reviews": "2,363 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/312gFk3+1CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F3377JBN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F3377JBN",
     "description": "On the other side, 1TB capacity may be limiting for a full-system backup archive.",
     "specs": [
       "Up to 2,100MB/s",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 21,124 Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "On the other side, Not the largest capacity option for a full backup archive.",
     "specs": [
       "Up to 1,050MB/s",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 3,542 Amazon ratings",
     "reviews": "3,542 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PngdJb7FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8",
     "description": "On the other side, Bundled software quality should be verified before relying on it exclusively.",
     "specs": [
       "Up to 1,050MB/s",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 91 Amazon ratings",
     "reviews": "91 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41UpTn5oveL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMWYYRQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMWYYRQL",
     "description": "A newer model variant from SanDisk's proven Extreme line, up to 2000MB/s, nearly double the older model's rated speed, a genuine improvement for faster scheduled backup windows.\n\nOn the other side, Priced close to the far more proven older model.",
     "specs": [
       "Up to 2000MB/s (newer model)",

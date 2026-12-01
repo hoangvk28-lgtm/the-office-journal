@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "14,944",
     "imageUrl": "https://m.media-amazon.com/images/I/51T8rsbqkgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00GE57DFK",
     "description": "SentrySafe is an established, dedicated safe manufacturer, not a general storage brand adding fireproof marketing to a standard box, and this product carries the highest review count in this entire comparison by a wide margin. It explicitly claims both fireproof and waterproof protection with a genuine key lock.\n\nEstablished fire-safety-specific brand, not general storage. On price, it's actually priced above ENGPOW File Box with Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Higher price than basic file boxes.",
     "specs": [
       "Established dedicated safe manufacturer",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6,117",
     "imageUrl": "https://m.media-amazon.com/images/I/51nPPyA9QPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08D6JLTXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08D6JLTXJ",
     "description": "This ENGPOW box's zipper closure and internal pockets add genuine organizational structure beyond a simple lidded box, at a much lower price than the SentrySafe pick, carrying a strong review count of its own for this fireproof-marketed category.\n\nOn the other side, Zipper is an added point of wear versus a rigid lid.",
     "specs": [
       "Zipper closure with internal pockets",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,864",
     "imageUrl": "https://m.media-amazon.com/images/I/51Ywia8nvNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09W5B4B8V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09W5B4B8V",
     "description": "This DocSafe box combines mesh interior pockets for small item organization with its fireproof marketing and lock, a genuine organizational feature at a similar price and rating tier to the ENGPOW pick above.\n\nOn the other side, Smaller review count than the top two picks.",
     "specs": [
       "Mesh interior pockets",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,559",
     "imageUrl": "https://m.media-amazon.com/images/I/515qOe6OjLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BF4Y5WCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BF4Y5WCS",
     "description": "This is the most affordable fireproof-marketed pick with a lock in this comparison, a reasonable entry point if budget is your primary constraint, though as with every pick here except SentrySafe, verify the manufacturer's specific certification claims directly before relying on it for truly irreplaceable documents.\n\nThe real tradeoff against that pick: Verify fireproof rating documentation directly.\n\nOn the other side, Not a dedicated safe manufacturer.",
     "specs": [
       "Fireproof-marketed, with lock",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,864",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q4Dj-+dCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTJWWDQZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTJWWDQZ",
     "description": "This variant uses a rigid hard-shell case rather than a collapsible fabric-covered body, more resistant to crushing impact than a collapsible design, at a moderate price point within this comparison.\n\nOn the other side, Not a dedicated safe manufacturer.",
     "specs": [
       "Hard-shell rigid case",

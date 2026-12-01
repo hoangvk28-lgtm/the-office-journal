@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 103 Amazon ratings",
     "reviews": "103 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41GjUxbvjwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VN5T7K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VN5T7K",
     "description": "The highest average rating among the ROCDEER bamboo lineup with a genuine storage drawer, a solid entry point into this brand's bamboo construction approach at a reasonable price.\n\nHighest average rating of any pick in this guide. On price, it comes in below ROCDEER Bamboo Dual Monitor Stand Riser, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Natural color variation between units is expected, not a defect.",
     "specs": [
       "Bamboo construction with storage drawer",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 119 Amazon ratings",
     "reviews": "119 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41jLsZzdP9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LPVJ5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LPVJ5X",
     "description": "A two-tier bamboo design from the same ROCDEER lineup, appropriate for a dual-monitor setup wanting additional vertical storage organization in a natural material.",
     "specs": [
       "Two-tier bamboo design with storage",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from 12 Amazon ratings",
     "reviews": "12 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4154tz7MReL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJS7FXZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJS7FXZC",
     "description": "0 rating, though from a small sample size, this natural-finish bamboo design emphasizes a unfinished, minimally processed bamboo aesthetic.\n\n0 rating, though from a small sample.\n\nOn the other side, Eco-friendly sourcing certification should be verified independently.",
     "specs": [
       "Natural-finish bamboo construction",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 111 Amazon ratings",
     "reviews": "111 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Y3hs-wbKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPQ66X7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPQ66X7V",
     "description": "At 42 inches wide, the largest bamboo shelf in this guide, appropriate for a dual-monitor or ultrawide setup needing substantial surface area in a natural material.\n\nThe real tradeoff against that pick: Lower average rating than the other picks in this guide.\n\nOn the other side, Higher price reflecting the larger size.",
     "specs": [
       "42-inch width, largest in this guide",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 382 Amazon ratings",
     "reviews": "382 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/515cv-7mjzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HKN2ZRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HKN2ZRT",
     "description": "On the other side, Not the widest or most premium option in this guide.",
     "specs": [
       "Bamboo construction with drawer",

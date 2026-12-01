@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8",
     "description": "A documented 6W idle power draw combined with 10% higher efficiency delivers a real 35-hour fridge backup, 20% longer than other 2kWh systems per Anker's own comparison. The 314Ah LFP cells are rated for 10,000 charge cycles, a genuine 15-year lifespan claim.\n\n7 lbs, this is documented 30% smaller and 25% lighter than the industry average for 2kWh stations. Six recharge methods include up to 400W solar input, and 8 outlets split front and rear specifically to separate everyday devices from always-on appliances for a cleaner setup.",
     "specs": [
       "2010Wh, 3000W peak, 35.7 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ANAjfl3eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMKKGQCY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMKKGQCY",
     "description": "A 2000-watt inverter with 3600-watt surge delivers genuine home-outlet-equivalent power anywhere, running multiple power-hungry devices without issue. Ultra-fast recharging is documented 10x faster than previous Yeti models, hitting 0-80% from the wall in under an hour.\n\nRugged aluminum casing, rubber bumpers, and an IPX4 weatherproof rating with port shields make this prepared for off-grid and rough-road use, backed by vibration testing. A 4000-cycle battery translates to 10+ years of daily use, and connectivity spans 4 AC outlets, 6 USB outlets including a 140W USB-C port, an HPP output for custom installs, and 2 6mm outlets for Goal Zero accessories.",
     "specs": [
       "1505Wh, 2000W (3600W surge)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RMFsLYB-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG",
     "description": "1800W rated output (2700W with Power Lifting) covers 90% of everyday appliances across 11 ports, and 1200W TurboBoost AC charging or up to 1000W solar input delivers a documented 70-minute full recharge, the fastest solar charge rate BLUETTI states for this capacity class.\n\nSilent mode runs at just 30dB, 50% quieter than typical 1kWh stations, suited to overnight camping or indoor use. At only 25 lbs in a compact 17L design with a hidden one-handed handle, it's built for effortless portability, and the LiFePO4 cells offer over 4000 cycles to 80% for a documented 10-year lifespan.",
     "specs": [
       "1024Wh, 1800W (2700W Power Lifting)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+D1tNXreL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F",
     "description": "8 lbs with a foldable handle it stays liftable for camping trips.\n\nThe LFP battery retains over 70% capacity after 4000 cycles, a documented decade-plus lifespan. Three pure sine wave AC ports, two USB-C, one USB-A, and a DC car port cover most devices at once, and the app's 30dB quiet overnight mode is a genuine option for light sleepers.",
     "specs": [
       "1070Wh, 1500W AC, 3000W surge",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DZxrtctzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRCVKNHR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRCVKNHR",
     "description": "Documented enough to run power tools, portable fridges, and pellet grills, this delivers 600W AC power with 1000W surge capability from a 677Wh capacity. Upgraded LiFePO4 battery technology backs 4000+ rated cycles for over 10 years of daily use.\n\nHigh-speed charging mode gets a forgotten-to-charge Yeti ready in about 2 hours, convenient before a last-minute trip. This compact station passes both particulate testing and UL2743 requirements with an IPX4 water-resistance rating handling extreme temperatures, and a dedicated solar charging port turns it into a genuine off-grid renewable energy source.",
     "specs": [
       "677Wh, 600W (1000W surge)",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31F8BqUk3HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5",
     "description": "X-Boost technology pushes rated 1800W output to a documented 3600W surge, expandable to 2600W continuous with X-Boost for heavier loads like refrigerators and microwaves. X-Stream AC charging hits 0-80% in a genuine 45 minutes.\n\nUnder-10ms UPS switchover protects PCs and medical devices from data loss during outages, and LiFePO4 cells rated for 10+ years pair with EV-grade CTC design for durability. 5 hours, and the EcoFlow app adds Storm Alert and Self-Powered Mode for proactive outage prep.",
     "specs": [
       "1024Wh, 1800W (3600W X-Boost surge)",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jdbfzr4fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8T2C8DB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8T2C8DB",
     "description": "A large 1500W AC input port delivers a full 0-100% recharge within 1 hour, and combining 400W solar plus 200W DC input drops that to just 45 minutes. SuperSafe LIFEBMS protection covers up to 10 kinds of safety monitoring, from over-charge to short-circuit protection, backed by a 3000+ cycle LiFePO4 battery.\n\nV-Beyond Technology boosts the AC inverter's capability, letting the station output a constant 1500W even when powering appliances rated above that, rather than shutting off, useful for water heaters or ovens in a pinch. Twelve output ports support pass-through charging throughout, and the capacity expands to 3096Wh with an optional extra battery, with a flat-top stackable design keeping cables organized in a built-in storage box.",
     "specs": [
       "1548Wh (expandable to 3096Wh), 3000W peak",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QV+on-oxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV",
     "description": "A 2400W inverter (4800W surge) exclusively uses pure sine wave for both input and output, delivering power identical to standard wall outlet quality for genuine sensitive-electronics safety. A server-level under-10ms UPS response instantaneously activates battery backup during outages.\n\nSixteen ports support up to 16 simultaneous devices, including six 20Ah AC outlets, dual USB, four USB-C (20W and 100W), dual DC5521, a car port, and an XT60 port. Silent operation stays under 30dB at full load and just 16dB at normal load, quiet enough not to disturb sleep, and the AFERIY app manages energy consumption remotely. 5 lbs, 20% lighter than typical for this capacity.",
     "specs": [
       "2048Wh, 2400W (4800W surge), 48.5 lbs",

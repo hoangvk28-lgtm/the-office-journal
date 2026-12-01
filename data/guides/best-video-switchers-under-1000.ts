@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bMCiM-aUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC",
     "description": "Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher is the top pick in this comparison. Includes 4-camera multiview; cut, mix, dip, wipe, and dve transitions; luma, linear, chroma, and pattern upstream keys; downstream keyer; and a built-in 6-input, 2-channel audio mixer. Multicamera live streaming to the internet or broadcast applications.\n\n5mm stereo analog audio; 1 x rj45 ethernet.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Includes 4-camera multiview; cut, mix, dip, wipe",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wjrd9aanL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ98YVY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ98YVY3",
     "description": "Osee GoStream Duet Multiple Camera SDI and HDMI Live Stream Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. Unlimited inputs select from 4*sdi, 4*HDMI and USB-type c, ndi hx source and sd/ssd playback. Control your live event via gostream built-in gui & gostream computer software (both for mac and win) & bitfocus companion.\n\nCompared with Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: rich key effects and transitions: multisource, luam key, chroma key, pattern key, pip, dsk.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Unlimited inputs select from 4*sdi, 4*HDMI and USB-type c",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bWjRulzkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08F16FVCR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08F16FVCR",
     "description": "Blackmagic Design ATEM Mini Pro ISO HDMI Switcher is a strong alternative worth comparing directly against the top pick. Multicamera live streaming to the internet or broadcast applications. 5mm stereo analog audio; 1 x rj45 ethernet.\n\n1 gen 1 (webcam out, panel connection external drive recording).\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Multicamera live streaming to the internet or broadcast",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uAKwUwxVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08SMP5RPV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08SMP5RPV",
     "description": "Blackmagic Design ATEM Mini Pro ISO HDMI Live Stream Switcher Bundle with 6’ is a strong alternative worth comparing directly against the top pick. Multicamera live streaming to the internet or broadcast applications. 5mm stereo analog audio; 1 x rj45 ethernet.\n\n1 gen 1 (webcam out, panel connection external drive recording).\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Multicamera live streaming to the internet or broadcast",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gJ5KnBFrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KSJGCG8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KSJGCG8",
     "description": "Roland Ultimate Compact V-1HD+ HD Video Switcher is a strong alternative worth comparing directly against the top pick. Professional HD switching solution for live events, livestreaming, or both at once. Standalone video switcher and 14-channel audio mixer for single operators.\n\nIt sits close to Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher on paper, so the real decision comes down to a specific detail rather than a big capability gap: compact and portable for fast set up.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Professional HD switching solution for live events, livestreaming",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zrBsQKPJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08WWXFZ5W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08WWXFZ5W",
     "description": "Blackmagic Design ATEM Mini Extreme HDMI Switcher is the priciest pick in this lineup., 2 channel embedded audio. Frame rate and format converters: on all 8 HDMI inputs.\n\nCompared with Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher, the core capability is similar, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nChoose this if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "8 x HDMI type a, 10-bit HD switchable., 2 channel embedded audio",
@@ -362,7 +362,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ojzbvXqAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F28ZL6F2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F28ZL6F2",
     "description": "Osee GoStream Duet 8 ISO Live Streaming Video Switcher is a strong alternative worth comparing directly against the top pick. Features 4x 4K-HDMI and 4x sdi physical inputs, allowing you to seamlessly mix various professional cameras and sources without external converters or adapters. Records clean individual feeds from all 8 input channels independently to external ssds or sd cards, providing exceptional workflow flexibility and reliable post-production recovery.\n\nIt sits close to Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher on paper, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Features 4x 4K-HDMI and 4x sdi physical inputs",

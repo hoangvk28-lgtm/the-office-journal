@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "12 outlets and 2700 joules, genuine capacity for a realistic home office setup with a computer, monitor, printer, router, and desk lamp all sharing the same budget. \\n\\nHome offices sharing circuits with kitchen or HVAC equipment on adjacent circuits may see more frequent minor fluctuations, this joule headroom helps absorb that.\n\nOn the other side, No Ethernet/coax pass-through for networking equipment.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,281 Amazon ratings",
     "reviews": "3,281 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415tn9cXV7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH",
     "description": "UL listed with 3,780 joules from an established brand, real confidence for a home office where equipment often has real value. \\n\\NA dual-purpose room (dining table conversion, guest room desk) benefits from this pick's compact, non-industrial-looking design compared to bulkier commercial-style strips.\n\nSet against the Power Strip, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, Higher price reflecting the established brand.",
     "specs": [
       "12 outlets, 3780 joules",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 67,972 Amazon ratings",
     "reviews": "67,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41w1NL7yU4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR",
     "description": "\\n\\nAppropriate for a laptop-based home office rather than a full desktop-plus-printer-plus-networking setup.\n\nRelative to the Belkin 12, this pick leans toward a different priority, whether that's a lower price, more outlets, or a form factor suited to a different install situation.\n\nOn the other side, Lower joule rating for a full desktop-plus-printer setup.",
     "specs": [
       "1080 joules surge protection",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 2,666 Amazon ratings",
     "reviews": "2,666 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eRaMa6u1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F",
     "description": "4800 joules, the highest rating in this guide, real headroom for a demanding home office with a computer, monitor, printer, router, and lamp all sharing the same budget. \\n\\nWall mountable design helps in a shared or multi-purpose room where floor and desk space matter.\n\nCompared with the HANYCONY Surge Protector Power Strip above, this pick trades some of that pick's proven track record for a different balance of price and joule rating, worth weighing against your own equipment.",
     "specs": [
       "12 outlets, 4800 joules",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 44,144 Amazon ratings",
     "reviews": "44,144 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J41Z-k38L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47",
     "description": "8 outlets and 4 USB ports at 2700 joules, genuine surge protection with charging capability for a home office that also needs to charge phones and tablets. \\n\\nGood for prioritizing your most surge-vulnerable equipment, typically the desktop PC or wired peripherals, over battery-buffered laptops that have some inherent tolerance.\n\nSet against the Surge Protector Power Strip 4800J, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, No Ethernet/coax pass-through for networking gear.",
     "specs": [
       "8 outlets, 4 USB ports, flat plug",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410HrNhRMhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097F3X8BP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097F3X8BP",
     "description": "Nature's Decorations Natural Agate Bookends is the top pick in this comparison. Geode bookends - enhance your bookshelf decor with these stunning natural natural agate book ends, fitted with non-slip grips they are designed to hold your books securely and add a touch of elegance to your home. Heavy duty bookends - our book ends are designed to hold books heavy duty, ensuring your even the most heavy books stay upright.\n\nAgainst Kitcom Handmade Crystal Bookends Half-Obelisk Design, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Geode bookends - enhance your bookshelf decor with these stunning natural natural agate book ends",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Rbbe9yyCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GVF5CB8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GVF5CB8",
     "description": "Kitcom Handmade Crystal Bookends Half-Obelisk Design is the premium option here, positioned above the rest on price. 1 Pair of bookends: each bookend measures approximately 3x3x9inch, it will be a wonderful office/home setting. Half of the crystal obelisk, both use together for bookends, else can be used for decorations at the office.\n\nSide by side with Nature's Decorations Natural Agate Bookends, the real difference worth noting is handmade cut, high-quality k9 crystal, totally solid.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "1 Pair of bookends",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41izTTSjr3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFXLP9MJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFXLP9MJ",
     "description": "1 Pair Crystal Bookends with 80mm Clear Diamond for Heavy Books is a strong alternative worth comparing directly against the top pick. These crystal bookends feature an elegant l-shaped design with 80mm clear crystal diamond accent, adding a touch of sophistication to your bookshelf or desk. These bookends are built to with stand the weight of heavy books, keeping them securely in place.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Unique bookends design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41w80L+HyEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S1M972T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S1M972T",
     "description": "Agate Geode Bookends Heavy Duty Teal Crystal Stone Book Holders Decorative is a strong alternative worth comparing directly against the top pick. 1 Pair of agate bookends (weight 2-3 lbs). Keeps books, movies, and cds vertically organized.\n\nWeighing this against Nature's Decorations Natural Agate Bookends, smooth and cool to the touch ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "1 Pair of agate bookends (weight 2-3 lbs)",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EiCn1cMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS",
     "description": "Acrylic Bookends 4 Pcs is a strong alternative worth comparing directly against the top pick. Bookends---this bookends is made of high quality transparent acrylic material, which is strong and durable, has a long service life. Pads---each bookend is equipped with 4 anti-slip pads, stick them on the bottom of the bookend, it can increase the stability and not easy to slide, and it can also protect the desktop/bookshelf from scratches.\n\n3 inch, which is the main thing that distinguishes this pick from Nature's Decorations Natural Agate Bookends.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Bookends---this bookends is made of high quality transparent acrylic material",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wQyjGNaHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQY3XW6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQY3XW6N",
     "description": "Crystal Geometric Triangle Bookends Heavy Non-Skid for Shelves Office Decor is a strong alternative worth comparing directly against the top pick. High-quality k9 crystal: crafted from premium k9 crystal, our glass bookends are sparkling under the sun, scratch-free, and free from bubbles. Tired of your books falling over?\n\nStand out from the crowd with our modern triangle-shaped bookends, a detail worth checking closely before choosing between this and Nature's Decorations Natural Agate Bookends.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "High-quality k9 crystal",

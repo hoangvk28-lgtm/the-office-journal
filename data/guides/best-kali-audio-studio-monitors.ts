@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319dbulyzXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MLT8C45?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MLT8C45",
     "description": "5\" Project Lone Pine Powered Studio Monitor is the top pick in this comparison. Superior sonic accuracy - the 2nd gen lp-6 studio monitor has a more robust DSP system for flat frequency response. No chuffing & hissing - enjoy clear sounds with our studio audio monitors' 12db noise reduction and low distortion upgrades.\n\n5-inch Powered Studio Monitor, superb sound in any setup - our powered monitors feature an updated boundary eq for high-quality audio output no matter where they're placed - on a stand, against a wall, or on your desk! Ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Superior sonic accuracy - the 2nd gen",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I0RJX44HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MLVK9NC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MLVK9NC",
     "description": "5-inch Powered Studio Monitor is the most affordable pick here that still clears the capability floor for this category. 5\" powered studio monitor with 1\" soft-dome tweeter. LF/HF trims - white (each).\n\n5\" Project Lone Pine Powered Studio Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "6.5\" powered studio monitor with 1\" soft-dome",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KIJ8uJ9iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSDVVYBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSDVVYBC",
     "description": "KALI AUDIO LP-UNF Ultra Nearfield Monitor System is a strong alternative worth comparing directly against the top pick. Touch-sensitive volume slider - black (pair). 5\" powered studio monits with 1\" tweeter.\n\n5\" Project Lone Pine Powered Studio Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Touch-sensitive volume slider - black (pair)",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31bvADm0mpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0993GXV54?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0993GXV54",
     "description": "Kali Audio in-8 V2 8-inch Powered Studio Monitor is a strong alternative worth comparing directly against the top pick. 3-way coaxial reference accuracy - the in-8 v2 3-way coaxial studio speakers integrate a 1\" tweeter and 4\" midrange with an 8\" woofer for point-source accuracy, precise imaging, phase coherence, and flat response. Extended low-end - the 8\" woofer with low-noise port tube delivers extended low-frequency response and punchy bass while maintaining clarity and ensuring balanced full-range monitoring.\n\n5\" Project Lone Pine Powered Studio Monitor.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "3-way coaxial reference accuracy - the in-8",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mQoecMUmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08VS6WW4Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08VS6WW4Q",
     "description": "Kali Audio IN-5 5-Inch Studio Monitor is a strong alternative worth comparing directly against the top pick. Precision 3-way imaging - with its coaxial midrange and tweeter, it's a true point-source studio monitor delivering hyper-realistic imaging, accurate sound placement, and a detailed 3d soundstage. Tri-amplified power - the 160w tri-amped system of the in-5 5 inch studio monitors powers each driver independently, reducing distortion and improving clarity across lows, mids, and highs.\n\n5\" Project Lone Pine Powered Studio Monitor lands in a similar spot overall, but the deciding factor between the two is accurate mixing, reliable translation - engineered for neutral frequency response, the in-5 studio speakers ensure mixes translate consistently across headphones, cars, and consumer systems.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Precision 3-way imaging - with its coaxial",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TU0laOOsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3242PDD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3242PDD",
     "description": "KALI AUDIO in-8 V2 8-inch Powered Studio Monitor is the priciest pick in this lineup. 8\" 3-way studio monitor with coaxial 1\" textile-dome tweeter 4\" optimized-profile midrange driver.\n\n5\" Project Lone Pine Powered Studio Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "8\" 3-way studio monitor with coaxial 1\"",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312jcIEhoOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJCG828F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJCG828F",
     "description": "Kali Audio LP-UNFW 4\" Ultra Nearfield Studio Monitors is a strong alternative worth comparing directly against the top pick. Precision monitoring - engineered for ultra nearfield listening, these studio monitor speakers deliver accurate sound at close distances, ensuring reliable mixing, editing, and critical listening. Advanced 3d imaging waveguide clarity - the integrated 3d imaging waveguide enhances stereo separation and spatial accuracy, allowing precise placement of instruments and vocals within the mix.\n\n5\" Project Lone Pine Powered Studio Monitor, both cover the basics equally well, what actually separates them is designed for any desk setup - these powered monitor speakers' built-in boundary eq adapts frequency response based on placement, whether against walls or on desks, for consistent performance across varied environments.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Precision monitoring - engineered for ultra nearfield",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CleeD41zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KMKWMMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KMKWMMV",
     "description": "KALI AUDIO LP-8V2 8” Powered Studio Monitor is a strong alternative worth comparing directly against the top pick. Music to your ears - hear the tiniest details in your mix with these studio monitors. Tight & clean bass - the studio monitor's port tube allows air to leave at a consistent velocity.\n\n5\" Project Lone Pine Powered Studio Monitor, the real difference worth noting is tweaked to perfection - behind the studio audio monitors you'll find a set of dip switches.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Music to your ears - hear",

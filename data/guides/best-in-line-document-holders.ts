@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yCAELXr+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00Q2XKSWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00Q2XKSWY",
     "description": "FEL8039401 - Fellowes Professional Series in-Line Document Holder is the top pick in this comparison. Offers six separate angle adjustments from 75 to 25 incline. Top and bottom adjust to accommodate oversized documents.\n\nSet next to Business Source Easel Copy Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Promotes neutral posture",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZItGUJZZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001PME5ZI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001PME5ZI",
     "description": "Business Source Easel Copy Holder is a strong alternative worth comparing directly against the top pick. Easel document holder features an adjustable document clip and highlighting line guide. Use to hold multiple sheets of letter-size paper for easy viewing.\n\n0h inches, a detail worth checking closely before choosing between this and FEL8039401 - Fellowes Professional Series in-Line Document Holder.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Easel document holder features an adjustable document clip and highlighting line guide",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jTO4FvriL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00449YDYM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00449YDYM",
     "description": "3M DH630 in-Line Document Holder is a strong alternative worth comparing directly against the top pick. Won't block lower edge of monitor.\n\nFEL8039401 - Fellowes Professional Series in-Line Document Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Won't block lower edge of monitor",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416hEKKW8fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NRC8PPR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NRC8PPR",
     "description": "5 x 11 Wall Mount is a strong alternative worth comparing directly against the top pick. Clear acrylic sign holder with powerful 3m adhesive tape, no screws, no drilling, and no tools required. Our wall sign holder is made of top-quality acrylic that features excellent durability and resiliency.\n\nSuch as doors, wood, glass, walls, metal, plastic on portrait position, which is the main thing that distinguishes this pick from FEL8039401 - Fellowes Professional Series in-Line Document Holder.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Wall mount sign holder easy to install",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51apEJiSgDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ7LL72K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ7LL72K",
     "description": "Vu Ryte Memoscape Pro Adjustable in-Line Document Copy Holder is a strong alternative worth comparing directly against the top pick. 18 In wide work surface in-line between monitor and keyboard, keeping documents, notes, books, and reference materials centered in your workspace, includes adjustable side arm for additional support. Six angles for personal comfort, included stabilizers give sturdy desktop support.\n\nFEL8039401 - Fellowes Professional Series in-Line Document Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "18 In wide work surface in-line between monitor and keyboard",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YJU4rBXwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081TP4PM9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081TP4PM9",
     "description": "3M Desktop Document Holder with Adjustable Clip is the priciest pick in this lineup. Keeps documents upright for easier reading and reference. Adjustable clip secures papers in both portrait and landscape positions.\n\nFEL8039401 - Fellowes Professional Series in-Line Document Holder covers similar ground, though holds up to 150 sheets of letter or legal-sized documents is what tips the choice one way or the other.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Keeps documents upright for easier reading and reference",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31T+SHovfwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006B7UW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006B7UW",
     "description": "3M Adjustable in-Line Document Holder is a strong alternative worth comparing directly against the top pick. Copy holder keeps documents in an easy to read, upright position.\n\nFEL8039401 - Fellowes Professional Series in-Line Document Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "In-line book / document holder dh640",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31685mw+XnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HVL9Q",
     "description": "3M Desktop Document Holder for Monitor is a strong alternative worth comparing directly against the top pick. Keep your documents upright in front of you for easy viewing. Height-adjustable clip secures documents in portrait or landscape view.\n\nThe gap between this and FEL8039401 - Fellowes Professional Series in-Line Document Holder isn't in the essentials, it shows up in holds letter or legal-sized documents and folds flat for easy storage.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Keep your documents upright in front of you for easy viewing",

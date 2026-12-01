@@ -185,7 +185,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "1",
     "imageUrl": "https://m.media-amazon.com/images/I/310zWAukINL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXK64SS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXK64SS4",
     "description": "6 inches, including explicit compatibility with the current MacBook Pro 16-inch. Side port access is preserved once the laptop is seated in the station, and the resettable combination lock has been independently verified and tested to the same standard as Kensington's slot-based locks.\n\nPreserves side port access unlike some adapter-based solutions. On price, it comes in below Compulocks Ledge Adapter for MacBook Air 13-inch, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Bulkier footprint than a small clip-on adapter, less suited to travel.",
     "specs": [
       "Adjustable arms fit 11-15.6 inch laptops, including MacBook Pro 16-inch",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/31LttUDlWsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG37WWDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG37WWDC",
     "description": "A corner-mounted adapter specifically sized and validated for the 13-inch MacBook Air across the M2, M3, M4, and M5 generations, described by the manufacturer as the smallest MacBook lock-slot adapter currently available, which matters directly for keeping the chassis's tapered edge and port clearance intact. It's compatible with standard T-Bar cable locks once installed, so any Standard-slot cable lock you already own can attach to it.\n\nOn the other side, Corner-mount placement may not suit every desk or bag configuration.",
     "specs": [
       "Corner-mount adapter validated for M2/M3/M4/M5 13-inch MacBook Air",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "1",
     "imageUrl": "https://m.media-amazon.com/images/I/41W5M6dGKDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFBLWPSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFBLWPSS",
     "description": "The keyed version of the Compulocks corner adapter above, sharing the same validated fit across M2, M3, M4, and M5 13-inch MacBook Air generations and the same standard T-Bar cable-lock compatibility once installed. It undercuts the combination version by premium a meaningful price gap if you don't specifically need combination-style access. On the other side, Very limited review history at time of research.",
     "specs": [
       "Corner-mount adapter validated for M2/M3/M4/M5 13-inch MacBook Air",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "22",
     "imageUrl": "https://m.media-amazon.com/images/I/416zKXHc4nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDGNR813?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDGNR813",
     "description": "A universal cable lock marketed across iPads, tablets, laptops, and MacBooks broadly rather than validated to a specific MacBook Air chassis generation, built with reinforced hardware and a keyless combination mechanism offering thousands of possible codes. The real tradeoff against that pick: Not validated to a specific MacBook Air chassis generation like the Compulocks adapters. On the other side, Attachment method is less precisely documented than a dedicated adapter.",
     "specs": [
       "Universal fit across iPad, tablet, laptop, and MacBook",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "47",
     "imageUrl": "https://m.media-amazon.com/images/I/31dMK5dSvRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GPPTVVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GPPTVVW",
     "description": "5mm audio port and turning a screw to seat it, explicitly designed as an alternative to adhesive-based adapters. Once installed, the 7mm x 3mm lock slot accepts any standard T-shaped bar cable lock, sold separately, so this is the adapter half of a two-part system rather than a complete lock on its own.\n\nOn the other side, Occupies the audio port while installed.",
     "specs": [
       "Audio-port mount, no adhesive, 7mm x 3mm slot output",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "33",
     "imageUrl": "https://m.media-amazon.com/images/I/31a18CQh4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P",
     "description": "7-meter cut-resistant steel cable and a resettable 4-digit combination lock so there's nothing else to buy separately. 5mm audio port and turning a screw, and works across MacBook, Surface, Dell, Lenovo and other laptops or tablets with that port.\n\nOn the other side, Occupies the audio port while attached.",
     "specs": [
       "Audio-port anchor with included 1.7m cut-resistant cable",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21I5vAJBNoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000W8LDX8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000W8LDX8",
     "description": "Thermally fused laminate on the work surface is paired with rugged edge banding and sturdy end panels specifically to fend off scratches and everyday damage, a more detailed construction description than a simple laminate finish claim. The desk surface itself is wide enough to spread out work materials rather than feeling cramped.\n\nThis works as a standalone desk or expands with a 60W hutch, pedestals, pencil drawers, and keyboard trays, each sold separately, to build toward a U-shaped or L-shaped configuration over time. Seven different finish options are available across the Series C Collection, giving more color flexibility than most single-finish competitors.",
     "specs": [
       "60in W x 24in D credenza desk",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Zlx2JgK2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004I2HS7Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004I2HS7Y",
     "description": "3mm PVC edge banding is a specific construction detail worth noting, since edge banding thickness directly affects how well the credenza resists chipping at the corners over years of use. Adjustable floor guides let the unit level out on uneven flooring rather than needing shims.\n\nPredrilled holes with metal inserts are built in for attachment, a detail that speeds up assembly and configuration with other Lorell components. The metal-to-metal cam lock connection system is designed specifically for a tight, stable fit when combining this shell with other workstation pieces.",
     "specs": [
       "60in x 24in x 29.5in shell",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21VOMUbIgrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00272N3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00272N3KS",
     "description": "This is a shell unit, meaning it is designed to be configured with a Return or Bridge component into a larger workstation rather than functioning as a complete standalone system out of the box. Commercial-grade construction on both the worksurface and side panels is built for heavier office use than residential furniture typically sees.\n\nIt can also be used on its own as basic storage without additional components if a full workstation configuration is not needed. Pairing it with a Hutch extends the setup further, either expanding total workspace or adding extra storage capacity beyond what the shell alone provides.",
     "specs": [
       "72in x 24in x 29.5in shell, mahogany finish",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EoRL4sKkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005ENTUZE?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005ENTUZE",
     "description": "Like its 72 inch sibling in the same Valencia Series line, this shell is designed for configuration flexibility, meant to combine with a Return or Bridge shell to build out an L- or U-shaped workstation as office needs grow. 6 inches it is a moderately sized option within the series.\n\nThe worksurface and side panels are specifically described as water, scratch, and dent resistant, addressing three separate durability concerns rather than a single general strength claim. Commercial-grade construction throughout is built for standard office wear rather than lighter residential use.",
     "specs": [
       "65in x 23.6in shell, mahogany finish",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311xERUJMoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09WCRDHR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09WCRDHR3",
     "description": "At 72 inches wide this is one of the larger single shells in this cluster, designed to pair with a return shell for an L-workstation or with both a bridge and desk shell for a full U-workstation configuration. Desktop grommets are built in specifically to organize power and data cables on the worksurface rather than leaving them loose.\n\nThe metal-to-metal fastening system is designed for a precise fit when connecting to other HON components, aimed at long-term durability rather than a quick assembly shortcut. Durable laminate finish is rated to resist scratches, spills, and stains, addressing three separate daily-use concerns.",
     "specs": [
       "72in wide shell, mahogany finish",

@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qq81CM2-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDDW5LB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDDW5LB",
     "description": "The ELIZO set is the premium choice: a desk pad and mouse pad in full-grain leather, which ELIZO says is oil-wax tanned, with bespoke personalization.\n\nGenuine leather suits a formal office or a gift, and it will age differently from printed fabric.\n\nThe listing does not give dimensions or say exactly how the personalization is applied, so check before ordering. It costs far more than the printed mats.",
     "specs": [
       "Material: full-grain leather (oil-wax tanned, per ELIZO)",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EnGq-35pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJP21T75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJP21T75",
     "description": "This custom desk pad is the pick for a full-desk photo or logo: a large neoprene mat you design by uploading a photo, text or logo, sized for keyboard, mouse and laptop according to the seller.\n\nThe smooth surface suits mouse use, and it doubles as a gaming mat or card playmat.\n\nThe listing does not state exact dimensions or thickness.",
     "specs": [
       "Material: neoprene",
@@ -94,7 +94,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Pi2DBgoNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1ZTVZVK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1ZTVZVK",
     "description": "The Ssedltbc pad is the cheapest way to put a photo or name on your desk: a mouse pad you customize by uploading an image.\n\nIt is a mouse pad rather than a full desk mat, and the listing does not give dimensions.\n\nIt makes a simple, inexpensive gift.",
     "specs": [
       "Type: mouse pad",
@@ -122,7 +122,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41k6a81DvmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0846BPYXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0846BPYXG",
     "description": "This custom neoprene mouse pad adds a thick rubberized base that the seller says keeps it in place, with your photo and text printed on top.\n\nIt costs about $2 more than the Ssedltbc at the time of writing, and like it, the listing does not state dimensions.",
     "specs": [
       "Type: mouse pad, neoprene",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Jjkct4qsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYZLM7WY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYZLM7WY",
     "description": "The ANSTING is the budget desk-mat size: 12 x 31.5 inches, enough for a keyboard and mouse, printed with your photo and text on non-slip rubber, for about $12 at the time of writing.\n\nAt 12 inches deep it is shallow for a laptop plus notebook.",
     "specs": [
       "Size: 12 x 31.5\"",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QdRXTT2kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT1KC2RS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT1KC2RS",
     "description": "This custom mouse pad and desk mat is the pick if you need a particular size: the seller offers multiple sizes and thicknesses, printed with your design.\n\nThe price shown likely applies to one size, so check the option you choose.",
     "specs": [
       "Multiple sizes and thicknesses",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31G46X12SqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHBM3867?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHBM3867",
     "description": "This 16 x 32-inch custom desk mat (15.75 x 31.25 inches exactly) is deeper than the ANSTING, with room for a keyboard, mouse and more, printed with your image on a non-slip rubber base.\n\nIt costs about twice the ANSTING at the time of writing.",
     "specs": [
       "Size: 15.75 x 31.25\" (40 x 79 cm)",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CZHtpORVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4NS64CY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4NS64CY",
     "description": "This personalized XXL mat is 3mm thick with a firm rubber base, printed with your photo, text, logo or art.\n\nThe listing calls it XXL but does not give dimensions, so confirm the size before ordering.",
     "specs": [
       "Thickness: 3mm",

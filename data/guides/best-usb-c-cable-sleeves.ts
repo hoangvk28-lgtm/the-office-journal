@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41K3PPxE7wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XRB1J4W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XRB1J4W",
     "description": "Cozy USB C Cable Dust Caps with Tether is the top pick in this comparison. Shield small charger tips from debris and pocket lint. Keep accessories attached directly to your cords.\n\n1 Type C Male to Female Extension Data Cable, the real difference worth noting is organize family electronics instantly using distinct vibrant shades.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Shield small charger tips from debris and pocket lint",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3149PYySyoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BRV5RB3J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BRV5RB3J",
     "description": "1 Type C Male to Female Extension Data Cable is a strong alternative worth comparing directly against the top pick. Support 10gbps data and 100w power, with sleeve,.\n\nThe gap between this and Cozy USB C Cable Dust Caps with Tether isn't in the essentials, it shows up in reversible plug orientation cable direction.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Support scalable power charging",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410JGTNkjqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B015HWXG4M",
     "description": "JOTO 4 Pack Cable Management Sleeve 19-20 Inches -Black is a strong alternative worth comparing directly against the top pick. 2\" diameter when zipped up. Form-fitting neoprene stretchy material allows for multiple cables and flexibility (each sleeve can hold up to 8-10 cables).\n\nSide by side with Cozy USB C Cable Dust Caps with Tether, the real difference worth noting is ideal for keeping cords organized behind the tv entertainment system, computer monitor, etc.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Set",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315yM29POTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ542BYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ542BYP",
     "description": "CCeCCe 3 Set Charger Cable Protector USB-C Charging Cord End Protective Armor is a strong alternative worth comparing directly against the top pick. 3 Set data cable protective case (black white gray). Disperse the force, reduce bending, and avoid repeated bending and breaking of the wire.\n\nCozy USB C Cable Dust Caps with Tether covers similar ground, though when purchasing, you can see if the shape of the ends of the data cable is roughly the same is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "3 Set data cable protective case (black white gray)",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW3GTXB",
     "description": "Alex Tech 10ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables.\n\nCozy USB C Cable Dust Caps with Tether is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ee9S8oINL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KGPBC24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KGPBC24",
     "description": "CableGeeker Cable Management Sleeve is the top-tier pick in this comparison. 3 inches​​) easily cuts to your exact length with scissors. ​​ Features a reversible black/white design.\n\nThe gap between this and Cozy USB C Cable Dust Caps with Tether isn't in the essentials, it shows up in ​​ Solve tangled cable chaos behind desks, tvs, or entertainment centers in seconds!.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Customizable size & branching",

@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ato69SCVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD",
     "description": "To be explicit: this clock has no WiFi connection, no network sync, and no app. Its \"Auto Set\" feature adjusts for daylight saving time on a built-in internal schedule, not by connecting to any internet time server, based on the listing. It's easy to see similar wording and assume WiFi is involved, but that's not the case here.\n\nAuto DST adjustment without needing a network connection. On price, it's actually priced above JALL Digital Clock with Date Day for Seniors, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "LED digital display, no WiFi",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tIxhZQouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH",
     "description": "Also explicitly not WiFi connected, this JALL clock runs entirely without a network, using onboard buttons for setup rather than an app, based on the listing. Dual USB ports and two alarms add practical convenience on top of the date and temperature display.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "LED digital display, no WiFi",

@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Jsb2wvcTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDMLTDB3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDMLTDB3",
     "description": "This dock's display flexibility specifically scales from an 8K 60Hz single display down to triple 4K at 144Hz or 1440p at a silky-smooth 500Hz, versatile combinations for both competitive gaming and creative work. 2 slot adds up to 8TB of NVMe SSD storage directly into the dock, delivering faster load times without a separate external drive.\n\nCompared to the dedicated EGPU enclosures below, this one is a complete all-in-one docking station rather than requiring you to source your own graphics card and power supply, making it immediately usable out of the box for gaming, video editing, and general productivity.\n\nBest for buyers who want an immediately usable, complete gaming dock with built-in storage rather than a separate EGPU enclosure.",
     "specs": [
       "Triple 4K@144Hz, 8K@60Hz, or 1440p@500Hz",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YIsEuQCYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4MHJJDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4MHJJDC",
     "description": "This enclosure's dual Thunderbolt 5 ports deliver 80Gbps bidirectional bandwidth with a stated 40% lower signal loss than USB-C, supporting a broad range of graphics cards from the RTX 3050 through the flagship RTX 5090 and AMD RX 9000/7000 series. 2 slot for a 2280 SSD.\n\nCompared to the Razer and Plugable picks in this comparison, this one is the lowest-priced genuine EGPU enclosure while still supporting both ATX and SFX power supply standards for flexible power options. 1 video output for connecting monitors directly to the enclosure alongside the GPU.\n\nBest for buyers who want the lowest price for a genuine EGPU enclosure supporting a broad range of graphics cards.",
     "specs": [
       "Dual Thunderbolt 5 ports, 80Gbps bidirectional",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qbV612uYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKK4475L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKK4475L",
     "description": "Cpp entirely offline so sensitive prompts and data never leave your own hardware. Its 600W dedicated GPU power delivery leverages the full 80Gbps Thunderbolt 5 bandwidth, double that of Thunderbolt 4.\n\nCompared to the other picks in this comparison, this one explicitly requires Windows 11 and is not compatible with macOS, Linux, ChromeOS, or Thunderbolt 3, a narrower but purpose-built compatibility scope for serious local AI and gaming workstations. 5 slots wide, with a hard 600W power ceiling.\n\nBest for buyers who specifically want to run local AI models with complete data privacy alongside high-end gaming GPU support.",
     "specs": [
       "850W ATX 3.1 PSU, 600W dedicated to GPU",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cCgvusBqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDBKH28X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDBKH28X",
     "description": "This enclosure's modular design is specifically built for future-proofing, with tool-free thumbscrew installation letting you upgrade to the latest GPU or recycle an older PCIe Gen 4 card as needed. Its vented steel chassis with an integrated 120mm fan automatically activates under high loads, with an adjustable fan curve to balance noise against cooling performance.\n\n5 slots wide, accommodating some of the largest modern flagship GPUs, while its listing confirms compatibility across Thunderbolt 4, Thunderbolt 5 laptops, and USB4 gaming handhelds. Its convenient Type-C connection with the included Thunderbolt 5 cable lets you activate graphics boost and unplug on demand.\n\nBest for buyers who want a modular, upgrade-friendly EGPU enclosure supporting the widest range of host devices including gaming handhelds.",
     "specs": [
       "Supports GPUs up to 3.5 slots wide",

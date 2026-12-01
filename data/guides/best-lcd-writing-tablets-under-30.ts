@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GZ2yatp6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09C8FR24V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09C8FR24V",
     "description": "TEKFUN specifically markets this 15 inch tablet as a genuine daily-use tool rather than a kids' toy, positioning it for homework practice, quick professional notes, and family message boards all with the same device, a broader use case than the more narrowly focused picks in this comparison.\n\nIts whiteboard-style white finish is designed to look at home on a desk or kitchen counter rather than looking like a children's toy, and the large 15 inch screen gives substantially more room than the compact precision tablets covered in our under $20 guide.\n\nBest for buyers who want one large, adult-presentable tablet that works equally well for homework, quick notes, and household messages.",
     "specs": [
       "15\" LCD screen, whiteboard-style white finish",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wqtXyhucL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS1JM4ND?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS1JM4ND",
     "description": "5 inches, meaning the actual writing area is closer to what a larger, bulkier tablet would offer.\n\nIts included case folds into a stand for hands-free desk use, and palm-rejection technology means the screen only registers the stylus tip, avoiding accidental marks from a naturally resting hand, the same precision-focused approach as the fine-tip pick in our under $20 guide, now on a larger screen.\n\nBest for buyers who want maximum usable writing space in a compact footprint, without the bulk of a true 13-15 inch tablet.",
     "specs": [
       "11.5\" bezel-free screen, more usable area than some 13\" tablets",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XrZg7wEGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPJNX96Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPJNX96Y",
     "description": "5 inch tablet's standout feature is a double-sided full screen design, giving you what the listing describes as several times the writing capacity of a comparable single-sided tablet in the same physical footprint, useful if you regularly fill up standard tablets and want more room before needing to erase.\n\n8 ounces, it stays portable despite the added writing capacity, and the one-click clear key keeps the erase process as simple as the single-sided picks in this comparison.\n\nBest for buyers who want meaningfully more writing capacity in the same physical size as a standard single-sided tablet.",
     "specs": [
       "10.5\" double-sided full screen",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PP1beSBsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS73S8WZ",
     "description": "This 12 inch tablet combines a Type-C rechargeable battery, lasting weeks of regular use per charge, with a bezel-free edge-to-edge screen, meaning you get both the convenience upgrade and the space-efficiency upgrade in one device rather than choosing between them like the other picks in this comparison.\n\nIts fine-tip stylus delivers precision comparable to the smaller precision-focused pick above, and the listing specifically states the screen only registers the stylus tip, never your palm, with a flush erase button design that prevents accidental clears during handling.\n\nBest for buyers who want both a rechargeable battery and a bezel-free precision screen in a single tablet, rather than picking one feature or the other.",
     "specs": [
       "12\" bezel-free screen, Type-C rechargeable battery",

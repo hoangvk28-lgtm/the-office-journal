@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Z1kgXif6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7JT69H8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7JT69H8",
     "description": "Personalized Teacher Badge Holder is the strongest all-around choice here. Create a personalized teacher badge holder with your name, text, or cute cartoon character printed across the front, back, or full design area. Choose from 6 different designs made for teachers, educators, office workers, and doctors who want a badge holder with personality.\n\nSet next to Custom ID Badge Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Custom design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41w7b4kvDhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYPN8C54?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYPN8C54",
     "description": "Custom ID Badge Holder is the most affordable pick here that still clears the capability floor for this category. Click \"customize now\" button to create your own personalized id badge holder, uploading your photo and input text font and color that you want. ABS material with wear-resistant and double-sided sliding cover design, strong, lightweight, waterproof and stain resistant.\n\nPersonalized Teacher Badge Holder lands in a similar spot overall, but the deciding factor between the two is id badge holder can be designed with various pictures and text.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Starts customization",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31++3geDlxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005FHWLZA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005FHWLZA",
     "description": "Red EMT Badge Buddy is a strong alternative worth comparing directly against the top pick. Heavy duty, water proof, spill proof and tear resistant laminated teslin badge tags - hospital and emt friendly. Printed in the usa - produced by a team here in the us.\n\nPersonalized Teacher Badge Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Heavy duty, water proof, spill proof and tear resistant",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qnjATweAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYDPPQ8R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYDPPQ8R",
     "description": "3 Pack Breakaway Lanyards for ID Badges Black Lanyard Retractable Reel is a strong alternative worth comparing directly against the top pick. Black badge lanyard adopts breakaway design. 5 inches, and you can easily scan your id card or card without getting close to the scanner.\n\nBreakaway lanyard adopts hook and badge reel design, a detail worth checking closely before choosing between this and Personalized Teacher Badge Holder.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Black badge lanyard adopts breakaway design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s1hHD1vnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09P2Z8X2L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09P2Z8X2L",
     "description": "Ondeam ID Holder With Lanyard Badge Holder, PU Leather newchic Cute Animal Shape is a strong alternative worth comparing directly against the top pick. Made of PU leather material. 1 Id card slots, 1 coin zipper pocket, 2 card slots.\n\nAgainst Personalized Teacher Badge Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Made of PU leather material",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a99SH4XsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCRG62J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCRG62J8",
     "description": "BFDHGQZC ID Badge Holder with Lanyard, Fire-Fighter is a strong alternative worth comparing directly against the top pick. Includs lanyard, carabiner badge reels and hard badge covers.\n\nAgainst Personalized Teacher Badge Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Includs lanyard, carabiner badge reels and hard badge covers",

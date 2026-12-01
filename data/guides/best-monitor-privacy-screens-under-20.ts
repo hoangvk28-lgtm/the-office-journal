@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V1i8Cf7eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJXRMS5M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJXRMS5M",
     "description": "6 Inch Privacy Screen Filter for 16:9 Monitor 1920 x 1080 Resolution is the top pick in this comparison. 24 mm) widescreen laptops which have a 16:9 aspect ratio. Effective \"black out\" privacy from side views outside the 60-degree viewing angle.\n\nCompared with Laptop Privacy Screen Filter 16 Inch 16:10 Aspect Privacy Screen Protector, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: great for maintaining screen privacy in high traffic areas such as open work spaces, airports, airplanes, commuter trains, coffee shops and other public places, etc.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "13 9/16\" (13.5 inch/344 mm), 7 5/8\" (7.6 inch/194 mm)",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NzPoGAdoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG5S2LS6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG5S2LS6",
     "description": "Laptop Privacy Screen Filter 16 Inch 16:10 Aspect Privacy Screen Protector is a strong alternative worth comparing directly against the top pick. Our laptop privacy screen utilizes advanced micro-louver technology to obscure the screen when viewed from the side (at angles exceeding 30°), while maintaining clear visibility from the front.\n\n6 Inch Privacy Screen Filter for 16:9 Monitor 1920 x 1080 Resolution, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: designed for ultimate flexibility.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Our privacy film has a size of 16 inches",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uqPqNJfHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT7YFQSH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT7YFQSH",
     "description": "ZOEGAA 4-way 360° Laptop Privacy Screen 14 inch 16:10 Aspect Ratio is the priciest pick in this lineup. Glossy and matte finishes available for selection: the glossy surface of zoegaa privacy screen is the shiny side, while the other side is matte. 2 installation ways: our zoegaa privacy screen can be applied to your laptop screen in two ways: 1.\n\n6 Inch Privacy Screen Filter for 16:9 Monitor 1920 x 1080 Resolution, the gap isn't in the basics, so worth comparing both listings side by side on the exact spec that matters most for your setup before choosing between them.\n\nGo with this pick if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Glossy and matte finishes available for selection: the glossy",

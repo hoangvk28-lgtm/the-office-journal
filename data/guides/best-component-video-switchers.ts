@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eYeWA0knL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07MYRX22F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07MYRX22F",
     "description": "FERRISA 4x2 HDMI Matrix Switch is the top pick in this comparison. Supports 8/10/12 bit deep color. 1 channel/dobly digital(does't support dobly dd / dd+ / vision).\n\nHeld up against MT-VIKI 4K HDMI Matrix Switch 4x4 with Audio Extraction +Web GUI+ Remote, both cover the basics equally well, what actually separates them is suitable for various HDMI source devices like blu-ray/ dvd/ HD player, cable/satellite box, amazon fire tv, tv, ps3/4, ps5, xbox, PC/laptop, HD camera, HD dvr etc.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "4 in 2 out matrix",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ztw8hDwUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWXZPY92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWXZPY92",
     "description": "MT-VIKI 4K HDMI Matrix Switch 4x4 with Audio Extraction +Web GUI+ Remote is a strong alternative worth comparing directly against the top pick. Route any of 4 HDMI source devices to any of 4 displays independently or simultaneously. 4K x 2k @30hz, 1080p full HD, 3d video, deep color.\n\nWeighing this against FERRISA 4x2 HDMI Matrix Switch, comes with a remote control for quick switching from a distance and a user manual for easier setup ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Flexible 4x4 HDMI routing",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413-GQz9K6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2CRQWLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2CRQWLY",
     "description": "MT-VIKI 4K HDMI Matrix Switch 8X8 w/Web GUI & Audio Extraction w/Remote is a strong alternative worth comparing directly against the top pick. Mt-viki hd88l, this 8x8 HDMI matrix allows any of 8 HDMI input devices to be routed to any of 8 output displays independently or simultaneously. 4K x 2k @30hz, 1080p full HD, 3d video, deep color.\n\nThe gap between this and FERRISA 4x2 HDMI Matrix Switch isn't in the essentials, it shows up in button, ir remote control, rs232, lan port, web gui or the-third party control.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Mt-viki hd88l, this 8x8 HDMI matrix",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Ym1HTmcTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CGCJM3K8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CGCJM3K8",
     "description": "OREI 4K@60Hz 4x4 Seamless HDMI Matrix with Video Wall & Web Control is a strong alternative worth comparing directly against the top pick. 4x4 HDMI matrix + 2x2 video wall, seamlessly switch 4 HDMI sources to 4 displays, or split one source across 4 screens simultaneously. 4x HDMI input & 4x HDMI output, supports up to 4K@60hz, including 480p/I, 576p/I, 720p, 1080p/I, and 4K@24/25/30hz.\n\nAgainst FERRISA 4x2 HDMI Matrix Switch, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "4x4 HDMI matrix + 2x2 video wall",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41czrps1viL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092LCD3MP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092LCD3MP",
     "description": "4K 4x4 HDMI Extender Matrix by OREI is a strong alternative worth comparing directly against the top pick. Ultra HD supports - 4K 60/50hz@12 bit, 2k@60hz. Product includes 1x HDMI extender matrix, 6x HDMI receivers, 1x power adapter, 4x ir-receiver cables, 4x ir-blaster cables, 1x HDMI matrix remote, 1x rs-232 cable.\n\nAgainst FERRISA 4x2 HDMI Matrix Switch, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "4x (4+4) - 4 inputs",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rW1MGmReL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLZY55F5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLZY55F5",
     "description": "Arvitek 8x8 4K Seamless HDMI Matrix Switch with Web GUI is the priciest pick in this lineup. Arvitek HDMI matrix switch 8 in 8 out has 3 display modes: video wall controller, seamless HDMI matrix and HDMI splitter. Support multiple splicing modes: 4x2/2x4/2x2/1x8/8x1 etc.\n\nThe gap between this and FERRISA 4x2 HDMI Matrix Switch isn't in the essentials, it shows up in 5 control menthols: support web gui, button, rs-232, lan, ir remote, software, app for android.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Arvitek HDMI matrix switch",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rMxFDEW2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2YL94DH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2YL94DH",
     "description": "Yinker 4K HDMI Matrix Switch 4x4 is a strong alternative worth comparing directly against the top pick. Yinker 4K HDMI matrix 4x4 connects 4 input sources and distributes them into 4 output displays simultaneously or individually, also can used as a switcher or a splitter.\n\nWeighing this against FERRISA 4x2 HDMI Matrix Switch, this 4K@30hz matrix switch allows switching by 1) panel button, 2) ir remote, 3) rs232 ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "4 in 4 out matrix",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xD9q1qXEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4VBNP7R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4VBNP7R",
     "description": "4K 2x4 HDMI Matrix Switch is a strong alternative worth comparing directly against the top pick. It can switch between 2 input signal devices and distribute to 4 monitors, you can choose any of the connected video source then send it to the monitor. 0 matrix lets you connect HDMI video source to more than 1 HDMI displays.\n\n5mm audio output port, a detail worth checking closely before choosing between this and FERRISA 4x2 HDMI Matrix Switch.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "2x4 HDMI matrix",

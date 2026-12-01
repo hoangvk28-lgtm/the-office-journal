@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 2,071 Amazon ratings",
     "reviews": "2,071 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31cx80Jq7-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0832D9S62?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0832D9S62",
     "description": "This listing explicitly markets its flat top as a printer stand, and with five drawers it also carries the most filing capacity in this list. Wheels make it repositionable, useful if you want to move the printer closer to your desk during heavy print jobs and roll it back afterward to free up floor space.\n\nThe listing does not state a specific top surface weight limit, so for a heavier laser printer over 30 pounds, check buyer photos and reviews for any mention of surface flex before loading it.",
     "specs": [
       "5 drawers, wood construction",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,947 Amazon ratings",
     "reviews": "1,947 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419tPkjAfvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KT9RG1M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KT9RG1M",
     "description": "This model is explicitly named a rolling printer stand and adds an open storage shelf below its fabric filing drawer, a useful spot for paper reams or ink cartridges within reach of the printer above. It fits A4 or letter-size hanging files, and the rolling casters make it easy to reposition near an outlet or desk edge.\n\nFabric drawer fronts are lighter than steel, which keeps the overall unit easier to roll, but check the top surface dimensions against your printer's footprint since overhang on a narrow rolling cabinet raises tip risk more than it would on a wider, heavier stationary cabinet.\n\nOpen shelf adds storage for paper and ink. That said, fabric drawer less durable than steel.",
     "specs": [
       "Fabric drawer, fits A4 or letter files",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,671 Amazon ratings",
     "reviews": "1,671 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31fVDAPJeCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTN96T9J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTN96T9J",
     "description": "This lateral cabinet's listing calls out printer stand use directly, and its all-metal build and stationary four-drawer design make it a sturdier top surface option than the rolling picks in this list, an advantage for a heavier laser printer. It fits letter, legal, and A4 hanging files across its drawers.\n\nIts lateral footprint is wider than most vertical cabinets, which is worth double-checking against your printer's exact base dimensions so the printer sits fully supported rather than overhanging any edge of the top.",
     "specs": [
       "4 drawers, lateral orientation",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,425 Amazon ratings",
     "reviews": "1,425 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Aix6uWuJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZ98D94",
     "description": "This cabinet's 24-inch extended desktop gives more surface area than a standard cabinet top, useful footprint headroom for a printer with a wider base or one that needs extra clearance for paper tray extension. It is explicitly marketed for printer stand use in a home office and fits A4 and letter size files. Fabric drawer fronts are lighter duty than steel, so this is a better match for a lighter inkjet printer than a heavy laser unit, and cable routing from the desktop surface down to a wall outlet is worth planning before setup. Most affordable pick in this list.",
     "specs": [
       "2 drawers, fabric drawer fronts",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 499 Amazon ratings",
     "reviews": "499 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41RwvBmm-PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKMZ1M3W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKMZ1M3W",
     "description": "DUMOS explicitly markets this three-drawer wood cabinet as a printer stand, sized for under-desk placement where a compact footprint matters more than a wide top surface. Three drawers give reasonable filing capacity for the price, and the wood finish suits a home office that wants a softer look than an all-metal cabinet.\n\nIts compact top surface is best matched to a smaller inkjet printer rather than a wide-body laser unit, so measure your printer's footprint against the stated top dimensions before buying.\n\nThe standout detail is that reasonable 3-drawer filing capacity for the price.",
     "specs": [
       "3 drawers, wood construction",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 214 Amazon ratings",
     "reviews": "214 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41JQBAeHeUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4YY751?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4YY751",
     "description": "Honesty check: this listing does not explicitly market itself as a printer stand, so it is included here as a sturdy flat-top alternative rather than a confirmed printer stand pick. Its open storage shelf and locking drawers fit legal, letter, and A4 files, and its solid metal construction gives it a stable, flat top surface that could reasonably support a lighter printer even without the marketing claim.\n\nIf you want a confirmed printer stand claim in the listing itself, choose one of the picks above instead, but if a sturdy metal flat top with an open shelf underneath fits your setup, this is a reasonable option.\n\nOpen shelf adds storage for supplies.",
     "specs": [
       "2 drawers with lock",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419AAMIxaHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0194U7BMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0194U7BMG",
     "description": "This is a top-opening drawer safe, not a chest or floor safe, using a 500 DPI fingerprint sensor with digital keypad backup that retains stored fingerprints in non-volatile memory even with batteries removed, a genuine reliability detail.\n\nLaser-cut steel with seamless welding and a motorized deadbolt locking system resist forced entry, and the compact drawer-mount design suits medications, documents, and small valuables in a controlled-access format rather than a standalone safe.",
     "specs": [
       "Top-opening drawer safe format",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A3aD+5eeS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2KXYBJ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2KXYBJ1",
     "description": "This compact drawer-mount safe stores a single PIN code with low-battery alerts, designed specifically to hide inside large furniture drawers via pre-drilled mounting holes and hardware, prioritizing concealment over raw capacity.\n\nTwo built-in pry-resistant steel deadbolts back the digital keypad, and an optional silent mode enables discreet access, with backup keys included for emergency entry if the keypad fails.",
     "specs": [
       "Top-opening drawer-mount format",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41upVMgbu2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLGCDTWM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLGCDTWM",
     "description": "A digital keypad with 2 backup keys handles access, requiring the buyer to supply 4 AA batteries separately, worth noting before purchase. 43\" interior is sized for documents and jewelry in a low-profile format.\n\nA smooth, flush, low-profile exterior is specifically designed to fit discreetly in drawers or under desks, a design priority over maximizing raw capacity.",
     "specs": [
       "12.01\"x9.84\"x3.43\" interior",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UiRbCGaxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSJQPSTX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSJQPSTX",
     "description": "3 cu ft safe real forced-entry resistance despite its small footprint, designed to hide in drawers, cabinets, or bedside tables.\n\nTwo unlocking methods (digital keypad or spare key) with an external battery option avoid lockout, and an anti-tampering alarm with mute mode plus wall/floor mounting holes round out the feature set for a small, hideable safe.",
     "specs": [
       "1.3 cu ft, 3x 25mm live steel bolts",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xOvU3ByLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C333ZHLF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C333ZHLF",
     "description": "A specific 30-minute rating at 1400°F is documented here via a fireproof plaster layer and alloy steel latch, with a heat-activated door seal that expands specifically to block heat and smoke intrusion during a fire.\n\nA 240° oversized door-opening angle is a genuine convenience most safes in this category don't offer, and the alarm system locks out for 3 minutes after 5 incorrect password attempts, a specific documented lockout behavior.",
     "specs": [
       "1.2 cu ft, 30 min at 1400°F",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZBhxLuCQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008HZUI34",
     "description": "18 cu ft, 13 lbs, purpose-built for money and documents in a compact footprint.\n\nA flat key lock (2 keys included) prevents the lid opening during a fire, and included bolt-down hardware plus a built-in carrying handle give both stationary security and portability options.",
     "specs": [
       "0.18 cu ft, 13 lbs, UL 1/2hr at 1550°F",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOhkXmzOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B008NHKWZU",
     "description": "This is UL classified for 1/2 hour at 1550°F, not just a marketing claim, with a separate ETL water-verification for digital media like CDs and USB drives. A lifetime after-fire replacement guarantee backs the fire rating directly.\n\n197 cu ft usable interior it suits documents and small valuables, not bulk storage.",
     "specs": [
       "UL 1/2hr at 1550°F, ETL digital media verified",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WUsrhDxML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MV7MYRM",
     "description": "A flush-mounted lid design distinguishes this from SentrySafe's other small chests, sealing tighter against both fire and water intrusion. It's classified to protect documents, valuables, and digital media like CDs, DVDs, hard drives, and memory sticks together.\n\nThe privacy key lock and carrying handle keep this in the same portable-chest category as SentrySafe's other small units, and the dark gray finish is a genuine color alternative to the brand's more common black.",
     "specs": [
       "0.28 cu ft, flush-mounted lid design",

@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41dRSelt6aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G19ZF99R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G19ZF99R",
     "description": "A powerful Ryzen 9 8945HS processor paired with 32GB fast DDR5 RAM, appropriate for buyers wanting strong performance across heavy multitasking and even light gaming.\n\nPowerful Ryzen 9 processor matches the 32GB RAM tier's demanding use case. On price, it's actually priced above BOSGAME P6 Ryzen 9 6900HX Mini PC, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Check sustained-load thermal reports for extended demanding sessions.",
     "specs": [
       "AMD Ryzen 9 8945HS",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51wdKUl+ERL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPC1J2L3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPC1J2L3",
     "description": "Included as a strong reference point at 24GB fast 4800MT/s RAM, close to the 32GB tier while offering a more moderate price than the top pick.\n\nOn the other side, Check sustained-load thermal reports for extended demanding sessions.",
     "specs": [
       "AMD Ryzen 9 6900HX",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ydc8fgeIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLJQW1RD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLJQW1RD",
     "description": "A well-balanced Ryzen 7640HS processor with 32GB DDR5 RAM at a more moderate price than the top pick, appropriate for buyers wanting genuine 32GB capacity with gaming capability alongside productivity.\n\nOn the other side, Mid-range price relative to the most budget-focused picks.",
     "specs": [
       "AMD Ryzen 7640HS",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mRy1hD2yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D",
     "description": "The most low-cost genuine 32GB RAM configuration in this guide, appropriate for buyers wanting the memory headroom without the premium processor pricing.\n\nThe real tradeoff against that pick: Smaller SSD than some alternatives in this guide.\n\nOn the other side, Less powerful processor than the Ryzen 9 top pick.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/418Qzuae+0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSPB26NK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSPB26NK",
     "description": "Explicitly positioned for business bulk orders, a capable Ryzen 7 8745HS processor appropriate for professional multitasking needs.\n\nOn the other side, Check sustained-load thermal reports for extended demanding sessions.",
     "specs": [
       "AMD Ryzen 7 8745HS",

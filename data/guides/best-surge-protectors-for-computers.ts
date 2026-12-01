@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "12 outlets and 2700 joules, genuine capacity for a full computer setup with a PC, monitor, external drives, and networking equipment sharing the same joule budget. \\n\\nThis protects against external electrical events, not internal PC hardware failure, a separate scope buyers sometimes conflate.\n\nOn the other side, No Ethernet/coax pass-through surge protection.",
     "specs": [
       "12 outlets, 4 USB ports",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 2,666 Amazon ratings",
     "reviews": "2,666 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eRaMa6u1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F",
     "description": "4800 joules, the highest rating in this guide, real headroom for a workstation with a PC, multiple monitors, and networking gear all sharing the same protection budget. \\n\\NA high-value GPU or workstation PC represents concentrated risk, this higher joule rating gives more cumulative capacity before meaningful depletion.\n\nSet against the Power Strip, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.",
     "specs": [
       "12 outlets, 4800 joules",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 67,972 Amazon ratings",
     "reviews": "67,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41w1NL7yU4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092J8LPWR",
     "description": "\\n\\nAppropriate for a single PC and monitor rather than a full workstation with many peripherals sharing the joule budget.\n\nRelative to the Surge Protector Power Strip 4800J, this pick leans toward a different priority, whether that's a lower price, more outlets, or a form factor suited to a different install situation.\n\nOn the other side, Lower joule rating for a single PC and monitor only.",
     "specs": [
       "1080 joules surge protection",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,281 Amazon ratings",
     "reviews": "3,281 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415tn9cXV7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH",
     "description": "Explicitly marketed for computer and laptop use, UL listed with 3,780 joules from an established brand, real build-quality confidence for protecting valuable computer equipment. \\n\\nVerify any connected-equipment warranty's payout cap against the realistic replacement cost of your specific computer setup before relying on it.\n\nCompared with the HANYCONY Surge Protector Power Strip above, this pick trades some of that pick's proven track record for a different balance of price and joule rating, worth weighing against your own equipment.\n\nOn the other side, Higher price reflecting the established brand.",
     "specs": [
       "12 outlets, 3780 joules",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 44,144 Amazon ratings",
     "reviews": "44,144 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41J41Z-k38L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09F2XPJ47",
     "description": "8 outlets and 4 USB ports at 2700 joules, genuine surge protection with charging capability for phones and tablets alongside your computer setup. \\n\\nRemember this doesn't address internal PC hardware faults, only external electrical events like grid fluctuations.\n\nSet against the Belkin 12, the tradeoff here comes down to price versus disclosed joule rating and outlet count, not a straightforward upgrade or downgrade either way.\n\nOn the other side, No Ethernet/coax pass-through protection.",
     "specs": [
       "8 outlets, 4 USB ports, flat plug",

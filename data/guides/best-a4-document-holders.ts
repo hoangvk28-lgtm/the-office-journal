@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/314f0+ujGNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07G9559NB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07G9559NB",
     "description": "VANRA 5 Pieces A4 Envelopes Folders for Paperwork Plastic Wallets Document is our overall pick in this lineup. The a4 file folder organiser is well suited to daily filing and storing important documents. 5-Pack of letter-size file jackets help manage forms, records, and other important documents.\n\nSet next to Enyuwlcm PU Leather A4 File Folder Document Holder Waterproof Portfolio, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "60-Sheet capacity",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+TN1TNltL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FC4BGDR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FC4BGDR",
     "description": "Enyuwlcm PU Leather A4 File Folder Document Holder Waterproof Portfolio is a strong alternative worth comparing directly against the top pick. This leather envelope folder surface made by PU leather which waterproof and easy to take in hand or in your backpack. 78inch expanding width which suitable for a4 paper, letter size file.\n\nVANRA 5 Pieces A4 Envelopes Folders for Paperwork Plastic Wallets Document is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Stylish and attractive",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/515PaQrWOhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNKHZG41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNKHZG41",
     "description": "ENGPOW Accordion File Organizer is a strong alternative worth comparing directly against the top pick. A safe enough folder to keep your files. Design with a strong grab handle for carrying everything you needed easily.\n\nSet next to VANRA 5 Pieces A4 Envelopes Folders for Paperwork Plastic Wallets Document, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "High-quality materials",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Jb-uKn+IS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ZC7F3QK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ZC7F3QK",
     "description": "6 Pack Clear Document Folders Plastic Envelopes is a strong alternative worth comparing directly against the top pick. 25 inches well suited to us letter/a4 size paper and other small items storage. 6 Assorted colors: transparent blue, green, yellow, purple, pink and red.\n\nAgainst VANRA 5 Pieces A4 Envelopes Folders for Paperwork Plastic Wallets Document, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Durable pp material plastic envelope folder",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410Pb5ifSiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BYLRKHZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BYLRKHZ",
     "description": "Sooez 10 Pack Plastic Envelopes File Folders is a strong alternative worth comparing directly against the top pick. Our plastic pouch is portable to keep your items organized and help you sort the clutter, the envelopes bags can be used at school, home, work, office, travel, and business trip. It’s easy to organize and distinguish your paper with 100% clear file folders.\n\nWeighing this against VANRA 5 Pieces A4 Envelopes Folders for Paperwork Plastic Wallets Document, find documents in 1 second via clear cover & label pocket ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Easy storage",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Wma4Yw++L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FC3B4MZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FC3B4MZ",
     "description": "Enyuwlcm PU Leather A4 File Folder Document Holder Waterproof Portfolio is a strong alternative worth comparing directly against the top pick. This leather envelope folder surface made by PU leather which waterproof and easy to take in hand or in your backpack. 78inch expanding width which suitable for a4 paper, letter size file.\n\nVANRA 5 Pieces A4 Envelopes Folders for Paperwork Plastic Wallets Document is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Stylish and attractive",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-T27bZ0cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZNZ83YN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZNZ83YN",
     "description": "VANRA File Folder Document Holder Organizer Waterproof Portfolio Leather Folder is a strong alternative worth comparing directly against the top pick. The waterproof document holder is made of soft, nice-textured PU leather with meticulous sewing. The portfolio file folders are capable of holding nearly 100 sheets of a4 size or letter size paper.\n\nAgainst VANRA 5 Pieces A4 Envelopes Folders for Paperwork Plastic Wallets Document, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "High quality",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wbmOtAjWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN6G2DJ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN6G2DJ6",
     "description": "LonlyEagle 6 Pcs Clear A4 File Portable Project Case is the priciest pick in this lineup. 8inches documen storage boxes, the quantity is sufficient to meet your daily use. Made of pp plastic material, the transparent box is sturdy and strong, with a certain thickness, not easy to break or deform by collisions, such as falling to the ground, suitable for long term use.\n\nHeld up against VANRA 5 Pieces A4 Envelopes Folders for Paperwork Plastic Wallets Document, both cover the basics equally well, what actually separates them is your documents can stay well organized and be easily found with our file cases.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Package contents",

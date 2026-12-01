@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416ojTtXYiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBPBJK1V",
     "description": "Osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher is the top pick in this comparison. The osee gostream deck video switcher comes with 4 HDMI inputs and 2 HDMI outputs, allowing you to connect four different media sources and two displays for multiview and monitoring. The osee gostream deck video switcher features various audio control buttons and adjustable knobs.\n\nThis live streaming video switcher can simultaneously stream to 3 platforms like youtube, facebook, zoom, or any RTMP server via the ethernet port, a detail worth checking closely before choosing between this and Tenveo 4K60FPS HDMI Video Switcher Mixer.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Rich connection ports",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513c1YvwDxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH2BKWQ3",
     "description": "Tenveo 4K60FPS HDMI Video Switcher Mixer is a strong alternative worth comparing directly against the top pick. Tenveo pc500 - a professional live streaming video mixer switcher, integrates video encoding, multi-channel switching, ptz/NDI camera control, multi-camera live streaming, real-time monitoring and USB recording. Tenveo pc500 supports 4ch flexible inputs - video input: 4*HDMI inputs(2*HDMI with 4k60fps), 4*SDI inputs, 1*USB input(pgm recording/video playback/file loading/uvc input, NDI.\n\n0 type-c)and ip streaming which are srt, RTMP, rtsp and NDI is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "𝐓𝐞𝐧𝐯𝐞𝐨 𝐌𝐮𝐥𝐭𝐢-𝐅𝐮𝐧𝐜𝐭𝐢𝐨𝐧 𝐕𝐢𝐝𝐞𝐨 𝐌𝐢𝐱𝐞𝐫 𝐒𝐰𝐢𝐭𝐜𝐡𝐞𝐫",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L0oxWlE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH3JGP9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH3JGP9K",
     "description": "RGBlink Mini-pro Video Switcher with 4X 4K HDMI Inputs is a strong alternative worth comparing directly against the top pick. Stream 6-picture preview or program from 4x 4K HDMI inputs and dual HDMI outputs in 1080p. Volunteer-friendly interface - designed for ease-of-use, especially for single-operator live streaming setsup.\n\nSide by side with osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher, the real difference worth noting is effortless ptz control switcher- control movement, focus and zoom without extra crew.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Church live streaming ready, rgblink mini-pro video",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51EcHckZSbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVYK4GC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVYK4GC9",
     "description": "5-Inch LCD is a strong alternative worth comparing directly against the top pick. Monitor all four HDMI inputs, program, preview, resolution status, and audio levels directly on the integrated screen. Connect and switch between up to four HDMI video sources with 30 adjustable transition effects, including mix and dip.\n\nHeld up against osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher, both cover the basics equally well, what actually separates them is control up to four compatible ptz cameras through visca over ip, with four position presets available for each camera.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Monitor all four HDMI inputs, program, preview",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bMCiM-aUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086R79PBC",
     "description": "Blackmagic Design ATEM Mini Pro HDMI Live Stream Switcher is a strong alternative worth comparing directly against the top pick. Includes 4-camera multiview; cut, mix, dip, wipe, and dve transitions; luma, linear, chroma, and pattern upstream keys; downstream keyer; and a built-in 6-input, 2-channel audio mixer. Multicamera live streaming to the internet or broadcast applications.\n\n5mm stereo analog audio; 1 x rj45 ethernet.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Feature rich",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+toEHVmmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08LD65DC7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08LD65DC7",
     "description": "RGBlink Mini Video Mixer Switcher with 4 x HDMI Inputs 2K Input/Output Real is the most affordable pick here that still clears the capability floor for this category. Elevate your live production - the rgblink mini is more than just a video switcher. Solo streaming simplified - designed with simplicity in mind, the mini packs a punch for solo streamers.\n\n0 output of rgblink mini connects to any computer and is identified as a webcam, so it can work for all streaming software of social media platforms!.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Elevate your live production - the rgblink",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417oNGbLD1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBP925KT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBP925KT",
     "description": "Osee GoStream Deck Pro 4-Ch HDMI Live Streaming Video Mixer Switcher is a strong alternative worth comparing directly against the top pick. Record high-bitrate mp4 video directly to a sd card while outputting via USB to streaming software such as obs, zoom, or teams. Built-in hardware encoder allows live streaming via ethernet to up to 3 platforms simultaneously without requiring an external computer.\n\nHeld up against osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher, both cover the basics equally well, what actually separates them is connect up to 4 HDMI sources plus an extra USB camera input to seamlessly mix cameras, laptops, and webcams.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Sd card recording & USB streaming",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ojzbvXqAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F28ZL6F2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F28ZL6F2",
     "description": "Osee GoStream Duet 8 ISO Live Streaming Video Switcher is the priciest pick in this lineup. Features 4x 4K-HDMI and 4x SDI physical inputs, allowing you to seamlessly mix various professional cameras and sources without external converters or adapters. Records clean individual feeds from all 8 input channels independently to external ssds or sd cards, providing exceptional workflow flexibility and reliable post-production recovery.\n\nSet next to osee GoStream Deck HDMI Pro Live Streaming Multi Camera Video Mixer Switcher, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Features 4x 4K-HDMI and 4x SDI physical",

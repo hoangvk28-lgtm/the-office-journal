@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vGyUPsb6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVR3C92S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVR3C92S",
     "description": "This extender's listing specifically states it requires no local power, drawing all operation directly from the upstream PoE source through a single network cable, and provides PoE power to up to three separate devices from that one input. Its VLAN isolation on all four ports prevents data leakage between connected devices, a genuine network security feature at this price point.\n\nCompared to the LINOVISION and passthrough switch picks below, this one's 3-level cascade support reaching up to 1312ft total distance gives it the longest documented total extension range in this comparison while still requiring zero local power at any point in the chain.\n\nBest for buyers who want to power three separate devices with VLAN isolation, all drawing from one upstream PoE source.",
     "specs": [
       "No local power required, draws from upstream PoE only",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21eQsnFb-XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMK1TTS3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMK1TTS3",
     "description": "This extender's listing specifically states an IP53 metal enclosure with a wide operating temperature range of -22F to 149F, designed for harsh environments while still requiring no local power connection. 09-inch size fits into wall-mount brackets, junction boxes, and other outdoor waterproof enclosures for flexible installation.\n\nCompared to the YuanLey pick above, this one's specifically stated 4kV surge protection and enhanced metal casing with heat dissipation give it a more industrial-grade build quality aimed at DIN-rail mounted installations in demanding settings.\n\nBest for buyers who need no local power in a harsh or industrial-grade installation environment.",
     "specs": [
       "No local power required, IP53 metal enclosure",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eMZ6-UhWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRB3THFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRB3THFS",
     "description": "3bt input into one dedicated 60W output port and three standard 30W output ports. Its VLAN mode, controlled by a dipswitch, isolates output ports 2 through 5 from each other for improved network security.\n\nCompared to the YuanLey and LINOVISION picks above, this one's lowest price in this comparison and dedicated 60W output port together deliver genuine value for buyers needing to power one higher-wattage device alongside standard ones, all without local power.\n\nBest for buyers who want the lowest price with a dedicated high-power port and zero local power requirement.",
     "specs": [
       "No local power required, 90W input to 4 outputs",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31M4KL1mDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWMSPLLF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWMSPLLF",
     "description": "This switch's listing specifically states it's powered by the PoE network with no AC power supply required, offering a Gigabit-speed 1 in 3 out configuration where connected devices show LED port status without any configuration needed. Its 3-level cascading support extends PoE coverage at low cost across multiple hops, all without a single local power connection anywhere in the chain.\n\nCompared to the 100Mbps PoE Passthrough Switch pick above, this one maintains full Gigabit speed across its ports, better suited for higher-bandwidth devices like modern 4K IP cameras that benefit from more than 100Mbps throughput.\n\nBest for buyers who want Gigabit speed passthrough extension with zero local power at any point in an outdoor installation.",
     "specs": [
       "No local power required, Gigabit 1000Mbps rate",

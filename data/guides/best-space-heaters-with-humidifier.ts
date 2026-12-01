@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410G1E5f0kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZJBPC4X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZJBPC4X",
     "description": "Space Heaters for Indoor Use is the strongest all-around choice here. Delivers instant warmth in 2 seconds thanks to the 2 times enlarged ptc elements, this space heater quickly raises the temperature meeting daily low-power energy-saving needs. This space heater provides 3 heat levels, 1500w or 750w and one cool air fan, allowing you to adjust the temperature.\n\nINFRARED HEATER DR-998, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Delivers instant warmth in 2 seconds thanks to the 2 times",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41g5-WVEPoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0775PZDXM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0775PZDXM",
     "description": "INFRARED HEATER DR-998 is a strong alternative worth comparing directly against the top pick. Experience 60% more warmth than standard 1500w heaters. This unit replaces separate appliances.\n\nSpace Heaters for Indoor Use is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Experience 60% more warmth than standard 1500w heaters",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oqF1aNwCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1V2TF3W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1V2TF3W",
     "description": "MOMOKOVA 4 in 1 Tower Fan and Heater Combo with Humidification is a strong alternative worth comparing directly against the top pick. This 4-in-1 tower fan and heater combo integrates cooling, heating, humidification, and fan for complete year-round climate control. This 1800w space heater features a ptc heating module that delivers warmth in just 2 seconds.\n\nNight operates below 25db with 12-hour timer scheduling for zero sleep disruption, which is the main thing that distinguishes this pick from Space Heaters for Indoor Use.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "All-season climate mastery",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415CgRsIUoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HWQTJ7K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HWQTJ7K",
     "description": "Black+Decker Portable Electric Heater with Humidifier Function is a strong alternative worth comparing directly against the top pick. Unlike traditional heaters, geek heat heater designs with humidifier function, let you get warmth without drying. With the ptc ceramic heating technology, this space heater only takes 3s to heat up the surrounding cold air, providing you an instant warmth.\n\nSpace Heaters for Indoor Use is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Unlike traditional heaters",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dlorBerNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHL15VFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHL15VFC",
     "description": "Space Heater, Space Heaters for Indoor Use with Humidifier/Sensor/ECO/3D Flame is the best-value option in this roundup, priced lowest without a real capability gap. Experience unique comfort as our space heater indoor not only provides soothing warmth but also features a built-in humidification function. Transform your surroundings with the mesmerizing 3D flame lighting effect.\n\nElevate your comfort level with human body sensing technology, which is the main thing that distinguishes this pick from Space Heaters for Indoor Use.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Enhanced comfort with humidification",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rlCrrT2uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DH8PZHPK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DH8PZHPK",
     "description": "DREO Tower Fan and Heater Combo is the premium option here, positioned above the rest on price. 5 ̊f precision thanks to Dreo's advanced eco mode. Powered by turbosilent aerodynamic design, this fan for bedroom brings warm air at an unhearable 25db, making this tower fan ideal for spaces that need warmth and silence like offices or for a good night sleep at home.\n\nSpace Heaters for Indoor Use is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Wind speeds faster than ever",

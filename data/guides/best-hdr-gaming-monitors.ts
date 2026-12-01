@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51zGGd8kQyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWR5JVDM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWR5JVDM",
     "description": "SANSUI 32-Inch Curved Gaming Monitor WQHD 2560 x 1440 180Hz Curved 1500R is the top pick in this comparison. 32 Inch curved 1500r wqhd (2560 x 1440) @ 180hz fast va ultrawide gaming monitor. 5°~15°(+/-2°) / Yes丨vesa compatible (100 x 100mm).\n\n5m), adapter*1, power cord*1 (1m), user manual.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32 Inch curved 1500r wqhd (2560 x 1440) @ 180hz fast va ultrawide gaming monitor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LnKZhJNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD7GPXFH",
     "description": "SANSUI 32 Inch Curved 240Hz Gaming Monitor High Refresh Rate is a strong alternative worth comparing directly against the top pick. 32 Inch curved 1500r gaming monitor, 240hz high refresh rate for gameplay. 240Hz refresh rate, full HD 1920*1080p resolution, 1ms mprt response time, built-in freesync technology, anti-flicker, low blue light.\n\n4 up to 240hz, earphone jack, no speakers built-in ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "32 Inch curved 1500r gaming monitor",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510Ev1TEgNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRQK9XMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRQK9XMF",
     "description": "SANSUI 24 Inch Curved 240Hz Gaming Monitor FHD 1080P is a strong alternative worth comparing directly against the top pick. 24 Inch 240hz 1500r curved fhd 1080p gaming monitor for game and entertainment. Up to 240hz refresh rate, 1500r curved panel, freesync, mprt 1ms response time, black level adjustment (shadow booster), game modes preset, crosshair.\n\nSet next to SANSUI 32-Inch Curved Gaming Monitor WQHD 2560 x 1440 180Hz Curved 1500R, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "24 Inch 240hz 1500r curved fhd 1080p gaming monitor for game and entertainment",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bJWmY458L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9T613DL",
     "description": "SANSUI 24 Inch Curved 160Hz Gaming Monitor, 1500R Curved Gaming Monitor is the most affordable pick here that still clears the capability floor for this category. 24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer. Up to 160hz refresh rate, mprt 1ms response time, freesync compatibility.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "24 Inch 1500r curved gaming monitor 160hz fhd fast va display for gamer",
@@ -329,7 +329,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b7IGf2CkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGRKQ494",
     "description": "Dell 27 240Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5ms response time provide crisp visuals and fluid movement with less input lag. Freesync premium and HDMI vrr eliminate tearing for smooth, responsive PC and console gameplay.\n\n5ms response with excellent color accuracy across wide ips viewing angles is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Smooth motion",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Ywcy6aXRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D685N3NV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D685N3NV",
     "description": "3ms HDR is a strong alternative worth comparing directly against the top pick. 3ms response time, delivering unparalleled smoothness and precision. The 1500r curvature provides a more engaging and immersive viewing experience, well suited to gaming and multimedia.\n\nAgainst SANSUI 32-Inch Curved Gaming Monitor WQHD 2560 x 1440 180Hz Curved 1500R, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Experience gaming at a new level with a 280hz refresh rate and 0.3ms response time",

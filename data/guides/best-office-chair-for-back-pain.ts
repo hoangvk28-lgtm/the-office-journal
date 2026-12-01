@@ -34,7 +34,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/718ihNc4u-L._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGZB6VZM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGZB6VZM",
     "description": "The CLOUVOU is our starting point for most readers because it combines three things usually split across price tiers: a flexible S-curve lumbar support, 4D armrests and a stated three-year warranty.\n\nThe lumbar is designed to flex with the curve of your back rather than sit at a fixed point, which may suit people who find rigid lumbar pads uncomfortable. A suspended mesh back and an adjustable headrest round out the upper-body support, and the 17- to 21-inch seat range fits many people at a standard desk.\n\nWhat it lacks is seat-depth adjustment, which the SIHOO Doro C300 and the Steelcase chairs offer. If you are shorter or taller than average and struggle to sit back against the lumbar, that may matter more than the extra armrest adjustment.",
     "specs": [
       "Seat height: 17–21\"",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/81hBoyFz5pL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVGZW415?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVGZW415",
     "description": "The QLTPLUS is the pick for people who find mesh too firm or too thin: its seat and back use high-density foam rather than a suspended mesh.\n\nThick foam may feel more supportive to people who dislike sinking into a thin seat, and this is the only chair here built around padding rather than mesh. It also has adjustable lumbar support, padded armrests, tilt and a stated three-year warranty, at about half the price of the CLOUVOU.\n\nThe trade-offs are heat and height. Foam holds warmth more than mesh, and the seat tops out at 20.5 inches, which may be low for taller users at a standard desk.",
     "specs": [
       "Seat height: 16.5–20.5\"",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/61Aeun7rdDL._AC_SL1000_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B006H1QYBA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B006H1QYBA",
     "description": "The Leap V2 is the premium choice here for fine-tuning lower-back support: you can adjust how firmly the lower back pushes, not just where it sits.\n\nSteelcase describes a \"natural glide\" system in which the seat moves forward as you recline, intended to keep your back in contact with the backrest instead of sliding you into a slump. Add upper-back force control, height-adjustable arms, seat-edge adjustment and a 12-year warranty, and it is the most adjustable back-support package in this guide.\n\nIt is also one of the two most expensive chairs here and has no headrest. At close to three times the price of the Steelcase Series 1, it makes sense mainly if firmness control and recline behavior are the specific things your current chair gets wrong.",
     "specs": [
       "Lumbar: adjustable lower-back firmness",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71elzuc7cBL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078HG8HWF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078HG8HWF",
     "description": "The Series 1 is the most affordable way into a 12-year warranty in this guide, and it adds seat-depth adjustment, which several cheaper chairs here lack.\n\nSteelcase's LiveBack backrest is designed to flex as you move rather than lock into one position. Seat-depth adjustment lets you slide the seat so you can sit back against the backrest without the front edge pressing behind your knees, useful for shorter and taller users alike. Its 15.5- to 20.5-inch seat range runs lower than most chairs here.\n\nThe limits are price relative to the mid-range picks and fewer headline features: no headrest, and a simpler back system than the Leap V2. Armrests are optional, so check which version a listing includes.",
     "specs": [
       "Seat height: 15.5–20.5\"",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71TDHouvP9L._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016OIF2JU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016OIF2JU",
     "description": "The Gesture earns its place for a specific kind of work: its arms rotate through 360 degrees and are designed to support you while using tablets, phones and laptops in positions a standard desk chair doesn't anticipate.\n\nIf you spend part of the day reaching for devices or working in unusual positions, arm support that follows you may help keep your upper body settled. Beyond the arms, it has Steelcase's 3D LiveBack backrest, seat depth and height adjustment, a tilt limiter and a 12-year warranty.\n\nFor a single-screen desk setup, much of that is more product than you need. It is the most expensive chair here, and for pure lower-back adjustment the Leap V2 offers firmness control at a slightly lower price.",
     "specs": [
       "Back: 3D LiveBack",
@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71M28wdmSpL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3T865C2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3T865C2",
     "description": "The Doro C300 is the chair for people who don't want to keep adjusting lumbar settings: SIHOO describes its backrest as auto-following, moving with posture shifts rather than being set by hand.\n\nHow closely that follows any individual back isn't something the specifications quantify, so treat it as design intent. What is clearly documented is seat-depth adjustment, uncommon at this price and the main reason to choose it over the CLOUVOU, plus a suspended mesh back and a 17.7- to 21.7-inch seat range that suits average to taller users.\n\nIts warranty is three years, like the mid-range chairs, rather than the Steelcase chairs' 12.",
     "specs": [
       "Seat height: 17.7–21.7\"",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/81atIP72gxL._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BG1H99FB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BG1H99FB",
     "description": "The FelixKing is the least expensive chair here with the basics we would look for in a back-conscious chair: adjustable lumbar support, a high mesh back and a headrest.\n\nThat combination covers the essentials at roughly the price of a basic task chair. The 17- to 21-inch seat range fits many people at a standard desk, and the armrests and tilt adjust.\n\nWhat you give up compared with the mid-range picks is refinement and documentation: no seat-depth adjustment, no stated warranty and less detail on how the armrests and lumbar adjust. The listing also describes the lumbar as both adjustable and a fixed pad, so check the product details before relying on it.",
     "specs": [
       "Seat height: 17–21\"",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "Verified ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/71uQhhZAx+L._AC_SL1500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0147WIC7E?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0147WIC7E",
     "description": "The BestOffice is here as a stopgap rather than a recommendation for back support: it is the cheapest way to replace a chair that has no lumbar support at all.\n\nIts lumbar support is a cushion rather than an adjustable mechanism, tilt is basic, and there is no headrest. What it does offer is a mesh back, adjustable armrests, a stated 250 lb capacity and a low 15.7-inch minimum seat height that may suit shorter users.\n\nIf back support is the reason you are shopping, the FelixKing's adjustable lumbar is a meaningful step up for about three times the price.",
     "specs": [
       "Seat height: 15.7–19.3\"",

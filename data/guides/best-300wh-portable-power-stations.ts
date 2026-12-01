@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Ey75o-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6",
     "description": "5 lbs, this is documented 17% lighter than the industry average for its class, with an integrated handle built for long hikes. Six devices connect at once across 2 AC outlets, a 100W USB-C PD port, 2 USB-A ports, and a 120W car port, with 300W rated output and 600W peak surge.\n\nPremium LiFePO4 chemistry delivers over 4000 charge cycles before dropping to 70% capacity, a documented 11-plus year service life. 5 hours, flexible for different outdoor setups.",
     "specs": [
       "292Wh, 300W (600W surge), 7.5 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lUtZAkajL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CXN4TZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CXN4TZR",
     "description": "This 256Wh LiFePO4 station delivers 300W continuous power with a 600W peak surge through pure sine wave output, safe for laptops, mini fridges, CPAP machines, and drones. Six output ports include an AC outlet, dual DC5521 ports, a car cigarette lighter port, an 18W USB-A, and a 60W USB-C PD.\n\n3000 charge-discharge cycles document nearly a decade of regular use, backed by 6-layer BMS protection and pass-through charging that lets you charge the station and devices simultaneously. 5 hours, with a built-in MPPT controller optimizing solar efficiency and a 3-level LED light with SOS mode for emergencies.",
     "specs": [
       "256Wh, 300W (600W surge), 6.4 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YTEqBbTsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F42HLLSC",
     "description": "4 lbs, this is built for grab-and-go storm prep, delivering a full 600W continuous output, twice the typical output for entry-level stations this size, with Power Lifting Mode pushing to 1500W for serious loads.\n\nEight charging modes include 380W fast wall charging (0-80% in 45 minutes, full in 70 minutes battery-safe), plus solar and car charging options. The 10ms ultra-fast UPS switch protects CPAP machines, laptops, and routers specifically during winter storms and blackouts.",
     "specs": [
       "288Wh, 600W (1500W Power Lifting)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41poUu4jdBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQQKSQ3H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQQKSQ3H",
     "description": "This 280Wh station delivers 300W max output (AC outlet) through multiple charging ports: dual AC outlets, a DC port, three 5V/3A USB ports, and a QC USB port, with an LED flashlight offering reading and SOS modes. At about 5 lbs with a handle, it's easy to fit in a car for indoor or outdoor use.\n\nThree charging methods (home AC outlet, DC5521 13V-23V solar panels sold separately, or 12V car charging cable) work with a built-in MPPT controller, and the listing specifically warns that devices over 300W, especially heat-prone appliances, can damage the unit. Built-in BMS covers short-circuit, over-current, over-voltage, and overload protection, with a 12-month customer support commitment and a specific recommendation to recharge at least every half-month if idle.",
     "specs": [
       "280Wh, 300W max, ~5 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gapbcAKVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJD7LCY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJD7LCY4",
     "description": "5 lb frame, built as an emergency, outdoor, and camping backup battery. Eight output ports let multiple devices charge at once, with dual 110V pure sine wave AC outlets keeping the unit quieter, more efficient, and more stable while protecting sensitive electronics like laptops.\n\nTwo regulated DC outputs (12V/24V) provide stable power for DC appliances like mini-fridges or car vacuums. Three charging methods (compatible 12-25V solar panel not included, wall outlet, or 12V car socket) reach 80% in 2 hours at maximum 65W speed, backed by a battery management system with voltage and temperature control supporting over 1000 charge cycles.",
     "specs": [
       "296Wh, 300W, ETL certified, 6.5 lbs",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51N0Qi-dPkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHFM3V8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHFM3V8Q",
     "description": "5% conversion efficiency, better than polycrystalline panels in low light. Two 300W AC outlets plus a DC port, three USB ports, and a quick-charge USB port cover most camping devices, with a built-in flashlight offering reading and SOS modes.\n\nThe listing is direct that devices over 300W, especially heat-producing ones like coffee makers or hair dryers, can damage the unit. Built-in BMS covers short-circuit, over-current, over-voltage, and overload protection, with an automatic cooling fan. The listing specifically recommends keeping the battery between 60-80% rather than running it down fully.",
     "specs": [
       "Includes 60W solar panel, 20.5% efficiency",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XRGe6hDfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCJX9D71?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCJX9D71",
     "description": "A genuine 100W PD USB-C input recharges this to 80% in about 2 hours, and the same port doubles as both input and output for MacBooks, Dell XPS laptops, or high-end drones. 4 lbs, an advanced LiFePO4 battery engineered for over 3000 cycles delivers a documented lifespan 6 times longer than conventional batteries.\n\nSeven output ports charge 7 devices simultaneously including 2 AC outputs, the 100W USB-C, 3 USB-A, and a DC port, covering smartphones, speakers, cameras, camping lights, drones, and CPAP machines all at once. 5 hours, solar panel, car outlet compatible with 12V/24V vehicles, or the 100W USB-C input) give genuine flexibility, with a built-in 3-mode LED light adding steady, strobe, and SOS illumination.",
     "specs": [
       "230Wh, 300W, 7.4 lbs",

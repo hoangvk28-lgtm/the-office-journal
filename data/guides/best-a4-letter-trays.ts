@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416gIoISqVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT16Y1D4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT16Y1D4",
     "description": "ShineMe Plastic Paper Trays for Classroom is the strongest all-around choice here. 6in which suit for standard a4 papers to lay flat without curling. You will receive 6 pack plastic book bins in different colors for better identification.\n\nRHCSZ PU Leather Letter Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "A4 paper lay flat size",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312pCZSbQ-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG87NW1W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG87NW1W",
     "description": "RHCSZ PU Leather Letter Tray is a strong alternative worth comparing directly against the top pick. The document tray is made of high-quality artificial faux leather and lined with high-quality flannel, internal structure is mdf, sturdy and anti-slip, easy to care.\n\nShineMe Plastic Paper Trays for Classroom covers similar ground, though focus on solid leather office furniture and home organizer for 20 years is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Suitable size",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dzUaCx0oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3YTQNHW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3YTQNHW",
     "description": "RHONZHAO Stackable Letter Tray is a strong alternative worth comparing directly against the top pick. The paper tray adopts a simple and fashionable shape, without adding any decorative elements, giving a simple and sophisticated aesthetic, well suited to your workplace without being monotonous. Every tray is free-standing and stackable.\n\nSet next to ShineMe Plastic Paper Trays for Classroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Superb quality",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51t8rxDP+rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KBZCBP3",
     "description": "Letter Tray Paper Organizer 5-Tier Desk Organizer File Organizer Paper Holder is a strong alternative worth comparing directly against the top pick. The 5 tier letter tray with handle pull out trays of well-thought out dimensions that will keep the stuff you need organized, at hand. Contemporary and elegant mesh construction with powder coat finish will blend in with any décor.\n\nShineMe Plastic Paper Trays for Classroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "5 tier letter tray with handle pull out trays",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21H+yJ-6gPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM2CL364?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM2CL364",
     "description": "RHONZHAO Letter-Size Tray is a strong alternative worth comparing directly against the top pick. The paper tray adopts a simple and fashionable shape, without adding any decorative elements, giving a simple and sophisticated aesthetic, well suited to your workplace without being monotonous. Every tray is free-standing and stackable.\n\nShineMe Plastic Paper Trays for Classroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Superb quality",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31N2JfefEQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH81NV24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH81NV24",
     "description": "Letter Tray, Desk Organizer Tray, A4 Plastic Paper Tray Organizer for Desk is a strong alternative worth comparing directly against the top pick. Made of thickened ABS material, the paper organizer tray is sturdy and durable with excellent load-bearing capacity, which definitely will last a long time use for you. Our black desk organizer adopts a simple but classic design.\n\nShineMe Plastic Paper Trays for Classroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Heavy duty plastic letter tray",

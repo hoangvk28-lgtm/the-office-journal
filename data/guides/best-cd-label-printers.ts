@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xq-tRk12L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF6B4F29?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF6B4F29",
     "description": "16 Count Printable CD Labels for Inkjet & Laser Printers, Matte White CD Disc is our overall pick in this lineup. Easily create professional-looking disc labels for music mixes, backups, events, and more. Designed for consistent performance with both inkjet and laser printers.\n\nThe gap between this and Avery Printable Full-Face CD Labels isn't in the essentials, it shows up in proudly made and sourced in the usa.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Easily create professional-looking disc labels for music mixes",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-kJ4NfDJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00062LRNQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00062LRNQ",
     "description": "Avery Printable Full-Face CD Labels is a strong alternative worth comparing directly against the top pick. Well suited to organizing digital photo albums, music collections, or data backups, these full-face printable cd labels offer an extended print area for a clean, professional presentation. Design and apply customizable cd labels and disc labels quickly and easily while achieving professional-grade results when using the easy-to-follow instructions.\n\n16 Count Printable CD Labels for Inkjet & Laser Printers, Matte White CD Disc is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "well suited to organizing digital photo albums",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51u4iYfiDsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00006HO6Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00006HO6Z",
     "description": "Avery® Printable CD Jewel Case Inserts is a strong alternative worth comparing directly against the top pick. Add a polished, cohesive look to your cd collections by creating custom cd case inserts that match your disc and spine labels for seamless branding or organization. Design and print professional-looking cd case inserts with ease using avery design & print, which offers templates, designs, and easy-to-use tools for customizing text, images, and graphics.\n\nAgainst 16 Count Printable CD Labels for Inkjet & Laser Printers, Matte White CD Disc, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Add a polished",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OP+bYiqnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0006HV0HO?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0006HV0HO",
     "description": "Avery® Printable CD Labels is a strong alternative worth comparing directly against the top pick. Well suited to organizing digital photo albums, music collections, or data backups, these printable blank labels offer a clean, professional look for your media's overall presentation. Print clear text and crisp graphics with printable label sheets that are optimized for laser printers to help prevent smearing or smudging.\n\n16 Count Printable CD Labels for Inkjet & Laser Printers, Matte White CD Disc is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "well suited to organizing digital photo albums",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V6a3ZxayL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSWQJRK1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSWQJRK1",
     "description": "Risepekt Waterproof Printable CD Labels for Laser & Inkjet Printer is a strong alternative worth comparing directly against the top pick. 10-Sheet value pack - includes 10 printable us letter sheets with 20 cd labels and 40 spine labels, ideal for organizing cds, dvds, photo archives, music discs, training files, and backup media. Water, oil & scratch resistant - the durable printable surface helps protect your finished cd labels from splashes, fingerprints, oil marks, and everyday scratches for a cleaner long-term appearance.\n\nSet next to 16 Count Printable CD Labels for Inkjet & Laser Printers, Matte White CD Disc, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "10-Sheet value pack - includes 10 printable us letter sheets with 20 cd",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+zXn29K-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00066FHJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00066FHJW",
     "description": "Avery Printable CD Labels is a strong alternative worth comparing directly against the top pick. Cd label design kit refills.\n\nWell suited to creating a professional-looking label, a detail worth checking closely before choosing between this and 16 Count Printable CD Labels for Inkjet & Laser Printers, Matte White CD Disc.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Cd label design kit refills",

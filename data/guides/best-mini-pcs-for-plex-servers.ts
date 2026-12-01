@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "199 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51I+6dQFNyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCH917SW",
     "description": "A well-reviewed build with a large 1TB SSD for media library caching, appropriate for buyers wanting solid all-around Plex server performance.\n\nOn price, it comes in below GMKtec M5 Ultra Gaming Mini PC Ryzen 7 7730U, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Gaming branding suggests this isn't purpose-built for media server use.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "965 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41mRy1hD2yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D",
     "description": "32GB RAM gives genuine headroom for running Plex alongside other services simultaneously, appropriate for buyers wanting a multi-purpose media and general server build.\n\nOn the other side, 512GB SSD may need expansion for a large media library.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "435 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41y2SJA4I2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXSRR796",
     "description": "On the other side, 256GB SSD is modest for a large local media library.",
     "specs": [
       "AMD Ryzen Embedded R2514",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ydc8fgeIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLDC98GC",
     "description": "A genuine HS-class Ryzen 7640HS with stronger sustained processing power, appropriate for buyers running more demanding simultaneous transcoding workloads.\n\nThe real tradeoff against that pick: Verify hardware transcode capability and simultaneous stream counts specifically.\n\nOn the other side, Higher price than the most budget-focused picks.",
     "specs": [
       "AMD Ryzen 7640HS (HS-class)",

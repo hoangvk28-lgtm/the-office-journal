@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MMPTYoYwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6YYW3PB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6YYW3PB",
     "description": "Pimax Crystal Light VR Headset for PC is the top pick in this comparison. 6 million pixels, enjoy the pinnacle of clarity. Display, supporting local dimming and HDR, achieving high contrast and vivid colors.\n\nThe gap between this and Left VR Motion Controllers for Pico 4 All-in-One 3D VR Glasses Virtual Reality isn't in the essentials, it shows up in glass aspheric lens, providing edge-to-edge clarity and reducing distortion.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "2880 X 2880 per eye resolution and 16.6 million pixels",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21nhzaFY4rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMV8PG8J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMV8PG8J",
     "description": "Left VR Motion Controllers for Pico 4 All-in-One 3D VR Glasses Virtual Reality is a strong alternative worth comparing directly against the top pick. Original motion controllers for pico 4 all-in-one 3D vr glasses virtual reality headset left/ right handles for metaverse & stream gaming 100% original brand new controllers are in retail box.\n\nSet next to Pimax Crystal Light VR Headset for PC, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Original motion controllers for pico 4 all-in-one 3D vr"
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319PFtNQZkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQZPFGP",
     "description": "TECKNET VR Headset for Phone with Bluetooth Controller is a strong alternative worth comparing directly against the top pick. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Comes with a responsive bluetooth controller for precise operation.\n\nSet next to Pimax Crystal Light VR Headset for PC, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I2k3NGEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN",
     "description": "TECKNET VR Headset for Phone is the most affordable pick here that still clears the capability floor for this category. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes. Our vr goggles are equipped with blue light protection lenses, which block harmful blue light and can relieve eye fatigue and protect your eyes.\n\nSet next to Pimax Crystal Light VR Headset for PC, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 3D experience",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tUiZCxkjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV1SXXC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV1SXXC2",
     "description": "Pico 4E (Enterprise) VR Headset is a strong alternative worth comparing directly against the top pick.\n\nSet next to Pimax Crystal Light VR Headset for PC, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Pico 4e enterprise"
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31azYI1R-eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2XZC9RY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2XZC9RY",
     "description": "Compatible for PICO 4 Ultra VR Glasses is the premium option here, positioned above the rest on price. Long battery life, fast charging, precise spatial positioning and tracking, easy to control, supports multi map storage function. Faster internet speed, wider bandwidth, lower latency, more stable connection, sufficient immersion, and realistic atmosphere.\n\nSet next to Pimax Crystal Light VR Headset for PC, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Long battery life",

@@ -135,7 +135,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31xK08Bp9kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3QDBPQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3QDBPQH",
     "description": "7 inches, this glass board sits at the larger end of what we're calling small, enough surface for a short list of tasks rather than only a single line.\n\nThe reversible wood stand and black glass finish give it a distinct look, and marker and eraser are included per the listing so it's ready to use immediately.",
     "specs": [
       "9.5\" x 6.7\" glass writing surface",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+-w5AGGrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN",
     "description": "Explicitly labeled small in the listing, this glass board combines a compact writing surface with a keyboard stand and drawer, useful if you want small size plus storage in one unit.\n\nThe exact surface dimensions aren't broken out separately from the overall product size in the listing, so expect a footprint comparable to our other compact glass picks.",
     "specs": [
       "Compact glass writing surface",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/21DN1-VtYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01MFGICQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01MFGICQT",
     "description": "At 9x11 inches, this is actually taller than it is wide, glass, from established brand Quartet, with a removable clip for holding a sheet of paper alongside the writing surface.\n\nThe vertical orientation gives more room for a running list than a wide, short board of similar total area, worth considering if you write in a list format.",
     "specs": [
       "9\" x 11\" glass writing surface",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41aTFk156tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8",
     "description": "Explicitly labeled small in the listing, this glass board with a built-in drawer and keyboard stand is offered in a grey finish as an alternate style to our storage pick above.\n\nFunctionally the same small-plus-storage combination, so choose based on which finish fits your desk's look.",
     "specs": [
       "Compact glass writing surface",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41StKUeQCkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09W5P5C5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09W5P5C5N",
     "description": "At 8x6 inches, this is the smallest board in this guide, and it's the one product here also labeled \"mini\" by its own listing, so it effectively bridges into our separate mini whiteboard guide.\n\nRealistic capacity at this size is a single reminder or short status note rather than a running task list, but the low price and 5 included markers make it an easy low-commitment purchase.",
     "specs": [
       "8\" x 6\" pure glass surface",

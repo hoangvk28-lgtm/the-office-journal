@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a55TE8WML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F933F1G8",
     "description": "Flip-open, tool-free design presses the aluminum lid's thermal pad directly against the SSD for better heat transfer than slide-in enclosures. 2 Gen 2), no SATA support.\n\nReinforced ABS frame with an aluminum alloy top keeps the drive protected while staying slim enough for travel. No drivers or external power needed, works across laptops, desktops, and gaming handhelds.\n\n2 NVMe Enclosure for one main reason. Thermal pad presses directly against the SSD for better cooling than slide-in designs. 2 NVMe Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, 10Gbps ceiling limits it against 40/80Gbps enclosures.",
     "specs": [
       "10Gbps USB 3.2 Gen 2",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XU4Tlu8WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09T97Z7DM",
     "description": "2 Gen 2, with a tool-free buckle design for M/B+M key NVMe SSDs in 2230/2242/2260/2280 sizes up to 8TB. Ships with an extra silicone case for added protection.\n\nBuilt-in short-circuit and over-current protection guards the SSD during transfers. 2 Gen 2 cable, and it does not support SATA NGFF or MSATA drives.\n\n2 Gen 2 cable to hit 10Gbps.",
     "specs": [
       "10Gbps USB 3.2 Gen 2, RTL9210 chip",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RShsEwrxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYLDM23M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYLDM23M",
     "description": "FIDECO says the sandwich design gives the thermal pad better contact with the SSD than slide-in designs, for a cooler running enclosure. Compact pocket-sized profile with a USB-C to USB-C cable plus an attached USB-An adapter, so one cable covers both host types while traveling.\n\nOn the other side, 10Gbps ceiling versus higher-speed competitors.",
     "specs": [
       "10Gbps USB 3.2 Gen 2, sandwich-style design",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vxI9SMEvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCRZ5Z5W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCRZ5Z5W",
     "description": "2 Gen 2 enclosure for M-Key/B+M Key NVMe SSDs in 2230/2242/2260/2280 sizes, with a secure buckle mechanism and premium aluminum housing plus a high-efficiency silicone thermal pad for heat dissipation.\n\nXiaobi is explicit that SSDs with a pre-installed heatsink aren't supported, and instructs removing a protective film before first use. Works across Windows, macOS, and Linux with true plug-and-play, no drivers needed.\n\nThe real tradeoff against that pick: Does not support SSDs with a pre-installed heatsink. 2 lengths in one enclosure.\n\nOn the other side, 10Gbps ceiling versus higher-speed competitors.",
     "specs": [
       "10Gbps USB 3.2 Gen 2",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FFGZjaabL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07MNFH1PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07MNFH1PX",
     "description": "A dual-protocol enclosure for NVMe PCIE and SATA M-Key/B+M SSDs in 2242/2260/2280 sizes, built around the RTL9210B controller for UASP/TRIM support at up to 10Gbps over USB-C, recommended specifically with USB-C Gen 2 or Thunderbolt 3 hosts for full speed.\n\nShips with two thermal pads, both USB-C and USB-A cables, and a screwdriver, plus a blue transfer-status indicator. The aluminum alloy shell handles heat dissipation while keeping the unit slim and portable.\n\nOn the other side, Bus-powered only, no active cooling for sustained heavy loads.",
     "specs": [
       "10Gbps USB-C, RTL9210B chip",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Avn6nzlLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0892BK5L6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0892BK5L6",
     "description": "Aluminum alloy shell with a slim profile efficiently conducts heat away from the SSD, includes 2 thermal pads plus both USB-C and USB-A cables. A blue indicator shows transfer status clearly, bus-powered with no external adapter needed.\n\nOn the other side, No active cooling for sustained heavy workloads.",
     "specs": [
       "10Gbps NVMe / 6Gbps SATA dual protocol",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31HG5+4DY0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9NHZW",
     "description": "Levoit Top Fill Humidifiers for Bedroom is our overall pick in this lineup. Levoit listened to feedback from humidifier customers and upgraded to an easy top-fill design.\n\nThe gap between this and Levoit Humidifiers for Bedroom, Top-Fill Ultrasonic Cool Mist Humidifier isn't in the essentials, it shows up in easily clean the inside of the tank through its big opening.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Fast humidification all night",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Lnkkbyb8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9HBKQ5D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9HBKQ5D",
     "description": "Levoit Humidifiers for Bedroom, Top-Fill Ultrasonic Cool Mist Humidifier is a strong alternative worth comparing directly against the top pick. The classic 160 cool mist humidifier is well suited to sleeping, with noise level as low as 26db and all lights off. Customize the mist output with just one knob and adjust the direction freely with the 360° nozzle.\n\nAgainst Levoit Top Fill Humidifiers for Bedroom, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Fast humidification all night",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411g+83q-LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9PS5DVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9PS5DVW",
     "description": "5L Top Fill Humidifier for Bedroom, 28dB Ultra-Quiet is a strong alternative worth comparing directly against the top pick. Choose from adjustable mist levels to dial in your ideal humidity with high, medium, or low output for personalized comfort in larger spaces. 5l water tank and high quality bpa-free plastic design, this top fill humidifier ensures lasting performance without messy leaks.\n\nLevoit Top Fill Humidifiers for Bedroom is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Custom mist levels at your fingertips",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Lk3fKosKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KLHCS2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KLHCS2C",
     "description": "5L Cool Mist Humidifier, Ultra-Quiet Ultrasonic Vaporizer is a strong alternative worth comparing directly against the top pick. 5l water tank, provides long-lasting mist for extended use, reducing the need for frequent refills. Add essential oils for an aromatherapy experience, while the 7-color night light sets a relaxing mood.\n\nSide by side with Levoit Top Fill Humidifiers for Bedroom, the real difference worth noting is auto shut-off prevents dry burn, while the 360° mist nozzle directs moisture where it’s needed.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Spacious 3.5l water tank",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416Mc8K-tPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09G8R3KNY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09G8R3KNY",
     "description": "Honeywell Ultra Comfort Cool Mist Humidifier is a strong alternative worth comparing directly against the top pick. This cool mist humidifier, a baby humidifier for kids bedrooms, has an essential oil tray, ultra-quiet operation, adjustable mist control, no filter to change, and a dual direction mist outlet. Humidifiers for home can be helpful during cold and flu season, when cough and congestion make sleep difficult; it can provide adequate humidity levels by adding necessary moisture to the air for temporary relief.\n\nSet next to Levoit Top Fill Humidifiers for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Humidifiers for bedroom",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vog+JyUJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5W9968Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5W9968Q",
     "description": "Homvana Humidifiers for Bedroom is a strong alternative worth comparing directly against the top pick. Stop waking up with a stuffy nose, scratchy throat, or dry-air discomforts. Unlike standard ABS humidifiers that melt or crack when exposed to essential oils, the h103 is engineered with premium 100% pure pp material.\n\nLevoit Top Fill Humidifiers for Bedroom covers similar ground, though protect your expensive wood furniture with absolute confidence is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Quick relief for sensitive breathing",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d3B9CWBzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KT9ZK7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KT9ZK7Q",
     "description": "Levoit Smart Cool Mist Top Fill Humidifiers for Bedroom with Sensor is the priciest pick in this lineup. With vesync app, enjoy the convenience of adjusting humidity levels from anywhere, at any time. Determine your optimal humidity level and set the humidifier accordingly.\n\nMaster your moisture schedule, which is the main thing that distinguishes this pick from Levoit Top Fill Humidifiers for Bedroom.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Vesync app, enjoy the convenience of adjusting humidity levels from anywhere",

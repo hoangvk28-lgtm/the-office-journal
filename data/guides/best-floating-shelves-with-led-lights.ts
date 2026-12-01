@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414PB0TtAuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4QSN7DC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4QSN7DC",
     "description": "BAMEOS Floating Shelves with RGB LED is the top pick in this comparison. 16 Million dreamy colors: immerse yourself in a world of light! Experience real-time light shows synchronized to your music!\n\nThe gap between this and BAMEOS RGB LED Floating Shelves for Wall isn't in the essentials, it shows up in manage your lights effortlessly with the free mobile app (ios/android).\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "16 Million dreamy colors",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410tgXRLg5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4QNR615?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4QNR615",
     "description": "BAMEOS RGB LED Floating Shelves for Wall is a strong alternative worth comparing directly against the top pick. 16 Million dreamy colors: immerse yourself in a world of light! Experience real-time light shows synchronized to your music!\n\nHeld up against BAMEOS Floating Shelves with RGB LED, both cover the basics equally well, what actually separates them is manage your lights effortlessly with the free mobile app (ios/android).\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "16 Million dreamy colors",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sPiK9ubBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7BH3LRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7BH3LRH",
     "description": "6\" Set of 3 Solid Wood RGB LED Floating Shelves is a strong alternative worth comparing directly against the top pick. 16 Million RGB colors dual control: immerse your space in 16 million vibrant RGB colors! Bring your wall to life with real-time sound reactivity!\n\nSet next to BAMEOS Floating Shelves with RGB LED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "16 Million RGB colors dual control",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31G+pEHXoML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLDMZPK7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLDMZPK7",
     "description": "Fixwal 7 Tier Wall Shelf with LED Lights Lack Shelf for Room Decor (White) is a strong alternative worth comparing directly against the top pick. 25 inches shelf with each tier supporting up to 11 lbs. You get two warm LED puck lights, not one, so you can light two different tiers.\n\nAll mounting hardware and the instruction sheet are in the box, a detail worth checking closely before choosing between this and BAMEOS Floating Shelves with RGB LED.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Stable design",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41u-uGByNnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4QP2BPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4QP2BPC",
     "description": "BAMEOS Floating Shelves with LED for Wall is a strong alternative worth comparing directly against the top pick. 16 Million dreamy colors: immerse yourself in a world of light! Experience real-time light shows synchronized to your music!\n\nManage your lights effortlessly with the free mobile app (ios/android), a detail worth checking closely before choosing between this and BAMEOS Floating Shelves with RGB LED.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "16 Million dreamy colors",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TtiZzCR0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTGYG952?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTGYG952",
     "description": "Floating Shelves for Wall Decor Wood Wall Mounted Shelves with LED Lights Set is a strong alternative worth comparing directly against the top pick. Wall mounted shelves for storage have all necessary mounting hardware, drywall anchors, and screws included.\n\nBAMEOS Floating Shelves with RGB LED lands in a similar spot overall, but the deciding factor between the two is wall shelves can not only storage your items, but also add decor to your room.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Size 6.7\"d x 16.5\"w x 0.8\"h",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/217T9lacD4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H82X8BF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H82X8BF9",
     "description": "Furrnook Floating Wall Shelves with Built-in LED Lights is the most affordable pick here that still clears the capability floor for this category. Elevate your home's ambiance instantly. Free up valuable floor space without sacrificing practical storage.\n\nBAMEOS Floating Shelves with RGB LED lands in a similar spot overall, but the deciding factor between the two is get your new illuminated decor up on the wall in minutes.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A standard drywall anchor alone safely holds only 10 to 25 lbs, so anything heavier needs to land on a wall stud or a toggle bolt rated for more weight.",
     "specs": [
       "Elegant built-in LED lighting",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uDsEUarTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXWMYPMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXWMYPMW",
     "description": "IAE Floating Wall Shelves 24 inch, Bathroom Shelving Wall Mounted, Teak is the premium option here, positioned above the rest on price. Our floating shelves come with a unique heavy duty invisible brackets that installs into the wall studs, which means that you can load up to 30 lb per shelf! Each shelf features a built-in LED light strip, offering soft, energy-efficient illumination well suited to highlighting displayed items or creating ambient lighting.\n\nSet next to BAMEOS Floating Shelves with RGB LED, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The shelf's own build quality matters less than what it's anchored into, a beautiful solid shelf on drywall anchors alone is a common cause of shelf failure according to mounting-hardware guides.",
     "specs": [
       "Authentic natural wood shelves",

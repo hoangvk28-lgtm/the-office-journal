@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RL0I+GqWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQ7BHVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQ7BHVL",
     "description": "A massive 1400W AC input delivers a genuine 0-100% recharge in 46 minutes, among the fastest full charges documented at this capacity. The rated 2000W output with 4500W surge capacity handles a stated 99% of high-power appliances including hair dryers and power tools through pure sine wave delivery.\n\nDual 140W PD USB-C ports charge laptops at maximum speed without bulky adapters, and under-20ms UPS switchover protects CPAP machines and routers. 7 lbs, this stays trunk-portable despite the 1024Wh capacity.",
     "specs": [
       "1024Wh, 2000W (4500W surge), 26.7 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WSeWikP7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G38Z8Q1N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G38Z8Q1N",
     "description": "Dual 120V/240V voltage capability delivers a genuine 6000W continuous output (7200W boost, 9000W surge), running everything from sensitive electronics to heavy-duty tools. Direct connection to standard transfer switches or inlet boxes turns this into whole-house backup in seconds, no electrician required.\n\nCombined 240V AC and solar input reaches a full recharge from empty in just 64 minutes, documented 5x faster than comparable stations. Expandable from 4608Wh to 41,472Wh with optional battery packs, and 3600W solar input capacity across a wide 12-175V range suits remote cabins and mobile living. Note that pass-through charging behavior differs by input type per the listing.",
     "specs": [
       "4608Wh (expandable to 41,472Wh), 6000W",

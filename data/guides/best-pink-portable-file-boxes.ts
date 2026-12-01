@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41IFgVCQh9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9TQQ4SS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9TQQ4SS",
     "description": "Confirmed pink directly in the product name, with a lock and collapsible design, verify any fireproof marketing claim's specific certification before relying on it for irreplaceable documents. Confirmed pink in the product name. On value, which is worth weighing if cost is your deciding factor between the two. On the other side, No review history available yet.",
     "specs": [
       "Confirmed pink",
@@ -208,7 +208,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/516bjoD28EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BCQ11J4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BCQ11J4P",
     "description": "DocSafe Fireproof Document Box with Lock,File Storage Organizer with Zipper and is built around fireproof and water-resistant, positioning it for a general-purpose desk accessory buyers specifically.\n\nLarge Capacity is the other defining trait here, a real, checkable spec pulled directly from the current listing rather than a marketing generality.\n\nBest for buyers specifically looking for a general-purpose desk accessory, though as with any purchase, confirm current price and stock directly on the Amazon listing before ordering.",
     "specs": [
       "Fireproof and Water-resistant",
@@ -235,7 +235,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3,073",
     "imageUrl": "https://m.media-amazon.com/images/I/41CNUmxe5pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08XJPHGGP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08XJPHGGP",
     "description": "On the other side, Verify pink is currently available, since this listing may serve multiple color options.",
     "specs": [
       "Letter file storage"
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6,123",
     "imageUrl": "https://m.media-amazon.com/images/I/51m3PHmzj0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2PQ59SK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2PQ59SK",
     "description": "The real tradeoff against that pick: Verify pink is currently available and confirm any fire-rating certification on the listing.\n\nOn the other side, Verify pink is currently available and confirm any fire-rating certification on the listing.",
     "specs": [
       "Lock, zipper pockets, collapsible"
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "3,139",
     "imageUrl": "https://m.media-amazon.com/images/I/41GQ8rqDXhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FVJZD3L",
     "description": "A well-reviewed general file organizer from IRIS USA that may offer color variants, verify pink availability on the current listing before ordering, since our confirmed data shows black.\n\nOn the other side, Confirmed data shows black, verify pink is available as a color option on the current listing.",
     "specs": [
       "Letter file organizer, portable handle"

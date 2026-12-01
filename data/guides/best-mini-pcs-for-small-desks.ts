@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41doFA0lgDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTBPC6TY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTBPC6TY",
     "description": "A compact chassis with a modern 13th-gen Intel N150 chip, appropriate for buyers wanting a small footprint without sacrificing driver maturity.\n\nCompact chassis suited to a small desk footprint. On price, it's actually priced above HP EliteDesk 800 G4 Mini Tiny Business PC, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Entry-level chip suits lighter everyday tasks.",
     "specs": [
       "Intel N150, Up to 3.6GHz",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31IxLk1-T3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHWPQNGF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHWPQNGF",
     "description": "A genuine hexa-core Intel Core i5 business-class mini PC in HP's compact 'Tiny' form factor, appropriate for buyers wanting proven small-footprint business hardware at a lower price.\n\nOn the other side, Confirm exact RAM and storage configuration on the listing.",
     "specs": [
       "Intel Hexa-Core i5",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41CL4VABm1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GR463LCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GR463LCQ",
     "description": "A genuine Intel Core i3 chip in a compact barebone chassis, appropriate for buyers wanting to choose their own RAM and storage while keeping a small desk footprint.\n\nOn the other side, Verify VESA mount compatibility for this specific model.",
     "specs": [
       "Intel Core i3-10110U",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31LlCbf8wEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX667HRM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX667HRM",
     "description": "A genuine Ryzen 5 3500U barebone chassis at the lowest starting price in this guide, appropriate for buyers on a tight budget still wanting a small desk footprint.\n\nThe real tradeoff against that pick: Barebone listing excludes RAM and storage, factor in added cost.\n\nOn the other side, Requires self-installation of RAM and storage components.",
     "specs": [
       "AMD Ryzen 5 3500U, up to 3.7GHz",

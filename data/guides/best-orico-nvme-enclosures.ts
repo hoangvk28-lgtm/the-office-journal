@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CsE0tQN9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ24GHC7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ24GHC7",
     "description": "2 SATA (5Gbps, ~450MB/s) drives in the same tool-free case, for M-Key and B+M Key SSDs up to 4TB in 2230/2242/2260/2280 sizes.\n\nShips with a professional heatsink-cooling vest plus thermal silicone for heat dissipation, and a rubber fastener holds the SSD firmly so it doesn't pop loose during travel. Does not support B-Key-only SATA/NGFF drives.\n\n2 SATA drives in one enclosure. On price, it's actually priced above ORICO M2PV 10Gbps NVMe Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Does not support B-Key-only SATA drives.",
     "specs": [
       "10Gbps NVMe or 5Gbps M.2 SATA, dual protocol",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Rq3Cvdq+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G14NBCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G14NBCS",
     "description": "Built on the Realtek RTL9210 chip for UASP-accelerated transfers up to 10Gbps, with real-world read/write over 900MB/s on high-performance NVMe media. Supports NVMe M-Key SSDs only in 2230/2242/2260/2280 sizes up to 8TB, explicitly not SATA or Mac-sourced SSDs.\n\nORICO now ships an upgraded 2-in-1 USB-C-to-C-and-A cable instead of two separate cables, randomly one or the other per unit.\n\nOn the other side, Cable type shipped is randomized between C-to-C and C-to-A.",
     "specs": [
       "10Gbps USB 3.1 Gen 2, RTL9210 chip",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KeBOHtzlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08QTPFG95?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08QTPFG95",
     "description": "A transparent-shell 10Gbps enclosure for NVMe M-Key SSDs in 2230/2242/2260/2280 sizes, with a triple heat-dissipation design combining porous copper bars, integrated silicone, and finely ribbed aluminum alloy, plus a built-in LED monitor for operating status.\n\nIncludes a 10-minute intelligent sleep function to extend SSD life, and ships with two cable types (C-to-An at 5Gbps for PCs, C-to-C at 10Gbps for laptops/phones) for flexible host compatibility. ORICO upgraded the thermal pad design to a single larger pad for easier application and better dissipation.\n\nOn the other side, 10Gbps ceiling versus 40/80Gbps enclosures.",
     "specs": [
       "10Gbps NVMe M-Key only",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4186kQvCp5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFXS4KNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFXS4KNC",
     "description": "1 Gen 2, in the common 2230/2242/2260/2280 sizes.\n\n53in footprint, with a status indicator LED and ORICO's upgraded 2-in-1 cable design (USB-C to C and USB-C to A) shipped randomly one or the other.\n\nThe real tradeoff against that pick: Does not support B-Key-only SATA/NGFF drives.\n\nOn the other side, 10Gbps ceiling versus 40Gbps competitors.",
     "specs": [
       "10Gbps USB 3.1 Gen 2, NVMe + SATA dual protocol",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416G7Dsl3gL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8VDRTS7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8VDRTS7",
     "description": "A transparent PC panel shows the SSD inside, backed by a CNC-machined aluminum body, silent cooling fan, dual-end airflow vents, plus an included thermal pad AND a separate SSD heatsink.\n\nORICO flags specific incompatibilities: Crucial P3 Plus, WD Black SN750, and Samsung 970 EVO Plus aren't fully compatible, and it doesn't support SSDs that already have a heatsink attached since it includes its own. Requires Mac M1/M2 or Intel 12th-gen-or-newer hosts to hit full 40Gbps.\n\nOn the other side, Does not support SSDs with a pre-existing heatsink since it ships its own.",
     "specs": [
       "40Gbps, tested 3,700/3,100 MB/s read/write",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BKB-qF-pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6NDWK32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6NDWK32",
     "description": "2 NVMe bays that can each connect via their own data cable to run as two separate drives, no power adapter required, up to 2x4TB total. Aluminum alloy striped-rib design with two separate heat sinks and thermal pads per bay.\n\n2 Gen2 (10Gbps) with UASP/TRIM. Works beyond PCs too, including smart TVs, PS3/PS4/Xbox, and OTG-capable phones.\n\nOn the other side, No RAID mode, independent drives only.",
     "specs": [
       "Dual independent bays, 10Gbps USB 3.2 Gen2",
@@ -369,7 +369,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Z7e4HyVEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4N5PM2F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4N5PM2F",
     "description": "2 NVMe bays, aluminum alloy fin design with two heat sinks and silicone thermal pads, tool-free rubber-plug installation, up to 2x4TB total capacity.\n\nShips with only one cable in the box (noted explicitly by ORICO), so budget for a second cable if you want to use both bays simultaneously with two separate hosts. 2 Gen2 interface and broad device compatibility.\n\nThe real tradeoff against that pick: Ships with only one cable despite having two bays.\n\nOn the other side, 10Gbps shared interface caps aggregate throughput.",
     "specs": [
       "Dual independent bays, 10Gbps USB 3.2 Gen2",

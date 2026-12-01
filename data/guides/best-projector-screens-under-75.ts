@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hJfdMVTyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09JCSYWVV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09JCSYWVV",
     "description": "This screen's four aluminum tubes with spring tension at the ends maintain a flat surface, and the listing specifically states its fabric carries a high gain factor for a superior picture compared to standard budget fabric. 6 lbs, it's the lightest stand-equipped screen in this comparison, easy for one person to carry anywhere.\n\nCompared to the fiberglass pick below, this one prioritizes lightweight portability and quick 2-minute setup over the larger diagonal sizes found elsewhere in this tier. The sturdy tripod stand stretches, folds, and adjusts with the same spring-tensioned aluminum tubes providing stability especially for outdoor use.\n\nBest for buyers who want the lightest, most portable stand-equipped screen with a high gain rating.",
     "specs": [
       "60in, aluminum frame, high gain fabric",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41glhBiB2SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQLVD4NS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQLVD4NS",
     "description": "2 times gain effect, delivering highly reproducible vibrant colors that naturally display 4K Ultra HD images with realistic viewing quality. Its sturdy metal tripod with a thick main pole and 4 diagonal poles, plus 4 aluminum tubes with spring tension, keeps the structure stable, solid, and height-adjustable.\n\n2 gain rating and 4K reproduction quality. Setup takes less than 3 minutes, and the 10 lb screen rolls up into a storage tube for easy transport.",
     "specs": [
       "80in, fiberglass with black coated back",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Kw5u03vRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C619FDHZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C619FDHZ",
     "description": "This screen's 100 inch diagonal with double-sided projection support offers the largest viewing area in this comparison at the same price as the fiberglass pick above, made from thicker polyester milk silk for a wrinkle-free viewing experience. Its detachable crossbar and tripod assemble easily without tools, staying lightweight and resistant to bending or deforming.\n\nCompared to the fiberglass pick, this one trades material sophistication for meaningfully larger screen size, positioning it for buyers who prioritize viewing area over gain rating specifics. 3 lbs including the carry bag, it fits easily in a car trunk for outdoor events.\n\nBest for buyers who want the largest viewing area at the same price as smaller specialized alternatives.",
     "specs": [
       "100in diagonal, double-sided projection",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eC02aLVPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01953VT2U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01953VT2U",
     "description": "5mm matte fabric with a black masking border specifically improves image focus and alignment, a detail-oriented feature the other picks in this comparison don't call out as precisely. Its fold-out steel tripod legs adjust from a minimum height of 20 inches to a maximum of 46 inches, giving you real height flexibility.\n\nCompared to the other three picks, this one is the cheapest in this tier while coming from Pyle, an established brand in the projector accessory category. The manual auto-locking pull feature makes setup straightforward, and the 4:3 aspect ratio suits classroom or office presentation use specifically.\n\nBest for buyers who want an established brand with precise image alignment features at the lowest price.",
     "specs": [
       "40in, 4.5mm matte fabric, black masking border",

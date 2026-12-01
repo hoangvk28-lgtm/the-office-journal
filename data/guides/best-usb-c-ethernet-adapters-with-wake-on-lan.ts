@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qWnFxWYaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CK9X9Z8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CK9X9Z8",
     "description": "A 1Gbps USB-C to Ethernet adapter with a sleek aluminum exterior and braided nylon cable, at just over half an inch thick and roughly the weight of an AA battery.\n\nBacked by Anker's 18-month warranty and customer service. 0 devices, a straightforward pick when you want a name-brand adapter without extra features.",
     "specs": [
       "1Gbps, USB-C 3.0",
@@ -128,7 +128,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411fuyCdRqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3FM7Z4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3FM7Z4L",
     "description": "2 Gen 2 (10Gbps) port or higher to achieve the full 5Gbps.\n\nSupports USB-C, USB4, Thunderbolt 5, Thunderbolt 4, and Thunderbolt 3 devices, though explicitly does not support Android. Recommends the Realtek RTL8157 driver on older Windows or certain Linux kernels.",
     "specs": [
       "5000Mbps Ethernet, requires USB 3.2 Gen 2+",
@@ -156,7 +156,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WgeE6v2BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHXLGC92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHXLGC92",
     "description": "5Gbps adapter with aluminum housing and braided pigtail cable for durability, working out of the box with plug-and-play installation on most systems.\n\n5G Ethernet Controller driver on older operating systems or certain Linux kernels for best speed, and notes it does not support Android devices.",
     "specs": [
       "2.5Gbps Ethernet",
@@ -184,7 +184,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316U1wLOFzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNSTHRGQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNSTHRGQ",
     "description": "2 Gen2 port rather than through a hub.",
     "specs": [
       "5Gb via RTL8157 chip",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yhx+F7n-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8B7143W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8B7143W",
     "description": "A straightforward Gigabit adapter supporting Wake-on-LAN, PXE booting, and MAC address cloning, genuine enterprise manageability features rarely found on budget adapters.\n\nAluminum housing with braided pigtail cable, works across Windows, macOS, Linux, ChromeOS, and IOS. Explicitly not for Nintendo Switch.",
     "specs": [
       "Gigabit Ethernet with WoL, PXE, MAC cloning",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GruwpyM8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081QLZGCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081QLZGCN",
     "description": "2 Gen 2 (10Gbps), a built-in Gigabit Ethernet port with Wake-on-LAN, V-LAN tagging, and 9K jumbo frame support.\n\n5A charging on the USB-A port even when no host PC is connected.",
     "specs": [
       "10Gbps USB-A/C + GbE with WoL, V-LAN, 9K jumbo frames",

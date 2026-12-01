@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xnwJsg8ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7NNK43H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7NNK43H",
     "description": "ASUS ROG PG32UCDP 32 Inch 4K 240Hz OLED Gaming Monitor is our overall pick in this lineup. 32-Inch 4K (3840 x 2160) woled gaming monitor with versatile dual mode (4K @ 240 Hz or fhd @ 480 Hz). Helps reduce the flicker during refresh-rate fluctuations for more comfortable viewing during extended gaming sessions.\n\nAgainst AOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "32-Inch 4K (3840 x 2160) woled gaming monitor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AbX+5pKZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FF5HXGJK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FF5HXGJK",
     "description": "AOC 27\" Gaming Monitor QHD 260Hz Overclocked IPS NVIDIA G-SYNC Q27G41ZE is a strong alternative worth comparing directly against the top pick. 27” Qhd ips display: enjoy stunning detail and vibrant color with a 2560x1440 quad HD resolution on a 27-inch ips panel, offering wide viewing angles and precise image quality. 3ms mprt for minimal blur and maximum clarity.\n\nThe gap between this and ASUS ROG PG32UCDP 32 Inch 4K 240Hz OLED Gaming Monitor isn't in the essentials, it shows up in customize your setup with -3° to +21° tilt range for ergonomic positioning.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "27” Qhd ips display",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IR44ClD-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV24GQ9W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV24GQ9W",
     "description": "ASUS ROG XG27ACS 27 Inch 1440p 180Hz USB-C G-SYNC HDR Gaming Monitor is a strong alternative worth comparing directly against the top pick. 27-Inch 2560 x 1440 HDR gaming monitor with ultrafast 180hz refresh rate designed for professional gamers and immersive gameplay. Asus fast ips technology enables a 1ms response time (gtg) for sharp gaming visuals with high frame rates.\n\nSide by side with ASUS ROG PG32UCDP 32 Inch 4K 240Hz OLED Gaming Monitor, the real difference worth noting is displaywidget center enables easy osd access and monitor settings adjustments with a mouse.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "27-Inch 2560 x 1440 HDR gaming monitor with ultrafast",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vFE-upNKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GF27JFDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GF27JFDG",
     "description": "5 Inch 1080P 300Hz Premium Gaming Monitor for FPS Gamers is a strong alternative worth comparing directly against the top pick. Built exclusively for first-person shooter players, 300hz refresh rate erases motion blur during fast strafes and sprints, 1ms mprt eliminates input lag for instant trigger response. Va panel with native 3500:1 contrast ratio paired with 400 cd/m2 peak brightness and HDR support reveals crisp enemy silhouettes in shadowed corners of fps maps, so you never get ambushed by hidden opponents.\n\nSet next to ASUS ROG PG32UCDP 32 Inch 4K 240Hz OLED Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Tear-free fps action",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51G0Zhdw8aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTJXBZ3Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTJXBZ3Q",
     "description": "5 Inch 300hz 240hz is a strong alternative worth comparing directly against the top pick. 5 inch 300hz fhd 1080p gaming computer monitor for PC gamers. Ultra-smooth gaming - up to 240hz/300hz refresh rate, 1ms mprt response time, freesync premium.\n\nAgainst ASUS ROG PG32UCDP 32 Inch 4K 240Hz OLED Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Sansui 24.5 inch 300hz fhd 1080p gaming computer monitor for PC gamers",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q0yfVIZgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT21HKZ6",
     "description": "Sceptre New 22-Inch Gaming Monitor is the best-value option in this roundup, priced lowest without a real capability gap. Whether you're at work or in the midst of an intense gaming session, our built-in speakers provide rich and seamless audio, all while keeping your desk clutter-free. Protect your eyes and enhance your comfort with blue-light shift technology.\n\nAgainst ASUS ROG PG32UCDP 32 Inch 4K 240Hz OLED Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Integrated speakers",

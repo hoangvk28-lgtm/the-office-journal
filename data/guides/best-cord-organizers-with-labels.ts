@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T+fcOK-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09R29CL8P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09R29CL8P",
     "description": "Wmiwulien 8 Sheet 240 Pcs Cable Labels for Management is our overall pick in this lineup. 02 inch (each sticker size, please see the second pictures). These durable cord labels for electronics are tear resistant, oil-proof, high temperature resistant, can stay in shape and last long, these ethernet cable labels are well suited to both indoor and outdoor use.\n\nSet next to 35 Pcs Multicolored Color-Coded Nylon Cable & Cord Labels (7 Colors, 5 Each), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Cable labels tag size - a4 size 210 mm x 297 mm",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m6wgiqPwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2JC349C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2JC349C",
     "description": "35 Pcs Multicolored Color-Coded Nylon Cable & Cord Labels (7 Colors, 5 Each) is a strong alternative worth comparing directly against the top pick. Sick of unplugging the wrong cord? Write clearly with markers, ballpoint pens, fountain pens, or gel pens, and text stays sharp.\n\nWell suited to homeowners, remote workers, it pros, and gamers, a detail worth checking closely before choosing between this and Wmiwulien 8 Sheet 240 Pcs Cable Labels for Management.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "End cord chaos",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413F+XgZJIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H15CGF47?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H15CGF47",
     "description": "Trilancer Cable Cord Labels Large Size for Wire Organizing & Identification is a strong alternative worth comparing directly against the top pick. What makes these cable labels different from other brands is that they don't bleed ink- you can write on the surface of cable tags with a marker, pen, or ink pen, clearly without any blur vision. Instead of using tape or other one-time solutions that leave a gunky lint magnet, these labels for cords and wires feature reusable hook and loop closure, which means clean and tidy wires.\n\nThese cable identifiers can be used to identify cables, wires, and more, which is the main thing that distinguishes this pick from Wmiwulien 8 Sheet 240 Pcs Cable Labels for Management.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Get organized",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RnBSidluL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQMDGLVT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQMDGLVT",
     "description": "HOIGRBOM 40 Pcs Cable Labels with 2 Colors Fine Point Marker is a strong alternative worth comparing directly against the top pick. Our versatile cable organizers are engineered to conquer any clutter. What makes our cable labels unique?\n\nWmiwulien 8 Sheet 240 Pcs Cable Labels for Management lands in a similar spot overall, but the deciding factor between the two is our versatile cable organizers are engineered to conquer any clutter.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Multiple uses",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51v22P5RwNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GG9KNV3W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GG9KNV3W",
     "description": "Alouxop 8 Individual Cable Organizer Boxes With Base is the premium option here, positioned above the rest on price. Includes 8 separate storage cases, allowing you to neatly organize charging cables, adapters, earphones, and small electronic accessories. Designed to hold charging adapters, cords, and small electronics, keeping everything in one place and preventing tangled wires.\n\nSet next to Wmiwulien 8 Sheet 240 Pcs Cable Labels for Management, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "8 separate storage cases",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sUgYGRcTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHSH7YBY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHSH7YBY",
     "description": "Reusable Cable Labels for Cords is a strong alternative worth comparing directly against the top pick. Included in our package are 30 cable labels, 30 cord organizers, and 1 black quick-drying marker, making a total of 61 pieces. 7 inches, allowing for efficient cable management.\n\nWeighing this against Wmiwulien 8 Sheet 240 Pcs Cable Labels for Management, our wire labels come with a hook and loop closure, ensuring no sticky residue is left behind ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Comprehensive kit for cable management",

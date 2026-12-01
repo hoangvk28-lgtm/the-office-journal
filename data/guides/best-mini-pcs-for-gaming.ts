@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41dRSelt6aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G19ZF99R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G19ZF99R",
     "description": "Explicitly gaming-branded with a powerful Ryzen 9 8945HS processor and strong integrated graphics, appropriate for buyers wanting the best realistic gaming performance in mini PC form.\n\nExplicitly gaming-branded with strong integrated graphics performance. On price, it comes in below GEEKOM A9 Max High AI Productivity Mini PC, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Check sustained-load thermal reports for extended gaming sessions.",
     "specs": [
       "AMD Ryzen 9 8945HS",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41OccK3d-wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLF2KYKN",
     "description": "A powerful Ryzen AI 9 HX 370 processor with strong integrated graphics, appropriate for buyers wanting both gaming capability and AI-accelerated productivity workloads.\n\nOn the other side, Check sustained-load thermal reports for extended gaming sessions.",
     "specs": [
       "AMD Ryzen AI 9 HX 370",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mRy1hD2yL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FW43RV3D",
     "description": "A more low-cost gaming-branded mini PC with 32GB RAM, appropriate for buyers wanting solid 1080p esports performance without the premium price of top-tier gaming mini PCs.\n\nOn the other side, Smaller SSD than some alternatives in this guide.",
     "specs": [
       "AMD Ryzen 7 7730U",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ydc8fgeIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLJQW1RD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLJQW1RD",
     "description": "A well-balanced Ryzen 7640HS gaming-branded mini PC with 32GB DDR5 RAM and 1TB SSD, appropriate for buyers wanting a strong middle ground between budget and premium gaming mini PCs.\n\nThe real tradeoff against that pick: Set realistic expectations for demanding AAA titles at higher settings.\n\nOn the other side, Mid-range price relative to the most budget-focused picks.",
     "specs": [
       "AMD Ryzen 7640HS",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41NGsh2eXOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7437S8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7437S8H",
     "description": "A low-cost 6-core, 12-thread Ryzen 5 processor appropriate for buyers wanting entry-level gaming capability alongside general productivity use.\n\nOn the other side, Check sustained-load thermal reports for extended gaming sessions.",
     "specs": [
       "AMD Ryzen 5 5625U, 6C/12T",

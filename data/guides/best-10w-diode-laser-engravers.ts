@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Y8mRgssL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG6HZ26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG6HZ26",
     "description": "What sold us on ATOMSTACK 10W Laser Engraver is simple. High precision & reliable operation the atomstack a10 pro v2 laser cutting machine is an upgraded model, which is more powerful, intelligent and stable than others. A10 pro v2 laser engraving machine has a built-in screw rod and a long focal length.\n\nBottom line: Laser cutter and engraving machine are easy and quick to assemble. & extensive accessories the metal laser engraver can be connected via type-c and USB cable. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "High precision & reliable operation the atomstack a10 pro v2 laser",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Xz-SgweL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VWCHM8",
     "description": "Creality Falcon 10W Laser Engraver Machine is the pick that surprised us most in this lineup. The creality falcon 10w laser engraver and cutter machine delivers an effective power of 72w, effortlessly cutting through 12mm wood boards and 5mm black acrylic in one pass. Well suited to laser engraving on more than 200 types of materials, making it ideal for diverse projects like wood, leather, acrylic, and more.\n\nThis cutter and engraver machine has an anti-uv filter acrylic on the end of the laser module, which can reduce 97% of ultraviolet rays, effectively preventing it from harming you and your eyes. The laser engraving machine compatible with lightburn (win 7 / win 8/ win 10/win xp system) and lasergrbl (window /mac /linux system). Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Creality falcon 10w laser engraver and cutter machine delivers an effective",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vi9bbmLBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5NZCF1J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5NZCF1J",
     "description": "There's a real reason LONGER Laser Engraver Ray5 10W made this list. The longer ray5 10000mw laser engraver is equipped with a 10w output laser module and the latest 240mhz esp32 chipset. With cutting-edge dual-beam technology, the longer ray5 achieves a remarkable maximum engraving speed of 10,000mm/min.\n\nAdd to that The longer ray5 10000mw laser engraving machine offers a spacious 400x400mm working area, accommodating various sizes for your engraving projects. Connect to the longer ray5 10000mw laser engraving and cutting machine your way! Not a bad tradeoff for what you're paying.",
     "specs": [
       "Longer ray5 10000mw laser engraver is equipped with a 10w output",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KyZzIEruL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCDQJYP",
     "description": "Carverall K15 Pro Laser Engraver 10W-Laser Engraving Machine is the pick that surprised us most in this lineup. Truly beginner-friendly, free software, AI & offline control - hate complicated software and messy wiring? 500,000+ users, lifetime support & creative community - nervous about setup or getting stuck mid-project?\n\nBottom line: True 10w power, 300+ materials & stays cool - worried about inflated power and overheating ruining long jobs? Compact a4 workspace, no project limits - worried a laser engraver will hog your desk or limit your projects? Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Truly beginner-friendly, free software, AI & offline control - hate complicated",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51PpoP+4MVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW8S2D6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW8S2D6Y",
     "description": "What sold us on CREALITY FALCON 10w Laser Engraver is simple. The laser engraver provides 10000mw output power and laser class 4, which can cut a 12 mm wood board or 3mm black acrylic in one pass at a speed up to 10000mm/min. The laser engraver machine can be assembled in 10-20 minutes.\n\nIt doesn't stop there either. The creality rotary kit pro offers a range of functions, accommodating objects of various shapes with its adjustable jaws. Compatible with lasergrbl and lightburn, support a variety of systems, including windows and macos. That combination alone makes it worth a second look.",
     "specs": [
       "Laser engraver provides 10000mw output power and laser class 4, which",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZLCOtlVgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJQ2224V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJQ2224V",
     "description": "LASER TREE Laser Engraving Module doesn't just check boxes. The laser tree diode laser module has 80w machine power and 10000mw optical output laser power. The blue laser module with original diode, high stability, high efficiency,20,000 hours lifetime!\n\nBottom line: Multi-hole position on the back of laser engraver module, easy to install on different laser cutting and engraving machine stands. Please choose the 12v or 24v module according to the dc of your machine driver board. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Laser tree diode laser module has 80w machine power and 10000mw",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jVS2ozdpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS242VMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS242VMG",
     "description": "Dig into the spec sheet and Woxcker Laser Engraver 10W 300mm Large Engraving Working Area Class 1 10000mW holds up. It is fully enclosed for eye protection(with machine cover & laser cover), and the machine automatically stops when the lid is opened to prevent accidental laser exposure. The cover on the laser engraving machine offers several key benefits.\n\n01mm square focus for high-precision engraving. The laser engraving machine delivers high efficiency with a speed of 20,000mm/min, significantly reducing engraving time. A strong contender once you look past the headline spec.",
     "specs": [
       "Is fully enclosed for eye protection(with machine cover & laser cover),",

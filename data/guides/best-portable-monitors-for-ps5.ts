@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OXc4g9NHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9",
     "description": "120Hz keeps pace with PS5's 120fps performance modes at 1080p/1440p, though this monitor's own HDMI port spec should be confirmed against your specific PS5 game's actual output resolution.\n\nFull-size HDMI, no adapter needed for PS5. On price, it's actually priced above VisionOwl Portable Monitor for Laptop, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Heaviest pick in this guide.",
     "specs": [
       "18.5-inch 2K QHD, 120Hz, 120% SRGB",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,044 Amazon ratings",
     "reviews": "2,044 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51+nqT75sRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD3WJXWH",
     "description": "A straightforward 1080p large-format panel with full-size HDMI, well matched to PS5's most common 1080p/1440p Performance mode output without chasing 4K resolution its HDMI port likely can't sustain at high frame rates anyway.\n\n5 Inch 2K QHD 120Hz 120% SRGB.",
     "specs": [
       "18.5-inch FHD, 100Hz, 125% SRGB",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3",
     "description": "This monitor's HDMI port is explicitly rated for 120Hz, a honest spec that matches PS5's 120fps Performance mode ceiling at 1080p/1440p rather than an inflated 144Hz-over-HDMI claim. Full-size HDMI plugs directly into PS5's cable with no adapter.\n\nOn the other side, 144Hz only reachable over USB-C, irrelevant for PS5's HDMI-only output.",
     "specs": [
       "16-inch 2.5K QHD, 120Hz over HDMI (144Hz USB-C)",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "At 470 nits this handles a brighter living room or daytime gaming setup better than the dimmer picks in this guide, useful for PS5 setups away from a dedicated dark gaming room. Full-size HDMI included with a complete cable kit.\n\n5K QHD 110% SRGB 144Hz USB-C. The real tradeoff against that pick: Input lag untested against dedicated gaming monitors.\n\nOn the other side, Higher price than 1080p budget picks.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz, 470 nits",
@@ -312,7 +312,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,044 Amazon ratings",
     "reviews": "2,044 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Vtb2coigL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMC4BYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMC4BYJ",
     "description": "Realistically expect 4K at 30-60Hz depending on your specific PS5 game's output mode, not the full 4K120 experience PS5 markets.\n\n1 certification not confirmed, don't expect full 4K120 VRR from PS5.\n\nOn the other side, Realistically 4K30-60Hz depending on the specific game.",
     "specs": [
       "15.6-inch 4K UHD, 145% SRGB claimed",
@@ -342,7 +342,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,739 Amazon ratings",
     "reviews": "2,739 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51wFOAMcM4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56",
     "description": "This is explicitly marketed as a gaming monitor and lists PS5 compatibility directly, but its HDMI port is mini-HDMI, not full-size, so you'll need the included cable or your own mini-HDMI-to-HDMI adapter to connect to PS5's full-size port. No adaptive sync or FreeSync is listed here, worth noting if variable refresh matters to your setup.\n\n6 Inch 4K UHD 145% SRGB.\n\nOn the other side, 144Hz has limited benefit given PS5's HDMI output ceiling for most games.",
     "specs": [
       "16.1-inch 144Hz, 106% SRGB, 1080P FHD",
@@ -372,7 +372,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 386 Amazon ratings",
     "reviews": "386 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-sCOIkYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDL2VR2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDL2VR2C",
     "description": "180Hz is the highest refresh rate claim in this guide, but PS5 doesn't output above 120fps in any current mode, so this number is entirely aspirational for PS5 use, treat it as a PC-gaming spec that happens to also work with PS5 at a lower effective rate. Mini-HDMI again, not full-size, so factor in the adapter cable.\n\n1'' 144Hz Portable Gaming Monitor. The real tradeoff against that pick: 180Hz is entirely irrelevant for PS5, which caps at 120fps.",
     "specs": [
       "16.1-inch 180Hz, 2.5K QHD, 107% SRGB",
@@ -401,7 +401,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 10,899 Amazon ratings",
     "reviews": "10,899 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OlDMVIAEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ",
     "description": "FreeSync is an AMD-specific variable refresh technology; PS5's VRR feature (when supported) relies on the general HDMI VRR standard, not FreeSync specifically, so don't buy this pick for PS5 expecting FreeSync branding to guarantee VRR compatibility. Full-size HDMI connects directly regardless.\n\nOn the other side, Lower rating than the premium picks.",
     "specs": [
       "18.5-inch 120Hz, 125% SRGB, FreeSync",

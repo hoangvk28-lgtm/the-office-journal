@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i8bK2NEML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N9KZQKR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N9KZQKR",
     "description": "6 inches, and a device ledge specifically prevents laptops and notebooks from sliding off during use, a real stability feature not every competitor includes. Two small storage wells hold pens, cords, or snacks directly on the surface.\n\nIts plush, dual-bolster microbead cushion provides comfort and stability, and a center airflow channel specifically helps keep your lap cool during extended use. 26 lbs, it's lightweight, with an integrated handle for carrying between rooms.\n\nBest for buyers who want a device ledge to prevent slipping alongside genuine airflow cooling.",
     "specs": [
       "17.9x13 in surface, fits up to 15.6 in laptops",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417nxCJnxPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00Y1QO5KK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00Y1QO5KK",
     "description": "Its heat shield design specifically prevents heat transfer from your laptop or device to your lap.\n\nIts non-skid neoprene cover offers secure grip and additional heat shielding, and the slim profile fits inside laptop sleeves and cases for portable travel use, available in multiple sizes to fit different device dimensions.\n\nBest for buyers who want a rigid, slim writing surface for laptops, keyboards, or writing tasks rather than a cushioned lounging design.",
     "specs": [
       "Rigid acrylic plate, 0.25 in thick",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xOGdUnHBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZTGD5WW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZTGD5WW",
     "description": "2 inch flat surface is made of durable polystyrene that allows proper laptop ventilation, suited to writing, coloring, or computer use. Its dual-bolster cushion filled with microbeads rests comfortably on the lap, with the innovative double-bolster design specifically channeling airflow to keep both you and your computer cool.\n\nIts built-in, reinforced carry handle makes it portable for home, school, or travel use, and it stores easily in a cupboard, closet, or under a bed when not in use.\n\nBest for buyers who want a straightforward, no-frills cushioned lap desk without extra storage features.",
     "specs": [
       "17x13.2 in polystyrene surface",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412vYwge7OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C66B8XL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C66B8XL",
     "description": "15 lbs, with a built-in handle that makes it easy to grab and carry to a couch, bed, backyard, or anywhere else. 6 inches without hogging extra sofa space.\n\nIts durable flat surface offers stability with an airflow-friendly design to help keep devices cool, and the dual-bolster microbead cushion sits softly and securely on the lap, with a curved front edge keeping things comfortably close to the body.\n\nBest for buyers who want the lightest possible lap desk for easy carrying between rooms or locations.",
     "specs": [
       "17x13.2 in surface, 1.15 lb weight",

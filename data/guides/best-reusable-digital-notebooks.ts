@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "26,593",
     "imageUrl": "https://m.media-amazon.com/images/I/41DUQEUXetL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHZ82DK",
     "description": "It's undated, so the planning pages don't force you to start on a specific date, and it mixes dot-grid, to-do, and calendar page templates within the same reusable notebook.\n\nOn price, it's actually priced above Rocketbook Fusion Hybrid Reusable Planner Notebook, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Planner templates take up some pages that plain-dot-grid buyers won't use.",
     "specs": [
       "Letter size, undated planner layout",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "23,751",
     "imageUrl": "https://m.media-amazon.com/images/I/41VG6OVaZCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZHYZ32M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZHYZ32M",
     "description": "If the full letter-size Fusion above is too large for your bag, this is the direct smaller alternative with nearly identical proof of reliability.\n\nOn the other side, Smaller page means less room per planning template.",
     "specs": [
       "6 x 8.8 in executive size",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3,200",
     "imageUrl": "https://m.media-amazon.com/images/I/416XcHl7ssL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLPPZZJL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLPPZZJL",
     "description": "Fusion Plus is the newer, upgraded version of the standard Fusion template set at the same Executive size, check the current listing for what specifically changed in the page layouts, since \"Plus\" products in this lineup typically mean refined templates rather than a different erase mechanism.\n\nOn the other side, Costs more than the standard Fusion Hybrid at the same footprint.",
     "specs": [
       "6 x 8.8 in executive size",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "100",
     "imageUrl": "https://m.media-amazon.com/images/I/41RhAqe3azL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JMP14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JMP14",
     "description": "If you don't want built-in planner templates and just want dot-grid pages to write on freely, the Core line skips the Fusion's calendar/to-do page structure entirely. It's cheaper than the Fusion options and gives you a blank canvas rather than pre-formatted pages.\n\nThe real tradeoff against that pick: Much smaller review count than the Fusion line at time of writing.\n\nOn the other side, No built-in planning structure if that's what you actually want.",
     "specs": [
       "8.5 x 11 in, standard letter size",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "281",
     "imageUrl": "https://m.media-amazon.com/images/I/41uG7qo+QwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW9JZ1MF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW9JZ1MF",
     "description": "The smallest and cheapest reusable notebook in this comparison, with plain dotted pages and no planner formatting. It's the pick if you want the reusable mechanic in its simplest, most portable form rather than a full planner system.\n\nOn the other side, No planner templates if that's what you're actually shopping for.",
     "specs": [
       "3.5 x 5.5 in",

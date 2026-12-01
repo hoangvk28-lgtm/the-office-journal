@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "550",
     "imageUrl": "https://m.media-amazon.com/images/I/61sXblCiKrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003XR7CE4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003XR7CE4",
     "description": "The Floortex deep-pile mat is the sensible default for medium to high pile: a 0.11-inch polycarbonate mat with a gripper back, rated for carpet over 1/2 inch, and backed by a lifetime warranty.\n\nFloortex states polycarbonate has roughly twice the impact strength of standard PVC, and lists the mat as GREENGUARD certified, PVC-free and phthalate-free. It is designed to lie flat out of the box.\n\nAt 35 x 47 inches it is on the smaller side, and it is not intended for extra-high pile; for carpet over an inch deep, the ES Robbins or Marvelux Extra Thick mats are rated for it.",
     "specs": [
       "Size: 35 x 47\"",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "201",
     "imageUrl": "https://m.media-amazon.com/images/I/51UDuDStG2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D96LWLZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D96LWLZ7",
     "description": "The Marvelux is the pick for more rolling room on thick carpet: a 48 x 60-inch, 0.11-inch polycarbonate mat rated for carpet up to 3/4 inch including padding.\n\nThe studded back grips the pile and the lightly textured top adds some traction. Marvelux states it is made using 50 percent renewable energy and is recyclable.\n\nIt costs about $20 more than the similarly sized Floortex plush-pile mat at the time of writing, and has fewer buyer reviews.",
     "specs": [
       "Size: 48 x 60\"",
@@ -99,7 +99,7 @@ export const products: GuideProduct[] = [
     "rating": "3.6",
     "reviews": "1,031",
     "imageUrl": "https://m.media-amazon.com/images/I/31d9jTEL4sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003XR480U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003XR480U",
     "description": "The larger Floortex mat offers the same 0.11-inch polycarbonate construction as the deep-pile Floortex in a 48 x 60-inch size, for high or plush carpet.\n\nFloortex lists GREENGUARD certification, a PVC-free build and recyclability, and it is designed to lie flat immediately. It is well reviewed and costs less than the Marvelux of the same size at the time of writing.\n\nThe listing describes it as for high pile without giving a numerical rating, so compare it with your carpet depth; it is not an extra-high-pile mat.",
     "specs": [
       "Size: 48 x 60\"",
@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": "3.7",
     "reviews": "922",
     "imageUrl": "https://m.media-amazon.com/images/I/61Tqz6OiuCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009LEIQXY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B009LEIQXY",
     "description": "The ES Robbins Extra High Pile mat is the standard-size choice for the deepest carpet: 0.2-inch vinyl, nearly twice the thickness of the 0.11-inch polycarbonate mats, rated for pile over 1 inch including padding.\n\nAnchorBar cleats grip the carpet, and ES Robbins lists GREENGUARD Gold certification, US manufacturing and a lifetime \"No Crack\" warranty. It measures 36 x 48 inches plus a lip.\n\nIt is vinyl rather than polycarbonate, and the lip shape needs to suit your desk.",
     "specs": [
       "Size: 36 x 48\" plus lip",
@@ -161,7 +161,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "123",
     "imageUrl": "https://m.media-amazon.com/images/I/61oh0YQV+uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004DRB4OC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004DRB4OC",
     "description": "The ES Robbins Everlife extra-high-pile mat scales the standard version up to 45 x 53 inches with a 25 x 12-inch lip, keeping the 0.2-inch thickness and over-1-inch pile rating.\n\nIt adds a beveled edge, and ES Robbins describes it as built for multi-shift use, with a lifetime \"No Crack\" warranty and US manufacturing.\n\nIt costs about $25 more than the standard size at the time of writing and has fewer buyer reviews.",
     "specs": [
       "Size: 45 x 53\" plus 25 x 12\" lip",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "3.6",
     "reviews": "31",
     "imageUrl": "https://m.media-amazon.com/images/I/41GW8CksdVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B003V8WGJ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B003V8WGJ6",
     "description": "The ES Robbins EverLife high-pile mat is the wide vinyl option: 46 x 60 inches at 0.17 inches, rated for high pile up to 1 inch.\n\nIts size suits wide or shared desks, and the beveled Crystal Edge eases rolling on. It lists GREENGUARD Gold certification and a lifetime \"No Crack\" warranty.\n\nIt is slightly thinner than the extra-high-pile ES Robbins mats and has the fewest buyer reviews here.",
     "specs": [
       "Size: 46 x 60\"",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "85",
     "imageUrl": "https://m.media-amazon.com/images/I/51k7ILCf31L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D96KCL9P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D96KCL9P",
     "description": "The Marvelux Extra Thick is the choice if you want one mat for any carpet: 0.2-inch polycarbonate, the thickest here, which Marvelux rates for all carpet thicknesses including very high pile and plush.\n\nIts smooth back also allows use on hard floors, and Marvelux lists compatibility with underfloor heating and states it will not curl, sink or crack. It measures 46 x 60 inches.\n\nIt is the most expensive mat here at the time of writing and has fewer reviews than the Floortex mats.",
     "specs": [
       "Size: 46 x 60\"",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "19,765",
     "imageUrl": "https://m.media-amazon.com/images/I/51umupvRX3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSKKMDSP",
     "description": "The MuArts is the budget alternative: a 5mm rigid panel that sits on top of carpet rather than flexing into it, for about $60 at the time of writing. It lists a 1,400 lb capacity and works on hard floors too.\n\nIt is the most widely reviewed mat here. The listing gives no pile rating, so we would treat it as a medium-carpet option rather than a replacement for the rated extra-high-pile mats.\n\nIts warranty is 12 months, against lifetime warranties on several mats here, and its 54 x 32-inch shape is shallow.",
     "specs": [
       "Size: 54 x 32\"",

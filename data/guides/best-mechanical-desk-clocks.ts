@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41k3GTPieAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y",
     "description": "This flip clock uses an internal gear system to physically flip each number card, a genuine mechanical action you can watch happen, though the clock itself runs on batteries rather than a wind-up spring. We're including it as the closest available match to what buyers mean by mechanical in casual, non-horological use.\n\nGenuine gear-driven physical flip action. On price, it comes in below FOSA Flip Desk Clock on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Auto internal gear flip mechanism",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41yZW1xjgmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4",
     "description": "This flip clock uses a silent electronic movement rather than a purely mechanical gear flip, so it is the least mechanical of the flip clocks in this guide, we're including it for buyers who want flip-card styling without any audible mechanical click. The walnut wood base adds genuine material quality.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Walnut wood base",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41c1kZ9IKNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN",
     "description": "Like the KENJIEY pick, this uses a genuine auto-flip gear mechanism, in a more compact table-clock size that suits a smaller desk footprint. It delivers the same category of gear-driven physical action, just in a smaller package with a recognized flip-clock brand behind it.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Auto flip mechanism",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41w5s9hs3NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVHVDSQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVHVDSQM",
     "description": "This flip clock rounds out the gear-driven picks in this guide at the most accessible price, using the same core internal gear operation as the higher-ranked flip clocks above. It is a reasonable way to experience genuine gear-driven flip action without paying a premium.\n\nThe real tradeoff against that pick: Not a true wind-up mechanical movement.\n\nOn the other side, Verify current price and review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Auto flip mechanism",

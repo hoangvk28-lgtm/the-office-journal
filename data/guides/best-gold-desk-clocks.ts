@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "63",
     "imageUrl": "https://m.media-amazon.com/images/I/41+mFh63FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK6R22KD",
     "description": "1 inches, silent movement, the most premium option in this comparison.\n\nLargest, most substantial piece in this comparison. On price, it's actually priced above VinSees Modern Golden Table Clock on Stand, which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "8.3 x 9.1 in, mantel style",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "164",
     "imageUrl": "https://m.media-amazon.com/images/I/41UWG5fDWPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6JXP8MJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6JXP8MJ",
     "description": "A modern, stand-mounted golden clock that works for both desk and shelf placement, priced between the budget and premium options here.\n\nOn the other side, Same rating as the pricier mantel option, without the substantial size.",
     "specs": [
       "Stand-mounted, modern design"
@@ -251,7 +251,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,700",
     "imageUrl": "https://m.media-amazon.com/images/I/51Ee1NBJrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WMVHP2J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WMVHP2J",
     "description": "On the other side, Smaller, more basic design than the mantel-style options.",
     "specs": [
       "Metal body",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,643",
     "imageUrl": "https://m.media-amazon.com/images/I/41HXEjNzdTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4DJ5TYP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4DJ5TYP",
     "description": "The real tradeoff against that pick: More of a modern mirror-finish aesthetic than a traditional gold metal look, verify the current listing.\n\nOn the other side, More of a modern mirror-finish aesthetic than a traditional gold metal look, verify the current listing.",
     "specs": [
       "Digital mirror-surface design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,512",
     "imageUrl": "https://m.media-amazon.com/images/I/4110W9wBQYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SB6ZY4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SB6ZY4P",
     "description": "On the other side, Basic design compared to the mantel-style or mirror-finish options.",
     "specs": [
       "Metal body",

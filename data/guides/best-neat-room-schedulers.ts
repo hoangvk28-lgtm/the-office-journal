@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416T8h-KR0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4GWWTRX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4GWWTRX",
     "description": "2026 Desk Calendar and Sticky Notes is our overall pick in this lineup. Taja 2026-2027 desk calendar (17\"x12\") offers ample space for monthly planning and organization. 3\", giving you plenty of room to write tasks, appointments, and reminders.\n\nPAPERIAN Brilliant Weekly Scheduler is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Stay on track",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-LeqpYU7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06ZYCD21P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06ZYCD21P",
     "description": "PAPERIAN Brilliant Weekly Scheduler is a strong alternative worth comparing directly against the top pick.\n\nAgainst 2026 Desk Calendar and Sticky Notes, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "See full specifications on the product listing"
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Zq8vlTaZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLHR4WDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLHR4WDG",
     "description": "Yealink ROOMPANEL E2 8 in. Android Based E2 Version Room Scheduling Panel Black is the priciest pick in this lineup.\n\n2026 Desk Calendar and Sticky Notes is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Maximum video resolution",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jELolEbBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBKX4XN8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBKX4XN8",
     "description": "Desk Calendar 2026-2027, Jan 2026 is the most affordable pick here that still clears the capability floor for this category. January 2026, june 2027, this desk calendar covers 18 months calendar for an easier yearly planning or tracking. 88’’) for your busy life, to-do lists and notes section for important agenda, deadlines, special events, thoughts, ideas, etc.\n\nSet next to 2026 Desk Calendar and Sticky Notes, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "January 2026, june 2027, this desk calendar covers",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JyN6RE7lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBMZB8GT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBMZB8GT",
     "description": "TinVxvo Vintage Metal Sign Function Room Booking Wall Decor 12x8 Inch is a strong alternative worth comparing directly against the top pick. This 12x8 inch aluminum metal sign refreshes plain blank walls and matches various home styles; delicate matte surface creates cozy atmosphere without complicated matching. Made of solid anti-rust aluminum panel, waterproof and uv fade resistant; HD ink printing keeps patterns bright for indoor and outdoor long-term use, harder to deform than iron or paper decorations.\n\nAgainst 2026 Desk Calendar and Sticky Notes, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Space upgrade design",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DEOR7PBZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BN82NPYX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BN82NPYX",
     "description": ", This daily checklist planner has plenty of space and different categories to sort your thoughts.\n\nAgainst 2026 Desk Calendar and Sticky Notes, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       ", The modern world is full of distractions",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nQwxoQ4HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08999KVP8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08999KVP8",
     "description": "Daily Planner Notepad is a strong alternative worth comparing directly against the top pick. This daily planner notepad helps you to organize your daily tasks, chores, schedule, to-do’s, reminders, health and more. Tear off daily planner with 50 undated sheets to help you organize your daily tasks, to-do’s, reminders and more.\n\n2026 Desk Calendar and Sticky Notes lands in a similar spot overall, but the deciding factor between the two is planning pad with 100gsm smooth white paper for easy writing.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A panel that lists 'PoE support' still needs a PoE-capable switch or injector to actually deliver power over the same cable, so confirm your network hardware supports it before assuming a single cable install.",
     "specs": [
       "Daily planner notepad helps you to organize your daily tasks",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OjmXmICOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08594B91G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08594B91G",
     "description": "Sweetzer & Orange Floral Weekly To Do List Notepad. Magnetic Weekly Scheduler is a strong alternative worth comparing directly against the top pick. Slay your week with this daily notepad from sweetzer & orange. The mighty to do list notebook is a work of art for many people, so we made sure each sheet was thick 100gsm non-bleed paper so you could use your favorite pen without any problems.\n\nAgainst 2026 Desk Calendar and Sticky Notes, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Calendar integration claims vary in depth between platforms, some panels sync read-only availability while others support full one-tap booking and release, so check which level of integration your specific calendar platform actually gets.",
     "specs": [
       "Stay on task",

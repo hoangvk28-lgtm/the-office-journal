@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RILPwp5+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09HT2TYWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09HT2TYWR",
     "description": "This dock is specifically certified by Microsoft under their Designed for Surface certification process, meaning Kensington worked directly with Microsoft to validate professional-level connectivity for Surface Pro and Surface Laptop models, a genuine assurance level that uncertified alternatives can't claim. Its 180W power supply delivers 90W directly to charge your Surface while still powering connected peripherals like external drives.\n\nCompared to the official Microsoft dock, this one adds a daisy chain option supporting up to five Thunderbolt devices total through its three downstream Thunderbolt 4 ports, along with a built-in SD card reader the official Microsoft dock doesn't include. Its 3-year warranty with lifetime Kensington technical support exceeds typical dock coverage.\n\nBest for buyers who want Microsoft-certified compatibility with Thunderbolt daisy-chain expansion and a long warranty.",
     "specs": [
       "Microsoft Designed for Surface certified",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21pWRI2qpyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZ3LBCBT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZ3LBCBT",
     "description": "This dock's built-in UHS-II SD and Micro SD card readers are specifically marketed toward graphic designers, video editors, and animators who need fast, efficient data transfer directly from camera memory cards. Its Intel VT-d DMA protection specifically blocks peripheral devices from unauthorized access to your system memory, a security feature not every dock in this price range discloses.\n\nCompared to the SD5750T pick above, this one is optimized specifically for Intel Evo laptop pairing while still supporting Thunderbolt 4, Thunderbolt 3, USB4, and USB-C devices broadly, and its included free DockWorks software adds connection and security management the pricier pick doesn't mention. Its dual HDMI ports offer more direct display flexibility than relying solely on Thunderbolt-to-adapter connections.\n\nBest for buyers who want fast built-in card readers and dedicated security features for creative workflows.",
     "specs": [
       "UHS-II SD + Micro SD card readers",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DKJ3K5cUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09GK8LBWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09GK8LBWS",
     "description": "5GbE networking, more raw connectivity than either Kensington pick offers. Its stated 98W charging works across any Thunderbolt or properly configured USB-C host device, including larger-screen laptops that draw more power.\n\nCompared to the Kensington picks above, this one isn't Surface-specific or Microsoft-certified, but its universal compatibility across Thunderbolt 4, Thunderbolt 3, USB4, and USB-C devices makes it a genuine cross-platform alternative if you also use non-Surface devices. Windows users can connect a single 8K display or dual 4K 60Hz monitors, while Mac support varies by chip generation.\n\nBest for buyers who want the maximum port count and universal cross-platform compatibility.",
     "specs": [
       "18 total ports, 8x USB at full 10Gb/s",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rYcW14BYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLTWDL69?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLTWDL69",
     "description": "This hub's genuine USB4 interface delivers 40Gbps upstream speed while remaining compact enough to fit in a backpack or carrying case, a meaningfully different form factor than the desk-anchored docks in this comparison. Its matte, soft-touch coating and fabric surface are specifically designed to complement a workspace visually while adding physical protection during travel.\n\nCompared to the three larger docks above, this one trades maximum port count and desk-anchored power for genuine portability and the lowest price in this comparison by a wide margin. Its pass-through power design lets you use your laptop's own USB-C charger to power both the dock and connected devices, or run off battery power alone while traveling.\n\nBest for buyers who specifically want a portable, low-cost USB4 hub for hybrid work.",
     "specs": [
       "40Gbps USB4 upstream speed",

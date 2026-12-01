@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SC9p+UBHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLLD8JKR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLLD8JKR",
     "description": "Alex Tech 10ft - 1/2 inch Split Wire Loom Tubing - Black is the strongest all-around choice here. Our split loom is split and easy to put wires in.\n\nThe gap between this and Wire Loom 1/4\", 1/2\", 3/8 Inch x 50 FT, Split Wire Loom Tubing Wire Conduit isn't in the essentials, it shows up in our wire protector tubing is used to wrap wires, and make cables wires neat and orderly.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+J2RzvZML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRSM3Y6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRSM3Y6Y",
     "description": "Wire Loom 1/4\", 1/2\", 3/8 Inch x 50 FT, Split Wire Loom Tubing Wire Conduit is the premium option here, positioned above the rest on price. 1/4\", 1/2\", 3/8\", Each length: 50 feet, black. Our wire loom is made of high quality polyethylene.\n\nThe electrical conduit temperature range -40f to 200f, which is the main thing that distinguishes this pick from Alex Tech 10ft - 1/2 inch Split Wire Loom Tubing - Black.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/4\", 1/2\", 3/8\", Each length: 50 feet, black",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uTSVuoMqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD5SVPLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD5SVPLY",
     "description": "15ft - 1in Split Braided Sleeve Cable Management is a strong alternative worth comparing directly against the top pick. This cable protector has a diameter of 1 inch and a length of up to 15 feet, allowing for easy cutting and adjustment to individual needs. With 25% overlap: the split design of the cable management sleeve makes it easy to wrap the sleeve around the wire.\n\nAlex Tech 10ft - 1/2 inch Split Wire Loom Tubing - Black lands in a similar spot overall, but the deciding factor between the two is are you still troubled by your pet chewing on electrical cords?.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Heavy-duty cable sleeve",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5135NYYSuEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMQDQP5G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMQDQP5G",
     "description": "SUNNAREPOON 2:1 Ratio Automotive Heat Shrink Braided Sleeving 3/8''-15ft is a strong alternative worth comparing directly against the top pick.\n\nAgainst Alex Tech 10ft - 1/2 inch Split Wire Loom Tubing - Black, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "High temperature resistance",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XVb4K-DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RZXSJBM",
     "description": "50ft - 1/4 inch & 1/2 inch PET Expandable Braided Sleeving, Black, Alex Tech is a strong alternative worth comparing directly against the top pick. Our cable sleeving protects and prolongs the life of wires.\n\nAlex Tech 10ft - 1/2 inch Split Wire Loom Tubing - Black is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Black",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rjCJAPDsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3PYCCZQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3PYCCZQ",
     "description": "CrocSee 25FT - 1/2 Inch Split Wire Loom with Installation Tool - Black is a strong alternative worth comparing directly against the top pick. Comes with a wire loom insertion tool, makes feeding wires through the split loom so much easier and quicker. 22 °F to 221 °f, ideal for use on automotive, industrial, office and home applications.\n\nSet next to Alex Tech 10ft - 1/2 inch Split Wire Loom Tubing - Black, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Inner diameter",

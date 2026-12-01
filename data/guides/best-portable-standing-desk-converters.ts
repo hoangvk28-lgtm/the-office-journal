@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "987",
     "imageUrl": "https://m.media-amazon.com/images/I/411ZEuCs0FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SD7YH8T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SD7YH8T",
     "description": "Single-top design is lighter and simpler to carry. On price, it comes in below VIVO Black 29 in Single Top Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No separate keyboard tier.",
     "specs": [
       "28 inch platform, single-top tabletop design"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "632",
     "imageUrl": "https://m.media-amazon.com/images/I/41Br1CxfavL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K",
     "description": "A slightly larger single-top platform than the top pick, at a higher price, still lighter and simpler than dual-tier converters.\n\nOn the other side, Higher price than the smaller single-top pick.",
     "specs": [
       "29 inch platform, single-top design"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,243",
     "imageUrl": "https://m.media-amazon.com/images/I/412VP8wOKyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GKXXT22?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GKXXT22",
     "description": "On the other side, Slim design means limited platform depth.",
     "specs": [
       "Ultra-slim single-top compact design"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "64",
     "imageUrl": "https://m.media-amazon.com/images/I/418VudppzfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C9LBN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C9LBN5",
     "description": "The smallest platform in this comparison at 24 by 14 inches, likely the lightest option here given its minimal size, at the lowest price.",
     "specs": [
       "24 x 14 inch platform, manual lift"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "109",
     "imageUrl": "https://m.media-amazon.com/images/I/41azPSHnDnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4FN3SNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4FN3SNT",
     "description": "A simple keyboard riser design, likely one of the lightest options here given its minimal construction, at a reasonable low price.",
     "specs": [
       "Adjustable height keyboard riser, simple design"

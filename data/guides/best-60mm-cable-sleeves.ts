@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316rPOp32eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB9KGQXV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB9KGQXV",
     "description": "4mm Diam 60mm Length, Fusion Fiber Optic Cable is the strongest all-around choice here. 0mm;operating temperature: -45°c to +100°c;minimum full recovery temperature: 120°c.\n\n6ft Braided Cable Sleeve Expandable Wire Sheathing(Black) covers similar ground, though packaged in a plastic box for easy storage and use is what tips the choice one way or the other.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1000 Pcs;length: 60mm;outer diameter: 3.6mm;inner diameter: 1.5mm;material: polyolefin (pe);steel",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wVJM1foNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BYC7Q8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BYC7Q8N",
     "description": "6ft Braided Cable Sleeve Expandable Wire Sheathing(Black) is a strong alternative worth comparing directly against the top pick. 6 ft in total, comes with 120 pieces of heat shrink tubings, sufficient quantity and different sizes can meet your different demands. These braided wire loom are flexible, convenient and practical, can protect and prolong the life of wires, easy to install.\n\n4mm Diam 60mm Length, Fusion Fiber Optic Cable, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "What you will get",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ttSeda4RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6M77DX4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6M77DX4",
     "description": "OOKGKTN 800 PCS Fiber Optic Splice Sleeves is a strong alternative worth comparing directly against the top pick. Includes 800 fiber optic splice sleeves packed in 8 separate bags, 100 pieces per bag, plus a reusable storage box. 6mm outer diameter after shrinking.\n\n4mm Diam 60mm Length, Fusion Fiber Optic Cable is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "800 fiber optic splice sleeves packed in 8 separate bags",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MuTmJBgIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GJX59XC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GJX59XC",
     "description": "Uxcell Heat Shrink Tubing is the most affordable pick here that still clears the capability floor for this category. 55~+105°C (-67°f~221°f) ; voltage rating: 1000v.\n\n4mm Diam 60mm Length, Fusion Fiber Optic Cable, 1Pcs x heat shrink tubing ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Before shrink dia",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21q6Dl50fGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ8MYLJQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ8MYLJQ",
     "description": "60mm Fiber Heat Shrinkable Tube Splice Sleeves with Stainless Steel Transparent is a strong alternative worth comparing directly against the top pick. 60Mm fiber heat shrinkable tube splice sleeves for bare1 pin fiber core tube/ 1 pin drop fiber cable tube /2 pins drop fiber cable tube fiber protect tube.\n\n4mm Diam 60mm Length, Fusion Fiber Optic Cable is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "60Mm fiber heat shrinkable tube splice sleeves for bare1"
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hIzyW+pJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0861MQPHL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0861MQPHL",
     "description": "6mm diam, 60mm Length) Fusion Fiber Optic Cable is a strong alternative worth comparing directly against the top pick. 0mm;) weight:75g * 6; material: polyolefin, stainless steel. Clear sleeve makes it easy to detect splice before shrinkage, the fiber optic heat shrink tubes are tight and the metal support maintains its strength to prevent the fiber from breaking at the splice.\n\n4mm Diam 60mm Length, Fusion Fiber Optic Cable is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Product information",

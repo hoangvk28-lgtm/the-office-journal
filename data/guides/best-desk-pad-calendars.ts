@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ju+Cq82hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FLPNDP8T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FLPNDP8T",
     "description": "This calendar pairs a large 22 x 17-inch, 18-month calendar, July 2026 to December 2027, with a reusable double-layer PU leather backboard that protects the desk and can take a new pad later.\n\nIt was the most expensive calendar here at the time of writing, reflecting the backboard.",
     "specs": [
       "Size: 22 x 17\"",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Hq1rYzi0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWDYQBHX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWDYQBHX",
     "description": "The Taja is a compact, low-cost calendar: 17 x 12 inches with 2.3 x 2.3-inch daily squares on 120gsm paper, heavier than standard printer paper.\n\nThe product name says 2026–2027 but the description refers to 2027; confirm the months covered on the listing.",
     "specs": [
       "Size: 17 x 12\"",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hLTxuy2ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVGSF9WV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVGSF9WV",
     "description": "The AT-A-GLANCE is the calendar-year choice: January to December 2027, with Julian dates and ruled daily blocks, on paper AT-A-GLANCE says resists ink bleed.\n\nIt doesn't cover the rest of 2026, so pair it with something else for the remaining months.",
     "specs": [
       "Dates: January–December 2027",
@@ -128,7 +128,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xMdjEIPZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQT9L1RZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQT9L1RZ",
     "description": "The Aesthetic calendar runs from June 2026 to December 2027 in a minimalist black-and-white design and can hang on a wall as well as sit on a desk.\n\nIts size isn't stated in the listing summary.",
     "specs": [
       "Dates: June 2026–December 2027",
@@ -158,7 +158,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wrEuxRE+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTTF5V8X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTTF5V8X",
     "description": "The SUNEE is a large 22 x 17-inch academic-year calendar, July 2026 to December 2027, bound with a transparent film that SUNEE says keeps stains and dust off, with non-bleeding paper.\n\nIt costs less than the backboard calendar of the same size at the time of writing.",
     "specs": [
       "Size: 22 x 17\"",
@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sQ+O+K4zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B58WYNBY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B58WYNBY",
     "description": "The GuassLee covers June 2026 to December 2027 on 19 sheets, with paper designed to resist feathering and seepage, and can be used on a desk or wall.\n\nIt was tied for the lowest price here at the time of writing. Its size isn't stated in the listing summary.",
     "specs": [
       "Dates: June 2026–December 2027",

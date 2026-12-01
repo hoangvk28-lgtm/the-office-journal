@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415MO2GUByL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6Y762L5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6Y762L5",
     "description": "INNOCN 32\" 4K 120Hz / FHD 240Hz HDR400 USB-C 90W Monitor for MacBook/PC is the top pick in this comparison. Studio-grade color accuracy out of the box (delta e < 1) - achieve true-to-life color reproduction with factory-calibrated delta e < 1 precision. Ultimate single-cable solution for mac ecosystem (USB-C 90w) - declutter your workspace with powerful 90w USB-C connectivity.\n\nASUS ProArt PA279CRV 27 Inch 4K UHD USB-C HDR Professional Monitor for Mac is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Studio-grade color accuracy out of the box (delta e < 1)",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BiaZGDKRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BQPSX5CR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BQPSX5CR",
     "description": "ASUS ProArt PA279CRV 27 Inch 4K UHD USB-C HDR Professional Monitor for Mac is a strong alternative worth comparing directly against the top pick. 27-Inch 4K (3840 x 2160) LED backlight HDR display with 178 wide-view ips panel. 99% Dci-p3 and 99% adobe RGB coverage for accurate and vibrant color reproduction.\n\nSet next to INNOCN 32\" 4K 120Hz / FHD 240Hz HDR400 USB-C 90W Monitor for MacBook/PC, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-resolution display",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BAHZnTXeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1VHY39M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1VHY39M",
     "description": "CUNPU Z32UI06-TE 32 Inch 4K USB-C IPS Monitor for Laptop MacBook/Mac mini is a strong alternative worth comparing directly against the top pick. 4K ultra-HD cinematic visuals:32\" 4K (3840x2160) ips display with 138 ppi delivers razor-sharp, pixel-dense imagery, paired with 100% dci-p3 wide color gamut for true-to-life, studio-grade color reproduction. 65W USB-C power delivery lets you charge your laptop and transmit 4K video simultaneously with a single cable, eliminating desk clutter and streamlining your workspace.\n\nAgainst INNOCN 32\" 4K 120Hz / FHD 240Hz HDR400 USB-C 90W Monitor for MacBook/PC, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "4K ultra-HD cinematic visuals:32\" 4K (3840x2160) ips display with 138 ppi",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41R98Oj6zvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV1V12R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV1V12R7",
     "description": "ASUS VY27UQ 27 Inch 4K UHD IPS Computer Monitor is the best-value option in this roundup, priced lowest without a real capability gap. High-resolution 4K display: 27-inch uhd (3840 x 2160) resolution display with ips 178 wide viewing angle for sharp and immersive visuals. HDR-10 support: enhances bright and dark areas, delivers lifelike viewing experience with superior contrast and color accuracy.\n\nINNOCN 32\" 4K 120Hz / FHD 240Hz HDR400 USB-C 90W Monitor for MacBook/PC is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-resolution 4K display",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41f7dOeOBuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6PCXZ79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6PCXZ79",
     "description": "INNOCN 27\" 4K USB-C Monitor for Laptop MacBook/Mac mini is a strong alternative worth comparing directly against the top pick. Innocn computer monitor adopt high dynamic range (HDR) technology with professional color gamut delivers contrast and color performance that meets the display HDR 400, bring smooth images and video viewing experience.\n\n45°, Up/down±5\", 5°, 20°, ±90°, ergonomic design for daily usage, a detail worth checking closely before choosing between this and INNOCN 32\" 4K 120Hz / FHD 240Hz HDR400 USB-C 90W Monitor for MacBook/PC.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Real 4K uhd 3840*2160p monitor provide you top picture/video qulaity viewing experience",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jL878NbiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBBD6LB3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBBD6LB3",
     "description": "BenQ MA320U 32” 4K 3840x2160 Monitor for MacBook® Pro/Air is the top-tier pick in this comparison. Calibrated for macbook with benq’s exclusive color tuning, offering a vibrant p3 wide color gamut for macbook pro and macbook air. Connect and expand your macbook display with a single USB-C cable.\n\nAdjust brightness and volume directly from your macbook keyboard, a detail worth checking closely before choosing between this and INNOCN 32\" 4K 120Hz / FHD 240Hz HDR400 USB-C 90W Monitor for MacBook/PC.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Show mac colors",

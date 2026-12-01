@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gJ5KnBFrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KSJGCG8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KSJGCG8",
     "description": "Roland Ultimate Compact V-1HD+ HD Video Switcher is the top pick in this comparison. Professional HD switching solution for live events, livestreaming, or both at once. Standalone video switcher and 14-channel audio mixer for single operators.\n\nThe gap between this and Roland Professional A/V V-1HD HD Video Switcher isn't in the essentials, it shows up in compact and portable for fast set up.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Professional HD switching solution for live events",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qh+3s2naL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B017Y3JSZ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B017Y3JSZ8",
     "description": "Roland Professional A/V V-1HD HD Video Switcher is a strong alternative worth comparing directly against the top pick. 4 HDMI inputs: the v-1hd has 4 HDMI input connectors compatible with a variety of equipment. The v-1hd has large back-lit buttons for intuitive video switching even in low light conditions.\n\nRoland Ultimate Compact V-1HD+ HD Video Switcher lands in a similar spot overall, but the deciding factor between the two is compositing two videos in one screen using picture in picture or the split function is ideal for seminars and presentations.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "4 HDMI inputs",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wDSI4o0zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0847HM897?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0847HM897",
     "description": "Roland V-8HD HD Video Switcher is a strong alternative worth comparing directly against the top pick. Seamless mixing of up to eight HDMI sources in a lightweight and ultra-compact design for streamlined production. Five-layer effects and keying engine: advanced visual compositions with professional-grade effects and keying capabilities for creative live productions.\n\nHeld up against Roland Ultimate Compact V-1HD+ HD Video Switcher, both cover the basics equally well, what actually separates them is built-in multi-viewer preview monitor: integrated preview monitor with optional external display support for comprehensive source monitoring.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "All-HDMI workflow",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41F-LD8WeHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWKJPGPB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWKJPGPB",
     "description": "Roland V-1-4K, Compact is the priciest pick in this lineup. Professional 4K 60p switcher with HDR support and flexible connectivity. All-in-one design that’s easy to carry and set up, plus an intuitive panel layout with customizable pads and t-bar.\n\n0 outputs, multi-view output, and USB 4K 60p streaming output.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Professional 4K 60p switcher with HDR support",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iI6Pnl0QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0725HRMYL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0725HRMYL",
     "description": "Roland CB-BV1 Carrying Bag for V-1HD or V-1SDI Video Switcher (CB-BV1) is the most affordable pick here that still clears the capability floor for this category. Designed for use with the roland v-1hd or v-1sdi video switcher.\n\nSide by side with Roland Ultimate Compact V-1HD+ HD Video Switcher, the real difference worth noting is fleece interior and foam padding.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Designed for use with the roland v-1hd",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-WV6NgEJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D59RX4WQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D59RX4WQ",
     "description": "Roland Ultimate Compact V-1HD+ HD Video Switcher Bundle with Carrying Bag for is a strong alternative worth comparing directly against the top pick. Professional HD video switching solution with 14-channel audio mixer in a compact, portable unit for live events and livestreaming. Familiar interface that's quick to learn and features technology-assisted automatic switching to engage audiences.\n\nIncludes carrying bag designed specifically for the roland v-1hd/v-1sdi with durable exterior, fleece interior, and foam padding for protection, which is the main thing that distinguishes this pick from Roland Ultimate Compact V-1HD+ HD Video Switcher.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Professional HD video switching solution with 14-channel",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cVU9QxE8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08L9Q434Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08L9Q434Q",
     "description": "Roland V-02HD STR Video Switcher Web Streaming Bundle and UVC-01 is a strong alternative worth comparing directly against the top pick. Plug-and-play USB webcam operation for mac and windows computers. Uncompressed 1080p HD at 60 fps for engaging livestreams.\n\nThe gap between this and Roland Ultimate Compact V-1HD+ HD Video Switcher isn't in the essentials, it shows up in dedicated analog audio line input for live music versatility.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Input count fills up faster than expected once cameras, overlays, and playback sources are all counted, so plan with real margin.",
     "specs": [
       "Plug-and-play USB webcam operation for mac",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wWHR1h8zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K9Q97DY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K9Q97DY",
     "description": "Roland Professional A/V Multi-Format Video Switcher V-02HD is a strong alternative worth comparing directly against the top pick. Portable multi-format video mixer: powerful multi-format video mixer with integrated audio processing and video effects in a compact design. Replaces several standalone units including a simple switcher, high-quality scaler, input expander, audio solution, and inline video effects/composition.\n\nSmall enough to fit into equipment cases and camera bags for easy transport and setup, which is the main thing that distinguishes this pick from Roland Ultimate Compact V-1HD+ HD Video Switcher.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. NDI routing adds real network bandwidth and latency considerations, so plan your network setup before assuming NDI just works out of the box.",
     "specs": [
       "Portable multi-format video mixer",

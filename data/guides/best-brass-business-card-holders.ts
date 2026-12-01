@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TgiqSy1mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CPKLYY7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CPKLYY7",
     "description": "BAOHD Business Card Holder for Desk is the strongest all-around choice here. This metal business card holder has an elegant, sleek and contemporary look, and it's sturdy as well. Made of sturdy aluminum alloy, one-piece forming, anti-oxidation with a matte finish, light weight and won't bend or crack like other business card holders made out of plastic, wood, or lucite.\n\nWeighing this against PATIKIL Business Card Holder, excellent design, professional and sturdy ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Elegant & modern design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319b+KH4yOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B15GL16J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B15GL16J",
     "description": "PATIKIL Business Card Holder is the most affordable pick here that still clears the capability floor for this category. Slim body design, easy to carry.\n\nThe gap between this and BAOHD Business Card Holder for Desk isn't in the essentials, it shows up in open the flip cover through the buckle, then put your business card inside it.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "93Mmx60mmx8mm / 3.66\"x2.36\"x0.32\"; material: aluminum alloy",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vMhdRqxnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4GJBVF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4GJBVF9",
     "description": "Amyhill 2 Pcs Wood Business Card Holder Display for Desk Gold Card Stand is the premium option here, positioned above the rest on price. Package includes 2 pieces of business card displays, ideal for your business card display, enough quantity for you to use and replace, and you can also share with your family and friends.\n\nAgainst BAOHD Business Card Holder for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Enough to use",

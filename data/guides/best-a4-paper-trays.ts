@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fxHlhhtSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZVPHMJ4",
     "description": "FANXIYQ 4-Tier Acrylic Paper Tray Organizer is the top pick in this comparison. 4 Spacious tiers let users organize homework, lesson plans, art supplies, office documents, and stationary. Made from 5mm industrial-grade acrylic, these trays resist warping and support heavy stacks of textbooks, documents, and craft materials.\n\nHeld up against RHONZHAO Letter-Size Tray, both cover the basics equally well, what actually separates them is simply stack the trays and start organizing instantly.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "4 Spacious tiers let users organize homework",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21H+yJ-6gPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM2CL364?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM2CL364",
     "description": "RHONZHAO Letter-Size Tray is a strong alternative worth comparing directly against the top pick. The paper tray adopts a simple and fashionable shape, without adding any decorative elements, giving a simple and sophisticated aesthetic, well suited to your workplace without being monotonous. Every tray is free-standing and stackable.\n\nFANXIYQ 4-Tier Acrylic Paper Tray Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Superb quality",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21gutJUVD8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S26CK67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S26CK67",
     "description": "Amazon Basics Rectangular Plastic Desk Organizer Bundle is the best-value option in this roundup, priced lowest without a real capability gap. Bundle includes the letter tray (2-pack) and the accessory tray for keeping papers and desktop accessories neatly contained and easy to access. Made of durable hard plastic for long-lasting reliable strength; available in black or white (each sold separately).\n\nFANXIYQ 4-Tier Acrylic Paper Tray Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Bundle includes the letter tray (2-pack) and the accessory",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516X+ZQ5NNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C74TRFG6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C74TRFG6",
     "description": "25\" is the priciest pick in this lineup. These durable plastic storage baskets in bulk are great for organizing school supplies and papers in the classroom.\n\nSet next to FANXIYQ 4-Tier Acrylic Paper Tray Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "These durable plastic storage baskets in bulk",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516QYGLiNaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4CWGDD3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4CWGDD3",
     "description": "AZFUNN Desk Metal Mesh Basket is a strong alternative worth comparing directly against the top pick. This is a single-tier desktop organizer designed for classroom, categorizing and managing items such as documents, mail, memos, magazines, receipts, bills, materials and more. The file basket are made of fine mesh metal, die-cast in one piece, lightweight, and structurally robust for long-lasting use, with an industrial metal style.\n\nFANXIYQ 4-Tier Acrylic Paper Tray Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Single desk tray organizer",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51TgFYXAtKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQ5XPRLJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQ5XPRLJ",
     "description": "Zmpkhba 8 Pack Paper Organizer Baskets Trays is a strong alternative worth comparing directly against the top pick. Set of 8: package includes 8 plastic file organizer baskets, featuring 4 soft pastel colors, blue, pink, green, and white, with two of each color included; ample quantity helps organize multiple categories. 9 cm), offering a spacious interior that easily holds letter-size documents, folders, and other office supplies.\n\nSet next to FANXIYQ 4-Tier Acrylic Paper Tray Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Set of 8: package includes 8 plastic file organizer baskets",

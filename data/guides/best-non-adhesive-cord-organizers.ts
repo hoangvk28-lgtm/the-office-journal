@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fqCIN4TKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078W51191?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078W51191",
     "description": "Coralpearl Desk Cable Drop Clips Non-Adhesive is our overall pick in this lineup. Coralpearl weighted desk cable drop clips are made of high-quality plastic/silicone material in black and white color packs, with no toxic or unpleasant smell.\n\nWell suited to keeping your desktop tidy and cables under control, which is the main thing that distinguishes this pick from INCHOR Cord Organizer.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Coralpearl weighted desk cable drop clips",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51sq2Y-9DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHNYVV8D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHNYVV8D",
     "description": "INCHOR Cord Organizer is a strong alternative worth comparing directly against the top pick. Our cord organizer are super useful for organizing cables. This phone cord holder for desk comes with a strong 3m adhesive pad that can adhere to any smooth and clean surfaces at home or office, such as glass, plastic, metal or wood tables, desks and walls.\n\n26 inch (6mm), a detail worth checking closely before choosing between this and Coralpearl Desk Cable Drop Clips Non-Adhesive.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Cable holder for car",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O2vlYWoLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNSYPZBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNSYPZBQ",
     "description": "Flezoo 12PCS Black Adhesive Cable Clips Cord Organizer for Wire Management is the most affordable pick here that still clears the capability floor for this category. The product includes a total of 12 packs of black cable clips. Our adhesive cable clips are well-designed and can firmly adhere to various surfaces such as wood, wall, plastic, glass, metal, or rubber.\n\nCoralpearl Desk Cable Drop Clips Non-Adhesive lands in a similar spot overall, but the deciding factor between the two is simply peel off the protective film from the cable holder and apply it to the desired surface.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Packaging instructions",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DOzWw76ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B081HH5X61",
     "description": "Nettbe 60 PCS 6 Inches Reusable Cable Ties is a strong alternative worth comparing directly against the top pick. Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times. This cable organizer can be use in wrap all of loose cords.\n\nSide by side with Coralpearl Desk Cable Drop Clips Non-Adhesive, the real difference worth noting is easily used and removed or adjust the cable ties when you need.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Reusable cable ties are made from premium nylon adhesive materials can be environmentally used multiple times",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dUxv8gQhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBRK59J7",
     "description": "9 Pack Cord Organizer Magnetic Cable Clips Adhesive Wire Management 1s Lock is a strong alternative worth comparing directly against the top pick. Secure magnetic grasp opening and closing allow easy cord in, and powerful magnetic lock the organizer firmly to hold any charging head without falling off, more convenient to pull the cables out for smoothly using. Please clean the desired surface with rubbing alcohol (not household cleaners) before sticking, keep pressing for 30 seconds to enhance the adhesion of the sticky pad.\n\nSet next to Coralpearl Desk Cable Drop Clips Non-Adhesive, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Keeping all cords organized",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MHdY3ncDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBVCL44N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBVCL44N",
     "description": "Lamicall 8 Pack Cord Organizer is a strong alternative worth comparing directly against the top pick. Our cord holder clips feature an innovative spring open-close mechanism, combine with the unique design of the spring's 60° rotation shaft and thoughtful angled opening. Unlike ordinary 3m adhesive tapes, our cable holder organizer utilizes the stronger acrylic adhesive.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "1S spring-lock design",

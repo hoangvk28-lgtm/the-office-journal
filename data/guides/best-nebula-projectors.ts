@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zseHxGUTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHW11C8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHW11C8H",
     "description": "NEBULA Capsule 3 Portable Projector is the top pick in this comparison. Super-sized screen, portable design: capsule 3 is an all-new ultra-portable google tv projector licensed by netflix. Take the big screen anywhere: with a max screen size of 120 inches, capsule 3 delivers a cinema-level experience you can take with you anywhere.\n\nWeighing this against soundcore Nebula P1i Portable Projector with Flippable Speaker, the 1080p display with 200 lumens of brightness makes movies shine for an immersive watching experience ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Super-sized screen, portable design",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41YUwEmuyLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQKGS5JF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQKGS5JF",
     "description": "Soundcore Nebula P1i Portable Projector with Flippable Speaker is the most affordable pick here that still clears the capability floor for this category. Rotate the 20w (2 x 10w) dolby audio speakers 90° side to side or 200° up and down for sound that follows your vibe, well suited to any setup or scene. True brightness, real clarity: enjoy lifelike details with tüv‑certified 380 ANSI lumens and 1080p full HD resolution that make every movie night pop.\n\nThe gap between this and NEBULA Capsule 3 Portable Projector isn't in the essentials, it shows up in designed for consistent viewing: all‑glass lenses and fully sealed optical engine resist dust and wear, keeping every frame crisp and clear even after hours of play.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Flippable audio magic",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31n2EB8ebmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BCWNQPQ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BCWNQPQ7",
     "description": "NEBULA Capsule 3 Laser Outdoor Portable Mini Smart TV Projector is a strong alternative worth comparing directly against the top pick. 5-hour movie or listen to 8 hours of music on a single charge with capsule 3 laser, making it well suited to extended viewing. Get all the content you need: elevate your entertainment with google tv, google assistant, google cast, and officially-licensed netflix.\n\nNEBULA Capsule 3 Portable Projector covers similar ground, though 8w dolby digital speakers fill the room with crisp, immersive audio, making every viewing a sonic delight with this capsule 3 laser projector is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Laser engine to illuminate your world",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cu-9kIE3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHW168LV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHW168LV",
     "description": "NEBULA Mars 3 Air Portable Outdoor Projector is a strong alternative worth comparing directly against the top pick. Take the big screen anywhere: this portable google tv projector lets you watch all of your favorite content and apps, including netflix, wherever you are. Enjoy a truly cinematic experience with rich detail and high clarity thanks to the 1080p HDR display and 400 ANSI lumens brightness.\n\n5 hours of movies and series, or listen to up to 8 hours of music.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Take the big screen anywhere",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31odRqwyx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQL6HLQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQL6HLQ3",
     "description": "Soundcore Nebula P1 Portable Projector with Detachable Speakers is a strong alternative worth comparing directly against the top pick. Unlock, detach, and place the speakers wherever you like for true stereo sound exactly where you’re sitting. 709 color coverage for accurate, lifelike visuals.\n\nSide by side with NEBULA Capsule 3 Portable Projector, the real difference worth noting is from living room walls to bedroom ceilings to backyard surfaces, nebula p1’s dual-arm 130° gimbal holds its position without drift or wobble for stable projection.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Cinematic audio, anywhere you go",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wxQxfBMQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBQ7XP2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBQ7XP2H",
     "description": "NEBULA Cosmos 4K SE Portable Projector is a strong alternative worth comparing directly against the top pick. 4K dolby vision, huge 200″ screen: enjoy stunning 4K visuals, 40× higher brightness, 50× better contrast, and true-to-life colors with dolby vision. Experience true-to-life colors in every frame, enhanced contrast, optimized grayscale, and smoother visuals.\n\nGoogle tv with 4K netflix: enjoy a personalized selection of content tailored just for you, and experience netflix in 4K with google tv, no external dongles needed, which is the main thing that distinguishes this pick from NEBULA Capsule 3 Portable Projector.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "4K dolby vision, huge 200″ screen: enjoy",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rCgbbYtRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYV2CGTK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYV2CGTK",
     "description": "Nebula X1 4K Laser Projector is a strong alternative worth comparing directly against the top pick. Dolby vision brings the contrast and depth that streaming services encode but most displays discard. See every shade of darkness with ultra-high contrast: experience deeper blacks and sharper shadow detail for more immersive viewing.\n\nNEBULA Capsule 3 Portable Projector lands in a similar spot overall, but the deciding factor between the two is edge-to-edge 4K sharpness on up to a 300-inch screen: enjoy sharp, accurate detail across the entire image with no color fringing or edge softness.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Certified cinema-grade color",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mIq2z4JqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1C4XMRJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1C4XMRJ",
     "description": "Nebula X1S 4K Triple Laser Projector is the priciest pick in this lineup. A complete home cinema system in one box: the nebula x1s brings together a 4K triple laser projector and two wireless satellite speakers for a full home cinema experience. 2 soundstage powered by flexwave, filling the room with 200w of immersive audio and dolby audio support.\n\n2020 color ends up being the detail that matters most for most buyers.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "A complete home cinema system in one box",

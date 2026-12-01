@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "This pad explicitly states compatibility with laptops from ultra-portable 14-inch up to 18-inch, using three magnetic frames to maximize cool air pressure for different sizes, a genuine size-adaptive design rather than a fixed pool. Its 140mm brushless fan spins up to 3000 RPM.\n\nAdaptive frame system for different laptop sizes including 16-inch. On price, it's actually priced above Kootek Laptop Cooling Pad Cooler Stand with 5 Quiet Fans, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Premium price may not suit budget-conscious buyers.",
     "specs": [
       "14-18 inch adaptive frames",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "This pad's 12-17 inch range comfortably covers 16 inches, and its 5-fan design with selectable modes offers real flexibility at a much lower price than the Razer pick above. Six height settings add strong ergonomic range.\n\nOn the other side, USB-An only.",
     "specs": [
       "12-17 inch range",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41gz99dN58L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00439G59E?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00439G59E",
     "description": "This pad's stated range caps exactly at 16 inches, a precise fit rather than a stretch beyond a wider general-purpose range. Dual fans powered via USB-A keep the design simple, and rubber grips protect both the laptop and furniture from heat.\n\nOn the other side, USB-An only, no USB-C.",
     "specs": [
       "Up to 16 inch, precise cap",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "6 to 19-inch range comfortably covers 16-inch gaming laptops, and its documented 44 degree Celsius temperature drop in 90 seconds is among the strongest cooling claims in this research pool. A removable dust filter and 3-port USB hub round out the feature set.\n\nThe real tradeoff against that pick: Up to 70dB is loud for a quiet office.\n\nOn the other side, Larger, heavier design.",
     "specs": [
       "15.6-19 inch range",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Jqy02xExL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN",
     "description": "6 inches, just under the 16-inch mark. It's included here as an honest caveat, a 16-inch laptop's base may extend slightly beyond this pad's designed surface. Confirm your laptop's exact footprint before choosing this pick over one with a stated range that reaches 16 inches or beyond.\n\nOn the other side, 9-fan design adds bulk.",
     "specs": [
       "12-15.6 inch range, just under 16 inches",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41HgpVRGRnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C",
     "description": "Rated up to 17 inches, this pad comfortably covers a 16-inch laptop and adds a different feature from the other picks: soft neoprene material on its underside specifically for lap comfort, not just desk use. Dual fans provide the core cooling function.\n\nOn the other side, USB-An only.",
     "specs": [
       "Up to 17 inch, covers 16-inch comfortably",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41G2xwm5j-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TR4B31B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TR4B31B",
     "description": "Teskyer Hard Plastic ID Badge Holder is the top pick in this comparison. Heavy-duty polycarbonate construction resists cracks, scratches and yellowing, making it ideal for teachers, nurses, office staff, security personnel and event workers who wear id badges every day. Designed to hold two standard-size cards tightly, keeping work ids, access cards, cac cards or credit cards securely in place without slipping out.\n\nAgainst GOVO T4 Badge Holder No-Clip Version, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Built for daily use",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rWKQmicIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07X52C1C8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07X52C1C8",
     "description": "GOVO T4 Badge Holder No-Clip Version is a strong alternative worth comparing directly against the top pick. The eyelet for connecting to lanyard or carabiner is made from manganese steel making it strong and durable. It holds cards well no matter it is loaded with 1 card or 4 cards.\n\nHeld up against Teskyer Hard Plastic ID Badge Holder, both cover the basics equally well, what actually separates them is the govo t4 can be used as a wallet thanks to its’ 4 cards capacity.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Of govo t4 badge holder",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RlHxqCMZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J4BMF79",
     "description": "MNGARISTA Retractable Badge Holder, Heavy Duty Carabiner Clip Keychain Badge is a strong alternative worth comparing directly against the top pick. The set is composed of PC retractable keychain and PC badge holder, heavy-duty original design, durable and stylish! 5 inches, and the door can be opened quickly and easily without pulling out the key.\n\nTeskyer Hard Plastic ID Badge Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Original design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-6tp4R85L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07C2439BH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07C2439BH",
     "description": "GOVO T4 Badge Holder/Wallet is the premium option here, positioned above the rest on price. The holder’s body and screen are made from 2mm thick polycarbonate and secured by steel fasteners. The only badge holder equipped with steel wire spring that holds cards well, whether loaded with 1 or 4 cards.\n\nThe gap between this and Teskyer Hard Plastic ID Badge Holder isn't in the essentials, it shows up in clip is made from manganese steel, stronger than standard steel.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Durable and light weight",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TNcN5d5YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B017TH4OPI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B017TH4OPI",
     "description": "Specialist ID Vertical Top Load Three Card Badge Holder is a strong alternative worth comparing directly against the top pick. 3 Cards - all cards load from top of sturdy rigid case (can hold 3 standard cr80 30 credit / drivers license sized badges) - spid-9070.\n\nSet next to Teskyer Hard Plastic ID Badge Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Hard plastic vertical format I.d",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51usSFAEiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07D7HYJ83?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07D7HYJ83",
     "description": "ID Stronghold - RFID Blocking Secure Badge Holder - Duolite 2 Card ID Holder is a strong alternative worth comparing directly against the top pick. 56 mhz signals to prevent electronic skimming, badge cloning, and data theft while allowing clear visibility of your id for workplace checks. Holds two iso7810 id-1 (credit card size) badges back-to-back; well suited to employees carrying building access, proximity, and smart id cards simultaneously.\n\nSet next to Teskyer Hard Plastic ID Badge Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Government-compliant electromagnetically opaque sleeve shields contactless smart cards from unauthorized reads",

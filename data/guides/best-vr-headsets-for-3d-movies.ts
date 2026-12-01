@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is the strongest all-around choice here. Get our best gorilla tag bundle yet with this amazon exclusive deal. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display.\n\nThe gap between this and 3D Virtual Reality Headset for Adults and Kids 3D VR Games Movies Play isn't in the essentials, it shows up in blend virtual objects with your physical space and experience two worlds at once in your vr headset.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41v4i6qWVOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK5213Q1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK5213Q1",
     "description": "3D Virtual Reality Headset for Adults and Kids 3D VR Games Movies Play is a strong alternative worth comparing directly against the top pick. Features built-in foldable bluetooth headphones for complete audio immersion while enjoying vr content. Well suited to watching 3D movies and playing virtual reality games with comfortable viewing experience for both adults and kids.\n\nSet next to Meta Quest 3 512GB, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Vr headset compatibility",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ECJtaXKCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHRQWLSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHRQWLSL",
     "description": "Virtual Reality Goggles is a strong alternative worth comparing directly against the top pick. Double spherical optical lens, restore the real image, more high-definition. Easy to set up and use, place the phone horizontally with reference to the center line, adjust pupil distance and object distance.\n\nThe gap between this and Meta Quest 3 512GB isn't in the essentials, it shows up in with a 100 degree wide-angle lens, the immersion is better.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "HD lens",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JNxYQZLkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYNWB269?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYNWB269",
     "description": "Virtual Reality Headset for Phone with Controller is a strong alternative worth comparing directly against the top pick. Let your smartphone become a virtual reality viewer, immerse yourself in a magical world of virtual reality and enjoy the latest vr games, movies and videos on high-resolution 3D effects.\n\nMeta Quest 3 512GB is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "3D vr headset view",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31mpAtZwE6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YRLKC6V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YRLKC6V",
     "description": "VR Headset 3D VR Glasses Universal Virtual Reality Goggles Support 360°Panorama is a strong alternative worth comparing directly against the top pick. Gaming and watching movies with virtual reality headsets work best when your eyes properly align with the screen box. 7-7 inch mobile phones, compatible with more types of large-screen mobile phones.\n\nSide by side with Meta Quest 3 512GB, the real difference worth noting is this premium vr headset is the well suited present for father's day, halloween, easter, or christmas.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Support for myopia users",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+gnubx7dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4CF194B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4CF194B",
     "description": "VR Headset for Phone is a strong alternative worth comparing directly against the top pick. This vr headset for phone weighs only 13oz (about 368g), lighter than a regular bottle of mineral water. Our virtual reality headsets feature lenses with 94% light transmittance, plus anti-reflective and blue light-blocking coatings, no more dry, tired eyes during long vr movies or gaming sessions.\n\nWeighing this against Meta Quest 3 512GB, this virtual reality headset boasts a sleek, user-friendly design with no fancy parts ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Light & comfortable",

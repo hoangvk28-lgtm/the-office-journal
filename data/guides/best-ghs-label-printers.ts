@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51I0WzCnXqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071LBQ1WT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071LBQ1WT",
     "description": "Avery® UltraDuty® GHS Chemical Labels for Laser Printers is the strongest all-around choice here. 1500 Award-winning labels: avery ultraduty ghs chemical labels are designed for laser printers. Avery ultraduty ghs chemical labels feature a high-performance adhesive passes the bs5609 sec.\n\nAvery® UltraDuty® GHS Chemical Labels for Pigment Inkjet Printers covers similar ground, though chemical-resistant labels also resist abrasion uv fading tearing and harsh temperatures is what tips the choice one way or the other.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "1500 Award-winning labels: avery ultraduty ghs chemical labels are designed for laser printers",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rMYzMAWOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B072BRVP4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B072BRVP4L",
     "description": "Avery® UltraDuty® GHS Chemical Labels for Pigment Inkjet Printers is a strong alternative worth comparing directly against the top pick. 600 Award-winning labels: designed for pigment-based inkjet printers such as hp officejet pro and epson workforce pro. Use the free award-winning avery ghs wizard on the avery industrial site to create your labels.\n\nSet next to Avery® UltraDuty® GHS Chemical Labels for Laser Printers, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "600 Award-winning labels: designed for pigment-based inkjet printers",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/510vH0jBZ0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XLGCP9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XLGCP9M",
     "description": "Avery® UltraDuty GHS Chemical Labels for Laser Printers is a strong alternative worth comparing directly against the top pick. 600 Award-winning labels: avery ultraduty ghs chemical labels are designed for laser printers. Com/ghs to create your labels.\n\nSet next to Avery® UltraDuty® GHS Chemical Labels for Laser Printers, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "600 Award-winning labels: avery ultraduty ghs chemical labels are designed for laser printers",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315twK5rdhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H3B8FFY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H3B8FFY",
     "description": "LabelTac LT4 Thermal Transfer Label Printer is the premium option here, positioned above the rest on price. Take label creation into your own hands with the labeltac 4 industrial labeling system. Accepts 1/2 inch to 4 inch wide lt4/ltpx compatible labeltac supplies, available in a wide variety of colors and application uses - print labels as you need them, when you need them.\n\nAvery® UltraDuty® GHS Chemical Labels for Laser Printers covers similar ground, though switching out supply and ribbon in the labeltac 4 printer is effortless and stress-free is what tips the choice one way or the other.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Take label creation into your own hands with the labeltac 4 industrial",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517+hJ6rEfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B010Q6BJJS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B010Q6BJJS",
     "description": "Avery UltraDuty GHS Chemical Labels for Laser Printers is a strong alternative worth comparing directly against the top pick. Resistant to chemicals abrasion uv water and extreme temperatures (bs5609 sec. Works on metal plastic painted surfaces fiber polycarbonate glass and more.\n\nAvery® UltraDuty® GHS Chemical Labels for Laser Printers covers similar ground, though print on demand with free templates on the avery industrial site is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Resistant to chemicals abrasion uv water and extreme temperatures",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41B+D0RfgaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TRTVMGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TRTVMGV",
     "description": "Small Write-On GHS and HMIG Combo Label with GHS Hazard Symbols is a low-cost pick that doesn't skip the essentials. All of our labels are printed in the united states. Our rectangle labels are made with semi-gloss paper and eco-friendly ink.\n\nAvery® UltraDuty® GHS Chemical Labels for Laser Printers lands in a similar spot overall, but the deciding factor between the two is 500 Labels per roll: there are 500 labels on a roll.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Made in the usa",

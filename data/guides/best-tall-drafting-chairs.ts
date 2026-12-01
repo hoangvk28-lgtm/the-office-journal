@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31y6A9-nnZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B41X9SMT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B41X9SMT",
     "description": "Primy Drafting Chair Tall Office Chair with Flip-up Armrests Executive is the strongest all-around choice here. This ergonomic chair has a curved backrest, which perfectly fits your body curve. The breathable mesh back of the seat and the 3 inch thick streamlined seat cushion are soft and elastic enough to reduce the discomfort caused by sitting for a long time.\n\nSynorla Ergonomic Tall Drafting Chair-Mesh Desk Chair with Flip-Up Arms covers similar ground, though 360°rotating chairs can facilitate communication is what tips the choice one way or the other.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Lumbar support on a drafting chair is typically thinner and less adjustable than on a dedicated ergonomic office chair, so long seated sessions may need a cushion.",
     "specs": [
       "Adjustable drafting chair",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+NW94MQbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR2HL6J8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR2HL6J8",
     "description": "Synorla Ergonomic Tall Drafting Chair-Mesh Desk Chair with Flip-Up Arms is a strong alternative worth comparing directly against the top pick. The ergonomic design adapts seamlessly to high drafting tables and standard office desks. Featuring adjustable seat height (max 9 in), flip-up armrests, and a repositionable footrest, this tall office chair offers precise customization for both drafting tasks and everyday office use.\n\nThe gap between this and Primy Drafting Chair Tall Office Chair with Flip-up Armrests Executive isn't in the essentials, it shows up in the adjustable lumbar support minimizes lower back pain and promotes healthy posture, ensuring comfort during intensive design work or routine office tasks.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A drafting chair's higher seat range only pays off at standing-desk height, roughly 40 to 44 inches, so measure your actual desk before assuming it fits.",
     "specs": [
       "Ergonomic drafting chair",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ibUH4miML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C73DB8LV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C73DB8LV",
     "description": "ErGear Drafting Chair with Footrest Ring and Flip-Up Arms for Tall Desks is a strong alternative worth comparing directly against the top pick. 7′′ foot ring to provide a comfortable resting place for your feet. The tall desk chair has a 33% thicker seat to help reduce pressure on your hips while conforming to the contour of your body.\n\nPrimy Drafting Chair Tall Office Chair with Flip-up Armrests Executive covers similar ground, though the standing desk chair features an extra-large base and heavy-duty caster wheels to support up to 300 lbs, even at the tallest height is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Lumbar support on a drafting chair is typically thinner and less adjustable than on a dedicated ergonomic office chair, so long seated sessions may need a cushion.",
     "specs": [
       "Adjustable foot ring",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fnE8wPKJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDNH8YJ1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDNH8YJ1",
     "description": "SONGMICS Drafting Chair is a low-cost pick that doesn't skip the essentials. The curved back comfortably fits your body while the height-adjustable sponge lumbar pad supports your spine. 90 degree flip up armrests: maximize your space with armrests that fold up 90 degrees.\n\nSide by side with Primy Drafting Chair Tall Office Chair with Flip-up Armrests Executive, the real difference worth noting is stay cool at your standing desk or home bar counter.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A drafting chair's higher seat range only pays off at standing-desk height, roughly 40 to 44 inches, so measure your actual desk before assuming it fits.",
     "specs": [
       "Ergonomic lumbar support design",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WH3kGUDcS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B098Q9LL98?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B098Q9LL98",
     "description": "Armless Drafting Chair Tall Office Chair Adjustable Height High Back Ergonomic is a strong alternative worth comparing directly against the top pick. The ergonomic designed back of the tall office chair can fit your body curve well to provides full back support. Armless mesh drafting chair allows your body closer to the desk while in use, while not in use you can easily slip the high desk chair under the desk for space saving.\n\nHeld up against Primy Drafting Chair Tall Office Chair with Flip-up Armrests Executive, both cover the basics equally well, what actually separates them is the seat board made of fsc-certified wood.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Lumbar support on a drafting chair is typically thinner and less adjustable than on a dedicated ergonomic office chair, so long seated sessions may need a cushion.",
     "specs": [
       "Multi functions",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31quHpd5ztL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW8MRRGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW8MRRGZ",
     "description": "BOLISS Drafting Tall Office Chair 400lbs High Back Standing Desk Chair is the top-tier pick in this comparison. Built for professionals who work long shifts, this ergonomic chair features a 3d adjustable headrest with 4-level adjustment to cradle your neck.\n\nWeighing this against Primy Drafting Chair Tall Office Chair with Flip-up Armrests Executive, 400 lbs load capacity & noise-reducing base: constructed for exceptional durability, this high-back chair has passed rigorous structural testing to support up to 400 pounds safely ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A drafting chair's higher seat range only pays off at standing-desk height, roughly 40 to 44 inches, so measure your actual desk before assuming it fits.",
     "specs": [
       "Versatile drafting chair",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316JA5WdypL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNW5GC69?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNW5GC69",
     "description": "Drafting Chair Tall Office Chair for Standing Desk is a strong alternative worth comparing directly against the top pick. This tall office chair is an excellent match for standing desks. Enjoy all-day comfort with this tall office chair for standing desk.\n\nSide by side with Primy Drafting Chair Tall Office Chair with Flip-up Armrests Executive, the real difference worth noting is customize your seating experience with this ergonomic high office chair.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Lumbar support on a drafting chair is typically thinner and less adjustable than on a dedicated ergonomic office chair, so long seated sessions may need a cushion.",
     "specs": [
       "well suited to standing desks",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gVi4KhZ1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXB1BH4V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXB1BH4V",
     "description": "Drafting Chair, Tall Office Chair for Standing Desk, High Executive Leather is a strong alternative worth comparing directly against the top pick. The standing chair seat cushion and backrest are generously padded with soft natural sponge, ensuring a plush and comfortable sitting experience. Our office drafting chair is crafted with precision to offer the ultimate ergonomic experience.\n\nWeighing this against Primy Drafting Chair Tall Office Chair with Flip-up Armrests Executive, this ergonomic drafting chair offers smooth adjustment, adapting easily to drafting tables, high desks, and tall workstations ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A drafting chair's higher seat range only pays off at standing-desk height, roughly 40 to 44 inches, so measure your actual desk before assuming it fits.",
     "specs": [
       "Built for standing desk & elevated workstations",

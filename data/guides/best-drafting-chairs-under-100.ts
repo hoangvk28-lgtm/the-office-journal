@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uA1B1K8HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YCY8JWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YCY8JWY",
     "description": "SUPERJARE Drafting Chair with Backrest is the top pick in this comparison. 6\" height stroke and a 360-degree rotating seat. Comes with a detachable backrest and an adjustable circular metal footrest.\n\nAgainst SUPERJARE Drafting Chair with Backrest (360° swivel & adjustable), the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: &300 lbs weight capacity: built with a reinforced chrome metal base and industrial-grade casters.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "360° swivel & adjustable height for counters: equipped with a",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LELeF-qfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082F6Z98J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082F6Z98J",
     "description": "SUPERJARE Drafting Chair with Backrest (360° swivel & adjustable) is a strong alternative worth comparing directly against the top pick. 6\" height stroke and a 360-degree rotating seat. Comes with a detachable backrest and an adjustable circular metal footrest.\n\nCompared with SUPERJARE Drafting Chair with Backrest, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: & 300 lbs weight capacity: built with a reinforced chrome metal base and industrial-grade casters.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "360° swivel & adjustable height for counters: equipped with a",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NElNtvUXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8KX7LB6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8KX7LB6",
     "description": "Brick Attic Drafting Chair with Backrest, Adjustable Foot Rest Rolling Stool is a strong alternative worth comparing directly against the top pick. 6-inch five-star casters drafting chair, less prone to tipping over and more stable. 75 inches, making it suitable for users of varying heights.\n\nAgainst SUPERJARE Drafting Chair with Backrest, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: the pu leather backrest of this standing chair can be removed as needed.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "15.8-inch cushion, more suitable for the comfortable size of most",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31CkDHb+PML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08B87QY7C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08B87QY7C",
     "description": "BestOffice | Tall Drafting Chair | Black | with Lumbar Support is the most affordable pick here that still clears the capability floor for this price tier. Drafting chair comes with all hardware & necessary tools. New mid back drafting chair designed with human-oriented ergonomic construction that lasts long and thickly cushioned for maximum comfort.\n\nSet it next to SUPERJARE Drafting Chair with Backrest and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: ergonomic drafting chair covered by breathable mesh and mid back lumbar support protecting your spinal.\n\nChoose this if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Drafting chair comes with all hardware & necessary tools",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QWWjPKw7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ9GJNWR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ9GJNWR",
     "description": "Marsail Drafting Chair is the priciest pick in this lineup. 9” adjustable range, so it suits a variety of users. 15” thick high-quality foam seat, delivering exceptional comfort during extended work sessions.\n\nIt sits close to SUPERJARE Drafting Chair with Backrest on paper, so the real decision comes down to a specific detail rather than a big capability gap: designed for maximum comfort, this tall office chair has an adjustable 2d lumbar support helping promote better posture and circulation.\n\nThis fits best if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "This drafting chair boasts a maximum seat height of 30.7” with an",

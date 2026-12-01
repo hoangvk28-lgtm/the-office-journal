@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "9",
     "imageUrl": "https://m.media-amazon.com/images/I/318zbGjhbiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YS1QQNX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YS1QQNX",
     "description": "A Lenovo-branded lock built specifically for the NanoSaver slot documented on current ThinkPad generations, sold under Lenovo's own accessory line rather than a third-party brand claiming compatibility. This removes the guesswork of matching a Kensington-branded lock to Lenovo's documented slot type.\n\nHighest rating in this comparison. On price, it comes in below Kensington NanoSaver Combination Laptop Lock, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Only fits ThinkPad models confirmed to use the NanoSaver slot.",
     "specs": [
       "NanoSaver slot, Lenovo-branded",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "273",
     "imageUrl": "https://m.media-amazon.com/images/I/31aTmwV+A2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK",
     "description": "Kensington's own NanoSaver lock, which invented and documents the Nano slot standard current Lenovo ThinkPad guides reference.\n\nOn the other side, Nano slot only, a narrow compatibility pool.",
     "specs": [
       "Nano slot, resettable 4-wheel dial with online recovery",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1447",
     "imageUrl": "https://m.media-amazon.com/images/I/41uKp7JP60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W",
     "description": "Not every Lenovo model uses the NanoSaver slot the ThinkPad-specific picks above target.\n\nOn the other side, Standard slot only.",
     "specs": [
       "Resettable 4-wheel dial, 10,000 combinations",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "179",
     "imageUrl": "https://m.media-amazon.com/images/I/41UwYgqbkOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XG2B9SB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XG2B9SB",
     "description": "The keyed counterpart to the Kensington NanoSaver combination lock, built for the same ThinkPad NanoSaver slot with a pivot-and-rotate cable head for one-handed attach even with the smaller Nano head geometry. Kensington explicitly names Lenovo among supported brands for this Nano-slot lock.\n\nThe real tradeoff against that pick: No online recovery path if a key is lost, unlike the combination Nano lock.\n\nOn the other side, Narrower compatibility than the Standard-slot picks.",
     "specs": [
       "Nano slot, Lenovo-named compatibility per Kensington",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/41gr1hkG9IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRTMT316?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRTMT316",
     "description": "Covers Standard, Nano, and Wedge slots in one lock body, solving the exact Lenovo compatibility question this article addresses: whether your specific model uses ThinkPad's NanoSaver slot or the more common Standard slot other Lenovo lines use. A full 360-degree rotatable head adds flexible cable routing.\n\nNon-ThinkPad slot type before buying.\n\nOn the other side, Minimal review history at time of research.",
     "specs": [
       "Interchangeable Standard, Nano, and Wedge tips",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "338",
     "imageUrl": "https://m.media-amazon.com/images/I/31s5DAKG6ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01K1JUO14",
     "description": "A 10mm pivoting lock head with hidden-pin anti-pick technology, built for the Standard slot most non-ThinkPad Lenovo laptops use, giving the highest rating among the Standard-slot picks in this comparison. The hinged cable-to-head connection avoids awkward locking angles.\n\nOn the other side, No backup code if both keys are lost.",
     "specs": [
       "10mm pivoting anti-pick tubular lock head",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "56",
     "imageUrl": "https://m.media-amazon.com/images/I/21wh6b9wJwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L",
     "description": "The lowest-priced Standard-slot lock in this comparison, with a 5-foot anti-shearing cable and one-handed slider attachment. The resettable 4-wheel dial matches the mechanism of the pricier Standard-slot picks here at a fraction of the cost.\n\nOn the other side, Standard slot only, not compatible with NanoSaver ThinkPad models.",
     "specs": [
       "Standard slot, resettable 4-wheel dial",

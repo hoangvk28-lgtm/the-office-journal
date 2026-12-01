@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "53,313 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31z5JT0yL+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC",
     "description": "A low-cost, moderately sized vertical mouse that pairs simply with a laptop's USB-A port, though buyers should check the current listing for whether a dongle storage slot is included given the higher loss risk of mobile use.\n\nRuns on AA batteries rather than a rechargeable cell, which is worth factoring into your travel bag weight even though it means never needing to remember a charging cable.\n\nAA batteries mean no charging cable to remember. Both are worth keeping in mind before deciding.",
     "specs": [
       "2.4GHz USB-A dongle",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "13,635 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nb5ALnDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S",
     "description": "A more compact body than most vertical mice, which meaningfully eases the portability-versus-ergonomics tension for laptop users who don't want to carry a bulky mouse.\n\n4GHz dongle connectivity gives a fallback if you don't want to use the dongle, and the rechargeable battery avoids AA weight, though its battery life under a frequent sleep-wake mobile pattern will likely run shorter than the quoted steady-use figure.",
     "specs": [
       "Compact body",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "15,431 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31rCoH07kzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BFCVJZC",
     "description": "A rechargeable option at a budget price, avoiding AA battery weight for laptop travel while keeping the cost close to entry-level picks.\n\nAs with most vertical mice, this needs a proper mousepad or reasonably flat surface for reliable tracking, a genuine limitation if you often work from a coffee table, your lap, or an uneven café table.\n\nNo AA weight for travel. That said, USB-An only, needs an adapter for USB-C-only laptops.",
     "specs": [
       "2.4GHz USB-A dongle",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PGrLfkUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS",
     "description": "A smaller footprint at a budget price, combining rechargeable convenience with reasonable portability for laptop users who move between locations often.\n\nConfirm dongle storage and current battery life expectations under mobile use before relying on this for frequent travel, since specifics can vary from the listing's steady-use claims.",
     "specs": [
       "Compact rechargeable body",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "57 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31ttLEqu0hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GNMPGM7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GNMPGM7G",
     "description": "Explicitly sized for small to medium hands, which pairs well with the general portability priorities of laptop users, at a very strong review rating though on a small sample size.\n\nConfirm the specific wireless method and dongle storage on the current listing before relying on this for frequent travel between locations.",
     "specs": [
       "Explicit small/medium hand sizing",
@@ -335,7 +335,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "3,694 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31vAjZuq+pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMC1F5WB",
     "description": "A wired option that plugs directly into a laptop's USB-A port, avoiding any wireless pairing or dongle-loss risk entirely, with adjustable DPI included at a low price.\n\nA wired mouse means one more cable to manage while traveling, which is a real tradeoff against the freedom of a wireless dongle or Bluetooth pick, so weigh this against your specific travel habits.\n\nThe standout detail is that adjustable DPI sensor. Balancing that out, cable adds one more item to manage while traveling.",
     "specs": [
       "Wired USB-A connection",
@@ -365,7 +365,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "9,039 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41h3oxMYtPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FPAVUHC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FPAVUHC",
     "description": "As with any wired pick, factor in the cable itself as one more item to manage in your bag, and confirm USB-C adapter needs if your laptop lacks a USB-A port.\n\nNo battery weight or dongle to lose.",
     "specs": [
       "Wired USB connection",
@@ -394,7 +394,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "116 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41XVdqDE3aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9PDRYZK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9PDRYZK",
     "description": "A wireless vertical mouse with a 2400 DPI sensor and a 5D rocker button, useful for laptop users who want one mouse that reasonably covers both work tasks and casual gaming while traveling.\n\nIts review sample is small, so verify current buyer feedback on wireless connection stability and dongle storage before relying on it for frequent travel.\n\n5D rocker button adds an extra input. Both are worth keeping in mind before deciding.",
     "specs": [
       "2400 DPI sensor",

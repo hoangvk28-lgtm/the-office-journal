@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513mdI-yGzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBLKWH2M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBLKWH2M",
     "description": "A printer- and scanner-ready top pairs with a built-in power strip offering three outlets and two USB ports, enough to charge several devices while equipment sits directly on the desktop. Two-tier open shelves combine with an integrated drawer cabinet below, mixing visible and enclosed storage in one unit.\n\nThe top drawer includes file bars sized specifically for letter-size folders, secured with one lock and two included keys, while the bottom cabinet handles general supplies without a lock. Particleboard and steel construction is built specifically for stability under load, and adjustable footpads correct for uneven flooring while protecting it from scratches.",
     "specs": [
       "2-tier open shelves + drawer cabinet",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ticPSaB6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5CQZRMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5CQZRMP",
     "description": "Four industrial casters give this genuine mobility, rated to a maximum load of 350 lbs even while rolling, a notably high figure for a cabinet with wheels. Two of the four casters include a closing device specifically for stability once the unit is positioned where it needs to be.\n\nBoth file drawers accept three sizes, legal, letter, and A4, with a single lock securing the drawer that holds sensitive papers. Six storage shelves plus four hooks round out the interior, giving space for briefcases, mugs, or umbrellas beyond just document storage, and the desktop is wide enough to run two machines simultaneously.",
     "specs": [
       "4 industrial casters, 350 lb rated load",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OssqYJ3mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMXLYNLC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMXLYNLC",
     "description": "Four industrial casters give this genuine mobility, rated to a maximum load of 350 lbs even while rolling, a notably high figure for a cabinet with wheels. Two of the four casters include a closing device specifically for stability once the unit is positioned where it needs to be.\n\nBoth file drawers accept three sizes, legal, letter, and A4, with a single lock securing the drawer that holds sensitive papers. Six storage shelves plus four hooks round out the interior, giving space for briefcases, mugs, or umbrellas beyond just document storage, and the desktop is wide enough to run two machines simultaneously.",
     "specs": [
       "4 industrial casters, 350 lb rated load",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lRETxNYRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT8BHGVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT8BHGVP",
     "description": "Both drawers use an updated hanging-rail system built specifically for Legal, Letter, and A4 folders, and unlike some of its siblings in this line, both drawers here include a built-in lock and key rather than securing only one. The fully extendable bottom drawer is worth noting since it reaches items at the very back without the rail binding, a detail that trips up cheaper full-extension designs.\n\nFour open shelves above the drawers, more than the two shelves on similarly sized competitors, keep frequently used supplies and equipment visible and within reach. 5 inch desktop supports two devices running side by side, and anti-tip hardware ships standard with the MDF and metal-frame construction.",
     "specs": [
       "43.5in desktop, 2 lockable drawers",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WLQdYGjPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT8B1DT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT8B1DT5",
     "description": "Both drawers use an updated hanging-rail system built specifically for legal, letter, and A4 folders, and both include a built-in lock and key, unlike some similarly sized cabinets that secure only one drawer. The fully extendable bottom drawer reaches items at the very back without the slide binding, a detail that trips up cheaper full-extension designs.\n\nFour open shelves above the drawers, double the shelf count of similarly sized competitors, keep frequently used supplies and equipment visible and within reach. 5 inch desktop supports two devices running side by side, and anti-tip hardware ships standard with the MDF and metal-frame construction.",
     "specs": [
       "43.5in desktop, 2 lockable drawers",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518InjuV7fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C599MKC3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C599MKC3",
     "description": "Two large drawers handle letter-sized hanging files or general office supplies, and the top surface is specifically sized to hold a printer, potted plants, or small decorative items simultaneously. The smooth wood-grain desktop paired with a black metal base leans into an industrial-clean aesthetic rather than a plain laminate look.\n\nParticle board construction paired with a metal frame is built for a reinforced structure, and the manufacturer documents a specific weight capacity of roughly 220 lbs, worth noting as a concrete figure. Adjustable feet pads keep the cabinet level and protect the floor from scratches during placement or repositioning.",
     "specs": [
       "2 large drawers, letter size",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PCB4nwcuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLH5H8R2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLH5H8R2",
     "description": "Two widened and enlarged shelves give this more per-shelf capacity than a standard-width buffet cabinet, and the design supports buying a second unit to combine for additional total storage if one is not enough. P2-grade MDF construction is specifically noted as scratch and water resistant, having undergone multiple selection and load-bearing tests according to the manufacturer.\n\nAn anti-dumping device on the back is a specific safety feature for households with kids or pets, distinct from a general anti-tip mention. Gold handles against black legs are a deliberate modern style choice, and the waterproof desktop is built specifically to display decorations and collectibles without concern for spills.",
     "specs": [
       "30.3in W x 14.5in D x 31.5in H, 2 widened shelves",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516oemPg6rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2XFK3NM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2XFK3NM",
     "description": "2 inches wide this sits on the smaller end of the credenza-style cabinets in this cluster, with four large compartments and two adjustable shelves providing flexible storage rather than fixed dividers. Grille-striped doors are the defining visual detail, giving it a distinct texture compared to plain flat-panel doors.\n\nFSC-certified wood framing paired with a waterproof, scratch-proof, and wear-proof surface targets genuine daily durability rather than just an appearance claim. Robust metal legs add stability beyond what an all-wood base typically provides, and assembly is stated at roughly 20 minutes, faster than most comparable pieces in this cluster.",
     "specs": [
       "47.2in wide, 4 compartments, 2 adjustable shelves",

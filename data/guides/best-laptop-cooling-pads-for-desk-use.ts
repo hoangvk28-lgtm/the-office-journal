@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "45,172",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "On price, it's actually priced above Kootek Laptop Cooling Pad Cooler Stand with 5 Quiet Fans for 12\"-17\" Laptop, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify slim profile matches your desired typing angle.",
     "specs": [
       "Raised stand, 3 fans"
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "14,981",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "6\"-17\" Laptop Cooler Cooling Pad.\n\nOn the other side, Slightly more bulk than the slim options.",
     "specs": [
       "5 fans, 6 adjustable heights"
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "A slim raised stand covering a wide laptop size range, well-suited to a desk with limited surface depth.\n\nOn the other side, No review history available yet on this specific listing.",
     "specs": [
       "Explicitly slim raised stand",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,775",
     "imageUrl": "https://m.media-amazon.com/images/I/513ogekjTDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H5FBRD4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H5FBRD4",
     "description": "The cheapest genuine raised stand in this comparison, with 2 large fans and RGB lighting for a gaming-adjacent desk aesthetic.\n\nThe real tradeoff against that pick: Fewer height-adjustment options than the pricier picks.\n\nOn the other side, Fewer height-adjustment options than the pricier picks.",
     "specs": [
       "Raised stand, 2 large fans, RGB"
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/513ogekjTDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TKDDZ87?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TKDDZ87",
     "description": "This listing was not accessible through our product data lookup at time of research, verify current details, price, and availability directly before considering it.\n\nOn the other side, Not independently verifiable in our current product data, check the live listing before buying.",
     "specs": [
       "Verify current specs on the listing page"

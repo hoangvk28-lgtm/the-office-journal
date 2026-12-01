@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+OiAFilLS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0947MR358?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0947MR358",
     "description": "Apogee Duet 3 Premium USB-C Audio Interface for Mac is the top pick in this comparison. Whether you’re recording vocals, playing instruments, live streaming, or podcasting, the duet 3 delivers with its legendary sound quality and ease of use. With up to 65db of gain and 48v phantom power, you can cleanly and precisely capture any audio source with even the most demanding microphones.\n\nCapture your best performance and dial in your well suited sound with the symphony ecs channel strip which is powered directly from the onboard hardware DSP, which is the main thing that distinguishes this pick from Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "The best audio interface for all your needs",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ty6bmUmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB",
     "description": "Focusrite Scarlett Solo 3rd Gen USB-C Audio Interface is the most affordable pick here that still clears the capability floor for this category. Pro performance with great pre-amps - achieve a brighter recording thanks to the high performing mic pre-amps of the scarlett 3rd gen. Get the well suited guitar and vocal take with - with two high-headroom instrument inputs to plug in your guitar or bass so that they shine through.\n\nSide by side with Apogee Duet 3 Premium USB-C Audio Interface for Mac, the real difference worth noting is studio quality recording for your music & podcasts - achieve pro sounding recordings with scarlett 3rd gen’s high-performance converters enabling you to record and mix at up to 24-bit/192khz.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Pro performance with great pre-amps",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41z+YwxEN7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC1277WG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC1277WG",
     "description": "Universal Audio Apollo Twin X DUO Gen 2 with UAD Analog Classics Thunderbolt 3 is a strong alternative worth comparing directly against the top pick. Experience analog tones with unison preamps, letting you record in realtime through authentic emulations of neve, api, avalon, manley, fender, and more. Access the full library of 200+ uad DSP and native plug-ins, including award-winning titles like capitol chambers, sound city studios, el8 distressor, and more.\n\nMix with confidence in any room or through headphones using apollo monitor correction powered by sonarworks, a detail worth checking closely before choosing between this and Apogee Duet 3 Premium USB-C Audio Interface for Mac.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Experience analog tones with unison preamps, letting",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31V1JqLqB3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JSHP7M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JSHP7M",
     "description": "Focusrite Scarlett Solo 4th Gen USB-C Audio Interface is a strong alternative worth comparing directly against the top pick. The new generation of the songwriter's interface: plug in your mic and guitar and let scarlett solo 4th gen bring big studio sound to wherever you make music. With a huge 120db dynamic range, the newest generation of scarlett uses the same converters as focusrite’s flagship interfaces, found in the world's biggest studios.\n\nThe gap between this and Apogee Duet 3 Premium USB-C Audio Interface for Mac isn't in the essentials, it shows up in scarlett 4th gen's improved air mode lifts vocals and guitars to the front of the mix, adding musical presence and rich harmonic drive to your recordings.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "The new generation of the songwriter's interface",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31n72Yckx0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NYKJHJS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NYKJHJS",
     "description": "Universal Audio Apollo Solo Heritage Edition is a strong alternative worth comparing directly against the top pick. A special edition of ua's popular apollo solo interface, with a premium suite of 5 award-winning plug-in titles from teletronix, pultec, and ua, a $1,300 value. Core processing for tracking through vintage compressors, eqs, tape machines, mic preamps, and guitar amp plug-ins with near-zero latency.\n\nWeighing this against Apogee Duet 3 Premium USB-C Audio Interface for Mac, unison mic preamp and guitar amp emulations from neve, api, avalon, manley, marshall, fender, and more ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Special edition of ua's popular apollo solo",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31J3WKGSl0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J1V6R6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J1V6R6N",
     "description": "Universal Audio Volt 1 USB Audio Interface is a strong alternative worth comparing directly against the top pick. Get the rich, full album-ready sound of ua’s classic 610 preamps with vintage mode. Capture every detail and nuance of your performance with up to 24-bit / 192 kHz quality and crystal clear converters.\n\nRecord and mix with the award-winning luna digital audio workstation, giving you the sound and workflow of a real analog studio, a detail worth checking closely before choosing between this and Apogee Duet 3 Premium USB-C Audio Interface for Mac.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Get the rich, full album-ready sound",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FWNrU21OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YYYGL6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YYYGL6Y",
     "description": "Apogee Jam X USB-C Guitar Audio Interface with Analog Compression is a strong alternative worth comparing directly against the top pick. Bring your instrument to life: jam x provides the easiest way to connect your guitar, bass guitar, or synth to a computer or ios device for studio-quality sound. Choose from 3 presets that respond to how much you drive the input gain.\n\nStay in the rhythmic pocket with blend mode, allowing you to record with absolutely no vibe-killing latency (delay), which is the main thing that distinguishes this pick from Apogee Duet 3 Premium USB-C Audio Interface for Mac.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Bring your instrument to life",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21gVPbaunLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JRTS3Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JRTS3Y",
     "description": "Focusrite Scarlett 2i2 4th Gen USB-C Audio Interface is a strong alternative worth comparing directly against the top pick. The new generation of the artist's interface: connect your mic to scarlett's 4th gen mic pres. With a huge 120db dynamic range, the newest generation of scarlett uses the same converters as focusrite’s flagship interfaces, found in the world's biggest studios.\n\nNever lose a great take: scarlett 4th gen's auto gain sets the well suited level for your mic or guitar, and clip safe prevents clipping, so you can focus on the music, a detail worth checking closely before choosing between this and Apogee Duet 3 Premium USB-C Audio Interface for Mac.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "The new generation of the artist's interface",

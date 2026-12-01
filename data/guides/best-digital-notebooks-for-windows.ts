@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "ReMarkable offers a dedicated Windows desktop app that syncs notes over WiFi when a reMarkable Connect subscription is active, which is a more direct Windows connection than most competitors' mobile-first or browser-only options.\n\nGenuine Windows desktop app, not just mobile or web. On price, it's actually priced above reMarkable Paper Pure with Marker, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Full sync features require a paid subscription.",
     "specs": [
       "Marker Plus stylus included",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "18",
     "imageUrl": "https://m.media-amazon.com/images/I/31KAykcDD+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVKBLJK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVKBLJK2",
     "description": "Same Windows desktop app support as the reMarkable 2, in a distraction-free device without e-reader or app-store features, at a smaller review base since it's a newer entry.\n\nOne spot below reMarkable 2 with Marker Plus in this ranking, it's priced lower than reMarkable 2 with Marker Plus. The compromise here is straightforward: Much smaller review base than the reMarkable 2. What you gain in return: Same Windows app support as the more established reMarkable 2. Whether that trade is worth it depends on which side matters more for how you'll actually use it.\n\nWorth knowing before you decide: Purpose-built for writing, no distractions. On the other side, Much smaller review base than the reMarkable 2. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "Marker stylus included",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P",
     "description": "Kindle Scribe connects to Windows through Amazon's send-to-Kindle and cloud content tools rather than a dedicated notebook desktop app, which works but is a less direct Windows workflow than reMarkable's native app.\n\nOn the other side, No dedicated notebook desktop app for Windows specifically, unlike reMarkable.",
     "specs": [
       "16GB storage",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "Same Amazon-ecosystem Windows connection as the base Kindle Scribe, with a color display and higher storage, at a significantly higher price.\n\nThe real tradeoff against that pick: No dedicated notebook desktop app for Windows.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "64GB storage",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "329",
     "imageUrl": "https://m.media-amazon.com/images/I/41StVO0JWOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DX234NWP",
     "description": "As a more open, Android-adjacent device, this is realistically the most straightforward option for basic USB file transfer to a Windows PC, at the lowest price in this comparison, though it lacks a purpose-built Windows notebook app.",
     "specs": [
       "10.95 inch color display",

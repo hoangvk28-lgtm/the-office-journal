@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bbhPcfXEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNRDKZSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNRDKZSS",
     "description": "FUNTAPHANTA Rechargeable Bookshelf Lamp Vintage Book Touch Control Dimmable is the strongest all-around choice here. Handmade from retro book with a linen shade, this lamp packs a rechargeable punch via USB-C.\n\nThe book lamp's retro style fits any shelf or cabinet, which is the main thing that distinguishes this pick from FUNTAPHANTA Rechargeable Bookshelf Lamp Gold Vintage Touch Control Dimmable.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Decorative bookshelf lamps",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ghmapNKiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FYPPFZ73?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FYPPFZ73",
     "description": "FUNTAPHANTA Rechargeable Bookshelf Lamp Gold Vintage Touch Control Dimmable is the most affordable pick here that still clears the capability floor for this category. Soft warm colored lighting paired with linen lampshades, combining decoration and practicality.\n\nWeighing this against FUNTAPHANTA Rechargeable Bookshelf Lamp Vintage Book Touch Control Dimmable, the book lamp's retro style fits any shelf or cabinet ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Decorative bookshelf lamps",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UlDQeLyEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6YGTSL2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6YGTSL2",
     "description": "AELS Solid Wood Bookshelf Lamp with Bulb is the priciest pick in this lineup. 3 lb weighted base, this bookend-style bookshelf lamp keeps books securely in place while providing soft ambient lighting. Crafted from premium solid wood with a linen shade, this cordless USB-C rechargeable lamp requires no outlets, allowing flexible placement anywhere in your home.\n\nFUNTAPHANTA Rechargeable Bookshelf Lamp Vintage Book Touch Control Dimmable covers similar ground, though tap to turn on/off and hold to smoothly adjust brightness from 5% to 100% is what tips the choice one way or the other.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Bookend lamp design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z7izNoaML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7Q45X68?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7Q45X68",
     "description": "FUNTAPHANTA Rechargeable Bookshelf Lamp Vintage Book Touch Control Dimmable is a strong alternative worth comparing directly against the top pick. Handmade from retro book with a linen shade, this lamp packs a rechargeable punch via USB-C.\n\nThe other picks in this comparison covers similar ground, though the book lamp's retro style fits any shelf or cabinet is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Decorative bookshelf lamps",

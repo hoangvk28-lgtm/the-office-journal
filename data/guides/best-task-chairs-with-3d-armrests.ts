@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417QhPHF8KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKF26SZR",
     "description": "Ergonomic Office Chair is the top pick in this comparison. The lumbar support of molents office chair can be adjusted up and down, forward and backward to deliver tailored support for your lower back. Molents ergonomic office chair with 3D adjustable armrests offer tailored support for your arms and shoulders, reducing strain and enhancing comfort throughout the workday.\n\nMarsail Ergonomic Office Chair: Office Desk Chair with High Back Mesh is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Adjustable lumbar support",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412--voGiBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7DY2V7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7DY2V7",
     "description": "Marsail Ergonomic Office Chair: Office Desk Chair with High Back Mesh is a strong alternative worth comparing directly against the top pick. Customized chairs, featuring with an adjustable 2D headrest, backrest with 90° to 120° recline, and 3D adjustable armrests for multiple work postures at will and discover unparalleled comfort throughout the workday. 16\" up & down to precisely match your height and body shape, providing tailored comfort and promoting optimal sitting posture.\n\nErgonomic Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Fully adjustable office chair",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51a98NB4vsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQ4LCBY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQ4LCBY5",
     "description": "HUANUO Ergonomic Office Chair with 3D Armrests and Lumbar Support is a low-cost pick that doesn't skip the essentials. Designed for customized comfort, this ergonomic office chair features a 2D adjustable headrest, a backrest that reclines from 90° to 120°, and 3D adjustable armrests. 3D armrests: compared to 2D armrests, 3D armrests provide more flexibility and precise arm support.\n\nErgonomic Office Chair is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Multi-adjustable office chair",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Vol3hLXOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH3P8KGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH3P8KGT",
     "description": "ELABEST Ergonomic Mesh Office Chair, Comfy Computer Desk Chair is the priciest pick in this lineup. Unlike standard single-layer mesh that loses shape, our bionic-curve backrest mimics your spine's natural shape with an adjustable lumbar support. Specifically engineered for professionals who spend all day typing and coding, this mesh computer chair's \"golden triangle\" back structure provides stable, targeted support for your shoulders and upper back.\n\nHeld up against Ergonomic Office Chair, both cover the basics equally well, what actually separates them is stay cool and focused with a full-mesh seat that actively prevents heat buildup.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Unlike standard single-layer mesh that loses shape",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TYD4iVRxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2XNYVQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2XNYVQP",
     "description": "Marrap Ergonomic Office Chair is a strong alternative worth comparing directly against the top pick. This ergonomic chair features a lumbar system that adjusts up and down, forward and backward. 3D armrests: with 3D armrests that flip up, slide forward and back, and rotate 360°, this ergonomic office chair adapts to your preferred position, whether you're working, gaming, or relaxing.\n\nErgonomic Office Chair covers similar ground, though the premium mesh back and seat promote continuous airflow, preventing heat buildup is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Rocking function",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41siGH8qAYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYCM6KD8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYCM6KD8",
     "description": "Marsail Ergonomic Office Chair Desk Chair with 3D PU Armrests and Adjustable is a strong alternative worth comparing directly against the top pick. 96\" depth adjustment, 15° swivel, and 90° flip-up for space-saving comfort. This ergonomic desk chair provides 4-way lumbar adjustment (up, down, forward, back) for precise positioning.\n\nThis comfy desk chair promotes optimal spinal alignment to reduce back pain during long sits, a detail worth checking closely before choosing between this and Ergonomic Office Chair.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Multi-functional armrests",
@@ -379,7 +379,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51buvpyximL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGTDWLRW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGTDWLRW",
     "description": "HOLLUDLE Ergonomic Mesh Office Chair is a strong alternative worth comparing directly against the top pick. Customize your comfort with holludle's unique 3D lumbar support. This ergonomic mesh office chair offers comprehensive adjustability.\n\nErgonomic Office Chair lands in a similar spot overall, but the deciding factor between the two is upgrade your workspace aesthetic with the sleek v-shaped back design in silver.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Customize your comfort with holludle's unique 3D lumbar support",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nYV1idczL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKP341VM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKP341VM",
     "description": "Marsail Ergonomic Mesh Office Chair with Adjustable Lumbar Support is a strong alternative worth comparing directly against the top pick. Our ergonomic mesh office chair keeps you cool and comfortable, whether you’re working or gaming for long hours. 3D flip-up armrests: the comfortable office chair features 90° flip-up armrests, allowing you to neatly tuck the chair under your desk to save space.\n\nAgainst Ergonomic Office Chair, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Fully adjustable, ergonomic comfort",

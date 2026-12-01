@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414YNuwZzbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1PVQGXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1PVQGXS",
     "description": "Fender Quantum LT 16 is the top pick in this comparison. Fully expanded I/o for hybrid studios: 16-in, 8-out USB-C audio interface with eight max-HD mic preamps and fourteen total line inputs for effortless integration of outboard gear, synths, mixers, and multi-mic setups. Unlock the complete fender amp & FX pack in the fender studio app to access a full collection of authentic fender amp models and effects for crafting inspiring guitar and bass tones.\n\nSide by side with Tascam US-16x08 Rackmount USB Audio/MIDI Interface for Recording, the real difference worth noting is transparent, low-noise preamps with a massive +75 DB of gain provide exceptional clarity for drums, ensembles, and demanding microphones.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Fully expanded I/o for hybrid studios",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41h9gXPL-QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00MIXF200?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00MIXF200",
     "description": "Tascam US-16x08 Rackmount USB Audio/MIDI Interface for Recording is a strong alternative worth comparing directly against the top pick. Captures 16 mic and line inputs to your computer with clear sound quality and advanced features to manage big sessions. Eight ultra-hdda microphone preamps deliver the cleanest and quietest operation in their class while delivering up to 56db of gain.\n\nThe gap between this and Fender Quantum LT 16 isn't in the essentials, it shows up in an additional eight line inputs are provided, two of them switchable to instrument level for direct guitar or bass recording.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Captures 16 mic and line inputs",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qaeL2R1JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00E87OLFQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00E87OLFQ",
     "description": "Behringer ADA8200 Audiophile 8 In/8 Out ADAT Audio Interface with Midas Mic is a strong alternative worth comparing directly against the top pick. 1/48khz ad/da converter with ADAT optical out.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "8-channel microphone preamplifier 24-bit 44.1/48khz ad/da converter",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21bOgJ1outL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F37B5PC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F37B5PC1",
     "description": "MOTU 16A 32x34 Thunderbolt 4/USB4 audio interface for Mac is the priciest pick in this lineup. Next-gen 32 x 34 thunderbolt 4 / usb4 audio interface, the world’s first thunderbolt 4 audio interface built on 30 years of proven success as an industry-leading audio interface brand. Superb analog audio quality and high-end converters, renowned ess sabre32 dac technology delivers 125 DB dynamic range.\n\n8 ms at 96khz with high-performance DAW hosts.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Next-gen 32 x 34 thunderbolt 4 /",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4112sIGvA0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPGH16LB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPGH16LB",
     "description": "Focusrite Scarlett 18i20 USB-C Audio/MIDI Interface (4th Generation) Bundle is a strong alternative worth comparing directly against the top pick.\n\n2 headphone out, 10 line out, which is the main thing that distinguishes this pick from Fender Quantum LT 16.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Producers and project studios",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21K7p09m2IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVM9GXLT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVM9GXLT",
     "description": "Solid State Logic USB Audio Interface 18 26x28 32bit 192khz is a strong alternative worth comparing directly against the top pick. The ssl 18 features eight high-performance ssl-designed mic pre's, with switchable mic and line configuration. Experience 125 DB dynamic range on the monitor and line outputs to hear your music with uncompromised fidelity.\n\nThe ssl 18 comes equipped with 10 balanced line-level outputs located on the rear of the unit, which is the main thing that distinguishes this pick from Fender Quantum LT 16.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Next-generation 32-bit and 192 kHz converters",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hncIcFWPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B093L4YMZG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B093L4YMZG",
     "description": "Depensheng DX16 DJ Sound Controller Interface w/USB Drive for Computer is the most affordable pick here that still clears the capability floor for this category. USB/flash reader /mp3 or bluetooth device are very easy to connect this mixer to mix & record; built in built in controls provide friendly experience to play/pause, skip tracks and switch between modes. Bluetooth wireless audio streaming : cable free music streaming ability directly to the consoles; mix all kinds of devices as smart phone to this audio mixer.\n\nFender Quantum LT 16 lands in a similar spot overall, but the deciding factor between the two is with thin design, sealed rotary controls to resist dust, great experience of touching to use this mixer.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Bundled software licenses vary by retailer and aren't always the full paid version, so check the specific bundle before assuming you get everything advertised.",
     "specs": [
       "Multi devices compatibility",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eIVrhK4jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XD6H6P6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XD6H6P6",
     "description": "Mackie ProFX16v3 16-Channel Mixer is a strong alternative worth comparing directly against the top pick. Fits bands and venues that need 16 channels without a digital learning curve. Mix the room and record the multitrack at the same time.\n\n60 DB of clean gain on every mic channel, which is the main thing that distinguishes this pick from Fender Quantum LT 16.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Driver stability can vary by operating system version, so check recent user reports for your specific OS before buying.",
     "specs": [
       "Fits bands and venues that need",

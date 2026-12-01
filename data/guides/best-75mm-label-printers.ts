@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21AEqroKckL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL9R6X92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL9R6X92",
     "description": "95\" (12 X 75mm) is the top pick in this comparison. With thermal printing technology, printing without ink or ribbon.\n\nAgainst Nelko Genuine P21 Label Maker Tape, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Niimbot thermal label maker paper 0.47\"×2.95\" white stickers 3packs",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41l3dRjru3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQNW8W52?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQNW8W52",
     "description": "Nelko Genuine P21 Label Maker Tape is the most affordable pick here that still clears the capability floor for this category. P21 label maker tape: this thermal labels tape for office organization is specially suitable for nelko p21 printer. Compatible with nelko p21 portable label maker for teacher suplies.\n\n95\" (12 X 75mm) lands in a similar spot overall, but the deciding factor between the two is packaging into rolls, so you can print any number of labels as needed.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "P21 label maker tape",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31SGc1ntYrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLHX6HW8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLHX6HW8",
     "description": "CAS LST-8065 Blank Direct Thermal Labels is a strong alternative worth comparing directly against the top pick. These die-cut direct thermal printer labels measure 58 x 75 mm and are created to work seamlessly with cas scale models lp-ii, lp‐1000n (p), cl-5000, cl-5500, and cl-7200. Our blank thermal label stickers give you the freedom to print exactly what you need, whether it’s pricing, ingredients, or branding.\n\n95\" (12 X 75mm), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "These die-cut direct thermal printer labels measure 58 x 75 mm",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51F8VueX1vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XCHMXHK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XCHMXHK",
     "description": "Bizerba, BL-8414, Safe Handling, UPC 58 x 75mm, 24 Rolls/Case, 580 Labels/Roll is the top-tier pick in this comparison. Bizerba, bl-8414, safe handling, upc 58 x 75mm, 24 rolls/case, 580 labels/roll.\n\n95\" (12 X 75mm), the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Bizerba, bl-8414, safe handling, upc 58 x 75mm, 24 rolls/case"
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417fMtegWnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBRDYWQP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBRDYWQP",
     "description": "Phomemo Label Printer, M260 Label Maker Machine with Tapes is a strong alternative worth comparing directly against the top pick. With the print master application, you can easily edit and print content from your smartphone or tablet. The updated algorithm in the application provides more accurate image analysis, resulting in higher resolution and clearer output, ensuring a superior printing experience for m260 thermal label maker.\n\n95\" (12 X 75mm), the real difference worth noting is m260 sticker printer utilizes thermal transfer technology, eliminating the need for ink or toner.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "M260 phomemo label printer can print labels ranging from 1/2 to 3 inches",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S3Ki9RiYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KW1PRH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KW1PRH7",
     "description": "15''(50x80mm) is a strong alternative worth comparing directly against the top pick. Compatibility--this label is made for m110/m120/m200/m220/m250 label maker for monochrome printing and also applicable to phomemo shipping printer 245bt/249bt/pm246/pm24d. 15in (50mm x 80mm), pack of 3 rolls, 270 labels in the box.\n\n95\" (12 X 75mm), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Compatibility--this label is made for m110/m120/m200/m220/m250 label maker",

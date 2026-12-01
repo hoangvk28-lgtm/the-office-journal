@@ -167,7 +167,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "55 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yEZ7bQp4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD9XCYM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD9XCYM7",
     "description": "A Mini-PC-specific bracket, not a repurposed full-tower mount scaled down, with 5-level height adjustment and width adjustment purpose-built for a Mac mini M4 or similarly sized small PC.\n\nPurpose-built for Mac mini M4 and similarly sized small PCs, not a scaled-down full-tower mount. On price, it's actually priced above bylitco Under Desk Laptop/Mini PC Storage Mount, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Cable bulk can look disproportionate against the mount's small footprint.",
     "specs": [
       "5-level height adjustable (1.8-3.3 in)",
@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "169 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41YKV5R4WTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLJ8GKF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLJ8GKF9",
     "description": "On the other side, Check compatibility list against your exact device model before ordering.",
     "specs": [
       "Compatible with Dell OptiPlex, Mac mini, and similar",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "129 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41YYoCmJTAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQP5HTYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQP5HTYH",
     "description": "On the other side, Check exact device dimensions against the bracket's fit range.",
     "specs": [
       "Mini PC and NAS bracket design",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9 stars from Amazon ratings",
     "reviews": "16 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41WA7g7gVfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G583XQC2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G583XQC2",
     "description": "A budget-priced, Mini-PC-scaled bracket with 6-level height adjustment purpose-built for a Mac mini M4 or similarly sized small PC, appropriate for buyers wanting adjustability without the higher price of other picks.\n\nOn the other side, Fewer verified reviews addressing long-term secure holding.",
     "specs": [
       "6-level height adjustable (1.8-3.3 in)",

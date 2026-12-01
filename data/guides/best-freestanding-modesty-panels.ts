@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FFPsgwvFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HC19G9T1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HC19G9T1",
     "description": "Divider Privacy Panels Acrylic Partitions with Clips Screen Portable is our overall pick in this lineup. Create a more comfortable and focused workspace in open-plan offices. By shielding leg space and reducing visual distractions beneath the desk, the panel helps employees feel more comfortable throughout the workday, making it ideal for modern workplaces.\n\n2\" Stand, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Designed for open office environments",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416ec43k-ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYT6G79T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYT6G79T",
     "description": "2\" Stand is a strong alternative worth comparing directly against the top pick.\n\nSet next to Divider Privacy Panels Acrylic Partitions with Clips Screen Portable, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Versatile felt office dividers",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bb1Hf-33L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8B7N5K6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8B7N5K6",
     "description": "Eorbow 6 Pack Acoustic Desk Privacy Panel is a strong alternative worth comparing directly against the top pick. You will receive 6 packs acoustic desk panels with support feet in this package, sufficient quantity that satisfies your demands for noise and visual distraction reducing. Made of high-grade polyester, our desk partitions features high durability and stability, hard to deform, crack or break after long-time uses.\n\nSet next to Divider Privacy Panels Acrylic Partitions with Clips Screen Portable, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "What you will get",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318s5x6KRrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYYPCF8T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYYPCF8T",
     "description": "Duomyy Classroom Acoustic Desk Divider Desk Partition 16\" x 12\", Silver Grey is a low-cost pick that doesn't skip the essentials. Acoustic desk divider is made of by environmentally friendly felt fiber, excellent material, smooth corners and no burrs. Allows for a personal workstation for each person.\n\nThe gap between this and Divider Privacy Panels Acrylic Partitions with Clips Screen Portable isn't in the essentials, it shows up in the size of this acoustic partitions is various sizes, which fits the most workstation.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Acoustic desk divider is made of by environmentally friendly felt fiber",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mXUjTJozL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDK7VFNV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDK7VFNV",
     "description": "DECOLAB Desk Divider is a strong alternative worth comparing directly against the top pick. The desk screen measures 48\" width by 18\" height, enhancing privacy and reduces distractions in your workspace. Designed to enhance focus and reduce distractions, the desk divider creates a more private, personalized workspace.\n\nAgainst Divider Privacy Panels Acrylic Partitions with Clips Screen Portable, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Desk screen measures 48\" width by 18\" height",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sgDDDSimL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5892893?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5892893",
     "description": "HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D is a strong alternative worth comparing directly against the top pick. 60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views, maintain personal space while hide cables. Features strong self-adhesive backing for tool-free installation.\n\nThe gap between this and Divider Privacy Panels Acrylic Partitions with Clips Screen Portable isn't in the essentials, it shows up in specially designed to conceal messy cables under your desk.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views",

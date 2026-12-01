@@ -203,7 +203,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 539 Amazon ratings",
     "reviews": "539 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31TvKWrDUOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B007JGB0EI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B007JGB0EI",
     "description": "A genuine physical keypad enforces password protection at the hardware level, blocking access regardless of connected OS rather than a potentially bypassable software prompt.\n\nHardware-level enforcement blocks access regardless of connected OS. On price, it comes in below iStorage diskAshur2 SSD 2TB Blue | Secure portable solid state drive | Password protected | Dust & water resistant | Hardware Encryption, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Smaller capacity than some alternatives at this price.",
     "specs": [
       "Physical keypad password entry",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 73 Amazon ratings",
     "reviews": "73 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41c8RfrvyLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077QZ3T93?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077QZ3T93",
     "description": "A dedicated keypad with brute-force protection, auto-wipe or lockout after repeated failed password attempts, a genuine security feature distinct from basic password gating alone.\n\n0 256-bit AES XTS Hardware Encrypted Portable External Hard Drive.\n\nOn the other side, Overkill for casual personal use.",
     "specs": [
       "Physical keypad with brute-force protection",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 8,952 Amazon ratings",
     "reviews": "8,952 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414q6k88+IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08F1VVBL9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08F1VVBL9",
     "description": "On the other side, Password recovery process should be confirmed before relying on it.",
     "specs": [
       "Software-based password entry",
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 91 Amazon ratings",
     "reviews": "91 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41UpTn5oveL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMWYYRQL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMWYYRQL",
     "description": "SanDisk's bundled software typically provides password-gated access alongside software-based encryption, worth clarifying this represents a lesser security tier than genuine hardware-enforced password protection.\n\nThe real tradeoff against that pick: Software-only password gating is a lesser security tier than hardware enforcement.",
     "specs": [
       "Software-based password gating",
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 2,340 Amazon ratings",
     "reviews": "2,340 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31HBU-HAxoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M",
     "description": "A dual USB connector (Type-C and Type-A) makes this convenient across a wide range of devices, with password protection software available for Windows and Mac specifically.\n\nOn the other side, Verify actual encryption backing versus password gating alone.",
     "specs": [
       "Dual USB Type-C and Type-A connectors",

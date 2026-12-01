@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e-RCp3goL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX3RQJPR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX3RQJPR",
     "description": "300W pure sine wave AC output (600W surge) from a 256Wh LiFePO4 battery covers laptops, CPAP machines, mini refrigerators, and drones without noise, fumes, or fuel. A genuine 2-hour 0-100% AC fast charge pairs with up to 110W MPPT solar charging and car charging support for flexible recharging on the road.\n\nFive devices connect at once across a pure sine wave AC outlet, 100W USB-C PD, dual USB-A fast charging, and a 12V car socket. 87 lb frame backed by a genuine 6-year warranty.",
     "specs": [
       "256Wh, 300W (600W surge), 7.87 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41x6adFhCqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B286D2V7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B286D2V7",
     "description": "88Wh capacity supports laptops, tablets, CPAP devices, and mini-refrigerators safely. GRECELL specifically states its commitment to quality lithium batteries over lower-quality alternatives that pose real safety risk, backed by an upgraded BMS with overload, overcharge, and short-circuit protection.\n\nSix devices connect at once via AC outlet, dual USB-C PD (60W and 18W), dual USB-A QC, and a car port, with PD60W fast charging documented more than twice as fast as standard USB-C output. Dual built-in silent cooling fans keep station temperature safe, and built-in MPPT maximizes solar energy extraction across three flexible recharge sources.",
     "specs": [
       "230.88Wh, 330W (600W surge)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RqhJSR3sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR",
     "description": "54 lbs, this is pocketable with an ergonomic soft handle. 6Wh LiFePO4 (not NCM) battery include 2 AC sockets (100W), dual USB-C (45W/15W), dual USB-A (18W/15W), and DC5521 ports, with a clear LED display showing status.\n\n5 hours, with AC and DC charging simultaneously supported. Fanless, silent operation with an accidental-touch-proof long-press activation design suits sleeping, working, or camping, backed by a documented 3500+ cycle LiFePO4 battery with 12 layers of BMS safety protection.",
     "specs": [
       "89.6Wh, 100W (200W peak), 2.54 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41poUu4jdBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQQKSQ3H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQQKSQ3H",
     "description": "This 280Wh station delivers 300W max output (AC outlet) through multiple charging ports: dual AC outlets, a DC port, three 5V/3A USB ports, and a QC USB port, with an LED flashlight offering reading and SOS modes. At about 5 lbs with a handle, it's easy to fit in a car for indoor or outdoor use.\n\nThree charging methods (home AC outlet, DC5521 13V-23V solar panels sold separately, or 12V car charging cable) work with a built-in MPPT controller, and the listing specifically warns that devices over 300W, especially heat-prone appliances, can damage the unit. Built-in BMS covers short-circuit, over-current, over-voltage, and overload protection, with a 12-month customer support commitment and a specific recommendation to recharge at least every half-month if idle.",
     "specs": [
       "280Wh, 300W max, ~5 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51N0Qi-dPkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHFM3V8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHFM3V8Q",
     "description": "5% conversion efficiency, better than polycrystalline panels in low light. Two 300W AC outlets plus a DC port, three USB ports, and a quick-charge USB port cover most camping devices, with a built-in flashlight offering reading and SOS modes.\n\nThe listing is direct that devices over 300W, especially heat-producing ones like coffee makers or hair dryers, can damage the unit. Built-in BMS covers short-circuit, over-current, over-voltage, and overload protection, with an automatic cooling fan. The listing specifically recommends keeping the battery between 60-80% rather than running it down fully.",
     "specs": [
       "Includes 60W solar panel, 20.5% efficiency",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MupFK60LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC7RGCH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC7RGCH6",
     "description": "5 pounds, this fits into a backpack side pocket, more portable than the larger M250 hub, while still providing almost a full laptop charge, 3 phone charges, or about 20 earbud charges. The tiltable lid holds a phone for hands-free video calls, with a second wireless charging platform underneath specifically for earbuds.\n\nThe listing confirms FAA compliance for carry-on bags, making this a genuine travel-ready option for reliable in-flight charging. Recharging takes about 3 hours whether using the charging dock or plugging directly into a wall outlet via USB-C cord, and a 5-light indicator tracks charging progress at a glance.",
     "specs": [
       "92W, 1.5 lbs, FAA carry-on compliant",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Eg7EkHYHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLYDTZHZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLYDTZHZ",
     "description": "5 inches, this compact 192Wh (60,000mAh) station handles laptops, switches, smartphones, tablets, mini refrigerators, cameras, and CPAP devices. Three recharge paths (solar not included, wall outlet, or car 12V socket with cable included) give real flexibility for different scenarios.\n\nA dual-white-light LED flashlight offers three brightness levels and three lighting modes (steady, strobe, SOS), useful as both general lighting and a camping lantern. Six device ports span an AC outlet, dual USB, a USB-C port, and dual DC outputs, and an advanced BMS with voltage and temperature control protects against short circuits, overcharging, and overload with a documented over-3000-cycle LiFePO4 battery.",
     "specs": [
       "192Wh, 200W, 4.7 lbs",

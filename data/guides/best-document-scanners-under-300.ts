@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d2vOL+ThL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJWWZ77J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJWWZ77J",
     "description": "This desktop scanner scans both sides of a document simultaneously in color at up to 45 pages per minute with a 60-sheet automatic feeder, a genuine throughput upgrade over the 12ppm, 20-sheet Canon R10 at the lower price tier. Its monochrome LCD display and one-touch operation keep day-to-day use simple despite the higher scan volume it's built for.\n\nIt connects via a single USB-C cable and is designed exclusively for Canon's included CaptureOnTouch software, meaning TWAIN and ISIS drivers aren't supported, a real limitation if you need a specific third-party scanning workflow.\n\nBest for buyers who need genuine high-volume duplex throughput and don't require third-party driver compatibility.",
     "specs": [
       "Duplex, 60-sheet ADF, up to 45ppm color",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VnXqJ86dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FX5SRQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FX5SRQT",
     "description": "This is the only pick in this comparison offering genuine wireless connectivity alongside USB, letting it send scans to a Mac, PC, mobile device, or cloud service without a direct cable connection, and it can even be used without a computer at all. It scans up to 30ppm duplex with a single touch, and its automatic de-skew, color optimization, and blank page removal handle common scan artifacts without manual cleanup.\n\nIts innovative space-saving design keeps desk footprint minimal even while in use, and the exclusive Quick Menu lets you drag-and-drop scans directly into favorite computer apps.\n\nBest for buyers who want wireless flexibility and a compact desk footprint alongside genuine duplex scanning.",
     "specs": [
       "Duplex, up to 30ppm, Wi-Fi and USB connectivity",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/218Q14ube6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B",
     "description": "It's built-in software requires no separate installation and handles receipts, business cards, plastic or embossed cards, and legal documents.\n\nIt remains the lowest-priced duplex-capable pick across this comparison, undercutting both the R40II and iX1300 by a wide margin while still capturing both sides of a page in one pass.\n\nBest for buyers who want duplex scanning in a portable body and don't need desktop-class throughput.",
     "specs": [
       "Duplex, 20-sheet ADF, up to 12ppm",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21YnTPRESJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN",
     "description": "5 by 72 inches, useful for long receipts as well as standard paperwork. It's fully USB-powered with no batteries needed, and its automatic feeding mode combines multiple single-sheet scans into one file.\n\nCompared to the duplex picks above, it remains simplex only with no automatic document feeder, but it costs less than half of the cheapest duplex option in this comparison.\n\nBest for buyers on a tighter budget who mainly scan single pages and don't need duplex capability.",
     "specs": [
       "Single-sheet-fed, scans a page in 5.5 seconds",

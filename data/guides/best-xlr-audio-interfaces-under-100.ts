@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Ty6bmUmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QR6Z1JB",
     "description": "This interface's switchable Air mode adds extra clarity to acoustic instruments, a feature specifically inherited from Focusrite's higher-end professional interfaces. Its high-performance converters enable recording and mixing at up to 24-bit/192kHz, and Gain Halos provide visual feedback to help you avoid unwanted clipping or distortion during recording.\n\nCompared to the MAONO P2 pick below, this one includes a substantial software bundle featuring Pro Tools Intro+, Ableton Live Lite, Cubase LE, and the Hitmaker Expansion suite of effects and instruments. A 3-year warranty backs the hardware wherever you are in the world, longer than typical budget interface coverage.\n\nBest for buyers who want an established brand with substantial bundled software and a 3-year warranty.",
     "specs": [
       "1 mic preamp, 24-bit/192kHz, Air mode",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Oez+b87iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXHBVZCB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXHBVZCB",
     "description": "This interface's hybrid dual USB port connectivity with MFi certification lets you connect a computer and a phone or iPad simultaneously, a distinct workflow feature that lets you record in GarageBand while streaming or uploading directly from a mobile device without interruption. Its class-leading negative 130dB EIN specifically delivers dead-silent recording, a specific noise-floor figure the other picks in this comparison don't disclose.\n\nCompared to the Scarlett Solo pick above, this one includes dual XLR inputs at 56dB gain, letting you record two microphones simultaneously rather than just one. Independent mute controls for headphone and monitor output provide more granular control during live streaming or podcast recording sessions.\n\nBest for buyers who specifically want dual XLR inputs with simultaneous computer and mobile device recording.",
     "specs": [
       "2 XLR inputs, 56dB gain, -130dB EIN",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31o0MuDJaPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08D8R6VFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08D8R6VFC",
     "description": "This interface's 2 high-quality Class-A mic preamps deliver great sound according to the listing, backed by studio-grade converters supporting up to 24-bit/96kHz recording and playback. It comes with over $1,000 worth of recording software including Studio One Artist, Ableton Live Lite, and the Studio Magic Plug-In suite, a substantial value addition at this price point.\n\nCompared to the BlueAVS pick below, this one is USB bus-powered with no additional power supply required, keeping the setup mobile-friendly. Its mixer control lets you create a custom blend between inputs and playback for zero-latency monitoring while recording.\n\nBest for buyers who want the most substantial bundled software value at the lowest price in this tier.",
     "specs": [
       "2 Class-A mic preamps, 24-bit/96kHz",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZyGyXzWHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ5DW9Z4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ5DW9Z4",
     "description": "003% delivers clean, detailed recordings backed by concrete technical specifications rather than vague marketing claims. Its 4 monitoring modes (OFF, MONO, Crossfeed, STEREO) provide flexible zero-latency monitoring options during recording.\n\nCompared to the PreSonus pick above, this one supports the full 24-bit/192kHz sample rate range with dedicated PAD switches to protect against clipping from high-output instruments and powerful vocal performances. Its dual XLR/TRS combo inputs accommodate both microphones and line-level instruments in the same physical connector.\n\nBest for buyers who want a specifically stated dynamic range figure with dedicated clipping protection.",
     "specs": [
       "2 XLR/TRS combo inputs, 103dB dynamic range",

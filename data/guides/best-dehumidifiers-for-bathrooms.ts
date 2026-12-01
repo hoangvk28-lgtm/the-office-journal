@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Lz3PLVm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TSZTMZ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TSZTMZ2",
     "description": "TABYIK 35 OZ Dehumidifier for Bedroom RV is the top pick in this comparison. Still annoyed about the muggy weather? There is a separate light button, which can emit 7-color romantic atmosphere lights for you, and the ultra-quiet operation (28db) creates a comfortable and peaceful environment for your bedroom and office.\n\n3L) Small Dehumidifier for Home Auto-Off Quiet Portable.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "High efficient dehumidifiers for home",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41diTLc5Z2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62JT6S6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62JT6S6",
     "description": "3L) Small Dehumidifier for Home Auto-Off Quiet Portable is a strong alternative worth comparing directly against the top pick. 8oz (349ml) of water in 24 hours. 3 dehumidification modes: this dehumidifier has 3 working modesmeet to meet all your needs (sleep mode, normal mode, and performance mode).\n\nWeighing this against TABYIK 35 OZ Dehumidifier for Bedroom RV, when the water tank is 44oz (1300ml) full, the dehumidifier will automatically stop working and flash red light to remind you, ensuring safe and worry-free use even when you're away ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "3 dehumidification modes",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zYq1AERAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBP7BCG8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBP7BCG8",
     "description": "Dehumidifier, 35 oz Small Dehumidifiers for Home, Bathroom, Bedroom, Rooms, is a strong alternative worth comparing directly against the top pick. This dehumidifier takes advanced semiconductor technology as its core advantage. This small dehumidifier is tailored for smaller spaces.\n\nMini dehumidifier low quiet at 30db, lets you sleep and study without any disturbance, a detail worth checking closely before choosing between this and TABYIK 35 OZ Dehumidifier for Bedroom RV.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Efficient dehumidification",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417Ro6HlE5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXKRFFGM",
     "description": "BEDRED Dehumidifier is the priciest pick in this lineup. Semiconductor dehumidifiers use thermoelectric cooling to remove moisture from the air. Our home dehumidifier features intelligent auto-shutoff, automatically powering down when the water tank is full.\n\nOur dehumidifier features a captivating 7-color ambient light, allowing you to bathe your room in a spectrum of soothing hues, which is the main thing that distinguishes this pick from TABYIK 35 OZ Dehumidifier for Bedroom RV.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Semiconductor dehumidifiers use thermoelectric cooling to remove moisture",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MvMpwJ2oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5BG4LQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5BG4LQ3",
     "description": "NeedDuck Dehumidifier for Home Small Quiet Dehumidifiers for 44OZ Water Tank is a strong alternative worth comparing directly against the top pick. Unlike high-power dehumidifiers that focus on rapid moisture reduction, this unit features a gradual dehumidification approach. This compact and portable home dehumidifier is designed for use in a variety of small indoor spaces.\n\nSide by side with TABYIK 35 OZ Dehumidifier for Bedroom RV, the real difference worth noting is enjoy worry-free operation with built-in safety and convenience features.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Gentle control, low energy",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Mbr9Br-uL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000H0XFCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000H0XFCS",
     "description": "Eva-Dry Wireless Mini Dehumidifier is the most affordable pick here that still clears the capability floor for this category. This mini dehumidifier is spill and mess free. Super dry dehumidifier unit lasts 20-30 days before recharging the silica gel beads.\n\nThe gap between this and TABYIK 35 OZ Dehumidifier for Bedroom RV isn't in the essentials, it shows up in this portable small design lets you hang or conveniently place the dehumidifier anywhere to fight pesky humidity!.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "Easy to use",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419stVZmTiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWKNV85N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWKNV85N",
     "description": "Small Dehumidifier for Home 44OZ Quiet with Auto Off & Defrost 5 Timers 3 modes is a strong alternative worth comparing directly against the top pick. Designed for lasting home use, our bathroom dehumidifier works gently and steadily to maintain a balanced humidity level. Our small room dehumidifier automatically stops and alerts you with a flashing red light when the tank is full, giving you peace of mind when you're not home.\n\n5 timer settings and 3 working modes: choose from 24h/48h/72h/96h automatic shut-off timers or continuous operation, which is the main thing that distinguishes this pick from TABYIK 35 OZ Dehumidifier for Bedroom RV.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The tank needs regular emptying unless you're running a continuous drain hose or pump, so factor that into daily upkeep before buying.",
     "specs": [
       "Designed for lasting home use, our bathroom dehumidifier works",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410jkR5USUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR26KDBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR26KDBG",
     "description": "Dehumidifier 1657ML 58OZ Small Dehumidifier for Home 230 FT2 Safety is a strong alternative worth comparing directly against the top pick. 1657ml larger capacity: the water tank of this dehumidifier can hold of water at most 1657ml(58 oz), you don’t need to pour water frequently and don’t worry about the water overflow or water leaking. Our dehumidifier is equipped with a defrost technology.\n\nThe gap between this and TABYIK 35 OZ Dehumidifier for Bedroom RV isn't in the essentials, it shows up in 3 setting modes with quiet operation: there are three setting mode of this dehumidifier: sleep mode, normal mode and performance mode.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Coverage figures assume ideal AHAM test conditions, not always your actual room's humidity and airflow, so treat the pint rating as a starting point.",
     "specs": [
       "1657ml larger capacity: the water tank of this dehumidifier",

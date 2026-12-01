@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513Y8mRgssL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG6HZ26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG6HZ26",
     "description": "What sold us on ATOMSTACK 10W Laser Engraver is simple. High precision & reliable operation the atomstack a10 pro v2 laser cutting machine is an upgraded model, which is more powerful, intelligent and stable than others. A10 pro v2 laser engraving machine has a built-in screw rod and a long focal length.\n\nBottom line: Laser cutter and engraving machine are easy and quick to assemble. & extensive accessories the metal laser engraver can be connected via type-c and USB cable. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "High precision & reliable operation the atomstack a10 pro v2 laser",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RuPX4PQcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHG5LNKL",
     "description": "ATOMSTACK 20W Laser Engraver is the pick that surprised us most in this lineup. Powerful & precise」the atomstack a20 pro v2 laser engraver features an advanced, independently developed motherboard for enhanced power, intelligence, and stability. Easy assembly & safety」the atomstack a20 pro v2 features an integrated linear guide motion structure for quick assembly and high precision, extending the machine's lifespan.\n\nOn top of that, Easy to use」support for multifunctional human-computer interaction via type-c or USB stick enhances versatility. Exceptional service」with a lifespan of up to 10000 hours and low maintenance costs, the atomstack a20 pro v2 is backed by 24/7 customer service and lifetime technical support. A strong contender once you look past the headline spec.",
     "specs": [
       "Powerful & precise」the atomstack a20 pro v2 laser engraver features",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418htbyGRJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPCT3DPM",
     "description": "ATOMSTACK P1 5W Laser Engraver Dual punches above its price tier. 2w infrared laser, laser engraver machine is the world's first entry-level class 1 safety laser engraving machine.\n\nBottom line: 110x110mm area and max processing height 50mm. Supported materials include wood, bamboo, paper, leather, cardboard, cork, rock, felt, fabric, mdf, coated metal, some dark opaque acrylic, etc. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Safe and easy for beginners, fda/class 1 laser safety: atomstack p1",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51fTlA9RgaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBWW7YDZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBWW7YDZ",
     "description": "There's a real reason ATOMSTACK Swift 12W Laser Engraver and Cutter made this list. The atomstack swift 12w features upgraded dual-compression spot technology, delivering a true 12w laser output for superior cutting capability. Engineered with an integrated screw rod and long focal length, the swift 12w achieves professional engraving speeds up to 400mm/s (24,000mm/min).\n\nThis laser easy and quick to assemble, cutter offers a focused 300 x 300 mm engraving area, well suited to detailed craftwork. Connect seamlessly via type-c or USB. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Atomstack swift 12w features upgraded dual-compression spot technology, delivering a true",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5151NDDbY4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVDZXVFG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVDZXVFG",
     "description": "What sold us on ATOMSTACK 20W A20 PRO V2 Laser Engraver is simple. With a blistering engraving speed of up to 400mm/s (24,000mm/min), this machine slashes processing times by 50% compared to standard models. Featuring an integrated linear guide motion system and an aluminum alloy modular frame, the a20 pro v2 ensures smooth laser movement and extended machine lifespan.\n\n1° precision: this all-in-one system combines roller, chuck, sphere, and ring modules to cover 95% of cylindrical engraving needs, from delicate 12mm rings to massive 200mm tumblers and wine glasses. Engineered to deliver a high-velocity 60l/min airflow, this pump effectively removes smoke and lowers surface temperatures to prevent charring and wood discoloration for smooth, professional edges. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Blistering engraving speed of up to 400mm/s (24,000mm/min), this machine slashes",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/518pmJIXJmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7Z9LCXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7Z9LCXG",
     "description": "ATOMSTACK 3W Black Laser Engraver,Engraving Machine punches above its price tier. Skip the tools and calibration; the swift mini laser engraver 3w arrives fully assembled with a premium 20×20mm reinforced aluminum frame. Access the full power of atomstack studio at no additional charge.\n\n4ghz WiFi for home use, direct hotspot mode for smartphones at outdoor markets with no internet required, or rock-solid USB for offline reliability. The 135×145mm workspace handles everything from jewelry tags to custom wooden signs. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Skip the tools and calibration; the swift mini laser engraver 3w",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dZiSTfKwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9D64G63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9D64G63",
     "description": "ATOMSTACK Swift Laser Engraver Machine punches above its price tier. Unbox and engrave in 5 minutes, zero assembly required, traditional laser cutters demand belt installation, screw tightening, and complex calibration. Intuitive software & complete beginner solution, customer voice revealed software installation complexity as the second major pain point (40% of users).\n\nIt doesn't stop there either. 04mm precision with 300+ materials, professional-grade quality: the 2500mw diode laser delivers industry-leading precision for stunning detail. Upgrade as you grow, flexible expansion for all skill levels, expand your creative capabilities as your skills advance. That combination alone makes it worth a second look.",
     "specs": [
       "Unbox and engrave in 5 minutes, zero assembly required, traditional laser",

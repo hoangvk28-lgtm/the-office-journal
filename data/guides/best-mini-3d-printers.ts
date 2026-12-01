@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iURSU5R7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB",
     "description": "Bambu Lab A1 3D Printer is the top pick in this comparison. Experience unparalleled speed and precision with the bambu lab a1 3D printer. Unlock your creativity with vibrant and multi-colored 3D prints.\n\nBambu Lab A1 Mini Combo covers similar ground, though achieve consistently smooth prints with active flow rate compensation is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-speed precision",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+x8lgBmfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRYZWJLG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRYZWJLG",
     "description": "Bambu Lab A1 Mini Combo is the priciest pick in this lineup. Experience unparalleled speed and precision with the bambu lab a1 mini 3D printer. Easy and quiet 3D printing: a1 mini 3D printer offers easy printing with a user-friendly interface and simplified touchscreen.\n\nBambu Lab A1 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-speed precision",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411YWNsSb8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9PBKFYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9PBKFYH",
     "description": "TINA2S Fully Assembled Mini 3D Printer for Kids and Beginners is a strong alternative worth comparing directly against the top pick. Everything is included, just bring the imagination. Unlike other 3D printers that may malfunction if not meticulously assembled correctly, our printer is designed for reliable, long-term use right out of the box.\n\nBambu Lab A1 3D Printer covers similar ground, though load and retract filament at the touch of a button is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Complete starter kit",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LohHrfLiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H94B2NCD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H94B2NCD",
     "description": "AOSEED AI 3D Printer for Kids is a strong alternative worth comparing directly against the top pick. Pla comes in multiple colors, but this printer supports single-color printing only. A home toy factory with endless diy fun: this mini 3D printer brings a toy factory home, helping families make new toys without extra store trips.\n\nDesigned as a 3D printer for kids, it makes every project simple, a detail worth checking closely before choosing between this and Bambu Lab A1 3D Printer.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Pla comes in multiple colors",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413Nkel3yLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLFPMH32?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLFPMH32",
     "description": "Entina TINA2C Mini 3D Printer Starter Bundle for Kids & Beginners is a strong alternative worth comparing directly against the top pick. Start printing in minutes with the entina tina2c mini 3D printer. Enjoy flexible printing with WiFi and offline modes.\n\nAgainst Bambu Lab A1 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Effortless start for beginners",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a strong alternative worth comparing directly against the top pick. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nCombines a 280°c direct drive extruder with dual-fan cooling and vibration compensation, which is the main thing that distinguishes this pick from Bambu Lab A1 3D Printer.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "One-click automatic printing",

@@ -111,7 +111,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IZPuMlvmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBLB2TRG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBLB2TRG",
     "description": "The 86-inch YCKJNB board shares its smaller siblings' 13MP camera, 8-array microphones, and dual 20W speaker setup for video conferencing, scaled up to the largest size in YCKJNB's product line.\n\nThe same 20-point infrared multi-touch, open app ecosystem, and 4-user wireless screen projection with reverse touch control carry over from the 55 and 65-inch models, appropriate for large classrooms or boardrooms.",
     "specs": [
       "86in 4K, 13MP camera, 8-mic array",
@@ -138,7 +138,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CMy-jYBoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQZJNDFM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQZJNDFM",
     "description": "This 85-inch board mirrors its 65-inch sibling's straightforward feature set: Android 13 with 8GB RAM and 128GB ROM, 20-point infrared touch, and a built-in HD camera and microphone array covering conferencing without extra devices.\n\nWireless screen mirroring works broadly across Windows, Mac, IOS, and Android with one-click projection, positioned as an all-in-one option for large classrooms, offices, or conference rooms without premium AI camera hardware.",
     "specs": [
       "85in 4K, Android 13, 20-point touch",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LSmbtq0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHW6YPQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHW6YPQ6",
     "description": "YIXZSWD's 85-inch board runs Android 13 on an 8-core CPU with WiFi 6 for more stable network connectivity than the WiFi 5 common on rival boards, and notably ships with a stand included rather than sold separately.\n\nA 13MP camera, 8-array microphones, and dual 20W speakers handle video conferencing, and 20-point touch at 6ms response speed keeps annotation smooth, with QR-code content export for quick file retrieval after a session.",
     "specs": [
       "85in 4K, WiFi 6, stand included",
@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51dKlWOHmuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5YCD65Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5YCD65Y",
     "description": "The 86-inch JASZDOT shares its 55-inch sibling's Android 14 OS with 8GB RAM and 128GB storage, true 4K UHD touchscreen at over 400 nits brightness, and 20-point infrared touch at plus-or-minus 1mm precision and 6ms response, scaled to a large-room size.\n\nThe same thorough front, rear, and bottom port layout carries over unchanged, including front USB/HDMI/touch, rear TOUCH/USB/TF/RS232, and bottom LAN/VGA/DisplayPort, giving IT departments a consistent connectivity experience across JASZDOT's size range.",
     "specs": [
       "86in 4K, Android 14, 400+ nits",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511ZCYZ7R9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTP2PRZ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTP2PRZ8",
     "description": "JYXOIHUB pairs an Android 11 system (3GB RAM, 32GB ROM) with a genuine Windows OPS computer (6th-gen i5-6300U, 4GB RAM, 128GB SSD, Windows 10), letting buyers switch between simple Android use and full Windows software compatibility.\n\nContent exports directly to Google Drive, OneDrive, Dropbox, or Box, and 20-point multi-touch supports multi-person editing in real time. The listing notes Windows doesn't come pre-activated, worth budgeting for a license separately.",
     "specs": [
       "86in 4K, dual Android + Windows OPS",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O9OscQVSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWLCT2GT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWLCT2GT",
     "description": "The 86-inch JAV board shares its 55-inch sibling's EDLA certification, screen lock and USB password protection, and Android 14 with 8GB RAM and 128GB storage, scaled to a large-room size.\n\nThe 4mm anti-glare tempered glass touchscreen and built-in camera for remote collaboration carry over unchanged, and the same open app ecosystem lets IT departments customize the deployment for education or business use.",
     "specs": [
       "86in 4K, EDLA-certified Android 14",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414EhrzdsdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS5VGR6B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS5VGR6B",
     "description": "Dornium's board is EDLA-certified with NFC-based multi-user management for enterprise-grade privacy protection even in public spaces, running Android 14 on quad-core A73/A53 processors with 8GB RAM and 128GB storage.\n\nA 48-megapixel camera handles video conferencing, and an 8-mic array captures sound clearly from up to 8 meters with acoustic echo cancellation and automatic gain control. 5mm anti-glare tempered glass keeps the 178-degree viewing angle legible from any seat.",
     "specs": [
       "86in 4K, EDLA-certified Android 14",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GFRZhBw4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGCWBYVD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGCWBYVD",
     "description": "The 86-inch JAV Pro shares its 75-inch sibling's NeoVision AI optics, 30FPS gesture tracking, Arm DynamIQ architecture, and 48MP AI camera with 100W soundbar, scaled to the largest size in JAV's Pro lineup.\n\nGoogle Drive integration, OCR text extraction, and AI-driven auto-framing with speaker tracking carry over, and E-Share Professional Edition software handles multi-device screen sharing across phones, tablets, computers, projectors, and TVs.",
     "specs": [
       "86in 4K, 48MP AI camera, 100W soundbar",

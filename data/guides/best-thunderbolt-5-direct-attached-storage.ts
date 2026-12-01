@@ -112,7 +112,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LWoUFub-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWC16GK6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWC16GK6",
     "description": "MOKiN's enclosure uses an Intel JHL9480+RTL9210B chipset to hit up to 80Gbps over Thunderbolt 5 (included cable), fast enough to transfer 100GB in about 15 seconds, 6-7x faster than a typical 10Gbps SSD reader, supporting PCIe Gen5 SSDs up to 8TB.\n\nA built-in LCD screen shows real-time temperature status (Normal/Medium/High) and fan speed with clear overheating alerts, backed by an active 3-speed fan that starts at 40°C to prevent thermal throttling during intensive transfers.",
     "specs": [
       "M.2 NVMe enclosure, up to 80Gbps (TB5)",
@@ -139,7 +139,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21YIBlIqgtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BFGXK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BFGXK9",
     "description": "2 NVMe 2280 slots (8TB each).\n\nTerraMaster is explicit that there's no built-in hardware RAID, just four individual disks with optional third-party soft-RAID support. At just 19dB(A) in standby with temperature-controlled fans and four internal sensors, it's whisper-quiet, and the included TDAS mobile app and TPC Backupper software add wireless phone backup and scheduled Windows backup.",
     "specs": [
       "4-bay NVMe, up to 3,224MB/s (4 SSDs)",
@@ -166,7 +166,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21YIBlIqgtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BFGXK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BFGXK9",
     "description": "2 NVMe 2280 slots (8TB each).\n\nTerraMaster is explicit that there's no built-in hardware RAID, just four individual disks with optional third-party soft-RAID support. At just 19dB(A) in standby with temperature-controlled fans and four internal sensors, it's whisper-quiet, and the included TDAS mobile app and TPC Backupper software add wireless phone backup and scheduled Windows backup.",
     "specs": [
       "4-bay NVMe, up to 3,224MB/s (4 SSDs)",
@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JHbCBZxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F62NG7K3",
     "description": "0 hosts at correspondingly lower speeds.\n\nA double-sided fin design plus a three-dimensional cooling system delivers several times the heat dissipation of a standard enclosure without needing a fan, keeping operation silent. It supports 2230/2242/2260/2280 NVMe SSDs up to 8TB, explicitly excluding SATA NGFF or MSATA drives.",
     "specs": [
       "M.2 NVMe enclosure, up to 3,600MB/s",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ONkXRfq7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZHSK29B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZHSK29B",
     "description": "TerraMaster explicitly notes the D6-320 does not support RAID arrays, working only with individual disks. 2, Thunderbolt 3, and Thunderbolt 4 hosts.",
     "specs": [
       "6-bay, up to 132TB total",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FP472MV6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP85BQKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP85BQKV",
     "description": "It's USB-powered with no external adapter needed and supports TRIM to avoid SSD write-amplification slowdowns over time, but is specifically limited to 2230-size NVMe SSDs only, not the more common 2242/2260/2280 sizes other enclosures support.",
     "specs": [
       "M.2 2230 NVMe enclosure only, 10Gbps",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21z94zz6wGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CTTL9R7Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CTTL9R7Z",
     "description": "2 Gen 2's 10Gbps link, and supports drives up to 30TB each for 120TB total.\n\nIt's explicitly 4 individual disks with no RAID function, using TerraMaster's tool-free Push-Lock tray design and hot-swap support. An intelligent temperature-controlled fan plus sound-absorbing panels cut noise up to 50% versus the prior generation, dropping under 21dB(A) in standby.",
     "specs": [
       "4-bay, up to 1,016MB/s combined",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21z8JFkg6dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8GCZP5K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8GCZP5K",
     "description": "In RAID 1, a damaged drive can be replaced directly and data rebuilds automatically, a real mirrored-backup workflow rather than just individual disk exposure. The tool-free Push-Lock tray and intelligent temperature-controlled fan carry over from TerraMaster's larger D-series enclosures.",
     "specs": [
       "2-bay, hardware RAID 0/1/JBOD/Single",

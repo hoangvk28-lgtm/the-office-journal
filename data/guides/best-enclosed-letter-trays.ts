@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51qNZ3qlrML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRFN3469?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRFN3469",
     "description": "Paper Junkie 6 Pack Stackable Letter Trays is the strongest all-around choice here. Keep paperwork separated and organized with 6 stackable trays designed to save desk and shelf space while keeping each level easy to access. 2 x 3 inches and is sized for standard letter-size papers, folders, worksheets, notebooks, and documents.\n\nInnovative Storage Designs Stackable Letter Trays is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Stackable letter trays",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+vfvFr9xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00CJWTUJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00CJWTUJ4",
     "description": "Innovative Storage Designs Stackable Letter Trays is a strong alternative worth comparing directly against the top pick. Organize your desktop in a snap. These stackable letter trays snap together easily.\n\nAgainst Paper Junkie 6 Pack Stackable Letter Trays, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Organize your desktop in a snap",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516QYGLiNaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4CWGDD3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4CWGDD3",
     "description": "AZFUNN Desk Metal Mesh Basket is a strong alternative worth comparing directly against the top pick. This is a single-tier desktop organizer designed for classroom, categorizing and managing items such as documents, mail, memos, magazines, receipts, bills, materials and more. The file basket are made of fine mesh metal, die-cast in one piece, lightweight, and structurally robust for long-lasting use, with an industrial metal style.\n\nSet next to Paper Junkie 6 Pack Stackable Letter Trays, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Single desk tray organizer",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NmQmqbziL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKTBFN6S",
     "description": "4 Pack Stackable Paper Trays for Letter Documents is a strong alternative worth comparing directly against the top pick. These trays are stackable, allowing you to maximize vertical space on your desk or workspace, keeping your documents organized without taking up too much room. Made from high-quality materials, these trays are designed to withstand daily use while maintaining their shape and functionality, ensuring long-lasting organization.\n\nSet next to Paper Junkie 6 Pack Stackable Letter Trays, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Space-saving design",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rveKpDq9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001603YQU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001603YQU",
     "description": "Rubbermaid Regeneration Letter Tray is a strong alternative worth comparing directly against the top pick. The newest wave in plastic! Holds a4 size documents and folders.\n\nAgainst Paper Junkie 6 Pack Stackable Letter Trays, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Newest wave in plastic",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51h5kIoGcwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B091HKXZYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B091HKXZYQ",
     "description": "Samstar 4 Pack Stackable Letter Paper Tray is the premium option here, positioned above the rest on price. Unique 4-tier stackable letter trays, can be easily stacked, giving you enough space to manage all your desk accessories. Made of lightweight mesh metal construction, with 4 rubber pads provided, prevent it from sliding or scratching your desk, sturdy enough to hold all kinds of your frequently used staffs.\n\nHeld up against Paper Junkie 6 Pack Stackable Letter Trays, both cover the basics equally well, what actually separates them is no extra tools needed, just easily stack each trays in 1 minutes, then enjoy it!.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Stackable unique design",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4180LQZaf1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGN9J44?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGN9J44",
     "description": "ANYCUBIC Kobra X Fast 3D Printer is our overall pick in this lineup. The kobra x arrives pre-assembled with a user-friendly modular design, allowing families to go from unboxing to the first print in 15 minutes. Native 4-color printing makes it easy to create colorful toys and holiday gifts.\n\nSide by side with Official IdeaFormer-3D IR3 V2 Conveyor Belt 3D Printer, the real difference worth noting is technology minimizes filament waste and speeds up printing.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "15-Min setup & joy from the start",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411EHPUcSML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTHRC3LN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTHRC3LN",
     "description": "Official IdeaFormer-3D IR3 V2 Conveyor Belt 3D Printer is a strong alternative worth comparing directly against the top pick. The ideaformer ir3 v2’s rolling conveyor belt enables continuous z-axis printing. Featuring a durable pei coating, this conveyor belt ensures excellent layer adhesion and supports versatile printing with a wide range of filaments, including pla, petg, ABS, tpu, asa, pp and more.\n\nANYCUBIC Kobra X Fast 3D Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Ideaformer ir3 v2’s rolling conveyor belt enables continuous z-axis printing",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QJrtDu-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161",
     "description": "FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is a strong alternative worth comparing directly against the top pick. Powered by an all-metal corexy frame and 20,000mm/s2 acceleration, adventurer 5m pro reaches speeds up to 600mm/s.\n\nAgainst ANYCUBIC Kobra X Fast 3D Printer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Powered by an all-metal corexy frame",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xbPAz2wFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V",
     "description": "Creality K2 Combo (A) 3D Printer is a strong alternative worth comparing directly against the top pick. Multicolor 3D printing: 4 × cfs for up to 16 colors. Silent mode for a quieter printing experience.\n\nWeighing this against ANYCUBIC Kobra X Fast 3D Printer, pre-assembled for plug and play ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Multicolor 3D printing",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310MKMdMPvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CHDM8VVZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CHDM8VVZ",
     "description": "Bambu Lab P1S 3D Printer is a strong alternative worth comparing directly against the top pick. Up to 16 colors: bring your designs to life with vibrant multi-color/multi-material printing capabilities, well suited to showcasing your creativity. 500Mm/s and 20000 mm/s2 acceleration true high speed: don't wait around for your masterpieces.\n\nSet up in 15 minutes: spend more time printing and less time setting up, a detail worth checking closely before choosing between this and ANYCUBIC Kobra X Fast 3D Printer.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Up to 16 colors",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gogMSnXRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGSQNF8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGSQNF8",
     "description": "Anycubic Kobra X Multicolor 3D Printer is a strong alternative worth comparing directly against the top pick. Why settle for one color when you can have multicolor? Stop wasting hours and filament on purging!\n\nSet next to ANYCUBIC Kobra X Fast 3D Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Newest level - 19-color with 4 ace 2 pro",

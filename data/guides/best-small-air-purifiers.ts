@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9 stars from 197 Amazon ratings",
     "reviews": "197 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51SEA4kds4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GQ9BQB4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GQ9BQB4",
     "description": "1-micron removal specification, appropriate for a small bedroom or home office rather than a whole apartment.\n\nA small footprint doesn't automatically mean lower performance here, this unit's disclosed coverage and micron specification give real confidence in its capacity for its size.",
     "specs": [
       "99.9% removal to 0.1 microns",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "Desktop and small-room units like this are appropriate for a single space specifically, not a whole small apartment, match your expectation to that scope.\n\nCompact footprint fits a small room or desk zone. That said, not rated for a whole small apartment.",
     "specs": [
       "True HEPA H13, 99.97% particulate removal",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 4,454 Amazon ratings",
     "reviews": "4,454 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51nlbgobV2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCBC8KKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCBC8KKV",
     "description": "Check the disclosed coverage rating against your actual room size before buying, a small footprint here does correspond to a smaller-room CADR rather than an oversized promise.",
     "specs": [
       "HEPA filtration",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 9,252 Amazon ratings",
     "reviews": "9,252 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41zOBElZS-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PJQ3MWB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PJQ3MWB",
     "description": "A small footprint often means a smaller fan and less filter surface area, resulting in a lower CADR, this unit is best matched to a desk-zone scope rather than a full small bedroom.",
     "specs": [
       "Compact desktop footprint",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 63,485 Amazon ratings",
     "reviews": "63,485 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316AtkHoSdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY",
     "description": "Match your expectation of coverage to this unit's actual rated small-room size, not a whole apartment, for realistic results.\n\nThe standout detail is that compact footprint for a small room. Balancing that out, not rated for a whole small apartment.",
     "specs": [
       "True HEPA filtration",

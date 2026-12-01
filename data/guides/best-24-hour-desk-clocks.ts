@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "29,253",
     "imageUrl": "https://m.media-amazon.com/images/I/31xwXNHjTaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FNC6N1L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FNC6N1L",
     "description": "On price, it comes in below Peakeep Large Display Digital Alarm Clock for Bedroom with Date Day of Week on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify the specific 24-hour setting toggle in the current manual.",
     "specs": [
       "Supports 24-hour display mode",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "3,295",
     "imageUrl": "https://m.media-amazon.com/images/I/41gO7GRycsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D97SZPC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D97SZPC9",
     "description": "Tied for the highest rating in this comparison, with date and day-of-week display alongside 24-hour time format support.",
     "specs": [
       "Supports 24-hour display mode",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,005",
     "imageUrl": "https://m.media-amazon.com/images/I/31LrvBuzvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCM2SX6N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCM2SX6N",
     "description": "The cheapest option in this comparison, a compact 3-in-1 design supporting 24-hour mode, with a strong rating.\n\nOn the other side, Smaller display than the large-number options.",
     "specs": [
       "Supports 24-hour display mode",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "6,039",
     "imageUrl": "https://m.media-amazon.com/images/I/41zup4v0gaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYST53T6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYST53T6",
     "description": "The real tradeoff against that pick: Slightly higher price than the pure-budget options.\n\nOn the other side, Slightly higher price than the pure-budget options.",
     "specs": [
       "Supports 24-hour display mode",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "7,504",
     "imageUrl": "https://m.media-amazon.com/images/I/41qKWKeFzUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYCC4YLN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYCC4YLN",
     "description": "Adds atomic radio-sync to the 24-hour display feature, with automatic daylight-saving adjustment, useful for buyers who want both accurate sync and military time.\n\nOn the other side, Verify current WWVB signal compatibility for your region.",
     "specs": [
       "Supports 24-hour display mode",

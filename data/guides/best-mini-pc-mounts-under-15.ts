@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TsuHcXczL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KB4YWQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KB4YWQS",
     "description": "This is a VESA extension plate specifically for Intel NUC mini PCs, supporting both the 75x75mm and 100x100mm standard VESA patterns so it fits most monitor arms and wall mounts without a separate adapter search. The listing is explicit that this plate alone doesn't complete the mount, since you still need the Intel NUC mounting bracket that shipped with your NUC to attach the device to this extension plate.\n\nInstallation takes only minutes with a screwdriver and included hardware, and the maker backs it with direct support if fit issues come up, a reassurance worth having given how many NUC generations and form factors exist.\n\nBest for buyers with an Intel NUC who already have its factory mounting bracket and just need the VESA extension piece.",
     "specs": [
       "VESA extension plate, 75x75mm and 100x100mm",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LCOJ1WM-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX58GZZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX58GZZ6",
     "description": "Unlike the HumanCentric extension plate above, this bracket is an all-in-one design built to fit specific back hole spacings of 85mm or 94mm across a wide range of Intel NUC generations, from NUC 13 Pro down through NUC 5, without needing to buy a separate factory adapter. It includes a cable strap specifically for wire organization, a small but useful inclusion at this price point.\n\nIts compatibility list spans an unusually broad range of specific NUC model numbers, making it a safer bet if you're unsure whether your exact NUC generation is supported by a more general-purpose bracket.\n\nBest for buyers with a specific Intel NUC generation who want to confirm exact model compatibility before buying.",
     "specs": [
       "All-in-one bracket, 85mm or 94mm NUC back hole spacing",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZCTW0dSfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRQNNT6H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRQNNT6H",
     "description": "This solid steel adapter solves a specific problem: when your monitor's own stand already occupies its VESA mounting point, this plate lets you still mount a mini PC behind the display by working around that occupied port. At just 9 ounces, it adds minimal extra load to whatever monitor arm or stand it attaches to.\n\nOne side features built-in threads, letting you skip loose nuts entirely during installation, and the listing states setup takes under two minutes with just a screwdriver and the included M4 screws.\n\nBest for buyers whose monitor's base stand is already using the VESA mount point and need a workaround to still mount a mini PC.",
     "specs": [
       "Solid steel, 9 oz, 75mm and 100mm VESA",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FHtS8BWtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSP97C75?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSP97C75",
     "description": "At under $10, this is the least expensive pick in this comparison, yet it still covers three different mounting scenarios, wall, under desk, or VESA behind a monitor, using the same 75x75mm or 100x100mm four-hole pattern the pricier picks rely on. It's built specifically for Dell OptiPlex Micro and Lenovo ThinkCentre Tiny form factors rather than a universal fit.\n\nIts button screw mounting system uses a black hand screw for Dell units and a white hand screw for Lenovo units, a small detail that shows real attention to matching each brand's hardware color scheme, and three sets of mounting holes per VESA pattern add flexibility for awkward hole positioning.\n\nBest for buyers with a Dell OptiPlex Micro or Lenovo ThinkCentre Tiny who want the lowest price without sacrificing mounting flexibility.",
     "specs": [
       "Fits Dell OptiPlex Micro and Lenovo ThinkCentre Tiny",

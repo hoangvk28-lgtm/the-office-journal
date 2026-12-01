@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,872",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09D3QJXYZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09D3QJXYZ",
     "description": "On price, it comes in below VIVO 32 inch Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Current price and full specs not confirmed, verify on listing.",
     "specs": [
       "Specifications not fully confirmed, verify on listing"
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41DEPeG3thL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075JYG2TB",
     "description": "On the other side, Not a FEZIBO product.",
     "specs": [
       "32 inch platform, dual-monitor support"
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "214",
     "imageUrl": "https://m.media-amazon.com/images/I/416Vd3ngfML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F2H2PZ5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F2H2PZ5X",
     "description": "Not a FEZIBO product, included as a verified electric alternative from FlexiSpot, a brand with a clearer current converter lineup.\n\nOn the other side, Not a FEZIBO product.",
     "specs": [
       "42 inch platform, electric motorized lift"

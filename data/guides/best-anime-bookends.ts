@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EiCn1cMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9M2GBDS",
     "description": "Acrylic Bookends 4 Pcs is our overall pick in this lineup. Bookends---this bookends is made of high quality transparent acrylic material, which is strong and durable, has a long service life. Pads---each bookend is equipped with 4 anti-slip pads, stick them on the bottom of the bookend, it can increase the stability and not easy to slide, and it can also protect the desktop/bookshelf from scratches.\n\n3 inch ends up being the detail that matters most for most buyers.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Bookends---this bookends is made of high quality transparent acrylic material",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LQfa6T3bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08RPB6LRS",
     "description": "VFINE Bookends 1 Pair is a low-cost pick that doesn't skip the essentials. Made of heavy gauge steel with advanced stamping processing, strong and heavy enough to keep all your books neat and upright. Our metal book end with black flat paint surface electrostatic spray prolong service life of these bookends.\n\nThese 8 inch metal bookend is sturdy enough to hold multiple size of books, a detail worth checking closely before choosing between this and Acrylic Bookends 4 Pcs.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Made of heavy gauge steel with advanced stamping processing",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31-DESr52iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DV4MM61R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DV4MM61R",
     "description": "Anime Heroes Silhouette Bookends for Kids Room is the premium option here, positioned above the rest on price. Features iconic anime and manga hero silhouettes, creating an eye-catching display that adds character to any bookshelf or desk. Stylish bookends double as room decor, well suited to organizing books while showcasing favorite superhero characters.\n\nAgainst Acrylic Bookends 4 Pcs, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Design theme",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419GsdJB44L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS12D6KC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS12D6KC",
     "description": "Zckjnoi Samurai Katana Bookends, Metal Book Ends for Shelves is a strong alternative worth comparing directly against the top pick. Beautiful laser-cut metal bookends featuring samurai and cherry blossom elements, well suited to anime decor lovers. Sturdy and long-lasting bookends, ideal as book holders for shelves or book stopper for keeping books organized.\n\nAgainst Acrylic Bookends 4 Pcs, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Beautiful laser-cut metal bookends featuring samurai and cherry blossom elements",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GL4HNRbML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX669DTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX669DTT",
     "description": "LumDecor Black Metal Japanese Anime Book Ends is a strong alternative worth comparing directly against the top pick. Crafted from high-quality metal, these anime bookends provide strong support to keep books upright and organized. Featuring a beautifully detailed japanese anime woman silhouette, this design blends japanese art with modern minimalism.\n\nAcrylic Bookends 4 Pcs covers similar ground, though more than just book organizers, these anime book ends double as eye-catching decorative accents is what tips the choice one way or the other.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Sturdy metal construction for reliable support",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41chdJ4WnDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6DDJJZ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6DDJJZ3",
     "description": "Prmstp Samurai Bookends Metal Anime Decor Gift for Teen Boys Anime Lovers is a strong alternative worth comparing directly against the top pick. Constructed from sturdy metal, these decorative bookends offer reliable weight and balance to keep your book collection neatly organized and upright, resisting tipping for long-term use. Featuring sharp, laser-cut silhouettes of samurai warriors in action-oriented stances, the design emphasizes clean lines and dramatic negative space, resulting in a visually captivating piece of samurai decor.\n\nSet next to Acrylic Bookends 4 Pcs, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Sturdy and reliable construction",

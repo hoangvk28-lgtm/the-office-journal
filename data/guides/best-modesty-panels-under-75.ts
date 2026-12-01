@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FF4Gt-YvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2L2C99H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2L2C99H",
     "description": "2Pack Black Desk Dividers for Student is our overall pick in this lineup. This is a 2-pack of black desk dividers for students. These privacy folders for students create a private study space with 3-sided protection.\n\nThese folding privacy panels shields are ideal for creating focused zones in various settings, a detail worth checking closely before choosing between this and HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "2-Pack desk dividers",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sgDDDSimL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5892893?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5892893",
     "description": "HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D is a strong alternative worth comparing directly against the top pick. 60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views, maintain personal space while hide cables. Features strong self-adhesive backing for tool-free installation.\n\nSpecially designed to conceal messy cables under your desk, a detail worth checking closely before choosing between this and 2Pack Black Desk Dividers for Student.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41e3fe5jJ1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YRLKM9Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YRLKM9Z",
     "description": "Leinuosen 1 Pcs 12 x 10 Inch Magnetic Display Board Stand is a strong alternative worth comparing directly against the top pick. The magnetic bulletin board is suitable for kitchen, office, home, classroom and so on, you can place it on the table, desk or other noticeable places to remind you of important things, useful and practical.\n\nAgainst 2Pack Black Desk Dividers for Student, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Display your items",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RExqQNv-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GX6V3QMS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GX6V3QMS",
     "description": "Magnetic Metal Pegboard Wall Organizer Kit is a strong alternative worth comparing directly against the top pick. Includes four 10 x 10 in metal pegboard panels, 1 medium raised-edge shelf, 1 small raised-edge shelf, 1 flat shelf, 1 storage cup, 2 magnetic pins, 2 cloud accents, 2 long hooks, 2 short hooks and 10 s hooks. Made from galvanized steel for a solid metal surface that works with the included magnetic pins, allowing notes, photos and reminders to be displayed alongside stored items.\n\nAgainst 2Pack Black Desk Dividers for Student, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Complete 4-panel organizer",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GX1oxeL7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F43HF3T1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F43HF3T1",
     "description": "Keemute Desk Divider Privacy Screen 3 Panel Sound Absorbing is a strong alternative worth comparing directly against the top pick. Crafted from high-density polyester fiber, these panels are engineered to control noise diffusion and reduce echoes, effectively bringing a quieter and more focused environment to your open workspace or study area. 7 inches, these dividers sit securely on your desk to create a personal sanctuary.\n\nSet next to 2Pack Black Desk Dividers for Student, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Effective noise absorption",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IFHiG1ZyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2KSWVXF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2KSWVXF",
     "description": "8 Inch Counter Desk Acrylic is the premium option here, positioned above the rest on price. 8 \"w and carry the corresponding number of accessories. This privacy panels can effectively reduce noise, while the frosted design also transmits light, keeping the space bright and increasing its aesthetics without affecting privacy.\n\nAgainst 2Pack Black Desk Dividers for Student, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Set combination",

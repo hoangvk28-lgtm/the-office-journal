@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ZpxkDnksL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VZSDF3W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VZSDF3W",
     "description": "0 (Single), Precision Room-Scale Tracking is the strongest all-around choice here. Includes one base station and one power adapter per order. Fits standard threaded mounting points.\n\nSide by side with HTC VIVE Facial Tracker for Focus Series Virtual Reality Headsets, the real difference worth noting is compatible with vive pro, vive pro eye, vive pro 2 and vive cosmos elite headsets.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One base station and one power adapter per order",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21xVlS16VyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJJBR68Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJJBR68Z",
     "description": "HTC VIVE Facial Tracker for Focus Series Virtual Reality Headsets is a low-cost pick that doesn't skip the essentials. Designed for vive focus vision and vive focus 3. Animate digital character faces for film, tv, and motion capture for ar and vr experiences with vive focus series facial tracker and vive focus series eye tracker.\n\n0 (Single), Precision Room-Scale Tracking, read facial expressions in real time thanks to high-fidelity tracking for lifelike interactions ends up being the detail that matters most for most buyers.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Designed for vive focus vision and vive focus",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QhYSb3gKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y5NNP2B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y5NNP2B",
     "description": "HTC Vive Pro Focus Plus 6DOF VR Headset in Almond White Bundle Including VR is a strong alternative worth comparing directly against the top pick.\n\n0 (Single), Precision Room-Scale Tracking is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "See full specifications on the product listing"
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is a strong alternative worth comparing directly against the top pick. Get our best gorilla tag bundle yet with this amazon exclusive deal. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display.\n\n0 (Single), Precision Room-Scale Tracking, blend virtual objects with your physical space and experience two worlds at once in your vr headset ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -327,7 +327,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kGuOz+jCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDRLX7V4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDRLX7V4",
     "description": "HTC Vive Focus Vision, Mixed Reality and PC VR Headset + Controllers is a strong alternative worth comparing directly against the top pick. The vive focus series offers standalone and PC vr experiences. Immerse yourself in low-latency viveport and steamvr gameplay.\n\n0 (Single), Precision Room-Scale Tracking, the real difference worth noting is connect in vrchat like never before.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "All-in-one vr solution",
@@ -355,7 +355,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KTYshbc+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHC2P7NB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHC2P7NB",
     "description": "HTC Vive Focus Vision Wired Bundle, XR Headset with DisplayPort PC VR is the top-tier pick in this comparison. Immerse yourself in low-latency viveport andsteamvr gameplay.\n\n0 (Single), Precision Room-Scale Tracking.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Personalize your fit",

@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cQhCMxTqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPSGJN7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPSGJN7T",
     "description": "This router's listing specifically states max VPN speeds of 150 Mbps over OpenVPN and 300 Mbps over WireGuard, meaningfully faster than the entry-level GL-A1300's 28 Mbps OpenVPN ceiling. 5G WAN port mean the VPN throughput itself, not the router's wireless or wired capacity, becomes the real limiting factor for most home internet connections.\n\nCompared to the mini pocket routers below, this one's significantly higher stated VPN throughput makes it the better choice if you plan to route heavy video call or streaming traffic through the VPN rather than just basic browsing.\n\nBest for buyers who want the fastest VPN throughput in this comparison for video calls or streaming while connected securely.",
     "specs": [
       "OpenVPN up to 150Mbps, WireGuard up to 300Mbps",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VKdnsfk1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSR2PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4ZSR2PX",
     "description": "This router's listing specifically states a VPN internet kill switch that blocks all internet access if the VPN connection drops, alongside VPN routing policies that let you route specific websites through the VPN while other traffic bypasses it entirely. Its stated WireGuard speed of 170 Mbps outpaces its own 28 Mbps OpenVPN ceiling significantly.\n\nCompared to the Beryl AX above, this one costs $29 less while adding the kill switch and granular VPN policy routing features that the Beryl AX's listing doesn't specifically call out.\n\nBest for buyers who specifically want a VPN kill switch and granular per-site VPN routing control.",
     "specs": [
       "OpenVPN up to 28Mbps, WireGuard up to 170Mbps",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21lO76dEODL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0777L5YN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0777L5YN6",
     "description": "This router's listing specifically states a weight of just 39 grams, dramatically lighter and smaller than the full-featured picks above, while still including OpenVPN and WireGuard client and server pre-installed compatible with 30+ providers. Its power flexibility, running from a laptop USB port, power bank, or standard 5V/2A DC adapter, suits minimalist travelers.\n\nCompared to the two pricier picks above, this one trades higher VPN throughput and advanced features for pocket-sized portability at roughly a third of the Beryl AX's price.\n\nBest for minimalist travelers who prioritize the smallest possible size and lightest weight over maximum VPN speed.",
     "specs": [
       "OpenVPN/WireGuard client and server pre-installed",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318sQdwKTxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073TSK26W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073TSK26W",
     "description": "This router's listing specifically states OpenVPN client pre-installed and compatible with 30+ VPN service providers at the lowest price in this comparison, matching the AR300M16's 39g weight and pocket-friendly design. Its intuitive mobile app and web admin panel are specifically called out as making setup accessible in just a few steps.\n\n4GHz only rather than dual-band.\n\nBest for budget-conscious buyers who want basic OpenVPN protection in the smallest, cheapest package in this comparison.",
     "specs": [
       "OpenVPN client pre-installed, 2.4GHz only",

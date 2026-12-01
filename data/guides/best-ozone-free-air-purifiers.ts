@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 108,251 Amazon ratings",
     "reviews": "108,251 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7",
     "description": "Relying on mechanical HEPA filtration and activated carbon rather than ion-generation is the most reliable way to avoid ozone byproduct entirely, this unit's design reflects that approach.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Mechanical True HEPA H13, no ion generation",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 28,866 Amazon ratings",
     "reviews": "28,866 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/419pAe7T0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BTKAPUU",
     "description": "Verifying the actual mechanism rather than assuming from branding language alone matters here, this unit's mechanical filtration approach avoids ozone byproduct without relying on ion-generating technology.",
     "specs": [
       "Mechanical HEPA filter, no ion generation",
@@ -245,7 +245,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 31,954 Amazon ratings",
     "reviews": "31,954 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Wb8TGSnPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT4F8T4L",
     "description": "PlasmaWave technology is marketed under a 'plasma' name, but marketing terms like 'ionic' or 'plasma' don't automatically mean a unit generates ozone, WINIX publishes this technology as producing negligible ozone output.\n\nTrue HEPA filtration as the primary particulate mechanism. That said, 'Plasma' branding requires verifying published ozone specifications directly.",
     "specs": [
       "PlasmaWave technology, published as negligible ozone output",
@@ -273,7 +273,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 10,110 Amazon ratings",
     "reviews": "10,110 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31CcBFzC6wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08ND7C7P4",
     "description": "A mechanical-only design avoids the ozone-verification question entirely, since there's no ion-generating technology to check specifications on in the first place.",
     "specs": [
       "Mechanical HEPA filtration",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 14,571 Amazon ratings",
     "reviews": "14,571 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6",
     "description": "Rated up to 1875 sq ft with smart app control and a mechanical True HEPA and carbon design, genuine headroom for a larger room wanting verified ozone-free operation.\n\nA mechanical-only approach scales well to larger rooms without introducing an ion-generating stage that would need separate ozone-output verification.\n\nSmart app control for monitoring.",
     "specs": [
       "Up to 1875 sq ft rated (open room)",

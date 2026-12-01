@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JwYvlwCJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XMDL3Z9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XMDL3Z9",
     "description": "Camelmother Metal Book Holder Adjustable Book Stand for Reading is our overall pick in this lineup. Book holder to reduce head and neck strain children can effectively correct bad reading posture. Adjust the height between the eyes and reading books or documents well.\n\nPaper Holder for Typing lands in a similar spot overall, but the deciding factor between the two is thank you for your trust in camelmother book holder.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Book holder",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VDdSaKXxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ6X1WMB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ6X1WMB",
     "description": "Paper Holder for Typing is a strong alternative worth comparing directly against the top pick. Place notes, forms, printouts, or patterns where they are easier to read beside your keyboard or workspace; this paper holder for typing creates a simple hands-free reference point. The weighted base, non-slip pads, and clip help the paper stand stay in place and keep loose sheets upright during typing, copying, studying, sewing, or office tasks.\n\nAgainst Camelmother Metal Book Holder Adjustable Book Stand for Reading, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Keep pages upright while you work",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31grDZSbafL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7SQPRT5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7SQPRT5",
     "description": "Rodarola Desktop Document Holder for Typing Clipboard is a strong alternative worth comparing directly against the top pick. Fast typing & comfortable viewing-this paper stand for desk when typing clipboard can be closed into a regular clipboard or opened into a standing clipboard. Has many uses-in addition to being used as a regular clipboard, this clipboard can also hold files for easy reading during video conferencing, recipes while cooking, sheet music while playing, files while typing, etc.\n\nCamelmother Metal Book Holder Adjustable Book Stand for Reading is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Ergonomic standing clipboard-the back of this clipboard opens freely",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31C9OmOXDYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076VB1YKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076VB1YKV",
     "description": "Readaeer Metal Book Stand for Desk Portable Document Holder for Cook Book is a strong alternative worth comparing directly against the top pick. Concentration drops if your neck is not in a proper position when reading. The plate of this book stand is made of metal.\n\nThis book stand is light-weight and can be folded easily, you can carry it everywhere, which is the main thing that distinguishes this pick from Camelmother Metal Book Holder Adjustable Book Stand for Reading.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Concentration drops if your neck is not in a proper position when reading",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RhD4wF2IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09L167QVQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09L167QVQ",
     "description": "MSDADA Desk Book Stand Metal Reading Rest Book Holder Adjustable Cookbook is a strong alternative worth comparing directly against the top pick. The adjustable metal bookstand to reduce head and neck strain; children can effectively correct bad reading posture.\n\nSide by side with Camelmother Metal Book Holder Adjustable Book Stand for Reading, the real difference worth noting is quick folding for easy storage.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "6 Adjustable reading positions book stand",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316aK0XyecL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CBRSXGCG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CBRSXGCG",
     "description": "PATIKIL Waterproof Zipper File Bags is the top-tier pick in this comparison. Sturdy oxford cloth material, lightweight and soft, waterproof and wear-resistant, portable and durable in use.\n\nCamelmother Metal Book Holder Adjustable Book Stand for Reading covers similar ground, though open the zipper bag, put the object you need to organize into the bag, then close it is what tips the choice one way or the other.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "A5; color: orange; overall size: 24 x 18cm / 9.4 x",

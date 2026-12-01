@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KNvure+OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBYCDPWG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBYCDPWG",
     "description": "2 speed, and a foldable body, all at less than half the price of the priciest pick in this comparison.\n\nThe gap between this and the Satechi and Lexar picks below isn't speed, it's brand warranty length and drive capacity ceiling. 2 SSDs, which the pricier options handle without issue.\n\nBest for buyers who don't need warranty assurance beyond Amazon's standard return window and who are running a single-sided SSD, since the core speed and cooling capability match pricier picks here almost exactly.",
     "specs": [
       "ASM-class controller, 40Gbps rated",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3181Im0e4IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FV1PNJ5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FV1PNJ5B",
     "description": "Rosewill's specific claim, rated for up to 4 hours of full-speed operation, sets it apart in a category where most listings only ever quote a peak burst speed and stay silent on how long that speed actually holds. It runs the same ASM2464PD controller chip found in several pricier enclosures in this comparison.\n\nAgainst the ACASIS and Satechi picks further down this list, Rosewill trades brand-name backing and a longer stated warranty for a lower price and a more travel-focused, pocketable build with a transparent back plate.\n\nBest for buyers running long backup jobs or video export sessions where the drive needs to hold speed for hours, not just a quick file copy, without paying for a premium brand name on top of that capability.",
     "specs": [
       "ASM2464PD controller chip",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yCHYDUiqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C8CZB5S7",
     "description": "ACASIS builds the TBU405 Pro around a certified Intel JHL7440 chip specifically, the same Thunderbolt-certified silicon Intel licenses to premium dock and enclosure makers, rather than the more common ASM2464PD chip most of this comparison's cheaper picks use. That certification is a real, checkable distinction, not just marketing language.\n\nCompared to the Cable Matters and Rosewill picks, the tested speeds here (2805MB/s read, 2734MB/s write on a Samsung 980 Pro) are lower on paper, but ACASIS positions this specifically around Mac compatibility, explicitly naming M1/M2/M3 Pro and Max MacBook support and calling out professional workstation use with high-capacity drives like a 990 Pro 4TB.\n\nBest for Mac-based creative professionals who specifically want an Intel-certified Thunderbolt chip in their enclosure rather than the third-party ASM controller most competitors use, and who are running video editing or large-file workflows.",
     "specs": [
       "Certified Intel JHL7440 chip",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XjivlyqZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQD5ZSD3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQD5ZSD3",
     "description": "Lexar is a storage brand most buyers already recognize from SD cards and USB drives, and the E750 carries that same brand's 2-year limited warranty and stated Lexar Quality Labs testing process. That's a different kind of assurance than the smaller, less-known brands earlier in this comparison offer.\n\nAgainst the ACASIS pick above, Lexar's stated 3800MB/s speed is actually higher, and it uses aircraft-grade aluminum construction with a dedicated heat dissipation groove plus thermal pads rather than a fan, meaning quieter passive-leaning cooling backed by a metal body built specifically to manage heat.\n\nBest for buyers who specifically value buying from a storage brand they already trust for other products, and who want a 2-year warranty explicitly backed by a company with an established quality-testing process.",
     "specs": [
       "Aircraft-grade aluminum body",
@@ -333,7 +333,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NrjkgBHgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVPMBYCS",
     "description": "SABRENT specifically optimizes this enclosure around PCIe Gen4 x4 SSDs, naming its own Rocket 4 Plus drive as the reference pairing, and quotes a 3,900MB/s USB4 ceiling, slightly above most competitors' stated numbers, alongside a separate 2,700MB/s figure specifically for Thunderbolt 3/4 hosts rather than blending the two into one vague claim.\n\nCompared to Lexar's aluminum passive-leaning design, SABRENT includes an active integrated cooling fan in an aluminum-and-ABS hybrid body, aimed at creators and mobile professionals moving large PCIe Gen4 files rather than general backup use. 2 SSDs, only PCIe NVMe drives.\n\nBest for buyers specifically running a PCIe Gen4 NVMe SSD like a Sabrent Rocket 4 Plus, who want an enclosure tuned for and tested against that exact drive class rather than a general-purpose one.",
     "specs": [
       "3,900MB/s USB4, 2,700MB/s Thunderbolt",
@@ -360,7 +360,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Szlhl10ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYPVNBTQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYPVNBTQ",
     "description": "Satechi's Pro model remains the only pick in this comparison rated for drives up to 16TB, double the 8TB ceiling every other enclosure here states, which matters specifically if you're building a large archival or personal NAS-style backup drive rather than a working scratch disk.\n\n99, it sits below the SABRENT and Lexar picks in price while adding a CES award-winning design credential, a 2-year limited warranty, and a full accessory bundle in the box, a thermal pad, silicone installation pin, clear case, and USB4 cable, that the cheaper picks in this comparison don't consistently include.\n\nBest for buyers specifically planning to use a 10TB or larger SSD, where every other pick's 8TB ceiling would be a real limitation, and who want the accessory bundle included rather than bought separately.",
     "specs": [
       "Supports up to 16TB, 2230-2280",

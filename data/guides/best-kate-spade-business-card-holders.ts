@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319b+KH4yOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B15GL16J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B15GL16J",
     "description": "PATIKIL Business Card Holder is the strongest all-around choice here. Slim body design, easy to carry.\n\nOpen the flip cover through the buckle, then put your business card inside it, which is the main thing that distinguishes this pick from Kakurookie Business Card Holder.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "93Mmx60mmx8mm / 3.66\"x2.36\"x0.32\"; material: aluminum alloy",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hK0QbRJGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FD9X9577?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FD9X9577",
     "description": "Kakurookie Business Card Holder is the premium option here, positioned above the rest on price. This business card holder is made of of PU leather with vertical version design, built-in magnetic closure provides durable magnetic force, convenient to use. Business card holder in 5 different colors, the rich quantity and color can meet your daily needs.\n\nAgainst PATIKIL Business Card Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Good material",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uHeqpQ69L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNRNN4VJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNRNN4VJ",
     "description": "2 Pack Business Card Holder Case is a strong alternative worth comparing directly against the top pick. This business card case is made of high-quality aluminum alloy for durability. 3 x 6 x 1 cm), this card holder fits easily into your pocket, purse, or handbag.\n\nAgainst PATIKIL Business Card Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Business card case is made of high-quality aluminum alloy for durability",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qx3OfG9lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078X783Z7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078X783Z7",
     "description": "RFID Blocking Wallet is a strong alternative worth comparing directly against the top pick.\n\nPATIKIL Business Card Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "See full specifications on the product listing"
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Z7Le6j2YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1WXT773?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1WXT773",
     "description": "Xiviers Business Card Holder, PU Leather Business Card Case Color Printing is a strong alternative worth comparing directly against the top pick. Stylish and unique printing pattern leather business card case, with a variety of marble, floral, bohemian, ripple pattern options, adding a different color to your office, life. 8 inches, suitable for business cards, credit cards, business cards, id cards, id cards and other cards, depending on the thickness of different cards, can hold about 10-25.\n\nAgainst PATIKIL Business Card Holder, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "High-quality materials",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lkv4zXULL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H296YCGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H296YCGZ",
     "description": "FenZen Business Card Holder, PU Leather Business Card Case Wallet White is a strong alternative worth comparing directly against the top pick. The business card holders are made of premium PU leather with high-definition multi-layer curing printing, showcasing our blossom cat pattern that stays vivid and fade-resistant even with long-term use. Stylish and unique printed business card case feature our charming blossom cat design.\n\nSet next to PATIKIL Business Card Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "High-quality leather",

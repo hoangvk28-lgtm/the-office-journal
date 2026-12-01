@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "581 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41fC1Jf3TBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FG2LWB5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FG2LWB5N",
     "description": "The GTPLAYER mesh-fabric chair is the sensible starting point: a 45D pocket-spring seat topped with 30D memory foam, mesh fabric that GTPLAYER says is twice as breathable as standard upholstery, linkage armrests and a footrest, for about $90 at the time of writing.\n\nIt reclines to 135 degrees, is rated for 300 lb and has a one-year warranty. It is the lowest-priced chair here and well rated by buyers.\n\nIt is not big-and-tall rated, and it has fewer reviews than the Leatheraire version.",
     "specs": [
       "Seat: 45D pocket springs + 30D memory foam",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "2,016 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41o72f-ElIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9YFX3QN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9YFX3QN",
     "description": "This GTPLAYER uses Leatheraire, a fabric with a leather-like look that GTPLAYER says is twice as breathable as typical upholstery, over the same pocket-spring seat and linkage armrests.\n\nA butterfly embroidery detail sets it apart, the frame is FSC-certified, and it has a one-year warranty. It has a larger review base than the mesh version.\n\nIt costs about $20 more than the mesh version at the time of writing.",
     "specs": [
       "Upholstery: Leatheraire fabric",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "2,629 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41nlVoDus6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTGBHK2N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTGBHK2N",
     "description": "The Dowinx mesh-fabric chair is the pick if racing-chair side bolsters feel confining: its wingless seat widens the usable seating area compared with the usual winged shape.\n\nIt uses Dowinx's own breathable mesh (claimed at twice the airflow of standard fabric), a sofa-like pocket-spring seat, a footrest and recline to 135 degrees, on an FSC-certified frame with a one-year warranty.\n\nIt costs about the same as the GTPLAYER Leatheraire and has no cooling pad; buyer feedback is solid but a little behind the GTPLAYER chairs.",
     "specs": [
       "Seat: pocket springs, wingless wide design",
@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "2,193 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41in1T98NVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRD8344V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRD8344V",
     "description": "This Dowinx builds on the wingless pocket-spring chair above with a removable cooling gel pad, for extra cooling on top of the breathable fabric. It is the only chair here with a gel pad.\n\nIt has upscale embroidery, a footrest, recline to 135 degrees, an FSC-certified frame and a one-year warranty, and buyer feedback is slightly better than for the non-gel version.\n\nIt costs about $70 more than the non-gel model at the time of writing, and the beige fabric will show marks more readily than dark colors.",
     "specs": [
       "Seat: pocket springs + removable cooling gel pad",
@@ -163,7 +163,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "419 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/413jImEN9HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4TKP2M1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4TKP2M1",
     "description": "The GTPLAYER Big and Tall is the budget pick for larger users: a soft flannel-fabric chair with integrated springs, rated for 350 lb, with an SGS-rated gas lift.\n\nIt reclines further than most chairs here, to 150 degrees, and has linkage armrests, embroidery, a footrest and a one-year warranty.\n\nFlannel is soft but may hold more warmth than mesh, and it has fewer buyer reviews than the smaller GTPLAYER chairs.",
     "specs": [
       "Upholstery: flannel fabric",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars",
     "reviews": "133 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41aIG29WmgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2XC9MH2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2XC9MH2",
     "description": "The Dowinx Big and Tall Suede is the chair for the largest users here: a 440 lb rating, the highest here, and an extra-wide 21.5-inch seat on pocket springs.\n\nDowinx describes the microsuede as water-resistant and temperature-regulating, and it backs the chair with a lifetime warranty, the longest here. The frame is FSC-certified.\n\nIt has the fewest buyer reviews of the Dowinx chairs and costs more than the GTPLAYER big and tall.",
     "specs": [
       "Upholstery: microsuede (water-resistant, per Dowinx)",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars",
     "reviews": "237 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Qa+ghgoOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DF2CW7SS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DF2CW7SS",
     "description": "The Ferghana is the choice for a statement look: velvet fabric with a fire embroidery design, unlike anything else here.\n\nIt also includes a massage lumbar cushion, a footrest, linkage armrests, an SGS-rated gas lift and a one-year warranty, for about $95 at the time of writing.\n\nThe 250 lb rating is the lowest here, and buyer feedback is weaker than for the other chairs.",
     "specs": [
       "Upholstery: velvet with fire embroidery",
@@ -258,7 +258,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "391 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31+SyqrT5rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3RJS9CL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3RJS9CL",
     "description": "The Secretlab Titan Evo in SoftWeave is the premium fabric choice: built-in 4-way adjustable lumbar, 4D armrests and a magnetic memory foam head pillow, with the deepest recline here at 165 degrees and a five-year warranty.\n\nIts adjustment goes well beyond the budget chairs, which rely on pillows or fixed shaping for lumbar support.\n\nIt costs several times more than the other chairs here at the time of writing, and the regular size is rated for 285 lb.",
     "specs": [
       "Upholstery: SoftWeave fabric",

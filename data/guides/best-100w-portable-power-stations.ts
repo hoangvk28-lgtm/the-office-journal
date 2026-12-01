@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RqhJSR3sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR",
     "description": "54 lbs, this is pocketable with an ergonomic soft handle. 6Wh LiFePO4 (not NCM) battery include 2 AC sockets (100W), dual USB-C (45W/15W), dual USB-A (18W/15W), and DC5521 ports, with a clear LED display showing status.\n\n5 hours, with AC and DC charging simultaneously supported. Fanless, silent operation with an accidental-touch-proof long-press activation design suits sleeping, working, or camping, backed by a documented 3500+ cycle LiFePO4 battery with 12 layers of BMS safety protection.",
     "specs": [
       "89.6Wh, 100W (200W peak), 2.54 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416bxqLh9PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFZJFBYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFZJFBYH",
     "description": "5 lbs and packs 7 ports up to 100W, including dual USB-C fast charging (65W/100W in/out and 30W), dual USB-A, DC5521, and dual 100W AC outlets (200W peak) for camping appliances.\n\n6Wh LiFePO4 batteries, this documents 6x the lifespan of traditional Li-polymer power banks, backed by 12-layer BMS safety monitoring voltage, current, and temperature. A fanless, zero-noise design keeps focus on work, and the AC output automatically shuts off below 9% battery to protect long-term battery health, a thoughtful safety detail.",
     "specs": [
       "89.6Wh, 100W (200W surge), 2.5 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FBcuGw68L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKFR196Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKFR196Q",
     "description": "9 lbs with an ergonomic dual-groove design suited for backyard camping, school, or office use. Seven ports (1 AC outlet, 2 Type-C, 2 USB-A, 2 DC) support charging for laptops, cameras, phones, and mini-fridges.\n\nThe built-in UPS feature specifically ensures uninterrupted power during outages, genuine peace of mind for essential electronics. LED lights with two brightness settings and an SOS mode double as a reliable emergency light source, and LiFePO4 battery technology backs over 3000 charging cycles with smart temperature control, a 1-year warranty, and 12-hour responsive customer support.",
     "specs": [
       "192Wh, 100W (200W surge), 3.9 lbs",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VQRbwP1YL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBRGXKKL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBRGXKKL",
     "description": "4Wh (62,000mAh) station documents charging a phone 15 times, a laptop 5 times, or a tablet 7 times, specific numbers. Military-Grade BMS with SiC components meets MIL-STD-810G standards, working in extreme conditions from 14°F to 140°F with 3x shockproof performance over industry-standard BMS designs.\n\nAn AI Temperature-Control Chip reduces thermal loss by a documented 10%, achieving 98% energy efficiency in lab tests and 95% in real-world use, outperforming the 90% typical of traditional stations. The upgraded LiFePO4 battery with nano-Al2O3 anode coating limits electrode expansion to under 2% versus 8-12% for standard processes, boosting cycle life to 4000+, 33% longer than standard LiFePO4. A detachable camping light with 4 modes doubles as a standalone flashlight. Note this has no AC output, DC-port devices only.",
     "specs": [
       "198.4Wh, MIL-STD-810G certified BMS",

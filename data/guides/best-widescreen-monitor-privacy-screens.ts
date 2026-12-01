@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51LJJ4eL26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW",
     "description": "On price, it's actually priced above SightPro 24 Inch 16:9 Computer Privacy Screen Filter for Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Higher price than a single unit if you only need one.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "On the other side, Single unit only, buy two separately for a dual-monitor desk.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/516RiyvDVlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VX98475?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VX98475",
     "description": "On the other side, Single unit only.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,564",
     "imageUrl": "https://m.media-amazon.com/images/I/41SBKw3J4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV",
     "description": "A well-reviewed matched 2-pack alternative to the Peslv top pick, at a higher price but with a substantial review history of its own.\n\nThe real tradeoff against that pick: Higher price than the Peslv top pick despite a similar review profile.\n\nOn the other side, Higher price than the Peslv top pick despite a similar review profile.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/41k059xiB9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVRQTXC8",
     "description": "The highest rating among confirmed 16:10 widescreen filters, specifically sized for the taller ratio common on some 22 inch business monitors.\n\nOn the other side, Only fits 16:10 monitors, not the more common 16:9.",
     "specs": [
       "22 inch, 16:10 aspect ratio",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "121",
     "imageUrl": "https://m.media-amazon.com/images/I/31wV89sbUrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G63738ZZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G63738ZZ",
     "description": "On the other side, Only fits 16:10 monitors, not the more common 16:9.",
     "specs": [
       "22 inch, 16:10 aspect ratio",
@@ -338,7 +338,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "370",
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3VJ95C5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3VJ95C5",
     "description": "The real tradeoff against that pick: Single unit only.\n\nOn the other side, Single unit only.",
     "specs": [
       "21.5 inch, 16:9 aspect ratio",
@@ -361,7 +361,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "938",
     "imageUrl": "https://m.media-amazon.com/images/I/31DjyuCBmWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP",
     "description": "Bundles genuine privacy with blue-light filtering at the 27 inch, 16:9 size, a matched 2-pack at roughly two-thirds the price of the SightPro single-unit alternative.\n\n5 Inch 16:9 Aspect Ratio Monitor.\n\nOn the other side, Not from an established filter-specific brand.",
     "specs": [
       "27 inch, 16:9 aspect ratio",

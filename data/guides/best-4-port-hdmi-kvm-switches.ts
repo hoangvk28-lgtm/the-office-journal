@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+oSuyEu7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWNDX4VL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWNDX4VL",
     "description": "Purpose-built for four computers sharing one monitor via HDMI, its explicit 3 USB ports give reasonable peripheral switching capability across whichever computer is active.\n\nPurpose-built for the genuine four-computer HDMI use case. On price, it comes in below UGREEN HDMI KVM Switch 1 Monitor 2 Computers, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No multi-monitor support.",
     "specs": [
       "4 computers, 1 monitor",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41K5Wvne7oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFFCPL26",
     "description": "Included as a reference point for buyers wanting UGREEN's proven HDMI build quality, though this specific model supports two computers rather than four.\n\n0 KVM Switch HDMI 4K@60Hz for 4 Computers Share 1 Monitor.\n\nOn the other side, Higher price than a basic 4-port switch.",
     "specs": [
       "2 computers, 1 monitor",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/5157r3C3OmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZCW9NF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZCW9NF",
     "description": "A more ambitious switch supporting four computers across two synchronized monitors, appropriate for buyers wanting more than a single shared HDMI display.\n\nOn the other side, Verify EDID emulation behavior specifically for four-source dual-monitor synchronization.",
     "specs": [
       "4 computers, 2 monitors",
@@ -285,7 +285,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41EdJsfqo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2YVL93R",
     "description": "Another low-cost reference option for buyers who realize their actual daily workflow only needs two switchable HDMI sources despite owning more computers.\n\nThe real tradeoff against that pick: Only supports two computers, not four.\n\nOn the other side, No expansion beyond two ports.",
     "specs": [
       "2 computers, 1 monitor",
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ",
     "description": "0 ports for buyers wanting more peripheral flexibility than the most basic two-port option.\n\n0 HDMI KVM Switch 1 Monitors 2 Computers 4K60Hz KVM Switches 2 Ports for 2 PC 1 Monitor.\n\n0 ports for reasonable peripheral switching. On the other side, No expansion beyond two ports.",
     "specs": [
       "2 computers, 1 monitor",

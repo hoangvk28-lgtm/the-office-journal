@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 72 Amazon ratings",
     "reviews": "72 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41HfUp0PDUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9CH7MVN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9CH7MVN",
     "description": "This is the only pick in this guide purpose-built and marketed specifically for Xbox Series X, with two HDMI ports that split the tradeoff explicitly: HDMI port 1 supports 4K at 30Hz or 1080p at 120Hz, HDMI port 2 supports a genuine 4K at 60Hz. That kind of explicit per-port spec disclosure is rare and useful, know exactly which port to use for which priority.\n\n5 Inch 2K QHD 120Hz 120% SRGB for one main reason. Only pick explicitly designed and marketed for Xbox Series X. 5 Inch 2K QHD 120Hz 120% SRGB, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Wasted resolution if used with a Series S instead of Series X.",
     "specs": [
       "14-inch 4K UHD (3840x2160) IPS",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OXc4g9NHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGHPTLX9",
     "description": "2K resolution is a good match for both consoles: it's within Series S's realistic 1080p-1440p upscaled output range, and it's a reasonable middle ground for Series X players who don't want to spend its price on a dedicated 4K console monitor. Full-size HDMI plugs directly into either console's cable. On the other side, Higher price than 1080p budget options.",
     "specs": [
       "18.5-inch 2K QHD, 120Hz, 120% SRGB",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 6,301 Amazon ratings",
     "reviews": "6,301 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41taGyfYchL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR8D6BQ3",
     "description": "This monitor's explicit 120Hz-over-HDMI spec (versus 144Hz only over USB-C) is unusually transparent, and 120Hz is exactly Series X's headline performance-mode number, though remember it's timing capability, not a guarantee your specific game or console tier reaches it. Full-size HDMI connects directly to either console.\n\n5 Inch 2K QHD 120Hz 120% SRGB.\n\nOn the other side, Pricier than the 1080p budget picks.",
     "specs": [
       "16-inch 2.5K QHD, 120Hz HDMI (144Hz USB-C)",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "At 470 nits this is the brightest pick in this guide, useful for a living-room Xbox setup during the day. Full-size HDMI with a complete accessory kit connects to either console.\n\n5K QHD 110% SRGB 144Hz USB-C. The real tradeoff against that pick: Auto HDR/VRR certification unconfirmed.\n\nOn the other side, Pricier than budget 1080p picks.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz, 470 nits",
@@ -310,7 +310,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 2,044 Amazon ratings",
     "reviews": "2,044 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Vtb2coigL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVMC4BYJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVMC4BYJ",
     "description": "A cheaper alternative to the console-specific G-STORY pick for Series X owners who want 4K resolution without its price price tag, though this panel doesn't offer the G-STORY's explicit dual-HDMI port disclosure or confirmed FreeSync.",
     "specs": [
       "15.6-inch 4K UHD, 145% SRGB claimed",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 2,739 Amazon ratings",
     "reviews": "2,739 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51wFOAMcM4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56",
     "description": "This 1080p-tier panel is well matched to Series S's realistic 1080p-1440p output, you're not overpaying for resolution the console can't use here. Mini-HDMI only though, so factor in the included or your own adapter cable to reach Xbox's full-size HDMI port.\n\n6 Inch 4K UHD 145% SRGB.\n\nOn the other side, No adaptive sync listed.",
     "specs": [
       "16.1-inch 144Hz, 106% SRGB, 1080P FHD",
@@ -370,7 +370,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 386 Amazon ratings",
     "reviews": "386 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41-sCOIkYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDL2VR2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDL2VR2C",
     "description": "180Hz exceeds what either Xbox console outputs, Series X's headline performance-mode number is 120fps, so this spec is aspirational for Xbox use and mostly relevant if you also connect a PC. Mini-HDMI again requires an adapter cable to Xbox's port.\n\n1'' 144Hz Portable Gaming Monitor. The real tradeoff against that pick: 180Hz is mostly wasted on Xbox, which caps at 120fps.",
     "specs": [
       "16.1-inch 180Hz, 2.5K QHD, 107% SRGB",
@@ -399,7 +399,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 10,899 Amazon ratings",
     "reviews": "10,899 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51OlDMVIAEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWXLCTGZ",
     "description": "FreeSync here is worth a closer look for Xbox specifically: Xbox's VRR implementation supports the general HDMI VRR standard rather than being tied to AMD's FreeSync branding, so don't assume FreeSync labeling alone guarantees Xbox VRR compatibility.\n\nOn the other side, Lower rating than the premium picks.",
     "specs": [
       "18.5-inch 120Hz, 125% SRGB, FreeSync",

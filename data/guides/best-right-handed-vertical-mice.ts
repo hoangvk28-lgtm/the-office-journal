@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 53,313 Amazon ratings",
     "reviews": "53,313 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31z5JT0yL+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BIFNTMC",
     "description": "This massive review volume represents years of accumulated real-world evidence for the right-hand-optimized ergonomic curve specifically, a meaningfully deeper track record than most competitors can offer for this exact hand-orientation design.\n\nExplicitly labeled right-hand design, not an unmarked default. That said, lower average rating than smaller-sample competitors, weigh the sheer volume against this.",
     "specs": [
       "Explicitly labeled 'right hand' design",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,635 Amazon ratings",
     "reviews": "13,635 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nb5ALnDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09J1TB35S",
     "description": "A more refined right-hand-specific ergonomic curve than the basic Anker option, this design also ships in a distinct left-handed variant separately, confirming the right-hand version here represents a deliberately optimized shape rather than a generic default assumed to work for everyone.\n\nThe tradeoff between choosing this deliberately right-hand-optimized design versus a more ambidextrous option is worth understanding, a purpose-built right-hand curve like this generally fits the hand more precisely than a shape designed to accommodate both hands adequately but neither perfectly.",
     "specs": [
       "Refined right-hand-specific ergonomic curve",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,635 Amazon ratings",
     "reviews": "13,635 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31lhXsHgD-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B098JK6G5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B098JK6G5N",
     "description": "The same proven right-hand-optimized ergonomic curve as the graphite Logitech Lift, in an off-white finish for buyers wanting a lighter desk aesthetic without sacrificing the refined right-hand shape.\n\nSince this shares identical ergonomic engineering with its graphite sibling, the choice between them comes down purely to color preference, confirming color is a cosmetic variant here rather than a functional difference in the right-hand optimization itself.",
     "specs": [
       "Same right-hand-specific ergonomic curve as graphite variant",
@@ -281,7 +281,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 5,670 Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PGrLfkUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS",
     "description": "The rechargeable battery is a genuine bonus over the disposable-battery Anker pick, though the ergonomic curve itself represents the standard right-hand default found throughout the general vertical mouse category rather than a deliberately distinguished shape.\n\nThe standout detail is that rechargeable, avoiding disposable battery costs. Balancing that out, no separate left-handed variant to confirm deliberate right-hand optimization.",
     "specs": [
       "Standard right-hand default ergonomic curve",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 12,710 Amazon ratings",
     "reviews": "12,710 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31UoLhAJ4zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG5SW7F4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG5SW7F4",
     "description": "As with the ProtoArc pick, this represents the general category's unmarked right-hand default rather than an explicitly labeled or specifically refined right-hand design, worth understanding that distinction if you're specifically seeking a deliberately optimized shape over a generic one.\n\n6 buttons for more programmable functionality.",
     "specs": [
       "Standard right-hand default ergonomic curve",

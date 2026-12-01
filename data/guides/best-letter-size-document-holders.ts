@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+TN1TNltL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FC4BGDR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FC4BGDR",
     "description": "Enyuwlcm PU Leather A4 File Folder Document Holder Waterproof Portfolio is the top pick in this comparison. This leather envelope folder surface made by PU leather which waterproof and easy to take in hand or in your backpack. 78inch expanding width which suitable for a4 paper, letter size file.\n\n5x11 Inches, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Stylish and attractive",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P3K5RqxFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHCG2MBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHCG2MBK",
     "description": "5x11 Inches is a strong alternative worth comparing directly against the top pick. Stand---our sign holder is transparent and high-quality acrylic.\n\nWeighing this against Enyuwlcm PU Leather A4 File Folder Document Holder Waterproof Portfolio, stand---just insert the paper from the side to display your sign ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Pack---this package contains 3 pcs 8.5*11 inch paper stand",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lHFunMRwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1Q4VGWL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1Q4VGWL",
     "description": "Sooez Accordion File Organizer is a strong alternative worth comparing directly against the top pick. Designed to stand out, this folder combines fresh, vibrant hues with sleek patterns, making organization not just functional but stylish. Our accordion file organizer with expandable spine design is more stretchy to fit over 250 sheets without bulking up too much.\n\nAgainst Enyuwlcm PU Leather A4 File Folder Document Holder Waterproof Portfolio, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "Eye-catching colors",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415l033KBIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDK47LFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDK47LFW",
     "description": "5x11 Acrylic Sign Holder, T-Shape Double-Sided Menu Stand, 2 Pack is a strong alternative worth comparing directly against the top pick. 5 x 11 sign holder has protective film on both panels to prevent scratches during shipping. Made from high-transparency plastic material, this clear sign holder provides a professional way to display menus, advertisements, certificates, photos, brochures, and documents.\n\nEnyuwlcm PU Leather A4 File Folder Document Holder Waterproof Portfolio is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Remove protective film before use",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BzsnxkwKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08BYKJ4R9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08BYKJ4R9",
     "description": "Sooez 10 Pack File Folders is a strong alternative worth comparing directly against the top pick. 5 Assorted colors: transparent blue, green, yellow, purple, and pink (each color with 2). Sturdy pp material plastic and waterproof envelope folder with upgraded thickness to prevent tearing for sturdy using and holding your documents or other items safe.\n\nEnyuwlcm PU Leather A4 File Folder Document Holder Waterproof Portfolio is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "5 Assorted colors: transparent blue",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416z+dE8QlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077Z6NP5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077Z6NP5F",
     "description": "5 x 11 is a strong alternative worth comparing directly against the top pick. 5 x 11 brochure holder resists scratches and surface wear. The slanted back support on this flyer holder promotes easy access and upright positioning.\n\nSet next to Enyuwlcm PU Leather A4 File Folder Document Holder Waterproof Portfolio, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Professional look that lasts",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31J0k7yXqNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZNYFV3B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZNYFV3B",
     "description": "VANRA File Folder Document Holder Organizer Waterproof Portfolio Leather Folder is a strong alternative worth comparing directly against the top pick. The waterproof document holder is made of soft, nice-textured PU leather with meticulous sewing. The portfolio file folders are capable of holding nearly 100 sheets of a4 size or letter size paper.\n\nAgainst Enyuwlcm PU Leather A4 File Folder Document Holder Waterproof Portfolio, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A freestanding document holder can wobble on an uneven or cluttered desk surface, while a monitor-mounted or in-line design stays fixed regardless of desk surface condition, worth weighing against your actual desk setup.",
     "specs": [
       "High quality",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PVu9hjBlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9D74FXX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9D74FXX",
     "description": "5x11 Inch Vertical and Slant Displays is a strong alternative worth comparing directly against the top pick. The base of the acrylic sign holder is made of beech wood, which is more stable, more fashionable, safer, and not broken. The acrylic board is made of high quality and high transparency acrylic, because the transparency is similar to glass, please place it carefully when using it to avoid breaking.\n\nEnyuwlcm PU Leather A4 File Folder Document Holder Waterproof Portfolio is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-size holder that fits letter-size paper won't expand to hold a legal-size or larger document later, so check the actual maximum page size supported if your documents vary in size.",
     "specs": [
       "Beech base",

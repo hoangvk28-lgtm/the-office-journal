@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "5040",
     "imageUrl": "https://m.media-amazon.com/images/I/41ri7QTtJoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q4FHWV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q4FHWV9",
     "description": "44\"H, this is sized for office and classroom material organization: lesson materials, worksheets, markers, notebooks, and similar supplies kept within easy reach. Built-in drawer stops prevent a drawer from sliding all the way out and falling during use, a small detail that matters once a drawer is loaded with supplies.\n\nThe wheels are actually removable, so you can roll it between desks or activity stations when needed, then pull the wheels off for stable, wobble-free placement in one permanent spot.\n\nRemovable wheels let you convert between rolling and stationary use.",
     "specs": [
       "4-drawer + organizer top, 14.25×12.05×26.44 in",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "681",
     "imageUrl": "https://m.media-amazon.com/images/I/51-isfD+f9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHY876Z2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHY876Z2",
     "description": "18\"H with 8 spacious drawers that glide smoothly on comfortable handles, this is built for diverse supply categories, craft materials, office items, fabric, sewing tools, all with dedicated separation rather than mixed into open bins. The metal frame handles real weight: 33 pounds on the top plate and 11 pounds per drawer, backed by a waterproof, heat-resistant wooden flat top for extra display or work surface.\n\nThe locking feature on some of the casters lets you fix the cart in place while accessing drawers, useful since a fully loaded 8-drawer cart can shift under repeated drawer opening if the wheels roll freely. At the highest rating in this comparison, it's a strong middle-price bridge between the cheapest 3-tier open carts and the pricier 10-drawer units.",
     "specs": [
       "8-drawer, 15.55×12.60×31.18 in, wooden flat top",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "349",
     "imageUrl": "https://m.media-amazon.com/images/I/41f5SO4ZrBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDB1RTVS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDB1RTVS",
     "description": "The reinforced metal frame here is rated for a heavy 150 lb total capacity, well beyond what a flimsy plastic cart could hold, with each of the 4 drawers sliding on premium tracks and built-in stops to prevent accidental falls. Mesh drawer construction is the standout detail: you can see contents at a glance rather than digging blindly through an opaque drawer, useful for quickly locating a specific office item.\n\n25\", the wooden top adds a stable extra work surface the IRIS pick's plastic organizer top doesn't offer.\n\n150 lb frame capacity, meaningfully sturdier than lighter plastic carts.",
     "specs": [
       "4-drawer, 150 lb frame capacity, wooden top",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1241",
     "imageUrl": "https://m.media-amazon.com/images/I/41qgAWlMj7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4281WTD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4281WTD",
     "description": "47\"H, this packs 8 drawers in different colors specifically so you can classify and label categories visually rather than relying on memory or written labels. Slide-out drawers run on smooth tracks with ergonomic handles, and the same 33 lb top plate / 11 lb per drawer capacity as the LEHOM pick comes wrapped in a powder-coated steel frame with water and rust resistance.\n\nFour universal wheels swivel a full 360 degrees with a locking option for stability when needed, and detailed installation videos on the product page walk through assembly step by step.",
     "specs": [
       "8-drawer, color-coded, 15.55×12.60×25.47 in",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "3825",
     "imageUrl": "https://m.media-amazon.com/images/I/51Hm2UAL1GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DNF65DK1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DNF65DK1",
     "description": "The removable top drawer here does double duty: pull it out for easier cleaning, or leave it off entirely to gain extra height in that tier for taller items, a flexibility fixed-drawer carts don't offer. It's rated to hold 124 lbs total (24 lbs on top, 50 lbs on each of the other two tiers), solid for the price, with 360° swivel wheels and two lockable casters for stability.\n\nDurable, lightweight plastic construction resists rust unlike metal alternatives and stays easy to clean, with an openwork bottom pattern on each tier that helps with drainage if used somewhere damp. It's also customizable, you can reconfigure 3 layers into 2, or combine two carts' worth of layers into a taller 5-tier unit, at the lowest price in this entire comparison.\n\nRemovable drawer adds flexible extra height when needed.",
     "specs": [
       "3-tier + removable drawer, 124 lb total capacity",
@@ -316,7 +316,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1623",
     "imageUrl": "https://m.media-amazon.com/images/I/41E0AvqYlFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F373KBDG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F373KBDG",
     "description": "A patent-pending frame geometry optimizes weight distribution so this rolls smoothly without wobbling even loaded up to 110 lbs, a high capacity for a simple open 3-tier cart. The high-gloss, scratch-resistant coating resists chips and corrosion better than a basic painted finish, and 2-inch heavy-duty wheels with wear-resistant urethane glide smoothly on both carpet and hardwood without scratching floors.\n\nBeyond the 3 metal baskets, it includes 2 hanging cups and 3 hooks for additional organization without needing a drawer. Assembly uses just 12 identical screws and 2 simple tools, quick at around 15 minutes, backed by professional customer service if anything goes wrong.\n\nUrethane wheels safe on both carpet and hardwood without scratching.",
     "specs": [
       "3-tier, open metal shelving, 110 lb capacity",
@@ -341,7 +341,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "203",
     "imageUrl": "https://m.media-amazon.com/images/I/41sWBtU3EuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWD4Z5KB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWD4Z5KB",
     "description": "Ten large, deep drawers is the highest count in this whole comparison, built for offices separating supplies into far more categories than a basic 3-4 drawer cart allows, with the deep design keeping everything tidy while staying easily accessible. Four 360° swivel caster wheels include two with locking brakes to keep the cart securely in place once positioned.\n\nThe wooden work surface on top is functional, waterproof and scratch-resistant, useful for projects, writing, or temporary display rather than just decoration. Setup includes all necessary hardware with clear instructions for tool-free assembly, and the modern black finish blends into classrooms, offices, or craft rooms alike.",
     "specs": [
       "10-drawer, wooden waterproof/scratch-resistant tabletop",
@@ -365,7 +365,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "70",
     "imageUrl": "https://m.media-amazon.com/images/I/51cv3WLqkDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWC695GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWC695GD",
     "description": "53\"H), all detachable for standalone use if you want to pull one drawer out and carry it separately.\n\nA built-in limiting structure on the sliding rails stops drawers from being accidentally pulled all the way out, and adjustable height-leveling nuts fine-tune stability on uneven floors. Colors differ per drawer for quick visual identification, explicitly marketed across craft, dorm, and office use, the only white option in this whole comparison.\n\nDetachable drawers can be carried separately, unique in this comparison.",
     "specs": [
       "5-drawer (3 shallow + 2 deep), white finish, 40 lb tabletop",

@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Cr5QigdUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078YR2MTF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078YR2MTF",
     "description": "At just 2mm thick, the StarG640 is one of the slimmest entry tablets available, built for portability over a large working area. The battery-free PN01 stylus needs no charging, and Chromebook support specifically covers Google Jamboard, Google Keep, and Google Canvas workflows.\n\nThis is a mouse-replacement tablet more than a professional illustration device, aimed at e-signatures, remote work, and light sketching rather than detailed digital art. It works across Word, PowerPoint, OneNote, and Zoom for annotation and note-taking use cases.",
     "specs": [
       "6x4in area, 2mm thick",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31FbOAc2veL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B077P6BQP7",
     "description": "The stylus here runs a genuine 16,384 pressure levels, double the 8192 still common at this price point, with 60 degrees of tilt and no battery or charging required. Eight customizable shortcut keys sit on both sides for right- and left-handed layouts.\n\n0 and above through the XPPen Tools app, which adapts to different phone aspect ratios automatically. At just 8mm thin, it packs into a bag easily, and the box includes a stand, glove, and both USB-C and USB-A cables for broad host compatibility.",
     "specs": [
       "16,384 pressure levels, 60° tilt",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FTicq4AUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GNK18VJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GNK18VJ",
     "description": "6-inch IPS display runs 1920x1080 at 72% NTSC (100% SRGB) gamut with a pre-installed anti-reflective screen protector already applied. A slim touch bar handles zoom and scroll, with six side shortcut keys customizable per software.\n\nThe P06 battery-free stylus uses a hexagonal grip design with a digital eraser built into the tail end, plus eight replacement nibs included in the multi-function pen holder. XP-PEN backs it with a 1-year warranty and lifetime technical support, and registering the device unlocks discounted access to ArtRage 5 and other bundled software.",
     "specs": [
       "11.6in FHD, 72% NTSC (100% SRGB)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bXstrX4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VPHR6GD",
     "description": "Full-laminated construction combines the glass and screen directly, targeting virtually no parallax, and the FHD display covers 88% NTSC (Adobe RGB ≥91%, SRGB ≥123%) across a 178-degree viewing angle. Sixty degrees of tilt support means shading adjustments happen by tilting the pen, not fighting software settings.\n\nA single red dial handles zoom, brush size, and canvas flip in one control, positioned for natural drawing posture, backed by eight customizable shortcut keys. The battery-free stylus runs 16,384 pressure levels at a low initial activation force and 220 RPS report rate, with a multifunctional case doubling as a stand and holding eight replacement nibs.",
     "specs": [
       "13.3in full-laminated, 16,384 pressure",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bkf5MpopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHGVXB59?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHGVXB59",
     "description": "3 Pro, using the newer X3 Pro smart chip for smoother, more precise lines. Color accuracy steps up to 125% SRGB, 107% Adobe RGB, and 95% Display P3, wider than the original model.\n\nThe TÜV Rheinland-certified screen adds ten steps of soft-light treatment for eye comfort during long sessions. Setup instructions are specifically written for less tech-savvy users, and the included AC42 adjustable stand supports up to 90 degrees for better posture and heat dissipation.",
     "specs": [
       "V2: 90ms response, 20% better accuracy",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DnpMGVhTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRD6J83V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRD6J83V",
     "description": "The X3 Pro slim stylus here delivers genuine industry-first 16K pressure levels, double what competing standalone tablets typically offer, with 60-degree tilt recognition and no charging or pairing required. 2-inch screen uses AG-etched technology at 2160x1440 resolution in a 3:2 aspect ratio with 115% SRGB coverage.\n\nThe screen is TÜV Rheinland certified with ten steps of soft-light treatment specifically for eye comfort during long sessions. 9mm, 599g body that slips into a bag easily.",
     "specs": [
       "12.2in screen, 16,384 pressure levels",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sMcj4bvoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BA6XQI0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BA6XQI0",
     "description": "This ultra-thin 4x3 inch tablet is purpose-built for OSU gameplay specifically, requiring no driver install for that use case, while still handling drawing, signatures, and sketching. At just 2mm thick, the PN01 battery-free stylus delivers 8192 pressure levels at a 266 RPS report rate.\n\nBoth right- and left-hand modes are supported through easy driver access, and Mac compatibility works via the micro USB-to-USB-An interface (an OTG adapter may be needed for Mac systems without USB-A). The box includes ten replacement nibs and a pen clipper alongside the stylus.",
     "specs": [
       "4x3in area, 2mm thick",

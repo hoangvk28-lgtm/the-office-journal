@@ -142,7 +142,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZHACplXRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP8Q5TKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP8Q5TKV",
     "description": "MAIWO explicitly lists compatibility with the Crucial P310, WD_Black SN770M, and OSCOO ON1000T drives. Full aluminum body handles heat dissipation to avoid thermal throttling, works across PCs, Macs, smartphones, and gaming consoles.",
     "specs": [
       "10Gbps, magnetic connector, 2230/2242",
@@ -170,7 +170,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FP472MV6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP85BQKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP85BQKV",
     "description": "A cable-free design: open the magnetic protective cover and plug directly into a USB-C port with no separate data cable needed, exclusively for 2230 NVMe SSDs at up to 10Gbps (1Gb file per second) via the JMS583 A3 chip.\n\nUSB-powered with no external adapter, durable aluminum construction with a free thermal compound pad included.",
     "specs": [
       "10Gbps, 2230 only, wire-free direct USB-C plug",

@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 623 Amazon ratings",
     "reviews": "623 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51m+qsLwPEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY29ZZ3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY29ZZ3V",
     "description": "Assembly complexity for this combined desk-and-organization product should be expected to exceed a standalone desk or pegboard purchased separately, budget more assembly time for the full L-shaped structure with integrated storage.\n\nComplete desk with drawers and hutch, not just a pegboard accessory.",
     "specs": [
       "L-shaped desk with drawers, hutch, storage shelves",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 42 Amazon ratings",
     "reviews": "42 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Une2rF7sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G41Y1HV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G41Y1HV9",
     "description": "A genuine L-shaped office desk with 3 wood drawers and a large bookshelf, evaluated here as a complete desk product with the bookshelf's storage capacity assessed separately from any pegboard hooks.\n\nModularity should be verified for this combined product, whether the bookshelf portion can be removed or is permanently integrated matters for buyers wanting future flexibility to replace either component.\n\nThe standout detail is that large bookshelf adds significant capacity beyond pegboard hooks alone.",
     "specs": [
       "L-shaped desk with 3 wood drawers",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 131 Amazon ratings",
     "reviews": "131 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41t8OVejLCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ8Y59BJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ8Y59BJ",
     "description": "A complete 71-inch executive desk with a rolling file cabinet, power outlets, CPU stand, and an integrated pegboard, this desk's own quality, surface size, cable management via power outlets, deserves evaluation as the primary product.\n\nThe honest alternative here is buying a standard desk and a separate pegboard for buyers wanting more flexibility, this all-in-one product trades that flexibility for a coordinated single purchase.\n\nRolling file cabinet adds substantial mobile storage.",
     "specs": [
       "71-inch executive desk",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from 1 Amazon rating",
     "reviews": "1 rating",
     "imageUrl": "https://m.media-amazon.com/images/I/51s4ME0+FCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTR1898X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTR1898X",
     "description": "A complete gaming desk with LED lighting, a charging station, hutch, and pegboard organizer, evaluated here as a full workstation product rather than a pegboard-first purchase.\n\nWith only a single review, this carries very limited real-world evidence, treat this as an emerging option to watch rather than a heavily proven pick despite its well suited rating.\n\nLED lighting for a distinct gaming aesthetic. Both are worth keeping in mind before deciding.",
     "specs": [
       "39-inch gaming desk with LED lighting",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9 stars from 22 Amazon ratings",
     "reviews": "22 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51Yvng3j3qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1MT55BM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1MT55BM",
     "description": "A distinct electric height-adjustable standing desk with an integrated pegboard and 6 hooks, evaluated as a complete sit-stand desk product with the pegboard as a genuine bonus feature.\n\nThe desk's own stability at various height settings matters more here than the pegboard component alone, verify this electric-adjustable desk's stability across its full height range independently.",
     "specs": [
       "Electric height-adjustable L-shaped desk",

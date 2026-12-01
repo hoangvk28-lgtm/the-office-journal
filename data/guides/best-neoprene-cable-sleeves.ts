@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y2z-saVqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKLT3PYZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKLT3PYZ",
     "description": "CableGeeker Cable Management Sleeve is the top pick in this comparison. 3 inches​​) easily cuts to your exact length with scissors. ​​ Features a reversible black/white design.\n\nWeighing this against Neoprene Cable Sleeve, ​​ Solve tangled cable chaos behind desks, tvs, or entertainment centers in seconds! Ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Customizable size & branching",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zM30WV97L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZPPL7W5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZPPL7W5",
     "description": "Neoprene Cable Sleeve is a strong alternative worth comparing directly against the top pick. 60\" Neoprene cable sleeve for trolling motor wire. Made of thick durable flexible waterproof neoprene material, sturdy, reliable and stable structure, protects your trolling motor cable from the environment.\n\nWeighing this against CableGeeker Cable Management Sleeve, easy way to protect cables without having to disconnect cables, hoses, etc ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "What you will get",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318x5tbUZgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004M8SSW8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004M8SSW8",
     "description": "OmniMount OECMS Neoprene Cable Management is the most affordable pick here that still clears the capability floor for this category. Form-fitting neoprene material allows for multiple cables and flexibility. Double-sided adhesive at the top sticks to desks, walls, a/v units and more.\n\nHeld up against CableGeeker Cable Management Sleeve, both cover the basics equally well, what actually separates them is black/white reversible colors fit seamlessly.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Form-fitting neoprene material allows for multiple cables and flexibility",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC",
     "description": "Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the top-tier pick in this comparison. Our cord protector keeps cat from chewing cables.\n\nSet next to CableGeeker Cable Management Sleeve, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/2\"",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y2z-saVqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDGLRDLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDGLRDLK",
     "description": "CableGeeke Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. 3 inches​​) easily cuts to your exact length with scissors. ​​ Features a reversible black/white design.\n\nSide by side with CableGeeker Cable Management Sleeve, the real difference worth noting is ​​ Solve tangled cable chaos behind desks, tvs, or entertainment centers in seconds!.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Customizable size & branching",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vhnGffB8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01ER1ASXG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01ER1ASXG",
     "description": "JOTO 4 Pack Cable Management Sleeve is a strong alternative worth comparing directly against the top pick. Set of 4, each 19 - 20\" long. Form-fitting neoprene stretchy material allows for multiple cables and flexibility (each sleeve can hold up to 8-10 cables).\n\nSide by side with CableGeeker Cable Management Sleeve, the real difference worth noting is ideal for keeping cords organized behind the tv entertainment system, computer monitor, etc.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Set of 4, each 19 - 20\" long",

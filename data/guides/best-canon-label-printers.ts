@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412GOWawq7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7K15ST2",
     "description": "KNAON Shipping Thermal Label Printer is the strongest all-around choice here. Knaon y41bt bluetooth shipping label printer enables wireless printing. This printer ensures seamless USB connectivity with macos, windows (7 and above), chromeos, and linux.\n\nSet next to MUNBYN 4x6 Thermal Printer Labels, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Bluetooth wireless connection",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31OhIdJDqML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD6YP7Y2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD6YP7Y2",
     "description": "MUNBYN 4x6 Thermal Printer Labels is a strong alternative worth comparing directly against the top pick. 4mm), thermal labels include 220 labels in a secure kraft carton. Ensure reliable delivery with munbyn 4x6 thermal labels: enjoy anti-jam and anti-wrinkle printing for clear barcodes, qr codes, and text, reducing the risk of misdelivery.\n\nSide by side with KNAON Shipping Thermal Label Printer, the real difference worth noting is bpa (bisphenol a) is an industrial chemical.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Munbyn generic shipping series labels (gr)",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41El+d9Kg4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B099MLDBKJ",
     "description": "JADENS Bluetooth Thermal Shipping Label Printer is a strong alternative worth comparing directly against the top pick. Equipped with a japanese high tech thermal print head, 203 dpi high printing quality. The label printer support printing wirelessly.\n\nSet next to KNAON Shipping Thermal Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Japanese high tech thermal print head, 203 dpi high printing quality",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZuCzq4JxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTYD7H28?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTYD7H28",
     "description": "Phomemo Bluetooth Thermal Label Printer is a strong alternative worth comparing directly against the top pick. Phomemo bluetooth shipping label printer supports wireless printing through bluetooth connection. For PC, windows, mac os, chrome os, and linux systems.\n\nKNAON Shipping Thermal Label Printer covers similar ground, though phone and tablet start print - step 1: download the app 'labelife' is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Print via USB cable",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311x7DbSaOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMB4JBJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMB4JBJ8",
     "description": "Canon PIXMA TR7120 Wireless Color Inkjet Printer is the priciest pick in this lineup. Affordable versatility - a low-cost all-in-one printer well suited to both home users and hybrid workers, offering exceptional value. Crisp, vibrant prints - experience impressive print quality for both documents and photos, thanks to its 2-cartridge hybrid ink system that delivers sharp text and vivid colors.\n\nKNAON Shipping Thermal Label Printer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Affordable versatility - a low-cost all-in-one printer well suited to both home users and hybrid workers",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21pMhQdzPnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C",
     "description": "Canon PIXMA TS4320, Wireless Color Inkjet Printer with Print is a strong alternative worth comparing directly against the top pick. Scan & copy handling - utilize the device’s integrated scanner for efficient scanning and copying operations. Save time & paper - optimize your printing with automatic 2-sided printing, reducing paper consumption and speeding up your workflow.\n\nSet next to KNAON Shipping Thermal Label Printer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Scan & copy handling - utilize the device’s integrated scanner for efficient scanning and copying operations",

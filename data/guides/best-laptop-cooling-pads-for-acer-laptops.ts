@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "This is a slim, portable pad built around three quiet fans and a metal mesh surface, which fits the light everyday-use profile of Acer's Swift and Aspire ultrabooks well. Two adjustable height settings let it double as an ergonomic stand rather than just a cooling accessory.\n\nPortable and light for travel. On price, it's actually priced above Kootek Laptop Cooling Pad Cooler Stand with 5 Quiet Fans, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify Aspire and Swift base footprint against the pad's surface size before buying.",
     "specs": [
       "Slim portable design",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "This pad runs five fans, one large and four small, with switches to run one, four, or all five at once, giving Acer owners a way to scale airflow to what their specific model actually needs. Six height settings cover a wide range of typing and viewing angles.\n\n6\"-17\" Laptop Cooler Cooling Pad.\n\nOn the other side, Universal fit still requires checking your exact Acer chassis dimensions.",
     "specs": [
       "5 fans (1 large, 4 small)",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Three 110mm fans spinning at 1200 RPM give this pad a straightforward, quiet cooling profile suited to Acer Swift and Aspire ultrabooks that do not generate much heat to begin with. It draws power directly from the laptop's own USB port, so no separate adapter is needed.\n\nOn the other side, Confirm your Aspire or Swift model's exact footprint before buying.",
     "specs": [
       "3 fans, 110mm, 1200 RPM",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MNLZRfO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1",
     "description": "Six transparent fans and vents on both the top and bottom of the case give this pad meaningfully more airflow than the slim ultrabook picks above, which matters for the sustained heat output of Predator and Nitro gaming chassis. An LCD readout shows current fan speed so you can see exactly how hard it is working.\n\nThe real tradeoff against that pick: Overkill for a light ultrabook like the Swift.\n\nOn the other side, Confirm weight capacity against your specific Predator or Nitro model.",
     "specs": [
       "6 fans, top and bottom vents",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Jqy02xExL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN",
     "description": "Nine fans with stepless speed control up to 2600 RPM give this pad the widest airflow range in this guide, useful for Acer laptops that run hotter than a typical ultrabook without going all the way to a dedicated gaming chassis. Five height settings raise the pad up to 6 inches and tilt up to 34 degrees.\n\n6 inch laptops, not larger 17 inch chassis.",
     "specs": [
       "9 fans, up to 2600 RPM",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "5 inch turbo booster fan with sealed foam is the centerpiece here, and the listing states a 44 degree Celsius reduction in 90 seconds under CPU and GPU load, which is the kind of figure that matters for a Predator running demanding games. 6 to 19 inches, matching Predator's larger sizes.\n\nOn the other side, Too large and heavy-duty to make sense for a Swift or Aspire.",
     "specs": [
       "5.5\" turbo booster fan",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51cdB-ugjML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2",
     "description": "Six fans that can run together or as three separate pairs give this pad flexible airflow at the lowest price in this guide, a reasonable fit for an Aspire or Swift that just needs a modest boost. Seven height settings cover a wide range of typing angles.\n\nThe real tradeoff against that pick: Not built for sustained gaming-level heat.",
     "specs": [
       "6 fans, dual switch control",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41famjBML2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449",
     "description": "3 inches, which lines up with larger Nitro and Predator chassis rather than a compact Aspire or Swift. An LCD display shows live fan speed alongside RGB lighting controls.\n\nOn the other side, Nine fans will be audible at higher speeds.",
     "specs": [
       "9 fans, top and bottom vents",

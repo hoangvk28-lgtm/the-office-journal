@@ -105,7 +105,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21lIPkF8-GL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016FK6SCW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016FK6SCW",
     "description": "A Gigabit-speed adapter with a built-in driver for easy setup, notable for explicitly enabling PXE Boot on devices lacking onboard Ethernet as long as they have a USB-C port, a genuine IT-deployment feature.\n\nCompact and portable, positioned as a straightforward way to extend bandwidth by establishing a new wired connection on Dell hardware lacking Ethernet.",
     "specs": [
       "Gigabit link speed",
@@ -133,7 +133,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11g1HMNYHSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWPKWRS4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWPKWRS4",
     "description": "5G step-up from its Gigabit PXE adapter, positioned as a quick and easy replacement adapter for efficient networking on Dell hardware.\n\nThe listing itself is sparse on extended feature detail, so buyers wanting explicit chipset or driver documentation should check Dell's support site directly before purchasing.",
     "specs": [
       "2.5G Ethernet",

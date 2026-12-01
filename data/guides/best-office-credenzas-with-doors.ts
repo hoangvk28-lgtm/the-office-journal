@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51X6AN8l+EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVWVPW26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVWVPW26",
     "description": "P2-grade engineered wood with TSCA certification is the construction standard here, a specific regulatory benchmark rather than a vague durability claim, and it is paired with a floor-standing pedestal base built for stability at 63 inches wide. Integrated tipping-prevention kits ship with the unit rather than being sold separately.\n\nFour sliding doors cover six organized compartments spread across three shelves with three height adjustments, giving real flexibility in how the interior is arranged. One notable packaging detail: the box may arrive labeled 'Color: OAK' due to a known printing error even though the actual product inside is walnut, worth knowing in advance so it does not read as a shipping mistake.",
     "specs": [
       "63in wide, TSCA-certified P2-grade wood",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WBOm-XBmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJ23QBV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJ23QBV9",
     "description": "Four doors and four shelves split the interior, with two of the middle shelves adjustable so storage can be customized rather than fixed to one layout. 5 inches, this sits at a common credenza width while keeping a shallower depth than some bulkier sideboards in this cluster.\n\nA wall connection fixer ships included specifically for securing the cabinet to a wall, a safety detail not every comparable buffet cabinet includes standard. Premium engineered wood construction is built for long-term daily stability, and the simple, generous door lines are designed to pair with a range of decor styles rather than committing to one specific aesthetic.",
     "specs": [
       "15.7in D x 60in W x 29.5in H",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51yayDfWVmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRRTR25P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRRTR25P",
     "description": "Six doors across the full 67 inch width give this more individual storage compartments than most credenzas in this cluster, useful for keeping different categories of supplies separated rather than piled together. The patented vertical fluted door design, covered under USPTO Patent USD1133647, is a distinct enough look that it is worth confirming it fits the room before ordering.\n\nThe spacious top surface is sized for décor, a coffee setup, or media equipment rather than just being leftover space above the doors. Engineered wood construction with a water-resistant surface is built to wipe clean easily and resist everyday spills, a practical detail for a piece doing double duty as a credenza and a buffet.",
     "specs": [
       "67in wide, 6 doors",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ajYoPd4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR",
     "description": "The desktop-integrated power strip is the standout feature here, letting you charge a phone, run a desk lamp, or plug in a laptop without ever bending down to hunt for a wall outlet. Six open compartments up top handle active folders and small supplies, while three differently sized drawers below separate letter and A4 documents from miscellaneous items.\n\nA single door cabinet at one end covers personal items you would rather not display, and the shelf height inside adjusts to fit taller binders or shorter stacks. It ships in two parcels to keep each box manageable, though that also means the two boxes can arrive on different days.",
     "specs": [
       "60in wide, 6 open compartments, 3 drawers",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51KX8DTHyvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FBWN6TB4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FBWN6TB4",
     "description": "Four glass doors cover a mix of compartment sizes, two side cabinets, one wide center cabinet, and an open upper shelf, each with its own documented dimensions rather than a single vague interior figure. Five shelf positions let the interior adjust for tall bottles, dinnerware, or decorative pieces.\n\n57 inch thick tabletop supports up to 150 lbs, while each adjustable shelf individually supports up to 50 lbs, both concrete figures rather than a general strength claim. Four solid wood legs plus an additional center support leg are specifically included to distribute weight evenly across the full 60 inch cabinet width.",
     "specs": [
       "60in W x 15.75in D x 31.5in H, 4 glass doors",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/516oemPg6rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2XFK3NM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2XFK3NM",
     "description": "2 inches wide this sits on the smaller end of the credenza-style cabinets in this cluster, with four large compartments and two adjustable shelves providing flexible storage rather than fixed dividers. Grille-striped doors are the defining visual detail, giving it a distinct texture compared to plain flat-panel doors.\n\nFSC-certified wood framing paired with a waterproof, scratch-proof, and wear-proof surface targets genuine daily durability rather than just an appearance claim. Robust metal legs add stability beyond what an all-wood base typically provides, and assembly is stated at roughly 20 minutes, faster than most comparable pieces in this cluster.",
     "specs": [
       "47.2in wide, 4 compartments, 2 adjustable shelves",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aJ-30sLUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMF9BDD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMF9BDD6",
     "description": "4 inch desktop is wide enough for up to three machines running side by side. Both drawers use adjustable layouts rather than fixed dividers, so they can hold A4, letter-sized paper, or FC folders interchangeably.\n\nA sliding barn door and sleek iron accents give this a rustic-industrial look rather than a plain laminate finish, and it is backed by a 1-year manufacturer warranty, worth noting since not every cabinet in this price range includes one. Beyond file storage it is built sturdy enough to double as a TV stand, pantry cabinet, or entryway table if repurposed later.",
     "specs": [
       "46.4in desktop, 2 adjustable-layout drawers",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51oj-V1c8kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXTX7GRZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXTX7GRZ",
     "description": "Three-level adjustable shelves accommodate items of varying heights behind four doors that keep clutter hidden rather than just tucked loosely. The rattan-look door fronts are a specific mid-century-meets-boho design choice, distinct from the plain wood or laminate doors on most competitors in this cluster.\n\nA documented 200 lb support rating comes from the engineered wood frame plus four metal legs and a center support leg, and an anti-tip kit is included for safety. 72 inch clearance beneath the cabinet is specifically called out as enough space for a robot vacuum to pass through, a practical detail most competitors do not consider.",
     "specs": [
       "48in wide, 4 doors, 3-level adjustable shelves",

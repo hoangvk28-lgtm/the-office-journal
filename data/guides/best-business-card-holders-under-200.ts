@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RxPkyYlFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNJ7V4ZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNJ7V4ZS",
     "description": "2Pack Business Card Holder is the strongest all-around choice here. Business card holder in 11 different colors, the rich quantity and color can meet your daily needs. Built in magnetic seal, easy to open and close.\n\nLeather Professional Business Card Holder Book Organizer covers similar ground, though our business card holder made of luxury PU leather and high quality stainless steel is what tips the choice one way or the other.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Beautiful design",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41M7SBkVY9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F12PRBNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F12PRBNZ",
     "description": "Leather Professional Business Card Holder Book Organizer is a strong alternative worth comparing directly against the top pick. The business card holder book holds 240 cards across 80 durable, lay-flat pages (3 slots per page), making it easy to browse and manage contacts. The card holder organizer is made of luxurious, soft-touch leather exterior with reinforced stitching for long-lasting durability and a professional aesthetic.\n\n2Pack Business Card Holder covers similar ground, though this book-style business card organizer design with a metal closure keeps cards safe is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "High-capacity design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bXG+A1tSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY19NPHY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY19NPHY",
     "description": "ForraFun 6 Pack Metal Business Card Holder for Desk Gold Cardholder Office is a strong alternative worth comparing directly against the top pick. The set includes 6 gold business card holders, ideal for multiple workstations or coordinated office setups; it also makes a stylish and practical gift for colleagues, bosses, clients, or friends. With smooth edges and fine craftsmanship, this gold card holders allows easy insertion and removal of cards.\n\nSet next to 2Pack Business Card Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Sufficient quantity",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/412f90Il6ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GY1GWLTH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GY1GWLTH",
     "description": "Ubamdom 12 Pcs Black Business Card Holder is a strong alternative worth comparing directly against the top pick. Set of 12 business card holders in sleek charcoal black. Crafted from premium aluminum alloy, this metal business card holder is durable, rust-resistant, and features a smooth, fingerprint-resistant finish for long-lasting elegance.\n\nSide by side with 2Pack Business Card Holder, the real difference worth noting is ideal as a business card holder pocket organizer for professionals.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Quantity, size & color",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kDulwFL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT9CW4FC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT9CW4FC",
     "description": "Leinuosen 2 Tier Wood Business Card Holder is the premium option here, positioned above the rest on price. You can get a wood business card holder features 12-slot design, allowing you to neatly organize and display multiple business cards, suitable for offices, reception areas, or home workspaces. Crafted from durable wood, this business card holder display ensures stability on surface, whether placed on a busy desk or a smooth countertop, the solid build keeping your cards neatly arranged at all times.\n\n2Pack Business Card Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Office desk storage",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41693lpwsiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW9RYXVT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW9RYXVT",
     "description": "Xiviers Business Card Holder, Color Printing Men's and Women's Business Card is a low-cost pick that doesn't skip the essentials. Fashionable and lovely high quality color printing metal business card holder, personalized unique design, add more fun to your office and life. Business card holder is made of high-quality stainless steel metal, locking closure smooth and firm, long-term lasting use.\n\nSet next to 2Pack Business Card Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Unique design",

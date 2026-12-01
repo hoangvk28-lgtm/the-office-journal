@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fNLUFpOeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BG1NBFFT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BG1NBFFT",
     "description": "This chair provides 5 distinct supporting points, head, shoulder, back, hips, and hands, a more complete pressure-distribution design than a chair supporting only 2 or 3 of these zones. Its widened curved foam headrest adjusts to accommodate different body shapes, and the breathable mesh fabric keeps airflow moving during long sessions.\n\nIts three-stage air rod and thickened explosion-proof base plate specifically address both bearing capacity and long-term safety, a detail worth noting given how much stress a gas lift experiences over years of daily height adjustments, and the frame is made of FSC-certified wood, an environmental sourcing detail few competitors mention.\n\nBest for buyers who want the most complete 5-point support system with an environmentally certified frame.",
     "specs": [
       "5 supporting points: head, shoulder, back, hips, hands",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411wlpMNg+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP22DQQS",
     "description": "16 inches up and down, a precise range that lets you dial in support matched to your specific spine curve rather than settling for one-size-fits-all lumbar placement. Its 2D headrest and 90 to 120 degree reclining backrest work together with fully 3D adjustable armrests for multiple distinct work postures.\n\n14 inch thick high-density foam seat and 330 lb weight capacity provide genuine long-term durability, and armrests move forward, back, and swivel left or right independently, a real functional upgrade over armrests that only flip up.\n\nBest for buyers who want precisely adjustable 3D armrests and lumbar support dialed into exact measurements.",
     "specs": [
       "3D armrests: forward/back and swivel adjustment",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51a98NB4vsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQ4LCBY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQ4LCBY5",
     "description": "96 inches and swivels 15 degrees left or right, at roughly $9 less. Its SGS certification specifically covers the chair's safety and quality, a documented third-party verification.\n\n14 inch thick high-density foam seat and 300 lb weight capacity, slightly below the Marsail's 330 lbs, still comfortably covers most users, and the breathable mesh backrest maintains airflow during extended sitting.\n\nBest for buyers who want the same precise 3D armrest and lumbar adjustment as the Marsail pick at a slightly lower price.",
     "specs": [
       "SGS certified, 300 lb capacity",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41V0i160vFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGK4LBX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGK4LBX9",
     "description": "This chair remains the budget anchor of this comparison, providing 5 distinct support points, head, shoulder, back, hips, and hands, along with a 330 lb weight capacity matching the Marsail pick's rating at a meaningfully lower price. Its flip-up armrests with high-density foam padding wrapped in breathable mesh tuck the chair fully under a desk for small-space use.\n\nIts lumbar support adjusts across three height levels rather than the continuous range found on the pricier picks, a slightly less granular but still functional adjustment system, and its 4 inches of seat height adjustment combined with a 135 degree tilting backrest cover the core ergonomic bases.\n\nBest for buyers who want a 330 lb capacity chair with flip-up armrests at the lowest price in this comparison.",
     "specs": [
       "330 lb capacity, 5 supporting points",

@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 366 Amazon ratings",
     "reviews": "366 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41h7EpKDjyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D95P19CT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D95P19CT",
     "description": "This built-in aluminum stand adjusts from 0-75 degrees and explicitly supports portrait mode, a real hinge-based rotation rather than a fixed-angle cover. 6-inch 16:9 panel even before rotating, useful for reading long documents in landscape too.\n\nGenuine hinge-based portrait rotation, not just a fixed cover. On price, it's actually priced above FLYTOCCA Portable Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Portrait mode reduces horizontal pixels to 1200, cramped for wide spreadsheets.",
     "specs": [
       "16-inch 1920x1200, 16:10, portrait-capable stand",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 541 Amazon ratings",
     "reviews": "541 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/410ssUZzq7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQGQW8YH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQGQW8YH",
     "description": "This listing is unusually direct about the auto-rotate limitation: its own product description explicitly states \"auto-rotation is not supported\" and instructs you to manually adjust display orientation in your laptop settings, exactly the disclosure most competitors bury or omit. The stand itself does rotate 360 degrees between landscape and portrait.",
     "specs": [
       "16-inch FHD 1200P, 360° rotating stand",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 280 Amazon ratings",
     "reviews": "280 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/516bgjlqsGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GN697Y3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GN697Y3C",
     "description": "A detachable 360-degree rotating stand doubles as a mouse pad when removed, a useful dual-purpose design not seen elsewhere in this guide. Like the FLYTOCCA pick, manual OS orientation toggling is required, no auto-rotate sensor here either.\n\nOn the other side, 1200P resolution, not the sharpest option.",
     "specs": [
       "16-inch 1200P FHD, detachable 360° stand",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 82 Amazon ratings",
     "reviews": "82 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414VyKmpPFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXX3416Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXX3416Q",
     "description": "This newer KYY model's integrated kickstand supports 65-degree forward/back tilt and a full 90-degree rotation for landscape-to-portrait switching without unplugging cables, a convenient mechanical design. A single circular control button also manages brightness and volume without digging into an OSD menu.\n\nThe real tradeoff against that pick: Still requires manual OS orientation toggle.\n\nOn the other side, Mini-HDMI only.",
     "specs": [
       "15.6-inch, 65° tilt + 90° rotation stand",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 11,984 Amazon ratings",
     "reviews": "11,984 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/5130Dsp2DML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B9NNWXVP",
     "description": "This listing explicitly names a Portrait Mode among its Copy/Extended/Second-Screen display mode toggle, a rare direct confirmation at this budget price point. The cover-stand still needs to be physically repositioned by hand, and OS orientation still needs a manual toggle.\n\nOn the other side, Basic 1080p color accuracy.",
     "specs": [
       "15.6-inch FHD, explicit Portrait Mode listed",
@@ -338,7 +338,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 13,090 Amazon ratings",
     "reviews": "13,090 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "This listing confirms it \"can work in both landscape and portrait mode,\" but relies on the same magnetic fold-out cover as its landscape setup, with only two fixed angle grooves rather than an adjustable rotating hinge. Portrait mode here means propping the cover differently, not a smooth continuous rotation.\n\n6\" FHD 60Hz Portable Monitor USB-C HDMI IPS HDR.\n\nOn the other side, No auto-rotate sensor.",
     "specs": [
       "15.6-inch 1080P, portrait mode via cover repositioning",
@@ -367,7 +367,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,365 Amazon ratings",
     "reviews": "3,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51kORE12J1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHP4MKMP",
     "description": "5K resolution is a genuine benefit for portrait-mode coding or document reading, since rotating any panel reduces usable horizontal pixels, in this case from 2560 down to 1600, still more than a rotated 1080p panel's 1080.\n\n6\" 1080P Computer Monitor Screen Extender w/Cover. The real tradeoff against that pick: Priciest pick in this guide.\n\nOn the other side, Heavier than the dedicated portrait-focused picks.",
     "specs": [
       "16-inch 2.5K QHD, 144Hz, 470 nits",
@@ -397,7 +397,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 6 Amazon ratings",
     "reviews": "6 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51bADiNA5RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5YRPXTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5YRPXTV",
     "description": "This listing explicitly mentions switching freely between landscape and portrait via its 0-120 degree adjustable stand, useful for multitasking layouts. Its very small review count reflects a newer, lower-volume listing, weigh that against the otherwise solid 1920x1200 spec and 165Hz claim.\n\nOn the other side, No auto-rotate sensor confirmed.",
     "specs": [
       "16-inch 165Hz, 1920x1200, 0°-120° adjustable stand",

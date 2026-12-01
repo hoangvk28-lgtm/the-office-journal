@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/312p4J+xlpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRJMPD1T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRJMPD1T",
     "description": "Sterilite Wide 3 Drawer Storage Cart Plastic Rolling Organizer is the strongest all-around choice here. The storage carts and drawers have outside dimensions of 15 3/8\" x 21 7/8\" x 24 1/2\" and interior dimensions at the bottom drawer of 13 1/8\" x 19 1/8\" x 7 1/8\", providing ample space or your storage needs. Sterilite's wide storage carts provide an ideal solution for storing and protecting lightweight items.\n\nHeld up against HOMZ Drawer Tower, both cover the basics equally well, what actually separates them is easy pull-out handles with drawer stop are designed to prevent accidental removal to keep clothes, towels, bed linens, desk items, art accessories, and household essentials safe.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Dimensions & size",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31USoQh2vZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0823H3Z95?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0823H3Z95",
     "description": "HOMZ Drawer Tower is a strong alternative worth comparing directly against the top pick. Well suited the art of hiding your hoard with the homz storage drawer set. This cart has 3 roomy storage drawers and a small vertical footprint.\n\nHeld up against Sterilite Wide 3 Drawer Storage Cart Plastic Rolling Organizer, both cover the basics equally well, what actually separates them is our rolling storage drawers feature clear plastic materials and removable wheels for easy transportation.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Plastic storage cart",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417MaSW+71L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071CLZG8T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071CLZG8T",
     "description": "HOMZ Drawer Tower is a strong alternative worth comparing directly against the top pick. From organization to storage, we have the container that you are looking for. Equipped with 360-degree rotating casters that allow you to easily transport this craft organizer cart around the home or office.\n\nMade from 90% recycled materials, this sturdy drawer tower is built to last and help reduce waste, making them a smart, sustainable storage solution, which is the main thing that distinguishes this pick from Sterilite Wide 3 Drawer Storage Cart Plastic Rolling Organizer.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "Homz for your home",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ri7QTtJoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q4FHWV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q4FHWV9",
     "description": "IRIS USA 4-Drawer Rolling Storage Cart with Organizer Top is the best-value option in this roundup, priced lowest without a real capability gap. Keep lesson materials, craft supplies, worksheets, markers, notebooks, and other classroom essentials neatly organized and within easy reach for daily use. Removable wheels let you roll the cart between classrooms, desks, and activity stations, or remove them for stable placement in one location.\n\nThe gap between this and Sterilite Wide 3 Drawer Storage Cart Plastic Rolling Organizer isn't in the essentials, it shows up in built-in drawer stops help prevent drawers from falling out during use.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "X 12.05\"w x 26.44\"h",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51svPjIUs3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08S9FDH1T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08S9FDH1T",
     "description": "IRIS USA 3-Drawer Wide Storage Cart with Wheels is a strong alternative worth comparing directly against the top pick. Four swivel casters provide smooth 360° movement for easy transport, or use the unit without casters for stable, stationary storage. Features easy-pull drawers for quick access so your items are always within reach.\n\nHeld up against Sterilite Wide 3 Drawer Storage Cart Plastic Rolling Organizer, both cover the basics equally well, what actually separates them is deep drawers offer ample storage and organization, while built-in drawer stops help keep drawers in place during everyday use.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "X 21.25\"w x 25.94\"h",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41g4wuf6lFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRCP27FN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRCP27FN",
     "description": "Sterilite Wide 3-Drawer Cart with Wheels for Bedroom and Dresser is the priciest pick in this lineup. The storage carts has outside dimensions of 15 3/8\" x 21 7/8\" x 24 1/2\" and interior dimensions at the bottom drawer of 13 1/8\" x 19 1/8\" x 7 1/8\", providing ample space or your storage needs. Easy pull-out handles with drawer stop are designed to prevent accidental removal to keep clothes, towels, linens, and household essentials safe.\n\nSterilite products are proudly made in the usa since 1939 and are bpa and phthalate-free, which is the main thing that distinguishes this pick from Sterilite Wide 3 Drawer Storage Cart Plastic Rolling Organizer.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "Dimensions & size",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mqG3YU3PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TPJPP1F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TPJPP1F",
     "description": "IRIS USA 3-Drawer Slim Narrow Storage Organizer Rolling Cart is a strong alternative worth comparing directly against the top pick. Organize your items with ease with iris usa's large capacity narrow plastic storage drawers. Stackable wide storage carts with removable wheels offer easy relocation.\n\nWeighing this against Sterilite Wide 3 Drawer Storage Cart Plastic Rolling Organizer, store your largest items with this lightweight alternative storage solution ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The listed weight capacity is usually a distributed load figure, not what a single heavy item can safely rest on one shelf, so spread weight evenly rather than stacking it in one spot.",
     "specs": [
       "X 12.50\"w x 25.94\"h",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mixRdZdiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CLWND7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CLWND7X",
     "description": "IRIS USA 6-Drawer Rolling Storage Cart with Organizer Top is a strong alternative worth comparing directly against the top pick. Keep lesson materials, craft supplies, worksheets, markers, notebooks, and other classroom essentials neatly organized and within easy reach for daily use. Removable wheels let you roll the cart between classrooms, desks, and activity stations, or remove them for stable placement in one location.\n\nHeld up against Sterilite Wide 3 Drawer Storage Cart Plastic Rolling Organizer, both cover the basics equally well, what actually separates them is built-in drawer stops help prevent drawers from falling out during use.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Basic plastic or rubber casters can mark hardwood or scratch tile over months of rolling, so check the caster material against your actual floor type before buying.",
     "specs": [
       "X 12.05\"w x 24.38\"h",

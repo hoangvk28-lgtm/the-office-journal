@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O0xM-02kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK6QN7J4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK6QN7J4",
     "description": "REHOOPEX Fluted Storage Cabinet is the top pick in this comparison. This cabinet is made of high quality boards, polished metal handles and solid legs, which promises a long service life. The fluted design on 2 doors is stylish and unique, enhancing the texture of this storage cabinet.\n\nSet it next to Smuxee Walnut Sideboard Cabinet and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: this storage sideboard is with waterproof surface, great coating with moisture resistance, making this cabinet scratch-resistant and wear-resistant.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Durable sideboard cabinet",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/512EPlEhyZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQKDJVBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQKDJVBK",
     "description": "Smuxee Walnut Sideboard Cabinet is a strong alternative worth comparing directly against the top pick. Our sideboards have extra large storage space with spacious table tops and interiors for your everyday storage. This buffet cabinet adopts the design element of line grooves.\n\nCompared with REHOOPEX Fluted Storage Cabinet, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: this storage cabinet has an adjustable design for the internal dividers and is available in 3 heights.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Large storage space",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51hAfz7W1xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPQNBYG4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPQNBYG4",
     "description": "Smuxee Oak Sideboard Cabinet is a strong alternative worth comparing directly against the top pick. Our sideboards have extra large storage space with spacious table tops and interiors for your everyday storage. This buffet cabinet adopts the design element of line grooves.\n\nIt sits close to REHOOPEX Fluted Storage Cabinet on paper, so the real decision comes down to a specific detail rather than a big capability gap: this storage cabinet has an adjustable design for the internal dividers and is available in 3 heights.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Large storage space",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/517PYpc2LzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVCR964L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVCR964L",
     "description": "5\" Walnut is a strong alternative worth comparing directly against the top pick. This side board cabinet showcases vertical fluted panels that create a sophisticated textured look. Large storage space & adjustable shelf: features two spacious compartments with a 3-height adjustable middle shelf.\n\nAgainst REHOOPEX Fluted Storage Cabinet, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: multi-functional for any space: this fluted cabinet effortlessly adapts to any space, use it as a stylish coffee bar in the living room, a functional buffet cabinet in the dining area, or a sleek entry way furniture.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Elegant fluted design",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AQaMP-bWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GD78FXJ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GD78FXJ6",
     "description": "LOOMORA Wooden Storage Cabinets with 3-Level Adjustable Shelves is the priciest pick in this lineup. 3-level adjustable shelves: with large storage capacity and effortlessly adjustable shelves, this sideboard dynamically adapts to your life. 5\"w x 31\"h, this sideboard offers surprisingly ample storage while taking up minimal floor space, well suited to freeing up your living area.\n\nCompared with REHOOPEX Fluted Storage Cabinet, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: this storage cabinets boasts unique groove doors, a family-safe anti-tip design, a scratch-resistant easy-clean top, and smooth, silent-closing hinges for a superior experience.\n\nGo with this pick if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "3-level adjustable shelves",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yM399bNrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H1HVMCGM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H1HVMCGM",
     "description": "Cozivellia Wood Buffet Storage Cabinet is a strong alternative worth comparing directly against the top pick. This 3-door buffet cabinet features eye-catching vertical fluted reeded door panels paired with a warm walnut wood grain finish. Separated into two independent storage zones (2 doors + 1 door), each compartment equipped with a height-adjustable shelf with multiple setup positions.\n\nSet it next to REHOOPEX Fluted Storage Cabinet and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: full walnut wood-look engineered wood structure with scratch and stain resistant flat countertop.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Elegant fluted reeded door design",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RfkGWE0TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYMV2FG7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYMV2FG7",
     "description": "HOOBRO Lateral File Cabinet is a strong alternative worth comparing directly against the top pick. The rolling mobile file cabinet features 5 casters, two of which are lockable, ensuring easy and smooth movement without damaging the floor. Crafted from high-quality particleboard and mdf, the home office lateral filing cabinet is built to last.\n\nCompared with REHOOPEX Fluted Storage Cabinet, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: all components are thoughtfully numbered, and we provide the necessary installation tools and a comprehensive illustrated guide.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Power strip with multiple ports",
@@ -390,7 +390,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31X7keI5goL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDXSQK6G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDXSQK6G",
     "description": "HOOBRO Lateral File Cabinet (Power strip with multiple) is the most affordable pick here that still clears the capability floor for this price tier. The rolling mobile file cabinet features 5 casters, two of which are lockable, ensuring easy and smooth movement without damaging the floor. Crafted from high-quality particleboard and mdf, the home office lateral filing cabinet is built to last.\n\nSet it next to REHOOPEX Fluted Storage Cabinet and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: all components are thoughtfully numbered, and we provide the necessary installation tools and a comprehensive illustrated guide.\n\nGo with this pick if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Power strip with multiple ports",

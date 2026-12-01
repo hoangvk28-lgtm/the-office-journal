@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dB5wqnhqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFJWMRN2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFJWMRN2",
     "description": "A four-bay diskless enclosure rated up to 3,200MB/s real-world over USB4/Thunderbolt/USB-C, built from aircraft-grade aluminum for rugged protection and heat dissipation. Smart adaptive fans only activate under load, aiming for near-silent operation during focused work.\n\nCertain models include OWC SoftRAID for RAID 0/1/4/5/1+0(10), and it also supports Apple Disk Utility RAID, Windows Disk Management RAID, and Windows Storage Spaces. Accepts your choice of 2230, 2242, or 2280 NVMe SSDs across all four bays, backed by a 2-year OWC warranty.\n\nAdaptive fans only run under load for near-silent idle operation. On price, it's actually priced above MAIWO 4-Bay NVMe Cloner Enclosure, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Base model does not include SoftRAID, that's the pricier variant below.",
     "specs": [
       "4-bay, up to 3,200MB/s USB4",
@@ -229,7 +229,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41C3qyYC27L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5B8KYLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5B8KYLW",
     "description": "2 NVMe SSDs, using a 40Gbps ASMedia chip with each bay capable of 16Gbps (PCIe Gen4 x1 max).\n\nSupports RAID 0/1 and JBOD on macOS, and RAID 0/1/5/JBOD on Windows (MAIWO flags real RAID risk to review before using). Magnetic aluminum cover allows tool-free, screw-free SSD installation, with a 12V/5A power adapter included since four drives exceed bus power.\n\nOn the other side, MAIWO itself flags real data-loss risk with RAID modes.",
     "specs": [
       "4-bay, 40Gbps total, 16Gbps per bay",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21YIBlIqgtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8BFGXK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8BFGXK9",
     "description": "2 NVMe 2280 bays (8TB each). No built-in hardware RAID, but supports soft RAID via third-party tools across all four individually-presented disks.\n\nTerraMaster emphasizes near-silent operation at 19dB(A) in standby via temperature-controlled fans and four internal temperature sensors. Includes the TDAS mobile app for wireless phone backups and TPC Backupper for scheduled Windows backups, plus power-loss recovery for auto-restart after outages, positioning this as server/NAS-adjacent rather than a simple portable enclosure.\n\nOn the other side, Requires its own 12V/2A power adapter, not bus-powered.",
     "specs": [
       "4-bay, up to 32TB, 3,224MB/s (4-drive) / 1,608MB/s (1-drive)",

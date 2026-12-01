@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cWBCZiz+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVB8SHMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVB8SHMR",
     "description": "Personal Tower Cooling Fans that Blow Cold Air, 25dB Quiet Fan with 24ft/s is our overall pick in this lineup. Stay cool and comfortable with the tower fan, designed to deliver rapid airflow up to 24ft/s for instant relief from heat. 60° For focused airflow and 110° for full-room circulation, this stand up fan adapts to different cooling needs.\n\nSet next to DREO Fan for Bedroom, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Stay cool and comfortable with the tower fan",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31eMKbfErlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQDQVTT3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQDQVTT3",
     "description": "DREO Fan for Bedroom is the priciest pick in this lineup. Powered by a dc motor, Dreo's unique blade design delivers smooth airflow with quiet operation. This oscillating fan offers 90 ̊ horizontal oscillation, a 105 ̊ pivoting head, and an adjustable height range (38\", 42\").\n\nAgainst Personal Tower Cooling Fans that Blow Cold Air, 25dB Quiet Fan with 24ft/s, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Compared with previous Dreo fan for bedroom",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318XyhpvUuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MKPDJRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MKPDJRT",
     "description": "DREO Tower Fan for Bedroom is a strong alternative worth comparing directly against the top pick. Thanks to Dreo's upgraded brushless dc motor combined, the tower fan achieves faster spin to deliver stronger airflow, with airflow speeds reaching up to 28ft/s and projecting up to 34ft. Featuring an algorithmic impeller design, and an upgraded dc motor, this tower fan delivers quiet operation, making it ideal for work and nighttime use.\n\nRemovable rear grille and impeller simplify cleaning, a detail worth checking closely before choosing between this and Personal Tower Cooling Fans that Blow Cold Air, 25dB Quiet Fan with 24ft/s.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "Thanks to Dreo's upgraded brushless dc motor combined",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41IsETbLFmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BNGPWT4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BNGPWT4",
     "description": "Amazon Basics 16\" Pedestal Fan with Remote for Bedroom is a strong alternative worth comparing directly against the top pick. This 16-inch pedestal fan with remote effectively circulates air in spaces like living rooms, kitchens, and offices. Featuring an advanced ac motor, this electric fan delivers airflow using only 60 watts.\n\nPersonal Tower Cooling Fans that Blow Cold Air, 25dB Quiet Fan with 24ft/s covers similar ground, though manage your fan with ease using the included remote control is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Optimized design for medium to large rooms",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41KYk0ymfKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7YJ191J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7YJ191J",
     "description": "Portable Foldable Rechargeable Oscillating Fan is a strong alternative worth comparing directly against the top pick. 6 inch in diameter, adjustable height - 4\" when folded and 40\" full stretched, easily meet your different needs for height. 70° Smooth oscillating fan, the remote with switch, timer, oscillation, speed levels, you can easily control your personal fan as you like, enjoy a convenient life.\n\nAgainst Personal Tower Cooling Fans that Blow Cold Air, 25dB Quiet Fan with 24ft/s, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "8.6\" Portable folding fan: unique foldable design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+d8wNWVHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C1YC72FQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C1YC72FQ",
     "description": "PREPARE Tower Fan for Bedroom is a strong alternative worth comparing directly against the top pick. Efficient dc motor delivers powerful cool winds to your living space. Engineered for ultra-quiet cooling and high wind speeds.\n\nThe gap between this and Personal Tower Cooling Fans that Blow Cold Air, 25dB Quiet Fan with 24ft/s isn't in the essentials, it shows up in the upper control panel and smart remote controller make this table fan easy to use.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Efficient dc motor delivers powerful cool winds to your living space",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lXmYJeMpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVZFQ4DF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVZFQ4DF",
     "description": "Levoit Tower Fan for Bedroom is a strong alternative worth comparing directly against the top pick. From a gentle breeze to a powerful wind, it adapts to your everyday needs with up to 28 ft/s airflow and a wide oscillation angle to deliver fast, whole-room cooling. Well suited bedroom fan with a near-silent noise level on low speed.\n\nPersonal Tower Cooling Fans that Blow Cold Air, 25dB Quiet Fan with 24ft/s is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many listings only quote the DB rating at the lowest speed, so check the noise level at the speed you'll actually run daily before assuming it stays that quiet.",
     "specs": [
       "One fan for all your needs",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xkPFkQlbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082MY2MX3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082MY2MX3",
     "description": "Amazon Basics Air Circulator Desk Fan for Bedroom is the best-value option in this roundup, priced lowest without a real capability gap. 9 inches (lxwxh) with three 7-inch blades, this fan occupies minimal space on floors or tables, well suited to various room types such as bedrooms, living rooms, home offices, and kitchens. Enjoy personalized airflow with a 90-degree variable tilt feature, allowing you to direct the airflow precisely where you need it.\n\nPersonal Tower Cooling Fans that Blow Cold Air, 25dB Quiet Fan with 24ft/s covers similar ground, though save energy without sacrificing performance is what tips the choice one way or the other.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. USB-powered fans are convenient for a laptop-only desk but cap out at lower airflow than an AC-plugged model, so match the power source to how much cooling you actually need.",
     "specs": [
       "Compact design",

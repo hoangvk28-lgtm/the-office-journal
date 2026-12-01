@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/419hpw5XqiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00F8MJXMG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00F8MJXMG",
     "description": "Vicks Filter-Free Ultrasonic Humidifier is our overall pick in this lineup. 2 gallon tank offers up to 30 hours of mist; Vicks cool mist humidifier is quiet, so it's great for bedrooms or baby nurseries. Humidifiers diffuse moisture into the air, and many people find that a humidifier for the bedroom becomes an essential part of a good night's sleep when the air is dry, during allergy season, or when sick.\n\nSet next to Vicks CoolRelief Cool Mist Humidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Filter-free Vicks cool mist humidifier",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418pXx649iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B084X52Z5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B084X52Z5B",
     "description": "Vicks CoolRelief Cool Mist Humidifier is a strong alternative worth comparing directly against the top pick. A Vicks cool mist humidifier for bedroom is quiet, making Vicks humidifiers bedroom essentials for babies, kids and adults. Vicks humidifiers for home, vaporizers, and steam inhalers help you breathe better and sleep more comfortably.\n\nAgainst Vicks Filter-Free Ultrasonic Humidifier, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Vicks cool mist humidifier for bedroom is quiet",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41FEJrg4XXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08XZPQDCP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08XZPQDCP",
     "description": "Vicks Humidifier 3-in-1 SleepyTime Cool Mist Humidifier for Nursery is the most affordable pick here that still clears the capability floor for this category. Use as a cool mist humidifier, essential oil diffuser and night light: small humidifiers for bedrooms are an essential part of a good night’s sleep for better breathing and more comfortable sleep for the entire family. A cool mist humidifier is great for babies and young children and fits perfectly into any room; an essential oil diffuser humidifier adds a soothing scent while the color changing night light is extra calming.\n\nVicks Filter-Free Ultrasonic Humidifier is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Use as a cool mist humidifier",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sgPqaY3LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097Q9NPX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097Q9NPX5",
     "description": "Vicks NaturalCare Cool Mist Ultrasonic Humidifier is a strong alternative worth comparing directly against the top pick. A small cool mist humidifier fits in any small room up to 200 sq ft, creating your ideal sanctuary; works for up to 24 hrs with quiet operation, and has a wide tank opening for easy filling & easy cleaning. This small humidifier is also an essential oil diffuser; add essential oils directly to the water tank for relaxation and aromatherapy (essential oils not included).\n\nVicks Filter-Free Ultrasonic Humidifier covers similar ground, though naturalcare Vicks humidifier is a natural way to support your wellbeing is what tips the choice one way or the other.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Cool mist humidifiers for bedroom",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+sWqQWZbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001FWXKTA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001FWXKTA",
     "description": "Vicks Warm Mist Humidifier for Small to Medium Rooms is a strong alternative worth comparing directly against the top pick. Maintain ideal humidity levels in your home (40-60%) with Vicks warm mist humidifier and keep your throat and nasal passages hydrated, supporting better breathing and all-day comfort, especially during illness. With a top fill, 1 gallon tank providing 24 hours of use in a small or large room up to 600 sq.\n\nSet next to Vicks Filter-Free Ultrasonic Humidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Breathe better, live better",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/410TPykitOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C66C1VBW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C66C1VBW",
     "description": "Vicks Filtered Cool Mist Humidifier is a strong alternative worth comparing directly against the top pick. Vicks filtered cool mist humidifier is an essential part of a good night’s sleep when family members are sick, during allergy season or the air is dry. Humidifiers for home can be helpful during cold and flu season, when it’s difficult to sleep with cough and congestion.\n\nVicks Filter-Free Ultrasonic Humidifier lands in a similar spot overall, but the deciding factor between the two is at Vicks, we believe that everyone deserves a touch of care.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Vicks filtered cool mist humidifier is an essential part",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41m-wBmzhzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBWQGD4D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBWQGD4D",
     "description": "Vicks EasyCare Plus Top Fill Filter-Free Cool Mist Humidifier is a strong alternative worth comparing directly against the top pick. The Vicks cool mist easycare+ top fill filter-free humidifier. This Vicks humidifier provides soothing comfort from vapor 2 ways, vaposteam + vapopads.\n\nSee the mist and feel the relief with this easy to maintain filter-free humidifier, which is the main thing that distinguishes this pick from Vicks Filter-Free Ultrasonic Humidifier.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Any standing-water tank needs cleaning at least every 2 to 3 days to avoid becoming a breeding ground for mold and bacteria, regardless of how well-reviewed the unit is.",
     "specs": [
       "Vicks cool mist easycare+ top fill filter-free humidifier",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SzljWXnAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKTP22SR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKTP22SR",
     "description": "Vicks Mini Filter Free Cool Mist Humidifier for Small Room is a strong alternative worth comparing directly against the top pick. 04′′ size makes it for well suited to a nightstand. This Vicks humidifier features a variable mist control for customized output with a 180-degree mist nozzle.\n\nSet next to Vicks Filter-Free Ultrasonic Humidifier, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ultrasonic models can disperse a visible white mineral dust from tap water, so plan on distilled water or an evaporative design instead if your water is hard.",
     "specs": [
       "Compact footprint",

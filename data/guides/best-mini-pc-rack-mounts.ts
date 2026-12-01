@@ -171,7 +171,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31PMZH3SC3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYD33WJ5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYD33WJ5",
     "description": "A hinged design on both sides gives access to network connections, ports, and cables without removing the whole tray from the rack.\n\nHighest rack density in this guide, two units in one 1U space. On price, it's actually priced above JINGCHENGMEI 1U Hinged Mini Rack Mount for HP Mini PC, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Perforated base helps airflow but a densely packed rack still needs its own overall ventilation plan.",
     "specs": [
       "19\" wide, 1U rack height",
@@ -202,7 +202,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31hra2kFzxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLGJNQ1M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLGJNQ1M",
     "description": "A hinged design on both sides allows convenient access to the ports and connections at the rear of the mounted Mini PC, useful in a rack where reaching around the back is otherwise awkward.\n\nOn the other side, No stated weight capacity in the listing.",
     "specs": [
       "19\" wide x 6.53\" deep x 1.75\" high, 1U space",
@@ -233,7 +233,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41yI9HWDsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4CZGRT7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4CZGRT7",
     "description": "6 inches deep for a named list of Lenovo ThinkCentre Tiny desktop models. Dual-sided hinged access lets you flip it open for network connections, ports, and cables, simplifying maintenance in a 19-inch rack without pulling the whole tray.\n\nOn the other side, No stated weight capacity.",
     "specs": [
       "19\" wide x 6.6\" deep, 1U rack height",
@@ -264,7 +264,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51qDsdbI1bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ655GDQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ655GDQ",
     "description": "This is the only pick in this guide built for compact 10-inch racks rather than a full 19-inch cabinet, which matters for a smaller home lab setup that does not need full-size rack hardware. 7 inches, with a 20 pound load capacity per shelf.\n\nThe real tradeoff against that pick: Does not fit a standard 19-inch rack cabinet.\n\nOn the other side, Passthrough ports only cover Ethernet and HDMI, other cables still route normally.",
     "specs": [
       "10\" wide, 1U rack height (non-19\" racks)",

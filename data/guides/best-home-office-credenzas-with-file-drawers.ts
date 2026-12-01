@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cqkZKhvuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM1N7NCQ",
     "description": "18 inch thick top rated to 300 lbs is what separates this from a typical laminate file cabinet, since that load figure is enough to safely carry a printer, an aquarium, or a flat-screen TV up to 73 inches. 5 inch deep top gives real working room for printers and media gear rather than just decorative space.\n\nBoth full-extension drawers glide on silent rails and accept Letter, Legal, and A4 files without needing a separate insert, and the bottom drawer locks for anything you want kept private. Two AC outlets and two USB ports built into the case mean you are not routing an extension cord across the room to power what sits on top.",
     "specs": [
       "300 lb top load rating, 1.18in thick top",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ajYoPd4iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTZ3GBRR",
     "description": "The desktop-integrated power strip is the standout feature here, letting you charge a phone, run a desk lamp, or plug in a laptop without ever bending down to hunt for a wall outlet. Six open compartments up top handle active folders and small supplies, while three differently sized drawers below separate letter and A4 documents from miscellaneous items.\n\nA single door cabinet at one end covers personal items you would rather not display, and the shelf height inside adjusts to fit taller binders or shorter stacks. It ships in two parcels to keep each box manageable, though that also means the two boxes can arrive on different days.",
     "specs": [
       "60in wide, 6 open compartments, 3 drawers",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51f3RA6dABL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F29HRN9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F29HRN9M",
     "description": "Four drawers split across two different sizes give this more organizational range than a typical uniform 2-drawer file cabinet, with the larger drawers built for letter and A4 documents and the smaller ones meant for stationery and loose supplies. A lock is included, though it is worth checking exactly which drawer it secures before assuming the whole unit locks.\n\nA built-in power outlet with two AC sockets and two USB ports lets a laptop or phone charge directly at the cabinet instead of running a cord across the floor. The vintage walnut finish with black hardware accents leans mid-century, which will read as a style choice rather than a neutral fit in every office.",
     "specs": [
       "4 drawers, 2 different sizes",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JJR5hDrKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGZ2Z1R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGZ2Z1R",
     "description": "A pull-out shelf built specifically for a printer or similar device sits above the two lower file drawers, which handle letter and A4 documents, while a smaller top drawer holds day-to-day office essentials. The vertical slat, fluted door design is a distinct aesthetic choice aimed at contemporary or Scandinavian-style interiors rather than a neutral fit everywhere.\n\nThe charging station covers more device types than most competitors, with two power outlets, one USB-A port, and one USB-C port on the same panel. Packaging includes reinforced foam padding and wooden protectors specifically to reduce transit damage, a detail called out separately from the standard assembly instructions.",
     "specs": [
       "3 drawers, dedicated pull-out printer shelf",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aJ-30sLUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMF9BDD6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMF9BDD6",
     "description": "4 inch desktop is wide enough for up to three machines running side by side. Both drawers use adjustable layouts rather than fixed dividers, so they can hold A4, letter-sized paper, or FC folders interchangeably.\n\nA sliding barn door and sleek iron accents give this a rustic-industrial look rather than a plain laminate finish, and it is backed by a 1-year manufacturer warranty, worth noting since not every cabinet in this price range includes one. Beyond file storage it is built sturdy enough to double as a TV stand, pantry cabinet, or entryway table if repurposed later.",
     "specs": [
       "46.4in desktop, 2 adjustable-layout drawers",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gKov6K5IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMF6ZJMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMF6ZJMF",
     "description": "4 inch desktop is wide enough for up to three machines running side by side. Both drawers use adjustable layouts rather than fixed dividers, so they can hold A4, letter-sized paper, or FC folders interchangeably.\n\nA sliding barn door and sleek iron accents give this a rustic-industrial look rather than a plain laminate finish, and it is backed by a 1-year manufacturer warranty, worth noting since not every cabinet in this price range includes one. Beyond file storage it is built sturdy enough to double as a TV stand, pantry cabinet, or entryway table if repurposed later.",
     "specs": [
       "46.4in desktop, 2 adjustable-layout drawers",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tyedqfnpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4R1DC3W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4R1DC3W",
     "description": "Six total drawers split the work here, two dedicated hanging-file drawers that fit Letter, A4, and Legal folders, plus four general-purpose drawers and an open shelf for everything else, giving it more distinct storage zones than most single or double-drawer file cabinets. Five smooth-rolling industrial casters, two with locking brakes, mean it can be moved between a desk and a crafting area, then locked in place for stable printing.\n\nA built-in power strip with two outlets and two USB ports removes the need to crawl under a desk to plug in a lamp or charger, and an RGB LED light strip is included for customizable ambient lighting, a feature none of the plainer file cabinets in this cluster offer. 6 by 26 inches, the footprint is large enough for serious document volume without needing a second cabinet.",
     "specs": [
       "6 drawers (2 hanging-file, 4 general) + open shelf",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51cvgn9KfpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZ66CFH6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZ66CFH6",
     "description": "The flexible hanging rods here handle four different file-size combinations, Legal plus Letter, Letter plus A4, Letter plus Letter, or A4 plus A4, which is more configurable than the fixed single-size rails on most competing cabinets. A pair of acrylic cabinet doors gives a clear view of what is stored behind them while still keeping dust off, and an integrated LED light adds visibility inside the display area.\n\nOnly the top drawer locks, which is worth planning around if you need more than one secured space. The 59 inch desktop is large enough for three machines running at once, and a built-in power strip with two outlets and two USB ports keeps them charged without extra cords crossing the floor.",
     "specs": [
       "59in desktop, 2 lockable drawers",

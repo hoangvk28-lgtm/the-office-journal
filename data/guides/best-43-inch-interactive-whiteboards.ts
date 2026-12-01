@@ -134,7 +134,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415xqaw04BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQP2BZFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQP2BZFS",
     "description": "This compact 43-inch board runs the newest Android 16 OS with 6 TOPS of computing power and 128GB ROM, current-generation software for a smaller huddle-room or desk-adjacent size class.\n\nA 100% NTSC color gamut and 500 nits brightness on the 4K panel make it notably vivid for its size, and the manufacturer's 20 years of large touch screen manufacturing experience backs 24/7 after-sales support.",
     "specs": [
       "43in 4K, Android 16, 100% NTSC gamut",
@@ -161,7 +161,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4170nUE25SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH22L5HY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH22L5HY",
     "description": "JAV's 43-inch board pairs genuine Google EDLA certification with an AI voice air mouse remote that launches apps by voice command or precision cursor control, a useful presentation tool for smaller rooms.\n\nIntelligent rotating design auto-adapts content after physical rotation with no extra clicks, letting one unit serve as either a horizontal display or vertical digital signage, and 90%+ NTSC color gamut with AG anti-glare glass rounds out the visual quality.",
     "specs": [
       "43in, EDLA-certified, AI voice remote",
@@ -188,7 +188,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UNm-TkDmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLQS4KRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLQS4KRV",
     "description": "TouchWo's 43-inch monitor runs Android 12 on RK3588 with 4GB RAM and 64GB ROM, supporting 10-point touch without requiring a stylus or driver installation, and works even with gloves on for industrial or outdoor-adjacent use cases.\n\nThe listing is explicit about a real limitation: this product cannot receive external screen content via HDMI input, it's a touchscreen output device, not a pass-through display, an important distinction to check before buying for a mixed-source room.",
     "specs": [
       "43in 1080p, Android 12, RK3588",
@@ -215,7 +215,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UNm-TkDmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C28DNHRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C28DNHRV",
     "description": "This earlier TouchWo model runs Android 11 on RK3568 with 4GB RAM and just 32GB ROM, half the storage of the newer Android 12 sibling, and explicitly supports only unidirectional HDMI output rather than receiving external content.\n\nThe same 10-point touch and glove compatibility carry over from the newer model, appropriate for basic business presentations, teaching, and training scenarios where one-way signal output is sufficient.",
     "specs": [
       "43in 1080p, Android 11, RK3568",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41L8G06liXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKVTTKC4",
     "description": "7 billion colors and a 1200:1 contrast ratio, running Android 14 on an A16 processor with 8GB RAM and a generous 256GB of storage, more than most rivals in this comparison.\n\n8mm and 8mm pen tip recognition, and an OPS expansion slot lets buyers add a Windows module later without replacing the whole unit. A built-in 48MP AI camera and microphone round out the collaboration hardware.",
     "specs": [
       "55in 4K, 256GB storage, 60-point touch",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fDIgxGn+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3MVF134?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3MVF134",
     "description": "EUNIVON's board runs Android 14 on a Cortex-A55 x8 CPU with 8GB RAM, and screencasts from Mac, Windows, IOS, and Android devices or connects via HDMI, with annotation available on top of any shared content.\n\nEnterprise-grade security with fleet management on the smart panel lets IT admins manage information securely across a deployment, and the open app ecosystem covers everything from classroom teaching to home movie watching, a dual-purpose positioning.",
     "specs": [
       "55in 4K, Android 14, Cortex-A55 x8",

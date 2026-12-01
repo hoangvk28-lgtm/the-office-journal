@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nHas1HnRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWSDWTW5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWSDWTW5",
     "description": "75mm Black 1KG is the top pick in this comparison. With a shore hardness of 95a, elegoo tpu filament stretches up to 5 times its original size without breaking. Is a soft filament with outstanding impact resistance, ideal for printing parts built to withstand impacts, collisions, and drops.\n\n75 mm fdm 3D printers on the market.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Excellent flexibility & resilience",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41twtvu2jJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP1J8P9J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP1J8P9J",
     "description": "75mm is a strong alternative worth comparing directly against the top pick. Eono3d matte tpu features a low-gloss, non-shiny surface that reduces reflections and hides layer lines. With a shore hardness of 95a, this tpu offers the ideal balance of flexibility and durability.\n\n75mm Black 1KG is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Eono3d matte tpu features a low-gloss",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31b20qPgd2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJRWCDVM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJRWCDVM",
     "description": "75mm is a strong alternative worth comparing directly against the top pick. 75mm tpu filament with a shore hardness of 95a, offering rubber-like elasticity, abrasion resistance, and impact strength for durable, flexible prints.\n\n75mm Black 1KG, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-quality 1.75mm tpu filament with a shore hardness of 95a",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sb6lPQKJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMRJN1MN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMRJN1MN",
     "description": "75mm 250g is a strong alternative worth comparing directly against the top pick. 75mm tpu filament with a shore hardness of 95a, offering rubber-like elasticity, abrasion resistance, and impact strength for durable, flexible prints.\n\n75mm Black 1KG is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-quality 1.75mm tpu filament with a shore hardness of 95a",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XsfaehtmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FX3PZWZ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FX3PZWZ7",
     "description": "75mm is a low-cost pick that doesn't skip the essentials. 75mm tpu filament with a shore hardness of 95a, offering rubber-like elasticity, abrasion resistance, and impact strength for durable, flexible prints.\n\n75mm Black 1KG, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-quality 1.75mm tpu filament with a shore hardness of 95a",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51MPqdzc75L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FP1MXBYB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FP1MXBYB",
     "description": "EONO3D 85A TPU 3D Printer Filament, Extra Soft & Flexible Rubber-Like Filament is a strong alternative worth comparing directly against the top pick. Made from premium 85a hardness tpu, softer than standard 95a filament. This tpu can bend, stretch, and compress repeatedly without breaking or whitening, making it ideal for rc car tires, lego-style wheels, flexible hinges, and other functional prints.\n\n75mm Black 1KG, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Made from premium 85a hardness tpu, softer than standard 95a filament",

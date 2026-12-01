@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41ToJRpm5WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08QYXQYTX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08QYXQYTX",
     "description": "This combines a digital clock with a pen cup desk organizer in one grey piece, and includes free customization, a genuine value advantage over picks that charge extra for engraving. Things Remembered is a well-known personalized gift retailer, adding some brand trust to the purchase.\n\nFree customization included in price. On price, it comes in below Personalized Wooden Clock with Photo on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Digital clock with pen cup organizer",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/411QfHzyGRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFFRG424?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFFRG424",
     "description": "This wooden clock supports photo engraving specifically, a more personal customization option than text alone, appropriate for a family photo, a pet, or a meaningful image tied to the occasion. Wood construction gives it warmth that a metal or crystal piece doesn't have.\n\nOn the other side, Verify current review data and engraving turnaround on the listing.",
     "specs": [
       "Wood construction",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KphJ99WZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G9B5MMCH",
     "description": "5 inches suits corporate recognition, retirement, or milestone achievement gifts specifically. The crystal material catches light in a way that reads as more formal than wood or plastic alternatives.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Crystal material",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-tdoWEyKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07V7CQ62G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07V7CQ62G",
     "description": "This glass table clock adds silver finish accents to a formal, executive-style design, distinct from the crystal and wood options elsewhere in this list. Executive Gift Shoppe specializes in this exact category, engraved formal desk gifts, adding some category-specific expertise to the purchase.\n\nThe real tradeoff against that pick: Higher price point than several picks in this list.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Glass construction",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QKi6iqlcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CK4JJ82C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CK4JJ82C",
     "description": "This arch-shaped glass clock offers custom engraving at a lower price than the other glass and crystal options in this list, a reasonable middle ground between budget and formality. The arch silhouette is a distinct shape choice versus the more traditional rectangular or round clocks elsewhere.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Arch glass construction",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41jQ2lAQT5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086VQSCQN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086VQSCQN",
     "description": "This mahogany desktop alarm clock combines a traditional wood material with a genuine alarm function, more functional day to day than a purely decorative engraved piece. The arched shape and mahogany tone give it a classic, traditional executive-desk look.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Mahogany wood construction",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/4148wkUCCUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKH8D5CW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKH8D5CW",
     "description": "Explicitly marketed for retirement gifting, this personalized clock includes an AA battery in the box, a small but convenient detail that means the recipient can use it immediately after unwrapping. It works on either a desk or a shelf, flexible for wherever the recipient wants to display it.\n\nThe real tradeoff against that pick: Higher price point among these picks.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Desk or shelf placement",

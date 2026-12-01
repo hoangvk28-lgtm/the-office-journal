@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DrHm4D5FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P6K9BL3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P6K9BL3",
     "description": "A raised base is the specific fix here for the wobble common on flat-base 3018-class machines, paired with an upgraded assembly process that reduces setup complexity versus the original 3018. GRBL control keeps it open-source and community-supported, with Candle handling movement and G-code.\n\nThe 300 x 180 x 45mm working area is modest but useful for signs, small parts, and PCB prototypes. An included offline controller runs basic functions and compatible G-code files without a connected computer, useful for a workshop that doesn't want a laptop tied up.",
     "specs": [
       "300 x 180 x 45mm working area",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eu4kiynCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKSJJS34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKSJJS34",
     "description": "A reinforced hybrid spoilboard with a center aluminum support bar is the specific fix here for bed sag, a common failure point on cheaper 4040-class machines that lets cutting depth drift across a larger project. Dual 16mm steel tubes per axis plus lead-screw drives back that up with a rigid motion system.\n\nThe 435 x 400 x 80mm work area gives real room for signs and reliefs, and pre-assembled modules get it built in about 15 minutes. The Z-axis carriage supports both 65mm and 69mm spindle mounts, so upgrading later doesn't mean replacing the carriage.",
     "specs": [
       "435 x 400 x 80mm work area",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GKkLa3pqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZTYGGTJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZTYGGTJ",
     "description": "An all-aluminum frame with a linear rail Z-axis is a meaningful step up in rigidity from the plain rod-and-bearing Z-axis common on entry routers at this price. The dust-resistant controller box keeps the emergency stop and home buttons accessible without extra debris exposure.\n\nTwo spindle clamps (52mm and 65mm) cover the stock 60W and optional 300W spindle, and pre-wired, pre-assembled main parts get it running in 10 to 15 minutes. 36 in work area is expandable with an optional Y-axis extension kit.",
     "specs": [
       "15.75 x 15.75 x 2.36in work area",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RpbagnLCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3P6QFS7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3P6QFS7",
     "description": "05mm repeatable positioning accuracy, a genuine step up from the earlier PROVerXL 4030 V1/V2's 8-bit controllers. The 130mm Z-height pass is notably taller than most desktop routers, enabling rotary projects and thicker stock.\n\nA 710W spindle replaces the standard hobbyist spindle for stronger cutting force on harder materials like aluminum and acrylic. Speed jumps from 2000 to 5000mm/min (a 150% increase) while staying under 65dB, and the modular pre-assembled design cuts setup time by roughly 30%.",
     "specs": [
       "130mm Z-height pass, 710W spindle",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LOQncqszL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSWK727K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSWK727K",
     "description": "02mm are documented figures that put this ahead of AnoleX's own 3030-Evo Max on precision. HGH-15 dual linear rails with dual-bearing 1204 ball screws on every axis specifically target vibration reduction and stepper motor longevity.\n\n2 N/m torque) give more headroom than the Nema17 motors common on this class of machine, with closed-loop interfaces for plug-and-play upgrades later. 3a firmware on the ESP32 board supports 4th-axis rotation, coolant control, and closed-loop stepper motors out of the box.",
     "specs": [
       "±0.005mm repeatability, ±0.02mm on 6061 aluminum",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41qT8visyJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9VQGNMM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9VQGNMM",
     "description": "A longer Y-axis table gives a 300 x 600mm bed and a large 300 x 600 x 73mm effective processing area, meant specifically for projects needing large or multiple pieces machined at once. 5kW spindle kit as its 3030 and 4030 siblings in this lineup.\n\nMGN-15 dual linear guides and T8 lead screws on every axis handle metal cutting loads, and a 650mN·m stepper motor gives real torque advantage over the 420mN·m common on standard Nema17 setups. 3a firmware on the ESP32 board adds 4th-axis rotation and closed-loop stepper support, and major components arrive pre-assembled with clear cable management.",
     "specs": [
       "300 x 600mm bed, 73mm effective depth",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fZipzDhAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LJ66BW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LJ66BW",
     "description": "1 in work area, with automatic tool changing that swaps bits in about 10 seconds instead of stopping the job to swap manually. Auto probing and surface leveling calibrate the workpiece before each cut, which matters more than raw spindle speed on uneven stock.\n\n0002 in are real, documented figures rather than a vague accuracy claim. Makera's own CAM software runs on Mac and Windows, and the controller also works across IOS, Android, and Linux, with Fusion 360 and VCarve Pro support for anyone who outgrows the bundled app.",
     "specs": [
       "11.8 x 7.9 x 5.1 in work area, enclosed",

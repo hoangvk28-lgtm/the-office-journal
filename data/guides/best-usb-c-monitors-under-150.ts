@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EJj-d9gZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ74Q68V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ74Q68V",
     "description": "At under $85, this 24 inch IPS panel delivers a 144Hz refresh rate and 1500:1 contrast ratio, specs that would cost noticeably more in a dedicated gaming monitor, alongside TUV Rheinland-certified flicker-free and low blue light technology for extended work sessions.\n\nIts USB-C port carries video output, data transfer, and charging in a single connection, and it includes a built-in Eye-Q Check vision assessment tool to help optimize display settings, a feature none of the other picks in this comparison mention. The tradeoff against the pricier ASUS BE249CGN in our under $200 guide is a lower-wattage USB-C power delivery spec, worth checking against your own laptop's charging needs.\n\nBest for buyers who want the highest refresh rate in this comparison at the lowest price, and who value MSI's built-in eye-care tools.",
     "specs": [
       "24\" FHD IPS, 144Hz, 1500:1 contrast",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jwWmarZtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ3KWC3P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ3KWC3P",
     "description": "This 24 inch IPS panel pairs a 120Hz overclocked refresh rate with a 1ms MPRT response time, specifically tuned for competitive gaming rather than the general productivity focus of the msi pick above, while still keeping a single reversible USB-C cable for video, audio, and data transfer.\n\nVariable Refresh Rate technology synchronizes the display with your GPU's frame output to eliminate stuttering and tearing, a feature that matters more here than on the msi pick's 144Hz panel since gaming-specific tuning affects how that refresh rate actually feels in fast-paced titles. 4 and DisplayPort alongside USB-C for flexible source switching.\n\nBest for buyers who specifically want a gaming-tuned panel with Variable Refresh Rate support rather than a general productivity monitor.",
     "specs": [
       "24\" FHD IPS, 120Hz OC, 1ms MPRT",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AMynXwXvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKHMQ342?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKHMQ342",
     "description": "8 inch panel specifically for home office and business deployment use, with a stated focus on IT deployment and bulk purchasing reliability, alongside a 144Hz refresh rate that matches the msi pick above at a slightly higher price point.\n\nIts single USB-C cable handles both video and data for a clutter-free desk, and BenQ's Eye-Care technology suite targets extended screen time specifically, a similar focus to the msi pick's Eye-Q Check tool but framed around office and study use rather than gaming performance.\n\nBest for buyers who want a reliable, office-oriented 144Hz USB-C monitor with an eye-care focus for long workdays.",
     "specs": [
       "23.8\" FHD IPS, 144Hz, USB-C single-cable setup",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ye7a0oJkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHZVYNQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHZVYNQ2",
     "description": "This is the only pick in this comparison that explicitly states its USB-C port provides passthrough power to charge your laptop through the included power adapter, meaning the monitor's own power brick does the charging work rather than relying solely on the laptop's battery being drawn down over a data-only connection.\n\nAt 120Hz with Variable Refresh Rate and HDMI, VGA, and USB-C inputs, it covers both modern and legacy device compatibility better than the more gaming-focused ViewSonic VX2416A pick above, though it gives up that pick's faster 1ms response time.\n\nBest for buyers who specifically want confirmed passthrough laptop charging through the monitor's own power adapter, plus legacy VGA support for older devices.",
     "specs": [
       "24\" FHD IPS, 120Hz, Variable Refresh Rate",

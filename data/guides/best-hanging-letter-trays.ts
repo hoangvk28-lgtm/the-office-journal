@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rPBOQbpBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FM158VI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FM158VI",
     "description": "Westcott 3 Letter Hanging Tray is the top pick in this comparison. Clear files from work surfaces. Designed for cubicle/partition walls, allowing you to maximize wall space.\n\nAgainst Amazon Basics Expandable Plastic Wall File Organizer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Clear files from work surfaces",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/211UeXcQ1OS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VZNK2LY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VZNK2LY",
     "description": "Amazon Basics Expandable Plastic Wall File Organizer is the best-value option in this roundup, priced lowest without a real capability gap. Wall pocket organizer for neatly storing letter- and a4-size papers and files. Made of extra thick clear plastic for reliable strength; transparent design makes it easy to see stored items at a glance.\n\nThe gap between this and Westcott 3 Letter Hanging Tray isn't in the essentials, it shows up in mountable design can be hung on a wall, partition, or door (hanging brackets included).\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Wall pocket organizer for neatly storing letter- and a4-size papers and files",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51rveKpDq9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B001603YQU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B001603YQU",
     "description": "Rubbermaid Regeneration Letter Tray is a strong alternative worth comparing directly against the top pick. The newest wave in plastic! Holds a4 size documents and folders.\n\nSet next to Westcott 3 Letter Hanging Tray, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "Newest wave in plastic",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51siSy4HW0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYZGBQZV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYZGBQZV",
     "description": "MINDEPOT Wall File Organizer is a strong alternative worth comparing directly against the top pick. This vertical wall file organizer utilizes empty wall space efficiently to clear up your workspace. Featuring an efficient single pocket layout, this wall folder holder is designed for streamlined, high-volume storage.\n\n5 inches ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Desktop space saver",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jmG3xLXjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSMRXZKX",
     "description": "JMHUD 5-Tier Wall File Organizer and Mail Organizer with 5 Hooks is a strong alternative worth comparing directly against the top pick. Five separate slots help organize incoming mail, bills, folders, and work papers by person, project, or priority, turning scattered paperwork into a clear system for faster daily handling at home or work. Five hooks keep keys, lanyards, and lightweight accessories within reach, while the bottom tray holds notes, wallets, and small office items to create one organized drop zone beside your mail.\n\nWestcott 3 Letter Hanging Tray is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Size labels on paper trays aren't perfectly standardized, check the actual interior dimensions against your specific paper size rather than trusting the label alone.",
     "specs": [
       "5-Tier mail and file sorting",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51LyCuKV9oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZTCG2HV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZTCG2HV",
     "description": "Marbrasse Wall File Holder 2-Tier Hanging Wall File Organizer is a strong alternative worth comparing directly against the top pick. The tray of this wall mail organizer is designed with grooves to make it easy for you to take and place items. This wall mounted file organizer comes with mounting screws, you only need to drill 2 holes to mount it to the wall.\n\nAgainst Westcott 3 Letter Hanging Tray, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. More tiers only help if you sort into that many categories, count your real sorting habits before buying the highest tier count available.",
     "specs": [
       "Humanized design",

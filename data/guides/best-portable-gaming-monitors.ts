@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JMXilwr8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH9WTW56",
     "description": "1'' 144Hz Portable Gaming Monitor 106% SRGB is the top pick in this comparison. 1\" portable monitor has 144hz ultra-high refresh rate for higher motion clarity and smoother gaming visuals. The portable gaming monitor comes with a built-in stand that allows for easy adjustment of the tilt angle to accommodate different usage needs.\n\nAgainst InnoView Portable Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "16.1\" 144Hz display: arzopa z1fc 16.1\" portable monitor",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vXoYB53wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095GG31KX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095GG31KX",
     "description": "InnoView Portable Monitor is a strong alternative worth comparing directly against the top pick. Innoview laptop screen extender is no need of app and drivers! The travel monitor for laptop provides 2 full-function type-c ports and 1 HDMI port to connect most devices.\n\n1'' 144Hz Portable Gaming Monitor 106% SRGB covers similar ground, though since the output power of each device is different, the screen may flicker or restart is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Portable monitor laptop",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51T7K-COzIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B088D8JG3L",
     "description": "6\" 1080P Computer Monitor Screen Extender w/Cover is a strong alternative worth comparing directly against the top pick. Comes with a scratch-proof smart cover made of durable PU leather exterior, doubles as a stand, provides comprehensive protection and frameless magnetic design for this portable computer monitor. Kyy portable external monitor can work in both landscape and portrait mode, can be used as a gaming monitor, screen extender for laptop or phone.\n\n1'' 144Hz Portable Gaming Monitor 106% SRGB, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Kyy using a 15.6''(8.8\"x14.2\") advanced ips screen with 178° wide viewing angle",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Kevz0LelL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4V1MDSP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4V1MDSP",
     "description": "Yxk Portable Monitor 16 inch 1200P 144Hz IPS HDR Ultra-Slim Gaming Monitor is a strong alternative worth comparing directly against the top pick. 1-inch ips portable monitor featuring 1920×1200 resolution, a 16:10 aspect ratio, and a 144hz refresh rate. The 1920×1200 high-definition display delivers sharp details across a spacious 16:10 screen.\n\n1'' 144Hz Portable Gaming Monitor 106% SRGB, the real difference worth noting is turn your laptop into a convenient dual-screen workstation with this lightweight portable monitor.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "16.1\" 1200P 144hz display: enjoy a smoother",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P9hXGRgZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDL2VR2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDL2VR2C",
     "description": "5K Portable Monitor is a strong alternative worth comparing directly against the top pick. 5k qhd display: experience vibrant colors, deep blacks, and detailed images with our 2560*1440 high-resolution monitor. 1\" portable monitor has 180hz ultra-high refresh rate for higher motion clarity and smoother gaming visuals.\n\n1'' 144Hz Portable Gaming Monitor 106% SRGB, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Brilliant 2.5k qhd display: experience vibrant colors",
@@ -357,7 +357,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51xBCcRSUeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFM16BQ7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFM16BQ7",
     "description": "5 Inch 280Hz Portable Gaming Monitor, 2K QHD 100% SRGB Portable is the top-tier pick in this comparison. 7 million colors, the clear picture quality and vivid colors bring cinematic visual enjoyment. 5\" 280Hz screen: innoview 280hz ultra-high refresh rate laptop monitor with od acceleration and freesync gives you lightning-fast, lag-free experience.\n\n1'' 144Hz Portable Gaming Monitor 106% SRGB, both cover the basics equally well, what actually separates them is equipped with 2 full-function type-c ports, 1 standard HDMI port and dp port.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "All-in-one monitor for work and play",

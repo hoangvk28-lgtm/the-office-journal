@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41StKUeQCkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09W5P5C5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09W5P5C5N",
     "description": "The smallest stated dimension in our entire whiteboard product pool at 8x6 inches, explicitly labeled \"mini\" in the listing and glass, so it holds up better against ghosting than a melamine equivalent.\n\nFive markers are included per the listing, making this a low-commitment, ready-to-use purchase rather than one requiring separate accessory shopping.",
     "specs": [
       "8\" x 6\" pure glass surface",
@@ -157,7 +157,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31xK08Bp9kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3QDBPQH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3QDBPQH",
     "description": "7 inches, this is noticeably larger than our smallest pick above (roughly 40% more surface area by our estimate), so it sits at the upper edge of what we'd still call mini rather than the deepest end of the tier.\n\nIt includes a reversible wood stand, something the smaller 8x6 pick's listing doesn't mention, a genuine tradeoff of slightly less portability for a stand that helps it stand upright on its own.",
     "specs": [
       "9.5\" x 6.7\" glass writing surface",
@@ -187,7 +187,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/21u3Y9nx6oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09LSDSG52?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09LSDSG52",
     "description": "Explicitly labeled \"mini\" in its own listing title, this is the only double-sided board in this guide, giving you two small writing surfaces, useful for separating a reminder from a quick sketch or note without adding desk footprint.\n\nIt includes a stand per the listing, and the magnetic surface adds flexibility for holding small notes, though exact dimensions aren't broken out in the title, so compare against our other picks' stated sizes if precise measurements matter.",
     "specs": [
       "Double-sided, explicitly labeled \"mini\"",

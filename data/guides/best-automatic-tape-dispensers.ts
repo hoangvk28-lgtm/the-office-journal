@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41b-f6Qa-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CYF2QHF1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CYF2QHF1",
     "description": "Ribbon Cutting Machine is the top pick in this comparison. Press and hold the select button to activate the lcon mode (continuous cutting mode), enabling fast and continuous ribbon cutting.\n\nAgainst Frifreego Automatic Tape Dispenser, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Continuous cutting function",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kYaBB0wQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TBZ6CY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TBZ6CY4",
     "description": "Frifreego Automatic Tape Dispenser is a strong alternative worth comparing directly against the top pick. 5mm, and width is within 6-60mm. For ribbon cutting--- please note that since the ribbon is not sticky, it may cause the machine to be insensitive during use.\n\nSet next to Ribbon Cutting Machine, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Automatic tape dispenser is suitable for cutting tapes",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31M1ek-vGgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XWCB86Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XWCB86Z",
     "description": "Eagle Automatic Tape Dispenser is a strong alternative worth comparing directly against the top pick. Effortlessly dispense and cut tape with a single press to get 1” of tape and released to the desired length! 4 lbs) make it ideal for home, office, or classroom use.\n\nSet next to Ribbon Cutting Machine, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "One-handed automatic tape dispenser",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XEGyOxX4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09S2B4W17?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09S2B4W17",
     "description": "FavoGift One-Handed Tape Dispenser Gun is the best-value option in this roundup, priced lowest without a real capability gap. Revolutionize your workflow with this one-handed tape dispenser. Revolutionize your workflow with this one-handed tape dispenser.\n\nThe gap between this and Ribbon Cutting Machine isn't in the essentials, it shows up in stop struggling with scissors or biting tape.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Effortless one-handed dispensing",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mlwqmZzgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWF31RBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWF31RBD",
     "description": "BriSunshine Automatic Tape Dispenser Cutter is a strong alternative worth comparing directly against the top pick. Once the length of tape is set, there is no need to set it again after power off and restart. You can select automatic or manual mode by on/off setting at the tape cutting exit before operation according to your needs (on is for automatic mode), fits for personal use or large demands on packaging industry.\n\n9\", a detail worth checking closely before choosing between this and Ribbon Cutting Machine.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Intelligent electrical tape dispenser",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LLQYI5PmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F295DGK3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F295DGK3",
     "description": "Automatic Ribbon Cutting Machine is a strong alternative worth comparing directly against the top pick. Designed to cut two different types of tape simultaneously, it supports widths from 6mm to 60mm and lengths from 5mm to 999mm, making it versatile for multiple applications. 85 pounds, this automatic tape dispenser is easy to carry and ideal for diverse packaging needs.\n\nHeld up against Ribbon Cutting Machine, both cover the basics equally well, what actually separates them is activate lcon mode for continuous cutting with the press of a button.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Dual tape capability",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Pb1fcUXbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV",
     "description": "As a monochrome laser with duplex printing built in, the DCP-L2640DW uses a sturdier paper path than most inkjets in its price range, and laser engines generally handle a wider range of paper weights without the curling that trips up inkjet rollers. Its 250-sheet capacity tray reduces how often paper gets refilled, which matters since overfilling a tray is one of the most common jam triggers.\n\nLike any printer, it will still jam if fed damp or curled paper, or if the tray is stuffed past its fill line. Keeping paper stored flat and dry and never exceeding the tray's marked capacity does more for reliability here than any spec on the box.\n\nLarge tray reduces refill-related overfilling.",
     "specs": [
       "Monochrome laser engine",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/311SOXNvLIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CFCYYZLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CFCYYZLM",
     "description": "The HL-L3220CDW pairs color laser output with a 250-sheet tray and duplex printing, giving it the same paper-path advantages as a monochrome laser without giving up color capability. Its rated 19ppm output means paper moves through the mechanism at a steady, predictable pace, which reduces the chance of paper bunching mid-feed.\n\nColor laser toner cartridges are pricier to replace than mono toner, a tradeoff worth weighing against how often you actually need color. The feed path itself doesn't differ meaningfully from the mono model in this list.",
     "specs": [
       "Color laser engine",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41wQemMt6wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTN9ZGRS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTN9ZGRS",
     "description": "The MCF-J5010DW is an inkjet, so it relies on rollers gripping paper through a curved path rather than a straight laser feed, which makes correct paper loading more important here than on the laser picks. 7-inch color touchscreen makes it easier to catch and clear a misfeed early instead of forcing paper through blind.\n\nInkjet rollers are more sensitive to humidity swings than laser rollers, so paper stored somewhere humid is more likely to cause a curved-path jam on this model than on the Brother laser printers above it in this list.",
     "specs": [
       "Color inkjet all-in-one",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31eKmxnpbkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096N8DN2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096N8DN2H",
     "description": "The ET-2800 keeps a simple single-tray feed path without a rear straight-through slot, so its jam resistance comes down mostly to keeping the tray at the correct fill level and using paper within its supported weight range. As a cartridge-free ink tank printer, there's no cartridge-related feed obstruction to worry about, one less variable than standard inkjets.\n\nBecause it lacks a straight-through rear slot for thicker stock, don't push cardstock or heavier specialty paper through the standard tray; stick to regular printer paper for the most reliable results on this model.\n\nSimple, predictable single feed path.",
     "specs": [
       "Cartridge-free ink tank system",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31G4p897b8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09P45LR5T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09P45LR5T",
     "description": "The ET-4800 adds an automatic document feeder on top of the ink-tank system, which matters for jam prevention because a well-designed ADF separates sheets one at a time rather than relying on you to feed pages individually. Ethernet support also gives it a more stable wired connection option for a home office that wants to rule out wireless drops as a source of stalled or repeated print jobs.\n\nADFs are still a common jam point if fed stapled pages, torn edges, or stacks that exceed the feeder's rated capacity, so keeping multi-page originals in good condition before scanning matters more here than tray paper quality alone.",
     "specs": [
       "Cartridge-free ink tank system",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415PuxvZ1wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9",
     "description": "At its price point, the PIXMA TR4720 includes an auto document feeder, a genuine convenience for jam-conscious buyers since manually feeding multi-page originals sheet by sheet increases the chance of a skewed feed. Its standard cartridge inkjet mechanism is a simpler, cheaper feed path than the ink-tank models, with fewer moving parts around the ink delivery system itself.\n\nAs a budget printer, its rollers are lighter-duty and will show wear sooner under heavy daily use than the laser or ink-tank picks in this list, so expect jam frequency to creep up with age faster here than on the pricier options.",
     "specs": [
       "Auto document feeder",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF",
     "description": "The DeskJet 4355 uses a single-tray feed path with no ADF, which actually simplifies where a jam can happen since there's one feed mechanism to keep clean and correctly loaded rather than two. It's a fine fit for a single-desk setup that mostly prints single documents rather than scanning multi-page originals.\n\nBecause it's an entry-level cartridge inkjet, keep paper stacked well below the tray's fill line and store paper away from humid areas like a garage or basement to get the most reliable performance out of it over time.",
     "specs": [
       "Wireless all-in-one: print, scan, copy",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41LqmhjzXHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGC43YCL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGC43YCL",
     "description": "8-inch color display at a mid-budget price, and the display helps surface a paper-out or misfeed alert faster than a printer with no screen at all. Its LC501 series ink cartridges use a standard feed path similar to the other Brother inkjet in this list.\n\nDuplex printing itself adds a second pass through the feed rollers per sheet, so if you notice more jams specifically on two-sided jobs, switching that particular print job to single-sided is a reasonable workaround rather than a sign the printer is defective.",
     "specs": [
       "Automatic duplex printing",

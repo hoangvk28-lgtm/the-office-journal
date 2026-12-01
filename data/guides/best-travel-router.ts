@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31cQhCMxTqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPSGJN7T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPSGJN7T",
     "description": "4GHz and 2402Mbps on 5GHz, a meaningfully faster wired uplink than the Gigabit-only picks below. 02 firmware supports over 5,000 ready-made plug-ins, with OpenVPN and WireGuard pre-installed and compatible with 30+ VPN providers.\n\n5G WAN port for faster wired hotel internet uplinks, at a lower price than the Slate AX despite the faster port.\n\nBest for buyers who want the fastest wired uplink speed alongside full OpenWrt customization and VPN support.",
     "specs": [
       "Wi-Fi 6, 2.5G WAN + 1G LAN port",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nEHfIDjsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2J7WSDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2J7WSDK",
     "description": "This router's listing specifically states OpenVPN speeds up to 500 Mbps and WireGuard speeds up to 550 Mbps, the highest stated VPN throughput in this comparison, alongside support for up to 120 simultaneous connected devices via MU-MIMO and OFDMA. Its built-in NAS feature supports SAMBA and WebDAV protocols for private file sharing from a plugged-in USB hard disk.\n\n5G WAN port for higher stated VPN throughput and NAS file sharing capability, at a slightly higher price.\n\nBest for buyers who prioritize the fastest possible VPN speeds and want built-in NAS file sharing from a travel router.",
     "specs": [
       "Wi-Fi 6, dual-band 1800Mbps combined",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31T3eIAHRCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D41G5N95?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D41G5N95",
     "description": "This router's listing specifically states three distinct operating modes, Router mode for Ethernet or USB phone tethering, Hotspot mode for securing public Wi-Fi, and AP/RE/Client mode for extending Wi-Fi, giving a clear mode for nearly any hotel or travel scenario without OpenWrt's added complexity. 10 inch size and USB-C power input work with any 5V/3A PD power source, including a portable power bank.\n\nINet picks above, this one explicitly doesn't support OpenWrt, trading deep customization for a simpler, more approachable setup at less than half the Beryl AX's price.\n\nBest for buyers who want a straightforward, easy-to-set-up travel router without needing OpenWrt-level customization.",
     "specs": [
       "Wi-Fi 6, 1201Mbps (5GHz) + 300Mbps (2.4GHz)",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ghUfztYXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N72FMH5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N72FMH5",
     "description": "This router's listing specifically states full Gigabit ports, 2 Gigabit LAN and 1 Gigabit WAN, at the same price as the TP-Link Roam 6 pick, along with pre-installed OpenVPN and WireGuard support compatible with 30+ providers. Its lightweight 145g design with retractable antennas balances portability with improved signal reception when extended.\n\nCompared to the TP-Link Roam 6 pick above, this one matches the price while adding Gigabit ports and VPN client pre-installation, though its AC1200 Wi-Fi standard is a generation behind the Wi-Fi 6 speeds of the other three picks.\n\nBest for buyers who want Gigabit wired ports and VPN support at a budget price, without needing Wi-Fi 6 speed.",
     "specs": [
       "AC1200 dual-band, Gigabit LAN/WAN ports",

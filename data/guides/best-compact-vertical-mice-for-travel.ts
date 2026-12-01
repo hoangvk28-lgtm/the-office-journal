@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "674 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31TnFhELhRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWT3Q2Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWT3Q2Y",
     "description": "4GHz dongle depending on what your travel setup needs that day.\n\nBeing built for travel rather than adapted from a desk-first design, this manages the compact-versus-ergonomic tradeoff better than most, though its vertical angle is naturally shallower than a full-size dedicated ergonomic mouse.\n\nThe standout detail is that compact body designed for packing. Balancing that out, shallower vertical angle than a full-size ergonomic mouse.",
     "specs": [
       "Tri-mode connectivity, Bluetooth and 2.4G",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "1,689 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41HPNeaiKoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YCFYLVX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YCFYLVX",
     "description": "The folding mechanism trades some vertical angle for genuine flat-pack portability, so buyers prioritizing maximum ergonomic benefit should weigh this against the full-size guides elsewhere in this cluster.\n\nFolding design minimizes bag space.",
     "specs": [
       "Folding compact design",
@@ -248,7 +248,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "60 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Gy9aIft6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F9KFSY9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F9KFSY9G",
     "description": "A sliding 2-in-1 mechanism that expands from a pocket-sized form to a larger usable shape, a different approach to the compact-versus-ergonomic tension than a fixed-size compact mouse.\n\n4-star rating against the limited number of reviews, and confirm current charging cable type before buying.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "2-in-1 sliding expandable design",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "5,670 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PGrLfkUxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX18LHWS",
     "description": "Not purpose-built as a travel or folding mouse, but its smaller-than-full-size body and rechargeable USB-C-style charging make it a reasonable middle ground for buyers who want more ergonomic angle than the dedicated travel picks offer.\n\nConfirm current charging cable type and dongle storage before relying on this for frequent travel, since it's primarily marketed as a general compact ergonomic mouse rather than travel-specific.",
     "specs": [
       "Compact rechargeable body",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "57 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31ttLEqu0hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GNMPGM7G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GNMPGM7G",
     "description": "Explicitly sized for small to medium hands, which naturally overlaps with the compact footprint travelers want, at a very strong review rating though on a small sample size.\n\nIt isn't purpose-built or marketed as a travel mouse specifically, so confirm dongle storage and current charging cable type on the listing before relying on this for frequent packing.\n\nThat said, small review sample size, verify current feedback.",
     "specs": [
       "Explicit small/medium hand sizing",
@@ -337,7 +337,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "181 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41VQ8m4r1iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4JNS3PX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4JNS3PX",
     "description": "The lowest price in this guide, a wired compact mouse with adjustable DPI, useful for travelers who don't mind packing a cable in exchange for zero dongle-loss risk and no charging to manage.\n\n1-star rating is more moderate than the other picks here, and being wired rather than wireless is a real tradeoff against the freedom the other picks in this guide offer.\n\n1-star rating than other picks.",
     "specs": [
       "Wired USB connection",

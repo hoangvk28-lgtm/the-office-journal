@@ -181,7 +181,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "45 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41JiJNItp9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCZNDB69?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCZNDB69",
     "description": "A foldable and split keyboard designed specifically for travel, retaining more real ergonomic benefit than a simply-smaller non-split travel keyboard. Its lower price and smaller review count reflect a newer, more niche product category.\n\nSplit, not just smaller. On price, it comes in below ProtoArc XK03 Ergonomic Foldable Keyboard for iPad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Hinge mechanism adds some bulk versus a flat non-folding keyboard.",
     "specs": [
       "Foldable, split Bluetooth design",
@@ -210,7 +210,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "489 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Qw9A3JiYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3HG7XZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3HG7XZL",
     "description": "Its folding mechanism prioritizes a compact form factor across multiple device types over a fully split ergonomic layout.\n\nOn the other side, Case bundling should be verified on current listing.",
     "specs": [
       "Foldable design for iPad, iPhone, tablet, and laptop",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "232 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415vm4OOObL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWKPLHLH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWKPLHLH",
     "description": "A folding keyboard and mouse combo marketed specifically for business travel, useful for buyers who want a matched portable pair rather than sourcing a compact mouse separately. Its combined weight and bag footprint should be checked against the standalone keyboard-only picks in this guide.\n\nOn the other side, Higher price than standalone folding keyboards.",
     "specs": [
       "Foldable keyboard and mouse combo",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3120zwwhcDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMQMKVKF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMQMKVKF",
     "description": "A compact 2-in-1 wireless keyboard built around a smaller travel-friendly footprint rather than a fully split or folding mechanism, useful for buyers who want a smaller keyboard for a bag without a hinge to manage.\n\nOn the other side, Not a folding design, so footprint reduction is more modest.",
     "specs": [
       "Compact 2-in-1 wireless design",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31f8f1FareL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD17XJKV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD17XJKV",
     "description": "Deli Stapler, Desktop Staplers with 640 Staples, 25 Sheet Capacity, Green is the strongest all-around choice here. Holds up to 120 staples; 25 sheet stapling capacity. 640 Staples included in the package.\n\nGreat for schools, offices, and home for everyday stapling, which is the main thing that distinguishes this pick from Swingline Stapler.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Holds up to 120 staples; 25 sheet stapling capacity",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31+cPbPS3BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DVM1LCLY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DVM1LCLY",
     "description": "Swingline Stapler is a strong alternative worth comparing directly against the top pick. A performance driven stapling mechanism and inner rail always delivers jam-resistant, accurate stapling. This all-metal stapler is made for even your biggest jobs.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Performance driven stapling mechanism and inner rail always delivers jam-resistant",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417USXYYpBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DHXDDQK3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DHXDDQK3",
     "description": "SKYDUE Pink Desk Accessories 11Pcs with Rotating Pen Holder for Desk is the priciest pick in this lineup. Pink office supplies are made from high-quality materials including metal, plastic, and acrylic. The office supplies sets are designed to be both elegant and functional.\n\nAgainst Deli Stapler, Desktop Staplers with 640 Staples, 25 Sheet Capacity, Green, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A stapler's rated sheet capacity is a tested maximum, not a comfortable daily number, choose one with real headroom above your typical stack thickness.",
     "specs": [
       "Desk organizers and accessories set",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yp8CCh0cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCZYQM33?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCZYQM33",
     "description": "Deli Stapler, Desktop Staplers with 640 Staples, 25 Sheet Capacity, Purple is a low-cost pick that doesn't skip the essentials. Holds up to 120 staples; 25 sheet stapling capacity. 640 Staples included in the package.\n\nWeighing this against Deli Stapler, Desktop Staplers with 640 Staples, 25 Sheet Capacity, Green, great for schools, offices, and home for everyday stapling ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Staple compatibility depends on the stated size spec, not the brand, using a mismatched staple size risks jamming the mechanism.",
     "specs": [
       "Holds up to 120 staples; 25 sheet stapling capacity",

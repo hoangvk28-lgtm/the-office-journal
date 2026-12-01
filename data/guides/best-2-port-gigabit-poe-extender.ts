@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21XZe4Lf7vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8GQXJG4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8GQXJG4",
     "description": "4W), PoE+ (30W), and PoE++ (60W) devices, the widest documented power range in this comparison and double the maximum wattage of a standard PoE+ extender. Its NDAA and TAA compliance specifically enables use in US and Canada government networking deployments.\n\nCompared to the MokerLink and Revotech picks below, this one's 4-unit daisy chain reaching a total of 1640ft, combined with 3 years of TRENDnet Manufacturer Protection, gives it the longest documented distance and warranty in this comparison.\n\nBest for buyers who need to power PoE++ devices up to 60W with the longest warranty and daisy-chain distance.",
     "specs": [
       "PoE++ support up to 60W per device",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MSn4R-9BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CXXT8YXX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CXXT8YXX",
     "description": "3af/at/bt from a 120W input, delivered through an IP67-rated rugged metal housing with waterproof caps protecting all cable interfaces. Its built-in PoE Dog feature automatically resets a fault device without requiring a manual power cycle.\n\nCompared to the TRENDnet pick above, this one's IP67 outdoor weatherproofing and lower price make it a stronger fit for an outdoor installation, though its daisy-chain distance and warranty coverage are less documented than the TRENDnet pick's.\n\nBest for buyers who need genuine IP67 outdoor durability with high-wattage PoE++ support at a lower price.",
     "specs": [
       "IP67 outdoor weatherproof, waterproof cable caps",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21eQsnFb-XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMK1TTS3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMK1TTS3",
     "description": "This extender's listing specifically states an IP53 metal enclosure with a wide operating temperature range of -22F to 149F and 4kV surge protection, an industrial-grade build quality distinct from the standard consumer-oriented picks in this comparison. Its compact size fits into wall-mount brackets, junction boxes, and outdoor waterproof enclosures.\n\nCompared to the TRENDnet and MokerLink picks above, this one's meaningfully lower price combined with real surge protection and a wide temperature range makes it a strong choice for a demanding installation environment without the higher cost of a PoE++ capable extender.\n\nBest for buyers who need surge protection and wide temperature tolerance without needing PoE++ support.",
     "specs": [
       "IP53 metal enclosure, -22F to 149F operating range",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4161MmJrBdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BDF3NB3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BDF3NB3D",
     "description": "This extender's listing specifically states a 6-unit cascade maximum reaching 700 meters (2296ft), the longest documented multi-unit cascade distance among the picks in this comparison, all while maintaining full 1000Mbps Gigabit transmission. Its automatic detection and protection function safeguards connected PoE equipment from damage due to incorrect installation.\n\nCompared to the TRENDnet, MokerLink, and LINOVISION picks above, this one's lowest price in this comparison combined with its exceptionally long cascade support delivers strong value for a straightforward two-device Gigabit installation needing extended reach.\n\nBest for buyers who want the lowest price with the longest possible multi-unit cascade distance.",
     "specs": [
       "1 in 2 out, 30W input, 15.4W per output",

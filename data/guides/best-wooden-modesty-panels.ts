@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311YrdsV8LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7W7F29T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7W7F29T",
     "description": "YJEUZCD Under Desk Privacy Panel for Sit Stand Workstations is the strongest all-around choice here. Add some privacy and separation to the workspace with the privacy panels. These office dividers partition wall make great privacy boards for student desks, office partitions, testing privacy shields or desk dividers for students.\n\nWeighing this against HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D, acoustic partition desk dividers of sound in open spaces ends up being the detail that matters most for most buyers.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Privacy divider",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sgDDDSimL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G5892893?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G5892893",
     "description": "HolyMaji 60\" Under Desk Privacy Panel White Self-Adhesive Modesty Panel 600D is a strong alternative worth comparing directly against the top pick. 60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views, maintain personal space while hide cables. Features strong self-adhesive backing for tool-free installation.\n\nSpecially designed to conceal messy cables under your desk, a detail worth checking closely before choosing between this and YJEUZCD Under Desk Privacy Panel for Sit Stand Workstations.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "60-Inch under desk privacy panel provides dual functionality - offers full coverage to block unwanted views",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51C+np5WxSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5C9YRCS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5C9YRCS",
     "description": "XLIHAWY Desk Skirt Modesty Panel is a strong alternative worth comparing directly against the top pick. 87 inches; not easy to deformation and effective at enhancing personal privacy. Features a rounded-corner design to prevent scratches or accidental bumps; includes two mounting clamps for a secure and stable installation.\n\nAgainst YJEUZCD Under Desk Privacy Panel for Sit Stand Workstations, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Decorative partition panel",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HdrK4J3HL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVQN4GS8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVQN4GS8",
     "description": "HolyMaji 60\" Linen Under Desk Privacy Panel with Tassel Border Decorative is a strong alternative worth comparing directly against the top pick. 60-Inch under desk privacy panel with tassel trim provides dual functionality - offers full coverage to block unwanted views, maintain personal space while hide cables. The upgrade heavy linen woven fabric withstands daily use while complementing modern office aesthetics.\n\nThe gap between this and YJEUZCD Under Desk Privacy Panel for Sit Stand Workstations isn't in the essentials, it shows up in effectively hides cables and small items under your desk.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "60-Inch under desk privacy panel with tassel trim",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uX+nYiRzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HHH6G8MZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HHH6G8MZ",
     "description": "Tegeme 48'' Under Desk Privacy Panel Modesty Panel Desk Skirt is the best-value option in this roundup, priced lowest without a real capability gap. Sized at about 48 x 28 inches/ 122 x 70 cm, it offers full coverage and privacy, helping you maintain focus and keep distractions at bay; please measure your desk width carefully before ordering for a nice fit.\n\nYJEUZCD Under Desk Privacy Panel for Sit Stand Workstations is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Panel width has to match your specific desk model, not just the general product line, since a modesty panel sized for one desk width can leave visible gaps or fail to mount on a differently sized desk.",
     "specs": [
       "Enhance your workspace privacy",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21B4bH476lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BW49DLB8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BW49DLB8",
     "description": "Sauder Bergen Circle Engineered Wood & Metal Modesty Panel in Kiln Acacia Brown is a strong alternative worth comparing directly against the top pick. Attaches to 72\" table desks 426297 and 426298. 5 for safety, durability, and structural performance.\n\nFinished on all sides for a complete look, which is the main thing that distinguishes this pick from YJEUZCD Under Desk Privacy Panel for Sit Stand Workstations.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Some mounting kits are designed around a specific desk brand's frame and bracket spacing, so a panel that isn't from the same brand as your desk may need separate hardware or may not mount cleanly at all.",
     "specs": [
       "Engineered wood, metal",

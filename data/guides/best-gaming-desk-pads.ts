@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Rx7zvpbbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087P6HQDT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087P6HQDT",
     "description": "7In) Mousepad is the top pick in this comparison. 12 inch will fit your desktop well suited, can put your mouse, gaming keyboard and other desk items. Made of high elasticity natural rubber, this mouse mat is non-toxic and has no hazardous substances, safe for use.\n\nSteelSeries QcK Gaming Mouse Pad covers similar ground, though effectively prevent damage from spilled drinks or other accidents is what tips the choice one way or the other.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Size of 31.5 x 15.7 x 0.12 inch will fit your desktop well suited",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/11z29s4uvKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1T1HZCC",
     "description": "SteelSeries QcK Gaming Mouse Pad is the top-tier pick in this comparison. With over 10 million sold, the SteelSeries QcK is the does-it-all surface, empowering gamers around the world and champions on the biggest esports stages to play their best. Encompass your battlestation with a surface you can trust; empower yourself to tackle any challenge with QcK XXL coverage for your keyboard, mouse, and monitor for a clean, sleek gaming setup.\n\n7In) Mousepad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Over 10 million sold",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fbr5QGnDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL",
     "description": "KTRIO Large Gaming Mouse Pad Desk Mat for Gamer is a strong alternative worth comparing directly against the top pick. 8 inch extended size for keyboard and mouse: this x-large mouse pad provides ample space for a gaming mouse, full-size mechanical keyboard, and desk accessories, creating a clean and organized setup. Highly durable design with anti-fray stitched edges: reinforced stitching along the edges prevents fraying and peeling over time.\n\n7In) Mousepad isn't in the essentials, it shows up in spill-resistant coating causes liquids to bead up for easy cleanup with a damp cloth.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "31.5 X 11.8 inch extended size for keyboard",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aeR+M7uyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFZHSBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFZHSBQ",
     "description": "Mouse Pad Gaming is a strong alternative worth comparing directly against the top pick. The keyboard pad adopts advanced printing technology, the beautiful and vivid pattern is clearly printed on the gaming mousepad, even after many times of washing can keep the pattern clear and bright.\n\n7In) Mousepad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Comfortable and durable",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51IzMHyYlDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G717LM2Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G717LM2Q",
     "description": "Large Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. We areylo gaming mouse pad features a soft and smooth cloth surface that allows the mouse to glide smoothly. Reinforced stitching along the edges prevents fraying and peeling over time.\n\n7In) Mousepad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "Smooth surface and anti-slip base",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ioPF4QeYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01L731DSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01L731DSQ",
     "description": "Cmhoo XXL Professional Large Mouse Pad & Computer Game Mouse Mat is a strong alternative worth comparing directly against the top pick. Large, smooth surface area allow better mouse movement. 12inches, 900mm x 400mm x 3mm) makes it provide larger area fits both for keyboard and mouse.\n\n7In) Mousepad, both cover the basics equally well, what actually separates them is it is long-lasting anti-fray rugged stitching surrounds mouse pad to increase durability.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Large, smooth surface area allow better mouse movement",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y-6SAAS2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L4BGL3D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L4BGL3D",
     "description": "5x12 Inch-Black is a strong alternative worth comparing directly against the top pick. Measuring 800 x 300 mm/ 31. Blade hawks RGB mouse pad provides 7 static modes and 7 dynamic modes will give you the options you are looking for.\n\n7In) Mousepad, micro-textured cloth surface, for extremely precise mouse control and a smooth movement ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth-top desk pad shows wear and staining faster than a wipeable PU leather or vinyl surface, so factor in how often you're willing to clean or replace it.",
     "specs": [
       "LED backlight mouse pad",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nx6Ohpz0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFTFQ25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFTFQ25",
     "description": "Gaming Mouse Pad is a low-cost pick that doesn't skip the essentials. The desk pad mat adopts advanced printing technology, which makes the keyboard pad can keep the surface pattern clear and bright without fading even after many times of washing. 3cm), the extra large size of the large mouse pad for desk not only leaves enough space for your gaming and working, but also protects the desktop.\n\n7In) Mousepad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. A desk pad sized just for your keyboard still leaves your mouse hand working off the bare desk, so measure your keyboard and mouse side by side before picking a size.",
     "specs": [
       "Excellent quality",

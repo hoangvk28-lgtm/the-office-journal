@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WKJQn6WkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2GM8ZRR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2GM8ZRR",
     "description": "Alvar Upgraded 4K Supported Smart Projector with 2500 ANSI is the top pick in this comparison. 2500 ANSI brightness, native 1080p & 4K support: enjoy bright, detailed pictures with true 2500 ANSI lumens, native 1080p resolution and 4K video input support. 3 wireless projector: this 4K projector with WiFi and bluetooth supports fast wireless streaming and smooth screen mirroring from ios and android devices.\n\n5mm audio jack for tv sticks, smartphones, laptops, pcs, ps4, ps5 and more ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Immersive audio, 50w speakers with doiby audio",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51F5hjVx-3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5D3XTSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5D3XTSF",
     "description": "4K-Projector with WiFi and Bluetooth is a strong alternative worth comparing directly against the top pick. Stunning visual feast, full decoding 4K & ai-powered color enhancement: with the powerful mtk9660 chipset and a robust 2+8gb memory configuration, the native 1080p outdoor projector delivers true 4K decoding. Effortless setup, auto focus & 6d keystone correction: setting up your home theater has never been easier!\n\nAlvar Upgraded 4K Supported Smart Projector with 2500 ANSI covers similar ground, though seamless connection, wi-fi 6 & bluetooth support: equipped with wi-fi 6, the kogata projector with WiFi and bluetooth ensures smooth, lag-free streaming and screen mirroring from your ios or android devices is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Unlimited streaming, compatible with netflix & dolby",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3121MYOM2PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSHRN6TV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSHRN6TV",
     "description": "Optoma GT2400HDR is the priciest pick in this lineup. Brightness of 4200 iso lumens.\n\nHeld up against Alvar Upgraded 4K Supported Smart Projector with 2500 ANSI, both cover the basics equally well, what actually separates them is 30,000-hour duracore laser light source.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Brightness of 4200 iso lumens",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41a4o2KbbaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H269V251?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H269V251",
     "description": "Outdoor Projector 4K with WiFi6 & Bluetooth is a strong alternative worth comparing directly against the top pick. From football season and basketball playoffs to blockbuster movies and late-night gaming, the k14 brings every moment to life with true 1450 iso ANSI lumens, native 1080p resolution, 4K decoding, and hdr10 enhancement. Bring the movie theater experience home with dolby audio and powerful dual 30w cavity speakers.\n\nAlvar Upgraded 4K Supported Smart Projector with 2500 ANSI covers similar ground, though spend less time adjusting and more time watching is what tips the choice one way or the other.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Wimius k14 turns any room",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51R8227Xr5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXV4XTK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXV4XTK2",
     "description": "Outdoor-Projector-4K with WiFi6 and Bluetooth Compatible with Netflix is a strong alternative worth comparing directly against the top pick. The upgraded x9 pro 4K projector builds on the classic x9 proyector with superior speakers, higher brightness, and the exclusive vidaa os, designed to feel like a smart tv but perform even smoother. This smart projector delivers buttery‑smooth playback with popular streaming pre‑loaded, compatible with netflix, youtube, and prime video are ready with one tap.\n\nThe gap between this and Alvar Upgraded 4K Supported Smart Projector with 2500 ANSI isn't in the essentials, it shows up in delivering a real 920 ANSI lumens (iso‑standard), the 4K projector outperforms many that inflate their \"3500 brightness\" claims.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Upgraded x9 pro 4K projector builds",
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QwmDeZl8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQSZ63ZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQSZ63ZP",
     "description": "Optoma PK31 Photon Life 4K UHD Compact Home Entertainment Projector is a strong alternative worth comparing directly against the top pick.\n\nSet next to Alvar Upgraded 4K Supported Smart Projector with 2500 ANSI, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Stunning 4K uhd image",
@@ -374,7 +374,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51NiI6zAPpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBQX47FV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBQX47FV",
     "description": "Portable Smart Projector with WiFi and Bluetooth HDR10,Ceiling Mini Movie Short is a strong alternative worth comparing directly against the top pick. This 4K projector features native 1080p resolution with 4K decoding support, it reads 4K content and displays it at 1080p, delivering vibrant colors, deep contrast, and sharp details.\n\nThe gap between this and Alvar Upgraded 4K Supported Smart Projector with 2500 ANSI isn't in the essentials, it shows up in equipped with next-generation WiFi 6 technology, this bluetooth projector ensures buffer-free streaming and lag-free gaming, even for 4K content.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "2026 smart mini projector with WiFi",
@@ -402,7 +402,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51JE43hvCqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ6XC48D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ6XC48D",
     "description": "Projector with WiFi and Bluetooth: is the most affordable pick here that still clears the capability floor for this category. 07 million pixels) and 4K decoding support (requires 4K content). This 4K projector features advanced auto-focus and 4d/4p keystone correction for instant setup.\n\nThe gap between this and Alvar Upgraded 4K Supported Smart Projector with 2500 ANSI isn't in the essentials, it shows up in tired of slow, laggy connections?.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Unleash stunning visuals",

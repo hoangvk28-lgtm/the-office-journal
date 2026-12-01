@@ -131,7 +131,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "2,500",
     "imageUrl": "https://m.media-amazon.com/images/I/41+-w5AGGrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN",
     "description": "Positioned right behind the keyboard, easily within webcam framing for video calls, with the largest review base in this comparison.",
     "specs": [
       "Glass surface, keyboard-adjacent position"
@@ -153,7 +153,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "1,524",
     "imageUrl": "https://m.media-amazon.com/images/I/41aTFk156tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09C1VT7X8",
     "description": "The highest rating in this comparison, similarly positioned for webcam visibility, at a slightly higher price than the top pick.",
     "specs": [
       "Glass surface, keyboard-adjacent position"
@@ -175,7 +175,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "2,486",
     "imageUrl": "https://m.media-amazon.com/images/I/41caJzrXfNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RT4LWYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RT4LWYY",
     "description": "The largest writing area in this comparison, useful for sketching diagrams or process flows during a call that requires more than quick notes.",
     "specs": [
       "16 x 12 in, double-sided, magnetic"
@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "723",
     "imageUrl": "https://m.media-amazon.com/images/I/31W4Q2LBraL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09PHHT8DM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09PHHT8DM",
     "description": "Combines the meeting-notes whiteboard with an organizer section, useful for keeping meeting materials nearby without extra desk clutter.",
     "specs": [
       "Glass surface with organizer"
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,191",
     "imageUrl": "https://m.media-amazon.com/images/I/4180Al3c9zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MZ5ZD4N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MZ5ZD4N",
     "description": "A cheaper, smaller glass board for quick meeting reminders rather than detailed notes, with a high rating despite the compact size.",
     "specs": [
       "8 x 6 in, glass surface"

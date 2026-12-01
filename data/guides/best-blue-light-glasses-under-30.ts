@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31BtULC3EGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G64NDX6G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G64NDX6G",
     "description": "KUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style is the top pick in this comparison. Nostalgic 90s & y2k aesthetic: retro oval small-frame design captures the iconic 90s and y2k vibe, adding a vintage-chic touch to any women’s outfit. Specialized lenses filter harmful blue light from tvs, phones, laptops, and digital screens, safeguarding eyes from long-term damage.\n\nSet next to Dollger Oversized Blue Light Glasses for Men Women Gold Metal Aviator Frame, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Nostalgic 90s & y2k aesthetic",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3126VZYSuoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H9RWYXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H9RWYXJ",
     "description": "Dollger Oversized Blue Light Glasses for Men Women Gold Metal Aviator Frame is a strong alternative worth comparing directly against the top pick. Blue light glasses for woman are made of reinforced metal frames, soft silicone nose pads, and metal hinges, the soft silicone nose pads can adapt to different nose shapes, durable metal hinge. Aviator bluelight glasses womens with a sleek frame and clear.\n\nSet next to KUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Blue light blocking glasses",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iBtJxuIGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08CKGRC7C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08CKGRC7C",
     "description": "HJSTES Round Blue Light Glasses for Women Men Retro Circle Clear Lens Metal is a strong alternative worth comparing directly against the top pick. Retro blue light round glasses can effectively block harmful blue light and glare. Materialpolycarbonate circle lens and metal glasses frame, together with black plastic foot cover (no rust in water), combine to form a new upgraded version.\n\n03 lb ), which is the main thing that distinguishes this pick from KUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Product dimension lens width",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31o3rAtluyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSZTWLHN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSZTWLHN",
     "description": "99% Blue Light Glasses for Women is a strong alternative worth comparing directly against the top pick. Viewbetter uses anti-blue light lenses, which are more effective at blocking blue light than ordinary lenses. These blue light filter glasses block harmful light emitted from electronic devices, letting you enjoy reading, watching tv and other activities in bed without disrupting your sleep cycle.\n\nKUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Anti-blue light lenses alleviate eye strain",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21W1DzlTxHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSF85XQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSF85XQT",
     "description": "SODQW Office-Siren Blue Light Glasses for Women Y2K Style is a strong alternative worth comparing directly against the top pick. Stylish eye care - balanced blue light filtration without compromising your look. Striking design - whether you're outdoors or indoors, this y2k-inspired eyewear will turn heads.\n\nSide by side with KUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style, the real difference worth noting is premium materials - made from lightweight PC materials, these glasses are as light as a feather.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Stylish eye care - balanced blue light filtration without compromising your look",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rB2FsMQLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F52L1Q6D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F52L1Q6D",
     "description": "Cyxus Blue Light Blocking Glasses for Women Men Gaming Computer Work 8208 is the premium option here, positioned above the rest on price. Photochromic lenses auto-adjust tint based on sunlight intensity, while blocking harmful blue light from monitors, phones, and gaming screens, ideal for office workers and gamers with long screen time. Lightweight matte tr90 frame with flexible curved temples reduces ear and nose pressure, ensuring no fatigue even after wearing for hours, well suited to daily commuting, hiking, and outdoor trips.\n\nSet next to KUGUAOK Retro Oval Blue Light Blocking Glasses for Women 90s Small y2k Style, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Dual protection lenses",

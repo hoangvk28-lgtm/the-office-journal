@@ -176,7 +176,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41wEeIwx-TL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFMNCYT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFMNCYT2",
     "description": "Sold as a 2-pack of genuine 16 inch screens, this is a strong per-unit value for a household wanting two large writing surfaces, one for a kitchen memo board and one for a home office. Two genuine 16 inch screens for one price. On value, which is worth weighing if cost is your deciding factor between the two. On the other side, Less portable than any smaller size.",
     "specs": [
       "16 inch large screen, 2-pack",
@@ -206,7 +206,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41rU8EmVKML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B4ZYY238?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B4ZYY238",
     "description": "A single genuine 16 inch screen that comes with two pens included, a practical touch for a shared household board where more than one person might want to write at once.\n\nOn the other side, Verify current price on the listing.",
     "specs": [
       "16 inch large screen",

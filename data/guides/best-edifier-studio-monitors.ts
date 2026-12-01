@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lbHdBKX6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGXTBQTY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGXTBQTY",
     "description": "Edifier MR3 Powered Studio Monitor Speakers is the top pick in this comparison. Hi-res audio certified, experience superior sound with hi-res audio certification, delivering a flat response across 52hz to 40khz for precise and accurate monitoring, music creation, or everyday listening. Rich connectivity, balanced TRS, RCA, and aux inputs, headphone output, with bluetooth supporting multi-point connection.\n\n5\" mid-low drivers and 1\" tweeters for rich, full-range sound ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Hi-res audio certified, experience superior sound",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31m1L9e9qAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5B73RGT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5B73RGT",
     "description": "0 Studio Monitor Bookshelf Speakers is a strong alternative worth comparing directly against the top pick. 75\" mid driver, and 1\" silk dome tweeter for accurate, detailed audio reproduction (46hz, 40khz frequency response). Supports 24-bit/96khz wired and wireless (ldac) audio for crystal-clear, high-resolution sound.\n\nWeighing this against Edifier MR3 Powered Studio Monitor Speakers, tailor the sound to your space using physical rear knobs for high/low frequeney adjustments or the edifier connex app for advanced room compensation (low cut-off, desktop control, and acoustic space presets) ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Studio-grade sound",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JWOuDM5OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09DKV849B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09DKV849B",
     "description": "Edifier MR4 Powered Studio Monitors is a strong alternative worth comparing directly against the top pick. Based on the highly rated edifier bookshelf speakers professionally tuned to a responsive almost flat curve for artists and music creators. The 1\" silk dome tweeter and 4\" composite woofer produce clear, smooth, and overall sound.\n\nEdifier MR3 Powered Studio Monitor Speakers lands in a similar spot overall, but the deciding factor between the two is 1/4\" balanced TRS input, an unbalanced RCA input, an unbalanced aux input and a front headphone output are equipped for connecting devices such as mixers, computers, tablets, etc.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Based on the highly rated edifier bookshelf",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JdMdErl7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016P9HJIA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016P9HJIA",
     "description": "Edifier R1280T Powered Bookshelf Speakers is the most affordable pick here that still clears the capability floor for this category. 5mm headphone output or dual RCA output. Natural sound reproduction from 13mm silk dome tweeter and 4 inch full range unit.\n\nHeld up against Edifier MR3 Powered Studio Monitor Speakers, both cover the basics equally well, what actually separates them is adjust volume at your figure tips.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Convenient connection to any device",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31X4qj1yEYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2VQ581Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2VQ581Y",
     "description": "5 Bi-Amped Studio Monitor is a strong alternative worth comparing directly against the top pick. 5\" mid-bass drivers and 1\" silk dome tweeters. Independent high control (±6db above 10khz) and low control (±6db below 125hz).\n\n0: balanced XLR, balanced TRS, RCA, aux, plus front headphone jack, a detail worth checking closely before choosing between this and Edifier MR3 Powered Studio Monitor Speakers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Studio-grade sound accuracy",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31t5qyO2SML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D95QG8W4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D95QG8W4",
     "description": "Edifier M60 Multimedia Speaker is a strong alternative worth comparing directly against the top pick. Measuring 100mm (w) x 168mm (h) x 147 mm (d) per speaker, with the similar width and height of an often-seen mobile, the m60 is suitable for any desktop setup style. 3 for wireless streaming, and both USB-C and aux inputs for wired connections.\n\nEnjoy intuitive control with a cap-sensitive touch panel, featuring an automatic backlight that activates as your hand approaches and turns off automatically, which is the main thing that distinguishes this pick from Edifier MR3 Powered Studio Monitor Speakers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Compact and delicate design",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31gqGK7MXYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2VKDF9F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2VKDF9F",
     "description": "5 Bi-Amped Studio Monitor is a strong alternative worth comparing directly against the top pick. 5\" mid-bass drivers and 1\" silk dome tweeters. Independent high control (±6db above 10khz) and low control (±6db below 125hz).\n\n0: balanced XLR, balanced TRS, RCA, aux, plus front headphone jack.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Room acoustics and speaker placement affect the sound as much as the monitor itself, so treat the room before blaming the gear.",
     "specs": [
       "Studio-grade sound accuracy",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RgpVhmcUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F5B49LLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F5B49LLK",
     "description": "0 Studio Monitor Bookshelf Speakers is the priciest pick in this lineup. 75\" mid driver, and 1\" silk dome tweeter for accurate, detailed audio reproduction (46hz, 40khz frequency response). Supports 24-bit/96khz wired and wireless (ldac) audio for crystal-clear, high-resolution sound.\n\nSide by side with Edifier MR3 Powered Studio Monitor Speakers, the real difference worth noting is tailor the sound to your space using physical rear knobs for high/low frequeney adjustments or the edifier connex app for advanced room compensation (low cut-off, desktop control, and acoustic space presets).\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Stands, isolation pads, and cables are usually sold separately, so factor that into the real total cost before buying.",
     "specs": [
       "Studio-grade sound",

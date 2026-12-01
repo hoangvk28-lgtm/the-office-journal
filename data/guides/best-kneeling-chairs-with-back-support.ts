@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41SnB+9Ti1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVFGCDF5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVFGCDF5",
     "description": "Kneeling Chair with Backrest Adjustable PU Leather Ergonomic Office Chair is the strongest all-around choice here. This ergonomic kneeling chair perfectly fits home office and various work scenarios, ideal for office workers, students, hair salon staff, r&d staff and sedentary people. 5 inch adjustable seat height with fast hydraulic lifting for effortless tuning.\n\nWeighing this against Kneeling Chair with Backrest Ergonomic Adjustable Office Kneel Chair, equipped with upgraded smooth silent rolling casters for effortless overall movement ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Ergonomic design",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41T3GA74jVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HDPJQVWS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HDPJQVWS",
     "description": "Kneeling Chair with Backrest Ergonomic Adjustable Office Kneel Chair is a strong alternative worth comparing directly against the top pick. This ergonomic kneeling chair suits home‐office and multiple working scenarios, great for office workers, students, salon workers, r&d personnel. 5 inch fast hydraulic height adjustment for simple tuning.\n\nUpgraded smooth silent‐rolling casters allow easy chair repositioning, which is the main thing that distinguishes this pick from Kneeling Chair with Backrest Adjustable PU Leather Ergonomic Office Chair.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Ergonomic design for healthy sitting",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZahdRw4-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089DQ1YKC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089DQ1YKC",
     "description": "DRAGONN by VIVO Ergonomic Kneeling Chair with Back Support is a strong alternative worth comparing directly against the top pick. Heavy duty - this ergonomic kneeling stool is designed with a strong metal base and is constructed to last, your new rolling kneeling chair supports up to 250 lbs. Your new kneeling stool is ideal fit for your home, office, classroom, or anywhere you need a little extra support.\n\nSet next to Kneeling Chair with Backrest Adjustable PU Leather Ergonomic Office Chair, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Better posture while tilted - there is no reason",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VUb-QzlJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPHSX516?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPHSX516",
     "description": "Ergonomic Kneeling Chair with Backrest & Lumbar Support is a strong alternative worth comparing directly against the top pick. This kneeling chair boasts a curved seat that encourages upright postures, eases neck and shoulder pressure, and maintains proper spinal alignment.\n\nThe gap between this and Kneeling Chair with Backrest Adjustable PU Leather Ergonomic Office Chair isn't in the essentials, it shows up in our ergonomic kneeling chair features a robust metal base design, ensuring durability with a maximum weight capacity of up to 250 pounds.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Ergonomic design for healthy postures",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41AxbTnXbuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TR668V5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TR668V5",
     "description": "NYPOT Ergonomic Kneeling Chair with Adjustable Seats is a strong alternative worth comparing directly against the top pick. The ergonomic cushioned seat adjusts smoothly to support different user heights, helping you find a comfortable sitting position. This ergonomic kneeling chair encourages a more upright sitting position by helping you distribute weight between your hips and legs.\n\nWeighing this against Kneeling Chair with Backrest Adjustable PU Leather Ergonomic Office Chair, this kneeling office chair features a gentle rocking motion that helps shift pressure points and reduces stiffness from long sitting sessions ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Adjustable height",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31B4MToyn2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DGLTS4VS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DGLTS4VS",
     "description": "Sleekform East Austin Kneeling Chair with Back Support is the top-tier pick in this comparison. Experience the ultimate in ergonomic design with the sleekform east austin kneeling desk chair. The ergonomic chair kneeling position encourages an open hip posture by evenly distributing your body weight.\n\nKneeling Chair with Backrest Adjustable PU Leather Ergonomic Office Chair lands in a similar spot overall, but the deciding factor between the two is this adjustable kneeling stool adapts effortlessly to your unique needs.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Experience the ultimate in ergonomic design with the sleekform",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41HMxWdC0XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4M11843?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4M11843",
     "description": "Ergonomic Kneeling Chair Adjustable Backrest Footrest Office Posture Stool is a strong alternative worth comparing directly against the top pick. Designed to redistribute weight between hips and shins to help improve sitting posture during long working hours. 2 inches, compatible with regular desks, standing desk converters and drafting tables.\n\nKneeling Chair with Backrest Adjustable PU Leather Ergonomic Office Chair lands in a similar spot overall, but the deciding factor between the two is contoured curved backrest fits the natural curve of human spine, paired with soft padded armrests to relieve shoulder strain.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Without a backrest there's no passive rest position when muscles need relief, so alternating with a regular chair across the day matters more than the chair itself.",
     "specs": [
       "Designed to redistribute weight between hips and shins",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hMpjmt9ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7HZ6SBD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7HZ6SBD",
     "description": "Cross Legged Office Chair is the most affordable pick here that still clears the capability floor for this category. The homrelexa cross legged office chair lets you switch freely between cross-legged, kneeling, meditation or standard sitting positions. It relieves joint stress and boosts leg circulation.\n\nSide by side with Kneeling Chair with Backrest Adjustable PU Leather Ergonomic Office Chair, the real difference worth noting is the extra-wide cushion feels like sitting on a cloud, easing hip pressure during long work or gaming sessions.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Anyone with knee injuries, circulation issues, or varicose veins should check with a doctor first, since the kneeling position puts sustained pressure on the shins.",
     "specs": [
       "Transform your sitting experience",

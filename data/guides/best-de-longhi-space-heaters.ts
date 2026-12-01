@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IALipWaiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000TGDGLU?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000TGDGLU",
     "description": "De'Longhi Oil filled Radiator Heater is the strongest all-around choice here. Simple controls allow you to easily adjust power level and temperature. Up to 20% more efficient* deploy the comforttemp feature to automatically maintain the optimal temperature and power levels.\n\nDe'Longhi Dragon Digital Oil Filled Radiator Heater is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Simple controls allow you to easily adjust power level and temperature",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31rdyo141zS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00G96S4Y8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00G96S4Y8",
     "description": "De'Longhi Dragon Digital Oil Filled Radiator Heater is a strong alternative worth comparing directly against the top pick. Digital control panel with LED display for easy selection includes all the available functions and 24 hour timer. 75% More radiant surface area than radias due to unique design*- the more radiant surface= the more heat transferred to you and your environment.\n\nAgainst De'Longhi Oil filled Radiator Heater, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Digital control panel with LED display for easy selection",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31nEYV5EMcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WSJZH1G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WSJZH1G",
     "description": "DeLonghi Dragon Digital Oil Filled Radiator Heater is the top-tier pick in this comparison. Exclusive eco plus feature optimizes energy consumption by regulating power flow and temperature to efficiently manage your comfort. Enjoy easy movement from room to room thanks to ergonomic front and rear handles exclusive smart snap wheels require no installation and are rubber coated for smooth transition between surfaces.\n\n1500 Watts of long lasting, quiet heat for small to medium spaces, which is the main thing that distinguishes this pick from De'Longhi Oil filled Radiator Heater.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "Exclusive eco plus feature optimizes energy consumption by regulating",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s71NW4YXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TGXDRNZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TGXDRNZ",
     "description": "PELONIS Radiator Heater for Large Space is a strong alternative worth comparing directly against the top pick. The 1500w power heats the whole house rapidly and the hot air circulation delivers long-lasting and gentle warmth which avoids dryness in winter, making pelonis oil heater your best choice. Equipped with 3 heating modes 600w/900w/1500w, which can also be used in combination to help save energy bills in winter.\n\nSet next to De'Longhi Oil filled Radiator Heater, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Fast heating, lasting comfort",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31zzAAM6pjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HGFB3FQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HGFB3FQ",
     "description": "Amazon Basics Portable Oil Radiator Heater is a strong alternative worth comparing directly against the top pick. High (1500w), medium (1000w), and low (600w) - allowing you to customize the warmth to your comfort level. Features seven oil-filled fins that deliver consistent, long-lasting heat, even after the heater is turned off, ensuring efficient energy usage and keeping rooms warm for longer.\n\nAgainst De'Longhi Oil filled Radiator Heater, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "High (1500w), medium (1000w), and low (600w) - allowing",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hnsq73h1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00FT5VAWI?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00FT5VAWI",
     "description": "1,500 Watt Portable Electric Radiant Radiator Heater with Mechanical Controls is a strong alternative worth comparing directly against the top pick. Easy-to-use control panel for selection of temperature and power level with programmable 24 hour timer. Integrated handles and control panel allows you to easily operate and relocate your heater at any time during or after use.\n\nWeighing this against De'Longhi Oil filled Radiator Heater, high quality steel assembly and permanently-sealed diathermic oil reservoir never needs refilling ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Easy-to-use control panel for selection of temperature and power level with programmable 24 hour",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GCXgGTw3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6XLMXY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6XLMXY4",
     "description": "DREO Oil Filled Radiator Heater is a strong alternative worth comparing directly against the top pick. Dreo oil filled heater ensures peace of mind with triple overheat protection, fire-resistant material, and etl listed.\n\nHeld up against De'Longhi Oil filled Radiator Heater, both cover the basics equally well, what actually separates them is set your ideal temperature with eco mode.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The manufacturer's square-footage coverage assumes a reasonably insulated room, so a drafty or high-ceiling space may need more wattage than the listing suggests.",
     "specs": [
       "360° Whole-home warmth: Dreo radiator heater delivers swift and silent heating at 1500w",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ksbRvRISL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0828YLCY7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0828YLCY7",
     "description": "Amazon Basics Portable Oil Space Heater with 7 Oil-Filled Fins is the most affordable pick here that still clears the capability floor for this category. Offers an adjustable thermostat and three heat settings - high (1500w), medium (900w), and low (600w) - allowing you to customize the warmth to your comfort level. The radiator heating technology retains heat longer, providing consistent warmth even after the unit is turned off, saving energy.\n\nAgainst De'Longhi Oil filled Radiator Heater, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a capable pick without paying for headroom you won't use. 23 per hour at average electricity rates, so a genuine low-wattage setting and working thermostat matter for the season's total cost.",
     "specs": [
       "Offers an adjustable thermostat and three heat settings - high (1500w)",

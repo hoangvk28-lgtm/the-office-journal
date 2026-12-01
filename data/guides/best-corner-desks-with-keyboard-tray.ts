@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nrrYpR4XL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G632PR43?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G632PR43",
     "description": "47\" Corner Desk with Drawers is the strongest all-around choice here. This corner desk for small space makes the most of your corner space. This small computer desk comes with a power strip containing 3 ac outlets, 2 USB outlets, and 1 type-c outlet.\n\nDUMOS 67\" L Shaped Gaming Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Multifunctional corner desk",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51tt+ho-0aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZZSW8R6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZZSW8R6",
     "description": "DUMOS 67\" L Shaped Gaming Desk is a strong alternative worth comparing directly against the top pick. Integrated RGB LED lighting featuring a variety of colors and effects creates an immersive gaming environment. Configure this corner desk as either a left or right-facing setup to make the most of tight spaces.\n\nFollow our clear step-by-step instructions and video guide for a stress-free setup, a detail worth checking closely before choosing between this and 47\" Corner Desk with Drawers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Dynamic LED gaming ambience",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51C4SQpymSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09V4CRHR8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09V4CRHR8",
     "description": "VECELO Corner Desk Computer Desk Writing Table with Smooth Keyboard Tray is the best-value option in this roundup, priced lowest without a real capability gap. Corner desk with keyboard tray and two open shelves on the side provides working space and extra plenty of storage space. Made of high quality mdf which ensures sturdy and durable.\n\nAgainst 47\" Corner Desk with Drawers, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Corner desk with keyboard tray and two open shelves",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41TvmvIlxoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFW9D66S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFW9D66S",
     "description": "OffiGo 55 Inch U Shaped Electric Standing Desk with Keyboard Tray is a strong alternative worth comparing directly against the top pick. This offigo u shaped standing desk features a dual corner design that provides more workspace for your essentials. 5\" by using the 3 preset electric buttons for optimal comfort.\n\nAgainst 47\" Corner Desk with Drawers, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Extra usage space",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51VgAvXDsuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0828PX92N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0828PX92N",
     "description": "VECELO Corner Computer Desk 41 x 30 inches with Smooth Keyboard & Storage is a strong alternative worth comparing directly against the top pick. Triangle design ensure stability and load capacity, would meet the various daily load-bearing needs. With water proof surface and anti-dust design, this corner computer desk is easy to clean.\n\nAgainst 47\" Corner Desk with Drawers, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Keyboard tray & storage shelves",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jLqE8+3jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCCHH9CH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCCHH9CH",
     "description": "VENNQD Corner Desk with 6 Fabric Drawers Shelves for Small Space Computer Desk is a strong alternative worth comparing directly against the top pick. This corner computer desk comes with 90 degrees triangle design to make use of small space, providing ample space for writing, working, makeup and other activities. Charging station and LED lights equipped with 2 ac outlets, 2 USB ports, this computer desk with shelves can easily charge your phones, gaming gear, printer and other office devices, avoiding cluttered wires.\n\nAgainst 47\" Corner Desk with Drawers, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Corner computer desk comes with 90 degrees triangle design to make use of small space",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vJfToWlLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGX4JQW3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGX4JQW3",
     "description": "OffiGo 55\" Reversible L Shaped Electric Standing Desk is the top-tier pick in this comparison. 2\", making it easy to switch between sitting and standing throughout the day. Designed as a corner standing desk, the l shaped desktop combines a main tabletop and extended side board to support multiple monitors, laptops, and office essentials.\n\nSet next to 47\" Corner Desk with Drawers, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Smooth electric height adjustment & memory control",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51OZZ4FvyaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3VGPYD1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3VGPYD1",
     "description": "SEDETA L Shaped Computer Desk is a strong alternative worth comparing directly against the top pick. L shaped desk comes with power outlet, LED lights, keyboard tray, headphone hook, storage bag, top hutch and pegboard, extra long desk that can hold 3 monitors, 2 storage shelves and cpu stand. 5 inch long office desk: l shaped desk is well suited to tucking into a corner, it can hold your computer, monitor, keyboard, files, books or cpu stand for home office.\n\n47\" Corner Desk with Drawers lands in a similar spot overall, but the deciding factor between the two is the table on the frame is made from fsc-certified wood.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "What you get",

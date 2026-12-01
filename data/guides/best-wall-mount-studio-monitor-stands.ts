@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418MrIRwY8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS5V8Y28?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS5V8Y28",
     "description": "XINLEI 2PC Speaker Wall Mount Bookshelf Speaker Stand Surrounding Sound Bracket is the top pick in this comparison. 02” and weighting under 55lbs. 5°and swivel 360° to find ideal sound conditions and ensure an optimal listening experience.\n\nHeld up against Speaker Wall Mounts Pair with IK iLoud MMPro&MTM MKII Studio Monitor Mounts, both cover the basics equally well, what actually separates them is there are anti-slip eva pad on the side clamp to ensure the safety and steady.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "2 pack speaker wall mount fits",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/313FZTgRKbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYNGZ6WF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYNGZ6WF",
     "description": "Speaker Wall Mounts Pair with IK iLoud MMPro&MTM MKII Studio Monitor Mounts is a strong alternative worth comparing directly against the top pick. Designed for ik iloud micro monitor pro & mtm mkii studio monitor wall mount, this speaker wall mount features a 3/8\"-16 threaded connection for a firm and stable speaker installation. Adjustable tilt & swivel control: the bracket for ik iloud mmpro mounts can fine-tune your speaker angle with ±10° tilt and ±90° swivel adjustment.\n\nWeighing this against XINLEI 2PC Speaker Wall Mount Bookshelf Speaker Stand Surrounding Sound Bracket, the speaker wall mount for ik iloud mtm mkii mounts built with a reinforced metal frame and sturdy wall plate, this speaker wall bracket for ik iloud mmpro mounts helps reduce wobble, shifting, and vibration during use ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "Custom fit",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319bwK0ll-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BCUM766?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BCUM766",
     "description": "WALI TV Wall Mount Full Motion for 13-32 inch Monitor (1330LM) is the most affordable pick here that still clears the capability floor for this category. The wali full motion tv wall mount for most 13 to 32 inches flat panel screen display up to 33lbs, with mounting holes 75x75mm to 100x100mm. Flexible positioning for optimal comfort: our articulating monitor wall mount features ±15° tilt, 180° swivel, and 360° rotation, providing enhanced viewing flexibility.\n\nHeld up against XINLEI 2PC Speaker Wall Mount Bookshelf Speaker Stand Surrounding Sound Bracket, both cover the basics equally well, what actually separates them is this vesa wall mount allows your tv to extend 15 inches from the wall and retract to just 2 inches, providing a space-saving solution that keeps your living room or office neat and clutter-free.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "Wide compatibility",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41P+VhDyViL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00BMUE37I?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00BMUE37I",
     "description": "Gator Frameworks Adjustable Studio Speaker Wall Mount is the priciest pick in this lineup. Securely mounts speakers to walls with customizable positioning. Allows precise speaker placement for optimal sound projection.\n\nAdjustable base ensures a tight and stable fit, which is the main thing that distinguishes this pick from XINLEI 2PC Speaker Wall Mount Bookshelf Speaker Stand Surrounding Sound Bracket.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "Adjustable wall mount design",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41et1DsZtCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D8WVVK7P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D8WVVK7P",
     "description": "Griffin Wall Mount Brackets for PA Speakers (All-SteelPRO Edition) 4-Pack, is a strong alternative worth comparing directly against the top pick. Tripod stands takes precious floor space. Our premium wall mount pa speaker brackets are a valuable asset for every kind of on and off-stage performance.\n\nAgainst XINLEI 2PC Speaker Wall Mount Bookshelf Speaker Stand Surrounding Sound Bracket, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "Tripod stands takes precious floor space",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310wr1ZwddL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW42YXLK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW42YXLK",
     "description": "MonTEK Single Monitor Wall Mount is a strong alternative worth comparing directly against the top pick. Montek monitor wall mount fits 17 19 20 22 23 24 27 30 32 inch computer screens. The single monitor arm is constructed from high-quality steel and aluminum for durability.\n\nSide by side with XINLEI 2PC Speaker Wall Mount Bookshelf Speaker Stand Surrounding Sound Bracket, the real difference worth noting is enjoy unmatched flexibility with +90° to -90° tilt, 180° swivel, 360° screen rotation.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "Universal compatibility",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/417tOLftQjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3PPT16R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3PPT16R",
     "description": "Vondynote Studio Monitor Stands Desk Clamp Speaker Stands Against The Wall is a strong alternative worth comparing directly against the top pick. Two types of installations are allowed. 5 cm² of surface to clamp on your desktop, saving even more desk space.\n\nLocking cam and security pin ensure the height of the studio monitor speakers, a detail worth checking closely before choosing between this and XINLEI 2PC Speaker Wall Mount Bookshelf Speaker Stand Surrounding Sound Bracket.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Height range and base footprint vary by model, so measure your desk and monitor before assuming any stand fits.",
     "specs": [
       "Solution to place against the wall",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318pa8b-gOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVL8Q5CR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVL8Q5CR",
     "description": "9\" Base Floor Speaker Stands is a strong alternative worth comparing directly against the top pick. The 9x9 inch top plate provides ample support for a wide range of speakers. 3\" triangular base ensures balanced weight distribution and a secure foundation for all your speakers, supporting up to 88 lbs/40 kg.\n\nOur stands include dual-purpose feet with interchangeable rubber pads and metal nails, a detail worth checking closely before choosing between this and XINLEI 2PC Speaker Wall Mount Bookshelf Speaker Stand Surrounding Sound Bracket.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Isolation quality varies between models, some include isolating feet built in while others need separate pads.",
     "specs": [
       "9x9 inch top plate provides ample support",

@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ba4+qL6WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6ZZDLRV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6ZZDLRV",
     "description": "This 13 inch tablet combines the largest usable screen in this comparison with a built-in rechargeable battery rated for up to 9 months of use per charge, eliminating the ongoing coin-cell replacement cost that comes with most other picks in this price range.\n\nIts magnetic back lets it mount directly to a fridge, a genuine step up from the sub-$10 magnetic tablets covered in our under $10 guide, now on a substantially larger screen, and the child-safe ABS body seals the battery inside so young hands can't access it.\n\nBest for buyers who want the largest screen in this price range combined with a rechargeable battery and magnetic fridge mounting.",
     "specs": [
       "13\" LCD screen, rechargeable battery, up to 9 months per charge",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZNAmePofL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSJR76VW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSJR76VW",
     "description": "At 16 inches, this is the largest single screen in this entire comparison, providing 50% more drawing space than a standard 10 inch tablet according to the listing, while staying nearly $2 cheaper than the smaller magnetic pick above.\n\nIts anti-erase lock switch on the back protects saved content from accidental deletion, and the durable ABS plastic construction is specifically marketed as drop-resistant, a genuine consideration for a tablet this large that could be more prone to accidental drops than a compact pocket model.\n\nBest for buyers who want the single largest screen available in this price range and don't need magnetic mounting.",
     "specs": [
       "16\" LCD screen, 50% more space than standard 10\" tablets",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EZ5Yp6yYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBPV4491?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBPV4491",
     "description": "5 inches, this is the smallest and lightest tablet in this comparison, specifically designed to slip into a pocket for road trips, waiting rooms, or anywhere carrying a larger tablet isn't practical.\n\nIts battery is rated for a 12-month lifespan across 100,000 writes and erases, and the listing explicitly notes the display works best in bright rooms or outdoors since ambient light enhances the LCD's visibility, a detail worth knowing before assuming it works equally well everywhere.\n\nBest for buyers who specifically want the smallest, most pocketable tablet in this comparison for travel or on-the-go use.",
     "specs": [
       "6.5\" LCD screen, 2.65 oz weight",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mpui1TIKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7FQPTY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7FQPTY3",
     "description": "25 inch 2-pack, effectively a free upgrade in screen size for buyers shopping in this comparison.\n\nLike the other TIQUS picks, it includes a lock button to protect written content and works with either the included stylus or a bare finger, giving you two full-size tablets for less than the single larger picks above.\n\nBest for buyers who want two full-size 10 inch tablets for less than the price of a single larger unit in this comparison.",
     "specs": [
       "10\" LCD screen, 2-pack included",

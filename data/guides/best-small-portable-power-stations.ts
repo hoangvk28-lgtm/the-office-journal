@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51RqhJSR3sL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQT5G1ZR",
     "description": "54 lbs, this is pocketable with an ergonomic soft handle. 6Wh LiFePO4 (not NCM) battery include 2 AC sockets (100W), dual USB-C (45W/15W), dual USB-A (18W/15W), and DC5521 ports, with a clear LED display showing status.\n\n5 hours, with AC and DC charging simultaneously supported. Fanless, silent operation with an accidental-touch-proof long-press activation design suits sleeping, working, or camping, backed by a documented 3500+ cycle LiFePO4 battery with 12 layers of BMS safety protection.",
     "specs": [
       "89.6Wh, 100W (200W peak), 2.54 lbs",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416bxqLh9PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFZJFBYH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFZJFBYH",
     "description": "5 lbs and packs 7 ports up to 100W, including dual USB-C fast charging (65W/100W in/out and 30W), dual USB-A, DC5521, and dual 100W AC outlets (200W peak) for camping appliances.\n\n6Wh LiFePO4 batteries, this documents 6x the lifespan of traditional Li-polymer power banks, backed by 12-layer BMS safety monitoring voltage, current, and temperature. A fanless, zero-noise design keeps focus on work, and the AC output automatically shuts off below 9% battery to protect long-term battery health, a thoughtful safety detail.",
     "specs": [
       "89.6Wh, 100W (200W surge), 2.5 lbs",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51EYmeAgokL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPL49B23?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPL49B23",
     "description": "This 111Wh (30,000mAh) station documents specific real-world runtimes: 6+ phone charges, 3+ tablet charges, about 2 hours running a 40W CPAP, and about 10+ hours for a small fan, concrete numbers rather than vague claims. The included 21W foldable panel reaches full charge outdoors in 6-7 hours with a genuine 23% conversion efficiency and 10 different DC connector sizes for wide compatibility.\n\n92 lbs) are backpack-portable. A 3-level LED flashlight and a separate 2-level light panel both include SOS mode, and an AC charger reaches full charge in about 6 hours, positioning this specifically for hiking, off-grid, and power-outage emergency kits.",
     "specs": [
       "111Wh, includes 21W solar panel (23% eff.)",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41H27zmeiLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8HMDRYZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8HMDRYZ",
     "description": "A 110V AC inverter supports most household AC needs excluding heating appliances over 270W, and pass-through charging is documented as supported.\n\nTwo LED flashlights, one on top with two brightness levels and one on the side with three modes including SOS, add genuine emergency utility. Three recharge methods (wall outlet in 7 hours, car adapter in 9 hours, or an optional solar panel) give real flexibility for a station this compact.",
     "specs": [
       "148Wh, 200W (270W max), 3.3 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-Ey75o-WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082TMBYR6",
     "description": "5 lbs, this is documented 17% lighter than the industry average for its class, with an integrated handle built for long hikes. Six devices connect at once across 2 AC outlets, a 100W USB-C PD port, 2 USB-A ports, and a 120W car port, with 300W rated output and 600W peak surge.\n\nPremium LiFePO4 chemistry delivers over 4000 charge cycles before dropping to 70% capacity, a documented 11-plus year service life. 5 hours, flexible for different outdoor setups.",
     "specs": [
       "292Wh, 300W (600W surge), 7.5 lbs",

@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31fbr5QGnDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL",
     "description": "KTRIO Large Gaming Mouse Pad Desk Mat for Gamer is the top pick in this comparison. 8 inch extended size for keyboard and mouse: this x-large mouse pad provides ample space for a gaming mouse, full-size mechanical keyboard, and desk accessories, creating a clean and organized setup. Highly durable design with anti-fray stitched edges: reinforced stitching along the edges prevents fraying and peeling over time.\n\nHeld up against YSAGi Leather Desk Protector, both cover the basics equally well, what actually separates them is spill-resistant coating causes liquids to bead up for easy cleanup with a damp cloth.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "31.5 X 11.8 inch extended size for keyboard",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41oQvh4OHlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTSL48B",
     "description": "YSAGi Leather Desk Protector is a strong alternative worth comparing directly against the top pick. Durable PU leather material adapted, which can protect your desk from scratches, stains, spills, heat and scuffs. With our large desk pad, say goodbye to small extra mouse pad.\n\nWeighing this against KTRIO Large Gaming Mouse Pad Desk Mat for Gamer, waterproof leather desk pad ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Desk protector",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ov79xUaFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08DS7FM9K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08DS7FM9K",
     "description": "Large Gaming Mouse Pad is a strong alternative worth comparing directly against the top pick. Desk pad is large enough to have a mouse, gaming keyboard and other desk items, while maintaining protecting your desk all the time. With comfortable lycra surface and breathable material to the pads.\n\nAgainst KTRIO Large Gaming Mouse Pad Desk Mat for Gamer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Tednetgo extended large mouse pad for desk size",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ioPF4QeYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01L731DSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01L731DSQ",
     "description": "Cmhoo XXL Professional Large Mouse Pad & Computer Game Mouse Mat is a strong alternative worth comparing directly against the top pick. Large, smooth surface area allow better mouse movement. 12inches, 900mm x 400mm x 3mm) makes it provide larger area fits both for keyboard and mouse.\n\nIt is long-lasting anti-fray rugged stitching surrounds mouse pad to increase durability, a detail worth checking closely before choosing between this and KTRIO Large Gaming Mouse Pad Desk Mat for Gamer.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Large, smooth surface area allow better mouse movement",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51I227J7+pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DXTRTSQ2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DXTRTSQ2",
     "description": "7in, Deep Green is the priciest pick in this lineup. Echoing the refined artistry of william morris’ aesthetics, this desk mat transforms any workspace into a curated haven of retro elegance. The maximalist big keyboard mat with comfortable lycra surface and material to the pads.\n\nWeighing this against KTRIO Large Gaming Mouse Pad Desk Mat for Gamer, it's flexible enough to be rolled up for easy transport ends up being the detail that matters most for most buyers.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Enchanting vintage floral design",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51aeR+M7uyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCFZHSBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCFZHSBQ",
     "description": "Mouse Pad Gaming is a strong alternative worth comparing directly against the top pick. The keyboard pad adopts advanced printing technology, the beautiful and vivid pattern is clearly printed on the gaming mousepad, even after many times of washing can keep the pattern clear and bright.\n\nKTRIO Large Gaming Mouse Pad Desk Mat for Gamer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Comfortable and durable",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/411bezC-CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086BLQZ5L",
     "description": "Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse is a strong alternative worth comparing directly against the top pick. Made of durable PU leather material, which protects your desk from scratches, stains, spills, heat and scuffs. 7 inch size is large enough to accommodate your laptop, mouse and keyboard.\n\nWe are dedicated to providing our customers with high quality products and superior service, a detail worth checking closely before choosing between this and KTRIO Large Gaming Mouse Pad Desk Mat for Gamer.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Protect your desk",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31x8mtQH+qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKMFL9CC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKMFL9CC",
     "description": "7\" Waterproof Fabric Desk Pad Large Mouse Pad Office Game is the most affordable pick here that still clears the capability floor for this category. 7 inches, providing ample space to hold your keyboard, mouse, phone, coffee mug, and notebook all on one smooth surface. The fabric top is engineered with a smooth yet non-slippery texture, allowing your mouse to glide across with minimal resistance and reducing wrist fatigue during long gaming sessions or workdays.\n\nThe bottom layer is made of natural rubber, which grips your desk surface firmly to prevent sliding, which is the main thing that distinguishes this pick from KTRIO Large Gaming Mouse Pad Desk Mat for Gamer.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Full desk coverage, not just a mouse pad",

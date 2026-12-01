@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/410AHQcKwvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3VSQFBG",
     "description": "A genuine 10 inch screen with a PU protective cover, marketed for adult home and business office use with a plain black finish.\n\nGenuine 10 inch writing surface. On price, it's actually priced above LCD Writing Tablet for Kids, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "10 inch LCD screen",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41mTH8qAiWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Q31TB9D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Q31TB9D",
     "description": "A colorful 10 inch drawing board marketed as a learning toy, using the same core LCD writing technology as the plainer adult versions at a lower price.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "10 inch colorful screen",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51v6gCd9QrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083BCTLP5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083BCTLP5",
     "description": "Specifically marketed for the 3 to 8 age range as an educational gift, with a genuine 10 inch drawing surface for kids to sketch or scribble on.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "10 inch screen",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51oJxvDqwyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B085NDX8Y2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B085NDX8Y2",
     "description": "Marketed specifically as a mess-free travel toy for airplanes and road trips, with a genuine 10 inch screen that avoids the crayons and markers of traditional coloring books.\n\nThe real tradeoff against that pick: Higher price than similar 10 inch kids' options.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "10 inch screen",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41N90PNPrWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0894PRC26",
     "description": "A memory lock button adds protection against accidental erasing, a useful feature not present on all 10 inch options, at a very low price point.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "10 inch screen",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41qArjcM5UL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082KFTF41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082KFTF41",
     "description": "A colorful 10 inch educational drawing pad marketed specifically for young children starting around age 3, with an emphasis on learning and creative play.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "10 inch colorful screen",

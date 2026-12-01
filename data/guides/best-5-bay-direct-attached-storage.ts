@@ -112,7 +112,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OiiopY9QL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y4F5SCK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y4F5SCK",
     "description": "5-inch bays over a 10Gbps USB-C connection, with a rear USB-C port for daisy-chaining a second dock.\n\nA 120mm PWM temperature-controlled fan only ramps up as drives warm, keeping it quieter during light use while protecting drives during heavy transfers. Like the 4-bay model, it's JBOD-only DAS, not RAID and not a NAS, with a 1-year warranty extendable to 2 years.",
     "specs": [
       "5x 3.5in bays, 10Gbps USB-C",
@@ -139,7 +139,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rmuqxnscL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y3WDHLD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y3WDHLD",
     "description": "5-inch SATA bays gets a stable, independent connection up to 80TB total (4x20TB) over a single 10Gbps USB-C port.\n\nDrives ship empty and mount individually, JBOD-style, not hardware RAID. Tool-free trays, a locking key, a Kensington slot, and a 92mm active-cooling fan round out a build meant for 24/7 desk use, backed by a 1-year warranty extendable to 2 years.",
     "specs": [
       "4x 3.5in bays, 10Gbps USB-C",
@@ -166,7 +166,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kD7ZF4zgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0734G79FW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0734G79FW",
     "description": "0 Type-B connection at up to 5Gbps.\n\nA 60mm double-ball-bearing fan plus honeycomb rear venting handles cooling, and multi-layer protection (over-voltage, over-current, overheat, short-circuit) guards the drives. ORICO notes that on Linux, multi-bay enclosures like this one can only read one drive at a time, a real platform limitation worth knowing before a Linux-based NAS-replacement plan.",
     "specs": [
       "5-bay, 2.5/3.5in, up to 110TB total",
@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kD7ZF4zgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07VMK6ND7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07VMK6ND7",
     "description": "1 Gen 1 Type-C interface, still capped at 5Gbps but with the newer connector shape.\n\nThe same 60mm cooling fan, honeycomb venting, and multi-layer electrical protection carry over, and ORICO again notes the same Linux one-drive-at-a-time limitation across its multi-bay enclosure line.",
     "specs": [
       "5-bay, 2.5/3.5in, up to 110TB total",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41agniKNNuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH16Z53L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH16Z53L",
     "description": "A 12V/10A power supply, notably higher-current than ORICO's other 5-bay models, supports simultaneous read/write across all 5 drives at up to 5Gbps (260MB/s real-world), with an 80mm quiet fan for cooling and extended device longevity.",
     "specs": [
       "5-bay, push-to-open design, up to 110TB",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51QZ11oOYXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDX8PVH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDX8PVH7",
     "description": "0 transfer speed and a built-in 150W power supply for stable multi-disk operation.\n\nAn 80mm silent cooling fan with front and rear vents handles the added thermal load of a fifth drive, and the same bracket-free, independently-locked tray design carries over from ORICO's smaller RAID enclosures.",
     "specs": [
       "5-bay RAID, 8 modes, up to 110TB",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vXSYxonbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXY8C9JR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXY8C9JR",
     "description": "This ORICO 5-bay RAID station uses hardware switches (not software) to configure RAID 0, 1, 3, 5, 10, JBOD, Clone, or Clear across up to 110TB total capacity (22TB per drive), targeting large backup projects, video editing, and media libraries.\n\nThe built-in 150W power supply keeps voltage stable across 5 simultaneously-running mechanical drives without a bulky external adapter, and a rugged aluminum alloy shell with an 80mm silent fan plus honeycomb venting is engineered for 24/7 long-term operation.",
     "specs": [
       "5-bay RAID, hardware switches, up to 110TB",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wHCBQoDhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F4QJZL6X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F4QJZL6X",
     "description": "0 interface matched to SATA 6Gbps drives.\n\nA built-in 150W power supply avoids a bulky external adapter even with 4 high-consumption mechanical drives running simultaneously, and an 80mm silent cooling fan with front/rear vents handles sustained heat load. A tray-less design with an independent safety lock secures drives against accidental ejection.",
     "specs": [
       "4-bay RAID, 8 modes, up to 88TB",

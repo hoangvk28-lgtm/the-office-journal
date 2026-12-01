@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "78",
     "imageUrl": "https://m.media-amazon.com/images/I/41gKt63zFUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B57QJ8QC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B57QJ8QC",
     "description": "Ready for handout on day one matters most for a classroom: this ships 95% assembled, attach the wheels, cord wrap, and handle, and there's no setup delay eating into your first day of instruction. Front and back doors lock independently, useful if a teacher needs quick access during class but wants the cart secured overnight.\n\nThe American-style ventilated steel frame is built for the reality of 20 devices charging simultaneously through a school day, preventing the heat buildup a sealed cabinet would trap.",
     "specs": [
       "95% pre-assembled, ready for day-one handout",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "78",
     "imageUrl": "https://m.media-amazon.com/images/I/41e3qY1K4jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8QRFCGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8QRFCGV",
     "description": "Same 95%-assembled promise as its 20-device sibling, so a classroom with a slightly smaller roster isn't paying the same setup-time cost for two unused bays.\n\nBoth doors lock independently with surge and ground protection built in, and zig-zag cable dividers paired with a star-pattern ventilated panel manage heat and cord tangling across the school day. Choosing between this and the 20-device version really comes down to matching your actual class roster rather than defaulting to the larger size.\n\nRuns 18 devices off a single wall outlet. Both are worth keeping in mind before deciding.",
     "specs": [
       "18-device capacity, single wall outlet draw",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41xwCoGaZ0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HBX6FTT8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HBX6FTT8",
     "description": "Built-in UL-listed power strips are a real safety checkbox even at this budget price, and the open design here is specifically engineered for quick grab-and-return during a class period, no door or key step slowing down a room of students switching tasks. 3-inch non-marring casters and a comfortable side handle make repositioning between periods effortless.\n\nRemovable plastic dividers reposition freely to accommodate larger laptops, tablets, and Chromebooks, and soft padded shelves protect the fleet against scratches and impact damage over a school year of daily handling. Built-in rear cable clips keep cords organized despite the open layout, though no review history yet means this is a lower-confidence budget pick.",
     "specs": [
       "16-bay capacity, UL-listed power strips",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/41dtuWkM1hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FXLZXVCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FXLZXVCT",
     "description": "6 inches, and built-in surge protection shields the fleet from power fluctuations, a real consideration in an older school building's wiring. The ventilated panel manages heat across simultaneous charging, but the lockable design is what actually earns this pick's spot: it's the only 16-device cart here with a confirmed lock and key, relevant when the cart sits unattended between periods or overnight in a shared hallway.\n\nAn integrated power strip and cable management system mean plug-and-play setup with no tangling, and two locking casters keep it stable once positioned even fully loaded.\n\nBuilt-in surge protection for inconsistent school building wiring.",
     "specs": [
       "16-device capacity, up to 15.6\" screens",
@@ -292,7 +292,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "11",
     "imageUrl": "https://m.media-amazon.com/images/I/41H0UWGgsDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FZ7K2PVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FZ7K2PVL",
     "description": "For a classroom sharing one cart between two sections or handling an oversized roster, the open-back design here matters: it allows superior airflow across 30 simultaneously charging devices and specifically prevents bulky charging cables from blocking the rear door, a real annoyance on sealed designs mid-period. That same open back speeds up any future maintenance too.\n\nA built-in circuit breaker plus grounding protection covers safe unsupervised charging between class periods or overnight, and it ships flat-packed for compact storage before assembly. Two of four casters lock to keep it stationary during the actual charging window, even fully loaded with 30 devices.",
     "specs": [
       "30-device capacity, 14\" screens, open-back cooling design",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "9",
     "imageUrl": "https://m.media-amazon.com/images/I/41eKX9IVyVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCYJL44Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCYJL44Z",
     "description": "Front and rear locks each ship with 2 keys, useful for a teacher and a shared IT admin needing independent access without passing one key back and forth.\n\nBoth doors are fully removable, not just openable, for full access during wire management, and a detachable zig-zag cable frame plus dedicated wire holder handle 30 cords without turning into a tangle. Numbers printed on the front of each bay make daily return meaningfully faster during a class transition, the lowest price of any 30-device cart in this comparison.\n\nNumbered bays speed up daily device return during class transitions.",
     "specs": [
       "30-device capacity, up to 14\", 1.5\" thick, mixed-fleet rated",
@@ -342,7 +342,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "12",
     "imageUrl": "https://m.media-amazon.com/images/I/41TgPDM2lGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08PSJ5K6M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08PSJ5K6M",
     "description": "This actually charges 32 devices across two padded inside shelves, with a separate top shelf just for cables and adapters, keeping the charging bays themselves free of clutter for a busy classroom. UL-approved power strips inside cover a safety checkbox many schools specifically require during procurement.\n\nRubber-coated dividers and soft shelf padding protect devices against scratches from daily student handling, and non-marring 4-inch casters plus a comfortable side handle make repositioning between rooms easy. 5\" for up to 14-inch laptops, worth comparing directly against the POCHAR picks before settling on one for a larger roster.\n\nThe standout detail is that another confirmed 30+ bay option with UL-approved power strips for comparison. Balancing that out, lowest rating in this comparison.",
     "specs": [
       "32-device capacity across 2 shelves + separate cable shelf",
@@ -366,7 +366,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0",
     "reviews": "3",
     "imageUrl": "https://m.media-amazon.com/images/I/414IVCsREhL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GM4PVW9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GM4PVW9H",
     "description": "6 inches, with integrated power strips carrying both surge and ground fault protection for daily classroom use. Zig-zag cable routing slots plus 32 individual cable organizers keep cord clutter manageable at this scale.\n\nFour full-swivel wheels including two locking casters ease transport between rooms, and the open rack design allows quick visibility and access during device distribution, useful when handing out devices to 32 students quickly.\n\nOpen rack design speeds up distribution to a large roster.",
     "specs": [
       "32-device capacity, up to 15.6\" screens",

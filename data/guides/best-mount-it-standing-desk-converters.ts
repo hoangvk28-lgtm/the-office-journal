@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "381",
     "imageUrl": "https://m.media-amazon.com/images/I/41rhOnTY0jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0765BQ7RN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0765BQ7RN",
     "description": "'s current converter lineup, with a solid rating for a compact design.\n\nStanding Desk Converter Dual Monitor for one main reason. On price, it comes in below Mount-It! Standing Desk Converter Dual Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Current price not confirmed, verify on listing.",
     "specs": [
       "Compact design, gas-spring lift"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "480",
     "imageUrl": "https://m.media-amazon.com/images/I/41rhOnTY0jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0728H2YP5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0728H2YP5",
     "description": "Standing Desk Converter in this ranking, pricing between it and Mount-It! Standing Desk Converter isn't directly comparable here.\n\nOn the other side, Requires VESA-compatible monitors.",
     "specs": [
       "Integrated dual monitor mounts included"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "330",
     "imageUrl": "https://m.media-amazon.com/images/I/41CL16+db2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0747WDDMC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0747WDDMC",
     "description": "'s current lineup, a standard 32 by 22 inch gas-spring platform.\n\nStanding Desk Converter Dual Monitor, it's priced lower than Mount-It! Standing Desk Converter Dual Monitor.",
     "specs": [
       "32 x 22 inch platform, gas-spring lift"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "224",
     "imageUrl": "https://m.media-amazon.com/images/I/41e-fWH+dQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0747733JH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0747733JH",
     "description": "'s current lineup though still a reasonable score.\n\nStanding Desk Converter 32 x 22, it costs more than Mount-It! Standing Desk Converter 32 x 22.",
     "specs": [
       "Compact platform, gas-spring lift"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "282",
     "imageUrl": "https://m.media-amazon.com/images/I/41EwRQZYUsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKGL1M7P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKGL1M7P",
     "description": "'s current lineup, a 30 inch compact tabletop design with a solid rating.\n\nCompact Standing Desk Riser in this ranking, it's priced lower than Mount-It!\n\nOn the other side, Smaller platform than the standard-size options.",
     "specs": [
       "30 inch platform, gas-spring lift"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "63",
     "imageUrl": "https://m.media-amazon.com/images/I/31jvlJZc1RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GLCF1JM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GLCF1JM",
     "description": "Model built for three monitors with electric lift, at the highest price in this comparison.\n\nHeight Adjustable Standing Desk Converter, it costs more than Mount-It! Height Adjustable Standing Desk Converter. Model built for three monitors with electric lift.\n\nModel built for three monitors with electric lift. On the other side, Highest price.",
     "specs": [
       "Triple monitor mounts, electric lift"

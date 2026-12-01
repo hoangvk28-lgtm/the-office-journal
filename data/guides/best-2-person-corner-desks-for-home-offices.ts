@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41BNB1bbm1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDBWJP5N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDBWJP5N",
     "description": "AODK 66\" L Shaped Computer Desk is our overall pick in this lineup. With reversible design, this computer desk can be installed as 66\"x66\" l shaped desk or 113\" two person long desk, fit left/right corner or any side of your home. This l shaped desk comes with a built-in power outlet, provides 3 ac outlets and 2 USB ports, now you can charge multiple devices easily and safely.\n\nSet next to SEDETA L Shaped Gaming Desk with Storage Shelves, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "L shape desk & long desk",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51iuEeJYkrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRR96RHL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRR96RHL",
     "description": "SEDETA L Shaped Gaming Desk with Storage Shelves is a strong alternative worth comparing directly against the top pick. This l shaped gaming desk has a spacious desktop. 5 straight-row computer gaming desk.\n\nL shaped computer desk with 7 open shelves, 3 fabric drawers, 1 pegboard and 1 cpu stand, a detail worth checking closely before choosing between this and AODK 66\" L Shaped Computer Desk.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Large desktop",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51AT995Vi9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSRVCSGC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSRVCSGC",
     "description": "SEDETA L Shaped Computer Desk with 6 Drawer is a strong alternative worth comparing directly against the top pick. This computer desk has a spacious desktop. Coming with a fabric file drawer, fabric drawers, printer cabinet with powerful storage space.\n\nAgainst AODK 66\" L Shaped Computer Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Ideal space",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CU7VSGiqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G92L8QVC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G92L8QVC",
     "description": "SEDETA Reversible Farmhouse L Shaped Office Desk with 6 Drawer is a strong alternative worth comparing directly against the top pick. Embrace cozy vibes with this farmhouse corner desk! This l-shaped desk with storage includes 6 fabric drawers, plus one oversized file drawer that holds letter/a4/legal folders!\n\n, a detail worth checking closely before choosing between this and AODK 66\" L Shaped Computer Desk.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Embrace cozy vibes with this farmhouse corner desk",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51u6vDhSmVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H93WWDQV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H93WWDQV",
     "description": "2\" 2 Person Desk with 6 Drawers & Storage Shelves is the top-tier pick in this comparison. 3\", giving each user their own spacious territory. This computer desk with drawers boasts 6 wood drawers, including 2 file drawers that handle letter, legal, and a4 files, all three sizes under one lid.\n\nAODK 66\" L Shaped Computer Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "2 person desk spans a generous 110.2\" x 43.3\"",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PNTa55d1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4XW9167?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4XW9167",
     "description": "Furologee 66” L Shaped Desk with Power Outlet is a strong alternative worth comparing directly against the top pick. Equipped with 3 power outlets and 2 USB charging ports for your electronic devices, the home office desks makes it easy and convenient to charge your smartphone, gaming device or bluetooth device. 2 Movable monitor stands: the office desk features 2 movable monitor stands to meet your need to place 2 monitors in any position.\n\nThere are two storage shelves on the right side of the work desk, which is the main thing that distinguishes this pick from AODK 66\" L Shaped Computer Desk.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Desk with charging station",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51nveIlOC9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FPBJ63C5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPBJ63C5",
     "description": "SEDETA L Shaped Gaming Desk with 4 Drawers is a strong alternative worth comparing directly against the top pick. The l-shaped computer desk can be installed as a two person desk as needed. Two long monitor stands can easily accommodate four monitors, meeting your efficient work needs.\n\nHeld up against AODK 66\" L Shaped Computer Desk, both cover the basics equally well, what actually separates them is constructed with a robust metal frame and high-quality engineered wood to ensure long-term use.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A corner desk's footprint eats into two walls at once, so add roughly 30 inches of depth behind it for your chair to recline and your knees to clear before assuming it fits.",
     "specs": [
       "Spacious desktop & reversible design",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51-qHjNov7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6ML54T6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6ML54T6",
     "description": "SEDETA Reversible Farmhouse L Shaped Computer Desk with Drawers is a strong alternative worth comparing directly against the top pick. Embrace cozy vibes with this farmhouse corner desk! This reversible l-shaped desk offers 4 layout modes!\n\nThe gap between this and AODK 66\" L Shaped Computer Desk isn't in the essentials, it shows up in stay powered and productive!.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Because a corner desk anchors to two walls, it can't be repositioned as freely as a straight desk if your room layout changes later, so confirm the corner placement is permanent before committing.",
     "specs": [
       "Embrace cozy vibes with this farmhouse corner desk",

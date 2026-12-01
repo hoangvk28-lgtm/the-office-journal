@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gcRu99BGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFTF6RJQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFTF6RJQ",
     "description": "LIUGX Carbon Fiber Badge Holder is the strongest all-around choice here. No-clip version - this is the lightweight no-clip version of badge holder for everyday use. Carbon fiber back cover - the innovative addition of carbon fiber material on the back makes the id badge holder more sturdy and cool.\n\n100 Pack Retractable Badge Reel Clips with 100 Pack Vertical ID Card Holders covers similar ground, though 6 Cards slot - the patented internal metal spring system can securely hold 1-6 standard size cards is what tips the choice one way or the other.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "No-clip version - this is the lightweight no-clip version of badge holder for everyday use",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5147lQbEJyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09N3HM58T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09N3HM58T",
     "description": "100 Pack Retractable Badge Reel Clips with 100 Pack Vertical ID Card Holders is the premium option here, positioned above the rest on price. Great value of id holder and badge reel set: include 100 pieces retractable badge holders and 100 pieces id card holders, enough for your daily use. Durable premium PVC material, wear-resistant and corrosion-resistant.\n\nSet next to LIUGX Carbon Fiber Badge Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Great value of id holder and badge reel set",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QJEbqprNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7PMF6TM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7PMF6TM",
     "description": "Ymapinc Retractable ID Badges Holder with Lanyard is a low-cost pick that doesn't skip the essentials. Made from ABS and polyester, the black id badge holder with retractable clip ensures long-lasting use. 62 inches, allowing easy access for scanning.\n\nLIUGX Carbon Fiber Badge Holder lands in a similar spot overall, but the deciding factor between the two is the teacher lanyard with id holder is crafted from soft polyester, ensuring comfort for daily use.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Durable design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51r3X44nn+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HQ33D1P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HQ33D1P",
     "description": "Teskyer Leather ID Badge Holder with Lanyard is a strong alternative worth comparing directly against the top pick. Upgrade your everyday carry with a premium leather badge holder featuring a clear front id window and a convenient rear card pocket. Soft woven nylon lanyard for id badges provides comfortable all-day wear, while the detachable buckle lets you quickly remove your badge without taking off the lanyard.\n\nLIUGX Carbon Fiber Badge Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Professional leather badge holder for everyday use",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51F30M974JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJGTB1DD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJGTB1DD",
     "description": "3 Set Heavy Duty Badge Holder with Retractable Reel, ID Badge Holder Key Card is a strong alternative worth comparing directly against the top pick. The retractable badge reel is made of ultra-high molecular weight polyethylene fiber thread, 5 times stronger than ordinary badge reel nylon thread, you can extend it up to 30 inches (75 cm).\n\nSet next to LIUGX Carbon Fiber Badge Holder, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Beautifully designed badge holder",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316apsiTKLS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00QKSGB68?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00QKSGB68",
     "description": "5 Pack - Heavy Duty Badge Holder Horizontal with Resealable Zip Top - Clear is a strong alternative worth comparing directly against the top pick. Resealable - reliable red stripe zip seal to keep dirt, dust, grime, food crumbs, sweat, dirty hands, germs and humidity out - easier to wipe down outer plastic cover for keeping a clean environment.\n\nLIUGX Carbon Fiber Badge Holder is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Designed to hold multiple (up to 3 cards) standard",

@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xppXgfTmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY1NVQ6T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY1NVQ6T",
     "description": "UGREEN's 6-port switch delivers 4 PoE+ ports at up to 30W each with a 60W total budget and 2 Gigabit uplinks, sharing the same intelligent priority-order power cutoff and one-touch mode switching as UGREEN's larger 10-port model.\n\nExtend mode stretches PoE up to 820 feet for security deployments, and the plug-and-play design automatically detects whether a connected device supports PoE before supplying power.",
     "specs": [
       "4x PoE+ @60W total + 2 uplinks",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aol4eJAbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DS4KC7Y3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DS4KC7Y3",
     "description": "5G workstations or access points on the same box.\n\nA durable metal case with 6KV lightning protection and a fanless design keeps it quiet, while double-sided cooling holes handle the heat from running multiple high-speed ports simultaneously.",
     "specs": [
       "2x10G + 4x2.5G ports, 60Gbps capacity",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31WBkBB448L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PJ7XZ7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PJ7XZ7X",
     "description": "The GS305E adds NETGEAR's Easy Smart Managed layer to the standard 5-port Gigabit form factor, offering VLAN configuration, QoS traffic prioritization, port monitoring, and basic network security tools through an intuitive software interface.\n\nIt keeps the same fanless metal housing and desktop/wall-mount flexibility as NETGEAR's unmanaged models while adding just enough management for a small business network without a steep learning curve.",
     "specs": [
       "5 ports, Easy Smart managed",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31EjVOSYMLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00A128S24?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00A128S24",
     "description": "1p/DSCP QoS and IGMP Snooping baked in even though the switch itself is otherwise unmanaged, useful for prioritizing video or voice traffic without a management interface.\n\nIt ships with a 3-year warranty and free technical support, and its metal casing supports both desktop and wall-mount placement. 3X flow control keeps data transfer reliable even on a saturated small network.",
     "specs": [
       "5 Gigabit ports, QoS + IGMP snooping",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31lGbvu1FGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9JBTBZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9JBTBZB",
     "description": "This basic UGREEN switch offers 5 Gigabit ports with wide OS support across Windows, macOS, Linux, Android, and IOS, positioned for schools, homes, and small offices that just need to split one Ethernet drop into several without PoE.\n\n3/u/x/ab-compliant design keeps operation silent.",
     "specs": [
       "5 Gigabit ports, no PoE",

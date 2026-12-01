@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 2,666 Amazon ratings",
     "reviews": "2,666 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eRaMa6u1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CN6V6M5F",
     "description": "4800 joules of disclosed surge protection, the highest electrical capacity rating in this guide, alongside 12 outlets for demanding equipment combinations. 10ft cord for placement flexibility.\n\nHighest joule rating in this guide. On price, it comes in below Belkin 12-Outlet Surge Protector Power Strip w/ 12 AC Outlets & 8ft Flat Plug, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not marketed for workshop/garage environmental exposure.",
     "specs": [
       "12 outlets, 4800 joules",
@@ -220,7 +220,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 3,281 Amazon ratings",
     "reviews": "3,281 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415tn9cXV7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6S6TPRH",
     "description": "Explicitly marketed and UL-listed as heavy-duty, from an established brand with real build-quality reputation. 12 outlets and 3,780 joules, genuine capacity backed by a recognized safety certification.\n\nOn the other side, Not marketed for harsh workshop environments.",
     "specs": [
       "12 outlets, 3780 joules",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 50,501 Amazon ratings",
     "reviews": "50,501 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41PsJYHqW7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P5LRY37",
     "description": "On the other side, 6ft cord shorter than premium alternatives.",
     "specs": [
       "12 outlets, 2700 joules",
@@ -278,7 +278,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 12,520 Amazon ratings",
     "reviews": "12,520 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41vcM-QMtVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Z2ZKVXX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Z2ZKVXX",
     "description": "An unusually high 22 AC outlets plus 6 USB ports, with an explicit 1875W/15A rating disclosed, useful for verifying this strip's real capacity against a standard 15A circuit.\n\nThe real tradeoff against that pick: 15A rating matches standard circuits, not a capacity upgrade.\n\nOn the other side, Not marketed for harsh environments.",
     "specs": [
       "22 AC outlets, 6 USB ports",
@@ -308,7 +308,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8 stars from 535 Amazon ratings",
     "reviews": "535 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3148JhvbR6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1XH8NJP",
     "description": "4000 joules, a high electrical capacity rating, with 12 outlets and an 8ft cord for a demanding gaming room or office setup.\n\nOn the other side, No USB ports.",
     "specs": [
       "12 outlets, 4000 joules",

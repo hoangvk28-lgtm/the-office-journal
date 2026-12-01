@@ -154,7 +154,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41i8q0Okr6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBZB3LNC",
     "description": "We're including this with a clear caveat: the listing markets it as a luxurious marble clock, not as art deco styled, and there's no stepped geometric shape or chrome accent described. What it does share with the era is a premium polished stone material, a genuine echo of the luxe materials art deco pieces are known for, based on the listing.\n\nGenuine polished marble material, echoing art deco's luxe material use.\n\nOn the other side, Higher price than a standard desk clock.",
     "specs": [
       "Polished marble construction",

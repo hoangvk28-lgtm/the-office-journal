@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "100",
     "imageUrl": "https://m.media-amazon.com/images/I/41XNHQEwuyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JF67Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JF67Q",
     "description": "The letter-size Rocketbook Core is the sensible default: full 8.5 x 11-inch pages you write on, scan with the Rocketbook app and wipe with a damp cloth, for about $27 at the time of writing.\n\nThe full page leaves plenty of room for meeting notes or sketches, and notes can be sent from the app to cloud services.\n\nIt needs a compatible erasable pen, and notes only become digital when you scan them.",
     "specs": [
       "Size: 8.5 x 11\"",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "226",
     "imageUrl": "https://m.media-amazon.com/images/I/41BvyAlSv+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3HLY4J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3HLY4J",
     "description": "The executive-size Rocketbook Core works exactly like the letter-size version in a smaller 6 x 8.8-inch format that is easier to carry, and it costs slightly less at the time of writing.\n\nThe smaller page means more frequent scanning and erasing if you write a lot.\n\nIt has fewer buyer reviews than the letter-size and mini Rocketbooks.",
     "specs": [
       "Size: 6 x 8.8\"",
@@ -93,7 +93,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "11,065",
     "imageUrl": "https://m.media-amazon.com/images/I/41E9SFRPDeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07CZF628C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07CZF628C",
     "description": "The Rocketbook Mini is the cheapest way to try the system: a small spiral notebook for quick notes and lists, for about $15 at the time of writing. It is widely reviewed.\n\nIt uses the same scan-and-erase routine as the larger Rocketbooks.\n\nThe small page fills quickly, so it suits lists and reminders better than long notes.",
     "specs": [
       "Size: mini, spiral-bound",
@@ -122,7 +122,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,889",
     "imageUrl": "https://m.media-amazon.com/images/I/31djMiO0-jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCDRFJQG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCDRFJQG",
     "description": "The XPPen Note Plus is the pick if the scanning step is what puts you off a Rocketbook: it is a writing pad with a pen that syncs your handwriting to your phone over Bluetooth, for about $70 at the time of writing.\n\nIt is widely reviewed for its category. It is not an E Ink tablet, and the listing does not detail export formats or handwriting-to-text conversion, so check XPPen's app features for what you need.\n\nIt costs more than any Rocketbook, and the pen or pad may need charging; check the listing for power details.",
     "specs": [
       "Type: Bluetooth writing pad with pen",
@@ -149,7 +149,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "671",
     "imageUrl": "https://m.media-amazon.com/images/I/41PJ-F0w37L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BG2T9SGV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BG2T9SGV",
     "description": "The Huion Note is the choice if you also want to draw: a 2-in-1 digital notebook and drawing tablet with a battery-free pen, so the pen never needs charging.\n\nIt costs about $88 at the time of writing, the most here, and buyer feedback is slightly less positive than for the XPPen.\n\nAs with the XPPen, check Huion's app and export options against how you plan to use your notes.",
     "specs": [
       "Type: notebook and drawing tablet",

@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4131MbmXhyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7NXSQ44?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7NXSQ44",
     "description": "ASUS ROG PG27AQDP 27 Inch 1440p 480Hz OLED Gaming Monitor is our overall pick in this lineup. World's first 1440p 480hz oled gaming monitor: experience unprecedented gaming performance with the industry's first 1440p resolution oled display running at an 480hz refresh rate. 03ms response time for sharp and ultra-fast gaming visuals without motion blur.\n\nAgainst Acer Nitro 27in QHD 2560x1440 IPS 540Hz DFR 1000Hz Gaming Monitor XV273U F5, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "World's first 1440p 480hz oled gaming monitor: experience unprecedented",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MlLayitIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5D4F2KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5D4F2KS",
     "description": "Acer Nitro 27in QHD 2560x1440 IPS 540Hz DFR 1000Hz Gaming Monitor XV273U F5 is a strong alternative worth comparing directly against the top pick. The xv273u 27\" ips monitor with 2560 x 1440 wqhd resolution in a 16:9 aspect ratio presents stunning, high-quality images with excellent detail. Say “goodbye” to stuttering and tearing.\n\nSet next to ASUS ROG PG27AQDP 27 Inch 1440p 480Hz OLED Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Quality visuals",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Drz4mWjgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNSD6HXQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNSD6HXQ",
     "description": "BenQ Zowie XL2586X is a strong alternative worth comparing directly against the top pick. A fast tn panel provides clearer and sharper outlines of overall moving images, helping you focus and have less distractions from the unwanted afterimage of the motions in-game. The newly fine-tuned tn panel effectively reduces overshoot that are observed from aggressive liquid crystal overdrive under certain circumstances on a regular panel.\n\nSet next to ASUS ROG PG27AQDP 27 Inch 1440p 480Hz OLED Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Fast tn panel provides clearer and sharper outlines of overall moving images",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZdGn--W8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GHQDTRTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GHQDTRTV",
     "description": "5 inch 400HZ 300Hz 240Hz Gaming Monitor, FHD 1080p is the best-value option in this roundup, priced lowest without a real capability gap. Extreme 400hz performance for esports gaming: push competitive gaming to the limit with an ultra-responsive 400hz refresh rate and 1ms mprt, delivering exceptionally smooth motion and near-instant screen response. The fast ips panel combines rapid pixel transitions with stable color performance, ensuring sharp visuals and accurate colors across a 178° viewing angle.\n\nA three-sided ultra-slim bezel enhances immersion and simplifies multi-monitor setups, a detail worth checking closely before choosing between this and ASUS ROG PG27AQDP 27 Inch 1440p 480Hz OLED Gaming Monitor.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Extreme 400hz performance for esports gaming: push competitive gaming",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DQxpbjjEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F73CV58N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F73CV58N",
     "description": "ASUS TUF Gaming VG259QMRL5A 25 Inch 1080p 310Hz G-SYNC Gaming Monitor is a strong alternative worth comparing directly against the top pick. 5-Inch full HD (1920x1080) fast ips gaming monitor with overclock to 310hz refresh rate designed for professional gamers and immersive gameplay. ) for sharp gaming visuals with high frame rates.\n\nASUS ROG PG27AQDP 27 Inch 1440p 480Hz OLED Gaming Monitor covers similar ground, though displaywidget center enables easy osd access and monitor settings adjustments with a mouse is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High-performance display",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51D26KEAADL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FL1JYN7C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FL1JYN7C",
     "description": "INNOCN 27\" QD-OLED 1440P 500Hz Gaming Monitor is a strong alternative worth comparing directly against the top pick. Allows adjustment via osd to optimize mac visuals, maximize the mac color matching and reduce color unevenness, if connect a mac device, this monitor will be the best assistant to extend the screen.\n\nASUS ROG PG27AQDP 27 Inch 1440p 480Hz OLED Gaming Monitor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "New generation of gaming monitor is emerging",

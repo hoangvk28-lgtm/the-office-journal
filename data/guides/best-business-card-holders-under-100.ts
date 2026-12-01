@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LKtREs8jL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CY9XGTJY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CY9XGTJY",
     "description": "Google Review Stand by TapFive, NFC Tap & QR Code Sign for Restaurants is the top pick in this comparison. Turn happy customers into reviewers while they’re still at the counter. This eye-catching stand looks better than a loose paper qr printout and is built to last on high-traffic counters.\n\nConnect your google business review link through the free tapfive platform in about 30 seconds, a detail worth checking closely before choosing between this and MaxGear Business Card Holder.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Turn happy customers into reviewers while they’re still at the counter",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41X+-c9NwML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09H6L7LC8",
     "description": "MaxGear Business Card Holder is the best-value option in this roundup, priced lowest without a real capability gap. 25 Business cards (depending on card thickness) or a small number of standard-sized cards. Crafted with a high-quality PU leather exterior and a durable stainless steel interior, offering a professional appearance with enhanced protection and long-lasting use.\n\nGoogle Review Stand by TapFive, NFC Tap & QR Code Sign for Restaurants is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Slim & compact design",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31LRd1u4uvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRLCXSWZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRLCXSWZ",
     "description": "Leicraft Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. Leisofter business card holder is made of high-quality metal electroplating, with exquisite color and beautiful appearance. Well-crafted with smooth edges, this business card holder allows easy access to business cards inside.\n\nGoogle Review Stand by TapFive, NFC Tap & QR Code Sign for Restaurants is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Leisofter business card holder is made of high-quality metal electroplating",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41NgFFZRsrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09Q3155R9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09Q3155R9",
     "description": "SANRUI Vertical Business Card Holder for Desk, Clear Acrylic Business Card is a strong alternative worth comparing directly against the top pick. 1 Slot design business card holder. A useful item for fashionable business people.\n\nGoogle Review Stand by TapFive, NFC Tap & QR Code Sign for Restaurants is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "1 Slot design business card holder",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31TgiqSy1mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CPKLYY7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CPKLYY7",
     "description": "BAOHD Business Card Holder for Desk is a strong alternative worth comparing directly against the top pick. This metal business card holder has an elegant, sleek and contemporary look, and it's sturdy as well. Made of sturdy aluminum alloy, one-piece forming, anti-oxidation with a matte finish, light weight and won't bend or crack like other business card holders made out of plastic, wood, or lucite.\n\nExcellent design, professional and sturdy, which is the main thing that distinguishes this pick from Google Review Stand by TapFive, NFC Tap & QR Code Sign for Restaurants.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Stated card capacity assumes thin standard stock, a textured or foil-stamped card takes up more room, so expect real capacity to run lower with premium card stock.",
     "specs": [
       "Elegant & modern design",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41601upR0EL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D94LG5XK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D94LG5XK",
     "description": "Newppy Personalized Business Card Holder, Custom Business Card Holder is a strong alternative worth comparing directly against the top pick. Crafted with a high-quality PU leather exterior and a durable stainless steel interior, offering a professional appearance with enhanced protection and long-lasting use.\n\nSet next to Google Review Stand by TapFive, NFC Tap & QR Code Sign for Restaurants, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A pocket holder and a desktop display holder solve different jobs, using one for the other's purpose means the wrong size or angle for your actual use case.",
     "specs": [
       "Stainless steel& PU leather"

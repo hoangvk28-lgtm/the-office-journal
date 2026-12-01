@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QFbuuuTDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RN1GRBQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07RN1GRBQ",
     "description": "SereneLife Portable Air Conditioner With Heat & Built-in Dehumidifier 12,000 BTU is the top pick in this comparison. Enjoy year-round comfort with 12,000 BTU (ASHRAE) / 7,000 BTU (SACC) cooling power and 10,500 BTU heating power. This versatile room air conditioner combines cool, heat, dehumidifier, and fan modes in one compact unit.\n\nWeighing this against BLACK+DECKER Smart Portable Air Conditioner with Heat, the portable ac unit features automatic wind swing for better air circulation and 2 fan speeds for adjustable airflow ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Enjoy year-round comfort with 12,000 BTU (ASHRAE) / 7,000",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IYlPJTKPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWJ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWJ4",
     "description": "BLACK+DECKER Smart Portable Air Conditioner with Heat is a strong alternative worth comparing directly against the top pick. Our 14,000 BTU ASHRAE (10,200 BTU SACC) air conditioner also offers 10,000 BTU heat for cold winter months. 09) in rooms up to 700 sq.\n\nThe gap between this and SereneLife Portable Air Conditioner With Heat & Built-in Dehumidifier 12,000 BTU isn't in the essentials, it shows up in this smart air conditioner allows wi-fi connectivity and can be controlled using our mobile app available on ios and google play stores, and voice controlled by amazon alexa or google assistant.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Four-in-one unit",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IYlPJTKPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B072B8SGKY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B072B8SGKY",
     "description": "BLACK+DECKER Smart Portable Air Conditioner with Heat is the priciest pick in this lineup. Our 12,000 BTU (8,350 BTU SACC) air conditioner also offers 10,500 BTU heat for cold winter months. 09) in rooms up to 550 sq.\n\nSide by side with SereneLife Portable Air Conditioner With Heat & Built-in Dehumidifier 12,000 BTU, the real difference worth noting is when it comes to fans that blow cold air, this indoor ac unit includes an easy-to-install window kit.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Four-in-one unit",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310btoeFbdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5324H1H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5324H1H",
     "description": "Uhome 12000 BTU Portable Air Conditioner w/Heater up to 450 Sq. Ft is a strong alternative worth comparing directly against the top pick. It is well known that machines with refrigerants are not intended to be used near open flames or heat sources.\n\nSet next to SereneLife Portable Air Conditioner With Heat & Built-in Dehumidifier 12,000 BTU, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Portable ac air conditioner can cool/warm",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LlnS0gb7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F79TBJ4H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F79TBJ4H",
     "description": "SereneLife 8,000 BTU Portable Air Conditioner and Heater is a strong alternative worth comparing directly against the top pick. This air conditioner cooling power. This room air conditioner also functions as a dehumidifier, heater, and fan for year-round comfort.\n\nSet up this small air conditioner with the included universal window mount kit, which is the main thing that distinguishes this pick from SereneLife Portable Air Conditioner With Heat & Built-in Dehumidifier 12,000 BTU.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Air conditioner cooling power",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LlnS0gb7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK5RB9D9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK5RB9D9",
     "description": "SereneLife 8000 BTU Portable Air Conditioner with Heat is the most affordable pick here that still clears the capability floor for this category. Experience powerful cooling with this ac unit. This air conditioner offers 4 operation modes: auto ac cooling, dehumidifier, heater, and fan.\n\nEnjoy time, temp, and fan speed adjustment settings with this portable ac, a detail worth checking closely before choosing between this and SereneLife Portable Air Conditioner With Heat & Built-in Dehumidifier 12,000 BTU.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Experience powerful cooling with this ac unit",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Gj7VMmkwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F79KZH9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F79KZH9C",
     "description": "SereneLife 8,000 BTU Portable Air Conditioner and Heater is a strong alternative worth comparing directly against the top pick. This air conditioner with WiFi function has 8,000 BTU cooling power, covering up to 350 sq. Designed for low-noise operation (55 dba), this mini ac unit keeps your space cool without disturbing you.\n\nSide by side with SereneLife Portable Air Conditioner With Heat & Built-in Dehumidifier 12,000 BTU, the real difference worth noting is this ac unit has durable abs construction and a metal control box for added safety.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Air conditioner with WiFi function has 8,000 BTU cooling",
@@ -408,7 +408,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sHHzR7EUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVF2M5DQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVF2M5DQ",
     "description": "Ft is a strong alternative worth comparing directly against the top pick. This portable air conditioner is designed with a 4-in-1 function that allows you to choose between cool, heater, fan, and dry modes depending on your needs, making it a smart choice for any season. Installation is quick and easy with the included exhaust hose and window sealing kit, no extra tools are needed for assembly.\n\nWith its compact size and 4 casters, this portable air conditioner can be easily moved from room to room, a detail worth checking closely before choosing between this and SereneLife Portable Air Conditioner With Heat & Built-in Dehumidifier 12,000 BTU.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Outstanding cooling ability",

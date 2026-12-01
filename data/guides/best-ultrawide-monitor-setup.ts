@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "109",
     "imageUrl": "https://m.media-amazon.com/images/I/41Sdq8NEklL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FM3KJV6L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FM3KJV6L",
     "description": "The Grandder earns its place with depth: its 32-inch-deep top is the deepest surface here, leaving room for a 49-inch monitor's stand, a keyboard, a mouse and cables behind the screen.\n\nThe electric frame runs from 28 to 46.5 inches with two memory presets and an anti-collision sensor, and Grandder rates it for 176 lb, enough for an ultrawide and a second monitor.\n\nA 55 x 32-inch footprint needs a genuinely spacious room, and the brand has less buyer feedback than more established desk makers. If you already have a deep desk, a keyboard tray may be the cheaper way to gain space.",
     "specs": [
       "Top: 55 x 32\"",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "406",
     "imageUrl": "https://m.media-amazon.com/images/I/419F+Cl-4lL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQ19YC9H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQ19YC9H",
     "description": "The TitanLift is the arm to choose for a heavy curved ultrawide: it is rated for screens up to 49 inches and 44 lb, and HUANUO says its arm is 20% thicker and its base 30% wider than a typical arm.\n\nA curved panel's weight tends to sit further forward than a flat one's, which is why that extra structure is the point. It is aluminum, mounts with a dual C-clamp and carries a five-year warranty, the longest of any arm here.\n\nIt costs more than the ARES WING, which has the same 49-inch, 44 lb rating, and it needs enough clear desk edge for two clamps. For a lighter 34-inch flat monitor, it is more arm than you need.",
     "specs": [
       "Screen size: up to 49\"",
@@ -100,7 +100,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "610",
     "imageUrl": "https://m.media-amazon.com/images/I/41A2KAm37fL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRVB3VGL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRVB3VGL",
     "description": "The ARES WING matches the TitanLift's 17- to 49-inch and 44 lb rating at a lower price, and its gas spring handles height and tilt.\n\nIt also offers a grommet mount as well as a C-clamp, useful if your desk has no clean edge, and ARES WING lists compatibility with wide panels such as the Samsung Odyssey G9.\n\nWhat you give up is the TitanLift's reinforced design and stated warranty; the ARES WING listing doesn't give a warranty length.",
     "specs": [
       "Screen size: 17–49\"",
@@ -132,7 +132,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "13,338",
     "imageUrl": "https://m.media-amazon.com/images/I/51Tp0XdRO9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNTHWWMY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNTHWWMY",
     "description": "The LIONWEI dock is the piece that lets a laptop run an ultrawide and a second screen over one cable: it has two 4K HDMI outputs and a DisplayPort, plus 100W USB-C Power Delivery to charge the laptop.\n\nIt adds Gigabit Ethernet, two 10Gbps USB-C ports, three USB-A 3.0 ports and an audio jack, 13 ports in all.\n\nMulti-display support depends on your laptop and operating system, so check that your machine supports the number of displays you want through a USB-C dock. There is no Thunderbolt 4, and 100W may be marginal for high-power laptops under heavy load.",
     "specs": [
       "Video: 2x HDMI 4K, 1x DisplayPort",
@@ -164,7 +164,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "14,012",
     "imageUrl": "https://m.media-amazon.com/images/I/41DR7qY1naL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07HFDJCSL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07HFDJCSL",
     "description": "The VIVO tray gives back desk depth by moving the keyboard and mouse under the desktop. With an ultrawide's stand taking up the back of the desk, that can be the difference between a cramped setup and a comfortable one.\n\nThe steel platform measures 27 x 11 inches, 32.5 inches with the clamp hardware, slides out 8.5 inches and mounts with a no-drill C-clamp.\n\nIt adds a layer under the desk that chair arms may bump, the 11-inch depth is snug for a keyboard and a large mouse pad, and unusual desk edge profiles may not suit the clamp.",
     "specs": [
       "Platform: 27 x 11\" (32.5\" with clamps)",
@@ -195,7 +195,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "40,618",
     "imageUrl": "https://m.media-amazon.com/images/I/31fbr5QGnDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0788LMLZL",
     "description": "The KTRIO mat is a small, inexpensive way to unify the space under a wide keyboard and mouse: at 31.5 x 11.8 inches, it covers both instead of leaving a gap between two small pads.\n\nThe micro-weave cloth surface is described as waterproof, with stitched edges and a non-slip rubber base. It is 3mm thick.\n\nThat thickness offers little cushioning, cloth shows wear over time, and it won't span the full width of a desk sized for a 49-inch screen.",
     "specs": [
       "Size: 31.5 x 11.8 x 0.12\" (3mm)",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "3,207",
     "imageUrl": "https://m.media-amazon.com/images/I/41bgYVWy3IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZ3GHM8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZ3GHM8N",
     "description": "The Litwaro tray catches the extra cables an arm and a dock add: its carbon steel tray holds up to 15 lb of cables and power bricks under the desk, with two routing holes.\n\nThe no-drill clamp fits desks 0.4 to 2 inches thick, and it has a one-year warranty.\n\nTwo routing holes limit how neatly you can separate cables, and a 15 lb rating is modest if you add several power adapters.",
     "specs": [
       "Construction: carbon steel",

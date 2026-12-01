@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ato69SCVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082M8T5SD",
     "description": "To be explicit upfront: this clock has no app, no WiFi, and no voice assistant integration, it is not a \"smart\" device in the connected sense. What it does offer, based on the listing, is an auto-set feature that adjusts for daylight saving time on a built-in schedule, plus temperature, humidity, and multiple time zone display, the closest thing to \"smart\" functionality among genuine standalone desk clocks.\n\nAuto DST adjustment without needing WiFi or an app. On price, it's actually priced above JALL Digital Clock with Date Day for Seniors, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "LED digital display",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41tIxhZQouL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08M5VG7XH",
     "description": "Also explicitly not app or WiFi connected, this JALL clock adds dual USB charging ports, two alarms, and a dimmer on top of temperature and date display, based on the listing. It's a useful desk accessory, just not a \"smart\" one in the connectivity sense.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "LED digital display, no app or WiFi",

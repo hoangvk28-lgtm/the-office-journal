@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cFvjuSW8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8PZ1WCT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8PZ1WCT",
     "description": "FLASHFORGE AD5X Multi-Color 3D Printer 4 Colors with IFS is the strongest all-around choice here. Equipped with the intelligent filament system, the ad5x ensures seamless filament management. High-speed performance - with a maximum printing speed of 600mm/s and an impressive acceleration of 20,000mm/s, the flashforge ad5x delivers rapid and precise printing.\n\n75mm Black 4KG, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Advanced multi-color printing technology - the flashforge ad5x 3D printer features an innovative multi-color printing capability",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41c0ksMXTgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BV24T11D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BV24T11D",
     "description": "75mm Black 4KG is a strong alternative worth comparing directly against the top pick. Made of high-quality pla, a commonly used thermoplastic material features lower melting temperature and ease of use, low warp and shrinkage, odorless during printing, and provides a glossy surface finish.\n\n75mm fdm 3D printers ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High quality pla filament",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Td4ZEP7ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3TG8S7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3TG8S7D",
     "description": "ZIRO 3D Printer Filament PLA is a strong alternative worth comparing directly against the top pick. The ziro \"earth tone\" combined multi-colors in one shiny pla base. Ziro pla filament is made of premium raw material with excellent printability: good ductility, higher strength, no odor, no warp, clog-free, and bubble-free.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Fast color change silk pla",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51ZjGsE4DeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C39XCDSY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C39XCDSY",
     "description": "Creality 3D Printer Filament Multicolor is a strong alternative worth comparing directly against the top pick. Official creality ender-pla+ filament enhances the toughness of the filament. Pla plus filament can extruded evenly and smoothly during printing for the high-purity and impurity-free raw materials.\n\nAgainst FLASHFORGE AD5X Multi-Color 3D Printer 4 Colors with IFS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Stronger toughness",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41sU6dOZDvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H93V44YM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H93V44YM",
     "description": "FLASHFORGE Creator 5 Multi-Toolhead 3D Printer 7S Toolchanger Multi-Filament is a strong alternative worth comparing directly against the top pick. Every color change shouldn’t come with a pile of wasted filament. 7 Seconds tool changer system: traditional filament changers can spend more time purging than printing.\n\nAgainst FLASHFORGE AD5X Multi-Color 3D Printer 4 Colors with IFS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "A smarter approach to multi-material printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+-BEOmIVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9DQ6H8Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9DQ6H8Z",
     "description": "75mm is a low-cost pick that doesn't skip the essentials. Experience the magic of 3D printing with our silk pla filament, featuring three distinct colors, rose red, sky blue, and green, coextruded into every inch of a single strand. Say goodbye to failed prints.\n\nAgainst FLASHFORGE AD5X Multi-Color 3D Printer 4 Colors with IFS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Stunning tri-color coextrusion effect",

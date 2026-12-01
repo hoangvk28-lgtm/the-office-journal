@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51GduAIJk0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S95JXH4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S95JXH4",
     "description": "100 Pcs Clear Plastic Vertical Name Badge ID Card Holders is our overall pick in this lineup. 25\" (l*w); vertical style suitable for a lot id cards. Durable premium PVC material, wear-resistant and corrosion-resistant properties.\n\nSet next to Amazon Basics Vertical Clear Plastic ID Badge Holders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "High clear transparency",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CEi3dTasL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DN8THN6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DN8THN6",
     "description": "Amazon Basics Vertical Clear Plastic ID Badge Holders is a strong alternative worth comparing directly against the top pick. Pack of 50 badge holders keeps badges secure, clean, easy to swipe, and prominently displayed. Durable design made of flexible vinyl with curved corners; sealed on 3 sides; open/closeable top.\n\nSide by side with 100 Pcs Clear Plastic Vertical Name Badge ID Card Holders, the real difference worth noting is applicable card size is 3-3/8 by 2-3/8-inch, displayed vertically.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Pack of 50 badge holders keeps badges secure",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ei9RzODHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3XB3G6C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3XB3G6C",
     "description": "BESARME 30 Pack Vertical ID Badge Holders is a strong alternative worth comparing directly against the top pick. The vertical card holder is made of plastic material, transparent, smooth, soft, durable, and will not leave crease or break when folded. You will receive 30pcs clear id badge holders, sufficient quantity for daily use and gifting to coworkers, family, and friends.\n\nSet next to 100 Pcs Clear Plastic Vertical Name Badge ID Card Holders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "PVC material",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3161sT3fy9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07LB3DYX9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07LB3DYX9",
     "description": "Vertical ID Card Name Tag Badge Holder with Waterproof Type Resealable Zip is a strong alternative worth comparing directly against the top pick. Excellent resealable design ensures your cards stay dry and will not be damaged.\n\nSimply clip the hook on the lanyard to the pre-punched center slot on the holder sleeve, which is the main thing that distinguishes this pick from 100 Pcs Clear Plastic Vertical Name Badge ID Card Holders.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Waterproof badge holder",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Foo+B2Z7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0888QJYKM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0888QJYKM",
     "description": "KINGSUM Vertical ID Badge Holders Sealable Waterproof Clear Plastic Holder is a strong alternative worth comparing directly against the top pick.\n\nSet next to 100 Pcs Clear Plastic Vertical Name Badge ID Card Holders, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Waterproof, durable, reusable",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51gntp3JkxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6LQKRZS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6LQKRZS",
     "description": "100 Pcs Vertical Badge Holders is a strong alternative worth comparing directly against the top pick. Our name tag holder is made of quality PVC material, which is durable, not easy to wear. The high transparency of the id card plastic badge holder ensures that the contents are visualized, easy to read quickly, and scan, even if multiple badge holders overlap.\n\n100 Pcs Clear Plastic Vertical Name Badge ID Card Holders is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Package includes 100 pcs vertical badge holders",

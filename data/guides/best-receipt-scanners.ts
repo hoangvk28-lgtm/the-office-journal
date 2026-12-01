@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 6,522 Amazon ratings",
     "reviews": "6,522 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Bx7Z39uKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083R36CY4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083R36CY4",
     "description": "Compact and portable, this handles standard-size receipts well through its scanning path, with the free iPrint&Scan app supporting scan-to-multiple-destinations for expense tracking. Since it's single-sheet-fed rather than a narrow dedicated receipt slot, crumpled or curled receipts have a bit more mechanical tolerance here than a narrow-width dedicated receipt scanner.\n\nScan your receipts promptly, thermal fading happens regardless of whether your scanner performs well, waiting to batch-scan a pile of months-old receipts won't recover data that's already faded.",
     "specs": [
       "Single-sheet feed, handles standard receipt sizes",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 385 Amazon ratings",
     "reviews": "385 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4143ozv-CML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6NL3HFX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6NL3HFX",
     "description": "A portable, single-sided sheetfed design specifically marketed for home/office digital scanning including receipts, with HP WorkScan software included. Smaller review count reflects a more niche listing, weigh that against the dedicated portable design.\n\nAs with any receipt scanner, prompt scanning matters more than the scanner's own capability, thermal paper fades on its own timeline independent of your scanning schedule.\n\nThat said, smaller review count than the compact document scanner alternatives.",
     "specs": [
       "Portable 1-sided sheetfed scanning",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 2,338 Amazon ratings",
     "reviews": "2,338 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/218Q14ube6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08FBHTD9B",
     "description": "Explicitly handles receipts and plastic cards alongside standard documents, with a real 20-sheet ADF hopper letting you batch several receipts at once rather than feeding one at a time. Its explicit 500 scans/day suggested volume is a useful disclosure for planning a receipt-digitization routine.\n\nCrumpled or curled receipts may still jam more than flat samples, an ADF hopper's narrower tolerance applies here as with any feeder design, smooth out receipts before batch-feeding when possible.",
     "specs": [
       "20-sheet ADF hopper, explicitly handles receipts and cards",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,768 Amazon ratings",
     "reviews": "1,768 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yWYf2uT0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK",
     "description": "Handles receipts explicitly alongside documents and cards, with auto de-skew and color optimization useful for varied receipt lengths and printed content placement. Standalone scan-to-cloud lets you file digitized receipts to an expense-tracking cloud service without a computer on.\n\nAuto-crop accuracy on unusually long or short receipts isn't independently verified here, watch for clipped totals or dates on non-standard receipt lengths and re-scan if needed.\n\nAuto de-skew and color optimization for varied receipt content.",
     "specs": [
       "Explicitly handles receipts, cards, and documents",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,768 Amazon ratings",
     "reviews": "1,768 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41VnXqJ86dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FX5SRQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FX5SRQT",
     "description": "Identical receipt-handling capability to the rank-4 pick in a black finish, same auto de-skew, color optimization, and standalone cloud filing for expense workflows.",
     "specs": [
       "Explicitly handles receipts, cards, and documents",
@@ -337,7 +337,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 5,857 Amazon ratings",
     "reviews": "5,857 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/21YnTPRESJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KQZWPYN",
     "description": "5x72 inches, useful for unusually long grocery or CVS-style receipts that shorter-path scanners struggle with. 5-second per-page scan for quick individual receipt jobs.\n\nAt the lowest price in this guide, includes Nuance OCR for searchable receipt PDFs, useful for expense report text extraction.\n\nThe standout detail is that fast per-page scan time for quick individual jobs. Balancing that out, single-sheet feed, no batch hopper for multiple receipts at once.",
     "specs": [
       "Handles documents/receipts up to 8.5x72 inches",

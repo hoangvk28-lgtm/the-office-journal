@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51g16wz0pfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F389YZT2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F389YZT2",
     "description": "3D Printer Tools Kit is our overall pick in this lineup. Designed and selected by a 15-year 3D print enthusiasts team, this kit includes all essential tools.\n\nSet next to FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Designed and selected by a 15-year 3D print enthusiasts team",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QJrtDu-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161",
     "description": "FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is a strong alternative worth comparing directly against the top pick. Powered by an all-metal corexy frame and 20,000mm/s2 acceleration, adventurer 5m pro reaches speeds up to 600mm/s.\n\nAgainst 3D Printer Tools Kit, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Powered by an all-metal corexy frame",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rj5NxsH6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DY119F9G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DY119F9G",
     "description": "Creality K2 Plus Combo 3D Printer is the premium option here, positioned above the rest on price. K2 plus combo multi-color flagship printing, exciting for you to combine. 600Mm/s high speed printing: creality 3D printer k2 plus combo adopting industry-grade foc step-servo motors for the xyz axis and extrusion, step-servo motor system 30000mm/s2 accelaration, 40mm3/s high-flow and quiet.\n\nAgainst 3D Printer Tools Kit, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Multi color printing with all-new cfs",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PyJDWyE3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSC5ZKHP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSC5ZKHP",
     "description": "Creality Mini Cordless Rotary Tool for 3D Prints Finishing 24-in-1 USB Charging is a strong alternative worth comparing directly against the top pick. Cordless rotary tool for 21 versatile attachments - this cordless rotary tool from creality comes with 21 different attachments, well suited to tasks like grinding, polishing, cutting, drilling, and engraving. Adjustable speed for precision - designed for efficiency, this electric rotary tool features a speed range from 10,000 to 18,000 rpm, with six adjustable settings.\n\n3D Printer Tools Kit is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Cordless rotary tool for 21 versatile attachments - this",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xbPAz2wFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC2CZ11V",
     "description": "Creality K2 Combo (A) 3D Printer is a strong alternative worth comparing directly against the top pick. Multicolor 3D printing: 4 × cfs for up to 16 colors. Silent mode for a quieter printing experience.\n\nPre-assembled for plug and play, a detail worth checking closely before choosing between this and 3D Printer Tools Kit.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Multicolor 3D printing",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Z2Uck5WsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR4T44FX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR4T44FX",
     "description": "8V Mini Grinder for 3D Printing Post Processing is a strong alternative worth comparing directly against the top pick. 3D print post-processing expert (fdm & sla) well suited to smoothing fdm layer lines, removing supports, and refining sla resin prints. 60-In-1 versatile accessory kit includes 18 grinding/sanding, 2 expanded grind head, 6 polishing, 3 cleaning/drilling, and 31 cutting accessories, cover all your 3D print and household diy needs.\n\n3D Printer Tools Kit is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "3D print post-processing expert (fdm & sla) well suited to smoothing fdm layer lines",

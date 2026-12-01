@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41Eh8j3wCSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09VMNYMY3",
     "description": "The VIVO DESK-V026KB is the most established converter here, with the largest base of buyer feedback, but it was listed at about $108 at the time of writing, slightly above the budget.\n\nIts 26-inch platform suits a single monitor or laptop.\n\nIf it drops under $100 when you shop, it is a sensible default; otherwise, the VIVO 28-inch or 29-inch model is within budget.",
     "specs": [
       "Platform: 26\" wide",
@@ -65,7 +65,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "632",
     "imageUrl": "https://m.media-amazon.com/images/I/41Br1CxfavL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K8WZ19K",
     "description": "The VIVO DESK-V000U gives the widest VIVO platform within budget: a 29-inch single-top surface at $99.99 at the time of writing.\n\nA single top holds the monitor and keyboard on one surface, which is simpler but places the keyboard at the same height as the monitor base.\n\nIt sits right at the ceiling with no margin, so a small price change could push it over.",
     "specs": [
       "Platform: 29\" single top",
@@ -94,7 +94,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "2,127",
     "imageUrl": "https://m.media-amazon.com/images/I/41KPjLPGisL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8114738?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8114738",
     "description": "The VIVO DESK-V028S is the value pick within a firm $100 budget: a 28-inch platform at $99.99 at the time of writing, with somewhat more positive buyer feedback than the 29-inch VIVO.\n\nIt suits a single monitor or laptop.\n\nLike the other VIVO models at $99.99, it sits right at the ceiling.",
     "specs": [
       "Platform: 28\" wide",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,243",
     "imageUrl": "https://m.media-amazon.com/images/I/412VP8wOKyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GKXXT22?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GKXXT22",
     "description": "The VIVO Ultra-Slim is the pick if you're worried about a converter raising your seated keyboard height: its low-profile design is intended to add as little height as possible when lowered.\n\nIt is a compact single-top riser, $99.99 at the time of writing.\n\nThe compact platform leaves limited room for more than a laptop or one small monitor and a keyboard.",
     "specs": [
       "Design: ultra-slim, single top",
@@ -153,7 +153,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "282",
     "imageUrl": "https://m.media-amazon.com/images/I/41EwRQZYUsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKGL1M7P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKGL1M7P",
     "description": "The Mount-It! converter offers the widest platform here, 30 inches, with a gas-spring lift, but it was listed at about $129 at the time of writing, well above the budget.\n\nMount-It! specializes in ergonomic mounts and stands.\n\nConsider it only if the extra width matters or it goes on sale below $100.",
     "specs": [
       "Platform: 30\" wide",
@@ -182,7 +182,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "64",
     "imageUrl": "https://m.media-amazon.com/images/I/418VudppzfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1C9LBN5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1C9LBN5",
     "description": "The Aconcept Extra-Slim is the lowest-cost way to try standing: a 24 x 14-inch manual converter at about $50 at the time of writing, half the price of the VIVO models.\n\nIts extra-slim design should add little height when lowered.\n\nThe small platform fits a laptop more comfortably than a monitor and keyboard, and buyer feedback is less extensive and less positive than for the VIVO options.",
     "specs": [
       "Platform: 24 x 14\"",

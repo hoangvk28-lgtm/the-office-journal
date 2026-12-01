@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41jknc-1CJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07D2ZWFWF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07D2ZWFWF",
     "description": "Solid Electric Tape Dispenser Zcut-2 Automatic Tape Cutting Machine is our overall pick in this lineup. Cuts a wide range of tape widths (3 to 22 mm) and lengths (11 to 59 mm). Accommodates tape rolls with 25 to 75 mm inner diameters.\n\nAgainst ZCUT-9GR Automatic Tape Dispenser Free to Set Up 6 Different Tape Length, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Cuts a wide range of tape widths",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416F0TnW20L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076BMVQNB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076BMVQNB",
     "description": "ZCUT-9GR Automatic Tape Dispenser Free to Set Up 6 Different Tape Length is the priciest pick in this lineup. Possible to cut two roll tapes at the same time due to dual photo sensor. Six different lengths can be programmed to cut.\n\nSolid Electric Tape Dispenser Zcut-2 Automatic Tape Cutting Machine.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Possible to cut two roll tapes at the same time due to dual photo sensor",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41rmTazyhfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XVZ6MD1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XVZ6MD1",
     "description": "NSA Blade Box/Blade Unit/Tape Cutter of Electric Automaitc Tape Dispenser Fits is the best-value option in this roundup, priced lowest without a real capability gap.\n\nSolid Electric Tape Dispenser Zcut-2 Automatic Tape Cutting Machine, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "See full specifications on the product listing"
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zqAcxabLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT19Y18V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT19Y18V",
     "description": "Yueidung Automatic Tape Dispenser Rotary Disc Tape Cutting Machine is a strong alternative worth comparing directly against the top pick. This electric tape dispenser works seamlessly with a variety of tapes, including scotch tape, fiber tape, acetate tape, double-sided tape, high-temperature tape, and masking tape. Featuring a spacious disc design, this tape dispenser allows multiple users to work simultaneously, saving time and boosting efficiency.\n\nSolid Electric Tape Dispenser Zcut-2 Automatic Tape Cutting Machine, simply plug in the power, turn on the switch, and press the cutting button to start ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Versatile tape compatibility",
@@ -322,7 +322,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41cjNa3nk0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D7BG4H63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D7BG4H63",
     "description": "EKVILI Automatic Tape Dispenser is a strong alternative worth comparing directly against the top pick. 25\"), or 78 mm (3\"), and a maximum outer diameter of 130 mm. The dispenser offers very high cutting precision, minimizing errors to accurately cut the desired tape length.\n\nSolid Electric Tape Dispenser Zcut-2 Automatic Tape Cutting Machine, the real difference worth noting is constructed from premium ABS material, the dispenser is durable and impact-resistant.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A tape dispenser's core spindle is sized for a specific width range, a mismatched tape roll either won't mount securely or will unwind unevenly.",
     "specs": [
       "Wide range",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416AxE-eSUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FYDRNX54?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FYDRNX54",
     "description": "YUASDUU Zcut-2 Automatic Tape Dispenser is a strong alternative worth comparing directly against the top pick. This automatic tape dispenser uses high-quality ABS material, offering excellent texture, high strength, and strong impact resistance. This water activated tape dispenser helps you quickly and accurately cut tape to the required length.\n\nSolid Electric Tape Dispenser Zcut-2 Automatic Tape Cutting Machine, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A 'one-handed' claim needs real base weight to back it up, a light dispenser that slides during pulling isn't actually one-hand functional.",
     "specs": [
       "Superior materials",

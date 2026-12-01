@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n1iCI3PVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TQYHJL7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TQYHJL7",
     "description": "What sold us on LaserPecker LP2 Handheld Laser Engraver is simple. Compact 1kg handheld engraver with built-in handle, well suited to on-the-go creativity. 36000 mm/min speed + instant previews (225000 mm/min) powered by galvo tech.\n\n05mm micro-spot laser captures intricate details. Start engraving in seconds, zero assembly, intuitive app controls (jpg/png/g-code), and trolley mode for oversized projects up to 78\". Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Compact 1kg handheld engraver with built-in handle, well suited to on-the-go creativity",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mIjth8adL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TQXYLZX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TQXYLZX",
     "description": "What sold us on LaserPecker LP2 Laser Engraver is simple. Laserpecker lp2 laser engraver with upgrade galvo technology for faster engraving. The versatile electric roller enables \"cylinder mode\" on cylindrical surfaces like tumblers and pencils.\n\nPaper, cardboard, wood, leather, coating metal, brushed stainless steel, etc. Plug and play laser engraving machine with innovative handle design for hand-held engraving. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Laserpecker lp2 laser engraver with upgrade galvo technology for faster engraving",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VG51E28pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4VHBDHZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4VHBDHZ",
     "description": "What sold us on WTTTOOLS Fiber Laser Engraver 30W PRO Laser Marking Machine Battery/AC Handheld is simple. Wtttools 30w pro handheld laser engraver features an od4+ protective cover, built-in fan, and optional distance-sensing or electromagnetic models for safer, high-precision marking. The upgraded handheld laser engraver features a strong magnetic base that firmly to metal surfaces for stable, low-vibration marking.\n\nAdd to that The pro protective cover of the laser marking machine provides od4+ laser protection to shield your eyes. The handheld laser marker features an 8-inch touchscreen that allows easy editing and quick parameter adjustment, making operation more intuitive and efficient. Not a bad tradeoff for what you're paying.",
     "specs": [
       "Wtttools 30w pro handheld laser engraver features an od4+ protective cover,",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CsDfbUjxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH8DSJD8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH8DSJD8",
     "description": "39mW) Fiber Laser Marking Machine MAX is the pick that surprised us most in this lineup. Wtttools handheld laser engraver, with high quality max laser source and smart design which is convenient for marking. This laser engraver is embed with a 216wh removable battery which can be used cordless and engrave from various angles.\n\n05m³, and there is a host handle at the machine which is easy to carry and do not limit by the space. The handheld laser marker machine engrave many materials, including metal and non-metal materials, such as gold, silver, copper steel, paper, plastic, leather, etc. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Wtttools handheld laser engraver, with high quality max laser source",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wllKO415L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH8KHPKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH8KHPKW",
     "description": "Fiber Laser Engraver Handheld Laser Marking Machine 30W Portable Laser Marker is the pick that surprised us most in this lineup. 8 inch touch screen with built-in ezcad, multi-language support and standalone operation.\n\nIntelligent autofocus and red light preview, marking accurately every time. After-sales support - sfx has been manufacturing laser products since 2004. Small detail, but it's the kind of thing that separates a good pick from a forgettable one.",
     "specs": [
       "Portable fiber laser engraving machine weighs only 14 lbs/6.35 kg",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51CsDfbUjxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWMWDCF3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWMWDCF3",
     "description": "39mW) Laser Marking Machine holds up. Wtttools handheld laser engraver, with high quality max laser source and smart design which is convenient for marking. This laser engraver is embed with a 216wh removable battery which can be used cordless and engrave from various angles.\n\n05m³, and there is a host handle at the machine which is easy to carry and do not limit by the space. Wide applications-the handheld laser marker machine engrave many materials, including metal and non-metal materials, such as gold, silver, copper steel, paper, plastic, leather, etc. Worth confirming the exact figures on the listing before you buy, but this one earns its spot.",
     "specs": [
       "Wtttools handheld laser engraver, with high quality max laser source",

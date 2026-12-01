@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/511i-+2vn-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FR9FKWX7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FR9FKWX7",
     "description": "ZZA 49-Inch Ultra-Wide DQHD Curved Gaming Monitor is the top pick in this comparison. Immersive 49-inch ultra-wide curved monitor: the 49-inch display with 1500r curvature and a 32:9 ultra-wide ratio dramatically expands your field of view for unparalleled immersion. 144Hz/165hz refresh rate with amd freesync: experience ultra-smooth, fluid gameplay with a rapid 144hz/165hz refresh rate.\n\nAgainst Dell 27 Monitor S2725QS, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 49-inch ultra-wide curved monitor: the 49-inch display",
@@ -246,7 +246,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+pt9WOb2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GF1KFC",
     "description": "Dell 27 Monitor S2725QS is a strong alternative worth comparing directly against the top pick. Reduces harmful blue light emissions to 35%, for all-day comfort without sacrificing color accuracy. 03ms response time create a captivating experience for work and play.\n\nSide by side with ZZA 49-Inch Ultra-Wide DQHD Curved Gaming Monitor, the real difference worth noting is immerse yourself in breathtaking 4K visuals with in-plane switching technology.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uFdbyaFkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDQM55C9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDQM55C9",
     "description": "Samsung 57\" Odyssey Neo G9 (G95NC) Dual 4K UHD 1000R Curved Gaming Monitor is the premium option here, positioned above the rest on price. 57\" Duhd resolution brings you a display as wide as 2 uhd monitors with incredibly detailed, pin-sharp images and a wide field of view; see more of the action and play with conviction, knowing you won't miss a thing. Experience the next level of heart-pounding gaming with even more intensity as the vivid scenes wrap around you.\n\nSet next to ZZA 49-Inch Ultra-Wide DQHD Curved Gaming Monitor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "World's 1st dual uhd monitor",
@@ -302,7 +302,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41eoozxwGFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GZ61BN6Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GZ61BN6Z",
     "description": "Samsung 27\" ViewFinity S7 (S70H) High-Resolution Monitor is a strong alternative worth comparing directly against the top pick. Samsung’s 27\" viewfinity s7 (s70h) high-resolution monitor: delivers exceptional productivity. Reveals greater levels of detail.\n\nWeighing this against ZZA 49-Inch Ultra-Wide DQHD Curved Gaming Monitor, with HDMI and dp ports for a convenient interface ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Samsung’s 27\" viewfinity s7 (s70h) high-resolution monitor",
@@ -330,7 +330,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EMp7K3EjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FS3LV3WG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FS3LV3WG",
     "description": "LG 37G800A-B 37-Inch Ultragear 4K UHD (3840 x 2160) Curved Gaming Monitor is a strong alternative worth comparing directly against the top pick. Speed meets clarity - ultragear's 37-inch 4K uhd curved gaming monitor delivers stunning native resolution with clarity. Breathtaking uhd clarity, bold colors, and displayhdr 600 brilliance - stunning 4K uhd on a 37” display with up to 95% dci-p3 color coverage.\n\nAgainst ZZA 49-Inch Ultra-Wide DQHD Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Speed meets clarity - ultragear's 37-inch 4K uhd curved",
@@ -358,7 +358,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418Morac88L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GD9YFN",
     "description": "Dell 32 Monitor S3225QS is a strong alternative worth comparing directly against the top pick. Immerse yourself in 4K visuals with a va panel. Designed with a sleek, modern aesthetic and an ash white finish, this display features ultra-thin bezels for a refined, minimalist design.\n\nAgainst ZZA 49-Inch Ultra-Wide DQHD Curved Gaming Monitor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Improved comfortview",

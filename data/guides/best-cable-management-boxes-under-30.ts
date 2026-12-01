@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/514hrhDbu4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPLRX32S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPLRX32S",
     "description": "Cinati's tray mounts with a clamp system that requires no drilling into your desk, and is the cheapest capable pick in this comparison, explicitly marketed as leaving no damage to the desk surface when removed.\n\nAgainst the enclosed Naeety box below, this stays open underneath rather than fully hiding cables from view, but it costs roughly 40 percent less and takes up no desktop or floor footprint at all.\n\nBest for buyers who want the cheapest way to route cables along the underside of their desk without drilling any mounting holes.",
     "specs": [
       "No-drill clamp mount",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41d4DaqXjQS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0922DG9PZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0922DG9PZ",
     "description": "Naeety is a genuine enclosed box rather than an open tray, specifically sized to hide a power strip and its plugged-in cords completely from view, sitting on the floor or a shelf rather than clamping to the desk itself.\n\nAgainst the tray-style picks in this comparison, this solves a different problem: a visible tangle of cords around a power strip, rather than cables hanging visibly beneath the desktop surface.\n\nBest for buyers whose main clutter problem is a visible power strip and cord tangle on the floor or a shelf, rather than cables hanging under the desk itself.",
     "specs": [
       "Large enclosed box design",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Jc2gfFYRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FK9ZCLRP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FK9ZCLRP",
     "description": "75 inches, this is a shorter tray built for smaller desks or a single cluster of cables rather than routing a full desk's width of cords, using the same no-drill clamp mounting as the cheaper Cinati pick.\n\nAgainst longer trays in this comparison, the shorter length means less coverage, but it's a better fit for a compact desk where a full-length tray would be unnecessarily long.\n\nBest for buyers with a smaller desk or a single concentrated cable cluster who don't need a full-width tray.",
     "specs": [
       "15.75-inch length, no-drill clamp mount",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bgYVWy3IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZ3GHM8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZ3GHM8N",
     "description": "This tray uses a metal mesh design with a 2-hole clamp mount, allowing airflow around bundled cables to reduce heat buildup around power adapters, a detail the solid-bottom trays in this comparison don't offer.\n\nAgainst the solid Cinati tray, the mesh design trades a fully enclosed look for that airflow benefit, worth considering if you're bundling multiple power bricks that generate noticeable heat.\n\nBest for buyers bundling several power adapters or bricks together who want airflow around them rather than a fully enclosed solid tray.",
     "specs": [
       "Metal mesh design, 2-hole clamp mount",
@@ -320,7 +320,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FP7-vLEIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BPLT7T1V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BPLT7T1V",
     "description": "This is the black finish version of the same Cinati tray design as the white pick above the same no-drill clamp mount and no-damage-to-desk claim, at a few dollars more, likely reflecting a different manufacturing run or listing rather than a functional difference.\n\nAgainst the white version, black is the more common choice for matching darker desk finishes and hiding dust better over time.\n\nBest for buyers with a dark-finished desk who want the same proven no-drill tray design as the cheaper white version, just in a matching color.",
     "specs": [
       "No-drill clamp mount",
@@ -347,7 +347,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Qh4q-bo6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6HN3DTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6HN3DTT",
     "description": "75-inch U-channel trays, meaning you can mount one on each side of a wide desk or dedicate a second unit to a separate workstation, all for less than buying two single trays separately from most competitors here.\n\nAgainst buying two of the single-unit GZOKMOG trays above, Delamu's 2-pack works out to a lower per-unit cost while including additional mounting accessories in the box.\n\nBest for buyers with a wide desk needing two mounting points, or anyone setting up cable management for two separate desks at once.",
     "specs": [
       "2-pack, 15.75\" U-channel trays each",

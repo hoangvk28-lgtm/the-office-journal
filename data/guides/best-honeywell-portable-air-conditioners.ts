@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21pmBM0xEuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1FVLQQ4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1FVLQQ4",
     "description": "Honeywell 14,500 BTU Portable Air Conditioner for Rooms up to 700 Sq Ft is the top pick in this comparison. & portable, ideal for areas up to 700 sq. Get a good night’s rest with one of the quietest pacs in its class, producing only 51 dba on its highest setting, comparable to a normal conversation.\n\nA brand you trust, thermal overload protection provides added safety while dual dust filtration extends product life and performance by keeping internal system clean, a detail worth checking closely before choosing between this and BLACK+DECKER Portable Air Conditioner.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "& portable, ideal for areas up to 700 sq",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JR2l1mwrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWG2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWG2",
     "description": "BLACK+DECKER Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 10,000 BTU (5,550 doe) air conditioner also functions as a dehumidifier & fan. 8\") in rooms up to 450 sq.\n\nSide by side with Honeywell 14,500 BTU Portable Air Conditioner for Rooms up to 700 Sq Ft, the real difference worth noting is our portable ac unit comes with a full function remote control that features a follow me function, which allows the remote to act as a thermostat for precise temperature control.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Three-in-one unit",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E2RKFh16L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6XWN453",
     "description": "GrowthWing 14,000 BTU Smart WiFi Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Control your ac anytime through the app, voice commands, or the included remote.\n\nThe self-evaporating system reduces the need for manual drainage, providing up to 72 hours of drainage-free cooling in most environments, a detail worth checking closely before choosing between this and Honeywell 14,500 BTU Portable Air Conditioner for Rooms up to 700 Sq Ft.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "12,000 BTU ASHRAE cooling power, an upgraded compressor",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31uf2eaiD6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DLPUWHQ",
     "description": "BLACK+DECKER Smart Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 14,000 BTU ASHRAE (10,200 BTU SACC) air conditioner also functions as a dehumidifier & fan. 09) in rooms up to 700 sq.\n\nThis smart air conditioner allows wi-fi connectivity and can be controlled using our mobile app available on ios and google play stores, and voice controlled by amazon alexa or google assistant, a detail worth checking closely before choosing between this and Honeywell 14,500 BTU Portable Air Conditioner for Rooms up to 700 Sq Ft.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Three-in-one unit",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RBo4JlWDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VSP8PJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VSP8PJ",
     "description": "BLACK+DECKER Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Our 8,500 BTU (5,100 BTU SACC) portable air conditioner combines an air conditioner, dehumidifier and fan for all your cooling & ventilation needs in rooms up to 350 sq. Our room air conditioners provide fast, effective cooling for up to 350 sq.\n\nFeaturing a top-mounted control panel with LED display, this ac unit for bedroom allows you to easily manage your indoor air conditioner settings for personalized comfort, a detail worth checking closely before choosing between this and Honeywell 14,500 BTU Portable Air Conditioner for Rooms up to 700 Sq Ft.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Three-in-one ac unit",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31GDG31afML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMGR4BJV",
     "description": "14,000 BTU Portable Air Conditioner is a strong alternative worth comparing directly against the top pick. Summer electric bills shouldn't make you sweat twice. Most portable air conditioners sound like a constant conversation in your room.\n\nHoneywell 14,500 BTU Portable Air Conditioner for Rooms up to 700 Sq Ft lands in a similar spot overall, but the deciding factor between the two is start cooling before you walk through the door.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Cool the heat, not your bills",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mcucuXm1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09NTXWX7S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09NTXWX7S",
     "description": "9” Exhaust Hose is the most affordable pick here that still clears the capability floor for this category. This window kit keeps your room cool for longer and save electricity charges. This window sealing kit is made of pvc, which does not deteriorate easily and can be used year after year.\n\nHoneywell 14,500 BTU Portable Air Conditioner for Rooms up to 700 Sq Ft covers similar ground, though fits for sliding window or sliding door, embed the plates into the window track and supplement with window seal strip to achieve a good sealing effect is what tips the choice one way or the other.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Single-hose models pull replacement air from cracks around doors and windows, so real cooling can fall short of the headline BTU rating.",
     "specs": [
       "Good sealing",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31etoWlTxBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QZH1N13?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QZH1N13",
     "description": "Honeywell 745 CFM* Indoor Portable Evaporative Cooler with Remote Control, is a strong alternative worth comparing directly against the top pick. Indoor evaporative air cooler or swamp cooler ideal for use in the southwest and midwest regions of the us - performs best in hot/dry climates where humidity levels are <60%. Super low power consumption 230w & powerful 470-760cfm airflow ideal for spot cooling small to medium spaces such as living room, bedroom, den, covered patio, garage.\n\nThe gap between this and Honeywell 14,500 BTU Portable Air Conditioner for Rooms up to 700 Sq Ft isn't in the essentials, it shows up in activated carbon dust filter, remote control, low water alarm, energy saving timer, adjustable humidification dial & ice compartment.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. The SACC rating, not the marketed ASHRAE BTU number, predicts real cooling performance, so check which figure a listing is actually quoting.",
     "specs": [
       "Indoor evaporative air cooler or swamp cooler ideal",

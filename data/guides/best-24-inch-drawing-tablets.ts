@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41hcrJxL+iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DM9Y74XH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DM9Y74XH",
     "description": "5K WQHD resolution (2560x1440) gives expansive canvas space for pro-level, detail-heavy projects. Pro Pen 3 delivers 8192 pressure levels with plus-or-minus 60-degree tilt support and three shortcut keys, mountable to either side of the display.\n\n100% SRGB coverage at 8-bit color depth ensures artwork displays consistently across digital platforms without color shifts between devices. A fully adjustable stand ships included, or the 75x75 VESA mount supports flex-arm setups, with USB-C cables and a power adapter covering DisplayPort Alt Mode or Thunderbolt 3/4 hosts.",
     "specs": [
       "23.8in QHD (2560x1440), Pro Pen 3",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A0Z6s6BUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMBVZH5Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMBVZH5Q",
     "description": "5K WQHD (2560x1440) IPS display with the standard Cintiq 24, but adds genuine 10-finger multi-touch for natural gesture control, rotating, zooming, and panning artwork directly with your hands. Pro Pen 3 still delivers 8192 pressure levels with tilt support and three shortcut keys.\n\nThe fully adjustable stand ships included for optimal positioning, or the 75x75 VESA mount supports flex-arm mounting instead. USB-C cables and a power adapter connect to Windows/Mac computers with DisplayPort Alt Mode or Thunderbolt 3/4 input, matching the non-touch Cintiq 24's connection requirements.",
     "specs": [
       "23.8in QHD (2560x1440) touchscreen",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41N0lmr-4WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB8H324C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB8H324C",
     "description": "Calman verification confirms Delta-E under 1, covering 99% Adobe RGB, 99% SRGB, and 98% P3.\n\nDual X3 Pro styluses, a Slim and a Smart Chip version, both deliver 16,384 pressure levels, with the Smart Chip pen adding a felt nib for genuine pen-on-paper texture. XPPen ColorMaster software powered by Calman's Aurora Color Engine keeps color consistent across Windows and macOS, and the ACK05 wireless keydial adds 40 customizable keys with a physical dial.",
     "specs": [
       "23.8in 4K UHD, Calman ΔE<1",

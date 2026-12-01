@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 155 Amazon ratings",
     "reviews": "155 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rUtvN6YIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS9B1X5X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS9B1X5X",
     "description": "The Huuger 47 x 24 is the one desk here that confirms built-in power outlets and a USB-C port in its listing, so it is the pick if integrated power is a requirement.\n\nIt is a compact electric desk with four height presets on a steel frame, for about $105 at the time of writing.\n\nThe listing does not state surge protection or USB-C wattage, so treat the outlets as pass-through power and do not assume the USB-C port will charge a laptop. It has fewer buyer reviews than several desks here.",
     "specs": [
       "Size: 47 x 24\"",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 737 Amazon ratings",
     "reviews": "737 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41pe4BGTQxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CR1CM8JK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CR1CM8JK",
     "description": "The AODK does not confirm a built-in outlet. It is here for its storage: a 55-inch standing desk with drawers and a keyboard tray, both confirmed in the listing.\n\nIf you want power at the desk, add a clamp-on or under-desk power strip, and check that it does not clash with the drawers.",
     "specs": [
       "Width: 55\"",
@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 503 Amazon ratings",
     "reviews": "503 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41TvmvIlxoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFW9D66S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFW9D66S",
     "description": "The OffiGo U-shaped desk does not confirm a built-in outlet. It is included for its wraparound layout and keyboard tray, and it is well rated by buyers.\n\nPlan on a separate power strip if you need outlets within reach.",
     "specs": [
       "Width: 55\", U-shaped",
@@ -126,7 +126,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 555 Amazon ratings",
     "reviews": "555 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41oHg37v77L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT3Y1X96?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT3Y1X96",
     "description": "This Huuger is a different model from the outlet-equipped 47 x 24, and its listing does not mention built-in power. Do not assume shared features across a brand.\n\nIts 27.6-inch depth is the deepest here, useful for monitor arms and larger setups, and it includes two hooks and three height presets.",
     "specs": [
       "Size: 55 x 28\" (27.6\" deep)",
@@ -155,7 +155,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 500 Amazon ratings",
     "reviews": "500 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41g8lw1sh+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DBQ4JX85?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DBQ4JX85",
     "description": "The OffiGo L-shaped desk does not confirm a built-in outlet. It is here for its corner layout and four drawers, which give more surface and storage than the straight desks.\n\nWith drawers underneath, plan where a power strip will go before setting it up.",
     "specs": [
       "Width: 63\", L-shaped",
@@ -184,7 +184,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 11,572 Amazon ratings",
     "reviews": "11,572 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/415He+cLvaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B41YH9B6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B41YH9B6",
     "description": "The ErGear does not confirm a built-in outlet. It is included as the lowest-priced, most widely reviewed desk here, at about $95 at the time of writing.\n\nIt is a straightforward 48 x 24-inch electric desk; add a clamp-on power strip if you need outlets.",
     "specs": [
       "Size: 48 x 24\"",
@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 8,463 Amazon ratings",
     "reviews": "8,463 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/418JjdqdnpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F8MHPVPH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F8MHPVPH",
     "description": "The FEZIBO does not confirm a built-in outlet. It is here for its white frame and maple splice-board top, a lighter look than the black or brown desks.\n\nIt is well reviewed; pair it with a separate power strip for outlets.",
     "specs": [
       "Size: 48 x 24\"",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 1,747 Amazon ratings",
     "reviews": "1,747 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41k4VBjAQzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWMNPW7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWMNPW7D",
     "description": "The Veken does not confirm a built-in outlet. It is included as a wide 55-inch desk for dual monitors at a moderate price.\n\nA wider desk may need a longer power strip cable to reach all your equipment.",
     "specs": [
       "Width: 55\"",

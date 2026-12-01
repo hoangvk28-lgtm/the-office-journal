@@ -216,7 +216,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31xwn6R6McL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09RZZBRM5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09RZZBRM5",
     "description": "GZXHS Small Mouse pad is our overall pick in this lineup. 5in ellipse is very suitable for small working space., easy to carry when going out.\n\nThe easy-to-clean surface can wipe off any dirt or debris, and will not fade after repeated washing, a detail worth checking closely before choosing between this and Audimi Small Mouse Pad 6 x 8 Inch.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "14.5Cmx19.5cm/5.5x7.5in ellipse is very suitable for small working space",
@@ -244,7 +244,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31YZ8IugPkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YXJVBF2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YXJVBF2",
     "description": "Audimi Small Mouse Pad 6 x 8 Inch is a strong alternative worth comparing directly against the top pick. Small 8 \" x 6 \" sizes, it doesn't take up too much space, well suited size for laptop tray and keyboard drawer that don't have much room next to the keyboard. If you were looking for a tiny mouse pad to fit inside your laptop sleeves and use while traveling.\n\nFeaturing a smooth-gliding cloth surface that promotes enhanced precision and speed, a detail worth checking closely before choosing between this and GZXHS Small Mouse pad.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Small 8 \" x 6 \" sizes",
@@ -272,7 +272,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31RMF2BFelL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7F5G1PQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7F5G1PQ",
     "description": "ZYAOTWQZ Small Mouse Pad 6 x 8 Inch is a strong alternative worth comparing directly against the top pick. Committed to value for money. It is very suitable for notebook trays and keyboard drawers with limited space beside the keyboard.\n\nAgainst GZXHS Small Mouse pad, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Born for users to save money",
@@ -300,7 +300,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319b45nWYPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D356R491?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D356R491",
     "description": "Mini Mouse Pad, 6x6 Inches, Waterproof Non-Slip Rubber Base, for Laptop is a strong alternative worth comparing directly against the top pick. Measuring only 6x6 inches, this mini mouse pad fits perfectly on any small surface like laptop keyboard trays, desks, tables for a wireless mouse. The smooth fabric top is water resistant, protecting the mouse pad from accidental spills of liquids around desks and workspaces.\n\nSet next to GZXHS Small Mouse pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Compact design",
@@ -328,7 +328,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31M0els8jSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7ZZ4KT7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7ZZ4KT7",
     "description": "Cyanbone Small Mouse Pad 3 Pack is the top-tier pick in this comparison. 5 Inch by 7 inch, it's compact and slim, well suited size for a small area, especially the keyboard tray or limited desk space, and also for carrying when traveling. This aesthetic mousepad surface is covered with water-resistant coating, not only easy to clean, but also to prevent damage from spilled drinks or other accidents.\n\nGZXHS Small Mouse pad is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Extra small size mouse pads",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319LvDSmspL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097BZG8TB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097BZG8TB",
     "description": "Dapesuom Small Mouse Pad is a strong alternative worth comparing directly against the top pick. Measure 8 x 6 inches, small size but plenty big enough for the mouse to move over the surface. The compact mouse pad has a smooth-gliding cloth surface made from natural, non-toxic material with high pressure-treated at 230of to enhanced precision and smooth tracking.\n\nEasy-cleaning surface is wipe off any dirt or debris, which is the main thing that distinguishes this pick from GZXHS Small Mouse pad.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Small mouse pad",
@@ -384,7 +384,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jtFumjxcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B76HGH7H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B76HGH7H",
     "description": "Rimilak Small Mouse Pad 6 x 7 Inch is a strong alternative worth comparing directly against the top pick. Special mini size design, measures 6 x 7 inches, this small mouse pad helps save desk space but still has a plenty of space for mouse movement. The surface made of denser cloth with of 230°f and high pressure treatment.\n\nSet next to GZXHS Small Mouse pad, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cloth pad without a stitched, reinforced edge can fray at the corners after months of daily wrist and mouse contact, so check for that detail if you want it to last.",
     "specs": [
       "Small mouse pad",
@@ -412,7 +412,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31g7v0fOSeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXK777FH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXK777FH",
     "description": "Dacovi Small Mouse pad is a low-cost pick that doesn't skip the essentials. With the edge-sewing design, the service life can be extended by twice. 6X8, can be easily placed in a notebook bag.\n\n15-inch thick anti-slip rubber base can firmly attach to any flat surface, which is the main thing that distinguishes this pick from GZXHS Small Mouse pad.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Bigger isn't automatically better here, an oversized pad on a small desk just wastes space, so measure your actual mouse swipe distance at your normal sensitivity before sizing up.",
     "specs": [
       "Edge-sewing design, the service life can be extended",

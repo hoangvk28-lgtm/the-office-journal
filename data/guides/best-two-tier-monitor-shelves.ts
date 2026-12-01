@@ -176,7 +176,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from 316 Amazon ratings",
     "reviews": "316 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41TLppPs1WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRHCKDVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRHCKDVW",
     "description": "On price, it's actually priced above Simple Trending 2-Tier Dual Monitor Stand with Mouse Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Higher price than basic two-tier alternatives.",
     "specs": [
       "Oak finish, frosted storage drawer",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from 888 Amazon ratings",
     "reviews": "888 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41D8O6S4MBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP1L1KS9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP1L1KS9",
     "description": "On the other side, Vertical clearance between tiers should be checked for your needs.",
     "specs": [
       "Metal construction, 2-tier design",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 235 Amazon ratings",
     "reviews": "235 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51YEL4BLDcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCC5S4SX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCC5S4SX",
     "description": "A more feature-rich two-tier design with built-in USB ports and two storage drawers, appropriate for a buyer wanting maximum organization from a single stand.\n\nOn the other side, Higher price than the basic two-tier pick.",
     "specs": [
       "Metal construction, 2-tier design",
@@ -260,7 +260,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 51 Amazon ratings",
     "reviews": "51 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41pTJauWRYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G2RYGFDK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G2RYGFDK",
     "description": "At 39 inches, the widest two-tier shelf in this guide, appropriate for a dual-monitor or wider accessory arrangement needing substantial surface area across both tiers.\n\nOn the other side, Structural stability at this width should be verified for heavier loads.",
     "specs": [
       "39-inch width, widest in this guide",
@@ -288,7 +288,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 93 Amazon ratings",
     "reviews": "93 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41mzFlnQjUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DWJT3ZRY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DWJT3ZRY",
     "description": "5 inches with two full drawers, the largest and most storage-rich pick in this guide, appropriate for a buyer wanting maximum width and concealed storage combined.\n\nOn the other side, Vertical clearance verification is especially important at this size.",
     "specs": [
       "42.5-inch width, two full drawers",

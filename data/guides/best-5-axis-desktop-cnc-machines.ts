@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XkmDRsQyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS5BCM3G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS5BCM3G",
     "description": "True 5-axis linkage lets all five axes move simultaneously, enabling curved surfaces and angled cuts that a 3-axis or indexed 4th-axis machine cannot produce in one setup. A built-in automatic tool changer supports multiple tools and switches between milling, drilling, and tapping without manual intervention.\n\nA high-precision automatic probing system handles workpiece measurement and centering, improving consistency across parts. The electric spindle uses a permanent magnet synchronous motor with low rotational inertia and high torque density, paired with efficient cooling and precision encoders for stable performance.",
     "specs": [
       "True 5-axis simultaneous linkage",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415ocyeS-OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7R1FMMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7R1FMMR",
     "description": "This switches between 3, 4, and 5-axis operation on the same machine, controlled through Mach3 software over USB with independent drivers per axis. A cross-slippery platform design rather than a gantry design is the specific reason cited for its higher precision, paired with a heavy aluminum base sheet to reduce vibration.\n\nThe 1500/2200W water-cooled spindle with a stainless steel cooling sink handles material up to 45 hardness, and auto-checking adds a verification step most hobby machines skip. At roughly 120kg and shipped in a wood box, this is a heavy, floor-standing-class machine, not a benchtop unit.",
     "specs": [
       "3/4/5-axis switchable, water-cooled spindle",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fZipzDhAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LJ66BW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LJ66BW",
     "description": "1 in work area, with automatic tool changing that swaps bits in about 10 seconds instead of stopping the job to swap manually. Auto probing and surface leveling calibrate the workpiece before each cut, which matters more than raw spindle speed on uneven stock.\n\n0002 in are real, documented figures rather than a vague accuracy claim. Makera's own CAM software runs on Mac and Windows, and the controller also works across IOS, Android, and Linux, with Fusion 360 and VCarve Pro support for anyone who outgrows the bundled app.",
     "specs": [
       "11.8 x 7.9 x 5.1 in work area, enclosed",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41O57KT7Z8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC144Y7Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC144Y7Q",
     "description": "9 in rotary work area for true simultaneous 4-axis machining, not just an indexed add-on. The same quick tool changer and auto probing carry over from the base Carvera Air.\n\n01mm, and the included PCB fabrication pack means it's ready for circuit board milling out of the box rather than needing a separate accessory order later.",
     "specs": [
       "4th axis: 3.6in dia x 7.9in rotary work area",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41dwFZ8U9AL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DQXKDN7D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DQXKDN7D",
     "description": "MyGift L Shaped Bookends with Faux Eucalyptus is our overall pick in this lineup. 1 Pair of decorative book ends with faux eucalyptus plants potted in dual-toned concrete planters embossed with a geometric pattern, adds greenery to a bookshelf or reading nook. Set of 2 bookends feature pots crafted from durable gray cement stamped with a square and triangle motif similar to aztec-style designs, shaped in a slight slant for a modern aesthetic.\n\nArikyrist 1 Pair Crystal Bookends for Heavy Books with Blue Ocean Wave Ball is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "1 Pair of decorative book ends with faux eucalyptus",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41auPsgwUNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3PQDV3Z?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3PQDV3Z",
     "description": "Arikyrist 1 Pair Crystal Bookends for Heavy Books with Blue Ocean Wave Ball is a strong alternative worth comparing directly against the top pick. Unique bookends design - our exquisite crystal bookends features a smooth l-shaped base and is decorated with hand-blown wave crystal balls. Premium material - these bookends are made of crystal, featuring both long-lasting durability and exquisite elegance.\n\nSet next to MyGift L Shaped Bookends with Faux Eucalyptus, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Unique bookends design - our exquisite crystal bookends",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UlDQeLyEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6YGTSL2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6YGTSL2",
     "description": "AELS Solid Wood Bookshelf Lamp with Bulb is the priciest pick in this lineup. 3 lb weighted base, this bookend-style bookshelf lamp keeps books securely in place while providing soft ambient lighting. Crafted from premium solid wood with a linen shade, this cordless USB-C rechargeable lamp requires no outlets, allowing flexible placement anywhere in your home.\n\nMyGift L Shaped Bookends with Faux Eucalyptus covers similar ground, though tap to turn on/off and hold to smoothly adjust brightness from 5% to 100% is what tips the choice one way or the other.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Bookend lamp design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51njVry0QJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H5W18N1R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H5W18N1R",
     "description": "BEUNITONE 1 Pairs Ukiyo-e Style Landscape Black Metal Bookends for Shelves is the most affordable pick here that still clears the capability floor for this category. These 2 pcs ukiyo - e - style landscape metal bookends bring the of japanese culture to your bookshelf. Made of metal, these 12cm x 18cm bookends have non - slip pads for reliable support.\n\nThe gap between this and MyGift L Shaped Bookends with Faux Eucalyptus isn't in the essentials, it shows up in the black finish is modern and versatile.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Authentic ukiyo - e art",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/319k9OdaxZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09526PYC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09526PYC9",
     "description": "Ondeam Runway Gold Bookends for Books, 1 Pair Metal Book Holders for Office is a strong alternative worth comparing directly against the top pick. Duty bookends design for strength and durability. The simple and unique bookends is not only used for traditional bookends, but also has the flavor of literature and art.\n\nAgainst MyGift L Shaped Bookends with Faux Eucalyptus, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A bookend's holding power comes from real weight, not visual size, check the stated weight in pounds rather than judging by material name alone.",
     "specs": [
       "Bookends are made of duty steel and powder coated",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xFs8o4+aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZY8GMKK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZY8GMKK",
     "description": "Large Bookends Resin Mold is a strong alternative worth comparing directly against the top pick. Can make one-of-a-kind book stoppers, add character and delight to any shelf. Casting resin, epoxy resin or other casting materials such as gypsum, cement concrete, etc.\n\nMyGift L Shaped Bookends with Faux Eucalyptus is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A smooth metal or polished base can slide on a glossy shelf, check for a felt-lined or rubberized base if your shelf has a smooth finish.",
     "specs": [
       "Personalized bookends",

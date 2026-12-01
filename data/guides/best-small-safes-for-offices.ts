@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "8214",
     "imageUrl": "https://m.media-amazon.com/images/I/41RK6qkncSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q",
     "description": "5 cubic feet with three operation indicator lights confirming keypad status. Two emergency override keys back up the keypad if batteries die during a busy workday.\n\nA carpeted floor protects devices from scratches, and pre-drilled mounting holes with four included expansion bolts let you mount to a wall, floor, or under a desk for genuine office anchoring.\n\nMounting hardware included for genuine desk or wall anchoring.",
     "specs": [
       "0.5 cu ft, adjustable removable interior shelf",
@@ -226,7 +226,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "2876",
     "imageUrl": "https://m.media-amazon.com/images/I/41MIp-c2i2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078WPCQWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078WPCQWK",
     "description": "A slim profile is specifically built to fit conveniently inside a desk drawer, useful office placement most other picks here can't match without taking up separate floor or shelf space. A programmable electronic keypad pairs with an included emergency backup key.\n\nA small handle on the door allows quick access during a workday, and 2 live-door bolts with pry-resistant concealed hinges back the security. Pre-drilled mounting holes and hardware let you fix it inside the drawer itself for genuine anti-removal security.\n\nThe standout detail is that only pick here specifically designed to fit and mount inside a desk drawer. Balancing that out, slim profile means less capacity than the larger office-oriented picks.",
     "specs": [
       "Slim profile, fits inside a desk drawer",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "Two separate access codes work simultaneously, useful for an office where two staff members each need independent access without sharing one credential, and codes can be changed if staff turnover occurs.\n\nHidden pry-resistant hinges reinforce the code system, and the package includes an anti-scratch carpet liner to protect a desk or cabinet surface plus a full manual walking staff through the two-code setup.\n\nTwo independent codes support multi-staff office access.",
     "specs": [
       "4.6L, SPCC steel, mountable design",
@@ -274,7 +274,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "A magnetic auto-locking door closes and secures itself the moment you shut it, useful in a busy office where someone might forget to manually engage a lock. Reinforced solid steel construction with dual door locking bolts backs the physical security at a compact footprint.\n\nPre-drilled mounting holes with included bolts let you anchor it to office furniture, and two emergency keys back up the keypad if a staff member forgets the code, at the lowest price in this comparison.\n\nLowest price in this comparison. Both are worth keeping in mind before deciding.",
     "specs": [
       "0.2 cu ft, mountable, magnetic auto-lock door",
@@ -299,7 +299,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "A removable shelf splits contracts, cash, and small devices onto separate layers, at the largest capacity in this comparison, useful for an office storing a mix of items rather than just cash. Two 18mm steel locking bolts back the mounting holes and two included expansion screws.\n\nThree access methods, personal code, emergency override key, or Type-C emergency power, mean multiple recovery paths if a staff member is locked out during business hours.",
     "specs": [
       "0.6 cu ft, removable shelf for organizing",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "3167",
     "imageUrl": "https://m.media-amazon.com/images/I/41QPOblOKSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09SZ6GPGR",
     "description": "A three-wrong-entries lockout triggers a genuine 5-minute cooldown, a real deterrent in a shared office setting against a coworker or visitor attempting to guess the code. An automatic interior light and low-battery warning support daily use without fumbling or a surprise lockout.\n\nReinforced alloy steel with pry-resistant concealed hinges backs the security, and an included waterproof/fireproof document bag adds protection for cash or paper items bundled inside during a workday.\n\nLockout cooldown deters code-guessing in a shared office setting. That said, compact interior similar to other budget options.",
     "specs": [
       "0.23 cu ft, mountable steel box",
@@ -348,7 +348,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3891",
     "imageUrl": "https://m.media-amazon.com/images/I/31NRp-xRm+S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U",
     "description": "9\" H specifically accommodates a laptop alongside cash and documents, useful for an office securing devices, not just paper and cash. An interior light helps locate items without hauling the safe into better lighting.\n\nBolt-down hardware is included for floor or under-desk anchoring, though this is explicitly stated as not a fireproof or waterproof safe, a security deterrent rather than disaster protection for office equipment.",
     "specs": [
       "16.8×11.6×6.9 in interior, widest here, laptop-rated",
@@ -374,7 +374,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "187",
     "imageUrl": "https://m.media-amazon.com/images/I/41BeFzmCRBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F98ZD7P4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F98ZD7P4",
     "description": "A customizable 3-8 digit password offers flexible code length, useful for an office wanting a longer, harder-to-guess code than a fixed 3-4 digit format allows. Reinforced solid steel wall structure with double solid door bolts and pry-proof steel doors backs the security.\n\nTwo expansion bolts and four pre-drilled mounting holes make this mountable under a desk or on a shelf, and a magnetic lock auto-locks for convenience during a busy workday.\n\nCustomizable password length allows a more secure, harder-to-guess office code.",
     "specs": [
       "Customizable 3-8 digit password",

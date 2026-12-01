@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/316t+ALq6FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZ9VFQ2P",
     "description": "Kindle Scribe includes handwriting-to-text tools and note summarization features tied to Amazon's ecosystem, on top of full e-reader functionality. Verify the current listing for exactly which AI features are active on your firmware version, since Amazon rolls these out in stages.\n\nCombines AI note tools with a complete e-book library. On price, it comes in below Amazon Kindle Scribe Colorsoft 64GB, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Tied to Amazon's ecosystem.",
     "specs": [
       "16GB storage",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31TxeKtPWwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FC1VJJFP",
     "description": "The newest, highest-capacity Kindle Scribe model with a color E Ink display and the same AI note tooling as the base Scribe, at a substantially higher price for the color upgrade and larger 64GB storage.\n\nOn the other side, Nearly double the price of the base Kindle Scribe for the color and storage upgrade.",
     "specs": [
       "64GB storage",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "18",
     "imageUrl": "https://m.media-amazon.com/images/I/31KAykcDD+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVKBLJK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVKBLJK2",
     "description": "ReMarkable's AI features (handwriting conversion, some summarization) are largely gated behind the paid Connect subscription rather than being free out of the box, a real cost difference from the Kindle Scribe worth knowing before buying.",
     "specs": [
       "Marker stylus included",
@@ -277,7 +277,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1,354",
     "imageUrl": "https://m.media-amazon.com/images/I/31x5OLmX1ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HDL3XJR",
     "description": "The real tradeoff against that pick: Same subscription dependence for advanced AI features as other reMarkable models.\n\nOn the other side, Same subscription dependence for advanced AI features as other reMarkable models.",
     "specs": [
       "Marker Plus stylus included",
@@ -301,7 +301,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "118",
     "imageUrl": "https://m.media-amazon.com/images/I/31VzGzvO4SL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FKT9PNFC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FKT9PNFC",
     "description": "Worth considering, but verify the specific AI claims against current buyer feedback before choosing it over the more established options above.\n\nOn the other side, Less established brand track record in this category.",
     "specs": [
       "10.3 inch E Ink display",

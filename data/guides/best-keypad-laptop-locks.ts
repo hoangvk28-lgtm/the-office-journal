@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "1447",
     "imageUrl": "https://m.media-amazon.com/images/I/41uKp7JP60L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005J7Y99W",
     "description": "This is a mechanical 4-wheel dial lock, not an electronic keypad, built for HP, Lenovo, Acer, and Asus laptops with a Standard security slot; it explicitly does not fit Dell or Alienware Wedge-slot devices. You set your own code from 10,000 possible combinations by turning the wheels, with no battery or power source involved anywhere in the mechanism.\n\nNo battery to fail, ever, unlike a true electronic keypad lock. On price, it's actually priced above Kensington Combination Laptop Lock for Nano Size Security Slot, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Standard slot only, incompatible with Dell/Alienware Wedge devices.",
     "specs": [
       "Mechanical 4-wheel dial, not electronic, 10,000 combinations",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "160",
     "imageUrl": "https://m.media-amazon.com/images/I/217MYhLbLfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRKGFGQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRKGFGQC",
     "description": "A mechanical 4-wheel resettable dial lock sized for Kensington's Nano slot rather than the more common Standard slot, with a slim lock head that lets a thin laptop lie flat once attached. A 5-foot carbon steel cable with an anti-shearing plastic sleeve protects desk and table surfaces from scuffing where the cable anchors.\n\nOn the other side, Still a mechanical dial, not an electronic keypad.",
     "specs": [
       "Nano slot only, mechanical 4-wheel dial",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "777",
     "imageUrl": "https://m.media-amazon.com/images/I/318e9NPLaXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SHJ1RC8",
     "description": "The Wedge-slot version of the mechanical dial lock above, purpose-built for the tapered slot Dell and Alienware switched to on Inspiron, Latitude, Venue, and XPS laptops from 2016 onward. The 4-wheel dial gives the same 10,000-combination reset flexibility, with the wedge-shaped head engaging under tension for a reportedly stronger connection than a straight-slot head.\n\nOn the other side, Mechanical wheel entry, not a true electronic keypad.",
     "specs": [
       "Dell/Alienware Wedge slot only, mechanical dial",
@@ -280,7 +280,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "273",
     "imageUrl": "https://m.media-amazon.com/images/I/31aTmwV+A2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H51M3LK",
     "description": "A Nano-slot mechanical dial lock with an online backup that partially mimics what an electronic keypad's code-reset feature would offer: Kensington's Register and Retrieve program lets you look up a forgotten combination through their website rather than being permanently locked out. The slim head is sized to keep a thin laptop flat and avoid blocking adjacent ports.\n\nThe real tradeoff against that pick: Nano slot only, select HP/Lenovo/Asus models.\n\nOn the other side, Still a mechanical wheel dial, not an electronic keypad.",
     "specs": [
       "Nano slot only, mechanical dial with online code recovery",
@@ -307,7 +307,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "33",
     "imageUrl": "https://m.media-amazon.com/images/I/31a18CQh4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P",
     "description": "5mm audio port, plugging an adapter into the headphone jack and turning a screw to seat it, which is the intended workflow for MacBook, Surface, and other slotless laptops that have no Kensington-style slot at all. A separate resettable 4-digit combination lock then attaches to that anchor, using the same wheel-dial mechanism as the other picks here.\n\nOn the other side, Audio-port anchoring occupies the headphone jack while attached.",
     "specs": [
       "Anchors via 3.5mm audio port, not a security slot",
@@ -333,7 +333,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "164",
     "imageUrl": "https://m.media-amazon.com/images/I/31gawjeeBDS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08T2GTBGW",
     "description": "One lock body with interchangeable tips covering Standard, Nano, and Wedge slots, tethered so spare tips don't get lost, aimed at buyers who don't want to identify their exact slot type before buying. The code entry is the same 4-wheel resettable dial as every other pick here, just paired with broader physical compatibility.\n\nOn the other side, Slightly more setup than a single dedicated slot lock.",
     "specs": [
       "Interchangeable Standard, Nano, and Wedge tips",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "56",
     "imageUrl": "https://m.media-amazon.com/images/I/21wh6b9wJwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRKFVZ9L",
     "description": "The Standard-slot counterpart to the Nano lock above, at the lowest price of any Standard-slot pick in this comparison, with the same 5-foot anti-shearing cable, 360-degree pivoting head, and 90-degree cable rotation. A one-handed slider attachment means you can lock the laptop to the cable without needing a free second hand to hold the head steady.",
     "specs": [
       "Standard slot, mechanical 4-wheel dial",
@@ -385,7 +385,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0",
     "reviews": "4",
     "imageUrl": "https://m.media-amazon.com/images/I/41gr1hkG9IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRTMT316?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRTMT316",
     "description": "An updated universal lock covering Standard, Nano, and N17 Wedge slots with a full 360-degree rotatable head, positioned as the successor to the original 3-in-1 above. Like every pick in this comparison, the code entry mechanism is a mechanical dial, not an electronic keypad, so don't expect a digital display or button sequence.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "Standard, Nano, and N17 Wedge slot tips in one lock",

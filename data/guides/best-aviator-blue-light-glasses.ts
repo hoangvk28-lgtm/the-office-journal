@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3126VZYSuoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H9RWYXJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H9RWYXJ",
     "description": "Dollger Oversized Blue Light Glasses for Men Women Gold Metal Aviator Frame is our overall pick in this lineup. Blue light glasses for woman are made of reinforced metal frames, soft silicone nose pads, and metal hinges, the soft silicone nose pads can adapt to different nose shapes, durable metal hinge. Aviator bluelight glasses womens with a sleek frame and clear.\n\nAgainst YMRFW Aviator Blue Light Blocking Glasses for Women Men Trendy Metal Frame, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Blue light blocking glasses",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31DrqGEiZpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYS7Q743?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYS7Q743",
     "description": "YMRFW Aviator Blue Light Blocking Glasses for Women Men Trendy Metal Frame is a strong alternative worth comparing directly against the top pick. Exquisite design-this retro gold frame aviator style design is both fashionable and elegant, suitable for all face shapes. Comfortable experience-the lightweight frame and well-fitting nose pads will not cause discomfort even after long-term wearing.\n\nSet next to Dollger Oversized Blue Light Glasses for Men Women Gold Metal Aviator Frame, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Exquisite design-this retro gold frame aviator style design is both fashionable and elegant",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21nTq8nHsyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H282WHV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H282WHV",
     "description": "JM Aviator Blue Light Glasses Woman Men Clear Wire Frame Bluelight Glasses is a strong alternative worth comparing directly against the top pick. Retro metal aviator frame with acetate temple tips is comfortable against the skin, fits both men and women. Protect your eyes from harmful blue light when you watch tv, look at computer, tablet, smartphone or other electronic devices.\n\nAgainst Dollger Oversized Blue Light Glasses for Men Women Gold Metal Aviator Frame, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Retro metal aviator frame with acetate temple tips is comfortable against the skin",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41q63DGQdFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BJ2H1CZV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BJ2H1CZV",
     "description": "HJSTES Clear Lens Aviator Glasses Blue Light for Women Men Classic Pilot Frame is a strong alternative worth comparing directly against the top pick. Unlike other blue light glasses on the market, hjstes' non-prescription lenses have been optimized and upgraded to provide the well suited balance between eye protection and color reproduction. Vintage aviator shaped sunglasses are one of the most iconic styles in the world, bringing you a timeless and stylish look and matching a variety of head and face shapes, for both men and women.\n\nHeld up against Dollger Oversized Blue Light Glasses for Men Women Gold Metal Aviator Frame, both cover the basics equally well, what actually separates them is days no reason to refund we always insist on the quality of our products.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Unlike other blue light glasses on the market",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31wXP3uoWtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7XCKP3X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7XCKP3X",
     "description": "YMRFW Aviator Blue Light Blocking Glasses for Women Men Square Flat Top is a strong alternative worth comparing directly against the top pick. Exquisite design-the retro square design is fashionable and elegant, suitable for all face shapes. Comfortable experience-the lightweight frame and well-fitting nose pads will not cause discomfort even after long-term wearing.\n\nSet next to Dollger Oversized Blue Light Glasses for Men Women Gold Metal Aviator Frame, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Non-prescription blue light glasses only filter light, they add zero magnification or vision correction, so if you need vision correction too, look for a specific diopter option or blue-light-coated prescription lenses instead.",
     "specs": [
       "Exquisite design-the retro square design is fashionable and elegant",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41EsytlgOWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CNDVSLKW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CNDVSLKW",
     "description": "Orange Aviator Blue Light Blocking Glasses for Better Sleep is the priciest pick in this lineup. The sleep engineer - enjoy deep rest with thl sleep amber pilot glasses to block blue light; they were expertly crafted by swedish engineer oskar eriksson, ms to reduce harmful artificial light exposure.\n\nDollger Oversized Blue Light Glasses for Men Women Gold Metal Aviator Frame is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A yellow-tinted lens filters more blue light but visibly shifts how on-screen colors look, while a clear lens filters less but keeps color accurate, so match the tint to whether color-sensitive work matters for you.",
     "specs": [
       "Orange aviator blue light blocking glasses for women",

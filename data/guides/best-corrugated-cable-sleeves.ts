@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/519qO5dOQrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01BDWV016?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01BDWV016",
     "description": "HydroMaxx® Flexible Polyethylene LDPE Non-Split Corrugated Wire Loom Tubing is the strongest all-around choice here. Most economical and lightweight solution to most light to medium duty cord and wire organization issues, providing a durable conduit or covering for wiring and cabling systems. Available in sizes from 1/2 inch to 2 inch in black, yellow and orange colors.\n\n10 FT 1inch Split Wire Loom Tubing Wire Conduit, Flexible Wire Covers Cord covers similar ground, though prevents delicate cables and fibers from crush, cut and wear damage and deterioration is what tips the choice one way or the other.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Most economical and lightweight solution to most light to medium duty cord and wire organization issues",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41mzsQZRxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPM67KH1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPM67KH1",
     "description": "10 FT 1inch Split Wire Loom Tubing Wire Conduit, Flexible Wire Covers Cord is a strong alternative worth comparing directly against the top pick. ):-94 to 257 ;color: black, easy to cut this slit loom to any size you need. Our split loom is made of 100% new and high quality polyethylene, raw material for better performance and safety.\n\nAgainst HydroMaxx® Flexible Polyethylene LDPE Non-Split Corrugated Wire Loom Tubing, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1\";Length: 3 meter/ 10 feet;type: split; operating temp (degree f.):-94",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Q3YkHDtNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N7M5Y1T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N7M5Y1T",
     "description": "Electriduct 3/4\" UV Rated Non-Slit Wire Loom Flexible Conduit is a strong alternative worth comparing directly against the top pick. Fully covers, bundles, and hides wires, to protect cabling making it ideal for use in outdoor elements. Made of uv resistant nylon, for providing resistance to chemicals, sunlight, and abrasion.\n\nSet next to HydroMaxx® Flexible Polyethylene LDPE Non-Split Corrugated Wire Loom Tubing, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "25 Feet",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW5H57B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW5H57B",
     "description": "Alex Tech 10ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is the best-value option in this roundup, priced lowest without a real capability gap. Our cord protector keeps cat from chewing cables.\n\nSet next to HydroMaxx® Flexible Polyethylene LDPE Non-Split Corrugated Wire Loom Tubing, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a capable pick without paying for headroom you won't use. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/4\"",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51+J2RzvZML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FRSM3Y6Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FRSM3Y6Y",
     "description": "Wire Loom 1/4\", 1/2\", 3/8 Inch x 50 FT, Split Wire Loom Tubing Wire Conduit is a strong alternative worth comparing directly against the top pick. 1/4\", 1/2\", 3/8\", Each length: 50 feet, black. Our wire loom is made of high quality polyethylene.\n\nHydroMaxx® Flexible Polyethylene LDPE Non-Split Corrugated Wire Loom Tubing covers similar ground, though the electrical conduit temperature range -40f to 200f is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/4\", 1/2\", 3/8\", Each length: 50 feet, black",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XmddiA89L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DPG6C6C4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DPG6C6C4",
     "description": "8 mm) ID Black is a strong alternative worth comparing directly against the top pick. The cable management sleeve is a flexible cable sleeve that is not easy to kink or curl. 6ft / 2m; material: pe; color: black.\n\nHeld up against HydroMaxx® Flexible Polyethylene LDPE Non-Split Corrugated Wire Loom Tubing, both cover the basics equally well, what actually separates them is due to the open design, inner diameter measurements may vary by approx.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Cable management sleeve is a flexible cable sleeve that is not easy to kink or curl",

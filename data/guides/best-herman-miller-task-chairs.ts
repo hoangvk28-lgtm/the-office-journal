@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nZEDtsiZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00TXS2FR6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00TXS2FR6",
     "description": "Herman Miller Aeron Executive Office Chair-Stainless Steel is the strongest all-around choice here. Tension control /fully loaded chair. Rear tilt lock/ forward tilt / lumbar lumbar.\n\n12 Year warranty and 30 day money back, which is the main thing that distinguishes this pick from Herman Miller Classic Aeron Task Chair: Highly Adj w/PostureFit Support.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Tension control /fully loaded chair",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Go0DjWFdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000XYUKYY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000XYUKYY",
     "description": "Herman Miller Classic Aeron Task Chair: Highly Adj w/PostureFit Support is the priciest pick in this lineup. Posture fit, titanium, classic pellicle, zinc.\n\nThe Aeron chair by Herman Miller is, simply put, the best ergonomic chair you can buy, which is the main thing that distinguishes this pick from Herman Miller Aeron Executive Office Chair-Stainless Steel.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Posture fit, titanium, classic pellicle, zinc",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41XPT72xdxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B014V8TSO0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B014V8TSO0",
     "description": "Herman Miller Classic Aeron Task Chair: Highly Adj w/Lumbar Pad is a strong alternative worth comparing directly against the top pick. Herman Miller's patented kinemat tilt mechanism lets your neck, shoulders, hips, knees, and ankles pivot naturally. Unique breathable pellicle suspension dissipates the body heat that builds up while you work, keeping you cool and comfortable, while providing unparralleled support.\n\nHeld up against Herman Miller Aeron Executive Office Chair-Stainless Steel, both cover the basics equally well, what actually separates them is 12-Year Herman Miller warranty with official born-on-date sticker.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Herman Miller's patented kinemat tilt mechanism lets your neck",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41fiV8YcrAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08WJJMCW3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08WJJMCW3",
     "description": "Herman Miller Celle Chair is the most affordable pick here that still clears the capability floor for this category. This celle chair comes with highly adaptive padded armrests, so you can get the desired armrest height, width, and angle to take off the tension from the neck and shoulders. Experience the well suited reclining with this office chair featuring adjustable tension control.\n\nHerman Miller Aeron Executive Office Chair-Stainless Steel is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Adjustable lumbar",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vuJpAyaLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005DGXN46?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005DGXN46",
     "description": "Mirra Chair by Herman Miller: Fully Featured w/Forward Tilt is a strong alternative worth comparing directly against the top pick. Herman Miller mirra chair renewed to perfection by chairorama. Fully adjustable arms with rear tilt limiter and tensiion control mechanism.\n\nHerman Miller Aeron Executive Office Chair-Stainless Steel covers similar ground, though discontinued by the manufacturer warranty provided by chairorama is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A task chair's weight rating is a tested ceiling, not a comfortable everyday-use margin, so choose a rating comfortably above your actual weight if it'll see daily, all-day use.",
     "specs": [
       "Herman Miller mirra chair renewed to perfection by chairorama",
@@ -351,7 +351,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uKWprP71L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01DGI2CZ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01DGI2CZ8",
     "description": "Herman Miller Classic Aeron Chair is a strong alternative worth comparing directly against the top pick. Aeron size b provides optimal support for people 5'5\" to 6'2\" and 150 to 230 pounds, posture fit supports the base of the spine for healthy posture. Patented pellicle woven suspension textile weaves together two unique materials with elastic properties to make the seat.\n\nAgainst Herman Miller Aeron Executive Office Chair-Stainless Steel, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Fixed arms can hit a desk's underside or block you from rolling in close enough to type, so check the arm height and your desk's clearance before assuming any armed chair fits.",
     "specs": [
       "Aeron size b provides optimal support for people 5'5\" to 6'2\"",

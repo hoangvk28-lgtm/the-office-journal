@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,693",
     "imageUrl": "https://m.media-amazon.com/images/I/41sW5lDV5eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS",
     "description": "On price, it comes in below VERSADESK PowerPro 36 Inch Electric Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Requires a large desk to accommodate the full footprint.",
     "specs": [
       "46 inch platform, triple-monitor mount"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41M1ekKczDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0864RSM5S",
     "description": "Not a dedicated triple-monitor mount system, but a wide open platform with electric lift, giving three thin-bezel monitors a realistic chance to fit with tight but usable spacing.\n\nOn the other side, Open platform, not a dedicated triple-monitor mount; verify width fits your setup.",
     "specs": [
       "36 inch open platform, electric lift"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "497",
     "imageUrl": "https://m.media-amazon.com/images/I/41jeNZ2uiSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08KFPDGX1",
     "description": "The 40 inch version of the VERSADESK PowerPro, sharing the same review pool as the 36 inch model, with more platform width for a three-monitor setup.\n\nOn the other side, Open platform, not a dedicated triple-monitor mount.",
     "specs": [
       "40 inch open platform, electric lift"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8",
     "reviews": "63",
     "imageUrl": "https://m.media-amazon.com/images/I/31jvlJZc1RL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GLCF1JM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GLCF1JM",
     "description": "The only converter in this comparison combining an explicit triple-monitor mount system with electric lift, at the highest price in this comparison.",
     "specs": [
       "Triple monitor mounts, electric lift"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9",
     "reviews": "22",
     "imageUrl": "https://m.media-amazon.com/images/I/41J+LChTT-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CV298XR3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CV298XR3",
     "description": "Triple Monitor Electric Standing Desk Converter in this ranking, it's priced lower than Mount-It! Triple Monitor Electric Standing Desk Converter.",
     "specs": [
       "48 inch platform, triple-monitor mount kit"

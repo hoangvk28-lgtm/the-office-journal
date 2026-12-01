@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "Automatic fan-speed adjustment based on measured temperature suits the sustained, hours-long loads common to video editing and compilation work, rather than the short bursts a fixed-speed pad assumes. A 140mm brushless fan rated up to 3000 RPM sits in an airtight pressure chamber, and three magnetic frames adapt the footprint from a 14 inch laptop up to an 18 inch one, covering the full MacBook Pro size range.\n\nAutomatic adjustment suits sustained editing and compile workloads. On price, it's actually priced above Laptop Cooling Pad for MacBook Air Pro 14 15 16 17 Inch, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Overkill if your workload is mostly light use.",
     "specs": [
       "Auto fan-speed adjustment by temperature",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51sHd2DFdML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GK23SC1C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GK23SC1C",
     "description": "This pad is explicitly designed for MacBook's metal unibody chassis, combining semiconductor cooling with an integrated scroll fan rather than a generic bottom-mounted design. On a MacBook Pro, which already runs active internal fans, this external unit works alongside that existing system, targeting the aluminum chassis surface temperature that affects wrist comfort during long sessions.\n\nOn the other side, CVT control has a learning curve versus a simple switch.",
     "specs": [
       "Semiconductor cooling + integrated roller fan",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "This is the only pad in this guide with a specific documented temperature reduction figure, a stated 44 degree Celsius CPU and GPU drop within 90 seconds under 4K rendering, a workload comparable to heavy video export on a MacBook Pro. 5 inch turbo fan with sealed foam and a removable dust filter back that claim, and the reinforced chassis suits the larger 16 inch MacBook Pro specifically.\n\nOn the other side, High price relative to simpler picks.",
     "specs": [
       "5.5\" turbo fan with sealed foam",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "Five fans running in staged 1, 4, or 5-fan modes give real flexibility for a MacBook Pro user whose workload varies between light document editing and heavier compile or export sessions. The dual USB hub means the pad's own power draw doesn't cost a port, a smaller concern on Pro models with more native ports than a base Air but still convenient.\n\nThe real tradeoff against that pick: No documented sustained-load temperature figure.\n\nOn the other side, Running all 5 fans is audible in a quiet room.",
     "specs": [
       "5 fans, staged 1/4/5-fan control",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Jqy02xExL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN",
     "description": "A stated noise level under 40dB makes this a strong pick for a MacBook Pro user working long sessions in a shared space, like a co-working desk or home office near others. Nine fans with stepless speed control up to 2600 RPM aim for 360 degree coverage, and LED brightness syncing to fan speed gives a visual cue without checking a switch.\n\nOn the other side, Stepless control lacks marked presets.",
     "specs": [
       "9 fans, stepless speed to 2600 RPM",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Three 110mm fans at a fixed 1200 RPM keep this design simple, USB powered with no external adapter and a pass-through port so you're not sacrificing a connection on your MacBook Pro. The listing lists Apple MacBook Pro Air by name among compatible brands, though as with the other generic pads here, exact vent alignment depends on your specific generation.\n\nOn the other side, Fewer, smaller fans than higher-tier picks.",
     "specs": [
       "3 fans, 1200 RPM",

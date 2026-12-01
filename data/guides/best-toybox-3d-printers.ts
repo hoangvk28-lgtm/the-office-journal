@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Xr+81AvpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4NYL6J",
     "description": "FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is our overall pick in this lineup. Experience hassle-free 3D printing with the adventurer 5m series. Quick 3-second nozzle changes, a high-flow 32mm3/s nozzle, and fast 35-second warm-up to 200°c deliver stable high-speed printing.\n\nFLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System covers similar ground, though combines a 280°c direct drive extruder with dual-fan cooling and vibration compensation is what tips the choice one way or the other.\n\nThis makes sense for anyone who want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "One-click automatic printing",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41QJrtDu-IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4RG161",
     "description": "FLASHFORGE Adventurer 5M Pro 3D Printer with 1 Click Auto Printing System is the priciest pick in this lineup. Powered by an all-metal corexy frame and 20,000mm/s2 acceleration, adventurer 5m pro reaches speeds up to 600mm/s.\n\nAgainst FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Powered by an all-metal corexy frame",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ReQwXRkLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYRNHYXW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYRNHYXW",
     "description": "Magic Jimmy 3D Printer for Kids is a strong alternative worth comparing directly against the top pick. Ai craft, ai doodle, ai minime and minimakie, draw, design, customize and print your own 3D creations. The enclosed printing chamber keeps all hot components and moving parts away from children at all times.\n\nFLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Ai-powered design tools built for kids",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31iURSU5R7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D17TMWFB",
     "description": "Bambu Lab A1 3D Printer is a strong alternative worth comparing directly against the top pick. Experience unparalleled speed and precision with the bambu lab a1 3D printer. Unlock your creativity with vibrant and multi-colored 3D prints.\n\nFLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling lands in a similar spot overall, but the deciding factor between the two is achieve consistently smooth prints with active flow rate compensation.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "High-speed precision",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i6a7JxBfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H79YS84J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H79YS84J",
     "description": "Ugee Funbox 3D Printer for Kids is a strong alternative worth comparing directly against the top pick. 12,000+ Toys with endless diy fun:​imagine a home toy factory. 360°Safeshield & UL greenguard certified:​safety and clean air you can trust.\n\nDesigned as a 3D printer for kids, so easy to use, a detail worth checking closely before choosing between this and FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "12,000+ Toys with endless diy fun:​imagine a home toy factory",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41twlUtphmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GWQP432M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GWQP432M",
     "description": "24V Adapter for Toybox 3D Printer for Beginners and Kids with Fast Printing is a low-cost pick that doesn't skip the essentials. Input: 100-240v 50-60hz output 24v 2a. Toybox 3D printer for beginners and kids with fast printing.\n\nWeighing this against FLASHFORGE Adventurer 5M 3D Printer with Fully Auto Leveling, your safety is our top priority ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Power specification",

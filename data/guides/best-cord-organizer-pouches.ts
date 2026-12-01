@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51BfF3jL-wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7QQVMRT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7QQVMRT",
     "description": "FYY Electronic Organizer is our overall pick in this lineup. This electronic organizer travel case made of high quality durable waterproof oxford and soft sponge inside to secure your gadgets in place and deliver a quick access whenever you want. Comes with a comfortable hand strap for easy carrying; you may carry it in your hand when heading out.\n\nSet next to BAGSMART Electronics Organizer Travel Case for Cords Chargers Phones, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "7.5\" X 4.3\" x 2.2\"",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gNQnV-A9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DG4LPKTR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DG4LPKTR",
     "description": "BAGSMART Electronics Organizer Travel Case for Cords Chargers Phones is a strong alternative worth comparing directly against the top pick. Our dual-layer electronics organizer bag is crafted with a chic fluffy quilting design, providing a stylish yet functional way to keep your tech essentials in order. 3\"h, this lightweight organizer offers generous space without compromising on portability.\n\nFYY Electronic Organizer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Streamlined storage solution",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51s2p-kGhjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B017SKRWL4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B017SKRWL4",
     "description": "BAGSMART Large Electronic Organizer Travel Case for Tech Accessories is a strong alternative worth comparing directly against the top pick. This electronics organizer bag features 2 zippered mesh pockets fits phones, standard power banks, 4 elastic loop pouches for small items, 2 elastic loop pouches for wireless headphones and small chargers. 2\" h, compact but substantial size fits your intended bag or space.\n\nSet next to FYY Electronic Organizer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Compatible space",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bkqVa-vPS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0924H4XB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0924H4XB9",
     "description": "FYY Electronic Organizer is the best-value option in this roundup, priced lowest without a real capability gap. This electronic organizer travel case made of high quality durable waterproof oxford and soft sponge inside to secure your gadgets in place and deliver a quick access whenever you want. Comes with a comfortable hand strap for easy carrying; you may carry it in your hand when heading out.\n\nAgainst the other picks in this comparison, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "7.5\" X 4.3\" x 2.2\"",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ILtjZSHaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PTP17LK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PTP17LK",
     "description": "MATEIN Electronics Organizer Travel Case is a strong alternative worth comparing directly against the top pick. 5 inches (similar to a 10-inch tablet, or smaller than letter size), this cord organizer will be a well suited helper while you are on travel or business trip. Gadget storage case has 3 removable padded dividers, so you can design the layout as you wish to keep all your electronic travel accessories in well suited order.\n\nSide by side with FYY Electronic Organizer, the real difference worth noting is waterproof & protected - the cable case is made of waterproof and shockproof material.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Compact & portable - size",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51vaGP-2QuL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BNHSH34M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BNHSH34M",
     "description": ", These patent pending pouches are specifically designed to make storage and retrieval of your device cables, simple and easy. Have you ever experienced your USB cable not connecting or not charging your device?\n\nSide by side with FYY Electronic Organizer, the real difference worth noting is, Consider cable caddies as packing cubes for your cables and accessories.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "USB cable storage",

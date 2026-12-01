@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y3uxz374L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08G8CKSWK",
     "description": "The VEIKK VK1200 V2 is the pick if drawing directly on a screen is non-negotiable, but it sits above a $100 budget: it was listed at about $143 at the time of writing.\n\nVEIKK lists an 11.6-inch fully laminated display with anti-glare glass, and a battery-free pen with tilt support and 16,384 pressure levels. Lamination reduces the gap between pen tip and image, which is the main thing that makes a pen display feel direct.\n\nA pen display also needs cable connections to your computer and desk space for the screen itself. If the budget is fixed, any of the screenless tablets below does the same basic job for a fraction of the price.",
     "specs": [
       "Display: 11.6\" fully laminated, anti-glare glass (per manufacturer)",
@@ -66,7 +66,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XyiBg5lAS._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B092QL5HFK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B092QL5HFK",
     "description": "The HUION H420X is the least expensive way to try pen input: a 7mm-thick, 167g tablet with a battery-free pen offering 8,192 pressure levels.\n\nHUION lists a 300 pps report rate and compatibility with Windows 7 or later, macOS 10.12 or later and Android 6.0 or later. Its small size makes it easy to carry and to fit beside a keyboard.\n\nThat size is also its limit: a small drawing area means shorter strokes map across the whole screen, which can feel twitchy on a large monitor. It suits signatures, note markup and first experiments more than extended illustration.",
     "specs": [
       "Thickness / weight: 7mm / 167g",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QUDvbQX0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B079HL9YSF",
     "description": "The Wacom Intuos Small is the choice if you want the most established brand and drivers within budget. It uses Wacom's EMR battery-free pen technology, which Wacom describes as feeling like pen on paper.\n\nWacom says it works with any software program, for drawing, photo and video editing, design and document markup. Its practical advantage is the maturity of Wacom's driver support rather than a longer spec sheet.\n\nLike the H420X, it is a small tablet, and it costs more than several larger alternatives here. If you want the most drawing area for the money, a UGEE or XOPPOX pad offers more.",
     "specs": [
       "Pen: Wacom EMR, battery-free",
@@ -127,7 +127,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ksr0Ee8BL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07P82FSFW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07P82FSFW",
     "description": "The UGEE M708 is the better fit if you want more room to draw: UGEE describes a large active drawing space and an ambidextrous design for left- and right-handed users, with a pen holder and extra pen tips included.\n\nThe listing mentions 16,384-level passive stylus technology and compatibility with multiple operating systems and applications.\n\nOther M708 listings in this guide cite 8,192 pressure levels, so confirm the pen specification on the listing you buy from. Its larger size also takes more desk space than the HUION or Wacom.",
     "specs": [
       "Active area: large (exact size listed on the product page)",
@@ -157,7 +157,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41iZmynD2WL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07XYN3HDX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07XYN3HDX",
     "description": "This UGEE listing is hard to separate from the M708: its specifications reference the M708's pen and list compatibility with Windows 7 through 11 and other operating systems.\n\nIt was priced within a few dollars of the M708 at the time of writing, and the listing summary gives no size or pressure figures of its own.\n\nWe would treat it as an alternative listing rather than a distinct choice: compare both UGEE pages and buy whichever shows the configuration you want at the lower price.",
     "specs": [
       "Pen: UGEE M708 pen referenced",
@@ -187,7 +187,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VNZjRAQ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B075T6MTJX",
     "description": "The HUION Inspiroy H640P is the pick if you want shortcut keys on a compact pad: six customizable press keys can be set to undo, zoom, brush switch or save, so your hand stays on the tablet.\n\nIt uses HUION's battery-free PW100 pen with 8,192 pressure levels, and HUION lists support for Mac, Windows, Linux and Android 6.0 or later.\n\nAt 6 x 4 inches, it is small, similar in role to the Wacom Intuos Small, and it costs little more than the H420X, which lacks the keys.",
     "specs": [
       "Size: 6 x 4\"",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UNYNGpeHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TC1N6JS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TC1N6JS",
     "description": "The XOPPOX tablet leans toward office use: XOPPOX lists compatibility with Microsoft Word, Excel and PowerPoint alongside drawing apps, which suits annotation and handwritten notes on a work computer.\n\nIt has a battery-free pen with 8,192 pressure levels and shortcut keys, and supports Windows XP through 11, Android 4.4 and later, and macOS 11 or later.\n\nThe listing states it is not compatible with iPhone, iPad or Chromebook, so check your devices first. It is a smaller brand than HUION, Wacom or UGEE.",
     "specs": [
       "Pen: battery-free, 8,192 levels",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41UGaWTwb5L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06WLGJDX5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06WLGJDX5",
     "description": "This Graphics Drawing Tablet listing, which describes a UGEE M708, offers the largest stated active area here at 10 x 6 inches, plus the most complete kit: a pen stand, eight replacement nibs, a nib ring, a two-finger glove, a cleaning brush and a cloth.\n\nThe listing describes a papery-textured surface and a tilt-supporting pen with 8,192 pressure levels, and compatibility with Windows 7 to 11, macOS 10.10 or later, Chrome OS 88 or later and Linux.\n\nIt is the most expensive screenless tablet here at the time of writing, though still about half the $100 budget. If you don't need the extras or Chromebook support, the UGEE M708 listing is cheaper.",
     "specs": [
       "Active area: 10 x 6\"",

@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51c1uDWDoaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B5STNV6J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B5STNV6J",
     "description": "This is the only pick in this comparison combining genuine fireproofing, rated to withstand temperatures up to 2200 degrees Fahrenheit using 3-layered silicone-coated fiberglass, with 4 durable 360-degree movable wheels that let you roll it wherever needed rather than carrying it by handle. Each wheel includes a brake to lock the box in place, and wheels can be removed entirely if you'd rather not use them.\n\nIts multi-layer design includes 8 passport mesh bags, 16 card slots, 4 USB pockets, 2 mesh bags, 4 outer pockets, and 1 large main pocket, the most extensive organizational system in this comparison.\n\nBest for buyers who want both genuine fireproofing and wheeled mobility together, a combination no other pick in this comparison offers.",
     "specs": [
       "2200 degrees F rated, 3-layer fiberglass, 4 lockable wheels",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q4Dj-+dCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTJWWDQZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTJWWDQZ",
     "description": "This pick trades a traditional file-box shape for a hard-shell case combining fireproof heat-insulated cotton material with 13 labeled accordion pockets, 1 zipper pocket, 4 pen slots, 14 card slots, 4 passport holders, and 2 mesh bags, a different organizational approach from the box-style picks in this comparison. It has passed the UL94 -V0/5VA flame retardant test and is specifically designed to also fit a laptop alongside documents.\n\nIts non-dusty material actively repels dust, hair, and stains for long-term cleanliness, and the expandable 3 to 4 inch thickness accommodates a growing collection of documents. The built-in combination lock requires no keys, and its lighter, more portable form factor makes it easier to grab and go in an emergency than a bulkier fireproof box.\n\nBest for buyers who want fireproof protection for both documents and a laptop in one grab-and-go case.",
     "specs": [
       "Fireproof cotton, UL94 -V0/5VA tested, expandable to 4 in",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51cotb9KcyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQX9RJ5L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQX9RJ5L",
     "description": "99, this box remains rated for the highest fire-resistance temperature across this entire comparison at 5200 degrees Fahrenheit, using thickened silicone-coated fireproof cotton and an aluminum foil lining that resists melting under repeated high-heat testing. Its PP board construction won't warp and holds a minimum of 150 lbs, more structural rigidity than a soft-sided accordion case provides.\n\nIts mesh pockets on the lid lining and box sides protect cards, CDs, USBs, and passports alongside the main letter and legal file compartment, and a reflective strip design helps you locate it quickly during an emergency, even at night.\n\nBest for buyers who want the single highest fire-resistance rating available without paying for wheels or a laptop-specific design.",
     "specs": [
       "5200 degrees F rated, UL94 -V0/5VA tested",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413-Oo3OOSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H9QZCCK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9QZCCK2",
     "description": "For buyers who want wheeled mobility without paying for fireproof rating, this box remains the budget anchor in this comparison, with smooth-rolling lockable casters that let it glide from desk to shelf without lifting. Its built-in combination lock protects sensitive documents, and the rigid lid prevents folder tabs from bending during storage.\n\nMade from BPA-free, UV-resistant plastic that won't warp, fade, or yellow, it's built for years of everyday use rather than disaster protection specifically, and at 12 by 10 by 15 inches it comfortably fits standard letter-size hanging file folders.\n\nBest for budget-focused buyers who want rolling mobility and basic lockable security without paying for fireproof materials.",
     "specs": [
       "Smooth-rolling lockable casters",

@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41HgpVRGRnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C",
     "description": "This is not a gel cooling pad, it is a fan-driven pad with a soft neoprene base, and we want to be direct about that distinction upfront. The neoprene provides cushioned comfort against your lap while dual USB-powered fans handle the actual heat dissipation through an open mesh top.\n\nCushioned neoprene base is comfortable on a lap. On price, it comes in below Targus Chill Mat for up to 16-Inch Laptop, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Fan noise, however light, versus gel's complete silence.",
     "specs": [
       "Soft neoprene base (not gel)",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41gz99dN58L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00439G59E?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00439G59E",
     "description": "Another fan-based pad, this one uses dual fans powered directly through your laptop's USB-A port with no separate power brick needed. Rubber grips hold the laptop in place and also protect the desk or lap surface underneath from heat transfer.\n\nOn the other side, Continuous fan noise versus gel's silent operation.",
     "specs": [
       "Fan-based cooling (not gel)",
@@ -262,7 +262,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/412Uv1YKYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ",
     "description": "This pad uses an aluminum alloy surface and a single fan, not gel, offering a different passive-plus-active cooling combination than what gel technology promises. The aluminum surface itself provides some passive heat conduction, closer in spirit to a gel pad's passive concept, while the fan adds continuous active airflow on top.\n\nOn the other side, Still requires USB power for the fan.",
     "specs": [
       "Aluminum alloy surface (not gel)",

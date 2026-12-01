@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+dXlSCUBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0125HR2ZG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0125HR2ZG",
     "description": "This 900VA/480W UPS is the highest-capacity pick in this comparison, using simulated sine wave technology to safeguard desktop computers, workstations, networking devices, and home entertainment equipment. Its 12 NEMA 5-15R outlets split evenly into 6 battery-backup-and-surge-protected outlets and 6 surge-only outlets, double the battery-backup outlet count of the smaller units at lower tiers.\n\nIts data line protection specifically prevents power surges traveling through telephone lines from damaging connected electronics, and Automatic Voltage Regulation corrects minor power fluctuations without draining the battery by switching to backup power unnecessarily. Backed by a 3-year warranty including the battery and a substantial $200,000 Connected Equipment Guarantee, with free PowerPanel management software included.\n\nBest for buyers who want the highest capacity, most battery-backup outlets, and the strongest documented warranty in this comparison.",
     "specs": [
       "900VA/480W, 12 outlets (6 battery+surge, 6 surge-only)",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ceJ0z5B6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00DBAA696?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00DBAA696",
     "description": "This UPS's ECO Mode automatically turns off power to computer peripherals connected to specific ECO-controlled outlets when it detects your computer is off or in sleep mode, a genuine energy-saving feature that reduces standby power usage and lowers energy costs over time. Its 12 total outlets split into 6 battery-backup-and-surge-protected outlets and 6 surge-only outlets, 3 of which are ECO controlled.\n\nIts multifunction LCD panel displays immediate, detailed information on battery and power conditions, letting you monitor status at a glance rather than relying on simple indicator lights alone. Backed by a 3-year warranty including the battery and a $100,000 Connected Equipment Guarantee, with free PowerPanel Personal Edition management software.\n\nBest for buyers who want genuine ECO Mode energy savings alongside a full-featured LCD status panel.",
     "specs": [
       "12 outlets (6 battery+surge, 6 surge-only, 3 ECO controlled)",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31pgnLVo0dL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B005GZRUZW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B005GZRUZW",
     "description": "This mid-size UPS is specifically sized for computers, WiFi routers, modems, external drives, NAS devices, and smart-home IoT devices, providing solid runtime coverage at a 100W load for a meaningful backup window during an outage. Its 8 well-spaced outlets split into 4 battery-backup-and-surge-protected outlets and 4 surge-only outlets.\n\nInstant status indicators and mutable audible alerts provide quick UPS status updates without needing to check an app or LCD panel, and the battery is user-replaceable using the genuine APC replacement battery Model APCRBC110, sold separately. Backed by a 3-year warranty and $75,000 Equipment Protection.\n\nBest for buyers who want solid mid-size capacity with a user-replaceable battery at a lower price than the LCD-equipped picks.",
     "specs": [
       "650VA/390W, 8 outlets (4 battery+surge, 4 surge-only)",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Jn74szgzL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0019804U8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0019804U8",
     "description": "This UPS remains the budget anchor in this comparison, specifically sized for computers, WiFi routers, modems, external drives, NAS devices, and smart-home IoT equipment. Its 8 well-spaced outlets split into 4 battery-backup-and-surge-protected outlets and 4 surge-only outlets, matching the layout of the pricier 650VA APC pick above.\n\nClear indicators and mutable audible alerts give quick UPS status updates, and the battery is user-replaceable with the genuine APC replacement battery Model RBC17, sold separately, keeping long-term maintenance straightforward. Backed by a 3-year warranty and $75,000 Equipment Protection.\n\nBest for buyers who want the lowest price in this comparison while still getting a user-replaceable battery and solid equipment protection.",
     "specs": [
       "550VA/330W, 8 outlets (4 battery+surge, 4 surge-only)",

@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "6,437",
     "imageUrl": "https://m.media-amazon.com/images/I/51LJJ4eL26L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9L8NQLW",
     "description": "On price, it comes in below 2 Pack 24 Inch Magnetic Computer Privacy Screen for Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify bezel clearance around your monitor's control buttons directly.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "23",
     "imageUrl": "https://m.media-amazon.com/images/I/41PL86m8b8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GYJ96RQ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GYJ96RQ6",
     "description": "The highest rating in this comparison, with a magnetic mount that's faster to remove for a desktop workstation that switches between private work and screen-sharing during meetings.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "On the other side, Single unit only, would need two separate purchases for a dual-monitor desk.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -270,7 +270,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "245",
     "imageUrl": "https://m.media-amazon.com/images/I/41bBVV2-y7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BXL2YK6R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXL2YK6R",
     "description": "Explicitly lists compatibility across HP, Dell, Asus, Acer and Samsung, useful reassurance for an office with mixed monitor brands rather than a single standardized model.\n\nThe real tradeoff against that pick: Compatibility reflects general sizing, not certified fit for a specific model.\n\nOn the other side, Compatibility reflects general sizing, not certified fit for a specific model.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "189",
     "imageUrl": "https://m.media-amazon.com/images/I/41JfBJ04jjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJBHHGPG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJBHHGPG",
     "description": "A matched 2-pack at the same competitive price as the IPROKKO pick, a confirmed 24 inch 16:9 fit without the added brand-compatibility marketing.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "1,564",
     "imageUrl": "https://m.media-amazon.com/images/I/41SBKw3J4ML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR63MZV",
     "description": "A well-reviewed 2-pack alternative to the Peslv top pick, at a higher price but with a substantial review history of its own.\n\nOn the other side, Higher price than the Peslv top pick despite a similar review profile.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -340,7 +340,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "370",
     "imageUrl": "https://m.media-amazon.com/images/I/41L+1zxJQ6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09ZL9SHJW",
     "description": "4 rating, a reasonable entry point for a single desktop monitor.\n\nThe real tradeoff against that pick: Single unit only.\n\nOn the other side, Single unit only.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "10",
     "imageUrl": "https://m.media-amazon.com/images/I/413Z8s4CqJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07YCTYQC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07YCTYQC1",
     "description": "This is a complete replacement monitor with a toggleable built-in privacy filter, not an attachable accessory, and belongs in a fundamentally different budget category than the other picks here.\n\nOn the other side, Only relevant if you're replacing the monitor itself, not adding privacy to an existing one.",
     "specs": [
       "24 inch IPS, built-in toggleable privacy filter",

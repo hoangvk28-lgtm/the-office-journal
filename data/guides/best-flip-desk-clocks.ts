@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41k3GTPieAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVLL412Y",
     "description": "This flip clock uses a genuine internal gear system to auto-flip each number card, delivering the classic flip-clock action in a clean white finish that works in most home office settings. Battery power keeps placement flexible on any desk or shelf.\n\nOn price, it comes in below FOSA Flip Desk Clock on price, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Auto internal gear flip mechanism",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41yZW1xjgmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CRBJJ6W4",
     "description": "Unlike the gear-driven picks in this guide, this flip clock uses a silent electronic movement, delivering the flip-card visual without the audible click. The walnut wood base adds genuine material quality and a more furniture-like presence than a plain plastic housing.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Walnut wood base",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41c1kZ9IKNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07PYN9YZN",
     "description": "Mooas is a recognized name in the flip clock space, and this compact table clock keeps a smaller footprint than the other picks here without sacrificing the genuine gear-driven flip action. The black finish is versatile across most desk styles.\n\nOn the other side, Verify current review data on the listing.",
     "specs": [
       "Auto flip mechanism",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41w5s9hs3NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVHVDSQM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVHVDSQM",
     "description": "This flip clock delivers the same core internal gear flip mechanism as the pricier picks above at a more accessible price point, a reasonable way to try the category before committing to a wood-base or larger centerpiece model. It carries the same auto-flip, no-manual-setting convenience as the rest of this guide.\n\nThe real tradeoff against that pick: Audible click on each flip.\n\nOn the other side, Verify current price and review data on the listing. The price wasn't listed at the time of research, so confirm current cost on Amazon before deciding.",
     "specs": [
       "Auto flip mechanism",

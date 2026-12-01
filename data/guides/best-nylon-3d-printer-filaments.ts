@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MSOXNOpOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D4QDTHPQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D4QDTHPQ",
     "description": "75mm is the top pick in this comparison. 20% Carbon fiber reinforced pa6: fiberon pa6-cf20 combines nylon 6 with 20% carbon fiber for high stiffness, strength, dimensional stability, and strong layer adhesion.\n\nWeighing this against SUNLU Nylon PA6-CF 3D Printer Filament, pa6 is moisture-sensitive ends up being the detail that matters most for most buyers.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "20% Carbon fiber reinforced pa6: fiberon pa6-cf20 combines nylon",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ChUeDLysL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVRX7TLS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVRX7TLS",
     "description": "SUNLU Nylon PA6-CF 3D Printer Filament is the premium option here, positioned above the rest on price. Sunlu pa6-cf reinforced nylon filament blends 80% pa nylon with 20% carbon fibers. Pa6-cf suitable for functional prototypes and end-use parts that must endure stress, this material excels in applications requiring high torsional, tensile, and impact strength.\n\n75mm, for optimal results, dry this filament before printing ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Extreme stiffness & heat resistance",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OyQNT+wpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GC54WSHX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GC54WSHX",
     "description": "75mm Polyamide 1KG is a strong alternative worth comparing directly against the top pick. Pa6 filament is crafted from a copolymer of nylon 6/66, resulting in a strong and tough thermoplastic polymer. High-temperature resistance and excellent impact strength: nylon 3D printer filament offers a heat deflection temperature (hdt) of up to 121c.\n\n75mm isn't in the essentials, it shows up in the high-integrity seal effectively prevents the pa filament from absorbing moisture.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "High stability and durability",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J2id2Rj-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C9QG5PTL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C9QG5PTL",
     "description": "75mm is the best-value option in this roundup, priced lowest without a real capability gap. Reject fragility and embrace true \"engineering-grade strength\" designed for real-world use. 75 mm is engineered with reliability at its core.\n\n75mm, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Reject fragility and embrace true \"engineering-grade strength\" designed for real-world use",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51Rakjva2NL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FB2RS3P1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FB2RS3P1",
     "description": "75mm is a strong alternative worth comparing directly against the top pick. Sunlu nylon filament has tensile strength and bending strength exceeding that of regular pla/ABS, ensuring durability. Pa 3D printer filament resists damage from abrasion and friction, it very suitable for high-stress parts such as gears and bearings, and has excellent drop resistance.\n\n75mm, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Excellent drop resistance",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51wIEZ4EzkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLFB2B5D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLFB2B5D",
     "description": "75mm 1kg is a strong alternative worth comparing directly against the top pick. 75mm nylon filament delivers over 10 times the toughness and impact resistance of standard pla. Ready to use straight out of the bag for first-time printing.\n\n75mm, the real difference worth noting is compatible with automatic material systems for smooth feeding.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Tougher material",

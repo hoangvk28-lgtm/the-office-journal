@@ -196,7 +196,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "7,992 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41EsewSK2nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07ZWK2TQT",
     "description": "This curved split keyboard connects over Bluetooth or a USB receiver and pairs with multiple devices, switching between them with a dedicated key.\n\nOn price, it's actually priced above Logitech Wave Keys Wireless Ergonomic Keyboard, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Split adjustment period for new users.",
     "specs": [
       "Bluetooth and USB receiver dual connectivity",
@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "2,972 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4114VdW9JcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNY72VD",
     "description": "A one-piece wave-shaped frame that connects over Bluetooth or a USB receiver, avoiding the split-half battery imbalance question entirely since it is a single unit with one battery. That makes battery logistics simpler than a fully split wireless keyboard, at the cost of the split's larger ergonomic benefit.\n\nOn the other side, Verify multi-device pairing slot count on current listing.",
     "specs": [
       "Bluetooth and USB receiver connectivity",
@@ -254,7 +254,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,624 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41O4m5cUOVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BKKYRQ31",
     "description": "4G USB receiver rather than Bluetooth, a connection type that tends to hold up more consistently during long sustained typing sessions than Bluetooth on some budget hardware. It ships with a built-in cushioned palm rest, avoiding a separate accessory purchase.\n\n4G connection type generally stable for sustained sessions.\n\nOn the other side, Fixed split angle, not tenting-adjustable.",
     "specs": [
       "2.4G USB wireless receiver",
@@ -284,7 +284,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "1,488 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Z1xwT6cFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ6SJF2V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ6SJF2V",
     "description": "A Bluetooth ergonomic keyboard with backlit keys, useful for anyone glancing at the keys occasionally rather than a genuine touch typist. Backlighting on a wireless keyboard does draw more power, so expect somewhat shorter battery life between charges than a non-backlit equivalent, a tradeoff worth weighing against the convenience.\n\nThe real tradeoff against that pick: Backlighting reduces battery life versus non-backlit models.\n\nOn the other side, Verify multi-device pairing slots on current listing.",
     "specs": [
       "Bluetooth wireless connectivity",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "343 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41ogsiz47VL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTNZSXLG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTNZSXLG",
     "description": "A wave-shaped single-piece frame built around Mac-specific key legends and shortcuts, pairing over Bluetooth or a USB receiver like its Windows-oriented sibling. Because it's a one-piece design rather than a true split, battery logistics stay simple with a single rechargeable cell rather than two independently draining halves.\n\nOn the other side, Verify current pairing slot count on listing.",
     "specs": [
       "Bluetooth and USB receiver connectivity",
@@ -343,7 +343,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "1,488 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41q4ds4LGsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCVVBT3C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCVVBT3C",
     "description": "The full-size version of the EK01 Plus keeps the number pad that the white silver model in this guide is missing, useful for anyone doing regular spreadsheet or data entry work who still wants Bluetooth and a curved ergonomic layout. It pairs over Bluetooth the same way, with the same backlit-key battery tradeoff to weigh.\n\nOn the other side, Verify multi-device pairing slots on current listing.",
     "specs": [
       "Bluetooth wireless connectivity",
@@ -373,7 +373,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from Amazon ratings",
     "reviews": "132 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/4111FGMHFCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6ZZ95GB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6ZZ95GB",
     "description": "A lower-priced wireless option that adds 15 RGB backlight modes on top of the curved ergonomic layout, aimed at buyers who want visual customization without paying premium prices.\n\nOn the other side, RGB backlighting draws more battery power.",
     "specs": [
       "Wireless connectivity",

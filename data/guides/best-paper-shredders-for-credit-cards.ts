@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 77,112 Amazon ratings",
     "reviews": "77,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31QbluTUmKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6LZ8S34?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6LZ8S34",
     "description": "7 inches, 5 x 18mm), the smallest particle dimension disclosed among the credit-card-capable picks in this guide, a real security advantage for chip destruction over coarser P-3 alternatives.\n\nThe listing explicitly cautions against metal credit cards specifically, a distinction worth noting since not all 'credit card' shredding claims cover every card material.\n\nThat said, short 3-minute continuous run time.",
     "specs": [
       "8-sheet manual feed, P-4 cross-cut, 5x18mm particles",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 77,112 Amazon ratings",
     "reviews": "77,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31WGmZ4xo0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6LXGNY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6LXGNY1",
     "description": "Identical specs to the rank-1 pick, the same P-4 rating and fine particle size, just in a white finish rather than black.\n\nChoose this over the rank-1 pick purely based on which finish matches your space.",
     "specs": [
       "8-sheet manual feed, P-4 cross-cut, 5x18mm particles",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 77,112 Amazon ratings",
     "reviews": "77,112 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31GNS0CdNOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6LZG69W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6LZG69W",
     "description": "2 inches, 5 x 30mm) than the P-4 picks above, a meaningfully coarser destruction for a card's chip and magnetic stripe. Higher 12-sheet paper capacity and a longer 9-minute run time are real advantages if paper volume matters more to you than maximum card security.\n\nIf credit card chip destruction specifically is your top priority, the P-4 picks above offer finer particles for that purpose.",
     "specs": [
       "12-sheet manual feed, P-3 cross-cut, 5x30mm particles",
@@ -276,7 +276,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from 1,194 Amazon ratings",
     "reviews": "1,194 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41QmnUvb1tL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C6LXQTST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C6LXQTST",
     "description": "5 x 12mm), a superior card-chip destruction level even compared to the rank-1/2 picks. Also destroys CDs and DVDs alongside credit cards, a broader media-destruction capability than the basic P-4 picks above.\n\nCaster wheels and a pull-out bin add mobility and convenience, at a higher price than the simpler P-4 picks.\n\nThe standout detail is that also destroys CDs and DVDs, not just cards. Balancing that out, higher price than the basic P-4 picks.",
     "specs": [
       "8-sheet manual feed, P-4 micro-cut, 4.5x12mm particles (finest in this guide)",
@@ -305,7 +305,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,517 Amazon ratings",
     "reviews": "1,517 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31sWapqhQCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJR7KXJX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJR7KXJX",
     "description": "The highest paper capacity in this guide at 15 sheets, with durable alloy cutters explicitly noted to handle credit cards and CDs/DVDs alongside staples and clips, a robust all-around blade set. Its P-4 particle size (13/64 x 1-37/64 inches) is coarser than the finest picks above but still meets the high-security tier.\n\nA solid choice if you want to combine high paper capacity with confirmed durable card-handling in one unit.\n\nDurable alloy cutters explicitly rated for cards and media.",
     "specs": [
       "15-sheet manual feed, P-4 cross-cut",
@@ -334,7 +334,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 9,810 Amazon ratings",
     "reviews": "9,810 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31wkQYg97oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09MHR4457?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09MHR4457",
     "description": "5-gallon bin, shredding credit cards one at a time alongside junk mail and staples.\n\nA reasonable mid-range choice between the smallest 8-sheet picks and the highest-capacity 15-sheet pick above.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "10-sheet manual feed, P-4 cross-cut, 5x18mm particles",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 8,974 Amazon ratings",
     "reviews": "8,974 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31jH9nhLBBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKXGNDLT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKXGNDLT",
     "description": "5-gallon bin, shredding cards, clips, and staples into small particles.\n\nA reasonable choice if you want micro-cut card security specifically at a higher paper capacity than the 8-sheet Amazon Basics micro-cut pick.",
     "specs": [
       "10-sheet manual feed, P-4 micro-cut, 5x12mm particles",
@@ -392,7 +392,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,685 Amazon ratings",
     "reviews": "1,685 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/310qS+3q87L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5XPJ524",
     "description": "Shreds CDs, credit cards, and staples alongside 12-sheet paper capacity, with a long 15-minute continuous run time for bulk sessions that happen to include occasional card destruction. Jam-proof reverse helps if a card causes a snag.\n\nA reasonable all-around pick if card shredding is an occasional feature you need rather than the primary use case.\n\nShreds CDs and credit cards alongside high paper volume. That said, not the finest particle size in this guide.",
     "specs": [
       "12-sheet manual feed, P-4 cross-cut",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aLJ+Rf49L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJXSVBML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJXSVBML",
     "description": "DPVR E4 PC VR Headset is the strongest all-around choice here. Discover the dpvr e4, a powerful vr headset for PC designed for serious PC gamers and professional vr applications. Experience sharp, fluid visuals with the dpvr e4 PC vr headset, featuring a 3664 × 1920 fast lcd display and adjustable 72hz, 90hz, and 120hz refresh rates.\n\nSet next to HTC Vive Focus Vision, Mixed Reality and PC VR Headset + Controllers, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "PC vr headset for immersive gaming",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31kGuOz+jCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDRLX7V4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDRLX7V4",
     "description": "HTC Vive Focus Vision, Mixed Reality and PC VR Headset + Controllers is a strong alternative worth comparing directly against the top pick. The vive focus series offers standalone and PC vr experiences. Immerse yourself in low-latency viveport and steamvr gameplay.\n\nHeld up against DPVR E4 PC VR Headset, both cover the basics equally well, what actually separates them is connect in vrchat like never before.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "All-in-one vr solution",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ffmJ0KA0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CSSPX56G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CSSPX56G",
     "description": "Upgraded VR Headset for Nintendo Switch is the best-value option in this roundup, priced lowest without a real capability gap. The upgraded swith vr headset is compatible with nintendo switch and nintendo switch oled version, not for switch lite vertion. Turn on vr mode and experience super mario odyssey, breath of the wild, super smash bros, spice and wolf, captain toad, labo vr or other switch vr games, and you can also watch vr videos on youtube through switch.\n\nDPVR E4 PC VR Headset is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Upgraded switch vr headset",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MMPTYoYwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G6YYW3PB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G6YYW3PB",
     "description": "Pimax Crystal Light VR Headset for PC is a strong alternative worth comparing directly against the top pick. 6 million pixels, enjoy the pinnacle of clarity. Display, supporting local dimming and HDR, achieving high contrast and vivid colors.\n\nWeighing this against DPVR E4 PC VR Headset, glass aspheric lens, providing edge-to-edge clarity and reducing distortion ends up being the detail that matters most for most buyers.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "2880 X 2880 per eye resolution and 16.6 million pixels",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I2k3NGEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN",
     "description": "TECKNET VR Headset for Phone is a strong alternative worth comparing directly against the top pick. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Enjoy all-day comfort with the tecknet vr headset.\n\nDPVR E4 PC VR Headset is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Immersive 3D experience",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hoQRpAMfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6D5Q5M2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6D5Q5M2",
     "description": "HTC Vive XR Elite with Deluxe Pack, Mixed Reality and PC VR Headset + is a strong alternative worth comparing directly against the top pick. 0, vive deluxe strap, vive temple clips, and vive mr gasket. Bring captivating PC vr games to your all‐in‐one vr headset.\n\nDPVR E4 PC VR Headset covers similar ground, though no base stations needed with this standalone vr headset is what tips the choice one way or the other.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Includes deluxe pack vr accessories",

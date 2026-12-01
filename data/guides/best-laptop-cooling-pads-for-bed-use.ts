@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WX0LRwktL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DFY69GFS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DFY69GFS",
     "description": "\"For Bed\" appears directly in this product's own name, and its wood panel construction with metal legs rated for 80 pounds provides genuine rigidity over soft bedding, unlike a flexible flat pad that could sag into a mattress. A built-in USB cooling fan runs on top of the desk surface, not underneath where bedding could block it.\n\nExplicitly designed and named for bed use. On price, it comes in below MAX SMART Laptop Lap Pad with Mouse Pad, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Wood surface adds bulk versus plastic alternatives.",
     "specs": [
       "Explicitly for bed use",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41qFs-R9Q1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01G2RL026?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01G2RL026",
     "description": "This lap pad's listing explicitly names bed, sofa, and couch use, with a soft, detachable air-mesh cushion underneath specifically for comfort against soft surfaces, unlike a rigid desk-only design. A real USB cooling fan acts as a heat shield.\n\nOn the other side, Single fan, modest cooling power.",
     "specs": [
       "Explicitly stated for bed, sofa, couch use",
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41aQ9tiORbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07N9L5934?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07N9L5934",
     "description": "CRITICAL HONESTY NOTE: this pad has no fan, listed features do not describe an active cooling mechanism, cooling comes from a dual bolster cushion design specifically stated for comfort and airflow around the underside, distinct from the fan-equipped picks above. A solid, ventilated surface is stated to keep the laptop from overheating.\n\nOn the other side, Larger footprint may feel bulky in bed.",
     "specs": [
       "No active fan, dual bolster cushion for passive airflow",
@@ -291,7 +291,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Hk-fkvyYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074473Z6T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074473Z6T",
     "description": "\"For Bed Sofa Couch or Travel\" appears directly in this product's title, and its anti-slip surface with a double rubber strip on the bottom is specifically designed for a stable typing experience on soft, uneven surfaces. It also has no active fan, cooling comes from a stated heat shield material.\n\nThe real tradeoff against that pick: No active cooling fan, passive heat shield only.\n\nOn the other side, Least cooling power among the picks in this guide.",
     "specs": [
       "Explicitly for bed, sofa, couch, travel",

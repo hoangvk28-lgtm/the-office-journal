@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "3891",
     "imageUrl": "https://m.media-amazon.com/images/I/31NRp-xRm+S._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B000Z8R73U",
     "description": "This is not TL-15 certified, no evidence in our research confirms UL 687 testing for this specific model. It is, however, California DOJ certified as a gun safe, a distinct and genuine formal credential from a different standard. Two live-locking bolts, steel construction, and concealed hinges provide basic theft deterrence.\n\nBolt-down hardware is included for floor anchoring, and a confirmed interior light aids visibility. 78 cubic feet with the widest interior in our broader small-safe research, this is the strongest consumer-grade alternative here, explicitly not a substitute for genuine TL-15 protection.\n\nGenuine CA DOJ gun safe certification, a real formal credential.",
     "specs": [
       "NOT TL-15 certified, CA DOJ certified gun safe instead",
@@ -217,7 +217,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "834",
     "imageUrl": "https://m.media-amazon.com/images/I/41J3CS4nopL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPJHDZ2X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPJHDZ2X",
     "description": "No TL-15 certification confirmed in our research for this listing. At 20 pounds, weight alone provides some deterrent value, but this is meaningfully lighter than a TL-15 rated safe, which is typically a heavy, professionally installed unit. 3 seconds stores up to 30 registered fingerprints.\n\nA backup 3-8 digit PIN and two emergency override keys cover recovery, and an illuminated keypad with silent mode supports discreet access, genuine consumer-grade features that don't substitute for formal burglary-resistance certification.",
     "specs": [
       "NOT TL-15 certified, 20 lbs (lighter than a certified TL-15 unit)",
@@ -242,7 +242,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "412",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ze3nZUyLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F7LDLRLW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F7LDLRLW",
     "description": "Also no TL-15 certification confirmed. 4 access methods, fingerprint, numeric keypad, emergency key, and Type-C external power, offer strong consumer-grade redundancy, but this doesn't substitute for formal burglary-resistance testing. Two 20mm solid locking bolts and a 42mm thick door provide basic physical security.\n\nA bright interior LED helps visibility, and this offers a lower price than comparable biometric alternatives, worth choosing for its access flexibility, not as a TL-15 substitute.\n\nMost access-method redundancy among the non-certified alternatives here.",
     "specs": [
       "NOT TL-15 certified",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1326",
     "imageUrl": "https://m.media-amazon.com/images/I/41Q5YDqAEdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CKPF8GF9",
     "description": "No TL-15 certification confirmed for this listing. This is a useful general security safe, the largest capacity in our broader consumer safe research, with a removable shelf and three access methods including USB-C emergency power, but it is not certified burglary-resistant.\n\nPre-drilled mounting holes let you anchor it, a genuine anti-removal step for a consumer safe, though this is a meaningfully different security tier from a professionally installed, certified high-security unit.",
     "specs": [
       "NOT TL-15 certified",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "8214",
     "imageUrl": "https://m.media-amazon.com/images/I/41RK6qkncSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UG9HB1Q",
     "description": "An adjustable, removable interior shelf reconfigures for varied storage, and confirmed mounting to wall, floor, or shelf with four included expansion bolts provides genuine anti-removal anchoring for a consumer-grade product.\n\nThree operation indicator lights confirm keypad status, and two emergency override keys back up the keypad. A reasonable general safe, but not a substitute for certified burglary resistance if that's required.\n\nGenuine anchoring hardware and reconfigurable interior for consumer use.",
     "specs": [
       "NOT TL-15 certified",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "4957",
     "imageUrl": "https://m.media-amazon.com/images/I/41JIC2u6yIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D1X55SW4",
     "description": "A peg-mounting system offers genuine concealment for a consumer safe, and two separate access codes support shared access.\n\nThis is a reasonable general concealment-focused safe, but concealment is a different security strategy from certified burglary resistance, and the two shouldn't be conflated.\n\nGenuine concealment engineering for consumer use.",
     "specs": [
       "NOT TL-15 certified",
@@ -339,7 +339,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "22969",
     "imageUrl": "https://m.media-amazon.com/images/I/413jIpPxMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B078MYJYD5",
     "description": "No TL-15 certification confirmed, and at this price point, genuine UL 687 testing would be unusual. A magnetic auto-locking door and reinforced solid steel construction provide basic theft deterrence, at the lowest price in this comparison.\n\nThis is honest, proven, low-cost consumer security, not a substitute for certified burglary resistance, and we're presenting it as exactly that rather than implying a formal rating it doesn't have.",
     "specs": [
       "NOT TL-15 certified",

@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3170T4eTHNL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMXXPTVH?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMXXPTVH",
     "description": "5G switch mirrors the TL-SG108S-M2's Cat5e-compatible multi-gig upgrade path in a smaller form factor, delivering 25Gbps of switching capacity across 5 ports.",
     "specs": [
       "5x 2.5G ports, 25Gbps capacity",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/311mv6y46wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMFX748Y",
     "description": "5G speeds so it drops right into a mixed-speed network without configuration.\n\n5G upgrade works over existing Cat5e cabling, no need to rewire to Cat6 first, which meaningfully lowers the real cost of a multi-gig upgrade for LAN parties, home offices, or small studios.",
     "specs": [
       "8x 2.5G ports, 40Gbps capacity",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31XlNPusgFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJLPNQZ6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJLPNQZ6",
     "description": "5Gbps across all 8 RJ45 ports with 40Gbps switching capacity, no SFP complexity, just straightforward copper ports for gaming, home office, or LAN party setups.\n\nIt's plug-and-play with no software required, and the fanless design stays whisper-quiet even under demanding multi-device gaming or streaming loads.",
     "specs": [
       "8x 2.5Gb ports, 40Gbps capacity",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31IMn-shZ3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D54STHFZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D54STHFZ",
     "description": "5Gbps ports, auto-negotiating with existing Cat5e or Cat6 cabling, sharing the same fanless energy-efficient design as NETGEAR's Gigabit GS-series.\n\n5G speeds rather than a managed switch's added complexity.",
     "specs": [
       "8x 2.5G ports, fanless",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31MKWCBKliL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGL2PDZB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGL2PDZB",
     "description": "5GBASE-T ports with 40Gbps switching capacity, backed by TRENDnet's Lifetime Manufacturer Protection and NDAA/TAA compliance, in a durable metal housing with wall-mount flexibility.\n\nLike TRENDnet's other multi-gig switches, it's fanless for silent operation and works over existing Cat5e or better cabling without requiring a wiring upgrade.",
     "specs": [
       "8x 2.5G ports, 40Gbps capacity",
@@ -231,7 +231,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31jYxN6bQ9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08XWKF55C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08XWKF55C",
     "description": "5G spec sheet with the same 40Gbps switching capacity and lifetime protection, marketed specifically toward gaming setups needing low-latency multi-gig connectivity.",
     "specs": [
       "8x 2.5G ports, 40Gbps capacity",

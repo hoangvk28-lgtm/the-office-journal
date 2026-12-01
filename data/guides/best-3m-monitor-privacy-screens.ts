@@ -200,7 +200,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "21",
     "imageUrl": "https://m.media-amazon.com/images/I/418D3Lr-PvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07SB2BTVP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07SB2BTVP",
     "description": "Highest rating among confirmed genuine 3M SKUs. On price, it's actually priced above SightPro 24 Inch 16:9 Computer Privacy Screen Filter for Monitor, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Premium price over non-3M alternatives.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -224,7 +224,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "4,087",
     "imageUrl": "https://m.media-amazon.com/images/I/51P3ailXnSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07L6X8KDW",
     "description": "On the other side, Not a 3M product, if brand specifically matters to your purchase.",
     "specs": [
       "24 inch, 16:9 aspect ratio",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "7",
     "imageUrl": "https://m.media-amazon.com/images/I/41C-IA3SGoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B8QT2B1D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B8QT2B1D",
     "description": "3M's magnetic-attach system, branded 3M Comply, at a confirmed 24 inch, 16:9 full-screen fit, the most expensive genuine 3M SKU we found in this size.\n\nOn the other side, Highest price of the confirmed 3M SKUs.",
     "specs": [
       "24 inch, 16:9 aspect ratio, full screen",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2",
     "reviews": "310",
     "imageUrl": "https://m.media-amazon.com/images/I/31X1u3hO4hL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00433SNSQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00433SNSQ",
     "description": "2 rating than the smaller-sample 24 inch 3M picks.\n\nThe real tradeoff against that pick: Highest price of any pick in this comparison.\n\nOn the other side, Highest price of any pick in this comparison.",
     "specs": [
       "27 inch, 16:9 aspect ratio",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3",
     "reviews": "938",
     "imageUrl": "https://m.media-amazon.com/images/I/31DjyuCBmWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DLRP6FWP",
     "description": "Not a 3M product, included for direct comparison: this is a matched 2-pack that costs roughly half the price of a single 3M 27 inch filter, and adds blue-light filtering on top.\n\nOn the other side, Not a 3M product, if brand specifically matters to your purchase.",
     "specs": [
       "27 inch, 16:9 aspect ratio",

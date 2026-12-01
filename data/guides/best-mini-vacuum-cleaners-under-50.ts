@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ES4+OEA1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G7FS8VFY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G7FS8VFY",
     "description": "Vishui Mini Desk Vacuum Cleaner is the top pick in this comparison. Mini vacuum for desk is made of high quality clear plastic and acrylic panel, it feels and looks nice, the panel is similar to glass, with a chic display, stronger and safer. Mini vacuum cordless for desk easily cleans dust from desktops, computers, keyboards, and other surfaces; thanks to its handheld size, it effectively cleans hair and dust in different hard-to-reach places.\n\nAgainst Vizeusvac Car Vacuum Cleaner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Elegant construction",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41N6uUSCdlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FSKHQKKS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FSKHQKKS",
     "description": "Vizeusvac Car Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. The handheld vacuum cordless with 7 accessories supports multiple modes, such as vacuuming, blower, inflation, pump. The car vacuum portable cordless is equipped with a new generation japanese motor for high cleaning efficiency.\n\nVishui Mini Desk Vacuum Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "7-In-1 multifunctional cordless car vacuum cleaner",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Hwji9pb7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BYD5XB67",
     "description": "KMM Handheld Car Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. The electric vacuum cleaner features a built-in 4000mAh battery with a fast-charging port. With just one-click disassembly, you can easily empty the dust cup and clean the vacuum.\n\nAgainst Vishui Mini Desk Vacuum Cleaner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "Rechargeable battery & fast charging",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414vI6WoTbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4GH756X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4GH756X",
     "description": "Handheld Car Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. The cordless hand held vacuum has both suction and blowing capabilities, not only to remove dust and debris, but also to inflate. The handheld car vacuum has a suction of 9000pa and a high speed of 46000rpm.\n\nAgainst Vishui Mini Desk Vacuum Cleaner, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Cordless hand held vacuum has both suction and blowing capabilities",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21dJc4IXqVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07NVR2NTT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07NVR2NTT",
     "description": "Eureka NES215A Blaze 3-in-1 Swivel Handheld & Stick Vacuum Cleaner is a strong alternative worth comparing directly against the top pick. 3 In 1 design with onboard crevice tool allows you to customize your vacuum for your needs. Eureka's signature swivel steering improves maneuverability and cleaning efficiency when compared to standard stick vacuums.\n\nVishui Mini Desk Vacuum Cleaner is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cordless mini vacuum's suction power drops noticeably as the battery depletes, well before the battery actually dies, so real-world performance late in a charge cycle is weaker than the spec sheet's peak suction number suggests.",
     "specs": [
       "3 In 1 design with onboard crevice tool",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31yIWdDH9iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07QXWG93C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07QXWG93C",
     "description": "5 Peak HP Wet Dry Shop Vacuum is the priciest pick in this lineup. 5-gallon wet dry shop vac offers unparalleled mobility. Well suited to the home, garage, cars, trucks and vans.\n\nShop vacuum can be used as a blower for added versatility, a detail worth checking closely before choosing between this and Vishui Mini Desk Vacuum Cleaner.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A small dust cup capacity means frequent emptying during any real cleaning session, worth checking the actual cup size in milliliters rather than assuming compact size doesn't affect how often you'll need to stop and empty it.",
     "specs": [
       "Lightweight, 2.5-gallon wet dry shop vac offers unparalleled mobility",

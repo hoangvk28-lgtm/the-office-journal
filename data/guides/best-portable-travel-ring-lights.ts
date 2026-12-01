@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DFP3dJ-xL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2C9QT91?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2C9QT91",
     "description": "ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip is the top pick in this comparison. The selfie light has 3 light modes (white, natural, warm) from 2500k-6500k color temperature adjustable to meet all your needs, allowing you to be charming in any surroundings.\n\nVideo Conference Lighting Kit is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Best light effect cri 97+",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41A4zdsn9bL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08YJPJLFV",
     "description": "Video Conference Lighting Kit is a strong alternative worth comparing directly against the top pick. Acmezing video conference light has 5 color temperature: warm warm, warm white, natural white, daylight, cold white, adjustable range is 3200k to 6500k. The zoom light adopts ring design to produce a soft, pleasing light that helps to smooth shadows and hide skin imperfections.\n\nWeighing this against ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip, the USB charging cable brings us more power options ends up being the detail that matters most for most buyers.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Acmezing video conference light has 5 color temperature: warm warm",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tXlM+C6OL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H713N6RW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H713N6RW",
     "description": "Magnetic Portable Selfie Light for iPhone is a strong alternative worth comparing directly against the top pick. Our video conferencing lights have 3 color temperatures (cold/warm/natural), covering 3200k-6800k, and brightness adjustment. The mini design makes it more compact and convenient to carry.\n\nAgainst ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "More suitable brightness and color temperature",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51taeRRFx3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLHHV648",
     "description": "Evershop Ring Light for Laptop Desk Clip On, Small Computer Video Conference is the premium option here, positioned above the rest on price. 2025New upgraded ring light, using a new design concept. The evershop small ring light features a USB-powered design, excluding batteries, and can be used with PC/laptop/mobile power/charging plug, making it plug and play.\n\nSet next to ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "New adjustable multifunctional stand",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31ukTz1xxYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZB58CY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZB58CY",
     "description": "Portable Selfie Light for iPhone: Rechargeable Phone Fill Lights is a strong alternative worth comparing directly against the top pick. Cri 97+ best light effect: this selfie light emits soft and even light, naturally grinding the skin and capturing good skin even without makeup. This ring light weighs only 60 grams and can fit into any pocket or bag, making it the preferred portable lighting for selfies, live streaming, phone light for video recording, and travel content creation.\n\nSet next to ALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Cri 97+ best light effect",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zJwid1wxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B7B2KBMV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B7B2KBMV",
     "description": "Ring Light of Pocket-Size: Rechargeable Small Ring Light for Phone is the most affordable pick here that still clears the capability floor for this category. Comes with an easy rechargeable internal lithium ion battery so you don't need to purchase batteries! The phone light clip will generate a gentle lamp concentrate on your face, enhancing the three-dimensional effect of your face.\n\nALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip covers similar ground, though the clip light is the best present for selfie-loving family or friends is what tips the choice one way or the other.\n\nChoose this if you want a capable pick without paying for headroom you won't use. A larger diameter doesn't automatically mean brighter or more even light, a well-engineered smaller ring can outperform a cheap oversized one, so check independent lux measurements when they're available.",
     "specs": [
       "Humanize design",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41udz7DZW1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJ79NKXK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJ79NKXK",
     "description": "TELESIN C03 Magnetic Selfie Light is a strong alternative worth comparing directly against the top pick. Telesin 3-in-1 magnetic beauty selfie light for phones - fill light compatible with magsafe, level up your photography and works as a reliable partner for photos, selfies, video shooting, vloggings, and makeup sessions. Imagine every selfie radiating that red-carpet glamour!\n\nALTSON 60 LED Portable Selfie Light Video Conference Lighting with Clip is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Many brands inflate their listed lux rating by 2 to 3 times what the light actually outputs at a standardized distance, so treat the number on the box as a starting point, not a guarantee.",
     "specs": [
       "Instant magnetic attachment",

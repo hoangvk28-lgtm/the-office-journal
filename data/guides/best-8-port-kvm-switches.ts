@@ -192,7 +192,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+oSuyEu7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BWNDX4VL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BWNDX4VL",
     "description": "Since a genuine consumer-grade 8-port switch isn't reliably available in typical desk-accessory product lines, this 4-port switch represents the highest verified port count we could confirm with real product data.\n\nHighest verified port count switch in this research. On price, it comes in below 2 Monitors 4 Computers KVM Switch Laptop and Desktop 4 Port Hybrid USB-C Docking & Dual Display, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No multi-monitor support.",
     "specs": [
       "4 computers, 1 monitor",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/5157r3C3OmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GSZCW9NF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GSZCW9NF",
     "description": "A four-computer, dual-monitor switch representing the most complex realistic desk-focused option we could verify, appropriate for buyers with demanding but not truly enterprise-scale needs.\n\n0 KVM Switch HDMI 4K@60Hz for 4 Computers Share 1 Monitor.\n\nOn the other side, More complex setup given the four-computer, dual-monitor capability.",
     "specs": [
       "4 computers, 2 monitors",

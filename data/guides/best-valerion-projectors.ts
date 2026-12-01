@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nTzytzCdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FQNXHVGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FQNXHVGS",
     "description": "Valerion VisionMaster Max 4K Laser Projector is the top pick in this comparison.\n\nSide by side with Valerion VisionMaster Pro 4K Laser Projector, 240Hz/4ms Gaming, the real difference worth noting is hollywood-grade content support: enjoy dolby vision, imax enhanced, hdr10+, and active 3d sources with true-to-life immersion.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Industry-defining blacks",
@@ -237,7 +237,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zViz7Z4rL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSC1TH9P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSC1TH9P",
     "description": "Valerion VisionMaster Pro 4K Laser Projector, 240Hz/4ms Gaming is a strong alternative worth comparing directly against the top pick. Color mastery with 15,000:1 contrast - experience a 15,000:1 ultra-high contrast ratio and enhanced black level (ebl) technology, delivering true deep blacks in the darkest scenes. Cinema, reimagined - get lost in true 4K uhd clarity enhanced by ai super resolution for sharper, more vivid details.\n\nWeighing this against Valerion VisionMaster Max 4K Laser Projector, future-proof 4K streaming - step into the future of projection with the cutting-edge al-soc mt9618 chipset, boasting 4gb ram and 128gb rom ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Color mastery with 15,000:1 contrast - experience",
@@ -265,7 +265,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VD4gTN5KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSBGB13B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSBGB13B",
     "description": "Valerion StreamMaster Plus2 4K Laser Projector is a strong alternative worth comparing directly against the top pick. Notable speed for competitive gamers - at just 4ms input lag and 240hz refresh rate, the streammaster plus is a dream for gamers. All-in-one entertainment hub - with google tv os, you can instantly stream your favorite platforms like netflix, youtube, and disney+, without needing extra devices.\n\nNext-level visuals & immersion - experience vibrant, lifelike images with deeper blacks and brighter highlights, which is the main thing that distinguishes this pick from Valerion VisionMaster Max 4K Laser Projector.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Speed and power like never before -",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Pm+3eip2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H8D1VM25?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H8D1VM25",
     "description": "AWOL Valerion VisionMaster Pro2 with Ceiling Mount and DLP Link 3D Glasses(4 is a strong alternative worth comparing directly against the top pick. Color mastery with 15,000:1 contrast - experience a 15,000:1 ultra-high contrast ratio and enhanced black level (ebl) technology, delivering true deep blacks in the darkest scenes. Cinema, reimagined - get lost in 4K uhd clarity enhanced by ai super resolution for sharper, more vivid details.\n\nThe gap between this and Valerion VisionMaster Max 4K Laser Projector isn't in the essentials, it shows up in future-proof 4K streaming - step into the future of projection with the cutting-edge al-soc mt9618 chipset, boasting 4gb ram and 128gb rom.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Color mastery with 15,000:1 contrast - experience",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21wDXMaR5iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSF7ZQNM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSF7ZQNM",
     "description": "Valerion Projector Ceiling Mount for VisionMaster and StreamMaster Series is the most affordable pick here that still clears the capability floor for this category. Designed for the visionmaster and streammaster series. Crafted from high-strength aluminum alloy for exceptional durability and long-term reliability, ensuring your projector remains securely mounted.\n\n5 cm using the extension rod (12 cm height without the extension), allowing you to position your projector for the ideal viewing height.\n\nChoose this if you want a capable pick without paying for headroom you won't use. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Designed for the visionmaster and streammaster series",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416Jcg-AbsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7WG453?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7WG453",
     "description": "XGIMI HORIZON 20 Max 4K Projector Triple Laser Home Theater 5700 ISO Lumens is a strong alternative worth comparing directly against the top pick. Flexible lens shift and optical zoom give you more freedom in setup, without sacrificing clarity. Game on a massive 300\" screen with lightning-fast 1ms input lag, ultra-smooth 240hz motion, and visuals calibrated for HDR gaming, designed for total immersion and control.\n\nThe gap between this and Valerion VisionMaster Max 4K Laser Projector isn't in the essentials, it shows up in google, fully integrated: with google tv and google home built in, enjoy instant access to streaming apps and hands-free voice control, no extra devices or remotes required.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Lossless optics",
@@ -377,7 +377,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Q1zGapUDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FNCTDD8Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FNCTDD8Q",
     "description": "XGIMI HORIZON 20 4K RGB Triple Laser Home Projector is a strong alternative worth comparing directly against the top pick. Powered by RGB triple laser: the x-master RGB triple laser engine delivers 3200 iso lumens and a 100,000:1 contrast ratio for vivid, accurate colors and exceptional image depth, well suited to immersive viewing anytime. Imax enhanced, dolby vision, hdr10+, and filmmaker mode combine to deliver stunning visuals and true-to-intent playback, bringing the theater home.\n\nThe gap between this and Valerion VisionMaster Max 4K Laser Projector isn't in the essentials, it shows up in from powerful harman kardon speakers to built-in google tv and an integrated stand, everything you need is already inside, no extra setup, no compromises.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed lumens and true ANSI lumens are often two different numbers, so confirm which one is quoted before comparing brightness.",
     "specs": [
       "Powered by RGB triple laser",
@@ -405,7 +405,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PLDeHqhYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F6ZV1367?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F6ZV1367",
     "description": "Hisense M2 Pro, Triple Laser Smart Portable Lifestyle Projector, 4K UHD, 65”, is a strong alternative worth comparing directly against the top pick. Create the ultimate viewing experience. Calibrate your projector to your ideal viewing angle with a gimbal that can swing the machine 360° horizontal and 135° vertical.\n\nWeighing this against Valerion VisionMaster Max 4K Laser Projector, bring what's on screen into crystal-clear focus ends up being the detail that matters most for most buyers.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Throw ratio determines the usable image size at your actual room distance, so measure your space before assuming any listed screen size fits.",
     "specs": [
       "Create the ultimate viewing experience",

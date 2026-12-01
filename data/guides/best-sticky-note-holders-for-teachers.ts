@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vUAVapPqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004YQZPVA?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004YQZPVA",
     "description": "Post-it Pop-up Notes Dispenser is our overall pick in this lineup. Holds 3\" x 3\" pop-up notes; red dispenser. Bring a little fun to your desk with this apple-shaped dispenser.\n\nHeld up against Eaasty 12 Set Teacher Appreciation Gift Christmas Sticky Note Holder Set, both cover the basics equally well, what actually separates them is one-handed dispensing made easy.\n\nReach for this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Holds 3\" x 3\" pop-up notes; red dispenser",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51UijOaTOwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2VBWVBX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2VBWVBX",
     "description": "Eaasty 12 Set Teacher Appreciation Gift Christmas Sticky Note Holder Set is the premium option here, positioned above the rest on price.\n\nSet next to Post-it Pop-up Notes Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A pop-up dispenser needs notes pre-folded in a specific z-fold pattern, a same-size pad without that fold will jam the mechanism.",
     "specs": [
       "Back to school gift set",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41aS1cc8CIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNJCZST?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNJCZST",
     "description": "3x3 Inch Scalloped Acrylic Sticky Note Holder is a low-cost pick that doesn't skip the essentials. The contour of the post-it note box features a rounded corner design, ensuring that your hands and other items won't get scratched. 7 inches, which can accommodate all standard-sized 3x3 inch sticky notes, notebooks, and mini self-adhesive sticky notes.\n\nSet next to Post-it Pop-up Notes Dispenser, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a capable pick without paying for headroom you won't use. Most sticky note dispensers are built around one specific pad size, check the stated compatibility before assuming any dispenser fits any note size.",
     "specs": [
       "Scratch-resistant rounded corner design",

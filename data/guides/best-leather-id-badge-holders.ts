@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/414KtIpuI4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097PJ8GZY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097PJ8GZY",
     "description": "Badge Holder: Boshiho Cowhide Leather ID Badge Card Holder with 19\" Neck Lanyard is our overall pick in this lineup. Front id window with clear cover features visibility and protection; back card slot for easy management and access. Id holder with lanyard is made by crazy horse cowhide leather and combine with top grade hardware.\n\nSuitable for id badges, school id, drivers license, laundry card, debit cards, etc, a detail worth checking closely before choosing between this and PU Leather ID Badge Holder.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Front id window with clear cover features visibility and protection",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kt9-jnV2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08H18JBV9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08H18JBV9",
     "description": "PU Leather ID Badge Holder is a strong alternative worth comparing directly against the top pick. Made from PU leather, the life-mate badge holder is more durable and comfortable than the plastic one. A credit card slot in front, which could also hold a work id/school id, and a non-full card slot in the back, which could hold a credit card and some cash.\n\nSet next to Badge Holder: Boshiho Cowhide Leather ID Badge Card Holder with 19\" Neck Lanyard, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Product material",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/4140Bqo2CJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C2V3X69R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C2V3X69R",
     "description": "2 Pcs Genuine Leather ID Badge Holder Vertical Double-Side Clear Card Holder is a strong alternative worth comparing directly against the top pick. Genuine leather material is softer and more durable, and the edges are finely stitched to protect your cards from fading, scratching, or losing. The id badge holder features a vertical layout and double-sided transparent windows that provide visibility and scalability, the card can be conveniently used without the need to remove it from the holder.\n\n1\" wx3, which is the main thing that distinguishes this pick from Badge Holder: Boshiho Cowhide Leather ID Badge Card Holder with 19\" Neck Lanyard.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Reliable material",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51WFpDzvbgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01N8T3MAK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01N8T3MAK",
     "description": "Wisdompro Leather ID Badge Holder Lanyard with Zipper Pocket is a strong alternative worth comparing directly against the top pick. Front id window with clear cover features visibility and side zipper pocket for cash, keys and other small stuff; non-full 3 card sized back and 1 card sized front card slot for easy management and access.\n\nBadge Holder: Boshiho Cowhide Leather ID Badge Card Holder with 19\" Neck Lanyard is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Front id window with clear cover features visibility and side zipper pocket for cash",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jkX7ko1pL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2D7S5RF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2D7S5RF",
     "description": "Leather Badge Holder and Adjustable Retractable Lanyards is a strong alternative worth comparing directly against the top pick. 8\" strap length) with accessories. Stainless swivel metal clasp, durable id badge clip, detachable buckle.\n\n1 Pack leather badge holders, 1 pack retractable lanyards with accessories, a detail worth checking closely before choosing between this and Badge Holder: Boshiho Cowhide Leather ID Badge Card Holder with 19\" Neck Lanyard.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "1 Pack PU leather badge holders with credit card slots",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bDwOKdMTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVJ5LP5B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVJ5LP5B",
     "description": "XGUO Designer Leather ID Badge Holder with Lanyard and Metal Clip is the top-tier pick in this comparison. 14 Inch thickness cuts down pocket bulk and is slimmer than standard badge holders, delivering a sleek, low-profile design that carries only what you need. 1 Front clear window and 1 rear slot (holds up to 3 cards) keep your badge always visible.\n\nHeld up against Badge Holder: Boshiho Cowhide Leather ID Badge Card Holder with 19\" Neck Lanyard, both cover the basics equally well, what actually separates them is compact, durable design caters to nurses, police officers and corporate staff.\n\nGo with this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "0.14 Inch thickness cuts down pocket bulk and is slimmer than standard badge holders",

@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41+-w5AGGrL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089NL8QMN",
     "description": "This board's tempered glass writing surface stays white and easy to read wipe after wipe, a genuine improvement over melamine boards that can stain or ghost over years of use, and it's specifically designed to sit between a keyboard and monitor at a comfortable slope angle for reading and writing.\n\nIts hidden drawer plus an accessory tray declutter your desk by storing markers and a magnetic eraser out of sight, and a long tray on top accommodates a phone or tablet, functioning as a genuine desk organizer beyond just a writing surface.\n\nBest for buyers who want a genuine glass writing surface with hidden drawer storage that fits directly between a keyboard and monitor.",
     "specs": [
       "15.8\" x 7.1\" x 1.9\" tempered glass board",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21LTz2HwGJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B095J5WVKN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B095J5WVKN",
     "description": "This board's tempered glass panel wipes fully clean without the gray shadow ghosting that melamine or painted steel boards develop over time, and a clip on the top edge doubles it as a functional clipboard for holding a recipe, invoice, or photo you're writing around.\n\n7 inches, it's sized exactly like a sheet of paper, compact for a countertop, shelf edge, or space beside a keyboard.\n\nBest for buyers who want a glass surface in the most compact, paper-sized footprint in this comparison.",
     "specs": [
       "8.5\" x 11.7\" tempered glass panel, 2.1 lbs",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31E88mN17cL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09BF5H931?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09BF5H931",
     "description": "This pick combines a genuine tempered glass writing surface with handcrafted natural solid hardwood construction, giving it a more upscale, furniture-grade look than the plastic and metal frames on the other picks in this comparison.\n\nIts 3 divided wood storage compartments provide ample space for organizing desk accessories, more segmented storage than a single drawer, and the ergonomic angled surface positions the glass for comfortable writing and viewing while sitting between a keyboard and monitor.\n\nBest for buyers who want a handcrafted, furniture-grade aesthetic with segmented wood storage compartments.",
     "specs": [
       "Tempered glass writing surface, solid hardwood base",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VnOD6kxZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S454R96?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S454R96",
     "description": "Quartet's board is specifically GREENGUARD Gold Certified, an independently verified low-emissions standard worth noting for a product that sits directly on your desk where you breathe nearby air regularly, a certification none of the other picks in this comparison mention.\n\nIts non-absorbent black glass surface is stain and ghost resistant, and a pull-out drawer plus an accessory channel keep markers organized, with the sleek black glass adding a more contemporary look than the standard white boards elsewhere in this comparison.\n\nBest for buyers who specifically want GREENGUARD Gold Certified low-emissions materials and a contemporary black glass finish.",
     "specs": [
       "18\" x 6\" black tempered glass board",

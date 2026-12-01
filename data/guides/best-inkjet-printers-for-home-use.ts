@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF",
     "description": "The DeskJet 4355 is a standard cartridge inkjet covering print, scan, and copy for, with a 3-month Instant Ink trial that softens the first few months of cartridge cost. It's the cheapest entry point in this list for a household that just needs occasional color and document printing. Because it uses dye-based cartridges rather than an ink tank, infrequent use is the real thing to plan for: nozzles can dry and clog after 2-4 weeks idle, triggering cleaning cycles that burn ink without printing a page. A quick weekly test print avoids most of that waste. Instant Ink trial reduces early cartridge spend.",
     "specs": [
       "Standard cartridge inkjet",
@@ -221,7 +221,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21igSrZPOwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBGXC2C",
     "description": "A compact cartridge inkjet built for homes without a dedicated office nook, with duplex printing that flips pages automatically instead of requiring a manual reload. Built-in copier and scanner cover the basics without adding a second device.\n\nIt's a standard dye-based cartridge printer, so the same nozzle-drying maintenance applies as any inkjet in this list: a weekly test page or a nozzle check after 2+ weeks idle keeps print quality consistent.",
     "specs": [
       "Compact standard cartridge inkjet",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/21U5jLy1DeL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMBTJLX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMBTJLX6",
     "description": "42-inch OLED display and a more intuitive control panel, useful when more than one person in the household uses the printer and needs a quick, legible menu. Duplex printing and a compact design carry over from the rest of the PIXMA lineup.\n\nIt remains a standard cartridge inkjet, so the same idle-ink math applies as the rest of this list: it's most cost-effective printing well under 100 pages a month rather than sustained daily use.",
     "specs": [
       "1.42-inch OLED display",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415PuxvZ1wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9",
     "description": "The PIXMA TR4720 pairs a budget price with an auto document feeder and built-in fax, features usually reserved for pricier office printers. That combination suits households that occasionally scan or fax multi-page documents, like signed forms or school paperwork.\n\nAs a standard cartridge inkjet, it carries the same idle-ink drying consideration as any dye-based printer: expect the occasional wasted cleaning cycle if it sits unused for weeks between print jobs.",
     "specs": [
       "Auto document feeder",
@@ -314,7 +314,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31eKmxnpbkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096N8DN2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096N8DN2H",
     "description": "This is a genuine ink-tank printer, not a cartridge inkjet, refilling from bottles instead of replaceable cartridges. That difference matters for households printing more than 20-30 pages a month, where the per-page ink cost runs meaningfully lower than any cartridge printer in this list over a year or two.\n\nInk-tank printers still aren't fully maintenance-free: a common misconception is that tank ink never dries out, but it can settle and clog nozzles if the printer sits idle for 4+ weeks, so an occasional test print still matters.\n\nNo cartridges to buy or replace.",
     "specs": [
       "Cartridge-free ink-tank engine",
@@ -345,7 +345,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31Yt+pSHuGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096N8CNBZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096N8CNBZ",
     "description": "Identical hardware and ink-tank engine to the black ET-2800 above, offered here in a white finish for households that prefer it to match their desk or home office decor. The cost-per-page and maintenance profile are the same as the black version.\n\nWe list both finishes separately since color choice is a genuine factor for some buyers, but the underlying printer, ink system, and idle-ink guidance are identical to the black model.",
     "specs": [
       "Cartridge-free ink-tank engine",
@@ -376,7 +376,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31TonwUym9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BM9BFLMX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BM9BFLMX",
     "description": "A slightly cheaper ink-tank model than the ET-2800, aimed at everyday home printing rather than heavier document scanning needs, with print, scan, and copy but a simpler feature set overall. It's still a genuine ink-tank printer, not a cartridge model.\n\nFor households comparing a budget laser against an ink-tank printer at low-to-moderate volume, this is one of the more accessible ink-tank entry points, and it avoids the cartridge idle-drying issue that affects every non-tank pick in this list.\n\nNo cartridges to buy or replace.",
     "specs": [
       "Cartridge-free ink-tank engine",
@@ -407,7 +407,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41xOh51IRUL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BL466Y41?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BL466Y41",
     "description": "It's the lowest-priced genuine ink-tank printer in this roundup.\n\n4GHz only, worth checking against your router setup before buying if you rely on a 5GHz network band.\n\n4GHz-only wireless, no 5GHz band.",
     "specs": [
       "Cartridge-free ink-tank engine",

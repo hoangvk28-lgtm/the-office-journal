@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41s5z53eYsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0HG8WJ6XF",
     "description": "Air Quality Monitor Indoor is our overall pick in this lineup. This co2 detector features a high-definition color screen that displays data in real time, ensuring clear readings. This compact and portable indoor air quality monitor can measure air quality in bedrooms, living rooms, kitchens, offices, cars, schools, hotels, basements, restaurants, campsites, and other environments.\n\nSet next to Airthings 325 Corentium Home 2 Smart Digital Radon Detector, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Professional 10-in-1 air quality monitor",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Y9BQKWOFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F84C4ZZM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F84C4ZZM",
     "description": "Airthings 325 Corentium Home 2 Smart Digital Radon Detector is a strong alternative worth comparing directly against the top pick. The same proven accuracy as the best-selling original corentium home, now with bluetooth connectivity and bonus temp and humidity sensors. Monitor for cancer-causing radon gas continuously to stay informed.\n\nWeighing this against Air Quality Monitor Indoor, the app's graphs show how radon rises and falls ends up being the detail that matters most for most buyers.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "The original radon detector, updated",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JnzOPQ37L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07S1Y7559?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07S1Y7559",
     "description": "Airthings-292 Wave Mini is a strong alternative worth comparing directly against the top pick. Track the changes in voc (airborne chemicals) levels in a room's air to identify the sources and take steps to minimize them - keep your air fresh and clean. Bluetooth connected indoor air quality monitor measuring vocs (airborne such as kitchen gases, fumes and cleaning products), humidity, temperature, and mold risk.\n\nAir Quality Monitor Indoor covers similar ground, though understated unit that is battery-powered for cable-free placement is what tips the choice one way or the other.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Fresh air quality sensor",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/316lDKfjRgL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00H2VOSP8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00H2VOSP8",
     "description": "Airthings Corentium Home Radon Detector 223 Portable is a strong alternative worth comparing directly against the top pick. The first battery-operated, digital radon detector. Monitor for cancer-causing radon gas.\n\nGenerate a radon self-inspection report easily, whenever you need it, a detail worth checking closely before choosing between this and Air Quality Monitor Indoor.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "First of its kind",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J7vvIwTjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WWV7K3K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WWV7K3K",
     "description": "Airthings 2950 Wave Radon is a strong alternative worth comparing directly against the top pick. Radon is the number one cause of lung cancer among non-smokers and kills more than 6x the number of people than home fires and carbon monoxide poisoning combined. Radon gas fluctuates daily and is highly dependent on many factors such as weather conditions.\n\nSet next to Air Quality Monitor Indoor, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Radon detector",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ciDTiO2iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLYRBRSB",
     "description": "BREATHE Airmonitor Plus Indoor Air Quality Monitor w/CO2 is a strong alternative worth comparing directly against the top pick. & 6-Hour battery: the latest breathe airmonitor plus gen 2 features upgraded battery performance with up to 6 hours of portable use, plus 90-day app data history and data export. 5, pm10, tvoc, formaldehyde (hcho), temperature and humidity in real time.\n\nAir Quality Monitor Indoor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "& 6-Hour battery: the latest breathe airmonitor plus gen",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31qfZxwlglL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08W8KS8D3",
     "description": "Amazon Smart Air Quality Monitor is a strong alternative worth comparing directly against the top pick. An alexa air quality monitor that makes it easy to understand what’s in your indoor air. 5), volatile organic compounds (vocs), carbon monoxide (co), humidity, and temperature.\n\nAir Quality Monitor Indoor is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. 5 sensors typically run a few micrograms off from reference-grade lab monitors and can drift further after a year or two of use, so treat the number as a useful trend, not a lab-certified reading.",
     "specs": [
       "Alexa air quality monitor that makes it easy to understand what’s in your indoor air",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JRgqbFodL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B097YW5Q72?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B097YW5Q72",
     "description": "Airthings 2960 View Plus is the priciest pick in this lineup. With 15 years of experience in indoor radon and air quality monitoring, airthings has established trust among over 1,000,000 users who rely on its smart monitors for understanding and controlling their air health. Check your live data anytime and receive timely air quality notifications wherever you are.\n\nAgainst Air Quality Monitor Indoor, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. A VOC or TVOC reading tells you total volatile compound levels rose or fell, not which specific chemical caused it, so don't expect it to identify the actual source the way a dedicated formaldehyde or CO sensor can.",
     "specs": [
       "Accurate digital radon detector",

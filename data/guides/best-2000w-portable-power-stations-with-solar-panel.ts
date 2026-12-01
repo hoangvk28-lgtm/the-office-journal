@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Li2jDBgqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D2L1G66J?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D2L1G66J",
     "description": "This pairs the same 1500W AC, 3000W surge Explorer 1000 v2 station with a genuine bundled 200W solar panel, a real value versus buying separately, plus 5 years of coverage instead of the standard warranty. 8 lbs with a foldable handle, it stays liftable for camping trips.\n\nWith the bundled 200W panel specifically, charging to 80% takes about 6 hours, or a full charge via a 600W Alternator Charger (sold separately) takes 3 hours. The LFP battery retains over 70% capacity after 4000 cycles for a documented decade-plus lifespan, and note the station and panel ship separately per the listing.",
     "specs": [
       "1070Wh, 1500W, includes 200W solar panel",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41n3bp7Z-nL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GT8R6BPL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GT8R6BPL",
     "description": "5x faster than standard panels via highly efficient monocrystalline cells. The panel carries an IP68 waterproof rating, rain-safe unlike many budget panel options.\n\nA 1-hour full AC charge keeps the unit ready for the next outage or trip, and under-15ms UPS switchover protects computers and networking gear during grid failures. Thirteen output ports handle everything from RV mini-fridges to job-site power tools, and the bundle ships with the main unit, AC charging cable, and full documentation backed by a 5-year warranty.",
     "specs": [
       "1920Wh, 2500W, includes 100W solar panel (25% eff.)",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LNHxeLaRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDFRMRSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDFRMRSG",
     "description": "5 inches) with the 1190Wh, 1800W pure sine wave station, though the listing notes both ship separately. A 90-degree adjustable stand captures a documented 23% more sunlight than a flat panel, backed by a high conversion rate suited to camping, RV, and off-grid use.\n\n01-second UPS switching safeguards CPAP machines, routers, and medical devices from data loss during outages. Fourteen ports handle 10+ devices simultaneously, and EMS tech retains 90% charge after a full year of storage thanks to smart energy management with auto-sleep mode extending battery lifespan by a documented 30%.",
     "specs": [
       "1190Wh, 1200W (1800W surge), includes 120W panel",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QV+on-oxL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRYQSXWV",
     "description": "A 2400W inverter (4800W surge) exclusively uses pure sine wave for both input and output, delivering power identical to standard wall outlet quality for genuine sensitive-electronics safety. A server-level under-10ms UPS response instantaneously activates battery backup during outages.\n\nSixteen ports support up to 16 simultaneous devices, including six 20Ah AC outlets, dual USB, four USB-C (20W and 100W), dual DC5521, a car port, and an XT60 port. Silent operation stays under 30dB at full load and just 16dB at normal load, quiet enough not to disturb sleep, and the AFERIY app manages energy consumption remotely. 5 lbs, 20% lighter than typical for this capacity.",
     "specs": [
       "2048Wh, 2400W (4800W surge), 48.5 lbs",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41LPWKTY8CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L",
     "description": "HyperFlash tech delivers a genuine 49-minute full recharge at 1600W once enabled in the Anker app, and 2000W output across 10 ports covers most home and RV backup scenarios. At 14% smaller and 11% lighter than similar models, it's a real improvement in portability for the capacity class.\n\nThe battery retains at least 80% capacity after 4000 cycles for a documented 10-year lifespan. Under-10ms UPS switchover keeps CPAP machines and laptops running through outages, and TOU mode via the app helps avoid peak utility charges for remote work setups.",
     "specs": [
       "1024Wh, 2000W output, 10 ports",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41RL0I+GqWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GTQ7BHVL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GTQ7BHVL",
     "description": "A massive 1400W AC input delivers a genuine 0-100% recharge in 46 minutes, among the fastest full charges documented at this capacity. The rated 2000W output with 4500W surge capacity handles a stated 99% of high-power appliances including hair dryers and power tools through pure sine wave delivery.\n\nDual 140W PD USB-C ports charge laptops at maximum speed without bulky adapters, and under-20ms UPS switchover protects CPAP machines and routers. 7 lbs, this stays trunk-portable despite the 1024Wh capacity.",
     "specs": [
       "1024Wh, 2000W (4500W surge), 26.7 lbs",
@@ -286,7 +286,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kdaoQl9LL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCF5F3ZR",
     "description": "1000W continuous power (2000W peak) through pure sine wave AC outlets safely powers laptops, CPAP devices, mini-fridges, and rice cookers. Ten devices connect simultaneously across dual AC outlets, USB-C PD 60W, three USB-A QC ports, a wireless pad, a car port, and dual DC outputs, with individual switches controlling each module independently.\n\nTriple MPPT charging technology accepts AC wall power, 800W MPPT solar panels, or a 12V car port, with pass-through charging enabling simultaneous charge and discharge. The automotive-grade battery is rated for over 2000 charge cycles, and at 17 pounds with an ergonomic handle, it's built for one-handed transport with a 24-month warranty backing it.",
     "specs": [
       "999Wh, 1000W (2000W peak), 17 lbs",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W9wae+RPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BBGB594W",
     "description": "1000W pure sine wave output (2000W surge) supports up to ten simultaneous devices across AC, USB QC, USB-C PD, DC, and wireless charging ports. The battery management system stops charging automatically when full and applies the same overcurrent protection to solar input, guarding against fried circuits on both ends.\n\nBuilt-in MPPT specifically extracts maximum power from variable solar input, and dual silent cooling fans keep the unit from overheating during extended use. Three recharge paths (AC, solar, car) give genuine flexibility, and GRECELL includes a cable storage bag alongside all three charging cable types in the box.",
     "specs": [
       "999Wh, 1000W (2000W surge)",

@@ -199,7 +199,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "2,340 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31HBU-HAxoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C3B32H9M",
     "description": "Transcend's ESD310 ships with both USB-C and USB-A connectors, useful flexibility for Android phones with varying OTG support and for connecting to a computer without needing a separate adapter.\n\nDual connectors add real flexibility across Android and computer use. On price, it comes in below SANDISK 2TB Extreme Portable SSD, which is worth weighing if cost is your deciding factor between the two.",
     "specs": [
       "1TB capacity",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6 stars from Amazon ratings",
     "reviews": "91,365 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41eTFK7clfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08HN37XC1",
     "description": "SanDisk's Extreme adds IP65 water and dust resistance to reliable 1050MB/s USB-C speed, a sensible choice for Android buyers who want a drive that survives daily carry alongside their phone.\n\nOn the other side, Adoptable storage support depends on your Android version.",
     "specs": [
       "2TB capacity",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7 stars from Amazon ratings",
     "reviews": "21,124 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LdvAbumfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0874XN4D8",
     "description": "Samsung's T7 offers a slim, lightweight USB-C design rated up to 1050MB/s, a straightforward companion for Android photo and file backups.\n\nOn the other side, Adoptable storage support depends on your Android version.",
     "specs": [
       "1TB capacity",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "3,542 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31PngdJb7FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8",
     "description": "SSK's Portable SSD offers a low-cost USB-C option rated up to 1050MB/s, a reasonable entry point for Android buyers who mainly need basic file-transfer storage.\n\nThe real tradeoff against that pick: May ship pre-formatted in a less broadly compatible format, check and reformat if needed.\n\n2 Gen 2 speed rating. On the other side, OTG power delivery varies by specific Android phone model.",
     "specs": [
       "1TB capacity",

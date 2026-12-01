@@ -190,7 +190,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/31L4FiZcVdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DZBPR859?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DZBPR859",
     "description": "8 inch device width range and 12 lb weight capacity, verify against your specific HP Desktop Mini generation.\n\nExplicit HP compatibility claim in the listing. On price, it comes in below HumanCentric Thin Client Mount Bracket Mini PC VESA Monitor Arm, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No review history yet to verify real-world fit with specific HP models.",
     "specs": [
       "Fits 0.63-2.8 in device width",
@@ -215,7 +215,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "702",
     "imageUrl": "https://m.media-amazon.com/images/I/41nWvL8pqlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07KY3LHVG",
     "description": "On the other side, Not marketed specifically for HP, verify depth compatibility with your model.",
     "specs": [
       "Fits 0.65-2.55 in device depth",
@@ -238,7 +238,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "190",
     "imageUrl": "https://m.media-amazon.com/images/I/31l-EL12D-L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJ7BK9CM",
     "description": "The highest rating in this comparison, flexible wall or VESA mounting that should accommodate compact HP devices, at a lower price than the top pick.\n\nOn the other side, Not marketed specifically for HP devices.",
     "specs": [
       "Wall mount or VESA behind-monitor mount"
@@ -261,7 +261,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "40",
     "imageUrl": "https://m.media-amazon.com/images/I/41d9ePK-7vL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DB5RQH7V",
     "description": "Supports under-desk, wall, and monitor-arm mounting, versatile for different HP workstation setups, at a lower price with a smaller review base.\n\nRanked just behind Monzlteck Adjustable Small Device Wall Mount Or VESA Mount Behind the Monitor, it costs more than Monzlteck Adjustable Small Device Wall Mount Or VESA Mount Behind the Monitor. The real tradeoff against that pick: Smaller review base than the top picks. In exchange, it offers this instead: Multiple mounting locations for different desk setups. That's the swap that decides whether this pick or the one above it is the better fit for your setup.\n\nWorth knowing before you decide: Multiple mounting locations for different desk setups. On the other side, Smaller review base than the top picks. That's the main tradeoff to weigh against everything above.",
     "specs": [
       "Under-desk, wall, or monitor-arm mount"
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "n/a",
     "reviews": "0",
     "imageUrl": "https://m.media-amazon.com/images/I/41Ohj6NQqpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076N6B6GQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076N6B6GQ",
     "description": "From StarTech, a well-established computer-hardware brand, with a wide depth range that should accommodate most HP Desktop Mini configurations, at the highest price here.\n\nOn the other side, Not marketed specifically for HP.",
     "specs": [
       "Fits 0.7-2.8 in device depth",

@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51lFoWFba1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073R3KG22?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B073R3KG22",
     "description": "5mm port and works even if you regularly use wired headphones or an audio interface at your desk. It includes two full anchor plate sets, enough to also secure a second device like an iPad.\n\nAgainst the Multplx headphone-jack picks below, the tradeoff is permanence: an adhesive anchor is meant to stay attached rather than move between devices, while a headphone-jack adapter unplugs freely.\n\nBest for buyers who keep their MacBook Air at one desk long-term and don't need the headphone jack free, and who want the cheapest Air-compatible lock in this comparison.",
     "specs": [
       "3M adhesive anchor plate mount",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31dMK5dSvRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GPPTVVW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GPPTVVW",
     "description": "5mm headphone port and turns a screw to install, creating a standard 7mm x 3mm T-bar security slot without any adhesive touching the laptop's body at all.\n\nAgainst the AboveTEK adhesive pick, this leaves zero residue and doesn't commit you to one fixed spot, but it does occupy the headphone jack while the adapter is installed, and this listing sells the adapter without a cable lock included, requiring a separate T-bar lock purchase.\n\nBest for buyers who don't want any adhesive on their laptop and who rarely use the headphone jack, but note you'll need to buy a compatible T-bar cable lock separately.",
     "specs": [
       "Plugs into 3.5mm headphone port",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41W5M6dGKDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFBLWPSS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFBLWPSS",
     "description": "Compulocks names this the smallest MacBook lock slot adapter available, specifically designed and marketed for the 13-inch MacBook Air across the M2 through M5 chip generations, mounting at the corner rather than the headphone port.\n\nAgainst the Multplx headphone-jack adapter, Compulocks' corner mount keeps the audio port entirely free, though it comes from a brand specifically known for retail and enterprise device security, which shows in the price relative to the more generic-branded picks above.\n\nBest for buyers specifically running a current-generation (M2-M5) 13-inch MacBook Air who want a corner-mounted solution that leaves the headphone jack completely untouched.",
     "specs": [
       "Corner-mount design, fits 13\" M2-M5 Air",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QTbz37LdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CH4JVT92?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CH4JVT92",
     "description": "7 inches) that physically cradles the laptop by its edges, explicitly naming MacBook Air compatibility alongside MacBook and Surface Pro.\n\nAgainst the smaller adapter-style picks, this adds a pivot hinge for 45 to 125 degree viewing angle adjustment and desk-mounting hardware, functioning as both security and a laptop stand rather than just a lock point.\n\nBest for buyers who want a combined laptop stand and security lock in one purchase, particularly in a shared desk or hot-desking environment where the laptop needs to be both angled for viewing and secured.",
     "specs": [
       "Adjustable clamp arms fit 12\"-16\" laptops",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31a18CQh4kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CWLTRK4P",
     "description": "This is the only pick in this comparison that combines the headphone-jack mounting method with a full resettable 4-digit combination lock and cable included in one purchase, rather than requiring a separate cable lock like the adapter-only Multplx pick above.\n\nAgainst the Compulocks corner-mount pick, this occupies the headphone jack while installed, the same tradeoff as the cheaper Multplx adapter, but the combination lock mechanism means there's no physical key to lose or carry.\n\nBest for buyers who specifically want a combination lock rather than a keyed one, and who'd rather buy the adapter and cable lock together in one listing than source them separately.",
     "specs": [
       "Plugs into 3.5mm headphone port",

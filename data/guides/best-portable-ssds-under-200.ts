@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wIe7KK-mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H4H1SNMY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H4H1SNMY",
     "description": "This is Sandisk's newer 1TB model in this comparison, rated at up to 1000MB/s with a stated 2-meter drop protection figure, combining an established brand name with current specs rather than an older model still on shelves. At roughly $20 less than the SSK 1TB pick below, it undercuts a similarly specced competitor while keeping Sandisk's longer public track record.\n\nThe listing frames itself partly around AI-generated content storage, reflecting current buyer needs, but the core value proposition is the same as any 1TB SSD: fast, no-moving-parts storage in a pocket-sized body. 90 also available in this price range, this new model offers the same or better specs for less, making the older listing worth avoiding if this newer one is in stock.\n\nBest for buyers who want a 1TB drive from an established brand at the best available price within that brand's own current lineup.",
     "specs": [
       "1TB capacity, up to 1000MB/s read",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PngdJb7FL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BGL4SHY8",
     "description": "58 degrees F, details the Sandisk listing doesn't provide. It also explicitly supports 4K60Hz ProRes video capture direct from iPhone, a specific use case called out by name.\n\nAgainst the Sandisk pick, the roughly $10 price premium buys a faster rated speed and more documented health features, a reasonable trade for buyers who value those specifics over brand name alone. 6g it's also notably light for a 1TB drive.\n\nBest for buyers who want the fastest documented speed at 1TB in this comparison along with explicit health monitoring support.",
     "specs": [
       "1TB capacity, up to 1050MB/s read",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/21RG2dX41kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DYDHLN81?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DYDHLN81",
     "description": "5mm profile, described as thinner than a standard card, weighing just 42g, alongside a documented 256-bit AES encryption software feature the other picks in this comparison don't offer. Rated up to 1050MB/s matching the SSK pick, it specifically lists iPhone 17 series compatibility while noting iPhone 14 and older aren't supported.\n\nThe encryption software is a genuine differentiator for buyers specifically concerned about data security on a portable drive, not just raw transfer speed or capacity. At the top of this trio's price range, the tradeoff is roughly $10-20 more than the Sandisk and SSK picks for that added security software and slimmer form factor.\n\nBest for buyers who specifically want built-in encryption software and the thinnest form factor among the 1TB options here.",
     "specs": [
       "1TB capacity, up to 1050MB/s read",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wIe7KK-mL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5JQ68FY",
     "description": "This is an older Sandisk 1TB model rated at up to 800MB/s, slower than the newer Sandisk model in this same comparison while costing roughly $23 more, a rare case where the same brand's older listing is a worse deal than its own replacement. It's included here specifically because both listings are commonly visible in Amazon search results together, and buyers can easily miss which one is the current, better-priced model.\n\nUnless this specific listing goes on a temporary sale that undercuts the newer model, there's no scenario in this comparison where choosing it makes more sense than the newer Sandisk 1TB pick above at a lower price and faster speed.\n\nBest for buyers only if this specific listing happens to be discounted below the newer Sandisk model's price at the time of purchase, otherwise skip it in favor of the newer version.",
     "specs": [
       "1TB capacity, up to 800MB/s read (older model)",

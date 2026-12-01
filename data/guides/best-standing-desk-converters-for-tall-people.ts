@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "1,693",
     "imageUrl": "https://m.media-amazon.com/images/I/41sW5lDV5eL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K217DXS",
     "description": "On price, it's actually priced above VIVO Black 42 in Standing Desk Converter, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Verify exact maximum height against your specific desk and body height.",
     "specs": [
       "46 inch platform"
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41mkQi1Vv9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09XVQ9YJN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09XVQ9YJN",
     "description": "A large 42 inch platform sharing VIVO's massive K Series review pool, at a reasonable price for the size.\n\nOn the other side, Verify exact maximum height fits your standing posture.",
     "specs": [
       "42 inch platform"
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "15,583",
     "imageUrl": "https://m.media-amazon.com/images/I/41brvuY+FwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG7HG8L1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG7HG8L1",
     "description": "The largest confirmed standard platform in our research, sharing VIVO's broad review pool, giving taller users the most viewing distance flexibility.\n\nOn the other side, Requires a large desk to accommodate the full footprint.",
     "specs": [
       "48 inch platform"
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "743",
     "imageUrl": "https://m.media-amazon.com/images/I/41ljwbh0mjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B06XKLMMNM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B06XKLMMNM",
     "description": ", an ergonomic-focused brand likely to have engineered a wider height range for larger users.\n\nThe real tradeoff against that pick: Higher price than the VIVO K Series 48 inch alternative.\n\nOn the other side, Higher price than the VIVO K Series 48 inch alternative.",
     "specs": [
       "48 inch platform, extra large desk riser"
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": "4.7",
     "reviews": "1,418",
     "imageUrl": "https://m.media-amazon.com/images/I/41oOz8w2OYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UVHTGJ8",
     "description": "11 distinct height settings across a 48 inch platform, useful for finding and consistently returning to the exact right height for your specific stature.\n\nStanding Desk Converter 48 Wide Sit Stand Extra Large Desk Riser in this ranking, it costs more than Mount-It! Standing Desk Converter 48 Wide Sit Stand Extra Large Desk Riser.\n\nOn the other side, Highest price in this comparison.",
     "specs": [
       "48 inch platform, 11 height settings"
@@ -315,7 +315,7 @@ export const products: GuideProduct[] = [
     "rating": "4.6",
     "reviews": "10,111",
     "imageUrl": "https://m.media-amazon.com/images/I/41i7KiJ9rwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07H9DM38X",
     "description": "On the other side, Higher price than the K Series 42 inch alternative.",
     "specs": [
       "42 inch platform"

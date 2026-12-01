@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415rIb4rejL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DCHFY321?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DCHFY321",
     "description": "DAYI Biometric Fingerprint Safe Box is the top pick in this comparison. Our most advanced biometric locking system allows you to access your valuables is as simple as a swipe of your finger, stores up to 25 users for multiple-user access.\n\n6 Cuft Biometric Drop Safe for Busniess on paper, so the real decision comes down to a specific detail rather than a big capability gap: the dayi safe is equipped with a digital touchscreen keypad.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The dayi safe box is crafted with cutting-edge one-piece bending",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OYZJFjgBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GVFQC7XQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GVFQC7XQ",
     "description": "6 Cuft Biometric Drop Safe for Busniess is a strong alternative worth comparing directly against the top pick. 6 cubic feet large depository safe provides protection for cash, receipts, deposit slips, keys and other valuables against theft. The use semiconductor fingerprint reader which provide rapid and accurate fingerprint recognition and identification so you could quick access to your valuables.\n\nCompared with DAYI Biometric Fingerprint Safe Box, the core capability is similar, so the real decision comes down to a specific detail rather than a big capability gap: depository safe is designed with a deposit slot, making cash and documents storage a breeze, don't need to open the door, you can store items.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "13.78”(l) x 12.2”(w) x 17.71”(h)",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31VlfIIUXkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B181WZ58",
     "description": "47 Cu Ft Fireproof Safe for Home Office is the priciest pick in this lineup. House fires do not give you time to search every drawer. 9 lb, giving it a more solid, substantial feel than lightweight safes in this size range.\n\nIt sits close to DAYI Biometric Fingerprint Safe Box on paper, so the real decision comes down to a specific detail rather than a big capability gap: fire-resistant plaster insulation helps reduce heat transfer inside the safe, giving important papers and valuables added protection during a fire emergency.\n\nChoose this if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "House fires do not give you time to search every drawer",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WYas9EHPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D3F9R7HS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D3F9R7HS",
     "description": "0 Cubic Feet Home Safes with Fireproof Waterproof Bag, is a strong alternative worth comparing directly against the top pick. The fireproof & waterproof bag keeps all your irreplaceable documents, cash, and small valuables in one place, saving crucial time in emergency situations.\n\nSet it next to DAYI Biometric Fingerprint Safe Box and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: this battery-powered digital locking system uses a programmable 1-8 digit code.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The dayi safe box is crafted with cutting-edge one-piece bending",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51jt-xTGAWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLNHMRQT",
     "description": "0 Cuft Fireproof Safe Box for Home,Digital Keypad,35-Min Fire Protection is a strong alternative worth comparing directly against the top pick. Built to meet underwriters laboratories standards and tested by sgs materials, this fireproof safe withstands 1700°f (927°c) for 35 minutes, hotter than most home fires. 3\"h includes a removable shelf to organize passports, legal files, jewelry, cash, and hard drives.\n\nAgainst DAYI Biometric Fingerprint Safe Box, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: 27 lbs of solid protection.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Built to meet underwriters laboratories standards and tested by",
@@ -336,7 +336,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41U7ziyVB1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSDMDX4M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSDMDX4M",
     "description": "0 Cu ft Extra Large Safe Fireproof Waterproof is the most affordable pick here that still clears the capability floor for this price tier. Made of reinforced low carbon alloy steel, pry-resistant thicken door, plus 4 solid living bolts, all make our safes for home tamper-proof and prevents forced entry, thus can better protect your valuables.\n\nAgainst DAYI Biometric Fingerprint Safe Box, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: with the metal storage box, you can storage ammo box, pistols or some other small items.\n\nChoose this if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "The external size is 12.6\"d x 13.8\"w x 19.7\"h",
@@ -363,7 +363,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CiR1sl+JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQ85DLBC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQ85DLBC",
     "description": "DAYI Biometric Fingerprint Safe Box (Dayi safe sets a new industry) is a strong alternative worth comparing directly against the top pick. Dayi safe sets a new industry benchmark in security with its state-of-the-art design standards. Experience convenience and top-notch security with our second-generation biometric locking system.\n\nAgainst DAYI Biometric Fingerprint Safe Box, the gap isn't in the basics, so the real decision comes down to a specific detail rather than a big capability gap: unlock your safe with ease using the digital touchscreen keypad.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Dayi safe sets a new industry benchmark in security with its",

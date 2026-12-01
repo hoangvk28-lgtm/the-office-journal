@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Du+XSAPIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCXN5P3T",
     "description": "Explicit EDID emulation support in the listing itself is a reassuring sign, this means your window layout and resolution should persist across disconnect and reconnect cycles.\n\n65W power delivery and gigabit Ethernet round out a robust docking setup for buyers running two monitors and two PCs.\n\nRobust 65W power delivery for laptop charging.",
     "specs": [
       "Explicit EDID emulation support",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41LA4JXX5oL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWHF97TT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWHF97TT",
     "description": "An all-in-one docking monitor combining a 120Hz IPS panel with RJ45 Ethernet and USB hub functionality, appropriate for buyers wanting a single-purchase docking solution.\n\nHeight-adjustable stand adds real ergonomic value beyond the docking functionality alone.",
     "specs": [
       "24-inch IPS panel",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31KfwfvqAqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CW2JGRN4",
     "description": "A dedicated docking station explicitly built for switching between a laptop and desktop across dual monitors, appropriate for buyers running a hybrid setup.\n\nKVM switching capability adds genuine value for buyers who don't want to physically swap cables when switching between devices.\n\nDual monitor support for a robust hybrid setup.",
     "specs": [
       "Dual monitor docking station",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41NY0yTE9kL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DD3X51XS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DD3X51XS",
     "description": "A more low-cost docking station with 4K dual-display support, appropriate for buyers switching between two laptops rather than a laptop-and-desktop combination.\n\nCheck current reviews for reports on EDID emulation behavior specifically, since this feature isn't always explicitly documented in every listing.",
     "specs": [
       "4K dual-display support",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41e02xrYlyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CP4PD3SM",
     "description": "A premium 4K dual-monitor docking solution for two laptops, appropriate for buyers wanting the sharpest resolution alongside seamless KVM switching between devices.\n\nHigher price reflects the combination of 4K support, dual monitor output, and KVM switching, verify this feature set matches your actual setup needs.\n\nKVM switching between two laptops without cable swapping.",
     "specs": [
       "4K dual-monitor support",

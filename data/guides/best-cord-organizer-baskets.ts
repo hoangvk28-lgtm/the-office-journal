@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41OBGLjQ34L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GRMLQZB3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GRMLQZB3",
     "description": "Cable Management Box Handwoven Faux Rattan Cord Basket with Lid (Scallop) is our overall pick in this lineup. Measuring 12 x 5 x 5 inches, this cord hider box features a spacious rectangular interior that fits most power strips. The woven-look rattan texture and scalloped lid edge bring a softer, more decorative look to cable storage.\n\nHeld up against Cable Management Box, both cover the basics equally well, what actually separates them is suitable for living rooms, bedrooms, and entertainment areas.\n\nIt's worth picking this one if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Hide cord clutter in style",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51L3hGaUIjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CMLQNX3V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CMLQNX3V",
     "description": "Cable Management Box is a strong alternative worth comparing directly against the top pick. Handcrafted with premium synthetic rattan, this cord organizer adds warm texture and visual balance to your space, designed to be left out, not hidden. 1-inch box, while the flat lid doubles as a surface for small decor or essentials.\n\nAgainst Cable Management Box Handwoven Faux Rattan Cord Basket with Lid (Scallop), neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Original design, u.s",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41bgYVWy3IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BZ3GHM8N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BZ3GHM8N",
     "description": "Under Desk Cable Management Tray No Drill is a low-cost pick that doesn't skip the essentials. Cable management tray can be assembled in as little as 3 minutes or less-simply. Wire organizer under desk built-in soft rubber pads on the clamp protect your desk from scratches, so you will not damage your furniture or office.\n\nCable Management Box Handwoven Faux Rattan Cord Basket with Lid (Scallop) covers similar ground, though cord management under desk is made of high-quality carbon steel and holds about 15 lbs is what tips the choice one way or the other.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "No drill mounted",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51bpysSIzRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H6T4G565?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H6T4G565",
     "description": "Rattan Cable Management Box is a strong alternative worth comparing directly against the top pick. Made of recyclable synthetic rattan with solid metal frame, this handwoven rattan cable management box is sturdy, durable and not easy to deform for long-term daily use. This charging basket with lid boasts dense hollow gaps from hand weaving to boost airflow, preventing power strip overheating & hidden hazards.\n\n9 inches, this cord basket hider accommodates most standard power strips.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Made of recyclable synthetic rattan with solid metal frame",

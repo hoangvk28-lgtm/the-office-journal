@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-otDgyvAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JFY1Q?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JFY1Q",
     "description": "The Rocketbook Mini is the least expensive way to try a reusable notebook: a pocket-size 3.5 x 5.5-inch notepad with dotted pages, about $15 at the time of writing.\n\nLike every Rocketbook here, you scan pages with the app, then wipe them clean.\n\nThe small page suits lists and quick notes rather than meetings or lectures, and you'll need a compatible erasable pen if you don't have one.",
     "specs": [
       "Size: 3.5 x 5.5\"",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41TPpwMWTXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JGGJ9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JGGJ9",
     "description": "This is the Rocketbook Mini in navy rather than black: the same 3.5 x 5.5-inch size, dotted pages and app scanning, at the same price at the time of writing.\n\nChoose between them on color alone.\n\nThe same limits apply: a small page and a pen that may need buying separately.",
     "specs": [
       "Size: 3.5 x 5.5\"",
@@ -98,7 +98,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41dnaLOfVqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DP3JPMDC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DP3JPMDC",
     "description": "The executive-size Flip is the middle ground: 6 x 8.8 inches gives much more room than the Mini while staying portable, at about $25 at the time of writing.\n\nIt uses the same scan-and-wipe workflow.\n\nThe listing doesn't include a pen; the version with pen and cloth costs about $1 more.",
     "specs": [
       "Size: 6 x 8.8\" (executive)",
@@ -129,7 +129,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41oSOgieC8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087QN42VM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087QN42VM",
     "description": "The Flip bundle is the complete starter kit: a 6 x 8.8-inch notepad with a mix of dotted and lined pages, plus a compatible pen and cleaning cloth, at about $26 at the time of writing.\n\nThat makes it the simplest way to start without buying anything else.\n\nIt is a notepad format rather than a full-size notebook.",
     "specs": [
       "Size: 6 x 8.8\"",
@@ -160,7 +160,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/314ISfhnV8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087QPTC7B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087QPTC7B",
     "description": "This gray Flip is the executive-size spiral-bound notebook, about $26 at the time of writing, for readers who prefer a spiral binding.\n\nIt uses the same scan-and-wipe workflow as the others.\n\nIt costs the same as the Flip bundle but doesn't list a pen, so the bundle offers more for the money unless you want this color or binding.",
     "specs": [
       "Size: executive",
@@ -191,7 +191,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41+bVLfjAdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DW9HH53V?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DW9HH53V",
     "description": "The letter-size Flip gives the most writing space for the money: 8.5 x 11 inches at about $25 at the time of writing, slightly less than the Rocketbook Core.\n\nIt suits lectures, long meetings and sketches.\n\nIt is bulkier than the executive and Mini formats, and a pen isn't listed.",
     "specs": [
       "Size: 8.5 x 11\" (letter)",
@@ -222,7 +222,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41-39oI5gtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B071Y3MSRK",
     "description": "The Rocketbook Core is the brand's standard notebook: letter-size, spiral-bound, with dotted pages and a durable cover, about $27 at the time of writing.\n\nIt is the most established model in the range, with the same app-connected scanning to cloud services.\n\nIt costs a little more than the letter-size Flip for similar space, and a pen isn't listed.",
     "specs": [
       "Size: 8.5 x 11\" (letter)",

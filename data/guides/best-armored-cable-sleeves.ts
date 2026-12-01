@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41i2D53HOcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDH92MZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDH92MZN",
     "description": "STARGEAR 82FT Heavy Duty Starlink Ethernet Power Cable for Gen 3/Mini is the top pick in this comparison. Stargear metal cable of starlink gen3/mini is designed to replace the standard cable or mini ethernet cable. Stargear stainless steel starlink mini cable with outstanding physical durability, resisting abrasion and impact, corrosion resistance.\n\nKeco 100ft, 1/4 inch PET Braided Expandable Cable Sleeve, Wire Sleeving is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "Original replacement option",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kTYIOIYBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07K1WP871?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07K1WP871",
     "description": "Keco 100ft, 1/4 inch PET Braided Expandable Cable Sleeve, Wire Sleeving is a strong alternative worth comparing directly against the top pick. Our braided cable sleeve greatly protects and prolongs the life of wires.\n\nSTARGEAR 82FT Heavy Duty Starlink Ethernet Power Cable for Gen 3/Mini is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "1/4\"",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FXF12HC",
     "description": "Alex Tech 25ft - 1/2 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a strong alternative worth comparing directly against the top pick. Our cord protector keeps cat from chewing cables. Our cable organizer keeps the cords organized with no more messy cables in your home and office.\n\nAgainst STARGEAR 82FT Heavy Duty Starlink Ethernet Power Cable for Gen 3/Mini, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/2\"",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51C1Wd1Fm0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FFMLVWHR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FFMLVWHR",
     "description": "2:1 Heat Shrink Wire Loom Braided Cable Sleeves, Heat Resistant Fabric Woven is a strong alternative worth comparing directly against the top pick. Clean, professional finish with no slipping or frayed ends. Well suited to engine bays, under the hood, and near motors.\n\nSet next to STARGEAR 82FT Heavy Duty Starlink Ethernet Power Cable for Gen 3/Mini, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A fixed-diameter sleeve can't expand to fit an added cable later, check specifically for an expandable braided design if your cable count might grow.",
     "specs": [
       "Tight & durable fit",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41y+vnwtbQL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07FW5H57B?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07FW5H57B",
     "description": "Alex Tech 10ft - 1/4 inch Cord Protector Wire Loom Tubing Cable Sleeve Split is a low-cost pick that doesn't skip the essentials. Our cord protector keeps cat from chewing cables.\n\nSTARGEAR 82FT Heavy Duty Starlink Ethernet Power Cable for Gen 3/Mini is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a capable pick without paying for headroom you won't use. A cable sleeve's diameter range has real limits, measure your actual bundled cable circumference rather than guessing from the product photo before choosing a size.",
     "specs": [
       "1/4\"",

@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31AljGOcLwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B3CJG1S2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B3CJG1S2",
     "description": "Oculus Quest 2 256GB Advanced All-in-One Virtual Reality VR Headset Set is our overall pick in this lineup. Oculus quest 2 features a blazing-fast processor, top hand-tracking system, and 1832 x 1920 pixels per eye high-resolution display, offering an incredibly immersive and smooth vr gaming experience. Grip covers are made of nice silicone material that effectively prevents sweat, dust, and scratches.\n\nSet next to Pimax Crystal Super VR Headset, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nThis one is the right call if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "256Gb storage capacity",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vp1nAOTGL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G1SLN8PV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G1SLN8PV",
     "description": "Pimax Crystal Super VR Headset is the priciest pick in this lineup. Unmatched visual acuity with 50 ppd: aspherical lenses deliver 50 pixels per degree, eliminating the screen-door effect for true edge-to-edge sharpness. 3840X3840 per eye with local dimming.\n\nSet next to Oculus Quest 2 256GB Advanced All-in-One Virtual Reality VR Headset Set, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Unmatched visual acuity with 50 ppd",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31aLJ+Rf49L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJXSVBML?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJXSVBML",
     "description": "DPVR E4 PC VR Headset is a strong alternative worth comparing directly against the top pick. Discover the dpvr e4, a powerful vr headset for PC designed for serious PC gamers and professional vr applications. Experience sharp, fluid visuals with the dpvr e4 PC vr headset, featuring a 3664 × 1920 fast lcd display and adjustable 72hz, 90hz, and 120hz refresh rates.\n\nOculus Quest 2 256GB Advanced All-in-One Virtual Reality VR Headset Set is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "PC vr headset for immersive gaming",
@@ -303,7 +303,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41MsAWhQEEL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CD1JTBSC",
     "description": "Meta Quest 3 512GB is a strong alternative worth comparing directly against the top pick. Get our best gorilla tag bundle yet with this amazon exclusive deal. Experience every thrill in breathtaking detail with sharp graphics and stunning 4K+ infinite display.\n\nWeighing this against Oculus Quest 2 256GB Advanced All-in-One Virtual Reality VR Headset Set, blend virtual objects with your physical space and experience two worlds at once in your vr headset ends up being the detail that matters most for most buyers.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Get our best gorilla tag bundle yet with this amazon exclusive deal",
@@ -331,7 +331,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/416u-AxaIYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDJZW3C9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDJZW3C9",
     "description": "Meta Quest 3S 256GB is a strong alternative worth comparing directly against the top pick. Enjoy lightning-fast load times and next-gen graphics for smooth gaming powered by the snapdragontm xr2 gen 2 processor. Take gaming to a new level and blend virtual objects with your physical space to experience two worlds at once.\n\nThe gap between this and Oculus Quest 2 256GB Advanced All-in-One Virtual Reality VR Headset Set isn't in the essentials, it shows up in charge less, play longer and stay in the action with an improved battery that keeps up.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Marketed specs and real-world performance can differ, so check independent reviews before assuming the headline number tells the full story.",
     "specs": [
       "Take gaming to a new level and blend virtual",
@@ -359,7 +359,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31I2k3NGEsL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H2DBQRZN",
     "description": "TECKNET VR Headset for Phone is a low-cost pick that doesn't skip the essentials. Immersive 3D experience: put on our vr headset and enter the breathtaking world of immersive 3D virtual reality. Enjoy all-day comfort with the tecknet vr headset.\n\nAgainst Oculus Quest 2 256GB Advanced All-in-One Virtual Reality VR Headset Set, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Compatibility with your exact setup matters more than the spec sheet alone, so confirm it works with your specific gear before buying.",
     "specs": [
       "Immersive 3D experience",

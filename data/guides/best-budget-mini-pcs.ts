@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41NGsh2eXOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C7437S8H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C7437S8H",
     "description": "A capable 6-core, 12-thread Ryzen 5 processor, well beyond what many cheaper Celeron or Atom-based mini PCs offer.\n\nCapable 6-core processor well beyond bare-bones budget tiers. On price, it comes in below ACEMAGIC Mini PC Windows 11 Pro, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not suited for demanding creative or professional workloads.",
     "specs": [
       "AMD Ryzen 5 5625U, 6C/12T",
@@ -227,7 +227,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41C5eN3lttL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DMCRSBNT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DMCRSBNT",
     "description": "Windows 11 Pro included at this budget price point is good value, avoiding a separate OS license purchase for buyers who need the Pro edition.\n\nOn the other side, Not suited for demanding multitasking or professional workloads.",
     "specs": [
       "AMD Ryzen R2544",
@@ -257,7 +257,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41C8DZtap0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GFCMGHJT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GFCMGHJT",
     "description": "The most low-cost Intel-based option in this guide, appropriate for buyers wanting a low-cost mini PC for basic web browsing and office work.\n\n4GHz clock speed gives reasonable responsiveness for light tasks. On the other side, Set realistic expectations for basic web browsing and office work only.",
     "specs": [
       "Intel N95 (Turbo 3.4GHz)",
@@ -287,7 +287,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41sKXJEffSL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CQ4C9ZY1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CQ4C9ZY1",
     "description": "A genuine Intel Core i3 processor at a very low-cost price, appropriate for buyers wanting slightly more processing capability than the entry-level N-series chips.\n\nThe real tradeoff against that pick: 8GB RAM is on the lower side, verify this suits your multitasking needs.\n\nOn the other side, Not suited for demanding multitasking or professional workloads.",
     "specs": [
       "Intel Core i3-10110U",
@@ -317,7 +317,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41WgxeHNYYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DT68M444?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DT68M444",
     "description": "A generous combination of 16GB RAM and 512GB SSD on an efficient N150 processor, appropriate for buyers wanting more storage headroom than typical budget mini PCs offer.\n\nOn the other side, Not suited for heavy multitasking or professional creative work.",
     "specs": [
       "Intel N150 (up to 3.6GHz)",

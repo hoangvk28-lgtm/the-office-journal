@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-XRFqqIVL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B086D8P9D1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B086D8P9D1",
     "description": "Large Under Desk Pencil Drawer is our overall pick in this lineup. Easily mount this pull-out pencil drawer beneath your desk to store pens, pencils, paper, and office essentials, keeping your workspace organized. The high-quality ball-bearing slides ensure effortless, quiet, and consistent access to stored items, providing a premium experience without jamming.\n\nHomeify Under Desk Drawer Organizer Clamp-On is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Easily mount this pull-out pencil drawer beneath your desk to store pens",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51YpYvY4LwL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BR4K8HCZ",
     "description": "Homeify Under Desk Drawer Organizer Clamp-On is a strong alternative worth comparing directly against the top pick. Installs in minutes with no drilling required. Clear the clutter from your home and office desk with the modern hidden under desk drawer organizer.\n\nThe 2 pull out drawers were designed to fit all your office supplies in one tidy spot, which is the main thing that distinguishes this pick from Mount-It! Large Under Desk Pencil Drawer.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Installs in minutes with no drilling required",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/5167hvRn-KL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX9GS4BC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX9GS4BC",
     "description": "SVNNELP Under Desk Table Drawer Storage Organizer, 3 Pack Large & Medium & Small is a strong alternative worth comparing directly against the top pick. This under desk storage drawers is suitable for dormitory/office/home/kitchen. 5 inchs, which is enough to keep your small items in order.\n\nLarge Under Desk Pencil Drawer, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Add storage space",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31Nz-Myx-1L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09YVJN8R7",
     "description": "Letaya 3 Drawer Mobile File Cabinet with Lock, Under Desk Metal Filing Cabinets is the top-tier pick in this comparison. 8mm thick steel, whole is solid and does not deform, and it is stronger than wooden filing cabinets in terms of firmness, durability, moisture resistance, and fire protection. 1 Lock secures all three drawers, comes with 2 keys for your locking.\n\nSide by side with Mount-It! Large Under Desk Pencil Drawer, the real difference worth noting is letaya file cabinet no assembly required except wheels.\n\nReach for this pick if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Metal material",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51DlHl6bvbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPT4213X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPT4213X",
     "description": "SRJZMLY Under Desk Drawer Organizer No Drill Metal Under Desk Storage Drawer is a strong alternative worth comparing directly against the top pick. Stop worrying about drills ruining your desk or sticky residues that won't come off.\n\nSide by side with Mount-It! Large Under Desk Pencil Drawer, the real difference worth noting is simply tighten the padded clamps onto the edge of your desk for a rock-solid fit.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Stop worrying about drills ruining your desk or sticky residues that won't come off",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VirGn6CcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TVVCGRX?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TVVCGRX",
     "description": "Under Desk Drawer Storage Organizer is the most affordable pick here that still clears the capability floor for this category. The large drawer contains frequently used areas and infrequently used areas. Screw installation or double sided adhesive installation.\n\nLarge Under Desk Pencil Drawer, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Storage and organizer",
@@ -381,7 +381,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VVJNWXoYL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7BJ58FC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7BJ58FC",
     "description": "OLIXIS 5 Drawer File Cabinet with Wheels is a strong alternative worth comparing directly against the top pick. Organize effortlessly with our 5-drawer file cabinet, offering large capacity to declutter your space. Enjoy noiseless drawer movement thanks to steel ball-bearing slides, ensuring a quiet environment.\n\nLarge Under Desk Pencil Drawer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A clamp-on drawer can hold up to about 13 lbs before the clamp starts to slip, well below what a screw-mounted or freestanding unit can carry, so check the rated capacity before loading it with anything heavy.",
     "specs": [
       "Spacious & versatile storage",
@@ -409,7 +409,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51XnhUX2ZnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GKP6B26G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GKP6B26G",
     "description": "SWTYMIKI Rolling File Cart with Drawers is a strong alternative worth comparing directly against the top pick.\n\nLarge Under Desk Pencil Drawer is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Mounting a clamp-on drawer too close to your normal seated leg position can interfere with legroom, so measure where your knees actually sit before deciding on placement.",
     "specs": [
       "Stable heavy duty structure",

@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 318 Amazon ratings",
     "reviews": "318 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41AkGJtV+CL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BM92YPHW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BM92YPHW",
     "description": "Built for bound-book scanning, with auto-flatten curve correction that digitally straightens the page curve near the spine, a real problem plain flatbed or sheetfed scanners can't solve for books. A3 overhead capture handles larger books and bound documents a sheetfed ADF scanner physically cannot feed.\n\nNot built for loose-page document scanning at all, no ADF hopper, no duplex, this is a book-specific tool, not a document workhorse. If your actual need is mostly loose paperwork, this isn't the right primary scanner.\n\nA3 capture handles larger bound books and documents.",
     "specs": [
       "A3 overhead capture area",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 991 Amazon ratings",
     "reviews": "991 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41LZ7HiXsPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWGTB3S3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWGTB3S3",
     "description": "A capable high-speed document scanner with a 100-sheet ADF, this is the pairing partner for CZUR's book scanners if your real need spans both bound books and loose paperwork, since neither device does both jobs.\n\nCannot scan bound books at all, feeding a book spine through an ADF risks damaging the binding, this is a document-only tool by design, not a compromise.\n\nThe standout detail is that high-capacity ADF and duplex speed. Balancing that out, cannot scan bound books at all.",
     "specs": [
       "100-sheet ADF, high-speed duplex",
@@ -249,7 +249,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4 stars from 488 Amazon ratings",
     "reviews": "488 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31LQNyy7U0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08NSJQ65L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08NSJQ65L",
     "description": "A more affordable overhead book scanner with the same auto-flatten curve correction technology as the Pro, real value if occasional book digitization is your actual need rather than a heavy ongoing workload. Portable design makes it easy to store when not scanning.\n\nSame fundamental limitation as every book scanner here, no ADF, not built for loose-page document batches.\n\nSame spine-curve correction technology as the Pro.",
     "specs": [
       "Portable overhead design",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": "4.0 stars from 562 Amazon ratings",
     "reviews": "562 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41VkoizD+9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FCBVYMC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FCBVYMC6",
     "description": "A flatbed-style scanner suited to photos and individual loose documents you don't want to feed through an ADF, useful middle ground if your book-scanning need is actually just occasional single-page flat items rather than full bound books.\n\nNot a true book scanner, no auto-flatten curve correction for bound spines, and not a high-volume document ADF scanner either, it occupies a narrower niche than either dedicated category.\n\nBoth are worth keeping in mind before deciding.",
     "specs": [
       "Flatbed-style scanning",
@@ -309,7 +309,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from 102 Amazon ratings",
     "reviews": "102 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41OkxTvAv+L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09TRFK7D2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09TRFK7D2",
     "description": "A2/A3 overhead capture handles large bound materials, oversized books, blueprints, or large-format bound documents that smaller book scanners can't fully capture in one pass.",
     "specs": [
       "A2/A3 overhead capture, large format",
@@ -338,7 +338,7 @@ export const products: GuideProduct[] = [
     "rating": "5.0 stars from 1 Amazon rating",
     "reviews": "1 rating",
     "imageUrl": "https://m.media-amazon.com/images/I/41LGj+P7TPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXZJ5FC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXZJ5FC6",
     "description": "The only product in this guide attempting to bridge both use cases, an overhead book-scanning cradle paired with an ADF attachment for loose documents. Interesting concept, but with only a single rating on record, there isn't yet meaningful real-world evidence of how well it performs at either task compared to dedicated single-purpose scanners.\n\nInteresting concept if it performs as described. That said, only 1 rating on record, minimal real-world evidence.",
     "specs": [
       "Overhead book cradle plus ADF attachment",
@@ -367,7 +367,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars from 1,226 Amazon ratings",
     "reviews": "1,226 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41rW4JApydL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08P3YVH3X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08P3YVH3X",
     "description": "Another strong document-only ADF scanner option to pair with a dedicated book scanner if the ScanSnap doesn't fit your budget or workflow. Searchable PDF OCR is a genuine plus for organizing digitized paperwork.\n\nSame category limitation as every document scanner here, cannot handle bound books, pair it with one of the dedicated book scanners above if you need both.",
     "specs": [
       "50-sheet ADF, duplex",
@@ -397,7 +397,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars from 1,768 Amazon ratings",
     "reviews": "1,768 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yWYf2uT0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09FX5DWBK",
     "description": "The most compact document-scanning pairing option in this guide, worth considering if desk space is tight and you're already dedicating room to an overhead book scanner.\n\nStill cannot handle bound books, pair with a dedicated overhead scanner from this guide for full book-and-document coverage.",
     "specs": [
       "Compact ADF, duplex, 30ppm",

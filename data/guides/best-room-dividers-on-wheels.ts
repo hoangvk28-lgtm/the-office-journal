@@ -186,7 +186,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "555 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/412nDJFwHPL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMDTGYK2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMDTGYK2",
     "description": "The SUNALLY 6FT divider is explicitly listed with lockable wheels on its 4-panel fabric frame, one of the few in this category with casters confirmed directly in the product title. At 88 inches wide and 6 feet tall, it is a mobile option for repositioning between rooms without disassembly.\n\nAs with any wheeled fabric-panel divider, check the caster load rating against the frame's own weight plus any bumps during rolling; locking the wheels once positioned prevents drift on hardwood or tile.\n\nLocking casters prevent drift once placed.",
     "specs": [
       "Lockable wheels confirmed in listing",
@@ -214,7 +214,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "102 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31nxH15D5JL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKSRFWF7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKSRFWF7",
     "description": "This 6-foot 4-panel screen also confirms lockable wheels directly in its listing, giving buyers a second wheeled option in a similar height and panel configuration to the SUNALLY above. The black finish is a straightforward match for a home office or studio with darker furniture.\n\n2-star average with some caution, it's a real number but a thinner data set than several other picks here. As with any caster-based divider, verify the wheels lock securely before leaving it in place unattended.",
     "specs": [
       "Lockable wheels confirmed in listing",
@@ -243,7 +243,7 @@ export const products: GuideProduct[] = [
     "rating": "3.8 stars",
     "reviews": "116 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316-kiRX-PL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CZNRLW9S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CZNRLW9S",
     "description": "The Kokorona is the widest wheeled divider in this list at 119 inches, with lockable wheels confirmed and 6 panels of coverage plus included cover strips for a cleaner finished look between panels. At 70 inches tall it is close to the height of the other wheeled options here.\n\nWith more width and more panels comes more overall frame weight rolling on the same size casters, so check the caster load rating carries the fully assembled unit before loading additional weight onto the frame itself.\n\n6 panels for broader coverage. 8 stars, lowest in this roundup.",
     "specs": [
       "Lockable wheels confirmed in listing",
@@ -271,7 +271,7 @@ export const products: GuideProduct[] = [
     "rating": "3.7 stars",
     "reviews": "265 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41Kos9bD7wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DK196S27?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DK196S27",
     "description": "The VAMFUTRE confirms both caster wheels and brakes in its listing, giving it a genuine locking mechanism rather than just a wheel that happens to stop moving on carpet. As a single panel rather than a folded multi-panel screen, it is a simpler mobile divider for a corner partition or a smaller separation need.\n\nIt is the lowest-priced confirmed-wheel option in this list.\n\n7 stars, lower buyer feedback trend.",
     "specs": [
       "Caster wheels and brakes confirmed in listing",
@@ -298,7 +298,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "11 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51PH+PczeqL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H3L3224G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H3L3224G",
     "description": "We're including this one with an honest flag: the Amsleekey's title and listing do not confirm caster wheels, unlike the confirmed-wheel picks above. It is a solid 4-panel wood-frame folding screen at 67 inches tall, a reasonable choice if mobility isn't actually the priority, but it should not be assumed to roll like the SUNALLY or Kokorona above.\n\nIts wood-panel construction is heavier and more rigid than fabric screens, which would make wheels useful if they were included, since a 4-panel wood frame is harder to drag across carpet than a lightweight fabric divider.",
     "specs": [
       "Wheels NOT confirmed in listing",
@@ -326,7 +326,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "1,593 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/414lHGwu+qL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BMTBSB7R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BMTBSB7R",
     "description": "Another honest flag here: the RANTILA's listing does not mention wheels or casters at all, it is a plain freestanding fabric panel. We include it because it shares a shared product pool with wheeled dividers and buyers researching this category will encounter it, but if rolling mobility is your actual requirement, choose one of the confirmed-wheel picks above instead.",
     "specs": [
       "Wheels NOT confirmed, plain freestanding panel",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9 stars",
     "reviews": "170 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/416huFrUlIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DST8SCHS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DST8SCHS",
     "description": "This height-adjustable single panel likewise does not confirm wheels in its listing. It's a plain freestanding fabric divider that happens to appear in the same product pool searched by buyers looking for wheeled options, so we're flagging that clearly rather than implying mobility it doesn't have. If you specifically want to reposition a divider frequently, one of the confirmed-wheel picks earlier in this guide is the better match.",
     "specs": [
       "Wheels NOT confirmed, plain freestanding panel",
@@ -380,7 +380,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9 stars",
     "reviews": "170 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41RSKHfDyHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DST8C4GG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DST8C4GG",
     "description": "A near-identical variant to the entry above, also with no wheels confirmed in its listing. We're including it for completeness of this shared product pool, but it is not a wheeled divider and buyers specifically shopping for rolling mobility should scroll back up to the confirmed-wheel picks.\n\n9-star average and 170-rating sample as its sibling listing, and the same single-panel, height-adjustable, freestanding fabric design.",
     "specs": [
       "Wheels NOT confirmed, plain freestanding panel",

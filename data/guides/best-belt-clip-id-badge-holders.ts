@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ku4cDxp0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CLL846RB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CLL846RB",
     "description": "2 Pack Retractable Name Badge Holder Reel with Belt Clip is our overall pick in this lineup. Belt clip on the back of retractable badge holder reel clip can easily clips onto belts, pockets, necklines, backpack, or your current lanyards, preventing the badge reel holder from falling off. Retractable badge reel is made of high quality ABS plastic and stainless steel, which is strong and durable.\n\nOaridey ID Badge Holder with Metal Clip is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Sturdy belt clip",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41-z6QYn0zL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G3VLVMYQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G3VLVMYQ",
     "description": "Oaridey ID Badge Holder with Metal Clip is a strong alternative worth comparing directly against the top pick. The cool and stylish oaridey carbon fiber id badge holder is built with military-spec PC and a manganese steel clip. This id card holder features embedded silicone grains that grip the card sides and an internal metal spring that locks the card itself in place.\n\nThis id badge holder is engineered for efficiency, a detail worth checking closely before choosing between this and 2 Pack Retractable Name Badge Holder Reel with Belt Clip.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Military-grade durability",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VmsIu6qKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DSQ37Q63?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DSQ37Q63",
     "description": "INDOULA Retractable Badge Holder with Belt Clip, Hold 1-4 Cards, 1 Pack is the top-tier pick in this comparison. Unlike traditional retractable keychain paired with badge holder lacking a clip, indoula combine a retractable badge reel with a badge holder featuring a built-in clip, well suited to versatile everyday use. 0oz, strong enough to support 10 keys and badge holder without sliding down.\n\nSet next to 2 Pack Retractable Name Badge Holder Reel with Belt Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Combo design",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41vw7n2Qk9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07Y17P9MG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07Y17P9MG",
     "description": "Azrra Heavy Duty Badge Holder Reel is a strong alternative worth comparing directly against the top pick. This combo comes with 2 retractable badge holder reels, 2 clear card holders and 2 key ring carabiners. Our retractable badge holder is made from dyneema fibers which creates a cord that is 15 times stronger than most high-quality steel cords.\n\nHeld up against 2 Pack Retractable Name Badge Holder Reel with Belt Clip, both cover the basics equally well, what actually separates them is additional key rings are easy to attach with our carabiner keychain.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Badge holder combo",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wxrkcqJ7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08GPJKPC3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08GPJKPC3",
     "description": "Wisdompro Cowhide Leather Police Badge Holder Belt Clip with Chain is a strong alternative worth comparing directly against the top pick. 7cm), sturdy and easy to put badge on and off, good enough for government work. Selected of high quality cowhide leather, heavy duty mn-steel clasp, durable hook and loop material, well constructed, stitching and looks very professional.\n\nSet next to 2 Pack Retractable Name Badge Holder Reel with Belt Clip, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A retractable badge holder's reel mechanism can wear out well before the cord itself frays, check reviews specifically for jamming or weakened retraction after months of daily use.",
     "specs": [
       "Universal size that fit for most police badge 3 7/8\" x 3\"",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/415+s5MKxkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07BPXKWMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07BPXKWMW",
     "description": "Retractable Badge Reel with Claw Clasp and Clip for Id Card Holders (2Pack) is the most affordable pick here that still clears the capability floor for this category. These retractable badge reels are especially useful for active work or sporting environments.\n\nHeld up against 2 Pack Retractable Name Badge Holder Reel with Belt Clip, both cover the basics equally well, what actually separates them is 2×Black retractable reel carabiner.\n\nReach for this pick if you want a capable pick without paying for headroom you won't use. RFID blocking only helps if your actual badge contains a chip, a plain printed ID gets no real benefit from this feature.",
     "specs": [
       "Size and weight",

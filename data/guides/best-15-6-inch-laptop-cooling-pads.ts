@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "6 to 17 inch range starts exactly at this size class, a genuine fit rather than a stretch. Three ultra-quiet fans and a metal mesh surface provide the core cooling function, and it's one of the most established pads in this research pool by review volume.\n\n6 inches, a genuine fit. On price, it's actually priced above Kootek Laptop Cooling Pad Cooler Stand with 5 Quiet Fans, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, No RGB or extra styling.",
     "specs": [
       "15.6-17 inch range",
@@ -230,7 +230,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "6-inch laptop, whether you need light cooling for office work or full airflow for a sustained workload. Six height settings offer strong ergonomic range.",
     "specs": [
       "12-17 inch range",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41famjBML2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DDSZP449",
     "description": "6-inch gaming laptop under sustained load. An LCD display shows current fan speed.\n\nOn the other side, 9-fan design is bulkier than lighter alternatives.",
     "specs": [
       "15.6-19.3 inch range",
@@ -289,7 +289,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41RI0692h6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C69BVWGB",
     "description": "6 to 19-inch range comfortably covers this laptop class.\n\nThe real tradeoff against that pick: Highest price in this guide by a wide margin.\n\nOn the other side, Larger, heavier than simpler alternatives.",
     "specs": [
       "15.6-19 inch range",
@@ -319,7 +319,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41Jqy02xExL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGZDNRCN",
     "description": "6 inches and states a documented noise level under 40dB, a specific figure worth trusting more than a vague quiet claim. Nine fans with stepless speed control up to 2600 RPM provide 360-degree airflow.\n\n6 inches, not much headroom for larger laptops.\n\nOn the other side, LED brightness synced to fan speed may not suit every preference.",
     "specs": [
       "12-15.6 inch range",
@@ -349,7 +349,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51cdB-ugjML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096ZKRBB2",
     "description": "6 inches, and its 7 height settings offer the widest ergonomic range in this guide. Six fans with independently controllable groups provide flexible airflow.",
     "specs": [
       "12-17 inch range",

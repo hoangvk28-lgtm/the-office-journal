@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41xNNvPg78L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FJFVRHSN",
     "description": "BEARWIND Coffee Mug Warmer for Desk is our overall pick in this lineup. Fast heat, 4 temps: never drink cold coffee again! Enjoy peace of mind with a smart 2 to 12 hour timer and 4-hour auto shut-off.\n\nHeld up against Coffee Mug Warmer & Candle Warmer 2-in-1, both cover the basics equally well, what actually separates them is the bright, intuitive display shows both heat and timer at a glance.\n\nChoose this if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Fast heat, 4 temps",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31a2bcd1lBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GGXP7DFN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GGXP7DFN",
     "description": "Coffee Mug Warmer & Candle Warmer 2-in-1 is a strong alternative worth comparing directly against the top pick.\n\nBEARWIND Coffee Mug Warmer for Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Smart warmer holds coffee, tea & cocoa at your exact temp",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zZNaa1wdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GXB727Q2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GXB727Q2",
     "description": "TTKXT Smart Coffee Mug Warmer with LED Display is a strong alternative worth comparing directly against the top pick. Unlike traditional warmers, our intelligent sensor identifies your cup type (ceramic, glass, or stainless steel) and optimizes the heating curve for the most efficient heat transfer. Features a crystal-clear digital screen showing real-time temperature.\n\nSide by side with BEARWIND Coffee Mug Warmer for Desk, the real difference worth noting is peace of mind is built-in.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Unlike traditional warmers",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yFwmUITlL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B089SGRVBJ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B089SGRVBJ",
     "description": "Cosori Coffee Mug Warmer for Desk is the top-tier pick in this comparison. Keep coffee, milk, tea, and other beverages at the well suited temperature for a long time with one simple tool. Customize the heating plate temperature from 77 °f, 194 °f / 25 °c, 90 °c, and maintain a liquid temperature of up to 131 °f/55 °c.\n\nCustomize the temperature in 1 ° increments, and clearly view the temperature on the LED display, a detail worth checking closely before choosing between this and BEARWIND Coffee Mug Warmer for Desk.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Keep beverages warm",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41o33HFMUKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CCP46DK9",
     "description": "House Gem Coffee Mug Warmer for Desk is a strong alternative worth comparing directly against the top pick. 3 Temperature settings & fast heating: choose 130°f, 150°f, or 176°f to quickly heat coffee, tea, milk, or cocoa and keep it at your preferred temperature. The large high-temperature-resistant glass surface fits most flat-bottom ceramic, glass, and stainless-steel mugs.\n\nAgainst BEARWIND Coffee Mug Warmer for Desk, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "3 Temperature settings & fast heating",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41VCzvLZYAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CC8DS2S5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CC8DS2S5",
     "description": "KitchekShop Coffee Mug Warmer-Fastest Heating & Highest Temperature is a strong alternative worth comparing directly against the top pick. Enjoy the fastest heating and highest temperature with our coffee warmer. Easily customize your drink’s warmth with four temperature settings: 131°f, 145°f, 167°f, and 185°f.\n\nBEARWIND Coffee Mug Warmer for Desk is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis makes sense for anyone who want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Unparalleled heating speed",

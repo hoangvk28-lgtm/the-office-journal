@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "7,903 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41fuJyHOo0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0828VR9YV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0828VR9YV",
     "description": "The BestOffice is the inexpensive way to try mesh seating: both the seat and the back are mesh, with high-density foam under the seat weave, for about $40 at the time of writing.\n\nIt has a tilt tension knob and 360-degree swivel, and the listing states BIFMA certification. It is widely reviewed for its price.\n\nIt is a mid-back chair with no adjustable lumbar or headrest, and its 250 lb rating is the lowest here.",
     "specs": [
       "Mesh: seat and back",
@@ -68,7 +68,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "2,565 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41g7G7Hgo4L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKNN49QP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKNN49QP",
     "description": "The NEO CHAIR is a sensible step up from the BestOffice: it adds a high back, adjustable lumbar and flip-up arms that fold to 90 degrees so the chair tucks under a desk.\n\nA waterfall seat edge curves down at the front, which is designed to ease pressure under the thighs. NEO CHAIR lists an SGS-rated gas lift, BIFMA testing and a one-year warranty.\n\nIt has no headrest, and the 275 lb rating is on the lower side.",
     "specs": [
       "High-back mesh",
@@ -102,7 +102,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars",
     "reviews": "16,773 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/316wGg8+yCL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07GNDDNMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07GNDDNMW",
     "description": "The SIHOO M18 is the hybrid option: a mesh backrest with a memory foam seat, for people who find full-mesh seats too firm.\n\nIt adds an adjustable headrest, adjustable lumbar, 2D armrests and three tilt-lock positions, and SIHOO lists BIFMA testing and a 330 lb capacity. It is the most widely reviewed chair here.\n\nThe foam seat will be warmer than mesh, which partly defeats the purpose for anyone buying mesh to stay cool. The TRALT costs the same with a full-mesh seat.",
     "specs": [
       "Mesh back, memory foam seat",
@@ -134,7 +134,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "6,149 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/51lpZXXyViL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CG6V2XGS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CG6V2XGS",
     "description": "The TRALT is the pick for maximum breathability under $150: mesh covers both seat and back, at the same price as the SIHOO M18's hybrid design at the time of writing.\n\nIts lumbar adjusts for both height and depth, and it is rated for 330 lb. TRALT lists tool-free assembly in about 15 minutes.\n\nIt offers two reclining positions, fewer than the SIHOO's three, and the listing does not mention a headrest.",
     "specs": [
       "Mesh: seat and back",
@@ -165,7 +165,7 @@ export const products: GuideProduct[] = [
     "rating": "4.2 stars",
     "reviews": "1,342 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/41yzPz0cKLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D9VPSQM7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D9VPSQM7",
     "description": "The CAPOT has the most granular lumbar adjustment here, an 8-level micro-adjustable system, and the highest capacity, 400 lb, backed by BIFMA X5.1 certification according to the listing.\n\nIt adds a 3D headrest, flip-up arms, a three-level tilt lock and a 19.3 x 20-inch seat covered in what CAPOT calls Aerovith cooling mesh.\n\nIt costs about $170 at the time of writing, more than the TRALT and SIHOO.",
     "specs": [
       "Lumbar: 8-level micro-adjustable",
@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5 stars",
     "reviews": "546 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/412CaH9DiAL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DC6NYGMW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DC6NYGMW",
     "description": "The GABRYLLY Big and Tall is the most adjustable chair here for larger users: double lumbar support, 3D armrests that rotate through 215 degrees, a 3D headrest and a 350 lb rating.\n\nGABRYLLY lists a fit for users from 5 feet 5 inches to 6 feet 3 inches, double-layer mesh, BIFMA certification and a two-year warranty, the longest here.\n\nIt is the most expensive chair here at the time of writing and has fewer buyer reviews than the budget picks. For more capacity and finer lumbar adjustment, the CAPOT costs less.",
     "specs": [
       "Lumbar: double",

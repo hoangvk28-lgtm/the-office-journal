@@ -96,7 +96,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318TUdcwkML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BTK552K2?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BTK552K2",
     "description": "The GS305P packs 4 PoE+ ports into a 5-port Gigabit switch with a 63W total power budget and dynamic PoE allocation that redistributes unused wattage to whichever connected device needs it most, useful when running a mix of cameras and access points with different draw.\n\nIt stays fully unmanaged and fanless despite adding power delivery, keeping setup at true plug-and-play. The compact metal housing supports desktop or wall placement for tight installs near cameras or APs.",
     "specs": [
       "5 ports, 4x PoE+ at 63W total",
@@ -123,7 +123,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41kx+YQoVLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076HZFY3F",
     "description": "TP-Link's TL-SG1005P delivers 4 PoE+ ports at up to 30W each with a 65W total budget alongside 1 non-PoE Gigabit port, plus Port-based QoS and IGMP Snooping for prioritizing camera or VoIP traffic.\n\nThe metal shielded-port case is built for the same desktop or wall-mount flexibility as TP-Link's non-PoE models, and it carries the identical 3-year warranty and free technical support.",
     "specs": [
       "4x PoE+ ports @65W total, 1 uplink",
@@ -150,7 +150,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41wXY8wR+7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B076PRM2C5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B076PRM2C5",
     "description": "The TL-SF1005P is a Fast Ethernet (10/100Mbps), not Gigabit, PoE switch with 4 PoE+ ports and a 67W combined budget, appropriate specifically for lower-bandwidth PoE devices like basic IP cameras or VoIP phones that don't need Gigabit speeds.\n\nIt shares the Extend Mode, Priority Mode, and Auto Recovery features of TP-Link's Gigabit PoE switches, just at Fast Ethernet speeds, making it a budget-appropriate choice when Gigabit throughput isn't the bottleneck.",
     "specs": [
       "4x PoE+ @67W total, Fast Ethernet",
@@ -177,7 +177,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31PErQNSufL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082KM3PWY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082KM3PWY",
     "description": "YuanLey's 5-port switch includes 4 Gigabit PoE ports with a 78W total budget and one-key VLAN isolation that separates all PoE ports from each other to prevent network storms, a useful security feature for a budget unmanaged switch.\n\nIt auto-detects PoE and non-PoE devices without configuration, and the compact durable metal design with bilateral heat dissipation keeps it running cool across security monitoring, office, or home network deployments.",
     "specs": [
       "4x PoE ports @78W total",
@@ -204,7 +204,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31n0EeYMLcL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F99HKVD3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F99HKVD3",
     "description": "This budget 4-port PoE switch includes 2 Gigabit uplink ports and 65W of PoE budget across 3 switch modes: CCTV mode for extended 820ft transmission, VLAN mode for port isolation, and default mode for standard 10/100/1000 speeds.\n\nThe listing is notably explicit about a real limitation: it only powers standard 48V wireless APs, not 24V passive PoE devices like some Ubiquiti gear, without an additional PoE splitter, an honest caveat worth checking before buying for a specific AP.",
     "specs": [
       "4x PoE ports @65W total, 3 switch modes",

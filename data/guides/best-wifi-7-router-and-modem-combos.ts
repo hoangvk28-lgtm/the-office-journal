@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": "3.6 stars from Amazon ratings",
     "reviews": "265 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Am-hDGulL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CF7L4D4N?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CF7L4D4N",
     "description": "1 combo device, one of few real options in this still-small category, appropriate for buyers specifically wanting Wi-Fi 7 and cable modem functionality in a single unit.\n\n6-star rating relative to other picks here, worth reading recent reviews closely given this is a newer, less-mature product category.\n\nMulti-gig capable for higher-tier cable plans. 6-star rating, verify recent reviews closely before buying. Both are worth keeping in mind before deciding.",
     "specs": [
       "DOCSIS 3.1 cable modem",
@@ -218,7 +218,7 @@ export const products: GuideProduct[] = [
     "rating": "4.3 stars from Amazon ratings",
     "reviews": "1,687 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31Ea+c3PXWL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6GZDYS3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6GZDYS3",
     "description": "1 compatibility with your ISP before buying either way.",
     "specs": [
       "DOCSIS 3.1 cable modem",
@@ -247,7 +247,7 @@ export const products: GuideProduct[] = [
     "rating": "3.9 stars from Amazon ratings",
     "reviews": "3,691 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/31EpWQPjghL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B082XW53G3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B082XW53G3",
     "description": "9-star rating is worth weighing against that scale.\n\nCompatible with all major cable providers. That said, wi-Fi 6, not Wi-Fi 7, a step behind on wireless standard.",
     "specs": [
       "DOCSIS 3.1 cable modem",
@@ -275,7 +275,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1 stars from Amazon ratings",
     "reviews": "1,732 ratings",
     "imageUrl": "https://m.media-amazon.com/images/I/3179Kj81G3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CJSNSVMR",
     "description": "Not a combo device, a genuine tri-band Wi-Fi 7 router included as the honest alternative for buyers who separate their modem and router rather than accept the combo category's current tradeoffs.\n\nPairing a separate modem with this router avoids the single-point-of-failure risk a combo carries, and separating the two also avoids the firmware update lag that can occur when a combo splits responsibility between ISP-approved and manufacturer update paths.",
     "specs": [
       "Genuine tri-band with 6GHz radio",

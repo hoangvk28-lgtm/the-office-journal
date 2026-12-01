@@ -209,7 +209,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gT9mzRM8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07DQWT15Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07DQWT15Y",
     "description": "7 inch green LED display keeps the design simple and glare-free, and a built-in nightlight gently illuminates a dark room without needing a separate lamp, a useful two-in-one function at this price.\n\nIts AC-powered design with battery backup retains time and alarm settings for 8 hours during a power outage, and the repeating snooze function covers the basic daily alarm needs most buyers actually want without unnecessary complexity.\n\nBest for buyers who want a simple, reliable AC-powered clock with a built-in nightlight at the lowest price in this comparison.",
     "specs": [
       "4.5\" x 3.5\" x 2.4\", 0.7\" green LED display",
@@ -236,7 +236,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31KIY4O08aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BSYTK448?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BSYTK448",
     "description": "This is the only pick in this comparison running entirely on batteries with no AC cord at all, letting you place it anywhere, a bookshelf, a bathroom counter, or a desk far from an outlet, without worrying about cable management.\n\nIts soft-touch rubberized case gives it a distinct tactile feel from the harder plastic finishes on competitors, and the on-demand blue backlight illuminates for 5 seconds when the snooze button is pressed, specifically designed to extend battery life rather than staying lit constantly.\n\nBest for buyers who want a fully cordless clock they can place anywhere without needing a nearby outlet.",
     "specs": [
       "4\" x 1.7\" x 2.3\", 1\" LCD display",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZvDtq+sHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07TX3GNGK?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07TX3GNGK",
     "description": "5 inch size make it easy to pack into a bag or purse for travel, a distinct advantage over the fixed-stand picks in this comparison that aren't designed to fold flat.\n\nBeyond basic time display, it also shows date and temperature alongside a timer function, packing more information into a compact travel-sized package, though it specifically lacks a backlight, a tradeoff for its minimized footprint.\n\nBest for buyers who specifically want a foldable, pack-friendly clock for travel with date and temperature display.",
     "specs": [
       "3\" x 3.4\" x 0.5\", foldable collapsible stand",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/310X5MQUCvL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CL9H9JJY?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CL9H9JJY",
     "description": "4 inches, small enough to stick nearly anywhere with its included adhesive sticker, functioning as a desktop, car dashboard, or air vent clock interchangeably.\n\nIts extra-large digital display keeps hours and minutes clear despite the tiny overall footprint, and the durable, shockproof plastic construction is built to handle being moved or bumped without concern.\n\nBest for buyers who want the smallest, cheapest clock in this comparison for an ultra-tight space or secondary location.",
     "specs": [
       "1.4\" x 2.4\" mini footprint",

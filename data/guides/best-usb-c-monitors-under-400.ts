@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41nZpJ46TjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FHK8L6RG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FHK8L6RG",
     "description": "This 27 inch 4K panel delivers 90W USB-C Power Delivery, enough to fully charge demanding MacBook Pro and creator laptops through a single cable, paired with 90% DCI-P3 color coverage and HDR10 support for accurate, vibrant visuals rather than a marketing-only color claim.\n\nLG's Switch feature lets you toggle between multiple connected devices using one keyboard and mouse, useful for a hybrid work setup juggling a personal and work laptop, and the fully adjustable stand covers tilt, height, and swivel for ergonomic comfort. Against the ultrawide ASUS pick below, this stays in a standard 16:9 aspect ratio at a sharper 4K resolution.\n\nBest for buyers who want the highest USB-C power delivery in this comparison alongside genuine 4K resolution and DCI-P3 color coverage.",
     "specs": [
       "27\" 4K UHD IPS, DCI-P3 90%, HDR10",
@@ -239,7 +239,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31sSaUx0eyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D6CF6M2M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D6CF6M2M",
     "description": "This 34 inch curved ultrawide trades standard 4K resolution for a 3440x1440 panoramic format, effectively replacing a two-monitor setup with a single screen for buyers who prioritize horizontal workspace over the sharper resolution of the LG pick above.\n\nIts 96W USB-C docking connection is the highest wattage in this comparison, and the built-in RJ45 Ethernet port and USB hub let it function as a genuine docking station, reducing cable clutter beyond what a standard monitor offers. The 1500R curvature is specifically designed to keep the entire wide screen within a comfortable field of view.\n\nBest for buyers who want to replace a dual-monitor setup with one wide curved screen, and who need the highest USB-C charging wattage in this comparison.",
     "specs": [
       "34\" WQHD curved (3440x1440), 1500R curvature, 100Hz",
@@ -266,7 +266,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41DPGWtDKDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GMGSG5QS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GMGSG5QS",
     "description": "This is the 4K sibling to the 1440p ViewSonic ColorPro pick in our under $300 guide, adding genuine 4K resolution at 120Hz refresh rate while keeping the same Pantone Validated, factory hardware calibrated color accuracy and 100% SRGB coverage.\n\n5W downstream) plus USB-A lets it double as an accessory dock. 1 input supports connecting a secondary device at up to 120Hz alongside the primary USB-C connection.\n\nBest for creative professionals who want genuine 4K resolution with Pantone-validated color accuracy and a real USB-C hub for accessories.",
     "specs": [
       "27\" 4K UHD IPS, 120Hz, Pantone Validated, factory calibrated",
@@ -293,7 +293,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41WGJRiwq3L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F1GFD44G",
     "description": "For buyers in this $400-ceiling comparison who want to save $40-100 without giving up 4K resolution or a fast refresh rate, this Dell pick delivers the same core 4K 120Hz combination as the pricier picks above, backed by AMD FreeSync Premium and 99% SRGB coverage.\n\nIts 65W USB-C power delivery is lower than the LG, ASUS, or ViewSonic picks in this guide, sufficient for most ultrabooks but not the highest-wattage creator laptops, a real tradeoff for the meaningful savings versus the pricier picks above.\n\nBest for buyers who want genuine 4K at 120Hz without paying for the highest USB-C wattage or Pantone-specific color validation.",
     "specs": [
       "27\" 4K UHD IPS, 120Hz, 0.03ms, FreeSync Premium",

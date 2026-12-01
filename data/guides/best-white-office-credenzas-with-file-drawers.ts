@@ -124,7 +124,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41gKov6K5IL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FMF6ZJMF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FMF6ZJMF",
     "description": "4 inch desktop is wide enough for up to three machines running side by side. Both drawers use adjustable layouts rather than fixed dividers, so they can hold A4, letter-sized paper, or FC folders interchangeably.\n\nA sliding barn door and sleek iron accents give this a rustic-industrial look rather than a plain laminate finish, and it is backed by a 1-year manufacturer warranty, worth noting since not every cabinet in this price range includes one. Beyond file storage it is built sturdy enough to double as a TV stand, pantry cabinet, or entryway table if repurposed later.",
     "specs": [
       "46.4in desktop, 2 adjustable-layout drawers",
@@ -151,7 +151,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41S4N750yjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H36FM377?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H36FM377",
     "description": "Each drawer here rolls on smooth wheels at the bottom for easier access, an uncommon detail among lateral file cabinets, and is individually rated to hold up to 55 lbs while fitting letter or A4 size file boxes. Five open storage cubes above the drawers include two adjustable shelves, giving a mix of visible and enclosed storage in one unit.\n\nThe finish uses eco-friendly, water-based paint certified to meet 16 CFR Part 1303 formaldehyde and lead safety standards, worth noting for anyone sensitive to off-gassing from new furniture. Gold handles against a sleek minimalist body are meant to double as either a filing cabinet or a decorative credenza depending on where it is placed.",
     "specs": [
       "2 drawers, rolling-wheel access, 55 lbs each",
@@ -178,7 +178,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41tyedqfnpL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0G4R1DC3W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0G4R1DC3W",
     "description": "Six total drawers split the work here, two dedicated hanging-file drawers that fit Letter, A4, and Legal folders, plus four general-purpose drawers and an open shelf for everything else, giving it more distinct storage zones than most single or double-drawer file cabinets. Five smooth-rolling industrial casters, two with locking brakes, mean it can be moved between a desk and a crafting area, then locked in place for stable printing.\n\nA built-in power strip with two outlets and two USB ports removes the need to crawl under a desk to plug in a lamp or charger, and an RGB LED light strip is included for customizable ambient lighting, a feature none of the plainer file cabinets in this cluster offer. 6 by 26 inches, the footprint is large enough for serious document volume without needing a second cabinet.",
     "specs": [
       "6 drawers (2 hanging-file, 4 general) + open shelf",
@@ -205,7 +205,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41JJR5hDrKL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GQGZ2Z1R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GQGZ2Z1R",
     "description": "A pull-out shelf built specifically for a printer or similar device sits above the two lower file drawers, which handle letter and A4 documents, while a smaller top drawer holds day-to-day office essentials. The vertical slat, fluted door design is a distinct aesthetic choice aimed at contemporary or Scandinavian-style interiors rather than a neutral fit everywhere.\n\nThe charging station covers more device types than most competitors, with two power outlets, one USB-A port, and one USB-C port on the same panel. Packaging includes reinforced foam padding and wooden protectors specifically to reduce transit damage, a detail called out separately from the standard assembly instructions.",
     "specs": [
       "3 drawers, dedicated pull-out printer shelf",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fq24EuvtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FT7LWC2K?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FT7LWC2K",
     "description": "Both lateral filing drawers use adjustable metal hanging bars that reconfigure for letter, A4, or legal size folders, so switching document standards later does not require new hardware. 4 inch desktop is specifically built to function as a printer stand, wide enough for a printer, scanner, and laptop without crowding.\n\nThree AC outlets and two USB ports are enough to charge a heavy-duty printer, phone, laptop, and desk lamp simultaneously, eliminating loose floor cables. A smooth-gliding barn door splits storage between open shelving and a private compartment, and dark steel hardware against a distressed white finish leans into a farmhouse aesthetic rather than a neutral modern look.",
     "specs": [
       "46.4in desktop, adjustable metal hanging bars",

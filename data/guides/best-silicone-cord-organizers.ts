@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51FvMs7WMOL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BFHQVV5H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFHQVV5H",
     "description": "Nearockle 24Pcs Silicone Cable Ties is the top pick in this comparison. Our ties are made of high-quality silicone, which is elastic, wear-resistant, easy to clean and reusable. The round hole design on the top of this cable tie can not only be fixed on the cable to prevent loss, but also the tied cable can be hung to save space.\n\nAgainst Donruby 24Pcs Silicone Cable Ties, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Silicone material & multifunction",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41PqkWJwFjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DTK3RDZP?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DTK3RDZP",
     "description": "Donruby 24Pcs Silicone Cable Ties is the most affordable pick here that still clears the capability floor for this category. 1 Effortless cable organization: simply insert, lock, and roll. 2 Durable, reusable silicone: waterproof, flexible, and wear-resistant.\n\n33\" locking design keeps cords firmly in place.\n\nGo with this pick if you want a capable pick without paying for headroom you won't use. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "1 Effortless cable organization",
@@ -268,7 +268,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51K5CNfuk7L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0F21SVP3R?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0F21SVP3R",
     "description": "Oligei 25 Pcs Silicone Cable Ties is a strong alternative worth comparing directly against the top pick. Our silicone cable ties are made of high-quality silicone material with high elasticity, abrasion resistance and reusable properties. 55 inches wide, compact and easy to carry, use them anytime and anywhere.\n\nSet next to Nearockle 24Pcs Silicone Cable Ties, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "High elastic silicone",
@@ -296,7 +296,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41zoZ+MuGaL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C5T5MQ26?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C5T5MQ26",
     "description": "Lancord Cord Organizer for Appliances is the top-tier pick in this comparison. This is an upgraded cable organizer with increased space to organize thicker & longer cords. Appliance cord holder is made of high quality soft rubber material, environmentally friendly, non-toxic, sturdy, safe to use.\n\nThe cord holder is an essential kitchen aid that can be easily attached to a variety of surfaces, which is the main thing that distinguishes this pick from Nearockle 24Pcs Silicone Cable Ties.\n\nIt's worth picking this one if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Upgraded cord organizer",
@@ -324,7 +324,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/513CI1E9kjL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B2CD4881?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B2CD4881",
     "description": "UMUST 20Pcs Silicone Cable Ties is a strong alternative worth comparing directly against the top pick. 5 times the length of the product. The wire management organizer is button design, can be opened and fastened quickly without worrying about falling off, it can be reused and will not be wasted.\n\nSet next to Nearockle 24Pcs Silicone Cable Ties, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A cord organizer's stated cable capacity assumes thin bare wires, real bundles with chargers attached run thicker, so size up from the listed count rather than buying to your exact cable total.",
     "specs": [
       "Reusable cable ties are made of high quality silicone material",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/51sq2Y-9DfL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BHNYVV8D?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BHNYVV8D",
     "description": "INCHOR Cord Organizer is a strong alternative worth comparing directly against the top pick. Our cord organizer are super useful for organizing cables. This phone cord holder for desk comes with a strong 3m adhesive pad that can adhere to any smooth and clean surfaces at home or office, such as glass, plastic, metal or wood tables, desks and walls.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A sealed cord organizer box without ventilation can trap heat from power bricks, check specifically for vent slots if you're bundling anything that runs warm during use.",
     "specs": [
       "Cable holder for car",

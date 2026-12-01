@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51+142vwVRL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00NNMB3KS",
     "description": "This slim, portable pad runs three quiet fans and a metal mesh surface, matching the light everyday-use profile most XPS models actually have rather than the heavier cooling needs of a gaming laptop. Two adjustable height settings double it as an ergonomic stand.\n\nPortable and light, matching XPS's travel-friendly design. On price, it's actually priced above Kootek Laptop Cooling Pad Cooler Stand with 5 Quiet Fans, which is worth weighing if cost is your deciding factor between the two.\n\nOn the other side, Not built for sustained heavy workloads.",
     "specs": [
       "Slim portable design",
@@ -232,7 +232,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51QkELL-KFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01469DJLM",
     "description": "Five fans, one large and four small, with switches to run one, four, or all five at once, give XPS owners a way to scale airflow depending on whether they are doing light document work or a heavier rendering task. Six height settings cover a wide range of typing and viewing angles.\n\n6\"-17\" Laptop Cooler Cooling Pad.\n\nOn the other side, Blue LEDs may not suit a minimalist desk setup.",
     "specs": [
       "5 fans (1 large, 4 small)",
@@ -263,7 +263,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51phX6jwL9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B016CL2DE6",
     "description": "Three 110mm fans spinning at 1200 RPM give this pad a quiet, straightforward cooling profile that suits the XPS's generally light thermal load. It draws power directly from the laptop's USB port, so there is no separate adapter to carry alongside an already slim device.\n\nOn the other side, Confirm your XPS model's exact footprint before buying.",
     "specs": [
       "3 fans, 110mm, 1200 RPM",
@@ -294,7 +294,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/51MNLZRfO8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B087WF59N1",
     "description": "Six transparent fans with vents on the top and bottom of the case give this pad more airflow than the slim picks above, useful for an XPS running video editing or other sustained creative workloads rather than light browsing. An LCD readout shows current fan speed.\n\nThe real tradeoff against that pick: RGB lighting is a mismatch for XPS's minimalist design language.\n\nOn the other side, Overkill for typical XPS document and browsing work.",
     "specs": [
       "6 fans, top and bottom vents",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/412Uv1YKYyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ",
     "description": "A single large 160mm fan paired with an aluminum alloy surface gives this pad a straightforward design that pairs a premium-feeling material with XPS's own aluminum chassis aesthetic. The surface can help draw heat away from the laptop body in addition to the fan's airflow.\n\nOn the other side, Confirm the pad's surface size against your specific XPS footprint.",
     "specs": [
       "Aluminum alloy surface",
@@ -356,7 +356,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/31DsLHp9vML._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DJDWWHTV",
     "description": "This pad automatically adjusts fan speed based on system temperature rather than requiring a manual switch, using an airtight, foam-sealed pressure chamber alongside a 140mm brushless fan that spins up to 3000 RPM. Three magnetic frames adapt to different laptop sizes, including compact 14 inch chassis similar to the XPS 13.\n\nOn the other side, Requires Razer Synapse software for full customization.",
     "specs": [
       "Automatic smart fan speed control",
@@ -387,7 +387,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/410pXzOXGIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D5H11KHN",
     "description": "Twelve smaller fans spread across the surface aim to distribute airflow broadly rather than relying on one or two larger fans, which can help hedge against not knowing exactly where an XPS model's intake vents sit. Five height settings offer a reasonable adjustment range for typing comfort.\n\nThe real tradeoff against that pick: More fans does not guarantee better alignment with XPS's specific vents.\n\nOn the other side, Confirm the surface size matches your XPS model.",
     "specs": [
       "12 fans distributed across surface",
@@ -418,7 +418,7 @@ export const products: GuideProduct[] = [
     "rating": "Verified Amazon listing",
     "reviews": "Verified Amazon listing",
     "imageUrl": "https://m.media-amazon.com/images/I/41HgpVRGRnL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B002NU5O9C",
     "description": "Unlike the rigid stands in this guide, this is a soft neoprene mat designed specifically for lap use, with dual USB-powered fans and an ergonomic tilt for comfortable typing away from a desk. This is a useful option for XPS owners who often work from a couch or bed rather than at a fixed desk.\n\nOn the other side, No height adjustment since it is designed to sit flat on the lap.",
     "specs": [
       "Soft neoprene lap surface",

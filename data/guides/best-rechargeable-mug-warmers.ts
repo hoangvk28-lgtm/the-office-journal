@@ -213,7 +213,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/315uifEjCLL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H7B3JLX6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H7B3JLX6",
     "description": "Kepwam Heated Coffee Mug, 14oz Self-Heating Coffee Mug with 3 Temp Settings is the top pick in this comparison. No more cold coffee or repeated reheating. One-touch control lets you power on/off and set your preferred temperature.\n\nThe gap between this and SWEETFULL Coffee Mug Warmer isn't in the essentials, it shows up in nothing ruins your day faster than lukewarm coffee.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "well suited temperature every time",
@@ -241,7 +241,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/418DMXkSP8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C68YFPSG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C68YFPSG",
     "description": "SWEETFULL Coffee Mug Warmer is a strong alternative worth comparing directly against the top pick. 2\" super large heating panel, which can quickly heat coffee in cups of various sizes. Designed for worry-free use, this coffee mug warmer features 4h auto shut off to help prevent overheating during extended use.\n\nKepwam Heated Coffee Mug, 14oz Self-Heating Coffee Mug with 3 Temp Settings is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "Updated 3 temperature settings",
@@ -269,7 +269,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31QnzTTn9iL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B6JTX6NB?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B6JTX6NB",
     "description": "Nextmug - Temperature-Controlled is the priciest pick in this lineup. The nextmug will keep your hot coffee, tea or preferred beverage at the well suited temperature wherever you are. Long-lasting battery maintains your ideal temperature.\n\nOn-board control button easily turns mug on/off & sets the temperature, which is the main thing that distinguishes this pick from Kepwam Heated Coffee Mug, 14oz Self-Heating Coffee Mug with 3 Temp Settings.\n\nThis one is the right call if you are willing to spend the most in this comparison for the fuller feature set that comes with it. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Nextmug will keep your hot coffee",
@@ -297,7 +297,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41J7u24giyL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FVWPC95M?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FVWPC95M",
     "description": "Kepwam Self-Heating Coffee Mug T1-16oz is a strong alternative worth comparing directly against the top pick. 7 hours of wireless warmth. Use the kepwam app for precise, degree-by-degree control and real-time monitoring.\n\nEnters standby mode when empty to prevent dry heating, which is the main thing that distinguishes this pick from Kepwam Heated Coffee Mug, 14oz Self-Heating Coffee Mug with 3 Temp Settings.\n\nIt's worth picking this one if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "App or button control",
@@ -325,7 +325,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Lih9TcINL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GS1SRD89?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GS1SRD89",
     "description": "Mug Warmer Cordless is a strong alternative worth comparing directly against the top pick. Efficient 3-level heat control: customize your beverage temperature with three adjustable heat settings, ensuring your coffee, tea, or milk stays perfectly warm throughout the day. Equipped with a clear temperature display and constant-heat function to maintain your drink at the ideal warmth, enhancing your drinking experience.\n\nAgainst Kepwam Heated Coffee Mug, 14oz Self-Heating Coffee Mug with 3 Temp Settings, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. A mug warmer's base needs to match your mug's bottom diameter, and double-walled or vacuum-insulated mugs resist heat transfer by design, so they won't warm effectively no matter how powerful the warmer is.",
     "specs": [
       "Efficient 3-level heat control",
@@ -353,7 +353,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31JA2BvJA2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GCHXQYTC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GCHXQYTC",
     "description": "Coffee Mug Warmer is the most affordable pick here that still clears the capability floor for this category. Well suited to use in offices, bedrooms, outdoor camping, dorms, and family living spaces, providing warmth and convenience wherever you are. With its portable size and detachable power cord, this mug warmer is easy to transport, ensuring that warmth is always within reach.\n\nAgainst Kepwam Heated Coffee Mug, 14oz Self-Heating Coffee Mug with 3 Temp Settings, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nIt's worth picking this one if you want a capable pick without paying for headroom you won't use. Not every mug warmer includes an auto shut-off timer, without one a forgotten mug stays heated indefinitely while plugged in, worth checking the listing specifically for this feature.",
     "specs": [
       "well suited to use in offices",

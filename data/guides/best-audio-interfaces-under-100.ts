@@ -201,7 +201,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ZhjZT3RJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DR2SHSD3?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DR2SHSD3",
     "description": "USB C Audio Interface for Recording Music is the top pick in this comparison. Three monitoring modes, easy to switch] the audio interface provides three monitoring modes to meet different needs. 35mm and xlr microphones, which are compatible with various devices.\n\nThis fits best if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Three monitoring modes, easy to switch] the audio interface",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Fo0QEzlBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B08Q1V77NR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B08Q1V77NR",
     "description": "M-AUDIO M-Track Duo USB Audio Interface is a strong alternative worth comparing directly against the top pick. Podcast, record, live stream, this portable audio interface covers it all - USB sound card for mac or PC delivers 48khz audio resolution for pristine recording every time. Record guitar, vocals or line input signals with two combo xlr / line / instrument inputs with phantom power.\n\nSet it next to USB C Audio Interface for Recording Music and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: everything you demand from an audio interface for fuss-free monitoring - 1/4\" headphone output and stereo 1/4\" outputs for total monitoring flexibility; USB/direct switch for zero latency monitoring.\n\nThis one is the right call if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Podcast, record, live stream",
@@ -255,7 +255,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31NlYLDsHtL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FDQRW31L?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FDQRW31L",
     "description": "Jolgoo 2x2 USB Audio Interface is the most affordable pick here that still clears the capability floor for this price tier. Experience superior sound clarity with high-fidelity conversion. Connect anything from pro condenser mics to electric guitars.\n\nSet it next to USB C Audio Interface for Recording Music and the two are closely matched on the fundamentals, so the real decision comes down to a specific detail rather than a big capability gap: works out of the box with windows, macos, and ios/android devices.\n\nChoose this if you want to stay at the lower end of this price tier without dropping below the real capability floor. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Experience superior sound clarity with high-fidelity conversion",
@@ -282,7 +282,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318TGf0aR9L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0B1HK7RQC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0B1HK7RQC",
     "description": "Wrugste USB Audio Interface Solo(24Bit/192kHz)+48V Phantom Power for Computer is the priciest pick in this lineup. Phantom power switch for microphone input, it enables 48v phantom power at the xlr socket (required for professional studio condenser microphones). Wrugste 【2 year warranty】if you have any questions, please contact us in time, we will provide you with professional technical support and timely reply services.\n\nIt sits close to USB C Audio Interface for Recording Music on paper, so the real decision comes down to a specific detail rather than a big capability gap: wrugste【package included】1 x USB audio interface,1 x USB a to c cable,1 x USB c adapter,1 x user manual.\n\nThis fits best if you are willing to spend the most in this tier for the fuller feature set that comes with it. Retail pricing on this listing can shift with sales or stock changes, so confirm the current price and availability before buying rather than relying on the figure shown here.",
     "specs": [
       "Phantom power switch for microphone input",

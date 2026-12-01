@@ -197,7 +197,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41Pb1fcUXbL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CPLFTPCV",
     "description": "The DCP-L2640DW supports standard wireless printing that works with AirPrint on macOS, and Brother also offers a full macOS driver download for buyers who want ink-level monitoring and detailed print settings that AirPrint alone doesn't expose. For a Mac household printing mostly text documents, its duplex printing and large paper tray round out a capable setup.\n\nBrother's macOS driver support has generally been solid across both Intel and Apple Silicon Macs for recent models like this one, but if you're pairing it with an older Mac or an M-series machine, confirm the current driver download works before relying on it over AirPrint alone.\n\nFull macOS driver available for detailed settings.",
     "specs": [
       "Monochrome laser engine",
@@ -228,7 +228,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/415PuxvZ1wL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09CDXKNB9",
     "description": "The PIXMA TR4720's standard wireless support works with AirPrint on macOS out of the box, letting a Mac or MacBook print without installing any Canon software at all. Its auto document feeder is useful for a Mac household that scans multi-page documents through macOS's built-in Image Capture app.\n\nCanon PRINT, the manufacturer's mobile and desktop app, adds more detailed settings if you want them, but AirPrint alone covers basic print, scan, and copy needs on a Mac without any extra setup.\n\nADF works with macOS's built-in Image Capture.",
     "specs": [
       "AirPrint compatible",
@@ -259,7 +259,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31eKmxnpbkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B096N8DN2H?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B096N8DN2H",
     "description": "The ET-2800 pairs its cartridge-free ink tank system with AirPrint compatibility on macOS, giving a Mac household lower long-run ink cost alongside driverless printing setup. Epson also offers a full macOS driver for buyers who want more granular print settings than AirPrint exposes on its own.\n\nEpson's macOS driver support has generally tracked Apple Silicon transitions well on recent models, though it's worth confirming the current driver download is available and updated if you're specifically pairing this with a newer M-series MacBook.",
     "specs": [
       "Cartridge-free ink tank system",
@@ -290,7 +290,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/31G4p897b8L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09P45LR5T?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09P45LR5T",
     "description": "The ET-4800 adds an ADF and Ethernet to the same AirPrint-compatible ink tank system, giving a Mac-based home office a wired fallback option if wireless AirPrint discovery ever has trouble on a particular network. Its scan functions work cleanly through macOS's built-in Image Capture and Preview apps.\n\nAs with the ET-2800, Epson's full macOS driver is available for buyers who want detailed print settings beyond what AirPrint exposes, and driver support has generally been reliable across both Intel and Apple Silicon Macs for current EcoTank models.\n\nADF works with macOS's built-in scanning tools.",
     "specs": [
       "Cartridge-free ink tank system",
@@ -321,7 +321,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41GcHne8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GLD9K9LF",
     "description": "The DeskJet 4355 supports AirPrint for driverless printing from a Mac or MacBook at the lowest price in this list, a reasonable starting point for a single-desk Mac setup with light printing needs. HP Smart, the manufacturer's companion app, adds more detailed settings and ink level tracking beyond what AirPrint shows.\n\nWorth noting for Mac buyers specifically: HP has had more reported offline and connectivity dropout issues on macOS forums compared to some competing brands, so if wireless reliability on a Mac network is a top priority, weigh that against this model's low price.",
     "specs": [
       "AirPrint compatible",
@@ -352,7 +352,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41uW+KOhmiL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07WL4JNH7?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B07WL4JNH7",
     "description": "This Canon TS5320 explicitly advertises AirPrint support in its listing, one of the more direct confirmations of macOS compatibility in this list, and pairs it with Alexa support for households using both ecosystems. Canon PRINT is available for more detailed settings if AirPrint's simplified options aren't enough.\n\nCanon's driver support has generally kept pace with macOS updates and Apple Silicon Macs for recent models, but this is an older listing than some others here, so confirm current driver availability directly with Canon if you're pairing it with a newer M-series MacBook and want the full driver experience rather than AirPrint alone.",
     "specs": [
       "AirPrint support advertised",
@@ -383,7 +383,7 @@ export const products: GuideProduct[] = [
     "rating": "New listing",
     "reviews": "Not yet rated",
     "imageUrl": "https://m.media-amazon.com/images/I/41LqmhjzXHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FGC43YCL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FGC43YCL",
     "description": "8-inch color display makes it easier to confirm network status directly on the printer during AirPrint setup from a Mac, and it includes automatic duplex printing alongside standard wireless support. Brother's full macOS driver is available too for buyers who want more control than AirPrint provides.\n\nBrother's macOS driver support has generally been reliable across recent Intel and Apple Silicon Macs, though as with any printer, confirming the current driver download works with your specific macOS version before relying on it is a reasonable step, especially on a newer M-series machine.",
     "specs": [
       "1.8\" color display",

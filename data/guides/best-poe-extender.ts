@@ -225,7 +225,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41lhN5lv6aL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00UZZITC6?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00UZZITC6",
     "description": "6W at 1968ft with five units chained together, a detailed disclosure of the real power-versus-distance tradeoff most competing extenders don't document this precisely. Its fanless metal housing runs silently while drawing power directly from the incoming PoE line.\n\nCompared to the TRENDnet and WAVLINK picks below, this one's support for up to five daisy-chained units reaching a total of 1968ft gives it the longest documented maximum distance in this comparison, with power output clearly specified at every step along the way.\n\nBest for buyers who want the most detailed power-at-distance documentation with the longest total daisy-chain support.",
     "specs": [
       "Up to 5-unit daisy chain, 1968ft total distance",
@@ -252,7 +252,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41GFMHoRuTL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00SDFF6S0?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00SDFF6S0",
     "description": "This extender's listing specifically states 3 years of TRENDnet Manufacturer Protection, a meaningfully longer warranty than the typical 1-year coverage seen on many competing PoE extenders. Its NDAA compliance specifically enables use in government networking deployments in the US and Canada, a distinct requirement some institutional buyers must meet.\n\n4W) or PoE+ (30W) devices automatically, and its 3-unit daisy chain reaches a total of 1312ft.\n\nBest for buyers who want the longest warranty in this comparison, or who specifically need NDAA-compliant hardware.",
     "specs": [
       "3-year TRENDnet Manufacturer Protection",
@@ -279,7 +279,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318IrvcWbHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0H73SW869?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0H73SW869",
     "description": "This extender's listing specifically states an IP67 outdoor weatherproof rating with a rugged, industrial-grade metal housing and waterproof caps enclosing all cable ports, built for harsh outdoor conditions as well as warehouses, server rooms, and attics. Its 2-unit daisy chain extends coverage up to 600 meters total, a distance that specifically includes the initial 200 meters from the PoE switch.\n\nCompared to the Intellinet and TRENDnet picks above, this one's IP67 rating and compact metal case supporting both wall and pole mounting make it the most outdoor-installation-ready pick in this comparison.\n\nBest for buyers installing an extender in an outdoor or industrial environment.",
     "specs": [
       "IP67 outdoor weatherproof, industrial metal housing",
@@ -306,7 +306,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31vGyUPsb6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0BVR3C92S?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0BVR3C92S",
     "description": "This extender's listing specifically states it powers up to three separate PoE devices from a single input, with VLAN isolation on all four ports to prevent data leakage between connected devices, a useful multi-device and security feature at this price point. Its 3-level cascade support reaches up to 1312ft total distance while requiring no local power supply.\n\nCompared to the Intellinet, TRENDnet, and WAVLINK picks above, this one's ability to power three devices from one unit, rather than just one, delivers meaningfully more value per dollar for a typical small installation with multiple nearby devices.\n\nBest for buyers who want to power multiple devices from one extender at the lowest price in this comparison.",
     "specs": [
       "1 in 3 out, powers 3 separate devices",

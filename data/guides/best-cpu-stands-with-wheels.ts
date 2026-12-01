@@ -36,7 +36,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41ucXl47Z0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CX576YPM?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CX576YPM",
     "description": "This stand is the simple, low-cost rolling option: a metal and PS-plastic frame with adjustable width and four caster wheels, listed as suitable for hard floors and carpet.\n\nThe listing summary doesn't give dimensions, capacity or whether the casters lock.",
     "specs": [
       "Material: metal + PS",
@@ -67,7 +67,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/318IsyAsPXL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C4T42TPC",
     "description": "The Hovadova adjustable stand adds locking wheels to the basics: four 360-degree casters, two of which lock, with tool-free setup. Hovadova says it lifts the tower away from dust, spills, carpet fibers and moisture.\n\nIt was under $17 at the time of writing. Dimensions aren't given in the listing summary.",
     "specs": [
       "Casters: 4, 360°, locking",
@@ -97,7 +97,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/3121PRR4uFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B074P76TBW?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B074P76TBW",
     "description": "The VIVO is a low-profile steel cart for mid-tower cases, with four caster wheels. Steel construction and VIVO's established desk-accessory range are its main appeal.\n\nThe listing summary doesn't mention width adjustment or locking wheels, so check it fits your case.",
     "specs": [
       "Material: steel",
@@ -128,7 +128,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413pQoF8IoL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH9MY1TL",
     "description": "The ZUAVIALA is a different product: a tower cart whose top adjusts from 21.34 to 28.3 inches, so it can sit beside a desk as extra surface, with a built-in power outlet and a metal frame.\n\nIt was the most expensive option here at the time of writing and takes more floor space than a low stand.",
     "specs": [
       "Height: 21.34–28.3\" adjustable",
@@ -159,7 +159,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31hxCzq3j0L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B083DMYKC9",
     "description": "The Liitrton adjusts both length (from 16.93 inches) and width to fit most towers, with four 360-degree casters, at under $15 at the time of writing.\n\nThat makes it the low-cost alternative to the AGPTEK for longer cases. Locking isn't mentioned in the listing summary.",
     "specs": [
       "Length: adjustable from 16.93\"",
@@ -189,7 +189,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sf7YBwzFL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0D53MPF7X?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0D53MPF7X",
     "description": "The AGPTEK has the widest stated ranges here: 6.3 to 11.8 inches wide and 15.7 to 20 inches long, fitting slim cases through large towers, on four 360-degree casters.\n\nIt costs about twice the basic stands at the time of writing.",
     "specs": [
       "Width: 6.3–11.8\"",
@@ -219,7 +219,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41Sn9jzQPHL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FH28XGY5",
     "description": "This stand raises the tower 1.75 inches off the floor, enough to clear carpet pile, with an adjustable width for most cases and free-rolling wheels.\n\nThe brand isn't named, and locking and capacity aren't stated in the listing summary.",
     "specs": [
       "Lift: 1.75\"",
@@ -250,7 +250,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/413u6H16yJL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C89JQV8Y?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0C89JQV8Y",
     "description": "The Hovadova Extra Large suits bigger towers, with protective rails on both sides to keep the case from slipping off and four 360-degree wheels.\n\nIt costs more than Hovadova's standard stand at the time of writing, and dimensions aren't given in the listing summary.",
     "specs": [
       "Size: extra large (check listing)",

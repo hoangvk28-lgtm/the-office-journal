@@ -212,7 +212,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41CBAkfN30L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01B4A93T8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01B4A93T8",
     "description": "Performance Tool W88981 Large EVA Foam Anti-Fatigue Grip Mat Roll is the strongest all-around choice here. Foam material protects your floors in an office, shop, kitchen, and more from damage. Padding is lightweight and easy to clean.\n\nBertech Anti-Fatigue Floor Mat is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nGo with this pick if you want the strongest all-around pick in this comparison and would rather not keep shopping around. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Surface protection",
@@ -240,7 +240,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41pc6URyGdL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B01KILEBOG?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B01KILEBOG",
     "description": "Bertech Anti-Fatigue Floor Mat is a strong alternative worth comparing directly against the top pick. Anti fatigue mats with textured pattern are designed to reduce the fatigue and lower the risk of injury to feet, knees, and lower back..\n\nAgainst Performance Tool W88981 Large EVA Foam Anti-Fatigue Grip Mat Roll, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "3' Wide x 12' long",
@@ -267,7 +267,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/61EfyYVMgDL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00K864K7U?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00K864K7U",
     "description": "Durable Safety Spun Anti-Fatigue Mat Roll is a strong alternative worth comparing directly against the top pick. Yellow borders make work areas safer.\n\nPerformance Tool W88981 Large EVA Foam Anti-Fatigue Grip Mat Roll lands in a similar spot overall, but the deciding factor between the two is corrugated surface minimizes slips and falls.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Beveled edges prevent tripping",
@@ -295,7 +295,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uRo-jyndL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00K864EZ8?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00K864EZ8",
     "description": "Durable Diamond-Dek Ultra-Safe Anti-Fatigue Floor Mat Roll is the premium option here, positioned above the rest on price. Diamond tread surface on this runner mat provides outstanding comfort to minimize leg fatigue. Resistant to many common fluids and chemicals; easily maintained.\n\n36\" Wide by 60 feet length x 3/8 inches thickness, which is the main thing that distinguishes this pick from Performance Tool W88981 Large EVA Foam Anti-Fatigue Grip Mat Roll.\n\nThis makes sense for anyone who are willing to spend the most in this comparison for the fuller feature set that comes with it. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Diamond tread surface on this runner mat provides outstanding comfort to minimize leg fatigue",
@@ -323,7 +323,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41uaguU6mmL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B004E10TLQ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B004E10TLQ",
     "description": "Wearwell PVC 451 Tuf Sponge Light Duty Anti-Fatigue Mat is a strong alternative worth comparing directly against the top pick. Ideal for all dry work areas. Green rating greater than 33 percent post industrial material.\n\nAgainst Performance Tool W88981 Large EVA Foam Anti-Fatigue Grip Mat Roll, neither pick has an obvious edge on paper, so the deciding factor comes down to whichever spec matters most for your specific use case.\n\nReach for this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Ideal for all dry work areas",
@@ -350,7 +350,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/41yXWw6b+ZL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B00K865P8I?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B00K865P8I",
     "description": "Durable Corporation-586R24BK Sof-Spun 5/8\" Anti-Fatigue Floor Mat Roll is a strong alternative worth comparing directly against the top pick. Extra thick sponge vinyl cushioned mat helps ease foot, leg and back fatigue at standing workstation. Ideal for use in factories and warehouses at workstations and assembly lines; mats lay flat and stay in place increasing in-plant safety.\n\nCorrugated sponge vinyl surface traps dirt, resists oil and grease and will not absorb water, a detail worth checking closely before choosing between this and Performance Tool W88981 Large EVA Foam Anti-Fatigue Grip Mat Roll.\n\nGo with this pick if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "Extra thick sponge vinyl cushioned mat helps ease foot",
@@ -378,7 +378,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31A8ETo2SkL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDXY6X1P?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDXY6X1P",
     "description": "Performance Tool W7702 48 x 30 in. Anti-Fatigue Floor Mat is a strong alternative worth comparing directly against the top pick.\n\nPerformance Tool W88981 Large EVA Foam Anti-Fatigue Grip Mat Roll is a reasonable point of comparison here, close enough that the actual listing details are worth checking before deciding between them.\n\nThis fits best if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Ergonomists recommend at least 3/4 inch of thickness for real cushioning, since thinner mats tend to compress flat within months of daily standing.",
     "specs": [
       "Anti_fatigue_floor_mat",
@@ -406,7 +406,7 @@ export const products: GuideProduct[] = [
     "rating": null,
     "reviews": null,
     "imageUrl": "https://m.media-amazon.com/images/I/31t4mdhTZ2L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0GJ74XV8W?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0GJ74XV8W",
     "description": "Guardian 24031202BY Air Step Anti-Fatigue Floor Mat is a strong alternative worth comparing directly against the top pick. 3/8\" Vinyl construction ensures higher durability and better resilience than ordinary vinyl sponge mats. Can easily be cut to any custom size with just a pair of scissors.\n\nSet next to Performance Tool W88981 Large EVA Foam Anti-Fatigue Grip Mat Roll, the two land close enough on paper that it's worth comparing both listings directly on the spec that matters most for your setup.\n\nChoose this if you want a genuine alternative to the top pick with a different tradeoff worth comparing directly. Foam and gel mats can flatten or soften under continuous all-day use, while a denser polyurethane material holds its support for the life of the mat.",
     "specs": [
       "3/8\" Vinyl construction ensures higher durability and better resilience than ordinary vinyl sponge mats",

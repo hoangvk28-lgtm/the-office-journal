@@ -193,7 +193,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "117",
     "imageUrl": "https://m.media-amazon.com/images/I/41WX5LqZcIL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DKDY3QMT?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DKDY3QMT",
     "description": "This UNICITII bag's own product name uses 'tote bag' terminology, directly confirming our finding that 'storage bag' and 'tote bag' largely describe the same soft-sided product category rather than distinct types. Its semi-rigid internal frame supports hanging folders.",
     "specs": [
       "Soft-sided with semi-rigid frame",
@@ -223,7 +223,7 @@ export const products: GuideProduct[] = [
     "rating": "4.8",
     "reviews": "229",
     "imageUrl": "https://m.media-amazon.com/images/I/51KmDhar90L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0CDFHM4PR?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0CDFHM4PR",
     "description": "This collapsible soft-sided design carries the highest rating in this comparison, useful for buyers who want to fold the bag flat when not transporting documents, more suited to occasional transport than permanent stationary storage.",
     "specs": [
       "Collapsible soft-sided design",
@@ -253,7 +253,7 @@ export const products: GuideProduct[] = [
     "rating": "4.4",
     "reviews": "84",
     "imageUrl": "https://m.media-amazon.com/images/I/31SD47V9S6L._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0DRFNCHJZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0DRFNCHJZ",
     "description": "This pick's lid adds meaningfully more long-term storage suitability than an open-top bag design, better protecting contents during extended stationary storage while still remaining portable when needed.",
     "specs": [
       "Soft-sided with lid",
@@ -283,7 +283,7 @@ export const products: GuideProduct[] = [
     "rating": "4.1",
     "reviews": "77",
     "imageUrl": "https://m.media-amazon.com/images/I/41c0VaamgBL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0FWRNWZKZ?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B0FWRNWZKZ",
     "description": "Another UNICITII variant, confirming further overlap with 'tote bag' terminology directly in the product name, at a slightly lower rating than the top pick from the same brand.",
     "specs": [
       "Soft-sided tote with hanging file support",
@@ -313,7 +313,7 @@ export const products: GuideProduct[] = [
     "rating": "4.5",
     "reviews": "1,842",
     "imageUrl": "https://m.media-amazon.com/images/I/51vuz0wg9DL._SL500_.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B09KWY77P5?tag=theofficejournal-20",
+    "amazonUrl": "https://www.amazon.com/dp/B09KWY77P5",
     "description": "Honesty note: verify the current listing's specific construction, since this product's 'storage organizer' framing and fireproof marketing suggest a more rigid or semi-rigid construction than the soft tote bags elsewhere in this comparison, better suited to long-term storage if confirmed.",
     "specs": [
       "Semi-rigid or rigid, verify construction",
